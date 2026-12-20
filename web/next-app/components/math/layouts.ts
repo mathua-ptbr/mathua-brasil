@@ -132,7 +132,9 @@ const POWER: Keycap = { label: 'xⁿ', latex: '#@^{#?}', aside: 'exponent' }
 // The separator. 14 concepts cannot be answered without it -- every `tuple` and
 // `ordering` answer is a list -- and 209 more are typed alongside their tap targets.
 // Absent until the editor went universal, at which point it stopped being optional.
-const COMMA: Keycap = ','
+// Primary decimal key is comma (with dot as a long-press variant), and list separator is semicolon
+const DECIMAL_COMMA: Keycap = { label: ',', latex: ',', variants: ['.'] }
+const SEMICOLON: Keycap = ';'
 // One key for the empty set, because the set-operations lesson spells it `{}`
 // and a learner should not need LaTeX or a macOS Option shortcut to answer.
 const EMPTY_SET: Keycap = { label: '∅', latex: '\\emptyset', aside: 'empty set' }
@@ -149,7 +151,6 @@ const PLUS: Keycap = '+'
 const EQUALS: Keycap = '='
 const OPEN: Keycap = '('
 const CLOSE: Keycap = ')'
-const DOT: Keycap = '[.]'
 // Same story as BACKSPACE: `[0]` is a shortcut whose payload is `latex: "0"`, so
 // it has to be named in `label` or it inserts the two-character string `[0]`.
 const ZERO_WIDE: Keycap = { label: '[0]', width: 2 }
@@ -165,7 +166,8 @@ function digitColumn(rows: Keycap[][], right: Keycap[][], bottomRight: Keycap[])
   // COMMA is here rather than only on a second layer: it is the separator every tuple and
   // ordering answer needs, and a key the learner has to discover is a key they will not
   // find mid-question.
-  rows.push([ZERO_WIDE, DOT, COMMA, OPEN, CLOSE, ...bottomRight])
+// Put Brazilian decimal comma and semicolon separator on the main digit grid
+  rows.push([ZERO_WIDE, DECIMAL_COMMA, SEMICOLON, OPEN, CLOSE, ...bottomRight])  
 }
 
 // A mode with no letters (elementary arithmetic) still needs a second layer for
@@ -190,7 +192,8 @@ const STRUCTURE_ROW: Keycap[] = [FRACTION, POWER, ROOT, EMPTY_SET, LEFT, RIGHT, 
 // Six keycaps, deliberately. A learner answering "which is larger" needs one of these
 // and nothing else on the screen, and the row stays inside the ten-keycap guidance so
 // it still fits a 320px viewport at the 44px touch-target floor.
-const COMPARISON_ROW: Keycap[] = [LESS, GREATER, LEQ, GEQ, COMMA, HIDE]
+// Use semicolon as list separator on the comparison layer
+const COMPARISON_ROW: Keycap[] = [LESS, GREATER, LEQ, GEQ, SEMICOLON, HIDE]
 
 const LETTER_LAYERS: MathuaLayer[] = [
   { ...MAIN, rows: [LETTER_ROW] },
@@ -212,11 +215,12 @@ const ARITHMETIC: Layout = {
         [digit(7), digit(8), digit(9), DIVIDE, ROOT],
         [digit(4), digit(5), digit(6), TIMES, POWER],
         [digit(1), digit(2), digit(3), MINUS, PLUS, SPACE],
-        [ZERO_WIDE, DOT, OPEN, CLOSE, EQUALS],
-        [FRACTION, COMMA, LEFT, RIGHT, { ...BACKSPACE, width: 2 }],
+// Use Brazilian decimal comma beside 0 and semicolon on the bottom/symbol rows
+        [ZERO_WIDE, DECIMAL_COMMA, OPEN, CLOSE, EQUALS],
+        [FRACTION, SEMICOLON, LEFT, RIGHT, { ...BACKSPACE, width: 2 }],
       ],
     },
-    { ...SYMBOLS, rows: [[...OPERATORS, COMMA, FRACTION, POWER, ROOT]] },
+    { ...SYMBOLS, rows: [[...OPERATORS, SEMICOLON, FRACTION, POWER, ROOT]] },	
     { ...LAYER_LETTERS_TEMPLATE, rows: [COMPARISON_ROW] },
   ],
 }
@@ -237,7 +241,8 @@ const FRACTIONS: Layout = {
         return rows
       })(),
     },
-    { ...SYMBOLS, rows: [[...OPERATORS, COMMA, ROOT, POWER]] },
+// Use semicolon as separator on the Fractions symbols layer
+    { ...SYMBOLS, rows: [[...OPERATORS, SEMICOLON, ROOT, POWER]] },    
     { ...LAYER_LETTERS_TEMPLATE, rows: [COMPARISON_ROW] },
   ],
 }
@@ -278,7 +283,8 @@ const GEOMETRY: Layout = {
         return rows
       })(),
     },
-    { ...SYMBOLS, rows: [[...OPERATORS, '\\pi', COMMA, FRACTION, POWER]] },
+// Use semicolon as separator on the Geometry symbols layer
+    { ...SYMBOLS, rows: [[...OPERATORS, '\\pi', SEMICOLON, FRACTION, POWER]] },    
     { ...LAYER_LETTERS_TEMPLATE, rows: [COMPARISON_ROW] },
   ],
 }

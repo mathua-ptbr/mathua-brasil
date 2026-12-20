@@ -137,3 +137,7 @@ export function presentationForQuestion(gradingType?: string, conceptId?: string
   const { editor, keyboard } = presentationFor(type, concept?.domain)
   return { editor, keyboard }
 }
+export function gradingTypeForQuestion(gradingType?: string, conceptId?: string): string | undefined {
+  if (gradingType) return gradingType
+  return conceptId ? concepts.find(c => c.id === conceptId)?.grading_type : undefined
+}

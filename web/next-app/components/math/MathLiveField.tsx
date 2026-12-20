@@ -38,6 +38,7 @@ interface Props {
   mode: MathKeyboardMode
   disabled: boolean
   placeholder?: string
+  gradingType?: string  
   /**
    * The server verdict, so the field's own border can carry it.
    *
@@ -86,6 +87,7 @@ interface Props {
 export default function MathLiveField({
   value,
   mode,
+  gradingType,
   disabled,
   placeholder,
   status,
@@ -142,6 +144,8 @@ export default function MathLiveField({
   valueRef.current = value
   const disabledRef = useRef(disabled)
   disabledRef.current = disabled
+  const gradingTypeRef = useRef(gradingType)
+  gradingTypeRef.current = gradingType  
   const emit = useCallback(() => {
     const el = ref.current
     if (!el) return
@@ -158,8 +162,9 @@ export default function MathLiveField({
     }
     const latex = el.value ?? ''
     lastPushed.current = latex
-    onChangeRef.current({ latex, plainAnswer: toPlainAnswer(el.getValue('plain-text') ?? '') })
-    onLatexRef.current?.(latex)
+    // Normalize MathLive's plain text using the question's grading type
+    onChangeRef.current({ latex, plainAnswer: toPlainAnswer(el.getValue('plain-text') ?? '', gradingTypeRef.current) })
+    onLatexRef.current?.(latex)    
   }, [])
 
   // Push an externally-owned value in, ChoiceOptions filling the field, or a

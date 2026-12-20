@@ -186,3 +186,38 @@ describe('SelfCheck', () => {
     expect(screen.queryByTestId(HINT)).toBeNull()
   })
 })
+// Verify SelfCheck parses Brazilian decimal commas and semicolons without misreading them as nested tuples
+describe('SelfCheck Brazilian formatting', () => {
+  it('simplifies a Brazilian decimal expression without turning commas into a tuple', async () => {
+    const { container } = render(
+      <MathAnswerInput value="" onChange={() => {}} gradingType="numeric" conceptId="dec.ops.add" />,
+    )
+    await waitFor(() => expect(container.querySelector('math-field')).toBeTruthy())
+    await type(mathField() as unknown as { value: string }, '0,5 + 0,25')
+    await waitFor(() => expect(screen.getByTestId(HINT)).toBeTruthy(), { timeout: 5000 })
+    const text = screen.getByTestId(HINT).textContent ?? ''
+    expect(text).not.toContain('(0, 5')
+    expect(text).toMatch(/0,75|3\/4/)
+  })
+
+  it('stays quiet for an already-simplified Brazilian tuple using semicolon separator', async () => {
+    const { container } = render(
+      <MathAnswerInput value="" onChange={() => {}} gradingType="tuple" conceptId="alg.systems.substitution" />,
+    )
+// Verify SelfCheck stays quiet for an already-simplified tuple
+    await type(mathField() as unknown as { value: string }, '(1,5; 2,5)')
+    expect(screen.queryByTestId(HINT)).toBeNull()
+  })
+
+  it('simplifies a Brazilian decimal sum even on a tuple question', async () => {
+    const { container } = render(
+      <MathAnswerInput value="" onChange={() => {}} gradingType="tuple" conceptId="alg.systems.substitution" />,
+    )
+    await waitFor(() => expect(container.querySelector('math-field')).toBeTruthy())
+    await type(mathField() as unknown as { value: string }, '1,5 + 2,5')
+    await waitFor(() => expect(screen.getByTestId(HINT)).toBeTruthy(), { timeout: 5000 })
+    const text = screen.getByTestId(HINT).textContent ?? ''
+    expect(text).not.toContain('(1; 7; 5)')
+    expect(text).toContain('4')
+  })
+})

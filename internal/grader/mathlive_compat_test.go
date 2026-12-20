@@ -256,3 +256,104 @@ func TestMathliveNormalizationIsLoadBearing(t *testing.T) {
 		})
 	}
 }
+// stripBrazilianThousands removes Brazilian '.' thousands grouping (e.g. "1.250,5" -> "1250,5") while leaving short decimals like "3.14" alone.
+func stripBrazilianThousands(s string) string {
+	r := []rune(s)
+	var b strings.Builder
+	for i := 0; i < len(r); {
+		prevIsNumOrDot := i > 0 && (isASCIIDigit(r[i-1]) || r[i-1] == '.')
+		if isASCIIDigit(r[i]) && !prevIsNumOrDot {
+			j := i
+			for j < len(r) && j-i < 3 && isASCIIDigit(r[j]) {
+				j++
+			}
+			groups := 0
+			for j+3 < len(r) && r[j] == '.' && isASCIIDigit(r[j+1]) && isASCIIDigit(r[j+2]) && isASCIIDigit(r[j+3]) {
+				j += 4
+				groups++
+			}
+			nextIsNumOrDot := j < len(r) && (isASCIIDigit(r[j]) || r[j] == '.')
+			if groups > 0 && !nextIsNumOrDot {
+				for k := i; k < j; k++ {
+					if r[k] != '.' {
+						b.WriteRune(r[k])
+					}
+				}
+				i = j
+				continue
+			}
+		}
+		b.WriteRune(r[i])
+		i++
+	}
+	return b.String()
+}
+
+// replaceDigitCommas converts a comma strictly between two digits (e.g. "3,14") into a dot ("3.14").
+func replaceDigitCommas(s string) string {
+	r := []rune(s)
+	for i := 1; i+1 < len(r); i++ {
+		if r[i] == ',' && isASCIIDigit(r[i-1]) && isASCIIDigit(r[i+1]) {
+			r[i] = '.'
+		}
+	}
+	return string(r)
+}
+
+// normalizeBrazilian mirrors plainAnswer.ts normalizeBrazilianNumbers on the Go side.
+func normalizeBrazilian(s string, gradingType GradingType) string {
+	out := stripBrazilianThousands(s)
+	if strings.Contains(out, ";") {
+		out = replaceDigitCommas(out)
+		return strings.ReplaceAll(out, ";", ",")
+	}
+	switch gradingType {
+	case GradingNumeric, GradingExpression, GradingSymbolic, GradingPolynomial, GradingComplex:
+		out = replaceDigitCommas(out)
+	}
+	return out
+}
+
+// TestBrazilianPtBRRoundTrip verifies Brazilian inputs grade cleanly through both Go graders and Python/SymPy.
+func TestBrazilianPtBRRoundTrip(t *testing.T) {
+	r := NewRouter()
+	defer r.Close()
+
+	cases := []struct {
+		name        string
+		gradingType GradingType
+		expected    string
+		rawPlain    string
+	}{
+		{"numeric decimal comma", GradingNumeric, "3.14", "3,14"},
+		{"numeric thousands dot", GradingNumeric, "1000", "1.000"},
+		{"numeric thousands + decimal", GradingNumeric, "1250.5", "1.250,5"},
+		{"numeric fraction with decimal", GradingNumeric, "0.75", "(1,5)/(2)"},
+		{"numeric semicolon list", GradingNumeric, "1.5, 0.5", "0,5; 1,5"},
+		{"tuple decimal with semicolon", GradingTuple, "(1.5, 2.5)", "(1,5; 2,5)"},
+		{"tuple thousands + decimal", GradingTuple, "(1250.5, -3.25)", "(1.250,5; -3,25)"},
+		{"tuple thousands integer", GradingTuple, "(1000, 2000)", "(1.000, 2.000)"},
+		{"tuple integer comma", GradingTuple, "(2,3)", "(2, 3)"},
+		{"ordering decimal with semicolon", GradingOrdering, "0.5, 1.2, 3.4", "0,5; 1,2; 3,4"},
+		{"sympy expression decimals", GradingExpression, "x/2 + 3/2", "0,5x + 1,5"},
+		{"sympy symbolic expanded", GradingSymbolic, "x^2 + x + 0.25", "(x + 0,5)^2"},
+		{"sympy polynomial thousands", GradingPolynomial, "1250.5*x", "1.250,5x"},
+	}
+
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			fixed := strings.ReplaceAll(tc.rawPlain, "-:", "/")
+			fixed = mixedNumbersRE.ReplaceAllString(fixed, "${1} ${2}/${3}")
+			fixed = normalizeBrazilian(fixed, tc.gradingType)
+			ans := normalized(fixed)
+			got := r.Grade(tc.gradingType, tc.expected, ans)
+			if got.Unavailable {
+				t.Fatalf("grader unavailable (is SymPy venv active?): %s", got.Feedback)
+			}
+			if !got.Correct {
+				t.Errorf("Grade(%s, expected=%q, answer=%q [from %q]) = false (%s)",
+					tc.gradingType, tc.expected, ans, tc.rawPlain, got.Feedback)
+			}
+		})
+	}
+}

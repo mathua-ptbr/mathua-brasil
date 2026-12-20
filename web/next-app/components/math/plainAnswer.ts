@@ -106,15 +106,50 @@ export function fixImplicitLetterSpacing(s: string): string {
   })
 }
 
+const BR_THOUSANDS_RE = /(?<![\d.])(\d{1,3}(?:\.\d{3})+)(?![\d.])/g
+const DIGIT_COMMA_RE = /(?<=\d),(?=\d)/g
+
+const SINGLE_EXPR_TYPES = new Set([
+  'numeric',
+  'expression',
+  'symbolic',
+  'polynomial',
+  'complex',
+])
+
+/**
+ * Translate Brazilian number formatting to canonical Go/SymPy syntax:
+ *   - `.` thousands groupings (`1.000`, `1.250,5`) are stripped
+ *   - `;` acts as the list/tuple delimiter when present (`(1,5; 2,5)` -> `(1.5, 2.5)`)
+ *   - `,` between digits (`3,14`, `0,5x`) becomes `.` for scalar/expression types
+ *     (and for tuple/ordering whenever `;` disambiguates the list delimiter)
+ */
+export function normalizeBrazilianNumbers(s: string, gradingType?: string): string {
+  let out = s.replace(BR_THOUSANDS_RE, m => m.replace(/\./g, ''))
+
+  if (out.includes(';')) {
+    out = out.replace(DIGIT_COMMA_RE, '.')
+    return out.split(';').join(',')
+  }
+
+  if (gradingType && SINGLE_EXPR_TYPES.has(gradingType)) {
+    out = out.replace(DIGIT_COMMA_RE, '.')
+  }
+
+  return out
+}
+
 /**
  * The plain-text answer submitted to the existing endpoints. Identical wire
  * format to what a plain `<input>` produced; only the fidelity improves, so a
  * structured fraction or exponent now grades instead of erroring.
  */
-export function toPlainAnswer(plainText: string): string {
-  // Last, so it sees the text the other rules produced. Running it first would work on
-  // a string `fixMixedNumbers` was about to rewrite.
+export function toPlainAnswer(plainText: string, gradingType?: string): string {
+  // Normalize Brazilian `,` / `.` / `;` before fixFractionParens so `(1,5)/(2)`
+  // unwraps to `1.5/2`, and keep fixImplicitLetterSpacing last.
+  const fixed = fixMixedNumbers(fixDivision(plainText))
+  const normalized = normalizeBrazilianNumbers(fixed, gradingType)
   return fixImplicitLetterSpacing(
-    fixNameSpacing(fixExponentParens(fixFractionParens(fixMixedNumbers(fixDivision(plainText))))),
+    fixNameSpacing(fixExponentParens(fixFractionParens(normalized))),
   )
 }

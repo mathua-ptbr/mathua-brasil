@@ -21,7 +21,9 @@ import dynamic from 'next/dynamic'
 import { Component, lazy, Suspense, useEffect, useRef, useState, type MutableRefObject, type ReactNode } from 'react'
 import { Input } from '@/components/ui/input'
 import SymbolPalette from '@/components/SymbolPalette'
-import { presentationForQuestion } from './keyboards'
+// Import gradingTypeForQuestion and normalizeBrazilianNumbers so MathInput and its plain fallbacks know the grading type
+import { gradingTypeForQuestion, presentationForQuestion } from './keyboards'
+import { normalizeBrazilianNumbers } from './plainAnswer'
 import type { MathInputStatus, MathInputValue } from './types'
 import type { MathLiveFieldHandle } from './MathLiveField'
 
@@ -54,7 +56,9 @@ interface Props {
   disabled?: boolean
   placeholder?: string
   mode?: import('./keyboards').MathKeyboardMode
-  status?: MathInputStatus
+  // Question grading type (e.g. "numeric", "tuple") used to normalize Brazilian punctuation
+  gradingType?: string
+  status?: MathInputStatus  
   /** Accessible name. Hosts already pass "Your answer" as a label. */
   ariaLabel?: string
   id?: string
@@ -194,6 +198,7 @@ export default function MathInput({
   disabled,
   placeholder,
   mode = 'algebra',
+  gradingType,
   status = 'default',
   ariaLabel = 'Your answer',
   id,
@@ -259,7 +264,8 @@ export default function MathInput({
       inputRef={fallbackRef}
       id={id}
       value={value ?? ''}
-      onChange={plain => onChange?.({ latex: plain, plainAnswer: plain })}
+      // Normalize Brazilian numbers when MathLive fails and the plain text fallback is active
+      onChange={plain => onChange?.({ latex: plain, plainAnswer: normalizeBrazilianNumbers(plain, gradingType) })}
       onSubmit={() => onSubmit?.()}
       disabled={isDisabled}
       placeholder={placeholder}
@@ -276,7 +282,7 @@ export default function MathInput({
             answer field and swallowed every tap and keystroke for the length of the
             chunk load. Typed text is reported as the LaTeX too, so `MathLiveField`
             picks it up when it mounts. */}
-        <Suspense
+      <Suspense
           fallback={
             <PlainAnswerInput
               inputRef={fallbackRef}
@@ -284,7 +290,8 @@ export default function MathInput({
               value={loadingText}
               onChange={plain => {
                 setLoadingText(plain)
-                onChange?.({ latex: plain, plainAnswer: plain })
+                // Normalize Brazilian numbers typed into the temporary input while MathLive loads
+                onChange?.({ latex: plain, plainAnswer: normalizeBrazilianNumbers(plain, gradingType) })
               }}
               onSubmit={() => onSubmit?.()}
               disabled={isDisabled}
@@ -299,6 +306,8 @@ export default function MathInput({
           <MathLiveField
             value={value ?? ''}
             mode={mode}
+            // Pass the grading type into MathLiveField so emit() can normalize answers
+            gradingType={gradingType}
             disabled={isDisabled}
             status={status}
             placeholder={placeholder}
@@ -315,9 +324,10 @@ export default function MathInput({
             sibling suspending inside the field's <Suspense> re-suspends that boundary
             and React discards the already-rendered field, remounting it, which reset
             the answer to the host's last value and lost what the learner had typed. */}
+{/* Pass gradingType to SelfCheck so its simplification preview understands Brazilian decimals and semicolons */}
         <Suspense fallback={null}>
-          <SelfCheck latex={typedLatex} active={!isDisabled && status === 'default'} />
-        </Suspense>
+          <SelfCheck latex={typedLatex} gradingType={gradingType} active={!isDisabled && status === 'default'} />
+        </Suspense>	    
       </div>
     </MathLiveBoundary>
   )
@@ -410,6 +420,8 @@ export function MathAnswerInput({
   showPalette = true,
 }: MathAnswerInputProps) {
   const { editor, keyboard } = presentationForQuestion(gradingType, conceptId)
+  // Look up gradingType from the concept table if the caller did not pass it directly
+  const resolvedGradingType = gradingTypeForQuestion(gradingType, conceptId)
 
   // The plain input and the SymbolPalette share one element ref, owned here rather
   // than by the host: in math mode there is no input element to point at, and a
@@ -471,6 +483,8 @@ export function MathAnswerInput({
     <MathInput
       value={latexRef.current}
       mode={keyboard}
+      // Forward the resolved grading type down to MathInput
+      gradingType={resolvedGradingType}
       status={status}
       disabled={disabled}
       placeholder={placeholder}

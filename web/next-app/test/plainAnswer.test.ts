@@ -165,3 +165,39 @@ describe('fixExponentParens', () => {
     expect(fixExponentParens('2^(1.5)')).toBe('2^(1.5)')
   })
 })
+// Verify Brazilian decimal comma, thousands dot, and semicolon delimiter rules
+describe('Brazilian Portuguese (pt-BR) number normalization', () => {
+  it('handles numeric decimals, thousands dots, fractions, and semicolon lists', () => {
+    const cases: [string, string][] = [
+      ['3,14', '3.14'],
+      ['-0,25', '-0.25'],
+      ['1.000', '1000'],
+      ['1.250,5', '1250.5'],
+      ['1.000.000,25', '1000000.25'],
+      ['(1,5)/(2)', '1.5/2'],
+      ['0,5 + 0,25', '0.5 + 0.25'],
+      ['0,5; 1,5', '0.5, 1.5'],
+      ['-1, 2', '-1, 2'],
+      ['3.14', '3.14'],
+    ]
+    for (const [raw, want] of cases) {
+      expect(toPlainAnswer(raw, 'numeric')).toBe(want)
+    }
+  })
+
+  it('handles tuple and ordering with ; delimiters while keeping integer tuples working', () => {
+    expect(toPlainAnswer('(1,5; 2,5)', 'tuple')).toBe('(1.5, 2.5)')
+    expect(toPlainAnswer('1,5; 2,5', 'tuple')).toBe('1.5, 2.5')
+    expect(toPlainAnswer('(1.250,5; -3,25)', 'tuple')).toBe('(1250.5, -3.25)')
+    expect(toPlainAnswer('(1.000, 2.000)', 'tuple')).toBe('(1000, 2000)')
+    expect(toPlainAnswer('(2,3)', 'tuple')).toBe('(2,3)')
+    expect(toPlainAnswer('0,5; 1,2; 3,4', 'ordering')).toBe('0.5, 1.2, 3.4')
+    expect(toPlainAnswer('2,3,5', 'ordering')).toBe('2,3,5')
+  })
+
+  it('handles SymPy-backed expressions and symbolic answers', () => {
+    expect(toPlainAnswer('0,5x + 1,5', 'expression')).toBe('0.5x + 1.5')
+    expect(toPlainAnswer('(x + 0,5)^2', 'symbolic')).toBe('(x + 0.5)^2')
+    expect(toPlainAnswer('1.250,5x', 'polynomial')).toBe('1250.5x')
+  })
+})

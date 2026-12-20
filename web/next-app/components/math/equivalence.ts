@@ -1,3 +1,5 @@
+// Import Brazilian number normalization so Compute Engine reads Brazilian commas and semicolons accurately
+import { normalizeBrazilianNumbers } from './plainAnswer'
 // Non-binding feedback on a learner's own expression.
 //
 // What this is NOT: a grade. It never sees the expected answer, the server holds
@@ -159,14 +161,24 @@ export function equivalence(engine: Engine, aLatex: string, bLatex: string): Equ
  * (`1/2+1/3` → `5/6`) and quiet (`2x+3` → `2x + 3`, which is the same thing wearing
  * different spaces).
  */
+// Format Compute Engine output back into Brazilian notation (";" for lists, "," for decimals)
+function formatBrazilianHint(s: string): string {
+  return s.replace(/,/g, ';').replace(/(?<=\d)\.(?=\d)/g, ',')
+}
+
 export function simplificationHint(
   engine: Engine,
   latex: string,
+  options?: { gradingType?: string; brazilian?: boolean },
 ): { latex: string; text: string } | null {
   // Nothing to simplify in a lone symbol, and no reason to pay for a parse.
   if (!HAS_ARITHMETIC.test(latex)) return null
+// Always treat digit-comma-digit as a decimal inside SelfCheck even on tuple/ordering questions
   const cleaned = stripLatexSpaces(latex)
-  const expr = tryParse(engine, cleaned)
+  const inputLatex = options?.brazilian
+    ? normalizeBrazilianNumbers(cleaned, 'numeric')
+    : cleaned
+  const expr = tryParse(engine, inputLatex)
   if (!expr) return null
 
   let simplified: string
@@ -178,7 +190,7 @@ export function simplificationHint(
     // `ce.parse` canonicalises eagerly, so the *parsed* form is already the answer.
     // The comparison has to be against what the learner actually wrote, or every
     // expression looks identical to its own simplification and the hint never fires.
-    asTyped = engine.rawOf(cleaned)
+    asTyped = engine.rawOf(inputLatex)
   } catch {
     return null
   }
@@ -194,13 +206,15 @@ export function simplificationHint(
 
   // Never suggest space-separated juxtaposition of variable terms as implicit multiplication:
   // e.g. "16x^2 8x" must not simplify to "128x^3" while typing terms.
-  if (/\b\d*[a-zA-Z](\^\{?\w+\}?)?\s+\d*[a-zA-Z]/u.test(cleaned)) {
+  if (/\b\d*[a-zA-Z](\^\{?\w+\}?)?\s+\d*[a-zA-Z]/u.test(inputLatex)) {
     return null
   }
 
+  const display = options?.brazilian ? formatBrazilianHint(simplified) : simplified
+
   return {
-    latex: simplified,
-    text: `That simplifies to ${simplified}.`,
+    latex: display,
+    text: `That simplifies to ${display}.`,
   }
 }
 

@@ -40,14 +40,17 @@ export function isFetchReasonable(): boolean {
   return c.effectiveType !== 'slow-2g' && c.effectiveType !== '2g'
 }
 
+// Props for the optional simplification hint under the answer field
 interface Props {
   /** The learner's LaTeX, straight from the field. */
   latex: string
+  /** Question grading type so commas are disambiguated from list separators. */
+  gradingType?: string
   /** Rendered only when the learner has an answer worth checking. */
   active: boolean
 }
 
-export default function SelfCheck({ latex, active }: Props) {
+export default function SelfCheck({ latex, gradingType, active }: Props) {
   const [hint, setHint] = useState<string | null>(null)
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
   // The engine import is shared module-wide, so a second field reuses the first.
@@ -73,19 +76,20 @@ export default function SelfCheck({ latex, active }: Props) {
       return
     }
 
+// Re-evaluate the simplification hint after typing pauses using Brazilian punctuation rules
     const token = ++pending.current
     timer.current = setTimeout(async () => {
       const { loadEngine, simplificationHint } = await import('./equivalence')
       const engine = await loadEngine()
       if (!engine || token !== pending.current) return
-      setHint(simplificationHint(engine, latex)?.text ?? null)
+      setHint(simplificationHint(engine, latex, { gradingType, brazilian: true })?.text ?? null)
     }, DEBOUNCE_MS)
 
     return () => {
       if (timer.current) clearTimeout(timer.current)
     }
-  }, [latex, active])
-
+  }, [latex, gradingType, active])
+  
   if (!hint) return null
   return (
     // Not a verdict, and not styled like one: no green, no cross, nothing that
