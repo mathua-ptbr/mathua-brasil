@@ -847,7 +847,7 @@ func (s *Server) handleCurriculumDomains(w http.ResponseWriter, r *http.Request)
 		writeError(w, "failed to load curriculum", 500)
 		return
 	}
-	writeJSON(w, map[string]interface{}{"domains": domains})
+	writeJSON(w, map[string]interface{}{"domains": filterPTBRDomains(domains)})	
 }
 
 // GET /api/curriculum/domains/{domainId}, one domain's concepts with state.
@@ -998,7 +998,7 @@ func (s *Server) handleGoal(w http.ResponseWriter, r *http.Request) {
 				ids = append(ids, c.ID)
 			}
 		}
-	}
+	}	
 	if len(ids) == 0 {
 		writeError(w, "no concepts specified", 400)
 		return
@@ -1786,9 +1786,12 @@ func (s *Server) handleWeaknesses(w http.ResponseWriter, r *http.Request) {
 	progress, _ := s.repo.GetAllProgress(studentID)
 	byDomain := make(map[string][]map[string]interface{})
 	for _, c := range s.eng.GetDAG().Order() {
-		if _, ok := progress[c.ID]; !ok {
+		if !isPTBRActiveDomain(c.Domain) {
 			continue
 		}
+		if _, ok := progress[c.ID]; !ok {
+			continue
+		}	
 		w := weakMap[c.ID]
 		if w > 0.2 {
 			byDomain[c.Domain] = append(byDomain[c.Domain], map[string]interface{}{
@@ -2840,8 +2843,8 @@ func (s *Server) handleCourses(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, `{"error":"method not allowed"}`, 405)
 		return
 	}
-	courses := s.eng.PlannerCourses()
-	writeJSON(w, map[string]interface{}{"courses": courses})
+	courses := filterPTBRCourses(s.eng.PlannerCourses())
+	writeJSON(w, map[string]interface{}{"courses": courses})	
 }
 
 // GET /api/courses/{id} | POST /api/courses/{id}/diagnostic
@@ -2866,7 +2869,7 @@ func (s *Server) handleDestinations(w http.ResponseWriter, r *http.Request) {
 		writeError(w, "failed to load destinations", 500)
 		return
 	}
-	writeJSON(w, map[string]interface{}{"destinations": list})
+	writeJSON(w, map[string]interface{}{"destinations": filterPTBRDestinations(list)})	
 }
 
 // GET /api/destinations/{id}/estimate, two-track workload estimate.
@@ -3183,7 +3186,8 @@ func (s *Server) handleTranscript(w http.ResponseWriter, r *http.Request) {
 		writeError(w, "failed to load transcript", 500)
 		return
 	}
-	if r.URL.Query().Get("format") == "csv" {
+	catalog = filterPTBRCourseStatuses(catalog)
+	if r.URL.Query().Get("format") == "csv" {	
 		writeTranscriptCSV(w, catalog)
 		return
 	}

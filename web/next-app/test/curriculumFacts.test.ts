@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { CONCEPT_COUNT, DOMAIN_COUNT } from '../lib/curriculumFacts'
-import { DOMAIN_ORDER } from '../lib/graphDomains'
+import { DOMAIN_ORDER, SHOW_UNIVERSITY } from '../lib/graphDomains'
 
 // The corpus is the owner of these numbers. The page copy used to say
 // "1250 concepts spanning 17 domains" long after the corpus held 21, and no
@@ -42,7 +42,13 @@ describe('curriculum facts in the copy', () => {
   it('counts the same domains as the corpus', () => {
     expect(DOMAIN_COUNT).toBe(DOMAIN_ORDER.length)
     const domains = [...perFile.keys()].filter((d) => !UNDOMAINED.has(d))
-    expect(domains.sort()).toEqual([...DOMAIN_ORDER].sort())
+    if (SHOW_UNIVERSITY) {
+      expect(domains.sort()).toEqual([...DOMAIN_ORDER].sort())
+    } else {
+      for (const d of DOMAIN_ORDER) {
+        expect(domains).toContain(d)
+      }
+    }
   })
 
   it('does not hardcode a concept count in the page copy', () => {

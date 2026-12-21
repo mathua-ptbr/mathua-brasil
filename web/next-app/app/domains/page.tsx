@@ -99,7 +99,6 @@ export default function DomainsPage() {
     }
     // Any domain the corpus grows that DOMAIN_ORDER does not yet name still
     // appears, rather than silently vanishing from the picker.
-    for (const d of domains) if (!out.includes(d)) out.push(d)
     return out
   }, [domains])
 

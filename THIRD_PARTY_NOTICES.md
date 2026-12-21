@@ -1,8 +1,22 @@
 # Third-Party Notices
 
-Mathua is MIT licensed (see `LICENSE`). It also depends on, ships, or redistributes
-content from the projects below. This file records those obligations in one place so
-they are not scattered across the README and forgotten when a dependency changes.
+Mathua is MIT licensed for code (see `LICENSE`). It also depends on, ships, or
+redistributes content from the projects below. This file records those obligations
+in one place so they are not scattered across the README and forgotten when a
+dependency changes.
+
+> **Brazilian Portuguese (`pt-BR`) Fork Notice:** This fork of
+> [`chuma-beep/mathua`](https://github.com/chuma-beep/mathua) preserves the exact
+> split-license model: **code** (Go, TypeScript, Python, scripts) is **MIT**;
+> **lessons, diagrams, and their Portuguese translations/adaptations** inherit the
+> upstream Creative Commons terms listed below (**CC BY-NC-SA 4.0** for OpenStax,
+> **CC BY-NC 4.0** for Algebrica / Antonio Lupetti, and **CC BY 4.0** for ORCCA with
+> page-view attribution preserved). University-only domains/courses are kept dormant
+> on disk and hidden by a single toggle (`ptbrShowUniversity` in
+> `internal/server/ptbr_scope.go` and `SHOW_UNIVERSITY` in
+> `web/next-app/lib/graphDomains.ts`). The footer artwork in
+> `web/next-app/public/footer/` remains **UNRESOLVED** below and must be replaced
+> before public deployment.
 
 ## Software dependencies
 

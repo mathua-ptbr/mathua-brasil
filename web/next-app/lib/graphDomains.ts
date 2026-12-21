@@ -56,7 +56,10 @@ const DOMAIN_COLORS_LIGHT = {
   optimization:         '#0f766e',
 } satisfies Record<string, string>
 
-export const DOMAIN_ORDER = [
+// Single-switch scope filter hiding university-only domains from the pt-BR UI and graph.
+export const SHOW_UNIVERSITY = false
+
+const ALL_DOMAIN_ORDER = [
   'arithmetic',
   'fractions',
   'prealgebra',
@@ -83,6 +86,27 @@ export const DOMAIN_ORDER = [
   'optimization',
 ] as const
 
+const PTBR_ACTIVE_DOMAINS = new Set<string>([
+  'arithmetic',
+  'fractions',
+  'prealgebra',
+  'algebra',
+  'geometry',
+  'trigonometry',
+  'precalculus',
+  'complex_numbers',
+  'linear_algebra',
+  'discrete_math',
+  'statistics',
+  'probability_theory',
+])
+
+export type DomainId = (typeof ALL_DOMAIN_ORDER)[number]
+
+export const DOMAIN_ORDER: readonly DomainId[] = SHOW_UNIVERSITY
+  ? ALL_DOMAIN_ORDER
+  : ALL_DOMAIN_ORDER.filter((d) => PTBR_ACTIVE_DOMAINS.has(d))
+  
 export const DOMAIN_LABELS = {
   arithmetic: 'Arithmetic',
   fractions: 'Fractions',

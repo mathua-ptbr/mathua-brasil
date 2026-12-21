@@ -14,12 +14,21 @@ import { buildGraphMeta, buildGraphPayload } from '../lib/graphPayload.ts'
 import { DOMAIN_ORDER } from '../lib/graphDomains.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const concepts = JSON.parse(readFileSync(join(root, 'data', 'concepts.json'), 'utf8'))
+// Filter graph build to active DOMAIN_ORDER and drop edges into hidden domains.
+const allConcepts = JSON.parse(readFileSync(join(root, 'data', 'concepts.json'), 'utf8'))
+const activeDomains = new Set(DOMAIN_ORDER)
+const activeIds = new Set(allConcepts.filter(c => activeDomains.has(c.domain)).map(c => c.id))
+const concepts = allConcepts
+  .filter(c => activeIds.has(c.id))
+  .map(c => ({
+    ...c,
+    prerequisites: (c.prerequisites ?? []).filter(p => activeIds.has(p)),
+  }))
 
 const t0 = performance.now()
 const input = concepts.map(c => ({
   id: c.id,
-  prerequisites: c.prerequisites ?? [],
+  prerequisites: c.prerequisites,
   domain: c.domain,
 }))
 const { positions, importance } = layoutDAG3D(input, { domainOrder: [...DOMAIN_ORDER] })

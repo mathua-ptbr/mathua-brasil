@@ -76,7 +76,8 @@ validate: fmt-check lint-go
 	# the authored shards are three lists edited by hand, and a template can be
 	# missing from one of them while every other check passes.
 	python3 scripts/audit_visuals.py
-	python3 scripts/check_ste.py
+	# Disabled in pt-BR fork (English-only Simplified Technical English check):
+	# python3 scripts/check_ste.py
 	node web/next-app/scripts/build-docs.mjs --check
 	go test ./internal/generator/ -run TestLearnerDomainsHaveSchemas
 

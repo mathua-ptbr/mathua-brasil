@@ -233,6 +233,10 @@ func TestNext_CompletedDiagnosticIsNotAnActiveTask(t *testing.T) {
 // The curriculum browser reads state from the server; these endpoints are that
 // source, and they use the same eligibility rule as /learn.
 func TestCurriculumDomains_StatesComeFromTheServer(t *testing.T) {
+	prev := ptbrShowUniversity
+	ptbrShowUniversity = true
+	defer func() { ptbrShowUniversity = prev }()
+
 	mux, _ := gatedServer(t)
 	token, _ := guestTokenAndID(t, mux)
 

@@ -290,6 +290,10 @@ func TestGzipMiddleware(t *testing.T) {
 }
 
 func TestCurriculumRoutes(t *testing.T) {
+	prev := ptbrShowUniversity
+	ptbrShowUniversity = true
+	defer func() { ptbrShowUniversity = prev }()
+
 	_, mux, _, _, _ := setupTestServerWithPlanner(t)
 
 	// Method check on domains.
@@ -615,6 +619,10 @@ func TestAvatarByUsername(t *testing.T) {
 }
 
 func TestCourseAndTranscriptRoutes(t *testing.T) {
+	prev := ptbrShowUniversity
+	ptbrShowUniversity = true
+	defer func() { ptbrShowUniversity = prev }()
+
 	_, mux, _, token, _ := setupTestServerWithPlanner(t)
 
 	// Courses method check

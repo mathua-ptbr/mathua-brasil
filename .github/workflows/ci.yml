@@ -281,9 +281,10 @@ jobs:
       - name: Docs agree with the code and the corpus
         continue-on-error: true
         run: python3 scripts/check_docs.py
-      - name: Procedural prose follows the STE subset
-        continue-on-error: true
-        run: python3 scripts/check_ste.py
+      # Disabled in pt-BR fork (English-only Simplified Technical English check).
+      # - name: Procedural prose follows the STE subset
+      #   continue-on-error: true
+      #   run: python3 scripts/check_ste.py	
       - name: Oxford comma report
         continue-on-error: true
         run: python3 scripts/check_oxford_comma.py
