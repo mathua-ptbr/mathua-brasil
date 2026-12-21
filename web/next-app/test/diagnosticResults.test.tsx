@@ -32,11 +32,11 @@ describe('DiagnosticResults', () => {
         }}
       />,
     )
-    expect(screen.getByText('Start here: Adding Fractions')).toBeInTheDocument()
-    expect(screen.getByText('Suggested course: 5')).toBeInTheDocument()
+    expect(screen.getByText('Comece aqui: Adding Fractions')).toBeInTheDocument()
+    expect(screen.getByText('Curso sugerido: 5')).toBeInTheDocument()
     expect(screen.getByText(/150 XP → ≈5 days/)).toBeInTheDocument()
-    expect(screen.getByText(/no timeout/i)).toBeInTheDocument()
-    expect(screen.getByText(/first gap on the prerequisite path/i)).toBeInTheDocument()
+    expect(screen.getByText(/sem limite de tempo/i)).toBeInTheDocument()
+    expect(screen.getByText(/primeira lacuna no caminho de pré-requisitos/i)).toBeInTheDocument()    
   })
 
   it('renders provisional frontier and conditional topics', () => {
@@ -45,8 +45,8 @@ describe('DiagnosticResults', () => {
         plan={{ ...base, frontier_label: 'X', frontier_conditional: true, conditionally_completed: ['Y'] }}
       />,
     )
-    expect(screen.getAllByText(/provisional/i).length).toBeGreaterThan(0)
-    expect(screen.getByText(/fall back on struggle/i)).toBeInTheDocument()
+    expect(screen.getAllByText(/provisório/i).length).toBeGreaterThan(0)
+    expect(screen.getByText(/se houver dificuldade/i)).toBeInTheDocument()    
   })
 
   it('omits the banner when no placement data is present', () => {
@@ -64,9 +64,9 @@ describe('DiagnosticResults', () => {
         onStartPractice={() => {}}
       />,
     )
-    const learn = screen.getByRole('link', { name: /Learn Adding fractions/ })
+    const learn = screen.getByRole('link', { name: /Aprender Adding fractions/ })
     expect(learn).toHaveAttribute('href', '/learn?concept=arith.add')
-    expect(screen.getByRole('button', { name: 'Start practicing →' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Começar a praticar →' })).toBeInTheDocument()    
   })
 
   it('does not offer a lesson when nothing is weak', () => {

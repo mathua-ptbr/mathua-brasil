@@ -102,16 +102,16 @@ describe('/profile shows the report', () => {
 
   it('answers "where am I" on the hub, above the learning tasks', async () => {
     render(<ProfilePage />)
-    const pos = await screen.findByRole('region', { name: 'Where you are' })
+    const pos = await screen.findByRole('region', { name: 'Onde você está' })
     // Scored against what the learner can reach, and naming that denominator. The block used
     // to say "of 657 concepts mastered" above a bar computed against unlocked.
-    expect(pos.textContent).toMatch(/of \d+ you can reach/)
+    expect(pos.textContent).toMatch(/de \d+ ao seu alcance/)
     expect(pos.textContent).not.toMatch(/concepts mastered/)
     expect(pos.textContent).not.toMatch(/still locked/i)
     // It reads the same head the learning tasks do, so the position and the tasks
     // cannot disagree about what comes next.
     const regions = screen.getAllByRole('region').map(r => r.getAttribute('aria-label') ?? '')
-    expect(regions.indexOf('Where you are')).toBeLessThan(regions.indexOf('Your learning'))
+    expect(regions.indexOf('Onde você está')).toBeLessThan(regions.indexOf('Your learning'))
   })
   it('shows Activity second, immediately after Where you are', async () => {
     // Activity is the second thing on the page. It moved up from below the tasks and the
@@ -119,8 +119,8 @@ describe('/profile shows the report', () => {
     render(<ProfilePage />)
     await screen.findByRole('region', { name: 'Activity' })
     const regions = screen.getAllByRole('region').map(r => r.getAttribute('aria-label') ?? '')
-    expect(regions.indexOf('Activity')).toBe(regions.indexOf('Where you are') + 1)
-    expect(regions.indexOf('Activity')).toBeLessThan(regions.indexOf('Your learning'))
+    expect(regions.indexOf('Activity')).toBe(regions.indexOf('Onde você está') + 1)
+    expect(regions.indexOf('Activity')).toBeLessThan(regions.indexOf('Your learning'))    
   })
   it('orders Activity ahead of the rest of the report', async () => {
     render(<ProfilePage />)

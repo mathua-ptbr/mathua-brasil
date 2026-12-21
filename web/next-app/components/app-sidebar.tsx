@@ -64,14 +64,14 @@ interface SidebarNavItem {
 }
 
 const NAV_ITEMS: SidebarNavItem[] = [
-  { label: 'Learn', href: '/learn', icon: Play },
-  { label: 'Graph', href: '/graph', icon: Network },
-  { label: 'Domains', href: '/domains', icon: Layers },
-  { label: 'Leaderboard', href: '/leaderboard', icon: Trophy },
-  { label: 'Friends', href: '/friends', icon: Users },
-  { label: 'History', href: '/history', icon: ChartNoAxesColumn },
-  { label: 'Reports', href: '/reports', icon: FileText },
-  { label: 'Settings', href: '/settings', icon: Settings },
+  { label: 'Aprender', href: '/learn', icon: Play },
+  { label: 'Grafo', href: '/graph', icon: Network },
+  { label: 'Domínios', href: '/domains', icon: Layers },
+  { label: 'Ranking', href: '/leaderboard', icon: Trophy },
+  { label: 'Amigos', href: '/friends', icon: Users },
+  { label: 'Histórico', href: '/history', icon: ChartNoAxesColumn },
+  { label: 'Relatórios', href: '/reports', icon: FileText },
+  { label: 'Configurações', href: '/settings', icon: Settings },
 ]
 
 // Resources group: docs, glossary, contributing, creator's note, how it works.
@@ -79,12 +79,12 @@ const NAV_ITEMS: SidebarNavItem[] = [
   // duplication). The glossary is a standalone reference with no progress,
   // XP or gating, so it sits here rather than beside Learn.
   const RESOURCE_ITEMS: SidebarNavItem[] = [
-    { label: "What's new", href: '/announcements', icon: Bell },
-    { label: 'Docs', href: '/docs', icon: FileText },
-    { label: 'Glossary', href: '/glossary', icon: BookOpen },
-    { label: 'Contribute', href: '/docs/contributing', icon: Handshake },
-    { label: "Creator's note", href: '/note', icon: Pencil },
-    { label: 'How it works', href: '/how-it-works', icon: House },
+    { label: 'Novidades', href: '/announcements', icon: Bell },
+    { label: 'Documentação', href: '/docs', icon: FileText },
+    { label: 'Glossário', href: '/glossary', icon: BookOpen },
+    { label: 'Contribuir', href: '/docs/contributing', icon: Handshake },
+    { label: 'Nota do criador', href: '/note', icon: Pencil },
+    { label: 'Como funciona', href: '/how-it-works', icon: House },
   ]
 
 export interface AppSidebarProps {
@@ -182,8 +182,8 @@ export function AppSidebar({
           <button
             type="button"
             onClick={toggleSidebar}
-            aria-label="Expand sidebar"
-            title="Expand sidebar"
+            aria-label="Expandir barra lateral"
+            title="Expandir barra lateral"
             className="hidden size-11 shrink-0 flex-col items-center justify-center gap-0.5 font-mono text-sm text-mathua-blue hover:bg-sidebar-accent group-data-[collapsible=icon]:flex"
           >
             <span aria-hidden="true">λ</span>
@@ -191,7 +191,7 @@ export function AppSidebar({
           </button>
           <SidebarMenu className="min-w-0 flex-1 group-data-[collapsible=icon]:hidden">
             <SidebarMenuItem>
-              <SidebarMenuButton size="lg" asChild tooltip="Mathua hub">
+              <SidebarMenuButton size="lg" asChild tooltip="Início do Mathua">
                 <Link href="/profile">
                   <span className="flex size-6 shrink-0 items-center justify-center font-mono text-sm text-mathua-blue" aria-hidden="true">λ</span>
                   <span className="font-mono text-sm text-mathua-blue group-data-[collapsible=icon]:hidden">Mathua</span>
@@ -203,8 +203,8 @@ export function AppSidebar({
           <button
             type="button"
             onClick={toggleSidebar}
-            aria-label="Collapse sidebar"
-            title="Collapse sidebar"
+            aria-label="Recolher barra lateral"
+            title="Recolher barra lateral"
             className="flex size-8 shrink-0 items-center justify-center text-mathua-muted hover:bg-sidebar-accent hover:text-mathua-blue group-data-[collapsible=icon]:hidden"
           >
             <ChevronsLeft />
@@ -214,7 +214,7 @@ export function AppSidebar({
 
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel>Navigate</SidebarGroupLabel>
+          <SidebarGroupLabel>Navegar</SidebarGroupLabel>	    
           <SidebarGroupContent>
             <SidebarMenu>
               {/* The admin console is not here. It lives in the profile photo menu so
@@ -255,12 +255,12 @@ export function AppSidebar({
               <SidebarMenuItem>
                 <SidebarMenuButton
                   type="button"
-                  tooltip="Resources"
+                  tooltip="Recursos"
                   aria-expanded={resourcesOpen}
                   onClick={() => setResourcesOpen((open) => !open)}
                 >
                   <BookOpen className="shrink-0" />
-                  <span className="group-data-[collapsible=icon]:hidden">Resources</span>
+                  <span className="group-data-[collapsible=icon]:hidden">Recursos</span>
                   <ChevronDown
                     className={`ml-auto shrink-0 transition-transform group-data-[collapsible=icon]:hidden ${resourcesOpen ? 'rotate-180' : ''}`}
                   />
@@ -289,7 +289,7 @@ export function AppSidebar({
                         onClick={() => setContactOpen((open) => !open)}
                       >
                         <Mail className="shrink-0" />
-                        <span className="group-data-[collapsible=icon]:hidden">Contact admins</span>
+                        <span className="group-data-[collapsible=icon]:hidden">Contatar administradores</span>
                         <ChevronDown
                           className={`ml-auto shrink-0 transition-transform group-data-[collapsible=icon]:hidden ${contactOpen ? 'rotate-180' : ''}`}
                         />
@@ -299,19 +299,19 @@ export function AppSidebar({
                           <SidebarMenuSubItem>
                             <SidebarMenuSubButton asChild>
                               <Link href="/contact">
-                                <span>Contact page</span>
+                                <span>Página de contato</span>
                               </Link>
                             </SidebarMenuSubButton>
                           </SidebarMenuSubItem>
                           <SidebarMenuSubItem>
                             <SidebarMenuSubButton asChild>
                               <a href="https://discord.gg/qXPeQ2jys" target="_blank" rel="noreferrer">
-                                <span>Discord server</span>
+                                <span>Servidor no Discord</span>
                               </a>
                             </SidebarMenuSubButton>
                           </SidebarMenuSubItem>
                         </SidebarMenuSub>
-                      )}
+                      )}	      
                     </SidebarMenuSubItem>
                   </SidebarMenuSub>
                 )}
@@ -330,21 +330,21 @@ export function AppSidebar({
                 <SidebarMenuButton
                   asChild
                   isActive={pathname === '/my-reports'}
-                  tooltip="Notifications"
+                  tooltip="Notificações"
                 >
                   <Link href="/my-reports">
                     <Bell className="shrink-0" />
-                    <span className="group-data-[collapsible=icon]:hidden">Notifications</span>
+                    <span className="group-data-[collapsible=icon]:hidden">Notificações</span>
                     {notificationUnread > 0 && (
                       <>
                         <span className="ml-auto h-2 w-2 shrink-0 rounded-full bg-mathua-red" aria-hidden="true" />
                         <span className="sr-only">
                           {notificationUnread === 1
-                            ? '1 unread notification'
-                            : `${notificationUnread} unread notifications`}
+                            ? '1 notificação não lida'
+                            : `${notificationUnread} notificações não lidas`}
                         </span>
                       </>
-                    )}
+                    )}	      
                   </Link>
                 </SidebarMenuButton>
               </SidebarMenuItem>
@@ -374,26 +374,26 @@ export function AppSidebar({
                   rail and the tooltip is a description, so without this the icon-only button has
                   no accessible name in the state most desktop users leave the sidebar in. */}
               <SidebarMenuButton
-                tooltip="Toggle theme"
-                aria-label="Toggle theme"
+                tooltip="Alternar tema"
+                aria-label="Alternar tema"
                 onClick={handleThemeToggle}
               >
                 <SunMoon ref={sunMoonRef} size={16} isAnimated={false} aria-hidden="true" />
-                <span className="group-data-[collapsible=icon]:hidden">Toggle theme</span>
+                <span className="group-data-[collapsible=icon]:hidden">Alternar tema</span>
               </SidebarMenuButton>
             </SidebarMenuItem>
           )}
           <SidebarMenuItem>
             <SidebarMenuButton
-              tooltip="Sign out"
+              tooltip="Sair"
               onClick={() => {
                 signOut()
                 router.push('/login')
               }}
             >
               <LogOut aria-hidden="true" />
-              <span className="group-data-[collapsible=icon]:hidden">Sign out</span>
-            </SidebarMenuButton>
+              <span className="group-data-[collapsible=icon]:hidden">Sair</span>
+            </SidebarMenuButton>		  
           </SidebarMenuItem>
         </SidebarMenu>
       </SidebarFooter>

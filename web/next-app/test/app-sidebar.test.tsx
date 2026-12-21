@@ -52,7 +52,7 @@ function expectFixedBox(link: Element) {
 describe('AppSidebar', () => {
   it('shows an unread notification alert on the Notifications item', () => {
     renderSidebar({ notificationUnread: 2 })
-    expect(screen.getByText('2 unread notifications')).toBeInTheDocument()
+    expect(screen.getByText('2 notificações não lidas')).toBeInTheDocument()    
   })
 
   it('shows the moderation queue alert in the profile menu', () => {
@@ -64,8 +64,8 @@ describe('AppSidebar', () => {
 
   it('renders Navigate group without a Diagnostic entry (no CTA duplication)', () => {
     renderSidebar()
-    expect(screen.getByText('Navigate')).toBeInTheDocument()
-    for (const label of ['Learn', 'Graph', 'Domains', 'Leaderboard', 'History', 'Notifications', 'Reports', 'Settings']) {
+    expect(screen.getByText('Navegar')).toBeInTheDocument()    
+    for (const label of ['Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Notificações', 'Relatórios', 'Configurações']) {    
       expect(screen.getByText(label)).toBeInTheDocument()
     }
     expect(screen.queryByText('Diagnostic')).toBeNull()
@@ -75,8 +75,8 @@ describe('AppSidebar', () => {
 
   it('places Notifications below the Resources group', () => {
     renderSidebar()
-    const resources = screen.getByRole('button', { name: 'Resources' })
-    const notifications = screen.getByText('Notifications').closest('a')
+    const resources = screen.getByRole('button', { name: 'Recursos' })
+    const notifications = screen.getByText('Notificações').closest('a')    
     expect(notifications).not.toBeNull()
     expect(
       resources.compareDocumentPosition(notifications as Node) & Node.DOCUMENT_POSITION_FOLLOWING,
@@ -98,8 +98,8 @@ describe('AppSidebar', () => {
     renderSidebar()
     const sidebar = screen.getByTestId('profile-sidebar')
     const navLinks = [...sidebar.querySelectorAll('a[href]')]
-    const learn = navLinks.findIndex((a) => a.textContent?.includes('Learn'))
-    const graph = navLinks.findIndex((a) => a.textContent?.includes('Graph'))
+    const learn = navLinks.findIndex((a) => a.textContent?.includes('Aprender'))
+    const graph = navLinks.findIndex((a) => a.textContent?.includes('Grafo'))    
     expect(learn).toBeGreaterThan(-1)
     // Compare before Graph, the next entry in the list, rather than against an index: the brand
     // mark and the collapse toggle are anchors too and their position is not the claim.
@@ -108,18 +108,18 @@ describe('AppSidebar', () => {
 
   it('folds reference links behind a Resources disclosure', () => {
     renderSidebar()
-    expect(screen.getByText('Resources')).toBeInTheDocument()
+    expect(screen.getByText('Recursos')).toBeInTheDocument()    
     // The five reference pages are not part of the daily loop and stay closed
     // until asked for, so the rail shows nine rows rather than thirteen.
-    expect(screen.queryByText('Docs')).toBeNull()
-    fireEvent.click(screen.getByRole('button', { name: 'Resources' }))
-    expect(screen.getByText('Docs')).toBeInTheDocument()
+    expect(screen.queryByText('Documentação')).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: 'Recursos' }))
+    expect(screen.getByText('Documentação')).toBeInTheDocument()    
   })
 
   it('renders Resources links with Docs, Glossary, Contribute, and Creator note links', () => {
     renderSidebar()
-    fireEvent.click(screen.getByRole('button', { name: 'Resources' }))
-    for (const label of ['Docs', 'Glossary', 'Contribute', "Creator's note"]) {
+    fireEvent.click(screen.getByRole('button', { name: 'Recursos' }))
+    for (const label of ['Documentação', 'Glossário', 'Contribuir', 'Nota do criador']) {    
       expect(screen.getByText(label)).toBeInTheDocument()
     }
     const sidebar = screen.getByTestId('profile-sidebar')
@@ -150,7 +150,7 @@ describe('AppSidebar', () => {
     // a rail entry.
     renderSidebar()
     const sidebar = screen.getByTestId('profile-sidebar')
-    const history = within(sidebar).getByText('History', { exact: true })
+    const history = within(sidebar).getByText('Histórico', { exact: true })    
     expect(history.closest('a')?.getAttribute('href')).toBe('/history')
     expect(screen.queryByText('Progress', { exact: true })).toBeNull()
     expect(sidebar.querySelector('a[href="/progress-card"]')).toBeNull()
@@ -174,7 +174,7 @@ describe('AppSidebar', () => {
   // to nobody until they pressed it. The chevron is what makes it visible first.
   it('shows an expand affordance on the collapsed rail, not just a hover-only tooltip', () => {
     const { container } = renderSidebar()
-    const toggle = container.querySelector('button[aria-label="Expand sidebar"]')
+    const toggle = container.querySelector('button[aria-label="Expandir barra lateral"]')  
     expect(toggle).not.toBeNull()
 
     // A visible chevron inside the control, mirroring the collapse chevron in the expanded state.
@@ -189,11 +189,11 @@ describe('AppSidebar', () => {
 
   it('menu labels hide in icon-collapse mode (icons only, no text peek)', () => {
     renderSidebar()
-    fireEvent.click(screen.getByRole('button', { name: 'Resources' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Recursos' }))    
     const sidebar = screen.getByTestId('profile-sidebar')
     // Every text label next to an icon carries the collapse-hide class;
     // tooltips (not visible text) carry the label when collapsed.
-    const labels = ['Mathua', 'Learn', 'Graph', 'Domains', 'Leaderboard', 'History', 'Notifications', 'Settings', 'Resources', 'Docs', 'Contribute', "Creator's note", 'Sign out']
+    const labels = ['Mathua', 'Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Notificações', 'Configurações', 'Recursos', 'Documentação', 'Contribuir', 'Nota do criador', 'Sair']    
     for (const label of labels) {
       const el = screen.getByText(label, { exact: true })
       expect(sidebar.contains(el)).toBe(true)
@@ -204,7 +204,7 @@ describe('AppSidebar', () => {
   it('footer shows identity and sign-out, identity text hides when collapsed', () => {
     renderSidebar()
     expect(screen.getByText('Ada')).toBeInTheDocument()
-    expect(screen.getByText('Sign out')).toBeInTheDocument()
+    expect(screen.getByText('Sair')).toBeInTheDocument()    
     // Collapsed rail shows avatar only, text wrapper carries the icon-mode hide class
     const ada = screen.getByText('Ada')
     const textWrapper = ada.closest('span[class*="flex-1"]')
@@ -216,7 +216,7 @@ describe('AppSidebar', () => {
     // back a shell that is desktop-only, so the page had no way to change light or dark on any
     // viewport. Nothing failed when that happened.
     renderSidebar()
-    const toggle = screen.getByRole('button', { name: 'Toggle theme' })
+    const toggle = screen.getByRole('button', { name: 'Alternar tema' })    
     expect(toggle).toBeInTheDocument()
     sidebarToggleThemeMock.mockClear()
     fireEvent.click(toggle)
@@ -229,8 +229,8 @@ describe('AppSidebar', () => {
     // child is an aria-hidden icon, so in the state most desktop users leave the sidebar in it has
     // no accessible name at all.
     renderSidebar()
-    const toggle = screen.getByRole('button', { name: 'Toggle theme' })
-    expect(toggle).toHaveAttribute('aria-label', 'Toggle theme')
+    const toggle = screen.getByRole('button', { name: 'Alternar tema' })    
+    expect(toggle).toHaveAttribute('aria-label', 'Alternar tema')
     expect(toggle.querySelector('svg')).not.toBeNull()
   })
 
@@ -239,8 +239,8 @@ describe('AppSidebar', () => {
     // sign-out.
     renderSidebar()
     const labels = screen.getAllByRole('button').map(b => b.textContent?.trim() ?? '')
-    const themeIdx = labels.findIndex(l => l.includes('Toggle theme'))
-    const signOutIdx = labels.findIndex(l => l.includes('Sign out'))
+    const themeIdx = labels.findIndex(l => l.includes('Alternar tema'))    
+    const signOutIdx = labels.findIndex(l => l.includes('Sair'))    
     expect(themeIdx).toBeGreaterThanOrEqual(0)
     expect(signOutIdx).toBeGreaterThan(themeIdx)
   })
@@ -268,16 +268,16 @@ describe('AppSidebar', () => {
     renderSidebar({ showLeaderboards: false })
     const sidebar = screen.getByTestId('profile-sidebar')
     expect(sidebar.querySelector('a[href="/leaderboard"]')).toBeNull()
-    expect(within(sidebar).queryByText('Leaderboard')).toBeNull()
+    expect(within(sidebar).queryByText('Ranking')).toBeNull()
     // Only that destination is gone: the rest of the daily loop stays.
     expect(sidebar.querySelector('a[href="/learn"]')).not.toBeNull()
-    expect(within(sidebar).getByText('Settings')).toBeInTheDocument()
+    expect(within(sidebar).getByText('Configurações')).toBeInTheDocument()
   })
 
   it('keeps the Leaderboard entry by default', () => {
     renderSidebar()
     const sidebar = screen.getByTestId('profile-sidebar')
     expect(sidebar.querySelector('a[href="/leaderboard"]')).not.toBeNull()
-    expect(within(sidebar).getByText('Leaderboard')).toBeInTheDocument()
+    expect(within(sidebar).getByText('Ranking')).toBeInTheDocument()
   })
 })

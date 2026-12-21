@@ -100,7 +100,7 @@ describe('simplificationHint', () => {
   })
 
   it('says something the learner can act on', () => {
-    expect(simplificationHint(engine, '2(x+1)')?.text).toBe('That simplifies to 2x + 2.')
+    expect(simplificationHint(engine, '2(x+1)')?.text).toBe('Isso simplifica para 2x + 2.')  
   })
 
   it('normalises MathLive spacing macros so sums are not misparsed as products', () => {

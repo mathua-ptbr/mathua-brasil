@@ -67,26 +67,26 @@ export default function ProfileHeader({
             preset={avatarPreset ?? undefined}
           />
         </div>
-        <section id="position" aria-label="Where you are" className="min-w-0 flex-1">
+        <section id="position" aria-label="Onde você está" className="min-w-0 flex-1">
           <p className="font-mono text-xs text-mathua-primary break-words [overflow-wrap:anywhere]">
-            {name} · LV {levelNum} {scores.level}
+            {name} · NV {levelNum} {scores.level}
           </p>
           <p className="mt-1.5 font-mono text-[11px] text-mathua-secondary break-words [overflow-wrap:anywhere]">
-            {counts.mastered} of {counts.unlocked} you can reach · {scores.xp_total.toLocaleString()} XP all-time · {scores.xp_today}/{scores.daily_xp_goal} XP today (net) · {scores.current_streak} day{scores.current_streak !== 1 ? 's' : ''} streak
+            {counts.mastered} de {counts.unlocked} ao seu alcance · {scores.xp_total.toLocaleString('pt-BR')} XP no total · {scores.xp_today}/{scores.daily_xp_goal} XP hoje (líquido) · {scores.current_streak} {scores.current_streak === 1 ? 'dia seguido' : 'dias seguidos'}
           </p>
           <p className="mt-1.5 font-mono text-[11px] text-mathua-muted break-words [overflow-wrap:anywhere]">
-            Mastered {counts.mastered} · Unlocked {counts.unlocked} · In progress {counts.learning + counts.completed}
-            {frontierLabel ? ` · ${counts.mastered > 0 ? 'Currently working towards' : 'Start here'}: ${frontierLabel}` : ''}
+            Dominados {counts.mastered} · Liberados {counts.unlocked} · Em andamento {counts.learning + counts.completed}
+            {frontierLabel ? ` · ${counts.mastered > 0 ? 'Trabalhando agora em' : 'Comece aqui'}: ${frontierLabel}` : ''}
           </p>
           {counts.dueForReview > 0 && (
             <p className="mt-1.5 font-mono text-[11px] text-mathua-secondary">
-              {counts.dueForReview} due for review, still learned, worth a retrieval check.{' '}
+              {counts.dueForReview} para revisar — ainda aprendido, vale reforçar na memória.{' '}
               <Link href="/review" className="text-mathua-blue hover:underline">
-                Review →
+                Revisar →
               </Link>
             </p>
           )}
-        </section>
+        </section>	
       </div>
       {footer && (
         <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[11px]">

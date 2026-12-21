@@ -306,7 +306,7 @@ describe('DomainTable', () => {
     const rows = buildDomainRows(concepts, {})
     const { container } = render(<DomainTable rows={rows} links={false} />)
     expect(container.querySelectorAll('a').length).toBe(0)
-    expect(container.textContent).toContain('Arithmetic')
+    expect(container.textContent).toContain('Aritmética')    
   })
 
   it('omits the expand control when no toggle handler is given', () => {

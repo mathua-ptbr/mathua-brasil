@@ -28,11 +28,11 @@ describe('ProfileHeader', () => {
     render(
       <ProfileHeader name="Tester" scores={scores} catalogue={catalogue} progress={progress} />,
     )
-    expect(screen.getByText(/Tester · LV 01 Novice/)).toBeTruthy()
-    const position = screen.getByRole('region', { name: 'Where you are' })
-    expect(position.textContent).toMatch(/1 of 3 you can reach/)
-    expect(position.textContent).toMatch(/120 XP all-time/)
-    expect(position.textContent).toMatch(/Mastered 1 · Unlocked 3 · In progress 0/)
+    expect(screen.getByText(/Tester · NV 01 Novice/)).toBeTruthy()
+    const position = screen.getByRole('region', { name: 'Onde você está' })
+    expect(position.textContent).toMatch(/1 de 3 ao seu alcance/)
+    expect(position.textContent).toMatch(/120 XP no total/)
+    expect(position.textContent).toMatch(/Dominados 1 · Liberados 3 · Em andamento 0/)
   })
 
   it('shows a negative lifetime XP balance without clamping it', () => {
@@ -44,7 +44,7 @@ describe('ProfileHeader', () => {
         progress={progress}
       />,
     )
-    expect(screen.getByText(/-40 XP all-time/)).toBeTruthy()
+    expect(screen.getByText(/-40 XP no total/)).toBeTruthy()    
   })
 
   it('names mastery once, not as a separate tile', () => {
@@ -55,8 +55,8 @@ describe('ProfileHeader', () => {
     expect(screen.queryByText('MASTERED')).toBeNull()
     // The old tile label is gone, but the cumulative XP value stays on the reach line.
     expect(screen.queryByText('TOTAL XP')).toBeNull()
-    expect(screen.getByText(/120 XP all-time/)).toBeTruthy()
-    expect(screen.getByText(/Mastered 1 · Unlocked/)).toBeTruthy()
+    expect(screen.getByText(/120 XP no total/)).toBeTruthy()
+    expect(screen.getByText(/Dominados 1 · Liberados/)).toBeTruthy()    
   })
 
   it('reports the review debt separately, with a way to act on it', () => {
@@ -68,9 +68,9 @@ describe('ProfileHeader', () => {
         progress={{ a: { status: 'DECAYING', streak: 3 }, b: { status: 'MASTERED', streak: 3 } }}
       />,
     )
-    expect(screen.getByText(/1 due for review/i)).toBeTruthy()
-    expect(screen.getByText(/still learned/i)).toBeTruthy()
-    expect(screen.getByRole('link', { name: /review/i }).getAttribute('href')).toBe('/review')
+    expect(screen.getByText(/1 para revisar/i)).toBeTruthy()
+    expect(screen.getByText(/ainda aprendido/i)).toBeTruthy()
+    expect(screen.getByRole('link', { name: /revisar/i }).getAttribute('href')).toBe('/review')    
   })
 
   it('renders folded actions when provided', () => {
@@ -101,7 +101,7 @@ describe('ProfileHeader', () => {
     expect(pic.className).toMatch(/rounded-full/)
     expect(pic.className).not.toMatch(/rounded-none/)
     // Before the text, not after it.
-    const region = screen.getByRole('region', { name: 'Where you are' })
+    const region = screen.getByRole('region', { name: 'Onde você está' })    
     expect(pic.compareDocumentPosition(region) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
   })
 })

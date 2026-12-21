@@ -16,11 +16,11 @@ import Avatar from './Avatar'
 // question, so it leads; Domains holds the orientation slot that the closed
 // Study route used to occupy. Order is mirrored in lib/nav.ts.
 const TABS: { label: string; href: string; icon: IconComponent }[] = [
-  { label: 'Home', href: '/', icon: House },
-  { label: 'Learn', href: '/learn', icon: Play },
-  { label: 'Domains', href: '/domains', icon: Layers },
-  { label: 'Profile', href: '/profile', icon: User },
-  { label: 'Graph', href: '/graph', icon: Network },
+  { label: 'Início', href: '/', icon: House },
+  { label: 'Aprender', href: '/learn', icon: Play },
+  { label: 'Domínios', href: '/domains', icon: Layers },
+  { label: 'Perfil', href: '/profile', icon: User },
+  { label: 'Grafo', href: '/graph', icon: Network },
 ]
 
 export default function BottomTabs() {
@@ -62,7 +62,7 @@ export default function BottomTabs() {
   return (
     <nav
       ref={navRef}
-      aria-label="Primary"
+      aria-label="Navegação principal"
       data-chrome-part="tabs"
       className={`lg:hidden fixed inset-x-3 z-40 flex h-[56px] border-[0.5px] border-mathua-border bg-mathua-surface shadow-none transition-transform duration-300 ease-out will-change-transform motion-reduce:transition-none ${
         hidden ? 'translate-y-[calc(100%+20px)] opacity-0' : 'translate-y-0 opacity-100'

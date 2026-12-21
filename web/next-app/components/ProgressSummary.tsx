@@ -10,10 +10,10 @@ interface ProgressSummaryProps {
 
 export default function ProgressSummary({ scores, weakByDomain }: ProgressSummaryProps) {
   const stats = [
-    { label: 'Concepts mastered', value: scores.concepts_mastered, color: 'var(--accent-blue)' },
-    { label: 'Day streak', value: scores.current_streak, color: 'var(--accent-teal)' },
-    { label: 'Level', value: scores.level, color: 'var(--accent-blue)' },
-    { label: 'Weekly score', value: scores.weekly_score, color: 'var(--accent-blue)' },
+    { label: 'Conceitos dominados', value: scores.concepts_mastered, color: 'var(--accent-blue)' },
+    { label: 'Dias seguidos', value: scores.current_streak, color: 'var(--accent-teal)' },
+    { label: 'Nível', value: scores.level, color: 'var(--accent-blue)' },
+    { label: 'Pontuação semanal', value: scores.weekly_score, color: 'var(--accent-blue)' },
   ]
 
   const weakDomains = weakByDomain
@@ -47,7 +47,7 @@ export default function ProgressSummary({ scores, weakByDomain }: ProgressSummar
             return (
               <div key={domain} className="bg-mathua-surface border border-mathua-border px-3 py-2 text-center min-w-0 sm:min-w-[120px] sm:px-4">
                 <div className="font-mono text-[10px] uppercase tracking-[0.1em] text-mathua-muted">{label}</div>
-                <div className="font-mono text-[11px] text-mathua-red mt-0.5 sm:text-sm">{concepts.length} need review</div>
+                <div className="font-mono text-[11px] text-mathua-red mt-0.5 sm:text-sm">{concepts.length} {concepts.length === 1 ? 'precisa de revisão' : 'precisam de revisão'}</div>		
               </div>
             )
           })}

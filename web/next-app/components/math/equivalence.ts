@@ -214,7 +214,7 @@ export function simplificationHint(
 
   return {
     latex: display,
-    text: `That simplifies to ${display}.`,
+    text: `Isso simplifica para ${display}.`,
   }
 }
 

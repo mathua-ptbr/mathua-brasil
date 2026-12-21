@@ -37,26 +37,25 @@ func DefaultAnswerFormat(gradingType string) AnswerFormat {
 	switch gradingType {
 	case "numeric":
 		return AnswerFormat{
-			Hint:      "Answer with a number, fraction, or mixed number (e.g. 4 1/10)",
+			Hint:      "Responda com um número, fração ou número misto (ex.: 4 1/10)",
 			InputMode: "numeric",
 		}
 	case "expression", "polynomial":
-		return AnswerFormat{Hint: "Answer as an expression", InputMode: "text"}
+		return AnswerFormat{Hint: "Responda como uma expressão", InputMode: "text"}
 	case "symbolic":
-		return AnswerFormat{Hint: "Answer in simplest form", InputMode: "text"}
+		return AnswerFormat{Hint: "Responda na forma mais simples", InputMode: "text"}
 	case "multiple_choice":
-		return AnswerFormat{Hint: "Type the exact answer", InputMode: "text"}
+		return AnswerFormat{Hint: "Digite a resposta exata", InputMode: "text"}
 	case "comparison":
-		return AnswerFormat{Hint: "Answer <, >, or =", InputMode: "text"}
-// Update ordering and tuple hints to specify Brazilian semicolon separators
+		return AnswerFormat{Hint: "Responda <, > ou =", InputMode: "text"}
 	case "ordering":
-		return AnswerFormat{Hint: "Answer in order, separated by semicolons (;)", InputMode: "text"}
+		return AnswerFormat{Hint: "Responda em ordem, separados por ponto e vírgula (;)", InputMode: "text"}
 	case "tuple":
-		return AnswerFormat{Hint: "Separate values with semicolons in the order requested, e.g. 2; 3 or (2; 3)", InputMode: "text"}		
+		return AnswerFormat{Hint: "Separe os valores com ponto e vírgula na ordem pedida, ex.: 2; 3 ou (2; 3)", InputMode: "text"}
 	case "complex":
-		return AnswerFormat{Hint: "Answer as a + bi", InputMode: "text"}
+		return AnswerFormat{Hint: "Responda na forma a + bi", InputMode: "text"}
 	default:
-		return AnswerFormat{Hint: "Answer in the form shown", InputMode: "text"}
+		return AnswerFormat{Hint: "Responda no formato indicado", InputMode: "text"}
 	}
 }
 

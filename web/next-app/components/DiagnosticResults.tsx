@@ -24,31 +24,32 @@ export default function DiagnosticResults({ plan, onStartPractice }: Props) {
 
   return (
     <div className="max-w-3xl mx-auto">
+{/* Translate diagnostic placement summary strings to pt-BR */}
       {(plan.frontier_label || plan.placement_course_id) && (
         <div className="border border-mathua-blue bg-mathua-surface p-4 mb-6 text-center">
           {plan.frontier_label && (
             <p className="font-serif text-lg text-mathua-primary">
-              Start here: {plan.frontier_label}
-              {plan.frontier_conditional && <span className="font-mono text-xs text-mathua-muted"> (provisional)</span>}
+              Comece aqui: {plan.frontier_label}
+              {plan.frontier_conditional && <span className="font-mono text-xs text-mathua-muted"> (provisório)</span>}
             </p>
           )}
           {plan.placement_course_id && (
-            <p className="font-mono text-xs text-mathua-secondary mt-1">Suggested course: {plan.placement_course_id}</p>
+            <p className="font-mono text-xs text-mathua-secondary mt-1">Curso sugerido: {plan.placement_course_id}</p>
           )}
           {estimates.length > 0 && (
             <p className="font-mono text-[11px] text-mathua-muted mt-2">
-              Estimated completion: {estimates.map(([xp, when]) => `${xp} XP → ${when}`).join(' · ')}
+              Previsão de conclusão: {estimates.map(([xp, when]) => `${xp} XP → ${when}`).join(' · ')}
             </p>
           )}
           <p className="font-mono text-[10px] text-mathua-muted mt-2">
-            Start here is the first gap on the prerequisite path to your goal. It can sit below the course you chose, because that course depends on it.
+            “Comece aqui” indica a primeira lacuna no caminho de pré-requisitos até o seu objetivo. Ele pode ficar abaixo do curso escolhido porque esse curso depende dele.
           </p>
           <p className="font-mono text-[10px] text-mathua-muted mt-2">
-            Measured for automaticity, no timeout. Slow answers count as gaps to refresh, not failures.
+            Avaliado por fluência, sem limite de tempo. Respostas lentas contam como pontos para reforçar, não como erros.
           </p>
           {plan.conditionally_completed && plan.conditionally_completed.length > 0 && (
             <p className="font-mono text-[10px] text-mathua-muted mt-1">
-              Provisional: {plan.conditionally_completed.length} topic{plan.conditionally_completed.length === 1 ? '' : 's'} assumed known, we fall back on struggle.
+              Provisório: {plan.conditionally_completed.length} {plan.conditionally_completed.length === 1 ? 'tópico considerado dominado' : 'tópicos considerados dominados'}; voltamos a ele se houver dificuldade.
             </p>
           )}
         </div>
@@ -61,7 +62,7 @@ export default function DiagnosticResults({ plan, onStartPractice }: Props) {
           </svg>
           <span className="absolute text-3xl font-mono font-light text-mathua-primary">{readinessPct}%</span>
         </div>
-        <p className="text-mathua-secondary text-sm mt-2">diagnostic test score {plan.total_tested > 0 && `(${plan.correct_count}/${plan.total_tested} correct)`}</p>
+        <p className="text-mathua-secondary text-sm mt-2">nota do diagnóstico {plan.total_tested > 0 && `(${plan.correct_count}/${plan.total_tested} acertos)`}</p>	
       </div>
 
       <div className="space-y-3 mb-8">
@@ -75,8 +76,9 @@ export default function DiagnosticResults({ plan, onStartPractice }: Props) {
           return (
             <div key={domain} className="border border-mathua-border bg-mathua-surface">
               <button type="button" onClick={() => setExpanded(isExpanded ? null : domain)} aria-expanded={isExpanded} className="w-full flex items-center justify-between p-3 text-left">
+{/* Translate per-domain diagnostic breakdown labels to pt-BR */}
                 <span className="font-mono text-xs text-mathua-primary">{label}</span>
-                <span className="font-mono text-[11px] text-mathua-muted">{weak.length} to review · {strong.length} strong</span>
+                <span className="font-mono text-[11px] text-mathua-muted">{weak.length} para revisar · {strong.length} {strong.length === 1 ? 'dominado' : 'dominados'}</span>
               </button>
               <div className="px-3 pb-2">
                 <div className="h-1.5 bg-mathua-code overflow-hidden">
@@ -87,7 +89,7 @@ export default function DiagnosticResults({ plan, onStartPractice }: Props) {
                 <div className="px-3 pb-3 border-t border-mathua-border mt-1 pt-2">
                   {weak.length > 0 && (
                     <div className="mb-2">
-                      <p className="font-mono text-[10px] uppercase text-mathua-red mb-1">Needs review</p>
+                      <p className="font-mono text-[10px] uppercase text-mathua-red mb-1">Precisa revisar</p>
                       <div className="flex flex-wrap gap-1.5">
                         {weak.map((c) => (
                           <Link key={c.id} href={`/learn?concept=${encodeURIComponent(c.id)}`} className="text-xs font-mono border border-mathua-border px-2 py-1 hover:border-mathua-blue hover:text-mathua-blue">
@@ -99,12 +101,12 @@ export default function DiagnosticResults({ plan, onStartPractice }: Props) {
                   )}
                   {strong.length > 0 && (
                     <div>
-                      <p className="font-mono text-[10px] uppercase text-mathua-green mb-1">Strong</p>
+                      <p className="font-mono text-[10px] uppercase text-mathua-green mb-1">Dominado</p>
                       <p className="font-mono text-xs text-mathua-secondary">{strong.join(', ')}</p>
                     </div>
                   )}
                 </div>
-              )}
+              )}	      
             </div>
           )
         })}
@@ -118,20 +120,21 @@ export default function DiagnosticResults({ plan, onStartPractice }: Props) {
                 href={`/learn?concept=${encodeURIComponent(firstWeak.id)}`}
                 className="inline-flex h-12 items-center border border-mathua-blue px-8 font-mono text-sm text-mathua-blue hover:bg-mathua-blue-faint"
               >
-                Learn {firstWeak.label} →
+{/* Translate diagnostic action links and buttons to pt-BR */}
+                Aprender {firstWeak.label} →
               </Link>
             )}
             {onStartPractice && (
               <button type="button" onClick={onStartPractice} className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue px-10 h-12 font-mono text-sm">
-                Start practicing →
+                Começar a praticar →
               </button>
             )}
           </div>
           <div className="mt-3">
             <Link href="/history" className="font-mono text-xs text-mathua-muted hover:text-mathua-primary">
-              Every question you&apos;ve answered →
+              Todas as questões que você respondeu →
             </Link>
-          </div>
+          </div>	      
         </div>
       )}
     </div>

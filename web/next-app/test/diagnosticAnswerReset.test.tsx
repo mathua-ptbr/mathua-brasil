@@ -92,7 +92,7 @@ describe('onboard diagnostic answer reset', () => {
 
   async function beginDiagnostic() {
     render(<OnboardPage />)
-    fireEvent.click(await screen.findByRole('button', { name: /Arithmetic/ }))
+    fireEvent.click(await screen.findByRole('button', { name: /Aritmética/ }))    
     fireEvent.click(screen.getByRole('button', { name: /Start diagnostic test/ }))
     fireEvent.click(await screen.findByRole('button', { name: /Begin diagnostic/ }))
     await screen.findByText('Q1 text')

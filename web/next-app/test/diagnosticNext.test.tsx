@@ -371,7 +371,7 @@ describe('onboard diagnostic flow', () => {
   // the flow on a path no learner could reach.
   async function beginDiagnostic() {
     render(<OnboardPage />)
-    fireEvent.click(await screen.findByRole('button', { name: /Arithmetic/ }))
+    fireEvent.click(await screen.findByRole('button', { name: /Aritmética/ }))
     fireEvent.click(screen.getByRole('button', { name: /Start diagnostic test/ }))
     fireEvent.click(await screen.findByRole('button', { name: /Begin diagnostic/ }))
     await screen.findByText('Q1 text')
@@ -410,7 +410,7 @@ describe('onboard diagnostic flow', () => {
       progress: PROG0,
     } as never)
     render(<OnboardPage />)
-    fireEvent.click(await screen.findByRole('button', { name: /Arithmetic/ }))
+    fireEvent.click(await screen.findByRole('button', { name: /Aritmética/ }))
     fireEvent.click(screen.getByRole('button', { name: /Start diagnostic test/ }))
     fireEvent.click(await screen.findByRole('button', { name: /Begin diagnostic/ }))
 
@@ -498,7 +498,7 @@ describe('onboard diagnostic flow', () => {
     typeAnswer(await findAnswerField(), '5')
     fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
 
-    expect(await screen.findByText(/Start here: Linear equations/)).toBeInTheDocument()
+    expect(await screen.findByText(/Comece aqui: Linear equations/)).toBeInTheDocument()
     expect(screen.queryByRole('alert')).toBeNull()
   })
 
