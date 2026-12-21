@@ -48,10 +48,11 @@ func DefaultAnswerFormat(gradingType string) AnswerFormat {
 		return AnswerFormat{Hint: "Type the exact answer", InputMode: "text"}
 	case "comparison":
 		return AnswerFormat{Hint: "Answer <, >, or =", InputMode: "text"}
+// Update ordering and tuple hints to specify Brazilian semicolon separators
 	case "ordering":
-		return AnswerFormat{Hint: "Answer in order, separated by commas", InputMode: "text"}
+		return AnswerFormat{Hint: "Answer in order, separated by semicolons (;)", InputMode: "text"}
 	case "tuple":
-		return AnswerFormat{Hint: "Separate values with commas in the order requested, e.g. 2, 3 or (2, 3)", InputMode: "text"}
+		return AnswerFormat{Hint: "Separate values with semicolons in the order requested, e.g. 2; 3 or (2; 3)", InputMode: "text"}		
 	case "complex":
 		return AnswerFormat{Hint: "Answer as a + bi", InputMode: "text"}
 	default:

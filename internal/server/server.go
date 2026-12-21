@@ -1153,12 +1153,13 @@ func (s *Server) handleGoalDiagnosticStart(w http.ResponseWriter, r *http.Reques
 		writeJSON(w, map[string]interface{}{"session_id": session.ID, "done": true, "progress": prog})
 		return
 	}
+// Format diagnostic start question for pt-BR display
 	writeJSON(w, s.withAnswerFormat(map[string]interface{}{
 		"session_id":   session.ID,
 		"student_id":   studentID,
 		"concept_id":   question.ConceptID,
 		"concept_name": question.ConceptName,
-		"question":     question.Question,
+		"question":     formatPTBRText(question.Question),
 		"grading_type": s.gradingTypeOf(question.ConceptID),
 		"progress":     prog,
 	}, question.ConceptID))
@@ -1354,9 +1355,10 @@ func (s *Server) handleGoalDiagnosticAnswer(w http.ResponseWriter, r *http.Reque
 		"correct":         correct,
 		"feedback":        explanation,
 		"concept_id":      cid,
-		"concept_name":    name,
-		"question":        nextProb.Question,
-		"grading_type":    s.gradingTypeOf(cid),
+// Format diagnostic skip next question for pt-BR display
+		"concept_name": name,
+		"question":     formatPTBRText(nextProb.Question),
+		"grading_type": s.gradingTypeOf(cid),		
 		"progress":        prog,
 		"retry_available": retryAvailable,
 	}, cid)
@@ -1521,8 +1523,8 @@ func (s *Server) handleGoalDiagnosticRetry(w http.ResponseWriter, r *http.Reques
 		"done":         false,
 		"concept_id":   cid,
 		"concept_name": name,
-		"question":     prob.Question,
-		"grading_type": s.gradingTypeOf(cid),
+		"question":     formatPTBRText(prob.Question),
+		"grading_type": s.gradingTypeOf(cid),	
 		"progress":     prog,
 	}, cid))
 }
@@ -1598,7 +1600,7 @@ func (s *Server) handleGoalDiagnosticResume(w http.ResponseWriter, r *http.Reque
 		"done":         false,
 		"concept_id":   cid,
 		"concept_name": name,
-		"question":     prob.Question,
+		"question":     formatPTBRText(prob.Question),
 		"grading_type": s.gradingTypeOf(cid),
 		"progress":     s.eng.DiagnosticProgress(session),
 	}, cid))
@@ -2195,7 +2197,7 @@ func (s *Server) handleLessonConcept(w http.ResponseWriter, r *http.Request) {
 				if src == "" {
 					src = "curated"
 				}
-				questions[i] = qInfo{Question: q.Question, Source: src, AnswerHint: qFormat.Hint, AnswerInputMode: qFormat.InputMode}
+				questions[i] = qInfo{Question: formatPTBRText(q.Question), Source: src, AnswerHint: qFormat.Hint, AnswerInputMode: qFormat.InputMode}				
 			}
 			qa := make(map[string]engine.Anchor, len(dbQs))
 			for _, q := range dbQs {
@@ -2276,7 +2278,8 @@ func (s *Server) handleLessonConcept(w http.ResponseWriter, r *http.Request) {
 		if p.KPOrdinal > 0 {
 			qOrdinal = p.KPOrdinal
 		}
-		questions[i] = qInfo{Question: p.Question, Source: "generator", AnswerHint: qFormat.Hint, AnswerInputMode: qFormat.InputMode, KPOrdinal: qOrdinal}
+// Format lab generated question preview and close handleLessonConcept properly
+		questions[i] = qInfo{Question: formatPTBRText(p.Question), Source: "generator", AnswerHint: qFormat.Hint, AnswerInputMode: qFormat.InputMode, KPOrdinal: qOrdinal}
 	}
 	writeJSON(w, map[string]interface{}{"questions": questions, "concept_id": conceptID})
 }
@@ -2749,12 +2752,13 @@ func (s *Server) handleReviewsSession(w http.ResponseWriter, r *http.Request) {
 		writeError(w, "failed to create review run", 500)
 		return
 	}
+// Format review session start question for pt-BR display
 	q, err := s.eng.NextReviewQuestion(sess.ID, studentID)
 	if err != nil {
 		writeError(w, "failed to get review question", 500)
 		return
 	}
-	writeJSON(w, startSessionRes{StudentID: studentID, SessionID: sess.ID, Question: q})
+	writeJSON(w, startSessionRes{StudentID: studentID, SessionID: sess.ID, Question: formatPTBRQuestion(q)})	
 }
 
 // POST /api/reviews/answer, submits a review answer and returns the next review question
@@ -2805,7 +2809,8 @@ func (s *Server) handleReviewsAnswer(w http.ResponseWriter, r *http.Request) {
 		// A failed next-question lookup is not a completed review. Do not
 		// finalize and do not tell the client it is done.
 		log.Printf("handleReviewsAnswer: NextReviewQuestion failed for session %s: %v (returning result without next question)", req.SessionID, err)
-		writeJSON(w, answerRes{Result: result, NextQuestion: nil, Done: false})
+// Format review answer result for pt-BR display on error path
+		writeJSON(w, answerRes{Result: formatPTBRAnswerResult(result, ""), NextQuestion: nil, Done: false})		
 		return
 	}
 	if next == nil {
@@ -2825,7 +2830,8 @@ func (s *Server) handleReviewsAnswer(w http.ResponseWriter, r *http.Request) {
 			}
 		}
 	}
-	writeJSON(w, answerRes{Result: result, NextQuestion: next, Done: next == nil})
+// Format review answer result and next question for pt-BR display
+	writeJSON(w, answerRes{Result: formatPTBRAnswerResult(result, ""), NextQuestion: formatPTBRQuestion(next), Done: next == nil})
 }
 
 // GET /api/courses
@@ -3355,11 +3361,12 @@ func (s *Server) handleStudyAnswer(w http.ResponseWriter, r *http.Request) {
 		_, _ = w.Write([]byte(res.ResponseJSON))
 		return
 	}
+// Format study answer feedback, explanation, and expected answer for pt-BR display
 	writeJSON(w, map[string]interface{}{
 		"correct":         res.Correct,
-		"feedback":        res.Feedback,
+		"feedback":        formatPTBRText(res.Feedback),
 		"diagnosis":       res.Diagnosis,
-		"explanation":     res.Explanation,
+		"explanation":     formatPTBRText(res.Explanation),
 		"new_status":      res.NewStatus,
 		"streak":          res.Streak,
 		"required_streak": res.RequiredStreak,
@@ -3368,7 +3375,7 @@ func (s *Server) handleStudyAnswer(w http.ResponseWriter, r *http.Request) {
 		"xp_note":         res.XPNote,
 		"xp_reason_code":  res.XPReasonCode,
 		"xp_source":       res.XPSource,
-		"expected_answer": res.ExpectedAnswer,
+		"expected_answer": formatPTBRAnswer(res.ExpectedAnswer, s.gradingTypeOf(req.ConceptID)),
 		"halted":          res.Halted,
 		"scaffold_active": res.ScaffoldActive,
 		"scaffold_step":   res.ScaffoldStep,
@@ -3505,6 +3512,7 @@ func (s *Server) handleSession(w http.ResponseWriter, r *http.Request) {
 	// name/student_id so visitors can take diagnostics and practice without an account.
 	studentID, _ := r.Context().Value(authStudentKey{}).(string)
 	if studentID != "" {
+// Restore NextQuestion call before formatting the authenticated start-session response
 		sess, err := s.repo.CreateSession(studentID)
 		if err != nil {
 			writeError(w, "failed to create session", 500)
@@ -3515,7 +3523,7 @@ func (s *Server) handleSession(w http.ResponseWriter, r *http.Request) {
 			writeError(w, "failed to get question", 500)
 			return
 		}
-		writeJSON(w, startSessionRes{StudentID: studentID, SessionID: sess.ID, Question: q})
+		writeJSON(w, startSessionRes{StudentID: studentID, SessionID: sess.ID, Question: formatPTBRQuestion(q)})		
 		return
 	}
 	// Unauthenticated / guest path
@@ -3550,7 +3558,7 @@ func (s *Server) handleSession(w http.ResponseWriter, r *http.Request) {
 		writeError(w, "failed to get question", 500)
 		return
 	}
-	writeJSON(w, startSessionRes{StudentID: sid, SessionID: sess.ID, Question: q})
+	writeJSON(w, startSessionRes{StudentID: sid, SessionID: sess.ID, Question: formatPTBRQuestion(q)})
 }
 
 // quizNotDueMessage is the stable answer when an identified learner asks for a
@@ -3610,11 +3618,12 @@ func (s *Server) writeQuizSessionStart(w http.ResponseWriter, sess *quiz.Session
 		name = c.Label
 	}
 	writeJSON(w, s.withAnswerFormat(map[string]interface{}{
+// Format quiz session start question for pt-BR display
 		"session_id":   sess.ID,
 		"student_id":   studentID,
 		"concept_id":   cid,
 		"concept_name": name,
-		"question":     prob.Question,
+		"question":     formatPTBRText(prob.Question),
 		"grading_type": s.gradingTypeOf(cid),
 		"done":         false,
 		// Closed-book response metadata: accommodated slow-answer threshold,
@@ -3686,9 +3695,10 @@ func (s *Server) timedQuizQuestion(item storage.TimedQuizItem) map[string]interf
 		"item_id":      item.ID,
 		"concept_id":   item.ConceptID,
 		"concept_name": s.timedQuizConceptName(item.ConceptID),
+// Format timed quiz served question for pt-BR display
 		"position":     item.Position,
-		"question":     item.Question,
-		"grading_type": item.GradingType,
+		"question":     formatPTBRText(item.Question),
+		"grading_type": item.GradingType,		
 		"served_at":    item.ServedAt.UnixMilli(),
 		"status":       item.Status,
 	}
@@ -3729,12 +3739,12 @@ func (s *Server) timedQuizResultPayload(run *storage.TimedQuizRun, items []stora
 			"concept_id":      item.ConceptID,
 			"concept_name":    s.timedQuizConceptName(item.ConceptID),
 			"position":        item.Position,
-			"question":        item.Question,
-			"expected_answer": item.ExpectedAnswer,
+			"question":        formatPTBRText(item.Question),
+			"expected_answer": formatPTBRAnswer(item.ExpectedAnswer, s.gradingTypeOf(item.ConceptID)),
 			"answer":          item.Answer,
 			"correct":         item.Correct,
 			"status":          item.Status,
-			"explanation":     item.Explanation,
+			"explanation":     formatPTBRText(item.Explanation),			
 			"xp_earned":       item.XPEarned,
 			"xp_adjustment":   item.XPAdjustment,
 			"xp_note":         item.XPNote,
@@ -3928,22 +3938,9 @@ func (s *Server) handleTimedQuizAnswer(w http.ResponseWriter, r *http.Request) {
 	// A retry of an accepted submission returns the same item result, even
 	// after the run completed or its deadline passed. A submission that is
 	// still being written is allowed through to finish its own claim.
+// Use item (in scope here) and format its explanation for pt-BR display
 	if item.SubmissionID == req.SubmissionID && (item.Status == timedquiz.ItemAnswered || item.Status == timedquiz.ItemSkipped) {
-		writeJSON(w, map[string]interface{}{
-			"run_id":         run.ID,
-			"item_id":        item.ID,
-			"concept_id":     item.ConceptID,
-			"concept_name":   s.timedQuizConceptName(item.ConceptID),
-			"correct":        item.Correct,
-			"feedback":       timedQuizFeedback(item.Correct),
-			"explanation":    item.Explanation,
-			"xp":             item.XPEarned,
-			"xp_adjustment":  item.XPAdjustment,
-			"xp_note":        item.XPNote,
-			"xp_reason_code": item.XPReasonCode,
-			"xp_source":      item.XPSource,
-			"completed":      run.Status == timedquiz.StatusCompleted,
-		})
+		writeJSON(w, map[string]interface{}{"run_id": run.ID, "item_id": item.ID, "concept_id": item.ConceptID, "concept_name": s.timedQuizConceptName(item.ConceptID), "correct": item.Correct, "feedback": timedQuizFeedback(item.Correct), "explanation": formatPTBRText(item.Explanation), "xp": item.XPEarned, "xp_adjustment": item.XPAdjustment, "xp_note": item.XPNote, "xp_reason_code": item.XPReasonCode, "xp_source": item.XPSource, "completed": run.Status == timedquiz.StatusCompleted})
 		return
 	}
 	if run.Status == timedquiz.StatusCompleted {
@@ -4062,8 +4059,9 @@ func (s *Server) handleTimedQuizAnswer(w http.ResponseWriter, r *http.Request) {
 		// already durable; otherwise this request must not pretend it wrote.
 		fresh, _ := store.GetTimedQuizItems(run.ID)
 		for i := range fresh {
+// Format the fresh[i] retry branch explanation for pt-BR display
 			if fresh[i].ID == item.ID && fresh[i].SubmissionID == req.SubmissionID {
-				writeJSON(w, map[string]interface{}{"run_id": run.ID, "item_id": item.ID, "concept_id": item.ConceptID, "concept_name": s.timedQuizConceptName(item.ConceptID), "correct": fresh[i].Correct, "feedback": timedQuizFeedback(fresh[i].Correct), "explanation": fresh[i].Explanation, "xp": fresh[i].XPEarned, "xp_adjustment": fresh[i].XPAdjustment, "xp_note": fresh[i].XPNote, "xp_reason_code": fresh[i].XPReasonCode, "xp_source": fresh[i].XPSource, "completed": run.Status == timedquiz.StatusCompleted})
+				writeJSON(w, map[string]interface{}{"run_id": run.ID, "item_id": item.ID, "concept_id": item.ConceptID, "concept_name": s.timedQuizConceptName(item.ConceptID), "correct": fresh[i].Correct, "feedback": timedQuizFeedback(fresh[i].Correct), "explanation": formatPTBRText(fresh[i].Explanation), "xp": fresh[i].XPEarned, "xp_adjustment": fresh[i].XPAdjustment, "xp_note": fresh[i].XPNote, "xp_reason_code": fresh[i].XPReasonCode, "xp_source": fresh[i].XPSource, "completed": run.Status == timedquiz.StatusCompleted})
 				return
 			}
 		}
@@ -4077,9 +4075,10 @@ func (s *Server) handleTimedQuizAnswer(w http.ResponseWriter, r *http.Request) {
 		"concept_id":     item.ConceptID,
 		"concept_name":   s.timedQuizConceptName(item.ConceptID),
 		"correct":        res.Correct,
-		"feedback":       res.Feedback,
-		"explanation":    res.Explanation,
-		"xp":             res.XP,
+// Format timed quiz feedback and explanation for pt-BR display
+		"feedback":       formatPTBRText(res.Feedback),
+		"explanation":    formatPTBRText(res.Explanation),
+		"xp":             res.XP,		
 		"xp_adjustment":  res.XPAdjustment,
 		"xp_note":        res.XPNote,
 		"xp_reason_code": res.XPReasonCode,
@@ -4641,8 +4640,8 @@ func (s *Server) handleQuizAnswer(w http.ResponseWriter, r *http.Request) {
 		"remedial":           remedial,
 		"concept_id":         cid,
 		"concept_name":       name2,
-		"question":           prob.Question,
-		"grading_type":       s.gradingTypeOf(cid),
+		"question":           formatPTBRText(prob.Question),
+		"grading_type":       s.gradingTypeOf(cid),		
 		"closed_book":        true,
 		"time_limit_seconds": s.eng.TimeLimitFor(studentID, cid),
 		"questions_total":    len(sess.Order),
