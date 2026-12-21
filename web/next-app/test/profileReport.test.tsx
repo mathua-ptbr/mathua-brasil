@@ -64,7 +64,7 @@ describe('/profile shows the report', () => {
 
   it('shows the activity heatmap', async () => {
     render(<ProfilePage />)
-    expect(await screen.findByRole('region', { name: 'Activity' })).toBeTruthy()
+    expect(await screen.findByRole('region', { name: 'Atividade' })).toBeTruthy()
   })
 
   // Per-domain progress moved to /domains. It sat here as a 15-row table of subject
@@ -72,15 +72,15 @@ describe('/profile shows the report', () => {
   // hardcoded domain list omitted precalculus and machine_learning, 50 concepts invisible.
   it('does not carry the per-domain table, which is its own page now', async () => {
     render(<ProfilePage />)
-    await screen.findByRole('region', { name: 'Activity' })
+    await screen.findByRole('region', { name: 'Atividade' })
     expect(screen.queryByRole('region', { name: 'By domain' })).toBeNull()
     expect(screen.queryByText('Domain Progress')).toBeNull()
   })
 
   it('shows the learner their own accuracy, and no cohort figures', async () => {
     render(<ProfilePage />)
-    const doing = await screen.findByRole('region', { name: 'How you are doing' })
-    expect(doing.textContent).toMatch(/First-pass/)
+    const doing = await screen.findByRole('region', { name: 'Como você está indo' })
+    expect(doing.textContent).toMatch(/1ª tentativa/)
     // total_students and retention_rate are other learners' numbers; they live
     // on /docs/efficacy, never on someone's own page.
     expect(doing.textContent).not.toMatch(/returning/)
@@ -117,22 +117,22 @@ describe('/profile shows the report', () => {
     // Activity is the second thing on the page. It moved up from below the tasks and the
     // alerts so the learner's own rhythm is the first thing after the header.
     render(<ProfilePage />)
-    await screen.findByRole('region', { name: 'Activity' })
+    await screen.findByRole('region', { name: 'Atividade' })
     const regions = screen.getAllByRole('region').map(r => r.getAttribute('aria-label') ?? '')
-    expect(regions.indexOf('Activity')).toBe(regions.indexOf('Onde você está') + 1)
-    expect(regions.indexOf('Activity')).toBeLessThan(regions.indexOf('Your learning'))    
+    expect(regions.indexOf('Atividade')).toBe(regions.indexOf('Onde você está') + 1)
+    expect(regions.indexOf('Atividade')).toBeLessThan(regions.indexOf('Your learning'))    
   })
   it('orders Activity ahead of the rest of the report', async () => {
     render(<ProfilePage />)
     const order = (await screen.findAllByRole('region'))
       .map(r => r.getAttribute('aria-label') ?? '')
-      .filter(n => ['Activity', 'How you are doing'].includes(n))
-    expect(order).toEqual(['Activity', 'How you are doing'])
+      .filter(n => ['Atividade', 'Como você está indo'].includes(n))
+    expect(order).toEqual(['Atividade', 'Como você está indo'])
   })
 
   it('does not send the learner to a separate progress page', async () => {
     render(<ProfilePage />)
-    await screen.findByRole('region', { name: 'Activity' })
+    await screen.findByRole('region', { name: 'Atividade' })
     // Scoped to the page body: the sidebar is site chrome, and its Progress
     // entry is a separate change. What matters here is that the report's own
     // content does not point somewhere else.
@@ -146,9 +146,9 @@ describe('/profile shows the report', () => {
   it('shows a guest the heatmap and the domains, but not accuracy it has no data for', async () => {
     vi.mocked(getUserInfo).mockReturnValue(null)
     render(<ProfilePage />)
-    expect(await screen.findByRole('region', { name: 'Activity' })).toBeTruthy()
+    expect(await screen.findByRole('region', { name: 'Atividade' })).toBeTruthy()
     expect(screen.queryByRole('region', { name: 'By domain' })).toBeNull()
-    expect(screen.queryByRole('region', { name: 'How you are doing' })).toBeNull()
+    expect(screen.queryByRole('region', { name: 'Como você está indo' })).toBeNull()
   })
 
   it('offers the due mastery check as the primary action', async () => {
@@ -158,9 +158,9 @@ describe('/profile shows the report', () => {
       quiz_active: false,
     } as never)
     render(<ProfilePage />)
-    const link = await screen.findByRole('link', { name: /Start mastery check/ })
+    const link = await screen.findByRole('link', { name: /Iniciar verificação de domínio/ })
     expect(link.getAttribute('href')).toBe('/goals?quiz=1')
-    expect(screen.getByText('Mastery check recommended')).toBeTruthy()
+    expect(screen.getByText('Verificação de domínio recomendada')).toBeTruthy()
   })
 
   it('resumes an active mastery check instead of starting another', async () => {
@@ -170,10 +170,10 @@ describe('/profile shows the report', () => {
       quiz_active: true,
     } as never)
     render(<ProfilePage />)
-    const link = await screen.findByRole('link', { name: /Resume mastery check/ })
+    const link = await screen.findByRole('link', { name: /Retomar verificação de domínio/ })
     expect(link.getAttribute('href')).toBe('/goals?quiz=1')
-    expect(screen.getByText('Mastery check in progress')).toBeTruthy()
-    expect(screen.queryByRole('link', { name: /Start mastery check/ })).toBeNull()
+    expect(screen.getByText('Verificação de domínio em andamento')).toBeTruthy()
+    expect(screen.queryByRole('link', { name: /Iniciar verificação de domínio/ })).toBeNull()
   })
 
   it('does not advertise a mastery check the server says is not due', async () => {
@@ -183,10 +183,10 @@ describe('/profile shows the report', () => {
       quiz_active: false,
     } as never)
     render(<ProfilePage />)
-    await screen.findByRole('region', { name: 'Activity' })
-    expect(screen.queryByText('Mastery check recommended')).toBeNull()
-    expect(screen.queryByText('Mastery check in progress')).toBeNull()
-    expect(screen.queryByRole('link', { name: /Start mastery check/ })).toBeNull()
-    expect(screen.queryByRole('link', { name: /Resume mastery check/ })).toBeNull()
+    await screen.findByRole('region', { name: 'Atividade' })
+    expect(screen.queryByText('Verificação de domínio recomendada')).toBeNull()
+    expect(screen.queryByText('Verificação de domínio em andamento')).toBeNull()
+    expect(screen.queryByRole('link', { name: /Iniciar verificação de domínio/ })).toBeNull()
+    expect(screen.queryByRole('link', { name: /Retomar verificação de domínio/ })).toBeNull()
   })
 })

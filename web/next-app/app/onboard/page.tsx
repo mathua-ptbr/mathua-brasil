@@ -290,7 +290,7 @@ export default function OnboardPage() {
     try {
       const res = await startGoalDiagnostic(ids)
       if (res.done) {
-        toast.error('No diagnostic questions are available for the selected areas. Try selecting more domains.')
+        toast.error('Nenhuma questão de diagnóstico está disponível para as áreas selecionadas. Tente selecionar mais domínios.')
         return
       }
       setDemo(false)
@@ -302,7 +302,7 @@ export default function OnboardPage() {
         setNeedsName(true)
         return
       }
-      toast.error("Something went wrong, but we're working on it.")
+      toast.error('Algo deu errado, mas já estamos resolvendo.')
     } finally {
       setLoading(false)
     }
@@ -316,7 +316,7 @@ export default function OnboardPage() {
     try {
       const res = await startGoalDiagnosticName(name, ids, ensureGuestId() ?? undefined)
       if (res.done) {
-        toast.error('No diagnostic questions are available for the selected areas. Try selecting more domains.')
+        toast.error('Nenhuma questão de diagnóstico está disponível para as áreas selecionadas. Tente selecionar mais domínios.')
         return
       }
       setDemo(true)
@@ -324,7 +324,7 @@ export default function OnboardPage() {
       setStoredDemo(true)
       beginSession(res)
     } catch {
-      toast.error("Something went wrong, but we're working on it.")
+      toast.error('Algo deu errado, mas já estamos resolvendo.')
     } finally {
       setLoading(false)
     }
@@ -341,7 +341,7 @@ export default function OnboardPage() {
         clearStoredSession()
         setHasPaused(false)
         setStep('welcome')
-        toast.error('That diagnostic already finished, start a fresh one below.')
+        toast.error('Esse diagnóstico já foi finalizado; inicie um novo abaixo.')
         setLoading(false)
         return
       }
@@ -370,7 +370,7 @@ export default function OnboardPage() {
       clearStoredSession()
       setHasPaused(false)
       setStep('welcome')
-      toast.error('Could not resume, that session expired. Start a fresh diagnostic.')
+      toast.error('Não foi possível retomar: essa sessão expirou. Inicie um novo diagnóstico.')
     } finally {
       setLoading(false)
     }
@@ -408,7 +408,7 @@ export default function OnboardPage() {
       // is a broken response. Throwing reaches the error block, which offers a
       // retry, instead of staging '' and leaving Next looking inert.
       if (!data.question) {
-        throw new Error('The diagnostic returned no next question. Try again.')
+        throw new Error('O diagnóstico não retornou a próxima questão. Tente novamente.')
       }
 
       if (dontKnow) {
@@ -419,7 +419,7 @@ export default function OnboardPage() {
         return
       }
 
-      const feedback = data.feedback || (correct ? 'Correct!' : 'Not quite.')
+      const feedback = data.feedback || (correct ? 'Correto!' : 'Quase lá.')
       setAccuracy(prev => ({ correct: prev.correct + (correct ? 1 : 0), total: prev.total + 1 }))
       setLastResult({ correct, feedback })
       setRetryAvailable(data.retry_available === true)
@@ -457,7 +457,7 @@ export default function OnboardPage() {
           // offers the restart, which is the only honest option left.
         }
       }
-      setSubmitError(toSubmitError(e, 'Failed to submit answer.'))
+      setSubmitError(toSubmitError(e, 'Não foi possível enviar a resposta.'))
       setLoading(false)
     }
   }
@@ -471,7 +471,7 @@ export default function OnboardPage() {
       clearStoredSession()
       setHasPaused(false)
     } catch (e) {
-      setPlanError(getErrorMessage(e) || 'Could not generate plan.')
+      setPlanError(getErrorMessage(e) || 'Não foi possível gerar o plano.')
     } finally {
       setLoading(false)
     }
@@ -508,7 +508,7 @@ export default function OnboardPage() {
       setLastResult(null)
       setAnswerInput('')
     } catch (e) {
-      setSubmitError(toSubmitError(e, 'Failed to retry question.'))
+      setSubmitError(toSubmitError(e, 'Não foi possível tentar a questão novamente.'))
     } finally {
       setLoading(false)
     }
@@ -523,7 +523,7 @@ export default function OnboardPage() {
       setSkipCount(c => c + 1)
       if (data.done) {
         setFinished(true)
-        setLastResult({ correct: false, feedback: 'Skipped, no evidence recorded.' })
+        setLastResult({ correct: false, feedback: 'Pulada, nenhum dado registrado.' })
         setTimeout(() => {
           void fetchPlan()
         }, 800)
@@ -531,7 +531,7 @@ export default function OnboardPage() {
       }
       applyQuestion(data.question || '', data.concept_id || '', data.concept_name || '', formatForQuestion(data))
     } catch (e) {
-      setSubmitError(toSubmitError(e, 'Failed to skip question.'))
+      setSubmitError(toSubmitError(e, 'Não foi possível pular a questão.'))
     } finally {
       setLoading(false)
     }

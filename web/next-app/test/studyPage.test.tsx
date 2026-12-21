@@ -78,12 +78,12 @@ describe('/study reference route', () => {
     // The material is not gated by eligibility: the worked example renders.
     expect(await screen.findByText(/Factor out the GCF/)).toBeTruthy()
     // The header names the surface and the subject.
-    expect(screen.getByText(/Reference · Algebra/)).toBeTruthy()
+    expect(screen.getByText(/Referência · Álgebra/)).toBeTruthy()    
   })
 
   it('lists both actual prerequisites under Depends on, each openable', async () => {
     render(<StudyPage />)
-    const depends = await screen.findByRole('region', { name: 'Depends on' })
+    const depends = await screen.findByRole('region', { name: 'Depende de' })    
     await waitFor(() => expect(within(depends).getAllByRole('link')).toHaveLength(2))
     const hrefs = within(depends).getAllByRole('link').map((l) => l.getAttribute('href') ?? '')
     expect(hrefs.some((h) => h.includes('/study?concept=alg.factor.gcf'))).toBe(true)
@@ -92,7 +92,7 @@ describe('/study reference route', () => {
 
   it('lists real dependents under Unlocks', async () => {
     render(<StudyPage />)
-    const unlocks = await screen.findByRole('region', { name: 'Unlocks' })
+    const unlocks = await screen.findByRole('region', { name: 'Desbloqueia' })
     // alg.factor.ac_method lists alg.factor.trinomial as a prerequisite.
     const hrefs = within(unlocks).getAllByRole('link').map((l) => l.getAttribute('href') ?? '')
     expect(hrefs.some((h) => h.includes('/study?concept=alg.factor.ac_method'))).toBe(true)
@@ -105,8 +105,8 @@ describe('/study reference route', () => {
       eligible: true, state: 'unlocked', prerequisites: [],
     })
     render(<StudyPage />)
-    expect(await screen.findByText('No prerequisites listed')).toBeTruthy()
-    expect(screen.getByText('No dependent concepts listed')).toBeTruthy()
+    expect(await screen.findByText('Nenhum pré-requisito listado')).toBeTruthy()
+    expect(screen.getByText('Nenhum conceito dependente listado')).toBeTruthy()
   })
 
   it('forwards to /learn when there is no concept to show', async () => {
@@ -122,14 +122,14 @@ describe('/study reference route', () => {
       prerequisites: [],
     })
     render(<StudyPage />)
-    const practise = await screen.findByRole('link', { name: /Practise this concept/ })
+    const practise = await screen.findByRole('link', { name: /Praticar este conceito/ })
     const href = practise.getAttribute('href') ?? ''
     // Entering the normal learning loop, not a parallel practice engine.
     expect(href).toContain('/learn?concept=alg.factor.trinomial')
     // The original target survives for the return.
     expect(href).toContain(`return=${encodeURIComponent('/learn?concept=alg.factor.ac_method')}`)
     // And a way back is offered.
-    const backLinks = await screen.findAllByRole('link', { name: /Back to Factor trinomials/ })
+    const backLinks = await screen.findAllByRole('link', { name: /Voltar para Factor trinomials/ })
     expect(backLinks.length).toBeGreaterThan(0)
     expect(backLinks[0].getAttribute('href')).toBe('/learn?concept=alg.factor.ac_method')
   })
@@ -140,7 +140,7 @@ describe('/study reference route', () => {
       prerequisites: [],
     })
     render(<StudyPage />)
-    const practise = await screen.findByRole('link', { name: /Practise this concept/ })
+    const practise = await screen.findByRole('link', { name: /Praticar este conceito/ })
     expect(practise.getAttribute('href')).toBe('/review')
   })
 
@@ -150,7 +150,7 @@ describe('/study reference route', () => {
     render(<StudyPage />)
     expect(await screen.findByText(/Detailed study material is not available/)).toBeTruthy()
     // The gap is not a dead end: prerequisites and practice are still offered.
-    expect(screen.getByRole('link', { name: 'Explore prerequisites' })).toBeTruthy()
-    expect(screen.getAllByRole('link', { name: /Practise this concept/ }).length).toBeGreaterThan(0)
+    expect(screen.getByRole('link', { name: 'Explorar pré-requisitos' })).toBeTruthy()
+    expect(screen.getAllByRole('link', { name: /Praticar este conceito/ }).length).toBeGreaterThan(0)    
   })
 })

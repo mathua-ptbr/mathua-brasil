@@ -33,17 +33,17 @@ import { DOMAIN_ORDER, domainLabel } from '../../lib/graphDomains'
 function stateLabel(state: string): string {
   switch (state) {
     case 'mastered':
-      return 'Mastered'
+      return 'Dominado'
     case 'due_for_review':
-      return 'Due for review'
+      return 'Revisão pendente'
     case 'in_progress':
-      return 'In progress'
+      return 'Em andamento'
     case 'unlocked':
-      return 'Available'
+      return 'Disponível'
     case 'upcoming':
-      return 'Upcoming'
+      return 'Em breve'
     case 'locked':
-      return 'Locked'
+      return 'Bloqueado'
     default:
       return state
   }
@@ -80,7 +80,7 @@ export default function DomainsPage() {
       .then(setDomains)
       .catch(() => {
         setDomains([])
-        setError("Couldn't load the curriculum.")
+        setError('Não foi possível carregar o currículo.')
       })
   }, [])
 
@@ -97,8 +97,6 @@ export default function DomainsPage() {
       const d = byId.get(id)
       if (d) out.push(d)
     }
-    // Any domain the corpus grows that DOMAIN_ORDER does not yet name still
-    // appears, rather than silently vanishing from the picker.
     return out
   }, [domains])
 
@@ -115,8 +113,8 @@ export default function DomainsPage() {
     try {
       setDetail(await getCurriculumDomain(id))
     } catch {
-      setError("Couldn't load domain details.")
-    } finally {
+      setError('Não foi possível carregar os detalhes do domínio.')
+    } finally {      
       setDetailLoading(false)
     }
   }, [])
@@ -147,8 +145,8 @@ export default function DomainsPage() {
         setDlgError('')
       }
     } catch {
-      setError("Couldn't start this topic.")
-    } finally {
+      setError('Não foi possível iniciar este tópico.')
+    } finally {      
       setBusy(null)
     }
   }
@@ -176,8 +174,8 @@ export default function DomainsPage() {
     } catch {
       if (seqRef.current !== seq) return
       setDlgStatus('error')
-      setDlgError("Couldn't load this topic's prerequisites.")
-    } finally {
+      setDlgError('Não foi possível carregar os pré-requisitos deste tópico.')
+    } finally {      
       if (seqRef.current === seq) setBusy(null)
     }
   }
@@ -201,7 +199,7 @@ export default function DomainsPage() {
   if (!mounted || domains === null) {
     return (
       <AppShell>
-        <Loading label="Loading curriculum" full />
+        <Loading label="Carregando currículo" full />
         <Footer />
       </AppShell>
     )
@@ -214,10 +212,10 @@ export default function DomainsPage() {
       <main className="mx-auto w-full max-w-[820px] min-w-0 px-4 sm:px-6 py-8 sm:py-12 overflow-x-hidden">
         {selected === null ? (
           <>
-            <SectionHeader label="Curriculum" title="Choose what to learn" />
+            <SectionHeader label="Currículo" title="Escolha o que aprender" />
             <p className="font-mono text-[11px] text-mathua-secondary mb-6">
-              Browse a domain and pick a topic. Eligibility is checked by Mathua; you cannot
-              start a topic whose prerequisites are unmet.
+              Navegue por um domínio e escolha um tópico. A elegibilidade é verificada pelo Mathua;
+              você não pode iniciar um tópico cujos pré-requisitos não foram cumpridos.
             </p>
 
             {error && (
@@ -230,10 +228,11 @@ export default function DomainsPage() {
                   onClick={loadDomains}
                   className="font-mono text-xs text-mathua-primary border border-mathua-border px-3 py-1 hover:bg-mathua-blue-faint transition-colors"
                 >
-                  Retry loading curriculum
+                  Tentar carregar o currículo novamente
                 </button>
               </div>
             )}
+
 
             <ul className="border border-mathua-border divide-y divide-mathua-border bg-mathua-surface">
               {ordered.map((d, i) => {
@@ -249,7 +248,7 @@ export default function DomainsPage() {
                   <Fragment key={d.id}>
                     {startsCalculus && (
                       <li className="px-4 py-2 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-                        Calculus
+                        Cálculo
                       </li>
                     )}
                     <li>
@@ -263,7 +262,7 @@ export default function DomainsPage() {
                             {domainLabel(d.id)}
                           </span>
                           <span className="shrink-0 font-mono text-[11px] text-mathua-secondary">
-                            {available(d)} / {d.conceptCount} concepts available
+                            {available(d)} / {d.conceptCount} conceitos disponíveis
                           </span>
                         </span>
                       </button>
@@ -280,19 +279,19 @@ export default function DomainsPage() {
               onClick={() => { setSelected(null); setDetail(null); setDialog(null); setError('') }}
               className="font-mono text-xs text-mathua-secondary hover:text-mathua-blue"
             >
-              ← Domains
+              ← Domínios
             </button>
             <div className="mt-4">
               <SectionHeader
-                label="Curriculum"
+                label="Currículo"
                 title={selectedRow ? domainLabel(selectedRow.id) : selected}
               />
             </div>
 
             {selectedRow && (
               <p className="font-mono text-[11px] text-mathua-secondary mb-6">
-                Your progress: {available(selectedRow)} / {selectedRow.conceptCount} concepts available
-                {selectedRow.masteredCount > 0 && ` · ${selectedRow.masteredCount} mastered`}
+                Seu progresso: {available(selectedRow)} / {selectedRow.conceptCount} conceitos disponíveis
+                {selectedRow.masteredCount > 0 && ` · ${selectedRow.masteredCount} dominado${selectedRow.masteredCount === 1 ? '' : 's'}`}
               </p>
             )}
 
@@ -306,17 +305,17 @@ export default function DomainsPage() {
                   onClick={() => void openDomain(selected)}
                   className="font-mono text-xs text-mathua-primary border border-mathua-border px-3 py-1 hover:bg-mathua-blue-faint transition-colors"
                 >
-                  Retry loading domain
+                  Tentar carregar o domínio novamente
                 </button>
               </div>
             )}
 
-            {detailLoading && <p className="font-mono text-xs text-mathua-muted">Loading topics…</p>}
+            {detailLoading && <p className="font-mono text-xs text-mathua-muted">Carregando tópicos…</p>}
 
             {!detailLoading && detail && detail.topics.length === 0 && (
               <p className="font-mono text-xs text-mathua-secondary">
-                No topics are currently available here. Your prerequisite path will unlock
-                topics as you demonstrate mastery.
+                Nenhum tópico está disponível aqui no momento. Seu caminho de pré-requisitos vai
+                desbloquear tópicos à medida que você demonstrar domínio.
               </p>
             )}
 
@@ -326,10 +325,12 @@ export default function DomainsPage() {
                   ['unlocked', 'in_progress', 'mastered', 'due_for_review'].includes(t.state),
                 ) && (
                   <p className="mb-4 border border-mathua-border bg-mathua-surface p-3 font-mono text-[11px] text-mathua-secondary">
-                    No topics are currently available here. Your prerequisite path will unlock
-                    topics as you demonstrate mastery.
+                    Nenhum tópico está disponível aqui no momento. Seu caminho de pré-requisitos vai
+                    desbloquear tópicos à medida que você demonstrar domínio.
                   </p>
                 )}
+
+
                 <ul className="border border-mathua-border divide-y divide-mathua-border bg-mathua-surface">
                   {detail.topics.map((topic) => {
                   const learnable = topic.state === 'unlocked' || topic.state === 'in_progress'
@@ -346,6 +347,7 @@ export default function DomainsPage() {
                             {stateLabel(topic.state)}
                           </div>
                         </div>
+{/* Translate topic row action labels to pt-BR */}
                         {learnable && (
                           <button
                             type="button"
@@ -353,7 +355,7 @@ export default function DomainsPage() {
                             onClick={() => void chooseTopic(topic)}
                             className="w-full sm:w-auto shrink-0 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 py-2 font-mono text-[11px] min-h-[36px] inline-flex items-center justify-center disabled:opacity-60"
                           >
-                            {busy === topic.conceptId ? 'Checking…' : 'Learn'}
+                            {busy === topic.conceptId ? 'Verificando…' : 'Aprender'}
                           </button>
                         )}
                         {review && (
@@ -361,7 +363,7 @@ export default function DomainsPage() {
                             href="/review"
                             className="w-full sm:w-auto shrink-0 border border-mathua-blue bg-mathua-blue-faint text-mathua-blue hover:bg-mathua-blue hover:text-mathua-bg px-4 py-2 font-mono text-[11px] min-h-[36px] inline-flex items-center justify-center"
                           >
-                            Review
+                            Revisar
                           </Link>
                         )}
                         {!learnable && !review && (
@@ -370,9 +372,9 @@ export default function DomainsPage() {
                             onClick={(e) => void explainTopic(topic, e.currentTarget)}
                             className="w-full sm:w-auto shrink-0 border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue px-4 py-2 font-mono text-[11px] min-h-[36px] inline-flex items-center justify-center"
                           >
-                            View prerequisite path
+                            Ver caminho de pré-requisitos
                           </button>
-                        )}
+                        )}			
                       </div>
                     </li>
                   )

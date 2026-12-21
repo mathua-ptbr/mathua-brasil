@@ -206,7 +206,7 @@ export default function ProfilePage() {
           if (!scoresRes) {
             // 401 or fetch failure, token likely expired (JWT_SECRET rotated) or network.
             // Keep guest-like state so page doesn't hang on "Loading scores…"
-            setError('Session expired or scores unavailable, please sign in again')
+            setError('Sessão expirada ou pontuações indisponíveis, entre novamente')
           }
           setScores(scoresRes as Scores | null)
           setActivity(activityRes)
@@ -263,7 +263,7 @@ export default function ProfilePage() {
           setWeaknesses(null)
         }
       } catch {
-        if (alive && info) setError('Failed to load profile data')
+        if (alive && info) setError('Não foi possível carregar os dados do perfil')
       } finally {
         if (alive) setLoading(false)
       }
@@ -311,21 +311,21 @@ export default function ProfilePage() {
 
   if (!user) {
     return (
-      <ProfileShell name="Guest" studentId={getGuestId() || 'guest'} showFriends={friendsEnabled}>
+      <ProfileShell name="Convidado" studentId={getGuestId() || 'guest'} showFriends={friendsEnabled}>
           <div id="profile-main" className="mx-auto w-full max-w-[820px] min-w-0 px-4 sm:px-6 py-8 sm:py-12 overflow-x-hidden">
           <div className="border border-mathua-border p-6 text-center bg-mathua-surface min-w-0">
-            <h2 className="font-serif text-[1.2rem] text-mathua-primary mb-2">Welcome to your profile</h2>
-            <p className="font-mono text-xs text-mathua-secondary mb-4">Sign in to track XP, streaks and mastery. Your activity heatmap will appear here once you start practicing.</p>
+            <h2 className="font-serif text-[1.2rem] text-mathua-primary mb-2">Bem-vindo ao seu perfil</h2>
+            <p className="font-mono text-xs text-mathua-secondary mb-4">Entre para acompanhar XP, ofensiva e domínio. Seu mapa de atividades aparecerá aqui assim que você começar a praticar.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 justify-center">
-              <Link href="/login" className="w-full sm:w-auto border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap">Sign in</Link>
-              <Link href="/onboard" className="w-full sm:w-auto border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap">Start diagnostic test →</Link>
-              <Link href="/learn" className="w-full sm:w-auto border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap">Try as guest →</Link>
+              <Link href="/login" className="w-full sm:w-auto border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap">Entrar</Link>
+              <Link href="/onboard" className="w-full sm:w-auto border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap">Iniciar teste diagnóstico →</Link>
+              <Link href="/learn" className="w-full sm:w-auto border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap">Testar como convidado →</Link>
             </div>
           </div>
 
-          <section id="activity" aria-label="Activity" className="mt-6 min-w-0 scroll-mt-28">
+          <section id="activity" aria-label="Atividade" className="mt-6 min-w-0 scroll-mt-28">
             <h2 className="mb-3 font-mono text-[11px] uppercase tracking-wider text-mathua-muted">
-              Activity
+              Atividade
             </h2>
             <div className="w-full max-w-full min-w-0 overflow-hidden">
               <ActivityHeatmap data={activity} />
@@ -347,8 +347,8 @@ export default function ProfilePage() {
             <div style={{ fontFamily: monoFont, fontSize: 13, color: 'var(--text-muted)', textAlign: 'center' }}>
               {error}
               <div className="mt-4 flex gap-3 justify-center">
-                <Link href="/login" className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center">Sign in</Link>
-                <button type="button" onClick={() => window.location.reload()} className="border border-mathua-border text-mathua-secondary px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center">Retry</button>
+                <Link href="/login" className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center">Entrar</Link>
+                <button type="button" onClick={() => window.location.reload()} className="border border-mathua-border text-mathua-secondary px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center">Tentar novamente</button>
               </div>
             </div>
           </div>
@@ -359,7 +359,7 @@ export default function ProfilePage() {
       <ProfileShell name={user.name} studentId={user.student_id} isAdmin={isStaffRole(user.role)} showFriends={friendsEnabled}>
         <div className="mx-auto px-4 sm:px-6 py-20 overflow-x-hidden min-w-0">
           <div style={{ fontFamily: monoFont, fontSize: 13, color: 'var(--text-muted)', textAlign: 'center' }}>
-            Loading scores…
+            Carregando pontuações…
           </div>
         </div>
       </ProfileShell>
@@ -380,7 +380,7 @@ export default function ProfilePage() {
       showFriends={friendsEnabled}
     >
         <a href="#profile-main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-mathua-surface focus:px-4 focus:py-2 focus:font-mono focus:text-xs focus:text-mathua-blue">
-          Skip to profile content
+          Pular para o conteúdo do perfil
         </a>
         <div id="profile-main" className="mx-auto w-full max-w-[820px] min-w-0 px-4 sm:px-6 py-8 sm:py-12 overflow-x-hidden">
           <div className="min-w-0">
@@ -401,17 +401,17 @@ export default function ProfilePage() {
             <>
               {(isNew && placementCompleted === false) && (
                 <Link href="/onboard" className="text-mathua-blue hover:text-mathua-blue-hover">
-                  New here? Take the diagnostic →
+                  Novo por aqui? Faça o diagnóstico →
                 </Link>
               )}
               <Link href="/plan" className="text-mathua-blue hover:text-mathua-blue-hover">
-                Plan your learning →
+                Planejar seu aprendizado →
               </Link>
               {/* /how-it-works was reachable only from the landing-page header and a line on the
                   docs index, so once a learner was inside the app there was no path to the page
                   that explains the numbers on this one. It belongs here, next to Plan. */}
               <Link href="/how-it-works" className="text-mathua-blue hover:text-mathua-blue-hover">
-                How Mathua works →
+                Como o Mathua funciona →
               </Link>
               {effScores && !isLoggedIn() && (
                 <DailyGoalControl
@@ -430,9 +430,9 @@ export default function ProfilePage() {
         />
 
         {/* Activity is the second thing on the page. */}
-        <section id="activity" aria-label="Activity" className="mt-6 min-w-0 scroll-mt-28">
+        <section id="activity" aria-label="Atividade" className="mt-6 min-w-0 scroll-mt-28">
           <h2 className="mb-3 font-mono text-[11px] uppercase tracking-wider text-mathua-muted">
-            Activity
+            Atividade
           </h2>
           <div className="w-full max-w-full min-w-0 overflow-hidden">
             <ActivityHeatmap data={activity} />
@@ -449,11 +449,11 @@ export default function ProfilePage() {
                 aria-hidden="true"
               />
               <span className="min-w-0 break-words [overflow-wrap:anywhere] leading-snug">
-                Paused until {scores.paused_until}: due reviews are hidden
+                Pausado até {scores.paused_until}: revisões pendentes estão ocultas
               </span>
             </p>
             <Link href="/settings" className="w-full sm:w-auto sm:shrink-0 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap">
-              Resume
+              Retomar
             </Link>
           </div>
         )}
@@ -474,11 +474,11 @@ export default function ProfilePage() {
                 aria-hidden="true"
               />
               <span className="min-w-0 break-words [overflow-wrap:anywhere] leading-snug">
-                {dueReviews} concept{dueReviews !== 1 ? 's' : ''} due for review
+                {dueReviews} conceito{dueReviews !== 1 ? 's' : ''} para revisar
               </span>
             </span>
             <span className="font-mono text-[11px] text-mathua-blue border border-mathua-blue-faint px-3 py-1.5 shrink-0 inline-flex items-center justify-center min-h-[36px] w-full sm:w-auto text-center whitespace-nowrap">
-              Review Now →
+              Revisar agora →
             </span>
           </Link>
         )}
@@ -492,15 +492,15 @@ export default function ProfilePage() {
             <div className="w-full sm:flex-1 min-w-0">
               <div className="flex flex-col items-start gap-1.5 sm:flex-row sm:items-center sm:gap-2 flex-wrap">
                 <span className="shrink-0 bg-mathua-blue text-white px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider">
-                  {scores.quiz_active ? 'Quiz in progress' : 'Quiz due'}
+                  {scores.quiz_active ? 'Avaliação em andamento' : 'Avaliação pendente'}
                 </span>
                 <span className="break-words font-mono text-[11px] sm:text-xs text-mathua-primary">
-                  {scores.quiz_active ? 'Mastery check in progress' : 'Mastery check recommended'}
+                  {scores.quiz_active ? 'Verificação de domínio em andamento' : 'Verificação de domínio recomendada'}
                 </span>
               </div>
             </div>
             <Link href="/goals?quiz=1" className="w-full sm:w-auto sm:shrink-0 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap">
-              {scores.quiz_active ? 'Resume mastery check →' : 'Start mastery check →'}
+              {scores.quiz_active ? 'Retomar verificação de domínio →' : 'Iniciar verificação de domínio →'}
             </Link>
           </div>
         )}
@@ -510,19 +510,19 @@ export default function ProfilePage() {
             <div className="w-full sm:flex-1 min-w-0">
               <div className="flex flex-col items-start gap-1.5 sm:flex-row sm:items-center sm:gap-2 flex-wrap">
                 <span className="shrink-0 border border-mathua-blue text-mathua-blue px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider">
-                  {timedQuiz.active ? 'Timed quiz in progress' : timedQuiz.due ? 'Timed quiz due' : 'Timed quiz'}
+                  {timedQuiz.active ? 'Quiz cronometrado em andamento' : timedQuiz.due ? 'Quiz cronometrado pendente' : 'Quiz cronometrado'}
                 </span>
                 <span className="break-words font-mono text-[11px] sm:text-xs text-mathua-primary">
                   {timedQuiz.active
-                    ? 'Resume your server-timed run'
+                    ? 'Retome sua tentativa cronometrada'
                     : timedQuiz.due
-                      ? `${timedQuiz.eligible_xp}/${timedQuiz.gate_xp} eligible XP earned`
-                      : `Last result: ${timedQuiz.latest?.correct_count}/${timedQuiz.latest?.question_count}`}
+                      ? `${timedQuiz.eligible_xp.toLocaleString('pt-BR')}/${timedQuiz.gate_xp.toLocaleString('pt-BR')} XP elegível obtido`
+                      : `Último resultado: ${timedQuiz.latest?.correct_count}/${timedQuiz.latest?.question_count}`}
                 </span>
               </div>
             </div>
             <Link href="/timed-quiz" className="w-full sm:w-auto sm:shrink-0 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap">
-              {timedQuiz.active ? 'Resume timed quiz →' : timedQuiz.due ? 'Start timed quiz →' : 'View result →'}
+              {timedQuiz.active ? 'Retomar quiz cronometrado →' : timedQuiz.due ? 'Iniciar quiz cronometrado →' : 'Ver resultado →'}
             </Link>
           </div>
         )}
@@ -535,16 +535,16 @@ export default function ProfilePage() {
         />
 
         {efficacy && efficacy.concepts_touched > 0 && (
-          <section id="how-doing" aria-label="How you are doing" className="mt-6 min-w-0 scroll-mt-28">
+          <section id="how-doing" aria-label="Como você está indo" className="mt-6 min-w-0 scroll-mt-28">
             <h2 className="mb-2 font-mono text-[11px] uppercase tracking-wider text-mathua-muted">
-              How you&apos;re doing
+              Como você está indo
             </h2>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 min-w-0">
               {[
-                { label: 'First-pass', value: `${Math.round(efficacy.first_pass_rate * 100)}%`, hint: 'correct on attempt 1' },
-                { label: 'Second-pass', value: `${Math.round(efficacy.second_pass_rate * 100)}%`, hint: 'correct within 2 tries' },
-                { label: 'Avg attempts', value: efficacy.avg_attempts_per_concept.toFixed(2), hint: 'per concept' },
-                { label: 'Concepts', value: String(efficacy.concepts_touched), hint: `${efficacy.total_attempts} attempts` },
+                { label: '1ª tentativa', value: `${Math.round(efficacy.first_pass_rate * 100)}%`, hint: 'acerto na 1ª tentativa' },
+                { label: 'Até 2ª tentativa', value: `${Math.round(efficacy.second_pass_rate * 100)}%`, hint: 'acerto em até 2 tentativas' },
+                { label: 'Média de tentativas', value: efficacy.avg_attempts_per_concept.toFixed(2).replace('.', ','), hint: 'por conceito' },
+                { label: 'Conceitos', value: efficacy.concepts_touched.toLocaleString('pt-BR'), hint: `${efficacy.total_attempts.toLocaleString('pt-BR')} tentativa${efficacy.total_attempts === 1 ? '' : 's'}` },
               ].map(m => (
                 <div key={m.label} className="border border-mathua-border bg-mathua-surface p-3 min-w-0">
                   <div className="font-mono text-[10px] uppercase text-mathua-muted">{m.label}</div>
@@ -556,11 +556,11 @@ export default function ProfilePage() {
           </section>
         )}
 
-        <section id="struggles" aria-label="Struggles" className="mt-6 min-w-0 scroll-mt-28">
+        <section id="struggles" aria-label="Dificuldades" className="mt-6 min-w-0 scroll-mt-28">
           <StrugglesSection weaknesses={weaknesses} />
           <div className="mt-2">
             <Link href="/history" className="font-mono text-[11px] text-mathua-blue hover:text-mathua-blue-hover">
-              Every question you&apos;ve answered →
+              Todas as questões que você respondeu →
             </Link>
           </div>
         </section>
