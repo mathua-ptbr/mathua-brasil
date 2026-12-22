@@ -89,7 +89,7 @@ describe('/profile shows the report', () => {
 
   it('still owns the learning tasks, which is what makes it a hub', async () => {
     render(<ProfilePage />)
-    const learning = await screen.findByRole('region', { name: 'Your learning' })
+    const learning = await screen.findByRole('region', { name: 'Seu aprendizado' })
     // Tasks are buttons (selection asks the server for eligibility first); an
     // empty or failed shelf offers the "Choose what to learn" link instead. The
     // recommendation request retries once before giving up, so the region settles
@@ -111,7 +111,7 @@ describe('/profile shows the report', () => {
     // It reads the same head the learning tasks do, so the position and the tasks
     // cannot disagree about what comes next.
     const regions = screen.getAllByRole('region').map(r => r.getAttribute('aria-label') ?? '')
-    expect(regions.indexOf('Onde você está')).toBeLessThan(regions.indexOf('Your learning'))
+    expect(regions.indexOf('Onde você está')).toBeLessThan(regions.indexOf('Seu aprendizado'))
   })
   it('shows Activity second, immediately after Where you are', async () => {
     // Activity is the second thing on the page. It moved up from below the tasks and the
@@ -120,7 +120,7 @@ describe('/profile shows the report', () => {
     await screen.findByRole('region', { name: 'Atividade' })
     const regions = screen.getAllByRole('region').map(r => r.getAttribute('aria-label') ?? '')
     expect(regions.indexOf('Atividade')).toBe(regions.indexOf('Onde você está') + 1)
-    expect(regions.indexOf('Atividade')).toBeLessThan(regions.indexOf('Your learning'))    
+    expect(regions.indexOf('Atividade')).toBeLessThan(regions.indexOf('Seu aprendizado'))    
   })
   it('orders Activity ahead of the rest of the report', async () => {
     render(<ProfilePage />)

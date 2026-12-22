@@ -87,7 +87,7 @@ export default function RecommendedTaskList({
       }
       router.push(`/learn?concept=${encodeURIComponent(conceptId)}`)
     } catch {
-      setError("Couldn't start this topic.")
+      setError('Não foi possível iniciar este tópico.')
     } finally {
       setBusy(null)
     }
@@ -96,23 +96,23 @@ export default function RecommendedTaskList({
   const items = taskItems(shelf, 5, excludeHref)
 
   return (
-    <section aria-label="Your learning" className="mt-6 min-w-0">
+    <section aria-label="Seu aprendizado" className="mt-6 min-w-0">
       <h2 className="mb-1 font-mono text-[11px] uppercase tracking-wider text-mathua-muted">
-        Your learning
+        Seu aprendizado
       </h2>
-      <p className="font-mono text-[11px] text-mathua-muted mb-3">Recommended tasks</p>
+      <p className="font-mono text-[11px] text-mathua-muted mb-3">Tarefas recomendadas</p>
 
       {failed && (
         <div className="border border-mathua-border bg-mathua-surface p-4 min-w-0">
           <p className="font-mono text-xs text-mathua-red">
-            Couldn&apos;t load your recommended tasks.
+            Não foi possível carregar suas tarefas recomendadas.
           </p>
           <button
             type="button"
             onClick={() => window.location.reload()}
             className="mt-2 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 h-10 font-mono text-xs"
           >
-            Reload
+            Recarregar
           </button>
           {/* The hub must keep a route into the curriculum even when the
               recommendation request fails; the empty branch below offers the
@@ -121,7 +121,7 @@ export default function RecommendedTaskList({
             href="/domains"
             className="mt-3 inline-block font-mono text-xs text-mathua-blue hover:underline"
           >
-            Choose what to learn →
+            Escolher o que aprender →
           </Link>
         </div>
       )}
@@ -132,20 +132,20 @@ export default function RecommendedTaskList({
           aria-live="polite"
           className="border border-mathua-border bg-mathua-surface p-4 font-mono text-xs text-mathua-muted"
         >
-          Loading recommended tasks…
+          Carregando tarefas recomendadas…
         </div>
       )}
 
       {!failed && !loading && items.length === 0 && (
         <div className="border border-mathua-border bg-mathua-surface p-4 min-w-0">
           <p className="font-mono text-xs text-mathua-secondary">
-            No learning tasks are available right now.
+            Nenhuma tarefa de aprendizado disponível no momento.
           </p>
           <Link
             href="/domains"
             className="mt-3 inline-flex border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 py-2 font-mono text-xs min-h-[36px] items-center"
           >
-            Choose what to learn
+            Escolher o que aprender
           </Link>
         </div>
       )}
@@ -184,7 +184,7 @@ export default function RecommendedTaskList({
                       {item.detail}
                     </span>
                     <span className="shrink-0 font-mono text-[11px] text-mathua-blue whitespace-nowrap">
-                      {isBusy ? 'Starting…' : item.cta}
+                      {isBusy ? 'Iniciando…' : item.cta}
                     </span>
                   </span>
                 </button>
@@ -198,7 +198,7 @@ export default function RecommendedTaskList({
         <p role="alert" className="mt-3 font-mono text-[11px] text-mathua-secondary">
           {error}{' '}
           <button type="button" onClick={() => setError('')} className="text-mathua-blue hover:underline">
-            Try again
+            Tentar novamente
           </button>
         </p>
       )}
@@ -215,7 +215,7 @@ export default function RecommendedTaskList({
         href="/domains"
         className="mt-4 inline-flex font-mono text-xs text-mathua-blue hover:text-mathua-blue-hover"
       >
-        Choose what to learn →
+        Escolher o que aprender →
       </Link>
     </section>
   )

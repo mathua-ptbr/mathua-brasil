@@ -106,7 +106,7 @@ describe('/domains curriculum picker', () => {
     fireEvent.click(await screen.findByRole('button', { name: /Ver caminho de pré-requisitos/ }))
     const dialog = await screen.findByRole('dialog')
     expect(dialog.textContent).toContain('Subtraction')
-    expect(screen.getByRole('link', { name: /Study →/ }).getAttribute('href'))
+    expect(screen.getByRole('link', { name: /Estudar →/ }).getAttribute('href'))
       .toBe('/study?concept=arith.add&return=%2Fstudy%3Fconcept%3Darith.sub')
     expect(push).not.toHaveBeenCalled()
   })
@@ -125,12 +125,12 @@ describe('/domains curriculum picker', () => {
     fireEvent.click(screen.getByText(domainLabel('arithmetic')))
     fireEvent.click(await screen.findByRole('button', { name: /Ver caminho de pré-requisitos/ }))
     await screen.findByRole('dialog')
-    expect(screen.getByText(/Loading prerequisites/)).toBeTruthy()
+    expect(screen.getByText(/Carregando pré-requisitos/)).toBeTruthy()
     resolveEl!({
       concept_id: 'arith.sub', ready: false, weak: [], missing: [], eligible: false,
       prerequisites: [{ conceptId: 'arith.add', title: 'Single-digit addition', state: 'locked', met: false }],
     })
-    await screen.findByRole('link', { name: /Study →/ })
+    await screen.findByRole('link', { name: /Estudar →/ })
   })
 
   it('shows different prerequisites for different rows and never leaves stale data', async () => {
@@ -184,7 +184,7 @@ describe('/domains curriculum picker', () => {
     fireEvent.click(screen.getByText(domainLabel('arithmetic')))
     fireEvent.click(await screen.findByRole('button', { name: /Ver caminho de pré-requisitos/ }))
     await screen.findByRole('dialog')
-    const links = await screen.findAllByRole('link', { name: /Study →/ })
+    const links = await screen.findAllByRole('link', { name: /Estudar →/ })
     expect(links).toHaveLength(2)
     for (const link of links) {
       expect(link.getAttribute('href')).toContain('/study?concept=')
@@ -207,7 +207,7 @@ describe('/domains curriculum picker', () => {
     const trigger = await screen.findByRole('button', { name: /Ver caminho de pré-requisitos/ })
     fireEvent.click(trigger)
     await screen.findByRole('dialog')
-    fireEvent.click(screen.getByRole('button', { name: 'Close' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Fechar' }))
     await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
     expect(push).not.toHaveBeenCalled()
     expect(api.getLessonEligibility).toHaveBeenCalledTimes(1)
@@ -229,8 +229,8 @@ describe('/domains curriculum picker', () => {
     fireEvent.click(screen.getByText(domainLabel('arithmetic')))
     fireEvent.click(await screen.findByRole('button', { name: /Ver caminho de pré-requisitos/ }))
     await screen.findByRole('alert')
-    fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
-    await screen.findByRole('link', { name: /Study →/ })
+    fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }))
+    await screen.findByRole('link', { name: /Estudar →/ })
     expect(api.getLessonEligibility).toHaveBeenCalledTimes(2)
   })
 
@@ -246,7 +246,7 @@ describe('/domains curriculum picker', () => {
     await waitFor(() => expect(screen.getByText(domainLabel('arithmetic'))).toBeTruthy())
     fireEvent.click(screen.getByText(domainLabel('arithmetic')))
     fireEvent.click(await screen.findByRole('button', { name: /Ver caminho de pré-requisitos/ }))
-    await screen.findByText('No prerequisites listed')
+    await screen.findByText('Nenhum pré-requisito listado')
   })
 
   it('opening a prerequisite path performs no practice write', async () => {
@@ -263,7 +263,7 @@ describe('/domains curriculum picker', () => {
     await waitFor(() => expect(screen.getByText(domainLabel('arithmetic'))).toBeTruthy())
     fireEvent.click(screen.getByText(domainLabel('arithmetic')))
     fireEvent.click(await screen.findByRole('button', { name: /Ver caminho de pré-requisitos/ }))
-    await screen.findByRole('link', { name: /Study →/ })
+    await screen.findByRole('link', { name: /Estudar →/ })
     expect(practiceSpy).not.toHaveBeenCalled()
     expect(push).not.toHaveBeenCalled()
     practiceSpy.mockRestore()

@@ -53,8 +53,8 @@ async function reachBegin() {
   render(<OnboardPage />)
   await waitFor(() => expect(screen.getByText(domainLabel('arithmetic'))).toBeTruthy())
   fireEvent.click(screen.getByText(domainLabel('arithmetic')))
-  fireEvent.click(screen.getByRole('button', { name: /Start diagnostic test/ }))
-  await screen.findByText('Before you begin')
+  fireEvent.click(screen.getByRole('button', { name: /Iniciar teste diagnóstico/ }))
+  await screen.findByText('Antes de começar')
 }
 
 beforeEach(() => {
@@ -77,12 +77,12 @@ describe('a guest starting the diagnostic', () => {
       Object.assign(new Error('not authenticated'), { status: 401 }),
     )
     await reachBegin()
-    fireEvent.click(screen.getByRole('button', { name: /Begin diagnostic/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Iniciar diagnóstico/ }))
 
-    await screen.findByText('What should we call you?')
+    await screen.findByText('Como devemos chamar você?')
     expect(screen.queryByText(/Something went wrong/)).toBeNull()
     // The copy must not imply the run is saved; that is the whole point of a demo.
-    expect(screen.getByText(/saved to this browser as a guest/)).toBeTruthy()
+    expect(screen.getByText(/salvo neste navegador como visitante/)).toBeTruthy()
   })
 
   it('runs the demo under the name it was given, trimmed', async () => {
@@ -91,13 +91,13 @@ describe('a guest starting the diagnostic', () => {
     )
     vi.mocked(api.startGoalDiagnosticName).mockResolvedValue(startResponse())
     await reachBegin()
-    fireEvent.click(screen.getByRole('button', { name: /Begin diagnostic/ }))
-    await screen.findByText('What should we call you?')
+    fireEvent.click(screen.getByRole('button', { name: /Iniciar diagnóstico/ }))
+    await screen.findByText('Como devemos chamar você?')
 
-    const run = screen.getByRole('button', { name: /Continue as guest/ }) as HTMLButtonElement
+    const run = screen.getByRole('button', { name: /Continuar como visitante/ }) as HTMLButtonElement
     expect(run.disabled).toBe(true)
 
-    fireEvent.change(screen.getByLabelText('Your name'), { target: { value: '  Ada  ' } })
+    fireEvent.change(screen.getByLabelText('Seu nome'), { target: { value: '  Ada  ' } })
     expect(run.disabled).toBe(false)
     fireEvent.click(run)
 
@@ -114,9 +114,9 @@ describe('a guest starting the diagnostic', () => {
       Object.assign(new Error('boom'), { status: 500 }),
     )
     await reachBegin()
-    fireEvent.click(screen.getByRole('button', { name: /Begin diagnostic/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Iniciar diagnóstico/ }))
 
-    await waitFor(() => expect(screen.queryByText('What should we call you?')).toBeNull())
+    await waitFor(() => expect(screen.queryByText('Como devemos chamar você?')).toBeNull())
     expect(screen.queryByRole('button', { name: /Run the demo/ })).toBeNull()
   })
 })
@@ -124,13 +124,13 @@ describe('a guest starting the diagnostic', () => {
 describe('a demo result', () => {
   it('says the plan will not survive the session, and offers a real account', () => {
     render(<ResultsStep plan={{} as never} onStartPractice={() => {}} demo />)
-    expect(screen.getByText(/This was a guest run/)).toBeTruthy()
-    const link = screen.getByText(/Create an account to keep this plan/).closest('a')
+    expect(screen.getByText(/Este foi um teste como visitante/)).toBeTruthy()
+    const link = screen.getByText(/Criar conta para manter este plano/).closest('a')
     expect(link?.getAttribute('href')).toBe('/login')
   })
 
   it('says nothing about demos on a signed-in result', () => {
     render(<ResultsStep plan={{} as never} onStartPractice={() => {}} />)
-    expect(screen.queryByText(/This was a guest run/)).toBeNull()
+    expect(screen.queryByText(/Este foi um teste como visitante/)).toBeNull()
   })
 })

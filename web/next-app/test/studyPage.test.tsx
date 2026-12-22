@@ -148,7 +148,7 @@ describe('/study reference route', () => {
     getLessonKPs.mockResolvedValue({ concept_id: CID, kps: [] })
     getLessons.mockResolvedValue({ lessons: {} })
     render(<StudyPage />)
-    expect(await screen.findByText(/Detailed study material is not available/)).toBeTruthy()
+    expect(await screen.findByText(/Ainda não há material de estudo detalhado disponível/)).toBeTruthy()
     // The gap is not a dead end: prerequisites and practice are still offered.
     expect(screen.getByRole('link', { name: 'Explorar pré-requisitos' })).toBeTruthy()
     expect(screen.getAllByRole('link', { name: /Praticar este conceito/ }).length).toBeGreaterThan(0)    

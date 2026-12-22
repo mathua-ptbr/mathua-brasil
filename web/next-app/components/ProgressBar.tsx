@@ -21,7 +21,7 @@ export default function ProgressBar({ answered, budget, question, className = ''
   const done = Math.min(safeAnswered, total)
   const pct = total > 0 ? (done / total) * 100 : 0
   const indeterminate = total <= 0
-  const questionLabel = `Question ${question ?? Math.max(safeAnswered + 1, 1)}`
+  const questionLabel = `Questão ${question ?? Math.max(safeAnswered + 1, 1)}`
 
   return (
     <div className={`mb-4 ${className}`}>

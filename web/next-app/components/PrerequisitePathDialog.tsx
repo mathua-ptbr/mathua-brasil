@@ -52,7 +52,7 @@ export default function PrerequisitePathDialog({
           className="fixed left-1/2 top-1/2 z-50 max-h-[85vh] w-[calc(100vw-2rem)] max-w-[520px] -translate-x-1/2 -translate-y-1/2 overflow-y-auto border border-mathua-border bg-mathua-surface p-5"
         >
           <Dialog.Title className="font-mono text-xs uppercase tracking-wider text-mathua-primary">
-            Prerequisite path
+            Caminho de pré-requisitos
           </Dialog.Title>
           <p className="mt-1 font-mono text-xs text-mathua-primary break-words [overflow-wrap:anywhere]">
             {targetTitle}
@@ -61,16 +61,15 @@ export default function PrerequisitePathDialog({
             id="prereq-path-desc"
             className="mt-2 font-mono text-[11px] text-mathua-secondary break-words [overflow-wrap:anywhere]"
           >
-            You&apos;re not ready to practise this topic yet. Study the prerequisites below, then
-            return to check readiness.
+            Você ainda não está pronto para praticar este tópico. Estude os pré-requisitos abaixo e volte para verificar se já pode avançar.
           </Dialog.Description>
 
           <h3 className="mt-4 font-mono text-[11px] uppercase tracking-wider text-mathua-muted">
-            Prerequisites
+            Pré-requisitos
           </h3>
 
           {status === 'loading' && (
-            <p className="mt-2 font-mono text-[11px] text-mathua-muted">Loading prerequisites…</p>
+            <p className="mt-2 font-mono text-[11px] text-mathua-muted">Carregando pré-requisitos…</p>
           )}
 
           {status === 'error' && (
@@ -79,7 +78,7 @@ export default function PrerequisitePathDialog({
                 role="alert"
                 className="font-mono text-[11px] text-mathua-secondary break-words [overflow-wrap:anywhere]"
               >
-                {error || "Couldn't load this topic's prerequisites."}
+                {error || 'Não foi possível carregar os pré-requisitos deste tópico.'}
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {onRetry && (
@@ -88,7 +87,7 @@ export default function PrerequisitePathDialog({
                     onClick={onRetry}
                     className="border border-mathua-blue px-4 py-2 font-mono text-[11px] text-mathua-blue hover:bg-mathua-blue-faint min-h-[36px]"
                   >
-                    Retry
+                    Tentar novamente
                   </button>
                 )}
               </div>
@@ -96,7 +95,7 @@ export default function PrerequisitePathDialog({
           )}
 
           {status === 'empty' && (
-            <p className="mt-2 font-mono text-[11px] text-mathua-muted">No prerequisites listed</p>
+            <p className="mt-2 font-mono text-[11px] text-mathua-muted">Nenhum pré-requisito listado</p>
           )}
 
           {status === 'ready' && (
@@ -111,14 +110,14 @@ export default function PrerequisitePathDialog({
                       {p.title}
                     </span>
                     <span className="block font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-                      {prereqStateWord(p)} · Required prerequisite
+                      {prereqStateWord(p)} · Pré-requisito obrigatório
                     </span>
                   </span>
                   <Link
                     href={prereqHref(p, returnStack)}
                     className="w-full sm:w-auto shrink-0 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 py-2 font-mono text-[11px] min-h-[36px] inline-flex items-center justify-center text-center whitespace-nowrap"
                   >
-                    Study →
+                    Estudar →
                   </Link>
                 </li>
               ))}
@@ -131,7 +130,7 @@ export default function PrerequisitePathDialog({
                 type="button"
                 className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-blue min-h-[36px] px-2"
               >
-                Close
+                Fechar
               </button>
             </Dialog.Close>
           </div>

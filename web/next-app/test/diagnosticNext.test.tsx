@@ -175,8 +175,8 @@ describe('WelcomeStep briefing', () => {
 
   it('states duration and expectations in the review step', () => {
     render(<WelcomeStep {...welcomeProps} confirming />)
-    expect(screen.getByText('Before you begin')).toBeInTheDocument()
-    expect(screen.getByText('What to expect')).toBeInTheDocument()
+    expect(screen.getByText('Antes de começar')).toBeInTheDocument()
+    expect(screen.getByText('O que esperar')).toBeInTheDocument()
     expect(screen.getByText('25–45 questions · about 30–45 minutes')).toBeInTheDocument()
     expect(screen.getByText('Answer from what you know, no searching')).toBeInTheDocument()
     expect(screen.getByText('Speed counts')).toBeInTheDocument()
@@ -191,8 +191,8 @@ describe('WelcomeStep briefing', () => {
     const { rerender } = render(
       <WelcomeStep {...welcomeProps} selectedCount={3} onStart={onStart} onBegin={onBegin} onCancel={onCancel} />,
     )
-    expect(screen.queryByText('Before you begin')).toBeNull()
-    fireEvent.click(screen.getByRole('button', { name: /Start diagnostic test/ }))
+    expect(screen.queryByText('Antes de começar')).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: /Iniciar teste diagnóstico/ }))
     expect(onStart).toHaveBeenCalledTimes(1)
 
     rerender(
@@ -204,17 +204,17 @@ describe('WelcomeStep briefing', () => {
         onCancel={onCancel}
       />,
     )
-    fireEvent.click(screen.getByRole('button', { name: 'Begin diagnostic →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Iniciar diagnóstico →' }))
     expect(onBegin).toHaveBeenCalledTimes(1)
-    fireEvent.click(screen.getByRole('button', { name: '← Back' }))
+    fireEvent.click(screen.getByRole('button', { name: '← Voltar' }))
     expect(onCancel).toHaveBeenCalledTimes(1)
   })
 })
 
 describe('DiagnosticStep Next button', () => {  it('shows no Next button before answering', () => {
     render(<DiagnosticStep {...stepProps} lastResult={null} />)
-    expect(screen.getByRole('button', { name: 'Check Answer' })).toBeInTheDocument()
-    expect(screen.queryByRole('button', { name: 'Next →' })).toBeNull()
+    expect(screen.getByRole('button', { name: 'Verificar resposta' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Próxima →' })).toBeNull()
   })
 
   it('shows Next after feedback and calls onNext on click', () => {
@@ -226,7 +226,7 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
         onNext={onNext}
       />,
     )
-    const next = screen.getByRole('button', { name: 'Next →' })
+    const next = screen.getByRole('button', { name: 'Próxima →' })
     expect(next).toBeInTheDocument()
     fireEvent.click(next)
     expect(onNext).toHaveBeenCalledTimes(1)
@@ -237,8 +237,8 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
     const { rerender } = render(
       <DiagnosticStep {...stepProps} lastResult={{ correct: true, feedback: 'Nice!' }} done />,
     )
-    expect(screen.queryByRole('button', { name: 'Next →' })).toBeNull()
-    expect(screen.getByText('Preparing results…')).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Próxima →' })).toBeNull()
+    expect(screen.getByText('Preparando resultados…')).toBeInTheDocument()
 
     rerender(
       <DiagnosticStep
@@ -284,7 +284,7 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
     expect(screen.getByText(/Session expired/)).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: 'Retry' })).toBeNull()
     expect(screen.queryByRole('button', { name: 'Skip →' })).toBeNull()
-    expect(screen.getByRole('button', { name: 'Restart diagnostic' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Reiniciar diagnóstico' })).toBeInTheDocument()
   })
 
   it("shows I don't know before answering, hides it after, and sends the flag", () => {
@@ -292,7 +292,7 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
     const { rerender } = render(
       <DiagnosticStep {...stepProps} lastResult={null} onDontKnow={onDontKnow} />,
     )
-    const btn = screen.getByRole('button', { name: "I don't know" })
+    const btn = screen.getByRole('button', { name: 'Não sei' })
     expect(btn).toBeInTheDocument()
     fireEvent.click(btn)
     expect(onDontKnow).toHaveBeenCalledTimes(1)
@@ -304,7 +304,7 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
         onDontKnow={onDontKnow}
       />,
     )
-    expect(screen.queryByRole('button', { name: "I don't know" })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Não sei' })).toBeNull()
   })
 
   it('offers retry only on eligible incorrect misses', () => {
@@ -317,7 +317,7 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
         onRetryQuestion={onRetryQuestion}
       />,
     )
-    const retry = screen.getByRole('button', { name: 'I made a silly mistake, retry' })
+    const retry = screen.getByRole('button', { name: 'Cometi um erro bobo, tentar novamente' })
     expect(retry).toBeInTheDocument()
     fireEvent.click(retry)
     expect(onRetryQuestion).toHaveBeenCalledTimes(1)
@@ -331,7 +331,7 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
         onRetryQuestion={onRetryQuestion}
       />,
     )
-    expect(screen.queryByRole('button', { name: 'I made a silly mistake, retry' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Cometi um erro bobo, tentar novamente' })).toBeNull()
 
     // Ineligible misses never offer retry.
     rerender(
@@ -342,7 +342,7 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
         onRetryQuestion={onRetryQuestion}
       />,
     )
-    expect(screen.queryByRole('button', { name: 'I made a silly mistake, retry' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Cometi um erro bobo, tentar novamente' })).toBeNull()
   })
 })
 
@@ -372,8 +372,8 @@ describe('onboard diagnostic flow', () => {
   async function beginDiagnostic() {
     render(<OnboardPage />)
     fireEvent.click(await screen.findByRole('button', { name: /Aritmética/ }))
-    fireEvent.click(screen.getByRole('button', { name: /Start diagnostic test/ }))
-    fireEvent.click(await screen.findByRole('button', { name: /Begin diagnostic/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Iniciar teste diagnóstico/ }))
+    fireEvent.click(await screen.findByRole('button', { name: /Iniciar diagnóstico/ }))
     await screen.findByText('Q1 text')
   }
 
@@ -386,14 +386,14 @@ describe('onboard diagnostic flow', () => {
     expect(await findAnswerField()).toBeInTheDocument()
 
     typeAnswer(await findAnswerField(), '5')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
     await screen.findByText('Nice!')
     expect(screen.queryByText('Q2 text')).toBeNull()
-    const next = screen.getByRole('button', { name: 'Next →' })
+    const next = screen.getByRole('button', { name: 'Próxima →' })
     fireEvent.click(next)
     await screen.findByText('Q2 text')
-    expect(screen.queryByRole('button', { name: 'Next →' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Próxima →' })).toBeNull()
     expect(await findAnswerField()).toBe(document.activeElement)
   })
 
@@ -411,8 +411,8 @@ describe('onboard diagnostic flow', () => {
     } as never)
     render(<OnboardPage />)
     fireEvent.click(await screen.findByRole('button', { name: /Aritmética/ }))
-    fireEvent.click(screen.getByRole('button', { name: /Start diagnostic test/ }))
-    fireEvent.click(await screen.findByRole('button', { name: /Begin diagnostic/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Iniciar teste diagnóstico/ }))
+    fireEvent.click(await screen.findByRole('button', { name: /Iniciar diagnóstico/ }))
 
     expect(await screen.findByText('Coefficient and radical, e.g. 5 sqrt(2)')).toBeInTheDocument()
     expect(screen.queryByText('Answer with a number, fraction or mixed number (e.g. 4 1/10)')).toBeNull()
@@ -422,20 +422,20 @@ describe('onboard diagnostic flow', () => {
   it('numbers the question on screen, and reports how long it took', async () => {
     const now = vi.spyOn(Date, 'now').mockReturnValue(1_000_000)
     await beginDiagnostic()
-    expect(screen.getAllByText('Question 1')).toHaveLength(2)
+    expect(screen.getAllByText('Questão 1')).toHaveLength(2)
 
     typeAnswer(await findAnswerField(), '5')
     now.mockReturnValue(1_012_000)
     vi.mocked(submitGoalAnswer).mockClear()
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
     await screen.findByText('Nice!')
     expect(vi.mocked(submitGoalAnswer).mock.calls[0]?.[3]).toBe(12)
-    expect(screen.getAllByText('Question 1')).toHaveLength(2)
-    expect(screen.queryAllByText('Question 2')).toHaveLength(0)
+    expect(screen.getAllByText('Questão 1')).toHaveLength(2)
+    expect(screen.queryAllByText('Questão 2')).toHaveLength(0)
 
-    fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Próxima →' }))
     await screen.findByText('Q2 text')
-    expect(screen.getAllByText('Question 2')).toHaveLength(2)
+    expect(screen.getAllByText('Questão 2')).toHaveLength(2)
     now.mockRestore()
   })
 
@@ -453,7 +453,7 @@ describe('onboard diagnostic flow', () => {
     } as never)
     await beginDiagnostic()
     typeAnswer(await findAnswerField(), '4')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
     expect(await screen.findByText(/Not quite/)).toBeInTheDocument()
     expect(screen.queryByText(/count on from 2/)).toBeNull()
@@ -473,7 +473,7 @@ describe('onboard diagnostic flow', () => {
     await beginDiagnostic()
 
     typeAnswer(await findAnswerField(), '5')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
     await screen.findByRole('alert')
     expect(screen.getByText('(503) failed to get next question')).toBeInTheDocument()
@@ -483,7 +483,7 @@ describe('onboard diagnostic flow', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
     await screen.findByText('Nice!')
-    fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Próxima →' }))
     await screen.findByText('Q2 text')
   })
 
@@ -496,7 +496,7 @@ describe('onboard diagnostic flow', () => {
     vi.mocked(getGoalPlan).mockResolvedValueOnce(PLAN_FIXTURE as never)
     await beginDiagnostic()
     typeAnswer(await findAnswerField(), '5')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
     expect(await screen.findByText(/Comece aqui: Linear equations/)).toBeInTheDocument()
     expect(screen.queryByRole('alert')).toBeNull()
@@ -512,7 +512,7 @@ describe('onboard diagnostic flow', () => {
     await beginDiagnostic()
 
     typeAnswer(await findAnswerField(), '5')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
     await screen.findByRole('alert')
     expect(screen.getByText(/Session expired/)).toBeInTheDocument()
@@ -531,7 +531,7 @@ describe('onboard diagnostic flow', () => {
     await beginDiagnostic()
 
     typeAnswer(await findAnswerField(), '5')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
     await screen.findByRole('alert')
 
     fireEvent.click(screen.getByRole('button', { name: 'Skip →' }))
@@ -553,8 +553,8 @@ describe('onboard diagnostic flow', () => {
     })
     await beginDiagnostic()
 
-    expect(screen.getByRole('button', { name: 'Check Answer' })).toBeDisabled()
-    fireEvent.click(screen.getByRole('button', { name: "I don't know" }))
+    expect(screen.getByRole('button', { name: 'Verificar resposta' })).toBeDisabled()
+    fireEvent.click(screen.getByRole('button', { name: 'Não sei' }))
 
     expect(await screen.findByText('Q2 text')).toBeInTheDocument()
     expect(screen.queryByText(/Not quite/)).toBeNull()
@@ -576,14 +576,14 @@ describe('onboard diagnostic flow', () => {
     await beginDiagnostic()
 
     typeAnswer(await findAnswerField(), 'wrong')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
     await screen.findByText('Nope')
-    const retry = screen.getByRole('button', { name: 'I made a silly mistake, retry' })
+    const retry = screen.getByRole('button', { name: 'Cometi um erro bobo, tentar novamente' })
     fireEvent.click(retry)
     await screen.findByText('Q1 text')
     expect(vi.mocked(retryGoalQuestion)).toHaveBeenCalledWith('s1', 'c1')
-    expect(screen.queryByRole('button', { name: 'I made a silly mistake, retry' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Cometi um erro bobo, tentar novamente' })).toBeNull()
     expect(await findAnswerField()).toBe(document.activeElement)
   })
 })

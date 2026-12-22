@@ -26,25 +26,25 @@ export function prereqHref(p: EligibilityPrereq, returnStack: ReturnEntry[] = []
 }
 
 export function prereqCta(_p: EligibilityPrereq): string {
-  return 'Study →'
+  return 'Estudar →'
 }
 
 /** The learner-facing words for a prerequisite's state, from the server's verdict. */
 export function prereqStateWord(p: EligibilityPrereq): string {
   switch (p.state) {
     case 'mastered':
-      return 'Mastered'
+      return 'Dominado'
     case 'due_for_review':
-      return 'Mastered · due a check'
+      return 'Dominado · revisão pendente'
     case 'in_progress':
-      return 'In progress'
+      return 'Em andamento'
     case 'unlocked':
     case 'upcoming':
-      return 'Not started'
+      return 'Não iniciado'
     case 'locked':
-      return 'Locked'
+      return 'Bloqueado'
     default:
-      return p.met ? 'Mastered' : 'Not started'
+      return p.met ? 'Dominado' : 'Não iniciado'
   }
 }
 
@@ -63,14 +63,14 @@ export default function PrerequisitePanel({
   returnStack?: ReturnEntry[]
   onDismiss?: () => void
 }) {
-  const title = heading ?? `Prerequisites (${prerequisites.length})`
+  const title = heading ?? `Pré-requisitos (${prerequisites.length})`
   // The default copy is the "not ready yet" case: the panel is shown when a target is locked, or
   // as an advisory on an eligible one (which passes its own `intro`). Either way it must say that
   // the learner can *study* a prerequisite they cannot yet practise.
-  const body = intro ?? "You're not ready to practise this topic yet. Study the prerequisites below, then return to check your readiness."
+  const body = intro ?? 'Você ainda não está pronto para praticar este tópico. Estude os pré-requisitos abaixo e volte para verificar se já pode avançar.'
   return (
     <section
-      aria-label="Prerequisites"
+      aria-label="Pré-requisitos"
       role="note"
       className="mt-4 border border-mathua-border bg-mathua-surface p-4 min-w-0"
     >
@@ -95,7 +95,7 @@ export default function PrerequisitePanel({
                 {p.title}
               </span>
               <span className="block font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-                {prereqStateWord(p)} · Required prerequisite
+                {prereqStateWord(p)} · Pré-requisito obrigatório
               </span>
             </span>
             <Link
@@ -113,7 +113,7 @@ export default function PrerequisitePanel({
           onClick={onDismiss}
           className="mt-3 font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-blue"
         >
-          Close
+          Fechar
         </button>
       )}
     </section>

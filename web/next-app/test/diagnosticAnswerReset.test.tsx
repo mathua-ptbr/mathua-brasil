@@ -93,8 +93,8 @@ describe('onboard diagnostic answer reset', () => {
   async function beginDiagnostic() {
     render(<OnboardPage />)
     fireEvent.click(await screen.findByRole('button', { name: /Aritmética/ }))    
-    fireEvent.click(screen.getByRole('button', { name: /Start diagnostic test/ }))
-    fireEvent.click(await screen.findByRole('button', { name: /Begin diagnostic/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Iniciar teste diagnóstico/ }))
+    fireEvent.click(await screen.findByRole('button', { name: /Iniciar diagnóstico/ }))
     await screen.findByText('Q1 text')
   }
 
@@ -108,7 +108,7 @@ describe('onboard diagnostic answer reset', () => {
     expect(answerValue(field)).toBe('7')
 
     // "I don't know" serves the next question with the field still mounted.
-    fireEvent.click(screen.getByRole('button', { name: "I don't know" }))
+    fireEvent.click(screen.getByRole('button', { name: 'Não sei' }))
     await screen.findByText('Q2 text')
     expect(vi.mocked(submitGoalAnswer)).toHaveBeenCalledWith('s1', 'arith.add.single', '', expect.any(Number), true)
 
@@ -125,6 +125,6 @@ describe('onboard diagnostic answer reset', () => {
     editorChunk.release()
     const editor = await findMathField()
     expect(answerValue(editor)).toBe('8')
-    expect(screen.getByRole('button', { name: 'Check Answer' })).toBeEnabled()
+    expect(screen.getByRole('button', { name: 'Verificar resposta' })).toBeEnabled()
   })
 })

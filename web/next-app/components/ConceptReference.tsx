@@ -116,16 +116,14 @@ export default function ConceptReference({ conceptId, variant = 'panel', emptyAc
     <div className={variant === 'page' ? 'px-0' : 'px-4 pb-4 min-w-0 overflow-hidden'}>
       {failed && (
         <p role="alert" className="font-mono text-xs text-mathua-red">
-          Couldn&apos;t load the reference for {label}. The questions below still work.
+          Não foi possível carregar a referência de {label}. As questões abaixo continuam funcionando.
         </p>
       )}
 
       {unavailable && (
         <>
           <p role="note" className="font-mono text-xs text-mathua-secondary">
-            Detailed study material is not available for this concept yet. You can still explore
-            its prerequisites and related concepts, return to your original topic, or check
-            whether practice is available.
+            Ainda não há material de estudo detalhado disponível para este conceito. Você ainda pode explorar seus pré-requisitos e conceitos relacionados, voltar ao tópico original ou verificar se há prática disponível.
           </p>
           {emptyActions && <div className="mt-4 flex flex-wrap gap-3">{emptyActions}</div>}
         </>
@@ -134,7 +132,7 @@ export default function ConceptReference({ conceptId, variant = 'panel', emptyAc
       {blocks.length > 0 && (
         <div data-testid="reference-blocks">
           <h3 className="font-mono text-[11px] text-mathua-muted mb-2 uppercase tracking-wider">
-            Worked examples ({blocks.length})
+            Exemplos resolvidos ({blocks.length})
           </h3>
           <div className="space-y-3">
             {blocks.map((b, i) => (
@@ -144,14 +142,14 @@ export default function ConceptReference({ conceptId, variant = 'panel', emptyAc
                     {b.body ? (
                       <details open={i === 0}>
                         <summary className="font-mono text-xs text-mathua-primary cursor-pointer">
-                          {i + 1}. {b.label ? stripMathDelimiters(b.label) : 'Worked example'}
+                          {i + 1}. {b.label ? stripMathDelimiters(b.label) : 'Exemplo resolvido'}
                           {b.also.length > 0 && (
-                            <span className="text-mathua-muted"> · also {b.also.map(stripMathDelimiters).join(', ')}</span>
+                            <span className="text-mathua-muted"> · também {b.also.map(stripMathDelimiters).join(', ')}</span>
                           )}
                         </summary>
                         {b.diagram && (
                           <div className="mt-3">
-                            <LessonDiagram src={b.diagram} alt={`Worked diagram for ${label}`} />
+                            <LessonDiagram src={b.diagram} alt={`Diagrama resolvido para ${label}`} />
                           </div>
                         )}
                         {b.subgoals.length > 0 && (
@@ -170,9 +168,9 @@ export default function ConceptReference({ conceptId, variant = 'panel', emptyAc
                     ) : (
                       <>
                         <p className="font-mono text-xs text-mathua-primary">
-                          {i + 1}. {b.label ? stripMathDelimiters(b.label) : 'Worked example'}
+                          {i + 1}. {b.label ? stripMathDelimiters(b.label) : 'Exemplo resolvido'}
                           {b.also.length > 0 && (
-                            <span className="text-mathua-muted"> · also {b.also.map(stripMathDelimiters).join(', ')}</span>
+                            <span className="text-mathua-muted"> · também {b.also.map(stripMathDelimiters).join(', ')}</span>
                           )}
                         </p>
                         {b.subgoals.length > 0 && (
@@ -204,7 +202,7 @@ export default function ConceptReference({ conceptId, variant = 'panel', emptyAc
       {body && (
         <div className={blocks.length > 0 ? 'mt-4' : ''}>
           <h3 className="font-mono text-[11px] text-mathua-muted mb-2 uppercase tracking-wider">
-            Full lesson{lessonTitle ? `, ${lessonTitle}` : ''}
+            Aula completa{lessonTitle ? `, ${lessonTitle}` : ''}
           </h3>
           <div className="border border-mathua-border bg-mathua-code p-3 text-sm overflow-hidden">
             <KatexContent>{body}</KatexContent>
@@ -223,8 +221,7 @@ export default function ConceptReference({ conceptId, variant = 'panel', emptyAc
       )}
 
       <p className="mt-4 border-t border-mathua-border pt-3 font-mono text-[10px] text-mathua-muted">
-        Reference explains. It does not count as progress, only the questions below move this
-        concept.
+        A referência apenas explica. Ela não conta como progresso; somente as questões abaixo fazem você avançar neste conceito.
       </p>
     </div>
   )
@@ -238,7 +235,7 @@ export default function ConceptReference({ conceptId, variant = 'panel', emptyAc
   return (
     <details className="mb-4 border border-mathua-border bg-mathua-surface">
       <summary className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted px-4 py-3 cursor-pointer hover:text-mathua-blue">
-        Reference, the full lesson
+        Referência, aula completa
       </summary>
       {content}
     </details>

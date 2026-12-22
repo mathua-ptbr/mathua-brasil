@@ -33,11 +33,11 @@ function idsForDomain(domain: string): string[] {
 
 /** The domain grid's start button, whatever copy it currently carries. */
 function startButton(): HTMLButtonElement {
-  return screen.getByRole('button', { name: /Start diagnostic test/ }) as HTMLButtonElement
+  return screen.getByRole('button', { name: /Iniciar teste diagnóstico/ }) as HTMLButtonElement
 }
 
 function scopeShown(): string | null {
-  const m = startButton().textContent?.match(/([\d,]+) concepts in scope/)
+  const m = startButton().textContent?.match(/([\d,]+) conceitos no escopo/)
   return m ? m[1].replace(/,/g, '') : null
 }
 
@@ -84,16 +84,16 @@ describe('/onboard domain selection', () => {
 
   it('selects every domain, and the scope is the whole corpus', async () => {
     render(<OnboardPage />)
-    await waitFor(() => expect(screen.getByText('Select everything')).toBeTruthy())
-    fireEvent.click(screen.getByText('Select everything'))
+    await waitFor(() => expect(screen.getByText('Selecionar tudo')).toBeTruthy())
+    fireEvent.click(screen.getByText('Selecionar tudo'))
     expect(Number(scopeShown())).toBe(concepts.length)
     expect(startButton().disabled).toBe(false)
   })
 
   it('deselects one domain back out after selecting everything', async () => {
     render(<OnboardPage />)
-    await waitFor(() => expect(screen.getByText('Select everything')).toBeTruthy())
-    fireEvent.click(screen.getByText('Select everything'))
+    await waitFor(() => expect(screen.getByText('Selecionar tudo')).toBeTruthy())
+    fireEvent.click(screen.getByText('Selecionar tudo'))
     const all = Number(scopeShown())
 
     fireEvent.click(screen.getByText(domainLabel('arithmetic')))
@@ -115,8 +115,8 @@ describe('/onboard domain selection', () => {
     fireEvent.click(screen.getByText(domainLabel('arithmetic')))
 
     fireEvent.click(startButton())
-    await screen.findByText('Before you begin')
-    fireEvent.click(screen.getByRole('button', { name: /Begin diagnostic/ }))
+    await screen.findByText('Antes de começar')
+    fireEvent.click(screen.getByRole('button', { name: /Iniciar diagnóstico/ }))
 
     await waitFor(() => expect(api.startGoalDiagnostic).toHaveBeenCalledTimes(1))
     const sent = vi.mocked(api.startGoalDiagnostic).mock.calls[0][0]
@@ -134,10 +134,10 @@ describe('/onboard domain selection', () => {
     await waitFor(() => expect(screen.getByText(domainLabel('arithmetic'))).toBeTruthy())
     fireEvent.click(screen.getByText(domainLabel('arithmetic')))
     fireEvent.click(startButton())
-    await screen.findByText('Before you begin')
+    await screen.findByText('Antes de começar')
 
     scrollTo.mockClear()
-    fireEvent.click(screen.getByRole('button', { name: /Begin diagnostic/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Iniciar diagnóstico/ }))
 
     await waitFor(() => expect(scrollTo).toHaveBeenCalled())
     expect(scrollTo).toHaveBeenCalledWith({ top: 0, left: 0, behavior: 'auto' })
@@ -160,11 +160,11 @@ describe('/onboard domain selection', () => {
     // showed the previous subject's question.
     sessionStorage.setItem('mathua_diag_session_onboard', 's-old')
     render(<OnboardPage />)
-    await waitFor(() => expect(screen.getByRole('button', { name: /Continue diagnostic/ })).toBeTruthy())
+    await waitFor(() => expect(screen.getByRole('button', { name: /Continuar diagnóstico/ })).toBeTruthy())
 
     fireEvent.click(screen.getByText(domainLabel('geometry')))
 
-    expect(screen.queryByRole('button', { name: /Continue diagnostic/ })).toBeNull()
+    expect(screen.queryByRole('button', { name: /Continuar diagnóstico/ })).toBeNull()
     expect(startButton().disabled).toBe(false)
     expect(Number(scopeShown())).toBe(scopeSize(idsForDomain('geometry')))
     expect(sessionStorage.getItem('mathua_diag_session_onboard')).toBeNull()
@@ -191,8 +191,8 @@ describe('/onboard domain selection', () => {
 
   it('offers a way into the topics without taking the test', async () => {
     render(<OnboardPage />)
-    await waitFor(() => expect(screen.getByText(/Browse topics/)).toBeTruthy())
-    const link = screen.getByText(/Browse topics/).closest('a')
+    await waitFor(() => expect(screen.getByText(/Explorar tópicos/)).toBeTruthy())
+    const link = screen.getByText(/Explorar tópicos/).closest('a')
     expect(link?.getAttribute('href')).toBe('/domains')
   })
 

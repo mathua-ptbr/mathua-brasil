@@ -56,27 +56,25 @@ export function WelcomeStep({
   if (confirming) {
     const selected = domains.filter(d => d.selected)
     const shown = selected.slice(0, 3).map(d => domainLabels(d.name))
-    const extra = selected.length > 3 ? ` +${selected.length - 3} more` : ''
+    const extra = selected.length > 3 ? ` +${selected.length - 3} mais` : ''
     return (
       <div className="max-w-2xl mx-auto px-2">
         <div className="text-center mb-4 mt-6 sm:mt-8 min-w-0">
-          <div className="font-mono text-[11px] uppercase text-mathua-muted mb-3">One quick check</div>
+          <div className="font-mono text-[11px] uppercase text-mathua-muted mb-3">Uma checagem rápida</div>
           <h1 className="font-serif text-2xl sm:text-3xl font-medium text-mathua-primary px-2">
-            Before you begin
+            Antes de começar
           </h1>
           <p className="text-mathua-secondary text-sm mt-3 px-2">
-            Starting test on: {shown.join(', ')}{extra} · {selectedCount} concepts in scope
+            Iniciando teste em: {shown.join(', ')}{extra} · {selectedCount} conceitos no escopo
           </p>
           <p className="text-mathua-muted text-xs mt-2 px-2">
-            The test adapts as it goes and usually takes about 30–45 minutes.
+            O teste se adapta conforme você responde e costuma levar cerca de 30 a 45 minutos.
           </p>
           <p className="text-mathua-muted text-xs mt-1 px-2">
-            It opens on the areas you chose, and a few questions may come from the
-            topics underneath them. A foundation the test does not reach is still
-            left open, so you can study it whenever you need it.
+            Ele começa pelas áreas que você escolheu, e algumas questões podem vir dos tópicos que servem de base para elas. Uma base que o teste não alcançar continua aberta para você estudar quando precisar.
           </p>
         </div>
-        <BriefingCard eyebrow="What to expect" items={DIAGNOSTIC_BRIEFING} />
+        <BriefingCard eyebrow="O que esperar" items={DIAGNOSTIC_BRIEFING} />
         <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center px-2">
           <button
             type="button"
@@ -84,7 +82,7 @@ export function WelcomeStep({
             disabled={loading}
             className="border border-mathua-blue bg-mathua-blue text-white hover:opacity-90 rounded-none h-12 min-h-[44px] px-6 sm:px-10 font-medium text-sm disabled:opacity-50"
           >
-            {loading ? (<><Loading inline size={13} /> Loading…</>) : 'Begin diagnostic →'}
+            {loading ? (<><Loading inline size={13} /> Carregando…</>) : 'Iniciar diagnóstico →'}
           </button>
           <button
             type="button"
@@ -92,7 +90,7 @@ export function WelcomeStep({
             disabled={loading}
             className="font-mono text-xs text-mathua-muted hover:text-mathua-primary min-h-[44px] px-4 disabled:opacity-50"
           >
-            ← Back
+            ← Voltar
           </button>
         </div>
       </div>
@@ -106,18 +104,17 @@ export function WelcomeStep({
     return (
       <div className="max-w-2xl mx-auto px-2">
         <div className="text-center mb-4 mt-6 sm:mt-8 min-w-0">
-          <div className="font-mono text-[11px] uppercase text-mathua-muted mb-3">Guest run</div>
+          <div className="font-mono text-[11px] uppercase text-mathua-muted mb-3">Acesso como visitante</div>
           <h1 className="font-serif text-2xl sm:text-3xl font-medium text-mathua-primary px-2">
-            What should we call you?
+            Como devemos chamar você?
           </h1>
           <p className="text-mathua-secondary text-sm mt-3 px-2">
-            You are not signed in, so this run is saved to this browser as a guest. Mathua
-            will keep the diagnostic and its answers when you create an account.
+            Você não está conectado, então este teste fica salvo neste navegador como visitante. O Mathua mantém o diagnóstico e suas respostas quando você criar uma conta.
           </p>
         </div>
         <div className="border border-mathua-border bg-mathua-surface p-4 sm:p-6">
           <label htmlFor="demo-name" className="block font-mono text-[11px] uppercase text-mathua-muted mb-2">
-            Your name
+            Seu nome
           </label>
           <input
             id="demo-name"
@@ -126,11 +123,11 @@ export function WelcomeStep({
             onChange={e => onDemoName(e.target.value)}
             maxLength={40}
             autoComplete="nickname"
-            placeholder="e.g. Sam"
+            placeholder="ex.: Ana"
             className="w-full h-11 px-3 bg-mathua-bg border border-mathua-border text-mathua-primary text-sm rounded-none focus:outline-none focus:border-mathua-blue"
           />
           <p className="text-mathua-muted text-xs mt-2">
-            It labels your guest run. Create an account after the test to keep it across devices.
+            Isso identifica seu teste como visitante. Crie uma conta depois do teste para mantê-lo em outros dispositivos.
           </p>
         </div>
         <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center px-2">
@@ -140,7 +137,7 @@ export function WelcomeStep({
             disabled={loading || demoName.trim() === ''}
             className="border border-mathua-blue bg-mathua-blue text-white hover:opacity-90 rounded-none h-12 min-h-[44px] px-6 sm:px-10 font-medium text-sm disabled:opacity-50"
           >
-            {loading ? (<><Loading inline size={13} /> Loading…</>) : 'Continue as guest →'}
+            {loading ? (<><Loading inline size={13} /> Carregando…</>) : 'Continuar como visitante →'}
           </button>
           <button
             type="button"
@@ -148,12 +145,12 @@ export function WelcomeStep({
             disabled={loading}
             className="font-mono text-xs text-mathua-muted hover:text-mathua-primary min-h-[44px] px-4 disabled:opacity-50"
           >
-            ← Back
+            ← Voltar
           </button>
         </div>
         <p className="text-center mt-4">
           <Link href="/login" className="font-mono text-xs text-mathua-blue hover:underline">
-            Sign in for a saved run →
+            Entrar para salvar seu progresso →
           </Link>
         </p>
       </div>
@@ -162,12 +159,12 @@ export function WelcomeStep({
   return (
     <div className="max-w-4xl mx-auto">
       <div className="text-center mb-4 mt-6 sm:mt-8 px-2 min-w-0">
-        <div className="font-mono text-[11px] uppercase text-mathua-muted mb-3">Welcome to Mathua</div>
+        <div className="font-mono text-[11px] uppercase text-mathua-muted mb-3">Bem-vindo ao Mathua</div>
         <h1 className="font-serif text-2xl sm:text-4xl font-medium text-mathua-primary px-2">
-          Let&apos;s find your starting point
+          Vamos descobrir seu ponto de partida
         </h1>
         <p className="text-mathua-secondary text-sm mt-3 max-w-[500px] mx-auto px-2">
-          Select what you want to learn. We&apos;ll test your current knowledge and build a personalized plan.
+          Selecione o que você quer aprender. Vamos testar seu conhecimento atual e montar um plano personalizado.
         </p>
       </div>
 
@@ -178,7 +175,7 @@ export function WelcomeStep({
           aria-pressed={domains.length > 0 && domains.every(d => d.selected)}
           className="bg-mathua-surface border border-mathua-border rounded-none h-10 min-h-[36px] px-6 text-sm text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
         >
-          {domains.length > 0 && domains.every(d => d.selected) ? 'Deselect everything' : 'Select everything'}
+          {domains.length > 0 && domains.every(d => d.selected) ? 'Desmarcar tudo' : 'Selecionar tudo'}
         </button>
       </div>
 
@@ -198,7 +195,7 @@ export function WelcomeStep({
             >
               <div className="font-medium truncate sm:whitespace-normal sm:line-clamp-2 break-words text-[13px] sm:text-sm">{label}</div>
               <div className={`font-mono text-[10px] mt-1 truncate ${d.selected ? 'text-white/70' : 'text-mathua-muted'}`}>
-                {d.count} concepts
+                {d.count} conceitos
               </div>
             </button>
           )
@@ -213,7 +210,7 @@ export function WelcomeStep({
             disabled={loading}
             className="border border-mathua-blue bg-mathua-blue text-white hover:opacity-90 rounded-none h-12 min-h-[44px] px-6 sm:px-10 font-medium text-sm disabled:opacity-50 max-w-full mb-3"
           >
-            {loading ? (<><Loading inline size={13} /> Loading…</>) : 'Continue diagnostic →'}
+            {loading ? (<><Loading inline size={13} /> Carregando…</>) : 'Continuar diagnóstico →'}
           </button>
         )}
         <button
@@ -222,7 +219,7 @@ export function WelcomeStep({
           disabled={selectedCount === 0 || loading}
           className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 min-h-[44px] px-6 sm:px-10 font-medium text-sm disabled:opacity-50 max-w-full"
         >
-          {loading ? (<><Loading inline size={13} /> Loading…</>) : `Start diagnostic test (${selectedCount} concepts in scope)`}
+          {loading ? (<><Loading inline size={13} /> Carregando…</>) : `Iniciar teste diagnóstico (${selectedCount} conceitos no escopo)`}
         </button>
       </div>
 
@@ -237,7 +234,7 @@ export function WelcomeStep({
           href="/domains"
           className="font-mono text-xs text-mathua-muted hover:text-mathua-blue underline underline-offset-2 min-h-[44px] inline-flex items-center"
         >
-          Browse topics and start learning without the test →
+          Explorar tópicos e começar a aprender sem o teste →
         </Link>
       </div>
     </div>
@@ -307,7 +304,7 @@ export function DiagnosticStep({
   const shownNumber = progress ? progress.answered + (lastResult ? 0 : 1) : questionCount
   return (
     <>
-      <SectionHeader label={`Question ${shownNumber}`} title={conceptName} />
+      <SectionHeader label={`Questão ${shownNumber}`} title={conceptName} />
       <div className="max-w-2xl mx-auto px-2 sm:px-0 min-w-0 overflow-hidden">
         <ProgressBar
           answered={progress ? progress.answered : 0}
@@ -332,7 +329,7 @@ export function DiagnosticStep({
             onSubmit={e => { e.preventDefault(); onSubmit() }}
             className="flex flex-col sm:flex-row gap-3 min-w-0"
           >
-            <label htmlFor="onboard-answer" className="sr-only">Your answer</label>
+            <label htmlFor="onboard-answer" className="sr-only">Sua resposta</label>
             <MathAnswerInput
               id="onboard-answer"
               value={answerInput}
@@ -342,7 +339,7 @@ export function DiagnosticStep({
               disabled={loading || lastResult !== null}
               status={lastResult ? (lastResult.correct ? 'correct' : 'incorrect') : 'default'}
               inputMode={answerFormat.inputMode}
-              placeholder="Your answer..."
+              placeholder="Sua resposta..."
               className="sm:flex-1"
               focusRef={inputRef}
             />
@@ -351,7 +348,7 @@ export function DiagnosticStep({
               disabled={!answerInput.trim() || loading || lastResult !== null}
               className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 min-h-[36px] px-6 font-medium text-sm disabled:opacity-50 shrink-0 w-auto self-end sm:self-auto"
             >
-              Check Answer
+              Verificar resposta
             </button>
           </form>
             </>
@@ -365,7 +362,7 @@ export function DiagnosticStep({
                 disabled={loading}
                 className="shrink-0 font-mono text-[11px] text-mathua-muted hover:text-mathua-red underline underline-offset-2 disabled:opacity-50"
               >
-                {loading ? 'Submitting…' : "I don't know"}
+                {loading ? 'Enviando…' : 'Não sei'}
               </button>
             )}
           </div>
@@ -400,7 +397,7 @@ export function DiagnosticStep({
                 disabled={loading}
                 className="mt-3 font-mono text-[11px] text-mathua-muted hover:text-mathua-blue underline underline-offset-2 disabled:opacity-50"
               >
-                I made a silly mistake, retry
+                Cometi um erro bobo, tentar novamente
               </button>
             )}
           </div>
@@ -414,7 +411,7 @@ export function DiagnosticStep({
               onSkip={onSkip}
               skipsLeft={skipsLeft}
               onRestart={onRestart}
-              restartLabel="Restart diagnostic"
+              restartLabel="Reiniciar diagnóstico"
               retrying={loading}
             />
           </div>
@@ -426,12 +423,12 @@ export function DiagnosticStep({
               onClick={onNext}
               className="clear-of-tabs border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 font-medium text-sm shrink-0"
             >
-              Next →
+              Próxima →
             </button>
           </div>
         ) : lastResult && done && planError ? (
           <div className="mb-4 border border-mathua-red bg-mathua-surface p-4 text-left" role="alert">
-            <p className="font-mono text-xs text-mathua-red">Couldn&apos;t load your results.</p>
+            <p className="font-mono text-xs text-mathua-red">Não foi possível carregar seus resultados.</p>
             <p className="mt-1 font-mono text-[11px] text-mathua-muted break-words [overflow-wrap:anywhere]">{planError}</p>
             <div className="mt-3">
               <button
@@ -440,18 +437,18 @@ export function DiagnosticStep({
                 disabled={loading}
                 className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 h-10 font-mono text-xs disabled:opacity-50"
               >
-                {loading ? 'Loading…' : 'Load results'}
+                {loading ? 'Carregando…' : 'Carregar resultados'}
               </button>
             </div>
           </div>
         ) : lastResult && done ? (
           <div className="mb-4 text-center text-mathua-muted text-xs font-mono">
-            Preparing results…
+            Preparando resultados…
           </div>
         ) : null}
 
         <div className="text-center text-mathua-muted text-xs font-mono">
-          {accuracy.total > 0 && `${accuracy.correct}/${accuracy.total} correct`}
+          {accuracy.total > 0 && `${accuracy.correct}/${accuracy.total} acerto(s)`}
         </div>
       </div>
     </>
@@ -461,16 +458,15 @@ export function DiagnosticStep({
 export function ResultsStep({ plan, onStartPractice, demo }: { plan: GoalPlanRes; onStartPractice: () => void; demo?: boolean }) {
   return (
     <div className="max-w-3xl mx-auto min-w-0 overflow-hidden px-2 sm:px-0">
-      <SectionHeader label="Your results" title="Here's what we found" />
+      <SectionHeader label="Seus resultados" title="Veja o que encontramos" />
       {demo && (
         <div className="mt-4 border border-mathua-border bg-mathua-surface px-4 py-3">
           <p className="text-mathua-secondary text-sm">
-            This was a guest run. The plan is saved to this browser, but it is not attached to an
-            account yet. Create an account to keep it across devices.
+            Este foi um teste como visitante. O plano está salvo neste navegador, mas ainda não está vinculado a uma conta. Crie uma conta para mantê-lo em outros dispositivos.
           </p>
           <p className="mt-2">
             <Link href="/login" className="font-mono text-xs text-mathua-blue hover:underline">
-              Create an account to keep this plan →
+              Criar conta para manter este plano →
             </Link>
           </p>
         </div>
