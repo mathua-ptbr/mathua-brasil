@@ -140,7 +140,7 @@ describe('Header mobile nav menu', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
-    const profWrap = screen.getByRole('menu', { name: 'Profile' }).parentElement!
+    const profWrap = screen.getByRole('menu', { name: 'Perfil' }).parentElement!
     expect(profWrap.className).toMatch(/max-w-container/)
 
     cleanup()
@@ -314,7 +314,7 @@ describe('Header mobile nav menu', () => {
 
   it('offers the GitHub star link beside the theme control', () => {
     render(<Header />)
-    const link = screen.getByRole('link', { name: 'Star Mathua on GitHub' })
+    const link = screen.getByRole('link', { name: 'Favoritar o Mathua no GitHub' })
     expect(link).toHaveAttribute('href', 'https://github.com/chuma-beep/mathua')
     expect(link).toHaveAttribute('target', '_blank')
     expect(link).toHaveAttribute('rel', 'noreferrer')
@@ -326,7 +326,7 @@ describe('Header mobile nav menu', () => {
     expect(await screen.findByText('1.2k')).toBeInTheDocument()
     expect(fetchMock).toHaveBeenCalledTimes(1)
     expect(String(fetchMock.mock.calls[0][0])).toBe('/api/github-stars')
-    expect(screen.getByRole('link', { name: 'Star Mathua on GitHub' }))
+    expect(screen.getByRole('link', { name: 'Favoritar o Mathua no GitHub' }))
       .toHaveAttribute('title', '1,234 GitHub stars')
   })
 
@@ -334,7 +334,7 @@ describe('Header mobile nav menu', () => {
     render(<Header />)
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
     const menu = screen.getByRole('menu', { name: 'Navegação do site' })
-    const link = within(menu).getByRole('menuitem', { name: 'Star Mathua on GitHub' })
+    const link = within(menu).getByRole('menuitem', { name: 'Favoritar o Mathua no GitHub' })
     expect(link).toHaveAttribute('href', 'https://github.com/chuma-beep/mathua')
     expect(link).toHaveAttribute('target', '_blank')
     expect(link).toHaveAttribute('rel', 'noreferrer')
@@ -352,7 +352,7 @@ describe('Header profile menu', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
-    const panel = screen.getByRole('menu', { name: 'Profile' })
+    const panel = screen.getByRole('menu', { name: 'Perfil' })
 
     expect(panel.closest('.overflow-hidden')).toBeNull()
     expect(panel.closest('.mx-auto')).toBeNull()
@@ -369,7 +369,7 @@ describe('Header profile menu', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
-    const panel = screen.getByRole('menu', { name: 'Profile' })
+    const panel = screen.getByRole('menu', { name: 'Perfil' })
     // `top-full` against the sticky header, which is the containing block. `top-[calc(100%+8px)]`
     // would resolve against the row and reintroduce the offset that put it behind the page.
     expect(panel.className).toMatch(/top-full/)
@@ -388,17 +388,17 @@ describe('Header profile menu', () => {
 
     fireEvent.click(items[0])
     expect(pushMock).toHaveBeenCalledWith('/my-reports')
-    expect(screen.queryByRole('menu', { name: 'Profile' })).toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Perfil' })).toBeNull()
 
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     fireEvent.click(screen.getAllByRole('menuitem')[1])
     expect(pushMock).toHaveBeenCalledWith('/profile')
-    expect(screen.queryByRole('menu', { name: 'Profile' })).toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Perfil' })).toBeNull()
 
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     fireEvent.click(screen.getAllByRole('menuitem')[2])
     expect(pushMock).toHaveBeenCalledWith('/contact')
-    expect(screen.queryByRole('menu', { name: 'Profile' })).toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Perfil' })).toBeNull()
   })
 
   // The panel is no longer a descendant of the trigger, so outside-click has to test both.
@@ -432,29 +432,29 @@ describe('Header profile menu', () => {
     // inside an `inert` subtree, so without it the assertion passes whether or not the gate
     // exists, the panel is in the DOM either way and simply unreadable. Asking for the
     // inaccessible ones too is the only way to see that the gate removed it.
-    expect(screen.queryByRole('menu', { name: 'Profile', hidden: true })).toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Perfil', hidden: true })).toBeNull()
   })
 
   it('treats a click inside the panel as inside, not outside', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
-    const panel = screen.getByRole('menu', { name: 'Profile' })
+    const panel = screen.getByRole('menu', { name: 'Perfil' })
 
     fireEvent.mouseDown(panel)
-    expect(screen.queryByRole('menu', { name: 'Profile' })).not.toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Perfil' })).not.toBeNull()
 
     fireEvent.mouseDown(document.body)
-    expect(screen.queryByRole('menu', { name: 'Profile' })).toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Perfil' })).toBeNull()
   })
 
   it('closes on Escape', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
-    expect(screen.queryByRole('menu', { name: 'Profile' })).not.toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Perfil' })).not.toBeNull()
     fireEvent.keyDown(document, { key: 'Escape' })
-    expect(screen.queryByRole('menu', { name: 'Profile' })).toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Perfil' })).toBeNull()
   })
 
 })
@@ -466,7 +466,7 @@ describe('Header profile menu and the Admin entry', () => {
 
   const openProfile = () => fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
   const openCompass = () => fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
-  const profileItems = () => within(screen.getByRole('menu', { name: 'Profile' })).getAllByRole('menuitem')
+  const profileItems = () => within(screen.getByRole('menu', { name: 'Perfil' })).getAllByRole('menuitem')
   const adminItem = () => profileItems().find(i => i.textContent?.includes('Painel administrativo'))
 
   it.each(['admin', 'owner'])('offers Admin console to an %s', (role) => {

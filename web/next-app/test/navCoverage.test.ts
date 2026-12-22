@@ -124,6 +124,6 @@ describe('theme switching is reachable where it is needed', () => {
   it('gives the profile sidebar its own theme control', () => {
     const sidebar = readFileSync(join(process.cwd(), 'components/app-sidebar.tsx'), 'utf8')
     expect(sidebar).toMatch(/toggleTheme/)
-    expect(sidebar).toMatch(/aria-label="Toggle theme"/)
+    expect(sidebar).toMatch(/aria-label="Alternar tema"/)
   })
 })
