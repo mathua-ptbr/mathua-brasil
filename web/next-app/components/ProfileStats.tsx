@@ -59,7 +59,7 @@ export default function ProfileStats({ name, scores, avatarSeed, avatarUrl, avat
 
         <div className="flex flex-wrap gap-x-6 gap-y-3 mt-2.5">
           <div className="min-w-0">
-            <div className="font-mono text-[11px] text-mathua-muted">XP TODAY (NET)</div>
+            <div className="font-mono text-[11px] text-mathua-muted">XP HOJE (LÍQ.)</div>
             <div className="font-mono text-[16px] text-mathua-primary">
               {scores.xp_today}
               <span className="font-mono text-[11px] text-mathua-muted"> / {scores.daily_xp_goal}</span>
@@ -73,14 +73,14 @@ export default function ProfileStats({ name, scores, avatarSeed, avatarUrl, avat
           </div>
 
           <div className="min-w-0">
-            <div className="font-mono text-[11px] text-mathua-muted">TOTAL XP</div>
+            <div className="font-mono text-[11px] text-mathua-muted">XP TOTAL</div>
             <div className="font-mono text-[16px] text-mathua-primary">
               {scores.xp_total.toLocaleString()}
             </div>
           </div>
 
           <div className="min-w-0">
-            <div className="font-mono text-[11px] text-mathua-muted">STREAK</div>
+            <div className="font-mono text-[11px] text-mathua-muted">SEQUÊNCIA</div>
             <div className={`font-mono text-[16px] ${scores.current_streak > 0 ? 'text-mathua-blue' : 'text-mathua-muted'}`}>
               {scores.current_streak} day{scores.current_streak !== 1 ? 's' : ''}
             </div>

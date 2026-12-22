@@ -118,7 +118,7 @@ describe('theme switching is reachable where it is needed', () => {
     // hole above: valid code, no error, a capability gone.
     const header = readFileSync(join(process.cwd(), 'components/Header.tsx'), 'utf8')
     expect(header).toMatch(/toggleTheme/)
-    expect(header).toMatch(/aria-label="Toggle theme"/)
+    expect(header).toMatch(/aria-label="Alternar tema"/)
   })
 
   it('gives the profile sidebar its own theme control', () => {

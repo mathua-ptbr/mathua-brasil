@@ -77,9 +77,9 @@ export default function ProfileMenu({
           <>
             <DropdownMenuSeparator className="bg-mathua-border" />
             <DropdownMenuItem asChild className="rounded-none font-mono text-xs text-mathua-secondary focus:bg-mathua-surface-elevated focus:text-mathua-blue">
-              <a href="/admin" target="_blank" rel="noreferrer" aria-label="Admin console, opens in a new tab">
+              <a href="/admin" target="_blank" rel="noreferrer" aria-label="Painel administrativo, abre em uma nova aba">
                 <Shield size={15} aria-hidden="true" />
-                <span className="flex-1">Admin console</span>
+                <span className="flex-1">Painel administrativo</span>
                 {adminReports > 0 && (
                   <span className="font-mono text-[10px] tabular-nums text-mathua-red" aria-label={`${adminReports} reports need attention`}>
                     {adminReports}

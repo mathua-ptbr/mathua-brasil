@@ -63,7 +63,7 @@ export default function SubmitErrorBlock({
     >
       <p className="font-mono text-xs text-mathua-red">
         {sessionGone
-          ? 'Session expired, the server restarted and forgot this run.'
+          ? 'Sessão expirada: o servidor foi reiniciado e perdeu esta tentativa.'
           : error.headline ?? failureHeadline(failure)}
       </p>
       <p className="mt-1 font-mono text-[11px] text-mathua-muted break-words [overflow-wrap:anywhere]">
@@ -77,7 +77,7 @@ export default function SubmitErrorBlock({
             disabled={retrying}
             className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 h-10 font-mono text-xs disabled:opacity-50"
           >
-            {retrying ? 'Retrying…' : 'Retry'}
+            {retrying ? 'Tentando novamente…' : 'Tentar novamente'}
           </button>
         )}
         {!sessionGone && onSkip && !skipsExhausted && (
@@ -86,7 +86,7 @@ export default function SubmitErrorBlock({
             onClick={onSkip}
             className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue px-4 h-10 font-mono text-xs"
           >
-            Skip →
+            Pular →
           </button>
         )}
         <button

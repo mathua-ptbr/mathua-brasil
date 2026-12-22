@@ -54,7 +54,7 @@ describe('ProfileHeader', () => {
     // No stat strip anymore: the only "Mastered" is the breakdown sentence.
     expect(screen.queryByText('MASTERED')).toBeNull()
     // The old tile label is gone, but the cumulative XP value stays on the reach line.
-    expect(screen.queryByText('TOTAL XP')).toBeNull()
+    expect(screen.queryByText('XP TOTAL')).toBeNull()
     expect(screen.getByText(/120 XP no total/)).toBeTruthy()
     expect(screen.getByText(/Dominados 1 · Liberados/)).toBeTruthy()    
   })

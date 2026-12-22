@@ -10,58 +10,58 @@ export interface BriefingItem {
 // slow-answer threshold. Stated once up front so the test stays distraction-free.
 export const DIAGNOSTIC_BRIEFING: BriefingItem[] = [
   {
-    title: '25–45 questions · about 30–45 minutes',
-    detail: 'The test adapts to you. Clear answers mean fewer questions.',
+    title: '25–45 questões · cerca de 30–45 minutos',
+    detail: 'O teste se adapta a você. Respostas claras significam menos questões.',
   },
   {
-    title: 'Answer from what you know, no searching',
-    detail: 'Honest answers put you at the right starting point. Looked-up answers put you in the wrong place.',
+    title: 'Responda com o que você sabe, sem pesquisar',
+    detail: 'Respostas honestas colocam você no ponto de partida certo. Respostas pesquisadas colocam você no lugar errado.',
   },
   {
-    title: 'Speed counts',
-    detail: 'Fast correct answers show mastery and shorten the test.',
+    title: 'A velocidade conta',
+    detail: 'Respostas certas e rápidas mostram domínio e encurtam o teste.',
   },
   {
-    title: 'Pause anytime',
-    detail: 'Leave and pick up where you stopped.',
+    title: 'Pause quando quiser',
+    detail: 'Saia e retome de onde parou.',
   },
 ]
 
 export const QUIZ_BRIEFING: BriefingItem[] = [
   {
-    title: 'Up to 5 questions · closed book',
-    detail: 'No countdown is shown. A slow answer is still graded. Keep books and notes shut.',
+    title: 'Até 5 questões · sem consulta',
+    detail: 'Não há cronômetro visível. Mesmo respostas lentas são corrigidas. Mantenha livros e anotações fechados.',
   },
   {
-    title: 'Covers what you are still learning',
-    detail: 'Questions come from concepts you have learned but not yet mastered.',
+    title: 'Cobre o que você ainda está aprendendo',
+    detail: 'As questões vêm de conceitos que você já estudou, mas ainda não dominou.',
   },
   {
-    title: 'A wrong answer points to the concept',
-    detail: 'The verdict stays short during the check. Concepts worth revisiting are listed at the end and open in Learn for the full explanation.',
+    title: 'Uma resposta errada aponta para o conceito',
+    detail: 'O feedback fica curto durante a verificação. Os conceitos que valem revisão aparecem no final e abrem em Aprender com a explicação completa.',
   },
   {
-    title: 'XP for each correct answer · retake when due',
-    detail: 'A retake opens again once you have earned enough XP for the next check.',
+    title: 'XP por cada acerto · refaça quando estiver disponível',
+    detail: 'Uma nova tentativa abre assim que você ganhar XP suficiente para a próxima verificação.',
   },
 ]
 
 export const REVIEW_BRIEFING: BriefingItem[] = [
   {
-    title: 'Only what is due for review',
-    detail: 'Questions come from concepts whose memory is fading.',
+    title: 'Apenas o que está pendente de revisão',
+    detail: 'As questões vêm de conceitos que estão começando a ser esquecidos.',
   },
   {
-    title: 'Answer from what you remember, no searching',
-    detail: 'Honest answers recalibrate your next review date.',
+    title: 'Responda com o que você lembra, sem pesquisar',
+    detail: 'Respostas honestas recalibram sua próxima data de revisão.',
   },
   {
-    title: 'Speed counts',
-    detail: 'Fast correct answers show the memory is solid.',
+    title: 'A velocidade conta',
+    detail: 'Respostas certas e rápidas mostram que o conteúdo está consolidado.',
   },
   {
-    title: 'XP for each correct answer',
-    detail: 'Reviews record progress and XP like practice.',
+    title: 'XP por cada acerto',
+    detail: 'As revisões registram progresso e XP como na prática.',
   },
 ]
 

@@ -89,7 +89,7 @@ describe('Header mobile nav menu', () => {
 
   it('renders a collapsed Compass menu button with no menu items visible', () => {
     render(<Header />)
-    const button = screen.getByRole('button', { name: 'Open navigation menu' })
+    const button = screen.getByRole('button', { name: 'Abrir menu de navegação' })
     expect(button).toHaveAttribute('aria-expanded', 'false')
     expect(button).toHaveAttribute('aria-haspopup', 'menu')
     expect(screen.queryAllByRole('menuitem')).toHaveLength(0)
@@ -129,8 +129,8 @@ describe('Header mobile nav menu', () => {
   // that opened it, the same class of fault as the border, one axis over.
   it('anchors each panel to the capped row rather than the viewport', () => {
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
-    const navWrap = screen.getByRole('menu', { name: 'Site navigation' }).parentElement!
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
+    const navWrap = screen.getByRole('menu', { name: 'Navegação do site' }).parentElement!
     expect(navWrap.className).toMatch(/max-w-container/)
 
     // The profile panel only exists for a signed-in caller, so that half needs its own render.
@@ -139,7 +139,7 @@ describe('Header mobile nav menu', () => {
     cleanup()
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open profile menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     const profWrap = screen.getByRole('menu', { name: 'Profile' }).parentElement!
     expect(profWrap.className).toMatch(/max-w-container/)
 
@@ -149,8 +149,8 @@ describe('Header mobile nav menu', () => {
 
   it('renders the nav panel outside the row, with nothing clipping it', () => {
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
-    const panel = screen.getByRole('menu', { name: 'Site navigation' })
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
+    const panel = screen.getByRole('menu', { name: 'Navegação do site' })
 
     // The header used to hide by collapsing a `min-h-0 overflow-hidden` wrapper, and a panel
     // inside it painted behind the page. The header slides on a transform now and keeps no
@@ -171,7 +171,7 @@ describe('Header mobile nav menu', () => {
 
   it('opens the overflow links with correct hrefs on click', () => {
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
     const items = screen.getAllByRole('menuitem')
     // The star item carries a count once GitHub answers ("Star1.2k"), which is
     // deliberately part of its text. Compare the labels, not the number.
@@ -186,7 +186,7 @@ describe('Header mobile nav menu', () => {
     for (const href of hrefs) {
       expect(hrefs.filter(h => h === href)).toHaveLength(1)
     }
-    expect(screen.getByRole('button', { name: 'Open navigation menu' }))
+    expect(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
       .toHaveAttribute('aria-expanded', 'true')
   })
 
@@ -202,8 +202,8 @@ describe('Header mobile nav menu', () => {
         ]}
       />
     )
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
-    const menu = screen.getByRole('menu', { name: 'Site navigation' })
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
+    const menu = screen.getByRole('menu', { name: 'Navegação do site' })
     const labels = within(menu).getAllByRole('menuitem').map(i => i.textContent?.replace(/\d[\d.]*k?$/, ''))
     expect(labels).toEqual(['Graph', 'Docs', 'Architecture', 'Contributing', 'Note', 'Discord', 'Star'])
   })
@@ -272,8 +272,8 @@ describe('Header mobile nav menu', () => {
         ]}
       />
     )
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
-    const menu = screen.getByRole('menu', { name: 'Site navigation' })
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
+    const menu = screen.getByRole('menu', { name: 'Navegação do site' })
     const arch = within(menu).getByRole('menuitem', { name: 'Architecture' })
     expect(arch).toHaveAttribute('aria-current', 'page')
     mockPathname = '/'
@@ -281,7 +281,7 @@ describe('Header mobile nav menu', () => {
 
   it('closes on Escape', () => {
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
     expect(screen.getAllByRole('menuitem')).toHaveLength(6)
     fireEvent.keyDown(document, { key: 'Escape' })
     expect(screen.queryAllByRole('menuitem')).toHaveLength(0)
@@ -289,7 +289,7 @@ describe('Header mobile nav menu', () => {
 
   it('spins forward on open and reverses on close without crashing', () => {
     render(<Header />)
-    const button = screen.getByRole('button', { name: 'Open navigation menu' })
+    const button = screen.getByRole('button', { name: 'Abrir menu de navegação' })
     fireEvent.click(button)
     expect(screen.getAllByRole('menuitem')).toHaveLength(6)
     fireEvent.click(button)
@@ -300,7 +300,7 @@ describe('Header mobile nav menu', () => {
 
   it('closes when a link is clicked', () => {
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
     fireEvent.click(screen.getByRole('menuitem', { name: 'Leaderboard' }))
     expect(screen.queryAllByRole('menuitem')).toHaveLength(0)
   })
@@ -308,7 +308,7 @@ describe('Header mobile nav menu', () => {
   it('theme toggle plays the sun-moon animation and toggles the theme', () => {
     toggleThemeMock.mockClear()
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Toggle theme' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Alternar tema' }))
     expect(toggleThemeMock).toHaveBeenCalledTimes(1)
   })
 
@@ -332,8 +332,8 @@ describe('Header mobile nav menu', () => {
 
   it('offers the labelled star link from the mobile navigation menu', () => {
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
-    const menu = screen.getByRole('menu', { name: 'Site navigation' })
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
+    const menu = screen.getByRole('menu', { name: 'Navegação do site' })
     const link = within(menu).getByRole('menuitem', { name: 'Star Mathua on GitHub' })
     expect(link).toHaveAttribute('href', 'https://github.com/chuma-beep/mathua')
     expect(link).toHaveAttribute('target', '_blank')
@@ -351,7 +351,7 @@ describe('Header profile menu', () => {
     // assertion is stated against what actually clips: no ancestor, and not the inner row.
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open profile menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     const panel = screen.getByRole('menu', { name: 'Profile' })
 
     expect(panel.closest('.overflow-hidden')).toBeNull()
@@ -368,7 +368,7 @@ describe('Header profile menu', () => {
   it('anchors the profile panel below the header, like the nav panel', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open profile menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     const panel = screen.getByRole('menu', { name: 'Profile' })
     // `top-full` against the sticky header, which is the containing block. `top-[calc(100%+8px)]`
     // would resolve against the row and reintroduce the offset that put it behind the page.
@@ -379,7 +379,7 @@ describe('Header profile menu', () => {
   it('offers Notifications, Profile, Contact, then Sign out, and each closes the menu', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open profile menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     const items = screen.getAllByRole('menuitem')
     // Contact sits between the account links and the sign-out action so that a
     // learner who cannot find the footer still has a route to a person while
@@ -390,12 +390,12 @@ describe('Header profile menu', () => {
     expect(pushMock).toHaveBeenCalledWith('/my-reports')
     expect(screen.queryByRole('menu', { name: 'Profile' })).toBeNull()
 
-    fireEvent.click(screen.getByRole('button', { name: 'Open profile menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     fireEvent.click(screen.getAllByRole('menuitem')[1])
     expect(pushMock).toHaveBeenCalledWith('/profile')
     expect(screen.queryByRole('menu', { name: 'Profile' })).toBeNull()
 
-    fireEvent.click(screen.getByRole('button', { name: 'Open profile menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     fireEvent.click(screen.getAllByRole('menuitem')[2])
     expect(pushMock).toHaveBeenCalledWith('/contact')
     expect(screen.queryByRole('menu', { name: 'Profile' })).toBeNull()
@@ -421,7 +421,7 @@ describe('Header profile menu', () => {
     // `hidden: true` because the header is `inert` while the chrome is hidden, which is the
     // point: the trigger is no longer reachable by a real user either, so there is nothing to
     // press and the panel cannot be opened at all.
-    const trigger = screen.getByRole('button', { name: 'Open profile menu', hidden: true })
+    const trigger = screen.getByRole('button', { name: 'Abrir menu do perfil', hidden: true })
     // Pressed directly because the header is `inert` while the chrome is hidden, which is the
     // point: a real user cannot reach it either. jsdom still runs the handler, so this reaches the
     // `open` state the gate is supposed to be filtering on.
@@ -438,7 +438,7 @@ describe('Header profile menu', () => {
   it('treats a click inside the panel as inside, not outside', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open profile menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     const panel = screen.getByRole('menu', { name: 'Profile' })
 
     fireEvent.mouseDown(panel)
@@ -451,7 +451,7 @@ describe('Header profile menu', () => {
   it('closes on Escape', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open profile menu' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
     expect(screen.queryByRole('menu', { name: 'Profile' })).not.toBeNull()
     fireEvent.keyDown(document, { key: 'Escape' })
     expect(screen.queryByRole('menu', { name: 'Profile' })).toBeNull()
@@ -464,10 +464,10 @@ describe('Header profile menu', () => {
 describe('Header profile menu and the Admin entry', () => {
   afterEach(() => { mockUser = null })
 
-  const openProfile = () => fireEvent.click(screen.getByRole('button', { name: 'Open profile menu' }))
-  const openCompass = () => fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
+  const openProfile = () => fireEvent.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }))
+  const openCompass = () => fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
   const profileItems = () => within(screen.getByRole('menu', { name: 'Profile' })).getAllByRole('menuitem')
-  const adminItem = () => profileItems().find(i => i.textContent?.includes('Admin console'))
+  const adminItem = () => profileItems().find(i => i.textContent?.includes('Painel administrativo'))
 
   it.each(['admin', 'owner'])('offers Admin console to an %s', (role) => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis', role }
@@ -499,8 +499,8 @@ describe('Header profile menu and the Admin entry', () => {
   it('does not also put Admin in the compass overflow', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis', role: 'owner' }
     render(<Header />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
-    const hrefs = within(screen.getByRole('menu', { name: 'Site navigation' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
+    const hrefs = within(screen.getByRole('menu', { name: 'Navegação do site' }))
       .getAllByRole('menuitem').map(i => i.getAttribute('href'))
     expect(hrefs).not.toContain('/admin')
   })
@@ -518,7 +518,7 @@ describe('Header profile menu and the Admin entry', () => {
 
     const leaderboard = screen.getByRole('menuitem', { name: 'Leaderboard' })
     fireEvent.mouseDown(leaderboard)
-    expect(screen.queryByRole('menu', { name: 'Site navigation' })).not.toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Navegação do site' })).not.toBeNull()
     // Still the same element, still attached, still pointing where it did.
     expect(document.body.contains(leaderboard)).toBe(true)
     expect(leaderboard.getAttribute('href')).toBe('/leaderboard')
@@ -566,8 +566,8 @@ describe('Header leaderboard privacy', () => {
     // More is still the route to everything else, so the filter cannot have emptied it.
     expect(within(more).getByRole('menuitem', { name: 'Glossary' })).toBeInTheDocument()
 
-    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }))
-    const compass = screen.getByRole('menu', { name: 'Site navigation' })
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
+    const compass = screen.getByRole('menu', { name: 'Navegação do site' })
     expect(within(compass).queryByRole('menuitem', { name: 'Leaderboard' })).toBeNull()
     expect(within(compass).getByRole('menuitem', { name: 'Glossary' })).toBeInTheDocument()
   })

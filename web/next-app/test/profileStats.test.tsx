@@ -11,9 +11,9 @@ const scores = {
 describe('ProfileStats', () => {
   it('shows signed lifetime and daily XP net values', () => {
     render(<ProfileStats name="Tester" scores={scores} />)
-    expect(screen.getByText('TOTAL XP')).toBeDefined()
+    expect(screen.getByText('XP TOTAL')).toBeDefined()
     expect(screen.getByText('-40')).toBeDefined()
-    expect(screen.getByText('XP TODAY (NET)')).toBeDefined()
+    expect(screen.getByText('XP HOJE (LÍQ.)')).toBeDefined()
     expect(screen.getByText('-5')).toBeDefined()
   })
 })

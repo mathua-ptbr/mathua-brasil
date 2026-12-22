@@ -319,8 +319,8 @@ export default function Header({ links }: HeaderProps) {
                 href="https://github.com/chuma-beep/mathua"
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Star Mathua on GitHub"
-                title={stars !== null ? `${stars.toLocaleString()} GitHub stars` : 'Star Mathua on GitHub'}
+                aria-label="Favoritar o Mathua no GitHub"
+                title={stars !== null ? `${stars.toLocaleString()} GitHub stars` : 'Favoritar o Mathua no GitHub'}
                 onMouseEnter={() => animateGithub(githubRef)}
                 onMouseLeave={() => githubRef.current?.stopAnimation()}
                 className="group flex h-11 items-center gap-1.5 font-mono text-xs leading-none whitespace-nowrap text-mathua-muted transition-colors hover:text-mathua-blue"
@@ -341,7 +341,7 @@ export default function Header({ links }: HeaderProps) {
               <button
                 type="button"
                 onClick={handleThemeToggle}
-                aria-label="Toggle theme"
+                aria-label="Alternar tema"
                 className="flex h-11 w-11 items-center justify-center leading-none text-mathua-muted bg-transparent border-none cursor-pointer hover:text-mathua-blue transition-colors"
               >
                 <SunMoon ref={sunMoonRef} size={15} isAnimated={false} />
@@ -353,7 +353,7 @@ export default function Header({ links }: HeaderProps) {
                 <button
                   type="button"
                   onClick={toggleNav}
-                  aria-label="Open navigation menu"
+                  aria-label="Abrir menu de navegação"
                   aria-expanded={navOpen}
                   aria-haspopup="menu"
                   className="flex items-center justify-center min-h-[44px] min-w-[44px] text-mathua-muted bg-transparent border-none cursor-pointer hover:text-mathua-blue transition-colors"
@@ -367,7 +367,7 @@ export default function Header({ links }: HeaderProps) {
                 <button
                   type="button"
                   onClick={() => setOpen(o => !o)}
-                  aria-label="Open profile menu"
+                  aria-label="Abrir menu do perfil"
                   aria-expanded={open}
                   aria-haspopup="menu"
                   className="rounded-full p-0.5 border border-transparent hover:border-mathua-border focus:outline-none focus:border-mathua-blue transition-colors"
@@ -398,7 +398,7 @@ export default function Header({ links }: HeaderProps) {
                   <div className="absolute inset-y-0 left-1/2 w-full max-w-container -translate-x-1/2 pointer-events-none">
                     <div
                       role="menu"
-                      aria-label="Site navigation"
+                      aria-label="Navegação do site"
                       ref={navPanelRef}
                       className="pointer-events-auto absolute right-4 md:right-6 top-full min-w-[200px] bg-mathua-surface border border-mathua-border shadow-lg py-1 z-50 md:hidden"
                     >
@@ -434,7 +434,7 @@ export default function Header({ links }: HeaderProps) {
                         role="menuitem"
                         target="_blank"
                         rel="noreferrer"
-                        aria-label="Star Mathua on GitHub"
+                        aria-label="Favoritar o Mathua no GitHub"
                         onClick={() => setNavOpen(false)}
                         onMouseEnter={() => animateGithub(githubMenuRef)}
                         onMouseLeave={() => githubMenuRef.current?.stopAnimation()}
@@ -503,7 +503,7 @@ export default function Header({ links }: HeaderProps) {
             }}
             className="w-full text-left px-3 py-2 font-mono text-xs text-mathua-muted hover:text-mathua-blue hover:bg-mathua-surface-elevated transition-colors"
           >
-            Profile
+            Perfil
           </button>
           <button
             type="button"

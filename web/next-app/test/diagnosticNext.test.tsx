@@ -177,10 +177,10 @@ describe('WelcomeStep briefing', () => {
     render(<WelcomeStep {...welcomeProps} confirming />)
     expect(screen.getByText('Antes de começar')).toBeInTheDocument()
     expect(screen.getByText('O que esperar')).toBeInTheDocument()
-    expect(screen.getByText('25–45 questions · about 30–45 minutes')).toBeInTheDocument()
-    expect(screen.getByText('Answer from what you know, no searching')).toBeInTheDocument()
-    expect(screen.getByText('Speed counts')).toBeInTheDocument()
-    expect(screen.getByText('Pause anytime')).toBeInTheDocument()
+    expect(screen.getByText('25–45 questões · cerca de 30–45 minutos')).toBeInTheDocument()
+    expect(screen.getByText('Responda com o que você sabe, sem pesquisar')).toBeInTheDocument()
+    expect(screen.getByText('A velocidade conta')).toBeInTheDocument()
+    expect(screen.getByText('Pause quando quiser')).toBeInTheDocument()
     expect(screen.queryByText(/frontier/i)).toBeNull()
   })
 
@@ -250,7 +250,7 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
     )
     expect(screen.getByRole('alert')).toBeInTheDocument()
     expect(screen.getByText('(503) boom')).toBeInTheDocument()
-    fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }))
     expect(onRetry).toHaveBeenCalledTimes(1)
   })
 
@@ -269,7 +269,7 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
         onRetrySubmit={onRetrySubmit}
       />,
     )
-    fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }))
     expect(onRetrySubmit).toHaveBeenCalledTimes(1)
     expect(onSubmit).not.toHaveBeenCalled()
   })
@@ -281,9 +281,9 @@ describe('DiagnosticStep Next button', () => {  it('shows no Next button before 
         submitError={{ message: 'diagnostic session not found', status: 404 }}
       />,
     )
-    expect(screen.getByText(/Session expired/)).toBeInTheDocument()
-    expect(screen.queryByRole('button', { name: 'Retry' })).toBeNull()
-    expect(screen.queryByRole('button', { name: 'Skip →' })).toBeNull()
+    expect(screen.getByText(/Sessão expirada/)).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Tentar novamente' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Pular →' })).toBeNull()
     expect(screen.getByRole('button', { name: 'Reiniciar diagnóstico' })).toBeInTheDocument()
   })
 
@@ -477,11 +477,11 @@ describe('onboard diagnostic flow', () => {
 
     await screen.findByRole('alert')
     expect(screen.getByText('(503) failed to get next question')).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Retry' })).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Skip →' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Tentar novamente' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Pular →' })).toBeInTheDocument()
     expect(answerValue(await findAnswerField())).toBe('5')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }))
     await screen.findByText('Nice!')
     fireEvent.click(screen.getByRole('button', { name: 'Próxima →' }))
     await screen.findByText('Q2 text')
@@ -515,9 +515,9 @@ describe('onboard diagnostic flow', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
     await screen.findByRole('alert')
-    expect(screen.getByText(/Session expired/)).toBeInTheDocument()
-    expect(screen.queryByRole('button', { name: 'Retry' })).toBeNull()
-    expect(screen.queryByRole('button', { name: 'Skip →' })).toBeNull()
+    expect(screen.getByText(/Sessão expirada/)).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Tentar novamente' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Pular →' })).toBeNull()
     expect(vi.mocked(skipGoalQuestion)).not.toHaveBeenCalled()
   })
 
@@ -534,7 +534,7 @@ describe('onboard diagnostic flow', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
     await screen.findByRole('alert')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Skip →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Pular →' }))
     await screen.findByText('Q3 text')
     expect(vi.mocked(skipGoalQuestion)).toHaveBeenCalledTimes(1)
     expect(screen.queryByRole('alert')).toBeNull()
@@ -593,7 +593,7 @@ describe('QuizHost manual advance', () => {
     render(<QuizHost />)
     // Intro briefing gates the start, timing begins at Start, not mount.
     expect(screen.getByText('Before you start')).toBeInTheDocument()
-    expect(screen.getByText('Up to 5 questions · closed book')).toBeInTheDocument()
+    expect(screen.getByText('Até 5 questões · sem consulta')).toBeInTheDocument()
     expect(screen.queryByText('Quiz Q1 text')).toBeNull()
     fireEvent.click(screen.getByRole('button', { name: 'Start quiz →' }))
     await screen.findByText('Quiz Q1 text')
@@ -716,7 +716,7 @@ describe('QuizHost manual advance', () => {
     await screen.findByRole('alert')
     expect(screen.getByText('(503) failed to get next quiz question')).toBeInTheDocument()
 
-    fireEvent.click(screen.getByRole('button', { name: 'Skip →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Pular →' }))
     await screen.findByText('Quiz Q3 text')
     expect(vi.mocked(skipQuizQuestion)).toHaveBeenCalledTimes(1)
   })

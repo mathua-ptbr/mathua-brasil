@@ -57,7 +57,7 @@ describe('AppSidebar', () => {
 
   it('shows the moderation queue alert in the profile menu', () => {
     renderSidebar({ isAdmin: true, adminReports: 3 })
-    expect(screen.queryByRole('link', { name: /Admin console/ })).toBeNull()
+    expect(screen.queryByRole('link', { name: /Painel administrativo/ })).toBeNull()
     fireEvent.pointerDown(screen.getByRole('button', { name: 'Ada, account menu' }), { button: 0 })
     expect(screen.getByLabelText('3 reports need attention')).toBeInTheDocument()
   })
@@ -249,15 +249,15 @@ describe('AppSidebar', () => {
     // The entry is behind the profile photo, not in the daily navigation. The server still
     // re-checks the role on every admin request; this guards the prop and the placement.
     const { unmount } = renderSidebar({ isAdmin: true })
-    expect(screen.queryByRole('link', { name: /Admin console/ })).toBeNull()
+    expect(screen.queryByRole('link', { name: /Painel administrativo/ })).toBeNull()
     fireEvent.pointerDown(screen.getByRole('button', { name: 'Ada, account menu' }), { button: 0 })
-    const admin = screen.getByRole('menuitem', { name: /Admin console/ })
+    const admin = screen.getByRole('menuitem', { name: /Painel administrativo/ })
     expect(admin).toHaveAttribute('target', '_blank')
     unmount()
 
     renderSidebar()
     fireEvent.pointerDown(screen.getByRole('button', { name: 'Ada, account menu' }), { button: 0 })
-    expect(screen.queryByRole('link', { name: /Admin console/ })).toBeNull()
+    expect(screen.queryByRole('link', { name: /Painel administrativo/ })).toBeNull()
   })
 
   // A learner who turns leaderboards off asked for the surface to go away, so the
