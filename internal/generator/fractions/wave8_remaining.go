@@ -54,7 +54,7 @@ func (g *w8FracRemainingGen) Generate(ctx generator.GeneratorContext) generator.
 	case "remaining_two_step":
 		return w8RemainingTwoStep(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w8RP(o int, q, a, ex string, f map[string]string) generator.Problem {
@@ -93,14 +93,14 @@ func w8ImproperNumberLine(kp int) generator.Problem {
 	w8RPI(f, "remainder", rem)
 	switch kp {
 	case 1:
-		return w8RP(kp, fmt.Sprintf("Write \\(%d/%d\\) as a mixed number. What is the whole-number part? (enter a number)", a, b), strconv.Itoa(whole),
-			fmt.Sprintf("\\(%d=%d\\times%d+%d\\), so the whole part is %d.", a, whole, b, rem, whole), f)
+		return w8RP(kp, fmt.Sprintf("Escreva \\(%d/%d\\) como número misto. Qual é a parte inteira? (digite um número)", a, b), strconv.Itoa(whole),
+			fmt.Sprintf("\\(%d=%d\\times%d+%d\\), logo a parte inteira é %d.", a, whole, b, rem, whole), f)
 	case 2:
-		return w8RP(kp, fmt.Sprintf("Write \\(%d/%d\\) as a mixed number. What is the numerator of the fractional part? (enter a number)", a, b), strconv.Itoa(rem),
-			fmt.Sprintf("\\(%d=%d\\times%d+%d\\), so the fractional numerator is %d.", a, whole, b, rem, rem), f)
+		return w8RP(kp, fmt.Sprintf("Escreva \\(%d/%d\\) como número misto. Qual é o numerador da parte fracionária? (digite um número)", a, b), strconv.Itoa(rem),
+			fmt.Sprintf("\\(%d=%d\\times%d+%d\\), logo o numerador da fração é %d.", a, whole, b, rem, rem), f)
 	default:
-		return w8RP(kp, fmt.Sprintf("The point \\(%d/%d\\) lies between which two consecutive whole numbers? Enter the lower whole number.", a, b), strconv.Itoa(whole),
-			fmt.Sprintf("\\(%d/%d\\) is between %d and %d, so the lower whole number is %d.", a, b, whole, whole+1, whole), f)
+		return w8RP(kp, fmt.Sprintf("O ponto \\(%d/%d\\) está entre quais dois números inteiros consecutivos? Digite o menor inteiro.", a, b), strconv.Itoa(whole),
+			fmt.Sprintf("\\(%d/%d\\) está entre %d e %d, logo o menor inteiro é %d.", a, b, whole, whole+1, whole), f)
 	}
 }
 
@@ -139,14 +139,14 @@ func w8OrderThree(kp int) generator.Problem {
 		w8RPI(f, "lcm", lcm)
 		switch kp {
 		case 1:
-			return w8RP(kp, fmt.Sprintf("Which fraction is smallest: \\(%d/%d\\), \\(%d/%d\\) or \\(%d/%d\\)? Enter 1, 2 or 3.", a1, b1, a2, b2, a3, b3), strconv.Itoa(small),
-				fmt.Sprintf("Compare with a common denominator or cross products. The smallest is fraction %d.", small), f)
+			return w8RP(kp, fmt.Sprintf("Qual fração é menor: \\(%d/%d\\), \\(%d/%d\\) ou \\(%d/%d\\)? Digite 1, 2 ou 3.", a1, b1, a2, b2, a3, b3), strconv.Itoa(small),
+				fmt.Sprintf("Compare usando denominador comum ou produtos cruzados. A menor é a fração %d.", small), f)
 		case 2:
-			return w8RP(kp, fmt.Sprintf("Which fraction is largest: \\(%d/%d\\), \\(%d/%d\\) or \\(%d/%d\\)? Enter 1, 2 or 3.", a1, b1, a2, b2, a3, b3), strconv.Itoa(large),
-				fmt.Sprintf("The largest is fraction %d.", large), f)
+			return w8RP(kp, fmt.Sprintf("Qual fração é maior: \\(%d/%d\\), \\(%d/%d\\) ou \\(%d/%d\\)? Digite 1, 2 ou 3.", a1, b1, a2, b2, a3, b3), strconv.Itoa(large),
+				fmt.Sprintf("A maior é a fração %d.", large), f)
 		default:
-			return w8RP(kp, fmt.Sprintf("What is the least common denominator of %d, %d and %d? (enter a number)", b1, b2, b3), strconv.Itoa(lcm),
-				fmt.Sprintf("The least common multiple of %d, %d and %d is %d.", b1, b2, b3, lcm), f)
+			return w8RP(kp, fmt.Sprintf("Qual é o menor denominador comum de %d, %d e %d? (digite um número)", b1, b2, b3), strconv.Itoa(lcm),
+				fmt.Sprintf("O mínimo múltiplo comum de %d, %d e %d é %d.", b1, b2, b3, lcm), f)
 		}
 	}
 }
@@ -164,22 +164,22 @@ func w8AddNumberLine(kp int) generator.Problem {
 	w8RPI(f, "gcd", g)
 	switch kp {
 	case 1:
-		return w8RP(kp, fmt.Sprintf("Add \\(%d/%d+%d/%d\\) using the number line. What is the numerator before simplifying? (enter a number)", a, b, c, b), strconv.Itoa(num),
-			fmt.Sprintf("The denominators match, so add the numerators: \\(%d+%d=%d\\).", a, c, num), f)
+		return w8RP(kp, fmt.Sprintf("Some \\(%d/%d+%d/%d\\) usando a reta numérica. Qual é o numerador antes de simplificar? (digite um número)", a, b, c, b), strconv.Itoa(num),
+			fmt.Sprintf("Os denominadores são iguais, então some os numeradores: \\(%d+%d=%d\\).", a, c, num), f)
 	case 2:
-		return w8RP(kp, fmt.Sprintf("For \\(%d/%d+%d/%d\\), what is the common denominator? (enter a number)", a, b, c, b), strconv.Itoa(b),
-			fmt.Sprintf("Both fractions already have denominator %d.", b), f)
+		return w8RP(kp, fmt.Sprintf("Para \\(%d/%d+%d/%d\\), qual é o denominador comum? (digite um número)", a, b, c, b), strconv.Itoa(b),
+			fmt.Sprintf("As duas frações já têm denominador %d.", b), f)
 	default:
 		if g == 1 {
-			return w8RP(kp, fmt.Sprintf("Simplify \\(%d/%d\\). What is the numerator? (enter a number)", num, b), strconv.Itoa(num),
-				fmt.Sprintf("The fraction \\(%d/%d\\) is already in lowest terms.", num, b), f)
+			return w8RP(kp, fmt.Sprintf("Simplifique \\(%d/%d\\). Qual é o numerador? (digite um número)", num, b), strconv.Itoa(num),
+				fmt.Sprintf("A fração \\(%d/%d\\) já está na forma irredutível.", num, b), f)
 		}
 		if g == 1 {
-			return w8RP(kp, fmt.Sprintf("Simplify \\(%d/%d\\). What is the numerator? (enter a number)", num, b), strconv.Itoa(num),
-				fmt.Sprintf("The fraction \\(%d/%d\\) is already in lowest terms.", num, b), f)
+			return w8RP(kp, fmt.Sprintf("Simplifique \\(%d/%d\\). Qual é o numerador? (digite um número)", num, b), strconv.Itoa(num),
+				fmt.Sprintf("A fração \\(%d/%d\\) já está na forma irredutível.", num, b), f)
 		}
-		return w8RP(kp, fmt.Sprintf("Simplify \\(%d/%d\\). What is the numerator? (enter a number)", num, b), strconv.Itoa(num/g),
-			fmt.Sprintf("Divide numerator and denominator by %d: \\(%d/%d\\).", g, num/g, b/g), f)
+		return w8RP(kp, fmt.Sprintf("Simplifique \\(%d/%d\\). Qual é o numerador? (digite um número)", num, b), strconv.Itoa(num/g),
+			fmt.Sprintf("Divida numerador e denominador por %d: \\(%d/%d\\).", g, num/g, b/g), f)
 	}
 }
 
@@ -196,22 +196,22 @@ func w8SubNumberLine(kp int) generator.Problem {
 	w8RPI(f, "gcd", g)
 	switch kp {
 	case 1:
-		return w8RP(kp, fmt.Sprintf("Subtract \\(%d/%d-%d/%d\\) using the number line. What is the numerator before simplifying? (enter a number)", a, b, c, b), strconv.Itoa(num),
-			fmt.Sprintf("The denominators match, so subtract the numerators: \\(%d-%d=%d\\).", a, c, num), f)
+		return w8RP(kp, fmt.Sprintf("Subtraia \\(%d/%d-%d/%d\\) usando a reta numérica. Qual é o numerador antes de simplificar? (digite um número)", a, b, c, b), strconv.Itoa(num),
+			fmt.Sprintf("Os denominadores são iguais, então subtraia os numeradores: \\(%d-%d=%d\\).", a, c, num), f)
 	case 2:
-		return w8RP(kp, fmt.Sprintf("For \\(%d/%d-%d/%d\\), what is the common denominator? (enter a number)", a, b, c, b), strconv.Itoa(b),
-			fmt.Sprintf("Both fractions already have denominator %d.", b), f)
+		return w8RP(kp, fmt.Sprintf("Para \\(%d/%d-%d/%d\\), qual é o denominador comum? (digite um número)", a, b, c, b), strconv.Itoa(b),
+			fmt.Sprintf("As duas frações já têm denominador %d.", b), f)
 	default:
 		if g == 1 {
-			return w8RP(kp, fmt.Sprintf("Simplify \\(%d/%d\\). What is the numerator? (enter a number)", num, b), strconv.Itoa(num),
-				fmt.Sprintf("The fraction \\(%d/%d\\) is already in lowest terms.", num, b), f)
+			return w8RP(kp, fmt.Sprintf("Simplifique \\(%d/%d\\). Qual é o numerador? (digite um número)", num, b), strconv.Itoa(num),
+				fmt.Sprintf("A fração \\(%d/%d\\) já está na forma irredutível.", num, b), f)
 		}
 		if g == 1 {
-			return w8RP(kp, fmt.Sprintf("Simplify \\(%d/%d\\). What is the numerator? (enter a number)", num, b), strconv.Itoa(num),
-				fmt.Sprintf("The fraction \\(%d/%d\\) is already in lowest terms.", num, b), f)
+			return w8RP(kp, fmt.Sprintf("Simplifique \\(%d/%d\\). Qual é o numerador? (digite um número)", num, b), strconv.Itoa(num),
+				fmt.Sprintf("A fração \\(%d/%d\\) já está na forma irredutível.", num, b), f)
 		}
-		return w8RP(kp, fmt.Sprintf("Simplify \\(%d/%d\\). What is the numerator? (enter a number)", num, b), strconv.Itoa(num/g),
-			fmt.Sprintf("Divide numerator and denominator by %d: \\(%d/%d\\).", g, num/g, b/g), f)
+		return w8RP(kp, fmt.Sprintf("Simplifique \\(%d/%d\\). Qual é o numerador? (digite um número)", num, b), strconv.Itoa(num/g),
+			fmt.Sprintf("Divida numerador e denominador por %d: \\(%d/%d\\).", g, num/g, b/g), f)
 	}
 }
 
@@ -231,18 +231,18 @@ func w8MultAreaModel(kp int) generator.Problem {
 	w8RPI(f, "gcd", g)
 	switch kp {
 	case 1:
-		return w8RP(kp, fmt.Sprintf("Use an area model to multiply \\(%d/%d\\times%d/%d\\). What is the numerator before simplifying? (enter a number)", a, b, c, d), strconv.Itoa(num),
-			fmt.Sprintf("The rectangle has \\(%d\\times%d=%d\\) shaded cells in the numerator.", a, c, num), f)
+		return w8RP(kp, fmt.Sprintf("Use um modelo de área para multiplicar \\(%d/%d\\times%d/%d\\). Qual é o numerador antes de simplificar? (digite um número)", a, b, c, d), strconv.Itoa(num),
+			fmt.Sprintf("O retângulo tem \\(%d\\times%d=%d\\) células sombreadas no numerador.", a, c, num), f)
 	case 2:
-		return w8RP(kp, fmt.Sprintf("For \\(%d/%d\\times%d/%d\\), what is the denominator before simplifying? (enter a number)", a, b, c, d), strconv.Itoa(den),
-			fmt.Sprintf("The grid has \\(%d\\times%d=%d\\) cells in the denominator.", b, d, den), f)
+		return w8RP(kp, fmt.Sprintf("Para \\(%d/%d\\times%d/%d\\), qual é o denominador antes de simplificar? (digite um número)", a, b, c, d), strconv.Itoa(den),
+			fmt.Sprintf("A malha tem \\(%d\\times%d=%d\\) células no denominador.", b, d, den), f)
 	default:
 		if g == 1 {
-			return w8RP(kp, fmt.Sprintf("Simplify the product \\(%d/%d\\). What is the numerator? (enter a number)", num, den), strconv.Itoa(num),
-				fmt.Sprintf("The product \\(%d/%d\\) is already in lowest terms.", num, den), f)
+			return w8RP(kp, fmt.Sprintf("Simplifique o produto \\(%d/%d\\). Qual é o numerador? (digite um número)", num, den), strconv.Itoa(num),
+				fmt.Sprintf("O produto \\(%d/%d\\) já está na forma irredutível.", num, den), f)
 		}
-		return w8RP(kp, fmt.Sprintf("Simplify the product \\(%d/%d\\). What is the numerator? (enter a number)", num, den), strconv.Itoa(num/g),
-			fmt.Sprintf("Divide numerator and denominator by %d: \\(%d/%d\\).", g, num/g, den/g), f)
+		return w8RP(kp, fmt.Sprintf("Simplifique o produto \\(%d/%d\\). Qual é o numerador? (digite um número)", num, den), strconv.Itoa(num/g),
+			fmt.Sprintf("Divida numerador e denominador por %d: \\(%d/%d\\).", g, num/g, den/g), f)
 	}
 }
 
@@ -263,14 +263,14 @@ func w8MissingFactor(kp int) generator.Problem {
 	w8RPI(f, "gcd", g)
 	switch kp {
 	case 1:
-		return w8RP(kp, fmt.Sprintf("Solve \\(x\\times%d/%d=%d/%d\\). What is the numerator of \\(x\\) in lowest terms? (enter a number)", c, d, a, b), strconv.Itoa(num/g),
-			fmt.Sprintf("\\(x=(%d\\times%d)/(%d\\times%d)=%d/%d\\), %s.", a, d, b, c, num, den, map[bool]string{true: "which is already in lowest terms", false: fmt.Sprintf("which simplifies by %d", g)}[g == 1]), f)
+		return w8RP(kp, fmt.Sprintf("Resolva \\(x\\times%d/%d=%d/%d\\). Qual é o numerador de \\(x\\) na forma irredutível? (digite um número)", c, d, a, b), strconv.Itoa(num/g),
+			fmt.Sprintf("\\(x=(%d\\times%d)/(%d\\times%d)=%d/%d\\), %s.", a, d, b, c, num, den, map[bool]string{true: "que já está na forma irredutível", false: fmt.Sprintf("que simplifica por %d", g)}[g == 1]), f)
 	case 2:
-		return w8RP(kp, fmt.Sprintf("Solve \\(x\\times%d/%d=%d/%d\\). What is the denominator of \\(x\\) in lowest terms? (enter a number)", c, d, a, b), strconv.Itoa(den/g),
-			fmt.Sprintf("\\(x=(%d\\times%d)/(%d\\times%d)=%d/%d\\), %s.", a, d, b, c, num, den, map[bool]string{true: "which is already in lowest terms", false: fmt.Sprintf("which simplifies by %d", g)}[g == 1]), f)
+		return w8RP(kp, fmt.Sprintf("Resolva \\(x\\times%d/%d=%d/%d\\). Qual é o denominador de \\(x\\) na forma irredutível? (digite um número)", c, d, a, b), strconv.Itoa(den/g),
+			fmt.Sprintf("\\(x=(%d\\times%d)/(%d\\times%d)=%d/%d\\), %s.", a, d, b, c, num, den, map[bool]string{true: "que já está na forma irredutível", false: fmt.Sprintf("que simplifica por %d", g)}[g == 1]), f)
 	default:
-		return w8RP(kp, fmt.Sprintf("In \\(x\\times%d/%d=%d/%d\\), what is the numerator of \\(x\\) before simplifying? (enter a number)", c, d, a, b), strconv.Itoa(num),
-			fmt.Sprintf("Multiply both sides by \\(%d/%d\\): the numerator is \\(%d\\times%d=%d\\).", d, c, a, d, num), f)
+		return w8RP(kp, fmt.Sprintf("Em \\(x\\times%d/%d=%d/%d\\), qual é o numerador de \\(x\\) antes de simplificar? (digite um número)", c, d, a, b), strconv.Itoa(num),
+			fmt.Sprintf("Multiplique ambos os lados por \\(%d/%d\\): o numerador é \\(%d\\times%d=%d\\).", d, c, a, d, num), f)
 	}
 }
 
@@ -283,14 +283,14 @@ func w8MixedDecimal(kp int) generator.Problem {
 	w8RPI(f, "denominator", 10)
 	switch kp {
 	case 1:
-		return w8RP(kp, fmt.Sprintf("Write \\(%d\\,%d/10\\) as a decimal. What is its value in hundredths? (enter a number)", w, n), strconv.Itoa(w*100+n*10),
-			fmt.Sprintf("\\(%d\\,%d/10=%d.%d=%d\\) hundredths.", w, n, w, n, w*100+n*10), f)
+		return w8RP(kp, fmt.Sprintf("Escreva \\(%d\\,%d/10\\) como decimal. Qual é o seu valor em centésimos? (digite um número)", w, n), strconv.Itoa(w*100+n*10),
+			fmt.Sprintf("\\(%d\\,%d/10=%d.%d=%d\\) centésimos.", w, n, w, n, w*100+n*10), f)
 	case 2:
-		return w8RP(kp, fmt.Sprintf("Write \\(%d\\,%d/10\\) as a decimal. What is its value in tenths? (enter a number)", w, n), strconv.Itoa(w*10+n),
-			fmt.Sprintf("\\(%d\\,%d/10=%d\\) tenths.", w, n, w*10+n), f)
+		return w8RP(kp, fmt.Sprintf("Escreva \\(%d\\,%d/10\\) como decimal. Qual é o seu valor em décimos? (digite um número)", w, n), strconv.Itoa(w*10+n),
+			fmt.Sprintf("\\(%d\\,%d/10=%d\\) décimos.", w, n, w*10+n), f)
 	default:
-		return w8RP(kp, fmt.Sprintf("Is the decimal %d.%d greater than %d? Enter 1 for yes and 0 for no.", w, n, w), "1",
-			fmt.Sprintf("The decimal has whole part %d and a positive tenths digit, so it is greater than %d.", w, w), f)
+		return w8RP(kp, fmt.Sprintf("O decimal %d.%d é maior que %d? Digite 1 para sim e 0 para não.", w, n, w), "1",
+			fmt.Sprintf("O decimal tem parte inteira %d e algarismo dos décimos positivo, logo é maior que %d.", w, w), f)
 	}
 }
 
@@ -305,14 +305,14 @@ func w8PercentConvert(kp int) generator.Problem {
 	w8RPI(f, "percent", pct)
 	switch kp {
 	case 1:
-		return w8RP(kp, fmt.Sprintf("Write \\(%d/%d\\) as a percent. What is the percent value? (enter a number)", a, den), strconv.Itoa(pct),
+		return w8RP(kp, fmt.Sprintf("Escreva \\(%d/%d\\) como porcentagem. Qual é o valor percentual? (digite um número)", a, den), strconv.Itoa(pct),
 			fmt.Sprintf("\\(%d/%d=%d/100=%d\\%%\\).", a, den, over100, pct), f)
 	case 2:
-		return w8RP(kp, fmt.Sprintf("Write \\(%d/%d\\) with denominator 100. What is the numerator? (enter a number)", a, den), strconv.Itoa(over100),
-			fmt.Sprintf("Multiply numerator and denominator by %d to reach denominator 100.", 100/den), f)
+		return w8RP(kp, fmt.Sprintf("Escreva \\(%d/%d\\) com denominador 100. Qual é o numerador? (digite um número)", a, den), strconv.Itoa(over100),
+			fmt.Sprintf("Multiplique numerador e denominador por %d para chegar ao denominador 100.", 100/den), f)
 	default:
-		return w8RP(kp, fmt.Sprintf("Is \\(%d/%d\\) greater than 50 percent? Enter 1 for yes and 0 for no.", a, den), map[bool]string{true: "1", false: "0"}[pct > 50],
-			fmt.Sprintf("The fraction is %d percent, so the answer is %s.", pct, map[bool]string{true: "1", false: "0"}[pct > 50]), f)
+		return w8RP(kp, fmt.Sprintf("\\(%d/%d\\) é maior que 50 por cento? Digite 1 para sim e 0 para não.", a, den), map[bool]string{true: "1", false: "0"}[pct > 50],
+			fmt.Sprintf("A fração equivale a %d por cento, logo a resposta é %s.", pct, map[bool]string{true: "1", false: "0"}[pct > 50]), f)
 	}
 }
 
@@ -332,13 +332,13 @@ func w8RemainingTwoStep(kp int) generator.Problem {
 	w8RPI(f, "den2", den2)
 	switch kp {
 	case 1:
-		return w8RP(kp, fmt.Sprintf("A jar has %d candies. \\(%d/%d\\) are eaten. How many remain? (enter a number)", n, num1, den1), strconv.Itoa(afterFirst),
-			fmt.Sprintf("Eaten: \\(%d\\times%d/%d=%d\\). Remaining: \\(%d-%d=%d\\).", n, num1, den1, n*num1/den1, n, n*num1/den1, afterFirst), f)
+		return w8RP(kp, fmt.Sprintf("Um pote tem %d balas. \\(%d/%d\\) delas são comidas. Quantas restam? (digite um número)", n, num1, den1), strconv.Itoa(afterFirst),
+			fmt.Sprintf("Comidas: \\(%d\\times%d/%d=%d\\). Restantes: \\(%d-%d=%d\\).", n, num1, den1, n*num1/den1, n, n*num1/den1, afterFirst), f)
 	case 2:
-		return w8RP(kp, fmt.Sprintf("After \\(%d/%d\\) of %d is eaten, \\(%d/%d\\) of the remainder is eaten. How many candies remain? (enter a number)", num1, den1, n, num2, den2), strconv.Itoa(afterSecond),
-			fmt.Sprintf("After the first step %d remain. Then \\(%d\\times%d/%d=%d\\) are eaten, leaving %d.", afterFirst, afterFirst, num2, den2, afterFirst*num2/den2, afterSecond), f)
+		return w8RP(kp, fmt.Sprintf("Depois que \\(%d/%d\\) de %d são comidas, come-se \\(%d/%d\\) do restante. Quantas balas restam? (digite um número)", num1, den1, n, num2, den2), strconv.Itoa(afterSecond),
+			fmt.Sprintf("Após a primeira etapa restam %d. Depois comem-se \\(%d\\times%d/%d=%d\\), restando %d.", afterFirst, afterFirst, num2, den2, afterFirst*num2/den2, afterSecond), f)
 	default:
-		return w8RP(kp, fmt.Sprintf("A jar has %d candies. \\(%d/%d\\) are eaten, then \\(%d/%d\\) of the remainder is eaten. What is the numerator of the remaining fraction in lowest terms? (enter a number)", n, num1, den1, num2, den2), strconv.Itoa(afterSecond/w8RPGCD(afterSecond, n)),
-			fmt.Sprintf("The remaining fraction is \\(%d/%d\\), which reduces to \\(%d/%d\\).", afterSecond, n, afterSecond/w8RPGCD(afterSecond, n), n/w8RPGCD(afterSecond, n)), f)
+		return w8RP(kp, fmt.Sprintf("Um pote tem %d balas. \\(%d/%d\\) são comidas e depois \\(%d/%d\\) do restante são comidas. Qual é o numerador da fração restante na forma irredutível? (digite um número)", n, num1, den1, num2, den2), strconv.Itoa(afterSecond/w8RPGCD(afterSecond, n)),
+			fmt.Sprintf("A fração restante é \\(%d/%d\\), que se reduz a \\(%d/%d\\).", afterSecond, n, afterSecond/w8RPGCD(afterSecond, n), n/w8RPGCD(afterSecond, n)), f)
 	}
 }

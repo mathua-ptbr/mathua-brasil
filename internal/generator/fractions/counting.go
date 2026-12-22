@@ -44,53 +44,53 @@ func countFracVerdicts(lead string, pool []fracVerdict) generator.Problem {
 		for i, v := range chosen {
 			parts[i] = fmt.Sprintf("(%c) %s", 'a'+i, v.label)
 		}
-		question = fmt.Sprintf("%s\n%s\n(enter a number)", lead, strings.Join(parts, "\n"))
+		question = fmt.Sprintf("%s\n%s\n(digite um número)", lead, strings.Join(parts, "\n"))
 		if !strings.Contains(question, fmt.Sprint(count)) {
 			break
 		}
 	}
 	notes := make([]string, len(chosen))
 	for i, v := range chosen {
-		verdict := "false"
+		verdict := "falso"
 		if v.yes {
-			verdict = "true"
+			verdict = "verdadeiro"
 		}
 		notes[i] = fmt.Sprintf("%s: %s. %s", v.label, verdict, v.note)
 	}
 	return generator.Problem{
 		Question:    question,
 		Answer:      fmt.Sprint(count),
-		Explanation: fmt.Sprintf("Exactly %d of the %d comparisons are correct.\n%s", count, fracDraw, strings.Join(notes, "\n")),
+		Explanation: fmt.Sprintf("Exatamente %d das %d comparações estão corretas.\n%s", count, fracDraw, strings.Join(notes, "\n")),
 		Facts:       map[string]string{"count": fmt.Sprint(count)},
 	}
 }
 
 func benchmarkProblem() generator.Problem {
-	lead := "How many of these fractions are less than 1/2?"
+	lead := "Quantas destas frações são menores que 1/2?"
 	less := true
 	if rand.Intn(2) == 1 {
-		lead = "How many of these fractions are greater than 1/2?"
+		lead = "Quantas destas frações são maiores que 1/2?"
 		less = false
 	}
 	low := []fracVerdict{
-		{label: "1/3", note: "1/3 is about 0.33, below 0.5."},
-		{label: "2/5", note: "2/5 is 0.4, below 0.5."},
-		{label: "3/7", note: "3/7 is about 0.43, below 0.5."},
-		{label: "4/9", note: "4/9 is about 0.44, below 0.5."},
-		{label: "5/11", note: "5/11 is about 0.45, below 0.5."},
-		{label: "3/8", note: "3/8 is 0.375, below 0.5."},
-		{label: "2/7", note: "2/7 is about 0.29, below 0.5."},
-		{label: "4/10", note: "4/10 is 0.4, below 0.5."},
+		{label: "1/3", note: "1/3 é cerca de 0,33, abaixo de 0,5."},
+		{label: "2/5", note: "2/5 é 0,4, abaixo de 0,5."},
+		{label: "3/7", note: "3/7 é cerca de 0,43, abaixo de 0,5."},
+		{label: "4/9", note: "4/9 é cerca de 0,44, abaixo de 0,5."},
+		{label: "5/11", note: "5/11 é cerca de 0,45, abaixo de 0,5."},
+		{label: "3/8", note: "3/8 é 0,375, abaixo de 0,5."},
+		{label: "2/7", note: "2/7 é cerca de 0,29, abaixo de 0,5."},
+		{label: "4/10", note: "4/10 é 0,4, abaixo de 0,5."},
 	}
 	high := []fracVerdict{
-		{label: "2/3", note: "2/3 is about 0.67, above 0.5."},
-		{label: "3/5", note: "3/5 is 0.6, above 0.5."},
-		{label: "4/7", note: "4/7 is about 0.57, above 0.5."},
-		{label: "5/9", note: "5/9 is about 0.56, above 0.5."},
-		{label: "6/11", note: "6/11 is about 0.55, above 0.5."},
-		{label: "5/8", note: "5/8 is 0.625, above 0.5."},
-		{label: "5/7", note: "5/7 is about 0.71, above 0.5."},
-		{label: "6/10", note: "6/10 is 0.6, above 0.5."},
+		{label: "2/3", note: "2/3 é cerca de 0,67, acima de 0,5."},
+		{label: "3/5", note: "3/5 é 0,6, acima de 0,5."},
+		{label: "4/7", note: "4/7 é cerca de 0,57, acima de 0,5."},
+		{label: "5/9", note: "5/9 é cerca de 0,56, acima de 0,5."},
+		{label: "6/11", note: "6/11 é cerca de 0,55, acima de 0,5."},
+		{label: "5/8", note: "5/8 é 0,625, acima de 0,5."},
+		{label: "5/7", note: "5/7 é cerca de 0,71, acima de 0,5."},
+		{label: "6/10", note: "6/10 é 0,6, acima de 0,5."},
 	}
 	pool := make([]fracVerdict, 0, 16)
 	if less {
@@ -142,17 +142,17 @@ func compareWordProblem() generator.Problem {
 	pool := make([]fracVerdict, 0, 16)
 	for _, p := range truePairs {
 		pool = append(pool, fracVerdict{
-			label: fmt.Sprintf("Alice %d/%d, Bob %d/%d", p[0], p[1], p[2], p[3]),
+			label: fmt.Sprintf("Alice %d/%d, Beto %d/%d", p[0], p[1], p[2], p[3]),
 			yes:   true,
-			note:  fmt.Sprintf("%d/%d is greater than %d/%d.", p[0], p[1], p[2], p[3]),
+			note:  fmt.Sprintf("%d/%d é maior que %d/%d.", p[0], p[1], p[2], p[3]),
 		})
 	}
 	for _, p := range falsePairs {
 		pool = append(pool, fracVerdict{
-			label: fmt.Sprintf("Alice %d/%d, Bob %d/%d", p[0], p[1], p[2], p[3]),
+			label: fmt.Sprintf("Alice %d/%d, Beto %d/%d", p[0], p[1], p[2], p[3]),
 			yes:   false,
-			note:  fmt.Sprintf("%d/%d is less than %d/%d, so Bob ate more.", p[0], p[1], p[2], p[3]),
+			note:  fmt.Sprintf("%d/%d é menor que %d/%d, portanto Beto comeu mais.", p[0], p[1], p[2], p[3]),
 		})
 	}
-	return countFracVerdicts("How many of these statements say Alice ate more than Bob?", pool)
+	return countFracVerdicts("Quantas destas afirmações dizem que Alice comeu mais que Beto?", pool)
 }

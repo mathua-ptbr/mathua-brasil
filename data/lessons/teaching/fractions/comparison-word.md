@@ -1,36 +1,19 @@
-> Content adapted from [OpenStax Prealgebra §4.1](https://openstax.org/books/prealgebra/pages/4-1-visualize-fractions) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo adaptado de [OpenStax Prealgebra §4.1](https://openstax.org/books/prealgebra/pages/4-1-visualize-fractions) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-# Comparing Fractions in Word Problems
+# Comparando frações em problemas
 
-Comparison word problems with fractions ask which is more: "did Ana or Ben
-eat more pizza?" or "which container holds more?" The arithmetic is always a
-comparison between two fractions, so the real work is reading: extract both
-quantities, then compare them on the same scale.
+Problemas de comparação com frações perguntam qual quantidade é maior: "Ana ou Beto comeu mais pizza?" ou "qual recipiente comporta mais?". A conta é sempre uma comparação entre duas frações, então o verdadeiro trabalho é a leitura: extrair as duas quantidades e compará-las na mesma escala.
 
-## Word Problems
+## Problemas
 
-Ana ate \(\frac{3}{4}\) of a pizza and Ben ate \(\frac{5}{6}\): raise both to
-twelfths, \(\frac{9}{12}\) against \(\frac{10}{12}\), so Ben ate more. Same
-denominator turns the question into comparing numerators.
+Ana comeu \(\frac{3}{4}\) de uma pizza e Beto comeu \(\frac{5}{6}\): passe ambas para doze avos, \(\frac{9}{12}\) contra \(\frac{10}{12}\), então Beto comeu mais. O mesmo denominador transforma a pergunta em uma comparação de numeradores.
 
-A \(\frac{7}{10}\) liter bottle holds more than a \(\frac{2}{3}\) liter one?
-Benchmark against \(\frac{1}{2}\): \(\frac{7}{10} > \frac{1}{2}\) but
-\(\frac{2}{3} > \frac{1}{2}\) too, so compare directly, 
-\(\frac{21}{30}\) against \(\frac{20}{30}\) means the first bottle holds more.
-Benchmarks settle easy cases; a common denominator settles every case.
+Uma garrafa de \(\frac{7}{10}\) de litro comporta mais do que uma de \(\frac{2}{3}\) de litro? Compare com a referência \(\frac{1}{2}\): \(\frac{7}{10} > \frac{1}{2}\), mas \(\frac{2}{3} > \frac{1}{2}\) também, então compare diretamente: \(\frac{21}{30}\) contra \(\frac{20}{30}\) mostra que a primeira garrafa comporta mais. Frações de referência resolvem os casos fáceis; um denominador comum resolve todos os casos.
 
-## Strategy
+## Estratégia
 
-Read the problem twice: first for the story (who has what), second for the
-two fractions. If denominators match, compare numerators and you are done.
-Otherwise raise both to a common denominator or benchmark each against
-\(\frac{1}{2}\) when one is clearly above and the other below. Finish by
-asking whether the answer makes sense: the "more" quantity really must be the
-larger number, so re-read the story against the inequality.
+Leia o problema duas vezes: primeiro pela história (quem tem o quê) e depois pelas duas frações. Se os denominadores forem iguais, compare os numeradores e pronto. Caso contrário, leve ambas a um denominador comum ou compare cada uma com \(\frac{1}{2}\) quando uma estiver claramente acima e a outra abaixo. Termine perguntando se a resposta faz sentido: a quantidade "maior" precisa corresponder ao número maior, então releia o enunciado conferindo a desigualdade.
 
-## Practice
+## Prática
 
-Two jugs hold \(\frac{4}{5}\) and \(\frac{7}{8}\) liter. In fortieths that is
-\(\frac{32}{40}\) against \(\frac{35}{40}\), so the second jug holds more.
-Check: \(\frac{7}{8} - \frac{4}{5} = \frac{35-32}{40} = \frac{3}{40} > 0\),
-so the comparison checks out.
+Duas jarras comportam \(\frac{4}{5}\) e \(\frac{7}{8}\) de litro. Em quarenta avos, isso dá \(\frac{32}{40}\) contra \(\frac{35}{40}\), então a segunda jarra comporta mais. Conferência: \(\frac{7}{8} - \frac{4}{5} = \frac{35-32}{40} = \frac{3}{40} > 0\), logo a comparação está correta.

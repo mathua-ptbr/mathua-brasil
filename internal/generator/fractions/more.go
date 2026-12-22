@@ -50,9 +50,9 @@ func (g *reciprocalGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		b = smallInt(2, 4+int(ctx.Difficulty*6))
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the reciprocal of \\(\\frac{%d}{%d}\\)?", a, b),
+		Question: fmt.Sprintf("Qual é o inverso de \\(\\frac{%d}{%d}\\)?", a, b),
 		Answer:   outFrac(b, a),
-		Explanation: fmt.Sprintf("The reciprocal turns the fraction over: %d/%d becomes %d/%d. Multiplying a fraction by its reciprocal gives 1, which is why dividing by a fraction is the same as multiplying by its reciprocal.",
+		Explanation: fmt.Sprintf("O inverso troca numerador e denominador de lugar: %d/%d vira %d/%d. Multiplicar uma fração pelo seu inverso dá 1, e é por isso que dividir por uma fração é o mesmo que multiplicar pelo seu inverso.",
 			a, b, b, a),
 		Facts: map[string]string{"in_num": strconv.Itoa(a), "in_den": strconv.Itoa(b),
 			"out_num": strconv.Itoa(b), "out_den": strconv.Itoa(a)},
@@ -69,9 +69,9 @@ func (g *ofNumberGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	n := b * smallInt(2, 5+int(ctx.Difficulty*8))
 	v := a * n / b
 	return generator.Problem{
-		Question: fmt.Sprintf("What is \\(\\frac{%d}{%d}\\) of %d?", a, b, n),
+		Question: fmt.Sprintf("Quanto é \\(\\frac{%d}{%d}\\) de %d?", a, b, n),
 		Answer:   outFrac(v, 1),
-		Explanation: fmt.Sprintf("A fraction of a number is the fraction times the number: (%d/%d) * %d = %d/%d, which simplifies to %d. Splitting %d into %d equal parts and taking %d of them gives the same answer.",
+		Explanation: fmt.Sprintf("Uma fração de um número é a fração vezes o número: (%d/%d) * %d = %d/%d, que simplifica para %d. Dividir %d em %d partes iguais e pegar %d delas dá a mesma resposta.",
 			a, b, n, a*n, b, v, n, b, a),
 		Facts: map[string]string{"in_num": strconv.Itoa(a), "in_den": strconv.Itoa(b),
 			"of": strconv.Itoa(n), "out_num": strconv.Itoa(v), "out_den": "1"},
@@ -87,9 +87,9 @@ func (g *complexFractionGen) Generate(ctx generator.GeneratorContext) generator.
 	c := smallInt(1, 3+int(ctx.Difficulty*4))
 	d := smallInt(2, 4+int(ctx.Difficulty*5))
 	return generator.Problem{
-		Question: fmt.Sprintf("Simplify the complex fraction \\(\\dfrac{\\frac{%d}{%d}}{\\frac{%d}{%d}}\\).", a, b, c, d),
+		Question: fmt.Sprintf("Simplifique a fração complexa \\(\\dfrac{\\frac{%d}{%d}}{\\frac{%d}{%d}}\\).", a, b, c, d),
 		Answer:   outFrac(a*d, b*c),
-		Explanation: fmt.Sprintf("A fraction over a fraction is the numerator fraction divided by the denominator one, and dividing by a fraction means multiplying by its reciprocal: (%d/%d) * (%d/%d) = %d/%d.",
+		Explanation: fmt.Sprintf("Uma fração sobre outra fração é a fração do numerador dividida pela do denominador, e dividir por uma fração significa multiplicar pelo seu inverso: (%d/%d) * (%d/%d) = %d/%d.",
 			a, b, d, c, a*d, b*c),
 		Facts: map[string]string{"out_num": strconv.Itoa(a * d), "out_den": strconv.Itoa(b * c),
 			"left_num": strconv.Itoa(a), "left_den": strconv.Itoa(b),
@@ -112,9 +112,9 @@ func (g *orderOpsGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	den := b * md
 	n, dd := reduce(num, den)
 	return generator.Problem{
-		Question: fmt.Sprintf("Evaluate \\(\\frac{%d}{%d} + \\frac{%d}{%d} \\times %d\\), giving your answer as a fraction in lowest terms.", a, b, c, d, k),
+		Question: fmt.Sprintf("Calcule \\(\\frac{%d}{%d} + \\frac{%d}{%d} \\times %d\\), dando a resposta como fração na forma irredutível.", a, b, c, d, k),
 		Answer:   fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("Multiplication comes before addition, so the product is %d/%d first; then the two fractions need a common denominator and the sum is %d/%d. Doing the addition first would give a different, wrong answer.",
+		Explanation: fmt.Sprintf("A multiplicação vem antes da adição, então primeiro calculamos o produto %d/%d; depois as duas frações precisam de um denominador comum e a soma é %d/%d. Somar primeiro daria uma resposta diferente e errada.",
 			c*k, d, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd)},
 	}
@@ -133,9 +133,9 @@ func (g *crossCompareGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 	v := a*d - b*c
 	return generator.Problem{
-		Question: fmt.Sprintf("To compare \\(\\frac{%d}{%d}\\) with \\(\\frac{%d}{%d}\\) by cross-multiplication, evaluate \\(%d \\times %d - %d \\times %d\\). Enter the resulting integer. A positive value means the first fraction is larger.", a, b, c, d, a, d, b, c),
+		Question: fmt.Sprintf("Para comparar \\(\\frac{%d}{%d}\\) com \\(\\frac{%d}{%d}\\) por multiplicação cruzada, calcule \\(%d \\times %d - %d \\times %d\\). Digite o número inteiro resultante. Um valor positivo significa que a primeira fração é maior.", a, b, c, d, a, d, b, c),
 		Answer:   fmt.Sprintf("%d/%d", v, 1),
-		Explanation: fmt.Sprintf("Cross-multiplying puts both fractions over the same denominator without writing it out: %d*%d = %d against %d*%d = %d, and the difference %d has the same sign as the difference of the fractions themselves.",
+		Explanation: fmt.Sprintf("A multiplicação cruzada coloca as duas frações no mesmo denominador sem precisar escrevê-lo: %d*%d = %d contra %d*%d = %d, e a diferença %d tem o mesmo sinal da diferença entre as próprias frações.",
 			a, d, a*d, b, c, b*c, v),
 		Facts: map[string]string{"difference": strconv.Itoa(v), "left": strconv.Itoa(a * d),
 			"right": strconv.Itoa(b * c), "out_num": strconv.Itoa(v), "out_den": "1"},
@@ -153,9 +153,9 @@ func (g *howManyGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	n := a * smallInt(1, 4+int(ctx.Difficulty*6))
 	v := n * b / a
 	return generator.Problem{
-		Question: fmt.Sprintf("How many times does \\(\\frac{%d}{%d}\\) fit into %d?", a, b, n),
+		Question: fmt.Sprintf("Quantas vezes \\(\\frac{%d}{%d}\\) cabe em %d?", a, b, n),
 		Answer:   outFrac(v, 1),
-		Explanation: fmt.Sprintf("Dividing %d by %d/%d multiplies it by the reciprocal: %d * %d / %d = %d. Reading division as a count is why the answer is a whole number whenever the fractions line up.",
+		Explanation: fmt.Sprintf("Dividir %d por %d/%d é o mesmo que multiplicar pelo inverso: %d * %d / %d = %d. Ler a divisão como uma contagem explica por que a resposta é inteira quando as frações se encaixam exatamente.",
 			n, a, b, n, b, a, v),
 		Facts: map[string]string{"in_num": strconv.Itoa(a), "in_den": strconv.Itoa(b),
 			"of": strconv.Itoa(n), "out_num": strconv.Itoa(v), "out_den": "1"},

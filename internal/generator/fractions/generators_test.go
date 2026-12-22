@@ -57,7 +57,7 @@ func TestOfUnitNamesTheMeasuringUnit(t *testing.T) {
 			t.Fatalf("question still uses the vague 'parts' wording: %q", p.Question)
 		}
 		named := false
-		for _, unit := range []string{"minute", "cent", "hour", "centimetre"} {
+		for _, unit := range []string{"minuto", "centavo", "hora", "centímetro"} {
 			if strings.Contains(p.Question, unit) {
 				named = true
 				break
@@ -76,10 +76,10 @@ func TestFracMixedOpNamesTheNotation(t *testing.T) {
 	g := &fracMixedOpGen{}
 	for i := 0; i < 100; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64()})
-		if !strings.Contains(p.Question, "mixed numbers") {
+		if !strings.Contains(p.Question, "números mistos") {
 			t.Fatalf("expected the question to name mixed numbers, got %q", p.Question)
 		}
-		if !strings.Contains(p.Question, "Add") && !strings.Contains(p.Question, "Subtract") {
+		if !strings.Contains(p.Question, "Some") && !strings.Contains(p.Question, "Subtraia") {
 			t.Fatalf("expected an explicit operation, got %q", p.Question)
 		}
 	}
@@ -113,7 +113,7 @@ func TestFractionConceptAsksInWords(t *testing.T) {
 		if strings.Contains(p.Question, "X X") || strings.Contains(p.Question, "\\(") {
 			t.Fatalf("question still draws a bar: %q", p.Question)
 		}
-		if !strings.Contains(p.Question, "equal parts") {
+		if !strings.Contains(p.Question, "partes iguais") {
 			t.Fatalf("question does not describe the parts: %q", p.Question)
 		}
 		if p.Answer != p.Facts["filled"]+"/"+p.Facts["parts"] {
@@ -134,7 +134,7 @@ func TestRibbonIsNeverCutIntoItsOwnLength(t *testing.T) {
 		if length == pieces {
 			t.Fatalf("ribbon %s metres is cut into %s pieces: %q", length, pieces, p.Question)
 		}
-		if strings.Contains(p.Question, "1 metres") {
+		if strings.Contains(p.Question, "1 metros") {
 			t.Fatalf("singular length reads as plural: %q", p.Question)
 		}
 	}
@@ -173,10 +173,10 @@ func TestFracSubWordNamesTheWholeCake(t *testing.T) {
 	g := &fracSubWordGen{}
 	for i := 0; i < 200; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64()})
-		if !strings.Contains(p.Question, "of the whole cake") {
+		if !strings.Contains(p.Question, "do bolo inteiro") {
 			t.Fatalf("question does not say the subtrahend is of the whole cake: %q", p.Question)
 		}
-		if !strings.Contains(p.Question, "How much of the whole cake is left?") {
+		if !strings.Contains(p.Question, "Quanto do bolo inteiro restou?") {
 			t.Fatalf("question does not state the quantity being asked for: %q", p.Question)
 		}
 	}
@@ -184,7 +184,7 @@ func TestFracSubWordNamesTheWholeCake(t *testing.T) {
 
 func TestEquivalentScaleAsksForTheNumerator(t *testing.T) {
 	gen := &equivalentScaleGen{}
-	denPattern := regexp.MustCompile(`denominator (\d+)`)
+	denPattern := regexp.MustCompile(`denominador (\d+)`)
 	for i := 0; i < 200; i++ {
 		p := gen.Generate(generator.GeneratorContext{Difficulty: 0.5})
 		if strings.Contains(p.Answer, "/") {
@@ -210,7 +210,7 @@ func TestCompareWordQuestionIsNotRunOn(t *testing.T) {
 		if !strings.Contains(p.Question, "\n(a) ") || !strings.Contains(p.Question, "\n(h) ") {
 			t.Fatalf("question items should each start on a new line: %q", p.Question)
 		}
-		if !strings.Contains(p.Question, "Alice ate more than Bob") {
+		if !strings.Contains(p.Question, "Alice comeu mais que Beto") {
 			t.Fatalf("question does not state the comparison: %q", p.Question)
 		}
 		if strings.Contains(p.Question, ".:") || strings.Contains(p.Explanation, ".:") {
@@ -229,7 +229,7 @@ func TestMixedMultiplicationShowsReducedPartsAndFormat(t *testing.T) {
 		if gcdInt(n1, den) != 1 || gcdInt(n2, den) != 1 {
 			t.Fatalf("fractional parts are not reduced: %s of %s in %q", p.Facts["n1"], p.Facts["den"], p.Question)
 		}
-		if !strings.Contains(p.Question, "enter an improper fraction such as") {
+		if !strings.Contains(p.Question, "digite uma fração imprópria, como") {
 			t.Fatalf("question does not state the answer format: %q", p.Question)
 		}
 	}

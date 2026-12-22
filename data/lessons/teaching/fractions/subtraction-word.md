@@ -1,36 +1,17 @@
-# Subtracting Fractions in Word Problems
+# Subtraindo frações em problemas
 
-Subtraction word problems with fractions ask how much is left, how much more
-one quantity has, or what the difference is. The arithmetic is always the
-same, common denominator, subtract numerators, so the real work is reading:
-identify the whole, the part removed, and whether the fractions share a
-denominator already.
+Problemas de subtração com frações perguntam quanto resta, quanto uma quantidade tem a mais ou qual é a diferença. A conta é sempre a mesma — denominador comum e subtrair numeradores —, então o verdadeiro trabalho é a leitura: identificar o todo, a parte retirada e se as frações já têm o mesmo denominador.
 
-## Word Problems
+## Problemas
 
-Maya has \(\frac{7}{8}\) of a liter of paint and uses \(\frac{3}{8}\) for one
-wall. Remaining: \(\frac{7}{8} - \frac{3}{8} = \frac{4}{8} = \frac{1}{2}\) liter.
-Same denominators subtract directly; the answer simplifies by dividing top and
-bottom by 4.
+Maya tem \(\frac{7}{8}\) de litro de tinta e usa \(\frac{3}{8}\) em uma parede. Restante: \(\frac{7}{8} - \frac{3}{8} = \frac{4}{8} = \frac{1}{2}\) litro. Denominadores iguais subtraem diretamente; a resposta simplifica dividindo numerador e denominador por 4.
 
-With different denominators, convert first. Leo runs \(\frac{5}{6}\) km and
-walks \(\frac{1}{4}\) km back; the net distance is
-\(\frac{5}{6} - \frac{1}{4} = \frac{10}{12} - \frac{3}{12} = \frac{7}{12}\) km.
-The common denominator 12 is the least common multiple of 6 and 4.
+Com denominadores diferentes, converta primeiro. Léo corre \(\frac{5}{6}\) de km e caminha \(\frac{1}{4}\) de km de volta; a distância líquida é \(\frac{5}{6} - \frac{1}{4} = \frac{10}{12} - \frac{3}{12} = \frac{7}{12}\) de km. O denominador comum 12 é o mínimo múltiplo comum de 6 e 4.
 
-## Strategy
+## Estratégia
 
-Read the problem twice: first for the story (who loses what), second for the
-numbers and their denominators. If denominators match, subtract numerators
-and simplify. If not, raise both fractions to the least common denominator
-before subtracting, never subtract denominators. Finish by asking whether
-the answer makes sense: a remainder must be smaller than what you started
-with, and a difference must fit between the two quantities.
+Leia o problema duas vezes: primeiro pela história (quem perde o quê) e depois pelos números e seus denominadores. Se os denominadores forem iguais, subtraia os numeradores e simplifique. Se não forem, leve ambas as frações ao menor denominador comum antes de subtrair — nunca subtraia os denominadores. Termine perguntando se a resposta faz sentido: um resto deve ser menor do que o valor inicial, e uma diferença deve caber entre as duas quantidades.
 
-## Practice
+## Prática
 
-A recipe needs \(\frac{3}{4}\) cup of sugar and you have already added
-\(\frac{1}{3}\) cup: \(\frac{3}{4} - \frac{1}{3} = \frac{9}{12} - \frac{4}{12} = \frac{5}{12}\)
-cup still to add. Check: \(\frac{5}{12}\) is less than
-\(\frac{3}{4}\), and \(\frac{1}{3} + \frac{5}{12} = \frac{9}{12} = \frac{3}{4}\)
-recovers the recipe, so the subtraction checks out.
+Uma receita precisa de \(\frac{3}{4}\) de xícara de açúcar e você já colocou \(\frac{1}{3}\) de xícara: \(\frac{3}{4} - \frac{1}{3} = \frac{9}{12} - \frac{4}{12} = \frac{5}{12}\) de xícara ainda falta adicionar. Conferência: \(\frac{5}{12}\) é menor que \(\frac{3}{4}\), e \(\frac{1}{3} + \frac{5}{12} = \frac{9}{12} = \frac{3}{4}\) recupera a receita, logo a subtração está correta.

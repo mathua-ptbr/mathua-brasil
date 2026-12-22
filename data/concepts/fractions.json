@@ -1,7 +1,7 @@
 [
   {
     "id": "frac.basics.concept",
-    "label": "What is a fraction",
+    "label": "O que é uma fração",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -15,7 +15,7 @@
   },
   {
     "id": "frac.basics.parts",
-    "label": "Numerator and denominator",
+    "label": "Numerador e denominador",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -29,7 +29,7 @@
   },
   {
     "id": "frac.basics.number_line",
-    "label": "Fractions on the number line",
+    "label": "Frações na reta numérica",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -43,7 +43,7 @@
   },
   {
     "id": "frac.basics.equivalent",
-    "label": "Find equivalent fractions",
+    "label": "Encontrar frações equivalentes",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -58,7 +58,7 @@
   },
   {
     "id": "frac.ops.simplify",
-    "label": "Reduce fraction to lowest terms",
+    "label": "Reduzir uma fração à forma irredutível",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -73,7 +73,7 @@
   },
   {
     "id": "frac.ops.compare",
-    "label": "Compare fractions: which is larger",
+    "label": "Comparar frações: qual é maior",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "comparison",
@@ -87,7 +87,7 @@
   },
   {
     "id": "frac.ops.benchmark",
-    "label": "Benchmark fractions: closer to 0, 1/2, or 1",
+    "label": "Frações de referência: mais perto de 0, 1/2 ou 1",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -101,7 +101,7 @@
   },
   {
     "id": "frac.ops.to_decimal",
-    "label": "Convert fraction to decimal",
+    "label": "Converter fração em decimal",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -116,7 +116,7 @@
   },
   {
     "id": "frac.add.same",
-    "label": "Add fractions with same denominator",
+    "label": "Somar frações com o mesmo denominador",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -130,7 +130,7 @@
   },
   {
     "id": "frac.add.diff",
-    "label": "Add fractions with different denominators",
+    "label": "Somar frações com denominadores diferentes",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -145,7 +145,7 @@
   },
   {
     "id": "frac.add.word",
-    "label": "Fraction addition word problems",
+    "label": "Problemas de adição de frações",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -159,7 +159,7 @@
   },
   {
     "id": "frac.sub.same",
-    "label": "Subtract fractions with same denominator",
+    "label": "Subtrair frações com o mesmo denominador",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -173,7 +173,7 @@
   },
   {
     "id": "frac.sub.diff",
-    "label": "Subtract fractions with different denominators",
+    "label": "Subtrair frações com denominadores diferentes",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -188,7 +188,7 @@
   },
   {
     "id": "frac.ops.mult",
-    "label": "Multiply fractions",
+    "label": "Multiplicar frações",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -203,7 +203,7 @@
   },
   {
     "id": "frac.mult.whole",
-    "label": "Multiply fraction by a whole number",
+    "label": "Multiplicar fração por um número inteiro",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -217,7 +217,7 @@
   },
   {
     "id": "frac.ops.div",
-    "label": "Divide fractions by multiplying by reciprocal",
+    "label": "Dividir frações multiplicando pelo inverso",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -231,7 +231,7 @@
   },
   {
     "id": "frac.div.whole",
-    "label": "Divide a whole number by a fraction",
+    "label": "Dividir um número inteiro por uma fração",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -245,7 +245,7 @@
   },
   {
     "id": "frac.mixed.convert",
-    "label": "Convert mixed number to improper fraction",
+    "label": "Converter número misto em fração imprópria",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -260,7 +260,7 @@
   },
   {
     "id": "frac.mixed.add",
-    "label": "Add mixed numbers",
+    "label": "Somar números mistos",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -275,7 +275,7 @@
   },
   {
     "id": "frac.mixed.sub",
-    "label": "Subtract mixed numbers",
+    "label": "Subtrair números mistos",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -289,7 +289,7 @@
   },
   {
     "id": "frac.mixed.mult",
-    "label": "Multiply mixed numbers",
+    "label": "Multiplicar números mistos",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -304,7 +304,7 @@
   },
   {
     "id": "frac.sub.word",
-    "label": "Fraction subtraction word problems",
+    "label": "Problemas de subtração de frações",
     "domain": "fractions",
     "subdomain": "frac.sub",
     "grading_type": "numeric",
@@ -319,7 +319,7 @@
   },
   {
     "id": "frac.mult.word",
-    "label": "Fraction multiplication word problems",
+    "label": "Problemas de multiplicação de frações",
     "domain": "fractions",
     "subdomain": "frac.mult",
     "grading_type": "numeric",
@@ -334,7 +334,7 @@
   },
   {
     "id": "frac.div.word",
-    "label": "Fraction division word problems",
+    "label": "Problemas de divisão de frações",
     "domain": "fractions",
     "subdomain": "frac.div",
     "grading_type": "numeric",
@@ -349,7 +349,7 @@
   },
   {
     "id": "frac.mixed.word",
-    "label": "Mixed number word problems",
+    "label": "Problemas com números mistos",
     "domain": "fractions",
     "subdomain": "frac.mixed",
     "grading_type": "numeric",
@@ -364,7 +364,7 @@
   },
   {
     "id": "frac.compare.word",
-    "label": "Fraction comparison word problems",
+    "label": "Problemas de comparação de frações",
     "domain": "fractions",
     "subdomain": "frac.compare",
     "grading_type": "numeric",
@@ -379,7 +379,7 @@
   },
   {
     "id": "frac.reciprocal",
-    "label": "Reciprocals",
+    "label": "Inversos (recíprocos)",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -393,7 +393,7 @@
   },
   {
     "id": "frac.of_number",
-    "label": "A fraction of a whole number",
+    "label": "Fração de um número inteiro",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -407,7 +407,7 @@
   },
   {
     "id": "frac.complex",
-    "label": "Complex fractions",
+    "label": "Frações complexas",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -421,7 +421,7 @@
   },
   {
     "id": "frac.order_ops",
-    "label": "Order of operations with fractions",
+    "label": "Ordem das operações com frações",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -436,7 +436,7 @@
   },
   {
     "id": "frac.compare.cross",
-    "label": "Comparing fractions by cross-multiplication",
+    "label": "Comparar frações por multiplicação cruzada",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -450,7 +450,7 @@
   },
   {
     "id": "frac.how_many",
-    "label": "How many fractions fit into a whole",
+    "label": "Quantas frações cabem em um inteiro",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -464,7 +464,7 @@
   },
   {
     "id": "frac.add.three",
-    "label": "Adding three fractions",
+    "label": "Somar três frações",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -478,7 +478,7 @@
   },
   {
     "id": "frac.of_fraction",
-    "label": "A fraction of a fraction",
+    "label": "Fração de uma fração",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -492,7 +492,7 @@
   },
   {
     "id": "frac.lcd",
-    "label": "The least common denominator",
+    "label": "O menor denominador comum",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -507,7 +507,7 @@
   },
   {
     "id": "frac.unit_decompose",
-    "label": "Unit fractions",
+    "label": "Frações unitárias",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -521,7 +521,7 @@
   },
   {
     "id": "frac.mult.cancel",
-    "label": "Cancelling before multiplying",
+    "label": "Simplificar antes de multiplicar",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -535,7 +535,7 @@
   },
   {
     "id": "frac.mixed.div",
-    "label": "Dividing mixed numbers",
+    "label": "Dividir números mistos",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -550,7 +550,7 @@
   },
   {
     "id": "frac.sub.whole",
-    "label": "Subtracting a fraction from a whole number",
+    "label": "Subtrair uma fração de um número inteiro",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -564,7 +564,7 @@
   },
   {
     "id": "frac.as_division",
-    "label": "A fraction as a division",
+    "label": "Fração como divisão",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -578,7 +578,7 @@
   },
   {
     "id": "frac.order.half",
-    "label": "Comparing to one half",
+    "label": "Comparar com um meio",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -592,7 +592,7 @@
   },
   {
     "id": "frac.of_unit",
-    "label": "Fractions of a unit of measure",
+    "label": "Frações de uma unidade de medida",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -606,7 +606,7 @@
   },
   {
     "id": "frac.recipe.scale",
-    "label": "Scaling a recipe",
+    "label": "Ajustar a escala de uma receita",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -620,7 +620,7 @@
   },
   {
     "id": "frac.remaining",
-    "label": "The fraction remaining",
+    "label": "A fração restante",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -634,7 +634,7 @@
   },
   {
     "id": "frac.equivalent.scale",
-    "label": "Equivalent fractions by scaling",
+    "label": "Frações equivalentes por ampliação ou simplificação",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -648,7 +648,7 @@
   },
   {
     "id": "frac.ops.negative",
-    "label": "Arithmetic with negative fractions",
+    "label": "Operações com frações negativas",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -663,7 +663,7 @@
   },
   {
     "id": "frac.ops.repeating_decimal",
-    "label": "Repeating decimals from fractions",
+    "label": "Dízimas periódicas a partir de frações",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -678,7 +678,7 @@
   },
   {
     "id": "frac.mixed.borrow",
-    "label": "Borrowing with mixed numbers",
+    "label": "Empréstimo com números mistos",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -693,7 +693,7 @@
   },
   {
     "id": "frac.ops.estimate",
-    "label": "Estimating with fractions",
+    "label": "Estimar com frações",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -708,7 +708,7 @@
   },
   {
     "id": "frac.word.multi_step",
-    "label": "Multi-step fraction word problems",
+    "label": "Problemas com frações em várias etapas",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -724,7 +724,7 @@
   },
   {
     "id": "frac.div.by_whole",
-    "label": "Dividing a fraction by a whole number",
+    "label": "Dividir uma fração por um número inteiro",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -739,7 +739,7 @@
   },
   {
     "id": "frac.compare.forms",
-    "label": "Comparing fractions decimals and percents",
+    "label": "Comparar frações, decimais e porcentagens",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -754,7 +754,7 @@
   },
   {
     "id": "frac.basics.set",
-    "label": "A fraction of a set",
+    "label": "Fração de um conjunto",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -768,7 +768,7 @@
   },
   {
     "id": "frac.compare.same_numerator",
-    "label": "Comparing fractions with the same numerator",
+    "label": "Comparar frações com o mesmo numerador",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -782,7 +782,7 @@
   },
   {
     "id": "frac.div.common_denominator",
-    "label": "Dividing fractions with a common denominator",
+    "label": "Dividir frações com denominador comum",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -796,7 +796,7 @@
   },
   {
     "id": "frac.basics.improper_number_line",
-    "label": "Improper fractions on the number line",
+    "label": "Frações impróprias na reta numérica",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -811,7 +811,7 @@
   },
   {
     "id": "frac.order.three",
-    "label": "Ordering three fractions",
+    "label": "Ordenar três frações",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -825,7 +825,7 @@
   },
   {
     "id": "frac.add.number_line",
-    "label": "Adding fractions on the number line",
+    "label": "Somar frações na reta numérica",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -839,7 +839,7 @@
   },
   {
     "id": "frac.sub.number_line",
-    "label": "Subtracting fractions on the number line",
+    "label": "Subtrair frações na reta numérica",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -853,7 +853,7 @@
   },
   {
     "id": "frac.mult.area_model",
-    "label": "Multiplying fractions with an area model",
+    "label": "Multiplicar frações com modelo de área",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -867,7 +867,7 @@
   },
   {
     "id": "frac.div.missing_factor",
-    "label": "Division as a missing factor",
+    "label": "Divisão como fator desconhecido",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -881,7 +881,7 @@
   },
   {
     "id": "frac.mixed.to_decimal",
-    "label": "Mixed numbers as decimals",
+    "label": "Números mistos como decimais",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -896,7 +896,7 @@
   },
   {
     "id": "frac.percent.convert",
-    "label": "Fractions and percentages",
+    "label": "Frações e porcentagens",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -910,7 +910,7 @@
   },
   {
     "id": "frac.word.remaining_two_step",
-    "label": "Two-step fraction remaining problems",
+    "label": "Problemas de fração restante em duas etapas",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -925,7 +925,7 @@
   },
   {
     "id": "frac.mixed.add_carry",
-    "label": "Adding mixed numbers with carrying",
+    "label": "Somar números mistos com reagrupamento",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -940,7 +940,7 @@
   },
   {
     "id": "frac.compare.mixed_order",
-    "label": "Ordering mixed numbers",
+    "label": "Ordenar números mistos",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -955,7 +955,7 @@
   },
   {
     "id": "frac.percent.of_fraction",
-    "label": "A percentage of a fraction",
+    "label": "Porcentagem de uma fração",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -970,7 +970,7 @@
   },
   {
     "id": "frac.basics.density",
-    "label": "Density of fractions on the number line",
+    "label": "Densidade das frações na reta numérica",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -984,7 +984,7 @@
   },
   {
     "id": "frac.basics.whole",
-    "label": "Whole numbers written as fractions",
+    "label": "Números inteiros escritos como frações",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -998,7 +998,7 @@
   },
   {
     "id": "frac.concept.proper_improper",
-    "label": "Proper and improper fractions",
+    "label": "Frações próprias e impróprias",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -1012,7 +1012,7 @@
   },
   {
     "id": "frac.concept.zero_denominator",
-    "label": "Why the denominator cannot be zero",
+    "label": "Por que o denominador não pode ser zero",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -1026,7 +1026,7 @@
   },
   {
     "id": "frac.concept.equal_parts",
-    "label": "Equal parts of a whole",
+    "label": "Partes iguais de um todo",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -1040,7 +1040,7 @@
   },
   {
     "id": "frac.concept.unit_meaning",
-    "label": "The unit fraction one over n",
+    "label": "A fração unitária um sobre n",
     "domain": "fractions",
     "subdomain": "fractions.concept",
     "grading_type": "numeric",
@@ -1054,7 +1054,7 @@
   },
   {
     "id": "frac.equiv.cross_check",
-    "label": "Checking equivalence by cross multiplication",
+    "label": "Verificar equivalência por multiplicação cruzada",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -1068,7 +1068,7 @@
   },
   {
     "id": "frac.equiv.simplify_gcf",
-    "label": "Simplifying with the greatest common factor",
+    "label": "Simplificar usando o máximo divisor comum (MDC)",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -1082,7 +1082,7 @@
   },
   {
     "id": "frac.equiv.lowest_terms_check",
-    "label": "Recognising a fraction in lowest terms",
+    "label": "Reconhecer uma fração na forma irredutível",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -1096,7 +1096,7 @@
   },
   {
     "id": "frac.equiv.chain",
-    "label": "Equivalent fractions in a chain",
+    "label": "Frações equivalentes em sequência",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -1110,7 +1110,7 @@
   },
   {
     "id": "frac.equiv.missing_number",
-    "label": "Finding a missing numerator or denominator",
+    "label": "Encontrar um numerador ou denominador desconhecido",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -1124,7 +1124,7 @@
   },
   {
     "id": "frac.equiv.benchmark_choice",
-    "label": "Choosing a benchmark to compare fractions",
+    "label": "Escolher uma referência para comparar frações",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -1138,7 +1138,7 @@
   },
   {
     "id": "frac.equiv.decimal_order",
-    "label": "Ordering a mixed list of fractions and decimals",
+    "label": "Ordenar uma lista mista de frações e decimais",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "frac.equiv.percent_bench",
-    "label": "Common fraction and percent equivalents",
+    "label": "Equivalências comuns entre frações e porcentagens",
     "domain": "fractions",
     "subdomain": "fractions.equivalence",
     "grading_type": "numeric",
@@ -1167,7 +1167,7 @@
   },
   {
     "id": "frac.add.whole",
-    "label": "Adding a fraction to a whole number",
+    "label": "Somar uma fração a um número inteiro",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -1181,7 +1181,7 @@
   },
   {
     "id": "frac.add.estimate_sum",
-    "label": "Estimating a sum of fractions",
+    "label": "Estimar uma soma de frações",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -1195,7 +1195,7 @@
   },
   {
     "id": "frac.add.regroup",
-    "label": "Regrouping an improper sum",
+    "label": "Reagrupar uma soma imprópria",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -1209,7 +1209,7 @@
   },
   {
     "id": "frac.add.unit_fractions",
-    "label": "Sums of unit fractions",
+    "label": "Somas de frações unitárias",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -1223,7 +1223,7 @@
   },
   {
     "id": "frac.add.missing_addend",
-    "label": "Finding a missing addend",
+    "label": "Encontrar uma parcela desconhecida",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -1237,7 +1237,7 @@
   },
   {
     "id": "frac.add.associative",
-    "label": "Adding three fractions in a different order",
+    "label": "Somar três frações em uma ordem diferente",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -1251,7 +1251,7 @@
   },
   {
     "id": "frac.add.same_numerator",
-    "label": "Adding fractions with the same numerator",
+    "label": "Somar frações com o mesmo numerador",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -1265,7 +1265,7 @@
   },
   {
     "id": "frac.add.decimal_mix",
-    "label": "Adding a fraction and a decimal",
+    "label": "Somar uma fração e um decimal",
     "domain": "fractions",
     "subdomain": "fractions.addition",
     "grading_type": "numeric",
@@ -1280,7 +1280,7 @@
   },
   {
     "id": "frac.sub.missing_minuend",
-    "label": "Finding a missing minuend",
+    "label": "Encontrar um minuendo desconhecido",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -1294,7 +1294,7 @@
   },
   {
     "id": "frac.sub.missing_subtrahend",
-    "label": "Finding a missing subtrahend",
+    "label": "Encontrar um subtraendo desconhecido",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -1308,7 +1308,7 @@
   },
   {
     "id": "frac.sub.estimate_diff",
-    "label": "Estimating a difference of fractions",
+    "label": "Estimar uma diferença de frações",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -1322,7 +1322,7 @@
   },
   {
     "id": "frac.sub.regroup_whole",
-    "label": "Regrouping a whole number to subtract",
+    "label": "Reagrupar um número inteiro para subtrair",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -1336,7 +1336,7 @@
   },
   {
     "id": "frac.sub.negative_result",
-    "label": "Subtractions that give a negative result",
+    "label": "Subtrações com resultado negativo",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -1351,7 +1351,7 @@
   },
   {
     "id": "frac.sub.three",
-    "label": "Subtracting three fractions",
+    "label": "Subtrair três frações",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -1365,7 +1365,7 @@
   },
   {
     "id": "frac.sub.decimal_mix",
-    "label": "Subtracting a decimal from a fraction",
+    "label": "Subtrair um decimal de uma fração",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -1380,7 +1380,7 @@
   },
   {
     "id": "frac.sub.number_line_distance",
-    "label": "Distance between two fractions on the number line",
+    "label": "Distância entre duas frações na reta numérica",
     "domain": "fractions",
     "subdomain": "fractions.subtraction",
     "grading_type": "numeric",
@@ -1394,7 +1394,7 @@
   },
   {
     "id": "frac.mult.whole_cancel",
-    "label": "Multiplying a whole number by a fraction",
+    "label": "Multiplicar um número inteiro por uma fração",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -1408,7 +1408,7 @@
   },
   {
     "id": "frac.mult.estimate_product",
-    "label": "Estimating a product of fractions",
+    "label": "Estimar um produto de frações",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "frac.mult.scaling",
-    "label": "Multiplication as scaling",
+    "label": "Multiplicação como escala",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -1436,7 +1436,7 @@
   },
   {
     "id": "frac.mult.unit",
-    "label": "Multiplying by a unit fraction",
+    "label": "Multiplicar por uma fração unitária",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -1450,7 +1450,7 @@
   },
   {
     "id": "frac.mult.three",
-    "label": "Multiplying three fractions",
+    "label": "Multiplicar três frações",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -1464,7 +1464,7 @@
   },
   {
     "id": "frac.mult.mixed_improper",
-    "label": "Multiplying mixed numbers using improper fractions",
+    "label": "Multiplicar números mistos usando frações impróprias",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -1478,7 +1478,7 @@
   },
   {
     "id": "frac.mult.decimal",
-    "label": "Multiplying a fraction by a decimal",
+    "label": "Multiplicar uma fração por um decimal",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -1493,7 +1493,7 @@
   },
   {
     "id": "frac.mult.predict",
-    "label": "Predicting whether a product is larger or smaller",
+    "label": "Prever se um produto é maior ou menor",
     "domain": "fractions",
     "subdomain": "fractions.multiplication",
     "grading_type": "numeric",
@@ -1507,7 +1507,7 @@
   },
   {
     "id": "frac.div.reciprocal_check",
-    "label": "Checking division with the reciprocal",
+    "label": "Verificar a divisão usando o inverso",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -1521,7 +1521,7 @@
   },
   {
     "id": "frac.div.estimate_quotient",
-    "label": "Estimating a quotient of fractions",
+    "label": "Estimar um quociente de frações",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -1535,7 +1535,7 @@
   },
   {
     "id": "frac.div.complex_simplify",
-    "label": "Simplifying a complex fraction",
+    "label": "Simplificar uma fração complexa",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -1549,7 +1549,7 @@
   },
   {
     "id": "frac.div.unit",
-    "label": "Dividing by a unit fraction",
+    "label": "Dividir por uma fração unitária",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -1563,7 +1563,7 @@
   },
   {
     "id": "frac.div.measurement",
-    "label": "Measurement division with fractions",
+    "label": "Divisão por medida com frações",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -1577,7 +1577,7 @@
   },
   {
     "id": "frac.div.partitive",
-    "label": "Sharing division with fractions",
+    "label": "Divisão por partilha com frações",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -1591,7 +1591,7 @@
   },
   {
     "id": "frac.div.three",
-    "label": "Dividing by a fraction twice",
+    "label": "Dividir por uma fração duas vezes",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -1605,7 +1605,7 @@
   },
   {
     "id": "frac.div.zero",
-    "label": "Why division by zero is excluded",
+    "label": "Por que a divisão por zero é excluída",
     "domain": "fractions",
     "subdomain": "fractions.division",
     "grading_type": "numeric",
@@ -1619,7 +1619,7 @@
   },
   {
     "id": "frac.mixed.compare_whole",
-    "label": "Comparing mixed numbers by whole part",
+    "label": "Comparar números mistos pela parte inteira",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "frac.mixed.negative_improper",
-    "label": "Negative mixed numbers as improper fractions",
+    "label": "Números mistos negativos como frações impróprias",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -1648,7 +1648,7 @@
   },
   {
     "id": "frac.mixed.borrow_twice",
-    "label": "Borrowing twice with mixed numbers",
+    "label": "Empréstimo duplo com números mistos",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -1662,7 +1662,7 @@
   },
   {
     "id": "frac.mixed.div_whole",
-    "label": "Dividing a mixed number by a whole number",
+    "label": "Dividir um número misto por um número inteiro",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -1676,7 +1676,7 @@
   },
   {
     "id": "frac.mixed.estimate",
-    "label": "Estimating with mixed numbers",
+    "label": "Estimar com números mistos",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -1690,7 +1690,7 @@
   },
   {
     "id": "frac.mixed.percent",
-    "label": "Mixed numbers and percentages",
+    "label": "Números mistos e porcentagens",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",
@@ -1705,7 +1705,7 @@
   },
   {
     "id": "frac.mixed.word_compare",
-    "label": "Mixed number comparison word problems",
+    "label": "Problemas de comparação com números mistos",
     "domain": "fractions",
     "subdomain": "fractions.mixed",
     "grading_type": "numeric",

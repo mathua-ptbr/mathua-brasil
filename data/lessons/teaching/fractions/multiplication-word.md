@@ -1,37 +1,19 @@
-> Content adapted from [OpenStax Prealgebra §4.2](https://openstax.org/books/prealgebra/pages/4-2-multiply-and-divide-fractions) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo adaptado de [OpenStax Prealgebra §4.2](https://openstax.org/books/prealgebra/pages/4-2-multiply-and-divide-fractions) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-# Multiplying Fractions in Word Problems
+# Multiplicando frações em problemas
 
-Multiplication word problems with fractions almost always hide the word *of*:
-"\(\frac{1}{2}\) of the garden", "a recipe scaled by \(\frac{3}{4}\)". When a
-problem asks for a fraction *of* a quantity, multiply. The arithmetic is
-always the same, multiply numerators, multiply denominators, so the real
-work is spotting the word *of* and deciding what it applies to.
+Problemas de multiplicação com frações quase sempre escondem a palavra *de* (ou *da*/*do*): "\(\frac{1}{2}\) do jardim", "uma receita multiplicada por \(\frac{3}{4}\)". Quando um problema pede uma fração *de* uma quantidade, multiplique. A conta é sempre a mesma — multiplicar numeradores e multiplicar denominadores —, então o verdadeiro trabalho é identificar a palavra *de* e saber a que ela se aplica.
 
-## Word Problems
+## Problemas
 
-A garden is \(\frac{3}{4}\) of an acre and \(\frac{2}{3}\) of it is planted
-with tomatoes. Planted area: \(\frac{2}{3} \cdot \frac{3}{4} =
-\frac{6}{12} = \frac{1}{2}\) acre. The word *of* signals multiplication, and
-the answer simplifies by dividing top and bottom by 6.
+Um terreno tem \(\frac{3}{4}\) de hectare e \(\frac{2}{3}\) dele está plantado com tomates. Área plantada: \(\frac{2}{3} \cdot \frac{3}{4} = \frac{6}{12} = \frac{1}{2}\) hectare. A palavra *de* (em "\(\frac{2}{3}\) dele") indica multiplicação, e a resposta simplifica dividindo numerador e denominador por 6.
 
-A recipe calls for \(\frac{1}{2}\) cup of flour and you triple it:
-\(3 \cdot \frac{1}{2} = \frac{3}{1} \cdot \frac{1}{2} = \frac{3}{2} = 1\frac{1}{2}\)
-cups. A whole number is a fraction over 1, so it multiplies the same way.
+Uma receita pede \(\frac{1}{2}\) xícara de farinha e você a triplica: \(3 \cdot \frac{1}{2} = \frac{3}{1} \cdot \frac{1}{2} = \frac{3}{2} = 1\frac{1}{2}\) xícaras. Um número inteiro é uma fração sobre 1, portanto multiplica da mesma forma.
 
-## Strategy
+## Estratégia
 
-Read the problem twice: first for the story (what fraction of what), second
-for the numbers. Translate *of* into \(\cdot\), multiply straight across, and
-simplify before or after. With mixed numbers, convert to improper fractions
-first, never multiply the whole parts and fraction parts separately. Finish
-by asking whether the answer makes sense: a fraction *of* something proper
-must be smaller than what you started with.
+Leia o problema duas vezes: primeiro pela história (que fração de quê) e depois pelos números. Traduza *de* por \(\cdot\), multiplique direto em linha e simplifique antes ou depois. Com números mistos, converta primeiro para frações impróprias; nunca multiplique as partes inteiras e fracionárias separadamente. Termine perguntando se a resposta faz sentido: uma fração própria *de* algo precisa ser menor do que aquilo com que você começou.
 
-## Practice
+## Prática
 
-A tank holds \(\frac{5}{6}\) of its capacity and \(\frac{4}{5}\) of that water
-is fresh: \(\frac{4}{5} \cdot \frac{5}{6} = \frac{20}{30} = \frac{2}{3}\) of
-capacity is fresh water. Check: \(\frac{2}{3}\) is less than
-\(\frac{5}{6}\), and each factor is proper, so the product had to shrink, 
-the multiplication checks out.
+Um reservatório está com \(\frac{5}{6}\) de sua capacidade e \(\frac{4}{5}\) dessa água é potável: \(\frac{4}{5} \cdot \frac{5}{6} = \frac{20}{30} = \frac{2}{3}\) da capacidade é água potável. Conferência: \(\frac{2}{3}\) é menor que \(\frac{5}{6}\), e cada fator é próprio, então o produto tinha de diminuir; a multiplicação está correta.

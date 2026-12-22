@@ -203,7 +203,7 @@ func (g *w10Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "mixed_word_compare":
 		return w10MixedWordCompare(kp)
 	}
-	return w10Problem(kp, "Answer 0. (enter a number)", 0, "This generator is not implemented.", nil, nil)
+	return w10Problem(kp, "Responda 0. (digite um número)", 0, "Este gerador não está implementado.", nil, nil)
 }
 
 func w10R(min, max int) int {

@@ -74,26 +74,26 @@ func (g *w9rMixedOrderGen) Generate(ctx generator.GeneratorContext) (prob genera
 		if firstLarger {
 			code = 1
 		}
-		relation := "the second is larger"
+		relation := "a segunda é maior"
 		if firstLarger {
-			relation = "the first is larger"
+			relation = "a primeira é maior"
 		}
-		return w9rFP(kp, fmt.Sprintf("Which mixed number is larger: \\(%d\\frac{%d}{%d}\\) or \\(%d\\frac{%d}{%d}\\)? Enter 1 for the first and 2 for the second.", w1, a, b, w2, c, d), strconv.Itoa(code),
-			fmt.Sprintf("Cross multiplication gives \\(%d\\) versus \\(%d\\), so %s.", left, right, relation), f)
+		return w9rFP(kp, fmt.Sprintf("Qual número misto é maior: \\(%d\\frac{%d}{%d}\\) ou \\(%d\\frac{%d}{%d}\\)? Digite 1 para o primeiro e 2 para o segundo.", w1, a, b, w2, c, d), strconv.Itoa(code),
+			fmt.Sprintf("A multiplicação cruzada resulta em \\(%d\\) contra \\(%d\\), logo %s.", left, right, relation), f)
 	case 2:
 		whole := w2
 		if firstLarger {
 			whole = w1
 		}
-		return w9rFP(kp, fmt.Sprintf("Between \\(%d\\frac{%d}{%d}\\) and \\(%d\\frac{%d}{%d}\\), what is the whole-number part of the larger mixed number? (enter a number)", w1, a, b, w2, c, d), strconv.Itoa(whole),
-			fmt.Sprintf("The larger mixed number has whole part %d.", whole), f)
+		return w9rFP(kp, fmt.Sprintf("Entre \\(%d\\frac{%d}{%d}\\) e \\(%d\\frac{%d}{%d}\\), qual é a parte inteira do maior número misto? (digite um número)", w1, a, b, w2, c, d), strconv.Itoa(whole),
+			fmt.Sprintf("O maior número misto tem parte inteira %d.", whole), f)
 	default:
 		code := 0
 		if a*d > c*b {
 			code = 1
 		}
-		return w9rFP(kp, fmt.Sprintf("Compare the fractional parts \\(%d/%d\\) and \\(%d/%d\\). Is the first fractional part larger? Enter 1 for yes and 0 for no.", a, b, c, d), strconv.Itoa(code),
-			fmt.Sprintf("Cross multiplication gives \\(%d\\) versus \\(%d\\).", a*d, c*b), f)
+		return w9rFP(kp, fmt.Sprintf("Compare as partes fracionárias \\(%d/%d\\) e \\(%d/%d\\). A primeira parte fracionária é maior? Digite 1 para sim e 0 para não.", a, b, c, d), strconv.Itoa(code),
+			fmt.Sprintf("A multiplicação cruzada resulta em \\(%d\\) contra \\(%d\\).", a*d, c*b), f)
 	}
 }
 
@@ -119,18 +119,18 @@ func (g *w9rPercentOfFractionGen) Generate(ctx generator.GeneratorContext) (prob
 	den := 100 * b
 	switch kp {
 	case 1:
-		return w9rFP(kp, fmt.Sprintf("What is \\(%d\\%%\\) of \\(%d/%d\\)? Give the numerator before simplification over \\(100\\cdot%d\\). (enter a number)", p, a, b, b), strconv.Itoa(num),
-			fmt.Sprintf("The unsimplified product is \\(%d\\cdot%d/(100\\cdot%d)=%d/%d\\).", p, a, b, num, den), f)
+		return w9rFP(kp, fmt.Sprintf("Quanto é \\(%d\\%%\\) de \\(%d/%d\\)? Dê o numerador antes de simplificar sobre \\(100\\cdot%d\\). (digite um número)", p, a, b, b), strconv.Itoa(num),
+			fmt.Sprintf("O produto sem simplificar é \\(%d\\cdot%d/(100\\cdot%d)=%d/%d\\).", p, a, b, num, den), f)
 	case 2:
-		return w9rFP(kp, fmt.Sprintf("What is the denominator before simplification of \\(%d\\%%\\) of \\(%d/%d\\)? (enter a number)", p, a, b), strconv.Itoa(den),
-			fmt.Sprintf("The denominator is \\(100\\cdot%d=%d\\).", b, den), f)
+		return w9rFP(kp, fmt.Sprintf("Qual é o denominador antes da simplificação de \\(%d\\%%\\) de \\(%d/%d\\)? (digite um número)", p, a, b), strconv.Itoa(den),
+			fmt.Sprintf("O denominador é \\(100\\cdot%d=%d\\).", b, den), f)
 	default:
 		code := 0
 		if 2*num > den {
 			code = 1
 		}
-		return w9rFP(kp, fmt.Sprintf("Is \\(%d\\%%\\) of \\(%d/%d\\) greater than one half? Enter 1 for yes and 0 for no.", p, a, b), strconv.Itoa(code),
-			fmt.Sprintf("Compare \\(2\\cdot%d=%d\\) with \\(%d\\).", num, 2*num, den), f)
+		return w9rFP(kp, fmt.Sprintf("\\(%d\\%%\\) de \\(%d/%d\\) é maior que um meio? Digite 1 para sim e 0 para não.", p, a, b), strconv.Itoa(code),
+			fmt.Sprintf("Compare \\(2\\cdot%d=%d\\) com \\(%d\\).", num, 2*num, den), f)
 	}
 }
 

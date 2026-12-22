@@ -41,9 +41,9 @@ func (g *addThreeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	den := b * d * f
 	n, dd := reduce(num, den)
 	return generator.Problem{
-		Question: fmt.Sprintf("Add \\(\\frac{%d}{%d} + \\frac{%d}{%d} + \\frac{%d}{%d}\\), giving your answer as a fraction in lowest terms.", a, b, c, d, e, f),
+		Question: fmt.Sprintf("Some \\(\\frac{%d}{%d} + \\frac{%d}{%d} + \\frac{%d}{%d}\\), dando a resposta como fração na forma irredutível.", a, b, c, d, e, f),
 		Answer:   fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("All three fractions go over the common denominator %d: %d + %d + %d = %d, which reduces to %d/%d. Adding three fractions is the same rule applied twice, not a new one.",
+		Explanation: fmt.Sprintf("As três frações vão para o denominador comum %d: %d + %d + %d = %d, que se reduz a %d/%d. Somar três frações é a mesma regra aplicada duas vezes, não uma regra nova.",
 			den, a*d*f, c*b*f, e*b*d, num, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd)},
 	}
@@ -59,9 +59,9 @@ func (g *ofFractionGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	d := smallInt(2, 5+int(ctx.Difficulty*5))
 	n, dd := reduce(a*c, b*d)
 	return generator.Problem{
-		Question: fmt.Sprintf("What is \\(\\frac{%d}{%d}\\) of \\(\\frac{%d}{%d}\\)? Give your answer as a fraction in lowest terms.", a, b, c, d),
+		Question: fmt.Sprintf("Quanto é \\(\\frac{%d}{%d}\\) de \\(\\frac{%d}{%d}\\)? Dê sua resposta como fração na forma irredutível.", a, b, c, d),
 		Answer:   fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("The word of means multiply, so this is %d/%d times %d/%d = %d/%d, which reduces to %d/%d. Multiplying fractions multiplies the numerators and the denominators separately.",
+		Explanation: fmt.Sprintf("A palavra de indica multiplicação, então temos %d/%d vezes %d/%d = %d/%d, que se reduz a %d/%d. Na multiplicação de frações, multiplicam-se os numeradores e os denominadores separadamente.",
 			a, b, c, d, a*c, b*d, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd)},
 	}
@@ -79,9 +79,9 @@ func (g *lcdGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	l := d1 * d2 / gcdInt(d1, d2)
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the least common denominator of \\(\\frac{1}{%d}\\) and \\(\\frac{1}{%d}\\)?", d1, d2),
+		Question: fmt.Sprintf("Qual é o menor denominador comum de \\(\\frac{1}{%d}\\) e \\(\\frac{1}{%d}\\)?", d1, d2),
 		Answer:   fmt.Sprintf("%d/%d", l, 1),
-		Explanation: fmt.Sprintf("The least common denominator is the least common multiple of %d and %d, which is %d. Multiplying the two denominators also gives a common denominator, but not the smallest, and using it means more reducing at the end.",
+		Explanation: fmt.Sprintf("O menor denominador comum é o mínimo múltiplo comum de %d e %d, que é %d. Multiplicar os dois denominadores também gera um denominador comum, mas não o menor, o que exige mais simplificação no final.",
 			d1, d2, l),
 		Facts: map[string]string{"out_num": strconv.Itoa(l), "out_den": "1",
 			"left_den": strconv.Itoa(d1), "right_den": strconv.Itoa(d2)},
@@ -96,9 +96,9 @@ func (g *unitDecomposeGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	// 1/2 + 1/k = (k + 2) / (2k)
 	n, dd := reduce(k+2, 2*k)
 	return generator.Problem{
-		Question: fmt.Sprintf("The fraction \\(\\frac{%d}{%d}\\) can be written as \\(\\frac{1}{2} + \\frac{1}{k}\\). What is \\(k\\)?", n, dd),
+		Question: fmt.Sprintf("A fração \\(\\frac{%d}{%d}\\) pode ser escrita como \\(\\frac{1}{2} + \\frac{1}{k}\\). Qual é o valor de \\(k\\)?", n, dd),
 		Answer:   fmt.Sprintf("%d/%d", k, 1),
-		Explanation: fmt.Sprintf("Write the sum over a common denominator: 1/2 + 1/k = (k + 2)/(2k). Setting that equal to %d/%d and matching the denominators gives k = %d, which also satisfies the numerators.",
+		Explanation: fmt.Sprintf("Escreva a soma sobre um denominador comum: 1/2 + 1/k = (k + 2)/(2k). Igualando a %d/%d e comparando os denominadores, obtemos k = %d, que também satisfaz os numeradores.",
 			n, dd, k),
 		Facts: map[string]string{"k": strconv.Itoa(k), "out_num": strconv.Itoa(k), "out_den": "1",
 			"target_num": strconv.Itoa(n), "target_den": strconv.Itoa(dd)},
@@ -116,9 +116,9 @@ func (g *multCancelGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	d := b * smallInt(1, 3)
 	n, dd := reduce(a*c, b*d)
 	return generator.Problem{
-		Question: fmt.Sprintf("Multiply \\(\\frac{%d}{%d} \\times \\frac{%d}{%d}\\), cancelling common factors before multiplying if you can.", a, b, c, d),
+		Question: fmt.Sprintf("Multiplique \\(\\frac{%d}{%d} \\times \\frac{%d}{%d}\\), simplificando fatores comuns antes de multiplicar, se possível.", a, b, c, d),
 		Answer:   fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("The second numerator %d and the first denominator %d share a factor, so cancelling turns the product into %d/%d. Cancelling first keeps the numbers small, and the answer is the same as multiplying and reducing afterwards.",
+		Explanation: fmt.Sprintf("O segundo numerador %d e o primeiro denominador %d têm um fator comum, então simplificar antes transforma o produto em %d/%d. Simplificar primeiro mantém os números menores, e o resultado é o mesmo que multiplicar e reduzir depois.",
 			c, b, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd)},
 	}
@@ -136,9 +136,9 @@ func (g *mixedDivGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	// (w a/b) / (c/d) = ((w*b+a)/b) * (d/c)
 	n, dd := reduce((w*b+a)*d, b*c)
 	return generator.Problem{
-		Question: fmt.Sprintf("Divide \\(%d\\frac{%d}{%d} \\div \\frac{%d}{%d}\\), giving your answer as a fraction in lowest terms.", w, a, b, c, d),
+		Question: fmt.Sprintf("Divida \\(%d\\frac{%d}{%d} \\div \\frac{%d}{%d}\\), dando a resposta como fração na forma irredutível.", w, a, b, c, d),
 		Answer:   fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("First turn the mixed number into an improper fraction: %d %d/%d = %d/%d. Then dividing by %d/%d is multiplying by %d/%d, giving %d/%d.",
+		Explanation: fmt.Sprintf("Primeiro transforme o número misto em fração imprópria: %d %d/%d = %d/%d. Depois, dividir por %d/%d é multiplicar por %d/%d, resultando em %d/%d.",
 			w, a, b, w*b+a, b, c, d, d, c, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd),
 			"improper_num": strconv.Itoa(w*b + a), "improper_den": strconv.Itoa(b)},

@@ -1,38 +1,19 @@
-> Content adapted from [OpenStax Prealgebra §4.2](https://openstax.org/books/prealgebra/pages/4-2-multiply-and-divide-fractions) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo adaptado de [OpenStax Prealgebra §4.2](https://openstax.org/books/prealgebra/pages/4-2-multiply-and-divide-fractions) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-# Dividing Fractions in Word Problems
+# Dividindo frações em problemas
 
-Division word problems with fractions ask how many groups fit: "how many
-\(\frac{1}{4}\)-cup servings in \(\frac{3}{4}\) cup?" or "how many
-\(\frac{2}{3}\)-mile laps make 4 miles?" The arithmetic is always the
-same, flip the second fraction and multiply, so the real work is reading:
-identify the total and the size of one group.
+Problemas de divisão com frações perguntam quantos grupos cabem: "quantas porções de \(\frac{1}{4}\) de xícara cabem em \(\frac{3}{4}\) de xícara?" ou "quantas voltas de \(\frac{2}{3}\) de km formam 4 km?". A conta é sempre a mesma — inverter a segunda fração e multiplicar —, então o verdadeiro trabalho é a leitura: identificar o total e o tamanho de cada grupo.
 
-## Word Problems
+## Problemas
 
-A recipe needs \(\frac{3}{4}\) cup of sugar and each cookie uses
-\(\frac{1}{8}\) cup. Servings: \(\frac{3}{4} \div \frac{1}{8} =
-\frac{3}{4} \cdot \frac{8}{1} = \frac{24}{4} = 6\) cookies. Dividing by
-\(\frac{1}{8}\) means counting eighth-cups, and inverting turns it into a
-multiplication.
+Uma receita precisa de \(\frac{3}{4}\) de xícara de açúcar e cada biscoito usa \(\frac{1}{8}\) de xícara. Porções: \(\frac{3}{4} \div \frac{1}{8} = \frac{3}{4} \cdot \frac{8}{1} = \frac{24}{4} = 6\) biscoitos. Dividir por \(\frac{1}{8}\) significa contar oitavos de xícara, e inverter transforma isso em multiplicação.
 
-A runner logs 4 miles in laps of \(\frac{2}{3}\) mile: \(4 \div \frac{2}{3} =
-\frac{4}{1} \cdot \frac{3}{2} = \frac{12}{2} = 6\) laps. A whole number is a
-fraction over 1, so it divides the same way.
+Um corredor registra 4 km em voltas de \(\frac{2}{3}\) de km: \(4 \div \frac{2}{3} = \frac{4}{1} \cdot \frac{3}{2} = \frac{12}{2} = 6\) voltas. Um número inteiro é uma fração sobre 1, portanto divide da mesma maneira.
 
-## Strategy
+## Estratégia
 
-Read the problem twice: first for the story (how much total, how big is one
-group), second for which number is the divisor. Keep the first number, change
-\(\div\) to \(\cdot\), and flip the second fraction, then multiply
-numerators and denominators and simplify. Remember the second fraction can
-never have numerator 0 (nothing has a reciprocal of 0). Finish by asking
-whether the answer makes sense: dividing by a proper fraction must give more
-groups than you started with.
+Leia o problema duas vezes: primeiro pela história (quanto há no total e qual o tamanho de um grupo) e depois para identificar qual número é o divisor. Mantenha o primeiro número, troque \(\div\) por \(\cdot\), inverta a segunda fração, multiplique numeradores e denominadores e simplifique. Lembre-se de que a segunda fração nunca pode ter numerador 0 (não existe inverso de 0). Termine perguntando se a resposta faz sentido: dividir por uma fração própria deve resultar em mais grupos do que você tinha no início.
 
-## Practice
+## Prática
 
-How many \(\frac{3}{8}\)-liter bottles fill a \(\frac{3}{4}\)-liter jug?
-\(\frac{3}{4} \div \frac{3}{8} = \frac{3}{4} \cdot \frac{8}{3} =
-\frac{24}{12} = 2\) bottles. Check: 2 bottles at \(\frac{3}{8}\) liter each is
-\(\frac{6}{8} = \frac{3}{4}\) liter, the division checks out.
+Quantas garrafas de \(\frac{3}{8}\) de litro enchem uma jarra de \(\frac{3}{4}\) de litro? \(\frac{3}{4} \div \frac{3}{8} = \frac{3}{4} \cdot \frac{8}{3} = \frac{24}{12} = 2\) garrafas. Conferência: 2 garrafas de \(\frac{3}{8}\) de litro cada dão \(\frac{6}{8} = \frac{3}{4}\) de litro, então a divisão está correta.

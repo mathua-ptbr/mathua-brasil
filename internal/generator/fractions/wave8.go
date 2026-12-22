@@ -37,7 +37,7 @@ func (g *w8FracGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "common_denominator":
 		return w8CommonDenominator(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w8F(o int, q, a, ex string, f map[string]string) generator.Problem {
@@ -76,15 +76,15 @@ func w8FractionSet(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := groups * num
-		return w8F(kp, fmt.Sprintf("A set has %d objects. \\(%d/%d\\) of them are red. How many are red? (enter a number)", n, num, den), strconv.Itoa(ans),
-			fmt.Sprintf("The set divides into %d groups of %d. The fraction selects %d of those groups, so %d objects are red.", den, groups, num, ans), f)
+		return w8F(kp, fmt.Sprintf("Um conjunto tem %d objetos. \\(%d/%d\\) deles são vermelhos. Quantos são vermelhos? (digite um número)", n, num, den), strconv.Itoa(ans),
+			fmt.Sprintf("O conjunto se divide em %d grupos de %d. A fração seleciona %d desses grupos, logo %d objetos são vermelhos.", den, groups, num, ans), f)
 	case 2:
 		red := groups * num
-		return w8F(kp, fmt.Sprintf("A set has %d objects and \\(%d/%d\\) are red. How many are not red? (enter a number)", n, num, den), strconv.Itoa(n-red),
-			fmt.Sprintf("The red part has %d objects, so the rest is \\(%d-%d=%d\\).", red, n, red, n-red), f)
+		return w8F(kp, fmt.Sprintf("Um conjunto tem %d objetos e \\(%d/%d\\) são vermelhos. Quantos não são vermelhos? (digite um número)", n, num, den), strconv.Itoa(n-red),
+			fmt.Sprintf("A parte vermelha tem %d objetos, logo o restante é \\(%d-%d=%d\\).", red, n, red, n-red), f)
 	default:
-		return w8F(kp, fmt.Sprintf("A set of %d objects is split into %d equal groups. How many objects are in each group? (enter a number)", n, den), strconv.Itoa(groups),
-			fmt.Sprintf("\\(%d/%d=%d\\), so each group contains %d objects.", n, den, groups, groups), f)
+		return w8F(kp, fmt.Sprintf("Um conjunto de %d objetos é dividido em %d grupos iguais. Quantos objetos há em cada grupo? (digite um número)", n, den), strconv.Itoa(groups),
+			fmt.Sprintf("\\(%d/%d=%d\\), logo cada grupo contém %d objetos.", n, den, groups, groups), f)
 	}
 }
 
@@ -109,18 +109,18 @@ func w8SameNumerator(kp int) generator.Problem {
 		if c < b {
 			code = 2
 		}
-		return w8F(kp, fmt.Sprintf("Which fraction is larger: \\(%d/%d\\) or \\(%d/%d\\)? Enter 1 for the first and 2 for the second.", a, b, a, c), strconv.Itoa(code),
-			fmt.Sprintf("With the same numerator, the fraction with the smaller denominator is larger. The smaller denominator is %d, so the answer is %d.", larger, code), f)
+		return w8F(kp, fmt.Sprintf("Qual fração é maior: \\(%d/%d\\) ou \\(%d/%d\\)? Digite 1 para a primeira e 2 para a segunda.", a, b, a, c), strconv.Itoa(code),
+			fmt.Sprintf("Com o mesmo numerador, a fração com menor denominador é maior. O menor denominador é %d, portanto a resposta é %d.", larger, code), f)
 	case 2:
-		return w8F(kp, fmt.Sprintf("For \\(%d/%d\\) and \\(%d/%d\\), what is the denominator of the larger fraction? (enter a number)", a, b, a, c), strconv.Itoa(larger),
-			fmt.Sprintf("The denominators are %d and %d. The smaller one, %d, gives the larger fraction.", b, c, larger), f)
+		return w8F(kp, fmt.Sprintf("Entre \\(%d/%d\\) e \\(%d/%d\\), qual é o denominador da fração maior? (digite um número)", a, b, a, c), strconv.Itoa(larger),
+			fmt.Sprintf("Os denominadores são %d e %d. O menor deles, %d, forma a fração maior.", b, c, larger), f)
 	default:
 		ans := 0
 		if a < b {
 			ans = 1
 		}
-		return w8F(kp, fmt.Sprintf("Is \\(%d/%d\\) less than 1? Enter 1 for yes and 0 for no.", a, b), strconv.Itoa(ans),
-			fmt.Sprintf("A fraction is less than 1 exactly when its numerator is smaller than its denominator. Here %d is %s than %d, so the answer is %d.", a, map[bool]string{true: "smaller", false: "not smaller"}[a < b], b, ans), f)
+		return w8F(kp, fmt.Sprintf("\\(%d/%d\\) é menor que 1? Digite 1 para sim e 0 para não.", a, b), strconv.Itoa(ans),
+			fmt.Sprintf("Uma fração é menor que 1 exatamente quando seu numerador é menor que seu denominador. Aqui %d %s %d, portanto a resposta é %d.", a, map[bool]string{true: "é menor que", false: "não é menor que"}[a < b], b, ans), f)
 	}
 }
 
@@ -134,19 +134,19 @@ func w8CommonDenominator(kp int) generator.Problem {
 	w8FI(f, "b", b)
 	w8FI(f, "c", c)
 	w8FI(f, "gcd", g)
-	simplify := fmt.Sprintf("The quotient is \\(%d/%d\\). Divide both parts by %d to get \\(%d/%d\\).", a, b, g, a/g, b/g)
+	simplify := fmt.Sprintf("O quociente é \\(%d/%d\\). Divida ambos os termos por %d para obter \\(%d/%d\\).", a, b, g, a/g, b/g)
 	if g == 1 {
-		simplify = fmt.Sprintf("The quotient is \\(%d/%d\\), which is already in lowest terms.", a, b)
+		simplify = fmt.Sprintf("O quociente é \\(%d/%d\\), que já está na forma irredutível.", a, b)
 	}
 	switch kp {
 	case 1:
-		return w8F(kp, fmt.Sprintf("Compute \\(( %d/%d ) / ( %d/%d )\\) and simplify. What is the numerator of the simplified quotient? (enter a number)", a, c, b, c), strconv.Itoa(a/g),
-			fmt.Sprintf("The common denominator cancels. %s The numerator is %d.", simplify, a/g), f)
+		return w8F(kp, fmt.Sprintf("Calcule \\(( %d/%d ) / ( %d/%d )\\) e simplifique. Qual é o numerador do quociente simplificado? (digite um número)", a, c, b, c), strconv.Itoa(a/g),
+			fmt.Sprintf("O denominador comum se cancela. %s O numerador é %d.", simplify, a/g), f)
 	case 2:
-		return w8F(kp, fmt.Sprintf("Compute \\(( %d/%d ) / ( %d/%d )\\) and simplify. What is the denominator of the simplified quotient? (enter a number)", a, c, b, c), strconv.Itoa(b/g),
-			fmt.Sprintf("The common denominator cancels. %s The denominator is %d.", simplify, b/g), f)
+		return w8F(kp, fmt.Sprintf("Calcule \\(( %d/%d ) / ( %d/%d )\\) e simplifique. Qual é o denominador do quociente simplificado? (digite um número)", a, c, b, c), strconv.Itoa(b/g),
+			fmt.Sprintf("O denominador comum se cancela. %s O denominador é %d.", simplify, b/g), f)
 	default:
-		return w8F(kp, fmt.Sprintf("What is the greatest common divisor of %d and %d? (enter a number)", a, b), strconv.Itoa(g),
-			fmt.Sprintf("The largest integer dividing both %d and %d is %d, so the quotient simplifies by a factor of %d.", a, b, g, g), f)
+		return w8F(kp, fmt.Sprintf("Qual é o máximo divisor comum de %d e %d? (digite um número)", a, b), strconv.Itoa(g),
+			fmt.Sprintf("O maior inteiro que divide %d e %d é %d, logo o quociente simplifica por um fator de %d.", a, b, g, g), f)
 	}
 }

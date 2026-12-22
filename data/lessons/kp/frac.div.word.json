@@ -1,29 +1,29 @@
 [
   {
-    "label": "Word Problems",
-    "section": "Word Problems",
+    "label": "Problemas",
+    "section": "Problemas",
     "subgoals": [
-      "Read problem",
-      "Identify fractions",
-      "Set up operation"
+      "Ler o problema",
+      "Identificar as frações",
+      "Montar a operação"
     ]
   },
   {
-    "label": "Strategy",
-    "section": "Strategy",
+    "label": "Estratégia",
+    "section": "Estratégia",
     "subgoals": [
-      "Choose strategy",
-      "Execute steps",
-      "Check answer"
+      "Escolher a estratégia",
+      "Executar as etapas",
+      "Conferir a resposta"
     ]
   },
   {
-    "label": "Practice",
-    "section": "Practice",
+    "label": "Prática",
+    "section": "Prática",
     "subgoals": [
-      "Solve accurately",
-      "Solve quickly",
-      "Explain solution"
+      "Resolver com precisão",
+      "Resolver com agilidade",
+      "Explicar a solução"
     ]
   }
 ]

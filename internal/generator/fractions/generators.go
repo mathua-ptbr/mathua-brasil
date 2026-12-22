@@ -96,9 +96,9 @@ func (g *fracConceptGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	den := rand.Intn(max(1, scale*2)) + 3
 	num := rand.Intn(max(1, den-2)) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("A bar is split into %d equal parts, and %d of them are filled. What fraction of the bar is filled?", den, num),
+		Question:    fmt.Sprintf("Uma barra é dividida em %d partes iguais, e %d delas estão preenchidas. Que fração da barra está preenchida?", den, num),
 		Answer:      fracStr(num, den),
-		Explanation: fmt.Sprintf("%d out of %d equal parts are filled, so the fraction is %d/%d.", num, den, num, den),
+		Explanation: fmt.Sprintf("%d de %d partes iguais estão preenchidas, portanto a fração é %d/%d.", num, den, num, den),
 		Facts:       map[string]string{"filled": strconv.Itoa(num), "parts": strconv.Itoa(den)},
 	}
 }
@@ -112,16 +112,16 @@ func (g *fracPartsGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	pick := rand.Intn(2)
 	if pick == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("In the fraction \\(\\frac{%d}{%d}\\), what is the denominator?", num, den),
+			Question:    fmt.Sprintf("Na fração \\(\\frac{%d}{%d}\\), qual é o denominador?", num, den),
 			Answer:      strconv.Itoa(den),
-			Explanation: fmt.Sprintf("The denominator %d tells how many equal parts make the whole.", den),
+			Explanation: fmt.Sprintf("O denominador %d indica em quantas partes iguais o inteiro foi dividido.", den),
 			Facts:       map[string]string{"num": strconv.Itoa(num), "den": strconv.Itoa(den)},
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("In the fraction \\(\\frac{%d}{%d}\\), what is the numerator?", num, den),
+		Question:    fmt.Sprintf("Na fração \\(\\frac{%d}{%d}\\), qual é o numerador?", num, den),
 		Answer:      strconv.Itoa(num),
-		Explanation: fmt.Sprintf("The numerator %d tells how many parts we have.", num),
+		Explanation: fmt.Sprintf("O numerador %d indica quantas partes temos.", num),
 		Facts:       map[string]string{"num": strconv.Itoa(num), "den": strconv.Itoa(den)},
 	}
 }
@@ -133,9 +133,9 @@ func (g *fracNumberLineGen) Generate(ctx generator.GeneratorContext) generator.P
 	den := rand.Intn(max(3, scale*2)) + 2
 	num := rand.Intn(den-1) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Where is \\(\\frac{%d}{%d}\\) on a number line from 0 to 1?", num, den),
+		Question:    fmt.Sprintf("Onde está \\(\\frac{%d}{%d}\\) na reta numérica de 0 a 1?", num, den),
 		Answer:      fmt.Sprintf("%.2f", float64(num)/float64(den)),
-		Explanation: fmt.Sprintf("%d/%d = %.2f, located between 0 and 1.", num, den, float64(num)/float64(den)),
+		Explanation: fmt.Sprintf("%d/%d = %.2f, localizado entre 0 e 1.", num, den, float64(num)/float64(den)),
 		Facts:       map[string]string{"num": strconv.Itoa(num), "den": strconv.Itoa(den), "dec": fmt.Sprintf("%.2f", float64(num)/float64(den))},
 	}
 }
@@ -149,7 +149,7 @@ func (g *fracEquivalentGen) Generate(ctx generator.GeneratorContext) generator.P
 	mult := rand.Intn(max(1, scale)) + 2
 	goal := fracStr(num*mult, den*mult)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find an equivalent fraction to \\(\\frac{%d}{%d}\\) by multiplying numerator and denominator by %d.", num, den, mult),
+		Question:    fmt.Sprintf("Encontre uma fração equivalente a \\(\\frac{%d}{%d}\\) multiplicando numerador e denominador por %d.", num, den, mult),
 		Answer:      goal,
 		Explanation: fmt.Sprintf("%d/%d x %d/%d = %d/%d", num, den, mult, mult, num*mult, den*mult),
 		Facts:       map[string]string{"num": strconv.Itoa(num), "den": strconv.Itoa(den), "mult": strconv.Itoa(mult), "eq_num": strconv.Itoa(num * mult), "eq_den": strconv.Itoa(den * mult)},
@@ -172,9 +172,9 @@ func (g *fracSimplifyGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	num := (rand.Intn(maxNum) + 1) * factor
 	n, d := reduce(num, den)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\(\\frac{%d}{%d}\\)", num, den),
+		Question:    fmt.Sprintf("Simplifique: \\(\\frac{%d}{%d}\\)", num, den),
 		Answer:      fracStr(n, d),
-		Explanation: fmt.Sprintf("Divide numerator and denominator by %d: %d/%d = %d/%d", mathutil.GCD(num, den), num, den, n, d),
+		Explanation: fmt.Sprintf("Divida numerador e denominador por %d: %d/%d = %d/%d", mathutil.GCD(num, den), num, den, n, d),
 		Facts:       map[string]string{"num": strconv.Itoa(num), "den": strconv.Itoa(den), "gcd": strconv.Itoa(mathutil.GCD(num, den)), "out_num": strconv.Itoa(n), "out_den": strconv.Itoa(d)},
 	}
 }
@@ -197,9 +197,9 @@ func (g *fracCompareGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		ans = "<"
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Compare: \\(\\frac{%d}{%d} \\_\\_ \\frac{%d}{%d}\\) (enter > or <)", aNum, aDen, bNum, bDen),
+		Question:    fmt.Sprintf("Compare: \\(\\frac{%d}{%d} \\_\\_ \\frac{%d}{%d}\\) (digite > ou <)", aNum, aDen, bNum, bDen),
 		Answer:      ans,
-		Explanation: fmt.Sprintf("%d/%d = %.3f, %d/%d = %.3f, so %d/%d %s %d/%d", aNum, aDen, av, bNum, bDen, bv, aNum, aDen, ans, bNum, bDen),
+		Explanation: fmt.Sprintf("%d/%d = %.3f, %d/%d = %.3f, logo %d/%d %s %d/%d", aNum, aDen, av, bNum, bDen, bv, aNum, aDen, ans, bNum, bDen),
 		Facts:       map[string]string{"a_num": strconv.Itoa(aNum), "a_den": strconv.Itoa(aDen), "a_val": fmt.Sprintf("%.3f", av), "b_num": strconv.Itoa(bNum), "b_den": strconv.Itoa(bDen), "b_val": fmt.Sprintf("%.3f", bv), "op": ans},
 	}
 }
@@ -218,7 +218,7 @@ func (g *fracToDecimalGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	num := rand.Intn(max(1, scale*2)) + 1
 	dec := float64(num) / float64(den)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Convert \\(\\frac{%d}{%d}\\) to a decimal.", num, den),
+		Question:    fmt.Sprintf("Converta \\(\\frac{%d}{%d}\\) para decimal.", num, den),
 		Answer:      fmt.Sprintf("%g", dec),
 		Explanation: fmt.Sprintf("%d / %d = %g", num, den, dec),
 		Facts:       map[string]string{"num": strconv.Itoa(num), "den": strconv.Itoa(den), "dec": fmt.Sprintf("%g", dec)},
@@ -287,7 +287,7 @@ func (g *fracOpDiffDenGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	return generator.Problem{
 		Question:    fmt.Sprintf("\\(\\frac{%d}{%d} %s \\frac{%d}{%d} =\\) ?", aNum, aDen, g.op, bNum, bDen),
 		Answer:      fmt.Sprintf("%d/%d", rn, rd),
-		Explanation: fmt.Sprintf("Given %d/%d %s %d/%d. Step 1: common denominator LCM(%d,%d)=%d. Step 2: convert to %d/%d %s %d/%d. Step 3: combine = %d/%d. Answer: %d/%d", aNum, aDen, g.op, bNum, bDen, aDen, bDen, cm, aScaled, cm, g.op, bScaled, cm, rn, rd, rn, rd),
+		Explanation: fmt.Sprintf("Dados %d/%d %s %d/%d. Passo 1: denominador comum MMC(%d,%d)=%d. Passo 2: converter para %d/%d %s %d/%d. Passo 3: combinar = %d/%d. Resposta: %d/%d", aNum, aDen, g.op, bNum, bDen, aDen, bDen, cm, aScaled, cm, g.op, bScaled, cm, rn, rd, rn, rd),
 		Facts:       map[string]string{"a_num": strconv.Itoa(aNum), "a_den": strconv.Itoa(aDen), "b_num": strconv.Itoa(bNum), "b_den": strconv.Itoa(bDen), "op": g.op, "op_ing": opIng(g.op), "lcm": strconv.Itoa(cm), "a_scaled": strconv.Itoa(aScaled), "b_scaled": strconv.Itoa(bScaled), "raw_num": strconv.Itoa(result), "raw_den": strconv.Itoa(cm), "out_num": strconv.Itoa(rn), "out_den": strconv.Itoa(rd)},
 	}
 }
@@ -315,9 +315,9 @@ func (g *fracWordGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	result := aS + bS
 	rn, rd := reduce(result, cm)
 	return generator.Problem{
-		Question:    fmt.Sprintf("You eat \\(\\frac{%d}{%d}\\) of a pizza. Your friend eats \\(\\frac{%d}{%d}\\). How much pizza was eaten total?", aNum, aDen, bNum, bDen),
+		Question:    fmt.Sprintf("Você come \\(\\frac{%d}{%d}\\) de uma pizza. Seu amigo come \\(\\frac{%d}{%d}\\). Quanto da pizza foi comido no total?", aNum, aDen, bNum, bDen),
 		Answer:      fmt.Sprintf("%d/%d", rn, rd),
-		Explanation: fmt.Sprintf("Given %d/%d + %d/%d. Step 1: common denominator LCM(%d,%d)=%d → %d/%d + %d/%d. Step 2: add tops = %d/%d. Answer: %d/%d of the pizza", aNum, aDen, bNum, bDen, aDen, bDen, cm, aS, cm, bS, cm, rn, rd, rn, rd),
+		Explanation: fmt.Sprintf("Dados %d/%d + %d/%d. Passo 1: denominador comum MMC(%d,%d)=%d → %d/%d + %d/%d. Passo 2: somar os numeradores = %d/%d. Resposta: %d/%d da pizza", aNum, aDen, bNum, bDen, aDen, bDen, cm, aS, cm, bS, cm, rn, rd, rn, rd),
 		Facts:       map[string]string{"a_num": strconv.Itoa(aNum), "a_den": strconv.Itoa(aDen), "b_num": strconv.Itoa(bNum), "b_den": strconv.Itoa(bDen), "lcm": strconv.Itoa(cm), "a_scaled": strconv.Itoa(aS), "b_scaled": strconv.Itoa(bS), "raw_num": strconv.Itoa(result), "raw_den": strconv.Itoa(cm), "out_num": strconv.Itoa(rn), "out_den": strconv.Itoa(rd)},
 	}
 }
@@ -384,7 +384,7 @@ func (g *fracDivGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	return generator.Problem{
 		Question:    fmt.Sprintf("\\(\\frac{%d}{%d} \\div \\frac{%d}{%d} =\\) ?", aNum, aDen, bNum, bDen),
 		Answer:      fmt.Sprintf("%d/%d", rn, rd),
-		Explanation: fmt.Sprintf("Flip and multiply: %d/%d x %d/%d = %d/%d", aNum, aDen, bDen, bNum, rn, rd),
+		Explanation: fmt.Sprintf("Inverta e multiplique: %d/%d x %d/%d = %d/%d", aNum, aDen, bDen, bNum, rn, rd),
 		Facts:       map[string]string{"a_num": strconv.Itoa(aNum), "a_den": strconv.Itoa(aDen), "b_num": strconv.Itoa(bNum), "b_den": strconv.Itoa(bDen), "flipped_num": strconv.Itoa(bDen), "flipped_den": strconv.Itoa(bNum), "raw_num": strconv.Itoa(aNum * bDen), "raw_den": strconv.Itoa(aDen * bNum), "out_num": strconv.Itoa(rn), "out_den": strconv.Itoa(rd)},
 	}
 }
@@ -400,18 +400,18 @@ func (g *fracMixedConvertGen) Generate(ctx generator.GeneratorContext) generator
 	if pick == 0 {
 		improper := whole*den + num
 		return generator.Problem{
-			Question:    fmt.Sprintf("Convert \\(%d \\frac{%d}{%d}\\) to an improper fraction.", whole, num, den),
+			Question:    fmt.Sprintf("Converta \\(%d \\frac{%d}{%d}\\) para fração imprópria.", whole, num, den),
 			Answer:      fmt.Sprintf("%d/%d", improper, den),
-			Explanation: fmt.Sprintf("Given %d %d/%d. Step 1: multiply whole part: %d × %d = %d. Step 2: add numerator: %d + %d = %d. Answer: %d/%d", whole, num, den, whole, den, whole*den, whole*den, num, improper, improper, den),
+			Explanation: fmt.Sprintf("Dado %d %d/%d. Passo 1: multiplicar a parte inteira: %d × %d = %d. Passo 2: somar o numerador: %d + %d = %d. Resposta: %d/%d", whole, num, den, whole, den, whole*den, whole*den, num, improper, improper, den),
 			Facts:       map[string]string{"whole": strconv.Itoa(whole), "num": strconv.Itoa(num), "den": strconv.Itoa(den), "scaled": strconv.Itoa(whole * den), "improper": strconv.Itoa(improper), "rem": strconv.Itoa(num), "rem_den": strconv.Itoa(den)},
 		}
 	}
 	improper := whole*den + num
 	w, r, d := toMixed(improper, den)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Convert \\(\\frac{%d}{%d}\\) to a mixed number.", improper, den),
+		Question:    fmt.Sprintf("Converta \\(\\frac{%d}{%d}\\) para número misto.", improper, den),
 		Answer:      fmt.Sprintf("%d %d/%d", w, r, d),
-		Explanation: fmt.Sprintf("Given %d/%d. Step 1: divide: %d ÷ %d = %d remainder %d. Step 2: whole part %d, fraction %d/%d. Answer: %d %d/%d", improper, den, improper, den, w, r, w, r, d, w, r, d),
+		Explanation: fmt.Sprintf("Dado %d/%d. Passo 1: dividir: %d ÷ %d = %d com resto %d. Passo 2: parte inteira %d, fração %d/%d. Resposta: %d %d/%d", improper, den, improper, den, w, r, w, r, d, w, r, d),
 		Facts:       map[string]string{"improper": strconv.Itoa(improper), "den": strconv.Itoa(den), "whole": strconv.Itoa(w), "rem": strconv.Itoa(r), "rem_den": strconv.Itoa(d), "num": strconv.Itoa(r), "scaled": strconv.Itoa(w * den)},
 	}
 }
@@ -439,13 +439,13 @@ func (g *fracMixedOpGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		result = aImproper - bImproper
 	}
 	w, r, d := toMixed(result, den)
-	verb := "Add"
+	verb := "Some"
 	if g.op == "-" {
-		verb = "Subtract"
+		verb = "Subtraia"
 	}
 	// Report 276 read 2 1/5 as 2 times 1/5. Naming the operands as mixed
 	// numbers states the convention the notation already carries.
-	question := fmt.Sprintf("%s the mixed numbers \\(%d \\frac{%d}{%d} %s %d \\frac{%d}{%d}\\).", verb, w1, n1, den, g.op, w2, n2, den)
+	question := fmt.Sprintf("%s os números mistos \\(%d \\frac{%d}{%d} %s %d \\frac{%d}{%d}\\).", verb, w1, n1, den, g.op, w2, n2, den)
 	if r == 0 {
 		return generator.Problem{
 			Question:    question,
@@ -457,7 +457,7 @@ func (g *fracMixedOpGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	return generator.Problem{
 		Question: question,
 		Answer:   fmt.Sprintf("%d %d/%d", w, r, d),
-		Explanation: fmt.Sprintf("Convert to improper: %d/%d %s %d/%d = %d/%d = %d %d/%d",
+		Explanation: fmt.Sprintf("Converta para impróprias: %d/%d %s %d/%d = %d/%d = %d %d/%d",
 			aImproper, den, g.op, bImproper, den, result, den, w, r, d),
 		Facts: map[string]string{"w1": strconv.Itoa(w1), "n1": strconv.Itoa(n1), "w2": strconv.Itoa(w2), "n2": strconv.Itoa(n2), "den": strconv.Itoa(den), "op": g.op, "op_ing": opIng(g.op), "a_improper": strconv.Itoa(aImproper), "b_improper": strconv.Itoa(bImproper), "result": strconv.Itoa(result), "whole": strconv.Itoa(w), "rem": strconv.Itoa(r), "rem_den": strconv.Itoa(d)},
 	}
@@ -485,7 +485,7 @@ func (g *fracMixedMultGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	rn, rd := reduce(num, denSq)
 	w, r, d := toMixed(rn, rd)
 	return generator.Problem{
-		Question:    fmt.Sprintf("\\(%d \\frac{%d}{%d} \\times %d \\frac{%d}{%d} = ?\\) (enter an improper fraction such as 17/7)", w1, n1, den, w2, n2, den),
+		Question:    fmt.Sprintf("\\(%d \\frac{%d}{%d} \\times %d \\frac{%d}{%d} = ?\\) (digite uma fração imprópria, como 17/7)", w1, n1, den, w2, n2, den),
 		Answer:      fmt.Sprintf("%d/%d", rn, rd),
 		Explanation: fmt.Sprintf("(%d/%d) x (%d/%d) = %d/%d = %s", aImp, den, bImp, den, rn, rd, mixStr(w, r, d)),
 		Facts:       map[string]string{"w1": strconv.Itoa(w1), "n1": strconv.Itoa(n1), "w2": strconv.Itoa(w2), "n2": strconv.Itoa(n2), "den": strconv.Itoa(den), "a_improper": strconv.Itoa(aImp), "b_improper": strconv.Itoa(bImp), "raw_num": strconv.Itoa(num), "raw_den": strconv.Itoa(denSq), "out_num": strconv.Itoa(rn), "out_den": strconv.Itoa(rd)},
@@ -514,7 +514,7 @@ func (g *fracSubWordGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	result := aS - bS
 	rn, rd := reduce(result, cm)
 	return generator.Problem{
-		Question:    fmt.Sprintf("You had \\(\\frac{%d}{%d}\\) of a cake and gave away \\(\\frac{%d}{%d}\\) of the whole cake. How much of the whole cake is left?", aNum, aDen, bNum, bDen),
+		Question:    fmt.Sprintf("Você tinha \\(\\frac{%d}{%d}\\) de um bolo e deu \\(\\frac{%d}{%d}\\) do bolo inteiro. Quanto do bolo inteiro restou?", aNum, aDen, bNum, bDen),
 		Answer:      fmt.Sprintf("%d/%d", rn, rd),
 		Explanation: fmt.Sprintf("%d/%d - %d/%d = %d/%d", aNum, aDen, bNum, bDen, rn, rd),
 		Facts:       map[string]string{"a_num": strconv.Itoa(aNum), "a_den": strconv.Itoa(aDen), "b_num": strconv.Itoa(bNum), "b_den": strconv.Itoa(bDen), "lcm": strconv.Itoa(cm), "a_scaled": strconv.Itoa(aS), "b_scaled": strconv.Itoa(bS), "raw_num": strconv.Itoa(result), "raw_den": strconv.Itoa(cm), "out_num": strconv.Itoa(rn), "out_den": strconv.Itoa(rd)},
@@ -531,9 +531,9 @@ func (g *fracMultWordGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	bDen := rand.Intn(max(3, scale*2)) + 2
 	rn, rd := reduce(aNum*bNum, aDen*bDen)
 	return generator.Problem{
-		Question:    fmt.Sprintf("A recipe needs \\(\\frac{%d}{%d}\\) cup of sugar per serving. You make \\(\\frac{%d}{%d}\\) servings. How much sugar total?", aNum, aDen, bNum, bDen),
+		Question:    fmt.Sprintf("Uma receita pede \\(\\frac{%d}{%d}\\) de xícara de açúcar por porção. Você faz \\(\\frac{%d}{%d}\\) porções. Quanto de açúcar no total?", aNum, aDen, bNum, bDen),
 		Answer:      fmt.Sprintf("%d/%d", rn, rd),
-		Explanation: fmt.Sprintf("%d/%d x %d/%d = %d/%d cups", aNum, aDen, bNum, bDen, rn, rd),
+		Explanation: fmt.Sprintf("%d/%d x %d/%d = %d/%d xícaras", aNum, aDen, bNum, bDen, rn, rd),
 		Facts:       map[string]string{"a_num": strconv.Itoa(aNum), "a_den": strconv.Itoa(aDen), "b_num": strconv.Itoa(bNum), "b_den": strconv.Itoa(bDen), "raw_num": strconv.Itoa(aNum * bNum), "raw_den": strconv.Itoa(aDen * bDen), "out_num": strconv.Itoa(rn), "out_den": strconv.Itoa(rd)},
 	}
 }
@@ -548,7 +548,7 @@ func (g *fracDivWordGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	bDen := rand.Intn(max(3, scale*2)) + 2
 	rn, rd := reduce(aNum*bDen, aDen*bNum)
 	return generator.Problem{
-		Question:    fmt.Sprintf("You have \\(\\frac{%d}{%d}\\) liters of juice. Each glass holds \\(\\frac{%d}{%d}\\) liters. How many glasses' worth of juice is that? (enter an exact fraction such as 5/2)", aNum, aDen, bNum, bDen),
+		Question:    fmt.Sprintf("Você tem \\(\\frac{%d}{%d}\\) litros de suco. Cada copo comporta \\(\\frac{%d}{%d}\\) litros. Quantos copos de suco isso dá? (digite uma fração exata, como 5/2)", aNum, aDen, bNum, bDen),
 		Answer:      fmt.Sprintf("%d/%d", rn, rd),
 		Explanation: fmt.Sprintf("%d/%d ÷ %d/%d = %d/%d", aNum, aDen, bNum, bDen, rn, rd),
 		Facts:       map[string]string{"a_num": strconv.Itoa(aNum), "a_den": strconv.Itoa(aDen), "b_num": strconv.Itoa(bNum), "b_den": strconv.Itoa(bDen), "flipped_num": strconv.Itoa(bDen), "flipped_den": strconv.Itoa(bNum), "raw_num": strconv.Itoa(aNum * bDen), "raw_den": strconv.Itoa(aDen * bNum), "out_num": strconv.Itoa(rn), "out_den": strconv.Itoa(rd)},
@@ -570,14 +570,14 @@ func (g *fracMixedWordGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	w, r, d := toMixed(result, den)
 	if r == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("You have \\(%d \\frac{%d}{%d}\\) meters of ribbon and buy \\(%d \\frac{%d}{%d}\\) more. Total?", w1, n1, den, w2, n2, den),
+			Question:    fmt.Sprintf("Você tem \\(%d \\frac{%d}{%d}\\) metros de fita e compra mais \\(%d \\frac{%d}{%d}\\). Total?", w1, n1, den, w2, n2, den),
 			Answer:      strconv.Itoa(w),
-			Explanation: fmt.Sprintf("%d %d/%d + %d %d/%d = %d meters", w1, n1, den, w2, n2, den, w),
+			Explanation: fmt.Sprintf("%d %d/%d + %d %d/%d = %d metros", w1, n1, den, w2, n2, den, w),
 			Facts:       map[string]string{"w1": strconv.Itoa(w1), "n1": strconv.Itoa(n1), "w2": strconv.Itoa(w2), "n2": strconv.Itoa(n2), "den": strconv.Itoa(den), "whole": strconv.Itoa(w), "rem": "0", "rem_den": strconv.Itoa(den)},
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("You have \\(%d \\frac{%d}{%d}\\) meters of ribbon and buy \\(%d \\frac{%d}{%d}\\) more. Total?", w1, n1, den, w2, n2, den),
+		Question:    fmt.Sprintf("Você tem \\(%d \\frac{%d}{%d}\\) metros de fita e compra mais \\(%d \\frac{%d}{%d}\\). Total?", w1, n1, den, w2, n2, den),
 		Answer:      fmt.Sprintf("%d %d/%d", w, r, d),
 		Explanation: fmt.Sprintf("%d %d/%d + %d %d/%d = %d %d/%d", w1, n1, den, w2, n2, den, w, r, d),
 		Facts:       map[string]string{"w1": strconv.Itoa(w1), "n1": strconv.Itoa(n1), "w2": strconv.Itoa(w2), "n2": strconv.Itoa(n2), "den": strconv.Itoa(den), "whole": strconv.Itoa(w), "rem": strconv.Itoa(r), "rem_den": strconv.Itoa(d)},

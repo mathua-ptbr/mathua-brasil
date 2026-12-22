@@ -48,22 +48,22 @@ func (g *w9MixedAddCarryGen) Generate(ctx generator.GeneratorContext) generator.
 	w9FI(f, "rem", rem)
 	switch kp {
 	case 1:
-		return w9FP(kp, fmt.Sprintf("Add %d %d/%d + %d %d/%d. Do the fractional parts produce a carry? Enter 1 for yes and 0 for no.", w1, a, b, w2, c, d), strconv.Itoa(carry),
-			fmt.Sprintf("Over the common denominator %d, the fractional parts sum to %d/%d. That is %s.", l, fracNum, l, map[int]string{0: "less than 1, so there is no carry", 1: "at least 1, so there is a carry"}[carry]), f)
+		return w9FP(kp, fmt.Sprintf("Some %d %d/%d + %d %d/%d. As partes fracionárias geram reagrupamento? Digite 1 para sim e 0 para não.", w1, a, b, w2, c, d), strconv.Itoa(carry),
+			fmt.Sprintf("No denominador comum %d, as partes fracionárias somam %d/%d. Isso é %s.", l, fracNum, l, map[int]string{0: "menor que 1, portanto não há reagrupamento", 1: "pelo menos 1, portanto há reagrupamento"}[carry]), f)
 	case 2:
-		return w9FP(kp, fmt.Sprintf("What is the whole-number part of %d %d/%d + %d %d/%d? (enter a number)", w1, a, b, w2, c, d), strconv.Itoa(whole),
-			fmt.Sprintf("The whole parts sum to %d. The fractional parts sum to %d/%d, which contributes a carry of %d, so the whole part is %d.", w1+w2, fracNum, l, carry, whole), f)
+		return w9FP(kp, fmt.Sprintf("Qual é a parte inteira de %d %d/%d + %d %d/%d? (digite um número)", w1, a, b, w2, c, d), strconv.Itoa(whole),
+			fmt.Sprintf("As partes inteiras somam %d. As partes fracionárias somam %d/%d, contribuindo com %d para a parte inteira, que fica %d.", w1+w2, fracNum, l, carry, whole), f)
 	default:
 		if carry == 0 {
-			return w9FP(kp, fmt.Sprintf("After carrying, what is the numerator of the fractional part of %d %d/%d + %d %d/%d over the denominator %d? (enter a number)", w1, a, b, w2, c, d, l), strconv.Itoa(rem),
-				fmt.Sprintf("The fractional parts sum to %d/%d, which is less than one whole, so there is no carry. The numerator is %d over denominator %d.", fracNum, l, rem, l), f)
+			return w9FP(kp, fmt.Sprintf("Após o reagrupamento, qual é o numerador da parte fracionária de %d %d/%d + %d %d/%d sobre o denominador %d? (digite um número)", w1, a, b, w2, c, d, l), strconv.Itoa(rem),
+				fmt.Sprintf("As partes fracionárias somam %d/%d, que é menor que um inteiro, portanto não há reagrupamento. O numerador é %d sobre o denominador %d.", fracNum, l, rem, l), f)
 		}
-		carryWord := "whole units"
+		carryWord := "unidades inteiras"
 		if carry == 1 {
-			carryWord = "whole unit"
+			carryWord = "unidade inteira"
 		}
-		return w9FP(kp, fmt.Sprintf("After carrying, what is the numerator of the fractional part of %d %d/%d + %d %d/%d over the denominator %d? (enter a number)", w1, a, b, w2, c, d, l), strconv.Itoa(rem),
-			fmt.Sprintf("The fractional parts sum to %d/%d. Regrouping %d %s leaves numerator %d over denominator %d.", fracNum, l, carry, carryWord, rem, l), f)
+		return w9FP(kp, fmt.Sprintf("Após o reagrupamento, qual é o numerador da parte fracionária de %d %d/%d + %d %d/%d sobre o denominador %d? (digite um número)", w1, a, b, w2, c, d, l), strconv.Itoa(rem),
+			fmt.Sprintf("As partes fracionárias somam %d/%d. Reagrupar %d %s deixa numerador %d sobre o denominador %d.", fracNum, l, carry, carryWord, rem, l), f)
 	}
 }
 

@@ -36,9 +36,9 @@ func (g *subWholeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	a := smallInt(1, b-1)
 	n, dd := reduce(w*b-a, b)
 	return generator.Problem{
-		Question: fmt.Sprintf("Subtract: \\(%d - \\frac{%d}{%d}\\). Give your answer as a fraction in lowest terms.", w, a, b),
+		Question: fmt.Sprintf("Subtraia: \\(%d - \\frac{%d}{%d}\\). Dê sua resposta como fração na forma irredutível.", w, a, b),
 		Answer:   fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("Write the whole number over 1 and then over the common denominator: %d = %d/%d. Then %d/%d - %d/%d = %d/%d, which reduces to %d/%d.",
+		Explanation: fmt.Sprintf("Escreva o número inteiro sobre 1 e depois sobre o denominador comum: %d = %d/%d. Então %d/%d - %d/%d = %d/%d, que se reduz a %d/%d.",
 			w, w*b, b, w*b, b, a, b, w*b-a, b, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd)},
 	}
@@ -47,9 +47,9 @@ func (g *subWholeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 // metresWord writes "1 metre" rather than "1 metres".
 func metresWord(n int) string {
 	if n == 1 {
-		return "1 metre"
+		return "1 metro"
 	}
-	return fmt.Sprintf("%d metres", n)
+	return fmt.Sprintf("%d metros", n)
 }
 
 // asDivisionGen is a fraction read as a division: a length cut into equal pieces.
@@ -65,9 +65,9 @@ func (g *asDivisionGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	}
 	n, dd := reduce(a, b)
 	return generator.Problem{
-		Question: fmt.Sprintf("A ribbon %s long is cut into %d equal pieces. How long is each piece, as a fraction of a metre in lowest terms? (enter a fraction such as 3/2)", metresWord(a), b),
+		Question: fmt.Sprintf("Uma fita com %s de comprimento é cortada em %d pedaços iguais. Qual é o comprimento de cada pedaço, como fração de metro na forma irredutível? (digite uma fração, como 3/2)", metresWord(a), b),
 		Answer:   fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("Sharing %d equally among %d is the division %d ÷ %d, and a division can be written as a fraction: %d/%d, which reduces to %d/%d. That is why the fraction bar is a division sign.",
+		Explanation: fmt.Sprintf("Dividir %d igualmente em %d partes é a divisão %d ÷ %d, e uma divisão pode ser escrita como fração: %d/%d, que se reduz a %d/%d. É por isso que o traço de fração é um sinal de divisão.",
 			a, b, a, b, a, b, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd),
 			"length": strconv.Itoa(a), "pieces": strconv.Itoa(b)},
@@ -91,10 +91,10 @@ func (g *orderHalfGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("How many of \\(\\frac{%d}{%d}\\), \\(\\frac{%d}{%d}\\) and \\(\\frac{%d}{%d}\\) are greater than one half?",
+		Question: fmt.Sprintf("Quantas das frações \\(\\frac{%d}{%d}\\), \\(\\frac{%d}{%d}\\) e \\(\\frac{%d}{%d}\\) são maiores que um meio?",
 			fs[0].n, fs[0].d, fs[1].n, fs[1].d, fs[2].n, fs[2].d),
 		Answer: strconv.Itoa(count),
-		Explanation: fmt.Sprintf("Comparing to one half needs no common denominator: a fraction is greater than a half exactly when twice its numerator beats its denominator. Counting those gives %d of the three.",
+		Explanation: fmt.Sprintf("Comparar com um meio não exige denominador comum: uma fração é maior que a metade exatamente quando o dobro do numerador supera o denominador. Contando essas, obtemos %d das três.",
 			count),
 		Facts: map[string]string{"count": strconv.Itoa(count), "out_num": strconv.Itoa(count), "out_den": "1"},
 	}
@@ -111,10 +111,10 @@ func (g *ofUnitGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		many    string
 		size    int
 	}{
-		{"an", "hour", "minute", "minutes", 60},
-		{"a", "dollar", "cent", "cents", 100},
-		{"a", "day", "hour", "hours", 24},
-		{"a", "metre", "centimetre", "centimetres", 100},
+		{"uma", "hora", "minuto", "minutos", 60},
+		{"um", "real", "centavo", "centavos", 100},
+		{"um", "dia", "hora", "horas", 24},
+		{"um", "metro", "centímetro", "centímetros", 100},
 	}
 	u := units[smallInt(0, len(units)-1)]
 	k := smallInt(1, u.size-1)
@@ -124,9 +124,9 @@ func (g *ofUnitGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		part = u.one
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("What fraction of %s %s is %d %s? Give your answer in lowest terms.", u.article, u.name, k, part),
+		Question: fmt.Sprintf("Que fração de %s %s corresponde a %d %s? Dê sua resposta na forma irredutível.", u.article, u.name, k, part),
 		Answer:   fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("There are %d %s in %s %s, so %d %s is %d/%d, which reduces to %d/%d.",
+		Explanation: fmt.Sprintf("Há %d %s em %s %s, portanto %d %s corresponde a %d/%d, que se reduz a %d/%d.",
 			u.size, u.many, u.article, u.name, k, part, k, u.size, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd),
 			"parts": strconv.Itoa(k), "total": strconv.Itoa(u.size)},
@@ -143,10 +143,10 @@ func (g *recipeScaleGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	want := servings * smallInt(1, 3)
 	n, dd := reduce(a*want, b*servings)
 	return generator.Problem{
-		Question: fmt.Sprintf("A recipe needs \\(\\frac{%d}{%d}\\) of a cup of flour for %d servings. How much flour is needed for %d servings? Give your answer as a fraction of a cup in lowest terms.",
+		Question: fmt.Sprintf("Uma receita pede \\(\\frac{%d}{%d}\\) de xícara de farinha para %d porções. Quanta farinha é necessária para %d porções? Dê sua resposta como fração de xícara na forma irredutível.",
 			a, b, servings, want),
 		Answer: fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("The amount per serving is %d/%d divided by %d, and multiplying by %d servings gives %d/%d, which reduces to %d/%d. Scaling a recipe is a multiplication by the ratio of the servings.",
+		Explanation: fmt.Sprintf("A quantidade por porção é %d/%d dividido por %d, e multiplicar por %d porções resulta em %d/%d, que se reduz a %d/%d. Ajustar a escala de uma receita é multiplicar pela razão entre as porções.",
 			a, b, servings, want, a*want, b*servings, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd)},
 	}
@@ -160,9 +160,9 @@ func (g *remainingGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	a := smallInt(1, b-1)
 	n, dd := reduce(b-a, b)
 	return generator.Problem{
-		Question: fmt.Sprintf("A tank is \\(\\frac{%d}{%d}\\) full. What fraction of the tank is empty? Give your answer in lowest terms.", a, b),
+		Question: fmt.Sprintf("Um tanque está \\(\\frac{%d}{%d}\\) cheio. Que fração do tanque está vazia? Dê sua resposta na forma irredutível.", a, b),
 		Answer:   fmt.Sprintf("%d/%d", n, dd),
-		Explanation: fmt.Sprintf("The whole tank is %d/%d, so the empty part is %d/%d - %d/%d = %d/%d, which reduces to %d/%d. Subtracting from one is how a remainder is written as a fraction.",
+		Explanation: fmt.Sprintf("O tanque inteiro corresponde a %d/%d, então a parte vazia é %d/%d - %d/%d = %d/%d, que se reduz a %d/%d. Subtrair de um inteiro é como se escreve um restante em forma de fração.",
 			b, b, b, b, a, b, b-a, b, n, dd),
 		Facts: map[string]string{"out_num": strconv.Itoa(n), "out_den": strconv.Itoa(dd)},
 	}
@@ -178,9 +178,9 @@ func (g *equivalentScaleGen) Generate(ctx generator.GeneratorContext) generator.
 	d := b * k
 	n := a * k
 	return generator.Problem{
-		Question: fmt.Sprintf("Write \\(\\frac{%d}{%d}\\) as a fraction with denominator %d. What is its numerator?", a, b, d),
+		Question: fmt.Sprintf("Escreva \\(\\frac{%d}{%d}\\) como uma fração com denominador %d. Qual é o seu numerador?", a, b, d),
 		Answer:   strconv.Itoa(n),
-		Explanation: fmt.Sprintf("The denominator was multiplied by %d, so the numerator must be multiplied by the same number to keep the value: %d * %d = %d. Multiplying top and bottom by the same factor is what makes an equivalent fraction.",
+		Explanation: fmt.Sprintf("O denominador foi multiplicado por %d, logo o numerador deve ser multiplicado pelo mesmo número para manter o valor: %d * %d = %d. Multiplicar numerador e denominador pelo mesmo fator é o que produz uma fração equivalente.",
 			k, a, k, n),
 		Facts: map[string]string{"numerator": strconv.Itoa(n), "out_num": strconv.Itoa(n),
 			"out_den": strconv.Itoa(d), "factor": strconv.Itoa(k)},

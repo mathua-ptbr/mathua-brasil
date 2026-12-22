@@ -16,15 +16,15 @@ func w10AddWhole(kp int) generator.Problem {
 	a := w10R(1, b-1)
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("Write %d + %d/%d as an improper fraction over %d. What is the numerator?", w, a, b, b), w*b+a,
-			fmt.Sprintf("Convert the whole number to %d/%d, then add the numerator: %d plus %d is %d.", w*b, b, w*b, a, w*b+a), "w", w, "a", a, "b", b)
+		return w10Problem(kp, fmt.Sprintf("Escreva %d + %d/%d como fração imprópria sobre %d. Qual é o numerador?", w, a, b, b), w*b+a,
+			fmt.Sprintf("Converta o número inteiro para %d/%d e depois some o numerador: %d mais %d dá %d.", w*b, b, w*b, a, w*b+a), "w", w, "a", a, "b", b)
 	case 2:
-		return w10Problem(kp, fmt.Sprintf("What is the whole-number part of %d + %d/%d?", w, a, b), w,
-			fmt.Sprintf("The fractional part is less than one, so the whole part stays %d.", w), "w", w, "a", a, "b", b)
+		return w10Problem(kp, fmt.Sprintf("Qual é a parte inteira de %d + %d/%d?", w, a, b), w,
+			fmt.Sprintf("A parte fracionária é menor que um inteiro, portanto a parte inteira continua %d.", w), "w", w, "a", a, "b", b)
 	default:
 		n := w*b + 2*b + a
-		return w10Problem(kp, fmt.Sprintf("Write %d + %d/%d, where the fraction is improper, as an improper fraction over %d. What is the numerator?", w, 2*b+a, b, b), n,
-			fmt.Sprintf("The fractional part is %d/%d, which is 2 and %d/%d, so the total numerator over %d is %d.", 2*b+a, b, a, b, b, n), "w", w, "b", b, "a", a)
+		return w10Problem(kp, fmt.Sprintf("Escreva %d + %d/%d, onde a fração é imprópria, como uma fração imprópria sobre %d. Qual é o numerador?", w, 2*b+a, b, b), n,
+			fmt.Sprintf("A parte fracionária é %d/%d, que equivale a 2 e %d/%d, logo o numerador total sobre %d é %d.", 2*b+a, b, a, b, b, n), "w", w, "b", b, "a", a)
 	}
 }
 
@@ -38,15 +38,15 @@ func w10EstimateSum(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		q := (num + den/2) / den
-		return w10Problem(kp, fmt.Sprintf("Estimate %d/%d + %d/%d by rounding to the nearest whole number.", a, b, c, d), q,
-			fmt.Sprintf("The exact sum is %d/%d, which is closest to %d.", num, den, q), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Estime %d/%d + %d/%d arredondando para o número inteiro mais próximo.", a, b, c, d), q,
+			fmt.Sprintf("A soma exata é %d/%d, que está mais próxima de %d.", num, den, q), "a", a, "b", b, "c", c, "d", d)
 	case 2:
 		code := 0
 		if num > den {
 			code = 1
 		}
-		return w10Problem(kp, fmt.Sprintf("Is %d/%d + %d/%d greater than 1? Enter 1 for yes and 0 for no.", a, b, c, d), code,
-			fmt.Sprintf("The sum is %d/%d, which is %s 1.", num, den, map[bool]string{true: "greater than", false: "not greater than"}[num > den]), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("%d/%d + %d/%d é maior que 1? Digite 1 para sim e 0 para não.", a, b, c, d), code,
+			fmt.Sprintf("A soma é %d/%d, que %s 1.", num, den, map[bool]string{true: "é maior que", false: "não é maior que"}[num > den]), "a", a, "b", b, "c", c, "d", d)
 	default:
 		b = w10R(4, 9)
 		d = w10R(4, 9)
@@ -55,8 +55,8 @@ func w10EstimateSum(kp int) generator.Problem {
 		num = a*d + c*b
 		den = b * d
 		q := (num + den/2) / den
-		return w10Problem(kp, fmt.Sprintf("Estimate %d/%d + %d/%d by rounding to the nearest whole number.", a, b, c, d), q,
-			fmt.Sprintf("The exact sum is %d/%d, and its nearest whole number is %d.", num, den, q), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Estime %d/%d + %d/%d arredondando para o número inteiro mais próximo.", a, b, c, d), q,
+			fmt.Sprintf("A soma exata é %d/%d, e o número inteiro mais próximo dela é %d.", num, den, q), "a", a, "b", b, "c", c, "d", d)
 	}
 }
 
@@ -68,14 +68,14 @@ func w10AddRegroup(kp int) generator.Problem {
 	rem := (a + c) % b
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("%d/%d + %d/%d is an improper sum. What is the whole-number carry?", a, b, c, b), carry,
-			fmt.Sprintf("The numerators add to %d, which contains %d whole %ds.", a+c, carry, b), "a", a, "b", b, "c", c)
+		return w10Problem(kp, fmt.Sprintf("%d/%d + %d/%d dá uma soma imprópria. Qual é o transporte inteiro?", a, b, c, b), carry,
+			fmt.Sprintf("Os numeradores somam %d, o que contém %d inteiros de %d partes.", a+c, carry, b), "a", a, "b", b, "c", c)
 	case 2:
-		return w10Problem(kp, fmt.Sprintf("After regrouping %d/%d + %d/%d, what is the numerator of the fractional part over %d?", a, b, c, b, b), rem,
-			fmt.Sprintf("The numerators add to %d. Regrouping %d whole units leaves %d over %d.", a+c, carry, rem, b), "a", a, "b", b, "c", c)
+		return w10Problem(kp, fmt.Sprintf("Após reagrupar %d/%d + %d/%d, qual é o numerador da parte fracionária sobre %d?", a, b, c, b, b), rem,
+			fmt.Sprintf("Os numeradores somam %d. Reagrupar %d unidades inteiras deixa %d sobre %d.", a+c, carry, rem, b), "a", a, "b", b, "c", c)
 	default:
-		return w10Problem(kp, fmt.Sprintf("Write %d/%d + %d/%d as a single improper fraction over %d. What is the numerator?", a, b, c, b, b), a+c,
-			fmt.Sprintf("With a common denominator, add the numerators: %d plus %d is %d.", a, c, a+c), "a", a, "b", b, "c", c)
+		return w10Problem(kp, fmt.Sprintf("Escreva %d/%d + %d/%d como uma única fração imprópria sobre %d. Qual é o numerador?", a, b, c, b, b), a+c,
+			fmt.Sprintf("Com um denominador comum, some os numeradores: %d mais %d dá %d.", a, c, a+c), "a", a, "b", b, "c", c)
 	}
 }
 
@@ -85,15 +85,15 @@ func w10AddUnit(kp int) generator.Problem {
 	num := b/a + 1
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("Add 1/%d + 1/%d over the common denominator %d. What is the numerator?", a, b, b), num,
-			fmt.Sprintf("The first fraction becomes %d/%d, and adding 1 gives %d.", b/a, b, num), "a", a, "b", b)
+		return w10Problem(kp, fmt.Sprintf("Some 1/%d + 1/%d sobre o denominador comum %d. Qual é o numerador?", a, b, b), num,
+			fmt.Sprintf("A primeira fração fica %d/%d, e somar 1 dá %d.", b/a, b, num), "a", a, "b", b)
 	case 2:
-		return w10Problem(kp, fmt.Sprintf("What is the least common denominator of 1/%d and 1/%d?", a, b), b,
-			fmt.Sprintf("Since %d is a multiple of %d, the least common denominator is %d.", b, a, b), "a", a, "b", b)
+		return w10Problem(kp, fmt.Sprintf("Qual é o menor denominador comum de 1/%d e 1/%d?", a, b), b,
+			fmt.Sprintf("Como %d é múltiplo de %d, o menor denominador comum é %d.", b, a, b), "a", a, "b", b)
 	default:
 		n := w10R(2, 9)
-		return w10Problem(kp, fmt.Sprintf("How many copies of the unit fraction 1/%d make one whole?", n), n,
-			fmt.Sprintf("A whole splits into %d equal parts of size 1/%d.", n, n), "n", n)
+		return w10Problem(kp, fmt.Sprintf("Quantas cópias da fração unitária 1/%d formam um inteiro?", n), n,
+			fmt.Sprintf("Um inteiro se divide em %d partes iguais de tamanho 1/%d.", n, n), "n", n)
 	}
 }
 
@@ -103,8 +103,8 @@ func w10MissingAddend(kp int) generator.Problem {
 		b := w10R(2, 9)
 		a := w10R(1, b-1)
 		c := w10R(a+1, b)
-		return w10Problem(kp, fmt.Sprintf("Find the missing numerator: %d/%d + x/%d = %d/%d.", a, b, b, c, b), c-a,
-			fmt.Sprintf("The denominators match, so subtract the known numerator: %d minus %d is %d.", c, a, c-a), "a", a, "b", b, "c", c)
+		return w10Problem(kp, fmt.Sprintf("Encontre o numerador desconhecido: %d/%d + x/%d = %d/%d.", a, b, b, c, b), c-a,
+			fmt.Sprintf("Os denominadores são iguais, então subtraia o numerador conhecido: %d menos %d dá %d.", c, a, c-a), "a", a, "b", b, "c", c)
 	case 2:
 		b := w10R(2, 7)
 		d := b + w10R(1, 4)
@@ -115,15 +115,15 @@ func w10MissingAddend(kp int) generator.Problem {
 			c = w10R(1, d-1)
 			num = c*b - a*d
 		}
-		return w10Problem(kp, fmt.Sprintf("Solve %d/%d + x = %d/%d. What is the numerator of x over the common denominator %d?", a, b, c, d, b*d), num,
-			fmt.Sprintf("Convert both fractions to denominator %d and subtract: %d minus %d is %d.", b*d, c*b, a*d, num), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Resolva %d/%d + x = %d/%d. Qual é o numerador de x sobre o denominador comum %d?", a, b, c, d, b*d), num,
+			fmt.Sprintf("Converta as duas frações para o denominador %d e subtraia: %d menos %d dá %d.", b*d, c*b, a*d, num), "a", a, "b", b, "c", c, "d", d)
 	default:
 		b := w10R(2, 9)
 		a := w10R(1, b-1)
 		w := w10R(2, 6)
 		c := a + w*b
-		return w10Problem(kp, fmt.Sprintf("Find the whole number: w + %d/%d = %d/%d.", a, b, c, b), w,
-			fmt.Sprintf("Subtract the fractional numerator: %d minus %d is %d, which is %d wholes of size %d.", c, a, c-a, w, b), "a", a, "b", b, "c", c, "w", w)
+		return w10Problem(kp, fmt.Sprintf("Encontre o número inteiro: w + %d/%d = %d/%d.", a, b, c, b), w,
+			fmt.Sprintf("Subtraia o numerador da fração: %d menos %d dá %d, que corresponde a %d inteiros de tamanho %d.", c, a, c-a, w, b), "a", a, "b", b, "c", c, "w", w)
 	}
 }
 
@@ -135,14 +135,14 @@ func w10AddAssociative(kp int) generator.Problem {
 	total := a + c + e
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("Add %d/%d + %d/%d + %d/%d. What is the numerator over %d?", a, b, c, b, e, b, b), total,
-			fmt.Sprintf("The denominators match, so add the numerators in any order: %d + %d + %d is %d.", a, c, e, total), "a", a, "b", b, "c", c, "e", e)
+		return w10Problem(kp, fmt.Sprintf("Some %d/%d + %d/%d + %d/%d. Qual é o numerador sobre %d?", a, b, c, b, e, b, b), total,
+			fmt.Sprintf("Os denominadores são iguais, então some os numeradores em qualquer ordem: %d + %d + %d dá %d.", a, c, e, total), "a", a, "b", b, "c", c, "e", e)
 	case 2:
-		return w10Problem(kp, fmt.Sprintf("Compute %d/%d + %d/%d + %d/%d. What is the whole-number part?", a, b, c, b, e, b), total/b,
-			fmt.Sprintf("The numerators total %d, which contains %d whole units of size %d.", total, total/b, b), "a", a, "b", b, "c", c, "e", e)
+		return w10Problem(kp, fmt.Sprintf("Calcule %d/%d + %d/%d + %d/%d. Qual é a parte inteira?", a, b, c, b, e, b), total/b,
+			fmt.Sprintf("Os numeradores somam %d, o que contém %d unidades inteiras de tamanho %d.", total, total/b, b), "a", a, "b", b, "c", c, "e", e)
 	default:
-		return w10Problem(kp, fmt.Sprintf("Group the first two terms of %d/%d + %d/%d + %d/%d. What is the numerator of that first sum over %d?", a, b, c, b, e, b, b), a+c,
-			fmt.Sprintf("Grouping does not change the value, and the first pair adds to %d/%d.", a+c, b), "a", a, "b", b, "c", c, "e", e)
+		return w10Problem(kp, fmt.Sprintf("Agrupe os dois primeiros termos de %d/%d + %d/%d + %d/%d. Qual é o numerador dessa primeira soma sobre %d?", a, b, c, b, e, b, b), a+c,
+			fmt.Sprintf("O agrupamento não altera o valor, e o primeiro par soma %d/%d.", a+c, b), "a", a, "b", b, "c", c, "e", e)
 	}
 }
 
@@ -157,18 +157,18 @@ func w10AddSameNumerator(kp int) generator.Problem {
 	num := a * (l/b + l/d)
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("Add %d/%d + %d/%d. What is the numerator over the common denominator %d?", a, b, a, d, l), num,
-			fmt.Sprintf("The shared numerator %d scales by %d and %d, giving %d over %d.", a, l/b, l/d, num, l), "a", a, "b", b, "d", d, "l", l)
+		return w10Problem(kp, fmt.Sprintf("Some %d/%d + %d/%d. Qual é o numerador sobre o denominador comum %d?", a, b, a, d, l), num,
+			fmt.Sprintf("O numerador comum %d é multiplicado por %d e por %d, resultando em %d sobre %d.", a, l/b, l/d, num, l), "a", a, "b", b, "d", d, "l", l)
 	case 2:
-		return w10Problem(kp, fmt.Sprintf("What is the least common denominator of %d/%d and %d/%d?", a, b, a, d), l,
-			fmt.Sprintf("The least common multiple of %d and %d is %d.", b, d, l), "a", a, "b", b, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Qual é o menor denominador comum de %d/%d e %d/%d?", a, b, a, d), l,
+			fmt.Sprintf("O mínimo múltiplo comum de %d e %d é %d.", b, d, l), "a", a, "b", b, "d", d)
 	default:
 		code := 0
 		if num > l {
 			code = 1
 		}
-		return w10Problem(kp, fmt.Sprintf("Is %d/%d + %d/%d greater than 1? Enter 1 for yes and 0 for no.", a, b, a, d), code,
-			fmt.Sprintf("The sum is %d/%d, which is %s 1.", num, l, map[bool]string{true: "greater than", false: "not greater than"}[num > l]), "a", a, "b", b, "d", d)
+		return w10Problem(kp, fmt.Sprintf("%d/%d + %d/%d é maior que 1? Digite 1 para sim e 0 para não.", a, b, a, d), code,
+			fmt.Sprintf("A soma é %d/%d, que %s 1.", num, l, map[bool]string{true: "é maior que", false: "não é maior que"}[num > l]), "a", a, "b", b, "d", d)
 	}
 }
 
@@ -180,19 +180,19 @@ func w10AddDecimal(kp int) generator.Problem {
 	sum := fracHundred + dec
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("Add %d/%d + 0.%02d. Give the numerator over 100.", a, b, dec), sum,
-			fmt.Sprintf("The fraction is %d/100, and adding 0.%02d gives %d/100.", fracHundred, dec, sum), "a", a, "b", b, "dec", dec)
+		return w10Problem(kp, fmt.Sprintf("Some %d/%d + 0.%02d. Dê o numerador sobre 100.", a, b, dec), sum,
+			fmt.Sprintf("A fração é %d/100, e somar 0.%02d dá %d/100.", fracHundred, dec, sum), "a", a, "b", b, "dec", dec)
 	case 2:
 		g := mathutil.GCD(sum, 100)
-		return w10Problem(kp, fmt.Sprintf("Add %d/%d + 0.%02d, then reduce. What is the numerator?", a, b, dec), sum/g,
-			fmt.Sprintf("The sum is %d/100, and dividing both parts by %d leaves %d/%d.", sum, g, sum/g, 100/g), "a", a, "b", b, "dec", dec)
+		return w10Problem(kp, fmt.Sprintf("Some %d/%d + 0.%02d e simplifique. Qual é o numerador?", a, b, dec), sum/g,
+			fmt.Sprintf("A soma é %d/100, e dividir ambos os termos por %d deixa %d/%d.", sum, g, sum/g, 100/g), "a", a, "b", b, "dec", dec)
 	default:
 		code := 0
 		if sum > 100 {
 			code = 1
 		}
-		return w10Problem(kp, fmt.Sprintf("Is %d/%d + 0.%02d greater than 1? Enter 1 for yes and 0 for no.", a, b, dec), code,
-			fmt.Sprintf("The sum is %d/100, which is %s 1.", sum, map[bool]string{true: "greater than", false: "not greater than"}[sum > 100]), "a", a, "b", b, "dec", dec)
+		return w10Problem(kp, fmt.Sprintf("%d/%d + 0.%02d é maior que 1? Digite 1 para sim e 0 para não.", a, b, dec), code,
+			fmt.Sprintf("A soma é %d/100, que %s 1.", sum, map[bool]string{true: "é maior que", false: "não é maior que"}[sum > 100]), "a", a, "b", b, "dec", dec)
 	}
 }
 
@@ -202,21 +202,21 @@ func w10MissingMinuend(kp int) generator.Problem {
 		b := w10R(2, 9)
 		a := w10R(1, b-1)
 		c := w10R(1, b-1)
-		return w10Problem(kp, fmt.Sprintf("Solve x - %d/%d = %d/%d. What is the numerator of x over %d?", a, b, c, b, b), a+c,
-			fmt.Sprintf("Add the subtrahend and the difference: %d plus %d is %d.", a, c, a+c), "a", a, "b", b, "c", c)
+		return w10Problem(kp, fmt.Sprintf("Resolva x - %d/%d = %d/%d. Qual é o numerador de x sobre %d?", a, b, c, b, b), a+c,
+			fmt.Sprintf("Some o subtraendo e a diferença: %d mais %d dá %d.", a, c, a+c), "a", a, "b", b, "c", c)
 	case 2:
 		b := w10R(2, 8)
 		d := w10R(2, 8)
 		a := w10R(1, b-1)
 		c := w10R(1, d-1)
-		return w10Problem(kp, fmt.Sprintf("Solve x - %d/%d = %d/%d. What is the numerator of x over %d?", a, b, c, d, b*d), a*d+c*b,
-			fmt.Sprintf("Convert both fractions to denominator %d and add: %d plus %d is %d.", b*d, a*d, c*b, a*d+c*b), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Resolva x - %d/%d = %d/%d. Qual é o numerador de x sobre %d?", a, b, c, d, b*d), a*d+c*b,
+			fmt.Sprintf("Converta as duas frações para o denominador %d e some: %d mais %d dá %d.", b*d, a*d, c*b, a*d+c*b), "a", a, "b", b, "c", c, "d", d)
 	default:
 		b := w10R(2, 9)
 		a := w10R(1, b-1)
 		w := w10R(1, 6)
-		return w10Problem(kp, fmt.Sprintf("Solve x - %d/%d = %d. What is the numerator of x over %d?", a, b, w, b), w*b+a,
-			fmt.Sprintf("Add the whole number and the fraction: %d wholes is %d/%d, and adding %d gives %d.", w, w*b, b, a, w*b+a), "a", a, "b", b, "w", w)
+		return w10Problem(kp, fmt.Sprintf("Resolva x - %d/%d = %d. Qual é o numerador de x sobre %d?", a, b, w, b), w*b+a,
+			fmt.Sprintf("Some o número inteiro e a fração: %d inteiros equivalem a %d/%d, e somar %d dá %d.", w, w*b, b, a, w*b+a), "a", a, "b", b, "w", w)
 	}
 }
 
@@ -226,8 +226,8 @@ func w10MissingSubtrahend(kp int) generator.Problem {
 		b := w10R(3, 9)
 		a := w10R(2, b-1)
 		c := w10R(1, a-1)
-		return w10Problem(kp, fmt.Sprintf("Solve %d/%d - x = %d/%d. What is the numerator of x over %d?", a, b, c, b, b), a-c,
-			fmt.Sprintf("The denominators match, so subtract the difference numerator: %d minus %d is %d.", a, c, a-c), "a", a, "b", b, "c", c)
+		return w10Problem(kp, fmt.Sprintf("Resolva %d/%d - x = %d/%d. Qual é o numerador de x sobre %d?", a, b, c, b, b), a-c,
+			fmt.Sprintf("Os denominadores são iguais, então subtraia o numerador da diferença: %d menos %d dá %d.", a, c, a-c), "a", a, "b", b, "c", c)
 	case 2:
 		b := w10R(2, 7)
 		d := b + w10R(1, 4)
@@ -238,8 +238,8 @@ func w10MissingSubtrahend(kp int) generator.Problem {
 			c = w10R(1, d-1)
 			num = a*d - c*b
 		}
-		return w10Problem(kp, fmt.Sprintf("Solve %d/%d - x = %d/%d. What is the numerator of x over %d?", a, b, c, d, b*d), num,
-			fmt.Sprintf("Common denominator %d gives %d minus %d, which is %d.", b*d, a*d, c*b, num), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Resolva %d/%d - x = %d/%d. Qual é o numerador de x sobre %d?", a, b, c, d, b*d), num,
+			fmt.Sprintf("O denominador comum %d resulta em %d menos %d, que é %d.", b*d, a*d, c*b, num), "a", a, "b", b, "c", c, "d", d)
 	default:
 		b := w10R(2, 9)
 		a := w10R(2, b-1)
@@ -249,8 +249,8 @@ func w10MissingSubtrahend(kp int) generator.Problem {
 			w = w10R(0, 3)
 			num = a - w*b
 		}
-		return w10Problem(kp, fmt.Sprintf("Solve %d/%d - x = %d. What is the numerator of x over %d?", a, b, w, b), num,
-			fmt.Sprintf("Write %d as %d/%d, then subtract numerators: %d minus %d is %d.", w, w*b, b, a, w*b, num), "a", a, "b", b, "w", w)
+		return w10Problem(kp, fmt.Sprintf("Resolva %d/%d - x = %d. Qual é o numerador de x sobre %d?", a, b, w, b), num,
+			fmt.Sprintf("Escreva %d como %d/%d e depois subtraia os numeradores: %d menos %d dá %d.", w, w*b, b, a, w*b, num), "a", a, "b", b, "w", w)
 	}
 }
 
@@ -272,19 +272,19 @@ func w10EstimateDiff(kp int) generator.Problem {
 		} else if num*2 == den {
 			code = 1
 		}
-		return w10Problem(kp, fmt.Sprintf("Is the difference %d/%d - %d/%d closest to 0, 1/2 or 1? Enter 0, 1 or 2.", a, b, c, d), code,
-			fmt.Sprintf("The absolute difference is %d/%d, which is closest to the benchmark at code %d.", num, den, code), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("A diferença %d/%d - %d/%d está mais perto de 0, 1/2 ou 1? Digite 0, 1 ou 2.", a, b, c, d), code,
+			fmt.Sprintf("A diferença absoluta é %d/%d, que está mais próxima da referência de código %d.", num, den, code), "a", a, "b", b, "c", c, "d", d)
 	case 2:
 		q := (num + den/2) / den
-		return w10Problem(kp, fmt.Sprintf("Estimate the difference %d/%d - %d/%d as a whole number.", a, b, c, d), q,
-			fmt.Sprintf("The absolute difference is %d/%d, which rounds to %d.", num, den, q), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Estime a diferença %d/%d - %d/%d como um número inteiro.", a, b, c, d), q,
+			fmt.Sprintf("A diferença absoluta é %d/%d, que arredonda para %d.", num, den, q), "a", a, "b", b, "c", c, "d", d)
 	default:
 		code := 0
 		if num*2 < den {
 			code = 1
 		}
-		return w10Problem(kp, fmt.Sprintf("Is the difference %d/%d - %d/%d less than 1/2? Enter 1 for yes and 0 for no.", a, b, c, d), code,
-			fmt.Sprintf("The absolute difference is %d/%d, which is %s 1/2.", num, den, map[bool]string{true: "less than", false: "not less than"}[num*2 < den]), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("A diferença %d/%d - %d/%d é menor que 1/2? Digite 1 para sim e 0 para não.", a, b, c, d), code,
+			fmt.Sprintf("A diferença absoluta é %d/%d, que %s 1/2.", num, den, map[bool]string{true: "é menor que", false: "não é menor que"}[num*2 < den]), "a", a, "b", b, "c", c, "d", d)
 	}
 }
 
@@ -294,14 +294,14 @@ func w10SubRegroupWhole(kp int) generator.Problem {
 	a := w10R(1, b-1)
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("Rewrite %d - %d/%d by borrowing one whole. What is the new whole-number part?", w, a, b), w-1,
-			fmt.Sprintf("Borrow one from %d and turn it into %d/%d, leaving the whole part %d.", w, b, b, w-1), "w", w, "a", a, "b", b)
+		return w10Problem(kp, fmt.Sprintf("Reescreva %d - %d/%d pedindo um inteiro emprestado. Qual é a nova parte inteira?", w, a, b), w-1,
+			fmt.Sprintf("Peça um emprestado de %d e transforme em %d/%d, deixando a parte inteira igual a %d.", w, b, b, w-1), "w", w, "a", a, "b", b)
 	case 2:
-		return w10Problem(kp, fmt.Sprintf("After borrowing one whole, what is the numerator of the fractional part of %d - %d/%d over %d?", w, a, b, b), b-a,
-			fmt.Sprintf("The borrowed whole becomes %d/%d, and subtracting %d leaves %d.", b, b, a, b-a), "w", w, "a", a, "b", b)
+		return w10Problem(kp, fmt.Sprintf("Após pedir um inteiro emprestado, qual é o numerador da parte fracionária de %d - %d/%d sobre %d?", w, a, b, b), b-a,
+			fmt.Sprintf("O inteiro emprestado vira %d/%d, e subtrair %d deixa %d.", b, b, a, b-a), "w", w, "a", a, "b", b)
 	default:
-		return w10Problem(kp, fmt.Sprintf("Write %d - %d/%d as an improper fraction over %d. What is the numerator?", w, a, b, b), w*b-a,
-			fmt.Sprintf("Convert %d to %d/%d, then subtract %d to get %d.", w, w*b, b, a, w*b-a), "w", w, "a", a, "b", b)
+		return w10Problem(kp, fmt.Sprintf("Escreva %d - %d/%d como fração imprópria sobre %d. Qual é o numerador?", w, a, b, b), w*b-a,
+			fmt.Sprintf("Converta %d para %d/%d e depois subtraia %d para obter %d.", w, w*b, b, a, w*b-a), "w", w, "a", a, "b", b)
 	}
 }
 
@@ -316,14 +316,14 @@ func w10SubNegative(kp int) generator.Problem {
 	num := a*d - c*b
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("Compute %d/%d - %d/%d over the common denominator %d. What is the (signed) numerator?", a, b, c, d, b*d), num,
-			fmt.Sprintf("Convert both fractions: %d minus %d is %d.", a*d, c*b, num), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Calcule %d/%d - %d/%d sobre o denominador comum %d. Qual é o numerador (com sinal)?", a, b, c, d, b*d), num,
+			fmt.Sprintf("Converta as duas frações: %d menos %d dá %d.", a*d, c*b, num), "a", a, "b", b, "c", c, "d", d)
 	case 2:
-		return w10Problem(kp, fmt.Sprintf("Is %d/%d - %d/%d negative? Enter 1 for yes and 0 for no.", a, b, c, d), 1,
-			fmt.Sprintf("The numerator %d is smaller than %d, so the difference is negative.", a*d, c*b), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("%d/%d - %d/%d é negativo? Digite 1 para sim e 0 para não.", a, b, c, d), 1,
+			fmt.Sprintf("O numerador %d é menor que %d, portanto a diferença é negativa.", a*d, c*b), "a", a, "b", b, "c", c, "d", d)
 	default:
-		return w10Problem(kp, fmt.Sprintf("What is the magnitude of %d/%d - %d/%d as a numerator over %d?", a, b, c, d, b*d), c*b-a*d,
-			fmt.Sprintf("The signed numerator is %d, so the magnitude is %d.", num, c*b-a*d), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Qual é o módulo da diferença %d/%d - %d/%d como numerador sobre %d?", a, b, c, d, b*d), c*b-a*d,
+			fmt.Sprintf("O numerador com sinal é %d, portanto o módulo é %d.", num, c*b-a*d), "a", a, "b", b, "c", c, "d", d)
 	}
 }
 
@@ -335,14 +335,14 @@ func w10SubThree(kp int) generator.Problem {
 	num := a - c - e
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("Compute %d/%d - %d/%d - %d/%d. What is the numerator over %d?", a, b, c, b, e, b, b), num,
-			fmt.Sprintf("The denominators match, so subtract in order: %d minus %d minus %d is %d.", a, c, e, num), "a", a, "b", b, "c", c, "e", e)
+		return w10Problem(kp, fmt.Sprintf("Calcule %d/%d - %d/%d - %d/%d. Qual é o numerador sobre %d?", a, b, c, b, e, b, b), num,
+			fmt.Sprintf("Os denominadores são iguais, então subtraia em ordem: %d menos %d menos %d dá %d.", a, c, e, num), "a", a, "b", b, "c", c, "e", e)
 	case 2:
-		return w10Problem(kp, fmt.Sprintf("Compute %d/%d - %d/%d - %d/%d. What is the whole-number part?", a, b, c, b, e, b), num/b,
-			fmt.Sprintf("The numerator %d contains %d whole units of size %d.", num, num/b, b), "a", a, "b", b, "c", c, "e", e)
+		return w10Problem(kp, fmt.Sprintf("Calcule %d/%d - %d/%d - %d/%d. Qual é a parte inteira?", a, b, c, b, e, b), num/b,
+			fmt.Sprintf("O numerador %d contém %d unidades inteiras de tamanho %d.", num, num/b, b), "a", a, "b", b, "c", c, "e", e)
 	default:
-		return w10Problem(kp, fmt.Sprintf("After %d/%d - %d/%d - %d/%d, what is the remainder numerator over %d?", a, b, c, b, e, b, b), num%b,
-			fmt.Sprintf("The numerator %d leaves remainder %d after removing whole units of size %d.", num, num%b, b), "a", a, "b", b, "c", c, "e", e)
+		return w10Problem(kp, fmt.Sprintf("Após %d/%d - %d/%d - %d/%d, qual é o numerador restante sobre %d?", a, b, c, b, e, b, b), num%b,
+			fmt.Sprintf("O numerador %d deixa resto %d após retirar unidades inteiras de tamanho %d.", num, num%b, b), "a", a, "b", b, "c", c, "e", e)
 	}
 }
 
@@ -354,15 +354,15 @@ func w10SubDecimal(kp int) generator.Problem {
 	diff := fracHundred - dec
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("Compute %d/%d - 0.%02d. Give the numerator over 100.", a, b, dec), diff,
-			fmt.Sprintf("The fraction is %d/100, and subtracting %d leaves %d.", fracHundred, dec, diff), "a", a, "b", b, "dec", dec)
+		return w10Problem(kp, fmt.Sprintf("Calcule %d/%d - 0.%02d. Dê o numerador sobre 100.", a, b, dec), diff,
+			fmt.Sprintf("A fração é %d/100, e subtrair %d deixa %d.", fracHundred, dec, diff), "a", a, "b", b, "dec", dec)
 	case 2:
 		g := mathutil.GCD(diff, 100)
-		return w10Problem(kp, fmt.Sprintf("Compute %d/%d - 0.%02d and reduce. What is the numerator?", a, b, dec), diff/g,
-			fmt.Sprintf("The difference is %d/100, and dividing both parts by %d leaves %d/%d.", diff, g, diff/g, 100/g), "a", a, "b", b, "dec", dec)
+		return w10Problem(kp, fmt.Sprintf("Calcule %d/%d - 0.%02d e simplifique. Qual é o numerador?", a, b, dec), diff/g,
+			fmt.Sprintf("A diferença é %d/100, e dividir ambos os termos por %d deixa %d/%d.", diff, g, diff/g, 100/g), "a", a, "b", b, "dec", dec)
 	default:
-		return w10Problem(kp, fmt.Sprintf("Is %d/%d - 0.%02d positive? Enter 1 for yes and 0 for no.", a, b, dec), 1,
-			fmt.Sprintf("The fraction is %d/100 and the decimal is %d/100, so the difference is positive.", fracHundred, dec), "a", a, "b", b, "dec", dec)
+		return w10Problem(kp, fmt.Sprintf("%d/%d - 0.%02d é positivo? Digite 1 para sim e 0 para não.", a, b, dec), 1,
+			fmt.Sprintf("A fração é %d/100 e o decimal é %d/100, portanto a diferença é positiva.", fracHundred, dec), "a", a, "b", b, "dec", dec)
 	}
 }
 
@@ -378,17 +378,17 @@ func w10SubDistance(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w10Problem(kp, fmt.Sprintf("What is the least common denominator of %d/%d and %d/%d?", a, b, c, d), l,
-			fmt.Sprintf("The least common multiple of %d and %d is %d.", b, d, l), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Qual é o menor denominador comum de %d/%d e %d/%d?", a, b, c, d), l,
+			fmt.Sprintf("O mínimo múltiplo comum de %d e %d é %d.", b, d, l), "a", a, "b", b, "c", c, "d", d)
 	case 2:
-		return w10Problem(kp, fmt.Sprintf("What is the distance between %d/%d and %d/%d as a numerator over %d?", a, b, c, d, l), num,
-			fmt.Sprintf("Convert both to denominator %d and subtract the smaller numerator from the larger: the distance numerator is %d.", l, num), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("Qual é a distância entre %d/%d e %d/%d como numerador sobre %d?", a, b, c, d, l), num,
+			fmt.Sprintf("Converta ambos para o denominador %d e subtraia o menor numerador do maior: o numerador da distância é %d.", l, num), "a", a, "b", b, "c", c, "d", d)
 	default:
 		code := 0
 		if num*2 > l {
 			code = 1
 		}
-		return w10Problem(kp, fmt.Sprintf("Is the distance between %d/%d and %d/%d greater than 1/2? Enter 1 for yes and 0 for no.", a, b, c, d), code,
-			fmt.Sprintf("The distance is %d/%d, which is %s 1/2.", num, l, map[bool]string{true: "greater than", false: "not greater than"}[num*2 > l]), "a", a, "b", b, "c", c, "d", d)
+		return w10Problem(kp, fmt.Sprintf("A distância entre %d/%d e %d/%d é maior que 1/2? Digite 1 para sim e 0 para não.", a, b, c, d), code,
+			fmt.Sprintf("A distância é %d/%d, que %s 1/2.", num, l, map[bool]string{true: "é maior que", false: "não é maior que"}[num*2 > l]), "a", a, "b", b, "c", c, "d", d)
 	}
 }

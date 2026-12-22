@@ -12,7 +12,7 @@ import (
 // Report 462: the question printed 4/10, 3/10 and 4/10, so "which is largest"
 // had two correct positions and the stored answer was arbitrary.
 func TestDecimalOrderUsesDistinctTenths(t *testing.T) {
-	re := regexp.MustCompile(`Which of (\d+)/10, (\d+)/10 and (\d+)/10 is largest`)
+	re := regexp.MustCompile(`Qual entre (\d+)/10, (\d+)/10 e (\d+)/10 é maior`)
 	for i := 0; i < 300; i++ {
 		p := w10DecimalOrder(2)
 		m := re.FindStringSubmatch(p.Question)
@@ -42,7 +42,7 @@ func TestDecimalOrderUsesDistinctTenths(t *testing.T) {
 // Reports 495-497: anything below one half was labelled closest to 0, so 3/8
 // was marked as closer to 0 than to 1/2.
 func TestEstimateProductUsesNearestBenchmark(t *testing.T) {
-	re := regexp.MustCompile(`Is (\d+)/(\d+) times (\d+)/(\d+) closest to 0, 1/2 or 1`)
+	re := regexp.MustCompile(`(\d+)/(\d+) vezes (\d+)/(\d+) está mais perto de 0, 1/2 ou 1`)
 	for i := 0; i < 500; i++ {
 		p := w10EstimateProduct(1)
 		m := re.FindStringSubmatch(p.Question)
@@ -87,7 +87,7 @@ func TestAddDecimalAcceptsFractionOverHundred(t *testing.T) {
 // counted every fraction above 1/2 instead of every fraction above 3/4.
 func TestFractionEstimateCountsCloserToOne(t *testing.T) {
 	g := &fracBridgeGen{kind: "estimate"}
-	re := regexp.MustCompile(`closer to 1 than to 1/2: (\d+)/100, (\d+)/100, (\d+)/100 and (\d+)/100`)
+	re := regexp.MustCompile(`mais perto de 1 do que de 1/2: (\d+)/100, (\d+)/100, (\d+)/100 e (\d+)/100`)
 	for i := 0; i < 500; i++ {
 		p := g.Generate(generator.GeneratorContext{KPOrdinal: 3})
 		m := re.FindStringSubmatch(p.Question)
