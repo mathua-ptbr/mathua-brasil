@@ -1,23 +1,23 @@
 {
   "concept": "frac.percent.of_fraction",
-  "setup": "Find [[p]] percent of [[a]]/[[b]].",
+  "setup": "Encontre [[p]] por cento de [[a]]/[[b]].",
   "steps": [
     {
       "fact": "p",
-      "say": "The percentage rate is [[p]] percent."
+      "say": "A taxa percentual é [[p]] por cento."
     },
     {
       "fact": "a",
-      "say": "The numerator of the fraction is [[a]]."
+      "say": "O numerador da fração é [[a]]."
     },
     {
       "fact": "b",
-      "say": "The denominator of the fraction is [[b]]."
+      "say": "O denominador da fração é [[b]]."
     },
     {
       "fact": "answer",
-      "say": "Multiplying the rate by the fraction gives [[answer]]."
+      "say": "Multiplicando a taxa pela fração, obtemos [[answer]]."
     }
   ],
-  "answer": "The requested value is [[answer]]."
+  "answer": "O valor solicitado é [[answer]]."
 }

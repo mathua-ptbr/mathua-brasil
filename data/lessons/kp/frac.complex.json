@@ -1,29 +1,29 @@
 [
   {
-    "label": "A fraction over a fraction",
-    "section": "A fraction over a fraction",
+    "label": "Uma fração sobre uma fração",
+    "section": "Uma fração sobre uma fração",
     "subgoals": [
-      "Recognise a complex fraction",
-      "Read the bar as division",
-      "Say what kind of number it is"
+      "Reconhecer uma fração complexa",
+      "Ler o traço como divisão",
+      "Dizer que tipo de número é"
     ]
   },
   {
-    "label": "Multiplying by the reciprocal",
-    "section": "Multiplying by the reciprocal",
+    "label": "Multiplicar pelo inverso",
+    "section": "Multiplicando pelo inverso",
     "subgoals": [
-      "Invert the bottom fraction",
-      "Multiply the two",
-      "Note which route is fastest"
+      "Inverter a fração de baixo",
+      "Multiplicar as duas",
+      "Observar qual caminho é mais rápido"
     ]
   },
   {
-    "label": "Simplifying the result",
-    "section": "Simplifying the result",
+    "label": "Simplificar o resultado",
+    "section": "Simplificando o resultado",
     "subgoals": [
-      "Reduce to lowest terms",
-      "Cancel before multiplying",
-      "See that the answer is the same"
+      "Reduzir à forma irredutível",
+      "Cancelar antes de multiplicar",
+      "Ver que a resposta é a mesma"
     ]
   }
 ]

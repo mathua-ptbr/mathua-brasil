@@ -1,29 +1,29 @@
 [
   {
-    "label": "Borrow once per subtraction",
-    "section": "The method",
+    "label": "Emprestar uma vez por subtração",
+    "section": "O método",
     "subgoals": [
-      "Convert the fractions to a common denominator",
-      "Borrow one whole when the fraction is too small",
-      "Repeat for the next subtraction in the chain"
+      "Converter as frações para um denominador comum",
+      "Emprestar um inteiro quando a fração for pequena demais",
+      "Repetir para a próxima subtração da cadeia"
     ]
   },
   {
-    "label": "Seven and a fifth minus two terms",
-    "section": "A worked example",
+    "label": "Sete e um quinto menos dois termos",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Subtract two and three quarters",
-      "Subtract one and a half from that result",
-      "Write the final mixed number"
+      "Subtrair dois e três quartos",
+      "Subtrair um e meio desse resultado",
+      "Escrever o número misto final"
     ]
   },
   {
-    "label": "Add both subtrahends back",
-    "section": "Checking the result",
+    "label": "Somar os dois subtraendos de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Add the first subtrahend to the result",
-      "Add the second subtrahend",
-      "Confirm the original minuend"
+      "Somar o primeiro subtraendo ao resultado",
+      "Somar o segundo subtraendo",
+      "Confirmar o minuendo original"
     ]
   }
 ]

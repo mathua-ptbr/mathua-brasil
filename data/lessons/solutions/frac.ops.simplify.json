@@ -1,19 +1,19 @@
 {
-  "setup": "$\\frac{[[num]]}{[[den]]}$ has a common factor in the top and the bottom.",
+  "setup": "$\\frac{[[num]]}{[[den]]}$ tem um fator comum no numerador e no denominador.",
   "steps": [
     {
       "fact": "gcd",
-      "say": "Find the largest number that divides both [[num]] and [[den]]. That is [[gcd]] — the **greatest common divisor**, found by the Euclidean algorithm (repeatedly subtract the smaller from the larger)."
+      "say": "Encontre o maior número que divide tanto [[num]] quanto [[den]]. Esse é [[gcd]] — o **máximo divisor comum**, obtido pelo algoritmo de Euclides (subtraia repetidamente o menor do maior)."
     },
     {
       "fact": "out_num",
-      "say": "Divide the top: [[num]] ÷ [[gcd]] = [[out_num]]."
+      "say": "Divida o numerador: [[num]] ÷ [[gcd]] = [[out_num]]."
     },
     {
       "fact": "out_den",
-      "say": "Divide the bottom: [[den]] ÷ [[gcd]] = [[out_den]]."
+      "say": "Divida o denominador: [[den]] ÷ [[gcd]] = [[out_den]]."
     }
   ],
-  "answer": "So $\\frac{[[num]]}{[[den]]} = \\frac{[[out_num]]}{[[out_den]]}$. This is lowest terms: [[out_num]] and [[out_den]] share no factor other than 1, because [[gcd]] was the largest one available.",
+  "answer": "Então $\\frac{[[num]]}{[[den]]} = \\frac{[[out_num]]}{[[out_den]]}$. Esta é a forma irredutível: [[out_num]] e [[out_den]] não têm outro fator em comum além de 1, porque [[gcd]] era o maior possível.",
   "concept": "frac.ops.simplify"
 }

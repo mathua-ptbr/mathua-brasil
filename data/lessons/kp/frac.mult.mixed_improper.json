@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convert before multiplying",
-    "section": "The method",
+    "label": "Converter antes de multiplicar",
+    "section": "O método",
     "subgoals": [
-      "Write each mixed number as an improper fraction",
-      "Multiply the improper fractions",
-      "Convert the product back"
+      "Escrever cada número misto como fração imprópria",
+      "Multiplicar as frações impróprias",
+      "Converter o produto de volta"
     ]
   },
   {
-    "label": "Two and a half times one and a third",
-    "section": "A worked product",
+    "label": "Dois e meio vezes um e um terço",
+    "section": "Um produto resolvido",
     "subgoals": [
-      "Convert both factors to improper fractions",
-      "Multiply and reduce",
-      "Write the result as a mixed number"
+      "Converter ambos os fatores em frações impróprias",
+      "Multiplicar e simplificar",
+      "Escrever o resultado como número misto"
     ]
   },
   {
-    "label": "Divide by one factor",
-    "section": "Checking the result",
+    "label": "Dividir por um fator",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Divide the product by the first factor",
-      "Confirm the second factor",
-      "Check the size against an estimate"
+      "Dividir o produto pelo primeiro fator",
+      "Confirmar o segundo fator",
+      "Verificar a ordem de grandeza com uma estimativa"
     ]
   }
 ]

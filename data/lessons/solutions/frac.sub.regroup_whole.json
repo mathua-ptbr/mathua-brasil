@@ -1,19 +1,19 @@
 {
   "concept": "frac.sub.regroup_whole",
-  "setup": "A fraction is subtracted from a whole number.",
+  "setup": "Uma fração é subtraída de um número inteiro.",
   "steps": [
     {
       "fact": "w",
-      "say": "The whole number is [[w]]."
+      "say": "O número inteiro é [[w]]."
     },
     {
       "fact": "b",
-      "say": "Borrow one whole and write it as [[b]]/[[b]], which is the same value over the denominator [[b]]."
+      "say": "Empresta-se um inteiro e escreve-se como [[b]]/[[b]], que é o mesmo valor sobre o denominador [[b]]."
     },
     {
       "fact": "a",
-      "say": "The fraction [[a]]/[[b]] is then taken from that borrowed whole, leaving the rest of the whole number intact."
+      "say": "A fração [[a]]/[[b]] é então retirada desse inteiro emprestado, deixando o restante do número inteiro intacto."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

@@ -1,19 +1,19 @@
-# Adding three fractions
+# Adição de três frações
 
-## The same rule twice
+## A mesma regra duas vezes
 
-Three fractions are added by putting all of them over a common denominator and then adding the numerators. Nothing new is needed: the rule for two fractions applies to the first pair and then to the result.
+Três frações são adicionadas colocando todas elas sobre um denominador comum e, em seguida, somando os numeradores. Nada de novo é necessário: a regra para duas frações se aplica ao primeiro par e depois ao resultado.
 
-A common denominator for three fractions is any number all three denominators divide, and the smallest such number keeps the arithmetic light.
+Um denominador comum para três frações é qualquer número que os três denominadores dividem, e o menor desses números mantém a aritmética leve.
 
-## Keeping the denominator in view
+## Mantendo o denominador à vista
 
-The numerator work is the part that changes and the denominator is the part that must not. Writing the common denominator once and converting each fraction to it is what keeps the three terms comparable.
+O trabalho com os numeradores é a parte que muda, e o denominador é a parte que não deve mudar. Escrever o denominador comum uma vez e converter cada fração para ele é o que mantém os três termos comparáveis.
 
-Adding numerators while the denominators differ is the error to watch for, and it produces an answer that is smaller than the true sum rather than merely simplified.
+Somar os numeradores enquanto os denominadores são diferentes é o erro a que se deve ficar atento, e ele produz uma resposta menor do que a soma verdadeira, e não apenas uma resposta não simplificada.
 
-## Reducing at the end
+## Simplificando no final
 
-The sum is usually not in lowest terms, since a common denominator is rarely the smallest one for all three. Reducing at the end is one step and safer than trying to cancel during the addition.
+A soma geralmente não está na forma irredutível, já que um denominador comum raramente é o menor denominador comum para as três. Simplificar no final é um único passo e é mais seguro do que tentar cancelar durante a adição.
 
-Estimating first is a good check: if the three fractions are each near a half, the sum should be near one and a half, and an answer far from that means an arithmetic slip rather than a simplification one.
+Estimar primeiro é uma boa verificação: se as três frações estão cada uma perto de um meio, a soma deve estar perto de um e meio, e uma resposta longe disso indica um deslize aritmético, e não um erro de simplificação.

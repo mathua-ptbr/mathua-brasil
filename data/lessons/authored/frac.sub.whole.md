@@ -1,19 +1,19 @@
-# Subtracting a fraction from a whole number
+# Subtraindo uma fração de um número inteiro
 
-## Writing the whole as a fraction
+## Escrevendo o inteiro como fração
 
-A whole number is a fraction in disguise: writing it with the denominator of the fraction being subtracted turns the problem into a subtraction of two fractions. For a fraction with denominator four, the whole number one becomes four quarters.
+Um número inteiro é uma fração disfarçada: escrevê-lo com o denominador da fração que está sendo subtraída transforma o problema em uma subtração de duas frações. Para uma fração com denominador quatro, o número inteiro um se torna quatro quartos.
 
-Every whole number can be written over any denominator, and the version to choose is the one that matches the fraction already in the problem.
+Todo número inteiro pode ser escrito sobre qualquer denominador, e a versão a escolher é a que corresponde à fração que já está no problema.
 
-## Over a common denominator
+## Sobre um denominador comum
 
-With both numbers as fractions, the denominators agree and the numerators subtract in one line. The whole number's numerator is the denominator times the whole number, which is where the larger numerator comes from.
+Com os dois números como frações, os denominadores coincidem e os numeradores se subtraem em uma única linha. O numerador do número inteiro é o denominador multiplicado pelo número inteiro, e é daí que vem o numerador maior.
 
-The result is usually not in lowest terms, so a reduction at the end is the last step.
+O resultado geralmente não está na forma irredutível, então uma simplificação no final é o último passo.
 
-## Checking the answer
+## Conferindo a resposta
 
-The answer should be a little less than the whole number and positive, since a proper fraction was subtracted from it. An answer larger than the whole number means the whole was converted with the wrong numerator.
+A resposta deve ser um pouco menor que o número inteiro e positiva, já que dele foi subtraída uma fração própria. Uma resposta maior que o número inteiro significa que o inteiro foi convertido com o numerador errado.
 
-Converting to a common denominator and estimating the size are two checks that catch nearly every slip in this operation.
+Converter para um denominador comum e estimar o tamanho são duas verificações que detectam quase todos os deslizes nessa operação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Model fraction subtraction",
+    "label": "Modelar a subtração de frações",
     "section": "Model Fraction Subtraction",
     "subgoals": [
-      "Model the first fraction",
-      "Remove the second amount",
-      "Count what remains"
+      "Modelar a primeira fração",
+      "Remover a segunda quantidade",
+      "Contar o que resta"
     ]
   },
   {
-    "label": "Subtract fractions with a common denominator",
+    "label": "Subtrair frações com denominador comum",
     "section": "Subtract Fractions with a Common Denominator",
     "subgoals": [
-      "Keep the denominator",
-      "Subtract the numerators",
-      "Simplify the result"
+      "Manter o denominador",
+      "Subtrair os numeradores",
+      "Simplificar o resultado"
     ]
   },
   {
-    "label": "Fraction subtraction rule",
+    "label": "Regra da subtração de frações",
     "section": "Fraction Subtraction",
     "subgoals": [
-      "State the rule for same denominators",
-      "Apply it step by step",
-      "Check with a model"
+      "Enunciar a regra para denominadores iguais",
+      "Aplicá-la passo a passo",
+      "Conferir com um modelo"
     ]
   }
 ]

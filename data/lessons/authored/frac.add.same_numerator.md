@@ -1,17 +1,17 @@
-# Adding fractions with the same numerator
+# Adição de frações com o mesmo numerador
 
-Fractions that share a numerator add by a short formula. The shared numerator is factored out and the denominators combine in the remaining factor.
+Frações que compartilham um numerador se somam por uma fórmula curta. O numerador comum é colocado em evidência e os denominadores se combinam no fator restante.
 
-## The method
+## O método
 
-For a nonzero whole number \(a\) and positive denominators \(b\) and \(c\), \(\frac{a}{b} + \frac{a}{c} = a(\frac{1}{b} + \frac{1}{c}) = \frac{a(b + c)}{bc}\). Add the denominators, multiply by the shared numerator and place the result over the product of the denominators. Reduce at the end. When one denominator is a multiple of the other, the product is larger than necessary but the formula still holds.
+Para um número inteiro não nulo \(a\) e denominadores positivos \(b\) e \(c\), \(\frac{a}{b} + \frac{a}{c} = a(\frac{1}{b} + \frac{1}{c}) = \frac{a(b + c)}{bc}\). Some os denominadores, multiplique pelo numerador comum e coloque o resultado sobre o produto dos denominadores. Simplifique no final. Quando um denominador é múltiplo do outro, o produto é maior do que o necessário, mas a fórmula continua válida.
 
-## A worked sum
+## Uma soma resolvida
 
-Add \(\frac{2}{3}\) and \(\frac{2}{5}\). The denominator sum is 8 and the product is 15, so the total is \(\frac{2 \times 8}{15} = \frac{16}{15} = 1\frac{1}{15}\). When the denominators already match, the formula collapses to a simple count: \(\frac{3}{8} + \frac{3}{8} = \frac{6}{8} = \frac{3}{4}\).
+Some \(\frac{2}{3}\) e \(\frac{2}{5}\). A soma dos denominadores é 8 e o produto é 15, então o total é \(\frac{2 \times 8}{15} = \frac{16}{15} = 1\frac{1}{15}\). Quando os denominadores já são iguais, a fórmula se reduz a uma simples contagem: \(\frac{3}{8} + \frac{3}{8} = \frac{6}{8} = \frac{3}{4}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Convert to fifteenths: \(\frac{2}{3} = \frac{10}{15}\) and \(\frac{2}{5} = \frac{6}{15}\), whose sum is \(\frac{16}{15}\). The check confirms both the total and the regrouping. A frequent error is to add the denominators and keep the numerator, which would give \(\frac{2}{8}\) for the first case, a value far below 1 and clearly wrong since both addends exceed \(\frac{1}{3}\).
+Converta para quinze avos: \(\frac{2}{3} = \frac{10}{15}\) e \(\frac{2}{5} = \frac{6}{15}\), cuja soma é \(\frac{16}{15}\). A conferência confirma tanto o total quanto o reagrupamento. Um erro frequente é somar os denominadores e manter o numerador, o que daria \(\frac{2}{8}\) para o primeiro caso, um valor bem abaixo de 1 e claramente errado, já que ambas as parcelas são maiores que \(\frac{1}{3}\).
 
-The numerator is shared, so it factors out and only the denominators combine.
+O numerador é comum, então ele é colocado em evidência e apenas os denominadores se combinam.

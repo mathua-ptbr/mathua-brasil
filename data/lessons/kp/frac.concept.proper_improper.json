@@ -1,29 +1,29 @@
 [
   {
-    "label": "Numerator against denominator",
-    "section": "The definition",
+    "label": "Numerador em relação ao denominador",
+    "section": "A definição",
     "subgoals": [
-      "Compare numerator with denominator",
-      "Classify the fraction as proper or improper",
-      "State whether the value is below or above one"
+      "Comparar o numerador com o denominador",
+      "Classificar a fração como própria ou imprópria",
+      "Indicar se o valor é menor ou maior que um"
     ]
   },
   {
-    "label": "Sorting a short list",
-    "section": "An example",
+    "label": "Ordenar uma lista curta",
+    "section": "Um exemplo",
     "subgoals": [
-      "Classify four given fractions",
-      "Convert each improper fraction to a mixed number",
-      "Order the list by value"
+      "Classificar quatro frações dadas",
+      "Converter cada fração imprópria em número misto",
+      "Ordenar a lista pelo valor"
     ]
   },
   {
-    "label": "Choosing the useful form",
-    "section": "Why it matters",
+    "label": "Escolher a forma útil",
+    "section": "Por que isso importa",
     "subgoals": [
-      "Estimate size from the classification",
-      "Decide when a mixed number reads better",
-      "See why multiplication prefers improper form"
+      "Estimar o tamanho a partir da classificação",
+      "Decidir quando um número misto é mais adequado",
+      "Entender por que a multiplicação prefere a forma imprópria"
     ]
   }
 ]

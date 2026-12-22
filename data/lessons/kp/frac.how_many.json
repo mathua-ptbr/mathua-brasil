@@ -1,29 +1,29 @@
 [
   {
-    "label": "Division as a count",
-    "section": "Division as a count",
+    "label": "Divisão como contagem",
+    "section": "A divisão como contagem",
     "subgoals": [
-      "Read the question as division",
-      "Predict whether the answer grows",
-      "Explain why it does"
+      "Ler a questão como divisão",
+      "Prever se a resposta cresce",
+      "Explicar por que isso acontece"
     ]
   },
   {
-    "label": "Multiplying by the reciprocal",
-    "section": "Multiplying by the reciprocal",
+    "label": "Multiplicar pelo inverso",
+    "section": "Multiplicar pelo inverso",
     "subgoals": [
-      "Invert the fraction",
-      "Multiply and simplify",
-      "Do the two steps in either order"
+      "Inverter a fração",
+      "Multiplicar e simplificar",
+      "Fazer os dois passos em qualquer ordem"
     ]
   },
   {
-    "label": "When the answer is whole",
-    "section": "When the answer is whole",
+    "label": "Quando a resposta é inteira",
+    "section": "Quando a resposta é inteira",
     "subgoals": [
-      "State the divisibility condition",
-      "Say what a fractional answer means",
-      "Point out the partial copy"
+      "Enunciar a condição de divisibilidade",
+      "Dizer o que significa uma resposta fracionária",
+      "Apontar a cópia parcial"
     ]
   }
 ]

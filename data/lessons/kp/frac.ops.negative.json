@@ -1,29 +1,29 @@
 [
   {
-    "label": "Where the Sign Lives",
+    "label": "Onde o sinal fica",
     "section": "Where the Sign Lives",
     "subgoals": [
-      "Explain where the sign lives",
-      "Work an example of where the sign lives",
-      "Check the sign against the number of negative factors"
+      "Explicar onde o sinal fica",
+      "Resolver um exemplo de onde o sinal fica",
+      "Conferir o sinal com base no número de fatores negativos"
     ]
   },
   {
-    "label": "Adding and Subtracting",
+    "label": "Adição e subtração",
     "section": "Adding and Subtracting",
     "subgoals": [
-      "Explain adding and subtracting",
-      "Work an example of adding and subtracting",
-      "Check the sign against the number of negative factors"
+      "Explicar adição e subtração",
+      "Resolver um exemplo de adição e subtração",
+      "Conferir o sinal com base no número de fatores negativos"
     ]
   },
   {
-    "label": "Multiplying and Dividing",
+    "label": "Multiplicação e divisão",
     "section": "Multiplying and Dividing",
     "subgoals": [
-      "Explain multiplying and dividing",
-      "Work an example of multiplying and dividing",
-      "Check the sign against the number of negative factors"
+      "Explicar multiplicação e divisão",
+      "Resolver um exemplo de multiplicação e divisão",
+      "Conferir o sinal com base no número de fatores negativos"
     ]
   }
 ]

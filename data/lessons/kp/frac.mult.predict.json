@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compare the second factor with one",
-    "section": "The method",
+    "label": "Compare o segundo fator com um",
+    "section": "O método",
     "subgoals": [
-      "Identify the quantity being scaled",
-      "Compare the multiplier with one",
-      "Predict larger, smaller or unchanged"
+      "Identifique a quantidade que está sendo escalada",
+      "Compare o multiplicador com um",
+      "Preveja maior, menor ou inalterado"
     ]
   },
   {
-    "label": "Seven ninths under two multipliers",
-    "section": "A worked product",
+    "label": "Sete nonos sob dois multiplicadores",
+    "section": "Um produto resolvido",
     "subgoals": [
-      "Multiply by six fifths",
-      "Multiply by four fifths",
-      "Order the three values"
+      "Multiplique por seis quintos",
+      "Multiplique por quatro quintos",
+      "Ordene os três valores"
     ]
   },
   {
-    "label": "Divide out the multiplier",
-    "section": "Checking the result",
+    "label": "Divida pelo multiplicador",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Divide each product by its multiplier",
-      "Recover seven ninths",
-      "Compare the exact values with the prediction"
+      "Divida cada produto pelo seu multiplicador",
+      "Recupere sete nonos",
+      "Compare os valores exatos com a previsão"
     ]
   }
 ]

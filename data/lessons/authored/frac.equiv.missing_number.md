@@ -1,17 +1,17 @@
-# Finding a missing numerator or denominator
+# Encontrando um numerador ou denominador que falta
 
-A missing part of an equivalent pair is found by matching the scale factor between the known parts. The same factor must apply to the numerator and the denominator.
+Uma parte que falta em um par de frações equivalentes é encontrada igualando o fator de escala entre as partes conhecidas. O mesmo fator deve ser aplicado ao numerador e ao denominador.
 
-## The rule
+## A regra
 
-In \(\frac{a}{b} = \frac{x}{d}\), compare \(b\) with \(d\). If \(d = kb\), then \(x = ka\). When the numerator is known instead, solve \(a = kx\) for the multiplier. Cross multiplication gives the same answer: \(ad = bx\), so \(x = \frac{ad}{b}\), which requires \(b\) nonzero. For \(\frac{2}{3} = \frac{x}{9}\) the multiplier is 3 and \(x = 6\).
+Em \(\frac{a}{b} = \frac{x}{d}\), compare \(b\) com \(d\). Se \(d = kb\), então \(x = ka\). Quando o numerador é conhecido, resolva \(a = kx\) para encontrar o multiplicador. A multiplicação cruzada dá a mesma resposta: \(ad = bx\), logo \(x = \frac{ad}{b}\), o que exige que \(b\) seja diferente de zero. Para \(\frac{2}{3} = \frac{x}{9}\), o multiplicador é 3 e \(x = 6\).
 
-## A worked example
+## Um exemplo resolvido
 
-Complete \(\frac{3}{5} = \frac{x}{20}\). The denominator grows from 5 to 20 by a factor of 4, so the numerator is \(3 \times 4 = 12\), giving \(\frac{12}{20}\). Now complete \(\frac{7}{8} = \frac{21}{x}\). The numerator grows from 7 to 21 by a factor of 3, so the denominator is \(8 \times 3 = 24\). A third case is \(\frac{9}{12} = \frac{x}{4}\), where the denominator shrinks by a factor of 3 and the numerator becomes 3.
+Complete \(\frac{3}{5} = \frac{x}{20}\). O denominador cresce de 5 para 20 por um fator de 4, então o numerador é \(3 \times 4 = 12\), resultando em \(\frac{12}{20}\). Agora complete \(\frac{7}{8} = \frac{21}{x}\). O numerador cresce de 7 para 21 por um fator de 3, então o denominador é \(8 \times 3 = 24\). Um terceiro caso é \(\frac{9}{12} = \frac{x}{4}\), em que o denominador diminui por um fator de 3 e o numerador se torna 3.
 
-## Checking the result
+## Conferindo o resultado
 
-Cross multiply the completed equality. For the first case, \(3 \times 20 = 60\) and \(5 \times 12 = 60\), so the parts agree. For the second, \(7 \times 24 = 168\) and \(8 \times 21 = 168\). Reducing each completed fraction returns the original, which is the same check seen from the other side.
+Faça a multiplicação cruzada da igualdade completada. No primeiro caso, \(3 \times 20 = 60\) e \(5 \times 12 = 60\), então as partes coincidem. No segundo, \(7 \times 24 = 168\) e \(8 \times 21 = 168\). Reduzir cada fração completada retorna à fração original, que é a mesma verificação vista pelo outro lado.
 
-The missing number is the one that keeps both cross products equal.
+O número que falta é aquele que mantém os dois produtos cruzados iguais.

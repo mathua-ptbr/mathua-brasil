@@ -1,29 +1,29 @@
 [
   {
-    "label": "Choose one form for both terms",
-    "section": "The method",
+    "label": "Escolha uma forma para ambos os termos",
+    "section": "O método",
     "subgoals": [
-      "Decide between fraction and decimal form",
-      "Convert the other term",
-      "Add in the chosen form"
+      "Decidir entre a forma de fração e a forma decimal",
+      "Converter o outro termo",
+      "Somar na forma escolhida"
     ]
   },
   {
-    "label": "Three quarters plus four tenths",
-    "section": "A worked sum",
+    "label": "Três quartos mais quatro décimos",
+    "section": "Uma soma resolvida",
     "subgoals": [
-      "Convert the decimal to a fraction",
-      "Add over twentieths",
-      "Write the answer in both forms"
+      "Converter o decimal em fração",
+      "Somar sobre vinte avos",
+      "Escrever a resposta nas duas formas"
     ]
   },
   {
-    "label": "Subtract one term",
-    "section": "Checking the result",
+    "label": "Subtraia um termo",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Subtract the decimal from the total",
-      "Confirm the fraction returns",
-      "Check the decimal places"
+      "Subtrair o decimal do total",
+      "Confirmar que a fração retorna",
+      "Verificar as casas decimais"
     ]
   }
 ]

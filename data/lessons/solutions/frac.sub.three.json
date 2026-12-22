@@ -1,19 +1,19 @@
 {
   "concept": "frac.sub.three",
-  "setup": "Three fractions with the same denominator are subtracted in order.",
+  "setup": "Três frações com o mesmo denominador são subtraídas em ordem.",
   "steps": [
     {
       "fact": "b",
-      "say": "All three fractions share the denominator [[b]]."
+      "say": "As três frações têm o mesmo denominador [[b]]."
     },
     {
       "fact": "a",
-      "say": "The numerators [[a]], [[c]] and [[e]] are subtracted from left to right."
+      "say": "Os numeradores [[a]], [[c]] e [[e]] são subtraídos da esquerda para a direita."
     },
     {
       "fact": "",
-      "say": "Because the parts are the same size, the single numerator that remains is a count of those parts."
+      "say": "Como as partes têm o mesmo tamanho, o único numerador que resta é uma contagem dessas partes."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

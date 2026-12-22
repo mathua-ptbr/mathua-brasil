@@ -1,17 +1,17 @@
-# Estimating a product of fractions
+# Estimando um produto de frações
 
-An estimate for a product rounds each factor to a benchmark before multiplying. Because both factors lie between 0 and 1 in many cases, the product is smaller than either one.
+Uma estimativa para um produto arredonda cada fator para uma fração de referência antes de multiplicar. Como ambos os fatores ficam entre 0 e 1 em muitos casos, o produto é menor que qualquer um deles.
 
-## The method
+## O método
 
-Round each factor to 0, \(\frac{1}{2}\) or 1, then multiply the rounded values. A factor rounded upward pushes the estimate up and a factor rounded downward pushes it down. When both move the same way the error grows and when they move in opposite directions it shrinks.
+Arredonde cada fator para 0, \(\frac{1}{2}\) ou 1, e então multiplique os valores arredondados. Um fator arredondado para cima empurra a estimativa para cima e um fator arredondado para baixo empurra-a para baixo. Quando ambos se movem no mesmo sentido, o erro cresce; quando se movem em sentidos opostos, ele diminui.
 
-## A worked product
+## Um produto resolvido
 
-Estimate \(\frac{11}{12} \times \frac{5}{8}\). The first factor rounds to 1 and the second to \(\frac{1}{2}\), so the estimate is \(\frac{1}{2}\). The exact product is \(\frac{55}{96}\), about 0.573, so the estimate is low by about 0.073. A second case is \(\frac{7}{8} \times \frac{5}{6}\), where both factors round to 1 and the estimate is 1, while the exact product is \(\frac{35}{48}\), about 0.729.
+Estime \(\frac{11}{12} \times \frac{5}{8}\). O primeiro fator arredonda para 1 e o segundo para \(\frac{1}{2}\), então a estimativa é \(\frac{1}{2}\). O produto exato é \(\frac{55}{96}\), aproximadamente 0,573, então a estimativa fica abaixo por cerca de 0,073. Um segundo caso é \(\frac{7}{8} \times \frac{5}{6}\), em que ambos os fatores arredondam para 1 e a estimativa é 1, enquanto o produto exato é \(\frac{35}{48}\), aproximadamente 0,729.
 
-## Checking the result
+## Conferindo o resultado
 
-Bracket the first product. A lower bound is \(\frac{3}{4} \times \frac{1}{2} = \frac{3}{8}\) and an upper bound is \(1 \times \frac{3}{4} = \frac{3}{4}\). The exact value \(\frac{55}{96}\) lies between \(\frac{36}{96}\) and \(\frac{72}{96}\), so the estimate sits inside the bracket.
+Cerque o primeiro produto. Um limite inferior é \(\frac{3}{4} \times \frac{1}{2} = \frac{3}{8}\) e um limite superior é \(1 \times \frac{3}{4} = \frac{3}{4}\). O valor exato \(\frac{55}{96}\) fica entre \(\frac{36}{96}\) e \(\frac{72}{96}\), então a estimativa está dentro do intervalo.
 
-An estimate is a size and a bracket is a guarantee.
+Uma estimativa é um tamanho e um intervalo é uma garantia.

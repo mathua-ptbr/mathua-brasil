@@ -1,19 +1,19 @@
 {
   "concept": "frac.mixed.borrow_twice",
-  "setup": "One mixed number is subtracted from another and a whole must be borrowed.",
+  "setup": "Um número misto é subtraído de outro e é preciso tomar um inteiro emprestado.",
   "steps": [
     {
       "fact": "w1",
-      "say": "The first mixed number is [[w1]] and [[a]]/[[b]], and the second is [[w2]] and [[c]]/[[d]]."
+      "say": "O primeiro número misto é [[w1]] e [[a]]/[[b]], e o segundo é [[w2]] e [[c]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "Borrow one whole from the whole part and add it to the fraction as [[b]]/[[b]]."
+      "say": "Tome um inteiro emprestado da parte inteira e some-o à fração como [[b]]/[[b]]."
     },
     {
       "fact": "",
-      "say": "After borrowing, the whole part drops by one and the fractional numerator grows by [[b]], so the subtraction can proceed."
+      "say": "Após o empréstimo, a parte inteira diminui em uma unidade e o numerador da fração aumenta em [[b]], de modo que a subtração pode prosseguir."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

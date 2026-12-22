@@ -1,29 +1,29 @@
 [
   {
-    "label": "No shared factor above one",
-    "section": "The rule",
+    "label": "Nenhum fator comum maior que um",
+    "section": "A regra",
     "subgoals": [
-      "Find the factors of the numerator",
-      "Find the factors of the denominator",
-      "Decide whether any factor apart from one is shared"
+      "Encontrar os fatores do numerador",
+      "Encontrar os fatores do denominador",
+      "Decidir se algum fator além de um é comum"
     ]
   },
   {
-    "label": "Three fractions tested",
-    "section": "A worked example",
+    "label": "Três frações testadas",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Simplify thirty five over forty",
-      "Test fifteen over twenty eight",
-      "Simplify twenty one over twenty seven"
+      "Simplificar trinta e cinco sobre quarenta",
+      "Testar quinze sobre vinte e oito",
+      "Simplificar vinte e um sobre vinte e sete"
     ]
   },
   {
-    "label": "Primes up to the square root",
-    "section": "Checking the result",
+    "label": "Primos até a raiz quadrada",
+    "section": "Verificando o resultado",
     "subgoals": [
-      "Test only primes up to the square root",
-      "Confirm the reduced form is unchanged",
-      "State the criterion in one sentence"
+      "Testar apenas primos até a raiz quadrada",
+      "Confirmar que a forma reduzida não muda",
+      "Enunciar o critério em uma frase"
     ]
   }
 ]

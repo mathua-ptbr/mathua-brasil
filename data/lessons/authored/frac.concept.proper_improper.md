@@ -1,17 +1,17 @@
-# Proper and improper fractions
+# Frações próprias e impróprias
 
-A proper fraction has a numerator smaller than its denominator, so its value is less than 1. An improper fraction has a numerator at least as large as its denominator, so its value is 1 or more.
+Uma fração própria tem numerador menor que o denominador, então seu valor é menor que 1. Uma fração imprópria tem numerador pelo menos igual ao denominador, então seu valor é 1 ou mais.
 
-## The definition
+## A definição
 
-For positive whole numbers \(a\) and \(b\), the fraction \(\frac{a}{b}\) is proper when \(a < b\) and improper when \(a \ge 1\). The weak inequality matters: \(\frac{4}{4}\) equals 1 and counts as improper. A proper fraction covers part of one whole, while an improper fraction covers one whole or several wholes. The denominator stays positive, so the classification never depends on a sign.
+Para números inteiros positivos \(a\) e \(b\), a fração \(\frac{a}{b}\) é própria quando \(a < b\) e imprópria quando \(a \ge 1\). A desigualdade não estrita importa: \(\frac{4}{4}\) é igual a 1 e conta como imprópria. Uma fração própria cobre parte de um inteiro, enquanto uma fração imprópria cobre um inteiro ou vários inteiros. O denominador permanece positivo, então a classificação nunca depende de um sinal.
 
-## An example
+## Um exemplo
 
-Of the fractions \(\frac{2}{3}\), \(\frac{9}{8}\), \(\frac{5}{5}\) and \(\frac{7}{4}\), only \(\frac{2}{3}\) is proper. The others rewrite as \(1\frac{1}{8}\), 1 and \(1\frac{3}{4}\). In order of value they are \(\frac{2}{3}\), \(\frac{5}{5}\), \(\frac{9}{8}\) and \(\frac{7}{4}\). The decimal forms 0.667, 1, 1.125 and 1.75 confirm the order.
+Das frações \(\frac{2}{3}\), \(\frac{9}{8}\), \(\frac{5}{5}\) e \(\frac{7}{4}\), apenas \(\frac{2}{3}\) é própria. As outras se reescrevem como \(1\frac{1}{8}\), 1 e \(1\frac{3}{4}\). Em ordem de valor, são \(\frac{2}{3}\), \(\frac{5}{5}\), \(\frac{9}{8}\) e \(\frac{7}{4}\). As formas decimais 0,667, 1, 1,125 e 1,75 confirmam a ordem.
 
-## Why it matters
+## Por que isso importa
 
-The classification is a fast size check before any calculation. It also decides which form to use: a mixed number reads naturally in a measurement, while an improper fraction is easier to multiply or divide because it is a single numerator over a single denominator.
+A classificação é uma verificação rápida de tamanho antes de qualquer cálculo. Ela também decide qual forma usar: um número misto é lido naturalmente em uma medida, enquanto uma fração imprópria é mais fácil de multiplicar ou dividir porque é um único numerador sobre um único denominador.
 
-Knowing which side of 1 a fraction sits on prevents most estimation errors.
+Saber de que lado do 1 uma fração está evita a maioria dos erros de estimativa.

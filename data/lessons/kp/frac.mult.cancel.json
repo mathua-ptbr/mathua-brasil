@@ -1,29 +1,29 @@
 [
   {
-    "label": "The same factor in two places",
-    "section": "The same factor in two places",
+    "label": "O mesmo fator em dois lugares",
+    "section": "O mesmo fator em dois lugares",
     "subgoals": [
-      "Cancel a shared factor",
-      "Say what stays the same",
-      "Keep the numbers small"
+      "Cancelar um fator comum",
+      "Dizer o que permanece igual",
+      "Manter os números pequenos"
     ]
   },
   {
-    "label": "Why it is allowed",
-    "section": "Why it is allowed",
+    "label": "Por que isso é permitido",
+    "section": "Por que é permitido",
     "subgoals": [
-      "Divide top and bottom by the same number",
-      "Connect it to reducing",
-      "Call it equivalence rather than a trick"
+      "Dividir o numerador e o denominador pelo mesmo número",
+      "Relacionar isso à simplificação",
+      "Chamar isso de equivalência, e não de truque"
     ]
   },
   {
-    "label": "Choosing between the routes",
-    "section": "Choosing between the routes",
+    "label": "Escolhendo entre os caminhos",
+    "section": "Escolhendo entre os caminhos",
     "subgoals": [
-      "Compare cancelling first with reducing after",
-      "Name the risk of large numbers",
-      "Check with an estimate"
+      "Comparar cancelar primeiro com simplificar depois",
+      "Nomear o risco dos números grandes",
+      "Conferir com uma estimativa"
     ]
   }
 ]

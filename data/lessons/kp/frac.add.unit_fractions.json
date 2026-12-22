@@ -1,29 +1,29 @@
 [
   {
-    "label": "Add reciprocals of whole numbers",
-    "section": "The method",
+    "label": "Somar inversos de números inteiros",
+    "section": "O método",
     "subgoals": [
-      "Write both fractions with denominator one",
-      "Use the product of the denominators",
-      "Reduce the result"
+      "Escrever as duas frações com denominador um",
+      "Usar o produto dos denominadores",
+      "Reduzir o resultado"
     ]
   },
   {
-    "label": "One quarter plus one sixth",
-    "section": "A worked sum",
+    "label": "Um quarto mais um sexto",
+    "section": "Uma soma resolvida",
     "subgoals": [
-      "Convert to twelfths",
-      "Add the numerators",
-      "Reduce five twelfths"
+      "Converter para doze avos",
+      "Somar os numeradores",
+      "Reduzir cinco doze avos"
     ]
   },
   {
-    "label": "Subtract one addend",
-    "section": "Checking the result",
+    "label": "Subtrair uma parcela",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Subtract one quarter from the sum",
-      "Confirm the other addend appears",
-      "Check the denominator is not added"
+      "Subtrair um quarto da soma",
+      "Confirmar que a outra parcela aparece",
+      "Verificar que o denominador não é somado"
     ]
   }
 ]

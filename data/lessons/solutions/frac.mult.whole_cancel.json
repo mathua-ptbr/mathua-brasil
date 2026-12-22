@@ -1,19 +1,19 @@
 {
   "concept": "frac.mult.whole_cancel",
-  "setup": "A whole number is multiplied by a fraction.",
+  "setup": "Um número inteiro é multiplicado por uma fração.",
   "steps": [
     {
       "fact": "w",
-      "say": "The whole number [[w]] is multiplied by the numerator, which raises the count of parts."
+      "say": "O número inteiro [[w]] é multiplicado pelo numerador, o que aumenta a contagem de partes."
     },
     {
       "fact": "b",
-      "say": "The denominator [[b]] is left as it is, and any shared factor between the new numerator and [[b]] is cancelled."
+      "say": "O denominador [[b]] é mantido como está, e qualquer fator comum entre o novo numerador e [[b]] é cancelado."
     },
     {
       "fact": "",
-      "say": "Cancelling before or after multiplying gives the same reduced result."
+      "say": "Cancelar antes ou depois de multiplicar dá o mesmo resultado reduzido."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

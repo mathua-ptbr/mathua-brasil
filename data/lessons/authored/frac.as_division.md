@@ -1,19 +1,19 @@
-# A fraction as a division
+# Uma fração como uma divisão
 
-## The bar is a division
+## A barra é uma divisão
 
-The fraction bar and the division sign mean the same thing: three quarters is three divided by four. That is not a coincidence of notation but the definition, which is why a fraction can be read as a division and a division of whole numbers as a fraction.
+A barra da fração e o sinal de divisão significam a mesma coisa: três quartos é três dividido por quatro. Isso não é uma coincidência de notação, mas a definição, e é por isso que uma fração pode ser lida como uma divisão e uma divisão de números inteiros como uma fração.
 
-Reading it that way is what makes the answer to a sharing problem a fraction rather than a decimal.
+Ler dessa forma é o que faz a resposta de um problema de partilha ser uma fração em vez de um decimal.
 
-## Sharing equally
+## Compartilhar igualmente
 
-Cutting a length of three into four equal pieces gives a piece of three quarters, and the piece is smaller than the original because it is one of four parts. The arithmetic is one division, and writing it as a fraction keeps the answer exact.
+Cortar um comprimento de três em quatro pedaços iguais dá um pedaço de três quartos, e o pedaço é menor que o original porque é uma de quatro partes. A aritmética é uma divisão, e escrevê-la como fração mantém a resposta exata.
 
-The same calculation in decimals would be 0.75, which is the same number written differently. A fraction is preferred when the division does not terminate, since it stays exact.
+O mesmo cálculo em decimais seria 0,75, que é o mesmo número escrito de outra forma. Prefere-se uma fração quando a divisão não termina, pois ela permanece exata.
 
-## Why the two agree
+## Por que as duas concordam
 
-The division of a whole number by another can always be written as a fraction with the dividend on top and the divisor below, and the value is unchanged by the rewrite. That is the definition of what a fraction is, applied in the direction that turns an operation into a number.
+A divisão de um número inteiro por outro pode sempre ser escrita como uma fração com o dividendo em cima e o divisor embaixo, e o valor não muda com essa reescrita. Essa é a definição do que é uma fração, aplicada na direção que transforma uma operação em um número.
 
-The connection is worth stating because it explains two things at once: why a fraction can appear as the answer to a division, and why dividing by a fraction is a multiplication.
+Vale enunciar essa conexão porque ela explica duas coisas ao mesmo tempo: por que uma fração pode aparecer como a resposta de uma divisão e por que dividir por uma fração é uma multiplicação.

@@ -68,9 +68,9 @@ func lcm(a, b int) int { return a * b / mathutil.GCD(a, b) }
 // adding" without branching on the symbol in the schema.
 func opIng(op string) string {
 	if op == "-" {
-		return "subtracting"
+		return "subtraindo"
 	}
-	return "adding"
+	return "somando"
 }
 
 func reduce(num, den int) (int, int) {

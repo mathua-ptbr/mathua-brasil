@@ -1,19 +1,19 @@
-# Comparing fractions with the same numerator
+# Comparando frações com o mesmo numerador
 
-When two fractions share a numerator, the denominators decide which is larger. A smaller denominator means each part is larger, so the fraction is larger.
+Quando duas frações têm o mesmo numerador, os denominadores decidem qual é maior. Um denominador menor significa que cada parte é maior, então a fração é maior.
 
-## The same-numerator rule
+## A regra do mesmo numerador
 
-For positive numerators, a over b is larger than a over c exactly when b is smaller than c. The denominator counts the size of each part. Fewer, larger parts make the fraction larger.
+Para numeradores positivos, a sobre b é maior que a sobre c exatamente quando b é menor que c. O denominador conta o tamanho de cada parte. Menos partes, maiores, tornam a fração maior.
 
-## The larger denominator
+## O denominador maior
 
-The larger fraction has the smaller denominator. Reading the denominator is enough; no common denominator is needed. This is the quickest comparison when the numerators match.
+A fração maior tem o denominador menor. Basta ler o denominador; não é necessário um denominador comum. Esta é a comparação mais rápida quando os numeradores são iguais.
 
-## Comparing with one
+## Comparando com um
 
-A fraction a over b is less than one exactly when a is less than b. Equality gives one and a larger numerator gives a value above one. This check places the fraction relative to a whole.
+Uma fração a sobre b é menor que um exatamente quando a é menor que b. A igualdade dá um e um numerador maior dá um valor acima de um. Essa verificação posiciona a fração em relação a um inteiro.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.
 
-Practice should be answered without a calculator first. Write the relation, substitute the published values and state the integer result. Then check the result against the defining identity or a second representation before moving to the next question.
+A prática deve ser respondida sem calculadora primeiro. Escreva a relação, substitua os valores publicados e indique o resultado inteiro. Depois, confira o resultado com a identidade que o define ou com uma segunda representação antes de passar para a próxima questão.

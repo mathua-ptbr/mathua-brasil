@@ -1,29 +1,29 @@
 [
   {
-    "label": "When the fractions carry",
-    "section": "When the fractions carry",
+    "label": "Quando as frações geram reagrupamento",
+    "section": "Quando as frações geram reagrupamento",
     "subgoals": [
-      "State the relation used in when the fractions carry",
-      "Identify the quantities in the when the fractions carry step",
-      "Carry out the when the fractions carry computation"
+      "Enunciar a relação usada quando as frações geram reagrupamento",
+      "Identificar as quantidades na etapa em que as frações geram reagrupamento",
+      "Executar o cálculo da etapa em que as frações geram reagrupamento"
     ]
   },
   {
-    "label": "The whole-number sum",
-    "section": "The whole-number sum",
+    "label": "A soma das partes inteiras",
+    "section": "A soma das partes inteiras",
     "subgoals": [
-      "State the relation used in the whole-number sum",
-      "Identify the quantities in the the whole-number sum step",
-      "Carry out the the whole-number sum computation"
+      "Enunciar a relação usada na soma das partes inteiras",
+      "Identificar as quantidades na etapa da soma das partes inteiras",
+      "Executar o cálculo da etapa da soma das partes inteiras"
     ]
   },
   {
-    "label": "Regrouping the result",
-    "section": "Regrouping the result",
+    "label": "Reagrupar o resultado",
+    "section": "Reagrupando o resultado",
     "subgoals": [
-      "State the relation used in regrouping the result",
-      "Identify the quantities in the regrouping the result step",
-      "Carry out the regrouping the result computation"
+      "Enunciar a relação usada ao reagrupar o resultado",
+      "Identificar as quantidades na etapa de reagrupar o resultado",
+      "Executar o cálculo da etapa de reagrupar o resultado"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Estimating a quotient of fractions
+# Estimando um quociente de frações
 
-An estimate for a quotient rounds the dividend and the divisor before dividing. Because division by a fraction below 1 enlarges the dividend, the estimate is often larger than the dividend itself.
+Uma estimativa para um quociente arredonda o dividendo e o divisor antes de dividir. Como a divisão por uma fração menor que 1 aumenta o dividendo, a estimativa costuma ser maior que o próprio dividendo.
 
-## The method
+## O método
 
-Round each fraction to 0, \(\frac{1}{2}\) or 1, then divide the rounded values. A divisor rounded down makes the estimate too large and a divisor rounded up makes it too small. Rounding the dividend moves the estimate in the same direction as the rounding.
+Arredonde cada fração para 0, \(\frac{1}{2}\) ou 1 e, em seguida, divida os valores arredondados. Um divisor arredondado para baixo torna a estimativa grande demais, e um divisor arredondado para cima a torna pequena demais. Arredondar o dividendo desloca a estimativa na mesma direção do arredondamento.
 
-## A worked quotient
+## Um quociente resolvido
 
-Estimate \(\frac{7}{8} \div \frac{1}{4}\). The dividend rounds to 1 and the divisor is exactly \(\frac{1}{4}\), so the estimate is 4. The exact quotient is \(\frac{7}{8} \times 4 = \frac{7}{2}\), which is 3.5. The estimate is high by one half, because the dividend was rounded up from 0.875 to 1. A second case is \(\frac{8}{9} \div \frac{2}{3}\), estimated as \(1 \div \frac{2}{3} = 1.5\), with an exact value of \(\frac{4}{3}\).
+Estime \(\frac{7}{8} \div \frac{1}{4}\). O dividendo arredonda para 1 e o divisor é exatamente \(\frac{1}{4}\), então a estimativa é 4. O quociente exato é \(\frac{7}{8} \times 4 = \frac{7}{2}\), que é 3,5. A estimativa está alta em meia unidade, porque o dividendo foi arredondado para cima de 0,875 para 1. Um segundo caso é \(\frac{8}{9} \div \frac{2}{3}\), estimado como \(1 \div \frac{2}{3} = 1,5\), com valor exato de \(\frac{4}{3}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Bracket the first quotient. The lower bound uses \(\frac{3}{4} \div \frac{1}{2} = 1.5\) and the upper bound uses \(1 \div \frac{1}{4} = 4\). The exact value 3.5 lies between them, so the estimate is credible. A bracket that excludes the exact value signals a rounding error.
+Cerque o primeiro quociente. O limite inferior usa \(\frac{3}{4} \div \frac{1}{2} = 1,5\) e o limite superior usa \(1 \div \frac{1}{4} = 4\). O valor exato 3,5 está entre eles, então a estimativa é confiável. Um intervalo que exclui o valor exato indica um erro de arredondamento.
 
-An estimate of a quotient is only useful when its bracket contains the answer.
+Uma estimativa de um quociente só é útil quando o intervalo que a cerca contém a resposta.

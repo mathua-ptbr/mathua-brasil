@@ -1,17 +1,17 @@
-# Sums of unit fractions
+# Somas de frações unitárias
 
-A unit fraction has numerator 1 and two of them add by a formula rather than by counting equal parts. The sum of \(\frac{1}{a}\) and \(\frac{1}{b}\) is rarely a unit fraction, so the result needs its own reduction.
+Uma fração unitária tem numerador 1 e duas delas se somam por uma fórmula, e não contando partes iguais. A soma de \(\frac{1}{a}\) e \(\frac{1}{b}\) raramente é uma fração unitária, então o resultado precisa de sua própria simplificação.
 
-## The method
+## O método
 
-For positive whole numbers \(a\) and \(b\), the identity \(\frac{1}{a} + \frac{1}{b} = \frac{a + b}{ab}\) holds. The product \(ab\) is a common denominator and each numerator becomes the other denominator. Reduce the result afterward. The product is always a common denominator, though it need not be the least one. The common error is to add the denominators, which would give \(\frac{2}{a+b}\) and is wrong.
+Para números inteiros positivos \(a\) e \(b\), vale a identidade \(\frac{1}{a} + \frac{1}{b} = \frac{a + b}{ab}\). O produto \(ab\) é um denominador comum e cada numerador se torna o outro denominador. Simplifique o resultado depois. O produto é sempre um denominador comum, embora não precise ser o menor deles. O erro comum é somar os denominadores, o que daria \(\frac{2}{a+b}\) e está errado.
 
-## A worked sum
+## Uma soma resolvida
 
-Add \(\frac{1}{4}\) and \(\frac{1}{6}\). The product 24 is a common denominator, so the sum is \(\frac{6}{24} + \frac{4}{24} = \frac{10}{24} = \frac{5}{12}\). The formula gives \(\frac{4 + 6}{24} = \frac{10}{24}\) directly. A second case is \(\frac{1}{3} + \frac{1}{5} = \frac{8}{15}\). When the denominators match, the sum doubles the numerator: \(\frac{1}{5} + \frac{1}{5} = \frac{2}{5}\).
+Some \(\frac{1}{4}\) e \(\frac{1}{6}\). O produto 24 é um denominador comum, então a soma é \(\frac{6}{24} + \frac{4}{24} = \frac{10}{24} = \frac{5}{12}\). A fórmula dá \(\frac{4 + 6}{24} = \frac{10}{24}\) diretamente. Um segundo caso é \(\frac{1}{3} + \frac{1}{5} = \frac{8}{15}\). Quando os denominadores são iguais, a soma dobra o numerador: \(\frac{1}{5} + \frac{1}{5} = \frac{2}{5}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Subtract one addend from the sum: \(\frac{5}{12} - \frac{1}{4} = \frac{5}{12} - \frac{3}{12} = \frac{2}{12} = \frac{1}{6}\), which returns the other addend. A decimal check gives \(0.25 + 0.1667 = 0.4167\) and \(\frac{5}{12}\) is 0.4167.
+Subtraia uma parcela da soma: \(\frac{5}{12} - \frac{1}{4} = \frac{5}{12} - \frac{3}{12} = \frac{2}{12} = \frac{1}{6}\), o que retorna a outra parcela. Uma conferência decimal dá \(0,25 + 0,1667 = 0,4167\) e \(\frac{5}{12}\) é 0,4167.
 
-The denominators multiply and only the numerators add.
+Os denominadores se multiplicam e apenas os numeradores se somam.

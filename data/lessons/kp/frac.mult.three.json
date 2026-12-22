@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cancel across all three factors",
-    "section": "The method",
+    "label": "Cancelar entre os três fatores",
+    "section": "O método",
     "subgoals": [
-      "Write every factor as a numerator over a denominator",
-      "Cancel any factor shared across the product",
-      "Multiply the reduced parts"
+      "Escrever cada fator como um numerador sobre um denominador",
+      "Cancelar qualquer fator comum ao produto",
+      "Multiplicar as partes reduzidas"
     ]
   },
   {
-    "label": "Two thirds times nine tenths times five sixths",
-    "section": "A worked product",
+    "label": "Dois terços vezes nove décimos vezes cinco sextos",
+    "section": "Um produto resolvido",
     "subgoals": [
-      "Cancel before multiplying",
-      "Multiply the remaining parts",
-      "Reduce the result"
+      "Cancelar antes de multiplicar",
+      "Multiplicar as partes restantes",
+      "Reduzir o resultado"
     ]
   },
   {
-    "label": "Divide back by two factors",
-    "section": "Checking the result",
+    "label": "Dividir de volta por dois fatores",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Divide the product by the last factor",
-      "Divide again by the middle factor",
-      "Recover the first factor"
+      "Dividir o produto pelo último fator",
+      "Dividir novamente pelo fator do meio",
+      "Recuperar o primeiro fator"
     ]
   }
 ]

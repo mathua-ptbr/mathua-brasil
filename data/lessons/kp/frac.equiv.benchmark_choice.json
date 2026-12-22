@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compare each fraction with a landmark",
-    "section": "The rule",
+    "label": "Compare cada fração com uma referência",
+    "section": "A regra",
     "subgoals": [
-      "Choose zero, one half or one",
-      "Place each fraction against the landmark",
-      "Compare the distances from it"
+      "Escolha zero, um meio ou um",
+      "Posicione cada fração em relação à referência",
+      "Compare as distâncias até ela"
     ]
   },
   {
-    "label": "Five ninths against six elevenths",
-    "section": "A worked example",
+    "label": "Cinco nonos contra seis onze avos",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Check that both exceed one half",
-      "Compute each distance above one half",
-      "Decide which fraction is larger"
+      "Verifique que ambas ultrapassam um meio",
+      "Calcule cada distância acima de um meio",
+      "Decida qual fração é maior"
     ]
   },
   {
-    "label": "One subtraction and one cross product",
-    "section": "Checking the result",
+    "label": "Uma subtração e um produto cruzado",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Subtract the fractions over a common denominator",
-      "Confirm the sign of the difference",
-      "Cross multiply to confirm the order"
+      "Subtraia as frações com um denominador comum",
+      "Confirme o sinal da diferença",
+      "Faça a multiplicação cruzada para confirmar a ordem"
     ]
   }
 ]

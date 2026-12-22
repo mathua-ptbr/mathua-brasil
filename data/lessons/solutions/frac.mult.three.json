@@ -1,19 +1,19 @@
 {
   "concept": "frac.mult.three",
-  "setup": "Three fractions are multiplied.",
+  "setup": "Três frações são multiplicadas.",
   "steps": [
     {
       "fact": "a",
-      "say": "The factors are [[a]]/[[b]], [[c]]/[[d]] and [[e]]/[[f]]."
+      "say": "Os fatores são [[a]]/[[b]], [[c]]/[[d]] e [[e]]/[[f]]."
     },
     {
       "fact": "",
-      "say": "Multiplication of fractions multiplies the numerators together and the denominators together."
+      "say": "A multiplicação de frações multiplica os numeradores entre si e os denominadores entre si."
     },
     {
       "fact": "",
-      "say": "Shared factors between any numerator and any denominator can be cancelled before the final product is written."
+      "say": "Fatores comuns entre qualquer numerador e qualquer denominador podem ser cancelados antes de escrever o produto final."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

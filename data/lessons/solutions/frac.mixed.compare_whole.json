@@ -1,19 +1,19 @@
 {
   "concept": "frac.mixed.compare_whole",
-  "setup": "Two mixed numbers are compared.",
+  "setup": "Dois números mistos são comparados.",
   "steps": [
     {
       "fact": "w1",
-      "say": "The first mixed number has whole part [[w1]] and the second has whole part [[w2]]."
+      "say": "O primeiro número misto tem parte inteira [[w1]] e o segundo tem parte inteira [[w2]]."
     },
     {
       "fact": "",
-      "say": "Comparing the whole parts first settles most cases, because a larger whole part makes a larger number."
+      "say": "Comparar primeiro as partes inteiras resolve a maioria dos casos, porque uma parte inteira maior torna o número maior."
     },
     {
       "fact": "",
-      "say": "When the whole parts are equal the fractional parts decide, and cross multiplication compares them exactly."
+      "say": "Quando as partes inteiras são iguais, as partes fracionárias decidem, e a multiplicação cruzada as compara com exatidão."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

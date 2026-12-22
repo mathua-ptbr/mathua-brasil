@@ -1,17 +1,17 @@
-# Multiplying a fraction by a decimal
+# Multiplicando uma fração por um decimal
 
-A fraction and a decimal multiply once both are written in one form. The fraction route is exact and the decimal route is convenient when the fraction terminates.
+Uma fração e um decimal se multiplicam quando ambos são escritos em uma única forma. A rota da fração é exata e a rota do decimal é conveniente quando a fração é decimal finita.
 
-## The method
+## O método
 
-Convert the decimal to a fraction by writing it over a power of ten and reducing or convert the fraction to a decimal by dividing. Multiply in the chosen form. A decimal with two places becomes a fraction over 100, so 0.25 is \(\frac{25}{100} = \frac{1}{4}\). A fraction that terminates as a decimal is the easier of the two routes.
+Converta o decimal em fração escrevendo-o sobre uma potência de dez e simplificando, ou converta a fração em decimal dividindo. Multiplique na forma escolhida. Um decimal com duas casas se torna uma fração sobre 100, então 0,25 é \(\frac{25}{100} = \frac{1}{4}\). Uma fração que termina como decimal é a mais fácil das duas rotas.
 
-## A worked product
+## Um produto resolvido
 
-Compute \(\frac{3}{5} \times 0.25\). The decimal is \(\frac{1}{4}\), so the product is \(\frac{3}{20}\). In decimals the same work is \(0.6 \times 0.25 = 0.15\) and \(\frac{3}{20} = 0.15\). A second case is \(0.8 \times \frac{5}{6}\), where 0.8 is \(\frac{4}{5}\) and the product is \(\frac{20}{30} = \frac{2}{3}\), about 0.6667.
+Calcule \(\frac{3}{5} \times 0,25\). O decimal é \(\frac{1}{4}\), então o produto é \(\frac{3}{20}\). Em decimais, o mesmo cálculo é \(0,6 \times 0,25 = 0,15\) e \(\frac{3}{20} = 0,15\). Um segundo caso é \(0,8 \times \frac{5}{6}\), em que 0,8 é \(\frac{4}{5}\) e o produto é \(\frac{20}{30} = \frac{2}{3}\), aproximadamente 0,6667.
 
-## Checking the result
+## Conferindo o resultado
 
-Divide the product by the decimal factor: \(0.15 \div 0.25 = 0.6\), which is \(\frac{3}{5}\). In fractions, \(\frac{3}{20} \div \frac{1}{4} = \frac{3}{20} \times 4 = \frac{12}{20} = \frac{3}{5}\). The decimal places also agree, since 0.15 has two places and the inputs have one and two.
+Divida o produto pelo fator decimal: \(0,15 \div 0,25 = 0,6\), que é \(\frac{3}{5}\). Em frações, \(\frac{3}{20} \div \frac{1}{4} = \frac{3}{20} \times 4 = \frac{12}{20} = \frac{3}{5}\). As casas decimais também conferem, pois 0,15 tem duas casas e os fatores têm uma e duas.
 
-One form for both factors is the method and the division check restores the other factor.
+Uma forma para ambos os fatores é o método, e a verificação por divisão restaura o outro fator.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The same-numerator rule",
-    "section": "The same-numerator rule",
+    "label": "A regra do mesmo numerador",
+    "section": "A regra do mesmo numerador",
     "subgoals": [
-      "State the relation for comparing fractions with the same numerator",
-      "Identify the quantities in the the same-numerator rule step",
-      "Carry out the the same-numerator rule computation"
+      "Enunciar a relação para comparar frações com o mesmo numerador",
+      "Identificar as quantidades na etapa da regra do mesmo numerador",
+      "Realizar o cálculo da regra do mesmo numerador"
     ]
   },
   {
-    "label": "The larger denominator",
-    "section": "The larger denominator",
+    "label": "O maior denominador",
+    "section": "O denominador maior",
     "subgoals": [
-      "State the relation for comparing fractions with the same numerator",
-      "Identify the quantities in the the larger denominator step",
-      "Carry out the the larger denominator computation"
+      "Enunciar a relação para comparar frações com o mesmo numerador",
+      "Identificar as quantidades na etapa do maior denominador",
+      "Realizar o cálculo do maior denominador"
     ]
   },
   {
-    "label": "Comparing with one",
-    "section": "Comparing with one",
+    "label": "Comparar com um",
+    "section": "Comparando com um",
     "subgoals": [
-      "State the relation for comparing fractions with the same numerator",
-      "Identify the quantities in the comparing with one step",
-      "Carry out the comparing with one computation"
+      "Enunciar a relação para comparar frações com o mesmo numerador",
+      "Identificar as quantidades na etapa de comparar com um",
+      "Realizar o cálculo de comparar com um"
     ]
   }
 ]

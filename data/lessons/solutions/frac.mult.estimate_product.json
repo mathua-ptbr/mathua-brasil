@@ -1,19 +1,19 @@
 {
   "concept": "frac.mult.estimate_product",
-  "setup": "Two fractions are multiplied and the product is estimated.",
+  "setup": "Duas frações são multiplicadas e o produto é estimado.",
   "steps": [
     {
       "fact": "a",
-      "say": "The factors are [[a]]/[[b]] and [[c]]/[[d]]."
+      "say": "Os fatores são [[a]]/[[b]] e [[c]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "Each factor lies between 0 and 1, so the product is smaller than either factor."
+      "say": "Cada fator está entre 0 e 1, então o produto é menor que qualquer um dos fatores."
     },
     {
       "fact": "",
-      "say": "Rounding the factors to nearby benchmarks places the product against 0, 1/2 or 1."
+      "say": "Arredondando os fatores para frações de referência próximas, o produto fica próximo de 0, 1/2 ou 1."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

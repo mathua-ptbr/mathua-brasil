@@ -1,29 +1,29 @@
 [
   {
-    "label": "Add the difference to the subtrahend",
-    "section": "The method",
+    "label": "Some a diferença ao subtraendo",
+    "section": "O método",
     "subgoals": [
-      "Name the unknown minuend",
-      "Add the difference to the known subtrahend",
-      "Reduce the sum"
+      "Nomeie o minuendo desconhecido",
+      "Some a diferença ao subtraendo conhecido",
+      "Reduza a soma"
     ]
   },
   {
-    "label": "An unknown minus three sevenths",
-    "section": "A worked difference",
+    "label": "Um desconhecido menos três sétimos",
+    "section": "Uma diferença resolvida",
     "subgoals": [
-      "Add the difference to the subtrahend",
-      "Write the result over sevenths",
-      "Repeat with unlike denominators"
+      "Some a diferença ao subtraendo",
+      "Escreva o resultado sobre sétimos",
+      "Repita com denominadores diferentes"
     ]
   },
   {
-    "label": "Subtract the subtrahend",
-    "section": "Checking the result",
+    "label": "Subtraia o subtraendo",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Subtract the known term from the found value",
-      "Confirm the stated difference",
-      "Check with decimal values"
+      "Subtraia o termo conhecido do valor encontrado",
+      "Confirme a diferença indicada",
+      "Verifique com valores decimais"
     ]
   }
 ]

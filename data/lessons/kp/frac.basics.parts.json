@@ -1,29 +1,29 @@
 [
   {
-    "label": "Meaning of fractions",
+    "label": "Significado das frações",
     "section": "Understand the Meaning of Fractions",
     "subgoals": [
-      "Identify the numerator and the denominator",
-      "Describe what each part names",
-      "Relate the denominator to equal parts"
+      "Identificar o numerador e o denominador",
+      "Descrever o que cada parte nomeia",
+      "Relacionar o denominador a partes iguais"
     ]
   },
   {
-    "label": "Improper fractions and mixed numbers",
+    "label": "Frações impróprias e números mistos",
     "section": "Model Improper Fractions and Mixed Numbers",
     "subgoals": [
-      "Recognize an improper fraction",
-      "Model parts beyond a whole",
-      "Name the parts correctly"
+      "Reconhecer uma fração imprópria",
+      "Representar partes além de um inteiro",
+      "Nomear as partes corretamente"
     ]
   },
   {
-    "label": "Property of one",
+    "label": "Propriedade do um",
     "section": "Property of One",
     "subgoals": [
-      "Recognize a fraction equal to one",
-      "Explain why the parts equal the whole",
-      "Use the property to simplify"
+      "Reconhecer uma fração igual a um",
+      "Explicar por que as partes equivalem ao inteiro",
+      "Usar a propriedade para simplificar"
     ]
   }
 ]

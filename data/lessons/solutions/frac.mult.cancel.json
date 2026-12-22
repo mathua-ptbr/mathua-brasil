@@ -1,15 +1,15 @@
 {
   "concept": "frac.mult.cancel",
-  "setup": "You are multiplying two fractions where a numerator and a denominator share a factor.",
+  "setup": "Você está multiplicando duas frações em que um numerador e um denominador compartilham um fator.",
   "steps": [
     {
       "fact": "out_num",
-      "say": "Cancelling a common factor from a numerator and a denominator before multiplying keeps the numbers small and gives the same product as multiplying first."
+      "say": "Cancelar um fator comum de um numerador e de um denominador antes de multiplicar mantém os números pequenos e dá o mesmo produto que multiplicar primeiro."
     },
     {
       "fact": "out_den",
-      "say": "After cancelling, the product is \\(\\frac{[[out_num]]}{[[out_den]]}\\). Cancelling afterwards would reach the same fraction, so the choice is about how large the intermediate numbers get."
+      "say": "Após cancelar, o produto é \\(\\frac{[[out_num]]}{[[out_den]]}\\). Cancelar depois chegaria à mesma fração, então a escolha está em quão grandes ficam os números intermediários."
     }
   ],
-  "answer": "So the product is \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
+  "answer": "Portanto, o produto é \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
 }

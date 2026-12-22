@@ -1,17 +1,17 @@
-# Measurement division with fractions
+# Divisão por medida com frações
 
-Measurement division asks how many groups of a stated size fit into a total. The divisor names the size of one group and the quotient counts the groups.
+A divisão por medida pergunta quantos grupos de um tamanho declarado cabem em um total. O divisor indica o tamanho de um grupo e o quociente conta os grupos.
 
-## The method
+## O método
 
-Divide the total by the group size: a total \(T\) with groups of size \(\frac{c}{d}\) gives \(T \div \frac{c}{d}\) groups. The divisor must be nonzero, so the group size cannot be zero. A remainder smaller than one group may appear when the total is not an exact multiple. Groups of \(\frac{1}{3}\) in 2 give \(2 \div \frac{1}{3} = 6\).
+Divida o total pelo tamanho do grupo: um total \(T\) com grupos de tamanho \(\frac{c}{d}\) dá \(T \div \frac{c}{d}\) grupos. O divisor deve ser diferente de zero, então o tamanho do grupo não pode ser zero. Pode aparecer um resto menor que um grupo quando o total não é um múltiplo exato. Grupos de \(\frac{1}{3}\) em 2 dão \(2 \div \frac{1}{3} = 6\).
 
-## A worked quotient
+## Um quociente resolvido
 
-How many quarters fit into \(2\frac{1}{2}\)? The total is \(\frac{5}{2}\) and dividing by \(\frac{1}{4}\) gives \(\frac{5}{2} \times 4 = 10\). So ten quarters fill two and a half. A whole number case is \(3 \div \frac{1}{2} = 6\), the count of halves in 3.
+Quantos quartos cabem em \(2\frac{1}{2}\)? O total é \(\frac{5}{2}\) e dividir por \(\frac{1}{4}\) dá \(\frac{5}{2} \times 4 = 10\). Assim, dez quartos preenchem dois e meio. Um caso com número inteiro é \(3 \div \frac{1}{2} = 6\), a contagem de metades em 3.
 
-## Checking the result
+## Conferindo o resultado
 
-Multiply the count by the group size: \(10 \times \frac{1}{4} = \frac{10}{4} = \frac{5}{2}\), which is the original total. The whole number case checks as \(6 \times \frac{1}{2} = 3\). A quotient that is not a whole number means the total holds that many full groups plus part of another, which is still a legitimate answer.
+Multiplique a contagem pelo tamanho do grupo: \(10 \times \frac{1}{4} = \frac{10}{4} = \frac{5}{2}\), que é o total original. O caso com número inteiro se confere como \(6 \times \frac{1}{2} = 3\). Um quociente que não é um número inteiro significa que o total contém essa quantidade de grupos completos mais parte de outro, o que ainda é uma resposta legítima.
 
-Measurement division answers how many groups and multiplication by the group size rebuilds the total.
+A divisão por medida responde quantos grupos há, e a multiplicação pelo tamanho do grupo reconstrói o total.

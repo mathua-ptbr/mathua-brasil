@@ -1,17 +1,17 @@
-# Multiplying three fractions
+# Multiplicando três frações
 
-A product of three fractions multiplies all three numerators and all three denominators. Cancelling across the whole product first keeps the arithmetic small.
+O produto de três frações multiplica todos os três numeradores e todos os três denominadores. Cancelar ao longo de todo o produto primeiro mantém a aritmética pequena.
 
-## The method
+## O método
 
-Write the product as one fraction with a numerator product over a denominator product. Any numerator may cancel against any denominator, because multiplication is commutative. Multiply what remains and reduce. Each cancel removes a common factor from one numerator and one denominator, which leaves the value unchanged. The order of the three factors does not change the result and the product is smaller than any factor below 1.
+Escreva o produto como uma única fração com um produto de numeradores sobre um produto de denominadores. Qualquer numerador pode cancelar com qualquer denominador, porque a multiplicação é comutativa. Multiplique o que resta e reduza. Cada cancelamento remove um fator comum de um numerador e de um denominador, o que deixa o valor inalterado. A ordem dos três fatores não altera o resultado e o produto é menor que qualquer fator abaixo de 1.
 
-## A worked product
+## Um produto resolvido
 
-Compute \(\frac{2}{3} \times \frac{9}{10} \times \frac{5}{6}\). The numerator product is 90 and the denominator product is 180, giving \(\frac{1}{2}\). Cancelling first is shorter: 9 against 3 leaves 3, 2 against 10 leaves 5 and 5 against 5 leaves 1, so the product is \(\frac{1}{2}\). Multiplying in pairs gives \(\frac{3}{5}\) and then \(\frac{15}{30} = \frac{1}{2}\).
+Calcule \(\frac{2}{3} \times \frac{9}{10} \times \frac{5}{6}\). O produto dos numeradores é 90 e o produto dos denominadores é 180, o que dá \(\frac{1}{2}\). Cancelar primeiro é mais curto: 9 com 3 deixa 3, 2 com 10 deixa 5 e 5 com 5 deixa 1, então o produto é \(\frac{1}{2}\). Multiplicar em pares dá \(\frac{3}{5}\) e depois \(\frac{15}{30} = \frac{1}{2}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Divide the product by the last factor: \(\frac{1}{2} \div \frac{5}{6} = \frac{1}{2} \times \frac{6}{5} = \frac{3}{5}\). Divide again by the middle factor: \(\frac{3}{5} \div \frac{9}{10} = \frac{3}{5} \times \frac{10}{9} = \frac{30}{45} = \frac{2}{3}\), which is the first factor.
+Divida o produto pelo último fator: \(\frac{1}{2} \div \frac{5}{6} = \frac{1}{2} \times \frac{6}{5} = \frac{3}{5}\). Divida novamente pelo fator do meio: \(\frac{3}{5} \div \frac{9}{10} = \frac{3}{5} \times \frac{10}{9} = \frac{30}{45} = \frac{2}{3}\), que é o primeiro fator.
 
-Cancelling across a product is one application of the same rule, used several times.
+Cancelar ao longo de um produto é uma aplicação da mesma regra, usada várias vezes.

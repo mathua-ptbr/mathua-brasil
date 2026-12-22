@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subtract the known addend",
-    "section": "The method",
+    "label": "Subtraia a parcela conhecida",
+    "section": "O método",
     "subgoals": [
-      "Name the unknown addend",
-      "Subtract the known addend from the total",
-      "Reduce the difference"
+      "Nomeie a parcela desconhecida",
+      "Subtraia a parcela conhecida do total",
+      "Reduza a diferença"
     ]
   },
   {
-    "label": "An unknown plus three eighths",
-    "section": "A worked sum",
+    "label": "Um desconhecido mais três oitavos",
+    "section": "Uma soma resolvida",
     "subgoals": [
-      "Write the total over eighths",
-      "Subtract the known numerator",
-      "Reduce the result"
+      "Escreva o total sobre oitavos",
+      "Subtraia o numerador conhecido",
+      "Reduza o resultado"
     ]
   },
   {
-    "label": "Add the parts back",
-    "section": "Checking the result",
+    "label": "Some as partes de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Add the found addend to the known one",
-      "Confirm the original total",
-      "Check with a second denominator"
+      "Some a parcela encontrada à conhecida",
+      "Confirme o total original",
+      "Verifique com um segundo denominador"
     ]
   }
 ]

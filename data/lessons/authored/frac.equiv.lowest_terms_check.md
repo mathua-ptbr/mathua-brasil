@@ -1,17 +1,17 @@
-# Recognising a fraction in lowest terms
+# Reconhecendo uma fração na forma irredutível
 
-A fraction is in lowest terms when its numerator and denominator share no factor greater than 1. The condition is about the two numbers, not about how large the fraction looks.
+Uma fração está na forma irredutível quando seu numerador e seu denominador não compartilham nenhum fator maior que 1. A condição diz respeito aos dois números, não ao tamanho aparente da fração.
 
-## The rule
+## A regra
 
-For positive whole numbers \(a\) and \(b\), the fraction \(\frac{a}{b}\) is in lowest terms exactly when the greatest common factor of \(a\) and \(b\) is 1. Such a pair is called coprime. For example \(\frac{7}{8}\) is in lowest terms, while \(\frac{6}{8}\) is not because both parts are divisible by 2.
+Para números inteiros positivos \(a\) e \(b\), a fração \(\frac{a}{b}\) está na forma irredutível exatamente quando o máximo divisor comum de \(a\) e \(b\) é 1. Esse par é chamado de coprimo. Por exemplo, \(\frac{7}{8}\) está na forma irredutível, enquanto \(\frac{6}{8}\) não está, porque ambas as partes são divisíveis por 2.
 
-## A worked example
+## Um exemplo resolvido
 
-Take \(\frac{35}{40}\). Both parts divide by 5, giving \(\frac{7}{8}\) and 7 and 8 share no factor, so the reduced form is in lowest terms. Now take \(\frac{15}{28}\): the numerator has factors 3 and 5, the denominator has factors 2 and 7 and no factor is shared, so the fraction was already in lowest terms. Finally \(\frac{21}{27}\) divides by 3 and becomes \(\frac{7}{9}\), which is reduced.
+Considere \(\frac{35}{40}\). Ambas as partes se dividem por 5, resultando em \(\frac{7}{8}\), e 7 e 8 não compartilham nenhum fator, então a forma reduzida está na forma irredutível. Agora considere \(\frac{15}{28}\): o numerador tem fatores 3 e 5, o denominador tem fatores 2 e 7 e nenhum fator é compartilhado, então a fração já estava na forma irredutível. Por fim, \(\frac{21}{27}\) se divide por 3 e se torna \(\frac{7}{9}\), que está reduzida.
 
-## Checking the result
+## Verificando o resultado
 
-To test a pair, try the primes up to the square root of the smaller number. For 15 and 28 the square root of 15 is below 4, so testing 2 and 3 is enough and neither divides both. For a reduced fraction, cross multiplication against the original confirms the value is preserved: \(35 \times 8 = 280\) and \(40 \times 7 = 280\).
+Para testar um par, experimente os primos até a raiz quadrada do menor número. Para 15 e 28, a raiz quadrada de 15 é menor que 4, então testar 2 e 3 é suficiente e nenhum deles divide ambos. Para uma fração reduzida, a multiplicação cruzada em relação à original confirma que o valor é preservado: \(35 \times 8 = 280\) e \(40 \times 7 = 280\).
 
-Lowest terms is a statement about shared factors and one division by the greatest one settles it.
+A forma irredutível é uma afirmação sobre fatores compartilhados, e uma divisão pelo maior deles resolve a questão.

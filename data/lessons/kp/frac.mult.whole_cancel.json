@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply the numerator and cancel early",
-    "section": "The method",
+    "label": "Multiplique o numerador e cancele antecipadamente",
+    "section": "O método",
     "subgoals": [
-      "Write the whole number as a numerator",
-      "Cancel a common factor with the denominator",
-      "Multiply what remains"
+      "Escreva o número inteiro como numerador",
+      "Cancele um fator comum com o denominador",
+      "Multiplique o que resta"
     ]
   },
   {
-    "label": "Four times three eighths",
-    "section": "A worked product",
+    "label": "Quatro vezes três oitavos",
+    "section": "Um produto resolvido",
     "subgoals": [
-      "Cancel four against eight",
-      "Multiply the reduced parts",
-      "Write the answer as a mixed number"
+      "Cancele quatro com oito",
+      "Multiplique as partes reduzidas",
+      "Escreva a resposta como número misto"
     ]
   },
   {
-    "label": "Repeated addition and division",
-    "section": "Checking the result",
+    "label": "Adição repetida e divisão",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Add the fraction four times",
-      "Divide the product by four",
-      "Compare both checks"
+      "Some a fração quatro vezes",
+      "Divida o produto por quatro",
+      "Compare as duas verificações"
     ]
   }
 ]

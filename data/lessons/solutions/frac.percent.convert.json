@@ -1,19 +1,19 @@
 {
   "concept": "frac.percent.convert",
-  "setup": "This instance for Fractions and percentages publishes [[a]], [[b]].",
+  "setup": "Esta instância de Frações e porcentagens publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Fractions and percentages. The requested value is [[answer]]."
+      "say": "Aplique a relação para Frações e porcentagens. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

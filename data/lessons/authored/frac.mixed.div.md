@@ -1,17 +1,17 @@
-# Dividing mixed numbers
+# Dividindo números mistos
 
-## Converting first
+## Convertendo primeiro
 
-Dividing a mixed number by a fraction starts by turning the mixed number into an improper fraction: the whole number times the denominator plus the numerator, over the denominator. For two and a half that is five halves.
+Dividir um número misto por uma fração começa transformando o número misto em uma fração imprópria: o número inteiro vezes o denominador mais o numerador, sobre o denominador. Para dois e meio, isso dá cinco meios.
 
-The conversion is the step that turns a mixed number into the form the division rules are written for, and skipping it is the usual error.
+A conversão é o passo que coloca o número misto na forma para a qual as regras da divisão foram escritas, e pulá-la é o erro mais comum.
 
-## Multiplying by the reciprocal
+## Multiplicando pelo inverso
 
-Once both numbers are fractions, dividing means multiplying by the reciprocal. The mixed number's conversion and the reciprocal are two steps, and they can be done in either order, but both are needed.
+Uma vez que ambos os números são frações, dividir significa multiplicar pelo inverso. A conversão do número misto e o inverso são dois passos, e podem ser feitos em qualquer ordem, mas ambos são necessários.
 
-The answer is a fraction, and it can be converted back to a mixed number if that is the form the problem is in. Keeping it as a fraction is usually safer, since converting back introduces another chance for an arithmetic slip.
+A resposta é uma fração, e ela pode ser convertida de volta para um número misto se for essa a forma pedida no problema. Mantê-la como fração costuma ser mais seguro, já que converter de volta introduz mais uma chance de erro aritmético.
 
-## Checking the size
+## Conferindo o tamanho
 
-Dividing by a fraction smaller than one makes the result larger, and the reciprocal is larger than one. So a mixed number divided by a proper fraction must exceed the mixed number, and an answer smaller than it means the reciprocal was not applied.
+Dividir por uma fração menor que um torna o resultado maior, e o inverso é maior que um. Então um número misto dividido por uma fração própria deve ser maior que o número misto, e uma resposta menor que ele significa que o inverso não foi aplicado.

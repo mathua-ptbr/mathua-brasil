@@ -1,29 +1,29 @@
 [
   {
-    "label": "Whole parts first",
-    "section": "Whole parts first",
+    "label": "Partes inteiras primeiro",
+    "section": "Partes inteiras primeiro",
     "subgoals": [
-      "State the relation used in whole parts first",
-      "Identify the quantities in the whole parts first step",
-      "Carry out the whole parts first computation"
+      "Enunciar a relação usada em partes inteiras primeiro",
+      "Identificar as quantidades na etapa de partes inteiras primeiro",
+      "Realizar o cálculo de partes inteiras primeiro"
     ]
   },
   {
-    "label": "Cross multiplication",
-    "section": "Cross multiplication",
+    "label": "Multiplicação cruzada",
+    "section": "Multiplicação cruzada",
     "subgoals": [
-      "State the relation used in cross multiplication",
-      "Identify the quantities in the cross multiplication step",
-      "Carry out the cross multiplication computation"
+      "Enunciar a relação usada na multiplicação cruzada",
+      "Identificar as quantidades na etapa de multiplicação cruzada",
+      "Realizar o cálculo de multiplicação cruzada"
     ]
   },
   {
-    "label": "Benchmark comparison",
-    "section": "Benchmark comparison",
+    "label": "Comparação com fração de referência",
+    "section": "Comparação por referência",
     "subgoals": [
-      "State the relation used in benchmark comparison",
-      "Identify the quantities in the benchmark comparison step",
-      "Carry out the benchmark comparison computation"
+      "Enunciar a relação usada na comparação com fração de referência",
+      "Identificar as quantidades na etapa de comparação com fração de referência",
+      "Realizar o cálculo de comparação com fração de referência"
     ]
   }
 ]

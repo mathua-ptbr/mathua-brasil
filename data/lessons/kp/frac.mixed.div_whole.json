@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convert then divide",
-    "section": "The method",
+    "label": "Converter e depois dividir",
+    "section": "O método",
     "subgoals": [
-      "Write the mixed number as an improper fraction",
-      "Divide by the whole number",
-      "Return to mixed form if needed"
+      "Escrever o número misto como fração imprópria",
+      "Dividir pelo número inteiro",
+      "Voltar à forma mista se necessário"
     ]
   },
   {
-    "label": "Two and a half divided by five",
-    "section": "A worked example",
+    "label": "Dois e meio dividido por cinco",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Convert two and a half to halves",
-      "Multiply by one fifth",
-      "State the size of one share"
+      "Converter dois e meio em meios",
+      "Multiplicar por um quinto",
+      "Indicar o tamanho de uma parte"
     ]
   },
   {
-    "label": "Multiply by the whole number",
-    "section": "Checking the result",
+    "label": "Multiplicar pelo número inteiro",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Multiply the quotient by five",
-      "Confirm the mixed number",
-      "Check a second mixed number"
+      "Multiplicar o quociente por cinco",
+      "Confirmar o número misto",
+      "Verificar um segundo número misto"
     ]
   }
 ]

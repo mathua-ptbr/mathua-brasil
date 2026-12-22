@@ -1,19 +1,19 @@
 {
   "concept": "frac.div.missing_factor",
-  "setup": "This instance for Division as a missing factor publishes [[a]], [[b]].",
+  "setup": "Esta instância de Divisão como fator faltante publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Division as a missing factor. The requested value is [[answer]]."
+      "say": "Aplique a relação de Divisão como fator faltante. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

@@ -1,15 +1,15 @@
 {
   "concept": "frac.compare.cross",
-  "setup": "You are comparing two fractions by cross-multiplication.",
+  "setup": "Você está comparando duas frações por multiplicação cruzada.",
   "steps": [
     {
       "fact": "left",
-      "say": "Cross-multiplying puts both fractions over a common denominator without writing it out: the first numerator times the second denominator gives \\([[left]]\\)."
+      "say": "A multiplicação cruzada coloca as duas frações sobre um denominador comum sem escrevê-lo: o numerador da primeira vezes o denominador da segunda dá \\([[left]]\\)."
     },
     {
       "fact": "difference",
-      "say": "The second product gives \\([[right]]\\), and the difference \\([[difference]]\\) has the same sign as the difference of the fractions themselves. A positive difference means the first fraction is larger."
+      "say": "O segundo produto dá \\([[right]]\\), e a diferença \\([[difference]]\\) tem o mesmo sinal que a diferença das próprias frações. Uma diferença positiva significa que a primeira fração é maior."
     }
   ],
-  "answer": "So the difference is \\([[difference]]\\)."
+  "answer": "Então a diferença é \\([[difference]]\\)."
 }

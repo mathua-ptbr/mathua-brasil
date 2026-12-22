@@ -1,17 +1,17 @@
-# Density of fractions on the number line
+# Densidade das frações na reta numérica
 
-The fractions are dense on the number line: between any two different fractions lies another fraction. Density is the reason no smallest positive fraction exists.
+As frações são densas na reta numérica: entre quaisquer duas frações diferentes existe outra fração. A densidade é a razão pela qual não existe a menor fração positiva.
 
-## The definition
+## A definição
 
-Take two fractions \(\frac{a}{b}\) and \(\frac{c}{d}\) with \(\frac{a}{b} < \frac{c}{d}\) and positive denominators. Their average, written as \(\frac{1}{2}(\frac{a}{b} + \frac{c}{d})\), is again a fraction. It is larger than the left endpoint because the endpoints differ and it is smaller than the right endpoint for the same reason. Repeating the construction gives a new fraction each time, so any gap holds infinitely many fractions.
+Tome duas frações \(\frac{a}{b}\) e \(\frac{c}{d}\) com \(\frac{a}{b} < \frac{c}{d}\) e denominadores positivos. A média delas, escrita como \(\frac{1}{2}(\frac{a}{b} + \frac{c}{d})\), é novamente uma fração. Ela é maior que o extremo esquerdo porque os extremos são diferentes, e é menor que o extremo direito pela mesma razão. Repetir a construção fornece uma nova fração a cada vez, de modo que qualquer intervalo contém infinitas frações.
 
-## An example
+## Um exemplo
 
-Between \(\frac{1}{4}\) and \(\frac{1}{2}\) the midpoint is \(\frac{1}{2}(\frac{1}{4} + \frac{1}{2}) = \frac{3}{8}\). The three values in order are \(\frac{1}{4}\), \(\frac{3}{8}\) and \(\frac{1}{2}\). Averaging again puts \(\frac{5}{16}\) between \(\frac{1}{4}\) and \(\frac{3}{8}\). No fraction with denominator 4 sits strictly between \(\frac{1}{4}\) and \(\frac{1}{2}\), yet \(\frac{3}{8}\) does, so density belongs to the fractions and not to one chosen denominator.
+Entre \(\frac{1}{4}\) e \(\frac{1}{2}\), o ponto médio é \(\frac{1}{2}(\frac{1}{4} + \frac{1}{2}) = \frac{3}{8}\). Os três valores, em ordem, são \(\frac{1}{4}\), \(\frac{3}{8}\) e \(\frac{1}{2}\). Calculando a média novamente, obtém-se \(\frac{5}{16}\) entre \(\frac{1}{4}\) e \(\frac{3}{8}\). Nenhuma fração com denominador 4 fica estritamente entre \(\frac{1}{4}\) e \(\frac{1}{2}\), mas \(\frac{3}{8}\) fica, então a densidade pertence às frações e não a um denominador escolhido.
 
-## Why it matters
+## Por que isso importa
 
-Density explains why a ruler marked every \(\frac{1}{8}\) inch still leaves room for lengths in between. It also explains why the next fraction after \(\frac{1}{2}\) has no answer, unlike the whole numbers, where 3 is followed by 4. Rounding to a fixed grid therefore always discards information.
+A densidade explica por que uma régua marcada a cada \(\frac{1}{8}\) de centímetro ainda deixa espaço para comprimentos intermediários. Também explica por que a próxima fração depois de \(\frac{1}{2}\) não tem resposta, ao contrário dos números inteiros, em que o 3 é seguido pelo 4. Arredondar para uma grade fixa, portanto, sempre descarta informação.
 
-Because no fraction is smallest, every measurement is an approximation to a chosen precision.
+Como nenhuma fração é a menor, toda medição é uma aproximação para uma precisão escolhida.

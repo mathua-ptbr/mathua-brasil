@@ -1,19 +1,19 @@
 {
   "concept": "frac.equiv.missing_number",
-  "setup": "One number in a pair of equivalent fractions is missing.",
+  "setup": "Um número em um par de frações equivalentes está faltando.",
   "steps": [
     {
       "fact": "a",
-      "say": "The known fraction is [[a]]/[[b]]."
+      "say": "A fração conhecida é [[a]]/[[b]]."
     },
     {
       "fact": "k",
-      "say": "The parts were scaled by [[k]]: both the numerator and the denominator are multiplied by that same factor."
+      "say": "As partes foram multiplicadas por [[k]]: tanto o numerador quanto o denominador são multiplicados por esse mesmo fator."
     },
     {
       "fact": "",
-      "say": "An equivalent fraction has the same value, so the scaling factor is what links the known numbers to the missing one."
+      "say": "Uma fração equivalente tem o mesmo valor, então o fator de escala é o que liga os números conhecidos ao número que falta."
     }
   ],
-  "answer": "So the missing number is [[answer]]."
+  "answer": "Portanto, o número que falta é [[answer]]."
 }

@@ -1,17 +1,17 @@
-# Simplifying with the greatest common factor
+# Simplificando com o máximo divisor comum
 
-A fraction is simplified by dividing its numerator and denominator by their greatest common factor. The value does not change and the result is in lowest terms in one step.
+Uma fração é simplificada dividindo seu numerador e seu denominador pelo máximo divisor comum entre eles. O valor não muda e o resultado já fica na forma irredutível em uma única etapa.
 
-## The rule
+## A regra
 
-For positive whole numbers \(a\) and \(b\), let \(g\) be the greatest common factor of \(a\) and \(b\). Then \(\frac{a}{b} = \frac{a \div g}{b \div g}\). Dividing both parts by the same nonzero number keeps the quotient and choosing the largest common factor leaves no common factor in the result. For 18 and 24 the factor 6 gives \(\frac{3}{4}\).
+Para números inteiros positivos \(a\) e \(b\), seja \(g\) o máximo divisor comum de \(a\) e \(b\). Então \(\frac{a}{b} = \frac{a \div g}{b \div g}\). Dividir as duas partes pelo mesmo número diferente de zero mantém o quociente, e escolher o maior fator comum não deixa nenhum fator comum no resultado. Para 18 e 24, o fator 6 dá \(\frac{3}{4}\).
 
-## A worked example
+## Um exemplo resolvido
 
-Simplify \(\frac{18}{24}\). The factors of 18 include 1, 2, 3, 6, 9 and 18, while those of 24 include 1, 2, 3, 4, 6, 8, 12 and 24. The largest shared value is 6, so divide both parts by 6 and obtain \(\frac{3}{4}\). A larger case is \(\frac{84}{126}\), where the greatest common factor is 42 and the result is \(\frac{2}{3}\). The same answer arrives in two steps through \(\frac{42}{63}\) and then \(\frac{14}{21}\).
+Simplifique \(\frac{18}{24}\). Os divisores de 18 incluem 1, 2, 3, 6, 9 e 18, enquanto os de 24 incluem 1, 2, 3, 4, 6, 8, 12 e 24. O maior valor em comum é 6, então divida as duas partes por 6 e obtenha \(\frac{3}{4}\). Um caso maior é \(\frac{84}{126}\), em que o máximo divisor comum é 42 e o resultado é \(\frac{2}{3}\). A mesma resposta chega em duas etapas por meio de \(\frac{42}{63}\) e depois \(\frac{14}{21}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Cross multiply the simplified fraction against the original: \(18 \times 4 = 72\) and \(24 \times 3 = 72\), so the value is unchanged. Then confirm that the new numerator and denominator share no factor above 1, which holds for 3 and 4. One step suffices because every common factor divides the greatest one, so nothing is left to remove.
+Faça a multiplicação cruzada da fração simplificada com a original: \(18 \times 4 = 72\) e \(24 \times 3 = 72\), então o valor não mudou. Em seguida, confirme que o novo numerador e o novo denominador não compartilham nenhum fator maior que 1, o que vale para 3 e 4. Uma etapa basta porque todo fator comum divide o maior deles, então não sobra nada para remover.
 
-The greatest common factor is the largest single move toward lowest terms.
+O máximo divisor comum é o maior passo único em direção à forma irredutível.

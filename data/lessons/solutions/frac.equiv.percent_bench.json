@@ -1,19 +1,19 @@
 {
   "concept": "frac.equiv.percent_bench",
-  "setup": "The question connects a fraction with a percent.",
+  "setup": "A questão relaciona uma fração com uma porcentagem.",
   "steps": [
     {
       "fact": "",
-      "say": "A percent is a count out of 100, so a fraction becomes a percent by scaling it to a denominator of 100."
+      "say": "Uma porcentagem é uma contagem em cada 100, então uma fração se torna uma porcentagem ao escalá-la para um denominador 100."
     },
     {
       "fact": "",
-      "say": "Multiplying by 100 after dividing the numerator by the denominator gives the same result."
+      "say": "Multiplicar por 100 depois de dividir o numerador pelo denominador dá o mesmo resultado."
     },
     {
       "fact": "",
-      "say": "A percent written as a fraction is that number over 100, reduced by any common factor."
+      "say": "Uma porcentagem escrita como fração é esse número sobre 100, reduzido por qualquer fator comum."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Então o valor pedido é [[answer]]."
 }

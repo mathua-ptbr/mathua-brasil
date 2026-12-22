@@ -1,19 +1,19 @@
 {
   "concept": "frac.order.three",
-  "setup": "This instance for Ordering three fractions publishes [[a1]], [[b1]].",
+  "setup": "Esta instância para Ordenar três frações publica [[a1]], [[b1]].",
   "steps": [
     {
       "fact": "a1",
-      "say": "Read [[a1]] from the generated instance."
+      "say": "Leia [[a1]] da instância gerada."
     },
     {
       "fact": "b1",
-      "say": "Read [[b1]] from the generated instance."
+      "say": "Leia [[b1]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Ordering three fractions. The requested value is [[answer]]."
+      "say": "Aplique a relação para Ordenar três frações. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

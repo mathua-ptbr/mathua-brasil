@@ -1,19 +1,19 @@
 {
   "concept": "frac.mult.area_model",
-  "setup": "This instance for Multiplying fractions with an area model publishes [[a]], [[b]].",
+  "setup": "Esta instância de Multiplicação de frações com modelo de área publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Multiplying fractions with an area model. The requested value is [[answer]]."
+      "say": "Aplique a relação para Multiplicação de frações com modelo de área. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

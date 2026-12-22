@@ -1,27 +1,27 @@
 {
   "concept": "frac.mixed.add_carry",
-  "setup": "Add the mixed numbers [[w1]] [[a]]/[[b]] and [[w2]] [[c]]/[[d]].",
+  "setup": "Some os números mistos [[w1]] [[a]]/[[b]] e [[w2]] [[c]]/[[d]].",
   "steps": [
     {
       "fact": "l",
-      "say": "The common denominator is [[l]]."
+      "say": "O denominador comum é [[l]]."
     },
     {
       "fact": "frac_num",
-      "say": "The fractional numerators combine to [[frac_num]] over [[l]]."
+      "say": "Os numeradores das frações se combinam em [[frac_num]] sobre [[l]]."
     },
     {
       "fact": "carry",
-      "say": "The carry is [[carry]] because the fraction sum reaches or passes one whole."
+      "say": "O reagrupamento é [[carry]] porque a soma das frações atinge ou ultrapassa um inteiro."
     },
     {
       "fact": "whole",
-      "say": "The whole-number part becomes [[whole]]."
+      "say": "A parte inteira se torna [[whole]]."
     },
     {
       "fact": "rem",
-      "say": "The remaining numerator is [[rem]]."
+      "say": "O numerador restante é [[rem]]."
     }
   ],
-  "answer": "The sum is [[whole]] and [[rem]]/[[l]]."
+  "answer": "A soma é [[whole]] e [[rem]]/[[l]]."
 }

@@ -1,19 +1,19 @@
 {
   "concept": "frac.sub.negative_result",
-  "setup": "The first fraction is smaller than the second, so the subtraction crosses zero.",
+  "setup": "A primeira fração é menor que a segunda, então a subtração atravessa o zero.",
   "steps": [
     {
       "fact": "a",
-      "say": "The first fraction is [[a]]/[[b]] and the second is [[c]]/[[d]]."
+      "say": "A primeira fração é [[a]]/[[b]] e a segunda é [[c]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "Over a common denominator the two numerators can be compared directly, and the first is the smaller."
+      "say": "Com um denominador comum, os dois numeradores podem ser comparados diretamente, e o primeiro é o menor."
     },
     {
       "fact": "",
-      "say": "Subtracting the larger from the smaller gives a negative signed numerator, whose magnitude is the size of the gap."
+      "say": "Subtrair o maior do menor resulta em um numerador de sinal negativo, cujo módulo é o tamanho da diferença."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

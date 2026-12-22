@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sharing a Fraction",
+    "label": "Dividindo uma fração",
     "section": "Sharing a Fraction",
     "subgoals": [
-      "Explain sharing a fraction",
-      "Work an example of sharing a fraction",
-      "Multiply the quotient by the whole number"
+      "Explicar a divisão de uma fração",
+      "Resolver um exemplo de divisão de uma fração",
+      "Multiplicar o quociente pelo número inteiro"
     ]
   },
   {
-    "label": "Using the Reciprocal",
+    "label": "Usando o inverso",
     "section": "Using the Reciprocal",
     "subgoals": [
-      "Explain using the reciprocal",
-      "Work an example of using the reciprocal",
-      "Multiply the quotient by the whole number"
+      "Explicar o uso do inverso",
+      "Resolver um exemplo de uso do inverso",
+      "Multiplicar o quociente pelo número inteiro"
     ]
   },
   {
-    "label": "Checking the Size",
+    "label": "Verificando o tamanho",
     "section": "Checking the Size",
     "subgoals": [
-      "Explain checking the size",
-      "Work an example of checking the size",
-      "Multiply the quotient by the whole number"
+      "Explicar a verificação do tamanho",
+      "Resolver um exemplo de verificação do tamanho",
+      "Multiplicar o quociente pelo número inteiro"
     ]
   }
 ]

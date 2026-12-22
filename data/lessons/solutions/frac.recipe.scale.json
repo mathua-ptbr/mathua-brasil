@@ -1,15 +1,15 @@
 {
   "concept": "frac.recipe.scale",
-  "setup": "A recipe needs a fractional amount of an ingredient for one number of servings, and you are asked for the amount at a different number.",
+  "setup": "Uma receita precisa de uma quantidade fracionária de um ingrediente para um certo número de porções, e pede-se a quantidade para um número diferente de porções.",
   "steps": [
     {
       "fact": "out_num",
-      "say": "Find the amount for one serving first by dividing, then multiply by the servings wanted. Scaling a recipe is a multiplication by the ratio of the two serving counts."
+      "say": "Encontre primeiro a quantidade para uma porção dividindo, depois multiplique pelo número de porções desejado. Ajustar a escala de uma receita é uma multiplicação pela razão entre as duas quantidades de porções."
     },
     {
       "fact": "out_den",
-      "say": "The result is \\(\\frac{[[out_num]]}{[[out_den]]}\\) of a unit. Keeping the units in the answer is what makes it usable in a kitchen rather than only arithmetic."
+      "say": "O resultado é \\(\\frac{[[out_num]]}{[[out_den]]}\\) de uma unidade. Manter as unidades na resposta é o que a torna utilizável em uma cozinha, e não apenas aritmética."
     }
   ],
-  "answer": "So the amount needed is \\(\\frac{[[out_num]]}{[[out_den]]}\\) of a unit."
+  "answer": "Portanto, a quantidade necessária é \\(\\frac{[[out_num]]}{[[out_den]]}\\) de uma unidade."
 }

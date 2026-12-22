@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finding the smallest common multiple",
-    "section": "Finding the smallest common multiple",
+    "label": "Encontrando o menor múltiplo comum",
+    "section": "Encontrando o menor múltiplo comum",
     "subgoals": [
-      "Define the least common denominator",
-      "Compute one",
-      "See why the smallest is easier"
+      "Definir o menor denominador comum",
+      "Calcular um",
+      "Ver por que o menor é mais fácil"
     ]
   },
   {
-    "label": "Multiplying is not the same as least",
-    "section": "Multiplying is not the same as least",
+    "label": "Multiplicar não é o mesmo que o menor",
+    "section": "Multiplicar não é o mesmo que o menor",
     "subgoals": [
-      "Multiply the denominators",
-      "Compare with the least",
-      "Say why using the product is wasteful but not wrong"
+      "Multiplicar os denominadores",
+      "Comparar com o menor",
+      "Dizer por que usar o produto é desperdício, mas não está errado"
     ]
   },
   {
-    "label": "Why it matters for adding",
-    "section": "Why it matters for adding",
+    "label": "Por que isso importa para a adição",
+    "section": "Por que isso importa para a adição",
     "subgoals": [
-      "Connect it to fraction addition",
-      "Use a dividing denominator",
-      "Avoid unnecessary factoring"
+      "Conectar com a adição de frações",
+      "Usar um denominador divisor",
+      "Evitar fatoração desnecessária"
     ]
   }
 ]

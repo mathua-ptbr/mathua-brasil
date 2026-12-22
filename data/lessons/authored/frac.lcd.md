@@ -1,19 +1,19 @@
-# The least common denominator
+# O menor denominador comum
 
-## Finding the smallest common multiple
+## Encontrando o menor múltiplo comum
 
-The least common denominator of two fractions is the least common multiple of their denominators. For denominators of 4 and 6 it is 12, since 12 is the first number both divide.
+O menor denominador comum de duas frações é o menor múltiplo comum de seus denominadores. Para os denominadores 4 e 6, ele é 12, pois 12 é o primeiro número pelo qual ambos são divisíveis.
 
-Any common multiple works for the addition, but the smallest keeps the numerators small and the reducing short.
+Qualquer múltiplo comum serve para a adição, mas o menor mantém os numeradores pequenos e a simplificação curta.
 
-## Multiplying is not the same as least
+## Multiplicar não é o mesmo que o menor
 
-Multiplying the two denominators always gives a common multiple, since each denominator divides its own product with the other. It is rarely the least one: for 4 and 6 the product is 24 and the least is 12.
+Multiplicar os dois denominadores sempre dá um múltiplo comum, pois cada denominador divide o seu próprio produto com o outro. Raramente é o menor: para 4 e 6, o produto é 24 e o menor é 12.
 
-Using the product is not wrong, only wasteful, and the answer reduces to the same fraction either way. Knowing the difference is what lets a learner choose the faster route on larger numbers.
+Usar o produto não está errado, apenas é desperdício, e a resposta se reduz à mesma fração de qualquer forma. Saber a diferença é o que permite ao estudante escolher o caminho mais rápido em números maiores.
 
-## Why it matters for adding
+## Por que isso importa para a adição
 
-Adding fractions requires a common denominator, and finding the least one is the step that decides how much work the rest is. That is why the least common multiple is introduced beside fraction addition rather than as a number-theory fact on its own.
+Somar frações exige um denominador comum, e encontrar o menor é o passo que decide quanto trabalho o restante dará. É por isso que o menor múltiplo comum é introduzido junto à adição de frações, e não como um fato de teoria dos números isolado.
 
-When one denominator divides the other, the larger is already the least common denominator, and that case is worth recognising before doing any factoring.
+Quando um denominador divide o outro, o maior já é o menor denominador comum, e vale reconhecer esse caso antes de fazer qualquer fatoração.

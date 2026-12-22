@@ -1,15 +1,15 @@
 {
   "concept": "frac.concept.unit_meaning",
-  "setup": "A unit fraction is one equal part of a whole.",
+  "setup": "Uma fração unitária é uma parte igual de um inteiro.",
   "steps": [
     {
       "fact": "n",
-      "say": "The denominator [[n]] says the whole is split into [[n]] equal parts."
+      "say": "O denominador [[n]] indica que o inteiro foi dividido em [[n]] partes iguais."
     },
     {
       "fact": "n",
-      "say": "One part is 1/[[n]] of the whole, so counting parts and counting wholes are two views of the same split."
+      "say": "Uma parte é 1/[[n]] do inteiro, então contar partes e contar inteiros são duas formas de ver a mesma divisão."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

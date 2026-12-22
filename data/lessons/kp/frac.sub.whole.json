@@ -1,29 +1,29 @@
 [
   {
-    "label": "Writing the whole as a fraction",
-    "section": "Writing the whole as a fraction",
+    "label": "Escrevendo o inteiro como fração",
+    "section": "Escrevendo o inteiro como fração",
     "subgoals": [
-      "Write a whole number over any denominator",
-      "Choose the matching denominator",
-      "Convert before subtracting"
+      "Escrever um número inteiro sobre qualquer denominador",
+      "Escolher o denominador correspondente",
+      "Converter antes de subtrair"
     ]
   },
   {
-    "label": "Over a common denominator",
-    "section": "Over a common denominator",
+    "label": "Sobre um denominador comum",
+    "section": "Sobre um denominador comum",
     "subgoals": [
-      "Subtract the numerators",
-      "Say where the larger numerator comes from",
-      "Reduce the result"
+      "Subtrair os numeradores",
+      "Dizer de onde vem o numerador maior",
+      "Reduzir o resultado"
     ]
   },
   {
-    "label": "Checking the answer",
-    "section": "Checking the answer",
+    "label": "Conferindo a resposta",
+    "section": "Conferindo a resposta",
     "subgoals": [
-      "Predict the size",
-      "Reject a negative answer",
-      "Catch a wrong conversion"
+      "Prever o tamanho",
+      "Rejeitar uma resposta negativa",
+      "Detectar uma conversão errada"
     ]
   }
 ]

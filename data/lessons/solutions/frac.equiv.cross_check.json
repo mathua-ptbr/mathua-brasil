@@ -1,19 +1,19 @@
 {
   "concept": "frac.equiv.cross_check",
-  "setup": "The question checks whether two fractions name the same number.",
+  "setup": "A questão verifica se duas frações representam o mesmo número.",
   "steps": [
     {
       "fact": "a",
-      "say": "The first fraction runs from the numerator [[a]] over the denominator [[b]]."
+      "say": "A primeira fração vai do numerador [[a]] sobre o denominador [[b]]."
     },
     {
       "fact": "c",
-      "say": "The second fraction carries the numerator [[c]]."
+      "say": "A segunda fração tem o numerador [[c]]."
     },
     {
       "fact": "",
-      "say": "Cross multiplying pairs the numerator of one fraction with the denominator of the other. If the two products agree, the fractions are equivalent."
+      "say": "A multiplicação cruzada combina o numerador de uma fração com o denominador da outra. Se os dois produtos forem iguais, as frações são equivalentes."
     }
   ],
-  "answer": "The value the question asks for is [[answer]]."
+  "answer": "O valor que a questão pede é [[answer]]."
 }

@@ -1,17 +1,17 @@
-# Adding a fraction and a decimal
+# Somando uma fração e um decimal
 
-A fraction and a decimal can be added once both are written in the same form. Either form works and the choice depends on whether the fraction terminates as a decimal.
+Uma fração e um decimal podem ser somados quando ambos estiverem escritos na mesma forma. Qualquer uma das formas funciona, e a escolha depende de a fração ter representação decimal finita.
 
-## The method
+## O método
 
-If the fraction has a denominator whose only prime factors are 2 and 5, convert it to a decimal and add. Otherwise convert the decimal to a fraction by writing it over a power of ten, then add over a common denominator and reduce. A decimal with two places is a fraction over 100, so the conversion is immediate. Never add a numerator to a decimal digit directly.
+Se a fração tem um denominador cujos únicos fatores primos são 2 e 5, converta-a em decimal e some. Caso contrário, converta o decimal em fração escrevendo-o sobre uma potência de dez, depois some sobre um denominador comum e simplifique. Um decimal com duas casas é uma fração sobre 100, então a conversão é imediata. Nunca some um numerador diretamente a um algarismo decimal.
 
-## A worked sum
+## Uma soma resolvida
 
-Add \(\frac{3}{4}\) and 0.4. The fraction is 0.75, so the decimal route gives \(0.75 + 0.4 = 1.15\). The fraction route writes 0.4 as \(\frac{4}{10} = \frac{2}{5}\), then \(\frac{3}{4} + \frac{2}{5} = \frac{15}{20} + \frac{8}{20} = \frac{23}{20}\). Both routes agree because \(\frac{23}{20} = 1.15\).
+Some \(\frac{3}{4}\) e 0,4. A fração é 0,75, então o caminho decimal dá \(0,75 + 0,4 = 1,15\). O caminho da fração escreve 0,4 como \(\frac{4}{10} = \frac{2}{5}\), depois \(\frac{3}{4} + \frac{2}{5} = \frac{15}{20} + \frac{8}{20} = \frac{23}{20}\). Os dois caminhos concordam porque \(\frac{23}{20} = 1,15\).
 
-## Checking the result
+## Conferindo o resultado
 
-Subtract 0.4 from the total: \(1.15 - 0.4 = 0.75\), which is \(\frac{3}{4}\). In fraction form, \(\frac{23}{20} - \frac{2}{5} = \frac{23}{20} - \frac{8}{20} = \frac{15}{20} = \frac{3}{4}\). The check also confirms the decimal places, since 1.15 has two places and 0.4 has one.
+Subtraia 0,4 do total: \(1,15 - 0,4 = 0,75\), que é \(\frac{3}{4}\). Na forma de fração, \(\frac{23}{20} - \frac{2}{5} = \frac{23}{20} - \frac{8}{20} = \frac{15}{20} = \frac{3}{4}\). A conferência também confirma as casas decimais, pois 1,15 tem duas casas e 0,4 tem uma.
 
-One form for both terms is the whole method and the two routes must meet.
+Uma única forma para os dois termos é o método inteiro, e os dois caminhos devem coincidir.

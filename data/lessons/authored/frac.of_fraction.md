@@ -1,19 +1,19 @@
-# A fraction of a fraction
+# Uma fração de uma fração
 
-## Multiplying twice
+## Multiplicando duas vezes
 
-A fraction of a fraction is a multiplication: half of three quarters is one half times three quarters, which is three eighths. The word "of" means multiply here for the same reason it does with whole numbers.
+Uma fração de uma fração é uma multiplicação: metade de três quartos é um meio vezes três quartos, que é três oitavos. A palavra "de" significa multiplicar aqui pela mesma razão que significa com números inteiros.
 
-The answer is smaller than either fraction, and that is the check worth making. A fraction of a fraction takes part of a part, so it cannot exceed what it started from.
+A resposta é menor que qualquer uma das frações, e essa é a verificação que vale a pena fazer. Uma fração de uma fração toma parte de uma parte, então não pode exceder aquilo de que partiu.
 
-## Why the denominators multiply
+## Por que os denominadores se multiplicam
 
-Splitting each quarter in half produces eighths, so the denominators multiply. The numerators multiply for the same reason applied to the parts being taken, which is why the rule is symmetric in the two fractions.
+Dividir cada quarto ao meio produz oitavos, então os denominadores se multiplicam. Os numeradores se multiplicam pela mesma razão aplicada às partes que estão sendo tomadas, e é por isso que a regra é simétrica nas duas frações.
 
-Reading the calculation as splitting and taking is what makes the rule memorable rather than arbitrary.
+Ler o cálculo como dividir e tomar é o que torna a regra memorável em vez de arbitrária.
 
-## Where it appears
+## Onde isso aparece
 
-Scaling a recipe does this twice: taking three quarters of a quantity and then half of that is a fraction of a fraction, and the answer is the product. The same computation appears whenever a proportion is applied to a proportion, which is why the operation is worth having fluently.
+Ajustar uma receita faz isso duas vezes: tomar três quartos de uma quantidade e depois metade disso é uma fração de uma fração, e a resposta é o produto. O mesmo cálculo aparece sempre que uma proporção é aplicada a uma proporção, e é por isso que vale a pena dominar essa operação com fluência.
 
-The result is also the reason probabilities multiply when both events must happen, since taking a fraction of a fraction and taking a fraction of a population are the same arithmetic.
+O resultado também é a razão pela qual as probabilidades se multiplicam quando ambos os eventos devem acontecer, já que tomar uma fração de uma fração e tomar uma fração de uma população são a mesma aritmética.

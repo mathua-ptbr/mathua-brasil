@@ -1,19 +1,19 @@
 {
   "concept": "frac.add.same_numerator",
-  "setup": "Two fractions with the same numerator are added.",
+  "setup": "Duas frações com o mesmo numerador são somadas.",
   "steps": [
     {
       "fact": "a",
-      "say": "Both fractions take the same numerator [[a]], over the denominators [[b]] and [[d]]."
+      "say": "As duas frações têm o mesmo numerador [[a]], sobre os denominadores [[b]] e [[d]]."
     },
     {
       "fact": "",
-      "say": "A common denominator is a multiple of both denominators, so each fraction is rewritten with its numerator scaled by the same factor as its denominator."
+      "say": "Um denominador comum é um múltiplo de ambos os denominadores, então cada fração é reescrita com seu numerador multiplicado pelo mesmo fator que o denominador."
     },
     {
       "fact": "",
-      "say": "Once the denominators match, the scaled numerators are added."
+      "say": "Quando os denominadores ficam iguais, os numeradores ajustados são somados."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

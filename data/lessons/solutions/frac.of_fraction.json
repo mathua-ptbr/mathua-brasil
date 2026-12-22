@@ -1,15 +1,15 @@
 {
   "concept": "frac.of_fraction",
-  "setup": "You are taking a fraction of another fraction.",
+  "setup": "Você está calculando uma fração de outra fração.",
   "steps": [
     {
       "fact": "out_num",
-      "say": "The word of means multiply, so the two fractions are multiplied: the numerators together and the denominators together."
+      "say": "A palavra \"de\" significa multiplicar, então as duas frações são multiplicadas: os numeradores entre si e os denominadores entre si."
     },
     {
       "fact": "out_den",
-      "say": "The product reduces to \\(\\frac{[[out_num]]}{[[out_den]]}\\). The answer is smaller than either fraction, which is the check worth making: a fraction of a fraction is less than both."
+      "say": "O produto se reduz a \\(\\frac{[[out_num]]}{[[out_den]]}\\). A resposta é menor que qualquer uma das frações, o que é a verificação que vale a pena fazer: uma fração de uma fração é menor que ambas."
     }
   ],
-  "answer": "So the answer is \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
+  "answer": "Portanto, a resposta é \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Round each mixed number",
-    "section": "The method",
+    "label": "Arredonde cada número misto",
+    "section": "O método",
     "subgoals": [
-      "Round the fraction part to zero, one half or one",
-      "Carry the rounding into the whole part",
-      "Compute with the rounded values"
+      "Arredonde a parte fracionária para zero, um meio ou um",
+      "Leve o arredondamento para a parte inteira",
+      "Calcule com os valores arredondados"
     ]
   },
   {
-    "label": "A sum and a difference",
-    "section": "A worked example",
+    "label": "Uma soma e uma diferença",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Estimate four and seven eighths plus two and one sixth",
-      "Estimate seven and nine tenths minus three and one fifth",
-      "Compare each estimate with its exact value"
+      "Estime quatro e sete oitavos mais dois e um sexto",
+      "Estime sete e nove décimos menos três e um quinto",
+      "Compare cada estimativa com seu valor exato"
     ]
   },
   {
-    "label": "Bound the exact value",
-    "section": "Checking the result",
+    "label": "Delimite o valor exato",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Compute the exact sum in twenty fourths",
-      "Check the estimate against the exact value",
-      "Confirm the size of the error"
+      "Calcule a soma exata em vinte e quatro avos",
+      "Verifique a estimativa em relação ao valor exato",
+      "Confirme o tamanho do erro"
     ]
   }
 ]

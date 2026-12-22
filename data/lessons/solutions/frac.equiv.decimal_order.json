@@ -1,19 +1,19 @@
 {
   "concept": "frac.equiv.decimal_order",
-  "setup": "Three values are written as tenths so that they can be ordered.",
+  "setup": "Três valores são escritos como décimos para que possam ser ordenados.",
   "steps": [
     {
       "fact": "a",
-      "say": "The numerators are [[a]], [[b]] and [[c]], all over the same denominator of 10."
+      "say": "Os numeradores são [[a]], [[b]] e [[c]], todos sobre o mesmo denominador 10."
     },
     {
       "fact": "",
-      "say": "With a shared denominator the size of a tenth is fixed, so the numerators decide the order."
+      "say": "Com um denominador comum, o tamanho de um décimo é fixo, então os numeradores decidem a ordem."
     },
     {
       "fact": "",
-      "say": "A decimal written to one place is the same as that many tenths, so it takes its place on the same scale."
+      "say": "Um decimal escrito com uma casa é o mesmo que essa quantidade de décimos, então ele ocupa seu lugar na mesma escala."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

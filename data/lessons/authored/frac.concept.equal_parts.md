@@ -1,17 +1,17 @@
-# Equal parts of a whole
+# Partes iguais de um inteiro
 
-A fraction counts equal parts of one whole. The parts must have equal size, not merely equal number or the count does not describe the whole.
+Uma fração conta partes iguais de um inteiro. As partes devem ter tamanho igual, não apenas número igual, ou a contagem não descreve o inteiro.
 
-## The definition
+## A definição
 
-To write \(\frac{a}{b}\), split the whole into \(b\) parts of equal measure. Each part is the unit fraction \(\frac{1}{b}\) and \(a\) copies of it give \(\frac{a}{b}\). The whole itself is \(\frac{b}{b}\), which equals 1.
+Para escrever \(\frac{a}{b}\), divida o inteiro em \(b\) partes de medida igual. Cada parte é a fração unitária \(\frac{1}{b}\) e \(a\) cópias dela dão \(\frac{a}{b}\). O inteiro em si é \(\frac{b}{b}\), que é igual a 1.
 
-## An example
+## Um exemplo
 
-Take a rectangle 12 cm wide and 5 cm high, with area 60 cm squared. Four vertical strips of width 3 cm each have area 15 cm squared and three of them cover 45 cm squared. Since \(45/60 = \frac{3}{4}\), the shaded region is three quarters of the rectangle. Cutting the same rectangle into pieces 1 cm, 2 cm, 4 cm and 5 cm wide gives four pieces of unequal area and no piece is a quarter, even though there are four of them.
+Considere um retângulo de 12 cm de largura e 5 cm de altura, com área de 60 cm quadrados. Quatro faixas verticais de 3 cm de largura cada uma têm área de 15 cm quadrados e três delas cobrem 45 cm quadrados. Como \(45/60 = \frac{3}{4}\), a região sombreada é três quartos do retângulo. Cortar o mesmo retângulo em pedaços de 1 cm, 2 cm, 4 cm e 5 cm de largura dá quatro pedaços de áreas desiguais e nenhum pedaço é um quarto, mesmo havendo quatro deles.
 
-## Why it matters
+## Por que isso importa
 
-Area models, number line intervals and fair sharing all depend on equal parts. On a number line the interval from 0 to 1 must be divided into equal lengths or the tick marks do not represent unit fractions. In sharing, each recipient must receive the same amount, which is the same requirement stated with objects.
+Modelos de área, intervalos na reta numérica e divisão justa dependem todos de partes iguais. Em uma reta numérica, o intervalo de 0 a 1 deve ser dividido em comprimentos iguais, ou as marcas não representam frações unitárias. Na divisão, cada destinatário deve receber a mesma quantidade, que é o mesmo requisito expresso com objetos.
 
-Equal parts are what make a denominator a count of equal shares.
+Partes iguais são o que fazem de um denominador uma contagem de partes iguais.

@@ -1,15 +1,15 @@
 {
   "concept": "frac.concept.proper_improper",
-  "setup": "The question is about the form of a fraction.",
+  "setup": "A questão trata da forma de uma fração.",
   "steps": [
     {
       "fact": "",
-      "say": "A proper fraction has a numerator smaller than its denominator, so its value is less than 1."
+      "say": "Uma fração própria tem numerador menor que o denominador, então seu valor é menor que 1."
     },
     {
       "fact": "",
-      "say": "An improper fraction has a numerator at least as large as its denominator, and dividing the numerator by the denominator gives its whole part."
+      "say": "Uma fração imprópria tem numerador pelo menos igual ao denominador, e dividir o numerador pelo denominador fornece sua parte inteira."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

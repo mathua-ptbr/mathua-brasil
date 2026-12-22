@@ -1,29 +1,29 @@
 [
   {
-    "label": "Model equivalent fractions",
+    "label": "Modelar frações equivalentes",
     "section": "Model Equivalent Fractions",
     "subgoals": [
-      "Recognize a fraction in higher terms",
-      "Find the common factor",
-      "Reduce to lowest terms"
+      "Reconhecer uma fração em termos maiores",
+      "Encontrar o fator comum",
+      "Reduzir à forma irredutível"
     ]
   },
   {
-    "label": "Find equivalent fractions",
+    "label": "Encontrar frações equivalentes",
     "section": "Find Equivalent Fractions",
     "subgoals": [
-      "Divide numerator and denominator by a common factor",
-      "Keep the value unchanged",
-      "Repeat until lowest terms"
+      "Dividir numerador e denominador por um fator comum",
+      "Manter o valor inalterado",
+      "Repetir até a forma irredutível"
     ]
   },
   {
-    "label": "Equivalent fractions property",
+    "label": "Propriedade das frações equivalentes",
     "section": "Equivalent Fractions Property",
     "subgoals": [
-      "State the property in words",
-      "Apply it in reverse to simplify",
-      "Verify the simplified value"
+      "Enunciar a propriedade em palavras",
+      "Aplicá-la inversamente para simplificar",
+      "Verificar o valor simplificado"
     ]
   }
 ]

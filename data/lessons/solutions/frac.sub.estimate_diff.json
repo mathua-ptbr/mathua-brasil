@@ -1,19 +1,19 @@
 {
   "concept": "frac.sub.estimate_diff",
-  "setup": "Two fractions are subtracted and the difference is estimated.",
+  "setup": "Duas frações são subtraídas e a diferença é estimada.",
   "steps": [
     {
       "fact": "a",
-      "say": "The fractions are [[a]]/[[b]] and [[c]]/[[d]]."
+      "say": "As frações são [[a]]/[[b]] e [[c]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "Each fraction sits between two whole numbers, so rounding both before subtracting gives a difference close to the exact one."
+      "say": "Cada fração fica entre dois números inteiros, então arredondar ambas antes de subtrair dá uma diferença próxima da exata."
     },
     {
       "fact": "",
-      "say": "The absolute difference is the distance between them, with no sign attached."
+      "say": "A diferença absoluta é a distância entre elas, sem sinal associado."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

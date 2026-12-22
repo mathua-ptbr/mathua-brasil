@@ -1,29 +1,29 @@
 [
   {
-    "label": "Any whole number over one",
-    "section": "The definition",
+    "label": "Qualquer número inteiro sobre um",
+    "section": "A definição",
     "subgoals": [
-      "Write a whole number with denominator one",
-      "Multiply numerator and denominator by the same number",
-      "Keep the value unchanged"
+      "Escrever um número inteiro com denominador um",
+      "Multiplicar numerador e denominador pelo mesmo número",
+      "Manter o valor inalterado"
     ]
   },
   {
-    "label": "Five with denominator three",
-    "section": "An example",
+    "label": "Cinco com denominador três",
+    "section": "Um exemplo",
     "subgoals": [
-      "Convert five to fifteenths",
-      "Subtract four thirds from it",
-      "Convert the result back to a mixed number"
+      "Converter cinco em quinze avos",
+      "Subtrair quatro terços dele",
+      "Converter o resultado de volta para um número misto"
     ]
   },
   {
-    "label": "One denominator for a sum",
-    "section": "Why it matters",
+    "label": "Um denominador para uma soma",
+    "section": "Por que isso importa",
     "subgoals": [
-      "Rewrite a whole number for a common denominator",
-      "Place whole numbers and fractions on one line",
-      "See whole numbers as a subset of the rationals"
+      "Reescrever um número inteiro para um denominador comum",
+      "Colocar números inteiros e frações em uma mesma reta",
+      "Ver os números inteiros como um subconjunto dos racionais"
     ]
   }
 ]

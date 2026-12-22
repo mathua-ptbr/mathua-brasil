@@ -1,19 +1,19 @@
-# Scaling a recipe
+# Escalando uma receita
 
-## Amount per serving
+## Quantidade por porção
 
-A recipe gives an amount for a number of servings, so the amount for one serving is that amount divided by the serving count. That division is the step that makes the recipe scalable at all.
+Uma receita fornece uma quantidade para um número de porções, então a quantidade para uma porção é essa quantidade dividida pelo número de porções. Essa divisão é o passo que torna a receita escalável.
 
-From there any number of servings is a multiplication, and the two steps together are one proportion.
+A partir daí, qualquer número de porções é uma multiplicação, e os dois passos juntos formam uma proporção.
 
-## Multiplying back up
+## Multiplicando de volta
 
-To serve a different number, multiply the per-serving amount by the new count. The arithmetic is a fraction multiplication and the result usually reduces.
+Para servir um número diferente, multiplique a quantidade por porção pelo novo número. A aritmética é uma multiplicação de frações e o resultado geralmente se reduz.
 
-Reading the whole calculation as "find one, then find many" is what keeps the two steps in the right order and prevents the common mistake of multiplying by the wrong ratio.
+Ler todo o cálculo como "encontre um, depois encontre muitos" é o que mantém os dois passos na ordem correta e evita o erro comum de multiplicar pela razão errada.
 
-## Keeping the units
+## Mantendo as unidades
 
-The answer is an amount of an ingredient, so it carries the same unit as the recipe gave. Keeping the unit attached is what makes the answer checkable in a kitchen, and it catches the error of scaling in the wrong direction: more servings must need more of the ingredient, never less.
+A resposta é uma quantidade de um ingrediente, então ela carrega a mesma unidade que a receita forneceu. Manter a unidade anexada é o que torna a resposta verificável em uma cozinha, e isso detecta o erro de escalar na direção errada: mais porções devem precisar de mais do ingrediente, nunca menos.
 
-A quick check against the original amount catches the rest.
+Uma verificação rápida em relação à quantidade original detecta o resto.

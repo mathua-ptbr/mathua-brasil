@@ -1,15 +1,15 @@
 {
   "concept": "frac.concept.zero_denominator",
-  "setup": "The question turns on when a fraction is undefined.",
+  "setup": "A questão gira em torno de quando uma fração é indefinida.",
   "steps": [
     {
       "fact": "",
-      "say": "A fraction is a division, and division by zero has no value, so a denominator of zero makes the expression undefined."
+      "say": "Uma fração é uma divisão, e a divisão por zero não tem valor, então um denominador igual a zero torna a expressão indefinida."
     },
     {
       "fact": "",
-      "say": "To find where a denominator vanishes, set that denominator equal to zero and solve for the variable."
+      "say": "Para encontrar onde um denominador se anula, iguale esse denominador a zero e resolva para a variável."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

@@ -1,15 +1,15 @@
 {
   "concept": "frac.how_many",
-  "setup": "You are counting how many copies of \\(\\frac{[[in_num]]}{[[in_den]]}\\) fit into \\([[of]]\\).",
+  "setup": "Você está contando quantas cópias de \\(\\frac{[[in_num]]}{[[in_den]]}\\) cabem em \\([[of]]\\).",
   "steps": [
     {
       "fact": "of",
-      "say": "Counting how many times a fraction fits into a whole number is a division: \\([[of]]\\) divided by \\(\\frac{[[in_num]]}{[[in_den]]}\\)."
+      "say": "Contar quantas vezes uma fração cabe em um número inteiro é uma divisão: \\([[of]]\\) dividido por \\(\\frac{[[in_num]]}{[[in_den]]}\\)."
     },
     {
       "fact": "out_num",
-      "say": "Dividing by a fraction multiplies by its reciprocal, so the count is \\([[of]] \\times [[in_den]] / [[in_num]] = [[out_num]]\\), a whole number because the fractions line up."
+      "say": "Dividir por uma fração é multiplicar pelo seu inverso, então a contagem é \\([[of]] \\times [[in_den]] / [[in_num]] = [[out_num]]\\), um número inteiro porque as frações se alinham."
     }
   ],
-  "answer": "So the fraction fits \\([[out_num]]\\) times."
+  "answer": "Então a fração cabe \\([[out_num]]\\) vezes."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply by the reciprocal",
-    "section": "The method",
+    "label": "Multiplicar pelo inverso",
+    "section": "O método",
     "subgoals": [
-      "Identify the divisor",
-      "Invert the divisor",
-      "Multiply and reduce"
+      "Identificar o divisor",
+      "Inverter o divisor",
+      "Multiplicar e reduzir"
     ]
   },
   {
-    "label": "Three quarters divided by two fifths",
-    "section": "A worked quotient",
+    "label": "Três quartos dividido por dois quintos",
+    "section": "Um quociente resolvido",
     "subgoals": [
-      "Invert two fifths",
-      "Multiply the fractions",
-      "Write the quotient as a mixed number"
+      "Inverter dois quintos",
+      "Multiplicar as frações",
+      "Escrever o quociente como número misto"
     ]
   },
   {
-    "label": "Multiply the quotient by the divisor",
-    "section": "Checking the result",
+    "label": "Multiplicar o quociente pelo divisor",
+    "section": "Verificando o resultado",
     "subgoals": [
-      "Multiply the quotient by the divisor",
-      "Confirm the dividend returns",
-      "Repeat with a second pair"
+      "Multiplicar o quociente pelo divisor",
+      "Confirmar que o dividendo retorna",
+      "Repetir com um segundo par"
     ]
   }
 ]

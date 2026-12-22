@@ -1,29 +1,29 @@
 [
   {
-    "label": "Factor the shared numerator",
-    "section": "The method",
+    "label": "Fatore o numerador comum",
+    "section": "O método",
     "subgoals": [
-      "Note the common numerator",
-      "Add the denominators",
-      "Multiply the sum by the numerator over the product"
+      "Observe o numerador comum",
+      "Some os denominadores",
+      "Multiplique a soma pelo numerador sobre o produto"
     ]
   },
   {
-    "label": "Two thirds plus two fifths",
-    "section": "A worked sum",
+    "label": "Dois terços mais dois quintos",
+    "section": "Uma soma resolvida",
     "subgoals": [
-      "Compute the denominator product",
-      "Add the denominators",
-      "Simplify the resulting fraction"
+      "Calcule o produto dos denominadores",
+      "Some os denominadores",
+      "Simplifique a fração resultante"
     ]
   },
   {
-    "label": "Common denominator and a warning",
-    "section": "Checking the result",
+    "label": "Denominador comum e um alerta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Convert both fractions to fifteenths",
-      "Add the numerators",
-      "Show why adding denominators is wrong"
+      "Converta ambas as frações para quinze avos",
+      "Some os numeradores",
+      "Mostre por que somar os denominadores está errado"
     ]
   }
 ]

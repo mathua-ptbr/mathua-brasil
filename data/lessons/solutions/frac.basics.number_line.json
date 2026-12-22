@@ -1,15 +1,15 @@
 {
-  "setup": "A fraction between 0 and 1 is found by dividing the line from 0 to 1 into [[den]] equal gaps and counting [[num]] of them.",
+  "setup": "Uma fração entre 0 e 1 é encontrada dividindo a reta de 0 a 1 em [[den]] intervalos iguais e contando [[num]] deles.",
   "steps": [
     {
       "fact": "dec",
-      "say": "$\\frac{[[num]]}{[[den]]}$ means [[num]] of the [[den]] equal gaps, so on a 0-to-1 line it sits at [[dec]]."
+      "say": "$\\frac{[[num]]}{[[den]]}$ significa [[num]] dos [[den]] intervalos iguais, então em uma reta de 0 a 1 ela fica em [[dec]]."
     },
     {
       "fact": "den",
-      "say": "Every part is the same size, which is what makes the position a fraction of the whole rather than an approximation."
+      "say": "Cada parte tem o mesmo tamanho, e é isso que faz a posição ser uma fração do todo, e não uma aproximação."
     }
   ],
-  "answer": "So the point is [[dec]] along a number line running from 0 to 1.",
+  "answer": "Portanto, o ponto está em [[dec]] ao longo de uma reta numérica que vai de 0 a 1.",
   "concept": "frac.basics.number_line"
 }

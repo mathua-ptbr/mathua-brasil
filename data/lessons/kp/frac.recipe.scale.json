@@ -1,29 +1,29 @@
 [
   {
-    "label": "Amount per serving",
-    "section": "Amount per serving",
+    "label": "Quantidade por porção",
+    "section": "Quantidade por porção",
     "subgoals": [
-      "Divide by the serving count",
-      "See why that makes it scalable",
-      "Do the division exactly"
+      "Divida pelo número de porções",
+      "Entenda por que isso permite escalonar",
+      "Faça a divisão exata"
     ]
   },
   {
-    "label": "Multiplying back up",
-    "section": "Multiplying back up",
+    "label": "Multiplicando de volta",
+    "section": "Multiplicando de volta",
     "subgoals": [
-      "Multiply by the new count",
-      "Keep the two steps in order",
-      "Avoid the wrong ratio"
+      "Multiplique pelo novo número de porções",
+      "Mantenha as duas etapas na ordem",
+      "Evite a razão errada"
     ]
   },
   {
-    "label": "Keeping the units",
-    "section": "Keeping the units",
+    "label": "Mantendo as unidades",
+    "section": "Mantendo as unidades",
     "subgoals": [
-      "Carry the unit",
-      "Check more servings need more",
-      "Compare with the original"
+      "Carregue a unidade",
+      "Verifique se mais porções exigem mais",
+      "Compare com o original"
     ]
   }
 ]

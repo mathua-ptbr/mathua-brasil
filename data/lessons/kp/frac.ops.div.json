@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find reciprocals",
+    "label": "Encontrar inversos",
     "section": "Find Reciprocals",
     "subgoals": [
-      "Flip the numerator and denominator",
-      "Identify the reciprocal",
-      "Verify the product is 1"
+      "Inverter o numerador e o denominador",
+      "Identificar o inverso",
+      "Verificar que o produto é 1"
     ]
   },
   {
-    "label": "Reciprocal definition",
+    "label": "Definição de inverso",
     "section": "Reciprocal",
     "subgoals": [
-      "State the definition",
-      "Find reciprocals of fractions and wholes",
-      "Use the reciprocal to divide"
+      "Enunciar a definição",
+      "Encontrar inversos de frações e de números inteiros",
+      "Usar o inverso para dividir"
     ]
   },
   {
-    "label": "Divide fractions",
+    "label": "Dividir frações",
     "section": "Divide Fractions",
     "subgoals": [
-      "Keep the first fraction",
-      "Multiply by the reciprocal",
-      "Simplify the result"
+      "Manter a primeira fração",
+      "Multiplicar pelo inverso",
+      "Simplificar o resultado"
     ]
   }
 ]

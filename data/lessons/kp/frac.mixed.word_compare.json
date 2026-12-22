@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compare the quantities in one unit",
-    "section": "The method",
+    "label": "Compare as quantidades em uma mesma unidade",
+    "section": "O método",
     "subgoals": [
-      "Read both quantities in the same unit",
-      "Compare the whole parts",
-      "Compare the fractions when the wholes tie"
+      "Leia as duas quantidades na mesma unidade",
+      "Compare as partes inteiras",
+      "Compare as frações quando as partes inteiras forem iguais"
     ]
   },
   {
-    "label": "Two ropes of similar length",
-    "section": "A worked example",
+    "label": "Duas cordas de comprimento semelhante",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Compare three and two thirds with three and three quarters",
-      "Convert the fractions to twelfths",
-      "State which rope is longer and by how much"
+      "Compare três e dois terços com três e três quartos",
+      "Converta as frações para doze avos",
+      "Diga qual corda é mais longa e por quanto"
     ]
   },
   {
-    "label": "Add the difference back",
-    "section": "Checking the result",
+    "label": "Some a diferença de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Add the difference to the shorter length",
-      "Confirm the longer length",
-      "Check a second pair of lengths"
+      "Some a diferença ao comprimento menor",
+      "Confirme o comprimento maior",
+      "Verifique um segundo par de comprimentos"
     ]
   }
 ]

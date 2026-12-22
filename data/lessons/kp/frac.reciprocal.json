@@ -1,29 +1,29 @@
 [
   {
-    "label": "Turning the fraction over",
-    "section": "Turning the fraction over",
+    "label": "Invertendo a fração",
+    "section": "Virando a fração de cabeça para baixo",
     "subgoals": [
-      "Swap numerator and denominator",
-      "Define it by the product one",
-      "Give the reciprocal of a whole number"
+      "Trocar numerador e denominador",
+      "Defini-lo pelo produto um",
+      "Obter o inverso de um número inteiro"
     ]
   },
   {
-    "label": "Why division uses it",
-    "section": "Why division uses it",
+    "label": "Por que a divisão o utiliza",
+    "section": "Por que a divisão o utiliza",
     "subgoals": [
-      "Turn division into multiplication",
-      "Explain the rule from what division means",
-      "Say why the rule is worth knowing"
+      "Transformar divisão em multiplicação",
+      "Explicar a regra a partir do significado da divisão",
+      "Dizer por que vale a pena conhecer a regra"
     ]
   },
   {
-    "label": "Reciprocals of whole numbers",
-    "section": "Reciprocals of whole numbers",
+    "label": "Inversos de números inteiros",
+    "section": "Inversos de números inteiros",
     "subgoals": [
-      "Write a whole number as a fraction",
-      "Note the unit-fraction result",
-      "Say why zero has none"
+      "Escrever um número inteiro como fração",
+      "Observar o resultado da fração unitária",
+      "Dizer por que o zero não tem inverso"
     ]
   }
 ]

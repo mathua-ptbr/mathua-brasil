@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cross-multiplication",
-    "section": "Cross-multiplication",
+    "label": "Multiplicação cruzada",
+    "section": "Multiplicação cruzada",
     "subgoals": [
-      "Multiply across",
-      "Compare the two products",
-      "Say what the products are"
+      "Multiplicar em cruz",
+      "Comparar os dois produtos",
+      "Dizer quais são os produtos"
     ]
   },
   {
-    "label": "The sign tells you which is larger",
-    "section": "The sign tells you which is larger",
+    "label": "O sinal indica qual é maior",
+    "section": "O sinal indica qual é maior",
     "subgoals": [
-      "Use the difference",
-      "Read the sign",
-      "Recognise equality"
+      "Usar a diferença",
+      "Ler o sinal",
+      "Reconhecer a igualdade"
     ]
   },
   {
-    "label": "Why it works",
-    "section": "Why it works",
+    "label": "Por que funciona",
+    "section": "Por que funciona",
     "subgoals": [
-      "Multiply both sides by the denominators",
-      "Keep the direction",
-      "Check the negative case"
+      "Multiplicar ambos os lados pelos denominadores",
+      "Manter a direção",
+      "Verificar o caso negativo"
     ]
   }
 ]

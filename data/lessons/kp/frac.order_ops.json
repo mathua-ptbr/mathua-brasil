@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplication first",
-    "section": "Multiplication first",
+    "label": "Multiplicação primeiro",
+    "section": "Multiplicação primeiro",
     "subgoals": [
-      "State the order",
-      "Do the product before the sum",
-      "Say why the order matters"
+      "Enunciar a ordem",
+      "Fazer o produto antes da soma",
+      "Explicar por que a ordem importa"
     ]
   },
   {
-    "label": "Then a common denominator",
-    "section": "Then a common denominator",
+    "label": "Depois, um denominador comum",
+    "section": "Depois, um denominador comum",
     "subgoals": [
-      "Find the common denominator",
-      "Add and reduce",
-      "Keep the two steps separate"
+      "Encontrar o denominador comum",
+      "Somar e reduzir",
+      "Manter as duas etapas separadas"
     ]
   },
   {
-    "label": "What happens if you add first",
-    "section": "What happens if you add first",
+    "label": "O que acontece se você somar primeiro",
+    "section": "O que acontece se você somar primeiro",
     "subgoals": [
-      "Show the wrong answer",
-      "Use small numbers",
-      "Note the parallel with brackets"
+      "Mostrar a resposta errada",
+      "Usar números pequenos",
+      "Observar o paralelo com os parênteses"
     ]
   }
 ]

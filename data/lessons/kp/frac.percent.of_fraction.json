@@ -1,29 +1,29 @@
 [
   {
-    "label": "Percent as a fraction",
-    "section": "Percent as a fraction",
+    "label": "Porcentagem como fração",
+    "section": "Porcentagem como fração",
     "subgoals": [
-      "State the relation used in percent as a fraction",
-      "Identify the quantities in the percent as a fraction step",
-      "Carry out the percent as a fraction computation"
+      "Enunciar a relação usada em porcentagem como fração",
+      "Identificar as quantidades na etapa de porcentagem como fração",
+      "Realizar o cálculo de porcentagem como fração"
     ]
   },
   {
-    "label": "Multiplying fractions",
-    "section": "Multiplying fractions",
+    "label": "Multiplicação de frações",
+    "section": "Multiplicação de frações",
     "subgoals": [
-      "State the relation used in multiplying fractions",
-      "Identify the quantities in the multiplying fractions step",
-      "Carry out the multiplying fractions computation"
+      "Enunciar a relação usada na multiplicação de frações",
+      "Identificar as quantidades na etapa de multiplicação de frações",
+      "Realizar o cálculo de multiplicação de frações"
     ]
   },
   {
-    "label": "Comparing to one half",
-    "section": "Comparing to one half",
+    "label": "Comparação com um meio",
+    "section": "Comparação com um meio",
     "subgoals": [
-      "State the relation used in comparing to one half",
-      "Identify the quantities in the comparing to one half step",
-      "Carry out the comparing to one half computation"
+      "Enunciar a relação usada na comparação com um meio",
+      "Identificar as quantidades na etapa de comparação com um meio",
+      "Realizar o cálculo de comparação com um meio"
     ]
   }
 ]

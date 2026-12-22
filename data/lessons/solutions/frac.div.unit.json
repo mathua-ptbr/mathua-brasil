@@ -1,19 +1,19 @@
 {
   "concept": "frac.div.unit",
-  "setup": "A fraction is divided by a unit fraction.",
+  "setup": "Uma fração é dividida por uma fração unitária.",
   "steps": [
     {
       "fact": "a",
-      "say": "The dividend is [[a]]/[[b]] and the divisor has numerator 1 over [[c]]."
+      "say": "O dividendo é [[a]]/[[b]] e o divisor tem numerador 1 sobre [[c]]."
     },
     {
       "fact": "",
-      "say": "Dividing by 1/[[c]] is the same as multiplying by [[c]], so the count of parts grows."
+      "say": "Dividir por 1/[[c]] é o mesmo que multiplicar por [[c]], então a quantidade de partes aumenta."
     },
     {
       "fact": "",
-      "say": "The result is written over [[b]] and then reduced by any common factor."
+      "say": "O resultado é escrito sobre [[b]] e depois reduzido por qualquer fator comum."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

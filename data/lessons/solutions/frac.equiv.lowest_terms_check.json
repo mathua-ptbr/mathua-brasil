@@ -1,19 +1,19 @@
 {
   "concept": "frac.equiv.lowest_terms_check",
-  "setup": "The question asks about a fraction in lowest terms.",
+  "setup": "A questão pergunta sobre uma fração na forma irredutível.",
   "steps": [
     {
       "fact": "n",
-      "say": "The fraction is [[n]]/[[d]]."
+      "say": "A fração é [[n]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "A fraction is in lowest terms when the only common factor of the numerator and the denominator is 1."
+      "say": "Uma fração está na forma irredutível quando o único fator comum entre o numerador e o denominador é 1."
     },
     {
       "fact": "",
-      "say": "Any shared factor larger than 1 means the fraction can still be reduced."
+      "say": "Qualquer fator comum maior que 1 significa que a fração ainda pode ser reduzida."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

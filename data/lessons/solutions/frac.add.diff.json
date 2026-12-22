@@ -1,19 +1,19 @@
 {
-  "setup": "You are adding $\\frac{[[a_num]]}{[[a_den]]}$ and $\\frac{[[b_num]]}{[[b_den]]}$.",
+  "setup": "Você está somando $\\frac{[[a_num]]}{[[a_den]]}$ e $\\frac{[[b_num]]}{[[b_den]]}$.",
   "steps": [
     {
       "fact": "lcm",
-      "say": "The bottoms are different, so you cannot add the tops yet. Rewrite both fractions over the smallest number that both denominators divide into: LCM([[a_den]], [[b_den]]) = [[lcm]]."
+      "say": "Os denominadores são diferentes, então você ainda não pode somar os numeradores. Reescreva as duas frações sobre o menor número que ambos os denominadores dividem: MMC([[a_den]], [[b_den]]) = [[lcm]]."
     },
     {
       "fact": "a_scaled",
-      "say": "$\\frac{[[a_num]]}{[[a_den]]}$ is already over [[lcm]], and $\\frac{[[b_num]]}{[[b_den]]}$ becomes $\\frac{[[b_scaled]]}{[[lcm]]}$ — the fraction is still worth the same, just written with a bigger whole."
+      "say": "$\\frac{[[a_num]]}{[[a_den]]}$ já está sobre [[lcm]], e $\\frac{[[b_num]]}{[[b_den]]}$ se torna $\\frac{[[b_scaled]]}{[[lcm]]}$ — a fração continua valendo o mesmo, apenas escrita com um inteiro maior."
     },
     {
       "fact": "raw_num",
-      "say": "Now the bottoms match, so the tops can be added straight: [[a_scaled]] + [[b_scaled]] = [[raw_num]], out of [[raw_den]]."
+      "say": "Agora os denominadores são iguais, então os numeradores podem ser somados diretamente: [[a_scaled]] + [[b_scaled]] = [[raw_num]], de [[raw_den]]."
     }
   ],
-  "answer": "In lowest terms that is $\\frac{[[out_num]]}{[[out_den]]}$ — divide [[raw_num]] and [[raw_den]] by their common factor if they have one.",
+  "answer": "Na forma irredutível, isso é $\\frac{[[out_num]]}{[[out_den]]}$ — divida [[raw_num]] e [[raw_den]] pelo fator comum, se houver.",
   "concept": "frac.add.diff"
 }

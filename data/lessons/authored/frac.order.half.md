@@ -1,19 +1,19 @@
-# Comparing to one half
+# Comparando com um meio
 
-## Comparing without a common denominator
+## Comparando sem um denominador comum
 
-One half is the benchmark that makes comparison cheap. A fraction is greater than a half exactly when twice its numerator is greater than its denominator, so the comparison is between two whole numbers and needs no rewriting.
+Um meio é a fração de referência que torna a comparação simples. Uma fração é maior que um meio exatamente quando o dobro do seu numerador é maior que o seu denominador, então a comparação é entre dois números inteiros e não precisa de reescrita.
 
-For three quarters, twice the numerator is six and the denominator is four, so the fraction is above a half.
+Para três quartos, o dobro do numerador é seis e o denominador é quatro, então a fração está acima de um meio.
 
-## Why twice the numerator
+## Por que o dobro do numerador
 
-Comparing a fraction to one half is the same as asking whether the fraction exceeds the number with numerator one and denominator two. Cross-multiplying for that comparison leaves twice the numerator against the denominator, which is the rule.
+Comparar uma fração com um meio é o mesmo que perguntar se a fração excede o número com numerador um e denominador dois. A multiplicação cruzada para essa comparação deixa o dobro do numerador contra o denominador, que é a regra.
 
-So the benchmark is not a separate fact but the comparison rule applied to the simplest possible fraction.
+Assim, a fração de referência não é um fato separado, mas a regra de comparação aplicada à fração mais simples possível.
 
-## Choosing the benchmark
+## Escolhendo a fração de referência
 
-Halves, quarters and whole numbers are the benchmarks worth knowing by sight, since estimates are usually made against them. A fraction near a half is near half the whole, and knowing which side is enough for an estimate and for a check.
+Meios, quartos e números inteiros são as frações de referência que vale a pena conhecer de vista, já que as estimativas costumam ser feitas em relação a elas. Uma fração próxima de um meio está próxima da metade do inteiro, e saber de que lado ela está é suficiente para uma estimativa e para uma verificação.
 
-Benchmarks are also what makes a fraction's size visible on a number line, since the positions of the common ones are easy to place and the others fall between them.
+As frações de referência também são o que torna visível o tamanho de uma fração na reta numérica, já que as posições das mais comuns são fáceis de localizar e as outras ficam entre elas.

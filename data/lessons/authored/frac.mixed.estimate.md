@@ -1,17 +1,17 @@
-# Estimating with mixed numbers
+# Estimando com números mistos
 
-Mixed numbers are estimated by rounding each fractional part to a familiar benchmark and carrying the rounding into the whole part. The estimate gives the size of the answer before exact arithmetic.
+Números mistos são estimados arredondando cada parte fracionária para uma fração de referência familiar e levando o arredondamento para a parte inteira. A estimativa dá o tamanho da resposta antes da aritmética exata.
 
-## The method
+## O método
 
-Round \(\frac{7}{8}\) to 1 and add that whole to the whole part or round a small fraction to 0 and drop it. A fraction near \(\frac{1}{2}\) may stay as a half. Then add or subtract the rounded mixed numbers. Keep the direction of each rounding, because the estimate may sit above or below the exact value.
+Arredonde \(\frac{7}{8}\) para 1 e some esse inteiro à parte inteira, ou arredonde uma fração pequena para 0 e descarte-a. Uma fração próxima de \(\frac{1}{2}\) pode permanecer como um meio. Em seguida, some ou subtraia os números mistos arredondados. Mantenha a direção de cada arredondamento, pois a estimativa pode ficar acima ou abaixo do valor exato.
 
-## A worked example
+## Um exemplo resolvido
 
-Estimate \(4\frac{7}{8} + 2\frac{1}{6}\). Rounding the first fraction to 1 gives 5 and rounding the second to 0 leaves 2, so the estimate is 7. The exact sum is \(4\frac{21}{24} + 2\frac{4}{24} = 6\frac{25}{24} = 7\frac{1}{24}\). For a difference, \(7\frac{9}{10} - 3\frac{1}{5}\) estimates as \(8 - 3 = 5\), while the exact value is 4.7.
+Estime \(4\frac{7}{8} + 2\frac{1}{6}\). Arredondar a primeira fração para 1 dá 5, e arredondar a segunda para 0 deixa 2, então a estimativa é 7. A soma exata é \(4\frac{21}{24} + 2\frac{4}{24} = 6\frac{25}{24} = 7\frac{1}{24}\). Para uma diferença, \(7\frac{9}{10} - 3\frac{1}{5}\) é estimada como \(8 - 3 = 5\), enquanto o valor exato é 4,7.
 
-## Checking the result
+## Conferindo o resultado
 
-The exact sum is \(7\frac{1}{24}\), so the estimate of 7 is low by one twenty fourth. The two roundings moved in opposite directions, which kept the error small. The difference estimate is high by 0.3, since the minuend was rounded up by a tenth and the subtrahend was left exact.
+A soma exata é \(7\frac{1}{24}\), então a estimativa de 7 está abaixo em um vinte e quatro avos. Os dois arredondamentos foram em direções opostas, o que manteve o erro pequeno. A estimativa da diferença está acima em 0,3, já que o minuendo foi arredondado para cima em um décimo e o subtraendo foi mantido exato.
 
-Rounding a mixed number moves the whole part, so the error is easier to see.
+Arredondar um número misto desloca a parte inteira, então o erro é mais fácil de perceber.

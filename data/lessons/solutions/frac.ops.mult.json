@@ -1,15 +1,15 @@
 {
-  "setup": "You are multiplying $\\frac{[[a_num]]}{[[a_den]]}$ by $\\frac{[[b_num]]}{[[b_den]]}$.",
+  "setup": "Você está multiplicando $\\frac{[[a_num]]}{[[a_den]]}$ por $\\frac{[[b_num]]}{[[b_den]]}$.",
   "steps": [
     {
       "fact": "raw_num",
-      "say": "Multiply across: the tops give [[a_num]] × [[b_num]] = [[raw_num]]."
+      "say": "Multiplique em linha reta: os numeradores dão [[a_num]] × [[b_num]] = [[raw_num]]."
     },
     {
       "fact": "raw_den",
-      "say": "The bottoms give [[a_den]] × [[b_den]] = [[raw_den]]."
+      "say": "Os denominadores dão [[a_den]] × [[b_den]] = [[raw_den]]."
     }
   ],
-  "answer": "In lowest terms that is $\\frac{[[out_num]]}{[[out_den]]}$. Multiplying tops with tops works because \"of\" means a fraction *of* a fraction, and each step halves the size of a piece.",
+  "answer": "Na forma irredutível, isso é $\\frac{[[out_num]]}{[[out_den]]}$. Multiplicar numerador por numerador funciona porque \"de\" significa uma fração *de* uma fração, e cada passo reduz pela metade o tamanho de um pedaço.",
   "concept": "frac.ops.mult"
 }

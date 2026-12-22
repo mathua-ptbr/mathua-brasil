@@ -1,19 +1,19 @@
 {
-  "setup": "You are [[op_ing]] $[[w1]] \\frac{[[n1]]}{[[den]]}$ and $[[w2]] \\frac{[[n2]]}{[[den]]}$.",
+  "setup": "Você está [[op_ing]] $[[w1]] \\frac{[[n1]]}{[[den]]}$ e $[[w2]] \\frac{[[n2]]}{[[den]]}$.",
   "steps": [
     {
       "fact": "a_improper",
-      "say": "The mixed numbers have different wholes, so turn each into an improper fraction over the same bottom [[den]]: $[[w1]] \\frac{[[n1]]}{[[den]]} = \\frac{[[a_improper]]}{[[den]]}$ and $[[w2]] \\frac{[[n2]]}{[[den]]} = \\frac{[[b_improper]]}{[[den]]}$."
+      "say": "Os números mistos têm partes inteiras diferentes, então transforme cada um em uma fração imprópria com o mesmo denominador [[den]]: $[[w1]] \\frac{[[n1]]}{[[den]]} = \\frac{[[a_improper]]}{[[den]]}$ e $[[w2]] \\frac{[[n2]]}{[[den]]} = \\frac{[[b_improper]]}{[[den]]}$."
     },
     {
       "fact": "result",
-      "say": "Now the bottoms match, so [[op]] the tops: [[a_improper]] [[op]] [[b_improper]] = [[result]], over [[den]]."
+      "say": "Agora os denominadores são iguais, então [[op]] os numeradores: [[a_improper]] [[op]] [[b_improper]] = [[result]], sobre [[den]]."
     },
     {
       "fact": "whole",
-      "say": "[[result]] ÷ [[den]] is [[whole]] with [[rem]] left over."
+      "say": "[[result]] ÷ [[den]] é [[whole]] com [[rem]] de resto."
     }
   ],
-  "answer": "So the sum is $[[whole]] \\frac{[[rem]]}{[[rem_den]]}$.",
+  "answer": "Então a soma é $[[whole]] \\frac{[[rem]]}{[[rem_den]]}$.",
   "concept": "frac.mixed.add"
 }

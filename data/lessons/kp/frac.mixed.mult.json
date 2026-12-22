@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply and divide mixed numbers",
+    "label": "Multiplicar e dividir números mistos",
     "section": "Multiply and Divide Mixed Numbers",
     "subgoals": [
-      "Convert mixed numbers to improper fractions",
-      "Multiply the fractions",
-      "Convert the product back"
+      "Converter números mistos em frações impróprias",
+      "Multiplicar as frações",
+      "Converter o produto de volta"
     ]
   },
   {
-    "label": "Mixed-number operations",
+    "label": "Operações com números mistos",
     "section": "Multiply or divide mixed numbers.",
     "subgoals": [
-      "Convert both factors",
-      "Apply the fraction rule",
-      "Simplify the result"
+      "Converter ambos os fatores",
+      "Aplicar a regra das frações",
+      "Simplificar o resultado"
     ]
   },
   {
-    "label": "Translate phrases to expressions",
+    "label": "Traduzir frases para expressões",
     "section": "Translate Phrases to Expressions with Fractions",
     "subgoals": [
-      "Read the mixed-number phrase",
-      "Write the multiplication",
-      "Solve and simplify"
+      "Ler a frase com número misto",
+      "Escrever a multiplicação",
+      "Resolver e simplificar"
     ]
   }
 ]

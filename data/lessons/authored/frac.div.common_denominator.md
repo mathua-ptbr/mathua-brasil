@@ -1,19 +1,19 @@
-# Dividing fractions with a common denominator
+# Dividindo frações com um denominador comum
 
-Two fractions with the same denominator divide as their numerators do. The common denominator cancels, leaving a simpler quotient.
+Duas frações com o mesmo denominador se dividem assim como seus numeradores. O denominador comum se cancela, deixando um quociente mais simples.
 
-## The common denominator cancels
+## O denominador comum se cancela
 
-Write the division as a over c divided by b over c. Multiplying by the reciprocal gives a over c times c over b. The c factors cancel, leaving a over b.
+Escreva a divisão como a sobre c dividido por b sobre c. Multiplicando pelo inverso, obtém-se a sobre c vezes c sobre b. Os fatores c se cancelam, deixando a sobre b.
 
-## Simplifying the quotient
+## Simplificando o quociente
 
-Reduce a over b by the greatest common divisor of a and b. The simplified numerator is a divided by the gcd and the simplified denominator is b divided by the gcd. Both are integers.
+Reduza a sobre b pelo máximo divisor comum de a e b. O numerador simplificado é a dividido pelo MDC e o denominador simplificado é b dividido pelo MDC. Ambos são números inteiros.
 
-## The missing factor
+## O fator que falta
 
-The quotient asks how many times b over c fits into a over c. Equivalently, it asks what factor multiplies b to give a. The common denominator does not change that factor.
+O quociente pergunta quantas vezes b sobre c cabe em a sobre c. De forma equivalente, pergunta qual fator multiplica b para dar a. O denominador comum não altera esse fator.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.
 
-Practice should be answered without a calculator first. Write the relation, substitute the published values and state the integer result. Then check the result against the defining identity or a second representation before moving to the next question.
+A prática deve ser respondida sem calculadora primeiro. Escreva a relação, substitua os valores publicados e indique o resultado inteiro. Em seguida, verifique o resultado contra a identidade que o define ou uma segunda representação antes de passar para a próxima questão.

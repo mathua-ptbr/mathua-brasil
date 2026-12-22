@@ -1,15 +1,15 @@
 {
   "concept": "frac.equivalent.scale",
-  "setup": "You are writing a fraction with a chosen denominator and want the numerator it needs.",
+  "setup": "Você está escrevendo uma fração com um denominador escolhido e quer saber qual numerador ela precisa.",
   "steps": [
     {
       "fact": "factor",
-      "say": "The denominator was multiplied by \\([[factor]]\\), and the numerator must be multiplied by the same number or the value changes."
+      "say": "O denominador foi multiplicado por \\([[factor]]\\), e o numerador deve ser multiplicado pelo mesmo número, ou o valor muda."
     },
     {
       "fact": "numerator",
-      "say": "That gives a numerator of \\([[numerator]]\\). Multiplying the top and bottom by the same factor is exactly what makes an equivalent fraction rather than a different one."
+      "say": "Isso dá um numerador de \\([[numerator]]\\). Multiplicar o de cima e o de baixo pelo mesmo fator é exatamente o que torna a fração equivalente, em vez de diferente."
     }
   ],
-  "answer": "So the numerator is \\([[numerator]]\\)."
+  "answer": "Então o numerador é \\([[numerator]]\\)."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Round the dividend and divisor",
-    "section": "The method",
+    "label": "Arredonde o dividendo e o divisor",
+    "section": "O método",
     "subgoals": [
-      "Round both fractions to benchmarks",
-      "Divide the rounded values",
-      "Note the direction of each rounding"
+      "Arredonde ambas as frações para frações de referência",
+      "Divida os valores arredondados",
+      "Observe a direção de cada arredondamento"
     ]
   },
   {
-    "label": "Seven eighths divided by one quarter",
-    "section": "A worked quotient",
+    "label": "Sete oitavos dividido por um quarto",
+    "section": "Um quociente resolvido",
     "subgoals": [
-      "Round the dividend to one",
-      "Divide by the benchmark divisor",
-      "Compare with the exact quotient"
+      "Arredonde o dividendo para um",
+      "Divida pelo divisor de referência",
+      "Compare com o quociente exato"
     ]
   },
   {
-    "label": "Bracket the quotient",
-    "section": "Checking the result",
+    "label": "Delimite o quociente",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Divide the lower dividend by the upper divisor",
-      "Divide the upper dividend by the lower divisor",
-      "Place the exact quotient between the bounds"
+      "Divida o dividendo inferior pelo divisor superior",
+      "Divida o dividendo superior pelo divisor inferior",
+      "Coloque o quociente exato entre os limites"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply fractions",
+    "label": "Multiplicar frações",
     "section": "Multiply Fractions",
     "subgoals": [
-      "Multiply the numerators",
-      "Multiply the denominators",
-      "Simplify the product"
+      "Multiplicar os numeradores",
+      "Multiplicar os denominadores",
+      "Simplificar o produto"
     ]
   },
   {
-    "label": "Fraction multiplication rule",
+    "label": "Regra da multiplicação de frações",
     "section": "Fraction Multiplication",
     "subgoals": [
-      "State the rule for products of fractions",
-      "Apply it step by step",
-      "Cancel common factors first when possible"
+      "Enunciar a regra para produtos de frações",
+      "Aplicá-la passo a passo",
+      "Cancelar fatores comuns primeiro quando possível"
     ]
   },
   {
-    "label": "Simplify fractions",
+    "label": "Simplificar frações",
     "section": "Simplify Fractions",
     "subgoals": [
-      "Divide by a common factor",
-      "Reduce to lowest terms",
-      "Verify the product"
+      "Dividir por um fator comum",
+      "Reduzir à forma irredutível",
+      "Verificar o produto"
     ]
   }
 ]

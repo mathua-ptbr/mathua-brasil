@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplying top and bottom",
-    "section": "Multiplying top and bottom",
+    "label": "Multiplicando o numerador e o denominador",
+    "section": "Multiplicando o numerador e o denominador",
     "subgoals": [
-      "Multiply both by the same factor",
-      "Give an equivalent fraction",
-      "See it as multiplying by one"
+      "Multiplicar ambos pelo mesmo fator",
+      "Obter uma fração equivalente",
+      "Ver isso como multiplicar por um"
     ]
   },
   {
-    "label": "Choosing the factor",
-    "section": "Choosing the factor",
+    "label": "Escolhendo o fator",
+    "section": "Escolhendo o fator",
     "subgoals": [
-      "Divide to find the factor",
-      "Require an exact division",
-      "Reject a non-multiple denominator"
+      "Dividir para encontrar o fator",
+      "Exigir uma divisão exata",
+      "Rejeitar um denominador que não é múltiplo"
     ]
   },
   {
-    "label": "Why the value stays the same",
-    "section": "Why the value stays the same",
+    "label": "Por que o valor permanece o mesmo",
+    "section": "Por que o valor permanece o mesmo",
     "subgoals": [
-      "Justify with multiplication by one",
-      "Run the operation backwards",
-      "Connect it to reducing"
+      "Justificar com a multiplicação por um",
+      "Executar a operação ao contrário",
+      "Relacionar com a simplificação"
     ]
   }
 ]

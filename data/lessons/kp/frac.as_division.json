@@ -1,29 +1,29 @@
 [
   {
-    "label": "The bar is a division",
-    "section": "The bar is a division",
+    "label": "A barra é uma divisão",
+    "section": "A barra é uma divisão",
     "subgoals": [
-      "Read a fraction as a division",
-      "Read a division as a fraction",
-      "Say why the notations agree"
+      "Ler uma fração como uma divisão",
+      "Ler uma divisão como uma fração",
+      "Explicar por que as notações coincidem"
     ]
   },
   {
-    "label": "Sharing equally",
-    "section": "Sharing equally",
+    "label": "Compartilhando igualmente",
+    "section": "Compartilhar igualmente",
     "subgoals": [
-      "Cut a length into equal pieces",
-      "Write the piece as a fraction",
-      "Compare with the decimal form"
+      "Cortar um comprimento em pedaços iguais",
+      "Escrever o pedaço como uma fração",
+      "Comparar com a forma decimal"
     ]
   },
   {
-    "label": "Why the two agree",
-    "section": "Why the two agree",
+    "label": "Por que as duas coincidem",
+    "section": "Por que as duas concordam",
     "subgoals": [
-      "Use the definition of a fraction",
-      "Explain the rewrite",
-      "Connect it to dividing by a fraction"
+      "Usar a definição de fração",
+      "Explicar a reescrita",
+      "Conectar com a divisão por uma fração"
     ]
   }
 ]

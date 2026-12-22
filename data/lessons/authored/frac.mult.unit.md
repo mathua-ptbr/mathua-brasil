@@ -1,17 +1,17 @@
-# Multiplying by a unit fraction
+# Multiplicação por uma fração unitária
 
-Multiplying by \(\frac{1}{n}\) takes one part in \(n\) of the other factor, so it divides that factor by \(n\). The numerator is unchanged and the denominator grows.
+Multiplicar por \(\frac{1}{n}\) toma uma parte em \(n\) do outro fator, então divide esse fator por \(n\). O numerador permanece inalterado e o denominador aumenta.
 
-## The method
+## O método
 
-For a fraction \(\frac{a}{b}\) and a positive whole number \(n\), the product is \(\frac{a}{b} \times \frac{1}{n} = \frac{a}{bn}\). Multiply the denominators, keep the numerator and reduce if the numerator and the new denominator share a factor. The result is smaller than the original factor whenever the factor is positive. The new denominator records the total number of equal parts after the subdivision.
+Para uma fração \(\frac{a}{b}\) e um número inteiro positivo \(n\), o produto é \(\frac{a}{b} \times \frac{1}{n} = \frac{a}{bn}\). Multiplique os denominadores, mantenha o numerador e simplifique se o numerador e o novo denominador tiverem um fator em comum. O resultado é menor que o fator original sempre que o fator for positivo. O novo denominador registra o número total de partes iguais após a subdivisão.
 
-## A worked product
+## Um produto resolvido
 
-Compute \(\frac{3}{4} \times \frac{1}{5}\). Multiplying the denominators gives \(\frac{3}{20}\), which is 0.15 and smaller than 0.75. A second case is \(\frac{2}{3} \times \frac{1}{4} = \frac{2}{12}\), which reduces to \(\frac{1}{6}\). The numerator 2 and the denominator 12 share 2, so the reduction is required for the simplest form.
+Calcule \(\frac{3}{4} \times \frac{1}{5}\). Multiplicar os denominadores dá \(\frac{3}{20}\), que é 0,15 e menor que 0,75. Um segundo caso é \(\frac{2}{3} \times \frac{1}{4} = \frac{2}{12}\), que se reduz a \(\frac{1}{6}\). O numerador 2 e o denominador 12 têm 2 em comum, então a redução é necessária para a forma irredutível.
 
-## Checking the result
+## Conferindo o resultado
 
-Multiply the product by 5: \(\frac{3}{20} \times 5 = \frac{15}{20} = \frac{3}{4}\), which recovers the original fraction. For the second case, \(\frac{1}{6} \times 4 = \frac{4}{6} = \frac{2}{3}\). Division by \(n\) and multiplication by \(\frac{1}{n}\) are the same operation, so the check must return the start.
+Multiplique o produto por 5: \(\frac{3}{20} \times 5 = \frac{15}{20} = \frac{3}{4}\), o que recupera a fração original. Para o segundo caso, \(\frac{1}{6} \times 4 = \frac{4}{6} = \frac{2}{3}\). Dividir por \(n\) e multiplicar por \(\frac{1}{n}\) são a mesma operação, então a conferência deve retornar ao início.
 
-A unit fraction multiplies by dividing and the denominator records the division.
+Uma fração unitária multiplica dividindo, e o denominador registra a divisão.

@@ -1,19 +1,19 @@
-# Complex fractions
+# Frações complexas
 
-## A fraction over a fraction
+## Uma fração sobre uma fração
 
-A complex fraction has a fraction in its numerator, its denominator, or both. It is not a new kind of number: it is one fraction divided by another, and the long bar is the division sign.
+Uma fração complexa tem uma fração em seu numerador, em seu denominador, ou em ambos. Ela não é um novo tipo de número: é uma fração dividida por outra, e a barra longa é o sinal de divisão.
 
-Reading the bar as division is the step that turns the expression into something the four operations already handle.
+Ler a barra como divisão é o passo que transforma a expressão em algo que as quatro operações já dão conta.
 
-## Multiplying by the reciprocal
+## Multiplicando pelo inverso
 
-Dividing by a fraction means multiplying by its reciprocal, so a fraction over a fraction becomes a product. The two denominators move, and the result is one fraction.
+Dividir por uma fração significa multiplicar pelo seu inverso, então uma fração sobre uma fração se torna um produto. Os dois denominadores se movem, e o resultado é uma única fração.
 
-That is the fastest route and the one to use, rather than finding a common denominator for a problem that is really a multiplication.
+Esse é o caminho mais rápido e o que deve ser usado, em vez de encontrar um denominador comum para um problema que na verdade é uma multiplicação.
 
-## Simplifying the result
+## Simplificando o resultado
 
-The product is usually not in lowest terms, so the result is reduced as the last step. Cancelling before multiplying is equivalent and often quicker, since the factors are visible before they are multiplied out.
+O produto geralmente não está na forma irredutível, então o resultado é reduzido como último passo. Cancelar antes de multiplicar é equivalente e muitas vezes mais rápido, já que os fatores ficam visíveis antes de serem multiplicados.
 
-The answer is the same either way, and the choice between them is a matter of how large the numbers are rather than of correctness.
+A resposta é a mesma de qualquer forma, e a escolha entre os dois é uma questão de quão grandes são os números, e não de correção.

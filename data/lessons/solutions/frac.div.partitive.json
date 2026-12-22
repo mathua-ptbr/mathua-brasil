@@ -1,19 +1,19 @@
 {
   "concept": "frac.div.partitive",
-  "setup": "A fraction is shared equally among a number of people.",
+  "setup": "Uma fração é compartilhada igualmente entre um certo número de pessoas.",
   "steps": [
     {
       "fact": "a",
-      "say": "The amount shared is [[a]]/[[b]]."
+      "say": "A quantidade compartilhada é [[a]]/[[b]]."
     },
     {
       "fact": "c",
-      "say": "Sharing equally among [[c]] people divides the amount by [[c]]."
+      "say": "Compartilhar igualmente entre [[c]] pessoas divide a quantidade por [[c]]."
     },
     {
       "fact": "b",
-      "say": "Dividing by a whole number multiplies the denominator, so [[b]] becomes [[b]] times [[c]] before any cancelling."
+      "say": "Dividir por um número inteiro multiplica o denominador, então [[b]] se torna [[b]] vezes [[c]] antes de qualquer simplificação."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

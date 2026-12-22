@@ -1,19 +1,19 @@
 {
   "concept": "frac.div.measurement",
-  "setup": "A mixed quantity is split into equal pieces and the count of pieces is asked.",
+  "setup": "Uma quantidade mista é dividida em pedaços iguais e pergunta-se a quantidade de pedaços.",
   "steps": [
     {
       "fact": "w",
-      "say": "The mixed number is [[w]] whole units plus [[a]]/[[b]] of one more."
+      "say": "O número misto é [[w]] unidades inteiras mais [[a]]/[[b]] de mais uma."
     },
     {
       "fact": "",
-      "say": "Dividing by a piece of size k/[[c]] multiplies by [[c]]/k, so the count is the number of pieces that fit."
+      "say": "Dividir por um pedaço de tamanho k/[[c]] multiplica por [[c]]/k, então a contagem é o número de pedaços que cabem."
     },
     {
       "fact": "",
-      "say": "The pieces must be the same size, so the count is the number of complete pieces."
+      "say": "Os pedaços devem ter o mesmo tamanho, então a contagem é o número de pedaços completos."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

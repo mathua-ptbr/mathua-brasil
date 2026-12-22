@@ -1,19 +1,19 @@
 {
   "concept": "frac.word.remaining_two_step",
-  "setup": "This instance for Two-step fraction remaining problems publishes [[n]], [[num1]].",
+  "setup": "Esta instância para problemas de fração restante em duas etapas publica [[n]], [[num1]].",
   "steps": [
     {
       "fact": "n",
-      "say": "Read [[n]] from the generated instance."
+      "say": "Leia [[n]] da instância gerada."
     },
     {
       "fact": "num1",
-      "say": "Read [[num1]] from the generated instance."
+      "say": "Leia [[num1]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Two-step fraction remaining problems. The requested value is [[answer]]."
+      "say": "Aplique a relação para problemas de fração restante em duas etapas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

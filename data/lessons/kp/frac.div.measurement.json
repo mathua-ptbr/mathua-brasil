@@ -1,29 +1,29 @@
 [
   {
-    "label": "Count groups of a given size",
-    "section": "The method",
+    "label": "Contar grupos de um determinado tamanho",
+    "section": "O método",
     "subgoals": [
-      "Identify the size of one group",
-      "Divide the total by that size",
-      "Interpret the quotient as a number of groups"
+      "Identificar o tamanho de um grupo",
+      "Dividir o total por esse tamanho",
+      "Interpretar o quociente como um número de grupos"
     ]
   },
   {
-    "label": "Two and a half divided by one quarter",
-    "section": "A worked quotient",
+    "label": "Dois e meio dividido por um quarto",
+    "section": "Um quociente resolvido",
     "subgoals": [
-      "Convert the mixed number to quarters",
-      "Divide by the group size",
-      "State what the quotient counts"
+      "Converter o número misto para quartos",
+      "Dividir pelo tamanho do grupo",
+      "Indicar o que o quociente conta"
     ]
   },
   {
-    "label": "Multiply the count by the group size",
-    "section": "Checking the result",
+    "label": "Multiplicar a contagem pelo tamanho do grupo",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Multiply the number of groups by one quarter",
-      "Confirm the original total",
-      "Check a whole number case"
+      "Multiplicar o número de grupos por um quarto",
+      "Confirmar o total original",
+      "Verificar um caso com número inteiro"
     ]
   }
 ]

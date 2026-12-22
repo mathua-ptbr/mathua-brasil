@@ -1,15 +1,15 @@
 {
   "concept": "frac.sub.whole",
-  "setup": "You are subtracting a fraction from a whole number.",
+  "setup": "Você está subtraindo uma fração de um número inteiro.",
   "steps": [
     {
       "fact": "out_num",
-      "say": "Write the whole number over 1 first, then over the fraction's denominator. A whole number is a fraction whose numerator and denominator are equal, which is what makes the subtraction possible."
+      "say": "Escreva o número inteiro sobre 1 primeiro, depois sobre o denominador da fração. Um número inteiro é uma fração cujo numerador e denominador são iguais, e é isso que torna a subtração possível."
     },
     {
       "fact": "out_den",
-      "say": "With both numbers over the same denominator the subtraction is one line, and the result reduces to \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
+      "say": "Com os dois números sobre o mesmo denominador, a subtração fica em uma linha, e o resultado se reduz a \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
     }
   ],
-  "answer": "So the difference is \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
+  "answer": "Portanto, a diferença é \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
 }

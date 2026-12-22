@@ -1,19 +1,19 @@
-# Fractions of a unit of measure
+# Frações de uma unidade de medida
 
-## Parts of a unit
+## Partes de uma unidade
 
-A physical unit divides into a fixed number of parts, and some number of those parts is a fraction of the unit. Forty-five minutes is forty-five sixtieths of an hour, which reduces to three quarters.
+Uma unidade física se divide em um número fixo de partes, e certa quantidade dessas partes é uma fração da unidade. Quarenta e cinco minutos são quarenta e cinco sexagésimos de uma hora, o que se reduz a três quartos.
 
-The part count is the denominator and the parts taken are the numerator, which is the same reading as a fraction of any other whole.
+A quantidade de partes é o denominador e as partes tomadas são o numerador, o que segue a mesma leitura de uma fração de qualquer outro inteiro.
 
-## Reducing the fraction
+## Reduzindo a fração
 
-The fraction usually reduces, and it should: three quarters of an hour is easier to read than forty-five sixtieths. Reducing for a unit whose part count is not a power of ten is where the skill earns its place, since the answer is not automatically in decimal form.
+A fração geralmente se reduz, e deve: três quartos de uma hora é mais fácil de ler do que quarenta e cinco sexagésimos. Reduzir para uma unidade cuja quantidade de partes não é uma potência de dez é onde a habilidade se justifica, já que a resposta não fica automaticamente na forma decimal.
 
-Units that divide into 100 parts give a fraction that turns into a decimal directly, which is why money and centimetres are friendly and time is not.
+Unidades que se dividem em 100 partes dão uma fração que se transforma diretamente em decimal, e é por isso que dinheiro e centímetros são amigáveis e o tempo não é.
 
-## Units that are not decimal
+## Unidades que não são decimais
 
-An hour has sixty minutes and a day twenty-four hours, so fractions of them reduce to denominators that have nothing to do with tens. That is why fractions remain useful after decimals have been introduced: the unit's own structure decides the denominator, not the counting system.
+Uma hora tem sessenta minutos e um dia tem vinte e quatro horas, então frações delas se reduzem a denominadores que não têm nada a ver com dezenas. É por isso que as frações continuam úteis depois que os decimais foram introduzidos: a própria estrutura da unidade decide o denominador, não o sistema de contagem.
 
-Knowing the conversion factor is the first step of any such problem, and the fraction is the second.
+Conhecer o fator de conversão é o primeiro passo de qualquer problema desse tipo, e a fração é o segundo.

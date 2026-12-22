@@ -1,15 +1,15 @@
 {
-  "setup": "Converting $\\frac{[[num]]}{[[den]]}$ to a decimal means dividing [[num]] by [[den]].",
+  "setup": "Converter $\\frac{[[num]]}{[[den]]}$ para um decimal significa dividir [[num]] por [[den]].",
   "steps": [
     {
       "fact": "den",
-      "say": "A fraction whose denominator divides a power of 10 — here [[den]] — converts by placing the digits rather than by long division."
+      "say": "Uma fração cujo denominador divide uma potência de 10 — aqui [[den]] — é convertida posicionando os dígitos, em vez de usar a divisão longa."
     },
     {
       "fact": "dec",
       "say": "[[num]] ÷ [[den]] = [[dec]]."
     }
   ],
-  "answer": "So $\\frac{[[num]]}{[[den]]} = [[dec]]$ as a decimal.",
+  "answer": "Portanto, $\\frac{[[num]]}{[[den]]} = [[dec]]$ como decimal.",
   "concept": "frac.ops.to_decimal"
 }

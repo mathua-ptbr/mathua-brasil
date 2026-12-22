@@ -1,29 +1,29 @@
 [
   {
-    "label": "Group compatible fractions",
-    "section": "The method",
+    "label": "Agrupe frações compatíveis",
+    "section": "O método",
     "subgoals": [
-      "Look for pairs with a sum of one",
-      "Reorder the addends",
-      "Add the grouped pairs"
+      "Procure pares cuja soma seja um",
+      "Reordene as parcelas",
+      "Some os pares agrupados"
     ]
   },
   {
-    "label": "One third, two fifths and two thirds",
-    "section": "A worked sum",
+    "label": "Um terço, dois quintos e dois terços",
+    "section": "Uma soma resolvida",
     "subgoals": [
-      "Pair the thirds",
-      "Add the remaining fifth",
-      "Write the mixed result"
+      "Agrupe os terços",
+      "Some o quinto restante",
+      "Escreva o resultado misto"
     ]
   },
   {
-    "label": "One common denominator",
-    "section": "Checking the result",
+    "label": "Um denominador comum",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Convert every addend to fifteenths",
-      "Add the numerators in order",
-      "Compare with the grouped result"
+      "Converta cada parcela para quinze avos",
+      "Some os numeradores na ordem",
+      "Compare com o resultado agrupado"
     ]
   }
 ]

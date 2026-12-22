@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the least common denominator",
+    "label": "Encontre o menor denominador comum",
     "section": "Find the Least Common Denominator",
     "subgoals": [
-      "Spot the different denominators in the story",
-      "Find their common multiple",
-      "Prepare to add"
+      "Identifique os denominadores diferentes no problema",
+      "Encontre o múltiplo comum entre eles",
+      "Prepare-se para somar"
     ]
   },
   {
-    "label": "Convert to equivalent fractions with the LCD",
+    "label": "Converta para frações equivalentes com o menor denominador comum",
     "section": "Convert Fractions to Equivalent Fractions with the LCD",
     "subgoals": [
-      "Rewrite each amount with the LCD",
-      "Add the fractions",
-      "Interpret the total in context"
+      "Reescreva cada quantidade com o menor denominador comum",
+      "Some as frações",
+      "Interprete o total no contexto"
     ]
   },
   {
-    "label": "Equivalent fractions property",
+    "label": "Propriedade das frações equivalentes",
     "section": "Equivalent Fractions Property",
     "subgoals": [
-      "Scale fractions without changing value",
-      "Combine the story amounts",
-      "Simplify the answer"
+      "Escale frações sem alterar o valor",
+      "Combine as quantidades do problema",
+      "Simplifique a resposta"
     ]
   }
 ]

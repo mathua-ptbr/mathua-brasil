@@ -1,19 +1,19 @@
 {
   "concept": "frac.add.estimate_sum",
-  "setup": "Two fractions are being added and the result is estimated.",
+  "setup": "Duas frações estão sendo somadas e o resultado é estimado.",
   "steps": [
     {
       "fact": "a",
-      "say": "The fractions are [[a]]/[[b]] and [[c]]/[[d]]."
+      "say": "As frações são [[a]]/[[b]] e [[c]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "Each fraction sits between two whole numbers, so rounding both before adding gives a total close to the exact sum."
+      "say": "Cada fração fica entre dois números inteiros, então arredondar ambas antes de somar dá um total próximo da soma exata."
     },
     {
       "fact": "",
-      "say": "The exact sum can then be placed against the whole number or the benchmark the question names."
+      "say": "A soma exata pode então ser comparada com o número inteiro ou com a fração de referência indicada na questão."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

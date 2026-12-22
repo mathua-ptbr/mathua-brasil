@@ -1,19 +1,19 @@
 {
   "concept": "frac.equiv.simplify_gcf",
-  "setup": "A fraction is being reduced by its greatest common factor.",
+  "setup": "Uma fração está sendo reduzida pelo seu máximo divisor comum.",
   "steps": [
     {
       "fact": "n",
-      "say": "The numerator is [[n]] and the denominator is [[d]]."
+      "say": "O numerador é [[n]] e o denominador é [[d]]."
     },
     {
       "fact": "",
-      "say": "The greatest common factor is the largest number that divides both parts with no remainder."
+      "say": "O máximo divisor comum é o maior número que divide ambas as partes sem deixar resto."
     },
     {
       "fact": "",
-      "say": "Dividing the numerator and the denominator by that factor keeps the value and lowers the terms."
+      "say": "Dividir o numerador e o denominador por esse fator mantém o valor e reduz os termos."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exclude a zero divisor",
-    "section": "The method",
+    "label": "Excluir um divisor zero",
+    "section": "O método",
     "subgoals": [
-      "Check the divisor before dividing",
-      "Decide whether it is zero",
-      "Stop when no quotient exists"
+      "Verificar o divisor antes de dividir",
+      "Decidir se ele é zero",
+      "Parar quando não existe quociente"
     ]
   },
   {
-    "label": "Five divided by a shrinking divisor",
-    "section": "A worked quotient",
+    "label": "Cinco dividido por um divisor que diminui",
+    "section": "Um quociente resolvido",
     "subgoals": [
-      "Divide five by one hundredth",
-      "Divide five by one thousandth",
-      "Observe the growth as the divisor nears zero"
+      "Dividir cinco por um centésimo",
+      "Dividir cinco por um milésimo",
+      "Observar o crescimento à medida que o divisor se aproxima de zero"
     ]
   },
   {
-    "label": "Multiply the supposed quotient",
-    "section": "Checking the result",
+    "label": "Multiplicar o suposto quociente",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Multiply any proposed quotient by zero",
-      "Compare with the dividend",
-      "Explain why zero over zero is indeterminate"
+      "Multiplicar qualquer quociente proposto por zero",
+      "Comparar com o dividendo",
+      "Explicar por que zero dividido por zero é indeterminado"
     ]
   }
 ]

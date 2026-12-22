@@ -1,29 +1,29 @@
 [
   {
-    "label": "Put both terms in one form",
-    "section": "The method",
+    "label": "Coloque ambos os termos em uma mesma forma",
+    "section": "O método",
     "subgoals": [
-      "Convert the decimal to a fraction or the fraction to a decimal",
-      "Subtract in the chosen form",
-      "Reduce the answer"
+      "Converta o decimal em fração ou a fração em decimal",
+      "Subtraia na forma escolhida",
+      "Simplifique a resposta"
     ]
   },
   {
-    "label": "Seven eighths minus one half",
-    "section": "A worked difference",
+    "label": "Sete oitavos menos um meio",
+    "section": "Uma diferença resolvida",
     "subgoals": [
-      "Write the decimal as a fraction",
-      "Subtract over eighths",
-      "Express the answer as a decimal"
+      "Escreva o decimal como fração",
+      "Subtraia com denominador oito",
+      "Expresse a resposta como decimal"
     ]
   },
   {
-    "label": "Add the decimal back",
-    "section": "Checking the result",
+    "label": "Some o decimal de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Add the difference to the decimal",
-      "Confirm the fraction",
-      "Check the number of decimal places"
+      "Some a diferença ao decimal",
+      "Confirme a fração",
+      "Verifique o número de casas decimais"
     ]
   }
 ]

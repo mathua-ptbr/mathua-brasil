@@ -1,29 +1,29 @@
 [
   {
-    "label": "Terminating and Repeating",
+    "label": "Decimais exatos e dízimas periódicas",
     "section": "Terminating and Repeating",
     "subgoals": [
-      "Explain terminating and repeating",
-      "Work an example of terminating and repeating",
-      "Multiply the repeating decimal by its period and subtract"
+      "Explicar decimais exatos e dízimas periódicas",
+      "Resolver um exemplo de decimais exatos e dízimas periódicas",
+      "Multiplicar a dízima periódica pelo seu período e subtrair"
     ]
   },
   {
-    "label": "The Length of the Block",
+    "label": "O comprimento do bloco",
     "section": "The Length of the Block",
     "subgoals": [
-      "Explain the length of the block",
-      "Work an example of the length of the block",
-      "Multiply the repeating decimal by its period and subtract"
+      "Explicar o comprimento do bloco",
+      "Resolver um exemplo do comprimento do bloco",
+      "Multiplicar a dízima periódica pelo seu período e subtrair"
     ]
   },
   {
-    "label": "Writing the Decimal",
+    "label": "Escrevendo o decimal",
     "section": "Writing the Decimal",
     "subgoals": [
-      "Explain writing the decimal",
-      "Work an example of writing the decimal",
-      "Multiply the repeating decimal by its period and subtract"
+      "Explicar como escrever o decimal",
+      "Resolver um exemplo de como escrever o decimal",
+      "Multiplicar a dízima periódica pelo seu período e subtrair"
     ]
   }
 ]

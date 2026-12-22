@@ -1,17 +1,17 @@
-# Distance between two fractions on the number line
+# Distância entre duas frações na reta numérica
 
-The distance between two fractions is the absolute value of their difference. It is a length, so it is never negative and it does not depend on which point is named first.
+A distância entre duas frações é o valor absoluto da diferença entre elas. É um comprimento, portanto nunca é negativa e não depende de qual ponto é nomeado primeiro.
 
-## The method
+## O método
 
-For points \(x\) and \(y\), the distance is \(\lvert x - y \rvert\). Subtract in either order and take the positive value. When one point is negative, the distance is the sum of the two magnitudes, which the formula handles automatically. The points \(\frac{1}{4}\) and \(\frac{3}{4}\) are \(\frac{1}{2}\) apart.
+Para os pontos \(x\) e \(y\), a distância é \(\lvert x - y \rvert\). Subtraia em qualquer ordem e tome o valor positivo. Quando um ponto é negativo, a distância é a soma dos dois módulos, o que a fórmula trata automaticamente. Os pontos \(\frac{1}{4}\) e \(\frac{3}{4}\) estão a \(\frac{1}{2}\) de distância.
 
-## A worked difference
+## Uma diferença resolvida
 
-Find the distance between \(\frac{1}{4}\) and \(\frac{5}{6}\). Over twelfths the points are \(\frac{3}{12}\) and \(\frac{10}{12}\), so the distance is \(\frac{7}{12}\). A case that crosses zero is \(-\frac{1}{2}\) and \(\frac{3}{4}\), where the distance is \(\frac{3}{4} - (-\frac{1}{2}) = \frac{5}{4}\). That is larger than 1, as it must be for points on opposite sides of zero.
+Encontre a distância entre \(\frac{1}{4}\) e \(\frac{5}{6}\). Em doze avos, os pontos são \(\frac{3}{12}\) e \(\frac{10}{12}\), então a distância é \(\frac{7}{12}\). Um caso que atravessa o zero é \(-\frac{1}{2}\) e \(\frac{3}{4}\), em que a distância é \(\frac{3}{4} - (-\frac{1}{2}) = \frac{5}{4}\). Isso é maior que 1, como deve ser para pontos em lados opostos do zero.
 
-## Checking the result
+## Conferindo o resultado
 
-Measure from zero to the first point and add the gap: \(\frac{3}{12} + \frac{7}{12} = \frac{10}{12} = \frac{5}{6}\), which is the second coordinate. For the crossing case, \(\frac{1}{2} + \frac{5}{4} = \frac{7}{4}\) and the point \(\frac{3}{4}\) sits at distance \(\frac{3}{4}\) from zero, so the signed difference is consistent.
+Meça de zero até o primeiro ponto e some o intervalo: \(\frac{3}{12} + \frac{7}{12} = \frac{10}{12} = \frac{5}{6}\), que é a segunda coordenada. Para o caso que atravessa o zero, \(\frac{1}{2} + \frac{5}{4} = \frac{7}{4}\) e o ponto \(\frac{3}{4}\) fica a uma distância \(\frac{3}{4}\) de zero, então a diferença com sinal é consistente.
 
-Distance is a positive length and the sign of the subtraction disappears inside the absolute value.
+A distância é um comprimento positivo e o sinal da subtração desaparece dentro do valor absoluto.

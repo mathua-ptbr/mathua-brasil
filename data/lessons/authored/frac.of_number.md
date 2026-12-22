@@ -1,19 +1,19 @@
-# A fraction of a whole number
+# Uma fração de um número inteiro
 
-## Multiplying by the fraction
+## Multiplicando pela fração
 
-A fraction of a number is the fraction multiplied by the number. Two thirds of twelve is two thirds times twelve, which is eight.
+Uma fração de um número é a fração multiplicada pelo número. Dois terços de doze é dois terços vezes doze, que é oito.
 
-The wording "of" is the signal for multiplication, and it is worth reading it that way rather than as a new operation.
+A expressão "de" é o sinal da multiplicação, e vale a pena lê-la assim em vez de como uma nova operação.
 
-## Why the answer is whole here
+## Por que a resposta é inteira aqui
 
-When the denominator divides the whole number evenly, the answer is a whole number and no fraction remains. Twelve splits into three groups of four, and taking two of those groups gives eight.
+Quando o denominador divide o número inteiro de forma exata, a resposta é um número inteiro e não sobra fração. Doze se reparte em três grupos de quatro, e tomar dois desses grupos dá oito.
 
-When the denominator does not divide the number, the answer stays a fraction, and the same multiplication gives it: two thirds of ten is twenty thirds, which is a little over six.
+Quando o denominador não divide o número, a resposta permanece uma fração, e a mesma multiplicação a fornece: dois terços de dez é vinte terços, que é um pouco mais que seis.
 
-## The same as sharing
+## O mesmo que repartir
 
-Reading the calculation as sharing is what makes it concrete: split the whole into as many equal parts as the denominator, then take as many of them as the numerator. That picture is also the reason the word "of" means multiply, since the two descriptions give the same number.
+Ler o cálculo como repartição é o que o torna concreto: divida o inteiro em tantas partes iguais quantas indica o denominador, depois tome tantas delas quantas indica o numerador. Essa imagem também é a razão de a palavra "de" significar multiplicar, já que as duas descrições dão o mesmo número.
 
-The two readings, multiply, or share and take, are the arithmetic and the model, and a learner who has both can check one against the other.
+As duas leituras, multiplicar, ou repartir e tomar, são a aritmética e o modelo, e um estudante que tem ambas pode conferir uma com a outra.

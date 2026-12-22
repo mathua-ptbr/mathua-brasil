@@ -1,19 +1,19 @@
 {
   "concept": "frac.basics.improper_number_line",
-  "setup": "This instance for Improper fractions on the number line publishes [[a]], [[b]].",
+  "setup": "Esta instância de Frações impróprias na reta numérica publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Improper fractions on the number line. The requested value is [[answer]]."
+      "say": "Aplique a relação para Frações impróprias na reta numérica. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

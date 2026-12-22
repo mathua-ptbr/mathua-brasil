@@ -1,19 +1,19 @@
-# A fraction of a set
+# Uma fração de um conjunto
 
-A fraction can describe part of a collection, not only part of one whole. The denominator names the number of equal groups and the numerator names how many groups are selected.
+Uma fração pode descrever parte de uma coleção, não apenas parte de um todo. O denominador indica o número de grupos iguais e o numerador indica quantos grupos são selecionados.
 
-## Equal groups
+## Grupos iguais
 
-Divide the set into as many equal groups as the denominator. The number per group is the total divided by the denominator. This step requires the total to be divisible by the denominator.
+Divida o conjunto em tantos grupos iguais quantos forem o denominador. O número por grupo é o total dividido pelo denominador. Esta etapa exige que o total seja divisível pelo denominador.
 
-## The selected groups
+## Os grupos selecionados
 
-Multiply the number per group by the numerator. The result is the number of objects in the selected part. The remainder is the total minus that selected count.
+Multiplique o número por grupo pelo numerador. O resultado é o número de objetos na parte selecionada. O resto é o total menos essa contagem selecionada.
 
-## The remainder
+## O resto
 
-The unselected objects form the rest of the set. Their count is the total minus the selected count. The selected and remaining counts add back to the whole set.
+Os objetos não selecionados formam o restante do conjunto. Sua contagem é o total menos a contagem selecionada. As contagens selecionada e restante somam de volta o conjunto inteiro.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.
 
-Practice should be answered without a calculator first. Write the relation, substitute the published values and state the integer result. Then check the result against the defining identity or a second representation before moving to the next question.
+Os exercícios devem ser respondidos primeiro sem calculadora. Escreva a relação, substitua os valores publicados e indique o resultado inteiro. Em seguida, verifique o resultado com a identidade que o define ou com uma segunda representação antes de passar para a próxima questão.

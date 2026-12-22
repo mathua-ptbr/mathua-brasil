@@ -1,19 +1,19 @@
 {
   "concept": "frac.sub.missing_subtrahend",
-  "setup": "The amount removed in a subtraction is missing.",
+  "setup": "A quantidade retirada em uma subtração está faltando.",
   "steps": [
     {
       "fact": "a",
-      "say": "The subtraction starts from [[a]]/[[b]]."
+      "say": "A subtração começa em [[a]]/[[b]]."
     },
     {
       "fact": "",
-      "say": "Start minus part equals difference, so the part is the start minus the difference."
+      "say": "O valor inicial menos a parte é igual à diferença, então a parte é o valor inicial menos a diferença."
     },
     {
       "fact": "",
-      "say": "The subtrahend is what was taken away, which is the gap between the start and what is left."
+      "say": "O subtraendo é o que foi retirado, ou seja, a diferença entre o valor inicial e o que sobrou."
     }
   ],
-  "answer": "So the missing subtrahend is [[answer]]."
+  "answer": "Portanto, o subtraendo que falta é [[answer]]."
 }

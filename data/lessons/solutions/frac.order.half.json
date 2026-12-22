@@ -1,15 +1,15 @@
 {
   "concept": "frac.order.half",
-  "setup": "You are comparing three fractions to one half.",
+  "setup": "Você está comparando três frações com um meio.",
   "steps": [
     {
       "fact": "count",
-      "say": "One half is the benchmark that needs no common denominator: a fraction exceeds a half exactly when twice its numerator beats its denominator, which is a comparison of two whole numbers."
+      "say": "Um meio é a fração de referência que não precisa de denominador comum: uma fração supera um meio exatamente quando o dobro do seu numerador supera o seu denominador, o que é uma comparação entre dois números inteiros."
     },
     {
       "fact": "out_num",
-      "say": "Applying that to each of the three gives \\([[count]]\\) of them above a half. The benchmark works because a half is the one fraction whose numerator and denominator are the easiest to double."
+      "say": "Aplicando isso a cada uma das três, obtemos \\([[count]]\\) delas acima de um meio. A referência funciona porque um meio é a fração cujo numerador e denominador são os mais fáceis de dobrar."
     }
   ],
-  "answer": "So \\([[count]]\\) of the three fractions are greater than one half."
+  "answer": "Então \\([[count]]\\) das três frações são maiores que um meio."
 }

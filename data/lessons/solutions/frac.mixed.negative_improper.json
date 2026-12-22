@@ -1,19 +1,19 @@
 {
   "concept": "frac.mixed.negative_improper",
-  "setup": "A negative mixed number is written in another form.",
+  "setup": "Um número misto negativo é escrito em outra forma.",
   "steps": [
     {
       "fact": "w",
-      "say": "The mixed number is [[w]] whole units and [[a]]/[[b]]."
+      "say": "O número misto é [[w]] unidades inteiras e [[a]]/[[b]]."
     },
     {
       "fact": "",
-      "say": "The improper numerator is [[w]] times [[b]] plus [[a]], over [[b]]."
+      "say": "O numerador impróprio é [[w]] vezes [[b]] mais [[a]], sobre [[b]]."
     },
     {
       "fact": "",
-      "say": "The sign applies to the whole value, so the negative form carries a negative numerator or a negative whole part."
+      "say": "O sinal se aplica ao valor total, então a forma negativa carrega um numerador negativo ou uma parte inteira negativa."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

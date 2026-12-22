@@ -1,29 +1,29 @@
 [
   {
-    "label": "Divide by the greatest common factor",
-    "section": "The rule",
+    "label": "Divida pelo máximo divisor comum",
+    "section": "A regra",
     "subgoals": [
-      "List the common factors of both parts",
-      "Take the largest one",
-      "Divide numerator and denominator by it"
+      "Liste os divisores comuns das duas partes",
+      "Pegue o maior deles",
+      "Divida o numerador e o denominador por ele"
     ]
   },
   {
-    "label": "Forty five over sixty",
-    "section": "A worked example",
+    "label": "Quarenta e cinco sobre sessenta",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Find the greatest common factor",
-      "Divide both parts",
-      "Compare the result with the original"
+      "Encontre o máximo divisor comum",
+      "Divida as duas partes",
+      "Compare o resultado com o original"
     ]
   },
   {
-    "label": "Products and common factors",
-    "section": "Checking the result",
+    "label": "Produtos e divisores comuns",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Cross multiply the simplified fraction",
-      "Confirm no common factor remains",
-      "Explain why one step is enough"
+      "Faça a multiplicação cruzada da fração simplificada",
+      "Confirme que não resta nenhum divisor comum",
+      "Explique por que um passo é suficiente"
     ]
   }
 ]

@@ -1,19 +1,19 @@
 {
   "concept": "frac.add.missing_addend",
-  "setup": "One addend in a sum is missing.",
+  "setup": "Uma parcela de uma soma está faltando.",
   "steps": [
     {
       "fact": "a",
-      "say": "The known fraction is [[a]]/[[b]]."
+      "say": "A fração conhecida é [[a]]/[[b]]."
     },
     {
       "fact": "c",
-      "say": "The target sum has numerator [[c]]."
+      "say": "A soma desejada tem numerador [[c]]."
     },
     {
       "fact": "",
-      "say": "Subtracting the known addend from the total leaves the missing addend, so the answer is the gap between them."
+      "say": "Subtraindo a parcela conhecida do total, obtém-se a parcela que falta, então a resposta é a diferença entre elas."
     }
   ],
-  "answer": "So the missing addend is [[answer]]."
+  "answer": "Portanto, a parcela que falta é [[answer]]."
 }

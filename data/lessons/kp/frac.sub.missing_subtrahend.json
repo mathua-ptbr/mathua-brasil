@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subtract the difference",
-    "section": "The method",
+    "label": "Subtraia a diferença",
+    "section": "O método",
     "subgoals": [
-      "Name the unknown subtrahend",
-      "Subtract the difference from the minuend",
-      "Reduce the result"
+      "Nomeie o subtraendo desconhecido",
+      "Subtraia a diferença do minuendo",
+      "Reduza o resultado"
     ]
   },
   {
-    "label": "Seven ninths minus an unknown",
-    "section": "A worked difference",
+    "label": "Sete nonos menos um valor desconhecido",
+    "section": "Uma diferença resolvida",
     "subgoals": [
-      "Subtract the stated difference",
-      "Keep the denominator ninths",
-      "Repeat with a different denominator"
+      "Subtraia a diferença indicada",
+      "Mantenha o denominador nonos",
+      "Repita com um denominador diferente"
     ]
   },
   {
-    "label": "Restore the difference",
-    "section": "Checking the result",
+    "label": "Restaure a diferença",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Subtract the found value from the minuend",
-      "Confirm the stated difference",
-      "Check that the result is not negative"
+      "Subtraia o valor encontrado do minuendo",
+      "Confirme a diferença indicada",
+      "Verifique que o resultado não é negativo"
     ]
   }
 ]

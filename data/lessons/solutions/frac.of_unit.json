@@ -1,15 +1,15 @@
 {
   "concept": "frac.of_unit",
-  "setup": "You are writing a number of parts of a unit as a fraction of the whole unit.",
+  "setup": "Você está escrevendo uma quantidade de partes de uma unidade como fração da unidade inteira.",
   "steps": [
     {
       "fact": "total",
-      "say": "The unit has \\([[total]]\\) parts in all, so the fraction is the parts taken over that total."
+      "say": "A unidade tem \\([[total]]\\) partes ao todo, então a fração é as partes tomadas sobre esse total."
     },
     {
       "fact": "out_num",
-      "say": "Reducing gives \\(\\frac{[[out_num]]}{[[out_den]]}\\). Reducing matters for units whose part count is not a power of ten, such as an hour or a day."
+      "say": "Reduzindo, obtém-se \\(\\frac{[[out_num]]}{[[out_den]]}\\). Reduzir importa para unidades cuja contagem de partes não é uma potência de dez, como uma hora ou um dia."
     }
   ],
-  "answer": "So the fraction of the unit is \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
+  "answer": "Então a fração da unidade é \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
 }

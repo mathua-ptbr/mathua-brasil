@@ -1,15 +1,15 @@
 {
   "concept": "frac.lcd",
-  "setup": "The two fractions are \\(\\frac{1}{[[left_den]]}\\) and \\(\\frac{1}{[[right_den]]}\\), and you want their least common denominator.",
+  "setup": "As duas frações são \\(\\frac{1}{[[left_den]]}\\) e \\(\\frac{1}{[[right_den]]}\\), e você quer o menor denominador comum delas.",
   "steps": [
     {
       "fact": "left_den",
-      "say": "A common denominator of \\([[left_den]]\\) and \\([[right_den]]\\) is any number both divide, and the least one is their least common multiple."
+      "say": "Um denominador comum de \\([[left_den]]\\) e \\([[right_den]]\\) é qualquer número pelo qual ambos podem ser divididos, e o menor deles é o mínimo múltiplo comum."
     },
     {
       "fact": "out_num",
-      "say": "That multiple is \\([[out_num]]\\). Multiplying the two denominators always gives a common denominator too, but not the smallest, and using it means more reducing afterwards."
+      "say": "Esse múltiplo é \\([[out_num]]\\). Multiplicar os dois denominadores também sempre dá um denominador comum, mas não o menor, e usá-lo significa mais simplificações depois."
     }
   ],
-  "answer": "So the least common denominator is \\([[out_num]]\\)."
+  "answer": "Então o menor denominador comum é \\([[out_num]]\\)."
 }

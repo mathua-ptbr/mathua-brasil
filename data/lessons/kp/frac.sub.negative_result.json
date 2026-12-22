@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subtract the smaller from the larger",
-    "section": "The method",
+    "label": "Subtraia o menor do maior",
+    "section": "O método",
     "subgoals": [
-      "Compare the two fractions",
-      "Subtract in the usual order",
-      "Attach the sign of the larger term"
+      "Compare as duas frações",
+      "Subtraia na ordem usual",
+      "Anexe o sinal do termo maior"
     ]
   },
   {
-    "label": "Three eighths minus five eighths",
-    "section": "A worked difference",
+    "label": "Três oitavos menos cinco oitavos",
+    "section": "Uma diferença resolvida",
     "subgoals": [
-      "Subtract the numerators",
-      "Reduce the negative result",
-      "Repeat with unlike denominators"
+      "Subtraia os numeradores",
+      "Reduza o resultado negativo",
+      "Repita com denominadores diferentes"
     ]
   },
   {
-    "label": "Add the difference back",
-    "section": "Checking the result",
+    "label": "Some a diferença de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Add the result to the subtrahend",
-      "Confirm the minuend",
-      "Place the result left of zero"
+      "Some o resultado ao subtraendo",
+      "Confirme o minuendo",
+      "Coloque o resultado à esquerda do zero"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Add wholes, add fractions, carry",
-    "section": "The method",
+    "label": "Some os inteiros, some as frações, faça o reagrupamento",
+    "section": "O método",
     "subgoals": [
-      "Add the whole parts",
-      "Add the fractions over a common denominator",
-      "Carry one when the fraction sum reaches a whole"
+      "Some as partes inteiras",
+      "Some as frações com um denominador comum",
+      "Faça o reagrupamento de um quando a soma das frações atingir um inteiro"
     ]
   },
   {
-    "label": "Two and three quarters plus one and five sixths",
-    "section": "A worked sum",
+    "label": "Dois e três quartos mais um e cinco sextos",
+    "section": "Uma soma resolvida",
     "subgoals": [
-      "Convert the fractions to twelfths",
-      "Regroup nineteen twelfths",
-      "Add the whole parts with the carry"
+      "Converta as frações para doze avos",
+      "Reagrupe dezenove doze avos",
+      "Some as partes inteiras com o reagrupamento"
     ]
   },
   {
-    "label": "Convert both to improper form",
-    "section": "Checking the result",
+    "label": "Converta ambos para a forma imprópria",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Write both mixed numbers as improper fractions",
-      "Add over one denominator",
-      "Compare with the mixed result"
+      "Escreva ambos os números mistos como frações impróprias",
+      "Some com um denominador",
+      "Compare com o resultado misto"
     ]
   }
 ]

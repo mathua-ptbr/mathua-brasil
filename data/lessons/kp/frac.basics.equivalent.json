@@ -1,16 +1,16 @@
 [
   {
-    "label": "Model equivalent fractions",
+    "label": "Modelar frações equivalentes",
     "section": "Model Equivalent Fractions",
     "subgoals": [
-      "Model two fractions that name the same amount",
-      "Split parts into smaller equal parts",
-      "See the equivalence visually"
+      "Modelar duas frações que nomeiam a mesma quantidade",
+      "Dividir as partes em partes iguais menores",
+      "Ver a equivalência visualmente"
     ],
     "visual": {
       "type": "frac.line",
-      "title": "More parts, same point",
-      "caption": "Splitting every part into smaller equal parts multiplies the numerator and the denominator by the same number. The symbols change, but the number line point and the shaded area do not.",
+      "title": "Mais partes, mesmo ponto",
+      "caption": "Dividir cada parte em partes iguais menores multiplica o numerador e o denominador pelo mesmo número. Os símbolos mudam, mas o ponto na reta numérica e a área sombreada não.",
       "params": {
         "numerator": 1,
         "denominator": 2,
@@ -18,33 +18,33 @@
         "otherDenominator": 4
       },
       "predict": {
-        "question": "Are 1/2 and 2/4 the same point on the number line?",
+        "question": "1/2 e 2/4 são o mesmo ponto na reta numérica?",
         "options": [
-          "Yes, they name the same amount",
-          "No, 2/4 is larger",
-          "Only when the numerator is smaller"
+          "Sim, elas nomeiam a mesma quantidade",
+          "Não, 2/4 é maior",
+          "Somente quando o numerador é menor"
         ],
         "answer": 0,
-        "explain": "Split each half into two equal parts. The same point is now two of four parts, so 2/4 equals 1/2. The cross products 1 \u00d7 4 and 2 \u00d7 2 are equal."
+        "explain": "Divida cada metade em duas partes iguais. O mesmo ponto agora é duas de quatro partes, então 2/4 é igual a 1/2. Os produtos cruzados 1 × 4 e 2 × 2 são iguais."
       }
     }
   },
   {
-    "label": "Find equivalent fractions",
+    "label": "Encontrar frações equivalentes",
     "section": "Find Equivalent Fractions",
     "subgoals": [
-      "Multiply numerator and denominator by the same number",
-      "Keep the value unchanged",
-      "Generate a chain of equivalents"
+      "Multiplicar o numerador e o denominador pelo mesmo número",
+      "Manter o valor inalterado",
+      "Gerar uma cadeia de equivalentes"
     ]
   },
   {
-    "label": "Equivalent fractions property",
+    "label": "Propriedade das frações equivalentes",
     "section": "Equivalent Fractions Property",
     "subgoals": [
-      "State the property in words",
-      "Apply it to build equivalents",
-      "Use it to compare fractions"
+      "Enunciar a propriedade em palavras",
+      "Aplicá-la para construir equivalentes",
+      "Usá-la para comparar frações"
     ]
   }
 ]

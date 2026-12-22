@@ -1,29 +1,29 @@
 [
   {
-    "label": "The common denominator cancels",
-    "section": "The common denominator cancels",
+    "label": "O denominador comum se cancela",
+    "section": "O denominador comum se cancela",
     "subgoals": [
-      "State the relation for dividing fractions with a common denominator",
-      "Identify the quantities in the the common denominator cancels step",
-      "Carry out the the common denominator cancels computation"
+      "Enunciar a relação para dividir frações com um denominador comum",
+      "Identificar as quantidades na etapa em que o denominador comum se cancela",
+      "Realizar o cálculo da etapa em que o denominador comum se cancela"
     ]
   },
   {
-    "label": "Simplifying the quotient",
-    "section": "Simplifying the quotient",
+    "label": "Simplificando o quociente",
+    "section": "Simplificando o quociente",
     "subgoals": [
-      "State the relation for dividing fractions with a common denominator",
-      "Identify the quantities in the simplifying the quotient step",
-      "Carry out the simplifying the quotient computation"
+      "Enunciar a relação para dividir frações com um denominador comum",
+      "Identificar as quantidades na etapa de simplificação do quociente",
+      "Realizar o cálculo da etapa de simplificação do quociente"
     ]
   },
   {
-    "label": "The missing factor",
-    "section": "The missing factor",
+    "label": "O fator que falta",
+    "section": "O fator que falta",
     "subgoals": [
-      "State the relation for dividing fractions with a common denominator",
-      "Identify the quantities in the the missing factor step",
-      "Carry out the the missing factor computation"
+      "Enunciar a relação para dividir frações com um denominador comum",
+      "Identificar as quantidades na etapa do fator que falta",
+      "Realizar o cálculo da etapa do fator que falta"
     ]
   }
 ]

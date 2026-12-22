@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parts of equal size",
-    "section": "The definition",
+    "label": "Partes de tamanho igual",
+    "section": "A definição",
     "subgoals": [
-      "Split the whole into equal shares",
-      "Check that each share has the same measure",
-      "Name one share as a unit fraction"
+      "Dividir o todo em partes iguais",
+      "Verificar que cada parte tem a mesma medida",
+      "Nomear uma parte como fração unitária"
     ]
   },
   {
-    "label": "A rectangle cut into strips",
-    "section": "An example",
+    "label": "Um retângulo cortado em tiras",
+    "section": "Um exemplo",
     "subgoals": [
-      "Divide a twelve by five rectangle into four strips",
-      "Compute the area of each strip",
-      "Compare the shaded area with three quarters"
+      "Dividir um retângulo de doze por cinco em quatro tiras",
+      "Calcular a área de cada tira",
+      "Comparar a área sombreada com três quartos"
     ]
   },
   {
-    "label": "Why unequal cuts fail",
-    "section": "Why it matters",
+    "label": "Por que cortes desiguais falham",
+    "section": "Por que isso importa",
     "subgoals": [
-      "Show that four unequal pieces are not quarters",
-      "Connect equal parts with number line intervals",
-      "Apply the idea to fair sharing"
+      "Mostrar que quatro pedaços desiguais não são quartos",
+      "Relacionar partes iguais com intervalos na reta numérica",
+      "Aplicar a ideia à divisão justa"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Model fraction addition",
+    "label": "Modelar a adição de frações",
     "section": "Model Fraction Addition",
     "subgoals": [
-      "Model the first addend",
-      "Model the second addend",
-      "Count the shaded parts"
+      "Modelar a primeira parcela",
+      "Modelar a segunda parcela",
+      "Contar as partes sombreadas"
     ]
   },
   {
-    "label": "Add fractions with a common denominator",
+    "label": "Somar frações com denominador comum",
     "section": "Add Fractions with a Common Denominator",
     "subgoals": [
-      "Keep the denominator",
-      "Add the numerators",
-      "Simplify the result"
+      "Manter o denominador",
+      "Somar os numeradores",
+      "Simplificar o resultado"
     ]
   },
   {
-    "label": "Fraction addition rule",
+    "label": "Regra da adição de frações",
     "section": "Fraction Addition",
     "subgoals": [
-      "State the rule for same denominators",
-      "Apply it step by step",
-      "Check with a model"
+      "Enunciar a regra para denominadores iguais",
+      "Aplicá-la passo a passo",
+      "Conferir com um modelo"
     ]
   }
 ]

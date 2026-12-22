@@ -1,19 +1,19 @@
 {
-  "setup": "You are subtracting $\\frac{[[b_num]]}{[[b_den]]}$ from $\\frac{[[a_num]]}{[[a_den]]}$.",
+  "setup": "Você está subtraindo $\\frac{[[b_num]]}{[[b_den]]}$ de $\\frac{[[a_num]]}{[[a_den]]}$.",
   "steps": [
     {
       "fact": "lcm",
-      "say": "The bottoms are different, so put both over the smallest common multiple first: LCM([[a_den]], [[b_den]]) = [[lcm]]."
+      "say": "Os denominadores são diferentes, então coloque ambos sobre o menor múltiplo comum primeiro: MMC([[a_den]], [[b_den]]) = [[lcm]]."
     },
     {
       "fact": "a_scaled",
-      "say": "$\\frac{[[a_num]]}{[[a_den]]}$ stays as it is, and $\\frac{[[b_num]]}{[[b_den]]}$ becomes $\\frac{[[b_scaled]]}{[[lcm]]}$. (The bigger fraction is always written first, so the answer comes out positive.)"
+      "say": "$\\frac{[[a_num]]}{[[a_den]]}$ permanece como está, e $\\frac{[[b_num]]}{[[b_den]]}$ se torna $\\frac{[[b_scaled]]}{[[lcm]]}$. (A fração maior é sempre escrita primeiro, então a resposta sai positiva.)"
     },
     {
       "fact": "raw_num",
-      "say": "Now the bottoms match, so subtract the tops: [[a_scaled]] − [[b_scaled]] = [[raw_num]], out of [[raw_den]]."
+      "say": "Agora os denominadores são iguais, então subtraia os numeradores: [[a_scaled]] − [[b_scaled]] = [[raw_num]], sobre [[raw_den]]."
     }
   ],
-  "answer": "In lowest terms that is $\\frac{[[out_num]]}{[[out_den]]}$ — divide [[raw_num]] and [[raw_den]] by their common factor if they have one.",
+  "answer": "Na forma irredutível, isso é $\\frac{[[out_num]]}{[[out_den]]}$ — divida [[raw_num]] e [[raw_den]] pelo fator comum, se houver.",
   "concept": "frac.sub.diff"
 }

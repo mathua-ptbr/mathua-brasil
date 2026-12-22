@@ -1,17 +1,17 @@
-# Dividing a mixed number by a whole number
+# Dividindo um número misto por um número inteiro
 
-A mixed number divided by a whole number is a sharing problem. Convert the mixed number to an improper fraction, divide by the whole number and return to mixed form when the answer is larger than 1.
+Um número misto dividido por um número inteiro é um problema de partilha. Converta o número misto em uma fração imprópria, divida pelo número inteiro e volte à forma mista quando a resposta for maior que 1.
 
-## The method
+## O método
 
-Write \(w\frac{a}{b}\) as \(\frac{wb + a}{b}\), then divide by the whole number \(n\) by multiplying the denominator: the quotient is \(\frac{wb + a}{bn}\). The divisor \(n\) is positive, so it is never zero. Reduce the result and convert back if needed. With \(2\frac{1}{2}\) and 5 the quotient is \(\frac{1}{2}\). A quotient below 1 is a share of one whole, while a quotient above 1 names several wholes.
+Escreva \(w\frac{a}{b}\) como \(\frac{wb + a}{b}\) e, em seguida, divida pelo número inteiro \(n\) multiplicando o denominador: o quociente é \(\frac{wb + a}{bn}\). O divisor \(n\) é positivo, então nunca é zero. Reduza o resultado e converta de volta se necessário. Com \(2\frac{1}{2}\) e 5, o quociente é \(\frac{1}{2}\). Um quociente menor que 1 é uma parte de um inteiro, enquanto um quociente maior que 1 nomeia vários inteiros.
 
-## A worked example
+## Um exemplo resolvido
 
-Compute \(2\frac{1}{2} \div 5\). The mixed number is \(\frac{5}{2}\), so the quotient is \(\frac{5}{2} \times \frac{1}{5} = \frac{5}{10} = \frac{1}{2}\). Each of five shares receives one half. A case that stays above 1 is \(3\frac{3}{4} \div 3 = \frac{15}{4} \times \frac{1}{3} = \frac{15}{12} = \frac{5}{4}\), which is \(1\frac{1}{4}\).
+Calcule \(2\frac{1}{2} \div 5\). O número misto é \(\frac{5}{2}\), então o quociente é \(\frac{5}{2} \times \frac{1}{5} = \frac{5}{10} = \frac{1}{2}\). Cada uma das cinco partes recebe um meio. Um caso que permanece acima de 1 é \(3\frac{3}{4} \div 3 = \frac{15}{4} \times \frac{1}{3} = \frac{15}{12} = \frac{5}{4}\), que é \(1\frac{1}{4}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Multiply the quotient by the whole number: \(5 \times \frac{1}{2} = \frac{5}{2}\), which is \(2\frac{1}{2}\). For the second case, \(3 \times \frac{5}{4} = \frac{15}{4}\), which is \(3\frac{3}{4}\). Both checks restore the mixed number, so the conversion and the division were correct.
+Multiplique o quociente pelo número inteiro: \(5 \times \frac{1}{2} = \frac{5}{2}\), que é \(2\frac{1}{2}\). Para o segundo caso, \(3 \times \frac{5}{4} = \frac{15}{4}\), que é \(3\frac{3}{4}\). Ambas as conferências restauram o número misto, então a conversão e a divisão estavam corretas.
 
-Dividing by a whole number divides the value into that many equal shares.
+Dividir por um número inteiro divide o valor nessa quantidade de partes iguais.

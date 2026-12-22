@@ -1,19 +1,19 @@
 {
   "concept": "frac.mult.scaling",
-  "setup": "A whole number is scaled by a fraction.",
+  "setup": "Um número inteiro é escalado por uma fração.",
   "steps": [
     {
       "fact": "a",
-      "say": "The scale factor is [[a]]/[[b]]."
+      "say": "O fator de escala é [[a]]/[[b]]."
     },
     {
       "fact": "w",
-      "say": "Scaling [[w]] by that factor multiplies [[w]] by the numerator and divides by the denominator."
+      "say": "Escalar [[w]] por esse fator multiplica [[w]] pelo numerador e divide pelo denominador."
     },
     {
       "fact": "",
-      "say": "A factor below 1 shrinks the original, a factor above 1 enlarges it and a factor of exactly 1 leaves it unchanged."
+      "say": "Um fator menor que 1 reduz o valor original, um fator maior que 1 o amplia e um fator exatamente igual a 1 o deixa inalterado."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

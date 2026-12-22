@@ -1,19 +1,19 @@
-# Estimating a sum of fractions
+# Estimando uma soma de frações
 
-An estimate for a sum of fractions comes from rounding each fraction to a nearby benchmark. The estimate gives the size of the answer before any common denominator is written.
+Uma estimativa para uma soma de frações vem de arredondar cada fração para uma fração de referência próxima. A estimativa dá o tamanho da resposta antes de qualquer denominador comum ser escrito.
 
-## The method
+## O método
 
-Replace each fraction by 0, \(\frac{1}{2}\) or 1, whichever is nearest. Add the replacements. Record whether each rounding went up or down, because the direction of the errors says whether the estimate is above or below the true sum.
+Substitua cada fração por 0, \(\frac{1}{2}\) ou 1, o que estiver mais próximo. Some as substituições. Registre se cada arredondamento foi para cima ou para baixo, porque a direção dos erros indica se a estimativa está acima ou abaixo da soma verdadeira.
 
-## A worked sum
+## Uma soma resolvida
 
-Estimate \(\frac{5}{8} + \frac{4}{9}\). The first fraction is close to \(\frac{1}{2}\) and the second is slightly below \(\frac{1}{2}\), so the estimate is 1. The exact sum is \(\frac{45}{72} + \frac{32}{72} = \frac{77}{72}\), which is \(1\frac{5}{72}\) and about 1.069. The estimate is low by roughly 0.07, which is the small amount by which the rounded values fell short.
+Estime \(\frac{5}{8} + \frac{4}{9}\). A primeira fração está próxima de \(\frac{1}{2}\) e a segunda está um pouco abaixo de \(\frac{1}{2}\), então a estimativa é 1. A soma exata é \(\frac{45}{72} + \frac{32}{72} = \frac{77}{72}\), que é \(1\frac{5}{72}\) e aproximadamente 1,069. A estimativa é baixa em cerca de 0,07, que é a pequena quantidade pela qual os valores arredondados ficaram aquém.
 
-A second case is \(\frac{11}{12} + \frac{7}{8}\). Both round up to 1, so the estimate is 2, while the exact sum is \(\frac{22}{24} + \frac{21}{24} = \frac{43}{24}\), about 1.79. Here both roundings went up, so the estimate is above the truth.
+Um segundo caso é \(\frac{11}{12} + \frac{7}{8}\). Ambos arredondam para 1, então a estimativa é 2, enquanto a soma exata é \(\frac{22}{24} + \frac{21}{24} = \frac{43}{24}\), aproximadamente 1,79. Aqui ambos os arredondamentos foram para cima, então a estimativa está acima do valor verdadeiro.
 
-## Checking the result
+## Conferindo o resultado
 
-Bracket the sum with one fraction rounded down and the other rounded up. For the first case, \(\frac{1}{2} + \frac{1}{2} = 1\) is a lower bracket and \(1 + \frac{1}{2} = 1.5\) is an upper bracket and 1.069 sits between them.
+Cerque a soma com uma fração arredondada para baixo e a outra arredondada para cima. Para o primeiro caso, \(\frac{1}{2} + \frac{1}{2} = 1\) é um limite inferior e \(1 + \frac{1}{2} = 1,5\) é um limite superior, e 1,069 fica entre eles.
 
-An estimate is trustworthy when its error direction is known.
+Uma estimativa é confiável quando a direção do seu erro é conhecida.

@@ -1,19 +1,19 @@
 {
   "concept": "frac.div.common_denominator",
-  "setup": "Divide [[a]]/[[c]] by [[b]]/[[c]]; the common denominator cancels, leaving [[a]]/[[b]].",
+  "setup": "Divida [[a]]/[[c]] por [[b]]/[[c]]; o denominador comum se cancela, restando [[a]]/[[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The first numerator is [[a]]."
+      "say": "O primeiro numerador é [[a]]."
     },
     {
       "fact": "b",
-      "say": "The second numerator is [[b]]."
+      "say": "O segundo numerador é [[b]]."
     },
     {
       "fact": "gcd",
-      "say": "The greatest common divisor of [[a]] and [[b]] is [[gcd]], so the simplified numerator and denominator are [[a]]/[[gcd]] and [[b]]/[[gcd]]."
+      "say": "O máximo divisor comum de [[a]] e [[b]] é [[gcd]], então o numerador e o denominador simplificados são [[a]]/[[gcd]] e [[b]]/[[gcd]]."
     }
   ],
-  "answer": "The requested integer is [[answer]]."
+  "answer": "O número inteiro solicitado é [[answer]]."
 }

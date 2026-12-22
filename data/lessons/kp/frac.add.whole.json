@@ -1,29 +1,29 @@
 [
   {
-    "label": "Give the whole a denominator",
-    "section": "The method",
+    "label": "Dê um denominador ao número inteiro",
+    "section": "O método",
     "subgoals": [
-      "Write the whole number over one",
-      "Rewrite it over the fraction denominator",
-      "Add the numerators"
+      "Escreva o número inteiro sobre um",
+      "Reescreva-o sobre o denominador da fração",
+      "Some os numeradores"
     ]
   },
   {
-    "label": "Two and three fifths",
-    "section": "A worked sum",
+    "label": "Dois e três quintos",
+    "section": "Uma soma resolvida",
     "subgoals": [
-      "Convert two to tenths",
-      "Add the numerators",
-      "Write the result as a mixed number"
+      "Converta dois em décimos",
+      "Some os numeradores",
+      "Escreva o resultado como número misto"
     ]
   },
   {
-    "label": "Subtract the whole back",
-    "section": "Checking the result",
+    "label": "Subtraia o inteiro de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Subtract the whole number from the sum",
-      "Compare with the original fraction",
-      "Check with decimal values"
+      "Subtraia o número inteiro da soma",
+      "Compare com a fração original",
+      "Confira com valores decimais"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
-  "setup": "You have $[[w1]] \\frac{[[n1]]}{[[den]]}$ meters of ribbon and buy $[[w2]] \\frac{[[n2]]}{[[den]]}$ meters more.",
+  "setup": "Você tem $[[w1]] \\frac{[[n1]]}{[[den]]}$ metros de fita e compra $[[w2]] \\frac{[[n2]]}{[[den]]}$ metros a mais.",
   "steps": [
     {
       "fact": "whole",
-      "say": "Both lengths are measured against the same denominator [[den]], so the wholes can be added directly: [[w1]] + [[w2]] = [[whole]]."
+      "say": "Os dois comprimentos são medidos com o mesmo denominador [[den]], então as partes inteiras podem ser somadas diretamente: [[w1]] + [[w2]] = [[whole]]."
     },
     {
       "fact": "rem",
-      "say": "The leftover sixteenths add to [[rem]] out of [[rem_den]]."
+      "say": "Os dezesseis avos restantes somam [[rem]] de [[rem_den]]."
     }
   ],
-  "answer": "So the total is $[[whole]] \\frac{[[rem]]}{[[rem_den]]}$ meters.",
+  "answer": "Então o total é $[[whole]] \\frac{[[rem]]}{[[rem_den]]}$ metros.",
   "concept": "frac.mixed.word"
 }

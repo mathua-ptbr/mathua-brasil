@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplying by the fraction",
-    "section": "Multiplying by the fraction",
+    "label": "Multiplicando pela fração",
+    "section": "Multiplicando pela fração",
     "subgoals": [
-      "Read of as multiply",
-      "Compute a fraction of a number",
-      "Say why the wording matters"
+      "Ler “de” como multiplicação",
+      "Calcular uma fração de um número",
+      "Explicar por que o enunciado importa"
     ]
   },
   {
-    "label": "Why the answer is whole here",
-    "section": "Why the answer is whole here",
+    "label": "Por que a resposta é inteira aqui",
+    "section": "Por que a resposta é inteira aqui",
     "subgoals": [
-      "Divide the whole by the denominator",
-      "Take the numerator's worth",
-      "Handle a denominator that does not divide"
+      "Dividir o inteiro pelo denominador",
+      "Tomar a quantidade indicada pelo numerador",
+      "Lidar com um denominador que não divide"
     ]
   },
   {
-    "label": "The same as sharing",
-    "section": "The same as sharing",
+    "label": "O mesmo que repartir",
+    "section": "O mesmo que repartir",
     "subgoals": [
-      "Share and take",
-      "See why of means multiply",
-      "Check one reading against the other"
+      "Repartir e tomar",
+      "Ver por que “de” significa multiplicar",
+      "Conferir uma leitura com a outra"
     ]
   }
 ]

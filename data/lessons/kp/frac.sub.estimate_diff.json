@@ -1,29 +1,29 @@
 [
   {
-    "label": "Round both terms to landmarks",
-    "section": "The method",
+    "label": "Arredonde ambos os termos para valores de referência",
+    "section": "O método",
     "subgoals": [
-      "Round the minuend to a benchmark",
-      "Round the subtrahend to a benchmark",
-      "Subtract the rounded values"
+      "Arredonde o minuendo para um valor de referência",
+      "Arredonde o subtraendo para um valor de referência",
+      "Subtraia os valores arredondados"
     ]
   },
   {
-    "label": "Seven eighths minus five twelfths",
-    "section": "A worked difference",
+    "label": "Sete oitavos menos cinco doze avos",
+    "section": "Uma diferença resolvida",
     "subgoals": [
-      "Round both fractions to simple values",
-      "Compute the exact difference in twenty fourths",
-      "Compare the estimate with the exact value"
+      "Arredonde ambas as frações para valores simples",
+      "Calcule a diferença exata em vinte e quatro avos",
+      "Compare a estimativa com o valor exato"
     ]
   },
   {
-    "label": "A lower and an upper bound",
-    "section": "Checking the result",
+    "label": "Um limite inferior e um limite superior",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Subtract the larger subtrahend",
-      "Subtract the smaller subtrahend",
-      "Place the exact value between the bounds"
+      "Subtraia o subtraendo maior",
+      "Subtraia o subtraendo menor",
+      "Posicione o valor exato entre os limites"
     ]
   }
 ]

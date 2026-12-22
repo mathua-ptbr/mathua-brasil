@@ -1,17 +1,17 @@
-# Regrouping an improper sum
+# Reagrupando uma soma imprópria
 
-Adding mixed numbers can produce a fractional part of 1 or more. Regrouping carries each whole from the fractional part into the whole part, so the answer stays in standard mixed form.
+Somar números mistos pode produzir uma parte fracionária de 1 ou mais. O reagrupamento transporta cada inteiro da parte fracionária para a parte inteira, de modo que a resposta permaneça na forma mista padrão.
 
-## The method
+## O método
 
-Add the whole parts and add the fraction parts separately over a common denominator. If the fraction sum is at least 1, write it as a mixed number and add its whole part to the whole total. The fraction that remains is always below 1. The whole parts may be added in any order, because only the fractional part needs a common denominator.
+Some as partes inteiras e some as partes fracionárias separadamente sobre um denominador comum. Se a soma das frações for pelo menos 1, escreva-a como número misto e some sua parte inteira ao total das partes inteiras. A fração que resta é sempre menor que 1. As partes inteiras podem ser somadas em qualquer ordem, pois apenas a parte fracionária precisa de um denominador comum.
 
-## A worked sum
+## Uma soma resolvida
 
-Add \(2\frac{3}{4}\) and \(1\frac{5}{6}\). The fractions become \(\frac{9}{12}\) and \(\frac{10}{12}\), whose sum is \(\frac{19}{12}\). Regrouping gives \(1\frac{7}{12}\), so the whole total is \(2 + 1 + 1 = 4\) and the answer is \(4\frac{7}{12}\). The fractional part \(\frac{7}{12}\) is below 1, so no further carry is needed.
+Some \(2\frac{3}{4}\) e \(1\frac{5}{6}\). As frações se tornam \(\frac{9}{12}\) e \(\frac{10}{12}\), cuja soma é \(\frac{19}{12}\). O reagrupamento dá \(1\frac{7}{12}\), então o total das partes inteiras é \(2 + 1 + 1 = 4\) e a resposta é \(4\frac{7}{12}\). A parte fracionária \(\frac{7}{12}\) é menor que 1, então nenhum transporte adicional é necessário.
 
-## Checking the result
+## Conferindo o resultado
 
-Convert both mixed numbers to improper fractions: \(\frac{11}{4}\) and \(\frac{11}{6}\). Over twelfths they are \(\frac{33}{12}\) and \(\frac{22}{12}\), summing to \(\frac{55}{12}\), which is \(4\frac{7}{12}\). The decimal check is \(2.75 + 1.833 = 4.583\) and \(4 + \frac{7}{12}\) is about 4.583.
+Converta ambos os números mistos em frações impróprias: \(\frac{11}{4}\) e \(\frac{11}{6}\). Sobre doze avos, elas são \(\frac{33}{12}\) e \(\frac{22}{12}\), somando \(\frac{55}{12}\), que é \(4\frac{7}{12}\). A conferência decimal é \(2,75 + 1,833 = 4,583\) e \(4 + \frac{7}{12}\) é aproximadamente 4,583.
 
-A carry is the only difference between the mixed method and the improper method, so the two must agree.
+O transporte é a única diferença entre o método misto e o método das frações impróprias, então os dois devem concordar.

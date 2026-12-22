@@ -1,15 +1,15 @@
 {
   "concept": "frac.reciprocal",
-  "setup": "The fraction is \\(\\frac{[[in_num]]}{[[in_den]]}\\), and you are asked for its reciprocal.",
+  "setup": "A fração é \\(\\frac{[[in_num]]}{[[in_den]]}\\), e você deve encontrar o seu inverso.",
   "steps": [
     {
       "fact": "in_num",
-      "say": "The reciprocal turns the fraction over: the numerator \\([[in_num]]\\) becomes the denominator and the denominator \\([[in_den]]\\) becomes the numerator."
+      "say": "O inverso vira a fração de cabeça para baixo: o numerador \\([[in_num]]\\) passa a ser o denominador e o denominador \\([[in_den]]\\) passa a ser o numerador."
     },
     {
       "fact": "out_num",
-      "say": "So the reciprocal is \\(\\frac{[[out_num]]}{[[out_den]]}\\). Multiplying the two together gives 1, which is what defines a reciprocal."
+      "say": "Então o inverso é \\(\\frac{[[out_num]]}{[[out_den]]}\\). Multiplicando os dois juntos, obtemos 1, que é o que define um inverso."
     }
   ],
-  "answer": "So the reciprocal is \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
+  "answer": "Então o inverso é \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
 }

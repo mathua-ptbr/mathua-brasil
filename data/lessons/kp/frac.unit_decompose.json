@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fractions with numerator one",
-    "section": "Fractions with numerator one",
+    "label": "Frações com numerador um",
+    "section": "Frações com numerador um",
     "subgoals": [
-      "Define a unit fraction",
-      "Write a fraction as a sum of them",
-      "Read the size of each part"
+      "Definir uma fração unitária",
+      "Escrever uma fração como soma delas",
+      "Ler o tamanho de cada parte"
     ]
   },
   {
-    "label": "Decomposing one fraction",
-    "section": "Decomposing one fraction",
+    "label": "Decompor uma fração",
+    "section": "Decompondo uma fração",
     "subgoals": [
-      "Put the sum over a common denominator",
-      "Match the denominators",
-      "Name the greedy method"
+      "Colocar a soma sobre um denominador comum",
+      "Igualar os denominadores",
+      "Nomear o método guloso"
     ]
   },
   {
-    "label": "Why it is worth doing",
-    "section": "Why it is worth doing",
+    "label": "Por que vale a pena fazer isso",
+    "section": "Por que vale a pena fazer isso",
     "subgoals": [
-      "Connect unit fractions to sharing",
-      "See the series connection",
-      "Note the number-theory question"
+      "Conectar frações unitárias à partilha",
+      "Ver a conexão com séries",
+      "Observar a questão de teoria dos números"
     ]
   }
 ]

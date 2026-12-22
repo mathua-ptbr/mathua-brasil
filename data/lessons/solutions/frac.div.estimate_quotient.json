@@ -1,19 +1,19 @@
 {
   "concept": "frac.div.estimate_quotient",
-  "setup": "A quotient of two fractions is estimated.",
+  "setup": "Estima-se o quociente de duas frações.",
   "steps": [
     {
       "fact": "a",
-      "say": "The dividend is [[a]]/[[b]] and the divisor is [[c]]/[[d]]."
+      "say": "O dividendo é [[a]]/[[b]] e o divisor é [[c]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "The quotient answers how many copies of the divisor fit into the dividend."
+      "say": "O quociente responde quantas cópias do divisor cabem no dividendo."
     },
     {
       "fact": "",
-      "say": "Rewriting the division as multiplication by the reciprocal places the quotient on the same scale as whole numbers and benchmarks."
+      "say": "Reescrever a divisão como multiplicação pelo inverso (recíproco) coloca o quociente na mesma escala dos números inteiros e das frações de referência."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Então o valor pedido é [[answer]]."
 }

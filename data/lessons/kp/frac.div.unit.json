@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply by the denominator",
-    "section": "The method",
+    "label": "Multiplicar pelo denominador",
+    "section": "O método",
     "subgoals": [
-      "Identify the unit fraction divisor",
-      "Multiply the dividend by its denominator",
-      "Reduce the result"
+      "Identificar a fração unitária como divisor",
+      "Multiplicar o dividendo pelo seu denominador",
+      "Reduzir o resultado"
     ]
   },
   {
-    "label": "Three quarters divided by one eighth",
-    "section": "A worked quotient",
+    "label": "Três quartos divididos por um oitavo",
+    "section": "Um quociente resolvido",
     "subgoals": [
-      "Multiply three quarters by eight",
-      "Reduce the improper result",
-      "Read the quotient as a count of eighths"
+      "Multiplicar três quartos por oito",
+      "Reduzir o resultado impróprio",
+      "Ler o quociente como uma contagem de oitavos"
     ]
   },
   {
-    "label": "Multiply back by one eighth",
-    "section": "Checking the result",
+    "label": "Multiplicar de volta por um oitavo",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Multiply the quotient by one eighth",
-      "Confirm the dividend",
-      "Test a second unit fraction"
+      "Multiplicar o quociente por um oitavo",
+      "Confirmar o dividendo",
+      "Testar uma segunda fração unitária"
     ]
   }
 ]

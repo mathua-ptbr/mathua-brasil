@@ -1,16 +1,16 @@
 [
   {
-    "label": "Locate fractions on the number line",
+    "label": "Localizar frações na reta numérica",
     "section": "Locate Fractions and Mixed Numbers on the Number Line",
     "subgoals": [
-      "Divide the interval into equal parts",
-      "Count the parts from zero",
-      "Place the fraction correctly"
+      "Dividir o intervalo em partes iguais",
+      "Contar as partes a partir do zero",
+      "Posicionar a fração corretamente"
     ],
     "visual": {
       "type": "frac.line",
-      "title": "One point, counted from zero",
-      "caption": "Each denominator divides the same unit interval into equal parts, and the numerator counts how many parts to the right of zero. The marker is the fraction, and the bar shows the same count as area.",
+      "title": "Um ponto, contado a partir do zero",
+      "caption": "Cada denominador divide o mesmo intervalo unitário em partes iguais, e o numerador conta quantas partes à direita do zero. O marcador é a fração, e a barra mostra a mesma contagem como área.",
       "params": {
         "numerator": 3,
         "denominator": 4,
@@ -18,33 +18,33 @@
         "otherDenominator": 2
       },
       "predict": {
-        "question": "Which fraction sits farther to the right on the number line?",
+        "question": "Qual fração fica mais à direita na reta numérica?",
         "options": [
           "3/4",
           "1/2",
-          "They sit at the same point"
+          "Elas ficam no mesmo ponto"
         ],
         "answer": 0,
-        "explain": "At the same scale, 3/4 is 0.75 and 1/2 is 0.5. Three quarter-steps from zero pass the halfway point, so 3/4 is farther right."
+        "explain": "Na mesma escala, 3/4 é 0,75 e 1/2 é 0,5. Três passos de um quarto a partir do zero ultrapassam o ponto médio, então 3/4 fica mais à direita."
       }
     }
   },
   {
-    "label": "Order fractions",
+    "label": "Ordenar frações",
     "section": "Order Fractions and Mixed Numbers",
     "subgoals": [
-      "Compare positions on the number line",
-      "Order a set of fractions",
-      "Use the number line to verify"
+      "Comparar posições na reta numérica",
+      "Ordenar um conjunto de frações",
+      "Usar a reta numérica para verificar"
     ]
   },
   {
-    "label": "Equivalent fractions",
+    "label": "Frações equivalentes",
     "section": "Model Equivalent Fractions",
     "subgoals": [
-      "Model two names for the same point",
-      "Recognize equal spacing",
-      "Link equivalence to the number line"
+      "Modelar dois nomes para o mesmo ponto",
+      "Reconhecer espaçamentos iguais",
+      "Relacionar equivalência à reta numérica"
     ]
   }
 ]

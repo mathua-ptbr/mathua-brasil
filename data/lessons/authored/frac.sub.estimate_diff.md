@@ -1,17 +1,17 @@
-# Estimating a difference of fractions
+# Estimando uma diferença de frações
 
-An estimate for a difference rounds both fractions to nearby benchmarks before subtracting. It tells whether the answer is near zero, near one half or near a whole.
+Uma estimativa para uma diferença arredonda as duas frações para frações de referência próximas antes de subtrair. Ela indica se a resposta está perto de zero, perto de um meio ou perto de um inteiro.
 
-## The method
+## O método
 
-Round the minuend and the subtrahend separately to 0, \(\frac{1}{2}\) or 1. Subtract the rounded values. When both round in the same direction the error partly cancels and when they round in opposite directions the estimate moves by the sum of the two errors. A benchmark within one eighth of a fraction is usually close enough for a mental estimate.
+Arredonde o minuendo e o subtraendo separadamente para 0, \(\frac{1}{2}\) ou 1. Subtraia os valores arredondados. Quando os dois arredondam no mesmo sentido, o erro se cancela em parte, e quando arredondam em sentidos opostos, a estimativa se desloca pela soma dos dois erros. Uma fração de referência a menos de um oitavo de distância de uma fração costuma ser suficientemente próxima para uma estimativa mental.
 
-## A worked difference
+## Uma diferença resolvida
 
-Estimate \(\frac{7}{8} - \frac{5}{12}\). The first fraction rounds to 1 and the second to \(\frac{1}{2}\), so the estimate is \(\frac{1}{2}\). The exact difference over twenty fourths is \(\frac{21}{24} - \frac{10}{24} = \frac{11}{24}\), which is about 0.458. The estimate is high by \(\frac{1}{24}\), a small amount, because the two roundings moved in opposite directions.
+Estime \(\frac{7}{8} - \frac{5}{12}\). A primeira fração arredonda para 1 e a segunda para \(\frac{1}{2}\), então a estimativa é \(\frac{1}{2}\). A diferença exata em vinte e quatro avos é \(\frac{21}{24} - \frac{10}{24} = \frac{11}{24}\), que é aproximadamente 0,458. A estimativa é alta em \(\frac{1}{24}\), uma quantia pequena, porque os dois arredondamentos se moveram em sentidos opostos.
 
-## Checking the result
+## Conferindo o resultado
 
-Bracket the answer. Replacing the subtrahend by \(\frac{1}{2}\) gives the lower bound \(\frac{7}{8} - \frac{1}{2} = \frac{3}{8}\) and replacing it by \(\frac{1}{3}\) gives an upper bound near \(\frac{13}{24}\). The exact value \(\frac{11}{24}\) lies between \(\frac{9}{24}\) and \(\frac{13}{24}\), so the estimate is credible.
+Cerque a resposta. Substituir o subtraendo por \(\frac{1}{2}\) dá o limite inferior \(\frac{7}{8} - \frac{1}{2} = \frac{3}{8}\), e substituí-lo por \(\frac{1}{3}\) dá um limite superior próximo de \(\frac{13}{24}\). O valor exato \(\frac{11}{24}\) está entre \(\frac{9}{24}\) e \(\frac{13}{24}\), então a estimativa é crível.
 
-A difference estimate is useful when it comes with a bracket.
+Uma estimativa de diferença é útil quando vem acompanhada de um cerco.

@@ -1,17 +1,17 @@
-# Finding a missing subtrahend
+# Encontrando um subtraendo desconhecido
 
-The subtrahend is the number taken away in a subtraction. When it is unknown, it is the minuend minus the difference.
+O subtraendo é o número retirado em uma subtração. Quando ele é desconhecido, ele é o minuendo menos a diferença.
 
-## The method
+## O método
 
-From \(\frac{a}{b} - x = \frac{c}{d}\), add \(x\) and subtract \(\frac{c}{d}\) to obtain \(x = \frac{a}{b} - \frac{c}{d}\). Write both fractions over a common denominator, subtract the numerators and reduce. The result cannot exceed the minuend when the difference is nonnegative. The subtraction and the addition are inverse operations, so the recovered value is exact. For \(\frac{3}{4} - x = \frac{1}{4}\) the subtrahend is \(\frac{1}{2}\).
+De \(\frac{a}{b} - x = \frac{c}{d}\), some \(x\) e subtraia \(\frac{c}{d}\) para obter \(x = \frac{a}{b} - \frac{c}{d}\). Escreva as duas frações com um denominador comum, subtraia os numeradores e reduza. O resultado não pode exceder o minuendo quando a diferença é não negativa. A subtração e a adição são operações inversas, então o valor recuperado é exato. Para \(\frac{3}{4} - x = \frac{1}{4}\) o subtraendo é \(\frac{1}{2}\).
 
-## A worked difference
+## Uma diferença resolvida
 
-Solve \(\frac{7}{9} - x = \frac{2}{9}\). Subtracting the difference gives \(x = \frac{7}{9} - \frac{2}{9} = \frac{5}{9}\). A case with unlike denominators is \(\frac{5}{6} - x = \frac{1}{3}\). The difference becomes \(\frac{2}{6}\), so \(x = \frac{5}{6} - \frac{2}{6} = \frac{3}{6} = \frac{1}{2}\). The unknown is a half, which is smaller than five sixths and larger than the difference.
+Resolva \(\frac{7}{9} - x = \frac{2}{9}\). Subtraindo a diferença, obtém-se \(x = \frac{7}{9} - \frac{2}{9} = \frac{5}{9}\). Um caso com denominadores diferentes é \(\frac{5}{6} - x = \frac{1}{3}\). A diferença se torna \(\frac{2}{6}\), então \(x = \frac{5}{6} - \frac{2}{6} = \frac{3}{6} = \frac{1}{2}\). O desconhecido é um meio, que é menor que cinco sextos e maior que a diferença.
 
-## Checking the result
+## Conferindo o resultado
 
-Subtract the found value from the minuend: \(\frac{5}{6} - \frac{1}{2} = \frac{5}{6} - \frac{3}{6} = \frac{2}{6} = \frac{1}{3}\), which is the stated difference. The first case checks as \(\frac{7}{9} - \frac{5}{9} = \frac{2}{9}\). A decimal check gives \(0.8333 - 0.5 = 0.3333\), matching one third.
+Subtraia o valor encontrado do minuendo: \(\frac{5}{6} - \frac{1}{2} = \frac{5}{6} - \frac{3}{6} = \frac{2}{6} = \frac{1}{3}\), que é a diferença indicada. O primeiro caso se confere como \(\frac{7}{9} - \frac{5}{9} = \frac{2}{9}\). Uma conferência decimal dá \(0,8333 - 0,5 = 0,3333\), correspondendo a um terço.
 
-The unknown subtrahend is the part of the minuend that the difference does not account for.
+O subtraendo desconhecido é a parte do minuendo que a diferença não contabiliza.

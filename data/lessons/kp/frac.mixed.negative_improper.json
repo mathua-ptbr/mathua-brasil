@@ -1,29 +1,29 @@
 [
   {
-    "label": "Keep the sign outside the conversion",
-    "section": "The method",
+    "label": "Mantenha o sinal fora da conversão",
+    "section": "O método",
     "subgoals": [
-      "Convert the positive mixed number to an improper fraction",
-      "Attach the negative sign to the whole result",
-      "Do not subtract the fraction part"
+      "Converta o número misto positivo em fração imprópria",
+      "Anexe o sinal negativo ao resultado final",
+      "Não subtraia a parte fracionária"
     ]
   },
   {
-    "label": "Negative two and three quarters",
-    "section": "A worked example",
+    "label": "Menos dois e três quartos",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Convert two and three quarters",
-      "Attach the negative sign",
-      "Compare with the common wrong answer"
+      "Converta dois e três quartos",
+      "Anexe o sinal negativo",
+      "Compare com a resposta errada comum"
     ]
   },
   {
-    "label": "Decimal and division checks",
-    "section": "Checking the result",
+    "label": "Verificações com decimal e divisão",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Write the improper fraction as a decimal",
-      "Confirm the mixed number value",
-      "Test a second negative mixed number"
+      "Escreva a fração imprópria como decimal",
+      "Confirme o valor do número misto",
+      "Teste um segundo número misto negativo"
     ]
   }
 ]

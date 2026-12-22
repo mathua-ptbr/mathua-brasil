@@ -1,19 +1,19 @@
 {
   "concept": "frac.mixed.to_decimal",
-  "setup": "This instance for Mixed numbers as decimals publishes [[whole]], [[numerator]].",
+  "setup": "Esta instância para Números mistos como decimais publica [[whole]], [[numerator]].",
   "steps": [
     {
       "fact": "whole",
-      "say": "Read [[whole]] from the generated instance."
+      "say": "Leia [[whole]] da instância gerada."
     },
     {
       "fact": "numerator",
-      "say": "Read [[numerator]] from the generated instance."
+      "say": "Leia [[numerator]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Mixed numbers as decimals. The requested value is [[answer]]."
+      "say": "Aplique a relação para Números mistos como decimais. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

@@ -1,17 +1,17 @@
-# Subtracting three fractions
+# Subtraindo três frações
 
-A chain of two subtractions is performed in order or combined over one denominator. The first term is the minuend and each later term is removed from the running value.
+Uma cadeia de duas subtrações é realizada em ordem ou combinada sobre um único denominador. O primeiro termo é o minuendo e cada termo seguinte é retirado do valor corrente.
 
-## The method
+## O método
 
-Compute \(\frac{a}{b} - \frac{c}{d} - \frac{e}{f}\) from left to right. Subtract the second fraction from the first, then subtract the third from that result. Alternatively, write all three over a common denominator and subtract both numerators from the first. Subtraction is not associative, so the order must not be rearranged. With \(\frac{5}{6} - \frac{1}{6} - \frac{1}{6}\) the remainder is \(\frac{1}{2}\).
+Calcule \(\frac{a}{b} - \frac{c}{d} - \frac{e}{f}\) da esquerda para a direita. Subtraia a segunda fração da primeira, depois subtraia a terceira desse resultado. Como alternativa, escreva as três sobre um denominador comum e subtraia ambos os numeradores do primeiro. A subtração não é associativa, então a ordem não deve ser rearranjada. Com \(\frac{5}{6} - \frac{1}{6} - \frac{1}{6}\) o resto é \(\frac{1}{2}\).
 
-## A worked difference
+## Uma diferença resolvida
 
-Compute \(\frac{7}{8} - \frac{1}{4} - \frac{3}{8}\). The quarter becomes \(\frac{2}{8}\), so the chain is \(\frac{7}{8} - \frac{2}{8} = \frac{5}{8}\), then \(\frac{5}{8} - \frac{3}{8} = \frac{2}{8} = \frac{1}{4}\). A second case is \(\frac{5}{6} - \frac{1}{3} - \frac{1}{4}\), which becomes \(\frac{10}{12} - \frac{4}{12} - \frac{3}{12} = \frac{3}{12} = \frac{1}{4}\).
+Calcule \(\frac{7}{8} - \frac{1}{4} - \frac{3}{8}\). O quarto se torna \(\frac{2}{8}\), então a cadeia é \(\frac{7}{8} - \frac{2}{8} = \frac{5}{8}\), depois \(\frac{5}{8} - \frac{3}{8} = \frac{2}{8} = \frac{1}{4}\). Um segundo caso é \(\frac{5}{6} - \frac{1}{3} - \frac{1}{4}\), que se torna \(\frac{10}{12} - \frac{4}{12} - \frac{3}{12} = \frac{3}{12} = \frac{1}{4}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Add the result back to both subtrahends: \(\frac{1}{4} + \frac{1}{4} + \frac{3}{8} = \frac{2}{8} + \frac{2}{8} + \frac{3}{8} = \frac{7}{8}\), which is the minuend. For the second case, \(\frac{1}{4} + \frac{1}{3} + \frac{1}{4}\) combines to \(\frac{5}{6}\). A mismatch in either check points to the order of subtraction.
+Some o resultado de volta aos dois subtraendos: \(\frac{1}{4} + \frac{1}{4} + \frac{3}{8} = \frac{2}{8} + \frac{2}{8} + \frac{3}{8} = \frac{7}{8}\), que é o minuendo. Para o segundo caso, \(\frac{1}{4} + \frac{1}{3} + \frac{1}{4}\) se combina em \(\frac{5}{6}\). Uma divergência em qualquer uma das conferências aponta para a ordem da subtração.
 
-Two subtractions remove two parts and the remainder plus both parts restores the start.
+Duas subtrações removem duas partes e o resto mais ambas as partes restaura o início.

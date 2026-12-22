@@ -1,17 +1,17 @@
-# Checking equivalence by cross multiplication
+# Verificando equivalência por multiplicação cruzada
 
-Two fractions are equal exactly when their cross products agree. The test replaces an equivalence question with one multiplication on each side.
+Duas frações são iguais exatamente quando seus produtos cruzados coincidem. O teste substitui uma pergunta de equivalência por uma multiplicação de cada lado.
 
-## The rule
+## A regra
 
-For fractions \(\frac{a}{b}\) and \(\frac{c}{d}\) with nonzero denominators, \(\frac{a}{b} = \frac{c}{d}\) holds exactly when \(ad = bc\). Multiplying both sides by the product \(bd\), which is nonzero, clears both denominators and leaves that equation. The rule works for negative fractions as well, because the multiplier is nonzero and no inequality is reversed. The pair \(\frac{2}{3}\) and \(\frac{4}{6}\) passes because \(2 \times 6 = 12\) and \(3 \times 4 = 12\).
+Para as frações \(\frac{a}{b}\) e \(\frac{c}{d}\) com denominadores não nulos, \(\frac{a}{b} = \frac{c}{d}\) vale exatamente quando \(ad = bc\). Multiplicando ambos os lados pelo produto \(bd\), que é não nulo, eliminam-se os dois denominadores e resta essa equação. A regra funciona também para frações negativas, porque o multiplicador é não nulo e nenhuma desigualdade é invertida. O par \(\frac{2}{3}\) e \(\frac{4}{6}\) passa porque \(2 \times 6 = 12\) e \(3 \times 4 = 12\).
 
-## A worked example
+## Um exemplo resolvido
 
-Test \(\frac{6}{8}\) against \(\frac{9}{12}\). The cross products are \(6 \times 12 = 72\) and \(8 \times 9 = 72\), so the fractions are equal. Both reduce to \(\frac{3}{4}\), which confirms the test. The pair \(\frac{4}{6}\) and \(\frac{6}{9}\) also passes, with 36 on each side. A pair such as \(\frac{3}{5}\) and \(\frac{5}{8}\) gives 24 against 25 and is not equal.
+Teste \(\frac{6}{8}\) contra \(\frac{9}{12}\). Os produtos cruzados são \(6 \times 12 = 72\) e \(8 \times 9 = 72\), então as frações são iguais. Ambas se reduzem a \(\frac{3}{4}\), o que confirma o teste. O par \(\frac{4}{6}\) e \(\frac{6}{9}\) também passa, com 36 de cada lado. Um par como \(\frac{3}{5}\) e \(\frac{5}{8}\) dá 24 contra 25 e não é igual.
 
-## Checking the result
+## Conferindo o resultado
 
-Reduce each fraction to lowest terms as a second check or divide both products by a common factor. When the products differ, their order also tells which fraction is larger, so the test answers a comparison at the same time. For the pair \(\frac{3}{5}\) and \(\frac{5}{8}\), the products 24 and 25 differ, so the values differ. A zero denominator invalidates the test, so check the denominators first.
+Reduza cada fração à forma irredutível como segunda verificação ou divida ambos os produtos por um fator comum. Quando os produtos diferem, sua ordem também indica qual fração é maior, de modo que o teste responde a uma comparação ao mesmo tempo. Para o par \(\frac{3}{5}\) e \(\frac{5}{8}\), os produtos 24 e 25 diferem, então os valores diferem. Um denominador nulo invalida o teste, portanto verifique os denominadores primeiro.
 
-Cross multiplication is reliable because it is only a cleared-denominator comparison.
+A multiplicação cruzada é confiável porque é apenas uma comparação com denominadores eliminados.

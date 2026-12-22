@@ -1,29 +1,29 @@
 [
   {
-    "label": "Borrow one whole",
-    "section": "The method",
+    "label": "Emprestar um inteiro",
+    "section": "O método",
     "subgoals": [
-      "Write the whole number with a fractional part",
-      "Borrow one as a fraction equal to one",
-      "Subtract wholes and fractions separately"
+      "Escrever o número inteiro com uma parte fracionária",
+      "Emprestar um como uma fração igual a um",
+      "Subtrair as partes inteiras e as frações separadamente"
     ]
   },
   {
-    "label": "Five minus two and three quarters",
-    "section": "A worked difference",
+    "label": "Cinco menos dois e três quartos",
+    "section": "Uma diferença resolvida",
     "subgoals": [
-      "Rewrite five as four and four quarters",
-      "Subtract the whole parts",
-      "Subtract the fraction parts"
+      "Reescrever cinco como quatro e quatro quartos",
+      "Subtrair as partes inteiras",
+      "Subtrair as partes fracionárias"
     ]
   },
   {
-    "label": "Add the difference back",
-    "section": "Checking the result",
+    "label": "Somar a diferença de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Add the result to the subtrahend",
-      "Confirm the original whole number",
-      "Check a case with unlike denominators"
+      "Somar o resultado ao subtraendo",
+      "Confirmar o número inteiro original",
+      "Verificar um caso com denominadores diferentes"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# The fraction remaining
+# A fração restante
 
-## The whole is one
+## O todo é um
 
-The remaining part of a whole is found by subtracting what is used from one, written over the same denominator. A tank that is three quarters full is one quarter empty, and the subtraction is the whole calculation.
+A parte restante de um todo é encontrada subtraindo o que foi usado de um, escrito sobre o mesmo denominador. Um tanque que está três quartos cheio está um quarto vazio, e a subtração é o cálculo completo.
 
-Writing the whole as a fraction over the denominator is the step that makes the subtraction possible, and it is the same conversion a whole-number subtraction needs.
+Escrever o todo como uma fração sobre o denominador é o passo que torna a subtração possível, e é a mesma conversão que uma subtração de números inteiros exige.
 
-## Reading it as a remainder
+## Lendo como um resto
 
-The answer is a fraction of the whole rather than a count, so it is comparable to the part used and the two together make one. That check is worth doing: the used and remaining fractions must sum to a whole.
+A resposta é uma fração do todo, e não uma contagem, então ela é comparável à parte usada e as duas juntas formam um. Vale a pena fazer essa verificação: as frações usada e restante devem somar um todo.
 
-A negative answer means the parts were swapped, and an answer larger than the used part means the subtraction was of the wrong quantity.
+Uma resposta negativa significa que as partes foram trocadas, e uma resposta maior que a parte usada significa que a subtração foi da quantidade errada.
 
-## Why the wording matters
+## Por que o enunciado importa
 
-Questions about what is left, what remains and how much is empty are all the same computation, and recognising the wording is what turns a word problem into the arithmetic. That recognition is the whole difficulty of the applied problems, not the subtraction itself.
+Perguntas sobre o que sobrou, o que resta e quanto está vazio são todas o mesmo cálculo, e reconhecer o enunciado é o que transforma um problema em aritmética. Esse reconhecimento é toda a dificuldade dos problemas aplicados, não a subtração em si.
 
-The same reading applies to a fraction of a group that has been partly used, which is why this concept sits beside the fraction-of-a-number one.
+A mesma leitura se aplica a uma fração de um grupo que foi parcialmente usado, e é por isso que este conceito fica ao lado do de fração de um número.

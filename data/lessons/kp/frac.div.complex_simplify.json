@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply by the reciprocal of the denominator",
-    "section": "The method",
+    "label": "Multiplique pelo inverso do denominador",
+    "section": "O método",
     "subgoals": [
-      "Identify the numerator fraction",
-      "Identify the denominator fraction",
-      "Multiply the numerator by the reciprocal of the denominator"
+      "Identifique a fração do numerador",
+      "Identifique a fração do denominador",
+      "Multiplique o numerador pelo inverso do denominador"
     ]
   },
   {
-    "label": "Three quarters over nine eighths",
-    "section": "A worked quotient",
+    "label": "Três quartos sobre nove oitavos",
+    "section": "Um quociente resolvido",
     "subgoals": [
-      "Invert the lower fraction",
-      "Multiply and cancel",
-      "Reduce the result"
+      "Inverta a fração de baixo",
+      "Multiplique e cancele",
+      "Reduza o resultado"
     ]
   },
   {
-    "label": "Rebuild the numerator",
-    "section": "Checking the result",
+    "label": "Reconstrua o numerador",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Multiply the result by the lower fraction",
-      "Confirm the upper fraction",
-      "Check that the denominator is nonzero"
+      "Multiplique o resultado pela fração de baixo",
+      "Confirme a fração de cima",
+      "Verifique que o denominador é diferente de zero"
     ]
   }
 ]

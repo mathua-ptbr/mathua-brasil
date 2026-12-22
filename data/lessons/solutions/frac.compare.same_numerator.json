@@ -1,19 +1,19 @@
 {
   "concept": "frac.compare.same_numerator",
-  "setup": "Compare the fractions [[a]]/[[b]] and [[a]]/[[c]]. They have the same numerator [[a]].",
+  "setup": "Compare as frações [[a]]/[[b]] e [[a]]/[[c]]. Elas têm o mesmo numerador [[a]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The shared numerator is [[a]]."
+      "say": "O numerador comum é [[a]]."
     },
     {
       "fact": "b",
-      "say": "The first denominator is [[b]]."
+      "say": "O primeiro denominador é [[b]]."
     },
     {
       "fact": "c",
-      "say": "The second denominator is [[c]]; with the same numerator, the smaller denominator gives the larger fraction."
+      "say": "O segundo denominador é [[c]]; com o mesmo numerador, o menor denominador resulta na maior fração."
     }
   ],
-  "answer": "The requested integer is [[answer]]."
+  "answer": "O número inteiro solicitado é [[answer]]."
 }

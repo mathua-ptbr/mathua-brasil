@@ -1,15 +1,15 @@
 {
-  "setup": "You are [[op_ing]] $\\frac{[[b]]}{[[den]]}$ from $\\frac{[[a]]}{[[den]]}$. The bottoms already match.",
+  "setup": "Você está [[op_ing]] $\\frac{[[b]]}{[[den]]}$ de $\\frac{[[a]]}{[[den]]}$. Os denominadores já são iguais.",
   "steps": [
     {
       "fact": "raw_num",
-      "say": "Same bottoms means you subtract the numerators directly: [[a]] − [[b]] = [[raw_num]]."
+      "say": "Denominadores iguais significam que você subtrai os numeradores diretamente: [[a]] − [[b]] = [[raw_num]]."
     },
     {
       "fact": "out_den",
-      "say": "The denominator [[den]] stays as it is, for the same reason it did when adding: the size of one whole has not changed."
+      "say": "O denominador [[den]] permanece como está, pelo mesmo motivo que permanecia na adição: o tamanho de um inteiro não mudou."
     }
   ],
-  "answer": "That is $\\frac{[[raw_num]]}{[[raw_den]]}$, in lowest terms $\\frac{[[out_num]]}{[[out_den]]}$.",
+  "answer": "Isso é $\\frac{[[raw_num]]}{[[raw_den]]}$, na forma irredutível $\\frac{[[out_num]]}{[[out_den]]}$.",
   "concept": "frac.sub.same"
 }

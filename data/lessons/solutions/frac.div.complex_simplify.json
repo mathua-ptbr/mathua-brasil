@@ -1,19 +1,19 @@
 {
   "concept": "frac.div.complex_simplify",
-  "setup": "A complex fraction is simplified.",
+  "setup": "Simplifica-se uma fração complexa.",
   "steps": [
     {
       "fact": "a",
-      "say": "The top fraction is [[a]]/[[b]] and the bottom fraction is [[c]]/[[d]]."
+      "say": "A fração de cima é [[a]]/[[b]] e a fração de baixo é [[c]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "A fraction of two fractions is a division, so it becomes the top fraction times the reciprocal of the bottom one."
+      "say": "Uma fração de duas frações é uma divisão, então ela se torna a fração de cima multiplicada pelo inverso (recíproco) da de baixo."
     },
     {
       "fact": "",
-      "say": "The resulting product is reduced by cancelling shared factors."
+      "say": "O produto resultante é reduzido cancelando os fatores comuns."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

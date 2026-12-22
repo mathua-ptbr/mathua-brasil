@@ -1,19 +1,19 @@
 {
-  "setup": "You are rewriting $\\frac{[[num]]}{[[den]]}$ by multiplying the top and the bottom by [[mult]].",
+  "setup": "Você está reescrevendo $\\frac{[[num]]}{[[den]]}$ multiplicando o numerador e o denominador por [[mult]].",
   "steps": [
     {
       "fact": "mult",
-      "say": "Multiplying the top and the bottom by the **same** number [[mult]] does not change the value — you are just counting in finer pieces, like cutting each piece into [[mult]] smaller ones."
+      "say": "Multiplicar o numerador e o denominador pelo **mesmo** número [[mult]] não altera o valor — você apenas está contando em pedaços menores, como cortar cada pedaço em [[mult]] pedaços menores."
     },
     {
       "fact": "eq_num",
-      "say": "The top goes from [[num]] to [[num]] × [[mult]] = [[eq_num]]."
+      "say": "O numerador passa de [[num]] para [[num]] × [[mult]] = [[eq_num]]."
     },
     {
       "fact": "eq_den",
-      "say": "The bottom goes from [[den]] to [[den]] × [[mult]] = [[eq_den]]."
+      "say": "O denominador passa de [[den]] para [[den]] × [[mult]] = [[eq_den]]."
     }
   ],
-  "answer": "So $\\frac{[[num]]}{[[den]]} = \\frac{[[eq_num]]}{[[eq_den]]}$, and the fraction is still worth exactly the same amount.",
+  "answer": "Então $\\frac{[[num]]}{[[den]]} = \\frac{[[eq_num]]}{[[eq_den]]}$, e a fração continua valendo exatamente a mesma quantidade.",
   "concept": "frac.basics.equivalent"
 }

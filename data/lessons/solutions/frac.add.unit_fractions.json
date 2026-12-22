@@ -1,19 +1,19 @@
 {
   "concept": "frac.add.unit_fractions",
-  "setup": "The question works with unit fractions, which have numerator 1.",
+  "setup": "A questão trabalha com frações unitárias, que têm numerador 1.",
   "steps": [
     {
       "fact": "",
-      "say": "A unit fraction has 1 on top, so its denominator alone names its size."
+      "say": "Uma fração unitária tem 1 em cima, então apenas o denominador indica o seu tamanho."
     },
     {
       "fact": "",
-      "say": "Adding unit fractions means rewriting them over a common denominator before the numerators can be added."
+      "say": "Somar frações unitárias significa reescrevê-las sobre um denominador comum antes que os numeradores possam ser somados."
     },
     {
       "fact": "",
-      "say": "The least common denominator is the smallest number that both denominators divide into."
+      "say": "O menor denominador comum é o menor número pelo qual ambos os denominadores são divisíveis."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Então o valor pedido é [[answer]]."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Share the amount among the groups",
-    "section": "The method",
+    "label": "Repartir a quantidade entre os grupos",
+    "section": "O método",
     "subgoals": [
-      "Identify the amount being shared",
-      "Identify the number of shares",
-      "Divide the amount by the number of shares"
+      "Identificar a quantidade que está sendo repartida",
+      "Identificar o número de partes",
+      "Dividir a quantidade pelo número de partes"
     ]
   },
   {
-    "label": "Three quarters shared among three",
-    "section": "A worked quotient",
+    "label": "Três quartos repartidos entre três",
+    "section": "Um quociente resolvido",
     "subgoals": [
-      "Divide the fraction by the whole number",
-      "Reduce the result",
-      "State the size of one share"
+      "Dividir a fração pelo número inteiro",
+      "Reduzir o resultado",
+      "Indicar o tamanho de uma parte"
     ]
   },
   {
-    "label": "Multiply one share by the number of shares",
-    "section": "Checking the result",
+    "label": "Multiplicar uma parte pelo número de partes",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Multiply the share by the number of recipients",
-      "Confirm the original amount",
-      "Check a second sharing case"
+      "Multiplicar a parte pelo número de destinatários",
+      "Confirmar a quantidade original",
+      "Verificar um segundo caso de repartição"
     ]
   }
 ]

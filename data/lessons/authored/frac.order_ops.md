@@ -1,19 +1,19 @@
-# Order of operations with fractions
+# Ordem das operações com frações
 
-## Multiplication first
+## Multiplicação primeiro
 
-Fractions obey the same order of operations as whole numbers, so a multiplication inside a sum is done first. In a sum of a fraction and a product, the product is computed before the addition.
+As frações obedecem à mesma ordem das operações que os números inteiros, então uma multiplicação dentro de uma soma é feita primeiro. Em uma soma de uma fração e um produto, o produto é calculado antes da adição.
 
-That order is the whole content of the rule, and it is the same rule the learner has already met with integers.
+Essa ordem é todo o conteúdo da regra, e é a mesma regra que o aluno já encontrou com números inteiros.
 
-## Then a common denominator
+## Depois, um denominador comum
 
-After the product is computed, the remaining step is an addition of fractions, which needs a common denominator. The sum is then reduced to lowest terms.
+Depois que o produto é calculado, o passo restante é uma adição de frações, que precisa de um denominador comum. A soma é então reduzida à forma irredutível.
 
-Keeping the two steps separate is what makes the arithmetic manageable: combine the products first, then find one common denominator rather than several.
+Manter os dois passos separados é o que torna a aritmética administrável: combine os produtos primeiro, depois encontre um único denominador comum em vez de vários.
 
-## What happens if you add first
+## O que acontece se você somar primeiro
 
-Adding before multiplying gives a different, wrong answer, and the difference is easy to demonstrate with small numbers. That demonstration is worth doing once, because the rule reads as arbitrary until the two answers are compared.
+Somar antes de multiplicar dá uma resposta diferente e errada, e a diferença é fácil de demonstrar com números pequenos. Vale a pena fazer essa demonstração uma vez, porque a regra parece arbitrária até que as duas respostas sejam comparadas.
 
-The same discipline applies to brackets and to division, so the fraction case is a special case of a rule the learner already has.
+A mesma disciplina se aplica aos parênteses e à divisão, então o caso das frações é um caso especial de uma regra que o aluno já domina.

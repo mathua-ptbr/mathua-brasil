@@ -1,15 +1,15 @@
 {
-  "setup": "In $\\frac{[[num]]}{[[den]]}$, the bar is split into [[den]] equal parts and [[num]] of them are taken.",
+  "setup": "Em $\\frac{[[num]]}{[[den]]}$, a barra é dividida em [[den]] partes iguais e [[num]] delas são tomadas.",
   "steps": [
     {
       "fact": "den",
-      "say": "The number underneath is the **denominator**, and its only job is to say how many equal parts the whole is cut into. Here that is [[den]]."
+      "say": "O número de baixo é o **denominador**, e sua única função é dizer em quantas partes iguais o inteiro é dividido. Aqui, isso é [[den]]."
     },
     {
       "fact": "num",
-      "say": "The number on top is the **numerator**: how many of those parts are actually there. Here that is [[num]]."
+      "say": "O número de cima é o **numerador**: quantas dessas partes estão realmente presentes. Aqui, isso é [[num]]."
     }
   ],
-  "answer": "So the fraction is read as \"[[num]] out of [[den]]\" — and the answer to this question is [[answer]].",
+  "answer": "Então a fração é lida como \"[[num]] de [[den]]\" — e a resposta para esta pergunta é [[answer]].",
   "concept": "frac.basics.parts"
 }

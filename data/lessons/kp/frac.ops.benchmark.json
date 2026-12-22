@@ -1,29 +1,29 @@
 [
   {
-    "label": "Model equivalent fractions",
+    "label": "Modelar frações equivalentes",
     "section": "Model Equivalent Fractions",
     "subgoals": [
-      "Model a fraction close to 0, 1/2, or 1",
-      "Compare shaded parts to half",
-      "Classify the benchmark"
+      "Modelar uma fração próxima de 0, 1/2 ou 1",
+      "Comparar as partes sombreadas com a metade",
+      "Classificar a fração de referência"
     ]
   },
   {
-    "label": "Locate fractions on the number line",
+    "label": "Localizar frações na reta numérica",
     "section": "Locate Fractions and Mixed Numbers on the Number Line",
     "subgoals": [
-      "Place the fraction between 0 and 1",
-      "Mark the halfway point",
-      "Decide the closer benchmark"
+      "Posicionar a fração entre 0 e 1",
+      "Marcar o ponto médio",
+      "Decidir a fração de referência mais próxima"
     ]
   },
   {
-    "label": "Order fractions",
+    "label": "Ordenar frações",
     "section": "Order Fractions and Mixed Numbers",
     "subgoals": [
-      "Rank fractions by benchmark",
-      "Order mixed numbers too",
-      "Verify on the number line"
+      "Classificar frações pela fração de referência",
+      "Ordenar também números mistos",
+      "Verificar na reta numérica"
     ]
   }
 ]

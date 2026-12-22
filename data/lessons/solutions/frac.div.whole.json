@@ -1,15 +1,15 @@
 {
-  "setup": "You are dividing $\\frac{[[num]]}{[[den]]}$ by the whole number [[whole]].",
+  "setup": "Você está dividindo $\\frac{[[num]]}{[[den]]}$ pelo número inteiro [[whole]].",
   "steps": [
     {
       "fact": "raw_den",
-      "say": "Dividing by a whole number is dividing by [[whole]]/1, so it multiplies the bottom instead of the top: [[den]] × [[whole]] = [[raw_den]]."
+      "say": "Dividir por um número inteiro é dividir por [[whole]]/1, então multiplica o denominador em vez do numerador: [[den]] × [[whole]] = [[raw_den]]."
     },
     {
       "fact": "raw_num",
-      "say": "The top [[raw_num]] is unchanged."
+      "say": "O numerador [[raw_num]] permanece inalterado."
     }
   ],
-  "answer": "In lowest terms that is $\\frac{[[out_num]]}{[[out_den]]}$.",
+  "answer": "Na forma irredutível, isso é $\\frac{[[out_num]]}{[[out_den]]}$.",
   "concept": "frac.div.whole"
 }

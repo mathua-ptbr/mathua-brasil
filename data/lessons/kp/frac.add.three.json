@@ -1,29 +1,29 @@
 [
   {
-    "label": "The same rule twice",
-    "section": "The same rule twice",
+    "label": "A mesma regra duas vezes",
+    "section": "A mesma regra duas vezes",
     "subgoals": [
-      "Apply the rule pairwise",
-      "Find a common denominator for three",
-      "Keep the denominators aligned"
+      "Aplicar a regra par a par",
+      "Encontrar um denominador comum para três",
+      "Manter os denominadores alinhados"
     ]
   },
   {
-    "label": "Keeping the denominator in view",
-    "section": "Keeping the denominator in view",
+    "label": "Mantendo o denominador à vista",
+    "section": "Mantendo o denominador à vista",
     "subgoals": [
-      "Write the common denominator once",
-      "Spot the error of adding tops only",
-      "Say why the wrong answer is too small"
+      "Escrever o denominador comum uma vez",
+      "Identificar o erro de somar apenas os numeradores",
+      "Explicar por que a resposta errada é pequena demais"
     ]
   },
   {
-    "label": "Reducing at the end",
-    "section": "Reducing at the end",
+    "label": "Simplificando no final",
+    "section": "Simplificando no final",
     "subgoals": [
-      "Reduce after adding",
-      "Say why a common denominator is rarely least",
-      "Estimate to check"
+      "Simplificar após somar",
+      "Explicar por que um denominador comum raramente é o menor",
+      "Estimar para conferir"
     ]
   }
 ]

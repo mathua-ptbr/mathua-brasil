@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parts of a unit",
-    "section": "Parts of a unit",
+    "label": "Partes de uma unidade",
+    "section": "Partes de uma unidade",
     "subgoals": [
-      "Count the unit's parts",
-      "Write the fraction",
-      "Read it as a fraction of the whole"
+      "Contar as partes da unidade",
+      "Escrever a fração",
+      "Ler como uma fração do todo"
     ]
   },
   {
-    "label": "Reducing the fraction",
-    "section": "Reducing the fraction",
+    "label": "Reduzindo a fração",
+    "section": "Reduzindo a fração",
     "subgoals": [
-      "Reduce to lowest terms",
-      "Say why reducing helps",
-      "Spot a decimal-friendly unit"
+      "Reduzir à forma irredutível",
+      "Explicar por que reduzir ajuda",
+      "Identificar uma unidade compatível com decimal"
     ]
   },
   {
-    "label": "Units that are not decimal",
-    "section": "Units that are not decimal",
+    "label": "Unidades que não são decimais",
+    "section": "Unidades que não são decimais",
     "subgoals": [
-      "Give the hour and the day",
-      "Say why tens are irrelevant",
-      "Use the conversion factor first"
+      "Indicar a hora e o dia",
+      "Explicar por que as dezenas são irrelevantes",
+      "Usar primeiro o fator de conversão"
     ]
   }
 ]

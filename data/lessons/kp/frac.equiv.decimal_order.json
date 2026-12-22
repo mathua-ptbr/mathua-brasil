@@ -1,29 +1,29 @@
 [
   {
-    "label": "One form for every entry",
-    "section": "The rule",
+    "label": "Uma forma para cada entrada",
+    "section": "A regra",
     "subgoals": [
-      "Convert every entry to decimals or to fractions",
-      "Keep enough decimal places to separate close values",
-      "Order the converted list"
+      "Converter cada entrada em decimal ou em fração",
+      "Manter casas decimais suficientes para separar valores próximos",
+      "Ordenar a lista convertida"
     ]
   },
   {
-    "label": "Four values in mixed form",
-    "section": "A worked example",
+    "label": "Quatro valores em forma mista",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Convert three fifths and seven twelfths",
-      "Write all four values to four places",
-      "Place them in increasing order"
+      "Converter três quintos e sete doze avos",
+      "Escrever todos os quatro valores com quatro casas",
+      "Colocá-los em ordem crescente"
     ]
   },
   {
-    "label": "Subtract the close pair",
-    "section": "Checking the result",
+    "label": "Subtrair o par próximo",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Compare the two closest values exactly",
-      "Compute their difference as a fraction",
-      "Confirm the position of the repeating decimal"
+      "Comparar exatamente os dois valores mais próximos",
+      "Calcular a diferença entre eles como fração",
+      "Confirmar a posição da dízima periódica"
     ]
   }
 ]

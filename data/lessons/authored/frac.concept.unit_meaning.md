@@ -1,17 +1,17 @@
-# The unit fraction one over n
+# A fração unitária um sobre n
 
-The unit fraction \(\frac{1}{n}\) is a single part of a whole that has been cut into \(n\) equal parts. Every other fraction is a count of such parts.
+A fração unitária \(\frac{1}{n}\) é uma única parte de um todo que foi dividido em \(n\) partes iguais. Toda outra fração é uma contagem dessas partes.
 
-## The definition
+## A definição
 
-Split one whole into \(n\) equal parts, where \(n\) is a positive whole number. One part is \(\frac{1}{n}\) and \(a\) parts give \(\frac{a}{n}\). For example \(\frac{5}{8}\) is five copies of \(\frac{1}{8}\). As \(n\) grows the parts shrink, so \(\frac{1}{3}\) is larger than \(\frac{1}{4}\), which is larger than \(\frac{1}{5}\).
+Divida um todo em \(n\) partes iguais, em que \(n\) é um número inteiro positivo. Uma parte é \(\frac{1}{n}\) e \(a\) partes dão \(\frac{a}{n}\). Por exemplo, \(\frac{5}{8}\) é cinco cópias de \(\frac{1}{8}\). À medida que \(n\) cresce, as partes diminuem, então \(\frac{1}{3}\) é maior que \(\frac{1}{4}\), que é maior que \(\frac{1}{5}\).
 
-## An example
+## Um exemplo
 
-The fraction \(\frac{3}{4}\) equals \(\frac{1}{4} + \frac{1}{4} + \frac{1}{4}\) and \(\frac{7}{10}\) equals seven copies of \(\frac{1}{10}\). On a number line from 0 to 1, marking every tenth places \(\frac{7}{10}\) at the seventh mark. The unit fraction also answers a division question: \(\frac{1}{4}\) is the result of sharing 1 among 4.
+A fração \(\frac{3}{4}\) é igual a \(\frac{1}{4} + \frac{1}{4} + \frac{1}{4}\) e \(\frac{7}{10}\) é igual a sete cópias de \(\frac{1}{10}\). Em uma reta numérica de 0 a 1, marcar cada décimo coloca \(\frac{7}{10}\) na sétima marca. A fração unitária também responde a uma pergunta de divisão: \(\frac{1}{4}\) é o resultado de repartir 1 entre 4.
 
-## Why it matters
+## Por que isso importa
 
-Unit fractions are the building blocks for addition, subtraction and division of fractions. A sum such as \(\frac{2}{5} + \frac{1}{5}\) counts copies of \(\frac{1}{5}\) and a division such as \(3 \div \frac{1}{4}\) asks how many quarters fit in 3. The reciprocal of the whole number \(n\) is exactly \(\frac{1}{n}\).
+As frações unitárias são os blocos de construção para a adição, a subtração e a divisão de frações. Uma soma como \(\frac{2}{5} + \frac{1}{5}\) conta cópias de \(\frac{1}{5}\) e uma divisão como \(3 \div \frac{1}{4}\) pergunta quantos quartos cabem em 3. O inverso (recíproco) do número inteiro \(n\) é exatamente \(\frac{1}{n}\).
 
-Counting copies of one unit fraction is the clearest way to see what a fraction measures.
+Contar cópias de uma fração unitária é a maneira mais clara de ver o que uma fração mede.

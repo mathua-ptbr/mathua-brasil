@@ -1,19 +1,19 @@
 {
   "concept": "frac.mixed.percent",
-  "setup": "A percent is being found from a fraction or a mixed number.",
+  "setup": "Está sendo encontrada uma porcentagem a partir de uma fração ou de um número misto.",
   "steps": [
     {
       "fact": "a",
-      "say": "The fractional part is [[a]]/[[b]]."
+      "say": "A parte fracionária é [[a]]/[[b]]."
     },
     {
       "fact": "",
-      "say": "A percent counts hundredths, so the value is scaled to a denominator of 100."
+      "say": "Uma porcentagem conta centésimos, então o valor é escalado para um denominador 100."
     },
     {
       "fact": "",
-      "say": "Multiplying by 100 after dividing the numerator by the denominator gives the percent."
+      "say": "Multiplicar por 100 depois de dividir o numerador pelo denominador dá a porcentagem."
     }
   ],
-  "answer": "So the percent asked for is [[answer]]."
+  "answer": "Então a porcentagem pedida é [[answer]]."
 }

@@ -1,17 +1,17 @@
-# Predicting whether a product is larger or smaller
+# Prevendo se um produto é maior ou menor
 
-A product can be predicted before it is computed by comparing the multiplier with 1. Multiplication by a fraction either shrinks the other factor, preserves it or enlarges it.
+Um produto pode ser previsto antes de ser calculado comparando o multiplicador com 1. A multiplicação por uma fração ou reduz o outro fator, ou o preserva, ou o aumenta.
 
-## The method
+## O método
 
-For a positive quantity \(q\) and a multiplier \(\frac{a}{b}\), the product is smaller than \(q\) when \(a < b\) and larger when \(a > b\). Equality holds when the multiplier is 1, the boundary between the two cases. The comparison needs the multiplier to be positive. The prediction concerns the size of the product relative to \(q\), not its size relative to 1.
+Para uma quantidade positiva \(q\) e um multiplicador \(\frac{a}{b}\), o produto é menor que \(q\) quando \(a < b\) e maior quando \(a > b\). A igualdade vale quando o multiplicador é 1, a fronteira entre os dois casos. A comparação exige que o multiplicador seja positivo. A previsão diz respeito ao tamanho do produto em relação a \(q\), não ao seu tamanho em relação a 1.
 
-## A worked product
+## Um produto resolvido
 
-Take \(q = \frac{7}{9}\). Multiplying by \(\frac{6}{5}\) gives \(\frac{42}{45} = \frac{14}{15}\), about 0.933, which is larger than \(\frac{7}{9}\), about 0.778. Multiplying by \(\frac{4}{5}\) gives \(\frac{28}{45}\), about 0.622, which is smaller. The order of the three values is \(\frac{28}{45}\), then \(\frac{7}{9}\), then \(\frac{14}{15}\).
+Tome \(q = \frac{7}{9}\). Multiplicando por \(\frac{6}{5}\), obtém-se \(\frac{42}{45} = \frac{14}{15}\), aproximadamente 0,933, que é maior que \(\frac{7}{9}\), aproximadamente 0,778. Multiplicando por \(\frac{4}{5}\), obtém-se \(\frac{28}{45}\), aproximadamente 0,622, que é menor. A ordem dos três valores é \(\frac{28}{45}\), depois \(\frac{7}{9}\), depois \(\frac{14}{15}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Divide each product by its multiplier. For the first, \(\frac{14}{15} \div \frac{6}{5} = \frac{14}{15} \times \frac{5}{6} = \frac{70}{90} = \frac{7}{9}\). For the second, \(\frac{28}{45} \div \frac{4}{5} = \frac{28}{45} \times \frac{5}{4} = \frac{140}{180} = \frac{7}{9}\). Both checks return the starting value, so both predictions hold.
+Divida cada produto pelo seu multiplicador. Para o primeiro, \(\frac{14}{15} \div \frac{6}{5} = \frac{14}{15} \times \frac{5}{6} = \frac{70}{90} = \frac{7}{9}\). Para o segundo, \(\frac{28}{45} \div \frac{4}{5} = \frac{28}{45} \times \frac{5}{4} = \frac{140}{180} = \frac{7}{9}\). Ambas as conferências retornam o valor inicial, então ambas as previsões se confirmam.
 
-The multiplier alone tells the direction and the division confirms it.
+O multiplicador sozinho indica a direção e a divisão a confirma.

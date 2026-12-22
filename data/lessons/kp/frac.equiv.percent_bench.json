@@ -1,29 +1,29 @@
 [
   {
-    "label": "Percent as a fraction of one hundred",
-    "section": "The rule",
+    "label": "Porcentagem como fração de cem",
+    "section": "A regra",
     "subgoals": [
-      "Write the percent over one hundred",
-      "Reduce to a familiar fraction",
-      "Use the common equivalents as landmarks"
+      "Escrever a porcentagem sobre cem",
+      "Reduzir a uma fração familiar",
+      "Usar as equivalências comuns como referências"
     ]
   },
   {
-    "label": "Three eighths against seven twentieths",
-    "section": "A worked example",
+    "label": "Três oitavos contra sete vinte avos",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Convert three eighths to a percent",
-      "Convert seven twentieths to a percent",
-      "Order the two values"
+      "Converter três oitavos em porcentagem",
+      "Converter sete vinte avos em porcentagem",
+      "Ordenar os dois valores"
     ]
   },
   {
-    "label": "Convert the percent back",
-    "section": "Checking the result",
+    "label": "Converter a porcentagem de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Write the percent over one hundred",
-      "Reduce the resulting fraction",
-      "Confirm the original fraction returns"
+      "Escrever a porcentagem sobre cem",
+      "Reduzir a fração resultante",
+      "Confirmar que a fração original retorna"
     ]
   }
 ]

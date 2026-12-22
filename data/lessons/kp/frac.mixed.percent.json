@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convert to an improper fraction first",
-    "section": "The method",
+    "label": "Converta primeiro para uma fração imprópria",
+    "section": "O método",
     "subgoals": [
-      "Write the mixed number as an improper fraction",
-      "Multiply by one hundred",
-      "Divide and attach the percent sign"
+      "Escreva o número misto como uma fração imprópria",
+      "Multiplique por cem",
+      "Divida e acrescente o sinal de porcentagem"
     ]
   },
   {
-    "label": "Two and a half as a percent",
-    "section": "A worked example",
+    "label": "Dois e meio como porcentagem",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Convert two and a half to five halves",
-      "Multiply by one hundred",
-      "Repeat with one and three quarters"
+      "Converta dois e meio em cinco meios",
+      "Multiplique por cem",
+      "Repita com um e três quartos"
     ]
   },
   {
-    "label": "Convert the percent back",
-    "section": "Checking the result",
+    "label": "Converta a porcentagem de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Write the percent over one hundred",
-      "Reduce to a mixed number",
-      "Check the percent of a convenient whole"
+      "Escreva a porcentagem sobre cem",
+      "Reduza a um número misto",
+      "Verifique a porcentagem de um inteiro conveniente"
     ]
   }
 ]

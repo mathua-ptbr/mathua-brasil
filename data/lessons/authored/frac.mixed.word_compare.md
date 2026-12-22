@@ -1,17 +1,17 @@
-# Mixed number comparison word problems
+# Problemas de comparação com números mistos
 
-A comparison word problem asks which of two measured quantities is larger. When both quantities are mixed numbers in the same unit, the comparison follows the same whole-then-fraction rule.
+Um problema de comparação pergunta qual de duas quantidades medidas é maior. Quando ambas as quantidades são números mistos na mesma unidade, a comparação segue a mesma regra: primeiro a parte inteira, depois a fração.
 
-## The method
+## O método
 
-Read both quantities in the same unit before comparing. Compare the whole parts and compare the fractional parts only when the wholes are equal. To report how much larger, subtract the smaller quantity from the larger. The lengths \(2\frac{1}{2}\) and \(2\frac{3}{4}\) differ by \(\frac{1}{4}\). Keeping the unit fixed prevents a false comparison between unlike measures.
+Leia as duas quantidades na mesma unidade antes de comparar. Compare as partes inteiras e compare as partes fracionárias apenas quando as partes inteiras forem iguais. Para indicar quanto maior, subtraia a quantidade menor da maior. Os comprimentos \(2\frac{1}{2}\) e \(2\frac{3}{4}\) diferem em \(\frac{1}{4}\). Manter a unidade fixa evita uma comparação falsa entre medidas diferentes.
 
-## A worked example
+## Um exemplo resolvido
 
-Two ropes measure \(3\frac{2}{3}\) metres and \(3\frac{3}{4}\) metres. The wholes are equal, so compare the fractions over twelfths: \(\frac{8}{12}\) against \(\frac{9}{12}\). The second rope is longer and the difference is \(\frac{1}{12}\) of a metre. A second pair is \(2\frac{5}{8}\) kilograms and \(2\frac{2}{3}\) kilograms, where the fractions are \(\frac{15}{24}\) and \(\frac{16}{24}\), so the second is heavier by \(\frac{1}{24}\) of a kilogram.
+Duas cordas medem \(3\frac{2}{3}\) metros e \(3\frac{3}{4}\) metros. As partes inteiras são iguais, então compare as frações em doze avos: \(\frac{8}{12}\) contra \(\frac{9}{12}\). A segunda corda é mais longa e a diferença é \(\frac{1}{12}\) de metro. Um segundo par é \(2\frac{5}{8}\) quilogramas e \(2\frac{2}{3}\) quilogramas, em que as frações são \(\frac{15}{24}\) e \(\frac{16}{24}\), então o segundo é mais pesado em \(\frac{1}{24}\) de quilograma.
 
-## Checking the result
+## Conferindo o resultado
 
-Add the difference back to the shorter quantity: \(3\frac{2}{3} + \frac{1}{12} = 3\frac{8}{12} + \frac{1}{12} = 3\frac{9}{12} = 3\frac{3}{4}\), which is the longer rope. For the weights, \(2\frac{5}{8} + \frac{1}{24} = 2\frac{15}{24} + \frac{1}{24} = 2\frac{16}{24} = 2\frac{2}{3}\).
+Some a diferença de volta à quantidade menor: \(3\frac{2}{3} + \frac{1}{12} = 3\frac{8}{12} + \frac{1}{12} = 3\frac{9}{12} = 3\frac{3}{4}\), que é a corda mais longa. Para os pesos, \(2\frac{5}{8} + \frac{1}{24} = 2\frac{15}{24} + \frac{1}{24} = 2\frac{16}{24} = 2\frac{2}{3}\).
 
-The whole parts settle most cases and the difference states the gap in the same unit.
+As partes inteiras resolvem a maioria dos casos e a diferença indica a distância na mesma unidade.

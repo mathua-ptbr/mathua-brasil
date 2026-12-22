@@ -1,29 +1,29 @@
 [
   {
-    "label": "The whole is one",
-    "section": "The whole is one",
+    "label": "O inteiro é um",
+    "section": "O todo é um",
     "subgoals": [
-      "Write the whole over the denominator",
-      "Subtract the used part",
-      "Convert before subtracting"
+      "Escrever o inteiro sobre o denominador",
+      "Subtrair a parte usada",
+      "Converter antes de subtrair"
     ]
   },
   {
-    "label": "Reading it as a remainder",
-    "section": "Reading it as a remainder",
+    "label": "Ler como um resto",
+    "section": "Lendo como um resto",
     "subgoals": [
-      "See it as a fraction of the whole",
-      "Check the two parts sum to one",
-      "Reject a negative answer"
+      "Ver como uma fração do inteiro",
+      "Verificar que as duas partes somam um",
+      "Rejeitar uma resposta negativa"
     ]
   },
   {
-    "label": "Why the wording matters",
-    "section": "Why the wording matters",
+    "label": "Por que o enunciado importa",
+    "section": "Por que o enunciado importa",
     "subgoals": [
-      "Recognise left and empty",
-      "Turn a word problem into arithmetic",
-      "Connect it to fractions of a group"
+      "Reconhecer restante e vazio",
+      "Transformar um problema em aritmética",
+      "Conectar com frações de um grupo"
     ]
   }
 ]

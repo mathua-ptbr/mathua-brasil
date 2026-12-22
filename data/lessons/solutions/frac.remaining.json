@@ -1,15 +1,15 @@
 {
   "concept": "frac.remaining",
-  "setup": "Part of a whole is used, and you are asked what fraction remains.",
+  "setup": "Uma parte de um todo é usada, e você deve determinar qual fração resta.",
   "steps": [
     {
       "fact": "out_num",
-      "say": "The whole is one, written over the same denominator as the part used, so the remainder is a subtraction from it."
+      "say": "O todo é um, escrito sobre o mesmo denominador da parte usada, então o resto é uma subtração a partir dele."
     },
     {
       "fact": "out_den",
-      "say": "That subtraction gives \\(\\frac{[[out_num]]}{[[out_den]]}\\). Reading the answer as a remainder is what makes it a fraction of the whole rather than a count of anything."
+      "say": "Essa subtração resulta em \\(\\frac{[[out_num]]}{[[out_den]]}\\). Ler a resposta como um resto é o que a torna uma fração do todo, e não uma contagem de qualquer coisa."
     }
   ],
-  "answer": "So the fraction remaining is \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
+  "answer": "Portanto, a fração restante é \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
 }

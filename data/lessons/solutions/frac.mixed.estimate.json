@@ -1,19 +1,19 @@
 {
   "concept": "frac.mixed.estimate",
-  "setup": "Two mixed numbers are combined and the result is estimated.",
+  "setup": "Dois números mistos são combinados e o resultado é estimado.",
   "steps": [
     {
       "fact": "w1",
-      "say": "The mixed numbers have whole parts [[w1]] and [[w2]]."
+      "say": "Os números mistos têm partes inteiras [[w1]] e [[w2]]."
     },
     {
       "fact": "",
-      "say": "The whole parts carry most of the size, so adding or subtracting them first gives a close estimate."
+      "say": "As partes inteiras concentram a maior parte do valor, então somá-las ou subtraí-las primeiro fornece uma estimativa próxima."
     },
     {
       "fact": "",
-      "say": "The fractional parts then adjust that estimate, and the nearest whole number is reported."
+      "say": "As partes fracionárias então ajustam essa estimativa, e o número inteiro mais próximo é apresentado."
     }
   ],
-  "answer": "So the estimate is [[answer]]."
+  "answer": "Portanto, a estimativa é [[answer]]."
 }

@@ -1,17 +1,17 @@
-# Whole numbers written as fractions
+# Números inteiros escritos como frações
 
-Every whole number can be written as a fraction with denominator 1 and in infinitely many other ways. The fraction notation then covers the whole numbers without a separate rule.
+Todo número inteiro pode ser escrito como uma fração com denominador 1 e de infinitas outras maneiras. A notação de fração então abrange os números inteiros sem uma regra separada.
 
-## The definition
+## A definição
 
-For a whole number \(n\) and a nonzero whole number \(k\), the identity \(n = \frac{n}{1} = \frac{kn}{k}\) holds. Multiplying the numerator and the denominator by the same number does not change the quotient, because dividing \(kn\) by \(k\) returns \(n\). The denominator must stay nonzero, so \(k\) is positive here. This is why 3 can be written as \(\frac{3}{1}\), as \(\frac{6}{2}\) or as \(\frac{12}{4}\).
+Para um número inteiro \(n\) e um número inteiro não nulo \(k\), vale a identidade \(n = \frac{n}{1} = \frac{kn}{k}\). Multiplicar o numerador e o denominador pelo mesmo número não altera o quociente, porque dividir \(kn\) por \(k\) retorna \(n\). O denominador deve permanecer não nulo, então \(k\) é positivo aqui. É por isso que 3 pode ser escrito como \(\frac{3}{1}\), como \(\frac{6}{2}\) ou como \(\frac{12}{4}\).
 
-## An example
+## Um exemplo
 
-To write 5 with denominator 3, multiply both parts of \(\frac{5}{1}\) by 3 and obtain \(\frac{15}{3}\). That form is useful in a subtraction: \(5 - \frac{4}{3} = \frac{15}{3} - \frac{4}{3} = \frac{11}{3}\), which is \(3\frac{2}{3}\). The same whole number also equals \(\frac{10}{2}\) and \(\frac{20}{4}\) and each form names the same point on the number line.
+Para escrever 5 com denominador 3, multiplique ambas as partes de \(\frac{5}{1}\) por 3 e obtenha \(\frac{15}{3}\). Essa forma é útil em uma subtração: \(5 - \frac{4}{3} = \frac{15}{3} - \frac{4}{3} = \frac{11}{3}\), que é \(3\frac{2}{3}\). O mesmo número inteiro também é igual a \(\frac{10}{2}\) e \(\frac{20}{4}\) e cada forma nomeia o mesmo ponto na reta numérica.
 
-## Why it matters
+## Por que isso importa
 
-Sums and differences of a whole number and a fraction need one denominator and writing the whole number as a fraction supplies it. Writing 2 as \(\frac{10}{5}\) lets it join \(\frac{3}{5}\) in one sum. The rewrite also places whole numbers among the fractions rather than beside them, so one set of rules covers both.
+Somas e diferenças de um número inteiro e uma fração precisam de um denominador e escrever o número inteiro como fração fornece esse denominador. Escrever 2 como \(\frac{10}{5}\) permite que ele se junte a \(\frac{3}{5}\) em uma única soma. A reescrita também coloca os números inteiros entre as frações, e não ao lado delas, de modo que um único conjunto de regras cobre ambos.
 
-A whole number is a fraction whose denominator divides its numerator exactly.
+Um número inteiro é uma fração cujo denominador divide seu numerador exatamente.

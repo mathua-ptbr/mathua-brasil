@@ -1,19 +1,19 @@
 {
   "concept": "frac.add.regroup",
-  "setup": "Two fractions with the same denominator are added.",
+  "setup": "Duas frações com o mesmo denominador são somadas.",
   "steps": [
     {
       "fact": "b",
-      "say": "Both fractions are over the denominator [[b]], so one whole is [[b]]/[[b]]."
+      "say": "As duas frações têm denominador [[b]], então um inteiro é [[b]]/[[b]]."
     },
     {
       "fact": "a",
-      "say": "The numerators [[a]] and [[c]] are added directly because the parts are the same size."
+      "say": "Os numeradores [[a]] e [[c]] são somados diretamente porque as partes têm o mesmo tamanho."
     },
     {
       "fact": "",
-      "say": "If the numerator total reaches the denominator, trade one whole out and keep the remainder on top."
+      "say": "Se o total dos numeradores alcançar o denominador, troque um inteiro e mantenha o resto no numerador."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

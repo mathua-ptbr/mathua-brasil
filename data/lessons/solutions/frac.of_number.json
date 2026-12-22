@@ -1,15 +1,15 @@
 {
   "concept": "frac.of_number",
-  "setup": "You are taking \\(\\frac{[[in_num]]}{[[in_den]]}\\) of \\([[of]]\\).",
+  "setup": "Você está calculando \\(\\frac{[[in_num]]}{[[in_den]]}\\) de \\([[of]]\\).",
   "steps": [
     {
       "fact": "of",
-      "say": "A fraction of a number means the fraction times the number, so multiply \\([[of]]\\) by \\(\\frac{[[in_num]]}{[[in_den]]}\\)."
+      "say": "Uma fração de um número significa a fração multiplicada pelo número, então multiplique \\([[of]]\\) por \\(\\frac{[[in_num]]}{[[in_den]]}\\)."
     },
     {
       "fact": "out_num",
-      "say": "The denominator divides the whole number here, so the answer is a whole number rather than a fraction: \\([[out_num]]\\). Sharing \\([[of]]\\) into \\([[in_den]]\\) equal parts and taking \\([[in_num]]\\) of them gives the same value."
+      "say": "O denominador divide o número inteiro aqui, então a resposta é um número inteiro em vez de uma fração: \\([[out_num]]\\). Dividir \\([[of]]\\) em \\([[in_den]]\\) partes iguais e tomar \\([[in_num]]\\) delas dá o mesmo valor."
     }
   ],
-  "answer": "So the answer is \\([[out_num]]\\)."
+  "answer": "Então a resposta é \\([[out_num]]\\)."
 }

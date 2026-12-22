@@ -1,19 +1,19 @@
 {
   "concept": "frac.add.associative",
-  "setup": "Three fractions with the same denominator are added.",
+  "setup": "Três frações com o mesmo denominador são somadas.",
   "steps": [
     {
       "fact": "b",
-      "say": "All three fractions share the denominator [[b]], so every part has the same size."
+      "say": "As três frações têm o denominador [[b]] em comum, então todas as partes têm o mesmo tamanho."
     },
     {
       "fact": "a",
-      "say": "The numerators [[a]], [[c]] and [[e]] can be added in any order."
+      "say": "Os numeradores [[a]], [[c]] e [[e]] podem ser somados em qualquer ordem."
     },
     {
       "fact": "",
-      "say": "Grouping the terms differently does not change the total, which is the associative property."
+      "say": "Agrupar os termos de forma diferente não altera o total, o que é a propriedade associativa."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

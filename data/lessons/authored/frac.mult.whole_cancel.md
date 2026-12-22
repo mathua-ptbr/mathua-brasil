@@ -1,17 +1,17 @@
-# Multiplying a whole number by a fraction
+# Multiplicando um número inteiro por uma fração
 
-A whole number multiplies a fraction through its numerator. Cancelling a common factor before multiplying keeps the numbers small and gives the reduced answer directly.
+Um número inteiro multiplica uma fração por meio de seu numerador. Cancelar um fator comum antes de multiplicar mantém os números pequenos e dá diretamente a resposta na forma irredutível.
 
-## The method
+## O método
 
-Write the whole number \(n\) as \(\frac{n}{1}\), then compute \(\frac{n}{1} \times \frac{a}{b} = \frac{na}{b}\). Before multiplying, cancel any common factor shared by \(n\) and \(b\). The cancel divides one numerator and one denominator by the same number, so the value is unchanged. The denominator stays nonzero and the result may be improper.
+Escreva o número inteiro \(n\) como \(\frac{n}{1}\), depois calcule \(\frac{n}{1} \times \frac{a}{b} = \frac{na}{b}\). Antes de multiplicar, cancele qualquer fator comum entre \(n\) e \(b\). O cancelamento divide um numerador e um denominador pelo mesmo número, então o valor não muda. O denominador permanece diferente de zero e o resultado pode ser impróprio.
 
-## A worked product
+## Um produto resolvido
 
-Compute \(4 \times \frac{3}{8}\). The factor 4 and the denominator 8 share 4, so cancel to leave \(\frac{1}{1} \times \frac{3}{2} = \frac{3}{2}\), which is \(1\frac{1}{2}\). Without cancelling the product is \(\frac{12}{8}\) and reducing by 4 returns the same value. A second case is \(6 \times \frac{5}{9}\), where 6 and 9 share 3 and the product is \(\frac{10}{3}\) or \(3\frac{1}{3}\).
+Calcule \(4 \times \frac{3}{8}\). O fator 4 e o denominador 8 têm 4 em comum, então cancele para obter \(\frac{1}{1} \times \frac{3}{2} = \frac{3}{2}\), que é \(1\frac{1}{2}\). Sem cancelar, o produto é \(\frac{12}{8}\) e reduzir por 4 retorna o mesmo valor. Um segundo caso é \(6 \times \frac{5}{9}\), em que 6 e 9 têm 3 em comum e o produto é \(\frac{10}{3}\) ou \(3\frac{1}{3}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Add the fraction four times: \(\frac{3}{8} + \frac{3}{8} + \frac{3}{8} + \frac{3}{8} = \frac{12}{8} = \frac{3}{2}\). Divide the product by 4: \(\frac{3}{2} \div 4 = \frac{3}{8}\), which returns the original fraction. Both checks confirm the cancellation was legal.
+Some a fração quatro vezes: \(\frac{3}{8} + \frac{3}{8} + \frac{3}{8} + \frac{3}{8} = \frac{12}{8} = \frac{3}{2}\). Divida o produto por 4: \(\frac{3}{2} \div 4 = \frac{3}{8}\), o que retorna a fração original. As duas conferências confirmam que o cancelamento foi válido.
 
-Cancelling first is the same arithmetic, performed while the numbers are still small.
+Cancelar primeiro é a mesma aritmética, feita enquanto os números ainda são pequenos.

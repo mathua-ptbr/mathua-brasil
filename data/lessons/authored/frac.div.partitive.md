@@ -1,17 +1,17 @@
-# Sharing division with fractions
+# Divisão por partilha com frações
 
-Sharing division, also called partitive division, splits a known amount into a known number of equal shares. The quotient is the size of one share.
+A divisão por partilha, também chamada de divisão partitiva, reparte uma quantidade conhecida em um número conhecido de partes iguais. O quociente é o tamanho de uma parte.
 
-## The method
+## O método
 
-Divide the amount by the number of shares: an amount \(\frac{a}{b}\) shared among \(n\) gives \(\frac{a}{b} \div n = \frac{a}{bn}\). The number of shares is a positive whole number, so it is never zero. The share is smaller than the amount whenever \(n\) exceeds 1. The denominator grows by the number of shares, which is why the share shrinks.
+Divida a quantidade pelo número de partes: uma quantidade \(\frac{a}{b}\) repartida entre \(n\) resulta em \(\frac{a}{b} \div n = \frac{a}{bn}\). O número de partes é um número inteiro positivo, portanto nunca é zero. A parte é menor que a quantidade sempre que \(n\) for maior que 1. O denominador cresce com o número de partes, e é por isso que a parte diminui.
 
-## A worked quotient
+## Um quociente resolvido
 
-Share \(\frac{3}{4}\) among 3 people. Each share is \(\frac{3}{4} \div 3 = \frac{3}{12} = \frac{1}{4}\). The answer is smaller than the amount, as sharing must be. A second case shares \(\frac{2}{3}\) among 4, giving \(\frac{2}{12} = \frac{1}{6}\) per person.
+Reparta \(\frac{3}{4}\) entre 3 pessoas. Cada parte é \(\frac{3}{4} \div 3 = \frac{3}{12} = \frac{1}{4}\). A resposta é menor que a quantidade, como deve ser em uma partilha. Um segundo caso reparte \(\frac{2}{3}\) entre 4, resultando em \(\frac{2}{12} = \frac{1}{6}\) por pessoa.
 
-## Checking the result
+## Conferindo o resultado
 
-Multiply one share by the number of recipients: \(3 \times \frac{1}{4} = \frac{3}{4}\), which restores the amount. For the second case, \(4 \times \frac{1}{6} = \frac{4}{6} = \frac{2}{3}\). A share larger than the amount would contradict the division, so the direction of the check matters.
+Multiplique uma parte pelo número de destinatários: \(3 \times \frac{1}{4} = \frac{3}{4}\), o que restaura a quantidade. Para o segundo caso, \(4 \times \frac{1}{6} = \frac{4}{6} = \frac{2}{3}\). Uma parte maior que a quantidade contradiria a divisão, por isso a direção da conferência importa.
 
-Sharing division asks for the size of one share and multiplication by the number of shares rebuilds the whole.
+A divisão por partilha pede o tamanho de uma parte, e a multiplicação pelo número de partes reconstrói o todo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Invert and multiply twice",
-    "section": "The method",
+    "label": "Inverter e multiplicar duas vezes",
+    "section": "O método",
     "subgoals": [
-      "Divide by the first divisor",
-      "Divide the result by the second divisor",
-      "Reduce the final value"
+      "Dividir pelo primeiro divisor",
+      "Dividir o resultado pelo segundo divisor",
+      "Reduzir o valor final"
     ]
   },
   {
-    "label": "Three quarters divided twice",
-    "section": "A worked quotient",
+    "label": "Três quartos divididos duas vezes",
+    "section": "Um quociente resolvido",
     "subgoals": [
-      "Invert the first divisor",
-      "Invert the second divisor",
-      "Multiply all three fractions"
+      "Inverter o primeiro divisor",
+      "Inverter o segundo divisor",
+      "Multiplicar as três frações"
     ]
   },
   {
-    "label": "Multiply both divisors back",
-    "section": "Checking the result",
+    "label": "Multiplicar os dois divisores de volta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Multiply the quotient by the second divisor",
-      "Multiply again by the first divisor",
-      "Recover the dividend"
+      "Multiplicar o quociente pelo segundo divisor",
+      "Multiplicar novamente pelo primeiro divisor",
+      "Recuperar o dividendo"
     ]
   }
 ]

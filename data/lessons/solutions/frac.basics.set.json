@@ -1,19 +1,19 @@
 {
   "concept": "frac.basics.set",
-  "setup": "The whole set has [[n]] objects and the fraction is [[num]]/[[den]].",
+  "setup": "O conjunto todo tem [[n]] objetos e a fração é [[num]]/[[den]].",
   "steps": [
     {
       "fact": "den",
-      "say": "The denominator [[den]] says how many equal groups the set is divided into."
+      "say": "O denominador [[den]] indica em quantos grupos iguais o conjunto é dividido."
     },
     {
       "fact": "num",
-      "say": "The numerator [[num]] says how many groups are selected."
+      "say": "O numerador [[num]] indica quantos grupos são selecionados."
     },
     {
       "fact": "n",
-      "say": "The number per group is [[n]] divided by [[den]]."
+      "say": "O número por grupo é [[n]] dividido por [[den]]."
     }
   ],
-  "answer": "The requested integer is [[answer]]."
+  "answer": "O número inteiro pedido é [[answer]]."
 }

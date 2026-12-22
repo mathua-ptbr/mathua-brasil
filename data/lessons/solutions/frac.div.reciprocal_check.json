@@ -1,19 +1,19 @@
 {
   "concept": "frac.div.reciprocal_check",
-  "setup": "A fraction is divided by a fraction.",
+  "setup": "Uma fração é dividida por uma fração.",
   "steps": [
     {
       "fact": "a",
-      "say": "The dividend is [[a]]/[[b]] and the divisor is [[c]]/[[d]]."
+      "say": "O dividendo é [[a]]/[[b]] e o divisor é [[c]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "Dividing by a fraction is the same as multiplying by its reciprocal, so the divisor is turned upside down."
+      "say": "Dividir por uma fração é o mesmo que multiplicar pelo seu inverso (recíproco), então o divisor é invertido."
     },
     {
       "fact": "",
-      "say": "The product then follows the multiplication rule, numerators together and denominators together."
+      "say": "O produto então segue a regra da multiplicação: numeradores entre si e denominadores entre si."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

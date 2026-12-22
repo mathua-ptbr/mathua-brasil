@@ -1,17 +1,17 @@
-# Simplifying a complex fraction
+# Simplificando uma fração complexa
 
-A complex fraction has a fraction in its numerator, its denominator or both. It is a division written in stacked form, so it simplifies by multiplying by the reciprocal of the lower fraction.
+Uma fração complexa tem uma fração em seu numerador, em seu denominador ou em ambos. É uma divisão escrita na forma empilhada, então ela se simplifica multiplicando pelo inverso da fração de baixo.
 
-## The method
+## O método
 
-Write the complex fraction as \(\frac{a/b}{c/d}\). Its value is \(\frac{a}{b} \times \frac{d}{c} = \frac{ad}{bc}\), provided \(c\) is nonzero. The lower fraction is a divisor, so it must be nonzero before the inversion. Invert only that fraction, then multiply and reduce. For \(\frac{1/2}{3/4}\) the value is \(\frac{2}{3}\). A numerator fraction of zero makes the value zero, while a denominator fraction of zero leaves it undefined.
+Escreva a fração complexa como \(\frac{a/b}{c/d}\). Seu valor é \(\frac{a}{b} \times \frac{d}{c} = \frac{ad}{bc}\), desde que \(c\) seja diferente de zero. A fração de baixo é um divisor, então ela deve ser diferente de zero antes da inversão. Inverta apenas essa fração, depois multiplique e reduza. Para \(\frac{1/2}{3/4}\) o valor é \(\frac{2}{3}\). Uma fração nula no numerador torna o valor zero, enquanto uma fração nula no denominador o deixa indefinido.
 
-## A worked quotient
+## Um quociente resolvido
 
-Simplify \(\frac{3/4}{9/8}\). The lower fraction is \(\frac{9}{8}\), whose reciprocal is \(\frac{8}{9}\). Multiplying gives \(\frac{3}{4} \times \frac{8}{9} = \frac{24}{36} = \frac{2}{3}\). A second case is \(\frac{5/6}{10/9}\), which becomes \(\frac{5}{6} \times \frac{9}{10} = \frac{45}{60} = \frac{3}{4}\).
+Simplifique \(\frac{3/4}{9/8}\). A fração de baixo é \(\frac{9}{8}\), cujo inverso é \(\frac{8}{9}\). Multiplicando, obtém-se \(\frac{3}{4} \times \frac{8}{9} = \frac{24}{36} = \frac{2}{3}\). Um segundo caso é \(\frac{5/6}{10/9}\), que se torna \(\frac{5}{6} \times \frac{9}{10} = \frac{45}{60} = \frac{3}{4}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Multiply the simplified value by the lower fraction: \(\frac{2}{3} \times \frac{9}{8} = \frac{18}{24} = \frac{3}{4}\), which is the upper fraction. For the second case, \(\frac{3}{4} \times \frac{10}{9} = \frac{30}{36} = \frac{5}{6}\). The check also confirms that the lower fraction was nonzero, since a zero there would have no reciprocal.
+Multiplique o valor simplificado pela fração de baixo: \(\frac{2}{3} \times \frac{9}{8} = \frac{18}{24} = \frac{3}{4}\), que é a fração de cima. Para o segundo caso, \(\frac{3}{4} \times \frac{10}{9} = \frac{30}{36} = \frac{5}{6}\). A conferência também confirma que a fração de baixo era diferente de zero, pois um zero ali não teria inverso.
 
-A complex fraction is a division with the sign hidden and one inversion removes the stack.
+Uma fração complexa é uma divisão com o sinal escondido, e uma inversão remove o empilhamento.

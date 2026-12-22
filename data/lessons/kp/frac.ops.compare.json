@@ -1,29 +1,29 @@
 [
   {
-    "label": "Model equivalent fractions",
+    "label": "Modelar frações equivalentes",
     "section": "Model Equivalent Fractions",
     "subgoals": [
-      "Model the two fractions",
-      "Compare the shaded amounts",
-      "Decide which is larger"
+      "Modelar as duas frações",
+      "Comparar as quantidades sombreadas",
+      "Decidir qual é maior"
     ]
   },
   {
-    "label": "Find equivalent fractions",
+    "label": "Encontrar frações equivalentes",
     "section": "Find Equivalent Fractions",
     "subgoals": [
-      "Rewrite with a common denominator",
-      "Compare the numerators",
-      "Use the comparison symbols"
+      "Reescrever com um denominador comum",
+      "Comparar os numeradores",
+      "Usar os símbolos de comparação"
     ]
   },
   {
-    "label": "Order fractions",
+    "label": "Ordenar frações",
     "section": "Order Fractions and Mixed Numbers",
     "subgoals": [
-      "Line the fractions up on a number line",
-      "Order from least to greatest",
-      "Verify with equivalent forms"
+      "Alinhar as frações em uma reta numérica",
+      "Ordenar da menor para a maior",
+      "Verificar com formas equivalentes"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Benchmark Values",
+    "label": "Valores de referência",
     "section": "Benchmark Values",
     "subgoals": [
-      "Explain benchmark values",
-      "Work an example of benchmark values",
-      "Compare the estimate with the exact fraction"
+      "Explicar os valores de referência",
+      "Resolver um exemplo com valores de referência",
+      "Comparar a estimativa com a fração exata"
     ]
   },
   {
-    "label": "Estimating a Sum",
+    "label": "Estimando uma soma",
     "section": "Estimating a Sum",
     "subgoals": [
-      "Explain estimating a sum",
-      "Work an example of estimating a sum",
-      "Compare the estimate with the exact fraction"
+      "Explicar como estimar uma soma",
+      "Resolver um exemplo de estimativa de uma soma",
+      "Comparar a estimativa com a fração exata"
     ]
   },
   {
-    "label": "Using the Estimate",
+    "label": "Usando a estimativa",
     "section": "Using the Estimate",
     "subgoals": [
-      "Explain using the estimate",
-      "Work an example of using the estimate",
-      "Compare the estimate with the exact fraction"
+      "Explicar como usar a estimativa",
+      "Resolver um exemplo de uso da estimativa",
+      "Comparar a estimativa com a fração exata"
     ]
   }
 ]

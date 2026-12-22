@@ -1,19 +1,19 @@
-# A percentage of a fraction
+# Uma porcentagem de uma fração
 
-A percentage of a fraction is the product of the percentage rate and the fraction. The result can be left as a fraction before simplifying.
+Uma porcentagem de uma fração é o produto da taxa percentual pela fração. O resultado pode ser deixado como fração antes de simplificar.
 
-## Percent as a fraction
+## Porcentagem como fração
 
-A percentage p percent is p over one hundred. Multiplying by a fraction a over b gives p a over one hundred b. The numerator and denominator are multiplied separately.
+Uma porcentagem de p por cento é p sobre cem. Multiplicar por uma fração a sobre b dá p a sobre cem b. O numerador e o denominador são multiplicados separadamente.
 
-## Multiplying fractions
+## Multiplicação de frações
 
-Multiply the numerators and multiply the denominators. Reduce the result if a common factor appears. The unsimplified form is useful for checking the arithmetic.
+Multiplique os numeradores e multiplique os denominadores. Reduza o resultado se aparecer um fator comum. A forma não simplificada é útil para conferir a aritmética.
 
-## Comparing to one half
+## Comparação com um meio
 
-Double the numerator and compare it with the denominator. A larger doubled numerator means the result is above one half. The comparison avoids converting to a decimal.
+Dobre o numerador e compare-o com o denominador. Um numerador dobrado maior significa que o resultado está acima de um meio. A comparação evita converter para decimal.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e declara o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

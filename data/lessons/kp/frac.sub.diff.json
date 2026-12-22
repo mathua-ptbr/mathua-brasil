@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the least common denominator",
+    "label": "Encontrar o menor denominador comum",
     "section": "Find the Least Common Denominator",
     "subgoals": [
-      "List the multiples of each denominator",
-      "Pick the smallest common multiple",
-      "Use it as the LCD"
+      "Listar os múltiplos de cada denominador",
+      "Escolher o menor múltiplo comum",
+      "Usá-lo como o menor denominador comum"
     ]
   },
   {
-    "label": "Find the LCD of two fractions",
+    "label": "Encontrar o menor denominador comum de duas frações",
     "section": "Find the least common denominator (LCD) of two fractions.",
     "subgoals": [
-      "Factor each denominator",
-      "Combine the common factors",
-      "Compute the LCD"
+      "Fatorar cada denominador",
+      "Combinar os fatores comuns",
+      "Calcular o menor denominador comum"
     ]
   },
   {
-    "label": "Convert to equivalent fractions with the LCD",
+    "label": "Converter para frações equivalentes com o menor denominador comum",
     "section": "Convert Fractions to Equivalent Fractions with the LCD",
     "subgoals": [
-      "Scale each fraction to the LCD",
-      "Subtract the numerators",
-      "Simplify the result"
+      "Ajustar cada fração ao menor denominador comum",
+      "Subtrair os numeradores",
+      "Simplificar o resultado"
     ]
   }
 ]

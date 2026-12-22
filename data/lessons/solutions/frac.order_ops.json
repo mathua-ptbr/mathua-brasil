@@ -1,15 +1,15 @@
 {
   "concept": "frac.order_ops",
-  "setup": "The expression is a sum with a fraction multiplied by a whole number inside it.",
+  "setup": "A expressão é uma soma com uma fração multiplicada por um número inteiro dentro dela.",
   "steps": [
     {
       "fact": "out_num",
-      "say": "Multiplication comes before addition, so do the product first and only then add. The order matters here: adding before multiplying gives a different value."
+      "say": "A multiplicação vem antes da adição, então faça primeiro o produto e só depois some. A ordem importa aqui: somar antes de multiplicar dá um valor diferente."
     },
     {
       "fact": "out_den",
-      "say": "After the product, the two fractions are added over a common denominator, and the result \\(\\frac{[[out_num]]}{[[out_den]]}\\) is reduced to lowest terms."
+      "say": "Depois do produto, as duas frações são somadas sobre um denominador comum, e o resultado \\(\\frac{[[out_num]]}{[[out_den]]}\\) é reduzido à forma irredutível."
     }
   ],
-  "answer": "So the expression evaluates to \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
+  "answer": "Portanto, a expressão resulta em \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
 }

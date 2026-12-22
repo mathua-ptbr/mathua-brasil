@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the multiplier or cross multiply",
-    "section": "The rule",
+    "label": "Encontre o multiplicador ou faça a multiplicação cruzada",
+    "section": "A regra",
     "subgoals": [
-      "Compare the two denominators",
-      "Find the multiplier between them",
-      "Apply the same multiplier to the numerator"
+      "Compare os dois denominadores",
+      "Encontre o multiplicador entre eles",
+      "Aplique o mesmo multiplicador ao numerador"
     ]
   },
   {
-    "label": "Three fifths over twenty",
-    "section": "A worked example",
+    "label": "Três quintos sobre vinte",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Scale the denominator from five to twenty",
-      "Scale the numerator by the same factor",
-      "Repeat with the numerator missing"
+      "Escale o denominador de cinco para vinte",
+      "Escale o numerador pelo mesmo fator",
+      "Repita com o numerador faltando"
     ]
   },
   {
-    "label": "Cross products agree",
-    "section": "Checking the result",
+    "label": "Os produtos cruzados coincidem",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Multiply across the completed equality",
-      "Confirm both products match",
-      "Reduce the completed fraction"
+      "Multiplique em cruz na igualdade completada",
+      "Confirme que ambos os produtos são iguais",
+      "Simplifique a fração completada"
     ]
   }
 ]

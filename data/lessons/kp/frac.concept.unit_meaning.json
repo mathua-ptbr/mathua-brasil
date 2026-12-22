@@ -1,29 +1,29 @@
 [
   {
-    "label": "One part of n equal parts",
-    "section": "The definition",
+    "label": "Uma parte de n partes iguais",
+    "section": "A definição",
     "subgoals": [
-      "Cut a whole into n equal parts",
-      "Name one part as one over n",
-      "Build a general fraction from copies"
+      "Dividir um inteiro em n partes iguais",
+      "Nomear uma parte como um sobre n",
+      "Construir uma fração geral a partir de cópias"
     ]
   },
   {
-    "label": "Seven tenths as copies",
-    "section": "An example",
+    "label": "Sete décimos como cópias",
+    "section": "Um exemplo",
     "subgoals": [
-      "Write seven tenths as repeated unit fractions",
-      "Mark tenths on a number line",
-      "Compare one third with one quarter"
+      "Escrever sete décimos como frações unitárias repetidas",
+      "Marcar décimos na reta numérica",
+      "Comparar um terço com um quarto"
     ]
   },
   {
-    "label": "The building block",
-    "section": "Why it matters",
+    "label": "O bloco de construção",
+    "section": "Por que isso importa",
     "subgoals": [
-      "Decompose a fraction into unit fractions",
-      "Relate the unit fraction to division",
-      "Use the reciprocal in later operations"
+      "Decompor uma fração em frações unitárias",
+      "Relacionar a fração unitária à divisão",
+      "Usar o inverso (recíproco) em operações posteriores"
     ]
   }
 ]

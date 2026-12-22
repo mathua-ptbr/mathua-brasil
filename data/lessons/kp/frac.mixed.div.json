@@ -1,29 +1,29 @@
 [
   {
-    "label": "Converting first",
-    "section": "Converting first",
+    "label": "Convertendo primeiro",
+    "section": "Convertendo primeiro",
     "subgoals": [
-      "Turn a mixed number into an improper fraction",
-      "Say why the conversion is needed",
-      "Note the usual error"
+      "Transformar um número misto em fração imprópria",
+      "Explicar por que a conversão é necessária",
+      "Observar o erro comum"
     ]
   },
   {
-    "label": "Multiplying by the reciprocal",
-    "section": "Multiplying by the reciprocal",
+    "label": "Multiplicando pelo inverso",
+    "section": "Multiplicando pelo inverso",
     "subgoals": [
-      "Invert the divisor",
-      "Do the two steps in either order",
-      "Convert back only if needed"
+      "Inverter o divisor",
+      "Fazer os dois passos em qualquer ordem",
+      "Converter de volta apenas se necessário"
     ]
   },
   {
-    "label": "Checking the size",
-    "section": "Checking the size",
+    "label": "Verificando o tamanho",
+    "section": "Conferindo o tamanho",
     "subgoals": [
-      "Predict the answer grows",
-      "Explain via the reciprocal",
-      "Catch a missing inversion"
+      "Prever que a resposta aumenta",
+      "Explicar por meio do inverso",
+      "Detectar uma inversão ausente"
     ]
   }
 ]

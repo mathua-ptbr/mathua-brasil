@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compare the whole parts first",
-    "section": "The method",
+    "label": "Compare primeiro as partes inteiras",
+    "section": "O método",
     "subgoals": [
-      "Read the whole part of each mixed number",
-      "Compare the whole parts",
-      "Compare fractions only when the wholes match"
+      "Leia a parte inteira de cada número misto",
+      "Compare as partes inteiras",
+      "Compare as frações apenas quando as partes inteiras forem iguais"
     ]
   },
   {
-    "label": "Two pairs with different wholes",
-    "section": "A worked example",
+    "label": "Dois pares com partes inteiras diferentes",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Compare three and two fifths with three and five eighths",
-      "Compare four and one eighth with three and seven eighths",
-      "State the order of the four values"
+      "Compare três e dois quintos com três e cinco oitavos",
+      "Compare quatro e um oitavo com três e sete oitavos",
+      "Indique a ordem dos quatro valores"
     ]
   },
   {
-    "label": "Fractions and decimals",
-    "section": "Checking the result",
+    "label": "Frações e decimais",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Cross multiply the fractional parts",
-      "Write each mixed number as a decimal",
-      "Confirm the order both ways"
+      "Multiplique cruzado as partes fracionárias",
+      "Escreva cada número misto como decimal",
+      "Confirme a ordem das duas formas"
     ]
   }
 ]

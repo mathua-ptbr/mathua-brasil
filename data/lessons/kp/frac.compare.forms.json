@@ -1,29 +1,29 @@
 [
   {
-    "label": "One Value, Three Forms",
+    "label": "Um Valor, Três Formas",
     "section": "One Value, Three Forms",
     "subgoals": [
-      "Explain one value, three forms",
-      "Work an example of one value, three forms",
-      "Convert both forms to a common representation"
+      "Explicar um valor, três formas",
+      "Resolver um exemplo de um valor, três formas",
+      "Converter ambas as formas para uma representação comum"
     ]
   },
   {
-    "label": "Converting Between Forms",
+    "label": "Convertendo Entre Formas",
     "section": "Converting Between Forms",
     "subgoals": [
-      "Explain converting between forms",
-      "Work an example of converting between forms",
-      "Convert both forms to a common representation"
+      "Explicar a conversão entre formas",
+      "Resolver um exemplo de conversão entre formas",
+      "Converter ambas as formas para uma representação comum"
     ]
   },
   {
-    "label": "Comparing Mixed Lists",
+    "label": "Comparando Listas Mistas",
     "section": "Comparing Mixed Lists",
     "subgoals": [
-      "Explain comparing mixed lists",
-      "Work an example of comparing mixed lists",
-      "Convert both forms to a common representation"
+      "Explicar a comparação de listas mistas",
+      "Resolver um exemplo de comparação de listas mistas",
+      "Converter ambas as formas para uma representação comum"
     ]
   }
 ]

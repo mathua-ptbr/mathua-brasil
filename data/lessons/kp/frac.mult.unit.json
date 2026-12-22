@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply by one over n",
-    "section": "The method",
+    "label": "Multiplicar por um sobre n",
+    "section": "O método",
     "subgoals": [
-      "Keep the numerator",
-      "Multiply the denominator by n",
-      "Reduce if a common factor appears"
+      "Manter o numerador",
+      "Multiplicar o denominador por n",
+      "Reduzir se aparecer um fator comum"
     ]
   },
   {
-    "label": "Three quarters times one fifth",
-    "section": "A worked product",
+    "label": "Três quartos vezes um quinto",
+    "section": "Um produto resolvido",
     "subgoals": [
-      "Multiply the denominators",
-      "Write the new fraction",
-      "Confirm the size shrank"
+      "Multiplicar os denominadores",
+      "Escrever a nova fração",
+      "Confirmar que o tamanho diminuiu"
     ]
   },
   {
-    "label": "Multiply back by n",
-    "section": "Checking the result",
+    "label": "Multiplicar de volta por n",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Multiply the product by five",
-      "Recover the original fraction",
-      "Check a second unit fraction"
+      "Multiplicar o produto por cinco",
+      "Recuperar a fração original",
+      "Verificar uma segunda fração unitária"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# How many fractions fit into a whole
+# Quantas frações cabem em um inteiro
 
-## Division as a count
+## A divisão como contagem
 
-How many times a fraction fits into a whole number is a division: the whole number divided by the fraction. Reading the question as a count rather than as an operation is what makes the answer's size obvious before it is computed.
+Quantas vezes uma fração cabe em um número inteiro é uma divisão: o número inteiro dividido pela fração. Ler a pergunta como uma contagem, e não como uma operação, é o que torna o tamanho da resposta evidente antes de calculá-la.
 
-If the fraction is smaller than one, a whole number contains several of them, and the count is larger than the whole number. That is a useful check: dividing by something less than one increases the value.
+Se a fração é menor que um, um número inteiro contém várias delas, e a contagem é maior que o número inteiro. Essa é uma verificação útil: dividir por algo menor que um aumenta o valor.
 
-## Multiplying by the reciprocal
+## Multiplicar pelo inverso
 
-Dividing by a fraction multiplies by its reciprocal, so the count is the whole number times the denominator divided by the numerator. The arithmetic is one multiplication and one division, and the order does not matter.
+Dividir por uma fração é multiplicar pelo seu inverso, então a contagem é o número inteiro vezes o denominador dividido pelo numerador. A aritmética é uma multiplicação e uma divisão, e a ordem não importa.
 
-Writing the division as a multiplication is what turns a question that looks unfamiliar into one the learner already knows how to do.
+Escrever a divisão como uma multiplicação é o que transforma uma pergunta que parece desconhecida em uma que o estudante já sabe como resolver.
 
-## When the answer is whole
+## Quando a resposta é inteira
 
-The count is a whole number exactly when the numerator divides the whole number times the denominator. When it does not, the answer is a fraction, and it means the last copy of the fraction is only partly used.
+A contagem é um número inteiro exatamente quando o numerador divide o número inteiro vezes o denominador. Quando isso não acontece, a resposta é uma fração, e isso significa que a última cópia da fração é usada apenas em parte.
 
-That partial copy is worth pointing out, because it is the difference between a count that comes out even and one that has a remainder.
+Vale a pena destacar essa cópia parcial, porque é a diferença entre uma contagem que resulta exata e uma que tem resto.

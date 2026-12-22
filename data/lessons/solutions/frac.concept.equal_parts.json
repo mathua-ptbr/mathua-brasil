@@ -1,15 +1,15 @@
 {
   "concept": "frac.concept.equal_parts",
-  "setup": "The question treats a whole as a set of equal parts.",
+  "setup": "A questão trata um inteiro como um conjunto de partes iguais.",
   "steps": [
     {
       "fact": "",
-      "say": "Equal parts means every piece has the same size, so the number of pieces and the size of each piece are tied together."
+      "say": "Partes iguais significa que cada pedaço tem o mesmo tamanho, então o número de pedaços e o tamanho de cada pedaço estão ligados entre si."
     },
     {
       "fact": "",
-      "say": "The denominator counts how many equal parts make one whole, so one part is 1 over that count."
+      "say": "O denominador conta quantas partes iguais formam um inteiro, então uma parte é 1 sobre essa contagem."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

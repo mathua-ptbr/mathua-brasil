@@ -1,19 +1,19 @@
 {
   "concept": "frac.add.decimal_mix",
-  "setup": "A fraction and a decimal are added.",
+  "setup": "Uma fração e um decimal são somados.",
   "steps": [
     {
       "fact": "a",
-      "say": "The fraction is [[a]]/[[b]], which is rewritten in hundredths before the addition."
+      "say": "A fração é [[a]]/[[b]], que é reescrita em centésimos antes da adição."
     },
     {
       "fact": "dec",
-      "say": "The decimal is the two-digit number [[dec]] written after the point, so it counts [[dec]] hundredths."
+      "say": "O decimal é o número de dois dígitos [[dec]] escrito após a vírgula, então ele conta [[dec]] centésimos."
     },
     {
       "fact": "",
-      "say": "With both values counted in hundredths, the numerators are added over 100."
+      "say": "Com os dois valores contados em centésimos, os numeradores são somados sobre 100."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

@@ -1,19 +1,19 @@
-# Comparing fractions by cross-multiplication
+# Comparando frações por multiplicação cruzada
 
-## Cross-multiplication
+## Multiplicação cruzada
 
-Two fractions can be compared by multiplying each numerator by the other denominator and comparing the two products. The larger product belongs to the larger fraction.
+Duas frações podem ser comparadas multiplicando cada numerador pelo denominador da outra e comparando os dois produtos. O produto maior pertence à fração maior.
 
-Doing it in that order puts both fractions over a common denominator without writing it, since the two products are the two numerators the common denominator would give.
+Fazer isso nessa ordem coloca as duas frações sobre um denominador comum sem escrevê-lo, pois os dois produtos são os dois numeradores que o denominador comum forneceria.
 
-## The sign tells you which is larger
+## O sinal indica qual é maior
 
-The difference of the two products has the same sign as the difference of the fractions, so a positive difference means the first fraction is larger and a negative one means the second is. A zero difference means they are equal.
+A diferença dos dois produtos tem o mesmo sinal que a diferença das frações, então uma diferença positiva significa que a primeira fração é maior e uma negativa significa que a segunda é. Uma diferença nula significa que elas são iguais.
 
-Using the difference rather than the two products separately is what makes the comparison a single computation.
+Usar a diferença em vez dos dois produtos separadamente é o que torna a comparação um único cálculo.
 
-## Why it works
+## Por que funciona
 
-Multiplying both sides of a comparison by the product of the two positive denominators does not change the direction of the inequality, and it clears both fractions at once. That is the whole argument, and it is why the method needs both denominators to be positive.
+Multiplicar ambos os lados de uma comparação pelo produto dos dois denominadores positivos não altera a direção da desigualdade e elimina as duas frações de uma só vez. Esse é todo o argumento, e é por isso que o método exige que ambos os denominadores sejam positivos.
 
-For negative fractions the same arithmetic works but the direction of the inequality is worth checking explicitly rather than assumed.
+Para frações negativas a mesma aritmética funciona, mas vale verificar explicitamente a direção da desigualdade em vez de supor.

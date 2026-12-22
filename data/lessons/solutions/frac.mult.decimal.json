@@ -1,19 +1,19 @@
 {
   "concept": "frac.mult.decimal",
-  "setup": "A fraction is multiplied by a decimal.",
+  "setup": "Uma fração é multiplicada por um decimal.",
   "steps": [
     {
       "fact": "a",
-      "say": "The fraction is [[a]]/[[b]]."
+      "say": "A fração é [[a]]/[[b]]."
     },
     {
       "fact": "dec",
-      "say": "The decimal is the two-digit number [[dec]] after the point, so it is [[dec]] hundredths and can be written over 100."
+      "say": "O decimal é o número de dois dígitos [[dec]] após a vírgula, então é [[dec]] centésimos e pode ser escrito sobre 100."
     },
     {
       "fact": "",
-      "say": "Multiplying the two fractions gives a numerator over 100 times [[b]], which is then reduced by any common factor."
+      "say": "Multiplicando as duas frações, obtém-se um numerador sobre 100 vezes [[b]], que é então reduzido por qualquer fator comum."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Então o valor pedido é [[answer]]."
 }

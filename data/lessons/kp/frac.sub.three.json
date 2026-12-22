@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subtract from left to right",
-    "section": "The method",
+    "label": "Subtraia da esquerda para a direita",
+    "section": "O método",
     "subgoals": [
-      "Subtract the first two fractions",
-      "Subtract the third from that result",
-      "Reduce the final value"
+      "Subtraia as duas primeiras frações",
+      "Subtraia a terceira desse resultado",
+      "Reduza o valor final"
     ]
   },
   {
-    "label": "Seven eighths minus a quarter minus three eighths",
-    "section": "A worked difference",
+    "label": "Sete oitavos menos um quarto menos três oitavos",
+    "section": "Uma diferença resolvida",
     "subgoals": [
-      "Convert the quarter to eighths",
-      "Subtract both terms in order",
-      "Reduce two eighths"
+      "Converta o quarto em oitavos",
+      "Subtraia os dois termos na ordem",
+      "Reduza dois oitavos"
     ]
   },
   {
-    "label": "Add all three parts",
-    "section": "Checking the result",
+    "label": "Some as três partes",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Add the result to both subtrahends",
-      "Confirm the minuend",
-      "Try a common denominator instead"
+      "Some o resultado aos dois subtraendos",
+      "Confirme o minuendo",
+      "Tente um denominador comum em vez disso"
     ]
   }
 ]

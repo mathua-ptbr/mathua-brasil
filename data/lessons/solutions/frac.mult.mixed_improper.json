@@ -1,19 +1,19 @@
 {
   "concept": "frac.mult.mixed_improper",
-  "setup": "A mixed number is multiplied by a fraction.",
+  "setup": "Um número misto é multiplicado por uma fração.",
   "steps": [
     {
       "fact": "w",
-      "say": "The mixed number combines [[w]] whole units with the fraction [[a]]/[[b]]."
+      "say": "O número misto combina [[w]] unidades inteiras com a fração [[a]]/[[b]]."
     },
     {
       "fact": "",
-      "say": "Writing it as an improper fraction multiplies [[w]] by [[b]] and adds [[a]], all over [[b]]."
+      "say": "Escrevê-lo como fração imprópria multiplica [[w]] por [[b]] e soma [[a]], tudo sobre [[b]]."
     },
     {
       "fact": "",
-      "say": "The two fractions are then multiplied straight across, numerators together and denominators together."
+      "say": "As duas frações são então multiplicadas diretamente, numeradores entre si e denominadores entre si."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

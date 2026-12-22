@@ -1,17 +1,17 @@
-# Adding a fraction to a whole number
+# Adicionando uma fração a um número inteiro
 
-A whole number and a fraction can be added once the whole number is written with the same denominator as the fraction. The sum often lands above 1, so it may be written as a mixed number.
+Um número inteiro e uma fração podem ser somados quando o número inteiro é escrito com o mesmo denominador da fração. A soma frequentemente ultrapassa 1, então pode ser escrita como um número misto.
 
-## The method
+## O método
 
-Write the whole number \(n\) as \(\frac{n}{1}\), then multiply both parts by the denominator \(b\) of the fraction. This gives \(\frac{nb}{b}\). Add the numerators and keep the denominator: \(n + \frac{a}{b} = \frac{nb + a}{b}\). The denominator \(b\) is nonzero throughout and the numerator may exceed the denominator.
+Escreva o número inteiro \(n\) como \(\frac{n}{1}\), depois multiplique ambas as partes pelo denominador \(b\) da fração. Isso dá \(\frac{nb}{b}\). Some os numeradores e mantenha o denominador: \(n + \frac{a}{b} = \frac{nb + a}{b}\). O denominador \(b\) é diferente de zero em todo o processo e o numerador pode ultrapassar o denominador.
 
-## A worked sum
+## Uma soma resolvida
 
-Add 2 and \(\frac{3}{5}\). Converting 2 to fifths gives \(\frac{10}{5}\), so the sum is \(\frac{10}{5} + \frac{3}{5} = \frac{13}{5}\). Since 13 is greater than 5, rewrite the result as \(2\frac{3}{5}\). A second case is \(4 + \frac{5}{8} = \frac{32}{8} + \frac{5}{8} = \frac{37}{8}\), which is \(4\frac{5}{8}\).
+Some 2 e \(\frac{3}{5}\). Converter 2 em quintos dá \(\frac{10}{5}\), então a soma é \(\frac{10}{5} + \frac{3}{5} = \frac{13}{5}\). Como 13 é maior que 5, reescreva o resultado como \(2\frac{3}{5}\). Um segundo caso é \(4 + \frac{5}{8} = \frac{32}{8} + \frac{5}{8} = \frac{37}{8}\), que é \(4\frac{5}{8}\).
 
-## Checking the result
+## Conferindo o resultado
 
-Subtract the whole number from the sum: \(\frac{13}{5} - 2 = \frac{13}{5} - \frac{10}{5} = \frac{3}{5}\), which returns the original fraction. In decimal form the sum is 2.6 and \(2 + 0.6\) gives the same value. A sum whose fractional part is at least 1 signals a missed carry.
+Subtraia o número inteiro da soma: \(\frac{13}{5} - 2 = \frac{13}{5} - \frac{10}{5} = \frac{3}{5}\), o que retorna a fração original. Na forma decimal a soma é 2,6 e \(2 + 0,6\) dá o mesmo valor. Uma soma cuja parte fracionária é pelo menos 1 indica um reagrupamento esquecido.
 
-The whole number joins the fraction only after it wears the same denominator.
+O número inteiro só se junta à fração depois de vestir o mesmo denominador.

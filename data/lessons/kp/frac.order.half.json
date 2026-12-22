@@ -1,29 +1,29 @@
 [
   {
-    "label": "Comparing without a common denominator",
-    "section": "Comparing without a common denominator",
+    "label": "Comparar sem um denominador comum",
+    "section": "Comparando sem um denominador comum",
     "subgoals": [
-      "State the doubling rule",
-      "Apply it to a fraction",
-      "Compare two whole numbers"
+      "Enunciar a regra da duplicação",
+      "Aplicá-la a uma fração",
+      "Comparar dois números inteiros"
     ]
   },
   {
-    "label": "Why twice the numerator",
-    "section": "Why twice the numerator",
+    "label": "Por que o dobro do numerador",
+    "section": "Por que o dobro do numerador",
     "subgoals": [
-      "Cross-multiply against a half",
-      "Derive the rule",
-      "See it as the comparison rule"
+      "Multiplicar cruzado em relação a um meio",
+      "Deduzir a regra",
+      "Vê-la como a regra de comparação"
     ]
   },
   {
-    "label": "Choosing the benchmark",
-    "section": "Choosing the benchmark",
+    "label": "Escolher a fração de referência",
+    "section": "Escolhendo a fração de referência",
     "subgoals": [
-      "Name the useful benchmarks",
-      "Estimate against a half",
-      "Place a fraction on a number line"
+      "Nomear as frações de referência úteis",
+      "Estimar em relação a um meio",
+      "Posicionar uma fração na reta numérica"
     ]
   }
 ]

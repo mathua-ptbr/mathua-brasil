@@ -1,19 +1,19 @@
 {
   "concept": "frac.div.three",
-  "setup": "Two divisions are performed in order on three fractions.",
+  "setup": "Duas divisões são realizadas em ordem sobre três frações.",
   "steps": [
     {
       "fact": "a",
-      "say": "The fractions are [[a]]/[[b]], [[c]]/[[d]] and [[e]]/[[f]]."
+      "say": "As frações são [[a]]/[[b]], [[c]]/[[d]] e [[e]]/[[f]]."
     },
     {
       "fact": "",
-      "say": "Each division by a fraction is a multiplication by its reciprocal, applied from left to right."
+      "say": "Cada divisão por uma fração é uma multiplicação pelo seu inverso (recíproco), aplicada da esquerda para a direita."
     },
     {
       "fact": "",
-      "say": "The resulting product is reduced by cancelling shared factors."
+      "say": "O produto resultante é reduzido cancelando os fatores comuns."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

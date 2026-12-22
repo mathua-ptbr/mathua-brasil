@@ -1,29 +1,29 @@
 [
   {
-    "label": "Division by zero has no value",
-    "section": "The definition",
+    "label": "A divisão por zero não tem valor",
+    "section": "A definição",
     "subgoals": [
-      "Read a fraction as a division",
-      "Ask for a quotient that solves the multiplication",
-      "Show that no such quotient exists"
+      "Ler uma fração como uma divisão",
+      "Procurar um quociente que resolva a multiplicação",
+      "Mostrar que tal quociente não existe"
     ]
   },
   {
-    "label": "A denominator that shrinks",
-    "section": "An example",
+    "label": "Um denominador que diminui",
+    "section": "Um exemplo",
     "subgoals": [
-      "Compute five divided by one tenth",
-      "Shrink the denominator toward zero",
-      "Observe the quotient growing without bound"
+      "Calcular cinco dividido por um décimo",
+      "Diminuir o denominador em direção a zero",
+      "Observar o quociente crescendo sem limite"
     ]
   },
   {
-    "label": "Restrictions on a domain",
-    "section": "Why it matters",
+    "label": "Restrições em um domínio",
+    "section": "Por que isso importa",
     "subgoals": [
-      "Find where a rational expression is undefined",
-      "Exclude that input from the domain",
-      "Check the denominator before simplifying"
+      "Encontrar onde uma expressão racional é indefinida",
+      "Excluir essa entrada do domínio",
+      "Verificar o denominador antes de simplificar"
     ]
   }
 ]

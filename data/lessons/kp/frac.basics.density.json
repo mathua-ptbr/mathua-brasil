@@ -1,29 +1,29 @@
 [
   {
-    "label": "Averaging two fractions",
-    "section": "The definition",
+    "label": "Média de duas frações",
+    "section": "A definição",
     "subgoals": [
-      "Name two fractions in increasing order",
-      "Add the endpoints and halve the sum",
-      "Show the average is a fraction between them"
+      "Nomear duas frações em ordem crescente",
+      "Somar os extremos e dividir a soma por dois",
+      "Mostrar que a média é uma fração entre elas"
     ]
   },
   {
-    "label": "Midpoint of one quarter and one half",
-    "section": "An example",
+    "label": "Ponto médio de um quarto e um meio",
+    "section": "Um exemplo",
     "subgoals": [
-      "Compute the midpoint as three eighths",
-      "Place the three values in order",
-      "Repeat with a smaller gap"
+      "Calcular o ponto médio como três oitavos",
+      "Colocar os três valores em ordem",
+      "Repetir com um intervalo menor"
     ]
   },
   {
-    "label": "No next fraction",
-    "section": "Why it matters",
+    "label": "Não existe próxima fração",
+    "section": "Por que isso importa",
     "subgoals": [
-      "Contrast with the whole numbers",
-      "Explain precision on a ruler",
-      "State why rounding discards information"
+      "Comparar com os números inteiros",
+      "Explicar a precisão em uma régua",
+      "Explicar por que o arredondamento descarta informação"
     ]
   }
 ]

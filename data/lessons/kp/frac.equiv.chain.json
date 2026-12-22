@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply both parts by one number",
-    "section": "The rule",
+    "label": "Multiplique ambas as partes por um mesmo número",
+    "section": "A regra",
     "subgoals": [
-      "Choose a nonzero multiplier",
-      "Apply it to numerator and denominator",
-      "Keep every term equal to the first"
+      "Escolha um multiplicador diferente de zero",
+      "Aplique-o ao numerador e ao denominador",
+      "Mantenha cada termo igual ao primeiro"
     ]
   },
   {
-    "label": "Two thirds extended twice",
-    "section": "A worked example",
+    "label": "Dois terços estendidos duas vezes",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Extend two thirds to fifteenths",
-      "Extend the result to thirtieths",
-      "Write the chain in order"
+      "Estenda dois terços para quinze avos",
+      "Estenda o resultado para trinta avos",
+      "Escreva a cadeia em ordem"
     ]
   },
   {
-    "label": "Cross products along the chain",
-    "section": "Checking the result",
+    "label": "Produtos cruzados ao longo da cadeia",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Cross multiply adjacent terms",
-      "Reduce each term back",
-      "Confirm the chain closes at the start"
+      "Faça a multiplicação cruzada dos termos adjacentes",
+      "Reduza cada termo de volta",
+      "Confirme que a cadeia se fecha no início"
     ]
   }
 ]

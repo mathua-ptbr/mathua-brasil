@@ -1,17 +1,17 @@
-# Dividing by a fraction twice
+# Dividir por uma fração duas vezes
 
-A chain of two divisions inverts both divisors. The first division is performed on the dividend and the second is performed on that quotient.
+Uma cadeia de duas divisões inverte ambos os divisores. A primeira divisão é feita sobre o dividendo e a segunda é feita sobre esse quociente.
 
-## The method
+## O método
 
-Compute \(\frac{a}{b} \div \frac{c}{d} \div \frac{e}{f}\) from left to right. Replace each division by multiplication by a reciprocal: \(\frac{a}{b} \times \frac{d}{c} \times \frac{f}{e}\). Division is not associative, so the order of the divisors matters, although the product of reciprocals may be arranged in any order. The first divisor acts on the dividend and the second acts on the quotient, so the two roles are not interchangeable. For \(\frac{1}{2} \div \frac{1}{3} \div \frac{1}{4}\) the result is 6.
+Calcule \(\frac{a}{b} \div \frac{c}{d} \div \frac{e}{f}\) da esquerda para a direita. Substitua cada divisão por uma multiplicação pelo inverso: \(\frac{a}{b} \times \frac{d}{c} \times \frac{f}{e}\). A divisão não é associativa, então a ordem dos divisores importa, embora o produto dos inversos possa ser organizado em qualquer ordem. O primeiro divisor age sobre o dividendo e o segundo age sobre o quociente, então os dois papéis não são intercambiáveis. Para \(\frac{1}{2} \div \frac{1}{3} \div \frac{1}{4}\) o resultado é 6.
 
-## A worked quotient
+## Um quociente resolvido
 
-Compute \(\frac{3}{4} \div \frac{2}{3} \div \frac{5}{6}\). The first division gives \(\frac{3}{4} \times \frac{3}{2} = \frac{9}{8}\). The second gives \(\frac{9}{8} \times \frac{6}{5} = \frac{54}{40} = \frac{27}{20}\). A second case is \(\frac{5}{6} \div \frac{10}{9} \div \frac{3}{4} = \frac{5}{6} \times \frac{9}{10} \times \frac{4}{3} = 1\).
+Calcule \(\frac{3}{4} \div \frac{2}{3} \div \frac{5}{6}\). A primeira divisão dá \(\frac{3}{4} \times \frac{3}{2} = \frac{9}{8}\). A segunda dá \(\frac{9}{8} \times \frac{6}{5} = \frac{54}{40} = \frac{27}{20}\). Um segundo caso é \(\frac{5}{6} \div \frac{10}{9} \div \frac{3}{4} = \frac{5}{6} \times \frac{9}{10} \times \frac{4}{3} = 1\).
 
-## Checking the result
+## Conferindo o resultado
 
-Multiply the quotient by the second divisor and then by the first. For the first case, \(\frac{27}{20} \times \frac{5}{6} = \frac{135}{120} = \frac{9}{8}\), then \(\frac{9}{8} \times \frac{2}{3} = \frac{18}{24} = \frac{3}{4}\), which is the dividend. The second case returns 1 times \(\frac{3}{4}\) times \(\frac{10}{9}\), which simplifies back to \(\frac{5}{6}\).
+Multiplique o quociente pelo segundo divisor e depois pelo primeiro. Para o primeiro caso, \(\frac{27}{20} \times \frac{5}{6} = \frac{135}{120} = \frac{9}{8}\), depois \(\frac{9}{8} \times \frac{2}{3} = \frac{18}{24} = \frac{3}{4}\), que é o dividendo. O segundo caso retorna 1 vezes \(\frac{3}{4}\) vezes \(\frac{10}{9}\), que simplifica de volta para \(\frac{5}{6}\).
 
-Each divisor is undone in reverse order and the dividend returns.
+Cada divisor é desfeito na ordem inversa e o dividendo retorna.

@@ -1,15 +1,15 @@
 {
-  "setup": "The bar below is cut into [[parts]] equal parts, and [[filled]] of them are marked.",
+  "setup": "A barra abaixo está dividida em [[parts]] partes iguais, e [[filled]] delas estão marcadas.",
   "steps": [
     {
       "fact": "parts",
-      "say": "Count the slots: the bar is cut into [[parts]] equal pieces. That number is the **denominator**, because it says how many pieces make the whole."
+      "say": "Conte os espaços: a barra está dividida em [[parts]] partes iguais. Esse número é o **denominador**, porque indica quantas partes formam o inteiro."
     },
     {
       "fact": "filled",
-      "say": "Count the marked pieces: [[filled]]. That number is the **numerator**, because it says how many pieces of the whole are taken."
+      "say": "Conte as partes marcadas: [[filled]]. Esse número é o **numerador**, porque indica quantas partes do inteiro foram tomadas."
     }
   ],
-  "answer": "So the fraction is [[filled]]/[[parts]].",
+  "answer": "Então a fração é [[filled]]/[[parts]].",
   "concept": "frac.basics.concept"
 }

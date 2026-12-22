@@ -1,29 +1,29 @@
 [
   {
-    "label": "Round to zero, one half or one",
-    "section": "The method",
+    "label": "Arredonde para zero, um meio ou um",
+    "section": "O método",
     "subgoals": [
-      "Place each fraction near a benchmark",
-      "Add the benchmarks",
-      "Note whether the rounding went up or down"
+      "Posicione cada fração perto de uma fração de referência",
+      "Some as frações de referência",
+      "Observe se o arredondamento foi para cima ou para baixo"
     ]
   },
   {
-    "label": "Five eighths and four ninths",
-    "section": "A worked sum",
+    "label": "Cinco oitavos e quatro nonos",
+    "section": "Uma soma resolvida",
     "subgoals": [
-      "Round both fractions to one half",
-      "Add the exact fractions over seventy seconds",
-      "Compare the estimate with the total"
+      "Arredonde as duas frações para um meio",
+      "Some as frações exatas em setenta segundos",
+      "Compare a estimativa com o total"
     ]
   },
   {
-    "label": "Bracket the answer",
-    "section": "Checking the result",
+    "label": "Delimite a resposta",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Bound the sum from below",
-      "Bound the sum from above",
-      "Confirm the exact value sits inside"
+      "Limite a soma por baixo",
+      "Limite a soma por cima",
+      "Confirme que o valor exato está dentro"
     ]
   }
 ]

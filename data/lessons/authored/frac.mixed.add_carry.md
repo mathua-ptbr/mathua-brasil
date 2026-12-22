@@ -1,19 +1,19 @@
-# Adding mixed numbers with carrying
+# Adição de números mistos com reagrupamento
 
-Adding mixed numbers can produce a fraction whose numerator is at least the denominator. That extra whole must be carried into the whole-number part.
+Adicionar números mistos pode produzir uma fração cujo numerador é pelo menos o denominador. Esse inteiro extra deve ser transportado para a parte inteira.
 
-## When the fractions carry
+## Quando as frações geram reagrupamento
 
-Add the fractional parts using a common denominator. If the resulting numerator is at least the denominator, write one whole and keep the remainder. The carry is 1 in that case and 0 otherwise.
+Some as partes fracionárias usando um denominador comum. Se o numerador resultante for pelo menos o denominador, escreva um inteiro e mantenha o resto. O reagrupamento é 1 nesse caso e 0 caso contrário.
 
-## The whole-number sum
+## A soma das partes inteiras
 
-Add the whole-number parts and then add the carry from the fractions. The new whole-number part is the sum plus the carry. Keep the fractional remainder separate.
+Some as partes inteiras e depois adicione o reagrupamento proveniente das frações. A nova parte inteira é a soma mais o reagrupamento. Mantenha o resto fracionário separado.
 
-## Regrouping the result
+## Reagrupando o resultado
 
-Write the final answer as the whole-number part and the remaining fraction over the common denominator. Reduce the fraction when possible. The sum is a mixed number in simplest form.
+Escreva a resposta final como a parte inteira e a fração restante sobre o denominador comum. Reduza a fração quando possível. A soma é um número misto na forma irredutível.
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
+A prática conecta as três seções: enunciar a relação, efetuar o cálculo e interpretar o resultado. Um segundo método é uma verificação útil quando houver um disponível.
 
-A complete answer states the governing relation, substitutes the given values and reports the result with the correct sign and units.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e informa o resultado com o sinal e as unidades corretos.

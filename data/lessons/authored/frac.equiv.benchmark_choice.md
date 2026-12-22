@@ -1,17 +1,17 @@
-# Choosing a benchmark to compare fractions
+# Escolhendo uma fração de referência para comparar frações
 
-A benchmark is a familiar value such as 0, \(\frac{1}{2}\) or 1 that a fraction can be measured against. Placing two fractions relative to the same benchmark often settles a comparison without a common denominator.
+Uma fração de referência é um valor familiar, como 0, \(\frac{1}{2}\) ou 1, com o qual uma fração pode ser medida. Posicionar duas frações em relação à mesma fração de referência muitas vezes resolve uma comparação sem precisar de um denominador comum.
 
-## The rule
+## A regra
 
-Compare each fraction with the chosen benchmark first. If one lies above the benchmark and the other below, the order is immediate. If both lie on the same side, compare their distances from the benchmark: for two fractions above \(\frac{1}{2}\), the one farther above is larger.
+Compare cada fração com a fração de referência escolhida primeiro. Se uma estiver acima da referência e a outra abaixo, a ordem é imediata. Se ambas estiverem do mesmo lado, compare suas distâncias até a referência: para duas frações acima de \(\frac{1}{2}\), a que estiver mais acima é a maior.
 
-## A worked example
+## Um exemplo resolvido
 
-Compare \(\frac{5}{9}\) with \(\frac{6}{11}\) using \(\frac{1}{2}\). The first exceeds one half because \(5 \times 2 = 10\) is greater than 9 and the second exceeds it because \(6 \times 2 = 12\) is greater than 11. The distances are \(\frac{5}{9} - \frac{1}{2} = \frac{1}{18}\) and \(\frac{6}{11} - \frac{1}{2} = \frac{1}{22}\). Since \(\frac{1}{18}\) is larger than \(\frac{1}{22}\), the fraction \(\frac{5}{9}\) sits farther above the benchmark and is the larger value.
+Compare \(\frac{5}{9}\) com \(\frac{6}{11}\) usando \(\frac{1}{2}\). A primeira ultrapassa um meio porque \(5 \times 2 = 10\) é maior que 9, e a segunda ultrapassa porque \(6 \times 2 = 12\) é maior que 11. As distâncias são \(\frac{5}{9} - \frac{1}{2} = \frac{1}{18}\) e \(\frac{6}{11} - \frac{1}{2} = \frac{1}{22}\). Como \(\frac{1}{18}\) é maior que \(\frac{1}{22}\), a fração \(\frac{5}{9}\) fica mais acima da referência e é o maior valor.
 
-## Checking the result
+## Conferindo o resultado
 
-Subtract the two fractions over the common denominator 99: \(\frac{55}{99} - \frac{54}{99} = \frac{1}{99}\), a positive difference, so \(\frac{5}{9}\) is larger. Cross multiplication agrees, because \(5 \times 11 = 55\) exceeds \(9 \times 6 = 54\) by exactly 1.
+Subtraia as duas frações sobre o denominador comum 99: \(\frac{55}{99} - \frac{54}{99} = \frac{1}{99}\), uma diferença positiva, então \(\frac{5}{9}\) é maior. A multiplicação cruzada confirma, pois \(5 \times 11 = 55\) excede \(9 \times 6 = 54\) em exatamente 1.
 
-A benchmark turns a comparison into two short distances from a value you already know.
+Uma fração de referência transforma uma comparação em duas distâncias curtas a partir de um valor que você já conhece.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Divide fractions",
+    "label": "Dividir frações",
     "section": "Divide Fractions",
     "subgoals": [
-      "Rewrite the whole number as a fraction",
-      "Multiply by its reciprocal",
-      "Simplify the result"
+      "Reescrever o número inteiro como fração",
+      "Multiplicar pelo seu inverso",
+      "Simplificar o resultado"
     ]
   },
   {
-    "label": "Fraction division rule",
+    "label": "Regra da divisão de frações",
     "section": "Fraction Division",
     "subgoals": [
-      "State the division rule",
-      "Apply it with whole divisors",
-      "Check the quotient"
+      "Enunciar a regra da divisão",
+      "Aplicá-la com divisores inteiros",
+      "Verificar o quociente"
     ]
   },
   {
-    "label": "Find reciprocals",
+    "label": "Encontrar inversos",
     "section": "Find Reciprocals",
     "subgoals": [
-      "Find the reciprocal of the whole number",
-      "Verify the product is 1",
-      "Use it in the division"
+      "Encontrar o inverso do número inteiro",
+      "Verificar que o produto é 1",
+      "Usá-lo na divisão"
     ]
   }
 ]

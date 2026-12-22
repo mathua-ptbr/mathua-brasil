@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplying twice",
-    "section": "Multiplying twice",
+    "label": "Multiplicando duas vezes",
+    "section": "Multiplicando duas vezes",
     "subgoals": [
-      "Read of as multiply",
-      "Compute a fraction of a fraction",
-      "Check the answer is smaller"
+      "Ler \"de\" como multiplicação",
+      "Calcular uma fração de uma fração",
+      "Verificar se a resposta é menor"
     ]
   },
   {
-    "label": "Why the denominators multiply",
-    "section": "Why the denominators multiply",
+    "label": "Por que os denominadores se multiplicam",
+    "section": "Por que os denominadores se multiplicam",
     "subgoals": [
-      "Split the parts in half",
-      "Explain both numerators and denominators multiply",
-      "Use the sharing model"
+      "Dividir as partes pela metade",
+      "Explicar por que numeradores e denominadores se multiplicam",
+      "Usar o modelo de partilha"
     ]
   },
   {
-    "label": "Where it appears",
-    "section": "Where it appears",
+    "label": "Onde isso aparece",
+    "section": "Onde isso aparece",
     "subgoals": [
-      "Scale a recipe twice",
-      "Give the probability reading",
-      "Apply a proportion to a proportion"
+      "Escalar uma receita duas vezes",
+      "Dar a leitura de probabilidade",
+      "Aplicar uma proporção a uma proporção"
     ]
   }
 ]

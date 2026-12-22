@@ -1,19 +1,19 @@
 {
   "concept": "frac.mixed.div_whole",
-  "setup": "A mixed number is divided by a whole number.",
+  "setup": "Um número misto é dividido por um número inteiro.",
   "steps": [
     {
       "fact": "w",
-      "say": "The mixed number is [[w]] whole units and [[a]]/[[b]]."
+      "say": "O número misto é [[w]] unidades inteiras e [[a]]/[[b]]."
     },
     {
       "fact": "",
-      "say": "Turn it into an improper fraction first: [[w]] times [[b]] plus [[a]], over [[b]]."
+      "say": "Transforme-o primeiro em uma fração imprópria: [[w]] vezes [[b]] mais [[a]], sobre [[b]]."
     },
     {
       "fact": "c",
-      "say": "Dividing by [[c]] multiplies the denominator, so the result is over [[b]] times [[c]] before cancelling."
+      "say": "Dividir por [[c]] multiplica o denominador, então o resultado fica sobre [[b]] vezes [[c]] antes de simplificar."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }

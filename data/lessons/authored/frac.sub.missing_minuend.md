@@ -1,17 +1,17 @@
-# Finding a missing minuend
+# Encontrando um minuendo desconhecido
 
-The minuend is the number a subtraction starts from. When it is unknown, it is recovered by adding the difference to the subtrahend.
+O minuendo é o número do qual uma subtração parte. Quando ele é desconhecido, é recuperado somando a diferença ao subtraendo.
 
-## The method
+## O método
 
-From \(x - \frac{a}{b} = \frac{c}{d}\), add \(\frac{a}{b}\) to both sides to obtain \(x = \frac{c}{d} + \frac{a}{b}\). Write both fractions over a common denominator, add the numerators and reduce. The unknown is always at least as large as the subtrahend when the difference is nonnegative. Addition and subtraction are inverse operations, so the recovery is exact. For \(x - \frac{1}{2} = \frac{1}{4}\) the minuend is \(\frac{3}{4}\).
+De \(x - \frac{a}{b} = \frac{c}{d}\), some \(\frac{a}{b}\) a ambos os lados para obter \(x = \frac{c}{d} + \frac{a}{b}\). Escreva as duas frações com um denominador comum, some os numeradores e reduza. O desconhecido é sempre pelo menos tão grande quanto o subtraendo quando a diferença é não negativa. A adição e a subtração são operações inversas, então a recuperação é exata. Para \(x - \frac{1}{2} = \frac{1}{4}\) o minuendo é \(\frac{3}{4}\).
 
-## A worked difference
+## Uma diferença resolvida
 
-Solve \(x - \frac{3}{7} = \frac{2}{7}\). Adding gives \(x = \frac{2}{7} + \frac{3}{7} = \frac{5}{7}\). A case with unlike denominators is \(x - \frac{1}{4} = \frac{5}{6}\). Convert to twelfths: \(x = \frac{10}{12} + \frac{3}{12} = \frac{13}{12}\), which is \(1\frac{1}{12}\). The answer exceeds 1 and that is consistent with subtracting a quarter from a value near 1.1.
+Resolva \(x - \frac{3}{7} = \frac{2}{7}\). Somando, obtém-se \(x = \frac{2}{7} + \frac{3}{7} = \frac{5}{7}\). Um caso com denominadores diferentes é \(x - \frac{1}{4} = \frac{5}{6}\). Converta para doze avos: \(x = \frac{10}{12} + \frac{3}{12} = \frac{13}{12}\), que é \(1\frac{1}{12}\). A resposta ultrapassa 1 e isso é consistente com subtrair um quarto de um valor próximo de 1,1.
 
-## Checking the result
+## Conferindo o resultado
 
-Subtract the subtrahend from the found value. For the second case, \(\frac{13}{12} - \frac{1}{4} = \frac{13}{12} - \frac{3}{12} = \frac{10}{12} = \frac{5}{6}\), which is the stated difference. In decimals the check reads \(1.0833 - 0.25 = 0.8333\), matching five sixths. A found minuend smaller than the subtrahend would contradict a positive difference.
+Subtraia o subtraendo do valor encontrado. Para o segundo caso, \(\frac{13}{12} - \frac{1}{4} = \frac{13}{12} - \frac{3}{12} = \frac{10}{12} = \frac{5}{6}\), que é a diferença indicada. Em decimais, a conferência fica \(1,0833 - 0,25 = 0,8333\), correspondendo a cinco sextos. Um minuendo encontrado menor que o subtraendo contradiria uma diferença positiva.
 
-The minuend is the subtrahend plus whatever the subtraction removed.
+O minuendo é o subtraendo mais tudo o que a subtração removeu.

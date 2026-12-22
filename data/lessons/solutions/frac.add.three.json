@@ -1,15 +1,15 @@
 {
   "concept": "frac.add.three",
-  "setup": "You are adding three fractions with different denominators.",
+  "setup": "Você está somando três frações com denominadores diferentes.",
   "steps": [
     {
       "fact": "out_num",
-      "say": "Adding three fractions is the same rule applied twice: put all three over a common denominator first, then add the numerators."
+      "say": "Somar três frações é a mesma regra aplicada duas vezes: primeiro coloque todas as três sobre um denominador comum, depois some os numeradores."
     },
     {
       "fact": "out_den",
-      "say": "The sum reduces to \\(\\frac{[[out_num]]}{[[out_den]]}\\). Reducing at the end is what keeps the answer in the form a fraction is usually written in."
+      "say": "A soma se reduz a \\(\\frac{[[out_num]]}{[[out_den]]}\\). Reduzir no final é o que mantém a resposta na forma em que uma fração costuma ser escrita."
     }
   ],
-  "answer": "So the sum is \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
+  "answer": "Então a soma é \\(\\frac{[[out_num]]}{[[out_den]]}\\)."
 }

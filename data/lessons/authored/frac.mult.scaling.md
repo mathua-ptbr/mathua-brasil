@@ -1,17 +1,17 @@
-# Multiplication as scaling
+# Multiplicação como fator de escala
 
-Multiplying by a fraction rescales a quantity rather than merely counting it. The multiplier says how the size changes: a value below 1 shrinks the quantity, a value equal to 1 preserves it and a value above 1 enlarges it.
+Multiplicar por uma fração redimensiona uma quantidade em vez de apenas contá-la. O multiplicador indica como o tamanho muda: um valor menor que 1 reduz a quantidade, um valor igual a 1 a mantém e um valor maior que 1 a aumenta.
 
-## The method
+## O método
 
-Compare the multiplier with 1 before computing. For a positive quantity \(q\) and a fraction \(\frac{a}{b}\), the product \(\frac{a}{b}q\) is smaller than \(q\) when \(a < b\), equal when \(a = b\) and larger when \(a > b\). The comparison uses only the fraction, not the quantity.
+Compare o multiplicador com 1 antes de calcular. Para uma quantidade positiva \(q\) e uma fração \(\frac{a}{b}\), o produto \(\frac{a}{b}q\) é menor que \(q\) quando \(a < b\), igual quando \(a = b\) e maior quando \(a > b\). A comparação usa apenas a fração, não a quantidade.
 
-## A worked product
+## Um produto resolvido
 
-Start from 12. Multiplying by \(\frac{3}{4}\) gives 9, which is smaller, because the numerator 3 is less than the denominator 4. Multiplying by \(\frac{5}{4}\) gives 15, which is larger. Multiplying by \(\frac{4}{4}\) leaves 12 unchanged. The three results 9, 12 and 15 show the three cases on one number.
+Comece de 12. Multiplicar por \(\frac{3}{4}\) dá 9, que é menor, porque o numerador 3 é menor que o denominador 4. Multiplicar por \(\frac{5}{4}\) dá 15, que é maior. Multiplicar por \(\frac{4}{4}\) deixa 12 inalterado. Os três resultados 9, 12 e 15 mostram os três casos em um único número.
 
-## Checking the result
+## Conferindo o resultado
 
-Divide each product by the starting value. The ratios are \(\frac{9}{12} = \frac{3}{4}\), \(\frac{15}{12} = \frac{5}{4}\) and \(\frac{12}{12} = 1\), each matching its multiplier. The direction of each change is confirmed by the ratio and the ratio is the scaling factor by definition.
+Divida cada produto pelo valor inicial. As razões são \(\frac{9}{12} = \frac{3}{4}\), \(\frac{15}{12} = \frac{5}{4}\) e \(\frac{12}{12} = 1\), cada uma correspondendo ao seu multiplicador. A direção de cada mudança é confirmada pela razão, e a razão é o fator de escala por definição.
 
-A product can be predicted from the multiplier alone, before any arithmetic.
+Um produto pode ser previsto apenas pelo multiplicador, antes de qualquer cálculo.

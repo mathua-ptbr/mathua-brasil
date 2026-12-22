@@ -1,19 +1,19 @@
-# Unit fractions
+# Frações unitárias
 
-## Fractions with numerator one
+## Frações com numerador um
 
-A unit fraction has 1 as its numerator: a half, a third, a quarter. Every fraction is a sum of unit fractions, and some are sums of a few of them.
+Uma fração unitária tem 1 como numerador: um meio, um terço, um quarto. Toda fração é uma soma de frações unitárias, e algumas são somas de poucas delas.
 
-Writing a fraction as such a sum is the oldest way of recording fractions, and it makes the size of each part visible.
+Escrever uma fração como tal soma é a maneira mais antiga de registrar frações, e torna visível o tamanho de cada parte.
 
-## Decomposing one fraction
+## Decompondo uma fração
 
-Given a fraction written as a half plus a unit fraction, the missing denominator is found by putting the sum over a common denominator and matching the two forms. The arithmetic is two lines rather than a search.
+Dada uma fração escrita como um meio mais uma fração unitária, o denominador que falta é encontrado colocando a soma sobre um denominador comum e igualando as duas formas. A aritmética são duas linhas em vez de uma busca.
 
-More than two terms can be needed in general, and the greedy method, subtract the largest unit fraction that fits and repeat, always terminates, though it does not always give the shortest sum.
+Mais de dois termos podem ser necessários em geral, e o método guloso, subtrair a maior fração unitária que cabe e repetir, sempre termina, embora nem sempre dê a soma mais curta.
 
-## Why it is worth doing
+## Por que vale a pena fazer isso
 
-Unit fractions are how quantities are shared in words: a third of the group, a quarter of the tank. Expressing a complicated fraction as a sum of those is what makes it comparable to the quantities being discussed.
+Frações unitárias são como quantidades são compartilhadas em palavras: um terço do grupo, um quarto do tanque. Expressar uma fração complicada como uma soma dessas é o que a torna comparável às quantidades sendo discutidas.
 
-The idea returns in infinite series, where a sum of unit fractions is the standard way to build one that converges, and in number theory, where the question of how few unit fractions suffice is still studied.
+A ideia retorna nas séries infinitas, onde uma soma de frações unitárias é a maneira padrão de construir uma que converge, e na teoria dos números, onde a questão de quantas poucas frações unitárias bastam ainda é estudada.

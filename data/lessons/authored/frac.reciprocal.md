@@ -1,19 +1,19 @@
-# Reciprocals
+# Inversos (recíprocos)
 
-## Turning the fraction over
+## Virando a fração de cabeça para baixo
 
-The reciprocal of a fraction is the fraction turned upside down: the numerator and denominator swap places. The reciprocal of two thirds is three halves.
+O inverso (recíproco) de uma fração é a fração virada de cabeça para baixo: o numerador e o denominador trocam de lugar. O inverso de dois terços é três meios.
 
-Multiplying a fraction by its reciprocal always gives 1, and that is the property that defines it rather than being a consequence of the swap.
+Multiplicar uma fração pelo seu inverso sempre resulta em 1, e é essa propriedade que o define, em vez de ser uma consequência da troca.
 
-## Why division uses it
+## Por que a divisão o utiliza
 
-Dividing by a fraction is the same as multiplying by its reciprocal, and that rule is the reason reciprocals matter. Instead of memorising a separate division procedure, the division becomes a multiplication the learner already knows.
+Dividir por uma fração é o mesmo que multiplicar pelo seu inverso, e essa regra é a razão pela qual os inversos importam. Em vez de memorizar um procedimento de divisão separado, a divisão se torna uma multiplicação que o estudante já conhece.
 
-The rule follows from what division means: asking how many times a fraction fits into something is the same as scaling by its reciprocal.
+A regra decorre do que a divisão significa: perguntar quantas vezes uma fração cabe em algo é o mesmo que escalar pelo seu inverso.
 
-## Reciprocals of whole numbers
+## Inversos de números inteiros
 
-A whole number has a reciprocal too: the reciprocal of 5 is one fifth, because 5 is five over one and turning it over gives one over five. So the reciprocal of a whole number is always a unit fraction.
+Um número inteiro também tem um inverso: o inverso de 5 é um quinto, porque 5 é cinco sobre um e, virando-o de cabeça para baixo, obtém-se um sobre cinco. Assim, o inverso de um número inteiro é sempre uma fração unitária.
 
-Zero has no reciprocal, since nothing multiplied by zero gives one. That single exception is why division by zero is undefined rather than merely awkward.
+O zero não tem inverso, pois nada multiplicado por zero resulta em um. Essa única exceção é a razão pela qual a divisão por zero é indefinida, e não apenas incômoda.

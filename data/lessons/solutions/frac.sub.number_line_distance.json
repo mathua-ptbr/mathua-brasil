@@ -1,19 +1,19 @@
 {
   "concept": "frac.sub.number_line_distance",
-  "setup": "The distance between two fractions on the number line is measured.",
+  "setup": "Mede-se a distância entre duas frações na reta numérica.",
   "steps": [
     {
       "fact": "a",
-      "say": "The two points are [[a]]/[[b]] and [[c]]/[[d]]."
+      "say": "Os dois pontos são [[a]]/[[b]] e [[c]]/[[d]]."
     },
     {
       "fact": "",
-      "say": "A common denominator puts both points on the same ruler, so the distance is a whole number of those parts."
+      "say": "Um denominador comum coloca os dois pontos na mesma régua, então a distância é um número inteiro dessas partes."
     },
     {
       "fact": "",
-      "say": "Distance is the larger position minus the smaller one, so it is never negative."
+      "say": "A distância é a posição maior menos a menor, então nunca é negativa."
     }
   ],
-  "answer": "So the value asked for is [[answer]]."
+  "answer": "Portanto, o valor pedido é [[answer]]."
 }
