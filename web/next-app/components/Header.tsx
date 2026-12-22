@@ -527,7 +527,7 @@ export default function Header({ links }: HeaderProps) {
                 onClick={() => setOpen(false)}
                 className="block px-3 py-2 font-mono text-xs text-mathua-muted hover:text-mathua-blue hover:bg-mathua-surface-elevated transition-colors"
               >
-                Admin console
+                Painel administrativo
               </a>
             </>
           )}

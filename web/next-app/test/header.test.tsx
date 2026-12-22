@@ -384,7 +384,7 @@ describe('Header profile menu', () => {
     // Contact sits between the account links and the sign-out action so that a
     // learner who cannot find the footer still has a route to a person while
     // signed in, which is exactly the state in which an account problem happens.
-    expect(items.map(i => i.textContent)).toEqual(['Notifications', 'Profile', 'Contact', 'Sign out'])
+    expect(items.map(i => i.textContent)).toEqual(['Notifications', 'Perfil', 'Contact', 'Sign out'])
 
     fireEvent.click(items[0])
     expect(pushMock).toHaveBeenCalledWith('/my-reports')
