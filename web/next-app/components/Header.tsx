@@ -476,7 +476,7 @@ export default function Header({ links }: HeaderProps) {
         <div
           ref={menuPanelRef}
           role="menu"
-          aria-label="Profile"
+          aria-label="Perfil"
           className="pointer-events-auto absolute right-4 md:right-6 top-full min-w-[160px] bg-mathua-surface border border-mathua-border shadow-lg py-1 z-50"
         >
           <div className="px-3 py-2 border-b border-mathua-border">
