@@ -1,7 +1,7 @@
 [
   {
     "id": "complex.basics.concept",
-    "label": "Imaginary unit i and complex numbers",
+    "label": "Unidade imaginária i e números complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "complex",
@@ -16,7 +16,7 @@
   },
   {
     "id": "complex.ops.add_sub",
-    "label": "Add and subtract complex numbers",
+    "label": "Adição e subtração de números complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "complex",
@@ -30,7 +30,7 @@
   },
   {
     "id": "complex.ops.mult",
-    "label": "Multiply complex numbers",
+    "label": "Multiplicação de números complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "complex",
@@ -45,7 +45,7 @@
   },
   {
     "id": "complex.ops.conjugate",
-    "label": "Complex conjugate",
+    "label": "Conjugado de um número complexo",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "complex",
@@ -59,7 +59,7 @@
   },
   {
     "id": "complex.ops.divide",
-    "label": "Divide complex numbers",
+    "label": "Divisão de números complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "complex",
@@ -73,7 +73,7 @@
   },
   {
     "id": "complex.adv.polar",
-    "label": "Polar form of complex numbers",
+    "label": "Forma polar dos números complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "complex",
@@ -88,7 +88,7 @@
   },
   {
     "id": "complex.adv.de_moivre",
-    "label": "De Moivre's theorem",
+    "label": "Teorema de De Moivre",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "complex",
@@ -102,7 +102,7 @@
   },
   {
     "id": "complex.adv.roots",
-    "label": "Roots of complex numbers",
+    "label": "Raízes de números complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "complex",
@@ -116,7 +116,7 @@
   },
   {
     "id": "complex.adv.exponential",
-    "label": "Exponential form of complex numbers (Euler's formula)",
+    "label": "Forma exponencial dos números complexos (fórmula de Euler)",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "symbolic",
@@ -130,7 +130,7 @@
   },
   {
     "id": "complex.adv.logarithm",
-    "label": "Complex logarithm and branches",
+    "label": "Logaritmo complexo e ramos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "symbolic",
@@ -144,7 +144,7 @@
   },
   {
     "id": "complex.adv.inequalities",
-    "label": "Fundamental inequalities for complex numbers",
+    "label": "Desigualdades fundamentais para números complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "symbolic",
@@ -158,7 +158,7 @@
   },
   {
     "id": "complex.ops.modulus",
-    "label": "Modulus of a complex number",
+    "label": "Módulo de um número complexo",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "numeric",
@@ -172,7 +172,7 @@
   },
   {
     "id": "complex.ops.argument",
-    "label": "Argument of a complex number",
+    "label": "Argumento de um número complexo",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "numeric",
@@ -187,7 +187,7 @@
   },
   {
     "id": "complex.adv.euler_identity",
-    "label": "Euler's identity",
+    "label": "Identidade de Euler",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -201,7 +201,7 @@
   },
   {
     "id": "complex.adv.cauchy_riemann",
-    "label": "Cauchy-Riemann equations",
+    "label": "Equações de Cauchy-Riemann",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -216,7 +216,7 @@
   },
   {
     "id": "complex.adv.residue",
-    "label": "Residues and the residue theorem",
+    "label": "Resíduos e o teorema dos resíduos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -230,7 +230,7 @@
   },
   {
     "id": "complex.adv.analytic",
-    "label": "Analytic functions",
+    "label": "Funções analíticas",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -244,7 +244,7 @@
   },
   {
     "id": "complex.series.laurent",
-    "label": "Laurent series",
+    "label": "Série de Laurent",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -258,7 +258,7 @@
   },
   {
     "id": "complex.integral.contour",
-    "label": "Contour integration",
+    "label": "Integração de contorno",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -273,7 +273,7 @@
   },
   {
     "id": "complex.adv.harmonic",
-    "label": "Harmonic functions and mean value",
+    "label": "Funções harmônicas e valor médio",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -287,7 +287,7 @@
   },
   {
     "id": "complex.topology.riemann_sphere",
-    "label": "Riemann sphere and stereographic projection",
+    "label": "Esfera de Riemann e projeção estereográfica",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.topology",
     "grading_type": "numeric",
@@ -302,7 +302,7 @@
   },
   {
     "id": "complex.adv.conformal",
-    "label": "Conformal mappings",
+    "label": "Aplicações conformes",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -316,7 +316,7 @@
   },
   {
     "id": "complex.integral.cauchy_goursat",
-    "label": "Cauchy-Goursat theorem",
+    "label": "Teorema de Cauchy-Goursat",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -330,7 +330,7 @@
   },
   {
     "id": "complex.series.power",
-    "label": "Power series and radius of convergence",
+    "label": "Séries de potências e raio de convergência",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -345,7 +345,7 @@
   },
   {
     "id": "complex.adv.mobius",
-    "label": "M\u00f6bius transformations",
+    "label": "Transformações de Möbius",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.topology",
     "grading_type": "numeric",
@@ -359,7 +359,7 @@
   },
   {
     "id": "complex.adv.schwarz_lemma",
-    "label": "Schwarz lemma",
+    "label": "Lema de Schwarz",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -373,7 +373,7 @@
   },
   {
     "id": "complex.basics.parts",
-    "label": "Real and imaginary parts",
+    "label": "Partes real e imaginária",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "numeric",
@@ -387,7 +387,7 @@
   },
   {
     "id": "complex.basics.powers",
-    "label": "Powers of complex numbers",
+    "label": "Potências de números complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "complex",
@@ -401,7 +401,7 @@
   },
   {
     "id": "complex.basics.reciprocal",
-    "label": "The reciprocal of a complex number",
+    "label": "O inverso de um número complexo",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "complex",
@@ -415,7 +415,7 @@
   },
   {
     "id": "complex.basics.geometry",
-    "label": "Distance in the complex plane",
+    "label": "Distância no plano complexo",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "numeric",
@@ -429,7 +429,7 @@
   },
   {
     "id": "complex.basics.loci",
-    "label": "Loci in the complex plane",
+    "label": "Lugares geométricos no plano complexo",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "numeric",
@@ -444,7 +444,7 @@
   },
   {
     "id": "complex.basics.arg_arithmetic",
-    "label": "Arguments under multiplication",
+    "label": "Argumentos na multiplicação",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "numeric",
@@ -459,7 +459,7 @@
   },
   {
     "id": "complex.basics.equations",
-    "label": "Linear equations over the complex numbers",
+    "label": "Equações lineares sobre os números complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.basics",
     "grading_type": "complex",
@@ -474,7 +474,7 @@
   },
   {
     "id": "complex.adv.conjugate_roots",
-    "label": "Conjugate roots of real polynomials",
+    "label": "Raízes conjugadas de polinômios reais",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -489,7 +489,7 @@
   },
   {
     "id": "complex.adv.trig_exponential",
-    "label": "Trigonometric functions from exponentials",
+    "label": "Funções trigonométricas a partir de exponenciais",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -504,7 +504,7 @@
   },
   {
     "id": "complex.adv.hyperbolic",
-    "label": "Hyperbolic functions on imaginary arguments",
+    "label": "Funções hiperbólicas em argumentos imaginários",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -518,7 +518,7 @@
   },
   {
     "id": "complex.adv.geometric_series",
-    "label": "Complex geometric series",
+    "label": "Séries geométricas complexas",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "complex",
@@ -533,7 +533,7 @@
   },
   {
     "id": "complex.adv.mobius_fixed",
-    "label": "Fixed points of Moebius transformations",
+    "label": "Pontos fixos de transformações de Möbius",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "complex",
@@ -548,7 +548,7 @@
   },
   {
     "id": "complex.adv.residue_simple",
-    "label": "Residues at simple poles",
+    "label": "Resíduos em polos simples",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "complex",
@@ -562,7 +562,7 @@
   },
   {
     "id": "complex.adv.cross_ratio",
-    "label": "The cross-ratio",
+    "label": "A razão cruzada",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "complex",
@@ -576,7 +576,7 @@
   },
   {
     "id": "complex.topology.open_sets",
-    "label": "Open and closed sets in the plane",
+    "label": "Conjuntos abertos e fechados no plano",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.topology",
     "grading_type": "numeric",
@@ -591,7 +591,7 @@
   },
   {
     "id": "complex.topology.domain",
-    "label": "Domains in the complex plane",
+    "label": "Domínios no plano complexo",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.topology",
     "grading_type": "numeric",
@@ -606,7 +606,7 @@
   },
   {
     "id": "complex.integral.cauchy_formula",
-    "label": "Cauchy integral formula",
+    "label": "Fórmula integral de Cauchy",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.integral",
     "grading_type": "numeric",
@@ -630,7 +630,7 @@
   },
   {
     "id": "complex.adv.liouville",
-    "label": "Liouville's theorem",
+    "label": "Teorema de Liouville",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -654,7 +654,7 @@
   },
   {
     "id": "complex.adv.maximum_modulus",
-    "label": "The maximum modulus principle",
+    "label": "O princípio do módulo máximo",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -678,7 +678,7 @@
   },
   {
     "id": "complex.integral.real_integrals",
-    "label": "Real integrals by residues",
+    "label": "Integrais reais por resíduos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.integral",
     "grading_type": "numeric",
@@ -702,7 +702,7 @@
   },
   {
     "id": "complex.adv.argument_principle",
-    "label": "The argument principle",
+    "label": "O princípio do argumento",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.integral",
     "grading_type": "numeric",
@@ -726,7 +726,7 @@
   },
   {
     "id": "complex.adv.winding",
-    "label": "The winding number",
+    "label": "O número de voltas",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.topology",
     "grading_type": "numeric",
@@ -750,7 +750,7 @@
   },
   {
     "id": "complex.adv.riemann_mapping",
-    "label": "The Riemann mapping theorem",
+    "label": "O teorema da aplicação de Riemann",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.topology",
     "grading_type": "numeric",
@@ -774,7 +774,7 @@
   },
   {
     "id": "complex.adv.identity_theorem",
-    "label": "The identity theorem",
+    "label": "O teorema da identidade",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -798,7 +798,7 @@
   },
   {
     "id": "complex.adv.morera",
-    "label": "Morera's theorem",
+    "label": "Teorema de Morera",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -822,7 +822,7 @@
   },
   {
     "id": "complex.adv.roots_unity",
-    "label": "Roots of unity",
+    "label": "Raízes da unidade",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -836,7 +836,7 @@
   },
   {
     "id": "complex.adv.branches",
-    "label": "Principal values and branch cuts",
+    "label": "Valores principais e cortes de ramificação",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -850,7 +850,7 @@
   },
   {
     "id": "complex.adv.complex_powers",
-    "label": "Complex exponentiation",
+    "label": "Exponenciação complexa",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -865,7 +865,7 @@
   },
   {
     "id": "complex.adv.trig_zeros",
-    "label": "Zeros of complex trigonometric functions",
+    "label": "Zeros de funções trigonométricas complexas",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -879,7 +879,7 @@
   },
   {
     "id": "complex.adv.harmonic_conjugate",
-    "label": "Harmonic conjugates",
+    "label": "Conjugadas harmônicas",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -894,7 +894,7 @@
   },
   {
     "id": "complex.adv.poisson_kernel",
-    "label": "The Poisson kernel",
+    "label": "O núcleo de Poisson",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -909,7 +909,7 @@
   },
   {
     "id": "complex.adv.rouche",
-    "label": "Rouch\u00e9's theorem",
+    "label": "Teorema de Rouché",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -924,7 +924,7 @@
   },
   {
     "id": "complex.adv.open_mapping",
-    "label": "The open mapping theorem",
+    "label": "O teorema da aplicação aberta",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -939,7 +939,7 @@
   },
   {
     "id": "complex.adv.casorati",
-    "label": "The Casorati-Weierstrass theorem",
+    "label": "O teorema de Casorati-Weierstrass",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -954,7 +954,7 @@
   },
   {
     "id": "complex.adv.picard",
-    "label": "Picard's theorem",
+    "label": "Teorema de Picard",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -969,7 +969,7 @@
   },
   {
     "id": "complex.adv.analytic_continuation",
-    "label": "Analytic continuation",
+    "label": "Continuação analítica",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -984,7 +984,7 @@
   },
   {
     "id": "complex.adv.monodromy",
-    "label": "Monodromy",
+    "label": "Monodromia",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -999,7 +999,7 @@
   },
   {
     "id": "complex.adv.riemann_surface",
-    "label": "Riemann surfaces",
+    "label": "Superfícies de Riemann",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.topology",
     "grading_type": "numeric",
@@ -1014,7 +1014,7 @@
   },
   {
     "id": "complex.adv.elliptic",
-    "label": "Elliptic functions",
+    "label": "Funções elípticas",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -1029,7 +1029,7 @@
   },
   {
     "id": "complex.adv.modular_forms",
-    "label": "Modular forms",
+    "label": "Formas modulares",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -1043,7 +1043,7 @@
   },
   {
     "id": "complex.adv.gamma",
-    "label": "The complex gamma function",
+    "label": "A função gama complexa",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -1058,7 +1058,7 @@
   },
   {
     "id": "complex.adv.weierstrass_factorization",
-    "label": "The Weierstrass factorization theorem",
+    "label": "O teorema de fatoração de Weierstrass",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -1073,7 +1073,7 @@
   },
   {
     "id": "complex.adv.mittag_leffler",
-    "label": "The Mittag-Leffler theorem",
+    "label": "O teorema de Mittag-Leffler",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -1088,7 +1088,7 @@
   },
   {
     "id": "complex.adv.schwarz_christoffel",
-    "label": "The Schwarz-Christoffel mapping",
+    "label": "A transformação de Schwarz-Christoffel",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -1103,7 +1103,7 @@
   },
   {
     "id": "complex.adv.jensen",
-    "label": "Jensen's formula",
+    "label": "A fórmula de Jensen",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.advanced",
     "grading_type": "numeric",
@@ -1118,7 +1118,7 @@
   },
   {
     "id": "complex.gauss.norm",
-    "label": "Norm in the Gaussian integers",
+    "label": "Norma nos inteiros gaussianos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1137,7 +1137,7 @@
   },
   {
     "id": "complex.gauss.units",
-    "label": "Units of the Gaussian integers",
+    "label": "Unidades dos inteiros gaussianos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1156,7 +1156,7 @@
   },
   {
     "id": "complex.gauss.division",
-    "label": "Division in the Gaussian integers",
+    "label": "Divisão nos inteiros gaussianos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1175,7 +1175,7 @@
   },
   {
     "id": "complex.gauss.gcd",
-    "label": "The Gaussian gcd",
+    "label": "O MDC gaussiano",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1194,7 +1194,7 @@
   },
   {
     "id": "complex.gauss.primes",
-    "label": "Gaussian primes",
+    "label": "Primos gaussianos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1213,7 +1213,7 @@
   },
   {
     "id": "complex.gauss.two_squares",
-    "label": "The two-squares theorem",
+    "label": "O teorema dos dois quadrados",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1232,7 +1232,7 @@
   },
   {
     "id": "complex.gauss.associates",
-    "label": "Associates and factorisation",
+    "label": "Associados e fatoração",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1251,7 +1251,7 @@
   },
   {
     "id": "complex.gauss.pythagorean",
-    "label": "Pythagorean triples from squares",
+    "label": "Ternos pitagóricos a partir de quadrados",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1270,7 +1270,7 @@
   },
   {
     "id": "complex.gauss.theta",
-    "label": "Theta series of the square lattice",
+    "label": "Séries teta da rede quadrada",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1289,7 +1289,7 @@
   },
   {
     "id": "complex.gauss.eisenstein",
-    "label": "Eisenstein integers",
+    "label": "Inteiros de Eisenstein",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.gaussian",
     "grading_type": "numeric",
@@ -1308,7 +1308,7 @@
   },
   {
     "id": "complex.geom.rotation",
-    "label": "Rotation by multiplication",
+    "label": "Rotação por multiplicação",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1327,7 +1327,7 @@
   },
   {
     "id": "complex.geom.area",
-    "label": "Area from complex coordinates",
+    "label": "Área a partir de coordenadas complexas",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1346,7 +1346,7 @@
   },
   {
     "id": "complex.geom.circle",
-    "label": "Circles in the complex plane",
+    "label": "Círculos no plano complexo",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1365,7 +1365,7 @@
   },
   {
     "id": "complex.geom.reflection",
-    "label": "Reflection in the axes",
+    "label": "Reflexão nos eixos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1384,7 +1384,7 @@
   },
   {
     "id": "complex.geom.spiral",
-    "label": "Spiral similarities",
+    "label": "Semelhanças espirais",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1403,7 +1403,7 @@
   },
   {
     "id": "complex.geom.ptolemy",
-    "label": "Ptolemy's inequality",
+    "label": "A desigualdade de Ptolomeu",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "complex.geom.triangle",
-    "label": "The triangle inequality for moduli",
+    "label": "A desigualdade triangular para módulos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "complex.geom.centroid",
-    "label": "Centroids and averages",
+    "label": "Baricentros e médias",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1460,7 +1460,7 @@
   },
   {
     "id": "complex.geom.perpendicular",
-    "label": "Perpendicularity conditions",
+    "label": "Condições de perpendicularidade",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1479,7 +1479,7 @@
   },
   {
     "id": "complex.geom.lattice",
-    "label": "The Gaussian lattice",
+    "label": "A rede gaussiana",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.geometry",
     "grading_type": "numeric",
@@ -1498,7 +1498,7 @@
   },
   {
     "id": "complex.poly.fta",
-    "label": "The fundamental theorem for complex polynomials",
+    "label": "O teorema fundamental para polinômios complexos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1517,7 +1517,7 @@
   },
   {
     "id": "complex.poly.vieta_sum",
-    "label": "Sums of roots",
+    "label": "Somas das raízes",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1536,7 +1536,7 @@
   },
   {
     "id": "complex.poly.vieta_product",
-    "label": "Products of roots",
+    "label": "Produtos das raízes",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1555,7 +1555,7 @@
   },
   {
     "id": "complex.poly.unity_sum",
-    "label": "Sums of roots of unity",
+    "label": "Somas de raízes da unidade",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1574,7 +1574,7 @@
   },
   {
     "id": "complex.poly.cyclotomic",
-    "label": "Polynomials for primitive roots",
+    "label": "Polinômios para raízes primitivas",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1593,7 +1593,7 @@
   },
   {
     "id": "complex.poly.chebyshev",
-    "label": "Chebyshev polynomials",
+    "label": "Polinômios de Chebyshev",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1612,7 +1612,7 @@
   },
   {
     "id": "complex.poly.discriminant",
-    "label": "The discriminant",
+    "label": "O discriminante",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1631,7 +1631,7 @@
   },
   {
     "id": "complex.poly.conjugate_pairs",
-    "label": "Conjugate pairs",
+    "label": "Pares conjugados",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1650,7 +1650,7 @@
   },
   {
     "id": "complex.poly.multiplicity",
-    "label": "Roots and multiplicity",
+    "label": "Raízes e multiplicidade",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1669,7 +1669,7 @@
   },
   {
     "id": "complex.poly.resultant",
-    "label": "Resultants of split polynomials",
+    "label": "Resultantes de polinômios cindidos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.polynomials",
     "grading_type": "numeric",
@@ -1688,7 +1688,7 @@
   },
   {
     "id": "complex.meth.simple_pole",
-    "label": "Residues from the derivative formula",
+    "label": "Resíduos pela fórmula da derivada",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1707,7 +1707,7 @@
   },
   {
     "id": "complex.meth.higher_pole",
-    "label": "Poles of higher order",
+    "label": "Polos de ordem superior",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1726,7 +1726,7 @@
   },
   {
     "id": "complex.meth.partial_fractions",
-    "label": "Partial fractions",
+    "label": "Frações parciais",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1745,7 +1745,7 @@
   },
   {
     "id": "complex.meth.residue_sum",
-    "label": "The sum of residues",
+    "label": "A soma dos resíduos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1764,7 +1764,7 @@
   },
   {
     "id": "complex.meth.winding",
-    "label": "Winding numbers",
+    "label": "Números de enrolamento",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1783,7 +1783,7 @@
   },
   {
     "id": "complex.meth.pole_count",
-    "label": "Counting poles",
+    "label": "Contagem de polos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1802,7 +1802,7 @@
   },
   {
     "id": "complex.meth.zero_count",
-    "label": "Counting zeros",
+    "label": "Contagem de zeros",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1821,7 +1821,7 @@
   },
   {
     "id": "complex.meth.order",
-    "label": "Orders of zeros and poles",
+    "label": "Ordens de zeros e polos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1840,7 +1840,7 @@
   },
   {
     "id": "complex.meth.jordan",
-    "label": "Jordan's lemma",
+    "label": "Lema de Jordan",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1859,7 +1859,7 @@
   },
   {
     "id": "complex.meth.branch_cut",
-    "label": "Branch cuts",
+    "label": "Cortes de ramificação",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.methods",
     "grading_type": "numeric",
@@ -1878,7 +1878,7 @@
   },
   {
     "id": "complex.spec.gamma_half",
-    "label": "The gamma function at half-integers",
+    "label": "A função gama em semi-inteiros",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",
@@ -1897,7 +1897,7 @@
   },
   {
     "id": "complex.spec.beta",
-    "label": "Euler integrals of the first kind",
+    "label": "Integrais de Euler de primeira espécie",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",
@@ -1916,7 +1916,7 @@
   },
   {
     "id": "complex.spec.zeta_even",
-    "label": "Zeta at even integers",
+    "label": "Zeta em inteiros pares",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",
@@ -1935,7 +1935,7 @@
   },
   {
     "id": "complex.spec.theta",
-    "label": "The theta function",
+    "label": "A função teta",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",
@@ -1954,7 +1954,7 @@
   },
   {
     "id": "complex.spec.bessel",
-    "label": "Bessel functions of complex order",
+    "label": "Funções de Bessel de ordem complexa",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",
@@ -1973,7 +1973,7 @@
   },
   {
     "id": "complex.spec.airy",
-    "label": "Airy functions",
+    "label": "Funções de Airy",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",
@@ -1992,7 +1992,7 @@
   },
   {
     "id": "complex.spec.hypergeometric",
-    "label": "The hypergeometric function",
+    "label": "A função hipergeométrica",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",
@@ -2011,7 +2011,7 @@
   },
   {
     "id": "complex.spec.polygamma",
-    "label": "The polygamma function",
+    "label": "A função poligama",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",
@@ -2030,7 +2030,7 @@
   },
   {
     "id": "complex.spec.erf",
-    "label": "The error function",
+    "label": "A função erro",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",
@@ -2049,7 +2049,7 @@
   },
   {
     "id": "complex.spec.polylog",
-    "label": "Polylogarithms",
+    "label": "Polilogaritmos",
     "domain": "complex_numbers",
     "subdomain": "complex_numbers.special",
     "grading_type": "numeric",

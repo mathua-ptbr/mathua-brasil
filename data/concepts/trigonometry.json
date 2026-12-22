@@ -1,7 +1,7 @@
 [
   {
     "id": "trig.basics.radians",
-    "label": "Radians and degrees conversion",
+    "label": "Conversão entre radianos e graus",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -17,7 +17,7 @@
   },
   {
     "id": "trig.basics.unit_circle",
-    "label": "Unit circle: sine and cosine of standard angles",
+    "label": "Círculo trigonométrico: seno e cosseno dos arcos notáveis",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -33,7 +33,7 @@
   },
   {
     "id": "trig.basics.sin_cos_def",
-    "label": "Sine and cosine definitions in right triangles",
+    "label": "Definições de seno e cosseno no triângulo retângulo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -49,7 +49,7 @@
   },
   {
     "id": "trig.basics.tan_def",
-    "label": "Tangent definition and ratio identity",
+    "label": "Definição de tangente e identidade da razão",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -64,7 +64,7 @@
   },
   {
     "id": "trig.basics.reciprocal",
-    "label": "Reciprocal trig functions: csc, sec, cot",
+    "label": "Funções trigonométricas inversas: cossecante, secante e cotangente",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -79,7 +79,7 @@
   },
   {
     "id": "trig.ident.pythagorean",
-    "label": "Pythagorean identity sin²θ + cos²θ = 1",
+    "label": "Identidade fundamental sen²θ + cos²θ = 1",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -94,7 +94,7 @@
   },
   {
     "id": "trig.basics.special_angles",
-    "label": "Exact values for 30°, 45°, 60°",
+    "label": "Valores exatos para 30°, 45° e 60°",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -108,7 +108,7 @@
   },
   {
     "id": "trig.basics.reference_angle",
-    "label": "Reference angles and quadrants",
+    "label": "Ângulos de referência e quadrantes",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -122,7 +122,7 @@
   },
   {
     "id": "trig.graph.sin",
-    "label": "Graph of sine function",
+    "label": "Gráfico da função seno",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -137,7 +137,7 @@
   },
   {
     "id": "trig.graph.cos",
-    "label": "Graph of cosine function",
+    "label": "Gráfico da função cosseno",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -151,7 +151,7 @@
   },
   {
     "id": "trig.graph.period",
-    "label": "Amplitude, period, and phase shift",
+    "label": "Amplitude, período e deslocamento de fase",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -165,7 +165,7 @@
   },
   {
     "id": "trig.adv.inverse",
-    "label": "Inverse trig functions",
+    "label": "Inversas das funções trigonométricas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -180,7 +180,7 @@
   },
   {
     "id": "trig.adv.law_sines",
-    "label": "Law of sines",
+    "label": "Lei dos senos",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -195,7 +195,7 @@
   },
   {
     "id": "trig.adv.law_cosines",
-    "label": "Law of cosines",
+    "label": "Lei dos cossenos",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -210,7 +210,7 @@
   },
   {
     "id": "trig.adv.arctan",
-    "label": "Arctangent and arccotangent functions",
+    "label": "Funções arco-tangente e arco-cotangente",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "symbolic",
@@ -224,7 +224,7 @@
   },
   {
     "id": "trig.hyperbolic.sinh_cosh",
-    "label": "Hyperbolic sine and cosine functions",
+    "label": "Funções seno e cosseno hiperbólicos",
     "domain": "trigonometry",
     "subdomain": "trigonometry.hyperbolic",
     "grading_type": "symbolic",
@@ -238,7 +238,7 @@
   },
   {
     "id": "trig.hyperbolic.tanh_coth",
-    "label": "Hyperbolic tangent and cotangent functions",
+    "label": "Funções tangente e cotangente hiperbólicas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.hyperbolic",
     "grading_type": "symbolic",
@@ -252,7 +252,7 @@
   },
   {
     "id": "trig.basics.right_triangle",
-    "label": "Right triangle trigonometry",
+    "label": "Trigonometria no triângulo retângulo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "symbolic",
@@ -266,7 +266,7 @@
   },
   {
     "id": "trig.ident.identities",
-    "label": "Trigonometric identities",
+    "label": "Identidades trigonométricas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "symbolic",
@@ -280,7 +280,7 @@
   },
   {
     "id": "trig.eq.basic",
-    "label": "Basic trigonometric equations",
+    "label": "Equações trigonométricas básicas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -294,7 +294,7 @@
   },
   {
     "id": "trig.eq.homogeneous",
-    "label": "Homogeneous trigonometric equations",
+    "label": "Equações trigonométricas homogêneas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "tuple",
@@ -308,7 +308,7 @@
   },
   {
     "id": "trig.ineq.basic",
-    "label": "Trigonometric inequalities",
+    "label": "Inequações trigonométricas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "symbolic",
@@ -322,7 +322,7 @@
   },
   {
     "id": "trig.func.sine",
-    "label": "Sine function: properties, derivatives, and integrals",
+    "label": "Função seno: propriedades, derivadas e integrais",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -337,7 +337,7 @@
   },
   {
     "id": "trig.func.cosine",
-    "label": "Cosine function: properties, derivatives, and integrals",
+    "label": "Função cosseno: propriedades, derivadas e integrais",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -351,7 +351,7 @@
   },
   {
     "id": "trig.func.tangent",
-    "label": "Tangent function: asymptotes, derivative, and integral",
+    "label": "Função tangente: assíntotas, derivada e integral",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -366,7 +366,7 @@
   },
   {
     "id": "trig.func.cotangent",
-    "label": "Cotangent function: asymptotes, derivative, and integral",
+    "label": "Função cotangente: assíntotas, derivada e integral",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -380,7 +380,7 @@
   },
   {
     "id": "trig.func.secant",
-    "label": "Secant function: reciprocal properties and calculus",
+    "label": "Função secante: propriedades inversas e cálculo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -395,7 +395,7 @@
   },
   {
     "id": "trig.func.cosecant",
-    "label": "Cosecant function: reciprocal properties and calculus",
+    "label": "Função cossecante: propriedades inversas e cálculo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -410,7 +410,7 @@
   },
   {
     "id": "trig.func.arcsine",
-    "label": "Arcsine function: inverse properties and calculus",
+    "label": "Função arco-seno: propriedades inversas e cálculo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -425,7 +425,7 @@
   },
   {
     "id": "trig.func.arccosine",
-    "label": "Arccosine function: inverse properties and calculus",
+    "label": "Função arco-cosseno: propriedades inversas e cálculo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -439,7 +439,7 @@
   },
   {
     "id": "trig.func.arctangent",
-    "label": "Arctangent function: asymptotes and calculus",
+    "label": "Função arco-tangente: assíntotas e cálculo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -454,7 +454,7 @@
   },
   {
     "id": "trig.func.arccotangent",
-    "label": "Arccotangent function: asymptotes and calculus",
+    "label": "Função arco-cotangente: assíntotas e cálculo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.functions",
     "grading_type": "numeric",
@@ -468,7 +468,7 @@
   },
   {
     "id": "trig.basics.coterminal",
-    "label": "Coterminal angles",
+    "label": "Arcos côngruos",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -482,7 +482,7 @@
   },
   {
     "id": "trig.basics.quadrant",
-    "label": "Quadrant of an angle",
+    "label": "Quadrante de um ângulo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -496,7 +496,7 @@
   },
   {
     "id": "trig.basics.arc_length",
-    "label": "Arc length",
+    "label": "Comprimento de arco",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -510,7 +510,7 @@
   },
   {
     "id": "trig.basics.sector_area",
-    "label": "Sector area",
+    "label": "Área do setor circular",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -524,7 +524,7 @@
   },
   {
     "id": "trig.ident.double_angle",
-    "label": "The double-angle formula",
+    "label": "Fórmula do arco duplo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -538,7 +538,7 @@
   },
   {
     "id": "trig.ident.cofunction",
-    "label": "Cofunction identities",
+    "label": "Identidades de cofunções",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -552,7 +552,7 @@
   },
   {
     "id": "trig.adv.heron_area",
-    "label": "Area from three sides",
+    "label": "Área a partir dos três lados",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -566,7 +566,7 @@
   },
   {
     "id": "trig.graph.amplitude",
-    "label": "Amplitude of a graph",
+    "label": "Amplitude de um gráfico",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -580,7 +580,7 @@
   },
   {
     "id": "trig.ident.sum_diff",
-    "label": "Sum and difference formulas",
+    "label": "Fórmulas de soma e diferença",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -594,7 +594,7 @@
   },
   {
     "id": "trig.ident.half_angle",
-    "label": "Half-angle formulas",
+    "label": "Fórmulas do arco metade",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -608,7 +608,7 @@
   },
   {
     "id": "trig.eq.quadratic",
-    "label": "Quadratic trigonometric equations",
+    "label": "Equações trigonométricas quadráticas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -622,7 +622,7 @@
   },
   {
     "id": "trig.adv.ambiguous_case",
-    "label": "The ambiguous case",
+    "label": "O caso ambíguo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -636,7 +636,7 @@
   },
   {
     "id": "trig.adv.area_sas",
-    "label": "Area from two sides and an included angle",
+    "label": "Área a partir de dois lados e do ângulo entre eles",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -650,7 +650,7 @@
   },
   {
     "id": "trig.adv.vector_magnitude",
-    "label": "Magnitude of a vector",
+    "label": "Módulo de um vetor",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -664,7 +664,7 @@
   },
   {
     "id": "trig.adv.vector_dot",
-    "label": "Dot product",
+    "label": "Produto escalar",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -678,7 +678,7 @@
   },
   {
     "id": "trig.graph.phase_shift",
-    "label": "Phase shift",
+    "label": "Deslocamento de fase",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -692,7 +692,7 @@
   },
   {
     "id": "trig.basics.periodicity",
-    "label": "Periodicity of trigonometric functions",
+    "label": "Periodicidade das funções trigonométricas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -707,7 +707,7 @@
   },
   {
     "id": "trig.basics.angular_velocity",
-    "label": "Angular velocity and linear speed",
+    "label": "Velocidade angular e velocidade linear",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -722,7 +722,7 @@
   },
   {
     "id": "trig.basics.bearings",
-    "label": "Bearings and navigation",
+    "label": "Rumos e navegação",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -737,7 +737,7 @@
   },
   {
     "id": "trig.ident.product_to_sum",
-    "label": "Product-to-sum formulas",
+    "label": "Fórmulas de produto para soma",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -752,7 +752,7 @@
   },
   {
     "id": "trig.ident.sum_to_product",
-    "label": "Sum-to-product formulas",
+    "label": "Fórmulas de soma para produto",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -767,7 +767,7 @@
   },
   {
     "id": "trig.ident.triple_angle",
-    "label": "Triple-angle formulas",
+    "label": "Fórmulas do arco triplo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -782,7 +782,7 @@
   },
   {
     "id": "trig.ident.power_reduction",
-    "label": "Power-reduction formulas",
+    "label": "Fórmulas de redução de potência",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -797,7 +797,7 @@
   },
   {
     "id": "trig.ident.pythagorean_variants",
-    "label": "Variants of the Pythagorean identity",
+    "label": "Variantes da identidade fundamental",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -812,7 +812,7 @@
   },
   {
     "id": "trig.eq.general_solution",
-    "label": "General solutions of trigonometric equations",
+    "label": "Soluções gerais de equações trigonométricas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -827,7 +827,7 @@
   },
   {
     "id": "trig.eq.linear",
-    "label": "Linear trigonometric equations",
+    "label": "Equações trigonométricas lineares",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -842,7 +842,7 @@
   },
   {
     "id": "trig.ineq.advanced",
-    "label": "Trigonometric inequalities on an interval",
+    "label": "Inequações trigonométricas em um intervalo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -857,7 +857,7 @@
   },
   {
     "id": "trig.graph.tan",
-    "label": "Graph of the tangent function",
+    "label": "Gráfico da função tangente",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -872,7 +872,7 @@
   },
   {
     "id": "trig.graph.transformations",
-    "label": "Transformations of sinusoidal graphs",
+    "label": "Transformações de gráficos senoidais",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -887,7 +887,7 @@
   },
   {
     "id": "trig.graph.inverse",
-    "label": "Graphs of inverse trigonometric functions",
+    "label": "Gráficos das funções trigonométricas inversas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -902,7 +902,7 @@
   },
   {
     "id": "trig.graph.reciprocal",
-    "label": "Graphs of the reciprocal trigonometric functions",
+    "label": "Gráficos das funções trigonométricas recíprocas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -917,7 +917,7 @@
   },
   {
     "id": "trig.hyperbolic.identities",
-    "label": "Hyperbolic identities",
+    "label": "Identidades hiperbólicas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.hyperbolic",
     "grading_type": "numeric",
@@ -932,7 +932,7 @@
   },
   {
     "id": "trig.hyperbolic.inverse",
-    "label": "Inverse hyperbolic functions",
+    "label": "Funções hiperbólicas inversas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.hyperbolic",
     "grading_type": "numeric",
@@ -947,7 +947,7 @@
   },
   {
     "id": "trig.hyperbolic.derivative",
-    "label": "Derivatives of hyperbolic functions",
+    "label": "Derivadas das funções hiperbólicas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.hyperbolic",
     "grading_type": "numeric",
@@ -962,7 +962,7 @@
   },
   {
     "id": "trig.adv.polar",
-    "label": "Polar coordinates",
+    "label": "Coordenadas polares",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -977,7 +977,7 @@
   },
   {
     "id": "trig.adv.vector_projection",
-    "label": "Scalar projection of a vector",
+    "label": "Projeção escalar de um vetor",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -992,7 +992,7 @@
   },
   {
     "id": "trig.eq.multiple_angle",
-    "label": "Solving multiple-angle equations",
+    "label": "Resolução de equações com ângulos múltiplos",
     "domain": "trigonometry",
     "subdomain": "trigonometry.equations",
     "grading_type": "numeric",
@@ -1016,7 +1016,7 @@
   },
   {
     "id": "trig.basics.elevation_depression",
-    "label": "Angles of elevation and depression",
+    "label": "Ângulos de elevação e depressão",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -1040,7 +1040,7 @@
   },
   {
     "id": "trig.graph.sinusoidal_model",
-    "label": "Sinusoidal models",
+    "label": "Modelos senoidais",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -1064,7 +1064,7 @@
   },
   {
     "id": "trig.adv.inverse_composition",
-    "label": "Compositions with inverse trigonometric functions",
+    "label": "Composições com funções trigonométricas inversas",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1088,7 +1088,7 @@
   },
   {
     "id": "trig.adv.vector_components",
-    "label": "Vector components from magnitude and direction",
+    "label": "Componentes de um vetor a partir do módulo e da direção",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1112,7 +1112,7 @@
   },
   {
     "id": "trig.ident.even_odd",
-    "label": "Even and odd trigonometric identities",
+    "label": "Identidades trigonométricas pares e ímpares",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -1136,7 +1136,7 @@
   },
   {
     "id": "trig.graph.frequency",
-    "label": "Frequency and period of trigonometric graphs",
+    "label": "Frequência e período de gráficos trigonométricos",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -1160,7 +1160,7 @@
   },
   {
     "id": "trig.eq.using_identities",
-    "label": "Solving equations with identities",
+    "label": "Resolução de equações com identidades",
     "domain": "trigonometry",
     "subdomain": "trigonometry.equations",
     "grading_type": "numeric",
@@ -1184,7 +1184,7 @@
   },
   {
     "id": "trig.graph.harmonic_motion",
-    "label": "Simple harmonic motion",
+    "label": "Movimento harmônico simples",
     "domain": "trigonometry",
     "subdomain": "trigonometry.graphs",
     "grading_type": "numeric",
@@ -1208,7 +1208,7 @@
   },
   {
     "id": "trig.basics.segment_area",
-    "label": "Areas of circular segments",
+    "label": "Áreas de segmentos circulares",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -1232,7 +1232,7 @@
   },
   {
     "id": "trig.basics.versine",
-    "label": "Versine and coversine",
+    "label": "Verseno e coverseno",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -1246,7 +1246,7 @@
   },
   {
     "id": "trig.adv.chebyshev",
-    "label": "Chebyshev polynomials of the first kind",
+    "label": "Polinômios de Chebyshev do primeiro tipo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1261,7 +1261,7 @@
   },
   {
     "id": "trig.adv.harmonic_addition",
-    "label": "Combining sine and cosine into one wave",
+    "label": "Combinação de seno e cosseno em uma única onda",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1276,7 +1276,7 @@
   },
   {
     "id": "trig.adv.arctan_sum",
-    "label": "The arctangent addition formula",
+    "label": "A fórmula de adição do arco-tangente",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1291,7 +1291,7 @@
   },
   {
     "id": "trig.ident.law_tangents",
-    "label": "The law of tangents",
+    "label": "A lei das tangentes",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -1306,7 +1306,7 @@
   },
   {
     "id": "trig.ident.mollweide",
-    "label": "Mollweide's formulas",
+    "label": "Fórmulas de Mollweide",
     "domain": "trigonometry",
     "subdomain": "trigonometry.identities",
     "grading_type": "numeric",
@@ -1321,7 +1321,7 @@
   },
   {
     "id": "trig.adv.half_side",
-    "label": "The half-side formulas",
+    "label": "As fórmulas do meio lado",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1336,7 +1336,7 @@
   },
   {
     "id": "trig.adv.napier",
-    "label": "Napier's analogies",
+    "label": "Analogias de Napier",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1351,7 +1351,7 @@
   },
   {
     "id": "trig.spherical.law_sines",
-    "label": "The spherical law of sines",
+    "label": "A lei dos senos esférica",
     "domain": "trigonometry",
     "subdomain": "trigonometry.spherical",
     "grading_type": "numeric",
@@ -1365,7 +1365,7 @@
   },
   {
     "id": "trig.spherical.law_cosines",
-    "label": "The spherical law of cosines",
+    "label": "A lei dos cossenos esférica",
     "domain": "trigonometry",
     "subdomain": "trigonometry.spherical",
     "grading_type": "numeric",
@@ -1379,7 +1379,7 @@
   },
   {
     "id": "trig.spherical.excess",
-    "label": "Spherical excess and area",
+    "label": "Excesso esférico e área",
     "domain": "trigonometry",
     "subdomain": "trigonometry.spherical",
     "grading_type": "numeric",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "trig.spherical.haversine",
-    "label": "The haversine formula",
+    "label": "A fórmula de haversine",
     "domain": "trigonometry",
     "subdomain": "trigonometry.spherical",
     "grading_type": "numeric",
@@ -1408,7 +1408,7 @@
   },
   {
     "id": "trig.basics.exsecant",
-    "label": "Exsecant and excosecant",
+    "label": "Exsecante e excossecante",
     "domain": "trigonometry",
     "subdomain": "trigonometry.basics",
     "grading_type": "numeric",
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "trig.adv.gudermannian",
-    "label": "The Gudermannian function",
+    "label": "A função de Gudermann",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1437,7 +1437,7 @@
   },
   {
     "id": "trig.adv.weierstrass",
-    "label": "Tangent half-angle substitution",
+    "label": "Substituição da tangente do meio ângulo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1452,7 +1452,7 @@
   },
   {
     "id": "trig.adv.chebyshev_second",
-    "label": "Chebyshev polynomials of the second kind",
+    "label": "Polinômios de Chebyshev do segundo tipo",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1467,7 +1467,7 @@
   },
   {
     "id": "trig.adv.ptolemy",
-    "label": "Ptolemy's theorem",
+    "label": "Teorema de Ptolomeu",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1482,7 +1482,7 @@
   },
   {
     "id": "trig.adv.brahmagupta",
-    "label": "Brahmagupta's formula",
+    "label": "Fórmula de Brahmagupta",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1497,7 +1497,7 @@
   },
   {
     "id": "trig.adv.machin",
-    "label": "Machin's formula",
+    "label": "Fórmula de Machin",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1511,7 +1511,7 @@
   },
   {
     "id": "trig.adv.phasor",
-    "label": "Phasors and phase angle",
+    "label": "Fasores e ângulo de fase",
     "domain": "trigonometry",
     "subdomain": "trigonometry.advanced",
     "grading_type": "numeric",
@@ -1524,332 +1524,330 @@
       "avg_time_seconds": 24.0
     }
   },
-
-    {
-      "id": "trig.eq.factoring",
-      "label": "Solving trigonometric equations by factoring",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.equations",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.eq.basic",
-        "trig.ident.identities"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.eq.reciprocal",
-      "label": "Equations with reciprocal trigonometric functions",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.equations",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.basics.reciprocal",
-        "trig.eq.basic"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.eq.mixed_angles",
-      "label": "Equations with mixed angles",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.equations",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.eq.multiple_angle",
-        "trig.ident.sum_diff"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.eq.extraneous",
-      "label": "Extraneous solutions in trigonometric equations",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.equations",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.eq.basic",
-        "trig.eq.quadratic"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.eq.absolute",
-      "label": "Equations with absolute values of trigonometric functions",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.equations",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.eq.basic",
-        "trig.ineq.basic"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.func.higher_derivatives",
-      "label": "Higher derivatives of sine and cosine",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.functions",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.func.sine",
-        "trig.func.cosine"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.func.taylor",
-      "label": "Taylor series of sine and cosine",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.functions",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.func.sine",
-        "trig.func.cosine"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.func.power_integrals",
-      "label": "Integrals of powers of sine and cosine",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.functions",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.func.sine",
-        "trig.ident.power_reduction"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.graph.damping",
-      "label": "Damped sinusoidal graphs",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.graphs",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.graph.transformations",
-        "trig.graph.amplitude"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.graph.envelope",
-      "label": "The envelope of a modulated wave",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.graphs",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.graph.amplitude",
-        "trig.ident.product_to_sum"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.graph.beats",
-      "label": "Beats in combined waveforms",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.graphs",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.adv.harmonic_addition",
-        "trig.graph.frequency"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.hyperbolic.catenary",
-      "label": "The catenary curve",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.hyperbolic",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.hyperbolic.sinh_cosh",
-        "trig.hyperbolic.tanh_coth"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.hyperbolic.gudermannian",
-      "label": "The Gudermannian angle",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.hyperbolic",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.hyperbolic.tanh_coth",
-        "trig.adv.arctan"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.hyperbolic.addition",
-      "label": "Addition formulas for hyperbolic functions",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.hyperbolic",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.hyperbolic.identities",
-        "trig.hyperbolic.sinh_cosh"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.hyperbolic.integral",
-      "label": "Integrals of hyperbolic functions",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.hyperbolic",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.hyperbolic.derivative",
-        "trig.func.sine"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.spherical.right",
-      "label": "Right spherical triangles",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.spherical",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.spherical.law_cosines"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.spherical.polar",
-      "label": "Polar spherical triangles",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.spherical",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.spherical.right"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.spherical.polygon",
-      "label": "Area of a spherical polygon",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.spherical",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.spherical.excess"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.basics.gradian",
-      "label": "Gradians and angle units",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.basics",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.basics.radians"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.basics.signed",
-      "label": "Signed angles and clockwise rotation",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.basics",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.basics.coterminal",
-        "trig.basics.reference_angle"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.ident.conditional",
-      "label": "Conditional trigonometric identities",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.identities",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.ident.identities",
-        "trig.eq.using_identities"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
-    },
-    {
-      "id": "trig.ident.tangent_triple",
-      "label": "The tangent triple-angle formula",
-      "domain": "trigonometry",
-      "subdomain": "trigonometry.identities",
-      "grading_type": "numeric",
-      "prerequisites": [
-        "trig.ident.triple_angle",
-        "trig.basics.tan_def"
-      ],
-      "mastery_threshold": {
-        "streak": 10,
-        "avg_time_seconds": 24.0
-      }
+  {
+    "id": "trig.eq.factoring",
+    "label": "Resolução de equações trigonométricas por fatoração",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.equations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.eq.basic",
+      "trig.ident.identities"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
     }
-
+  },
+  {
+    "id": "trig.eq.reciprocal",
+    "label": "Equações com funções trigonométricas recíprocas",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.equations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.basics.reciprocal",
+      "trig.eq.basic"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.eq.mixed_angles",
+    "label": "Equações com ângulos mistos",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.equations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.eq.multiple_angle",
+      "trig.ident.sum_diff"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.eq.extraneous",
+    "label": "Soluções estranhas em equações trigonométricas",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.equations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.eq.basic",
+      "trig.eq.quadratic"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.eq.absolute",
+    "label": "Equações com valores absolutos de funções trigonométricas",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.equations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.eq.basic",
+      "trig.ineq.basic"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.func.higher_derivatives",
+    "label": "Derivadas de ordem superior do seno e do cosseno",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.functions",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.func.sine",
+      "trig.func.cosine"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.func.taylor",
+    "label": "Séries de Taylor do seno e do cosseno",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.functions",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.func.sine",
+      "trig.func.cosine"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.func.power_integrals",
+    "label": "Integrais de potências do seno e do cosseno",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.functions",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.func.sine",
+      "trig.ident.power_reduction"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.graph.damping",
+    "label": "Gráficos senoidais amortecidos",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.graphs",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.graph.transformations",
+      "trig.graph.amplitude"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.graph.envelope",
+    "label": "A envoltória de uma onda modulada",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.graphs",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.graph.amplitude",
+      "trig.ident.product_to_sum"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.graph.beats",
+    "label": "Batimentos em formas de onda combinadas",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.graphs",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.adv.harmonic_addition",
+      "trig.graph.frequency"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.hyperbolic.catenary",
+    "label": "A curva catenária",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.hyperbolic",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.hyperbolic.sinh_cosh",
+      "trig.hyperbolic.tanh_coth"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.hyperbolic.gudermannian",
+    "label": "O ângulo de Gudermann",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.hyperbolic",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.hyperbolic.tanh_coth",
+      "trig.adv.arctan"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.hyperbolic.addition",
+    "label": "Fórmulas de adição para funções hiperbólicas",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.hyperbolic",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.hyperbolic.identities",
+      "trig.hyperbolic.sinh_cosh"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.hyperbolic.integral",
+    "label": "Integrais de funções hiperbólicas",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.hyperbolic",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.hyperbolic.derivative",
+      "trig.func.sine"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.spherical.right",
+    "label": "Triângulos esféricos retângulos",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.spherical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.spherical.law_cosines"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.spherical.polar",
+    "label": "Triângulos esféricos polares",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.spherical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.spherical.right"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.spherical.polygon",
+    "label": "Área de um polígono esférico",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.spherical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.spherical.excess"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.basics.gradian",
+    "label": "Grados e unidades de ângulo",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.basics.radians"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.basics.signed",
+    "label": "Ângulos orientados e rotação no sentido horário",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.basics.coterminal",
+      "trig.basics.reference_angle"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.ident.conditional",
+    "label": "Identidades trigonométricas condicionais",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.identities",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.ident.identities",
+      "trig.eq.using_identities"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  },
+  {
+    "id": "trig.ident.tangent_triple",
+    "label": "A fórmula da tangente do ângulo triplo",
+    "domain": "trigonometry",
+    "subdomain": "trigonometry.identities",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "trig.ident.triple_angle",
+      "trig.basics.tan_def"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 24.0
+    }
+  }
 ]

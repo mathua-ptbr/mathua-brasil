@@ -1,7 +1,7 @@
 [
   {
     "id": "alg.linear.slope",
-    "label": "Slope of a line from two points",
+    "label": "Coeficiente angular de uma reta a partir de dois pontos",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -16,7 +16,7 @@
   },
   {
     "id": "alg.linear.slope_intercept",
-    "label": "Slope-intercept form y = mx + b",
+    "label": "Forma reduzida y = mx + b",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "expression",
@@ -30,7 +30,7 @@
   },
   {
     "id": "alg.linear.graph",
-    "label": "Graph a linear equation",
+    "label": "Gráfico de uma equação linear",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -44,7 +44,7 @@
   },
   {
     "id": "alg.linear.standard_form",
-    "label": "Standard form of a linear equation Ax + By = C",
+    "label": "Forma geral de uma equação linear Ax + By = C",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -58,7 +58,7 @@
   },
   {
     "id": "alg.linear.parallel_perp",
-    "label": "Parallel and perpendicular lines",
+    "label": "Retas paralelas e perpendiculares",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -72,7 +72,7 @@
   },
   {
     "id": "alg.eq.multi_step",
-    "label": "Solve multi-step equations",
+    "label": "Resolver equações com várias etapas",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "numeric",
@@ -87,7 +87,7 @@
   },
   {
     "id": "alg.eq.vars_both_sides",
-    "label": "Variables on both sides of an equation",
+    "label": "Variáveis nos dois lados de uma equação",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "numeric",
@@ -101,7 +101,7 @@
   },
   {
     "id": "alg.eq.vars_both_sides.word",
-    "label": "Equations word problems: two offers",
+    "label": "Problemas com equações: duas ofertas",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "numeric",
@@ -115,7 +115,7 @@
   },
   {
     "id": "alg.eq.literal",
-    "label": "Literal equations: solve for a variable",
+    "label": "Equações literais: isolar uma variável",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "expression",
@@ -129,7 +129,7 @@
   },
   {
     "id": "alg.ineq.multi_step",
-    "label": "Solve multi-step inequalities",
+    "label": "Resolver inequações com várias etapas",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "numeric",
@@ -144,7 +144,7 @@
   },
   {
     "id": "alg.ineq.multi_step.word",
-    "label": "Inequality word problems: at most",
+    "label": "Problemas com inequações: no máximo",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "numeric",
@@ -158,7 +158,7 @@
   },
   {
     "id": "alg.ineq.compound",
-    "label": "Compound inequalities",
+    "label": "Inequações compostas",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "numeric",
@@ -172,7 +172,7 @@
   },
   {
     "id": "alg.ineq.two_var",
-    "label": "Graph linear inequalities in two variables",
+    "label": "Gráfico de inequações lineares em duas variáveis",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "numeric",
@@ -187,7 +187,7 @@
   },
   {
     "id": "alg.systems.substitution",
-    "label": "Systems of equations: substitution method",
+    "label": "Sistemas de equações: método da substituição",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "tuple",
@@ -201,7 +201,7 @@
   },
   {
     "id": "alg.systems.elimination",
-    "label": "Systems of equations: elimination method",
+    "label": "Sistemas de equações: método da eliminação",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "tuple",
@@ -215,7 +215,7 @@
   },
   {
     "id": "alg.systems.word",
-    "label": "Systems of equations word problems",
+    "label": "Problemas com sistemas de equações",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "tuple",
@@ -229,7 +229,7 @@
   },
   {
     "id": "alg.poly.concept",
-    "label": "What is a polynomial: terms and degree",
+    "label": "O que é um polinômio: termos e grau",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -243,7 +243,7 @@
   },
   {
     "id": "alg.poly.add_sub",
-    "label": "Add and subtract polynomials",
+    "label": "Adicionar e subtrair polinômios",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "polynomial",
@@ -257,7 +257,7 @@
   },
   {
     "id": "alg.poly.mult_mono",
-    "label": "Multiply monomial by polynomial",
+    "label": "Multiplicar monômio por polinômio",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "polynomial",
@@ -272,7 +272,7 @@
   },
   {
     "id": "alg.poly.foil",
-    "label": "Multiply two binomials using FOIL",
+    "label": "Multiplicar dois binômios usando FOIL",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "polynomial",
@@ -286,7 +286,7 @@
   },
   {
     "id": "alg.poly.special",
-    "label": "Special products: difference of squares and perfect squares",
+    "label": "Produtos notáveis: diferença de quadrados e quadrados perfeitos",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "polynomial",
@@ -300,7 +300,7 @@
   },
   {
     "id": "alg.factor.gcf",
-    "label": "Factor out the greatest common factor",
+    "label": "Fatorar o máximo divisor comum",
     "domain": "algebra",
     "subdomain": "algebra.factoring",
     "grading_type": "expression",
@@ -315,7 +315,7 @@
   },
   {
     "id": "alg.factor.trinomial",
-    "label": "Factor trinomials of the form x² + bx + c",
+    "label": "Fatorar trinômios da forma x² + bx + c",
     "domain": "algebra",
     "subdomain": "algebra.factoring",
     "grading_type": "expression",
@@ -330,7 +330,7 @@
   },
   {
     "id": "alg.factor.diff_squares",
-    "label": "Factor difference of two squares",
+    "label": "Fatorar diferença de dois quadrados",
     "domain": "algebra",
     "subdomain": "algebra.factoring",
     "grading_type": "expression",
@@ -345,7 +345,7 @@
   },
   {
     "id": "alg.factor.ac_method",
-    "label": "Factor trinomials ax² + bx + c using AC method",
+    "label": "Fatorar trinômios ax² + bx + c pelo método AC",
     "domain": "algebra",
     "subdomain": "algebra.factoring",
     "grading_type": "expression",
@@ -359,7 +359,7 @@
   },
   {
     "id": "alg.quad.solve_factor",
-    "label": "Solve quadratics by factoring",
+    "label": "Resolver equações do 2º grau por fatoração",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "numeric",
@@ -373,7 +373,7 @@
   },
   {
     "id": "alg.quad.complete_square",
-    "label": "Completing the square",
+    "label": "Completar o quadrado",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "numeric",
@@ -388,7 +388,7 @@
   },
   {
     "id": "alg.quad.formula",
-    "label": "Quadratic formula",
+    "label": "Fórmula de Bhaskara",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "numeric",
@@ -403,7 +403,7 @@
   },
   {
     "id": "alg.quad.discriminant",
-    "label": "Discriminant: number of real solutions",
+    "label": "Discriminante: número de soluções reais",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "numeric",
@@ -417,7 +417,7 @@
   },
   {
     "id": "alg.conic.circle",
-    "label": "Equation and graph of a circle",
+    "label": "Equação e gráfico de uma circunferência",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "numeric",
@@ -432,7 +432,7 @@
   },
   {
     "id": "alg.conic.ellipse",
-    "label": "Equation and graph of an ellipse",
+    "label": "Equação e gráfico de uma elipse",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "numeric",
@@ -446,7 +446,7 @@
   },
   {
     "id": "alg.func.concept",
-    "label": "What is a function: domain and range",
+    "label": "O que é uma função: domínio e contradomínio",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -460,7 +460,7 @@
   },
   {
     "id": "alg.func.notation",
-    "label": "Function notation f(x)",
+    "label": "Notação de função f(x)",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -474,7 +474,7 @@
   },
   {
     "id": "alg.func.evaluate",
-    "label": "Evaluate a function at a given value",
+    "label": "Calcular o valor de uma função em um dado ponto",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -488,7 +488,7 @@
   },
   {
     "id": "alg.func.linear",
-    "label": "Linear functions and their graphs",
+    "label": "Funções afins e seus gráficos",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -503,7 +503,7 @@
   },
   {
     "id": "alg.func.quad",
-    "label": "Quadratic functions and parabolas",
+    "label": "Funções quadráticas e parábolas",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -518,7 +518,7 @@
   },
   {
     "id": "alg.exp.concept",
-    "label": "Exponential functions: growth and decay",
+    "label": "Funções exponenciais: crescimento e decaimento",
     "domain": "algebra",
     "subdomain": "algebra.exponential",
     "grading_type": "numeric",
@@ -533,7 +533,7 @@
   },
   {
     "id": "alg.exp.evaluate",
-    "label": "Evaluate exponential expressions",
+    "label": "Calcular expressões exponenciais",
     "domain": "algebra",
     "subdomain": "algebra.exponential",
     "grading_type": "numeric",
@@ -547,7 +547,7 @@
   },
   {
     "id": "alg.log.concept",
-    "label": "What is a logarithm",
+    "label": "O que é um logaritmo",
     "domain": "algebra",
     "subdomain": "algebra.logarithms",
     "grading_type": "numeric",
@@ -561,7 +561,7 @@
   },
   {
     "id": "alg.log.evaluate",
-    "label": "Evaluate logarithms",
+    "label": "Calcular logaritmos",
     "domain": "algebra",
     "subdomain": "algebra.logarithms",
     "grading_type": "numeric",
@@ -575,7 +575,7 @@
   },
   {
     "id": "alg.log.properties",
-    "label": "Properties of logarithms",
+    "label": "Propriedades dos logaritmos",
     "domain": "algebra",
     "subdomain": "algebra.logarithms",
     "grading_type": "expression",
@@ -589,7 +589,7 @@
   },
   {
     "id": "alg.seq.arithmetic",
-    "label": "Arithmetic sequences",
+    "label": "Progressões aritméticas",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -603,7 +603,7 @@
   },
   {
     "id": "alg.seq.geometric",
-    "label": "Geometric sequences",
+    "label": "Progressões geométricas",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -618,7 +618,7 @@
   },
   {
     "id": "alg.seq.sum_arith",
-    "label": "Sum of arithmetic series",
+    "label": "Soma dos termos de uma progressão aritmética",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -632,7 +632,7 @@
   },
   {
     "id": "alg.seq.sum_geo",
-    "label": "Sum of geometric series",
+    "label": "Soma dos termos de uma progressão geométrica",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -646,7 +646,7 @@
   },
   {
     "id": "alg.poly.monomial",
-    "label": "What is a monomial",
+    "label": "O que é um monômio",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -660,7 +660,7 @@
   },
   {
     "id": "alg.ineq.interval",
-    "label": "Interval notation",
+    "label": "Notação de intervalo",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "numeric",
@@ -674,7 +674,7 @@
   },
   {
     "id": "alg.eq.absolute_value",
-    "label": "Equations involving absolute value",
+    "label": "Equações com valor absoluto",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "numeric",
@@ -688,7 +688,7 @@
   },
   {
     "id": "alg.eq.rational",
-    "label": "Rational equations",
+    "label": "Equações racionais",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "symbolic",
@@ -702,7 +702,7 @@
   },
   {
     "id": "alg.eq.irrational",
-    "label": "Irrational equations (equations with radicals)",
+    "label": "Equações irracionais (equações com radicais)",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "symbolic",
@@ -716,7 +716,7 @@
   },
   {
     "id": "alg.eq.exponential",
-    "label": "Exponential equations",
+    "label": "Equações exponenciais",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "symbolic",
@@ -730,7 +730,7 @@
   },
   {
     "id": "alg.eq.logarithmic",
-    "label": "Logarithmic equations",
+    "label": "Equações logarítmicas",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "symbolic",
@@ -744,7 +744,7 @@
   },
   {
     "id": "alg.eq.polynomial",
-    "label": "Polynomial equations (higher degree)",
+    "label": "Equações polinomiais (grau superior)",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "numeric",
@@ -758,7 +758,7 @@
   },
   {
     "id": "alg.eq.binomial",
-    "label": "Binomial equations",
+    "label": "Equações binômias",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "symbolic",
@@ -772,7 +772,7 @@
   },
   {
     "id": "alg.eq.trinomial",
-    "label": "Trinomial equations",
+    "label": "Equações trinômias",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "symbolic",
@@ -786,7 +786,7 @@
   },
   {
     "id": "alg.eq.extraneous_roots",
-    "label": "Extraneous solutions and loss of roots",
+    "label": "Soluções estranhas e perda de raízes",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "numeric",
@@ -801,7 +801,7 @@
   },
   {
     "id": "alg.quad.quadratic",
-    "label": "Quadratic equations: overview and solving methods",
+    "label": "Equações do 2º grau: visão geral e métodos de resolução",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "symbolic",
@@ -817,7 +817,7 @@
   },
   {
     "id": "alg.quad.incomplete",
-    "label": "Incomplete quadratic equations",
+    "label": "Equações do 2º grau incompletas",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "numeric",
@@ -831,7 +831,7 @@
   },
   {
     "id": "alg.quad.complex",
-    "label": "Quadratic equations with complex solutions",
+    "label": "Equações do 2º grau com soluções complexas",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "symbolic",
@@ -846,7 +846,7 @@
   },
   {
     "id": "alg.quad.parametric",
-    "label": "Quadratic equations with parameters",
+    "label": "Equações do 2º grau com parâmetros",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "symbolic",
@@ -860,7 +860,7 @@
   },
   {
     "id": "alg.ineq.quadratic",
-    "label": "Quadratic inequalities",
+    "label": "Inequações quadráticas",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "symbolic",
@@ -875,7 +875,7 @@
   },
   {
     "id": "alg.ineq.rational",
-    "label": "Rational inequalities",
+    "label": "Inequações racionais",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "symbolic",
@@ -889,7 +889,7 @@
   },
   {
     "id": "alg.ineq.irrational",
-    "label": "Irrational inequalities",
+    "label": "Inequações irracionais",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "symbolic",
@@ -903,7 +903,7 @@
   },
   {
     "id": "alg.ineq.logarithmic",
-    "label": "Logarithmic inequalities",
+    "label": "Inequações logarítmicas",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "symbolic",
@@ -918,7 +918,7 @@
   },
   {
     "id": "alg.ineq.absolute_value",
-    "label": "Inequalities with absolute value",
+    "label": "Inequações modulares",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "symbolic",
@@ -932,7 +932,7 @@
   },
   {
     "id": "alg.ineq.sign_analysis",
-    "label": "Sign analysis method for inequalities",
+    "label": "Método da análise de sinais para inequações",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "tuple",
@@ -946,7 +946,7 @@
   },
   {
     "id": "alg.ineq.systems",
-    "label": "Systems of inequalities",
+    "label": "Sistemas de inequações",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "symbolic",
@@ -960,7 +960,7 @@
   },
   {
     "id": "alg.func.domain",
-    "label": "Determining the domain of a function",
+    "label": "Determinação do domínio de uma função",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -974,7 +974,7 @@
   },
   {
     "id": "alg.func.even_odd",
-    "label": "Even and odd functions",
+    "label": "Funções pares e ímpares",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "symbolic",
@@ -988,7 +988,7 @@
   },
   {
     "id": "alg.func.monotonicity",
-    "label": "Increasing and decreasing functions",
+    "label": "Funções crescentes e decrescentes",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "symbolic",
@@ -1002,7 +1002,7 @@
   },
   {
     "id": "alg.func.composite",
-    "label": "Composite functions",
+    "label": "Funções compostas",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "symbolic",
@@ -1016,7 +1016,7 @@
   },
   {
     "id": "alg.func.inverse",
-    "label": "Inverse functions",
+    "label": "Funções inversas",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "symbolic",
@@ -1030,7 +1030,7 @@
   },
   {
     "id": "alg.func.absolute_value",
-    "label": "Absolute value function",
+    "label": "Função valor absoluto",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "symbolic",
@@ -1044,7 +1044,7 @@
   },
   {
     "id": "alg.func.rational",
-    "label": "Rational functions",
+    "label": "Funções racionais",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "symbolic",
@@ -1058,7 +1058,7 @@
   },
   {
     "id": "alg.func.graph_analysis",
-    "label": "Analyzing graphs of functions",
+    "label": "Análise de gráficos de funções",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1073,7 +1073,7 @@
   },
   {
     "id": "alg.func.sign",
-    "label": "Sign function",
+    "label": "Função sinal",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "symbolic",
@@ -1087,7 +1087,7 @@
   },
   {
     "id": "alg.func.sigmoid",
-    "label": "Sigmoid function (logistic function)",
+    "label": "Função sigmoide (função logística)",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "symbolic",
@@ -1101,7 +1101,7 @@
   },
   {
     "id": "alg.func.dirichlet",
-    "label": "Dirichlet function and pathological functions",
+    "label": "Função de Dirichlet e funções patológicas",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "symbolic",
@@ -1115,7 +1115,7 @@
   },
   {
     "id": "alg.poly.division",
-    "label": "Polynomial division",
+    "label": "Divisão de polinômios",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "symbolic",
@@ -1129,7 +1129,7 @@
   },
   {
     "id": "alg.poly.roots",
-    "label": "Roots of a polynomial",
+    "label": "Raízes de um polinômio",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -1144,7 +1144,7 @@
   },
   {
     "id": "alg.poly.synthetic_division",
-    "label": "Synthetic division method",
+    "label": "Método de Briot-Ruffini",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "symbolic",
@@ -1158,7 +1158,7 @@
   },
   {
     "id": "alg.poly.vieta",
-    "label": "Vieta's formulas",
+    "label": "Relações de Girard",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "symbolic",
@@ -1172,7 +1172,7 @@
   },
   {
     "id": "alg.conic.parabola",
-    "label": "Parabola: equation and graph",
+    "label": "Parábola: equação e gráfico",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "symbolic",
@@ -1186,7 +1186,7 @@
   },
   {
     "id": "alg.conic.hyperbola",
-    "label": "Hyperbola: equation and graph",
+    "label": "Hipérbole: equação e gráfico",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "symbolic",
@@ -1200,7 +1200,7 @@
   },
   {
     "id": "alg.systems.concept",
-    "label": "Systems of linear equations: introduction",
+    "label": "Sistemas de equações lineares: introdução",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "numeric",
@@ -1214,7 +1214,7 @@
   },
   {
     "id": "alg.systems.gaussian",
-    "label": "Gaussian elimination for solving linear systems",
+    "label": "Eliminação de Gauss para resolver sistemas lineares",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "tuple",
@@ -1228,7 +1228,7 @@
   },
   {
     "id": "alg.func.injectivity",
-    "label": "Injective, surjective, and bijective functions",
+    "label": "Funções injetoras, sobrejetoras e bijetoras",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1243,7 +1243,7 @@
   },
   {
     "id": "alg.func.power",
-    "label": "Power functions x^a",
+    "label": "Funções potência x^a",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1258,7 +1258,7 @@
   },
   {
     "id": "alg.func.irrational",
-    "label": "Irrational (root) functions",
+    "label": "Funções irracionais (com raiz)",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1273,7 +1273,7 @@
   },
   {
     "id": "alg.linear.two_points",
-    "label": "Equation of a line through two points",
+    "label": "Equação da reta por dois pontos",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "expression",
@@ -1288,7 +1288,7 @@
   },
   {
     "id": "alg.linear.intercepts",
-    "label": "x- and y-intercepts of a line",
+    "label": "Interseções da reta com os eixos x e y",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "tuple",
@@ -1303,7 +1303,7 @@
   },
   {
     "id": "alg.factor.grouping",
-    "label": "Factoring four-term polynomials by grouping",
+    "label": "Fatoração de polinômios de quatro termos por agrupamento",
     "domain": "algebra",
     "subdomain": "algebra.factoring",
     "grading_type": "expression",
@@ -1318,7 +1318,7 @@
   },
   {
     "id": "alg.factor.cubes",
-    "label": "Sum and difference of cubes",
+    "label": "Soma e diferença de cubos",
     "domain": "algebra",
     "subdomain": "algebra.factoring",
     "grading_type": "expression",
@@ -1333,7 +1333,7 @@
   },
   {
     "id": "alg.quad.vertex_form",
-    "label": "Vertex form by completing the square",
+    "label": "Forma canônica por completamento de quadrados",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "tuple",
@@ -1347,7 +1347,7 @@
   },
   {
     "id": "alg.quad.word_problem",
-    "label": "Quadratic word problems: area",
+    "label": "Problemas com equações quadráticas: área",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "numeric",
@@ -1361,7 +1361,7 @@
   },
   {
     "id": "alg.poly.end_behavior",
-    "label": "End behavior of a polynomial",
+    "label": "Comportamento de um polinômio no infinito",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -1375,7 +1375,7 @@
   },
   {
     "id": "alg.rational.simplify",
-    "label": "Simplifying rational expressions",
+    "label": "Simplificação de expressões racionais",
     "domain": "algebra",
     "subdomain": "algebra.rational",
     "grading_type": "expression",
@@ -1390,7 +1390,7 @@
   },
   {
     "id": "alg.rational.mult_div",
-    "label": "Multiply and divide rational expressions",
+    "label": "Multiplicação e divisão de expressões racionais",
     "domain": "algebra",
     "subdomain": "algebra.rational",
     "grading_type": "expression",
@@ -1404,7 +1404,7 @@
   },
   {
     "id": "alg.rational.add_sub",
-    "label": "Add and subtract rational expressions",
+    "label": "Adição e subtração de expressões racionais",
     "domain": "algebra",
     "subdomain": "algebra.rational",
     "grading_type": "expression",
@@ -1418,7 +1418,7 @@
   },
   {
     "id": "alg.radical.rational_exponents",
-    "label": "Rational exponents",
+    "label": "Expoentes racionais",
     "domain": "algebra",
     "subdomain": "algebra.radicals",
     "grading_type": "numeric",
@@ -1433,7 +1433,7 @@
   },
   {
     "id": "alg.radical.rationalize",
-    "label": "Rationalizing a denominator",
+    "label": "Racionalização de denominadores",
     "domain": "algebra",
     "subdomain": "algebra.radicals",
     "grading_type": "tuple",
@@ -1447,7 +1447,7 @@
   },
   {
     "id": "alg.func.variation",
-    "label": "Direct and inverse variation",
+    "label": "Variação direta e inversa",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1462,7 +1462,7 @@
   },
   {
     "id": "alg.log.change_base",
-    "label": "Change of base",
+    "label": "Mudança de base",
     "domain": "algebra",
     "subdomain": "algebra.logarithms",
     "grading_type": "numeric",
@@ -1477,7 +1477,7 @@
   },
   {
     "id": "alg.conic.classify",
-    "label": "Classifying a conic from its equation",
+    "label": "Classificação de uma cônica a partir de sua equação",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "numeric",
@@ -1494,7 +1494,7 @@
   },
   {
     "id": "alg.func.piecewise",
-    "label": "Evaluating a piecewise function",
+    "label": "Avaliação de uma função definida por partes",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1508,7 +1508,7 @@
   },
   {
     "id": "alg.func.transformations",
-    "label": "Transformations of graphs",
+    "label": "Transformações de gráficos",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1522,7 +1522,7 @@
   },
   {
     "id": "alg.func.inverse_domain",
-    "label": "Domain and range of an inverse function",
+    "label": "Domínio e imagem de uma função inversa",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1536,7 +1536,7 @@
   },
   {
     "id": "alg.exp.graph",
-    "label": "Graphs of exponential functions",
+    "label": "Gráficos de funções exponenciais",
     "domain": "algebra",
     "subdomain": "algebra.exponential",
     "grading_type": "numeric",
@@ -1550,7 +1550,7 @@
   },
   {
     "id": "alg.exp.compound",
-    "label": "Compound interest",
+    "label": "Juros compostos",
     "domain": "algebra",
     "subdomain": "algebra.exponential",
     "grading_type": "numeric",
@@ -1564,7 +1564,7 @@
   },
   {
     "id": "alg.log.graph",
-    "label": "Graphs of logarithmic functions",
+    "label": "Gráficos de funções logarítmicas",
     "domain": "algebra",
     "subdomain": "algebra.logarithms",
     "grading_type": "numeric",
@@ -1578,7 +1578,7 @@
   },
   {
     "id": "alg.log.model",
-    "label": "Solving logarithmic models",
+    "label": "Resolução de modelos logarítmicos",
     "domain": "algebra",
     "subdomain": "algebra.logarithms",
     "grading_type": "numeric",
@@ -1592,7 +1592,7 @@
   },
   {
     "id": "alg.radical.simplify",
-    "label": "Simplifying radical expressions",
+    "label": "Simplificação de expressões com radicais",
     "domain": "algebra",
     "subdomain": "algebra.radicals",
     "grading_type": "numeric",
@@ -1606,7 +1606,7 @@
   },
   {
     "id": "alg.radical.operations",
-    "label": "Operations with radicals",
+    "label": "Operações com radicais",
     "domain": "algebra",
     "subdomain": "algebra.radicals",
     "grading_type": "numeric",
@@ -1620,7 +1620,7 @@
   },
   {
     "id": "alg.radical.conjugate",
-    "label": "Rationalizing with conjugates",
+    "label": "Racionalização com conjugados",
     "domain": "algebra",
     "subdomain": "algebra.radicals",
     "grading_type": "numeric",
@@ -1634,7 +1634,7 @@
   },
   {
     "id": "alg.rational.complex_fraction",
-    "label": "Simplifying complex fractions",
+    "label": "Simplificação de frações complexas",
     "domain": "algebra",
     "subdomain": "algebra.rational",
     "grading_type": "numeric",
@@ -1648,7 +1648,7 @@
   },
   {
     "id": "alg.rational.proportions",
-    "label": "Solving proportions",
+    "label": "Resolução de proporções",
     "domain": "algebra",
     "subdomain": "algebra.rational",
     "grading_type": "numeric",
@@ -1662,7 +1662,7 @@
   },
   {
     "id": "alg.rational.asymptotes",
-    "label": "Asymptotes of rational functions",
+    "label": "Assíntotas de funções racionais",
     "domain": "algebra",
     "subdomain": "algebra.rational",
     "grading_type": "numeric",
@@ -1676,7 +1676,7 @@
   },
   {
     "id": "alg.systems.three_var",
-    "label": "Systems of three equations",
+    "label": "Sistemas de três equações",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "numeric",
@@ -1690,7 +1690,7 @@
   },
   {
     "id": "alg.systems.matrices",
-    "label": "Solving systems with matrices",
+    "label": "Resolução de sistemas com matrizes",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "numeric",
@@ -1704,7 +1704,7 @@
   },
   {
     "id": "alg.systems.nonlinear",
-    "label": "Nonlinear systems",
+    "label": "Sistemas não lineares",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "numeric",
@@ -1718,7 +1718,7 @@
   },
   {
     "id": "alg.seq.sigma",
-    "label": "Sigma notation",
+    "label": "Notação sigma",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -1732,7 +1732,7 @@
   },
   {
     "id": "alg.seq.induction",
-    "label": "Proof by induction",
+    "label": "Prova por indução",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -1746,7 +1746,7 @@
   },
   {
     "id": "alg.poly.factor_theorem",
-    "label": "The factor theorem",
+    "label": "O teorema do fator",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -1760,7 +1760,7 @@
   },
   {
     "id": "alg.poly.rational_root",
-    "label": "The rational root theorem",
+    "label": "O teorema das raízes racionais",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -1774,7 +1774,7 @@
   },
   {
     "id": "alg.func.rate_of_change",
-    "label": "Average rate of change on an interval",
+    "label": "Taxa de variação média em um intervalo",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1789,7 +1789,7 @@
   },
   {
     "id": "alg.poly.graph_zeros",
-    "label": "Zeros and the graph of a polynomial",
+    "label": "Zeros e o gráfico de um polinômio",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -1804,7 +1804,7 @@
   },
   {
     "id": "alg.eq.quadratic_form",
-    "label": "The quadratic formula in standard form",
+    "label": "A fórmula quadrática na forma padrão",
     "domain": "algebra",
     "subdomain": "algebra.quadratics",
     "grading_type": "numeric",
@@ -1819,7 +1819,7 @@
   },
   {
     "id": "alg.ineq.linear_programming",
-    "label": "Linear programming in two variables",
+    "label": "Programação linear em duas variáveis",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "numeric",
@@ -1834,7 +1834,7 @@
   },
   {
     "id": "alg.exp.natural_base",
-    "label": "The natural base e",
+    "label": "A base natural e",
     "domain": "algebra",
     "subdomain": "algebra.exponential",
     "grading_type": "numeric",
@@ -1849,7 +1849,7 @@
   },
   {
     "id": "alg.linear.point_slope",
-    "label": "Point-slope form of a line",
+    "label": "Forma ponto-inclinação de uma reta",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -1864,7 +1864,7 @@
   },
   {
     "id": "alg.seq.recursive",
-    "label": "Recursively defined sequences",
+    "label": "Sequências definidas recursivamente",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -1879,7 +1879,7 @@
   },
   {
     "id": "alg.radical.nth_root",
-    "label": "nth roots and radical notation",
+    "label": "Raízes n-ésimas e notação de radical",
     "domain": "algebra",
     "subdomain": "algebra.radicals",
     "grading_type": "numeric",
@@ -1894,7 +1894,7 @@
   },
   {
     "id": "alg.poly.fundamental_theorem",
-    "label": "The fundamental theorem of algebra",
+    "label": "O teorema fundamental da álgebra",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -1909,7 +1909,7 @@
   },
   {
     "id": "alg.exp.half_life",
-    "label": "Half-life and exponential decay",
+    "label": "Meia-vida e decaimento exponencial",
     "domain": "algebra",
     "subdomain": "algebra.exponential",
     "grading_type": "numeric",
@@ -1924,7 +1924,7 @@
   },
   {
     "id": "alg.eq.rational_exponent",
-    "label": "Equations with rational exponents",
+    "label": "Equações com expoentes racionais",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "numeric",
@@ -1939,7 +1939,7 @@
   },
   {
     "id": "alg.eq.rational.word",
-    "label": "Rational equation word problems",
+    "label": "Problemas com equações racionais",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "numeric",
@@ -1954,7 +1954,7 @@
   },
   {
     "id": "alg.func.composite_domain",
-    "label": "Domain of a composite function",
+    "label": "Domínio de uma função composta",
     "domain": "algebra",
     "subdomain": "algebra.functions",
     "grading_type": "numeric",
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "alg.eq.linear.word",
-    "label": "Linear equation word problems",
+    "label": "Problemas com equações lineares",
     "domain": "algebra",
     "subdomain": "algebra.equations",
     "grading_type": "numeric",
@@ -1984,7 +1984,7 @@
   },
   {
     "id": "alg.linear.horizontal_vertical",
-    "label": "Horizontal and vertical lines",
+    "label": "Retas horizontais e verticais",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -1998,7 +1998,7 @@
   },
   {
     "id": "alg.poly.turning_points",
-    "label": "Turning points of a polynomial",
+    "label": "Pontos de inflexão de um polinômio",
     "domain": "algebra",
     "subdomain": "algebra.poly",
     "grading_type": "numeric",
@@ -2012,7 +2012,7 @@
   },
   {
     "id": "alg.func.piecewise_graph",
-    "label": "Piecewise function graphs",
+    "label": "Gráficos de funções definidas por partes",
     "domain": "algebra",
     "subdomain": "algebra.func",
     "grading_type": "numeric",
@@ -2026,7 +2026,7 @@
   },
   {
     "id": "alg.systems.graphing",
-    "label": "Solving systems by graphing",
+    "label": "Resolução de sistemas por gráficos",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "numeric",
@@ -2040,7 +2040,7 @@
   },
   {
     "id": "alg.systems.cramer",
-    "label": "Cramer's rule for two equations",
+    "label": "Regra de Cramer para duas equações",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "numeric",
@@ -2054,7 +2054,7 @@
   },
   {
     "id": "alg.poly.remainder",
-    "label": "The remainder theorem",
+    "label": "O teorema do resto",
     "domain": "algebra",
     "subdomain": "algebra.poly",
     "grading_type": "numeric",
@@ -2068,7 +2068,7 @@
   },
   {
     "id": "alg.poly.binomial",
-    "label": "The binomial theorem",
+    "label": "O teorema binomial",
     "domain": "algebra",
     "subdomain": "algebra.poly",
     "grading_type": "numeric",
@@ -2082,7 +2082,7 @@
   },
   {
     "id": "alg.seq.geometric_infinite",
-    "label": "Infinite geometric series",
+    "label": "Série geométrica infinita",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -2096,7 +2096,7 @@
   },
   {
     "id": "alg.exp.from_points",
-    "label": "Exponential functions from two points",
+    "label": "Funções exponenciais a partir de dois pontos",
     "domain": "algebra",
     "subdomain": "algebra.exponential",
     "grading_type": "numeric",
@@ -2110,7 +2110,7 @@
   },
   {
     "id": "alg.log.scale",
-    "label": "Logarithmic scales and orders of magnitude",
+    "label": "Escalas logarítmicas e ordens de grandeza",
     "domain": "algebra",
     "subdomain": "algebra.logarithms",
     "grading_type": "numeric",
@@ -2124,7 +2124,7 @@
   },
   {
     "id": "alg.regression.linear",
-    "label": "Least-squares regression line",
+    "label": "Reta de regressão por mínimos quadrados",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -2138,7 +2138,7 @@
   },
   {
     "id": "alg.conic.parabola_focus",
-    "label": "Focus and directrix of a parabola",
+    "label": "Foco e diretriz de uma parábola",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "numeric",
@@ -2152,7 +2152,7 @@
   },
   {
     "id": "alg.conic.ellipse_foci",
-    "label": "Foci of an ellipse",
+    "label": "Focos de uma elipse",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "numeric",
@@ -2166,7 +2166,7 @@
   },
   {
     "id": "alg.ineq.absolute_graph",
-    "label": "Absolute-value inequalities on a number line",
+    "label": "Inequações com valor absoluto na reta numérica",
     "domain": "algebra",
     "subdomain": "algebra.inequalities",
     "grading_type": "numeric",
@@ -2180,7 +2180,7 @@
   },
   {
     "id": "alg.poly.zeros_multiplicity",
-    "label": "Zeros and multiplicity",
+    "label": "Zeros e multiplicidade",
     "domain": "algebra",
     "subdomain": "algebra.poly",
     "grading_type": "numeric",
@@ -2194,7 +2194,7 @@
   },
   {
     "id": "alg.poly.reciprocal",
-    "label": "Reciprocal polynomials",
+    "label": "Polinômios recíprocos",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -2208,7 +2208,7 @@
   },
   {
     "id": "alg.poly.bounds",
-    "label": "Upper and lower bounds for roots",
+    "label": "Limites superior e inferior para raízes",
     "domain": "algebra",
     "subdomain": "algebra.polynomials",
     "grading_type": "numeric",
@@ -2222,7 +2222,7 @@
   },
   {
     "id": "alg.func.operations",
-    "label": "Combining functions",
+    "label": "Combinação de funções",
     "domain": "algebra",
     "subdomain": "algebra.func",
     "grading_type": "numeric",
@@ -2236,7 +2236,7 @@
   },
   {
     "id": "alg.func.inverse_graph",
-    "label": "Graphs of inverse functions",
+    "label": "Gráficos de funções inversas",
     "domain": "algebra",
     "subdomain": "algebra.func",
     "grading_type": "numeric",
@@ -2250,7 +2250,7 @@
   },
   {
     "id": "alg.func.composition_graph",
-    "label": "Composition from graphs",
+    "label": "Composição a partir de gráficos",
     "domain": "algebra",
     "subdomain": "algebra.func",
     "grading_type": "numeric",
@@ -2265,7 +2265,7 @@
   },
   {
     "id": "alg.exp.regression",
-    "label": "Exponential regression",
+    "label": "Regressão exponencial",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -2280,7 +2280,7 @@
   },
   {
     "id": "alg.log.domain",
-    "label": "Domain of logarithmic functions",
+    "label": "Domínio de funções logarítmicas",
     "domain": "algebra",
     "subdomain": "algebra.logarithms",
     "grading_type": "numeric",
@@ -2295,7 +2295,7 @@
   },
   {
     "id": "alg.log.base_equation",
-    "label": "Solving for a logarithm's base",
+    "label": "Resolução da base de um logaritmo",
     "domain": "algebra",
     "subdomain": "algebra.logarithms",
     "grading_type": "numeric",
@@ -2309,7 +2309,7 @@
   },
   {
     "id": "alg.seq.arithmetic_mean",
-    "label": "Arithmetic means between terms",
+    "label": "Médias aritméticas entre termos",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -2323,7 +2323,7 @@
   },
   {
     "id": "alg.seq.geometric_mean",
-    "label": "Geometric means between terms",
+    "label": "Médias geométricas entre termos",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -2337,7 +2337,7 @@
   },
   {
     "id": "alg.seq.fibonacci",
-    "label": "Fibonacci and Binet's formula",
+    "label": "Fibonacci e a fórmula de Binet",
     "domain": "algebra",
     "subdomain": "algebra.sequences",
     "grading_type": "numeric",
@@ -2351,7 +2351,7 @@
   },
   {
     "id": "alg.conic.intersection",
-    "label": "Line and conic intersections",
+    "label": "Interseções entre reta e cônica",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "numeric",
@@ -2365,7 +2365,7 @@
   },
   {
     "id": "alg.conic.translation",
-    "label": "Translated conic equations",
+    "label": "Equações de cônicas transladadas",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "numeric",
@@ -2379,7 +2379,7 @@
   },
   {
     "id": "alg.conic.tangent",
-    "label": "Tangent lines to conics",
+    "label": "Retas tangentes a cônicas",
     "domain": "algebra",
     "subdomain": "algebra.conics",
     "grading_type": "numeric",
@@ -2393,7 +2393,7 @@
   },
   {
     "id": "alg.systems.matrix_inverse",
-    "label": "Solving systems with inverse matrices",
+    "label": "Resolução de sistemas com matrizes inversas",
     "domain": "algebra",
     "subdomain": "algebra.systems",
     "grading_type": "numeric",
@@ -2407,7 +2407,7 @@
   },
   {
     "id": "alg.regression.quadratic",
-    "label": "Quadratic regression",
+    "label": "Regressão quadrática",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -2421,7 +2421,7 @@
   },
   {
     "id": "alg.regression.power",
-    "label": "Power regression",
+    "label": "Regressão de potência",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",
@@ -2435,7 +2435,7 @@
   },
   {
     "id": "alg.regression.logarithmic",
-    "label": "Logarithmic regression",
+    "label": "Regressão logarítmica",
     "domain": "algebra",
     "subdomain": "algebra.linear",
     "grading_type": "numeric",

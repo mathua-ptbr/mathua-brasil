@@ -1,7 +1,7 @@
 [
   {
     "id": "geo.basic.points_lines",
-    "label": "Points, lines, and planes",
+    "label": "Pontos, retas e planos",
     "domain": "geometry",
     "subdomain": "geometry.basics",
     "grading_type": "multiple_choice",
@@ -13,7 +13,7 @@
   },
   {
     "id": "geo.basic.angles",
-    "label": "Types of angles: acute, right, obtuse",
+    "label": "Tipos de ângulos: agudo, reto, obtuso",
     "domain": "geometry",
     "subdomain": "geometry.basics",
     "grading_type": "numeric",
@@ -27,7 +27,7 @@
   },
   {
     "id": "geo.basic.angle_measure",
-    "label": "Measuring angles in degrees",
+    "label": "Medição de ângulos em graus",
     "domain": "geometry",
     "subdomain": "geometry.basics",
     "grading_type": "numeric",
@@ -41,7 +41,7 @@
   },
   {
     "id": "geo.basic.complementary",
-    "label": "Complementary and supplementary angles",
+    "label": "Ângulos complementares e suplementares",
     "domain": "geometry",
     "subdomain": "geometry.basics",
     "grading_type": "numeric",
@@ -55,7 +55,7 @@
   },
   {
     "id": "geo.basic.vertical",
-    "label": "Vertical angles and parallel lines",
+    "label": "Ângulos opostos pelo vértice e retas paralelas",
     "domain": "geometry",
     "subdomain": "geometry.basics",
     "grading_type": "numeric",
@@ -69,7 +69,7 @@
   },
   {
     "id": "geo.triangle.types",
-    "label": "Types of triangles",
+    "label": "Tipos de triângulos",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -83,7 +83,7 @@
   },
   {
     "id": "geo.triangle.angles",
-    "label": "Triangle angle sum is 180 degrees",
+    "label": "A soma dos ângulos internos de um triângulo é 180 graus",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -98,7 +98,7 @@
   },
   {
     "id": "geo.triangle.area",
-    "label": "Area of a triangle",
+    "label": "Área de um triângulo",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -113,7 +113,7 @@
   },
   {
     "id": "geo.triangle.pythagorean",
-    "label": "Pythagorean theorem",
+    "label": "Teorema de Pitágoras",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -129,7 +129,7 @@
   },
   {
     "id": "geo.triangle.pythagorean.word",
-    "label": "Pythagorean word problems",
+    "label": "Problemas com o teorema de Pitágoras",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -143,7 +143,7 @@
   },
   {
     "id": "geo.quad.types",
-    "label": "Types of quadrilaterals",
+    "label": "Tipos de quadriláteros",
     "domain": "geometry",
     "subdomain": "geometry.shapes",
     "grading_type": "numeric",
@@ -157,7 +157,7 @@
   },
   {
     "id": "geo.quad.area",
-    "label": "Area of rectangles and parallelograms",
+    "label": "Área de retângulos e paralelogramos",
     "domain": "geometry",
     "subdomain": "geometry.shapes",
     "grading_type": "numeric",
@@ -172,7 +172,7 @@
   },
   {
     "id": "geo.quad.perimeter",
-    "label": "Perimeter of polygons",
+    "label": "Perímetro de polígonos",
     "domain": "geometry",
     "subdomain": "geometry.shapes",
     "grading_type": "numeric",
@@ -187,7 +187,7 @@
   },
   {
     "id": "geo.circle.parts",
-    "label": "Parts of a circle: radius, diameter, chord",
+    "label": "Partes de um círculo: raio, diâmetro, corda",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -201,7 +201,7 @@
   },
   {
     "id": "geo.circle.circumference",
-    "label": "Circumference of a circle",
+    "label": "Comprimento da circunferência",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -216,7 +216,7 @@
   },
   {
     "id": "geo.circle.area",
-    "label": "Area of a circle",
+    "label": "Área de um círculo",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -231,7 +231,7 @@
   },
   {
     "id": "geo.coord.plot",
-    "label": "Plot points on the coordinate plane",
+    "label": "Marcar pontos no plano cartesiano",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -245,7 +245,7 @@
   },
   {
     "id": "geo.coord.distance",
-    "label": "Distance between two points",
+    "label": "Distância entre dois pontos",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -260,7 +260,7 @@
   },
   {
     "id": "geo.coord.midpoint",
-    "label": "Midpoint of a line segment",
+    "label": "Ponto médio de um segmento de reta",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "tuple",
@@ -275,7 +275,7 @@
   },
   {
     "id": "geo.solid.volume_rect",
-    "label": "Volume of rectangular prism",
+    "label": "Volume do prisma retangular",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -290,7 +290,7 @@
   },
   {
     "id": "geo.solid.surface_area",
-    "label": "Surface area of rectangular prism",
+    "label": "Área da superfície do prisma retangular",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -304,7 +304,7 @@
   },
   {
     "id": "geo.coord.lines",
-    "label": "Lines in the coordinate plane",
+    "label": "Retas no plano cartesiano",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "symbolic",
@@ -318,7 +318,7 @@
   },
   {
     "id": "geo.coord.polar",
-    "label": "Polar coordinates",
+    "label": "Coordenadas polares",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "tuple",
@@ -332,7 +332,7 @@
   },
   {
     "id": "geo.similar.ratio",
-    "label": "Similar figures and scale factors",
+    "label": "Figuras semelhantes e fatores de escala",
     "domain": "geometry",
     "subdomain": "geometry.similar",
     "grading_type": "numeric",
@@ -346,7 +346,7 @@
   },
   {
     "id": "geo.similar.missing_side",
-    "label": "Finding a missing side by proportionality",
+    "label": "Determinação de um lado desconhecido por proporcionalidade",
     "domain": "geometry",
     "subdomain": "geometry.similar",
     "grading_type": "numeric",
@@ -360,7 +360,7 @@
   },
   {
     "id": "geo.transform.dilation",
-    "label": "Dilations",
+    "label": "Dilatações",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",
@@ -374,7 +374,7 @@
   },
   {
     "id": "geo.polygon.interior_angles",
-    "label": "The interior-angle sum of a polygon",
+    "label": "A soma dos ângulos internos de um polígono",
     "domain": "geometry",
     "subdomain": "geometry.polygons",
     "grading_type": "numeric",
@@ -388,7 +388,7 @@
   },
   {
     "id": "geo.polygon.exterior_angle",
-    "label": "Exterior angles of a regular polygon",
+    "label": "Ângulos externos de um polígono regular",
     "domain": "geometry",
     "subdomain": "geometry.polygons",
     "grading_type": "numeric",
@@ -402,7 +402,7 @@
   },
   {
     "id": "geo.circle.inscribed_angle",
-    "label": "Inscribed and central angles",
+    "label": "Ângulos inscritos e centrais",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -416,7 +416,7 @@
   },
   {
     "id": "geo.circle.chord",
-    "label": "Chords and the perpendicular from the centre",
+    "label": "Cordas e a perpendicular que passa pelo centro",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -431,7 +431,7 @@
   },
   {
     "id": "geo.triangle.special_right",
-    "label": "The 30-60-90 triangle",
+    "label": "O triângulo 30-60-90",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -445,7 +445,7 @@
   },
   {
     "id": "geo.triangle.inequality",
-    "label": "The triangle inequality",
+    "label": "A desigualdade triangular",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -459,7 +459,7 @@
   },
   {
     "id": "geo.similar.area_ratio",
-    "label": "Areas of similar figures",
+    "label": "Áreas de figuras semelhantes",
     "domain": "geometry",
     "subdomain": "geometry.similar",
     "grading_type": "numeric",
@@ -473,7 +473,7 @@
   },
   {
     "id": "geo.circle.tangent_length",
-    "label": "Tangent lines from a point",
+    "label": "Retas tangentes a partir de um ponto",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -488,7 +488,7 @@
   },
   {
     "id": "geo.solid.pyramid_volume",
-    "label": "The volume of a pyramid",
+    "label": "O volume de uma pirâmide",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -502,7 +502,7 @@
   },
   {
     "id": "geo.triangle.exterior_angle",
-    "label": "The exterior angle theorem",
+    "label": "O teorema do ângulo externo",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -516,7 +516,7 @@
   },
   {
     "id": "geo.triangle.midsegment",
-    "label": "Midsegments",
+    "label": "Bases médias",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -530,7 +530,7 @@
   },
   {
     "id": "geo.triangle.isosceles",
-    "label": "Isosceles triangles",
+    "label": "Triângulos isósceles",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -544,7 +544,7 @@
   },
   {
     "id": "geo.circle.cyclic_quad",
-    "label": "Cyclic quadrilaterals",
+    "label": "Quadriláteros cíclicos",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -558,7 +558,7 @@
   },
   {
     "id": "geo.solid.prism_volume",
-    "label": "The volume of a prism",
+    "label": "O volume de um prisma",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -572,7 +572,7 @@
   },
   {
     "id": "geo.coord.slope",
-    "label": "Slope from two points",
+    "label": "Coeficiente angular a partir de dois pontos",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -586,7 +586,7 @@
   },
   {
     "id": "geo.coord.distance_3d",
-    "label": "Distance in three dimensions",
+    "label": "Distância em três dimensões",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -600,7 +600,7 @@
   },
   {
     "id": "geo.quad.trapezoid_area",
-    "label": "The area of a trapezoid",
+    "label": "A área de um trapézio",
     "domain": "geometry",
     "subdomain": "geometry.shapes",
     "grading_type": "numeric",
@@ -614,7 +614,7 @@
   },
   {
     "id": "geo.solid.similar_volume",
-    "label": "Volumes of similar solids",
+    "label": "Volumes de sólidos semelhantes",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -629,7 +629,7 @@
   },
   {
     "id": "geo.circle.tangent_chord",
-    "label": "The tangent-chord angle",
+    "label": "O ângulo entre tangente e corda",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -644,7 +644,7 @@
   },
   {
     "id": "geo.basic.transversal",
-    "label": "Transversals and angle pairs",
+    "label": "Retas transversais e pares de ângulos",
     "domain": "geometry",
     "subdomain": "geometry.basics",
     "grading_type": "numeric",
@@ -659,7 +659,7 @@
   },
   {
     "id": "geo.triangle.congruence",
-    "label": "Triangle congruence criteria",
+    "label": "Critérios de congruência de triângulos",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -674,7 +674,7 @@
   },
   {
     "id": "geo.triangle.pythagorean_converse",
-    "label": "The converse of the Pythagorean theorem",
+    "label": "A recíproca do teorema de Pitágoras",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -688,7 +688,7 @@
   },
   {
     "id": "geo.triangle.special_right_45",
-    "label": "45-45-90 triangles",
+    "label": "Triângulos 45-45-90",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -703,7 +703,7 @@
   },
   {
     "id": "geo.triangle.median_centroid",
-    "label": "Medians and the centroid",
+    "label": "Medianas e baricentro",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -718,7 +718,7 @@
   },
   {
     "id": "geo.transform.translation",
-    "label": "Translations",
+    "label": "Translações",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",
@@ -733,7 +733,7 @@
   },
   {
     "id": "geo.transform.reflection",
-    "label": "Reflections",
+    "label": "Reflexões",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",
@@ -748,7 +748,7 @@
   },
   {
     "id": "geo.transform.rotation",
-    "label": "Rotations",
+    "label": "Rotações",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",
@@ -763,7 +763,7 @@
   },
   {
     "id": "geo.solid.cylinder",
-    "label": "Cylinders",
+    "label": "Cilindros",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -793,7 +793,7 @@
   },
   {
     "id": "geo.solid.sphere",
-    "label": "Spheres",
+    "label": "Esferas",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -808,7 +808,7 @@
   },
   {
     "id": "geo.solid.curved_surface_area",
-    "label": "Curved surface areas",
+    "label": "Áreas de superfícies curvas",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -823,7 +823,7 @@
   },
   {
     "id": "geo.polygon.area_regular",
-    "label": "Areas of regular polygons",
+    "label": "Áreas de polígonos regulares",
     "domain": "geometry",
     "subdomain": "geometry.polygons",
     "grading_type": "numeric",
@@ -838,7 +838,7 @@
   },
   {
     "id": "geo.circle.chord_segments",
-    "label": "Segments in intersecting chords",
+    "label": "Segmentos em cordas que se intersectam",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -853,7 +853,7 @@
   },
   {
     "id": "geo.circle.secant",
-    "label": "Secants and tangent-secant segments",
+    "label": "Secantes e segmentos tangente-secante",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -868,7 +868,7 @@
   },
   {
     "id": "geo.similar.criteria",
-    "label": "Similarity criteria",
+    "label": "Critérios de semelhança",
     "domain": "geometry",
     "subdomain": "geometry.similar",
     "grading_type": "numeric",
@@ -883,7 +883,7 @@
   },
   {
     "id": "geo.area.composite",
-    "label": "Areas of composite figures",
+    "label": "Áreas de figuras compostas",
     "domain": "geometry",
     "subdomain": "geometry.shapes",
     "grading_type": "numeric",
@@ -898,7 +898,7 @@
   },
   {
     "id": "geo.triangle.angle_bisector",
-    "label": "The angle bisector theorem",
+    "label": "O teorema da bissetriz interna",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -913,7 +913,7 @@
   },
   {
     "id": "geo.triangle.perpendicular_bisector",
-    "label": "Perpendicular bisectors",
+    "label": "Mediatrizes",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -928,7 +928,7 @@
   },
   {
     "id": "geo.quad.properties",
-    "label": "Properties of special quadrilaterals",
+    "label": "Propriedades dos quadriláteros notáveis",
     "domain": "geometry",
     "subdomain": "geometry.shapes",
     "grading_type": "numeric",
@@ -943,7 +943,7 @@
   },
   {
     "id": "geo.circle.arc_measure",
-    "label": "Arc measure and arc length",
+    "label": "Medida e comprimento de arco",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -958,7 +958,7 @@
   },
   {
     "id": "geo.solid.cross_section",
-    "label": "Cross sections of solids",
+    "label": "Secções transversais de sólidos",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -973,7 +973,7 @@
   },
   {
     "id": "geo.transform.symmetry",
-    "label": "Symmetry of plane figures",
+    "label": "Simetria de figuras planas",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",
@@ -988,7 +988,7 @@
   },
   {
     "id": "geo.solid.euler",
-    "label": "Euler formula for polyhedra",
+    "label": "Fórmula de Euler para poliedros",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1003,7 +1003,7 @@
   },
   {
     "id": "geo.solid.frustum",
-    "label": "Frustums",
+    "label": "Troncos",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1027,7 +1027,7 @@
       "avg_time_seconds": 15.0
     },
     "id": "geo.triangle.altitude",
-    "label": "Altitudes of a triangle",
+    "label": "Alturas de um triângulo",
     "subdomain": "geometry.triangles",
     "prerequisites": [
       "geo.triangle.area"
@@ -1041,7 +1041,7 @@
       "avg_time_seconds": 20.0
     },
     "id": "geo.circle.power_point",
-    "label": "Power of a point",
+    "label": "Potência de um ponto",
     "subdomain": "geometry.circles",
     "prerequisites": [
       "geo.circle.chord_segments"
@@ -1055,7 +1055,7 @@
       "avg_time_seconds": 18.0
     },
     "id": "geo.coord.section",
-    "label": "The section formula",
+    "label": "A fórmula da secção",
     "subdomain": "geometry.coordinate",
     "prerequisites": [
       "geo.coord.midpoint"
@@ -1063,7 +1063,7 @@
   },
   {
     "id": "geo.triangle.orthocenter",
-    "label": "The orthocenter",
+    "label": "O ortocentro",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -1077,7 +1077,7 @@
   },
   {
     "id": "geo.triangle.circumcenter",
-    "label": "The circumcenter",
+    "label": "O circuncentro",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -1091,7 +1091,7 @@
   },
   {
     "id": "geo.triangle.incenter",
-    "label": "The incenter",
+    "label": "O incentro",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": "geo.triangle.cevian",
-    "label": "Ceva's theorem",
+    "label": "Teorema de Ceva",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -1119,7 +1119,7 @@
   },
   {
     "id": "geo.triangle.apollonius",
-    "label": "Apollonius's theorem",
+    "label": "Teorema de Apolônio",
     "domain": "geometry",
     "subdomain": "geometry.triangles",
     "grading_type": "numeric",
@@ -1133,7 +1133,7 @@
   },
   {
     "id": "geo.circle.sagitta",
-    "label": "Sagitta and chord height",
+    "label": "Flecha e altura da corda",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1147,7 +1147,7 @@
   },
   {
     "id": "geo.circle.radical_axis",
-    "label": "The radical axis",
+    "label": "O eixo radical",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1161,7 +1161,7 @@
   },
   {
     "id": "geo.polygon.diagonal_count",
-    "label": "Counting polygon diagonals",
+    "label": "Contagem de diagonais de polígonos",
     "domain": "geometry",
     "subdomain": "geometry.polygons",
     "grading_type": "numeric",
@@ -1175,7 +1175,7 @@
   },
   {
     "id": "geo.polygon.tessellation",
-    "label": "Tessellations and angle sums",
+    "label": "Ladrilhamentos e somas de ângulos",
     "domain": "geometry",
     "subdomain": "geometry.polygons",
     "grading_type": "numeric",
@@ -1189,7 +1189,7 @@
   },
   {
     "id": "geo.coord.sphere_equation",
-    "label": "Equations of spheres",
+    "label": "Equações de esferas",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1203,7 +1203,7 @@
   },
   {
     "id": "geo.transform.composition",
-    "label": "Composition of transformations",
+    "label": "Composição de transformações",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",
@@ -1218,7 +1218,7 @@
   },
   {
     "id": "geo.transform.isometry",
-    "label": "Isometries and their invariants",
+    "label": "Isometrias e seus invariantes",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",
@@ -1232,7 +1232,7 @@
   },
   {
     "id": "geo.solid.hemisphere",
-    "label": "Hemispheres",
+    "label": "Hemisférios",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1246,7 +1246,7 @@
   },
   {
     "id": "geo.solid.density",
-    "label": "Density and volume",
+    "label": "Densidade e volume",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1260,7 +1260,7 @@
   },
   {
     "id": "geo.coord.vector",
-    "label": "Vectors in the plane",
+    "label": "Vetores no plano",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1279,7 +1279,7 @@
   },
   {
     "id": "geo.coord.dot",
-    "label": "The plane dot product",
+    "label": "O produto escalar no plano",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1298,7 +1298,7 @@
   },
   {
     "id": "geo.coord.parametric_line",
-    "label": "Parametric equations of a line",
+    "label": "Equações paramétricas de uma reta",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1317,7 +1317,7 @@
   },
   {
     "id": "geo.coord.normal_line",
-    "label": "The normal form of a line",
+    "label": "A forma normal de uma reta",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1336,7 +1336,7 @@
   },
   {
     "id": "geo.coord.equation_circle",
-    "label": "Circle equations from centre and radius",
+    "label": "Equações da circunferência a partir do centro e do raio",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1355,7 +1355,7 @@
   },
   {
     "id": "geo.coord.rotated_conic",
-    "label": "Rotations of conics",
+    "label": "Rotações de cônicas",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1374,7 +1374,7 @@
   },
   {
     "id": "geo.coord.polar_curve",
-    "label": "Polar curves",
+    "label": "Curvas polares",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "geo.coord.area_polygon",
-    "label": "The shoelace formula",
+    "label": "A fórmula do cadarço",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1412,7 +1412,7 @@
   },
   {
     "id": "geo.coord.line_intersection",
-    "label": "Intersecting lines",
+    "label": "Retas concorrentes",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1431,7 +1431,7 @@
   },
   {
     "id": "geo.coord.three_d",
-    "label": "Three-dimensional coordinates",
+    "label": "Coordenadas tridimensionais",
     "domain": "geometry",
     "subdomain": "geometry.coordinate",
     "grading_type": "numeric",
@@ -1450,7 +1450,7 @@
   },
   {
     "id": "geo.circle.thales",
-    "label": "Thales' theorem",
+    "label": "Teorema de Tales",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1469,7 +1469,7 @@
   },
   {
     "id": "geo.circle.arc_sector",
-    "label": "Arcs and sectors",
+    "label": "Arcos e setores",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1488,7 +1488,7 @@
   },
   {
     "id": "geo.circle.segment_area",
-    "label": "Circular segments",
+    "label": "Segmentos circulares",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1507,7 +1507,7 @@
   },
   {
     "id": "geo.circle.common_tangents",
-    "label": "Common tangents",
+    "label": "Tangentes comuns",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1526,7 +1526,7 @@
   },
   {
     "id": "geo.circle.orthogonal",
-    "label": "Orthogonal circles",
+    "label": "Circunferências ortogonais",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1545,7 +1545,7 @@
   },
   {
     "id": "geo.circle.inversion",
-    "label": "Circle inversion",
+    "label": "Inversão de circunferências",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1564,7 +1564,7 @@
   },
   {
     "id": "geo.circle.nine_point",
-    "label": "The nine-point circle",
+    "label": "A circunferência dos nove pontos",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1583,7 +1583,7 @@
   },
   {
     "id": "geo.circle.euler_line",
-    "label": "Euler line",
+    "label": "Reta de Euler",
     "domain": "geometry",
     "subdomain": "geometry.circles",
     "grading_type": "numeric",
@@ -1602,7 +1602,7 @@
   },
   {
     "id": "geo.solid.tetrahedron",
-    "label": "Regular tetrahedra",
+    "label": "Tetraedros regulares",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1621,7 +1621,7 @@
   },
   {
     "id": "geo.solid.octahedron",
-    "label": "Regular octahedra",
+    "label": "Octaedros regulares",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1640,7 +1640,7 @@
   },
   {
     "id": "geo.solid.platonic",
-    "label": "Platonic solids",
+    "label": "Sólidos de Platão",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1659,7 +1659,7 @@
   },
   {
     "id": "geo.solid.oblique_prism",
-    "label": "Oblique prisms",
+    "label": "Prismas oblíquos",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1678,7 +1678,7 @@
   },
   {
     "id": "geo.solid.composite_volume",
-    "label": "Composite solids",
+    "label": "Sólidos compostos",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1697,7 +1697,7 @@
   },
   {
     "id": "geo.solid.cavalieri",
-    "label": "Cavalieri's principle",
+    "label": "Princípio de Cavalieri",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1716,7 +1716,7 @@
   },
   {
     "id": "geo.solid.rotation_volume",
-    "label": "Volumes of revolution",
+    "label": "Volumes de revolução",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1735,7 +1735,7 @@
   },
   {
     "id": "geo.solid.truncated_cone",
-    "label": "Truncated cones",
+    "label": "Cones truncados",
     "domain": "geometry",
     "subdomain": "geometry.solid",
     "grading_type": "numeric",
@@ -1754,7 +1754,7 @@
   },
   {
     "id": "geo.polygon.apothem",
-    "label": "Apothem and area",
+    "label": "Apótema e área",
     "domain": "geometry",
     "subdomain": "geometry.polygons",
     "grading_type": "numeric",
@@ -1773,7 +1773,7 @@
   },
   {
     "id": "geo.polygon.star",
-    "label": "Star polygons",
+    "label": "Polígonos estrelados",
     "domain": "geometry",
     "subdomain": "geometry.polygons",
     "grading_type": "numeric",
@@ -1792,7 +1792,7 @@
   },
   {
     "id": "geo.polygon.constructible",
-    "label": "Constructible polygons",
+    "label": "Polígonos construtíveis",
     "domain": "geometry",
     "subdomain": "geometry.polygons",
     "grading_type": "numeric",
@@ -1811,7 +1811,7 @@
   },
   {
     "id": "geo.polygon.quadrilateral_area",
-    "label": "Areas of quadrilaterals",
+    "label": "Áreas de quadriláteros",
     "domain": "geometry",
     "subdomain": "geometry.polygons",
     "grading_type": "numeric",
@@ -1830,7 +1830,7 @@
   },
   {
     "id": "geo.transform.homothety",
-    "label": "Homothety",
+    "label": "Homotetia",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",
@@ -1849,7 +1849,7 @@
   },
   {
     "id": "geo.transform.glide",
-    "label": "Glide reflections",
+    "label": "Reflexões com deslizamento",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",
@@ -1868,7 +1868,7 @@
   },
   {
     "id": "geo.transform.group",
-    "label": "Transformation groups",
+    "label": "Grupos de transformações",
     "domain": "geometry",
     "subdomain": "geometry.transform",
     "grading_type": "numeric",

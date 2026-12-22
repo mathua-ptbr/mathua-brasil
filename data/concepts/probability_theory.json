@@ -1,7 +1,7 @@
 [
   {
     "id": "prob.bayes.prior",
-    "label": "Bayes' theorem with priors",
+    "label": "Teorema de Bayes com prioris",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -16,7 +16,7 @@
   },
   {
     "id": "prob.chf.clt",
-    "label": "The central limit theorem by characteristic functions",
+    "label": "O teorema central do limite por funções características",
     "domain": "probability_theory",
     "subdomain": "probability_theory.characteristic",
     "grading_type": "numeric",
@@ -31,7 +31,7 @@
   },
   {
     "id": "prob.chf.continuity",
-    "label": "The continuity theorem",
+    "label": "O teorema da continuidade",
     "domain": "probability_theory",
     "subdomain": "probability_theory.characteristic",
     "grading_type": "numeric",
@@ -45,7 +45,7 @@
   },
   {
     "id": "prob.chf.definition",
-    "label": "Characteristic functions",
+    "label": "Funções características",
     "domain": "probability_theory",
     "subdomain": "probability_theory.characteristic",
     "grading_type": "numeric",
@@ -59,7 +59,7 @@
   },
   {
     "id": "prob.chf.independence",
-    "label": "Characteristic functions of sums",
+    "label": "Funções características de somas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.characteristic",
     "grading_type": "numeric",
@@ -73,7 +73,7 @@
   },
   {
     "id": "prob.chf.moments",
-    "label": "Moments from the characteristic function",
+    "label": "Momentos a partir da função característica",
     "domain": "probability_theory",
     "subdomain": "probability_theory.characteristic",
     "grading_type": "numeric",
@@ -87,7 +87,7 @@
   },
   {
     "id": "prob.cond.definition",
-    "label": "Conditional probability of an event",
+    "label": "Probabilidade condicional de um evento",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -101,7 +101,7 @@
   },
   {
     "id": "prob.cond.multiplication",
-    "label": "The multiplication rule",
+    "label": "A regra da multiplicação",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -115,7 +115,7 @@
   },
   {
     "id": "prob.cond.total_probability",
-    "label": "The law of total probability",
+    "label": "A lei da probabilidade total",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -129,7 +129,7 @@
   },
   {
     "id": "prob.conv.almost_sure",
-    "label": "Almost-sure convergence",
+    "label": "Convergência quase certa",
     "domain": "probability_theory",
     "subdomain": "probability_theory.convergence",
     "grading_type": "numeric",
@@ -143,7 +143,7 @@
   },
   {
     "id": "prob.conv.borel_cantelli",
-    "label": "The Borel-Cantelli lemmas",
+    "label": "Os lemas de Borel-Cantelli",
     "domain": "probability_theory",
     "subdomain": "probability_theory.convergence",
     "grading_type": "numeric",
@@ -157,7 +157,7 @@
   },
   {
     "id": "prob.conv.delta",
-    "label": "The delta method",
+    "label": "O método delta",
     "domain": "probability_theory",
     "subdomain": "probability_theory.convergence",
     "grading_type": "numeric",
@@ -171,7 +171,7 @@
   },
   {
     "id": "prob.conv.in_distribution",
-    "label": "Convergence in distribution",
+    "label": "Convergência em distribuição",
     "domain": "probability_theory",
     "subdomain": "probability_theory.convergence",
     "grading_type": "numeric",
@@ -185,7 +185,7 @@
   },
   {
     "id": "prob.conv.in_probability",
-    "label": "Convergence in probability",
+    "label": "Convergência em probabilidade",
     "domain": "probability_theory",
     "subdomain": "probability_theory.convergence",
     "grading_type": "numeric",
@@ -199,7 +199,7 @@
   },
   {
     "id": "prob.conv.slutsky",
-    "label": "Slutsky's theorem",
+    "label": "O teorema de Slutsky",
     "domain": "probability_theory",
     "subdomain": "probability_theory.convergence",
     "grading_type": "numeric",
@@ -213,7 +213,7 @@
   },
   {
     "id": "prob.conv.strong_law",
-    "label": "The strong law of large numbers",
+    "label": "A lei forte dos grandes números",
     "domain": "probability_theory",
     "subdomain": "probability_theory.convergence",
     "grading_type": "numeric",
@@ -227,7 +227,7 @@
   },
   {
     "id": "prob.cov.correlation",
-    "label": "Correlation",
+    "label": "Correlação",
     "domain": "probability_theory",
     "subdomain": "probability_theory.joint",
     "grading_type": "numeric",
@@ -241,7 +241,7 @@
   },
   {
     "id": "prob.cov.covariance",
-    "label": "Covariance",
+    "label": "Covariância",
     "domain": "probability_theory",
     "subdomain": "probability_theory.joint",
     "grading_type": "numeric",
@@ -255,7 +255,7 @@
   },
   {
     "id": "prob.dist.binomial",
-    "label": "The binomial distribution",
+    "label": "A distribuição binomial",
     "domain": "probability_theory",
     "subdomain": "probability_theory.distributions",
     "grading_type": "numeric",
@@ -270,7 +270,7 @@
   },
   {
     "id": "prob.dist.exponential_family",
-    "label": "The exponential family",
+    "label": "A família exponencial",
     "domain": "probability_theory",
     "subdomain": "probability_theory.distributions",
     "grading_type": "numeric",
@@ -284,7 +284,7 @@
   },
   {
     "id": "prob.dist.memoryless",
-    "label": "The memoryless property",
+    "label": "A propriedade sem memória",
     "domain": "probability_theory",
     "subdomain": "probability_theory.distributions",
     "grading_type": "numeric",
@@ -298,7 +298,7 @@
   },
   {
     "id": "prob.dist.order_stats",
-    "label": "Order statistics",
+    "label": "Estatísticas de ordem",
     "domain": "probability_theory",
     "subdomain": "probability_theory.distributions",
     "grading_type": "numeric",
@@ -312,7 +312,7 @@
   },
   {
     "id": "prob.dist.poisson_process",
-    "label": "The Poisson process",
+    "label": "O processo de Poisson",
     "domain": "probability_theory",
     "subdomain": "probability_theory.distributions",
     "grading_type": "numeric",
@@ -326,7 +326,7 @@
   },
   {
     "id": "prob.expect.conditional",
-    "label": "Conditional expectation",
+    "label": "Esperança condicional",
     "domain": "probability_theory",
     "subdomain": "probability_theory.joint",
     "grading_type": "numeric",
@@ -340,7 +340,7 @@
   },
   {
     "id": "prob.expect.total",
-    "label": "The law of total expectation",
+    "label": "A lei da esperança total",
     "domain": "probability_theory",
     "subdomain": "probability_theory.joint",
     "grading_type": "numeric",
@@ -354,7 +354,7 @@
   },
   {
     "id": "prob.expect.total_variance",
-    "label": "The law of total variance",
+    "label": "A lei da variância total",
     "domain": "probability_theory",
     "subdomain": "probability_theory.joint",
     "grading_type": "numeric",
@@ -369,7 +369,7 @@
   },
   {
     "id": "prob.independence.pairwise",
-    "label": "Pairwise and mutual independence",
+    "label": "Independência dois a dois e mútua",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -383,7 +383,7 @@
   },
   {
     "id": "prob.joint.continuous",
-    "label": "Joint densities",
+    "label": "Densidades conjuntas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.joint",
     "grading_type": "numeric",
@@ -397,7 +397,7 @@
   },
   {
     "id": "prob.joint.marginal",
-    "label": "Marginal distributions",
+    "label": "Distribuições marginais",
     "domain": "probability_theory",
     "subdomain": "probability_theory.joint",
     "grading_type": "numeric",
@@ -411,7 +411,7 @@
   },
   {
     "id": "prob.joint.rv_independence",
-    "label": "Independent random variables",
+    "label": "Variáveis aleatórias independentes",
     "domain": "probability_theory",
     "subdomain": "probability_theory.joint",
     "grading_type": "numeric",
@@ -425,7 +425,7 @@
   },
   {
     "id": "prob.limit.chebyshev",
-    "label": "Chebyshev's inequality",
+    "label": "A desigualdade de Chebyshev",
     "domain": "probability_theory",
     "subdomain": "probability_theory.limits",
     "grading_type": "numeric",
@@ -439,7 +439,7 @@
   },
   {
     "id": "prob.limit.clt",
-    "label": "The central limit theorem",
+    "label": "O teorema central do limite",
     "domain": "probability_theory",
     "subdomain": "probability_theory.limits",
     "grading_type": "numeric",
@@ -453,7 +453,7 @@
   },
   {
     "id": "prob.limit.markov",
-    "label": "Markov's inequality",
+    "label": "A desigualdade de Markov",
     "domain": "probability_theory",
     "subdomain": "probability_theory.limits",
     "grading_type": "numeric",
@@ -467,7 +467,7 @@
   },
   {
     "id": "prob.limit.weak_law",
-    "label": "The weak law of large numbers",
+    "label": "A lei fraca dos grandes números",
     "domain": "probability_theory",
     "subdomain": "probability_theory.limits",
     "grading_type": "numeric",
@@ -481,7 +481,7 @@
   },
   {
     "id": "prob.process.markov_chain",
-    "label": "Markov chains",
+    "label": "Cadeias de Markov",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -495,7 +495,7 @@
   },
   {
     "id": "prob.process.martingale",
-    "label": "Martingales",
+    "label": "Martingais",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -509,7 +509,7 @@
   },
   {
     "id": "prob.process.random_walk",
-    "label": "Random walks",
+    "label": "Caminhadas aleatórias",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -523,7 +523,7 @@
   },
   {
     "id": "prob.process.stationary",
-    "label": "Stationary distributions",
+    "label": "Distribuições estacionárias",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -537,7 +537,7 @@
   },
   {
     "id": "prob.process.transition_matrix",
-    "label": "Transition matrices",
+    "label": "Matrizes de transição",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -551,7 +551,7 @@
   },
   {
     "id": "prob.rv.cdf",
-    "label": "The distribution function",
+    "label": "A função de distribuição",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -565,7 +565,7 @@
   },
   {
     "id": "prob.rv.convolution",
-    "label": "Convolution of random variables",
+    "label": "Convolução de variáveis aleatórias",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -581,7 +581,7 @@
   },
   {
     "id": "prob.rv.definition",
-    "label": "Random variables",
+    "label": "Variáveis aleatórias",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -595,7 +595,7 @@
   },
   {
     "id": "prob.rv.expectation",
-    "label": "Expectation of a function of a random variable",
+    "label": "Esperança de uma função de uma variável aleatória",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -609,7 +609,7 @@
   },
   {
     "id": "prob.rv.joint",
-    "label": "Joint probability mass functions",
+    "label": "Funções de probabilidade conjuntas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -623,7 +623,7 @@
   },
   {
     "id": "prob.rv.mgf",
-    "label": "Moment generating functions",
+    "label": "Funções geradoras de momentos",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -637,7 +637,7 @@
   },
   {
     "id": "prob.rv.pdf",
-    "label": "The probability density function",
+    "label": "A função densidade de probabilidade",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -651,7 +651,7 @@
   },
   {
     "id": "prob.rv.pmf",
-    "label": "The probability mass function",
+    "label": "A função de probabilidade",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -665,7 +665,7 @@
   },
   {
     "id": "prob.rv.transform",
-    "label": "Transformations of random variables",
+    "label": "Transformações de variáveis aleatórias",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -679,7 +679,7 @@
   },
   {
     "id": "prob.rv.variance",
-    "label": "Variance by the second moment",
+    "label": "Variância pelo segundo momento",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -693,7 +693,7 @@
   },
   {
     "id": "prob.space.axioms",
-    "label": "Probability axioms",
+    "label": "Axiomas de probabilidade",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -707,7 +707,7 @@
   },
   {
     "id": "prob.space.continuity",
-    "label": "Continuity of probability",
+    "label": "Continuidade da probabilidade",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -721,7 +721,7 @@
   },
   {
     "id": "prob.space.inclusion_exclusion",
-    "label": "Inclusion-exclusion",
+    "label": "Inclusão-exclusão",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -735,7 +735,7 @@
   },
   {
     "id": "prob.space.sigma_algebra",
-    "label": "Sigma-algebras and events",
+    "label": "Sigma-álgebras e eventos",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -749,7 +749,7 @@
   },
   {
     "id": "prob.dist.poisson",
-    "label": "The Poisson distribution",
+    "label": "A distribuição de Poisson",
     "domain": "probability_theory",
     "subdomain": "probability_theory.distributions",
     "grading_type": "numeric",
@@ -764,7 +764,7 @@
   },
   {
     "id": "prob.dist.normal",
-    "label": "The normal distribution",
+    "label": "A distribuição normal",
     "domain": "probability_theory",
     "subdomain": "probability_theory.distributions",
     "grading_type": "numeric",
@@ -779,7 +779,7 @@
   },
   {
     "id": "prob.moments.skew_kurtosis",
-    "label": "Skewness and kurtosis",
+    "label": "Assimetria e curtose",
     "domain": "probability_theory",
     "subdomain": "probability_theory.moments",
     "grading_type": "numeric",
@@ -794,7 +794,7 @@
   },
   {
     "id": "prob.joint.conditional_density",
-    "label": "Conditional densities",
+    "label": "Densidades condicionais",
     "domain": "probability_theory",
     "subdomain": "probability_theory.joint_distributions",
     "grading_type": "numeric",
@@ -809,7 +809,7 @@
   },
   {
     "id": "prob.rv.pgf",
-    "label": "Probability generating functions",
+    "label": "Funções geradoras de probabilidade",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -824,7 +824,7 @@
   },
   {
     "id": "prob.process.recurrence",
-    "label": "Recurrence and return times",
+    "label": "Recorrência e tempos de retorno",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -839,7 +839,7 @@
   },
   {
     "id": "prob.martingale.stopping",
-    "label": "Optional stopping",
+    "label": "Parada opcional",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -854,7 +854,7 @@
   },
   {
     "id": "prob.rv.multivariate_transform",
-    "label": "Transformations of random vectors",
+    "label": "Transformações de vetores aleatórios",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -869,7 +869,7 @@
   },
   {
     "id": "prob.rv.integral_transform",
-    "label": "The probability integral transform",
+    "label": "A transformação integral de probabilidade",
     "domain": "probability_theory",
     "subdomain": "probability_theory.random_variables",
     "grading_type": "numeric",
@@ -884,7 +884,7 @@
   },
   {
     "id": "prob.dist.geometric",
-    "label": "The geometric distribution",
+    "label": "A distribuição geométrica",
     "domain": "probability_theory",
     "subdomain": "probability_theory.distributions",
     "grading_type": "numeric",
@@ -902,7 +902,7 @@
   },
   {
     "id": "prob.process.branching",
-    "label": "Branching processes",
+    "label": "Processos de ramificação",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -916,7 +916,7 @@
   },
   {
     "id": "prob.process.brownian",
-    "label": "Brownian motion",
+    "label": "Movimento browniano",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -931,7 +931,7 @@
   },
   {
     "id": "prob.conc.chernoff",
-    "label": "Chernoff bounds",
+    "label": "Limites de Chernoff",
     "domain": "probability_theory",
     "subdomain": "probability_theory.concentration",
     "grading_type": "numeric",
@@ -945,7 +945,7 @@
   },
   {
     "id": "prob.process.renewal",
-    "label": "Renewal theory",
+    "label": "Teoria da renovação",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -959,7 +959,7 @@
   },
   {
     "id": "prob.process.queue",
-    "label": "Queueing processes",
+    "label": "Processos de filas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -974,7 +974,7 @@
   },
   {
     "id": "prob.process.ito",
-    "label": "Ito integrals",
+    "label": "Integrais de Ito",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -988,7 +988,7 @@
   },
   {
     "id": "prob.process.sde",
-    "label": "Stochastic differential equations",
+    "label": "Equações diferenciais estocásticas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -1002,7 +1002,7 @@
   },
   {
     "id": "prob.process.gaussian",
-    "label": "Gaussian processes",
+    "label": "Processos gaussianos",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -1016,7 +1016,7 @@
   },
   {
     "id": "prob.process.hidden_markov",
-    "label": "Hidden Markov models",
+    "label": "Modelos ocultos de Markov",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -1030,7 +1030,7 @@
   },
   {
     "id": "prob.process.kalman",
-    "label": "The Kalman filter",
+    "label": "O filtro de Kalman",
     "domain": "probability_theory",
     "subdomain": "probability_theory.processes",
     "grading_type": "numeric",
@@ -1045,7 +1045,7 @@
   },
   {
     "id": "prob.conc.hoeffding",
-    "label": "Hoeffding's inequality",
+    "label": "Desigualdade de Hoeffding",
     "domain": "probability_theory",
     "subdomain": "probability_theory.concentration",
     "grading_type": "numeric",
@@ -1059,7 +1059,7 @@
   },
   {
     "id": "prob.conc.bernstein",
-    "label": "Bernstein's inequality",
+    "label": "Desigualdade de Bernstein",
     "domain": "probability_theory",
     "subdomain": "probability_theory.concentration",
     "grading_type": "numeric",
@@ -1074,7 +1074,7 @@
   },
   {
     "id": "prob.conc.mcdiarmid",
-    "label": "McDiarmid's inequality",
+    "label": "Desigualdade de McDiarmid",
     "domain": "probability_theory",
     "subdomain": "probability_theory.concentration",
     "grading_type": "numeric",
@@ -1088,7 +1088,7 @@
   },
   {
     "id": "prob.limit.lindeberg",
-    "label": "The Lindeberg condition",
+    "label": "A condição de Lindeberg",
     "domain": "probability_theory",
     "subdomain": "probability_theory.limits",
     "grading_type": "numeric",
@@ -1102,7 +1102,7 @@
   },
   {
     "id": "prob.limit.berry_esseen",
-    "label": "The Berry-Esseen theorem",
+    "label": "O teorema de Berry-Esseen",
     "domain": "probability_theory",
     "subdomain": "probability_theory.limits",
     "grading_type": "numeric",
@@ -1116,7 +1116,7 @@
   },
   {
     "id": "prob.limit.local_clt",
-    "label": "The local central limit theorem",
+    "label": "O teorema central do limite local",
     "domain": "probability_theory",
     "subdomain": "probability_theory.limits",
     "grading_type": "numeric",
@@ -1130,7 +1130,7 @@
   },
   {
     "id": "prob.bayes.conjugate",
-    "label": "Conjugate priors",
+    "label": "Distribuições a priori conjugadas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -1144,7 +1144,7 @@
   },
   {
     "id": "prob.bayes.predictive",
-    "label": "Posterior predictive distributions",
+    "label": "Distribuições preditivas a posteriori",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -1158,7 +1158,7 @@
   },
   {
     "id": "prob.decision.bayes_risk",
-    "label": "Bayes risk",
+    "label": "Risco de Bayes",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -1172,7 +1172,7 @@
   },
   {
     "id": "prob.decision.minimax",
-    "label": "Minimax decision rules",
+    "label": "Regras de decisão minimax",
     "domain": "probability_theory",
     "subdomain": "probability_theory.foundations",
     "grading_type": "numeric",
@@ -1186,7 +1186,7 @@
   },
   {
     "id": "prob.info.entropy",
-    "label": "Entropy of a random variable",
+    "label": "Entropia de uma variável aleatória",
     "domain": "probability_theory",
     "subdomain": "probability_theory.information",
     "grading_type": "numeric",
@@ -1200,7 +1200,7 @@
   },
   {
     "id": "prob.info.kl",
-    "label": "Relative entropy and mutual information",
+    "label": "Entropia relativa e informação mútua",
     "domain": "probability_theory",
     "subdomain": "probability_theory.information",
     "grading_type": "numeric",
@@ -1214,7 +1214,7 @@
   },
   {
     "id": "prob.stoch.quadratic_variation",
-    "label": "Quadratic variation",
+    "label": "Variação quadrática",
     "domain": "probability_theory",
     "subdomain": "probability_theory.stochastic_calculus",
     "grading_type": "numeric",
@@ -1233,7 +1233,7 @@
   },
   {
     "id": "prob.stoch.ito_formula",
-    "label": "The Ito formula",
+    "label": "A fórmula de Ito",
     "domain": "probability_theory",
     "subdomain": "probability_theory.stochastic_calculus",
     "grading_type": "numeric",
@@ -1252,7 +1252,7 @@
   },
   {
     "id": "prob.stoch.ito_isometry",
-    "label": "The Ito isometry",
+    "label": "A isometria de Ito",
     "domain": "probability_theory",
     "subdomain": "probability_theory.stochastic_calculus",
     "grading_type": "numeric",
@@ -1271,7 +1271,7 @@
   },
   {
     "id": "prob.stoch.girsanov",
-    "label": "Girsanov's theorem",
+    "label": "O teorema de Girsanov",
     "domain": "probability_theory",
     "subdomain": "probability_theory.stochastic_calculus",
     "grading_type": "numeric",
@@ -1290,7 +1290,7 @@
   },
   {
     "id": "prob.stoch.fokker_planck",
-    "label": "The Fokker-Planck equation",
+    "label": "A equação de Fokker-Planck",
     "domain": "probability_theory",
     "subdomain": "probability_theory.stochastic_calculus",
     "grading_type": "numeric",
@@ -1309,7 +1309,7 @@
   },
   {
     "id": "prob.stoch.martingale_representation",
-    "label": "Martingale representation",
+    "label": "Representação de martingais",
     "domain": "probability_theory",
     "subdomain": "probability_theory.stochastic_calculus",
     "grading_type": "numeric",
@@ -1328,7 +1328,7 @@
   },
   {
     "id": "prob.stoch.levy_characterisation",
-    "label": "Levy's characterisation",
+    "label": "A caracterização de Levy",
     "domain": "probability_theory",
     "subdomain": "probability_theory.stochastic_calculus",
     "grading_type": "numeric",
@@ -1347,7 +1347,7 @@
   },
   {
     "id": "prob.stat.estimator",
-    "label": "Estimators",
+    "label": "Estimadores",
     "domain": "probability_theory",
     "subdomain": "probability_theory.statistics",
     "grading_type": "numeric",
@@ -1366,7 +1366,7 @@
   },
   {
     "id": "prob.stat.bias",
-    "label": "Bias of an estimator",
+    "label": "Viés de um estimador",
     "domain": "probability_theory",
     "subdomain": "probability_theory.statistics",
     "grading_type": "numeric",
@@ -1385,7 +1385,7 @@
   },
   {
     "id": "prob.stat.consistency",
-    "label": "Consistency",
+    "label": "Consistência",
     "domain": "probability_theory",
     "subdomain": "probability_theory.statistics",
     "grading_type": "numeric",
@@ -1404,7 +1404,7 @@
   },
   {
     "id": "prob.stat.sufficiency",
-    "label": "Sufficient statistics",
+    "label": "Estatísticas suficientes",
     "domain": "probability_theory",
     "subdomain": "probability_theory.statistics",
     "grading_type": "numeric",
@@ -1423,7 +1423,7 @@
   },
   {
     "id": "prob.stat.cramer_rao",
-    "label": "The Cramer-Rao bound",
+    "label": "O limite de Cramer-Rao",
     "domain": "probability_theory",
     "subdomain": "probability_theory.statistics",
     "grading_type": "numeric",
@@ -1442,7 +1442,7 @@
   },
   {
     "id": "prob.stat.mle",
-    "label": "Maximum likelihood",
+    "label": "Máxima verossimilhança",
     "domain": "probability_theory",
     "subdomain": "probability_theory.statistics",
     "grading_type": "numeric",
@@ -1461,7 +1461,7 @@
   },
   {
     "id": "prob.stat.confidence",
-    "label": "Confidence procedures",
+    "label": "Procedimentos de confiança",
     "domain": "probability_theory",
     "subdomain": "probability_theory.statistics",
     "grading_type": "numeric",
@@ -1480,7 +1480,7 @@
   },
   {
     "id": "prob.mv.normal",
-    "label": "The multivariate normal",
+    "label": "A normal multivariada",
     "domain": "probability_theory",
     "subdomain": "probability_theory.multivariate",
     "grading_type": "numeric",
@@ -1500,7 +1500,7 @@
   },
   {
     "id": "prob.mv.conditioning",
-    "label": "Gaussian conditioning",
+    "label": "Condicionamento gaussiano",
     "domain": "probability_theory",
     "subdomain": "probability_theory.multivariate",
     "grading_type": "numeric",
@@ -1519,7 +1519,7 @@
   },
   {
     "id": "prob.mv.covariance",
-    "label": "Covariance matrices",
+    "label": "Matrizes de covariância",
     "domain": "probability_theory",
     "subdomain": "probability_theory.multivariate",
     "grading_type": "numeric",
@@ -1538,7 +1538,7 @@
   },
   {
     "id": "prob.mv.dirichlet",
-    "label": "The Dirichlet distribution",
+    "label": "A distribuição de Dirichlet",
     "domain": "probability_theory",
     "subdomain": "probability_theory.multivariate",
     "grading_type": "numeric",
@@ -1557,7 +1557,7 @@
   },
   {
     "id": "prob.mv.copula",
-    "label": "Copulas",
+    "label": "Cópulas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.multivariate",
     "grading_type": "numeric",
@@ -1576,7 +1576,7 @@
   },
   {
     "id": "prob.mv.wishart",
-    "label": "The Wishart distribution",
+    "label": "A distribuição de Wishart",
     "domain": "probability_theory",
     "subdomain": "probability_theory.multivariate",
     "grading_type": "numeric",
@@ -1595,7 +1595,7 @@
   },
   {
     "id": "prob.mv.elliptical",
-    "label": "Elliptical distributions",
+    "label": "Distribuições elípticas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.multivariate",
     "grading_type": "numeric",
@@ -1614,7 +1614,7 @@
   },
   {
     "id": "prob.comb.coupon",
-    "label": "The coupon collector",
+    "label": "O colecionador de cupons",
     "domain": "probability_theory",
     "subdomain": "probability_theory.combinatorial",
     "grading_type": "numeric",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "prob.comb.birthday",
-    "label": "The birthday problem",
+    "label": "O problema do aniversário",
     "domain": "probability_theory",
     "subdomain": "probability_theory.combinatorial",
     "grading_type": "numeric",
@@ -1652,7 +1652,7 @@
   },
   {
     "id": "prob.comb.occupancy",
-    "label": "Occupancy problems",
+    "label": "Problemas de ocupação",
     "domain": "probability_theory",
     "subdomain": "probability_theory.combinatorial",
     "grading_type": "numeric",
@@ -1671,7 +1671,7 @@
   },
   {
     "id": "prob.comb.records",
-    "label": "Records of a sequence",
+    "label": "Recordes de uma sequência",
     "domain": "probability_theory",
     "subdomain": "probability_theory.combinatorial",
     "grading_type": "numeric",
@@ -1690,7 +1690,7 @@
   },
   {
     "id": "prob.comb.permutation",
-    "label": "Random permutations",
+    "label": "Permutações aleatórias",
     "domain": "probability_theory",
     "subdomain": "probability_theory.combinatorial",
     "grading_type": "numeric",
@@ -1709,7 +1709,7 @@
   },
   {
     "id": "prob.comb.hashing",
-    "label": "Hashing collisions",
+    "label": "Colisões de hashing",
     "domain": "probability_theory",
     "subdomain": "probability_theory.combinatorial",
     "grading_type": "numeric",
@@ -1728,7 +1728,7 @@
   },
   {
     "id": "prob.comb.bins",
-    "label": "Balls into bins",
+    "label": "Bolas em caixas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.combinatorial",
     "grading_type": "numeric",
@@ -1747,7 +1747,7 @@
   },
   {
     "id": "prob.rel.hazard",
-    "label": "The hazard rate",
+    "label": "A taxa de falha",
     "domain": "probability_theory",
     "subdomain": "probability_theory.reliability",
     "grading_type": "numeric",
@@ -1766,7 +1766,7 @@
   },
   {
     "id": "prob.rel.survival",
-    "label": "Survival functions",
+    "label": "Funções de sobrevivência",
     "domain": "probability_theory",
     "subdomain": "probability_theory.reliability",
     "grading_type": "numeric",
@@ -1785,7 +1785,7 @@
   },
   {
     "id": "prob.rel.weibull",
-    "label": "The Weibull distribution",
+    "label": "A distribuição de Weibull",
     "domain": "probability_theory",
     "subdomain": "probability_theory.reliability",
     "grading_type": "numeric",
@@ -1804,7 +1804,7 @@
   },
   {
     "id": "prob.rel.function",
-    "label": "Reliability functions",
+    "label": "Funções de confiabilidade",
     "domain": "probability_theory",
     "subdomain": "probability_theory.reliability",
     "grading_type": "numeric",
@@ -1823,7 +1823,7 @@
   },
   {
     "id": "prob.rel.mtbf",
-    "label": "Mean time between failures",
+    "label": "Tempo médio entre falhas",
     "domain": "probability_theory",
     "subdomain": "probability_theory.reliability",
     "grading_type": "numeric",
@@ -1842,7 +1842,7 @@
   },
   {
     "id": "prob.rel.series",
-    "label": "Series systems",
+    "label": "Sistemas em série",
     "domain": "probability_theory",
     "subdomain": "probability_theory.reliability",
     "grading_type": "numeric",
@@ -1861,7 +1861,7 @@
   },
   {
     "id": "prob.rel.parallel",
-    "label": "Parallel systems",
+    "label": "Sistemas em paralelo",
     "domain": "probability_theory",
     "subdomain": "probability_theory.reliability",
     "grading_type": "numeric",

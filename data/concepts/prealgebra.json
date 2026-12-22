@@ -1,7 +1,7 @@
 [
   {
     "id": "dec.basics.compare",
-    "label": "Compare decimal values",
+    "label": "Comparar valores decimais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "comparison",
@@ -15,7 +15,7 @@
   },
   {
     "id": "dec.ops.add",
-    "label": "Add decimals",
+    "label": "Somar decimais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -30,7 +30,7 @@
   },
   {
     "id": "dec.ops.sub",
-    "label": "Subtract decimals",
+    "label": "Subtrair decimais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -44,7 +44,7 @@
   },
   {
     "id": "dec.ops.mult",
-    "label": "Multiply decimals",
+    "label": "Multiplicar decimais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -59,7 +59,7 @@
   },
   {
     "id": "dec.ops.div",
-    "label": "Divide decimals",
+    "label": "Dividir decimais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -74,7 +74,7 @@
   },
   {
     "id": "dec.ops.add.word",
-    "label": "Money: total cost",
+    "label": "Dinheiro: custo total",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -88,7 +88,7 @@
   },
   {
     "id": "dec.ops.sub.word",
-    "label": "Money: change from a purchase",
+    "label": "Dinheiro: troco de uma compra",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -102,7 +102,7 @@
   },
   {
     "id": "dec.ops.mult.word",
-    "label": "Money: cost of several items",
+    "label": "Dinheiro: custo de vários itens",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -116,7 +116,7 @@
   },
   {
     "id": "dec.ops.div.word",
-    "label": "Money: unit price",
+    "label": "Dinheiro: preço unitário",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -130,7 +130,7 @@
   },
   {
     "id": "dec.convert.from_frac",
-    "label": "Convert fraction to decimal by division",
+    "label": "Converter fração em decimal por divisão",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -145,7 +145,7 @@
   },
   {
     "id": "dec.convert.to_frac",
-    "label": "Convert terminating decimal to fraction",
+    "label": "Converter decimal exato em fração",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -160,7 +160,7 @@
   },
   {
     "id": "dec.ops.round",
-    "label": "Round decimals to given place",
+    "label": "Arredondar decimais para a ordem pedida",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -174,7 +174,7 @@
   },
   {
     "id": "pct.basics.concept",
-    "label": "Percentage as parts per hundred",
+    "label": "Porcentagem como partes por cem",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -188,7 +188,7 @@
   },
   {
     "id": "pct.convert.to_dec",
-    "label": "Convert percentage to decimal",
+    "label": "Converter porcentagem em decimal",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -202,7 +202,7 @@
   },
   {
     "id": "pct.convert.from_dec",
-    "label": "Convert decimal to percentage",
+    "label": "Converter decimal em porcentagem",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -216,7 +216,7 @@
   },
   {
     "id": "pct.ops.of_number",
-    "label": "Find X percent of a number",
+    "label": "Calcular X por cento de um número",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -231,7 +231,7 @@
   },
   {
     "id": "pct.ops.find_rate",
-    "label": "What percentage is A of B",
+    "label": "Qual porcentagem A é de B",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -246,7 +246,7 @@
   },
   {
     "id": "pct.ops.increase",
-    "label": "Percentage increase and decrease",
+    "label": "Aumento e redução percentual",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -260,7 +260,7 @@
   },
   {
     "id": "pct.ops.discount",
-    "label": "Calculate discounts and sale prices",
+    "label": "Calcular descontos e preços promocionais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -274,7 +274,7 @@
   },
   {
     "id": "pct.ops.tax_tip",
-    "label": "Tax and tip calculations",
+    "label": "Cálculos de imposto e gorjeta",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -288,7 +288,7 @@
   },
   {
     "id": "arith.neg.abs_value",
-    "label": "Absolute value",
+    "label": "Valor absoluto",
     "domain": "prealgebra",
     "subdomain": "prealgebra.negatives",
     "grading_type": "numeric",
@@ -302,7 +302,7 @@
   },
   {
     "id": "arith.neg.order_ops",
-    "label": "Order of operations with negatives",
+    "label": "Ordem das operações com negativos",
     "domain": "prealgebra",
     "subdomain": "prealgebra.negatives",
     "grading_type": "numeric",
@@ -317,7 +317,7 @@
   },
   {
     "id": "ratio.basics.concept",
-    "label": "What is a ratio",
+    "label": "O que é uma razão",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -331,7 +331,7 @@
   },
   {
     "id": "ratio.ops.simplify",
-    "label": "Simplify a ratio",
+    "label": "Simplificar uma razão",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -346,7 +346,7 @@
   },
   {
     "id": "ratio.ops.proportion",
-    "label": "Solve a proportion",
+    "label": "Resolver uma proporção",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -361,7 +361,7 @@
   },
   {
     "id": "ratio.ops.rate",
-    "label": "Unit rates",
+    "label": "Taxas unitárias",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -375,7 +375,7 @@
   },
   {
     "id": "ratio.ops.rate.word",
-    "label": "Rate word problems",
+    "label": "Problemas com taxas",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -389,7 +389,7 @@
   },
   {
     "id": "ratio.ops.proportion.word",
-    "label": "Proportion word problems",
+    "label": "Problemas com proporções",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -403,7 +403,7 @@
   },
   {
     "id": "ratio.ops.scale",
-    "label": "Scale drawings and maps",
+    "label": "Desenhos em escala e mapas",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -417,7 +417,7 @@
   },
   {
     "id": "arith.exp.neg",
-    "label": "Negative exponents",
+    "label": "Expoentes negativos",
     "domain": "prealgebra",
     "subdomain": "prealgebra.exponents",
     "grading_type": "numeric",
@@ -432,7 +432,7 @@
   },
   {
     "id": "arith.exp.zero",
-    "label": "Zero exponent rule",
+    "label": "Regra do expoente zero",
     "domain": "prealgebra",
     "subdomain": "prealgebra.exponents",
     "grading_type": "numeric",
@@ -446,7 +446,7 @@
   },
   {
     "id": "arith.exp.sci_notation",
-    "label": "Scientific notation",
+    "label": "Notação científica",
     "domain": "prealgebra",
     "subdomain": "prealgebra.exponents",
     "grading_type": "numeric",
@@ -461,7 +461,7 @@
   },
   {
     "id": "arith.sci_notation.ops",
-    "label": "Operations with scientific notation",
+    "label": "Operações com notação científica",
     "domain": "prealgebra",
     "subdomain": "prealgebra.exponents",
     "grading_type": "numeric",
@@ -475,7 +475,7 @@
   },
   {
     "id": "prealg.var.concept",
-    "label": "What is a variable",
+    "label": "O que é uma variável",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -489,7 +489,7 @@
   },
   {
     "id": "prealg.expr.evaluate",
-    "label": "Evaluate expression at given value of x",
+    "label": "Calcular o valor da expressão para um dado valor de x",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -504,7 +504,7 @@
   },
   {
     "id": "prealg.expr.like_terms",
-    "label": "Identify and collect like terms",
+    "label": "Identificar e reduzir termos semelhantes",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "polynomial",
@@ -518,7 +518,7 @@
   },
   {
     "id": "prealg.expr.distribute",
-    "label": "Distributive property",
+    "label": "Propriedade distributiva",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "polynomial",
@@ -532,7 +532,7 @@
   },
   {
     "id": "prealg.eq.one_step_add",
-    "label": "Solve x + b = c",
+    "label": "Resolver x + b = c",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -546,7 +546,7 @@
   },
   {
     "id": "prealg.eq.one_step_mult",
-    "label": "Solve ax = c",
+    "label": "Resolver ax = c",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -560,7 +560,7 @@
   },
   {
     "id": "prealg.eq.two_step",
-    "label": "Solve ax + b = c",
+    "label": "Resolver ax + b = c",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -574,7 +574,7 @@
   },
   {
     "id": "prealg.eq.word",
-    "label": "Write and solve equations from word problems",
+    "label": "Escrever e resolver equações a partir de problemas",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -588,7 +588,7 @@
   },
   {
     "id": "prealg.ineq.one_step",
-    "label": "Solve one-step inequalities",
+    "label": "Resolver inequações de um passo",
     "domain": "prealgebra",
     "subdomain": "prealgebra.inequalities",
     "grading_type": "numeric",
@@ -602,7 +602,7 @@
   },
   {
     "id": "prealg.ineq.two_step",
-    "label": "Solve two-step inequalities",
+    "label": "Resolver inequações de dois passos",
     "domain": "prealgebra",
     "subdomain": "prealgebra.inequalities",
     "grading_type": "numeric",
@@ -617,7 +617,7 @@
   },
   {
     "id": "prealg.real.properties",
-    "label": "Properties of real numbers",
+    "label": "Propriedades dos números reais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -631,7 +631,7 @@
   },
   {
     "id": "prealg.real.concept",
-    "label": "Real numbers and the number line",
+    "label": "Números reais e a reta numérica",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -645,7 +645,7 @@
   },
   {
     "id": "prealg.types",
-    "label": "Types of numbers",
+    "label": "Tipos de números",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "symbolic",
@@ -659,7 +659,7 @@
   },
   {
     "id": "pct.ops.change",
-    "label": "Percent change from old and new values",
+    "label": "Variação percentual a partir de valores antigo e novo",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -674,7 +674,7 @@
   },
   {
     "id": "pct.ops.error",
-    "label": "Percent error",
+    "label": "Erro percentual",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -690,7 +690,7 @@
   },
   {
     "id": "pct.ops.commission",
-    "label": "Commission",
+    "label": "Comissão",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -705,7 +705,7 @@
   },
   {
     "id": "pct.ops.markup",
-    "label": "Markup and selling price",
+    "label": "Markup e preço de venda",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -720,7 +720,7 @@
   },
   {
     "id": "pct.ops.simple_interest",
-    "label": "Simple interest",
+    "label": "Juros simples",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -736,7 +736,7 @@
   },
   {
     "id": "ratio.ops.percent_proportion",
-    "label": "Solve percent problems with a proportion",
+    "label": "Resolver problemas de porcentagem com uma proporção",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -751,7 +751,7 @@
   },
   {
     "id": "ratio.ops.better_buy",
-    "label": "Compare unit prices to find the better buy",
+    "label": "Comparar preços unitários para encontrar a melhor compra",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -766,7 +766,7 @@
   },
   {
     "id": "prealg.expr.translate",
-    "label": "Translate words into algebraic expressions",
+    "label": "Traduzir palavras em expressões algébricas",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "expression",
@@ -781,7 +781,7 @@
   },
   {
     "id": "prealg.expr.formula",
-    "label": "Evaluate a formula",
+    "label": "Calcular o valor de uma fórmula",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -796,7 +796,7 @@
   },
   {
     "id": "prealg.ineq.word",
-    "label": "Write and solve inequality word problems",
+    "label": "Escrever e resolver problemas com inequações",
     "domain": "prealgebra",
     "subdomain": "prealgebra.inequalities",
     "grading_type": "numeric",
@@ -811,7 +811,7 @@
   },
   {
     "id": "prealg.ineq.graph",
-    "label": "Graph an inequality on a number line",
+    "label": "Representar uma inequação na reta numérica",
     "domain": "prealgebra",
     "subdomain": "prealgebra.inequalities",
     "grading_type": "numeric",
@@ -826,7 +826,7 @@
   },
   {
     "id": "prealg.measure.convert",
-    "label": "Convert customary units",
+    "label": "Converter unidades usuais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.measurement",
     "grading_type": "numeric",
@@ -841,7 +841,7 @@
   },
   {
     "id": "prealg.measure.metric",
-    "label": "Convert metric units",
+    "label": "Converter unidades métricas",
     "domain": "prealgebra",
     "subdomain": "prealgebra.measurement",
     "grading_type": "numeric",
@@ -856,7 +856,7 @@
   },
   {
     "id": "prealg.measure.temperature",
-    "label": "Convert between Celsius and Fahrenheit",
+    "label": "Converter entre Celsius e Fahrenheit",
     "domain": "prealgebra",
     "subdomain": "prealgebra.measurement",
     "grading_type": "numeric",
@@ -872,7 +872,7 @@
   },
   {
     "id": "prealg.ineq.negative",
-    "label": "Solving inequalities with negative coefficients",
+    "label": "Resolver inequações com coeficientes negativos",
     "domain": "prealgebra",
     "subdomain": "prealgebra.inequalities",
     "grading_type": "numeric",
@@ -896,7 +896,7 @@
   },
   {
     "id": "prealg.eq.fractions",
-    "label": "Equations with fractional coefficients",
+    "label": "Equações com coeficientes fracionários",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -920,7 +920,7 @@
   },
   {
     "id": "ratio.ops.proportional_graph",
-    "label": "Graphs of proportional relationships",
+    "label": "Gráficos de relações proporcionais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -944,7 +944,7 @@
   },
   {
     "id": "prealg.func.table",
-    "label": "Function tables",
+    "label": "Tabelas de funções",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -968,7 +968,7 @@
   },
   {
     "id": "prealg.graph.interpret",
-    "label": "Reading graphs of relationships",
+    "label": "Leitura de gráficos de relações",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -992,7 +992,7 @@
   },
   {
     "id": "prealg.real.order_rational",
-    "label": "Ordering rational numbers",
+    "label": "Ordenar números racionais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1016,7 +1016,7 @@
   },
   {
     "id": "dec.basics.place_value",
-    "label": "Decimal place value",
+    "label": "Valor posicional dos decimais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -1040,7 +1040,7 @@
   },
   {
     "id": "dec.ops.powers_ten",
-    "label": "Multiplying and dividing decimals by powers of ten",
+    "label": "Multiplicar e dividir decimais por potências de dez",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -1064,7 +1064,7 @@
   },
   {
     "id": "prealg.measure.dimensional",
-    "label": "Dimensional analysis",
+    "label": "Análise dimensional",
     "domain": "prealgebra",
     "subdomain": "prealgebra.measurement",
     "grading_type": "numeric",
@@ -1088,7 +1088,7 @@
   },
   {
     "id": "ratio.ops.table",
-    "label": "Ratio tables",
+    "label": "Tabelas de razão",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -1112,7 +1112,7 @@
   },
   {
     "id": "prealg.expr.simplify",
-    "label": "Simplifying algebraic expressions",
+    "label": "Simplificar expressões algébricas",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1142,7 +1142,7 @@
       "avg_time_seconds": 15.0
     },
     "id": "prealg.ratio.three_term",
-    "label": "Three-term ratios",
+    "label": "Razões de três termos",
     "subdomain": "prealgebra.ratios",
     "prerequisites": [
       "ratio.basics.concept"
@@ -1156,7 +1156,7 @@
       "avg_time_seconds": 15.0
     },
     "id": "prealg.ratio.part_whole",
-    "label": "Part-to-whole ratios",
+    "label": "Razões parte-todo",
     "subdomain": "prealgebra.ratios",
     "prerequisites": [
       "ratio.basics.concept"
@@ -1170,7 +1170,7 @@
       "avg_time_seconds": 18.0
     },
     "id": "pct.ops.original",
-    "label": "Finding the original amount",
+    "label": "Encontrar o valor original",
     "subdomain": "prealgebra.percentages",
     "prerequisites": [
       "pct.ops.change"
@@ -1184,7 +1184,7 @@
       "avg_time_seconds": 20.0
     },
     "id": "prealg.eq.literal",
-    "label": "Solving a formula for a variable",
+    "label": "Resolver uma fórmula para uma variável",
     "subdomain": "prealgebra.equations",
     "prerequisites": [
       "prealg.eq.two_step",
@@ -1193,7 +1193,7 @@
   },
   {
     "id": "prealg.ratio.tape",
-    "label": "Tape diagrams for ratios",
+    "label": "Diagramas de barras para razões",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -1207,7 +1207,7 @@
   },
   {
     "id": "prealg.ratio.constant",
-    "label": "The constant of proportionality",
+    "label": "A constante de proporcionalidade",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -1221,7 +1221,7 @@
   },
   {
     "id": "pct.ops.percent_points",
-    "label": "Percentage points",
+    "label": "Pontos percentuais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -1235,7 +1235,7 @@
   },
   {
     "id": "pct.ops.successive",
-    "label": "Successive percentage changes",
+    "label": "Variações percentuais sucessivas",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "pct.ops.reverse",
-    "label": "Reverse percentages",
+    "label": "Porcentagens inversas",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -1263,7 +1263,7 @@
   },
   {
     "id": "dec.ops.div_decimal",
-    "label": "Dividing by a decimal",
+    "label": "Dividir por um decimal",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -1277,7 +1277,7 @@
   },
   {
     "id": "dec.ops.estimate",
-    "label": "Estimating with decimals",
+    "label": "Estimar com decimais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -1291,7 +1291,7 @@
   },
   {
     "id": "dec.basics.expanded",
-    "label": "Expanded form of decimals",
+    "label": "Forma expandida dos decimais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -1305,7 +1305,7 @@
   },
   {
     "id": "prealg.expr.two_variables",
-    "label": "Evaluating expressions with two variables",
+    "label": "Calcular o valor de expressões com duas variáveis",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1319,7 +1319,7 @@
   },
   {
     "id": "prealg.expr.coefficient",
-    "label": "Coefficients and constant terms",
+    "label": "Coeficientes e termos constantes",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1333,7 +1333,7 @@
   },
   {
     "id": "prealg.expr.distribute_simplify",
-    "label": "Distributing and simplifying",
+    "label": "Aplicar a distributiva e simplificar",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1347,7 +1347,7 @@
   },
   {
     "id": "prealg.eq.check",
-    "label": "Checking a solution",
+    "label": "Verificar uma solução",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -1361,7 +1361,7 @@
   },
   {
     "id": "prealg.measure.time",
-    "label": "Converting units of time",
+    "label": "Converter unidades de tempo",
     "domain": "prealgebra",
     "subdomain": "prealgebra.measurement",
     "grading_type": "numeric",
@@ -1375,7 +1375,7 @@
   },
   {
     "id": "prealg.measure.precision",
-    "label": "Precision and significant digits",
+    "label": "Precisão e algarismos significativos",
     "domain": "prealgebra",
     "subdomain": "prealgebra.measurement",
     "grading_type": "numeric",
@@ -1389,7 +1389,7 @@
   },
   {
     "id": "dec.basics.number_line",
-    "label": "Decimals on a number line",
+    "label": "Decimais na reta numérica",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -1403,7 +1403,7 @@
   },
   {
     "id": "dec.ops.compare_order",
-    "label": "Ordering decimals",
+    "label": "Ordenar decimais",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -1417,7 +1417,7 @@
   },
   {
     "id": "dec.convert.repeating",
-    "label": "Repeating decimals as fractions",
+    "label": "Dízimas periódicas como frações",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -1431,7 +1431,7 @@
   },
   {
     "id": "dec.ops.word_multi_step",
-    "label": "Multi-step decimal word problems",
+    "label": "Problemas com decimais em várias etapas",
     "domain": "prealgebra",
     "subdomain": "prealgebra.decimals",
     "grading_type": "numeric",
@@ -1446,7 +1446,7 @@
   },
   {
     "id": "pct.basics.benchmarks",
-    "label": "Benchmark percentages",
+    "label": "Porcentagens de referência",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -1460,7 +1460,7 @@
   },
   {
     "id": "pct.ops.depreciation",
-    "label": "Depreciation as a percent decrease",
+    "label": "Depreciação como redução percentual",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -1474,7 +1474,7 @@
   },
   {
     "id": "pct.ops.concentration",
-    "label": "Percentage concentration of a mixture",
+    "label": "Concentração percentual de uma mistura",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -1488,7 +1488,7 @@
   },
   {
     "id": "pct.ops.tip_split",
-    "label": "Splitting a bill that includes a tip",
+    "label": "Dividir uma conta que inclui gorjeta",
     "domain": "prealgebra",
     "subdomain": "prealgebra.percentages",
     "grading_type": "numeric",
@@ -1502,7 +1502,7 @@
   },
   {
     "id": "ratio.ops.similar_figures",
-    "label": "Ratios in similar figures",
+    "label": "Razões em figuras semelhantes",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -1516,7 +1516,7 @@
   },
   {
     "id": "ratio.ops.recipe",
-    "label": "Scaling a recipe with ratios",
+    "label": "Ajustar uma receita com razões",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -1530,7 +1530,7 @@
   },
   {
     "id": "ratio.ops.mixture",
-    "label": "Mixing paint in a given ratio",
+    "label": "Misturar tinta em uma razão dada",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -1544,7 +1544,7 @@
   },
   {
     "id": "ratio.ops.speed",
-    "label": "Speed as a unit rate",
+    "label": "Velocidade como taxa unitária",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -1558,7 +1558,7 @@
   },
   {
     "id": "ratio.ops.density",
-    "label": "Density as a rate",
+    "label": "Densidade como taxa",
     "domain": "prealgebra",
     "subdomain": "prealgebra.ratios",
     "grading_type": "numeric",
@@ -1572,7 +1572,7 @@
   },
   {
     "id": "prealg.expr.substitute_negative",
-    "label": "Evaluating expressions at negative values",
+    "label": "Calcular o valor de expressões em valores negativos",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1586,7 +1586,7 @@
   },
   {
     "id": "prealg.expr.factor_common",
-    "label": "Factoring out a common factor",
+    "label": "Colocar um fator comum em evidência",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1600,7 +1600,7 @@
   },
   {
     "id": "prealg.var.independent_dependent",
-    "label": "Independent and dependent variables",
+    "label": "Variáveis independente e dependente",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1614,7 +1614,7 @@
   },
   {
     "id": "prealg.func.notation",
-    "label": "Function notation",
+    "label": "Notação de função",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1628,7 +1628,7 @@
   },
   {
     "id": "prealg.func.rule",
-    "label": "Writing a function rule from a table",
+    "label": "Escrever a lei de uma função a partir de uma tabela",
     "domain": "prealgebra",
     "subdomain": "prealgebra.variables",
     "grading_type": "numeric",
@@ -1642,7 +1642,7 @@
   },
   {
     "id": "prealg.eq.variables_both_sides",
-    "label": "Equations with variables on both sides",
+    "label": "Equações com variáveis em ambos os lados",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -1656,7 +1656,7 @@
   },
   {
     "id": "prealg.eq.distribute",
-    "label": "Equations that need distributing first",
+    "label": "Equações que precisam da distributiva primeiro",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -1671,7 +1671,7 @@
   },
   {
     "id": "prealg.eq.proportion",
-    "label": "Solving equations that are proportions",
+    "label": "Resolver equações que são proporções",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -1686,7 +1686,7 @@
   },
   {
     "id": "prealg.eq.no_solution",
-    "label": "Equations with no solution or infinitely many solutions",
+    "label": "Equações sem solução ou com infinitas soluções",
     "domain": "prealgebra",
     "subdomain": "prealgebra.equations",
     "grading_type": "numeric",
@@ -1700,7 +1700,7 @@
   },
   {
     "id": "prealg.ineq.compound",
-    "label": "Compound inequalities in one variable",
+    "label": "Inequações compostas em uma variável",
     "domain": "prealgebra",
     "subdomain": "prealgebra.inequalities",
     "grading_type": "numeric",
@@ -1714,7 +1714,7 @@
   },
   {
     "id": "prealg.ineq.absolute",
-    "label": "Absolute value inequalities",
+    "label": "Inequações com valor absoluto",
     "domain": "prealgebra",
     "subdomain": "prealgebra.inequalities",
     "grading_type": "numeric",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "prealg.ineq.check",
-    "label": "Checking a solution to an inequality",
+    "label": "Verificar uma solução de uma inequação",
     "domain": "prealgebra",
     "subdomain": "prealgebra.inequalities",
     "grading_type": "numeric",
@@ -1743,7 +1743,7 @@
   },
   {
     "id": "prealg.measure.capacity",
-    "label": "Converting units of capacity",
+    "label": "Converter unidades de capacidade",
     "domain": "prealgebra",
     "subdomain": "prealgebra.measurement",
     "grading_type": "numeric",
@@ -1757,7 +1757,7 @@
   },
   {
     "id": "prealg.measure.weight",
-    "label": "Converting units of weight and mass",
+    "label": "Converter unidades de peso e massa",
     "domain": "prealgebra",
     "subdomain": "prealgebra.measurement",
     "grading_type": "numeric",
@@ -1771,7 +1771,7 @@
   },
   {
     "id": "prealg.measure.area_units",
-    "label": "Converting square units",
+    "label": "Converter unidades de área",
     "domain": "prealgebra",
     "subdomain": "prealgebra.measurement",
     "grading_type": "numeric",
@@ -1786,7 +1786,7 @@
   },
   {
     "id": "prealg.exp.powers_of_ten",
-    "label": "Powers of ten and their exponents",
+    "label": "Potências de dez e seus expoentes",
     "domain": "prealgebra",
     "subdomain": "prealgebra.exponents",
     "grading_type": "numeric",
@@ -1801,7 +1801,7 @@
   },
   {
     "id": "prealg.exp.expanded_form",
-    "label": "Writing a power in expanded form",
+    "label": "Escrever uma potência na forma expandida",
     "domain": "prealgebra",
     "subdomain": "prealgebra.exponents",
     "grading_type": "numeric",
@@ -1815,7 +1815,7 @@
   },
   {
     "id": "arith.neg.subtract",
-    "label": "Subtracting negative numbers",
+    "label": "Subtrair números negativos",
     "domain": "prealgebra",
     "subdomain": "prealgebra.negatives",
     "grading_type": "numeric",

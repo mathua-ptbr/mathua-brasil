@@ -1,7 +1,7 @@
 [
   {
     "id": "linalg.vector.concept",
-    "label": "Vectors: magnitude and direction",
+    "label": "Vetores: magnitude e direção",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -16,7 +16,7 @@
   },
   {
     "id": "linalg.vector.add",
-    "label": "Vector addition and scalar multiplication",
+    "label": "Adição de vetores e multiplicação por escalar",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "tuple",
@@ -30,7 +30,7 @@
   },
   {
     "id": "linalg.vector.dot",
-    "label": "Dot product of two vectors",
+    "label": "Produto escalar de dois vetores",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -45,7 +45,7 @@
   },
   {
     "id": "linalg.matrix.concept",
-    "label": "Matrices: rows, columns, and entries",
+    "label": "Matrizes: linhas, colunas e entradas",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -59,7 +59,7 @@
   },
   {
     "id": "linalg.matrix.add",
-    "label": "Matrix addition and scalar multiplication",
+    "label": "Adição de matrizes e multiplicação por escalar",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -73,7 +73,7 @@
   },
   {
     "id": "linalg.matrix.mult",
-    "label": "Matrix multiplication",
+    "label": "Multiplicação de matrizes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -88,7 +88,7 @@
   },
   {
     "id": "linalg.matrix.identity",
-    "label": "Identity matrix and matrix inverses",
+    "label": "Matriz identidade e inversas de matrizes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -102,7 +102,7 @@
   },
   {
     "id": "linalg.det.2x2",
-    "label": "Determinant of a 2x2 matrix",
+    "label": "Determinante de uma matriz 2x2",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.determinants",
     "grading_type": "numeric",
@@ -116,7 +116,7 @@
   },
   {
     "id": "linalg.det.3x3",
-    "label": "Determinant of a 3x3 matrix",
+    "label": "Determinante de uma matriz 3x3",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.determinants",
     "grading_type": "numeric",
@@ -130,7 +130,7 @@
   },
   {
     "id": "linalg.systems.matrix",
-    "label": "Solving systems with matrices",
+    "label": "Resolução de sistemas com matrizes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.systems",
     "grading_type": "tuple",
@@ -145,7 +145,7 @@
   },
   {
     "id": "linalg.sys.cramer",
-    "label": "Cramer's rule",
+    "label": "Regra de Cramer",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.systems",
     "grading_type": "numeric",
@@ -160,7 +160,7 @@
   },
   {
     "id": "linalg.eigen.concept",
-    "label": "Eigenvalues and eigenvectors concept",
+    "label": "Conceito de autovalores e autovetores",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -175,7 +175,7 @@
   },
   {
     "id": "linalg.eigen.compute",
-    "label": "Compute eigenvalues of a 2x2 matrix",
+    "label": "Cálculo de autovalores de uma matriz 2x2",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -189,7 +189,7 @@
   },
   {
     "id": "linalg.lintrans.concept",
-    "label": "Linear transformations",
+    "label": "Transformações lineares",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.transformations",
     "grading_type": "tuple",
@@ -204,7 +204,7 @@
   },
   {
     "id": "linalg.vec.span",
-    "label": "Span and linear independence",
+    "label": "Gerador e independência linear",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -219,7 +219,7 @@
   },
   {
     "id": "linalg.subspace",
-    "label": "Subspaces",
+    "label": "Subespaços",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -234,7 +234,7 @@
   },
   {
     "id": "linalg.vec.basis",
-    "label": "Basis and dimension",
+    "label": "Base e dimensão",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -248,7 +248,7 @@
   },
   {
     "id": "linalg.matrix.rank",
-    "label": "Rank of a matrix",
+    "label": "Posto de uma matriz",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -262,7 +262,7 @@
   },
   {
     "id": "linalg.eigen.diagonalization",
-    "label": "Matrix diagonalization",
+    "label": "Diagonalização de matrizes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -276,7 +276,7 @@
   },
   {
     "id": "linalg.vector.parametric",
-    "label": "Vector and parametric equations of a line",
+    "label": "Equações vetorial e paramétricas de uma reta",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "tuple",
@@ -290,7 +290,7 @@
   },
   {
     "id": "linalg.vector.cosine_similarity",
-    "label": "Cosine similarity between vectors",
+    "label": "Similaridade de cosseno entre vetores",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -304,7 +304,7 @@
   },
   {
     "id": "linalg.inner_product",
-    "label": "Inner products and orthogonality",
+    "label": "Produtos internos e ortogonalidade",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.inner_product",
     "grading_type": "numeric",
@@ -319,7 +319,7 @@
   },
   {
     "id": "linalg.decomp.lu",
-    "label": "LU decomposition",
+    "label": "Decomposição LU",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.decompositions",
     "grading_type": "numeric",
@@ -334,7 +334,7 @@
   },
   {
     "id": "linalg.decomp.qr",
-    "label": "QR decomposition",
+    "label": "Decomposição QR",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.decompositions",
     "grading_type": "numeric",
@@ -351,7 +351,7 @@
   },
   {
     "id": "linalg.decomp.svd",
-    "label": "Singular value decomposition",
+    "label": "Decomposição em valores singulares",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.decompositions",
     "grading_type": "numeric",
@@ -366,7 +366,7 @@
   },
   {
     "id": "linalg.decomp.jordan",
-    "label": "Jordan normal form",
+    "label": "Forma normal de Jordan",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.decompositions",
     "grading_type": "numeric",
@@ -381,7 +381,7 @@
   },
   {
     "id": "linalg.independence.count",
-    "label": "Linear independence",
+    "label": "Independência linear",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -395,7 +395,7 @@
   },
   {
     "id": "linalg.rank.nullity",
-    "label": "The rank-nullity theorem",
+    "label": "O teorema do posto e da nulidade",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -409,7 +409,7 @@
   },
   {
     "id": "linalg.matrix.inverse_2x2",
-    "label": "The inverse of a two-by-two matrix",
+    "label": "A inversa de uma matriz dois por dois",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -423,7 +423,7 @@
   },
   {
     "id": "linalg.eigen.trace",
-    "label": "The trace as a sum of eigenvalues",
+    "label": "O traço como soma dos autovalores",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -437,7 +437,7 @@
   },
   {
     "id": "linalg.eigen.det_product",
-    "label": "The determinant as a product of eigenvalues",
+    "label": "O determinante como produto dos autovalores",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -452,7 +452,7 @@
   },
   {
     "id": "linalg.orth.projection_coeff",
-    "label": "Projection onto a vector",
+    "label": "Projeção sobre um vetor",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.inner_product",
     "grading_type": "numeric",
@@ -466,7 +466,7 @@
   },
   {
     "id": "linalg.vec.norm_squared",
-    "label": "The norm of a vector",
+    "label": "A norma de um vetor",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -480,7 +480,7 @@
   },
   {
     "id": "linalg.transform.det_scale",
-    "label": "Rotation-scaling matrices",
+    "label": "Matrizes de rotação e escala",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.transformations",
     "grading_type": "numeric",
@@ -495,7 +495,7 @@
   },
   {
     "id": "linalg.space.axioms",
-    "label": "Vector spaces and their axioms",
+    "label": "Espaços vetoriais e seus axiomas",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -509,7 +509,7 @@
   },
   {
     "id": "linalg.transform.kernel",
-    "label": "Kernel and image of a linear map",
+    "label": "Núcleo e imagem de uma transformação linear",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.transformations",
     "grading_type": "numeric",
@@ -524,7 +524,7 @@
   },
   {
     "id": "linalg.transform.invertible",
-    "label": "Injective, surjective and invertible maps",
+    "label": "Transformações injetoras, sobrejetoras e invertíveis",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.transformations",
     "grading_type": "numeric",
@@ -539,7 +539,7 @@
   },
   {
     "id": "linalg.basis.change",
-    "label": "Coordinates and change of basis",
+    "label": "Coordenadas e mudança de base",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -554,7 +554,7 @@
   },
   {
     "id": "linalg.orth.complement",
-    "label": "Orthogonal complements",
+    "label": "Complementos ortogonais",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.inner_product",
     "grading_type": "numeric",
@@ -569,7 +569,7 @@
   },
   {
     "id": "linalg.orth.projection_matrix",
-    "label": "Projection onto a subspace",
+    "label": "Projeção sobre um subespaço",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.inner_product",
     "grading_type": "numeric",
@@ -584,7 +584,7 @@
   },
   {
     "id": "linalg.symmetric.spectral",
-    "label": "The spectral theorem for symmetric matrices",
+    "label": "O teorema espectral para matrizes simétricas",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -599,7 +599,7 @@
   },
   {
     "id": "linalg.quadratic.definite",
-    "label": "Quadratic forms and definiteness",
+    "label": "Formas quadráticas e definição de sinal",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -614,7 +614,7 @@
   },
   {
     "id": "linalg.vector.cross",
-    "label": "The cross product",
+    "label": "O produto vetorial",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "tuple",
@@ -628,7 +628,7 @@
   },
   {
     "id": "linalg.matrix.condition",
-    "label": "The condition number",
+    "label": "O número de condição",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.decompositions",
     "grading_type": "numeric",
@@ -643,7 +643,7 @@
   },
   {
     "id": "linalg.eigen.cayley_hamilton",
-    "label": "The Cayley-Hamilton theorem",
+    "label": "O teorema de Cayley-Hamilton",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -658,7 +658,7 @@
   },
   {
     "id": "linalg.systems.row_reduction",
-    "label": "Row reduction and echelon forms",
+    "label": "Escalonamento e formas escalonadas",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.systems",
     "grading_type": "numeric",
@@ -673,7 +673,7 @@
   },
   {
     "id": "linalg.matrix.fundamental_subspaces",
-    "label": "The four fundamental subspaces",
+    "label": "Os quatro subespaços fundamentais",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -689,7 +689,7 @@
   },
   {
     "id": "linalg.orth.gram_schmidt",
-    "label": "The Gram-Schmidt process",
+    "label": "O processo de Gram-Schmidt",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.inner_product",
     "grading_type": "numeric",
@@ -705,7 +705,7 @@
   },
   {
     "id": "linalg.transform.matrix",
-    "label": "The matrix of a linear transformation",
+    "label": "A matriz de uma transformação linear",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.transformations",
     "grading_type": "numeric",
@@ -721,7 +721,7 @@
   },
   {
     "id": "linalg.eigen.eigenspace",
-    "label": "Eigenspaces and algebraic multiplicity",
+    "label": "Autoespaços e multiplicidade algébrica",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -737,7 +737,7 @@
   },
   {
     "id": "linalg.systems.homogeneous",
-    "label": "Homogeneous linear systems",
+    "label": "Sistemas lineares homogêneos",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.systems",
     "grading_type": "numeric",
@@ -752,7 +752,7 @@
   },
   {
     "id": "linalg.apps.leontief",
-    "label": "Leontief input-output models",
+    "label": "Modelos de insumo-produto de Leontief",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.systems",
     "grading_type": "numeric",
@@ -767,7 +767,7 @@
   },
   {
     "id": "linalg.matrix.transpose",
-    "label": "The transpose of a matrix",
+    "label": "A transposta de uma matriz",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -781,7 +781,7 @@
   },
   {
     "id": "linalg.det.properties",
-    "label": "Properties of determinants",
+    "label": "Propriedades dos determinantes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.determinants",
     "grading_type": "numeric",
@@ -796,7 +796,7 @@
   },
   {
     "id": "linalg.invertible.theorem",
-    "label": "The invertible matrix theorem",
+    "label": "O teorema da matriz invertível",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -811,7 +811,7 @@
   },
   {
     "id": "linalg.eigen.similar",
-    "label": "Similar matrices",
+    "label": "Matrizes semelhantes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -826,7 +826,7 @@
   },
   {
     "id": "linalg.eigen.complex",
-    "label": "Complex eigenvalues",
+    "label": "Autovalores complexos",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.eigenvalues",
     "grading_type": "numeric",
@@ -841,7 +841,7 @@
   },
   {
     "id": "linalg.vector.plane",
-    "label": "Equations of a plane",
+    "label": "Equações de um plano",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.vectors",
     "grading_type": "numeric",
@@ -856,7 +856,7 @@
   },
   {
     "id": "linalg.orth.least_squares",
-    "label": "Least-squares solutions",
+    "label": "Soluções de mínimos quadrados",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.inner_product",
     "grading_type": "numeric",
@@ -871,7 +871,7 @@
   },
   {
     "id": "linalg.matrix.powers",
-    "label": "Matrix powers",
+    "label": "Potências de matrizes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -885,7 +885,7 @@
   },
   {
     "id": "linalg.matrix.nilpotent",
-    "label": "Nilpotent matrices",
+    "label": "Matrizes nilpotentes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -899,7 +899,7 @@
   },
   {
     "id": "linalg.matrix.idempotent",
-    "label": "Idempotent matrices",
+    "label": "Matrizes idempotentes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -913,7 +913,7 @@
   },
   {
     "id": "linalg.matrix.elementary",
-    "label": "Elementary matrices",
+    "label": "Matrizes elementares",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -927,7 +927,7 @@
   },
   {
     "id": "linalg.matrix.block",
-    "label": "Block matrices",
+    "label": "Matrizes em blocos",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -941,7 +941,7 @@
   },
   {
     "id": "linalg.matrix.permutation",
-    "label": "Permutation matrices",
+    "label": "Matrizes de permutação",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -956,7 +956,7 @@
   },
   {
     "id": "linalg.matrix.norm",
-    "label": "Matrix norms",
+    "label": "Normas de matrizes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -970,7 +970,7 @@
   },
   {
     "id": "linalg.decomp.pseudoinverse",
-    "label": "Moore-Penrose pseudoinverse",
+    "label": "Pseudoinversa de Moore-Penrose",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.decompositions",
     "grading_type": "numeric",
@@ -984,7 +984,7 @@
   },
   {
     "id": "linalg.decomp.cholesky",
-    "label": "Cholesky decomposition",
+    "label": "Decomposição de Cholesky",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.decompositions",
     "grading_type": "numeric",
@@ -998,7 +998,7 @@
   },
   {
     "id": "linalg.matrix.schur_complement",
-    "label": "Schur complements",
+    "label": "Complementos de Schur",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1012,7 +1012,7 @@
   },
   {
     "id": "linalg.matrix.trace_identities",
-    "label": "Trace identities",
+    "label": "Identidades do traço",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1026,7 +1026,7 @@
   },
   {
     "id": "linalg.matrix.rank_factorization",
-    "label": "Rank factorization",
+    "label": "Fatoração de posto",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1040,7 +1040,7 @@
   },
   {
     "id": "linalg.matrix.outer_product",
-    "label": "Outer products",
+    "label": "Produtos externos",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1054,7 +1054,7 @@
   },
   {
     "id": "linalg.matrix.hadamard",
-    "label": "Hadamard products",
+    "label": "Produtos de Hadamard",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1068,7 +1068,7 @@
   },
   {
     "id": "linalg.matrix.kronecker",
-    "label": "Kronecker products",
+    "label": "Produtos de Kronecker",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1082,7 +1082,7 @@
   },
   {
     "id": "linalg.matrix.vandermonde",
-    "label": "Vandermonde matrices",
+    "label": "Matrizes de Vandermonde",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1096,7 +1096,7 @@
   },
   {
     "id": "linalg.matrix.companion",
-    "label": "Companion matrices",
+    "label": "Matrizes companheiras",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1110,7 +1110,7 @@
   },
   {
     "id": "linalg.matrix.circulant",
-    "label": "Circulant matrices",
+    "label": "Matrizes circulantes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1124,7 +1124,7 @@
   },
   {
     "id": "linalg.transform.householder",
-    "label": "Householder reflections",
+    "label": "Reflexões de Householder",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.transformations",
     "grading_type": "numeric",
@@ -1138,7 +1138,7 @@
   },
   {
     "id": "linalg.transform.givens",
-    "label": "Givens rotations",
+    "label": "Rotações de Givens",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.transformations",
     "grading_type": "numeric",
@@ -1152,7 +1152,7 @@
   },
   {
     "id": "linalg.matrix.determinant_lemma",
-    "label": "The matrix determinant lemma",
+    "label": "O lema do determinante matricial",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.matrices",
     "grading_type": "numeric",
@@ -1166,7 +1166,7 @@
   },
   {
     "id": "linalg.ml.tensor_space",
-    "label": "Tensor products of vector spaces",
+    "label": "Produtos tensoriais de espaços vetoriais",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1185,7 +1185,7 @@
   },
   {
     "id": "linalg.ml.symmetric_square",
-    "label": "Symmetric squares",
+    "label": "Quadrados simétricos",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1204,7 +1204,7 @@
   },
   {
     "id": "linalg.ml.exterior_square",
-    "label": "Exterior squares",
+    "label": "Quadrados exteriores",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1223,7 +1223,7 @@
   },
   {
     "id": "linalg.ml.wedge",
-    "label": "Wedge products of vectors",
+    "label": "Produtos wedge de vetores",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1242,7 +1242,7 @@
   },
   {
     "id": "linalg.ml.alternating",
-    "label": "Alternating multilinear forms",
+    "label": "Formas multilineares alternadas",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1261,7 +1261,7 @@
   },
   {
     "id": "linalg.ml.pfaffian",
-    "label": "The Pfaffian",
+    "label": "O pfaffiano",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1280,7 +1280,7 @@
   },
   {
     "id": "linalg.ml.bilinear_rank",
-    "label": "Rank of a bilinear form",
+    "label": "Posto de uma forma bilinear",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1299,7 +1299,7 @@
   },
   {
     "id": "linalg.ml.quadratic_rank",
-    "label": "Rank of a quadratic form",
+    "label": "Posto de uma forma quadrática",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1318,7 +1318,7 @@
   },
   {
     "id": "linalg.ml.inertia",
-    "label": "Sylvester's law of inertia",
+    "label": "Lei de inércia de Sylvester",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1337,7 +1337,7 @@
   },
   {
     "id": "linalg.ml.polarization",
-    "label": "The polarization identity",
+    "label": "A identidade de polarização",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.multilinear",
     "grading_type": "numeric",
@@ -1356,7 +1356,7 @@
   },
   {
     "id": "linalg.func.dual",
-    "label": "The dual space",
+    "label": "O espaço dual",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1375,7 +1375,7 @@
   },
   {
     "id": "linalg.func.annihilator",
-    "label": "Annihilators",
+    "label": "Anuladores",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1394,7 +1394,7 @@
   },
   {
     "id": "linalg.func.quotient",
-    "label": "Quotient spaces",
+    "label": "Espaços quocientes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1413,7 +1413,7 @@
   },
   {
     "id": "linalg.func.exact",
-    "label": "Exact sequences of maps",
+    "label": "Sequências exatas de aplicações",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1432,7 +1432,7 @@
   },
   {
     "id": "linalg.func.adjoint",
-    "label": "Adjoint maps",
+    "label": "Aplicações adjuntas",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1451,7 +1451,7 @@
   },
   {
     "id": "linalg.func.riesz",
-    "label": "Riesz representation for inner products",
+    "label": "Representação de Riesz para produtos internos",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1471,7 +1471,7 @@
   },
   {
     "id": "linalg.func.invariant",
-    "label": "Invariant subspaces",
+    "label": "Subespaços invariantes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1490,7 +1490,7 @@
   },
   {
     "id": "linalg.func.cyclic",
-    "label": "Cyclic subspaces",
+    "label": "Subespaços cíclicos",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1509,7 +1509,7 @@
   },
   {
     "id": "linalg.func.minimal_polynomial",
-    "label": "The minimal polynomial",
+    "label": "O polinômio minimal",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1528,7 +1528,7 @@
   },
   {
     "id": "linalg.func.direct_sum",
-    "label": "Direct sums",
+    "label": "Somas diretas",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.functional",
     "grading_type": "numeric",
@@ -1547,7 +1547,7 @@
   },
   {
     "id": "linalg.itr.jacobi",
-    "label": "Jacobi splitting",
+    "label": "Decomposição de Jacobi",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.iterative",
     "grading_type": "numeric",
@@ -1566,7 +1566,7 @@
   },
   {
     "id": "linalg.itr.gauss_seidel",
-    "label": "Gauss-Seidel splitting",
+    "label": "Decomposição de Gauss-Seidel",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.iterative",
     "grading_type": "numeric",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "linalg.itr.sor",
-    "label": "Over-relaxation parameters",
+    "label": "Parâmetros de sobre-relaxação",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.iterative",
     "grading_type": "numeric",
@@ -1604,7 +1604,7 @@
   },
   {
     "id": "linalg.itr.residual",
-    "label": "Residuals of iterative solvers",
+    "label": "Resíduos de solvers iterativos",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.iterative",
     "grading_type": "numeric",
@@ -1623,7 +1623,7 @@
   },
   {
     "id": "linalg.itr.convergence",
-    "label": "Convergence rates",
+    "label": "Taxas de convergência",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.iterative",
     "grading_type": "numeric",
@@ -1642,7 +1642,7 @@
   },
   {
     "id": "linalg.itr.krylov",
-    "label": "Krylov subspaces",
+    "label": "Subespaços de Krylov",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.iterative",
     "grading_type": "numeric",
@@ -1661,7 +1661,7 @@
   },
   {
     "id": "linalg.itr.arnoldi",
-    "label": "Arnoldi basis construction",
+    "label": "Construção da base de Arnoldi",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.iterative",
     "grading_type": "numeric",
@@ -1699,7 +1699,7 @@
   },
   {
     "id": "linalg.itr.cg",
-    "label": "Conjugate gradients",
+    "label": "Gradientes conjugados",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.iterative",
     "grading_type": "numeric",
@@ -1719,7 +1719,7 @@
   },
   {
     "id": "linalg.itr.preconditioner",
-    "label": "Preconditioned iterations",
+    "label": "Iterações pré-condicionadas",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.iterative",
     "grading_type": "numeric",
@@ -1738,7 +1738,7 @@
   },
   {
     "id": "linalg.stab.forward_error",
-    "label": "Forward error",
+    "label": "Erro direto",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",
@@ -1757,7 +1757,7 @@
   },
   {
     "id": "linalg.stab.backward_error",
-    "label": "Backward error",
+    "label": "Erro reverso",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",
@@ -1776,7 +1776,7 @@
   },
   {
     "id": "linalg.stab.machine_epsilon",
-    "label": "Machine epsilon",
+    "label": "Épsilon de máquina",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",
@@ -1795,7 +1795,7 @@
   },
   {
     "id": "linalg.stab.growth",
-    "label": "Growth factors",
+    "label": "Fatores de crescimento",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",
@@ -1814,7 +1814,7 @@
   },
   {
     "id": "linalg.stab.pivoting",
-    "label": "Pivoting strategies",
+    "label": "Estratégias de pivoteamento",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",
@@ -1833,7 +1833,7 @@
   },
   {
     "id": "linalg.stab.condition_error",
-    "label": "Conditioning of errors",
+    "label": "Condicionamento de erros",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",
@@ -1852,7 +1852,7 @@
   },
   {
     "id": "linalg.stab.residual_bound",
-    "label": "Residual bounds",
+    "label": "Limites de resíduo",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",
@@ -1871,7 +1871,7 @@
   },
   {
     "id": "linalg.stab.componentwise",
-    "label": "Componentwise stability",
+    "label": "Estabilidade por componentes",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",
@@ -1890,7 +1890,7 @@
   },
   {
     "id": "linalg.stab.perturbation",
-    "label": "Perturbation theory",
+    "label": "Teoria de perturbação",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",
@@ -1909,7 +1909,7 @@
   },
   {
     "id": "linalg.stab.rank_revealing",
-    "label": "Rank-revealing factorisations",
+    "label": "Fatorações reveladoras de posto",
     "domain": "linear_algebra",
     "subdomain": "linear_algebra.stability",
     "grading_type": "numeric",

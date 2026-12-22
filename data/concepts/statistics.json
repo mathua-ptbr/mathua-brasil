@@ -1,7 +1,7 @@
 [
   {
     "id": "stat.data.read_table",
-    "label": "Read data from tables and charts",
+    "label": "Ler dados em tabelas e gráficos",
     "domain": "statistics",
     "subdomain": "statistics.data_representation",
     "grading_type": "numeric",
@@ -15,7 +15,7 @@
   },
   {
     "id": "stat.data.bar_graph",
-    "label": "Read and create bar graphs",
+    "label": "Ler e construir gráficos de barras",
     "domain": "statistics",
     "subdomain": "statistics.data_representation",
     "grading_type": "numeric",
@@ -29,7 +29,7 @@
   },
   {
     "id": "stat.data.line_plot",
-    "label": "Read and create line plots",
+    "label": "Ler e construir gráficos de pontos",
     "domain": "statistics",
     "subdomain": "statistics.data_representation",
     "grading_type": "numeric",
@@ -43,7 +43,7 @@
   },
   {
     "id": "stat.data.mean",
-    "label": "Calculate the mean",
+    "label": "Calcular a média",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -58,7 +58,7 @@
   },
   {
     "id": "stat.data.median",
-    "label": "Find the median",
+    "label": "Encontrar a mediana",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -72,7 +72,7 @@
   },
   {
     "id": "stat.data.mode",
-    "label": "Find the mode",
+    "label": "Encontrar a moda",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -86,7 +86,7 @@
   },
   {
     "id": "stat.data.range",
-    "label": "Find the range of a data set",
+    "label": "Encontrar a amplitude de um conjunto de dados",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -100,7 +100,7 @@
   },
   {
     "id": "stat.prob.sample_space",
-    "label": "Sample space: list all possible outcomes",
+    "label": "Espaço amostral: listar todos os resultados possíveis",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -114,7 +114,7 @@
   },
   {
     "id": "stat.prob.basic",
-    "label": "Basic probability: P(event) = favourable / total",
+    "label": "Probabilidade básica: P(evento) = casos favoráveis / total",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -129,7 +129,7 @@
   },
   {
     "id": "stat.prob.complement",
-    "label": "Complement of an event",
+    "label": "Complemento de um evento",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -143,7 +143,7 @@
   },
   {
     "id": "stat.prob.compound",
-    "label": "Compound events: and / or",
+    "label": "Eventos compostos: e / ou",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -157,7 +157,7 @@
   },
   {
     "id": "stat.prob.counting",
-    "label": "Fundamental counting principle",
+    "label": "Princípio fundamental da contagem",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -171,7 +171,7 @@
   },
   {
     "id": "stat.adv.geometric_mean",
-    "label": "Geometric mean",
+    "label": "Média geométrica",
     "domain": "statistics",
     "subdomain": "statistics.advanced",
     "grading_type": "symbolic",
@@ -185,7 +185,7 @@
   },
   {
     "id": "stat.adv.harmonic_mean",
-    "label": "Harmonic mean",
+    "label": "Média harmônica",
     "domain": "statistics",
     "subdomain": "statistics.advanced",
     "grading_type": "symbolic",
@@ -199,7 +199,7 @@
   },
   {
     "id": "stat.adv.rms",
-    "label": "Root mean square",
+    "label": "Raiz da média dos quadrados",
     "domain": "statistics",
     "subdomain": "statistics.advanced",
     "grading_type": "symbolic",
@@ -213,7 +213,7 @@
   },
   {
     "id": "stat.adv.variance",
-    "label": "Variance",
+    "label": "Variância",
     "domain": "statistics",
     "subdomain": "statistics.advanced",
     "grading_type": "symbolic",
@@ -227,7 +227,7 @@
   },
   {
     "id": "stat.adv.covariance",
-    "label": "Variance and covariance of random variables",
+    "label": "Variância e covariância de variáveis aleatórias",
     "domain": "statistics",
     "subdomain": "statistics.advanced",
     "grading_type": "numeric",
@@ -241,7 +241,7 @@
   },
   {
     "id": "stat.prob.discrete_rv",
-    "label": "Discrete random variables",
+    "label": "Variáveis aleatórias discretas",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -255,7 +255,7 @@
   },
   {
     "id": "stat.prob.continuous_rv",
-    "label": "Continuous random variables",
+    "label": "Variáveis aleatórias contínuas",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -269,7 +269,7 @@
   },
   {
     "id": "stat.prob.expected_value",
-    "label": "Expected value of a random variable",
+    "label": "Valor esperado de uma variável aleatória",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -283,7 +283,7 @@
   },
   {
     "id": "stat.prob.bayes",
-    "label": "Bayes' theorem",
+    "label": "Teorema de Bayes",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -297,7 +297,7 @@
   },
   {
     "id": "stat.dist.bernoulli",
-    "label": "Bernoulli distribution",
+    "label": "Distribuição de Bernoulli",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -311,7 +311,7 @@
   },
   {
     "id": "stat.dist.binomial",
-    "label": "Binomial distribution",
+    "label": "Distribuição binomial",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -325,7 +325,7 @@
   },
   {
     "id": "stat.dist.geometric",
-    "label": "Geometric distribution",
+    "label": "Distribuição geométrica",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -339,7 +339,7 @@
   },
   {
     "id": "stat.dist.hypergeometric",
-    "label": "Hypergeometric distribution",
+    "label": "Distribuição hipergeométrica",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -353,7 +353,7 @@
   },
   {
     "id": "stat.dist.poisson",
-    "label": "Poisson distribution",
+    "label": "Distribuição de Poisson",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -367,7 +367,7 @@
   },
   {
     "id": "stat.dist.uniform",
-    "label": "Uniform distribution",
+    "label": "Distribuição uniforme",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -381,7 +381,7 @@
   },
   {
     "id": "stat.dist.normal",
-    "label": "Normal (Gaussian) distribution",
+    "label": "Distribuição normal (gaussiana)",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "symbolic",
@@ -395,7 +395,7 @@
   },
   {
     "id": "stat.dist.z_table",
-    "label": "Standard normal distribution and Z-table",
+    "label": "Distribuição normal padrão e tabela Z",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -409,7 +409,7 @@
   },
   {
     "id": "stat.dist.exponential",
-    "label": "Exponential distribution",
+    "label": "Distribuição exponencial",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -423,7 +423,7 @@
   },
   {
     "id": "stat.dist.gamma",
-    "label": "Gamma distribution",
+    "label": "Distribuição gama",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -437,7 +437,7 @@
   },
   {
     "id": "stat.dist.beta",
-    "label": "Beta distribution",
+    "label": "Distribuição beta",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -451,7 +451,7 @@
   },
   {
     "id": "stat.dist.chi_square",
-    "label": "Chi-square distribution",
+    "label": "Distribuição qui-quadrado",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -465,7 +465,7 @@
   },
   {
     "id": "stat.dist.student_t",
-    "label": "Student's t-distribution",
+    "label": "Distribuição t de Student",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -479,7 +479,7 @@
   },
   {
     "id": "stat.infer.sampling",
-    "label": "Sampling distributions",
+    "label": "Distribuições amostrais",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -493,7 +493,7 @@
   },
   {
     "id": "stat.infer.confidence",
-    "label": "Confidence intervals",
+    "label": "Intervalos de confiança",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -507,7 +507,7 @@
   },
   {
     "id": "stat.func.gaussian",
-    "label": "Gaussian function: moments, FWHM, convolution",
+    "label": "Função gaussiana: momentos, FWHM, convolução",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -522,7 +522,7 @@
   },
   {
     "id": "stat.spread.mad",
-    "label": "The mean absolute deviation",
+    "label": "O desvio médio absoluto",
     "domain": "statistics",
     "subdomain": "statistics.advanced",
     "grading_type": "numeric",
@@ -536,7 +536,7 @@
   },
   {
     "id": "stat.spread.iqr",
-    "label": "The interquartile range",
+    "label": "O intervalo interquartil",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -550,7 +550,7 @@
   },
   {
     "id": "stat.quartile.value",
-    "label": "Quartiles",
+    "label": "Quartis",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -564,7 +564,7 @@
   },
   {
     "id": "stat.zscore.value",
-    "label": "The z-score",
+    "label": "O escore z",
     "domain": "statistics",
     "subdomain": "statistics.advanced",
     "grading_type": "numeric",
@@ -578,7 +578,7 @@
   },
   {
     "id": "stat.sampling.se",
-    "label": "The standard error",
+    "label": "O erro padrão",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -593,7 +593,7 @@
   },
   {
     "id": "stat.infer.margin",
-    "label": "The margin of error",
+    "label": "A margem de erro",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -607,7 +607,7 @@
   },
   {
     "id": "stat.prob.conditional",
-    "label": "Conditional probability",
+    "label": "Probabilidade condicional",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -622,7 +622,7 @@
   },
   {
     "id": "stat.infer.hypothesis",
-    "label": "Null and alternative hypotheses",
+    "label": "Hipóteses nula e alternativa",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -637,7 +637,7 @@
   },
   {
     "id": "stat.infer.ztest",
-    "label": "The one-sample z statistic",
+    "label": "A estatística z para uma amostra",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -652,7 +652,7 @@
   },
   {
     "id": "stat.infer.ttest",
-    "label": "The one-sample t statistic",
+    "label": "A estatística t para uma amostra",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -667,7 +667,7 @@
   },
   {
     "id": "stat.infer.pvalue",
-    "label": "p-values and significance",
+    "label": "Valores-p e significância",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -682,7 +682,7 @@
   },
   {
     "id": "stat.infer.type_error",
-    "label": "Type I and II errors and power",
+    "label": "Erros de tipo I e II e poder",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -697,7 +697,7 @@
   },
   {
     "id": "stat.infer.proportion",
-    "label": "Standard error of a proportion",
+    "label": "Erro padrão de uma proporção",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -712,7 +712,7 @@
   },
   {
     "id": "stat.test.chi_square",
-    "label": "The chi-square goodness-of-fit test",
+    "label": "O teste de aderência qui-quadrado",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -727,7 +727,7 @@
   },
   {
     "id": "stat.test.anova",
-    "label": "One-way ANOVA",
+    "label": "ANOVA de um fator",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -742,7 +742,7 @@
   },
   {
     "id": "stat.reg.r2",
-    "label": "The coefficient of determination",
+    "label": "O coeficiente de determinação",
     "domain": "statistics",
     "subdomain": "statistics.advanced",
     "grading_type": "numeric",
@@ -757,7 +757,7 @@
   },
   {
     "id": "stat.data.histogram",
-    "label": "Histograms",
+    "label": "Histogramas",
     "domain": "statistics",
     "subdomain": "statistics.data_representation",
     "grading_type": "numeric",
@@ -772,7 +772,7 @@
   },
   {
     "id": "stat.infer.nonparametric",
-    "label": "Nonparametric tests",
+    "label": "Testes não paramétricos",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -787,7 +787,7 @@
   },
   {
     "id": "stat.spread.std_dev",
-    "label": "Standard deviation",
+    "label": "Desvio padrão",
     "domain": "statistics",
     "subdomain": "statistics.spread",
     "grading_type": "numeric",
@@ -802,7 +802,7 @@
   },
   {
     "id": "stat.data.box_plot",
-    "label": "Box plots and the five-number summary",
+    "label": "Box plots e o resumo de cinco números",
     "domain": "statistics",
     "subdomain": "statistics.data_representation",
     "grading_type": "numeric",
@@ -817,7 +817,7 @@
   },
   {
     "id": "stat.reg.correlation",
-    "label": "Correlation coefficient",
+    "label": "Coeficiente de correlação",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -832,7 +832,7 @@
   },
   {
     "id": "stat.reg.least_squares",
-    "label": "The least-squares regression line",
+    "label": "A reta de regressão por mínimos quadrados",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -847,7 +847,7 @@
   },
   {
     "id": "stat.test.chi_square_independence",
-    "label": "The chi-square test of independence",
+    "label": "O teste de independência qui-quadrado",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -862,7 +862,7 @@
   },
   {
     "id": "stat.data.study_design",
-    "label": "Study design",
+    "label": "Delineamento de estudo",
     "domain": "statistics",
     "subdomain": "statistics.data_collection",
     "grading_type": "numeric",
@@ -876,7 +876,7 @@
   },
   {
     "id": "stat.sampling.methods",
-    "label": "Sampling methods",
+    "label": "Métodos de amostragem",
     "domain": "statistics",
     "subdomain": "statistics.data_collection",
     "grading_type": "numeric",
@@ -890,7 +890,7 @@
   },
   {
     "id": "stat.data.measurement_levels",
-    "label": "Levels of measurement",
+    "label": "Níveis de mensuração",
     "domain": "statistics",
     "subdomain": "statistics.data_collection",
     "grading_type": "numeric",
@@ -904,7 +904,7 @@
   },
   {
     "id": "stat.infer.ttest_two",
-    "label": "The two-sample t test",
+    "label": "Teste t para duas amostras",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -919,7 +919,7 @@
   },
   {
     "id": "stat.infer.paired",
-    "label": "The paired t test",
+    "label": "Teste t pareado",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -934,7 +934,7 @@
   },
   {
     "id": "stat.infer.proportion_test",
-    "label": "The one-proportion z test",
+    "label": "Teste z para uma proporção",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -949,7 +949,7 @@
   },
   {
     "id": "stat.reg.residual",
-    "label": "Residuals and prediction error",
+    "label": "Resíduos e erro de previsão",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -963,7 +963,7 @@
   },
   {
     "id": "stat.spread.outlier",
-    "label": "Detecting outliers",
+    "label": "Detecção de valores atípicos",
     "domain": "statistics",
     "subdomain": "statistics.spread",
     "grading_type": "numeric",
@@ -978,7 +978,7 @@
   },
   {
     "id": "stat.dist.normal_approx",
-    "label": "Normal approximation to the binomial",
+    "label": "Aproximação normal da binomial",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -993,7 +993,7 @@
   },
   {
     "id": "stat.dist.empirical_rule",
-    "label": "The empirical rule",
+    "label": "Regra empírica",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -1008,7 +1008,7 @@
   },
   {
     "id": "stat.data.skew",
-    "label": "Skewness and distribution shape",
+    "label": "Assimetria e forma da distribuição",
     "domain": "statistics",
     "subdomain": "statistics.data_representation",
     "grading_type": "numeric",
@@ -1024,7 +1024,7 @@
   },
   {
     "id": "stat.infer.regression_slope",
-    "label": "Inference for the regression slope",
+    "label": "Inferência para o coeficiente de regressão",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1040,7 +1040,7 @@
   },
   {
     "id": "stat.reg.logistic",
-    "label": "Logistic regression for binary outcomes",
+    "label": "Regressão logística para desfechos binários",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -1058,7 +1058,7 @@
   },
   {
     "id": "stat.data.weighted_mean",
-    "label": "Weighted mean",
+    "label": "Média ponderada",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -1072,7 +1072,7 @@
   },
   {
     "id": "stat.adv.coefficient_variation",
-    "label": "Coefficient of variation",
+    "label": "Coeficiente de variação",
     "domain": "statistics",
     "subdomain": "statistics.spread",
     "grading_type": "numeric",
@@ -1086,7 +1086,7 @@
   },
   {
     "id": "stat.prob.independence",
-    "label": "Independent events",
+    "label": "Eventos independentes",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "multiple_choice",
@@ -1100,7 +1100,7 @@
   },
   {
     "id": "stat.prob.mutually_exclusive",
-    "label": "Mutually exclusive events",
+    "label": "Eventos mutuamente exclusivos",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "multiple_choice",
@@ -1114,7 +1114,7 @@
   },
   {
     "id": "stat.dist.negative_binomial",
-    "label": "Negative binomial distribution",
+    "label": "Distribuição binomial negativa",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -1128,7 +1128,7 @@
   },
   {
     "id": "stat.dist.multinomial",
-    "label": "Multinomial distribution",
+    "label": "Distribuição multinomial",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -1142,7 +1142,7 @@
   },
   {
     "id": "stat.dist.lognormal",
-    "label": "Lognormal distribution",
+    "label": "Distribuição lognormal",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -1156,7 +1156,7 @@
   },
   {
     "id": "stat.infer.ci_mean_t",
-    "label": "Confidence interval for a mean with t",
+    "label": "Intervalo de confiança para uma média com t",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1171,7 +1171,7 @@
   },
   {
     "id": "stat.infer.ci_proportion",
-    "label": "Confidence interval for a proportion",
+    "label": "Intervalo de confiança para uma proporção",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1185,7 +1185,7 @@
   },
   {
     "id": "stat.infer.power",
-    "label": "Power of a hypothesis test",
+    "label": "Poder de um teste de hipóteses",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1199,7 +1199,7 @@
   },
   {
     "id": "stat.infer.effect_size",
-    "label": "Effect size",
+    "label": "Tamanho de efeito",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1213,7 +1213,7 @@
   },
   {
     "id": "stat.reg.multiple",
-    "label": "Multiple regression",
+    "label": "Regressão múltipla",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -1227,7 +1227,7 @@
   },
   {
     "id": "stat.reg.prediction_interval",
-    "label": "Prediction intervals",
+    "label": "Intervalos de previsão",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -1241,7 +1241,7 @@
   },
   {
     "id": "stat.test.kruskal_wallis",
-    "label": "Kruskal-Wallis test",
+    "label": "Teste de Kruskal-Wallis",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1255,7 +1255,7 @@
   },
   {
     "id": "stat.infer.bootstrap",
-    "label": "Bootstrap confidence intervals",
+    "label": "Intervalos de confiança por bootstrap",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1270,7 +1270,7 @@
   },
   {
     "id": "stat.test.permutation",
-    "label": "Permutation tests",
+    "label": "Testes de permutação",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1285,7 +1285,7 @@
   },
   {
     "id": "stat.test.wilcoxon",
-    "label": "The Wilcoxon signed-rank test",
+    "label": "Teste de postos sinalizados de Wilcoxon",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1300,7 +1300,7 @@
   },
   {
     "id": "stat.test.mann_whitney",
-    "label": "The Mann-Whitney U test",
+    "label": "Teste U de Mann-Whitney",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1315,7 +1315,7 @@
   },
   {
     "id": "stat.infer.kaplan_meier",
-    "label": "The Kaplan-Meier estimator",
+    "label": "Estimador de Kaplan-Meier",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1330,7 +1330,7 @@
   },
   {
     "id": "stat.infer.credible_interval",
-    "label": "Bayesian credible intervals",
+    "label": "Intervalos de credibilidade bayesianos",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "stat.reg.information_criteria",
-    "label": "Information criteria for model selection",
+    "label": "Critérios de informação para seleção de modelos",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -1360,7 +1360,7 @@
   },
   {
     "id": "stat.reg.quantile",
-    "label": "Quantile regression",
+    "label": "Regressão quantílica",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -1375,7 +1375,7 @@
   },
   {
     "id": "stat.reg.poisson",
-    "label": "Poisson regression",
+    "label": "Regressão de Poisson",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -1390,7 +1390,7 @@
   },
   {
     "id": "stat.data.missing",
-    "label": "Missing-data mechanisms and imputation",
+    "label": "Mecanismos de dados ausentes e imputação",
     "domain": "statistics",
     "subdomain": "statistics.data_collection",
     "grading_type": "numeric",
@@ -1405,7 +1405,7 @@
   },
   {
     "id": "stat.infer.multiple_comparisons",
-    "label": "Multiple comparisons and false discovery rate",
+    "label": "Comparações múltiplas e taxa de falsas descobertas",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1420,7 +1420,7 @@
   },
   {
     "id": "stat.data.two_way_table",
-    "label": "Two-way tables",
+    "label": "Tabelas de dupla entrada",
     "domain": "statistics",
     "subdomain": "statistics.data_representation",
     "grading_type": "numeric",
@@ -1434,7 +1434,7 @@
   },
   {
     "id": "stat.data.stem_leaf",
-    "label": "Stem-and-leaf plots",
+    "label": "Diagramas de ramo e folha",
     "domain": "statistics",
     "subdomain": "statistics.data_representation",
     "grading_type": "numeric",
@@ -1448,7 +1448,7 @@
   },
   {
     "id": "stat.data.cumulative_frequency",
-    "label": "Cumulative frequency tables",
+    "label": "Tabelas de frequência acumulada",
     "domain": "statistics",
     "subdomain": "statistics.data_representation",
     "grading_type": "numeric",
@@ -1462,7 +1462,7 @@
   },
   {
     "id": "stat.data.percentile",
-    "label": "Percentiles",
+    "label": "Percentis",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -1476,7 +1476,7 @@
   },
   {
     "id": "stat.data.trimmed_mean",
-    "label": "The trimmed mean",
+    "label": "Média aparada",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -1490,7 +1490,7 @@
   },
   {
     "id": "stat.data.midrange",
-    "label": "The midrange",
+    "label": "Ponto médio do intervalo",
     "domain": "statistics",
     "subdomain": "statistics.central_tendency",
     "grading_type": "numeric",
@@ -1504,7 +1504,7 @@
   },
   {
     "id": "stat.prob.union",
-    "label": "The addition rule for probability",
+    "label": "Regra da adição para probabilidade",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -1518,7 +1518,7 @@
   },
   {
     "id": "stat.prob.tree",
-    "label": "Probability tree diagrams",
+    "label": "Diagramas de árvore de probabilidade",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -1532,7 +1532,7 @@
   },
   {
     "id": "stat.prob.total_probability",
-    "label": "Total probability from a partition",
+    "label": "Probabilidade total a partir de uma partição",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -1546,7 +1546,7 @@
   },
   {
     "id": "stat.prob.permutations",
-    "label": "Counting ordered arrangements",
+    "label": "Contagem de arranjos ordenados",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -1560,7 +1560,7 @@
   },
   {
     "id": "stat.prob.combinations",
-    "label": "Counting unordered selections",
+    "label": "Contagem de seleções não ordenadas",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -1574,7 +1574,7 @@
   },
   {
     "id": "stat.prob.odds",
-    "label": "Odds and probability",
+    "label": "Chances e probabilidade",
     "domain": "statistics",
     "subdomain": "statistics.probability",
     "grading_type": "numeric",
@@ -1588,7 +1588,7 @@
   },
   {
     "id": "stat.dist.weibull",
-    "label": "Weibull lifetime distributions",
+    "label": "Distribuições de tempo de vida de Weibull",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -1602,7 +1602,7 @@
   },
   {
     "id": "stat.dist.cauchy",
-    "label": "The Cauchy distribution",
+    "label": "Distribuição de Cauchy",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -1616,7 +1616,7 @@
   },
   {
     "id": "stat.dist.triangular",
-    "label": "The triangular distribution",
+    "label": "Distribuição triangular",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -1630,7 +1630,7 @@
   },
   {
     "id": "stat.dist.pareto",
-    "label": "The Pareto distribution",
+    "label": "Distribuição de Pareto",
     "domain": "statistics",
     "subdomain": "statistics.distributions",
     "grading_type": "numeric",
@@ -1644,7 +1644,7 @@
   },
   {
     "id": "stat.infer.fisher_exact",
-    "label": "Fisher's exact test",
+    "label": "Teste exato de Fisher",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1658,7 +1658,7 @@
   },
   {
     "id": "stat.infer.mcnemar",
-    "label": "McNemar's test",
+    "label": "Teste de McNemar",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1672,7 +1672,7 @@
   },
   {
     "id": "stat.infer.sign_test",
-    "label": "The sign test",
+    "label": "Teste dos sinais",
     "domain": "statistics",
     "subdomain": "statistics.inference",
     "grading_type": "numeric",
@@ -1686,7 +1686,7 @@
   },
   {
     "id": "stat.reg.cooks_distance",
-    "label": "Cook's distance",
+    "label": "Distância de Cook",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -1700,7 +1700,7 @@
   },
   {
     "id": "stat.reg.polynomial",
-    "label": "Polynomial regression models",
+    "label": "Modelos de regressão polinomial",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",
@@ -1714,7 +1714,7 @@
   },
   {
     "id": "stat.reg.ridge",
-    "label": "Ridge regression",
+    "label": "Regressão ridge",
     "domain": "statistics",
     "subdomain": "statistics.regression",
     "grading_type": "numeric",

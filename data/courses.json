@@ -1,9 +1,9 @@
 [
   {
     "id": "4",
-    "name": "4th Grade Math",
-    "grade": "4th",
-    "description": "Multi-digit arithmetic, negative numbers, fractions, decimals, lines and angles in geometry.",
+    "name": "Matemática — 4º ano",
+    "grade": "4º ano",
+    "description": "Aritmética com números de vários algarismos, números negativos, frações, decimais, retas e ângulos em geometria.",
     "targets": [
       "arith.div.basic",
       "arith.dec.intro",
@@ -42,9 +42,9 @@
   },
   {
     "id": "5",
-    "name": "5th Grade Math",
-    "grade": "5th",
-    "description": "Arithmetic with fractions and decimals. Solve real-world problems involving measurement, data, and geometry.",
+    "name": "Matemática — 5º ano",
+    "grade": "5º ano",
+    "description": "Aritmética com frações e decimais. Resolva problemas do mundo real envolvendo medidas, dados e geometria.",
     "targets": [
       "arith.neg.mult_div",
       "dec.ops.div",
@@ -166,9 +166,9 @@
   },
   {
     "id": "6",
-    "name": "6th Grade Math",
-    "grade": "6th",
-    "description": "Ratios, percentages, fraction division, expressions, equations, geometry, and statistics.",
+    "name": "Matemática — 6º ano",
+    "grade": "6º ano",
+    "description": "Razões, porcentagens, divisão de frações, expressões, equações, geometria e estatística.",
     "targets": [
       "pct.ops.of_number",
       "frac.ops.div",
@@ -208,9 +208,9 @@
   },
   {
     "id": "7",
-    "name": "7th Grade Math",
-    "grade": "7th",
-    "description": "Proportional relationships, multi-step equations, geometry, statistics, and probability.",
+    "name": "Matemática — 7º ano",
+    "grade": "7º ano",
+    "description": "Relações proporcionais, equações de várias etapas, geometria, estatística e probabilidade.",
     "targets": [
       "pct.ops.discount",
       "prealg.eq.one_step_mult",
@@ -241,9 +241,9 @@
   },
   {
     "id": "8",
-    "name": "8th Grade Math",
-    "grade": "8th",
-    "description": "Exponents, scientific notation, equations, graphs, functions, geometry, and transformations.",
+    "name": "Matemática — 8º ano",
+    "grade": "8º ano",
+    "description": "Potências, notação científica, equações, gráficos, funções, geometria e transformações.",
     "targets": [
       "arith.exp.sci_notation",
       "prealg.eq.two_step",
@@ -268,9 +268,9 @@
   },
   {
     "id": "pa",
-    "name": "Prealgebra",
-    "grade": "8th-9th",
-    "description": "Variables, linear equations and inequalities, systems of equations, expressions, ratios, and the distributive property.",
+    "name": "Pré-álgebra",
+    "grade": "8º–9º ano",
+    "description": "Variáveis, equações e inequações lineares, sistemas de equações, expressões, razões e a propriedade distributiva.",
     "targets": [
       "alg.linear.slope_intercept",
       "alg.rational.proportions",
@@ -411,9 +411,9 @@
   },
   {
     "id": "a1",
-    "name": "Algebra I",
-    "grade": "9th",
-    "description": "Functions, graphing, linear and quadratic equations, factoring, exponents, and systems.",
+    "name": "Álgebra I",
+    "grade": "9º ano",
+    "description": "Funções, gráficos, equações lineares e quadráticas, fatoração, potências e sistemas.",
     "targets": [
       "alg.quad.formula",
       "alg.factor.trinomial",
@@ -466,9 +466,9 @@
   },
   {
     "id": "geo",
-    "name": "Geometry",
-    "grade": "10th",
-    "description": "Length, area, and volume. Relationships between angles and side lengths in right triangles. Coordinate geometry.",
+    "name": "Geometria",
+    "grade": "1º ano EM",
+    "description": "Comprimento, área e volume. Relações entre ângulos e comprimentos de lados em triângulos retângulos. Geometria analítica.",
     "targets": [
       "geo.circle.area",
       "geo.solid.surface_area",
@@ -577,9 +577,9 @@
   },
   {
     "id": "a2",
-    "name": "Algebra II",
-    "grade": "10th-11th",
-    "description": "Advanced functions: quadratics, logarithms, trigonometry, and polynomials. Complex numbers and sequences.",
+    "name": "Álgebra II",
+    "grade": "1º–2º ano EM",
+    "description": "Funções avançadas: quadráticas, logaritmos, trigonometria e polinômios. Números complexos e sequências.",
     "targets": [
       "alg.log.properties",
       "trig.basics.sin_cos_def",
@@ -738,9 +738,9 @@
   },
   {
     "id": "pc",
-    "name": "Precalculus",
-    "grade": "11th-12th",
-    "description": "Functions, polynomials, rational and exponential functions, conics, vectors, parametric and polar curves, sequences and series, and advanced trigonometry.",
+    "name": "Pré-cálculo",
+    "grade": "2º–3º ano EM",
+    "description": "Funções, polinômios, funções racionais e exponenciais, cônicas, vetores, curvas paramétricas e polares, sequências e séries, e trigonometria avançada.",
     "targets": [
       "trig.adv.law_cosines",
       "trig.func.arcsine",
@@ -1242,9 +1242,9 @@
   },
   {
     "id": "linalg",
-    "name": "Linear Algebra",
-    "grade": "college",
-    "description": "Vectors, matrices, determinants, systems, eigenvalues, spans and bases, linear transformations, inner products, and matrix decompositions.",
+    "name": "Álgebra Linear",
+    "grade": "Superior",
+    "description": "Vetores, matrizes, determinantes, sistemas, autovalores, geradores e bases, transformações lineares, produtos internos e decomposições de matrizes.",
     "targets": [
       "linalg.matrix.mult",
       "linalg.det.3x3",
@@ -1353,9 +1353,9 @@
   },
   {
     "id": "discrete",
-    "name": "Discrete Math",
-    "grade": "college",
-    "description": "Logic, sets, combinatorics, graphs, recurrence, and induction.",
+    "name": "Matemática Discreta",
+    "grade": "Superior",
+    "description": "Lógica, conjuntos, combinatória, grafos, recorrência e indução.",
     "targets": [
       "discrete.logic.quantifiers",
       "discrete.sets.operations",
@@ -1475,9 +1475,9 @@
   },
   {
     "id": "probstat",
-    "name": "Probability & Statistics",
-    "grade": "college",
-    "description": "Descriptive statistics, probability, distributions, sampling, confidence intervals, hypothesis testing, and the tests built on them.",
+    "name": "Probabilidade e Estatística",
+    "grade": "Superior",
+    "description": "Estatística descritiva, probabilidade, distribuições, amostragem, intervalos de confiança, testes de hipóteses e os testes construídos sobre eles.",
     "targets": [
       "stat.data.mean",
       "stat.prob.compound",
@@ -2157,9 +2157,9 @@
   },
   {
     "id": "cx",
-    "name": "Complex Numbers and Analysis",
-    "grade": "college",
-    "description": "Complex arithmetic, plane geometry, Gaussian integers, polynomials, residue methods and special functions.",
+    "name": "Números Complexos e Análise",
+    "grade": "Superior",
+    "description": "Aritmética complexa, geometria no plano, inteiros gaussianos, polinômios, métodos de resíduos e funções especiais.",
     "targets": [
       "complex.basics.concept",
       "complex.ops.add_sub",
@@ -2413,9 +2413,9 @@
   },
   {
     "id": "prob",
-    "name": "Probability Theory",
-    "grade": "college",
-    "description": "The axioms, conditional probability, random variables, distributions, generating functions and limit theorems.",
+    "name": "Teoria da Probabilidade",
+    "grade": "Superior",
+    "description": "Os axiomas, probabilidade condicional, variáveis aleatórias, distribuições, funções geradoras e teoremas de limite.",
     "targets": [
       "prob.space.axioms",
       "prob.space.sigma_algebra",

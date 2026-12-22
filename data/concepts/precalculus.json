@@ -1,7 +1,7 @@
 [
   {
     "id": "precalc.func.transformations",
-    "label": "Function transformations: shifts, reflections, stretches",
+    "label": "Transformações de funções: translações, reflexões, dilatações",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -16,7 +16,7 @@
   },
   {
     "id": "precalc.func.piecewise",
-    "label": "Piecewise-defined functions",
+    "label": "Funções definidas por partes",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "symbolic",
@@ -32,7 +32,7 @@
   },
   {
     "id": "precalc.func.arith_combine",
-    "label": "Arithmetic combinations of functions",
+    "label": "Combinações aritméticas de funções",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "expression",
@@ -47,7 +47,7 @@
   },
   {
     "id": "precalc.polar.coordinates",
-    "label": "Polar coordinates: conversion between polar and rectangular",
+    "label": "Coordenadas polares: conversão entre polares e retangulares",
     "domain": "precalculus",
     "subdomain": "precalculus.polar",
     "grading_type": "numeric",
@@ -63,7 +63,7 @@
   },
   {
     "id": "precalc.polar.graph",
-    "label": "Graphing polar equations",
+    "label": "Gráficos de equações polares",
     "domain": "precalculus",
     "subdomain": "precalculus.polar",
     "grading_type": "numeric",
@@ -77,7 +77,7 @@
   },
   {
     "id": "precalc.parametric.equations",
-    "label": "Parametric equations: converting between parametric and rectangular",
+    "label": "Equações paramétricas: conversão entre paramétricas e retangulares",
     "domain": "precalculus",
     "subdomain": "precalculus.parametric",
     "grading_type": "expression",
@@ -93,7 +93,7 @@
   },
   {
     "id": "precalc.parametric.graph",
-    "label": "Graphing parametric equations",
+    "label": "Gráficos de equações paramétricas",
     "domain": "precalculus",
     "subdomain": "precalculus.parametric",
     "grading_type": "numeric",
@@ -107,7 +107,7 @@
   },
   {
     "id": "precalc.vector.basics",
-    "label": "Vectors: magnitude and direction",
+    "label": "Vetores: módulo e direção",
     "domain": "precalculus",
     "subdomain": "precalculus.vectors",
     "grading_type": "numeric",
@@ -122,7 +122,7 @@
   },
   {
     "id": "precalc.vector.ops",
-    "label": "Vector operations: addition, subtraction, scalar multiplication",
+    "label": "Operações com vetores: adição, subtração, multiplicação por escalar",
     "domain": "precalculus",
     "subdomain": "precalculus.vectors",
     "grading_type": "numeric",
@@ -136,7 +136,7 @@
   },
   {
     "id": "precalc.vector.dot",
-    "label": "Dot product and angle between vectors",
+    "label": "Produto escalar e ângulo entre vetores",
     "domain": "precalculus",
     "subdomain": "precalculus.vectors",
     "grading_type": "numeric",
@@ -151,7 +151,7 @@
   },
   {
     "id": "precalc.binomial_theorem",
-    "label": "Binomial theorem and Pascal's triangle",
+    "label": "Teorema binomial e triângulo de Pascal",
     "domain": "precalculus",
     "subdomain": "precalculus.discrete",
     "grading_type": "expression",
@@ -166,7 +166,7 @@
   },
   {
     "id": "precalc.induction",
-    "label": "Mathematical induction",
+    "label": "Indução matemática",
     "domain": "precalculus",
     "subdomain": "precalculus.discrete",
     "grading_type": "symbolic",
@@ -181,7 +181,7 @@
   },
   {
     "id": "precalc.systems.nonlinear",
-    "label": "Nonlinear systems of equations",
+    "label": "Sistemas não lineares de equações",
     "domain": "precalculus",
     "subdomain": "precalculus.systems",
     "grading_type": "tuple",
@@ -196,7 +196,7 @@
   },
   {
     "id": "precalc.partial_fractions",
-    "label": "Partial fraction decomposition",
+    "label": "Decomposição em frações parciais",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "expression",
@@ -211,7 +211,7 @@
   },
   {
     "id": "precalc.conic.parabola",
-    "label": "Parabolas as conic sections: focus and directrix",
+    "label": "Parábolas como cônicas: foco e diretriz",
     "domain": "precalculus",
     "subdomain": "precalculus.conics",
     "grading_type": "numeric",
@@ -226,7 +226,7 @@
   },
   {
     "id": "precalc.conic.ellipse",
-    "label": "Ellipses: standard form, vertices, and foci",
+    "label": "Elipses: forma padrão, vértices e focos",
     "domain": "precalculus",
     "subdomain": "precalculus.conics",
     "grading_type": "numeric",
@@ -241,7 +241,7 @@
   },
   {
     "id": "precalc.conic.hyperbola",
-    "label": "Hyperbolas: standard form and foci",
+    "label": "Hipérboles: forma padrão e focos",
     "domain": "precalculus",
     "subdomain": "precalculus.conics",
     "grading_type": "numeric",
@@ -256,7 +256,7 @@
   },
   {
     "id": "precalc.seq.arithmetic",
-    "label": "Arithmetic sequences: common difference and nth term",
+    "label": "Progressões aritméticas: razão e termo geral",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -270,7 +270,7 @@
   },
   {
     "id": "precalc.seq.geometric",
-    "label": "Geometric sequences: common ratio and nth term",
+    "label": "Progressões geométricas: razão e termo geral",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -285,7 +285,7 @@
   },
   {
     "id": "precalc.seq.summation",
-    "label": "Summation notation: evaluating sigma expressions",
+    "label": "Notação de somatório: cálculo de expressões com sigma",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -299,7 +299,7 @@
   },
   {
     "id": "precalc.series.arithmetic",
-    "label": "Finite arithmetic series and the sum formula",
+    "label": "Soma finita de PA e fórmula da soma",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -313,7 +313,7 @@
   },
   {
     "id": "precalc.series.geometric",
-    "label": "Finite geometric series sum",
+    "label": "Soma finita de PG",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -327,7 +327,7 @@
   },
   {
     "id": "precalc.series.geom_infinite",
-    "label": "Infinite geometric series convergence and sum",
+    "label": "Convergência e soma de PG infinita",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -341,7 +341,7 @@
   },
   {
     "id": "precalc.func.floor_ceiling",
-    "label": "Floor and ceiling functions",
+    "label": "Funções piso e teto",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "symbolic",
@@ -356,7 +356,7 @@
   },
   {
     "id": "precalc.func.heaviside",
-    "label": "Heaviside step function",
+    "label": "Função degrau de Heaviside",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "symbolic",
@@ -371,7 +371,7 @@
   },
   {
     "id": "precalc.poly.remainder_theorem",
-    "label": "The remainder and factor theorems",
+    "label": "Teoremas do resto e do fator",
     "domain": "precalculus",
     "subdomain": "precalculus.polynomials",
     "grading_type": "numeric",
@@ -385,7 +385,7 @@
   },
   {
     "id": "precalc.poly.rational_roots",
-    "label": "The rational-root theorem",
+    "label": "Teorema das raízes racionais",
     "domain": "precalculus",
     "subdomain": "precalculus.polynomials",
     "grading_type": "numeric",
@@ -399,7 +399,7 @@
   },
   {
     "id": "precalc.rational.asymptote",
-    "label": "Asymptotes of a rational function",
+    "label": "Assíntotas de uma função racional",
     "domain": "precalculus",
     "subdomain": "precalculus.rational",
     "grading_type": "numeric",
@@ -413,7 +413,7 @@
   },
   {
     "id": "precalc.exp.equation",
-    "label": "Solving exponential equations",
+    "label": "Resolução de equações exponenciais",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -427,7 +427,7 @@
   },
   {
     "id": "precalc.log.evaluate",
-    "label": "Evaluating logarithms",
+    "label": "Cálculo de logaritmos",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -441,7 +441,7 @@
   },
   {
     "id": "precalc.exp.growth_model",
-    "label": "Exponential growth and decay models",
+    "label": "Modelos de crescimento e decaimento exponencial",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -455,7 +455,7 @@
   },
   {
     "id": "precalc.func.inverse_value",
-    "label": "Inverse functions",
+    "label": "Funções inversas",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -469,7 +469,7 @@
   },
   {
     "id": "precalc.conic.circle_radius",
-    "label": "The circle in general form",
+    "label": "A circunferência na forma geral",
     "domain": "precalculus",
     "subdomain": "precalculus.conics",
     "grading_type": "numeric",
@@ -483,7 +483,7 @@
   },
   {
     "id": "precalc.poly.zeros_multiplicity",
-    "label": "The multiplicity of a zero",
+    "label": "Multiplicidade de um zero",
     "domain": "precalculus",
     "subdomain": "precalculus.polynomials",
     "grading_type": "numeric",
@@ -497,7 +497,7 @@
   },
   {
     "id": "precalc.poly.descartes",
-    "label": "Descartes' rule of signs",
+    "label": "Regra de sinais de Descartes",
     "domain": "precalculus",
     "subdomain": "precalculus.polynomials",
     "grading_type": "numeric",
@@ -511,7 +511,7 @@
   },
   {
     "id": "precalc.poly.complex_conjugate",
-    "label": "The conjugate-root theorem",
+    "label": "Teorema da raiz conjugada",
     "domain": "precalculus",
     "subdomain": "precalculus.polynomials",
     "grading_type": "numeric",
@@ -525,7 +525,7 @@
   },
   {
     "id": "precalc.rational.oblique_asymptote",
-    "label": "Oblique asymptotes",
+    "label": "Assíntotas oblíquas",
     "domain": "precalculus",
     "subdomain": "precalculus.rational",
     "grading_type": "numeric",
@@ -539,7 +539,7 @@
   },
   {
     "id": "precalc.log.equation",
-    "label": "Solving logarithmic equations",
+    "label": "Resolução de equações logarítmicas",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -553,7 +553,7 @@
   },
   {
     "id": "precalc.exp.compound_interest",
-    "label": "Compound interest",
+    "label": "Juros compostos",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -567,7 +567,7 @@
   },
   {
     "id": "precalc.func.composition_value",
-    "label": "Composition of functions",
+    "label": "Composição de funções",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -581,7 +581,7 @@
   },
   {
     "id": "precalc.analytic.distance",
-    "label": "The distance formula",
+    "label": "Fórmula da distância",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -595,7 +595,7 @@
   },
   {
     "id": "precalc.exp.continuous",
-    "label": "Continuous compounding",
+    "label": "Capitalização contínua",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -609,7 +609,7 @@
   },
   {
     "id": "precalc.exp.cooling",
-    "label": "Newton's law of cooling",
+    "label": "Lei do resfriamento de Newton",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -623,7 +623,7 @@
   },
   {
     "id": "precalc.log.scale",
-    "label": "Logarithmic scales",
+    "label": "Escalas logarítmicas",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -637,7 +637,7 @@
   },
   {
     "id": "precalc.poly.inequality",
-    "label": "Polynomial and rational inequalities",
+    "label": "Inequações polinomiais e racionais",
     "domain": "precalculus",
     "subdomain": "precalculus.polynomials",
     "grading_type": "numeric",
@@ -651,7 +651,7 @@
   },
   {
     "id": "precalc.rational.holes",
-    "label": "Holes in rational graphs",
+    "label": "Pontos de descontinuidade removível em gráficos racionais",
     "domain": "precalculus",
     "subdomain": "precalculus.rational",
     "grading_type": "numeric",
@@ -665,7 +665,7 @@
   },
   {
     "id": "precalc.conic.general",
-    "label": "Classifying a general conic",
+    "label": "Classificação de uma cônica geral",
     "domain": "precalculus",
     "subdomain": "precalculus.conics",
     "grading_type": "numeric",
@@ -679,7 +679,7 @@
   },
   {
     "id": "precalc.parametric.projectile",
-    "label": "Projectile motion",
+    "label": "Movimento de projéteis",
     "domain": "precalculus",
     "subdomain": "precalculus.parametric",
     "grading_type": "numeric",
@@ -693,7 +693,7 @@
   },
   {
     "id": "precalc.vector.resultant",
-    "label": "Resultant vectors",
+    "label": "Vetores resultantes",
     "domain": "precalculus",
     "subdomain": "precalculus.vectors",
     "grading_type": "numeric",
@@ -707,7 +707,7 @@
   },
   {
     "id": "precalc.func.decomposition",
-    "label": "Decomposing a function",
+    "label": "Decomposição de uma função",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "expression",
@@ -721,7 +721,7 @@
   },
   {
     "id": "precalc.func.average_rate",
-    "label": "Average rate of change",
+    "label": "Taxa de variação média",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -736,7 +736,7 @@
   },
   {
     "id": "precalc.poly.graph",
-    "label": "Sketching polynomial graphs",
+    "label": "Esboço de gráficos de polinômios",
     "domain": "precalculus",
     "subdomain": "precalculus.polynomials",
     "grading_type": "numeric",
@@ -751,7 +751,7 @@
   },
   {
     "id": "precalc.exp.logistic",
-    "label": "Logistic growth models",
+    "label": "Modelos de crescimento logístico",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -766,7 +766,7 @@
   },
   {
     "id": "precalc.vector.unit",
-    "label": "Unit vectors",
+    "label": "Vetores unitários",
     "domain": "precalculus",
     "subdomain": "precalculus.vectors",
     "grading_type": "numeric",
@@ -781,7 +781,7 @@
   },
   {
     "id": "precalc.conic.eccentricity",
-    "label": "Eccentricity of a conic",
+    "label": "Excentricidade de uma cônica",
     "domain": "precalculus",
     "subdomain": "precalculus.conics",
     "grading_type": "numeric",
@@ -796,7 +796,7 @@
   },
   {
     "id": "precalc.seq.explicit",
-    "label": "Explicit formulas for sequences",
+    "label": "Fórmulas explícitas para sequências",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -811,7 +811,7 @@
   },
   {
     "id": "precalc.conic.rotated",
-    "label": "Rotated conic sections",
+    "label": "Cônicas rotacionadas",
     "domain": "precalculus",
     "subdomain": "precalculus.conics",
     "grading_type": "numeric",
@@ -826,7 +826,7 @@
   },
   {
     "id": "precalc.vector.three_d",
-    "label": "Vectors in three dimensions",
+    "label": "Vetores em três dimensões",
     "domain": "precalculus",
     "subdomain": "precalculus.vectors",
     "grading_type": "numeric",
@@ -841,7 +841,7 @@
   },
   {
     "id": "precalc.func.one_to_one",
-    "label": "One-to-one functions",
+    "label": "Funções injetoras",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -855,7 +855,7 @@
   },
   {
     "id": "precalc.poly.complex_factorization",
-    "label": "Factoring over the complex numbers",
+    "label": "Fatoração no conjunto dos números complexos",
     "domain": "precalculus",
     "subdomain": "precalculus.polynomials",
     "grading_type": "numeric",
@@ -870,7 +870,7 @@
   },
   {
     "id": "precalc.vector.orthogonal_decomposition",
-    "label": "Decomposing a vector into orthogonal components",
+    "label": "Decomposição de um vetor em componentes ortogonais",
     "domain": "precalculus",
     "subdomain": "precalculus.vectors",
     "grading_type": "numeric",
@@ -885,7 +885,7 @@
   },
   {
     "id": "precalc.func.inverse_composition",
-    "label": "Verifying inverse functions by composition",
+    "label": "Verificação de funções inversas por composição",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -900,7 +900,7 @@
   },
   {
     "id": "precalc.func.piecewise_operations",
-    "label": "Operating on piecewise functions",
+    "label": "Operações com funções definidas por partes",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -915,7 +915,7 @@
   },
   {
     "id": "precalc.analytic.area_polygon",
-    "label": "Area of a polygon from coordinates",
+    "label": "Área de um polígono a partir de coordenadas",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -929,7 +929,7 @@
   },
   {
     "id": "precalc.rational.sign_chart",
-    "label": "Sign charts for rational functions",
+    "label": "Quadros de sinais para funções racionais",
     "domain": "precalculus",
     "subdomain": "precalculus.rational",
     "grading_type": "numeric",
@@ -944,7 +944,7 @@
   },
   {
     "id": "precalc.rational.asymptote_intersection",
-    "label": "Intersections with an oblique asymptote",
+    "label": "Interseções com uma assíntota oblíqua",
     "domain": "precalculus",
     "subdomain": "precalculus.rational",
     "grading_type": "numeric",
@@ -958,7 +958,7 @@
   },
   {
     "id": "precalc.exp.doubling",
-    "label": "Doubling time",
+    "label": "Tempo de duplicação",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -972,7 +972,7 @@
   },
   {
     "id": "precalc.exp.logistic_inverse",
-    "label": "The inverse logistic function",
+    "label": "A função logística inversa",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -987,7 +987,7 @@
   },
   {
     "id": "precalc.seq.summation_properties",
-    "label": "Properties of summation notation",
+    "label": "Propriedades da notação de somatório",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -1001,7 +1001,7 @@
   },
   {
     "id": "precalc.seq.power_sums",
-    "label": "Sums of powers",
+    "label": "Somas de potências",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -1015,7 +1015,7 @@
   },
   {
     "id": "precalc.conic.parametric",
-    "label": "Parametric equations of conics",
+    "label": "Equações paramétricas de cônicas",
     "domain": "precalculus",
     "subdomain": "precalculus.conics",
     "grading_type": "numeric",
@@ -1030,7 +1030,7 @@
   },
   {
     "id": "precalc.conic.polar",
-    "label": "Polar equations of conics",
+    "label": "Equações polares de cônicas",
     "domain": "precalculus",
     "subdomain": "precalculus.conics",
     "grading_type": "numeric",
@@ -1045,7 +1045,7 @@
   },
   {
     "id": "precalc.polar.symmetry",
-    "label": "Symmetry tests for polar graphs",
+    "label": "Testes de simetria para gráficos polares",
     "domain": "precalculus",
     "subdomain": "precalculus.polar",
     "grading_type": "numeric",
@@ -1059,7 +1059,7 @@
   },
   {
     "id": "precalc.polar.intersection",
-    "label": "Intersections of polar curves",
+    "label": "Interseções de curvas polares",
     "domain": "precalculus",
     "subdomain": "precalculus.polar",
     "grading_type": "numeric",
@@ -1073,7 +1073,7 @@
   },
   {
     "id": "precalc.parametric.cycloid",
-    "label": "The cycloid",
+    "label": "A cicloide",
     "domain": "precalculus",
     "subdomain": "precalculus.parametric",
     "grading_type": "numeric",
@@ -1087,7 +1087,7 @@
   },
   {
     "id": "precalc.vector.work",
-    "label": "Work from the dot product",
+    "label": "Trabalho a partir do produto escalar",
     "domain": "precalculus",
     "subdomain": "precalculus.vectors",
     "grading_type": "numeric",
@@ -1101,7 +1101,7 @@
   },
   {
     "id": "precalc.vector.direction_cosines",
-    "label": "Direction cosines",
+    "label": "Cossenos diretores",
     "domain": "precalculus",
     "subdomain": "precalculus.vectors",
     "grading_type": "numeric",
@@ -1115,7 +1115,7 @@
   },
   {
     "id": "precalc.systems.nonlinear_inequality",
-    "label": "Nonlinear inequalities in two variables",
+    "label": "Inequações não lineares em duas variáveis",
     "domain": "precalculus",
     "subdomain": "precalculus.systems",
     "grading_type": "numeric",
@@ -1130,7 +1130,7 @@
   },
   {
     "id": "precalc.partial_fractions.repeated",
-    "label": "Partial fractions with repeated factors",
+    "label": "Frações parciais com fatores repetidos",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -1144,7 +1144,7 @@
   },
   {
     "id": "precalc.partial_fractions.quadratic",
-    "label": "Partial fractions with irreducible quadratic factors",
+    "label": "Frações parciais com fatores quadráticos irredutíveis",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -1158,7 +1158,7 @@
   },
   {
     "id": "precalc.binomial.multinomial",
-    "label": "The multinomial theorem",
+    "label": "O teorema multinomial",
     "domain": "precalculus",
     "subdomain": "precalculus.discrete",
     "grading_type": "numeric",
@@ -1172,7 +1172,7 @@
   },
   {
     "id": "precalc.func.domain",
-    "label": "The domain of a function",
+    "label": "O domínio de uma função",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -1191,7 +1191,7 @@
   },
   {
     "id": "precalc.func.even_odd",
-    "label": "Parity of functions",
+    "label": "Paridade de funções",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -1210,7 +1210,7 @@
   },
   {
     "id": "precalc.func.monotonic",
-    "label": "Increasing and decreasing intervals",
+    "label": "Intervalos de crescimento e decrescimento",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -1230,7 +1230,7 @@
   },
   {
     "id": "precalc.func.extrema",
-    "label": "Local extrema",
+    "label": "Extremos locais",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "precalc.func.end_behavior",
-    "label": "End behavior",
+    "label": "Comportamento nas extremidades",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -1268,7 +1268,7 @@
   },
   {
     "id": "precalc.func.period",
-    "label": "Periodic functions",
+    "label": "Funções periódicas",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -1287,7 +1287,7 @@
   },
   {
     "id": "precalc.func.inverse_graph",
-    "label": "Reflecting graphs to invert them",
+    "label": "Refletir gráficos para invertê-los",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -1307,7 +1307,7 @@
   },
   {
     "id": "precalc.func.sign_chart",
-    "label": "Sign charts for functions",
+    "label": "Quadros de sinais para funções",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -1326,7 +1326,7 @@
   },
   {
     "id": "precalc.func.absolute",
-    "label": "Absolute value functions",
+    "label": "Funções com valor absoluto",
     "domain": "precalculus",
     "subdomain": "precalculus.functions",
     "grading_type": "numeric",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "precalc.exp.half_life",
-    "label": "Half-life",
+    "label": "Meia-vida",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -1364,7 +1364,7 @@
   },
   {
     "id": "precalc.exp.fitting",
-    "label": "Fitting an exponential model",
+    "label": "Ajuste de um modelo exponencial",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -1384,7 +1384,7 @@
   },
   {
     "id": "precalc.exp.base_change",
-    "label": "Changing the logarithm base",
+    "label": "Mudança de base do logaritmo",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -1403,7 +1403,7 @@
   },
   {
     "id": "precalc.exp.log_properties",
-    "label": "The laws of logarithms",
+    "label": "As leis dos logaritmos",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "precalc.exp.richter",
-    "label": "The Richter scale",
+    "label": "A escala Richter",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "precalc.exp.ph",
-    "label": "The pH scale",
+    "label": "A escala de pH",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -1460,7 +1460,7 @@
   },
   {
     "id": "precalc.exp.effective_rate",
-    "label": "Effective annual rate",
+    "label": "Taxa efetiva anual",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -1479,7 +1479,7 @@
   },
   {
     "id": "precalc.exp.inequality",
-    "label": "Exponential inequalities",
+    "label": "Inequações exponenciais",
     "domain": "precalculus",
     "subdomain": "precalculus.exponential",
     "grading_type": "numeric",
@@ -1499,7 +1499,7 @@
   },
   {
     "id": "precalc.analytic.midpoint",
-    "label": "The midpoint formula",
+    "label": "A fórmula do ponto médio",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -1518,7 +1518,7 @@
   },
   {
     "id": "precalc.analytic.slope",
-    "label": "Slope and inclination",
+    "label": "Coeficiente angular e inclinação",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "precalc.analytic.parallel",
-    "label": "Line parallelism and perpendicularity",
+    "label": "Paralelismo e perpendicularidade de retas",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -1556,7 +1556,7 @@
   },
   {
     "id": "precalc.analytic.line_forms",
-    "label": "Forms of a line",
+    "label": "Formas da equação de uma reta",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -1575,7 +1575,7 @@
   },
   {
     "id": "precalc.analytic.point_line",
-    "label": "Distance from a point to a line",
+    "label": "Distância de um ponto a uma reta",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -1595,7 +1595,7 @@
   },
   {
     "id": "precalc.analytic.circle_complete",
-    "label": "Completing the square for circles",
+    "label": "Completar quadrados para circunferências",
     "domain": "precalculus",
     "subdomain": "precalculus.analytic",
     "grading_type": "numeric",
@@ -1614,7 +1614,7 @@
   },
   {
     "id": "precalc.trig.radians",
-    "label": "Radian measure",
+    "label": "Medida em radianos",
     "domain": "precalculus",
     "subdomain": "precalculus.trig",
     "grading_type": "numeric",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "precalc.trig.unit_circle",
-    "label": "The unit circle",
+    "label": "O círculo trigonométrico",
     "domain": "precalculus",
     "subdomain": "precalculus.trig",
     "grading_type": "numeric",
@@ -1652,7 +1652,7 @@
   },
   {
     "id": "precalc.trig.law_sines",
-    "label": "The law of sines",
+    "label": "A lei dos senos",
     "domain": "precalculus",
     "subdomain": "precalculus.trig",
     "grading_type": "numeric",
@@ -1671,7 +1671,7 @@
   },
   {
     "id": "precalc.trig.law_cosines",
-    "label": "The law of cosines",
+    "label": "A lei dos cossenos",
     "domain": "precalculus",
     "subdomain": "precalculus.trig",
     "grading_type": "numeric",
@@ -1690,7 +1690,7 @@
   },
   {
     "id": "precalc.trig.identities",
-    "label": "Pythagorean identities",
+    "label": "Identidades pitagóricas",
     "domain": "precalculus",
     "subdomain": "precalculus.trig",
     "grading_type": "numeric",
@@ -1709,7 +1709,7 @@
   },
   {
     "id": "precalc.trig.inverse",
-    "label": "Inverse trigonometric functions",
+    "label": "Funções trigonométricas inversas",
     "domain": "precalculus",
     "subdomain": "precalculus.trig",
     "grading_type": "numeric",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "precalc.trig.graphs",
-    "label": "Graphs of sine and cosine",
+    "label": "Gráficos de seno e cosseno",
     "domain": "precalculus",
     "subdomain": "precalculus.trig",
     "grading_type": "numeric",
@@ -1749,7 +1749,7 @@
   },
   {
     "id": "precalc.trig.harmonic",
-    "label": "Harmonic motion",
+    "label": "Movimento harmônico",
     "domain": "precalculus",
     "subdomain": "precalculus.trig",
     "grading_type": "numeric",
@@ -1768,7 +1768,7 @@
   },
   {
     "id": "precalc.seq.telescoping",
-    "label": "Telescoping sums",
+    "label": "Somas telescópicas",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -1787,7 +1787,7 @@
   },
   {
     "id": "precalc.seq.recurrence",
-    "label": "Closed forms for first-order recurrences",
+    "label": "Formas fechadas para recorrências de primeira ordem",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -1807,7 +1807,7 @@
   },
   {
     "id": "precalc.seq.fibonacci",
-    "label": "Fibonacci numbers",
+    "label": "Números de Fibonacci",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -1826,7 +1826,7 @@
   },
   {
     "id": "precalc.seq.monotone",
-    "label": "Monotonicity of sequences",
+    "label": "Monotonicidade de sequências",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -1845,7 +1845,7 @@
   },
   {
     "id": "precalc.seq.geometric_mean",
-    "label": "Geometric means",
+    "label": "Médias geométricas",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -1864,7 +1864,7 @@
   },
   {
     "id": "precalc.seq.annuity",
-    "label": "Annuities",
+    "label": "Anuidades",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -1884,7 +1884,7 @@
   },
   {
     "id": "precalc.seq.amortization",
-    "label": "Amortisation",
+    "label": "Amortização",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",
@@ -1903,7 +1903,7 @@
   },
   {
     "id": "precalc.seq.series_bound",
-    "label": "Bounds on series remainders",
+    "label": "Limites para restos de séries",
     "domain": "precalculus",
     "subdomain": "precalculus.sequences",
     "grading_type": "numeric",

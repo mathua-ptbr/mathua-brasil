@@ -3,24 +3,35 @@
     "id": "math-for-ml",
     "name": "Mathematics for Machine Learning",
     "description": "Calculus, linear algebra, and probability/statistics foundations for ML, with prerequisites pulled in automatically.",
-    "courses": ["calc1", "linalg", "probstat"]
+    "courses": [
+      "calc1",
+      "linalg",
+      "probstat"
+    ]
   },
   {
     "id": "calculus",
     "name": "Calculus",
     "description": "Single and multivariable calculus path (Calculus I + II).",
-    "courses": ["calc1", "calc2"]
+    "courses": [
+      "calc1",
+      "calc2"
+    ]
   },
   {
     "id": "linear-algebra",
-    "name": "Linear Algebra",
-    "description": "Vectors, matrices, and transformations.",
-    "courses": ["linalg"]
+    "name": "Álgebra Linear",
+    "description": "Vetores, matrizes e transformações.",
+    "courses": [
+      "linalg"
+    ]
   },
   {
     "id": "probability-stats",
-    "name": "Probability & Statistics",
-    "description": "Descriptive statistics, probability, distributions, and inference.",
-    "courses": ["probstat"]
+    "name": "Probabilidade e Estatística",
+    "description": "Estatística descritiva, probabilidade, distribuições e inferência.",
+    "courses": [
+      "probstat"
+    ]
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "id": "arith.add.single",
-    "label": "Single-digit addition",
+    "label": "Adição de um dígito",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -13,7 +13,7 @@
   },
   {
     "id": "arith.add.double",
-    "label": "Two-digit addition",
+    "label": "Adição de dois dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -27,7 +27,7 @@
   },
   {
     "id": "arith.add.carry",
-    "label": "Addition with carrying",
+    "label": "Adição com reagrupamento",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -41,7 +41,7 @@
   },
   {
     "id": "arith.add.triple",
-    "label": "Three-digit addition",
+    "label": "Adição de três dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -55,7 +55,7 @@
   },
   {
     "id": "arith.add.word",
-    "label": "Addition word problems",
+    "label": "Problemas de adição",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -69,7 +69,7 @@
   },
   {
     "id": "arith.sub.single",
-    "label": "Single-digit subtraction",
+    "label": "Subtração de um dígito",
     "domain": "arithmetic",
     "subdomain": "arithmetic.subtraction",
     "grading_type": "numeric",
@@ -83,7 +83,7 @@
   },
   {
     "id": "arith.sub.double",
-    "label": "Two-digit subtraction",
+    "label": "Subtração de dois dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.subtraction",
     "grading_type": "numeric",
@@ -98,7 +98,7 @@
   },
   {
     "id": "arith.sub.borrow",
-    "label": "Subtraction with borrowing",
+    "label": "Subtração com empréstimo",
     "domain": "arithmetic",
     "subdomain": "arithmetic.subtraction",
     "grading_type": "numeric",
@@ -112,7 +112,7 @@
   },
   {
     "id": "arith.sub.word",
-    "label": "Subtraction word problems",
+    "label": "Problemas de subtração",
     "domain": "arithmetic",
     "subdomain": "arithmetic.subtraction",
     "grading_type": "numeric",
@@ -126,7 +126,7 @@
   },
   {
     "id": "arith.place.tens",
-    "label": "Tens and units place value",
+    "label": "Valor posicional: dezenas e unidades",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -140,7 +140,7 @@
   },
   {
     "id": "arith.place.hundreds",
-    "label": "Hundreds place value",
+    "label": "Valor posicional: centenas",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -154,7 +154,7 @@
   },
   {
     "id": "arith.place.thousands",
-    "label": "Thousands place value",
+    "label": "Valor posicional: milhares",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -168,7 +168,7 @@
   },
   {
     "id": "arith.round.tens",
-    "label": "Round to nearest 10",
+    "label": "Arredondar para a dezena mais próxima",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -182,7 +182,7 @@
   },
   {
     "id": "arith.round.hundreds",
-    "label": "Round to nearest 100",
+    "label": "Arredondar para a centena mais próxima",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -196,7 +196,7 @@
   },
   {
     "id": "arith.round.thousands",
-    "label": "Round to nearest 1000",
+    "label": "Arredondar para o milhar mais próximo",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -211,7 +211,7 @@
   },
   {
     "id": "arith.mult.concept",
-    "label": "Multiplication as repeated addition",
+    "label": "Multiplicação como adição repetida",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -225,7 +225,7 @@
   },
   {
     "id": "arith.mult.2_5_10",
-    "label": "Times tables 2, 5 and 10",
+    "label": "Tabuada do 2, 5 e 10",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -239,7 +239,7 @@
   },
   {
     "id": "arith.mult.tables",
-    "label": "Times tables 1 to 12",
+    "label": "Tabuada de 1 a 12",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -253,7 +253,7 @@
   },
   {
     "id": "arith.mult.double",
-    "label": "Multiply two-digit numbers",
+    "label": "Multiplicar números de dois dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -267,7 +267,7 @@
   },
   {
     "id": "arith.mult.triple",
-    "label": "Multiply three-digit by one-digit",
+    "label": "Multiplicar três dígitos por um dígito",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -281,7 +281,7 @@
   },
   {
     "id": "arith.mult.word",
-    "label": "Multiplication word problems",
+    "label": "Problemas de multiplicação",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -295,7 +295,7 @@
   },
   {
     "id": "arith.div.concept",
-    "label": "Division as equal sharing",
+    "label": "Divisão como partilha igual",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -309,7 +309,7 @@
   },
   {
     "id": "arith.div.basic",
-    "label": "Basic division without remainder",
+    "label": "Divisão básica sem resto",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -324,7 +324,7 @@
   },
   {
     "id": "arith.div.remainder",
-    "label": "Division with remainders",
+    "label": "Divisão com resto",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -338,7 +338,7 @@
   },
   {
     "id": "arith.div.long",
-    "label": "Long division",
+    "label": "Divisão longa",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -353,7 +353,7 @@
   },
   {
     "id": "arith.div.word",
-    "label": "Division word problems",
+    "label": "Problemas de divisão",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -367,7 +367,7 @@
   },
   {
     "id": "arith.factor.find",
-    "label": "Find factors of a number",
+    "label": "Encontrar os divisores de um número",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -381,7 +381,7 @@
   },
   {
     "id": "arith.factor.prime",
-    "label": "Identify prime numbers",
+    "label": "Identificar números primos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -395,7 +395,7 @@
   },
   {
     "id": "arith.factor.prime_fact",
-    "label": "Prime factorization",
+    "label": "Fatoração em primos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -409,7 +409,7 @@
   },
   {
     "id": "arith.factor.gcf",
-    "label": "Greatest common factor",
+    "label": "Máximo divisor comum (MDC)",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -423,7 +423,7 @@
   },
   {
     "id": "arith.factor.lcm",
-    "label": "Least common multiple",
+    "label": "Mínimo múltiplo comum (MMC)",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -437,7 +437,7 @@
   },
   {
     "id": "arith.factor.composite",
-    "label": "Identify composite numbers",
+    "label": "Identificar números compostos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -451,7 +451,7 @@
   },
   {
     "id": "arith.exp.concept",
-    "label": "Exponents: base and power",
+    "label": "Potências: base e expoente",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "numeric",
@@ -465,7 +465,7 @@
   },
   {
     "id": "arith.exp.evaluate",
-    "label": "Evaluate simple exponents",
+    "label": "Calcular potências simples",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "numeric",
@@ -479,7 +479,7 @@
   },
   {
     "id": "arith.exp.product_rule",
-    "label": "Exponent product rule: x^a times x^b",
+    "label": "Produto de potências de mesma base: x^a vezes x^b",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "expression",
@@ -493,7 +493,7 @@
   },
   {
     "id": "arith.exp.quotient_rule",
-    "label": "Exponent quotient rule: x^a divided by x^b",
+    "label": "Quociente de potências de mesma base: x^a dividido por x^b",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "expression",
@@ -507,7 +507,7 @@
   },
   {
     "id": "arith.exp.power_rule",
-    "label": "Power of a power rule: (x^a)^b",
+    "label": "Potência de potência: (x^a)^b",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "expression",
@@ -521,7 +521,7 @@
   },
   {
     "id": "arith.sqrt.perfect",
-    "label": "Square roots of perfect squares",
+    "label": "Raízes quadradas de quadrados perfeitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "numeric",
@@ -535,7 +535,7 @@
   },
   {
     "id": "arith.sqrt.simplify",
-    "label": "Simplify square roots",
+    "label": "Simplificar raízes quadradas",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "numeric",
@@ -550,7 +550,7 @@
   },
   {
     "id": "arith.neg.number_line",
-    "label": "Negative numbers on number line",
+    "label": "Números negativos na reta numérica",
     "domain": "arithmetic",
     "subdomain": "arithmetic.negatives",
     "grading_type": "numeric",
@@ -562,7 +562,7 @@
   },
   {
     "id": "arith.neg.add_sub",
-    "label": "Add and subtract negative numbers",
+    "label": "Adicionar e subtrair números negativos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.negatives",
     "grading_type": "numeric",
@@ -577,7 +577,7 @@
   },
   {
     "id": "arith.neg.mult_div",
-    "label": "Multiply and divide with negatives",
+    "label": "Multiplicar e dividir com negativos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.negatives",
     "grading_type": "numeric",
@@ -592,7 +592,7 @@
   },
   {
     "id": "arith.order_ops.basic",
-    "label": "Order of operations without exponents",
+    "label": "Ordem das operações sem expoentes",
     "domain": "arithmetic",
     "subdomain": "arithmetic.order_of_operations",
     "grading_type": "numeric",
@@ -607,7 +607,7 @@
   },
   {
     "id": "arith.order_ops.full",
-    "label": "BODMAS with exponents",
+    "label": "PEMDAS com potências (ordem completa)",
     "domain": "arithmetic",
     "subdomain": "arithmetic.order_of_operations",
     "grading_type": "numeric",
@@ -622,7 +622,7 @@
   },
   {
     "id": "arith.order_ops.nested",
-    "label": "Nested parentheses in order of operations",
+    "label": "Parênteses aninhados na ordem das operações",
     "domain": "arithmetic",
     "subdomain": "arithmetic.order_of_operations",
     "grading_type": "numeric",
@@ -636,7 +636,7 @@
   },
   {
     "id": "arith.dec.intro",
-    "label": "Read and write decimals to hundredths",
+    "label": "Ler e escrever decimais até os centésimos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.decimals_intro",
     "grading_type": "numeric",
@@ -651,7 +651,7 @@
   },
   {
     "id": "arith.compare.whole",
-    "label": "Compare and order whole numbers",
+    "label": "Comparar e ordenar números inteiros",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "tuple",
@@ -665,7 +665,7 @@
   },
   {
     "id": "arith.place.expanded",
-    "label": "Expanded form of whole numbers",
+    "label": "Forma expandida de números inteiros",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "tuple",
@@ -679,7 +679,7 @@
   },
   {
     "id": "arith.place.powers_ten",
-    "label": "Multiply and divide by powers of ten",
+    "label": "Multiplicar e dividir por potências de dez",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -694,7 +694,7 @@
   },
   {
     "id": "arith.estimate.sum",
-    "label": "Estimate sums and differences",
+    "label": "Estimar somas e diferenças",
     "domain": "arithmetic",
     "subdomain": "arithmetic.estimation",
     "grading_type": "numeric",
@@ -710,7 +710,7 @@
   },
   {
     "id": "arith.estimate.product",
-    "label": "Estimate products by rounding",
+    "label": "Estimar produtos por arredondamento",
     "domain": "arithmetic",
     "subdomain": "arithmetic.estimation",
     "grading_type": "numeric",
@@ -726,7 +726,7 @@
   },
   {
     "id": "arith.word.multi_step",
-    "label": "Multi-step whole-number word problems",
+    "label": "Problemas de várias etapas com números inteiros",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -743,7 +743,7 @@
   },
   {
     "id": "arith.div.interpret_remainder",
-    "label": "Interpret a remainder in context",
+    "label": "Interpretar o resto em contexto",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -757,7 +757,7 @@
   },
   {
     "id": "arith.div.zero",
-    "label": "Division by zero",
+    "label": "Divisão por zero",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -771,7 +771,7 @@
   },
   {
     "id": "arith.neg.word",
-    "label": "Integer word problems",
+    "label": "Problemas com números inteiros",
     "domain": "arithmetic",
     "subdomain": "arithmetic.negatives",
     "grading_type": "numeric",
@@ -785,7 +785,7 @@
   },
   {
     "id": "arith.exp.negative_base",
-    "label": "Powers with negative bases",
+    "label": "Potências com base negativa",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "numeric",
@@ -800,7 +800,7 @@
   },
   {
     "id": "arith.exp.power_product",
-    "label": "Power of a product",
+    "label": "Potência de um produto",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "expression",
@@ -815,7 +815,7 @@
   },
   {
     "id": "arith.exp.power_quotient",
-    "label": "Power of a quotient",
+    "label": "Potência de um quociente",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "expression",
@@ -830,7 +830,7 @@
   },
   {
     "id": "arith.sqrt.cube",
-    "label": "Cube roots of perfect cubes",
+    "label": "Raízes cúbicas de cubos perfeitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "numeric",
@@ -844,7 +844,7 @@
   },
   {
     "id": "arith.sqrt.estimate",
-    "label": "Estimate square roots between integers",
+    "label": "Estimar raízes quadradas entre inteiros",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "tuple",
@@ -858,7 +858,7 @@
   },
   {
     "id": "arith.mult.two_by_two",
-    "label": "Multiply two two-digit numbers",
+    "label": "Multiplicar dois números de dois dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -873,7 +873,7 @@
   },
   {
     "id": "arith.div.two_digit_divisor",
-    "label": "Divide by a two-digit divisor",
+    "label": "Dividir por um divisor de dois dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -888,7 +888,7 @@
   },
   {
     "id": "arith.factor.divisibility",
-    "label": "Divisibility rules for whole numbers",
+    "label": "Regras de divisibilidade dos números inteiros",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -903,7 +903,7 @@
   },
   {
     "id": "arith.sub.zeros",
-    "label": "Subtraction across zeros",
+    "label": "Subtração com zeros",
     "domain": "arithmetic",
     "subdomain": "arithmetic.subtraction",
     "grading_type": "numeric",
@@ -918,7 +918,7 @@
   },
   {
     "id": "arith.ops.fact_families",
-    "label": "Fact families",
+    "label": "Famílias de fatos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -933,7 +933,7 @@
   },
   {
     "id": "arith.place.millions",
-    "label": "Place value to millions",
+    "label": "Valor posicional até os milhões",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -948,7 +948,7 @@
   },
   {
     "id": "arith.add.missing_addend",
-    "label": "Missing addends",
+    "label": "Parcelas desconhecidas",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -963,7 +963,7 @@
   },
   {
     "id": "arith.estimate.quotient",
-    "label": "Estimate quotients",
+    "label": "Estimar quocientes",
     "domain": "arithmetic",
     "subdomain": "arithmetic.estimation",
     "grading_type": "numeric",
@@ -978,7 +978,7 @@
   },
   {
     "id": "arith.factor.multiple",
-    "label": "Multiples of a number",
+    "label": "Múltiplos de um número",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -993,7 +993,7 @@
   },
   {
     "id": "arith.neg.compare",
-    "label": "Comparing negative numbers",
+    "label": "Comparar números negativos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.negatives",
     "grading_type": "numeric",
@@ -1008,7 +1008,7 @@
   },
   {
     "id": "arith.factor.even_odd",
-    "label": "Even and odd numbers",
+    "label": "Números pares e ímpares",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -1023,7 +1023,7 @@
   },
   {
     "id": "arith.exp.standard_form",
-    "label": "Numbers in standard form",
+    "label": "Números em notação científica",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "numeric",
@@ -1038,7 +1038,7 @@
   },
   {
     "id": "arith.place.binary",
-    "label": "Binary place value",
+    "label": "Valor posicional binário",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -1052,7 +1052,7 @@
   },
   {
     "id": "arith.ops.making_ten",
-    "label": "Making ten",
+    "label": "Formar dez",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -1066,7 +1066,7 @@
   },
   {
     "id": "arith.mult.partial_products",
-    "label": "Partial products",
+    "label": "Produtos parciais",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -1080,7 +1080,7 @@
   },
   {
     "id": "arith.place.base_five",
-    "label": "Base-five place value",
+    "label": "Valor posicional na base cinco",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -1094,7 +1094,7 @@
   },
   {
     "id": "arith.place.roman",
-    "label": "Roman numerals",
+    "label": "Números romanos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -1108,7 +1108,7 @@
   },
   {
     "id": "arith.place.tally",
-    "label": "Tally marks and unary counting",
+    "label": "Marcas de contagem e contagem unária",
     "domain": "arithmetic",
     "subdomain": "arithmetic.place_value",
     "grading_type": "numeric",
@@ -1122,7 +1122,7 @@
   },
   {
     "id": "arith.ops.doubling_halving",
-    "label": "Doubling and halving",
+    "label": "Dobrar e dividir pela metade",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -1136,7 +1136,7 @@
   },
   {
     "id": "arith.ops.compensation",
-    "label": "Compensation in addition and subtraction",
+    "label": "Compensação na adição e na subtração",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -1150,7 +1150,7 @@
   },
   {
     "id": "arith.ops.near_doubles",
-    "label": "Near doubles",
+    "label": "Quase dobros",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -1164,7 +1164,7 @@
   },
   {
     "id": "arith.div.partial_quotients",
-    "label": "Partial quotients",
+    "label": "Quocientes parciais",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -1178,7 +1178,7 @@
   },
   {
     "id": "arith.mult.area_model",
-    "label": "The area model of multiplication",
+    "label": "O modelo de área da multiplicação",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -1192,7 +1192,7 @@
   },
   {
     "id": "arith.mult.lattice",
-    "label": "Lattice multiplication",
+    "label": "Multiplicação em grade",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -1206,7 +1206,7 @@
   },
   {
     "id": "arith.factor.square_numbers",
-    "label": "Square numbers",
+    "label": "Números quadrados",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -1220,7 +1220,7 @@
   },
   {
     "id": "arith.factor.triangular_numbers",
-    "label": "Triangular numbers",
+    "label": "Números triangulares",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -1234,7 +1234,7 @@
   },
   {
     "id": "arith.ops.factorial_notation",
-    "label": "Factorial notation",
+    "label": "Notação fatorial",
     "domain": "arithmetic",
     "subdomain": "arithmetic.exponents",
     "grading_type": "numeric",
@@ -1248,7 +1248,7 @@
   },
   {
     "id": "arith.factor.gcf_lcm_word",
-    "label": "GCF and LCM word problems",
+    "label": "Problemas com MDC e MMC",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -1263,7 +1263,7 @@
   },
   {
     "id": "arith.time.elapsed",
-    "label": "Elapsed time",
+    "label": "Tempo decorrido",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1277,7 +1277,7 @@
   },
   {
     "id": "arith.money.change",
-    "label": "Making change",
+    "label": "Calcular o troco",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1292,7 +1292,7 @@
   },
   {
     "id": "arith.add.three_addends",
-    "label": "Three-addend column addition",
+    "label": "Adição em colunas com três parcelas",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -1306,7 +1306,7 @@
   },
   {
     "id": "arith.add.four_digit",
-    "label": "Four-digit addition",
+    "label": "Adição de quatro dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -1320,7 +1320,7 @@
   },
   {
     "id": "arith.add.regroup_twice",
-    "label": "Addition with regrouping in two columns",
+    "label": "Adição com reagrupamento em duas colunas",
     "domain": "arithmetic",
     "subdomain": "arithmetic.addition",
     "grading_type": "numeric",
@@ -1334,7 +1334,7 @@
   },
   {
     "id": "arith.sub.four_digit",
-    "label": "Four-digit subtraction",
+    "label": "Subtração de quatro dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.subtraction",
     "grading_type": "numeric",
@@ -1348,7 +1348,7 @@
   },
   {
     "id": "arith.sub.regroup_twice",
-    "label": "Subtraction with regrouping in two columns",
+    "label": "Subtração com reagrupamento em duas colunas",
     "domain": "arithmetic",
     "subdomain": "arithmetic.subtraction",
     "grading_type": "numeric",
@@ -1362,7 +1362,7 @@
   },
   {
     "id": "arith.sub.missing_subtrahend",
-    "label": "Missing subtrahend",
+    "label": "Subtraendo desconhecido",
     "domain": "arithmetic",
     "subdomain": "arithmetic.subtraction",
     "grading_type": "numeric",
@@ -1376,7 +1376,7 @@
   },
   {
     "id": "arith.mult.three_by_two",
-    "label": "Multiplying a three-digit number by a two-digit number",
+    "label": "Multiplicar um número de três dígitos por um de dois dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -1390,7 +1390,7 @@
   },
   {
     "id": "arith.mult.powers_ten",
-    "label": "Multiplying by powers of ten",
+    "label": "Multiplicar por potências de dez",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -1404,7 +1404,7 @@
   },
   {
     "id": "arith.mult.three_by_three",
-    "label": "Multiplying two three-digit numbers",
+    "label": "Multiplicar dois números de três dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.multiplication",
     "grading_type": "numeric",
@@ -1418,7 +1418,7 @@
   },
   {
     "id": "arith.div.three_digit_divisor",
-    "label": "Dividing by a three-digit divisor",
+    "label": "Dividir por um divisor de três dígitos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -1432,7 +1432,7 @@
   },
   {
     "id": "arith.div.average",
-    "label": "Finding the mean of four numbers",
+    "label": "Calcular a média de quatro números",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -1446,7 +1446,7 @@
   },
   {
     "id": "arith.div.missing_dividend",
-    "label": "Missing dividend from quotient and remainder",
+    "label": "Dividendo desconhecido a partir do quociente e do resto",
     "domain": "arithmetic",
     "subdomain": "arithmetic.division",
     "grading_type": "numeric",
@@ -1460,7 +1460,7 @@
   },
   {
     "id": "arith.estimate.compatible",
-    "label": "Estimating quotients with compatible numbers",
+    "label": "Estimar quocientes com números compatíveis",
     "domain": "arithmetic",
     "subdomain": "arithmetic.estimation",
     "grading_type": "numeric",
@@ -1474,7 +1474,7 @@
   },
   {
     "id": "arith.estimate.reasonableness",
-    "label": "Checking reasonableness of a sum",
+    "label": "Verificar a razoabilidade de uma soma",
     "domain": "arithmetic",
     "subdomain": "arithmetic.estimation",
     "grading_type": "numeric",
@@ -1488,7 +1488,7 @@
   },
   {
     "id": "arith.neg.temperature",
-    "label": "Temperature change",
+    "label": "Variação de temperatura",
     "domain": "arithmetic",
     "subdomain": "arithmetic.negatives",
     "grading_type": "numeric",
@@ -1502,7 +1502,7 @@
   },
   {
     "id": "arith.neg.elevation",
-    "label": "Elevation difference",
+    "label": "Diferença de altitude",
     "domain": "arithmetic",
     "subdomain": "arithmetic.negatives",
     "grading_type": "numeric",
@@ -1516,7 +1516,7 @@
   },
   {
     "id": "arith.order_ops.brackets",
-    "label": "Order of operations with brackets",
+    "label": "Ordem das operações com colchetes",
     "domain": "arithmetic",
     "subdomain": "arithmetic.order_of_operations",
     "grading_type": "numeric",
@@ -1530,7 +1530,7 @@
   },
   {
     "id": "arith.order_ops.negatives",
-    "label": "Order of operations with negatives and brackets",
+    "label": "Ordem das operações com negativos e colchetes",
     "domain": "arithmetic",
     "subdomain": "arithmetic.order_of_operations",
     "grading_type": "numeric",
@@ -1545,7 +1545,7 @@
   },
   {
     "id": "arith.word.unit_rate",
-    "label": "Unit rate word problems",
+    "label": "Problemas com taxa unitária",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1560,7 +1560,7 @@
   },
   {
     "id": "arith.word.comparison",
-    "label": "Comparison word problems",
+    "label": "Problemas de comparação",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1574,7 +1574,7 @@
   },
   {
     "id": "arith.dec.compare",
-    "label": "Comparing decimals",
+    "label": "Comparar decimais",
     "domain": "arithmetic",
     "subdomain": "arithmetic.decimals_intro",
     "grading_type": "numeric",
@@ -1588,7 +1588,7 @@
   },
   {
     "id": "arith.dec.add",
-    "label": "Adding decimals",
+    "label": "Adicionar decimais",
     "domain": "arithmetic",
     "subdomain": "arithmetic.decimals_intro",
     "grading_type": "numeric",
@@ -1602,7 +1602,7 @@
   },
   {
     "id": "arith.money.total",
-    "label": "Adding money amounts",
+    "label": "Adicionar quantias em dinheiro",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1616,7 +1616,7 @@
   },
   {
     "id": "arith.money.discount",
-    "label": "Calculating a discount",
+    "label": "Calcular um desconto",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1631,7 +1631,7 @@
   },
   {
     "id": "arith.money.unit_price",
-    "label": "Unit price from a total",
+    "label": "Preço unitário a partir de um total",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1645,7 +1645,7 @@
   },
   {
     "id": "arith.time.convert",
-    "label": "Converting hours and minutes",
+    "label": "Converter horas e minutos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1659,7 +1659,7 @@
   },
   {
     "id": "arith.time.duration",
-    "label": "Elapsed minutes between two times",
+    "label": "Minutos decorridos entre dois horários",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1673,7 +1673,7 @@
   },
   {
     "id": "arith.time.pace",
-    "label": "Pace in minutes per kilometre",
+    "label": "Ritmo em minutos por quilômetro",
     "domain": "arithmetic",
     "subdomain": "arithmetic.word_problems",
     "grading_type": "numeric",
@@ -1687,7 +1687,7 @@
   },
   {
     "id": "arith.factor.divisor_count",
-    "label": "Number of positive divisors",
+    "label": "Número de divisores positivos",
     "domain": "arithmetic",
     "subdomain": "arithmetic.factors",
     "grading_type": "numeric",
@@ -1701,7 +1701,7 @@
   },
   {
     "id": "arith.order_ops.exponents",
-    "label": "Order of operations with exponents",
+    "label": "Ordem das operações com expoentes",
     "domain": "arithmetic",
     "subdomain": "arithmetic.order_of_operations",
     "grading_type": "numeric",
