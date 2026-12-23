@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inequality",
-    "section": "The inequality",
+    "label": "A desigualdade",
+    "section": "A desigualdade",
     "subgoals": [
-      "State the triangle inequality",
-      "Test three lengths",
-      "Recognise the degenerate case"
+      "Enunciar a desigualdade triangular",
+      "Testar três comprimentos",
+      "Reconhecer o caso degenerado"
     ]
   },
   {
-    "label": "The smallest and largest sides",
-    "section": "The smallest and largest sides",
+    "label": "O menor e o maior lado",
+    "section": "O menor e o maior lado",
     "subgoals": [
-      "Bound the third side from above",
-      "Bound it from below",
-      "Find the extreme whole numbers"
+      "Limitar o terceiro lado por cima",
+      "Limitá-lo por baixo",
+      "Encontrar os números inteiros extremos"
     ]
   },
   {
-    "label": "Why it holds",
-    "section": "Why it holds",
+    "label": "Por que ela vale",
+    "section": "Por que ela vale",
     "subgoals": [
-      "Argue from the shortest path",
-      "See why the inequality is strict",
-      "Connect it to the distance formula"
+      "Argumentar a partir do caminho mais curto",
+      "Entender por que a desigualdade é estrita",
+      "Relacioná-la à fórmula da distância"
     ]
   }
 ]

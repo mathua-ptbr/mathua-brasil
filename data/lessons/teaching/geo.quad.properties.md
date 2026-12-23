@@ -1,27 +1,27 @@
-# Properties of special quadrilaterals
+# Propriedades de quadriláteros especiais
 
-This lesson develops properties of special quadrilaterals through three connected ideas. Each section adds one layer, gives a worked way to think about the figure and ends with what you should be able to do.
+Esta aula desenvolve as propriedades dos quadriláteros especiais por meio de três ideias conectadas. Cada seção acrescenta uma camada, apresenta uma forma resolvida de pensar sobre a figura e termina com o que você deve ser capaz de fazer.
 
-## Parallelograms
+## Paralelogramos
 
-Parallelograms is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Paralelogramos é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in parallelograms.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identificar os objetos e rótulos usados em paralelogramos.
+- Aplicar a relação a um exemplo numérico ou de coordenadas.
+- Conferir a resposta com a geometria e com as outras seções.
 
-## Rectangles, Rhombi and Squares
+## Retângulos, losangos e quadrados
 
-Rectangles, Rhombi and Squares is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Retângulos, losangos e quadrados é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in rectangles, rhombi and squares.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identificar os objetos e rótulos usados em retângulos, losangos e quadrados.
+- Aplicar a relação a um exemplo numérico ou de coordenadas.
+- Conferir a resposta com a geometria e com as outras seções.
 
-## Angles and Diagonals
+## Ângulos e diagonais
 
-Angles and Diagonals is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Ângulos e diagonais é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in angles and diagonals.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identificar os objetos e rótulos usados em ângulos e diagonais.
+- Aplicar a relação a um exemplo numérico ou de coordenadas.
+- Conferir a resposta com a geometria e com as outras seções.

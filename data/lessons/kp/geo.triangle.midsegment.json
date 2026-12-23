@@ -1,29 +1,29 @@
 [
   {
-    "label": "Half of the third side",
-    "section": "Half of the third side",
+    "label": "Metade do terceiro lado",
+    "section": "Metade do terceiro lado",
     "subgoals": [
-      "State both properties",
-      "Compute a midsegment",
-      "Say why parallelism matters"
+      "Enunciar as duas propriedades",
+      "Calcular um segmento médio",
+      "Explicar por que o paralelismo importa"
     ]
   },
   {
-    "label": "Why it is half",
-    "section": "Why it is half",
+    "label": "Por que é a metade",
+    "section": "Por que é a metade",
     "subgoals": [
-      "Find the similar triangle",
-      "Give the similarity ratio",
-      "Conclude the parallelism"
+      "Encontrar o triângulo semelhante",
+      "Indicar a razão de semelhança",
+      "Concluir o paralelismo"
     ]
   },
   {
-    "label": "Three midsegments",
-    "section": "Three midsegments",
+    "label": "Três segmentos médios",
+    "section": "Três segmentos médios",
     "subgoals": [
-      "Divide the triangle into four",
-      "Identify the congruent copies",
-      "Compute the area ratio"
+      "Dividir o triângulo em quatro",
+      "Identificar as cópias congruentes",
+      "Calcular a razão entre as áreas"
     ]
   }
 ]

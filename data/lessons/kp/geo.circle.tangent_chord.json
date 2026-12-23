@@ -1,29 +1,29 @@
 [
   {
-    "label": "The tangent-chord angle",
-    "section": "The tangent-chord angle",
+    "label": "O ângulo de tangente e corda",
+    "section": "O ângulo entre a reta tangente e a corda",
     "subgoals": [
-      "Identify the angle",
-      "Halve the intercepted arc",
-      "Compute an angle"
+      "Identificar o ângulo",
+      "Dividir o arco interceptado pela metade",
+      "Calcular um ângulo"
     ]
   },
   {
-    "label": "Half the intercepted arc",
-    "section": "Half the intercepted arc",
+    "label": "Metade do arco interceptado",
+    "section": "Metade do arco interceptado",
     "subgoals": [
-      "Compare with the inscribed angle",
-      "Describe the limiting argument",
-      "See why the half survives"
+      "Comparar com o ângulo inscrito",
+      "Descrever o argumento do limite",
+      "Entender por que a metade permanece"
     ]
   },
   {
-    "label": "The same halving as before",
-    "section": "The same halving as before",
+    "label": "A mesma divisão pela metade de antes",
+    "section": "A mesma divisão pela metade de antes",
     "subgoals": [
-      "Locate the vertex",
-      "Name the three cases",
-      "Choose the right theorem"
+      "Localizar o vértice",
+      "Nomear os três casos",
+      "Escolher o teorema correto"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adding the third dimension",
-    "section": "Adding the third dimension",
+    "label": "Adicionando a terceira dimensão",
+    "section": "Adicionando a terceira dimensão",
     "subgoals": [
-      "Write the three-dimensional formula",
-      "Explain it as Pythagoras twice",
-      "Compute a distance"
+      "Escrever a fórmula tridimensional",
+      "Explicá-la como Pitágoras duas vezes",
+      "Calcular uma distância"
     ]
   },
   {
-    "label": "A Pythagorean quadruple",
-    "section": "A Pythagorean quadruple",
+    "label": "Um quádruplo pitagórico",
+    "section": "Uma quádrupla pitagórica",
     "subgoals": [
-      "Recognise a quadruple",
-      "Keep an exact square root",
-      "Avoid rounding"
+      "Reconhecer um quádruplo",
+      "Manter uma raiz quadrada exata",
+      "Evitar arredondamentos"
     ]
   },
   {
-    "label": "The same formula everywhere",
-    "section": "The same formula everywhere",
+    "label": "A mesma fórmula em toda parte",
+    "section": "A mesma fórmula em toda parte",
     "subgoals": [
-      "Extend it to any dimension",
-      "Read a vector's length",
-      "See why it is a definition"
+      "Estendê-la para qualquer dimensão",
+      "Ler o comprimento de um vetor",
+      "Ver por que é uma definição"
     ]
   }
 ]

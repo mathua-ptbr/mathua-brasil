@@ -1,21 +1,21 @@
-# Isometries and their invariants
+# Isometrias e suas invariantes
 
-## Distance preservation
+## Preservação de distâncias
 
-An isometry preserves distance. Translations, rotations and reflections are isometries. A dilation is not an isometry because it changes lengths.
+Uma isometria preserva distâncias. Translações, rotações e reflexões são isometrias. Uma dilatação não é uma isometria porque altera comprimentos.
 
-To test whether a map is an isometry, compare the distance between two points with the distance between their images. Equal distances for all pairs are required.
+Para testar se uma transformação é uma isometria, compare a distância entre dois pontos com a distância entre suas imagens. É necessário que as distâncias sejam iguais para todos os pares.
 
-## Orientation
+## Orientação
 
-Reflections reverse orientation, while translations and rotations preserve it. Orientation is a sign, often positive for preserved and negative for reversed.
+As reflexões invertem a orientação, enquanto as translações e as rotações a preservam. A orientação é um sinal, geralmente positivo quando preservada e negativo quando invertida.
 
-A composition of two reflections preserves orientation. A composition of one reflection and one rotation reverses it. The parity of the number of reflections decides the sign.
+Uma composição de duas reflexões preserva a orientação. Uma composição de uma reflexão e uma rotação a inverte. A paridade do número de reflexões decide o sinal.
 
-## Classifying an isometry
+## Classificando uma isometria
 
-An isometry of the plane is a translation, a rotation, a reflection or a glide reflection. Fixed points and orientation help identify which one.
+Uma isometria do plano é uma translação, uma rotação, uma reflexão ou uma reflexão com deslizamento. Pontos fixos e orientação ajudam a identificar qual delas é.
 
-A translation has no fixed points and preserves orientation. A rotation has one fixed point and preserves orientation. A reflection has a line of fixed points and reverses orientation.
+Uma translação não tem pontos fixos e preserva a orientação. Uma rotação tem um ponto fixo e preserva a orientação. Uma reflexão tem uma reta de pontos fixos e inverte a orientação.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da questão original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

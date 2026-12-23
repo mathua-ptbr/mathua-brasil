@@ -1,29 +1,29 @@
 [
   {
-    "label": "Slicing a Solid",
-    "section": "Slicing a Solid",
+    "label": "Cortando um sólido",
+    "section": "Fatiar um sólido",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Areas of Slices",
-    "section": "Areas of Slices",
+    "label": "Áreas das seções",
+    "section": "Áreas das fatias",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Counting Faces and Sections",
-    "section": "Counting Faces and Sections",
+    "label": "Contando faces e seções",
+    "section": "Contar faces e seções",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

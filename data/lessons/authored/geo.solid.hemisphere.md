@@ -1,23 +1,23 @@
-# Hemispheres
+# Hemisférios
 
 ## Volume
 
-A hemisphere is half a sphere. Its volume is half of four thirds pi r cubed, which simplifies to two thirds pi r cubed.
+Um hemisfério é metade de uma esfera. Seu volume é metade de quatro terços de pi r ao cubo, o que simplifica para dois terços de pi r ao cubo.
 
-Use the same radius as the full sphere. The flat circular face does not change the radius.
+Use o mesmo raio da esfera completa. A face circular plana não altera o raio.
 
-## Curved surface
+## Superfície curva
 
-The curved surface area of a hemisphere is half the surface area of the full sphere, or two pi r squared. This counts only the dome, not the flat circular base.
+A área da superfície curva de um hemisfério é metade da área da superfície da esfera completa, ou dois pi r ao quadrado. Isso conta apenas a calota, não a base circular plana.
 
-Read the question carefully. Curved surface area and total surface area differ by the area of the base.
+Leia a questão com atenção. A área da superfície curva e a área da superfície total diferem pela área da base.
 
-## Total surface
+## Superfície total
 
-The total surface area adds the flat circular base to the curved surface. The base has area pi r squared, so the total is three pi r squared.
+A área da superfície total adiciona a base circular plana à superfície curva. A base tem área pi r ao quadrado, então o total é três pi r ao quadrado.
 
-Check that the total is larger than the curved area. The difference must equal the area of the base.
+Verifique se o total é maior que a área curva. A diferença deve ser igual à área da base.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da questão original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.
 
-A hemisphere is not a sphere with half the surface area of every kind. The dome and the flat base are different surfaces, and a question that asks for surface area must say which one it means. The curved area is two pi r squared, the base is pi r squared and the total is three pi r squared. When you check the answer, compare the total with the curved area and confirm that the difference is exactly the base. This check catches the common error of doubling the curved area or forgetting the flat face.
+Um hemisfério não é uma esfera com metade da área da superfície de todos os tipos. A calota e a base plana são superfícies diferentes, e uma questão que pede a área da superfície deve dizer a qual delas se refere. A área curva é dois pi r ao quadrado, a base é pi r ao quadrado e o total é três pi r ao quadrado. Ao conferir a resposta, compare o total com a área curva e confirme que a diferença é exatamente a base. Essa verificação detecta o erro comum de dobrar a área curva ou esquecer a face plana.

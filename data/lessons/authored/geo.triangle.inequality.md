@@ -1,23 +1,23 @@
-# The triangle inequality
+# A desigualdade triangular
 
-## The inequality
+## A desigualdade
 
-Any two sides of a triangle together are longer than the third:
+Quaisquer dois lados de um triângulo, juntos, são maiores que o terceiro:
 
 \[
 a + b > c
 \]
 
-for every assignment of the three sides. A set of three lengths that fails this for even one pairing cannot be assembled into a triangle at all.
+para qualquer atribuição dos três lados. Um conjunto de três comprimentos que não satisfaça isso para nem que seja um único emparelhamento não pode ser montado como um triângulo de forma alguma.
 
-## The smallest and largest sides
+## O menor e o maior lado
 
-Given two sides, the inequality bounds the third from both directions. It must be shorter than their sum and longer than their difference. For sides of 5 and 8, the third side lies strictly between 3 and 13.
+Dados dois lados, a desigualdade limita o terceiro nos dois sentidos. Ele deve ser menor que a soma deles e maior que a diferença entre eles. Para lados de 5 e 8, o terceiro lado fica estritamente entre 3 e 13.
 
-Working in whole numbers, the largest possible third side is 12 and the smallest is 4, and both bounds come from the single inequality read in the two directions.
+Trabalhando com números inteiros, o maior terceiro lado possível é 12 e o menor é 4, e ambos os limites vêm da única desigualdade lida nos dois sentidos.
 
-## Why it holds
+## Por que ela vale
 
-The shortest path between two points is the straight line, so going from one endpoint to the other by way of the third vertex can only be longer. That is the whole proof, and it is also why the inequality is strict: the equality case is a degenerate triangle whose vertices lie on one line.
+O caminho mais curto entre dois pontos é a linha reta, então ir de um extremo ao outro passando pelo terceiro vértice só pode ser mais longo. Essa é toda a demonstração, e é também por isso que a desigualdade é estrita: o caso de igualdade é um triângulo degenerado cujos vértices estão sobre uma mesma reta.
 
-The same reasoning gives the distance formula in the plane, and it is why a route through a waypoint is never shorter than the direct route.
+O mesmo raciocínio fornece a fórmula da distância no plano, e é por isso que um trajeto passando por um ponto intermediário nunca é mais curto que o trajeto direto.

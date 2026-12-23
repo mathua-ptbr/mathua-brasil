@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Vocabulary",
-    "section": "The Vocabulary",
+    "label": "O Vocabulário",
+    "section": "O Vocabulário",
     "subgoals": [
-      "Run the radius from center to edge",
-      "Double the radius through the center for the diameter",
-      "Join any two edge points for a chord"
+      "Trace o raio do centro até a borda",
+      "Dobre o raio passando pelo centro para obter o diâmetro",
+      "Una dois pontos quaisquer da borda para formar uma corda"
     ]
   },
   {
-    "label": "Naming Arcs",
-    "section": "Naming Arcs",
+    "label": "Nomeando Arcos",
+    "section": "Nomeando Arcos",
     "subgoals": [
-      "Name an arc by its two endpoints",
-      "Split the circle into 180-degree semicircles",
-      "Sort leftover arcs into minor and major"
+      "Nomeie um arco por seus dois extremos",
+      "Divida o círculo em semicírculos de 180 graus",
+      "Classifique os arcos restantes em menor e maior"
     ]
   },
   {
-    "label": "Drill: radius 6 and the 9-inch chord test",
+    "label": "Treino: raio 6 e o teste da corda de 23 cm",
     "section": "",
     "subgoals": [
-      "Double 6 to a 12 cm diameter",
-      "Cap every chord at the diameter",
-      "Reject radius 4 against a 9-inch chord"
+      "Dobre 6 para obter um diâmetro de 12 cm",
+      "Limite toda corda ao diâmetro",
+      "Rejeite o raio 4 contra uma corda de 23 cm"
     ]
   }
 ]

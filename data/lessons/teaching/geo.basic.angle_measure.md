@@ -1,46 +1,45 @@
-> Hand-authored lesson for the Mathua project.
-# Measuring Angles in Degrees
+# Medindo Ângulos em Graus
 
-Angles are measured with a unit called the **degree**, written $^\circ$. One degree is $\frac{1}{360}$ of a full circle, so a complete turn is $360^\circ$, a straight line is $180^\circ$, and a square corner (a right angle) is $90^\circ$.
+Ângulos são medidos com uma unidade chamada **grau**, escrita $^\circ$. Um grau é $\frac{1}{360}$ de um círculo completo, então uma volta completa é $360^\circ$, uma reta é $180^\circ$ e um canto de quadrado (um ângulo reto) é $90^\circ$.
 
-## Using a Protractor
+## Usando um Transferidor
 
-A **protractor** is the tool for measuring angles. To measure $\angle ABC$:
+Um **transferidor** é a ferramenta para medir ângulos. Para medir $\angle ABC$:
 
-1. Place the protractor's center point on the vertex $B$.
-2. Line up the $0^\circ$ mark with side $BA$.
-3. Read the scale where side $BC$ crosses the protractor. Choose the scale that starts at $0^\circ$.
+1. Coloque o ponto central do transferidor sobre o vértice $B$.
+2. Alinhe a marca de $0^\circ$ com o lado $BA$.
+3. Leia a escala onde o lado $BC$ cruza o transferidor. Escolha a escala que começa em $0^\circ$.
 
-## Comparing Angle Measures
+## Comparando Medidas de Ângulos
 
-The measure lets us sort angles precisely:
+A medida nos permite ordenar ângulos com precisão:
 
-- Acute: $m\angle < 90^\circ$
-- Right: $m\angle = 90^\circ$
-- Obtuse: $90^\circ < m\angle < 180^\circ$
+- Agudo: $m\angle < 90^\circ$
+- Reto: $m\angle = 90^\circ$
+- Obtuso: $90^\circ < m\angle < 180^\circ$
 
-We write $m\angle ABC$ for "the measure of angle $ABC$." Two angles are **congruent** if they have equal measures.
+Escrevemos $m\angle ABC$ para "a medida do ângulo $ABC$". Dois ângulos são **congruentes** se têm medidas iguais.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-A protractor shows ray $BA$ at $0^\circ$ and ray $BC$ crossing the scale at 65. Classify $\angle ABC$.
+Um transferidor mostra o raio $BA$ em $0^\circ$ e o raio $BC$ cruzando a escala em 65. Classifique $\angle ABC$.
 
-*Solution*
+*Solução*
 
-$m\angle ABC = 65^\circ$, which is less than $90^\circ$, so the angle is acute.
+$m\angle ABC = 65^\circ$, que é menor que $90^\circ$, então o ângulo é agudo.
 
-**Example**
+**Exemplo**
 
-An angle measures one-fourth of a full turn. What is its measure, and what type is it?
+Um ângulo mede um quarto de uma volta completa. Qual é a sua medida e que tipo de ângulo é?
 
-*Solution*
+*Solução*
 
-One-fourth of $360^\circ$ is $\frac{360^\circ}{4} = 90^\circ$. The angle is a right angle.
+Um quarto de $360^\circ$ é $\frac{360^\circ}{4} = 90^\circ$. O ângulo é um ângulo reto.
 
-## Summary
+## Resumo
 
-- Angles are measured in degrees ($^\circ$); a full turn is $360^\circ$.
-- A protractor measures angles by aligning its center with the vertex and its zero mark with one side.
-- $m\angle$ notation records an angle's measure.
+- Ângulos são medidos em graus ($^\circ$); uma volta completa é $360^\circ$.
+- Um transferidor mede ângulos alinhando seu centro com o vértice e sua marca de zero com um dos lados.
+- A notação $m\angle$ registra a medida de um ângulo.

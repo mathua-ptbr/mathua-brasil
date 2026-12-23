@@ -1,21 +1,21 @@
-# Circle inversion
+# Inversão em relação a uma circunferência
 
-Inversion in a circle sends a point along the ray from the centre to a point whose distances multiply to the squared radius. Circles and lines transform into each other.
+A inversão em relação a uma circunferência leva um ponto ao longo da semirreta que parte do centro até um ponto cujas distâncias têm produto igual ao quadrado do raio. Circunferências e retas se transformam umas nas outras.
 
-## The defining product
+## O produto que define
 
-A point at distance d from the centre maps to a point at distance d prime on the same ray, with d times d prime equal to R squared.
+Um ponto a uma distância d do centro é levado a um ponto a uma distância d linha sobre a mesma semirreta, com d vezes d linha igual a R ao quadrado.
 
-## Lines and circles
+## Retas e circunferências
 
-A line not through the centre inverts to a circle through the centre, and a circle through the centre inverts to a line. A circle not through the centre inverts to another circle.
+Uma reta que não passa pelo centro se inverte em uma circunferência que passa pelo centro, e uma circunferência que passa pelo centro se inverte em uma reta. Uma circunferência que não passa pelo centro se inverte em outra circunferência.
 
-## Angles and distances
+## Ângulos e distâncias
 
-Inversion preserves angles but reverses orientation. Distances are not preserved, which is why the product of the two radial distances is the useful invariant.
+A inversão preserva ângulos, mas inverte a orientação. As distâncias não são preservadas, e é por isso que o produto das duas distâncias radiais é o invariante útil.
 
-To check your understanding, square the radius, invert a line and preserve the angle.
+Para verificar sua compreensão, eleve o raio ao quadrado, inverta uma reta e preserve o ângulo.
 
-Inversion is governed by the product of radial distances.
+A inversão é governada pelo produto das distâncias radiais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

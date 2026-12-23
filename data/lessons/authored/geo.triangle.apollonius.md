@@ -1,21 +1,21 @@
-# Apollonius's theorem
+# Teorema de Apolônio
 
-## The median relation
+## A relação da mediana
 
-A median joins a vertex to the midpoint of the opposite side. Apollonius's theorem relates the median length to the three side lengths of the triangle.
+Uma mediana une um vértice ao ponto médio do lado oposto. O teorema de Apolônio relaciona o comprimento da mediana aos três comprimentos dos lados do triângulo.
 
-The theorem is a generalization of the Pythagorean theorem. It is useful when a median and two sides are known and the third side is not.
+O teorema é uma generalização do teorema de Pitágoras. Ele é útil quando uma mediana e dois lados são conhecidos e o terceiro lado não é.
 
-## Using the theorem
+## Usando o teorema
 
-For a median to side a, the relation is m_a squared equals one quarter of two b squared plus two c squared minus a squared. Substitute the known sides and solve for the remaining quantity.
+Para uma mediana relativa ao lado a, a relação é: m_a ao quadrado é igual a um quarto de dois b ao quadrado mais dois c ao quadrado menos a ao quadrado. Substitua os lados conhecidos e resolva para a quantidade restante.
 
-Keep the factor of one quarter outside the whole expression. Applying it to only one term is a common error.
+Mantenha o fator de um quarto fora de toda a expressão. Aplicá-lo a apenas um termo é um erro comum.
 
-## Checking with Pythagoras
+## Verificando com Pitágoras
 
-An isosceles triangle gives a right triangle when the median is drawn to the base. The median, half the base and an equal side satisfy the Pythagorean theorem.
+Um triângulo isósceles forma um triângulo retângulo quando a mediana é traçada até a base. A mediana, a metade da base e um lado igual satisfazem o teorema de Pitágoras.
 
-Use this special case as a check. If the general formula does not reduce to the Pythagorean relation for an isosceles triangle, the substitution is wrong.
+Use este caso especial como verificação. Se a fórmula geral não se reduz à relação de Pitágoras para um triângulo isósceles, a substituição está errada.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da questão original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

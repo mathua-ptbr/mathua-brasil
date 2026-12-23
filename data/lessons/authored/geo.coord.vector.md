@@ -1,21 +1,21 @@
-# Vectors in the plane
+# Vetores no plano
 
-A plane vector records a displacement as two components. Addition adds components, and length comes from the Pythagorean theorem.
+Um vetor no plano registra um deslocamento por meio de duas componentes. A adição soma as componentes, e o comprimento vem do teorema de Pitágoras.
 
-## Components
+## Componentes
 
-The vector from (x1,y1) to (x2,y2) is (x2-x1, y2-y1). Its squared length is the sum of the squared components.
+O vetor de (x1,y1) a (x2,y2) é (x2-x1, y2-y1). Seu comprimento ao quadrado é a soma dos quadrados das componentes.
 
-## Addition
+## Adição
 
-Adding two vectors adds their x components and their y components separately, so the result is another plane vector.
+Somar dois vetores soma suas componentes x e suas componentes y separadamente, de modo que o resultado é outro vetor no plano.
 
-## Scaling
+## Escalonamento
 
-Multiplying a vector by a number scales both components, and the length scales by the absolute value of that number.
+Multiplicar um vetor por um número escala ambas as componentes, e o comprimento é escalado pelo valor absoluto desse número.
 
-To check your understanding, subtract the coordinates, add the x components and multiply both components.
+Para verificar seu entendimento, subtraia as coordenadas, some as componentes x e multiplique ambas as componentes.
 
-A vector is a displacement, so its components and its length are the only data it carries.
+Um vetor é um deslocamento, então suas componentes e seu comprimento são os únicos dados que ele carrega.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

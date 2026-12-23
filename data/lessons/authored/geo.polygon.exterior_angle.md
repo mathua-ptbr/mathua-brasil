@@ -1,19 +1,19 @@
-# Exterior angles of a regular polygon
+# Ângulos externos de um polígono regular
 
-## Exterior angles add to 360
+## Os ângulos externos somam 360
 
-An exterior angle is formed by one side and the extension of the next. Walking around any convex polygon, the direction turns through the exterior angle at every vertex, and one full circuit is a turn of 360 degrees, so the exterior angles always add to 360.
+Um ângulo externo é formado por um lado e pela extensão do lado seguinte. Ao percorrer qualquer polígono convexo, a direção muda segundo o ângulo externo em cada vértice, e uma volta completa corresponde a um giro de 360 graus, portanto os ângulos externos sempre somam 360.
 
-That is a stronger and simpler fact than the interior-angle sum, and it needs no triangulation.
+Esse é um fato mais forte e mais simples do que a soma dos ângulos internos, e não precisa de triangulação.
 
-## One angle of a regular polygon
+## Um ângulo de um polígono regular
 
-In a regular polygon the exterior angles are equal, so each is 360 divided by the number of sides. A regular octagon has exterior angles of \(360/8 = 45\) degrees.
+Em um polígono regular os ângulos externos são iguais, então cada um é 360 dividido pelo número de lados. Um octógono regular tem ângulos externos de \(360/8 = 45\) graus.
 
-The answer is a whole number of degrees only when the side count divides 360, which is a property of the number rather than of the geometry.
+A resposta é um número inteiro de graus apenas quando o número de lados divide 360, o que é uma propriedade do número e não da geometria.
 
-## Why the walk turns once
+## Por que a caminhada gira uma vez
 
-Following the boundary of a convex polygon and facing along each side, the heading changes by the exterior angle at each vertex. After visiting every vertex the direction has returned to where it started, having turned through a full circle.
+Percorrendo o contorno de um polígono convexo e olhando ao longo de cada lado, a direção muda segundo o ângulo externo em cada vértice. Depois de visitar todos os vértices, a direção retornou ao ponto de partida, tendo girado uma volta completa.
 
-For a polygon traversed clockwise the turns are negative, and the sum is \(-360\), so the statement is about the total turn rather than about the magnitudes when orientation is taken into account.
+Para um polígono percorrido no sentido horário os giros são negativos, e a soma é \(-360\), então a afirmação é sobre o giro total e não sobre os módulos quando a orientação é levada em conta.

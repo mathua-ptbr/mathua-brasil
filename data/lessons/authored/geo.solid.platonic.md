@@ -1,21 +1,21 @@
-# Platonic solids
+# Sólidos de Platão
 
-There are exactly five Platonic solids: the tetrahedron, cube, octahedron, dodecahedron and icosahedron. Each has congruent regular faces and the same number of faces at every vertex.
+Existem exatamente cinco sólidos de Platão: o tetraedro, o cubo, o octaedro, o dodecaedro e o icosaedro. Cada um tem faces regulares congruentes e o mesmo número de faces em cada vértice.
 
-## The five solids
+## Os cinco sólidos
 
-The tetrahedron, cube, octahedron, dodecahedron and icosahedron exhaust the convex regular polyhedra. The proof uses the angle sum at a vertex being below a full turn.
+O tetraedro, o cubo, o octaedro, o dodecaedro e o icosaedro esgotam os poliedros regulares convexos. A demonstração usa o fato de que a soma dos ângulos em um vértice é menor que um ângulo de uma volta completa.
 
-## Faces and duals
+## Faces e duals
 
-The cube and octahedron are dual, as are the dodecahedron and icosahedron. The tetrahedron is self-dual.
+O cubo e o octaedro são duais, assim como o dodecaedro e o icosaedro. O tetraedro é autodual.
 
-## Euler's formula
+## Fórmula de Euler
 
-Every Platonic solid satisfies vertices minus edges plus faces equal two. The counts are fixed by the number of faces meeting at a vertex.
+Todo sólido de Platão satisfaz vértices menos arestas mais faces igual a dois. As contagens são fixadas pelo número de faces que se encontram em um vértice.
 
-To check your understanding, list the solids, pair the duals and substitute counts.
+Para verificar sua compreensão, liste os sólidos, emparelhe os duais e substitua as contagens.
 
-Exactly five convex regular polyhedra exist.
+Existem exatamente cinco poliedros regulares convexos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

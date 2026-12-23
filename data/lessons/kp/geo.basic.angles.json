@@ -1,29 +1,29 @@
 [
   {
-    "label": "Measuring the \"Opening\" of an Angle",
-    "section": "Measuring the \"Opening\" of an Angle",
+    "label": "Medindo a \"abertura\" de um ângulo",
+    "section": "Medindo a \"Abertura\" de um Ângulo",
     "subgoals": [
-      "Compare an opening against the square-corner benchmark",
-      "Mark exactly 90 degrees with the square-corner mark",
-      "Name 35, 90, and 125 degrees acute, right, obtuse"
+      "Comparar uma abertura com a referência do canto reto",
+      "Marcar exatamente 90 graus com a marca do canto reto",
+      "Nomear 35, 90 e 125 graus como agudo, reto e obtuso"
     ]
   },
   {
-    "label": "Drill: straight angles and reflex rejects",
+    "label": "Treino: ângulos rasos e rejeições côncavas",
     "section": "",
     "subgoals": [
-      "Name a 180-degree opening a straight angle",
-      "Reject 200 degrees as obtuse since it tops 180",
-      "Call anything past a straight line reflex"
+      "Nomear uma abertura de 180 graus como ângulo raso",
+      "Rejeitar 200 graus como obtuso, pois ultrapassa 180",
+      "Chamar de côncavo tudo que passa de uma reta"
     ]
   },
   {
-    "label": "Drill: three-letter angle names",
+    "label": "Treino: nomes de ângulos com três letras",
     "section": "",
     "subgoals": [
-      "Name an angle by side-vertex-side points",
-      "Shorten the name to the vertex letter alone",
-      "Split the vertex from the sides when reading angle ABC"
+      "Nomear um ângulo por pontos lado-vértice-lado",
+      "Encurtar o nome para apenas a letra do vértice",
+      "Separar o vértice dos lados ao ler o ângulo ABC"
     ]
   }
 ]

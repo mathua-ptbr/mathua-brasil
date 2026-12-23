@@ -1,29 +1,29 @@
 [
   {
-    "label": "Volumes scale by the cube",
-    "section": "Volumes scale by the cube",
+    "label": "Volumes escalam pelo cubo",
+    "section": "Volumes escalam pelo cubo",
     "subgoals": [
-      "State the volume ratio",
-      "Apply it to a scale model",
-      "Explain the three dimensions"
+      "Enunciar a razão entre os volumes",
+      "Aplicá-la a uma maquete em escala",
+      "Explicar as três dimensões"
     ]
   },
   {
-    "label": "Area and volume together",
-    "section": "Area and volume together",
+    "label": "Área e volume juntos",
+    "section": "Área e volume juntos",
     "subgoals": [
-      "State the area ratio",
-      "Compare the two powers",
-      "Connect surface-to-volume to size"
+      "Enunciar a razão entre as áreas",
+      "Comparar as duas potências",
+      "Relacionar superfície-volume ao tamanho"
     ]
   },
   {
-    "label": "Checking a claim",
-    "section": "Checking a claim",
+    "label": "Verificando uma afirmação",
+    "section": "Verificando uma afirmação",
     "subgoals": [
-      "Test a volume answer",
-      "Reject the square or the ratio",
-      "Name the common mistake"
+      "Testar uma resposta de volume",
+      "Rejeitar o quadrado ou a razão",
+      "Nomear o erro comum"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "geo.circle.inversion",
-  "setup": "A point at distance [[d]] is inverted in a circle of radius [[R]].",
+  "setup": "Um ponto a uma distância [[d]] é invertido em um círculo de raio [[R]].",
   "steps": [
     {
       "fact": "r2",
-      "say": "The squared radius is [[R]] squared, which is [[r2]]."
+      "say": "O quadrado do raio é [[R]] ao quadrado, que é [[r2]]."
     },
     {
       "fact": "image",
-      "say": "The image distance is [[r2]] divided by [[d]], which is [[image]]."
+      "say": "A distância da imagem é [[r2]] dividido por [[d]], que é [[image]]."
     }
   ],
-  "answer": "The image lies at distance [[image]]."
+  "answer": "A imagem está a uma distância [[image]]."
 }

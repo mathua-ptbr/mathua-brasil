@@ -1,29 +1,29 @@
 [
   {
-    "label": "Medians",
-    "section": "Medians",
+    "label": "Medianas",
+    "section": "Medianas",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "The Centroid Ratio",
-    "section": "The Centroid Ratio",
+    "label": "A Razão do Baricentro",
+    "section": "A Razão do Baricentro",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Coordinates of the Centroid",
-    "section": "Coordinates of the Centroid",
+    "label": "Coordenadas do Baricentro",
+    "section": "Coordenadas do Baricentro",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

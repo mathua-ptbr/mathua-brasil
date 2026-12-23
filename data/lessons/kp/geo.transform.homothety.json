@@ -1,29 +1,29 @@
 [
   {
-    "label": "The scale factor",
-    "section": "The scale factor",
+    "label": "O fator de escala",
+    "section": "O fator de escala",
     "subgoals": [
-      "Multiply distances",
-      "Find the image",
-      "Name the fixed point"
+      "Multiplicar distâncias",
+      "Encontrar a imagem",
+      "Nomear o ponto fixo"
     ]
   },
   {
-    "label": "Areas",
-    "section": "Areas",
+    "label": "Áreas",
+    "section": "Áreas",
     "subgoals": [
-      "Square the factor",
-      "Compare lengths",
-      "Check a doubling"
+      "Elevar o fator ao quadrado",
+      "Comparar comprimentos",
+      "Verificar uma duplicação"
     ]
   },
   {
-    "label": "The centre",
-    "section": "The centre",
+    "label": "O centro",
+    "section": "O centro",
     "subgoals": [
-      "Identify fixed points",
-      "Handle negative factors",
-      "Locate the image"
+      "Identificar pontos fixos",
+      "Trabalhar com fatores negativos",
+      "Localizar a imagem"
     ]
   }
 ]

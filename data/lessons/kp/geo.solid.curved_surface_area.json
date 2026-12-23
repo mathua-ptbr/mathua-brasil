@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lateral Surfaces",
-    "section": "Lateral Surfaces",
+    "label": "Superfícies laterais",
+    "section": "Superfícies laterais",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Cylinder and Cone",
-    "section": "Cylinder and Cone",
+    "label": "Cilindro e cone",
+    "section": "Cilindro e cone",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Sphere",
-    "section": "Sphere",
+    "label": "Esfera",
+    "section": "Esfera",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

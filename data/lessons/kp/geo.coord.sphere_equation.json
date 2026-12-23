@@ -1,29 +1,29 @@
 [
   {
-    "label": "Centre and radius",
-    "section": "Centre and radius",
+    "label": "Centro e raio",
+    "section": "Centro e raio",
     "subgoals": [
-      "Identify the given information for centre and radius.",
-      "Apply the relationship in centre and radius.",
-      "Check the result against the original sphere equation problem."
+      "Identificar as informações dadas para centro e raio.",
+      "Aplicar a relação em centro e raio.",
+      "Conferir o resultado com o problema original da equação da esfera."
     ]
   },
   {
-    "label": "Building the equation",
-    "section": "Building the equation",
+    "label": "Construção da equação",
+    "section": "Montando a equação",
     "subgoals": [
-      "Identify the given information for building the equation.",
-      "Apply the relationship in building the equation.",
-      "Check the result against the original sphere equation problem."
+      "Identificar as informações dadas para a construção da equação.",
+      "Aplicar a relação na construção da equação.",
+      "Conferir o resultado com o problema original da equação da esfera."
     ]
   },
   {
-    "label": "Testing a point",
-    "section": "Testing a point",
+    "label": "Teste de um ponto",
+    "section": "Testando um ponto",
     "subgoals": [
-      "Identify the given information for testing a point.",
-      "Apply the relationship in testing a point.",
-      "Check the result against the original sphere equation problem."
+      "Identificar as informações dadas para testar um ponto.",
+      "Aplicar a relação no teste de um ponto.",
+      "Conferir o resultado com o problema original da equação da esfera."
     ]
   }
 ]

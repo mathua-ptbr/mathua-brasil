@@ -1,19 +1,19 @@
 {
   "concept": "geo.coord.section",
-  "setup": "The segment runs from A = ([[ax]], [[ay]]) to B = ([[bx]], [[by]]) and the ratio is [[m]]:[[n]].",
+  "setup": "O segmento vai de A = ([[ax]], [[ay]]) até B = ([[bx]], [[by]]) e a razão é [[m]]:[[n]].",
   "steps": [
     {
       "fact": "m",
-      "say": "The first part of the ratio is [[m]]."
+      "say": "A primeira parte da razão é [[m]]."
     },
     {
       "fact": "n",
-      "say": "The second part of the ratio is [[n]]."
+      "say": "A segunda parte da razão é [[n]]."
     },
     {
       "fact": "px",
-      "say": "The section point has coordinates ([[px]], [[py]])."
+      "say": "O ponto que divide o segmento tem coordenadas ([[px]], [[py]])."
     }
   ],
-  "answer": "The requested point is [[answer]]."
+  "answer": "O ponto pedido é [[answer]]."
 }

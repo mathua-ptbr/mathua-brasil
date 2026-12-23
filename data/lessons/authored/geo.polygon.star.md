@@ -1,21 +1,21 @@
-# Star polygons
+# Polígonos estrelados
 
-A star polygon connects every \(k\)-th vertex of a regular \(n\)-gon. When \(k\) and \(n\) share a factor, the figure splits into several cycles.
+Um polígono estrelado conecta cada \(k\)-ésimo vértice de um \(n\)-gono regular. Quando \(k\) e \(n\) têm um fator em comum, a figura se divide em vários ciclos.
 
-## The step
+## O passo
 
-The notation \(\{n/k\}\) records \(n\) vertices joined in steps of \(k\). The step is taken modulo \(n\).
+A notação \(\{n/k\}\) registra \(n\) vértices unidos em passos de \(k\). O passo é tomado módulo \(n\).
 
-## The cycles
+## Os ciclos
 
-The number of separate cycles is the greatest common divisor of \(n\) and \(k\).
+O número de ciclos separados é o máximo divisor comum de \(n\) e \(k\).
 
-## The turning angle
+## O ângulo de giro
 
-Each edge turns by \(2\pi k/n\), so a single closed cycle needs \(n/\gcd(n,k)\) edges.
+Cada aresta gira \(2\pi k/n\), então um único ciclo fechado precisa de \(n/\gcd(n,k)\) arestas.
 
-To check your understanding, read the notation, take the gcd and compute the turn.
+Para verificar sua compreensão, leia a notação, calcule o MDC e determine o giro.
 
-A star polygon is determined by its vertex count and its step.
+Um polígono estrelado é determinado pelo seu número de vértices e pelo seu passo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

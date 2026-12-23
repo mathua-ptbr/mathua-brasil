@@ -1,29 +1,29 @@
 [
   {
-    "label": "Setting up the proportion",
-    "section": "Setting up the proportion",
+    "label": "Montando a proporção",
+    "section": "Montando a proporção",
     "subgoals": [
-      "Write the ratios of corresponding sides",
-      "Equate them as a proportion",
-      "Solve a multiplication"
+      "Escrever as razões dos lados correspondentes",
+      "Igualá-las como uma proporção",
+      "Resolver uma multiplicação"
     ]
   },
   {
-    "label": "Solving for the unknown",
-    "section": "Solving for the unknown",
+    "label": "Resolvendo o valor desconhecido",
+    "section": "Resolvendo para a incógnita",
     "subgoals": [
-      "Cross-multiply",
-      "Check the answer's size",
-      "Detect an upside-down proportion"
+      "Multiplicar em cruz",
+      "Verificar a ordem de grandeza da resposta",
+      "Detectar uma proporção invertida"
     ]
   },
   {
-    "label": "Choosing the corresponding sides",
-    "section": "Choosing the corresponding sides",
+    "label": "Escolhendo os lados correspondentes",
+    "section": "Escolhendo os lados correspondentes",
     "subgoals": [
-      "Match sides by their angles",
-      "Use the vertex order in the name",
-      "Write a similarity statement"
+      "Relacionar os lados pelos seus ângulos",
+      "Usar a ordem dos vértices no nome",
+      "Escrever uma razão de semelhança"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "What Similarity Requires",
-    "section": "What Similarity Requires",
+    "label": "O que a semelhança exige",
+    "section": "O que a semelhança exige",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "AA, SSS and SAS",
-    "section": "AA, SSS and SAS",
+    "label": "AA, LLL e LAL",
+    "section": "AA, LLL e LAL",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Using Similarity",
-    "section": "Using Similarity",
+    "label": "Usando semelhança",
+    "section": "Usando a semelhança",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

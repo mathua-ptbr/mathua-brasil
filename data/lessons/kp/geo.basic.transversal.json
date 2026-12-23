@@ -1,29 +1,29 @@
 [
   {
-    "label": "Transversal Lines",
-    "section": "Transversal Lines",
+    "label": "Retas Transversais",
+    "section": "Retas transversais",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e as marcações.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   },
   {
-    "label": "Corresponding and Alternate Angles",
-    "section": "Corresponding and Alternate Angles",
+    "label": "Ângulos Correspondentes e Alternos",
+    "section": "Ângulos correspondentes e alternos",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e as marcações.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   },
   {
-    "label": "Consecutive Interior Angles",
-    "section": "Consecutive Interior Angles",
+    "label": "Ângulos Colaterais Internos",
+    "section": "Ângulos colaterais internos",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e as marcações.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Multiply matching components",
-      "Add the products",
-      "Report a scalar"
+      "Multiplicar as componentes correspondentes",
+      "Somar os produtos",
+      "Indicar um escalar"
     ]
   },
   {
-    "label": "Perpendicularity",
-    "section": "Perpendicularity",
+    "label": "Perpendicularidade",
+    "section": "Perpendicularidade",
     "subgoals": [
-      "Set the dot product to zero",
-      "Exclude zero vectors",
-      "Read perpendicularity"
+      "Igualar o produto escalar a zero",
+      "Excluir vetores nulos",
+      "Concluir a perpendicularidade"
     ]
   },
   {
-    "label": "The cosine",
-    "section": "The cosine",
+    "label": "O cosseno",
+    "section": "O cosseno",
     "subgoals": [
-      "Divide by both lengths",
-      "Read the cosine",
-      "Recover the angle"
+      "Dividir pelos dois comprimentos",
+      "Obter o cosseno",
+      "Recuperar o ângulo"
     ]
   }
 ]

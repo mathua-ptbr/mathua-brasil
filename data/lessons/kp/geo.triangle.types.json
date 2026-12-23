@@ -1,29 +1,29 @@
 [
   {
-    "label": "Classifying by Sides",
-    "section": "Classifying by Sides",
+    "label": "Classificação pelos lados",
+    "section": "Classificação pelos Lados",
     "subgoals": [
-      "Count equal sides: 0 scalene, 2 isosceles, 3 equilateral",
-      "Read tick marks for the equal sides",
-      "File 5, 5, 8 by sides as isosceles"
+      "Conte os lados iguais: 0 escaleno, 2 isósceles, 3 equilátero",
+      "Leia as marcas de tique para identificar os lados iguais",
+      "Classifique 5, 5, 8 pelos lados como isósceles"
     ]
   },
   {
-    "label": "Classifying by Angles",
-    "section": "Classifying by Angles",
+    "label": "Classificação pelos ângulos",
+    "section": "Classificação pelos Ângulos",
     "subgoals": [
-      "Cap right and obtuse at one angle each",
-      "Blame the 180-degree total for the cap",
-      "Name the longest side of a right triangle the hypotenuse"
+      "Limite o reto e o obtuso a um ângulo cada",
+      "Atribua ao total de 180 graus o motivo desse limite",
+      "Nomeie o lado mais longo de um triângulo retângulo como hipotenusa"
     ]
   },
   {
-    "label": "Drill: the 5-5-8 triangle and the 2-2-2 test",
+    "label": "Treino: o triângulo 5-5-8 e o teste 2-2-2",
     "section": "",
     "subgoals": [
-      "Pair equal sides with acute angles for acute isosceles",
-      "Total three 90s to 270 to reject a right equilateral",
-      "Hand each triangle one side-name plus one angle-name"
+      "Combine lados iguais com ângulos agudos para obter um isósceles acutângulo",
+      "Some três ângulos de 90 graus para obter 270 e rejeitar um equilátero retângulo",
+      "Atribua a cada triângulo um nome pelo lado e um nome pelo ângulo"
     ]
   }
 ]

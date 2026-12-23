@@ -1,19 +1,19 @@
-# Slope from two points
+# Inclinação a partir de dois pontos
 
-## Rise over run
+## Variação vertical sobre variação horizontal
 
-The slope of a line is its rise divided by its run: how much the height changes for each unit of horizontal movement. Between two points the rise is the difference in the y-coordinates and the run is the difference in the x-coordinates.
+A inclinação de uma reta é a sua variação vertical dividida pela sua variação horizontal: quanto a altura muda para cada unidade de deslocamento horizontal. Entre dois pontos, a variação vertical é a diferença entre as coordenadas y e a variação horizontal é a diferença entre as coordenadas x.
 
-Subtract in the same order both times, or the sign comes out wrong: the first point's coordinate always goes second.
+Subtraia na mesma ordem nas duas vezes, ou o sinal sai errado: a coordenada do primeiro ponto sempre fica em segundo lugar.
 
-## From two points
+## A partir de dois pontos
 
-For the points (1, 2) and (4, 8), the rise is 6 and the run is 3, so the slope is 2. The slope is the same whichever pair of points on the line is chosen, and that sameness is what makes the line straight.
+Para os pontos (1, 2) e (4, 8), a variação vertical é 6 e a variação horizontal é 3, então a inclinação é 2. A inclinação é a mesma qualquer que seja o par de pontos escolhido sobre a reta, e é essa constância que faz a reta ser reta.
 
-A vertical line has a run of zero and no slope at all, which is why its equation is written as a constant \\(x\\) rather than in slope form.
+Uma reta vertical tem variação horizontal igual a zero e nenhuma inclinação, e é por isso que sua equação é escrita como uma constante \\(x\\) em vez de na forma com inclinação.
 
-## What the slope tells you
+## O que a inclinação indica
 
-A positive slope rises to the right, a negative one falls, and a slope of zero is horizontal. The steeper the line, the larger the slope's magnitude, and two lines are parallel exactly when their slopes are equal.
+Uma inclinação positiva sobe para a direita, uma negativa desce, e uma inclinação igual a zero é horizontal. Quanto mais íngreme a reta, maior o módulo da inclinação, e duas retas são paralelas exatamente quando suas inclinações são iguais.
 
-The slope is also the rate of change when the axes carry quantities other than position: a slope of 60 on a distance-time graph means 60 units of distance per unit of time.
+A inclinação também é a taxa de variação quando os eixos carregam grandezas diferentes de posição: uma inclinação de 60 em um gráfico de distância por tempo significa 60 unidades de distância por unidade de tempo.

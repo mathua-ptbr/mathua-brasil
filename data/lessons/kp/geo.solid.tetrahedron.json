@@ -1,29 +1,29 @@
 [
   {
-    "label": "Faces and vertices",
-    "section": "Faces and vertices",
+    "label": "Faces e vértices",
+    "section": "Faces e vértices",
     "subgoals": [
-      "Count the faces",
-      "Count the vertices",
-      "Count the edges"
+      "Contar as faces",
+      "Contar os vértices",
+      "Contar as arestas"
     ]
   },
   {
-    "label": "The height",
-    "section": "The height",
+    "label": "A altura",
+    "section": "A altura",
     "subgoals": [
-      "Find the base centroid",
-      "Drop the height",
-      "Apply one third"
+      "Encontrar o baricentro da base",
+      "Traçar a altura",
+      "Aplicar um terço"
     ]
   },
   {
-    "label": "Symmetry",
-    "section": "Symmetry",
+    "label": "Simetria",
+    "section": "Simetria",
     "subgoals": [
-      "Join every pair",
-      "Permute the vertices",
-      "Compare with a cube"
+      "Unir cada par",
+      "Permutar os vértices",
+      "Comparar com um cubo"
     ]
   }
 ]

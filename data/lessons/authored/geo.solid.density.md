@@ -1,21 +1,21 @@
-# Density and volume
+# Densidade e volume
 
-## Density from mass and volume
+## Densidade a partir da massa e do volume
 
-Density is mass divided by volume. The units are mass units per volume unit, such as grams per cubic centimetre. Divide after converting both quantities to compatible units.
+A densidade é a massa dividida pelo volume. As unidades são unidades de massa por unidade de volume, como gramas por centímetro cúbico. Divida após converter as duas grandezas para unidades compatíveis.
 
-A large density means a lot of mass is packed into a small volume. A small density means the opposite.
+Uma densidade grande significa que muita massa está concentrada em um volume pequeno. Uma densidade pequena significa o contrário.
 
-## Mass from density
+## Massa a partir da densidade
 
-Multiply density by volume to recover mass. This is the inverse of the density formula. Keep the volume units consistent with the density units.
+Multiplique a densidade pelo volume para obter a massa. Esta é a operação inversa da fórmula da densidade. Mantenha as unidades de volume consistentes com as unidades da densidade.
 
-Check the size of the result. A dense object with a large volume should have a large mass.
+Verifique a ordem de grandeza do resultado. Um objeto denso com um volume grande deve ter uma massa grande.
 
-## Volume from density
+## Volume a partir da densidade
 
-Divide mass by density to recover volume. The result is in the volume unit used by the density. If the units are mixed, convert before dividing.
+Divida a massa pela densidade para obter o volume. O resultado fica na unidade de volume usada pela densidade. Se as unidades estiverem misturadas, converta antes de dividir.
 
-Check by multiplying the recovered volume by the density. The product must return the original mass.
+Verifique multiplicando o volume obtido pela densidade. O produto deve retornar a massa original.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

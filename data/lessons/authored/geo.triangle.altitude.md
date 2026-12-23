@@ -1,13 +1,13 @@
-# Altitudes of a triangle
+# Altitudes de um triângulo
 
-## Altitude from area
+## Altitude a partir da área
 
-An altitude is a segment from a vertex perpendicular to the line containing the opposite side. The length of that segment is the height used in the area formula A = bh / 2. Rearrange the formula to h = 2A / b. A triangle with area 36 and base 9 has height 2(36) / 9 = 8. The base and the altitude must be perpendicular.
+Uma altura é um segmento que parte de um vértice e é perpendicular à reta que contém o lado oposto. O comprimento desse segmento é a altura usada na fórmula da área A = bh / 2. Reorganize a fórmula para h = 2A / b. Um triângulo com área 36 e base 9 tem altura 2(36) / 9 = 8. A base e a altura devem ser perpendiculares.
 
-## Area from an altitude
+## Área a partir de uma altura
 
-Multiply the base by the altitude and divide by 2. A triangle with base 14 and altitude 6 has area 14 x 6 / 2 = 42. Any side can be used as the base, but the altitude must be the perpendicular distance to that side. The area is the same whichever base and matching altitude you choose.
+Multiplique a base pela altura e divida por 2. Um triângulo com base 14 e altura 6 tem área 14 x 6 / 2 = 42. Qualquer lado pode ser usado como base, mas a altura deve ser a distância perpendicular a esse lado. A área é a mesma qualquer que seja a base e a altura correspondente que você escolher.
 
-## Altitudes outside the triangle
+## Altitudes fora do triângulo
 
-In an obtuse triangle, two altitudes fall outside the triangle. The foot of an altitude can lie on an extension of the opposite side. If the base is 14 and the foot lies 4 units beyond an endpoint, the distance from the foot to the far endpoint is 14 + 4 = 18. A sketch prevents the outside case from being treated as an inside segment.
+Em um triângulo obtusângulo, duas alturas ficam fora do triângulo. O pé de uma altura pode estar sobre uma extensão do lado oposto. Se a base é 14 e o pé está 4 unidades além de um extremo, a distância do pé ao extremo mais distante é 14 + 4 = 18. Um esboço evita que o caso externo seja tratado como um segmento interno.

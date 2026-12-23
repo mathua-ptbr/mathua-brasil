@@ -1,21 +1,21 @@
-# Finding a missing side by proportionality
+# Encontrando um lado que falta por proporcionalidade
 
-## Setting up the proportion
+## Montando a proporção
 
-A missing side in similar figures is found by writing the ratios of corresponding sides as a proportion and solving it. If two triangles are similar and the sides of the smaller are 3 and 4 while the corresponding side of the larger is 9, the proportion is
+Um lado que falta em figuras semelhantes é encontrado escrevendo as razões dos lados correspondentes como uma proporção e resolvendo-a. Se dois triângulos são semelhantes e os lados do menor medem 3 e 4, enquanto o lado correspondente do maior mede 9, a proporção é
 
 \[
 \frac{9}{3} = \frac{x}{4},
 \]
 
-so \(x = 12\). The set-up is the work; the arithmetic is one multiplication.
+logo \(x = 12\). A montagem é o trabalho; a aritmética é uma multiplicação.
 
-## Solving for the unknown
+## Resolvendo para a incógnita
 
-Cross-multiplication turns the proportion into a linear equation. Writing the proportion as two equal fractions and multiplying both sides by the product of the denominators gives the unknown directly.
+A multiplicação cruzada transforma a proporção em uma equação linear. Escrever a proporção como duas frações iguais e multiplicar ambos os lados pelo produto dos denominadores fornece a incógnita diretamente.
 
-The answer should be checked for plausibility: if the factor is greater than 1 the unknown side must be *larger* than its counterpart, and an answer smaller than the side it corresponds to means the proportion was written upside down.
+A resposta deve ser verificada quanto à plausibilidade: se o fator for maior que 1, o lado desconhecido deve ser *maior* que o seu correspondente, e uma resposta menor que o lado ao qual ele corresponde significa que a proporção foi escrita de cabeça para baixo.
 
-## Choosing the corresponding sides
+## Escolhendo os lados correspondentes
 
-Sides correspond when they lie between the same two angles, which the angle markings or the order of the vertices in the names identifies. Writing the similarity statement with the vertices in corresponding order, \(ABC\) similar to \(DEF\), makes the pairing unambiguous, which is why that order is part of the notation rather than decoration.
+Os lados são correspondentes quando ficam entre os mesmos dois ângulos, o que as marcações de ângulo ou a ordem dos vértices nos nomes identificam. Escrever a declaração de semelhança com os vértices em ordem correspondente, \(ABC\) semelhante a \(DEF\), torna o emparelhamento inequívoco, e é por isso que essa ordem faz parte da notação, e não é decoração.

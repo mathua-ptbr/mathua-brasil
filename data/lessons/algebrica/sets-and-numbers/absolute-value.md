@@ -1,96 +1,96 @@
-# Absolute value
+# Valor absoluto
 
-![Absolute value as distance from zero](svg/number-line-absolute-value.svg)
+![Valor absoluto como distância até zero](svg/number-line-absolute-value.svg)
 
-## Definition
+## Definição
 
-The absolute value of a number represents its distance from zero on the number line, without considering its sign. It tells us how far a number is from zero, whether it's positive or negative, and is always a non-negative quantity.  The absolute value is written using vertical bars like this, \(|x|\), and is defined as follows:
+O valor absoluto de um número representa sua distância até zero na reta numérica, sem considerar seu sinal. Ele nos diz quão longe um número está de zero, seja ele positivo ou negativo, e é sempre uma quantidade não negativa. O valor absoluto é escrito usando barras verticais assim, \(|x|\), e é definido da seguinte forma:
 
 \[
 |x| =
 \begin{cases}
-+x & \text{if } x \geq 0 \\\\[0.5em]
--x & \text{if } x < 0
++x & \text{se } x \geq 0 \\\\[0.5em]
+-x & \text{se } x < 0
 \end{cases}
  \quad
 \forall \\; x \in \mathbb{R}
 \]
 
-For example, \(|5| = 5\), and \(|-6| = -(-6) = 6\). This means the expression \(f(x) := |x|\), with \(x \in \mathbb{R}\), defines a function \(f: \mathbb{R} \rightarrow \mathbb{R}\), whose image is \(f(\mathbb{R}) = [0, +\infty)\).
+Por exemplo, \(|5| = 5\), e \(|-6| = -(-6) = 6\). Isso significa que a expressão \(f(x) := |x|\), com \(x \in \mathbb{R}\), define uma função \(f: \mathbb{R} \rightarrow \mathbb{R}\), cuja imagem é \(f(\mathbb{R}) = [0, +\infty)\).
 
 
-The absolute value function assigns to each real number its distance from zero on the real line. This means that negative numbers are mapped to their positive counterparts, while positive numbers remain unchanged, since distance is always non-negative.
+A função valor absoluto associa a cada número real sua distância até zero na reta real. Isso significa que números negativos são levados aos seus correspondentes positivos, enquanto números positivos permanecem inalterados, já que a distância é sempre não negativa.
 
-More generally, the absolute value expression \(|x - a|\) can be interpreted as the distance between the point \(x\) and the point \(a\) on the number line. We have:
+De modo mais geral, a expressão com valor absoluto \(|x - a|\) pode ser interpretada como a distância entre o ponto \(x\) e o ponto \(a\) na reta numérica. Temos:
 
 \[|x-a| = |a-x| \]
 
-For instance, the distance between \(x = 3\) and \(a = 7\) is \(|3 - 7| = |-4| = 4\), which equals \(|7 - 3| = |4| = 4\), confirming that distance is symmetric.
+Por exemplo, a distância entre \(x = 3\) e \(a = 7\) é \(|3 - 7| = |-4| = 4\), que é igual a \(|7 - 3| = |4| = 4\), confirmando que a distância é simétrica.
 
 
-The absolute value of a number \( |x| \) can also be represented using the sign function \( \operatorname{sgn}(x) \), as:
+O valor absoluto de um número \( |x| \) também pode ser representado usando a função sinal \( \operatorname{sgn}(x) \), como:
 
 \[
 |x| = x \cdot \operatorname{sgn}(x)
 \]
 
-Indeed, the sign function is defined as:
+Com efeito, a função sinal é definida como:
 
 \[
 \operatorname{sgn}(x) =
 \begin{cases}
--1 & \text{if } x < 0 \\\\[0.5em]
-0 & \text{if } x = 0 \\\\[0.5em]
-1 & \text{if } x > 0
+-1 & \text{se } x < 0 \\\\[0.5em]
+0 & \text{se } x = 0 \\\\[0.5em]
+1 & \text{se } x > 0
 \end{cases}
 \]
 
-Multiplying \( x \) by \( \operatorname{sgn}(x) \) ensures that the result is always non-negative, as required by the definition of the absolute value. Specifically:
+Multiplicar \( x \) por \( \operatorname{sgn}(x) \) garante que o resultado seja sempre não negativo, como exige a definição de valor absoluto. Especificamente:
 
-- If \( x > 0 \), then \( \operatorname{sgn}(x) = 1 \) and \( x \cdot \operatorname{sgn}(x) = x \).
-- If \( x < 0 \), then \( \operatorname{sgn}(x) = -1 \) and \( x \cdot \operatorname{sgn}(x) = -x \).
-- If \( x = 0 \), then \( \operatorname{sgn}(x) = 0 \) and \( x \cdot \operatorname{sgn}(x) = 0 \).
-## Properties
+- Se \( x > 0 \), então \( \operatorname{sgn}(x) = 1 \) e \( x \cdot \operatorname{sgn}(x) = x \).
+- Se \( x < 0 \), então \( \operatorname{sgn}(x) = -1 \) e \( x \cdot \operatorname{sgn}(x) = -x \).
+- Se \( x = 0 \), então \( \operatorname{sgn}(x) = 0 \) e \( x \cdot \operatorname{sgn}(x) = 0 \).
+## Propriedades
 
-The absolute value of a number equals the absolute value of its opposite. This follows directly from the definition: whether one starts from a positive or a negative value, the distance from the origin is the same. For instance, \(|3| = |-3| = 3\).
+O valor absoluto de um número é igual ao valor absoluto de seu oposto. Isso decorre diretamente da definição: quer se parta de um valor positivo ou de um valor negativo, a distância até a origem é a mesma. Por exemplo, \(|3| = |-3| = 3\).
 \[
 |x| = |-x| \quad \\forall \\, x \in \mathbb{R}
 \]
-The absolute value of a product equals the product of the absolute values. This property extends naturally to any finite number of factors: \(|x_1 \cdot x_2 \cdots x_n| = |x_1| \cdot |x_2| \cdots |x_n|\). As a special case, taking \(x = y\) gives \(|x^2| = |x|^2\), which is consistent with the fact that squares are always non-negative.
+O valor absoluto de um produto é igual ao produto dos valores absolutos. Essa propriedade se estende naturalmente a qualquer número finito de fatores: \(|x_1 \cdot x_2 \cdots x_n| = |x_1| \cdot |x_2| \cdots |x_n|\). Como caso particular, tomando \(x = y\), obtemos \(|x^2| = |x|^2\), o que é consistente com o fato de que quadrados são sempre não negativos.
 \[
 |x \cdot y| = |x| \cdot |y| \quad \\forall \\, x, y \in \mathbb{R}
 \]
-Two real numbers have equal absolute values if and only if they are either equal or opposite. Geometrically, \(|x| = |y|\) means that \(x\) and \(y\) lie at the same distance from the origin on the real line, which is precisely the case when \(x = y\) or \(x = -y\).
+Dois números reais têm valores absolutos iguais se e somente se são iguais ou opostos. Geometricamente, \(|x| = |y|\) significa que \(x\) e \(y\) estão à mesma distância da origem na reta real, o que ocorre precisamente quando \(x = y\) ou \(x = -y\).
 \[
 |x| = |y| \iff x = \pm y \quad \\forall \\, x, y \in \mathbb{R}
 \]
-The comparison of absolute values is equivalent to the comparison of squares. This holds because both \(|x|\) and \(|y|\) are non-negative, and for non-negative numbers the squaring function is strictly increasing: \(a \leq b \iff a^2 \leq b^2\) whenever \(a, b \geq 0\). The equivalence \(|x|^2 = x^2\) then completes the argument.
+A comparação de valores absolutos é equivalente à comparação dos quadrados. Isso vale porque tanto \(|x|\) quanto \(|y|\) são não negativos, e para números não negativos a função quadrática é estritamente crescente: \(a \leq b \iff a^2 \leq b^2\) sempre que \(a, b \geq 0\). A equivalência \(|x|^2 = x^2\) completa então o argumento.
 \[
 |x| \leq |y| \iff x^2 \leq y^2 \quad \\forall \\, x, y \in \mathbb{R}
 \]
-The absolute value of a quotient equals the quotient of the absolute values, provided the denominator is non-zero. This is a direct consequence of the multiplicative property: writing \(x/y = x \cdot y^{-1}\) and applying \(|x \cdot y^{-1}| = |x| \cdot |y^{-1}| = |x|/|y|\).
+O valor absoluto de um quociente é igual ao quociente dos valores absolutos, desde que o denominador seja não nulo. Isso é consequência direta da propriedade multiplicativa: escrevendo \(x/y = x \cdot y^{-1}\) e aplicando \(|x \cdot y^{-1}| = |x| \cdot |y^{-1}| = |x|/|y|\).
 \[
 \left| \frac{x}{y} \right| = \frac{|x|}{|y|} \quad \\forall \\, x, y \in \mathbb{R},\\ y \ne 0
 \]
-The principal square root of \(x^2\) is the absolute value of \(x\), not \(x\) itself. Since the square root symbol denotes the non-negative root, one has \(\sqrt{x^2} = x\) only when \(x \geq 0\), and \(\sqrt{x^2} = -x\) when \(x < 0\). Writing \(\sqrt{x^2} = x\) without qualification is a common error, valid solely for non-negative values.
+A raiz quadrada principal de \(x^2\) é o valor absoluto de \(x\), e não o próprio \(x\). Como o símbolo de raiz quadrada denota a raiz não negativa, tem-se \(\sqrt{x^2} = x\) apenas quando \(x \geq 0\), e \(\sqrt{x^2} = -x\) quando \(x < 0\). Escrever \(\sqrt{x^2} = x\) sem ressalvas é um erro comum, válido somente para valores não negativos.
 \[
 \sqrt{x^2} = |x| \quad \\forall \\, x \in \mathbb{R}
 \]
 
-> The properties listed here are the foundation for solving equations with absolute value and inequalities with absolute value.
+> As propriedades listadas aqui são a base para resolver equações com valor absoluto e inequações com valor absoluto.
 
-## Triangle inequality
+## Desigualdade triangular
 
-The triangle inequality represents a fundamental property of the absolute value on the real line. For any numbers \( a, b \in \mathbb{R}\), the following inequality holds:
+A desigualdade triangular representa uma propriedade fundamental do valor absoluto na reta real. Para quaisquer números \( a, b \in \mathbb{R}\), vale a seguinte desigualdade:
 
 \[
 |a + b| \le |a| + |b|
 \]
 
-The inequality states that the distance of the sum \( a + b \) from zero cannot exceed the sum of the individual distances of \( a \) and \( b \). Equality holds when both numbers have the same sign or when at least one of them is zero. When their signs differ and both are nonzero, partial cancellation occurs, resulting in a strict inequality.
+A desigualdade afirma que a distância da soma \( a + b \) até zero não pode exceder a soma das distâncias individuais de \( a \) e \( b \). A igualdade vale quando ambos os números têm o mesmo sinal ou quando pelo menos um deles é zero. Quando seus sinais diferem e ambos são não nulos, ocorre cancelamento parcial, resultando em uma desigualdade estrita.
 
 
-To prove the inequality, we consider all possible sign configurations of \( a \) and \( b \). We have:
+Para provar a desigualdade, consideramos todas as configurações possíveis de sinais de \( a \) e \( b \). Temos:
 
 \[
 \begin{align}
@@ -101,76 +101,76 @@ To prove the inequality, we consider all possible sign configurations of \( a \)
 \end{align}
 \]
 
-In case \((1)\) we have \(a+b \geq 0\):
+No caso \((1)\) temos \(a+b \geq 0\):
 \[|a + b| = a + b = |a| + |b|\]
 
-In case \((2)\) we have \(a+b \leq 0\):
+No caso \((2)\) temos \(a+b \leq 0\):
 \[|a + b| = -(a + b) = (-a) + (-b) = |a| + |b|\]
 
-In case \((3)\), since \( a \ge 0 \) and \( b \le 0 \), we have \(|a| = a\) and \(|b| = -b\), and therefore \(|a| + |b| = a - b\). We must show that \(|a + b| \le a - b
+No caso \((3)\), como \( a \ge 0 \) e \( b \le 0 \), temos \(|a| = a\) e \(|b| = -b\), e portanto \(|a| + |b| = a - b\). Devemos mostrar que \(|a + b| \le a - b
 \)
-+ When \( a + b \ge 0 \), we have \(|a + b| = a + b \le a - b\), since \( b \le 0 \).
-+ When \( a + b \le 0 \), we obtain \(|a + b| = -(a + b) = -a - b \le a - b\), which is equivalent to \( -a \le a \), a condition that holds because \( a \ge 0 \).
++ Quando \( a + b \ge 0 \), temos \(|a + b| = a + b \le a - b\), já que \( b \le 0 \).
++ Quando \( a + b \le 0 \), obtemos \(|a + b| = -(a + b) = -a - b \le a - b\), o que é equivalente a \( -a \le a \), condição que vale porque \( a \ge 0 \).
 
-In case \((4)\), where \( a \le 0 \) and \( b \ge 0 \), the argument is symmetric to case \((3)\) and leads to the same conclusion.
+No caso \((4)\), em que \( a \le 0 \) e \( b \ge 0 \), o argumento é simétrico ao caso \((3)\) e leva à mesma conclusão.
 
 
-A consequence of the triangle inequality is the reverse triangle inequality. For any \( a, b \in \mathbb{R} \):
+Uma consequência da desigualdade triangular é a desigualdade triangular reversa. Para quaisquer \( a, b \in \mathbb{R} \):
 
 \[
 \bigl||a| - |b|\bigr| \le |a - b|
 \]
 
-This tells us that the difference between the distances of \( a \) and \( b \) from zero cannot exceed the distance between \( a \) and \( b \) themselves. To see why, apply the triangle inequality to the pair \( a = (a - b) + b \):
+Isso nos diz que a diferença entre as distâncias de \( a \) e \( b \) até zero não pode exceder a distância entre \( a \) e \( b \) eles mesmos. Para ver por quê, aplique a desigualdade triangular ao par \( a = (a - b) + b \):
 
 \[
 |a| = |(a - b) + b| \le |a - b| + |b|
 \]
 
-which gives \( |a| - |b| \le |a - b| \). By symmetry, swapping \( a \) and \( b \) yields \( |b| - |a| \le |a - b| \). Since both \( |a| - |b| \) and its negative are bounded by \( |a - b| \), we conclude:
+o que dá \( |a| - |b| \le |a - b| \). Por simetria, trocando \( a \) e \( b \), obtemos \( |b| - |a| \le |a - b| \). Como tanto \( |a| - |b| \) quanto seu oposto são limitados por \( |a - b| \), concluímos:
 
 \[
 \bigl||a| - |b|\bigr| \le |a - b|
 \]
 
-## The graph of \(y= |x|\)
+## O gráfico de \(y= |x|\)
 
-The graph of the absolute value function \( |x| \) is symmetric with respect to the y-axis. This symmetry implies that the function is even, meaning it satisfies the identity:
+O gráfico da função valor absoluto \( |x| \) é simétrico em relação ao eixo y. Essa simetria implica que a função é par, ou seja, satisfaz a identidade:
 
-\[|{-x}| = |x| \quad \text{for all } x \in \mathbb{R} \]
+\[|{-x}| = |x| \quad \text{para todo } x \in \mathbb{R} \]
 
-## Interpreting absolute value inequalities
+## Interpretando inequações com valor absoluto
 
-An inequality that involves an absolute value expresses a condition about distance on the number line. The notation \(|A|\) represents the distance of the quantity \(A\) from zero, which is always non-negative. Consider first the inequality:
+Uma inequação que envolve um valor absoluto expressa uma condição sobre distância na reta numérica. A notação \(|A|\) representa a distância da quantidade \(A\) até zero, que é sempre não negativa. Considere primeiro a inequação:
 
 \[
 |A| < k
 \]
 
-It tells us that the distance between \(A\) and zero is smaller than \(k\). As mentioned earlier, geometrically, all numbers that satisfy this inequality are located within an open interval centered at the origin, extending \(k\) units to the left and \(k\) units to the right. Algebraically, this condition can be rewritten as:
+Ela nos diz que a distância entre \(A\) e zero é menor que \(k\). Como mencionado anteriormente, geometricamente, todos os números que satisfazem essa inequação estão localizados dentro de um intervalo aberto centrado na origem, estendendo-se \(k\) unidades para a esquerda e \(k\) unidades para a direita. Algebricamente, essa condição pode ser reescrita como:
 
 \[
 -k < A < k
 \]
 
 
-If instead the inequality is:
+Se, em vez disso, a inequação for:
 
 \[
 |A| > k
 \]
 
-the meaning changes completely. In this case, the distance of \(A\) from zero exceeds \(k\), so the admissible values of \(A\) are those lying outside the interval \((−k, k)\). In algebraic terms, the inequality becomes:
+o significado muda completamente. Nesse caso, a distância de \(A\) até zero excede \(k\), então os valores admissíveis de \(A\) são aqueles que estão fora do intervalo \((−k, k)\). Em termos algébricos, a inequação se torna:
 
 \[
-A < -k \quad \text{or} \quad A > k
+A < -k \quad \text{ou} \quad A > k
 \]
 
-> Transformations of this kind are particularly useful when solving inequalities that contain absolute values. By rewriting the condition without the absolute value symbol, the problem is converted into one or more standard inequalities that can be solved using familiar algebraic techniques, such as interval analysis or sign charts.
+> Transformações desse tipo são particularmente úteis ao resolver inequações que contêm valores absolutos. Ao reescrever a condição sem o símbolo de valor absoluto, o problema é convertido em uma ou mais inequações padrão que podem ser resolvidas usando técnicas algébricas familiares, como análise de intervalos ou quadros de sinais.
 
-## Absolute value as a norm
+## Valor absoluto como norma
 
-The absolute value is not merely a convenient notation for removing signs. It is, more precisely, a norm on \(\mathbb{R}\), a function that assigns to each real number a non-negative length, in the same way that a norm on a vector space measures the size of a vector. A norm on a real vector space \( V \) is a function \( \|\cdot\| : V \to [0, +\infty) \) satisfying three conditions for all \( x, y \in V \) and all \( \lambda \in \mathbb{R} \):
+O valor absoluto não é apenas uma notação conveniente para remover sinais. Ele é, mais precisamente, uma norma em \(\mathbb{R}\), uma função que associa a cada número real um comprimento não negativo, da mesma forma que uma norma em um espaço vetorial mede o tamanho de um vetor. Uma norma em um espaço vetorial real \( V \) é uma função \( \|\cdot\| : V \to [0, +\infty) \) que satisfaz três condições para todos \( x, y \in V \) e todo \( \lambda \in \mathbb{R} \):
 
 \[
 \|x\| = 0 \iff x = 0
@@ -182,6 +182,6 @@ The absolute value is not merely a convenient notation for removing signs. It is
 \|x + y\| \le \|x\| + \|y\|
 \]
 
-The absolute value \( |\cdot| \) satisfies all three. The first condition holds by definition, since \( |x| = 0 \) if and only if \( x = 0 \). The second follows directly from the multiplicative property \( |x \cdot y| = |x| \cdot |y| \), applied with \( y = \lambda \). The third is precisely the triangle inequality proved above.
+O valor absoluto \( |\cdot| \) satisfaz todas as três. A primeira condição vale por definição, já que \( |x| = 0 \) se e somente se \( x = 0 \). A segunda decorre diretamente da propriedade multiplicativa \( |x \cdot y| = |x| \cdot |y| \), aplicada com \( y = \lambda \). A terceira é precisamente a desigualdade triangular provada acima.
 
-> This observation places the absolute value within a broader mathematical structure and clarifies why its properties, in particular the triangle inequality, are not isolated facts but rather specific instances of general principles that reappear throughout analysis and linear algebra.
+> Essa observação situa o valor absoluto dentro de uma estrutura matemática mais ampla e esclarece por que suas propriedades, em particular a desigualdade triangular, não são fatos isolados, mas sim instâncias específicas de princípios gerais que reaparecem ao longo da análise e da álgebra linear.

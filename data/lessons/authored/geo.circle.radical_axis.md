@@ -1,19 +1,19 @@
-# The radical axis
+# O eixo radical
 
-## Equal powers
+## Potências iguais
 
-The power of a point with respect to a circle measures how the point sits relative to the circle. Points with equal power with respect to two circles lie on a line called the radical axis.
+A potência de um ponto em relação a uma circunferência mede como o ponto se posiciona em relação à circunferência. Pontos com potências iguais em relação a duas circunferências estão sobre uma reta chamada eixo radical.
 
-For two circles, the radical axis is perpendicular to the line joining the centers. When the radii are equal, it is the perpendicular bisector of the segment joining the centers.
+Para duas circunferências, o eixo radical é perpendicular à reta que une os centros. Quando os raios são iguais, ele é a mediatriz do segmento que une os centros.
 
-## The radical axis line
+## A reta do eixo radical
 
-Subtracting the two circle equations eliminates the squared terms and leaves a linear equation. That line is the radical axis. Its position depends on the centers and the radii.
+Subtrair as duas equações das circunferências elimina os termos quadráticos e deixa uma equação linear. Essa reta é o eixo radical. Sua posição depende dos centros e dos raios.
 
-A point on the radical axis has the same power with respect to both circles. Test a point by computing both powers and comparing them.
+Um ponto sobre o eixo radical tem a mesma potência em relação às duas circunferências. Teste um ponto calculando as duas potências e comparando-as.
 
-## Intersections
+## Interseções
 
-Two circles meet in two points, one point or no points depending on the distance between their centers compared with the sum and difference of the radii. The radical axis passes through the intersection points when they exist.
+Duas circunferências se encontram em dois pontos, um ponto ou nenhum ponto, dependendo da distância entre seus centros comparada com a soma e a diferença dos raios. O eixo radical passa pelos pontos de interseção quando eles existem.
 
-The radical axis still exists when the circles do not meet. It is a real line even when the intersection count is zero.
+O eixo radical ainda existe quando as circunferências não se encontram. É uma reta real mesmo quando o número de interseções é zero.

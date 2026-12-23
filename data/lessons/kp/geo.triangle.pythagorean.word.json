@@ -1,29 +1,29 @@
 [
   {
-    "label": "Name the sides in the story",
-    "section": "Statement",
+    "label": "Nomeie os lados na história",
+    "section": "Enunciado",
     "subgoals": [
-      "Find the right angle in the picture",
-      "Name the side opposite it",
-      "Name the two sides that are known"
+      "Encontre o ângulo reto na figura",
+      "Nomeie o lado oposto a ele",
+      "Nomeie os dois lados conhecidos"
     ]
   },
   {
-    "label": "Choose the form of the theorem",
-    "section": "Applications",
+    "label": "Escolha a forma do teorema",
+    "section": "Aplicações",
     "subgoals": [
-      "Add the squares when the longest side is missing",
-      "Subtract the squares when a shorter side is missing",
-      "Keep the unit of length through the work"
+      "Some os quadrados quando o lado mais longo estiver faltando",
+      "Subtraia os quadrados quando um lado menor estiver faltando",
+      "Mantenha a unidade de comprimento ao longo do cálculo"
     ]
   },
   {
-    "label": "Recognise the triangle",
-    "section": "Pythagorean triples",
+    "label": "Reconheça o triângulo",
+    "section": "Ternos pitagóricos",
     "subgoals": [
-      "Square the known sides",
-      "Take the square root of the result",
-      "Check the answer against a familiar triple"
+      "Eleve ao quadrado os lados conhecidos",
+      "Calcule a raiz quadrada do resultado",
+      "Confira a resposta com um terno pitagórico conhecido"
     ]
   }
 ]

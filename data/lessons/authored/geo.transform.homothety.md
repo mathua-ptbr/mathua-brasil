@@ -1,21 +1,21 @@
-# Homothety
+# Homotetia
 
-A homothety is a dilation about a fixed centre. It multiplies every distance from the centre by the same scale factor.
+Uma homotetia é uma dilatação em torno de um centro fixo. Ela multiplica todas as distâncias a partir do centro pelo mesmo fator de escala.
 
-## The scale factor
+## O fator de escala
 
-A homothety of factor \(k\) sends a point at distance \(d\) from the centre to distance \(kd\).
+Uma homotetia de fator \(k\) leva um ponto a uma distância \(d\) do centro a uma distância \(kd\).
 
-## Areas
+## Áreas
 
-Lengths scale by \(k\) and areas by \(k^{2}\), because both dimensions grow.
+Os comprimentos são multiplicados por \(k\) e as áreas por \(k^{2}\), porque ambas as dimensões crescem.
 
-## The centre
+## O centro
 
-The centre is the only fixed point when \(k\neq 1\). A negative factor also reflects through the centre.
+O centro é o único ponto fixo quando \(k\neq 1\). Um fator negativo também reflete em relação ao centro.
 
-To check your understanding, multiply distances, square the factor and identify fixed points.
+Para verificar sua compreensão, multiplique as distâncias, eleve o fator ao quadrado e identifique os pontos fixos.
 
-A homothety is determined by its centre and its scale factor.
+Uma homotetia é determinada pelo seu centro e pelo seu fator de escala.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# Rotations of conics
+# Rotações de cônicas
 
-Rotating the plane changes the coefficients of a conic but preserves its shape. The discriminant and the trace are invariants.
+Girar o plano altera os coeficientes de uma cônica, mas preserva sua forma. O discriminante e o traço são invariantes.
 
-## The quadratic form
+## A forma quadrática
 
-A general conic has quadratic, linear and constant terms, and a rotation mixes only the quadratic coefficients.
+Uma cônica geral tem termos quadráticos, lineares e constantes, e uma rotação mistura apenas os coeficientes quadráticos.
 
-## Invariants
+## Invariantes
 
-The trace and the determinant of the quadratic matrix survive a rotation, so the conic type does not change.
+O traço e o determinante da matriz quadrática sobrevivem a uma rotação, portanto o tipo da cônica não muda.
 
-## Right angles
+## Ângulos retos
 
-A rotation by a right angle exchanges the squared terms and changes the sign of the cross term.
+Uma rotação de um ângulo reto troca os termos quadrados e muda o sinal do termo cruzado.
 
-To check your understanding, collect quadratic terms, add the diagonal and swap squared terms.
+Para verificar sua compreensão, reúna os termos quadráticos, some a diagonal e troque os termos quadrados.
 
-Rotation is a change of coordinates, not a change of the curve.
+A rotação é uma mudança de coordenadas, não uma mudança da curva.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

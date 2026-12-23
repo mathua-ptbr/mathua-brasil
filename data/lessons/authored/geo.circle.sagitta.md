@@ -1,21 +1,21 @@
-# Sagitta and chord height
+# Flecha e altura da corda
 
-## Chord and sagitta
+## Corda e flecha
 
-A sagitta is the perpendicular distance from the midpoint of a chord to the arc. It measures how far the arc rises above the chord.
+A flecha é a distância perpendicular do ponto médio de uma corda até o arco. Ela mede o quanto o arco se eleva acima da corda.
 
-The sagitta and half the chord form a right triangle with the radius. The distance from the center to the chord is the radius minus the sagitta.
+A flecha e a metade da corda formam um triângulo retângulo com o raio. A distância do centro até a corda é o raio menos a flecha.
 
-## Radius from chord and sagitta
+## Raio a partir da corda e da flecha
 
-If the half-chord is a and the sagitta is s, the radius satisfies R squared equals a squared plus (R - s) squared. Expanding and solving gives R = (a squared + s squared) / (2s).
+Se a metade da corda é a e a flecha é s, o raio satisfaz R ao quadrado é igual a a ao quadrado mais (R - s) ao quadrado. Expandindo e resolvendo, obtém-se R = (a ao quadrado + s ao quadrado) / (2s).
 
-The radius must be at least the sagitta. An answer smaller than the sagitta means the formula was rearranged incorrectly.
+O raio deve ser pelo menos igual à flecha. Uma resposta menor que a flecha significa que a fórmula foi rearranjada incorretamente.
 
-## The central angle
+## O ângulo central
 
-The central angle can be found from the half-chord and the radius using trigonometry. The sine of half the central angle is the half-chord divided by the radius.
+O ângulo central pode ser encontrado a partir da metade da corda e do raio usando trigonometria. O seno da metade do ângulo central é a metade da corda dividida pelo raio.
 
-Check the angle against the diagram. A large sagitta corresponds to a large central angle, and a small sagitta corresponds to a shallow arc.
+Confira o ângulo com o diagrama. Uma flecha grande corresponde a um ângulo central grande, e uma flecha pequena corresponde a um arco mais raso.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

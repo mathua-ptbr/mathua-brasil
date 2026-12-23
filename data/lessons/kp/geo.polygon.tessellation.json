@@ -1,29 +1,29 @@
 [
   {
-    "label": "Angle sums",
-    "section": "Angle sums",
+    "label": "Somas dos ângulos",
+    "section": "Somas de ângulos",
     "subgoals": [
-      "Identify the given information for angle sums.",
-      "Apply the relationship in angle sums.",
-      "Check the result against the original tessellation problem."
+      "Identificar as informações dadas para somas dos ângulos.",
+      "Aplicar a relação em somas dos ângulos.",
+      "Conferir o resultado com o problema original de ladrilhamento."
     ]
   },
   {
-    "label": "Regular angles",
-    "section": "Regular angles",
+    "label": "Ângulos de polígonos regulares",
+    "section": "Ângulos em polígonos regulares",
     "subgoals": [
-      "Identify the given information for regular angles.",
-      "Apply the relationship in regular angles.",
-      "Check the result against the original tessellation problem."
+      "Identificar as informações dadas para ângulos de polígonos regulares.",
+      "Aplicar a relação em ângulos de polígonos regulares.",
+      "Conferir o resultado com o problema original de ladrilhamento."
     ]
   },
   {
-    "label": "Polygons around a vertex",
-    "section": "Polygons around a vertex",
+    "label": "Polígonos ao redor de um vértice",
+    "section": "Polígonos ao redor de um vértice",
     "subgoals": [
-      "Identify the given information for polygons around a vertex.",
-      "Apply the relationship in polygons around a vertex.",
-      "Check the result against the original tessellation problem."
+      "Identificar as informações dadas para polígonos ao redor de um vértice.",
+      "Aplicar a relação em polígonos ao redor de um vértice.",
+      "Conferir o resultado com o problema original de ladrilhamento."
     ]
   }
 ]

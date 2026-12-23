@@ -1,54 +1,53 @@
-> Hand-authored lesson for the Mathua project.
-# Volume of a Rectangular Prism
+# Volume de um Prisma Retangular
 
-A rectangular prism is a box shape: six rectangles meeting at right angles. Its **volume**, the number of unit cubes that fill it, comes from multiplying its three edge lengths:
+Um prisma retangular é uma forma de caixa: seis retângulos que se encontram em ângulos retos. Seu **volume**, o número de cubos unitários que o preenchem, vem da multiplicação de seus três comprimentos de aresta:
 
 \[V = l \cdot w \cdot h\]
 
-where $l$, $w$, and $h$ are the length, width, and height.
+onde $l$, $w$ e $h$ são o comprimento, a largura e a altura.
 
-## Why Multiply?
+## Por que Multiplicar?
 
-A box 5 inches long, 4 inches wide, and 3 inches high holds a bottom layer of $5 \cdot 4 = 20$ one-inch cubes. The box is 3 layers high, so:
+Uma caixa de 5 cm de comprimento, 4 cm de largura e 3 cm de altura comporta uma camada inferior de $5 \cdot 4 = 20$ cubos de 1 cm. A caixa tem 3 camadas de altura, então:
 
-\[V = 5 \cdot 4 \cdot 3 = 60 \text{ in}^3\]
+\[V = 5 \cdot 4 \cdot 3 = 60 \text{ cm}^3\]
 
-Volume answers are always in **cubic units**, because the unit is a cube: $\text{cm}^3$, $\text{in}^3$, $\text{ft}^3$, and so on.
+As respostas de volume estão sempre em **unidades cúbicas**, porque a unidade é um cubo: $\text{mm}^3$, $\text{cm}^3$, $\text{m}^3$ e assim por diante.
 
-## The Base-Times-Height View
+## A Visão de Área da Base Vezes Altura
 
-The same formula reads as "area of the base times the height":
+A mesma fórmula pode ser lida como "área da base vezes a altura":
 
 \[V = B h\]
 
-where $B = lw$ is the base area. This viewpoint carries over to cylinders, which have circular bases.
+onde $B = lw$ é a área da base. Esse ponto de vista se estende aos cilindros, que têm bases circulares.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Find the volume of a rectangular prism measuring 5 cm by 4 cm by 3 cm.
+Encontre o volume de um prisma retangular medindo 5 cm por 4 cm por 3 cm.
 
-*Solution*
+*Solução*
 
 \[V = 5 \cdot 4 \cdot 3 = 60\]
 
-The volume is $60\text{ cm}^3$.
+O volume é $60\text{ cm}^3$.
 
-**Example**
+**Exemplo**
 
-A storage box has a square base with sides of 2 ft and stands 5 ft tall. How many cubic feet does it hold?
+Uma caixa de armazenamento tem uma base quadrada com lados de 2 cm e altura de 5 cm. Quantos centímetros cúbicos ela comporta?
 
-*Solution*
+*Solução*
 
-Base area: $B = 2 \cdot 2 = 4\text{ ft}^2$.
+Área da base: $B = 2 \cdot 2 = 4\text{ cm}^2$.
 
 \[V = Bh = 4 \cdot 5 = 20\]
 
-The volume is $20\text{ ft}^3$.
+O volume é $20\text{ cm}^3$.
 
-## Summary
+## Resumo
 
-- Rectangular prism volume: $V = lwh = Bh$.
-- Think "squares in the floor, stacked so many layers high."
-- Volume units are cubic units.
+- Volume do prisma retangular: $V = lwh = Bh$.
+- Pense "quadrados no chão, empilhados em tantas camadas de altura."
+- As unidades de volume são unidades cúbicas.

@@ -1,10 +1,10 @@
 {
   "concept": "geo.circle.area",
-  "setup": "The circle has radius [[r]] (using π = 3.14).",
+  "setup": "O círculo tem raio [[r]] (usando π = 3,14).",
   "steps": [
     {
       "fact": "r",
-      "say": "A circle's area is π × radius × radius, and the radius must be squared rather than doubled — squaring and doubling are different moves."
+      "say": "A área de um círculo é π × raio × raio, e o raio deve ser elevado ao quadrado, e não dobrado — elevar ao quadrado e dobrar são operações diferentes."
     },
     {
       "fact": "r_sq",
@@ -12,8 +12,8 @@
     },
     {
       "fact": "area",
-      "say": "Multiplying by π gives [[area]]."
+      "say": "Multiplicando por π, obtemos [[area]]."
     }
   ],
-  "answer": "The area is [[area]] square units."
+  "answer": "A área é [[area]] unidades quadradas."
 }

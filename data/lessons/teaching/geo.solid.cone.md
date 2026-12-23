@@ -1,27 +1,27 @@
 # Cones
 
-This lesson develops cones through three connected ideas. Each section adds one layer, gives a worked way to think about the figure and ends with what you should be able to do.
+Esta aula desenvolve os cones por meio de três ideias conectadas. Cada seção acrescenta uma camada, apresenta uma forma resolvida de pensar sobre a figura e termina com o que você deve ser capaz de fazer.
 
-## Parts of a Cone
+## Partes de um Cone
 
-Parts of a Cone is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Partes de um Cone é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer o padrão primeiro, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in parts of a cone.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados nas partes de um cone.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
 ## Volume
 
-Volume is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Volume é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer o padrão primeiro, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in volume.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados no volume.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## Surface Area
+## Área da Superfície
 
-Surface Area is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Área da Superfície é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer o padrão primeiro, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in surface area.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados na área da superfície.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.

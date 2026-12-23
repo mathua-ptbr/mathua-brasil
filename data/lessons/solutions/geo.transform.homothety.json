@@ -1,15 +1,15 @@
 {
   "concept": "geo.transform.homothety",
-  "setup": "A homothety has scale factor \\(k=[[k]]\\) and sends a point at distance \\([[d]]\\) from the centre to a new distance.",
+  "setup": "Uma homotetia tem fator de escala \\(k=[[k]]\\) e envia um ponto a uma distância \\([[d]]\\) do centro para uma nova distância.",
   "steps": [
     {
       "fact": "k",
-      "say": "The factor is [[k]]."
+      "say": "O fator é [[k]]."
     },
     {
       "fact": "d",
-      "say": "The original distance is [[d]]."
+      "say": "A distância original é [[d]]."
     }
   ],
-  "answer": "Multiply the distance by the factor."
+  "answer": "Multiplique a distância pelo fator."
 }

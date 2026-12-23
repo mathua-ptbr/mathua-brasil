@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exterior angles add to 360",
-    "section": "Exterior angles add to 360",
+    "label": "Ângulos externos somam 360",
+    "section": "Os ângulos externos somam 360",
     "subgoals": [
-      "Define an exterior angle",
-      "Explain the full turn",
-      "State the sum for any convex polygon"
+      "Definir um ângulo externo",
+      "Explicar a volta completa",
+      "Enunciar a soma para qualquer polígono convexo"
     ]
   },
   {
-    "label": "One angle of a regular polygon",
-    "section": "One angle of a regular polygon",
+    "label": "Um ângulo de um polígono regular",
+    "section": "Um ângulo de um polígono regular",
     "subgoals": [
-      "Divide 360 by the side count",
-      "Compute an octagon's angle",
-      "See when the answer is whole"
+      "Dividir 360 pelo número de lados",
+      "Calcular o ângulo de um octógono",
+      "Ver quando a resposta é inteira"
     ]
   },
   {
-    "label": "Why the walk turns once",
-    "section": "Why the walk turns once",
+    "label": "Por que o giro dá uma volta",
+    "section": "Por que a caminhada gira uma vez",
     "subgoals": [
-      "Follow the heading around the boundary",
-      "Account for direction",
-      "See the total turn"
+      "Acompanhar a direção ao longo do contorno",
+      "Considerar o sentido",
+      "Ver o giro total"
     ]
   }
 ]

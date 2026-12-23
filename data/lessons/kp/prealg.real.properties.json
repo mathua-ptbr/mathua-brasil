@@ -1,7 +1,7 @@
 [
   {
     "label": "Propriedade de fechamento",
-    "section": "Closure property",
+    "section": "Propriedade do fechamento",
     "subgoals": [
       "Somar dois números reais e permanecer nos reais",
       "Multiplicar dois números reais e permanecer nos reais",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Propriedade comutativa",
-    "section": "Commutative property",
+    "section": "Propriedade comutativa",
     "subgoals": [
       "Trocar a ordem da adição",
       "Trocar a ordem da multiplicação",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Propriedade distributiva",
-    "section": "Distributive property",
+    "section": "Propriedade distributiva",
     "subgoals": [
       "Expandir a(b + c)",
       "Fatorar a forma expandida",

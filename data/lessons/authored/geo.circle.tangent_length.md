@@ -1,19 +1,19 @@
-# Tangent lines from a point
+# Retas tangentes a partir de um ponto
 
-## The tangent is perpendicular to the radius
+## A reta tangente é perpendicular ao raio
 
-A tangent meets a circle at exactly one point, and the radius drawn to that point is perpendicular to the tangent. That right angle is the fact that makes every tangent problem a right-triangle problem.
+Uma reta tangente encontra uma circunferência em exatamente um ponto, e o raio traçado até esse ponto é perpendicular à reta tangente. Esse ângulo reto é o fato que transforma todo problema de tangência em um problema de triângulo retângulo.
 
-A line through a point inside the circle cannot be tangent to it, which is why the point in these problems is always outside.
+Uma reta que passa por um ponto dentro da circunferência não pode ser tangente a ela, e é por isso que o ponto nesses problemas está sempre fora.
 
-## Using the right triangle
+## Usando o triângulo retângulo
 
-The radius, the tangent segment and the distance from the external point to the centre form a right triangle with the distance as the hypotenuse. For a radius of 5 and a distance of 13, the tangent length is \(\sqrt{169 - 25} = 12\).
+O raio, o segmento tangente e a distância do ponto externo ao centro formam um triângulo retângulo, com a distância como hipotenusa. Para um raio de 5 e uma distância de 13, o comprimento da tangente é \(\sqrt{169 - 25} = 12\).
 
-The same triangle answers the converse question: a segment of a given length is tangent exactly when the distance to the centre makes the triangle right.
+O mesmo triângulo responde à pergunta inversa: um segmento de comprimento dado é tangente exatamente quando a distância ao centro faz o triângulo ser retângulo.
 
-## Two tangents from one point
+## Duas tangentes a partir de um ponto
 
-The two tangent segments drawn from a single external point are equal in length, because the two right triangles share the hypotenuse and one leg, so they are congruent. That symmetry is used to measure an inaccessible radius and to construct a circle from tangents.
+Os dois segmentos tangentes traçados a partir de um único ponto externo têm comprimentos iguais, porque os dois triângulos retângulos compartilham a hipotenusa e um cateto, logo são congruentes. Essa simetria é usada para medir um raio inacessível e para construir uma circunferência a partir de tangentes.
 
-It also means a problem asking for the distance from the point to the point of contact can be answered from either side.
+Isso também significa que um problema que pede a distância do ponto ao ponto de tangência pode ser resolvido a partir de qualquer um dos lados.

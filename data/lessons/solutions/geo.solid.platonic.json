@@ -1,11 +1,11 @@
 {
   "concept": "geo.solid.platonic",
-  "setup": "A Platonic solid has [[f]] faces.",
+  "setup": "Um sólido de Platão tem [[f]] faces.",
   "steps": [
     {
       "fact": "f",
-      "say": "The five Platonic solids have 4, 6, 8, 12 and 20 faces; here the count is [[f]]."
+      "say": "Os cinco sólidos de Platão têm 4, 6, 8, 12 e 20 faces; aqui a contagem é [[f]]."
     }
   ],
-  "answer": "The solid has [[f]] faces."
+  "answer": "O sólido tem [[f]] faces."
 }

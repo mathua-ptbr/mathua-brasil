@@ -1,19 +1,19 @@
-# Inscribed and central angles
+# Ângulos inscritos e centrais
 
-## The inscribed-angle theorem
+## O teorema do ângulo inscrito
 
-An angle whose vertex lies on a circle and whose sides are chords is inscribed. The theorem says an inscribed angle is half the central angle that subtends the same arc.
+Um ângulo cujo vértice está sobre uma circunferência e cujos lados são cordas é inscrito. O teorema diz que um ângulo inscrito é metade do ângulo central que subtende o mesmo arco.
 
-An arc with a central angle of 100 degrees therefore subtends an inscribed angle of 50 degrees. The central angle must be even for the inscribed one to be a whole number of degrees, which is why the examples use such values.
+Um arco com ângulo central de 100 graus, portanto, subtende um ângulo inscrito de 50 graus. O ângulo central deve ser par para que o inscrito seja um número inteiro de graus, e é por isso que os exemplos usam tais valores.
 
-## The semicircle case
+## O caso da semicircunferência
 
-When the arc is a semicircle the central angle is 180 degrees, so the inscribed angle is 90: an angle inscribed in a semicircle is a right angle. That special case is the most useful one, because it turns a circle question into a right-triangle question.
+Quando o arco é uma semicircunferência, o ângulo central é 180 graus, então o ângulo inscrito é 90: um ângulo inscrito em uma semicircunferência é um ângulo reto. Esse caso especial é o mais útil, porque transforma uma questão sobre circunferência em uma questão sobre triângulo retângulo.
 
-The converse is also true, and it is how a right angle is constructed with a compass and a straightedge.
+A recíproca também é verdadeira, e é assim que se constrói um ângulo reto com compasso e régua.
 
-## Angles on the same arc
+## Ângulos no mesmo arco
 
-Two inscribed angles that subtend the same arc are equal, since each is half the same central angle. Points on the same circular arc therefore *see* a chord at the same angle, which is the fact behind the inscribed-angle definition of a circle.
+Dois ângulos inscritos que subtendem o mesmo arco são iguais, pois cada um é metade do mesmo ângulo central. Pontos sobre o mesmo arco de circunferência, portanto, *veem* uma corda sob o mesmo ângulo, que é o fato por trás da definição de circunferência por ângulo inscrito.
 
-The theorem is also the reason a cyclic quadrilateral has opposite angles summing to 180: opposite angles see the two complementary arcs, and half of each pair of arcs adds to half of 360.
+O teorema também é a razão pela qual um quadrilátero cíclico tem ângulos opostos somando 180: ângulos opostos veem os dois arcos complementares, e metade de cada par de arcos soma metade de 360.

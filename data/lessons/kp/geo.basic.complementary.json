@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Definitions",
-    "section": "The Definitions",
+    "label": "As definições",
+    "section": "As Definições",
     "subgoals": [
-      "Add two angles to 90 degrees for complementary",
-      "Add two angles to 180 degrees for supplementary",
-      "Pair C-before-S with 90-before-180 as a memory aid"
+      "Somar dois ângulos até 90 graus para complementares",
+      "Somar dois ângulos até 180 graus para suplementares",
+      "Associar C-antes-de-S com 90-antes-de-180 como recurso de memorização"
     ]
   },
   {
-    "label": "Drill: complement and supplement of 35 degrees",
+    "label": "Treino: complemento e suplemento de 35 graus",
     "section": "",
     "subgoals": [
-      "Subtract 35 from 90 to get 55",
-      "Subtract 35 from 180 to get 145",
-      "Check each pair sums to its target"
+      "Subtrair 35 de 90 para obter 55",
+      "Subtrair 35 de 180 para obter 145",
+      "Verificar que cada par soma o valor alvo"
     ]
   },
   {
-    "label": "Drill: splitting 90 degrees as 2x and 3x",
+    "label": "Treino: dividir 90 graus em 2x e 3x",
     "section": "",
     "subgoals": [
-      "Write 2x plus 3x equals 90",
-      "Solve x equals 18",
-      "Confirm 36 plus 54 returns 90"
+      "Escrever 2x mais 3x igual a 90",
+      "Resolver x igual a 18",
+      "Confirmar que 36 mais 54 resulta em 90"
     ]
   }
 ]

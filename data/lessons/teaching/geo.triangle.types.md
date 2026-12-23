@@ -1,54 +1,54 @@
-> Hand-authored lesson for the Mathua project.
-# Types of Triangles
+> Aula escrita à mão para o projeto Mathua.
+# Tipos de Triângulos
 
-A **triangle** is a closed figure with three straight sides and three angles. Triangles can be sorted two independent ways: by their sides and by their angles.
+Um **triângulo** é uma figura fechada com três lados retos e três ângulos. Os triângulos podem ser classificados de duas maneiras independentes: pelos seus lados e pelos seus ângulos.
 
-## Classifying by Sides
+## Classificação pelos Lados
 
-| Name | Sides |
+| Nome | Lados |
 | --- | --- |
-| Scalene | all three sides different lengths |
-| Isosceles | exactly two sides equal |
-| Equilateral | all three sides equal |
+| Escaleno | os três lados com comprimentos diferentes |
+| Isósceles | exatamente dois lados iguais |
+| Equilátero | os três lados iguais |
 
-Tick marks on a drawing indicate which sides are equal.
+Marcas de traço em um desenho indicam quais lados são iguais.
 
-## Classifying by Angles
+## Classificação pelos Ângulos
 
-| Name | Angles |
+| Nome | Ângulos |
 | --- | --- |
-| Acute triangle | all three angles less than $90^\circ$ |
-| Right triangle | exactly one angle equal to $90^\circ$ |
-| Obtuse triangle | exactly one angle greater than $90^\circ$ |
+| Triângulo acutângulo | os três ângulos menores que $90^\circ$ |
+| Triângulo retângulo | exatamente um ângulo igual a $90^\circ$ |
+| Triângulo obtusângulo | exatamente um ângulo maior que $90^\circ$ |
 
-A triangle can never contain two right angles or two obtuse angles, because the three angles always total $180^\circ$. Every triangle gets exactly one name from each table, so "isosceles right triangle" describes both a side property and an angle property.
+Um triângulo nunca pode conter dois ângulos retos ou dois ângulos obtusos, porque os três ângulos sempre somam $180^\circ$. Todo triângulo recebe exatamente um nome de cada tabela, então "triângulo retângulo isósceles" descreve tanto uma propriedade dos lados quanto uma propriedade dos ângulos.
 
-In a right triangle, the side opposite the right angle, the longest side, is called the **hypotenuse**, and the other two sides are the **legs**.
+Em um triângulo retângulo, o lado oposto ao ângulo reto, o lado mais longo, é chamado de **hipotenusa**, e os outros dois lados são os **catetos**.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-A triangle has sides of length 5, 5, and 8, with the angle between the two equal sides measuring $40^\circ$. Classify it.
+Um triângulo tem lados de comprimento 5, 5 e 8, com o ângulo entre os dois lados iguais medindo $40^\circ$. Classifique-o.
 
-*Solution*
+*Solução*
 
-By sides: two sides equal, so it is isosceles.
+Pelos lados: dois lados iguais, então é isósceles.
 
-By angles: $40^\circ < 90^\circ$, and since the angles total $180^\circ$, neither of the others can reach $90^\circ$. All three angles are acute, so it is acute.
+Pelos ângulos: $40^\circ < 90^\circ$, e como os ângulos somam $180^\circ$, nenhum dos outros pode chegar a $90^\circ$. Os três ângulos são agudos, então é acutângulo.
 
-Classification: acute isosceles triangle.
+Classificação: triângulo isósceles acutângulo.
 
-**Example**
+**Exemplo**
 
-Can a triangle have sides 2, 2, 2 and be a right triangle?
+Um triângulo pode ter lados 2, 2, 2 e ser um triângulo retângulo?
 
-*Solution*
+*Solução*
 
-No. Sides 2, 2, 2 make it equilateral, so all three angles are equal. If one angle were $90^\circ$, all three would be $90^\circ$, totaling $270^\circ$, impossible. An equilateral triangle is always acute.
+Não. Os lados 2, 2, 2 o tornam equilátero, então os três ângulos são iguais. Se um ângulo fosse $90^\circ$, os três seriam $90^\circ$, somando $270^\circ$, o que é impossível. Um triângulo equilátero é sempre acutângulo.
 
-## Summary
+## Resumo
 
-- By sides: scalene (no equal), isosceles (two equal), equilateral (all equal).
-- By angles: acute (all under $90^\circ$), right (one $90^\circ$), obtuse (one over $90^\circ$).
-- Each triangle takes one name from each classification.
+- Pelos lados: escaleno (nenhum igual), isósceles (dois iguais), equilátero (todos iguais).
+- Pelos ângulos: acutângulo (todos menores que $90^\circ$), retângulo (um $90^\circ$), obtusângulo (um maior que $90^\circ$).
+- Cada triângulo recebe um nome de cada classificação.

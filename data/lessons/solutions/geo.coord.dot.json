@@ -1,15 +1,15 @@
 {
   "concept": "geo.coord.dot",
-  "setup": "Two vectors are compared with the dot product.",
+  "setup": "Dois vetores são comparados com o produto escalar.",
   "steps": [
     {
       "fact": "a",
-      "say": "The first component product is [[a]]."
+      "say": "O produto das primeiras componentes é [[a]]."
     },
     {
       "fact": "b",
-      "say": "The second component product is [[b]]."
+      "say": "O produto das segundas componentes é [[b]]."
     }
   ],
-  "answer": "The dot product is [[dot]]."
+  "answer": "O produto escalar é [[dot]]."
 }

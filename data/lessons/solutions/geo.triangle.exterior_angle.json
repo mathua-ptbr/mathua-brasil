@@ -1,15 +1,15 @@
 {
   "concept": "geo.triangle.exterior_angle",
-  "setup": "One side of a triangle is extended to form an exterior angle, and the two interior angles not adjacent to it are \\([[interior_a]]\\) and \\([[interior_b]]\\) degrees.",
+  "setup": "Um lado de um triângulo é prolongado para formar um ângulo externo, e os dois ângulos internos não adjacentes a ele medem \\([[interior_a]]\\) e \\([[interior_b]]\\) graus.",
   "steps": [
     {
       "fact": "third",
-      "say": "The three interior angles sum to 180, so the third one is \\([[third]]\\) degrees. That value is not the answer, but it is the bridge to it."
+      "say": "Os três ângulos internos somam 180, então o terceiro mede \\([[third]]\\) graus. Esse valor não é a resposta, mas é a ponte para chegar a ela."
     },
     {
       "fact": "exterior",
-      "say": "The exterior angle and the interior angle at the same vertex are supplementary, so it is 180 minus \\([[third]]\\), which equals the sum of the two remote interior angles, \\([[exterior]]\\)."
+      "say": "O ângulo externo e o ângulo interno no mesmo vértice são suplementares, então ele é 180 menos \\([[third]]\\), o que é igual à soma dos dois ângulos internos não adjacentes, \\([[exterior]]\\)."
     }
   ],
-  "answer": "So the exterior angle is \\([[exterior]]\\) degrees."
+  "answer": "Portanto, o ângulo externo mede \\([[exterior]]\\) graus."
 }

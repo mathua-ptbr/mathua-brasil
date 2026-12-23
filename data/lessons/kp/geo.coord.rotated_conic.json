@@ -1,29 +1,29 @@
 [
   {
-    "label": "The quadratic form",
-    "section": "The quadratic form",
+    "label": "A forma quadrática",
+    "section": "A forma quadrática",
     "subgoals": [
-      "Collect quadratic terms",
-      "Form the matrix",
-      "Rotate the axes"
+      "Reunir os termos quadráticos",
+      "Formar a matriz",
+      "Rotacionar os eixos"
     ]
   },
   {
-    "label": "Invariants",
-    "section": "Invariants",
+    "label": "Invariantes",
+    "section": "Invariantes",
     "subgoals": [
-      "Add the diagonal",
-      "Compare before and after",
-      "Keep the type"
+      "Somar a diagonal",
+      "Comparar antes e depois",
+      "Manter o tipo"
     ]
   },
   {
-    "label": "Right angles",
-    "section": "Right angles",
+    "label": "Ângulos retos",
+    "section": "Ângulos retos",
     "subgoals": [
-      "Swap squared terms",
-      "Flip the cross term",
-      "Check the angle"
+      "Trocar os termos quadrados",
+      "Inverter o termo cruzado",
+      "Verificar o ângulo"
     ]
   }
 ]

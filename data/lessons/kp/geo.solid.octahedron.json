@@ -1,29 +1,29 @@
 [
   {
-    "label": "Faces and edges",
-    "section": "Faces and edges",
+    "label": "Faces e arestas",
+    "section": "Faces e arestas",
     "subgoals": [
-      "Count the faces",
-      "Count the vertices",
-      "Count the edges"
+      "Contar as faces",
+      "Contar os vértices",
+      "Contar as arestas"
     ]
   },
   {
-    "label": "The dual cube",
-    "section": "The dual cube",
+    "label": "O cubo dual",
+    "section": "O cubo dual",
     "subgoals": [
-      "Mark cube faces",
-      "Join the centres",
-      "Count both solids"
+      "Marcar as faces do cubo",
+      "Unir os centros",
+      "Contar os dois sólidos"
     ]
   },
   {
-    "label": "Coordinates",
-    "section": "Coordinates",
+    "label": "Coordenadas",
+    "section": "Coordenadas",
     "subgoals": [
-      "Place the vertices",
-      "Measure the diagonal",
-      "Relate to the radius"
+      "Posicionar os vértices",
+      "Medir a diagonal",
+      "Relacionar com o raio"
     ]
   }
 ]

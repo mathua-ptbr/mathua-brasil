@@ -1,11 +1,11 @@
 {
   "concept": "geo.circle.orthogonal",
-  "setup": "Two circles have radii [[r1]] and [[r2]] and meet orthogonally.",
+  "setup": "Duas circunferências têm raios [[r1]] e [[r2]] e se intersectam ortogonalmente.",
   "steps": [
     {
       "fact": "sum",
-      "say": "The squared centre distance is [[r1]] squared plus [[r2]] squared, which is [[d2]]."
+      "say": "O quadrado da distância entre os centros é [[r1]] ao quadrado mais [[r2]] ao quadrado, que é [[d2]]."
     }
   ],
-  "answer": "The squared centre distance is [[d2]]."
+  "answer": "O quadrado da distância entre os centros é [[d2]]."
 }

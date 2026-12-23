@@ -1,19 +1,19 @@
-# Dilations
+# Dilatações
 
-## Scaling about a point
+## Escala em torno de um ponto
 
-A dilation has a centre and a factor. Every point moves along the ray from the centre through it, to a distance multiplied by the factor. A factor of 2 doubles every distance from the centre, and a factor of 1/3 divides them by three.
+Uma dilatação tem um centro e um fator. Cada ponto se desloca ao longo da semirreta que parte do centro e passa por ele, até uma distância multiplicada pelo fator. Um fator 2 dobra todas as distâncias ao centro, e um fator 1/3 as divide por três.
 
-The centre itself is fixed, because a point at distance zero from the centre stays at distance zero.
+O próprio centro é fixo, pois um ponto a distância zero do centro permanece a distância zero.
 
-## Factors below one
+## Fatores menores que um
 
-A factor between 0 and 1 shrinks the figure rather than enlarging it, and a negative factor also reflects it through the centre. Both cases are still dilations, and both preserve shape.
+Um fator entre 0 e 1 encolhe a figura em vez de ampliá-la, e um fator negativo também a reflete em relação ao centro. Ambos os casos ainda são dilatações, e ambos preservam a forma.
 
-The image is similar to the original in every case, which is what makes a dilation the transformation that produces similar figures by construction rather than by comparison.
+A imagem é semelhante ao original em todos os casos, e é isso que faz da dilatação a transformação que produz figuras semelhantes por construção, e não por comparação.
 
-## Dilations and similar figures
+## Dilatações e figuras semelhantes
 
-Every pair of similar figures is related by a dilation together with a rigid motion, which is the modern definition of similarity: a dilation, possibly preceded by a rotation or a reflection. That is a stronger statement than "the same shape", because it says how the two are related.
+Todo par de figuras semelhantes está relacionado por uma dilatação junto com um movimento rígido, que é a definição moderna de semelhança: uma dilatação, possivelmente precedida de uma rotação ou de uma reflexão. Essa é uma afirmação mais forte do que "a mesma forma", porque diz como as duas se relacionam.
 
-It is also why lengths scale by the factor and areas by its square: the dilation applies the factor once per dimension.
+É também por isso que os comprimentos escalam pelo fator e as áreas pelo seu quadrado: a dilatação aplica o fator uma vez por dimensão.

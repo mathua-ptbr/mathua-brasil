@@ -1,27 +1,27 @@
-# 45-45-90 triangles
+# Triângulos 45-45-90
 
-This lesson develops 45-45-90 triangles through three connected ideas. Each section adds one layer, gives a worked way to think about the figure and ends with what you should be able to do.
+Esta aula desenvolve os triângulos 45-45-90 por meio de três ideias conectadas. Cada seção acrescenta uma camada, apresenta uma forma resolvida de pensar na figura e termina com o que você deve ser capaz de fazer.
 
-## Equal Legs
+## Catetos Iguais
 
-Equal Legs is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Catetos Iguais é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in equal legs.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados em catetos iguais.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## The Hypotenuse
+## A Hipotenusa
 
-The Hypotenuse is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+A Hipotenusa é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in the hypotenuse.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados na hipotenusa.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## Area and Applications
+## Área e Aplicações
 
-Area and Applications is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Área e Aplicações é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in area and applications.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados em área e aplicações.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.

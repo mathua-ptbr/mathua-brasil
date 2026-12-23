@@ -1,29 +1,29 @@
 [
   {
-    "label": "The equation",
-    "section": "The equation",
+    "label": "A equação",
+    "section": "A equação",
     "subgoals": [
-      "Write the squared distance",
-      "Set it equal to r squared",
-      "Identify the centre"
+      "Escrever a distância ao quadrado",
+      "Igualar a r ao quadrado",
+      "Identificar o centro"
     ]
   },
   {
-    "label": "Completing the square",
-    "section": "Completing the square",
+    "label": "Completar o quadrado",
+    "section": "Completar o quadrado",
     "subgoals": [
-      "Group x terms",
-      "Group y terms",
-      "Read the radius"
+      "Agrupar os termos em x",
+      "Agrupar os termos em y",
+      "Ler o raio"
     ]
   },
   {
-    "label": "Translation",
-    "section": "Translation",
+    "label": "Translação",
+    "section": "Translação",
     "subgoals": [
-      "Move the centre",
-      "Keep the radius",
-      "Shift every point"
+      "Mover o centro",
+      "Manter o raio",
+      "Deslocar todos os pontos"
     ]
   }
 ]

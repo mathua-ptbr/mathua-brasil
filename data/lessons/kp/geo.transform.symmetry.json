@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lines of Symmetry",
-    "section": "Lines of Symmetry",
+    "label": "Eixos de simetria",
+    "section": "Eixos de simetria",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Rotational Symmetry",
-    "section": "Rotational Symmetry",
+    "label": "Simetria de rotação",
+    "section": "Simetria de rotação",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Counting Symmetries",
-    "section": "Counting Symmetries",
+    "label": "Contagem de simetrias",
+    "section": "Contagem de simetrias",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

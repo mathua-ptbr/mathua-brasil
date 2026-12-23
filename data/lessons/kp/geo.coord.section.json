@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dividing a segment in a ratio",
-    "section": "Dividing a segment in a ratio",
+    "label": "Dividir um segmento em uma razão",
+    "section": "Dividindo um segmento em uma razão",
     "subgoals": [
-      "Identify A, B and the ratio m:n.",
-      "Apply the section formula to each coordinate.",
-      "Keep the ratio direction consistent from A to B."
+      "Identificar A, B e a razão m:n.",
+      "Aplicar a fórmula da secção a cada coordenada.",
+      "Manter a direção da razão consistente de A para B."
     ]
   },
   {
-    "label": "The midpoint as a special case",
-    "section": "The midpoint as a special case",
+    "label": "O ponto médio como caso especial",
+    "section": "O ponto médio como caso especial",
     "subgoals": [
-      "Recognize the ratio 1:1.",
-      "Average the x-coordinates and the y-coordinates.",
-      "Check that the midpoint lies halfway along the segment."
+      "Reconhecer a razão 1:1.",
+      "Calcular a média das coordenadas x e das coordenadas y.",
+      "Verificar que o ponto médio fica na metade do segmento."
     ]
   },
   {
-    "label": "Recovering an endpoint",
-    "section": "Recovering an endpoint",
+    "label": "Recuperar um extremo",
+    "section": "Recuperando um extremo",
     "subgoals": [
-      "Use the vector from A to P as m parts of the full vector.",
-      "Scale the vector by (m+n)/m.",
-      "Add the full vector to A to recover B."
+      "Usar o vetor de A até P como m partes do vetor completo.",
+      "Multiplicar o vetor por (m+n)/m.",
+      "Adicionar o vetor completo a A para recuperar B."
     ]
   }
 ]

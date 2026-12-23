@@ -1,15 +1,15 @@
 {
   "concept": "geo.triangle.pythagorean",
-  "setup": "This is a right triangle and one side is unknown.",
+  "setup": "Este é um triângulo retângulo e um dos lados é desconhecido.",
   "steps": [
     {
       "fact": "c",
-      "say": "The Pythagorean theorem says the two legs square and add to give the hypotenuse squared: a² + b² = c², with c always the side opposite the right angle."
+      "say": "O teorema de Pitágoras diz que os dois catetos ao quadrado, somados, resultam no quadrado da hipotenusa: a² + b² = c², sendo c sempre o lado oposto ao ângulo reto."
     },
     {
       "fact": "c",
-      "say": "Taking square roots of both sides is what turns the squared value back into the length: the square root of [[c_sq]] is [[c]]."
+      "say": "Extrair a raiz quadrada de ambos os lados é o que transforma o valor ao quadrado de volta no comprimento: a raiz quadrada de [[c_sq]] é [[c]]."
     }
   ],
-  "answer": "The missing length is [[c]]."
+  "answer": "O comprimento que falta é [[c]]."
 }

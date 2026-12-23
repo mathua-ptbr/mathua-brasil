@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parts of a Cylinder",
-    "section": "Parts of a Cylinder",
+    "label": "Partes de um cilindro",
+    "section": "Partes de um Cilindro",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
     "label": "Volume",
     "section": "Volume",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Surface Area",
-    "section": "Surface Area",
+    "label": "Área da superfície",
+    "section": "Área da Superfície",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

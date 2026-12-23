@@ -1,15 +1,15 @@
 {
   "concept": "geo.circle.power_point",
-  "setup": "This is a [[kind]] power-of-a-point configuration.",
+  "setup": "Esta é uma configuração de potência de ponto do tipo [[kind]].",
   "steps": [
     {
       "fact": "product",
-      "say": "The equal product, or power, is [[product]]."
+      "say": "O produto igual, ou potência, é [[product]]."
     },
     {
       "fact": "kind",
-      "say": "Use the chord, tangent or secant relation that matches a [[kind]] configuration."
+      "say": "Use a relação entre cordas, tangente ou secante que corresponde a uma configuração do tipo [[kind]]."
     }
   ],
-  "answer": "The missing length is [[answer]]."
+  "answer": "O comprimento que falta é [[answer]]."
 }

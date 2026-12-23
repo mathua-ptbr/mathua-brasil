@@ -1,11 +1,11 @@
 {
   "concept": "geo.solid.oblique_prism",
-  "setup": "An oblique prism has base area [[base]] and perpendicular height [[height]].",
+  "setup": "Um prisma oblíquo tem área da base [[base]] e altura perpendicular [[height]].",
   "steps": [
     {
       "fact": "volume",
-      "say": "The volume is [[base]] times [[height]], which is [[volume]]."
+      "say": "O volume é [[base]] vezes [[height]], que é [[volume]]."
     }
   ],
-  "answer": "The volume is [[volume]]."
+  "answer": "O volume é [[volume]]."
 }

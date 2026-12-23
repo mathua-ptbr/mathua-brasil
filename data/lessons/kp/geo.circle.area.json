@@ -1,29 +1,29 @@
 [
   {
-    "label": "Where the Formula Comes From",
-    "section": "Where the Formula Comes From",
+    "label": "De onde vem a fórmula",
+    "section": "De Onde Vem a Fórmula",
     "subgoals": [
-      "Slice the circle into thin pie wedges",
-      "Stack the wedges into an almost-rectangle of height r",
-      "Read width pi-r to get area pi r-squared"
+      "Corte o círculo em fatias finas como setores de pizza",
+      "Empilhe as fatias formando um quase-retângulo de altura r",
+      "Leia a largura pi-r para obter a área pi r ao quadrado"
     ]
   },
   {
-    "label": "Area vs. Circumference",
-    "section": "Area vs. Circumference",
+    "label": "Área versus comprimento da circunferência",
+    "section": "Área vs. Comprimento da Circunferência",
     "subgoals": [
-      "Match C equals 2 pi r with plain lengths",
-      "Match A equals pi r-squared with square units",
-      "Halve a 12 cm diameter before squaring"
+      "Relacione C igual a 2 pi r com comprimentos simples",
+      "Relacione A igual a pi r ao quadrado com unidades quadradas",
+      "Divida um diâmetro de 12 cm por 2 antes de elevar ao quadrado"
     ]
   },
   {
-    "label": "Drill: area of a radius-5 circle",
+    "label": "Prática: área de um círculo de raio 5",
     "section": "",
     "subgoals": [
-      "Square 5 to 25 and keep pi exact",
-      "Multiply 25 by 3.14159 for 78.5398",
-      "Round to 78.5 square meters"
+      "Eleve 5 ao quadrado para obter 25 e mantenha pi exato",
+      "Multiplique 25 por 3,14159 para obter 78,5398",
+      "Arredonde para 78,5 metros quadrados"
     ]
   }
 ]

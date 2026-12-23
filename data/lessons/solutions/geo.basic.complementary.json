@@ -1,15 +1,15 @@
 {
   "concept": "geo.basic.complementary",
-  "setup": "One of a complementary pair measures [[given]] degrees.",
+  "setup": "Um dos ângulos de um par complementar mede [[given]] graus.",
   "steps": [
     {
       "fact": "given",
-      "say": "Complementary angles are the two halves of a right angle, so they always add to 90."
+      "say": "Ângulos complementares são as duas metades de um ângulo reto, então eles sempre somam 90."
     },
     {
       "fact": "missing",
-      "say": "The other is 90 − [[given]] = [[missing]]."
+      "say": "O outro é 90 − [[given]] = [[missing]]."
     }
   ],
-  "answer": "The complementary angle is [[missing]] degrees."
+  "answer": "O ângulo complementar é [[missing]] graus."
 }

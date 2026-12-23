@@ -1,15 +1,15 @@
 {
   "concept": "geo.solid.pyramid_volume",
-  "setup": "A pyramid has a base of area \\([[base]]\\) square units and a height of \\([[height]]\\) units.",
+  "setup": "Uma pirâmide tem base de área \\([[base]]\\) unidades quadradas e altura de \\([[height]]\\) unidades.",
   "steps": [
     {
       "fact": "base",
-      "say": "The prism with the same base and height would have volume base times height, so the base \\([[base]]\\) and the height \\([[height]]\\) together give that comparison figure."
+      "say": "O prisma com a mesma base e a mesma altura teria volume igual a base vezes altura, então a base \\([[base]]\\) e a altura \\([[height]]\\) juntas fornecem essa figura de comparação."
     },
     {
       "fact": "height",
-      "say": "A pyramid fills one third of that prism, for any pyramid and not only the square-based ones, so the volume is a third of \\([[base]] \\times [[height]]\\)."
+      "say": "Uma pirâmide ocupa um terço desse prisma, para qualquer pirâmide e não apenas as de base quadrada, então o volume é um terço de \\([[base]] \\times [[height]]\\)."
     }
   ],
-  "answer": "So the pyramid's volume is \\([[volume]]\\) cubic units."
+  "answer": "Portanto, o volume da pirâmide é \\([[volume]]\\) unidades cúbicas."
 }

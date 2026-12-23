@@ -1,49 +1,48 @@
-> Hand-authored lesson for the Mathua project.
-# Area of a Triangle
+# Área de um Triângulo
 
-The **area** of a triangle is the number of unit squares needed to cover it. Any triangle is half of a rectangle, which gives the formula:
+A **área** de um triângulo é o número de quadrados unitários necessários para cobri-lo. Qualquer triângulo é metade de um retângulo, o que nos dá a fórmula:
 
 \[A = \frac{1}{2}bh\]
 
-where $b$ is the **base**, the length of one side, usually drawn at the bottom and $h$ is the **height**, the perpendicular distance from the base to the opposite vertex.
+em que $b$ é a **base**, o comprimento de um dos lados, geralmente desenhado na parte inferior, e $h$ é a **altura**, a distância perpendicular da base ao vértice oposto.
 
-## Why Half?
+## Por que Metade?
 
-Take a rectangle with the same base $b$ and height $h$. Its area is $bh$. Drawing one diagonal cuts the rectangle into two identical (congruent) triangles, so each triangle holds exactly half the squares: $\frac{1}{2}bh$.
+Tome um retângulo com a mesma base $b$ e a mesma altura $h$. Sua área é $bh$. Traçar uma diagonal corta o retângulo em dois triângulos idênticos (congruentes), então cada triângulo contém exatamente metade dos quadrados: $\frac{1}{2}bh$.
 
-This works for every triangle, not just ones sitting on their bottom side. Any side may serve as the base as long as the height is measured perpendicular to it.
+Isso vale para todo triângulo, não apenas para aqueles apoiados sobre o lado inferior. Qualquer lado pode servir como base, desde que a altura seja medida perpendicularmente a ele.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Find the area of a triangle with base 10 cm and height 6 cm.
+Encontre a área de um triângulo com base 10 cm e altura 6 cm.
 
-*Solution*
+*Solução*
 
 \[A = \frac{1}{2}(10)(6) = \frac{1}{2}(60) = 30\]
 
-The area is $30\text{ cm}^2$.
+A área é $30\text{ cm}^2$.
 
-**Example**
+**Exemplo**
 
-A triangle has sides 8, 5, and a height of 3 drawn to the side of length 8. Find its area.
+Um triângulo tem lados 8, 5 e uma altura de 3 traçada em relação ao lado de comprimento 8. Encontre sua área.
 
-*Solution*
+*Solução*
 
-Only the base that matches the given height matters; the third side is extra information.
+Apenas a base que corresponde à altura dada importa; o terceiro lado é uma informação extra.
 
 \[A = \frac{1}{2}(8)(3) = \frac{1}{2}(24) = 12\]
 
-The area is 12 square units.
+A área é 12 unidades quadradas.
 
-## Units
+## Unidades
 
-Base and height are lengths, so area comes out in square units: if the lengths are in inches, the area is in square inches ($\text{in}^2$).
+Base e altura são comprimentos, então a área resulta em unidades quadradas: se os comprimentos estiverem em centímetros, a área estará em centímetros quadrados ($\text{cm}^2$).
 
-## Summary
+## Resumo
 
-- Triangle area: $A = \frac{1}{2}bh$.
-- The height must be perpendicular to the chosen base.
-- Any side can be the base; pair it with its own height.
-- Area units are always square units.
+- Área do triângulo: $A = \frac{1}{2}bh$.
+- A altura deve ser perpendicular à base escolhida.
+- Qualquer lado pode ser a base; combine-o com a sua própria altura.
+- As unidades de área são sempre unidades quadradas.

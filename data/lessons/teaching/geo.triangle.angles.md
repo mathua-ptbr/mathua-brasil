@@ -1,48 +1,48 @@
-> Hand-authored lesson for the Mathua project.
-# Triangle Angle Sum Is 180 Degrees
+> Aula escrita à mão para o projeto Mathua.
+# A Soma dos Ângulos de um Triângulo é 180 Graus
 
-Every triangle, no matter its shape or size, obeys one simple rule:
+Todo triângulo, independentemente de sua forma ou tamanho, obedece a uma regra simples:
 
 \[m\angle A + m\angle B + m\angle C = 180^\circ\]
 
-The three interior angles of any triangle always add up to exactly $180^\circ$.
+Os três ângulos internos de qualquer triângulo sempre somam exatamente $180^\circ$.
 
-## Why It Works
+## Por Que Funciona
 
-Draw a triangle on a sheet of paper, then draw a straight line through one vertex parallel to the opposite side. The three angles of the triangle reappear at that vertex as three angles forming a straight line and a straight line measures $180^\circ$. This is why the sum never changes: it is forced by the parallel lines.
+Desenhe um triângulo em uma folha de papel e, em seguida, desenhe uma reta passando por um vértice, paralela ao lado oposto. Os três ângulos do triângulo reaparecem nesse vértice como três ângulos que formam uma reta, e uma reta mede $180^\circ$. É por isso que a soma nunca muda: ela é imposta pelas retas paralelas.
 
-## Using the Rule
+## Usando a Regra
 
-If you know two angles of a triangle, the third is automatic, subtract the two known angles from $180^\circ$:
+Se você conhece dois ângulos de um triângulo, o terceiro é automático: subtraia os dois ângulos conhecidos de $180^\circ$:
 
 \[m\angle C = 180^\circ - m\angle A - m\angle B\]
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Two angles of a triangle measure $62^\circ$ and $71^\circ$. Find the third angle.
+Dois ângulos de um triângulo medem $62^\circ$ e $71^\circ$. Encontre o terceiro ângulo.
 
-*Solution*
+*Solução*
 
 $62^\circ + 71^\circ = 133^\circ$
 
 $180^\circ - 133^\circ = 47^\circ$
 
-The third angle measures $47^\circ$. All three are under $90^\circ$, so this is an acute triangle.
+O terceiro ângulo mede $47^\circ$. Todos os três são menores que $90^\circ$, então este é um triângulo acutângulo.
 
-**Example**
+**Exemplo**
 
-A right triangle has one angle measuring $90^\circ$ and another measuring $38^\circ$. Find the third angle.
+Um triângulo retângulo tem um ângulo medindo $90^\circ$ e outro medindo $38^\circ$. Encontre o terceiro ângulo.
 
-*Solution*
+*Solução*
 
 $180^\circ - 90^\circ - 38^\circ = 52^\circ$
 
-The unknown acute angle measures $52^\circ$. The two acute angles of a right triangle always sum to $90^\circ$.
+O ângulo agudo desconhecido mede $52^\circ$. Os dois ângulos agudos de um triângulo retângulo sempre somam $90^\circ$.
 
-## Summary
+## Resumo
 
-- The angles of every triangle total exactly $180^\circ$.
-- Knowing any two angles determines the third: subtract their sum from $180^\circ$.
-- In a right triangle, the two acute angles together make $90^\circ$.
+- Os ângulos de todo triângulo somam exatamente $180^\circ$.
+- Conhecer quaisquer dois ângulos determina o terceiro: subtraia a soma deles de $180^\circ$.
+- Em um triângulo retângulo, os dois ângulos agudos juntos formam $90^\circ$.

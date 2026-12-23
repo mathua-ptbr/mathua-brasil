@@ -1,27 +1,27 @@
-# Segments in intersecting chords
+# Segmentos em cordas que se intersectam
 
-This lesson develops segments in intersecting chords through three connected ideas. Each section adds one layer, gives a worked way to think about the figure and ends with what you should be able to do.
+Esta aula desenvolve os segmentos em cordas que se intersectam por meio de três ideias conectadas. Cada seção acrescenta uma camada, apresenta uma forma resolvida de pensar na figura e termina com o que você deve ser capaz de fazer.
 
-## Intersecting Chords
+## Cordas que se intersectam
 
-Intersecting Chords is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Cordas que se intersectam é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in intersecting chords.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e as etiquetas usados em cordas que se intersectam.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## Solving for a Segment
+## Resolver um segmento
 
-Solving for a Segment is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Resolver um segmento é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in solving for a segment.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e as etiquetas usados ao resolver um segmento.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## Special Cases
+## Casos especiais
 
-Special Cases is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Casos especiais é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in special cases.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e as etiquetas usados em casos especiais.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.

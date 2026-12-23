@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equal powers",
-    "section": "Equal powers",
+    "label": "Potências iguais",
+    "section": "Potências iguais",
     "subgoals": [
-      "Identify the given information for equal powers.",
-      "Apply the relationship in equal powers.",
-      "Check the result against the original radical axis problem."
+      "Identificar as informações dadas para potências iguais.",
+      "Aplicar a relação em potências iguais.",
+      "Conferir o resultado com o problema original do eixo radical."
     ]
   },
   {
-    "label": "The radical axis line",
-    "section": "The radical axis line",
+    "label": "A reta do eixo radical",
+    "section": "A reta do eixo radical",
     "subgoals": [
-      "Identify the given information for the radical axis line.",
-      "Apply the relationship in the radical axis line.",
-      "Check the result against the original radical axis problem."
+      "Identificar as informações dadas para a reta do eixo radical.",
+      "Aplicar a relação na reta do eixo radical.",
+      "Conferir o resultado com o problema original do eixo radical."
     ]
   },
   {
-    "label": "Intersections",
-    "section": "Intersections",
+    "label": "Interseções",
+    "section": "Interseções",
     "subgoals": [
-      "Identify the given information for intersections.",
-      "Apply the relationship in intersections.",
-      "Check the result against the original radical axis problem."
+      "Identificar as informações dadas para interseções.",
+      "Aplicar a relação em interseções.",
+      "Conferir o resultado com o problema original do eixo radical."
     ]
   }
 ]

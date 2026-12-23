@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Basic Objects",
-    "section": "The Basic Objects",
+    "label": "Os Objetos Básicos",
+    "section": "Os Objetos Básicos",
     "subgoals": [
-      "Draw a point as a sizeless dot labeled A",
-      "Extend two points forever both ways for a line",
-      "Stop at one endpoint for a ray and two for a segment"
+      "Desenhar um ponto como um ponto sem tamanho rotulado A",
+      "Estender dois pontos infinitamente nos dois sentidos para formar uma reta",
+      "Parar em uma extremidade para uma semirreta e em duas para um segmento"
     ]
   },
   {
-    "label": "How Points and Lines Interact",
-    "section": "How Points and Lines Interact",
+    "label": "Como Pontos e Retas Interagem",
+    "section": "Como Pontos e Retas Interagem",
     "subgoals": [
-      "Test points for lying on one line (collinear)",
-      "Cross two lines at exactly one intersection point",
-      "Keep parallel lines apart forever"
+      "Testar se pontos estão sobre uma mesma reta (colineares)",
+      "Cruzar duas retas em exatamente um ponto de interseção",
+      "Manter retas paralelas separadas para sempre"
     ]
   },
   {
-    "label": "Drill: segment to ray to line",
+    "label": "Prática: do segmento à semirreta e à reta",
     "section": "",
     "subgoals": [
-      "Stretch segment AB past B for ray AB",
-      "Stretch past both ends for line AB",
-      "Count three noncollinear points fixing one plane"
+      "Estender o segmento AB além de B para obter a semirreta AB",
+      "Estender além das duas extremidades para obter a reta AB",
+      "Contar três pontos não colineares que determinam um plano"
     ]
   }
 ]

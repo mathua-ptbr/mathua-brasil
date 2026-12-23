@@ -1,21 +1,21 @@
-# Oblique prisms
+# Prismas oblíquos
 
-An oblique prism has the same volume as a right prism with the same base and perpendicular height. The slant does not change the volume.
+Um prisma oblíquo tem o mesmo volume que um prisma reto com a mesma base e a mesma altura perpendicular. A inclinação não altera o volume.
 
-## Base and height
+## Base e altura
 
-The volume of any prism is the base area times the perpendicular distance between the two parallel bases, not the slant edge length.
+O volume de qualquer prisma é a área da base multiplicada pela distância perpendicular entre as duas bases paralelas, e não pelo comprimento da aresta inclinada.
 
 ## Cavalieri
 
-Parallel slices at equal heights have equal areas, so shearing a right prism into an oblique one preserves volume.
+Fatias paralelas em alturas iguais têm áreas iguais, portanto cisalhar um prisma reto transformando-o em um oblíquo preserva o volume.
 
-## Surface area
+## Área da superfície
 
-The lateral faces of an oblique prism are parallelograms, so the surface area differs from the right prism even though the volume does not.
+As faces laterais de um prisma oblíquo são paralelogramos, então a área da superfície difere da do prisma reto, ainda que o volume não mude.
 
-To check your understanding, identify the base, compare slices and find parallelogram faces.
+Para verificar sua compreensão, identifique a base, compare as fatias e encontre as faces em forma de paralelogramo.
 
-Slant changes the surface, never the volume.
+A inclinação altera a superfície, nunca o volume.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, e não uma aproximação.

@@ -1,21 +1,21 @@
-# Tessellations and angle sums
+# Ladrilhamentos e somas de ângulos
 
-## Angle sums
+## Somas de ângulos
 
-The interior angles of an n-gon sum to (n - 2) times 180 degrees. This follows by dividing the polygon into n - 2 triangles from one vertex.
+Os ângulos internos de um polígono de n lados somam (n - 2) vezes 180 graus. Isso decorre de dividir o polígono em n - 2 triângulos a partir de um vértice.
 
-The exterior angles of a convex polygon sum to 360 degrees. This is why the number of regular polygons meeting at a vertex is limited.
+Os ângulos externos de um polígono convexo somam 360 graus. É por isso que o número de polígonos regulares que se encontram em um vértice é limitado.
 
-## Regular angles
+## Ângulos em polígonos regulares
 
-In a regular polygon every interior angle has the same measure. Divide the angle sum by n to find one interior angle. The exterior angle is 180 degrees minus the interior angle.
+Em um polígono regular, todo ângulo interno tem a mesma medida. Divida a soma dos ângulos por n para encontrar um ângulo interno. O ângulo externo é 180 graus menos o ângulo interno.
 
-The interior and exterior angles are supplementary at each vertex. Use this relation to check either angle.
+Os ângulos interno e externo são suplementares em cada vértice. Use essa relação para conferir qualquer um dos ângulos.
 
-## Polygons around a vertex
+## Polígonos ao redor de um vértice
 
-In a tessellation the angles around a vertex sum to 360 degrees. Divide 360 by the interior angle of one regular polygon to find how many copies meet at a vertex.
+Em um ladrilhamento, os ângulos ao redor de um vértice somam 360 graus. Divida 360 pelo ângulo interno de um polígono regular para encontrar quantas cópias se encontram em um vértice.
 
-Only a few regular polygons tile the plane by themselves. The division must produce an integer, and that integer is the number of polygons around each vertex.
+Apenas alguns polígonos regulares ladrilham o plano sozinhos. A divisão deve resultar em um número inteiro, e esse número inteiro é a quantidade de polígonos ao redor de cada vértice.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for razoável e as unidades coincidirem, o cálculo está pronto.

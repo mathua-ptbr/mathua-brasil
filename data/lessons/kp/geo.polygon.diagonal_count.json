@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting diagonals",
-    "section": "Counting diagonals",
+    "label": "Contagem de diagonais",
+    "section": "Contagem de diagonais",
     "subgoals": [
-      "Identify the given information for counting diagonals.",
-      "Apply the relationship in counting diagonals.",
-      "Check the result against the original polygon diagonal problem."
+      "Identificar as informações dadas para contar diagonais.",
+      "Aplicar a relação na contagem de diagonais.",
+      "Conferir o resultado com o problema original de diagonais de polígonos."
     ]
   },
   {
-    "label": "Recovering the side count",
-    "section": "Recovering the side count",
+    "label": "Recuperar o número de lados",
+    "section": "Recuperando o número de lados",
     "subgoals": [
-      "Identify the given information for recovering the side count.",
-      "Apply the relationship in recovering the side count.",
-      "Check the result against the original polygon diagonal problem."
+      "Identificar as informações dadas para recuperar o número de lados.",
+      "Aplicar a relação para recuperar o número de lados.",
+      "Conferir o resultado com o problema original de diagonais de polígonos."
     ]
   },
   {
-    "label": "All segments",
-    "section": "All segments",
+    "label": "Todos os segmentos",
+    "section": "Todos os segmentos",
     "subgoals": [
-      "Identify the given information for all segments.",
-      "Apply the relationship in all segments.",
-      "Check the result against the original polygon diagonal problem."
+      "Identificar as informações dadas para todos os segmentos.",
+      "Aplicar a relação em todos os segmentos.",
+      "Conferir o resultado com o problema original de diagonais de polígonos."
     ]
   }
 ]

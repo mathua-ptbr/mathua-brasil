@@ -1,17 +1,17 @@
-# Areas of similar figures
+# Áreas de figuras semelhantes
 
-## Areas scale by the square
+## As áreas escalam pelo quadrado
 
-When two figures are similar with a length ratio of \(k\), their areas are in the ratio \(k^2\). A triangle similar to another with sides three times as long has nine times the area.
+Quando duas figuras são semelhantes com razão de comprimento \(k\), suas áreas estão na razão \(k^2\). Um triângulo semelhante a outro com lados três vezes maiores tem área nove vezes maior.
 
-The reason is that area is built from two lengths multiplied, so the ratio is applied once per dimension.
+A razão é que a área é construída a partir de dois comprimentos multiplicados, então a razão é aplicada uma vez por dimensão.
 
-## Volumes scale by the cube
+## Os volumes escalam pelo cubo
 
-The same argument for a solid gives the cube: a model at one tenth scale has one thousandth of the volume. Combined with the square rule, a solid that is ten times longer has one hundred times the surface area and a thousand times the volume, which is why large objects lose heat slowly and small ones lose it quickly.
+O mesmo argumento para um sólido dá o cubo: um modelo em escala de um décimo tem um milésimo do volume. Combinado com a regra do quadrado, um sólido dez vezes mais longo tem cem vezes a área da superfície e mil vezes o volume, e é por isso que objetos grandes perdem calor lentamente e os pequenos o perdem rapidamente.
 
-## Checking a claim
+## Verificando uma afirmação
 
-The rules are a cheap way to test whether an answer is plausible. If two similar figures differ in length by a factor of 2, an area answer of 4 is plausible and one of 2 or 8 is not, and the check needs no arithmetic beyond squaring.
+As regras são uma forma barata de testar se uma resposta é plausível. Se duas figuras semelhantes diferem em comprimento por um fator de 2, uma resposta de área igual a 4 é plausível e uma de 2 ou 8 não é, e a verificação não exige aritmética além de elevar ao quadrado.
 
-That is often faster than redoing the calculation, and it catches the common mistake of applying the length ratio to an area.
+Isso costuma ser mais rápido do que refazer o cálculo, e detecta o erro comum de aplicar a razão de comprimento a uma área.

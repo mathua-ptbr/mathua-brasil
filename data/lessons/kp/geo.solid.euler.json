@@ -1,29 +1,29 @@
 [
   {
-    "label": "Faces, Edges and Vertices",
-    "section": "Faces, Edges and Vertices",
+    "label": "Faces, Arestas e Vértices",
+    "section": "Faces, Arestas e Vértices",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "The Formula",
-    "section": "The Formula",
+    "label": "A Fórmula",
+    "section": "A Fórmula",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Recovering a Count",
-    "section": "Recovering a Count",
+    "label": "Recuperando uma Contagem",
+    "section": "Recuperando uma Contagem",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

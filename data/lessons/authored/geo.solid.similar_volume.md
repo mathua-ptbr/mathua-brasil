@@ -1,19 +1,19 @@
-# Volumes of similar solids
+# Volumes de sólidos semelhantes
 
-## Volumes scale by the cube
+## Volumes escalam pelo cubo
 
-Two similar solids with a length ratio of \(k\) have volumes in the ratio \(k^3\). A model at half scale holds one eighth of the volume, and one at one tenth scale holds one thousandth.
+Dois sólidos semelhantes com razão de comprimento \(k\) têm volumes na razão \(k^3\). Uma maquete em escala de meio contém um oitavo do volume, e uma em escala de um décimo contém um milésimo.
 
-The cube appears because volume is built from three lengths multiplied, so the ratio is applied once per dimension.
+O cubo aparece porque o volume é construído a partir de três comprimentos multiplicados, então a razão é aplicada uma vez por dimensão.
 
-## Area and volume together
+## Área e volume juntos
 
-The same solid pair has surface areas in the ratio \(k^2\) and volumes in the ratio \(k^3\). So a solid twice as long has four times the surface and eight times the volume, which is why surface-to-volume ratio falls as size grows.
+O mesmo par de sólidos tem áreas de superfície na razão \(k^2\) e volumes na razão \(k^3\). Assim, um sólido com o dobro do comprimento tem quatro vezes a superfície e oito vezes o volume, e é por isso que a razão superfície-volume cai conforme o tamanho cresce.
 
-That falling ratio is why large animals overheat slowly and small ones quickly, and why a powder dissolves faster than a single lump of the same mass.
+Essa razão decrescente é o motivo pelo qual animais grandes superaquecem lentamente e os pequenos rapidamente, e pelo qual um pó se dissolve mais rápido do que um único torrão da mesma massa.
 
-## Checking a claim
+## Verificando uma afirmação
 
-The rules make a cheap plausibility check. With a length ratio of 3, a volume answer of 27 is plausible and one of 9 or 3 is not, because those are the square and the ratio itself.
+As regras permitem uma verificação de plausibilidade rápida. Com uma razão de comprimento de 3, uma resposta de volume igual a 27 é plausível e uma de 9 ou 3 não é, porque essas são o quadrado e a própria razão.
 
-Confusing the three powers is the common mistake, so the check is usually worth the second it takes.
+Confundir as três potências é o erro comum, então a verificação geralmente vale o segundo que ela leva.

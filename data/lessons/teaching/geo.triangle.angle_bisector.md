@@ -1,27 +1,27 @@
-# The angle bisector theorem
+# O teorema da bissetriz interna
 
-This lesson develops the angle bisector theorem through three connected ideas. Each section adds one layer, gives a worked way to think about the figure and ends with what you should be able to do.
+Esta aula desenvolve o teorema da bissetriz interna por meio de três ideias conectadas. Cada seção acrescenta uma camada, apresenta uma forma resolvida de pensar na figura e termina com o que você deve ser capaz de fazer.
 
-## Bisecting an Angle
+## Bissetriz de um ângulo
 
-Bisecting an Angle is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+A bissetriz de um ângulo é uma parte do quadro geral. Leia as afirmações abaixo, faça um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in bisecting an angle.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e as marcações usados na bissetriz de um ângulo.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## The Side Ratio
+## A razão entre os lados
 
-The Side Ratio is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+A razão entre os lados é uma parte do quadro geral. Leia as afirmações abaixo, faça um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in the side ratio.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e as marcações usados na razão entre os lados.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## Solving Problems
+## Resolução de problemas
 
-Solving Problems is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+A resolução de problemas é uma parte do quadro geral. Leia as afirmações abaixo, faça um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in solving problems.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e as marcações usados na resolução de problemas.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.

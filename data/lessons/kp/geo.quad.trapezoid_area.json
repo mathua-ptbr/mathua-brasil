@@ -1,29 +1,29 @@
 [
   {
-    "label": "The average of the parallel sides",
-    "section": "The average of the parallel sides",
+    "label": "A média dos lados paralelos",
+    "section": "A média dos lados paralelos",
     "subgoals": [
-      "State the formula",
-      "Compute an average width",
-      "Apply it to a trapezoid"
+      "Enunciar a fórmula",
+      "Calcular uma largura média",
+      "Aplicá-la a um trapézio"
     ]
   },
   {
-    "label": "Why the average",
-    "section": "Why the average",
+    "label": "Por que a média",
+    "section": "Por que a média",
     "subgoals": [
-      "Fit two copies into a parallelogram",
-      "Halve it",
-      "Recover the triangle case"
+      "Encaixar duas cópias em um paralelogramo",
+      "Dividir por dois",
+      "Recuperar o caso do triângulo"
     ]
   },
   {
-    "label": "Special cases",
-    "section": "Special cases",
+    "label": "Casos especiais",
+    "section": "Casos especiais",
     "subgoals": [
-      "Show a parallelogram is a special case",
-      "Show a triangle is a special case",
-      "Use the perpendicular height"
+      "Mostrar que um paralelogramo é um caso especial",
+      "Mostrar que um triângulo é um caso especial",
+      "Usar a altura perpendicular"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Cyclic quadrilaterals
+# Quadriláteros cíclicos
 
-## Opposite angles are supplementary
+## Ângulos opostos são suplementares
 
-A quadrilateral whose four vertices all lie on a circle is cyclic, and its opposite angles add to 180 degrees. That is a strong constraint: once one angle is known, so is the one across the circle.
+Um quadrilátero cujos quatro vértices estão sobre uma circunferência é cíclico, e seus ângulos opostos somam 180 graus. Essa é uma restrição forte: uma vez conhecido um ângulo, também se conhece o ângulo oposto a ele na circunferência.
 
-The condition also runs backwards: a quadrilateral with opposite angles summing to 180 has a circle through its four vertices, which is the usual way to prove four points are concyclic.
+A condição também vale na direção inversa: um quadrilátero cujos ângulos opostos somam 180 tem uma circunferência passando por seus quatro vértices, o que é a maneira usual de provar que quatro pontos são concíclicos.
 
-## Why it holds
+## Por que isso vale
 
-Each angle of the quadrilateral is inscribed in the circle, so each is half the arc it subtends. Opposite angles subtend the two arcs that make up the whole circle, and the two halves together are half of 360, which is 180.
+Cada ângulo do quadrilátero é inscrito na circunferência, então cada um é metade do arco que ele subtende. Os ângulos opostos subtendem os dois arcos que formam a circunferência inteira, e as duas metades juntas são metade de 360, que é 180.
 
-That is the inscribed-angle theorem applied twice, which is why the two concepts sit next to each other.
+Esse é o teorema do ângulo inscrito aplicado duas vezes, e é por isso que os dois conceitos ficam lado a lado.
 
-## Special cases
+## Casos especiais
 
-A rectangle is cyclic, and its opposite angles are both right angles, so they sum to 180 trivially. An isosceles trapezoid is cyclic as well, which is another way to characterise it.
+Um retângulo é cíclico, e seus ângulos opostos são ambos retos, então somam 180 trivialmente. Um trapézio isósceles também é cíclico, o que é outra forma de caracterizá-lo.
 
-A parallelogram that is not a rectangle is not cyclic, because its opposite angles are equal rather than supplementary; only when they are both right angles do the two conditions agree.
+Um paralelogramo que não é um retângulo não é cíclico, porque seus ângulos opostos são iguais em vez de suplementares; somente quando ambos são retos as duas condições coincidem.

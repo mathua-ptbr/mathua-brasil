@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parallelograms",
-    "section": "Parallelograms",
+    "label": "Paralelogramos",
+    "section": "Paralelogramos",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Rectangles, Rhombi and Squares",
-    "section": "Rectangles, Rhombi and Squares",
+    "label": "Retângulos, Losangos e Quadrados",
+    "section": "Retângulos, losangos e quadrados",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Angles and Diagonals",
-    "section": "Angles and Diagonals",
+    "label": "Ângulos e Diagonais",
+    "section": "Ângulos e diagonais",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

@@ -1,27 +1,27 @@
-# Triangle congruence criteria
+# Critérios de congruência de triângulos
 
-This lesson develops triangle congruence criteria through three connected ideas. Each section adds one layer, gives a worked way to think about the figure and ends with what you should be able to do.
+Esta aula desenvolve os critérios de congruência de triângulos por meio de três ideias conectadas. Cada seção acrescenta uma camada, apresenta uma forma resolvida de pensar na figura e termina com o que você deve ser capaz de fazer.
 
-## The Congruence Idea
+## A ideia de congruência
 
-The Congruence Idea is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+A ideia de congruência é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in the congruence idea.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e os rótulos usados na ideia de congruência.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## SSS, SAS and ASA
+## LLL, LAL e ALA
 
-SSS, SAS and ASA is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+LLL, LAL e ALA é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in sss, sas and asa.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e os rótulos usados em LLL, LAL e ALA.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## Using Congruence
+## Usando a congruência
 
-Using Congruence is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Usar a congruência é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in using congruence.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e os rótulos usados no uso da congruência.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.

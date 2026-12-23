@@ -1,29 +1,29 @@
 [
   {
-    "label": "The defining product",
-    "section": "The defining product",
+    "label": "O produto que define",
+    "section": "O produto que define",
     "subgoals": [
-      "Square the radius",
-      "Measure the point",
-      "Multiply the distances"
+      "Elevar o raio ao quadrado",
+      "Medir o ponto",
+      "Multiplicar as distâncias"
     ]
   },
   {
-    "label": "Lines and circles",
-    "section": "Lines and circles",
+    "label": "Retas e circunferências",
+    "section": "Retas e circunferências",
     "subgoals": [
-      "Invert a line",
-      "Invert a circle",
-      "Track the centre"
+      "Inverter uma reta",
+      "Inverter uma circunferência",
+      "Acompanhar o centro"
     ]
   },
   {
-    "label": "Angles and distances",
-    "section": "Angles and distances",
+    "label": "Ângulos e distâncias",
+    "section": "Ângulos e distâncias",
     "subgoals": [
-      "Preserve the angle",
-      "Reverse orientation",
-      "Use the product"
+      "Preservar o ângulo",
+      "Inverter a orientação",
+      "Usar o produto"
     ]
   }
 ]

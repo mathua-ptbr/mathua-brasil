@@ -1,21 +1,21 @@
-# Constructible polygons
+# Polígonos construtíveis
 
-A regular polygon is constructible with straightedge and compass exactly when its side count is a power of two times a product of distinct Fermat primes.
+Um polígono regular é construtível com régua e compasso exatamente quando o número de lados é uma potência de dois vezes um produto de primos de Fermat distintos.
 
-## The criterion
+## O critério
 
-Gauss proved that \(n\) is constructible when \(n=2^{a}p_{1}\cdots p_{r}\) with distinct Fermat primes \(p_{i}\).
+Gauss provou que \(n\) é construtível quando \(n=2^{a}p_{1}\cdots p_{r}\) com primos de Fermat distintos \(p_{i}\).
 
-## The Fermat primes
+## Os primos de Fermat
 
-Only five Fermat primes are known: 3, 5, 17, 257 and 65537.
+Apenas cinco primos de Fermat são conhecidos: 3, 5, 17, 257 e 65537.
 
-## Small cases
+## Casos pequenos
 
-The triangle, square, pentagon and hexagon are constructible; the regular heptagon is not.
+O triângulo, o quadrado, o pentágono e o hexágono são construtíveis; o heptágono regular não é.
 
-To check your understanding, state the factorisation, list the known primes and check the triangle.
+Para verificar seu entendimento, indique a fatoração, liste os primos conhecidos e verifique o triângulo.
 
-Constructibility is a number-theoretic condition on the side count.
+A construtibilidade é uma condição de teoria dos números sobre o número de lados.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

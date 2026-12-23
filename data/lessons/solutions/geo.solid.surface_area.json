@@ -1,19 +1,19 @@
 {
   "concept": "geo.solid.surface_area",
-  "setup": "The prism measures [[l]] by [[w]] by [[h]].",
+  "setup": "O prisma mede [[l]] por [[w]] por [[h]].",
   "steps": [
     {
       "fact": "l",
-      "say": "A closed rectangular prism has six faces, and they come as three matching pairs — so the surface area is twice the sum of the three different face areas."
+      "say": "Um prisma retangular fechado tem seis faces, que formam três pares iguais — então a área total é o dobro da soma das áreas das três faces diferentes."
     },
     {
       "fact": "lw",
-      "say": "The three face areas are [[lw]], [[lh]] and [[wh]], which sum to [[sum]]."
+      "say": "As áreas das três faces são [[lw]], [[lh]] e [[wh]], cuja soma é [[sum]]."
     },
     {
       "fact": "sa",
-      "say": "Doubling for both members of each pair gives [[sa]]."
+      "say": "Dobrando para os dois membros de cada par, obtemos [[sa]]."
     }
   ],
-  "answer": "The surface area is [[sa]] square units."
+  "answer": "A área total é [[sa]] unidades quadradas."
 }

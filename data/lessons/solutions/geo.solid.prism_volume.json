@@ -1,15 +1,15 @@
 {
   "concept": "geo.solid.prism_volume",
-  "setup": "The prism has a base of area \\([[base]]\\) square units and a height of \\([[height]]\\) units.",
+  "setup": "O prisma tem uma base de área \\([[base]]\\) unidades quadradas e uma altura de \\([[height]]\\) unidades.",
   "steps": [
     {
       "fact": "base",
-      "say": "Every cross-section parallel to the base is congruent to it, which is what makes a prism a prism -- so the base area \\([[base]]\\) is the same at every level."
+      "say": "Toda seção transversal paralela à base é congruente a ela, e é isso que faz de um prisma um prisma -- então a área da base \\([[base]]\\) é a mesma em todos os níveis."
     },
     {
       "fact": "height",
-      "say": "Stacking that area through the height \\([[height]]\\) multiplies the two: the volume is \\([[base]] \\times [[height]] = [[volume]]\\)."
+      "say": "Empilhar essa área ao longo da altura \\([[height]]\\) multiplica as duas: o volume é \\([[base]] \\times [[height]] = [[volume]]\\)."
     }
   ],
-  "answer": "So the prism's volume is \\([[volume]]\\) cubic units."
+  "answer": "Portanto, o volume do prisma é \\([[volume]]\\) unidades cúbicas."
 }

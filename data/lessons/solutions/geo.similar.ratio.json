@@ -1,15 +1,15 @@
 {
   "concept": "geo.similar.ratio",
-  "setup": "Two similar triangles have corresponding sides in the ratio \\([[factor]]\\) to 1.",
+  "setup": "Dois triângulos semelhantes têm lados correspondentes na razão \\([[factor]]\\) para 1.",
   "steps": [
     {
       "fact": "factor",
-      "say": "Similar figures have every pair of corresponding sides in the same ratio, so the one ratio applies to all three pairs rather than to some of them."
+      "say": "Figuras semelhantes têm todos os pares de lados correspondentes na mesma razão, então essa razão se aplica aos três pares, e não apenas a alguns deles."
     },
     {
       "fact": "side",
-      "say": "Corresponding sides are the ones between the same two angles, which is what makes the multiplier \\([[factor]]\\) the right one to use here."
+      "say": "Lados correspondentes são os que ficam entre os mesmos dois ângulos, e é isso que faz o multiplicador \\([[factor]]\\) ser o correto a usar aqui."
     }
   ],
-  "answer": "So the corresponding side of the larger triangle is \\([[side]]\\)."
+  "answer": "Portanto, o lado correspondente do triângulo maior é \\([[side]]\\)."
 }

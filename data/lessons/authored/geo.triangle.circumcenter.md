@@ -1,21 +1,21 @@
-# The circumcenter
+# O circuncentro
 
-## Perpendicular bisectors
+## Mediatrizes
 
-A perpendicular bisector is the set of points equidistant from the endpoints of a segment. The perpendicular bisectors of the three sides of a triangle meet at the circumcenter.
+Uma mediatriz é o conjunto de pontos equidistantes das extremidades de um segmento. As mediatrizes dos três lados de um triângulo se encontram no circuncentro.
 
-The circumcenter is equidistant from all three vertices. That common distance is the circumradius, and it is the radius of the circle through the vertices.
+O circuncentro é equidistante dos três vértices. Essa distância comum é o raio da circunferência circunscrita, e é o raio da circunferência que passa pelos vértices.
 
-## The right-triangle shortcut
+## O atalho do triângulo retângulo
 
-In a right triangle the circumcenter is the midpoint of the hypotenuse. The hypotenuse is a diameter of the circumcircle, so the circumradius is half the hypotenuse.
+Em um triângulo retângulo, o circuncentro é o ponto médio da hipotenusa. A hipotenusa é um diâmetro da circunferência circunscrita, então o raio da circunferência circunscrita é metade da hipotenusa.
 
-This shortcut is a special case of the perpendicular-bisector construction. Use it when the triangle has a right angle and the midpoint is easy to read.
+Esse atalho é um caso especial da construção com mediatrizes. Use-o quando o triângulo tiver um ângulo reto e o ponto médio for fácil de identificar.
 
-## Circumradius
+## Raio da circunferência circunscrita
 
-The circumradius can be found from the distance between the circumcenter and any vertex. For a right triangle, it is half the hypotenuse. For a general triangle, the extended sine rule gives another route.
+O raio da circunferência circunscrita pode ser encontrado a partir da distância entre o circuncentro e qualquer vértice. Para um triângulo retângulo, é metade da hipotenusa. Para um triângulo geral, a lei dos senos estendida oferece outro caminho.
 
-Check that the radius reaches all three vertices. A radius that reaches only two vertices means the center is not the circumcenter.
+Verifique se o raio alcança os três vértices. Um raio que alcança apenas dois vértices significa que o centro não é o circuncentro.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

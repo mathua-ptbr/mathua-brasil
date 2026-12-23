@@ -1,46 +1,46 @@
-> Hand-authored lesson for the Mathua project.
-# Types of Angles: Acute, Right, Obtuse
+> Aula escrita à mão para o projeto Mathua.
+# Tipos de Ângulos: Agudo, Reto, Obtuso
 
-An **angle** is formed by two rays that share a common endpoint, called the **vertex**. The two rays are the **sides** of the angle. We name angles with three letters, a point on one side, the vertex, and a point on the other side, such as $\angle ABC$, or simply by the vertex, $\angle B$.
+Um **ângulo** é formado por duas semirretas que compartilham um ponto extremo comum, chamado de **vértice**. As duas semirretas são os **lados** do ângulo. Nomeamos ângulos com três letras, um ponto em um lado, o vértice e um ponto no outro lado, como $\angle ABC$, ou simplesmente pelo vértice, $\angle B$.
 
-## Measuring the "Opening" of an Angle
+## Medindo a "Abertura" de um Ângulo
 
-What makes one angle different from another is how wide it opens. The most important benchmark is the angle formed by a square corner:
+O que torna um ângulo diferente de outro é o quão ampla é a sua abertura. A referência mais importante é o ângulo formado por um canto de quadrado:
 
-A **right angle** measures exactly $90^\circ$. It is marked with a small square at the vertex.
+Um **ângulo reto** mede exatamente $90^\circ$. Ele é marcado com um pequeno quadrado no vértice.
 
-Comparing against this benchmark gives the three basic angle types:
+Comparando com essa referência, obtemos os três tipos básicos de ângulos:
 
-| Type | Measure | Picture clue |
+| Tipo | Medida | Dica visual |
 | --- | --- | --- |
-| Acute | less than $90^\circ$ | narrower than a corner |
-| Right | exactly $90^\circ$ | square corner |
-| Obtuse | more than $90^\circ$ but less than $180^\circ$ | wider than a corner |
+| Agudo | menor que $90^\circ$ | mais estreito que um canto |
+| Reto | exatamente $90^\circ$ | canto de quadrado |
+| Obtuso | maior que $90^\circ$ mas menor que $180^\circ$ | mais amplo que um canto |
 
-An angle that opens all the way to a straight line measures exactly $180^\circ$ and is called a **straight angle**.
+Um ângulo que se abre até formar uma linha reta mede exatamente $180^\circ$ e é chamado de **ângulo raso**.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Classify each angle: $\angle P$ measures $35^\circ$, $\angle Q$ measures $90^\circ$, and $\angle R$ measures $125^\circ$.
+Classifique cada ângulo: $\angle P$ mede $35^\circ$, $\angle Q$ mede $90^\circ$ e $\angle R$ mede $125^\circ$.
 
-*Solution*
+*Solução*
 
-- $\angle P$ is acute because $35^\circ < 90^\circ$.
-- $\angle Q$ is right because it measures exactly $90^\circ$.
-- $\angle R$ is obtuse because $90^\circ < 125^\circ < 180^\circ$.
+- $\angle P$ é agudo porque $35^\circ < 90^\circ$.
+- $\angle Q$ é reto porque mede exatamente $90^\circ$.
+- $\angle R$ é obtuso porque $90^\circ < 125^\circ < 180^\circ$.
 
-**Example**
+**Exemplo**
 
-Can an angle measuring $200^\circ$ be classified as obtuse?
+Um ângulo que mede $200^\circ$ pode ser classificado como obtuso?
 
-*Solution*
+*Solução*
 
-No. An obtuse angle must measure less than $180^\circ$. An angle of $200^\circ$ is a reflex angle, which is larger than a straight angle.
+Não. Um ângulo obtuso deve medir menos que $180^\circ$. Um ângulo de $200^\circ$ é um ângulo côncavo, que é maior que um ângulo raso.
 
-## Summary
+## Resumo
 
-- An angle has two sides and a vertex; its size is its opening.
-- Acute: less than $90^\circ$. Right: exactly $90^\circ$. Obtuse: between $90^\circ$ and $180^\circ$.
-- A straight angle measures exactly $180^\circ$.
+- Um ângulo tem dois lados e um vértice; seu tamanho é a sua abertura.
+- Agudo: menor que $90^\circ$. Reto: exatamente $90^\circ$. Obtuso: entre $90^\circ$ e $180^\circ$.
+- Um ângulo raso mede exatamente $180^\circ$.

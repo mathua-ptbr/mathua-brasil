@@ -1,15 +1,15 @@
 {
   "concept": "geo.coord.polar_curve",
-  "setup": "A polar circle is r=[[twoa]] cos theta.",
+  "setup": "Um círculo polar é r=[[twoa]] cos theta.",
   "steps": [
     {
       "fact": "twoa",
-      "say": "Twice the radius is [[twoa]]."
+      "say": "O dobro do raio é [[twoa]]."
     },
     {
       "fact": "r",
-      "say": "The radius is [[r]]."
+      "say": "O raio é [[r]]."
     }
   ],
-  "answer": "The radius is [[r]]."
+  "answer": "O raio é [[r]]."
 }

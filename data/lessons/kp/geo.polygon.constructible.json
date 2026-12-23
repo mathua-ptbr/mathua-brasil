@@ -1,29 +1,29 @@
 [
   {
-    "label": "The criterion",
-    "section": "The criterion",
+    "label": "O critério",
+    "section": "O critério",
     "subgoals": [
-      "State the factorisation",
-      "Identify Fermat primes",
-      "Test a side count"
+      "Enunciar a fatoração",
+      "Identificar primos de Fermat",
+      "Testar um número de lados"
     ]
   },
   {
-    "label": "The Fermat primes",
-    "section": "The Fermat primes",
+    "label": "Os primos de Fermat",
+    "section": "Os primos de Fermat",
     "subgoals": [
-      "List the known primes",
-      "Count them",
-      "Multiply distinct ones"
+      "Listar os primos conhecidos",
+      "Contá-los",
+      "Multiplicar os distintos"
     ]
   },
   {
-    "label": "Small cases",
-    "section": "Small cases",
+    "label": "Casos pequenos",
+    "section": "Casos pequenos",
     "subgoals": [
-      "Check the triangle",
-      "Check the heptagon",
-      "Compare powers of two"
+      "Verificar o triângulo",
+      "Verificar o heptágono",
+      "Comparar potências de dois"
     ]
   }
 ]

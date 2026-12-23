@@ -1,19 +1,19 @@
-# Pythagorean Theorem
+# Teorema de Pitágoras
 
 
-## Statement
+## Enunciado
 
-The Pythagorean theorem states that in every right triangle, the square of the hypotenuse is equal to the sum of the squares of the two legs:
+O teorema de Pitágoras afirma que, em todo triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos dois catetos:
 
 \[
 a^2 + b^2 = c^2
 \]
 
-In this relation \(c\) denotes the hypotenuse, while \(a\) and \(b\) denote the two legs. The theorem applies exclusively to right triangles, that is, triangles containing exactly one angle of \(90^\circ\).
+Nessa relação, \(c\) representa a hipotenusa, enquanto \(a\) e \(b\) representam os dois catetos. O teorema se aplica exclusivamente a triângulos retângulos, isto é, triângulos que contêm exatamente um ângulo de \(90^\circ\).
 
 ![Pythagorean theorem diagram](svg/pythagorean-theorem.svg)
 
-From the identity \(a^2 + b^2 = c^2\) one can isolate each side in turn, obtaining the hypotenuse as a function of the two legs and each leg as a function of the hypotenuse and the other leg:
+A partir da identidade \(a^2 + b^2 = c^2\), pode-se isolar cada lado por vez, obtendo a hipotenusa em função dos dois catetos e cada cateto em função da hipotenusa e do outro cateto:
 
 \[
 \begin{align}
@@ -23,18 +23,18 @@ b &= \sqrt{c^2 - a^2}
 \end{align}
 \]
 
-The square roots are taken with the positive sign because \(a\), \(b\) and \(c\) represent lengths.The converse of the theorem also holds. If in a triangle with sides \(a\), \(b\) and \(c\) the relation
+As raízes quadradas são tomadas com o sinal positivo porque \(a\), \(b\) e \(c\) representam comprimentos. A recíproca do teorema também é válida. Se, em um triângulo de lados \(a\), \(b\) e \(c\), a relação
 
 \[
 a^2 + b^2 = c^2
 \]
 
-is satisfied, then the triangle is right-angled, and the right angle is the one opposite the side \(c\).
+for satisfeita, então o triângulo é retângulo, e o ângulo reto é o oposto ao lado \(c\).
 
-## Applications
+## Aplicações
 
-The Pythagorean theorem can be applied whenever a figure admits a decomposition that isolates a right triangle. This makes it possible to determine the length of sides, diagonals or other segments belonging to the original figure. A first illustration is provided by the square shown below:
-Drawing the diagonal \(\overline{DB}\) partitions the square into two congruent right triangles, each having the diagonal as hypotenuse and two sides of the square as legs. The Pythagorean theorem applied to either of them gives:
+O teorema de Pitágoras pode ser aplicado sempre que uma figura admite uma decomposição que isola um triângulo retângulo. Isso permite determinar o comprimento de lados, diagonais ou outros segmentos pertencentes à figura original. Uma primeira ilustração é dada pelo quadrado mostrado abaixo:
+Traçando a diagonal \(\overline{DB}\), o quadrado é dividido em dois triângulos retângulos congruentes, cada um tendo a diagonal como hipotenusa e dois lados do quadrado como catetos. O teorema de Pitágoras aplicado a qualquer um deles fornece:
 
 \[
 \begin{align}
@@ -43,9 +43,9 @@ Drawing the diagonal \(\overline{DB}\) partitions the square into two congruent 
 \end{align}
 \]
 
-The same principle extends to isosceles and equilateral triangles, which can be split into two right triangles by drawing the height from the apex to the base.
+O mesmo princípio se estende aos triângulos isósceles e equiláteros, que podem ser divididos em dois triângulos retângulos traçando a altura do vértice até a base.
 
-Denoting by \(H\) the foot of the height drawn from \(C\) to the base \(AB\), the right triangle \(CHB\) has hypotenuse \(\overline{CB}\) and legs \(\overline{CH}\) and \(\overline{HB}\). Applying the theorem and its inverse forms yields:
+Denotando por \(H\) o pé da altura traçada de \(C\) até a base \(AB\), o triângulo retângulo \(CHB\) tem hipotenusa \(\overline{CB}\) e catetos \(\overline{CH}\) e \(\overline{HB}\). Aplicando o teorema e suas formas inversas, obtém-se:
 
 \[
 \begin{align}
@@ -55,17 +55,17 @@ Denoting by \(H\) the foot of the height drawn from \(C\) to the base \(AB\), th
 \end{align}
 \]
 
-> The same principle extends to any figure that can be partitioned into right triangles, such as rectangles, rhombi or portions of trapezoids.
+> O mesmo princípio se estende a qualquer figura que possa ser dividida em triângulos retângulos, como retângulos, losangos ou partes de trapézios.
 
-## Pythagorean triples
+## Ternos pitagóricos
 
-A Pythagorean triple is a set of three positive integers \((a, b, c)\) satisfying the relation:
+Um terno pitagórico é um conjunto de três números inteiros positivos \((a, b, c)\) que satisfazem a relação:
 
 \[
 a^2 + b^2 = c^2
 \]
 
-The smallest examples are the following:
+Os menores exemplos são os seguintes:
 
 \[
 \begin{align}
@@ -76,34 +76,34 @@ The smallest examples are the following:
 \end{align}
 \]
 
-A Pythagorean triple whose three entries are pairwise coprime is called a primitive triple. Every non-primitive triple is obtained by multiplying a primitive one by a positive integer, so that \((6, 8, 10)\) and \((9, 12, 15)\) are both non-primitive triples derived from \((3, 4, 5)\). All primitive triples are therefore Pythagorean, but the converse does not hold.
+Um terno pitagórico cujos três elementos são dois a dois primos entre si é chamado de terno primitivo. Todo terno não primitivo é obtido multiplicando um terno primitivo por um número inteiro positivo, de modo que \((6, 8, 10)\) e \((9, 12, 15)\) são ambos ternos não primitivos derivados de \((3, 4, 5)\). Todos os ternos primitivos são, portanto, pitagóricos, mas a recíproca não é válida.
 
-## Pythagorean identity on the unit circle
+## Identidade pitagórica no círculo unitário
 
-On the unit circle, the sine and cosine of an angle \(\theta\) admit a direct geometric interpretation. Dropping a perpendicular from the point on the circle identified by \(\theta\) to the horizontal axis produces a right triangle whose hypotenuse is the radius, whose horizontal leg has length \(\cos\theta\) and whose vertical leg has length \(\sin\theta\).
+No círculo unitário, o seno e o cosseno de um ângulo \(\theta\) admitem uma interpretação geométrica direta. Traçando uma perpendicular do ponto do círculo identificado por \(\theta\) até o eixo horizontal, obtém-se um triângulo retângulo cuja hipotenusa é o raio, cujo cateto horizontal tem comprimento \(\cos\theta\) e cujo cateto vertical tem comprimento \(\sin\theta\).
 
-Applying the Pythagorean theorem to this triangle, with legs of length \(\sin\theta\) and \(\cos\theta\) and hypotenuse of length 1, yields the fundamental trigonometric identity:
+Aplicando o teorema de Pitágoras a esse triângulo, com catetos de comprimento \(\sin\theta\) e \(\cos\theta\) e hipotenusa de comprimento 1, obtém-se a identidade trigonométrica fundamental:
 
 \[
 \sin^2\theta + \cos^2\theta = 1
 \]
 
-The identity therefore holds for every real \(\theta\) and is simply the Pythagorean theorem expressed in trigonometric form. The law of cosines generalises this relation to arbitrary triangles, reducing to the Pythagorean theorem when the angle between the two known sides is right, while the law of sines expresses a different link between sides and opposite angles and is used to solve triangles in which a side-angle pair is known.
+A identidade, portanto, vale para todo \(\theta\) real e é simplesmente o teorema de Pitágoras expresso na forma trigonométrica. A lei dos cossenos generaliza essa relação para triângulos arbitrários, reduzindo-se ao teorema de Pitágoras quando o ângulo entre os dois lados conhecidos é reto, enquanto a lei dos senos expressa uma ligação diferente entre lados e ângulos opostos e é usada para resolver triângulos nos quais se conhece um par lado-ângulo.
 
-## Modulus of a complex number
+## Módulo de um número complexo
 
-A complex number can be written in the algebraic form:
+Um número complexo pode ser escrito na forma algébrica:
 
 \[
 z = a + bi
 \]
 
-The real part \(a\) and the imaginary part \(b\) identify the point of coordinates \((a, b)\) in the complex plane. The modulus \(|z|\) is defined as the distance from the origin to this point, and since that distance is the hypotenuse of the right triangle with legs \(a\) and \(b\), the Pythagorean theorem gives:
+A parte real \(a\) e a parte imaginária \(b\) identificam o ponto de coordenadas \((a, b)\) no plano complexo. O módulo \(|z|\) é definido como a distância da origem até esse ponto e, como essa distância é a hipotenusa do triângulo retângulo de catetos \(a\) e \(b\), o teorema de Pitágoras fornece:
 
 \[
 |z| = \sqrt{a^2 + b^2}
 \]
 
-The modulus of a complex number is therefore a direct geometric application of the Pythagorean theorem in the Cartesian plane.
+O módulo de um número complexo é, portanto, uma aplicação geométrica direta do teorema de Pitágoras no plano cartesiano.
 
-This construction holds for every complex number \(z = a + bi\). Its modulus is always the distance from the origin to the point \((a, b)\), computed through the Pythagorean theorem applied to the right triangle with legs \(a\) and \(b\).
+Essa construção vale para todo número complexo \(z = a + bi\). Seu módulo é sempre a distância da origem até o ponto \((a, b)\), calculada por meio do teorema de Pitágoras aplicado ao triângulo retângulo de catetos \(a\) e \(b\).

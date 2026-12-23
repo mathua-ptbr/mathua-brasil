@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why It Works",
-    "section": "Why It Works",
+    "label": "Por que funciona",
+    "section": "Por Que Funciona",
     "subgoals": [
-      "Slide the triangle angles onto one straight line",
-      "Read the straight line as 180 degrees",
-      "Blame parallel lines for the constant sum"
+      "Deslize os ângulos do triângulo sobre uma reta",
+      "Leia a reta como 180 graus",
+      "Atribua às retas paralelas a soma constante"
     ]
   },
   {
-    "label": "Using the Rule",
-    "section": "Using the Rule",
+    "label": "Usando a regra",
+    "section": "Usando a Regra",
     "subgoals": [
-      "Subtract two known angles from 180",
-      "Turn 62 plus 71 into 180 minus 133 for 47",
-      "Split right triangles into 90 plus two summing to 90"
+      "Subtraia dois ângulos conhecidos de 180",
+      "Transforme 62 mais 71 em 180 menos 133 para obter 47",
+      "Divida triângulos retângulos em 90 mais dois que somam 90"
     ]
   },
   {
-    "label": "Drill: third angle from 90 and 38",
+    "label": "Prática: terceiro ângulo a partir de 90 e 38",
     "section": "",
     "subgoals": [
-      "Write 180 minus 90 minus 38",
-      "Land on 52 degrees",
-      "Confirm the two acute angles total 90"
+      "Escreva 180 menos 90 menos 38",
+      "Chegue a 52 graus",
+      "Confirme que os dois ângulos agudos somam 90"
     ]
   }
 ]

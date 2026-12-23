@@ -1,11 +1,11 @@
 {
   "concept": "geo.circle.segment_area",
-  "setup": "A segment is cut from a sector of radius [[r]] and angle [[theta]].",
+  "setup": "Um segmento circular é recortado de um setor de raio [[r]] e ângulo [[theta]].",
   "steps": [
     {
       "fact": "sector",
-      "say": "The sector numerator is [[theta]] times [[r]] squared over 360."
+      "say": "O numerador do setor é [[theta]] vezes [[r]] ao quadrado sobre 360."
     }
   ],
-  "answer": "The segment removes one triangle from that sector."
+  "answer": "O segmento circular remove um triângulo desse setor."
 }

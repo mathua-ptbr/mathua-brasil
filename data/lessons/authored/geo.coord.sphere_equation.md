@@ -1,21 +1,21 @@
-# Equations of spheres
+# Equações de esferas
 
-## Centre and radius
+## Centro e raio
 
-The standard equation of a sphere is (x - h)^2 + (y - k)^2 + (z - l)^2 = r^2. The center is (h, k, l) and the radius is the square root of the right side.
+A equação reduzida de uma esfera é (x - h)^2 + (y - k)^2 + (z - l)^2 = r^2. O centro é (h, k, l) e o raio é a raiz quadrada do lado direito.
 
-Read the signs carefully. The equation (x + 3)^2 has center x = -3, not 3. The sign inside the parentheses is the opposite of the center coordinate.
+Leia os sinais com atenção. A equação (x + 3)^2 tem centro x = -3, e não 3. O sinal dentro dos parênteses é o oposto da coordenada do centro.
 
-## Building the equation
+## Montando a equação
 
-To build an equation from a center and a radius, square the radius and subtract the center coordinates inside each squared term. Expand only if the question asks for the general form.
+Para montar uma equação a partir de um centro e um raio, eleve o raio ao quadrado e subtraia as coordenadas do centro dentro de cada termo elevado ao quadrado. Desenvolva apenas se a questão pedir a forma geral.
 
-A sphere with a diameter has its center at the midpoint of the diameter. The radius is half the diameter length.
+Uma esfera com um diâmetro tem seu centro no ponto médio do diâmetro. O raio é metade do comprimento do diâmetro.
 
-## Testing a point
+## Testando um ponto
 
-A point lies on the sphere when its distance from the center equals the radius. Compute the squared distance and compare it with r squared. A larger value is outside and a smaller value is inside.
+Um ponto pertence à esfera quando sua distância ao centro é igual ao raio. Calcule a distância ao quadrado e compare-a com r ao quadrado. Um valor maior está fora e um valor menor está dentro.
 
-Squared distance avoids square roots and keeps the arithmetic exact. Compare the squared distance directly with the squared radius.
+A distância ao quadrado evita raízes quadradas e mantém a aritmética exata. Compare a distância ao quadrado diretamente com o raio ao quadrado.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da questão original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

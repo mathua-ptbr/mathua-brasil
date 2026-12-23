@@ -1,29 +1,29 @@
 [
   {
-    "label": "Intersecting chords",
-    "section": "Intersecting chords",
+    "label": "Cordas que se intersectam",
+    "section": "Cordas que se intersectam",
     "subgoals": [
-      "State that the products of the chord segments are equal.",
-      "Set up the equation from the two chords.",
-      "Solve for the missing segment."
+      "Afirmar que os produtos dos segmentos das cordas são iguais.",
+      "Montar a equação a partir das duas cordas.",
+      "Resolver para o segmento que falta."
     ]
   },
   {
-    "label": "Tangent and secant",
-    "section": "Tangent and secant",
+    "label": "Tangente e secante",
+    "section": "Reta tangente e reta secante",
     "subgoals": [
-      "State t^2 = eL for a tangent and a secant.",
-      "Multiply the external part by the total secant length.",
-      "Take the positive square root for the tangent length."
+      "Afirmar que t^2 = eL para uma tangente e uma secante.",
+      "Multiplicar a parte externa pelo comprimento total da secante.",
+      "Extrair a raiz quadrada positiva para o comprimento da tangente."
     ]
   },
   {
-    "label": "Two secants",
-    "section": "Two secants",
+    "label": "Duas secantes",
+    "section": "Duas retas secantes",
     "subgoals": [
-      "Equate the powers of the two secants.",
-      "Solve for the missing total length.",
-      "Subtract the external part to find the internal part."
+      "Igualar as potências das duas secantes.",
+      "Resolver para o comprimento total que falta.",
+      "Subtrair a parte externa para encontrar a parte interna."
     ]
   }
 ]

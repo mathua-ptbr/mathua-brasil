@@ -1,7 +1,7 @@
 [
   {
     "label": "Definição",
-    "section": "Definition",
+    "section": "Definição",
     "subgoals": [
       "Definir o valor absoluto como a distância até o zero",
       "Calcular valores absolutos de números negativos",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Propriedades",
-    "section": "Properties",
+    "section": "Propriedades",
     "subgoals": [
       "Aplicar a propriedade do produto",
       "Usar a intuição da desigualdade triangular",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Desigualdade triangular",
-    "section": "Triangle inequality",
+    "section": "Desigualdade triangular",
     "subgoals": [
       "Enunciar a desigualdade em palavras",
       "Verificá-la em exemplos",

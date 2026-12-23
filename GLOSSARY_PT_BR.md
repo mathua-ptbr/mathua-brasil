@@ -166,3 +166,35 @@
 | sigma notation | notação sigma | |
 | conic sections / parabola / ellipse / hyperbola | cônicas / parábola / elipse / hipérbole | `circunferência`, `foco`, `diretriz`, `vértice` |
 | systems of equations (elimination / substitution) | sistemas de equações (adição ou eliminação / substituição) | `escalonamento` / `eliminação de Gauss` |
+
+## 11. Geometria (`geo.*`)
+
+| Inglês | Português (`pt-BR`) | Observação |
+| --- | --- | --- |
+| line / ray / line segment | reta / semirreta / segmento de reta | |
+| plane / collinear / coplanar | plano / colinear / coplanar | |
+| acute / right / obtuse / straight / reflex angle | ângulo agudo / reto / obtuso / raso / côncavo | |
+| complementary / supplementary angles | ângulos complementares / suplementares | |
+| vertical angles | ângulos opostos pelo vértice (OPV) | |
+| transversal / corresponding / alternate interior angles | reta transversal / ângulos correspondentes / alternos internos | |
+| consecutive (same-side) interior angles | ângulos colaterais internos | |
+| perpendicular / angle bisector | mediatriz / bissetriz | `bissetriz` para ângulo; `mediatriz` para segmento |
+| altitude / median (of a triangle) | altura / mediana | |
+| triangle inequality | desigualdade triangular | |
+| congruence criteria (SSS, SAS, ASA, AAS, HL) | critérios de congruência (LLL, LAL, ALA, LAA, cateto-hipotenusa) | |
+| similarity / scale factor | semelhança / fator de escala (ou razão de semelhança) | |
+| Pythagorean theorem / hypotenuse / leg | teorema de Pitágoras / hipotenusa / cateto | |
+| quadrilateral / parallelogram / rhombus / trapezoid / kite | quadrilátero / paralelogramo / losango / trapézio / pipa (deltoide) | |
+| polygon / diagonal / apothem / tessellation | polígono / diagonal / apótema / ladrilhamento (tesselações) | |
+| circle / circumference / chord / secant / tangent | círculo (ou circunferência) / comprimento da circunferência / corda / secante / reta tangente | usar `circunferência` para a curva e `círculo` para a região quando houver distinção |
+| central / inscribed angle | ângulo central / ângulo inscrito | |
+| cyclic quadrilateral | quadrilátero cíclico (inscritível) | |
+| arc / sector / segment (of a circle) | arco / setor circular / segmento circular | |
+| coordinate plane / midpoint / section formula | plano cartesiano / ponto médio / fórmula da secção | |
+| polar coordinates | coordenadas polares | |
+| translation / reflection / rotation / dilation | translação / reflexão / rotação / dilatação (ou homotetia) | manter `homotetia` quando o conceito usar |
+| isometry / symmetry | isometria / simetria | |
+| prism / pyramid / cylinder / cone / sphere / frustum | prisma / pirâmide / cilindro / cone / esfera / tronco | |
+| lateral / total surface area | área lateral / área total | |
+| slant height | geratriz (cone) / apótema lateral (pirâmide) | |
+| cross-section / net | seção transversal / planificação | |

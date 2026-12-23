@@ -1,13 +1,13 @@
-# Power of a point
+# Potência de um ponto
 
-## Intersecting chords
+## Cordas que se intersectam
 
-The power of a point is a product built from the distances along chords, secants or tangents through one point. If two chords cross inside a circle, the products of their segments are equal. When one chord is split into 3 and 8 and the other into 4 and x, the equation is 3 x 8 = 4x. The missing segment is 24 / 4 = 6. The two products are equal because both measure the same power of the intersection point.
+A potência de um ponto é um produto construído a partir das distâncias ao longo de cordas, secantes ou retas tangentes que passam por um ponto. Se duas cordas se cruzam dentro de um círculo, os produtos de seus segmentos são iguais. Quando uma corda é dividida em 3 e 8 e a outra em 4 e x, a equação é 3 x 8 = 4x. O segmento que falta é 24 / 4 = 6. Os dois produtos são iguais porque ambos medem a mesma potência do ponto de interseção.
 
-## Tangent and secant
+## Reta tangente e reta secante
 
-For a point outside a circle, the tangent length squared equals the product of the secant's external part and its total length. A tangent from an external point satisfies t^2 = eL. If e = 4 and L = 25, then t^2 = 100 and t = 10. The tangent length is positive, so take the positive square root.
+Para um ponto fora de um círculo, o quadrado do comprimento da reta tangente é igual ao produto da parte externa da reta secante pelo seu comprimento total. Uma reta tangente a partir de um ponto externo satisfaz t^2 = eL. Se e = 4 e L = 25, então t^2 = 100 e t = 10. O comprimento da reta tangente é positivo, então tomamos a raiz quadrada positiva.
 
-## Two secants
+## Duas retas secantes
 
-Two secants from the same point have equal power. If the first has external part 4 and total length 9, its power is 36. A second secant with external part 3 must have total length 36 / 3 = 12. Its internal part is 12 - 3 = 9. Equal power is the single principle behind all three configurations.
+Duas retas secantes a partir do mesmo ponto têm potência igual. Se a primeira tem parte externa 4 e comprimento total 9, sua potência é 36. Uma segunda reta secante com parte externa 3 deve ter comprimento total 36 / 3 = 12. Sua parte interna é 12 - 3 = 9. A igualdade de potência é o único princípio por trás das três configurações.

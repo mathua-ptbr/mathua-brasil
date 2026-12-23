@@ -1,48 +1,48 @@
-> Hand-authored lesson for the Mathua project.
-# Complementary and Supplementary Angles
+> Aula escrita à mão para o projeto Mathua.
+# Ângulos Complementares e Suplementares
 
-Pairs of angles often work together to fill out a right angle or a straight line. Two special relationships come up so often that they have names.
+Pares de ângulos frequentemente trabalham juntos para completar um ângulo reto ou uma reta. Duas relações especiais aparecem tantas vezes que recebem nomes.
 
-## The Definitions
+## As Definições
 
-Two angles are **complementary** if the sum of their measures is exactly $90^\circ$. Each angle is called the *complement* of the other.
+Dois ângulos são **complementares** se a soma de suas medidas for exatamente $90^\circ$. Cada ângulo é chamado de *complemento* do outro.
 
-\[x + y = 90^\circ \quad \text{(complementary)}\]
+\[x + y = 90^\circ \quad \text{(complementares)}\]
 
-Two angles are **supplementary** if the sum of their measures is exactly $180^\circ$. Each angle is called the *supplement* of the other.
+Dois ângulos são **suplementares** se a soma de suas medidas for exatamente $180^\circ$. Cada ângulo é chamado de *suplemento* do outro.
 
-\[x + y = 180^\circ \quad \text{(supplementary)}\]
+\[x + y = 180^\circ \quad \text{(suplementares)}\]
 
-Memory aid: **C**omplementary comes before **S**upplementary alphabetically, and $90^\circ$ comes before $180^\circ$ numerically.
+Recurso de memorização: **C**omplementares vem antes de **S**uplementares em ordem alfabética, e $90^\circ$ vem antes de $180^\circ$ numericamente.
 
-Complementary angles need not touch; supplementary angles that share a side form a **linear pair** and together make a straight line.
+Ângulos complementares não precisam se tocar; ângulos suplementares que compartilham um lado formam um **par linear** e juntos formam uma reta.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Find the complement and the supplement of a $35^\circ$ angle.
+Encontre o complemento e o suplemento de um ângulo de $35^\circ$.
 
-*Solution*
+*Solução*
 
-Complement: $90^\circ - 35^\circ = 55^\circ$.
+Complemento: $90^\circ - 35^\circ = 55^\circ$.
 
-Supplement: $180^\circ - 35^\circ = 145^\circ$.
+Suplemento: $180^\circ - 35^\circ = 145^\circ$.
 
-**Example**
+**Exemplo**
 
-Two angles are complementary. One measures $2x$ and the other measures $3x$. Find both angles.
+Dois ângulos são complementares. Um mede $2x$ e o outro mede $3x$. Encontre ambos os ângulos.
 
-*Solution*
+*Solução*
 
-The measures must add to $90^\circ$:
+As medidas devem somar $90^\circ$:
 
-$2x + 3x = 5x = 90^\circ$, so $x = 18^\circ$.
+$2x + 3x = 5x = 90^\circ$, então $x = 18^\circ$.
 
-The angles measure $36^\circ$ and $54^\circ$, and indeed $36^\circ + 54^\circ = 90^\circ$.
+Os ângulos medem $36^\circ$ e $54^\circ$, e de fato $36^\circ + 54^\circ = 90^\circ$.
 
-## Summary
+## Resumo
 
-- Complementary angles: two angles whose measures add to $90^\circ$.
-- Supplementary angles: two angles whose measures add to $180^\circ$.
-- To find a complement, subtract from $90^\circ$; to find a supplement, subtract from $180^\circ$.
+- Ângulos complementares: dois ângulos cujas medidas somam $90^\circ$.
+- Ângulos suplementares: dois ângulos cujas medidas somam $180^\circ$.
+- Para encontrar um complemento, subtraia de $90^\circ$; para encontrar um suplemento, subtraia de $180^\circ$.

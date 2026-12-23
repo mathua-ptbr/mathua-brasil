@@ -1,15 +1,15 @@
 {
   "concept": "geo.coord.lines",
-  "setup": "The line runs between the two given points.",
+  "setup": "A reta passa entre os dois pontos dados.",
   "steps": [
     {
       "fact": "dx",
-      "say": "Slope is rise over run: the vertical change is [[dy]] and the horizontal change is [[dx]]."
+      "say": "O coeficiente angular é a variação vertical sobre a variação horizontal: a variação vertical é [[dy]] e a variação horizontal é [[dx]]."
     },
     {
       "fact": "slope",
-      "say": "That gives a slope of [[slope]]."
+      "say": "Isso dá um coeficiente angular de [[slope]]."
     }
   ],
-  "answer": "The slope is [[slope]]."
+  "answer": "O coeficiente angular é [[slope]]."
 }

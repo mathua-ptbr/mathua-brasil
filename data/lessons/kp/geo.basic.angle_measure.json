@@ -1,29 +1,29 @@
 [
   {
-    "label": "Using a Protractor",
-    "section": "Using a Protractor",
+    "label": "Usando um transferidor",
+    "section": "Usando um Transferidor",
     "subgoals": [
-      "Center the protractor on the vertex B",
-      "Line up the 0-degree mark with side BA",
-      "Read the scale that starts at 0 degrees"
+      "Centralize o transferidor no vértice B",
+      "Alinhe a marca de 0 grau com o lado BA",
+      "Leia a escala que começa em 0 grau"
     ]
   },
   {
-    "label": "Comparing Angle Measures",
-    "section": "Comparing Angle Measures",
+    "label": "Comparando medidas de ângulos",
+    "section": "Comparando Medidas de Ângulos",
     "subgoals": [
-      "Sort 65 degrees as acute against the 90-degree benchmark",
-      "Record the measure with m-angle notation",
-      "Spot congruent angles by equal measures"
+      "Classifique 65 graus como agudo em relação à referência de 90 graus",
+      "Registre a medida com a notação m(ângulo)",
+      "Identifique ângulos congruentes por medidas iguais"
     ]
   },
   {
-    "label": "Drill: quarter-turn and protractor reads",
+    "label": "Prática: quarto de volta e leituras no transferidor",
     "section": "",
     "subgoals": [
-      "Divide a 360-degree turn by 4 to get 90",
-      "Classify the quarter-turn result as a right angle",
-      "Check 65 degrees against 90 before naming it acute"
+      "Divida uma volta de 360 graus por 4 para obter 90",
+      "Classifique o resultado do quarto de volta como ângulo reto",
+      "Verifique 65 graus em relação a 90 antes de chamá-lo de agudo"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "List the vertices in order",
-      "Cross multiply neighbours",
-      "Halve the total"
+      "Liste os vértices em ordem",
+      "Multiplique em cruz os vizinhos",
+      "Divida o total por dois"
     ]
   },
   {
-    "label": "Orientation",
-    "section": "Orientation",
+    "label": "Orientação",
+    "section": "Orientação",
     "subgoals": [
-      "Reverse the order",
-      "Watch the sign",
-      "Take the absolute value"
+      "Inverta a ordem",
+      "Observe o sinal",
+      "Tome o valor absoluto"
     ]
   },
   {
-    "label": "Triangles",
-    "section": "Triangles",
+    "label": "Triângulos",
+    "section": "Triângulos",
     "subgoals": [
-      "Take three vertices",
-      "Compute the determinant",
-      "Halve the result"
+      "Tome três vértices",
+      "Calcule o determinante",
+      "Divida o resultado por dois"
     ]
   }
 ]

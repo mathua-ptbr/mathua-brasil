@@ -1,21 +1,21 @@
-# The plane dot product
+# O produto escalar no plano
 
-The dot product multiplies matching components and adds the products. It measures how much two displacements point the same way.
+O produto escalar multiplica as componentes correspondentes e soma os produtos. Ele mede o quanto dois deslocamentos apontam na mesma direção.
 
-## The formula
+## A fórmula
 
-For vectors (a,b) and (c,d), the dot product is ac+bd, a single number rather than a vector.
+Para os vetores (a,b) e (c,d), o produto escalar é ac+bd, um único número em vez de um vetor.
 
-## Perpendicularity
+## Perpendicularidade
 
-Two nonzero vectors are perpendicular exactly when their dot product is zero, because the cosine of a right angle vanishes.
+Dois vetores não nulos são perpendiculares exatamente quando seu produto escalar é zero, porque o cosseno de um ângulo reto se anula.
 
-## The cosine
+## O cosseno
 
-Dividing the dot product by both lengths gives the cosine of the angle between the vectors.
+Dividir o produto escalar pelos dois comprimentos dá o cosseno do ângulo entre os vetores.
 
-To check your understanding, multiply matching components, set the dot product to zero and divide by both lengths.
+Para verificar sua compreensão, multiplique as componentes correspondentes, iguale o produto escalar a zero e divida pelos dois comprimentos.
 
-The dot product turns two displacements into one number, and that number carries the angle.
+O produto escalar transforma dois deslocamentos em um único número, e esse número carrega o ângulo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

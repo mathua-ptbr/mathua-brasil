@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Ceva product",
-    "section": "The Ceva product",
+    "label": "O produto de Ceva",
+    "section": "O produto de Ceva",
     "subgoals": [
-      "Identify the given information for the ceva product.",
-      "Apply the relationship in the ceva product.",
-      "Check the result against the original Ceva theorem problem."
+      "Identificar as informações dadas para o produto de Ceva.",
+      "Aplicar a relação no produto de Ceva.",
+      "Conferir o resultado com o problema original do teorema de Ceva."
     ]
   },
   {
-    "label": "Solving for a ratio",
-    "section": "Solving for a ratio",
+    "label": "Resolvendo uma razão",
+    "section": "Resolvendo uma razão",
     "subgoals": [
-      "Identify the given information for solving for a ratio.",
-      "Apply the relationship in solving for a ratio.",
-      "Check the result against the original Ceva theorem problem."
+      "Identificar as informações dadas para resolver uma razão.",
+      "Aplicar a relação ao resolver uma razão.",
+      "Conferir o resultado com o problema original do teorema de Ceva."
     ]
   },
   {
-    "label": "Testing concurrency",
-    "section": "Testing concurrency",
+    "label": "Testando a concorrência",
+    "section": "Testando a concorrência",
     "subgoals": [
-      "Identify the given information for testing concurrency.",
-      "Apply the relationship in testing concurrency.",
-      "Check the result against the original Ceva theorem problem."
+      "Identificar as informações dadas para testar a concorrência.",
+      "Aplicar a relação ao testar a concorrência.",
+      "Conferir o resultado com o problema original do teorema de Ceva."
     ]
   }
 ]

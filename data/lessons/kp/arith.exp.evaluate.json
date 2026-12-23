@@ -1,7 +1,7 @@
 [
   {
     "label": "Introdução às potências",
-    "section": "Introduction to powers",
+    "section": "Introdução às potências",
     "subgoals": [
       "Identificar a base e o expoente",
       "Expandir a potência",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Potências com expoentes reais",
-    "section": "Powers with real exponents",
+    "section": "Potências com expoentes reais",
     "subgoals": [
       "Calcular potências com expoentes positivos",
       "Calcular potências com base negativa",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Regras fundamentais das potências",
-    "section": "Fundamental rules of powers",
+    "section": "Regras fundamentais das potências",
     "subgoals": [
       "Aplicar a regra do produto",
       "Aplicar a regra do quociente",

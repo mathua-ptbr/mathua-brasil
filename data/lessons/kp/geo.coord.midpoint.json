@@ -1,56 +1,56 @@
 [
   {
-    "label": "Halves of the street-grid steps",
+    "label": "Metades dos passos na malha da rua",
     "section": "",
     "subgoals": [
-      "Average the two x-values for the middle x",
-      "Average the two y-values for the middle y",
-      "Keep horizontal-first order in the answer pair"
+      "Calcular a média dos dois valores de x para obter o x do meio",
+      "Calcular a média dos dois valores de y para obter o y do meio",
+      "Manter a ordem horizontal primeiro no par da resposta"
     ],
     "slice": {
-      "rule": "The midpoint of two points is found by averaging each coordinate separately: add the two $x$-values and halve, add the two $y$-values and halve. Nothing else is involved — the midpoint is componentwise, not a new kind of average.",
+      "rule": "O ponto médio de dois pontos é encontrado calculando a média de cada coordenada separadamente: some os dois valores de $x$ e divida por dois, some os dois valores de $y$ e divida por dois. Nada mais está envolvido — o ponto médio é calculado coordenada por coordenada, não é um novo tipo de média.",
       "examples": [
         {
-          "item": "$(2, 3)$ and $(6, 7)$",
-          "says": "midpoint $(4, 5)$"
+          "item": "$(2, 3)$ e $(6, 7)$",
+          "says": "ponto médio $(4, 5)$"
         },
         {
-          "item": "$(-2, -4)$ and $(4, 2)$",
-          "says": "midpoint $(1, -1)$"
+          "item": "$(-2, -4)$ e $(4, 2)$",
+          "says": "ponto médio $(1, -1)$"
         }
       ]
     }
   },
   {
-    "label": "Origin and axes as reference points",
+    "label": "Origem e eixos como pontos de referência",
     "section": "",
     "subgoals": [
-      "Start every address at the origin (0, 0)",
-      "Measure x along the horizontal axis",
-      "Measure y along the vertical axis"
+      "Começar todo endereço na origem (0, 0)",
+      "Medir x ao longo do eixo horizontal",
+      "Medir y ao longo do eixo vertical"
     ],
     "slice": {
-      "rule": "Coordinates are measured from the origin, with $x$ along the horizontal axis and $y$ along the vertical. Averaging works regardless of sign, because each coordinate is handled on its own axis."
+      "rule": "As coordenadas são medidas a partir da origem, com $x$ ao longo do eixo horizontal e $y$ ao longo do vertical. A média funciona independentemente do sinal, porque cada coordenada é tratada em seu próprio eixo."
     }
   },
   {
-    "label": "Drill: middle of two addresses",
+    "label": "Prática: meio de dois endereços",
     "section": "",
     "subgoals": [
-      "Add the two x-values and halve the total",
-      "Add the two y-values and halve the total",
-      "Check the midpoint sits halfway on each axis"
+      "Somar os dois valores de x e dividir o total por dois",
+      "Somar os dois valores de y e dividir o total por dois",
+      "Verificar se o ponto médio fica exatamente no meio em cada eixo"
     ],
     "slice": {
-      "rule": "Average the two $x$-values for the middle $x$, average the two $y$-values for the middle $y$, and write the pair in that order. Then check the result really is halfway on each axis.",
+      "rule": "Calcule a média dos dois valores de $x$ para obter o $x$ do meio, calcule a média dos dois valores de $y$ para obter o $y$ do meio e escreva o par nessa ordem. Depois, verifique se o resultado está realmente no meio em cada eixo.",
       "examples": [
         {
-          "item": "$(0,0)$ and $(10, 4)$",
-          "says": "midpoint $(5, 2)$ — halfway on each axis"
+          "item": "$(0,0)$ e $(10, 4)$",
+          "says": "ponto médio $(5, 2)$ — no meio em cada eixo"
         },
         {
-          "item": "$(-3, 7)$ and $(1, -1)$",
-          "says": "midpoint $(-1, 3)$"
+          "item": "$(-3, 7)$ e $(1, -1)$",
+          "says": "ponto médio $(-1, 3)$"
         }
       ]
     }

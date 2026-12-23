@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Congruence Idea",
-    "section": "The Congruence Idea",
+    "label": "A Ideia de Congruência",
+    "section": "A ideia de congruência",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "SSS, SAS and ASA",
-    "section": "SSS, SAS and ASA",
+    "label": "LLL, LAL e ALA",
+    "section": "LLL, LAL e ALA",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Using Congruence",
-    "section": "Using Congruence",
+    "label": "Usando Congruência",
+    "section": "Usando a congruência",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

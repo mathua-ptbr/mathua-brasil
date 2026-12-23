@@ -1,27 +1,27 @@
-# Rotations
+# Rotações
 
-This lesson develops rotations through three connected ideas. Each section adds one layer, gives a worked way to think about the figure and ends with what you should be able to do.
+Esta aula desenvolve as rotações por meio de três ideias conectadas. Cada seção acrescenta uma camada, apresenta uma forma prática de pensar sobre a figura e termina com o que você deve ser capaz de fazer.
 
-## Turning About a Centre
+## Giro em Torno de um Centro
 
-Turning About a Centre is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Giro em Torno de um Centro é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer o padrão primeiro, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in turning about a centre.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados no giro em torno de um centro.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## Quarter and Half Turns
+## Giros de Um Quarto e de Meia Volta
 
-Quarter and Half Turns is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Giros de Um Quarto e de Meia Volta é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer o padrão primeiro, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in quarter and half turns.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados nos giros de um quarto e de meia volta.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.
 
-## Invariants
+## Invariantes
 
-Invariants is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Invariantes é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer o padrão primeiro, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in invariants.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados nos invariantes.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta com a geometria e com as outras seções.

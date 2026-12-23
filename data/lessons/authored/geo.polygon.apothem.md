@@ -1,21 +1,21 @@
-# Apothem and area
+# Apótema e área
 
-The apothem of a regular polygon is the perpendicular distance from its centre to a side. It turns the polygon into congruent isosceles triangles.
+O apótema de um polígono regular é a distância perpendicular do seu centro a um lado. Ele transforma o polígono em triângulos isósceles congruentes.
 
-## The apothem
+## O apótema
 
-A regular polygon with \(n\) sides and side length \(s\) has apothem \(a\). The radius, the apothem and half a side form a right triangle.
+Um polígono regular com \(n\) lados e comprimento de lado \(s\) tem apótema \(a\). O raio, o apótema e metade de um lado formam um triângulo retângulo.
 
-## The perimeter
+## O perímetro
 
-The perimeter is \(P=ns\), so the area \(\tfrac12 aP\) is the apothem times half the perimeter.
+O perímetro é \(P=ns\), então a área \(\tfrac12 aP\) é o apótema vezes metade do perímetro.
 
-## Worked count
+## Contagem resolvida
 
-For a square of side \(s\), the apothem is \(s/2\) and the area is \(s^2\), which the formula reproduces.
+Para um quadrado de lado \(s\), o apótema é \(s/2\) e a área é \(s^2\), o que a fórmula reproduz.
 
-To check your understanding, name the apothem, multiply sides by length and check the square.
+Para verificar seu entendimento, nomeie o apótema, multiplique os lados pelo comprimento e confira o quadrado.
 
-The apothem converts a regular polygon into triangles whose areas add up.
+O apótema converte um polígono regular em triângulos cujas áreas se somam.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

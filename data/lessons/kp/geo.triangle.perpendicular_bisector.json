@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Perpendicular Bisector",
-    "section": "The Perpendicular Bisector",
+    "label": "A Mediatriz",
+    "section": "A Mediatriz",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Coordinates",
-    "section": "Coordinates",
+    "label": "Coordenadas",
+    "section": "Coordenadas",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "The Circumcentre",
-    "section": "The Circumcentre",
+    "label": "O Circuncentro",
+    "section": "O Circuncentro",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as marcações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "label": "Introdução às potências",
-    "section": "Introduction to powers",
+    "section": "Introdução às potências",
     "subgoals": [
       "Identificar a base e o expoente",
       "Ler uma potência em voz alta",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Potências com expoentes reais",
-    "section": "Powers with real exponents",
+    "section": "Potências com expoentes reais",
     "subgoals": [
       "Calcular potências com expoentes inteiros",
       "Aplicar sinais à base",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Regras fundamentais das potências",
-    "section": "Fundamental rules of powers",
+    "section": "Regras fundamentais das potências",
     "subgoals": [
       "Multiplicar potências de mesma base",
       "Dividir potências de mesma base",

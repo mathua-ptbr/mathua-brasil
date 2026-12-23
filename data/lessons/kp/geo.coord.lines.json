@@ -1,29 +1,29 @@
 [
   {
-    "label": "What are lines",
-    "section": "What are lines",
+    "label": "O que são retas",
+    "section": "O que são retas",
     "subgoals": [
-      "Write the implicit form ax + by + c = 0",
-      "Fix a line through any two of its points",
-      "Test membership by substituting (x, y)"
+      "Escrever a forma implícita ax + by + c = 0",
+      "Determinar uma reta por quaisquer dois de seus pontos",
+      "Testar a pertinência substituindo (x, y)"
     ]
   },
   {
-    "label": "Parallel and perpendicular lines",
-    "section": "Parallel and perpendicular lines",
+    "label": "Retas paralelas e perpendiculares",
+    "section": "Retas paralelas e perpendiculares",
     "subgoals": [
-      "Match slopes m_r = m_s for parallels",
-      "Flip to m_r = -1/m_s for perpendiculars",
-      "Read x = k vertical and y = k horizontal directly"
+      "Igualar os coeficientes angulares m_r = m_s para paralelas",
+      "Inverter para m_r = -1/m_s para perpendiculares",
+      "Ler diretamente x = k vertical e y = k horizontal"
     ]
   },
   {
-    "label": "General equation of a line",
-    "section": "General equation of a line",
+    "label": "Equação geral da reta",
+    "section": "Equação geral de uma reta",
     "subgoals": [
-      "Expose slope m and intercept q in y = mx + q",
-      "Solve y = 0 for the x-intercept root",
-      "Test (2, 5) against y = 2x + 1 for membership"
+      "Explicitar o coeficiente angular m e o coeficiente linear q em y = mx + q",
+      "Resolver y = 0 para a raiz (interseção com o eixo x)",
+      "Testar (2, 5) em y = 2x + 1 para verificar a pertinência"
     ]
   }
 ]

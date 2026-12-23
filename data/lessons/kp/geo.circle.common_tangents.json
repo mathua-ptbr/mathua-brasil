@@ -1,29 +1,29 @@
 [
   {
-    "label": "External tangents",
-    "section": "External tangents",
+    "label": "Tangentes externas",
+    "section": "Tangentes externas",
     "subgoals": [
-      "Count the outside lines",
-      "Name the homothety centre",
-      "Check disjointness"
+      "Contar as retas externas",
+      "Nomear o centro de homotetia",
+      "Verificar a disjunção"
     ]
   },
   {
-    "label": "Internal tangents",
-    "section": "Internal tangents",
+    "label": "Tangentes internas",
+    "section": "Tangentes internas",
     "subgoals": [
-      "Compare distance and radii",
-      "Count the crossing lines",
-      "Handle tangency"
+      "Comparar a distância e os raios",
+      "Contar as retas que se cruzam",
+      "Tratar a tangência"
     ]
   },
   {
-    "label": "Counting the tangents",
-    "section": "Counting the tangents",
+    "label": "Contagem das tangentes",
+    "section": "Contando as tangentes",
     "subgoals": [
-      "Add both families",
-      "Classify the position",
-      "Check the total"
+      "Somar as duas famílias",
+      "Classificar a posição",
+      "Verificar o total"
     ]
   }
 ]

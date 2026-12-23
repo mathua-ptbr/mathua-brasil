@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sliding a Figure",
-    "section": "Sliding a Figure",
+    "label": "Deslizando uma figura",
+    "section": "Deslizando uma Figura",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Coordinates",
-    "section": "Coordinates",
+    "label": "Coordenadas",
+    "section": "Coordenadas",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Invariants",
-    "section": "Invariants",
+    "label": "Invariantes",
+    "section": "Invariantes",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e os rótulos.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

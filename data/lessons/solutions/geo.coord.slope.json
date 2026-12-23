@@ -1,15 +1,15 @@
 {
   "concept": "geo.coord.slope",
-  "setup": "You are finding the slope of the line through two given points.",
+  "setup": "Você está encontrando o coeficiente angular da reta que passa por dois pontos dados.",
   "steps": [
     {
       "fact": "rise",
-      "say": "Slope is rise over run: the change in y is \\([[rise]]\\) and the change in x is \\([[run]]\\). Subtract the coordinates in the same order both times, or the sign will flip."
+      "say": "O coeficiente angular é a variação em y dividida pela variação em x: a variação em y é \\([[rise]]\\) e a variação em x é \\([[run]]\\). Subtraia as coordenadas na mesma ordem nas duas vezes, ou o sinal vai se inverter."
     },
     {
       "fact": "slope",
-      "say": "Dividing gives the slope \\([[slope]]\\), which is the same between any two points on the line -- that sameness is what makes a line straight."
+      "say": "A divisão dá o coeficiente angular \\([[slope]]\\), que é o mesmo entre quaisquer dois pontos da reta -- essa constância é o que faz a reta ser reta."
     }
   ],
-  "answer": "So the slope is \\([[slope]]\\)."
+  "answer": "Portanto, o coeficiente angular é \\([[slope]]\\)."
 }

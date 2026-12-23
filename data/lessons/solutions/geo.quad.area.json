@@ -1,15 +1,15 @@
 {
   "concept": "geo.quad.area",
-  "setup": "This is a [[shape]] with base [[base]] and height [[height]].",
+  "setup": "Esta é uma figura [[shape]] com base [[base]] e altura [[height]].",
   "steps": [
     {
       "fact": "base",
-      "say": "For a [[shape]] the area is the same rectangle you'd get from base × height — a parallelogram's slanted side cuts off exactly what the missing corner adds back."
+      "say": "Para uma figura [[shape]], a área é a mesma do retângulo que você obteria com base × altura — o lado inclinado de um paralelogramo recorta exatamente o que o canto que falta acrescenta de volta."
     },
     {
       "fact": "area",
       "say": "[[base]] × [[height]] = [[area]]."
     }
   ],
-  "answer": "The area is [[area]] square units."
+  "answer": "A área é [[area]] unidades quadradas."
 }

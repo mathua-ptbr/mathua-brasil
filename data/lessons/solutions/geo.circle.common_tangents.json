@@ -1,15 +1,15 @@
 {
   "concept": "geo.circle.common_tangents",
-  "setup": "Two circles have radii [[r1]] and [[r2]] and centre distance [[d]].",
+  "setup": "Duas circunferências têm raios [[r1]] e [[r2]] e distância entre centros [[d]].",
   "steps": [
     {
       "fact": "sum",
-      "say": "The sum of the radii is [[r1]] + [[r2]] = [[sum]]."
+      "say": "A soma dos raios é [[r1]] + [[r2]] = [[sum]]."
     },
     {
       "fact": "internal",
-      "say": "The number of internal tangents depends on [[d]] against [[sum]]."
+      "say": "O número de tangentes internas depende de [[d]] em relação a [[sum]]."
     }
   ],
-  "answer": "There are [[tangents]] common tangents in total."
+  "answer": "Há [[tangents]] tangentes comuns no total."
 }

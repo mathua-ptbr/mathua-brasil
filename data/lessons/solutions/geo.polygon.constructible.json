@@ -1,15 +1,15 @@
 {
   "concept": "geo.polygon.constructible",
-  "setup": "A regular polygon has \\(n=[[n]]\\) sides. Enter 1 when it is constructible and 0 otherwise.",
+  "setup": "Um polígono regular tem \\(n=[[n]]\\) lados. Digite 1 quando for construtível e 0 caso contrário.",
   "steps": [
     {
       "fact": "n",
-      "say": "The side count is [[n]]."
+      "say": "O número de lados é [[n]]."
     },
     {
       "fact": "primes",
-      "say": "Up to [[primes]] Fermat primes are considered."
+      "say": "São considerados até [[primes]] primos de Fermat."
     }
   ],
-  "answer": "The side count decides constructibility."
+  "answer": "O número de lados decide a construtibilidade."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The theorem",
-    "section": "The theorem",
+    "label": "O teorema",
+    "section": "O teorema",
     "subgoals": [
-      "State the exterior angle theorem",
-      "Identify the remote interior angles",
-      "Use it instead of the third angle"
+      "Enunciar o teorema do ângulo externo",
+      "Identificar os ângulos internos não adjacentes",
+      "Usá-lo em vez do terceiro ângulo"
     ]
   },
   {
-    "label": "Why it is true",
-    "section": "Why it is true",
+    "label": "Por que é verdadeiro",
+    "section": "Por que é verdadeiro",
     "subgoals": [
-      "Use the angle sum",
-      "Use the straight angle",
-      "Equate the two expressions"
+      "Usar a soma dos ângulos",
+      "Usar o ângulo raso",
+      "Igualar as duas expressões"
     ]
   },
   {
-    "label": "Using it",
-    "section": "Using it",
+    "label": "Usando o teorema",
+    "section": "Como usá-lo",
     "subgoals": [
-      "Answer without the third angle",
-      "Bound each interior angle",
-      "Extend it to a polygon"
+      "Responder sem o terceiro ângulo",
+      "Limitar cada ângulo interno",
+      "Estendê-lo para um polígono"
     ]
   }
 ]

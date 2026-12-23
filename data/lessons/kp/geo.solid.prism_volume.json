@@ -1,29 +1,29 @@
 [
   {
-    "label": "Base area times height",
-    "section": "Base area times height",
+    "label": "Área da base vezes altura",
+    "section": "Área da base vezes altura",
     "subgoals": [
-      "State the formula",
-      "Compute a volume",
-      "Note that the base shape does not matter"
+      "Enunciar a fórmula",
+      "Calcular um volume",
+      "Observar que o formato da base não importa"
     ]
   },
   {
-    "label": "Any base shape",
-    "section": "Any base shape",
+    "label": "Qualquer formato de base",
+    "section": "Qualquer formato de base",
     "subgoals": [
-      "Work from the base area",
-      "Contrast it with a pyramid",
-      "See the average cross-section"
+      "Partir da área da base",
+      "Comparar com uma pirâmide",
+      "Ver a seção transversal média"
     ]
   },
   {
-    "label": "Composite solids",
-    "section": "Composite solids",
+    "label": "Sólidos compostos",
+    "section": "Sólidos compostos",
     "subgoals": [
-      "Split a solid at its join",
-      "Add two volumes",
-      "Subtract a hole"
+      "Dividir um sólido na sua junção",
+      "Somar dois volumes",
+      "Subtrair um vazio"
     ]
   }
 ]

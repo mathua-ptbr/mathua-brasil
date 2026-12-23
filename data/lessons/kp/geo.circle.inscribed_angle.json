@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inscribed-angle theorem",
-    "section": "The inscribed-angle theorem",
+    "label": "O teorema do ângulo inscrito",
+    "section": "O teorema do ângulo inscrito",
     "subgoals": [
-      "Define an inscribed angle",
-      "Halve the central angle",
-      "Compute an inscribed angle"
+      "Definir um ângulo inscrito",
+      "Dividir o ângulo central pela metade",
+      "Calcular um ângulo inscrito"
     ]
   },
   {
-    "label": "The semicircle case",
-    "section": "The semicircle case",
+    "label": "O caso da semicircunferência",
+    "section": "O caso da semicircunferência",
     "subgoals": [
-      "Apply the theorem to 180 degrees",
-      "Conclude the angle is a right angle",
-      "Use the converse to construct one"
+      "Aplicar o teorema a 180 graus",
+      "Concluir que o ângulo é reto",
+      "Usar a recíproca para construir um"
     ]
   },
   {
-    "label": "Angles on the same arc",
-    "section": "Angles on the same arc",
+    "label": "Ângulos no mesmo arco",
+    "section": "Ângulos no mesmo arco",
     "subgoals": [
-      "Show two angles on one arc are equal",
-      "Describe what a chord is seen at",
-      "Explain the cyclic quadrilateral sum"
+      "Mostrar que dois ângulos em um mesmo arco são iguais",
+      "Descrever sob qual ângulo uma corda é vista",
+      "Explicar a soma no quadrilátero cíclico"
     ]
   }
 ]

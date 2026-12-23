@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why Half?",
-    "section": "Why Half?",
+    "label": "Por que metade?",
+    "section": "Por que Metade?",
     "subgoals": [
-      "Cut a base-by-height rectangle on its diagonal",
-      "Halve bh for two congruent triangles",
-      "Pair any base only with its perpendicular height"
+      "Cortar um retângulo de base por altura na diagonal",
+      "Dividir bh por 2 para obter dois triângulos congruentes",
+      "Associar cada base apenas à sua altura perpendicular"
     ]
   },
   {
-    "label": "Units",
-    "section": "Units",
+    "label": "Unidades",
+    "section": "Unidades",
     "subgoals": [
-      "Multiply lengths to get square units",
-      "Convert inch sides into square inches",
-      "Ignore the extra side that lacks the height"
+      "Multiplicar comprimentos para obter unidades quadradas",
+      "Converter lados em centímetros em centímetros quadrados",
+      "Ignorar o lado extra que não corresponde à altura"
     ]
   },
   {
-    "label": "Drill: base 10 height 6, and base 8 height 3",
+    "label": "Prática: base 10 e altura 6, e base 8 e altura 3",
     "section": "",
     "subgoals": [
-      "Halve 10 times 6 for 30 square cm",
-      "Halve 8 times 3 for 12 with side 5 ignored",
-      "Check the height meets the base at a right angle"
+      "Dividir 10 vezes 6 por 2 para obter 30 centímetros quadrados",
+      "Dividir 8 vezes 3 por 2 para obter 12, ignorando o lado 5",
+      "Verificar se a altura encontra a base em um ângulo reto"
     ]
   }
 ]

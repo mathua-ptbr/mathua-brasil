@@ -1,21 +1,21 @@
-# The shoelace formula
+# A fórmula do cadarço
 
-The shoelace formula computes a polygon's area from its vertex coordinates by summing cross products around the boundary.
+A fórmula do cadarço calcula a área de um polígono a partir das coordenadas de seus vértices, somando produtos cruzados ao longo do contorno.
 
-## The formula
+## A fórmula
 
-Sum x_i y_{i+1}-x_{i+1} y_i around the vertices, then halve the absolute value.
+Some \(x_i y_{i+1}-x_{i+1} y_i\) ao longo dos vértices e, em seguida, divida por dois o valor absoluto.
 
-## Orientation
+## Orientação
 
-Reversing the vertex order changes the sign of the sum but not the area, so the absolute value removes the orientation.
+Inverter a ordem dos vértices muda o sinal da soma, mas não a área, de modo que o valor absoluto elimina a orientação.
 
-## Triangles
+## Triângulos
 
-For a triangle the shoelace sum is twice the area, which matches the determinant formula.
+Para um triângulo, a soma do cadarço é o dobro da área, o que coincide com a fórmula do determinante.
 
-To check your understanding, list the vertices in order, reverse the order and take three vertices.
+Para verificar seu entendimento, liste os vértices em ordem, inverta a ordem e tome três vértices.
 
-The formula works for any simple polygon whose vertices are listed in order.
+A fórmula funciona para qualquer polígono simples cujos vértices estejam listados em ordem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

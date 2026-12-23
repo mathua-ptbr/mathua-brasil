@@ -1,21 +1,21 @@
-# Regular tetrahedra
+# Tetraedros regulares
 
-A regular tetrahedron has four equilateral triangular faces. It is the simplest Platonic solid and the three-dimensional simplex.
+Um tetraedro regular tem quatro faces triangulares equiláteras. É o sólido de Platão mais simples e o simplex tridimensional.
 
-## Faces and vertices
+## Faces e vértices
 
-A tetrahedron has four faces, four vertices and six edges. Each vertex meets three faces.
+Um tetraedro tem quatro faces, quatro vértices e seis arestas. Cada vértice encontra três faces.
 
-## The height
+## A altura
 
-The height from a vertex meets the opposite face at its centroid. The volume is one third of the base area times the height.
+A altura a partir de um vértice encontra a face oposta em seu baricentro. O volume é um terço da área da base vezes a altura.
 
-## Symmetry
+## Simetria
 
-Every pair of vertices is joined by an edge, so the tetrahedron is a complete graph on four vertices. Its symmetry group permutes the four vertices.
+Todo par de vértices é unido por uma aresta, então o tetraedro é um grafo completo com quatro vértices. Seu grupo de simetria permuta os quatro vértices.
 
-To check your understanding, count the faces, find the base centroid and join every pair.
+Para verificar sua compreensão, conte as faces, encontre o baricentro da base e una todos os pares.
 
-Four triangles make the smallest Platonic solid.
+Quatro triângulos formam o menor sólido de Platão.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

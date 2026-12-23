@@ -1,23 +1,23 @@
-# The 30-60-90 triangle
+# O triângulo 30-60-90
 
-## The ratio
+## A razão
 
-A right triangle with a 30 degree angle has its shortest leg opposite that angle, and the ratio of the sides is fixed:
+Um triângulo retângulo com um ângulo de 30 graus tem seu cateto mais curto oposto a esse ângulo, e a razão entre os lados é fixa:
 
 \[
-\text{short leg} : \text{long leg} : \text{hypotenuse} = 1 : \sqrt{3} : 2.
+\text{cateto curto} : \text{cateto longo} : \text{hipotenusa} = 1 : \sqrt{3} : 2.
 \]
 
-So the hypotenuse is twice the shortest leg. A short leg of 7 gives a hypotenuse of 14 and a long leg of \(7\sqrt{3}\), which is irrational and rarely asked for in a whole-number problem.
+Assim, a hipotenusa é o dobro do cateto mais curto. Um cateto curto de 7 dá uma hipotenusa de 14 e um cateto longo de \(7\sqrt{3}\), que é irracional e raramente é pedido em um problema com números inteiros.
 
-## From the hypotenuse back
+## Da hipotenusa de volta
 
-The relation works in both directions: a hypotenuse of 18 has a shortest leg of 9. Dividing the hypotenuse by 2 is the shorter half of the ratio, and it is exact whenever the hypotenuse is even, which is why the values are chosen that way.
+A relação funciona nos dois sentidos: uma hipotenusa de 18 tem um cateto mais curto de 9. Dividir a hipotenusa por 2 é a metade menor da razão, e é exata sempre que a hipotenusa é par, e é por isso que os valores são escolhidos assim.
 
-The long leg is the one that introduces the square root, so problems that want a whole answer ask about the other two sides.
+O cateto longo é o que introduz a raiz quadrada, então problemas que querem uma resposta inteira perguntam sobre os outros dois lados.
 
-## Where the ratio comes from
+## De onde vem a razão
 
-Taking an equilateral triangle and dropping a perpendicular from one vertex cuts it into two congruent right triangles with angles of 30, 60 and 90 degrees. The perpendicular bisects the base, which gives the short leg as half a side, and the original side is the hypotenuse, which gives the 2 in the ratio; the square root of 3 comes from Pythagoras applied to those two.
+Tomando um triângulo equilátero e traçando uma perpendicular a partir de um vértice, ele é cortado em dois triângulos retângulos congruentes com ângulos de 30, 60 e 90 graus. A perpendicular divide a base ao meio, o que dá o cateto curto como metade de um lado, e o lado original é a hipotenusa, o que dá o 2 na razão; a raiz quadrada de 3 vem do teorema de Pitágoras aplicado a esses dois.
 
-The 45-45-90 triangle has a similar fixed ratio, \(1 : 1 : \sqrt{2}\), and both are worth recognising because they turn a trigonometric question into arithmetic.
+O triângulo 45-45-90 tem uma razão fixa semelhante, \(1 : 1 : \sqrt{2}\), e ambos valem a pena ser reconhecidos porque transformam uma questão de trigonometria em aritmética.

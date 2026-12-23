@@ -1,55 +1,54 @@
-> Hand-authored lesson for the Mathua project.
-# Area of a Circle
+# Área de um Círculo
 
-The area enclosed by a circle depends on just one measurement, the radius:
+A área delimitada por um círculo depende de apenas uma medida, o raio:
 
 \[A = \pi r^2\]
 
-where $r$ is the radius and $\pi \approx 3.14159$. Note the difference from circumference: area involves $r^2$ and comes out in square units, while circumference is linear.
+em que $r$ é o raio e $\pi \approx 3,14159$. Observe a diferença em relação ao comprimento da circunferência: a área envolve $r^2$ e resulta em unidades quadradas, enquanto o comprimento da circunferência é linear.
 
-## Where the Formula Comes From
+## De Onde Vem a Fórmula
 
-Slice a circle into many thin pie wedges, then rearrange them alternating up and down. The wedges fit into an almost-rectangle whose height is the radius $r$ and whose width is half the circumference, $\pi r$. Rectangle area gives:
+Corte um círculo em muitas fatias finas em forma de cunha e, em seguida, reorganize-as alternando para cima e para baixo. As fatias se encaixam em um quase-retângulo cuja altura é o raio $r$ e cuja largura é metade do comprimento da circunferência, $\pi r$. A área do retângulo fornece:
 
 \[A = (\pi r) \cdot r = \pi r^2\]
 
-The more slices, the closer the shape gets to a true rectangle.
+Quanto mais fatias, mais a forma se aproxima de um retângulo verdadeiro.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Find the area of a circle with radius 5 m. Give an exact answer and one rounded to the nearest tenth.
+Encontre a área de um círculo com raio 5 m. Dê uma resposta exata e uma arredondada para o décimo mais próximo.
 
-*Solution*
+*Solução*
 
-Exact: $A = \pi(5)^2 = 25\pi\text{ m}^2$
+Exata: $A = \pi(5)^2 = 25\pi\text{ m}^2$
 
-Rounded:
+Arredondada:
 
-\[25\pi \approx 25(3.14159) = 78.5398 \approx 78.5\]
+\[25\pi \approx 25(3,14159) = 78,5398 \approx 78,5\]
 
-**Example**
+**Exemplo**
 
-A circle has diameter 12 cm. Find its area.
+Um círculo tem diâmetro 12 cm. Encontre sua área.
 
-*Solution*
+*Solução*
 
-First find the radius: $r = \frac{12}{2} = 6$ cm.
+Primeiro encontre o raio: $r = \frac{12}{2} = 6$ cm.
 
-\[A = \pi(6)^2 = 36\pi \approx 113.1\text{ cm}^2\]
+\[A = \pi(6)^2 = 36\pi \approx 113,1\text{ cm}^2\]
 
-Watch for this two-step pattern: when a problem gives a diameter, halve it before squaring.
+Fique atento a este padrão de duas etapas: quando um problema fornece o diâmetro, divida-o pela metade antes de elevar ao quadrado.
 
-## Area vs. Circumference
+## Área vs. Comprimento da Circunferência
 
-| | Circumference | Area |
+| | Comprimento da circunferência | Área |
 | --- | --- | --- |
-| Formula | $C = 2\pi r$ | $A = \pi r^2$ |
-| Units | plain length | square units |
+| Fórmula | $C = 2\pi r$ | $A = \pi r^2$ |
+| Unidades | comprimento simples | unidades quadradas |
 
-## Summary
+## Resumo
 
-- Circle area: $A = \pi r^2$.
-- Convert diameter to radius ($r = \frac{d}{2}$) before using the formula.
-- Area answers come in square units.
+- Área do círculo: $A = \pi r^2$.
+- Converta o diâmetro em raio ($r = \frac{d}{2}$) antes de usar a fórmula.
+- As respostas de área vêm em unidades quadradas.

@@ -1,54 +1,53 @@
-> Hand-authored lesson for the Mathua project.
-# Area of Rectangles and Parallelograms
+# Área de Retângulos e Paralelogramos
 
-Both the rectangle and the parallelogram measure area as "base times height", a fact that comes from counting unit squares.
+Tanto o retângulo quanto o paralelogramo medem a área como "base vezes altura", um fato que vem da contagem de quadrados unitários.
 
-## Rectangle
+## Retângulo
 
-A rectangle with length $l$ and width $w$ is covered by $l$ rows of $w$ squares, so:
+Um retângulo com comprimento $l$ e largura $w$ é coberto por $l$ linhas de $w$ quadrados, então:
 
 \[A = l \cdot w\]
 
-For a square (where $l = w = s$), this becomes $A = s^2$.
+Para um quadrado (onde $l = w = s$), isso se torna $A = s^2$.
 
-## Parallelogram
+## Paralelogramo
 
-A parallelogram has a base $b$ and a height $h$, the perpendicular distance between the base and its opposite side. Slice off the triangular piece at one end and slide it to the other: the parallelogram becomes a rectangle with the same base and height.
+Um paralelogramo tem uma base $b$ e uma altura $h$, a distância perpendicular entre a base e seu lado oposto. Corte a peça triangular em uma extremidade e deslize-a para a outra: o paralelogramo se transforma em um retângulo com a mesma base e altura.
 
 \[A = b \cdot h\]
 
-The height must be measured perpendicular to the base, not along the slanted side.
+A altura deve ser medida perpendicularmente à base, não ao longo do lado inclinado.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Find the area of a rectangle measuring 8 m by 5 m.
+Encontre a área de um retângulo medindo 8 m por 5 m.
 
-*Solution*
+*Solução*
 
 \[A = 8 \cdot 5 = 40\]
 
-The area is $40\text{ m}^2$.
+A área é $40\text{ m}^2$.
 
-**Example**
+**Exemplo**
 
-A parallelogram has base 7 cm, slanted side 5 cm, and height 4 cm. Find its area.
+Um paralelogramo tem base 7 cm, lado inclinado 5 cm e altura 4 cm. Encontre sua área.
 
-*Solution*
+*Solução*
 
-Use the perpendicular height, not the slanted side:
+Use a altura perpendicular, não o lado inclinado:
 
 \[A = 7 \cdot 4 = 28\]
 
-The area is $28\text{ cm}^2$. (The side length 5 is not needed.)
+A área é $28\text{ cm}^2$. (O comprimento do lado 5 não é necessário.)
 
-## Units
+## Unidades
 
-Lengths multiply to make square units: two lengths in inches give an area in $\text{in}^2$.
+Comprimentos se multiplicam para formar unidades quadradas: dois comprimentos em centímetros dão uma área em $\text{cm}^2$.
 
-## Summary
+## Resumo
 
-- Rectangle: $A = lw$; square: $A = s^2$.
-- Parallelogram: $A = bh$, with $h$ perpendicular to the base.
-- Area is always expressed in square units.
+- Retângulo: $A = lw$; quadrado: $A = s^2$.
+- Paralelogramo: $A = bh$, com $h$ perpendicular à base.
+- A área é sempre expressa em unidades quadradas.

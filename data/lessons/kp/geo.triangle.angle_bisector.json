@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bisecting an Angle",
-    "section": "Bisecting an Angle",
+    "label": "Bissetriz de um ângulo",
+    "section": "Bissetriz de um ângulo",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "The Side Ratio",
-    "section": "The Side Ratio",
+    "label": "A razão entre os lados",
+    "section": "A razão entre os lados",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Solving Problems",
-    "section": "Solving Problems",
+    "label": "Resolução de problemas",
+    "section": "Resolução de problemas",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

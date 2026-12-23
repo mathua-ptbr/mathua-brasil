@@ -1,15 +1,15 @@
 {
   "concept": "geo.polygon.interior_angles",
-  "setup": "You are summing the interior angles of a polygon with \\([[sides]]\\) sides.",
+  "setup": "Você está somando os ângulos internos de um polígono com \\([[sides]]\\) lados.",
   "steps": [
     {
       "fact": "sides",
-      "say": "Drawing the diagonals from one vertex cuts the polygon into \\([[sides]] - 2\\) triangles, and together they account for every interior angle exactly once."
+      "say": "Traçando as diagonais a partir de um vértice, o polígono fica dividido em \\([[sides]] - 2\\) triângulos, e juntos eles contam cada ângulo interno exatamente uma vez."
     },
     {
       "fact": "sum",
-      "say": "Each triangle contributes 180 degrees, so the sum is \\(180 \\times ([[sides]] - 2)\\), which is a single multiplication once the triangle count is known."
+      "say": "Cada triângulo contribui com 180 graus, então a soma é \\(180 \\times ([[sides]] - 2)\\), que é uma única multiplicação depois que a quantidade de triângulos é conhecida."
     }
   ],
-  "answer": "So the interior angles of the polygon sum to \\([[sum]]\\) degrees."
+  "answer": "Portanto, os ângulos internos do polígono somam \\([[sum]]\\) graus."
 }

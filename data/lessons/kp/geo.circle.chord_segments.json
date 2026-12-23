@@ -1,29 +1,29 @@
 [
   {
-    "label": "Intersecting Chords",
-    "section": "Intersecting Chords",
+    "label": "Cordas que se intersectam",
+    "section": "Cordas que se intersectam",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Solving for a Segment",
-    "section": "Solving for a Segment",
+    "label": "Determinar um segmento",
+    "section": "Resolver um segmento",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Special Cases",
-    "section": "Special Cases",
+    "label": "Casos especiais",
+    "section": "Casos especiais",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

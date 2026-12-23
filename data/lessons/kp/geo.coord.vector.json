@@ -1,29 +1,29 @@
 [
   {
-    "label": "Components",
-    "section": "Components",
+    "label": "Componentes",
+    "section": "Componentes",
     "subgoals": [
-      "Subtract the coordinates",
-      "Square both components",
-      "Add the squares"
+      "Subtraia as coordenadas",
+      "Eleve ao quadrado ambas as componentes",
+      "Some os quadrados"
     ]
   },
   {
-    "label": "Addition",
-    "section": "Addition",
+    "label": "Adição",
+    "section": "Adição",
     "subgoals": [
-      "Add the x components",
-      "Add the y components",
-      "Read the resultant"
+      "Some as componentes x",
+      "Some as componentes y",
+      "Leia o vetor resultante"
     ]
   },
   {
-    "label": "Scaling",
-    "section": "Scaling",
+    "label": "Escalonamento",
+    "section": "Escalonamento",
     "subgoals": [
-      "Multiply both components",
-      "Scale the length",
-      "Keep the direction"
+      "Multiplique ambas as componentes",
+      "Escale o comprimento",
+      "Mantenha a direção"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Arcs and sectors
+# Arcos e setores
 
-An arc is a fraction of the circumference and a sector is the same fraction of the disc. The fraction is the central angle over a full turn.
+Um arco é uma fração do comprimento da circunferência e um setor é a mesma fração do disco. A fração é o ângulo central sobre uma volta completa.
 
-## The arc length
+## O comprimento do arco
 
-A central angle of theta degrees cuts an arc of length theta over 360 times the circumference. With radius r the arc length is theta pi r over 180.
+Um ângulo central de theta graus determina um arco de comprimento theta sobre 360 vezes o comprimento da circunferência. Com raio r, o comprimento do arco é theta pi r sobre 180.
 
-## The sector area
+## A área do setor
 
-The sector bounded by the same angle has area theta over 360 times pi r squared. The angle fraction applies to the whole disc.
+O setor delimitado pelo mesmo ângulo tem área theta sobre 360 vezes pi r ao quadrado. A fração do ângulo se aplica ao disco inteiro.
 
-## Choosing the fraction
+## Escolhendo a fração
 
-The same fraction scales length and area, so an angle of 90 degrees gives a quarter of the circumference and a quarter of the disc.
+A mesma fração escala comprimento e área, então um ângulo de 90 graus dá um quarto do comprimento da circunferência e um quarto do disco.
 
-To check your understanding, form the angle fraction, square the radius and compare two angles.
+Para verificar seu entendimento, forme a fração do ângulo, eleve o raio ao quadrado e compare dois ângulos.
 
-An arc and its sector share one angle fraction.
+Um arco e seu setor compartilham uma mesma fração do ângulo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

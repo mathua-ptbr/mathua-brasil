@@ -1,49 +1,49 @@
-> Hand-authored lesson for the Mathua project.
-# Perimeter of Polygons
+> Aula escrita à mão para o projeto Mathua.
+# Perímetro de Polígonos
 
-The **perimeter** of a polygon is the distance around its outside edge. "Perimeter" literally means "measure around." To find it, add the lengths of all the sides.
+O **perímetro** de um polígono é a distância ao redor de sua borda externa. "Perímetro" significa literalmente "medida ao redor". Para encontrá-lo, some os comprimentos de todos os lados.
 
 \[P = a + b + c + \cdots\]
 
-## Perimeter Formulas
+## Fórmulas de Perímetro
 
-For special polygons the addition can be shortened with multiplication:
+Para polígonos especiais, a adição pode ser abreviada com multiplicação:
 
-- Triangle: $P = a + b + c$
-- Rectangle: $P = 2l + 2w$ (two lengths and two widths)
-- Square: $P = 4s$
-- Regular polygon ($n$ equal sides): $P = n \cdot s$
+- Triângulo: $P = a + b + c$
+- Retângulo: $P = 2l + 2w$ (dois comprimentos e duas larguras)
+- Quadrado: $P = 4s$
+- Polígono regular ($n$ lados iguais): $P = n \cdot s$
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Find the perimeter of a rectangle with length 6 cm and width 4 cm.
+Encontre o perímetro de um retângulo com comprimento 6 cm e largura 4 cm.
 
-*Solution*
+*Solução*
 
 \[P = 2(6) + 2(4) = 12 + 8 = 20\]
 
-The perimeter is 20 cm.
+O perímetro é 20 cm.
 
-**Example**
+**Exemplo**
 
-A regular pentagon has sides of length 7 m. Find its perimeter.
+Um pentágono regular tem lados de comprimento 7 m. Encontre seu perímetro.
 
-*Solution*
+*Solução*
 
-A pentagon has 5 equal sides:
+Um pentágono tem 5 lados iguais:
 
 \[P = 5(7) = 35\]
 
-The perimeter is 35 m.
+O perímetro é 35 m.
 
-## Units
+## Unidades
 
-Perimeter is a length, so it is measured in plain units: cm, m, inches, never square units.
+O perímetro é um comprimento, então é medido em unidades simples: mm, cm, m, nunca unidades quadradas.
 
-## Summary
+## Resumo
 
-- Perimeter = add up all the side lengths.
-- Shortcuts: rectangle $2l + 2w$, square $4s$, regular polygon $n \cdot s$.
-- Perimeter units are the same units as the sides (not squared).
+- Perímetro = some todos os comprimentos dos lados.
+- Atalhos: retângulo $2l + 2w$, quadrado $4s$, polígono regular $n \cdot s$.
+- As unidades do perímetro são as mesmas unidades dos lados (não ao quadrado).

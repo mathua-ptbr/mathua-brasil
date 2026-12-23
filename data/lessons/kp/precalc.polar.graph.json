@@ -1,7 +1,7 @@
 [
   {
     "label": "Radial–angular description of a point",
-    "section": "Radial–angular description of a point",
+    "section": "Descrição radial–angular de um ponto",
     "subgoals": [
       "Mark the pole O and the polar axis on the plane",
       "Plot (rho,theta) by walking rho out along angle theta",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Determining the angle \\\\(\\theta\\\\)",
-    "section": "Determining the angle \\\\(\\theta\\\\)",
+    "section": "Determinação do ângulo \\(\\theta\\)",
     "subgoals": [
       "Resolve tan(theta) = y/x into the correct quadrant",
       "Read theta off the plotted point's quadrant",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Non-uniqueness of polar representation",
-    "section": "Non-uniqueness of polar representation",
+    "section": "Não unicidade da representação polar",
     "subgoals": [
       "Land on the same plotted dot via (rho,theta+2*pi*k)",
       "Land on it via (-rho,theta+pi)",

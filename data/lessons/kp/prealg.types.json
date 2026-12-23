@@ -1,7 +1,7 @@
 [
   {
     "label": "Números naturais",
-    "section": "Natural numbers",
+    "section": "Números naturais",
     "subgoals": [
       "Identificar os números de contagem",
       "Reconhecer onde eles se situam na hierarquia",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Números inteiros",
-    "section": "Integer numbers",
+    "section": "Números inteiros",
     "subgoals": [
       "Incluir o zero e os negativos",
       "Localizar os números inteiros na reta numérica",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Números racionais",
-    "section": "Rational numbers",
+    "section": "Números racionais",
     "subgoals": [
       "Escrever um racional como razão de inteiros",
       "Reconhecer dízimas periódicas como racionais",

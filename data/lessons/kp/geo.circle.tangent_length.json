@@ -1,29 +1,29 @@
 [
   {
-    "label": "The tangent is perpendicular to the radius",
-    "section": "The tangent is perpendicular to the radius",
+    "label": "A reta tangente é perpendicular ao raio",
+    "section": "A reta tangente é perpendicular ao raio",
     "subgoals": [
-      "State the right angle",
-      "See why an inside point cannot work",
-      "Recognise the one-point contact"
+      "Enunciar o ângulo reto",
+      "Ver por que um ponto interno não funciona",
+      "Reconhecer o contato em um único ponto"
     ]
   },
   {
-    "label": "Using the right triangle",
-    "section": "Using the right triangle",
+    "label": "Usando o triângulo retângulo",
+    "section": "Usando o triângulo retângulo",
     "subgoals": [
-      "Name the triangle's sides",
-      "Apply Pythagoras",
-      "Answer the converse question"
+      "Nomear os lados do triângulo",
+      "Aplicar o teorema de Pitágoras",
+      "Responder à questão inversa"
     ]
   },
   {
-    "label": "Two tangents from one point",
-    "section": "Two tangents from one point",
+    "label": "Duas tangentes a partir de um ponto",
+    "section": "Duas tangentes a partir de um ponto",
     "subgoals": [
-      "Show the two segments are equal",
-      "Justify it by congruence",
-      "Use the symmetry to measure"
+      "Mostrar que os dois segmentos são iguais",
+      "Justificar por congruência",
+      "Usar a simetria para medir"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Three-dimensional coordinates
+# Coordenadas tridimensionais
 
-A point in space needs three coordinates. Distance extends the plane formula by adding the squared z difference.
+Um ponto no espaço precisa de três coordenadas. A distância amplia a fórmula do plano acrescentando a diferença dos z ao quadrado.
 
-## Coordinates
+## Coordenadas
 
-A spatial point is an ordered triple, and each coordinate measures displacement along one axis.
+Um ponto espacial é um terno ordenado, e cada coordenada mede o deslocamento ao longo de um eixo.
 
-## Distance
+## Distância
 
-The distance between two points squares the difference in each coordinate, adds the three squares and takes the square root.
+A distância entre dois pontos eleva ao quadrado a diferença em cada coordenada, soma os três quadrados e extrai a raiz quadrada.
 
-## Midpoints
+## Pontos médios
 
-The midpoint averages each coordinate separately, exactly as in the plane.
+O ponto médio calcula a média de cada coordenada separadamente, exatamente como no plano.
 
-To check your understanding, read three coordinates, subtract coordinates and average x.
+Para verificar seu entendimento, leia três coordenadas, subtraia as coordenadas e calcule a média de x.
 
-One extra coordinate adds one squared term to every distance.
+Uma coordenada extra acrescenta um termo ao quadrado em toda distância.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

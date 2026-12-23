@@ -1,29 +1,29 @@
 [
   {
-    "label": "Base and height",
-    "section": "Base and height",
+    "label": "Base e altura",
+    "section": "Base e altura",
     "subgoals": [
-      "Identify the base",
-      "Measure perpendicular height",
-      "Multiply"
+      "Identificar a base",
+      "Medir a altura perpendicular",
+      "Multiplicar"
     ]
   },
   {
     "label": "Cavalieri",
     "section": "Cavalieri",
     "subgoals": [
-      "Compare slices",
-      "Shear the prism",
-      "Keep the volume"
+      "Comparar as fatias",
+      "Cisalhar o prisma",
+      "Manter o volume"
     ]
   },
   {
-    "label": "Surface area",
-    "section": "Surface area",
+    "label": "Área da superfície",
+    "section": "Área da superfície",
     "subgoals": [
-      "Find parallelogram faces",
-      "Add the bases",
-      "Compare with a right prism"
+      "Encontrar as faces em forma de paralelogramo",
+      "Somar as bases",
+      "Comparar com um prisma reto"
     ]
   }
 ]

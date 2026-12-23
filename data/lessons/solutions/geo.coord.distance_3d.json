@@ -1,15 +1,15 @@
 {
   "concept": "geo.coord.distance_3d",
-  "setup": "The two points are the origin and a point in space whose coordinates are given.",
+  "setup": "Os dois pontos são a origem e um ponto no espaço cujas coordenadas são dadas.",
   "steps": [
     {
       "fact": "distance",
-      "say": "The distance formula in space adds the third squared difference to the two in the plane, because the answer is Pythagoras applied twice: first within a face of the box, then across it."
+      "say": "A fórmula da distância no espaço acrescenta a terceira diferença ao quadrado às duas do plano, porque a resposta é Pitágoras aplicado duas vezes: primeiro dentro de uma face do bloco, depois através dele."
     },
     {
       "fact": "distance",
-      "say": "The three differences here form a Pythagorean quadruple, so the square root is exact and the distance is \\([[distance]]\\). When it is not, the answer is left as a square root rather than rounded."
+      "say": "As três diferenças aqui formam um quádruplo pitagórico, então a raiz quadrada é exata e a distância é \\([[distance]]\\). Quando não for, a resposta é deixada como raiz quadrada em vez de arredondada."
     }
   ],
-  "answer": "So the distance is \\([[distance]]\\) units."
+  "answer": "Portanto, a distância é \\([[distance]]\\) unidades."
 }

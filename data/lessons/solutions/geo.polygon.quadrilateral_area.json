@@ -1,15 +1,15 @@
 {
   "concept": "geo.polygon.quadrilateral_area",
-  "setup": "A rectangle has sides \\(a=[[a]]\\) and \\(b=[[b]]\\).",
+  "setup": "Um retângulo tem lados \\(a=[[a]]\\) e \\(b=[[b]]\\).",
   "steps": [
     {
       "fact": "a",
-      "say": "The first side is [[a]]."
+      "say": "O primeiro lado mede [[a]]."
     },
     {
       "fact": "b",
-      "say": "The second side is [[b]]."
+      "say": "O segundo lado mede [[b]]."
     }
   ],
-  "answer": "Multiply the sides for the area."
+  "answer": "Multiplique os lados para obter a área."
 }

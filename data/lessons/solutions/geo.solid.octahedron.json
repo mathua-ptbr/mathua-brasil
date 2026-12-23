@@ -1,11 +1,11 @@
 {
   "concept": "geo.solid.octahedron",
-  "setup": "A regular octahedron has [[v]] vertices.",
+  "setup": "Um octaedro regular tem [[v]] vértices.",
   "steps": [
     {
       "fact": "e",
-      "say": "By Euler's formula the edge count is [[e]]."
+      "say": "Pela fórmula de Euler, o número de arestas é [[e]]."
     }
   ],
-  "answer": "It has [[e]] edges."
+  "answer": "Ele tem [[e]] arestas."
 }

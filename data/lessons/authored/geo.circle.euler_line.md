@@ -1,21 +1,21 @@
-# Euler line
+# Reta de Euler
 
-The centroid, circumcentre and orthocentre of a triangle are collinear. The centroid divides the segment from the orthocentre to the circumcentre in the ratio two to one.
+O baricentro, o circuncentro e o ortocentro de um triângulo são colineares. O baricentro divide o segmento do ortocentro ao circuncentro na razão de dois para um.
 
-## Three centres
+## Três centros
 
-The centroid, the circumcentre and the orthocentre lie on one line, called the Euler line. An equilateral triangle collapses all three to one point.
+O baricentro, o circuncentro e o ortocentro estão sobre uma mesma reta, chamada reta de Euler. Em um triângulo equilátero, os três coincidem em um único ponto.
 
-## The ratio
+## A razão
 
-The centroid is twice as far from the orthocentre as from the circumcentre. Equivalently it divides the segment in the ratio two to one.
+O baricentro está duas vezes mais distante do ortocentro do que do circuncentro. De modo equivalente, ele divide o segmento na razão de dois para um.
 
-## Special triangles
+## Triângulos especiais
 
-In an isosceles triangle the Euler line is the axis of symmetry. In a right triangle the orthocentre is the right-angle vertex.
+Em um triângulo isósceles, a reta de Euler é o eixo de simetria. Em um triângulo retângulo, o ortocentro é o vértice do ângulo reto.
 
-To check your understanding, name the centres, measure from the centroid and use symmetry.
+Para verificar sua compreensão, nomeie os centros, meça a partir do baricentro e use a simetria.
 
-Three classical centres always share a line.
+Três centros clássicos sempre compartilham uma mesma reta.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

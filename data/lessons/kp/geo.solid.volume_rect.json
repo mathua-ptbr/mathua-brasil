@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why Multiply?",
-    "section": "Why Multiply?",
+    "label": "Por que multiplicar?",
+    "section": "Por que Multiplicar?",
     "subgoals": [
-      "Tile the bottom layer as 5 times 4 cubes",
-      "Stack 3 layers for 5 times 4 times 3",
-      "Report the 60 in cubic inches"
+      "Preencher a camada de baixo com 5 vezes 4 cubos",
+      "Empilhar 3 camadas para 5 vezes 4 vezes 3",
+      "Indicar o 60 em centímetros cúbicos"
     ]
   },
   {
-    "label": "The Base-Times-Height View",
-    "section": "The Base-Times-Height View",
+    "label": "A visão de área da base vezes altura",
+    "section": "A Visão de Área da Base Vezes Altura",
     "subgoals": [
-      "Fold length times width into base area B",
-      "Multiply B by height for V equals Bh",
-      "Carry the Bh view forward to cylinders"
+      "Juntar comprimento vezes largura na área da base B",
+      "Multiplicar B pela altura para V igual a Bh",
+      "Levar a visão Bh adiante para cilindros"
     ]
   },
   {
-    "label": "Drill: 5-by-4-by-3 box and the 2-ft base tower",
+    "label": "Prática: caixa de 5 por 4 por 3 e a torre de base 2 cm",
     "section": "",
     "subgoals": [
-      "Multiply 5, 4, 3 for 60 cubic cm",
-      "Square the 2-ft base to 4 square ft",
-      "Raise 4 by 5 for 20 cubic ft"
+      "Multiplicar 5, 4, 3 para 60 centímetros cúbicos",
+      "Elevar ao quadrado a base de 2 cm para 4 centímetros quadrados",
+      "Elevar 4 por 5 para 20 centímetros cúbicos"
     ]
   }
 ]

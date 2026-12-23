@@ -1,29 +1,29 @@
 [
   {
-    "label": "Altitude from area",
-    "section": "Altitude from area",
+    "label": "Altura a partir da área",
+    "section": "Altitude a partir da área",
     "subgoals": [
-      "State the area formula A = bh/2.",
-      "Rearrange it to h = 2A/b.",
-      "Substitute the area and base to find the altitude."
+      "Enunciar a fórmula da área A = bh/2.",
+      "Reorganizá-la para h = 2A/b.",
+      "Substituir a área e a base para encontrar a altura."
     ]
   },
   {
-    "label": "Area from an altitude",
-    "section": "Area from an altitude",
+    "label": "Área a partir de uma altura",
+    "section": "Área a partir de uma altura",
     "subgoals": [
-      "Multiply the base by the altitude.",
-      "Divide the product by 2.",
-      "Report the area in square units."
+      "Multiplicar a base pela altura.",
+      "Dividir o produto por 2.",
+      "Indicar a área em unidades quadradas."
     ]
   },
   {
-    "label": "Altitudes outside the triangle",
-    "section": "Altitudes outside the triangle",
+    "label": "Alturas fora do triângulo",
+    "section": "Altitudes fora do triângulo",
     "subgoals": [
-      "Identify an obtuse triangle and the altitude that falls outside.",
-      "Add the overhang to the base length.",
-      "Sketch the extension to avoid treating an outside segment as inside."
+      "Identificar um triângulo obtusângulo e a altura que cai fora dele.",
+      "Somar o prolongamento ao comprimento da base.",
+      "Esboçar a extensão para evitar tratar um segmento externo como interno."
     ]
   }
 ]

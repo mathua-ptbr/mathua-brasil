@@ -1,19 +1,19 @@
-# The tangent and a chord
+# A reta tangente e uma corda
 
-## The tangent-chord angle
+## O ângulo entre a reta tangente e a corda
 
-An angle formed by a tangent and a chord drawn from the point of contact is half the arc the chord cuts off. An intercepted arc of 100 degrees gives an angle of 50.
+Um ângulo formado por uma reta tangente e uma corda traçada a partir do ponto de contato é metade do arco que a corda determina. Um arco interceptado de 100 graus dá um ângulo de 50.
 
-The angle is measured at the point of contact and opens into the circle, and the arc it looks at is the one on the far side of the chord.
+O ângulo é medido no ponto de contato e abre-se para dentro do círculo, e o arco que ele observa é o que está do lado oposto da corda.
 
-## Half the intercepted arc
+## Metade do arco interceptado
 
-The result looks like the inscribed-angle theorem, and it is: the tangent can be viewed as the limit of a chord whose far endpoint slides around the circle, and in the limit the inscribed angle becomes the tangent-chord angle while the arc stays the same.
+O resultado se parece com o teorema do ângulo inscrito, e de fato é: a reta tangente pode ser vista como o limite de uma corda cujo extremo oposto desliza ao redor do círculo, e no limite o ângulo inscrito se torna o ângulo entre a reta tangente e a corda, enquanto o arco permanece o mesmo.
 
-That limiting argument is why the factor of one half survives, and why the two theorems are usually taught together.
+Esse argumento de limite é a razão pela qual o fator de um meio sobrevive, e pela qual os dois teoremas costumam ser ensinados juntos.
 
-## The same halving as before
+## A mesma divisão pela metade de antes
 
-Every angle in the circle theorems is half of an arc, and the variety comes from where the vertex sits. On the circle gives an inscribed angle, at the centre gives a central angle of the full arc, and on a tangent gives this one.
+Todo ângulo nos teoremas do círculo é metade de um arco, e a variedade vem de onde o vértice se encontra. Sobre o círculo dá um ângulo inscrito, no centro dá um ângulo central igual ao arco completo, e sobre uma reta tangente dá este.
 
-Choosing the right one is a matter of locating the vertex, so it is worth naming where each angle's vertex is before computing anything.
+Escolher o correto é uma questão de localizar o vértice, então vale a pena nomear onde está o vértice de cada ângulo antes de calcular qualquer coisa.

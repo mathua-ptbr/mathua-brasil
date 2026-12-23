@@ -1,19 +1,19 @@
-# Isosceles triangles
+# Triângulos isósceles
 
-## The equal sides and angles
+## Os lados e ângulos iguais
 
-An isosceles triangle has two sides of equal length, and the angles opposite those sides are equal. The third angle, between the equal sides, is the vertex angle, and the two equal ones are the base angles.
+Um triângulo isósceles tem dois lados de comprimentos iguais, e os ângulos opostos a esses lados são iguais. O terceiro ângulo, entre os lados iguais, é o ângulo do vértice, e os dois iguais são os ângulos da base.
 
-So knowing one angle determines the others: a vertex angle of 40 leaves 70 for each base angle, and a base angle of 50 leaves 80 for the vertex.
+Assim, conhecer um ângulo determina os outros: um ângulo do vértice de 40 deixa 70 para cada ângulo da base, e um ângulo da base de 50 deixa 80 para o vértice.
 
-## The symmetry
+## A simetria
 
-The line from the vertex angle to the midpoint of the base is an axis of symmetry: it bisects the vertex angle, meets the base at a right angle, and is the perpendicular bisector of the base. Folding the triangle along it maps one half onto the other.
+A reta que vai do ângulo do vértice até o ponto médio da base é um eixo de simetria: ela bissecta o ângulo do vértice, encontra a base formando um ângulo reto e é a mediatriz da base. Dobrar o triângulo ao longo dela faz uma metade coincidir com a outra.
 
-That axis is the reason the base angles are equal in the first place, and it is a line worth drawing in any isosceles problem.
+Esse eixo é a razão pela qual os ângulos da base são iguais, e é uma reta que vale a pena traçar em qualquer problema de triângulo isósceles.
 
-## Working backwards
+## Trabalhando de trás para frente
 
-If two angles of a triangle are equal then the opposite sides are equal, so the triangle is isosceles. The converse turns an angle observation into a length result, which is often easier than measuring.
+Se dois ângulos de um triângulo são iguais, então os lados opostos são iguais, logo o triângulo é isósceles. A recíproca transforma uma observação sobre ângulos em um resultado sobre comprimentos, o que muitas vezes é mais fácil do que medir.
 
-Together the two directions mean "isosceles" can be recognised from either the sides or the angles, and the equilibrium of the two is what makes the triangle the standard example of a symmetry argument.
+Juntas, as duas direções significam que "isósceles" pode ser reconhecido tanto pelos lados quanto pelos ângulos, e o equilíbrio entre os dois é o que faz desse triângulo o exemplo padrão de um argumento de simetria.

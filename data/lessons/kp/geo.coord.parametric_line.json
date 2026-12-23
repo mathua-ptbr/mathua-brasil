@@ -1,29 +1,29 @@
 [
   {
-    "label": "The form",
-    "section": "The form",
+    "label": "A forma",
+    "section": "A forma",
     "subgoals": [
-      "Read the base point",
-      "Read the direction",
-      "Trace the parameter"
+      "Ler o ponto base",
+      "Ler a direção",
+      "Traçar o parâmetro"
     ]
   },
   {
-    "label": "One parameter",
-    "section": "One parameter",
+    "label": "Um parâmetro",
+    "section": "Um parâmetro",
     "subgoals": [
-      "Count the parameters",
-      "Compare with a plane",
-      "Fix the dimension"
+      "Contar os parâmetros",
+      "Comparar com um plano",
+      "Fixar a dimensão"
     ]
   },
   {
-    "label": "Coordinates",
-    "section": "Coordinates",
+    "label": "Coordenadas",
+    "section": "Coordenadas",
     "subgoals": [
-      "Write x in t",
-      "Write y in t",
-      "Eliminate t"
+      "Escrever x em t",
+      "Escrever y em t",
+      "Eliminar t"
     ]
   }
 ]

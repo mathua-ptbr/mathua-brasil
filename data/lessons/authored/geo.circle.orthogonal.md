@@ -1,21 +1,21 @@
-# Orthogonal circles
+# Círculos ortogonais
 
-Two circles meet orthogonally when their tangents at an intersection point are perpendicular. The condition is a relation among the two radii and the centre distance.
+Dois círculos se encontram ortogonalmente quando suas retas tangentes em um ponto de interseção são perpendiculares. A condição é uma relação entre os dois raios e a distância entre os centros.
 
-## The right angle
+## O ângulo reto
 
-At an intersection point the two radii point along the two tangent directions. Perpendicular tangents mean perpendicular radii.
+Em um ponto de interseção, os dois raios apontam ao longo das duas direções tangentes. Retas tangentes perpendiculares significam raios perpendiculares.
 
-## The squared condition
+## A condição ao quadrado
 
-The triangle formed by the two centres and an intersection point is right at the intersection. Hence the square of the centre distance equals the sum of the squared radii.
+O triângulo formado pelos dois centros e um ponto de interseção é retângulo no ponto de interseção. Portanto, o quadrado da distância entre os centros é igual à soma dos quadrados dos raios.
 
-## Using the condition
+## Usando a condição
 
-A circle orthogonal to a given one has its centre on a circle determined by the two radii. The condition is symmetric in the two circles.
+Um círculo ortogonal a um círculo dado tem seu centro sobre um círculo determinado pelos dois raios. A condição é simétrica nos dois círculos.
 
-To check your understanding, draw the radii, square the distance and swap the circles.
+Para verificar seu entendimento, desenhe os raios, eleve a distância ao quadrado e troque os círculos.
 
-Orthogonality is Pythagoras applied to the two centres.
+A ortogonalidade é o teorema de Pitágoras aplicado aos dois centros.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

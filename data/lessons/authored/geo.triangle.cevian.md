@@ -1,21 +1,21 @@
-# Ceva's theorem
+# Teorema de Ceva
 
-## The Ceva product
+## O produto de Ceva
 
-A cevian joins a vertex to a point on the opposite side. Ceva's theorem says three cevians are concurrent exactly when the product of three directed side ratios equals 1.
+Uma ceviana une um vértice a um ponto no lado oposto. O teorema de Ceva afirma que três cevianas são concorrentes exatamente quando o produto de três razões dirigidas entre lados é igual a 1.
 
-The ratios must be taken in a consistent direction around the triangle. Reversing one ratio changes the sign of the product and changes the conclusion.
+As razões devem ser tomadas em uma direção consistente ao redor do triângulo. Inverter uma razão muda o sinal do produto e altera a conclusão.
 
-## Solving for a ratio
+## Resolvendo uma razão
 
-If two ratios and the product are known, divide the product by the two known ratios. The result is the missing ratio. Keep the ratios in the same order as the theorem.
+Se duas razões e o produto são conhecidos, divida o produto pelas duas razões conhecidas. O resultado é a razão que falta. Mantenha as razões na mesma ordem do teorema.
 
-A product equal to 1 means the three cevians meet. A product different from 1 means they do not meet at a single point.
+Um produto igual a 1 significa que as três cevianas se encontram. Um produto diferente de 1 significa que elas não se encontram em um único ponto.
 
-## Testing concurrency
+## Testando a concorrência
 
-To test a proposed concurrence, compute the three ratios and multiply them. The cevians are concurrent exactly when the product is 1. This is a numerical test, not just a visual one.
+Para testar uma concorrência proposta, calcule as três razões e multiplique-as. As cevianas são concorrentes exatamente quando o produto é 1. Este é um teste numérico, não apenas visual.
 
-Check the direction of each ratio before multiplying. A sign error can turn a concurrent configuration into a non-concurrent one.
+Verifique a direção de cada razão antes de multiplicar. Um erro de sinal pode transformar uma configuração concorrente em uma não concorrente.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da questão original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

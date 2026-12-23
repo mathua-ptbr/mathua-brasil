@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rectangle",
-    "section": "Rectangle",
+    "label": "Retângulo",
+    "section": "Retângulo",
     "subgoals": [
-      "Tile l rows of w unit squares",
-      "Multiply A = l*w, squares as A = s^2",
-      "Evaluate 8 x 5 = 40 m^2 for the worked case"
+      "Ladrilhar l linhas de w quadrados unitários",
+      "Multiplicar A = l*w, quadrados como A = s^2",
+      "Calcular 8 x 5 = 40 m^2 para o caso resolvido"
     ]
   },
   {
-    "label": "Parallelogram",
-    "section": "Parallelogram",
+    "label": "Paralelogramo",
+    "section": "Paralelogramo",
     "subgoals": [
-      "Slice the end triangle onto the other side",
-      "Multiply base by perpendicular height A = b*h",
-      "Evaluate 7 x 4 = 28 cm^2 ignoring the 5 cm slant"
+      "Recortar o triângulo da extremidade para o outro lado",
+      "Multiplicar a base pela altura perpendicular A = b*h",
+      "Calcular 7 x 4 = 28 cm^2 ignorando os 5 cm inclinados"
     ]
   },
   {
-    "label": "Units",
-    "section": "Units",
+    "label": "Unidades",
+    "section": "Unidades",
     "subgoals": [
-      "Multiply lengths into square units",
-      "Keep height perpendicular, never slanted",
-      "Summarize A = lw, A = s^2, A = bh with square units"
+      "Multiplicar comprimentos para obter unidades quadradas",
+      "Manter a altura perpendicular, nunca inclinada",
+      "Resumir A = lw, A = s^2, A = bh com unidades quadradas"
     ]
   }
 ]

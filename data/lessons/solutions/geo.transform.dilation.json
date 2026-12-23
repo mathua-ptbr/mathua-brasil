@@ -1,15 +1,15 @@
 {
   "concept": "geo.transform.dilation",
-  "setup": "A dilation with factor \\([[factor]]\\) is applied to a segment whose length is given.",
+  "setup": "Uma dilatação com fator \\([[factor]]\\) é aplicada a um segmento cujo comprimento é dado.",
   "steps": [
     {
       "fact": "factor",
-      "say": "A dilation moves every point along the ray from the centre and multiplies its distance from the centre by the factor, so it multiplies every length by \\([[factor]]\\) and leaves every angle alone."
+      "say": "Uma dilatação desloca cada ponto ao longo da semirreta que parte do centro e multiplica sua distância ao centro pelo fator, de modo que multiplica cada comprimento por \\([[factor]]\\) e não altera nenhum ângulo."
     },
     {
       "fact": "length",
-      "say": "The image is similar to the original, so the shape is unchanged and only the size moves: \\([[length]]\\) is the whole of the answer, with no second step."
+      "say": "A imagem é semelhante ao original, então a forma não muda e apenas o tamanho se altera: \\([[length]]\\) é toda a resposta, sem uma segunda etapa."
     }
   ],
-  "answer": "So the image of the segment has length \\([[length]]\\)."
+  "answer": "Portanto, a imagem do segmento tem comprimento \\([[length]]\\)."
 }

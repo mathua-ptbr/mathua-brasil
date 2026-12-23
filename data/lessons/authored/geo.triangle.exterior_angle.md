@@ -1,19 +1,19 @@
-# The exterior angle theorem
+# O teorema do ângulo externo
 
-## The theorem
+## O teorema
 
-An exterior angle of a triangle equals the sum of the two interior angles that are not adjacent to it. Extending one side past a vertex creates the exterior angle, and the two remote interior angles are the ones at the other two vertices.
+Um ângulo externo de um triângulo é igual à soma dos dois ângulos internos que não são adjacentes a ele. Prolongar um lado além de um vértice cria o ângulo externo, e os dois ângulos internos não adjacentes são os que estão nos outros dois vértices.
 
-The theorem is a shortcut past the two-step route through the third angle, and it is the reason the exterior angle is always larger than either remote angle.
+O teorema é um atalho que dispensa o caminho de duas etapas passando pelo terceiro ângulo, e é a razão pela qual o ângulo externo é sempre maior que qualquer um dos ângulos internos não adjacentes.
 
-## Why it is true
+## Por que é verdadeiro
 
-The three interior angles sum to 180, and the exterior angle is supplementary to the interior angle at the same vertex, so it also sums with that angle to 180. Equating the two expressions leaves the exterior angle equal to the other two interior angles added.
+Os três ângulos internos somam 180, e o ângulo externo é suplementar ao ângulo interno do mesmo vértice, então ele também soma com esse ângulo 180. Igualando as duas expressões, resta que o ângulo externo é igual à soma dos outros dois ângulos internos.
 
-The argument is two facts about straight angles and triangles, which is why it is worth stating separately: it comes up often enough to be worth not rederiving.
+O argumento são dois fatos sobre ângulos rasos e triângulos, e é por isso que vale a pena enunciá-lo separadamente: ele aparece com frequência suficiente para valer a pena não o deduzir de novo.
 
-## Using it
+## Como usá-lo
 
-The theorem answers questions about a triangle whose third angle is not given, and it is the fastest route when the two known angles are at the far end. Since the exterior angle is a sum, it also bounds the interior angles it is made of: each is smaller than the exterior angle, which is a useful check on an answer.
+O teorema responde a perguntas sobre um triângulo cujo terceiro ângulo não é dado, e é o caminho mais rápido quando os dois ângulos conhecidos estão na extremidade oposta. Como o ângulo externo é uma soma, ele também limita os ângulos internos que o compõem: cada um é menor que o ângulo externo, o que é uma verificação útil para uma resposta.
 
-The same reasoning extends to a polygon: the exterior angles of a convex polygon sum to 360, and the triangle's theorem is the case where the exterior angle at a vertex accounts for the two it does not touch.
+O mesmo raciocínio se estende a um polígono: os ângulos externos de um polígono convexo somam 360, e o teorema do triângulo é o caso em que o ângulo externo em um vértice corresponde aos dois que ele não toca.

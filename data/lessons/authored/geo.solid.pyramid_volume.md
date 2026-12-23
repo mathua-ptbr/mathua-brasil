@@ -1,25 +1,25 @@
-# The volume of a pyramid
+# O volume de uma pirâmide
 
-## One third of a prism
+## Um terço de um prisma
 
-A pyramid's volume is one third of the prism with the same base and height:
+O volume de uma pirâmide é um terço do prisma com a mesma base e a mesma altura:
 
 \[
 V = \frac{1}{3}\,B\,h
 \]
 
-where \(B\) is the base area. A pyramid with a base of area 24 and a height of 5 has volume 40.
+em que \(B\) é a área da base. Uma pirâmide com base de área 24 e altura 5 tem volume 40.
 
-The same formula covers every pyramid, whatever the shape of its base, so the base area is the only part that depends on the base's form.
+A mesma fórmula vale para toda pirâmide, qualquer que seja a forma de sua base, de modo que a área da base é a única parte que depende da forma da base.
 
-## Why the third
+## Por que o terço
 
-Three congruent pyramids can be assembled into the prism, which shows where the third comes from for the square-based case. The general proof slices the pyramid into thin slabs and compares each slab with the prism's, and the same third emerges.
+Três pirâmides congruentes podem ser montadas formando o prisma, o que mostra de onde vem o terço no caso de base quadrada. A demonstração geral fatia a pirâmide em camadas finas e compara cada camada com a do prisma, e o mesmo terço aparece.
 
-Accepting the third as a fact to verify in the simple case is what a first course does; the slicing argument is what makes it general.
+Aceitar o terço como um fato a verificar no caso simples é o que faz um primeiro curso; o argumento por fatias é o que o torna geral.
 
-## Cones and other pyramids
+## Cones e outras pirâmides
 
-A cone is a pyramid with a circular base, so its volume is one third of the cylinder's: the base area is the circle's and the formula is otherwise identical. That is why the third, the base area and the height are the three things to identify in any of these problems.
+Um cone é uma pirâmide de base circular, então seu volume é um terço do volume do cilindro: a área da base é a do círculo e a fórmula é, fora isso, idêntica. É por isso que o terço, a área da base e a altura são as três coisas a identificar em qualquer um desses problemas.
 
-A shape that is a prism with a pyramid on top is handled by adding the two volumes, and the parts are computed with the two different formulas rather than one.
+Uma forma que é um prisma com uma pirâmide em cima é resolvida somando os dois volumes, e as partes são calculadas com as duas fórmulas diferentes, e não com uma só.

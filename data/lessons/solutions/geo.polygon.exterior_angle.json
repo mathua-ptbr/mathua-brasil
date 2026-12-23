@@ -1,15 +1,15 @@
 {
   "concept": "geo.polygon.exterior_angle",
-  "setup": "The polygon is regular and has \\([[sides]]\\) sides.",
+  "setup": "O polígono é regular e tem \\([[sides]]\\) lados.",
   "steps": [
     {
       "fact": "sides",
-      "say": "Walking once around a convex polygon turns the heading through every exterior angle in turn, and the total turn is one full circle, so the exterior angles always add to 360 degrees."
+      "say": "Ao dar uma volta completa em torno de um polígono convexo, a direção muda por cada ângulo externo sucessivamente, e o giro total é uma volta completa, então os ângulos externos sempre somam 360 graus."
     },
     {
       "fact": "angle",
-      "say": "A regular polygon has all its exterior angles equal, so each one is 360 divided by \\([[sides]]\\). The answer is a whole number of degrees because the side count divides 360."
+      "say": "Um polígono regular tem todos os ângulos externos iguais, então cada um é 360 dividido por \\([[sides]]\\). A resposta é um número inteiro de graus porque o número de lados divide 360."
     }
   ],
-  "answer": "So one exterior angle of the regular polygon is \\([[angle]]\\) degrees."
+  "answer": "Portanto, um ângulo externo do polígono regular é \\([[angle]]\\) graus."
 }

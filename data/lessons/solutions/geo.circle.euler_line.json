@@ -1,11 +1,11 @@
 {
   "concept": "geo.circle.euler_line",
-  "setup": "A triangle has circumradius [[R]] and the centroid divides the Euler line in the ratio [[a]] to [[b]].",
+  "setup": "Um triângulo tem circunraio [[R]] e o baricentro divide a reta de Euler na razão [[a]] para [[b]].",
   "steps": [
     {
       "fact": "ratio",
-      "say": "The centroid is twice as far from the orthocentre, so the ratio is [[a]] to [[b]]."
+      "say": "O baricentro está duas vezes mais distante do ortocentro, então a razão é [[a]] para [[b]]."
     }
   ],
-  "answer": "The ratio is [[a]] to [[b]]."
+  "answer": "A razão é [[a]] para [[b]]."
 }

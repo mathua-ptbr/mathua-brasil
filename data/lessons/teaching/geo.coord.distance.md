@@ -1,100 +1,99 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Cartesian Coordinates
+# Coordenadas Cartesianas
 
-When we visualize a relationship between two variables, we use the *Cartesian coordinate system*. This section covers the basic vocabulary and imagery  of the Cartesian coordinate system.
+Quando visualizamos uma relação entre duas variáveis, usamos o *sistema de coordenadas cartesianas*. Esta seção aborda o vocabulário básico e a representação visual do sistema de coordenadas cartesianas.
 
-The Cartesian coordinate system gives a numerical location for every point in a plane. It gives every point in a plane its own "address" in relation to a starting point and some agreed upon directions. We will use a street grid as an analogy. Here is a map with Carl's home at the center. The map also shows some nearby businesses. Assume each unit in the grid represents one city block.
+O sistema de coordenadas cartesianas atribui uma localização numérica a cada ponto de um plano. Ele dá a cada ponto de um plano seu próprio "endereço" em relação a um ponto de partida e a algumas direções convencionadas. Usaremos uma malha de ruas como analogia. Aqui está um mapa com a casa de Carl no centro. O mapa também mostra alguns estabelecimentos próximos. Suponha que cada unidade da malha represente um quarteirão da cidade.
 
-*Carl's neighborhood*
+*O bairro de Carl*
 
-If Carl has an out-of-town guest who asks him how to get to the restaurant, Carl could say: "First go 2 blocks east (to the right on the map), then go 3 blocks north (up on the map)."
+Se Carl tem uma visita de outra cidade que lhe pergunta como chegar ao restaurante, Carl poderia dizer: "Primeiro vá 2 quarteirões para o leste (para a direita no mapa), depois vá 3 quarteirões para o norte (para cima no mapa)."
 
-Everyone is in agreement to start at Carl's house. What's less obvious is that we all agree to travel in the east-west (left-right) direction *first*. And only *after* that is done will we travel north-south (up-down).
+Todos concordam em começar na casa de Carl. O que é menos óbvio é que todos concordamos em nos deslocar na direção leste-oeste (esquerda-direita) *primeiro*. E somente *depois* disso é que nos deslocamos na direção norte-sul (cima-baixo).
 
-Two numbers are used to locate the restaurant. In the Cartesian coordinate system, these  numbers are called *coordinates* and they are written as the *ordered pair*$(2,3)$. The first coordinate, 2, represents distance  traveled from Carl's house to the east (or to the right horizontally on the graph). The second coordinate, 3, represents distance to the north (up vertically on the graph).
+Dois números são usados para localizar o restaurante. No sistema de coordenadas cartesianas, esses números são chamados de *coordenadas* e são escritos como o *par ordenado* $(2,3)$. A primeira coordenada, 2, representa a distância percorrida da casa de Carl para o leste (ou para a direita, horizontalmente, no gráfico). A segunda coordenada, 3, representa a distância para o norte (para cima, verticalmente, no gráfico).
 
-*Path to the restaurant*
+*Caminho até o restaurante*
 
-*Path to the pet shop*
+*Caminho até o pet shop*
 
-**Remark**
+**Observação**
 
-It's important to know that the order of Cartesian coordinates is (horizontal, vertical). The custom to communicate horizontal information *before* vertical information is fairly consistent even in math beyond this level.
+É importante saber que a ordem das coordenadas cartesianas é (horizontal, vertical). O costume de comunicar a informação horizontal *antes* da vertical é bastante consistente até mesmo na matemática além deste nível.
 
-**Exercise**
+**Exercício**
 
-What are the coordinates of the bar?
+Quais são as coordenadas do bar?
 
-Solution
+Solução
 
-We have to move 3 units to the right, then 3 units down. So the coordinates are $(3,-3)$.
+Temos que nos deslocar 3 unidades para a direita, depois 3 unidades para baixo. Então as coordenadas são $(3,-3)$.
 
-What are the coordinates of the gas station?
+Quais são as coordenadas do posto de gasolina?
 
-Solution
+Solução
 
-We have to move 2 units to the left, then 4 units down. So the coordinates are $(-2,-4)$.
+Temos que nos deslocar 2 unidades para a esquerda, depois 4 unidades para baixo. Então as coordenadas são $(-2,-4)$.
 
-What are the coordinates of Carl's house?
+Quais são as coordenadas da casa de Carl?
 
-Solution
+Solução
 
-We don't move at all to get to Carl's house. That is, we move 0 units to the left/right, and then 0 units up/down. So the coordinates are $(0,0)$.
+Não nos deslocamos nada para chegar à casa de Carl. Ou seja, movemos 0 unidades para a esquerda/direita e, depois, 0 unidades para cima/baixo. Então as coordenadas são $(0,0)$.
 
-**Warning**
+**Atenção**
 
-Notation Issue: Coordinates or Interval?
+Problema de notação: coordenadas ou intervalo?
 
-Unfortunately, the notation for an ordered pair looks exactly like interval notation for an open interval. *Context* will help you understand if $(1,3)$ means the point on a Cartesian plane that is 1 unit right and 3 units up, or if it means the interval of all real numbers between 1 and 3.
+Infelizmente, a notação de um par ordenado é exatamente igual à notação de intervalo para um intervalo aberto. O *contexto* ajudará você a entender se $(1,3)$ significa o ponto no plano cartesiano que está 1 unidade à direita e 3 unidades acima, ou se significa o intervalo de todos os números reais entre 1 e 3.
 
-In a Cartesian coordinate system, the map of Carl's neighborhood would look like this:
+Em um sistema de coordenadas cartesianas, o mapa do bairro de Carl ficaria assim:
 
-*Carl's Neighborhood in a Cartesian Coordinate System*
+*O bairro de Carl em um sistema de coordenadas cartesianas*
 
-**Definition**
+**Definição**
 
-Cartesian Coordinate System
+Sistema de Coordenadas Cartesianas
 
-The  is a coordinate system that specifies each point uniquely in a plane by a pair of numerical coordinates, which are the signed (positive/negative) distances to the point from two fixed perpendicular directed lines, measured in the same unit of length. Those two reference lines  are called the *horizontal axis* and *vertical axis*, and the point  where they meet is the *origin*. The horizontal and vertical axes are often  called the *$x$-axis* and *$y$-axis*, because traditionally,  the variable $x$ represents numbers on the horizontal axis and the variable $y$ represents numbers on the vertical axis.
+O sistema de coordenadas cartesianas é um sistema de coordenadas que especifica cada ponto de um plano de forma única por um par de coordenadas numéricas, que são as distâncias com sinal (positivo/negativo) do ponto a duas retas fixas perpendiculares e orientadas, medidas na mesma unidade de comprimento. Essas duas retas de referência são chamadas de *eixo horizontal* e *eixo vertical*, e o ponto onde elas se encontram é a *origem*. Os eixos horizontal e vertical costumam ser chamados de *eixo $x$* e *eixo $y$*, porque, tradicionalmente, a variável $x$ representa números no eixo horizontal e a variável $y$ representa números no eixo vertical.
 
-The plane based on the $x$-axis and $y$-axis is called a *coordinate plane*. The ordered pair used to locate a point is called the point's *coordinates*, which consists of an *$x$-coordinate* and a *$y$-coordinate*. For example, the point $(1,2)$, has $x$-coordinate 1, and $y$-coordinate 2. The origin has coordinates $(0,0)$.
+O plano baseado no eixo $x$ e no eixo $y$ é chamado de *plano cartesiano*. O par ordenado usado para localizar um ponto é chamado de *coordenadas* do ponto, que consiste em uma *coordenada $x$* e uma *coordenada $y$*. Por exemplo, o ponto $(1,2)$ tem coordenada $x$ igual a 1 e coordenada $y$ igual a 2. A origem tem coordenadas $(0,0)$.
 
-A Cartesian coordinate system is divided into four *quadrants*, as shown in  the figure . The quadrants are traditionally labeled with Roman numerals.
+Um sistema de coordenadas cartesianas é dividido em quatro *quadrantes*, como mostra a figura. Os quadrantes são tradicionalmente rotulados com algarismos romanos.
 
-*A Cartesian grid with four quadrants marked*
+*Uma malha cartesiana com os quatro quadrantes marcados*
 
-**Example**
+**Exemplo**
 
-On paper, sketch a Cartesian coordinate system with units, and then plot the following points: $(3,2),(-5,-1),(0,-3),(4,0)$.
+No papel, esboce um sistema de coordenadas cartesianas com unidades e, em seguida, marque os seguintes pontos: $(3,2),(-5,-1),(0,-3),(4,0)$.
 
-**Exercise**
-
-##
-
-**Exercise**
-
-When you read English, you primarily read left to right. Then every once in a while your eyes drop down vertically to the next line. How is this similar to the way that we treat coordinates in the Cartesian coordinate system?
-
-**Exercise**
-
-A Cartesian coordinate system has seven places/regions that have special names. What are these seven places?
-
-**Exercise**
-
-How does math notation like $(-1,4)$ potentially mean two very different things, and how will you decide which meaning to use?
+**Exercício**
 
 ##
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+Quando você lê em português, você lê principalmente da esquerda para a direita. Depois, de vez em quando, seus olhos descem verticalmente para a linha seguinte. Como isso é semelhante à maneira como tratamos as coordenadas no sistema de coordenadas cartesianas?
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+Um sistema de coordenadas cartesianas tem sete lugares/regiões que recebem nomes especiais. Quais são esses sete lugares?
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+Como uma notação matemática como $(-1,4)$ pode significar duas coisas muito diferentes, e como você decidirá qual significado usar?
 
+##
+
+**Exercício**
+
+**Exercício**
+
+**Exercício**
+
+**Exercício**
+
+**Exercício**
+
+**Exercício**

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The rectangle",
-    "section": "The rectangle",
+    "label": "O retângulo",
+    "section": "O retângulo",
     "subgoals": [
-      "Multiply the sides",
-      "Check a square",
-      "Name the units"
+      "Multiplicar os lados",
+      "Verificar se é um quadrado",
+      "Nomear as unidades"
     ]
   },
   {
-    "label": "The trapezoid",
-    "section": "The trapezoid",
+    "label": "O trapézio",
+    "section": "O trapézio",
     "subgoals": [
-      "Average the bases",
-      "Multiply by height",
-      "Halve nothing twice"
+      "Calcular a média das bases",
+      "Multiplicar pela altura",
+      "Não dividir por dois duas vezes"
     ]
   },
   {
-    "label": "The diagonal",
-    "section": "The diagonal",
+    "label": "A diagonal",
+    "section": "A diagonal",
     "subgoals": [
-      "Draw a diagonal",
-      "Add two triangles",
-      "Count the pieces"
+      "Traçar uma diagonal",
+      "Somar dois triângulos",
+      "Contar as partes"
     ]
   }
 ]

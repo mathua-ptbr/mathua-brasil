@@ -1,29 +1,29 @@
 [
   {
-    "label": "The five solids",
-    "section": "The five solids",
+    "label": "Os cinco sólidos",
+    "section": "Os cinco sólidos",
     "subgoals": [
-      "List the solids",
-      "Check regularity",
-      "Count them"
+      "Listar os sólidos",
+      "Verificar a regularidade",
+      "Contá-los"
     ]
   },
   {
-    "label": "Faces and duals",
-    "section": "Faces and duals",
+    "label": "Faces e duais",
+    "section": "Faces e duals",
     "subgoals": [
-      "Pair the duals",
-      "Count cube faces",
-      "Count dodecahedron faces"
+      "Emparelhar os duais",
+      "Contar as faces do cubo",
+      "Contar as faces do dodecaedro"
     ]
   },
   {
-    "label": "Euler's formula",
-    "section": "Euler's formula",
+    "label": "Fórmula de Euler",
+    "section": "Fórmula de Euler",
     "subgoals": [
-      "Substitute counts",
-      "Check the total",
-      "Use the vertex figure"
+      "Substituir as contagens",
+      "Verificar o total",
+      "Usar a figura do vértice"
     ]
   }
 ]

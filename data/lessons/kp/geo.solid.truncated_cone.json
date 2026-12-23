@@ -1,29 +1,29 @@
 [
   {
-    "label": "The volume formula",
-    "section": "The volume formula",
+    "label": "A fórmula do volume",
+    "section": "A fórmula do volume",
     "subgoals": [
-      "Square both radii",
-      "Add the cross term",
-      "Divide by three"
+      "Elevar ambos os raios ao quadrado",
+      "Somar o termo cruzado",
+      "Dividir por três"
     ]
   },
   {
-    "label": "The quadratic factor",
-    "section": "The quadratic factor",
+    "label": "O fator quadrático",
+    "section": "O fator quadrático",
     "subgoals": [
-      "Set the radii equal",
-      "Check the limit",
-      "Keep the cross term"
+      "Igualar os raios",
+      "Verificar o limite",
+      "Manter o termo cruzado"
     ]
   },
   {
-    "label": "Slant height",
-    "section": "Slant height",
+    "label": "Geratriz",
+    "section": "Geratriz",
     "subgoals": [
-      "Form the right triangle",
-      "Use the radius difference",
-      "Find the hypotenuse"
+      "Formar o triângulo retângulo",
+      "Usar a diferença dos raios",
+      "Encontrar a hipotenusa"
     ]
   }
 ]

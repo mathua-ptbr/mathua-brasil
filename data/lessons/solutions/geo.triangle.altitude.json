@@ -1,19 +1,19 @@
 {
   "concept": "geo.triangle.altitude",
-  "setup": "The triangle has base [[base]] and altitude [[height]].",
+  "setup": "O triângulo tem base [[base]] e altura [[height]].",
   "steps": [
     {
       "fact": "area",
-      "say": "Using A = bh/2, the area is [[area]]."
+      "say": "Usando A = bh/2, a área é [[area]]."
     },
     {
       "fact": "offset",
-      "say": "The foot offset from the base is [[offset]]."
+      "say": "O deslocamento do pé da altura em relação à base é [[offset]]."
     },
     {
       "fact": "distance",
-      "say": "The distance from the foot to the far endpoint is [[distance]]."
+      "say": "A distância do pé da altura até o extremo oposto é [[distance]]."
     }
   ],
-  "answer": "The requested length is [[answer]]."
+  "answer": "O comprimento solicitado é [[answer]]."
 }

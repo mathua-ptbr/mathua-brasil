@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adding the pieces",
-    "section": "Adding the pieces",
+    "label": "Somando as partes",
+    "section": "Somando as peças",
     "subgoals": [
-      "Split the solid",
-      "Compute each volume",
-      "Add the parts"
+      "Dividir o sólido",
+      "Calcular cada volume",
+      "Somar as partes"
     ]
   },
   {
-    "label": "Subtracting overlaps",
-    "section": "Subtracting overlaps",
+    "label": "Subtraindo sobreposições",
+    "section": "Subtraindo sobreposições",
     "subgoals": [
-      "Find the overlap",
-      "Subtract once",
-      "Check triple regions"
+      "Encontrar a sobreposição",
+      "Subtrair uma vez",
+      "Verificar regiões triplas"
     ]
   },
   {
-    "label": "Choosing a split",
-    "section": "Choosing a split",
+    "label": "Escolhendo uma divisão",
+    "section": "Escolhendo uma divisão",
     "subgoals": [
-      "Follow flat faces",
-      "Measure each part",
-      "Compare two splits"
+      "Seguir as faces planas",
+      "Medir cada parte",
+      "Comparar duas divisões"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Opposite angles are supplementary",
-    "section": "Opposite angles are supplementary",
+    "label": "Ângulos opostos são suplementares",
+    "section": "Ângulos opostos são suplementares",
     "subgoals": [
-      "State the property",
-      "Find the opposite angle",
-      "State the converse"
+      "Enunciar a propriedade",
+      "Encontrar o ângulo oposto",
+      "Enunciar a recíproca"
     ]
   },
   {
-    "label": "Why it holds",
-    "section": "Why it holds",
+    "label": "Por que isso vale",
+    "section": "Por que isso vale",
     "subgoals": [
-      "Halve each arc",
-      "Add the two arcs",
-      "Conclude the sum"
+      "Dividir cada arco pela metade",
+      "Somar os dois arcos",
+      "Concluir a soma"
     ]
   },
   {
-    "label": "Special cases",
-    "section": "Special cases",
+    "label": "Casos especiais",
+    "section": "Casos especiais",
     "subgoals": [
-      "Show a rectangle is cyclic",
-      "Name another cyclic quadrilateral",
-      "Say which parallelograms are not"
+      "Mostrar que um retângulo é cíclico",
+      "Nomear outro quadrilátero cíclico",
+      "Dizer quais paralelogramos não são"
     ]
   }
 ]

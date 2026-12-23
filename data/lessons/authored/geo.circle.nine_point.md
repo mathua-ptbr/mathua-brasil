@@ -1,21 +1,21 @@
-# The nine-point circle
+# O círculo dos nove pontos
 
-The nine-point circle passes through the three side midpoints, the three feet of the altitudes and the three midpoints from the orthocentre to the vertices.
+O círculo dos nove pontos passa pelos três pontos médios dos lados, pelos três pés das alturas e pelos três pontos médios dos segmentos que ligam o ortocentro aos vértices.
 
-## The nine points
+## Os nove pontos
 
-Three midpoints of the sides, three altitude feet and three midpoints of the segments from the orthocentre to the vertices all lie on one circle.
+Os três pontos médios dos lados, os três pés das alturas e os três pontos médios dos segmentos que ligam o ortocentro aos vértices estão todos sobre um mesmo círculo.
 
-## The radius
+## O raio
 
-The nine-point circle has half the radius of the circumcircle. Its centre is the midpoint between the orthocentre and the circumcentre.
+O círculo dos nove pontos tem metade do raio da circunferência circunscrita. Seu centro é o ponto médio entre o ortocentro e o circuncentro.
 
-## The Euler line
+## A reta de Euler
 
-The nine-point centre lies on the Euler line, halfway from the orthocentre to the circumcentre. This places it among the classical triangle centres.
+O centro dos nove pontos está sobre a reta de Euler, a meio caminho do ortocentro ao circuncentro. Isso o coloca entre os centros clássicos do triângulo.
 
-To check your understanding, count the midpoints, halve the circumradius and place the centre.
+Para verificar sua compreensão, conte os pontos médios, divida o raio da circunferência circunscrita pela metade e localize o centro.
 
-Nine special points share one circle of half the circumradius.
+Nove pontos especiais compartilham um mesmo círculo de metade do raio da circunferência circunscrita.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

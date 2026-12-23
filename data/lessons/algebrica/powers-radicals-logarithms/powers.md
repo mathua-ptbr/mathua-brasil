@@ -1,24 +1,24 @@
-# Powers
+# Potências
 
 
-## Introduction to powers
+## Introdução às potências
 
-Powers are mathematical operations that show how many times a number is to be multiplied by itself. The standard way of writing a power is \(a^{\large{n}}\) where \(a\) is the base and \(n\) is the exponent:
-\[a^n = \underbrace{a \cdot a \cdot a \cdots a}_{n \text{ times}} \quad \text{with} \quad a \in \mathbb{R}, \quad n \in \mathbb{Z}^+ \tag{1}\]
+Potências são operações matemáticas que mostram quantas vezes um número deve ser multiplicado por ele mesmo. A forma padrão de escrever uma potência é \(a^{\large{n}}\), em que \(a\) é a base e \(n\) é o expoente:
+\[a^n = \underbrace{a \cdot a \cdot a \cdots a}_{n \text{ vezes}} \quad \text{com} \quad a \in \mathbb{R}, \quad n \in \mathbb{Z}^+ \tag{1}\]
 
-> From a geometric perspective, when considering a positive number \( a \), it can be observed that the expressions \( a^2 \) and \( a^3 \) respectively denote the area of a square with its side length being \( a \) and the volume of a cube with its edge length being \( a \).
+> Do ponto de vista geométrico, ao considerar um número positivo \( a \), pode-se observar que as expressões \( a^2 \) e \( a^3 \) denotam, respectivamente, a área de um quadrado cujo lado mede \( a \) e o volume de um cubo cuja aresta mede \( a \).
 
 
-The value of the exponent \( n \) can be positive, negative, or zero. When the exponent is negative, it indicates a reciprocal relationship between powers, expressed as follows:
+O valor do expoente \( n \) pode ser positivo, negativo ou zero. Quando o expoente é negativo, ele indica uma relação de inverso entre potências, expressa da seguinte forma:
 \[a^{-n} = \frac{1}{a^{n}}\]
-This means that raising a number to a negative exponent is equivalent to taking the reciprocal of the same number raised to the corresponding positive exponent. If the exponent is fractional, for instance \( n = \frac{1}{m} \), the power can be rewritten in radical form as follows:
+Isso significa que elevar um número a um expoente negativo é equivalente a tomar o inverso desse mesmo número elevado ao expoente positivo correspondente. Se o expoente for fracionário, por exemplo \( n = \frac{1}{m} \), a potência pode ser reescrita na forma de radical da seguinte maneira:
 \[a^{\frac{1}{m}} = \sqrt[m]{a}\]
-This expression represents the \(m\)-th root of \( a \). By combining both concepts, a negative fractional exponent can be interpreted as the reciprocal of a root:
+Essa expressão representa a raiz de índice \(m\) de \( a \). Combinando os dois conceitos, um expoente fracionário negativo pode ser interpretado como o inverso de uma raiz:
 \[a^{-\frac{1}{m}} = \frac{1}{\sqrt[m]{a}}\]
-This unified notation allows exponents to represent both powers and roots, simplifying many algebraic expressions and making exponent rules consistent across different cases.
+Essa notação unificada permite que os expoentes representem tanto potências quanto raízes, simplificando muitas expressões algébricas e tornando as regras de expoentes consistentes em diferentes casos.
 
 
-The table below illustrates selected values of \(a^n\). Each row corresponds to a fixed base \(a\) and each column to a fixed exponent \(n\).
+A tabela abaixo ilustra valores selecionados de \(a^n\). Cada linha corresponde a uma base fixa \(a\) e cada coluna a um expoente fixo \(n\).
 
 |       | \( a^{-2} \) | \( a^{-1} \) | \( a^{0} \) | \( a^{1} \) | \( a^{2} \) | ... |
 |:-----:|:--------------:|:--------------:|:--------------:|:--------------:|:--------------:|:---:|
@@ -29,122 +29,122 @@ The table below illustrates selected values of \(a^n\). Each row corresponds to 
 | 2  | \( \dfrac{1}{4} \) | \( \dfrac{1}{2} \) | 1 | 2 | 4 | ... |
 | ...     | ... | ... | ... | ... | ... | ... |
 
-> The symbol, indicates that the expression is undefined: negative exponents of zero involve division by zero, and \(0^0\) is an indeterminate form.
+> O símbolo, indica que a expressão é indefinida: expoentes negativos de zero envolvem divisão por zero, e \(0^0\) é uma forma indeterminada.
 
-If the base \( a \) is negative, the sign of \( a^n \) alternates according to the parity of \( n \). For instance, \( (-1)^n = 1 \) when \( n \) is even, and \( (-1)^n = -1 \) when \( n \) is odd. This alternating behaviour is particularly significant in the analysis of sequences and limits. Additionally, negative bases with fractional exponents must be treated carefully, since expressions such as \( (-1)^{1/2} \) are not defined in \( \mathbb{R} \).
+Se a base \( a \) for negativa, o sinal de \( a^n \) alterna de acordo com a paridade de \( n \). Por exemplo, \( (-1)^n = 1 \) quando \( n \) é par, e \( (-1)^n = -1 \) quando \( n \) é ímpar. Esse comportamento alternado é particularmente significativo na análise de sequências e limites. Além disso, bases negativas com expoentes fracionários devem ser tratadas com cuidado, pois expressões como \( (-1)^{1/2} \) não estão definidas em \( \mathbb{R} \).
 
-## Powers with real exponents
+## Potências com expoentes reais
 
-The definition \( a^n \) in 1 is valid only for positive integers \( n \), but the idea of repeated multiplication does not work when the exponent is not an integer. Extending this concept to real exponents necessitates a different approach, one based on the exponential function and the natural logarithm. For any positive base \( a > 0 \) and real exponent \( x \in \mathbb{R} \), the power \( a^x \) is defined as follows.
+A definição \( a^n \) em 1 é válida apenas para inteiros positivos \( n \), mas a ideia de multiplicação repetida não funciona quando o expoente não é um número inteiro. Estender esse conceito para expoentes reais exige uma abordagem diferente, baseada na função exponencial e no logaritmo natural. Para qualquer base positiva \( a > 0 \) e expoente real \( x \in \mathbb{R} \), a potência \( a^x \) é definida da seguinte forma.
 \[a^x = e^{x \ln a}\]
-When \( x \) is a positive integer, it yields repeated multiplication. For rational \( x \), it aligns with the radical interpretation. To verify this, let \( x = \frac{p}{q} \) with \( p, q \in \mathbb{Z} \) and \( q \neq 0 \). Applying the definition yields the following:
+Quando \( x \) é um inteiro positivo, isso resulta em multiplicação repetida. Para \( x \) racional, isso coincide com a interpretação por radicais. Para verificar isso, seja \( x = \frac{p}{q} \) com \( p, q \in \mathbb{Z} \) e \( q \neq 0 \). Aplicando a definição, obtém-se o seguinte:
 
 \[e^{\frac{p}{q} \ln a} = \left(e^{\ln a}\right)^{\frac{p}{q}} = a^{\frac{p}{q}}\]
 
-This confirms that the exponential definition reduces to the usual radical interpretation when the exponent is rational, and the two notations are fully consistent.The necessity of this extension can be illustrated by considering \( 2^{\sqrt{2}} \). Because \( \sqrt{2} \) is irrational and cannot be written as a fraction \( \frac{m}{n} \), the radical definition is inapplicable. Applying the real exponent definition yields the following:
-\[2^{\sqrt{2}} = e^{\sqrt{2} \ln 2} \approx e^{0.9803} \approx 2.665\]
-This value is well-defined and can be approximated to any specified degree of precision. This definition also explains why the base must satisfy \( a > 0 \). If \( a \leq 0 \), the expression \( \ln a \) is undefined in \( \mathbb{R} \), and the extension fails. This is consistent with the earlier observation that negative bases with fractional exponents do not yield real numbers. As a result, the function \( f(x) = a^x \) is continuous and differentiable for all real numbers when \( a > 0 \).
+Isso confirma que a definição exponencial se reduz à interpretação usual por radicais quando o expoente é racional, e as duas notações são totalmente consistentes. A necessidade dessa extensão pode ser ilustrada considerando \( 2^{\sqrt{2}} \). Como \( \sqrt{2} \) é irracional e não pode ser escrito como uma fração \( \frac{m}{n} \), a definição por radicais é inaplicável. Aplicando a definição de expoente real, obtém-se o seguinte:
+\[2^{\sqrt{2}} = e^{\sqrt{2} \ln 2} \approx e^{0,9803} \approx 2,665\]
+Esse valor é bem definido e pode ser aproximado com qualquer grau de precisão especificado. Essa definição também explica por que a base deve satisfazer \( a > 0 \). Se \( a \leq 0 \), a expressão \( \ln a \) é indefinida em \( \mathbb{R} \), e a extensão falha. Isso é consistente com a observação anterior de que bases negativas com expoentes fracionários não produzem números reais. Como resultado, a função \( f(x) = a^x \) é contínua e diferenciável para todos os números reais quando \( a > 0 \).
 
-## Fundamental rules of powers
+## Regras fundamentais das potências
 
-The following rules govern the manipulation of expressions involving powers. They hold for real bases and exponents under the conditions specified in each case.
+As regras a seguir governam a manipulação de expressões que envolvem potências. Elas valem para bases e expoentes reais sob as condições especificadas em cada caso.
 
-Raising any base not equal to zero to an exponent of zero always results in 1. The value of \(a\) is restricted because the operation \(0^0\) is meaningless and considered an indeterminate form.
-\[a^0 = 1 \quad \text{if} \quad a \neq 0\]
+Elevar qualquer base diferente de zero a um expoente zero sempre resulta em 1. O valor de \(a\) é restrito porque a operação \(0^0\) não tem significado e é considerada uma forma indeterminada.
+\[a^0 = 1 \quad \text{se} \quad a \neq 0\]
 
 
-Any power of zero always results in zero because it corresponds to the product of \( n \) zeros, where \( n \) is the exponent:
-\[0^n = 0 \quad \text{for } n > 0\]
-The condition \( n > 0 \) is necessary because \( 0^0 \) is an indeterminate form. Depending on the context, it can be approached as a limit in two ways:
+Qualquer potência de zero sempre resulta em zero, pois corresponde ao produto de \( n \) zeros, em que \( n \) é o expoente:
+\[0^n = 0 \quad \text{para } n > 0\]
+A condição \( n > 0 \) é necessária porque \( 0^0 \) é uma forma indeterminada. Dependendo do contexto, ela pode ser abordada como limite de duas maneiras:
 \[\lim_{x \to 0^+} 0^x = 0\]
 \[\lim_{x \to 0} x^0 = 1\]
-The form \( 0^0 \) is therefore left undefined in the context of limits. More generally, the following expressions are indeterminate forms, meaning their value cannot be determined without further analysis of the specific limit: \( 0^0 \), \( 1^{\infty} \), and \( \infty^0 \).
+A forma \( 0^0 \) é, portanto, deixada indefinida no contexto de limites. De modo mais geral, as expressões a seguir são formas indeterminadas, ou seja, seu valor não pode ser determinado sem uma análise adicional do limite específico: \( 0^0 \), \( 1^{\infty} \) e \( \infty^0 \).
 
-> In combinatorics and algebra, however, it is conventionally assigned the value 1, since it arises naturally in expressions such as the binomial theorem.
+> Na combinatória e na álgebra, no entanto, é convencional atribuir-lhe o valor 1, pois ela surge naturalmente em expressões como o teorema binomial.
 
 
-The product of two or more powers with the same base \(a\) is a power with the same base and exponent equal to the sum of the exponents:
+O produto de duas ou mais potências de mesma base \(a\) é uma potência com a mesma base e expoente igual à soma dos expoentes:
 \[a^n \cdot a^m = a^{n+m}\]
-To see why this holds, observe that \( a^n \) represents the product of \( n \) factors equal to \( a \), and \( a^m \) represents the product of \( m \) such factors. Concatenating these two products gives a total of \( n+m \) factors, which is precisely \( a^{n+m} \). In formal terms, the argument reads as follows:
-\[a^n \cdot a^m = \underbrace{a \cdot a \cdots a}_{n \text{ times}} \cdot \underbrace{a \cdot a \cdots a}_{m \text{ times}} = \underbrace{a \cdot a \cdots a}_{n+m \text{ times}} = a^{n+m}\]
-This reasoning applies directly to positive integer exponents, as it relies on counting factors. For integer, rational, or real exponents, the same result follows from the definition \( a^x = e^{x \ln a} \). Since the exponential function satisfies \( e^u \cdot e^v = e^{u+v} \), we have the following:
+Para entender por que isso vale, observe que \( a^n \) representa o produto de \( n \) fatores iguais a \( a \), e \( a^m \) representa o produto de \( m \) desses fatores. Concatenando esses dois produtos, obtém-se um total de \( n+m \) fatores, que é precisamente \( a^{n+m} \). Em termos formais, o argumento é o seguinte:
+\[a^n \cdot a^m = \underbrace{a \cdot a \cdots a}_{n \text{ vezes}} \cdot \underbrace{a \cdot a \cdots a}_{m \text{ vezes}} = \underbrace{a \cdot a \cdots a}_{n+m \text{ vezes}} = a^{n+m}\]
+Esse raciocínio se aplica diretamente a expoentes inteiros positivos, pois se baseia na contagem de fatores. Para expoentes inteiros, racionais ou reais, o mesmo resultado decorre da definição \( a^x = e^{x \ln a} \). Como a função exponencial satisfaz \( e^u \cdot e^v = e^{u+v} \), temos o seguinte:
 \[a^n \cdot a^m = e^{n \ln a} \cdot e^{m \ln a} = e^{(n+m) \ln a} = a^{n+m}\]
 
 
-The product of powers with different bases \(a\) and \(b\) but the same exponent \(n\) is a power whose base is the product of the original bases.
+O produto de potências com bases diferentes \(a\) e \(b\), mas mesmo expoente \(n\), é uma potência cuja base é o produto das bases originais.
 \[a^{n} \cdot b^n = (ab)^n\]
 
-> Consider the expression \(2^3 \cdot 5^3\). Since both factors share the same exponent, they can be combined into a single power of the product of the bases, giving \(2^3 \cdot 5^3 = (2 \cdot 5)^3 = 10^3\).
+> Considere a expressão \(2^3 \cdot 5^3\). Como ambos os fatores têm o mesmo expoente, eles podem ser combinados em uma única potência do produto das bases, resultando em \(2^3 \cdot 5^3 = (2 \cdot 5)^3 = 10^3\).
 
 
-The quotient of two powers with the same base \(a\) is a power with the same base and exponent equal to the difference between the exponents.
+O quociente de duas potências de mesma base \(a\) é uma potência com a mesma base e expoente igual à diferença entre os expoentes.
 \[\frac{a^n}{a^m} = a^{n-m}\]
-This follows directly from the product rule already established. Dividing by \(a^m\) is equivalent to multiplying by \(a^{-m}\), so the quotient can be rewritten as follows.
+Isso decorre diretamente da regra do produto já estabelecida. Dividir por \(a^m\) é equivalente a multiplicar por \(a^{-m}\), então o quociente pode ser reescrito da seguinte forma.
 \[\frac{a^n}{a^m} = a^n \cdot a^{-m} = a^{n+(-m)} = a^{n-m}\]
-The condition \(a \neq 0\) is required for \(a^{-m}\) to be defined.
+A condição \(a \neq 0\) é necessária para que \(a^{-m}\) esteja definido.
 
 
-The quotient of powers with different bases \(a\) and \(b\) but the same exponent \(n\) is a power whose base is the quotient of the original bases.
+O quociente de potências com bases diferentes \(a\) e \(b\), mas mesmo expoente \(n\), é uma potência cuja base é o quociente das bases originais.
 \[\frac{a^n}{b^n} = \left(\frac{a}{b}\right)^n\]
 
-> Consider the expression \(\dfrac{6^3}{2^3}\). Since both terms share the same exponent, the quotient can be rewritten as a single power of the ratio of the bases, giving \(\dfrac{6^3}{2^3} = \left(\dfrac{6}{2}\right)^3 = 3^3 = 27\).
+> Considere a expressão \(\dfrac{6^3}{2^3}\). Como ambos os termos têm o mesmo expoente, o quociente pode ser reescrito como uma única potência da razão das bases, resultando em \(\dfrac{6^3}{2^3} = \left(\dfrac{6}{2}\right)^3 = 3^3 = 27\).
 
 
-The power of a power is a power with the same base and exponent equal to the product of the two exponents.
+A potência de uma potência é uma potência com a mesma base e expoente igual ao produto dos dois expoentes.
 \[(a^m)^n = a^{m \cdot n}\]
 
-> Consider the expression \((2^3)^4\). Applying the rule for the power of a power, the two exponents are multiplied, giving \((2^3)^4 = 2^{3 \cdot 4} = 2^{12}\).
+> Considere a expressão \((2^3)^4\). Aplicando a regra da potência de uma potência, os dois expoentes são multiplicados, resultando em \((2^3)^4 = 2^{3 \cdot 4} = 2^{12}\).
 
 
-When a base \(a\) is raised to a negative exponent, the result is the reciprocal of the same base raised to the corresponding positive exponent.
-\[a^{-n} = \frac{1}{a^n} \quad \text{with} \quad a \neq 0 \quad \text{and} \quad n > 0\]
+Quando uma base \(a\) é elevada a um expoente negativo, o resultado é o inverso dessa mesma base elevada ao expoente positivo correspondente.
+\[a^{-n} = \frac{1}{a^n} \quad \text{com} \quad a \neq 0 \quad \text{e} \quad n > 0\]
 
 
-When the exponent is a rational number of the form \( \frac{m}{n} \), the power can be expressed as a radical.
-\[a^{\frac{m}{n}} = \sqrt[n]{a^m} \quad \text{where} \quad m, n \in \mathbb{N} \quad \text{and} \quad n \neq 0\]
+Quando o expoente é um número racional da forma \( \frac{m}{n} \), a potência pode ser expressa como um radical.
+\[a^{\frac{m}{n}} = \sqrt[n]{a^m} \quad \text{em que} \quad m, n \in \mathbb{N} \quad \text{e} \quad n \neq 0\]
 
-> The properties of powers transform multiplications and divisions of numbers raised to powers into simpler operations, making calculations faster and more manageable, especially in algebraic expressions.
+> As propriedades das potências transformam multiplicações e divisões de números elevados a potências em operações mais simples, tornando os cálculos mais rápidos e mais fáceis de gerenciar, especialmente em expressões algébricas.
 
-## Summary
+## Resumo
 
 |                          |                                                        |                                  |
 | :----------------------- | :----------------------------------------------------: | :------------------------------- |
-| Zero exponent            |                    \[ a^0 = 1 \]                     | \[ a \neq 0 \]                 |
-| Power of zero            |                    \[ 0^n = 0 \]                     | \[ n > 0 \]                    |
-| Product (same base)      |            \[ a^n \cdot a^m = a^{n+m} \]             | \[ a \in \mathbb{R} \]         |
-| Product (same exponent)  |             \[ a^n \cdot b^n = (ab)^n \]             | \[ a, b \in \mathbb{R} \]      |
-| Quotient (same base)     |           \[ \dfrac{a^n}{a^m} = a^{n-m} \]           | \[ a \neq 0 \]                 |
-| Quotient (same exponent) | \[ \dfrac{a^n}{b^n} = \left(\dfrac{a}{b}\right)^n \] | \[ b \neq 0 \]                 |
-| Power of a power         |                \[ (a^m)^n = a^{mn} \]                | \[ a \in \mathbb{R} \]         |
-| Negative exponent        |            \[ a^{-n} = \dfrac{1}{a^n} \]             | \[ a \neq 0,\ n > 0 \]         |
-| Rational exponent        |        \[ a^{\frac{m}{n}} = \sqrt[n]{a^m} \]         | \[ a > 0,\ n \neq 0 \]         |
-| Real exponent            |               \[ a^x = e^{x \ln a} \]                | \[ a > 0,\ x \in \mathbb{R} \] |
-## Why is \( a^0 = 1 \)?
+| Expoente zero            |                    \[ a^0 = 1 \]                     | \[ a \neq 0 \]                 |
+| Potência de zero            |                    \[ 0^n = 0 \]                     | \[ n > 0 \]                    |
+| Produto (mesma base)      |            \[ a^n \cdot a^m = a^{n+m} \]             | \[ a \in \mathbb{R} \]         |
+| Produto (mesmo expoente)  |             \[ a^n \cdot b^n = (ab)^n \]             | \[ a, b \in \mathbb{R} \]      |
+| Quociente (mesma base)     |           \[ \dfrac{a^n}{a^m} = a^{n-m} \]           | \[ a \neq 0 \]                 |
+| Quociente (mesmo expoente) | \[ \dfrac{a^n}{b^n} = \left(\dfrac{a}{b}\right)^n \] | \[ b \neq 0 \]                 |
+| Potência de uma potência         |                \[ (a^m)^n = a^{mn} \]                | \[ a \in \mathbb{R} \]         |
+| Expoente negativo        |            \[ a^{-n} = \dfrac{1}{a^n} \]             | \[ a \neq 0,\ n > 0 \]         |
+| Expoente racional        |        \[ a^{\frac{m}{n}} = \sqrt[n]{a^m} \]         | \[ a > 0,\ n \neq 0 \]         |
+| Expoente real            |               \[ a^x = e^{x \ln a} \]                | \[ a > 0,\ x \in \mathbb{R} \] |
+## Por que \( a^0 = 1 \)?
 
-Among the properties of exponents, the result \(a^0 = 1\) may initially seem counterintuitive, but this outcome follows directly from the quotient rule, which states that dividing any power by itself yields 1.
+Entre as propriedades dos expoentes, o resultado \(a^0 = 1\) pode parecer contraintuitivo à primeira vista, mas esse resultado decorre diretamente da regra do quociente, que afirma que dividir qualquer potência por ela mesma resulta em 1.
 \[\frac{a^n}{a^n} = 1\]
-Applying the quotient rule to the left-hand side gives the following.
+Aplicando a regra do quociente ao lado esquerdo, obtém-se o seguinte.
 \[\frac{a^n}{a^n} = a^{n-n} = a^0\]
-This reasoning establishes that \( a^0 = 1 \). The condition \( a \neq 0 \) is a direct consequence of the argument, since the expression \( \frac{a^n}{a^n} \) is defined only when \( a \neq 0 \).
+Esse raciocínio estabelece que \( a^0 = 1 \). A condição \( a \neq 0 \) é uma consequência direta do argumento, pois a expressão \( \frac{a^n}{a^n} \) só está definida quando \( a \neq 0 \).
 
-## Power and exponential
+## Potência e exponencial
 
-Sometimes, people mistakenly mix up the concepts of power and exponential function. A power is an arithmetic operation in which a base \(a\) is multiplied by itself \(n\) times, with \(n\) referred to as the exponent. The exponential function, by contrast, is a function in which the variable appears in the exponent rather than the base, taking the form:
-\[f(x) = e^x \quad \text{or} \quad f(x) = a^x\]
-where \(a > 0\) and \(a \neq 1\).
+Às vezes, as pessoas confundem equivocadamente os conceitos de potência e função exponencial. Uma potência é uma operação aritmética em que uma base \(a\) é multiplicada por ela mesma \(n\) vezes, sendo \(n\) chamado de expoente. A função exponencial, por outro lado, é uma função em que a variável aparece no expoente, e não na base, assumindo a forma:
+\[f(x) = e^x \quad \text{ou} \quad f(x) = a^x\]
+em que \(a > 0\) e \(a \neq 1\).
 
-## Powers with complex exponents
+## Potências com expoentes complexos
 
-The definition \( a^x = e^{x \ln a} \) extends naturally to cases where the exponent is complex. When the exponent is purely imaginary, that is, when \( x = i\theta \) with \( \theta \in \mathbb{R} \), the expression \( e^{i\theta} \) is well-defined provided one interprets the exponential through its Taylor series expansion. Recalling that:
+A definição \( a^x = e^{x \ln a} \) se estende naturalmente para casos em que o expoente é complexo. Quando o expoente é puramente imaginário, isto é, quando \( x = i\theta \) com \( \theta \in \mathbb{R} \), a expressão \( e^{i\theta} \) é bem definida desde que se interprete a exponencial por meio de sua expansão em série de Taylor. Lembrando que:
 
 \[e^z = \sum_{n=0}^{\infty} \frac{z^n}{n!}\]
 
-and substituting \( z = i\theta \), the series separates into real and imaginary parts by exploiting the periodicity of the powers of \( i \), yielding Euler's formula.
+e substituindo \( z = i\theta \), a série se separa em partes real e imaginária explorando a periodicidade das potências de \( i \), o que resulta na fórmula de Euler.
 
 \[e^{i\theta} = \cos\theta + i\sin\theta\]
 
-This result establishes a profound connection between the exponential function and trigonometry, showing that the two are in fact different expressions of the same underlying structure over the complex numbers. It enables any complex number to be represented in exponential form as \( z = re^{i\theta} \), where \( r \) denotes the modulus and \( \theta \) the argument. A notable consequence is one of the most celebrated identities in mathematics, obtained by setting \( \theta = \pi \):
+Esse resultado estabelece uma conexão profunda entre a função exponencial e a trigonometria, mostrando que as duas são, de fato, expressões diferentes da mesma estrutura subjacente sobre os números complexos. Ele permite representar qualquer número complexo na forma exponencial como \( z = re^{i\theta} \), em que \( r \) denota o módulo e \( \theta \) o argumento. Uma consequência notável é uma das identidades mais celebradas da matemática, obtida fazendo \( \theta = \pi \):
 
 \[e^{i\pi} + 1 = 0\]
 
-This equation, known as Euler's identity, unites five fundamental mathematical constants in a single expression. A comprehensive discussion of complex exponents, including methods for computing powers and roots of complex numbers, is provided in the page complex numbers in exponential form.
+Essa equação, conhecida como identidade de Euler, reúne cinco constantes matemáticas fundamentais em uma única expressão. Uma discussão abrangente sobre expoentes complexos, incluindo métodos para calcular potências e raízes de números complexos, é apresentada na página números complexos na forma exponencial.

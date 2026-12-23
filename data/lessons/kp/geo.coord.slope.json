@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rise over run",
-    "section": "Rise over run",
+    "label": "Variação vertical sobre variação horizontal",
+    "section": "Variação vertical sobre variação horizontal",
     "subgoals": [
-      "Define slope as rise over run",
-      "Subtract in a consistent order",
-      "Compute a slope"
+      "Definir o coeficiente angular como a variação vertical sobre a variação horizontal",
+      "Subtrair em uma ordem consistente",
+      "Calcular um coeficiente angular"
     ]
   },
   {
-    "label": "From two points",
-    "section": "From two points",
+    "label": "A partir de dois pontos",
+    "section": "A partir de dois pontos",
     "subgoals": [
-      "Use any two points on the line",
-      "Recognise a vertical line's missing slope",
-      "Check the sign"
+      "Usar quaisquer dois pontos da reta",
+      "Reconhecer a ausência de coeficiente angular em uma reta vertical",
+      "Verificar o sinal"
     ]
   },
   {
-    "label": "What the slope tells you",
-    "section": "What the slope tells you",
+    "label": "O que o coeficiente angular indica",
+    "section": "O que a inclinação indica",
     "subgoals": [
-      "Read the sign",
-      "Compare steepness",
-      "Identify parallel lines"
+      "Interpretar o sinal",
+      "Comparar a inclinação",
+      "Identificar retas paralelas"
     ]
   }
 ]

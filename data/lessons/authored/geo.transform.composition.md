@@ -1,19 +1,19 @@
-# Composition of transformations
+# Composição de transformações
 
-## Applying transformations in order
+## Aplicando transformações em ordem
 
-A composition applies one transformation and then another. The order matters for rotations and reflections, and it can matter for translations combined with other maps.
+Uma composição aplica uma transformação e, em seguida, outra. A ordem importa para rotações e reflexões, e pode importar para translações combinadas com outras transformações.
 
-Write the image after the first transformation before applying the second. Keeping an intermediate point prevents the two steps from being merged incorrectly.
+Escreva a imagem após a primeira transformação antes de aplicar a segunda. Manter um ponto intermediário evita que as duas etapas sejam combinadas incorretamente.
 
-## Inverse compositions
+## Composições inversas
 
-To undo a composition, undo the last transformation first and then the first one. The inverse of a composition is the composition of the inverses in reverse order.
+Para desfazer uma composição, desfaça a última transformação primeiro e, depois, a primeira. A inversa de uma composição é a composição das inversas na ordem inversa.
 
-Check an inverse by composing it with the original transformation. The result should return every point to itself.
+Verifique uma inversa compondo-a com a transformação original. O resultado deve devolver cada ponto a si mesmo.
 
-## Coordinates and fixed points
+## Coordenadas e pontos fixos
 
-A fixed point is unchanged by the transformation. Translations have no fixed points, while rotations and reflections can have fixed points or fixed lines. Coordinates make these properties easy to test.
+Um ponto fixo é aquele que não muda com a transformação. Translações não têm pontos fixos, enquanto rotações e reflexões podem ter pontos fixos ou retas fixas. As coordenadas tornam essas propriedades fáceis de testar.
 
-A composition of two translations is another translation. A composition of two reflections can be a translation or a rotation, depending on whether the mirror lines are parallel or intersecting.
+A composição de duas translações é outra translação. A composição de duas reflexões pode ser uma translação ou uma rotação, dependendo de as retas espelho serem paralelas ou concorrentes.

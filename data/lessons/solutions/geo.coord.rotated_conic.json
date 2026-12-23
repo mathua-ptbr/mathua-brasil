@@ -1,15 +1,15 @@
 {
   "concept": "geo.coord.rotated_conic",
-  "setup": "A conic has squared-term coefficients [[a]] and [[c]].",
+  "setup": "Uma cônica tem coeficientes dos termos quadráticos [[a]] e [[c]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The x squared coefficient is [[a]]."
+      "say": "O coeficiente de x ao quadrado é [[a]]."
     },
     {
       "fact": "c",
-      "say": "The y squared coefficient is [[c]]."
+      "say": "O coeficiente de y ao quadrado é [[c]]."
     }
   ],
-  "answer": "The trace is [[trace]]."
+  "answer": "O traço é [[trace]]."
 }

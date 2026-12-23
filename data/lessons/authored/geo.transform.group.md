@@ -1,21 +1,21 @@
-# Transformation groups
+# Grupos de transformações
 
-The isometries of a figure form a group under composition. The group records which symmetries can be undone and combined.
+As isometrias de uma figura formam um grupo sob composição. O grupo registra quais simetrias podem ser desfeitas e combinadas.
 
-## Closure
+## Fechamento
 
-Composing two isometries gives another isometry, so the set is closed under composition.
+Compor duas isometrias resulta em outra isometria, então o conjunto é fechado sob composição.
 
-## Inverses
+## Inversos
 
-Every isometry has an inverse isometry, which undoes it and returns every point.
+Toda isometria tem uma isometria inversa, que a desfaz e retorna cada ponto.
 
-## The dihedral count
+## A contagem diedral
 
-A regular \(n\)-gon has \(2n\) symmetries: \(n\) rotations and \(n\) reflections.
+Um polígono regular de \(n\) lados tem \(2n\) simetrias: \(n\) rotações e \(n\) reflexões.
 
-To check your understanding, compose two maps, undo a rotation and count rotations.
+Para verificar seu entendimento, componha duas transformações, desfaça uma rotação e conte as rotações.
 
-Symmetries form a group because composition, identity and inverses all stay inside the set.
+As simetrias formam um grupo porque a composição, a identidade e os inversos permanecem todos dentro do conjunto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

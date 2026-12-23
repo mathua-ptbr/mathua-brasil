@@ -1,21 +1,21 @@
-# Thales' theorem
+# Teorema de Tales
 
-An angle inscribed in a semicircle is right. The diameter is the longest chord, and it subtends a right angle at every other point of the circle.
+Um ângulo inscrito em uma semicircunferência é reto. O diâmetro é a corda mais longa e subtende um ângulo reto em todos os outros pontos da circunferência.
 
-## The semicircle
+## A semicircunferência
 
-If a triangle is inscribed in a circle and one side is a diameter, the opposite angle is a right angle. The converse also holds: a right angle subtends a diameter.
+Se um triângulo está inscrito em uma circunferência e um de seus lados é um diâmetro, o ângulo oposto é reto. A recíproca também vale: um ângulo reto subtende um diâmetro.
 
-## The radius
+## O raio
 
-The radius is half the diameter. A circle of diameter 14 has radius 7, and every point of the circle is that distance from the centre.
+O raio é metade do diâmetro. Uma circunferência de diâmetro 14 tem raio 7, e todos os pontos da circunferência estão a essa distância do centro.
 
-## Computing with the theorem
+## Calculando com o teorema
 
-Given a right triangle with hypotenuse equal to the diameter, the hypotenuse is twice the radius. This relates the circumcircle of a right triangle to its longest side.
+Dado um triângulo retângulo cuja hipotenusa é igual ao diâmetro, a hipotenusa é o dobro do raio. Isso relaciona a circunferência circunscrita de um triângulo retângulo ao seu lado mais longo.
 
-To check your understanding, state the right angle, halve the diameter and double the radius.
+Para verificar seu entendimento, identifique o ângulo reto, divida o diâmetro por dois e dobre o raio.
 
-A right angle in a circle always faces a diameter.
+Um ângulo reto em uma circunferência sempre está voltado para um diâmetro.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

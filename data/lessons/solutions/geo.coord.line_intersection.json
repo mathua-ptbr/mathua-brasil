@@ -1,15 +1,15 @@
 {
   "concept": "geo.coord.line_intersection",
-  "setup": "Two lines have coefficient determinant [[det]].",
+  "setup": "Duas retas têm determinante dos coeficientes [[det]].",
   "steps": [
     {
       "fact": "det",
-      "say": "The determinant is [[det]]."
+      "say": "O determinante é [[det]]."
     },
     {
       "fact": "slope",
-      "say": "Their slope is [[slope]]."
+      "say": "O coeficiente angular delas é [[slope]]."
     }
   ],
-  "answer": "The determinant is [[det]]."
+  "answer": "O determinante é [[det]]."
 }

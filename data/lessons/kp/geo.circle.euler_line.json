@@ -1,29 +1,29 @@
 [
   {
-    "label": "Three centres",
-    "section": "Three centres",
+    "label": "Três centros",
+    "section": "Três centros",
     "subgoals": [
-      "Name the centres",
-      "Check collinearity",
-      "Handle the equilateral case"
+      "Nomear os centros",
+      "Verificar a colinearidade",
+      "Tratar o caso equilátero"
     ]
   },
   {
-    "label": "The ratio",
-    "section": "The ratio",
+    "label": "A razão",
+    "section": "A razão",
     "subgoals": [
-      "Measure from the centroid",
-      "Write the ratio",
-      "Reverse the ratio"
+      "Medir a partir do baricentro",
+      "Escrever a razão",
+      "Inverter a razão"
     ]
   },
   {
-    "label": "Special triangles",
-    "section": "Special triangles",
+    "label": "Triângulos especiais",
+    "section": "Triângulos especiais",
     "subgoals": [
-      "Use symmetry",
-      "Place the orthocentre",
-      "Check a right triangle"
+      "Usar a simetria",
+      "Localizar o ortocentro",
+      "Verificar um triângulo retângulo"
     ]
   }
 ]

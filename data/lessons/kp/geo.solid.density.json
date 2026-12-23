@@ -1,29 +1,29 @@
 [
   {
-    "label": "Density from mass and volume",
-    "section": "Density from mass and volume",
+    "label": "Densidade a partir de massa e volume",
+    "section": "Densidade a partir da massa e do volume",
     "subgoals": [
-      "Identify the given information for density from mass and volume.",
-      "Apply the relationship in density from mass and volume.",
-      "Check the result against the original density problem."
+      "Identificar as informações dadas para densidade a partir de massa e volume.",
+      "Aplicar a relação em densidade a partir de massa e volume.",
+      "Conferir o resultado com o problema original de densidade."
     ]
   },
   {
-    "label": "Mass from density",
-    "section": "Mass from density",
+    "label": "Massa a partir da densidade",
+    "section": "Massa a partir da densidade",
     "subgoals": [
-      "Identify the given information for mass from density.",
-      "Apply the relationship in mass from density.",
-      "Check the result against the original density problem."
+      "Identificar as informações dadas para massa a partir da densidade.",
+      "Aplicar a relação em massa a partir da densidade.",
+      "Conferir o resultado com o problema original de densidade."
     ]
   },
   {
-    "label": "Volume from density",
-    "section": "Volume from density",
+    "label": "Volume a partir da densidade",
+    "section": "Volume a partir da densidade",
     "subgoals": [
-      "Identify the given information for volume from density.",
-      "Apply the relationship in volume from density.",
-      "Check the result against the original density problem."
+      "Identificar as informações dadas para volume a partir da densidade.",
+      "Aplicar a relação em volume a partir da densidade.",
+      "Conferir o resultado com o problema original de densidade."
     ]
   }
 ]

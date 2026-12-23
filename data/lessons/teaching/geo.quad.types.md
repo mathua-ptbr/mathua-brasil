@@ -1,51 +1,51 @@
-> Hand-authored lesson for the Mathua project.
-# Types of Quadrilaterals
+> Aula escrita à mão para o projeto Mathua.
+# Tipos de Quadriláteros
 
-A **quadrilateral** is a closed figure with four straight sides. The angles of any quadrilateral total $360^\circ$. Special quadrilaterals are named by their parallel sides, equal sides, and right angles.
+Um **quadrilátero** é uma figura fechada com quatro lados retos. Os ângulos de qualquer quadrilátero somam $360^\circ$. Os quadriláteros especiais recebem nomes de acordo com seus lados paralelos, lados iguais e ângulos retos.
 
-## The Family of Quadrilaterals
+## A Família dos Quadriláteros
 
-| Name | Properties |
+| Nome | Propriedades |
 | --- | --- |
-| Trapezoid | exactly one pair of parallel sides |
-| Parallelogram | both pairs of opposite sides parallel |
-| Rectangle | parallelogram with four right angles |
-| Rhombus | parallelogram with four equal sides |
-| Square | rectangle that is also a rhombus: four equal sides and four right angles |
-| Kite | two pairs of adjacent sides equal |
+| Trapézio | exatamente um par de lados paralelos |
+| Paralelogramo | ambos os pares de lados opostos paralelos |
+| Retângulo | paralelogramo com quatro ângulos retos |
+| Losango | paralelogramo com quatro lados iguais |
+| Quadrado | retângulo que também é losango: quatro lados iguais e quatro ângulos retos |
+| Pipa (deltoide) | dois pares de lados adjacentes iguais |
 
-## The Hierarchy
+## A Hierarquia
 
-These names nest inside each other:
+Esses nomes se encaixam uns dentro dos outros:
 
-- Every rectangle is a parallelogram.
-- Every rhombus is a parallelogram.
-- Every square is a rectangle **and** a rhombus (and therefore also a parallelogram).
+- Todo retângulo é um paralelogramo.
+- Todo losango é um paralelogramo.
+- Todo quadrado é um retângulo **e** um losango (e, portanto, também um paralelogramo).
 
-So a square earns all five labels at once, while a trapezoid earns only its own.
+Assim, um quadrado recebe todos os cinco rótulos ao mesmo tempo, enquanto um trapézio recebe apenas o seu próprio.
 
-Opposite sides of a parallelogram are not only parallel but also equal in length, and opposite angles are equal.
+Os lados opostos de um paralelogramo não são apenas paralelos, mas também iguais em comprimento, e os ângulos opostos são iguais.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-A quadrilateral has four equal sides and no right angles. What is it?
+Um quadrilátero tem quatro lados iguais e nenhum ângulo reto. O que ele é?
 
-*Solution*
+*Solução*
 
-Four equal sides make it a rhombus. Without right angles it is not a square or a rectangle. Classification: rhombus (which is also a parallelogram).
+Quatro lados iguais o tornam um losango. Sem ângulos retos, ele não é um quadrado nem um retângulo. Classificação: losango (que também é um paralelogramo).
 
-**Example**
+**Exemplo**
 
-A quadrilateral has one pair of parallel sides of lengths 9 and 5. Can it be a parallelogram?
+Um quadrilátero tem um par de lados paralelos de comprimentos 9 e 5. Ele pode ser um paralelogramo?
 
-*Solution*
+*Solução*
 
-No. A parallelogram needs *both* pairs of opposite sides parallel, which forces opposite sides to be equal in length. Since $9 \neq 5$, this shape is a trapezoid.
+Não. Um paralelogramo precisa de *ambos* os pares de lados opostos paralelos, o que obriga os lados opostos a serem iguais em comprimento. Como $9 \neq 5$, essa figura é um trapézio.
 
-## Summary
+## Resumo
 
-- Quadrilateral: four sides; interior angles total $360^\circ$.
-- Trapezoid → parallelogram → rectangle/rhombus → square is the nesting order.
-- A square is simultaneously a rectangle, a rhombus, and a parallelogram.
+- Quadrilátero: quatro lados; os ângulos internos somam $360^\circ$.
+- Trapézio → paralelogramo → retângulo/losango → quadrado é a ordem de encaixe.
+- Um quadrado é simultaneamente um retângulo, um losango e um paralelogramo.

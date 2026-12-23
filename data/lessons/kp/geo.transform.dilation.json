@@ -1,29 +1,29 @@
 [
   {
-    "label": "Scaling about a point",
-    "section": "Scaling about a point",
+    "label": "Ampliação em relação a um ponto",
+    "section": "Escala em torno de um ponto",
     "subgoals": [
-      "Define a dilation",
-      "Apply a factor to a length",
-      "Explain why the centre is fixed"
+      "Definir uma dilatação",
+      "Aplicar um fator a um comprimento",
+      "Explicar por que o centro fica fixo"
     ]
   },
   {
-    "label": "Factors below one",
-    "section": "Factors below one",
+    "label": "Fatores menores que um",
+    "section": "Fatores menores que um",
     "subgoals": [
-      "Shrink with a fraction factor",
-      "Reflect with a negative factor",
-      "Keep the shape either way"
+      "Reduzir com um fator fracionário",
+      "Refletir com um fator negativo",
+      "Manter a forma de qualquer maneira"
     ]
   },
   {
-    "label": "Dilations and similar figures",
-    "section": "Dilations and similar figures",
+    "label": "Dilatações e figuras semelhantes",
+    "section": "Dilatações e figuras semelhantes",
     "subgoals": [
-      "Relate similarity to a dilation",
-      "Name the rigid motion allowed with it",
-      "Derive the area scaling"
+      "Relacionar semelhança a uma dilatação",
+      "Nomear o movimento rígido permitido com ela",
+      "Deduzir a escala da área"
     ]
   }
 ]

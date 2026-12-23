@@ -1,29 +1,29 @@
 [
   {
-    "label": "Altitudes and the orthocenter",
-    "section": "Altitudes and the orthocenter",
+    "label": "Alturas e o ortocentro",
+    "section": "Alturas e o ortocentro",
     "subgoals": [
-      "Identify the given information for altitudes and the orthocenter.",
-      "Apply the relationship in altitudes and the orthocenter.",
-      "Check the result against the original orthocenter problem."
+      "Identificar as informações dadas para alturas e o ortocentro.",
+      "Aplicar a relação em alturas e o ortocentro.",
+      "Verificar o resultado em relação ao problema original do ortocentro."
     ]
   },
   {
-    "label": "Coordinates of the orthocenter",
-    "section": "Coordinates of the orthocenter",
+    "label": "Coordenadas do ortocentro",
+    "section": "Coordenadas do ortocentro",
     "subgoals": [
-      "Identify the given information for coordinates of the orthocenter.",
-      "Apply the relationship in coordinates of the orthocenter.",
-      "Check the result against the original orthocenter problem."
+      "Identificar as informações dadas para coordenadas do ortocentro.",
+      "Aplicar a relação em coordenadas do ortocentro.",
+      "Verificar o resultado em relação ao problema original do ortocentro."
     ]
   },
   {
-    "label": "Right and obtuse cases",
-    "section": "Right and obtuse cases",
+    "label": "Casos retângulo e obtusângulo",
+    "section": "Casos retângulo e obtusângulo",
     "subgoals": [
-      "Identify the given information for right and obtuse cases.",
-      "Apply the relationship in right and obtuse cases.",
-      "Check the result against the original orthocenter problem."
+      "Identificar as informações dadas para os casos retângulo e obtusângulo.",
+      "Aplicar a relação nos casos retângulo e obtusângulo.",
+      "Verificar o resultado em relação ao problema original do ortocentro."
     ]
   }
 ]

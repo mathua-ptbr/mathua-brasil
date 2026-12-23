@@ -1,29 +1,29 @@
 [
   {
-    "label": "Same shape, different size",
-    "section": "Same shape, different size",
+    "label": "Mesma forma, tamanho diferente",
+    "section": "Mesma forma, tamanho diferente",
     "subgoals": [
-      "Define similar figures",
-      "State what the scale factor compares",
-      "Read a ratio from two corresponding sides"
+      "Definir figuras semelhantes",
+      "Enunciar o que o fator de escala compara",
+      "Ler uma razão a partir de dois lados correspondentes"
     ]
   },
   {
-    "label": "The ratio is constant",
-    "section": "The ratio is constant",
+    "label": "A razão é constante",
+    "section": "A razão é constante",
     "subgoals": [
-      "Apply one ratio to every pair",
-      "Match corresponding sides",
-      "Compute a side from the ratio"
+      "Aplicar uma mesma razão a todos os pares",
+      "Emparelhar lados correspondentes",
+      "Calcular um lado a partir da razão"
     ]
   },
   {
-    "label": "What similarity preserves",
-    "section": "What similarity preserves",
+    "label": "O que a semelhança preserva",
+    "section": "O que a semelhança preserva",
     "subgoals": [
-      "Name what is preserved",
-      "Scale an area by the square",
-      "Scale a volume by the cube"
+      "Nomear o que é preservado",
+      "Escalar uma área pelo quadrado",
+      "Escalar um volume pelo cubo"
     ]
   }
 ]

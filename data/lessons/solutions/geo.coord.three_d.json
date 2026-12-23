@@ -1,15 +1,15 @@
 {
   "concept": "geo.coord.three_d",
-  "setup": "Two points differ by ([[dx]], [[dy]], [[dz]]).",
+  "setup": "Dois pontos diferem em ([[dx]], [[dy]], [[dz]]).",
   "steps": [
     {
       "fact": "dx",
-      "say": "The x difference is [[dx]]."
+      "say": "A diferença em x é [[dx]]."
     },
     {
       "fact": "dy",
-      "say": "The y difference is [[dy]]."
+      "say": "A diferença em y é [[dy]]."
     }
   ],
-  "answer": "The squared distance is [[sq]]."
+  "answer": "A distância ao quadrado é [[sq]]."
 }

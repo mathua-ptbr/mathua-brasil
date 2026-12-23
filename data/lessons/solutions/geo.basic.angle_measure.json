@@ -1,17 +1,17 @@
 {
   "concept": "geo.basic.angle_measure",
-  "setup": "The angle in question measures [[given]] degrees.",
+  "setup": "O ângulo em questão mede [[given]] graus.",
   "steps": [
     {
       "fact": "missing",
-      "say": "A straight angle is 180 degrees — a full turn of the arm from one ray to the opposite one — so the remainder is 180 − [[given]] = [[missing]].",
+      "say": "Um ângulo raso mede 180 graus — uma volta completa do braço de uma semirreta até a semirreta oposta — então o restante é 180 − [[given]] = [[missing]].",
       "optional": true
     },
     {
       "fact": "cls",
-      "say": "Angles are named by their size: acute is under 90, right is exactly 90, obtuse is over 90 but under 180, and straight is 180. [[given]] degrees is therefore a [[cls]].",
+      "say": "Os ângulos são nomeados pelo seu tamanho: agudo é menor que 90, reto é exatamente 90, obtuso é maior que 90 mas menor que 180, e raso é 180. Portanto, [[given]] graus é um ângulo [[cls]].",
       "optional": true
     }
   ],
-  "answer": "So the answer is [[answer]]."
+  "answer": "Portanto, a resposta é [[answer]]."
 }

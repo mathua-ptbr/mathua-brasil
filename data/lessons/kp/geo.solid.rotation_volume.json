@@ -1,29 +1,29 @@
 [
   {
-    "label": "The disc method",
-    "section": "The disc method",
+    "label": "O método dos discos",
+    "section": "O método dos discos",
     "subgoals": [
-      "Take a thin slice",
-      "Square the radius",
-      "Integrate"
+      "Tomar uma fatia fina",
+      "Elevar o raio ao quadrado",
+      "Integrar"
     ]
   },
   {
-    "label": "Constant radius",
-    "section": "Constant radius",
+    "label": "Raio constante",
+    "section": "Raio constante",
     "subgoals": [
-      "Pull out the constant",
-      "Multiply by the height",
-      "Recognise a cylinder"
+      "Colocar a constante em evidência",
+      "Multiplicar pela altura",
+      "Reconhecer um cilindro"
     ]
   },
   {
-    "label": "The washer method",
-    "section": "The washer method",
+    "label": "O método das arruelas",
+    "section": "O método das arruelas",
     "subgoals": [
-      "Subtract squared radii",
-      "Integrate the area",
-      "Check the inner curve"
+      "Subtrair os raios ao quadrado",
+      "Integrar a área",
+      "Verificar a curva interna"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The normal form of a line
+# A forma normal de uma reta
 
-Writing a line as ax+by=c exposes its normal vector (a,b). The distance from the origin follows by dividing c by the normal length.
+Escrever uma reta como ax+by=c expõe seu vetor normal (a,b). A distância até a origem segue dividindo c pelo comprimento do vetor normal.
 
-## The normal vector
+## O vetor normal
 
-The coefficients a and b form a vector perpendicular to the line, because moving along the line leaves ax+by unchanged.
+Os coeficientes a e b formam um vetor perpendicular à reta, porque deslocar-se ao longo da reta deixa ax+by inalterado.
 
-## Distance to the origin
+## Distância até a origem
 
-The distance is the absolute value of c divided by the square root of a squared plus b squared.
+A distância é o valor absoluto de c dividido pela raiz quadrada de a ao quadrado mais b ao quadrado.
 
-## Parallel lines
+## Retas paralelas
 
-Two lines in normal form are parallel exactly when their normal vectors are scalar multiples.
+Duas retas na forma normal são paralelas exatamente quando seus vetores normais são múltiplos escalares.
 
-To check your understanding, read the coefficients, take absolute c and compare normals.
+Para verificar sua compreensão, leia os coeficientes, tome o valor absoluto de c e compare os vetores normais.
 
-The normal form reads the geometry of a line directly from its coefficients.
+A forma normal lê a geometria de uma reta diretamente de seus coeficientes.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

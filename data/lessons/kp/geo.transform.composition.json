@@ -1,29 +1,29 @@
 [
   {
-    "label": "Applying transformations in order",
-    "section": "Applying transformations in order",
+    "label": "Aplicar transformações em ordem",
+    "section": "Aplicando transformações em ordem",
     "subgoals": [
-      "Identify the given information for applying transformations in order.",
-      "Apply the relationship in applying transformations in order.",
-      "Check the result against the original transformation composition problem."
+      "Identificar as informações dadas para aplicar transformações em ordem.",
+      "Aplicar a relação ao aplicar transformações em ordem.",
+      "Conferir o resultado com o problema original de composição de transformações."
     ]
   },
   {
-    "label": "Inverse compositions",
-    "section": "Inverse compositions",
+    "label": "Composições inversas",
+    "section": "Composições inversas",
     "subgoals": [
-      "Identify the given information for inverse compositions.",
-      "Apply the relationship in inverse compositions.",
-      "Check the result against the original transformation composition problem."
+      "Identificar as informações dadas para composições inversas.",
+      "Aplicar a relação em composições inversas.",
+      "Conferir o resultado com o problema original de composição de transformações."
     ]
   },
   {
-    "label": "Coordinates and fixed points",
-    "section": "Coordinates and fixed points",
+    "label": "Coordenadas e pontos fixos",
+    "section": "Coordenadas e pontos fixos",
     "subgoals": [
-      "Identify the given information for coordinates and fixed points.",
-      "Apply the relationship in coordinates and fixed points.",
-      "Check the result against the original transformation composition problem."
+      "Identificar as informações dadas para coordenadas e pontos fixos.",
+      "Aplicar a relação em coordenadas e pontos fixos.",
+      "Conferir o resultado com o problema original de composição de transformações."
     ]
   }
 ]

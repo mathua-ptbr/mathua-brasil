@@ -1,7 +1,7 @@
 [
   {
     "label": "Definição de radicais",
-    "section": "Definition of radicals",
+    "section": "Definição de radicais",
     "subgoals": [
       "Identificar o radicando e o índice",
       "Reescrever raízes quadradas como potências",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Propriedades dos radicais",
-    "section": "Properties",
+    "section": "Propriedades",
     "subgoals": [
       "Aplicar a regra do produto para radicais",
       "Extrair fatores quadrados perfeitos",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Racionalização do denominador",
-    "section": "Rationalizing the denominator",
+    "section": "Racionalização do denominador",
     "subgoals": [
       "Remover um radical do denominador",
       "Multiplicar o numerador e o denominador",

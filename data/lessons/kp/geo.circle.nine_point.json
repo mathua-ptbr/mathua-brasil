@@ -1,29 +1,29 @@
 [
   {
-    "label": "The nine points",
-    "section": "The nine points",
+    "label": "Os nove pontos",
+    "section": "Os nove pontos",
     "subgoals": [
-      "Count the midpoints",
-      "Count the feet",
-      "Count the upper midpoints"
+      "Contar os pontos médios",
+      "Contar os pés",
+      "Contar os pontos médios superiores"
     ]
   },
   {
-    "label": "The radius",
-    "section": "The radius",
+    "label": "O raio",
+    "section": "O raio",
     "subgoals": [
-      "Halve the circumradius",
-      "Locate the centre",
-      "Compare with the circumcircle"
+      "Dividir o raio da circunferência circunscrita pela metade",
+      "Localizar o centro",
+      "Comparar com a circunferência circunscrita"
     ]
   },
   {
-    "label": "The Euler line",
-    "section": "The Euler line",
+    "label": "A reta de Euler",
+    "section": "A reta de Euler",
     "subgoals": [
-      "Place the centre",
-      "Name the line",
-      "Relate the two centres"
+      "Posicionar o centro",
+      "Nomear a reta",
+      "Relacionar os dois centros"
     ]
   }
 ]

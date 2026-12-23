@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distance preservation",
-    "section": "Distance preservation",
+    "label": "Preservação de distâncias",
+    "section": "Preservação de distâncias",
     "subgoals": [
-      "Identify the given information for distance preservation.",
-      "Apply the relationship in distance preservation.",
-      "Check the result against the original isometry problem."
+      "Identificar as informações dadas para a preservação de distâncias.",
+      "Aplicar a relação na preservação de distâncias.",
+      "Conferir o resultado com o problema original de isometria."
     ]
   },
   {
-    "label": "Orientation",
-    "section": "Orientation",
+    "label": "Orientação",
+    "section": "Orientação",
     "subgoals": [
-      "Identify the given information for orientation.",
-      "Apply the relationship in orientation.",
-      "Check the result against the original isometry problem."
+      "Identificar as informações dadas para a orientação.",
+      "Aplicar a relação na orientação.",
+      "Conferir o resultado com o problema original de isometria."
     ]
   },
   {
-    "label": "Classifying an isometry",
-    "section": "Classifying an isometry",
+    "label": "Classificar uma isometria",
+    "section": "Classificando uma isometria",
     "subgoals": [
-      "Identify the given information for classifying an isometry.",
-      "Apply the relationship in classifying an isometry.",
-      "Check the result against the original isometry problem."
+      "Identificar as informações dadas para classificar uma isometria.",
+      "Aplicar a relação na classificação de uma isometria.",
+      "Conferir o resultado com o problema original de isometria."
     ]
   }
 ]

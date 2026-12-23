@@ -1,29 +1,29 @@
 [
   {
-    "label": "The step",
-    "section": "The step",
+    "label": "O passo",
+    "section": "O passo",
     "subgoals": [
-      "Read the notation",
-      "Reduce the step",
-      "Count vertices"
+      "Ler a notação",
+      "Reduzir o passo",
+      "Contar os vértices"
     ]
   },
   {
-    "label": "The cycles",
-    "section": "The cycles",
+    "label": "Os ciclos",
+    "section": "Os ciclos",
     "subgoals": [
-      "Take the gcd",
-      "Count components",
-      "Check a pentagram"
+      "Calcular o MDC",
+      "Contar os componentes",
+      "Verificar um pentagrama"
     ]
   },
   {
-    "label": "The turning angle",
-    "section": "The turning angle",
+    "label": "O ângulo de giro",
+    "section": "O ângulo de giro",
     "subgoals": [
-      "Compute the turn",
-      "Close the cycle",
-      "Count edges"
+      "Calcular o giro",
+      "Fechar o ciclo",
+      "Contar as arestas"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Truncated cones
+# Troncos de cone
 
-A truncated cone is the part of a cone between two parallel planes. Its volume depends on the two radii and the height between them.
+Um tronco de cone é a parte de um cone entre dois planos paralelos. Seu volume depende dos dois raios e da altura entre eles.
 
-## The volume formula
+## A fórmula do volume
 
-A frustum with radii R and r and height h has volume pi h over 3 times R squared plus R r plus r squared.
+Um tronco com raios R e r e altura h tem volume pi h sobre 3 vezes R ao quadrado mais R r mais r ao quadrado.
 
-## The quadratic factor
+## O fator quadrático
 
-The factor R squared plus R r plus r squared is the average of the three pairwise products of the two radii. It reduces to three r squared when the radii are equal.
+O fator R ao quadrado mais R r mais r ao quadrado é a média dos três produtos dois a dois dos dois raios. Ele se reduz a três r ao quadrado quando os raios são iguais.
 
-## Slant height
+## Geratriz
 
-The slant height is the hypotenuse of a right triangle with legs equal to the height and the difference of the radii.
+A geratriz é a hipotenusa de um triângulo retângulo cujos catetos são iguais à altura e à diferença dos raios.
 
-To check your understanding, square both radii, set the radii equal and form the right triangle.
+Para verificar seu entendimento, eleve ambos os raios ao quadrado, iguale os raios e forme o triângulo retângulo.
 
-A frustum volume interpolates between two cylinders.
+O volume de um tronco interpola entre dois cilindros.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,27 +1,27 @@
-# Spheres
+# Esferas
 
-This lesson develops spheres through three connected ideas. Each section adds one layer, gives a worked way to think about the figure and ends with what you should be able to do.
+Esta aula desenvolve as esferas por meio de três ideias conectadas. Cada seção acrescenta uma camada, apresenta uma forma trabalhada de pensar sobre a figura e termina com o que você deve ser capaz de fazer.
 
-## Parts of a Sphere
+## Partes de uma Esfera
 
-Parts of a Sphere is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Partes de uma Esfera é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer o padrão primeiro, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in parts of a sphere.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identificar os objetos e rótulos usados em partes de uma esfera.
+- Aplicar a relação a um exemplo numérico ou de coordenadas.
+- Conferir a resposta com a geometria e com as outras seções.
 
 ## Volume
 
-Volume is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Volume é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer o padrão primeiro, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in volume.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identificar os objetos e rótulos usados em volume.
+- Aplicar a relação a um exemplo numérico ou de coordenadas.
+- Conferir a resposta com a geometria e com as outras seções.
 
-## Surface Area
+## Área da Superfície
 
-Surface Area is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Área da Superfície é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e confira cada afirmação com o desenho. O objetivo é reconhecer o padrão primeiro, depois aplicar a regra e, por fim, verificar o resultado.
 
-- Identify the objects and labels used in surface area.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identificar os objetos e rótulos usados em área da superfície.
+- Aplicar a relação a um exemplo numérico ou de coordenadas.
+- Conferir a resposta com a geometria e com as outras seções.

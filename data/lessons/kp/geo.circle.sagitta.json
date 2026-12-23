@@ -1,29 +1,29 @@
 [
   {
-    "label": "Chord and sagitta",
-    "section": "Chord and sagitta",
+    "label": "Corda e flecha",
+    "section": "Corda e flecha",
     "subgoals": [
-      "Identify the given information for chord and sagitta.",
-      "Apply the relationship in chord and sagitta.",
-      "Check the result against the original sagitta problem."
+      "Identificar as informações dadas para corda e flecha.",
+      "Aplicar a relação em corda e flecha.",
+      "Verificar o resultado com o problema original da flecha."
     ]
   },
   {
-    "label": "Radius from chord and sagitta",
-    "section": "Radius from chord and sagitta",
+    "label": "Raio a partir da corda e da flecha",
+    "section": "Raio a partir da corda e da flecha",
     "subgoals": [
-      "Identify the given information for radius from chord and sagitta.",
-      "Apply the relationship in radius from chord and sagitta.",
-      "Check the result against the original sagitta problem."
+      "Identificar as informações dadas para o raio a partir da corda e da flecha.",
+      "Aplicar a relação no raio a partir da corda e da flecha.",
+      "Verificar o resultado com o problema original da flecha."
     ]
   },
   {
-    "label": "The central angle",
-    "section": "The central angle",
+    "label": "O ângulo central",
+    "section": "O ângulo central",
     "subgoals": [
-      "Identify the given information for the central angle.",
-      "Apply the relationship in the central angle.",
-      "Check the result against the original sagitta problem."
+      "Identificar as informações dadas para o ângulo central.",
+      "Aplicar a relação no ângulo central.",
+      "Verificar o resultado com o problema original da flecha."
     ]
   }
 ]

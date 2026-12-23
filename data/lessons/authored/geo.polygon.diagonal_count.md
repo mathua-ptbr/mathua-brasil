@@ -1,21 +1,21 @@
-# Counting polygon diagonals
+# Contagem de diagonais de polígonos
 
-## Counting diagonals
+## Contagem de diagonais
 
-A diagonal joins two nonadjacent vertices of a polygon. From each vertex there are n - 3 diagonals, and each diagonal is counted twice, so the total is n(n - 3)/2.
+Uma diagonal une dois vértices não adjacentes de um polígono. De cada vértice partem n - 3 diagonais, e cada diagonal é contada duas vezes, então o total é n(n - 3)/2.
 
-The formula applies to convex polygons and to simple polygons counted combinatorially. It counts segments, not crossings.
+A fórmula se aplica a polígonos convexos e a polígonos simples contados combinatorialmente. Ela conta segmentos, não cruzamentos.
 
-## Recovering the side count
+## Recuperando o número de lados
 
-If the number of diagonals is known, solve n(n - 3)/2 = D. The positive integer solution is the number of sides. A quick estimate places n between the square root of 2D and that value plus 3.
+Se o número de diagonais é conhecido, resolva n(n - 3)/2 = D. A solução inteira positiva é o número de lados. Uma estimativa rápida coloca n entre a raiz quadrada de 2D e esse valor mais 3.
 
-Check the solution by substituting it back into the formula. A non-integer solution means the given diagonal count does not belong to a polygon.
+Verifique a solução substituindo-a de volta na fórmula. Uma solução não inteira significa que o número de diagonais dado não pertence a um polígono.
 
-## All segments
+## Todos os segmentos
 
-The total number of segments joining pairs of vertices is n(n - 1)/2. This includes the n sides and all diagonals. Subtracting n sides leaves the diagonal count.
+O número total de segmentos que unem pares de vértices é n(n - 1)/2. Isso inclui os n lados e todas as diagonais. Subtraindo os n lados, obtém-se a contagem de diagonais.
 
-The two formulas are consistent. Use the total-segment formula as a check on the diagonal formula.
+As duas fórmulas são consistentes. Use a fórmula do total de segmentos como verificação da fórmula das diagonais.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

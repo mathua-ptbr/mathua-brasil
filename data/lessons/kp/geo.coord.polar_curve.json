@@ -1,29 +1,29 @@
 [
   {
-    "label": "Polar coordinates",
-    "section": "Polar coordinates",
+    "label": "Coordenadas polares",
+    "section": "Coordenadas polares",
     "subgoals": [
-      "Read r",
-      "Read theta",
-      "Convert to x and y"
+      "Ler r",
+      "Ler teta",
+      "Converter para x e y"
     ]
   },
   {
-    "label": "Circles through the origin",
-    "section": "Circles through the origin",
+    "label": "Circunferências que passam pela origem",
+    "section": "Circunferências que passam pela origem",
     "subgoals": [
-      "Read the coefficient",
-      "Halve it for the radius",
-      "Locate the centre"
+      "Ler o coeficiente",
+      "Dividir por dois para obter o raio",
+      "Localizar o centro"
     ]
   },
   {
-    "label": "Symmetry",
-    "section": "Symmetry",
+    "label": "Simetria",
+    "section": "Simetria",
     "subgoals": [
-      "Replace theta",
-      "Compare the equation",
-      "Read the symmetry"
+      "Substituir teta",
+      "Comparar a equação",
+      "Identificar a simetria"
     ]
   }
 ]

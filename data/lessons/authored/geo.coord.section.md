@@ -1,13 +1,13 @@
-# The section formula
+# A fórmula da secção
 
-## Dividing a segment in a ratio
+## Dividindo um segmento em uma razão
 
-The section formula finds a point that divides a segment in a given ratio. For A = (x1, y1) and B = (x2, y2), a point P that divides AB in the ratio m:n has coordinates ((n x1 + m x2)/(m+n), (n y1 + m y2)/(m+n)). The ratio counts parts from A to P and from P to B. If m = 2 and n = 3, P is closer to A, at two fifths of the way from A to B.
+A fórmula da secção encontra um ponto que divide um segmento em uma razão dada. Para A = (x1, y1) e B = (x2, y2), um ponto P que divide AB na razão m:n tem coordenadas ((n x1 + m x2)/(m+n), (n y1 + m y2)/(m+n)). A razão conta as partes de A até P e de P até B. Se m = 2 e n = 3, P está mais próximo de A, a dois quintos do caminho de A até B.
 
-## The midpoint as a special case
+## O ponto médio como caso especial
 
-A midpoint divides a segment in the ratio 1:1. The section formula becomes the average of the endpoints: ((x1 + x2)/2, (y1 + y2)/2). If A = (2, 5) and B = (8, 1), the midpoint is (5, 3). The midpoint is the natural check for the general formula because the two weights are equal.
+Um ponto médio divide um segmento na razão 1:1. A fórmula da secção torna-se a média dos extremos: ((x1 + x2)/2, (y1 + y2)/2). Se A = (2, 5) e B = (8, 1), o ponto médio é (5, 3). O ponto médio é a verificação natural para a fórmula geral porque os dois pesos são iguais.
 
-## Recovering an endpoint
+## Recuperando um extremo
 
-If P, A and the ratio are known, recover B by reversing the division. The vector from A to P is m parts of the full vector, so the full vector is (m+n)/m times AP. Then B = A plus the full vector. Checking that P lies between A and B catches a reversed ratio. The same vector method works for negative coordinates.
+Se P, A e a razão são conhecidos, recupere B invertendo a divisão. O vetor de A até P corresponde a m partes do vetor completo, então o vetor completo é (m+n)/m vezes AP. Então B = A mais o vetor completo. Verificar que P está entre A e B detecta uma razão invertida. O mesmo método vetorial funciona para coordenadas negativas.

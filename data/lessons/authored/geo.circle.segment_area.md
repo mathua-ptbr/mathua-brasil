@@ -1,21 +1,21 @@
-# Circular segments
+# Segmentos circulares
 
-A segment is the part of a disc between a chord and its arc. Its area is the sector minus the triangle formed by the two radii and the chord.
+Um segmento é a parte de um disco entre uma corda e seu arco. Sua área é o setor menos o triângulo formado pelos dois raios e pela corda.
 
-## Subtracting the triangle
+## Subtraindo o triângulo
 
-The sector contains the triangle with the two radii and the chord as sides. Removing that triangle leaves the segment.
+O setor contém o triângulo que tem os dois raios e a corda como lados. Remover esse triângulo deixa o segmento.
 
-## The sector term
+## O termo do setor
 
-The sector area is theta over 360 times pi r squared. The triangle area is one half r squared sin theta.
+A área do setor é theta sobre 360 vezes pi r ao quadrado. A área do triângulo é um meio de r ao quadrado vezes seno de theta.
 
-## Small and large segments
+## Segmentos pequenos e grandes
 
-A chord divides a disc into two segments whose areas add to the disc. The smaller segment uses the smaller central angle.
+Uma corda divide um disco em dois segmentos cujas áreas somam a área do disco. O segmento menor usa o menor ângulo central.
 
-To check your understanding, name the two pieces, use the angle fraction and add the two segments.
+Para verificar sua compreensão, nomeie as duas partes, use a fração do ângulo e some os dois segmentos.
 
-A segment is a sector with a triangle removed.
+Um segmento é um setor com um triângulo removido.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

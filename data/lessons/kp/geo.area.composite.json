@@ -1,29 +1,29 @@
 [
   {
-    "label": "Decomposing a Figure",
-    "section": "Decomposing a Figure",
+    "label": "Decompondo uma Figura",
+    "section": "Decompor uma figura",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e os rótulos.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   },
   {
-    "label": "Adding Regions",
-    "section": "Adding Regions",
+    "label": "Somando Regiões",
+    "section": "Somar regiões",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e os rótulos.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   },
   {
-    "label": "Subtracting Regions",
-    "section": "Subtracting Regions",
+    "label": "Subtraindo Regiões",
+    "section": "Subtrair regiões",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e os rótulos.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   }
 ]

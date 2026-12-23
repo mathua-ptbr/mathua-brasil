@@ -1,21 +1,21 @@
-# Volumes of revolution
+# Volumes de revolução
 
-Rotating a region about an axis produces a solid whose volume can be computed by adding up thin discs. Each disc has area pi r squared and thickness dx.
+Girar uma região em torno de um eixo produz um sólido cujo volume pode ser calculado somando discos finos. Cada disco tem área pi r ao quadrado e espessura dx.
 
-## The disc method
+## O método dos discos
 
-A slice of thickness dx at distance x from the axis has radius r(x). Its volume is pi r(x) squared dx, and the solid volume is the integral.
+Uma fatia de espessura dx a uma distância x do eixo tem raio r(x). Seu volume é pi r(x) ao quadrado dx, e o volume do sólido é a integral.
 
-## Constant radius
+## Raio constante
 
-When the radius is constant over a height h, the integral gives pi r squared h, the volume of a cylinder.
+Quando o raio é constante ao longo de uma altura h, a integral resulta em pi r ao quadrado h, o volume de um cilindro.
 
-## The washer method
+## O método das arruelas
 
-A region between two curves produces washers. The area of a washer is pi times the difference of the squared outer and inner radii.
+Uma região entre duas curvas produz arruelas. A área de uma arruela é pi vezes a diferença entre os quadrados dos raios externo e interno.
 
-To check your understanding, take a thin slice, pull out the constant and subtract squared radii.
+Para verificar seu entendimento, tome uma fatia fina, coloque a constante em evidência e subtraia os quadrados dos raios.
 
-A solid of revolution is a stack of discs.
+Um sólido de revolução é uma pilha de discos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

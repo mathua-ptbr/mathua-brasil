@@ -1,29 +1,29 @@
 [
   {
-    "label": "Measuring an Arc",
-    "section": "Measuring an Arc",
+    "label": "Medindo um arco",
+    "section": "Medida de um arco",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Inscribed Angles",
-    "section": "Inscribed Angles",
+    "label": "Ângulos inscritos",
+    "section": "Ângulos inscritos",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Arc Length",
-    "section": "Arc Length",
+    "label": "Comprimento do arco",
+    "section": "Comprimento de arco",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "geo.basic.vertical",
-  "setup": "Two straight lines intersect, and an angle adjacent to the target angle measures [[adjacent]] degrees.",
+  "setup": "Duas retas se intersectam, e um ângulo adjacente ao ângulo procurado mede [[adjacent]] graus.",
   "steps": [
     {
       "fact": "adjacent",
-      "say": "Adjacent angles along a straight line are supplementary and sum to 180 degrees, so the target angle measures 180 - [[adjacent]] = [[a]] degrees."
+      "say": "Ângulos adjacentes ao longo de uma reta são suplementares e somam 180 graus, então o ângulo procurado mede 180 - [[adjacent]] = [[a]] graus."
     },
     {
       "fact": "a",
-      "say": "Opposite angles formed by two intersecting lines are vertical angles, which are always equal. Therefore, the vertical angle also measures [[a]] degrees."
+      "say": "Ângulos opostos formados por duas retas que se intersectam são ângulos opostos pelo vértice, que são sempre iguais. Portanto, o ângulo oposto pelo vértice também mede [[a]] graus."
     }
   ],
-  "answer": "The vertical angle measures [[a]] degrees."
+  "answer": "O ângulo oposto pelo vértice mede [[a]] graus."
 }

@@ -1,27 +1,27 @@
-# Similarity criteria
+# Critérios de semelhança
 
-This lesson develops similarity criteria through three connected ideas. Each section adds one layer, gives a worked way to think about the figure and ends with what you should be able to do.
+Esta aula desenvolve os critérios de semelhança por meio de três ideias conectadas. Cada seção acrescenta uma camada, apresenta uma forma resolvida de pensar sobre a figura e termina com o que você deve ser capaz de fazer.
 
-## What Similarity Requires
+## O que a semelhança exige
 
-What Similarity Requires is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+O que a semelhança exige é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e verifique cada afirmação em relação ao desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, conferir o resultado.
 
-- Identify the objects and labels used in what similarity requires.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados no que a semelhança exige.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta em relação à geometria e às outras seções.
 
-## AA, SSS and SAS
+## AA, LLL e LAL
 
-AA, SSS and SAS is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+AA, LLL e LAL é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e verifique cada afirmação em relação ao desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, conferir o resultado.
 
-- Identify the objects and labels used in aa, sss and sas.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados em AA, LLL e LAL.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta em relação à geometria e às outras seções.
 
-## Using Similarity
+## Usando a semelhança
 
-Using Similarity is one part of the larger picture. Read the statements below, draw a small example and check each claim against the drawing. The aim is to recognise the pattern first, then apply the rule and finally check the result.
+Usando a semelhança é uma parte do quadro mais amplo. Leia as afirmações abaixo, desenhe um pequeno exemplo e verifique cada afirmação em relação ao desenho. O objetivo é reconhecer primeiro o padrão, depois aplicar a regra e, por fim, conferir o resultado.
 
-- Identify the objects and labels used in using similarity.
-- Apply the relationship to a numerical or coordinate example.
-- Check the answer against the geometry and the other sections.
+- Identifique os objetos e rótulos usados no uso da semelhança.
+- Aplique a relação a um exemplo numérico ou de coordenadas.
+- Confira a resposta em relação à geometria e às outras seções.

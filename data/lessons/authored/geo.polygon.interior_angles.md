@@ -1,25 +1,25 @@
-# The interior-angle sum of a polygon
+# A soma dos ângulos internos de um polígono
 
-## Triangulating the polygon
+## Triangular o polígono
 
-Drawing all the diagonals from one vertex cuts a polygon with \(n\) sides into \(n-2\) triangles. Each triangle's angles sum to 180 degrees, and together they account for every interior angle of the polygon exactly once.
+Traçando todas as diagonais a partir de um vértice, um polígono com \(n\) lados fica dividido em \(n-2\) triângulos. Os ângulos de cada triângulo somam 180 graus e, juntos, eles contam cada ângulo interno do polígono exatamente uma vez.
 
-So the interior angles sum to
+Assim, os ângulos internos somam
 
 \[
 180(n - 2)
 \]
 
-degrees. For a pentagon that is \(180 \times 3 = 540\).
+graus. Para um pentágono, isso é \(180 \times 3 = 540\).
 
-## The formula
+## A fórmula
 
-The formula works for any simple polygon, convex or not, because the triangulation only needs the polygon to have no crossing sides. A quadrilateral gives two triangles and a sum of 360, and a triangle gives one triangle and 180, recovering the facts already known.
+A fórmula funciona para qualquer polígono simples, convexo ou não, porque a triangulação só exige que o polígono não tenha lados que se cruzem. Um quadrilátero dá dois triângulos e uma soma de 360, e um triângulo dá um triângulo e 180, recuperando os fatos já conhecidos.
 
-The number of triangles is always two fewer than the number of sides, which is the whole content of the formula.
+O número de triângulos é sempre dois a menos que o número de lados, e é exatamente isso o que a fórmula expressa.
 
-## Regular polygons
+## Polígonos regulares
 
-In a regular polygon every interior angle is equal, so each is the sum divided by the number of sides. A regular pentagon has interior angles of \(540/5 = 108\) degrees.
+Em um polígono regular, todos os ângulos internos são iguais, então cada um é a soma dividida pelo número de lados. Um pentágono regular tem ângulos internos de \(540/5 = 108\) graus.
 
-Combining the two facts, each interior angle of a regular \(n\)-gon is \(180(n-2)/n\) degrees, which is worth reading as "the sum, shared out equally" rather than memorising separately.
+Combinando os dois fatos, cada ângulo interno de um polígono regular de \(n\) lados é \(180(n-2)/n\) graus, o que vale a pena ler como "a soma, repartida igualmente" em vez de memorizar separadamente.

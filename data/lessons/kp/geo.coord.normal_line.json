@@ -1,29 +1,29 @@
 [
   {
-    "label": "The normal vector",
-    "section": "The normal vector",
+    "label": "O vetor normal",
+    "section": "O vetor normal",
     "subgoals": [
-      "Read the coefficients",
-      "Square them",
-      "Add the squares"
+      "Ler os coeficientes",
+      "Elevá-los ao quadrado",
+      "Somar os quadrados"
     ]
   },
   {
-    "label": "Distance to the origin",
-    "section": "Distance to the origin",
+    "label": "Distância até a origem",
+    "section": "Distância até a origem",
     "subgoals": [
-      "Take absolute c",
-      "Divide by the normal length",
-      "Report the distance"
+      "Tomar o valor absoluto de c",
+      "Dividir pelo comprimento do vetor normal",
+      "Indicar a distância"
     ]
   },
   {
-    "label": "Parallel lines",
-    "section": "Parallel lines",
+    "label": "Retas paralelas",
+    "section": "Retas paralelas",
     "subgoals": [
-      "Compare normals",
-      "Check proportionality",
-      "Declare parallel"
+      "Comparar os vetores normais",
+      "Verificar a proporcionalidade",
+      "Declarar que são paralelas"
     ]
   }
 ]

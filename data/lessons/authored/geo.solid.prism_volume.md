@@ -1,23 +1,23 @@
-# The volume of a prism
+# O volume de um prisma
 
-## Base area times height
+## Área da base vezes altura
 
-A prism has two congruent parallel bases and every cross-section parallel to them is the same region, so its volume is the base area times the height:
+Um prisma tem duas bases paralelas congruentes e toda seção transversal paralela a elas é a mesma região, então seu volume é a área da base vezes a altura:
 
 \[
 V = B\,h.
 \]
 
-A prism with a base of area 24 and a height of 7 has volume 168, whatever shape that base is.
+Um prisma com base de área 24 e altura 7 tem volume 168, qualquer que seja a forma dessa base.
 
-## Any base shape
+## Qualquer formato de base
 
-The formula does not care whether the base is a triangle, a hexagon or a circle, which is why the base's *area* is what the problem supplies rather than its dimensions. That is also what makes it the comparison figure for a pyramid or a cone, whose volume is a third of it.
+A fórmula não se importa se a base é um triângulo, um hexágono ou um círculo, e é por isso que o problema fornece a *área* da base em vez de suas dimensões. É também isso que faz dele a figura de comparação para uma pirâmide ou um cone, cujo volume é um terço do dele.
 
-The distinction from a pyramid is worth stating: a prism has the same cross-section all the way up, and a pyramid's shrinks to a point, so the average cross-section is a third of the base rather than all of it.
+Vale destacar a diferença em relação a uma pirâmide: um prisma tem a mesma seção transversal até o topo, e a de uma pirâmide diminui até um ponto, então a seção transversal média é um terço da base, e não a base inteira.
 
-## Composite solids
+## Sólidos compostos
 
-A solid made of a prism and a pyramid on top is handled by computing the two volumes with their own formulas and adding them. Splitting the solid at the join is the step that makes it two problems rather than a harder one.
+Um sólido formado por um prisma com uma pirâmide em cima é resolvido calculando os dois volumes com suas próprias fórmulas e somando-os. Dividir o sólido na junção é o passo que o transforma em dois problemas, em vez de um problema mais difícil.
 
-For a solid that is a prism with a cylindrical hole, the volume is the outer prism minus the cylinder, which is the same idea read as a subtraction.
+Para um sólido que é um prisma com um furo cilíndrico, o volume é o prisma externo menos o cilindro, que é a mesma ideia lida como uma subtração.

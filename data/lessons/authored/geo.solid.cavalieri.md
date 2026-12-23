@@ -1,21 +1,21 @@
-# Cavalieri's principle
+# Princípio de Cavalieri
 
-Cavalieri's principle says two solids with equal cross-sectional areas at every height have equal volume. The shape of the slices does not matter.
+O princípio de Cavalieri diz que dois sólidos com áreas de seção transversal iguais em todas as alturas têm volumes iguais. A forma das fatias não importa.
 
-## Equal slices
+## Fatias iguais
 
-If every horizontal slice of one solid has the same area as the corresponding slice of another at the same height, the volumes are equal.
+Se cada fatia horizontal de um sólido tem a mesma área que a fatia correspondente de outro sólido na mesma altura, os volumes são iguais.
 
-## Shearing
+## Cisalhamento
 
-A right cylinder can be sheared into an oblique cylinder without changing any slice area, so both have the same volume.
+Um cilindro reto pode ser cisalhado e se transformar em um cilindro oblíquo sem alterar a área de nenhuma fatia, portanto ambos têm o mesmo volume.
 
-## Comparing pyramids
+## Comparando pirâmides
 
-A pyramid and a cone with the same base area and height have equal volume by Cavalieri, because their slices scale identically with height.
+Uma pirâmide e um cone com a mesma área da base e a mesma altura têm volumes iguais pelo princípio de Cavalieri, porque suas fatias variam de forma idêntica com a altura.
 
-To check your understanding, pair the heights, shear the solid and match base areas.
+Para verificar seu entendimento, emparelhe as alturas, cisalhe o sólido e iguale as áreas das bases.
 
-Equal slices at every height force equal volumes.
+Fatias iguais em todas as alturas forçam volumes iguais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

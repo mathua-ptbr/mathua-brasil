@@ -1,15 +1,15 @@
 {
   "concept": "geo.circle.inscribed_angle",
-  "setup": "An arc of the circle subtends a central angle of \\([[central]]\\) degrees, and an inscribed angle subtends the same arc.",
+  "setup": "Um arco da circunferência subentende um ângulo central de \\([[central]]\\) graus, e um ângulo inscrito subentende o mesmo arco.",
   "steps": [
     {
       "fact": "central",
-      "say": "The inscribed-angle theorem relates the two: an angle with its vertex on the circle is half the central angle standing on the same arc."
+      "say": "O teorema do ângulo inscrito relaciona os dois: um ângulo com vértice na circunferência é metade do ângulo central que subentende o mesmo arco."
     },
     {
       "fact": "angle",
-      "say": "Halving \\([[central]]\\) gives \\([[angle]]\\). The same theorem is why an angle inscribed in a semicircle is a right angle, since the central angle there is 180 degrees."
+      "say": "Dividir \\([[central]]\\) por dois resulta em \\([[angle]]\\). Esse mesmo teorema explica por que um ângulo inscrito em uma semicircunferência é reto, já que o ângulo central correspondente é de 180 graus."
     }
   ],
-  "answer": "So the inscribed angle is \\([[angle]]\\) degrees."
+  "answer": "Portanto, o ângulo inscrito mede \\([[angle]]\\) graus."
 }

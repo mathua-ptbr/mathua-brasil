@@ -1,21 +1,21 @@
-# Regular octahedra
+# Octaedros regulares
 
-A regular octahedron has eight equilateral triangular faces. It is dual to the cube: its six vertices sit at the face centres of a cube.
+Um octaedro regular tem oito faces triangulares equiláteras. Ele é dual do cubo: seus seis vértices ficam nos centros das faces de um cubo.
 
-## Faces and edges
+## Faces e arestas
 
-An octahedron has eight faces, six vertices and twelve edges. Four faces meet at every vertex.
+Um octaedro tem oito faces, seis vértices e doze arestas. Quatro faces se encontram em cada vértice.
 
-## The dual cube
+## O cubo dual
 
-Placing a vertex at each face centre of a cube gives an octahedron, and placing a vertex at each face centre of an octahedron gives a cube.
+Colocar um vértice em cada centro de face de um cubo dá um octaedro, e colocar um vértice em cada centro de face de um octaedro dá um cubo.
 
-## Coordinates
+## Coordenadas
 
-The six vertices can be placed at the six signed coordinate directions. The distance between opposite vertices is twice the circumradius.
+Os seis vértices podem ser colocados nas seis direções coordenadas com sinal. A distância entre vértices opostos é o dobro do raio da circunferência circunscrita.
 
-To check your understanding, count the faces, mark cube faces and place the vertices.
+Para verificar seu entendimento, conte as faces, marque as faces do cubo e posicione os vértices.
 
-Eight triangles, six vertices and twelve edges.
+Oito triângulos, seis vértices e doze arestas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

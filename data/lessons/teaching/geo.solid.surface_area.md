@@ -1,59 +1,59 @@
-> Hand-authored lesson for the Mathua project.
-# Surface Area of a Rectangular Prism
+> Aula escrita à mão para o projeto Mathua.
+# Área da superfície de um prisma retangular
 
-The **surface area** of a solid is the total area of all its faces, the amount of wrapping paper needed to cover it exactly. For a rectangular prism, add the areas of the six rectangles.
+A **área da superfície** de um sólido é a área total de todas as suas faces, a quantidade de papel de embrulho necessária para cobri-lo exatamente. Para um prisma retangular, some as áreas dos seis retângulos.
 
-## The Formula
+## A fórmula
 
-Each face appears twice (top/bottom, front/back, left/right):
+Cada face aparece duas vezes (superior/inferior, frontal/traseira, esquerda/direita):
 
-| Pair | Area |
+| Par | Área |
 | --- | --- |
-| top and bottom | $2lw$ |
-| front and back | $2lh$ |
-| left and right | $2wh$ |
+| superior e inferior | $2lw$ |
+| frontal e traseira | $2lh$ |
+| esquerda e direita | $2wh$ |
 
-Adding them:
+Somando-as:
 
 \[SA = 2(lw + lh + wh)\]
 
-Surface area answers come in **square units**, each face contributes an area, not a volume.
+As respostas de área da superfície vêm em **unidades quadradas**, cada face contribui com uma área, não com um volume.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Find the surface area of a prism measuring 5 cm by 4 cm by 3 cm.
+Encontre a área da superfície de um prisma medindo 5 cm por 4 cm por 3 cm.
 
-*Solution*
+*Solução*
 
 \[SA = 2(5 \cdot 4) + 2(5 \cdot 3) + 2(4 \cdot 3)\]
 \[SA = 40 + 30 + 24 = 94\]
 
-The surface area is $94\text{ cm}^2$.
+A área da superfície é $94\text{ cm}^2$.
 
-**Example**
+**Exemplo**
 
-A cube has edges of 2 m. Find its surface area.
+Um cubo tem arestas de 2 m. Encontre sua área da superfície.
 
-*Solution*
+*Solução*
 
-All six faces are $2 \times 2$ squares:
+Todas as seis faces são quadrados de $2 \times 2$:
 
 \[SA = 6 \cdot (2 \cdot 2) = 6 \cdot 4 = 24\]
 
-The surface area is $24\text{ m}^2$.
+A área da superfície é $24\text{ m}^2$.
 
-## Volume vs. Surface Area
+## Volume vs. área da superfície
 
-| | Volume | Surface area |
+| | Volume | Área da superfície |
 | --- | --- | --- |
-| Measures | space inside | covering outside |
-| Formula ($l,w,h$) | $V = lwh$ | $SA = 2(lw+lh+wh)$ |
-| Units | cubic | square |
+| Mede | espaço interno | cobertura externa |
+| Fórmula ($l,w,h$) | $V = lwh$ | $SA = 2(lw+lh+wh)$ |
+| Unidades | cúbicas | quadradas |
 
-## Summary
+## Resumo
 
-- Surface area = total area of every face.
-- Rectangular prism: $SA = 2(lw + lh + wh)$; cube: $SA = 6s^2$.
-- Answers come in square units.
+- Área da superfície = área total de todas as faces.
+- Prisma retangular: $SA = 2(lw + lh + wh)$; cubo: $SA = 6s^2$.
+- As respostas vêm em unidades quadradas.

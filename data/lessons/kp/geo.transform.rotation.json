@@ -1,16 +1,16 @@
 [
   {
-    "label": "Turning About a Centre",
-    "section": "Turning About a Centre",
+    "label": "Girando em Torno de um Centro",
+    "section": "Giro em Torno de um Centro",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e os rótulos.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ],
     "visual": {
       "type": "geo.transform2d",
-      "title": "Rotating a shape about the origin",
-      "caption": "Add, remove or drag vertices to build the polygon, then transform it. The dashed outline is yours, the filled outline is its image, and an isometry keeps every side length while a dilation does not.",
+      "title": "Rotacionando uma figura em torno da origem",
+      "caption": "Adicione, remova ou arraste vértices para construir o polígono e, em seguida, transforme-o. O contorno tracejado é o seu, o contorno preenchido é a sua imagem, e uma isometria conserva todos os comprimentos dos lados, enquanto uma dilatação não.",
       "params": {
         "kind": "rotation",
         "angle": 30,
@@ -34,33 +34,33 @@
         "showOrbit": true
       },
       "predict": {
-        "question": "Build a shape, then choose Dilation with a scale above 1. What happens to the side lengths?",
+        "question": "Construa uma figura e escolha Dilatação com uma escala maior que 1. O que acontece com os comprimentos dos lados?",
         "options": [
-          "They are unchanged",
-          "They all scale by the same factor",
-          "Only the longest side grows"
+          "Eles permanecem inalterados",
+          "Todos são multiplicados pelo mesmo fator",
+          "Apenas o lado mais longo cresce"
         ],
         "answer": 1,
-        "explain": "A dilation multiplies every vector by the same k, so every side length is multiplied by |k| and the area by k squared."
+        "explain": "Uma dilatação multiplica cada vetor pelo mesmo k, então cada comprimento de lado é multiplicado por |k| e a área por k ao quadrado."
       }
     }
   },
   {
-    "label": "Quarter and Half Turns",
-    "section": "Quarter and Half Turns",
+    "label": "Giros de Um Quarto e de Meia Volta",
+    "section": "Giros de Um Quarto e de Meia Volta",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e os rótulos.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   },
   {
-    "label": "Invariants",
-    "section": "Invariants",
+    "label": "Invariantes",
+    "section": "Invariantes",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e os rótulos.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Square the hypotenuse c^2 = a^2 + b^2",
-      "Invert to legs a = sqrt(c^2 - b^2), b = sqrt(c^2 - a^2)",
-      "Test the converse a^2 + b^2 = c^2 for rightness"
+      "Elevar a hipotenusa ao quadrado c^2 = a^2 + b^2",
+      "Inverter para os catetos a = sqrt(c^2 - b^2), b = sqrt(c^2 - a^2)",
+      "Testar a recíproca a^2 + b^2 = c^2 para verificar se é retângulo"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Split the square along diagonal DB",
-      "Apply c = sqrt(a^2 + b^2) to each half",
-      "Drop altitude H to halve isosceles triangles"
+      "Dividir o quadrado pela diagonal DB",
+      "Aplicar c = sqrt(a^2 + b^2) a cada metade",
+      "Traçar a altura H para dividir os triângulos isósceles ao meio"
     ]
   },
   {
-    "label": "Pythagorean triples",
-    "section": "Pythagorean triples",
+    "label": "Ternos pitagóricos",
+    "section": "Ternos pitagóricos",
     "subgoals": [
-      "Check 3^2 + 4^2 = 5^2 for the (3, 4, 5) triple",
-      "Scale (3, 4, 5) to (6, 8, 10) and (9, 12, 15)",
-      "List (5, 12, 13), (7, 24, 25), (8, 15, 17) as primitives"
+      "Verificar 3^2 + 4^2 = 5^2 para o terno (3, 4, 5)",
+      "Multiplicar (3, 4, 5) por escala para (6, 8, 10) e (9, 12, 15)",
+      "Listar (5, 12, 13), (7, 24, 25), (8, 15, 17) como primitivos"
     ]
   }
 ]

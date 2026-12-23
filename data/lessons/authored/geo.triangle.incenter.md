@@ -1,21 +1,21 @@
-# The incenter
+# O incentro
 
-## Angle bisectors
+## Bissetrizes
 
-The angle bisectors of a triangle meet at the incenter. The incenter is equidistant from all three sides, and that common distance is the inradius.
+As bissetrizes de um triângulo se encontram no incentro. O incentro é equidistante dos três lados, e essa distância comum é o raio da circunferência inscrita.
 
-The incenter always lies inside the triangle. Unlike the orthocenter, it does not move outside for an obtuse triangle.
+O incentro sempre fica dentro do triângulo. Diferentemente do ortocentro, ele não se desloca para fora no caso de um triângulo obtusângulo.
 
-## Inradius from area
+## Raio da circunferência inscrita a partir da área
 
-The area of a triangle is the inradius times the semiperimeter. Rearranging gives r = A/s. This formula works for every triangle and is often faster than constructing the angle bisectors.
+A área de um triângulo é o raio da circunferência inscrita multiplicado pelo semiperímetro. Reorganizando, obtém-se r = A/s. Essa fórmula funciona para todo triângulo e costuma ser mais rápida do que construir as bissetrizes.
 
-Compute the semiperimeter by adding the three sides and dividing by 2. Keep the area and the semiperimeter in the same square and linear units before dividing.
+Calcule o semiperímetro somando os três lados e dividindo por 2. Mantenha a área e o semiperímetro nas mesmas unidades quadradas e lineares antes de dividir.
 
-## Coordinates in a right triangle
+## Coordenadas em um triângulo retângulo
 
-For a right triangle with legs on the axes, the incenter is at (r, r). The distance from the incenter to each leg is the inradius. This gives a quick coordinate formula when the legs are known.
+Para um triângulo retângulo com os catetos sobre os eixos, o incentro está em (r, r). A distância do incentro a cada cateto é o raio da circunferência inscrita. Isso fornece uma fórmula rápida de coordenadas quando os catetos são conhecidos.
 
-Check the coordinates by measuring the distance to the hypotenuse. The perpendicular distance must also equal r.
+Confira as coordenadas medindo a distância até a hipotenusa. A distância perpendicular também deve ser igual a r.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

@@ -1,15 +1,15 @@
 {
   "concept": "geo.transform.glide",
-  "setup": "A glide reflection slides by \\(d=[[d]]\\) along its axis and is applied to \\([[n]]\\) points.",
+  "setup": "Uma reflexão com deslizamento desloca \\(d=[[d]]\\) ao longo de seu eixo e é aplicada a \\([[n]]\\) pontos.",
   "steps": [
     {
       "fact": "d",
-      "say": "The glide distance is [[d]]."
+      "say": "A distância do deslizamento é [[d]]."
     },
     {
       "fact": "n",
-      "say": "There are [[n]] points."
+      "say": "Há [[n]] pontos."
     }
   ],
-  "answer": "The slide length is the glide distance."
+  "answer": "O comprimento do deslizamento é a distância do deslizamento."
 }

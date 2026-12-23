@@ -1,48 +1,47 @@
-> Hand-authored lesson for the Mathua project.
-# Circumference of a Circle
+# Comprimento da Circunferência
 
-The **circumference** is the perimeter of a circle, the distance around it. What makes circles special is that the distance around is always the same multiple of the distance across, for every circle, no matter its size.
+O **comprimento da circunferência** é o perímetro de um círculo, a distância ao redor dele. O que torna os círculos especiais é que a distância ao redor é sempre o mesmo múltiplo da distância de um lado ao outro, para todo círculo, independentemente do seu tamanho.
 
-## The Number Pi
+## O Número Pi
 
-Measure any circle's circumference and divide by its diameter: you get approximately $3.14159\ldots$, the famous constant $\pi$ (pi). Since $\pi = \frac{C}{d}$ for every circle:
+Meça o comprimento da circunferência de qualquer círculo e divida pelo seu diâmetro: você obtém aproximadamente $3,14159\ldots$, a famosa constante $\pi$ (pi). Como $\pi = \frac{C}{d}$ para todo círculo:
 
 \[C = \pi d\]
 
-and since $d = 2r$, equivalently:
+e como $d = 2r$, de forma equivalente:
 
 \[C = 2\pi r\]
 
-For estimating, use $\pi \approx 3.14$ or the fraction $\pi \approx \frac{22}{7}$; keep answers exact with the $\pi$ symbol unless asked to round.
+Para estimar, use $\pi \approx 3,14$ ou a fração $\pi \approx \frac{22}{7}$; mantenha as respostas exatas com o símbolo $\pi$, a menos que seja pedido para arredondar.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-A circle has diameter 10 inches. Find its circumference exactly, then to the nearest hundredth.
+Um círculo tem diâmetro de 25,4 cm. Encontre seu comprimento exato e, em seguida, com aproximação até os centésimos.
 
-*Solution*
+*Solução*
 
-Exact: $C = \pi d = 10\pi$ inches.
+Exato: $C = \pi d = 25,4\pi$ cm.
 
-Using $\pi \approx 3.14159$:
+Usando $\pi \approx 3,14159$:
 
-\[C \approx 10(3.14159) = 31.4159 \approx 31.42\]
+\[C \approx 25,4(3,14159) = 79,796386 \approx 79,80\]
 
-**Example**
+**Exemplo**
 
-Find the circumference of a circle with radius 7 cm.
+Encontre o comprimento da circunferência de um círculo com raio de 7 cm.
 
-*Solution*
+*Solução*
 
-\[C = 2\pi r = 2\pi(7) = 14\pi \approx 43.98\text{ cm}\]
+\[C = 2\pi r = 2\pi(7) = 14\pi \approx 43,98\text{ cm}\]
 
-## Unrolling a Circle
+## Desenrolando um Círculo
 
-Imagine wrapping a string around the circle once, then unrolling it flat: the string's length is $d$ lengths of about 3.14 laid end to end. That is why $C = \pi d$.
+Imagine enrolar um barbante ao redor do círculo uma vez e, em seguida, desenrolá-lo esticado: o comprimento do barbante é $d$ comprimentos de cerca de 3,14 colocados um após o outro. É por isso que $C = \pi d$.
 
-## Summary
+## Resumo
 
-- Circumference: the distance around a circle.
-- $C = \pi d = 2\pi r$, with $\pi \approx 3.14159$.
-- The ratio $\frac{C}{d} = \pi$ is identical for all circles.
+- Comprimento da circunferência: a distância ao redor de um círculo.
+- $C = \pi d = 2\pi r$, com $\pi \approx 3,14159$.
+- A razão $\frac{C}{d} = \pi$ é idêntica para todos os círculos.

@@ -1,15 +1,15 @@
 {
   "concept": "geo.coord.vector",
-  "setup": "A displacement has components ([[a]], [[b]]).",
+  "setup": "Um deslocamento tem componentes ([[a]], [[b]]).",
   "steps": [
     {
       "fact": "a",
-      "say": "The x component is [[a]]."
+      "say": "A componente x é [[a]]."
     },
     {
       "fact": "b",
-      "say": "The y component is [[b]]."
+      "say": "A componente y é [[b]]."
     }
   ],
-  "answer": "The squared length is [[sq]]."
+  "answer": "O quadrado do comprimento é [[sq]]."
 }

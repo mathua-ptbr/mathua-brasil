@@ -1,27 +1,27 @@
-# Frustums
+# Troncos
 
-Frustums is part of the geometry curriculum. This lesson develops the idea in three sections, from the defining picture through the main computation to the interpretation.
+Troncos faz parte do currículo de geometria. Esta aula desenvolve a ideia em três seções, desde a figura que a define, passando pelo cálculo principal, até a interpretação.
 
-## Slicing a Cone
+## Cortando um Cone
 
-A frustum is the part of a cone or pyramid that remains after a parallel slice removes the top. The two circular faces are parallel, and their radii are usually written R for the larger base and r for the smaller one. The height h is the perpendicular distance between the faces, not the slanted distance along the side. Keeping those three quantities separate avoids most errors in frustum problems.
+Um tronco é a parte de um cone ou pirâmide que permanece depois que um corte paralelo remove o topo. As duas faces circulares são paralelas, e seus raios geralmente são escritos como R para a base maior e r para a menor. A altura h é a distância perpendicular entre as faces, não a distância inclinada ao longo do lado. Manter essas três grandezas separadas evita a maioria dos erros em problemas de tronco.
 
-A cone cut by a plane parallel to its base produces a smaller similar cone above the cut. The removed cone and the original cone share the same shape, so their linear dimensions are proportional. That similarity is the source of every frustum formula. It also explains why the volume is not the average of the two cylinder volumes: the cross-sectional area changes quadratically with height.
+Um cone cortado por um plano paralelo à sua base produz um cone menor semelhante acima do corte. O cone removido e o cone original têm a mesma forma, então suas dimensões lineares são proporcionais. Essa semelhança é a origem de todas as fórmulas de tronco. Ela também explica por que o volume não é a média dos volumes dos dois cilindros: a área da seção transversal varia quadraticamente com a altura.
 
-Real objects such as buckets, lampshades, cups and truncated towers are frustums. The slant height is the distance from a point on the rim of one base to the nearest point on the rim of the other. It forms the hypotenuse of a right triangle whose legs are the height and the difference of the radii.
+Objetos reais como baldes, cúpulas de abajur, copos e torres truncadas são troncos. A geratriz é a distância de um ponto na borda de uma base até o ponto mais próximo na borda da outra. Ela forma a hipotenusa de um triângulo retângulo cujos catetos são a altura e a diferença dos raios.
 
-## Volume of a Frustum
+## Volume de um Tronco
 
-The volume is V = pi h (R^2 + R r + r^2) / 3. The three terms in the bracket come from integrating the square of the linearly changing radius. When R equals r the formula reduces to pi r^2 h, the volume of a cylinder. When r equals zero it reduces to pi R^2 h / 3, the volume of a cone. Both checks are quick ways to catch a copied formula with a missing factor.
+O volume é V = pi h (R^2 + R r + r^2) / 3. Os três termos entre parênteses vêm da integração do quadrado do raio que varia linearmente. Quando R é igual a r, a fórmula se reduz a pi r^2 h, o volume de um cilindro. Quando r é igual a zero, ela se reduz a pi R^2 h / 3, o volume de um cone. Essas duas verificações são maneiras rápidas de detectar uma fórmula copiada com um fator faltando.
 
-A useful way to remember the bracket is to think of three areas: the large base, the small base and the geometric mean of the two. The formula is the average of those contributions multiplied by the height, with the factor one third. The geometric mean term R r is the one most often forgotten, and omitting it underestimates the volume whenever the two radii differ.
+Uma maneira útil de memorizar a expressão entre parênteses é pensar em três áreas: a base maior, a base menor e a média geométrica das duas. A fórmula é a média dessas contribuições multiplicada pela altura, com o fator um terço. O termo da média geométrica R r é o mais frequentemente esquecido, e omiti-lo subestima o volume sempre que os dois raios são diferentes.
 
-To compute a numerical answer, square both radii, add their product and add the squares, then multiply by the height and by pi, and finally divide by three. Keeping the symbol pi until the last step makes cancellation easier. If a problem asks for the volume divided by pi, the arithmetic becomes an integer or a simple fraction and the final multiplication is unnecessary.
+Para calcular uma resposta numérica, eleve ambos os raios ao quadrado, some o produto deles e some os quadrados, depois multiplique pela altura e por pi, e finalmente divida por três. Manter o símbolo pi até o último passo facilita os cancelamentos. Se um problema pede o volume dividido por pi, a aritmética se torna um número inteiro ou uma fração simples e a multiplicação final é desnecessária.
 
-## Surface Area
+## Área da Superfície
 
-The lateral surface area of a circular frustum is pi (R + r) l, where l is the slant height. The two circular bases contribute pi R^2 and pi r^2. The total surface area is the sum of all three pieces. For an open object such as a lampshade, one or both bases may be absent, so read the question carefully before adding them.
+A área lateral de um tronco circular é pi (R + r) l, onde l é a geratriz. As duas bases circulares contribuem com pi R^2 e pi r^2. A área total da superfície é a soma das três partes. Para um objeto aberto como uma cúpula de abajur, uma ou ambas as bases podem estar ausentes, então leia a questão com atenção antes de somá-las.
 
-The slant height satisfies l^2 = h^2 + (R - r)^2. This is the Pythagorean theorem applied to the right triangle formed by the height, the radial difference and the slant. Many textbook problems choose radii and heights that form a Pythagorean triple, which keeps the slant height an integer. Recognising triples such as 3-4-5 or 5-12-13 saves time and reduces rounding.
+A geratriz satisfaz l^2 = h^2 + (R - r)^2. Este é o teorema de Pitágoras aplicado ao triângulo retângulo formado pela altura, pela diferença dos raios e pela geratriz. Muitos problemas de livro didático escolhem raios e alturas que formam um terno pitagórico, o que mantém a geratriz como um número inteiro. Reconhecer ternos como 3-4-5 ou 5-12-13 economiza tempo e reduz arredondamentos.
 
-Surface area scales differently from volume. Doubling every length multiplies areas by four and volumes by eight. That distinction matters when comparing a model with a full-size object, or when estimating how much paint and how much material a container needs. The frustum formulas make the scaling visible because each term contains either two lengths or three.
+A área da superfície escala de forma diferente do volume. Dobrar todos os comprimentos multiplica as áreas por quatro e os volumes por oito. Essa distinção importa ao comparar um modelo com um objeto em tamanho real, ou ao estimar quanto de tinta e quanto de material um recipiente precisa. As fórmulas de tronco tornam a escala visível porque cada termo contém ou dois comprimentos ou três.

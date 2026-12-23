@@ -1,29 +1,29 @@
 [
   {
-    "label": "The semicircle",
-    "section": "The semicircle",
+    "label": "O semicírculo",
+    "section": "A semicircunferência",
     "subgoals": [
-      "State the right angle",
-      "Name the diameter",
-      "Use the converse"
+      "Enunciar o ângulo reto",
+      "Nomear o diâmetro",
+      "Usar a recíproca"
     ]
   },
   {
-    "label": "The radius",
-    "section": "The radius",
+    "label": "O raio",
+    "section": "O raio",
     "subgoals": [
-      "Halve the diameter",
-      "Mark the centre",
-      "Compare with a chord"
+      "Dividir o diâmetro pela metade",
+      "Marcar o centro",
+      "Comparar com uma corda"
     ]
   },
   {
-    "label": "Computing with the theorem",
-    "section": "Computing with the theorem",
+    "label": "Cálculos com o teorema",
+    "section": "Calculando com o teorema",
     "subgoals": [
-      "Double the radius",
-      "Identify the hypotenuse",
-      "Check the right angle"
+      "Dobrar o raio",
+      "Identificar a hipotenusa",
+      "Verificar o ângulo reto"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "geo.quad.perimeter",
-  "setup": "The rectangle measures [[w]] by [[h]].",
+  "setup": "O retângulo mede [[w]] por [[h]].",
   "steps": [
     {
       "fact": "w",
-      "say": "Perimeter is the distance all the way around the outside, which for a rectangle is two widths and two heights."
+      "say": "O perímetro é a distância ao longo de todo o contorno externo, que, para um retângulo, corresponde a duas larguras e duas alturas."
     },
     {
       "fact": "sum",
-      "say": "Half of that is [[w]] + [[h]] = [[sum]], doubled for the other half."
+      "say": "Metade disso é [[w]] + [[h]] = [[sum]], dobrada para a outra metade."
     }
   ],
-  "answer": "The perimeter is [[perimeter]] units."
+  "answer": "O perímetro é [[perimeter]] unidades."
 }

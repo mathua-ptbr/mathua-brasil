@@ -1,50 +1,49 @@
-> Hand-authored lesson for the Mathua project.
-# Parts of a Circle: Radius, Diameter, Chord
+# Partes de um Círculo: Raio, Diâmetro, Corda
 
-A **circle** is the set of all points exactly the same distance from a fixed point called the **center**. That fixed distance gives the circle its size.
+Um **círculo** é o conjunto de todos os pontos que estão exatamente à mesma distância de um ponto fixo chamado **centro**. Essa distância fixa determina o tamanho do círculo.
 
-## The Vocabulary
+## O Vocabulário
 
-| Part | Meaning |
+| Parte | Significado |
 | --- | --- |
-| Center | the point every edge point is equidistant from |
-| Radius ($r$) | segment from the center to any point on the circle |
-| Diameter ($d$) | segment through the center connecting two points on the circle |
-| Chord | segment joining any two points on the circle |
-| Arc | part of the circle between two points on it |
+| Centro | o ponto do qual todos os pontos da borda são equidistantes |
+| Raio ($r$) | segmento do centro até qualquer ponto do círculo |
+| Diâmetro ($d$) | segmento que passa pelo centro e liga dois pontos do círculo |
+| Corda | segmento que une quaisquer dois pontos do círculo |
+| Arco | parte do círculo entre dois pontos sobre ele |
 
-Two facts connect these:
+Dois fatos conectam esses elementos:
 
 \[d = 2r \qquad r = \frac{d}{2}\]
 
-Every diameter is a chord, the longest possible one, but not every chord passes through the center.
+Todo diâmetro é uma corda, a mais longa possível, mas nem toda corda passa pelo centro.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-A circle has a radius of 6 cm. What is its diameter?
+Um círculo tem raio de 6 cm. Qual é o seu diâmetro?
 
-*Solution*
+*Solução*
 
 \[d = 2r = 2(6) = 12\]
 
-The diameter is 12 cm.
+O diâmetro é 12 cm.
 
-**Example**
+**Exemplo**
 
-A chord of a circle measures 9 inches. Could the radius be 4 inches?
+Uma corda de um círculo mede 23 cm. O raio poderia ser 10 cm?
 
-*Solution*
+*Solução*
 
-No. The longest chord is the diameter, so every chord must be no longer than the diameter. A 9-inch chord requires a diameter of at least 9 inches, i.e. a radius of at least 4.5 inches.
+Não. A corda mais longa é o diâmetro, então toda corda deve ter comprimento no máximo igual ao diâmetro. Uma corda de 23 cm exige um diâmetro de pelo menos 23 cm, ou seja, um raio de pelo menos 11,5 cm.
 
-## Naming Arcs
+## Nomeando Arcos
 
-An arc is named by its endpoints. A **semicircle** is an arc of exactly half the circle ($180^\circ$). An arc smaller than a semicircle is a **minor arc**; larger is a **major arc**.
+Um arco é nomeado por seus extremos. Um **semicírculo** é um arco de exatamente metade do círculo ($180^\circ$). Um arco menor que um semicírculo é um **arco menor**; maior é um **arco maior**.
 
-## Summary
+## Resumo
 
-- Radius runs center → circle; diameter runs across through the center; $d = 2r$.
-- A chord connects any two points on the circle; the diameter is the longest chord.
-- Arcs are pieces of the circle itself.
+- O raio vai do centro → círculo; o diâmetro atravessa passando pelo centro; $d = 2r$.
+- Uma corda conecta quaisquer dois pontos do círculo; o diâmetro é a corda mais longa.
+- Os arcos são pedaços do próprio círculo.

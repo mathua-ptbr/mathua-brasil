@@ -1,19 +1,19 @@
 {
   "concept": "geo.circle.circumference",
-  "setup": "The circle has radius [[r]] (using π = 3.14).",
+  "setup": "O círculo tem raio [[r]] (usando π = 3,14).",
   "steps": [
     {
       "fact": "r",
-      "say": "The circumference is the distance once around the edge, and a radius is half of that across the middle — so the whole way round is two radii."
+      "say": "O comprimento da circunferência é a distância de uma volta completa pela borda, e o raio é metade dessa distância atravessando o meio — então a volta completa equivale a dois raios."
     },
     {
       "fact": "twice_r",
-      "say": "That makes the multiplier [[twice_r]] rather than [[r]]."
+      "say": "Isso faz o multiplicador ser [[twice_r]] em vez de [[r]]."
     },
     {
       "fact": "circ",
-      "say": "So the circumference is [[circ]]."
+      "say": "Portanto, o comprimento da circunferência é [[circ]]."
     }
   ],
-  "answer": "The circumference is [[circ]] units."
+  "answer": "O comprimento da circunferência é [[circ]] unidades."
 }

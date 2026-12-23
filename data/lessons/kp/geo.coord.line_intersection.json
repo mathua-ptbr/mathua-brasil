@@ -1,29 +1,29 @@
 [
   {
-    "label": "The system",
-    "section": "The system",
+    "label": "O sistema",
+    "section": "O sistema",
     "subgoals": [
-      "Write both equations",
-      "Eliminate one variable",
-      "Solve the other"
+      "Escrever as duas equações",
+      "Eliminar uma variável",
+      "Resolver a outra"
     ]
   },
   {
-    "label": "Parallel lines",
-    "section": "Parallel lines",
+    "label": "Retas paralelas",
+    "section": "Retas paralelas",
     "subgoals": [
-      "Compare slopes",
-      "Check the determinant",
-      "Decide misses or coincides"
+      "Comparar os coeficientes angulares",
+      "Verificar o determinante",
+      "Decidir se não se cruzam ou coincidem"
     ]
   },
   {
-    "label": "The determinant",
-    "section": "The determinant",
+    "label": "O determinante",
+    "section": "O determinante",
     "subgoals": [
-      "Multiply across",
-      "Subtract",
-      "Read the determinant"
+      "Multiplicar em cruz",
+      "Subtrair",
+      "Ler o determinante"
     ]
   }
 ]

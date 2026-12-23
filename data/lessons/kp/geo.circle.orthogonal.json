@@ -1,29 +1,29 @@
 [
   {
-    "label": "The right angle",
-    "section": "The right angle",
+    "label": "O ângulo reto",
+    "section": "O ângulo reto",
     "subgoals": [
-      "Draw the radii",
-      "Relate tangents to radii",
-      "Mark the right angle"
+      "Traçar os raios",
+      "Relacionar as tangentes aos raios",
+      "Marcar o ângulo reto"
     ]
   },
   {
-    "label": "The squared condition",
-    "section": "The squared condition",
+    "label": "A condição dos quadrados",
+    "section": "A condição ao quadrado",
     "subgoals": [
-      "Square the distance",
-      "Sum the squared radii",
-      "Compare the two"
+      "Elevar a distância ao quadrado",
+      "Somar os quadrados dos raios",
+      "Comparar os dois"
     ]
   },
   {
-    "label": "Using the condition",
-    "section": "Using the condition",
+    "label": "Usando a condição",
+    "section": "Usando a condição",
     "subgoals": [
-      "Swap the circles",
-      "Keep the relation",
-      "Find the centre locus"
+      "Trocar os círculos",
+      "Manter a relação",
+      "Encontrar o lugar geométrico do centro"
     ]
   }
 ]

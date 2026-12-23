@@ -1,21 +1,21 @@
-# Circle equations from centre and radius
+# Equações da circunferência a partir do centro e do raio
 
-A circle is the set of points at a fixed distance from its centre. Squaring that distance gives the standard equation.
+Uma circunferência é o conjunto de pontos a uma distância fixa do seu centro. Elevar essa distância ao quadrado fornece a equação geral.
 
-## The equation
+## A equação
 
-The circle with centre (h,k) and radius r is (x-h)^2+(y-k)^2=r^2.
+A circunferência de centro (h,k) e raio r é (x-h)^2+(y-k)^2=r^2.
 
-## Completing the square
+## Completar o quadrado
 
-Expanding the equation and completing the square recovers the centre and the radius.
+Expandir a equação e completar o quadrado recupera o centro e o raio.
 
-## Translation
+## Translação
 
-Changing the centre translates the circle without changing its radius.
+Mudar o centro translada a circunferência sem alterar o seu raio.
 
-To check your understanding, write the squared distance, group x terms and move the centre.
+Para verificar sua compreensão, escreva a distância ao quadrado, agrupe os termos em x e mova o centro.
 
-The squared form avoids square roots and keeps the equation polynomial.
+A forma quadrática evita raízes quadradas e mantém a equação polinomial.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

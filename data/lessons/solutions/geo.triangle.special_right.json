@@ -1,15 +1,15 @@
 {
   "concept": "geo.triangle.special_right",
-  "setup": "The triangle is a right triangle with a 30 degree angle, so its sides are in the ratio \\(1 : \\sqrt{3} : 2\\).",
+  "setup": "O triângulo é um triângulo retângulo com um ângulo de 30 graus, então seus lados estão na razão \\(1 : \\sqrt{3} : 2\\).",
   "steps": [
     {
       "fact": "short_leg",
-      "say": "The shortest leg is the one opposite the 30 degree angle, which is \\([[short_leg]]\\) here. Identify that side first, because the ratio is defined from it."
+      "say": "O cateto menor é o que está oposto ao ângulo de 30 graus, que aqui é \\([[short_leg]]\\). Identifique primeiro esse lado, porque a razão é definida a partir dele."
     },
     {
       "fact": "hypotenuse",
-      "say": "The hypotenuse is twice the shortest leg, so it is \\([[hypotenuse]]\\). The long leg would be the short one times the square root of 3, which is where an irrational answer would come from."
+      "say": "A hipotenusa é o dobro do cateto menor, então ela é \\([[hypotenuse]]\\). O cateto maior seria o menor multiplicado pela raiz quadrada de 3, que é de onde viria uma resposta irracional."
     }
   ],
-  "answer": "So the sides here are a short leg of \\([[short_leg]]\\) and a hypotenuse of \\([[hypotenuse]]\\)."
+  "answer": "Então os lados aqui são um cateto menor de \\([[short_leg]]\\) e uma hipotenusa de \\([[hypotenuse]]\\)."
 }

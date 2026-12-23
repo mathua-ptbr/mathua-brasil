@@ -1,15 +1,15 @@
 {
   "concept": "geo.polygon.apothem",
-  "setup": "A regular polygon has \\(n=[[n]]\\) sides of length \\(s=[[s]]\\) and apothem \\(a=[[a]]\\).",
+  "setup": "Um polígono regular tem \\(n=[[n]]\\) lados de comprimento \\(s=[[s]]\\) e apótema \\(a=[[a]]\\).",
   "steps": [
     {
       "fact": "n",
-      "say": "The number of sides is [[n]]."
+      "say": "O número de lados é [[n]]."
     },
     {
       "fact": "a",
-      "say": "The apothem is [[a]]."
+      "say": "O apótema é [[a]]."
     }
   ],
-  "answer": "The apothem is the key length."
+  "answer": "O apótema é o comprimento principal."
 }

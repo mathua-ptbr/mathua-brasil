@@ -1,29 +1,29 @@
 [
   {
-    "label": "Angle bisectors",
-    "section": "Angle bisectors",
+    "label": "Bissetrizes",
+    "section": "Bissetrizes",
     "subgoals": [
-      "Identify the given information for angle bisectors.",
-      "Apply the relationship in angle bisectors.",
-      "Check the result against the original incenter problem."
+      "Identificar as informações dadas para bissetrizes.",
+      "Aplicar a relação nas bissetrizes.",
+      "Conferir o resultado com o problema original do incentro."
     ]
   },
   {
-    "label": "Inradius from area",
-    "section": "Inradius from area",
+    "label": "Raio da circunferência inscrita a partir da área",
+    "section": "Raio da circunferência inscrita a partir da área",
     "subgoals": [
-      "Identify the given information for inradius from area.",
-      "Apply the relationship in inradius from area.",
-      "Check the result against the original incenter problem."
+      "Identificar as informações dadas para o raio da circunferência inscrita a partir da área.",
+      "Aplicar a relação no raio da circunferência inscrita a partir da área.",
+      "Conferir o resultado com o problema original do incentro."
     ]
   },
   {
-    "label": "Coordinates in a right triangle",
-    "section": "Coordinates in a right triangle",
+    "label": "Coordenadas em um triângulo retângulo",
+    "section": "Coordenadas em um triângulo retângulo",
     "subgoals": [
-      "Identify the given information for coordinates in a right triangle.",
-      "Apply the relationship in coordinates in a right triangle.",
-      "Check the result against the original incenter problem."
+      "Identificar as informações dadas para coordenadas em um triângulo retângulo.",
+      "Aplicar a relação nas coordenadas em um triângulo retângulo.",
+      "Conferir o resultado com o problema original do incentro."
     ]
   }
 ]

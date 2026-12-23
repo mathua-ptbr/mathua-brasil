@@ -1,15 +1,15 @@
 {
   "concept": "geo.triangle.inequality",
-  "setup": "Two sides of a triangle are \\([[given_a]]\\) and \\([[given_b]]\\), and you are asked for the extreme whole number the third side can take.",
+  "setup": "Dois lados de um triângulo medem \\([[given_a]]\\) e \\([[given_b]]\\), e pede-se o maior número inteiro que o terceiro lado pode assumir.",
   "steps": [
     {
       "fact": "bound",
-      "say": "The triangle inequality says each side is shorter than the other two added, so the third side must be strictly below \\([[bound]]\\)."
+      "say": "A desigualdade triangular diz que cada lado é menor que a soma dos outros dois, então o terceiro lado deve ser estritamente menor que \\([[bound]]\\)."
     },
     {
       "fact": "difference",
-      "say": "It also says each side is longer than the difference of the other two, which is \\([[difference]]\\) here. Both bounds come from the same inequality, read in opposite directions."
+      "say": "Ela também diz que cada lado é maior que a diferença dos outros dois, que aqui é \\([[difference]]\\). Os dois limites vêm da mesma desigualdade, lida em sentidos opostos."
     }
   ],
-  "answer": "So the third side is \\([[side]]\\) units long."
+  "answer": "Portanto, o terceiro lado mede \\([[side]]\\) unidades."
 }

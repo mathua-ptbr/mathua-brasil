@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equal Legs",
-    "section": "Equal Legs",
+    "label": "Catetos Iguais",
+    "section": "Catetos Iguais",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "The Hypotenuse",
-    "section": "The Hypotenuse",
+    "label": "A Hipotenusa",
+    "section": "A Hipotenusa",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Area and Applications",
-    "section": "Area and Applications",
+    "label": "Área e Aplicações",
+    "section": "Área e Aplicações",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as legendas.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The arc length",
-    "section": "The arc length",
+    "label": "O comprimento do arco",
+    "section": "O comprimento do arco",
     "subgoals": [
-      "Form the angle fraction",
-      "Multiply the circumference",
-      "Check the denominator"
+      "Formar a fração do ângulo",
+      "Multiplicar o comprimento da circunferência",
+      "Conferir o denominador"
     ]
   },
   {
-    "label": "The sector area",
-    "section": "The sector area",
+    "label": "A área do setor",
+    "section": "A área do setor",
     "subgoals": [
-      "Square the radius",
-      "Apply the fraction",
-      "Compare with the disc"
+      "Elevar o raio ao quadrado",
+      "Aplicar a fração",
+      "Comparar com o disco"
     ]
   },
   {
-    "label": "Choosing the fraction",
-    "section": "Choosing the fraction",
+    "label": "Escolher a fração",
+    "section": "Escolhendo a fração",
     "subgoals": [
-      "Compare two angles",
-      "Scale length",
-      "Scale area"
+      "Comparar dois ângulos",
+      "Escalar o comprimento",
+      "Escalar a área"
     ]
   }
 ]

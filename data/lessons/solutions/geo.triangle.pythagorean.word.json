@@ -1,19 +1,19 @@
 {
   "concept": "geo.triangle.pythagorean.word",
-  "setup": "[[story]] The sides named in the story are [[known]].",
+  "setup": "[[story]] Os lados citados no problema são [[known]].",
   "steps": [
     {
       "fact": "rule",
-      "say": "Use the Pythagorean theorem: [[rule]]."
+      "say": "Use o teorema de Pitágoras: [[rule]]."
     },
     {
       "fact": "known",
-      "say": "Put in the sides that are known: [[known]]."
+      "say": "Substitua os lados conhecidos: [[known]]."
     },
     {
       "fact": "unknown",
-      "say": "The square root gives [[unknown]] feet for the [[side]]."
+      "say": "A raiz quadrada dá [[unknown]] pés para o [[side]]."
     }
   ],
-  "answer": "The [[side]] is [[unknown]] feet."
+  "answer": "O [[side]] mede [[unknown]] pés."
 }

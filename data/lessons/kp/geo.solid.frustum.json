@@ -1,29 +1,29 @@
 [
   {
-    "label": "Slicing a Cone",
-    "section": "Slicing a Cone",
+    "label": "Secção de um cone",
+    "section": "Cortando um Cone",
     "subgoals": [
-      "Explain slicing a cone",
-      "Apply slicing a cone in a worked example",
-      "Check the result against the definition"
+      "Explicar a secção de um cone",
+      "Aplicar a secção de um cone em um exemplo resolvido",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Volume of a Frustum",
-    "section": "Volume of a Frustum",
+    "label": "Volume de um tronco",
+    "section": "Volume de um Tronco",
     "subgoals": [
-      "Explain volume of a frustum",
-      "Apply volume of a frustum in a worked example",
-      "Check the result against the definition"
+      "Explicar o volume de um tronco",
+      "Aplicar o volume de um tronco em um exemplo resolvido",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Surface Area",
-    "section": "Surface Area",
+    "label": "Área total",
+    "section": "Área da Superfície",
     "subgoals": [
-      "Explain surface area",
-      "Apply surface area in a worked example",
-      "Check the result against the definition"
+      "Explicar a área total",
+      "Aplicar a área total em um exemplo resolvido",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

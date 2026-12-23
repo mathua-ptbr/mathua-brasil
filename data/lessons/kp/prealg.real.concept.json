@@ -1,7 +1,7 @@
 [
   {
     "label": "Estrutura de corpo e ordem",
-    "section": "Field and order structure",
+    "section": "Estrutura de corpo e de ordem",
     "subgoals": [
       "Reconhecer as operações aritméticas nos reais",
       "Aplicar a ordenação dos reais",
@@ -10,7 +10,7 @@
   },
   {
     "label": "A reta real",
-    "section": "The real line",
+    "section": "A reta real",
     "subgoals": [
       "Posicionar todo número real em uma reta",
       "Localizar negativos e frações",
@@ -19,7 +19,7 @@
   },
   {
     "label": "O axioma da completude",
-    "section": "The completeness axiom",
+    "section": "O axioma da completude",
     "subgoals": [
       "Enunciar o axioma em palavras",
       "Entender por que as frações têm limites",

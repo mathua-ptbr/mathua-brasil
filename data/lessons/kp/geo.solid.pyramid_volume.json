@@ -1,29 +1,29 @@
 [
   {
-    "label": "One third of a prism",
-    "section": "One third of a prism",
+    "label": "Um terço de um prisma",
+    "section": "Um terço de um prisma",
     "subgoals": [
-      "State the volume formula",
-      "Compute a volume",
-      "Identify the base area"
+      "Enunciar a fórmula do volume",
+      "Calcular um volume",
+      "Identificar a área da base"
     ]
   },
   {
-    "label": "Why the third",
-    "section": "Why the third",
+    "label": "Por que o terço",
+    "section": "Por que o terço",
     "subgoals": [
-      "Assemble three pyramids into a prism",
-      "Describe the slicing argument",
-      "Say what a first course assumes"
+      "Montar três pirâmides formando um prisma",
+      "Descrever o argumento por fatiamento",
+      "Dizer o que um primeiro curso pressupõe"
     ]
   },
   {
-    "label": "Cones and other pyramids",
-    "section": "Cones and other pyramids",
+    "label": "Cones e outras pirâmides",
+    "section": "Cones e outras pirâmides",
     "subgoals": [
-      "Treat a cone as a pyramid",
-      "Add a prism and a pyramid",
-      "Keep the two formulas apart"
+      "Tratar um cone como uma pirâmide",
+      "Somar um prisma e uma pirâmide",
+      "Manter as duas fórmulas separadas"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Family of Quadrilaterals",
-    "section": "The Family of Quadrilaterals",
+    "label": "A Família dos Quadriláteros",
+    "section": "A Família dos Quadriláteros",
     "subgoals": [
-      "Count parallel pairs: one for trapezoid, two for parallelogram",
-      "Demand four right angles for a rectangle",
-      "Demand four equal sides for a rhombus"
+      "Conte os pares de lados paralelos: um para o trapézio, dois para o paralelogramo",
+      "Exija quatro ângulos retos para um retângulo",
+      "Exija quatro lados iguais para um losango"
     ]
   },
   {
-    "label": "The Hierarchy",
-    "section": "The Hierarchy",
+    "label": "A Hierarquia",
+    "section": "A Hierarquia",
     "subgoals": [
-      "Nest every square inside rectangle and rhombus",
-      "Carry parallelogram properties down to all children",
-      "Total every quadrilateral at 360 degrees"
+      "Encaixe todo quadrado dentro do retângulo e do losango",
+      "Transmita as propriedades do paralelogramo a todos os seus descendentes",
+      "Some todos os ângulos de um quadrilátero em 360 graus"
     ]
   },
   {
-    "label": "Drill: rhombus-or-trapezoid calls",
+    "label": "Treino: identificação de losango ou trapézio",
     "section": "",
     "subgoals": [
-      "Call four equal sides without right angles a rhombus",
-      "Reject 9-and-5 opposite sides as a parallelogram",
-      "File the 9-and-5 shape as a trapezoid"
+      "Chame de losango a figura com quatro lados iguais e sem ângulos retos",
+      "Rejeite lados opostos medindo 9 e 5 como um paralelogramo",
+      "Classifique a figura com lados 9 e 5 como um trapézio"
     ]
   }
 ]

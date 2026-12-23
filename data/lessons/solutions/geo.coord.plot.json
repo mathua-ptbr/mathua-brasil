@@ -1,11 +1,11 @@
 {
   "concept": "geo.coord.plot",
-  "setup": "The point is [[x]], [[y]] on the plane.",
+  "setup": "O ponto é [[x]], [[y]] no plano.",
   "steps": [
     {
       "fact": "x",
-      "say": "An ordered pair is read as (x, y): the first entry is the horizontal distance from the origin, the second is the vertical one."
+      "say": "Um par ordenado é lido como (x, y): a primeira entrada é a distância horizontal a partir da origem, a segunda é a vertical."
     }
   ],
-  "answer": "The value asked for is [[answer]]."
+  "answer": "O valor pedido é [[answer]]."
 }

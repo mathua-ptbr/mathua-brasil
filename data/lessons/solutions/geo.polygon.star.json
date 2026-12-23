@@ -1,15 +1,15 @@
 {
   "concept": "geo.polygon.star",
-  "setup": "A star polygon \\(\\{[[n]]/[[k]]\\}\\) joins vertices in steps of \\([[k]]\\).",
+  "setup": "Um polígono estrelado \\(\\{[[n]]/[[k]]\\}\\) une vértices em passos de \\([[k]]\\).",
   "steps": [
     {
       "fact": "n",
-      "say": "There are [[n]] vertices."
+      "say": "Há [[n]] vértices."
     },
     {
       "fact": "k",
-      "say": "Each step advances by [[k]]."
+      "say": "Cada passo avança [[k]]."
     }
   ],
-  "answer": "The step and the vertex count fix the star."
+  "answer": "O passo e o número de vértices determinam a estrela."
 }

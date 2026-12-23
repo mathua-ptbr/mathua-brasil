@@ -1,29 +1,29 @@
 [
   {
-    "label": "Areas scale by the square",
-    "section": "Areas scale by the square",
+    "label": "Áreas variam com o quadrado",
+    "section": "As áreas escalam pelo quadrado",
     "subgoals": [
-      "State the area ratio",
-      "Explain the two dimensions",
-      "Compute a ratio"
+      "Enunciar a razão entre as áreas",
+      "Explicar as duas dimensões",
+      "Calcular uma razão"
     ]
   },
   {
-    "label": "Volumes scale by the cube",
-    "section": "Volumes scale by the cube",
+    "label": "Volumes variam com o cubo",
+    "section": "Os volumes escalam pelo cubo",
     "subgoals": [
-      "State the volume ratio",
-      "Apply it to a scale model",
-      "Relate surface area and volume"
+      "Enunciar a razão entre os volumes",
+      "Aplicá-la a uma maquete em escala",
+      "Relacionar área total e volume"
     ]
   },
   {
-    "label": "Checking a claim",
-    "section": "Checking a claim",
+    "label": "Verificando uma afirmação",
+    "section": "Verificando uma afirmação",
     "subgoals": [
-      "Test an area answer for plausibility",
-      "Reject a length-ratio answer",
-      "Use the rule as a check"
+      "Testar a plausibilidade de uma resposta de área",
+      "Rejeitar uma resposta baseada na razão entre comprimentos",
+      "Usar a regra como verificação"
     ]
   }
 ]

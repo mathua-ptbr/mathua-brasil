@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Converse Statement",
-    "section": "The Converse Statement",
+    "label": "A afirmação recíproca",
+    "section": "O enunciado do recíproco",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e as denominações.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   },
   {
-    "label": "Classifying a Triangle",
-    "section": "Classifying a Triangle",
+    "label": "Classificar um triângulo",
+    "section": "Classificar um triângulo",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e as denominações.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identificar os objetos e as denominações.",
+      "Aplicar a relação a um exemplo.",
+      "Conferir o resultado com a figura."
     ]
   }
 ]

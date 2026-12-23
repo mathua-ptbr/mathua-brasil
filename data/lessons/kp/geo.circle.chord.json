@@ -1,29 +1,29 @@
 [
   {
-    "label": "The perpendicular bisects the chord",
-    "section": "The perpendicular bisects the chord",
+    "label": "A perpendicular bissecta a corda",
+    "section": "A perpendicular divide a corda ao meio",
     "subgoals": [
-      "State the bisection",
-      "Justify it by congruent triangles",
-      "Find the centre from a chord"
+      "Enunciar a bissetriz",
+      "Justificar por triângulos congruentes",
+      "Encontrar o centro a partir de uma corda"
     ]
   },
   {
-    "label": "Using the right triangle",
-    "section": "Using the right triangle",
+    "label": "Usando o triângulo retângulo",
+    "section": "Usando o triângulo retângulo",
     "subgoals": [
-      "Name the triangle's three sides",
-      "Apply Pythagoras",
-      "Compute a chord's length"
+      "Nomear os três lados do triângulo",
+      "Aplicar Pitágoras",
+      "Calcular o comprimento de uma corda"
     ]
   },
   {
-    "label": "Equal chords and equal distances",
-    "section": "Equal chords and equal distances",
+    "label": "Cordas iguais e distâncias iguais",
+    "section": "Cordas iguais e distâncias iguais",
     "subgoals": [
-      "Relate chord length to distance",
-      "Name the longest chord",
-      "Derive both from the triangle"
+      "Relacionar o comprimento da corda à distância",
+      "Nomear a corda mais longa",
+      "Deduzir ambos a partir do triângulo"
     ]
   }
 ]

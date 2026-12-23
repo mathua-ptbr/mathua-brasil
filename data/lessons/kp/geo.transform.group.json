@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closure",
-    "section": "Closure",
+    "label": "Fechamento",
+    "section": "Fechamento",
     "subgoals": [
-      "Compose two maps",
-      "Stay an isometry",
-      "Check a square"
+      "Compor duas transformações",
+      "Permanecer uma isometria",
+      "Verificar um quadrado"
     ]
   },
   {
-    "label": "Inverses",
-    "section": "Inverses",
+    "label": "Inversas",
+    "section": "Inversos",
     "subgoals": [
-      "Undo a rotation",
-      "Undo a reflection",
-      "Return every point"
+      "Desfazer uma rotação",
+      "Desfazer uma reflexão",
+      "Retornar todos os pontos"
     ]
   },
   {
-    "label": "The dihedral count",
-    "section": "The dihedral count",
+    "label": "A contagem diedral",
+    "section": "A contagem diedral",
     "subgoals": [
-      "Count rotations",
-      "Count reflections",
-      "Double for the group"
+      "Contar rotações",
+      "Contar reflexões",
+      "Dobrar para o grupo"
     ]
   }
 ]

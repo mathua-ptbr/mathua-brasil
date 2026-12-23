@@ -1,29 +1,29 @@
 [
   {
-    "label": "The apothem",
-    "section": "The apothem",
+    "label": "O apótema",
+    "section": "O apótema",
     "subgoals": [
-      "Name the apothem",
-      "Relate it to the radius",
-      "Use half a side"
+      "Nomear o apótema",
+      "Relacioná-lo ao raio",
+      "Usar metade de um lado"
     ]
   },
   {
-    "label": "The perimeter",
-    "section": "The perimeter",
+    "label": "O perímetro",
+    "section": "O perímetro",
     "subgoals": [
-      "Multiply sides by length",
-      "Halve the perimeter",
-      "Multiply by the apothem"
+      "Multiplicar os lados pelo comprimento",
+      "Dividir o perímetro pela metade",
+      "Multiplicar pelo apótema"
     ]
   },
   {
-    "label": "Worked count",
-    "section": "Worked count",
+    "label": "Contagem resolvida",
+    "section": "Contagem resolvida",
     "subgoals": [
-      "Check the square",
-      "Compare with the area",
-      "Count the triangles"
+      "Verificar o quadrado",
+      "Comparar com a área",
+      "Contar os triângulos"
     ]
   }
 ]

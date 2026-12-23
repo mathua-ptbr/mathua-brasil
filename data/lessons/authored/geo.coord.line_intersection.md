@@ -1,21 +1,21 @@
-# Intersecting lines
+# Retas que se intersectam
 
-Two non-parallel lines meet in exactly one point. Solving their equations together gives the coordinates of that point.
+Duas retas não paralelas se encontram em exatamente um ponto. Resolver suas equações em conjunto fornece as coordenadas desse ponto.
 
-## The system
+## O sistema
 
-Two linear equations in two unknowns have a unique solution when the coefficient determinant is nonzero.
+Duas equações lineares em duas incógnitas têm solução única quando o determinante dos coeficientes é diferente de zero.
 
-## Parallel lines
+## Retas paralelas
 
-A zero determinant means the lines are parallel, so they either miss or coincide.
+Um determinante nulo significa que as retas são paralelas, então elas ou não se encontram ou coincidem.
 
-## The determinant
+## O determinante
 
-The determinant ad-bc measures the area scale of the coefficient matrix.
+O determinante ad-bc mede a escala de área da matriz de coeficientes.
 
-To check your understanding, write both equations, compare slopes and multiply across.
+Para verificar seu entendimento, escreva as duas equações, compare os coeficientes angulares e multiplique em cruz.
 
-Intersection is a linear system, and the determinant decides how many solutions it has.
+A interseção é um sistema linear, e o determinante decide quantas soluções ele tem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

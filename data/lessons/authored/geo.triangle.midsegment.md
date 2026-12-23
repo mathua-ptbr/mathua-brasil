@@ -1,19 +1,19 @@
-# Midsegments
+# Segmentos médios
 
-## Half of the third side
+## Metade do terceiro lado
 
-A midsegment joins the midpoints of two sides of a triangle. It is parallel to the third side and half its length, so a third side of 14 gives a midsegment of 7.
+Um segmento médio une os pontos médios de dois lados de um triângulo. Ele é paralelo ao terceiro lado e tem metade do seu comprimento, então um terceiro lado de 14 resulta em um segmento médio de 7.
 
-Those two properties together are the whole theorem, and the parallelism is what makes the midsegment useful for bisecting a field or finding a distance that cannot be measured directly.
+Essas duas propriedades juntas formam todo o teorema, e o paralelismo é o que torna o segmento médio útil para dividir um terreno ao meio ou encontrar uma distância que não pode ser medida diretamente.
 
-## Why it is half
+## Por que é a metade
 
-The midsegment cuts off a smaller triangle at the vertex, and that triangle is similar to the whole one with a ratio of one half: both of the sides it uses are half their originals, and the angle between them is shared.
+O segmento médio recorta um triângulo menor no vértice, e esse triângulo é semelhante ao triângulo todo com razão de um meio: os dois lados que ele usa são metade dos originais, e o ângulo entre eles é comum.
 
-Similarity then gives the third side as half as well, and the corresponding angles are equal, which is what makes the two lines parallel.
+A semelhança então dá o terceiro lado também como metade, e os ângulos correspondentes são iguais, o que torna as duas retas paralelas.
 
-## Three midsegments
+## Três segmentos médios
 
-Drawing all three midsegments cuts a triangle into four congruent smaller triangles, each similar to the original with ratio one half. That subdivision is why the midsegment is the natural unit for a first similarity argument.
+Traçar os três segmentos médios divide um triângulo em quatro triângulos menores congruentes, cada um semelhante ao original com razão um meio. Essa subdivisão é o motivo pelo qual o segmento médio é a unidade natural para um primeiro argumento de semelhança.
 
-It also shows that the middle triangle is the same shape as the original and one quarter of its area, since area scales by the square of the ratio.
+Isso também mostra que o triângulo central tem a mesma forma do original e um quarto da sua área, já que a área varia com o quadrado da razão.

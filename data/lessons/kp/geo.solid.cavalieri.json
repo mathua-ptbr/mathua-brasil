@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equal slices",
-    "section": "Equal slices",
+    "label": "Fatias iguais",
+    "section": "Fatias iguais",
     "subgoals": [
-      "Pair the heights",
-      "Compare areas",
-      "Conclude equality"
+      "Emparelhar as alturas",
+      "Comparar as áreas",
+      "Concluir a igualdade"
     ]
   },
   {
-    "label": "Shearing",
-    "section": "Shearing",
+    "label": "Cisalhamento",
+    "section": "Cisalhamento",
     "subgoals": [
-      "Shear the solid",
-      "Keep slice areas",
-      "Keep the volume"
+      "Cisalhar o sólido",
+      "Manter as áreas das fatias",
+      "Manter o volume"
     ]
   },
   {
-    "label": "Comparing pyramids",
-    "section": "Comparing pyramids",
+    "label": "Comparando pirâmides",
+    "section": "Comparando pirâmides",
     "subgoals": [
-      "Match base areas",
-      "Match heights",
-      "Use one third"
+      "Igualar as áreas das bases",
+      "Igualar as alturas",
+      "Usar um terço"
     ]
   }
 ]

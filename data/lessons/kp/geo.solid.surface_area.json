@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Formula",
-    "section": "The Formula",
+    "label": "A Fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Pair top-bottom as 2lw and front-back as 2lh",
-      "Pair left-right as 2wh",
-      "Sum to SA equals 2(lw + lh + wh)"
+      "Agrupe topo-base como 2lw e frente-trás como 2lh",
+      "Agrupe esquerda-direita como 2wh",
+      "Some para obter SA igual a 2(lw + lh + wh)"
     ]
   },
   {
-    "label": "Volume vs. Surface Area",
-    "section": "Volume vs. Surface Area",
+    "label": "Volume vs. Área de Superfície",
+    "section": "Volume vs. área da superfície",
     "subgoals": [
-      "Charge volume with the inside and area with the wrapping",
-      "Bill volume in cubic units and area in square units",
-      "Collapse cubes to SA equals 6 s-squared"
+      "Associe volume ao interior e área à embalagem",
+      "Expresse volume em unidades cúbicas e área em unidades quadradas",
+      "Reduza cubos para SA igual a 6 s ao quadrado"
     ]
   },
   {
-    "label": "Drill: 5-by-4-by-3 prism and edge-2 cube",
+    "label": "Exercício: prisma 5 por 4 por 3 e cubo de aresta 2",
     "section": "",
     "subgoals": [
-      "Score the face pairs 40, 30, and 24 for 94 total",
-      "Attach square centimeters to the 94",
-      "Multiply six 2-by-2 faces for 24 square meters"
+      "Calcule os pares de faces 40, 30 e 24 para um total de 94",
+      "Anexe centímetros quadrados ao 94",
+      "Multiplique seis faces de 2 por 2 para obter 24 metros quadrados"
     ]
   }
 ]

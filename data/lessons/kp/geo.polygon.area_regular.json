@@ -1,29 +1,29 @@
 [
   {
-    "label": "Centre and Apothem",
-    "section": "Centre and Apothem",
+    "label": "Centro e apótema",
+    "section": "Centro e apótema",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as notações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "The Area Formula",
-    "section": "The Area Formula",
+    "label": "A fórmula da área",
+    "section": "A fórmula da área",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as notações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   },
   {
-    "label": "Recovering a Length",
-    "section": "Recovering a Length",
+    "label": "Recuperando um comprimento",
+    "section": "Recuperando um comprimento",
     "subgoals": [
-      "Identify the objects and labels.",
-      "Apply the relationship to an example.",
-      "Check the result against the figure."
+      "Identifique os objetos e as notações.",
+      "Aplique a relação a um exemplo.",
+      "Confira o resultado com a figura."
     ]
   }
 ]

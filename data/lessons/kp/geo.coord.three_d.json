@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coordinates",
-    "section": "Coordinates",
+    "label": "Coordenadas",
+    "section": "Coordenadas",
     "subgoals": [
-      "Read three coordinates",
-      "Identify each axis",
-      "Place the point"
+      "Ler três coordenadas",
+      "Identificar cada eixo",
+      "Localizar o ponto"
     ]
   },
   {
-    "label": "Distance",
-    "section": "Distance",
+    "label": "Distância",
+    "section": "Distância",
     "subgoals": [
-      "Subtract coordinates",
-      "Square and add",
-      "Take the root"
+      "Subtrair as coordenadas",
+      "Elevar ao quadrado e somar",
+      "Extrair a raiz"
     ]
   },
   {
-    "label": "Midpoints",
-    "section": "Midpoints",
+    "label": "Pontos médios",
+    "section": "Pontos médios",
     "subgoals": [
-      "Average x",
-      "Average y",
-      "Average z"
+      "Calcular a média de x",
+      "Calcular a média de y",
+      "Calcular a média de z"
     ]
   }
 ]

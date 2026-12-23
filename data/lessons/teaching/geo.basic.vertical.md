@@ -1,59 +1,58 @@
-> Hand-authored lesson for the Mathua project.
-# Vertical Angles and Parallel Lines
+# Ângulos Opostos pelo Vértice e Retas Paralelas
 
-When lines cross, the angles they form come in equal pairs. When lines never cross, a third line crossing both creates yet more predictable angle pairs. These patterns let you find every angle at an intersection once you know just one.
+Quando retas se cruzam, os ângulos que elas formam aparecem em pares iguais. Quando retas nunca se cruzam, uma terceira reta que cruza ambas cria ainda mais pares de ângulos previsíveis. Esses padrões permitem encontrar todos os ângulos de uma interseção conhecendo apenas um deles.
 
-## Vertical Angles
+## Ângulos Opostos pelo Vértice
 
-When two lines intersect, four angles are formed. Angles opposite each other at the intersection, sharing only the vertex, are called **vertical angles**.
+Quando duas retas se intersectam, formam-se quatro ângulos. Os ângulos opostos entre si na interseção, que compartilham apenas o vértice, são chamados de **ângulos opostos pelo vértice (OPV)**.
 
-**Vertical angles are always congruent (equal in measure).**
+**Os ângulos opostos pelo vértice são sempre congruentes (têm a mesma medida).**
 
-Angles next to each other in the picture share a side and form a straight line, so they are a linear pair: they are supplementary and their measures add to $180^\circ$.
+Os ângulos vizinhos na figura compartilham um lado e formam uma reta, portanto constituem um par linear: são suplementares e suas medidas somam $180^\circ$.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Two lines intersect. One of the four angles measures $60^\circ$. Find the other three.
+Duas retas se intersectam. Um dos quatro ângulos mede $60^\circ$. Encontre os outros três.
 
-*Solution*
+*Solução*
 
-The angle vertical to the given one also measures $60^\circ$.
+O ângulo oposto pelo vértice ao ângulo dado também mede $60^\circ$.
 
-Each of the remaining two angles forms a linear pair with a $60^\circ$ angle:
+Cada um dos dois ângulos restantes forma um par linear com um ângulo de $60^\circ$:
 
 $180^\circ - 60^\circ = 120^\circ$
 
-So the four angles measure $60^\circ$, $120^\circ$, $60^\circ$, $120^\circ$.
+Assim, os quatro ângulos medem $60^\circ$, $120^\circ$, $60^\circ$, $120^\circ$.
 
-## Parallel Lines Cut by a Transversal
+## Retas Paralelas Cortadas por uma Transversal
 
-Two **parallel lines** run in the same direction and never meet. When a third line, the **transversal**, crosses both, eight angles appear.
+Duas **retas paralelas** seguem na mesma direção e nunca se encontram. Quando uma terceira reta, a **transversal**, cruza ambas, oito ângulos aparecem.
 
-With parallel lines:
+Com retas paralelas:
 
-- **Corresponding angles** (same position at each crossing) are equal.
-- **Alternate interior angles** (inside the parallel lines, on opposite sides of the transversal) are equal.
-- **Alternate exterior angles** are equal.
-- Same-side interior angles are supplementary.
+- **Ângulos correspondentes** (mesma posição em cada cruzamento) são iguais.
+- **Ângulos alternos internos** (dentro das retas paralelas, em lados opostos da transversal) são iguais.
+- **Ângulos alternos externos** são iguais.
+- Ângulos colaterais internos são suplementares.
 
-All of these follow from two facts: vertical angles are equal, and corresponding angles are equal when the lines are parallel.
+Todos esses resultados decorrem de dois fatos: os ângulos opostos pelo vértice são iguais, e os ângulos correspondentes são iguais quando as retas são paralelas.
 
-## Example
+## Exemplo
 
-**Example**
+**Exemplo**
 
-Parallel lines are cut by a transversal. One angle measures $110^\circ$. What does its same-side interior partner measure?
+Retas paralelas são cortadas por uma transversal. Um ângulo mede $110^\circ$. Quanto mede o seu par colateral interno?
 
-*Solution*
+*Solução*
 
-Same-side interior angles are supplementary:
+Ângulos colaterais internos são suplementares:
 
 $180^\circ - 110^\circ = 70^\circ$
 
-## Summary
+## Resumo
 
-- Vertical angles: opposite angles at an intersection; always equal.
-- Linear pairs are supplementary (add to $180^\circ$).
-- For parallel lines cut by a transversal: corresponding, alternate interior, and alternate exterior angles are equal; same-side interior angles add to $180^\circ$.
+- Ângulos opostos pelo vértice: ângulos opostos em uma interseção; sempre iguais.
+- Pares lineares são suplementares (somam $180^\circ$).
+- Para retas paralelas cortadas por uma transversal: ângulos correspondentes, alternos internos e alternos externos são iguais; ângulos colaterais internos somam $180^\circ$.

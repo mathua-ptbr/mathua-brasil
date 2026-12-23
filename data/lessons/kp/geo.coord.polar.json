@@ -1,29 +1,29 @@
 [
   {
-    "label": "Radial–angular description of a point",
-    "section": "Radial–angular description of a point",
+    "label": "Descrição radial–angular de um ponto",
+    "section": "Descrição radial–angular de um ponto",
     "subgoals": [
-      "Fix pole O with polar axis and orientation",
-      "Split radius rho = |OQ| from anomaly theta",
-      "Project x = rho*cos(theta), y = rho*sin(theta) onto axes"
+      "Fixar o polo O com eixo polar e orientação",
+      "Separar o raio rho = |OQ| da anomalia theta",
+      "Projetar x = rho*cos(theta), y = rho*sin(theta) nos eixos"
     ]
   },
   {
-    "label": "Determining the angle \\\\(\\theta\\\\)",
-    "section": "Determining the angle \\\\(\\theta\\\\)",
+    "label": "Determinação do ângulo \\\\(\\theta\\\\)",
+    "section": "Determinação do ângulo \\(\\theta\\)",
     "subgoals": [
-      "Recover rho = sqrt(x^2 + y^2) via Pythagoras",
-      "Combine tan(theta) = y/x with cos = x/rho, sin = y/rho",
-      "Resolve the theta vs theta + pi ambiguity by quadrant"
+      "Recuperar rho = sqrt(x^2 + y^2) pelo teorema de Pitágoras",
+      "Combinar tan(theta) = y/x com cos = x/rho, sin = y/rho",
+      "Resolver a ambiguidade theta vs theta + pi pelo quadrante"
     ]
   },
   {
-    "label": "Non-uniqueness of polar representation",
-    "section": "Non-uniqueness of polar representation",
+    "label": "Não unicidade da representação polar",
+    "section": "Não unicidade da representação polar",
     "subgoals": [
-      "Shift theta by 2*pi*k for the same point",
-      "Collapse the origin to (0, theta) for any theta",
-      "Normalize to a canonical representation for bijectivity"
+      "Deslocar theta em 2*pi*k para o mesmo ponto",
+      "Colapsar a origem em (0, theta) para qualquer theta",
+      "Normalizar para uma representação canônica visando à bijetividade"
     ]
   }
 ]

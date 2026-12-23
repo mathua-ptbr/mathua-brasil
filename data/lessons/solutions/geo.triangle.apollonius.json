@@ -1,19 +1,19 @@
 {
   "concept": "geo.triangle.apollonius",
-  "setup": "This is a Apollonius theorem problem with given values [[a]] and [[b]].",
+  "setup": "Este é um problema do teorema de Apolônio com os valores dados [[a]] e [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The first given value is [[a]]."
+      "say": "O primeiro valor dado é [[a]]."
     },
     {
       "fact": "b",
-      "say": "The second given value is [[b]]."
+      "say": "O segundo valor dado é [[b]]."
     },
     {
       "fact": "c",
-      "say": "The third given value is [[c]]."
+      "say": "O terceiro valor dado é [[c]]."
     }
   ],
-  "answer": "The requested result is [[answer]]."
+  "answer": "O resultado solicitado é [[answer]]."
 }

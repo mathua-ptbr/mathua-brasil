@@ -1,29 +1,29 @@
 [
   {
-    "label": "The equal sides and angles",
-    "section": "The equal sides and angles",
+    "label": "Os lados e ângulos iguais",
+    "section": "Os lados e ângulos iguais",
     "subgoals": [
-      "Define the vertex angle",
-      "State that base angles are equal",
-      "Find the angles from one"
+      "Definir o ângulo do vértice",
+      "Afirmar que os ângulos da base são iguais",
+      "Encontrar os ângulos a partir de um"
     ]
   },
   {
-    "label": "The symmetry",
-    "section": "The symmetry",
+    "label": "A simetria",
+    "section": "A simetria",
     "subgoals": [
-      "Name the axis of symmetry",
-      "List what it bisects",
-      "Use it in a problem"
+      "Nomear o eixo de simetria",
+      "Listar o que ele bissecta",
+      "Usá-lo em um problema"
     ]
   },
   {
-    "label": "Working backwards",
-    "section": "Working backwards",
+    "label": "Trabalhando de trás para frente",
+    "section": "Trabalhando de trás para frente",
     "subgoals": [
-      "Use the converse",
-      "Recognise isosceles from angles",
-      "Choose sides or angles"
+      "Usar a recíproca",
+      "Reconhecer um triângulo isósceles a partir dos ângulos",
+      "Escolher lados ou ângulos"
     ]
   }
 ]

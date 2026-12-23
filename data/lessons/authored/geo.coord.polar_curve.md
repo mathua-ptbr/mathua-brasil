@@ -1,21 +1,21 @@
-# Polar curves
+# Curvas polares
 
-Polar coordinates describe a point by distance and angle. Some curves, such as circles through the origin, have very short polar equations.
+As coordenadas polares descrevem um ponto por distância e ângulo. Algumas curvas, como circunferências que passam pela origem, têm equações polares muito curtas.
 
-## Polar coordinates
+## Coordenadas polares
 
-A point at distance r and angle theta has x=r cos theta and y=r sin theta.
+Um ponto a uma distância r e um ângulo teta tem x=r cos teta e y=r sen teta.
 
-## Circles through the origin
+## Circunferências que passam pela origem
 
-The equation r=2a cos theta describes a circle of radius a centred at (a,0).
+A equação r=2a cos teta descreve uma circunferência de raio a centrada em (a,0).
 
-## Symmetry
+## Simetria
 
-Replacing theta by minus theta reflects the curve across the horizontal axis.
+Substituir teta por menos teta reflete a curva em relação ao eixo horizontal.
 
-To check your understanding, read r, read the coefficient and replace theta.
+Para verificar sua compreensão, leia r, leia o coeficiente e substitua teta.
 
-Polar form is a coordinate choice, so the same curve can look simpler or harder.
+A forma polar é uma escolha de coordenadas, então a mesma curva pode parecer mais simples ou mais difícil.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

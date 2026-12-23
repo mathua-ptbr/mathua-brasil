@@ -1,29 +1,29 @@
 [
   {
-    "label": "The median relation",
-    "section": "The median relation",
+    "label": "A relação da mediana",
+    "section": "A relação da mediana",
     "subgoals": [
-      "Identify the given information for the median relation.",
-      "Apply the relationship in the median relation.",
-      "Check the result against the original Apollonius theorem problem."
+      "Identificar as informações dadas para a relação da mediana.",
+      "Aplicar a relação na relação da mediana.",
+      "Conferir o resultado com o problema original do teorema de Apolônio."
     ]
   },
   {
-    "label": "Using the theorem",
-    "section": "Using the theorem",
+    "label": "Usando o teorema",
+    "section": "Usando o teorema",
     "subgoals": [
-      "Identify the given information for using the theorem.",
-      "Apply the relationship in using the theorem.",
-      "Check the result against the original Apollonius theorem problem."
+      "Identificar as informações dadas para usar o teorema.",
+      "Aplicar a relação ao usar o teorema.",
+      "Conferir o resultado com o problema original do teorema de Apolônio."
     ]
   },
   {
-    "label": "Checking with Pythagoras",
-    "section": "Checking with Pythagoras",
+    "label": "Conferindo com Pitágoras",
+    "section": "Verificando com Pitágoras",
     "subgoals": [
-      "Identify the given information for checking with pythagoras.",
-      "Apply the relationship in checking with pythagoras.",
-      "Check the result against the original Apollonius theorem problem."
+      "Identificar as informações dadas para conferir com Pitágoras.",
+      "Aplicar a relação ao conferir com Pitágoras.",
+      "Conferir o resultado com o problema original do teorema de Apolônio."
     ]
   }
 ]

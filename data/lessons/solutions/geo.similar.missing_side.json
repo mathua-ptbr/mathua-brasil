@@ -1,15 +1,15 @@
 {
   "concept": "geo.similar.missing_side",
-  "setup": "Two similar triangles have corresponding sides in the ratio \\([[factor]]\\) to 1, and a side of the smaller one is \\([[given]]\\).",
+  "setup": "Dois triângulos semelhantes têm lados correspondentes na razão \\([[factor]]\\) para 1, e um lado do menor mede \\([[given]]\\).",
   "steps": [
     {
       "fact": "factor",
-      "say": "Write the corresponding sides as a proportion with the known ratio \\([[factor]]\\) on one side; the unknown then sits alone in the other fraction."
+      "say": "Escreva os lados correspondentes como uma proporção com a razão conhecida \\([[factor]]\\) de um lado; a incógnita fica sozinha na outra fração."
     },
     {
       "fact": "side",
-      "say": "Check the answer's size before trusting it: with a factor above 1 the image side must be longer than \\([[given]]\\), and an answer shorter than that means the proportion was written upside down."
+      "say": "Verifique o tamanho da resposta antes de confiar nela: com um fator maior que 1, o lado da imagem deve ser maior que \\([[given]]\\), e uma resposta menor que isso significa que a proporção foi escrita invertida."
     }
   ],
-  "answer": "So the side corresponding to \\([[given]]\\) in the larger triangle is \\([[side]]\\)."
+  "answer": "Portanto, o lado correspondente a \\([[given]]\\) no triângulo maior mede \\([[side]]\\)."
 }

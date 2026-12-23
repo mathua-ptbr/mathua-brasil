@@ -1,15 +1,15 @@
 {
   "concept": "geo.circle.chord",
-  "setup": "A chord of a circle of radius \\([[radius]]\\) lies \\([[distance]]\\) from the centre.",
+  "setup": "Uma corda de um círculo de raio \\([[radius]]\\) está a \\([[distance]]\\) do centro.",
   "steps": [
     {
       "fact": "distance",
-      "say": "The perpendicular from the centre to the chord bisects it, so half the chord, the distance \\([[distance]]\\) and the radius \\([[radius]]\\) form a right triangle."
+      "say": "A perpendicular do centro à corda divide a corda ao meio, então metade da corda, a distância \\([[distance]]\\) e o raio \\([[radius]]\\) formam um triângulo retângulo."
     },
     {
       "fact": "chord",
-      "say": "Pythagoras gives half the chord, and the answer is twice that: \\([[chord]]\\). Doubling is the step that is easiest to forget, so check it before finishing."
+      "say": "O teorema de Pitágoras fornece metade da corda, e a resposta é o dobro disso: \\([[chord]]\\). Dobrar é o passo mais fácil de esquecer, então confira antes de terminar."
     }
   ],
-  "answer": "So the chord is \\([[chord]]\\) units long."
+  "answer": "Portanto, a corda tem \\([[chord]]\\) unidades de comprimento."
 }

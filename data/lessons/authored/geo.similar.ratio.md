@@ -1,17 +1,17 @@
-# Similar figures and scale factors
+# Figuras semelhantes e fatores de escala
 
-## Same shape, different size
+## Mesma forma, tamanho diferente
 
-Two figures are similar when one is a scaled copy of the other: every angle matches and every length is multiplied by the same factor. The factor is the ratio of a side in one figure to its corresponding side in the other.
+Duas figuras são semelhantes quando uma é uma cópia em escala da outra: todos os ângulos coincidem e todos os comprimentos são multiplicados pelo mesmo fator. O fator é a razão entre um lado de uma figura e o lado correspondente na outra.
 
-Similarity is what lets a map, a model and a photograph stand for the thing they depict, because shape is preserved even when size is not.
+A semelhança é o que permite que um mapa, uma maquete e uma fotografia representem aquilo que retratam, porque a forma é preservada mesmo quando o tamanho não é.
 
-## The ratio is constant
+## A razão é constante
 
-For similar triangles the ratio of corresponding sides is the same for all three pairs. If the ratio of one pair is 2, and a side of the smaller triangle is 7, the corresponding side of the larger one is 14.
+Para triângulos semelhantes, a razão entre lados correspondentes é a mesma para todos os três pares. Se a razão de um par é 2, e um lado do triângulo menor mede 7, o lado correspondente do maior mede 14.
 
-Matching the sides correctly is the whole difficulty: corresponding sides are the ones *between the same two angles*, not the ones that happen to look alike in a drawing.
+Relacionar os lados corretamente é toda a dificuldade: lados correspondentes são os que estão *entre os mesmos dois ângulos*, e não os que por acaso parecem iguais em um desenho.
 
-## What similarity preserves
+## O que a semelhança preserva
 
-Similarity preserves angles and ratios of lengths, and it does not preserve lengths, areas or volumes. Areas scale by the square of the factor and volumes by its cube, which is why a model at one tenth scale has one hundredth of the surface area and one thousandth of the volume.
+A semelhança preserva ângulos e razões entre comprimentos, e não preserva comprimentos, áreas ou volumes. As áreas variam com o quadrado do fator e os volumes com o seu cubo, e é por isso que uma maquete em escala de um décimo tem um centésimo da área da superfície e um milésimo do volume.

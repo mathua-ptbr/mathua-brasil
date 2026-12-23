@@ -1,15 +1,15 @@
 {
   "concept": "geo.circle.cyclic_quad",
-  "setup": "A quadrilateral is inscribed in a circle, so every vertex lies on it, and one angle is \\([[angle]]\\) degrees.",
+  "setup": "Um quadrilátero está inscrito em uma circunferência, então cada vértice está sobre ela, e um ângulo mede \\([[angle]]\\) graus.",
   "steps": [
     {
       "fact": "angle",
-      "say": "Each angle of the quadrilateral is inscribed, so it is half the arc it subtends. The angle of \\([[angle]]\\) degrees stands on its own arc of the circle."
+      "say": "Cada ângulo do quadrilátero é inscrito, então ele é metade do arco que ele subtende. O ângulo de \\([[angle]]\\) graus está sobre o seu próprio arco da circunferência."
     },
     {
       "fact": "opposite",
-      "say": "The opposite angle stands on the complementary arc, and the two arcs together are the whole circle, so the two angles add to half of 360: they are supplementary, and the opposite angle is \\([[opposite]]\\) degrees."
+      "say": "O ângulo oposto está sobre o arco complementar, e os dois arcos juntos formam a circunferência inteira, então os dois ângulos somam metade de 360: eles são suplementares, e o ângulo oposto mede \\([[opposite]]\\) graus."
     }
   ],
-  "answer": "So the opposite angle is \\([[opposite]]\\) degrees."
+  "answer": "Portanto, o ângulo oposto mede \\([[opposite]]\\) graus."
 }

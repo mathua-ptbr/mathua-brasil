@@ -1,21 +1,21 @@
-# Parametric equations of a line
+# Equações paramétricas de uma reta
 
-A parametric line starts at a point and moves along a direction. The parameter scales the direction vector.
+Uma reta paramétrica parte de um ponto e se move ao longo de uma direção. O parâmetro escala o vetor direção.
 
-## The form
+## A forma
 
-The line (x,y)=(x0,y0)+t(dx,dy) passes through the base point and has direction (dx,dy).
+A reta (x,y)=(x0,y0)+t(dx,dy) passa pelo ponto base e tem direção (dx,dy).
 
-## One parameter
+## Um parâmetro
 
-A line needs one parameter, while a plane needs two, because each parameter adds one degree of freedom.
+Uma reta precisa de um parâmetro, enquanto um plano precisa de dois, porque cada parâmetro acrescenta um grau de liberdade.
 
-## Coordinates
+## Coordenadas
 
-Each coordinate is a separate linear expression in the same parameter t.
+Cada coordenada é uma expressão linear separada no mesmo parâmetro t.
 
-To check your understanding, read the base point, count the parameters and write x in t.
+Para verificar seu entendimento, leia o ponto base, conte os parâmetros e escreva x em função de t.
 
-Parametric form describes motion along a line rather than the line as a single equation.
+A forma paramétrica descreve o movimento ao longo de uma reta, e não a reta como uma única equação.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

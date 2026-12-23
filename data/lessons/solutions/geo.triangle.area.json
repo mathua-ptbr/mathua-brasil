@@ -1,19 +1,19 @@
 {
   "concept": "geo.triangle.area",
-  "setup": "The triangle has base [[base]] and height [[height]].",
+  "setup": "O triângulo tem base [[base]] e altura [[height]].",
   "steps": [
     {
       "fact": "base",
-      "say": "A triangle covers exactly half the rectangle that would have the same base and height — the third vertex can sit anywhere along the line parallel to the base."
+      "say": "Um triângulo ocupa exatamente metade do retângulo que teria a mesma base e a mesma altura — o terceiro vértice pode estar em qualquer ponto da reta paralela à base."
     },
     {
       "fact": "product",
-      "say": "That rectangle is [[base]] × [[height]] = [[product]]."
+      "say": "Esse retângulo é [[base]] × [[height]] = [[product]]."
     },
     {
       "fact": "area",
-      "say": "Half of that is [[area]]."
+      "say": "Metade disso é [[area]]."
     }
   ],
-  "answer": "The area is [[area]] square units."
+  "answer": "A área é [[area]] unidades quadradas."
 }
