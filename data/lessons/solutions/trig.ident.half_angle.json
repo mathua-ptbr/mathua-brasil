@@ -1,23 +1,23 @@
 {
   "concept": "trig.ident.half_angle",
-  "setup": "You are given $\\cos\\theta = [[cos_num]]/[[cos_den]]$ with $\\theta$ in the first quadrant, and asked for $[[half]]$.",
+  "setup": "Você recebe $\\cos\\theta = [[cos_num]]/[[cos_den]]$ com $\\theta$ no primeiro quadrante, e é pedido $[[half]]$.",
   "steps": [
     {
       "fact": "half",
-      "say": "The half-angle formulas give the sine of the half angle as the root of $(1 - \\cos\\theta)/2$ and the cosine as the root of $(1 + \\cos\\theta)/2$. Halving an angle inside the first quadrant leaves the half inside it, so the positive root is the one to take."
+      "say": "As fórmulas do arco metade dão o seno do arco metade como a raiz de $(1 - \\cos\\theta)/2$ e o cosseno como a raiz de $(1 + \\cos\\theta)/2$. Dividir um ângulo do primeiro quadrante pela metade deixa a metade dentro dele, então a raiz positiva é a que deve ser tomada."
     },
     {
       "fact": "op",
-      "say": "The radicand is $(1 [[op]] [[cos_num]]/[[cos_den]])/2$, which is $[[rad_num]]/[[rad_den]]$."
+      "say": "O radicando é $(1 [[op]] [[cos_num]]/[[cos_den]])/2$, que é $[[rad_num]]/[[rad_den]]$."
     },
     {
       "fact": "rad_num",
-      "say": "Both [[rad_num]] and [[rad_den]] are perfect squares, so the root is exact rather than a decimal approximation."
+      "say": "Tanto [[rad_num]] quanto [[rad_den]] são quadrados perfeitos, então a raiz é exata em vez de uma aproximação decimal."
     },
     {
       "fact": "num",
-      "say": "The square root of $[[rad_num]]/[[rad_den]]$ is $[[num]]/[[den]]$."
+      "say": "A raiz quadrada de $[[rad_num]]/[[rad_den]]$ é $[[num]]/[[den]]$."
     }
   ],
-  "answer": "So $[[half]] = [[num]]/[[den]]$."
+  "answer": "Portanto, $[[half]] = [[num]]/[[den]]$."
 }

@@ -1,15 +1,15 @@
-# Triple-Angle Formulas
+# Fórmulas do arco triplo
 
-**Triple-angle:** identities for the sine, cosine and tangent of three times an angle, obtained by applying the double-angle formulas to the angle plus twice the angle.
+**Arco triplo:** identidades para o seno, o cosseno e a tangente de três vezes um ângulo, obtidas aplicando as fórmulas do arco duplo ao ângulo somado com o dobro do ângulo.
 
-## Sine of three times an angle
+## Seno de três vezes um ângulo
 
-The sine of three times an angle expands to three times the sine minus four times the cube of the sine. The derivation writes the triple angle as the angle plus twice the angle, applies the sum formula, and then replaces the double-angle terms with their expressions in the single angle. Only the sine appears in the result, which is what makes the formula useful: the sine of the triple is a polynomial in the sine of the single angle.
+O seno de três vezes um ângulo se expande em três vezes o seno menos quatro vezes o cubo do seno. A dedução escreve o arco triplo como o ângulo mais o dobro do ângulo, aplica a fórmula da soma e, em seguida, substitui os termos do arco duplo por suas expressões no ângulo simples. Apenas o seno aparece no resultado, e é isso que torna a fórmula útil: o seno do arco triplo é um polinômio no seno do ângulo simples.
 
-## Cosine and tangent
+## Cosseno e tangente
 
-The cosine of three times an angle is four times the cube of the cosine minus three times the cosine, the companion polynomial with alternating signs. The tangent of the triple angle is three times the tangent minus the cube of the tangent, all divided by one minus three times the square of the tangent, obtained by dividing the sine formula by the cosine formula. The three formulas together show that the trigonometric functions of a multiple angle are polynomials in the function of the single angle.
+O cosseno de três vezes um ângulo é quatro vezes o cubo do cosseno menos três vezes o cosseno, o polinômio companheiro com sinais alternados. A tangente do arco triplo é três vezes a tangente menos o cubo da tangente, tudo dividido por um menos três vezes o quadrado da tangente, obtida dividindo a fórmula do seno pela fórmula do cosseno. As três fórmulas juntas mostram que as funções trigonométricas de um arco múltiplo são polinômios na função do ângulo simples.
 
-## Why the polynomials matter
+## Por que os polinômios importam
 
-These formulas are the reason the trigonometric functions of a rational multiple of a turn are algebraic numbers, and they are the historical route to the cubic equation that governs the trisection of an angle. A triple angle set equal to a known value becomes a cubic in the single-angle function, and the three roots are the three angles that share that triple. The same polynomials appear when a signal is passed through a device that cubes it, because the output contains the third harmonic with exactly these coefficients.
+Essas fórmulas são a razão pela qual as funções trigonométricas de um múltiplo racional de uma volta são números algébricos, e são o caminho histórico para a equação do terceiro grau que governa a trissecção de um ângulo. Um arco triplo igualado a um valor conhecido se torna uma equação do terceiro grau na função do ângulo simples, e as três raízes são os três ângulos que compartilham esse arco triplo. Os mesmos polinômios aparecem quando um sinal passa por um dispositivo que o eleva ao cubo, porque a saída contém o terceiro harmônico com exatamente esses coeficientes.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Read the period 2pi and amplitude 1 off the wave graph",
-      "Track the fall from 1 to -1 on [0, pi] for the arccosine branch",
-      "Pair cosine with sine as the two fundamental periodic models"
+      "Ler o período 2pi e a amplitude 1 no gráfico da onda",
+      "Acompanhar a queda de 1 a -1 em [0, pi] para o ramo do arco-cosseno",
+      "Emparelhar o cosseno com o seno como os dois modelos periódicos fundamentais"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "List domain R with range [-1, 1] from the unit circle",
-      "Apply evenness cos(-x) = cos(x) to mirror values",
-      "Locate roots at pi/2 + n*pi and minima at pi + 2k*pi"
+      "Listar o domínio R com imagem [-1, 1] a partir do círculo trigonométrico",
+      "Aplicar a paridade cos(-x) = cos(x) para espelhar valores",
+      "Localizar raízes em pi/2 + n*pi e mínimos em pi + 2k*pi"
     ]
   },
   {
-    "label": "Limits, derivatives, and integrals of the cosine function",
-    "section": "Limits, derivatives, and integrals of the cosine function",
+    "label": "Limites, derivadas e integrais da função cosseno",
+    "section": "Limites, derivadas e integrais da função cosseno",
     "subgoals": [
-      "Evaluate the limit (1 - cos(x))/x = 0 at the origin",
-      "Differentiate cos(x) to -sin(x) and cycle four derivatives back",
-      "Integrate cos(x) to sin(x) + c and cross-check with Euler form"
+      "Calcular o limite (1 - cos(x))/x = 0 na origem",
+      "Derivar cos(x) para -sin(x) e completar o ciclo de quatro derivadas",
+      "Integrar cos(x) para sin(x) + c e conferir com a forma de Euler"
     ]
   }
 ]

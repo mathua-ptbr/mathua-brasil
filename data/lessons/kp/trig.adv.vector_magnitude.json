@@ -1,29 +1,29 @@
 [
   {
-    "label": "An arrow with components",
-    "section": "A vector as an arrow",
+    "label": "Uma seta com componentes",
+    "section": "Um vetor como uma flecha",
     "subgoals": [
-      "Read the components as displacements along two axes",
-      "Keep the order of the pair",
-      "State what the magnitude measures"
+      "Ler as componentes como deslocamentos ao longo de dois eixos",
+      "Manter a ordem do par",
+      "Indicar o que a magnitude mede"
     ]
   },
   {
-    "label": "The hypotenuse of the components",
-    "section": "The length from the components",
+    "label": "A hipotenusa das componentes",
+    "section": "O comprimento a partir das componentes",
     "subgoals": [
-      "Square each component",
-      "Add the squares and take the root",
-      "See the distance formula behind the magnitude"
+      "Elevar cada componente ao quadrado",
+      "Somar os quadrados e extrair a raiz",
+      "Ver a fórmula da distância por trás da magnitude"
     ]
   },
   {
-    "label": "Why the signs drop out",
-    "section": "Signed components do not change it",
+    "label": "Por que os sinais desaparecem",
+    "section": "Componentes com sinal não a alteram",
     "subgoals": [
-      "Square a negative component",
-      "Compare vectors that point into different quadrants",
-      "See why a triple gives an exact length"
+      "Elevar ao quadrado uma componente negativa",
+      "Comparar vetores que apontam para quadrantes diferentes",
+      "Ver por que um terno pitagórico fornece um comprimento exato"
     ]
   }
 ]

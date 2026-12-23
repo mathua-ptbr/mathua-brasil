@@ -1,30 +1,30 @@
 # Amplitude
 
-## How far a wave swings
+## O quanto uma onda oscila
 
-A sine or cosine graph oscillates about a middle line, and the amplitude is how far it rises above
-that line or falls below it. The wave reaches the midline plus the amplitude at each peak and the
-midline minus the amplitude at each trough.
+O gráfico de seno ou cosseno oscila em torno de uma linha média, e a amplitude é o quanto ele sobe acima
+dessa linha ou desce abaixo dela. A onda atinge a linha média mais a amplitude em cada pico e a
+linha média menos a amplitude em cada vale.
 
-The amplitude is therefore one number that describes the size of the swing, independent of where the
-wave starts or how quickly it repeats.
+A amplitude é, portanto, um único número que descreve o tamanho da oscilação, independentemente de onde a
+onda começa ou de quão rapidamente ela se repete.
 
-## Amplitude is a distance
+## Amplitude é uma distância
 
-In \(y = a\sin(x)\) the amplitude is \(|a|\), the absolute value of the coefficient in front of the
-function. The absolute value is not a technicality: amplitude measures a distance, and a distance is
-never negative.
+Em \(y = a\sin(x)\), a amplitude é \(|a|\), o valor absoluto do coeficiente que multiplica a
+função. O valor absoluto não é um detalhe técnico: a amplitude mede uma distância, e uma distância
+nunca é negativa.
 
-A coefficient of -4 gives an amplitude of 4. The minus sign reflects the wave over the
-horizontal axis, swapping peaks and troughs, but a peak of height 4 below the midline is still
-4 from it.
+Um coeficiente igual a -4 dá uma amplitude de 4. O sinal de menos reflete a onda em relação ao
+eixo horizontal, trocando picos e vales, mas um pico de altura 4 abaixo da linha média ainda está
+a 4 dela.
 
-## What amplitude is not
+## O que a amplitude não é
 
-The coefficient does not set the period. A multiplier inside the function, as in \(\sin(bx)\),
-changes how many cycles fit into a fixed interval, and that is a separate quantity from how tall
-each cycle is.
+O coeficiente não determina o período. Um multiplicador dentro da função, como em \(\sin(bx)\),
+altera quantos ciclos cabem em um intervalo fixo, e essa é uma grandeza separada da altura
+de cada ciclo.
 
-Keeping the two separate is the point of naming them. Amplitude is vertical size; period is
-horizontal spacing; they are set by different parts of the expression and can be changed one at a
-time.
+Manter as duas separadas é justamente o motivo de nomeá-las. A amplitude é o tamanho vertical; o período é o
+espaçamento horizontal; eles são determinados por partes diferentes da expressão e podem ser alterados um de
+cada vez.

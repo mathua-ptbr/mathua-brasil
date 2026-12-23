@@ -1,36 +1,36 @@
-# Arctangent and Arccotangent
+# Arco-tangente e arco-cotangente
 
-![Inverse trig function graphs](svg/inverse-trig-graphs.svg)
+![Gráficos das funções trigonométricas inversas](svg/inverse-trig-graphs.svg)
 
-## Arctangent definition
+## Definição de arco-tangente
 
-In the unit circle, the tangent of an angle \( \theta \) can be visualized as the length of the segment tangent to the circle at the point where the terminal side meets it, measured along the vertical tangent line at \( (1, 0) \). The arctangent performs the reverse process: given a real number \( x \), it returns the unique angle \( \theta \) in the interval \( \left(-\pi/2, \pi/2\right) \) whose tangent equals \( x \). This geometric relationship illustrates how the tangent and arctangent are interconnected as a function and its inverse, each reversing the role of angle and ratio.
+No círculo trigonométrico, a tangente de um ângulo \( \theta \) pode ser visualizada como o comprimento do segmento tangente à circunferência no ponto em que o lado terminal a encontra, medido ao longo da reta tangente vertical em \( (1, 0) \). O arco-tangente realiza o processo inverso: dado um número real \( x \), ele retorna o único ângulo \( \theta \) no intervalo \( \left(-\pi/2, \pi/2\right) \) cuja tangente é igual a \( x \). Essa relação geométrica ilustra como a tangente e o arco-tangente estão interligados como uma função e sua inversa, cada um invertendo o papel de ângulo e razão.
 
-By relating the arctangent to the concept of a function, we can formally express the relationship between tangent and arctangent as follows:
+Relacionando o arco-tangente ao conceito de função, podemos expressar formalmente a relação entre tangente e arco-tangente da seguinte forma:
 
 \[\arctan(x) = \theta \quad \iff \quad \tan(\theta) = x\]
 \[ \theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\]
 
-The arctangent establishes a correspondence between a real number \( x \) and the unique angle \( \theta \) in the interval \( \left(-\pi/2, \pi/2\right) \) whose tangent equals \( x \). The restriction to this interval is necessary because the tangent function is periodic and therefore not injective over its full domain. By confining it to \( \left(-\pi/2, \pi/2\right) \), one obtains a strictly increasing bijection, which admits a well-defined inverse. This reciprocal relationship is summarized by the identity:
+O arco-tangente estabelece uma correspondência entre um número real \( x \) e o único ângulo \( \theta \) no intervalo \( \left(-\pi/2, \pi/2\right) \) cuja tangente é igual a \( x \). A restrição a esse intervalo é necessária porque a função tangente é periódica e, portanto, não é injetora em todo o seu domínio. Ao confiná-la a \( \left(-\pi/2, \pi/2\right) \), obtém-se uma bijeção estritamente crescente, que admite uma inversa bem definida. Essa relação recíproca é resumida pela identidade:
 
 \[
 \tan(\arctan(x)) = x \quad \forall \\, x \in \mathbb{R}
 \]
 
-+ When the tangent value \( x \) is positive, the corresponding angle \( \theta \) lies in the first quadrant.
++ Quando o valor da tangente \( x \) é positivo, o ângulo correspondente \( \theta \) está no primeiro quadrante.
 
-+ When \( x \) is negative, the angle lies in the fourth quadrant; and when \( x = 0 \), the angle is zero.
++ Quando \( x \) é negativo, o ângulo está no quarto quadrante; e quando \( x = 0 \), o ângulo é zero.
 
-As \( x \) grows without bound, the corresponding angle \( \theta \) approaches the asymptotic values:
+À medida que \( x \) cresce sem limite, o ângulo correspondente \( \theta \) se aproxima dos valores assintóticos:
 
 \[\lim_{x \to +\infty} \arctan(x) = \frac{\pi}{2}\]
 \[ \lim_{x \to -\infty} \arctan(x) = -\frac{\pi}{2}\]
 
-These values are never attained, since no finite value of \( x \) has tangent equal to \( \pm \pi/2 \). They correspond to the directions in which the terminal side of the angle becomes parallel to the y-axis.
+Esses valores nunca são atingidos, pois nenhum valor finito de \( x \) tem tangente igual a \( \pm \pi/2 \). Eles correspondem às direções nas quais o lado terminal do ângulo se torna paralelo ao eixo y.
 
-## Reference values of arctangent
+## Valores de referência do arco-tangente
 
-Below are some commonly known values of \( \arctan(x) \) for selected inputs, useful in various applications of trigonometry:
+A seguir estão alguns valores conhecidos de \( \arctan(x) \) para entradas selecionadas, úteis em diversas aplicações da trigonometria:
 
 \[
 \begin{align}
@@ -46,31 +46,31 @@ x &\to +\infty &\quad& \arctan(x) \to \pi/2
 \end{align}
 \]
 
-## Arctangent function
+## Função arco-tangente
 
-The arctangent function \( f(x) = \arctan(x) \) assigns to each real number \( x \in \mathbb{R} \) the unique angle \( \theta \in \left(-\pi/2, \pi/2\right) \) whose tangent equals \( x \). Its graph is a continuous, strictly increasing curve that admits two horizontal asymptotes, namely \( y = -\pi/2 \) and \( y = \pi/2 \). The function is the inverse of the tangent restricted to its principal domain \( \left(-\pi/2, \pi/2\right) \), over which the tangent is strictly increasing and bijective.
+A função arco-tangente \( f(x) = \arctan(x) \) associa a cada número real \( x \in \mathbb{R} \) o único ângulo \( \theta \in \left(-\pi/2, \pi/2\right) \) cuja tangente é igual a \( x \). Seu gráfico é uma curva contínua e estritamente crescente que admite duas assíntotas horizontais, a saber, \( y = -\pi/2 \) e \( y = \pi/2 \). A função é a inversa da tangente restrita ao seu domínio principal \( \left(-\pi/2, \pi/2\right) \), no qual a tangente é estritamente crescente e bijetora.
 
-+ Domain: \( x \in \mathbb{R} \)
-+ Range: \( y \in \left(-\frac{\pi}{2},\\, \frac{\pi}{2}\right) \)
-+ The arctangent is an odd function, meaning that:
++ Domínio: \( x \in \mathbb{R} \)
++ Imagem: \( y \in \left(-\frac{\pi}{2},\\, \frac{\pi}{2}\right) \)
++ O arco-tangente é uma função ímpar, ou seja:
   \[
   \arctan(-x) = -\arctan(x) \quad \forall \\, x \in \mathbb{R}
-  \] This follows directly from the fact that the tangent is itself an odd function, and reflects the symmetry of the graph of \( \arctan \) with respect to the origin.
+  \] Isso decorre diretamente do fato de que a tangente também é uma função ímpar, e reflete a simetria do gráfico de \( \arctan \) em relação à origem.
 
-> A bijective function is both injective and surjective, that is, if for every \( y \in B \) there exists a unique \( x \in A \) such that \( f(x) = y \).
+> Uma função bijetora é ao mesmo tempo injetora e sobrejetora, isto é, se para todo \( y \in B \) existe um único \( x \in A \) tal que \( f(x) = y \).
 
-## Analytical expression of the arctangent
+## Expressão analítica do arco-tangente
 
-The arctangent can also be written using the sine and cosine functions, which highlights its geometric foundation within the unit circle and its connection with the other inverse trigonometric functions. Starting from the identity:
+O arco-tangente também pode ser escrito usando as funções seno e cosseno, o que evidencia sua base geométrica no círculo trigonométrico e sua conexão com as demais funções trigonométricas inversas. Partindo da identidade:
 \[
 \tan(\theta) = \frac{\sin(\theta)}{\cos(\theta)}
 \]
-one can consider a right triangle in which the angle \( \theta \) satisfies \( \tan(\theta) = x \), that is, the ratio of the opposite side to the adjacent side equals \( x \). Taking the adjacent side equal to 1 and the opposite side equal to \( x \), the hypotenuse is \( \sqrt{1 + x^2} \) by the Pythagorean theorem, so that:
+pode-se considerar um triângulo retângulo no qual o ângulo \( \theta \) satisfaz \( \tan(\theta) = x \), isto é, a razão entre o cateto oposto e o cateto adjacente é igual a \( x \). Tomando o cateto adjacente igual a 1 e o cateto oposto igual a \( x \), a hipotenusa é \( \sqrt{1 + x^2} \) pelo teorema de Pitágoras, de modo que:
 
 \[\sin(\theta) = \frac{x}{\sqrt{1 + x^2}}\]
 \[ \cos(\theta) = \frac{1}{\sqrt{1 + x^2}}\]
 
-Reversing these relationships yields two equivalent expressions for the arctangent:
+Invertendo essas relações, obtêm-se duas expressões equivalentes para o arco-tangente:
 \[
 \arctan(x) = \arcsin\\!\left(\frac{x}{\sqrt{1 + x^2}}\right)
 \]
@@ -78,60 +78,60 @@ Reversing these relationships yields two equivalent expressions for the arctange
 \arctan(x) = \arccos\\!\left(\frac{1}{\sqrt{1 + x^2}}\right)
 \]
 
-> This equivalence is often useful in calculus and in analytical derivations, because it allows expressions involving the arctangent to be rewritten in terms of the arcsine or arccosine, depending on which form simplifies the computation.
+> Essa equivalência costuma ser útil no cálculo e em deduções analíticas, pois permite reescrever expressões que envolvem o arco-tangente em termos do arco-seno ou do arco-cosseno, dependendo de qual forma simplifica o cálculo.
 
-## Addition formula for the arctangent
+## Fórmula de adição para o arco-tangente
 
-The arctangent satisfies a notable identity that expresses the arctangent of a sum in terms of the individual arctangents. For any two real numbers \( x \) and \( y \) satisfying \( xy < 1 \), the following identity holds:
+O arco-tangente satisfaz uma identidade notável que expressa o arco-tangente de uma soma em termos dos arco-tangentes individuais. Para quaisquer dois números reais \( x \) e \( y \) que satisfazem \( xy < 1 \), vale a seguinte identidade:
 
 \[
 \arctan(x) + \arctan(y) = \arctan\\!\left(\frac{x + y}{1 - xy}\right)
 \]
 
-This formula follows directly from the addition formula for the tangent function. If \( \alpha = \arctan(x) \) and \( \beta = \arctan(y) \), then \( \tan(\alpha) = x \) and \( \tan(\beta) = y \), and the tangent addition formula gives:
+Essa fórmula decorre diretamente da fórmula de adição para a função tangente. Se \( \alpha = \arctan(x) \) e \( \beta = \arctan(y) \), então \( \tan(\alpha) = x \) e \( \tan(\beta) = y \), e a fórmula de adição da tangente fornece:
 
 \[
 \tan(\alpha + \beta) = \frac{\tan(\alpha) + \tan(\beta)}{1 - \tan(\alpha)\tan(\beta)} = \frac{x + y}{1 - xy}
 \]
 
-Applying the arctangent to both sides then yields the identity. The condition \( xy < 1 \) ensures that \( \alpha + \beta \in \left(-\pi/2, \pi/2\right) \), which is the principal interval of the arctangent; when \( xy > 1 \), a correction term of \( \pm\pi \) must be added depending on the sign of \( x \).
+Aplicando o arco-tangente a ambos os lados, obtém-se a identidade. A condição \( xy < 1 \) garante que \( \alpha + \beta \in \left(-\pi/2, \pi/2\right) \), que é o intervalo principal do arco-tangente; quando \( xy > 1 \), deve-se adicionar um termo de correção de \( \pm\pi \) dependendo do sinal de \( x \).
 
 
-A particularly useful special case arises by setting \( y = 1/x \) with \( x > 0 \), so that \( xy = 1 \). In this situation the general formula does not apply directly, but one can verify the result by observing that \( \arctan(x) \) and \( \arctan\\!\left(1/x\right) \) are complementary angles. The identity takes the form:
+Um caso especial particularmente útil surge ao tomar \( y = 1/x \) com \( x > 0 \), de modo que \( xy = 1 \). Nessa situação, a fórmula geral não se aplica diretamente, mas pode-se verificar o resultado observando que \( \arctan(x) \) e \( \arctan\\!\left(1/x\right) \) são ângulos complementares. A identidade assume a forma:
 
 \[
 \arctan(x) + \arctan\\!\left(\frac{1}{x}\right) = \frac{\pi}{2} \qquad (x > 0)
 \]
 
-This follows from the fact that for \( x > 0 \) one has \( \operatorname{arccot}(x) = \arctan\\!\left(1/x\right) \), and the complementarity relation \( \arctan(x) + \operatorname{arccot}(x) = \pi/2 \) holds for all positive \( x \).
+Isso decorre do fato de que, para \( x > 0 \), tem-se \( \operatorname{arccot}(x) = \arctan\\!\left(1/x\right) \), e a relação de complementaridade \( \arctan(x) + \operatorname{arccot}(x) = \pi/2 \) vale para todo \( x \) positivo.
 
-## Arccotangent definition
+## Definição de arco-cotangente
 
-In the unit circle, the cotangent of an angle \( \theta \) can be visualized as the length of the segment tangent to the circle at the point where the terminal side meets it, measured along the horizontal tangent line at \( (0, 1) \). The arccotangent performs the reverse process: given a real number \( x \), it returns the unique angle \( \theta \) in the interval \( (0, \pi) \) whose cotangent equals \( x \). This geometric relationship illustrates how the cotangent and arccotangent are interconnected as a function and its inverse, each reversing the role of angle and ratio.
+No círculo trigonométrico, a cotangente de um ângulo \( \theta \) pode ser visualizada como o comprimento do segmento tangente à circunferência no ponto em que o lado terminal a encontra, medido ao longo da reta tangente horizontal em \( (0, 1) \). O arco-cotangente realiza o processo inverso: dado um número real \( x \), ele retorna o único ângulo \( \theta \) no intervalo \( (0, \pi) \) cuja cotangente é igual a \( x \). Essa relação geométrica ilustra como a cotangente e o arco-cotangente estão interligados como uma função e sua inversa, cada um invertendo o papel de ângulo e razão.
 
-By relating the arccotangent to the concept of a function, we can formally express the relationship between cotangent and arccotangent as follows:
+Relacionando o arco-cotangente ao conceito de função, podemos expressar formalmente a relação entre cotangente e arco-cotangente da seguinte forma:
 
 \[\operatorname{arccot}(x) = \theta \quad \iff \quad \cot(\theta) = x\]
 \[ \quad \theta \in (0, \pi)\]
 
-The arccotangent establishes a correspondence between a real number \( x \) and the unique angle \( \theta \) in the interval \( (0, \pi) \) whose cotangent equals \( x \). The restriction to this interval is necessary because the cotangent function is periodic and therefore not injective over its full domain; by confining it to \( (0, \pi) \), one obtains a strictly decreasing bijection, which admits a well-defined inverse. This reciprocal relationship is summarized by the identity:
+O arco-cotangente estabelece uma correspondência entre um número real \( x \) e o único ângulo \( \theta \) no intervalo \( (0, \pi) \) cuja cotangente é igual a \( x \). A restrição a esse intervalo é necessária porque a função cotangente é periódica e, portanto, não é injetora em todo o seu domínio; ao confiná-la a \( (0, \pi) \), obtém-se uma bijeção estritamente decrescente, que admite uma inversa bem definida. Essa relação recíproca é resumida pela identidade:
 \[
-\cot(\operatorname{arccot}(x)) = x \quad \text{for all } x \in \mathbb{R}
+\cot(\operatorname{arccot}(x)) = x \quad \text{para todo } x \in \mathbb{R}
 \]
 
-+ When the cotangent value \( x \) is positive, the corresponding angle \( \theta \) lies in the first quadrant.
-+ when \( x \) is negative, the angle lies in the second quadrant; and when \( x = 0 \), the angle equals \( \frac{\pi}{2} \).
++ Quando o valor da cotangente \( x \) é positivo, o ângulo correspondente \( \theta \) está no primeiro quadrante.
++ quando \( x \) é negativo, o ângulo está no segundo quadrante; e quando \( x = 0 \), o ângulo é igual a \( \frac{\pi}{2} \).
 
-As \( x \) grows without bound, the corresponding angle \( \theta \) approaches the asymptotic values:
+À medida que \( x \) cresce sem limite, o ângulo correspondente \( \theta \) se aproxima dos valores assintóticos:
 
   \[  \lim_{x \to +\infty} \operatorname{arccot}(x) = 0\]
 \[ \qquad \lim_{x \to -\infty} \operatorname{arccot}(x) = \pi\]
 
-  These values are never attained, since no finite value of \( x \) has cotangent equal to 0 or \( \pi \); they correspond to the directions in which the terminal side of the angle becomes parallel to the x-axis.
+  Esses valores nunca são atingidos, pois nenhum valor finito de \( x \) tem cotangente igual a 0 ou \( \pi \); eles correspondem às direções nas quais o lado terminal do ângulo se torna paralelo ao eixo x.
 
-## Reference values of arccotangent
+## Valores de referência do arco-cotangente
 
-Below are some commonly known values of \( \operatorname{arccot}(x) \) for selected inputs, useful in various applications of trigonometry:
+A seguir estão alguns valores conhecidos de \( \operatorname{arccot}(x) \) para entradas selecionadas, úteis em diversas aplicações da trigonometria:
 \[
 \begin{align}
 x &\to -\infty  &\quad& \operatorname{arccot}(x) \to \pi \\\\[6pt]
@@ -146,33 +146,33 @@ x &\to +\infty &\quad& \operatorname{arccot}(x) \to 0
 \end{align}
 \]
 
-## Arccotangent function
+## Função arco-cotangente
 
-The arccotangent function \( f(x) = \operatorname{arccot}(x) \) assigns to each real number \( x \in \mathbb{R} \) the unique angle \( \theta \in (0, \pi) \) whose cotangent equals \( x \). Its graph is a continuous, strictly decreasing curve that admits two horizontal asymptotes, namely \( y = 0 \) and \( y = \pi \). The function is the inverse of the cotangent restricted to its principal domain \( (0, \pi) \), over which the cotangent is strictly decreasing and bijective.
+A função arco-cotangente \( f(x) = \operatorname{arccot}(x) \) associa a cada número real \( x \in \mathbb{R} \) o único ângulo \( \theta \in (0, \pi) \) cuja cotangente é igual a \( x \). Seu gráfico é uma curva contínua e estritamente decrescente que admite duas assíntotas horizontais, a saber, \( y = 0 \) e \( y = \pi \). A função é a inversa da cotangente restrita ao seu domínio principal \( (0, \pi) \), no qual a cotangente é estritamente decrescente e bijetora.
 
-+ Domain: \( x \in \mathbb{R} \)
-+ Range: \( y \in (0, \pi) \)
++ Domínio: \( x \in \mathbb{R} \)
++ Imagem: \( y \in (0, \pi) \)
 
-+ The arccotangent satisfies the identity:
++ O arco-cotangente satisfaz a identidade:
   \[
   \operatorname{arccot}(-x) = \pi - \operatorname{arccot}(x) \quad \forall x \in \mathbb{R}
  \]
- This follows from the fact that the cotangent is an odd function, and reflects the symmetry of the graph of \( \operatorname{arccot} \) with respect to the point \( \left(0,\\, \pi/2\right) \).
+ Isso decorre do fato de que a cotangente é uma função ímpar, e reflete a simetria do gráfico de \( \operatorname{arccot} \) em relação ao ponto \( \left(0,\\, \pi/2\right) \).
 
-## Analytical expression of the arccotangent
+## Expressão analítica do arco-cotangente
 
-The arccotangent can also be expressed in relation to the arctangent, sine, and cosine functions, emphasizing its complementary nature within the family of inverse trigonometric functions. Starting from the identity:
+O arco-cotangente também pode ser expresso em relação às funções arco-tangente, seno e cosseno, evidenciando sua natureza complementar dentro da família das funções trigonométricas inversas. Partindo da identidade:
 
 \[
 \cot(\theta) = \frac{\cos(\theta)}{\sin(\theta)}
 \]
 
-one can consider a right triangle in which \( \cot(\theta) = x \), that is, the ratio of the adjacent side to the opposite side equals \( x \). Taking the opposite side equal to 1 and the adjacent side equal to \( x, \) the hypotenuse is \( \sqrt{1 + x^2} \) by the Pythagorean theorem, so that:
+pode-se considerar um triângulo retângulo no qual \( \cot(\theta) = x \), isto é, a razão entre o cateto adjacente e o cateto oposto é igual a \( x \). Tomando o cateto oposto igual a 1 e o cateto adjacente igual a \( x, \) a hipotenusa é \( \sqrt{1 + x^2} \) pelo teorema de Pitágoras, de modo que:
 
 \[\sin(\theta) = \frac{1}{\sqrt{1 + x^2}}\]
 \[ \cos(\theta) = \frac{x}{\sqrt{1 + x^2}}\]
 
-Reversing these relationships yields two equivalent expressions for the arccotangent:
+Invertendo essas relações, obtêm-se duas expressões equivalentes para o arco-cotangente:
 \[
 \begin{align}
 \operatorname{arccot}(x) &= \arcsin\\!\left(\frac{1}{\sqrt{1 + x^2}}\right) \\\\[6pt]
@@ -180,15 +180,15 @@ Reversing these relationships yields two equivalent expressions for the arccotan
 \end{align}
 \]
 
-Two further identities connect the arccotangent directly to the arctangent. For positive values of \( x \), one has:
+Duas outras identidades conectam o arco-cotangente diretamente ao arco-tangente. Para valores positivos de \( x \), tem-se:
 
 \[
 \operatorname{arccot}(x) = \arctan\\!\left(\frac{1}{x}\right)
 \]
 
-since the cotangent and tangent of the same angle are reciprocals of each other. A more general identity, valid for all \( x \in \mathbb{R} \), is:
+pois a cotangente e a tangente de um mesmo ângulo são inversas uma da outra. Uma identidade mais geral, válida para todo \( x \in \mathbb{R} \), é:
 \[
 \operatorname{arccot}(x) = \frac{\pi}{2} - \arctan(x)
 \]
 
-which follows from the complementary relationship between tangent and cotangent: for any angle \( \theta \), one has \( \cot(\theta) = \tan\\!\left(\frac{\pi}{2} - \theta\right) \), so inverting both sides yields the identity directly.
+que decorre da relação de complementaridade entre tangente e cotangente: para qualquer ângulo \( \theta \), tem-se \( \cot(\theta) = \tan\\!\left(\frac{\pi}{2} - \theta\right) \), de modo que inverter ambos os lados fornece a identidade diretamente.

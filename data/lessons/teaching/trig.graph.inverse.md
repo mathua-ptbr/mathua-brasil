@@ -1,15 +1,15 @@
-# Graphs of Inverse Trigonometric Functions
+# Gráficos das Funções Trigonométricas Inversas
 
-**Inverse trigonometric graph:** the graph of an inverse trigonometric function is the original graph reflected across the line y equals x, restricted to the interval on which the original is one-to-one.
+**Gráfico de função trigonométrica inversa:** o gráfico de uma função trigonométrica inversa é o gráfico original refletido em relação à reta y igual a x, restrito ao intervalo no qual o original é injetor.
 
-## Why the domain is restricted
+## Por que o domínio é restrito
 
-The trigonometric functions repeat, so none of them is one-to-one on the whole line and none has an inverse there. Restricting the sine to the interval from minus ninety to ninety degrees makes it strictly increasing and therefore invertible, and the inverse sine takes values in exactly that interval. The cosine is restricted to the interval from zero to one hundred eighty degrees, where it decreases strictly, and the tangent to the open interval from minus ninety to ninety.
+As funções trigonométricas se repetem, então nenhuma delas é injetora em toda a reta e nenhuma tem inversa nesse domínio. Restringir o seno ao intervalo de menos noventa a noventa graus o torna estritamente crescente e, portanto, invertível, e o arco-seno assume valores exatamente nesse intervalo. O cosseno é restrito ao intervalo de zero a cento e oitenta graus, onde decresce estritamente, e a tangente ao intervalo aberto de menos noventa a noventa.
 
-## Reading the three graphs
+## Lendo os três gráficos
 
-The inverse sine has domain from minus one to one and range from minus ninety to ninety, and its graph passes through the origin with vertical tangents at the endpoints. The inverse cosine has the same domain but range from zero to one hundred eighty, so it decreases from one hundred eighty at minus one to zero at one. The inverse tangent has the whole line as domain and the open interval from minus ninety to ninety as range, with horizontal asymptotes at both ends.
+O arco-seno tem domínio de menos um a um e imagem de menos noventa a noventa, e seu gráfico passa pela origem com tangentes verticais nos extremos. O arco-cosseno tem o mesmo domínio, mas imagem de zero a cento e oitenta, então decresce de cento e oitenta em menos um até zero em um. O arco-tangente tem a reta toda como domínio e o intervalo aberto de menos noventa a noventa como imagem, com assíntotas horizontais em ambas as extremidades.
 
-## Composition and caution
+## Composição e cuidado
 
-The inverse functions undo the originals only on the restricted interval: the sine of the inverse sine of a value returns the value, but the inverse sine of the sine of an angle returns the angle only when the angle lies in the restricted range. Outside that range the composition returns the coterminal angle inside the range, which is the reflection of the periodicity restriction. This is the same care that any inverse of a non-injective function requires.
+As funções inversas desfazem as originais apenas no intervalo restrito: o seno do arco-seno de um valor retorna o valor, mas o arco-seno do seno de um ângulo retorna o ângulo somente quando o ângulo está na imagem restrita. Fora dessa imagem, a composição retorna o arco côngruo dentro da imagem, que é o reflexo da restrição de periodicidade. Esse é o mesmo cuidado que qualquer inversa de uma função não injetora exige.

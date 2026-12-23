@@ -1,19 +1,19 @@
 {
   "concept": "trig.hyperbolic.addition",
-  "setup": "A hyperbolic sine and a hyperbolic cosine are given for one angle or for two, and the question asks for a double or a sum value.",
+  "setup": "Um seno hiperbólico e um cosseno hiperbólico são dados para um ângulo ou para dois, e a questão pede um valor de arco duplo ou de soma.",
   "steps": [
     {
       "fact": "",
-      "say": "The addition formulas are sinh(x+y) = sinh x cosh y + cosh x sinh y and cosh(x+y) = cosh x cosh y + sinh x sinh y."
+      "say": "As fórmulas de adição são sinh(x+y) = sinh x cosh y + cosh x sinh y e cosh(x+y) = cosh x cosh y + sinh x sinh y."
     },
     {
       "fact": "",
-      "say": "Setting the two angles equal gives the double-angle forms sinh 2x = 2 sinh x cosh x and cosh 2x = sinh squared x + cosh squared x."
+      "say": "Igualando os dois ângulos, obtêm-se as formas de arco duplo sinh 2x = 2 sinh x cosh x e cosh 2x = seno hiperbólico ao quadrado de x + cosseno hiperbólico ao quadrado de x."
     },
     {
       "fact": "",
-      "say": "Substituting the given sine and cosine values into the formula the question names gives the result, and unlike the circular case no term changes sign."
+      "say": "Substituindo os valores dados de seno e cosseno hiperbólicos na fórmula indicada pela questão, obtém-se o resultado e, diferentemente do caso circular, nenhum termo muda de sinal."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

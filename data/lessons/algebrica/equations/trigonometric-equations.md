@@ -1,124 +1,124 @@
-> Content sourced from [Algebrica](https://algebrica.org/trigonometric-equations/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/trigonometric-equations/), CC BY-NC 4.0
 
-Trigonometric equations are [equations](<../equations>) in which the unknown appears as the argument of trigonometric functions. There are various types of such equations, each with its corresponding solution method, as outlined below. In this first part, we will explore how to solve simple trigonometric equations of the form:
+As equações trigonométricas são [equações](<../equations>) nas quais a incógnita aparece como argumento de funções trigonométricas. Existem vários tipos dessas equações, cada um com seu método de resolução correspondente, conforme descrito a seguir. Nesta primeira parte, exploraremos como resolver equações trigonométricas simples da forma:
 
 \[\sin(x) = m, \quad \cos(x) = m , \quad \tan(x) = m, \quad … \]
 
-as well as equations of the type:
+bem como equações do tipo:
 
 \[\sin[f(x)], \quad \cos[f(x)], \quad \tan[f(x)], \quad … \]
 
-and so on.
+e assim por diante.
 
 
-## Simple Trigonometric Equations
+## Equações trigonométricas simples
 
-Let’s start with the simplest cases. Consider, for example, equations involving a single trigonometric function of the form:
+Comecemos pelos casos mais simples. Considere, por exemplo, equações que envolvem uma única função trigonométrica da forma:
 
 \[\sin(x) = m \tag{1}\]
 
-To solve this equation, we need to determine all angles \( x \) whose [sine](<../sine-and-cosine>) equals \( m \). Since the sine function is defined in the range \( -1 \leq m \leq 1 \), this constraint must be satisfied; otherwise, the equation has no real solutions and is considered impossible. On the [unit circle](<../unit-circle>), we can visualize this equation by drawing a horizontal line at \( y = m \) which intersects the circle at two points in the first and second quadrants, provided that \( -1 \leq m \leq 1 \).
+Para resolver essa equação, precisamos determinar todos os ângulos \( x \) cujo [seno](<../sine-and-cosine>) é igual a \( m \). Como a função seno está definida no intervalo \( -1 \leq m \leq 1 \), essa restrição deve ser satisfeita; caso contrário, a equação não tem soluções reais e é considerada impossível. No [círculo trigonométrico](<../unit-circle>), podemos visualizar essa equação traçando uma reta horizontal em \( y = m \) que intersecta o círculo em dois pontos no primeiro e no segundo quadrantes, desde que \( -1 \leq m \leq 1 \).
 
 ![](/diagrams/algebrica/trigonometric-equations-1.png)
 
-These intersection points correspond to two angles:
+Esses pontos de interseção correspondem a dois ângulos:
 
 \[x = \alpha \quad \text{and} \quad x = \pi - \alpha \]
 
-where \( \alpha \) is the reference angle satisfying \( \sin(\alpha) = m \) in the principal range \( [0, \pi] \). Since the sine function is periodic with period \( 2\pi \), the general solution can be written as:
+onde \( \alpha \) é o ângulo de referência que satisfaz \( \sin(\alpha) = m \) no intervalo principal \( [0, \pi] \). Como a função seno é periódica de período \( 2\pi \), a solução geral pode ser escrita como:
 
 \[x = \alpha + 2k\pi, \quad x = \pi - \alpha + 2k\pi, \quad k \in \mathbb{Z} \]
 
-where \( k \) is any [integer](<../integers/>), accounting for the periodic nature of the [sine function](<../sine-function>).
+onde \( k \) é um [número inteiro](<../integers/>) qualquer, o que leva em conta a natureza periódica da [função seno](<../sine-function>).
 
 
-For example, we want to solve the equation \(\cos x = 1/2\) within the interval \( [0, 2\pi] \). Let’s plot a line at the value \(1/2\) on the graph of the [cosine function](<../cosine-function>).
+Por exemplo, queremos resolver a equação \(\cos x = 1/2\) no intervalo \( [0, 2\pi] \). Vamos traçar uma reta no valor \(1/2\) no gráfico da [função cosseno](<../cosine-function>).
 
 ![](/diagrams/algebrica/trigonometric-equations-2.png)
 
-From known [cosine](<../sine-and-cosine>) values, we recall that:
+A partir dos valores conhecidos de [cosseno](<../sine-and-cosine>), lembramos que:
 
 \[\cos\left(\frac{\pi}{3}\right) = \frac{1}{2} \]
 
-Since cosine is positive in the first and fourth quadrants, the two solutions within the given interval are:
+Como o cosseno é positivo no primeiro e no quarto quadrantes, as duas soluções dentro do intervalo dado são:
 
 \[x_1 = \frac{\pi}{3}, \quad x_2 = \frac{5\pi}{3} \]
 
 
-Let’s now try to solve the equation \( \tan x = 2 \). Let’s plot a line at the value 2 on the graph of the [tangent function](<../tangent-function>).
+Vamos agora tentar resolver a equação \( \tan x = 2 \). Vamos traçar uma reta no valor 2 no gráfico da [função tangente](<../tangent-function>).
 
 ![](/diagrams/algebrica/trigonometric-equations-3.png)
 
-To determine the solutions, we first identify the principal angle \( x \) such that:
+Para determinar as soluções, primeiro identificamos o ângulo principal \( x \) tal que:
 
 \[\tan x = 2\]
 
-Since the tangent function is periodic with period \( \pi \) the general solution is:
+Como a função tangente é periódica de período \( \pi \), a solução geral é:
 
 \[x = \arctan(2) + k\pi, \quad k \in \mathbb{Z} \]
 
-where \( k \) is any integer, representing all possible solutions.
+onde \( k \) é um número inteiro qualquer, representando todas as soluções possíveis.
 
-When the tangent value isn’t one of the commonly used ones, we can apply the arctangent, the inverse of the tangent, to determine the principal angle. This approach allows us to compute the corresponding angle directly without relying on standard tangent values. The same principle applies to other inverse trigonometric functions, such as [arcsin](<../arcsine-and-arccosine>) e and [arccosine](<../arcsine-and-arccosine>), which enable us to find the respective angles for any given sine or cosine values.
+Quando o valor da tangente não é um dos comumente usados, podemos aplicar o arco-tangente, a inversa da tangente, para determinar o ângulo principal. Essa abordagem nos permite calcular o ângulo correspondente diretamente, sem depender dos valores padrão da tangente. O mesmo princípio se aplica às outras funções trigonométricas inversas, como [arco-seno](<../arcsine-and-arccosine>) e [arco-cosseno](<../arcsine-and-arccosine>), que nos permitem encontrar os respectivos ângulos para quaisquer valores dados de seno ou cosseno.
 
 
-## Trigonometric Equations Solvable by Substitution
+## Equações trigonométricas resolvíveis por substituição
 
-Another example of trigonometric equations are those that are generally solved by substitution and are of the form:
+Outro exemplo de equações trigonométricas são aquelas geralmente resolvidas por substituição e que têm a forma:
 
 \[\sin[f(x)] = m \tag{2} \]
 
-To solve such an equation, first ensure that \( m \) is within the interval \([-1,1]\), which is the valid range for the sine function. Then, apply a substitution to \( f(x) \) to simplify the equation and solve it more easily. For example, consider the equation
+Para resolver uma equação desse tipo, primeiro certifique-se de que \( m \) está no intervalo \([-1,1]\), que é o intervalo válido para a função seno. Em seguida, aplique uma substituição a \( f(x) \) para simplificar a equação e resolvê-la mais facilmente. Por exemplo, considere a equação
 
 \[\sin(2x) = \frac{1}{2} \]
 
-Since \(1/2\) is within the valid range, we set \(2x\) equal to the angles whose sine is \(1/2\). We know that if \(\sin(u) = 1/2\), then:
+Como \(1/2\) está dentro do intervalo válido, igualamos \(2x\) aos ângulos cujo seno é \(1/2\). Sabemos que, se \(\sin(u) = 1/2\), então:
 
 \[u = \frac{\pi}{6} + 2\pi k \quad \text{or} \quad u = \frac{5\pi}{6} + 2\pi k, \quad k \in \mathbb{Z} \]
 
-Substituting \(u = 2x\) into these expressions, we obtain:
+Substituindo \(u = 2x\) nessas expressões, obtemos:
 
 \[2x = \frac{\pi}{6} + 2\pi k \quad \text{or} \quad 2x = \frac{5\pi}{6} + 2\pi k \]
 
-Dividing both equations by 2, the solutions for \( x \) are:
+Dividindo ambas as equações por 2, as soluções para \( x \) são:
 
 \[x = \frac{\pi}{12} + \pi k \quad \text{or} \quad x = \frac{5\pi}{12} + \pi k, \quad k \in \mathbb{Z} \]
 
 
-## Example
+## Exemplo
 
-Solve the equation:
+Resolva a equação:
 
 \[\cos(3x + 2) = \frac{1}{\sqrt{2}} \]
 
 
-We first recall that \( \cos u = \frac{1}{\sqrt{2}} \) has solutions at
+Primeiro lembramos que \( \cos u = \frac{1}{\sqrt{2}} \) tem soluções em
 
 \[u= \frac{\pi}{4} + 2k\pi \quad \text{or} \quad u = -\frac{\pi}{4} + 2k\pi, \quad k \in \mathbb{Z}. \]
 
-Setting \( 3x + 2 \) equal to these solutions, we obtain the two equations:
+Igualando \( 3x + 2 \) a essas soluções, obtemos as duas equações:
 
 \[3x + 2 = \frac{\pi}{4} + 2k\pi \]
 
 \[3x + 2 = -\frac{\pi}{4} + 2k\pi \]
 
 
-Subtracting 2 from both sides:
+Subtraindo 2 de ambos os lados:
 
 \[3x = \frac{\pi}{4} - 2 + 2k\pi \]
 
 \[3x = -\frac{\pi}{4} - 2 + 2k\pi \]
 
-Dividing everything by 3, we find:
+Dividindo tudo por 3, encontramos:
 
 \[x = \frac{\pi}{12} - \frac{2}{3} + \frac{2k\pi}{3} \]
 
 \[x = -\frac{\pi}{12} - \frac{2}{3} + \frac{2k\pi}{3}, \quad k \in \mathbb{Z} \]
 
-Thus, the general solutions can be written as:
+Assim, as soluções gerais podem ser escritas como:
 
 \[x = \frac{\pi - 8}{12} + \frac{2k\pi}{3} \]
 
 \[x = \frac{-\pi - 8}{12} + \frac{2k\pi}{3}, \quad k \in \mathbb{Z} \]
 
-These represent all possible values of \( x \) that satisfy the given equation.
+Estas representam todos os valores possíveis de \( x \) que satisfazem a equação dada.

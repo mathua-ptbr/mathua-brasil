@@ -1,49 +1,49 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Place angle theta on the unit circle x^2 + y^2 = 1",
-      "Orient positive counterclockwise, negative clockwise",
-      "Identify theta + 2k*pi with the same circle point"
+      "Posicionar o ângulo teta no círculo trigonométrico x^2 + y^2 = 1",
+      "Orientar positivo no sentido anti-horário, negativo no sentido horário",
+      "Identificar teta + 2k*pi com o mesmo ponto do círculo"
     ],
     "visual": {
       "type": "trig.unitcircle",
-      "title": "Height is sine, width is cosine",
-      "caption": "The unit circle makes the definitions visible. The horizontal coordinate of P is cos θ and the vertical coordinate is sin θ. The graph below plots those same two coordinates against the angle, so the circle point and the two curves always agree.",
+      "title": "A altura é o seno, a largura é o cosseno",
+      "caption": "O círculo trigonométrico torna as definições visíveis. A coordenada horizontal de P é cos θ e a coordenada vertical é sen θ. O gráfico abaixo representa essas mesmas duas coordenadas em função do ângulo, de modo que o ponto do círculo e as duas curvas sempre coincidem.",
       "params": {
         "angle": 30,
         "showSin": true,
         "showCos": true
       },
       "predict": {
-        "question": "At θ = 30°, which coordinate of P is 1/2?",
+        "question": "Em θ = 30°, qual coordenada de P é 1/2?",
         "options": [
-          "The x-coordinate, so cos 30° = 1/2",
-          "The y-coordinate, so sin 30° = 1/2",
-          "Neither coordinate is 1/2"
+          "A coordenada x, então cos 30° = 1/2",
+          "A coordenada y, então sen 30° = 1/2",
+          "Nenhuma das coordenadas é 1/2"
         ],
         "answer": 1,
-        "explain": "A 30° angle gives the point (√3/2, 1/2). The vertical coordinate is sin 30° = 1/2, while the horizontal coordinate is cos 30° = √3/2. The readout reports both from the same point."
+        "explain": "Um ângulo de 30° fornece o ponto (√3/2, 1/2). A coordenada vertical é sen 30° = 1/2, enquanto a coordenada horizontal é cos 30° = √3/2. A leitura informa ambas a partir do mesmo ponto."
       }
     }
   },
   {
-    "label": "Definition of sine and cosine",
-    "section": "Definition of sine and cosine",
+    "label": "Definição de seno e cosseno",
+    "section": "Definição de seno e cosseno",
     "subgoals": [
-      "Read sin(theta) as the y-coordinate of P",
-      "Read cos(theta) as the x-coordinate of P",
-      "Project OP onto each axis for the two values"
+      "Ler sen(teta) como a coordenada y de P",
+      "Ler cos(teta) como a coordenada x de P",
+      "Projetar OP sobre cada eixo para obter os dois valores"
     ]
   },
   {
-    "label": "Fundamental trigonometric identity",
-    "section": "Fundamental trigonometric identity",
+    "label": "Identidade trigonométrica fundamental",
+    "section": "Identidade fundamental da trigonometria",
     "subgoals": [
-      "Add squared coordinates for sin^2 + cos^2 = 1",
-      "Clamp both functions between -1 and 1",
-      "Shift by 2pi with values unchanged for periodicity"
+      "Somar as coordenadas ao quadrado para obter sen^2 + cos^2 = 1",
+      "Restringir ambas as funções entre -1 e 1",
+      "Deslocar em 2pi com valores inalterados para a periodicidade"
     ]
   }
 ]

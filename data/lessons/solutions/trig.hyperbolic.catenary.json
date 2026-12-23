@@ -1,19 +1,19 @@
 {
   "concept": "trig.hyperbolic.catenary",
-  "setup": "A chain hangs in the curve y = [[a]] cosh(x/[[a]]).",
+  "setup": "Uma corrente pende segundo a curva y = [[a]] cosh(x/[[a]]).",
   "steps": [
     {
       "fact": "a",
-      "say": "The parameter [[a]] scales the curve and sets its lowest point, because cosh 0 = 1 gives a height of [[a]] at x = 0."
+      "say": "O parâmetro [[a]] escala a curva e define seu ponto mais baixo, pois cosh 0 = 1 dá uma altura de [[a]] em x = 0."
     },
     {
       "fact": "a",
-      "say": "A height comes from substituting the given x into [[a]] cosh(x/[[a]]), so the ratio x over [[a]] decides the factor and [[a]] scales it."
+      "say": "Uma altura vem da substituição do x dado em [[a]] cosh(x/[[a]]), então a razão x sobre [[a]] decide o fator e [[a]] o escala."
     },
     {
       "fact": "a",
-      "say": "An arc length uses cosh squared minus sinh squared equals 1, which turns the arc element into cosh(x/[[a]]) dx, and its antiderivative is [[a]] sinh(x/[[a]])."
+      "say": "Um comprimento de arco usa cosseno hiperbólico ao quadrado menos seno hiperbólico ao quadrado igual a 1, o que transforma o elemento de arco em cosh(x/[[a]]) dx, e sua primitiva é [[a]] sinh(x/[[a]])."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

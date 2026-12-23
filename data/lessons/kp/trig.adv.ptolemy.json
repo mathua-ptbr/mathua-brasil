@@ -1,29 +1,29 @@
 [
   {
-    "label": "The idea",
-    "section": "The idea",
+    "label": "A ideia",
+    "section": "A ideia",
     "subgoals": [
-      "State the relation used in the idea",
-      "Identify the quantities in the the idea step",
-      "Carry out the the idea computation for ptolemy's theorem"
+      "Enunciar a relação usada na ideia",
+      "Identificar as grandezas na etapa da ideia",
+      "Realizar o cálculo da ideia para o teorema de Ptolomeu"
     ]
   },
   {
-    "label": "The computation",
-    "section": "The computation",
+    "label": "O cálculo",
+    "section": "O cálculo",
     "subgoals": [
-      "State the relation used in the computation",
-      "Identify the quantities in the the computation step",
-      "Carry out the the computation computation for ptolemy's theorem"
+      "Enunciar a relação usada no cálculo",
+      "Identificar as grandezas na etapa do cálculo",
+      "Realizar o cálculo do cálculo para o teorema de Ptolomeu"
     ]
   },
   {
-    "label": "Reading the result",
-    "section": "Reading the result",
+    "label": "Interpretando o resultado",
+    "section": "Interpretando o resultado",
     "subgoals": [
-      "State the relation used in reading the result",
-      "Identify the quantities in the reading the result step",
-      "Carry out the reading the result computation for ptolemy's theorem"
+      "Enunciar a relação usada na interpretação do resultado",
+      "Identificar as grandezas na etapa da interpretação do resultado",
+      "Realizar o cálculo da interpretação do resultado para o teorema de Ptolomeu"
     ]
   }
 ]

@@ -1,26 +1,26 @@
-# Right spherical triangles
+# Triângulos esféricos retângulos
 
-A right spherical triangle has one angle of 90 degrees, so its parts satisfy relations that reduce to the plane ones for small triangles.
+Um triângulo esférico retângulo tem um ângulo de 90 graus, então suas partes satisfazem relações que se reduzem às do plano para triângulos pequenos.
 
-## Angles of a right spherical triangle
+## Ângulos de um triângulo esférico retângulo
 
-Write the right angle as \(C\) and the sides opposite the other two angles as \(a\) and \(b\),
-with the hypotenuse \(c\). Angles are measured in degrees; sides are measured as angles at the
-centre of the sphere. With \(a = 30\) and \(b = 40\) the triangle is fully determined. The plane
-triangle with those legs would have \(A = 36.87\) degrees.
+Escreva o ângulo reto como \(C\) e os lados opostos aos outros dois ângulos como \(a\) e \(b\),
+com a hipotenusa \(c\). Os ângulos são medidos em graus; os lados são medidos como ângulos no
+centro da esfera. Com \(a = 30\) e \(b = 40\) o triângulo fica totalmente determinado. O triângulo
+plano com esses catetos teria \(A = 36,87\) graus.
 
-## The spherical Pythagorean relation
+## A relação pitagórica esférica
 
-The relation is \(\cos c = \cos a\cos b\). With \(a = 30\) and \(b = 40\) it gives
-\(\cos c = 0.86603(0.76604) \approx 0.66341\), so \(c \approx 48.44\) degrees. The plane
-hypotenuse would be 50 degrees, so the spherical side is slightly short. The gap grows with the
-size of the triangle and disappears as the triangle shrinks.
+A relação é \(\cos c = \cos a\cos b\). Com \(a = 30\) e \(b = 40\) ela dá
+\(\cos c = 0,86603(0,76604) \approx 0,66341\), logo \(c \approx 48,44\) graus. A hipotenusa
+plana seria 50 graus, então o lado esférico é um pouco menor. A diferença cresce com o
+tamanho do triângulo e desaparece à medida que o triângulo encolhe.
 
-## Solving for an angle
+## Resolvendo para um ângulo
 
-Napier's rules give \(\tan A = \tan a/\sin b\). With \(a = 30\) and \(b = 40\),
-\(\tan A = 0.57735/0.64279 \approx 0.89820\), so \(A \approx 41.93\) degrees. The check uses
-\(\sin A = \sin a/\sin c\), which gives \(0.5/0.74825 \approx 0.66822\) and the same angle.
+As regras de Napier dão \(\tan A = \tan a/\sin b\). Com \(a = 30\) e \(b = 40\),
+\(\tan A = 0,57735/0,64279 \approx 0,89820\), logo \(A \approx 41,93\) graus. A verificação usa
+\(\sin A = \sin a/\sin c\), que dá \(0,5/0,74825 \approx 0,66822\) e o mesmo ângulo.
 
-The two routes differ only in which pair of parts is used, so either can check the other. Every
-right spherical triangle is fixed by any two of its five parts, so the other three are never free.
+Os dois caminhos diferem apenas em qual par de partes é usado, então qualquer um pode verificar o outro. Todo
+triângulo esférico retângulo fica determinado por quaisquer duas de suas cinco partes, então as outras três nunca ficam livres.

@@ -1,19 +1,19 @@
 {
   "concept": "trig.func.taylor",
-  "setup": "A Taylor series for a trigonometric function is given, and the question asks for one part of one of its terms.",
+  "setup": "É dada uma série de Taylor para uma função trigonométrica, e a questão pede uma parte de um de seus termos.",
   "steps": [
     {
       "fact": "",
-      "say": "The series for the sine pairs each odd power with the factorial of that power, and the series for the cosine does the same with the even powers."
+      "say": "A série do seno associa cada potência ímpar ao fatorial dessa potência, e a série do cosseno faz o mesmo com as potências pares."
     },
     {
       "fact": "",
-      "say": "A factorial such as (2n+1)! multiplies every integer from 1 up to 2n+1, so the denominator grows quickly and its value is exact."
+      "say": "Um fatorial como (2n+1)! multiplica todos os inteiros de 1 até 2n+1, então o denominador cresce rapidamente e seu valor é exato."
     },
     {
       "fact": "",
-      "say": "Substituting the exponent the question names, or expanding the shifted sine far enough to read the coefficient of x cubed, gives the number asked for."
+      "say": "Substituindo o expoente indicado pela questão, ou expandindo o seno deslocado o suficiente para ler o coeficiente de x ao cubo, obtém-se o número pedido."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

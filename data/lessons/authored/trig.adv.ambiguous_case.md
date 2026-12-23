@@ -1,30 +1,30 @@
-# The ambiguous case
+# O caso ambíguo
 
-## Why side-side-angle is not enough
+## Por que lado-lado-ângulo não é suficiente
 
-Two sides and an angle determine a triangle when the angle is between the sides. When it is not, the
-same three numbers can describe two different triangles, and that is not a failure of arithmetic:
-the sine of an angle and the sine of its supplement are equal, so an angle recovered from a sine has
-two candidates.
+Dois lados e um ângulo determinam um triângulo quando o ângulo está entre os lados. Quando não está, os
+mesmos três números podem descrever dois triângulos diferentes, e isso não é uma falha da aritmética:
+o seno de um ângulo e o seno do seu suplemento são iguais, então um ângulo obtido a partir de um seno tem
+dois candidatos.
 
-A side-side-angle triple is therefore genuinely open.
+Um terno lado-lado-ângulo é, portanto, genuinamente aberto.
 
-## The height decides
+## A altura decide
 
-The pair of the non-included angle \(A\) and the side \(b\) opposite the other angle fixes a height.
-Dropping a perpendicular from the far end of \(b\) gives \(h = b\sin A\), and the remaining side
-\(a\), which is opposite \(A\), has to reach from the third vertex to that perpendicular's line.
+O par formado pelo ângulo não compreendido \(A\) e o lado \(b\) oposto ao outro ângulo fixa uma altura.
+Traçando uma perpendicular a partir da extremidade de \(b\) obtém-se \(h = b\sin A\), e o lado restante
+\(a\), que é oposto a \(A\), tem de ir do terceiro vértice até a reta dessa perpendicular.
 
-Comparing \(a\) with \(h\) and with \(b\) is the whole test. A side shorter than the height never
-reaches the opposite ray. A side between the height and \(b\) reaches it twice, once on each side of
-the perpendicular, and those are the two triangles. A side at least as long as \(b\) reaches it
-once, because the only candidate angle left is the acute one.
+Comparar \(a\) com \(h\) e com \(b\) é todo o teste. Um lado menor que a altura nunca
+alcança a semirreta oposta. Um lado entre a altura e \(b\) a alcança duas vezes, uma de cada lado da
+perpendicular, e esses são os dois triângulos. Um lado pelo menos tão longo quanto \(b\) a alcança
+uma vez, porque o único ângulo candidato restante é o agudo.
 
-## Counting the triangles
+## Contando os triângulos
 
-A side exactly equal to the height is the boundary: it meets the ray once, at a right angle, so it
-gives one triangle. That case is easy to miss, because it is the one value where the two
-possibilities collapse rather than disappear.
+Um lado exatamente igual à altura é o limite: ele encontra a semirreta uma vez, em um ângulo reto, então
+dá um triângulo. Esse caso é fácil de deixar passar, porque é o único valor em que as duas
+possibilidades se fundem em vez de desaparecerem.
 
-The test is worth running before any angle is computed, since the answer to a side-side-angle
-question is sometimes just this count.
+Vale a pena fazer o teste antes de calcular qualquer ângulo, já que a resposta a uma pergunta de
+lado-lado-ângulo às vezes é apenas essa contagem.

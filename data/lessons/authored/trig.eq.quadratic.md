@@ -1,29 +1,29 @@
-# Quadratic equations in a trigonometric function
+# Equações do 2º grau em uma função trigonométrica
 
-## A quadratic in disguise
+## Uma equação do 2º grau disfarçada
 
-An equation like \(2\sin^{2}x + \sin x - 1 = 0\) has three terms, one of which is the square of
-another. Reading \(\sin x\) as a single unknown makes that visible: with \(u = \sin x\) the equation
-is \(2u^{2} + u - 1 = 0\), an ordinary quadratic.
+Uma equação como \(2\sin^{2}x + \sin x - 1 = 0\) tem três termos, um dos quais é o quadrado de
+outro. Ler \(\sin x\) como uma única incógnita torna isso visível: com \(u = \sin x\) a equação
+é \(2u^{2} + u - 1 = 0\), uma equação do 2º grau comum.
 
-Nothing about the trigonometry has to happen before the factoring. The substitution is bookkeeping
-that keeps the shape in view.
+Nada da trigonometria precisa acontecer antes da fatoração. A substituição é um recurso de
+organização que mantém a forma à vista.
 
-## Factoring and the roots
+## Fatoração e as raízes
 
-\(2u^{2} + u - 1\) factors as \((2u - 1)(u + 1)\), so the quadratic is solved by \(u = 1/2\) or
-\(u = -1\). Substituting back gives \(\sin x = 1/2\) or \(\sin x = -1\), and the equation is now two
-first-degree equations in a ratio.
+\(2u^{2} + u - 1\) fatora-se como \((2u - 1)(u + 1)\), então a equação do 2º grau é resolvida por \(u = 1/2\) ou
+\(u = -1\). Substituindo de volta, obtém-se \(\sin x = 1/2\) ou \(\sin x = -1\), e a equação agora é duas
+equações do 1º grau em uma razão trigonométrica.
 
-A root outside \([-1, 1]\) would be discarded here rather than solved, because no angle has such a
-sine. That is the one place where a quadratic in a ratio differs from a quadratic in a number.
+Uma raiz fora de \([-1, 1]\) seria descartada aqui em vez de resolvida, porque nenhum ângulo tem esse
+seno. Esse é o único ponto em que uma equação do 2º grau em uma razão trigonométrica difere de uma equação do 2º grau em um número.
 
-## Counting the angles in one turn
+## Contando os ângulos em uma volta
 
-Each surviving root contributes the angles in the first turn whose sine is that value. A sine of
-\(1/2\) is reached twice, at \(30^{\circ}\) and at \(150^{\circ}\); a sine of \(-1\) is reached once,
-at \(270^{\circ}\), because the turning points of the wave are the values a horizontal line touches
-only at a peak.
+Cada raiz que sobrevive contribui com os ângulos da primeira volta cujo seno é aquele valor. Um seno de
+\(1/2\) é atingido duas vezes, em \(30^{\circ}\) e em \(150^{\circ}\); um seno de \(-1\) é atingido uma vez,
+em \(270^{\circ}\), porque os pontos de extremo da onda são os valores que uma reta horizontal toca
+apenas em um pico.
 
-So \(2\sin^{2}x + \sin x - 1 = 0\) has three solutions between \(0^{\circ}\) and \(360^{\circ}\). The
-count follows from the roots and from which of them the sine reaches at a turning point.
+Assim, \(2\sin^{2}x + \sin x - 1 = 0\) tem três soluções entre \(0^{\circ}\) e \(360^{\circ}\). A
+contagem decorre das raízes e de quais delas o seno atinge em um ponto de extremo.

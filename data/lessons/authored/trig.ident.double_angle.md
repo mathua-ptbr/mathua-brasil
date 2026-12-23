@@ -1,30 +1,30 @@
-# The double-angle formulas
+# As fórmulas do arco duplo
 
-## Two angles that are the same
+## Dois ângulos que são o mesmo
 
-Writing \(2\theta\) does not introduce a new angle. It asks for the sine or cosine at an angle that
-happens to be twice one you have already described, and the double-angle formulas answer it from
-the single-angle ratios alone.
+Escrever \(2\theta\) não introduz um novo ângulo. Isso pede o seno ou o cosseno em um ângulo que
+por acaso é o dobro de um que você já descreveu, e as fórmulas do arco duplo respondem a isso
+apenas com as razões do ângulo simples.
 
-So the input is a ratio at \(\theta\) and the output is a ratio at \(2\theta\), with no need to know
-\(\theta\) itself.
+Assim, a entrada é uma razão em \(\theta\) e a saída é uma razão em \(2\theta\), sem precisar conhecer
+o próprio \(\theta\).
 
-## Sine and cosine of twice an angle
+## Seno e cosseno do dobro de um ângulo
 
-The two formulas come from adding \(\theta\) to itself in the sum formulas. For sine the result is
-\(\sin(2\theta) = 2\sin\theta\cos\theta\), and for cosine it is
+As duas fórmulas vêm de somar \(\theta\) a ele mesmo nas fórmulas de soma. Para o seno o resultado é
+\(\sin(2\theta) = 2\sin\theta\cos\theta\), e para o cosseno é
 \(\cos(2\theta) = \cos^{2}\theta - \sin^{2}\theta\).
 
-Both are written entirely in terms of the single-angle ratios. Given \(\sin\theta = 3/5\) on a
-right triangle, the adjacent side is 4, so \(\cos\theta = 4/5\) and
+Ambas são escritas inteiramente em termos das razões do ângulo simples. Dado \(\sin\theta = 3/5\) em um
+triângulo retângulo, o cateto adjacente é 4, então \(\cos\theta = 4/5\) e
 \(\sin(2\theta) = 2 \cdot 3/5 \cdot 4/5 = 24/25\).
 
-## Signs after doubling
+## Sinais após dobrar
 
-The acute angle in the input does not make the output positive. Doubling can carry \(2\theta\) past
-\(90^{\circ}\), where the cosine turns negative, and the formula reports that sign because it
-subtracts one square from the other.
+O ângulo agudo na entrada não faz a saída ser positiva. Dobrar pode levar \(2\theta\) além de
+\(90^{\circ}\), onde o cosseno fica negativo, e a fórmula informa esse sinal porque ela
+subtrai um quadrado do outro.
 
-That is a common trap when the triangle is drawn for the original angle. The picture is a real
-triangle, but \(2\theta\) is not an angle of it, and the signs come from the formula rather than
-from the triangle.
+Essa é uma armadilha comum quando o triângulo é desenhado para o ângulo original. A figura é um
+triângulo real, mas \(2\theta\) não é um ângulo dele, e os sinais vêm da fórmula e não
+do triângulo.

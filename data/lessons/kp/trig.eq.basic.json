@@ -1,29 +1,29 @@
 [
   {
-    "label": "Simple Trigonometric Equations",
-    "section": "Simple Trigonometric Equations",
+    "label": "Equações trigonométricas simples",
+    "section": "Equações trigonométricas simples",
     "subgoals": [
-      "Bound solvable sin x = m to |m| <= 1",
-      "Cut the unit circle at y = m for alpha and pi - alpha",
-      "Append +2k*pi for the full periodic family"
+      "Restringir a equação solúvel sen x = m a |m| <= 1",
+      "Cortar o círculo trigonométrico em y = m para alfa e pi - alfa",
+      "Acrescentar +2k*pi para a família periódica completa"
     ]
   },
   {
-    "label": "Trigonometric Equations Solvable by Substitution",
-    "section": "Trigonometric Equations Solvable by Substitution",
+    "label": "Equações trigonométricas solúveis por substituição",
+    "section": "Equações trigonométricas resolvíveis por substituição",
     "subgoals": [
-      "Substitute t = f(x) to reach sin t = m form",
-      "Solve for t first, then unwrap f(x) = t",
-      "Collect twin solutions per period of the outer function"
+      "Substituir t = f(x) para chegar à forma sen t = m",
+      "Resolver primeiro para t e depois inverter f(x) = t",
+      "Reunir as soluções duplas por período da função externa"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Split cos x = 1/2 into pi/3 and 5pi/3 on [0, 2pi)",
-      "Invert tan x = 2 via arctan 2 + k*pi",
-      "Fall back to arcsin/arccos for nonstandard values"
+      "Dividir cos x = 1/2 em pi/3 e 5pi/3 no intervalo [0, 2pi)",
+      "Inverter tan x = 2 por meio de arctan 2 + k*pi",
+      "Recorrer a arcsin/arccos para valores não notáveis"
     ]
   }
 ]

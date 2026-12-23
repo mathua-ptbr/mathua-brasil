@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.arctan_sum",
-  "setup": "For arctan a + arctan b, the tangent addition formula has numerator a + b and denominator 1 - ab.",
+  "setup": "Para arctan a + arctan b, a fórmula de adição de tangentes tem numerador a + b e denominador 1 - ab.",
   "steps": [
     {
       "fact": "a",
-      "say": "The first argument is [[a]]."
+      "say": "O primeiro argumento é [[a]]."
     },
     {
       "fact": "b",
-      "say": "The second argument is [[b]]."
+      "say": "O segundo argumento é [[b]]."
     },
     {
       "fact": "b",
-      "say": "The sign of the correction depends on whether ab is less than 1."
+      "say": "O sinal da correção depende de ab ser menor que 1."
     }
   ],
-  "answer": "The requested integer is [[answer]]."
+  "answer": "O número inteiro pedido é [[answer]]."
 }

@@ -1,16 +1,16 @@
-## Introduction
+## Introdução
 
-The entry arcsine and arccosine defines the arcsine as the angle associated with a given sine value. Here the arcsine is a real function of a real variable.
+O verbete arco-seno e arco-cosseno define o arco-seno como o ângulo associado a um dado valor de seno. Aqui o arco-seno é uma função real de variável real.
 
-The sine is periodic, so it takes every value of $[-1, 1]$ infinitely many times and has no inverse on the whole of $\mathbb{R}.$ Restricted to the interval $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right],$ it is continuous and strictly increasing, and it maps that interval onto $[-1, 1].$ The restricted sine is a bijection, and its inverse function is the arcsine:
+O seno é periódico, então assume cada valor de $[-1, 1]$ infinitas vezes e não tem inversa em todo o $\mathbb{R}.$ Restrito ao intervalo $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right],$ ele é contínuo e estritamente crescente, e aplica esse intervalo sobre $[-1, 1].$ O seno restrito é uma bijeção, e sua função inversa é o arco-seno:
 
 $$\arcsin : [-1, 1] \to \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$$
 
-The function $f(x) = \arcsin(x)$ assigns to each $x \in [-1, 1]$ the unique angle in $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right],$ measured in radians, whose sine equals $x.$ Its graph is the reflection of the restricted sine branch in the line $y = x.$
+A função $f(x) = \arcsin(x)$ associa a cada $x \in [-1, 1]$ o único ângulo em $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right],$ medido em radianos, cujo seno é igual a $x.$ Seu gráfico é a reflexão do ramo restrito do seno em relação à reta $y = x.$
 
 ![IMG. 1](/diagrams/algebrica/arcsine-function-1.svg)
 
-The two compositions have different domains on which they return the argument. Applying the sine after the arcsine returns every $x \in [-1, 1],$ whereas applying the arcsine after the sine returns $\theta$ only when $\theta$ lies in the restricted interval:
+As duas composições têm domínios diferentes nos quais retornam o argumento. Aplicar o seno após o arco-seno retorna todo $x \in [-1, 1],$ enquanto aplicar o arco-seno após o seno retorna $\theta$ apenas quando $\theta$ está no intervalo restrito:
 
 $$
 \begin{align}
@@ -19,25 +19,25 @@ $$
 \end{align}
 $$
 
-> Outside that interval the arcsine returns the angle in $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ having the same sine as $\theta.$ For $\theta = \frac{3\pi}{4}$ the sine equals $\frac{\sqrt{2}}{2},$ so $\arcsin(\sin(3\pi/4)) = \frac{\pi}{4}.$
+> Fora desse intervalo o arco-seno retorna o ângulo em $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ que tem o mesmo seno que $\theta.$ Para $\theta = \frac{3\pi}{4}$ o seno é igual a $\frac{\sqrt{2}}{2},$ então $\arcsin(\sin(3\pi/4)) = \frac{\pi}{4}.$
 
-## Properties
+## Propriedades
 
-As the inverse of the restricted sine, the arcsine has the following properties.
+Como inversa do seno restrito, o arco-seno tem as seguintes propriedades.
 
-+ Domain: $x \in [-1, 1]$
-+ Range: $-\dfrac{\pi}{2} \leq y \leq \dfrac{\pi}{2}$
-+ Periodicity: the arcsine is not periodic.
-+ Parity: odd, with $\arcsin(-x) = -\arcsin(x)$
-+ Monotonicity: strictly increasing on the whole domain
-+ Roots: $x = 0,$ the only point of the domain at which the function vanishes
-+ Maximum and minimum points: the maximum value $\dfrac{\pi}{2}$ is attained at $x = 1$ and the minimum value $-\dfrac{\pi}{2}$ at $x = -1.$
++ Domínio: $x \in [-1, 1]$
++ Imagem: $-\dfrac{\pi}{2} \leq y \leq \dfrac{\pi}{2}$
++ Periodicidade: o arco-seno não é periódico.
++ Paridade: ímpar, com $\arcsin(-x) = -\arcsin(x)$
++ Monotonicidade: estritamente crescente em todo o domínio
++ Raízes: $x = 0,$ o único ponto do domínio em que a função se anula
++ Pontos de máximo e mínimo: o valor máximo $\dfrac{\pi}{2}$ é atingido em $x = 1$ e o valor mínimo $-\dfrac{\pi}{2}$ em $x = -1.$
 
-The arcsine is bounded, and its minimum and maximum are attained at the endpoints of the domain rather than at interior stationary points. For every $x \in [-1, 1],$ the arcsine and the arccosine satisfy the identity:
+O arco-seno é limitado, e seu mínimo e seu máximo são atingidos nos extremos do domínio, e não em pontos estacionários interiores. Para todo $x \in [-1, 1],$ o arco-seno e o arco-cosseno satisfazem a identidade:
 
 $$\arcsin(x) + \arccos(x) = \frac{\pi}{2}$$
 
-Since the cosine is non-negative on $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right],$ the Pythagorean identity expresses the trigonometric functions of the angle $\arcsin(x)$ in algebraic form:
+Como o cosseno é não negativo em $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right],$ a identidade fundamental expressa as funções trigonométricas do ângulo $\arcsin(x)$ na forma algébrica:
 
 $$
 \begin{align}
@@ -46,70 +46,70 @@ $$
 \end{align}
 $$
 
-The first identity holds for every $x \in [-1, 1],$ whereas the second holds for $x \in (-1, 1),$ where the denominator does not vanish.
+A primeira identidade vale para todo $x \in [-1, 1],$ enquanto a segunda vale para $x \in (-1, 1),$ onde o denominador não se anula.
 
-The arcsine also has a representation in terms of the complex logarithm. For $x \in [-1, 1],$ set $w = \arcsin(x)$ and $u = e^{iw}.$ Euler's formula turns $\sin(w) = x$ into the quadratic equation $u^2 - 2ixu - 1 = 0.$ Since $\cos(w) \geq 0,$ the corresponding root is $u = \sqrt{1 - x^2} + ix = e^{i\arcsin(x)}.$ Taking the principal complex logarithm gives:
+O arco-seno também tem uma representação em termos do logaritmo complexo. Para $x \in [-1, 1],$ faça $w = \arcsin(x)$ e $u = e^{iw}.$ A fórmula de Euler transforma $\sin(w) = x$ na equação do 2º grau $u^2 - 2ixu - 1 = 0.$ Como $\cos(w) \geq 0,$ a raiz correspondente é $u = \sqrt{1 - x^2} + ix = e^{i\arcsin(x)}.$ Tomando o logaritmo complexo principal, obtém-se:
 
 $$\arcsin(x) = -i\ln\left(ix + \sqrt{1 - x^2}\right)$$
 
-Here $\ln$ denotes the principal branch.
+Aqui $\ln$ denota o ramo principal.
 
-## Limits, derivatives, and integrals of the arcsine function
+## Limites, derivadas e integrais da função arco-seno
 
-Near the origin both the arcsine and sine curves have the line $y = x$ as their first-order approximation. For the arcsine, set $y = \arcsin(x).$ Then $x = \sin(y)$ and $y \to 0$ as $x \to 0,$ so the standard limit $\sin(y)/y \to 1$ gives:
+Perto da origem, tanto a curva do arco-seno quanto a do seno têm a reta $y = x$ como aproximação de primeira ordem. Para o arco-seno, faça $y = \arcsin(x).$ Então $x = \sin(y)$ e $y \to 0$ quando $x \to 0,$ de modo que o limite fundamental $\sin(y)/y \to 1$ fornece:
 
 $$\lim_{x \to 0} \frac{\arcsin(x)}{x} = 1$$
 
-The function is continuous on $[-1, 1]$ and differentiable on the open interval $(-1, 1).$ Its derivative follows from the rule for the derivative of an inverse function. For $x \in (-1, 1),$ set $y = \arcsin(x).$ Then $y \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ and $\sin(y) = x.$ Differentiating this identity with respect to $x$ gives $\cos(y)y' = 1.$ Since the cosine is positive on this interval, $\cos(y) = \sqrt{1 - \sin^2(y)} = \sqrt{1 - x^2},$ and the derivative is:
+A função é contínua em $[-1, 1]$ e derivável no intervalo aberto $(-1, 1).$ Sua derivada decorre da regra da derivada da função inversa. Para $x \in (-1, 1),$ faça $y = \arcsin(x).$ Então $y \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ e $\sin(y) = x.$ Derivando essa identidade em relação a $x,$ obtém-se $\cos(y)y' = 1.$ Como o cosseno é positivo nesse intervalo, $\cos(y) = \sqrt{1 - \sin^2(y)} = \sqrt{1 - x^2},$ e a derivada é:
 
 $$\frac{d}{dx}\arcsin(x) = \frac{1}{\sqrt{1 - x^2}}$$
 
-The derivative is an algebraic function, although the arcsine is not. As $x$ approaches either endpoint from within the domain, the derivative tends to $+\infty:$
+A derivada é uma função algébrica, embora o arco-seno não seja. Quando $x$ se aproxima de qualquer um dos extremos por dentro do domínio, a derivada tende a $+\infty:$
 
 $$\lim_{x \to 1^-} \frac{1}{\sqrt{1 - x^2}} = +\infty \qquad \lim_{x \to -1^+} \frac{1}{\sqrt{1 - x^2}} = +\infty$$
 
-The graph therefore reaches the points $\left(1, \frac{\pi}{2}\right)$ and $\left(-1, -\frac{\pi}{2}\right)$ with a vertical tangent. The sine has horizontal tangents at $x = \pm\frac{\pi}{2},$ and the reflection in the line $y = x$ turns them into vertical ones.
+O gráfico, portanto, atinge os pontos $\left(1, \frac{\pi}{2}\right)$ e $\left(-1, -\frac{\pi}{2}\right)$ com tangente vertical. O seno tem tangentes horizontais em $x = \pm\frac{\pi}{2},$ e a reflexão em relação à reta $y = x$ as transforma em verticais.
 
 ![IMG. 2](/diagrams/algebrica/arcsine-and-arccosine-3.svg)
 
-The indefinite integral is computed by parts, differentiating the arcsine and integrating the constant factor $1:$
+A integral indefinida é calculada por partes, derivando o arco-seno e integrando o fator constante $1:$
 
 $$\int \arcsin(x) \ dx = x\arcsin(x) - \int \frac{x}{\sqrt{1 - x^2}} \ dx$$
 
-The remaining integral is elementary. Since the numerator equals $-\dfrac{1}{2}$ times the derivative of $1 - x^2,$ the substitution $u = 1 - x^2$ reduces it to the integral of a power. The result is:
+A integral restante é elementar. Como o numerador é igual a $-\dfrac{1}{2}$ vezes a derivada de $1 - x^2,$ a substituição $u = 1 - x^2$ a reduz à integral de uma potência. O resultado é:
 
 $$\int \arcsin(x) \ dx = x\arcsin(x) + \sqrt{1 - x^2} + c$$
 
-Over a symmetric interval the definite integral vanishes, since the arcsine is odd. Over the positive half of the domain the primitive gives:
+Em um intervalo simétrico a integral definida se anula, pois o arco-seno é ímpar. Na metade positiva do domínio a primitiva fornece:
 
 $$\int_0^1 \arcsin(x) \ dx = \frac{\pi}{2} - 1$$
 
-## Monotonicity and convexity
+## Monotonicidade e convexidade
 
-The derivative $\dfrac{1}{\sqrt{1 - x^2}}$ is positive at every point of $(-1, 1),$ so the arcsine is strictly increasing on its whole domain and has no stationary points. Its minimum is $-\dfrac{\pi}{2}$ and its maximum is $\dfrac{\pi}{2}.$ Both are attained at the endpoints, where the function is continuous but not differentiable.
+A derivada $\dfrac{1}{\sqrt{1 - x^2}}$ é positiva em todo ponto de $(-1, 1),$ então o arco-seno é estritamente crescente em todo o seu domínio e não tem pontos estacionários. Seu mínimo é $-\dfrac{\pi}{2}$ e seu máximo é $\dfrac{\pi}{2}.$ Ambos são atingidos nos extremos, onde a função é contínua mas não derivável.
 
-Convexity and concavity are determined by the second derivative:
+A convexidade e a concavidade são determinadas pela segunda derivada:
 
 $$\frac{d^2}{dx^2}\arcsin(x) = \frac{x}{\left(1 - x^2\right)^{3/2}}$$
 
-The denominator is positive on $(-1, 1),$ so the second derivative has the sign of $x.$ The graph is concave on $(-1, 0)$ and convex on $(0, 1).$ The origin is an inflection point because the second derivative vanishes at $x = 0$ and changes sign there. Its tangent is the line $y = x.$
+O denominador é positivo em $(-1, 1),$ então a segunda derivada tem o sinal de $x.$ O gráfico é côncavo em $(-1, 0)$ e convexo em $(0, 1).$ A origem é um ponto de inflexão porque a segunda derivada se anula em $x = 0$ e muda de sinal nesse ponto. Sua tangente é a reta $y = x.$
 
-## Maclaurin series
+## Série de Maclaurin
 
-The Maclaurin series of the arcsine is obtained from its derivative. For $|t| < 1,$ the derivative has the binomial expansion:
+A série de Maclaurin do arco-seno é obtida a partir de sua derivada. Para $|t| < 1,$ a derivada tem a expansão binomial:
 
 $$\frac{1}{\sqrt{1 - t^2}} = \sum_{n=0}^{\infty} \frac{1}{4^n}\binom{2n}{n}t^{2n}$$
 
-Here $\binom{2n}{n}$ is the central binomial coefficient of order $n.$
+Aqui $\binom{2n}{n}$ é o coeficiente binomial central de ordem $n.$
 
-A power series can be integrated term by term inside its interval of convergence. Integrating from 0 to $x$ and using $\arcsin(0) = 0$ gives a power series of radius $1:$
+Uma série de potências pode ser integrada termo a termo dentro de seu intervalo de convergência. Integrando de 0 a $x$ e usando $\arcsin(0) = 0,$ obtém-se uma série de potências de raio $1:$
 
 $$\arcsin(x) = \sum_{n=0}^{\infty} \frac{1}{4^n}\binom{2n}{n}\frac{x^{2n+1}}{2n+1} = x + \frac{x^3}{6} + \frac{3x^5}{40} + \frac{5x^7}{112} + \cdots$$
 
-Only odd powers appear because the arcsine is odd. The coefficients are all positive, in contrast with the alternating coefficients of the sine series. Retaining the first term gives the approximation $\arcsin(x) \approx x$ for small $x.$ Dividing the series by $x$ and taking $x \to 0$ yields $\dfrac{\arcsin(x)}{x} \to 1.$
+Aparecem apenas potências ímpares porque o arco-seno é ímpar. Os coeficientes são todos positivos, em contraste com os coeficientes alternados da série do seno. Retendo o primeiro termo, obtém-se a aproximação $\arcsin(x) \approx x$ para $x$ pequeno. Dividindo a série por $x$ e tomando $x \to 0,$ obtém-se $\dfrac{\arcsin(x)}{x} \to 1.$
 
-At $x = 1$ the series still converges, and its sum is the value of the function at that point:
+Em $x = 1$ a série ainda converge, e sua soma é o valor da função nesse ponto:
 
 $$\sum_{n=0}^{\infty} \frac{1}{4^n}\binom{2n}{n}\frac{1}{2n+1} = \frac{\pi}{2}$$
 
-The general term behaves like $\dfrac{1}{2\sqrt{\pi}n^{3/2}}$ as $n$ grows, so the series converges slowly at $x = 1$ and is inefficient for computing $\pi.$ When $|x|$ is well below 1, the powers of $x$ decay quickly, and a few terms give an accurate value of $\arcsin(x).$
+O termo geral se comporta como $\dfrac{1}{2\sqrt{\pi}n^{3/2}}$ quando $n$ cresce, então a série converge lentamente em $x = 1$ e é ineficiente para calcular $\pi.$ Quando $|x|$ é bem menor que 1, as potências de $x$ decaem rapidamente, e poucos termos fornecem um valor preciso de $\arcsin(x).$

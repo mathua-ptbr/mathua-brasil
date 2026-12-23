@@ -1,29 +1,29 @@
 [
   {
-    "label": "A double angle beside a single angle",
-    "section": "A double angle beside a single angle",
+    "label": "Um arco duplo ao lado de um arco simples",
+    "section": "Um arco duplo ao lado de um arco simples",
     "subgoals": [
-      "Expand the double angle into products",
-      "Factor out the ratio the terms share",
-      "Split into single-angle equations"
+      "Expandir o arco duplo em produtos",
+      "Colocar em evidência a razão comum aos termos",
+      "Separar em equações de arco simples"
     ]
   },
   {
-    "label": "Reducing to one angle",
-    "section": "Reducing to one angle",
+    "label": "Reduzir a um único arco",
+    "section": "Reduzindo a um único arco",
     "subgoals": [
-      "Apply the double-angle identity to the squared term",
-      "Solve the equation in one ratio",
-      "Give all four angles in the turn"
+      "Aplicar a identidade do arco duplo ao termo ao quadrado",
+      "Resolver a equação em uma única razão",
+      "Dar os quatro arcos da volta completa"
     ]
   },
   {
-    "label": "Counting solutions in a turn",
-    "section": "Counting solutions in a turn",
+    "label": "Contar soluções em uma volta",
+    "section": "Contando soluções em uma volta",
     "subgoals": [
-      "Solve the multiple angle across its own range",
-      "Divide each solution by the multiplier",
-      "Count the turns the multiple angle spans"
+      "Resolver o arco múltiplo em seu próprio intervalo",
+      "Dividir cada solução pelo multiplicador",
+      "Contar as voltas que o arco múltiplo percorre"
     ]
   }
 ]

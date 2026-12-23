@@ -1,15 +1,15 @@
-# Inverse Hyperbolic Functions
+# Funções hiperbólicas inversas
 
-**Inverse hyperbolic function:** the inverse of a hyperbolic function, defined by a logarithm because the hyperbolic functions are built from exponentials.
+**Função hiperbólica inversa:** a inversa de uma função hiperbólica, definida por um logaritmo porque as funções hiperbólicas são construídas a partir de exponenciais.
 
-## Why a logarithm appears
+## Por que um logaritmo aparece
 
-The hyperbolic functions are combinations of exponentials, so solving for the input of a hyperbolic function means solving an equation in an exponential, and the answer is a logarithm. The inverse hyperbolic sine of a value is the logarithm of that value plus the square root of the value squared plus one, and the inverse hyperbolic cosine is the logarithm of the value plus the square root of the value squared minus one. The inverse hyperbolic tangent is half the logarithm of one plus the value over one minus the value.
+As funções hiperbólicas são combinações de exponenciais, então resolver para a entrada de uma função hiperbólica significa resolver uma equação em uma exponencial, e a resposta é um logaritmo. O arco-seno hiperbólico de um valor é o logaritmo desse valor mais a raiz quadrada do valor ao quadrado mais um, e o arco-cosseno hiperbólico é o logaritmo do valor mais a raiz quadrada do valor ao quadrado menos um. O arco-tangente hiperbólico é metade do logaritmo de um mais o valor sobre um menos o valor.
 
-## Domains and ranges
+## Domínios e imagens
 
-The inverse hyperbolic sine is defined on the whole line, because the hyperbolic sine takes every real value. The inverse hyperbolic cosine is defined only from one upward, because the hyperbolic cosine has a minimum of one there, and its range is the nonnegative half line. The inverse hyperbolic tangent is defined strictly between minus one and one, because the hyperbolic tangent takes values in that open interval. Each domain is the range of the corresponding hyperbolic function.
+O arco-seno hiperbólico é definido em toda a reta, porque o seno hiperbólico assume todos os valores reais. O arco-cosseno hiperbólico é definido apenas a partir de um para cima, porque o cosseno hiperbólico tem um mínimo igual a um nesse ponto, e sua imagem é a semirreta não negativa. O arco-tangente hiperbólico é definido estritamente entre menos um e um, porque a tangente hiperbólica assume valores nesse intervalo aberto. Cada domínio é a imagem da função hiperbólica correspondente.
 
-## Worked reading
+## Leitura comentada
 
-Given a hyperbolic sine equal to a fraction from a right triangle, the hyperbolic cosine follows from the basic identity: it is the square root of one plus the square of the fraction, which for a Pythagorean triple is another exact fraction. A hyperbolic sine of three fifths gives a hyperbolic cosine of four fifths, and the inverse hyperbolic sine is then the logarithm of the sum. The computation stays exact because the identity replaces the exponential with a triangle relation.
+Dado um seno hiperbólico igual a uma fração proveniente de um triângulo retângulo, o cosseno hiperbólico decorre da identidade fundamental: é a raiz quadrada de um mais o quadrado da fração, que, para um terno pitagórico, é outra fração exata. Um seno hiperbólico de três quintos dá um cosseno hiperbólico de quatro quintos, e o arco-seno hiperbólico é então o logaritmo da soma. O cálculo permanece exato porque a identidade substitui a exponencial por uma relação triangular.

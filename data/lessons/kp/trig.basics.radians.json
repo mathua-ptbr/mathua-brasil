@@ -1,29 +1,29 @@
 [
   {
-    "label": "5.1 Angles",
-    "section": "5.1 Angles",
+    "label": "5.1 Ângulos",
+    "section": "5.1 Ângulos",
     "subgoals": [
-      "Spin the terminal side from the fixed initial ray",
-      "Convert degrees to radians via pi/180",
-      "Add or subtract 360 deg for coterminal angles"
+      "Girar o lado terminal a partir da semirreta inicial fixa",
+      "Converter graus em radianos por meio de pi/180",
+      "Somar ou subtrair 360 graus para obter arcos côngruos"
     ]
   },
   {
-    "label": "Drawing Angles in Standard Position",
-    "section": "Drawing Angles in Standard Position",
+    "label": "Desenhar ângulos na posição padrão",
+    "section": "Desenhar ângulos na posição padrão",
     "subgoals": [
-      "Anchor the vertex at the origin on the +x-axis",
-      "Divide the degree measure by 360 deg for the fraction turned",
-      "Mark positive for counterclockwise, negative for clockwise"
+      "Ancorar o vértice na origem sobre o eixo +x",
+      "Dividir a medida em graus por 360 graus para obter a fração girada",
+      "Marcar positivo para o sentido anti-horário e negativo para o sentido horário"
     ]
   },
   {
-    "label": "Quadrantal Angles",
-    "section": "Quadrantal Angles",
+    "label": "Ângulos quadrantais",
+    "section": "Ângulos quadrantais",
     "subgoals": [
-      "Spot terminal sides landing on an axis",
-      "List quadrantal measures 0, 90, 180, 270, 360 deg",
-      "Measure arc length s = r*theta and sector area (1/2)r^2*theta"
+      "Identificar lados terminais que caem sobre um eixo",
+      "Listar as medidas quadrantais 0, 90, 180, 270, 360 graus",
+      "Calcular o comprimento de arco s = r*theta e a área do setor (1/2)r^2*theta"
     ]
   }
 ]

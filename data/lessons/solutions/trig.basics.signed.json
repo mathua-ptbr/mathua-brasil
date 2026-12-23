@@ -1,19 +1,19 @@
 {
   "concept": "trig.basics.signed",
-  "setup": "A rotation is signed, with anticlockwise positive, and this instance gives [[k]] degrees.",
+  "setup": "Uma rotação tem sinal, sendo positiva no sentido anti-horário, e este caso fornece [[k]] graus.",
   "steps": [
     {
       "fact": "k",
-      "say": "A clockwise turn of [[k]] degrees has signed measure -[[k]], so the sign records the direction and the magnitude stays positive."
+      "say": "Um giro de [[k]] graus no sentido horário tem medida com sinal -[[k]], então o sinal registra a direção e o módulo permanece positivo."
     },
     {
       "fact": "k",
-      "say": "Coterminal angles differ by whole turns of 360 degrees, so adding one turn to a negative measure brings it into [0, 360)."
+      "say": "Ângulos côngruos diferem por voltas inteiras de 360 graus, então adicionar uma volta a uma medida negativa a traz para o intervalo [0, 360)."
     },
     {
       "fact": "k",
-      "say": "The reduction removes the largest whole number of turns that fits and adds one turn back when the remainder is negative."
+      "say": "A redução remove o maior número inteiro de voltas que cabe e adiciona uma volta de volta quando o resto é negativo."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

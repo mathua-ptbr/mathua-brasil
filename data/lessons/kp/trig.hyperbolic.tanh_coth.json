@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Divide sinh by cosh for tanh x",
-      "Divide cosh by sinh for coth x with x != 0",
-      "Note tanh lives on all R since cosh >= 1"
+      "Dividir senh por cossenh para obter tanh x",
+      "Dividir cossenh por senh para obter coth x com x != 0",
+      "Observar que tanh está definida em todo R, pois cossenh >= 1"
     ]
   },
   {
-    "label": "Fundamental hyperbolic identity for tangent and cotangent",
-    "section": "Fundamental hyperbolic identity for tangent and cotangent",
+    "label": "Identidade hiperbólica fundamental para tangente e cotangente",
+    "section": "Identidade hiperbólica fundamental para tangente e cotangente",
     "subgoals": [
-      "Divide cosh^2 - sinh^2 = 1 by cosh^2",
-      "Record 1 - tanh^2 = 1/cosh^2 as the tanh rule",
-      "Divide by sinh^2 instead for coth^2 - 1 = 1/sinh^2"
+      "Dividir cossenh^2 - senh^2 = 1 por cossenh^2",
+      "Registrar 1 - tanh^2 = 1/cossenh^2 como a regra da tanh",
+      "Dividir por senh^2 em vez disso para obter coth^2 - 1 = 1/senh^2"
     ]
   },
   {
-    "label": "Hyperbolic identities",
-    "section": "Hyperbolic identities",
+    "label": "Identidades hiperbólicas",
+    "section": "Identidades hiperbólicas",
     "subgoals": [
-      "Add via the tanh(x + y) quotient formula",
-      "Double via tanh 2x = 2*tanh/(1 + tanh^2)",
-      "Cancel tanh*coth = 1 wherever both exist"
+      "Somar pela fórmula do quociente tanh(x + y)",
+      "Duplicar por tanh 2x = 2*tanh/(1 + tanh^2)",
+      "Cancelar tanh*coth = 1 onde ambos existem"
     ]
   }
 ]

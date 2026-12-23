@@ -1,16 +1,16 @@
-## Introduction
+## Introdução
 
-The entry arctangent and arccotangent defines the arctangent on the unit circle and lists its reference values. Here the arctangent is a real function of a real variable, with emphasis on its analytic properties and its links with inverse functions.
+O verbete arco-tangente e arco-cotangente define o arco-tangente no círculo trigonométrico e lista seus valores de referência. Aqui o arco-tangente é uma função real de variável real, com ênfase em suas propriedades analíticas e em suas ligações com funções inversas.
 
-The tangent has period $\pi,$ so it is not one-to-one on its whole domain and has no inverse there. On the open interval $\left(-\pi/2, \pi/2\right)$ it is continuous, strictly increasing, and has range $\mathbb{R},$ hence it is bijective. Its inverse function on that interval is the arctangent:
+A tangente tem período $\pi,$ portanto não é injetora em todo o seu domínio e não possui inversa nele. No intervalo aberto $\left(-\pi/2, \pi/2\right)$ ela é contínua, estritamente crescente e tem imagem $\mathbb{R},$ logo é bijetora. Sua função inversa nesse intervalo é o arco-tangente:
 
 $$\arctan : \mathbb{R} \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$$
 
-The function $f(x) = \arctan(x)$ sends a real number $x$ to the unique angle in $\left(-\pi/2, \pi/2\right)$ whose tangent is $x,$ with angles measured in radians. Reflecting the principal branch of the tangent in the line $y = x$ produces the graph of the arctangent.
+A função $f(x) = \arctan(x)$ leva um número real $x$ ao único ângulo em $\left(-\pi/2, \pi/2\right)$ cuja tangente é $x,$ com ângulos medidos em radianos. Refletir o ramo principal da tangente na reta $y = x$ produz o gráfico do arco-tangente.
 
 ![IMG. 1](/diagrams/algebrica/arctangent-function-1.svg)
 
-The tangent and the arctangent are inverse functions between the principal interval and $\mathbb{R}.$ Thus the first composition below is the identity for every real $x.$ When $\tan(\theta)$ is defined, the second composition returns $\theta$ exactly when $\theta$ belongs to the principal interval:
+A tangente e o arco-tangente são funções inversas entre o intervalo principal e $\mathbb{R}.$ Assim, a primeira composição abaixo é a identidade para todo $x$ real. Quando $\tan(\theta)$ está definida, a segunda composição retorna $\theta$ exatamente quando $\theta$ pertence ao intervalo principal:
 
 $$
 \begin{align}
@@ -19,35 +19,35 @@ $$
 \end{align}
 $$
 
-> When $\theta$ lies outside the principal interval and $\tan(\theta)$ is defined, the arctangent returns $\theta - k\pi,$ where $k$ is the unique integer such that $\theta - k\pi \in \left(-\pi/2, \pi/2\right).$ For $\theta = \frac{5\pi}{6}$ we have $k = 1,$ so $\arctan(\tan(5\pi/6)) = -\frac{\pi}{6}.$
+> Quando $\theta$ está fora do intervalo principal e $\tan(\theta)$ está definida, o arco-tangente retorna $\theta - k\pi,$ em que $k$ é o único inteiro tal que $\theta - k\pi \in \left(-\pi/2, \pi/2\right).$ Para $\theta = \frac{5\pi}{6}$ temos $k = 1,$ logo $\arctan(\tan(5\pi/6)) = -\frac{\pi}{6}.$
 
-## Properties
+## Propriedades
 
-As the inverse of the restricted tangent, the arctangent has the following properties.
+Como inversa da tangente restrita, o arco-tangente tem as seguintes propriedades.
 
-+ Domain: $x \in \mathbb{R}$
-+ Range: $-\pi/2 < y < \pi/2$
-+ Periodicity: the arctangent is not periodic.
-+ Parity: odd, with $\arctan(-x) = -\arctan(x)$
-+ Monotonicity: strictly increasing on the whole domain
-+ Root: $x = 0,$ the only point of the domain at which the function vanishes
-+ Maximum and minimum points: none, because the two bounds are not attained
++ Domínio: $x \in \mathbb{R}$
++ Imagem: $-\pi/2 < y < \pi/2$
++ Periodicidade: o arco-tangente não é periódico.
++ Paridade: ímpar, com $\arctan(-x) = -\arctan(x)$
++ Monotonicidade: estritamente crescente em todo o domínio
++ Raiz: $x = 0,$ o único ponto do domínio em que a função se anula
++ Pontos de máximo e de mínimo: nenhum, pois os dois limitantes não são atingidos
 
-The arctangent is odd because the tangent is odd and the principal interval is symmetric about the origin, so its graph is symmetric with respect to the origin. The function is bounded and satisfies the absolute-value inequality $\left|\arctan(x)\right| < \pi/2$ for every real $x.$ Its supremum $\pi/2$ and its infimum $-\pi/2$ lie outside the range, so the arctangent has neither a maximum nor a minimum.
+O arco-tangente é ímpar porque a tangente é ímpar e o intervalo principal é simétrico em relação à origem, logo seu gráfico é simétrico em relação à origem. A função é limitada e satisfaz a desigualdade de valor absoluto $\left|\arctan(x)\right| < \pi/2$ para todo $x$ real. Seu supremo $\pi/2$ e seu ínfimo $-\pi/2$ estão fora da imagem, portanto o arco-tangente não tem máximo nem mínimo.
 
-The arctangent has a closed form in terms of the complex logarithm. Set $w = \arctan(x)$ and $u = e^{2iw}.$ Euler's formula rewrites $\tan(w) = x$ as the equation:
+O arco-tangente tem forma fechada em termos do logaritmo complexo. Faça $w = \arctan(x)$ e $u = e^{2iw}.$ A fórmula de Euler reescreve $\tan(w) = x$ como a equação:
 
 $$-i\frac{u - 1}{u + 1} = x$$
 
-Solving for $u$ gives $u = \dfrac{1 + ix}{1 - ix}.$ The number $u$ has modulus 1. Since $2w$ lies in $(-\pi, \pi),$ it is the principal argument of $u,$ and $\mathrm{Log}(u) = 2iw.$ Substituting the expression for $u$ gives the formula:
+Resolvendo para $u$ obtemos $u = \dfrac{1 + ix}{1 - ix}.$ O número $u$ tem módulo 1. Como $2w$ está em $(-\pi, \pi),$ ele é o argumento principal de $u,$ e $\mathrm{Log}(u) = 2iw.$ Substituindo a expressão de $u$ obtemos a fórmula:
 
 $$\arctan(x) = -\frac{i}{2}\mathrm{Log}\left(\frac{1 + ix}{1 - ix}\right)$$
 
-Here $\mathrm{Log}$ is the principal logarithm on $\mathbb{C} \setminus (-\infty, 0],$ defined by $\mathrm{Log}(z) = \ln|z| + i\mathrm{Arg}(z)$ with $\mathrm{Arg}(z) \in (-\pi, \pi).$ For real $x$ the quotient never lies on the branch cut.
+Aqui $\mathrm{Log}$ é o logaritmo principal em $\mathbb{C} \setminus (-\infty, 0],$ definido por $\mathrm{Log}(z) = \ln|z| + i\mathrm{Arg}(z)$ com $\mathrm{Arg}(z) \in (-\pi, \pi).$ Para $x$ real o quociente nunca está sobre o corte do ramo.
 
-## Limits and horizontal asymptotes
+## Limites e assíntotas horizontais
 
-The tangent tends to $+\infty$ as its argument approaches $\pi/2$ from the left and to $-\infty$ as its argument approaches $-\pi/2$ from the right. The inverse relation gives the corresponding limits at infinity:
+A tangente tende a $+\infty$ quando seu argumento se aproxima de $\pi/2$ pela esquerda e a $-\infty$ quando seu argumento se aproxima de $-\pi/2$ pela direita. A relação inversa fornece os limites correspondentes no infinito:
 
 $$
 \begin{align}
@@ -56,84 +56,84 @@ $$
 \end{align}
 $$
 
-The lines $y = \pi/2$ and $y = -\pi/2$ are horizontal asymptotes of the graph. They are the images of the vertical asymptotes of the tangent under reflection in the line $y = x.$ Near the origin the graph is approximated by the line $y = x.$ With $y = \arctan(x),$ we have $x = \tan(y)$ and $y \to 0$ as $x \to 0.$ The standard limit $\tan(y)/y \to 1$ then gives the limit:
+As retas $y = \pi/2$ e $y = -\pi/2$ são assíntotas horizontais do gráfico. Elas são as imagens das assíntotas verticais da tangente sob reflexão na reta $y = x.$ Perto da origem o gráfico é aproximado pela reta $y = x.$ Com $y = \arctan(x),$ temos $x = \tan(y)$ e $y \to 0$ quando $x \to 0.$ O limite padrão $\tan(y)/y \to 1$ fornece então o limite:
 
 $$\lim_{x \to 0} \frac{\arctan(x)}{x} = 1$$
 
-The same limit describes the approach to the upper asymptote. For $x > 0,$ the arccotangent function satisfies $\mathrm{arccot}(x) = \arctan\left(\frac{1}{x}\right) = \pi/2 - \arctan(x).$ The substitution $t = 1/x$ gives the limit:
+O mesmo limite descreve a aproximação à assíntota superior. Para $x > 0,$ a função arco-cotangente satisfaz $\mathrm{arccot}(x) = \arctan\left(\frac{1}{x}\right) = \pi/2 - \arctan(x).$ A substituição $t = 1/x$ fornece o limite:
 
 $$\lim_{x \to +\infty} x\left(\frac{\pi}{2} - \arctan(x)\right) = 1$$
 
-The vertical gap $\pi/2 - \arctan(x)$ is therefore asymptotic to $1/x$ as $x \to +\infty.$
+A distância vertical $\pi/2 - \arctan(x)$ é, portanto, assintótica a $1/x$ quando $x \to +\infty.$
 
-## Derivative and integrals of the arctangent function
+## Derivada e integrais da função arco-tangente
 
-The arctangent is continuous on $\mathbb{R}.$ The restricted tangent has derivative $1 + \tan^2(t) > 0$ on the principal interval, so the rule for the derivative of an inverse function applies at every point. Fix a real number $x$ and set $y = \arctan(x),$ so that $\tan(y) = x.$ Differentiating this identity with respect to $x$ gives $\left(1 + \tan^2(y)\right)y' = 1.$ Since $\tan(y) = x,$ the derivative is:
+O arco-tangente é contínuo em $\mathbb{R}.$ A tangente restrita tem derivada $1 + \tan^2(t) > 0$ no intervalo principal, logo a regra da derivada da função inversa se aplica em todos os pontos. Fixe um número real $x$ e faça $y = \arctan(x),$ de modo que $\tan(y) = x.$ Derivando essa identidade em relação a $x$ obtemos $\left(1 + \tan^2(y)\right)y' = 1.$ Como $\tan(y) = x,$ a derivada é:
 
 $$\frac{d}{dx}\arctan(x) = \frac{1}{1 + x^2}$$
 
-The derivative of the arctangent is positive and at most 1, with equality only at the origin. Lagrange's theorem shows that the arctangent is Lipschitz with constant 1. For every $a, b \in \mathbb{R},$ it satisfies the inequality:
+A derivada do arco-tangente é positiva e no máximo 1, com igualdade apenas na origem. O teorema de Lagrange mostra que o arco-tangente é lipschitziano com constante 1. Para todos $a, b \in \mathbb{R},$ vale a desigualdade:
 
 $$\left|\arctan(a) - \arctan(b)\right| \leq |a - b|$$
 
-A Lipschitz function is uniformly continuous, so the arctangent is uniformly continuous on the whole real line. Since the derivative of the arctangent is $\dfrac{1}{1 + x^2}$ and $\arctan(0) = 0,$ the function has the integral representation:
+Uma função lipschitziana é uniformemente contínua, logo o arco-tangente é uniformemente contínuo em toda a reta real. Como a derivada do arco-tangente é $\dfrac{1}{1 + x^2}$ e $\arctan(0) = 0,$ a função tem a representação integral:
 
 $$\arctan(x) = \int_0^x \frac{dt}{1 + t^2}$$
 
-The integral representation and the limits at $\pm\infty$ give the improper integral. The corresponding elementary antiderivative is also listed among the common indefinite integrals:
+A representação integral e os limites em $\pm\infty$ fornecem a integral imprópria. A primitiva elementar correspondente também aparece entre as integrais indefinidas usuais:
 
 $$\int_{-\infty}^{+\infty} \frac{dx}{1 + x^2} = \pi$$
 
-In the integration-by-parts formula for this indefinite integral, we differentiate the arctangent and integrate the factor $1:$
+Na fórmula de integração por partes para essa integral indefinida, derivamos o arco-tangente e integramos o fator $1:$
 
 $$\int \arctan(x) \ dx = x\arctan(x) - \int \frac{x}{1 + x^2} \ dx$$
 
-The numerator of the remaining integrand is half the derivative of $1 + x^2.$ With $u = 1 + x^2,$ the remaining integral becomes:
+O numerador do integrando restante é metade da derivada de $1 + x^2.$ Com $u = 1 + x^2,$ a integral restante se torna:
 
 $$\frac{1}{2}\int \frac{1}{u} \ du$$
-The antiderivative is:
+A primitiva é:
 
 $$\int \arctan(x) \ dx = x\arctan(x) - \frac{1}{2}\ln\left(1 + x^2\right) + C$$
 
-Over an interval symmetric about the origin the definite integral vanishes, since the arctangent is odd. On the unit interval the antiderivative gives the value:
+Em um intervalo simétrico em relação à origem a integral definida se anula, pois o arco-tangente é ímpar. No intervalo unitário a primitiva fornece o valor:
 
 $$\int_0^1 \arctan(x) \ dx = \frac{\pi}{4} - \frac{\ln 2}{2}$$
 
-## Monotonicity and convexity
+## Monotonicidade e convexidade
 
-The derivative $\dfrac{1}{1 + x^2}$ is positive everywhere, so the arctangent is strictly increasing on the whole real line and has no stationary points or local extrema. Its bounds are not attained, so it has neither a maximum nor a minimum. The sign of the second derivative determines convexity and concavity:
+A derivada $\dfrac{1}{1 + x^2}$ é positiva em todos os pontos, logo o arco-tangente é estritamente crescente em toda a reta real e não tem pontos estacionários nem extremos locais. Seus limitantes não são atingidos, portanto não tem máximo nem mínimo. O sinal da segunda derivada determina a convexidade e a concavidade:
 
 $$\frac{d^2}{dx^2}\arctan(x) = -\frac{2x}{\left(1 + x^2\right)^2}$$
 
-Since the denominator is positive, the sign of the second derivative is that of $-x.$ The graph is convex on $(-\infty, 0)$ and concave on $(0, +\infty).$ At the origin the second derivative vanishes and changes sign, so $(0, 0)$ is an inflection point.
+Como o denominador é positivo, o sinal da segunda derivada é o de $-x.$ O gráfico é convexo em $(-\infty, 0)$ e côncavo em $(0, +\infty).$ Na origem a segunda derivada se anula e muda de sinal, logo $(0, 0)$ é um ponto de inflexão.
 
-## Maclaurin series
+## Série de Maclaurin
 
-For $|t| < 1,$ the derivative of the arctangent has a geometric series expansion with ratio $-t^2:$
+Para $|t| < 1,$ a derivada do arco-tangente tem expansão em série geométrica de razão $-t^2:$
 
 $$\frac{1}{1 + t^2} = \sum_{n=0}^{\infty} (-1)^n t^{2n}$$
 
-Inside its interval of convergence a power series may be integrated term by term. Integrating over $[0, x]$ and using $\arctan(0) = 0$ gives the following series for $|x| < 1:$
+Dentro de seu intervalo de convergência uma série de potências pode ser integrada termo a termo. Integrando em $[0, x]$ e usando $\arctan(0) = 0$ obtemos a seguinte série para $|x| < 1:$
 
 $$\arctan(x) = \sum_{n=0}^{\infty} (-1)^n \frac{x^{2n+1}}{2n+1} = x - \frac{x^3}{3} + \frac{x^5}{5} - \frac{x^7}{7} + \cdots$$
 
-Only odd powers occur, and the coefficients alternate in sign. Truncating after the first term gives $\arctan(x) \approx x$ for small $x.$ At $x = 1$ the series for the derivative diverges, but the series for the arctangent converges by the Leibniz criterion, since the absolute values of its terms decrease to zero and their signs alternate. Abel's theorem identifies its sum with the limit of $\arctan(x)$ as $x \to 1^-:$
+Só aparecem potências ímpares, e os coeficientes alternam de sinal. Truncando após o primeiro termo obtemos $\arctan(x) \approx x$ para $x$ pequeno. Em $x = 1$ a série da derivada diverge, mas a série do arco-tangente converge pelo critério de Leibniz, pois os valores absolutos de seus termos decrescem para zero e seus sinais se alternam. O teorema de Abel identifica sua soma com o limite de $\arctan(x)$ quando $x \to 1^-:$
 
 $$\sum_{n=0}^{\infty} \frac{(-1)^n}{2n+1} = 1 - \frac{1}{3} + \frac{1}{5} - \frac{1}{7} + \cdots = \frac{\pi}{4}$$
 
-By oddness, the series also converges at $x = -1,$ where its sum is $-\pi/4.$ Its interval of convergence is therefore $[-1, 1].$ By the alternating-series estimate, the error after the term of index $N$ is smaller in absolute value than the first term omitted:
+Pela paridade ímpar, a série também converge em $x = -1,$ onde sua soma é $-\pi/4.$ Seu intervalo de convergência é, portanto, $[-1, 1].$ Pela estimativa da série alternada, o erro após o termo de índice $N$ é, em valor absoluto, menor que o primeiro termo omitido:
 
 $$\dfrac{1}{2N+3}$$
 
-If
+Se
 
 $$\pi_N = 4\sum_{n=0}^{N}\dfrac{(-1)^n}{2n+1}$$
 
-then
+então
 
 $$|\pi - \pi_N| < \dfrac{4}{2N+3}$$
-This estimate guarantees an absolute error below $10^{-6}$ when the sum contains at least two million terms. The addition formula for the arctangent gives an identity in which both arctangent arguments have absolute value less than $1:$
+Essa estimativa garante um erro absoluto abaixo de $10^{-6}$ quando a soma contém pelo menos dois milhões de termos. A fórmula de adição do arco-tangente fornece uma identidade em que ambos os argumentos do arco-tangente têm valor absoluto menor que $1:$
 
 $$\frac{\pi}{4} = 4\arctan\left(\frac{1}{5}\right) - \arctan\left(\frac{1}{239}\right)$$
 
-The successive powers in the two series have ratios $1/25$ and $1/239^2,$ so truncating each series after ten terms gives an approximation to $\pi$ with error less than $1.6 \cdot 10^{-15}.$
+As potências sucessivas nas duas séries têm razões $1/25$ e $1/239^2,$ logo truncar cada série após dez termos fornece uma aproximação de $\pi$ com erro menor que $1,6 \cdot 10^{-15}.$

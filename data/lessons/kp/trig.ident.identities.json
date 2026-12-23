@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Separate identities (all angles) from equations (some angles)",
-      "Group by transformation: shift, sum, product, parametric",
-      "Reduce every expression toward sine and cosine"
+      "Separar identidades (todos os ângulos) de equações (alguns ângulos)",
+      "Agrupar por transformação: deslocamento, soma, produto, paramétrica",
+      "Reduzir toda expressão a seno e cosseno"
     ]
   },
   {
-    "label": "Fundamental identities",
-    "section": "Fundamental identities",
+    "label": "Identidades fundamentais",
+    "section": "Identidades fundamentais",
     "subgoals": [
-      "Start from sin^2 + cos^2 = 1 on the unit circle",
-      "Divide by cos^2 for 1 + tan^2 = sec^2",
-      "Divide by sin^2 for 1 + cot^2 = csc^2"
+      "Partir de sin^2 + cos^2 = 1 no círculo trigonométrico",
+      "Dividir por cos^2 para obter 1 + tan^2 = sec^2",
+      "Dividir por sin^2 para obter 1 + cot^2 = csc^2"
     ]
   },
   {
-    "label": "Reference angles and reflections",
-    "section": "Reference angles and reflections",
+    "label": "Ângulos de referência e reflexões",
+    "section": "Ângulos de referência e reflexões",
     "subgoals": [
-      "Rewrite pi/2 + alpha via swapped cofunctions",
-      "Keep functions fixed for pi +/- alpha shifts",
-      "Assign signs from the target quadrant"
+      "Reescrever pi/2 + alfa trocando as cofunções",
+      "Manter as funções fixas para deslocamentos pi +/- alfa",
+      "Atribuir os sinais a partir do quadrante de destino"
     ]
   }
 ]

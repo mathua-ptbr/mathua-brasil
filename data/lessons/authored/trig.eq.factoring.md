@@ -1,27 +1,27 @@
-# Solving trigonometric equations by factoring
+# Resolução de equações trigonométricas por fatoração
 
-Factoring turns a trigonometric equation into a product of ratios whose zeros are read off one factor at a time.
+A fatoração transforma uma equação trigonométrica em um produto de razões cujos zeros são lidos um fator de cada vez.
 
-## The zero-product step
+## O passo do produto nulo
 
-A product is zero only when one of its factors is zero. Write \(2\sin x\cos x - \sin x = 0\) as
-\(\sin x(2\cos x - 1) = 0\). Then either \(\sin x = 0\) or \(\cos x = 1/2\). The first gives 0 and
-180 degrees, the second gives 60 and 300 degrees. It has four solutions in one turn.
+Um produto é zero somente quando um de seus fatores é zero. Escreva \(2\sin x\cos x - \sin x = 0\) como
+\(\sin x(2\cos x - 1) = 0\). Então ou \(\sin x = 0\) ou \(\cos x = 1/2\). O primeiro dá 0 e
+180 graus, o segundo dá 60 e 300 graus. Há quatro soluções em uma volta.
 
-## Removing common factors
+## Removendo fatores comuns
 
-Dividing through by a common factor destroys the solutions that factor carries. The equation
-\(\sin x\tan x = \sin x\) loses both of its roots at 0 and 180 degrees if both sides are divided
-by \(\sin x\). Collecting instead gives \(\sin x(\tan x - 1) = 0\). Now \(\sin x = 0\) at 0 and
-180 degrees, while \(\tan x = 1\) at 45 and 225 degrees. The answer is four angles rather than
-two.
+Dividir ambos os lados por um fator comum destrói as soluções que esse fator carrega. A equação
+\(\sin x\tan x = \sin x\) perde ambas as suas raízes em 0 e 180 graus se ambos os lados forem divididos
+por \(\sin x\). Em vez disso, colocando em evidência, obtém-se \(\sin x(\tan x - 1) = 0\). Agora \(\sin x = 0\) em 0 e
+180 graus, enquanto \(\tan x = 1\) em 45 e 225 graus. A resposta é quatro ângulos em vez de
+dois.
 
-## Checking every branch
+## Verificando cada ramo
 
-Each factor carries its own count. One branch can contribute nothing at all. In
-\(\cos x(2\sin x + 3) = 0\) the second factor would need \(\sin x = -3/2\), which no angle
-satisfies, because the sine of an angle never leaves the interval from -1 to 1. Only
-\(\cos x = 0\) survives, at 90 and 270 degrees. A product that looks like two branches yields two
-solutions.
+Cada fator carrega sua própria contagem. Um ramo pode não contribuir com nada. Em
+\(\cos x(2\sin x + 3) = 0\) o segundo fator exigiria \(\sin x = -3/2\), o que nenhum ângulo
+satisfaz, porque o seno de um ângulo nunca sai do intervalo de -1 a 1. Apenas
+\(\cos x = 0\) sobrevive, em 90 e 270 graus. Um produto que parece ter dois ramos fornece duas
+soluções.
 
-A branch with an impossible ratio is rejected before any angle is written down.
+Um ramo com uma razão impossível é rejeitado antes que qualquer ângulo seja escrito.

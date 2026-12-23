@@ -1,29 +1,29 @@
 [
   {
-    "label": "The sine series",
-    "section": "The sine series",
+    "label": "A série do seno",
+    "section": "A série do seno",
     "subgoals": [
-      "Keep only the odd powers",
-      "Divide each power by its factorial",
-      "Check the partial sum at x = 1"
+      "Manter apenas as potências ímpares",
+      "Dividir cada potência pelo seu fatorial",
+      "Verificar a soma parcial em x = 1"
     ]
   },
   {
-    "label": "The cosine series",
-    "section": "The cosine series",
+    "label": "A série do cosseno",
+    "section": "A série do cosseno",
     "subgoals": [
-      "Keep only the even powers",
-      "Start the series at one",
-      "Compare the partial sum with the cosine"
+      "Manter apenas as potências pares",
+      "Começar a série em um",
+      "Comparar a soma parcial com o cosseno"
     ]
   },
   {
-    "label": "Reading a coefficient",
-    "section": "Reading a coefficient",
+    "label": "Lendo um coeficiente",
+    "section": "Lendo um coeficiente",
     "subgoals": [
-      "Read the power from the factorial",
-      "Treat a missing power as a zero coefficient",
-      "Link each coefficient to the derivative at zero"
+      "Ler a potência a partir do fatorial",
+      "Tratar uma potência ausente como coeficiente zero",
+      "Relacionar cada coeficiente à derivada em zero"
     ]
   }
 ]

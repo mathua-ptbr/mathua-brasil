@@ -1,15 +1,15 @@
 {
   "concept": "trig.graph.damping",
-  "setup": "A damped wave loses a fixed fraction of its amplitude in each equal interval of time.",
+  "setup": "Uma onda amortecida perde uma fração fixa de sua amplitude em cada intervalo de tempo igual.",
   "steps": [
     {
       "fact": "",
-      "say": "Halving once per half-life leaves the starting amplitude divided by two, once for every half-life that has passed."
+      "say": "Reduzir à metade uma vez por meia-vida deixa a amplitude inicial dividida por dois, uma vez para cada meia-vida que se passou."
     },
     {
       "fact": "",
-      "say": "The number of half-lives is the elapsed time divided by the half-life, and the continuous form e^(-kt) reads the same way, with the rate k multiplied by the elapsed time t."
+      "say": "O número de meias-vidas é o tempo decorrido dividido pela meia-vida, e a forma contínua e^(-kt) se lê da mesma maneira, com a taxa k multiplicada pelo tempo decorrido t."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

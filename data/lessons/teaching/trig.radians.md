@@ -1,145 +1,145 @@
-> Content sourced from [OpenStax Precalculus 2e](https://openstax.org/details/books/precalculus-2e) by Jay Abramson, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Precalculus 2e](https://openstax.org/details/books/precalculus-2e) por Jay Abramson, CC BY-NC-SA 4.0
 
-## 5.1 Angles
+## 5.1 Ângulos
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-In this section, you will:
+Nesta seção, você irá:
 
-- Draw angles in standard position.
-- Convert between degrees and radians.
-- Find coterminal angles.
-- Find the length of a circular arc.
-- Use linear and angular speed to describe motion on a circular path.
+- Desenhar ângulos na posição padrão.
+- Converter entre graus e radianos.
+- Encontrar arcos côngruos.
+- Encontrar o comprimento de um arco de circunferência.
+- Usar velocidade linear e velocidade angular para descrever o movimento em uma trajetória circular.
 
-A golfer swings to hit a ball over a sand trap and onto the green. An airline pilot maneuvers a plane toward a narrow runway. A dress designer creates the latest fashion. What do they all have in common? They all work with angles, and so do all of us at one time or another. Sometimes we need to measure angles exactly with instruments. Other times we estimate them or judge them by eye. Either way, the proper angle can make the difference between success and failure in many undertakings. In this section, we will examine properties of angles.
+Um golfista faz um movimento para lançar a bola por cima de um obstáculo de areia e atingir o green. Um piloto de avião manobra a aeronave em direção a uma pista estreita. Uma estilista cria a moda mais recente. O que todos eles têm em comum? Todos trabalham com ângulos, e todos nós também, em algum momento. Às vezes precisamos medir ângulos com exatidão, usando instrumentos. Outras vezes, estimamos ou julgamos esses ângulos a olho. De qualquer forma, o ângulo adequado pode fazer a diferença entre o sucesso e o fracasso em muitos empreendimentos. Nesta seção, examinaremos propriedades dos ângulos.
 
-### Drawing Angles in Standard Position
+### Desenhar ângulos na posição padrão
 
-Properly defining an angle first requires that we define a ray. A ray consists of one point on a line and all points extending in one direction from that point. The first point is called the endpoint of the ray. We can refer to a specific ray by stating its endpoint and any other point on it. The ray in Figure 1 can be named as ray EF, or in symbol form $\overset{\rightarrow}{EF}.$
+Para definir corretamente um ângulo, primeiro precisamos definir uma semirreta. Uma semirreta é formada por um ponto de uma reta e todos os pontos que se estendem em uma direção a partir desse ponto. O primeiro ponto é chamado de origem da semirreta. Podemos nos referir a uma semirreta específica indicando sua origem e qualquer outro ponto sobre ela. A semirreta da Figura 1 pode ser nomeada como semirreta EF, ou na forma simbólica $\overset{\rightarrow}{EF}.$
 
-*Figure 1*
+*Figura 1*
 
-An angle is the union of two rays having a common endpoint. The endpoint is called the vertex of the angle, and the two rays are the sides of the angle. The angle in Figure 2 is formed from $\overset{\rightarrow}{ED}$ and $\overset{\rightarrow}{EF}.$ Angles can be named using a point on each ray and the vertex, such as angle *DEF*, or in symbol form $\text{∠}DEF.$
+Um ângulo é a união de duas semirretas que têm uma origem comum. A origem comum é chamada de vértice do ângulo, e as duas semirretas são os lados do ângulo. O ângulo da Figura 2 é formado por $\overset{\rightarrow}{ED}$ e $\overset{\rightarrow}{EF}.$ Os ângulos podem ser nomeados usando um ponto de cada semirreta e o vértice, como ângulo *DEF*, ou na forma simbólica $\text{∠}DEF.$
 
-*Figure 2*
+*Figura 2*
 
-Greek letters are often used as variables for the measure of an angle. Table 1 is a list of Greek letters commonly used to represent angles, and a sample angle is shown in Figure 3.
+Letras gregas são frequentemente usadas como variáveis para a medida de um ângulo. A Tabela 1 é uma lista de letras gregas comumente usadas para representar ângulos, e um exemplo de ângulo é mostrado na Figura 3.
 
 |  |  |  |  |  |
 |----|----|----|----|----|
-| $\theta$ | $\varphi\text{or}\phi$ | $\alpha$ | $\beta$ | $\gamma$ |
-| theta | phi | alpha | beta | gamma |
+| $\theta$ | $\varphi\text{ou}\phi$ | $\alpha$ | $\beta$ | $\gamma$ |
+| teta | fi | alfa | beta | gama |
 
-Table 1
+Tabela 1
 
-*Figure 3 Angle theta, shown as $\angle\theta$*
+*Figura 3 Ângulo teta, mostrado como $\angle\theta$*
 
-Angle creation is a dynamic process. We start with two rays lying on top of one another. We leave one fixed in place, and rotate the other. The fixed ray is the initial side**,** and the rotated ray is the terminal side. In order to identify the different sides, we indicate the rotation with a small arc and arrow close to the vertex as in Figure 4.
+A criação de um ângulo é um processo dinâmico. Começamos com duas semirretas sobrepostas. Deixamos uma fixa no lugar e giramos a outra. A semirreta fixa é o lado inicial**,** e a semirreta girada é o lado terminal. Para identificar os diferentes lados, indicamos a rotação com um pequeno arco e uma seta próximos ao vértice, como na Figura 4.
 
-*Figure 4*
+*Figura 4*
 
-As we discussed at the beginning of the section, there are many applications for angles, but in order to use them correctly, we must be able to measure them. The measure of an angle is the amount of rotation from the initial side to the terminal side. Probably the most familiar unit of angle measurement is the degree. One degree is $\frac{1}{360}$ of a circular rotation, so a complete circular rotation contains 360 degrees. An angle measured in degrees should always include the unit “degrees” after the number, or include the degree symbol °. For example, 90 degrees = 90°.
+Como discutimos no início da seção, há muitas aplicações para os ângulos, mas, para usá-los corretamente, precisamos ser capazes de medi-los. A medida de um ângulo é a quantidade de rotação do lado inicial até o lado terminal. Provavelmente a unidade de medida de ângulo mais familiar é o grau. Um grau é $\frac{1}{360}$ de uma rotação circular, então uma rotação circular completa contém 360 graus. Um ângulo medido em graus deve sempre incluir a unidade “graus” após o número, ou incluir o símbolo de grau °. Por exemplo, 90 graus = 90°.
 
-To formalize our work, we will begin by drawing angles on an *x*-*y* coordinate plane. Angles can occur in any position on the coordinate plane, but for the purpose of comparison, the convention is to illustrate them in the same position whenever possible. An angle is in standard position if its vertex is located at the origin, and its initial side extends along the positive *x*-axis. See Figure 5.
+Para formalizar nosso trabalho, começaremos desenhando ângulos em um plano cartesiano *x*-*y*. Os ângulos podem ocorrer em qualquer posição no plano cartesiano, mas, para fins de comparação, a convenção é ilustrá-los na mesma posição sempre que possível. Um ângulo está na posição padrão se seu vértice está localizado na origem e seu lado inicial se estende ao longo do eixo *x* positivo. Veja a Figura 5.
 
-*Figure 5*
+*Figura 5*
 
-If the angle is measured in a counterclockwise direction from the initial side to the terminal side, the angle is said to be a positive angle. If the angle is measured in a clockwise direction, the angle is said to be a negative angle.
+Se o ângulo é medido no sentido anti-horário do lado inicial até o lado terminal, dizemos que o ângulo é positivo. Se o ângulo é medido no sentido horário, dizemos que o ângulo é negativo.
 
-Drawing an angle in standard position always starts the same way, draw the initial side along the positive *x*-axis. To place the terminal side of the angle, we must calculate the fraction of a full rotation the angle represents. We do that by dividing the angle measure in degrees by 360°. For example, to draw a 90° angle, we calculate that $\frac{90{^\circ}}{360{^\circ}} = \frac{1}{4}.$ So, the terminal side will be one-fourth of the way around the circle, moving counterclockwise from the positive *x*-axis. To draw a 360° angle, we calculate that $\frac{360{^\circ}}{360{^\circ}} = 1.$ So the terminal side will be 1 complete rotation around the circle, moving counterclockwise from the positive *x*-axis. In this case, the initial side and the terminal side overlap. See Figure 6.
+Desenhar um ângulo na posição padrão sempre começa da mesma forma: desenhe o lado inicial ao longo do eixo *x* positivo. Para posicionar o lado terminal do ângulo, devemos calcular a fração de uma rotação completa que o ângulo representa. Fazemos isso dividindo a medida do ângulo em graus por 360°. Por exemplo, para desenhar um ângulo de 90°, calculamos que $\frac{90{^\circ}}{360{^\circ}} = \frac{1}{4}.$ Assim, o lado terminal estará a um quarto de volta ao redor do círculo, partindo do eixo *x* positivo no sentido anti-horário. Para desenhar um ângulo de 360°, calculamos que $\frac{360{^\circ}}{360{^\circ}} = 1.$ Assim, o lado terminal dará 1 volta completa ao redor do círculo, partindo do eixo *x* positivo no sentido anti-horário. Nesse caso, o lado inicial e o lado terminal coincidem. Veja a Figura 6.
 
-*Figure 6*
+*Figura 6*
 
-Since we define an angle in standard position by its initial side, we have a special type of angle whose terminal side lies on an axis, a **quadrantal angle**. This type of angle can have a measure of 0°, 90°, 180°, 270° or 360°. See Figure 7.
+Como definimos um ângulo na posição padrão por seu lado inicial, temos um tipo especial de ângulo cujo lado terminal está sobre um eixo, o **ângulo quadrantal**. Esse tipo de ângulo pode ter medida de 0°, 90°, 180°, 270° ou 360°. Veja a Figura 7.
 
-*Figure 7 Quadrantal angles are angles in standard position whose terminal side lies along an axis. Examples are shown.*
+*Figura 7 Ângulos quadrantais são ângulos na posição padrão cujo lado terminal está sobre um eixo. Exemplos são mostrados.*
 
-### Quadrantal Angles
+### Ângulos quadrantais
 
-Quadrantal angles are angles in standard position whose terminal side lies on an axis, including 0°, 90°, 180°, 270°, or 360°.
+Ângulos quadrantais são ângulos na posição padrão cujo lado terminal está sobre um eixo, incluindo 0°, 90°, 180°, 270° ou 360°.
 
-### How To
+### Como fazer
 
-**Given an angle measure in degrees, draw the angle in standard position.**
+**Dada uma medida de ângulo em graus, desenhe o ângulo na posição padrão.**
 
-1.  Express the angle measure as a fraction of 360°.
-2.  Reduce the fraction to simplest form.
-3.  Draw an angle that contains that same fraction of the circle, beginning on the positive *x*-axis and moving counterclockwise for positive angles and clockwise for negative angles.
+1.  Expresse a medida do ângulo como uma fração de 360°.
+2.  Reduza a fração à forma irredutível.
+3.  Desenhe um ângulo que contenha essa mesma fração do círculo, começando no eixo *x* positivo e girando no sentido anti-horário para ângulos positivos e no sentido horário para ângulos negativos.
 
-### Example 1
+### Exemplo 1
 
-#### Drawing an Angle in Standard Position Measured in Degrees
+#### Desenhar um ângulo na posição padrão medido em graus
 
-1.  (a) Sketch an angle of 30° in standard position.
-2.  (b) Sketch an angle of −135° in standard position.
+1.  (a) Esboce um ângulo de 30° na posição padrão.
+2.  (b) Esboce um ângulo de −135° na posição padrão.
 
-#### Solution
+#### Solução
 
-1.  (a) Divide the angle measure by 360°.
+1.  (a) Divida a medida do ângulo por 360°.
     ``` math
     \frac{30{^\circ}}{360{^\circ}} = \frac{1}{12}
     ```
 
-    To rewrite the fraction in a more familiar fraction, we can recognize that
+    Para reescrever a fração em uma fração mais familiar, podemos reconhecer que
 
     ``` math
     \frac{1}{12} = \frac{1}{3}\left( \frac{1}{4} \right)
     ```
 
-    One-twelfth equals one-third of a quarter, so by dividing a quarter rotation into thirds, we can sketch a line at 30° as in Figure 8.
+    Um doze avos é igual a um terço de um quarto, então, dividindo uma volta de um quarto em terços, podemos esboçar uma linha a 30°, como na Figura 8.
 
-    *Figure 8*
+    *Figura 8*
 
-2.  (b) Divide the angle measure by 360°.
+2.  (b) Divida a medida do ângulo por 360°.
     ``` math
     \frac{- 135{^\circ}}{360{^\circ}} = - \frac{3}{8}
     ```
 
-    In this case, we can recognize that
+    Nesse caso, podemos reconhecer que
 
     ``` math
     - \frac{3}{8} = - \frac{3}{2}\left( \frac{1}{4} \right)
     ```
 
-    Negative three-eighths is one and one-half times a quarter, so we place a line by moving clockwise one full quarter and one-half of another quarter, as in Figure 9.
+    Menos três oitavos é uma vez e meia um quarto, então posicionamos uma linha girando no sentido horário uma volta completa de um quarto e mais metade de outro quarto, como na Figura 9.
 
-    *Figure 9*
+    *Figura 9*
 
-### Try It \#1
+### Tente você \#1
 
-Show an angle of 240° on a circle in standard position.
+Mostre um ângulo de 240° em um círculo na posição padrão.
 
-### Converting Between Degrees and Radians
+### Converter entre graus e radianos
 
-Dividing a circle into 360 parts is an arbitrary choice, although it creates the familiar degree measurement. We may choose other ways to divide a circle. To find another unit, think of the process of drawing a circle. Imagine that you stop before the circle is completed. The portion that you drew is referred to as an arc. An arc may be a portion of a full circle, a full circle, or more than a full circle, represented by more than one full rotation. The length of the arc around an entire circle is called the circumference of that circle.
+Dividir um círculo em 360 partes é uma escolha arbitrária, embora crie a medida em graus familiar. Podemos escolher outras maneiras de dividir um círculo. Para encontrar outra unidade, pense no processo de desenhar um círculo. Imagine que você pare antes de completar o círculo. A parte que você desenhou é chamada de arco. Um arco pode ser uma parte de um círculo completo, um círculo completo ou mais de um círculo completo, representado por mais de uma volta completa. O comprimento do arco ao redor de um círculo inteiro é chamado de comprimento da circunferência desse círculo.
 
-The circumference of a circle is $C = 2\pi r.$ If we divide both sides of this equation by $r,$ we create the ratio of the circumference to the radius, which is always $2\pi$ regardless of the length of the radius. So the circumference of any circle is $2\pi \approx 6.28$ times the length of the radius. That means that if we took a string as long as the radius and used it to measure consecutive lengths around the circumference, there would be room for six full string-lengths and a little more than a quarter of a seventh, as shown in Figure 10.
+O comprimento da circunferência de um círculo é $C = 2\pi r.$ Se dividirmos ambos os lados dessa equação por $r,$ criamos a razão entre o comprimento da circunferência e o raio, que é sempre $2\pi$, independentemente do comprimento do raio. Assim, o comprimento da circunferência de qualquer círculo é $2\pi \approx 6,28$ vezes o comprimento do raio. Isso significa que, se pegássemos um barbante do comprimento do raio e o usássemos para medir comprimentos consecutivos ao longo da circunferência, haveria espaço para seis comprimentos completos do barbante e um pouco mais de um quarto de um sétimo, como mostrado na Figura 10.
 
-*Figure 10*
+*Figura 10*
 
-This brings us to our new angle measure. One radian is the measure of a central angle of a circle that intercepts an arc equal in length to the radius of that circle. A central angle is an angle formed at the center of a circle by two radii. Because the total circumference equals $2\pi$ times the radius, a full circular rotation is $2\pi$ radians. So
+Isso nos leva à nossa nova medida de ângulo. Um radiano é a medida de um ângulo central de um círculo que intercepta um arco de comprimento igual ao raio desse círculo. Um ângulo central é um ângulo formado no centro de um círculo por dois raios. Como o comprimento total da circunferência é igual a $2\pi$ vezes o raio, uma volta circular completa é $2\pi$ radianos. Assim,
 
 $$
 \begin{array}{l}
 \begin{array}{l}
  \\
-{2\pi\text{~radians} = 360^{\circ}}
+{2\pi\text{~radianos} = 360^{\circ}}
 \end{array} \\
-{\pi\text{~radians} = \frac{360^{\circ}}{2} = 180^{\circ}} \\
-{ 1\text{~radian} = \frac{180^{\circ}}{\pi} \approx 57.3^{\circ}}
+{\pi\text{~radianos} = \frac{360^{\circ}}{2} = 180^{\circ}} \\
+{ 1\text{~radiano} = \frac{180^{\circ}}{\pi} \approx 57,3^{\circ}}
 \end{array}
 $$
 
-See Figure 11. Note that when an angle is described without a specific unit, it refers to radian measure. For example, an angle measure of 3 indicates 3 radians. In fact, radian measure is dimensionless, since it is the quotient of a length (circumference) divided by a length (radius) and the length units cancel out.
+Veja a Figura 11. Observe que, quando um ângulo é descrito sem uma unidade específica, ele se refere à medida em radianos. Por exemplo, uma medida de ângulo de 3 indica 3 radianos. De fato, a medida em radianos é adimensional, pois é o quociente de um comprimento (circunferência) dividido por um comprimento (raio), e as unidades de comprimento se cancelam.
 
-*Figure 11 The angle $t$ sweeps out a measure of one radian. Note that the length of the intercepted arc is the same as the length of the radius of the circle.*
+*Figura 11 O ângulo $t$ varre uma medida de um radiano. Observe que o comprimento do arco interceptado é o mesmo que o comprimento do raio do círculo.*
 
-#### Relating Arc Lengths to Radius
+#### Relacionar comprimentos de arco com o raio
 
-An arc length $s$ is the length of the curve along the arc. Just as the full circumference of a circle always has a constant ratio to the radius, the arc length produced by any given angle also has a constant relation to the radius, regardless of the length of the radius.
+Um comprimento de arco $s$ é o comprimento da curva ao longo do arco. Assim como o comprimento total da circunferência de um círculo sempre tem uma razão constante com o raio, o comprimento de arco produzido por qualquer ângulo dado também tem uma relação constante com o raio, independentemente do comprimento do raio.
 
-This ratio, called the radian measure, is the same regardless of the radius of the circle, it depends only on the angle. This property allows us to define a measure of any angle as the ratio of the arc length $s$ to the radius $r.$ See Figure 12.
+Essa razão, chamada de medida em radianos, é a mesma independentemente do raio do círculo; ela depende apenas do ângulo. Essa propriedade nos permite definir a medida de qualquer ângulo como a razão entre o comprimento do arco $s$ e o raio $r.$ Veja a Figura 12.
 
 $$
 \begin{array}{l}
@@ -148,76 +148,76 @@ $$
 \end{array}
 $$
 
-If $s = r,$ then $\theta = \frac{r}{r} = \text{~1~radian}\text{.}$
+Se $s = r,$ então $\theta = \frac{r}{r} = \text{~1~radiano}\text{.}$
 
-*Figure 12 (a) In an angle of 1 radian, the arc length $s$ equals the radius $r.$ (b) An angle of 2 radians has an arc length $s = 2r.$ (c) A full revolution is $2\pi$ or about 6.28 radians.*
+*Figura 12 (a) Em um ângulo de 1 radiano, o comprimento do arco $s$ é igual ao raio $r.$ (b) Um ângulo de 2 radianos tem comprimento de arco $s = 2r.$ (c) Uma volta completa é $2\pi$ ou cerca de 6,28 radianos.*
 
-To elaborate on this idea, consider two circles, one with radius 2 and the other with radius 3. Recall the circumference of a circle is $C = 2\pi r,$ where $r$ is the radius. The smaller circle then has circumference $2\pi(2) = 4\pi$ and the larger has circumference $2\pi(3) = 6\pi.$ Now we draw a 45° angle on the two circles, as in Figure 13.
+Para elaborar essa ideia, considere dois círculos, um com raio 2 e o outro com raio 3. Lembre-se de que o comprimento da circunferência de um círculo é $C = 2\pi r,$ em que $r$ é o raio. O círculo menor tem, então, comprimento de circunferência $2\pi(2) = 4\pi$, e o maior tem comprimento de circunferência $2\pi(3) = 6\pi.$ Agora desenhamos um ângulo de 45° nos dois círculos, como na Figura 13.
 
-*Figure 13 A 45° angle contains one-eighth of the circumference of a circle, regardless of the radius.*
+*Figura 13 Um ângulo de 45° contém um oitavo do comprimento da circunferência de um círculo, independentemente do raio.*
 
-Notice what happens if we find the ratio of the arc length divided by the radius of the circle.
+Observe o que acontece se encontrarmos a razão entre o comprimento do arco e o raio do círculo.
 
 $$
 \begin{matrix}
-{\text{Smaller~circle:~}\frac{\frac{1}{2}\pi}{2} = \frac{1}{4}\pi} \\
-{\text{~~Larger~circle:~}\frac{\frac{3}{4}\pi}{3} = \frac{1}{4}\pi}
+{\text{Círculo menor:~}\frac{\frac{1}{2}\pi}{2} = \frac{1}{4}\pi} \\
+{\text{~~Círculo maior:~}\frac{\frac{3}{4}\pi}{3} = \frac{1}{4}\pi}
 \end{matrix}
 $$
 
-Since both ratios are $\frac{1}{4}\pi,$ the angle measures of both circles are the same, even though the arc length and radius differ.
+Como ambas as razões são $\frac{1}{4}\pi,$ as medidas dos ângulos dos dois círculos são as mesmas, embora o comprimento do arco e o raio sejam diferentes.
 
-### Radians
+### Radianos
 
-One radian is the measure of the central angle of a circle such that the length of the arc between the initial side and the terminal side is equal to the radius of the circle. A full revolution (360°) equals $2\pi$ radians. A half revolution (180°) is equivalent to $\pi$ radians.
+Um radiano é a medida do ângulo central de um círculo tal que o comprimento do arco entre o lado inicial e o lado terminal é igual ao raio do círculo. Uma volta completa (360°) equivale a $2\pi$ radianos. Meia volta (180°) equivale a $\pi$ radianos.
 
-The radian measure of an angle is the ratio of the length of the arc subtended by the angle to the radius of the circle. In other words, if $s$ is the length of an arc of a circle, and $r$ is the radius of the circle, then the central angle containing that arc measures $\frac{s}{r}$ radians. In a circle of radius 1, the radian measure corresponds to the length of the arc.
+A medida em radianos de um ângulo é a razão entre o comprimento do arco subtendido pelo ângulo e o raio do círculo. Em outras palavras, se $s$ é o comprimento de um arco de um círculo e $r$ é o raio do círculo, então o ângulo central que contém esse arco mede $\frac{s}{r}$ radianos. Em um círculo de raio 1, a medida em radianos corresponde ao comprimento do arco.
 
-### Q&A
+### Pergunta e resposta
 
-**A measure of 1 radian looks to be about 60°. Is that correct?**
+**Uma medida de 1 radiano parece ser cerca de 60°. Isso está correto?**
 
-*Yes. It is approximately 57.3°. Because $2\pi$ radians equals 360°, 1 radian equals $\frac{360{^\circ}}{2\pi} \approx 57.3{^\circ}.$*
+*Sim. É aproximadamente 57,3°. Como $2\pi$ radianos equivalem a 360°, 1 radiano equivale a $\frac{360{^\circ}}{2\pi} \approx 57,3{^\circ}.$*
 
-#### Using Radians
+#### Usar radianos
 
-Because radian measure is the ratio of two lengths, it is a unitless measure. For example, in Figure 12, suppose the radius were 2 inches and the distance along the arc were also 2 inches. When we calculate the radian measure of the angle, the “inches” cancel, and we have a result without units. Therefore, it is not necessary to write the label “radians” after a radian measure, and if we see an angle that is not labeled with “degrees” or the degree symbol, we can assume that it is a radian measure.
+Como a medida em radianos é a razão entre dois comprimentos, ela é uma medida adimensional. Por exemplo, na Figura 12, suponha que o raio fosse 2 cm e a distância ao longo do arco também fosse 2 cm. Quando calculamos a medida em radianos do ângulo, os “centímetros” se cancelam, e temos um resultado sem unidades. Portanto, não é necessário escrever o rótulo “radianos” após uma medida em radianos, e, se virmos um ângulo que não está rotulado com “graus” ou com o símbolo de grau, podemos supor que se trata de uma medida em radianos.
 
-Considering the most basic case, the unit circle (a circle with radius 1), we know that 1 rotation equals 360 degrees, 360°. We can also track one rotation around a circle by finding the circumference, $C = 2\pi r,$ and for the unit circle $ C = 2\pi.$ These two different ways to rotate around a circle give us a way to convert from degrees to radians.
+Considerando o caso mais básico, o círculo trigonométrico (um círculo com raio 1), sabemos que 1 volta equivale a 360 graus, 360°. Também podemos acompanhar uma volta ao redor de um círculo encontrando o comprimento da circunferência, $C = 2\pi r,$ e, para o círculo trigonométrico, $ C = 2\pi.$ Essas duas maneiras diferentes de girar ao redor de um círculo nos dão um modo de converter de graus para radianos.
 
 $$
 \begin{array}{lll}
-{1\text{~rotation~} = 360{^\circ}} & {= 2\pi} & \text{radians} \\
-{\frac{1}{2}\text{~rotation} = 180{^\circ}} & {= \pi} & \text{radians} \\
-{\frac{1}{4}\text{~rotation} = 90{^\circ}} & {= \frac{\pi}{2}} & \text{radians}
+{1\text{~volta~} = 360{^\circ}} & {= 2\pi} & \text{radianos} \\
+{\frac{1}{2}\text{~volta} = 180{^\circ}} & {= \pi} & \text{radianos} \\
+{\frac{1}{4}\text{~volta} = 90{^\circ}} & {= \frac{\pi}{2}} & \text{radianos}
 \end{array}
 $$
 
-#### Identifying Special Angles Measured in Radians
+#### Identificar arcos notáveis medidos em radianos
 
-In addition to knowing the measurements in degrees and radians of a quarter revolution, a half revolution, and a full revolution, there are other frequently encountered angles in one revolution of a circle with which we should be familiar. It is common to encounter multiples of 30, 45, 60, and 90 degrees. These values are shown in Figure 14. Memorizing these angles will be very useful as we study the properties associated with angles.
+Além de conhecer as medidas em graus e radianos de um quarto de volta, meia volta e uma volta completa, há outros ângulos frequentemente encontrados em uma volta de um círculo com os quais devemos estar familiarizados. É comum encontrar múltiplos de 30, 45, 60 e 90 graus. Esses valores são mostrados na Figura 14. Memorizar esses ângulos será muito útil ao estudarmos as propriedades associadas aos ângulos.
 
-*Figure 14 Commonly encountered angles measured in degrees*
+*Figura 14 Ângulos comumente encontrados medidos em graus*
 
-Now, we can list the corresponding radian values for the common measures of a circle corresponding to those listed in Figure 14, which are shown in Figure 15. Be sure you can verify each of these measures.
+Agora, podemos listar os valores correspondentes em radianos para as medidas comuns de um círculo correspondentes às listadas na Figura 14, que são mostradas na Figura 15. Certifique-se de que consegue verificar cada uma dessas medidas.
 
-*Figure 15 Commonly encountered angles measured in radians*
+*Figura 15 Ângulos comumente encontrados medidos em radianos*
 
-### Example 2
+### Exemplo 2
 
-#### Finding a Radian Measure
+#### Encontrar uma medida em radianos
 
-Find the radian measure of one-third of a full rotation.
+Encontre a medida em radianos de um terço de uma volta completa.
 
-#### Solution
+#### Solução
 
-For any circle, the arc length along such a rotation would be one-third of the circumference. We know that
+Para qualquer círculo, o comprimento do arco ao longo de tal rotação seria um terço do comprimento da circunferência. Sabemos que
 
 $$
-1\text{~rotation} = 2\pi r
+1\text{~volta} = 2\pi r
 $$
 
-So,
+Então,
 
 $$
 \begin{array}{l}
@@ -229,13 +229,13 @@ $$
 \end{array}
 $$
 
-The radian measure would be the arc length divided by the radius.
+A medida em radianos seria o comprimento do arco dividido pelo raio.
 
 $$
 \begin{array}{l}
 \begin{array}{l}
 \begin{array}{l}
-\text{radian~measure} \\
+\text{medida~em~radianos} \\
 { = \frac{\frac{2\pi r}{3}}{r}} \\
 { = \frac{2\pi r}{3r}}
 \end{array} \\
@@ -246,46 +246,46 @@ $$
 \end{array}
 $$
 
-### Try It \#2
+### Tente você \#2
 
-Find the radian measure of three-fourths of a full rotation.
+Encontre a medida em radianos de três quartos de uma volta completa.
 
-#### Converting between Radians and Degrees
+#### Converter entre radianos e graus
 
-Because degrees and radians both measure angles, we need to be able to convert between them. We can easily do so using a proportion.
-
-$$
-\frac{\theta}{180} = \frac{\theta^{R}}{\pi}
-$$
-
-This proportion shows that the measure of angle $\theta$ in degrees divided by 180 equals the measure of angle $\theta$ in radians divided by $\pi\text{.\,}$ Or, phrased another way, degrees is to 180 as radians is to $\pi.$
-
-$$
-\frac{\text{Degrees}}{180} = \frac{\text{Radians}}{\pi}
-$$
-
-### Converting between Radians and Degrees
-
-To convert between degrees and radians, use the proportion
+Como graus e radianos medem ângulos, precisamos ser capazes de converter entre eles. Podemos fazer isso facilmente usando uma proporção.
 
 $$
 \frac{\theta}{180} = \frac{\theta^{R}}{\pi}
 $$
 
-### Example 3
+Essa proporção mostra que a medida do ângulo $\theta$ em graus dividida por 180 é igual à medida do ângulo $\theta$ em radianos dividida por $\pi\text{.\,}$ Ou, dito de outra forma, graus está para 180 assim como radianos está para $\pi.$
 
-#### Converting Radians to Degrees
+$$
+\frac{\text{Graus}}{180} = \frac{\text{Radianos}}{\pi}
+$$
 
-Convert each radian measure to degrees.
+### Converter entre radianos e graus
+
+Para converter entre graus e radianos, use a proporção
+
+$$
+\frac{\theta}{180} = \frac{\theta^{R}}{\pi}
+$$
+
+### Exemplo 3
+
+#### Converter radianos em graus
+
+Converta cada medida em radianos para graus.
 
 1.  (a) $\frac{\pi}{6}$
 2.  (b) 3
 
-#### Solution
+#### Solução
 
-Because we are given radians and we want degrees, we should set up a proportion and solve it.
+Como recebemos radianos e queremos graus, devemos montar uma proporção e resolvê-la.
 
-1.  (a) We use the proportion, substituting the given information.
+1.  (a) Usamos a proporção, substituindo as informações dadas.
     ``` math
     \begin{array}{l}
     \begin{array}{l}
@@ -297,7 +297,7 @@ Because we are given radians and we want degrees, we should set up a proportion 
     {\text{~~~~~}\theta = 30^{\circ}}
     \end{array}
     ```
-2.  (b) We use the proportion, substituting the given information.
+2.  (b) Usamos a proporção, substituindo as informações dadas.
     ``` math
     \begin{array}{l}
     \begin{array}{l}
@@ -310,19 +310,19 @@ Because we are given radians and we want degrees, we should set up a proportion 
     \end{array}
     ```
 
-### Try It \#3
+### Tente você \#3
 
-Convert $- \frac{3\pi}{4}$ radians to degrees.
+Converta $- \frac{3\pi}{4}$ radianos para graus.
 
-### Example 4
+### Exemplo 4
 
-#### Converting Degrees to Radians
+#### Converter graus em radianos
 
-Convert 15 degrees to radians.
+Converta 15 graus para radianos.
 
-#### Solution
+#### Solução
 
-In this example, we start with degrees and want radians, so we again set up a proportion and solve it, but we substitute the given information into a different part of the proportion.
+Neste exemplo, começamos com graus e queremos radianos, então novamente montamos uma proporção e a resolvemos, mas substituímos as informações dadas em uma parte diferente da proporção.
 
 $$
 \begin{matrix}
@@ -336,113 +336,113 @@ $$
 \end{matrix}
 $$
 
-#### Analysis
+#### Análise
 
-Another way to think about this problem is by remembering that $30^{\circ} = \frac{\pi}{6}.$ Because $15^{\circ} = \frac{1}{2}\left( 30^{\circ} \right),$ we can find that $\frac{1}{2}\left( \frac{\pi}{6} \right)$ is $\frac{\pi}{12}.$
+Outra maneira de pensar nesse problema é lembrar que $30^{\circ} = \frac{\pi}{6}.$ Como $15^{\circ} = \frac{1}{2}\left( 30^{\circ} \right),$ podemos encontrar que $\frac{1}{2}\left( \frac{\pi}{6} \right)$ é $\frac{\pi}{12}.$
 
-### Try It \#4
+### Tente você \#4
 
-Convert 126° to radians.
+Converta 126° para radianos.
 
-### Finding Coterminal Angles
+### Encontrar arcos côngruos
 
-Converting between degrees and radians can make working with angles easier in some applications. For other applications, we may need another type of conversion. Negative angles and angles greater than a full revolution are more awkward to work with than those in the range of 0° to 360°, or 0 to $2\pi.$ It would be convenient to replace those out-of-range angles with a corresponding angle within the range of a single revolution.
+Converter entre graus e radianos pode facilitar o trabalho com ângulos em algumas aplicações. Para outras aplicações, podemos precisar de outro tipo de conversão. Ângulos negativos e ângulos maiores que uma volta completa são mais difíceis de trabalhar do que aqueles no intervalo de 0° a 360°, ou de 0 a $2\pi.$ Seria conveniente substituir esses ângulos fora do intervalo por um ângulo correspondente dentro do intervalo de uma única volta.
 
-It is possible for more than one angle to have the same terminal side. Look at Figure 16. The angle of 140° is a positive angle, measured counterclockwise. The angle of –220° is a negative angle, measured clockwise. But both angles have the same terminal side. If two angles in standard position have the same terminal side, they are coterminal angles. Every angle greater than 360° or less than 0° is coterminal with an angle between 0° and 360°, and it is often more convenient to find the coterminal angle within the range of 0° to 360° than to work with an angle that is outside that range.
+É possível que mais de um ângulo tenha o mesmo lado terminal. Observe a Figura 16. O ângulo de 140° é um ângulo positivo, medido no sentido anti-horário. O ângulo de –220° é um ângulo negativo, medido no sentido horário. Mas ambos os ângulos têm o mesmo lado terminal. Se dois ângulos na posição padrão têm o mesmo lado terminal, eles são arcos côngruos. Todo ângulo maior que 360° ou menor que 0° é côngruo a um ângulo entre 0° e 360°, e muitas vezes é mais conveniente encontrar o arco côngruo dentro do intervalo de 0° a 360° do que trabalhar com um ângulo fora desse intervalo.
 
-*Figure 16 An angle of 140° and an angle of –220° are coterminal angles.*
+*Figura 16 Um ângulo de 140° e um ângulo de –220° são arcos côngruos.*
 
-Any angle has infinitely many coterminal angles because each time we add 360° to that angle or subtract 360° from it, the resulting value has a terminal side in the same location. For example, 100° and 460° are coterminal for this reason, as is −260°. Recognizing that any angle has infinitely many coterminal angles explains the repetitive shape in the graphs of trigonometric functions.
+Qualquer ângulo tem infinitos arcos côngruos, porque cada vez que adicionamos 360° a esse ângulo ou subtraímos 360° dele, o valor resultante tem o lado terminal na mesma posição. Por exemplo, 100° e 460° são côngruos por esse motivo, assim como −260°. Reconhecer que qualquer ângulo tem infinitos arcos côngruos explica a forma repetitiva nos gráficos das funções trigonométricas.
 
-An angle’s reference angle is the measure of the smallest, positive, acute angle $t'$ formed by the terminal side of the angle $t$ and the horizontal axis. Thus positive reference angles have terminal sides that lie in the first quadrant and can be used as models for angles in other quadrants. See Figure 17 for examples of reference angles for angles in different quadrants.
+O ângulo de referência de um ângulo é a medida do menor ângulo agudo positivo $t'$ formado pelo lado terminal do ângulo $t$ e o eixo horizontal. Assim, ângulos de referência positivos têm lados terminais que ficam no primeiro quadrante e podem ser usados como modelos para ângulos em outros quadrantes. Veja a Figura 17 para exemplos de ângulos de referência para ângulos em diferentes quadrantes.
 
-*Figure 17*
+*Figura 17*
 
-### Coterminal and Reference Angles
+### Arcos côngruos e ângulos de referência
 
-Coterminal angles are two angles in standard position that have the same terminal side.
+Arcos côngruos são dois ângulos na posição padrão que têm o mesmo lado terminal.
 
-An angle’s reference angle is the size of the smallest acute angle, $t',$ formed by the terminal side of the angle $t$ and the horizontal axis.
+O ângulo de referência de um ângulo é o tamanho do menor ângulo agudo, $t',$ formado pelo lado terminal do ângulo $t$ e o eixo horizontal.
 
-### How To
+### Como fazer
 
-**Given an angle greater than 360°, find a coterminal angle between 0° and 360°.**
+**Dado um ângulo maior que 360°, encontre um arco côngruo entre 0° e 360°.**
 
-1.  Subtract 360° from the given angle.
-2.  If the result is still greater than 360°, subtract 360° again till the result is between 0° and 360°.
-3.  The resulting angle is coterminal with the original angle.
+1.  Subtraia 360° do ângulo dado.
+2.  Se o resultado ainda for maior que 360°, subtraia 360° novamente até que o resultado esteja entre 0° e 360°.
+3.  O ângulo resultante é côngruo ao ângulo original.
 
-### Example 5
+### Exemplo 5
 
-#### Finding an Angle Coterminal with an Angle of Measure Greater Than 360°
+#### Encontrar um arco côngruo a um ângulo de medida maior que 360°
 
-Find the least positive angle $\theta$ that is coterminal with an angle measuring 800°, where $0{^\circ} \leq \theta < 360{^\circ}.$
+Encontre o menor ângulo positivo $\theta$ que é côngruo a um ângulo de medida 800°, em que $0{^\circ} \leq \theta < 360{^\circ}.$
 
-#### Solution
+#### Solução
 
-An angle with measure 800° is coterminal with an angle with measure 800 − 360 = 440°, but 440° is still greater than 360°, so we subtract 360° again to find another coterminal angle: 440 − 360 = 80°.
+Um ângulo de medida 800° é côngruo a um ângulo de medida 800 − 360 = 440°, mas 440° ainda é maior que 360°, então subtraímos 360° novamente para encontrar outro arco côngruo: 440 − 360 = 80°.
 
-The angle $\theta = 80{^\circ}$ is coterminal with 800°. To put it another way, 800° equals 80° plus two full rotations, as shown in Figure 18.
+O ângulo $\theta = 80{^\circ}$ é côngruo a 800°. Dito de outra forma, 800° é igual a 80° mais duas voltas completas, como mostrado na Figura 18.
 
-*Figure 18*
+*Figura 18*
 
-### Try It \#5
+### Tente você \#5
 
-Find an angle $\alpha$ that is coterminal with an angle measuring 870°, where $0{^\circ} \leq \alpha < 360{^\circ}.$
+Encontre um ângulo $\alpha$ que seja côngruo a um ângulo de medida 870°, em que $0{^\circ} \leq \alpha < 360{^\circ}.$
 
-### How To
+### Como fazer
 
-**Given an angle with measure less than 0°, find a coterminal angle having a measure between 0° and 360°.**
+**Dado um ângulo de medida menor que 0°, encontre um arco côngruo com medida entre 0° e 360°.**
 
-1.  Add 360° to the given angle.
-2.  If the result is still less than 0°, add 360° again until the result is between 0° and 360°.
-3.  The resulting angle is coterminal with the original angle.
+1.  Adicione 360° ao ângulo dado.
+2.  Se o resultado ainda for menor que 0°, adicione 360° novamente até que o resultado esteja entre 0° e 360°.
+3.  O ângulo resultante é côngruo ao ângulo original.
 
-### Example 6
+### Exemplo 6
 
-#### Finding an Angle Coterminal with an Angle Measuring Less Than 0°
+#### Encontrar um arco côngruo a um ângulo de medida menor que 0°
 
-Show the angle with measure −45° on a circle and find a positive coterminal angle $\alpha$ such that 0° ≤ *α* \< 360°.
+Mostre o ângulo de medida −45° em um círculo e encontre um arco côngruo positivo $\alpha$ tal que 0° ≤ *α* \< 360°.
 
-#### Solution
+#### Solução
 
-Since 45° is half of 90°, we can start at the positive horizontal axis and measure clockwise half of a 90° angle.
+Como 45° é metade de 90°, podemos começar no eixo horizontal positivo e medir, no sentido horário, metade de um ângulo de 90°.
 
-Because we can find coterminal angles by adding or subtracting a full rotation of 360°, we can find a positive coterminal angle here by adding 360°:
+Como podemos encontrar arcos côngruos adicionando ou subtraindo uma volta completa de 360°, podemos encontrar um arco côngruo positivo aqui adicionando 360°:
 
 $$
 - 45{^\circ} + 360{^\circ} = 315{^\circ}
 $$
 
-We can then show the angle on a circle, as in Figure 19.
+Podemos então mostrar o ângulo em um círculo, como na Figura 19.
 
-*Figure 19*
+*Figura 19*
 
-### Try It \#6
+### Tente você \#6
 
-Find an angle $\beta$ that is coterminal with an angle measuring −300° such that $0{^\circ} \leq \beta < 360{^\circ}.$
+Encontre um ângulo $\beta$ que seja côngruo a um ângulo de medida −300° tal que $0{^\circ} \leq \beta < 360{^\circ}.$
 
-#### Finding Coterminal Angles Measured in Radians
+#### Encontrar arcos côngruos medidos em radianos
 
-We can find coterminal angles measured in radians in much the same way as we have found them using degrees. In both cases, we find coterminal angles by adding or subtracting one or more full rotations.
+Podemos encontrar arcos côngruos medidos em radianos praticamente da mesma forma como os encontramos usando graus. Em ambos os casos, encontramos arcos côngruos adicionando ou subtraindo uma ou mais voltas completas.
 
-### How To
+### Como fazer
 
-**Given an angle greater than** $2\pi,$ **find a coterminal angle between 0 and** $2\pi.$
+**Dado um ângulo maior que** $2\pi,$ **encontre um arco côngruo entre 0 e** $2\pi.$
 
-1.  Subtract $2\pi$ from the given angle.
-2.  If the result is still greater than $2\pi,$ subtract $2\pi$ again until the result is between 0 and $2\pi.$
-3.  The resulting angle is coterminal with the original angle.
+1.  Subtraia $2\pi$ do ângulo dado.
+2.  Se o resultado ainda for maior que $2\pi,$ subtraia $2\pi$ novamente até que o resultado esteja entre 0 e $2\pi.$
+3.  O ângulo resultante é côngruo ao ângulo original.
 
-### Example 7
+### Exemplo 7
 
-#### Finding Coterminal Angles Using Radians
+#### Encontrar arcos côngruos usando radianos
 
-Find an angle $\beta$ that is coterminal with $\frac{19\pi}{4},$ where $0 \leq \beta < 2\pi.$
+Encontre um ângulo $\beta$ que seja côngruo a $\frac{19\pi}{4},$ em que $0 \leq \beta < 2\pi.$
 
-#### Solution
+#### Solução
 
-When working in degrees, we found coterminal angles by adding or subtracting 360 degrees, a full rotation. Likewise, in radians, we can find coterminal angles by adding or subtracting full rotations of $ 2\pi$ radians:
+Ao trabalhar em graus, encontramos arcos côngruos adicionando ou subtraindo 360 graus, uma volta completa. Da mesma forma, em radianos, podemos encontrar arcos côngruos adicionando ou subtraindo voltas completas de $ 2\pi$ radianos:
 
 $$
 \begin{array}{l}
@@ -451,7 +451,7 @@ $$
 \end{array}
 $$
 
-The angle $\frac{11\pi}{4}$ is coterminal, but not less than $2\pi,$ so we subtract another rotation:
+O ângulo $\frac{11\pi}{4}$ é côngruo, mas não é menor que $2\pi,$ então subtraímos outra volta:
 
 $$
 \begin{array}{l}
@@ -460,156 +460,156 @@ $$
 \end{array}
 $$
 
-The angle $\frac{3\pi}{4}$ is coterminal with $\frac{19\pi}{4},$ as shown in Figure 20.
+O ângulo $\frac{3\pi}{4}$ é côngruo a $\frac{19\pi}{4},$ como mostrado na Figura 20.
 
-*Figure 20*
+*Figura 20*
 
-### Try It \#7
+### Tente você \#7
 
-Find an angle of measure $\theta$ that is coterminal with an angle of measure $- \frac{17\pi}{6}$ where $0 \leq \theta < 2\pi.$
+Encontre um ângulo de medida $\theta$ que seja côngruo a um ângulo de medida $- \frac{17\pi}{6}$ em que $0 \leq \theta < 2\pi.$
 
-### Determining the Length of an Arc
+### Determinar o comprimento de um arco
 
-Recall that the radian measure $\theta$ of an angle was defined as the ratio of the arc length $s$ of a circular arc to the radius $r$ of the circle, $\theta = \frac{s}{r}.$ From this relationship, we can find arc length along a circle, given an angle.
+Lembre-se de que a medida em radianos $\theta$ de um ângulo foi definida como a razão entre o comprimento do arco $s$ de um arco de circunferência e o raio $r$ do círculo, $\theta = \frac{s}{r}.$ A partir dessa relação, podemos encontrar o comprimento de arco ao longo de um círculo, dado um ângulo.
 
-### Arc Length on a Circle
+### Comprimento de arco em um círculo
 
-In a circle of radius *r*, the length of an arc $s$ subtended by an angle with measure $\theta$ in radians, shown in Figure 21, is
+Em um círculo de raio *r*, o comprimento de um arco $s$ subtendido por um ângulo de medida $\theta$ em radianos, mostrado na Figura 21, é
 
 $$
 s = r\theta
 $$
 
-*Figure 21*
+*Figura 21*
 
-### How To
+### Como fazer
 
-**Given a circle of radius** $r,$ **calculate the length** $s$ **of the arc subtended by a given angle of measure** $\theta.$
+**Dado um círculo de raio** $r,$ **calcule o comprimento** $s$ **do arco subtendido por um ângulo dado de medida** $\theta.$
 
-1.  If necessary, convert $\theta$ to radians.
-2.  Multiply the radius $r$ by the radian measure of $\theta:s = r\theta.$
+1.  Se necessário, converta $\theta$ para radianos.
+2.  Multiplique o raio $r$ pela medida em radianos de $\theta:s = r\theta.$
 
-### Example 8
+### Exemplo 8
 
-#### Finding the Length of an Arc
+#### Encontrar o comprimento de um arco
 
-Assume the orbit of Mercury around the sun is a perfect circle. Mercury is approximately 36 million miles from the sun.
+Suponha que a órbita de Mercúrio ao redor do Sol seja um círculo perfeito. Mercúrio está a aproximadamente 58 milhões de quilômetros do Sol.
 
-1.  (a) In one Earth day, Mercury completes 0.0114 of its total revolution. How many miles does it travel in one day?
-2.  (b) Use your answer from part (a) to determine the radian measure for Mercury’s movement in one Earth day.
+1.  (a) Em um dia terrestre, Mercúrio completa 0,0114 de sua revolução total. Quantos quilômetros ele percorre em um dia?
+2.  (b) Use sua resposta da parte (a) para determinar a medida em radianos do movimento de Mercúrio em um dia terrestre.
 
-#### Solution
+#### Solução
 
-1.  (a)Let’s begin by finding the circumference of Mercury’s orbit.
+1.  (a)Vamos começar encontrando o comprimento da circunferência da órbita de Mercúrio.
     ``` math
     \begin{array}{l}
     {C = 2\pi r} \\
-    { = 2\pi(36\text{~million~miles})} \\
-    { \approx 226\text{~million~miles}}
+    { = 2\pi(58\text{~milhões~de~km})} \\
+    { \approx 364\text{~milhões~de~km}}
     \end{array}
     ```
 
-    Since Mercury completes 0.0114 of its total revolution in one Earth day, we can now find the distance traveled:
+    Como Mercúrio completa 0,0114 de sua revolução total em um dia terrestre, podemos agora encontrar a distância percorrida:
 
     ``` math
-    (0.0114)226\text{~million~miles~=~2}\text{.58~million~miles}
+    (0,0114)364\text{~milhões~de~km~=~4}\text{,15~milhões~de~km}
     ```
 
-2.  (b) Now, we convert to radians:
+2.  (b) Agora, convertemos para radianos:
     ``` math
     \begin{array}{l}
-    \text{radian} \\
-    { = \frac{\text{arclength}}{\text{radius}}} \\
-    { = \frac{2.\text{58~million~miles}}{36\text{~million~miles}}} \\
-    { = 0.0717}
+    \text{radiano} \\
+    { = \frac{\text{comprimento~do~arco}}{\text{raio}}} \\
+    { = \frac{4\text{,15~milhões~de~km}}{58\text{~milhões~de~km}}} \\
+    { = 0,0717}
     \end{array}
     ```
 
-### Try It \#8
+### Tente você \#8
 
-Find the arc length along a circle of radius 10 units subtended by an angle of 215°.
+Encontre o comprimento do arco ao longo de um círculo de raio 10 unidades subtendido por um ângulo de 215°.
 
-### Finding the Area of a Sector of a Circle
+### Encontrar a área de um setor circular
 
-In addition to arc length, we can also use angles to find the area of a sector of a circle. A sector is a region of a circle bounded by two radii and the intercepted arc, like a slice of pizza or pie. Recall that the area of a circle with radius $r$ can be found using the formula $A = \pi r^{2}.$ If the two radii form an angle of $\theta,$ measured in radians, then $\frac{\theta}{2\pi}$ is the ratio of the angle measure to the measure of a full rotation and is also, therefore, the ratio of the area of the sector to the area of the circle. Thus, the area of a sector is the fraction $\frac{\theta}{2\pi}$ multiplied by the entire area. (Always remember that this formula only applies if $\theta$ is in radians.)
+Além do comprimento de arco, também podemos usar ângulos para encontrar a área de um setor de um círculo. Um setor é uma região de um círculo limitada por dois raios e pelo arco interceptado, como uma fatia de pizza ou de torta. Lembre-se de que a área de um círculo de raio $r$ pode ser encontrada usando a fórmula $A = \pi r^{2}.$ Se os dois raios formam um ângulo de $\theta,$ medido em radianos, então $\frac{\theta}{2\pi}$ é a razão entre a medida do ângulo e a medida de uma volta completa e é também, portanto, a razão entre a área do setor e a área do círculo. Assim, a área de um setor é a fração $\frac{\theta}{2\pi}$ multiplicada pela área total. (Lembre-se sempre de que essa fórmula só se aplica se $\theta$ estiver em radianos.)
 
 $$
 \begin{array}{l}
-\text{Area~of~sector} \\
+\text{Área~do~setor} \\
 { = \left( \frac{\theta}{2\pi} \right)\pi r^{2}} \\
 { = \frac{\theta\pi r^{2}}{2\pi}} \\
 { = \frac{1}{2}\theta r^{2}}
 \end{array}
 $$
 
-### Area of a Sector
+### Área de um setor
 
-The area of a sector of a circle with radius $r$ subtended by an angle $\theta,$ measured in radians, is
+A área de um setor de um círculo de raio $r$ subtendido por um ângulo $\theta,$ medido em radianos, é
 
 $$
 A = \frac{1}{2}\theta r^{2}
 $$
 
-See Figure 22.
+Veja a Figura 22.
 
-*Figure 22 The area of the sector equals half the square of the radius times the central angle measured in radians.*
+*Figura 22 A área do setor é igual à metade do quadrado do raio vezes o ângulo central medido em radianos.*
 
-### How To
+### Como fazer
 
-**Given a circle of radius $r,$ find the area of a sector defined by a given angle $\theta.$**
+**Dado um círculo de raio $r,$ encontre a área de um setor definido por um ângulo dado $\theta.$**
 
-1.  If necessary, convert $\theta$ to radians.
-2.  Multiply half the radian measure of $\theta$ by the square of the radius $r: A = \frac{1}{2}\theta r^{2}.$
+1.  Se necessário, converta $\theta$ para radianos.
+2.  Multiplique a metade da medida em radianos de $\theta$ pelo quadrado do raio $r: A = \frac{1}{2}\theta r^{2}.$
 
-### Example 9
+### Exemplo 9
 
-#### Finding the Area of a Sector
+#### Encontrar a área de um setor
 
-An automatic lawn sprinkler sprays a distance of 20 feet while rotating 30 degrees, as shown in Figure 23. What is the area of the sector of grass the sprinkler waters?
+Um aspersor de grama automático espalha água a uma distância de 6 metros enquanto gira 30 graus, como mostrado na Figura 23. Qual é a área do setor de grama que o aspersor rega?
 
-*Figure 23 The sprinkler sprays 20 ft within an arc of 30°.*
+*Figura 23 O aspersor espalha água a 6 m dentro de um arco de 30°.*
 
-#### Solution
+#### Solução
 
-First, we need to convert the angle measure into radians. Because 30 degrees is one of our special angles, we already know the equivalent radian measure, but we can also convert:
-
-$$
-\begin{array}{l}
-{30\text{~degrees} = 30 \cdot \frac{\pi}{180}} \\
-{ = \frac{\pi}{6}\text{~radians}}
-\end{array}
-$$
-
-The area of the sector is then
+Primeiro, precisamos converter a medida do ângulo para radianos. Como 30 graus é um dos nossos arcos notáveis, já sabemos a medida equivalente em radianos, mas também podemos converter:
 
 $$
 \begin{array}{l}
-{\text{Area~=~}\frac{1}{2}\left( \frac{\pi}{6} \right){(20)}^{2}} \\
-{\text{~~~~~~~~} \approx 104.72}
+{30\text{~graus} = 30 \cdot \frac{\pi}{180}} \\
+{ = \frac{\pi}{6}\text{~radianos}}
 \end{array}
 $$
 
-So the area is about $104.72\text{~ft}^{2}.$
+A área do setor é, então,
 
-### Try It \#9
+$$
+\begin{array}{l}
+{\text{Área~=~}\frac{1}{2}\left( \frac{\pi}{6} \right){(6)}^{2}} \\
+{\text{~~~~~~~~} \approx 9,42}
+\end{array}
+$$
 
-In central pivot irrigation, a large irrigation pipe on wheels rotates around a center point. A farmer has a central pivot system with a radius of 400 meters. If water restrictions only allow her to water 150 thousand square meters a day, what angle should she set the system to cover? Write the answer in radian measure to two decimal places.
+Portanto, a área é cerca de $9,42\text{~m}^{2}.$
 
-### Use Linear and Angular Speed to Describe Motion on a Circular Path
+### Tente você \#9
 
-In addition to finding the area of a sector, we can use angles to describe the speed of a moving object. An object traveling in a circular path has two types of speed. **Linear speed** is speed along a straight path and can be determined by the distance it moves along (its displacement) in a given time interval. For instance, if a wheel with radius 5 inches rotates once a second, a point on the edge of the wheel moves a distance equal to the circumference, or $10\pi$ inches, every second. So the linear speed of the point is $10\pi$ in./s. The equation for linear speed is as follows where $v$ is linear speed, $s$ is displacement, and $t$ is time.
+Na irrigação por pivô central, um grande tubo de irrigação sobre rodas gira em torno de um ponto central. Uma agricultora tem um sistema de pivô central com raio de 400 metros. Se as restrições de água permitem que ela regue apenas 150 mil metros quadrados por dia, qual ângulo ela deve ajustar o sistema para cobrir? Escreva a resposta em medida de radianos com duas casas decimais.
+
+### Usar velocidade linear e velocidade angular para descrever o movimento em uma trajetória circular
+
+Além de encontrar a área de um setor, podemos usar ângulos para descrever a velocidade de um objeto em movimento. Um objeto que se desloca em uma trajetória circular tem dois tipos de velocidade. A **velocidade linear** é a velocidade ao longo de uma trajetória reta e pode ser determinada pela distância que ele percorre (seu deslocamento) em um dado intervalo de tempo. Por exemplo, se uma roda de raio 5 cm gira uma vez por segundo, um ponto na borda da roda percorre uma distância igual ao comprimento da circunferência, ou $10\pi$ cm, a cada segundo. Assim, a velocidade linear do ponto é $10\pi$ cm/s. A equação para a velocidade linear é a seguinte, em que $v$ é a velocidade linear, $s$ é o deslocamento e $t$ é o tempo.
 
 $$
 v = \frac{s}{t}
 $$
 
-**Angular speed** results from circular motion and can be determined by the angle through which a point rotates in a given time interval. In other words, angular speed is angular rotation per unit time. So, for instance, if a gear makes a full rotation every 4 seconds, we can calculate its angular speed as $\frac{360\text{~degrees}}{4\text{~seconds}} =$ 90 degrees per second. Angular speed can be given in radians per second, rotations per minute, or degrees per hour for example. The equation for angular speed is as follows, where $\omega$ (read as omega) is angular speed, $\theta$ is the angle traversed, and $ t$ is time.
+A **velocidade angular** resulta do movimento circular e pode ser determinada pelo ângulo pelo qual um ponto gira em um dado intervalo de tempo. Em outras palavras, a velocidade angular é a rotação angular por unidade de tempo. Assim, por exemplo, se uma engrenagem dá uma volta completa a cada 4 segundos, podemos calcular sua velocidade angular como $\frac{360\text{~graus}}{4\text{~segundos}} =$ 90 graus por segundo. A velocidade angular pode ser dada em radianos por segundo, rotações por minuto ou graus por hora, por exemplo. A equação para a velocidade angular é a seguinte, em que $\omega$ (lê-se ômega) é a velocidade angular, $\theta$ é o ângulo percorrido e $ t$ é o tempo.
 
 $$
 \omega = \frac{\theta}{t}
 $$
 
-Combining the definition of angular speed with the arc length equation, $s = r\theta,$ we can find a relationship between angular and linear speeds. The angular speed equation can be solved for $\theta,$ giving $\theta = \omega t.$ Substituting this into the arc length equation gives:
+Combinando a definição de velocidade angular com a equação do comprimento de arco, $s = r\theta,$ podemos encontrar uma relação entre as velocidades angular e linear. A equação da velocidade angular pode ser resolvida para $\theta,$ dando $\theta = \omega t.$ Substituindo isso na equação do comprimento de arco, obtemos:
 
 $$
 \begin{array}{l}
@@ -618,7 +618,7 @@ $$
 \end{array}
 $$
 
-Substituting this into the linear speed equation gives:
+Substituindo isso na equação da velocidade linear, obtemos:
 
 $$
 \begin{array}{l}
@@ -631,98 +631,98 @@ $$
 \end{array}
 $$
 
-### Angular and Linear Speed
+### Velocidade angular e velocidade linear
 
-As a point moves along a circle of radius $r,$ its angular speed, $\omega,$ is the angular rotation $\theta$ per unit time, $t.$
+À medida que um ponto se move ao longo de um círculo de raio $r,$ sua velocidade angular, $\omega,$ é a rotação angular $\theta$ por unidade de tempo, $t.$
 
 $$
 \omega = \frac{\theta}{t}
 $$
 
-The linear speed, $v,$ of the point can be found as the distance traveled, arc length $s,$ per unit time, $t.$
+A velocidade linear, $v,$ do ponto pode ser encontrada como a distância percorrida, o comprimento de arco $s,$ por unidade de tempo, $t.$
 
 $$
 v = \frac{s}{t}
 $$
 
-When the angular speed is measured in radians per unit time, linear speed and angular speed are related by the equation
+Quando a velocidade angular é medida em radianos por unidade de tempo, a velocidade linear e a velocidade angular estão relacionadas pela equação
 
 $$
 v = r\omega
 $$
 
-This equation states that the angular speed in radians, $\omega,$ representing the amount of rotation occurring in a unit of time, can be multiplied by the radius $r$ to calculate the total arc length traveled in a unit of time, which is the definition of linear speed.
+Essa equação afirma que a velocidade angular em radianos, $\omega,$ que representa a quantidade de rotação que ocorre em uma unidade de tempo, pode ser multiplicada pelo raio $r$ para calcular o comprimento total de arco percorrido em uma unidade de tempo, que é a definição de velocidade linear.
 
-### How To
+### Como fazer
 
-**Given the amount of angle rotation and the time elapsed, calculate the angular speed.**
+**Dada a quantidade de rotação angular e o tempo decorrido, calcule a velocidade angular.**
 
-1.  If necessary, convert the angle measure to radians.
-2.  Divide the angle in radians by the number of time units elapsed: $\omega = \frac{\theta}{t}$.
-3.  The resulting speed will be in radians per time unit.
+1.  Se necessário, converta a medida do ângulo para radianos.
+2.  Divida o ângulo em radianos pelo número de unidades de tempo decorridas: $\omega = \frac{\theta}{t}$.
+3.  A velocidade resultante estará em radianos por unidade de tempo.
 
-Water wheels have been used for thousands of years to transfer the power of flowing water to other devices. The image below depicts the design of the the 3rd century Roman water wheel in Hierapolis, a city in what is now Turkey. Water turned the wheel, which in turn rotated a crank connected to two saws used to cut blocks. These design elements were used in water wheel applications throughout the world, and even provided the underlying principle for the steam engine, invented about 1500 years later.
+Rodas d'água têm sido usadas por milhares de anos para transferir a força da água corrente para outros dispositivos. A imagem abaixo mostra o projeto da roda d'água romana do século III em Hierápolis, uma cidade na atual Turquia. A água girava a roda, que por sua vez girava uma manivela conectada a duas serras usadas para cortar blocos. Esses elementos de projeto foram usados em aplicações de rodas d'água em todo o mundo e até forneceram o princípio fundamental para a máquina a vapor, inventada cerca de 1500 anos depois.
 
-### Example 10
+### Exemplo 10
 
-#### Finding Angular Speed
+#### Encontrar a velocidade angular
 
-A water wheel, shown in Figure 24, completes 1 rotation every 5 seconds. Find the angular speed in radians per second.
+Uma roda d'água, mostrada na Figura 24, completa 1 volta a cada 5 segundos. Encontre a velocidade angular em radianos por segundo.
 
-*Figure 24*
+*Figura 24*
 
-#### Solution
+#### Solução
 
-The wheel completes 1 rotation, or passes through an angle of $2\pi$ radians in 5 seconds, so the angular speed would be $\omega = \frac{2\pi}{5} \approx 1.257$ radians per second.
+A roda completa 1 volta, ou passa por um ângulo de $2\pi$ radianos em 5 segundos, então a velocidade angular seria $\omega = \frac{2\pi}{5} \approx 1,257$ radianos por segundo.
 
-### Try It \#10
+### Tente você \#10
 
-A vintage vinyl record is played on a turntable rotating clockwise at a rate of 45 rotations per minute. Find the angular speed in radians per second.
+Um disco de vinil antigo é tocado em um toca-discos girando no sentido horário a uma taxa de 45 rotações por minuto. Encontre a velocidade angular em radianos por segundo.
 
-### How To
+### Como fazer
 
-**Given the radius of a circle, an angle of rotation, and a length of elapsed time, determine the linear speed.**
+**Dado o raio de um círculo, um ângulo de rotação e um tempo decorrido, determine a velocidade linear.**
 
-1.  Convert the total rotation to radians if necessary.
-2.  Divide the total rotation in radians by the elapsed time to find the angular speed: apply $\omega = \frac{\theta}{t}.$
-3.  Multiply the angular speed by the length of the radius to find the linear speed, expressed in terms of the length unit used for the radius and the time unit used for the elapsed time: apply $v = r{\omega.}$
+1.  Converta a rotação total para radianos, se necessário.
+2.  Divida a rotação total em radianos pelo tempo decorrido para encontrar a velocidade angular: aplique $\omega = \frac{\theta}{t}.$
+3.  Multiplique a velocidade angular pelo comprimento do raio para encontrar a velocidade linear, expressa em termos da unidade de comprimento usada para o raio e da unidade de tempo usada para o tempo decorrido: aplique $v = r{\omega.}$
 
-### Example 11
+### Exemplo 11
 
-#### Finding a Linear Speed
+#### Encontrar uma velocidade linear
 
-A bicycle has wheels 28 inches in diameter. A tachometer determines the wheels are rotating at 180 RPM (revolutions per minute). Find the speed the bicycle is traveling down the road.
+Uma bicicleta tem rodas de 71 centímetros de diâmetro. Um tacômetro determina que as rodas giram a 180 RPM (rotações por minuto). Encontre a velocidade com que a bicicleta se desloca pela estrada.
 
-#### Solution
+#### Solução
 
-Here, we have an angular speed and need to find the corresponding linear speed, since the linear speed of the outside of the tires is the speed at which the bicycle travels down the road.
+Aqui, temos uma velocidade angular e precisamos encontrar a velocidade linear correspondente, já que a velocidade linear da parte externa dos pneus é a velocidade com que a bicicleta se desloca pela estrada.
 
-We begin by converting from rotations per minute to radians per minute. It can be helpful to utilize the units to make this conversion:
+Começamos convertendo de rotações por minuto para radianos por minuto. Pode ser útil utilizar as unidades para fazer essa conversão:
 
 $$
-180\frac{\text{rotations}}{\text{minute}} \cdot \frac{2\pi\text{radians}}{\text{rotation}} = 360\pi\frac{\text{radians}}{\text{minute}}
+180\frac{\text{rotações}}{\text{minuto}} \cdot \frac{2\pi\text{radianos}}{\text{rotação}} = 360\pi\frac{\text{radianos}}{\text{minuto}}
 $$
 
-Using the formula from above along with the radius of the wheels, we can find the linear speed:
+Usando a fórmula acima junto com o raio das rodas, podemos encontrar a velocidade linear:
 
 $$
 \begin{array}{l}
 \begin{array}{l}
  \\
-{v = (14\text{inches})\left( {360\pi\frac{\text{radians}}{\text{minute}}} \right)}
+{v = (35,5\text{centímetros})\left( {360\pi\frac{\text{radianos}}{\text{minuto}}} \right)}
 \end{array} \\
-{ = 5040\pi\frac{\text{inches}}{\text{minute}}}
+{ = 12780\pi\frac{\text{centímetros}}{\text{minuto}}}
 \end{array}
 $$
 
-Remember that radians are a unitless measure, so it is not necessary to include them.
+Lembre-se de que radianos são uma medida adimensional, então não é necessário incluí-los.
 
-Finally, we may wish to convert this linear speed into a more familiar measurement, like miles per hour.
+Por fim, podemos querer converter essa velocidade linear em uma medida mais familiar, como quilômetros por hora.
 
 $$
-5040\pi\frac{\text{inches}}{\text{minute}} \cdot \frac{\text{1~}\text{feet}}{\text{12~}\text{inches}} \cdot \frac{\text{1~mile}}{\text{5280~}\text{feet}} \cdot \frac{\text{60~}\text{minutes}}{\text{1~hour}} \approx 14.99\text{miles~per~hour~(mph)}
+12780\pi\frac{\text{centímetros}}{\text{minuto}} \cdot \frac{\text{1~}\text{metro}}{\text{100~}\text{centímetros}} \cdot \frac{\text{1~km}}{\text{1000~}\text{metros}} \cdot \frac{\text{60~}\text{minutos}}{\text{1~hora}} \approx 24,09\text{quilômetros~por~hora~(km/h)}
 $$
 
-### Try It \#11
+### Tente você \#11
 
-A satellite is rotating around Earth at 0.25 radians per hour at an altitude of 242 km above Earth. If the radius of Earth is 6378 kilometers, find the linear speed of the satellite in kilometers per hour.
+Um satélite está girando ao redor da Terra a 0,25 radianos por hora, a uma altitude de 242 km acima da Terra. Se o raio da Terra é 6378 quilômetros, encontre a velocidade linear do satélite em quilômetros por hora.

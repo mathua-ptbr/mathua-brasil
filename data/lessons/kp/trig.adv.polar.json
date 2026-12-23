@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two coordinate systems",
-    "section": "The two coordinate systems",
+    "label": "Os dois sistemas de coordenadas",
+    "section": "Os dois sistemas de coordenadas",
     "subgoals": [
-      "Measure the distance from the origin",
-      "Measure the angle from the positive axis",
-      "Accept many names for one point"
+      "Medir a distância até a origem",
+      "Medir o ângulo a partir do eixo positivo",
+      "Aceitar vários nomes para um mesmo ponto"
     ]
   },
   {
-    "label": "Converting to Cartesian",
-    "section": "Converting to Cartesian",
+    "label": "Conversão para coordenadas cartesianas",
+    "section": "Conversão para coordenadas cartesianas",
     "subgoals": [
-      "Multiply the radius by the cosine",
-      "Multiply the radius by the sine",
-      "Recover the angle with the quadrant"
+      "Multiplicar o raio pelo cosseno",
+      "Multiplicar o raio pelo seno",
+      "Recuperar o ângulo com o quadrante"
     ]
   },
   {
-    "label": "Exact values",
-    "section": "Exact values",
+    "label": "Valores exatos",
+    "section": "Valores exatos",
     "subgoals": [
-      "Use the exact cosine and sine",
-      "Multiply by the radius",
-      "Choose radii that clear the denominator"
+      "Usar o cosseno e o seno exatos",
+      "Multiplicar pelo raio",
+      "Escolher raios que eliminam o denominador"
     ]
   }
 ]

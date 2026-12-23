@@ -1,15 +1,15 @@
 {
   "concept": "trig.basics.right_triangle",
-  "setup": "This is a right triangle with the sides [[opp]], [[adj]] and [[hyp]].",
+  "setup": "Este é um triângulo retângulo com os lados [[opp]], [[adj]] e [[hyp]].",
   "steps": [
     {
       "fact": "opp",
-      "say": "Pick the ratio by which sides are named: for [[fn]] it is opposite over adjacent. The side opposite the angle in question is [[opp]], and the one next to it is [[adj]]."
+      "say": "Escolha a razão pela qual os lados são nomeados: para [[fn]] é cateto oposto sobre cateto adjacente. O lado oposto ao ângulo em questão é [[opp]], e o lado adjacente a ele é [[adj]]."
     },
     {
       "fact": "val",
-      "say": "So [[fn]] = [[opp]]/[[adj]], which is [[val]]."
+      "say": "Então [[fn]] = [[opp]]/[[adj]], que é [[val]]."
     }
   ],
-  "answer": "The value is [[val]]."
+  "answer": "O valor é [[val]]."
 }

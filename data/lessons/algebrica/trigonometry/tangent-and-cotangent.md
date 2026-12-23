@@ -1,53 +1,53 @@
-# Tangent and Cotangent
+# Tangente e Cotangente
 
 
-## Introduction
+## Introdução
 
-Tangent and cotangent are two trigonometric ratios derived from sine and cosine. Given an oriented angle \(\theta\), the tangent is defined as the ratio of the sine of \(\theta\) to its cosine, and the cotangent as the reciprocal ratio:
+A tangente e a cotangente são duas razões trigonométricas derivadas do seno e do cosseno. Dado um ângulo orientado \(\theta\), a tangente é definida como a razão entre o seno de \(\theta\) e o seu cosseno, e a cotangente como a razão inversa:
 
 \[
 \tan(\theta) = \frac{\sin(\theta)}{\cos(\theta)} \qquad \cot(\theta) = \frac{\cos(\theta)}{\sin(\theta)}
 \]
 
-Both admit a precise geometric interpretation on the unit circle, where they appear as signed lengths of segments associated with the terminal side of the angle. Unlike sine and cosine, which are defined for every real number, tangent and cotangent are not defined everywhere: the tangent is undefined where the cosine vanishes, and the cotangent where the sine vanishes.
+Ambas admitem uma interpretação geométrica precisa no círculo trigonométrico, onde aparecem como comprimentos com sinal de segmentos associados ao lado terminal do ângulo. Diferentemente do seno e do cosseno, que estão definidos para todo número real, a tangente e a cotangente não estão definidas em toda parte: a tangente não está definida onde o cosseno se anula, e a cotangente onde o seno se anula.
 
-![Tangent on the unit circle](svg/unit-circle-tangent.svg)
+![Tangente no círculo trigonométrico](svg/unit-circle-tangent.svg)
 
-## Tangent
+## Tangente
 
-Consider the unit circle centered at the origin \(\text{O} = (0,0)\) with radius 1. Let \(\theta\) be an angle in standard position, and denote by \(\text{P}\) the point on the circle where the terminal side of \(\theta\) intersects it.
+Considere o círculo trigonométrico de centro na origem \(\text{O} = (0,0)\) e raio 1. Seja \(\theta\) um ângulo em posição padrão, e denote por \(\text{P}\) o ponto do círculo em que o lado terminal de \(\theta\) o intersecta.
 
-* The point \(\text{S} = (1, 0)\) is where the circle meets the vertical line \(x = 1\). The line through \(\text{S}\) perpendicular to the \(x\)-axis is tangent to the unit circle at \(\text{S}\).
-* Extend the ray from \(\text{O}\) through \(\text{P}\) until it meets this vertical tangent line at a point \(\text{T}\).
-* The signed length of the segment \(\overline{ST}\) defines the tangent of \(\theta\):
+* O ponto \(\text{S} = (1, 0)\) é onde o círculo encontra a reta vertical \(x = 1\). A reta que passa por \(\text{S}\) e é perpendicular ao eixo \(x\) é tangente ao círculo trigonométrico em \(\text{S}\).
+* Prolongue a semirreta que parte de \(\text{O}\) e passa por \(\text{P}\) até que ela encontre essa reta tangente vertical em um ponto \(\text{T}\).
+* O comprimento com sinal do segmento \(\overline{ST}\) define a tangente de \(\theta\):
 
 \[
 \tan(\theta) = \overline{ST}
 \]
 
-From the definition, it follows that the trigonometric tangent is a numerical value representing a ratio, whereas the geometric tangent is a line. The two should not be confused: the trigonometric tangent quantifies the relationship between the sine and cosine of an angle, while the geometric tangent is the line touching a circle at exactly one point.
+Da definição, segue que a tangente trigonométrica é um valor numérico que representa uma razão, enquanto a tangente geométrica é uma reta. As duas não devem ser confundidas: a tangente trigonométrica quantifica a relação entre o seno e o cosseno de um ângulo, enquanto a tangente geométrica é a reta que toca um círculo em exatamente um ponto.
 
-Triangles \(\text{OST}\) and \(\text{ORP}\) are similar by construction. Their proportionality gives:
+Os triângulos \(\text{OST}\) e \(\text{ORP}\) são semelhantes por construção. Sua proporcionalidade fornece:
 
 \[
 \frac{\overline{ST}}{\overline{OS}} = \frac{\overline{RP}}{\overline{OR}}
 \]
 
-By the definition of sine and cosine, one has \(\overline{RP} = \sin(\theta)\) and \(\overline{OR} = \cos(\theta)\), so that:
+Pela definição de seno e cosseno, tem-se \(\overline{RP} = \sin(\theta)\) e \(\overline{OR} = \cos(\theta)\), de modo que:
 
 \[
 \tan(\theta) = \frac{\sin(\theta)}{\cos(\theta)}
 \]
 
-Since the cosine vanishes at \(\theta = \dfrac{\pi}{2} + k\pi\) for every \(k \in \mathbb{Z}\), the tangent is undefined at those values:
+Como o cosseno se anula em \(\theta = \dfrac{\pi}{2} + k\pi\) para todo \(k \in \mathbb{Z}\), a tangente não está definida nesses valores:
 
 \[
 \tan(\theta) = \frac{\sin(\theta)}{\cos(\theta)} \qquad \theta \neq \frac{\pi}{2} + k\pi \quad k \in \mathbb{Z}
 \]
 
-## Common values of the tangent
+## Valores notáveis da tangente
 
-The following table collects the values of \( \tan(x) \) at the most frequently encountered angles, expressed in radians.
+A tabela a seguir reúne os valores de \( \tan(x) \) nos ângulos mais frequentemente encontrados, expressos em radianos.
 
 \[
 \begin{align}
@@ -61,7 +61,7 @@ x &= \pi/3   &\quad& \tan(\pi/3) = \sqrt{3}
 \end{align}
 \]
 
-## Trigonometric identities for the tangent
+## Identidades trigonométricas para a tangente
 
 + \[  \text{1.} \quad \tan(x+y) = \frac{\tan(x) + \tan(y)}{1 - \tan(x)\tan(y)} \]
 
@@ -74,23 +74,23 @@ x &= \pi/3   &\quad& \tan(\pi/3) = \sqrt{3}
 + \[\text{5.} \quad  1 + \tan^{2}(x) = \sec^{2}(x)\]
 + \[\text{6.} \quad  \tan(x)\\,\cot(x) = 1\]
 
-> These identities describe how tangent behaves under angle addition, subtraction, doubling, halving, and reciprocal relationships. They complement the identities for sine and cosine and are especially useful when simplifying expressions or transforming trigonometric equations. For a broader overview, refer to the full collection of trigonometric identities.
+> Essas identidades descrevem como a tangente se comporta sob adição, subtração, duplicação, metade e relações recíprocas de ângulos. Elas complementam as identidades para o seno e o cosseno e são especialmente úteis ao simplificar expressões ou transformar equações trigonométricas. Para uma visão mais ampla, consulte a coleção completa de identidades trigonométricas.
 
-## Cotangent
+## Cotangente
 
-The reciprocal of the tangent is called the cotangent and is denoted by \(\cot(\theta).\) Geometrically, it corresponds to the signed length of a segment \(\overline{ZV}\) constructed on the horizontal tangent line at the top of the unit circle, in a manner analogous to the construction for the tangent. It can be expressed as:
+O inverso da tangente é chamado de cotangente e é denotado por \(\cot(\theta).\) Geometricamente, corresponde ao comprimento com sinal de um segmento \(\overline{ZV}\) construído sobre a reta tangente horizontal no topo do círculo trigonométrico, de modo análogo à construção para a tangente. Pode ser expressa como:
 
 \[
 \cot(\theta) = \frac{1}{\tan(\theta)} = \frac{\cos(\theta)}{\sin(\theta)} = \overline{ZV}
 \]
 
-Since the sine vanishes at \(\theta = k\pi\) for every \(k \in \mathbb{Z}\), the cotangent is undefined at those values:
+Como o seno se anula em \(\theta = k\pi\) para todo \(k \in \mathbb{Z}\), a cotangente não está definida nesses valores:
 
 \[
 \cot(\theta) = \frac{\cos(\theta)}{\sin(\theta)} \qquad \theta \neq k\pi \quad k \in \mathbb{Z}
 \]
 
-## Trigonometric identities for the cotangent
+## Identidades trigonométricas para a cotangente
 
 + \[\text{1.} \quad  \cot(x+y) = \frac{\cot(x)\cot(y) - 1}{\cot(x) + \cot(y)}\]
 
@@ -101,69 +101,69 @@ Since the sine vanishes at \(\theta = k\pi\) for every \(k \in \mathbb{Z}\), the
 + \[\text{4.} \quad \cot\left(\frac{x}{2}\right) = \frac{1 + \cos x}{\sin x}\]
 + \[\text{5.} \quad 1 + \cot^{2}(x) = \csc^{2}(x)\]
 
-> These identities describe how cotangent behaves under angle addition, subtraction, doubling, halving, and reciprocal relationships.
+> Essas identidades descrevem como a cotangente se comporta sob adição, subtração, duplicação, metade e relações recíprocas de ângulos.
 
-## Tangent and cotangent functions
+## Funções tangente e cotangente
 
-The tangent function \(f(x) = \tan(x)\) assigns to each angle \(x\), expressed in radians, its corresponding tangent value. Its graph is a periodic curve with period \(\pi\), crossing the horizontal axis at every integer multiple of \(\pi\) and displaying vertical asymptotes at \(x = \pi/2 + k\pi\) for \(k \in \mathbb{Z}\), where the cosine vanishes. The domain of \(\tan(x)\) consists of all real numbers except these values, and its range is the entire real line.
+A função tangente \(f(x) = \tan(x)\) associa a cada ângulo \(x\), expresso em radianos, o seu valor correspondente de tangente. Seu gráfico é uma curva periódica de período \(\pi\), que cruza o eixo horizontal em todo múltiplo inteiro de \(\pi\) e apresenta assíntotas verticais em \(x = \pi/2 + k\pi\) para \(k \in \mathbb{Z}\), onde o cosseno se anula. O domínio de \(\tan(x)\) é formado por todos os números reais, exceto esses valores, e sua imagem é toda a reta real.
 
-* Domain: \( \left\\{ x \in \mathbb{R} : x \neq \frac{\pi}{2} + k\pi \text{ for all } k \in \mathbb{Z} \right\\} \)
-* Range: \( y \in \mathbb{R} \)
-* Periodicity: periodic in \( x \) with period \( \pi \)
-* Parity: odd, \( \tan(-x) = -\tan(x) \)
+* Domínio: \( \left\\{ x \in \mathbb{R} : x \neq \frac{\pi}{2} + k\pi \text{ para todo } k \in \mathbb{Z} \right\\} \)
+* Imagem: \( y \in \mathbb{R} \)
+* Periodicidade: periódica em \( x \) com período \( \pi \)
+* Paridade: ímpar, \( \tan(-x) = -\tan(x) \)
 
 
-The cotangent function \( f(x) = \cot(x) \) assigns to each angle \( x \), expressed in radians, its corresponding cotangent value. Its graph is a periodic curve with period \( \pi \), featuring vertical asymptotes at \( x = k\pi \) for \( k \in \mathbb{Z} \), where the sine vanishes. The domain excludes these points, and the range is the entire real line.
+A função cotangente \( f(x) = \cot(x) \) associa a cada ângulo \( x \), expresso em radianos, o seu valor correspondente de cotangente. Seu gráfico é uma curva periódica de período \( \pi \), com assíntotas verticais em \( x = k\pi \) para \( k \in \mathbb{Z} \), onde o seno se anula. O domínio exclui esses pontos, e a imagem é toda a reta real.
 
-* Domain: \( \left\\{ x \in \mathbb{R} : x \neq k\pi \text{ for all } k \in \mathbb{Z} \right\\} \)
-* Range: \( y \in \mathbb{R} \)
-* Periodicity: periodic in \( x \) with period \( \pi \)
-* Parity: odd, \( \cot(-x) = -\cot(x) \)
-## Tangent and cotangent in the complex setting
+* Domínio: \( \left\\{ x \in \mathbb{R} : x \neq k\pi \text{ para todo } k \in \mathbb{Z} \right\\} \)
+* Imagem: \( y \in \mathbb{R} \)
+* Periodicidade: periódica em \( x \) com período \( \pi \)
+* Paridade: ímpar, \( \cot(-x) = -\cot(x) \)
+## Tangente e cotangente no contexto complexo
 
-In the theory of complex numbers, the tangent and cotangent arise from the trigonometric form of a complex number. Any complex number \(z = a + bi\) can be written as:
+Na teoria dos números complexos, a tangente e a cotangente surgem da forma trigonométrica de um número complexo. Qualquer número complexo \(z = a + bi\) pode ser escrito como:
 
 \[
 z = r(\cos\theta + i\sin\theta)
 \]
 
-where \(r = \sqrt{a^2+b^2}\) is the modulus and \(\theta\) is the argument. In this representation, the tangent of the argument satisfies:
+onde \(r = \sqrt{a^2+b^2}\) é o módulo e \(\theta\) é o argumento. Nessa representação, a tangente do argumento satisfaz:
 
 \[
 \tan(\theta) = \frac{\sin(\theta)}{\cos(\theta)} = \frac{b/r}{a/r} = \frac{b}{a}
 \]
 
-so that the tangent of the argument of a complex number coincides with the ratio of its imaginary part to its real part. This is the basis of the formula \(\theta = \arctan(b/a)\), used to recover the argument from the Cartesian components of \(z\).
+de modo que a tangente do argumento de um número complexo coincide com a razão entre sua parte imaginária e sua parte real. Essa é a base da fórmula \(\theta = \arctan(b/a)\), usada para recuperar o argumento a partir das componentes cartesianas de \(z\).
 
-A deeper connection emerges through the exponential form. By Euler's formula:
+Uma conexão mais profunda surge por meio da forma exponencial. Pela fórmula de Euler:
 
 \[
 e^{i\theta} = \cos\theta + i\sin\theta
 \]
 
-one can express the tangent entirely in terms of complex exponentials:
+pode-se expressar a tangente inteiramente em termos de exponenciais complexas:
 
 \[
 \tan(\theta) = \frac{\sin\theta}{\cos\theta} = \frac{e^{i\theta} - e^{-i\theta}}{i(e^{i\theta} + e^{-i\theta})}
 \]
 
-This expression mirrors the structure of the hyperbolic tangent, which is defined as \(\tanh(x) = (e^x - e^{-x})/(e^x + e^{-x})\), and reveals that the two are related by the substitution \(x \to i\theta\):
+Essa expressão espelha a estrutura da tangente hiperbólica, que é definida como \(\tanh(x) = (e^x - e^{-x})/(e^x + e^{-x})\), e revela que as duas estão relacionadas pela substituição \(x \to i\theta\):
 
 \[
 \tan(\theta) = -i\tanh(i\theta)
 \]
 
-This identity reflects the deeper unity between circular and hyperbolic trigonometry, both of which emerge from the same exponential framework over the complex numbers.
+Essa identidade reflete a unidade mais profunda entre a trigonometria circular e a hiperbólica, ambas emergindo do mesmo arcabouço exponencial sobre os números complexos.
 
-## The Weierstrass substitution
+## A substituição de Weierstrass
 
-The half-angle formula for the tangent is the starting point of one of the most useful techniques in integral calculus, the Weierstrass substitution. The substitution is defined by:
+A fórmula do arco metade para a tangente é o ponto de partida de uma das técnicas mais úteis do cálculo integral, a substituição de Weierstrass. A substituição é definida por:
 
 \[
 t = \tan\\!\left(\frac{x}{2}\right)
 \]
 
-From this assignment one derives the rational expressions of sine and cosine in terms of \(t\):
+A partir dessa atribuição, derivam-se as expressões racionais do seno e do cosseno em termos de \(t\):
 
 \[
 \begin{align}
@@ -172,10 +172,10 @@ From this assignment one derives the rational expressions of sine and cosine in 
 \end{align}
 \]
 
-The differential transforms accordingly:
+O diferencial se transforma de acordo:
 
 \[
 dx = \frac{2\\,dt}{1+t^{2}}
 \]
 
-Any integral whose integrand is a rational function of \(\sin x\) and \(\cos x\) becomes an integral of a rational function in the single variable \(t\), which can be evaluated by partial fraction decomposition. The half-angle identity thus connects trigonometric integration with the integration of rational functions.
+Qualquer integral cujo integrando seja uma função racional de \(\sin x\) e \(\cos x\) torna-se uma integral de uma função racional na única variável \(t\), que pode ser calculada por decomposição em frações parciais. A identidade do arco metade conecta, assim, a integração trigonométrica com a integração de funções racionais.

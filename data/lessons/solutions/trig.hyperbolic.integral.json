@@ -1,19 +1,19 @@
 {
   "concept": "trig.hyperbolic.integral",
-  "setup": "An integral of a hyperbolic function is taken, with the bound or the inner coefficient equal to [[a]].",
+  "setup": "Calcula-se uma integral de uma função hiperbólica, com o limite ou o coeficiente interno igual a [[a]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The derivative of sinh u is cosh u and the derivative of cosh u is sinh u, so each function is the antiderivative of the other."
+      "say": "A derivada de sinh u é cosh u e a derivada de cosh u é sinh u, então cada função é a antiderivada da outra."
     },
     {
       "fact": "a",
-      "say": "A definite integral evaluates the antiderivative at the upper limit and subtracts its value at the lower limit, and an inner coefficient is divided out by the chain rule."
+      "say": "Uma integral definida calcula a antiderivada no limite superior e subtrai seu valor no limite inferior, e um coeficiente interno é dividido pela regra da cadeia."
     },
     {
       "fact": "a",
-      "say": "With [[a]] in place the result is the hyperbolic function of [[a]] less its value at the lower limit, or a fraction with denominator [[a]] when the chain rule applies."
+      "say": "Com [[a]] no lugar, o resultado é a função hiperbólica de [[a]] menos seu valor no limite inferior, ou uma fração com denominador [[a]] quando a regra da cadeia se aplica."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

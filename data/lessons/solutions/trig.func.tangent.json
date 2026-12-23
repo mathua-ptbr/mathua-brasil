@@ -1,19 +1,19 @@
 {
   "concept": "trig.func.tangent",
-  "setup": "A right triangle has $\\tan\\theta = [[ratio]]$ and a side adjacent to $\\theta$ of $[[given]]$.",
+  "setup": "Um triângulo retângulo tem $\\tan\\theta = [[ratio]]$ e um cateto adjacente a $\\theta$ de $[[given]]$.",
   "steps": [
     {
       "fact": "ratio",
-      "say": "The tangent of an angle is the side opposite it divided by the side adjacent to it, so the opposite side is the tangent times the adjacent side."
+      "say": "A tangente de um ângulo é o cateto oposto a ele dividido pelo cateto adjacente a ele, então o cateto oposto é a tangente multiplicada pelo cateto adjacente."
     },
     {
       "fact": "given",
-      "say": "The adjacent side is $[[given]]$."
+      "say": "O cateto adjacente é $[[given]]$."
     },
     {
       "fact": "answer",
-      "say": "Multiplying gives $[[ratio]] \\times [[given]] = [[answer]]$."
+      "say": "Multiplicando, obtemos $[[ratio]] \\times [[given]] = [[answer]]$."
     }
   ],
-  "answer": "So the side opposite the angle is $[[answer]]$."
+  "answer": "Portanto, o cateto oposto ao ângulo é $[[answer]]$."
 }

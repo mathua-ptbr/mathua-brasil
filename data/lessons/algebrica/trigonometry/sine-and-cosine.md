@@ -1,41 +1,41 @@
-# Sine and Cosine
+# Seno e cosseno
 
 
-## Introduction
+## Introdução
 
-Sine and cosine are the two primary trigonometric functions. Given an oriented angle \( \theta \), represented on the unit circle by a point \( P \), the sine and cosine of \( \theta \) are defined respectively as the \( y \)-coordinate and the \( x \)-coordinate of \( P \). The unit circle is the circle of radius 1 centered at the origin, described by the equation:
+Seno e cosseno são as duas funções trigonométricas principais. Dado um ângulo orientado \( \theta \), representado no círculo trigonométrico por um ponto \( P \), o seno e o cosseno de \( \theta \) são definidos, respectivamente, como a coordenada \( y \) e a coordenada \( x \) de \( P \). O círculo trigonométrico é o círculo de raio 1 centrado na origem, descrito pela equação:
 
 \[
 x^2+y^2=1
 \]
 
-An oriented angle is positive when described by a counterclockwise rotation and negative when described by a clockwise rotation. All angles differing by an integer multiple of \( 2\pi \) identify the same point on the unit circle, and are therefore represented as \( \theta+2k\pi \) with \( k \in \mathbb{Z} \).
+Um ângulo orientado é positivo quando descrito por uma rotação no sentido anti-horário e negativo quando descrito por uma rotação no sentido horário. Todos os ângulos que diferem por um múltiplo inteiro de \( 2\pi \) identificam o mesmo ponto no círculo trigonométrico e, portanto, são representados como \( \theta+2k\pi \) com \( k \in \mathbb{Z} \).
 
-## Definition of sine and cosine
+## Definição de seno e cosseno
 
-Consider an oriented angle \( \theta \) and the point \( P \) on the unit circle associated with \( \theta \). The sine of \( \theta \) is defined as the \( y \)-coordinate of \( P \). It coincides with the ratio between the leg \( \overline{OQ} \) and the hypotenuse \( \overline{OP} \) of the right triangle inscribed in the unit circle, and since \( \overline{OP} = 1 \), one obtains:
+Considere um ângulo orientado \( \theta \) e o ponto \( P \) no círculo trigonométrico associado a \( \theta \). O seno de \( \theta \) é definido como a coordenada \( y \) de \( P \). Ele coincide com a razão entre o cateto \( \overline{OQ} \) e a hipotenusa \( \overline{OP} \) do triângulo retângulo inscrito no círculo trigonométrico e, como \( \overline{OP} = 1 \), obtém-se:
 
 \[
 \sin(\theta) = \frac{\overline{OQ}}{\overline{OP}} = \frac{\overline{OQ}}{1} = y_P
 \]
 
-Similarly, the cosine of \( \theta \) is defined as the \( x \)-coordinate of \( P \).
+De modo análogo, o cosseno de \( \theta \) é definido como a coordenada \( x \) de \( P \).
 
-![Unit circle with sine and cosine projections](svg/unit-circle-sine-cosine.svg) It coincides with the ratio between the leg \( \overline{OR} \) and the hypotenuse \( \overline{OP} \), so that:
+![Círculo trigonométrico com as projeções de seno e cosseno](svg/unit-circle-sine-cosine.svg) Ele coincide com a razão entre o cateto \( \overline{OR} \) e a hipotenusa \( \overline{OP} \), de modo que:
 
 \[
 \cos(\theta) = \frac{\overline{OR}}{\overline{OP}} = \frac{\overline{OR}}{1} = x_P
 \]
 
-> The sine and cosine of an angle are therefore nothing more than the projections of the point \( P \) onto the coordinate axes: sine onto the \( y \)-axis and cosine onto the \( x \)-axis.
+> O seno e o cosseno de um ângulo nada mais são do que as projeções do ponto \( P \) sobre os eixos coordenados: o seno sobre o eixo \( y \) e o cosseno sobre o eixo \( x \).
 
-## Fundamental trigonometric identity
+## Identidade fundamental da trigonometria
 
-The values of sine and cosine satisfy a property known as the fundamental trigonometric identity:
+Os valores de seno e cosseno satisfazem uma propriedade conhecida como identidade fundamental da trigonometria:
 \[ \sin^2\theta + \cos^2\theta = 1 \]
-Geometrically, this identity represents the Pythagorean theorem applied to the triangle \( OPR \) inscribed in the unit circle, where \( PR \) and \( \overline{OR} \) correspond to the legs, and \( \overline{OP} \) is the hypotenuse of unit length.
+Geometricamente, essa identidade representa o teorema de Pitágoras aplicado ao triângulo \( OPR \) inscrito no círculo trigonométrico, em que \( PR \) e \( \overline{OR} \) correspondem aos catetos, e \( \overline{OP} \) é a hipotenusa de comprimento unitário.
 
-## Trigonometric identities
+## Identidades trigonométricas
 
 + \[
 \text{1. } \quad \sin(2x) = 2\\,\sin(x)\cos(x)
@@ -61,34 +61,34 @@ Geometrically, this identity represents the Pythagorean theorem applied to the t
 \text{6. } \quad \cos(x+y) = \cos(x)\cos(y) - \sin(x)\sin(y)
 \]
 
-> These identities capture the most essential relationships between sine and cosine. They follow directly from the geometry of the unit circle and form the foundation of many trigonometric transformations. For a broader overview, refer to the full collection of trigonometric identities.
+> Essas identidades capturam as relações mais essenciais entre seno e cosseno. Elas decorrem diretamente da geometria do círculo trigonométrico e formam a base de muitas transformações trigonométricas. Para uma visão mais ampla, consulte a coleção completa de identidades trigonométricas.
 
-## Periodicity
+## Periodicidade
 
-Sine and cosine take values between \(-1\) and 1 because the lengths of segments \( \overline{OR} \) and \( \overline{PR} \) cannot exceed the radius, which is equal to 1.
+Seno e cosseno assumem valores entre \(-1\) e 1, pois os comprimentos dos segmentos \( \overline{OR} \) e \( \overline{PR} \) não podem exceder o raio, que é igual a 1.
 
-If an integer multiple of a full revolution is added to an angle \( \theta \), the sine and cosine values remain unchanged because the point \( P \) returns to the same position on the unit circle. From this property, it follows that sine and cosine are periodic functions with a period of \( 2 \pi \):
+Se um múltiplo inteiro de uma volta completa for adicionado a um ângulo \( \theta \), os valores de seno e cosseno permanecem inalterados, pois o ponto \( P \) retorna à mesma posição no círculo trigonométrico. Dessa propriedade segue que seno e cosseno são funções periódicas de período \( 2 \pi \):
 \[ \sin\theta = \sin(\theta + 2 \pi k) \quad k \in \mathbb{Z} \]
 \[ \cos\theta = \cos(\theta + 2 \pi k) \quad k \in \mathbb{Z} \]
-This means that the functions repeat their values every \( 2 \pi \), reflecting the cyclic nature of circular motion.
+Isso significa que as funções repetem seus valores a cada \( 2 \pi \), refletindo a natureza cíclica do movimento circular.
 
-## Tangent and cotangent
+## Tangente e cotangente
 
-The ratio of the sine to the cosine of an angle \(\theta \) is equal to the tangent of that angle:
+A razão entre o seno e o cosseno de um ângulo \(\theta \) é igual à tangente desse ângulo:
 
 \[
 \\tan(\\theta) = \\frac{\\sin(\\theta)}{\\cos(\\theta)}
 \]
 
-The ratio of the cosine to the sine of an angle \(\theta \) is equal to the cotangent of that angle:
+A razão entre o cosseno e o seno de um ângulo \(\theta \) é igual à cotangente desse ângulo:
 
 \[
 \cot(\theta) = \frac{\cos(\theta)}{\sin(\theta)}
 \]
 
-## Common values
+## Valores notáveis
 
-The following tables collect the values of sine at the most frequently encountered angles, expressed in radians.
+As tabelas a seguir reúnem os valores do seno nos ângulos mais frequentemente encontrados, expressos em radianos.
 
 \[
 \begin{align}
@@ -105,7 +105,7 @@ x &= \pi/2   &\quad& \sin(\pi/2) = 1
 \]
 
 
-The following tables collect the values of cosine at the most frequently encountered angles, expressed in radians.
+As tabelas a seguir reúnem os valores do cosseno nos ângulos mais frequentemente encontrados, expressos em radianos.
 
 \[
 \begin{align}
@@ -121,33 +121,33 @@ x &= \pi/2   &\quad& \cos(\pi/2) = 0
 \end{align}
 \]
 
-## Sine and cosine function
+## Função seno e função cosseno
 
-![Sine and cosine graphs](svg/sine-cosine-graph.svg)
+![Gráficos do seno e do cosseno](svg/sine-cosine-graph.svg)
 
-The sine function \(f(x) = \sin(x) \) assigns to each angle \(x\), expressed in radians, its corresponding sine value. Its graph is a periodic wave with a period of \(2 \pi \) and an amplitude of 1, oscillating between -1 and 1. The function \( f(x) = \sin x \) has all real numbers in its domain, but its range is \( -1 \leq \sin(x) \leq 1 \).
+A função seno \(f(x) = \sin(x) \) associa a cada ângulo \(x\), expresso em radianos, o seu valor de seno correspondente. Seu gráfico é uma onda periódica de período \(2 \pi \) e amplitude 1, oscilando entre -1 e 1. A função \( f(x) = \sin x \) tem todos os números reais em seu domínio, mas sua imagem é \( -1 \leq \sin(x) \leq 1 \).
 
-+ Domain: \(x \in \mathbb{R} \)
-+ Range: \(y \in \mathbb{R} : -1 \leq y \leq\ 1 \)
-+ Periodicity: periodic in \(x\) with period \( 2 \pi \)
-+ Parity: odd, \( \sin(-x) = -\sin(x)\)
++ Domínio: \(x \in \mathbb{R} \)
++ Imagem: \(y \in \mathbb{R} : -1 \leq y \leq\ 1 \)
++ Periodicidade: periódica em \(x\) com período \( 2 \pi \)
++ Paridade: ímpar, \( \sin(-x) = -\sin(x)\)
 
-The cosine function \( f(x) = \cos(x) \) assigns to each angle \( x \), expressed in radians, its corresponding cosine value. Its graph is a periodic wave with a period of \( 2 \pi \) and an amplitude of 1, oscillating between -1 and 1. The function \( f(x) = \cos x \) has all real numbers in its domain, but its range is \( -1 \leq \cos(x) \leq 1 \).
+A função cosseno \( f(x) = \cos(x) \) associa a cada ângulo \( x \), expresso em radianos, o seu valor de cosseno correspondente. Seu gráfico é uma onda periódica de período \( 2 \pi \) e amplitude 1, oscilando entre -1 e 1. A função \( f(x) = \cos x \) tem todos os números reais em seu domínio, mas sua imagem é \( -1 \leq \cos(x) \leq 1 \).
 
-+ Domain: \( x \in \mathbb{R} \)
-+ Range: \( y \in \mathbb{R} : -1 \leq y \leq 1 \)
-+ Periodicity: periodic in \( x \) with period \( 2\pi \)
-+ Parity: even, \( \cos(-x) = \cos(x) \)
++ Domínio: \( x \in \mathbb{R} \)
++ Imagem: \( y \in \mathbb{R} : -1 \leq y \leq 1 \)
++ Periodicidade: periódica em \( x \) com período \( 2\pi \)
++ Paridade: par, \( \cos(-x) = \cos(x) \)
 
-## Sine and cosine in the hyperbolic setting
+## Seno e cosseno no contexto hiperbólico
 
-In the circular case, the sine and cosine of an angle \( \theta \) are obtained from the unit circle of radius 1, where the point on the circumference provides the coordinates \( (\cos\theta,\\, \sin\theta) \).A closely related construction exists in the hyperbolic context, where the reference curve is the equilateral hyperbola
+No caso circular, o seno e o cosseno de um ângulo \( \theta \) são obtidos a partir do círculo trigonométrico de raio 1, em que o ponto sobre a circunferência fornece as coordenadas \( (\cos\theta,\\, \sin\theta) \). Uma construção intimamente relacionada existe no contexto hiperbólico, em que a curva de referência é a hipérbole equilátera
 
 \[
 x^{2} - y^{2} = 1
 \]
 
-Here, instead of an angle determined by a circular sector, one considers a hyperbolic sector whose area identifies a parameter \(x\). The point on the hyperbola associated with this area has coordinates:
+Aqui, em vez de um ângulo determinado por um setor circular, considera-se um setor hiperbólico cuja área identifica um parâmetro \(x\). O ponto da hipérbole associado a essa área tem coordenadas:
 
 \[
 \cosh(x) = \frac{e^{x} + e^{-x}}{2}
@@ -156,29 +156,29 @@ Here, instead of an angle determined by a circular sector, one considers a hyper
 \sinh(x) = \frac{e^{x} - e^{-x}}{2}
 \]
 
-These expressions mirror the circular definitions but arise from a different geometric framework. Just as \( \cos\theta \) and \( \sin\theta \) describe how a point moves around the unit circle, the hyperbolic sine and cosine ( \( \sinh(x), \\, \cosh(x) \) )  describe how a point evolves along the hyperbola as the hyperbolic sector grows.
+Essas expressões espelham as definições circulares, mas surgem de um arcabouço geométrico diferente. Assim como \( \cos\theta \) e \( \sin\theta \) descrevem como um ponto se move ao redor do círculo trigonométrico, o seno e o cosseno hiperbólicos ( \( \sinh(x), \\, \cosh(x) \) ) descrevem como um ponto evolui ao longo da hipérbole à medida que o setor hiperbólico cresce.
 
-## Trigonometric structure of complex numbers
+## Estrutura trigonométrica dos números complexos
 
-Sine and cosine are also the building blocks of the trigonometric form of a complex number. Any complex number \( z = a + bi \) can be written as:
+Seno e cosseno também são os blocos de construção da forma trigonométrica de um número complexo. Qualquer número complexo \( z = a + bi \) pode ser escrito como:
 
 \[z = r(\cos\theta + i\sin\theta)\]
 
-where \( r = \sqrt{a^2 + b^2} \) is the modulus and \( \theta = \arctan(b/a) \) is the argument. In this representation, sine and cosine no longer describe a point on a circle, but the direction and magnitude of a complex number in the plane.
+em que \( r = \sqrt{a^2 + b^2} \) é o módulo e \( \theta = \arctan(b/a) \) é o argumento. Nessa representação, seno e cosseno não descrevem mais um ponto sobre um círculo, mas a direção e o módulo de um número complexo no plano.
 
-## Applications in integration
+## Aplicações em integração
 
-The identities and properties of sine and cosine are not limited to trigonometry. They become essential tools in integrals, particularly in the technique known as trigonometric substitution, where expressions of the form:
+As identidades e propriedades do seno e do cosseno não se limitam à trigonometria. Elas se tornam ferramentas essenciais em integrais, particularmente na técnica conhecida como substituição trigonométrica, em que expressões da forma:
 
 \[\sqrt{a^2 - x^2}\]
 \[\sqrt{x^2 + a^2}\]
 \[\sqrt{x^2 - a^2}\]
 
-are simplified by replacing the variable \( x \) with a suitable trigonometric function. The approach works precisely because the Pythagorean identities of sine and cosine turn the expression under the square root into a perfect square, eliminating the radical entirely.
+são simplificadas substituindo a variável \( x \) por uma função trigonométrica adequada. A abordagem funciona justamente porque as identidades pitagóricas do seno e do cosseno transformam a expressão sob a raiz quadrada em um quadrado perfeito, eliminando completamente o radical.
 
-## Orthogonality of sine and cosine
+## Ortogonalidade do seno e do cosseno
 
-Beyond their geometric meaning on the unit circle, sine and cosine possess a deeper analytical property that emerges when they are considered over an entire period. When integrated across a full symmetric interval, trigonometric functions with different frequencies behave independently from one another. This phenomenon is known as orthogonality. More precisely, for any integers \( n \) and \( m \), the following relations hold on the interval \( [-\pi, \pi] \):
+Além de seu significado geométrico no círculo trigonométrico, seno e cosseno possuem uma propriedade analítica mais profunda que emerge quando são considerados ao longo de um período completo. Quando integradas em um intervalo simétrico completo, funções trigonométricas com frequências diferentes comportam-se de maneira independente umas das outras. Esse fenômeno é conhecido como ortogonalidade. Mais precisamente, para quaisquer inteiros \( n \) e \( m \), valem as seguintes relações no intervalo \( [-\pi, \pi] \):
 
 \[
 \begin{aligned}
@@ -197,14 +197,13 @@ Beyond their geometric meaning on the unit circle, sine and cosine possess a dee
 \]
 
 
-These identities express the fact that trigonometric waves with distinct frequencies do not overlap when averaged through integration over \( [-\pi,\pi] \). In other words, the contribution of one frequency disappears when tested against a different one across a complete period. This situation is analogous to perpendicular vectors in Euclidean geometry. There, two vectors are orthogonal if their dot product is zero. Here, the integral:
+Essas identidades expressam o fato de que ondas trigonométricas com frequências distintas não se sobrepõem quando calculadas por média via integração em \( [-\pi,\pi] \). Em outras palavras, a contribuição de uma frequência desaparece quando testada contra uma frequência diferente ao longo de um período completo. Essa situação é análoga à de vetores perpendiculares na geometria euclidiana. Lá, dois vetores são ortogonais se seu produto escalar é zero. Aqui, a integral:
 
 \[
 \langle f, g \rangle =
 \int_{-\pi}^{\pi} f(x)g(x)\\,dx
 \]
 
-plays an analogous role (it acts as an inner product). When this integral vanishes, the functions behave as mutually perpendicular directions in a functional space.
+desempenha um papel análogo (atua como um produto interno). Quando essa integral se anula, as funções comportam-se como direções mutuamente perpendiculares em um espaço de funções.
 
-> This property reveals that sine and cosine form a structurally independent system of oscillations. Because of this orthogonality, it becomes possible to isolate individual harmonic components inside a periodic function, an idea developed systematically in the theory of Fourier Series.
-
+> Essa propriedade revela que seno e cosseno formam um sistema de oscilações estruturalmente independente. Por causa dessa ortogonalidade, torna-se possível isolar componentes harmônicas individuais dentro de uma função periódica, uma ideia desenvolvida sistematicamente na teoria das Séries de Fourier.

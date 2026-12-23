@@ -1,16 +1,16 @@
 [
   {
-    "label": "Determining the Period of Sinusoidal Functions",
-    "section": "Determining the Period of Sinusoidal Functions",
+    "label": "Determinando o período de funções senoidais",
+    "section": "Determinando o período de funções senoidais",
     "subgoals": [
-      "Read the coefficient B in y = A sin(Bx)",
-      "Divide 360 degrees by the absolute value of B",
-      "Count the x-distance from one peak to the next"
+      "Identificar o coeficiente B em y = A sin(Bx)",
+      "Dividir 360 graus pelo valor absoluto de B",
+      "Contar a distância em x de um pico até o próximo"
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "A larger B packs more cycles into the window",
-      "caption": "For y = A sin(Bx), one full cycle spans 2π/|B|. Doubling B from 1 to 2 halves the period from 2π to π, so two complete waves fit between 0 and 2π.",
+      "title": "Um B maior encaixa mais ciclos na janela",
+      "caption": "Para y = A sin(Bx), um ciclo completo abrange 2π/|B|. Dobrar B de 1 para 2 reduz o período pela metade, de 2π para π, de modo que duas ondas completas cabem entre 0 e 2π.",
       "params": {
         "form": "sin",
         "amplitude": 1,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "For y = sin(2x), what is the period?",
+        "question": "Para y = sin(2x), qual é o período?",
         "options": [
           "4π",
           "π",
           "2π"
         ],
         "answer": 1,
-        "explain": "The period is 2π divided by |B|. With B = 2 the period is 2π/2 = π, so the wave repeats twice as often as sin x."
+        "explain": "O período é 2π dividido por |B|. Com B = 2, o período é 2π/2 = π, então a onda se repete duas vezes mais rápido que sin x."
       }
     }
   },
   {
-    "label": "Determining Amplitude",
-    "section": "Determining Amplitude",
+    "label": "Determinando a amplitude",
+    "section": "Determinando a amplitude",
     "subgoals": [
-      "Read A as the factor in front of the sine or cosine",
-      "Drop the sign when A is negative",
-      "Halve the vertical distance between trough and peak"
+      "Identificar A como o fator à frente do seno ou cosseno",
+      "Descartar o sinal quando A é negativo",
+      "Dividir pela metade a distância vertical entre o vale e o pico"
     ]
   },
   {
-    "label": "Identifying the Phase Shift of a Function",
-    "section": "Identifying the Phase Shift of a Function",
+    "label": "Identificando o deslocamento de fase de uma função",
+    "section": "Identificando o deslocamento de fase de uma função",
     "subgoals": [
-      "Write the inside as Bx minus C, not as B times (x minus C)",
-      "Set Bx minus C to zero to find where one cycle starts",
-      "Shift right by C/B when C is positive"
+      "Escrever o interior como Bx menos C, não como B vezes (x menos C)",
+      "Igualar Bx menos C a zero para encontrar onde um ciclo começa",
+      "Deslocar para a direita em C/B quando C é positivo"
     ]
   }
 ]

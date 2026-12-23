@@ -1,19 +1,19 @@
 {
   "concept": "trig.func.secant",
-  "setup": "A right triangle has $\\sec\\theta = [[ratio]]$ and a side adjacent to $\\theta$ of $[[given]]$.",
+  "setup": "Um triângulo retângulo tem $\\sec\\theta = [[ratio]]$ e um cateto adjacente a $\\theta$ de $[[given]]$.",
   "steps": [
     {
       "fact": "ratio",
-      "say": "The secant is the reciprocal of the cosine, so it is the hypotenuse divided by the adjacent side. The hypotenuse is therefore the secant times the adjacent side."
+      "say": "A secante é o inverso do cosseno, então é a hipotenusa dividida pelo cateto adjacente. Portanto, a hipotenusa é a secante multiplicada pelo cateto adjacente."
     },
     {
       "fact": "given",
-      "say": "The adjacent side is $[[given]]$."
+      "say": "O cateto adjacente é $[[given]]$."
     },
     {
       "fact": "answer",
-      "say": "Multiplying gives $[[ratio]] \\times [[given]] = [[answer]]$."
+      "say": "Multiplicando, obtemos $[[ratio]] \\times [[given]] = [[answer]]$."
     }
   ],
-  "answer": "So the hypotenuse is $[[answer]]$."
+  "answer": "Portanto, a hipotenusa é $[[answer]]$."
 }

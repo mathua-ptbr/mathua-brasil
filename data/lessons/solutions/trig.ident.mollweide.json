@@ -1,19 +1,19 @@
 {
   "concept": "trig.ident.mollweide",
-  "setup": "This instance for Mollweide's formulas publishes [[a]], [[b]].",
+  "setup": "Esta instância para as fórmulas de Mollweide publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Mollweide's formulas. The requested value is [[answer]]."
+      "say": "Aplique a relação para as fórmulas de Mollweide. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

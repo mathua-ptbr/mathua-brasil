@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why the ratios do not add",
-    "section": "Two angles at once",
+    "label": "Por que as razões não se somam",
+    "section": "Dois ângulos ao mesmo tempo",
     "subgoals": [
-      "Recognise that the sine of a sum is not the sum of the sines",
-      "Compare the two quantities for a concrete pair of angles",
-      "See that a product of the two angles' ratios is what enters"
+      "Reconhecer que o seno de uma soma não é a soma dos senos",
+      "Comparar as duas quantidades para um par concreto de ângulos",
+      "Perceber que o que entra é um produto das razões dos dois ângulos"
     ]
   },
   {
-    "label": "The four expansions",
-    "section": "The four formulas",
+    "label": "As quatro expansões",
+    "section": "As quatro fórmulas",
     "subgoals": [
-      "Write the sine of a sum and of a difference",
-      "Write the cosine of a sum and of a difference",
-      "Remember that the cosine's difference expands with two plus signs"
+      "Escrever o seno de uma soma e de uma diferença",
+      "Escrever o cosseno de uma soma e de uma diferença",
+      "Lembrar que a diferença do cosseno se expande com dois sinais de mais"
     ]
   },
   {
-    "label": "Two triangles give a value",
-    "section": "Combining two triangles",
+    "label": "Dois triângulos fornecem um valor",
+    "section": "Combinando dois triângulos",
     "subgoals": [
-      "Recover the missing ratio from each right triangle",
-      "Multiply a numerator by a numerator",
-      "Add over the product of the two hypotenuses"
+      "Recuperar a razão que falta em cada triângulo retângulo",
+      "Multiplicar um numerador por um numerador",
+      "Somar sobre o produto das duas hipotenusas"
     ]
   }
 ]

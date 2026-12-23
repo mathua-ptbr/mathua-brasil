@@ -1,15 +1,15 @@
-# Angular Velocity and Linear Speed
+# Velocidade angular e velocidade linear
 
-**Angular velocity:** the rate at which an angle turns, measured in degrees or radians per unit time; multiplying it by the radius gives the linear speed along the circle.
+**Velocidade angular:** a taxa com que um ângulo gira, medida em graus ou radianos por unidade de tempo; multiplicá-la pelo raio fornece a velocidade linear ao longo da circunferência.
 
-## Two rates for one motion
+## Duas taxas para um mesmo movimento
 
-A point moving around a circle has two speeds worth distinguishing. The angular velocity says how fast the central angle sweeps, measured as an angle per unit time. The linear speed says how fast the point itself travels along the arc, measured as a distance per unit time. One full revolution is 360 degrees, or two pi radians, and the arc covered in that revolution is the circumference, so the two rates differ by the radius.
+Um ponto que se move ao redor de uma circunferência tem duas velocidades que vale a pena distinguir. A velocidade angular diz com que rapidez o ângulo central é varrido, medida como um ângulo por unidade de tempo. A velocidade linear diz com que rapidez o próprio ponto percorre o arco, medida como uma distância por unidade de tempo. Uma volta completa é 360 graus, ou dois pi radianos, e o arco percorrido nessa volta é o comprimento da circunferência, de modo que as duas taxas diferem pelo raio.
 
-## Converting between them
+## Convertendo entre elas
 
-If a wheel makes a whole number of revolutions in a given number of seconds, its angular velocity in degrees per second is 360 times the number of revolutions divided by the seconds. Multiplying that by the radius gives the linear speed of a point on the rim. In radians the arithmetic is cleaner, because one revolution is two pi radians and the arc length is the radius times the angle, so the linear speed is simply the radius times the angular velocity with no conversion factor.
+Se uma roda dá um número inteiro de voltas em um determinado número de segundos, sua velocidade angular em graus por segundo é 360 vezes o número de voltas dividido pelos segundos. Multiplicar isso pelo raio fornece a velocidade linear de um ponto na borda. Em radianos, a aritmética é mais simples, porque uma volta é dois pi radianos e o comprimento do arco é o raio vezes o ângulo, então a velocidade linear é simplesmente o raio vezes a velocidade angular, sem fator de conversão.
 
-## Why the distinction matters
+## Por que a distinção importa
 
-The distinction explains why two points on the same rotating disc have the same angular velocity but different linear speeds: the outer point covers more arc in the same time. It is the reason a gear train changes speed at each mesh, since the teeth move at one linear speed while the angular velocities differ with the radii. Problems about wheels, pulleys, belts and satellites are all the same computation, differing only in which of the two rates is given.
+A distinção explica por que dois pontos no mesmo disco em rotação têm a mesma velocidade angular, mas velocidades lineares diferentes: o ponto mais externo percorre mais arco no mesmo tempo. É a razão pela qual um trem de engrenagens muda a velocidade em cada engrenamento, já que os dentes se movem com uma única velocidade linear enquanto as velocidades angulares diferem conforme os raios. Problemas sobre rodas, polias, correias e satélites são todos o mesmo cálculo, diferindo apenas em qual das duas taxas é dada.

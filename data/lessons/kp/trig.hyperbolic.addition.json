@@ -1,29 +1,29 @@
 [
   {
-    "label": "The double-angle formulas",
-    "section": "The double-angle formulas",
+    "label": "As fórmulas do arco duplo",
+    "section": "As fórmulas do arco duplo",
     "subgoals": [
-      "Set both arguments equal",
-      "Evaluate the hyperbolic sine and cosine",
-      "Check the double angle numerically"
+      "Iguale os dois argumentos",
+      "Calcule o seno e o cosseno hiperbólicos",
+      "Verifique o arco duplo numericamente"
     ]
   },
   {
-    "label": "Adding two hyperbolic angles",
-    "section": "Adding two hyperbolic angles",
+    "label": "Somando dois ângulos hiperbólicos",
+    "section": "Somando dois ângulos hiperbólicos",
     "subgoals": [
-      "Apply the sum formula for sinh",
-      "Apply the sum formula for cosh",
-      "Watch the plus sign in the cosine formula"
+      "Aplique a fórmula da soma para senh",
+      "Aplique a fórmula da soma para cossenh",
+      "Atenção ao sinal de mais na fórmula do cosseno"
     ]
   },
   {
-    "label": "Products of sinh and cosh",
-    "section": "Products of sinh and cosh",
+    "label": "Produtos de senh e cossenh",
+    "section": "Produtos de seno e cosseno hiperbólicos",
     "subgoals": [
-      "Turn a sine product into a difference of cosines",
-      "Turn a cosine product into a sum",
-      "Check against the direct product"
+      "Transforme um produto de senos em uma diferença de cossenos",
+      "Transforme um produto de cossenos em uma soma",
+      "Confira com o produto direto"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# The arctangent addition formula
+# A fórmula de adição do arco-tangente
 
-The tangent addition formula gives the tangent of a sum of two arctangents. Its numerator and denominator are simple combinations of the two inputs, but the quadrant needs care.
+A fórmula de adição da tangente fornece a tangente de uma soma de dois arco-tangentes. Seu numerador e seu denominador são combinações simples das duas entradas, mas o quadrante exige cuidado.
 
-## The tangent addition formula
+## A fórmula de adição da tangente
 
-For arctan a plus arctan b, the tangent of the sum is a plus b divided by one minus ab. The numerator is the sum of the two inputs. The denominator is one minus their product.
+Para arco-tangente de a mais arco-tangente de b, a tangente da soma é a mais b dividido por um menos ab. O numerador é a soma das duas entradas. O denominador é um menos o produto delas.
 
-## The denominator and the quadrant
+## O denominador e o quadrante
 
-The denominator can be positive, zero or negative. A zero denominator means the sum is plus or minus pi over two. A negative denominator signals that the principal arctangent value needs a quadrant correction.
+O denominador pode ser positivo, zero ou negativo. Um denominador zero significa que a soma é mais ou menos pi sobre dois. Um denominador negativo indica que o valor principal do arco-tangente precisa de uma correção de quadrante.
 
-## When the correction is needed
+## Quando a correção é necessária
 
-For positive a and b, the sum stays strictly between negative pi over two and pi over two exactly when ab is less than one. When ab is at least one, the sum reaches or crosses the boundary and the correction code is one.
+Para a e b positivos, a soma permanece estritamente entre menos pi sobre dois e pi sobre dois exatamente quando ab é menor que um. Quando ab é pelo menos um, a soma atinge ou ultrapassa a fronteira e o código de correção é um.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.

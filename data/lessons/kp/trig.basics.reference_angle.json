@@ -1,29 +1,29 @@
 [
   {
-    "label": "Using reference angles to rewrite angles",
-    "section": "Using reference angles to rewrite angles",
+    "label": "Usando ângulos de referência para reescrever ângulos",
+    "section": "Uso de ângulos de referência para reescrever ângulos",
     "subgoals": [
-      "Drop to the acute angle alpha against the x-axis",
-      "Strip multiples of 2pi to reach a standard form",
-      "Fix the sign from the quadrant of theta"
+      "Reduzir ao ângulo agudo alfa em relação ao eixo x",
+      "Retirar múltiplos de 2pi para chegar à forma padrão",
+      "Corrigir o sinal a partir do quadrante de teta"
     ]
   },
   {
-    "label": "Reduction formulas for \\\\( \\pi/2 + \\alpha \\\\)",
-    "section": "Reduction formulas for \\\\( \\pi/2 + \\alpha \\\\)",
+    "label": "Fórmulas de redução para \\\\( \\pi/2 + \\alpha \\\\)",
+    "section": "Fórmulas de redução para \\( \\pi/2 + \\alpha \\)",
     "subgoals": [
-      "Rotate alpha past vertical into quadrant II",
-      "Swap to sin(pi/2 + alpha) = cos(alpha), cos = -sin(alpha)",
-      "Read the cosine minus sign off the unit circle"
+      "Girar alfa além da vertical até o quadrante II",
+      "Trocar para sin(pi/2 + alpha) = cos(alpha), cos = -sin(alpha)",
+      "Ler o sinal negativo do cosseno no círculo trigonométrico"
     ]
   },
   {
-    "label": "Reduction formulas for \\\\( \\pi/2 - \\alpha \\\\)",
-    "section": "Reduction formulas for \\\\( \\pi/2 - \\alpha \\\\)",
+    "label": "Fórmulas de redução para \\\\( \\pi/2 - \\alpha \\\\)",
+    "section": "Fórmulas de redução para \\( \\pi/2 - \\alpha \\)",
     "subgoals": [
-      "Fold back from vertical into quadrant I",
-      "Swap to sin(pi/2 - alpha) = cos(alpha), cos = sin(alpha)",
-      "Keep all signs positive inside quadrant I"
+      "Voltar da vertical para o quadrante I",
+      "Trocar para sin(pi/2 - alpha) = cos(alpha), cos = sin(alpha)",
+      "Manter todos os sinais positivos dentro do quadrante I"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three products",
-    "section": "The three products",
+    "label": "Os três produtos",
+    "section": "Os três produtos",
     "subgoals": [
-      "Add or subtract the sum and difference formulas",
-      "Collect the product term",
-      "Divide by two"
+      "Somar ou subtrair as fórmulas de soma e diferença",
+      "Coletar o termo do produto",
+      "Dividir por dois"
     ]
   },
   {
-    "label": "Reading the formulas",
-    "section": "Reading the formulas",
+    "label": "Lendo as fórmulas",
+    "section": "Lendo as fórmulas",
     "subgoals": [
-      "Match the factors to one of the three",
-      "Use the sum and the difference as arguments",
-      "Track the sign of the subtraction"
+      "Associar os fatores a um dos três",
+      "Usar a soma e a diferença como argumentos",
+      "Acompanhar o sinal da subtração"
     ]
   },
   {
-    "label": "Where they are used",
-    "section": "Where they are used",
+    "label": "Onde são usadas",
+    "section": "Onde são usadas",
     "subgoals": [
-      "Convert a product before integrating",
-      "Sum the two elementary integrals",
-      "Read the slow factor as a beat"
+      "Converter um produto antes de integrar",
+      "Somar as duas integrais elementares",
+      "Ler o fator lento como um batimento"
     ]
   }
 ]

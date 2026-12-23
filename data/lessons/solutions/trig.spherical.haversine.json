@@ -1,19 +1,19 @@
 {
   "concept": "trig.spherical.haversine",
-  "setup": "This instance for The haversine formula publishes [[angle]], [[four_hav]].",
+  "setup": "Esta instância para a fórmula de haversine fornece [[angle]], [[four_hav]].",
   "steps": [
     {
       "fact": "angle",
-      "say": "Read [[angle]] from the generated instance."
+      "say": "Leia [[angle]] da instância gerada."
     },
     {
       "fact": "four_hav",
-      "say": "Read [[four_hav]] from the generated instance."
+      "say": "Leia [[four_hav]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for The haversine formula. The requested value is [[answer]]."
+      "say": "Aplique a relação para a fórmula de haversine. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

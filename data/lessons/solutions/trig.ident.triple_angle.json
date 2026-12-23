@@ -1,15 +1,15 @@
 {
   "concept": "trig.ident.triple_angle",
-  "setup": "An angle has sine $[[opp]]/[[hyp]]$ from a right triangle, and you are asked for the sine of three times the angle.",
+  "setup": "Um ângulo tem seno $[[opp]]/[[hyp]]$ a partir de um triângulo retângulo, e pede-se o seno do triplo desse ângulo.",
   "steps": [
     {
       "fact": "opp",
-      "say": "The triple-angle formula for the sine is $\\sin 3t = 3\\sin t - 4\\sin^{3} t$, so it needs only the sine of the original angle, which is $[[opp]]/[[hyp]]$."
+      "say": "A fórmula do arco triplo para o seno é $\\sin 3t = 3\\sin t - 4\\sin^{3} t$, então ela precisa apenas do seno do ângulo original, que é $[[opp]]/[[hyp]]$."
     },
     {
       "fact": "hyp",
-      "say": "Substituting gives $3 \\cdot [[opp]]/[[hyp]] - 4 \\cdot ([[opp]]/[[hyp]])^{3}$, and combining over the common denominator $[[hyp]]^{3}$ leaves [[answer]]."
+      "say": "Substituindo, obtém-se $3 \\cdot [[opp]]/[[hyp]] - 4 \\cdot ([[opp]]/[[hyp]])^{3}$, e reduzindo ao denominador comum $[[hyp]]^{3}$ chega-se a [[answer]]."
     }
   ],
-  "answer": "So the sine of three times the angle is [[answer]]."
+  "answer": "Portanto, o seno do triplo do ângulo é [[answer]]."
 }

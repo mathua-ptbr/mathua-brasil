@@ -1,29 +1,29 @@
 [
   {
-    "label": "The gradian scale",
-    "section": "The gradian scale",
+    "label": "A escala em grados",
+    "section": "A escala em grados",
     "subgoals": [
-      "Count 400 gradians in a turn",
-      "Relate one gradian to 0.9 degrees",
-      "Place a right angle at 100 gradians"
+      "Contar 400 grados em uma volta",
+      "Relacionar um grado a 0,9 grau",
+      "Posicionar um ângulo reto em 100 grados"
     ]
   },
   {
-    "label": "Converting degrees and gradians",
-    "section": "Converting degrees and gradians",
+    "label": "Converter graus e grados",
+    "section": "Convertendo graus e grados",
     "subgoals": [
-      "Multiply gradians by 0.9",
-      "Divide degrees by 0.9",
-      "Keep the direction of the conversion clear"
+      "Multiplicar grados por 0,9",
+      "Dividir graus por 0,9",
+      "Manter clara a direção da conversão"
     ]
   },
   {
-    "label": "A right angle in gradians",
-    "section": "A right angle in gradians",
+    "label": "Um ângulo reto em grados",
+    "section": "Um ângulo reto em grados",
     "subgoals": [
-      "Anchor the right angle at 100",
-      "Convert a triangle's angles",
-      "Check against the radian value"
+      "Ancorar o ângulo reto em 100",
+      "Converter os ângulos de um triângulo",
+      "Conferir com o valor em radianos"
     ]
   }
 ]

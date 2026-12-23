@@ -1,19 +1,19 @@
 {
   "concept": "trig.spherical.excess",
-  "setup": "This instance for Spherical excess and area publishes [[A]], [[B]].",
+  "setup": "Esta instância para excesso esférico e área publica [[A]], [[B]].",
   "steps": [
     {
       "fact": "A",
-      "say": "Read [[A]] from the generated instance."
+      "say": "Leia [[A]] da instância gerada."
     },
     {
       "fact": "B",
-      "say": "Read [[B]] from the generated instance."
+      "say": "Leia [[B]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Spherical excess and area. The requested value is [[answer]]."
+      "say": "Aplique a relação para excesso esférico e área. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

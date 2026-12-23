@@ -1,15 +1,15 @@
 {
   "concept": "trig.hyperbolic.inverse",
-  "setup": "You are given $\\sinh x = [[opp]]/[[adj]]$ and asked for $\\cosh x$.",
+  "setup": "Você recebe $\\sinh x = [[opp]]/[[adj]]$ e deve encontrar $\\cosh x$.",
   "steps": [
     {
       "fact": "opp",
-      "say": "The basic hyperbolic identity is $\\cosh^{2} x - \\sinh^{2} x = 1$, so the square of the hyperbolic cosine is one more than the square of the given value."
+      "say": "A identidade hiperbólica fundamental é $\\cosh^{2} x - \\sinh^{2} x = 1$, então o quadrado do cosseno hiperbólico é uma unidade maior que o quadrado do valor dado."
     },
     {
       "fact": "adj",
-      "say": "With $\\sinh x = [[opp]]/[[adj]]$ and hypotenuse [[hyp]], the square root of one plus $[[opp]]^{2}/[[adj]]^{2}$ is $[[hyp]]/[[adj]]$, which is [[answer]]."
+      "say": "Com $\\sinh x = [[opp]]/[[adj]]$ e hipotenusa [[hyp]], a raiz quadrada de um mais $[[opp]]^{2}/[[adj]]^{2}$ é $[[hyp]]/[[adj]]$, que é [[answer]]."
     }
   ],
-  "answer": "So $\\cosh x = [[answer]]$."
+  "answer": "Portanto, $\\cosh x = [[answer]]$."
 }

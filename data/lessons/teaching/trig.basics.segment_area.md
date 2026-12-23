@@ -1,26 +1,25 @@
-# Areas of Circular Segments
+# Áreas de Segmentos Circulares
 
-## Sector and Triangle
+## Setor e Triângulo
 
-A circular segment is the region between a chord and its arc. It is the sector minus the triangle formed by the two radii and the chord.
+Um segmento circular é a região entre uma corda e seu arco. É o setor menos o triângulo formado pelos dois raios e pela corda.
 
-The sector area is the fraction of the circle given by the central angle, and the triangle area uses half the product of the radii and the sine of the angle.
+A área do setor é a fração do círculo dada pelo ângulo central, e a área do triângulo usa metade do produto dos raios pelo seno do ângulo.
 
-For a right central angle, the triangle is right isosceles and its area is half the square of the radius.
+Para um ângulo central reto, o triângulo é retângulo isósceles e sua área é metade do quadrado do raio.
 
-## Computing a Segment
+## Calculando um Segmento
 
-Subtract the triangle area from the sector area, keeping the same units throughout.
+Subtraia a área do triângulo da área do setor, mantendo as mesmas unidades em todo o cálculo.
 
-For a 90 degree angle, the sector is a quarter of the circle and the triangle is half the square of the radius.
+Para um ângulo de 90 graus, o setor é um quarto do círculo e o triângulo é metade do quadrado do raio.
 
-An exact answer may contain pi. A decimal answer should state the number of places used.
+Uma resposta exata pode conter pi. Uma resposta decimal deve indicar o número de casas utilizadas.
 
-## Recovering a Radius
+## Recuperando um Raio
 
-If the segment area and angle are known, work backward through the sector and triangle formulas.
+Se a área do segmento e o ângulo são conhecidos, trabalhe de trás para frente pelas fórmulas do setor e do triângulo.
 
-For a quarter circle, the sector area coefficient is pi times the radius squared divided by four, which makes the radius easy to isolate.
+Para um quarto de círculo, o coeficiente da área do setor é pi vezes o raio ao quadrado dividido por quatro, o que torna o raio fácil de isolar.
 
-Check that the recovered radius is positive and that the segment area is smaller than the sector area.
-
+Verifique se o raio recuperado é positivo e se a área do segmento é menor que a área do setor.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The four-step cycle",
-    "section": "The four-step cycle",
+    "label": "O ciclo de quatro etapas",
+    "section": "O ciclo de quatro passos",
     "subgoals": [
-      "Differentiate four times to return to the start",
-      "Reduce the order modulo four",
-      "Name the function the remainder selects"
+      "Derivar quatro vezes para retornar ao início",
+      "Reduzir a ordem módulo quatro",
+      "Nomear a função que o resto seleciona"
     ]
   },
   {
-    "label": "Derivatives of a scaled angle",
-    "section": "Derivatives of a scaled angle",
+    "label": "Derivadas de um ângulo escalonado",
+    "section": "Derivadas de um ângulo com escala",
     "subgoals": [
-      "Bring down the inner factor at each step",
-      "Track the power of the scale",
-      "Evaluate the result at zero"
+      "Trazer o fator interno a cada etapa",
+      "Acompanhar a potência da escala",
+      "Calcular o valor da expressão em zero"
     ]
   },
   {
-    "label": "The pattern at zero",
-    "section": "The pattern at zero",
+    "label": "O padrão em zero",
+    "section": "O padrão em zero",
     "subgoals": [
-      "List the values of the derivatives at zero",
-      "Use the remainder to fix the sign",
-      "Compare the starting values of sine and cosine"
+      "Listar os valores das derivadas em zero",
+      "Usar o resto para fixar o sinal",
+      "Comparar os valores iniciais do seno e do cosseno"
     ]
   }
 ]

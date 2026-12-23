@@ -1,60 +1,60 @@
-## Introduction
+## Introdução
 
-> The geometric construction of the cosecant from the unit circle is developed in secant and cosecant. Here, the cosecant is treated as a real function of a real variable.
+> A construção geométrica da cossecante a partir do círculo trigonométrico é desenvolvida em secante e cossecante. Aqui, a cossecante é tratada como uma função real de variável real.
 
-The cosecant function $f(x) = \csc(x)$ assigns to each angle $x,$ measured in radians, the reciprocal of its sine value, defined wherever $\sin(x) \neq 0.$ Its graph is a periodic curve with period $2\pi$ and has vertical asymptotes where the sine of $x$ vanishes, at $x = k\pi$ with $k \in \mathbb{Z}.$ The domain is the set of all real numbers except these points, and the range is $(-\infty, -1] \cup [1, +\infty).$
+A função cossecante $f(x) = \csc(x)$ associa a cada ângulo $x,$ medido em radianos, o inverso do seu valor de seno, definida onde $\sin(x) \neq 0.$ Seu gráfico é uma curva periódica de período $2\pi$ e tem assíntotas verticais onde o seno de $x$ se anula, em $x = k\pi$ com $k \in \mathbb{Z}.$ O domínio é o conjunto de todos os números reais exceto esses pontos, e a imagem é $(-\infty, -1] \cup [1, +\infty).$
 
 ![IMG. 1](/diagrams/algebrica/secant-and-cosecant-4.svg)
 
 
-The cosecant is the reciprocal of the sine, so it stays bounded where the sine is near $\pm 1$ and grows without bound as the sine approaches zero:
+A cossecante é o inverso do seno, então ela permanece limitada onde o seno está próximo de $\pm 1$ e cresce sem limite à medida que o seno se aproxima de zero:
 
 $$\csc(x) = \frac{1}{\sin(x)}$$
 
-Because the sine never exceeds 1 in absolute value, its reciprocal never falls between $-1$ and 1, and each branch reaches a single extremum of 1 or $-1$ where the sine equals $\pm 1$ before diverging toward the neighbouring asymptotes.
+Como o seno nunca ultrapassa 1 em valor absoluto, seu inverso nunca fica entre $-1$ e 1, e cada ramo atinge um único extremo de 1 ou $-1$ onde o seno é igual a $\pm 1$ antes de divergir em direção às assíntotas vizinhas.
 
-## Properties
+## Propriedades
 
-The following properties of the cosecant function follow from its definition as the reciprocal of the sine.
+As propriedades a seguir da função cossecante decorrem de sua definição como o inverso do seno.
 
-+ Domain: $\{\ x \in \mathbb{R} \mid x \neq k\pi \ \text{ for all } k \in \mathbb{Z} \ \}$
-+ Range: $y \in (-\infty, -1] \cup [1, +\infty)$
-+ Periodicity: periodic in $x$ with period $2\pi$
-+ Parity: odd, with $\csc(-x) = -\csc(x)$
-+ The graph has vertical asymptotes at $x = k\pi$ with $k \in \mathbb{Z}$
++ Domínio: $\{\ x \in \mathbb{R} \mid x \neq k\pi \ \text{ para todo } k \in \mathbb{Z} \ \}$
++ Imagem: $y \in (-\infty, -1] \cup [1, +\infty)$
++ Periodicidade: periódica em $x$ com período $2\pi$
++ Paridade: ímpar, com $\csc(-x) = -\csc(x)$
++ O gráfico tem assíntotas verticais em $x = k\pi$ com $k \in \mathbb{Z}$
 
-## Relation with the cotangent
+## Relação com a cotangente
 
-The cosecant and the cotangent are tied by a Pythagorean identity. Dividing $\sin^2(x) + \cos^2(x) = 1$ by $\sin^2(x)$ and using the reciprocal definitions gives:
+A cossecante e a cotangente estão ligadas por uma identidade fundamental. Dividindo $\sin^2(x) + \cos^2(x) = 1$ por $\sin^2(x)$ e usando as definições de inverso, obtemos:
 
 $$\csc^2(x) = 1 + \cot^2(x)$$
 
-The two functions share the same vertical asymptotes, and the cosecant grows together with the cotangent.
+As duas funções compartilham as mesmas assíntotas verticais, e a cossecante cresce junto com a cotangente.
 
-## Limits, derivatives, and integrals of the cosecant function
+## Limites, derivadas e integrais da função cossecante
 
-Near $x = \pi/2$ the sine reaches its maximum, so the cosecant takes its least positive value:
+Perto de $x = \pi/2$ o seno atinge seu máximo, então a cossecante assume seu menor valor positivo:
 
 $$\lim_{x \to \frac{\pi}{2}} \csc(x) = 1$$
 
-The behaviour near the vertical asymptote at the origin is described by one-sided limits. As $x$ approaches 0 from the right the sine is positive and tends to zero, so the function grows without bound,
+O comportamento perto da assíntota vertical na origem é descrito por limites laterais. À medida que $x$ se aproxima de 0 pela direita, o seno é positivo e tende a zero, então a função cresce sem limite,
 
 $$\lim_{x \to 0^+} \csc(x) = +\infty$$
 
-while from the left the sine is negative and the values diverge to negative infinity,
+enquanto pela esquerda o seno é negativo e os valores divergem para menos infinito,
 
 $$\lim_{x \to 0^-} \csc(x) = -\infty$$
 
-The function is continuous and differentiable on its domain. Its derivative is:
+A função é contínua e diferenciável em seu domínio. Sua derivada é:
 
 $$\frac{d}{dx}\csc(x) = -\csc(x)\cot(x)$$
 
-The indefinite integral is:
+A integral indefinida é:
 
 $$\int \csc(x) \ dx = -\ln\left|\csc(x) + \cot(x)\right| + c$$
 
-> A broader treatment of trigonometric integrals, with the transformation and substitution techniques for the more complex cases, is given in trigonometric function integrals.
+> Um tratamento mais amplo das integrais trigonométricas, com as técnicas de transformação e substituição para os casos mais complexos, é apresentado em integrais de funções trigonométricas.
 
-The cosecant function can also be written using imaginary numbers. With $e^{ix}$ the exponential function of base $e$ and $i$ the imaginary unit, Euler's formula gives:
+A função cossecante também pode ser escrita usando números imaginários. Com $e^{ix}$ a função exponencial de base $e$ e $i$ a unidade imaginária, a fórmula de Euler fornece:
 
 $$\csc(x) = \frac{2i}{e^{ix} - e^{-ix}}$$

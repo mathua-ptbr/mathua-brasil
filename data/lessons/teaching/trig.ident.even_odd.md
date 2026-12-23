@@ -1,26 +1,25 @@
-# Even and Odd Trigonometric Identities
+# Identidades trigonométricas pares e ímpares
 
-## Even Functions
+## Funções pares
 
-Cosine and secant are even: cos(-x) = cos(x) and sec(-x) = sec(x). Their graphs are symmetric about the vertical axis.
+Cosseno e secante são pares: cos(-x) = cos(x) e sec(-x) = sec(x). Seus gráficos são simétricos em relação ao eixo vertical.
 
-An even function satisfies f(-x) = f(x) for every value in its domain.
+Uma função par satisfaz f(-x) = f(x) para todo valor em seu domínio.
 
-The even property lets a negative angle be replaced by its positive counterpart without changing the value.
+A propriedade de paridade permite substituir um ângulo negativo por seu correspondente positivo sem alterar o valor.
 
-## Odd Functions
+## Funções ímpares
 
-Sine, tangent, cosecant and cotangent are odd: sin(-x) = -sin(x), and the same sign change applies to the other three.
+Seno, tangente, cossecante e cotangente são ímpares: sin(-x) = -sin(x), e a mesma mudança de sinal se aplica às outras três.
 
-An odd function satisfies f(-x) = -f(x). Its graph has half-turn symmetry about the origin.
+Uma função ímpar satisfaz f(-x) = -f(x). Seu gráfico tem simetria de meia-volta em relação à origem.
 
-The odd property is useful when simplifying expressions with negative angles or when integrating over symmetric intervals.
+A propriedade de imparidade é útil ao simplificar expressões com ângulos negativos ou ao integrar em intervalos simétricos.
 
-## Using the Identities
+## Usando as identidades
 
-Apply the even or odd property before combining terms. A sign error at this stage propagates through the whole simplification.
+Aplique a propriedade de paridade ou imparidade antes de combinar termos. Um erro de sinal nessa etapa se propaga por toda a simplificação.
 
-Sine squared is even because the two sign changes cancel: sin(-x) squared equals sin(x) squared.
+O seno ao quadrado é par porque as duas mudanças de sinal se cancelam: sin(-x) ao quadrado é igual a sin(x) ao quadrado.
 
-Classify each function in an expression first, then rewrite the expression and check one numerical value.
-
+Classifique cada função em uma expressão primeiro, depois reescreva a expressão e verifique um valor numérico.

@@ -1,16 +1,16 @@
 [
   {
-    "label": "Midline and Amplitude",
-    "section": "Midline and Amplitude",
+    "label": "Linha média e amplitude",
+    "section": "Linha média e amplitude",
     "subgoals": [
-      "A sinusoidal graph oscillates around a midline.",
-      "If the maximum is 9 and the minimum is 3, the midline is 6 and the amplitude is 3.",
-      "The midline is a vertical shift, so it appears as a constant added to the sine or cosine term."
+      "Um gráfico senoidal oscila em torno de uma linha média.",
+      "Se o máximo é 9 e o mínimo é 3, a linha média é 6 e a amplitude é 3.",
+      "A linha média é um deslocamento vertical, então ela aparece como uma constante somada ao termo do seno ou do cosseno."
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "Maximum and minimum recover the midline",
-      "caption": "A wave with maximum 9 and minimum 3 has midline (9 + 3)/2 = 6 and amplitude (9 − 3)/2 = 3. The graph shows y = 3 sin x + 6 oscillating about y = 6.",
+      "title": "Máximo e mínimo recuperam a linha média",
+      "caption": "Uma onda com máximo 9 e mínimo 3 tem linha média (9 + 3)/2 = 6 e amplitude (9 − 3)/2 = 3. O gráfico mostra y = 3 sin x + 6 oscilando em torno de y = 6.",
       "params": {
         "form": "sin",
         "amplitude": 3,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "A sinusoidal wave runs from a minimum of 3 to a maximum of 9. What are its midline and amplitude?",
+        "question": "Uma onda senoidal vai de um mínimo de 3 a um máximo de 9. Quais são a sua linha média e a sua amplitude?",
         "options": [
-          "Midline 6, amplitude 3",
-          "Midline 3, amplitude 6",
-          "Midline 12, amplitude 3"
+          "Linha média 6, amplitude 3",
+          "Linha média 3, amplitude 6",
+          "Linha média 12, amplitude 3"
         ],
         "answer": 0,
-        "explain": "The midline is the average of the maximum and minimum: (9 + 3)/2 = 6. The amplitude is half the distance between them: (9 − 3)/2 = 3."
+        "explain": "A linha média é a média entre o máximo e o mínimo: (9 + 3)/2 = 6. A amplitude é metade da distância entre eles: (9 − 3)/2 = 3."
       }
     }
   },
   {
-    "label": "Period and Frequency",
-    "section": "Period and Frequency",
+    "label": "Período e frequência",
+    "section": "Período e frequência",
     "subgoals": [
-      "The period is the horizontal length of one complete cycle.",
-      "Frequency counts cycles per unit and is the reciprocal of the period.",
-      "A phase shift moves the cycle left or right without changing its shape, amplitude or period."
+      "O período é o comprimento horizontal de um ciclo completo.",
+      "A frequência conta ciclos por unidade e é o inverso do período.",
+      "Um deslocamento de fase move o ciclo para a esquerda ou para a direita sem alterar sua forma, sua amplitude ou seu período."
     ]
   },
   {
-    "label": "Building a Model",
-    "section": "Building a Model",
+    "label": "Construindo um modelo",
+    "section": "Construindo um modelo",
     "subgoals": [
-      "Choose sine or cosine according to the starting value, then set amplitude, period, phase shift and midline in that order.",
-      "Test the model at the start, at a quarter period and at half a period.",
-      "State the domain in which the model makes sense; a periodic model may not apply outside the observed interval."
+      "Escolha seno ou cosseno de acordo com o valor inicial e, em seguida, defina amplitude, período, deslocamento de fase e linha média nessa ordem.",
+      "Teste o modelo no início, em um quarto de período e em meio período.",
+      "Declare o domínio em que o modelo faz sentido; um modelo periódico pode não se aplicar fora do intervalo observado."
     ]
   }
 ]

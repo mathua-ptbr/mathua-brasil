@@ -1,29 +1,29 @@
-# Integrals of hyperbolic functions
+# Integrais de funções hiperbólicas
 
-The hyperbolic functions have elementary antiderivatives that follow directly from their derivatives.
+As funções hiperbólicas têm primitivas elementares que decorrem diretamente de suas derivadas.
 
-## The basic antiderivatives
+## As primitivas básicas
 
-Reading the derivative table backwards gives \(\int\sinh x\,dx = \cosh x + C\),
-\(\int\cosh x\,dx = \sinh x + C\) and \(\int \operatorname{sech}^{2}x\,dx = \tanh x + C\). At
-\(x = 1\) the antiderivative \(\sinh x\) equals 1.1752, while its derivative there,
-\(\cosh 1 = 1.5431\), is the integrand. No sign appears in these integrals, because the derivative
-of \(\cosh\) is plus \(\sinh\). A table of derivatives read from right to left is all the table of
-integrals that is needed.
+Ler a tabela de derivadas de trás para frente fornece \(\int\sinh x\,dx = \cosh x + C\),
+\(\int\cosh x\,dx = \sinh x + C\) e \(\int \operatorname{sech}^{2}x\,dx = \tanh x + C\). Em
+\(x = 1\) a primitiva \(\sinh x\) é igual a 1,1752, enquanto sua derivada nesse ponto,
+\(\cosh 1 = 1,5431\), é o integrando. Nenhum sinal aparece nessas integrais, porque a derivada
+de \(\cosh\) é mais \(\sinh\). Uma tabela de derivadas lida da direita para a esquerda é toda a tabela de
+integrais de que se precisa.
 
-## Definite integrals
+## Integrais definidas
 
-Over the interval from 0 to 1, the integral of \(\cosh x\) is \(\sinh 1 \approx 1.1752\), while
-the integral of \(\sinh x\) is \(\cosh 1 - \cosh 0 \approx 1.5431 - 1 = 0.5431\). The second is
-the smaller because the hyperbolic sine starts at 0 and the hyperbolic cosine starts at 1. Both
-answers are positive, as the graphs demand.
+No intervalo de 0 a 1, a integral de \(\cosh x\) é \(\sinh 1 \approx 1,1752\), enquanto
+a integral de \(\sinh x\) é \(\cosh 1 - \cosh 0 \approx 1,5431 - 1 = 0,5431\). A segunda é
+a menor porque o seno hiperbólico começa em 0 e o cosseno hiperbólico começa em 1. Ambas
+as respostas são positivas, como os gráficos exigem.
 
-## The chain rule case
+## O caso da regra da cadeia
 
-A scaled argument brings a reciprocal factor. For \(\cosh 3x\) the antiderivative is
-\(\frac{1}{3}\sinh 3x\), so the integral from 0 to 1 is \(\frac{1}{3}\sinh 3 \approx 3.339\). For
-\(\sinh 2x\) it is \(\frac{1}{2}\cosh 2x\), so the integral from 0 to 1 is
-\(\frac{1}{2}(\cosh 2 - 1) \approx 1.381\).
+Um argumento multiplicado por uma constante traz um fator recíproco. Para \(\cosh 3x\) a primitiva é
+\(\frac{1}{3}\sinh 3x\), então a integral de 0 a 1 é \(\frac{1}{3}\sinh 3 \approx 3,339\). Para
+\(\sinh 2x\) ela é \(\frac{1}{2}\cosh 2x\), então a integral de 0 a 1 é
+\(\frac{1}{2}(\cosh 2 - 1) \approx 1,381\).
 
-Sketch the integrand to check the signs, then differentiate the answer to check the factor in
-front of it.
+Esboce o integrando para conferir os sinais, depois derive a resposta para conferir o fator
+à frente dela.

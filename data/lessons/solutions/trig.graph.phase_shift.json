@@ -1,23 +1,23 @@
 {
   "concept": "trig.graph.phase_shift",
-  "setup": "The function is $y = [[a]]\\sin([[inner]])$.",
+  "setup": "A função é $y = [[a]]\\sin([[inner]])$.",
   "steps": [
     {
       "fact": "b",
-      "say": "The coefficient on $x$ is [[b]] and the constant inside is $[[c_signed]]^{\\circ}$, so the shift is found by asking where the argument reaches zero."
+      "say": "O coeficiente de $x$ é [[b]] e a constante dentro do argumento é $[[c_signed]]^{\\circ}$, então o deslocamento é encontrado perguntando onde o argumento se anula."
     },
     {
       "fact": "inner",
-      "say": "Setting the argument to zero, $[[inner]] = 0$, leaves $[[b]]x = [[c_signed]]^{\\circ}$."
+      "say": "Igualando o argumento a zero, $[[inner]] = 0$, obtemos $[[b]]x = [[c_signed]]^{\\circ}$."
     },
     {
       "fact": "shift",
-      "say": "Dividing by the coefficient gives $x = [[value]]^{\\circ}$, so the wave begins there: it is shifted [[shift]] degrees to the [[dir]]."
+      "say": "Dividindo pelo coeficiente, obtemos $x = [[value]]^{\\circ}$, então a onda começa aí: ela está deslocada [[shift]] graus para a [[dir]]."
     },
     {
       "fact": "dir",
-      "say": "A shift to the right counts as positive and a shift to the left as negative, so the signed phase shift is [[value]]."
+      "say": "Um deslocamento para a direita conta como positivo e um deslocamento para a esquerda como negativo, então o deslocamento de fase com sinal é [[value]]."
     }
   ],
-  "answer": "So the phase shift is [[value]] degrees."
+  "answer": "Portanto, o deslocamento de fase é [[value]] graus."
 }

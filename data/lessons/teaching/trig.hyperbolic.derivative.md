@@ -1,15 +1,15 @@
-# Derivatives of Hyperbolic Functions
+# Derivadas das Funções Hiperbólicas
 
-**Hyperbolic derivative:** the derivative of the hyperbolic sine is the hyperbolic cosine, the derivative of the hyperbolic cosine is the hyperbolic sine, and the derivative of the hyperbolic tangent is the hyperbolic secant squared.
+**Derivada hiperbólica:** a derivada do seno hiperbólico é o cosseno hiperbólico, a derivada do cosseno hiperbólico é o seno hiperbólico, e a derivada da tangente hiperbólica é a secante hiperbólica ao quadrado.
 
-## The two basic derivatives
+## As duas derivadas básicas
 
-Differentiating the definitions in terms of exponentials gives the hyperbolic sine derivative as the hyperbolic cosine and the hyperbolic cosine derivative as the hyperbolic sine, with no sign change in either. This is the one place the hyperbolic functions are simpler than the trigonometric ones, where differentiating the cosine produces a minus sine. The absence of the sign change is what makes the hyperbolic functions the natural solutions of the equation in which a function equals its own second derivative.
+Derivar as definições em termos de exponenciais fornece a derivada do seno hiperbólico como o cosseno hiperbólico e a derivada do cosseno hiperbólico como o seno hiperbólico, sem mudança de sinal em nenhuma delas. Este é o único ponto em que as funções hiperbólicas são mais simples que as trigonométricas, nas quais derivar o cosseno produz um seno com sinal negativo. A ausência da mudança de sinal é o que torna as funções hiperbólicas as soluções naturais da equação em que uma função é igual à sua própria derivada segunda.
 
-## The quotient derivatives
+## As derivadas por quociente
 
-The hyperbolic tangent is the hyperbolic sine over the hyperbolic cosine, so the quotient rule gives the hyperbolic secant squared, which is also one minus the hyperbolic tangent squared. The hyperbolic cotangent gives minus the hyperbolic cosecant squared, the hyperbolic secant gives minus the secant times the tangent, and the hyperbolic cosecant gives minus the cosecant times the cotangent. The signs follow the pattern of the trigonometric derivatives but with the roles of the two basic functions exchanged.
+A tangente hiperbólica é o seno hiperbólico sobre o cosseno hiperbólico, então a regra do quociente fornece a secante hiperbólica ao quadrado, que também é um menos a tangente hiperbólica ao quadrado. A cotangente hiperbólica fornece menos a cossecante hiperbólica ao quadrado, a secante hiperbólica fornece menos a secante vezes a tangente, e a cossecante hiperbólica fornece menos a cossecante vezes a cotangente. Os sinais seguem o padrão das derivadas trigonométricas, mas com os papéis das duas funções básicas trocados.
 
-## Chain rule and uses
+## Regra da cadeia e aplicações
 
-Composing a hyperbolic function with an inner function multiplies the derivative by the inner derivative, exactly as for any other function. The derivatives are what make the hyperbolic functions useful in integration, because an integral of a hyperbolic sine is a hyperbolic cosine with no sign to correct. They also appear in the solutions of the wave and heat equations on unbounded domains, where the exponential growth of the hyperbolic functions matches the growth of the solutions.
+Compor uma função hiperbólica com uma função interna multiplica a derivada pela derivada da função interna, exatamente como para qualquer outra função. As derivadas são o que torna as funções hiperbólicas úteis na integração, porque uma integral de um seno hiperbólico é um cosseno hiperbólico sem sinal a corrigir. Elas também aparecem nas soluções das equações da onda e do calor em domínios ilimitados, onde o crescimento exponencial das funções hiperbólicas corresponde ao crescimento das soluções.

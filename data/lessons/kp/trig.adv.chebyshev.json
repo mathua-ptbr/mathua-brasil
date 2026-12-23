@@ -1,29 +1,29 @@
 [
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "State the relation for chebyshev polynomials of the first kind",
-      "Identify the quantities in the the recurrence step",
-      "Carry out the the recurrence computation"
+      "Enunciar a relação para os polinômios de Chebyshev de primeiro tipo",
+      "Identificar as quantidades na etapa da recorrência",
+      "Realizar o cálculo da recorrência"
     ]
   },
   {
-    "label": "Values at special points",
-    "section": "Values at special points",
+    "label": "Valores em pontos especiais",
+    "section": "Valores em pontos especiais",
     "subgoals": [
-      "State the relation for chebyshev polynomials of the first kind",
-      "Identify the quantities in the values at special points step",
-      "Carry out the values at special points computation"
+      "Enunciar a relação para os polinômios de Chebyshev de primeiro tipo",
+      "Identificar as quantidades na etapa dos valores em pontos especiais",
+      "Realizar o cálculo dos valores em pontos especiais"
     ]
   },
   {
-    "label": "The leading coefficient",
-    "section": "The leading coefficient",
+    "label": "O coeficiente líder",
+    "section": "O coeficiente líder",
     "subgoals": [
-      "State the relation for chebyshev polynomials of the first kind",
-      "Identify the quantities in the the leading coefficient step",
-      "Carry out the the leading coefficient computation"
+      "Enunciar a relação para os polinômios de Chebyshev de primeiro tipo",
+      "Identificar as quantidades na etapa do coeficiente líder",
+      "Realizar o cálculo do coeficiente líder"
     ]
   }
 ]

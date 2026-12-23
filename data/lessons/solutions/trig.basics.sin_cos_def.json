@@ -1,15 +1,15 @@
 {
   "concept": "trig.basics.sin_cos_def",
-  "setup": "This is a right triangle with two of its sides given.",
+  "setup": "Este é um triângulo retângulo com dois de seus lados dados.",
   "steps": [
     {
       "fact": "hyp",
-      "say": "Sine is the ratio opposite over hypotenuse, cosine is adjacent over hypotenuse — both measured against the same side, the hypotenuse [[hyp]], which is the longest."
+      "say": "O seno é a razão entre o cateto oposto e a hipotenusa, o cosseno é a razão entre o cateto adjacente e a hipotenusa — ambos medidos em relação ao mesmo lado, a hipotenusa [[hyp]], que é o maior lado."
     },
     {
       "fact": "num",
-      "say": "Dividing and reducing gives [[num]]/[[den]]."
+      "say": "Dividindo e simplificando, obtemos [[num]]/[[den]]."
     }
   ],
-  "answer": "The ratio is [[num]]/[[den]]."
+  "answer": "A razão é [[num]]/[[den]]."
 }

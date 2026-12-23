@@ -1,29 +1,29 @@
 [
   {
-    "label": "Maximum and minimum of the envelope",
-    "section": "Maximum and minimum of the envelope",
+    "label": "Máximo e mínimo da envoltória",
+    "section": "Máximo e mínimo do envelope",
     "subgoals": [
-      "Read the amplitude from the slow factor",
-      "Find its largest value",
-      "Find its smallest value"
+      "Ler a amplitude a partir do fator lento",
+      "Encontrar seu maior valor",
+      "Encontrar seu menor valor"
     ]
   },
   {
-    "label": "The spread of a modulated wave",
-    "section": "The spread of a modulated wave",
+    "label": "A largura de uma onda modulada",
+    "section": "A largura de uma onda modulada",
     "subgoals": [
-      "Double the amplitude to get the spread",
-      "Evaluate the spread at the widest point",
-      "Evaluate it at the narrowest point"
+      "Dobrar a amplitude para obter a largura",
+      "Calcular a largura no ponto mais largo",
+      "Calculá-la no ponto mais estreito"
     ]
   },
   {
-    "label": "Sketching the envelope",
-    "section": "Sketching the envelope",
+    "label": "Esboçando a envoltória",
+    "section": "Esboçando o envelope",
     "subgoals": [
-      "Draw the two slow curves",
-      "Mark the carrier period",
-      "Fit each crest to the curve"
+      "Desenhar as duas curvas lentas",
+      "Marcar o período da portadora",
+      "Ajustar cada crista à curva"
     ]
   }
 ]

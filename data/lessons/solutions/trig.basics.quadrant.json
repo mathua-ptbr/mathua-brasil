@@ -1,15 +1,15 @@
 {
   "concept": "trig.basics.quadrant",
-  "setup": "The angle given is [[angle]]°.",
+  "setup": "O ângulo dado é [[angle]]°.",
   "steps": [
     {
       "fact": "angle",
-      "say": "The quadrant boundaries are the multiples of 90°, because each quadrant is a quarter-turn: quadrant 1 runs from 0° to 90°, quadrant 2 from 90° to 180°, quadrant 3 from 180° to 270°, and quadrant 4 from 270° to 360°."
+      "say": "Os limites dos quadrantes são os múltiplos de 90°, porque cada quadrante é um quarto de volta: o quadrante 1 vai de 0° a 90°, o quadrante 2 de 90° a 180°, o quadrante 3 de 180° a 270° e o quadrante 4 de 270° a 360°."
     },
     {
       "fact": "value",
-      "say": "The angle [[angle]]° falls between two of those boundaries, and that interval is quadrant [[value]]."
+      "say": "O ângulo [[angle]]° está entre dois desses limites, e esse intervalo é o quadrante [[value]]."
     }
   ],
-  "answer": "So the terminal side lies in quadrant [[value]]."
+  "answer": "Portanto, o lado terminal está no quadrante [[value]]."
 }

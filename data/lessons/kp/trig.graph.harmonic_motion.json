@@ -1,16 +1,16 @@
 [
   {
-    "label": "The Motion Model",
-    "section": "The Motion Model",
+    "label": "O Modelo do Movimento",
+    "section": "O Modelo do Movimento",
     "subgoals": [
-      "Simple harmonic motion is described by a sinusoidal displacement such as d = A cos(omega t).",
-      "The angular frequency omega controls how quickly the motion repeats, and the period is 2 pi divided by omega.",
-      "The equilibrium position is the midline of the motion, not necessarily zero."
+      "O movimento harmônico simples é descrito por um deslocamento senoidal como d = A cos(ômega t).",
+      "A frequência angular ômega controla a rapidez com que o movimento se repete, e o período é 2 pi dividido por ômega.",
+      "A posição de equilíbrio é a linha média do movimento, não necessariamente zero."
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "The period of a harmonic motion model",
-      "caption": "Simple harmonic motion d = A cos(ωt) uses the angular frequency ω in place of B. Here d = 2 cos(2t) has amplitude 2, period 2π/2 = π and equilibrium at d = 0.",
+      "title": "O período de um modelo de movimento harmônico",
+      "caption": "O movimento harmônico simples d = A cos(ωt) usa a frequência angular ω no lugar de B. Aqui d = 2 cos(2t) tem amplitude 2, período 2π/2 = π e equilíbrio em d = 0.",
       "params": {
         "form": "cos",
         "amplitude": 2,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "For d = 2 cos(2t), what is the period?",
+        "question": "Para d = 2 cos(2t), qual é o período?",
         "options": [
           "π/2",
           "π",
           "2π"
         ],
         "answer": 1,
-        "explain": "The period is 2π divided by the angular frequency. With ω = 2 the period is 2π/2 = π, so the motion repeats every π time units."
+        "explain": "O período é 2π dividido pela frequência angular. Com ω = 2 o período é 2π/2 = π, então o movimento se repete a cada π unidades de tempo."
       }
     }
   },
   {
-    "label": "Amplitude and Period",
-    "section": "Amplitude and Period",
+    "label": "Amplitude e Período",
+    "section": "Amplitude e Período",
     "subgoals": [
-      "The maximum displacement from equilibrium equals the amplitude.",
-      "If the displacement ranges from -4 to 4, the amplitude is 4 and the midline is 0.",
-      "Frequency is the number of cycles per second, the reciprocal of the period in seconds."
+      "O deslocamento máximo em relação ao equilíbrio é igual à amplitude.",
+      "Se o deslocamento varia de -4 a 4, a amplitude é 4 e a linha média é 0.",
+      "A frequência é o número de ciclos por segundo, o inverso do período em segundos."
     ]
   },
   {
-    "label": "Reading a Motion Graph",
-    "section": "Reading a Motion Graph",
+    "label": "Lendo um Gráfico de Movimento",
+    "section": "Lendo um Gráfico de Movimento",
     "subgoals": [
-      "A maximum occurs when the cosine term equals one, and a minimum when it equals minus one.",
-      "The velocity is zero at the extremes and greatest at equilibrium, which is why a pendulum pauses at each end.",
-      "Check the units of time in the model; the period is measured in the same unit as the input."
+      "Ocorre um máximo quando o termo cosseno é igual a um, e um mínimo quando é igual a menos um.",
+      "A velocidade é zero nos extremos e máxima no equilíbrio, e é por isso que um pêndulo para em cada extremidade.",
+      "Verifique as unidades de tempo no modelo; o período é medido na mesma unidade da entrada."
     ]
   }
 ]

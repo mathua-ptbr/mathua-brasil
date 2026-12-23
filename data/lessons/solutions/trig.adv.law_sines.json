@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.law_sines",
-  "setup": "Triangle ABC has angle A = [[A]]°, angle B = [[B]]°, and side a = [[a]].",
+  "setup": "O triângulo ABC tem ângulo A = [[A]]°, ângulo B = [[B]]° e lado a = [[a]].",
   "steps": [
     {
       "fact": "A",
-      "say": "The law of sines says every triangle obeys a/sin A = b/sin B — the ratio of a side to the sine of its opposite angle is the same for all three."
+      "say": "A lei dos senos diz que todo triângulo obedece a a/sen A = b/sen B — a razão entre um lado e o seno do ângulo oposto é a mesma para os três lados."
     },
     {
       "fact": "B",
-      "say": "Rearranged for the side wanted, b = a·sin(B)/sin(A) = [[a]]·sin([[B]]°)/sin([[A]]°)."
+      "say": "Reorganizando para o lado desejado, b = a·sen(B)/sen(A) = [[a]]·sen([[B]]°)/sen([[A]]°)."
     },
     {
       "fact": "b",
-      "say": "That evaluates to [[b]]."
+      "say": "Isso resulta em [[b]]."
     }
   ],
-  "answer": "So side b is [[b]]."
+  "answer": "Portanto, o lado b é [[b]]."
 }

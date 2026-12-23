@@ -1,29 +1,29 @@
 [
   {
-    "label": "A quadratic in a ratio",
-    "section": "A quadratic in disguise",
+    "label": "Uma equação quadrática em uma razão trigonométrica",
+    "section": "Uma equação do 2º grau disfarçada",
     "subgoals": [
-      "Substitute one trigonometric ratio for the unknown",
-      "Keep the shape of the equation in view",
-      "Notice that one term is the square of another"
+      "Substituir uma razão trigonométrica pela incógnita",
+      "Manter a forma da equação em vista",
+      "Observar que um termo é o quadrado do outro"
     ]
   },
   {
-    "label": "Factoring into ratios",
-    "section": "Factoring and the roots",
+    "label": "Fatoração em razões trigonométricas",
+    "section": "Fatoração e as raízes",
     "subgoals": [
-      "Factor the quadratic in the substituted unknown",
-      "Substitute back to get equations in a ratio",
-      "Discard a root outside the sine's range"
+      "Fatorar a equação quadrática na incógnita substituída",
+      "Substituir de volta para obter equações em uma razão trigonométrica",
+      "Descartar uma raiz fora do intervalo do seno"
     ]
   },
   {
-    "label": "Counting the angles",
-    "section": "Counting the angles in one turn",
+    "label": "Contando os ângulos",
+    "section": "Contando os ângulos em uma volta",
     "subgoals": [
-      "Give the angles in one turn for each root",
-      "See that a turning point gives a single angle",
-      "Add the counts for the roots"
+      "Dar os ângulos em uma volta para cada raiz",
+      "Ver que um ponto de extremo fornece um único ângulo",
+      "Somar as contagens das raízes"
     ]
   }
 ]

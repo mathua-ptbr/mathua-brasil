@@ -1,29 +1,29 @@
 [
   {
-    "label": "What are homogeneous trigonometric equations",
-    "section": "What are homogeneous trigonometric equations",
+    "label": "O que são equações trigonométricas homogêneas",
+    "section": "O que são equações trigonométricas homogêneas",
     "subgoals": [
-      "Check every term shares degree n",
-      "Absorb the constant c = 0 for homogeneity",
-      "Rewrite sin 2x as 2*sin x*cos x to homogenize"
+      "Verificar se todos os termos têm o mesmo grau n",
+      "Absorver a constante c = 0 para a homogeneidade",
+      "Reescrever sen 2x como 2*sen x*cos x para homogeneizar"
     ]
   },
   {
-    "label": "Homogeneous trigonometric equations",
+    "label": "Equações trigonométricas homogêneas",
     "section": "",
     "subgoals": [
-      "Divide sin x - sqrt(3)*cos x = 0 by cos x",
-      "Collapse sin/cos to tan x = sqrt(3)",
-      "Add k*pi to principal value pi/3"
+      "Dividir sen x - sqrt(3)*cos x = 0 por cos x",
+      "Reduzir sen/cos a tan x = sqrt(3)",
+      "Adicionar k*pi ao valor principal pi/3"
     ]
   },
   {
-    "label": "Homogeneous trigonometric equations",
+    "label": "Equações trigonométricas homogêneas",
     "section": "",
     "subgoals": [
-      "Divide the degree-2 mix by cos^2 x",
-      "Substitute t = tan x for t^2 + 2t - 1 = 0",
-      "Solve the quadratic in t, then invert tan"
+      "Dividir a mistura de grau 2 por cos^2 x",
+      "Substituir t = tan x para obter t^2 + 2t - 1 = 0",
+      "Resolver a equação do 2º grau em t e depois inverter a tangente"
     ]
   }
 ]

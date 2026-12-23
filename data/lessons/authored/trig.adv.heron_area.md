@@ -1,30 +1,30 @@
-# Area from three sides
+# Área a partir de três lados
 
-## An area without a height
+## Uma área sem altura
 
-The usual area formula, \(\tfrac{1}{2} \cdot \text{base} \cdot \text{height}\), needs a height, and
-three sides do not supply one. A triangle is still completely determined by its three sides,
-though, so its area must be recoverable from them alone.
+A fórmula usual de área, \(\tfrac{1}{2} \cdot \text{base} \cdot \text{altura}\), precisa de uma altura, e
+três lados não fornecem uma. Ainda assim, um triângulo é completamente determinado por seus três lados,
+de modo que sua área deve ser recuperável apenas a partir deles.
 
-The bridge between the two facts is the law of cosines. It turns the sides into an angle, and the
-angle turns one of the sides into a height.
+A ponte entre os dois fatos é a lei dos cossenos. Ela transforma os lados em um ângulo, e o
+ângulo transforma um dos lados em uma altura.
 
-## The semiperimeter
+## O semiperímetro
 
-Heron's formula goes straight to the answer through the semiperimeter, \(s = (a+b+c)/2\), the
-perimeter halved. Then
+A fórmula de Heron vai direto à resposta por meio do semiperímetro, \(s = (a+b+c)/2\), o
+perímetro dividido pela metade. Então
 
 \(A = \sqrt{s(s-a)(s-b)(s-c)}\).
 
-The three sides enter symmetrically, which matches the geometry: no side is the base and no vertex
-is special. For a 13-14-15 triangle the semiperimeter is 21, and the product inside
-the root is \(21 \cdot 8 \cdot 7 \cdot 6 = 7056\), whose square root is 84.
+Os três lados entram de forma simétrica, o que combina com a geometria: nenhum lado é a base e nenhum vértice
+é especial. Para um triângulo 13-14-15, o semiperímetro é 21, e o produto dentro
+da raiz é \(21 \cdot 8 \cdot 7 \cdot 6 = 7056\), cuja raiz quadrada é 84.
 
-## Where the formula comes from
+## De onde vem a fórmula
 
-Each factor \(s-a\) is the excess of the semiperimeter over one side, and the product of the four
-factors measures how much room the triangle has. When one side grows to the length of the other two
-added together, the triangle flattens, one factor goes to zero, and so does the area.
+Cada fator \(s-a\) é o excesso do semiperímetro sobre um lado, e o produto dos quatro
+fatores mede quanto espaço o triângulo tem. Quando um lado cresce até o comprimento dos outros dois
+somados, o triângulo se achata, um fator vai a zero, e a área também.
 
-The formula is worth reading as a distance between a triangle and a degenerate one. A triangle that
-is nowhere near flat has a large product; a sliver has a product close to zero.
+Vale a pena ler a fórmula como uma distância entre um triângulo e um triângulo degenerado. Um triângulo que
+não está nem perto de ser achatado tem um produto grande; um triângulo muito fino tem um produto próximo de zero.

@@ -1,26 +1,26 @@
-# Signed angles and clockwise rotation
+# Ângulos orientados e rotação no sentido horário
 
-A signed angle records direction as well as size, with counterclockwise rotation positive and clockwise rotation negative.
+Um ângulo orientado registra a direção além do tamanho, com a rotação no sentido anti-horário positiva e a rotação no sentido horário negativa.
 
-## Positive and negative rotation
+## Rotação positiva e negativa
 
-The sign attaches to the direction of the turn, so the same terminal side can be reached two ways.
-An angle of -60 degrees is a clockwise turn of 60 degrees; its terminal side is the same as that
-of 300 degrees. The sine follows the sign of the rotation: \(\sin(-60) = -0.8660\) and
-\(\sin 300 = -0.8660\), both equal to \(-\sqrt{3}/2\).
+O sinal está associado à direção do giro, de modo que o mesmo lado terminal pode ser alcançado de duas maneiras.
+Um ângulo de -60 graus é um giro de 60 graus no sentido horário; seu lado terminal é o mesmo
+de 300 graus. O seno acompanha o sinal da rotação: \(\sin(-60) = -0,8660\) e
+\(\sin 300 = -0,8660\), ambos iguais a \(-\sqrt{3}/2\).
 
-## Coterminal angles
+## Ângulos côngruos
 
-Angles that differ by whole turns are coterminal and share every trigonometric value. The family
-for 45 degrees is \(45 + 360k\): 45, 405 and 765 going up; -315 and -675 going down. The family
-for 300 degrees is 300, 660 and -60. Each member has the same sine, cosine and tangent, which is
-why a solution set is usually written as a family rather than a list.
+Ângulos que diferem por voltas inteiras são côngruos e compartilham todos os valores trigonométricos. A família
+para 45 graus é \(45 + 360k\): 45, 405 e 765 aumentando; -315 e -675 diminuindo. A família
+para 300 graus é 300, 660 e -60. Cada membro tem o mesmo seno, cosseno e tangente, e é
+por isso que um conjunto solução costuma ser escrito como uma família em vez de uma lista.
 
-## Reducing a large negative angle
+## Reduzindo um ângulo negativo grande
 
-Add whole turns until the angle lands in a convenient range. For -1000 degrees, three turns add
-1080, giving 80 degrees, so -1000 and 80 are coterminal and
-\(\cos(-1000) = \cos 80 \approx 0.1736\). For -750 degrees, two turns add 720 and leave -30, which
-is coterminal with 330. The cosine of that angle is 0.8660.
+Some voltas inteiras até o ângulo cair em um intervalo conveniente. Para -1000 graus, três voltas somam
+1080, resultando em 80 graus, então -1000 e 80 são côngruos e
+\(\cos(-1000) = \cos 80 \approx 0,1736\). Para -750 graus, duas voltas somam 720 e deixam -30, que
+é côngruo com 330. O cosseno desse ângulo é 0,8660.
 
-Reduce first, then evaluate. Keep the sign of the reduced angle throughout.
+Reduza primeiro, depois calcule. Mantenha o sinal do ângulo reduzido durante todo o processo.

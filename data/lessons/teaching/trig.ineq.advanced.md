@@ -1,15 +1,15 @@
-# Trigonometric Inequalities on an Interval
+# Inequações trigonométricas em um intervalo
 
-**Trigonometric inequality:** an inequality between trigonometric expressions, solved by finding the intervals of one period where it holds and then repeating or restricting them.
+**Inequação trigonométrica:** uma inequação entre expressões trigonométricas, resolvida encontrando os intervalos de um período em que ela é verdadeira e, em seguida, repetindo-os ou restringindo-os.
 
-## Solving on one period
+## Resolução em um período
 
-An inequality in a trigonometric function is solved by marking the angles where the two sides are equal and then testing one point in each interval between them. On one period the equality points cut the circle into arcs, and the sign of the difference is constant on each arc. Testing a single convenient angle in each arc decides the whole arc, which is why the equality points must be found first even though they are not themselves solutions of a strict inequality.
+Uma inequação em uma função trigonométrica é resolvida marcando os ângulos em que os dois lados são iguais e, depois, testando um ponto em cada intervalo entre eles. Em um período, os pontos de igualdade dividem o círculo em arcos, e o sinal da diferença é constante em cada arco. Testar um único ângulo conveniente em cada arco decide o arco inteiro, e é por isso que os pontos de igualdade devem ser encontrados primeiro, mesmo que eles próprios não sejam soluções de uma inequação estrita.
 
-## Reading the arcs
+## Leitura dos arcos
 
-A sine greater than one half holds between thirty and one hundred fifty degrees in the first period, an interval that straddles ninety. A cosine less than zero holds between ninety and two hundred seventy degrees, the half turn centred on one hundred eighty. A tangent at least one holds from forty-five degrees up to, but not including, ninety, and again one period later. Each interval is read from the unit circle rather than from a graph alone.
+Um seno maior que um meio é verdadeiro entre trinta e cento e cinquenta graus no primeiro período, um intervalo que atravessa noventa. Um cosseno menor que zero é verdadeiro entre noventa e duzentos e setenta graus, o meio giro centrado em cento e oitenta. Uma tangente maior ou igual a um é verdadeira de quarenta e cinco graus até, mas sem incluir, noventa, e novamente um período depois. Cada intervalo é lido a partir do círculo trigonométrico, e não apenas de um gráfico.
 
-## Extending and restricting
+## Ampliação e restrição
 
-On the whole line, each interval is repeated by whole periods, which produces infinitely many intervals and is usually written with an integer in the endpoints. On a stated interval, the repeated intervals are intersected with it, and only the pieces inside survive. The answer is written as a union of intervals, and the endpoints are open or closed according to whether the inequality is strict and whether the function is defined there.
+Em toda a reta, cada intervalo é repetido por períodos inteiros, o que produz infinitos intervalos e costuma ser escrito com um número inteiro nos extremos. Em um intervalo dado, os intervalos repetidos são intersectados com ele, e apenas as partes internas sobrevivem. A resposta é escrita como uma união de intervalos, e os extremos são abertos ou fechados conforme a inequação seja estrita e conforme a função esteja definida neles.

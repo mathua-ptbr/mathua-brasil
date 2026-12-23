@@ -1,15 +1,15 @@
-# Linear Trigonometric Equations
+# Equações trigonométricas lineares
 
-**Linear trigonometric equation:** an equation in which a trigonometric function appears only to the first power, solved by isolating the function and then reading the angles.
+**Equação trigonométrica linear:** uma equação na qual uma função trigonométrica aparece apenas elevada à primeira potência, resolvida isolando-se a função e, em seguida, lendo-se os ângulos.
 
-## Isolate the function
+## Isolar a função
 
-A linear trigonometric equation has the shape of a constant times a function equal to a constant, possibly with further terms that are also linear in the same function. The first move is always algebraic: collect the terms in the function and divide, exactly as a linear equation in a variable is solved. The result is a statement that the function equals a number, and only then does trigonometry begin.
+Uma equação trigonométrica linear tem a forma de uma constante multiplicando uma função igual a uma constante, possivelmente com outros termos que também são lineares na mesma função. O primeiro passo é sempre algébrico: reunir os termos na função e dividir, exatamente como se resolve uma equação linear em uma variável. O resultado é uma afirmação de que a função é igual a um número e, só então, a trigonometria começa.
 
-## Read the angles
+## Ler os ângulos
 
-If the isolated value is outside the range of the function, the equation has no solution, which is the first thing to check. If it is inside, the reference angle comes from the special angles or from an inverse function, and the quadrants come from the sign. The sine is positive in the first and second quadrants and negative in the third and fourth, the cosine is positive in the first and fourth, and the tangent is positive in the first and third. The smallest nonnegative solution is the base angle in the lowest quadrant that matches the sign.
+Se o valor isolado estiver fora do conjunto imagem da função, a equação não tem solução, o que é a primeira coisa a verificar. Se estiver dentro, o ângulo de referência vem dos arcos notáveis ou de uma função inversa, e os quadrantes vêm do sinal. O seno é positivo no primeiro e no segundo quadrantes e negativo no terceiro e no quarto, o cosseno é positivo no primeiro e no quarto, e a tangente é positiva no primeiro e no terceiro. A menor solução não negativa é o ângulo base no menor quadrante que corresponde ao sinal.
 
-## Worked reading
+## Leitura resolvida
 
-An equation that twice the sine equals one isolates a sine of one half, whose smallest nonnegative solution is thirty degrees. An equation that twice the sine equals minus one isolates a sine of minus one half, whose smallest nonnegative solution is two hundred ten degrees, in the third quadrant. An equation that twice the sine equals two isolates a sine of one, giving ninety degrees, and one that isolates a sine of zero gives zero. Each case is decided by the sign and by the range.
+Uma equação em que duas vezes o seno é igual a um isola um seno de um meio, cuja menor solução não negativa é trinta graus. Uma equação em que duas vezes o seno é igual a menos um isola um seno de menos um meio, cuja menor solução não negativa é duzentos e dez graus, no terceiro quadrante. Uma equação em que duas vezes o seno é igual a dois isola um seno de um, dando noventa graus, e uma que isola um seno de zero dá zero. Cada caso é decidido pelo sinal e pelo conjunto imagem.

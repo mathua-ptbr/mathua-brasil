@@ -1,19 +1,19 @@
 {
   "concept": "trig.func.power_integrals",
-  "setup": "The integral of sin^n x from 0 to pi/2 is reduced to a ratio of double factorials, and this instance has n = [[n]].",
+  "setup": "A integral de sin^n x de 0 a pi/2 é reduzida a uma razão de fatoriais duplos, e neste caso temos n = [[n]].",
   "steps": [
     {
       "fact": "n",
-      "say": "The reduction I_n = ((n-1)/n) I_(n-2) lowers the exponent by two at each use, so the factors together use every integer from [[n]] down to 2."
+      "say": "A redução I_n = ((n-1)/n) I_(n-2) diminui o expoente em duas unidades a cada uso, de modo que os fatores, em conjunto, usam todos os inteiros de [[n]] até 2."
     },
     {
       "fact": "n",
-      "say": "A double factorial keeps only every other integer, so k!! is the product of k, k-2, k-4 and so on down to 1 or 2."
+      "say": "Um fatorial duplo mantém apenas os inteiros de duas em duas unidades, então k!! é o produto de k, k-2, k-4 e assim por diante até 1 ou 2."
     },
     {
       "fact": "n",
-      "say": "The odd integers and the even integers of the product form the two double factorials of the ratio, and an odd power leaves the ratio alone while an even power carries an extra factor of pi/2."
+      "say": "Os inteiros ímpares e os inteiros pares do produto formam os dois fatoriais duplos da razão, e uma potência ímpar deixa a razão como está, enquanto uma potência par carrega um fator extra de pi/2."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

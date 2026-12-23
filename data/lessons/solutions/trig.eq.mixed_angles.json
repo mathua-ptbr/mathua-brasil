@@ -1,19 +1,19 @@
 {
   "concept": "trig.eq.mixed_angles",
-  "setup": "The angle inside the function is [[m]] times x, and the interval given for x covers [[N]] full turns.",
+  "setup": "O ângulo dentro da função é [[m]] vezes x, e o intervalo dado para x cobre [[N]] voltas completas.",
   "steps": [
     {
       "fact": "m",
-      "say": "Substituting u = [[m]]x leaves an equation about the sine or the cosine of u alone."
+      "say": "Substituindo u = [[m]]x, obtém-se uma equação apenas em seno ou cosseno de u."
     },
     {
       "fact": "m",
-      "say": "The multiplier makes u run [[m]] times faster than x, so the interval for u is [[m]] times as long as the interval for x."
+      "say": "O multiplicador faz u variar [[m]] vezes mais rápido que x, então o intervalo para u é [[m]] vezes mais longo que o intervalo para x."
     },
     {
       "fact": "N",
-      "say": "Every turn of u contains the same number of solutions, so counting one turn and multiplying by the number of turns gives the total, and a half-open interval does not count its end twice."
+      "say": "Cada volta de u contém o mesmo número de soluções, então contar uma volta e multiplicar pelo número de voltas dá o total, e um intervalo semiaberto não conta sua extremidade duas vezes."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

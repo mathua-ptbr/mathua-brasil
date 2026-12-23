@@ -1,17 +1,17 @@
-# The spherical law of cosines
+# A lei dos cossenos esférica
 
-The spherical law of cosines extends the planar cosine rule to great-circle triangles.
+A lei dos cossenos esférica estende a lei dos cossenos plana aos triângulos de grandes círculos.
 
-## The idea
+## A ideia
 
-The spherical law of cosines extends the planar cosine rule to great-circle triangles. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
+A lei dos cossenos esférica estende a lei dos cossenos plana aos triângulos de grandes círculos. A aula mantém todas as grandezas exatas, de modo que a resposta pode ser conferida recalculando-a a partir dos valores dados. Leia o enunciado para identificar a grandeza solicitada antes de escolher uma fórmula. O mesmo conceito aparece com números diferentes, então o método importa mais do que uma resposta memorizada.
 
-## The computation
+## O cálculo
 
-Compute cos c = cos a cos b + sin a sin b cos C. Work one small instance first, then repeat the same steps with the given values. Keep the units, signs and order of operations visible in the written work. If the calculation has a natural check, perform it before moving to the next question.
+Calcule \(\cos c = \cos a \cos b + \sin a \sin b \cos C\). Resolva primeiro um exemplo pequeno e depois repita os mesmos passos com os valores dados. Mantenha as unidades, os sinais e a ordem das operações visíveis no desenvolvimento escrito. Se o cálculo tiver uma verificação natural, faça-a antes de passar para a próxima questão.
 
-## Reading the result
+## Interpretando o resultado
 
-The result must lie between minus one and one. A useful final step is to compare the answer with the original quantities and with any obvious bound. If the result is a count or a length, it should be nonnegative. If it is a fraction or a sine, it should lie in its usual range. Record the answer in the form the question requests.
+O resultado deve estar entre menos um e um. Um passo final útil é comparar a resposta com as grandezas originais e com qualquer limite evidente. Se o resultado for uma contagem ou um comprimento, ele deve ser não negativo. Se for uma fração ou um seno, deve estar em seu intervalo usual. Registre a resposta na forma pedida pela questão.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third checks the result. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira confere o resultado. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

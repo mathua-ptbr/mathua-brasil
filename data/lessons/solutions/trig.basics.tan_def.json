@@ -1,21 +1,21 @@
 {
   "concept": "trig.basics.tan_def",
-  "setup": "Tangent is the ratio opposite over adjacent, and it can be reached two ways from what is given.",
+  "setup": "A tangente é a razão entre o cateto oposto e o cateto adjacente, e pode ser obtida de duas formas a partir dos dados fornecidos.",
   "steps": [
     {
       "fact": "adj",
       "optional": true,
-      "say": "From the right triangle: the side opposite the angle in question is [[opp]] and the one next to it is [[adj]], so tangent is [[opp]]/[[adj]]."
+      "say": "A partir do triângulo retângulo: o lado oposto ao ângulo em questão é [[opp]] e o lado adjacente a ele é [[adj]], então a tangente é [[opp]]/[[adj]]."
     },
     {
       "fact": "cos_num",
       "optional": true,
-      "say": "From sine and cosine instead: tangent is $\\sin(\\theta)$ divided by $\\cos(\\theta)$, which is $([[sin_num]]/[[sin_den]]) \\div ([[cos_num]]/[[cos_den]])$. Dividing by a fraction means multiplying by its reciprocal, so the two fractions turn into one over the other."
+      "say": "A partir do seno e do cosseno: a tangente é $\\sin(\\theta)$ dividido por $\\cos(\\theta)$, que é $([[sin_num]]/[[sin_den]]) \\div ([[cos_num]]/[[cos_den]])$. Dividir por uma fração significa multiplicar pelo seu inverso, então as duas frações se transformam em uma sobre a outra."
     },
     {
       "fact": "num",
-      "say": "Reducing that gives [[num]]/[[den]]."
+      "say": "Simplificando isso, obtemos [[num]]/[[den]]."
     }
   ],
-  "answer": "So the value is [[num]]/[[den]]."
+  "answer": "Portanto, o valor é [[num]]/[[den]]."
 }

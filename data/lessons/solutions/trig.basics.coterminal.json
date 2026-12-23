@@ -1,15 +1,15 @@
 {
   "concept": "trig.basics.coterminal",
-  "setup": "You are given an angle of [[given]]° and asked for the angle in [0°, 360°) that shares its terminal side.",
+  "setup": "Você recebe um ângulo de [[given]]° e deve encontrar o ângulo em [0°, 360°) que tem o mesmo lado terminal.",
   "steps": [
     {
       "fact": "turns",
-      "say": "Coterminal angles share a terminal side, so they differ by whole turns: adding or subtracting 360° repeatedly carries the angle around the circle without changing where it stops. The given angle and the reduced one differ by [[turns]] full turn(s)."
+      "say": "Ângulos côngruos compartilham o mesmo lado terminal, então eles diferem por voltas completas: somar ou subtrair 360° repetidamente leva o ângulo ao redor do círculo sem mudar onde ele para. O ângulo dado e o ângulo reduzido diferem por [[turns]] volta(s) completa(s)."
     },
     {
       "fact": "value",
-      "say": "Reducing [[given]] into [0°, 360°) leaves [[value]]°, and that is the only coterminal angle in that range."
+      "say": "Reduzir [[given]] para o intervalo [0°, 360°) deixa [[value]]°, e esse é o único ângulo côngruo nesse intervalo."
     }
   ],
-  "answer": "So the coterminal angle is [[value]]°."
+  "answer": "Portanto, o ângulo côngruo é [[value]]°."
 }

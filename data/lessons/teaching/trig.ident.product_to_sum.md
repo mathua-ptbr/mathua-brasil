@@ -1,15 +1,15 @@
-# Product-to-Sum Formulas
+# Fórmulas de produto para soma
 
-**Product-to-sum:** identities that rewrite a product of sines and cosines as a sum or difference of sines and cosines, trading multiplication for addition.
+**Produto para soma:** identidades que reescrevem um produto de senos e cossenos como uma soma ou diferença de senos e cossenos, trocando a multiplicação pela adição.
 
-## The three products
+## Os três produtos
 
-Three identities cover every product of two trigonometric factors. The product of a sine and a cosine is half the sum of the sine of the sum and the sine of the difference. The product of two cosines is half the sum of the cosine of the difference and the cosine of the sum. The product of two sines is half the cosine of the difference minus the cosine of the sum. Each is read directly from the sum and difference formulas by adding or subtracting them, which is why the factors of one half appear.
+Três identidades cobrem todo produto de dois fatores trigonométricos. O produto de um seno por um cosseno é metade da soma do seno da soma com o seno da diferença. O produto de dois cossenos é metade da soma do cosseno da diferença com o cosseno da soma. O produto de dois senos é metade do cosseno da diferença menos o cosseno da soma. Cada uma é lida diretamente das fórmulas de soma e diferença, somando-as ou subtraindo-as, e é por isso que aparecem os fatores de um meio.
 
-## Reading the formulas
+## Lendo as fórmulas
 
-The pattern to remember is that a product of different functions becomes a sum of sines, and a product of like functions becomes a difference or sum of cosines. The arguments are always the sum and the difference of the two original angles, in that order for the cosine of a difference and in either order for the rest. Signs follow from the subtraction: the sine product carries a minus, because the two sum formulas subtract in the opposite order from the cosine case.
+O padrão a memorizar é que um produto de funções diferentes se torna uma soma de senos, e um produto de funções iguais se torna uma diferença ou soma de cossenos. Os argumentos são sempre a soma e a diferença dos dois ângulos originais, nessa ordem para o cosseno de uma diferença e em qualquer ordem para as demais. Os sinais decorrem da subtração: o produto de senos carrega um menos, porque as duas fórmulas de soma subtraem na ordem oposta à do caso dos cossenos.
 
-## Where they are used
+## Onde são usadas
 
-Products of trigonometric functions appear whenever two oscillations multiply, as in amplitude modulation, beats between two sound waves, and the integrands of products of sines and cosines. Converting to a sum turns an integral of a product into a sum of integrals that the basic rules handle immediately. The same conversion explains beats: the product of two nearby frequencies becomes a fast oscillation whose amplitude is a slow cosine, and the slow factor is the beat.
+Produtos de funções trigonométricas aparecem sempre que duas oscilações se multiplicam, como na modulação em amplitude, nos batimentos entre duas ondas sonoras e nos integrandos de produtos de senos e cossenos. Converter para uma soma transforma uma integral de um produto em uma soma de integrais que as regras básicas resolvem imediatamente. A mesma conversão explica os batimentos: o produto de duas frequências próximas se torna uma oscilação rápida cuja amplitude é um cosseno lento, e o fator lento é o batimento.

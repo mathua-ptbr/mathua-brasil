@@ -1,49 +1,49 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Center radius 1 at origin O",
-      "Sweep theta counterclockwise positive, clockwise negative",
-      "Read sin = PR, cos = OR, tan = ST off segments"
+      "Centro de raio 1 na origem O",
+      "Percorrer teta no sentido anti-horário positivo, no sentido horário negativo",
+      "Ler sen = PR, cos = OR, tan = ST a partir dos segmentos"
     ],
     "visual": {
       "type": "trig.unitcircle",
-      "title": "One point carries both coordinates",
-      "caption": "A point P on the unit circle has coordinates (cos θ, sin θ). The angle turns counterclockwise from the positive x-axis, and the same angle marks the sine and cosine values on the graph below. Drag P or change the angle: the point, the two coordinates and the graph move together.",
+      "title": "Um ponto carrega ambas as coordenadas",
+      "caption": "Um ponto P no círculo trigonométrico tem coordenadas (cos θ, sen θ). O ângulo gira no sentido anti-horário a partir do eixo x positivo, e o mesmo ângulo marca os valores de seno e cosseno no gráfico abaixo. Arraste P ou altere o ângulo: o ponto, as duas coordenadas e o gráfico se movem juntos.",
       "params": {
         "angle": 45,
         "showSin": true,
         "showCos": true
       },
       "predict": {
-        "question": "At θ = 90°, where is P and what are its coordinates?",
+        "question": "Em θ = 90°, onde está P e quais são suas coordenadas?",
         "options": [
-          "P is (0, 1), so cos θ = 0 and sin θ = 1",
-          "P is (1, 0), so cos θ = 1 and sin θ = 0",
-          "P leaves the unit circle because the angle is vertical"
+          "P é (0, 1), então cos θ = 0 e sen θ = 1",
+          "P é (1, 0), então cos θ = 1 e sen θ = 0",
+          "P sai do círculo trigonométrico porque o ângulo é vertical"
         ],
         "answer": 0,
-        "explain": "A quarter turn reaches the top of the unit circle. The x-coordinate is 0, so cos 90° = 0, and the y-coordinate is 1, so sin 90° = 1. Every point stays on x² + y² = 1."
+        "explain": "Um quarto de volta alcança o topo do círculo trigonométrico. A coordenada x é 0, então cos 90° = 0, e a coordenada y é 1, então sen 90° = 1. Todo ponto permanece sobre x² + y² = 1."
       }
     }
   },
   {
-    "label": "Fundamental trigonometric identity",
-    "section": "Fundamental trigonometric identity",
+    "label": "Identidade fundamental da trigonometria",
+    "section": "Identidade trigonométrica fundamental",
     "subgoals": [
-      "Fit right triangle ORP with hypotenuse 1",
-      "Add squared legs for sin^2(theta) + cos^2(theta) = 1",
-      "Parametrize every circle point as (cos(theta), sin(theta))"
+      "Encaixar o triângulo retângulo ORP com hipotenusa 1",
+      "Somar os catetos ao quadrado para sen^2(teta) + cos^2(teta) = 1",
+      "Parametrizar todo ponto do círculo como (cos(teta), sen(teta))"
     ]
   },
   {
-    "label": "Angles on the unit circle",
-    "section": "Angles on the unit circle",
+    "label": "Ângulos no círculo trigonométrico",
+    "section": "Ângulos no círculo trigonométrico",
     "subgoals": [
-      "Reduce rotations modulo 360 deg to one turn",
-      "Convert 30 deg to pi/6 via the pi/180 factor",
-      "Read arc length directly as the radian measure"
+      "Reduzir rotações módulo 360 graus a uma volta",
+      "Converter 30 graus para pi/6 pelo fator pi/180",
+      "Ler o comprimento de arco diretamente como a medida em radianos"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Understanding the sides of a right triangle",
-    "section": "Understanding the sides of a right triangle",
+    "label": "Compreendendo os lados de um triângulo retângulo",
+    "section": "Compreendendo os lados de um triângulo retângulo",
     "subgoals": [
-      "Name hypotenuse h, opposite y, adjacent x for theta",
-      "Scale similar triangles to fix ratios by angle alone",
-      "Isolate the right angle to find the two legs"
+      "Nomear hipotenusa h, cateto oposto y, cateto adjacente x para teta",
+      "Escalar triângulos semelhantes para fixar razões apenas pelo ângulo",
+      "Isolar o ângulo reto para encontrar os dois catetos"
     ]
   },
   {
-    "label": "SOH-CAH-TOA method",
-    "section": "SOH-CAH-TOA method",
+    "label": "Método SOH-CAH-TOA",
+    "section": "Método SOH-CAH-TOA",
     "subgoals": [
-      "Read sin(theta) = y/h with csc(theta) = h/y",
-      "Read cos(theta) = x/h with sec(theta) = h/x",
-      "Read tan(theta) = y/x with cot(theta) = x/y"
+      "Ler sen(teta) = y/h com cossec(teta) = h/y",
+      "Ler cos(teta) = x/h com sec(teta) = h/x",
+      "Ler tan(teta) = y/x com cotan(teta) = x/y"
     ]
   },
   {
-    "label": "The Pythagorean identity",
-    "section": "The Pythagorean identity",
+    "label": "A identidade fundamental",
+    "section": "A identidade fundamental",
     "subgoals": [
-      "Divide x^2 + y^2 = h^2 by h^2 for sin^2 + cos^2 = 1",
-      "Map (cos(theta), sin(theta)) onto the unit circle",
-      "Solve one function from the other with quadrant signs"
+      "Dividir x^2 + y^2 = h^2 por h^2 para obter sen^2 + cos^2 = 1",
+      "Mapear (cos(teta), sen(teta)) no círculo trigonométrico",
+      "Determinar uma função a partir da outra com os sinais do quadrante"
     ]
   }
 ]

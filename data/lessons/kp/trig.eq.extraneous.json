@@ -1,29 +1,29 @@
 [
   {
-    "label": "Where squaring adds roots",
-    "section": "Where squaring adds roots",
+    "label": "Onde o quadrado adiciona raízes",
+    "section": "Onde a elevação ao quadrado acrescenta raízes",
     "subgoals": [
-      "Square both sides of the equation",
-      "Simplify with the Pythagorean identity",
-      "Collect the candidate angles"
+      "Elevar ambos os lados da equação ao quadrado",
+      "Simplificar com a identidade fundamental",
+      "Reunir os ângulos candidatos"
     ]
   },
   {
-    "label": "Testing each candidate",
-    "section": "Testing each candidate",
+    "label": "Testando cada candidato",
+    "section": "Testando cada candidato",
     "subgoals": [
-      "Substitute each candidate into the original",
-      "Compare the sign of both sides",
-      "Reject the candidates that fail"
+      "Substituir cada candidato na equação original",
+      "Comparar o sinal de ambos os lados",
+      "Rejeitar os candidatos que falham"
     ]
   },
   {
-    "label": "Reporting the valid set",
-    "section": "Reporting the valid set",
+    "label": "Relatando o conjunto válido",
+    "section": "Relatando o conjunto válido",
     "subgoals": [
-      "Repeat the test on a second equation",
-      "Keep only the surviving angles",
-      "State the count in one turn"
+      "Repetir o teste em uma segunda equação",
+      "Manter apenas os ângulos que sobrevivem",
+      "Indicar a contagem em uma única etapa"
     ]
   }
 ]

@@ -1,26 +1,25 @@
-# Sinusoidal Models
+# Modelos senoidais
 
-## Midline and Amplitude
+## Linha média e amplitude
 
-A sinusoidal graph oscillates around a midline. The amplitude is half the distance between the maximum and minimum values.
+Um gráfico senoidal oscila em torno de uma linha média. A amplitude é metade da distância entre os valores máximo e mínimo.
 
-If the maximum is 9 and the minimum is 3, the midline is 6 and the amplitude is 3. Both come from the same two numbers.
+Se o máximo é 9 e o mínimo é 3, a linha média é 6 e a amplitude é 3. Ambos vêm dos mesmos dois números.
 
-The midline is a vertical shift, so it appears as a constant added to the sine or cosine term.
+A linha média é um deslocamento vertical, então ela aparece como uma constante somada ao termo do seno ou do cosseno.
 
-## Period and Frequency
+## Período e frequência
 
-The period is the horizontal length of one complete cycle. For y = a sin(bx) + d, the period is 360 divided by b in degrees.
+O período é o comprimento horizontal de um ciclo completo. Para y = a sin(bx) + d, o período é 360 dividido por b em graus.
 
-Frequency counts cycles per unit and is the reciprocal of the period. A shorter period means a higher frequency.
+A frequência conta ciclos por unidade e é o inverso do período. Um período mais curto significa uma frequência mais alta.
 
-A phase shift moves the cycle left or right without changing its shape, amplitude or period.
+Um deslocamento de fase move o ciclo para a esquerda ou para a direita sem alterar sua forma, sua amplitude ou seu período.
 
-## Building a Model
+## Construindo um modelo
 
-Choose sine or cosine according to the starting value, then set amplitude, period, phase shift and midline in that order.
+Escolha seno ou cosseno de acordo com o valor inicial e, em seguida, defina amplitude, período, deslocamento de fase e linha média nessa ordem.
 
-Test the model at the start, at a quarter period and at half a period. The values should match the described maximum, midline and minimum.
+Teste o modelo no início, em um quarto de período e em meio período. Os valores devem corresponder ao máximo, à linha média e ao mínimo descritos.
 
-State the domain in which the model makes sense; a periodic model may not apply outside the observed interval.
-
+Enuncie o domínio em que o modelo faz sentido; um modelo periódico pode não se aplicar fora do intervalo observado.

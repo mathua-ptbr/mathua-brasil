@@ -1,29 +1,17 @@
-# Coterminal angles
+# Ângulos côngruos
 
-## Turning past a full circle
+## Dando mais de uma volta completa
 
-Angles are directions, and a direction does not care how many times you went around before you
-stopped. An angle of \(30^{\circ}\) and an angle of \(390^{\circ}\) point the same way, because the
-second is one full turn of \(360^{\circ}\) past the first. Two angles that share a terminal side are
-called coterminal.
+Ângulos são direções, e uma direção não se importa com quantas vezes você girou antes de parar. Um ângulo de \(30^{\circ}\) e um ângulo de \(390^{\circ}\) apontam para o mesmo lado, porque o segundo é uma volta completa de \(360^{\circ}\) além do primeiro. Dois ângulos que compartilham o mesmo lado terminal são chamados de côngruos.
 
-The formal statement is the useful one: angles are coterminal exactly when they differ by a whole
-number of full turns. Any multiple of \(360^{\circ}\), positive or negative, can be added without
-moving the terminal side.
+A afirmação formal é a mais útil: ângulos são côngruos exatamente quando diferem por um número inteiro de voltas completas. Qualquer múltiplo de \(360^{\circ}\), positivo ou negativo, pode ser somado sem mover o lado terminal.
 
-## Reducing an angle to one turn
+## Reduzindo um ângulo a uma volta
 
-Because coterminal angles differ by whole turns, every angle has exactly one coterminal partner in
-the interval from \(0^{\circ}\) up to \(360^{\circ}\). Finding it is a remainder problem: divide by
-\(360^{\circ}\) and keep the remainder. An angle of \(1090^{\circ}\) leaves \(10^{\circ}\) after
-three full turns, so \(10^{\circ}\) is its partner in the first turn.
+Como ângulos côngruos diferem por voltas completas, todo ângulo tem exatamente um parceiro côngruo no intervalo de \(0^{\circ}\) até \(360^{\circ}\). Encontrá-lo é um problema de resto: divida por \(360^{\circ}\) e fique com o resto. Um ângulo de \(1090^{\circ}\) deixa \(10^{\circ}\) após três voltas completas, então \(10^{\circ}\) é o seu parceiro na primeira volta.
 
-This reduction is what makes a large angle workable. Questions about direction can always be asked
-of the reduced angle, and the reduced angle is the one a picture or a unit circle can show.
+Essa redução é o que torna um ângulo grande manejável. Perguntas sobre direção sempre podem ser feitas ao ângulo reduzido, e o ângulo reduzido é o que uma figura ou um círculo trigonométrico consegue mostrar.
 
-## Negative angles
+## Ângulos negativos
 
-The same idea covers angles measured the other way. A negative angle sweeps clockwise, and adding
-\(360^{\circ}\) repeatedly brings it into the same window. An angle of \(-90^{\circ}\) is coterminal
-with \(270^{\circ}\), since \(-90 + 360 = 270\). Nothing new is needed: a negative angle is simply
-one that is more than a full turn below zero.
+A mesma ideia cobre ângulos medidos no outro sentido. Um ângulo negativo gira no sentido horário, e somar \(360^{\circ}\) repetidamente o traz para a mesma janela. Um ângulo de \(-90^{\circ}\) é côngruo com \(270^{\circ}\), pois \(-90 + 360 = 270\). Nada de novo é necessário: um ângulo negativo é simplesmente aquele que está mais de uma volta completa abaixo de zero.

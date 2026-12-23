@@ -1,38 +1,38 @@
-# Arcsine and Arccosine
+# Arco-seno e arco-cosseno
 
 
-## Arcsine
+## Arco-seno
 
-The arcsine is the inverse of the sine function. Given a number \(x \in [-1, 1]\) (i.e., the range of values the sine function can attain), \(\arcsin(x)\) is defined as the angle \(\theta\) in the interval \([-\pi/2, \pi/2]\) whose sine is equal to \(x\). In general, an inverse function reverses the operation of the original: if a function \(f\) maps a value \(x\) to a value \(y\), then its inverse \(f^{-1}\) maps \(y\) back to \(x\). The sine function takes an angle and returns a real number in \([-1, 1]\) and the arcsine does the opposite, returning the angle whose sine equals the given value. This inverse relationship is expressed by the identity:
+O arco-seno é a inversa da função seno. Dado um número \(x \in [-1, 1]\) (isto é, o conjunto de valores que a função seno pode assumir), \(\arcsin(x)\) é definido como o ângulo \(\theta\) no intervalo \([-\pi/2, \pi/2]\) cujo seno é igual a \(x\). Em geral, uma função inversa desfaz a operação da função original: se uma função \(f\) leva um valor \(x\) a um valor \(y\), então sua inversa \(f^{-1}\) leva \(y\) de volta a \(x\). A função seno recebe um ângulo e devolve um número real em \([-1, 1]\), e o arco-seno faz o contrário, devolvendo o ângulo cujo seno é igual ao valor dado. Essa relação inversa é expressa pela identidade:
 
 \[
 \sin(\arcsin(x)) = x \quad \forall \\, x \in [-1, 1]
 \]
 
-In formal terms, the definition of the arcsine is the following:
+Em termos formais, a definição do arco-seno é a seguinte:
 
 \[
 \arcsin(x) = \theta \quad \iff \quad \sin(\theta) = x \quad \text{and} \quad \theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]
 \]
 
-The restriction of \(\theta\) to the interval \(\left[-\pi/2, \pi/2 \right]\) is necessary because the sine function is not injective on its full domain. Without this restriction, the inverse would not be well-defined.
+A restrição de \(\theta\) ao intervalo \(\left[-\pi/2, \pi/2 \right]\) é necessária porque a função seno não é injetora em todo o seu domínio. Sem essa restrição, a inversa não estaria bem definida.
 
 ![Inverse trigonometric function graphs](svg/inverse-trig-graphs.svg)
 
-## Example
+## Exemplo
 
-Consider the computation of \(\arcsin\\!\left(\frac{1}{2}\right)\). We seek the angle \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) such that \(\sin(\theta) = \frac{1}{2}\). From the standard values of the sine function, we know that:
+Considere o cálculo de \(\arcsin\\!\left(\frac{1}{2}\right)\). Procuramos o ângulo \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) tal que \(\sin(\theta) = \frac{1}{2}\). Pelos valores notáveis da função seno, sabemos que:
 
 \[
 \sin\\!\left(\frac{\pi}{6}\right) = \frac{1}{2}
 \]
 
-Since \(\frac{\pi}{6}\) belongs to the interval \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), it satisfies all the conditions required by the definition. We conclude that:
+Como \(\frac{\pi}{6}\) pertence ao intervalo \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), ele satisfaz todas as condições exigidas pela definição. Concluímos que:
 \[\arcsin\\!\left(\frac{1}{2}\right) = \frac{\pi}{6}\]
 
-## Common values of the arcsine
+## Valores notáveis do arco-seno
 
-The following table collects the standard values of \(\arcsin(x)\) for the most frequently encountered inputs:
+A tabela a seguir reúne os valores notáveis de \(\arcsin(x)\) para os argumentos mais frequentes:
 
 \[
 \begin{align}
@@ -46,23 +46,23 @@ x &= 1           &\quad& \arcsin(1) = \pi/2
 \end{align}
 \]
 
-## Arccosine
+## Arco-cosseno
 
-The arccosine is the inverse of the cosine function. Given a number \(x \in [-1, 1]\) (i.e., the range of values the cosine function can attain), \(\arccos(x)\) is defined as the angle \(\theta\) in the interval \([0, \pi]\) whose cosine is equal to \(x\). As with the arcsine, the restriction of the codomain to \([0, \pi]\) is necessary to ensure that the inverse is well-defined, since the cosine function is not injective on its full domain. The corresponding identity is:
+O arco-cosseno é a inversa da função cosseno. Dado um número \(x \in [-1, 1]\) (isto é, o conjunto de valores que a função cosseno pode assumir), \(\arccos(x)\) é definido como o ângulo \(\theta\) no intervalo \([0, \pi]\) cujo cosseno é igual a \(x\). Assim como no arco-seno, a restrição do contradomínio a \([0, \pi]\) é necessária para garantir que a inversa esteja bem definida, pois a função cosseno não é injetora em todo o seu domínio. A identidade correspondente é:
 
 \[
 \cos(\arccos(x)) = x \quad \text{for all } x \in [-1, 1]
 \]
 
-In formal terms, the definition of the arccosine is the following:
+Em termos formais, a definição do arco-cosseno é a seguinte:
 
 \[
 \arccos(x) = \theta \quad \text{if and only if} \quad \cos(\theta) = x \quad \text{and} \quad \theta \in [0, \pi]
 \]
 
-## Common values of the arccosine
+## Valores notáveis do arco-cosseno
 
-The following table collects the standard values of \(\arccos(x)\) for the most frequently encountered inputs:
+A tabela a seguir reúne os valores notáveis de \(\arccos(x)\) para os argumentos mais frequentes:
 
 \[
 \begin{align}
@@ -76,18 +76,18 @@ x &= 1         &\quad& \arccos(1) = 0
 \end{align}
 \]
 
-## Properties of the arcsine and arccosine
+## Propriedades do arco-seno e do arco-cosseno
 
-The arcsine and arccosine functions are related by the following identity, which holds for every \(x \in [-1, 1]\):
+As funções arco-seno e arco-cosseno estão relacionadas pela identidade a seguir, válida para todo \(x \in [-1, 1]\):
 
 \[
 \arcsin(x) + \arccos(x) = \frac{\pi}{2}
 \]
 
-This identity reflects the complementary nature of the two functions: since the sine and cosine of complementary angles are equal, the angle whose sine is \(x\) and the angle whose cosine is \(x\) always sum to \(\pi/2\).
+Essa identidade reflete a natureza complementar das duas funções: como o seno e o cosseno de ângulos complementares são iguais, o ângulo cujo seno é \(x\) e o ângulo cujo cosseno é \(x\) sempre somam \(\pi/2\).
 
 
-A second property worth noting concerns the composition of a function with its inverse. One direction is straightforward: applying the arcsine after the sine, or the arccosine after the cosine, recovers the original value, provided the argument lies in the appropriate interval. Formally:
+Uma segunda propriedade que vale a pena destacar diz respeito à composição de uma função com sua inversa. Uma direção é direta: aplicar o arco-seno após o seno, ou o arco-cosseno após o cosseno, recupera o valor original, desde que o argumento esteja no intervalo adequado. Formalmente:
 
 \[
 \sin(\arcsin(x)) = x \quad \forall x \in [-1, 1]
@@ -97,7 +97,7 @@ A second property worth noting concerns the composition of a function with its i
 \cos(\arccos(x)) = x \quad \forall x \in [-1, 1]
 \]
 
-The opposite composition, however, does not hold in general. For an arbitrary angle \(\theta\), one has:
+A composição na ordem oposta, no entanto, não vale em geral. Para um ângulo arbitrário \(\theta\), tem-se:
 
 \[
 \arcsin(\sin(\theta)) = \theta \quad \iff  \quad \theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]
@@ -107,21 +107,21 @@ The opposite composition, however, does not hold in general. For an arbitrary an
 \arccos(\cos(\theta)) = \theta \quad \iff \quad \theta \in [0, \pi]
 \]
 
-> Outside these intervals, the arcsine and arccosine return the unique representative of \(\theta\) within their respective ranges, not \(\theta\) itself. This asymmetry is a direct consequence of the domain restrictions imposed to make the inverses well-defined, and it is what distinguishes a true inverse from a mere left or right inverse.
+> Fora desses intervalos, o arco-seno e o arco-cosseno devolvem o único representante de \(\theta\) dentro de seus respectivos contradomínios, e não o próprio \(\theta\). Essa assimetria é consequência direta das restrições de domínio impostas para tornar as inversas bem definidas, e é o que distingue uma inversa verdadeira de uma mera inversa à esquerda ou à direita.
 
-## Arcsine and arccosine functions
+## Funções arco-seno e arco-cosseno
 
-The arcsine function \(f(x) = \arcsin(x)\) assigns to each value \(x \in [-1, 1]\) the angle \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) whose sine equals \(x\). Its graph is a continuous, strictly increasing curve.
+A função arco-seno \(f(x) = \arcsin(x)\) associa a cada valor \(x \in [-1, 1]\) o ângulo \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) cujo seno é igual a \(x\). Seu gráfico é uma curva contínua e estritamente crescente.
 
-* Domain: \(x \in [-1, 1]\)
-* Range: \(y \in [-\pi/2, \pi/2]\)
-* Periodicity: the arcsine function is not periodic.
-* Parity: the function is odd, satisfying \(\arcsin(-x) = -\arcsin(x)\).
+* Domínio: \(x \in [-1, 1]\)
+* Imagem: \(y \in [-\pi/2, \pi/2]\)
+* Periodicidade: a função arco-seno não é periódica.
+* Paridade: a função é ímpar, satisfazendo \(\arcsin(-x) = -\arcsin(x)\).
 
 
-The arccosine function \(f(x) = \arccos(x)\) assigns to each value \(x \in [-1, 1]\) the angle \(\theta \in [0, \pi]\) whose cosine equals \(x\). Its graph is a continuous, strictly decreasing curve.
+A função arco-cosseno \(f(x) = \arccos(x)\) associa a cada valor \(x \in [-1, 1]\) o ângulo \(\theta \in [0, \pi]\) cujo cosseno é igual a \(x\). Seu gráfico é uma curva contínua e estritamente decrescente.
 
-* Domain: \(x \in [-1, 1]\)
-* Range: \(y \in [0, \pi]\)
-* Periodicity: the arccosine function is not periodic.
-* Parity: the function is neither odd nor even, but satisfies the identity \(\arccos(-x) = \pi - \arccos(x)\).
+* Domínio: \(x \in [-1, 1]\)
+* Imagem: \(y \in [0, \pi]\)
+* Periodicidade: a função arco-cosseno não é periódica.
+* Paridade: a função não é ímpar nem par, mas satisfaz a identidade \(\arccos(-x) = \pi - \arccos(x)\).

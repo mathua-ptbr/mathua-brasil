@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to hyperbolic sine and cosine",
-    "section": "Introduction to hyperbolic sine and cosine",
+    "label": "Introdução ao seno e cosseno hiperbólicos",
+    "section": "Introdução ao seno e cosseno hiperbólicos",
     "subgoals": [
-      "Cut a hyperbolic sector of area x/2 on X^2 - Y^2 = 1",
-      "Read sinh x as the vertical coordinate Y_P",
-      "Read cosh x as the horizontal coordinate X_P"
+      "Recortar um setor hiperbólico de área x/2 sobre X^2 - Y^2 = 1",
+      "Ler senh x como a coordenada vertical Y_P",
+      "Ler cosh x como a coordenada horizontal X_P"
     ]
   },
   {
-    "label": "Fundamental hyperbolic identity",
-    "section": "Fundamental hyperbolic identity",
+    "label": "Identidade hiperbólica fundamental",
+    "section": "Identidade fundamental hiperbólica",
     "subgoals": [
-      "Plug (cosh x, sinh x) into X^2 - Y^2 = 1",
-      "Record cosh^2 x - sinh^2 x = 1 as the core identity",
-      "Contrast the minus sign against the circle case"
+      "Substituir (cosh x, senh x) em X^2 - Y^2 = 1",
+      "Registrar cosh^2 x - senh^2 x = 1 como a identidade central",
+      "Contrastar o sinal de menos com o caso do círculo"
     ]
   },
   {
-    "label": "Hyperbolic identities",
-    "section": "Hyperbolic identities",
+    "label": "Identidades hiperbólicas",
+    "section": "Identidades hiperbólicas",
     "subgoals": [
-      "Double via sinh 2x = 2*sinh x*cosh x",
-      "Shift via the sinh(x + y) sum formula",
-      "Expand cosh 2x = 1 + 2*sinh^2 x for even powers"
+      "Duplicar via senh 2x = 2*senh x*cosh x",
+      "Deslocar via a fórmula de soma senh(x + y)",
+      "Expandir cosh 2x = 1 + 2*senh^2 x para potências pares"
     ]
   }
 ]

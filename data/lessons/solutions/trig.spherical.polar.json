@@ -1,19 +1,19 @@
 {
   "concept": "trig.spherical.polar",
-  "setup": "A spherical triangle and its polar triangle are related part by part, and this instance gives one of those parts or all three.",
+  "setup": "Um triângulo esférico e seu triângulo polar estão relacionados parte a parte, e este exemplo fornece uma dessas partes ou todas as três.",
   "steps": [
     {
       "fact": "",
-      "say": "The polar triangle is built from the poles of the original sides, and the construction makes each part of one triangle the supplement of a part of the other."
+      "say": "O triângulo polar é construído a partir dos polos dos lados do triângulo original, e a construção faz com que cada parte de um triângulo seja o suplemento de uma parte do outro."
     },
     {
       "fact": "",
-      "say": "A supplement is 180 degrees minus the given part, so 180 - A, 180 - B and 180 - C are the three sides of the polar triangle."
+      "say": "Um suplemento é 180 graus menos a parte dada, então 180 - A, 180 - B e 180 - C são os três lados do triângulo polar."
     },
     {
       "fact": "",
-      "say": "When all three are asked for together, they add to 540 degrees minus the sum of the three original angles."
+      "say": "Quando as três são pedidas juntas, elas somam 540 graus menos a soma dos três ângulos originais."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

@@ -1,39 +1,39 @@
-## Introduction
+## Introdução
 
-The geometric construction of the cosine from the unit circle is developed in sine and cosine. Here the cosine is treated as a real function of a real variable.
+A construção geométrica do cosseno a partir do círculo trigonométrico é desenvolvida em seno e cosseno. Aqui o cosseno é tratado como uma função real de uma variável real.
 
-The cosine function $f(x) = \cos(x)$ assigns to each angle $x,$ measured in radians, its corresponding cosine value. Its graph is a periodic wave with period $2\pi$ and amplitude 1, oscillating between $-1$ and 1. The function has all real numbers in its domain, and its range is the interval $[-1, 1].$ On $[0, \pi],$ the cosine is strictly decreasing from 1 to $-1,$ and the inverse of this restriction is the arccosine function.
+A função cosseno $f(x) = \cos(x)$ associa a cada ângulo $x,$ medido em radianos, o seu valor de cosseno correspondente. Seu gráfico é uma onda periódica com período $2\pi$ e amplitude 1, oscilando entre $-1$ e 1. A função tem todos os números reais em seu domínio, e sua imagem é o intervalo $[-1, 1].$ Em $[0, \pi],$ o cosseno é estritamente decrescente de 1 a $-1,$ e a inversa dessa restrição é a função arco-cosseno.
 
 ![IMG. 1](/diagrams/algebrica/sine-and-cosine-4.svg)
 
-Together with the sine function, the cosine models periodic phenomena. In simple harmonic motion the displacement of a mass on a spring or of a pendulum is a cosine of time, and the acceleration, as its second derivative, is again a cosine with opposite sign.
+Junto com a função seno, o cosseno modela fenômenos periódicos. No movimento harmônico simples, o deslocamento de uma massa em uma mola ou de um pêndulo é um cosseno do tempo, e a aceleração, como sua segunda derivada, é novamente um cosseno com sinal oposto.
 
-## Properties
+## Propriedades
 
-The following properties of the cosine function follow from its definition on the unit circle.
+As propriedades a seguir da função cosseno decorrem de sua definição no círculo trigonométrico.
 
-+ Domain: $x \in \mathbb{R}$
-+ Range: $-1 \leq y \leq 1$
-+ Periodicity: periodic in $x$ with period $2\pi$
-+ Parity: even, with $\cos(-x) = \cos(x)$
-+ Monotonicity: decreasing where $\sin(x) > 0$ and increasing where $\sin(x) < 0,$ on alternating intervals of length $\pi.$
-+ Roots: $x = \dfrac{\pi}{2} + n\pi$ with $n \in \mathbb{Z}$
-+ None of the roots is an integer, since $\dfrac{\pi}{2} + n\pi$ is irrational for every $n \in \mathbb{Z}.$
-+ Maximum and minimum points: the maximum value 1 is reached at $x = 2k\pi$ and the minimum value $-1$ at $x = \pi + 2k\pi,$ with $k \in \mathbb{Z}.$
++ Domínio: $x \in \mathbb{R}$
++ Imagem: $-1 \leq y \leq 1$
++ Periodicidade: periódica em $x$ com período $2\pi$
++ Paridade: par, com $\cos(-x) = \cos(x)$
++ Monotonicidade: decrescente onde $\sin(x) > 0$ e crescente onde $\sin(x) < 0,$ em intervalos alternados de comprimento $\pi.$
++ Raízes: $x = \dfrac{\pi}{2} + n\pi$ com $n \in \mathbb{Z}$
++ Nenhuma das raízes é um número inteiro, pois $\dfrac{\pi}{2} + n\pi$ é irracional para todo $n \in \mathbb{Z}.$
++ Pontos de máximo e mínimo: o valor máximo 1 é atingido em $x = 2k\pi$ e o valor mínimo $-1$ em $x = \pi + 2k\pi,$ com $k \in \mathbb{Z}.$
 
-## Limits, derivatives, and integrals of the cosine function
+## Limites, derivadas e integrais da função cosseno
 
-A remarkable limit of the cosine function is:
+Um limite notável da função cosseno é:
 
 $$\lim_{x \to 0} \frac{1 - \cos(x)}{x} = 0$$
 
-Near the origin the difference $1 - \cos(x)$ vanishes faster than $x,$ so the ratio tends to zero.
+Próximo da origem, a diferença $1 - \cos(x)$ tende a zero mais rapidamente que $x,$ de modo que a razão tende a zero.
 
-The function $\cos(x)$ is continuous and differentiable for every real value of $x.$ Its derivative is:
+A função $\cos(x)$ é contínua e diferenciável para todo valor real de $x.$ Sua derivada é:
 
 $$\frac{d}{dx}\cos(x) = -\sin(x)$$
 
-Differentiating repeatedly, the function returns to itself after four steps:
+Derivando repetidamente, a função retorna a si mesma após quatro passos:
 
 $$
 \begin{align}
@@ -43,24 +43,24 @@ $$
 \end{align}
 $$
 
-The derivatives repeat with period four, so the $n$-th derivative has the closed form:
+As derivadas se repetem com período quatro, de modo que a $n$-ésima derivada tem a forma fechada:
 
 $$\frac{d^n}{dx^n}\cos(x) = \cos\left(x + \frac{n\pi}{2}\right)$$
 
-Since the derivative of $\sin(x)$ is $\cos(x),$ the indefinite integral of the cosine function is:
+Como a derivada de $\sin(x)$ é $\cos(x),$ a integral indefinida da função cosseno é:
 
 $$\int \cos(x) \ dx = \sin(x) + c$$
 
-> A broader treatment of trigonometric integrals, with the transformation and substitution techniques for the more complex cases, is given in trigonometric function integrals.
+> Um tratamento mais amplo das integrais trigonométricas, com as técnicas de transformação e substituição para os casos mais complexos, é apresentado em integrais de funções trigonométricas.
 
-The cosine function can also be written using imaginary numbers. With $e^{ix}$ the exponential function of base $e$ and $i$ the imaginary unit, Euler's formula gives:
+A função cosseno também pode ser escrita usando números imaginários. Com $e^{ix}$ a função exponencial de base $e$ e $i$ a unidade imaginária, a fórmula de Euler fornece:
 
 $$\cos(x) = \frac{e^{ix} + e^{-ix}}{2}$$
 
-## Maclaurin series
+## Série de Maclaurin
 
-The Maclaurin series of a function is its Taylor series centred at the origin, a power series whose partial sums approximate the function near $x = 0.$ For the cosine function the series converges for every real number:
+A série de Maclaurin de uma função é sua série de Taylor centrada na origem, uma série de potências cujas somas parciais aproximam a função perto de $x = 0.$ Para a função cosseno, a série converge para todo número real:
 
 $$\cos(x) = \sum_{n=0}^{\infty} \frac{(-1)^n x^{2n}}{(2n)!} = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \cdots$$
 
-Only even powers appear, in agreement with the cosine being an even function. Keeping the first two terms gives the approximation $\cos(x) \approx 1 - \dfrac{x^2}{2}$ for small $x.$ The difference $1 - \cos(x)$ is then close to $\dfrac{x^2}{2},$ which recovers the limit $\dfrac{1 - \cos(x)}{x} \to 0$ as $x \to 0.$
+Apenas potências pares aparecem, em concordância com o fato de o cosseno ser uma função par. Mantendo os dois primeiros termos, obtém-se a aproximação $\cos(x) \approx 1 - \dfrac{x^2}{2}$ para $x$ pequeno. A diferença $1 - \cos(x)$ fica então próxima de $\dfrac{x^2}{2},$ o que recupera o limite $\dfrac{1 - \cos(x)}{x} \to 0$ quando $x \to 0.$

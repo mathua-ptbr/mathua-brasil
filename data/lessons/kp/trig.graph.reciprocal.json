@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reciprocal shape",
-    "section": "Reciprocal shape",
+    "label": "Forma recíproca",
+    "section": "Forma recíproca",
     "subgoals": [
-      "Invert the values",
-      "Send large values to small ones",
-      "Place asymptotes at the zeros"
+      "Inverter os valores",
+      "Enviar valores grandes para valores pequenos",
+      "Colocar assíntotas nos zeros"
     ]
   },
   {
-    "label": "Ranges and asymptotes",
-    "section": "Ranges and asymptotes",
+    "label": "Imagens e assíntotas",
+    "section": "Imagens e assíntotas",
     "subgoals": [
-      "Bound the range away from zero",
-      "Place the cosecant asymptotes",
-      "Place the secant asymptotes"
+      "Limitar a imagem longe de zero",
+      "Colocar as assíntotas da cossecante",
+      "Colocar as assíntotas da secante"
     ]
   },
   {
-    "label": "Reading a graph back",
-    "section": "Reading a graph back",
+    "label": "Ler um gráfico de volta",
+    "section": "Ler um gráfico de volta",
     "subgoals": [
-      "Invert each height",
-      "Turn zeros into asymptotes",
-      "Mark the fixed points at plus and minus one"
+      "Inverter cada altura",
+      "Transformar zeros em assíntotas",
+      "Marcar os pontos fixos em mais e menos um"
     ]
   }
 ]

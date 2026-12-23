@@ -1,29 +1,29 @@
 [
   {
-    "label": "The direction an angle names",
-    "section": "Turning past a full circle",
+    "label": "A direção que um ângulo nomeia",
+    "section": "Dando mais de uma volta completa",
     "subgoals": [
-      "Separate the direction from the number of turns",
-      "Name two angles that share a terminal side",
-      "State that coterminal angles differ by whole turns"
+      "Separar a direção do número de voltas",
+      "Nomear dois ângulos que compartilham o mesmo lado terminal",
+      "Afirmar que arcos côngruos diferem por voltas inteiras"
     ]
   },
   {
-    "label": "Reducing to the first turn",
-    "section": "Reducing an angle to one turn",
+    "label": "Reduzindo à primeira volta",
+    "section": "Reduzindo um ângulo a uma volta",
     "subgoals": [
-      "Divide the angle by 360 degrees",
-      "Keep the remainder as the reduced angle",
-      "Check that the remainder lies in [0, 360)"
+      "Dividir o ângulo por 360 graus",
+      "Manter o resto como o ângulo reduzido",
+      "Verificar que o resto está em [0, 360)"
     ]
   },
   {
-    "label": "Angles below zero",
-    "section": "Negative angles",
+    "label": "Ângulos abaixo de zero",
+    "section": "Ângulos negativos",
     "subgoals": [
-      "Read a negative angle as a clockwise sweep",
-      "Add 360 degrees to bring it into the window",
-      "Give the coterminal partner of a negative angle"
+      "Ler um ângulo negativo como um giro no sentido horário",
+      "Adicionar 360 graus para trazê-lo para a janela",
+      "Dar o arco côngruo de um ângulo negativo"
     ]
   }
 ]

@@ -1,19 +1,19 @@
 {
   "concept": "trig.eq.absolute",
-  "setup": "The equation sets the absolute value of a trigonometric function equal to a positive constant, and the interval covers [[N]] periods of that function.",
+  "setup": "A equação iguala o valor absoluto de uma função trigonométrica a uma constante positiva, e o intervalo cobre [[N]] períodos dessa função.",
   "steps": [
     {
       "fact": "N",
-      "say": "An absolute value equation splits into two signed equations, one for the positive value and one for the negative value."
+      "say": "Uma equação com valor absoluto se divide em duas equações com sinal, uma para o valor positivo e outra para o valor negativo."
     },
     {
       "fact": "N",
-      "say": "Each period of the function holds the same number of solutions for each sign, because the graph repeats exactly."
+      "say": "Cada período da função contém o mesmo número de soluções para cada sinal, porque o gráfico se repete exatamente."
     },
     {
       "fact": "N",
-      "say": "Multiplying the count in one period by the [[N]] periods covers the interval, and the two signs occur at different angles so no solution is counted twice."
+      "say": "Multiplicar a contagem em um período pelos [[N]] períodos cobre o intervalo, e os dois sinais ocorrem em ângulos diferentes, de modo que nenhuma solução é contada duas vezes."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

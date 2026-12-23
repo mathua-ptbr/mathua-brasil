@@ -1,19 +1,19 @@
 {
   "concept": "trig.basics.exsecant",
-  "setup": "This instance for Exsecant and excosecant publishes [[a]], [[b]].",
+  "setup": "Esta instância para Exsecante e coexsecante publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Exsecant and excosecant. The requested value is [[answer]]."
+      "say": "Aplique a relação para Exsecante e coexsecante. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

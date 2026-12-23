@@ -1,15 +1,15 @@
 {
   "concept": "trig.basics.angular_velocity",
-  "setup": "A wheel makes [[revs]] complete revolutions in [[seconds]] seconds, and you are asked for its angular velocity in degrees per second.",
+  "setup": "Uma roda dá [[revs]] voltas completas em [[seconds]] segundos, e pede-se a sua velocidade angular em graus por segundo.",
   "steps": [
     {
       "fact": "revs",
-      "say": "One revolution is a full turn of 360 degrees, so [[revs]] revolutions sweep $360 \\times [[revs]]$ degrees."
+      "say": "Uma volta completa corresponde a um giro de 360 graus, então [[revs]] voltas varrem $360 \\times [[revs]]$ graus."
     },
     {
       "fact": "seconds",
-      "say": "Dividing that sweep by [[seconds]] seconds gives the angle turned each second: $360 \\times [[revs]] \\div [[seconds]] = [[answer]]$ degrees per second."
+      "say": "Dividindo esse giro por [[seconds]] segundos, obtém-se o ângulo girado a cada segundo: $360 \\times [[revs]] \\div [[seconds]] = [[answer]]$ graus por segundo."
     }
   ],
-  "answer": "So the angular velocity is [[answer]] degrees per second."
+  "answer": "Portanto, a velocidade angular é [[answer]] graus por segundo."
 }

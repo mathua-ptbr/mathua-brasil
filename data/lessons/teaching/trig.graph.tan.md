@@ -1,15 +1,15 @@
-# Graph of the Tangent Function
+# Gráfico da Função Tangente
 
-**Tangent graph:** the graph of the tangent repeats every 180 degrees, crosses zero at whole turns and half turns, and has vertical asymptotes where the cosine vanishes.
+**Gráfico da tangente:** o gráfico da tangente se repete a cada 180 graus, cruza o zero em voltas inteiras e meias voltas, e tem assíntotas verticais onde o cosseno se anula.
 
-## Shape and period
+## Forma e período
 
-The tangent is the sine divided by the cosine, so it rises from zero at a whole turn, increases without bound as the angle approaches ninety degrees, and reappears on the other side of the asymptote at minus infinity. One full branch runs from minus ninety to plus ninety, and the whole picture repeats every 180 degrees because both the sine and the cosine change sign under a half turn and their ratio does not. The graph has no amplitude, since the tangent is unbounded.
+A tangente é o seno dividido pelo cosseno, então ela parte do zero em uma volta inteira, cresce sem limite à medida que o ângulo se aproxima de noventa graus, e reaparece do outro lado da assíntota em menos infinito. Um ramo completo vai de menos noventa a mais noventa, e a figura inteira se repete a cada 180 graus porque tanto o seno quanto o cosseno mudam de sinal em uma meia volta e a razão entre eles não muda. O gráfico não tem amplitude, já que a tangente é ilimitada.
 
-## Asymptotes and zeros
+## Assíntotas e zeros
 
-The vertical asymptotes sit at the angles where the cosine is zero, which are ninety degrees plus whole multiples of 180. The zeros sit at the angles where the sine is zero, which are whole multiples of 180, so each branch crosses the axis once at its midpoint. Between an asymptote and the next, the tangent increases strictly from minus infinity to plus infinity, which makes each branch one-to-one and invertible on that interval.
+As assíntotas verticais ficam nos ângulos em que o cosseno é zero, que são noventa graus mais múltiplos inteiros de 180. Os zeros ficam nos ângulos em que o seno é zero, que são múltiplos inteiros de 180, então cada ramo cruza o eixo uma vez em seu ponto médio. Entre uma assíntota e a seguinte, a tangente cresce estritamente de menos infinito a mais infinito, o que torna cada ramo injetor e invertível nesse intervalo.
 
-## Transformations
+## Transformações
 
-A coefficient inside the angle compresses the branches, and the period becomes 180 divided by the absolute value of that coefficient. A coefficient in front stretches the graph vertically without moving the asymptotes, and a constant added shifts the whole picture up or down. A constant added inside the angle shifts the asymptotes and the zeros together, which is why the phase shift of a tangent graph is read from where a zero lands rather than from a peak.
+Um coeficiente dentro do ângulo comprime os ramos, e o período passa a ser 180 dividido pelo valor absoluto desse coeficiente. Um coeficiente na frente estica o gráfico verticalmente sem mover as assíntotas, e uma constante somada desloca a figura inteira para cima ou para baixo. Uma constante somada dentro do ângulo desloca as assíntotas e os zeros juntos, e é por isso que o deslocamento de fase de um gráfico de tangente é lido a partir de onde um zero cai, e não a partir de um pico.

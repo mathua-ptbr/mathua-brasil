@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Write sec(x) as 1/cos(x) wherever cosine is nonzero",
-      "Mark vertical asymptotes at pi/2 + k*pi from the cosine zeros",
-      "Bound the range to (-infinity, -1] union [1, +infinity)"
+      "Escrever sec(x) como 1/cos(x) onde o cosseno for diferente de zero",
+      "Marcar assíntotas verticais em pi/2 + k*pi a partir dos zeros do cosseno",
+      "Restringir a imagem a (-infinito, -1] união [1, +infinito)"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Exclude pi/2 + k*pi from the domain of the secant",
-      "Apply evenness sec(-x) = sec(x) to mirror branches",
-      "Take the least positive value sec(0) = 1 at the origin"
+      "Excluir pi/2 + k*pi do domínio da secante",
+      "Aplicar a paridade sec(-x) = sec(x) para espelhar os ramos",
+      "Tomar o menor valor positivo sec(0) = 1 na origem"
     ]
   },
   {
-    "label": "Limits, derivatives, and integrals of the secant function",
-    "section": "Limits, derivatives, and integrals of the secant function",
+    "label": "Limites, derivadas e integrais da função secante",
+    "section": "Limites, derivadas e integrais da função secante",
     "subgoals": [
-      "Link secant to tangent with sec^2(x) = 1 + tan^2(x)",
-      "Differentiate sec(x) to sec(x)*tan(x) on its domain",
-      "Integrate sec(x) to ln|sec(x) + tan(x)| + c"
+      "Relacionar a secante à tangente com sec^2(x) = 1 + tan^2(x)",
+      "Derivar sec(x) para sec(x)*tan(x) em seu domínio",
+      "Integrar sec(x) para ln|sec(x) + tan(x)| + c"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Isolate the function",
-    "section": "Isolate the function",
+    "label": "Isolar a função",
+    "section": "Isolar a função",
     "subgoals": [
-      "Collect the terms in the function",
-      "Divide by the coefficient",
-      "State the function value"
+      "Reunir os termos na função",
+      "Dividir pelo coeficiente",
+      "Indicar o valor da função"
     ]
   },
   {
-    "label": "Read the angles",
-    "section": "Read the angles",
+    "label": "Ler os ângulos",
+    "section": "Ler os ângulos",
     "subgoals": [
-      "Check the value against the range",
-      "Find the reference angle",
-      "Place it in the quadrants of the sign"
+      "Verificar o valor em relação ao intervalo",
+      "Encontrar o ângulo de referência",
+      "Posicioná-lo nos quadrantes do sinal"
     ]
   },
   {
-    "label": "Worked reading",
-    "section": "Worked reading",
+    "label": "Leitura resolvida",
+    "section": "Leitura resolvida",
     "subgoals": [
-      "Divide by the coefficient",
-      "Match the sign to the quadrants",
-      "Report the smallest nonnegative angle"
+      "Dividir pelo coeficiente",
+      "Associar o sinal aos quadrantes",
+      "Informar o menor ângulo não negativo"
     ]
   }
 ]

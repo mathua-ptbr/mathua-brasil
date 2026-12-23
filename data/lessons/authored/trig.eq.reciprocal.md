@@ -1,27 +1,27 @@
-# Equations with reciprocal trigonometric functions
+# Equações com funções trigonométricas recíprocas
 
-A reciprocal trigonometric equation contains secant, cosecant or cotangent, so rewriting those ratios as cosine, sine and tangent reduces it to an equation in the three basic functions.
+Uma equação trigonométrica recíproca contém secante, cossecante ou cotangente, então reescrever essas razões como cosseno, seno e tangente reduz a equação a uma equação nas três funções básicas.
 
-## Rewriting in sine and cosine
+## Reescrevendo em seno e cosseno
 
-Each reciprocal has a direct definition to substitute. The equation \(\sec x = 2\) becomes
-\(\cos x = 1/2\), whose solutions in one turn are 60 and 300 degrees. Likewise \(\csc x = -2\)
-becomes \(\sin x = -1/2\), giving 210 and 330 degrees. Cotangent is the quotient
-\(\cos x/\sin x\), so a cotangent equation is really a ratio of two basic functions.
+Cada recíproca tem uma definição direta para substituir. A equação \(\sec x = 2\) torna-se
+\(\cos x = 1/2\), cujas soluções em uma volta são 60 e 300 graus. Do mesmo modo, \(\csc x = -2\)
+torna-se \(\sin x = -1/2\), dando 210 e 330 graus. A cotangente é o quociente
+\(\cos x/\sin x\), então uma equação com cotangente é, na verdade, uma razão de duas funções básicas.
 
-## Clearing denominators
+## Eliminando os denominadores
 
-Cleared of fractions, a reciprocal equation often becomes a polynomial in one ratio. The equation
-\(\csc^{2}x = 4\) gives \(\sin^{2}x = 1/4\), so \(\sin x = 1/2\) or \(\sin x = -1/2\). The four
-angles 30, 150, 210 and 330 degrees all satisfy it. Clearing is safe only after recording that no
-denominator can ever vanish.
+Depois de eliminar as frações, uma equação recíproca frequentemente se torna um polinômio em uma única razão. A equação
+\(\csc^{2}x = 4\) dá \(\sin^{2}x = 1/4\), então \(\sin x = 1/2\) ou \(\sin x = -1/2\). Os quatro
+ângulos 30, 150, 210 e 330 graus satisfazem a equação. Eliminar os denominadores só é seguro depois de registrar que nenhum
+denominador pode se anular.
 
-## Rejecting undefined values
+## Rejeitando valores indefinidos
 
-A value that makes a denominator zero is not a solution, however well it fits the cleared
-equation. The equation \(\sec x = 0\) has no solution at all, because \(1/\cos x\) is never zero.
-In \(\tan x + \cot x = 2\), multiplying by \(\tan x\) leaves a quadratic in \(\tan x\) whose only
-root is 1. The angles are then 45 and 225 degrees. Neither makes a denominator vanish in the
-original equation.
+Um valor que anula um denominador não é solução, por melhor que se ajuste à equação
+com denominadores eliminados. A equação \(\sec x = 0\) não tem solução alguma, porque \(1/\cos x\) nunca é zero.
+Em \(\tan x + \cot x = 2\), multiplicar por \(\tan x\) deixa uma equação do 2º grau em \(\tan x\) cuja única
+raiz é 1. Os ângulos são, então, 45 e 225 graus. Nenhum deles anula um denominador na
+equação original.
 
-Record the excluded angles beside the solution set itself.
+Registre os ângulos excluídos ao lado do próprio conjunto solução.

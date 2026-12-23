@@ -1,19 +1,19 @@
-# The Law of Cosines
+# A Lei dos Cossenos
 
 
-## Definition
+## Definição
 
-The law of cosines relates the sides of any triangle through the angle opposite to one of them. It can be viewed as a generalisation of the Pythagorean theorem, valid not only for right triangles but for every triangle: the square of a side equals the sum of the squares of the other two sides, minus a corrective term that accounts for how open the angle between them is. For a triangle with sides \(a, b, c\) and angle \(\theta\) opposite to side \(c\), the law states:
+A lei dos cossenos relaciona os lados de qualquer triângulo por meio do ângulo oposto a um deles. Ela pode ser vista como uma generalização do teorema de Pitágoras, válida não apenas para triângulos retângulos, mas para todo triângulo: o quadrado de um lado é igual à soma dos quadrados dos outros dois lados, menos um termo corretivo que leva em conta o quão aberto é o ângulo entre eles. Para um triângulo com lados \(a, b, c\) e ângulo \(\theta\) oposto ao lado \(c\), a lei afirma:
 
 \[
 c^2 = a^2 + b^2 - 2ab \cos(\theta)
 \]
 
-When \(\theta = 90^\circ\) the cosine term vanishes and the formula reduces exactly to the Pythagorean theorem, which confirms that the law of cosines is a strict generalisation of that result. For any other angle, the corrective term either subtracts from or adds to the sum \(a^2 + b^2\), depending on whether \(\theta\) is acute or obtuse.
+Quando \(\theta = 90^\circ\), o termo do cosseno se anula e a fórmula se reduz exatamente ao teorema de Pitágoras, o que confirma que a lei dos cossenos é uma generalização estrita desse resultado. Para qualquer outro ângulo, o termo corretivo subtrai ou soma à soma \(a^2 + b^2\), dependendo de \(\theta\) ser agudo ou obtuso.
 
 ![Law of cosines triangle](svg/law-of-cosines.svg)
 
-To derive the formula, drop the altitude \(h\) from the vertex opposite to \(c\) to the side \(b\). This divides \(b\) into two segments: \(m = a\cos(\theta)\) and \(n = b - a\cos(\theta)\), while the altitude itself satisfies \(h = a\sin(\theta)\). Applying the Pythagorean theorem to the right triangle formed by \(n\), \(h\) and \(c\) gives:
+Para deduzir a fórmula, traça-se a altura \(h\) do vértice oposto a \(c\) até o lado \(b\). Isso divide \(b\) em dois segmentos: \(m = a\cos(\theta)\) e \(n = b - a\cos(\theta)\), enquanto a própria altura satisfaz \(h = a\sin(\theta)\). Aplicando o teorema de Pitágoras ao triângulo retângulo formado por \(n\), \(h\) e \(c\), obtém-se:
 
 \[
 \begin{align}
@@ -24,17 +24,17 @@ c^2 &= n^2 + h^2 \\\\[6pt]
 \end{align}
 \]
 
-Since the Pythagorean identity gives \(\sin^2(\theta) + \cos^2(\theta) = 1\), the expression simplifies to:
+Como a identidade fundamental dá \(\sin^2(\theta) + \cos^2(\theta) = 1\), a expressão se simplifica para:
 
 \[
 c^2 = a^2 + b^2 - 2ab\cos(\theta)
 \]
 
-> The law of cosines is often used in conjunction with the law of sines, which provides a complementary approach to solving triangles when different combinations of sides and angles are known.
+> A lei dos cossenos é frequentemente usada em conjunto com a lei dos senos, que oferece uma abordagem complementar para resolver triângulos quando diferentes combinações de lados e ângulos são conhecidas.
 
-## Example 1
+## Exemplo 1
 
-Consider a triangle with sides \(a = 8\), \(b = 6\) and included angle \(\theta = 60^\circ\). The goal is to determine the length of the third side \(c\). Substituting the known values into the law of cosines gives:
+Considere um triângulo com lados \(a = 8\), \(b = 6\) e ângulo compreendido \(\theta = 60^\circ\). O objetivo é determinar o comprimento do terceiro lado \(c\). Substituindo os valores conhecidos na lei dos cossenos, obtém-se:
 
 \[
 \begin{align}
@@ -46,40 +46,40 @@ c^2 &= a^2 + b^2 - 2ab\cos(\theta) \\\\[6pt]
 \end{align}
 \]
 
-Taking the positive square root, one obtains \(c = \sqrt{52} = 2\sqrt{13} \approx 7.21\).
+Tomando a raiz quadrada positiva, obtém-se \(c = \sqrt{52} = 2\sqrt{13} \approx 7,21\).
 
-The length of the third side is approximately 7.21 units.
+O comprimento do terceiro lado é aproximadamente 7,21 unidades.
 
-## Example 2
+## Exemplo 2
 
-Consider a triangle with sides \(a = 5\), \(b = 7\) and \(c = 9\). The goal is to determine the angle \(\theta\) opposite to side \(c\). Solving the law of cosines for \(\cos(\theta)\) gives:
+Considere um triângulo com lados \(a = 5\), \(b = 7\) e \(c = 9\). O objetivo é determinar o ângulo \(\theta\) oposto ao lado \(c\). Resolvendo a lei dos cossenos para \(\cos(\theta)\), obtém-se:
 
 \[
 \cos(\theta) = \frac{a^2 + b^2 - c^2}{2ab}
 \]
 
-Substituting the known values:
+Substituindo os valores conhecidos:
 
 \[
 \begin{align}
 \cos(\theta) &= \frac{25 + 49 - 81}{2(5)(7)} \\\\[6pt]
 &= \frac{-7}{70} \\\\[6pt]
-&= -0.1
+&= -0,1
 \end{align}
 \]
 
-Since \(\cos(\theta) < 0\), the angle \(\theta\) is obtuse. Taking the inverse cosine yields:
+Como \(\cos(\theta) < 0\), o ângulo \(\theta\) é obtuso. Tomando o arco-cosseno, obtém-se:
 
 \[
-\theta = \arccos(-0.1) \approx 95.7^\circ
+\theta = \arccos(-0,1) \approx 95,7^\circ
 \]
 
-The angle opposite to the longest side is approximately \(95.7^\circ\).
+O ângulo oposto ao lado mais longo é aproximadamente \(95,7^\circ\).
 
 
-## Vector interpretation
+## Interpretação vetorial
 
-The law of cosines admits a reading in terms of vectors that exposes its deeper structure and connects it to the inner product. Consider a triangle with vertex \(O\), and let \(\vec{u}\) and \(\vec{v}\) denote the two sides of length \(a\) and \(b\) issuing from \(O\), so that \(a = \|\vec{u}\|\) and \(b = \|\vec{v}\|\). The third side of the triangle, of length \(c\), is then represented by the vector \(\vec{v} - \vec{u}\), which joins the endpoints of \(\vec{u}\) and \(\vec{v}\). Expanding the squared norm of this vector through the bilinearity of the inner product gives:
+A lei dos cossenos admite uma leitura em termos de vetores que expõe sua estrutura mais profunda e a conecta ao produto interno. Considere um triângulo com vértice \(O\), e sejam \(\vec{u}\) e \(\vec{v}\) os dois lados de comprimentos \(a\) e \(b\) que partem de \(O\), de modo que \(a = \|\vec{u}\|\) e \(b = \|\vec{v}\|\). O terceiro lado do triângulo, de comprimento \(c\), é então representado pelo vetor \(\vec{v} - \vec{u}\), que une as extremidades de \(\vec{u}\) e \(\vec{v}\). Expandindo a norma ao quadrado desse vetor por meio da bilinearidade do produto interno, obtém-se:
 
 \[
 \begin{align}
@@ -88,14 +88,14 @@ The law of cosines admits a reading in terms of vectors that exposes its deeper 
 \end{align}
 \]
 
-The geometric definition of the inner product states that:
+A definição geométrica do produto interno afirma que:
 
 \[\vec{u} \cdot \vec{v} = \|\vec{u}\|\|\vec{v}\|\cos\theta\]
 
-\(\theta\) is the angle between the two vectors at \(O\), which coincides with the angle between the sides \(a\) and \(b\) of the triangle. Substituting this identity into the expansion above gives:
+\(\theta\) é o ângulo entre os dois vetores em \(O\), que coincide com o ângulo entre os lados \(a\) e \(b\) do triângulo. Substituindo essa identidade na expansão acima, obtém-se:
 
 \[
 c^2 = a^2 + b^2 - 2ab\cos\theta
 \]
 
-From this point of view the law of cosines is a reformulation of the identity that defines the inner product in terms of lengths and angles. The corrective term \(-2ab\cos\theta\) that distinguishes a generic triangle from a right one is nothing other than \(-2\\,\vec{u} \cdot \vec{v}\), and the Pythagorean case corresponds to the situation in which the two vectors are orthogonal, so that \(\vec{u} \cdot \vec{v} = 0\).
+Desse ponto de vista, a lei dos cossenos é uma reformulação da identidade que define o produto interno em termos de comprimentos e ângulos. O termo corretivo \(-2ab\cos\theta\) que distingue um triângulo genérico de um retângulo nada mais é do que \(-2\\,\vec{u} \cdot \vec{v}\), e o caso pitagórico corresponde à situação em que os dois vetores são ortogonais, de modo que \(\vec{u} \cdot \vec{v} = 0\).

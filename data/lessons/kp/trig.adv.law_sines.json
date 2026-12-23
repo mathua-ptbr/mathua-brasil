@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Equate a/sin(alpha) = b/sin(beta) = c/sin(gamma) to 2r",
-      "Drop altitude h to get b*sin(alpha) = a*sin(beta)",
-      "Read the common ratio as the circumdiameter 2r"
+      "Igualar a/sen(alfa) = b/sen(beta) = c/sen(gama) a 2r",
+      "Traçar a altura h para obter b*sen(alfa) = a*sen(beta)",
+      "Ler a razão comum como o diâmetro da circunferência circunscrita 2r"
     ]
   },
   {
-    "label": "The ambiguous case",
-    "section": "The ambiguous case",
+    "label": "O caso ambíguo",
+    "section": "O caso ambíguo",
     "subgoals": [
-      "Isolate sin(beta) = b*sin(alpha)/a from the proportion",
-      "Split into beta and 180 deg - beta candidates",
-      "Keep only candidates with angles summing under 180 deg"
+      "Isolar sen(beta) = b*sen(alfa)/a a partir da proporção",
+      "Separar em candidatos beta e 180 graus - beta",
+      "Manter apenas os candidatos cujos ângulos somam menos de 180 graus"
     ]
   },
   {
-    "label": "A geometric criterion for the ambiguous case",
-    "section": "A geometric criterion for the ambiguous case",
+    "label": "Um critério geométrico para o caso ambíguo",
+    "section": "Um critério geométrico para o caso ambíguo",
     "subgoals": [
-      "Compute the altitude b*sin(alpha) against side a",
-      "Sort a below, equal, between, or above b",
-      "Count zero, one, or two triangles from the sort"
+      "Calcular a altura b*sen(alfa) em relação ao lado a",
+      "Classificar a como menor, igual, entre ou maior que b",
+      "Contar zero, um ou dois triângulos a partir da classificação"
     ]
   }
 ]

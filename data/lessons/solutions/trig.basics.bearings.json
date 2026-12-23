@@ -1,15 +1,15 @@
 {
   "concept": "trig.basics.bearings",
-  "setup": "A course is described as [[theta]] degrees from the nearest north-south axis, and you are asked for its bearing, measured clockwise from north.",
+  "setup": "Um percurso é descrito como [[theta]] graus a partir do eixo norte-sul mais próximo, e pede-se o seu rumo, medido no sentido horário a partir do norte.",
   "steps": [
     {
       "fact": "quadrant",
-      "say": "The described course lies in quadrant [[quadrant]] of the compass, counting from the north-east quadrant as zero. The quadrant decides which of the four conversions applies."
+      "say": "O percurso descrito está no quadrante [[quadrant]] da bússola, contando o quadrante nordeste como zero. O quadrante decide qual das quatro conversões se aplica."
     },
     {
       "fact": "answer",
-      "say": "Measuring clockwise from north places the course at a bearing of [[answer]] degrees, which lies between 0 and 360."
+      "say": "Medindo no sentido horário a partir do norte, o percurso fica com um rumo de [[answer]] graus, que está entre 0 e 360."
     }
   ],
-  "answer": "So the bearing is [[answer]] degrees."
+  "answer": "Portanto, o rumo é [[answer]] graus."
 }

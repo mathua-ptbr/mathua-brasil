@@ -1,15 +1,15 @@
 {
   "concept": "trig.basics.arc_length",
-  "setup": "A circle has radius [[r]] and a central angle of $[[frac]]$.",
+  "setup": "Uma circunferência tem raio [[r]] e um ângulo central de $[[frac]]$.",
   "steps": [
     {
       "fact": "frac",
-      "say": "In radians the angle already measures the arc it cuts on a unit circle, so arc length is the radius times the angle: $s = r\\theta$. That is the reason arc length is stated in radians — in degrees the formula would carry a factor of $\\pi/180$."
+      "say": "Em radianos, o ângulo já mede o arco que ele determina em uma circunferência de raio unitário, então o comprimento do arco é o raio vezes o ângulo: $s = r\\theta$. Essa é a razão pela qual o comprimento do arco é dado em radianos — em graus, a fórmula carregaria um fator de $\\pi/180$."
     },
     {
       "fact": "value",
-      "say": "Here $s = [[r]] \\times [[frac]] = [[value]]\\pi$, so the arc length is $[[value]]\\pi$ and the multiplier written in front of $\\pi$ is [[value]]."
+      "say": "Aqui $s = [[r]] \\times [[frac]] = [[value]]\\pi$, então o comprimento do arco é $[[value]]\\pi$ e o multiplicador escrito na frente de $\\pi$ é [[value]]."
     }
   ],
-  "answer": "So the arc length is $[[value]]\\pi$."
+  "answer": "Portanto, o comprimento do arco é $[[value]]\\pi$."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The polar construction",
-    "section": "The polar construction",
+    "label": "A construção polar",
+    "section": "A construção polar",
     "subgoals": [
-      "Pick the pole on the same side",
-      "Repeat the choice for each side",
-      "Identify the supplement relation"
+      "Escolher o polo no mesmo lado",
+      "Repetir a escolha para cada lado",
+      "Identificar a relação de suplemento"
     ]
   },
   {
-    "label": "Sides from angles",
-    "section": "Sides from angles",
+    "label": "Lados a partir dos ângulos",
+    "section": "Lados a partir dos ângulos",
     "subgoals": [
-      "Subtract each angle from 180",
-      "List the polar sides",
-      "Note the right angle case"
+      "Subtrair cada ângulo de 180",
+      "Listar os lados polares",
+      "Observar o caso do ângulo reto"
     ]
   },
   {
-    "label": "Summing the polar sides",
-    "section": "Summing the polar sides",
+    "label": "Somando os lados polares",
+    "section": "Somando os lados polares",
     "subgoals": [
-      "Add the three polar sides",
-      "Relate the sum to the original angle sum",
-      "Check the polar angle sum"
+      "Somar os três lados polares",
+      "Relacionar a soma com a soma dos ângulos originais",
+      "Verificar a soma dos ângulos polares"
     ]
   }
 ]

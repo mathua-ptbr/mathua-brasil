@@ -1,15 +1,15 @@
-# Power-Reduction Formulas
+# Fórmulas de redução de potência
 
-**Power reduction:** identities that replace a squared sine or cosine by a first-power expression in the double angle, lowering the degree at the cost of doubling the angle.
+**Redução de potência:** identidades que substituem um seno ou cosseno ao quadrado por uma expressão de primeiro grau no arco duplo, diminuindo o grau ao custo de dobrar o arco.
 
-## The two squares
+## Os dois quadrados
 
-The square of the sine of an angle is half of one minus the cosine of twice the angle, and the square of the cosine is half of one plus the cosine of twice the angle. Both come from the double-angle formula for the cosine, which expresses the cosine of twice the angle as one minus twice the square of the sine, and the two versions are solved for the squares. The tangent squared follows by dividing the sine square by the cosine square.
+O quadrado do seno de um ângulo é metade de um menos o cosseno do dobro do ângulo, e o quadrado do cosseno é metade de um mais o cosseno do dobro do ângulo. Ambos vêm da fórmula do arco duplo para o cosseno, que expressa o cosseno do dobro do ângulo como um menos duas vezes o quadrado do seno, e as duas versões são resolvidas para os quadrados. A tangente ao quadrado segue dividindo-se o quadrado do seno pelo quadrado do cosseno.
 
-## Higher powers
+## Potências mais altas
 
-Repeated application lowers any even power. A fourth power is the square of a square, so applying the reduction twice leaves a constant, a cosine of twice the angle, and a cosine of four times the angle. The odd powers keep one factor of the function and reduce the remaining even power. This is the standard way to prepare a power of a trigonometric function for integration, because first powers and cosines of multiple angles have elementary antiderivatives.
+A aplicação repetida reduz qualquer potência par. Uma quarta potência é o quadrado de um quadrado, então aplicar a redução duas vezes deixa uma constante, um cosseno do dobro do ângulo e um cosseno do quádruplo do ângulo. As potências ímpares mantêm um fator da função e reduzem a potência par restante. Esta é a maneira padrão de preparar uma potência de uma função trigonométrica para integração, porque primeiras potências e cossenos de arcos múltiplos têm primitivas elementares.
 
-## Worked reading
+## Leitura comentada
 
-Given the cosine of twice an angle as an exact fraction, the square of the sine is one minus that fraction, divided by two. A cosine of seven twenty-fifths therefore gives a sine square of nine twenty-fifths, so the sine itself is three fifths, with the sign decided by the quadrant of the original angle. The computation never needs a calculator, because the reduction keeps the values exact.
+Dado o cosseno do dobro de um ângulo como uma fração exata, o quadrado do seno é um menos essa fração, dividido por dois. Um cosseno de sete vinte e cinco avos, portanto, dá um quadrado do seno de nove vinte e cinco avos, então o próprio seno é três quintos, com o sinal decidido pelo quadrante do ângulo original. O cálculo nunca precisa de calculadora, porque a redução mantém os valores exatos.

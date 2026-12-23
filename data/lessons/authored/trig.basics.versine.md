@@ -1,17 +1,17 @@
-# Versine and coversine
+# Verseno e coverseno
 
-The versine and coversine measure how far sine and cosine fall short of one. They turn small-angle and haversine calculations into integer arithmetic on a right triangle.
+O verseno e o coverseno medem o quanto o seno e o cosseno ficam abaixo de um. Eles transformam cálculos de ângulos pequenos e de haversine em aritmética de números inteiros em um triângulo retângulo.
 
-## The versine and coversine definitions
+## As definições de verseno e coverseno
 
-The versine of an angle is 1 minus its cosine. The coversine is 1 minus its sine. Both are zero at the angle where the corresponding function equals one and reach their largest values at the opposite extreme.
+O verseno de um ângulo é 1 menos o seu cosseno. O coverseno é 1 menos o seu seno. Ambos são zero no ângulo em que a função correspondente é igual a um e atingem seus maiores valores no extremo oposto.
 
-## Exact values from a right triangle
+## Valores exatos a partir de um triângulo retângulo
 
-A 3-4-5 triangle supplies exact sine and cosine values. If the cosine is 3/5, the versine is 2/5; if the sine is 4/5, the coversine is 1/5. Multiplying by the denominator clears the fraction and gives an integer.
+Um triângulo 3-4-5 fornece valores exatos de seno e cosseno. Se o cosseno é 3/5, o verseno é 2/5; se o seno é 4/5, o coverseno é 1/5. Multiplicar pelo denominador elimina a fração e dá um número inteiro.
 
-## Adding the two functions
+## Somando as duas funções
 
-The sum of versine and coversine is 2 minus the sum of sine and cosine. With a common denominator this becomes an integer calculation. This combination appears in identities that compare a function with its complement.
+A soma do verseno e do coverseno é 2 menos a soma do seno e do cosseno. Com um denominador comum, isso se torna um cálculo com números inteiros. Essa combinação aparece em identidades que comparam uma função com o seu complemento.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context.
+As três seções formam uma única cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.

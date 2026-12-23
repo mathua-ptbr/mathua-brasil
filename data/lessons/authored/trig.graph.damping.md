@@ -1,28 +1,28 @@
-# Damped sinusoidal graphs
+# Gráficos senoidais amortecidos
 
-A damped sinusoid multiplies a wave by a decaying factor, so its amplitude shrinks while its period stays fixed.
+Uma senoide amortecida multiplica uma onda por um fator decrescente, de modo que sua amplitude diminui enquanto seu período permanece fixo.
 
-## The decaying envelope
+## A envoltória decrescente
 
-The factor is an exponential that bounds the wave from above and below. For
-\(y = 5e^{-0.2t}\cos t\) the envelope is \(y = \pm 5e^{-0.2t}\). At \(t = 0\) the amplitude is 5
-and at \(t = 10\) it is \(5e^{-2} \approx 0.677\), so the wave has lost most of its height in ten
-units of time. The cosine still runs at one radian per unit of time, so the wave keeps its rhythm
-while it loses size.
+O fator é uma exponencial que limita a onda por cima e por baixo. Para
+\(y = 5e^{-0,2t}\cos t\) a envoltória é \(y = \pm 5e^{-0,2t}\). Em \(t = 0\) a amplitude é 5
+e em \(t = 10\) é \(5e^{-2} \approx 0,677\), então a onda perdeu a maior parte de sua altura em dez
+unidades de tempo. O cosseno ainda corre a um radiano por unidade de tempo, então a onda mantém seu ritmo
+enquanto perde tamanho.
 
-## Half-lives of amplitude
+## Meias-vidas da amplitude
 
-The amplitude halves when the exponential reaches one half, at \(t = \ln 2/0.2 \approx 3.466\),
-where \(5e^{-0.693} = 2.5\). A second half-life takes the amplitude to 1.25 at about
-\(t = 6.931\). A third takes it to 0.625 at about \(t = 10.397\). Equal time steps divide the
-amplitude by equal factors, which is what a half-life means.
+A amplitude cai pela metade quando a exponencial atinge um meio, em \(t = \ln 2/0,2 \approx 3,466\),
+onde \(5e^{-0,693} = 2,5\). Uma segunda meia-vida leva a amplitude a 1,25 em cerca de
+\(t = 6,931\). Uma terceira a leva a 0,625 em cerca de \(t = 10,397\). Passos de tempo iguais dividem a
+amplitude por fatores iguais, que é o que uma meia-vida significa.
 
-## Reading a damped graph
+## Lendo um gráfico amortecido
 
-The period is still \(2\pi \approx 6.283\), so the peaks sit at \(t = 0\), \(t = 6.283\) and
-\(t = 12.566\). Their heights are 5, then \(5e^{-1.257} \approx 1.423\), then
-\(5e^{-2.513} \approx 0.405\). Each peak is 0.285 of the height of the one before, because
-\(e^{-0.2(2\pi)} \approx 0.2846\). A graph whose successive peaks shrink by a constant ratio is
-damped; the ratio gives the decay rate.
+O período ainda é \(2\pi \approx 6,283\), então os picos ficam em \(t = 0\), \(t = 6,283\) e
+\(t = 12,566\). Suas alturas são 5, depois \(5e^{-1,257} \approx 1,423\), depois
+\(5e^{-2,513} \approx 0,405\). Cada pico é 0,285 da altura do anterior, porque
+\(e^{-0,2(2\pi)} \approx 0,2846\). Um gráfico cujos picos sucessivos diminuem por uma razão constante é
+amortecido; a razão fornece a taxa de decaimento.
 
-Measure the ratio between successive peaks, not the difference.
+Meça a razão entre picos sucessivos, não a diferença.

@@ -1,19 +1,19 @@
 {
   "concept": "trig.spherical.law_sines",
-  "setup": "This instance for The spherical law of sines publishes [[sin_a_num]], [[sin_a_den]].",
+  "setup": "Esta instância para a Lei dos senos esférica publica [[sin_a_num]], [[sin_a_den]].",
   "steps": [
     {
       "fact": "sin_a_num",
-      "say": "Read [[sin_a_num]] from the generated instance."
+      "say": "Leia [[sin_a_num]] da instância gerada."
     },
     {
       "fact": "sin_a_den",
-      "say": "Read [[sin_a_den]] from the generated instance."
+      "say": "Leia [[sin_a_den]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for The spherical law of sines. The requested value is [[answer]]."
+      "say": "Aplique a relação para a Lei dos senos esférica. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

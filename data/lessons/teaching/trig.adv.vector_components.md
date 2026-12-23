@@ -1,26 +1,25 @@
-# Vector Components
+# Componentes de um Vetor
 
-## Breaking a Vector Apart
+## Decompondo um Vetor
 
-A vector with magnitude r and direction theta has horizontal component r cos(theta) and vertical component r sin(theta).
+Um vetor com módulo r e direção teta tem componente horizontal r cos(teta) e componente vertical r sen(teta).
 
-The components form a right triangle whose hypotenuse is the magnitude. The angle is measured from the positive horizontal axis.
+As componentes formam um triângulo retângulo cuja hipotenusa é o módulo. O ângulo é medido a partir do semieixo horizontal positivo.
 
-A negative component means the vector points left or down, so keep the sign rather than taking an absolute value.
+Uma componente negativa significa que o vetor aponta para a esquerda ou para baixo, então mantenha o sinal em vez de tomar o valor absoluto.
 
-## From Components to Magnitude
+## Das Componentes ao Módulo
 
-The magnitude is the square root of the sum of the squares of the components. This is the Pythagorean theorem.
+O módulo é a raiz quadrada da soma dos quadrados das componentes. Este é o teorema de Pitágoras.
 
-The direction is found from the tangent of the angle, with the quadrant adjusted for the signs of the components.
+A direção é obtida a partir da tangente do ângulo, com o quadrante ajustado conforme os sinais das componentes.
 
-A 3-4-5 component pair has magnitude 5, which makes many textbook examples exact.
+Um par de componentes 3-4-5 tem módulo 5, o que torna muitos exemplos de livros didáticos exatos.
 
-## Using Components
+## Usando Componentes
 
-Components add separately: add the horizontal parts and add the vertical parts. The resultant is then rebuilt from the sums.
+As componentes somam-se separadamente: some as partes horizontais e some as partes verticais. O vetor resultante é então reconstruído a partir das somas.
 
-This separation is why vector problems are easier in components than with magnitudes and angles alone.
+Essa separação é o motivo pelo qual problemas com vetores são mais fáceis em componentes do que apenas com módulos e ângulos.
 
-Check the resultant by estimating its direction from a sketch before computing the exact angle.
-
+Verifique o vetor resultante estimando sua direção a partir de um esboço antes de calcular o ângulo exato.

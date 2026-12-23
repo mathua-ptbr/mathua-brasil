@@ -1,15 +1,15 @@
-# Variants of the Pythagorean Identity
+# Variantes da Identidade Fundamental
 
-**Pythagorean variants:** the three identities that relate each trigonometric function to its cofunction pair, obtained by dividing the basic identity by a square.
+**Variantes pitagóricas:** as três identidades que relacionam cada função trigonométrica ao seu par de cofunção, obtidas dividindo a identidade fundamental por um quadrado.
 
-## The three forms
+## As três formas
 
-Dividing the basic identity that the sine square plus the cosine square is one by the cosine square gives the tangent square plus one equals the secant square. Dividing by the sine square gives one plus the cotangent square equals the cosecant square. Subtracting the tangent square from both sides of the first gives the secant square minus the tangent square equals one, which is the same identity rearranged for use in the other direction.
+Dividindo a identidade fundamental de que o quadrado do seno mais o quadrado do cosseno é igual a um pelo quadrado do cosseno, obtém-se o quadrado da tangente mais um igual ao quadrado da secante. Dividindo pelo quadrado do seno, obtém-se um mais o quadrado da cotangente igual ao quadrado da cossecante. Subtraindo o quadrado da tangente de ambos os lados da primeira, obtém-se o quadrado da secante menos o quadrado da tangente igual a um, que é a mesma identidade rearranjada para uso na outra direção.
 
-## Choosing a form
+## Escolhendo uma forma
 
-The form to use is the one whose functions already appear in the expression being simplified. An expression with secants and tangents is reduced with the secant identity, one with cosecants and cotangents with the cosecant identity, and one with a mixture of sines and cosines with the basic identity. Each variant is an exact identity wherever both sides are defined, so a substitution never changes the value, only the appearance.
+A forma a ser usada é aquela cujas funções já aparecem na expressão que está sendo simplificada. Uma expressão com secantes e tangentes é reduzida com a identidade da secante, uma com cossecantes e cotangentes com a identidade da cossecante, e uma com uma mistura de senos e cossenos com a identidade fundamental. Cada variante é uma identidade exata onde ambos os lados estão definidos, então uma substituição nunca altera o valor, apenas a aparência.
 
-## Domain caveats
+## Restrições de domínio
 
-The variants inherit the restrictions of the functions they contain. The secant and tangent forms exclude the angles where the cosine is zero, and the cosecant and cotangent forms exclude the angles where the sine is zero, so an identity proved by division holds only where the divisor is nonzero. This is why a simplification can appear to hold at an excluded angle and must be checked separately there, which is the same care an algebraic cancellation of a factor requires.
+As variantes herdam as restrições das funções que contêm. As formas da secante e da tangente excluem os ângulos em que o cosseno é zero, e as formas da cossecante e da cotangente excluem os ângulos em que o seno é zero, então uma identidade provada por divisão vale apenas onde o divisor é diferente de zero. É por isso que uma simplificação pode parecer valer em um ângulo excluído e deve ser verificada separadamente nesse ponto, o que é o mesmo cuidado que um cancelamento algébrico de um fator exige.

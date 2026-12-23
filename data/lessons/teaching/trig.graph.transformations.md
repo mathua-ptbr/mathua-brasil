@@ -1,15 +1,15 @@
-# Transformations of Sinusoidal Graphs
+# Transformações de Gráficos Senoidais
 
-**Sinusoidal transformation:** the effect of the four parameters in a scaled, shifted sine or cosine, which set the amplitude, the period, the phase shift and the vertical shift.
+**Transformação senoidal:** o efeito dos quatro parâmetros em um seno ou cosseno escalado e deslocado, que definem a amplitude, o período, o deslocamento de fase e o deslocamento vertical.
 
-## The four parameters
+## Os quatro parâmetros
 
-A sinusoidal graph is written with a coefficient in front, a coefficient inside the angle, a constant subtracted inside the angle and a constant added outside. The outside coefficient sets the amplitude, the absolute value of the height above the midline. The inside coefficient sets the period, 360 degrees divided by its absolute value. The inside constant sets the phase shift, the horizontal displacement, and the outside constant sets the vertical shift of the midline.
+Um gráfico senoidal é escrito com um coeficiente na frente, um coeficiente dentro do ângulo, uma constante subtraída dentro do ângulo e uma constante somada fora. O coeficiente externo define a amplitude, o valor absoluto da altura em relação à linha média. O coeficiente interno define o período, 360 graus dividido pelo seu valor absoluto. A constante interna define o deslocamento de fase, o deslocamento horizontal, e a constante externa define o deslocamento vertical da linha média.
 
-## Order of application
+## Ordem de aplicação
 
-Transformations are applied in a fixed order: the inside operations act on the input first, compressing and shifting it horizontally, then the outside coefficient stretches the result vertically, and the outside constant moves it up or down. Because the horizontal shift is inside the coefficient, a graph described as a shift of c actually moves by c divided by the inside coefficient. Reading the shift correctly requires factoring the inside coefficient out of the angle first.
+As transformações são aplicadas em uma ordem fixa: as operações internas atuam primeiro sobre a entrada, comprimindo-a e deslocando-a horizontalmente, depois o coeficiente externo estica o resultado verticalmente, e a constante externa o move para cima ou para baixo. Como o deslocamento horizontal está dentro do coeficiente, um gráfico descrito como um deslocamento de c na verdade se move c dividido pelo coeficiente interno. Ler o deslocamento corretamente exige colocar o coeficiente interno em evidência no ângulo primeiro.
 
-## Recovering an equation from a graph
+## Recuperando uma equação a partir de um gráfico
 
-From a graph, the amplitude is half the distance between a maximum and a minimum, the midline is their average, the period is the distance between corresponding points, and the phase shift is where a chosen feature sits relative to the origin. The inside coefficient follows from the period, and the outside coefficient from the amplitude and the midline. A sine and a cosine describe the same graph with different phase shifts, which is why more than one correct equation exists.
+A partir de um gráfico, a amplitude é metade da distância entre um máximo e um mínimo, a linha média é a média entre eles, o período é a distância entre pontos correspondentes, e o deslocamento de fase é onde uma característica escolhida se posiciona em relação à origem. O coeficiente interno decorre do período, e o coeficiente externo decorre da amplitude e da linha média. Um seno e um cosseno descrevem o mesmo gráfico com deslocamentos de fase diferentes, e é por isso que existe mais de uma equação correta.

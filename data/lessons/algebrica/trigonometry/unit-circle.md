@@ -1,99 +1,99 @@
-# Unit Circle
+# Círculo trigonométrico
 
 
-## Definition
+## Definição
 
-The unit circle (or the trigonometric circle) is a circle of radius one centered at the origin of the Cartesian plane. It serves as the geometric reference for representing angles and their positions, providing a precise way to describe rotation, orientation, and the relationship between points on the circle as an angle varies. In formal terms, consider a circle of unit radius centered at the origin \( O \), and let \( P \) be a point on the circle. The segment \( \overline{OP} \), which has length one, forms an angle \( \theta \) with the positive \( x \)-axis, and \( R \) denotes the foot of the perpendicular dropped from \( P \) to the \( x \)-axis.
+O círculo trigonométrico (ou ciclo trigonométrico) é um círculo de raio um centrado na origem do plano cartesiano. Ele serve como referência geométrica para representar ângulos e suas posições, oferecendo uma maneira precisa de descrever rotação, orientação e a relação entre pontos do círculo à medida que um ângulo varia. Em termos formais, considere um círculo de raio unitário centrado na origem \( O \), e seja \( P \) um ponto do círculo. O segmento \( \overline{OP} \), que tem comprimento um, forma um ângulo \( \theta \) com o semieixo positivo \( x \), e \( R \) denota o pé da perpendicular baixada de \( P \) até o eixo \( x \).
 
-By convention, the counterclockwise direction is assigned a positive sign and the clockwise direction a negative sign. The angle \( \theta \) is therefore positive when \( P \) is reached by moving counterclockwise from the positive \( x \)-axis, and negative otherwise.
+Por convenção, o sentido anti-horário recebe sinal positivo e o sentido horário, sinal negativo. O ângulo \( \theta \) é, portanto, positivo quando \( P \) é alcançado movendo-se no sentido anti-horário a partir do semieixo positivo \( x \), e negativo caso contrário.
 
-![Unit circle with notable angles](svg/unit-circle-labeled.svg)
+![Círculo trigonométrico com ângulos notáveis](svg/unit-circle-labeled.svg)
 
-Let \( S \) be the point \( (1, 0) \) where the unit circle meets the positive \( x \)-axis, and let \( T \) be the point where the line through \( O \) and \( P \) intersects the vertical tangent to the circle at \( S \).
+Seja \( S \) o ponto \( (1, 0) \) em que o círculo trigonométrico encontra o semieixo positivo \( x \), e seja \( T \) o ponto em que a reta que passa por \( O \) e \( P \) intersecta a reta tangente vertical ao círculo em \( S \).
 
-- The length of the vertical segment \( \overline{PR} \) equals the sine of the angle \( \theta \).
-- The length of the horizontal segment \( \overline{OR} \) equals the cosine of the angle \( \theta \).
-- The length of the vertical segment \( \overline{ST} \) equals the tangent of the angle \( \theta \).
+- O comprimento do segmento vertical \( \overline{PR} \) é igual ao seno do ângulo \( \theta \).
+- O comprimento do segmento horizontal \( \overline{OR} \) é igual ao cosseno do ângulo \( \theta \).
+- O comprimento do segmento vertical \( \overline{ST} \) é igual à tangente do ângulo \( \theta \).
 
-## Fundamental trigonometric identity
+## Identidade trigonométrica fundamental
 
-Once the notions of sine and cosine are introduced through the geometry of the unit circle, their relationship becomes obvious. If a point \( P \) lies on the unit circle and the segment \( \overline{OP} \) forms an angle \( \theta \) with the positive \( x \)-axis, the right triangle with vertices at \( O \), \( R \), and \( P \) has hypotenuse of length 1, horizontal leg of length \( \cos\theta \), and vertical leg of length \( \sin\theta \). Applying the Pythagorean theorem to this triangle gives the following identity:
+Uma vez introduzidas as noções de seno e cosseno por meio da geometria do círculo trigonométrico, sua relação torna-se evidente. Se um ponto \( P \) está sobre o círculo trigonométrico e o segmento \( \overline{OP} \) forma um ângulo \( \theta \) com o semieixo positivo \( x \), o triângulo retângulo com vértices em \( O \), \( R \) e \( P \) tem hipotenusa de comprimento 1, cateto horizontal de comprimento \( \cos\theta \) e cateto vertical de comprimento \( \sin\theta \). Aplicando o teorema de Pitágoras a esse triângulo, obtém-se a seguinte identidade:
 
 \[
 \sin^2\theta + \cos^2\theta = 1
 \]
 
-This relation holds for every angle \( \theta \), regardless of the position of \( P \) on the circle. In analytic terms, it expresses the fact that the point \( (\cos\theta, \sin\theta) \) always lies on the unit circle, whose equation is the following:
+Essa relação vale para todo ângulo \( \theta \), independentemente da posição de \( P \) no círculo. Em termos analíticos, ela expressa o fato de que o ponto \( (\cos\theta, \sin\theta) \) sempre está sobre o círculo trigonométrico, cuja equação é a seguinte:
 
 \[
 x^{2} + y^{2} = 1
 \]
 
-Reversing the perspective, every point on the unit circle can be written in the form \( (\cos\theta, \sin\theta) \) for some angle \( \theta \), which is the parametric representation of the circle.
+Invertendo a perspectiva, todo ponto do círculo trigonométrico pode ser escrito na forma \( (\cos\theta, \sin\theta) \) para algum ângulo \( \theta \), o que é a representação paramétrica do círculo.
 
 -  - -
-## Angles on the unit circle
+## Ângulos no círculo trigonométrico
 
-Consider a point \( P \) on the unit circle. Its position is uniquely identified by the angle \( \theta \) formed between the positive \( x \)-axis and the segment \( \overline{OP} \), where \( O \) denotes the origin. The angle is measured counterclockwise from the positive \( x \)-axis, following the standard convention.
+Considere um ponto \( P \) sobre o círculo trigonométrico. Sua posição é identificada de modo único pelo ângulo \( \theta \) formado entre o semieixo positivo \( x \) e o segmento \( \overline{OP} \), em que \( O \) denota a origem. O ângulo é medido no sentido anti-horário a partir do semieixo positivo \( x \), seguindo a convenção padrão.
 
-Angles are typically expressed in degrees according to the sexagesimal system, in which a complete revolution corresponds to \( 360^\circ \). Since the circle is a closed curve, rotating by \( 360^\circ \) returns the point \( P \) to its original position, so angles are naturally defined modulo \( 360^\circ \). As a result, values exceeding \( 360^\circ \) represent rotations involving one or more full turns, while negative values indicate clockwise rotation. For instance:
+Os ângulos são tipicamente expressos em graus segundo o sistema sexagesimal, no qual uma volta completa corresponde a \( 360^\circ \). Como o círculo é uma curva fechada, girar \( 360^\circ \) retorna o ponto \( P \) à sua posição original, de modo que os ângulos são naturalmente definidos módulo \( 360^\circ \). Como consequência, valores que excedem \( 360^\circ \) representam rotações envolvendo uma ou mais voltas completas, enquanto valores negativos indicam rotação no sentido horário. Por exemplo:
 
-- \( 450^\circ \) represents one full turn (\( 360^\circ \)) plus an additional \( 90^\circ \).
-- \( -90^\circ \) corresponds to a quarter-turn in the clockwise direction.
+- \( 450^\circ \) representa uma volta completa (\( 360^\circ \)) mais \( 90^\circ \) adicionais.
+- \( -90^\circ \) corresponde a um quarto de volta no sentido horário.
 
-## Arc length and radians
+## Comprimento de arco e radianos
 
-Let \( A \) be the point where the positive \( x \)-axis intersects the unit circle, and let \( P \) be any point on the unit circle. The point \( P \) can be uniquely identified by the length of the arc from \( A \) to \( P \), measured counterclockwise along the unit circle.
+Seja \( A \) o ponto em que o semieixo positivo \( x \) intersecta o círculo trigonométrico, e seja \( P \) um ponto qualquer do círculo trigonométrico. O ponto \( P \) pode ser identificado de modo único pelo comprimento do arco de \( A \) até \( P \), medido no sentido anti-horário ao longo do círculo trigonométrico.
 
-The maximum length of such an arc, corresponding to a full turn, is \( 2\pi \). As in the case of degrees, arc lengths greater than \( 2\pi \) represent multiple full rotations, while negative values correspond to clockwise movement.
+O comprimento máximo de tal arco, correspondente a uma volta completa, é \( 2\pi \). Como no caso dos graus, comprimentos de arco maiores que \( 2\pi \) representam múltiplas voltas completas, enquanto valores negativos correspondem ao movimento no sentido horário.
 
-This arc length is called the radian measure of the angle \( \angle AOP \), and, because rotations are periodic, it is defined modulo \( 2\pi \). To convert an angle from degrees to radians, one multiplies its degree measure by the factor \( \pi/180 \). For example, the angle \( \theta = 30^\circ \) corresponds to the following radian measure.
+Esse comprimento de arco é chamado de medida em radianos do ângulo \( \angle AOP \) e, como as rotações são periódicas, é definido módulo \( 2\pi \). Para converter um ângulo de graus para radianos, multiplica-se sua medida em graus pelo fator \( \pi/180 \). Por exemplo, o ângulo \( \theta = 30^\circ \) corresponde à seguinte medida em radianos.
 \[
 \theta = 30 \times \frac{\pi}{180} = \frac{\pi}{6}
 \]
 
-## Cartesian coordinates and parametric representation
+## Coordenadas cartesianas e representação paramétrica
 
-The unit circle admits a natural parametric representation in the Cartesian coordinate system. Any point \( P \) on the circle is uniquely determined by the angle \( \theta \) formed between the positive \( x \)-axis and the segment \( \overline{OP} \). As \( \theta \) ranges over \( [0, 2\pi) \), the point \( P \) traces the circle exactly once, and the correspondence is expressed by the following parametric equations.
+O círculo trigonométrico admite uma representação paramétrica natural no sistema de coordenadas cartesianas. Qualquer ponto \( P \) do círculo é determinado de modo único pelo ângulo \( \theta \) formado entre o semieixo positivo \( x \) e o segmento \( \overline{OP} \). À medida que \( \theta \) percorre \( [0, 2\pi) \), o ponto \( P \) traça o círculo exatamente uma vez, e a correspondência é expressa pelas seguintes equações paramétricas.
 \[
 \begin{align}
 x &= \cos\theta \\\\[6pt]
 y &= \sin\theta \\\\[6pt]
 \end{align}
 \]
-When \( \theta \) is allowed to range over all of \( \mathbb{R} \), the same point may be reached multiple times, reflecting the periodicity of the trigonometric functions. Substituting the parametric expressions into the equation \( x^2 + y^2 = 1 \) recovers the fundamental trigonometric identity \( \sin^2\theta + \cos^2\theta = 1 \), confirming that every point of this form lies on the unit circle.
+Quando \( \theta \) percorre todo o \( \mathbb{R} \), o mesmo ponto pode ser alcançado múltiplas vezes, refletindo a periodicidade das funções trigonométricas. Substituindo as expressões paramétricas na equação \( x^2 + y^2 = 1 \), recupera-se a identidade trigonométrica fundamental \( \sin^2\theta + \cos^2\theta = 1 \), confirmando que todo ponto dessa forma está sobre o círculo trigonométrico.
 
-As an example, consider the angle \( \theta = \pi/3 \). The parametric equations give the following values.
+Como exemplo, considere o ângulo \( \theta = \pi/3 \). As equações paramétricas fornecem os seguintes valores.
 
 \[\cos\frac{\pi}{3} = \frac{1}{2}\]
 \[\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\]
 
-The corresponding point on the unit circle is therefore:
+O ponto correspondente no círculo trigonométrico é, portanto:
 \[ P\\!\left(\frac{1}{2},\\, \frac{\sqrt{3}}{2}\right) \]
 
-One may verify directly that:
+Pode-se verificar diretamente que:
 
 \[ \left(\frac{1}{2}\right)^2 + \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{1}{4} + \frac{3}{4} = 1 \]
 
-## Periodic nature of the parametrization
+## Natureza periódica da parametrização
 
-The parametric representation of the unit circle reflects a fundamental property of the
-trigonometric functions: since the circle is a closed curve, completing a full rotation of
-\( 2\pi \) radians returns the point \( P \) to its original position. As a consequence,
-adding any integer multiple of \( 2\pi \) to the angle \( \theta \) leaves the
-corresponding point on the circle unchanged. This is expressed by the following identity:
+A representação paramétrica do círculo trigonométrico reflete uma propriedade fundamental das
+funções trigonométricas: como o círculo é uma curva fechada, completar uma volta completa de
+\( 2\pi \) radianos retorna o ponto \( P \) à sua posição original. Como consequência,
+adicionar qualquer múltiplo inteiro de \( 2\pi \) ao ângulo \( \theta \) deixa o
+ponto correspondente no círculo inalterado. Isso é expresso pela seguinte identidade:
 
 \[
 (\cos(\theta + 2k\pi),\\, \sin(\theta + 2k\pi)) = (\cos\theta,\\, \sin\theta)
 \]
 
-for every integer \( k \in \mathbb{Z} \). In particular, this means that the parametrization by \( \theta \in \mathbb{R} \) is not injective: infinitely many values of \( \theta \)  correspond to the same point on the circle, and a bijective correspondence is recovered only by restricting \( \theta \) to an interval of length \( 2\pi \), such as \( [0, 2\pi) \).
+para todo inteiro \( k \in \mathbb{Z} \). Em particular, isso significa que a parametrização por \( \theta \in \mathbb{R} \) não é injetora: infinitos valores de \( \theta \)  correspondem ao mesmo ponto do círculo, e uma correspondência bijetora é recuperada apenas restringindo \( \theta \) a um intervalo de comprimento \( 2\pi \), como \( [0, 2\pi) \).
 
-This periodic behaviour is a defining property of the sine and cosine, which inherit it directly from the geometry of the unit circle.
+Esse comportamento periódico é uma propriedade definidora do seno e do cosseno, que a herdam diretamente da geometria do círculo trigonométrico.
 
-## Notable angles and their coordinates
+## Ângulos notáveis e suas coordenadas
 
-Some angles appear frequently in trigonometry. At these values of \(\theta\), sine and cosine can be calculated through elementary geometric arguments, with no need for numerical approximation. The table below lists the corresponding coordinates \((\cos\theta, \sin\theta)\) for the most common angles.
+Alguns ângulos aparecem com frequência em trigonometria. Nesses valores de \(\theta\), o seno e o cosseno podem ser calculados por meio de argumentos geométricos elementares, sem necessidade de aproximação numérica. A tabela abaixo lista as coordenadas correspondentes \((\cos\theta, \sin\theta)\) para os ângulos mais comuns.
 
 \[
 \begin{align}
@@ -107,24 +107,24 @@ Some angles appear frequently in trigonometry. At these values of \(\theta\), si
 \end{align}
 \]
 
-The values at \(\theta = \pi/4\) follow from a single observation: an isosceles right triangle inscribed in the unit circle has equal legs, so that \( \cos(\pi/4) = \sin(\pi/4) = \sqrt{2}/2 \) The values at \(\theta = \pi/6\) and \(\theta = \pi/3\) come instead from the geometry of the equilateral triangle, whose interior angles all equal \(\pi/3\).
+Os valores em \(\theta = \pi/4\) decorrem de uma única observação: um triângulo retângulo isósceles inscrito no círculo trigonométrico tem catetos iguais, de modo que \( \cos(\pi/4) = \sin(\pi/4) = \sqrt{2}/2 \) Os valores em \(\theta = \pi/6\) e \(\theta = \pi/3\) vêm, em vez disso, da geometria do triângulo equilátero, cujos ângulos internos são todos iguais a \(\pi/3\).
 
-## The unit circle and complex numbers
+## O círculo trigonométrico e os números complexos
 
-The unit circle admits a natural interpretation in the context of complex numbers. Recall that a complex number \( z = x + iy \) can be represented as a point \( (x, y) \) in the Cartesian plane. The modulus of \( z \) is defined as \( |z| = \sqrt{x^2 + y^2} \), so the condition \( |z| = 1 \) describes precisely the set of complex numbers lying on the unit circle. By the parametric representation established above, every such number can be written in the form:
+O círculo trigonométrico admite uma interpretação natural no contexto dos números complexos. Lembre-se de que um número complexo \( z = x + iy \) pode ser representado como um ponto \( (x, y) \) no plano cartesiano. O módulo de \( z \) é definido como \( |z| = \sqrt{x^2 + y^2} \), de modo que a condição \( |z| = 1 \) descreve precisamente o conjunto dos números complexos que estão sobre o círculo trigonométrico. Pela representação paramétrica estabelecida acima, todo número desse tipo pode ser escrito na forma:
 
  \[ z = \cos\theta + i\sin\theta \]
 
-for some angle \( \theta \). This expression coincides with the exponential form of a complex number, given by Euler's formula:
+para algum ângulo \( \theta \). Essa expressão coincide com a forma exponencial de um número complexo, dada pela fórmula de Euler:
 
 \[
 e^{i\theta} = \cos\theta + i\sin\theta
 \]
 
-The unit circle is therefore the set of all complex numbers of the form \( e^{i\theta} \)
-as \( \theta \) ranges over \( \mathbb{R} \), or equivalently the set
-\( \{z \in \mathbb{C} : |z| = 1\} \). Multiplication of two such numbers corresponds
-geometrically to a rotation: if \( z_1 = e^{i\alpha} \) and \( z_2 = e^{i\beta} \),
-then \( z_1 z_2 = e^{i(\alpha+\beta)} \), which is the point obtained by rotating
-\( z_1 \) by the angle \( \beta \). This geometric interpretation underlies both
-De Moivre's theorem and the study of the roots of unity.
+O círculo trigonométrico é, portanto, o conjunto de todos os números complexos da forma \( e^{i\theta} \)
+à medida que \( \theta \) percorre \( \mathbb{R} \), ou, equivalentemente, o conjunto
+\( \{z \in \mathbb{C} : |z| = 1\} \). A multiplicação de dois desses números corresponde
+geometricamente a uma rotação: se \( z_1 = e^{i\alpha} \) e \( z_2 = e^{i\beta} \),
+então \( z_1 z_2 = e^{i(\alpha+\beta)} \), que é o ponto obtido ao rotacionar
+\( z_1 \) pelo ângulo \( \beta \). Essa interpretação geométrica está na base tanto
+do teorema de De Moivre quanto do estudo das raízes da unidade.

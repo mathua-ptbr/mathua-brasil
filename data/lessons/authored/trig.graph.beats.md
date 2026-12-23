@@ -1,26 +1,26 @@
-# Beats in combined waveforms
+# Batimentos em ondas combinadas
 
-Two waves of nearly equal frequency add to a fast wave whose loudness rises and falls at the difference of the two frequencies; that slow rise and fall is the beat.
+Duas ondas de frequências quase iguais se somam formando uma onda rápida cuja intensidade sonora sobe e desce na diferença das duas frequências; essa subida e descida lentas são o batimento.
 
-## Adding two close frequencies
+## Somando duas frequências próximas
 
-The sum-to-product identity does the work. Taking waves of 440 and 444 cycles per second,
-\(\cos(880\pi t) + \cos(888\pi t) = 2\cos(4\pi t)\cos(884\pi t)\). The first factor is slow. The
-second carries the average of the two frequencies, 442 cycles per second. The sum is a single fast
-wave whose amplitude is \(2|\cos 4\pi t|\).
+A identidade de soma para produto faz o trabalho. Tomando ondas de 440 e 444 ciclos por segundo,
+\(\cos(880\pi t) + \cos(888\pi t) = 2\cos(4\pi t)\cos(884\pi t)\). O primeiro fator é lento. O
+segundo carrega a média das duas frequências, 442 ciclos por segundo. A soma é uma única onda
+rápida cuja amplitude é \(2|\cos 4\pi t|\).
 
-## The beat frequency
+## A frequência do batimento
 
-The amplitude factor completes a cycle every 0.5 seconds. Its absolute value peaks twice per
-cycle, so the loudness peaks 4 times per second. That count is the difference of the two
-frequencies, 444 - 440 = 4. Two forks at 256 and 260 cycles per second beat 4 times per second.
-The same pair an octave higher, at 512 and 516, also beats 4 times per second.
+O fator de amplitude completa um ciclo a cada 0,5 segundo. Seu valor absoluto atinge o pico duas vezes por
+ciclo, então a intensidade sonora atinge o pico 4 vezes por segundo. Essa contagem é a diferença das duas
+frequências, 444 - 440 = 4. Dois diapasões a 256 e 260 ciclos por segundo batem 4 vezes por segundo.
+O mesmo par uma oitava acima, a 512 e 516, também bate 4 vezes por segundo.
 
-## Counting beats over time
+## Contando batimentos ao longo do tempo
 
-Beats accumulate at the difference frequency, so the number heard in a span is that frequency
-times the length of the span. The 440 and 444 pair gives 4 beats in one second and 40 in ten
-seconds. The 256 and 260 pair gives 3 beats in three quarters of a second. As the difference
-shrinks the beats slow down. At zero difference the loudness is steady.
+Os batimentos se acumulam na frequência de diferença, então o número ouvido em um intervalo é essa frequência
+multiplicada pela duração do intervalo. O par 440 e 444 dá 4 batimentos em um segundo e 40 em dez
+segundos. O par 256 e 260 dá 3 batimentos em três quartos de segundo. À medida que a diferença
+diminui, os batimentos ficam mais lentos. Com diferença zero, a intensidade sonora é constante.
 
-The beat rate is the frequency difference and nothing else.
+A taxa de batimento é a diferença de frequência e nada mais.

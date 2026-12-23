@@ -1,25 +1,25 @@
-# The envelope of a modulated wave
+# O envelope de uma onda modulada
 
-When a fast wave is multiplied by a slow one, the product lies inside a pair of curves that touch it once per cycle; those curves form the envelope.
+Quando uma onda rápida é multiplicada por uma onda lenta, o produto fica dentro de um par de curvas que o tocam uma vez por ciclo; essas curvas formam o envelope.
 
-## Maximum and minimum of the envelope
+## Máximo e mínimo do envelope
 
-For \(y = (3 + 2\sin t)\cos 10t\) the amplitude at time \(t\) is \(3 + 2\sin t\), which runs from
-1 to 5. The wave therefore reaches 5 and -5 at its widest. At its narrowest it reaches 1 and -1.
-The envelope proper is the pair \(y = \pm(3 + 2\sin t)\).
+Para \(y = (3 + 2\sin t)\cos 10t\), a amplitude no instante \(t\) é \(3 + 2\sin t\), que varia de
+1 a 5. Portanto, a onda atinge 5 e -5 em sua maior largura. Em sua menor largura, atinge 1 e -1.
+O envelope propriamente dito é o par \(y = \pm(3 + 2\sin t)\).
 
-## The spread of a modulated wave
+## A largura de uma onda modulada
 
-The distance between the upper and lower envelope is twice the amplitude. It is \(2(3 + 2\sin t)\)
-, so 10 when \(\sin t = 1\), which happens at 90 degrees. It is 2 when \(\sin t = -1\), at 270
-degrees. At \(t = 0\) the spread is 6. A signal whose spread changes this way carries its
-information in the envelope, not in the rapid carrier.
+A distância entre o envelope superior e o inferior é o dobro da amplitude. Ela é \(2(3 + 2\sin t)\)
+, ou seja, 10 quando \(\sin t = 1\), o que acontece em 90 graus. Ela é 2 quando \(\sin t = -1\), em 270
+graus. Em \(t = 0\), a largura é 6. Um sinal cuja largura muda dessa forma carrega sua
+informação no envelope, não na portadora rápida.
 
-## Sketching the envelope
+## Esboçando o envelope
 
-Plot the two slow curves first, then fit the fast wave between them. Draw \(y = 3 + 2\sin t\) and
-its negative, note that the carrier period is \(2\pi/10 \approx 0.628\), then let each crest touch
-the upper curve. At \(t = 0\) a crest sits at 3 on the upper curve. Half a period later, at
-\(t = 0.314\), a trough sits on the lower curve at about -3.618.
+Trace primeiro as duas curvas lentas e depois encaixe a onda rápida entre elas. Desenhe \(y = 3 + 2\sin t\) e
+sua negativa, observe que o período da portadora é \(2\pi/10 \approx 0,628\) e, em seguida, faça cada crista tocar
+a curva superior. Em \(t = 0\), uma crista fica em 3 na curva superior. Meio período depois, em
+\(t = 0,314\), um vale fica na curva inferior em aproximadamente -3,618.
 
-The envelope is the slow curve; the wave is the fast one.
+O envelope é a curva lenta; a onda é a rápida.

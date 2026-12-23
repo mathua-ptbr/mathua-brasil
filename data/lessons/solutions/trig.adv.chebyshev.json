@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.chebyshev",
-  "setup": "The Chebyshev polynomial T_n is defined by T_0 = 1, T_1 = x and T_{n+1} = 2xT_n - T_{n-1}.",
+  "setup": "O polinômio de Chebyshev T_n é definido por T_0 = 1, T_1 = x e T_{n+1} = 2xT_n - T_{n-1}.",
   "steps": [
     {
       "fact": "n",
-      "say": "The index is [[n]], so apply the recurrence up to that index."
+      "say": "O índice é [[n]], então aplique a recorrência até esse índice."
     },
     {
       "fact": "x",
-      "say": "The evaluation point is [[x]]."
+      "say": "O ponto de avaliação é [[x]]."
     },
     {
       "fact": "n",
-      "say": "Use the recurrence or the closed form to obtain the requested coefficient or value."
+      "say": "Use a recorrência ou a forma fechada para obter o coeficiente ou o valor solicitado."
     }
   ],
-  "answer": "The requested integer is [[answer]]."
+  "answer": "O número inteiro solicitado é [[answer]]."
 }

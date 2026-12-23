@@ -1,15 +1,15 @@
 {
   "concept": "trig.adv.heron_area",
-  "setup": "The triangle has sides [[a]], [[b]] and [[c]], and no angle is given.",
+  "setup": "O triângulo tem lados [[a]], [[b]] e [[c]], e nenhum ângulo é dado.",
   "steps": [
     {
       "fact": "a",
-      "say": "Three sides fix a triangle, so its area is determined even though no height is given. Heron's formula reaches it through the semiperimeter $s$: $A = \\sqrt{s(s-a)(s-b)(s-c)}$."
+      "say": "Três lados determinam um triângulo, então sua área fica determinada mesmo sem que uma altura seja dada. A fórmula de Heron chega a ela por meio do semiperímetro $s$: $A = \\sqrt{s(s-a)(s-b)(s-c)}$."
     },
     {
       "fact": "value",
-      "say": "The semiperimeter is half the perimeter, and that single number is what lets the three sides be used without choosing a base. The four factors multiply to a perfect square, and its root is [[value]]."
+      "say": "O semiperímetro é a metade do perímetro, e é esse único número que permite usar os três lados sem escolher uma base. Os quatro fatores se multiplicam resultando em um quadrado perfeito, e sua raiz é [[value]]."
     }
   ],
-  "answer": "So the area is [[value]]."
+  "answer": "Portanto, a área é [[value]]."
 }

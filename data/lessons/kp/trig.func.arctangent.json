@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Restrict tangent to (-pi/2, pi/2) to get a bijection onto R",
-      "Invert the principal branch to arctan: R to (-pi/2, pi/2)",
-      "Reduce arctan(tan(theta)) to theta only inside the branch"
+      "Restringir a tangente a (-pi/2, pi/2) para obter uma bijeção sobre R",
+      "Inverter o ramo principal para arctan: R em (-pi/2, pi/2)",
+      "Reduzir arctan(tan(theta)) a theta apenas dentro do ramo"
     ]
   },
   {
-    "label": "Limits and horizontal asymptotes",
-    "section": "Limits and horizontal asymptotes",
+    "label": "Limites e assíntotas horizontais",
+    "section": "Limites e assíntotas horizontais",
     "subgoals": [
-      "Take limits at +infinity and -infinity to get pi/2 and -pi/2",
-      "Draw horizontal asymptotes y = pi/2 and y = -pi/2",
-      "Evaluate the limit arctan(x)/x = 1 at the origin"
+      "Calcular os limites em +infinito e -infinito para obter pi/2 e -pi/2",
+      "Traçar as assíntotas horizontais y = pi/2 e y = -pi/2",
+      "Calcular o limite arctan(x)/x = 1 na origem"
     ]
   },
   {
-    "label": "Derivative and integrals of the arctangent function",
-    "section": "Derivative and integrals of the arctangent function",
+    "label": "Derivada e integrais da função arco-tangente",
+    "section": "Derivada e integrais da função arco-tangente",
     "subgoals": [
-      "Differentiate arctan(x) to 1/(1 + x^2) on all of R",
-      "Represent arctan(x) as the integral of 1/(1 + t^2) from 0 to x",
-      "Integrate arctan(x) to x*arctan(x) - ln(1 + x^2)/2 + C"
+      "Derivar arctan(x) para 1/(1 + x^2) em todo o R",
+      "Representar arctan(x) como a integral de 1/(1 + t^2) de 0 a x",
+      "Integrar arctan(x) para x*arctan(x) - ln(1 + x^2)/2 + C"
     ]
   }
 ]

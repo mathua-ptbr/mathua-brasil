@@ -1,15 +1,15 @@
 {
   "concept": "trig.graph.beats",
-  "setup": "Two tones of nearby frequency sound together, and the slow rise and fall of their sum is heard as beats.",
+  "setup": "Dois tons de frequências próximas soam juntos, e a subida e descida lentas da soma deles são percebidas como batimentos.",
   "steps": [
     {
       "fact": "",
-      "say": "The beat frequency is the difference between the two tone frequencies, because the two waves agree in phase once for every cycle of that difference."
+      "say": "A frequência de batimento é a diferença entre as frequências dos dois tons, porque as duas ondas ficam em fase uma vez a cada ciclo dessa diferença."
     },
     {
       "fact": "",
-      "say": "The number of beats in a stretch of time is the beat frequency multiplied by the length of the stretch in seconds."
+      "say": "O número de batimentos em um intervalo de tempo é a frequência de batimento multiplicada pela duração do intervalo em segundos."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

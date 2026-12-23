@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.gudermannian",
-  "setup": "This instance for The Gudermannian function publishes [[k]], [[num]].",
+  "setup": "Esta instância para a função de Gudermann publica [[k]], [[num]].",
   "steps": [
     {
       "fact": "k",
-      "say": "Read [[k]] from the generated instance."
+      "say": "Leia [[k]] da instância gerada."
     },
     {
       "fact": "num",
-      "say": "Read [[num]] from the generated instance."
+      "say": "Leia [[num]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for The Gudermannian function. The requested value is [[answer]]."
+      "say": "Aplique a relação para a função de Gudermann. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

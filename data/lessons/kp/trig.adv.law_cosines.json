@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Square the side via c^2 = a^2 + b^2 - 2ab*cos(theta)",
-      "Split b at a*cos(theta) under altitude a*sin(theta)",
-      "Collapse cos^2 + sin^2 to 1 for the formula"
+      "Elevar o lado ao quadrado por meio de c^2 = a^2 + b^2 - 2ab*cos(theta)",
+      "Dividir b em a*cos(theta) sob a altura a*sin(theta)",
+      "Reduzir cos^2 + sin^2 a 1 para obter a fórmula"
     ]
   },
   {
-    "label": "Vector interpretation",
-    "section": "Vector interpretation",
+    "label": "Interpretação vetorial",
+    "section": "Interpretação vetorial",
     "subgoals": [
-      "Encode sides a, b as vectors u, v from vertex O",
-      "Expand ||v - u||^2 into norms minus 2u.v",
-      "Trade u.v for ab*cos(theta) to land the formula"
+      "Representar os lados a, b como vetores u, v a partir do vértice O",
+      "Expandir ||v - u||^2 em normas menos 2u.v",
+      "Trocar u.v por ab*cos(theta) para chegar à fórmula"
     ]
   },
   {
-    "label": "Law of cosines",
+    "label": "Lei dos cossenos",
     "section": "",
     "subgoals": [
-      "Plug a = 8, b = 6, theta = 60 deg to get c = 2*sqrt(13)",
-      "Isolate cos(theta) = (a^2 + b^2 - c^2)/2ab as in the 5-7-9 case",
-      "Flag an obtuse angle when the numerator goes negative"
+      "Substituir a = 8, b = 6, theta = 60 graus para obter c = 2*sqrt(13)",
+      "Isolar cos(theta) = (a^2 + b^2 - c^2)/2ab como no caso 5-7-9",
+      "Indicar um ângulo obtuso quando o numerador fica negativo"
     ]
   }
 ]

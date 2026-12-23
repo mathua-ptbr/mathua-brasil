@@ -1,16 +1,16 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Meet sine and cosine as circle coordinates",
-      "Set radius 1 so legs equal sin and cos",
-      "Let theta + 2k*pi revisit each point"
+      "Conhecer seno e cosseno como coordenadas no círculo",
+      "Fixar raio 1 para que os catetos sejam iguais a sen e cos",
+      "Fazer teta + 2k*pi revisitar cada ponto"
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "The cosine starts at its peak",
-      "caption": "Cosine is the x-coordinate on the unit circle. At angle 0 the point is (1, 0), so the cosine wave starts at 1, falls to 0 at a quarter turn and reaches −1 at a half turn.",
+      "title": "O cosseno começa no seu pico",
+      "caption": "O cosseno é a coordenada x no círculo trigonométrico. No ângulo 0 o ponto é (1, 0), então a onda do cosseno começa em 1, cai para 0 em um quarto de volta e atinge −1 em meia volta.",
       "params": {
         "form": "cos",
         "amplitude": 1,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "For y = cos x, what is y at x = 0?",
+        "question": "Para y = cos x, qual é o valor de y em x = 0?",
         "options": [
           "0",
           "1",
           "−1"
         ],
         "answer": 1,
-        "explain": "At angle 0 the unit-circle point is (1, 0), so the x-coordinate and cos 0 are 1."
+        "explain": "No ângulo 0 o ponto do círculo trigonométrico é (1, 0), então a coordenada x e cos 0 são 1."
       }
     }
   },
   {
-    "label": "Definition of sine and cosine",
-    "section": "Definition of sine and cosine",
+    "label": "Definição de seno e cosseno",
+    "section": "Definição de seno e cosseno",
     "subgoals": [
-      "Project P onto the y-axis for sine",
-      "Project P onto the x-axis for cosine",
-      "Scale legs by hypotenuse 1 for the ratios"
+      "Projetar P no eixo y para o seno",
+      "Projetar P no eixo x para o cosseno",
+      "Escalar os catetos pela hipotenusa 1 para obter as razões"
     ]
   },
   {
-    "label": "Fundamental trigonometric identity",
-    "section": "Fundamental trigonometric identity",
+    "label": "Identidade trigonométrica fundamental",
+    "section": "Identidade fundamental da trigonometria",
     "subgoals": [
-      "Square and add coordinates for sin^2 + cos^2 = 1",
-      "Clamp the range to [-1, 1] by radius 1",
-      "Repeat every 2pi for the periodic graph"
+      "Elevar ao quadrado e somar as coordenadas para sin^2 + cos^2 = 1",
+      "Restringir a imagem a [-1, 1] pelo raio 1",
+      "Repetir a cada 2pi para o gráfico periódico"
     ]
   }
 ]

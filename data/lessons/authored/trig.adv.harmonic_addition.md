@@ -1,17 +1,17 @@
-# Combining sine and cosine into one wave
+# Combinando seno e cosseno em uma única onda
 
-A sine wave plus a cosine wave of the same frequency is another sine wave. The amplitude is the hypotenuse of the coefficient triangle and the phase shift records their ratio.
+Uma onda senoidal mais uma onda cossenoidal de mesma frequência é outra onda senoidal. A amplitude é a hipotenusa do triângulo dos coeficientes e o deslocamento de fase registra a razão entre eles.
 
-## The amplitude
+## A amplitude
 
-For a sine x plus b cosine x, the amplitude R satisfies R squared equals a squared plus b squared. A Pythagorean triple keeps R an integer. The amplitude is the hypotenuse of the triangle with legs a and b.
+Para a seno x mais b cosseno x, a amplitude R satisfaz R ao quadrado igual a a ao quadrado mais b ao quadrado. Um terno pitagórico mantém R inteiro. A amplitude é a hipotenusa do triângulo de catetos a e b.
 
-## The phase relation
+## A relação de fase
 
-The expanded form R sine of x plus phi has sine coefficient R cosine phi and cosine coefficient R sine phi. Thus R cosine phi equals a. The phase is determined by the two coefficients.
+A forma expandida R seno de x mais phi tem coeficiente do seno R cosseno phi e coeficiente do cosseno R seno phi. Assim, R cosseno phi é igual a a. A fase é determinada pelos dois coeficientes.
 
-## Evaluating the combined wave
+## Calculando o valor da onda combinada
 
-At x equal to zero, sine is zero and cosine is one, so the value is b. Evaluating at other exact angles gives further integer checks. The combined wave is useful for adding oscillations with the same frequency.
+Em x igual a zero, o seno é zero e o cosseno é um, então o valor é b. Calcular o valor em outros ângulos notáveis fornece outras verificações com números inteiros. A onda combinada é útil para somar oscilações de mesma frequência.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two squares",
-    "section": "The two squares",
+    "label": "Os dois quadrados",
+    "section": "Os dois quadrados",
     "subgoals": [
-      "Start from the cosine of the double angle",
-      "Solve for the square",
-      "Divide for the tangent square"
+      "Partir do cosseno do arco duplo",
+      "Isolar o quadrado",
+      "Dividir para obter o quadrado da tangente"
     ]
   },
   {
-    "label": "Higher powers",
-    "section": "Higher powers",
+    "label": "Potências maiores",
+    "section": "Potências mais altas",
     "subgoals": [
-      "Square the reduced form again",
-      "Collect the multiple-angle terms",
-      "Leave one factor for odd powers"
+      "Elevar novamente ao quadrado a forma reduzida",
+      "Agrupar os termos de arco múltiplo",
+      "Deixar um fator para potências ímpares"
     ]
   },
   {
-    "label": "Worked reading",
-    "section": "Worked reading",
+    "label": "Leitura comentada",
+    "section": "Leitura comentada",
     "subgoals": [
-      "Subtract the given cosine from one",
-      "Divide by two",
-      "Take the root with the quadrant sign"
+      "Subtrair de um o cosseno dado",
+      "Dividir por dois",
+      "Extrair a raiz com o sinal do quadrante"
     ]
   }
 ]

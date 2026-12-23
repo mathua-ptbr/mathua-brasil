@@ -1,15 +1,15 @@
-# Periodicity of Trigonometric Functions
+# Periodicidade das Funções Trigonométricas
 
-**Periodic:** a function that repeats its values at a fixed spacing, called its period; the sine and cosine repeat every 360 degrees and the tangent every 180.
+**Periódica:** uma função que repete seus valores em um espaçamento fixo, chamado de seu período; o seno e o cosseno se repetem a cada 360 graus e a tangente a cada 180.
 
-## What a period is
+## O que é um período
 
-Periodicity means that the whole graph repeats. For a function of an angle, the period is the smallest positive angle after which the values begin again: adding that angle to the input changes nothing about the output. The sine and the cosine have period 360 degrees, or two pi radians, because one full turn brings the terminal side back to where it started. The tangent has period 180 degrees, because a half turn reverses both coordinates and their ratio is unchanged.
+Periodicidade significa que todo o gráfico se repete. Para uma função de um ângulo, o período é o menor ângulo positivo após o qual os valores começam de novo: somar esse ângulo à entrada não muda nada na saída. O seno e o cosseno têm período 360 graus, ou dois pi radianos, porque uma volta completa traz o lado terminal de volta ao ponto de partida. A tangente tem período 180 graus, porque meia volta inverte ambas as coordenadas e a razão entre elas não se altera.
 
-## Period from the coefficient
+## Período a partir do coeficiente
 
-When the angle is multiplied by a constant, the graph is compressed or stretched horizontally. The function of b times the angle completes one cycle when the argument advances by 360 degrees, so the input need only advance by 360 divided by b. A coefficient of two halves the period to 180 degrees, a coefficient of three thirds it to 120, and a coefficient of a half doubles it to 720. The coefficient must be positive in this reading; a negative coefficient reflects the graph and the period uses its absolute value.
+Quando o ângulo é multiplicado por uma constante, o gráfico é comprimido ou esticado horizontalmente. A função de b vezes o ângulo completa um ciclo quando o argumento avança 360 graus, então a entrada precisa avançar apenas 360 dividido por b. Um coeficiente dois reduz o período pela metade, para 180 graus, um coeficiente três o reduz a um terço, para 120, e um coeficiente um meio o dobra, para 720. O coeficiente deve ser positivo nessa leitura; um coeficiente negativo reflete o gráfico e o período usa seu valor absoluto.
 
-## Using the period
+## Usando o período
 
-Knowing the period is what makes a table of values enough to describe the whole graph. Values in one cycle can be shifted by whole periods to cover every angle, and the general solution of a trigonometric equation is written the same way, by adding whole periods to the solutions found in one cycle. Periodicity is also the reason a trigonometric function cannot be one-to-one on the whole line, which is why the inverse functions are defined on a restricted interval of one period.
+Conhecer o período é o que faz uma tabela de valores bastar para descrever todo o gráfico. Valores em um ciclo podem ser deslocados por períodos inteiros para cobrir todos os ângulos, e a solução geral de uma equação trigonométrica é escrita da mesma forma, somando períodos inteiros às soluções encontradas em um ciclo. A periodicidade também é a razão pela qual uma função trigonométrica não pode ser injetora em toda a reta, e é por isso que as funções inversas são definidas em um intervalo restrito de um período.

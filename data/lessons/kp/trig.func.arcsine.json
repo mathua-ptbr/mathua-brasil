@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Restrict sine to [-pi/2, pi/2] to get a bijection onto [-1, 1]",
-      "Invert the restricted branch to arcsin: [-1, 1] to [-pi/2, pi/2]",
-      "Reduce arcsin(sin(theta)) to theta only inside the branch"
+      "Restringir o seno a [-pi/2, pi/2] para obter uma bijeção sobre [-1, 1]",
+      "Inverter o ramo restrito para o arco-seno: [-1, 1] em [-pi/2, pi/2]",
+      "Reduzir arcsin(sin(theta)) a theta apenas dentro do ramo"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "List domain [-1, 1] with range [-pi/2, pi/2]",
-      "Apply oddness arcsin(-x) = -arcsin(x) about the origin",
-      "Pair arcsine with arccosine via arcsin(x) + arccos(x) = pi/2"
+      "Listar o domínio [-1, 1] com imagem [-pi/2, pi/2]",
+      "Aplicar a imparidade arcsin(-x) = -arcsin(x) em relação à origem",
+      "Relacionar o arco-seno com o arco-cosseno por meio de arcsin(x) + arccos(x) = pi/2"
     ]
   },
   {
-    "label": "Limits, derivatives, and integrals of the arcsine function",
-    "section": "Limits, derivatives, and integrals of the arcsine function",
+    "label": "Limites, derivadas e integrais da função arco-seno",
+    "section": "Limites, derivadas e integrais da função arco-seno",
     "subgoals": [
-      "Evaluate the limit arcsin(x)/x = 1 at the origin",
-      "Differentiate arcsin(x) to 1/sqrt(1 - x^2) on (-1, 1)",
-      "Integrate arcsin(x) to x*arcsin(x) + sqrt(1 - x^2) + c"
+      "Calcular o limite arcsin(x)/x = 1 na origem",
+      "Derivar arcsin(x) para 1/sqrt(1 - x^2) em (-1, 1)",
+      "Integrar arcsin(x) para x*arcsin(x) + sqrt(1 - x^2) + c"
     ]
   }
 ]

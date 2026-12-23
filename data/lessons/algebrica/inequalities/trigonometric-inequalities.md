@@ -1,284 +1,284 @@
-> Content sourced from [Algebrica](https://algebrica.org/trigonometric-inequalities/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/trigonometric-inequalities/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-1.A trigonometric inequality is an [inequality](<../inequalities/>) in which the unknown appears as the argument of one or more trigonometric functions. Unlike algebraic inequalities, the solution set is typically an infinite union of intervals, a consequence of the periodic nature of the functions involved. This page covers the three fundamental cases, involving [sine and cosine](<../sine-and-cosine/>) and [tangent](<../tangent-and-cotangent/>), and then examines how more complex expressions can be reduced to these standard forms.
+1.Uma inequação trigonométrica é uma [inequação](<../inequalities/>) na qual a incógnita aparece como argumento de uma ou mais funções trigonométricas. Diferentemente das inequações algébricas, o conjunto solução é tipicamente uma união infinita de intervalos, consequência da natureza periódica das funções envolvidas. Esta página aborda os três casos fundamentais, envolvendo [seno e cosseno](<../sine-and-cosine/>) e [tangente](<../tangent-and-cotangent/>), e em seguida examina como expressões mais complexas podem ser reduzidas a essas formas padrão.
 
 
-2.The method for solving trigonometric inequalities is based on a geometric interpretation of the [unit circle](<../unit-circle/>). Given the point determined by the [angle](<../angles-and-angular-measure/>) $x$ on the unit circle:
+2.O método para resolver inequações trigonométricas baseia-se em uma interpretação geométrica do [círculo trigonométrico](<../unit-circle/>). Dado o ponto determinado pelo [ângulo](<../angles-and-angular-measure/>) $x$ no círculo trigonométrico:
 
-x O y T S R P r θ The segment OP, which represents the  radius of the circle, lies on the unit circle  and therefore has a length of 1.
+x O y T S R P r θ O segmento OP, que representa o  raio do círculo, está sobre o círculo trigonométrico  e, portanto, tem comprimento 1.
 
 3.
 
-  * $\sin x$ is the vertical coordinate of the point (segment $\overline{PR}$).
-  * $\cos x$ is the horizontal coordinate of the point (segment $\overline{OR}$).
-  * $\tan x$ is the ratio of the two coordinates, represented geometrically by the ordinate of the point where the line through the origin and the point meets the vertical line tangent to the circle at $(1, 0)$, (segment $\overline{ST}$).
+  * $\sin x$ é a coordenada vertical do ponto (segmento $\overline{PR}$).
+  * $\cos x$ é a coordenada horizontal do ponto (segmento $\overline{OR}$).
+  * $\tan x$ é a razão entre as duas coordenadas, representada geometricamente pela ordenada do ponto em que a reta que passa pela origem e pelo ponto encontra a reta vertical tangente ao círculo em $(1, 0)$, (segmento $\overline{ST}$).
 
 
-4.Determining where these quantities are greater or less than a specified value constitutes the geometric approach to solving such inequalities. Since sine and cosine are periodic with period $2\pi$, and tangent with period $\pi$, solutions identified within a single period must be generalised to the entire real line by adding integer multiples of the relevant period.
+4.Determinar onde essas grandezas são maiores ou menores que um valor especificado constitui a abordagem geométrica para resolver tais inequações. Como o seno e o cosseno são periódicos com período $2\pi$, e a tangente com período $\pi$, as soluções identificadas dentro de um único período devem ser generalizadas para toda a reta real somando múltiplos inteiros do período correspondente.
 
-## Inequalities involving sine
+## Inequações envolvendo o seno
 
-5.Consider an inequality of the form below, where $k$ is a real constant.
+5.Considere uma inequação da forma abaixo, em que $k$ é uma constante real.
 
 $$\sin x > k$$
 
-6.Two extreme cases can be settled immediately. When $k \geq 1$ the inequality has no solution, since $\sin x \leq 1$ for all $x$; when $k < -1$ it is satisfied by every real number, since $\sin x \geq -1$. The relevant case is therefore $-1 \leq k < 1$.
+6.Dois casos extremos podem ser resolvidos imediatamente. Quando $k \geq 1$ a inequação não tem solução, pois $\sin x \leq 1$ para todo $x$; quando $k < -1$ ela é satisfeita por todo número real, pois $\sin x \geq -1$. O caso relevante é, portanto, $-1 \leq k < 1$.
 
-7.The first step is to locate the [reference angle](<../reduction-formulas-and-reference-angles/>) $\alpha = \arcsin k$, which lies in $[-\pi/2, \pi/2]$ and is the same angle that solves the associated [trigonometric equation](<../trigonometric-equations/>) $\sin x = k$. On the unit circle, the condition $\sin x > k$ is satisfied on the arc where the vertical coordinate exceeds $k$. This arc runs counterclockwise from $\alpha$ to $\pi - \alpha$.
+7.O primeiro passo é localizar o [ângulo de referência](<../reduction-formulas-and-reference-angles/>) $\alpha = \arcsin k$, que está em $[-\pi/2, \pi/2]$ e é o mesmo ângulo que resolve a [equação trigonométrica](<../trigonometric-equations/>) associada $\sin x = k$. No círculo trigonométrico, a condição $\sin x > k$ é satisfeita no arco em que a coordenada vertical excede $k$. Esse arco percorre o sentido anti-horário de $\alpha$ até $\pi - \alpha$.
 
-x y α π-α sin x > k holds wherever the  unit circle arc lies above the  horizontal line y = k
+x y α π-α sin x > k vale onde quer que o  arco do círculo trigonométrico esteja acima da  reta horizontal y = k
 
-8.The solution within one period is therefore the open interval $(\alpha, \pi - \alpha)$, and the general solution on $\mathbb{R}$ is the following.
+8.A solução dentro de um período é, portanto, o intervalo aberto $(\alpha, \pi - \alpha)$, e a solução geral em $\mathbb{R}$ é a seguinte.
 
 $$\alpha + 2n\pi < x < \pi - \alpha + 2n\pi$$
 
 $$n \in \mathbb{Z}$$
 
-9.For the non-strict version $\sin x \geq k$, the endpoints are included and the intervals become closed. In this case the value $k = 1$ is also admissible, and the solution set degenerates to the isolated points $x = \pi/2 + 2n\pi$.
+9.Para a versão não estrita $\sin x \geq k$, os extremos são incluídos e os intervalos tornam-se fechados. Nesse caso, o valor $k = 1$ também é admissível, e o conjunto solução degenera nos pontos isolados $x = \pi/2 + 2n\pi$.
 
-10.The reverse inequality $\sin x < k$ is solved by the same construction, the solution being the complementary arc, which within one period is the open interval $(\pi - \alpha, 2\pi + \alpha)$.
+10.A inequação inversa $\sin x < k$ é resolvida pela mesma construção, sendo a solução o arco complementar, que dentro de um período é o intervalo aberto $(\pi - \alpha, 2\pi + \alpha)$.
 
 
-11.For example, find all real solutions to the following inequality:
+11.Por exemplo, encontre todas as soluções reais da seguinte inequação:
 
 $$\sin x > \frac{\sqrt{3}}{2}$$
 
-12.The reference angle is $\arcsin(\sqrt{3}/2) = \pi/3$. Since the sine function exceeds $\sqrt{3}/2$ on the arc between $\pi/3$ and $\pi - \pi/3 = 2\pi/3$, the general solution is:
+12.O ângulo de referência é $\arcsin(\sqrt{3}/2) = \pi/3$. Como a função seno excede $\sqrt{3}/2$ no arco entre $\pi/3$ e $\pi - \pi/3 = 2\pi/3$, a solução geral é:
 
 $$\frac{\pi}{3} + 2n\pi < x < \frac{2\pi}{3} + 2n\pi$$
 
 $$n \in \mathbb{Z}$$
 
 
-![sin x > k holds wherever the unit circle arc lies above the horizontal line y = k](/diagrams/algebrica/trigonometric-inequalities-1.svg)
+![sin x > k vale onde quer que o arco do círculo trigonométrico esteja acima da reta horizontal y = k](/diagrams/algebrica/trigonometric-inequalities-1.svg)
 
 > 13.
 > 
-> A practical remark: solving trigonometric inequalities in closed form requires familiarity with the principal values of sine and cosine at the standard angles $\pi/6$, $\pi/4$, $\pi/3$, and $\pi/2$. Without this, the step from $\arcsin(\sqrt{3}/2)$ to $\pi/3$ is not immediate.
+> Uma observação prática: resolver inequações trigonométricas na forma fechada exige familiaridade com os valores principais do seno e do cosseno nos arcos notáveis $\pi/6$, $\pi/4$, $\pi/3$ e $\pi/2$. Sem isso, o passo de $\arcsin(\sqrt{3}/2)$ para $\pi/3$ não é imediato.
 
-## Inequalities involving cosine
+## Inequações envolvendo o cosseno
 
-14.An inequality of the form below is handled similarly, though the relevant arc on the unit circle is now symmetric about the horizontal axis.
+14.Uma inequação da forma abaixo é tratada de modo semelhante, embora o arco relevante no círculo trigonométrico agora seja simétrico em relação ao eixo horizontal.
 
 $$\cos x < k$$
 
-15.When $k \leq -1$ the inequality has no solution, since $\cos x \geq -1$ for all $x$; when $k > 1$ it holds for every real number. For $-1 < k \leq 1$, let $\alpha = \arccos k$, which lies in $[0, \pi)$. The condition $\cos x < k$ is satisfied where the horizontal coordinate of the unit circle point falls below $k$, which occurs on the arc running counterclockwise from $\alpha$ to $2\pi - \alpha$.
+15.Quando $k \leq -1$ a inequação não tem solução, pois $\cos x \geq -1$ para todo $x$; quando $k > 1$ ela vale para todo número real. Para $-1 < k \leq 1$, seja $\alpha = \arccos k$, que está em $[0, \pi)$. A condição $\cos x < k$ é satisfeita onde a coordenada horizontal do ponto do círculo trigonométrico fica abaixo de $k$, o que ocorre no arco que percorre o sentido anti-horário de $\alpha$ até $2\pi - \alpha$.
 
-y α 2π-α cos x < k holds wherever  the unit circle arc lies to the  left of the vertical line x = k x
+y α 2π-α cos x < k vale onde quer que  o arco do círculo trigonométrico esteja à  esquerda da reta vertical x = k x
 
-16.The general solution is stated as follows:
+16.A solução geral é enunciada da seguinte forma:
 
 $$\alpha + 2n\pi < x < 2\pi - \alpha + 2n\pi$$
 
 $$n \in \mathbb{Z}$$
 
-17.Each interval is centred at $\pi + 2n\pi$ and has radius $\pi - \alpha$, so the solution admits the compact equivalent form $|x - \pi - 2n\pi| < \pi - \alpha$.
+17.Cada intervalo é centrado em $\pi + 2n\pi$ e tem raio $\pi - \alpha$, de modo que a solução admite a forma equivalente compacta $|x - \pi - 2n\pi| < \pi - \alpha$.
 
-18.The reverse inequality $\cos x > k$ is satisfied on the arc symmetric about the positive horizontal axis, namely $-\alpha + 2n\pi < x < \alpha + 2n\pi$.
+18.A inequação inversa $\cos x > k$ é satisfeita no arco simétrico em relação ao eixo horizontal positivo, ou seja, $-\alpha + 2n\pi < x < \alpha + 2n\pi$.
 
 
-19.For example, determine the solution set of the inequality below:
+19.Por exemplo, determine o conjunto solução da inequação abaixo:
 
 $$\cos x \leq -\frac{1}{2}$$
 
-20.The [reference angle](<../reduction-formulas-and-reference-angles/>) is $\arccos(-1/2) = 2\pi/3$. Since the inequality is non-strict, the solution in each period is the closed interval $[2\pi/3, 4\pi/3]$, and the general solution on $\mathbb{R}$ is the following.
+20.O [ângulo de referência](<../reduction-formulas-and-reference-angles/>) é $\arccos(-1/2) = 2\pi/3$. Como a inequação é não estrita, a solução em cada período é o intervalo fechado $[2\pi/3, 4\pi/3]$, e a solução geral em $\mathbb{R}$ é a seguinte.
 
 $$\frac{2\pi}{3} + 2n\pi \leq x \leq \frac{4\pi}{3} + 2n\pi$$
 
 $$n \in \mathbb{Z}$$
 
 
-![cos x < k holds wherever the unit circle arc lies to the left of the vertical line x = k](/diagrams/algebrica/trigonometric-inequalities-2.svg)
+![cos x < k vale onde quer que o arco do círculo trigonométrico esteja à esquerda da reta vertical x = k](/diagrams/algebrica/trigonometric-inequalities-2.svg)
 
 > 21.
 > 
-> As with the sine case discussed above, solving cosine inequalities in closed form requires familiarity with the principal values of cosine at the standard angles $\pi/6$, $\pi/4$, $\pi/3$, and $\pi/2$. Without this, the step from $\arccos(-1/2)$ to $2\pi/3$ is not immediate.
+> Assim como no caso do seno discutido acima, resolver inequações de cosseno na forma fechada exige familiaridade com os valores principais do cosseno nos arcos notáveis $\pi/6$, $\pi/4$, $\pi/3$ e $\pi/2$. Sem isso, o passo de $\arccos(-1/2)$ para $2\pi/3$ não é imediato.
 
-## Inequalities involving tangent
+## Inequações envolvendo a tangente
 
-22.The tangent function has period $\pi$ and is strictly increasing on each interval of the form $(-\pi/2 + n\pi, \pi/2 + n\pi)$, on which it takes every real value. As a consequence, no restriction on $k$ is needed, and within each such interval the inequality reduces to a straightforward comparison with the reference angle $\arctan k$, which lies in $(-\pi/2, \pi/2)$.
+22.A função tangente tem período $\pi$ e é estritamente crescente em cada intervalo da forma $(-\pi/2 + n\pi, \pi/2 + n\pi)$, no qual assume todos os valores reais. Como consequência, nenhuma restrição sobre $k$ é necessária, e dentro de cada um desses intervalos a inequação se reduz a uma comparação direta com o ângulo de referência $\arctan k$, que está em $(-\pi/2, \pi/2)$.
 
-y α α+π tan x > k holds wherever  the unit circle arc lies above  the line y = kx x
+y α α+π tan x > k vale onde quer que  o arco do círculo trigonométrico esteja acima  da reta y = kx x
 
-23.Consider the following inequality:
+23.Considere a seguinte inequação:
 
 $$\tan x > k$$
 
-24.The general solution is:
+24.A solução geral é:
 
 $$\arctan k + n\pi < x < \frac{\pi}{2} + n\pi$$
 
 $$n \in \mathbb{Z}$$
 
-25.The upper bound $\pi/2 + n\pi$ is a vertical asymptote and is therefore always excluded, regardless of whether the inequality is strict or not. The reverse inequality $\tan x < k$ is satisfied on the remaining part of each branch, namely $-\pi/2 + n\pi < x < \arctan k + n\pi$.
+25.O limite superior $\pi/2 + n\pi$ é uma assíntota vertical e, portanto, é sempre excluído, independentemente de a inequação ser estrita ou não. A inequação inversa $\tan x < k$ é satisfeita na parte restante de cada ramo, ou seja, $-\pi/2 + n\pi < x < \arctan k + n\pi$.
 
 
-26.For example, solve the inequality stated below:
+26.Por exemplo, resolva a inequação enunciada abaixo:
 
 $$\tan x \leq -1$$
 
-27.The reference angle is $\arctan(-1) = -\pi/4$. Since [tangent](<../tangent-and-cotangent/>) is increasing on each branch, the condition $\tan x \leq -1$ is satisfied from the left endpoint of each branch up to and including $-\pi/4$. The general solution is the following.
+27.O ângulo de referência é $\arctan(-1) = -\pi/4$. Como a [tangente](<../tangent-and-cotangent/>) é crescente em cada ramo, a condição $\tan x \leq -1$ é satisfeita desde o extremo esquerdo de cada ramo até $-\pi/4$, inclusive. A solução geral é a seguinte.
 
 $$-\frac{\pi}{2} + n\pi < x \leq -\frac{\pi}{4} + n\pi$$
 
 $$n \in \mathbb{Z}$$
 
-28.The left endpoint is excluded because the tangent function is not defined there.
+28.O extremo esquerdo é excluído porque a função tangente não está definida ali.
 
 
-![tan x > k holds wherever the unit circle arc lies above the line y = kx](/diagrams/algebrica/trigonometric-inequalities-3.svg)
+![tan x > k vale onde quer que o arco do círculo trigonométrico esteja acima da reta y = kx](/diagrams/algebrica/trigonometric-inequalities-3.svg)
 
-## Reducible inequalities
+## Inequações redutíveis
 
-29.Many trigonometric inequalities do not appear in standard form but can be reduced to one of the cases above through algebraic manipulation or the application of trigonometric identities.
+29.Muitas inequações trigonométricas não aparecem na forma padrão, mas podem ser reduzidas a um dos casos acima por meio de manipulação algébrica ou da aplicação de identidades trigonométricas.
 
-30.Consider the inequality below, in which the sine function appears inside a linear expression.
+30.Considere a inequação abaixo, na qual a função seno aparece dentro de uma expressão linear.
 
 $$2\sin x - \sqrt{2} \geq 0$$
 
-31.Isolating the sine function gives $\sin x \geq \sqrt{2}/2$. This is now in standard form with $k = \sqrt{2}/2$ and reference angle $\pi/4$, so the general solution is the following.
+31.Isolando a função seno, obtém-se $\sin x \geq \sqrt{2}/2$. Esta agora está na forma padrão com $k = \sqrt{2}/2$ e ângulo de referência $\pi/4$, de modo que a solução geral é a seguinte.
 
 $$\frac{\pi}{4} + 2n\pi \leq x \leq \frac{3\pi}{4} + 2n\pi$$
 
 $$n \in \mathbb{Z}$$
 
 
-32.A second class of reducible inequalities arises when the argument of the trigonometric function is not simply $x$ but a linear expression in $x$. Consider the following inequality:
+32.Uma segunda classe de inequações redutíveis surge quando o argumento da função trigonométrica não é simplesmente $x$, mas uma expressão linear em $x$. Considere a seguinte inequação:
 
 $$\sin\\!\left(2x - \frac{\pi}{3}\right) > \frac{1}{2}$$
 
-33.Introducing the substitution $t = 2x - \pi/3$, the inequality becomes:
+33.Introduzindo a substituição $t = 2x - \pi/3$, a inequação torna-se:
 
 $$\sin t > \frac{1}{2}$$
 
-34.The reference angle is $\arcsin(1/2) = \pi/6$, so the solution in $t$ is:
+34.O ângulo de referência é $\arcsin(1/2) = \pi/6$, de modo que a solução em $t$ é:
 
 $$\frac{\pi}{6} + 2n\pi < t < \frac{5\pi}{6} + 2n\pi$$
 
-35.Substituting back $t = 2x - \pi/3$, we can write:
+35.Substituindo de volta $t = 2x - \pi/3$, podemos escrever:
 
 $$\frac{\pi}{6} + 2n\pi < 2x - \frac{\pi}{3} < \frac{5\pi}{6} + 2n\pi$$
 
-36.Adding $\pi/3$ throughout gives:
+36.Somando $\pi/3$ em todos os termos, obtém-se:
 
 $$\frac{\pi}{2} + 2n\pi < 2x < \frac{7\pi}{6} + 2n\pi$$
 
-37.Dividing every term by 2, which scales all expressions uniformly without altering the direction of the inequalities, one obtains the following.
+37.Dividindo cada termo por 2, o que escala todas as expressões uniformemente sem alterar a direção das inequações, obtém-se o seguinte.
 
 $$\frac{\pi}{4} + n\pi < x < \frac{7\pi}{12} + n\pi$$
 
 $$n \in \mathbb{Z}$$
 
-38.The solutions recur with period $\pi$ rather than $2\pi$, consistent with the fact that the function $\sin(2x - \pi/3)$ has period $\pi$.
+38.As soluções se repetem com período $\pi$ em vez de $2\pi$, o que é consistente com o fato de que a função $\sin(2x - \pi/3)$ tem período $\pi$.
 
 
-39.A third reduction technique applies when the inequality is [quadratic](<../quadratic-equations/>) in a trigonometric function. Consider the following:
+39.Uma terceira técnica de redução se aplica quando a inequação é [quadrática](<../quadratic-equations/>) em uma função trigonométrica. Considere a seguinte:
 
 $$2\cos^2 x - \cos x - 1 > 0$$
 
-40.Setting $u = \cos x$, this becomes the [quadratic inequality](<../quadratic-inequalities/>):
+40.Fazendo $u = \cos x$, esta se torna a [inequação quadrática](<../quadratic-inequalities/>):
 
 $$2u^2 - u - 1 > 0$$
 
-41.[Factoring](<../factoring-polynomials-ac-method/>) yields $(2u + 1)(u - 1) > 0$, which holds when $u < -1/2$ or $u > 1$. Since $\cos x \leq 1$ for all real $x$, the condition $\cos x > 1$ is never satisfied.
+41.A [fatoração](<../factoring-polynomials-ac-method/>) fornece $(2u + 1)(u - 1) > 0$, que vale quando $u < -1/2$ ou $u > 1$. Como $\cos x \leq 1$ para todo $x$ real, a condição $\cos x > 1$ nunca é satisfeita.
 
-42.The inequality therefore reduces to $\cos x < -1/2$, which is the standard cosine case with reference angle $2\pi/3$, giving the following.
+42.A inequação se reduz, portanto, a $\cos x < -1/2$, que é o caso padrão do cosseno com ângulo de referência $2\pi/3$, fornecendo o seguinte.
 
 $$\frac{2\pi}{3} + 2n\pi < x < \frac{4\pi}{3} + 2n\pi$$
 
 $$n \in \mathbb{Z}$$
 
-## Reduction through the Pythagorean identity
+## Redução por meio da identidade fundamental
 
-43.A more involved reduction arises when the inequality contains both $\sin x$ and $\cos^2 x$, making a direct substitution impossible without first applying a [trigonometric identity](<../trigonometric-identities/>). Consider the following inequality:
+43.Uma redução mais elaborada surge quando a inequação contém tanto $\sin x$ quanto $\cos^2 x$, tornando impossível uma substituição direta sem antes aplicar uma [identidade trigonométrica](<../trigonometric-identities/>). Considere a seguinte inequação:
 
 $$\cos^2 x - \sin x - 1 > 0$$
 
-44.Replacing $\cos^2 x$ with $1 - \sin^2 x$ via the [Pythagorean identity](<../pythagorean-identity/>) reduces the expression to a single trigonometric function. The inequality becomes the following.
+44.Substituindo $\cos^2 x$ por $1 - \sin^2 x$ por meio da [identidade fundamental](<../pythagorean-identity/>), a expressão se reduz a uma única função trigonométrica. A inequação torna-se o seguinte.
 
 $$1 - \sin^2 x - \sin x - 1 > 0$$
 
-45.Simplifying, one obtains $-\sin^2 x - \sin x > 0$, or equivalently $\sin^2 x + \sin x < 0$. Setting $u = \sin x$, this becomes:
+45.Simplificando, obtém-se $-\sin^2 x - \sin x > 0$, ou equivalentemente $\sin^2 x + \sin x < 0$. Fazendo $u = \sin x$, esta se torna:
 
 $$u^2 + u < 0$$
 
-46.which factors as:
+46.que se fatora como:
 
 $$u(u + 1) < 0$$
 
-47.This holds when $-1 < u < 0$, that is, when $-1 < \sin x < 0$. The condition $\sin x < 0$ is satisfied within one period on the open interval $(\pi, 2\pi)$, while the condition $\sin x > -1$ excludes the point $x = 3\pi/2$, where $\sin x = -1$ and the strict inequality fails.
+47.Isto vale quando $-1 < u < 0$, ou seja, quando $-1 < \sin x < 0$. A condição $\sin x < 0$ é satisfeita dentro de um período no intervalo aberto $(\pi, 2\pi)$, enquanto a condição $\sin x > -1$ exclui o ponto $x = 3\pi/2$, onde $\sin x = -1$ e a inequação estrita falha.
 
-48.The general solution is therefore the following.
+48.A solução geral é, portanto, a seguinte.
 
 $$\pi + 2n\pi < x < 2\pi + 2n\pi, \quad x \neq \frac{3\pi}{2} + 2n\pi, \quad n \in \mathbb{Z}$$
 
-## Homogeneous inequalities reduced to tangent
+## Inequações homogêneas reduzidas à tangente
 
-49.A further technique applies to inequalities that are homogeneous in $\sin x$ and $\cos x$, meaning that every term has the same total degree in the two functions. Consider the following inequality, in which both terms have degree two:
+49.Uma técnica adicional se aplica a inequações que são homogêneas em $\sin x$ e $\cos x$, ou seja, em que cada termo tem o mesmo grau total nas duas funções. Considere a seguinte inequação, na qual ambos os termos têm grau dois:
 
 $$\sin^2 x - \sin x \cos x < 0$$
 
-50.Dividing by $\cos^2 x$ converts a homogeneous inequality of degree two into an inequality in $\tan x$ alone. Since $\cos^2 x > 0$ wherever $\cos x \neq 0$, the division preserves the direction of the inequality on each branch of the tangent. The points where $\cos x = 0$, namely $x = \pi/2 + n\pi$, must be examined separately, because there the division is not permitted. At these points $\sin^2 x = 1$ and $\sin x \cos x = 0$, so the left-hand side equals 1 and the strict inequality fails; these points are therefore not solutions and can be excluded from the outset.
+50.Dividir por $\cos^2 x$ converte uma inequação homogênea de grau dois em uma inequação apenas em $\tan x$. Como $\cos^2 x > 0$ onde quer que $\cos x \neq 0$, a divisão preserva a direção da inequação em cada ramo da tangente. Os pontos em que $\cos x = 0$, ou seja, $x = \pi/2 + n\pi$, devem ser examinados separadamente, pois ali a divisão não é permitida. Nesses pontos $\sin^2 x = 1$ e $\sin x \cos x = 0$, de modo que o lado esquerdo é igual a 1 e a inequação estrita falha; esses pontos, portanto, não são soluções e podem ser excluídos desde o início.
 
-51.Dividing through by $\cos^2 x$, the inequality becomes the following.
+51.Dividindo tudo por $\cos^2 x$, a inequação torna-se o seguinte.
 
 $$\frac{\sin x}{\cos x}\left(\frac{\sin x}{\cos x} - 1\right) < 0$$
 
-52.Setting $u = \tan x$, this reduces to the algebraic inequality $u(u - 1) < 0$, which holds when $0 < u < 1$, that is, when $0 < \tan x < 1$. This is a system of two standard tangent inequalities to be solved simultaneously within each branch of the tangent function. The inequality $\tan x > 0$ is satisfied on the following interval:
+52.Fazendo $u = \tan x$, esta se reduz à inequação algébrica $u(u - 1) < 0$, que vale quando $0 < u < 1$, ou seja, quando $0 < \tan x < 1$. Este é um sistema de duas inequações padrão da tangente a ser resolvido simultaneamente dentro de cada ramo da função tangente. A inequação $\tan x > 0$ é satisfeita no seguinte intervalo:
 
 $$\left(n\pi, \frac{\pi}{2} + n\pi\right)$$
 
-53.The inequality $\tan x < 1$ is satisfied on the following interval:
+53.A inequação $\tan x < 1$ é satisfeita no seguinte intervalo:
 
 $$\left(-\frac{\pi}{2} + n\pi, \frac{\pi}{4} + n\pi\right)$$
 
-54.Taking the intersection within each branch, the general solution is the following.
+54.Tomando a interseção dentro de cada ramo, a solução geral é a seguinte.
 
 $$n\pi < x < \frac{\pi}{4} + n\pi$$
 
 $$n \in \mathbb{Z}$$
 
-55.As a quick verification, the point $x = \pi/8$ belongs to the solution set, and indeed $\sin(\pi/8) > 0$ while $\sin(\pi/8) - \cos(\pi/8) < 0$, so the product is negative as required.
+55.Como verificação rápida, o ponto $x = \pi/8$ pertence ao conjunto solução, e de fato $\sin(\pi/8) > 0$ enquanto $\sin(\pi/8) - \cos(\pi/8) < 0$, de modo que o produto é negativo, como requerido.
 
-## Systems of trigonometric inequalities
+## Sistemas de inequações trigonométricas
 
-56.A system of trigonometric inequalities, like any [system of inequalities](<../systems-of-inequalities/>), consists of two or more inequalities that must be satisfied simultaneously. The solution set is the intersection of the individual solution sets, computed period by period.
+56.Um sistema de inequações trigonométricas, como qualquer [sistema de inequações](<../systems-of-inequalities/>), consiste em duas ou mais inequações que devem ser satisfeitas simultaneamente. O conjunto solução é a interseção dos conjuntos solução individuais, calculada período a período.
 
 
-57.For example, solve the system formed by the two inequalities below:
+57.Por exemplo, resolva o sistema formado pelas duas inequações abaixo:
 
 $$\begin{cases} \sin x \geq 0 \\\\[6pt] \cos x < \dfrac{1}{2} \end{cases}$$
 
-58.The first inequality, $\sin x \geq 0$, is satisfied for each $n \in \mathbb{Z}$ on:
+58.A primeira inequação, $\sin x \geq 0$, é satisfeita para cada $n \in \mathbb{Z}$ em:
 
 $$[2n\pi, \pi + 2n\pi]$$
 
-59.The second inequality, $\cos x < 1/2$, has reference angle $\arccos(1/2) = \pi/3$, and is satisfied on:
+59.A segunda inequação, $\cos x < 1/2$, tem ângulo de referência $\arccos(1/2) = \pi/3$, e é satisfeita em:
 
 $$\left(\frac{\pi}{3} + 2n\pi, \frac{5\pi}{3} + 2n\pi\right)$$
 
-60.To find the intersection, it suffices to work within a single period, say $[0, 2\pi)$. The first condition restricts attention to $[0, \pi]$. The second condition on this interval is satisfied where $x > \pi/3$. The intersection within one period is therefore $(\pi/3, \pi]$, and the general solution is the following.
+60.Para encontrar a interseção, basta trabalhar dentro de um único período, digamos $[0, 2\pi)$. A primeira condição restringe a atenção a $[0, \pi]$. A segunda condição nesse intervalo é satisfeita onde $x > \pi/3$. A interseção dentro de um período é, portanto, $(\pi/3, \pi]$, e a solução geral é a seguinte.
 
 $$\frac{\pi}{3} + 2n\pi < x \leq \pi + 2n\pi$$
 
 $$n \in \mathbb{Z}$$
 
-The Graph
+O Gráfico
 
-Concept
+Conceito
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, em que cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Intermediate
+Intermediário
 
 3
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Sine and Cosine](https://algebrica.org/sine-and-cosine/), [Trigonometric Equations](https://algebrica.org/trigonometric-equations/), [Unit Circle](https://algebrica.org/unit-circle/), are required as prerequisites for this entry.
+Os seguintes conceitos, [Seno e Cosseno](https://algebrica.org/sine-and-cosine/), [Equações Trigonométricas](https://algebrica.org/trigonometric-equations/), [Círculo Trigonométrico](https://algebrica.org/unit-circle/), são exigidos como pré-requisitos para este verbete.

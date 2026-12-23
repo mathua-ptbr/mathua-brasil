@@ -1,15 +1,15 @@
-# Scalar Projection of a Vector
+# Projeção escalar de um vetor
 
-**Scalar projection:** the signed length of the shadow one vector casts on another, equal to the dot product divided by the length of the vector being projected onto.
+**Projeção escalar:** o comprimento com sinal da sombra que um vetor projeta sobre outro, igual ao produto escalar dividido pelo comprimento do vetor sobre o qual se projeta.
 
-## The shadow reading
+## A leitura da sombra
 
-The scalar projection of one vector onto another is the length of the component of the first along the direction of the second, with a sign that is negative when the two point more than ninety degrees apart. It is the dot product of the two vectors divided by the length of the second, which is the geometric meaning of the dot product: the product of the lengths times the cosine of the angle between them, divided by one length, leaves the other times the cosine.
+A projeção escalar de um vetor sobre outro é o comprimento da componente do primeiro na direção do segundo, com um sinal que é negativo quando os dois apontam em direções que formam mais de noventa graus entre si. É o produto escalar dos dois vetores dividido pelo comprimento do segundo, o que é o significado geométrico do produto escalar: o produto dos comprimentos vezes o cosseno do ângulo entre eles, dividido por um comprimento, deixa o outro vezes o cosseno.
 
-## Computing it
+## Como calculá-la
 
-With components, the dot product is the sum of the products of corresponding coordinates, and the length is the square root of the sum of the squares. For a target of three and four, the length is five, so the scalar projection is the combination three times the first coordinate plus four times the second, divided by five. The arithmetic is short and exact whenever the target is a Pythagorean pair and the coordinates are chosen to make the numerator divisible.
+Com componentes, o produto escalar é a soma dos produtos das coordenadas correspondentes, e o comprimento é a raiz quadrada da soma dos quadrados. Para um alvo de três e quatro, o comprimento é cinco, então a projeção escalar é a combinação de três vezes a primeira coordenada mais quatro vezes a segunda, dividida por cinco. A aritmética é curta e exata sempre que o alvo é um par pitagórico e as coordenadas são escolhidas de modo a tornar o numerador divisível.
 
-## Projection vector and uses
+## Vetor projeção e aplicações
 
-Multiplying the scalar projection by the unit vector in the direction of the target gives the vector projection, the actual shadow vector rather than its length. The difference between the original vector and its projection is perpendicular to the target, which is the decomposition into a component along the target and a component across it. This decomposition is the geometry behind work, where only the force along the displacement contributes, and behind the least-squares fit, where a residual is made perpendicular to a subspace.
+Multiplicar a projeção escalar pelo vetor unitário na direção do alvo dá o vetor projeção, o vetor sombra propriamente dito, e não apenas o seu comprimento. A diferença entre o vetor original e a sua projeção é perpendicular ao alvo, o que é a decomposição em uma componente ao longo do alvo e uma componente perpendicular a ele. Essa decomposição é a geometria por trás do trabalho, em que apenas a força ao longo do deslocamento contribui, e por trás do ajuste por mínimos quadrados, em que um resíduo é tornado perpendicular a um subespaço.

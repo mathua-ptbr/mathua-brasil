@@ -1,16 +1,16 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Meet sine and cosine on the unit circle",
-      "Set radius 1 so coordinates equal sin and cos",
-      "Allow theta + 2k*pi to revisit each point"
+      "Conhecer seno e cosseno no círculo trigonométrico",
+      "Fixar o raio em 1 para que as coordenadas sejam iguais a sen e cos",
+      "Permitir que teta + 2k*pi revisite cada ponto"
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "One wave, read from the unit circle",
-      "caption": "A point on the unit circle has height sin θ. Plotting that height against the angle traces the sine wave, which starts at 0, rises to 1 at a quarter turn and returns to 0 at a half turn.",
+      "title": "Uma onda, lida a partir do círculo trigonométrico",
+      "caption": "Um ponto no círculo trigonométrico tem altura sen θ. Marcar essa altura em função do ângulo traça a onda senoidal, que começa em 0, sobe até 1 em um quarto de volta e retorna a 0 em meia volta.",
       "params": {
         "form": "sin",
         "amplitude": 1,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "For y = sin x, what is y at x = π/2?",
+        "question": "Para y = sen x, qual é o valor de y em x = π/2?",
         "options": [
           "1",
           "0",
           "−1"
         ],
         "answer": 0,
-        "explain": "A quarter turn is π/2. At that angle the unit-circle point is (0, 1), so the height and therefore sin(π/2) is 1."
+        "explain": "Um quarto de volta é π/2. Nesse ângulo, o ponto no círculo trigonométrico é (0, 1), então a altura e, portanto, sen(π/2) é 1."
       }
     }
   },
   {
-    "label": "Definition of sine and cosine",
-    "section": "Definition of sine and cosine",
+    "label": "Definição de seno e cosseno",
+    "section": "Definição de seno e cosseno",
     "subgoals": [
-      "Drop perpendiculars from P to both axes",
-      "Read the y-leg as sin(theta), the x-leg as cos(theta)",
-      "Divide each leg by hypotenuse 1"
+      "Traçar perpendiculares de P até os dois eixos",
+      "Ler o cateto vertical como sen(teta) e o cateto horizontal como cos(teta)",
+      "Dividir cada cateto pela hipotenusa 1"
     ]
   },
   {
-    "label": "Fundamental trigonometric identity",
-    "section": "Fundamental trigonometric identity",
+    "label": "Identidade trigonométrica fundamental",
+    "section": "Identidade fundamental da trigonometria",
     "subgoals": [
-      "Add squared legs for sin^2(theta) + cos^2(theta) = 1",
-      "Use the circle equation x^2 + y^2 = 1 as the proof",
-      "Carry the identity into double-angle forms"
+      "Somar os catetos ao quadrado para obter sen^2(teta) + cos^2(teta) = 1",
+      "Usar a equação do círculo x^2 + y^2 = 1 como demonstração",
+      "Levar a identidade para as formas do arco duplo"
     ]
   }
 ]

@@ -1,26 +1,25 @@
-# Angles of Elevation and Depression
+# Ângulos de Elevação e Depressão
 
-## Looking Up and Looking Down
+## Olhando para Cima e Olhando para Baixo
 
-An angle of elevation is measured upward from the horizontal. An angle of depression is measured downward from the horizontal.
+Um ângulo de elevação é medido para cima a partir da horizontal. Um ângulo de depressão é medido para baixo a partir da horizontal.
 
-Both angles are measured from a horizontal line at the observer, not from the vertical. A common error is to use the wrong reference line.
+Ambos os ângulos são medidos a partir de uma linha horizontal no observador, não a partir da vertical. Um erro comum é usar a linha de referência errada.
 
-The angle of elevation from A to B equals the angle of depression from B to A when both are measured from horizontal lines.
+O ângulo de elevação de A para B é igual ao ângulo de depressão de B para A quando ambos são medidos a partir de linhas horizontais.
 
-## Choosing a Ratio
+## Escolhendo uma Razão
 
-Sketch the right triangle and label the side opposite the angle, the side adjacent to it and the hypotenuse.
+Esboce o triângulo retângulo e identifique o cateto oposto ao ângulo, o cateto adjacente a ele e a hipotenusa.
 
-If the opposite side and hypotenuse are involved, use sine. If the adjacent side and hypotenuse are involved, use cosine. If the two legs are involved, use tangent.
+Se o cateto oposto e a hipotenusa estiverem envolvidos, use o seno. Se o cateto adjacente e a hipotenusa estiverem envolvidos, use o cosseno. Se os dois catetos estiverem envolvidos, use a tangente.
 
-The unknown is often a height or a horizontal distance, so choose the ratio that contains that side.
+A incógnita geralmente é uma altura ou uma distância horizontal, então escolha a razão que contém esse lado.
 
-## Solving a Height or Distance
+## Resolvendo uma Altura ou Distância
 
-Write the ratio with the known values and solve for the unknown. Round only at the end and keep the units.
+Escreva a razão com os valores conhecidos e resolva para a incógnita. Arredonde apenas no final e mantenha as unidades.
 
-For a 45 degree elevation, the height equals the horizontal distance because tangent of 45 degrees is one.
+Para uma elevação de 45 graus, a altura é igual à distância horizontal porque a tangente de 45 graus é um.
 
-For a 60 degree elevation, the height is the distance times the square root of three, so check whether an exact or decimal answer is requested.
-
+Para uma elevação de 60 graus, a altura é a distância multiplicada pela raiz quadrada de três, então verifique se é pedida uma resposta exata ou decimal.

@@ -1,26 +1,25 @@
-# Solving Multiple-Angle Equations
+# Resolvendo Equações com Arcos Múltiplos
 
-## The Double-Angle Form
+## A Forma do Arco Duplo
 
-An equation such as sin(2x) = 0 is solved by first treating 2x as a single angle. The general solution for that angle is then divided by two.
+Uma equação como sen(2x) = 0 é resolvida tratando primeiro 2x como um único ângulo. A solução geral para esse ângulo é então dividida por dois.
 
-Every solution of the inner equation contributes a solution of the original equation, and the division may bring new solutions into the requested interval.
+Cada solução da equação interna contribui com uma solução da equação original, e a divisão pode trazer novas soluções para dentro do intervalo pedido.
 
-Keep the period of the inner angle in mind: sin(2x) repeats twice as fast as sin(x).
+Tenha em mente o período do ângulo interno: sen(2x) se repete duas vezes mais rápido que sen(x).
 
-## Working Within an Interval
+## Trabalhando Dentro de um Intervalo
 
-When the answer must lie between 0 and 360 degrees, list the inner-angle solutions in the wider range and then halve each one.
+Quando a resposta deve estar entre 0 e 360 graus, liste as soluções do ângulo interno no intervalo mais amplo e depois divida cada uma pela metade.
 
-For sin(2x) = 0, the inner solutions are 0, 180, 360 and 540 degrees, giving 0, 90, 180 and 270 degrees after halving.
+Para sen(2x) = 0, as soluções internas são 0, 180, 360 e 540 graus, resultando em 0, 90, 180 e 270 graus após a divisão por dois.
 
-Discard any value outside the interval and order the rest from smallest to largest.
+Descarte qualquer valor fora do intervalo e ordene o restante do menor para o maior.
 
-## Checking Solutions
+## Verificando as Soluções
 
-Substitute each candidate into the original equation. A solution of the doubled equation is valid only if the original also holds.
+Substitua cada candidato na equação original. Uma solução da equação com o arco duplo só é válida se a original também for satisfeita.
 
-Graph both sides on the same axes to see the intersections; the number of intersections in one period is a quick check.
+Trace os dois lados nos mesmos eixos para ver as interseções; o número de interseções em um período é uma verificação rápida.
 
-If a solution is lost, check whether division by two missed a family of inner solutions.
-
+Se uma solução for perdida, verifique se a divisão por dois deixou de considerar alguma família de soluções internas.

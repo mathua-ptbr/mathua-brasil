@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rewriting in sine and cosine",
-    "section": "Rewriting in sine and cosine",
+    "label": "Reescrever em seno e cosseno",
+    "section": "Reescrevendo em seno e cosseno",
     "subgoals": [
-      "Replace secant with the reciprocal of cosine",
-      "Replace cosecant with the reciprocal of sine",
-      "Write cotangent as cosine over sine"
+      "Substituir a secante pelo inverso do cosseno",
+      "Substituir a cossecante pelo inverso do seno",
+      "Escrever a cotangente como cosseno sobre seno"
     ]
   },
   {
-    "label": "Clearing denominators",
-    "section": "Clearing denominators",
+    "label": "Eliminar os denominadores",
+    "section": "Eliminando os denominadores",
     "subgoals": [
-      "Multiply through by the denominator",
-      "Solve the resulting polynomial in one ratio",
-      "List every angle in one turn"
+      "Multiplicar tudo pelo denominador",
+      "Resolver o polinômio resultante em uma razão",
+      "Listar todos os ângulos em uma volta"
     ]
   },
   {
-    "label": "Rejecting undefined values",
-    "section": "Rejecting undefined values",
+    "label": "Rejeitar valores indefinidos",
+    "section": "Rejeitando valores indefinidos",
     "subgoals": [
-      "Find where the original denominators vanish",
-      "Remove those angles from the candidate list",
-      "Keep the angles that leave every ratio defined"
+      "Encontrar onde os denominadores originais se anulam",
+      "Remover esses ângulos da lista de candidatos",
+      "Manter os ângulos que deixam cada razão definida"
     ]
   }
 ]

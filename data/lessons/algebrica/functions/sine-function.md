@@ -1,37 +1,37 @@
-## Introduction
+## Introdução
 
-The geometric construction of the sine from the unit circle is developed in sine and cosine. Here the sine is treated as a real function of a real variable.
+A construção geométrica do seno a partir do círculo trigonométrico é desenvolvida em seno e cosseno. Aqui o seno é tratado como uma função real de variável real.
 
-The sine function $f(x) = \sin(x)$ assigns to each angle $x,$ measured in radians, its corresponding sine value. Its graph is a periodic wave with period $2\pi$ and amplitude 1, oscillating between $-1$ and 1. The function has all real numbers in its domain, and its range is the interval $[-1, 1].$
+A função seno $f(x) = \sin(x)$ associa a cada ângulo $x,$ medido em radianos, o seu valor de seno correspondente. Seu gráfico é uma onda periódica de período $2\pi$ e amplitude 1, oscilando entre $-1$ e 1. A função tem todos os números reais em seu domínio, e sua imagem é o intervalo $[-1, 1].$
 
 ![IMG. 1](/diagrams/algebrica/sine-and-cosine-3.svg)
 
-Together with the cosine function, the sine models periodic phenomena. In simple harmonic motion the displacement of a mass on a spring or of a pendulum varies sinusoidally with time, and the velocity, as its derivative, is sinusoidal as well.
+Junto com a função cosseno, o seno modela fenômenos periódicos. No movimento harmônico simples, o deslocamento de uma massa presa a uma mola ou de um pêndulo varia senoidalmente com o tempo, e a velocidade, como sua derivada, também é senoidal.
 
-## Properties
+## Propriedades
 
-The following properties of the sine function follow from its definition on the unit circle.
+As propriedades a seguir da função seno decorrem de sua definição no círculo trigonométrico.
 
-+ Domain: $x \in \mathbb{R}$
-+ Range: $-1 \leq y \leq 1$
-+ Periodicity: periodic in $x$ with period $2\pi$
-+ Parity: odd, with $\sin(-x) = -\sin(x)$
-+ Monotonicity: increasing where $\cos(x) > 0$ and decreasing where $\cos(x) < 0,$ on alternating intervals of length $\pi.$
-+ Roots: $x = n\pi$ with $n \in \mathbb{Z}$
-+ The only integer value among the roots is $x = 0,$ since $n\pi$ is irrational for every $n \neq 0.$
-+ Maximum and minimum points: the maximum value 1 is reached at $x = \dfrac{\pi}{2} + 2k\pi$ and the minimum value $-1$ at $x = \dfrac{3\pi}{2} + 2k\pi,$ with $k \in \mathbb{Z}.$
++ Domínio: $x \in \mathbb{R}$
++ Imagem: $-1 \leq y \leq 1$
++ Periodicidade: periódica em $x$ com período $2\pi$
++ Paridade: ímpar, com $\sin(-x) = -\sin(x)$
++ Monotonicidade: crescente onde $\cos(x) > 0$ e decrescente onde $\cos(x) < 0,$ em intervalos alternados de comprimento $\pi.$
++ Raízes: $x = n\pi$ com $n \in \mathbb{Z}$
++ O único valor inteiro entre as raízes é $x = 0,$ pois $n\pi$ é irracional para todo $n \neq 0.$
++ Pontos de máximo e mínimo: o valor máximo 1 é atingido em $x = \dfrac{\pi}{2} + 2k\pi$ e o valor mínimo $-1$ em $x = \dfrac{3\pi}{2} + 2k\pi,$ com $k \in \mathbb{Z}.$
 
-## Limits, derivatives, and integrals of the sine function
+## Limites, derivadas e integrais da função seno
 
-A remarkable limit involving the sine function describes its behaviour in a neighbourhood of the origin and is used to compute its derivative. As $x$ approaches zero, $\sin(x)$ becomes increasingly close to $x$ when both are measured in radians, so near the origin the sine curve is almost indistinguishable from the line $y = x.$ This is expressed by:
+Um limite notável envolvendo a função seno descreve seu comportamento em uma vizinhança da origem e é usado para calcular sua derivada. Quando $x$ se aproxima de zero, $\sin(x)$ torna-se cada vez mais próximo de $x$ quando ambos são medidos em radianos, de modo que perto da origem a curva do seno é quase indistinguível da reta $y = x.$ Isso é expresso por:
 
 $$\lim_{x \to 0} \frac{\sin(x)}{x} = 1$$
 
-The function $\sin(x)$ is continuous and differentiable for every real value of $x.$ Its derivative is:
+A função $\sin(x)$ é contínua e diferenciável para todo valor real de $x.$ Sua derivada é:
 
 $$\frac{d}{dx}\sin(x) = \cos(x)$$
 
-Differentiating again, each successive derivative follows from the previous one, and after four steps the function returns to itself:
+Derivando novamente, cada derivada sucessiva decorre da anterior, e após quatro passos a função retorna a si mesma:
 
 $$
 \begin{align}
@@ -41,43 +41,43 @@ $$
 \end{align}
 $$
 
-The derivatives repeat with period four, so the $n$-th derivative has the closed form:
+As derivadas se repetem com período quatro, de modo que a $n$-ésima derivada tem a forma fechada:
 
 $$\frac{d^n}{dx^n}\sin(x) = \sin\left(x + \frac{n\pi}{2}\right)$$
 
-Since the derivative of $-\cos(x)$ is $\sin(x),$ the indefinite integral of the sine function is:
+Como a derivada de $-\cos(x)$ é $\sin(x),$ a integral indefinida da função seno é:
 
 $$\int \sin(x) \ dx = -\cos(x) + c$$
 
-> A broader treatment of trigonometric integrals, with the transformation and substitution techniques for the more complex cases, is given in trigonometric function integrals.
+> Um tratamento mais amplo das integrais trigonométricas, com as técnicas de transformação e substituição para os casos mais complexos, é apresentado em integrais de funções trigonométricas.
 
-The sine function can also be written using imaginary numbers. With $e^{ix}$ the exponential function of base $e$ and $i$ the imaginary unit, Euler's formula gives:
+A função seno também pode ser escrita usando números imaginários. Com $e^{ix}$ a função exponencial de base $e$ e $i$ a unidade imaginária, a fórmula de Euler fornece:
 
 $$\sin(x) = \frac{e^{ix} - e^{-ix}}{2i}$$
 
-## Monotonicity and convexity
+## Monotonicidade e convexidade
 
-The sine function increases where the derivative $\cos(x)$ is positive and decreases where it is negative. Within each period the intervals of increase and decrease are:
+A função seno é crescente onde a derivada $\cos(x)$ é positiva e decrescente onde ela é negativa. Dentro de cada período, os intervalos de crescimento e decrescimento são:
 
 $$
 \begin{align}
-\text{increase:} \quad & \left(-\frac{\pi}{2} + 2k\pi, \frac{\pi}{2} + 2k\pi\right) \\[6pt]
-\text{decrease:} \quad & \left(\frac{\pi}{2} + 2k\pi, \frac{3\pi}{2} + 2k\pi\right)
+\text{crescimento:} \quad & \left(-\frac{\pi}{2} + 2k\pi, \frac{\pi}{2} + 2k\pi\right) \\[6pt]
+\text{decrescimento:} \quad & \left(\frac{\pi}{2} + 2k\pi, \frac{3\pi}{2} + 2k\pi\right)
 \end{align}
 $$
 
-In both cases $k \in \mathbb{Z},$ and the endpoints of these intervals are the maximum and minimum points.
+Em ambos os casos $k \in \mathbb{Z},$ e os extremos desses intervalos são os pontos de máximo e mínimo.
 
-The second derivative determines convexity and concavity. It is:
+A segunda derivada determina a convexidade e a concavidade. Ela é:
 
 $$\frac{d^2}{dx^2}\sin(x) = -\sin(x)$$
 
-The graph is concave where $\sin(x) > 0$ and convex where $\sin(x) < 0.$ The two behaviours meet at the inflection points $x = n\pi$ with $n \in \mathbb{Z},$ where the second derivative vanishes and changes sign. These coincide with the roots of the function.
+O gráfico é côncavo onde $\sin(x) > 0$ e convexo onde $\sin(x) < 0.$ Os dois comportamentos se encontram nos pontos de inflexão $x = n\pi$ com $n \in \mathbb{Z},$ onde a segunda derivada se anula e muda de sinal. Estes coincidem com as raízes da função.
 
-## Maclaurin series
+## Série de Maclaurin
 
-The Maclaurin series of a function is its Taylor series centred at the origin, a power series whose partial sums approximate the function near $x = 0$ and are used to compute its values and to evaluate limits and integrals. For the sine function the series converges for every real number:
+A série de Maclaurin de uma função é sua série de Taylor centrada na origem, uma série de potências cujas somas parciais aproximam a função perto de $x = 0$ e são usadas para calcular seus valores e para calcular limites e integrais. Para a função seno, a série converge para todo número real:
 
 $$\sin(x) = \sum_{n=0}^{\infty} \frac{(-1)^n x^{2n+1}}{(2n+1)!} = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \frac{x^7}{7!} + \cdots$$
 
-Only odd powers appear, in agreement with the sine being an odd function. Keeping the first term gives the approximation $\sin(x) \approx x$ for small $x,$ which recovers the limit $\dfrac{\sin(x)}{x} \to 1$ as $x \to 0.$
+Apenas potências ímpares aparecem, em concordância com o fato de o seno ser uma função ímpar. Mantendo o primeiro termo, obtém-se a aproximação $\sin(x) \approx x$ para $x$ pequeno, o que recupera o limite $\dfrac{\sin(x)}{x} \to 1$ quando $x \to 0.$

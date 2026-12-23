@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.ptolemy",
-  "setup": "This instance for Ptolemy's theorem publishes [[a]], [[b]].",
+  "setup": "Esta instância do teorema de Ptolomeu publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Ptolemy's theorem. The requested value is [[answer]]."
+      "say": "Aplique a relação do teorema de Ptolomeu. O valor pedido é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

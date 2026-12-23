@@ -1,29 +1,29 @@
 [
   {
-    "label": "A slice of the circle",
-    "section": "A slice of the circle",
+    "label": "Uma fatia do círculo",
+    "section": "Uma fatia do círculo",
     "subgoals": [
-      "Describe a sector as an arc plus two radii",
-      "Compare the angle to a full turn of 2 pi",
-      "State that the sector keeps that fraction of the area"
+      "Descrever um setor como um arco mais dois raios",
+      "Comparar o ângulo a uma volta completa de 2 pi",
+      "Afirmar que o setor mantém essa fração da área"
     ]
   },
   {
-    "label": "The sector area formula",
-    "section": "One half r squared theta",
+    "label": "A fórmula da área do setor",
+    "section": "Um meio r ao quadrado teta",
     "subgoals": [
-      "Write the area as one half r squared theta",
-      "Substitute the radius and the angle",
-      "Keep the answer as a multiple of pi"
+      "Escrever a área como um meio de r ao quadrado vezes teta",
+      "Substituir o raio e o ângulo",
+      "Manter a resposta como um múltiplo de pi"
     ]
   },
   {
-    "label": "The whole circle case",
-    "section": "The special case of a whole circle",
+    "label": "O caso do círculo completo",
+    "section": "O caso especial de um círculo inteiro",
     "subgoals": [
-      "Set the angle to 2 pi",
-      "Recover pi r squared from the formula",
-      "Treat that as a check on the sector formula"
+      "Definir o ângulo como 2 pi",
+      "Recuperar pi r ao quadrado a partir da fórmula",
+      "Tratar isso como uma verificação da fórmula do setor"
     ]
   }
 ]

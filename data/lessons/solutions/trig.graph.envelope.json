@@ -1,19 +1,19 @@
 {
   "concept": "trig.graph.envelope",
-  "setup": "A wave has envelope A(t) = [[a]] + [[b]] cos t, and the question asks for a feature of that envelope.",
+  "setup": "Uma onda tem envoltória A(t) = [[a]] + [[b]] cos t, e a questão pede uma característica dessa envoltória.",
   "steps": [
     {
       "fact": "a",
-      "say": "The constant [[a]] sets the midline, and the cosine term swings [[b]] above and below it."
+      "say": "A constante [[a]] define a linha média, e o termo em cosseno oscila [[b]] acima e abaixo dela."
     },
     {
       "fact": "b",
-      "say": "The cosine reaches 1 at its peak and -1 at its trough, so the envelope runs from [[a]] - [[b]] to [[a]] + [[b]]."
+      "say": "O cosseno atinge 1 no seu pico e -1 no seu vale, então a envoltória varia de [[a]] - [[b]] a [[a]] + [[b]]."
     },
     {
       "fact": "a",
-      "say": "The spread is the difference between those two extremes, which is twice [[b]]."
+      "say": "A amplitude é a diferença entre esses dois extremos, que é o dobro de [[b]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

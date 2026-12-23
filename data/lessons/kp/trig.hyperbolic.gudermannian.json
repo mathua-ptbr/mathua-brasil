@@ -1,29 +1,29 @@
 [
   {
-    "label": "Defining the angle",
-    "section": "Defining the angle",
+    "label": "Definindo o ângulo",
+    "section": "Definindo o ângulo",
     "subgoals": [
-      "Write the definition with the exponential",
-      "Use the sine and tangent forms",
-      "Check the value at zero"
+      "Escrever a definição com a exponencial",
+      "Usar as formas com seno e tangente",
+      "Verificar o valor em zero"
     ]
   },
   {
-    "label": "Degrees from a hyperbolic input",
-    "section": "Degrees from a hyperbolic input",
+    "label": "Graus a partir de uma entrada hiperbólica",
+    "section": "Graus a partir de uma entrada hiperbólica",
     "subgoals": [
-      "Take the hyperbolic tangent of the input",
-      "Invert the sine to get the angle",
-      "Convert the angle to degrees"
+      "Calcular a tangente hiperbólica da entrada",
+      "Inverter o seno para obter o ângulo",
+      "Converter o ângulo para graus"
     ]
   },
   {
-    "label": "The tangent relation",
-    "section": "The tangent relation",
+    "label": "A relação com a tangente",
+    "section": "A relação da tangente",
     "subgoals": [
-      "Take the hyperbolic sine of the input",
-      "Invert the tangent",
-      "Compare the two routes"
+      "Calcular o seno hiperbólico da entrada",
+      "Inverter a tangente",
+      "Comparar os dois caminhos"
     ]
   }
 ]

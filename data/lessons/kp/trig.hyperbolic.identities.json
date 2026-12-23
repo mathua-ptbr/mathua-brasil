@@ -1,29 +1,29 @@
 [
   {
-    "label": "The basic identity",
-    "section": "The basic identity",
+    "label": "A identidade fundamental",
+    "section": "A identidade fundamental",
     "subgoals": [
-      "Write both functions with exponentials",
-      "Expand the difference",
-      "Watch the cross terms cancel"
+      "Escrever as duas funções com exponenciais",
+      "Expandir a diferença",
+      "Observar os termos cruzados se cancelarem"
     ]
   },
   {
-    "label": "The divided forms",
-    "section": "The divided forms",
+    "label": "As formas divididas",
+    "section": "As formas divididas",
     "subgoals": [
-      "Divide by the hyperbolic cosine squared",
-      "Divide by the hyperbolic sine squared",
-      "Carry the minus sign through"
+      "Dividir pelo cosseno hiperbólico ao quadrado",
+      "Dividir pelo seno hiperbólico ao quadrado",
+      "Levar o sinal de menos adiante"
     ]
   },
   {
-    "label": "Addition formulas",
-    "section": "Addition formulas",
+    "label": "Fórmulas de adição",
+    "section": "Fórmulas de adição",
     "subgoals": [
-      "Add the sine products",
-      "Add the cosine products with a plus",
-      "Generate the multiple-angle forms"
+      "Somar os produtos de senos",
+      "Somar os produtos de cossenos com um mais",
+      "Gerar as formas de arco múltiplo"
     ]
   }
 ]

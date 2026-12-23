@@ -1,50 +1,50 @@
-# Reduction Formulas and Reference Angles
+# Fórmulas de redução e ângulos de referência
 
 
-## Using reference angles to rewrite angles
+## Uso de ângulos de referência para reescrever ângulos
 
-Given an angle \( \theta \) in standard position on the unit circle, the acute angle formed between its terminal side and the horizontal axis is called the reference angle of \( \theta \), and is usually denoted by \( \alpha \). The reference angle provides a direct link between the trigonometric functions of a generic angle and those of an acute angle in the first quadrant, where all values are positive and computable from elementary geometric considerations.
+Dado um ângulo \( \theta \) na posição padrão no círculo trigonométrico, o ângulo agudo formado entre seu lado terminal e o eixo horizontal é chamado de ângulo de referência de \( \theta \), e é geralmente denotado por \( \alpha \). O ângulo de referência fornece uma ligação direta entre as funções trigonométricas de um ângulo genérico e as de um ângulo agudo no primeiro quadrante, onde todos os valores são positivos e calculáveis a partir de considerações geométricas elementares.
 
-![Reference angles on unit circle](svg/reference-angles.svg)
+![Ângulos de referência no círculo trigonométrico](svg/reference-angles.svg)
 
-The identities that realize this link are known as reduction formulas. Each of them expresses a trigonometric function of \( \theta \) in terms of the same function, or its cofunction, evaluated at \( \alpha \), with a sign fixed by the quadrant in which \( \theta \) lies. The angle forms that appear most frequently are the following:
+As identidades que realizam essa ligação são conhecidas como fórmulas de redução. Cada uma delas expressa uma função trigonométrica de \( \theta \) em termos da mesma função, ou de sua cofunção, calculada em \( \alpha \), com um sinal fixado pelo quadrante em que \( \theta \) se encontra. As formas de ângulo que aparecem com mais frequência são as seguintes:
 
 \[
 \frac{\pi}{2}\pm\alpha,\quad \pi\pm\alpha,\quad \frac{3\pi}{2}\pm\alpha,\quad 2\pi-\alpha
 \]
 
-Every other case reduces to one of these by adding or subtracting an integer multiple of \( 2\pi \).
+Todos os outros casos se reduzem a um destes adicionando ou subtraindo um múltiplo inteiro de \( 2\pi \).
 
 
-For each of these forms, two pieces of information completely determine the corresponding reduction formula: the quadrant of the angle, which fixes the signs of the four trigonometric functions, and the axis used as reference, which determines whether the reduction preserves each function or swaps it with its cofunction.
+Para cada uma dessas formas, duas informações determinam completamente a fórmula de redução correspondente: o quadrante do ângulo, que fixa os sinais das quatro funções trigonométricas, e o eixo usado como referência, que determina se a redução preserva cada função ou a troca por sua cofunção.
 
-Angles written as deviations from \( \pi/2\) or \(3\pi/2\) are measured from a vertical axis, and their reduction involves the exchange of sine with cosine and of tangent with cotangent. Angles written as deviations from \( \pi \) or \( 2\pi \) are measured from a horizontal axis, and their reduction keeps each function unchanged. The table below gathers this information for all the forms considered on this page, listing the quadrant, the sign of each trigonometric function, and whether a cofunction swap occurs.
+Ângulos escritos como desvios de \( \pi/2\) ou \(3\pi/2\) são medidos a partir de um eixo vertical, e sua redução envolve a troca de seno por cosseno e de tangente por cotangente. Ângulos escritos como desvios de \( \pi \) ou \( 2\pi \) são medidos a partir de um eixo horizontal, e sua redução mantém cada função inalterada. A tabela abaixo reúne essas informações para todas as formas consideradas nesta página, listando o quadrante, o sinal de cada função trigonométrica e se ocorre troca por cofunção.
 
 
-| Form | Quadrant | \( \sin \) | \( \cos \) | \( \tan \) | \( \cot \) | Cofunction swap |
+| Forma | Quadrante | \( \sin \) | \( \cos \) | \( \tan \) | \( \cot \) | Troca por cofunção |
 | --- | --- | --- | --- | --- | --- | --- |
-| \( \pi/2-\alpha \) | 1° | \( + \) | \( + \) | \( + \) | \( + \) | yes |
-| \( \pi/2+\alpha \) | 2° | \( + \) | \( - \) | \( - \) | \( - \) | yes |
-| \( \pi-\alpha \) | 2° | \( + \) | \( - \) | \( - \) | \( - \) | no |
-| \( \pi+\alpha \) | 3° | \( - \) | \( - \) | \( + \) | \( + \) | no |
-| \( 3\pi/2-\alpha \) | 3° | \( - \) | \( - \) | \( + \) | \( + \) | yes |
-| \( 3\pi/2+\alpha \) | 4° | \( - \) | \( + \) | \( - \) | \( - \) | yes |
-| \( 2\pi-\alpha \) | 4° | \( - \) | \( + \) | \( - \) | \( - \) | no |
+| \( \pi/2-\alpha \) | 1° | \( + \) | \( + \) | \( + \) | \( + \) | sim |
+| \( \pi/2+\alpha \) | 2° | \( + \) | \( - \) | \( - \) | \( - \) | sim |
+| \( \pi-\alpha \) | 2° | \( + \) | \( - \) | \( - \) | \( - \) | não |
+| \( \pi+\alpha \) | 3° | \( - \) | \( - \) | \( + \) | \( + \) | não |
+| \( 3\pi/2-\alpha \) | 3° | \( - \) | \( - \) | \( + \) | \( + \) | sim |
+| \( 3\pi/2+\alpha \) | 4° | \( - \) | \( + \) | \( - \) | \( - \) | sim |
+| \( 2\pi-\alpha \) | 4° | \( - \) | \( + \) | \( - \) | \( - \) | não |
 
-> The sections that follow derive each identity geometrically, starting from the position of the terminal side on the unit circle and reading the sign of the coordinates directly from the figure.
+> As seções que seguem deduzem cada identidade geometricamente, partindo da posição do lado terminal no círculo trigonométrico e lendo o sinal das coordenadas diretamente da figura.
 
-## Reduction formulas for \( \pi/2 + \alpha \)
+## Fórmulas de redução para \( \pi/2 + \alpha \)
 
-Consider an angle of the form \(\pi/2+\alpha\) where \( \alpha \) denotes an acute angle measured from the positive \( x \)-axis. Starting from \( \frac{\pi}{2} \), which corresponds to the vertical direction, the addition of \( \alpha \) rotates the terminal side slightly to the left of the vertical axis, as shown in the figure below. The resulting angle lies strictly between \( \frac{\pi}{2} \) and \( \pi \), and therefore its terminal side falls in the second quadrant of the Cartesian plane.
+Considere um ângulo da forma \(\pi/2+\alpha\) em que \( \alpha \) denota um ângulo agudo medido a partir do semieixo positivo \( x \). Partindo de \( \frac{\pi}{2} \), que corresponde à direção vertical, a adição de \( \alpha \) gira o lado terminal ligeiramente para a esquerda do eixo vertical, como mostra a figura abaixo. O ângulo resultante está estritamente entre \( \frac{\pi}{2} \) e \( \pi \), e portanto seu lado terminal cai no segundo quadrante do plano cartesiano.
 
-A direct geometric analysis of the right triangle determined by the terminal side yields the following identities for sine and cosine:
+Uma análise geométrica direta do triângulo retângulo determinado pelo lado terminal fornece as seguintes identidades para seno e cosseno:
 \[
 \begin{align}
 \sin\left(\frac{\pi}{2}+\alpha\right) &= \cos\alpha \\\\[6pt]
 \cos\left(\frac{\pi}{2}+\alpha\right) &= -\sin\alpha
 \end{align}
 \]
-The geometric meaning of these identities is transparent. The sine of \( \alpha \), which measures the vertical segment associated with the acute angle in the first quadrant, coincides in length with the cosine of \( \frac{\pi}{2}+\alpha \), which measures the horizontal segment associated with the corresponding angle in the second quadrant. The only difference is the sign, since the latter segment extends to the left of the vertical axis and therefore carries a negative value. The identities for tangent and cotangent follow at once from the definitions:
+O significado geométrico dessas identidades é transparente. O seno de \( \alpha \), que mede o segmento vertical associado ao ângulo agudo no primeiro quadrante, coincide em comprimento com o cosseno de \( \frac{\pi}{2}+\alpha \), que mede o segmento horizontal associado ao ângulo correspondente no segundo quadrante. A única diferença é o sinal, pois este último segmento se estende à esquerda do eixo vertical e portanto carrega um valor negativo. As identidades para tangente e cotangente decorrem imediatamente das definições:
 
 \[
 \begin{align}
@@ -53,7 +53,7 @@ The geometric meaning of these identities is transparent. The sine of \( \alpha 
 \end{align}
 \]
 
-Substituting the expressions obtained above into these definitions gives:
+Substituindo as expressões obtidas acima nessas definições, obtém-se:
 
 \[
 \begin{align}
@@ -62,135 +62,135 @@ Substituting the expressions obtained above into these definitions gives:
 \end{align}
 \]
 
-The tangent and cotangent of \( \pi/2+\alpha \) therefore differ from the cotangent and tangent of \( \alpha \) only by a change of sign, consistently with the fact that both functions are negative in the second quadrant.
+A tangente e a cotangente de \( \pi/2+\alpha \) diferem, portanto, da cotangente e da tangente de \( \alpha \) apenas por uma mudança de sinal, de forma consistente com o fato de que ambas as funções são negativas no segundo quadrante.
 
-## Reduction formulas for \( \pi/2 - \alpha \)
+## Fórmulas de redução para \( \pi/2 - \alpha \)
 
-Consider now an angle of the form \(\frac{\pi}{2}-\alpha\) where \( \alpha \) denotes an acute angle in the first quadrant. This angle is obtained by rotating counterclockwise from the positive \( x \)-axis up to \( \frac{\pi}{2} \), and then turning back by \( \alpha \). The backward rotation brings the terminal side to the right of the vertical axis, keeping it between 0 and \( \frac{\pi}{2} \). The resulting angle therefore lies in the first quadrant of the Cartesian plane.
+Considere agora um ângulo da forma \(\frac{\pi}{2}-\alpha\) em que \( \alpha \) denota um ângulo agudo no primeiro quadrante. Esse ângulo é obtido girando no sentido anti-horário a partir do semieixo positivo \( x \) até \( \frac{\pi}{2} \), e em seguida retornando por \( \alpha \). O giro de retorno traz o lado terminal para a direita do eixo vertical, mantendo-o entre 0 e \( \frac{\pi}{2} \). O ângulo resultante está, portanto, no primeiro quadrante do plano cartesiano.
 
-A geometric analysis of the right triangle associated with the terminal side yields the following identities for sine and cosine:
+Uma análise geométrica do triângulo retângulo associado ao lado terminal fornece as seguintes identidades para seno e cosseno:
 \[
 \begin{align}
 \sin\left(\frac{\pi}{2}-\alpha\right) &= \cos\alpha \\\\[6pt]
 \cos\left(\frac{\pi}{2}-\alpha\right) &= \sin\alpha
 \end{align}
 \]
-In this case both functions retain a positive sign, consistently with the fact that the angle lies in the first quadrant, and the cofunction swap exchanges sine with cosine in a perfectly symmetric way. The identities for tangent and cotangent follow directly from their definitions as ratios:
+Neste caso, ambas as funções mantêm sinal positivo, de forma consistente com o fato de que o ângulo está no primeiro quadrante, e a troca por cofunção permuta seno com cosseno de maneira perfeitamente simétrica. As identidades para tangente e cotangente decorrem diretamente de suas definições como razões:
 \[
 \begin{align}
 \tan\left(\frac{\pi}{2}-\alpha\right) &= \frac{\cos\alpha}{\sin\alpha} = \cot\alpha \\\\[6pt]
 \cot\left(\frac{\pi}{2}-\alpha\right) &= \frac{\sin\alpha}{\cos\alpha} = \tan\alpha
 \end{align}
 \]
-The tangent of \( \pi/2-\alpha \) therefore coincides with the cotangent of \( \alpha \), and viceversa, in agreement with the general rule that angles measured from a vertical axis produce a cofunction swap.
+A tangente de \( \pi/2-\alpha \) coincide, portanto, com a cotangente de \( \alpha \), e vice-versa, em concordância com a regra geral de que ângulos medidos a partir de um eixo vertical produzem uma troca por cofunção.
 
-## Reduction formulas for \( \pi + \alpha \)
+## Fórmulas de redução para \( \pi + \alpha \)
 
-Consider now an angle of the form \(\pi+\alpha)\), where \( \alpha \) denotes an acute angle. Starting from \( \pi \), which corresponds to the negative direction of the \( x \)-axis, the addition of \( \alpha \) rotates the terminal side slightly downward, bringing it into the lower-left region of the Cartesian plane. The resulting angle lies strictly between \( \pi \) and \( 3\pi/2 \), and therefore its terminal side falls in the third quadrant.
+Considere agora um ângulo da forma \(\pi+\alpha\), em que \( \alpha \) denota um ângulo agudo. Partindo de \( \pi \), que corresponde à direção negativa do eixo \( x \), a adição de \( \alpha \) gira o lado terminal ligeiramente para baixo, trazendo-o para a região inferior esquerda do plano cartesiano. O ângulo resultante está estritamente entre \( \pi \) e \( 3\pi/2 \), e portanto seu lado terminal cai no terceiro quadrante.
 
-A direct reading of the coordinates of the terminal side on the unit circle gives the following identities for sine and cosine:
+Uma leitura direta das coordenadas do lado terminal no círculo trigonométrico fornece as seguintes identidades para seno e cosseno:
 \[
 \begin{align}
 \sin(\pi+\alpha) &= -\sin\alpha \\\\[6pt]
 \cos(\pi+\alpha) &= -\cos\alpha
 \end{align}
 \]
-Both values carry a negative sign, as expected in the third quadrant, where the terminal side lies below the horizontal axis and to the left of the vertical one. In magnitude, however, each function coincides with the corresponding value at \( \alpha \), since \( \pi+\alpha \) is obtained from \( \alpha \) by a rotation of exactly \( \pi \), which reflects the point on the unit circle through the origin. The identities for tangent and cotangent follow at once from the definitions of these functions as ratios:
+Ambos os valores carregam sinal negativo, como esperado no terceiro quadrante, onde o lado terminal está abaixo do eixo horizontal e à esquerda do eixo vertical. Em módulo, no entanto, cada função coincide com o valor correspondente em \( \alpha \), pois \( \pi+\alpha \) é obtido de \( \alpha \) por uma rotação de exatamente \( \pi \), que reflete o ponto no círculo trigonométrico em relação à origem. As identidades para tangente e cotangente decorrem imediatamente das definições dessas funções como razões:
 \[
 \begin{align}
 \tan(\pi+\alpha) &= \frac{-\sin\alpha}{-\cos\alpha} = \tan\alpha \\\\[6pt]
 \cot(\pi+\alpha) &= \frac{-\cos\alpha}{-\sin\alpha} = \cot\alpha
 \end{align}
 \]
-The two negative signs cancel in each quotient, and the tangent and cotangent of \( \pi+\alpha \) therefore coincide with those of \( \alpha \). This is the analytic counterpart of the fact that tangent and cotangent have period \( \pi \), whereas sine and cosine have period \( 2\pi.\)
+Os dois sinais negativos se cancelam em cada quociente, e a tangente e a cotangente de \( \pi+\alpha \) coincidem, portanto, com as de \( \alpha \). Este é o correspondente analítico do fato de que tangente e cotangente têm período \( \pi \), enquanto seno e cosseno têm período \( 2\pi.\)
 
-## Reduction formulas for \( \pi - \alpha \)
+## Fórmulas de redução para \( \pi - \alpha \)
 
-Consider now an angle of the form \(\pi-\alpha\) where \( \alpha \) denotes an acute angle. Since \( \pi \) corresponds to the negative direction of the \( x \)-axis, the subtraction of \( \alpha \) rotates the terminal side slightly upward, bringing it into the upper-left region of the Cartesian plane. The resulting angle lies strictly between \( \pi/2 \) and \( \pi \), and therefore its terminal side falls in the second quadrant.
+Considere agora um ângulo da forma \(\pi-\alpha\) em que \( \alpha \) denota um ângulo agudo. Como \( \pi \) corresponde à direção negativa do eixo \( x \), a subtração de \( \alpha \) gira o lado terminal ligeiramente para cima, trazendo-o para a região superior esquerda do plano cartesiano. O ângulo resultante está estritamente entre \( \pi/2 \) e \( \pi \), e portanto seu lado terminal cai no segundo quadrante.
 
-A direct reading of the coordinates of the terminal side on the unit circle gives the following identities for sine and cosine:
+Uma leitura direta das coordenadas do lado terminal no círculo trigonométrico fornece as seguintes identidades para seno e cosseno:
 \[
 \begin{align}
 \sin(\pi-\alpha) &= \sin\alpha \\\\[6pt]
 \cos(\pi-\alpha) &= -\cos\alpha
 \end{align}
 \]
-The sine retains a positive value, consistently with the fact that the terminal side lies above the horizontal axis, while the cosine changes sign because the terminal side is reflected to the left of the vertical axis. In magnitude, both functions coincide with the corresponding values at \( \alpha \), since \( \pi-\alpha \) and \( \alpha \) are symmetric with respect to the vertical axis. The identities for tangent and cotangent follow at once from the definitions of these functions as ratios:
+O seno mantém valor positivo, de forma consistente com o fato de que o lado terminal está acima do eixo horizontal, enquanto o cosseno muda de sinal porque o lado terminal está refletido à esquerda do eixo vertical. Em módulo, ambas as funções coincidem com os valores correspondentes em \( \alpha \), pois \( \pi-\alpha \) e \( \alpha \) são simétricos em relação ao eixo vertical. As identidades para tangente e cotangente decorrem imediatamente das definições dessas funções como razões:
 \[
 \begin{align}
 \tan(\pi-\alpha) &= \frac{\sin\alpha}{-\cos\alpha} = -\tan\alpha \\\\[6pt]
 \cot(\pi-\alpha) &= \frac{-\cos\alpha}{\sin\alpha} = -\cot\alpha
 \end{align}
 \]
-Both quotients carry a single minus sign, and the tangent and cotangent of \( \pi-\alpha \) therefore differ from those of \( \alpha \) only by a change of sign. This is consistent with the fact that in the second quadrant both functions take negative values.
+Ambos os quocientes carregam um único sinal negativo, e a tangente e a cotangente de \( \pi-\alpha \) diferem, portanto, das de \( \alpha \) apenas por uma mudança de sinal. Isso é consistente com o fato de que, no segundo quadrante, ambas as funções assumem valores negativos.
 
-## Reduction formulas for \( 3\pi/2 + \alpha \)
+## Fórmulas de redução para \( 3\pi/2 + \alpha \)
 
-Consider now an angle of the form \(\frac{3\pi}{2}+\alpha\) where \( \alpha \) denotes an acute angle. Starting from \( 3\pi/2 \), which corresponds to the negative direction of the \( y \)-axis, the addition of \( \alpha \) rotates the terminal side slightly to the right of the vertical axis. The resulting angle lies strictly between \( 3\pi/2 \) and \( 2\pi \), and therefore its terminal side falls in the fourth quadrant of the Cartesian plane.
+Considere agora um ângulo da forma \(\frac{3\pi}{2}+\alpha\) em que \( \alpha \) denota um ângulo agudo. Partindo de \( 3\pi/2 \), que corresponde à direção negativa do eixo \( y \), a adição de \( \alpha \) gira o lado terminal ligeiramente para a direita do eixo vertical. O ângulo resultante está estritamente entre \( 3\pi/2 \) e \( 2\pi \), e portanto seu lado terminal cai no quarto quadrante do plano cartesiano.
 
-A direct reading of the coordinates of the terminal side on the unit circle gives the following identities for sine and cosine:
+Uma leitura direta das coordenadas do lado terminal no círculo trigonométrico fornece as seguintes identidades para seno e cosseno:
 \[
 \begin{align}
 \sin\left(\frac{3\pi}{2}+\alpha\right) &= -\cos\alpha \\\\[6pt]
 \cos\left(\frac{3\pi}{2}+\alpha\right) &= \sin\alpha
 \end{align}
 \]
-The sine takes a negative value because the terminal side lies below the horizontal axis, while the cosine remains positive since the terminal side falls to the right of the vertical axis. The cofunction swap is again present, in accordance with the general rule that angles measured from a vertical axis exchange sine with cosine and tangent with cotangent. The identities for tangent and cotangent follow at once from the definitions of these functions as ratios:
+O seno assume valor negativo porque o lado terminal está abaixo do eixo horizontal, enquanto o cosseno permanece positivo, pois o lado terminal cai à direita do eixo vertical. A troca por cofunção está novamente presente, de acordo com a regra geral de que ângulos medidos a partir de um eixo vertical trocam seno por cosseno e tangente por cotangente. As identidades para tangente e cotangente decorrem imediatamente das definições dessas funções como razões:
 \[
 \begin{align}
 \tan\left(\frac{3\pi}{2}+\alpha\right) &= \frac{-\cos\alpha}{\sin\alpha} = -\cot\alpha \\\\[6pt]
 \cot\left(\frac{3\pi}{2}+\alpha\right) &= \frac{\sin\alpha}{-\cos\alpha} = -\tan\alpha
 \end{align}
 \]
-Both quotients carry a single minus sign, and the tangent and cotangent of \( 3\pi/2+\alpha \) therefore differ from the cotangent and tangent of \( \alpha \) only by a change of sign. This is consistent with the fact that in the fourth quadrant both functions take negative values.
+Ambos os quocientes carregam um único sinal negativo, e a tangente e a cotangente de \( 3\pi/2+\alpha \) diferem, portanto, da cotangente e da tangente de \( \alpha \) apenas por uma mudança de sinal. Isso é consistente com o fato de que, no quarto quadrante, ambas as funções assumem valores negativos.
 
-## Reduction formulas for \( 3\pi/2 - \alpha \)
+## Fórmulas de redução para \( 3\pi/2 - \alpha \)
 
-Consider now an angle of the form \(\frac{3\pi}{2}-\alpha\) where \( \alpha \) denotes an acute angle. Since \( 3\pi/2 \) corresponds to the negative direction of the \( y \)-axis, the subtraction of \( \alpha \) rotates the terminal side backward toward \( \pi \), bringing it into the lower-left region of the Cartesian plane. The resulting angle lies strictly between \( \pi \) and \( 3\pi/2 \), and therefore its terminal side falls in the third quadrant.
+Considere agora um ângulo da forma \(\frac{3\pi}{2}-\alpha\) em que \( \alpha \) denota um ângulo agudo. Como \( 3\pi/2 \) corresponde à direção negativa do eixo \( y \), a subtração de \( \alpha \) gira o lado terminal de volta em direção a \( \pi \), trazendo-o para a região inferior esquerda do plano cartesiano. O ângulo resultante está estritamente entre \( \pi \) e \( 3\pi/2 \), e portanto seu lado terminal cai no terceiro quadrante.
 
-A direct reading of the coordinates of the terminal side on the unit circle gives the following identities for sine and cosine:
+Uma leitura direta das coordenadas do lado terminal no círculo trigonométrico fornece as seguintes identidades para seno e cosseno:
 \[
 \begin{align}
 \sin\left(\frac{3\pi}{2}-\alpha\right) &= -\cos\alpha \\\\[6pt]
 \cos\left(\frac{3\pi}{2}-\alpha\right) &= -\sin\alpha
 \end{align}
 \]
-Both values carry a negative sign, consistently with the fact that in the third quadrant the terminal side lies below the horizontal axis and to the left of the vertical one. The cofunction swap is again present, as expected for angles measured as deviations from a vertical axis. The identities for tangent and cotangent follow at once from the definitions of these functions as ratios:
+Ambos os valores carregam sinal negativo, de forma consistente com o fato de que, no terceiro quadrante, o lado terminal está abaixo do eixo horizontal e à esquerda do eixo vertical. A troca por cofunção está novamente presente, como esperado para ângulos medidos como desvios de um eixo vertical. As identidades para tangente e cotangente decorrem imediatamente das definições dessas funções como razões:
 \[
 \begin{align}
 \tan\left(\frac{3\pi}{2}-\alpha\right) &= \frac{-\cos\alpha}{-\sin\alpha} = \cot\alpha \\\\[6pt]
 \cot\left(\frac{3\pi}{2}-\alpha\right) &= \frac{-\sin\alpha}{-\cos\alpha} = \tan\alpha
 \end{align}
 \]
-The two negative signs cancel in each quotient, and the tangent of \( 3\pi/2-\alpha \) therefore coincides with the cotangent of \( \alpha \), while the cotangent of \( 3\pi/2-\alpha \) coincides with the tangent of \( \alpha \). This is in agreement with the fact that both functions take positive values in the third quadrant.
+Os dois sinais negativos se cancelam em cada quociente, e a tangente de \( 3\pi/2-\alpha \) coincide, portanto, com a cotangente de \( \alpha \), enquanto a cotangente de \( 3\pi/2-\alpha \) coincide com a tangente de \( \alpha \). Isso está de acordo com o fato de que ambas as funções assumem valores positivos no terceiro quadrante.
 
-## Reduction formulas for \( 2\pi - \alpha = -\alpha \)
+## Fórmulas de redução para \( 2\pi - \alpha = -\alpha \)
 
-Consider finally an angle of the form \(2\pi-\alpha\) where \( \alpha \) denotes an acute angle. Since \( 2\pi \) corresponds to a full revolution and therefore identifies the same terminal side as 0, the subtraction of \( \alpha \) rotates the terminal side slightly below the positive \( x \)-axis. The resulting angle lies strictly between \( 3\pi/2 \) and \( 2\pi \), and therefore its terminal side falls in the fourth quadrant.
+Considere, por fim, um ângulo da forma \(2\pi-\alpha\) em que \( \alpha \) denota um ângulo agudo. Como \( 2\pi \) corresponde a uma volta completa e, portanto, identifica o mesmo lado terminal que 0, a subtração de \( \alpha \) gira o lado terminal ligeiramente abaixo do semieixo positivo \( x \). O ângulo resultante está estritamente entre \( 3\pi/2 \) e \( 2\pi \), e portanto seu lado terminal cai no quarto quadrante.
 
-The angle \( 2\pi-\alpha \) is coterminal with \( -\alpha \), that is, the two angles differ by an integer multiple of \( 2\pi \) and therefore identify the same point on the unit circle. Since the trigonometric functions have period \( 2\pi \), they take the same values at \( 2\pi-\alpha \) and at \( -\alpha \), and this equivalence will be used implicitly in the identity.
+O ângulo \( 2\pi-\alpha \) é côngruo a \( -\alpha \), isto é, os dois ângulos diferem por um múltiplo inteiro de \( 2\pi \) e, portanto, identificam o mesmo ponto no círculo trigonométrico. Como as funções trigonométricas têm período \( 2\pi \), elas assumem os mesmos valores em \( 2\pi-\alpha \) e em \( -\alpha \), e essa equivalência será usada implicitamente na identidade.
 
-A direct reading of the coordinates of the terminal side on the unit circle gives the following identities for sine and cosine:
+Uma leitura direta das coordenadas do lado terminal no círculo trigonométrico fornece as seguintes identidades para seno e cosseno:
 \[
 \begin{align}
 \sin(2\pi-\alpha) &= -\sin\alpha \\\\[6pt]
 \cos(2\pi-\alpha) &= \cos\alpha
 \end{align}
 \]
-The sine takes a negative value because the terminal side lies below the horizontal axis, while the cosine remains positive since the terminal side falls to the right of the vertical axis. These identities also express the fact that sine is an odd function and cosine an even function of the angle, since \( 2\pi-\alpha \) is coterminal with \( -\alpha \). The identities for tangent and cotangent follow at once from the definitions of these functions as ratios:
+O seno assume valor negativo porque o lado terminal está abaixo do eixo horizontal, enquanto o cosseno permanece positivo, pois o lado terminal cai à direita do eixo vertical. Essas identidades também expressam o fato de que o seno é uma função ímpar e o cosseno uma função par do ângulo, já que \( 2\pi-\alpha \) é côngruo a \( -\alpha \). As identidades para tangente e cotangente decorrem imediatamente das definições dessas funções como razões:
 \[
 \begin{align}
 \tan(2\pi-\alpha) &= \frac{-\sin\alpha}{\cos\alpha} = -\tan\alpha \\\\[6pt]
 \cot(2\pi-\alpha) &= \frac{\cos\alpha}{-\sin\alpha} = -\cot\alpha
 \end{align}
 \]
-Both quotients carry a single minus sign, and the tangent and cotangent of \( 2\pi-\alpha \) therefore differ from those of \( \alpha \) only by a change of sign. This is consistent with the fact that in the fourth quadrant both functions take negative values, and with the odd symmetry of tangent and cotangent with respect to the origin.
+Ambos os quocientes carregam um único sinal negativo, e a tangente e a cotangente de \( 2\pi-\alpha \) diferem, portanto, das de \( \alpha \) apenas por uma mudança de sinal. Isso é consistente com o fato de que, no quarto quadrante, ambas as funções assumem valores negativos, e com a simetria ímpar da tangente e da cotangente em relação à origem.
 
-## Structural remarks
+## Observações estruturais
 
-Beyond their immediate computational use, the reduction formulas reveal a structural feature of the trigonometric functions that is worth stating explicitly. Every identity derived on this page is a consequence of two elementary symmetries of the unit circle: the invariance of the coordinates under a rotation by \( 2\pi \), which encodes the periodicity of sine and cosine, and their behaviour under reflections with respect to the coordinate axes, which produces the sign changes and the cofunction swaps. In this sense, reduction formulas are the algebraic translation of how a point moves on the unit circle under a finite group of rigid transformations.
+Além de seu uso computacional imediato, as fórmulas de redução revelam uma característica estrutural das funções trigonométricas que vale a pena enunciar explicitamente. Toda identidade deduzida nesta página é consequência de duas simetrias elementares do círculo trigonométrico: a invariância das coordenadas sob uma rotação de \( 2\pi \), que codifica a periodicidade do seno e do cosseno, e seu comportamento sob reflexões em relação aos eixos coordenados, que produz as mudanças de sinal e as trocas por cofunção. Nesse sentido, as fórmulas de redução são a tradução algébrica de como um ponto se move no círculo trigonométrico sob um grupo finito de transformações rígidas.
 
-This perspective has concrete consequences in several directions. In the solution of trigonometric equations, reduction formulas are what allows one to reduce any equation involving \( \sin\theta \), \( \cos\theta \), \( \tan\theta \) or \( \cot\theta \) to a problem on an acute reference angle, and then to recover the full set of solutions by exploiting periodicity. In integral calculus, they are routinely used to simplify integrands of the form \( \sin(k\pi\pm x) \) or \( \cos(k\pi\pm x) \) before applying standard integration techniques. In the study of Fourier series, the same sign rules underlie the classification of a function as even, odd, or neither, and determine which coefficients of the series vanish. From a more advanced standpoint, the reduction formulas anticipate the general addition formulas:
+Essa perspectiva tem consequências concretas em várias direções. Na resolução de equações trigonométricas, as fórmulas de redução são o que permite reduzir qualquer equação envolvendo \( \sin\theta \), \( \cos\theta \), \( \tan\theta \) ou \( \cot\theta \) a um problema sobre um ângulo de referência agudo, e então recuperar o conjunto completo de soluções explorando a periodicidade. No cálculo integral, elas são rotineiramente usadas para simplificar integrandos da forma \( \sin(k\pi\pm x) \) ou \( \cos(k\pi\pm x) \) antes de aplicar as técnicas padrão de integração. No estudo das séries de Fourier, as mesmas regras de sinal fundamentam a classificação de uma função como par, ímpar ou nenhuma das duas, e determinam quais coeficientes da série se anulam. De um ponto de vista mais avançado, as fórmulas de redução antecipam as fórmulas gerais de adição:
 
 \[
 \begin{align}
@@ -199,4 +199,4 @@ This perspective has concrete consequences in several directions. In the solutio
 \end{align}
 \]
 
-from which each identity on this page can be recovered by choosing \( \beta \) equal to \( \pi/2 \), \( \pi \), \( 3\pi/2 \) or \( 2\pi \). What appears here as a catalogue of individual cases is therefore a finite specialization of a single continuous structure, and this is the viewpoint that analytic trigonometry adopts systematically.
+a partir das quais cada identidade desta página pode ser recuperada escolhendo \( \beta \) igual a \( \pi/2 \), \( \pi \), \( 3\pi/2 \) ou \( 2\pi \). O que aparece aqui como um catálogo de casos individuais é, portanto, uma especialização finita de uma única estrutura contínua, e este é o ponto de vista que a trigonometria analítica adota sistematicamente.

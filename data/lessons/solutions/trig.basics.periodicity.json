@@ -1,15 +1,15 @@
 {
   "concept": "trig.basics.periodicity",
-  "setup": "The graph of $y = \\sin([[b]]x)$ is one period of a repeating wave, and you are asked for its period in degrees.",
+  "setup": "O gráfico de $y = \\sin([[b]]x)$ é um período de uma onda que se repete, e você deve determinar o seu período em graus.",
   "steps": [
     {
       "fact": "b",
-      "say": "A coefficient inside the angle compresses the graph horizontally. One full cycle happens when the argument $[[b]]x$ advances by a full turn, so the input advances by a full turn divided by [[b]]."
+      "say": "Um coeficiente dentro do ângulo comprime o gráfico horizontalmente. Um ciclo completo acontece quando o argumento $[[b]]x$ avança uma volta completa, então a entrada avança uma volta completa dividida por [[b]]."
     },
     {
       "fact": "answer",
-      "say": "Dividing 360 degrees by [[b]] gives [[answer]] degrees, and that is the smallest positive angle after which the values repeat."
+      "say": "Dividir 360 graus por [[b]] dá [[answer]] graus, e esse é o menor ângulo positivo após o qual os valores se repetem."
     }
   ],
-  "answer": "So the period is [[answer]] degrees."
+  "answer": "Portanto, o período é [[answer]] graus."
 }

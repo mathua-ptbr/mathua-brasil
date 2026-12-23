@@ -1,26 +1,26 @@
-# Area of a spherical polygon
+# Área de um polígono esférico
 
-On a sphere of unit radius the area of a spherical polygon equals its angle excess, the amount by which its angle sum exceeds the plane value.
+Em uma esfera de raio unitário, a área de um polígono esférico é igual ao seu excesso angular, a quantidade pela qual a soma de seus ângulos excede o valor plano.
 
-## Excess of a polygon
+## Excesso de um polígono
 
-For a polygon with \(n\) sides the plane angle sum is \((n-2)180\) degrees; the excess is the
-difference. A quadrilateral on the unit sphere with angles 100, 110, 120 and 130 degrees has sum
-460, against a plane sum of 360, so its excess is 100 degrees. In radians that is
-\(100\pi/180 \approx 1.745\). The area is 1.745 square units.
+Para um polígono com \(n\) lados, a soma dos ângulos no plano é \((n-2)180\) graus; o excesso é a
+diferença. Um quadrilátero na esfera unitária com ângulos de 100, 110, 120 e 130 graus tem soma
+460, contra uma soma plana de 360, então seu excesso é 100 graus. Em radianos, isso é
+\(100\pi/180 \approx 1,745\). A área é 1,745 unidades quadradas.
 
-## Equal-angle polygons
+## Polígonos de ângulos iguais
 
-When every angle is equal the excess is easy to read. A regular pentagon with each angle 120
-degrees has sum 600 against a plane sum of 540, so the excess is 60 degrees, which is about 1.047
-radians. A regular hexagon would need each angle above 120 degrees to enclose any area, since 120
-is the plane value.
+Quando todos os ângulos são iguais, o excesso é fácil de ler. Um pentágono regular com cada ângulo de 120
+graus tem soma 600 contra uma soma plana de 540, então o excesso é 60 graus, o que é aproximadamente 1,047
+radianos. Um hexágono regular precisaria de cada ângulo acima de 120 graus para delimitar alguma área, já que 120
+é o valor plano.
 
-## From excess to area
+## Do excesso à área
 
-On a sphere of radius \(R\) the area is \(R^{2}\) times the excess in radians. The quadrilateral
-above, on a sphere of radius 2, has area \(4(1.745) \approx 6.981\). A lune with angle 60 degrees
-has excess 120 degrees, because both of its angles count. Its area on the unit sphere is
-\(4\pi(60/360) \approx 2.094\).
+Em uma esfera de raio \(R\), a área é \(R^{2}\) vezes o excesso em radianos. O quadrilátero
+acima, em uma esfera de raio 2, tem área \(4(1,745) \approx 6,981\). Uma lua com ângulo de 60 graus
+tem excesso de 120 graus, porque ambos os seus ângulos contam. Sua área na esfera unitária é
+\(4\pi(60/360) \approx 2,094\).
 
-Measure the excess in radians before multiplying by the square of the radius.
+Meça o excesso em radianos antes de multiplicar pelo quadrado do raio.

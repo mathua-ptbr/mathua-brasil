@@ -1,29 +1,29 @@
 [
   {
-    "label": "A product that is a number",
-    "section": "Multiplying two vectors to get a number",
+    "label": "Um produto que é um número",
+    "section": "Multiplicar dois vetores para obter um número",
     "subgoals": [
-      "Multiply the matching components",
-      "Add the two products",
-      "Keep the result a single number"
+      "Multiplique as componentes correspondentes",
+      "Some os dois produtos",
+      "Mantenha o resultado como um único número"
     ]
   },
   {
-    "label": "What the sign reports",
-    "section": "What the sign says",
+    "label": "O que o sinal indica",
+    "section": "O que o sinal diz",
     "subgoals": [
-      "Read a positive product as broadly aligned",
-      "Read a negative product as broadly opposed",
-      "Recognise a zero product as a right angle"
+      "Leia um produto positivo como amplamente alinhado",
+      "Leia um produto negativo como amplamente oposto",
+      "Reconheça um produto nulo como um ângulo reto"
     ]
   },
   {
-    "label": "The angle it measures",
-    "section": "The angle behind the number",
+    "label": "O ângulo que ele mede",
+    "section": "O ângulo por trás do número",
     "subgoals": [
-      "Write the dot product with the magnitudes and the angle",
-      "Solve it for the cosine",
-      "See the right angle case fall out of it"
+      "Escreva o produto escalar com os módulos e o ângulo",
+      "Resolva-o para o cosseno",
+      "Veja o caso do ângulo reto surgir dele"
     ]
   }
 ]

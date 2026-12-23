@@ -1,15 +1,15 @@
-# Hyperbolic Identities
+# Identidades hiperbólicas
 
-**Hyperbolic identity:** an identity among the hyperbolic functions, mirroring a trigonometric identity with occasional sign changes that come from the minus sign in the defining difference.
+**Identidade hiperbólica:** uma identidade entre as funções hiperbólicas, espelhando uma identidade trigonométrica com eventuais mudanças de sinal que vêm do sinal de menos na diferença que as define.
 
-## The basic identity
+## A identidade fundamental
 
-The hyperbolic cosine squared minus the hyperbolic sine squared equals one, for every real input. The identity follows directly from the definitions in terms of exponentials, because the product of the two exponential terms cancels in the difference and leaves one. This is the hyperbolic analogue of the Pythagorean identity, and every other hyperbolic identity is derived from it by division, exactly as the trigonometric variants are.
+O cosseno hiperbólico ao quadrado menos o seno hiperbólico ao quadrado é igual a um, para todo valor real de entrada. A identidade decorre diretamente das definições em termos de exponenciais, porque o produto dos dois termos exponenciais se cancela na diferença e deixa um. Este é o análogo hiperbólico da identidade fundamental, e todas as outras identidades hiperbólicas são obtidas a partir dela por divisão, exatamente como as variantes trigonométricas.
 
-## The divided forms
+## As formas divididas
 
-Dividing the basic identity by the hyperbolic cosine squared gives one minus the hyperbolic tangent squared equals the hyperbolic secant squared, with the minus sign where the trigonometric version has a plus. Dividing by the hyperbolic sine squared gives the hyperbolic cotangent squared minus one equals the hyperbolic cosecant squared. The sign difference is the single systematic change between the two families, and it comes from the subtraction in the defining identity.
+Dividindo a identidade fundamental pelo cosseno hiperbólico ao quadrado, obtém-se um menos a tangente hiperbólica ao quadrado igual à secante hiperbólica ao quadrado, com o sinal de menos onde a versão trigonométrica tem um mais. Dividindo pelo seno hiperbólico ao quadrado, obtém-se a cotangente hiperbólica ao quadrado menos um igual à cossecante hiperbólica ao quadrado. A diferença de sinal é a única mudança sistemática entre as duas famílias, e ela vem da subtração na identidade que as define.
 
-## Addition formulas
+## Fórmulas de adição
 
-The hyperbolic sine of a sum is the sine of the first times the cosine of the second plus the cosine of the first times the sine of the second, matching the trigonometric addition formula exactly. The hyperbolic cosine of a sum is the cosine of the first times the cosine of the second plus the sine of the first times the sine of the second, with a plus where the trigonometric version has a minus. These two formulas generate the double-angle and multiple-angle identities for the hyperbolic functions.
+O seno hiperbólico de uma soma é o seno do primeiro vezes o cosseno do segundo mais o cosseno do primeiro vezes o seno do segundo, coincidindo exatamente com a fórmula de adição trigonométrica. O cosseno hiperbólico de uma soma é o cosseno do primeiro vezes o cosseno do segundo mais o seno do primeiro vezes o seno do segundo, com um mais onde a versão trigonométrica tem um menos. Essas duas fórmulas geram as identidades do arco duplo e do arco múltiplo para as funções hiperbólicas.

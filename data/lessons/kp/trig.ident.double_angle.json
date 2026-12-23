@@ -1,29 +1,29 @@
 [
   {
-    "label": "One angle, written twice",
-    "section": "Two angles that are the same",
+    "label": "Um ângulo, escrito duas vezes",
+    "section": "Dois ângulos que são o mesmo",
     "subgoals": [
-      "Read 2 theta as twice a known angle",
-      "Say that no new angle is introduced",
-      "Take a single-angle ratio as the input"
+      "Ler 2 teta como o dobro de um ângulo conhecido",
+      "Dizer que nenhum ângulo novo é introduzido",
+      "Tomar uma razão de ângulo simples como entrada"
     ]
   },
   {
-    "label": "The two formulas",
-    "section": "Sine and cosine of twice an angle",
+    "label": "As duas fórmulas",
+    "section": "Seno e cosseno do dobro de um ângulo",
     "subgoals": [
-      "State sin 2 theta as 2 sin theta cos theta",
-      "State cos 2 theta as cos squared minus sin squared",
-      "Supply the missing side from the Pythagorean theorem"
+      "Enunciar sen 2 teta como 2 sen teta cos teta",
+      "Enunciar cos 2 teta como cosseno ao quadrado menos seno ao quadrado",
+      "Fornecer o lado que falta a partir do teorema de Pitágoras"
     ]
   },
   {
-    "label": "Signs after doubling",
-    "section": "Signs after doubling",
+    "label": "Sinais após dobrar",
+    "section": "Sinais após dobrar",
     "subgoals": [
-      "Recognise that doubling can pass 90 degrees",
-      "Let cos 2 theta take a negative value",
-      "Trust the formula over the triangle's acute angle"
+      "Reconhecer que dobrar pode ultrapassar 90 graus",
+      "Permitir que cos 2 teta assuma um valor negativo",
+      "Confiar na fórmula em vez do ângulo agudo do triângulo"
     ]
   }
 ]

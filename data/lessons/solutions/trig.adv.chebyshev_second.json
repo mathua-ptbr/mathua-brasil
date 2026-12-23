@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.chebyshev_second",
-  "setup": "This instance for Chebyshev polynomials of the second kind publishes [[n]], [[x]].",
+  "setup": "Esta instância para os polinômios de Chebyshev do segundo tipo publica [[n]], [[x]].",
   "steps": [
     {
       "fact": "n",
-      "say": "Read [[n]] from the generated instance."
+      "say": "Leia [[n]] da instância gerada."
     },
     {
       "fact": "x",
-      "say": "Read [[x]] from the generated instance."
+      "say": "Leia [[x]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Chebyshev polynomials of the second kind. The requested value is [[answer]]."
+      "say": "Aplique a relação para os polinômios de Chebyshev do segundo tipo. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

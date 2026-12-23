@@ -1,25 +1,25 @@
-# Equations with absolute values of trigonometric functions
+# Equações com valores absolutos de funções trigonométricas
 
-An absolute value in a trigonometric equation removes the sign of the ratio, so the equation splits into the ratio equal to a positive value and to its negative.
+Um valor absoluto em uma equação trigonométrica remove o sinal da razão, então a equação se divide na razão igual a um valor positivo e ao seu negativo.
 
-## Both signs of the inside
+## Ambos os sinais do interior
 
-The split into two equations is the whole method. For \(|\sin x| = 1/2\) there are two equations
-to solve. One is \(\sin x = 1/2\), giving 30 and 150 degrees; the other is \(\sin x = -1/2\),
-giving 210 and 330 degrees. That is four solutions in a single turn.
+A divisão em duas equações é todo o método. Para \(|\sin x| = 1/2\) há duas equações
+a resolver. Uma é \(\sin x = 1/2\), que dá 30 e 150 graus; a outra é \(\sin x = -1/2\),
+que dá 210 e 330 graus. São quatro soluções em uma única volta.
 
-## A full turn of solutions
+## Uma volta completa de soluções
 
-Sine and cosine each reach a value twice per turn. The absolute value doubles that count to four.
-For \(|\cos x| = \sqrt{3}/2\) the angles are 30, 150, 210 and 330 degrees. The extreme cases
-collapse: \(|\sin x| = 1\) gives only 90 and 270 degrees, while \(|\cos x| = 1\) gives only 0 and
-180 degrees, because a peak is touched once per half turn.
+Seno e cosseno atingem cada um um valor duas vezes por volta. O valor absoluto dobra essa contagem para quatro.
+Para \(|\cos x| = \sqrt{3}/2\) os ângulos são 30, 150, 210 e 330 graus. Os casos extremos
+colapsam: \(|\sin x| = 1\) dá apenas 90 e 270 graus, enquanto \(|\cos x| = 1\) dá apenas 0 e
+180 graus, porque um pico é tocado uma vez por meia volta.
 
-## The tangent case
+## O caso da tangente
 
-Tangent is different, since it runs through every real value once per half turn. The equation
-\(|\tan x| = 1\) splits into \(\tan x = 1\) at 45 and 225 degrees and \(\tan x = -1\) at 135 and
-315 degrees, still four angles in a turn. A value above the range of the ratio gives nothing:
-\(|\sin x| = 2\) has no solution, because no angle has a sine of magnitude 2.
+A tangente é diferente, pois percorre todos os valores reais uma vez por meia volta. A equação
+\(|\tan x| = 1\) se divide em \(\tan x = 1\) em 45 e 225 graus e \(\tan x = -1\) em 135 e
+315 graus, ainda quatro ângulos em uma volta. Um valor acima do intervalo da razão não dá nada:
+\(|\sin x| = 2\) não tem solução, porque nenhum ângulo tem seno de módulo 2.
 
-Check the range of the ratio before splitting.
+Verifique o intervalo da razão antes de dividir.

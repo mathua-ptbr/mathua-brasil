@@ -1,29 +1,29 @@
 [
   {
-    "label": "The shadow reading",
-    "section": "The shadow reading",
+    "label": "A leitura da sombra",
+    "section": "A leitura da sombra",
     "subgoals": [
-      "Take the dot product",
-      "Divide by the length of the target",
-      "Read the sign from the angle"
+      "Calcular o produto escalar",
+      "Dividir pelo módulo do vetor alvo",
+      "Ler o sinal a partir do ângulo"
     ]
   },
   {
-    "label": "Computing it",
-    "section": "Computing it",
+    "label": "Calculando",
+    "section": "Como calculá-la",
     "subgoals": [
-      "Form the dot product",
-      "Take the length of the target",
-      "Divide and reduce"
+      "Formar o produto escalar",
+      "Calcular o módulo do vetor alvo",
+      "Dividir e simplificar"
     ]
   },
   {
-    "label": "Projection vector and uses",
-    "section": "Projection vector and uses",
+    "label": "Vetor projeção e aplicações",
+    "section": "Vetor projeção e aplicações",
     "subgoals": [
-      "Multiply by the unit vector",
-      "Subtract for the perpendicular part",
-      "Read work as a scalar projection"
+      "Multiplicar pelo vetor unitário",
+      "Subtrair para obter a parte perpendicular",
+      "Ler o trabalho como uma projeção escalar"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adding two close frequencies",
-    "section": "Adding two close frequencies",
+    "label": "Somando duas frequências próximas",
+    "section": "Somando duas frequências próximas",
     "subgoals": [
-      "Add the two waves with the sum identity",
-      "Separate the slow factor from the fast one",
-      "Read the amplitude of the sum"
+      "Somar as duas ondas com a identidade da soma",
+      "Separar o fator lento do fator rápido",
+      "Ler a amplitude da soma"
     ]
   },
   {
-    "label": "The beat frequency",
-    "section": "The beat frequency",
+    "label": "A frequência de batimento",
+    "section": "A frequência do batimento",
     "subgoals": [
-      "Take the difference of the two frequencies",
-      "Peak the absolute value twice per cycle",
-      "Count the beats in one second"
+      "Calcular a diferença entre as duas frequências",
+      "O valor absoluto atinge o pico duas vezes por ciclo",
+      "Contar os batimentos em um segundo"
     ]
   },
   {
-    "label": "Counting beats over time",
-    "section": "Counting beats over time",
+    "label": "Contando batimentos ao longo do tempo",
+    "section": "Contando batimentos ao longo do tempo",
     "subgoals": [
-      "Multiply the rate by the time span",
-      "Check a second pair of frequencies",
-      "Note the limit at zero difference"
+      "Multiplicar a taxa pelo intervalo de tempo",
+      "Verificar um segundo par de frequências",
+      "Observar o limite quando a diferença é zero"
     ]
   }
 ]

@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.weierstrass",
-  "setup": "This instance for Tangent half-angle substitution publishes [[t]], [[den]].",
+  "setup": "Esta instância para a substituição da tangente do meio ângulo publica [[t]], [[den]].",
   "steps": [
     {
       "fact": "t",
-      "say": "Read [[t]] from the generated instance."
+      "say": "Leia [[t]] da instância gerada."
     },
     {
       "fact": "den",
-      "say": "Read [[den]] from the generated instance."
+      "say": "Leia [[den]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Tangent half-angle substitution. The requested value is [[answer]]."
+      "say": "Aplique a relação para a substituição da tangente do meio ângulo. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

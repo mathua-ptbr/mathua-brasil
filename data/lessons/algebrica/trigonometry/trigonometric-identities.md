@@ -1,34 +1,34 @@
-# Trigonometric Identities
+# Identidades trigonométricas
 
-![Unit circle with labeled angles](svg/unit-circle-labeled.svg)
+![Círculo trigonométrico com ângulos marcados](svg/unit-circle-labeled.svg)
 
-## Introduction
+## Introdução
 
-A trigonometric identity is an equation involving trigonometric functions that holds for every admissible value of the variables. Unlike a trigonometric equation, which is solved for a specific set of angles, an identity is an equality valid throughout the common domain of the functions it relates. The study of these identities organises the algebraic relationships that tie sine and cosine, tangent and cotangent together, and provides the tools needed to manipulate trigonometric expressions into equivalent forms that are easier to evaluate, differentiate, integrate, or interpret geometrically.
+Uma identidade trigonométrica é uma equação envolvendo funções trigonométricas que vale para todo valor admissível das variáveis. Diferentemente de uma equação trigonométrica, que é resolvida para um conjunto específico de ângulos, uma identidade é uma igualdade válida em todo o domínio comum das funções que ela relaciona. O estudo dessas identidades organiza as relações algébricas que ligam o seno e o cosseno, a tangente e a cotangente, e fornece as ferramentas necessárias para manipular expressões trigonométricas em formas equivalentes mais fáceis de calcular, derivar, integrar ou interpretar geometricamente.
 
-The identities presented below are grouped into families according to the type of transformation they perform. Some express a function of a modified angle in terms of the original angle, others convert products into sums or sums into products, and others still reduce a general angle to a parametric variable. Each group plays a distinct role in the resolution of trigonometric equations, in the simplification of expressions, and in the broader apparatus of calculus.
+As identidades apresentadas a seguir estão agrupadas em famílias de acordo com o tipo de transformação que realizam. Algumas expressam uma função de um ângulo modificado em termos do ângulo original, outras convertem produtos em somas ou somas em produtos, e outras ainda reduzem um ângulo geral a uma variável paramétrica. Cada grupo desempenha um papel distinto na resolução de equações trigonométricas, na simplificação de expressões e no aparato mais amplo do cálculo.
 
-## Fundamental identities
+## Identidades fundamentais
 
-Before examining the transformations that relate trigonometric functions of different angles, it is useful to recall the elementary identities that connect the six trigonometric functions at a single angle. These identities descend directly from the definitions on the unit circle and from the Pythagorean theorem, and they form the algebraic foundation on which every subsequent identity is built. The Pythagorean identity expresses the constraint that the coordinates of any point on the unit circle satisfy the equation of the circle itself:
+Antes de examinar as transformações que relacionam funções trigonométricas de ângulos diferentes, é útil recordar as identidades elementares que conectam as seis funções trigonométricas em um único ângulo. Essas identidades decorrem diretamente das definições no círculo trigonométrico e do teorema de Pitágoras, e formam a base algébrica sobre a qual toda identidade subsequente é construída. A identidade fundamental expressa a restrição de que as coordenadas de qualquer ponto do círculo trigonométrico satisfazem a equação do próprio círculo:
 
 \[
 \sin^2(\theta) + \cos^2(\theta) = 1
 \]
 
-Dividing both sides of this identity by \(\cos^2(\theta)\), provided \(\cos(\theta) \neq 0\), yields the corresponding identity involving the tangent and the secant:
+Dividindo ambos os lados dessa identidade por \(\cos^2(\theta)\), desde que \(\cos(\theta) \neq 0\), obtém-se a identidade correspondente envolvendo a tangente e a secante:
 
 \[
 1 + \tan^2(\theta) = \sec^2(\theta)
 \]
 
-An analogous division by \(\sin^2(\theta)\), under the assumption \(\sin(\theta) \neq 0\), produces the identity involving the cotangent and the cosecant:
+Uma divisão análoga por \(\sin^2(\theta)\), sob a hipótese \(\sin(\theta) \neq 0\), produz a identidade envolvendo a cotangente e a cossecante:
 
 \[
 1 + \cot^2(\theta) = \csc^2(\theta)
 \]
 
-The quotient identities relate tangent and cotangent to the ratio of sine and cosine. They follow directly from the definitions of the four functions on the unit circle:
+As identidades de quociente relacionam a tangente e a cotangente à razão entre seno e cosseno. Elas decorrem diretamente das definições das quatro funções no círculo trigonométrico:
 
 \[
 \begin{align}
@@ -37,23 +37,23 @@ The quotient identities relate tangent and cotangent to the ratio of sine and co
 \end{align}
 \]
 
-> The first identity is valid for \(\cos(\theta) \neq 0\), the second for \(\sin(\theta) \neq 0\). Together, the Pythagorean and quotient identities are sufficient to re-express any trigonometric expression in terms of sine and cosine alone, a reduction that is often the first step in the simplification of more elaborate formulas.
+> A primeira identidade é válida para \(\cos(\theta) \neq 0\), a segunda para \(\sin(\theta) \neq 0\). Juntas, as identidades fundamentais e de quociente são suficientes para reexpressar qualquer expressão trigonométrica apenas em termos de seno e cosseno, uma redução que costuma ser o primeiro passo na simplificação de fórmulas mais elaboradas.
 
-## Reference angles and reflections
+## Ângulos de referência e reflexões
 
-The method of reference angles, sometimes called the method of reflections, is a family of identities that allow one to express a trigonometric function of a non-acute angle in terms of the corresponding acute angle in the first quadrant of the Cartesian plane. Any trigonometric function, whether sine, cosine, tangent, or cotangent, with an argument of the form:
+O método dos ângulos de referência, às vezes chamado de método das reflexões, é uma família de identidades que permite expressar uma função trigonométrica de um ângulo não agudo em termos do ângulo agudo correspondente no primeiro quadrante do plano cartesiano. Qualquer função trigonométrica, seja seno, cosseno, tangente ou cotangente, com argumento da forma:
 
 \[
 \frac{\pi}{2} \pm \alpha,\\, \quad \pi \pm \alpha,\\, \quad \frac{3\pi}{2} \pm \alpha,\\, \quad 2\pi - \alpha
 \]
 
-can be rewritten as a function of the acute angle \(\alpha\), with an appropriate adjustment of the sign determined by the quadrant in which the angle lies. Consider the angle:
+pode ser reescrita como função do ângulo agudo \(\alpha\), com o ajuste apropriado do sinal determinado pelo quadrante em que o ângulo se encontra. Considere o ângulo:
 
 \[
 \frac{\pi}{2} + \alpha
 \]
 
-In Cartesian coordinates, this angle lies in the second quadrant. A direct geometric analysis of the corresponding point on the unit circle yields the following two identities:
+Em coordenadas cartesianas, esse ângulo está no segundo quadrante. Uma análise geométrica direta do ponto correspondente no círculo trigonométrico fornece as duas identidades a seguir:
 
 \[
 \begin{align}
@@ -62,12 +62,12 @@ In Cartesian coordinates, this angle lies in the second quadrant. A direct geome
 \end{align}
 \]
 
-The vertical segment associated with the sine of \(\alpha\) in the first quadrant has the same length as the horizontal segment associated with the cosine of \(\frac{\pi}{2} + \alpha\) in the second quadrant, while the sign of the cosine becomes negative because the second quadrant lies to the left of the vertical axis. The same procedure applied to every angle of the form listed above produces a full catalogue of reduction formulas, discussed in detail in the page on reduction formulas and reference angles.
+O segmento vertical associado ao seno de \(\alpha\) no primeiro quadrante tem o mesmo comprimento que o segmento horizontal associado ao cosseno de \(\frac{\pi}{2} + \alpha\) no segundo quadrante, enquanto o sinal do cosseno se torna negativo porque o segundo quadrante está à esquerda do eixo vertical. O mesmo procedimento aplicado a cada ângulo da forma listada acima produz um catálogo completo de fórmulas de redução, discutidas em detalhe na página sobre fórmulas de redução e ângulos de referência.
 
 
-## Sum and difference
+## Soma e diferença
 
-The sum and difference formulas express a trigonometric function of the sum or difference of two angles as a combination of the trigonometric functions of the individual angles. For sine and cosine the following identities hold:
+As fórmulas de soma e diferença expressam uma função trigonométrica da soma ou da diferença de dois ângulos como uma combinação das funções trigonométricas dos ângulos individuais. Para o seno e o cosseno valem as seguintes identidades:
 
 \[
 \begin{align}
@@ -78,7 +78,7 @@ The sum and difference formulas express a trigonometric function of the sum or d
 \end{align}
 \]
 
-The analogous identities for tangent and cotangent follow by taking the ratio of the corresponding sine and cosine formulas, provided the denominators do not vanish:
+As identidades análogas para a tangente e a cotangente decorrem da razão entre as fórmulas correspondentes de seno e cosseno, desde que os denominadores não se anulem:
 
 \[
 \begin{align}
@@ -89,11 +89,11 @@ The analogous identities for tangent and cotangent follow by taking the ratio of
 \end{align}
 \]
 
-> These identities form the backbone of the entire body of trigonometric identities. The double-angle, half-angle, and prosthaphaeresis formulas are all derived from them through appropriate substitutions or algebraic manipulations.
+> Essas identidades formam a espinha dorsal de todo o conjunto das identidades trigonométricas. As fórmulas do arco duplo, do arco metade e as fórmulas de prostaférese são todas derivadas delas por meio de substituições apropriadas ou manipulações algébricas.
 
-## Double-angle
+## Arco duplo
 
-The double-angle formulas express the trigonometric functions of an angle \(2\theta\) in terms of the trigonometric functions of \(\theta\). For sine and cosine the following identities hold:
+As fórmulas do arco duplo expressam as funções trigonométricas de um ângulo \(2\theta\) em termos das funções trigonométricas de \(\theta\). Para o seno e o cosseno valem as seguintes identidades:
 
 \[
 \begin{align}
@@ -102,7 +102,7 @@ The double-angle formulas express the trigonometric functions of an angle \(2\th
 \end{align}
 \]
 
-The cosine double-angle formula admits two equivalent forms obtained by applying the Pythagorean identity \(\sin^2\theta + \cos^2\theta = 1\):
+A fórmula do arco duplo para o cosseno admite duas formas equivalentes obtidas aplicando a identidade fundamental \(\sin^2\theta + \cos^2\theta = 1\):
 
 \[
 \begin{align}
@@ -111,7 +111,7 @@ The cosine double-angle formula admits two equivalent forms obtained by applying
 \end{align}
 \]
 
-The corresponding identities for tangent and cotangent are:
+As identidades correspondentes para a tangente e a cotangente são:
 
 \[
 \begin{align}
@@ -121,59 +121,59 @@ The corresponding identities for tangent and cotangent are:
 \]
 
 
-The derivation of the sine double-angle formula proceeds from the sum identity for the sine:
+A dedução da fórmula do arco duplo para o seno parte da identidade de soma para o seno:
 
 \[
 \sin(a + b) = \sin(a)\cos(b) + \cos(a)\sin(b)
 \]
 
-Setting \(a = b = \theta\), the left-hand side becomes \(\sin(2\theta)\) and the right-hand side reduces to two identical terms:
+Fazendo \(a = b = \theta\), o lado esquerdo se torna \(\sin(2\theta)\) e o lado direito se reduz a dois termos idênticos:
 
 \[
 \sin(2\theta) = \sin(\theta)\cos(\theta) + \cos(\theta)\sin(\theta)
 \]
 
-Combining the two identical terms on the right gives the final result:
+Combinando os dois termos idênticos do lado direito, obtém-se o resultado final:
 
 \[
 \sin(2\theta) = 2\sin(\theta)\cos(\theta)
 \]
 
-The same reasoning applied to the sum identity for the cosine, with \(a = b = \theta\), yields the double-angle formula for the cosine.
+O mesmo raciocínio aplicado à identidade de soma para o cosseno, com \(a = b = \theta\), fornece a fórmula do arco duplo para o cosseno.
 
-## Example
+## Exemplo
 
-Consider the integral:
+Considere a integral:
 
 \[
 \int \frac{1 - \cos(2\theta)}{2}\\,d\theta
 \]
 
-The integrand contains a cosine of a doubled angle, which makes a direct computation awkward. The double-angle identity \(\cos(2\theta) = 1 - 2\sin^2(\theta)\) allows the numerator to be rewritten as:
+O integrando contém um cosseno de um ângulo duplicado, o que torna o cálculo direto complicado. A identidade do arco duplo \(\cos(2\theta) = 1 - 2\sin^2(\theta)\) permite reescrever o numerador como:
 
 \[
 1 - \cos(2\theta) = 1 - \left(1 - 2\sin^2(\theta)\right) = 2\sin^2(\theta)
 \]
 
-Substituting this result in the original expression transforms the integrand into a single power of the sine:
+Substituindo esse resultado na expressão original, o integrando se transforma em uma única potência do seno:
 
 \[
 \int \frac{2\sin^2(\theta)}{2}\\,d\theta = \int \sin^2(\theta)\\,d\theta
 \]
 
-The identity has reduced the problem to the integration of \(\sin^2(\theta)\), which is a standard form. The same double-angle identity can now be applied in the opposite direction to linearise the square, writing:
+A identidade reduziu o problema à integração de \(\sin^2(\theta)\), que é uma forma padrão. A mesma identidade do arco duplo pode agora ser aplicada no sentido oposto para linearizar o quadrado, escrevendo:
 
 \[\sin^2(\theta) = \frac{1 - \cos(2\theta)}{2}\]
 
-The integral becomes elementary:
+A integral se torna elementar:
 
 \[\int \sin^2(\theta)\\,d\theta = \frac{\theta}{2} - \frac{\sin(2\theta)}{4} + c\]
 
-> The integral, which at first sight required a non-trivial technique, has been reduced to a sum of elementary antiderivatives through a single trigonometric identity.
+> A integral, que à primeira vista exigia uma técnica não trivial, foi reduzida a uma soma de primitivas elementares por meio de uma única identidade trigonométrica.
 
-## Half-angle formulas
+## Fórmulas do arco metade
 
-The half-angle formulas express the trigonometric functions of \(\frac{\theta}{2}\) in terms of the trigonometric functions of \(\theta\). For sine and cosine the following identities hold:
+As fórmulas do arco metade expressam as funções trigonométricas de \(\frac{\theta}{2}\) em termos das funções trigonométricas de \(\theta\). Para o seno e o cosseno valem as seguintes identidades:
 
 \[
 \begin{align}
@@ -182,9 +182,9 @@ The half-angle formulas express the trigonometric functions of \(\frac{\theta}{2
 \end{align}
 \]
 
-The sign on the right-hand side is determined by the quadrant in which the half-angle \(\frac{\theta}{2}\) lies, and must be selected according to the geometric position of the angle on the unit circle.
+O sinal do lado direito é determinado pelo quadrante em que se encontra o arco metade \(\frac{\theta}{2}\), e deve ser escolhido de acordo com a posição geométrica do ângulo no círculo trigonométrico.
 
-The half-angle formulas for tangent and cotangent can be written either in radical form or in rational form. The rational form is generally preferred because it avoids the ambiguity of the sign:
+As fórmulas do arco metade para a tangente e a cotangente podem ser escritas tanto na forma com radicais quanto na forma racional. A forma racional é geralmente preferida porque evita a ambiguidade do sinal:
 
 \[
 \begin{align}
@@ -193,17 +193,17 @@ The half-angle formulas for tangent and cotangent can be written either in radic
 \end{align}
 \]
 
-> The derivation of the half-angle formulas follows from the two alternative forms of the cosine double-angle identity. Writing \(\cos(\theta) = 1 - 2\sin^2(\theta/2)\) and solving for \(\sin(\theta/2)\) yields the half-angle formula for the sine; the analogous manipulation on \(\cos(\theta) = 2\cos^2(\theta/2) - 1\) produces the half-angle formula for the cosine.
+> A dedução das fórmulas do arco metade parte das duas formas alternativas da identidade do arco duplo para o cosseno. Escrevendo \(\cos(\theta) = 1 - 2\sin^2(\theta/2)\) e resolvendo para \(\sin(\theta/2)\), obtém-se a fórmula do arco metade para o seno; a manipulação análoga em \(\cos(\theta) = 2\cos^2(\theta/2) - 1\) produz a fórmula do arco metade para o cosseno.
 
-## Parametric formulas
+## Fórmulas paramétricas
 
-The parametric formulas express the trigonometric functions of an angle \(\theta\) in terms of the single auxiliary variable:
+As fórmulas paramétricas expressam as funções trigonométricas de um ângulo \(\theta\) em termos da única variável auxiliar:
 
 \[
 t = \tan\left(\frac{\theta}{2}\right)
 \]
 
-Using this substitution, sine and cosine take the rational form:
+Usando essa substituição, o seno e o cosseno assumem a forma racional:
 
 \[
 \begin{align}
@@ -212,7 +212,7 @@ Using this substitution, sine and cosine take the rational form:
 \end{align}
 \]
 
-The corresponding expressions for tangent and cotangent are:
+As expressões correspondentes para a tangente e a cotangente são:
 
 \[
 \begin{align}
@@ -221,11 +221,11 @@ The corresponding expressions for tangent and cotangent are:
 \end{align}
 \]
 
-The substitution is valid whenever \(\theta \neq \pi + 2k\pi\) with \(k \in \mathbb{Z}\), since at those values the tangent of the half-angle is undefined. The practical importance of the parametric formulas lies in their ability to reduce a trigonometric expression to a rational function of a single algebraic variable, a property widely exploited in the integration of rational functions of sine and cosine through the Weierstrass substitution.
+A substituição é válida sempre que \(\theta \neq \pi + 2k\pi\) com \(k \in \mathbb{Z}\), pois nesses valores a tangente do arco metade não está definida. A importância prática das fórmulas paramétricas está na capacidade de reduzir uma expressão trigonométrica a uma função racional de uma única variável algébrica, propriedade amplamente explorada na integração de funções racionais de seno e cosseno por meio da substituição de Weierstrass.
 
-## Werner's formulas
+## Fórmulas de Werner
 
-Werner's formulas transform the product of two trigonometric functions into a sum or difference of trigonometric functions. The three identities are:
+As fórmulas de Werner transformam o produto de duas funções trigonométricas em uma soma ou diferença de funções trigonométricas. As três identidades são:
 
 \[
 \begin{align}
@@ -235,11 +235,11 @@ Werner's formulas transform the product of two trigonometric functions into a su
 \end{align}
 \]
 
-Each identity follows by adding or subtracting the appropriate pair of sum and difference formulas. For example, adding the expansions of \(\cos(\alpha - \beta)\) and \(\cos(\alpha + \beta)\) cancels the sine terms and leaves twice the product \(\cos(\alpha)\cos(\beta)\), from which the second identity is immediate. These formulas are particularly useful in the integration of products of trigonometric functions and in the analysis of the interference of waves in physics, where the product of two sinusoidal signals is naturally decomposed into components at the sum and difference frequencies.
+Cada identidade decorre da soma ou subtração do par apropriado de fórmulas de soma e diferença. Por exemplo, somando os desenvolvimentos de \(\cos(\alpha - \beta)\) e \(\cos(\alpha + \beta)\), os termos em seno se cancelam e resta o dobro do produto \(\cos(\alpha)\cos(\beta)\), do qual a segunda identidade é imediata. Essas fórmulas são particularmente úteis na integração de produtos de funções trigonométricas e na análise da interferência de ondas em física, em que o produto de dois sinais senoidais é naturalmente decomposto em componentes nas frequências de soma e de diferença.
 
-## Prosthaphaeresis formulas
+## Fórmulas de prostaférese
 
-The prosthaphaeresis formulas perform the transformation opposite to Werner's: they rewrite a sum or difference of sines or cosines as a product of trigonometric functions. The four identities are:
+As fórmulas de prostaférese realizam a transformação oposta à de Werner: reescrevem uma soma ou diferença de senos ou cossenos como um produto de funções trigonométricas. As quatro identidades são:
 
 \[
 \begin{align}
@@ -250,10 +250,10 @@ The prosthaphaeresis formulas perform the transformation opposite to Werner's: t
 \end{align}
 \]
 
-These identities are derived from Werner's formulas by the substitution:
+Essas identidades são obtidas a partir das fórmulas de Werner pela substituição:
 
 \[
 \alpha = \frac{p+q}{2},\quad \beta = \frac{p-q}{2}
 \]
 
-so that \(p = \alpha + \beta\) and \(q = \alpha - \beta\). Replacing these values in Werner's identities and multiplying both sides by two yields the prosthaphaeresis formulas. Their name derives from the Greek words for addition and subtraction, and reflects the historical role they played in pre-logarithmic astronomy, where they were used to convert multiplications into additions and thus simplify numerical computation.
+de modo que \(p = \alpha + \beta\) e \(q = \alpha - \beta\). Substituindo esses valores nas identidades de Werner e multiplicando ambos os lados por dois, obtêm-se as fórmulas de prostaférese. Seu nome deriva das palavras gregas para adição e subtração, e reflete o papel histórico que desempenharam na astronomia anterior aos logaritmos, em que eram usadas para converter multiplicações em adições e, assim, simplificar o cálculo numérico.

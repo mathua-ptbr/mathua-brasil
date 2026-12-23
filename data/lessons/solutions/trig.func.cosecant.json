@@ -1,19 +1,19 @@
 {
   "concept": "trig.func.cosecant",
-  "setup": "A right triangle has $\\csc\\theta = [[ratio]]$ and a side opposite $\\theta$ of $[[given]]$.",
+  "setup": "Um triângulo retângulo tem $\\csc\\theta = [[ratio]]$ e um cateto oposto a $\\theta$ de $[[given]]$.",
   "steps": [
     {
       "fact": "ratio",
-      "say": "The cosecant is the reciprocal of the sine, so it is the hypotenuse divided by the opposite side. The hypotenuse is therefore the cosecant times the opposite side."
+      "say": "A cossecante é o inverso do seno, então é a hipotenusa dividida pelo cateto oposto. Portanto, a hipotenusa é a cossecante multiplicada pelo cateto oposto."
     },
     {
       "fact": "given",
-      "say": "The opposite side is $[[given]]$."
+      "say": "O cateto oposto é $[[given]]$."
     },
     {
       "fact": "answer",
-      "say": "Multiplying gives $[[ratio]] \\times [[given]] = [[answer]]$."
+      "say": "Multiplicando, obtemos $[[ratio]] \\times [[given]] = [[answer]]$."
     }
   ],
-  "answer": "So the hypotenuse is $[[answer]]$."
+  "answer": "Portanto, a hipotenusa é $[[answer]]$."
 }

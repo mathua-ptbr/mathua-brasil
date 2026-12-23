@@ -1,23 +1,23 @@
 {
   "concept": "trig.adv.law_cosines",
-  "setup": "Triangle ABC has a = [[a]], b = [[b]], and angle C = [[C]]°.",
+  "setup": "O triângulo ABC tem a = [[a]], b = [[b]] e ângulo C = [[C]]°.",
   "steps": [
     {
       "fact": "a",
-      "say": "The law of cosines handles the side opposite the known angle: c² = a² + b² − 2ab·cos(C). The minus sign is what distinguishes it from the Pythagorean theorem, which is the same formula with C = 90° and cos C = 0."
+      "say": "A lei dos cossenos resolve o lado oposto ao ângulo conhecido: c² = a² + b² − 2ab·cos(C). O sinal de menos é o que a distingue do teorema de Pitágoras, que é a mesma fórmula com C = 90° e cos C = 0."
     },
     {
       "fact": "two_ab",
-      "say": "The squared sides are [[a_sq]] and [[b_sq]], and the cross term 2ab·cos([[C]]°) is [[two_ab]]."
+      "say": "Os lados ao quadrado são [[a_sq]] e [[b_sq]], e o termo cruzado 2ab·cos([[C]]°) é [[two_ab]]."
     },
     {
       "fact": "c_sq",
-      "say": "So c² = [[a_sq]] + [[b_sq]] − [[two_ab]] = [[c_sq]]."
+      "say": "Então c² = [[a_sq]] + [[b_sq]] − [[two_ab]] = [[c_sq]]."
     },
     {
       "fact": "c",
-      "say": "Taking the square root gives c = [[c]]."
+      "say": "Extraindo a raiz quadrada, obtemos c = [[c]]."
     }
   ],
-  "answer": "So side c is [[c]]."
+  "answer": "Portanto, o lado c é [[c]]."
 }

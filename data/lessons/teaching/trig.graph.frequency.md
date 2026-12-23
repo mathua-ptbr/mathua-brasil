@@ -1,28 +1,28 @@
-# Frequency and Period
+# Frequência e Período
 
-## Period from the Coefficient
+## Período a partir do Coeficiente
 
-For y = sin(bx), the period is 360/b degrees, or 2 pi/b radians. A larger b compresses the graph horizontally.
+Para y = sin(bx), o período é 360/b graus, ou 2 pi/b radianos. Um b maior comprime o gráfico horizontalmente.
 
-For y = cos(bx), the same rule applies. The coefficient b does not change the amplitude.
+Para y = cos(bx), a mesma regra se aplica. O coeficiente b não altera a amplitude.
 
-The period is always positive, so use the absolute value of b.
+O período é sempre positivo, então use o valor absoluto de b.
 
-## Frequency
+## Frequência
 
-Frequency is the number of cycles in one unit of the horizontal variable. It is the reciprocal of the period.
+A frequência é o número de ciclos em uma unidade da variável horizontal. É o inverso do período.
 
-A period of 180 degrees corresponds to two cycles in 360 degrees, so the frequency is two per full turn.
+Um período de 180 graus corresponde a dois ciclos em 360 graus, então a frequência é dois por volta completa.
 
-In applications, frequency is often measured in hertz, which counts cycles per second.
+Em aplicações, a frequência é frequentemente medida em hertz, que conta ciclos por segundo.
 
-## Comparing Graphs
+## Comparando Gráficos
 
-Two sine graphs with different b values have different periods but the same shape and amplitude.
+Dois gráficos de seno com valores diferentes de b têm períodos diferentes, mas a mesma forma e amplitude.
 
-The graph with the larger coefficient completes more cycles in the same window. Count the cycles to estimate the ratio of the coefficients.
+O gráfico com o coeficiente maior completa mais ciclos na mesma janela. Conte os ciclos para estimar a razão entre os coeficientes.
 
-A phase shift changes where a cycle starts but not how long it lasts.
+Um deslocamento de fase muda onde um ciclo começa, mas não quanto ele dura.
 
 
-Period and frequency describe the same feature from opposite directions, so a question may give either one. Convert first, then compare graphs by counting cycles in a fixed window rather than by comparing coefficients directly.
+Período e frequência descrevem a mesma característica por direções opostas, então uma questão pode fornecer qualquer um dos dois. Converta primeiro, depois compare gráficos contando ciclos em uma janela fixa, em vez de comparar os coeficientes diretamente.

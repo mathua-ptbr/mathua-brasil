@@ -1,152 +1,152 @@
-# Pythagorean Identity
+# Identidade Fundamental da Trigonometria
 
 
-## Definition
+## Definição
 
-The Pythagorean identity is an equation that connects trigonometry and geometry, and it derives directly from the Pythagorean theorem, which relates the sides of a right triangle. Consider a right triangle whose hypotenuse has length 1. Placing the triangle on the unit circle and letting \(\theta\) denote an angle at the origin, the two legs have lengths equal to \(\sin(\theta)\) and \(\cos(\theta)\), respectively.
+A identidade fundamental da trigonometria é uma equação que conecta a trigonometria e a geometria, e deriva diretamente do teorema de Pitágoras, que relaciona os lados de um triângulo retângulo. Considere um triângulo retângulo cuja hipotenusa tem comprimento 1. Colocando o triângulo no círculo trigonométrico e denotando por \(\theta\) um ângulo na origem, os dois catetos têm comprimentos iguais a \(\sin(\theta)\) e \(\cos(\theta)\), respectivamente.
 
-The identity takes the form
+A identidade assume a forma
 
 \[
 \sin^2\theta + \cos^2\theta = 1
 \]
 
-where \(\sin^2\theta\) stands for \((\sin\theta)^2\) and \(\cos^2\theta\) stands for \((\cos\theta)^2\). To see why this holds, recall that the Pythagorean theorem states that, in any right triangle, the square of the hypotenuse equals the sum of the squares of the two legs.
+onde \(\sin^2\theta\) representa \((\sin\theta)^2\) e \(\cos^2\theta\) representa \((\cos\theta)^2\). Para ver por que isso vale, lembre-se de que o teorema de Pitágoras afirma que, em qualquer triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos dois catetos.
 
-![Right triangle inscribed in unit circle](svg/right-triangle-unit-circle.svg)
+![Triângulo retângulo inscrito no círculo trigonométrico](svg/right-triangle-unit-circle.svg)
 
-![Pythagorean theorem diagram](svg/pythagorean-theorem.svg)
+![Diagrama do teorema de Pitágoras](svg/pythagorean-theorem.svg)
 
-Denoting the hypotenuse by \(c\) and the legs by \(a\) and \(b\), the theorem reads
+Denotando a hipotenusa por \(c\) e os catetos por \(a\) e \(b\), o teorema se escreve
 
 \[
 a^2 + b^2 = c^2
 \]
 
-By placing the triangle inside the unit circle, the hypotenuse \(c\) coincides with the
-radius of the circle, which by definition equals one. Substituting \(c = 1\), \(a =
-\sin\theta\), and \(b = \cos\theta\) into the equation above yields the Pythagorean
-identity directly.
+Colocando o triângulo dentro do círculo trigonométrico, a hipotenusa \(c\) coincide com o
+raio do círculo, que por definição é igual a um. Substituindo \(c = 1\), \(a =
+\sin\theta\) e \(b = \cos\theta\) na equação acima, obtém-se diretamente a identidade
+fundamental da trigonometria.
 
 
-The Pythagorean identity makes it possible to express each of the two functions in terms of
-the other. Solving for sine gives
+A identidade fundamental da trigonometria torna possível expressar cada uma das duas funções em termos
+da outra. Isolando o seno, obtém-se
 
 \[
 \sin\theta = \pm \sqrt{1 - \cos^2\theta}
 \]
 
-and solving for cosine gives:
+e isolando o cosseno, obtém-se:
 
 \[
 \cos\theta = \pm \sqrt{1 - \sin^2\theta}
 \]
 
-In each case, the sign depends on the quadrant in which \(\theta\) lies. In the first quadrant both functions are positive, so the positive square root applies; in the remaining quadrants the sign must be chosen in accordance with the known sign of the relevant function in that region.
+Em cada caso, o sinal depende do quadrante em que \(\theta\) se encontra. No primeiro quadrante, ambas as funções são positivas, então aplica-se a raiz quadrada positiva; nos demais quadrantes, o sinal deve ser escolhido de acordo com o sinal conhecido da função correspondente naquela região.
 
 
-The same identity also gives rise to two further relationships, one involving tangent and secant, the other involving cotangent and
-cosecant.
+A mesma identidade também dá origem a duas outras relações, uma envolvendo tangente e secante, a outra envolvendo cotangente e
+cossecante.
 
-To obtain the first, divide both sides of \(\sin^2\theta + \cos^2\theta = 1\) by \(\cos^2\theta\):
+Para obter a primeira, divida ambos os lados de \(\sin^2\theta + \cos^2\theta = 1\) por \(\cos^2\theta\):
 
 \[
 \frac{\sin^2\theta}{\cos^2\theta} + \frac{\cos^2\theta}{\cos^2\theta} = \frac{1}{\cos^2\theta}
 \]
 
-Recognising that \(\sin\theta / \cos\theta = \tan\theta\) and \(1/\cos\theta = \sec\theta\), the equation reduces to:
+Reconhecendo que \(\sin\theta / \cos\theta = \tan\theta\) e \(1/\cos\theta = \sec\theta\), a equação se reduz a:
 
 \[
 \tan^2\theta + 1 = \sec^2\theta
 \]
 
-To obtain the second, divide both sides instead by \(\sin^2\theta\):
+Para obter a segunda, divida ambos os lados por \(\sin^2\theta\):
 
 \[
 \frac{\sin^2\theta}{\sin^2\theta} + \frac{\cos^2\theta}{\sin^2\theta} = \frac{1}{\sin^2\theta}
 \]
 
-Since \(\cos\theta / \sin\theta = \cot\theta\) and \(1/\sin\theta = \csc\theta\), this simplifies to:
+Como \(\cos\theta / \sin\theta = \cot\theta\) e \(1/\sin\theta = \csc\theta\), isso se simplifica para:
 
 \[
 1 + \cot^2\theta = \csc^2\theta
 \]
 
-The three identities obtained, together with the original Pythagorean identity, form the backbone of most algebraic manipulations encountered in trigonometry.
+As três identidades obtidas, juntamente com a identidade fundamental original, formam a base da maioria das manipulações algébricas encontradas em trigonometria.
 
-## Domain restrictions
+## Restrições de domínio
 
-The identities:
+As identidades:
 
 \[\tan^2\theta + 1 = \sec^2\theta\]
 \[1 + \cot^2\theta = \csc^2\theta\]
 
-hold only where the respective divisions are defined. Dividing by \(\cos^2\theta\) is valid for all \(\theta\) that are not odd multiples of \(\dfrac{\pi}{2}\), since those are precisely the values at which \(\cos\theta = 0\) and \(\tan\theta\) and \(\sec\theta\) are undefined.
+valem apenas onde as respectivas divisões estão definidas. Dividir por \(\cos^2\theta\) é válido para todos os \(\theta\) que não são múltiplos ímpares de \(\dfrac{\pi}{2}\), pois esses são precisamente os valores em que \(\cos\theta = 0\) e \(\tan\theta\) e \(\sec\theta\) não estão definidas.
 
-Similarly, dividing by \(\sin^2\theta\) requires \(\sin\theta \neq 0\), which excludes all integer multiples of \(\pi\), where \(\cot\theta\) and \(\csc\theta\) are undefined. The original identity \(\sin^2\theta + \cos^2\theta = 1\), by contrast, holds for every real value of \(\theta\) without exception.
+Da mesma forma, dividir por \(\sin^2\theta\) exige \(\sin\theta \neq 0\), o que exclui todos os múltiplos inteiros de \(\pi\), onde \(\cot\theta\) e \(\csc\theta\) não estão definidas. A identidade original \(\sin^2\theta + \cos^2\theta = 1\), por outro lado, vale para todo valor real de \(\theta\) sem exceção.
 
-This coincidence between the domain restrictions and the natural domains of \(\tan\), \(\sec\), \(\cot\), and \(\csc\) is not accidental. These four functions are defined precisely as ratios involving sine and cosine, so the values excluded from their domains are exactly those at which the relevant denominator vanishes. The restrictions that appear when deriving the identities by division are therefore the same restrictions that define the functions themselves, and could not be otherwise.
+Essa coincidência entre as restrições de domínio e os domínios naturais de \(\tan\), \(\sec\), \(\cot\) e \(\csc\) não é acidental. Essas quatro funções são definidas precisamente como razões envolvendo seno e cosseno, de modo que os valores excluídos de seus domínios são exatamente aqueles em que o denominador correspondente se anula. As restrições que aparecem ao deduzir as identidades por divisão são, portanto, as mesmas restrições que definem as próprias funções, e não poderiam ser diferentes.
 
-## Validity for arbitrary angles
+## Validade para ângulos arbitrários
 
-The geometric argument given above establishes the identity for acute angles, since it relies on interpreting sine and cosine as the lengths of the legs of a right triangle. This interpretation ceases to be meaningful when \(\theta\) is obtuse, negative, or greater than \(2\pi\), and a more general foundation is therefore needed.
+O argumento geométrico apresentado acima estabelece a identidade para ângulos agudos, pois se baseia na interpretação do seno e do cosseno como os comprimentos dos catetos de um triângulo retângulo. Essa interpretação deixa de fazer sentido quando \(\theta\) é obtuso, negativo ou maior que \(2\pi\), e uma fundamentação mais geral é, portanto, necessária.
 
-The standard approach is to define sine and cosine analytically via the unit circle. For any real number \(\theta\), one defines \(\cos\theta\) and \(\sin\theta\) as the coordinates of the point obtained by moving a distance \(\theta\) along the unit circle starting from \((1, 0)\), with the convention that positive values correspond to counterclockwise motion.
+A abordagem padrão é definir o seno e o cosseno analiticamente por meio do círculo trigonométrico. Para qualquer número real \(\theta\), define-se \(\cos\theta\) e \(\sin\theta\) como as coordenadas do ponto obtido ao percorrer uma distância \(\theta\) ao longo do círculo trigonométrico a partir de \((1, 0)\), com a convenção de que valores positivos correspondem ao movimento no sentido anti-horário.
 
-Under this definition, the point \((\cos\theta, \sin\theta)\) lies on the unit circle by construction, and the equation of the unit circle is \(x^2 + y^2 = 1\). Substituting \(x = \cos\theta\) and \(y = \sin\theta\) yields:
+Sob essa definição, o ponto \((\cos\theta, \sin\theta)\) pertence ao círculo trigonométrico por construção, e a equação do círculo trigonométrico é \(x^2 + y^2 = 1\). Substituindo \(x = \cos\theta\) e \(y = \sin\theta\), obtém-se:
 
 \[
 \cos^2\theta + \sin^2\theta = 1
 \]
 
-for every real value of \(\theta\), without any restriction on the quadrant or the magnitude of the angle. The identity is therefore not a consequence of triangle geometry, but a direct expression of the definition of the trigonometric functions on the real line.
+para todo valor real de \(\theta\), sem qualquer restrição quanto ao quadrante ou à magnitude do ângulo. A identidade não é, portanto, uma consequência da geometria do triângulo, mas uma expressão direta da definição das funções trigonométricas na reta real.
 
-## Example 1
+## Exemplo 1
 
-The Pythagorean identity is often useful in simplifying expressions that do not appear, at first glance, to involve it. The following expression illustrates how recognising an algebraic structure in the numerator can reduce an apparently non-trivial fraction to a constant. Consider the expression:
+A identidade fundamental da trigonometria é frequentemente útil para simplificar expressões que, à primeira vista, não parecem envolvê-la. A expressão a seguir ilustra como reconhecer uma estrutura algébrica no numerador pode reduzir uma fração aparentemente não trivial a uma constante. Considere a expressão:
 
 \[
 \frac{\sin^4\theta - \cos^4\theta}{\sin^2\theta - \cos^2\theta}
 \]
 
-The numerator is a difference of two squares, and factors accordingly as:
+O numerador é uma diferença de dois quadrados e se fatora da seguinte forma:
 
 \[
 \sin^4\theta - \cos^4\theta = (\sin^2\theta + \cos^2\theta)(\sin^2\theta - \cos^2\theta)
 \]
 
-Since \(\sin^2\theta + \cos^2\theta = 1\) by the Pythagorean identity, the numerator reduces to \(\sin^2\theta - \cos^2\theta\). The expression therefore simplifies to:
+Como \(\sin^2\theta + \cos^2\theta = 1\) pela identidade fundamental, o numerador se reduz a \(\sin^2\theta - \cos^2\theta\). A expressão, portanto, se simplifica para:
 
 \[
 \frac{\sin^2\theta - \cos^2\theta}{\sin^2\theta - \cos^2\theta} = 1
 \]
 
-provided that \(\sin^2\theta \neq \cos^2\theta\), that is, for all \(\theta\) that are not odd multiples of \(\dfrac{\pi}{4}\).
+desde que \(\sin^2\theta \neq \cos^2\theta\), ou seja, para todos os \(\theta\) que não são múltiplos ímpares de \(\dfrac{\pi}{4}\).
 
-## Rewriting expressions in a single function
+## Reescrevendo expressões em uma única função
 
-A common requirement in calculus and mathematical analysis is to rewrite a trigonometric expression so that it involves only one function. The three Pythagorean identities provide a systematic way to do this, and the technique appears repeatedly across a wide range of problems, from the simplification of trigonometric expressions to the computation of integrals and the solution of differential equations.
+Uma exigência comum no cálculo e na análise matemática é reescrever uma expressão trigonométrica de modo que ela envolva apenas uma função. As três identidades fundamentais fornecem uma maneira sistemática de fazer isso, e a técnica aparece repetidamente em uma ampla variedade de problemas, desde a simplificação de expressões trigonométricas até o cálculo de integrais e a resolução de equações diferenciais.
 
-From the fundamental identity:
+A partir da identidade fundamental:
 
 \[\sin^2\theta + \cos^2\theta = 1\]
 
-we obtain the two substitution rules:
+obtemos as duas regras de substituição:
 
 \[\sin^2\theta = 1 - \cos^2\theta\]
 \[\cos^2\theta = 1 - \sin^2\theta\]
 
-These allow any polynomial expression in both sine and cosine to be reduced to a polynomial in one of them alone. For example, an expression of the form:
+Estas permitem que qualquer expressão polinomial em seno e cosseno seja reduzida a um polinômio em apenas uma delas. Por exemplo, uma expressão da forma:
 
 \[\sin^2\theta + 2\sin\theta\cos\theta + \cos^2\theta\]
 
-can be simplified by observing that: \(\sin^2\theta + \cos^2\theta = 1\), leaving \(1 + 2\sin\theta\cos\theta\), which is recognisable as \(1 + \sin 2\theta\).
+pode ser simplificada observando que: \(\sin^2\theta + \cos^2\theta = 1\), restando \(1 + 2\sin\theta\cos\theta\), que é reconhecível como \(1 + \sin 2\theta\).
 
-The derived identities serve the same purpose for expressions involving the reciprocal and ratio functions. From \(\tan^2\theta + 1 = \sec^2\theta\) one obtains \(\tan^2\theta = \sec^2\theta - 1\), which is useful whenever an expression mixes \(\tan\theta\) and \(\sec\theta\) and a reduction to a single function is needed.
+As identidades derivadas servem ao mesmo propósito para expressões envolvendo as funções recíprocas e as razões. A partir de \(\tan^2\theta + 1 = \sec^2\theta\), obtém-se \(\tan^2\theta = \sec^2\theta - 1\), o que é útil sempre que uma expressão mistura \(\tan\theta\) e \(\sec\theta\) e é necessária uma redução a uma única função.
 
-Similarly, from \(1 + \cot^2\theta = \csc^2\theta\) one obtains \(\cot^2\theta = \csc^2\theta - 1\), allowing expressions in \(\cot\theta\) and \(\csc\theta\) to be written in terms of \(\csc\theta\) alone.
+Da mesma forma, a partir de \(1 + \cot^2\theta = \csc^2\theta\), obtém-se \(\cot^2\theta = \csc^2\theta - 1\), permitindo que expressões em \(\cot\theta\) e \(\csc\theta\) sejam escritas apenas em termos de \(\csc\theta\).
 
-Many standard integrals require the integrand to be expressed in a form that matches a known pattern before a substitution can be applied. The integral of \(\tan^2\theta\), for instance, is not immediately reducible by elementary rules. Substituting \(\tan^2\theta = \sec^2\theta - 1\) rewrites the integrand as a difference of two terms, each of which is straightforward to integrate:
+Muitas integrais padrão exigem que o integrando seja expresso em uma forma que corresponda a um padrão conhecido antes que uma substituição possa ser aplicada. A integral de \(\tan^2\theta\), por exemplo, não é imediatamente redutível por regras elementares. Substituindo \(\tan^2\theta = \sec^2\theta - 1\), reescreve-se o integrando como uma diferença de dois termos, cada um dos quais é simples de integrar:
 
 \[
 \begin{align}
@@ -156,35 +156,35 @@ Many standard integrals require the integrand to be expressed in a form that mat
 \end{align}
 \]
 
-The same principle underlies trigonometric substitution, where expressions involving radicals such as \(\sqrt{1 - x^2}\) or \(\sqrt{1 + x^2}\) are handled by introducing a trigonometric variable and then applying the appropriate Pythagorean identity to eliminate the radical entirely. In the case of \(\sqrt{1 - x^2}\), the substitution \(x = \sin\theta\) transforms the radical as follows:
+O mesmo princípio está por trás da substituição trigonométrica, em que expressões envolvendo radicais como \(\sqrt{1 - x^2}\) ou \(\sqrt{1 + x^2}\) são tratadas introduzindo uma variável trigonométrica e, em seguida, aplicando a identidade fundamental apropriada para eliminar o radical completamente. No caso de \(\sqrt{1 - x^2}\), a substituição \(x = \sin\theta\) transforma o radical da seguinte forma:
 
 \[
 \sqrt{1 - x^2} = \sqrt{1 - \sin^2\theta} = \sqrt{\cos^2\theta} = |\cos\theta|
 \]
 
-which reduces to \(\cos\theta\) whenever \(\theta \in \left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]\), the standard range chosen for this substitution. The radical has been eliminated entirely, and the resulting integral involves only trigonometric functions, to which standard techniques apply directly.
+que se reduz a \(\cos\theta\) sempre que \(\theta \in \left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]\), o intervalo padrão escolhido para essa substituição. O radical foi eliminado completamente, e a integral resultante envolve apenas funções trigonométricas, às quais as técnicas padrão se aplicam diretamente.
 
-## Example 2
+## Exemplo 2
 
-The substitution \(x = \sin\theta\) is a standard technique for integrals containing the radical \(\sqrt{1 - x^2}\). The Pythagorean identity is what makes the substitution effective: it guarantees that the radical collapses to a single trigonometric function, eliminating the square root entirely. Consider the following integral:
+A substituição \(x = \sin\theta\) é uma técnica padrão para integrais que contêm o radical \(\sqrt{1 - x^2}\). A identidade fundamental é o que torna a substituição eficaz: ela garante que o radical se reduz a uma única função trigonométrica, eliminando completamente a raiz quadrada. Considere a seguinte integral:
 
 \[
 \int \sqrt{1 - x^2} \\, dx
 \]
 
-Setting \(x = \sin\theta\), with \(\theta \in \left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]\), gives \(dx = \cos\theta \\, d\theta\). The radical transforms as follows:
+Fazendo \(x = \sin\theta\), com \(\theta \in \left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]\), obtém-se \(dx = \cos\theta \\, d\theta\). O radical se transforma da seguinte forma:
 
 \[
 \sqrt{1 - x^2} = \sqrt{1 - \sin^2\theta} = \sqrt{\cos^2\theta} = \cos\theta
 \]
 
-where the last step uses the fact that \(\cos\theta \geq 0\) on the chosen interval. Substituting into the integral gives:
+onde o último passo usa o fato de que \(\cos\theta \geq 0\) no intervalo escolhido. Substituindo na integral, obtém-se:
 
 \[
 \int \sqrt{1 - x^2} \\, dx = \int \cos\theta \cdot \cos\theta \\, d\theta = \int \cos^2\theta \\, d\theta
 \]
 
-The integrand \(\cos^2\theta\) is handled via the identity \(\cos^2\theta = \dfrac{1 + \cos 2\theta}{2}\), which yields:
+O integrando \(\cos^2\theta\) é tratado por meio da identidade \(\cos^2\theta = \dfrac{1 + \cos 2\theta}{2}\), que fornece:
 
 \[
 \begin{align}
@@ -193,26 +193,26 @@ The integrand \(\cos^2\theta\) is handled via the identity \(\cos^2\theta = \dfr
 \end{align}
 \]
 
-It remains to return to the original variable. Since \(x = \sin\theta\), one has \(\theta = \arcsin x\). For the term \(\sin 2\theta\), the double angle formula gives \(\sin 2\theta = 2\sin\theta\cos\theta = 2x\sqrt{1-x^2}\).
+Resta retornar à variável original. Como \(x = \sin\theta\), tem-se \(\theta = \arcsin x\). Para o termo \(\sin 2\theta\), a fórmula do arco duplo fornece \(\sin 2\theta = 2\sin\theta\cos\theta = 2x\sqrt{1-x^2}\).
 
-The solution is therefore:
+A solução é, portanto:
 
 \[
 \int \sqrt{1 - x^2} \\, dx = \frac{\arcsin x}{2} + \frac{x\sqrt{1 - x^2}}{2} + c
 \]
 
-> This is the area formula for a semicircle of unit radius, as expected from the geometric interpretation of the integrand.
+> Esta é a fórmula da área de um semicírculo de raio unitário, como esperado a partir da interpretação geométrica do integrando.
 
-## Connection with Euler's formula
+## Conexão com a fórmula de Euler
 
-The Pythagorean identity admits an especially transparent proof once the trigonometric functions are extended to the complex plane. Euler's formula states that for any real \(\theta\), the complex exponential satisfies:
+A identidade fundamental da trigonometria admite uma demonstração especialmente transparente quando as funções trigonométricas são estendidas ao plano complexo. A fórmula de Euler afirma que, para qualquer \(\theta\) real, a exponencial complexa satisfaz:
 
 \[e^{i\theta} = \cos\theta + i\sin\theta\]
 
-Since \(e^{i\theta}\) lies on the unit circle in the complex plane, its modulus is equal to one. Computing the squared modulus directly gives:
+Como \(e^{i\theta}\) pertence ao círculo trigonométrico no plano complexo, seu módulo é igual a um. Calculando o módulo ao quadrado diretamente, obtém-se:
 
 \[
 |e^{i\theta}|^2 = \cos^2\theta + \sin^2\theta = 1
 \]
 
-which recovers the Pythagorean identity as an immediate consequence of the definition of the exponential function on the imaginary axis.
+o que recupera a identidade fundamental da trigonometria como consequência imediata da definição da função exponencial no eixo imaginário.

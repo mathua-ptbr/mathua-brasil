@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two basic derivatives",
-    "section": "The two basic derivatives",
+    "label": "As duas derivadas básicas",
+    "section": "As duas derivadas básicas",
     "subgoals": [
-      "Differentiate the exponential definition",
-      "Get the cosine from the sine",
-      "Get the sine from the cosine"
+      "Derivar a definição exponencial",
+      "Obter o cosseno a partir do seno",
+      "Obter o seno a partir do cosseno"
     ]
   },
   {
-    "label": "The quotient derivatives",
-    "section": "The quotient derivatives",
+    "label": "As derivadas dos quocientes",
+    "section": "As derivadas por quociente",
     "subgoals": [
-      "Apply the quotient rule to the tangent",
-      "Use the basic identity for the squared form",
-      "Carry the minus signs for the reciprocals"
+      "Aplicar a regra do quociente à tangente",
+      "Usar a identidade fundamental para a forma ao quadrado",
+      "Carregar os sinais de menos para as recíprocas"
     ]
   },
   {
-    "label": "Chain rule and uses",
-    "section": "Chain rule and uses",
+    "label": "Regra da cadeia e aplicações",
+    "section": "Regra da cadeia e aplicações",
     "subgoals": [
-      "Multiply by the inner derivative",
-      "Integrate without a sign correction",
-      "Recognise the growing solutions"
+      "Multiplicar pela derivada interna",
+      "Integrar sem correção de sinal",
+      "Reconhecer as soluções crescentes"
     ]
   }
 ]

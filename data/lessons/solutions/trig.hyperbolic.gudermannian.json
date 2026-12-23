@@ -1,19 +1,19 @@
 {
   "concept": "trig.hyperbolic.gudermannian",
-  "setup": "The Gudermannian angle gd(u) is defined so that tan(gd u) = sinh u, and this instance supplies the value [[x]].",
+  "setup": "O ângulo de Gudermann gd(u) é definido de modo que tan(gd u) = sinh u, e este exemplo fornece o valor [[x]].",
   "steps": [
     {
       "fact": "x",
-      "say": "By definition the tangent of the Gudermannian angle is the hyperbolic sine of the argument, so the two agree at every value."
+      "say": "Por definição, a tangente do ângulo de Gudermann é o seno hiperbólico do argumento, então os dois coincidem em todos os valores."
     },
     {
       "fact": "x",
-      "say": "The explicit form gd(u) = 2 arctan(e^u) - pi/2 turns that relation into an angle in radians, and radians are converted to degrees when degrees are asked for."
+      "say": "A forma explícita gd(u) = 2 arctan(e^u) - pi/2 transforma essa relação em um ângulo em radianos, e radianos são convertidos em graus quando se pede graus."
     },
     {
       "fact": "x",
-      "say": "Using [[x]] as the quantity the question supplies and rounding to the nearest unit gives the requested value."
+      "say": "Usando [[x]] como a quantidade fornecida pela questão e arredondando para a unidade mais próxima, obtém-se o valor pedido."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

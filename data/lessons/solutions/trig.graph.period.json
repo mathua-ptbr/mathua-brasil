@@ -1,15 +1,15 @@
 {
   "concept": "trig.graph.period",
-  "setup": "The function is \\(y = [[A]] \\[[fn]]([[B]]x)\\).",
+  "setup": "A função é \\(y = [[A]] \\[[fn]]([[B]]x)\\).",
   "steps": [
     {
       "fact": "B",
-      "say": "The standard \\([[fn]]\\) function has a base period of \\([[base_period]]^\\circ\\), and the coefficient \\(B = [[B]]\\) inside the argument compresses the horizontal period by a factor of \\([[B]]\\)."
+      "say": "A função padrão \\([[fn]]\\) tem período base de \\([[base_period]]^\\circ\\), e o coeficiente \\(B = [[B]]\\) dentro do argumento comprime o período horizontal por um fator de \\([[B]]\\)."
     },
     {
       "fact": "answer",
-      "say": "Dividing the base period by \\([[B]]\\) gives \\([[base_period]]^\\circ / [[B]] = [[answer]]^\\circ\\)."
+      "say": "Dividindo o período base por \\([[B]]\\), obtemos \\([[base_period]]^\\circ / [[B]] = [[answer]]^\\circ\\)."
     }
   ],
-  "answer": "So the period of the graph is \\([[answer]]^\\circ\\)."
+  "answer": "Portanto, o período do gráfico é \\([[answer]]^\\circ\\)."
 }

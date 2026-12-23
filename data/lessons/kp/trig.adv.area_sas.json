@@ -1,29 +1,29 @@
 [
   {
-    "label": "The height from the angle",
-    "section": "The height you were not given",
+    "label": "A altura a partir do ângulo",
+    "section": "A altura que não foi dada",
     "subgoals": [
-      "Drop a perpendicular to expose the height",
-      "Write the height as a side times the sine of the included angle",
-      "Substitute into half the base times the height"
+      "Trace uma perpendicular para evidenciar a altura",
+      "Escreva a altura como um lado vezes o seno do ângulo compreendido",
+      "Substitua na metade da base vezes a altura"
     ]
   },
   {
-    "label": "The sine as the perpendicular part",
-    "section": "Why the sine is the factor",
+    "label": "O seno como a parte perpendicular",
+    "section": "Por que o seno é o fator",
     "subgoals": [
-      "Relate the sine to the height over the hypotenuse",
-      "Check the case of a right included angle",
-      "See why an obtuse angle gives the same area as its supplement"
+      "Relacione o seno à altura sobre a hipotenusa",
+      "Verifique o caso de um ângulo compreendido reto",
+      "Veja por que um ângulo obtuso dá a mesma área que o seu suplementar"
     ]
   },
   {
-    "label": "Two sides and one angle",
-    "section": "Using the formula",
+    "label": "Dois lados e um ângulo",
+    "section": "Usando a fórmula",
     "subgoals": [
-      "Multiply the two given sides",
-      "Multiply by the sine of the included angle",
-      "Halve the product"
+      "Multiplique os dois lados dados",
+      "Multiplique pelo seno do ângulo compreendido",
+      "Divida o produto pela metade"
     ]
   }
 ]

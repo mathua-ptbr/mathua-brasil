@@ -1,31 +1,31 @@
 {
   "concept": "trig.ident.sum_diff",
-  "setup": "You are given $\\sin\\alpha = [[sin_a_num]]/[[sin_a_den]]$ with $\\alpha$ acute, and $\\cos\\beta = [[cos_b_num]]/[[cos_b_den]]$ with $\\beta$ acute, and asked for $[[fn]]([[expr]])$.",
+  "setup": "Você recebe $\\sin\\alpha = [[sin_a_num]]/[[sin_a_den]]$ com $\\alpha$ agudo, e $\\cos\\beta = [[cos_b_num]]/[[cos_b_den]]$ com $\\beta$ agudo, e é pedido $[[fn]]([[expr]])$.",
   "steps": [
     {
       "fact": "sin_a_num",
-      "say": "Each stated ratio comes from a right triangle, and the third side of each is what the expansion needs beyond the two stated ratios. The first triangle gives $\\cos\\alpha$; the second, whose adjacent side is $[[cos_b_num]]$ and hypotenuse $[[cos_b_den]]$, gives $\\sin\\beta$."
+      "say": "Cada razão dada vem de um triângulo retângulo, e o terceiro lado de cada um é o que a expansão precisa além das duas razões dadas. O primeiro triângulo fornece $\\cos\\alpha$; o segundo, cujo cateto adjacente é $[[cos_b_num]]$ e a hipotenusa é $[[cos_b_den]]$, fornece $\\sin\\beta$."
     },
     {
       "fact": "term1",
-      "say": "The formula expands a combined angle into two products of a numerator with a numerator. The first is [[term1]]."
+      "say": "A fórmula expande um ângulo combinado em dois produtos de um numerador por um numerador. O primeiro é [[term1]]."
     },
     {
       "fact": "term2",
-      "say": "and the second is [[term2]]."
+      "say": "e o segundo é [[term2]]."
     },
     {
       "fact": "raw_den",
-      "say": "Both products sit over the product of the two hypotenuses, [[raw_den]]."
+      "say": "Ambos os produtos ficam sobre o produto das duas hipotenusas, [[raw_den]]."
     },
     {
       "fact": "sum",
-      "say": "The numerator is their sum, [[sum]]."
+      "say": "O numerador é a soma deles, [[sum]]."
     },
     {
       "fact": "num",
-      "say": "Reduced by the factor the two share, the value is $[[num]]/[[den]]$."
+      "say": "Reduzido pelo fator comum aos dois, o valor é $[[num]]/[[den]]$."
     }
   ],
-  "answer": "So $[[fn]]([[expr]]) = [[num]]/[[den]]$."
+  "answer": "Portanto, $[[fn]]([[expr]]) = [[num]]/[[den]]$."
 }

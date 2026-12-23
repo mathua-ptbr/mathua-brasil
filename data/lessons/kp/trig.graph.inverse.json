@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why the domain is restricted",
-    "section": "Why the domain is restricted",
+    "label": "Por que o domínio é restrito",
+    "section": "Por que o domínio é restrito",
     "subgoals": [
-      "Note the repetition",
-      "Choose a strictly monotone interval",
-      "Define the inverse on that range"
+      "Observar a repetição",
+      "Escolher um intervalo estritamente monótono",
+      "Definir a inversa nesse intervalo"
     ]
   },
   {
-    "label": "Reading the three graphs",
-    "section": "Reading the three graphs",
+    "label": "Lendo os três gráficos",
+    "section": "Lendo os três gráficos",
     "subgoals": [
-      "Read domain and range for each",
-      "Notice the decreasing inverse cosine",
-      "Place the asymptotes of the inverse tangent"
+      "Ler domínio e imagem de cada um",
+      "Notar o arco-cosseno decrescente",
+      "Posicionar as assíntotas do arco-tangente"
     ]
   },
   {
-    "label": "Composition and caution",
-    "section": "Composition and caution",
+    "label": "Composição e cuidado",
+    "section": "Composição e cuidado",
     "subgoals": [
-      "Compose inside the restricted range",
-      "Expect a reduction outside it",
-      "Check the returned angle lies in the range"
+      "Compor dentro do intervalo restrito",
+      "Esperar uma redução fora dele",
+      "Verificar se o ângulo obtido está no intervalo"
     ]
   }
 ]

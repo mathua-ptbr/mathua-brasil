@@ -1,29 +1,29 @@
 [
   {
-    "label": "The hanging chain equation",
-    "section": "The hanging chain equation",
+    "label": "A equação da corrente pendurada",
+    "section": "A equação da corrente pendurada",
     "subgoals": [
-      "Set the scale from tension and weight",
-      "Write the height as a hyperbolic cosine",
-      "Evaluate the height at the lowest point"
+      "Definir a escala a partir da tensão e do peso",
+      "Escrever a altura como um cosseno hiperbólico",
+      "Calcular a altura no ponto mais baixo"
     ]
   },
   {
-    "label": "Height along the curve",
-    "section": "Height along the curve",
+    "label": "Altura ao longo da curva",
+    "section": "Altura ao longo da curva",
     "subgoals": [
-      "Evaluate the height away from the centre",
-      "Compare it with the quadratic approximation",
-      "Note where the approximation drifts"
+      "Calcular a altura afastada do centro",
+      "Comparar com a aproximação quadrática",
+      "Observar onde a aproximação se afasta"
     ]
   },
   {
-    "label": "Arc length of a catenary",
-    "section": "Arc length of a catenary",
+    "label": "Comprimento de arco de uma catenária",
+    "section": "Comprimento de arco de uma catenária",
     "subgoals": [
-      "Use the hyperbolic sine for arc length",
-      "Evaluate over a symmetric stretch",
-      "Compare the length with the span"
+      "Usar o seno hiperbólico para o comprimento de arco",
+      "Calcular em um trecho simétrico",
+      "Comparar o comprimento com o vão"
     ]
   }
 ]

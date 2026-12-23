@@ -1,29 +1,29 @@
 [
   {
-    "label": "The idea",
-    "section": "The idea",
+    "label": "A ideia",
+    "section": "A ideia",
     "subgoals": [
-      "State the relation used in the idea",
-      "Identify the quantities in the the idea step",
-      "Carry out the the idea computation for tangent half-angle substitution"
+      "Enunciar a relação usada na ideia",
+      "Identificar as grandezas na etapa da ideia",
+      "Executar o cálculo da ideia para a substituição da tangente do meio ângulo"
     ]
   },
   {
-    "label": "The computation",
-    "section": "The computation",
+    "label": "O cálculo",
+    "section": "O cálculo",
     "subgoals": [
-      "State the relation used in the computation",
-      "Identify the quantities in the the computation step",
-      "Carry out the the computation computation for tangent half-angle substitution"
+      "Enunciar a relação usada no cálculo",
+      "Identificar as grandezas na etapa do cálculo",
+      "Executar o cálculo do cálculo para a substituição da tangente do meio ângulo"
     ]
   },
   {
-    "label": "Reading the result",
-    "section": "Reading the result",
+    "label": "Lendo o resultado",
+    "section": "Lendo o resultado",
     "subgoals": [
-      "State the relation used in reading the result",
-      "Identify the quantities in the reading the result step",
-      "Carry out the reading the result computation for tangent half-angle substitution"
+      "Enunciar a relação usada na leitura do resultado",
+      "Identificar as grandezas na etapa da leitura do resultado",
+      "Executar o cálculo da leitura do resultado para a substituição da tangente do meio ângulo"
     ]
   }
 ]

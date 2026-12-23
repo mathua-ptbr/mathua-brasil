@@ -1,26 +1,25 @@
-# Solving Equations with Identities
+# Resolvendo Equações com Identidades
 
-## Replace Before Solving
+## Substituir Antes de Resolver
 
-Use a Pythagorean, sum or double-angle identity to rewrite the equation in a single trigonometric function.
+Use uma identidade pitagórica, de soma ou de arco duplo para reescrever a equação em uma única função trigonométrica.
 
-For an equation containing sine squared and cosine, replace cosine squared by one minus sine squared, or the other way round.
+Para uma equação que contém seno ao quadrado e cosseno, substitua cosseno ao quadrado por um menos seno ao quadrado, ou o contrário.
 
-Choose the replacement that leaves the simplest equation; both directions are valid but one may factor more easily.
+Escolha a substituição que deixa a equação mais simples; ambas as direções são válidas, mas uma pode fatorar mais facilmente.
 
-## Factoring and Solving
+## Fatorar e Resolver
 
-After substitution, factor the equation or treat it as a quadratic in the remaining function.
+Após a substituição, fatore a equação ou trate-a como uma equação do 2º grau na função restante.
 
-If the equation becomes 2u squared minus u minus one equals zero, factor it and solve for u before returning to the angle.
+Se a equação se tornar 2u ao quadrado menos u menos um igual a zero, fatore-a e resolva para u antes de retornar ao ângulo.
 
-Reject any value outside the range of sine or cosine, since those functions never take such values.
+Rejeite qualquer valor fora do intervalo do seno ou do cosseno, pois essas funções nunca assumem tais valores.
 
-## Checking in the Original
+## Verificar na Original
 
-A solution produced through an identity must satisfy the original equation, not only the rewritten one.
+Uma solução obtida por meio de uma identidade deve satisfazer a equação original, não apenas a reescrita.
 
-Squaring both sides can introduce extraneous solutions, so substitution is not optional in those cases.
+Elevar ambos os lados ao quadrado pode introduzir soluções estranhas, então a substituição não é opcional nesses casos.
 
-List the solutions in the requested interval and state the period if the equation is not restricted.
-
+Liste as soluções no intervalo pedido e indique o período se a equação não estiver restrita.

@@ -1,16 +1,16 @@
 [
   {
-    "label": "What the constant moves",
-    "section": "Moving a wave sideways",
+    "label": "O que a constante desloca",
+    "section": "Deslocar uma onda lateralmente",
     "subgoals": [
-      "Separate the coefficient's job from the constant's",
-      "Name the phase shift",
-      "Keep the shift in the units of the axis"
+      "Separar a função do coeficiente da função da constante",
+      "Nomear o deslocamento de fase",
+      "Manter o deslocamento nas unidades do eixo"
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "The constant C slides the wave sideways",
-      "caption": "For y = sin(x − C), a positive C moves the wave to the right by C. With C = π/2 the sine wave starts a quarter turn later, so its value at x = π/2 is 0 instead of 1.",
+      "title": "A constante C desliza a onda lateralmente",
+      "caption": "Para y = sin(x − C), um C positivo desloca a onda para a direita em C. Com C = π/2, a onda senoidal começa um quarto de volta depois, então seu valor em x = π/2 é 0 em vez de 1.",
       "params": {
         "form": "sin",
         "amplitude": 1,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "How does y = sin(x − π/2) move the graph of y = sin x?",
+        "question": "Como y = sin(x − π/2) desloca o gráfico de y = sin x?",
         "options": [
-          "Right by π/2",
-          "Left by π/2",
-          "Up by π/2"
+          "Para a direita em π/2",
+          "Para a esquerda em π/2",
+          "Para cima em π/2"
         ],
         "answer": 0,
-        "explain": "The inside expression is zero when x = π/2, so the cycle starts there. A subtraction inside the function shifts the graph to the right by π/2."
+        "explain": "A expressão interna é zero quando x = π/2, então o ciclo começa aí. Uma subtração dentro da função desloca o gráfico para a direita em π/2."
       }
     }
   },
   {
-    "label": "Dividing by the coefficient",
-    "section": "Why the shift is C over B",
+    "label": "Dividindo pelo coeficiente",
+    "section": "Por que o deslocamento é C sobre B",
     "subgoals": [
-      "Set the argument of the sine to zero",
-      "Solve for the axis value",
-      "See why a large coefficient compresses the shift"
+      "Igualar o argumento do seno a zero",
+      "Resolver para o valor no eixo",
+      "Entender por que um coeficiente grande comprime o deslocamento"
     ]
   },
   {
-    "label": "The sign of the shift",
-    "section": "Reading the sign",
+    "label": "O sinal do deslocamento",
+    "section": "Interpretar o sinal",
     "subgoals": [
-      "Read a minus sign as a shift to the right",
-      "Read a plus sign as a shift to the left",
-      "Solve the argument to settle the sign"
+      "Ler um sinal de menos como deslocamento para a direita",
+      "Ler um sinal de mais como deslocamento para a esquerda",
+      "Resolver o argumento para confirmar o sinal"
     ]
   }
 ]

@@ -1,98 +1,98 @@
-> Content sourced from [OpenStax Precalculus 2e](https://openstax.org/details/books/precalculus-2e) by Jay Abramson, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Precalculus 2e](https://openstax.org/details/books/precalculus-2e) por Jay Abramson, CC BY-NC-SA 4.0
 
-## 6.1 Graphs of the Sine and Cosine Functions
+## 6.1 Gráficos das funções seno e cosseno
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-In this section, you will:
+Nesta seção, você irá:
 
-- Graph variations of   $y = \text{sin}(x)$  and $y = \text{cos}(x)$  .
-- Use phase shifts of sine and cosine curves.
+- Fazer gráficos de variações de   $y = \text{sin}(x)$  e $y = \text{cos}(x)$  .
+- Usar deslocamentos de fase das curvas seno e cosseno.
 
-*Figure 1 Light can be separated into colors because of its wavelike properties. (credit: "wonderferret"/ Flickr)*
+*Figura 1 A luz pode ser separada em cores por causa de suas propriedades ondulatórias. (crédito: "wonderferret"/ Flickr)*
 
-White light, such as the light from the sun, is not actually white at all. Instead, it is a composition of all the colors of the rainbow in the form of waves. The individual colors can be seen only when white light passes through an optical prism that separates the waves according to their wavelengths to form a rainbow.
+A luz branca, como a luz do sol, na verdade não é branca. Em vez disso, é uma composição de todas as cores do arco-íris na forma de ondas. As cores individuais só podem ser vistas quando a luz branca passa por um prisma óptico que separa as ondas de acordo com seus comprimentos de onda para formar um arco-íris.
 
-Light waves can be represented graphically by the sine function. In the chapter on Trigonometric Functions, we examined trigonometric functions such as the sine function. In this section, we will interpret and create graphs of sine and cosine functions.
+As ondas de luz podem ser representadas graficamente pela função seno. No capítulo sobre funções trigonométricas, examinamos funções trigonométricas como a função seno. Nesta seção, vamos interpretar e construir gráficos das funções seno e cosseno.
 
-### Graphing Sine and Cosine Functions
+### Gráficos das funções seno e cosseno
 
-Recall that the sine and cosine functions relate real number values to the *x*- and *y*-coordinates of a point on the unit circle. So what do they look like on a graph on a coordinate plane? Let’s start with the sine function. We can create a table of values and use them to sketch a graph. Table 1 lists some of the values for the sine function on a unit circle.
+Lembre-se de que as funções seno e cosseno relacionam valores de números reais às coordenadas *x* e *y* de um ponto no círculo trigonométrico. Então, como elas se parecem em um gráfico no plano cartesiano? Vamos começar com a função seno. Podemos criar uma tabela de valores e usá-los para esboçar um gráfico. A Tabela 1 lista alguns dos valores da função seno no círculo trigonométrico.
 
 |  |  |  |  |  |  |  |  |  |  |
 |----|----|----|----|----|----|----|----|----|----|
 | **$x$** | 0 | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ | $\frac{2\pi}{3}$ | $\frac{3\pi}{4}$ | $\frac{5\pi}{6}$ | $\pi$ |
 | **$\sin(x)$** | 0 | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | 1 | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | 0 |
 
-Table 1
+Tabela 1
 
-Plotting the points from the table and continuing along the *x*-axis gives the shape of the sine function. See Figure 2.
+Marcando os pontos da tabela e continuando ao longo do eixo *x*, obtemos a forma da função seno. Veja a Figura 2.
 
-*Figure 2 The sine function*
+*Figura 2 A função seno*
 
-Notice how the sine values are positive between 0 and $\pi,$ which correspond to the values of the sine function in quadrants I and II on the unit circle, and the sine values are negative between $\pi$ and $2\pi,$ which correspond to the values of the sine function in quadrants III and IV on the unit circle. See Figure 3.
+Observe como os valores do seno são positivos entre 0 e $\pi,$ o que corresponde aos valores da função seno nos quadrantes I e II do círculo trigonométrico, e os valores do seno são negativos entre $\pi$ e $2\pi,$ o que corresponde aos valores da função seno nos quadrantes III e IV do círculo trigonométrico. Veja a Figura 3.
 
-*Figure 3 Plotting values of the sine function*
+*Figura 3 Marcando valores da função seno*
 
-Now let’s take a similar look at the cosine function. Again, we can create a table of values and use them to sketch a graph. Table 2 lists some of the values for the cosine function on a unit circle.
+Agora vamos fazer uma análise semelhante da função cosseno. Novamente, podemos criar uma tabela de valores e usá-los para esboçar um gráfico. A Tabela 2 lista alguns dos valores da função cosseno no círculo trigonométrico.
 
 |  |  |  |  |  |  |  |  |  |  |
 |----|----|----|----|----|----|----|----|----|----|
 | $\mathbf{x}$ | 0 | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ | $\frac{2\pi}{3}$ | $\frac{3\pi}{4}$ | $\frac{5\pi}{6}$ | $\pi$ |
 | $\mathbf{\cos}\left( \mathbf{x} \right)$ | 1 | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | 0 | $- \frac{1}{2}$ | $- \frac{\sqrt{2}}{2}$ | $- \frac{\sqrt{3}}{2}$ | $- 1$ |
 
-Table 2
+Tabela 2
 
-As with the sine function, we can plots points to create a graph of the cosine function as in Figure 4.
+Assim como com a função seno, podemos marcar pontos para criar um gráfico da função cosseno como na Figura 4.
 
-*Figure 4 The cosine function*
+*Figura 4 A função cosseno*
 
-Because we can evaluate the sine and cosine of any real number, both of these functions are defined for all real numbers. By thinking of the sine and cosine values as coordinates of points on a unit circle, it becomes clear that the range of both functions must be the interval $\left\lbrack {- 1,1} \right\rbrack.$
+Como podemos calcular o seno e o cosseno de qualquer número real, ambas as funções estão definidas para todos os números reais. Pensando nos valores do seno e do cosseno como coordenadas de pontos no círculo trigonométrico, fica claro que a imagem de ambas as funções deve ser o intervalo $\left\lbrack {- 1,1} \right\rbrack.$
 
-In both graphs, the shape of the graph repeats after $2\pi,$ which means the functions are periodic with a period of $2\pi.$ A periodic function is a function for which a specific horizontal shift, *P*, results in a function equal to the original function: $f\left( {x + P} \right) = f(x)$ for all values of $x$ in the domain of $f.$ When this occurs, we call the smallest such horizontal shift with $P > 0$ the period of the function. Figure 5 shows several periods of the sine and cosine functions.
+Em ambos os gráficos, a forma do gráfico se repete após $2\pi,$ o que significa que as funções são periódicas com período $2\pi.$ Uma função periódica é uma função para a qual um deslocamento horizontal específico, *P*, resulta em uma função igual à função original: $f\left( {x + P} \right) = f(x)$ para todos os valores de $x$ no domínio de $f.$ Quando isso ocorre, chamamos o menor desses deslocamentos horizontais com $P > 0$ de período da função. A Figura 5 mostra vários períodos das funções seno e cosseno.
 
-*Figure 5*
+*Figura 5*
 
-Looking again at the sine and cosine functions on a domain centered at the *y*-axis helps reveal symmetries. As we can see in Figure 6, the sine function is symmetric about the origin. Recall from The Other Trigonometric Functions that we determined from the unit circle that the sine function is an odd function because $\sin(-x) = -\sin\; x.$ Now we can clearly see this property from the graph.
+Observar novamente as funções seno e cosseno em um domínio centrado no eixo *y* ajuda a revelar simetrias. Como podemos ver na Figura 6, a função seno é simétrica em relação à origem. Lembre-se de que, em As outras funções trigonométricas, determinamos a partir do círculo trigonométrico que a função seno é uma função ímpar, porque $\sin(-x) = -\sin\; x.$ Agora podemos ver claramente essa propriedade no gráfico.
 
-*Figure 6 Odd symmetry of the sine function*
+*Figura 6 Simetria ímpar da função seno*
 
-Figure 7 shows that the cosine function is symmetric about the *y*-axis. Again, we determined that the cosine function is an even function. Now we can see from the graph that $\cos(-x) = \cos\; x.$
+A Figura 7 mostra que a função cosseno é simétrica em relação ao eixo *y*. Novamente, determinamos que a função cosseno é uma função par. Agora podemos ver no gráfico que $\cos(-x) = \cos\; x.$
 
-*Figure 7 Even symmetry of the cosine function*
+*Figura 7 Simetria par da função cosseno*
 
-### Characteristics of Sine and Cosine Functions
+### Características das funções seno e cosseno
 
-The sine and cosine functions have several distinct characteristics:
+As funções seno e cosseno têm várias características distintas:
 
-- They are periodic functions with a period of $2\pi.$
-- The domain of each function is $\left( {- \infty,\infty} \right)$ and the range is $\left\lbrack {- 1,1} \right\rbrack.$
-- The graph of $y = \sin\; x$ is symmetric about the origin, because it is an odd function.
-- The graph of $y = \cos\; x$ is symmetric about the $y$-axis, because it is an even function.
+- São funções periódicas com período $2\pi.$
+- O domínio de cada função é $\left( {- \infty,\infty} \right)$ e a imagem é $\left\lbrack {- 1,1} \right\rbrack.$
+- O gráfico de $y = \sin\; x$ é simétrico em relação à origem, porque é uma função ímpar.
+- O gráfico de $y = \cos\; x$ é simétrico em relação ao eixo $y$, porque é uma função par.
 
-### Investigating Sinusoidal Functions
+### Investigando funções senoidais
 
-As we can see, sine and cosine functions have a regular period and range. If we watch ocean waves or ripples on a pond, we will see that they resemble the sine or cosine functions. However, they are not necessarily identical. Some are taller or longer than others. A function that has the same general shape as a sine or cosine function is known as a sinusoidal function. The general forms of sinusoidal functions are
+Como podemos ver, as funções seno e cosseno têm período e imagem regulares. Se observarmos as ondas do mar ou as ondulações em um lago, veremos que elas se assemelham às funções seno ou cosseno. No entanto, elas não são necessariamente idênticas. Algumas são mais altas ou mais longas que outras. Uma função que tem a mesma forma geral que uma função seno ou cosseno é conhecida como função senoidal. As formas gerais das funções senoidais são
 
 $$
 \begin{array}{l}
 {y = A\sin\left( {Bx - C} \right) + D} \\
-\text{and} \\
+\text{e} \\
 {y = A\cos\left( {Bx - C} \right) + D}
 \end{array}
 $$
 
-#### Determining the Period of Sinusoidal Functions
+#### Determinando o período de funções senoidais
 
-Looking at the forms of sinusoidal functions, we can see that they are transformations of the sine and cosine functions. We can use what we know about transformations to determine the period.
+Observando as formas das funções senoidais, podemos ver que elas são transformações das funções seno e cosseno. Podemos usar o que sabemos sobre transformações para determinar o período.
 
-In the general formula, $B$ is related to the period by $P = \frac{2\pi}{|B|}.$ If $|B| > 1,$ then the period is less than $2\pi$ and the function undergoes a horizontal compression, whereas if $|B| < 1,$ then the period is greater than $2\pi$ and the function undergoes a horizontal stretch. For example, $f(x) = \sin\left( x\text{),} \right.$ $B = 1,$ so the period is $2\pi,$ which we knew. If $f(x) = \sin\left( {2x} \right),$ then $B = 2,$ so the period is $\pi$ and the graph is compressed. If $f(x) = \sin\left( \frac{x}{2} \right),$ then $B = \frac{1}{2},$ so the period is $4\pi$ and the graph is stretched. Notice in Figure 8 how the period is indirectly related to $|B|.$
+Na fórmula geral, $B$ está relacionado ao período por $P = \frac{2\pi}{|B|}.$ Se $|B| > 1,$ então o período é menor que $2\pi$ e a função sofre uma compressão horizontal, enquanto se $|B| < 1,$ então o período é maior que $2\pi$ e a função sofre um alongamento horizontal. Por exemplo, $f(x) = \sin\left( x\text{),} \right.$ $B = 1,$ então o período é $2\pi,$ como já sabíamos. Se $f(x) = \sin\left( {2x} \right),$ então $B = 2,$ então o período é $\pi$ e o gráfico é comprimido. Se $f(x) = \sin\left( \frac{x}{2} \right),$ então $B = \frac{1}{2},$ então o período é $4\pi$ e o gráfico é alongado. Observe na Figura 8 como o período está indiretamente relacionado a $|B|.$
 
-*Figure 8*
+*Figura 8*
 
-### Period of Sinusoidal Functions
+### Período de funções senoidais
 
-If we let $C = 0$ and $D = 0$ in the general form equations of the sine and cosine functions, we obtain the forms
+Se fizermos $C = 0$ e $D = 0$ nas equações da forma geral das funções seno e cosseno, obtemos as formas
 
 $$
 y = A\sin\left( {Bx} \right)
@@ -102,19 +102,19 @@ $$
 y = A\cos\left( {Bx} \right)
 $$
 
-The period is $\frac{2\pi}{|B|}.$
+O período é $\frac{2\pi}{|B|}.$
 
-### Example 1
+### Exemplo 1
 
-#### Identifying the Period of a Sine or Cosine Function
+#### Identificando o período de uma função seno ou cosseno
 
-Determine the period of the function $f(x) = \sin\left( {\frac{\pi}{6}x} \right).$
+Determine o período da função $f(x) = \sin\left( {\frac{\pi}{6}x} \right).$
 
-#### Solution
+#### Solução
 
-Let’s begin by comparing the equation to the general form $y = A\sin(Bx).$
+Vamos começar comparando a equação com a forma geral $y = A\sin(Bx).$
 
-In the given equation, $B = \frac{\pi}{6},$ so the period will be
+Na equação dada, $B = \frac{\pi}{6},$ então o período será
 
 $$
 \begin{array}{l}
@@ -128,96 +128,96 @@ $$
 \end{array}
 $$
 
-### Try It \#1
+### Tente você \#1
 
-Determine the period of the function $g(x) = \cos\left( \frac{x}{3} \right).$
+Determine o período da função $g(x) = \cos\left( \frac{x}{3} \right).$
 
-#### Determining Amplitude
+#### Determinando a amplitude
 
-Returning to the general formula for a sinusoidal function, we have analyzed how the variable $B$ relates to the period. Now let’s turn to the variable $A$ so we can analyze how it is related to the **amplitude**, or greatest distance from rest. $A$ represents the vertical stretch factor, and its absolute value $|A|$ is the amplitude. The local maxima will be a distance $|A|$ above the horizontal **midline** of the graph, which is the line $y = D;$ because $D = 0$ in this case, the midline is the *x*-axis. The local minima will be the same distance below the midline. If $|A| > 1,$ the function is stretched. For example, the amplitude of $f(x) = 4\;\sin\; x$ is twice the amplitude of
+Voltando à fórmula geral de uma função senoidal, analisamos como a variável $B$ se relaciona com o período. Agora vamos passar à variável $A$ para analisar como ela se relaciona com a **amplitude**, ou maior distância a partir do repouso. $A$ representa o fator de alongamento vertical, e seu valor absoluto $|A|$ é a amplitude. Os máximos locais estarão a uma distância $|A|$ acima da **linha média** horizontal do gráfico, que é a reta $y = D;$ como $D = 0$ neste caso, a linha média é o eixo *x*. Os mínimos locais estarão à mesma distância abaixo da linha média. Se $|A| > 1,$ a função é alongada. Por exemplo, a amplitude de $f(x) = 4\;\sin\; x$ é o dobro da amplitude de
 $$
 f(x) = 2\;\sin\; x.
 $$
 
-If $|A| < 1,$ the function is compressed. Figure 9 compares several sine functions with different amplitudes.
+Se $|A| < 1,$ a função é comprimida. A Figura 9 compara várias funções seno com amplitudes diferentes.
 
-*Figure 9*
+*Figura 9*
 
-### Amplitude of Sinusoidal Functions
+### Amplitude de funções senoidais
 
-If we let $C = 0$ and $D = 0$ in the general form equations of the sine and cosine functions, we obtain the forms
-
-$$
-y = A\sin\left( {Bx} \right)\text{~and~}y = A\cos\left( {Bx} \right)
-$$
-
-The amplitude is $\left| A\text{|}, \right.$ which is the vertical height from the midline $.$ In addition, notice in the example that
+Se fizermos $C = 0$ e $D = 0$ nas equações da forma geral das funções seno e cosseno, obtemos as formas
 
 $$
-|A|\text{~=~amplitude~=~}\frac{1}{2}\left| {\text{maximum~} - \text{~minimum}} \right|
+y = A\sin\left( {Bx} \right)\text{~e~}y = A\cos\left( {Bx} \right)
 $$
 
-### Example 2
+A amplitude é $\left| A\text{|}, \right.$ que é a altura vertical a partir da linha média $.$ Além disso, observe no exemplo que
 
-#### Identifying the Amplitude of a Sine or Cosine Function
+$$
+|A|\text{~=~amplitude~=~}\frac{1}{2}\left| {\text{máximo~} - \text{~mínimo}} \right|
+$$
 
-What is the amplitude of the sinusoidal function $f(x) = -4\sin(x)?$ Is the function stretched or compressed vertically?
+### Exemplo 2
 
-#### Solution
+#### Identificando a amplitude de uma função seno ou cosseno
 
-Let’s begin by comparing the function to the simplified form $y = A\sin(Bx).$
+Qual é a amplitude da função senoidal $f(x) = -4\sin(x)?$ A função é alongada ou comprimida verticalmente?
 
-In the given function, $A = -4,$ so the amplitude is $|A| = |-4| = 4.$ The function is stretched.
+#### Solução
 
-#### Analysis
+Vamos começar comparando a função com a forma simplificada $y = A\sin(Bx).$
 
-The negative value of $A$ results in a reflection across the *x*-axis of the sine function, as shown in Figure 10.
+Na função dada, $A = -4,$ então a amplitude é $|A| = |-4| = 4.$ A função é alongada.
 
-*Figure 10*
+#### Análise
 
-### Try It \#2
+O valor negativo de $A$ resulta em uma reflexão em relação ao eixo *x* da função seno, como mostra a Figura 10.
 
-What is the amplitude of the sinusoidal function $f(x) = \frac{1}{2}\sin(x)?$ Is the function stretched or compressed vertically?
+*Figura 10*
 
-### Analyzing Graphs of Variations of *y* = sin *x* and *y* = cos *x*
+### Tente você \#2
 
-Now that we understand how $A$ and $B$ relate to the general form equation for the sine and cosine functions, we will explore the variables $C$ and $D.$ Recall the general form:
+Qual é a amplitude da função senoidal $f(x) = \frac{1}{2}\sin(x)?$ A função é alongada ou comprimida verticalmente?
+
+### Analisando gráficos de variações de *y* = sen *x* e *y* = cos *x*
+
+Agora que entendemos como $A$ e $B$ se relacionam com a equação da forma geral das funções seno e cosseno, vamos explorar as variáveis $C$ e $D.$ Lembre-se da forma geral:
 
 $$
 \begin{matrix}
-{y = A\sin\left( {Bx - C} \right) + D\text{~and~}y = A\cos\left( {Bx - C} \right) + D} \\
-{or} \\
-{y = A\sin\left( {B\left( {x - \frac{C}{B}} \right)} \right) + D\text{~and~}y = A\cos\left( {B\left( {x - \frac{C}{B}} \right)} \right) + D}
+{y = A\sin\left( {Bx - C} \right) + D\text{~e~}y = A\cos\left( {Bx - C} \right) + D} \\
+{ou} \\
+{y = A\sin\left( {B\left( {x - \frac{C}{B}} \right)} \right) + D\text{~e~}y = A\cos\left( {B\left( {x - \frac{C}{B}} \right)} \right) + D}
 \end{matrix}
 $$
 
-The value $\frac{C}{B}$ for a sinusoidal function is called the **phase shift**, or the horizontal displacement of the basic sine or cosine function. If $C > 0,$ the graph shifts to the right. If $C < 0,$ the graph shifts to the left. The greater the value of $|C|,$ the more the graph is shifted. Figure 11 shows that the graph of $f(x) = \sin\left( {x - \pi} \right)$ shifts to the right by $\pi$ units, which is more than we see in the graph of $f(x) = \sin\left( {x - \frac{\pi}{4}} \right),$ which shifts to the right by $\frac{\pi}{4}$ units.
+O valor $\frac{C}{B}$ de uma função senoidal é chamado de **deslocamento de fase**, ou o deslocamento horizontal da função seno ou cosseno básica. Se $C > 0,$ o gráfico se desloca para a direita. Se $C < 0,$ o gráfico se desloca para a esquerda. Quanto maior o valor de $|C|,$ mais o gráfico se desloca. A Figura 11 mostra que o gráfico de $f(x) = \sin\left( {x - \pi} \right)$ se desloca para a direita em $\pi$ unidades, o que é mais do que vemos no gráfico de $f(x) = \sin\left( {x - \frac{\pi}{4}} \right),$ que se desloca para a direita em $\frac{\pi}{4}$ unidades.
 
-*Figure 11*
+*Figura 11*
 
-While $C$ relates to the horizontal shift, $D$ indicates the vertical shift from the midline in the general formula for a sinusoidal function. See Figure 12. The function $y = \cos(x) + D$ has its midline at $y = D.$
+Enquanto $C$ se relaciona com o deslocamento horizontal, $D$ indica o deslocamento vertical a partir da linha média na fórmula geral de uma função senoidal. Veja a Figura 12. A função $y = \cos(x) + D$ tem sua linha média em $y = D.$
 
-*Figure 12*
+*Figura 12*
 
-Any value of $D$ other than zero shifts the graph up or down. Figure 13 compares $f(x) = \sin\;(x)$ with $f(x) = \sin\;(x) + 2,$ which is shifted 2 units up on a graph.
+Qualquer valor de $D$ diferente de zero desloca o gráfico para cima ou para baixo. A Figura 13 compara $f(x) = \sin\;(x)$ com $f(x) = \sin\;(x) + 2,$ que é deslocada 2 unidades para cima em um gráfico.
 
-*Figure 13*
+*Figura 13*
 
-### Variations of Sine and Cosine Functions
+### Variações das funções seno e cosseno
 
-Given an equation in the form $f(x) = A\sin\left( {Bx - C} \right) + D$ or $f(x) = A\cos\left( {Bx - C} \right) + D,$ $\frac{C}{B}$ is the phase shift and $D$ is the vertical shift.
+Dada uma equação na forma $f(x) = A\sin\left( {Bx - C} \right) + D$ ou $f(x) = A\cos\left( {Bx - C} \right) + D,$ $\frac{C}{B}$ é o deslocamento de fase e $D$ é o deslocamento vertical.
 
-### Example 3
+### Exemplo 3
 
-#### Identifying the Phase Shift of a Function
+#### Identificando o deslocamento de fase de uma função
 
-Determine the direction and magnitude of the phase shift for $f(x) = \sin\left( {x + \frac{\pi}{6}} \right) - 2.$
+Determine a direção e a magnitude do deslocamento de fase para $f(x) = \sin\left( {x + \frac{\pi}{6}} \right) - 2.$
 
-#### Solution
+#### Solução
 
-Let’s begin by comparing the equation to the general form $y = A\sin(Bx - C) + D.$
+Vamos começar comparando a equação com a forma geral $y = A\sin(Bx - C) + D.$
 
-In the given equation, notice that $B = 1$ and $C = - \frac{\pi}{6}.$ So the phase shift is
+Na equação dada, observe que $B = 1$ e $C = - \frac{\pi}{6}.$ Então o deslocamento de fase é
 
 $$
 \begin{array}{r}
@@ -227,80 +227,80 @@ $$
 \end{array}
 $$
 
-or $\frac{\pi}{6}$ units to the left.
+ou $\frac{\pi}{6}$ unidades para a esquerda.
 
-#### Analysis
+#### Análise
 
-We must pay attention to the sign in the equation for the general form of a sinusoidal function. The equation shows a minus sign before $C.$ Therefore $f(x) = \sin\left( {x + \frac{\pi}{6}} \right) - 2$ can be rewritten as $f(x) = \sin\left( {x - \left( {- \frac{\pi}{6}} \right)} \right) - 2.$ If the value of $C$ is negative, the shift is to the left.
+Devemos prestar atenção ao sinal na equação da forma geral de uma função senoidal. A equação mostra um sinal de menos antes de $C.$ Portanto $f(x) = \sin\left( {x + \frac{\pi}{6}} \right) - 2$ pode ser reescrita como $f(x) = \sin\left( {x - \left( {- \frac{\pi}{6}} \right)} \right) - 2.$ Se o valor de $C$ for negativo, o deslocamento é para a esquerda.
 
-### Try It \#3
+### Tente você \#3
 
-Determine the direction and magnitude of the phase shift for $f(x) = 3\cos\left( {x - \frac{\pi}{2}} \right).$
+Determine a direção e a magnitude do deslocamento de fase para $f(x) = 3\cos\left( {x - \frac{\pi}{2}} \right).$
 
-### Example 4
+### Exemplo 4
 
-#### Identifying the Vertical Shift of a Function
+#### Identificando o deslocamento vertical de uma função
 
-Determine the direction and magnitude of the vertical shift for $f(x) = \cos(x) - 3.$
+Determine a direção e a magnitude do deslocamento vertical para $f(x) = \cos(x) - 3.$
 
-#### Solution
+#### Solução
 
-Let’s begin by comparing the equation to the general form $y = A\cos(Bx - C) + D.$
+Vamos começar comparando a equação com a forma geral $y = A\cos(Bx - C) + D.$
 
-In the given equation, $D = -3$ so the shift is 3 units downward.
+Na equação dada, $D = -3$ então o deslocamento é de 3 unidades para baixo.
 
-### Try It \#4
+### Tente você \#4
 
-Determine the direction and magnitude of the vertical shift for $f(x) = 3\sin(x) + 2.$
+Determine a direção e a magnitude do deslocamento vertical para $f(x) = 3\sin(x) + 2.$
 
-### How To
+### Como fazer
 
-**Given a sinusoidal function in the form** $f(x) = A\sin\left( {Bx - C} \right) + D,$ **identify the midline, amplitude, period, and phase shift.**
+**Dada uma função senoidal na forma** $f(x) = A\sin\left( {Bx - C} \right) + D,$ **identifique a linha média, a amplitude, o período e o deslocamento de fase.**
 
-1.  Determine the amplitude as $|A|.$
-2.  Determine the period as $P = \frac{2\pi}{|B|}.$
-3.  Determine the phase shift as $\frac{C}{B}.$
-4.  Determine the midline as $y = D.$
+1.  Determine a amplitude como $|A|.$
+2.  Determine o período como $P = \frac{2\pi}{|B|}.$
+3.  Determine o deslocamento de fase como $\frac{C}{B}.$
+4.  Determine a linha média como $y = D.$
 
-### Example 5
+### Exemplo 5
 
-#### Identifying the Variations of a Sinusoidal Function from an Equation
+#### Identificando as variações de uma função senoidal a partir de uma equação
 
-Determine the midline, amplitude, period, and phase shift of the function $y = 3\sin(2x) + 1.$
+Determine a linha média, a amplitude, o período e o deslocamento de fase da função $y = 3\sin(2x) + 1.$
 
-#### Solution
+#### Solução
 
-Let’s begin by comparing the equation to the general form $y = A\sin(Bx - C) + D.$
+Vamos começar comparando a equação com a forma geral $y = A\sin(Bx - C) + D.$
 
-$A = 3,$ so the amplitude is $|A| = 3.$
+$A = 3,$ então a amplitude é $|A| = 3.$
 
-Next, $B = 2,$ so the period is $P = \frac{2\pi}{|B|} = \frac{2\pi}{2} = \pi.$
+Em seguida, $B = 2,$ então o período é $P = \frac{2\pi}{|B|} = \frac{2\pi}{2} = \pi.$
 
-There is no added constant inside the parentheses, so $C = 0$ and the phase shift is $\frac{C}{B} = \frac{0}{2} = 0.$
+Não há constante adicionada dentro dos parênteses, então $C = 0$ e o deslocamento de fase é $\frac{C}{B} = \frac{0}{2} = 0.$
 
-Finally, $D = 1,$ so the midline is $y = 1.$
+Por fim, $D = 1,$ então a linha média é $y = 1.$
 
-#### Analysis
+#### Análise
 
-Inspecting the graph, we can determine that the period is $\pi,$ the midline is $y = 1,$ and the amplitude is 3. See Figure 14.
+Inspecionando o gráfico, podemos determinar que o período é $\pi,$ a linha média é $y = 1,$ e a amplitude é 3. Veja a Figura 14.
 
-*Figure 14*
+*Figura 14*
 
-### Try It \#5
+### Tente você \#5
 
-Determine the midline, amplitude, period, and phase shift of the function $y = \frac{1}{2}\cos\left( {\frac{x}{3} - \frac{\pi}{3}} \right).$
+Determine a linha média, a amplitude, o período e o deslocamento de fase da função $y = \frac{1}{2}\cos\left( {\frac{x}{3} - \frac{\pi}{3}} \right).$
 
-### Example 6
+### Exemplo 6
 
-#### Identifying the Equation for a Sinusoidal Function from a Graph
+#### Identificando a equação de uma função senoidal a partir de um gráfico
 
-Determine the formula for the cosine function in Figure 15.
+Determine a fórmula da função cosseno na Figura 15.
 
-*Figure 15*
+*Figura 15*
 
-#### Solution
+#### Solução
 
-To determine the equation, we need to identify each value in the general form of a sinusoidal function.
+Para determinar a equação, precisamos identificar cada valor na forma geral de uma função senoidal.
 
 $$
 \begin{array}{l}
@@ -309,110 +309,110 @@ $$
 \end{array}
 $$
 
-The graph could represent either a sine or a cosine function that is shifted and/or reflected. When $x = 0,$ the graph has an extreme point, $\left( {0,0} \right).$ Since the cosine function has an extreme point for $x = 0,$ let us write our equation in terms of a cosine function.
+O gráfico pode representar uma função seno ou cosseno que está deslocada e/ou refletida. Quando $x = 0,$ o gráfico tem um ponto extremo, $\left( {0,0} \right).$ Como a função cosseno tem um ponto extremo para $x = 0,$ vamos escrever nossa equação em termos de uma função cosseno.
 
-Let’s start with the midline. We can see that the graph rises and falls an equal distance above and below $y = 0.5.$ This value, which is the midline, is $D$ in the equation, so $D = 0.5.$
+Vamos começar pela linha média. Podemos ver que o gráfico sobe e desce a mesma distância acima e abaixo de $y = 0.5.$ Esse valor, que é a linha média, é $D$ na equação, então $D = 0.5.$
 
-The greatest distance above and below the midline is the amplitude. The maxima are 0.5 units above the midline and the minima are 0.5 units below the midline. So $|A| = 0.5.$ Another way we could have determined the amplitude is by recognizing that the difference between the height of local maxima and minima is 1, so $|A| = \frac{1}{2} = 0.5.$ Also, the graph is reflected about the *x*-axis so that $A = - 0.5.$
+A maior distância acima e abaixo da linha média é a amplitude. Os máximos estão 0,5 unidades acima da linha média e os mínimos estão 0,5 unidades abaixo da linha média. Então $|A| = 0.5.$ Outra forma de determinar a amplitude seria reconhecer que a diferença entre a altura dos máximos e mínimos locais é 1, então $|A| = \frac{1}{2} = 0.5.$ Além disso, o gráfico está refletido em relação ao eixo *x*, de modo que $A = - 0.5.$
 
-The graph is not horizontally stretched or compressed, so $B = 1;$ and the graph is not shifted horizontally, so $C = 0.$
+O gráfico não está alongado nem comprimido horizontalmente, então $B = 1;$ e o gráfico não está deslocado horizontalmente, então $C = 0.$
 
-Putting this all together,
+Juntando tudo,
 
 $$
-g(x) = - 0.5\cos(x) + 0.5
+g(x) = - 0,5\cos(x) + 0,5
 $$
 
-### Try It \#6
+### Tente você \#6
 
-Determine the formula for the sine function in Figure 16.
+Determine a fórmula da função seno na Figura 16.
 
-*Figure 16*
+*Figura 16*
 
-### Example 7
+### Exemplo 7
 
-#### Identifying the Equation for a Sinusoidal Function from a Graph
+#### Identificando a equação de uma função senoidal a partir de um gráfico
 
-Determine the equation for the sinusoidal function in Figure 17.
+Determine a equação da função senoidal na Figura 17.
 
-*Figure 17*
+*Figura 17*
 
-#### Solution
+#### Solução
 
-With the highest value at 1 and the lowest value at $-5,$ the midline will be halfway between at $-2.$ So $D = -2.$
+Com o valor mais alto em 1 e o valor mais baixo em $-5,$ a linha média estará a meio caminho entre eles, em $-2.$ Então $D = -2.$
 
-The distance from the midline to the highest or lowest value gives an amplitude of $|A| = 3.$
+A distância da linha média ao valor mais alto ou mais baixo dá uma amplitude de $|A| = 3.$
 
-The period of the graph is 6, which can be measured from the peak at $x = 1$ to the next peak at $x = 7,$ or from the distance between the lowest points. Therefore, $P = \frac{2\pi}{|B|} = 6.$ Using the positive value for $B,$ we find that
+O período do gráfico é 6, o que pode ser medido do pico em $x = 1$ até o próximo pico em $x = 7,$ ou pela distância entre os pontos mais baixos. Portanto, $P = \frac{2\pi}{|B|} = 6.$ Usando o valor positivo para $B,$ encontramos que
 
 $$
 B = \frac{2\pi}{P} = \frac{2\pi}{6} = \frac{\pi}{3}
 $$
 
-So far, our equation is either $y = 3\sin\left( {\frac{\pi}{3}x - C} \right) - 2$ or $y = 3\cos\left( {\frac{\pi}{3}x - C} \right) - 2.$ For the shape and shift, we have more than one option. We could write this as any one of the following:
+Até agora, nossa equação é $y = 3\sin\left( {\frac{\pi}{3}x - C} \right) - 2$ ou $y = 3\cos\left( {\frac{\pi}{3}x - C} \right) - 2.$ Para a forma e o deslocamento, temos mais de uma opção. Poderíamos escrever isso como qualquer uma das seguintes:
 
-- a cosine shifted to the right
-- a negative cosine shifted to the left
-- a sine shifted to the left
-- a negative sine shifted to the right
+- um cosseno deslocado para a direita
+- um cosseno negativo deslocado para a esquerda
+- um seno deslocado para a esquerda
+- um seno negativo deslocado para a direita
 
-Choosing to use the cosine function, we observe that the peak, which would normally be at $x = 0$, is at $x = 1$, and given the horizontal compression factor of $\frac{\pi}{3}$, we get $C = 1 \cdot \frac{\pi}{3} = \frac{\pi}{3}$.
+Escolhendo usar a função cosseno, observamos que o pico, que normalmente estaria em $x = 0$, está em $x = 1$, e dado o fator de compressão horizontal de $\frac{\pi}{3}$, obtemos $C = 1 \cdot \frac{\pi}{3} = \frac{\pi}{3}$.
 
-While any of these would be correct, the cosine shifts are easier to work with than the sine shifts in this case because they involve integer values. So our function becomes
-
-$$
-y = 3\cos\left( {\frac{\pi}{3}x - \frac{\pi}{3}} \right) - 2\text{~or~}y = - 3\cos\left( {\frac{\pi}{3}x + \frac{2\pi}{3}} \right) - 2
-$$
-
-Again, these functions are equivalent, so both yield the same graph.
-
-### Try It \#7
-
-Write a formula for the function graphed in Figure 18.
-
-*Figure 18*
-
-### Graphing Variations of *y* = sin *x* and *y* = cos *x*
-
-Throughout this section, we have learned about types of variations of sine and cosine functions and used that information to write equations from graphs. Now we can use the same information to create graphs from equations.
-
-Instead of focusing on the general form equations
+Embora qualquer uma dessas opções estaria correta, os deslocamentos do cosseno são mais fáceis de trabalhar do que os deslocamentos do seno neste caso, porque envolvem valores inteiros. Então nossa função se torna
 
 $$
-y = A\sin\left( {Bx - C} \right) + D\text{~and~}y = A\cos\left( {Bx - C} \right) + D,
+y = 3\cos\left( {\frac{\pi}{3}x - \frac{\pi}{3}} \right) - 2\text{~ou~}y = - 3\cos\left( {\frac{\pi}{3}x + \frac{2\pi}{3}} \right) - 2
 $$
 
-we will let $C = 0$ and $D = 0$ and work with a simplified form of the equations in the following examples.
+Novamente, essas funções são equivalentes, então ambas produzem o mesmo gráfico.
 
-### How To
+### Tente você \#7
 
-**Given the function $y = A\sin\left( {Bx} \right),$ sketch its graph.**
+Escreva uma fórmula para a função representada graficamente na Figura 18.
 
-1.  Identify the amplitude, $|A|.$
-2.  Identify the period, $P = \frac{2\pi}{|B|}.$
-3.  Start at the origin, with the function increasing to the right if $A$ is positive or decreasing if $A$ is negative.
-4.  At $x = \frac{\pi}{2|B|}$ there is a local maximum for $A > 0$ or a minimum for $A < 0,$ with $y = A.$
-5.  The curve returns to the *x*-axis at $x = \frac{\pi}{|B|}.$
-6.  There is a local minimum for $A > 0$ (maximum for $A < 0$ ) at $x = \frac{3\pi}{2|B|}$ with $y = -A.$
-7.  The curve returns again to the *x*-axis at $x = \frac{2\pi}{|B|}.$
+*Figura 18*
 
-CONTINUE HERE
+### Gráficos de variações de *y* = sen *x* e *y* = cos *x*
 
-### Example 8
+Ao longo desta seção, aprendemos sobre tipos de variações das funções seno e cosseno e usamos essas informações para escrever equações a partir de gráficos. Agora podemos usar as mesmas informações para criar gráficos a partir de equações.
 
-#### Graphing a Function and Identifying the Amplitude and Period
+Em vez de nos concentrarmos nas equações da forma geral
 
-Sketch a graph of $f(x) = - 2\sin\left( \frac{\pi x}{2} \right).$
+$$
+y = A\sin\left( {Bx - C} \right) + D\text{~e~}y = A\cos\left( {Bx - C} \right) + D,
+$$
 
-#### Solution
+vamos fazer $C = 0$ e $D = 0$ e trabalhar com uma forma simplificada das equações nos exemplos a seguir.
 
-Let’s begin by comparing the equation to the form $y = A\sin(Bx).$
+### Como fazer
 
-- *Step 1.* We can see from the equation that $A = - 2,$ so the amplitude is 2.
+**Dada a função $y = A\sin\left( {Bx} \right),$ esboce seu gráfico.**
+
+1.  Identifique a amplitude, $|A|.$
+2.  Identifique o período, $P = \frac{2\pi}{|B|}.$
+3.  Comece na origem, com a função crescendo para a direita se $A$ for positivo ou decrescendo se $A$ for negativo.
+4.  Em $x = \frac{\pi}{2|B|}$ há um máximo local para $A > 0$ ou um mínimo para $A < 0,$ com $y = A.$
+5.  A curva retorna ao eixo *x* em $x = \frac{\pi}{|B|}.$
+6.  Há um mínimo local para $A > 0$ (máximo para $A < 0$ ) em $x = \frac{3\pi}{2|B|}$ com $y = -A.$
+7.  A curva retorna novamente ao eixo *x* em $x = \frac{2\pi}{|B|}.$
+
+CONTINUE AQUI
+
+### Exemplo 8
+
+#### Representando graficamente uma função e identificando a amplitude e o período
+
+Esboce um gráfico de $f(x) = - 2\sin\left( \frac{\pi x}{2} \right).$
+
+#### Solução
+
+Vamos começar comparando a equação com a forma $y = A\sin(Bx).$
+
+- *Passo 1.* Podemos ver na equação que $A = - 2,$ então a amplitude é 2.
   ``` math
   |A| = 2
   ```
-- *Step 2.* The equation shows that $B = \frac{\pi}{2},$ so the period is
+- *Passo 2.* A equação mostra que $B = \frac{\pi}{2},$ então o período é
   ``` math
   \begin{array}{l}
   {P = \frac{2\pi}{\frac{\pi}{2}}} \\
@@ -420,166 +420,166 @@ Let’s begin by comparing the equation to the form $y = A\sin(Bx).$
   {= 4}
   \end{array}
   ```
-- *Step 3.* Because $A$ is negative, the graph descends as we move to the right of the origin.
-- *Step 4–7.* The *x*-intercepts are at the beginning of one period, $x = 0,$ the horizontal midpoints are at $x = 2$ and at the end of one period at $x = 4.$
+- *Passo 3.* Como $A$ é negativo, o gráfico desce à medida que nos movemos para a direita da origem.
+- *Passos 4–7.* As interseções com o eixo *x* estão no início de um período, $x = 0,$ os pontos médios horizontais estão em $x = 2$ e no fim de um período em $x = 4.$
 
-The quarter points include the minimum at $x = 1$ and the maximum at $x = 3.$ A local minimum will occur 2 units below the midline, at $x = 1,$ and a local maximum will occur at 2 units above the midline, at $x = 3.$ Figure 19 shows the graph of the function.
+Os pontos de quarto de período incluem o mínimo em $x = 1$ e o máximo em $x = 3.$ Um mínimo local ocorrerá 2 unidades abaixo da linha média, em $x = 1,$ e um máximo local ocorrerá 2 unidades acima da linha média, em $x = 3.$ A Figura 19 mostra o gráfico da função.
 
-*Figure 19*
+*Figura 19*
 
-### Try It \#8
+### Tente você \#8
 
-Sketch a graph of $g(x) = - 0.8\cos\left( {2x} \right).$ Determine the midline, amplitude, period, and phase shift.
+Esboce um gráfico de $g(x) = - 0,8\cos\left( {2x} \right).$ Determine a linha média, a amplitude, o período e o deslocamento de fase.
 
-### How To
+### Como fazer
 
-**Given a sinusoidal function with a phase shift and a vertical shift, sketch its graph.**
+**Dada uma função senoidal com deslocamento de fase e deslocamento vertical, esboce seu gráfico.**
 
-1.  Express the function in the general form $y = A\sin(Bx - C) + D\text{~or~}y = A\cos(Bx - C) + D.$
-2.  Identify the amplitude, $|A|.$
-3.  Identify the period, $P = \frac{2\pi}{|B|}.$
-4.  Identify the phase shift, $\frac{C}{B}.$
-5.  Draw the graph of $f(x) = A\sin\left( {Bx} \right)$ shifted to the right or left by $\frac{C}{B}$ and up or down by $D.$
+1.  Expresse a função na forma geral $y = A\sin(Bx - C) + D\text{~ou~}y = A\cos(Bx - C) + D.$
+2.  Identifique a amplitude, $|A|.$
+3.  Identifique o período, $P = \frac{2\pi}{|B|}.$
+4.  Identifique o deslocamento de fase, $\frac{C}{B}.$
+5.  Desenhe o gráfico de $f(x) = A\sin\left( {Bx} \right)$ deslocado para a direita ou para a esquerda em $\frac{C}{B}$ e para cima ou para baixo em $D.$
 
-### Example 9
+### Exemplo 9
 
-#### Graphing a Transformed Sinusoid
+#### Representando graficamente uma senoide transformada
 
-Sketch a graph of $f(x) = 3\sin\left( {\frac{\pi}{4}x - \frac{\pi}{4}} \right).$
+Esboce um gráfico de $f(x) = 3\sin\left( {\frac{\pi}{4}x - \frac{\pi}{4}} \right).$
 
-#### Solution
+#### Solução
 
-- *Step 1.* The function is already written in general form: $f(x) = 3\sin\left( {\frac{\pi}{4}x - \frac{\pi}{4}} \right).$ This graph will have the shape of a sine function, starting at the midline and increasing to the right.
+- *Passo 1.* A função já está escrita na forma geral: $f(x) = 3\sin\left( {\frac{\pi}{4}x - \frac{\pi}{4}} \right).$ Este gráfico terá a forma de uma função seno, começando na linha média e crescendo para a direita.
 
-- *Step 2.* $|A| = |3| = 3.$ The amplitude is 3.
+- *Passo 2.* $|A| = |3| = 3.$ A amplitude é 3.
 
-- *Step 3.* Since $|B| = \left| \frac{\pi}{4} \right| = \frac{\pi}{4},$ we determine the period as follows.
+- *Passo 3.* Como $|B| = \left| \frac{\pi}{4} \right| = \frac{\pi}{4},$ determinamos o período da seguinte forma.
   ``` math
   P = \frac{2\pi}{|B|} = \frac{2\pi}{\frac{\pi}{4}} = 2\pi \cdot \frac{4}{\pi} = 8
   ```
 
-  The period is 8.
+  O período é 8.
 
-- *Step 4.* Since $C = \frac{\pi}{4},$ the phase shift is
+- *Passo 4.* Como $C = \frac{\pi}{4},$ o deslocamento de fase é
   ``` math
   \frac{C}{B} = \frac{\frac{\pi}{4}}{\frac{\pi}{4}} = 1.
   ```
 
-  The phase shift is 1 unit.
+  O deslocamento de fase é 1 unidade.
 
-- *Step 5.* Figure 20 shows the graph of the function.
+- *Passo 5.* A Figura 20 mostra o gráfico da função.
 
-  *Figure 20 A horizontally compressed, vertically stretched, and horizontally shifted sinusoid*
+  *Figura 20 Uma senoide comprimida horizontalmente, alongada verticalmente e deslocada horizontalmente*
 
-### Try It \#9
+### Tente você \#9
 
-Draw a graph of $g(x) = - 2\cos\left( {\frac{\pi}{3}x + \frac{\pi}{6}} \right).$ Determine the midline, amplitude, period, and phase shift.
+Desenhe um gráfico de $g(x) = - 2\cos\left( {\frac{\pi}{3}x + \frac{\pi}{6}} \right).$ Determine a linha média, a amplitude, o período e o deslocamento de fase.
 
-### Example 10
+### Exemplo 10
 
-#### Identifying the Properties of a Sinusoidal Function
+#### Identificando as propriedades de uma função senoidal
 
-Given $y = - 2\cos\left( {\frac{\pi}{2}x + \pi} \right) + 3,$ determine the amplitude, period, phase shift, and vertical shift. Then graph the function.
+Dada $y = - 2\cos\left( {\frac{\pi}{2}x + \pi} \right) + 3,$ determine a amplitude, o período, o deslocamento de fase e o deslocamento vertical. Em seguida, faça o gráfico da função.
 
-#### Solution
+#### Solução
 
-Begin by comparing the equation to the general form and use the steps outlined in Example 9.
+Comece comparando a equação com a forma geral e use os passos descritos no Exemplo 9.
 
 $$
 y = A\cos\left( {Bx - C} \right) + D
 $$
 
-- *Step 1.* The function is already written in general form.
-- *Step 2.* Since $A = - 2,$ the amplitude is $|A| = 2.$
-- *Step 3.* $|B| = \frac{\pi}{2},$ so the period is $P = \frac{2\pi}{|B|} = \frac{2\pi}{\frac{\pi}{2}} = 2\pi \cdot \frac{2}{\pi} = 4.$ The period is 4.
-- *Step 4.* $C = - \pi,$ so we calculate the phase shift as $\frac{C}{B} = \frac{- \pi,}{\frac{\pi}{2}} = - \pi \cdot \frac{2}{\pi} = - 2.$ The phase shift is $- 2.$
-- *Step 5.* $D = 3,$ so the midline is $y = 3\text{,\,}$ and the vertical shift is up 3.
+- *Passo 1.* A função já está escrita na forma geral.
+- *Passo 2.* Como $A = - 2,$ a amplitude é $|A| = 2.$
+- *Passo 3.* $|B| = \frac{\pi}{2},$ então o período é $P = \frac{2\pi}{|B|} = \frac{2\pi}{\frac{\pi}{2}} = 2\pi \cdot \frac{2}{\pi} = 4.$ O período é 4.
+- *Passo 4.* $C = - \pi,$ então calculamos o deslocamento de fase como $\frac{C}{B} = \frac{- \pi,}{\frac{\pi}{2}} = - \pi \cdot \frac{2}{\pi} = - 2.$ O deslocamento de fase é $- 2.$
+- *Passo 5.* $D = 3,$ então a linha média é $y = 3\text{,\,}$ e o deslocamento vertical é 3 para cima.
 
-Since $A$ is negative, the graph of the cosine function has been reflected about the *x*-axis.
+Como $A$ é negativo, o gráfico da função cosseno foi refletido em relação ao eixo *x*.
 
-Figure 21 shows one cycle of the graph of the function.
+A Figura 21 mostra um ciclo do gráfico da função.
 
-*Figure 21*
+*Figura 21*
 
-### Using Transformations of Sine and Cosine Functions
+### Usando transformações das funções seno e cosseno
 
-We can use the transformations of sine and cosine functions in numerous applications. As mentioned at the beginning of the chapter, circular motion can be modeled using either the sine or cosine function.
+Podemos usar as transformações das funções seno e cosseno em inúmeras aplicações. Como mencionado no início do capítulo, o movimento circular pode ser modelado usando a função seno ou a função cosseno.
 
-### Example 11
+### Exemplo 11
 
-#### Finding the Vertical Component of Circular Motion
+#### Encontrando a componente vertical do movimento circular
 
-A point rotates around a circle of radius 3 centered at the origin. Sketch a graph of the *y*-coordinate of the point as a function of the angle of rotation.
+Um ponto gira em torno de um círculo de raio 3 centrado na origem. Esboce um gráfico da coordenada *y* do ponto em função do ângulo de rotação.
 
-#### Solution
+#### Solução
 
-Recall that, for a point on a circle of radius *r*, the *y*-coordinate of the point is $y = r\;\sin(x),$ so in this case, we get the equation $y(x) = 3\;\sin(x).$ The constant 3 causes a vertical stretch of the *y*-values of the function by a factor of 3, which we can see in the graph in Figure 22.
+Lembre-se de que, para um ponto em um círculo de raio *r*, a coordenada *y* do ponto é $y = r\;\sin(x),$ então neste caso, obtemos a equação $y(x) = 3\;\sin(x).$ A constante 3 causa um alongamento vertical dos valores de *y* da função por um fator de 3, o que podemos ver no gráfico da Figura 22.
 
-*Figure 22*
+*Figura 22*
 
-#### Analysis
+#### Análise
 
-Notice that the period of the function is still $2\pi;$ as we travel around the circle, we return to the point $\left( {3,0} \right)$ for $x = 2\pi,4\pi,6\pi,...$ Because the outputs of the graph will now oscillate between $-3$ and 3, the amplitude of the sine wave is 3.
+Observe que o período da função ainda é $2\pi;$ à medida que percorremos o círculo, retornamos ao ponto $\left( {3,0} \right)$ para $x = 2\pi,4\pi,6\pi,...$ Como as saídas do gráfico agora oscilarão entre $-3$ e 3, a amplitude da onda senoidal é 3.
 
-### Try It \#10
+### Tente você \#10
 
-What is the amplitude of the function $f(x) = 7\cos(x)?$ Sketch a graph of this function.
+Qual é a amplitude da função $f(x) = 7\cos(x)?$ Esboce um gráfico dessa função.
 
-### Example 12
+### Exemplo 12
 
-#### Finding the Vertical Component of Circular Motion
+#### Encontrando a componente vertical do movimento circular
 
-A circle with radius 3 ft is mounted with its center 4 ft off the ground. The point closest to the ground is labeled *P*, as shown in Figure 23. Sketch a graph of the height above the ground of the point $P$ as the circle is rotated; then find a function that gives the height in terms of the angle of rotation.
+Um círculo com raio de 3 metros está montado com seu centro a 4 metros do chão. O ponto mais próximo do chão é rotulado *P*, como mostra a Figura 23. Esboce um gráfico da altura acima do chão do ponto $P$ à medida que o círculo gira; em seguida, encontre uma função que forneça a altura em termos do ângulo de rotação.
 
-*Figure 23*
+*Figura 23*
 
-#### Solution
+#### Solução
 
-Sketching the height, we note that it will start 1 ft above the ground, then increase up to 7 ft above the ground, and continue to oscillate 3 ft above and below the center value of 4 ft, as shown in Figure 24.
+Esboçando a altura, observamos que ela começará 1 metro acima do chão, depois aumentará até 7 metros acima do chão, e continuará a oscilar 3 metros acima e abaixo do valor central de 4 metros, como mostra a Figura 24.
 
-*Figure 24*
+*Figura 24*
 
-Although we could use a transformation of either the sine or cosine function, we start by looking for characteristics that would make one function easier to use than the other. Let’s use a cosine function because it starts at the highest or lowest value, while a sine function starts at the middle value. A standard cosine starts at the highest value, and this graph starts at the lowest value, so we need to incorporate a vertical reflection.
+Embora pudéssemos usar uma transformação da função seno ou da função cosseno, começamos procurando características que tornariam uma função mais fácil de usar do que a outra. Vamos usar uma função cosseno porque ela começa no valor mais alto ou mais baixo, enquanto uma função seno começa no valor médio. Um cosseno padrão começa no valor mais alto, e este gráfico começa no valor mais baixo, então precisamos incorporar uma reflexão vertical.
 
-Second, we see that the graph oscillates 3 above and below the center, while a basic cosine has an amplitude of 1, so this graph has been vertically stretched by 3, as in the last example.
+Em segundo lugar, vemos que o gráfico oscila 3 acima e abaixo do centro, enquanto um cosseno básico tem amplitude 1, então este gráfico foi alongado verticalmente por 3, como no último exemplo.
 
-Finally, to move the center of the circle up to a height of 4, the graph has been vertically shifted up by 4. Putting these transformations together, we find that
+Por fim, para mover o centro do círculo até uma altura de 4, o gráfico foi deslocado verticalmente para cima em 4. Juntando essas transformações, encontramos que
 
 $$
 y = - 3\cos(x) + 4
 $$
 
-### Try It \#11
+### Tente você \#11
 
-A weight is attached to a spring that is then hung from a board, as shown in Figure 25. As the spring oscillates up and down, the position $y$ of the weight relative to the board ranges from $-1$ in. (at time $x = 0)$ to $-7$ in. (at time $x = \pi)$ below the board. Assume the position of $y$ is given as a sinusoidal function of $x.$ Sketch a graph of the function, and then find a cosine function that gives the position $y$ in terms of $x.$
+Um peso é preso a uma mola que é então pendurada em uma tábua, como mostra a Figura 25. À medida que a mola oscila para cima e para baixo, a posição $y$ do peso em relação à tábua varia de $-1$ cm (no tempo $x = 0)$ a $-7$ cm (no tempo $x = \pi)$ abaixo da tábua. Suponha que a posição de $y$ seja dada como uma função senoidal de $x.$ Esboce um gráfico da função e, em seguida, encontre uma função cosseno que forneça a posição $y$ em termos de $x.$
 
-*Figure 25*
+*Figura 25*
 
-### Example 13
+### Exemplo 13
 
-#### Determining a Rider’s Height on a Ferris Wheel
+#### Determinando a altura de um passageiro em uma roda-gigante
 
-The London Eye is a huge Ferris wheel with a diameter of 135 meters (443 feet). It completes one rotation every 30 minutes. Riders board from a platform 2 meters above the ground. Express a rider’s height above ground as a function of time in minutes.
+O London Eye é uma enorme roda-gigante com diâmetro de 135 metros. Ela completa uma rotação a cada 30 minutos. Os passageiros embarcam de uma plataforma 2 metros acima do chão. Expresse a altura de um passageiro acima do chão em função do tempo em minutos.
 
-#### Solution
+#### Solução
 
-With a diameter of 135 m, the wheel has a radius of 67.5 m. The height will oscillate with amplitude 67.5 m above and below the center.
+Com um diâmetro de 135 m, a roda tem um raio de 67,5 m. A altura oscilará com amplitude de 67,5 m acima e abaixo do centro.
 
-Passengers board 2 m above ground level, so the center of the wheel must be located $67.5 + 2 = 69.5$ m above ground level. The midline of the oscillation will be at 69.5 m.
+Os passageiros embarcam 2 m acima do nível do chão, então o centro da roda deve estar localizado $67,5 + 2 = 69,5$ m acima do nível do chão. A linha média da oscilação estará em 69,5 m.
 
-The wheel takes 30 minutes to complete 1 revolution, so the height will oscillate with a period of 30 minutes.
+A roda leva 30 minutos para completar 1 revolução, então a altura oscilará com um período de 30 minutos.
 
-Lastly, because the rider boards at the lowest point, the height will start at the smallest value and increase, following the shape of a vertically reflected cosine curve.
+Por fim, como o passageiro embarca no ponto mais baixo, a altura começará no menor valor e aumentará, seguindo a forma de uma curva cosseno refletida verticalmente.
 
-- Amplitude: 67.5, so $A = 67.5$
-- Midline: 69.5, so $D = 69.5$
-- Period: 30, so $B = \frac{2\pi}{30} = \frac{\pi}{15}$
-- Shape: ${-cos}(t)$
+- Amplitude: 67,5, então $A = 67,5$
+- Linha média: 69,5, então $D = 69,5$
+- Período: 30, então $B = \frac{2\pi}{30} = \frac{\pi}{15}$
+- Forma: ${-cos}(t)$
 
-An equation for the rider’s height would be
+Uma equação para a altura do passageiro seria
 
 $$
-y = - 67.5\cos\left( {\frac{\pi}{15}t} \right) + 69.5
+y = - 67,5\cos\left( {\frac{\pi}{15}t} \right) + 69,5
 $$
 
-where $t$ is in minutes and $y$ is measured in meters.
+onde $t$ está em minutos e $y$ é medido em metros.

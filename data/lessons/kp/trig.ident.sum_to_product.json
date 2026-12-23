@@ -1,29 +1,29 @@
 [
   {
-    "label": "The four sums",
-    "section": "The four sums",
+    "label": "As quatro somas",
+    "section": "As quatro somas",
     "subgoals": [
-      "Average the two angles",
-      "Halve the difference",
-      "Choose the pair of factors by the case"
+      "Calcular a média dos dois ângulos",
+      "Dividir a diferença pela metade",
+      "Escolher o par de fatores conforme o caso"
     ]
   },
   {
-    "label": "Deriving them",
-    "section": "Deriving them",
+    "label": "Deduzindo-as",
+    "section": "Deduzindo-as",
     "subgoals": [
-      "Write the angles around their average",
-      "Add and subtract the product formulas",
-      "Solve for the sum or difference"
+      "Escrever os ângulos em torno de sua média",
+      "Somar e subtrair as fórmulas de produto",
+      "Isolar a soma ou a diferença"
     ]
   },
   {
-    "label": "Uses",
-    "section": "Uses",
+    "label": "Aplicações",
+    "section": "Usos",
     "subgoals": [
-      "Turn interference into an envelope",
-      "Read the beat frequency",
-      "Factor an equation into solvable cases"
+      "Transformar a interferência em uma envoltória",
+      "Identificar a frequência de batimento",
+      "Fatorar uma equação em casos solucionáveis"
     ]
   }
 ]

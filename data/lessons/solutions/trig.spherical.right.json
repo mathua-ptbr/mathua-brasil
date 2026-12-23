@@ -1,19 +1,19 @@
 {
   "concept": "trig.spherical.right",
-  "setup": "A right spherical triangle has one right angle, and two of its other parts are given.",
+  "setup": "Um triângulo esférico retângulo tem um ângulo reto, e duas de suas outras partes são dadas.",
   "steps": [
     {
       "fact": "",
-      "say": "In a right spherical triangle the Napier rules link the five remaining parts, so any two of them fix the rest."
+      "say": "Em um triângulo esférico retângulo, as regras de Napier relacionam as cinco partes restantes, de modo que quaisquer duas delas determinam as demais."
     },
     {
       "fact": "",
-      "say": "The rule for the hypotenuse is cos c = cos a cos b, and the rule for an oblique angle is cos A = cos a sin B."
+      "say": "A regra para a hipotenusa é cos c = cos a cos b, e a regra para um ângulo oblíquo é cos A = cos a sin B."
     },
     {
       "fact": "",
-      "say": "An inverse cosine returns the angle in degrees, and when both oblique angles are given their sum follows by plain addition."
+      "say": "O arco-cosseno retorna o ângulo em graus e, quando os dois ângulos oblíquos são dados, sua soma é obtida por simples adição."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

@@ -1,16 +1,16 @@
 [
   {
-    "label": "Period from the Coefficient",
-    "section": "Period from the Coefficient",
+    "label": "Período a partir do coeficiente",
+    "section": "Período a partir do Coeficiente",
     "subgoals": [
-      "For y = sin(bx), the period is 360/b degrees, or 2 pi/b radians.",
-      "For y = cos(bx), the same rule applies.",
-      "The period is always positive, so use the absolute value of b."
+      "Para y = sin(bx), o período é 360/b graus, ou 2 pi/b radianos.",
+      "Para y = cos(bx), a mesma regra se aplica.",
+      "O período é sempre positivo, então use o valor absoluto de b."
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "Frequency counts the cycles in one turn",
-      "caption": "The coefficient B is the angular frequency. On 0 ≤ x ≤ 2π the graph of y = sin(3x) completes three full cycles, while y = sin x completes one.",
+      "title": "A frequência conta os ciclos em uma volta",
+      "caption": "O coeficiente B é a frequência angular. Em 0 ≤ x ≤ 2π, o gráfico de y = sin(3x) completa três ciclos completos, enquanto y = sin x completa um.",
       "params": {
         "form": "sin",
         "amplitude": 1,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "How many full cycles does y = sin(3x) complete on 0 ≤ x ≤ 2π?",
+        "question": "Quantos ciclos completos y = sin(3x) completa em 0 ≤ x ≤ 2π?",
         "options": [
           "3",
           "1/3",
           "6"
         ],
         "answer": 0,
-        "explain": "One cycle takes 2π/3, and three of those fit in 2π. The coefficient 3 multiplies the number of cycles, not the period directly."
+        "explain": "Um ciclo leva 2π/3, e três deles cabem em 2π. O coeficiente 3 multiplica o número de ciclos, não o período diretamente."
       }
     }
   },
   {
-    "label": "Frequency",
-    "section": "Frequency",
+    "label": "Frequência",
+    "section": "Frequência",
     "subgoals": [
-      "Frequency is the number of cycles in one unit of the horizontal variable.",
-      "A period of 180 degrees corresponds to two cycles in 360 degrees, so the frequency is two per full turn.",
-      "In applications, frequency is often measured in hertz, which counts cycles per second."
+      "A frequência é o número de ciclos em uma unidade da variável horizontal.",
+      "Um período de 180 graus corresponde a dois ciclos em 360 graus, então a frequência é dois por volta completa.",
+      "Em aplicações, a frequência é frequentemente medida em hertz, que conta ciclos por segundo."
     ]
   },
   {
-    "label": "Comparing Graphs",
-    "section": "Comparing Graphs",
+    "label": "Comparando gráficos",
+    "section": "Comparando Gráficos",
     "subgoals": [
-      "Two sine graphs with different b values have different periods but the same shape and amplitude.",
-      "The graph with the larger coefficient completes more cycles in the same window.",
-      "A phase shift changes where a cycle starts but not how long it lasts."
+      "Dois gráficos de seno com valores diferentes de b têm períodos diferentes, mas a mesma forma e amplitude.",
+      "O gráfico com o maior coeficiente completa mais ciclos na mesma janela.",
+      "Um deslocamento de fase muda onde um ciclo começa, mas não quanto tempo ele dura."
     ]
   }
 ]

@@ -1,16 +1,16 @@
 [
   {
-    "label": "The four parameters",
-    "section": "The four parameters",
+    "label": "Os quatro parâmetros",
+    "section": "Os quatro parâmetros",
     "subgoals": [
-      "Read the outside coefficient as amplitude",
-      "Read the inside coefficient as period",
-      "Read the two constants as shifts"
+      "Ler o coeficiente externo como amplitude",
+      "Ler o coeficiente interno como período",
+      "Ler as duas constantes como deslocamentos"
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "Four parameters, four visible changes",
-      "caption": "The four numbers act independently: A = 2 doubles the height, B = 2 halves the period to π, C = π/2 shifts the wave right, and D = 1 raises the midline to y = 1.",
+      "title": "Quatro parâmetros, quatro mudanças visíveis",
+      "caption": "Os quatro números agem de forma independente: A = 2 dobra a altura, B = 2 reduz o período à metade, para π, C = π/2 desloca a onda para a direita e D = 1 eleva a linha média para y = 1.",
       "params": {
         "form": "sin",
         "amplitude": 2,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "For y = 2 sin(2(x − π/2)) + 1, which description is correct?",
+        "question": "Para y = 2 sin(2(x − π/2)) + 1, qual descrição está correta?",
         "options": [
-          "Amplitude 1, period 2π, shift left π/2",
-          "Amplitude 2, period 2π, shift right 1",
-          "Amplitude 2, period π, shift right π/2"
+          "Amplitude 1, período 2π, deslocamento para a esquerda π/2",
+          "Amplitude 2, período 2π, deslocamento para a direita 1",
+          "Amplitude 2, período π, deslocamento para a direita π/2"
         ],
         "answer": 2,
-        "explain": "The outside coefficient 2 is the amplitude. The inside coefficient 2 makes the period 2π/2 = π. Subtracting π/2 inside shifts the graph right by π/2, and the outside +1 moves the midline."
+        "explain": "O coeficiente externo 2 é a amplitude. O coeficiente interno 2 faz o período ser 2π/2 = π. Subtrair π/2 dentro desloca o gráfico para a direita em π/2, e o +1 externo move a linha média."
       }
     }
   },
   {
-    "label": "Order of application",
-    "section": "Order of application",
+    "label": "Ordem de aplicação",
+    "section": "Ordem de aplicação",
     "subgoals": [
-      "Factor the inside coefficient out",
-      "Compress and shift horizontally",
-      "Stretch and shift vertically"
+      "Colocar o coeficiente interno em evidência",
+      "Comprimir e deslocar horizontalmente",
+      "Esticar e deslocar verticalmente"
     ]
   },
   {
-    "label": "Recovering an equation from a graph",
-    "section": "Recovering an equation from a graph",
+    "label": "Recuperando uma equação a partir de um gráfico",
+    "section": "Recuperando uma equação a partir de um gráfico",
     "subgoals": [
-      "Measure amplitude and midline",
-      "Measure the period",
-      "Locate a feature for the phase shift"
+      "Medir a amplitude e a linha média",
+      "Medir o período",
+      "Localizar um ponto notável para o deslocamento de fase"
     ]
   }
 ]

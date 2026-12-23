@@ -1,29 +1,29 @@
 [
   {
-    "label": "Arcsine",
-    "section": "Arcsine",
+    "label": "Arco-seno",
+    "section": "Arco-seno",
     "subgoals": [
-      "Confine theta to [-pi/2, pi/2] for invertibility",
-      "Cancel sin(arcsin x) = x on [-1, 1]",
-      "Reject |x| > 1 as outside sine's range"
+      "Restringir teta a [-pi/2, pi/2] para garantir a invertibilidade",
+      "Cancelar sin(arcsin x) = x em [-1, 1]",
+      "Rejeitar |x| > 1 por estar fora da imagem do seno"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Set sin theta = 1/2 inside [-pi/2, pi/2]",
-      "Read theta = pi/6 from standard sine values",
-      "Confirm pi/6 sits in the principal interval"
+      "Definir sin teta = 1/2 dentro de [-pi/2, pi/2]",
+      "Ler teta = pi/6 a partir dos valores notáveis do seno",
+      "Confirmar que pi/6 está no intervalo principal"
     ]
   },
   {
-    "label": "Common values of the arcsine",
-    "section": "Common values of the arcsine",
+    "label": "Valores notáveis do arco-seno",
+    "section": "Valores notáveis do arco-seno",
     "subgoals": [
-      "Recall arcsin(1/2) = pi/6 and arcsin(sqrt(3)/2) = pi/3",
-      "Mirror negatives like arcsin(-1/2) = -pi/6",
-      "Pin endpoints arcsin 0 = 0 and arcsin(+/-1) = +/-pi/2"
+      "Lembrar que arcsin(1/2) = pi/6 e arcsin(sqrt(3)/2) = pi/3",
+      "Espelhar os negativos, como arcsin(-1/2) = -pi/6",
+      "Fixar os extremos arcsin 0 = 0 e arcsin(+/-1) = +/-pi/2"
     ]
   }
 ]

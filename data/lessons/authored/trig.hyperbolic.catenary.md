@@ -1,27 +1,17 @@
-# The catenary curve
+# A curva catenária
 
-A catenary is the curve a uniform chain takes when it hangs under its own weight, written \(y = a\cosh(x/a)\) with the lowest point at \(x = 0\).
+Uma catenária é a curva que uma corrente uniforme assume quando pende sob seu próprio peso, escrita como \(y = a\cosh(x/a)\) com o ponto mais baixo em \(x = 0\).
 
-## The hanging chain equation
+## A equação da corrente pendurada
 
-The constant \(a\) is the tension at the lowest point divided by the weight per unit length, so it
-sets the scale of the whole curve. For \(a = 2\) the equation is \(y = 2\cosh(x/2)\). At the
-lowest point \(x = 0\) the height is two; at \(x = 2\) it is \(2\cosh 1 \approx 3.086\). A large
-scale gives a flat chain, a small one falls away sharply.
+A constante \(a\) é a tração no ponto mais baixo dividida pelo peso por unidade de comprimento, de modo que ela define a escala de toda a curva. Para \(a = 2\) a equação é \(y = 2\cosh(x/2)\). No ponto mais baixo \(x = 0\) a altura é dois; em \(x = 2\) ela é \(2\cosh 1 \approx 3,086\). Uma escala grande produz uma corrente plana; uma escala pequena faz a curva cair acentuadamente.
 
-## Height along the curve
+## Altura ao longo da curva
 
-The height grows symmetrically and almost quadratically near the bottom. At \(x = 4\) the height
-is 7.524, which is 4.438 more than the height at \(x = 2\). The quadratic approximation
-\(a + x^{2}/(2a)\) gives 3 at \(x = 2\), against the exact 3.086. That is close enough to explain
-why a hanging chain can look like a parabola over a short span but far enough to matter over a
-long one.
+A altura cresce de forma simétrica e quase quadrática perto da parte mais baixa. Em \(x = 4\) a altura é 7,524, que é 4,438 a mais que a altura em \(x = 2\). A aproximação quadrática \(a + x^{2}/(2a)\) dá 3 em \(x = 2\), contra o valor exato 3,086. Isso é próximo o suficiente para explicar por que uma corrente pendurada pode parecer uma parábola em um trecho curto, mas distante o bastante para importar em um trecho longo.
 
-## Arc length of a catenary
+## Comprimento de arco de uma catenária
 
-The arc length from the lowest point is \(s = a\sinh(x/a)\), which grows faster than the
-horizontal distance. For \(a = 2\) and \(x = 2\) the length is 2.350. Over the stretch from
-\(x = 0\) to \(x = 4\) the length is \(2\sinh 2 \approx 7.254\), against a straight distance of
-only four.
+O comprimento de arco a partir do ponto mais baixo é \(s = a\sinh(x/a)\), que cresce mais rápido que a distância horizontal. Para \(a = 2\) e \(x = 2\) o comprimento é 2,350. No trecho de \(x = 0\) a \(x = 4\) o comprimento é \(2\sinh 2 \approx 7,254\), contra uma distância em linha reta de apenas quatro.
 
-Height, slope and arc length all come from the same single scale \(a\).
+Altura, inclinação e comprimento de arco vêm todos da mesma escala única \(a\).

@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.machin",
-  "setup": "This instance for Machin's formula publishes [[k]], [[a]].",
+  "setup": "Esta instância da fórmula de Machin publica [[k]], [[a]].",
   "steps": [
     {
       "fact": "k",
-      "say": "Read [[k]] from the generated instance."
+      "say": "Leia [[k]] da instância gerada."
     },
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Machin's formula. The requested value is [[answer]]."
+      "say": "Aplique a relação da fórmula de Machin. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

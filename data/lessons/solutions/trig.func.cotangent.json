@@ -1,19 +1,19 @@
 {
   "concept": "trig.func.cotangent",
-  "setup": "A right triangle has $\\cot\\theta = [[ratio]]$ and a side opposite $\\theta$ of $[[given]]$.",
+  "setup": "Um triângulo retângulo tem $\\cot\\theta = [[ratio]]$ e um cateto oposto a $\\theta$ de $[[given]]$.",
   "steps": [
     {
       "fact": "ratio",
-      "say": "The cotangent is the reciprocal of the tangent, so it is the adjacent side divided by the opposite side. The adjacent side is therefore the cotangent times the opposite side."
+      "say": "A cotangente é o inverso da tangente, então ela é o cateto adjacente dividido pelo cateto oposto. Portanto, o cateto adjacente é a cotangente multiplicada pelo cateto oposto."
     },
     {
       "fact": "given",
-      "say": "The opposite side is $[[given]]$."
+      "say": "O cateto oposto é $[[given]]$."
     },
     {
       "fact": "answer",
-      "say": "Multiplying gives $[[ratio]] \\times [[given]] = [[answer]]$."
+      "say": "Multiplicando, obtemos $[[ratio]] \\times [[given]] = [[answer]]$."
     }
   ],
-  "answer": "So the side adjacent to the angle is $[[answer]]$."
+  "answer": "Então o cateto adjacente ao ângulo é $[[answer]]$."
 }

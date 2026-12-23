@@ -1,15 +1,15 @@
-# Graphs of the Reciprocal Trigonometric Functions
+# Gráficos das funções trigonométricas recíprocas
 
-**Reciprocal graphs:** the graphs of cosecant, secant and cotangent, obtained by taking reciprocals of sine, cosine and tangent, with vertical asymptotes wherever the original vanishes.
+**Gráficos recíprocos:** os gráficos de cossecante, secante e cotangente, obtidos tomando os inversos de seno, cosseno e tangente, com assíntotas verticais onde a função original se anula.
 
-## Reciprocal shape
+## Forma recíproca
 
-The cosecant is one over the sine, so where the sine is large the cosecant is small, and where the sine approaches zero the cosecant grows without bound. The secant is one over the cosine by the same rule, and the cotangent is one over the tangent, or the cosine over the sine. Each reciprocal graph has a vertical asymptote wherever its original is zero, and each passes through the reciprocal of every value the original takes.
+A cossecante é um sobre o seno, então onde o seno é grande a cossecante é pequena, e onde o seno se aproxima de zero a cossecante cresce sem limite. A secante é um sobre o cosseno pela mesma regra, e a cotangente é um sobre a tangente, ou o cosseno sobre o seno. Cada gráfico recíproco tem uma assíntota vertical onde sua função original é zero, e cada um passa pelo inverso de todo valor que a função original assume.
 
-## Ranges and asymptotes
+## Imagens e assíntotas
 
-The sine and cosine never exceed one in absolute value, so their reciprocals never fall below one in absolute value: the range of the cosecant and of the secant is everything at or beyond one in either direction, with nothing in between. The asymptotes of the cosecant are at whole multiples of 180 degrees, and those of the secant at ninety degrees plus whole multiples of 180. The cotangent has asymptotes where the sine vanishes and zeros where the cosine vanishes.
+O seno e o cosseno nunca ultrapassam um em valor absoluto, então seus inversos nunca ficam abaixo de um em valor absoluto: a imagem da cossecante e da secante é tudo o que está em um ou além de um em qualquer direção, sem nada entre esses valores. As assíntotas da cossecante estão em múltiplos inteiros de 180 graus, e as da secante em noventa graus mais múltiplos inteiros de 180. A cotangente tem assíntotas onde o seno se anula e zeros onde o cosseno se anula.
 
-## Reading a graph back
+## Ler um gráfico de volta
 
-Given the graph of a sine, the graph of its cosecant is read by inverting the heights: a maximum of one becomes a minimum of one, a value of one half becomes two, and a zero becomes an asymptote. The curves of the reciprocal always meet the original where the original equals one or minus one, because those values are their own reciprocals. This pointwise reading is enough to sketch any reciprocal graph from the graph of its original.
+Dado o gráfico de um seno, o gráfico de sua cossecante é lido invertendo as alturas: um máximo de um se torna um mínimo de um, um valor de um meio se torna dois, e um zero se torna uma assíntota. As curvas da recíproca sempre encontram a função original onde a original é igual a um ou a menos um, porque esses valores são seus próprios inversos. Essa leitura ponto a ponto é suficiente para esboçar qualquer gráfico recíproco a partir do gráfico de sua função original.

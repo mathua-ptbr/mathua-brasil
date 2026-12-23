@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three forms",
-    "section": "The three forms",
+    "label": "As três formas",
+    "section": "As três formas",
     "subgoals": [
-      "Divide the basic identity by a square",
-      "Read the tangent and secant form",
-      "Read the cotangent and cosecant form"
+      "Divida a identidade fundamental por um quadrado",
+      "Leia a forma com tangente e secante",
+      "Leia a forma com cotangente e cossecante"
     ]
   },
   {
-    "label": "Choosing a form",
-    "section": "Choosing a form",
+    "label": "Escolhendo uma forma",
+    "section": "Escolhendo uma forma",
     "subgoals": [
-      "List the functions present",
-      "Pick the variant that names them",
-      "Substitute and simplify"
+      "Liste as funções presentes",
+      "Escolha a variante que as nomeia",
+      "Substitua e simplifique"
     ]
   },
   {
-    "label": "Domain caveats",
-    "section": "Domain caveats",
+    "label": "Restrições de domínio",
+    "section": "Restrições de domínio",
     "subgoals": [
-      "Note where the cosine vanishes",
-      "Note where the sine vanishes",
-      "Check excluded angles separately"
+      "Observe onde o cosseno se anula",
+      "Observe onde o seno se anula",
+      "Verifique os ângulos excluídos separadamente"
     ]
   }
 ]

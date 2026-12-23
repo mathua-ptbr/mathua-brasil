@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reading the double-angle formula backwards",
-    "section": "Halving an angle",
+    "label": "Lendo a fórmula do arco duplo ao contrário",
+    "section": "Dividindo um ângulo pela metade",
     "subgoals": [
-      "See the half-angle formulas as the double-angle formula solved",
-      "Name an angle with no exact value of its own",
-      "Reach it from an angle that does have one"
+      "Ver as fórmulas do arco metade como a fórmula do arco duplo resolvida",
+      "Nomear um ângulo que não tem valor exato próprio",
+      "Chegar a ele a partir de um ângulo que tem"
     ]
   },
   {
-    "label": "The root and its sign",
-    "section": "The two formulas and their roots",
+    "label": "A raiz e seu sinal",
+    "section": "As duas fórmulas e suas raízes",
     "subgoals": [
-      "Write both half-angle formulas",
-      "Choose the root from the quadrant the half angle lies in",
-      "Halve a first-quadrant angle without leaving the quadrant"
+      "Escrever as duas fórmulas do arco metade",
+      "Escolher a raiz a partir do quadrante em que o arco metade está",
+      "Dividir um ângulo do primeiro quadrante pela metade sem sair do quadrante"
     ]
   },
   {
-    "label": "A triple makes the root exact",
-    "section": "When the root comes out exact",
+    "label": "Um terno pitagórico torna a raiz exata",
+    "section": "Quando a raiz resulta exata",
     "subgoals": [
-      "Take the cosine from a right triangle",
-      "See the radicand become a perfect square over a perfect square",
-      "Read both answers out of the triple"
+      "Obter o cosseno a partir de um triângulo retângulo",
+      "Ver o radicando se tornar um quadrado perfeito sobre um quadrado perfeito",
+      "Ler as duas respostas a partir do terno"
     ]
   }
 ]

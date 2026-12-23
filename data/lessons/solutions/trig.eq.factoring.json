@@ -1,19 +1,19 @@
 {
   "concept": "trig.eq.factoring",
-  "setup": "A product of two trigonometric factors equals zero, and the equation is solved on an interval of [[N]] full turns.",
+  "setup": "Um produto de dois fatores trigonométricos é igual a zero, e a equação é resolvida em um intervalo de [[N]] voltas completas.",
   "steps": [
     {
       "fact": "N",
-      "say": "A product is zero exactly when at least one of its factors is zero, so each factor is solved on its own."
+      "say": "Um produto é zero exatamente quando pelo menos um de seus fatores é zero, então cada fator é resolvido separadamente."
     },
     {
       "fact": "N",
-      "say": "Each factor repeats with a period that divides one turn of 360 degrees, so the angles it produces come back in every one of the [[N]] turns."
+      "say": "Cada fator se repete com um período que divide uma volta de 360 graus, então os ângulos que ele produz reaparecem em cada uma das [[N]] voltas."
     },
     {
       "fact": "N",
-      "say": "The total counts the distinct angles from both factors across the interval, so an angle that both factors share is counted once."
+      "say": "O total conta os ângulos distintos dos dois fatores ao longo do intervalo, então um ângulo que ambos os fatores compartilham é contado uma única vez."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "An area without a height",
-    "section": "An area without a height",
+    "label": "Uma área sem altura",
+    "section": "Uma área sem altura",
     "subgoals": [
-      "Note that three sides fix the triangle",
-      "Say that no base and height pair is needed",
-      "Name the law of cosines as the bridge"
+      "Observar que três lados determinam o triângulo",
+      "Dizer que não é necessário um par base e altura",
+      "Nomear a lei dos cossenos como a ponte"
     ]
   },
   {
-    "label": "The semiperimeter",
-    "section": "The semiperimeter",
+    "label": "O semiperímetro",
+    "section": "O semiperímetro",
     "subgoals": [
-      "Halve the perimeter to get the semiperimeter",
-      "Write Heron's formula with the four factors",
-      "Take the square root of their product"
+      "Dividir o perímetro pela metade para obter o semiperímetro",
+      "Escrever a fórmula de Heron com os quatro fatores",
+      "Extrair a raiz quadrada do produto deles"
     ]
   },
   {
-    "label": "Where it comes from",
-    "section": "Where the formula comes from",
+    "label": "De onde ela vem",
+    "section": "De onde vem a fórmula",
     "subgoals": [
-      "Read each factor as a semiperimeter excess",
-      "Watch a factor go to zero as the triangle flattens",
-      "Treat the product as the room the triangle has"
+      "Ler cada fator como um excesso do semiperímetro",
+      "Observar um fator tender a zero à medida que o triângulo se achata",
+      "Tratar o produto como o espaço que o triângulo ocupa"
     ]
   }
 ]

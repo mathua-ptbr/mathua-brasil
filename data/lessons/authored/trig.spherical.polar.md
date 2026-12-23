@@ -1,25 +1,25 @@
-# Polar spherical triangles
+# Triângulos polares esféricos
 
-The polar triangle of a spherical triangle has its vertices at the poles of the original sides, so its angles are the supplements of the original sides.
+O triângulo polar de um triângulo esférico tem seus vértices nos polos dos lados originais, de modo que seus ângulos são os suplementos dos lados originais.
 
-## The polar construction
+## A construção polar
 
-For a triangle with vertices \(A\), \(B\) and \(C\), take the pole of side \(BC\) that lies on the
-same side of that side as \(A\), naming it \(A'\). Do the same for the other two sides. Every side
-of the polar triangle is the supplement of an angle of the original, so an angle of 60 degrees
-produces a side of 120 degrees.
+Para um triângulo com vértices \(A\), \(B\) e \(C\), tome o polo do lado \(BC\) que está do
+mesmo lado desse lado que \(A\), nomeando-o \(A'\). Faça o mesmo para os outros dois lados. Cada lado
+do triângulo polar é o suplemento de um ângulo do original, então um ângulo de 60 graus
+produz um lado de 120 graus.
 
-## Sides from angles
+## Lados a partir dos ângulos
 
-The correspondence runs both ways, so \(a' = 180 - A\) in degrees always. A triangle with angles
-70, 80 and 90 has polar sides 110, 100 and 90. The polar triangle of a triangle with a right angle
-therefore has a side of 90 degrees, so the polar of a right triangle is again right.
+A correspondência funciona nos dois sentidos, então \(a' = 180 - A\) em graus sempre. Um triângulo com ângulos
+70, 80 e 90 tem lados polares 110, 100 e 90. O triângulo polar de um triângulo com um ângulo reto
+portanto tem um lado de 90 graus, então o polar de um triângulo retângulo é novamente retângulo.
 
-## Summing the polar sides
+## Somando os lados polares
 
-Adding the three relations gives \(a' + b' + c' = 540 - (A + B + C)\). For the triangle with
-angles 70, 80 and 90 the polar sides sum to 300, which is 540 - 240. The polar angle sum runs the
-other way: if the original sides are 60, 70 and 80, summing to 210, the polar angles are 120, 110
-and 100 and sum to 330, which is 540 - 210.
+Somando as três relações, obtemos \(a' + b' + c' = 540 - (A + B + C)\). Para o triângulo com
+ângulos 70, 80 e 90, os lados polares somam 300, que é 540 - 240. A soma dos ângulos polares funciona no
+sentido inverso: se os lados originais são 60, 70 e 80, somando 210, os ângulos polares são 120, 110
+e 100 e somam 330, que é 540 - 210.
 
-The two triangles carry exactly the same information with sides and angles exchanged.
+Os dois triângulos carregam exatamente as mesmas informações com lados e ângulos trocados.

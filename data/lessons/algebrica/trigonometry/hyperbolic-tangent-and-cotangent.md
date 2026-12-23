@@ -1,60 +1,60 @@
-# Hyperbolic Tangent and Cotangent
+# Tangente e cotangente hiperbólicas
 
-![Hyperbolic functions graph](svg/hyperbolic-functions.svg)
+![Gráfico das funções hiperbólicas](svg/hyperbolic-functions.svg)
 
-## Introduction
+## Introdução
 
-The hyperbolic tangent and cotangent arise from the hyperbolic sine and cosine in exactly the same way that the circular tangent and cotangent arise from the circular sine and cosine. Given the hyperbolic sine and cosine, both introduced in relation to the right branch of the equilateral hyperbola:
+A tangente e a cotangente hiperbólicas surgem do seno e do cosseno hiperbólicos exatamente da mesma forma que a tangente e a cotangente circulares surgem do seno e do cosseno circulares. Dados o seno e o cosseno hiperbólicos, ambos introduzidos em relação ao ramo direito da hipérbole equilátera:
 
 \[
 X^{2} – Y^{2} = 1
 \]
 
-The hyperbolic tangent is defined as their ratio, provided that \(\cosh(x)\) is not zero. Since \(\cosh(x) \geq 1\) for all real \(x\), the denominator is never zero, and the hyperbolic tangent is therefore defined on the entire real line. The hyperbolic cotangent involves the reciprocal ratio and requires \(\sinh(x) \neq 0\), which excludes only \(x = 0\).
+A tangente hiperbólica é definida como a razão entre eles, desde que \(\cosh(x)\) não seja zero. Como \(\cosh(x) \geq 1\) para todo \(x\) real, o denominador nunca é zero e, portanto, a tangente hiperbólica está definida em toda a reta real. A cotangente hiperbólica envolve a razão recíproca e exige \(\sinh(x) \neq 0\), o que exclui apenas \(x = 0\).
 
-Once the point \(P(\cosh(x), \sinh(x))\) on the hyperbola has been identified as the one corresponding to a signed hyperbolic sector of area \(x/2\), the hyperbolic tangent and cotangent can be read from its coordinates. The hyperbolic tangent is the ratio of the vertical coordinate to the horizontal coordinate:
+Uma vez identificado o ponto \(P(\cosh(x), \sinh(x))\) da hipérbole como aquele correspondente a um setor hiperbólico orientado de área \(x/2\), a tangente e a cotangente hiperbólicas podem ser lidas a partir de suas coordenadas. A tangente hiperbólica é a razão entre a coordenada vertical e a horizontal:
 
 \[
 \tanh(x) := \frac{\sinh(x)}{\cosh(x)}
 \]
 
-> To make the construction more intuitive, consider the unit hyperbola \( x^2 - y^2 = 1 \) and the point \( P = (\cosh x, \sinh x) \), associated with a hyperbolic angle \( x \). Draw the line passing through the origin \( O \) and \( P \), and consider the vertical line \( x = 1 \). Their intersection defines the point \( T \), which has coordinates \( T = (1, \tanh x) \), since the slope of the line \( OP \) is \( \sinh x/ \cosh x = \tanh x \). The vertical segment joining \( (1,0) \) to \( T \) therefore represents geometrically the length of the hyperbolic tangent.
+> Para tornar a construção mais intuitiva, considere a hipérbole unitária \( x^2 - y^2 = 1 \) e o ponto \( P = (\cosh x, \sinh x) \), associado a um ângulo hiperbólico \( x \). Trace a reta que passa pela origem \( O \) e por \( P \) e considere a reta vertical \( x = 1 \). A interseção delas define o ponto \( T \), que tem coordenadas \( T = (1, \tanh x) \), pois o coeficiente angular da reta \( OP \) é \( \sinh x/ \cosh x = \tanh x \). O segmento vertical que une \( (1,0) \) a \( T \) representa, portanto, geometricamente o comprimento da tangente hiperbólica.
 
 
-The hyperbolic cotangent is the reciprocal ratio, that is, the horizontal coordinate divided by the vertical one:
+A cotangente hiperbólica é a razão recíproca, isto é, a coordenada horizontal dividida pela vertical:
 
 \[
 \coth(x) := \frac{\cosh(x)}{\sinh(x)}
 \]
 
-> As in the case illustrated above for the hyperbolic tangent, to make the construction more intuitive, consider the unit hyperbola \( x^2 - y^2 = 1 \) and the point \( P = (\\cosh x, \\sinh x) \), associated with a hyperbolic angle \( x \). Draw the line passing through the origin \( O \) and \( P \), and consider the horizontal line \( y = 1 \). Their intersection defines the point \( S \), which has coordinates \( S = (\\coth x, 1) \), since the slope of the line \( OP \) is \( \\sinh x / \\cosh x = \\tanh x \), and thus its reciprocal gives \( \\coth x = \\cosh x / \\sinh x \). The horizontal segment joining \( (0,1) \) to \( S \) therefore represents geometrically the length of the hyperbolic cotangent.
+> Como no caso ilustrado acima para a tangente hiperbólica, para tornar a construção mais intuitiva, considere a hipérbole unitária \( x^2 - y^2 = 1 \) e o ponto \( P = (\\cosh x, \\sinh x) \), associado a um ângulo hiperbólico \( x \). Trace a reta que passa pela origem \( O \) e por \( P \) e considere a reta horizontal \( y = 1 \). A interseção delas define o ponto \( S \), que tem coordenadas \( S = (\\coth x, 1) \), pois o coeficiente angular da reta \( OP \) é \( \\sinh x / \\cosh x = \\tanh x \) e, assim, seu recíproco fornece \( \\coth x = \\cosh x / \\sinh x \). O segmento horizontal que une \( (0,1) \) a \( S \) representa, portanto, geometricamente o comprimento da cotangente hiperbólica.
 
 
-In this geometric picture, the hyperbolic tangent and cotangent measure a kind of slope of the point on the hyperbola relative to its two coordinates, in analogy with the way the circular tangent expresses the slope of the point on the unit circle.
+Nessa imagem geométrica, a tangente e a cotangente hiperbólicas medem uma espécie de inclinação do ponto sobre a hipérbole em relação às suas duas coordenadas, em analogia com a maneira como a tangente circular expressa a inclinação do ponto sobre o círculo unitário.
 
-## Fundamental hyperbolic identity for tangent and cotangent
+## Identidade hiperbólica fundamental para tangente e cotangente
 
-The hyperbolic tangent and cotangent satisfy an identity that follows directly from the fundamental hyperbolic identity. Starting from:
+A tangente e a cotangente hiperbólicas satisfazem uma identidade que decorre diretamente da identidade hiperbólica fundamental. Partindo de:
 
 \[
 \cosh^{2}(x) – \sinh^{2}(x) = 1
 \]
 
-and dividing both sides by \(\cosh^{2}(x)\), which is always positive, we obtain the identity for the hyperbolic tangent:
+e dividindo ambos os lados por \(\cosh^{2}(x)\), que é sempre positivo, obtemos a identidade para a tangente hiperbólica:
 
 \[
 1 – \tanh^{2}(x) = \frac{1}{\cosh^{2}(x)}
 \]
 
-Analogously, dividing the fundamental identity by \(\sinh^{2}(x)\) for \(x \neq 0\) gives the identity for the hyperbolic cotangent:
+De modo análogo, dividindo a identidade fundamental por \(\sinh^{2}(x)\) para \(x \neq 0\), obtemos a identidade para a cotangente hiperbólica:
 
 \[
 \coth^{2}(x) – 1 = \frac{1}{\sinh^{2}(x)}
 \]
 
-Both identities record a direct consequence of the hyperbola equation: the coordinates of the point \(P\) are constrained to satisfy \(X^{2} – Y^{2} = 1\), and dividing by either coordinate squared translates this constraint into a relation involving the ratio functions.
+Ambas as identidades registram uma consequência direta da equação da hipérbole: as coordenadas do ponto \(P\) estão obrigadas a satisfazer \(X^{2} – Y^{2} = 1\), e a divisão por uma ou outra coordenada ao quadrado traduz essa restrição em uma relação envolvendo as funções razão.
 
-## Hyperbolic identities
+## Identidades hiperbólicas
 
 - \[\text{1. } \quad \tanh(x+y) = \frac{\tanh(x) + \tanh(y)}{1 + \tanh(x)\\,\tanh(y)}\]
 
@@ -68,74 +68,74 @@ Both identities record a direct consequence of the hyperbola equation: the coord
 
 - \[\text{6. } \quad \tanh(x)\\,\coth(x) = 1\]
 
-> The addition and subtraction formulas for the hyperbolic tangent and cotangent closely mirror their circular counterparts, but are governed by the algebra of the equilateral hyperbola. The last identity simply states that \(\tanh\) and \(\coth\) are reciprocal functions wherever both are defined.
+> As fórmulas de adição e subtração para a tangente e a cotangente hiperbólicas espelham de perto suas correspondentes circulares, mas são governadas pela álgebra da hipérbole equilátera. A última identidade simplesmente afirma que \(\tanh\) e \(\coth\) são funções recíprocas onde ambas estão definidas.
 
-## Analytical expression of the hyperbolic tangent
+## Expressão analítica da tangente hiperbólica
 
-Using the analytical expressions of the hyperbolic sine and cosine in terms of the exponential function, we can write the hyperbolic tangent directly. Substituting:
+Usando as expressões analíticas do seno e do cosseno hiperbólicos em termos da função exponencial, podemos escrever diretamente a tangente hiperbólica. Substituindo:
 
 \[ \sinh(x) = \frac{e^{x} – e^{-x}}{2}\]
 \[ \cosh(x) = \frac{e^{x} + e^{-x}}{2}\]
 
-into the definition \(\tanh(x) = \sinh(x)/\cosh(x)\) and simplifying the factor \(1/2\) that appears in both numerator and denominator, we obtain:
+na definição \(\tanh(x) = \sinh(x)/\cosh(x)\) e simplificando o fator \(1/2\) que aparece tanto no numerador quanto no denominador, obtemos:
 
 \[
 \tanh(x) = \frac{e^{x} – e^{-x}}{e^{x} + e^{-x}}
 \]
 
-An equivalent and often more compact form is obtained by multiplying numerator and denominator by \(e^{-x}\):
+Uma forma equivalente e frequentemente mais compacta é obtida multiplicando numerador e denominador por \(e^{-x}\):
 
 \[
 \tanh(x) = \frac{1 – e^{-2x}}{1 + e^{-2x}}
 \]
 
-or, equivalently, by multiplying by \(e^{x}\):
+ou, de modo equivalente, multiplicando por \(e^{x}\):
 
 \[
 \tanh(x) = \frac{e^{2x} – 1}{e^{2x} + 1}
 \]
 
-All three expressions are equivalent and each makes apparent a different aspect of the function: in the first form, the numerator and denominator are the analytically defined hyperbolic sine and cosine themselves. In the latter two, the exponential growth as \(x \to +\infty\) or \(x \to -\infty\) becomes immediately visible, and from them one can read off at once that the function tends to 1 and \(-1\) respectively.
+As três expressões são equivalentes e cada uma torna evidente um aspecto diferente da função: na primeira forma, o numerador e o denominador são o próprio seno e cosseno hiperbólicos definidos analiticamente. Nas duas últimas, o crescimento exponencial quando \(x \to +\infty\) ou \(x \to -\infty\) torna-se imediatamente visível e, a partir delas, pode-se ler de imediato que a função tende a 1 e a \(-1\), respectivamente.
 
-## Analytical expression of the hyperbolic cotangent
+## Expressão analítica da cotangente hiperbólica
 
-The derivation of the analytical expression for the hyperbolic cotangent follows the same pattern. Substituting the expressions of \(\sinh(x)\) and \(\cosh(x)\) into the definition \(\coth(x) = \cosh(x)/\sinh(x)\), and again cancelling the common factor \(1/2\), we get:
+A dedução da expressão analítica da cotangente hiperbólica segue o mesmo padrão. Substituindo as expressões de \(\sinh(x)\) e \(\cosh(x)\) na definição \(\coth(x) = \cosh(x)/\sinh(x)\) e cancelando novamente o fator comum \(1/2\), obtemos:
 
 \[
 \coth(x) = \frac{e^{x} + e^{-x}}{e^{x} – e^{-x}}
 \]
 
-As before, multiplying numerator and denominator by \(e^{-x}\) or by \(e^{x}\) gives the equivalent forms:
+Como antes, multiplicando numerador e denominador por \(e^{-x}\) ou por \(e^{x}\), obtemos as formas equivalentes:
 
 \[
 \coth(x) = \frac{1 + e^{-2x}}{1 – e^{-2x}} = \frac{e^{2x} + 1}{e^{2x} – 1}
 \]
 
-The latter expressions show that for large positive \(x\) the function approaches 1 from above, while for large negative \(x\) it approaches \(-1\) from below, with a vertical asymptote at \(x = 0\) in both cases.
+As últimas expressões mostram que, para \(x\) positivo grande, a função se aproxima de 1 por cima, enquanto, para \(x\) negativo grande, ela se aproxima de \(-1\) por baixo, com uma assíntota vertical em \(x = 0\) em ambos os casos.
 
-## Hyperbolic tangent and cotangent functions
+## Funções tangente e cotangente hiperbólicas
 
-The hyperbolic tangent function \(f(x) = \tanh(x)\) is defined for all real numbers. Unlike the circular tangent, it does not have vertical asymptotes: its graph is a smooth, monotonically increasing curve that passes through the origin with slope 1 and remains bounded for all \(x\). As \(x \to +\infty\) the function approaches 1 asymptotically, while as \(x \to -\infty\) it approaches \(-1\), so the range is the open interval \((-1, 1)\).
+A função tangente hiperbólica \(f(x) = \tanh(x)\) está definida para todos os números reais. Diferentemente da tangente circular, ela não tem assíntotas verticais: seu gráfico é uma curva suave e estritamente crescente que passa pela origem com coeficiente angular 1 e permanece limitada para todo \(x\). Quando \(x \to +\infty\), a função se aproxima assintoticamente de 1, enquanto, quando \(x \to -\infty\), ela se aproxima de \(-1\), de modo que a imagem é o intervalo aberto \((-1, 1)\).
 
-- Domain: \(x \in \mathbb{R}\)
-- Range: \(y \in (-1, 1)\)
-- Periodicity: not periodic
-- Parity: odd, \(\tanh(-x) = -\tanh(x)\)
-- Horizontal asymptotes: \(y = 1\) as \(x \to +\infty\); \(y = -1\) as \(x \to -\infty\)
+- Domínio: \(x \in \mathbb{R}\)
+- Imagem: \(y \in (-1, 1)\)
+- Periodicidade: não é periódica
+- Paridade: ímpar, \(\tanh(-x) = -\tanh(x)\)
+- Assíntotas horizontais: \(y = 1\) quando \(x \to +\infty\); \(y = -1\) quando \(x \to -\infty\)
 
 
-The hyperbolic cotangent function \(f(x) = \coth(x)\) is defined for all real \(x \neq 0\). Its graph consists of two branches: one for \(x > 0\), where the function decreases from \(+\infty\) toward 1, and one for \(x < 0\), where it increases from \(-\infty\) toward \(-1\). The origin is a vertical asymptote, and the lines \(y = 1\) and \(y = -1\) are horizontal asymptotes.
+A função cotangente hiperbólica \(f(x) = \coth(x)\) está definida para todo \(x\) real com \(x \neq 0\). Seu gráfico é formado por dois ramos: um para \(x > 0\), em que a função decresce de \(+\infty\) em direção a 1, e outro para \(x < 0\), em que ela cresce de \(-\infty\) em direção a \(-1\). A origem é uma assíntota vertical, e as retas \(y = 1\) e \(y = -1\) são assíntotas horizontais.
 
-- Domain: \(x \in \mathbb{R},\; x \neq 0\)
-- Range: \(y \in (-\infty, -1) \cup (1, +\infty)\)
-- Periodicity: not periodic
-- Parity: odd, \(\coth(-x) = -\coth(x)\)
-- Vertical asymptote: \(x = 0\)
-- Horizontal asymptotes: \(y = 1\) as \(x \to +\infty\); \(y = -1\) as \(x \to -\infty\)
-## Relation to the circular tangent and cotangent
+- Domínio: \(x \in \mathbb{R},\; x \neq 0\)
+- Imagem: \(y \in (-\infty, -1) \cup (1, +\infty)\)
+- Periodicidade: não é periódica
+- Paridade: ímpar, \(\coth(-x) = -\coth(x)\)
+- Assíntota vertical: \(x = 0\)
+- Assíntotas horizontais: \(y = 1\) quando \(x \to +\infty\); \(y = -1\) quando \(x \to -\infty\)
+## Relação com a tangente e a cotangente circulares
 
-The circular tangent and cotangent are defined as ratios of the circular sine and cosine, which in turn arise from the geometry of the unit circle. By exact analogy, the hyperbolic tangent and cotangent are ratios of the hyperbolic sine and cosine, which arise from the geometry of the equilateral hyperbola. In both settings, the underlying identity constraining the coordinates of a point on the curve propagates to a corresponding identity for the ratio functions.
+A tangente e a cotangente circulares são definidas como razões entre o seno e o cosseno circulares, que por sua vez surgem da geometria do círculo unitário. Por analogia exata, a tangente e a cotangente hiperbólicas são razões entre o seno e o cosseno hiperbólicos, que surgem da geometria da hipérbole equilátera. Em ambos os contextos, a identidade subjacente que restringe as coordenadas de um ponto da curva propaga-se para uma identidade correspondente das funções razão.
 
-There is, however, a fundamental difference between the two cases: while the circular tangent is periodic with period \(\pi\) and is unbounded, the hyperbolic tangent is monotone and bounded between \(-1\) and 1. Similarly, the circular cotangent has vertical asymptotes at every integer multiple of \(\pi\), whereas the hyperbolic cotangent has only one, at the origin.
+Há, no entanto, uma diferença fundamental entre os dois casos: enquanto a tangente circular é periódica de período \(\pi\) e é ilimitada, a tangente hiperbólica é monótona e limitada entre \(-1\) e 1. De modo semelhante, a cotangente circular tem assíntotas verticais em todos os múltiplos inteiros de \(\pi\), ao passo que a cotangente hiperbólica tem apenas uma, na origem.
 
-> Both the circular and the hyperbolic tangent measure a kind of ratio of coordinates of a point on a curve, one on the unit circle and the other on the equilateral hyperbola. The structural parallelism between the two families of functions is one of the most elegant features of classical analysis.
+> Tanto a tangente circular quanto a hiperbólica medem uma espécie de razão entre coordenadas de um ponto sobre uma curva, uma no círculo unitário e a outra na hipérbole equilátera. O paralelismo estrutural entre as duas famílias de funções é uma das características mais elegantes da análise clássica.

@@ -1,19 +1,19 @@
 {
   "concept": "trig.ident.law_tangents",
-  "setup": "This instance for The law of tangents publishes [[a]], [[b]].",
+  "setup": "Esta instância para A lei das tangentes publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for The law of tangents. The requested value is [[answer]]."
+      "say": "Aplique a relação para A lei das tangentes. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

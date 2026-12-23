@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solving on one period",
-    "section": "Solving on one period",
+    "label": "Resolvendo em um período",
+    "section": "Resolução em um período",
     "subgoals": [
-      "Find where the sides are equal",
-      "Cut the period at those angles",
-      "Test one point in each arc"
+      "Encontrar onde os lados são iguais",
+      "Cortar o período nesses ângulos",
+      "Testar um ponto em cada arco"
     ]
   },
   {
-    "label": "Reading the arcs",
-    "section": "Reading the arcs",
+    "label": "Lendo os arcos",
+    "section": "Leitura dos arcos",
     "subgoals": [
-      "Mark the boundary angles",
-      "Choose the arcs that satisfy the sign",
-      "Exclude points where the function is undefined"
+      "Marcar os ângulos de fronteira",
+      "Escolher os arcos que satisfazem o sinal",
+      "Excluir pontos onde a função não está definida"
     ]
   },
   {
-    "label": "Extending and restricting",
-    "section": "Extending and restricting",
+    "label": "Estendendo e restringindo",
+    "section": "Ampliação e restrição",
     "subgoals": [
-      "Repeat by the period",
-      "Intersect with the stated interval",
-      "Choose open or closed endpoints"
+      "Repetir pelo período",
+      "Fazer a interseção com o intervalo dado",
+      "Escolher extremidades abertas ou fechadas"
     ]
   }
 ]

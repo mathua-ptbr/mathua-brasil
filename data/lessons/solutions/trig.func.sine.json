@@ -1,19 +1,19 @@
 {
   "concept": "trig.func.sine",
-  "setup": "A right triangle has $\\sin\\theta = [[ratio]]$ and a hypotenuse of $[[given]]$.",
+  "setup": "Um triângulo retângulo tem $\\sin\\theta = [[ratio]]$ e hipotenusa de $[[given]]$.",
   "steps": [
     {
       "fact": "ratio",
-      "say": "The sine of an angle is the side opposite it divided by the hypotenuse, so the opposite side is the sine times the hypotenuse."
+      "say": "O seno de um ângulo é o cateto oposto a ele dividido pela hipotenusa, então o cateto oposto é o seno multiplicado pela hipotenusa."
     },
     {
       "fact": "given",
-      "say": "The hypotenuse is $[[given]]$."
+      "say": "A hipotenusa é $[[given]]$."
     },
     {
       "fact": "answer",
-      "say": "Multiplying gives $[[ratio]] \\times [[given]] = [[answer]]$."
+      "say": "Multiplicando, obtemos $[[ratio]] \\times [[given]] = [[answer]]$."
     }
   ],
-  "answer": "So the side opposite the angle is $[[answer]]$."
+  "answer": "Portanto, o cateto oposto ao ângulo é $[[answer]]$."
 }

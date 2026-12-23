@@ -1,16 +1,16 @@
 [
   {
-    "label": "The size of the swing",
-    "section": "How far a wave swings",
+    "label": "O tamanho da oscilação",
+    "section": "O quanto uma onda oscila",
     "subgoals": [
-      "Name the midline the wave oscillates about",
-      "Measure the peak above the midline",
-      "Give the amplitude as that distance"
+      "Nomear a linha média em torno da qual a onda oscila",
+      "Medir o pico acima da linha média",
+      "Dar a amplitude como essa distância"
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "The midline sits halfway between the peaks",
-      "caption": "The coefficient A sets how far the wave rises above and falls below its midline. For y = 3 sin x + 1 the midline is y = 1, the maximum is 4 and the minimum is −2, so the amplitude is 3.",
+      "title": "A linha média fica a meio caminho entre os picos",
+      "caption": "O coeficiente A define o quanto a onda sobe acima e desce abaixo de sua linha média. Para y = 3 sin x + 1, a linha média é y = 1, o máximo é 4 e o mínimo é −2, então a amplitude é 3.",
       "params": {
         "form": "sin",
         "amplitude": 3,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "For y = 3 sin x + 1, what are the midline and the amplitude?",
+        "question": "Para y = 3 sin x + 1, quais são a linha média e a amplitude?",
         "options": [
-          "Midline 1, amplitude 3",
-          "Midline 3, amplitude 1",
-          "Midline 0, amplitude 4"
+          "Linha média 1, amplitude 3",
+          "Linha média 3, amplitude 1",
+          "Linha média 0, amplitude 4"
         ],
         "answer": 0,
-        "explain": "The added constant 1 moves the midline to y = 1. The coefficient 3 gives a peak 3 units above that midline, so the amplitude is 3 and the values run from −2 to 4."
+        "explain": "A constante somada 1 desloca a linha média para y = 1. O coeficiente 3 dá um pico 3 unidades acima dessa linha média, então a amplitude é 3 e os valores vão de −2 a 4."
       }
     }
   },
   {
-    "label": "Amplitude is a distance",
-    "section": "Amplitude is a distance",
+    "label": "A amplitude é uma distância",
+    "section": "Amplitude é uma distância",
     "subgoals": [
-      "Read the amplitude as the absolute value of the coefficient",
-      "Take a negative coefficient's absolute value",
-      "Read the sign as a reflection over the axis"
+      "Ler a amplitude como o valor absoluto do coeficiente",
+      "Tomar o valor absoluto de um coeficiente negativo",
+      "Ler o sinal como uma reflexão em relação ao eixo"
     ]
   },
   {
-    "label": "What amplitude is not",
-    "section": "What amplitude is not",
+    "label": "O que a amplitude não é",
+    "section": "O que a amplitude não é",
     "subgoals": [
-      "Separate the coefficient from the multiplier on x",
-      "Say that the coefficient leaves the period alone",
-      "Keep vertical size and horizontal spacing distinct"
+      "Separar o coeficiente do multiplicador de x",
+      "Dizer que o coeficiente não altera o período",
+      "Manter distintas a altura vertical e o espaçamento horizontal"
     ]
   }
 ]

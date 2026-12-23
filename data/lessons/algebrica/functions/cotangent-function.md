@@ -1,62 +1,62 @@
-## Introduction
+## Introdução
 
-> The geometric construction of the cotangent from the unit circle is developed in tangent and cotangent. Here, the cotangent is treated as a real function of a real variable.
+> A construção geométrica da cotangente a partir do círculo trigonométrico é desenvolvida em tangente e cotangente. Aqui, a cotangente é tratada como uma função real de variável real.
 
-The cotangent function $f(x) = \cot(x)$ assigns to each angle $x,$ measured in radians, its corresponding cotangent value. Its graph is a periodic curve with period $\pi$ and has vertical asymptotes where the sine of $x$ vanishes, at $x = k\pi$ with $k \in \mathbb{Z}.$ The domain is the set of all real numbers except these points, and the range is all of $\mathbb{R}.$
+A função cotangente $f(x) = \cot(x)$ associa a cada ângulo $x,$ medido em radianos, seu valor correspondente de cotangente. Seu gráfico é uma curva periódica de período $\pi$ e tem assíntotas verticais onde o seno de $x$ se anula, em $x = k\pi$ com $k \in \mathbb{Z}.$ O domínio é o conjunto de todos os números reais exceto esses pontos, e a imagem é todo o $\mathbb{R}.$
 
 ![IMG. 1](/diagrams/algebrica/tangent-and-cotangent-5.svg)
 
 
-The cotangent is the ratio of cosine and sine so it diverges where the sine approaches zero and crosses the horizontal axis where the cosine vanishes:
+A cotangente é a razão entre cosseno e seno, então ela diverge onde o seno se aproxima de zero e cruza o eixo horizontal onde o cosseno se anula:
 
 $$\cot(x) = \frac{\cos(x)}{\sin(x)}$$
 
-On the interval $(0, \pi)$ the curve descends from $+\infty$ near $x = 0$ to $-\infty$ near $x = \pi,$ crossing zero at $x = \pi/2.$
+No intervalo $(0, \pi)$ a curva desce de $+\infty$ perto de $x = 0$ até $-\infty$ perto de $x = \pi,$ cruzando o zero em $x = \pi/2.$
 
-## Properties
+## Propriedades
 
-The following properties of the cotangent function follow from its definition as the ratio of cosine to sine.
+As propriedades a seguir da função cotangente decorrem de sua definição como a razão entre cosseno e seno.
 
-+ Domain: $\{\ x \in \mathbb{R} \mid x \neq k\pi \ \text{ for all } k \in \mathbb{Z} \ \}$
-+ Range: $y \in \mathbb{R}$
-+ Periodicity: periodic in $x$ with period $\pi$
-+ Parity: odd, with $\cot(-x) = -\cot(x)$
-+ Monotonicity: decreasing on each interval $\left(k\pi, \pi + k\pi\right)$ with $k \in \mathbb{Z}$
-+ Roots: $x = \frac{\pi}{2} + n\pi$ with $n \in \mathbb{Z}$
-+ No root is an integer, since $\frac{\pi}{2} + n\pi$ is irrational for every $n \in \mathbb{Z}.$
++ Domínio: $\{\ x \in \mathbb{R} \mid x \neq k\pi \ \text{ para todo } k \in \mathbb{Z} \ \}$
++ Imagem: $y \in \mathbb{R}$
++ Periodicidade: periódica em $x$ com período $\pi$
++ Paridade: ímpar, com $\cot(-x) = -\cot(x)$
++ Monotonicidade: decrescente em cada intervalo $\left(k\pi, \pi + k\pi\right)$ com $k \in \mathbb{Z}$
++ Raízes: $x = \frac{\pi}{2} + n\pi$ com $n \in \mathbb{Z}$
++ Nenhuma raiz é um número inteiro, pois $\frac{\pi}{2} + n\pi$ é irracional para todo $n \in \mathbb{Z}.$
 
-## Limits, derivatives, and integrals of the cotangent function
+## Limites, derivadas e integrais da função cotangente
 
-A remarkable limit describes the cotangent in a neighbourhood of the origin:
+Um limite notável descreve a cotangente em uma vizinhança da origem:
 
 $$\lim_{x \to 0} x\cot(x) = 1$$
 
-The behaviour near the asymptote at the origin is described by one-sided limits. As $x$ approaches 0 from the right the sine is positive and tends to zero while the cosine tends to 1, so the function grows without bound,
+O comportamento perto da assíntota na origem é descrito por limites laterais. Quando $x$ se aproxima de 0 pela direita, o seno é positivo e tende a zero enquanto o cosseno tende a 1, então a função cresce sem limite,
 
 $$\lim_{x \to 0^+} \cot(x) = +\infty$$
 
-while from the left the sine is negative and the values diverge to negative infinity,
+enquanto pela esquerda o seno é negativo e os valores divergem para menos infinito,
 
 $$\lim_{x \to 0^-} \cot(x) = -\infty$$
 
-The function is continuous and differentiable on its domain. Its derivative is:
+A função é contínua e diferenciável em seu domínio. Sua derivada é:
 
 $$\frac{d}{dx}\cot(x) = -\csc^2(x)$$
 
-The indefinite integral is:
+A integral indefinida é:
 
 $$\int \cot(x) \ dx = \ln|\sin(x)| + c$$
 
-> A broader treatment of trigonometric integrals, with the transformation and substitution techniques for the more complex cases, is given in trigonometric function integrals.
+> Um tratamento mais amplo das integrais trigonométricas, com as técnicas de transformação e substituição para os casos mais complexos, é apresentado em integrais de funções trigonométricas.
 
-The cotangent function can also be written using imaginary numbers. With $e^{ix}$ the exponential function of base $e$ and $i$ the imaginary unit, Euler's formula gives:
+A função cotangente também pode ser escrita usando números imaginários. Com $e^{ix}$ a função exponencial de base $e$ e $i$ a unidade imaginária, a fórmula de Euler fornece:
 
 $$\cot(x) = \frac{i\left(e^{ix} + e^{-ix}\right)}{e^{ix} - e^{-ix}}$$
 
-## Inverse function
+## Função inversa
 
-On its whole domain the cotangent is not injective, because the period $\pi$ makes it repeat every value in each branch. Restricted to the open interval $\left(0, \pi\right),$ where it is continuous and strictly decreasing, the cotangent is a bijection onto $\mathbb{R}$ and admits an inverse function, the arccotangent:
+Em todo o seu domínio a cotangente não é injetora, porque o período $\pi$ faz com que ela repita cada valor em cada ramo. Restrita ao intervalo aberto $\left(0, \pi\right),$ onde é contínua e estritamente decrescente, a cotangente é uma bijeção sobre $\mathbb{R}$ e admite uma função inversa, a arco-cotangente:
 
 $$\mathrm{arccot} : \mathbb{R} \to \left(0, \pi\right)$$
 
-On this restricted domain $\mathrm{arccot}(\cot(x)) = x,$ and $\cot(\mathrm{arccot}(y)) = y$ for every real $y.$
+Nesse domínio restrito $\mathrm{arccot}(\cot(x)) = x,$ e $\cot(\mathrm{arccot}(y)) = y$ para todo $y$ real.

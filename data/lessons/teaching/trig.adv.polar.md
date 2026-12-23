@@ -1,15 +1,15 @@
-# Polar Coordinates
+# Coordenadas polares
 
-**Polar coordinates:** a way to name a point by its distance from the origin and the angle of the ray to it, instead of by horizontal and vertical distances.
+**Coordenadas polares:** uma forma de nomear um ponto pela sua distância até a origem e pelo ângulo do raio que o liga a ela, em vez de pelas distâncias horizontal e vertical.
 
-## The two coordinate systems
+## Os dois sistemas de coordenadas
 
-A polar coordinate pair gives a radius and an angle, and the point lies that far along the ray at that angle. The radius is measured from the origin and the angle from the positive horizontal axis, counterclockwise. The same point has infinitely many polar names, because adding a whole turn to the angle changes nothing, and a negative radius points the opposite way along the ray. Cartesian coordinates are unique, so the passage between the systems needs care.
+Um par de coordenadas polares fornece um raio e um ângulo, e o ponto fica a essa distância ao longo do raio naquele ângulo. O raio é medido a partir da origem e o ângulo a partir do eixo horizontal positivo, no sentido anti-horário. O mesmo ponto tem infinitos nomes polares, porque somar uma volta completa ao ângulo não muda nada, e um raio negativo aponta no sentido oposto ao longo do raio. As coordenadas cartesianas são únicas, então a passagem entre os sistemas exige cuidado.
 
-## Converting to Cartesian
+## Conversão para coordenadas cartesianas
 
-The horizontal coordinate is the radius times the cosine of the angle and the vertical coordinate is the radius times the sine of the angle, which is just the definition of the sine and cosine on a circle of that radius. Converting back, the radius is the square root of the sum of the squares and the angle is the inverse tangent of the ratio, placed in the correct quadrant by the signs of the two coordinates. The inverse tangent alone loses the quadrant, so the signs must be used as well.
+A coordenada horizontal é o raio vezes o cosseno do ângulo e a coordenada vertical é o raio vezes o seno do ângulo, o que é apenas a definição do seno e do cosseno em uma circunferência desse raio. Convertendo de volta, o raio é a raiz quadrada da soma dos quadrados e o ângulo é o arco-tangente da razão, posicionado no quadrante correto pelos sinais das duas coordenadas. O arco-tangente sozinho perde o quadrante, então os sinais também devem ser usados.
 
-## Exact values
+## Valores exatos
 
-At the special angles the cosine and sine are exact fractions, so a polar point converts without a calculator. An angle of sixty degrees has a cosine of one half, so a radius of six gives a horizontal coordinate of three, and an angle of one hundred twenty degrees has a cosine of minus one half, giving minus three for the same radius. Choosing the radius to clear the denominator keeps the answer an integer, which is why the exercises use multiples that divide evenly.
+Nos arcos notáveis o cosseno e o seno são frações exatas, então um ponto polar se converte sem calculadora. Um ângulo de sessenta graus tem cosseno igual a um meio, então um raio de seis dá uma coordenada horizontal igual a três, e um ângulo de cento e vinte graus tem cosseno igual a menos um meio, dando menos três para o mesmo raio. Escolher o raio para eliminar o denominador mantém a resposta inteira, e é por isso que os exercícios usam múltiplos que dividem exatamente.

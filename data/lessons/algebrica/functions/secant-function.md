@@ -1,60 +1,60 @@
-## Introduction
+## Introdução
 
-> The geometric construction of the secant from the unit circle is developed in secant and cosecant. Here, the secant is treated as a real function of a real variable.
+> A construção geométrica da secante a partir do círculo trigonométrico é desenvolvida em secante e cossecante. Aqui, a secante é tratada como uma função real de variável real.
 
-The secant function $f(x) = \sec(x)$ assigns to each angle $x,$ measured in radians, the reciprocal of its cosine value, defined wherever $\cos(x) \neq 0.$ Its graph is a periodic curve with period $2\pi$ and has vertical asymptotes where the cosine of $x$ vanishes, at $x = \pi/2 + k\pi$ with $k \in \mathbb{Z}.$ The domain is the set of all real numbers except these points, and the range is $(-\infty, -1] \cup [1, +\infty).$
+A função secante $f(x) = \sec(x)$ associa a cada ângulo $x,$ medido em radianos, o inverso do seu valor de cosseno, definida onde $\cos(x) \neq 0.$ Seu gráfico é uma curva periódica de período $2\pi$ e possui assíntotas verticais onde o cosseno de $x$ se anula, em $x = \pi/2 + k\pi$ com $k \in \mathbb{Z}.$ O domínio é o conjunto de todos os números reais exceto esses pontos, e a imagem é $(-\infty, -1] \cup [1, +\infty).$
 
 ![IMG. 1](/diagrams/algebrica/secant-and-cosecant-3.svg)
 
 
-The secant is the reciprocal of the cosine, so it stays bounded where the cosine is near $\pm 1$ and grows without bound as the cosine approaches zero:
+A secante é o inverso do cosseno, então ela permanece limitada onde o cosseno está próximo de $\pm 1$ e cresce sem limite à medida que o cosseno se aproxima de zero:
 
 $$\sec(x) = \frac{1}{\cos(x)}$$
 
-Because the cosine never exceeds 1 in absolute value, its reciprocal never falls between $-1$ and 1, and each branch reaches a single extremum of 1 or $-1$ where the cosine equals $\pm 1$ before diverging toward the neighbouring asymptotes.
+Como o cosseno nunca excede 1 em valor absoluto, seu inverso nunca fica entre $-1$ e 1, e cada ramo atinge um único extremo de 1 ou $-1$ onde o cosseno é igual a $\pm 1$ antes de divergir em direção às assíntotas vizinhas.
 
-## Properties
+## Propriedades
 
-The following properties of the secant function follow from its definition as the reciprocal of the cosine.
+As propriedades a seguir da função secante decorrem de sua definição como o inverso do cosseno.
 
-+ Domain: $\{\ x \in \mathbb{R} \mid x \neq \frac{\pi}{2} + k\pi \ \text{ for all } k \in \mathbb{Z} \ \}$
-+ Range: $y \in (-\infty, -1] \cup [1, +\infty)$
-+ Periodicity: periodic in $x$ with period $2\pi$
-+ Parity: even, with $\sec(-x) = \sec(x)$
-+ The graph has vertical asymptotes at $x = \frac{\pi}{2} + k\pi$ with $k \in \mathbb{Z}$
++ Domínio: $\{\ x \in \mathbb{R} \mid x \neq \frac{\pi}{2} + k\pi \ \text{ para todo } k \in \mathbb{Z} \ \}$
++ Imagem: $y \in (-\infty, -1] \cup [1, +\infty)$
++ Periodicidade: periódica em $x$ com período $2\pi$
++ Paridade: par, com $\sec(-x) = \sec(x)$
++ O gráfico possui assíntotas verticais em $x = \frac{\pi}{2} + k\pi$ com $k \in \mathbb{Z}$
 
-## Relation with the tangent
+## Relação com a tangente
 
-The secant and the tangent are tied by a Pythagorean identity. Dividing $\sin^2(x) + \cos^2(x) = 1$ by $\cos^2(x)$ and using the reciprocal definitions gives:
+A secante e a tangente estão ligadas por uma identidade fundamental. Dividindo $\sin^2(x) + \cos^2(x) = 1$ por $\cos^2(x)$ e usando as definições de inverso, obtemos:
 
 $$\sec^2(x) = 1 + \tan^2(x)$$
 
-The two functions share the same vertical asymptotes, and the secant grows together with the tangent.
+As duas funções compartilham as mesmas assíntotas verticais, e a secante cresce junto com a tangente.
 
-## Limits, derivatives, and integrals of the secant function
+## Limites, derivadas e integrais da função secante
 
-Near the origin the cosine reaches its maximum, so the secant takes its least positive value:
+Próximo da origem o cosseno atinge seu máximo, então a secante assume seu menor valor positivo:
 
 $$\lim_{x \to 0} \sec(x) = 1$$
 
-The behaviour near the first vertical asymptote is described by one-sided limits. As $x$ approaches $\pi/2$ from the left the cosine is positive and tends to zero, so the function grows without bound,
+O comportamento próximo da primeira assíntota vertical é descrito por limites laterais. À medida que $x$ se aproxima de $\pi/2$ pela esquerda, o cosseno é positivo e tende a zero, então a função cresce sem limite,
 
 $$\lim_{x \to \frac{\pi}{2}^-} \sec(x) = +\infty$$
 
-while from the right the cosine is negative and the values diverge to negative infinity,
+enquanto pela direita o cosseno é negativo e os valores divergem para menos infinito,
 
 $$\lim_{x \to \frac{\pi}{2}^+} \sec(x) = -\infty$$
 
-The function is continuous and differentiable on its domain. Its derivative is:
+A função é contínua e diferenciável em seu domínio. Sua derivada é:
 
 $$\frac{d}{dx}\sec(x) = \sec(x)\tan(x)$$
 
-The indefinite integral is:
+A integral indefinida é:
 
 $$\int \sec(x) \ dx = \ln\left|\sec(x) + \tan(x)\right| + c$$
 
-> A broader treatment of trigonometric integrals, with the transformation and substitution techniques for the more complex cases, is given in trigonometric function integrals.
+> Um tratamento mais amplo das integrais trigonométricas, com as técnicas de transformação e substituição para os casos mais complexos, é apresentado em integrais de funções trigonométricas.
 
-The secant function can also be written using imaginary numbers. With $e^{ix}$ the exponential function of base $e$ and $i$ the imaginary unit, Euler's formula gives:
+A função secante também pode ser escrita usando números complexos. Com $e^{ix}$ a função exponencial de base $e$ e $i$ a unidade imaginária, a fórmula de Euler fornece:
 
 $$\sec(x) = \frac{2}{e^{ix} + e^{-ix}}$$

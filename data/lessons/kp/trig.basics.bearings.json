@@ -1,29 +1,29 @@
 [
   {
-    "label": "Measuring from north",
-    "section": "Measuring from north",
+    "label": "Medir a partir do norte",
+    "section": "Medição a partir do norte",
     "subgoals": [
-      "Start the measurement at north",
-      "Turn clockwise for the angle",
-      "Keep the result in the first full turn"
+      "Começar a medição a partir do norte",
+      "Girar no sentido horário para obter o ângulo",
+      "Manter o resultado dentro da primeira volta completa"
     ]
   },
   {
-    "label": "Converting from a described course",
-    "section": "Converting from a described course",
+    "label": "Converter a partir de um rumo descrito",
+    "section": "Conversão a partir de um percurso descrito",
     "subgoals": [
-      "Place the course in its quadrant",
-      "Choose the quadrant formula",
-      "Add or subtract from the north or south axis"
+      "Posicionar o rumo em seu quadrante",
+      "Escolher a fórmula do quadrante",
+      "Somar ou subtrair a partir do eixo norte ou sul"
     ]
   },
   {
-    "label": "Bearings in triangle problems",
-    "section": "Bearings in triangle problems",
+    "label": "Rumos em problemas com triângulos",
+    "section": "Rumos em problemas com triângulos",
     "subgoals": [
-      "Draw each leg as a ray",
-      "Find the angle between the legs",
-      "Solve the triangle and reverse the final bearing"
+      "Desenhar cada trecho como uma semirreta",
+      "Encontrar o ângulo entre os trechos",
+      "Resolver o triângulo e inverter o rumo final"
     ]
   }
 ]

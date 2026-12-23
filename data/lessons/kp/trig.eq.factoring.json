@@ -1,29 +1,29 @@
 [
   {
-    "label": "The zero-product step",
-    "section": "The zero-product step",
+    "label": "O passo do produto nulo",
+    "section": "O passo do produto nulo",
     "subgoals": [
-      "Collect the terms on one side",
-      "Factor the expression into a product",
-      "Read each factor equal to zero"
+      "Reunir os termos em um lado",
+      "Fatorar a expressão em um produto",
+      "Igualar cada fator a zero"
     ]
   },
   {
-    "label": "Removing common factors",
-    "section": "Removing common factors",
+    "label": "Removendo fatores comuns",
+    "section": "Removendo fatores comuns",
     "subgoals": [
-      "Factor out the shared ratio instead of dividing",
-      "Recover the roots the division would lose",
-      "Count both branches in the answer"
+      "Colocar a razão comum em evidência em vez de dividir",
+      "Recuperar as raízes que a divisão perderia",
+      "Contar os dois ramos na resposta"
     ]
   },
   {
-    "label": "Checking every branch",
-    "section": "Checking every branch",
+    "label": "Verificando cada ramo",
+    "section": "Verificando cada ramo",
     "subgoals": [
-      "Test each factor against the range of the ratio",
-      "Discard a factor that no angle satisfies",
-      "Report the surviving angles"
+      "Testar cada fator em relação ao intervalo da razão",
+      "Descartar um fator que nenhum ângulo satisfaz",
+      "Indicar os ângulos que restaram"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why the triple is open",
-    "section": "Why side-side-angle is not enough",
+    "label": "Por que o triplo é aberto",
+    "section": "Por que lado-lado-ângulo não é suficiente",
     "subgoals": [
-      "Contrast a side-side-angle triple with a side-angle-side one",
-      "Use that an angle and its supplement share a sine",
-      "Name the two candidate angles"
+      "Contrastar um triplo lado-lado-ângulo com um lado-ângulo-lado",
+      "Usar que um ângulo e seu suplemento têm o mesmo seno",
+      "Nomear os dois ângulos candidatos"
     ]
   },
   {
-    "label": "The height as the test",
-    "section": "The height decides",
+    "label": "A altura como teste",
+    "section": "A altura decide",
     "subgoals": [
-      "Compute the height as the side times the sine of the angle",
-      "Compare the side opposite the angle with the height",
-      "Compare it with the other given side as well"
+      "Calcular a altura como o lado vezes o seno do ângulo",
+      "Comparar o lado oposto ao ângulo com a altura",
+      "Compará-lo também com o outro lado dado"
     ]
   },
   {
-    "label": "The boundary case",
-    "section": "Counting the triangles",
+    "label": "O caso limite",
+    "section": "Contando os triângulos",
     "subgoals": [
-      "Count zero, one or two triangles from the comparisons",
-      "Notice that a side equal to the height is the boundary",
-      "Answer the count without solving for an angle"
+      "Contar zero, um ou dois triângulos a partir das comparações",
+      "Observar que um lado igual à altura é o limite",
+      "Responder a contagem sem resolver para um ângulo"
     ]
   }
 ]

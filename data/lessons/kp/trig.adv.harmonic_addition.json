@@ -1,29 +1,29 @@
 [
   {
-    "label": "The amplitude",
-    "section": "The amplitude",
+    "label": "A amplitude",
+    "section": "A amplitude",
     "subgoals": [
-      "State the relation for combining sine and cosine into one wave",
-      "Identify the quantities in the the amplitude step",
-      "Carry out the the amplitude computation"
+      "Enunciar a relação para combinar seno e cosseno em uma única onda",
+      "Identificar as grandezas na etapa da amplitude",
+      "Realizar o cálculo da amplitude"
     ]
   },
   {
-    "label": "The phase relation",
-    "section": "The phase relation",
+    "label": "A relação de fase",
+    "section": "A relação de fase",
     "subgoals": [
-      "State the relation for combining sine and cosine into one wave",
-      "Identify the quantities in the the phase relation step",
-      "Carry out the the phase relation computation"
+      "Enunciar a relação para combinar seno e cosseno em uma única onda",
+      "Identificar as grandezas na etapa da relação de fase",
+      "Realizar o cálculo da relação de fase"
     ]
   },
   {
-    "label": "Evaluating the combined wave",
-    "section": "Evaluating the combined wave",
+    "label": "Calcular o valor da onda combinada",
+    "section": "Calculando o valor da onda combinada",
     "subgoals": [
-      "State the relation for combining sine and cosine into one wave",
-      "Identify the quantities in the evaluating the combined wave step",
-      "Carry out the evaluating the combined wave computation"
+      "Enunciar a relação para combinar seno e cosseno em uma única onda",
+      "Identificar as grandezas na etapa de calcular o valor da onda combinada",
+      "Realizar o cálculo do valor da onda combinada"
     ]
   }
 ]

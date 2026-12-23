@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Read the period 2pi and amplitude 1 off the wave graph",
-      "Keep angles in radians so sin(x) tracks x near the origin",
-      "Pair sine with cosine as the two fundamental periodic models"
+      "Ler o período 2pi e a amplitude 1 no gráfico da onda",
+      "Manter os ângulos em radianos para que sin(x) acompanhe x perto da origem",
+      "Emparelhar o seno com o cosseno como os dois modelos periódicos fundamentais"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "List domain R with range [-1, 1] from the unit circle",
-      "Apply oddness sin(-x) = -sin(x) to reflect values",
-      "Locate roots at n*pi and maxima at pi/2 + 2k*pi"
+      "Listar o domínio R com imagem [-1, 1] a partir do círculo trigonométrico",
+      "Aplicar a paridade ímpar sin(-x) = -sin(x) para refletir valores",
+      "Localizar as raízes em n*pi e os máximos em pi/2 + 2k*pi"
     ]
   },
   {
-    "label": "Limits, derivatives, and integrals of the sine function",
-    "section": "Limits, derivatives, and integrals of the sine function",
+    "label": "Limites, derivadas e integrais da função seno",
+    "section": "Limites, derivadas e integrais da função seno",
     "subgoals": [
-      "Evaluate the limit sin(x)/x = 1 at the origin",
-      "Differentiate sin(x) to cos(x) and cycle four derivatives back",
-      "Integrate sin(x) to -cos(x) + c and cross-check with Euler form"
+      "Calcular o limite sin(x)/x = 1 na origem",
+      "Derivar sin(x) para cos(x) e completar o ciclo de quatro derivadas",
+      "Integrar sin(x) para -cos(x) + c e conferir com a forma de Euler"
     ]
   }
 ]

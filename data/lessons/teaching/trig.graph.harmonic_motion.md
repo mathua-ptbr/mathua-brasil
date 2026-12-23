@@ -1,28 +1,28 @@
-# Simple Harmonic Motion
+# Movimento Harmônico Simples
 
-## The Motion Model
+## O Modelo do Movimento
 
-Simple harmonic motion is described by a sinusoidal displacement such as d = A cos(omega t). The amplitude is A.
+O movimento harmônico simples é descrito por um deslocamento senoidal, como d = A cos(omega t). A amplitude é A.
 
-The angular frequency omega controls how quickly the motion repeats, and the period is 2 pi divided by omega.
+A frequência angular omega controla a rapidez com que o movimento se repete, e o período é 2 pi dividido por omega.
 
-The equilibrium position is the midline of the motion, not necessarily zero.
+A posição de equilíbrio é a linha média do movimento, não necessariamente zero.
 
-## Amplitude and Period
+## Amplitude e Período
 
-The maximum displacement from equilibrium equals the amplitude. The time for one complete cycle is the period.
+O deslocamento máximo em relação ao equilíbrio é igual à amplitude. O tempo para um ciclo completo é o período.
 
-If the displacement ranges from -4 to 4, the amplitude is 4 and the midline is 0.
+Se o deslocamento varia de -4 a 4, a amplitude é 4 e a linha média é 0.
 
-Frequency is the number of cycles per second, the reciprocal of the period in seconds.
+A frequência é o número de ciclos por segundo, o inverso do período em segundos.
 
-## Reading a Motion Graph
+## Lendo um Gráfico de Movimento
 
-A maximum occurs when the cosine term equals one, and a minimum when it equals minus one.
+Ocorre um máximo quando o termo cosseno é igual a um, e um mínimo quando é igual a menos um.
 
-The velocity is zero at the extremes and greatest at equilibrium, which is why a pendulum pauses at each end.
+A velocidade é zero nos extremos e máxima no equilíbrio, e é por isso que um pêndulo para em cada extremidade.
 
-Check the units of time in the model; the period is measured in the same unit as the input.
+Verifique as unidades de tempo no modelo; o período é medido na mesma unidade da entrada.
 
 
-Real motion loses energy, so a true physical oscillation is damped rather than perfectly sinusoidal. The undamped model is still the right first approximation, and it names the amplitude and period that a damped graph gradually loses.
+O movimento real perde energia, então uma oscilação física verdadeira é amortecida em vez de perfeitamente senoidal. O modelo sem amortecimento ainda é a primeira aproximação correta, e ele nomeia a amplitude e o período que um gráfico amortecido perde gradualmente.

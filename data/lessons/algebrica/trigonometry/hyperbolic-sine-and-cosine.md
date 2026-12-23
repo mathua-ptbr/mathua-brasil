@@ -1,61 +1,61 @@
-# Hyperbolic Sine and Cosine
+# Seno e cosseno hiperbólicos
 
 
-## Introduction to hyperbolic sine and cosine
+## Introdução ao seno e cosseno hiperbólicos
 
-We have seen that the sine of an angle can be introduced geometrically by looking at how a point moves along the unit circle. The hyperbolic sine, instead, is obtained by relating a point on the right branch of the equilateral hyperbola:
+Vimos que o seno de um ângulo pode ser introduzido geometricamente observando como um ponto se move ao longo do círculo trigonométrico. O seno hiperbólico, por sua vez, é obtido relacionando um ponto no ramo direito da hipérbole equilátera:
 
 \[
 X^{2} - Y^{2} = 1
 \]
 
-to the area of a corresponding hyperbolic sector. For any real value \(x\), we select a point:
+à área de um setor hiperbólico correspondente. Para qualquer valor real \(x\), selecionamos um ponto:
 
 \[
 P(X_{P},\\, Y_{P})
 \]
 
-on the branch with \(X>0\) such that the signed area enclosed by the \(OX\) axis, the segment from the origin to \(P\), and the portion of the hyperbola between \((1,0)\) and \(P\) is equal to \(x/2\).
+no ramo com \(X>0\) tal que a área com sinal delimitada pelo eixo \(OX\), pelo segmento que vai da origem até \(P\) e pela porção da hipérbole entre \((1,0)\) e \(P\) seja igual a \(x/2\).
 
-The notion of signed area makes it possible to accommodate both positive and negative values in a continuous way: when \(x>0\) the sector lies in the first quadrant, while for \(x<0\) it extends into the fourth quadrant, without breaking the correspondence between the parameter \(x\) and the position of \(P\). Once this point has been determined, the hyperbolic sine of \(x\) is simply its vertical coordinate:
+A noção de área com sinal permite acomodar tanto valores positivos quanto negativos de forma contínua: quando \(x>0\) o setor está no primeiro quadrante, enquanto para \(x<0\) ele se estende ao quarto quadrante, sem quebrar a correspondência entre o parâmetro \(x\) e a posição de \(P\). Uma vez determinado esse ponto, o seno hiperbólico de \(x\) é simplesmente sua coordenada vertical:
 
 \[
 \sinh(x) := Y_{P}
 \]
 
-Specularly to what has just been shown for the hyperbolic sine, we can introduce the hyperbolic cosine by looking at the same equilateral hyperbola. Once the point:
+De modo análogo ao que acabamos de mostrar para o seno hiperbólico, podemos introduzir o cosseno hiperbólico observando a mesma hipérbole equilátera. Uma vez identificado o ponto:
 \[
 P(X_{P},\\, Y_{P})
 \]
-has been identified as the one corresponding to a signed hyperbolic sector of area \(x/2\), the hyperbolic cosine of \(x\) is defined simply as its horizontal coordinate.
+como aquele correspondente a um setor hiperbólico com sinal de área \(x/2\), o cosseno hiperbólico de \(x\) é definido simplesmente como sua coordenada horizontal.
 
-While \(\sinh(x)\) reflects how far the point rises or falls along the branch of the hyperbola, \(\cosh(x)\) captures its horizontal position:
+Enquanto \(\sinh(x)\) reflete o quanto o ponto sobe ou desce ao longo do ramo da hipérbole, \(\cosh(x)\) captura sua posição horizontal:
 
 \[
 \cosh(x) := X_{P}
 \]
 
-In this geometric interpretation, the pair \(\bigl(\cosh(x),\, \sinh(x)\bigr)\) represents the coordinates of the unique point \(P\) that produces the assigned sector \(A\).
+Nessa interpretação geométrica, o par \(\bigl(\cosh(x),\, \sinh(x)\bigr)\) representa as coordenadas do único ponto \(P\) que produz o setor \(A\) atribuído.
 
-![Hyperbola with cosh and sinh](svg/hyperbolic-functions.svg)
+![Hipérbole com cosh e sinh](svg/hyperbolic-functions.svg)
 
-## Fundamental hyperbolic identity
+## Identidade fundamental hiperbólica
 
-The hyperbolic sine and hyperbolic cosine satisfy a relationship that plays a role analogous to the Pythagorean identity. This relationship is known as the fundamental hyperbolic identity:
+O seno hiperbólico e o cosseno hiperbólico satisfazem uma relação que desempenha um papel análogo ao da identidade fundamental. Essa relação é conhecida como identidade fundamental hiperbólica:
 
 \[
 \cosh^{2} x - \sinh^{2} x = 1
 \]
 
-From a geometric point of view, this equality expresses the fact that the point \(\bigl(\cosh(x),\\, \sinh(x)\bigr)\) lies exactly on the right branch of the equilateral hyperbola:
+Do ponto de vista geométrico, essa igualdade expressa o fato de que o ponto \(\bigl(\cosh(x),\\, \sinh(x)\bigr)\) está exatamente no ramo direito da hipérbole equilátera:
 
 \[
 X^{2} - Y^{2} = 1
 \]
 
-Here the horizontal coordinate \(\cosh(x)\) and the vertical coordinate \(\sinh(x)\) play roles similar to those of the adjacent and opposite sides in the unit-circle setting, but the geometry is governed by a hyperbola instead of a circle. The identity emerges from this construction: the coordinates of the point must satisfy the defining equation of the hyperbola, and this is precisely what leads to \(\cosh^{2} x - \sinh^{2} x = 1\).
+Aqui a coordenada horizontal \(\cosh(x)\) e a coordenada vertical \(\sinh(x)\) desempenham papéis semelhantes aos dos catetos adjacente e oposto no contexto do círculo trigonométrico, mas a geometria é governada por uma hipérbole em vez de um círculo. A identidade surge dessa construção: as coordenadas do ponto devem satisfazer a equação que define a hipérbole, e é precisamente isso que leva a \(\cosh^{2} x - \sinh^{2} x = 1\).
 
-## Hyperbolic identities
+## Identidades hiperbólicas
 
 + \[
 \text{1. } \quad \sinh(2x) = 2\\,\sinh(x)\\,\cosh(x)
@@ -86,41 +86,41 @@ Here the horizontal coordinate \(\cosh(x)\) and the vertical coordinate \(\sinh(
 = \cosh(x)\cosh(y) - \sinh(x)\sinh(y)
 \]
 
-> Each identity reflects the deep algebraic symmetry of the hyperbolic functions. Their addition and double-angle formulas closely parallel the circular case, but follow the geometry of the equilateral hyperbola, where \(\cosh(x)\) and \(\sinh(x)\) arise as the coordinates of the point associated with a hyperbolic sector.
+> Cada identidade reflete a profunda simetria algébrica das funções hiperbólicas. Suas fórmulas de soma e de arco duplo acompanham de perto o caso circular, mas seguem a geometria da hipérbole equilátera, em que \(\cosh(x)\) e \(\sinh(x)\) surgem como as coordenadas do ponto associado a um setor hiperbólico.
 
-## Analytical expression of the hyperbolic sine
+## Expressão analítica do seno hiperbólico
 
-A first derivation comes directly from the exponential function. If we look at how \(e^{x}\) and \(e^{-x}\) behave, we notice that they naturally split into a symmetric and an antisymmetric part. Writing them as:
+Uma primeira dedução vem diretamente da função exponencial. Se observarmos como \(e^{x}\) e \(e^{-x}\) se comportam, notamos que elas se separam naturalmente em uma parte simétrica e uma parte antissimétrica. Escrevendo-as como:
 
 \[e^{x} = \cosh(x) + \sinh(x)\]
 \[e^{-x} = \cosh(x) - \sinh(x)\]
 
-we can treat these two expressions as a simple system in the unknowns \(\cosh(x)\) and \(\sinh(x)\). Subtracting one equation from the other isolates the antisymmetric component, giving:
+podemos tratar essas duas expressões como um sistema simples nas incógnitas \(\cosh(x)\) e \(\sinh(x)\). Subtraindo uma equação da outra, isolamos a componente antissimétrica, obtendo:
 
 \[
 e^{x} - e^{-x} = 2\\,\sinh(x)
 \]
 
-and therefore:
+e, portanto:
 
 \[
 \sinh(x) = \frac{e^{x} - e^{-x}}{2}
 \]
 
 
-A complementary way to obtain the same formula is to go back to geometry. The point \((\cosh(x), \sinh(x))\) belongs to the equilateral hyperbola:
+Uma forma complementar de obter a mesma fórmula é voltar à geometria. O ponto \((\cosh(x), \sinh(x))\) pertence à hipérbole equilátera:
 
 \[
 X^{2} - Y^{2} = 1
 \]
 
-Since we already know that the horizontal coordinate satisfies:
+Como já sabemos que a coordenada horizontal satisfaz:
 
 \[
 X = \cosh(x) = \frac{e^{x} + e^{-x}}{2}
 \]
 
-we can plug this expression directly into the hyperbola’s equation and solve for \(Y\). We have:
+podemos substituir essa expressão diretamente na equação da hipérbole e resolver para \(Y\). Temos:
 
 \[
 \\begin{aligned}
@@ -129,68 +129,68 @@ Y^{2} &= X^{2} - 1 \\
 \end{aligned}
 \]
 
-Expanding the square and simplifying leads to:
+Expandindo o quadrado e simplificando, chegamos a:
 
 \[
 Y^{2}
 = \left(\frac{e^{x} - e^{-x}}{2}\right)^{2}
 \]
 
-Taking the square root requires paying attention to the sign of \(Y\).
+Extrair a raiz quadrada exige atenção ao sinal de \(Y\).
 
-+ If \(x > 0\), the point lies in the first quadrant and \(Y\) is positive.  
-+ If \(x < 0\), it lies in the fourth quadrant and \(Y\) is negative.
++ Se \(x > 0\), o ponto está no primeiro quadrante e \(Y\) é positivo.  
++ Se \(x < 0\), ele está no quarto quadrante e \(Y\) é negativo.
 
-In both cases, the correct choice is:
+Em ambos os casos, a escolha correta é:
 \[
 Y = \frac{e^{x} - e^{-x}}{2}
 \]
 
-Thus the analytical expression emerges naturally from the geometry of the hyperbola:
+Assim, a expressão analítica surge naturalmente da geometria da hipérbole:
 
 \[
 \sinh(x) = \frac{e^{x} - e^{-x}}{2}
 \]
 
-## Analytical expression of the hyperbolic cosine
+## Expressão analítica do cosseno hiperbólico
 
-Compared to the derivation of the hyperbolic sine, there is another way to obtain the analytical expression of the hyperbolic cosine, and it emerges directly from the classical geometric construction. In this approach, we start from the computation of the signed area \(A\) of the hyperbolic sector on the right branch of the equilateral hyperbola. The integral that describes this area leads to the relation:
+Em comparação com a dedução do seno hiperbólico, há outra forma de obter a expressão analítica do cosseno hiperbólico, e ela surge diretamente da construção geométrica clássica. Nessa abordagem, partimos do cálculo da área com sinal \(A\) do setor hiperbólico no ramo direito da hipérbole equilátera. A integral que descreve essa área leva à relação:
 
 \[
 A = \frac{1}{2}\\,\ln\\!\bigl(X + \sqrt{X^{2}-1}\bigr)
 \]
 
-This motivates the introduction of the hyperbolic parameter \(x\), which is defined so that it depends only on the horizontal coordinate \(X\):
+Isso motiva a introdução do parâmetro hiperbólico \(x\), definido de modo que dependa apenas da coordenada horizontal \(X\):
 
 \[
 x = \ln\\!\bigl(X + \sqrt{X^{2}-1}\bigr) = 2A
 \]
 
-Once this link between the sector area and the coordinate \(X\) has been established, we can reverse the relation to express \(X\) in terms of \(x\). Exponentiating gives:
+Uma vez estabelecido esse vínculo entre a área do setor e a coordenada \(X\), podemos inverter a relação para expressar \(X\) em termos de \(x\). Exponenciando, obtemos:
 
 \[
 X + \sqrt{X^{2}-1} = e^{x}
 \]
 
-and from here we isolate the square root:
+e daqui isolamos a raiz quadrada:
 
 \[
 \sqrt{X^{2}-1} = e^{x} - X
 \]
 
-Squaring both sides and simplifying the resulting expression shows that the admissible solution must satisfy:
+Elevando ambos os lados ao quadrado e simplificando a expressão resultante, mostra-se que a solução admissível deve satisfazer:
 
 \[
 X = \frac{e^{x} + e^{-x}}{2}
 \]
 
-This value is therefore taken as the analytical definition of the hyperbolic cosine:
+Esse valor é, portanto, tomado como a definição analítica do cosseno hiperbólico:
 
 \[
 \cosh(x) = \frac{e^{x} + e^{-x}}{2}
 \]
 
-## Analytical hyperbolic definitions
+## Definições analíticas hiperbólicas
 
 + \[
 \text{1. } \quad \sinh(x)
@@ -202,32 +202,32 @@ This value is therefore taken as the analytical definition of the hyperbolic cos
 = \frac{e^{x} + e^{-x}}{2}
 \]
 
-> These analytic definitions express the hyperbolic sine and cosine directly in terms of the exponential function. Their symmetry follows from the structure of the equilateral hyperbola.
+> Essas definições analíticas expressam o seno e o cosseno hiperbólicos diretamente em termos da função exponencial. Sua simetria decorre da estrutura da hipérbole equilátera.
 
-## Hyperbolic sine and cosine function
+## Função seno e cosseno hiperbólicos
 
-The hyperbolic sine function \(f(x) = \sinh(x)\) associates each real number \(x\) with a value derived from the exponential function. Unlike the circular sine, it does not oscillate: its graph grows exponentially for large positive or negative values of \(x\), crossing the origin with slope 1. The function \(f(x) = \sinh(x)\) is defined for all real numbers, and its range also spans the entire real line.
+A função seno hiperbólico \(f(x) = \sinh(x)\) associa a cada número real \(x\) um valor derivado da função exponencial. Diferentemente do seno circular, ela não oscila: seu gráfico cresce exponencialmente para valores de \(x\) muito positivos ou muito negativos, cruzando a origem com coeficiente angular 1. A função \(f(x) = \sinh(x)\) está definida para todos os números reais, e sua imagem também abrange toda a reta real.
 
-+ Domain: \(x \in \mathbb{R}\)  
-+ Range: \(y \in \mathbb{R}\)  
-+ Periodicity: not periodic; grows exponentially as \(|x|\) increases  
-+ Parity: odd, \(\sinh(-x) = -\sinh(x)\)
++ Domínio: \(x \in \mathbb{R}\)  
++ Imagem: \(y \in \mathbb{R}\)  
++ Periodicidade: não é periódica; cresce exponencialmente à medida que \(|x|\) aumenta  
++ Paridade: ímpar, \(\sinh(-x) = -\sinh(x)\)
 
 
-The hyperbolic cosine function \(f(x) = \cosh(x)\) assigns to each real number \(x\) a value obtained from the symmetric part of the exponential function. Unlike the circular cosine, it is not periodic: its graph has a minimum at \(x = 0\), where \(\cosh(0) = 1\), and increases exponentially as the absolute value of \(x\) becomes larger. The function \(f(x) = \cosh(x)\) is defined for all real numbers, and its range is given by \(\cosh(x) \geq 1\).
+A função cosseno hiperbólico \(f(x) = \cosh(x)\) atribui a cada número real \(x\) um valor obtido da parte simétrica da função exponencial. Diferentemente do cosseno circular, ela não é periódica: seu gráfico tem um mínimo em \(x = 0\), onde \(\cosh(0) = 1\), e cresce exponencialmente à medida que o valor absoluto de \(x\) aumenta. A função \(f(x) = \cosh(x)\) está definida para todos os números reais, e sua imagem é dada por \(\cosh(x) \geq 1\).
 
-+ Domain: \( x \in \mathbb{R} \)  
-+ Range: \( y \in \mathbb{R} : y \geq 1 \)  
-+ Periodicity: not periodic; grows exponentially as \(|x|\) increases  
-+ Parity: even, \(\cosh(-x) = \cosh(x)\)
++ Domínio: \( x \in \mathbb{R} \)  
++ Imagem: \( y \in \mathbb{R} : y \geq 1 \)  
++ Periodicidade: não é periódica; cresce exponencialmente à medida que \(|x|\) aumenta  
++ Paridade: par, \(\cosh(-x) = \cosh(x)\)
 
-## Relation to the circular sine and cosine
+## Relação com o seno e o cosseno circulares
 
-Hyperbolic sine and cosine originate from the geometry of the equilateral hyperbola:
+O seno e o cosseno hiperbólicos têm origem na geometria da hipérbole equilátera:
 \[
 x^{2} - y^{2} = 1
 \]
-where a hyperbolic sector determines a parameter \(x\). The point on the hyperbola associated with this area has coordinates:
+em que um setor hiperbólico determina um parâmetro \(x\). O ponto da hipérbole associado a essa área tem coordenadas:
 
 \[
 X_{P} = \cosh(x) = \frac{e^{x} + e^{-x}}{2}
@@ -236,10 +236,9 @@ X_{P} = \cosh(x) = \frac{e^{x} + e^{-x}}{2}
 Y_{P} = \sinh(x) = \frac{e^{x} - e^{-x}}{2}
 \]
 
-In the circular setting, the corresponding quantities arise from the unit circle of radius 1, where a central angle \( \theta \) determines the circular sine and cosine, identified by the point:
+No contexto circular, as grandezas correspondentes surgem do círculo trigonométrico de raio 1, em que um ângulo central \( \theta \) determina o seno e o cosseno circulares, identificados pelo ponto:
 \[
 P(X_{P}, Y_{P}) = P(\cos\theta,\\, \sin\theta)
 \]
 
-> Both constructions follow the same basic idea: whether on a circle or on a hyperbola, a sector picks out a point on the curve. In the circular case this leads to the familiar sine and cosine, while in the hyperbolic case it gives the hyperbolic sine and cosine, which mirror the circular behaviour but within the geometry of the hyperbola.
-
+> Ambas as construções seguem a mesma ideia básica: seja em um círculo ou em uma hipérbole, um setor seleciona um ponto na curva. No caso circular, isso leva ao seno e ao cosseno já conhecidos, enquanto no caso hiperbólico resulta no seno e no cosseno hiperbólicos, que espelham o comportamento circular, mas dentro da geometria da hipérbole.

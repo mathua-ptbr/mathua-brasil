@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.harmonic_addition",
-  "setup": "Write a sine plus a cosine as one sine wave, R sin(x + phi), with R^2 = a^2 + b^2.",
+  "setup": "Escreva um seno mais um cosseno como uma única onda senoidal, R sin(x + phi), com R^2 = a^2 + b^2.",
   "steps": [
     {
       "fact": "a",
-      "say": "The sine coefficient is [[a]]."
+      "say": "O coeficiente do seno é [[a]]."
     },
     {
       "fact": "b",
-      "say": "The cosine coefficient is [[b]]."
+      "say": "O coeficiente do cosseno é [[b]]."
     },
     {
       "fact": "r",
-      "say": "The amplitude is the hypotenuse [[r]] of the right triangle."
+      "say": "A amplitude é a hipotenusa [[r]] do triângulo retângulo."
     }
   ],
-  "answer": "The requested integer is [[answer]]."
+  "answer": "O número inteiro solicitado é [[answer]]."
 }

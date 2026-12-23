@@ -1,29 +1,30 @@
-# The dot product
+# O produto escalar
 
-## Multiplying two vectors to get a number
+## Multiplicar dois vetores para obter um número
 
-The product of two vectors could be another vector, and sometimes it is. The dot product is the other
-choice: multiply the matching components and add, so
-\(\langle a, b \rangle \cdot \langle c, d \rangle = ac + bd\), and the result is a single number.
+O produto de dois vetores poderia ser outro vetor, e às vezes é. O produto escalar é a outra
+escolha: multiplicar as componentes correspondentes e somar, de modo que
+\(\langle a, b \rangle \cdot \langle c, d \rangle = ac + bd\), e o resultado é um único número.
 
-For \(\langle 3, -2 \rangle\) and \(\langle 4, 5 \rangle\) it is \(12 - 10 = 2\). The number is the
-whole output.
+Para \(\langle 3, -2 \rangle\) e \(\langle 4, 5 \rangle\) ele é \(12 - 10 = 2\). O número é toda a
+saída.
 
-## What the sign says
+## O que o sinal diz
 
-The sign of the dot product reports how the two directions relate. Two vectors pointing broadly the
-same way give a positive result, because both products are positive or they outweigh the negative
-terms. Two pointing broadly apart give a negative one.
+O sinal do produto escalar informa como as duas direções se relacionam. Dois vetores que apontam
+amplamente no mesmo sentido dão um resultado positivo, porque ambos os produtos são positivos ou
+superam os termos negativos. Dois que apontam amplamente em sentidos opostos dão um resultado
+negativo.
 
-A dot product of zero is the sharp case: neither vector is zero, yet the number is, and the two are
-perpendicular. The zero comes from the two products cancelling exactly, which is what a right angle
-between the directions means in components.
+Um produto escalar igual a zero é o caso marcante: nenhum dos vetores é nulo, mas o número é, e os
+dois são perpendiculares. O zero vem dos dois produtos se cancelarem exatamente, que é o que um
+ângulo reto entre as direções significa em componentes.
 
-## The angle behind the number
+## O ângulo por trás do número
 
-The dot product is also the product of the magnitudes times the cosine of the angle between the
-vectors: \(\mathbf{u} \cdot \mathbf{v} = |\mathbf{u}||\mathbf{v}|\cos\theta\). That identity is why
-it is useful, and the component formula is what makes it computable.
+O produto escalar também é o produto dos módulos vezes o cosseno do ângulo entre os vetores:
+\(\mathbf{u} \cdot \mathbf{v} = |\mathbf{u}||\mathbf{v}|\cos\theta\). Essa identidade é o motivo
+de ele ser útil, e a fórmula das componentes é o que o torna calculável.
 
-Reading it backwards gives the angle, and the perpendicular case falls out of it: if the cosine is
-zero, the angle is \(90^{\circ}\). Nothing here needs the vectors to be drawn.
+Lendo-a ao contrário, obtém-se o ângulo, e o caso perpendicular decorre dela: se o cosseno é zero,
+o ângulo é \(90^{\circ}\). Nada aqui exige que os vetores sejam desenhados.

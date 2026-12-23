@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Write csc(x) as 1/sin(x) wherever sine is nonzero",
-      "Mark vertical asymptotes at k*pi from the sine zeros",
-      "Bound the range to (-infinity, -1] union [1, +infinity)"
+      "Escrever csc(x) como 1/sin(x) onde o seno for diferente de zero",
+      "Marcar assíntotas verticais em k*pi a partir dos zeros do seno",
+      "Restringir a imagem a (-infinito, -1] união [1, +infinito)"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Exclude k*pi from the domain of the cosecant",
-      "Apply oddness csc(-x) = -csc(x) across branches",
-      "Take the least positive value csc(pi/2) = 1 at the sine peak"
+      "Excluir k*pi do domínio da cossecante",
+      "Aplicar a paridade ímpar csc(-x) = -csc(x) entre os ramos",
+      "Obter o menor valor positivo csc(pi/2) = 1 no pico do seno"
     ]
   },
   {
-    "label": "Limits, derivatives, and integrals of the cosecant function",
-    "section": "Limits, derivatives, and integrals of the cosecant function",
+    "label": "Limites, derivadas e integrais da função cossecante",
+    "section": "Limites, derivadas e integrais da função cossecante",
     "subgoals": [
-      "Link cosecant to cotangent with csc^2(x) = 1 + cot^2(x)",
-      "Differentiate csc(x) to -csc(x)*cot(x) on its domain",
-      "Integrate csc(x) to -ln|csc(x) + cot(x)| + c"
+      "Relacionar a cossecante com a cotangente por csc^2(x) = 1 + cot^2(x)",
+      "Derivar csc(x) como -csc(x)*cot(x) em seu domínio",
+      "Integrar csc(x) como -ln|csc(x) + cot(x)| + c"
     ]
   }
 ]

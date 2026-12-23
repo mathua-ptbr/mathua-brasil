@@ -1,15 +1,15 @@
 {
   "concept": "trig.basics.reciprocal",
-  "setup": "You are given [[name]] = [[num]]/[[den]] and asked for its reciprocal [[recip]].",
+  "setup": "Você recebe [[name]] = [[num]]/[[den]] e deve encontrar o seu inverso [[recip]].",
   "steps": [
     {
       "fact": "recip",
-      "say": "The reciprocal of a value is one divided by it, which flips the fraction: [[num]]/[[den]] becomes [[den]]/[[num]]."
+      "say": "O inverso de um valor é um dividido por ele, o que inverte a fração: [[num]]/[[den]] se torna [[den]]/[[num]]."
     },
     {
       "fact": "recip_num",
-      "say": "Written as one fraction, that is 1 divided by ([[num]]/[[den]]) = [[recip_num]]/[[recip_den]]."
+      "say": "Escrito como uma única fração, isso é 1 dividido por ([[num]]/[[den]]) = [[recip_num]]/[[recip_den]]."
     }
   ],
-  "answer": "So [[recip]] = [[recip_num]]/[[recip_den]]."
+  "answer": "Portanto, [[recip]] = [[recip_num]]/[[recip_den]]."
 }

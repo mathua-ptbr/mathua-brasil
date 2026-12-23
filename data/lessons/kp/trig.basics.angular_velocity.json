@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two rates for one motion",
-    "section": "Two rates for one motion",
+    "label": "Duas taxas para um mesmo movimento",
+    "section": "Duas taxas para um mesmo movimento",
     "subgoals": [
-      "Separate the angle rate from the distance rate",
-      "Measure a revolution as a full turn",
-      "Relate the arc to the circumference"
+      "Separar a taxa de variação do ângulo da taxa de variação da distância",
+      "Medir uma revolução como um giro completo",
+      "Relacionar o arco ao comprimento da circunferência"
     ]
   },
   {
-    "label": "Converting between them",
-    "section": "Converting between them",
+    "label": "Converter entre elas",
+    "section": "Convertendo entre elas",
     "subgoals": [
-      "Count revolutions per second",
-      "Multiply by 360 for degrees",
-      "Multiply by the radius for linear speed"
+      "Contar revoluções por segundo",
+      "Multiplicar por 360 para obter graus",
+      "Multiplicar pelo raio para obter a velocidade linear"
     ]
   },
   {
-    "label": "Why the distinction matters",
-    "section": "Why the distinction matters",
+    "label": "Por que a distinção importa",
+    "section": "Por que a distinção importa",
     "subgoals": [
-      "Give both points the same angle rate",
-      "Give the outer point the greater speed",
-      "Transfer speed through a mesh by radius"
+      "Atribuir a mesma taxa de variação do ângulo aos dois pontos",
+      "Atribuir ao ponto mais externo a maior velocidade",
+      "Transferir velocidade por meio de uma engrenagem pelo raio"
     ]
   }
 ]

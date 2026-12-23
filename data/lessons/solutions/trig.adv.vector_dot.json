@@ -1,23 +1,23 @@
 {
   "concept": "trig.adv.vector_dot",
-  "setup": "The vectors are $\\langle [[a]], [[b]] \\rangle$ and $\\langle [[c]], [[d]] \\rangle$.",
+  "setup": "Os vetores são $\\langle [[a]], [[b]] \\rangle$ e $\\langle [[c]], [[d]] \\rangle$.",
   "steps": [
     {
       "fact": "a",
-      "say": "The dot product multiplies each pair of matching components and adds the products: $\\langle a, b \\rangle \\cdot \\langle c, d \\rangle = ac + bd$."
+      "say": "O produto escalar multiplica cada par de componentes correspondentes e soma os produtos: $\\langle a, b \\rangle \\cdot \\langle c, d \\rangle = ac + bd$."
     },
     {
       "fact": "t1",
-      "say": "The first product is $([[a]])([[c]]) = [[t1]]$."
+      "say": "O primeiro produto é $([[a]])([[c]]) = [[t1]]$."
     },
     {
       "fact": "t2",
-      "say": "and the second is $([[b]])([[d]]) = [[t2]]$."
+      "say": "e o segundo é $([[b]])([[d]]) = [[t2]]$."
     },
     {
       "fact": "value",
-      "say": "Their sum is [[value]], a single number rather than a vector, and its sign says how the two directions relate."
+      "say": "A soma deles é [[value]], um único número em vez de um vetor, e seu sinal indica como as duas direções se relacionam."
     }
   ],
-  "answer": "So the dot product is [[value]]."
+  "answer": "Portanto, o produto escalar é [[value]]."
 }

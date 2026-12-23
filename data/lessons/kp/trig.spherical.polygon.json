@@ -1,29 +1,29 @@
 [
   {
-    "label": "Excess of a polygon",
-    "section": "Excess of a polygon",
+    "label": "Excesso de um polígono",
+    "section": "Excesso de um polígono",
     "subgoals": [
-      "Subtract the plane angle sum",
-      "Convert the excess to radians",
-      "Read the area on the unit sphere"
+      "Subtrair a soma dos ângulos no plano",
+      "Converter o excesso para radianos",
+      "Ler a área na esfera unitária"
     ]
   },
   {
-    "label": "Equal-angle polygons",
-    "section": "Equal-angle polygons",
+    "label": "Polígonos com ângulos iguais",
+    "section": "Polígonos de ângulos iguais",
     "subgoals": [
-      "Multiply the equal angle by the number of sides",
-      "Subtract the plane sum",
-      "Compare polygons of different order"
+      "Multiplicar o ângulo igual pelo número de lados",
+      "Subtrair a soma no plano",
+      "Comparar polígonos de ordem diferente"
     ]
   },
   {
-    "label": "From excess to area",
-    "section": "From excess to area",
+    "label": "Do excesso à área",
+    "section": "Do excesso à área",
     "subgoals": [
-      "Square the radius",
-      "Multiply the excess by the square",
-      "Check against the lune formula"
+      "Elevar o raio ao quadrado",
+      "Multiplicar o excesso pelo quadrado",
+      "Conferir com a fórmula da lua"
     ]
   }
 ]

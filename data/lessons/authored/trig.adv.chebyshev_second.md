@@ -1,17 +1,17 @@
-# Chebyshev polynomials of the second kind
+# Polinômios de Chebyshev do segundo tipo
 
-Chebyshev polynomials of the second kind satisfy a three-term recurrence.
+Os polinômios de Chebyshev do segundo tipo satisfazem uma recorrência de três termos.
 
-## The idea
+## A ideia
 
-Chebyshev polynomials of the second kind satisfy a three-term recurrence. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
+Os polinômios de Chebyshev do segundo tipo satisfazem uma recorrência de três termos. A aula mantém cada quantidade exata, de modo que a resposta pode ser conferida recalculando-a a partir dos valores apresentados. Leia a questão para identificar a quantidade solicitada antes de escolher uma fórmula. O mesmo conceito aparece com números diferentes, então o método importa mais do que uma resposta memorizada.
 
-## The computation
+## O cálculo
 
-Use U_0=1, U_1=2x and U_{n+1}=2xU_n-U_{n-1}. Work one small instance first, then repeat the same steps with the given values. Keep the units, signs and order of operations visible in the written work. If the calculation has a natural check, perform it before moving to the next question.
+Use U_0=1, U_1=2x e U_{n+1}=2xU_n-U_{n-1}. Resolva primeiro um exemplo pequeno e, em seguida, repita os mesmos passos com os valores dados. Mantenha as unidades, os sinais e a ordem das operações visíveis no desenvolvimento escrito. Se o cálculo tiver uma verificação natural, faça-a antes de passar para a próxima questão.
 
-## Reading the result
+## Lendo o resultado
 
-The leading coefficient is 2^n. A useful final step is to compare the answer with the original quantities and with any obvious bound. If the result is a count or a length, it should be nonnegative. If it is a fraction or a sine, it should lie in its usual range. Record the answer in the form the question requests.
+O coeficiente líder é 2^n. Um passo final útil é comparar a resposta com as quantidades originais e com qualquer limite evidente. Se o resultado for uma contagem ou um comprimento, ele deve ser não negativo. Se for uma fração ou um seno, deve estar em seu intervalo usual. Registre a resposta na forma solicitada pela questão.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third checks the result. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira confere o resultado. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

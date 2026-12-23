@@ -1,29 +1,29 @@
 [
   {
-    "label": "The versine and coversine definitions",
-    "section": "The versine and coversine definitions",
+    "label": "As definições de verseno e coverseno",
+    "section": "As definições de verseno e coverseno",
     "subgoals": [
-      "State the relation for versine and coversine",
-      "Identify the quantities in the the versine and coversine definitions step",
-      "Carry out the the versine and coversine definitions computation"
+      "Enunciar a relação para verseno e coverseno",
+      "Identificar as grandezas na etapa das definições de verseno e coverseno",
+      "Realizar o cálculo das definições de verseno e coverseno"
     ]
   },
   {
-    "label": "Exact values from a right triangle",
-    "section": "Exact values from a right triangle",
+    "label": "Valores exatos a partir de um triângulo retângulo",
+    "section": "Valores exatos a partir de um triângulo retângulo",
     "subgoals": [
-      "State the relation for versine and coversine",
-      "Identify the quantities in the exact values from a right triangle step",
-      "Carry out the exact values from a right triangle computation"
+      "Enunciar a relação para verseno e coverseno",
+      "Identificar as grandezas na etapa dos valores exatos a partir de um triângulo retângulo",
+      "Realizar o cálculo dos valores exatos a partir de um triângulo retângulo"
     ]
   },
   {
-    "label": "Adding the two functions",
-    "section": "Adding the two functions",
+    "label": "Somando as duas funções",
+    "section": "Somando as duas funções",
     "subgoals": [
-      "State the relation for versine and coversine",
-      "Identify the quantities in the adding the two functions step",
-      "Carry out the adding the two functions computation"
+      "Enunciar a relação para verseno e coverseno",
+      "Identificar as grandezas na etapa da soma das duas funções",
+      "Realizar o cálculo da soma das duas funções"
     ]
   }
 ]

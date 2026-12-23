@@ -1,35 +1,35 @@
-# The sum and difference formulas
+# As fórmulas de soma e diferença
 
-## Two angles at once
+## Dois ângulos ao mesmo tempo
 
-Knowing the sine of \(\alpha\) and the cosine of \(\beta\) does not tell you the sine of
-\(\alpha + \beta\) by adding the two numbers. The sine of a sum is not the sum of the sines:
-\(\sin(30^{\circ} + 60^{\circ}) = 1\), while \(\sin 30^{\circ} + \sin 60^{\circ}\) is about 1.37.
+Conhecer o seno de \(\alpha\) e o cosseno de \(\beta\) não permite descobrir o seno de
+\(\alpha + \beta\) somando os dois números. O seno de uma soma não é a soma dos senos:
+\(\sin(30^{\circ} + 60^{\circ}) = 1\), enquanto \(\sin 30^{\circ} + \sin 60^{\circ}\) é aproximadamente 1,37.
 
-What the formulas give is the true relationship, and it is a product of the two angles' ratios
-rather than a sum of them.
+O que as fórmulas fornecem é a relação verdadeira, e ela é um produto das razões dos dois ângulos,
+e não uma soma delas.
 
-## The four formulas
+## As quatro fórmulas
 
-Adding an angle to itself is the case the double-angle formulas handle, and the general case is
-written the same way. For sine, \(\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta\),
-and for cosine, \(\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta\).
+Somar um ângulo a ele mesmo é o caso tratado pelas fórmulas do arco duplo, e o caso geral é
+escrito da mesma maneira. Para o seno, \(\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta\),
+e para o cosseno, \(\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta\).
 
-The difference versions have the same shape with one sign turned. Sine's difference subtracts:
-\(\sin(\alpha - \beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta\). Cosine's difference adds:
+As versões de diferença têm a mesma forma com um sinal invertido. A diferença do seno subtrai:
+\(\sin(\alpha - \beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta\). A diferença do cosseno soma:
 \(\cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta\).
 
-That flip is the part worth remembering. The sine keeps the sign of the sign in the angle, and the
-cosine reverses it, which is why \(\cos(\alpha - \beta)\) is the one that expands with two plus
-signs.
+Essa inversão é a parte que vale a pena memorizar. O seno mantém o sinal que aparece no ângulo, e o
+cosseno o inverte, e é por isso que \(\cos(\alpha - \beta)\) é a que se expande com dois sinais de
+mais.
 
-## Combining two triangles
+## Combinando dois triângulos
 
-Each term in the expansion is a ratio from one angle times a ratio from the other, so two right
-triangles are enough to evaluate it. If \(\sin\alpha = 3/5\) and \(\cos\beta = 12/13\), the first
-triangle has opposite 3 and hypotenuse 5, giving \(\cos\alpha = 4/5\), and the second has adjacent
-12 and hypotenuse 13, giving \(\sin\beta = 5/13\).
+Cada termo da expansão é uma razão de um ângulo multiplicada por uma razão do outro, então dois
+triângulos retângulos bastam para calculá-la. Se \(\sin\alpha = 3/5\) e \(\cos\beta = 12/13\), o primeiro
+triângulo tem cateto oposto 3 e hipotenusa 5, o que dá \(\cos\alpha = 4/5\), e o segundo tem cateto adjacente
+12 e hipotenusa 13, o que dá \(\sin\beta = 5/13\).
 
-Then \(\sin(\alpha + \beta) = 3/5 \cdot 12/13 + 4/5 \cdot 5/13 = 36/65 + 20/65 = 56/65\). With both
-angles acute every ratio is positive, so no sign needs repairing and the answer is the fraction as
-it comes.
+Então \(\sin(\alpha + \beta) = 3/5 \cdot 12/13 + 4/5 \cdot 5/13 = 36/65 + 20/65 = 56/65\). Com os dois
+ângulos agudos, todas as razões são positivas, então nenhum sinal precisa ser corrigido e a resposta é a fração
+como ela aparece.

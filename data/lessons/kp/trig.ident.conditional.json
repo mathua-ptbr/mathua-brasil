@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identities that need a condition",
-    "section": "Identities that need a condition",
+    "label": "Identidades que exigem uma condição",
+    "section": "Identidades que precisam de uma condição",
     "subgoals": [
-      "State the condition with the identity",
-      "Test a pair of angles that satisfies it",
-      "Test a pair that fails it"
+      "Enunciar a condição junto com a identidade",
+      "Testar um par de ângulos que a satisfaça",
+      "Testar um par que não a satisfaça"
     ]
   },
   {
-    "label": "Complementary angles",
-    "section": "Complementary angles",
+    "label": "Ângulos complementares",
+    "section": "Ângulos complementares",
     "subgoals": [
-      "Replace one angle by its complement",
-      "Use the cofunction relation",
-      "Check the product of the tangents"
+      "Substituir um ângulo pelo seu complemento",
+      "Usar a relação de cofunções",
+      "Verificar o produto das tangentes"
     ]
   },
   {
-    "label": "Angles of a triangle",
-    "section": "Angles of a triangle",
+    "label": "Ângulos de um triângulo",
+    "section": "Ângulos de um triângulo",
     "subgoals": [
-      "Use the angle sum of a triangle",
-      "Check the tangent sum and product",
-      "Substitute a concrete triple"
+      "Usar a soma dos ângulos de um triângulo",
+      "Verificar a soma e o produto das tangentes",
+      "Substituir um terno concreto"
     ]
   }
 ]

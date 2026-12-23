@@ -1,19 +1,19 @@
 {
   "concept": "trig.spherical.polygon",
-  "setup": "A regular spherical polygon has [[n]] equal angles of [[A]] degrees, and the question asks for its excess.",
+  "setup": "Um polígono esférico regular tem [[n]] ângulos iguais de [[A]] graus, e a questão pede o seu excesso.",
   "steps": [
     {
       "fact": "A",
-      "say": "The excess is the amount by which the angle sum of the polygon exceeds the flat total, and each angle contributes [[A]] degrees."
+      "say": "O excesso é a quantidade pela qual a soma dos ângulos do polígono ultrapassa o total plano, e cada ângulo contribui com [[A]] graus."
     },
     {
       "fact": "n",
-      "say": "A flat polygon with [[n]] sides has angle sum ([[n]] - 2) times 180 degrees, and that sum is the baseline."
+      "say": "Um polígono plano com [[n]] lados tem soma dos ângulos igual a ([[n]] - 2) vezes 180 graus, e essa soma é a linha de base."
     },
     {
       "fact": "n",
-      "say": "Subtracting the baseline from [[n]] times [[A]] leaves the excess in degrees."
+      "say": "Subtrair a linha de base de [[n]] vezes [[A]] deixa o excesso em graus."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

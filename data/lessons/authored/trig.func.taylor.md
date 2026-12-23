@@ -1,27 +1,27 @@
-# Taylor series of sine and cosine
+# Séries de Taylor do seno e do cosseno
 
-The Taylor series of sine and cosine around zero are power series whose coefficients come from the four-step derivative cycle.
+As séries de Taylor do seno e do cosseno em torno de zero são séries de potências cujos coeficientes vêm do ciclo de quatro etapas das derivadas.
 
-## The sine series
+## A série do seno
 
-Only odd powers survive, because every even derivative of sine vanishes at zero. The series is
-\(\sin x = x - x^{3}/6 + x^{5}/120 - x^{7}/5040 + \cdots\). At \(x = 1\) the first four terms give
-\(1 - 0.16667 + 0.00833 - 0.00020 = 0.84147\), which matches \(\sin 1\) to five decimal places.
-Four terms already reach that accuracy, because the factorial in each denominator grows quickly.
+Apenas as potências ímpares sobrevivem, porque toda derivada de ordem par do seno se anula em zero. A série é
+\(\sin x = x - x^{3}/6 + x^{5}/120 - x^{7}/5040 + \cdots\). Em \(x = 1\) os quatro primeiros termos dão
+\(1 - 0,16667 + 0,00833 - 0,00020 = 0,84147\), que coincide com \(\sin 1\) até a quinta casa decimal.
+Quatro termos já alcançam essa precisão, porque o fatorial em cada denominador cresce rapidamente.
 
-## The cosine series
+## A série do cosseno
 
-Cosine keeps the even powers and starts at 1. The series is
-\(\cos x = 1 - x^{2}/2 + x^{4}/24 - x^{6}/720 + \cdots\). At \(x = 1\) the first four terms give
-\(1 - 0.5 + 0.04167 - 0.00139 = 0.54028\), while \(\cos 1 = 0.54030\). The two agree to three
-decimal places; the gap is the size of the next term.
+O cosseno conserva as potências pares e começa em 1. A série é
+\(\cos x = 1 - x^{2}/2 + x^{4}/24 - x^{6}/720 + \cdots\). Em \(x = 1\) os quatro primeiros termos dão
+\(1 - 0,5 + 0,04167 - 0,00139 = 0,54028\), enquanto \(\cos 1 = 0,54030\). Os dois coincidem até a terceira
+casa decimal; a diferença é do tamanho do próximo termo.
 
-## Reading a coefficient
+## Lendo um coeficiente
 
-A coefficient is read straight from the factorial pattern. In the sine series the term in
-\(x^{5}\) has coefficient \(1/120\), while the term in \(x^{6}\) is absent, so its coefficient is
-zero. In the cosine series the term in \(x^{6}\) has coefficient \(-1/720 \approx -0.00139\). In
-both series the coefficient of \(x^{n}\) is the value of the \(n\) th derivative at zero divided
-by \(n!\). Neither series needs any restriction on \(x\).
+Um coeficiente é lido diretamente do padrão dos fatoriais. Na série do seno, o termo em
+\(x^{5}\) tem coeficiente \(1/120\), enquanto o termo em \(x^{6}\) está ausente, logo seu coeficiente é
+zero. Na série do cosseno, o termo em \(x^{6}\) tem coeficiente \(-1/720 \approx -0,00139\). Em
+ambas as séries, o coeficiente de \(x^{n}\) é o valor da \(n\)-ésima derivada em zero dividido
+por \(n!\). Nenhuma das séries precisa de qualquer restrição sobre \(x\).
 
-The factorial in the denominator is what makes both series converge everywhere.
+O fatorial no denominador é o que faz as duas séries convergirem em toda parte.

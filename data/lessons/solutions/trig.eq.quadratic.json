@@ -1,23 +1,23 @@
 {
   "concept": "trig.eq.quadratic",
-  "setup": "The equation is $[[eq]] = 0$, for $0^{\\circ} \\le x < 360^{\\circ}$.",
+  "setup": "A equação é $[[eq]] = 0$, para $0^{\\circ} \\le x < 360^{\\circ}$.",
   "steps": [
     {
       "fact": "eq",
-      "say": "A quadratic in a ratio factors like any other, so the equation is $[[factored]] = 0$."
+      "say": "Uma equação do 2º grau em uma razão trigonométrica se fatora como qualquer outra, então a equação fica $[[factored]] = 0$."
     },
     {
       "fact": "r1",
-      "say": "The first factor needs $\\sin x = [[r1]]$, which in one turn is reached at $[[s1]]$."
+      "say": "O primeiro fator exige $\\sin x = [[r1]]$, o que em uma volta é atingido em $[[s1]]$."
     },
     {
       "fact": "r2",
-      "say": "The second needs $\\sin x = [[r2]]$, reached at $[[s2]]$."
+      "say": "O segundo exige $\\sin x = [[r2]]$, atingido em $[[s2]]$."
     },
     {
       "fact": "value",
-      "say": "Those are every angle from $0^{\\circ}$ up to but not including $360^{\\circ}$ that satisfies either factor, and together they are [[value]]."
+      "say": "Esses são todos os ângulos de $0^{\\circ}$ até, mas sem incluir, $360^{\\circ}$ que satisfazem um dos fatores, e juntos eles são [[value]]."
     }
   ],
-  "answer": "So the equation has [[value]] [[noun]] in that interval."
+  "answer": "Portanto, a equação tem [[value]] [[noun]] nesse intervalo."
 }

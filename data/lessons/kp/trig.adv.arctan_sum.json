@@ -1,29 +1,29 @@
 [
   {
-    "label": "The tangent addition formula",
-    "section": "The tangent addition formula",
+    "label": "A fórmula de adição da tangente",
+    "section": "A fórmula de adição da tangente",
     "subgoals": [
-      "State the relation for the arctangent addition formula",
-      "Identify the quantities in the the tangent addition formula step",
-      "Carry out the the tangent addition formula computation"
+      "Enunciar a relação para a fórmula de adição do arco-tangente",
+      "Identificar as quantidades na etapa da fórmula de adição da tangente",
+      "Realizar o cálculo da fórmula de adição da tangente"
     ]
   },
   {
-    "label": "The denominator and the quadrant",
-    "section": "The denominator and the quadrant",
+    "label": "O denominador e o quadrante",
+    "section": "O denominador e o quadrante",
     "subgoals": [
-      "State the relation for the arctangent addition formula",
-      "Identify the quantities in the the denominator and the quadrant step",
-      "Carry out the the denominator and the quadrant computation"
+      "Enunciar a relação para a fórmula de adição do arco-tangente",
+      "Identificar as quantidades na etapa do denominador e do quadrante",
+      "Realizar o cálculo do denominador e do quadrante"
     ]
   },
   {
-    "label": "When the correction is needed",
-    "section": "When the correction is needed",
+    "label": "Quando a correção é necessária",
+    "section": "Quando a correção é necessária",
     "subgoals": [
-      "State the relation for the arctangent addition formula",
-      "Identify the quantities in the when the correction is needed step",
-      "Carry out the when the correction is needed computation"
+      "Enunciar a relação para a fórmula de adição do arco-tangente",
+      "Identificar as quantidades na etapa de quando a correção é necessária",
+      "Realizar o cálculo de quando a correção é necessária"
     ]
   }
 ]

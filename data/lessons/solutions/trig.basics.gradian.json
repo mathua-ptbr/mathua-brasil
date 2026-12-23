@@ -1,19 +1,19 @@
 {
   "concept": "trig.basics.gradian",
-  "setup": "Gradians and degrees measure the same turn, with 100 gradians equal to 90 degrees, and this instance scales that pair by [[k]].",
+  "setup": "Grados e graus medem o mesmo giro, com 100 grados iguais a 90 graus, e este caso escala esse par por [[k]].",
   "steps": [
     {
       "fact": "k",
-      "say": "One right angle is 90 degrees or 100 gradians, so one degree is 10/9 of a gradian and one gradian is 9/10 of a degree."
+      "say": "Um ângulo reto é 90 graus ou 100 grados, então um grau é 10/9 de um grado e um grado é 9/10 de um grau."
     },
     {
       "fact": "k",
-      "say": "The given angle is a multiple of 9 degrees or of 10 gradians, so the conversion is exact and stays a whole number."
+      "say": "O ângulo dado é um múltiplo de 9 graus ou de 10 grados, então a conversão é exata e permanece um número inteiro."
     },
     {
       "fact": "k",
-      "say": "Scaling by [[k]] keeps the proportion, so the converted measure follows from multiplying or dividing by that factor."
+      "say": "Escalar por [[k]] mantém a proporção, então a medida convertida resulta de multiplicar ou dividir por esse fator."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

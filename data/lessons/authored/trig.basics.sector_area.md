@@ -1,28 +1,28 @@
-# Sector area
+# Área do setor circular
 
-## A slice of the circle
+## Uma fatia do círculo
 
-A sector is the region an arc sweeps out along with the two radii that reach its ends. It is a
-slice of the circle, and its area is the same fraction of the whole circle that its central angle
-is of a full turn.
+Um setor circular é a região varrida por um arco junto com os dois raios que alcançam suas extremidades. É uma
+fatia do círculo, e sua área é a mesma fração do círculo inteiro que seu ângulo central
+representa de uma volta completa.
 
-That proportion is the whole idea. An angle of \(\pi/3\) is one sixth of \(2\pi\), so the sector is
-one sixth of the circle's area.
+Essa proporção é toda a ideia. Um ângulo de \(\pi/3\) é um sexto de \(2\pi\), então o setor é
+um sexto da área do círculo.
 
-## One half r squared theta
+## Um meio r ao quadrado teta
 
-Sector area is half the radius squared times the angle in radians:
-\(A = \tfrac{1}{2} r^{2} \theta\). The \(r^{2}\) matches the units of an area and the angle
-supplies the fraction, with the same \(\tfrac{1}{2}\) that makes a triangle half its bounding
-rectangle.
+A área do setor circular é metade do raio ao quadrado vezes o ângulo em radianos:
+\(A = \tfrac{1}{2} r^{2} \theta\). O \(r^{2}\) corresponde às unidades de uma área e o ângulo
+fornece a fração, com o mesmo \(\tfrac{1}{2}\) que faz um triângulo ser metade do
+retângulo que o contém.
 
-A radius of 6 and an angle of \(\pi/3\) give \(A = \tfrac{1}{2} \cdot 36 \cdot \pi/3 = 6\pi\).
-As with arc length, the angle must be in radians for the formula to need no correction.
+Um raio de 6 e um ângulo de \(\pi/3\) dão \(A = \tfrac{1}{2} \cdot 36 \cdot \pi/3 = 6\pi\).
+Assim como no comprimento de arco, o ângulo deve estar em radianos para que a fórmula não precise de correção.
 
-## The special case of a whole circle
+## O caso especial de um círculo inteiro
 
-Setting the angle to a full turn, \(2\pi\) radians, turns the sector back into the entire circle.
-The formula gives \(A = \tfrac{1}{2} r^{2} (2\pi) = \pi r^{2}\), which is the familiar area.
+Definir o ângulo como uma volta completa, \(2\pi\) radianos, transforma o setor de volta no círculo inteiro.
+A fórmula dá \(A = \tfrac{1}{2} r^{2} (2\pi) = \pi r^{2}\), que é a área conhecida.
 
-That is a useful check rather than a coincidence. The sector formula is the circle area formula
-restricted to a fraction, and the fraction becomes one for a full turn.
+Isso é uma verificação útil, e não uma coincidência. A fórmula do setor é a fórmula da área do círculo
+restrita a uma fração, e a fração se torna um para uma volta completa.

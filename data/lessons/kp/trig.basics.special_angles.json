@@ -1,29 +1,29 @@
 [
   {
-    "label": "Using reference angles to rewrite angles",
-    "section": "Using reference angles to rewrite angles",
+    "label": "Usando ângulos de referência para reescrever ângulos",
+    "section": "Uso de ângulos de referência para reescrever ângulos",
     "subgoals": [
-      "Measure theta against the nearest horizontal axis",
-      "Reduce theta modulo 2pi to a base form",
-      "Assign the quadrant sign to each function"
+      "Medir teta em relação ao eixo horizontal mais próximo",
+      "Reduzir teta módulo 2pi a uma forma base",
+      "Atribuir o sinal do quadrante a cada função"
     ]
   },
   {
-    "label": "Reduction formulas for \\\\( \\pi/2 + \\alpha \\\\)",
-    "section": "Reduction formulas for \\\\( \\pi/2 + \\alpha \\\\)",
+    "label": "Fórmulas de redução para \\\\( \\pi/2 + \\alpha \\\\)",
+    "section": "Fórmulas de redução para \\( \\pi/2 + \\alpha \\)",
     "subgoals": [
-      "Locate pi/2 + alpha in the second quadrant",
-      "Exchange sine with cosine across the vertical axis",
-      "Negate the cosine while sine stays positive"
+      "Localizar pi/2 + alfa no segundo quadrante",
+      "Trocar seno por cosseno em relação ao eixo vertical",
+      "Inverter o sinal do cosseno enquanto o seno permanece positivo"
     ]
   },
   {
-    "label": "Reduction formulas for \\\\( \\pi/2 - \\alpha \\\\)",
-    "section": "Reduction formulas for \\\\( \\pi/2 - \\alpha \\\\)",
+    "label": "Fórmulas de redução para \\\\( \\pi/2 - \\alpha \\\\)",
+    "section": "Fórmulas de redução para \\( \\pi/2 - \\alpha \\)",
     "subgoals": [
-      "Locate pi/2 - alpha in the first quadrant",
-      "Exchange sine with cosine with no sign change",
-      "Carry tan/cot along via the sine-cosine swap"
+      "Localizar pi/2 - alfa no primeiro quadrante",
+      "Trocar seno por cosseno sem mudança de sinal",
+      "Levar tan/cot junto por meio da troca entre seno e cosseno"
     ]
   }
 ]

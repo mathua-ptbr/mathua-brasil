@@ -1,15 +1,15 @@
 {
   "concept": "trig.graph.amplitude",
-  "setup": "The graph is $y = [[a]]\\,[[fnmath]](x)$, a sine or cosine wave.",
+  "setup": "O gráfico é $y = [[a]]\\,[[fnmath]](x)$, uma onda senoidal ou cossenoidal.",
   "steps": [
     {
       "fact": "a",
-      "say": "The amplitude is the distance from the midline to a peak or a trough, which is the absolute value of the coefficient in front of the function. It is never negative, because it measures a distance."
+      "say": "A amplitude é a distância da linha média até um pico ou um vale, que é o valor absoluto do coeficiente que multiplica a função. Ela nunca é negativa, pois mede uma distância."
     },
     {
       "fact": "value",
-      "say": "The coefficient here is [[a]], and its absolute value is [[value]]. The sign reflects the wave over the axis rather than changing how far it swings, and the multiplier on $x$ — not the coefficient — is what changes the period."
+      "say": "O coeficiente aqui é [[a]], e seu valor absoluto é [[value]]. O sinal reflete a onda em relação ao eixo em vez de mudar o quanto ela oscila, e o multiplicador de $x$ — não o coeficiente — é o que altera o período."
     }
   ],
-  "answer": "So the amplitude is [[value]]."
+  "answer": "Portanto, a amplitude é [[value]]."
 }

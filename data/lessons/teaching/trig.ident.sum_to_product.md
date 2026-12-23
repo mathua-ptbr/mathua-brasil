@@ -1,15 +1,15 @@
-# Sum-to-Product Formulas
+# Fórmulas de soma para produto
 
-**Sum-to-product:** identities that rewrite a sum or difference of two sines or cosines as a product, the inverse direction of the product-to-sum formulas.
+**Soma para produto:** identidades que reescrevem uma soma ou diferença de dois senos ou cossenos como um produto, a direção inversa das fórmulas de produto para soma.
 
-## The four sums
+## As quatro somas
 
-A sum of two sines is twice the sine of the average angle times the cosine of the half difference. A difference of two sines is twice the cosine of the average times the sine of the half difference. A sum of two cosines is twice the cosine of the average times the cosine of the half difference, and a difference of two cosines is minus twice the sine of the average times the sine of the half difference. Every one of them uses the average and the half difference of the two angles.
+Uma soma de dois senos é duas vezes o seno do ângulo médio vezes o cosseno da metade da diferença. Uma diferença de dois senos é duas vezes o cosseno da média vezes o seno da metade da diferença. Uma soma de dois cossenos é duas vezes o cosseno da média vezes o cosseno da metade da diferença, e uma diferença de dois cossenos é menos duas vezes o seno da média vezes o seno da metade da diferença. Todas elas usam a média e a metade da diferença dos dois ângulos.
 
-## Deriving them
+## Deduzindo-as
 
-Each identity follows from the product-to-sum formulas by substituting the average and half difference for the two angles and solving for the sum. Writing the two angles as the average plus the half difference and the average minus the half difference turns their sum into twice the average and their difference into the difference itself. Adding or subtracting the product-to-sum pair then leaves the sum or difference on one side, which is the identity.
+Cada identidade decorre das fórmulas de produto para soma substituindo a média e a metade da diferença pelos dois ângulos e resolvendo para a soma. Escrever os dois ângulos como a média mais a metade da diferença e a média menos a metade da diferença transforma a soma deles em duas vezes a média e a diferença deles na própria diferença. Somar ou subtrair o par de produto para soma deixa então a soma ou a diferença de um lado, o que é a identidade.
 
-## Uses
+## Usos
 
-Sums of sines and cosines are what an interference pattern actually produces, so the sum-to-product direction is the one that reveals the envelope. Two tones of nearly equal frequency sum to a single tone at the average frequency whose amplitude varies at the half difference, which is the beat. In equations, a sum equal to zero becomes a product equal to zero, which splits into the separate cases that the zero-product rule can solve.
+Somas de senos e cossenos são o que um padrão de interferência realmente produz, então a direção de soma para produto é a que revela a envoltória. Dois tons de frequências quase iguais somam-se em um único tom na frequência média cuja amplitude varia na metade da diferença, que é o batimento. Em equações, uma soma igual a zero torna-se um produto igual a zero, que se separa nos casos distintos que a regra do produto nulo pode resolver.

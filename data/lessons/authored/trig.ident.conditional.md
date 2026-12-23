@@ -1,26 +1,26 @@
-# Conditional trigonometric identities
+# Identidades trigonométricas condicionais
 
-A conditional identity is an equation in trigonometric ratios that holds only when its angles satisfy a stated relation.
+Uma identidade condicional é uma equação em razões trigonométricas que vale apenas quando seus ângulos satisfazem uma relação estabelecida.
 
-## Identities that need a condition
+## Identidades que precisam de uma condição
 
-Without the condition the equation is simply false. The identity \(\sin^{2}A + \sin^{2}B = 1\)
-holds when the two angles add to a right angle and nowhere else. At 30 and 60 degrees the squared
-sines are 0.25 and 0.75, which add to 1. At 30 and 30 degrees they add to 0.5, so the identity
-fails. The condition is part of the statement, so a proof must use it.
+Sem a condição, a equação é simplesmente falsa. A identidade \(\sin^{2}A + \sin^{2}B = 1\)
+vale quando os dois ângulos somam um ângulo reto e em nenhum outro caso. Em 30 e 60 graus, os senos
+ao quadrado são 0,25 e 0,75, que somam 1. Em 30 e 30 graus, eles somam 0,5, então a identidade
+falha. A condição faz parte do enunciado, portanto uma demonstração precisa usá-la.
 
-## Complementary angles
+## Ângulos complementares
 
-Complementarity ties each ratio to its cofunction, which is where the cofunction names come from.
-If the two angles add to a right angle then \(\tan A\tan B = 1\). At 35 and 55 degrees the
-tangents are 0.7002 and 1.4281, whose product is 1.0000 to four places. The same condition makes
-the sine of one angle equal the cosine of the other; at 35 and 55 degrees both are 0.5736. A pair
-that misses a right angle by a few degrees breaks both statements.
+A complementaridade liga cada razão à sua cofunção, e é daí que vêm os nomes das cofunções.
+Se os dois ângulos somam um ângulo reto, então \(\tan A\tan B = 1\). Em 35 e 55 graus, as
+tangentes são 0,7002 e 1,4281, cujo produto é 1,0000 com quatro casas. A mesma condição faz
+o seno de um ângulo ser igual ao cosseno do outro; em 35 e 55 graus, ambos são 0,5736. Um par
+que erra um ângulo reto por alguns graus quebra as duas afirmações.
 
-## Angles of a triangle
+## Ângulos de um triângulo
 
-A triangle supplies the condition that the three angles add to 180 degrees. From it, the three
-tangents satisfy \(\tan A + \tan B + \tan C = \tan A\tan B\tan C\). At 45, 60 and 75 degrees the
-sum of the tangents is 6.4641. Their product is 6.4641 as well.
+Um triângulo fornece a condição de que os três ângulos somam 180 graus. A partir dela, as três
+tangentes satisfazem \(\tan A + \tan B + \tan C = \tan A\tan B\tan C\). Em 45, 60 e 75 graus, a
+soma das tangentes é 6,4641. O produto delas também é 6,4641.
 
-Name the condition before using a conditional identity.
+Nomeie a condição antes de usar uma identidade condicional.

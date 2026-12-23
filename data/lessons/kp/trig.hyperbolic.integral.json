@@ -1,29 +1,29 @@
 [
   {
-    "label": "The basic antiderivatives",
-    "section": "The basic antiderivatives",
+    "label": "As antiderivadas básicas",
+    "section": "As primitivas básicas",
     "subgoals": [
-      "Read each derivative backwards",
-      "Fix the sign of each antiderivative",
-      "Differentiate the answer to check"
+      "Ler cada derivada de trás para frente",
+      "Corrigir o sinal de cada antiderivada",
+      "Derivar a resposta para conferir"
     ]
   },
   {
-    "label": "Definite integrals",
-    "section": "Definite integrals",
+    "label": "Integrais definidas",
+    "section": "Integrais definidas",
     "subgoals": [
-      "Evaluate the antiderivative at the upper limit",
-      "Subtract the value at the lower limit",
-      "Compare the two integrals on the interval"
+      "Calcular a antiderivada no limite superior",
+      "Subtrair o valor no limite inferior",
+      "Comparar as duas integrais no intervalo"
     ]
   },
   {
-    "label": "The chain rule case",
-    "section": "The chain rule case",
+    "label": "O caso da regra da cadeia",
+    "section": "O caso da regra da cadeia",
     "subgoals": [
-      "Divide by the inner factor",
-      "Evaluate over the interval",
-      "Check the size of the result"
+      "Dividir pelo fator interno",
+      "Calcular no intervalo",
+      "Conferir a ordem de grandeza do resultado"
     ]
   }
 ]

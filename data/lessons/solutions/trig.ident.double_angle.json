@@ -1,19 +1,19 @@
 {
   "concept": "trig.ident.double_angle",
-  "setup": "You are given $\\sin\\theta = [[sin_num]]/[[sin_den]]$ with $\\theta$ acute, and asked for the sine or cosine of the doubled angle.",
+  "setup": "Você recebe $\\sin\\theta = [[sin_num]]/[[sin_den]]$ com $\\theta$ agudo e deve determinar o seno ou o cosseno do arco duplo.",
   "steps": [
     {
       "fact": "sin_num",
-      "say": "The ratio fixes a right triangle — opposite [[sin_num]] and hypotenuse [[sin_den]] — so the adjacent side is whatever the Pythagorean theorem supplies. The double-angle formulas are $\\sin(2\\theta) = 2\\sin\\theta\\cos\\theta$ and $\\cos(2\\theta) = \\cos^{2}\\theta - \\sin^{2}\\theta$."
+      "say": "A razão determina um triângulo retângulo — cateto oposto [[sin_num]] e hipotenusa [[sin_den]] — de modo que o cateto adjacente é o que o teorema de Pitágoras fornecer. As fórmulas do arco duplo são $\\sin(2\\theta) = 2\\sin\\theta\\cos\\theta$ e $\\cos(2\\theta) = \\cos^{2}\\theta - \\sin^{2}\\theta$."
     },
     {
       "fact": "den",
-      "say": "Substituting the two ratios first gives a fraction whose denominator is the square of the hypotenuse."
+      "say": "Substituindo as duas razões, obtém-se inicialmente uma fração cujo denominador é o quadrado da hipotenusa."
     },
     {
       "fact": "num",
-      "say": "Reduced by their common factor, the numerator is [[num]] and the denominator is [[den]]."
+      "say": "Reduzida pelo fator comum, o numerador é [[num]] e o denominador é [[den]]."
     }
   ],
-  "answer": "So the value is [[num]]/[[den]]."
+  "answer": "Portanto, o valor é [[num]]/[[den]]."
 }

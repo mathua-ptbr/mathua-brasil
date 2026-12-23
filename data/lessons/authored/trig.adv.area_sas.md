@@ -1,27 +1,17 @@
-# Area from two sides and the angle between them
+# Área a partir de dois lados e do ângulo entre eles
 
-## The height you were not given
+## A altura que não foi dada
 
-The area of a triangle needs a base and a height, and two sides with an angle between them supply
-neither directly. Dropping a perpendicular from the far end of one side makes the height visible:
-\(h = b\sin C\), which is the second side projected onto the first.
+A área de um triângulo precisa de uma base e de uma altura, e dois lados com um ângulo entre eles não fornecem nenhuma delas diretamente. Traçar uma perpendicular a partir da extremidade de um dos lados torna a altura visível: \(h = b\sin C\), que é o segundo lado projetado sobre o primeiro.
 
-Substituting that into \(A = \tfrac{1}{2}ah\) gives \(A = \tfrac{1}{2}ab\sin C\). The angle is enough
-to stand in for the height.
+Substituindo isso em \(A = \tfrac{1}{2}ah\), obtemos \(A = \tfrac{1}{2}ab\sin C\). O ângulo é suficiente para substituir a altura.
 
-## Why the sine is the factor
+## Por que o seno é o fator
 
-The sine of an angle is the ratio of the opposite side to the hypotenuse in a right triangle, so
-\(b\sin C\) is the part of \(b\) perpendicular to \(a\). A right angle would make that factor 1 and
-give the familiar half of the product; a small angle would make it small, and the triangle a sliver
-with two long sides nearly parallel.
+O seno de um ângulo é a razão entre o cateto oposto e a hipotenusa em um triângulo retângulo, então \(b\sin C\) é a parte de \(b\) perpendicular a \(a\). Um ângulo reto tornaria esse fator igual a 1 e daria a conhecida metade do produto; um ângulo pequeno o tornaria pequeno, e o triângulo, uma fatia fina com dois lados longos quase paralelos.
 
-An obtuse angle still works. Its sine is positive and equal to the sine of the supplement, so a
-triangle with an included angle of \(150^{\circ}\) has the same area as one with \(30^{\circ}\) and
-the same two sides.
+Um ângulo obtuso também funciona. Seu seno é positivo e igual ao seno do suplemento, então um triângulo com ângulo entre os lados de \(150^{\circ}\) tem a mesma área que um com \(30^{\circ}\) e os mesmos dois lados.
 
-## Using the formula
+## Usando a fórmula
 
-With sides 12 and 7 and an included angle of \(30^{\circ}\), the area is
-\(\tfrac{1}{2} \cdot 12 \cdot 7 \cdot 1/2 = 21\). No third side and no other angle is needed, which
-is what makes the formula the fastest route when a triangle is described that way.
+Com lados 12 e 7 e um ângulo entre eles de \(30^{\circ}\), a área é \(\tfrac{1}{2} \cdot 12 \cdot 7 \cdot 1/2 = 21\). Não é preciso um terceiro lado nem outro ângulo, e é isso que faz da fórmula o caminho mais rápido quando um triângulo é descrito dessa maneira.

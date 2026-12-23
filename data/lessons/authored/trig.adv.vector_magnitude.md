@@ -1,28 +1,28 @@
-# The magnitude of a vector
+# A magnitude de um vetor
 
-## A vector as an arrow
+## Um vetor como uma flecha
 
-A vector such as \(\langle 6, 8 \rangle\) is a displacement: 6 along one axis and 8 along the other,
-with the order fixed. Written that way it has no single number attached, but it does have a length,
-which is what the magnitude reports.
+Um vetor como \(\langle 6, 8 \rangle\) é um deslocamento: 6 ao longo de um eixo e 8 ao longo do outro,
+com a ordem fixada. Escrito dessa forma, ele não tem um único número associado, mas tem um comprimento,
+que é o que a magnitude informa.
 
-The magnitude is the distance from the tail to the tip, and it is a number rather than a pair.
+A magnitude é a distância da origem à extremidade, e é um número, não um par ordenado.
 
-## The length from the components
+## O comprimento a partir das componentes
 
-The two components are the legs of a right triangle whose hypotenuse runs from the tail to the tip,
-so the magnitude is the Pythagorean hypotenuse: \(|\langle x, y \rangle| = \sqrt{x^{2} + y^{2}}\).
-For \(\langle 6, 8 \rangle\) that is \(\sqrt{36 + 64} = \sqrt{100} = 10\).
+As duas componentes são os catetos de um triângulo retângulo cuja hipotenusa vai da origem à extremidade,
+então a magnitude é a hipotenusa de Pitágoras: \(|\langle x, y \rangle| = \sqrt{x^{2} + y^{2}}\).
+Para \(\langle 6, 8 \rangle\), isso é \(\sqrt{36 + 64} = \sqrt{100} = 10\).
 
-The formula is the distance formula with one endpoint at the origin, for the same reason: a
-displacement and a distance are both differences of coordinates.
+A fórmula é a fórmula da distância com uma das extremidades na origem, pelo mesmo motivo: um
+deslocamento e uma distância são ambos diferenças de coordenadas.
 
-## Signed components do not change it
+## Componentes com sinal não a alteram
 
-Squaring before adding is what makes the signs irrelevant. \(\langle -6, 8 \rangle\) and
-\(\langle 6, 8 \rangle\) point into different quadrants and have the same magnitude, and
-\(\langle 3, 4 \rangle\) and \(\langle -3, -4 \rangle\) point in exactly opposite directions at the
-same length.
+Elevar ao quadrado antes de somar é o que torna os sinais irrelevantes. \(\langle -6, 8 \rangle\) e
+\(\langle 6, 8 \rangle\) apontam para quadrantes diferentes e têm a mesma magnitude, e
+\(\langle 3, 4 \rangle\) e \(\langle -3, -4 \rangle\) apontam em direções exatamente opostas com o
+mesmo comprimento.
 
-That is also why a vector whose components come from a right triangle has a magnitude that is exact:
-the hypotenuse of a triple is a whole number, so 10 is an answer and not an approximation.
+É também por isso que um vetor cujas componentes vêm de um triângulo retângulo tem uma magnitude exata:
+a hipotenusa de um terno pitagórico é um número inteiro, então 10 é uma resposta e não uma aproximação.

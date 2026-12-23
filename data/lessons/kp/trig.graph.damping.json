@@ -1,29 +1,29 @@
 [
   {
-    "label": "The decaying envelope",
-    "section": "The decaying envelope",
+    "label": "A envoltória decrescente",
+    "section": "A envoltória decrescente",
     "subgoals": [
-      "Write the exponential factor beside the wave",
-      "Read the amplitude at the start",
-      "Read the amplitude after ten units"
+      "Escreva o fator exponencial ao lado da onda",
+      "Leia a amplitude no início",
+      "Leia a amplitude após dez unidades"
     ]
   },
   {
-    "label": "Half-lives of amplitude",
-    "section": "Half-lives of amplitude",
+    "label": "Meias-vidas da amplitude",
+    "section": "Meias-vidas da amplitude",
     "subgoals": [
-      "Solve for the time that halves the amplitude",
-      "Step through the successive half-lives",
-      "Check each height against the factor"
+      "Resolva para o tempo que reduz a amplitude à metade",
+      "Percorra as meias-vidas sucessivas",
+      "Confira cada altura com o fator"
     ]
   },
   {
-    "label": "Reading a damped graph",
-    "section": "Reading a damped graph",
+    "label": "Ler um gráfico amortecido",
+    "section": "Lendo um gráfico amortecido",
     "subgoals": [
-      "Locate the successive peaks",
-      "Divide one peak by the previous peak",
-      "Turn the ratio into a decay rate"
+      "Localize os picos sucessivos",
+      "Divida um pico pelo pico anterior",
+      "Transforme a razão em uma taxa de decaimento"
     ]
   }
 ]

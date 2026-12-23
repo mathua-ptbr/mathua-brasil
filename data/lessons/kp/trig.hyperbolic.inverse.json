@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why a logarithm appears",
-    "section": "Why a logarithm appears",
+    "label": "Por que aparece um logaritmo",
+    "section": "Por que um logaritmo aparece",
     "subgoals": [
-      "Set the hyperbolic function equal to the value",
-      "Solve the quadratic in the exponential",
-      "Take the logarithm"
+      "Igualar a função hiperbólica ao valor",
+      "Resolver a equação do 2º grau na exponencial",
+      "Aplicar o logaritmo"
     ]
   },
   {
-    "label": "Domains and ranges",
-    "section": "Domains and ranges",
+    "label": "Domínios e imagens",
+    "section": "Domínios e imagens",
     "subgoals": [
-      "Read the range of the original",
-      "Use it as the domain of the inverse",
-      "Keep the endpoints open where the original never attains them"
+      "Ler a imagem da função original",
+      "Usá-la como domínio da inversa",
+      "Manter os extremos abertos onde a original nunca os atinge"
     ]
   },
   {
-    "label": "Worked reading",
-    "section": "Worked reading",
+    "label": "Leitura comentada",
+    "section": "Leitura comentada",
     "subgoals": [
-      "Square the given value",
-      "Add one and take the root",
-      "Read the logarithm if asked"
+      "Elevar o valor dado ao quadrado",
+      "Somar um e extrair a raiz",
+      "Aplicar o logaritmo, se for pedido"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Complements in a triangle",
-    "section": "Complements in a right triangle",
+    "label": "Ângulos complementares em um triângulo",
+    "section": "Complementos em um triângulo retângulo",
     "subgoals": [
-      "Subtract the acute angles from 90 degrees",
-      "Say that the two angles see the same three sides",
-      "Swap opposite and adjacent between them"
+      "Subtrair os ângulos agudos de 90 graus",
+      "Dizer que os dois ângulos enxergam os mesmos três lados",
+      "Trocar cateto oposto e cateto adjacente entre eles"
     ]
   },
   {
-    "label": "Sine and cosine swap",
-    "section": "Sine and cosine swap",
+    "label": "Seno e cosseno se trocam",
+    "section": "Seno e cosseno se trocam",
     "subgoals": [
-      "Write sin theta as cos of the complement",
-      "Write cos theta as sin of the complement",
-      "Apply the same swap to tangent and secant"
+      "Escrever seno de teta como cosseno do complemento",
+      "Escrever cosseno de teta como seno do complemento",
+      "Aplicar a mesma troca à tangente e à secante"
     ]
   },
   {
-    "label": "The name co-sine",
-    "section": "Why the name co-sine",
+    "label": "O nome co-seno",
+    "section": "Por que o nome co-seno",
     "subgoals": [
-      "Read the co as complement",
-      "See the identity as a definition, not a coincidence",
-      "Use it to shrink an angle above 45 degrees"
+      "Ler o co como complemento",
+      "Ver a identidade como definição, não como coincidência",
+      "Usá-la para reduzir um ângulo maior que 45 graus"
     ]
   }
 ]

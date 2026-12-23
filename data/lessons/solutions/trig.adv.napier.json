@@ -1,19 +1,19 @@
 {
   "concept": "trig.adv.napier",
-  "setup": "This instance for Napier's analogies publishes [[a]], [[b]].",
+  "setup": "Esta instância para as analogias de Napier fornece [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Napier's analogies. The requested value is [[answer]]."
+      "say": "Aplique a relação para as analogias de Napier. O valor pedido é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

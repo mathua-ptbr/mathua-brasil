@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Restrict cosine to [0, pi] to get a bijection onto [-1, 1]",
-      "Invert the restricted branch to arccos: [-1, 1] to [0, pi]",
-      "Reduce arccos(cos(theta)) to theta only inside the branch"
+      "Restringir o cosseno a [0, pi] para obter uma bijeção sobre [-1, 1]",
+      "Inverter o ramo restrito para arco-cosseno: [-1, 1] em [0, pi]",
+      "Reduzir arccos(cos(theta)) a theta apenas dentro do ramo"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "List domain [-1, 1] with range [0, pi]",
-      "Reflect with arccos(-x) = pi - arccos(x) about (0, pi/2)",
-      "Pair arccosine with arcsine via arcsin(x) + arccos(x) = pi/2"
+      "Listar o domínio [-1, 1] com imagem [0, pi]",
+      "Refletir com arccos(-x) = pi - arccos(x) em relação a (0, pi/2)",
+      "Relacionar o arco-cosseno com o arco-seno via arcsin(x) + arccos(x) = pi/2"
     ]
   },
   {
-    "label": "Limits, derivatives, and integrals of the arccosine function",
-    "section": "Limits, derivatives, and integrals of the arccosine function",
+    "label": "Limites, derivadas e integrais da função arco-cosseno",
+    "section": "Limites, derivadas e integrais da função arco-cosseno",
     "subgoals": [
-      "Track strict decrease from pi at x = -1 to 0 at x = 1",
-      "Differentiate arccos(x) to -1/sqrt(1 - x^2) on (-1, 1)",
-      "Integrate arccos(x) to x*arccos(x) - sqrt(1 - x^2) + c"
+      "Acompanhar a diminuição estrita de pi em x = -1 até 0 em x = 1",
+      "Derivar arccos(x) para -1/sqrt(1 - x^2) em (-1, 1)",
+      "Integrar arccos(x) para x*arccos(x) - sqrt(1 - x^2) + c"
     ]
   }
 ]

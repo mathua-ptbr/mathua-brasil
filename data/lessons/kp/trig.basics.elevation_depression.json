@@ -1,29 +1,29 @@
 [
   {
-    "label": "Looking Up and Looking Down",
-    "section": "Looking Up and Looking Down",
+    "label": "Olhando para Cima e Olhando para Baixo",
+    "section": "Olhando para Cima e Olhando para Baixo",
     "subgoals": [
-      "An angle of elevation is measured upward from the horizontal.",
-      "Both angles are measured from a horizontal line at the observer, not from the vertical.",
-      "The angle of elevation from A to B equals the angle of depression from B to A when both are measured from horizontal lines."
+      "Um ângulo de elevação é medido para cima a partir da horizontal.",
+      "Ambos os ângulos são medidos a partir de uma linha horizontal no observador, e não a partir da vertical.",
+      "O ângulo de elevação de A para B é igual ao ângulo de depressão de B para A quando ambos são medidos a partir de linhas horizontais."
     ]
   },
   {
-    "label": "Choosing a Ratio",
-    "section": "Choosing a Ratio",
+    "label": "Escolhendo uma Razão",
+    "section": "Escolhendo uma Razão",
     "subgoals": [
-      "Sketch the right triangle and label the side opposite the angle, the side adjacent to it and the hypotenuse.",
-      "If the opposite side and hypotenuse are involved, use sine.",
-      "The unknown is often a height or a horizontal distance, so choose the ratio that contains that side."
+      "Esboce o triângulo retângulo e rotule o cateto oposto ao ângulo, o cateto adjacente a ele e a hipotenusa.",
+      "Se o cateto oposto e a hipotenusa estiverem envolvidos, use o seno.",
+      "A incógnita geralmente é uma altura ou uma distância horizontal, então escolha a razão que contém esse lado."
     ]
   },
   {
-    "label": "Solving a Height or Distance",
-    "section": "Solving a Height or Distance",
+    "label": "Resolvendo uma Altura ou Distância",
+    "section": "Resolvendo uma Altura ou Distância",
     "subgoals": [
-      "Write the ratio with the known values and solve for the unknown.",
-      "For a 45 degree elevation, the height equals the horizontal distance because tangent of 45 degrees is one.",
-      "For a 60 degree elevation, the height is the distance times the square root of three, so check whether an exact or decimal answer is requested."
+      "Escreva a razão com os valores conhecidos e resolva para a incógnita.",
+      "Para uma elevação de 45 graus, a altura é igual à distância horizontal porque a tangente de 45 graus é um.",
+      "Para uma elevação de 60 graus, a altura é a distância multiplicada pela raiz quadrada de três, então verifique se é pedida uma resposta exata ou decimal."
     ]
   }
 ]

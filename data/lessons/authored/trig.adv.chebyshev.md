@@ -1,19 +1,19 @@
-# Chebyshev polynomials of the first kind
+# Polinômios de Chebyshev do primeiro tipo
 
-Chebyshev polynomials encode the multiple-angle formulas as a recurrence. They turn trigonometric identities into polynomial values and coefficients.
+Os polinômios de Chebyshev codificam as fórmulas do arco múltiplo como uma recorrência. Eles transformam identidades trigonométricas em valores e coeficientes polinomiais.
 
-## The recurrence
+## A recorrência
 
-The first two Chebyshev polynomials are T zero equal to one and T one equal to x. The recurrence T sub n plus one equals two x T sub n minus T sub n minus one generates every later polynomial.
+Os dois primeiros polinômios de Chebyshev são T zero igual a um e T um igual a x. A recorrência T sub n mais um igual a dois x T sub n menos T sub n menos um gera todos os polinômios seguintes.
 
-## Values at special points
+## Valores em pontos especiais
 
-At x equal to negative one, T sub n is negative one to the n. At x equal to one, every T sub n is one. These values follow directly from the recurrence and provide quick checks.
+Em x igual a menos um, T sub n é menos um elevado a n. Em x igual a um, todo T sub n é um. Esses valores decorrem diretamente da recorrência e fornecem verificações rápidas.
 
-## The leading coefficient
+## O coeficiente líder
 
-The leading term of T sub n is two to the n minus one times x to the n. The coefficient doubles at each step. Reading it from the recurrence is faster than expanding the polynomial.
+O termo líder de T sub n é dois elevado a n menos um vezes x elevado a n. O coeficiente dobra a cada passo. Lê-lo a partir da recorrência é mais rápido do que expandir o polinômio.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.
 
-Practice should be answered without a calculator first. Write the relation, substitute the published values and state the integer result. Then check the result against the defining identity or a second representation before moving to the next question.
+A prática deve ser respondida primeiro sem calculadora. Escreva a relação, substitua os valores publicados e declare o resultado inteiro. Em seguida, verifique o resultado com a identidade que o define ou com uma segunda representação antes de passar para a próxima questão.

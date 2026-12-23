@@ -1,29 +1,29 @@
 [
   {
-    "label": "The triple-angle formula",
-    "section": "The triple-angle formula",
+    "label": "A fórmula do arco triplo",
+    "section": "A fórmula do arco triplo",
     "subgoals": [
-      "Rewrite the triple angle from the tangent",
-      "Substitute a known tangent",
-      "Check against the tangent of the triple"
+      "Reescrever o arco triplo a partir da tangente",
+      "Substituir uma tangente conhecida",
+      "Conferir com a tangente do arco triplo"
     ]
   },
   {
-    "label": "The reciprocal tangent case",
-    "section": "The reciprocal tangent case",
+    "label": "O caso da tangente recíproca",
+    "section": "O caso da tangente recíproca",
     "subgoals": [
-      "Invert the formula",
-      "Substitute a cotangent value",
-      "Check the reciprocal answer"
+      "Inverter a fórmula",
+      "Substituir um valor de cotangente",
+      "Conferir a resposta recíproca"
     ]
   },
   {
-    "label": "Signs and reductions",
-    "section": "Signs and reductions",
+    "label": "Sinais e reduções",
+    "section": "Sinais e reduções",
     "subgoals": [
-      "Use the period of the triple angle",
-      "Substitute a small tangent",
-      "Watch the sign of the result"
+      "Usar o período do arco triplo",
+      "Substituir uma tangente pequena",
+      "Observar o sinal do resultado"
     ]
   }
 ]

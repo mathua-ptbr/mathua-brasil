@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why one cycle is not the answer",
-    "section": "Why one cycle is not the answer",
+    "label": "Por que um ciclo não é a resposta",
+    "section": "Por que um ciclo não é a resposta",
     "subgoals": [
-      "Find the solutions in one period",
-      "Add whole periods to each",
-      "Keep the families separate"
+      "Encontrar as soluções em um período",
+      "Adicionar períodos inteiros a cada uma",
+      "Manter as famílias separadas"
     ]
   },
   {
-    "label": "The two-family pattern",
-    "section": "The two-family pattern",
+    "label": "O padrão das duas famílias",
+    "section": "O padrão de duas famílias",
     "subgoals": [
-      "Expect two base angles for sine and cosine",
-      "Expect one for tangent",
-      "Attach the right period to each"
+      "Esperar dois ângulos de referência para seno e cosseno",
+      "Esperar um para tangente",
+      "Associar o período correto a cada uma"
     ]
   },
   {
-    "label": "Writing the answer",
-    "section": "Writing the answer",
+    "label": "Escrevendo a resposta",
+    "section": "Escrevendo a resposta",
     "subgoals": [
-      "Use an integer multiple of the period",
-      "Allow negative integers",
-      "Check that the families cover every solution"
+      "Usar um múltiplo inteiro do período",
+      "Permitir inteiros negativos",
+      "Verificar que as famílias cobrem todas as soluções"
     ]
   }
 ]

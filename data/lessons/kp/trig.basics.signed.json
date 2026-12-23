@@ -1,29 +1,29 @@
 [
   {
-    "label": "Positive and negative rotation",
-    "section": "Positive and negative rotation",
+    "label": "Rotação positiva e negativa",
+    "section": "Rotação positiva e negativa",
     "subgoals": [
-      "Give counterclockwise rotation a positive sign",
-      "Give clockwise rotation a negative sign",
-      "Read the sine at a negative angle"
+      "Atribuir sinal positivo à rotação no sentido anti-horário",
+      "Atribuir sinal negativo à rotação no sentido horário",
+      "Ler o seno em um ângulo negativo"
     ]
   },
   {
-    "label": "Coterminal angles",
-    "section": "Coterminal angles",
+    "label": "Arcos côngruos",
+    "section": "Ângulos côngruos",
     "subgoals": [
-      "Add or subtract whole turns",
-      "List the family for one angle",
-      "Keep the ratios unchanged"
+      "Somar ou subtrair voltas completas",
+      "Listar a família de um ângulo",
+      "Manter as razões trigonométricas inalteradas"
     ]
   },
   {
-    "label": "Reducing a large negative angle",
-    "section": "Reducing a large negative angle",
+    "label": "Reduzindo um ângulo negativo grande",
+    "section": "Reduzindo um ângulo negativo grande",
     "subgoals": [
-      "Add whole turns until the angle is small",
-      "Choose the number of turns",
-      "Evaluate the reduced angle"
+      "Somar voltas completas até o ângulo ficar pequeno",
+      "Escolher o número de voltas",
+      "Calcular o valor do ângulo reduzido"
     ]
   }
 ]

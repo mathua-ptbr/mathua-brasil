@@ -1,29 +1,29 @@
 [
   {
-    "label": "The four quadrants",
-    "section": "Four quarter-turns",
+    "label": "Os quatro quadrantes",
+    "section": "Quatro quartos de volta",
     "subgoals": [
-      "Count the quadrants counterclockwise from the x-axis",
-      "Give the degree span of each quadrant",
-      "Say that an axis angle belongs to no quadrant"
+      "Contar os quadrantes no sentido anti-horário a partir do eixo x",
+      "Indicar a amplitude em graus de cada quadrante",
+      "Dizer que um ângulo sobre um eixo não pertence a nenhum quadrante"
     ]
   },
   {
-    "label": "Locating an angle",
-    "section": "Reading an angle's quadrant",
+    "label": "Localizar um ângulo",
+    "section": "Identificando o quadrante de um ângulo",
     "subgoals": [
-      "Count the 90 degree boundaries the angle has passed",
-      "Place the angle between two boundaries",
-      "Name the quadrant from that interval"
+      "Contar os limites de 90 graus que o ângulo ultrapassou",
+      "Posicionar o ângulo entre dois limites",
+      "Nomear o quadrante a partir desse intervalo"
     ]
   },
   {
-    "label": "Angles past one turn",
-    "section": "Angles beyond the first turn",
+    "label": "Ângulos além de uma volta",
+    "section": "Ângulos além da primeira volta",
     "subgoals": [
-      "Reduce an angle larger than 360 degrees first",
-      "Reuse the coterminal partner in the first turn",
-      "Read the quadrant from the direction, not the count"
+      "Reduzir primeiro um ângulo maior que 360 graus",
+      "Reutilizar o arco côngruo na primeira volta",
+      "Ler o quadrante pela direção, não pela contagem"
     ]
   }
 ]

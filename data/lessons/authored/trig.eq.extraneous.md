@@ -1,26 +1,26 @@
-# Extraneous solutions in trigonometric equations
+# Soluções estranhas em equações trigonométricas
 
-Squaring both sides of a trigonometric equation is irreversible, so it can produce candidates that solve the squared equation and not the original.
+Elevar ao quadrado ambos os lados de uma equação trigonométrica é uma operação irreversível, por isso ela pode produzir candidatos que resolvem a equação elevada ao quadrado e não a original.
 
-## Where squaring adds roots
+## Onde a elevação ao quadrado acrescenta raízes
 
-Squaring removes the sign of both sides. That removed sign is what creates the extra roots. Take
-\(\sin x + \cos x = 1\). Squaring gives \(1 + 2\sin x\cos x = 1\), so \(\sin x\cos x = 0\) and the
-candidates are 0, 90, 180 and 270 degrees. The original holds at 0 and 90 degrees and fails at the
-other two, where the sum is -1 instead of 1.
+Elevar ao quadrado elimina o sinal de ambos os lados. Esse sinal eliminado é o que cria as raízes extras. Considere
+\(\sin x + \cos x = 1\). Elevando ao quadrado, obtemos \(1 + 2\sin x\cos x = 1\), logo \(\sin x\cos x = 0\) e os
+candidatos são 0, 90, 180 e 270 graus. A equação original é válida em 0 e 90 graus e falha nos
+outros dois, onde a soma é -1 em vez de 1.
 
-## Testing each candidate
+## Testando cada candidato
 
-The test is substitution into the equation as written, before any transformation. At 180 degrees,
-\(\sin x + \cos x\) is \(0 - 1 = -1\), so the candidate is rejected. At 270 degrees it is
-\(-1 + 0 = -1\), also rejected. A useful shortcut is to note the sign of each side before
-squaring: the right side is positive, so a candidate making the left side negative cannot work.
+O teste é a substituição na equação como ela está escrita, antes de qualquer transformação. Em 180 graus,
+\(\sin x + \cos x\) é \(0 - 1 = -1\), então o candidato é rejeitado. Em 270 graus, é
+\(-1 + 0 = -1\), também rejeitado. Um atalho útil é observar o sinal de cada lado antes de
+elevar ao quadrado: o lado direito é positivo, então um candidato que torne o lado esquerdo negativo não pode servir.
 
-## Reporting the valid set
+## Relatando o conjunto válido
 
-The same discipline applies to every squared equation. The valid set is often smaller than the
-candidate list. For \(\cos x - \sin x = 1\), squaring gives \(1 - 2\sin x\cos x = 1\), the same
-four candidates. Substitution keeps only 0 and 270 degrees, so this equation has two solutions in
-a turn rather than four.
+A mesma disciplina se aplica a toda equação elevada ao quadrado. O conjunto válido costuma ser menor que a
+lista de candidatos. Para \(\cos x - \sin x = 1\), elevando ao quadrado, obtemos \(1 - 2\sin x\cos x = 1\), os mesmos
+quatro candidatos. A substituição mantém apenas 0 e 270 graus, então esta equação tem duas soluções em
+uma volta, em vez de quatro.
 
-State the valid set alone and say that the rejected values came from squaring.
+Enuncie apenas o conjunto válido e diga que os valores rejeitados vieram da elevação ao quadrado.
