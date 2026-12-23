@@ -1,29 +1,29 @@
 [
   {
-    "label": "Arrivals as a Poisson count",
-    "section": "Arrivals as a Poisson count",
+    "label": "Chegadas como contagem de Poisson",
+    "section": "Chegadas como uma contagem de Poisson",
     "subgoals": [
-      "Multiply the rate by the interval length",
-      "Use the Poisson mass formula",
-      "Treat only the product as the parameter"
+      "Multiplicar a taxa pelo comprimento do intervalo",
+      "Usar a fórmula da função de probabilidade de Poisson",
+      "Tratar apenas o produto como parâmetro"
     ]
   },
   {
-    "label": "Worked: a rate over an interval",
-    "section": "Worked: a rate over an interval",
+    "label": "Resolvido: uma taxa ao longo de um intervalo",
+    "section": "Resolvido: uma taxa ao longo de um intervalo",
     "subgoals": [
-      "Substitute the mean",
-      "Evaluate the mass at a count",
-      "Round to six places"
+      "Substituir a média",
+      "Calcular a probabilidade em uma contagem",
+      "Arredondar para seis casas decimais"
     ]
   },
   {
-    "label": "Waiting times are exponential",
-    "section": "Waiting times are exponential",
+    "label": "Tempos de espera são exponenciais",
+    "section": "Os tempos de espera são exponenciais",
     "subgoals": [
-      "Describe the gap as exponential",
-      "Apply the memoryless property",
-      "Contrast it with the geometric wait"
+      "Descrever o intervalo como exponencial",
+      "Aplicar a propriedade sem memória",
+      "Contrastar com a espera geométrica"
     ]
   }
 ]

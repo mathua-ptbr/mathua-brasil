@@ -1,21 +1,21 @@
-# Covariance matrices
+# Matrizes de covariância
 
-A covariance matrix collects the variances on its diagonal and the covariances off it. It is symmetric and positive semidefinite.
+Uma matriz de covariância reúne as variâncias em sua diagonal e as covariâncias fora dela. Ela é simétrica e semidefinida positiva.
 
-## Properties
+## Propriedades
 
-For any vector \(a\), the variance of \(a^TX\) is \(a^T\Sigma a\), which is non-negative, so \(\Sigma\) is positive semidefinite.
+Para qualquer vetor \(a\), a variância de \(a^TX\) é \(a^T\Sigma a\), que é não negativa, logo \(\Sigma\) é semidefinida positiva.
 
-## Decomposition
+## Decomposição
 
-An eigendecomposition writes the matrix as a rotation, a diagonal scaling and the inverse rotation.
+Uma decomposição espectral escreve a matriz como uma rotação, um escalonamento diagonal e a rotação inversa.
 
-## Rank
+## Posto
 
-The rank equals the dimension of the support of the centred random vector, so a singular matrix signals a linear constraint.
+O posto é igual à dimensão do suporte do vetor aleatório centrado, então uma matriz singular sinaliza uma restrição linear.
 
-To check your understanding, take a linear combination, diagonalise and count positive eigenvalues.
+Para verificar seu entendimento, tome uma combinação linear, diagonalize e conte os autovalores positivos.
 
-Covariance matrices encode variances and linear dependence together.
+As matrizes de covariância codificam variâncias e dependência linear em conjunto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Returning to a state",
-    "section": "Returning to a state",
+    "label": "Retorno a um estado",
+    "section": "Retornando a um estado",
     "subgoals": [
-      "Explain returning to a state",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar o retorno a um estado",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Stationary probabilities and return times",
-    "section": "Stationary probabilities and return times",
+    "label": "Probabilidades estacionárias e tempos de retorno",
+    "section": "Probabilidades estacionárias e tempos de retorno",
     "subgoals": [
-      "Explain stationary probabilities and return times",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar probabilidades estacionárias e tempos de retorno",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Recurrence in practice",
-    "section": "Recurrence in practice",
+    "label": "Recorrência na prática",
+    "section": "Recorrência na prática",
     "subgoals": [
-      "Explain recurrence in practice",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a recorrência na prática",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   }
 ]

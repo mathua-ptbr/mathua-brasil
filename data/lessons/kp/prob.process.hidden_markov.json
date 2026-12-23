@@ -1,29 +1,29 @@
 [
   {
-    "label": "Transition and emission",
-    "section": "Transition and emission",
+    "label": "Transição e emissão",
+    "section": "Transição e emissão",
     "subgoals": [
-      "Identify the data for transition and emission",
-      "Apply the hidden markov models relation",
-      "State the resulting integer for transition and emission"
+      "Identificar os dados para transição e emissão",
+      "Aplicar a relação dos modelos ocultos de Markov",
+      "Indicar o número inteiro resultante para transição e emissão"
     ]
   },
   {
-    "label": "Forward probability",
-    "section": "Forward probability",
+    "label": "Probabilidade forward",
+    "section": "Probabilidade forward",
     "subgoals": [
-      "Identify the data for forward probability",
-      "Apply the hidden markov models relation",
-      "State the resulting integer for forward probability"
+      "Identificar os dados para a probabilidade forward",
+      "Aplicar a relação dos modelos ocultos de Markov",
+      "Indicar o número inteiro resultante para a probabilidade forward"
     ]
   },
   {
-    "label": "Viterbi path",
-    "section": "Viterbi path",
+    "label": "Caminho de Viterbi",
+    "section": "Caminho de Viterbi",
     "subgoals": [
-      "Identify the data for Viterbi path",
-      "Apply the hidden markov models relation",
-      "State the resulting integer for Viterbi path"
+      "Identificar os dados para o caminho de Viterbi",
+      "Aplicar a relação dos modelos ocultos de Markov",
+      "Indicar o número inteiro resultante para o caminho de Viterbi"
     ]
   }
 ]

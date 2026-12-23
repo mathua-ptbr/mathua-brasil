@@ -1,29 +1,29 @@
 [
   {
-    "label": "Risk of estimator",
-    "section": "Risk of estimator",
+    "label": "Risco do estimador",
+    "section": "Risco do estimador",
     "subgoals": [
-      "Identify the data for risk of estimator",
-      "Apply the bayes risk relation",
-      "State the resulting integer for risk of estimator"
+      "Identificar os dados para o risco do estimador",
+      "Aplicar a relação do risco de Bayes",
+      "Indicar o número inteiro resultante para o risco do estimador"
     ]
   },
   {
-    "label": "Bayes estimator",
-    "section": "Bayes estimator",
+    "label": "Estimador de Bayes",
+    "section": "Estimador de Bayes",
     "subgoals": [
-      "Identify the data for Bayes estimator",
-      "Apply the bayes risk relation",
-      "State the resulting integer for Bayes estimator"
+      "Identificar os dados para o estimador de Bayes",
+      "Aplicar a relação do risco de Bayes",
+      "Indicar o número inteiro resultante para o estimador de Bayes"
     ]
   },
   {
-    "label": "Compare",
-    "section": "Compare",
+    "label": "Comparar",
+    "section": "Comparar",
     "subgoals": [
-      "Identify the data for compare",
-      "Apply the bayes risk relation",
-      "State the resulting integer for compare"
+      "Identificar os dados para comparar",
+      "Aplicar a relação do risco de Bayes",
+      "Indicar o número inteiro resultante para comparar"
     ]
   }
 ]

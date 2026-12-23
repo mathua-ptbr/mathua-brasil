@@ -1,16 +1,16 @@
 [
   {
-    "label": "Standardising the sum",
-    "section": "Standardising the sum",
+    "label": "Padronizando a soma",
+    "section": "Padronizando a soma",
     "subgoals": [
-      "Centre the sum at its mean",
-      "Scale by the standard deviation",
-      "Recognise mean zero and variance one"
+      "Centralizar a soma na sua média",
+      "Escalar pelo desvio padrão",
+      "Reconhecer média zero e variância um"
     ],
     "visual": {
       "type": "stat.sampling",
-      "title": "Sample means bunch up as the sample grows",
-      "caption": "Raise n: the histogram of means narrows like 1/sqrt(n) and turns normal, even though the population stays skewed.",
+      "title": "As médias amostrais se agrupam conforme a amostra cresce",
+      "caption": "Aumente n: o histograma das médias estreita-se como 1/raiz de n e torna-se normal, mesmo que a população permaneça assimétrica.",
       "params": {
         "population": "skewed",
         "n": 9,
@@ -18,33 +18,33 @@
         "seed": 7
       },
       "predict": {
-        "question": "As the sample size grows, the spread of the sample mean does what?",
+        "question": "Conforme o tamanho da amostra cresce, a dispersão da média amostral faz o quê?",
         "options": [
-          "Shrinks like 1 divided by the square root of n",
-          "Stays the same",
-          "Grows with n"
+          "Diminui como 1 dividido pela raiz quadrada de n",
+          "Permanece a mesma",
+          "Cresce com n"
         ],
         "answer": 0,
-        "explain": "Averaging more observations cancels more of their noise, and the standard error is the population spread divided by the square root of n."
+        "explain": "Fazer a média de mais observações cancela mais do seu ruído, e o erro padrão é a dispersão da população dividida pela raiz quadrada de n."
       }
     }
   },
   {
-    "label": "Worked: standardising a value",
-    "section": "Worked: standardising a value",
+    "label": "Resolvido: padronizando um valor",
+    "section": "Resolvido: padronizando um valor",
     "subgoals": [
-      "Compute the sum's mean",
-      "Compute the sum's standard deviation",
-      "Form the z-score"
+      "Calcular a média da soma",
+      "Calcular o desvio padrão da soma",
+      "Formar o escore z"
     ]
   },
   {
-    "label": "What it does and does not say",
-    "section": "What it does and does not say",
+    "label": "O que ele diz e o que não diz",
+    "section": "O que ele diz e o que não diz",
     "subgoals": [
-      "Limit the claim to the standardised sum",
-      "Require a finite variance",
-      "Separate the limit from the rate"
+      "Limitar a afirmação à soma padronizada",
+      "Exigir variância finita",
+      "Separar o limite da taxa"
     ]
   }
 ]

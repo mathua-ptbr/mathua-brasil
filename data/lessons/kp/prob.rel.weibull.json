@@ -1,29 +1,29 @@
 [
   {
-    "label": "Survival",
-    "section": "Survival",
+    "label": "Sobrevivência",
+    "section": "Sobrevivência",
     "subgoals": [
-      "Scale the time",
-      "Raise to the shape",
-      "Exponentiate negatively"
+      "Escalar o tempo",
+      "Elevar à forma",
+      "Exponenciar negativamente"
     ]
   },
   {
-    "label": "Hazard",
-    "section": "Hazard",
+    "label": "Taxa de falha",
+    "section": "Taxa de falha",
     "subgoals": [
-      "Differentiate the log survival",
-      "Read the power",
-      "Classify the shape"
+      "Derivar o logaritmo da sobrevivência",
+      "Ler a potência",
+      "Classificar a forma"
     ]
   },
   {
-    "label": "Special case",
-    "section": "Special case",
+    "label": "Caso especial",
+    "section": "Caso especial",
     "subgoals": [
-      "Set shape to one",
-      "Recognise the exponential",
-      "Recall memorylessness"
+      "Igualar a forma a um",
+      "Reconhecer a exponencial",
+      "Lembrar da ausência de memória"
     ]
   }
 ]

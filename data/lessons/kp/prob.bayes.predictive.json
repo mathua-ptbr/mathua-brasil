@@ -1,29 +1,29 @@
 [
   {
-    "label": "Posterior predictive",
-    "section": "Posterior predictive",
+    "label": "Preditiva a posteriori",
+    "section": "Preditiva a posteriori",
     "subgoals": [
-      "Identify the data for posterior predictive",
-      "Apply the posterior predictive distributions relation",
-      "State the resulting integer for posterior predictive"
+      "Identificar os dados para a preditiva a posteriori",
+      "Aplicar a relação das distribuições preditivas a posteriori",
+      "Indicar o número inteiro resultante para a preditiva a posteriori"
     ]
   },
   {
-    "label": "Mean",
-    "section": "Mean",
+    "label": "Média",
+    "section": "Média",
     "subgoals": [
-      "Identify the data for mean",
-      "Apply the posterior predictive distributions relation",
-      "State the resulting integer for mean"
+      "Identificar os dados para a média",
+      "Aplicar a relação das distribuições preditivas a posteriori",
+      "Indicar o número inteiro resultante para a média"
     ]
   },
   {
-    "label": "Probability",
-    "section": "Probability",
+    "label": "Probabilidade",
+    "section": "Probabilidade",
     "subgoals": [
-      "Identify the data for probability",
-      "Apply the posterior predictive distributions relation",
-      "State the resulting integer for probability"
+      "Identificar os dados para a probabilidade",
+      "Aplicar a relação das distribuições preditivas a posteriori",
+      "Indicar o número inteiro resultante para a probabilidade"
     ]
   }
 ]

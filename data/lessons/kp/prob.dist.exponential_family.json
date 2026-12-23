@@ -1,29 +1,29 @@
 [
   {
-    "label": "The canonical form",
-    "section": "The canonical form",
+    "label": "A forma canônica",
+    "section": "A forma canônica",
     "subgoals": [
-      "Identify the x-only factor",
-      "Name the sufficient statistic",
-      "Read the natural parameter and the normaliser"
+      "Identificar o fator que depende apenas de x",
+      "Nomear a estatística suficiente",
+      "Ler o parâmetro natural e o normalizador"
     ]
   },
   {
-    "label": "Worked: reading a Bernoulli",
-    "section": "Worked: reading a Bernoulli",
+    "label": "Resolvido: lendo uma Bernoulli",
+    "section": "Resolvido: lendo uma Bernoulli",
     "subgoals": [
-      "Write the mass on the two values",
-      "Factor out the x-only term",
-      "Read the statistic, parameter and normaliser"
+      "Escrever a função de probabilidade nos dois valores",
+      "Fatorar o termo que depende apenas de x",
+      "Ler a estatística, o parâmetro e o normalizador"
     ]
   },
   {
-    "label": "Members and non-members",
-    "section": "Members and non-members",
+    "label": "Membros e não membros",
+    "section": "Membros e não membros",
     "subgoals": [
-      "List families that fit the form",
-      "Show where the Cauchy fails to separate",
-      "Recognise a parameter-dependent support as outside the family"
+      "Listar as famílias que se encaixam na forma",
+      "Mostrar onde a Cauchy falha em separar",
+      "Reconhecer um suporte dependente do parâmetro como fora da família"
     ]
   }
 ]

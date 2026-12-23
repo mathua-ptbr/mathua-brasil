@@ -1,15 +1,15 @@
-# Joint Densities
+# Densidades conjuntas
 
-**Joint density:** a nonnegative function $f(x, y)$ whose integral over a region gives the probability that the pair lies in that region, and which integrates to one over the whole plane.
+**Densidade conjunta:** uma função não negativa $f(x, y)$ cuja integral sobre uma região fornece a probabilidade de que o par esteja nessa região, e que integra um sobre todo o plano.
 
-## Density over a region
+## Densidade sobre uma região
 
-When a pair has a joint density $f$, the probability that $(X, Y)$ falls in a region $A$ is the double integral of $f$ over $A$. The density must be nonnegative and integrate to one. A point has probability zero, so probabilities are always attached to areas, and the density is the local mass per unit area.
+Quando um par tem densidade conjunta $f$, a probabilidade de que $(X, Y)$ caia em uma região $A$ é a integral dupla de $f$ sobre $A$. A densidade deve ser não negativa e integrar um. Um ponto tem probabilidade zero, então as probabilidades estão sempre associadas a áreas, e a densidade é a massa local por unidade de área.
 
-## Worked: the uniform rectangle
+## Resolvido: o retângulo uniforme
 
-A pair uniform on the rectangle from zero to four in $x$ and zero to five in $y$ has density one twentieth throughout the rectangle. The probability that $X$ is at most two and $Y$ at most three is $(2/4)(3/5) = 0.3$, the area fraction of the sub-rectangle. For a uniform pair the answer is always a ratio of areas.
+Um par uniforme no retângulo de zero a quatro em $x$ e de zero a cinco em $y$ tem densidade um vigésimo em todo o retângulo. A probabilidade de que $X$ seja no máximo dois e $Y$ no máximo três é $(2/4)(3/5) = 0,3$, a fração de área do sub-retângulo. Para um par uniforme a resposta é sempre uma razão de áreas.
 
-## Independence and the product
+## Independência e o produto
 
-A uniform rectangle has independent coordinates, and more generally a joint density factors as the product of the two marginal densities exactly when the variables are independent. When the rectangle is tilted, or the density does not separate, the coordinates are dependent. The factorisation is the density version of the product rule for independent events.
+Um retângulo uniforme tem coordenadas independentes e, de modo mais geral, uma densidade conjunta se fatora como o produto das duas densidades marginais exatamente quando as variáveis são independentes. Quando o retângulo está inclinado, ou a densidade não se separa, as coordenadas são dependentes. A fatoração é a versão em densidades da regra do produto para eventos independentes.

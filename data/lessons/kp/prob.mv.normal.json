@@ -1,29 +1,29 @@
 [
   {
-    "label": "Density",
-    "section": "Density",
+    "label": "Densidade",
+    "section": "Densidade",
     "subgoals": [
-      "Invert the covariance",
-      "Form the Mahalanobis distance",
-      "Exponentiate"
+      "Inverter a matriz de covariância",
+      "Formar a distância de Mahalanobis",
+      "Exponenciar"
     ]
   },
   {
-    "label": "Linear maps",
-    "section": "Linear maps",
+    "label": "Transformações lineares",
+    "section": "Transformações lineares",
     "subgoals": [
-      "Transform the mean",
-      "Transform the covariance",
-      "Keep normality"
+      "Transformar a média",
+      "Transformar a covariância",
+      "Manter a normalidade"
     ]
   },
   {
-    "label": "Independence",
-    "section": "Independence",
+    "label": "Independência",
+    "section": "Independência",
     "subgoals": [
-      "Check the covariance",
-      "Use joint normality",
-      "Conclude independence"
+      "Verificar a covariância",
+      "Usar a normalidade conjunta",
+      "Concluir a independência"
     ]
   }
 ]

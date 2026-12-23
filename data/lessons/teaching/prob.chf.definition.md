@@ -1,15 +1,15 @@
-# Characteristic Functions
+# Funções características
 
-**Characteristic function:** the function $\varphi(t) = E[e^{itX}]$ of the real parameter $t$, the Fourier transform of the distribution of $X$.
+**Função característica:** a função $\varphi(t) = E[e^{itX}]$ do parâmetro real $t$, a transformada de Fourier da distribuição de $X$.
 
-## Definition and existence
+## Definição e existência
 
-The modulus of the exponential is one for every real $t$, so the expectation is finite for every distribution, discrete or continuous, light-tailed or heavy-tailed. This universal existence is the great advantage over the moment generating function, which may fail to be finite. The function is bounded by one and uniformly continuous.
+O módulo da exponencial é igual a um para todo $t$ real, então a esperança é finita para toda distribuição, discreta ou contínua, de caudas leves ou pesadas. Essa existência universal é a grande vantagem em relação à função geradora de momentos, que pode não ser finita. A função é limitada por um e uniformemente contínua.
 
-## Reading off familiar laws
+## Reconhecendo leis conhecidas
 
-A Bernoulli variable taking zero and one with probability one half each has transform one half plus one half times the exponential. A normal variable with mean zero and variance one has transform the exponential of minus half the square. Recognising these transforms is how the limit theorems identify their limit laws.
+Uma variável de Bernoulli assumindo zero e um com probabilidade um meio cada tem transformada igual a um meio mais um meio vezes a exponencial. Uma variável normal com média zero e variância um tem transformada igual à exponencial de menos um meio do quadrado. Reconhecer essas transformadas é como os teoremas de limite identificam suas leis limite.
 
-## Why they are used
+## Por que são usadas
 
-Independence turns the transform of a sum into a product, so a sum of many independent terms has a transform that is a high power of a single one. Taking logarithms turns that power into a simple factor of the index. The central limit theorem and the continuity theorem both exploit exactly this simplification.
+A independência transforma a transformada de uma soma em um produto, então uma soma de muitos termos independentes tem transformada que é uma potência alta de uma única. Tomar logaritmos transforma essa potência em um fator simples do índice. O teorema central do limite e o teorema da continuidade exploram exatamente essa simplificação.

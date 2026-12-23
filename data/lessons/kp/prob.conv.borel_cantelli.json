@@ -1,29 +1,29 @@
 [
   {
-    "label": "The first lemma",
-    "section": "The first lemma",
+    "label": "O primeiro lema",
+    "section": "O primeiro lema",
     "subgoals": [
-      "Sum the probabilities",
-      "Note that the expected count is finite",
-      "Conclude that only finitely many occur"
+      "Somar as probabilidades",
+      "Observar que a contagem esperada é finita",
+      "Concluir que apenas finitos ocorrem"
     ]
   },
   {
-    "label": "The second lemma",
-    "section": "The second lemma",
+    "label": "O segundo lema",
+    "section": "O segundo lema",
     "subgoals": [
-      "Require independence",
-      "Require a divergent sum",
-      "Conclude that infinitely many occur"
+      "Exigir independência",
+      "Exigir uma soma divergente",
+      "Concluir que infinitos ocorrem"
     ]
   },
   {
-    "label": "Proving almost-sure results",
-    "section": "Proving almost-sure results",
+    "label": "Demonstração de resultados quase certos",
+    "section": "Provando resultados quase certos",
     "subgoals": [
-      "Bound the error probabilities",
-      "Sum the bounds",
-      "Apply the first lemma for almost-sure convergence"
+      "Limitar as probabilidades de erro",
+      "Somar as cotas",
+      "Aplicar o primeiro lema para convergência quase certa"
     ]
   }
 ]

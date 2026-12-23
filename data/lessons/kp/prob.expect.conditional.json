@@ -1,29 +1,29 @@
 [
   {
-    "label": "Conditioning on a value",
-    "section": "Conditioning on a value",
+    "label": "Condicionar a um valor",
+    "section": "Condicionar a um valor",
     "subgoals": [
-      "Restrict the table to the fixed value",
-      "Normalise the slice into conditional masses",
-      "Average X within the slice"
+      "Restringir a tabela ao valor fixado",
+      "Normalizar a fatia em massas condicionais",
+      "Calcular a média de X dentro da fatia"
     ]
   },
   {
-    "label": "Worked: a column of the table",
-    "section": "Worked: a column of the table",
+    "label": "Resolvido: uma coluna da tabela",
+    "section": "Resolvido: uma coluna da tabela",
     "subgoals": [
-      "Pick the two weights in the slice",
-      "Form their relative masses",
-      "Average X in the slice"
+      "Escolher os dois pesos na fatia",
+      "Formar suas massas relativas",
+      "Calcular a média de X na fatia"
     ]
   },
   {
-    "label": "A function of the conditioning variable",
-    "section": "A function of the conditioning variable",
+    "label": "Uma função da variável de condicionamento",
+    "section": "Uma função da variável de condicionamento",
     "subgoals": [
-      "Treat the conditional mean as a function of Y",
-      "Take its mean over Y",
-      "Prepare the tower property"
+      "Tratar a média condicional como função de Y",
+      "Calcular sua média em relação a Y",
+      "Preparar a propriedade da torre"
     ]
   }
 ]

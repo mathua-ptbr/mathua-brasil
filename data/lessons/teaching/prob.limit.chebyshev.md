@@ -1,15 +1,15 @@
-# Chebyshev's Inequality
+# Desigualdade de Chebyshev
 
-**Chebyshev's inequality:** For a variable with mean $\mu$ and standard deviation $\sigma$, $P(|X - \mu| \ge k\sigma) \le 1/k^2$ for every positive $k$.
+**Desigualdade de Chebyshev:** Para uma variável com média $\mu$ e desvio padrão $\sigma$, $P(|X - \mu| \ge k\sigma) \le 1/k^2$ para todo $k$ positivo.
 
-## A bound from the variance
+## Uma cota a partir da variância
 
-Apply Markov's inequality to the nonnegative variable $(X - \mu)^2$. Its mean is the variance $\sigma^2$, so the probability that it reaches $k^2\sigma^2$ is at most $\sigma^2/(k^2\sigma^2) = 1/k^2$. That event is exactly the event $|X - \mu| \ge k\sigma$, which gives the stated bound. Adding the second moment to the toolkit sharpens what the mean alone could say.
+Aplique a desigualdade de Markov à variável não negativa $(X - \mu)^2$. Sua média é a variância $\sigma^2$, então a probabilidade de que ela atinja $k^2\sigma^2$ é no máximo $\sigma^2/(k^2\sigma^2) = 1/k^2$. Esse evento é exatamente o evento $|X - \mu| \ge k\sigma$, o que fornece a cota enunciada. Acrescentar o segundo momento ao ferramental afina o que apenas a média poderia dizer.
 
-## Worked: two standard deviations
+## Resolvido: dois desvios padrão
 
-With $k = 2$ the bound is $1/4$, so at least three quarters of the probability lies within two standard deviations of the mean, whatever the distribution. With $k = 4$ the bound is $1/16$, and with $k = 5$ it is $1/25$. In the form $P(|X - \mu| \ge d) \le \sigma^2/d^2$, the same inequality answers questions posed in the original units.
+Com $k = 2$ a cota é $1/4$, então pelo menos três quartos da probabilidade estão dentro de dois desvios padrão da média, qualquer que seja a distribuição. Com $k = 4$ a cota é $1/16$, e com $k = 5$ é $1/25$. Na forma $P(|X - \mu| \ge d) \le \sigma^2/d^2$, a mesma desigualdade responde a perguntas formuladas nas unidades originais.
 
-## Toward the law of large numbers
+## Em direção à lei dos grandes números
 
-Apply the inequality to the sample mean of $n$ independent variables. The sample mean has the same expectation and variance $\sigma^2/n$, so the probability that it departs from the mean by more than a fixed amount is bounded by $\sigma^2/(n\varepsilon^2)$, which tends to zero. That is the weak law of large numbers, and it falls out of Chebyshev's inequality as its first application.
+Aplique a desigualdade à média amostral de $n$ variáveis independentes. A média amostral tem a mesma esperança e variância $\sigma^2/n$, então a probabilidade de que ela se afaste da média em mais de uma quantidade fixa é limitada por $\sigma^2/(n\varepsilon^2)$, que tende a zero. Essa é a lei fraca dos grandes números, e ela decorre da desigualdade de Chebyshev como sua primeira aplicação.

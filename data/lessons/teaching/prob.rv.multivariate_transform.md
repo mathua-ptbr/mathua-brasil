@@ -1,30 +1,29 @@
-# Transformations of Random Vectors
+# Transformações de Vetores Aleatórios
 
-This lesson develops the definition, the main calculation and the interpretation of the idea.
+Esta aula desenvolve a definição, o cálculo principal e a interpretação da ideia.
 
-## The Jacobian
+## O Jacobiano
 
-A transformation from one vector of variables to another changes density by the absolute value of the Jacobian determinant. If $u=T(x)$ is one-to-one and differentiable, then
+Uma transformação de um vetor de variáveis para outro altera a densidade pelo valor absoluto do determinante jacobiano. Se $u=T(x)$ é injetora e diferenciável, então
 
 $$f_U(u)=f_X(T^{-1}(u))\left|\det \frac{\partial x}{\partial u}\right|.$$
 
-The determinant measures how much a small volume is stretched or compressed. A factor larger than one thins the density, and a factor smaller than one concentrates it.
+O determinante mede o quanto um pequeno volume é esticado ou comprimido. Um fator maior que um dilui a densidade, e um fator menor que um a concentra.
 
-For a linear map $u=Ax$, the Jacobian is the constant matrix $A$, so the density is scaled by $1/|\det A|$.
+Para uma aplicação linear $u=Ax$, o jacobiano é a matriz constante $A$, então a densidade é multiplicada por $1/|\det A|$.
 
-## Linear changes of variable
+## Mudanças lineares de variável
 
-A shear has determinant one, so it preserves density. A diagonal scaling by $a$ and $b$ has determinant $ab$, so areas are multiplied by $ab$ and densities are divided by $ab$.
+Um cisalhamento tem determinante um, então preserva a densidade. Uma escala diagonal por $a$ e $b$ tem determinante $ab$, então as áreas são multiplicadas por $ab$ e as densidades são divididas por $ab$.
 
-A rotation has determinant one and preserves area, which is why a rotated normal density keeps the same normalising constant. A reflection has determinant minus one, but the absolute value removes the sign.
+Uma rotação tem determinante um e preserva a área, e é por isso que uma densidade normal rotacionada mantém a mesma constante de normalização. Uma reflexão tem determinante menos um, mas o valor absoluto elimina o sinal.
 
-The support must be transformed as well. A density formula without the new region of support is incomplete.
+O suporte também deve ser transformado. Uma fórmula de densidade sem a nova região de suporte está incompleta.
 
-## Sums and differences
+## Somas e diferenças
 
-The map from $(X,Y)$ to $(S,D)=(X+Y,X-Y)$ has Jacobian determinant two in absolute value, so the joint density of the pair is half the original density expressed in the new variables.
+A aplicação de $(X,Y)$ para $(S,D)=(X+Y,X-Y)$ tem determinante jacobiano dois em valor absoluto, então a densidade conjunta do par é metade da densidade original expressa nas novas variáveis.
 
-For independent variables, the marginal density of the sum is the convolution. The transformation method recovers that result and extends it to pairs of functions that are not simply a sum.
+Para variáveis independentes, a densidade marginal da soma é a convolução. O método de transformação recupera esse resultado e o estende a pares de funções que não são simplesmente uma soma.
 
-When the map is not one-to-one, split the domain into pieces on which it is, transform each piece, and add the resulting densities.
-
+Quando a aplicação não é injetora, divida o domínio em partes nas quais ela é, transforme cada parte e some as densidades resultantes.

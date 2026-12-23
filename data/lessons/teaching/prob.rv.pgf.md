@@ -1,34 +1,33 @@
-# Probability Generating Functions
+# Funções geradoras de probabilidade
 
-This lesson develops the definition, the main calculation and the interpretation of the idea.
+Esta aula desenvolve a definição, o cálculo principal e a interpretação da ideia.
 
-## Encoding a count distribution
+## Codificando uma distribuição de contagem
 
-For a nonnegative integer-valued random variable, the probability generating function is
+Para uma variável aleatória com valores inteiros não negativos, a função geradora de probabilidades é
 
 $$G(s)=E[s^X]=\sum_k P(X=k)s^k.$$
 
-The coefficient of $s^k$ is the probability that $X=k$. The function packages the whole distribution into one expression, and evaluating it at $s=0$ returns $P(X=0)$.
+O coeficiente de $s^k$ é a probabilidade de que $X=k$. A função empacota toda a distribuição em uma única expressão, e calculá-la em $s=0$ retorna $P(X=0)$.
 
-The radius of convergence is at least one because the probabilities sum to one. Inside that radius the series can be differentiated term by term.
+O raio de convergência é pelo menos um, porque as probabilidades somam um. Dentro desse raio, a série pode ser derivada termo a termo.
 
-## Derivatives and moments
+## Derivadas e momentos
 
-Differentiating once and setting $s=1$ gives the mean:
+Derivar uma vez e substituir $s=1$ fornece a média:
 
 $$G'(1)=E[X].$$
 
-Differentiating twice gives the second factorial moment, so the variance follows from $G''(1)+G'(1)-G'(1)^2$. Higher derivatives give higher factorial moments.
+Derivar duas vezes fornece o segundo momento fatorial, de modo que a variância decorre de $G''(1)+G'(1)-G'(1)^2$. Derivadas de ordem superior fornecem momentos fatoriais de ordem superior.
 
-For a Bernoulli variable with success probability $p$, $G(s)=1-p+ps$. For a Poisson variable with rate $\lambda$, $G(s)=e^{\lambda(s-1)}$. These forms are often easier to manipulate than the corresponding sums.
+Para uma variável de Bernoulli com probabilidade de sucesso $p$, $G(s)=1-p+ps$. Para uma variável de Poisson com taxa $\lambda$, $G(s)=e^{\lambda(s-1)}$. Essas formas costumam ser mais fáceis de manipular do que as somas correspondentes.
 
-## Sums of independent counts
+## Somas de contagens independentes
 
-If $X$ and $Y$ are independent, the generating function of $X+Y$ is the product:
+Se $X$ e $Y$ são independentes, a função geradora de $X+Y$ é o produto:
 
 $$G_{X+Y}(s)=G_X(s)G_Y(s).$$
 
-That product rule is the main reason to use generating functions. It turns convolution of distributions into multiplication of ordinary functions, and it proves that independent Poisson variables add by adding their rates.
+Essa regra do produto é o principal motivo para usar funções geradoras. Ela transforma a convolução de distribuições em multiplicação de funções ordinárias e prova que variáveis de Poisson independentes se somam somando suas taxas.
 
-The same idea applies to a random sum, where the number of terms is itself random, provided the terms and the count are independent.
-
+A mesma ideia se aplica a uma soma aleatória, em que o número de termos é ele próprio aleatório, desde que os termos e a contagem sejam independentes.

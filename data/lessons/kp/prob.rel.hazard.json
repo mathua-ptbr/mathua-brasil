@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Take the density",
-      "Divide by survival",
-      "Read the rate"
+      "Tomar a densidade",
+      "Dividir pela sobrevivência",
+      "Ler a taxa"
     ]
   },
   {
-    "label": "From survival",
-    "section": "From survival",
+    "label": "A partir da sobrevivência",
+    "section": "A partir da sobrevivência",
     "subgoals": [
-      "Integrate the hazard",
-      "Exponentiate negatively",
-      "Recover survival"
+      "Integrar a taxa de falha",
+      "Exponenciar negativamente",
+      "Recuperar a sobrevivência"
     ]
   },
   {
-    "label": "Shapes",
-    "section": "Shapes",
+    "label": "Formatos",
+    "section": "Formas",
     "subgoals": [
-      "Name a decreasing case",
-      "Name a constant case",
-      "Name an increasing case"
+      "Nomear um caso decrescente",
+      "Nomear um caso constante",
+      "Nomear um caso crescente"
     ]
   }
 ]

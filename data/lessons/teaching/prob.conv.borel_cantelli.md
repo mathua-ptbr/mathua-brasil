@@ -1,15 +1,15 @@
-# The Borel-Cantelli Lemmas
+# Os lemas de Borel-Cantelli
 
-**Borel-Cantelli lemmas:** if the probabilities of a sequence of events sum to a finite total then almost surely only finitely many occur, and if the events are independent with a divergent sum then almost surely infinitely many occur.
+**Lemas de Borel-Cantelli:** se as probabilidades de uma sequência de eventos somam um total finito, então, quase certamente, ocorrem apenas finitamente muitos deles; e se os eventos são independentes com soma divergente, então, quase certamente, ocorrem infinitos deles.
 
-## The first lemma
+## O primeiro lema
 
-If the total probability of the events is finite, the expected number of events that occur is finite, so infinitely many cannot occur with positive probability. No independence is assumed, which makes the lemma extremely flexible. It is the standard route from a summable estimate to an almost-sure statement.
+Se a probabilidade total dos eventos é finita, o número esperado de eventos que ocorrem é finito, logo não podem ocorrer infinitos deles com probabilidade positiva. Nenhuma independência é assumida, o que torna o lema extremamente flexível. É o caminho padrão de uma estimativa somável para uma afirmação quase certa.
 
-## The second lemma
+## O segundo lema
 
-The converse needs independence. If the events are independent and their probabilities sum to infinity, then almost surely infinitely many of them occur. Independence is essential: a nested sequence of events with divergent probabilities can still have only the first few occur if they are not independent.
+A recíproca exige independência. Se os eventos são independentes e suas probabilidades somam infinito, então, quase certamente, ocorrem infinitos deles. A independência é essencial: uma sequência encaixada de eventos com probabilidades divergentes ainda pode ter apenas os primeiros poucos ocorrendo, se eles não forem independentes.
 
-## Proving almost-sure results
+## Provando resultados quase certos
 
-Together the lemmas convert statements about sums of probabilities into statements about the limsup of a sequence of events. Almost-sure convergence of an estimator is usually shown by bounding the probability of a large error at each index and summing the bounds. The strong law of large numbers is the classical application.
+Juntos, os lemas convertem afirmações sobre somas de probabilidades em afirmações sobre o limsup de uma sequência de eventos. A convergência quase certa de um estimador costuma ser demonstrada limitando a probabilidade de um erro grande em cada índice e somando os limitantes. A lei forte dos grandes números é a aplicação clássica.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Fix the coverage level",
-      "Draw the sample",
-      "Bound the parameter"
+      "Fixar o nível de cobertura",
+      "Extrair a amostra",
+      "Limitar o parâmetro"
     ]
   },
   {
-    "label": "Construction",
-    "section": "Construction",
+    "label": "Construção",
+    "section": "Construção",
     "subgoals": [
-      "Find a pivot",
-      "Invert the probability statement",
-      "Solve for the parameter"
+      "Encontrar uma quantidade pivotal",
+      "Inverter a afirmação de probabilidade",
+      "Resolver para o parâmetro"
     ]
   },
   {
-    "label": "Interpretation",
-    "section": "Interpretation",
+    "label": "Interpretação",
+    "section": "Interpretação",
     "subgoals": [
-      "Condition on the data",
-      "Separate coverage from the realised interval",
-      "State the long-run frequency"
+      "Condicionar aos dados",
+      "Separar a cobertura do intervalo realizado",
+      "Enunciar a frequência de longo prazo"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and existence",
-    "section": "Definition and existence",
+    "label": "Definição e existência",
+    "section": "Definição e existência",
     "subgoals": [
-      "Take the expectation of the complex exponential",
-      "Note that the modulus is one",
-      "See that it always exists"
+      "Calcular a esperança da exponencial complexa",
+      "Observar que o módulo é um",
+      "Ver que ela sempre existe"
     ]
   },
   {
-    "label": "Reading off familiar laws",
-    "section": "Reading off familiar laws",
+    "label": "Identificando leis conhecidas",
+    "section": "Reconhecendo leis conhecidas",
     "subgoals": [
-      "Expand the expectation for a two-point law",
-      "Recognise the normal transform",
-      "Match a transform to a law"
+      "Expandir a esperança para uma lei de dois pontos",
+      "Reconhecer a transformada da normal",
+      "Associar uma transformada a uma lei"
     ]
   },
   {
-    "label": "Why they are used",
-    "section": "Why they are used",
+    "label": "Por que elas são usadas",
+    "section": "Por que são usadas",
     "subgoals": [
-      "Use the product rule for sums",
-      "Take the power for many terms",
-      "Take logarithms to linearise"
+      "Usar a regra do produto para somas",
+      "Elevar à potência para muitos termos",
+      "Aplicar logaritmos para linearizar"
     ]
   }
 ]

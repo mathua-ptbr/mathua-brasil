@@ -1,29 +1,29 @@
 [
   {
-    "label": "Integral mean",
-    "section": "Integral mean",
+    "label": "Média integral",
+    "section": "Média da integral",
     "subgoals": [
-      "Identify the data for integral mean",
-      "Apply the ito integrals relation",
-      "State the resulting integer for integral mean"
+      "Identificar os dados para a média integral",
+      "Aplicar a relação das integrais de Itô",
+      "Indicar o número inteiro resultante para a média integral"
     ]
   },
   {
-    "label": "Quadratic variation",
-    "section": "Quadratic variation",
+    "label": "Variação quadrática",
+    "section": "Variação quadrática",
     "subgoals": [
-      "Identify the data for quadratic variation",
-      "Apply the ito integrals relation",
-      "State the resulting integer for quadratic variation"
+      "Identificar os dados para a variação quadrática",
+      "Aplicar a relação das integrais de Itô",
+      "Indicar o número inteiro resultante para a variação quadrática"
     ]
   },
   {
-    "label": "Ito formula",
-    "section": "Ito formula",
+    "label": "Fórmula de Itô",
+    "section": "Fórmula de Itô",
     "subgoals": [
-      "Identify the data for Ito formula",
-      "Apply the ito integrals relation",
-      "State the resulting integer for Ito formula"
+      "Identificar os dados para a fórmula de Itô",
+      "Aplicar a relação das integrais de Itô",
+      "Indicar o número inteiro resultante para a fórmula de Itô"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Assume unbiasedness",
-      "Invert the information",
-      "Read the lower bound"
+      "Supor não tendenciosidade",
+      "Inverter a informação",
+      "Ler o limite inferior"
     ]
   },
   {
-    "label": "Fisher information",
-    "section": "Fisher information",
+    "label": "Informação de Fisher",
+    "section": "Informação de Fisher",
     "subgoals": [
-      "Differentiate the log likelihood",
-      "Square the score",
-      "Take the expectation"
+      "Derivar o logaritmo da verossimilhança",
+      "Elevar ao quadrado a função escore",
+      "Calcular a esperança"
     ]
   },
   {
-    "label": "Equality",
-    "section": "Equality",
+    "label": "Igualdade",
+    "section": "Igualdade",
     "subgoals": [
-      "Relate score to error",
-      "Check the exponential family",
-      "Attain the bound"
+      "Relacionar a função escore ao erro",
+      "Verificar a família exponencial",
+      "Atingir o limite"
     ]
   }
 ]

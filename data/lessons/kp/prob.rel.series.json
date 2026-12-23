@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reliability",
-    "section": "Reliability",
+    "label": "Confiabilidade",
+    "section": "Confiabilidade",
     "subgoals": [
-      "Multiply the components",
-      "Assume independence",
-      "Read the product"
+      "Multiplique os componentes",
+      "Assuma independência",
+      "Leia o produto"
     ]
   },
   {
-    "label": "Hazard",
-    "section": "Hazard",
+    "label": "Taxa de falha",
+    "section": "Taxa de falha",
     "subgoals": [
-      "Take logs",
-      "Add the hazards",
-      "Exponentiate back"
+      "Aplique logaritmos",
+      "Some as taxas de falha",
+      "Volte pela exponencial"
     ]
   },
   {
-    "label": "Weakest link",
-    "section": "Weakest link",
+    "label": "Elo mais fraco",
+    "section": "Elo mais fraco",
     "subgoals": [
-      "Find the smallest factor",
-      "Bound the product",
-      "See the degradation"
+      "Encontre o menor fator",
+      "Limite o produto",
+      "Observe a degradação"
     ]
   }
 ]

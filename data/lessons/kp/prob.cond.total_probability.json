@@ -1,49 +1,49 @@
 [
   {
-    "label": "Partitioning the sample space",
-    "section": "Partitioning the sample space",
+    "label": "Particionando o espaço amostral",
+    "section": "Particionando o espaço amostral",
     "subgoals": [
-      "Require the parts to be disjoint and cover the space",
-      "Split the event into one piece per part",
-      "Add the pieces with countable additivity"
+      "Exigir que as partes sejam disjuntas e cubram o espaço",
+      "Dividir o evento em uma parte por pedaço",
+      "Somar as partes com a aditividade enumerável"
     ],
     "visual": {
       "type": "prob.tree",
-      "title": "All positive leaves make P(+)",
-      "caption": "The two positive leaves are disjoint and together contain every positive test. Adding their joint probabilities gives P(+), the denominator that the posterior needs.",
+      "title": "Todas as folhas positivas formam P(+)",
+      "caption": "As duas folhas positivas são disjuntas e juntas contêm todos os testes positivos. Somar suas probabilidades conjuntas dá P(+), o denominador de que a posteriori precisa.",
       "params": {
         "prior": 0.01,
         "sensitivity": 0.95,
         "specificity": 0.9
       },
       "predict": {
-        "question": "How is P(+) built from the tree?",
+        "question": "Como P(+) é construído a partir da árvore?",
         "options": [
-          "P(D)P(+|D) + P(\u00acD)P(+|\u00acD)",
-          "P(D)P(+|D) only",
-          "P(+|D) + P(+|\u00acD)"
+          "P(D)P(+|D) + P(¬D)P(+|¬D)",
+          "Apenas P(D)P(+|D)",
+          "P(+|D) + P(+|¬D)"
         ],
         "answer": 0,
-        "explain": "Total probability adds the joint probability of each disjoint path. The disease-positive leaf is 0.0095 and the healthy-positive leaf is 0.099, so P(+) = 0.1085."
+        "explain": "A probabilidade total soma a probabilidade conjunta de cada caminho disjunto. A folha doente-positivo é 0,0095 e a folha saudável-positivo é 0,099, então P(+) = 0,1085."
       }
     }
   },
   {
-    "label": "Worked: two boxes",
-    "section": "Worked: two boxes",
+    "label": "Resolvido: duas caixas",
+    "section": "Resolvido: duas caixas",
     "subgoals": [
-      "Write each prior",
-      "Weight each conditional probability",
-      "Add the weighted terms"
+      "Escrever cada probabilidade a priori",
+      "Ponderar cada probabilidade condicional",
+      "Somar os termos ponderados"
     ]
   },
   {
-    "label": "The denominator of Bayes",
-    "section": "The denominator of Bayes",
+    "label": "O denominador de Bayes",
+    "section": "O denominador de Bayes",
     "subgoals": [
-      "Identify the denominator",
-      "Compute the unconditional evidence probability",
-      "Divide each weighted likelihood by it"
+      "Identificar o denominador",
+      "Calcular a probabilidade incondicional da evidência",
+      "Dividir cada verossimilhança ponderada por ele"
     ]
   }
 ]

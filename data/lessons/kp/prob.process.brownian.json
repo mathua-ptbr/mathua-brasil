@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gaussian increments",
-    "section": "Gaussian increments",
+    "label": "Incrementos gaussianos",
+    "section": "Incrementos gaussianos",
     "subgoals": [
-      "State the governing relation for brownian motion",
-      "Identify the quantities in the gaussian increments step",
-      "Carry out the gaussian increments computation"
+      "Enunciar a relação que governa o movimento browniano",
+      "Identificar as grandezas na etapa de incrementos gaussianos",
+      "Realizar o cálculo dos incrementos gaussianos"
     ]
   },
   {
-    "label": "Covariance",
-    "section": "Covariance",
+    "label": "Covariância",
+    "section": "Covariância",
     "subgoals": [
-      "State the governing relation for brownian motion",
-      "Identify the quantities in the covariance step",
-      "Carry out the covariance computation"
+      "Enunciar a relação que governa o movimento browniano",
+      "Identificar as grandezas na etapa de covariância",
+      "Realizar o cálculo da covariância"
     ]
   },
   {
-    "label": "Hitting probabilities",
-    "section": "Hitting probabilities",
+    "label": "Probabilidades de atingimento",
+    "section": "Probabilidades de atingimento",
     "subgoals": [
-      "State the governing relation for brownian motion",
-      "Identify the quantities in the hitting probabilities step",
-      "Carry out the hitting probabilities computation"
+      "Enunciar a relação que governa o movimento browniano",
+      "Identificar as grandezas na etapa de probabilidades de atingimento",
+      "Realizar o cálculo das probabilidades de atingimento"
     ]
   }
 ]

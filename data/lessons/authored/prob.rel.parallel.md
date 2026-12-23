@@ -1,21 +1,21 @@
-# Parallel systems
+# Sistemas em paralelo
 
-A parallel system works when at least one component works, so redundancy raises reliability.
+Um sistema em paralelo funciona quando pelo menos um componente funciona, então a redundância aumenta a confiabilidade.
 
-## Reliability
+## Confiabilidade
 
-For independent components, the failure probability is the product of the component failure probabilities, so reliability is one minus that product.
+Para componentes independentes, a probabilidade de falha é o produto das probabilidades de falha dos componentes, então a confiabilidade é um menos esse produto.
 
-## Two components
+## Dois componentes
 
-Two parallel components give \(R_1+R_2-R_1R_2\), which is at least each component's reliability.
+Dois componentes em paralelo dão \(R_1+R_2-R_1R_2\), que é pelo menos a confiabilidade de cada componente.
 
-## Limit
+## Limite
 
-Adding components pushes reliability towards one, but with diminishing returns.
+Adicionar componentes empurra a confiabilidade em direção a um, mas com retornos decrescentes.
 
-To check your understanding, multiply the failure probabilities, add the reliabilities and add a component.
+Para verificar seu entendimento, multiplique as probabilidades de falha, some as confiabilidades e adicione um componente.
 
-Parallel systems multiply failure probabilities.
+Sistemas em paralelo multiplicam as probabilidades de falha.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

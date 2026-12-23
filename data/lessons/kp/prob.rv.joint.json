@@ -1,29 +1,29 @@
 [
   {
-    "label": "Masses on pairs",
-    "section": "Masses on pairs",
+    "label": "Massas em pares",
+    "section": "Probabilidades sobre pares",
     "subgoals": [
-      "List the pairs with positive mass",
-      "Check that the masses sum to one",
-      "Read the table along a row and a column"
+      "Liste os pares com massa positiva",
+      "Verifique que as massas somam um",
+      "Leia a tabela ao longo de uma linha e de uma coluna"
     ]
   },
   {
-    "label": "Worked: normalising a table",
-    "section": "Worked: normalising a table",
+    "label": "Resolvido: normalizando uma tabela",
+    "section": "Resolvido: normalizando uma tabela",
     "subgoals": [
-      "Add the weights",
-      "Divide each weight by the total",
-      "Read the mass of a named pair"
+      "Some os pesos",
+      "Divida cada peso pelo total",
+      "Leia a massa de um par nomeado"
     ]
   },
   {
-    "label": "Marginals and independence",
-    "section": "Marginals and independence",
+    "label": "Marginais e independência",
+    "section": "Marginais e independência",
     "subgoals": [
-      "Sum a row for the marginal of X",
-      "Sum a column for the marginal of Y",
-      "Test the product rule at a pair"
+      "Some uma linha para obter a marginal de X",
+      "Some uma coluna para obter a marginal de Y",
+      "Teste a regra do produto em um par"
     ]
   }
 ]

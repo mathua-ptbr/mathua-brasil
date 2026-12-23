@@ -1,15 +1,15 @@
-# Convergence in Probability
+# Convergência em Probabilidade
 
-**Convergence in probability:** a sequence $X_n$ converges to $X$ when, for every positive $\varepsilon$, the probability that the two differ by more than $\varepsilon$ tends to zero.
+**Convergência em probabilidade:** uma sequência $X_n$ converge para $X$ quando, para todo $\varepsilon$ positivo, a probabilidade de que os dois difiram por mais de $\varepsilon$ tende a zero.
 
-## The epsilon condition
+## A condição do épsilon
 
-The requirement is that for each fixed tolerance the chance of exceeding it can be made as small as we like by taking the index large enough. The tolerance is fixed first and the probability then shrinks, so the statement controls the size of a typical departure rather than the behaviour of any one sequence. This is the weakest of the modes of convergence.
+A exigência é que, para cada tolerância fixada, a chance de ultrapassá-la possa ser tornada tão pequena quanto quisermos, tomando o índice suficientemente grande. A tolerância é fixada primeiro e a probabilidade então diminui, de modo que o enunciado controla o tamanho de um desvio típico, e não o comportamento de uma sequência em particular. Este é o mais fraco dos modos de convergência.
 
-## Relation to distributional convergence
+## Relação com a convergência em distribuição
 
-Convergence in probability implies convergence in distribution, because controlling the distance between the variables controls their laws. The reverse implication fails in general, since convergence in distribution constrains only the marginal laws and says nothing about how the variables are related to one another. The two notions coincide only when the limit is a constant.
+A convergência em probabilidade implica a convergência em distribuição, porque controlar a distância entre as variáveis controla suas leis. A implicação recíproca falha em geral, pois a convergência em distribuição restringe apenas as leis marginais e nada diz sobre como as variáveis se relacionam entre si. As duas noções coincidem apenas quando o limite é uma constante.
 
-## The weak law as its home
+## A lei fraca como seu habitat
 
-The weak law of large numbers is exactly the statement that the sample mean converges in probability to the population mean. Its Chebyshev proof needs a finite variance, and the epsilon condition is what the resulting bound feeds into. Convergence in probability is the natural language for laws of large numbers.
+A lei fraca dos grandes números é exatamente o enunciado de que a média amostral converge em probabilidade para a média populacional. Sua demonstração por Chebyshev exige variância finita, e a condição do épsilon é aquilo em que o limitante resultante se encaixa. A convergência em probabilidade é a linguagem natural para as leis dos grandes números.

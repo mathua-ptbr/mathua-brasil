@@ -1,29 +1,29 @@
 [
   {
-    "label": "Weak convergence of laws",
-    "section": "Weak convergence of laws",
+    "label": "Convergência fraca de leis",
+    "section": "Convergência fraca de leis",
     "subgoals": [
-      "Compare the distribution functions",
-      "Restrict to continuity points",
-      "Use bounded continuous test functions"
+      "Comparar as funções de distribuição",
+      "Restringir aos pontos de continuidade",
+      "Usar funções de teste contínuas e limitadas"
     ]
   },
   {
-    "label": "What it controls and what it does not",
-    "section": "What it controls and what it does not",
+    "label": "O que ela controla e o que não controla",
+    "section": "O que ela controla e o que ela não controla",
     "subgoals": [
-      "List what is constrained",
-      "Show a joint effect that escapes",
-      "See why a stronger mode needs more"
+      "Listar o que é restringido",
+      "Mostrar um efeito conjunto que escapa",
+      "Ver por que um modo mais forte precisa de mais"
     ]
   },
   {
-    "label": "The central limit theorem as its central example",
-    "section": "The central limit theorem as its central example",
+    "label": "O teorema central do limite como seu exemplo central",
+    "section": "O teorema central do limite como seu exemplo central",
     "subgoals": [
-      "Standardise a sum",
-      "Recognise the weak-convergence conclusion",
-      "Note that only the first two moments matter"
+      "Padronizar uma soma",
+      "Reconhecer a conclusão de convergência fraca",
+      "Observar que apenas os dois primeiros momentos importam"
     ]
   }
 ]

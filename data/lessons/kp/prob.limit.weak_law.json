@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convergence in probability",
-    "section": "Convergence in probability",
+    "label": "Convergência em probabilidade",
+    "section": "Convergência em probabilidade",
     "subgoals": [
-      "State the epsilon condition",
-      "Send the tail probability to zero",
-      "Distinguish it from almost-sure convergence"
+      "Enunciar a condição do épsilon",
+      "Levar a probabilidade da cauda a zero",
+      "Distinguir da convergência quase certa"
     ]
   },
   {
-    "label": "Worked: Chebyshev's bound",
-    "section": "Worked: Chebyshev's bound",
+    "label": "Resolvido: limite de Chebyshev",
+    "section": "Resolvido: o limite de Chebyshev",
     "subgoals": [
-      "Compute the variance of the sample mean",
-      "Apply Chebyshev's inequality",
-      "Let the sample size grow"
+      "Calcular a variância da média amostral",
+      "Aplicar a desigualdade de Chebyshev",
+      "Deixar o tamanho da amostra crescer"
     ]
   },
   {
-    "label": "Weak versus strong",
-    "section": "Weak versus strong",
+    "label": "Fraca versus forte",
+    "section": "Fraca versus forte",
     "subgoals": [
-      "Order the two modes",
-      "See which hypotheses each needs",
-      "Infer the weak law from the strong one"
+      "Ordenar os dois modos",
+      "Ver quais hipóteses cada um exige",
+      "Inferir a lei fraca a partir da forte"
     ]
   }
 ]

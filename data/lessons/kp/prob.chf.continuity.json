@@ -1,29 +1,29 @@
 [
   {
-    "label": "Transforms identify laws",
-    "section": "Transforms identify laws",
+    "label": "As transformadas identificam as leis",
+    "section": "As transformadas identificam as leis",
     "subgoals": [
-      "Compute the transforms of the sequence",
-      "Find their pointwise limit",
-      "Identify the law from the limit transform"
+      "Calcular as transformadas da sequência",
+      "Encontrar seu limite pontual",
+      "Identificar a lei a partir da transformada limite"
     ]
   },
   {
-    "label": "The role of continuity at zero",
-    "section": "The role of continuity at zero",
+    "label": "O papel da continuidade em zero",
+    "section": "O papel da continuidade em zero",
     "subgoals": [
-      "Check continuity of the limit at zero",
-      "See it as a tightness condition",
-      "Conclude that a limit law exists"
+      "Verificar a continuidade do limite em zero",
+      "Ver isso como uma condição de tensão (tightness)",
+      "Concluir que existe uma lei limite"
     ]
   },
   {
-    "label": "The central limit theorem",
-    "section": "The central limit theorem",
+    "label": "O teorema central do limite",
+    "section": "O teorema central do limite",
     "subgoals": [
-      "Compute the limit transform of the sums",
-      "Recognise the normal transform",
-      "Invoke the theorem for weak convergence"
+      "Calcular a transformada limite das somas",
+      "Reconhecer a transformada normal",
+      "Invocar o teorema para a convergência fraca"
     ]
   }
 ]

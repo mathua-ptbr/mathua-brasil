@@ -1,29 +1,29 @@
 [
   {
-    "label": "Differentiating under the expectation",
-    "section": "Differentiating under the expectation",
+    "label": "Derivando sob a esperança",
+    "section": "Diferenciando sob a esperança",
     "subgoals": [
-      "Differentiate the transform",
-      "Insert the factor of iX",
-      "Evaluate at zero for the moment"
+      "Derivar a transformada",
+      "Inserir o fator iX",
+      "Calcular em zero para obter o momento"
     ]
   },
   {
-    "label": "Worked: the Bernoulli variance",
-    "section": "Worked: the Bernoulli variance",
+    "label": "Resolvido: a variância da Bernoulli",
+    "section": "Resolvido: a variância de Bernoulli",
     "subgoals": [
-      "Differentiate twice",
-      "Form the second moment",
-      "Subtract the square of the mean"
+      "Derivar duas vezes",
+      "Formar o segundo momento",
+      "Subtrair o quadrado da média"
     ]
   },
   {
-    "label": "Second moment and variance",
-    "section": "Second moment and variance",
+    "label": "Segundo momento e variância",
+    "section": "Segundo momento e variância",
     "subgoals": [
-      "Read the second moment",
-      "Square the first moment",
-      "Subtract for the variance"
+      "Ler o segundo momento",
+      "Elevar ao quadrado o primeiro momento",
+      "Subtrair para obter a variância"
     ]
   }
 ]

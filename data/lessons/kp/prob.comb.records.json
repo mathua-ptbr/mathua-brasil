@@ -1,29 +1,29 @@
 [
   {
-    "label": "Record probability",
-    "section": "Record probability",
+    "label": "Probabilidade de recorde",
+    "section": "Probabilidade de registro",
     "subgoals": [
-      "Compare the k-th value",
-      "Use symmetry of orderings",
-      "Read one over k"
+      "Comparar o k-ésimo valor",
+      "Usar a simetria das ordenações",
+      "Ler um sobre k"
     ]
   },
   {
-    "label": "Expected count",
-    "section": "Expected count",
+    "label": "Contagem esperada",
+    "section": "Contagem esperada",
     "subgoals": [
-      "Sum the probabilities",
-      "Recognise the harmonic number",
-      "Estimate the growth"
+      "Somar as probabilidades",
+      "Reconhecer o número harmônico",
+      "Estimar o crescimento"
     ]
   },
   {
-    "label": "Independence",
-    "section": "Independence",
+    "label": "Independência",
+    "section": "Independência",
     "subgoals": [
-      "Take two record indicators",
-      "Factor their joint probability",
-      "Conclude independence"
+      "Tomar dois indicadores de recorde",
+      "Fatorar a probabilidade conjunta",
+      "Concluir a independência"
     ]
   }
 ]

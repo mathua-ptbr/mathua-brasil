@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Write the first derivative term",
-      "Add the second derivative term",
-      "Identify the integrator"
+      "Escreva o termo da primeira derivada",
+      "Adicione o termo da segunda derivada",
+      "Identifique o integrador"
     ]
   },
   {
-    "label": "The correction",
-    "section": "The correction",
+    "label": "A correção",
+    "section": "A correção",
     "subgoals": [
-      "Integrate against time",
-      "Explain the missing cancellation",
-      "Check the martingale"
+      "Integre em relação ao tempo",
+      "Explique o cancelamento que falta",
+      "Verifique o martingal"
     ]
   },
   {
-    "label": "Worked check",
-    "section": "Worked check",
+    "label": "Verificação resolvida",
+    "section": "Verificação resolvida",
     "subgoals": [
-      "Apply f(x)=x squared",
-      "Collect the drift",
-      "Subtract the compensator"
+      "Aplique f(x)=x ao quadrado",
+      "Reúna o termo de deriva",
+      "Subtraia o compensador"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Factorisation",
-    "section": "Factorisation",
+    "label": "Fatoração",
+    "section": "Fatoração",
     "subgoals": [
-      "Write the likelihood",
-      "Separate the statistic",
-      "Check the parameter-free factor"
+      "Escrever a verossimilhança",
+      "Separar a estatística",
+      "Verificar o fator livre de parâmetros"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Count Bernoulli successes",
-      "Take a normal mean and variance",
-      "Compare with the full sample"
+      "Contar sucessos de Bernoulli",
+      "Tomar a média e a variância de uma normal",
+      "Comparar com a amostra completa"
     ]
   },
   {
-    "label": "Meaning",
-    "section": "Meaning",
+    "label": "Significado",
+    "section": "Significado",
     "subgoals": [
-      "Condition on the statistic",
-      "Remove the parameter",
-      "Conclude no information is lost"
+      "Condicionar à estatística",
+      "Remover o parâmetro",
+      "Concluir que nenhuma informação é perdida"
     ]
   }
 ]

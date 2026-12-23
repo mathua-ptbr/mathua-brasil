@@ -1,29 +1,29 @@
 [
   {
-    "label": "Minimax value",
-    "section": "Minimax value",
+    "label": "Valor minimax",
+    "section": "Valor minimax",
     "subgoals": [
-      "Identify the data for minimax value",
-      "Apply the minimax decision rules relation",
-      "State the resulting integer for minimax value"
+      "Identificar os dados para o valor minimax",
+      "Aplicar a relação das regras de decisão minimax",
+      "Indicar o número inteiro resultante para o valor minimax"
     ]
   },
   {
-    "label": "Least favorable prior",
-    "section": "Least favorable prior",
+    "label": "Prior menos favorável",
+    "section": "Priori menos favorável",
     "subgoals": [
-      "Identify the data for least favorable prior",
-      "Apply the minimax decision rules relation",
-      "State the resulting integer for least favorable prior"
+      "Identificar os dados para o prior menos favorável",
+      "Aplicar a relação das regras de decisão minimax",
+      "Indicar o número inteiro resultante para o prior menos favorável"
     ]
   },
   {
-    "label": "Compare Bayes risk",
-    "section": "Compare Bayes risk",
+    "label": "Comparar o risco de Bayes",
+    "section": "Comparar o risco de Bayes",
     "subgoals": [
-      "Identify the data for compare Bayes risk",
-      "Apply the minimax decision rules relation",
-      "State the resulting integer for compare Bayes risk"
+      "Identificar os dados para comparar o risco de Bayes",
+      "Aplicar a relação das regras de decisão minimax",
+      "Indicar o número inteiro resultante para comparar o risco de Bayes"
     ]
   }
 ]

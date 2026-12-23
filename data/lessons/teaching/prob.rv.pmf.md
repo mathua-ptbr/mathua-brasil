@@ -1,15 +1,15 @@
-# The Probability Mass Function
+# A Função de Probabilidade
 
-**Mass function:** For a discrete random variable, the mass function is $p(x) = P(X = x)$. The masses are nonnegative and sum to one over the values of the variable.
+**Função de probabilidade:** Para uma variável aleatória discreta, a função de probabilidade é $p(x) = P(X = x)$. As probabilidades são não negativas e somam um sobre os valores da variável.
 
-## Masses sum to one
+## As probabilidades somam um
 
-The values of a discrete random variable form a countable set, and the events that the variable equals each value are disjoint. Countable additivity makes their probabilities sum to the probability of the whole space, which is one. A list of numbers is a valid mass function exactly when it is nonnegative and its total is one, and normalising any list of positive weights produces such a function.
+Os valores de uma variável aleatória discreta formam um conjunto enumerável, e os eventos de que a variável é igual a cada valor são disjuntos. A aditividade enumerável faz com que suas probabilidades somem a probabilidade de todo o espaço, que é um. Uma lista de números é uma função de probabilidade válida exatamente quando é não negativa e seu total é um, e normalizar qualquer lista de pesos positivos produz uma função desse tipo.
 
-## Worked: normalising weights
+## Resolvido: normalizando pesos
 
-A random variable takes four outcomes with weights two, four, six and eight. Their total is twenty, so the mass of the last outcome is $8/20 = 0.4$. Each weight divided by the total gives a probability, and the four probabilities now sum to one. Normalising by the total is the general recipe for turning counts or weights into a mass function.
+Uma variável aleatória assume quatro resultados com pesos dois, quatro, seis e oito. O total é vinte, então a probabilidade do último resultado é $8/20 = 0,4$. Cada peso dividido pelo total dá uma probabilidade, e as quatro probabilidades agora somam um. Normalizar pelo total é a receita geral para transformar contagens ou pesos em uma função de probabilidade.
 
-## From masses to the CDF
+## Das probabilidades à função de distribuição
 
-The distribution function of a discrete variable is the running total of the masses: $F(x)$ is the sum of $p(v)$ over all values $v$ at most $x$. It is flat between values and jumps by exactly one mass at each value, so the mass function is recoverable from the jumps. This is why a discrete distribution can be described by either object, and each is built from the other.
+A função de distribuição de uma variável discreta é o total acumulado das probabilidades: $F(x)$ é a soma de $p(v)$ sobre todos os valores $v$ menores ou iguais a $x$. Ela é constante entre os valores e salta exatamente uma probabilidade em cada valor, de modo que a função de probabilidade é recuperável a partir dos saltos. É por isso que uma distribuição discreta pode ser descrita por qualquer um dos dois objetos, e cada um é construído a partir do outro.

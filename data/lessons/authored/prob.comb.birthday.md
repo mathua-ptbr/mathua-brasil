@@ -1,21 +1,21 @@
-# The birthday problem
+# O problema do aniversário
 
-The birthday problem asks how many people are needed before two share a birthday is more likely than not.
+O problema do aniversário pergunta quantas pessoas são necessárias para que a probabilidade de duas delas compartilharem um aniversário seja maior que a de não compartilharem.
 
-## Complement
+## Complemento
 
-No shared birthday means all birthdays are distinct, which has probability \(n!/(n^k)\) for \(k\) people out of \(n\) days.
+Nenhum aniversário compartilhado significa que todos os aniversários são distintos, o que tem probabilidade \(n!/(n^k)\) para \(k\) pessoas entre \(n\) dias.
 
-## Threshold
+## Limiar
 
-The threshold grows like the square root of the number of days, about 23 for 365 days.
+O limiar cresce como a raiz quadrada do número de dias, cerca de 23 para 365 dias.
 
-## Pairs
+## Pares
 
-The expected number of shared pairs is the number of pairs divided by the number of days.
+O número esperado de pares que compartilham aniversário é o número de pares dividido pelo número de dias.
 
-To check your understanding, count ordered birthdays, solve for half and count the pairs.
+Para verificar seu entendimento, conte os aniversários ordenados, resolva para a metade e conte os pares.
 
-Collisions appear at the square-root scale.
+As colisões aparecem na escala da raiz quadrada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

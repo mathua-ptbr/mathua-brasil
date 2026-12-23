@@ -1,15 +1,15 @@
-# Independent Random Variables
+# Variáveis Aleatórias Independentes
 
-**Independence:** two random variables are independent when their joint distribution factors into the product of their marginals everywhere, and only then.
+**Independência:** duas variáveis aleatórias são independentes quando sua distribuição conjunta se fatora no produto das marginais em todos os pontos, e somente nesse caso.
 
-## The factorisation
+## A fatoração
 
-Independence means $p(x, y) = p_X(x) p_Y(y)$ at every pair, with the same statement for densities. Equivalently, the events that $X$ lies in a set and $Y$ lies in another are independent for every choice of the two sets. The joint law is then fully reconstructed from the two margins.
+Independência significa $p(x, y) = p_X(x) p_Y(y)$ em todos os pares, com a mesma afirmação valendo para densidades. De forma equivalente, os eventos de que $X$ pertence a um conjunto e $Y$ pertence a outro são independentes para toda escolha dos dois conjuntos. A lei conjunta fica então totalmente reconstruída a partir das duas marginais.
 
-## Worked: expectations factor
+## Resolvido: as esperanças se fatoram
 
-For independent variables the expectation of a product splits, $E[XY] = E[X]E[Y]$, because the double sum factorises. Two independent Bernoulli variables with success probability one half each have $E[XY] = 0.25$ and hence zero covariance. Independence is the hypothesis that makes many expectations collapse into products.
+Para variáveis independentes, a esperança de um produto se separa, $E[XY] = E[X]E[Y]$, porque a soma dupla se fatora. Duas variáveis de Bernoulli independentes com probabilidade de sucesso igual a um meio cada uma têm $E[XY] = 0,25$ e, portanto, covariância nula. A independência é a hipótese que faz muitas esperanças se reduzirem a produtos.
 
-## Stronger than uncorrelatedness
+## Mais forte que a ausência de correlação
 
-Zero covariance does not imply independence. If $X$ is equally likely to be plus one or minus one and $Y$ is the square of $X$, the covariance is zero because the product averages out, yet $Y$ is a deterministic function of $X$, so the two are as dependent as two variables can be. Independence is a statement about the whole joint law, not just its second moments.
+Covariância nula não implica independência. Se $X$ tem a mesma probabilidade de ser mais um ou menos um e $Y$ é o quadrado de $X$, a covariância é nula porque o produto se anula na média, mas $Y$ é uma função determinística de $X$, de modo que as duas são tão dependentes quanto duas variáveis podem ser. A independência é uma afirmação sobre toda a lei conjunta, não apenas sobre seus segundos momentos.

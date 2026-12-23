@@ -1,29 +1,29 @@
 [
   {
-    "label": "The almost-sure statement",
-    "section": "The almost-sure statement",
+    "label": "A afirmação quase certa",
+    "section": "A afirmação quase certa",
     "subgoals": [
-      "State the almost-sure limit",
-      "Contrast it with the weak mode",
-      "See the conclusion as a pathwise statement"
+      "Enunciar o limite quase certo",
+      "Contrastá-lo com o modo fraco",
+      "Ver a conclusão como uma afirmação ao longo das trajetórias"
     ]
   },
   {
-    "label": "The hypotheses",
-    "section": "The hypotheses",
+    "label": "As hipóteses",
+    "section": "As hipóteses",
     "subgoals": [
-      "Check independence",
-      "Check identical distribution",
-      "Check that the mean is finite"
+      "Verificar a independência",
+      "Verificar a distribuição idêntica",
+      "Verificar que a média é finita"
     ]
   },
   {
-    "label": "Failure without a mean",
-    "section": "Failure without a mean",
+    "label": "Falha sem média",
+    "section": "Falha sem média",
     "subgoals": [
-      "Choose a distribution with no mean",
-      "Observe the wandering averages",
-      "Conclude that the hypothesis is essential"
+      "Escolher uma distribuição sem média",
+      "Observar as médias errantes",
+      "Concluir que a hipótese é essencial"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Covariance kernel",
-    "section": "Covariance kernel",
+    "label": "Núcleo de covariância",
+    "section": "Núcleo de covariância",
     "subgoals": [
-      "Identify the data for covariance kernel",
-      "Apply the gaussian processes relation",
-      "State the resulting integer for covariance kernel"
+      "Identificar os dados para o núcleo de covariância",
+      "Aplicar a relação de processos gaussianos",
+      "Indicar o número inteiro resultante para o núcleo de covariância"
     ]
   },
   {
-    "label": "Finite-dimensional distribution",
-    "section": "Finite-dimensional distribution",
+    "label": "Distribuição finito-dimensional",
+    "section": "Distribuição finito-dimensional",
     "subgoals": [
-      "Identify the data for finite-dimensional distribution",
-      "Apply the gaussian processes relation",
-      "State the resulting integer for finite-dimensional distribution"
+      "Identificar os dados para a distribuição finito-dimensional",
+      "Aplicar a relação de processos gaussianos",
+      "Indicar o número inteiro resultante para a distribuição finito-dimensional"
     ]
   },
   {
-    "label": "Conditional mean",
-    "section": "Conditional mean",
+    "label": "Média condicional",
+    "section": "Média condicional",
     "subgoals": [
-      "Identify the data for conditional mean",
-      "Apply the gaussian processes relation",
-      "State the resulting integer for conditional mean"
+      "Identificar os dados para a média condicional",
+      "Aplicar a relação de processos gaussianos",
+      "Indicar o número inteiro resultante para a média condicional"
     ]
   }
 ]

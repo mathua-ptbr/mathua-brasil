@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Fix a tolerance",
-      "Take the limit in probability",
-      "Require the error to vanish"
+      "Fixar uma tolerância",
+      "Tomar o limite em probabilidade",
+      "Exigir que o erro tenda a zero"
     ]
   },
   {
-    "label": "Sufficient conditions",
-    "section": "Sufficient conditions",
+    "label": "Condições suficientes",
+    "section": "Condições suficientes",
     "subgoals": [
-      "Send the bias to zero",
-      "Send the variance to zero",
-      "Apply Chebyshev"
+      "Fazer o viés tender a zero",
+      "Fazer a variância tender a zero",
+      "Aplicar Chebyshev"
     ]
   },
   {
-    "label": "Failure",
-    "section": "Failure",
+    "label": "Falha",
+    "section": "Falha",
     "subgoals": [
-      "Keep the estimator unbiased",
-      "Keep the variance fixed",
-      "See convergence fail"
+      "Manter o estimador não viesado",
+      "Manter a variância fixa",
+      "Ver a convergência falhar"
     ]
   }
 ]

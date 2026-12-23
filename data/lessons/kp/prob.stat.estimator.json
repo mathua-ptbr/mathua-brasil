@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Map the sample to a value",
-      "Name the parameter",
-      "Describe the sampling distribution"
+      "Mapear a amostra para um valor",
+      "Nomear o parâmetro",
+      "Descrever a distribuição amostral"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Estimate a mean",
-      "Estimate a variance",
-      "Compare the two rules"
+      "Estimar uma média",
+      "Estimar uma variância",
+      "Comparar as duas regras"
     ]
   },
   {
-    "label": "Quality",
-    "section": "Quality",
+    "label": "Qualidade",
+    "section": "Qualidade",
     "subgoals": [
-      "Measure bias",
-      "Measure variance",
-      "Combine into mean squared error"
+      "Medir o viés",
+      "Medir a variância",
+      "Combinar no erro quadrático médio"
     ]
   }
 ]

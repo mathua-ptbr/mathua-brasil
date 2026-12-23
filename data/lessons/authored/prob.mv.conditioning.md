@@ -1,21 +1,21 @@
-# Gaussian conditioning
+# Condicionamento gaussiano
 
-Conditioning a multivariate normal on some coordinates leaves the others normal, with a mean that is linear in the observed values.
+Condicionar uma normal multivariada em algumas coordenadas deixa as demais normais, com média linear nos valores observados.
 
-## Formula
+## Fórmula
 
-The conditional mean is the unconditional mean plus the cross-covariance times the inverse covariance of the observed block times the centred observation.
+A média condicional é a média incondicional mais a covariância cruzada vezes a inversa da matriz de covariância do bloco observado vezes a observação centrada.
 
-## Variance
+## Variância
 
-The conditional covariance is the Schur complement of the observed block, which does not depend on the observed values.
+A covariância condicional é o complemento de Schur do bloco observado, que não depende dos valores observados.
 
-## Use
+## Uso
 
-The formulas are the basis of the Kalman filter and of Gaussian process regression.
+As fórmulas são a base do filtro de Kalman e da regressão por processo gaussiano.
 
-To check your understanding, split the covariance, form the Schur complement and update a state estimate.
+Para verificar seu entendimento, separe a matriz de covariância, forme o complemento de Schur e atualize uma estimativa de estado.
 
-Gaussian conditioning is linear updating with a constant variance.
+O condicionamento gaussiano é uma atualização linear com variância constante.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

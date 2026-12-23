@@ -1,29 +1,29 @@
 [
   {
-    "label": "The epsilon condition",
-    "section": "The epsilon condition",
+    "label": "A condição épsilon",
+    "section": "A condição do épsilon",
     "subgoals": [
-      "Fix a tolerance",
-      "Send the tail probability to zero",
-      "Take the index large enough"
+      "Fixar uma tolerância",
+      "Levar a probabilidade da cauda a zero",
+      "Tomar o índice suficientemente grande"
     ]
   },
   {
-    "label": "Relation to distributional convergence",
-    "section": "Relation to distributional convergence",
+    "label": "Relação com a convergência em distribuição",
+    "section": "Relação com a convergência em distribuição",
     "subgoals": [
-      "Show the implication",
-      "Give a counterexample to the converse",
-      "Note the exception at a constant limit"
+      "Mostrar a implicação",
+      "Dar um contraexemplo para a recíproca",
+      "Observar a exceção no caso de limite constante"
     ]
   },
   {
-    "label": "The weak law as its home",
-    "section": "The weak law as its home",
+    "label": "A lei fraca como seu habitat",
+    "section": "A lei fraca como seu habitat",
     "subgoals": [
-      "Identify the sample mean as the sequence",
-      "Apply the epsilon condition",
-      "Connect it to the finite-variance proof"
+      "Identificar a média amostral como a sequência",
+      "Aplicar a condição épsilon",
+      "Conectá-la à demonstração com variância finita"
     ]
   }
 ]

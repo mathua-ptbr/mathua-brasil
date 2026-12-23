@@ -1,15 +1,15 @@
-# Moments from the Characteristic Function
+# Momentos a partir da Função Característica
 
-**Moments:** if the characteristic function is differentiable enough at zero, its derivatives give the moments, $\varphi'(0) = i E[X]$ and $\varphi''(0) = -E[X^2]$.
+**Momentos:** se a função característica é suficientemente diferenciável em zero, suas derivadas fornecem os momentos, \(\varphi'(0) = i E[X]\) e \(\varphi''(0) = -E[X^2]\).
 
-## Differentiating under the expectation
+## Diferenciando sob a esperança
 
-Differentiating the transform with respect to the parameter brings down a factor of $iX$ each time, so the derivatives at zero encode the moments. The first derivative at zero is $i$ times the mean and the second is minus the second moment. This is the same idea as the moment generating function, made safe by the bounded exponential.
+Derivar a transformada em relação ao parâmetro traz para baixo um fator de \(iX\) a cada vez, de modo que as derivadas em zero codificam os momentos. A primeira derivada em zero é \(i\) vezes a média e a segunda é menos o segundo momento. Essa é a mesma ideia da função geradora de momentos, tornada segura pela exponencial limitada.
 
-## Worked: the Bernoulli variance
+## Resolvido: a variância de Bernoulli
 
-A variable taking zero and one with probability one half each has transform one half plus one half times the exponential. Differentiating twice at zero gives the second moment one half and the mean one half, so the variance is one half minus one quarter, which is 0.25. The transform carries the full moment sequence in its derivatives at the origin.
+Uma variável que assume zero e um com probabilidade um meio cada tem transformada um meio mais um meio vezes a exponencial. Derivar duas vezes em zero dá o segundo momento um meio e a média um meio, então a variância é um meio menos um quarto, que é 0,25. A transformada carrega toda a sequência de momentos em suas derivadas na origem.
 
-## Second moment and variance
+## Segundo momento e variância
 
-The second derivative gives the second moment directly, and the variance is the second moment minus the square of the first. Because the transform always exists, these moments can be read whenever the derivatives exist, even when the moment generating function does not converge. The only price is the imaginary unit, which disappears in the final real answer.
+A segunda derivada fornece o segundo momento diretamente, e a variância é o segundo momento menos o quadrado do primeiro. Como a transformada sempre existe, esses momentos podem ser lidos sempre que as derivadas existirem, mesmo quando a função geradora de momentos não converge. O único preço é a unidade imaginária, que desaparece na resposta real final.

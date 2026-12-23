@@ -1,27 +1,27 @@
-# The geometric distribution
+# A distribuição geométrica
 
-The geometric distribution is part of the probability theory curriculum. This lesson develops the idea in three sections, from the defining picture through the main computation to the interpretation.
+A distribuição geométrica faz parte do currículo de teoria das probabilidades. Esta aula desenvolve a ideia em três seções, desde a imagem que a define, passando pelo cálculo principal, até a interpretação.
 
-## The Geometric Model
+## O modelo geométrico
 
-A geometric random variable counts the number of independent Bernoulli trials needed to obtain the first success. If each trial succeeds with probability p, then the first success occurs on trial k exactly when the first k-1 trials fail and trial k succeeds. This gives the probability mass function P(X = k) = (1-p)^(k-1) p for k = 1, 2, 3, and so on. The parameter p must lie strictly between zero and one, because p = 0 never produces a success and p = 1 succeeds on the first trial.
+Uma variável aleatória geométrica conta o número de ensaios de Bernoulli independentes necessários para obter o primeiro sucesso. Se cada ensaio tem probabilidade de sucesso p, então o primeiro sucesso ocorre no ensaio k exatamente quando os primeiros k-1 ensaios falham e o ensaio k tem sucesso. Isso dá a função de probabilidade P(X = k) = (1-p)^(k-1) p para k = 1, 2, 3, e assim por diante. O parâmetro p deve estar estritamente entre zero e um, porque p = 0 nunca produz um sucesso e p = 1 tem sucesso já no primeiro ensaio.
 
-The distribution is a model for waiting times in a repeated experiment. It describes the number of coin flips until the first head, the number of items inspected until the first defective one, or the number of attempts before a connection succeeds. Each trial must be independent of the others and must have the same success probability. When those assumptions fail, the geometric model is not appropriate, even if the outcomes look similar.
+A distribuição é um modelo para tempos de espera em um experimento repetido. Ela descreve o número de lançamentos de uma moeda até a primeira cara, o número de itens inspecionados até o primeiro defeituoso, ou o número de tentativas antes de uma conexão ser bem-sucedida. Cada ensaio deve ser independente dos demais e deve ter a mesma probabilidade de sucesso. Quando essas hipóteses falham, o modelo geométrico não é apropriado, mesmo que os resultados pareçam semelhantes.
 
-A short calculation sums the geometric series and confirms that the probabilities add to one. The tail probability is especially simple: P(X > k) = (1-p)^k, because the first k trials must all fail. That formula is useful whenever a question asks for at least or more than a stated number of trials, and it avoids summing a long finite series.
+Um cálculo curto soma a série geométrica e confirma que as probabilidades somam um. A probabilidade da cauda é especialmente simples: P(X > k) = (1-p)^k, porque os primeiros k ensaios devem todos falhar. Essa fórmula é útil sempre que uma questão pede pelo menos ou mais do que um número declarado de ensaios, e evita somar uma longa série finita.
 
-## Mean and Variance
+## Média e variância
 
-The expected value of a geometric random variable is 1/p. This matches intuition: if a trial succeeds one time in four, the average wait is four trials. The variance is (1-p)/p^2, so the spread grows quickly as p becomes small. A rare success produces a long and highly variable waiting time, while a common success produces a short and predictable one.
+O valor esperado de uma variável aleatória geométrica é 1/p. Isso corresponde à intuição: se um ensaio tem sucesso uma vez em quatro, a espera média é de quatro ensaios. A variância é (1-p)/p^2, então a dispersão cresce rapidamente à medida que p se torna pequeno. Um sucesso raro produz um tempo de espera longo e altamente variável, enquanto um sucesso comum produz um tempo curto e previsível.
 
-These moments can be derived by differentiating the geometric series, but the memoryless property gives a quicker route. After any number of failures the remaining waiting time has the same distribution as the original waiting time. The past does not change the chances of future success, so the expected additional wait is still 1/p. This is the discrete analogue of the exponential distribution.
+Esses momentos podem ser obtidos derivando a série geométrica, mas a propriedade sem memória oferece um caminho mais rápido. Após qualquer número de falhas, o tempo de espera restante tem a mesma distribuição que o tempo de espera original. O passado não altera as chances de sucesso futuro, então a espera adicional esperada continua sendo 1/p. Este é o análogo discreto da distribuição exponencial.
 
-When a problem gives the mean rather than the success probability, invert the formula to get p = 1 / mean. That step is common in applied questions. Always check that the resulting probability lies between zero and one before using it, because a mean below one is impossible for a geometric count.
+Quando um problema fornece a média em vez da probabilidade de sucesso, inverta a fórmula para obter p = 1 / média. Esse passo é comum em questões aplicadas. Sempre verifique que a probabilidade resultante está entre zero e um antes de usá-la, porque uma média menor que um é impossível para uma contagem geométrica.
 
-## The Memoryless Property
+## A propriedade sem memória
 
-The defining feature of the geometric distribution is memorylessness: P(X > m + n | X > m) = P(X > n). Given that the first m trials failed, the chance of waiting at least n more trials is the same as the chance of waiting at least n trials from the start. The condition only removes a known run of failures, and independent trials make that information irrelevant to the future.
+A característica que define a distribuição geométrica é a ausência de memória: P(X > m + n | X > m) = P(X > n). Dado que os primeiros m ensaios falharam, a chance de esperar pelo menos n ensaios a mais é a mesma que a chance de esperar pelo menos n ensaios desde o início. A condição apenas remove uma sequência conhecida de falhas, e ensaios independentes tornam essa informação irrelevante para o futuro.
 
-This property distinguishes the geometric model from most other counting distributions. A sum of geometric variables is not geometric, and a distribution with a changing success probability is not geometric either. The property also provides a quick test: if a proposed waiting-time model does not satisfy the conditional identity, it cannot be geometric.
+Essa propriedade distingue o modelo geométrico da maioria das outras distribuições de contagem. Uma soma de variáveis geométricas não é geométrica, e uma distribuição com probabilidade de sucesso variável também não é geométrica. A propriedade também fornece um teste rápido: se um modelo proposto de tempo de espera não satisfaz a identidade condicional, ele não pode ser geométrico.
 
-The continuous counterpart is the exponential distribution, which is the only memoryless continuous distribution. Both models appear in reliability and queueing problems. Recognising the shared structure helps when translating a discrete count into a continuous time, and it explains why the same exponential formulas keep appearing in both settings.
+A contraparte contínua é a distribuição exponencial, que é a única distribuição contínua sem memória. Ambos os modelos aparecem em problemas de confiabilidade e de filas. Reconhecer a estrutura compartilhada ajuda ao traduzir uma contagem discreta em um tempo contínuo, e explica por que as mesmas fórmulas exponenciais continuam aparecendo nos dois contextos.

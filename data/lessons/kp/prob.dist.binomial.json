@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bernoulli trials",
-    "section": "Bernoulli trials",
+    "label": "Ensaios de Bernoulli",
+    "section": "Ensaios de Bernoulli",
     "subgoals": [
-      "Define a Bernoulli trial",
-      "State the independence and constant-p assumptions",
-      "Count the possible values of X"
+      "Definir um ensaio de Bernoulli",
+      "Enunciar as hipóteses de independência e de p constante",
+      "Contar os possíveis valores de X"
     ]
   },
   {
-    "label": "The binomial probability formula",
-    "section": "The binomial probability formula",
+    "label": "A fórmula da probabilidade binomial",
+    "section": "A fórmula da probabilidade binomial",
     "subgoals": [
-      "Count sequences with k successes",
-      "Multiply by the probability of one sequence",
-      "Evaluate a small binomial probability"
+      "Contar as sequências com k sucessos",
+      "Multiplicar pela probabilidade de uma sequência",
+      "Calcular uma probabilidade binomial simples"
     ]
   },
   {
-    "label": "Mean and variance",
-    "section": "Mean and variance",
+    "label": "Média e variância",
+    "section": "Média e variância",
     "subgoals": [
-      "Compute the mean np",
-      "Compute the variance np(1-p)",
-      "Interpret how the variance depends on p"
+      "Calcular a média np",
+      "Calcular a variância np(1-p)",
+      "Interpretar como a variância depende de p"
     ]
   }
 ]

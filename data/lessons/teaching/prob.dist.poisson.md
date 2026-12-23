@@ -1,28 +1,27 @@
-# The Poisson Distribution
+# A Distribuição de Poisson
 
-This lesson develops the definition, the main calculation and the interpretation of the idea.
+Esta aula desenvolve a definição, o cálculo principal e a interpretação da ideia.
 
-## Counting rare events
+## Contando eventos raros
 
-A Poisson random variable counts how many events occur in a fixed interval when the events arrive independently and at a constant average rate. The rate is written $\lambda$, and it is the expected count in one interval.
+Uma variável aleatória de Poisson conta quantos eventos ocorrem em um intervalo fixo quando os eventos chegam de forma independente e a uma taxa média constante. A taxa é escrita $\lambda$, e é a contagem esperada em um intervalo.
 
-The distribution is appropriate for calls arriving at a desk, radioactive decays in a minute, or typing errors on a page. It is not appropriate when events cluster, because clustering makes one arrival more likely to bring another and breaks the independence the model assumes.
+A distribuição é apropriada para chamadas que chegam a uma central, decaimentos radioativos em um minuto ou erros de digitação em uma página. Não é apropriada quando os eventos se agrupam, porque o agrupamento faz com que uma chegada torne outra mais provável e quebra a independência que o modelo pressupõe.
 
-The interval matters. A rate of three events per hour becomes a rate of one event per twenty minutes, and the parameter must match the interval the question asks about.
+O intervalo importa. Uma taxa de três eventos por hora torna-se uma taxa de um evento a cada vinte minutos, e o parâmetro deve corresponder ao intervalo sobre o qual a questão pergunta.
 
-## The Poisson formula
+## A fórmula de Poisson
 
-For a nonnegative integer $k$,
+Para um número inteiro não negativo $k$,
 
 $$P(X=k)=e^{-\lambda}\frac{\lambda^k}{k!}.$$
 
-The factor $e^{-\lambda}$ normalises the probabilities so that they sum to one. The factor $\lambda^k$ grows with the count, and $k!$ eventually grows faster, which is why the distribution has a peak and then a long right tail.
+O fator $e^{-\lambda}$ normaliza as probabilidades de modo que elas somem um. O fator $\lambda^k$ cresce com a contagem, e $k!$ acaba crescendo mais rápido, e é por isso que a distribuição tem um pico e depois uma longa cauda à direita.
 
-The mean and the variance are both $\lambda$. That equality is a quick check on a fitted model: data whose variance is much larger than its mean are overdispersed and need a different model.
+A média e a variância são ambas $\lambda$. Essa igualdade é uma verificação rápida de um modelo ajustado: dados cuja variância é muito maior que a média apresentam superdispersão e precisam de um modelo diferente.
 
-## Working with the formula
+## Trabalhando com a fórmula
 
-To find $P(X=0)$, set $k=0$. Since $0!=1$ and $\lambda^0=1$, the result is $e^{-\lambda}$. To find $P(X\le 1)$, add $P(X=0)$ and $P(X=1)$.
+Para encontrar $P(X=0)$, faça $k=0$. Como $0!=1$ e $\lambda^0=1$, o resultado é $e^{-\lambda}$. Para encontrar $P(X\le 1)$, some $P(X=0)$ e $P(X=1)$.
 
-For large $\lambda$ the distribution is approximately normal with mean $\lambda$ and variance $\lambda$. The approximation is better near the centre than in the tails, and a continuity correction improves it when a discrete count is compared with a continuous normal curve.
-
+Para $\lambda$ grande, a distribuição é aproximadamente normal com média $\lambda$ e variância $\lambda$. A aproximação é melhor perto do centro do que nas caudas, e uma correção de continuidade a melhora quando uma contagem discreta é comparada com uma curva normal contínua.

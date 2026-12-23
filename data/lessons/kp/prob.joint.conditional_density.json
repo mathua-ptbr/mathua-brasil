@@ -1,29 +1,29 @@
 [
   {
-    "label": "Conditioning on a continuous value",
-    "section": "Conditioning on a continuous value",
+    "label": "Condicionamento a um valor contínuo",
+    "section": "Condicionar a um valor contínuo",
     "subgoals": [
-      "Explain conditioning on a continuous value",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar o condicionamento a um valor contínuo",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "A conditional mean",
-    "section": "A conditional mean",
+    "label": "Uma média condicional",
+    "section": "Uma média condicional",
     "subgoals": [
-      "Explain a conditional mean",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar uma média condicional",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Independence through densities",
-    "section": "Independence through densities",
+    "label": "Independência por meio de densidades",
+    "section": "Independência por meio das densidades",
     "subgoals": [
-      "Explain independence through densities",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a independência por meio de densidades",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   }
 ]

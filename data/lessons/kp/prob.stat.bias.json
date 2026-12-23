@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Take the expectation",
-      "Subtract the parameter",
-      "Read the sign"
+      "Calcular a esperança",
+      "Subtrair o parâmetro",
+      "Ler o sinal"
     ]
   },
   {
-    "label": "Sample variance",
-    "section": "Sample variance",
+    "label": "Variância amostral",
+    "section": "Variância amostral",
     "subgoals": [
-      "Compute the plug-in variance",
-      "See the missing degree of freedom",
-      "Correct the denominator"
+      "Calcular a variância plug-in",
+      "Observar o grau de liberdade faltante",
+      "Corrigir o denominador"
     ]
   },
   {
     "label": "Trade-off",
-    "section": "Trade-off",
+    "section": "Compromisso",
     "subgoals": [
-      "Compare bias",
-      "Compare variance",
-      "Compare mean squared error"
+      "Comparar o viés",
+      "Comparar a variância",
+      "Comparar o erro quadrático médio"
     ]
   }
 ]

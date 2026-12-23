@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Square the integral",
-      "Move the expectation inside",
-      "Replace by the integrand squared"
+      "Elevar a integral ao quadrado",
+      "Mover a esperança para dentro",
+      "Substituir pelo integrando ao quadrado"
     ]
   },
   {
-    "label": "Use",
-    "section": "Use",
+    "label": "Uso",
+    "section": "Uso",
     "subgoals": [
-      "Place the integral in L2",
-      "Apply a convergence argument",
-      "Compare with deterministic integrals"
+      "Colocar a integral em L2",
+      "Aplicar um argumento de convergência",
+      "Comparar com integrais determinísticas"
     ]
   },
   {
-    "label": "A check",
-    "section": "A check",
+    "label": "Uma verificação",
+    "section": "Uma verificação",
     "subgoals": [
-      "Take a constant integrand",
-      "Read off the variance",
-      "Match the time integral"
+      "Tomar um integrando constante",
+      "Ler a variância",
+      "Igualar à integral no tempo"
     ]
   }
 ]

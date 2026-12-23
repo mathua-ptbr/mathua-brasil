@@ -1,15 +1,15 @@
-# The Law of Total Variance
+# A Lei da Variância Total
 
-**Law of total variance:** the total variance splits into the mean of the conditional variances plus the variance of the conditional means, $Var(X) = E[Var(X \mid Y)] + Var(E[X \mid Y])$.
+**Lei da variância total:** a variância total se decompõe na média das variâncias condicionais mais a variância das médias condicionais, $Var(X) = E[Var(X \mid Y)] + Var(E[X \mid Y])$.
 
-## Variance within plus variance between
+## Variância dentro mais variância entre
 
-The first term is the variation left inside the slices, averaged over them, and the second is the variation of the slice centres. If the slices are internally spread out the first term is large; if their centres differ the second is. The two add because the cross term vanishes by the tower property.
+O primeiro termo é a variação que resta dentro das fatias, calculada em média sobre elas, e o segundo é a variação dos centros das fatias. Se as fatias são internamente dispersas, o primeiro termo é grande; se seus centros diferem, o segundo é. Os dois se somam porque o termo cruzado se anula pela propriedade da torre.
 
-## Worked: two equally likely groups
+## Resolvido: dois grupos igualmente prováveis
 
-A variable $Y$ is equally likely to take either of its two values. Given $Y$, the conditional mean of $X$ is zero or two, and the conditional variance is one or three. The mean conditional variance is two, the variance of the means is $(0 - 2)^2/4 = 1$, and the total variance is three. Reading the two components separately shows where the spread comes from.
+Uma variável $Y$ tem a mesma probabilidade de assumir qualquer um de seus dois valores. Dado $Y$, a média condicional de $X$ é zero ou dois, e a variância condicional é um ou três. A média das variâncias condicionais é dois, a variância das médias é $(0 - 2)^2/4 = 1$, e a variância total é três. Ler os dois componentes separadamente mostra de onde vem a dispersão.
 
-## Why the terms are the only ones
+## Por que os termos são apenas esses
 
-Expanding the variance as the second moment minus the square of the mean, and substituting the conditional versions, leaves exactly the two terms. The apparent cross term averages to zero because $E[X - E[X \mid Y] \mid Y]$ is zero inside each slice. Knowing the cancellation is why the identity holds without any extra assumption.
+Expandindo a variância como o segundo momento menos o quadrado da média, e substituindo as versões condicionais, restam exatamente os dois termos. O aparente termo cruzado tem média zero porque $E[X - E[X \mid Y] \mid Y]$ é zero dentro de cada fatia. Saber desse cancelamento é o motivo pelo qual a identidade vale sem qualquer hipótese adicional.

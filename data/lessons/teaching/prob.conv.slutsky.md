@@ -1,15 +1,15 @@
-# Slutsky's Theorem
+# Teorema de Slutsky
 
-**Slutsky's theorem:** if $X_n$ converges in distribution to $X$ and $Y_n$ converges in probability to a constant $c$, then sums and products converge in distribution to the corresponding combinations with $c$.
+**Teorema de Slutsky:** se $X_n$ converge em distribuição para $X$ e $Y_n$ converge em probabilidade para uma constante $c$, então somas e produtos convergem em distribuição para as combinações correspondentes com $c$.
 
-## Mixing the two modes
+## Misturando os dois modos
 
-The theorem lets one factor converge weakly while the other collapses to a constant. The constant-limit factor is strong enough to be treated as a fixed number in the limit, so the weak factor keeps its distributional limit. This mix of modes is exactly what appears when a statistic is divided by a random but consistent scale estimate.
+O teorema permite que um fator convirja fracamente enquanto o outro colapsa para uma constante. O fator com limite constante é forte o suficiente para ser tratado como um número fixo no limite, de modo que o fator fraco mantém seu limite distribucional. Essa mistura de modos é exatamente o que aparece quando uma estatística é dividida por uma estimativa de escala aleatória, porém consistente.
 
-## Replacing a random scale
+## Substituindo uma escala aleatória
 
-In practice the denominator of a test statistic is rarely constant, but it is usually a consistent estimate of a fixed scale. Slutsky's theorem justifies replacing it by its probability limit, so the standardised statistic keeps its normal limit. This is the step that makes t-type statistics asymptotically normal.
+Na prática, o denominador de uma estatística de teste raramente é constante, mas geralmente é uma estimativa consistente de uma escala fixa. O teorema de Slutsky justifica substituí-lo por seu limite em probabilidade, de modo que a estatística padronizada mantém seu limite normal. Esse é o passo que torna as estatísticas do tipo t assintoticamente normais.
 
-## From continuous mapping
+## A partir da aplicação contínua
 
-The theorem follows from the continuous mapping theorem applied to the pair, together with the fact that a probability limit may be inserted as a constant. The product case needs the weak factor to be bounded in probability, which tightness supplies. Every step is an application of weak convergence to a continuous function of the pair.
+O teorema decorre do teorema da aplicação contínua aplicado ao par, juntamente com o fato de que um limite em probabilidade pode ser inserido como uma constante. O caso do produto exige que o fator fraco seja limitado em probabilidade, o que a tightness (limitação estocástica) fornece. Cada passo é uma aplicação da convergência fraca a uma função contínua do par.

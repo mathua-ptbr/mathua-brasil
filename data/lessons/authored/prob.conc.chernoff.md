@@ -1,17 +1,17 @@
-# Chernoff bounds
+# Limites de Chernoff
 
-Chernoff bounds turn a moment generating function into an exponential tail bound. The exponent is then optimised to make the bound as small as possible.
+Os limites de Chernoff transformam uma função geradora de momentos em um limite exponencial para a cauda. O expoente é então otimizado para tornar o limite o menor possível.
 
-## The moment generating function
+## A função geradora de momentos
 
-The moment generating function of X is the expectation of e to the tX. For a Bernoulli variable with success probability p, it is one minus p plus p e to the t. Its derivatives at zero give the moments.
+A função geradora de momentos de X é a esperança de e elevado a tX. Para uma variável de Bernoulli com probabilidade de sucesso p, ela é um menos p mais p e elevado a t. Suas derivadas em zero fornecem os momentos.
 
-## Optimising the exponent
+## Otimizando o expoente
 
-The Chernoff bound is e to the minus t a times the moment generating function at t. Differentiating the logarithm with respect to t gives the optimal exponent. For a one-sided event the boundary value often gives the best simple choice.
+O limite de Chernoff é e elevado a menos t a vezes a função geradora de momentos em t. Derivar o logaritmo em relação a t fornece o expoente ótimo. Para um evento unilateral, o valor na fronteira costuma dar a melhor escolha simples.
 
-## The tail bound
+## O limite da cauda
 
-Substituting the chosen exponent into the bound gives a numerical upper bound on the tail probability. The bound is exact as an inequality, though it is usually not tight. It is most useful when the moment generating function has a simple closed form.
+Substituir o expoente escolhido no limite fornece um limite superior numérico para a probabilidade da cauda. O limite é exato como desigualdade, embora geralmente não seja justo. Ele é mais útil quando a função geradora de momentos tem uma forma fechada simples.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

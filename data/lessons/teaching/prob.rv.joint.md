@@ -1,15 +1,15 @@
-# Joint Probability Mass Functions
+# Funções de Probabilidade Conjunta
 
-**Joint mass function:** for two discrete random variables, $p(x, y) = P(X = x, Y = y)$; the masses are nonnegative and sum to one over all pairs.
+**Função de probabilidade conjunta:** para duas variáveis aleatórias discretas, $p(x, y) = P(X = x, Y = y)$; as probabilidades são não negativas e somam um sobre todos os pares.
 
-## Masses on pairs
+## Probabilidades sobre pares
 
-The support of a joint distribution is the set of pairs with positive mass, and the masses over that support sum to one. A joint mass function is the discrete analogue of a two-dimensional density, and it is the object from which every question about the pair is answered. A table with rows indexed by $x$ and columns by $y$ is the usual way to display it.
+O suporte de uma distribuição conjunta é o conjunto de pares com probabilidade positiva, e as probabilidades sobre esse suporte somam um. Uma função de probabilidade conjunta é o análogo discreto de uma densidade bidimensional, e é o objeto a partir do qual se responde a toda pergunta sobre o par. Uma tabela com linhas indexadas por $x$ e colunas por $y$ é a forma usual de exibi-la.
 
-## Worked: normalising a table
+## Resolvido: normalizando uma tabela
 
-A joint mass function on the four pairs from zero to one is proportional to the weights one, two, three and four. The weights sum to ten, so the pair with weight three carries mass $3/10 = 0.3$. Dividing every weight by the total is the same normalisation a one-variable mass function needs, applied cell by cell.
+Uma função de probabilidade conjunta sobre os quatro pares de zero a um é proporcional aos pesos um, dois, três e quatro. Os pesos somam dez, então o par com peso três carrega probabilidade $3/10 = 0{,}3$. Dividir cada peso pelo total é a mesma normalização que uma função de probabilidade de uma variável precisa, aplicada célula por célula.
 
-## Marginals and independence
+## Marginais e independência
 
-Summing the joint masses over all values of $y$ gives the marginal mass function of $X$, and the symmetric sum gives that of $Y$. The two variables are independent exactly when the joint factors into the product of the marginals for every pair. A joint table therefore shows dependence as a departure from the product of its own row and column totals.
+Somar as probabilidades conjuntas sobre todos os valores de $y$ fornece a função de probabilidade marginal de $X$, e a soma simétrica fornece a de $Y$. As duas variáveis são independentes exatamente quando a conjunta se fatora no produto das marginais para todo par. Uma tabela conjunta, portanto, mostra dependência como um afastamento do produto de seus próprios totais de linha e coluna.

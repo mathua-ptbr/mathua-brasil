@@ -1,21 +1,21 @@
-# Elliptical distributions
+# Distribuições elípticas
 
-Elliptical distributions have level sets that are ellipses centred at a common point. They share the linear structure of the multivariate normal without requiring Gaussian tails.
+As distribuições elípticas têm conjuntos de nível que são elipses centradas em um ponto comum. Elas compartilham a estrutura linear da normal multivariada sem exigir caudas gaussianas.
 
-## Representation
+## Representação
 
-A random vector is elliptical when it equals a location plus a random scale times a fixed matrix applied to a uniform direction on the sphere.
+Um vetor aleatório é elíptico quando é igual a uma locação mais uma escala aleatória vezes uma matriz fixa aplicada a uma direção uniforme sobre a esfera.
 
-## Covariance
+## Covariância
 
-When the scale has finite second moment, the covariance is a multiple of the matrix defining the ellipses.
+Quando a escala tem segundo momento finito, a covariância é um múltiplo da matriz que define as elipses.
 
-## Examples
+## Exemplos
 
-The multivariate normal, Student t and Cauchy families are elliptical, with different tail behaviour.
+As famílias normal multivariada, t de Student e de Cauchy são elípticas, com comportamentos de cauda diferentes.
 
-To check your understanding, pick a random direction, compute the scale moment and name a Gaussian case.
+Para verificar sua compreensão, escolha uma direção aleatória, calcule o momento da escala e nomeie um caso gaussiano.
 
-Elliptical families keep the geometry and change the tails.
+As famílias elípticas mantêm a geometria e mudam as caudas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

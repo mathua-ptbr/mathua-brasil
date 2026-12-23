@@ -1,26 +1,25 @@
-# Skewness and Kurtosis
+# Assimetria e Curtose
 
-This lesson develops the definition, the main calculation and the interpretation of the idea.
+Esta aula desenvolve a definição, o cálculo principal e a interpretação da ideia.
 
-## Third and fourth moments
+## Terceiro e quarto momentos
 
-The mean and variance describe location and spread. Skewness uses the third central moment and kurtosis uses the fourth:
+A média e a variância descrevem a localização e a dispersão. A assimetria usa o terceiro momento central e a curtose usa o quarto:
 
 $$\mu_3=E[(X-\mu)^3],\qquad \mu_4=E[(X-\mu)^4].$$
 
-Dividing by the correct power of the standard deviation makes each one scale-free. Standardised skewness is $\mu_3/\sigma^3$, and standardised kurtosis is $\mu_4/\sigma^4$.
+Dividir pela potência correta do desvio padrão torna cada uma delas adimensional. A assimetria padronizada é $\mu_3/\sigma^3$, e a curtose padronizada é $\mu_4/\sigma^4$.
 
-A symmetric distribution has skewness zero. A long right tail gives positive skewness and a long left tail gives negative skewness.
+Uma distribuição simétrica tem assimetria zero. Uma cauda longa à direita dá assimetria positiva e uma cauda longa à esquerda dá assimetria negativa.
 
-## Reading skewness
+## Interpretando a assimetria
 
-When a distribution is right-skewed, the mean is usually larger than the median because the tail pulls the average upward. Income, city sizes and waiting times are common examples. When it is left-skewed, the mean is usually smaller than the median.
+Quando uma distribuição tem assimetria à direita, a média costuma ser maior que a mediana, porque a cauda puxa a média para cima. Renda, tamanhos de cidades e tempos de espera são exemplos comuns. Quando a assimetria é à esquerda, a média costuma ser menor que a mediana.
 
-Skewness is a property of the distribution, not of a single sample. A sample estimate can be noisy, especially when the sample is small or the tail is heavy, so a histogram and a box plot should accompany any single number.
+A assimetria é uma propriedade da distribuição, não de uma única amostra. Uma estimativa amostral pode ser ruidosa, especialmente quando a amostra é pequena ou a cauda é pesada, então um histograma e um box plot devem acompanhar qualquer número isolado.
 
-## Excess kurtosis
+## Curtose em excesso
 
-Kurtosis measures how much probability sits in the tails relative to a normal distribution. The normal distribution has standardised kurtosis 3, so excess kurtosis subtracts 3 and gives zero for a normal.
+A curtose mede quanta probabilidade está nas caudas em relação a uma distribuição normal. A distribuição normal tem curtose padronizada 3, então a curtose em excesso subtrai 3 e resulta em zero para uma normal.
 
-A positive excess kurtosis means heavier tails and a sharper peak than the normal. A negative value means lighter tails and a flatter shape. The uniform distribution has negative excess kurtosis, while the exponential distribution has positive excess kurtosis.
-
+Uma curtose em excesso positiva significa caudas mais pesadas e um pico mais acentuado que a normal. Um valor negativo significa caudas mais leves e uma forma mais achatada. A distribuição uniforme tem curtose em excesso negativa, enquanto a distribuição exponencial tem curtose em excesso positiva.

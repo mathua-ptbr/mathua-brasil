@@ -1,29 +1,29 @@
 [
   {
-    "label": "The moment generating function",
-    "section": "The moment generating function",
+    "label": "A função geradora de momentos",
+    "section": "A função geradora de momentos",
     "subgoals": [
-      "State the governing relation for chernoff bounds",
-      "Identify the quantities in the the moment generating function step",
-      "Carry out the the moment generating function computation"
+      "Enunciar a relação que rege os limites de Chernoff",
+      "Identificar as quantidades na etapa da função geradora de momentos",
+      "Realizar o cálculo da função geradora de momentos"
     ]
   },
   {
-    "label": "Optimising the exponent",
-    "section": "Optimising the exponent",
+    "label": "Otimizando o expoente",
+    "section": "Otimizando o expoente",
     "subgoals": [
-      "State the governing relation for chernoff bounds",
-      "Identify the quantities in the optimising the exponent step",
-      "Carry out the optimising the exponent computation"
+      "Enunciar a relação que rege os limites de Chernoff",
+      "Identificar as quantidades na etapa de otimização do expoente",
+      "Realizar o cálculo da otimização do expoente"
     ]
   },
   {
-    "label": "The tail bound",
-    "section": "The tail bound",
+    "label": "O limite da cauda",
+    "section": "O limite da cauda",
     "subgoals": [
-      "State the governing relation for chernoff bounds",
-      "Identify the quantities in the the tail bound step",
-      "Carry out the the tail bound computation"
+      "Enunciar a relação que rege os limites de Chernoff",
+      "Identificar as quantidades na etapa do limite da cauda",
+      "Realizar o cálculo do limite da cauda"
     ]
   }
 ]

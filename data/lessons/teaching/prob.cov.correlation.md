@@ -1,15 +1,15 @@
-# Correlation
+# Correlação
 
-**Correlation:** the covariance rescaled by the two standard deviations, $\rho = Cov(X, Y)/(\sigma_X \sigma_Y)$, which lies between minus one and one.
+**Correlação:** a covariância reescalada pelos dois desvios padrão, $\rho = Cov(X, Y)/(\sigma_X \sigma_Y)$, que fica entre menos um e um.
 
-## Standardising the covariance
+## Padronizando a covariância
 
-Covariance carries the units of the two variables, so its size depends on the scales and is hard to interpret. Dividing by the product of the standard deviations removes the units and confines the result to the interval from minus one to one. Correlation is the scale-free version of the same linear association.
+A covariância carrega as unidades das duas variáveis, então seu tamanho depende das escalas e é difícil de interpretar. Dividir pelo produto dos desvios padrão remove as unidades e restringe o resultado ao intervalo de menos um a um. A correlação é a versão livre de escala da mesma associação linear.
 
-## Worked: from covariance and scales
+## Exemplo resolvido: a partir da covariância e das escalas
 
-A pair has covariance six and standard deviations three and five. The correlation is $6/(3 \cdot 5) = 0.4$, a moderate positive linear association. Changing the units of either variable would change the covariance but leave this number untouched, which is the point of standardising.
+Um par tem covariância seis e desvios padrão três e cinco. A correlação é $6/(3 \cdot 5) = 0,4$, uma associação linear positiva moderada. Mudar as unidades de qualquer uma das variáveis alteraria a covariância, mas deixaria esse número intacto, que é justamente o objetivo da padronização.
 
-## Interpreting the sign and size
+## Interpretando o sinal e o tamanho
 
-A correlation of plus or minus one means the pair lies exactly on a line, and a correlation near zero means the linear association is weak. Crucially, a zero correlation does not mean independence, because a purely nonlinear relation can have zero correlation. Correlation measures linear dependence only, and that is both its strength and its limit.
+Uma correlação de mais ou menos um significa que o par está exatamente sobre uma reta, e uma correlação próxima de zero significa que a associação linear é fraca. Crucialmente, uma correlação zero não significa independência, porque uma relação puramente não linear pode ter correlação zero. A correlação mede apenas a dependência linear, e isso é tanto sua força quanto seu limite.

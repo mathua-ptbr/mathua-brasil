@@ -1,29 +1,29 @@
 [
   {
-    "label": "Range bound",
-    "section": "Range bound",
+    "label": "Limite do intervalo",
+    "section": "Limite de intervalo",
     "subgoals": [
-      "Identify the data for range bound",
-      "Apply the hoeffding's inequality relation",
-      "State the resulting integer for range bound"
+      "Identificar os dados para o limite do intervalo",
+      "Aplicar a relação da desigualdade de Hoeffding",
+      "Indicar o número inteiro resultante para o limite do intervalo"
     ]
   },
   {
-    "label": "Sample-mean deviation",
-    "section": "Sample-mean deviation",
+    "label": "Desvio da média amostral",
+    "section": "Desvio da média amostral",
     "subgoals": [
-      "Identify the data for sample-mean deviation",
-      "Apply the hoeffding's inequality relation",
-      "State the resulting integer for sample-mean deviation"
+      "Identificar os dados para o desvio da média amostral",
+      "Aplicar a relação da desigualdade de Hoeffding",
+      "Indicar o número inteiro resultante para o desvio da média amostral"
     ]
   },
   {
-    "label": "Confidence",
-    "section": "Confidence",
+    "label": "Confiança",
+    "section": "Confiança",
     "subgoals": [
-      "Identify the data for confidence",
-      "Apply the hoeffding's inequality relation",
-      "State the resulting integer for confidence"
+      "Identificar os dados para a confiança",
+      "Aplicar a relação da desigualdade de Hoeffding",
+      "Indicar o número inteiro resultante para a confiança"
     ]
   }
 ]

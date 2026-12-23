@@ -1,21 +1,21 @@
-# The Weibull distribution
+# A distribuição de Weibull
 
-The Weibull distribution is the standard lifetime family with a shape parameter that controls the hazard's trend.
+A distribuição de Weibull é a família padrão de tempos de vida com um parâmetro de forma que controla a tendência da taxa de falha.
 
-## Survival
+## Sobrevivência
 
-Survival is the exponential of minus \((t/\lambda)^k\), with scale \(\lambda\) and shape \(k\).
+A sobrevivência é a exponencial de menos \((t/\lambda)^k\), com escala \(\lambda\) e forma \(k\).
 
-## Hazard
+## Taxa de falha
 
-The hazard is proportional to \(t^{k-1}\), so it decreases for \(k<1\), stays constant at \(k=1\) and increases for \(k>1\).
+A taxa de falha é proporcional a \(t^{k-1}\), portanto diminui para \(k<1\), permanece constante em \(k=1\) e aumenta para \(k>1\).
 
-## Special case
+## Caso especial
 
-Shape one is the exponential distribution, the memoryless member of the family.
+A forma igual a um é a distribuição exponencial, o membro sem memória da família.
 
-To check your understanding, scale the time, differentiate the log survival and set shape to one.
+Para verificar sua compreensão, reescale o tempo, derive o logaritmo da sobrevivência e faça a forma igual a um.
 
-The Weibull shape parameter chooses the ageing story.
+O parâmetro de forma de Weibull escolhe a história de envelhecimento.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

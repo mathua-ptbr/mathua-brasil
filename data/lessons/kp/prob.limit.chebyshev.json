@@ -1,29 +1,29 @@
 [
   {
-    "label": "A bound from the variance",
-    "section": "A bound from the variance",
+    "label": "Um limite a partir da variância",
+    "section": "Uma cota a partir da variância",
     "subgoals": [
-      "Square the deviation",
-      "Apply Markov's inequality",
-      "Simplify to one over k squared"
+      "Elevar o desvio ao quadrado",
+      "Aplicar a desigualdade de Markov",
+      "Simplificar para um sobre k ao quadrado"
     ]
   },
   {
-    "label": "Worked: two standard deviations",
-    "section": "Worked: two standard deviations",
+    "label": "Resolvido: dois desvios padrão",
+    "section": "Resolvido: dois desvios padrão",
     "subgoals": [
-      "Substitute k equal to two",
-      "Convert to the distance form",
-      "Evaluate at a larger k"
+      "Substituir k igual a dois",
+      "Converter para a forma de distância",
+      "Calcular para um k maior"
     ]
   },
   {
-    "label": "Toward the law of large numbers",
-    "section": "Toward the law of large numbers",
+    "label": "Em direção à lei dos grandes números",
+    "section": "Em direção à lei dos grandes números",
     "subgoals": [
-      "Compute the variance of the sample mean",
-      "Bound the deviation probability",
-      "Let n grow to get the law"
+      "Calcular a variância da média amostral",
+      "Limitar a probabilidade do desvio",
+      "Deixar n crescer para obter a lei"
     ]
   }
 ]

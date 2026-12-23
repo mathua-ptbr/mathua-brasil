@@ -1,29 +1,29 @@
 [
   {
-    "label": "Entropy",
-    "section": "Entropy",
+    "label": "Entropia",
+    "section": "Entropia",
     "subgoals": [
-      "Identify the data for entropy",
-      "Apply the entropy of a random variable relation",
-      "State the resulting integer for entropy"
+      "Identificar os dados para a entropia",
+      "Aplicar a relação da entropia de uma variável aleatória",
+      "Indicar o número inteiro resultante para a entropia"
     ]
   },
   {
-    "label": "Joint entropy",
-    "section": "Joint entropy",
+    "label": "Entropia conjunta",
+    "section": "Entropia conjunta",
     "subgoals": [
-      "Identify the data for joint entropy",
-      "Apply the entropy of a random variable relation",
-      "State the resulting integer for joint entropy"
+      "Identificar os dados para a entropia conjunta",
+      "Aplicar a relação da entropia de uma variável aleatória",
+      "Indicar o número inteiro resultante para a entropia conjunta"
     ]
   },
   {
-    "label": "Maximum entropy",
-    "section": "Maximum entropy",
+    "label": "Entropia máxima",
+    "section": "Entropia máxima",
     "subgoals": [
-      "Identify the data for maximum entropy",
-      "Apply the entropy of a random variable relation",
-      "State the resulting integer for maximum entropy"
+      "Identificar os dados para a entropia máxima",
+      "Aplicar a relação da entropia de uma variável aleatória",
+      "Indicar o número inteiro resultante para a entropia máxima"
     ]
   }
 ]

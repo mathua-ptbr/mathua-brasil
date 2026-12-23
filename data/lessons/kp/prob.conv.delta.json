@@ -1,29 +1,29 @@
 [
   {
-    "label": "The first-order expansion",
-    "section": "The first-order expansion",
+    "label": "A expansão de primeira ordem",
+    "section": "A expansão de primeira ordem",
     "subgoals": [
-      "Expand the transformation to first order",
-      "Keep the linear term",
-      "Scale the variance by the squared derivative"
+      "Expandir a transformação até a primeira ordem",
+      "Manter o termo linear",
+      "Escalar a variância pelo quadrado da derivada"
     ]
   },
   {
-    "label": "Worked: the square",
-    "section": "Worked: the square",
+    "label": "Exemplo resolvido: o quadrado",
+    "section": "Exemplo resolvido: o quadrado",
     "subgoals": [
-      "Differentiate the square",
-      "Evaluate the derivative at the mean",
-      "Square it and multiply by the variance"
+      "Derivar o quadrado",
+      "Calcular o valor da derivada na média",
+      "Elevá-la ao quadrado e multiplicar pela variância"
     ]
   },
   {
-    "label": "When it applies",
-    "section": "When it applies",
+    "label": "Quando se aplica",
+    "section": "Quando se aplica",
     "subgoals": [
-      "Require differentiability at the mean",
-      "Require a nonzero derivative",
-      "Recognise that a vanishing derivative needs a higher-order argument"
+      "Exigir diferenciabilidade na média",
+      "Exigir derivada não nula",
+      "Reconhecer que uma derivada que se anula exige um argumento de ordem superior"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# The Probability Density Function
+# A Função Densidade de Probabilidade
 
-**Density:** A continuous random variable has a density $f$ with $P(a \le X \le b) = \int_a^b f(x)\,dx$ and $\int f(x)\,dx = 1$ over the whole line.
+**Densidade:** Uma variável aleatória contínua tem uma densidade $f$ com $P(a \le X \le b) = \int_a^b f(x)\,dx$ e $\int f(x)\,dx = 1$ em toda a reta.
 
-## Probability as area
+## Probabilidade como área
 
-For a continuous variable, probability is the area under the density over the interval of interest. The density itself is not a probability: it can exceed one on a short interval, and it carries units of probability per unit of the variable. Only its integral has the units of probability, which is why the two ideas must not be conflated.
+Para uma variável contínua, a probabilidade é a área sob a densidade ao longo do intervalo de interesse. A densidade em si não é uma probabilidade: ela pode ultrapassar um em um intervalo curto e carrega unidades de probabilidade por unidade da variável. Apenas a sua integral tem as unidades de probabilidade, e é por isso que as duas ideias não devem ser confundidas.
 
-## Worked: integrating a density
+## Resolvido: integrando uma densidade
 
-Let $X$ have density $f(x) = 2x$ on the unit interval and zero outside. Then $P(X \le a)$ is the integral of $2x$ from zero to $a$, which equals $a$ squared. At $a = 0.5$ this is 0.25, and at $a = 0.8$ it is 0.64. The density integrates to one over the whole interval, which confirms it is normalised.
+Seja $X$ com densidade $f(x) = 2x$ no intervalo unitário e zero fora dele. Então $P(X \le a)$ é a integral de $2x$ de zero até $a$, que é igual a $a$ ao quadrado. Em $a = 0,5$ isso é 0,25, e em $a = 0,8$ é 0,64. A densidade integra até um em todo o intervalo, o que confirma que ela está normalizada.
 
-## Points have probability zero
+## Pontos têm probabilidade zero
 
-If $X$ is continuous, the probability that it equals any single value is zero, because an integral over a single point has zero width. That is why a density can be changed at finitely many points without affecting any probability, and why continuous models state intervals rather than exact values. A discontinuity in the density is harmless; a positive mass at a point is not allowed.
+Se $X$ é contínua, a probabilidade de que ela seja igual a qualquer valor único é zero, porque uma integral sobre um único ponto tem largura zero. É por isso que uma densidade pode ser alterada em um número finito de pontos sem afetar nenhuma probabilidade, e por isso que os modelos contínuos enunciam intervalos em vez de valores exatos. Uma descontinuidade na densidade é inofensiva; uma massa positiva em um ponto não é permitida.

@@ -1,21 +1,21 @@
-# The Dirichlet distribution
+# A distribuição de Dirichlet
 
-The Dirichlet distribution lives on the simplex of positive weights summing to one. It is the conjugate prior for categorical probabilities.
+A distribuição de Dirichlet vive no simplex dos pesos positivos que somam um. Ela é a distribuição a priori conjugada para probabilidades categóricas.
 
-## Density
+## Densidade
 
-With parameters \(\alpha_i>0\), the density is proportional to the product of the coordinates raised to \(\alpha_i-1\).
+Com parâmetros \(\alpha_i>0\), a densidade é proporcional ao produto das coordenadas elevadas a \(\alpha_i-1\).
 
-## Moments
+## Momentos
 
-The mean of coordinate \(i\) is \(\alpha_i/\alpha_0\) and its variance involves the total concentration \(\alpha_0\).
+A média da coordenada \(i\) é \(\alpha_i/\alpha_0\) e sua variância envolve a concentração total \(\alpha_0\).
 
-## Aggregation
+## Agregação
 
-Merging coordinates adds their parameters, which keeps the family Dirichlet.
+Fundir coordenadas soma seus parâmetros, o que mantém a família Dirichlet.
 
-To check your understanding, normalise the weights, divide by the total and merge two coordinates.
+Para verificar seu entendimento, normalize os pesos, divida pelo total e funda duas coordenadas.
 
-The Dirichlet is the natural distribution on proportions.
+A distribuição de Dirichlet é a distribuição natural sobre proporções.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

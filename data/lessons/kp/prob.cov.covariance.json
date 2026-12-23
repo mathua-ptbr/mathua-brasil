@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Centre the two variables",
-      "Average their product",
-      "Expand to the shortcut form"
+      "Centralizar as duas variáveis",
+      "Calcular a média do produto",
+      "Expandir para a forma abreviada"
     ]
   },
   {
-    "label": "Worked: a joint table",
-    "section": "Worked: a joint table",
+    "label": "Resolvido: uma tabela conjunta",
+    "section": "Exemplo resolvido: uma tabela conjunta",
     "subgoals": [
-      "Compute the product expectation",
-      "Compute the two means",
-      "Subtract the product of the means"
+      "Calcular a esperança do produto",
+      "Calcular as duas médias",
+      "Subtrair o produto das médias"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Use symmetry and bilinearity",
-      "Recover the variance on the diagonal",
-      "Note that independence gives zero"
+      "Usar simetria e bilinearidade",
+      "Recuperar a variância na diagonal",
+      "Observar que a independência resulta em zero"
     ]
   }
 ]

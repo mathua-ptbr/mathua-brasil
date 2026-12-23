@@ -1,29 +1,29 @@
 [
   {
-    "label": "Formula",
-    "section": "Formula",
+    "label": "Fórmula",
+    "section": "Fórmula",
     "subgoals": [
-      "Split the covariance",
-      "Invert the observed block",
-      "Update the mean"
+      "Separar a covariância",
+      "Inverter o bloco observado",
+      "Atualizar a média"
     ]
   },
   {
-    "label": "Variance",
-    "section": "Variance",
+    "label": "Variância",
+    "section": "Variância",
     "subgoals": [
-      "Form the Schur complement",
-      "Drop the observed block",
-      "Note the constant covariance"
+      "Formar o complemento de Schur",
+      "Descartar o bloco observado",
+      "Observar a covariância constante"
     ]
   },
   {
-    "label": "Use",
-    "section": "Use",
+    "label": "Uso",
+    "section": "Uso",
     "subgoals": [
-      "Update a state estimate",
-      "Predict a process",
-      "Regress with a kernel"
+      "Atualizar uma estimativa de estado",
+      "Prever um processo",
+      "Regredir com um kernel"
     ]
   }
 ]

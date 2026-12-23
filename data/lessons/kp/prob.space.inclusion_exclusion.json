@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting the overlap twice",
-    "section": "Counting the overlap twice",
+    "label": "Contando a interseção duas vezes",
+    "section": "Contando a interseção duas vezes",
     "subgoals": [
-      "Add the two probabilities",
-      "Notice the intersection is counted twice",
-      "Subtract the intersection once"
+      "Somar as duas probabilidades",
+      "Observar que a interseção é contada duas vezes",
+      "Subtrair a interseção uma vez"
     ]
   },
   {
-    "label": "Worked: two events",
-    "section": "Worked: two events",
+    "label": "Resolvido: dois eventos",
+    "section": "Resolvido: dois eventos",
     "subgoals": [
-      "Count the union outcomes",
-      "Divide by the sample space size",
-      "Verify with the complement"
+      "Contar os resultados da união",
+      "Dividir pelo tamanho do espaço amostral",
+      "Verificar com o complemento"
     ]
   },
   {
-    "label": "Three events and beyond",
-    "section": "Three events and beyond",
+    "label": "Três eventos e além",
+    "section": "Três eventos e além",
     "subgoals": [
-      "Alternate the signs over singles, pairs and the triple",
-      "State the general alternating sum",
-      "Drop negative terms for the union bound"
+      "Alternar os sinais entre os eventos individuais, os pares e o trio",
+      "Enunciar a soma alternada geral",
+      "Descartar os termos negativos para a cota da união"
     ]
   }
 ]

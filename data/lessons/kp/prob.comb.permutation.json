@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cycles",
-    "section": "Cycles",
+    "label": "Ciclos",
+    "section": "Ciclos",
     "subgoals": [
-      "Count permutations by cycles",
-      "Identify Stirling numbers",
-      "Check a small case"
+      "Contar permutações por ciclos",
+      "Identificar números de Stirling",
+      "Verificar um caso pequeno"
     ]
   },
   {
-    "label": "Fixed points",
-    "section": "Fixed points",
+    "label": "Pontos fixos",
+    "section": "Pontos fixos",
     "subgoals": [
-      "Use linearity",
-      "Sum one over n",
-      "Take the Poisson limit"
+      "Usar linearidade",
+      "Somar um sobre n",
+      "Tomar o limite de Poisson"
     ]
   },
   {
-    "label": "Longest cycle",
-    "section": "Longest cycle",
+    "label": "Ciclo mais longo",
+    "section": "Ciclo mais longo",
     "subgoals": [
-      "Scale by n",
-      "Find the limiting law",
-      "Read the fraction"
+      "Escalar por n",
+      "Encontrar a lei limite",
+      "Ler a fração"
     ]
   }
 ]

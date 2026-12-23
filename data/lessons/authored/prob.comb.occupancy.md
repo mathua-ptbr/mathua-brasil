@@ -1,21 +1,21 @@
-# Occupancy problems
+# Problemas de ocupação
 
-Occupancy problems place balls into boxes and ask about empty boxes, collisions or the largest load.
+Problemas de ocupação colocam bolas em caixas e perguntam sobre caixas vazias, colisões ou a maior carga.
 
-## Empty boxes
+## Caixas vazias
 
-With \(m\) balls and \(n\) boxes, the expected number of empty boxes is \(n(1-1/n)^m\).
+Com \(m\) bolas e \(n\) caixas, o número esperado de caixas vazias é \(n(1-1/n)^m\).
 
-## Poisson limit
+## Limite de Poisson
 
-When both counts grow together, the occupancy counts become independent Poisson variables.
+Quando ambas as contagens crescem juntas, as contagens de ocupação tornam-se variáveis de Poisson independentes.
 
-## Maximum load
+## Carga máxima
 
-With as many balls as boxes, the largest load grows like \(\log n/\log\log n\).
+Com tantas bolas quanto caixas, a maior carga cresce como \(\log n/\log\log n\).
 
-To check your understanding, fix a box, let both counts grow and compare n balls with n boxes.
+Para verificar seu entendimento, fixe uma caixa, deixe ambas as contagens crescerem e compare n bolas com n caixas.
 
-Occupancy counts balance emptiness against collisions.
+As contagens de ocupação equilibram o vazio contra as colisões.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

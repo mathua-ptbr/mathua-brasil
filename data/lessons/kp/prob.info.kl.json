@@ -1,29 +1,29 @@
 [
   {
-    "label": "KL divergence",
-    "section": "KL divergence",
+    "label": "Divergência KL",
+    "section": "Divergência KL",
     "subgoals": [
-      "Identify the data for KL divergence",
-      "Apply the relative entropy and mutual information relation",
-      "State the resulting integer for KL divergence"
+      "Identificar os dados para a divergência KL",
+      "Aplicar a relação entre entropia relativa e informação mútua",
+      "Indicar o número inteiro resultante para a divergência KL"
     ]
   },
   {
-    "label": "Mutual information",
-    "section": "Mutual information",
+    "label": "Informação mútua",
+    "section": "Informação mútua",
     "subgoals": [
-      "Identify the data for mutual information",
-      "Apply the relative entropy and mutual information relation",
-      "State the resulting integer for mutual information"
+      "Identificar os dados para a informação mútua",
+      "Aplicar a relação entre entropia relativa e informação mútua",
+      "Indicar o número inteiro resultante para a informação mútua"
     ]
   },
   {
-    "label": "Chain rule",
-    "section": "Chain rule",
+    "label": "Regra da cadeia",
+    "section": "Regra da cadeia",
     "subgoals": [
-      "Identify the data for chain rule",
-      "Apply the relative entropy and mutual information relation",
-      "State the resulting integer for chain rule"
+      "Identificar os dados para a regra da cadeia",
+      "Aplicar a relação entre entropia relativa e informação mútua",
+      "Indicar o número inteiro resultante para a regra da cadeia"
     ]
   }
 ]

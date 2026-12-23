@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the likelihood",
-      "Take the logarithm",
-      "Maximise over the parameter"
+      "Escrever a verossimilhança",
+      "Aplicar o logaritmo",
+      "Maximizar em relação ao parâmetro"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Use consistency",
-      "Use asymptotic normality",
-      "Read the information variance"
+      "Usar a consistência",
+      "Usar a normalidade assintótica",
+      "Ler a variância da informação"
     ]
   },
   {
-    "label": "Computation",
-    "section": "Computation",
+    "label": "Cálculo",
+    "section": "Cálculo",
     "subgoals": [
-      "Set the score to zero",
-      "Solve the equations",
-      "Check the exponential family"
+      "Igualar a função escore a zero",
+      "Resolver as equações",
+      "Verificar a família exponencial"
     ]
   }
 ]

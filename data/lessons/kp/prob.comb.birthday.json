@@ -1,29 +1,29 @@
 [
   {
-    "label": "Complement",
-    "section": "Complement",
+    "label": "Complemento",
+    "section": "Complemento",
     "subgoals": [
-      "Count ordered birthdays",
-      "Count all assignments",
-      "Take the ratio"
+      "Contar aniversários ordenados",
+      "Contar todas as atribuições",
+      "Calcular a razão"
     ]
   },
   {
-    "label": "Threshold",
-    "section": "Threshold",
+    "label": "Limiar",
+    "section": "Limiar",
     "subgoals": [
-      "Solve for half",
-      "Take a square root",
-      "Compare with 365"
+      "Resolver para a metade",
+      "Calcular a raiz quadrada",
+      "Comparar com 365"
     ]
   },
   {
-    "label": "Pairs",
-    "section": "Pairs",
+    "label": "Pares",
+    "section": "Pares",
     "subgoals": [
-      "Count the pairs",
-      "Divide by the days",
-      "Read the expectation"
+      "Contar os pares",
+      "Dividir pelos dias",
+      "Interpretar a esperança"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Confidence procedures
+# Procedimentos de confiança
 
-A confidence interval is a random range that covers the parameter with a stated long-run frequency.
+Um intervalo de confiança é um intervalo aleatório que cobre o parâmetro com uma frequência de longo prazo declarada.
 
-## Definition
+## Definição
 
-A \(1-\alpha\) interval covers the parameter with probability \(1-\alpha\) under repeated sampling, before the data are seen.
+Um intervalo \(1-\alpha\) cobre o parâmetro com probabilidade \(1-\alpha\) sob amostragem repetida, antes de os dados serem observados.
 
-## Construction
+## Construção
 
-Pivotal quantities, such as the standardised sample mean, give intervals by inverting a probability statement.
+Quantidades pivotais, como a média amostral padronizada, fornecem intervalos ao inverter uma afirmação de probabilidade.
 
-## Interpretation
+## Interpretação
 
-After the data are observed the interval either covers the parameter or does not; the confidence is a property of the procedure.
+Depois que os dados são observados, o intervalo ou cobre o parâmetro ou não; a confiança é uma propriedade do procedimento.
 
-To check your understanding, fix the coverage level, find a pivot and condition on the data.
+Para verificar sua compreensão, fixe o nível de cobertura, encontre um pivô e condicione aos dados.
 
-Confidence is a property of the procedure, not of one interval.
+A confiança é uma propriedade do procedimento, não de um único intervalo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Maximum load",
-    "section": "Maximum load",
+    "label": "Carga máxima",
+    "section": "Carga máxima",
     "subgoals": [
-      "Throw n balls",
-      "Find the fullest bin",
-      "Read the log-log scale"
+      "Lançar n bolas",
+      "Encontrar a caixa mais cheia",
+      "Ler a escala log-log"
     ]
   },
   {
-    "label": "Two choices",
-    "section": "Two choices",
+    "label": "Duas escolhas",
+    "section": "Duas escolhas",
     "subgoals": [
-      "Sample two bins",
-      "Choose the lighter",
-      "Compare the maxima"
+      "Amostrar duas caixas",
+      "Escolher a mais leve",
+      "Comparar os máximos"
     ]
   },
   {
-    "label": "Concentration",
-    "section": "Concentration",
+    "label": "Concentração",
+    "section": "Concentração",
     "subgoals": [
-      "Write a bin load",
-      "Apply a tail bound",
-      "Union over bins"
+      "Escrever a carga de uma caixa",
+      "Aplicar um limite de cauda",
+      "União sobre as caixas"
     ]
   }
 ]

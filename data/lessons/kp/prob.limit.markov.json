@@ -1,29 +1,29 @@
 [
   {
-    "label": "A bound from the mean",
-    "section": "A bound from the mean",
+    "label": "Uma cota a partir da média",
+    "section": "Uma cota a partir da média",
     "subgoals": [
-      "Compare X with a on the tail event",
-      "Lower-bound the expectation by a times the tail",
-      "Divide by a"
+      "Comparar X com a no evento da cauda",
+      "Cota inferior para a esperança por a vezes a cauda",
+      "Dividir por a"
     ]
   },
   {
-    "label": "Worked: an application",
-    "section": "Worked: an application",
+    "label": "Resolvido: uma aplicação",
+    "section": "Resolvido: uma aplicação",
     "subgoals": [
-      "Divide the mean by the threshold",
-      "Read the tail bound",
-      "Apply it without knowing the shape"
+      "Dividir a média pelo limiar",
+      "Ler a cota da cauda",
+      "Aplicá-la sem conhecer a forma"
     ]
   },
   {
-    "label": "Why it is loose",
-    "section": "Why it is loose",
+    "label": "Por que ela é frouxa",
+    "section": "Por que ela é frouxa",
     "subgoals": [
-      "Note the bound uses only the mean",
-      "Find a distribution that attains it",
-      "See where it is conservative"
+      "Observar que a cota usa apenas a média",
+      "Encontrar uma distribuição que a atinge",
+      "Ver onde ela é conservadora"
     ]
   }
 ]

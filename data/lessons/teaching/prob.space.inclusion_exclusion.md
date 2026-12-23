@@ -1,15 +1,15 @@
-# Inclusion-Exclusion
+# Inclusão-Exclusão
 
-**Inclusion-exclusion:** For two events, $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
+**Inclusão-exclusão:** Para dois eventos, $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
 
-## Counting the overlap twice
+## Contando a interseção duas vezes
 
-Adding $P(A)$ and $P(B)$ counts the outcomes in both events twice. Subtracting the probability of the intersection removes the extra copy and leaves exactly the probability of the union. This is the probability form of the counting identity $|A \cup B| = |A| + |B| - |A \cap B|$, and with equally likely outcomes the two are the same statement.
+Somar $P(A)$ e $P(B)$ conta os resultados em ambos os eventos duas vezes. Subtrair a probabilidade da interseção remove a cópia extra e deixa exatamente a probabilidade da união. Esta é a forma probabilística da identidade de contagem $|A \cup B| = |A| + |B| - |A \cap B|$, e com resultados igualmente prováveis as duas são a mesma afirmação.
 
-## Worked: two events
+## Resolvido: dois eventos
 
-Suppose a sample space has one hundred equally likely outcomes, event $A$ has forty of them, event $B$ has thirty, and their intersection has ten. The union then has $40 + 30 - 10 = 60$ outcomes, so $P(A \cup B) = 60/100 = 0.6$. Checking against the complement is a useful habit: the union misses $100 - 60 = 40$ outcomes, which is the complement of $A \cup B$.
+Suponha que um espaço amostral tenha cem resultados igualmente prováveis, o evento $A$ tenha quarenta deles, o evento $B$ tenha trinta, e a interseção deles tenha dez. A união então tem $40 + 30 - 10 = 60$ resultados, logo $P(A \cup B) = 60/100 = 0,6$. Conferir com o complemento é um hábito útil: a união deixa de fora $100 - 60 = 40$ resultados, que é o complemento de $A \cup B$.
 
-## Three events and beyond
+## Três eventos e além
 
-For three events the identity is $P(A \cup B \cup C) = \sum P(\text{singles}) - \sum P(\text{pairs}) + P(A \cap B \cap C)$, with the signs alternating. In general a union of $n$ events is the alternating sum over all nonempty subcollections. The same identity gives the union bound: dropping the negative terms leaves $P(\bigcup A_i) \le \sum P(A_i)$.
+Para três eventos a identidade é $P(A \cup B \cup C) = \sum P(\text{individuais}) - \sum P(\text{pares}) + P(A \cap B \cap C)$, com os sinais alternando. Em geral, uma união de $n$ eventos é a soma alternada sobre todas as subcoleções não vazias. A mesma identidade fornece a cota da união: descartar os termos negativos deixa $P(\bigcup A_i) \le \sum P(A_i)$.

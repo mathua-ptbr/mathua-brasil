@@ -1,29 +1,29 @@
 [
   {
-    "label": "Density over a region",
-    "section": "Density over a region",
+    "label": "Densidade sobre uma região",
+    "section": "Densidade sobre uma região",
     "subgoals": [
-      "Integrate the density over the region",
-      "Check that the total integral is one",
-      "Treat probabilities as areas"
+      "Integrar a densidade sobre a região",
+      "Verificar que a integral total é igual a um",
+      "Tratar probabilidades como áreas"
     ]
   },
   {
-    "label": "Worked: the uniform rectangle",
-    "section": "Worked: the uniform rectangle",
+    "label": "Resolvido: o retângulo uniforme",
+    "section": "Resolvido: o retângulo uniforme",
     "subgoals": [
-      "Compute the area of the sub-rectangle",
-      "Divide by the area of the whole",
-      "Report the probability"
+      "Calcular a área do sub-retângulo",
+      "Dividir pela área do todo",
+      "Indicar a probabilidade"
     ]
   },
   {
-    "label": "Independence and the product",
-    "section": "Independence and the product",
+    "label": "Independência e o produto",
+    "section": "Independência e o produto",
     "subgoals": [
-      "Multiply the two marginal densities",
-      "Test the factorisation",
-      "See a non-separating density as a sign of dependence"
+      "Multiplicar as duas densidades marginais",
+      "Testar a fatoração",
+      "Ver uma densidade que não se separa como sinal de dependência"
     ]
   }
 ]

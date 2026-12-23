@@ -1,15 +1,15 @@
-# The Weak Law of Large Numbers
+# A Lei Fraca dos Grandes Números
 
-**Weak law of large numbers:** for independent observations with mean $\mu$ and finite variance, the sample mean converges in probability to $\mu$.
+**Lei fraca dos grandes números:** para observações independentes com média $\mu$ e variância finita, a média amostral converge em probabilidade para $\mu$.
 
-## Convergence in probability
+## Convergência em probabilidade
 
-The sample mean converges in probability to the population mean when, for every positive $\varepsilon$, the probability that the two differ by more than $\varepsilon$ tends to zero. This is a statement about the shrinking chance of a departure, not about any single sequence of averages settling down. The word weak marks it against the stronger almost-sure convergence of the strong law.
+A média amostral converge em probabilidade para a média populacional quando, para todo $\varepsilon$ positivo, a probabilidade de que as duas difiram em mais de $\varepsilon$ tende a zero. Esta é uma afirmação sobre a chance decrescente de um afastamento, e não sobre qualquer sequência única de médias se estabilizando. A palavra fraca a distingue da convergência quase certa, mais forte, da lei forte.
 
-## Worked: Chebyshev's bound
+## Resolvido: o limite de Chebyshev
 
-The sample mean of $n$ independent observations has the population mean and variance $\sigma^2/n$. Chebyshev's inequality bounds the chance of a departure of at least $\varepsilon$ by $\sigma^2/(n\varepsilon^2)$. With standard deviation two, one hundred observations and a threshold of one, the bound is $4/100 = 0.04$, and it continues to fall as the sample grows.
+A média amostral de $n$ observações independentes tem a média populacional e variância $\sigma^2/n$. A desigualdade de Chebyshev limita a chance de um afastamento de pelo menos $\varepsilon$ por $\sigma^2/(n\varepsilon^2)$. Com desvio padrão dois, cem observações e um limiar de um, o limite é $4/100 = 0,04$, e ele continua a diminuir conforme a amostra cresce.
 
-## Weak versus strong
+## Fraca versus forte
 
-Almost-sure convergence is strictly stronger than convergence in probability: the strong law implies the weak law, and there are sequences that converge in probability without converging almost surely. The weak law needs only a finite variance for the Chebyshev proof, while the strong law holds under a finite mean. Knowing which mode a result uses is what tells you how strong the hypothesis has to be.
+A convergência quase certa é estritamente mais forte que a convergência em probabilidade: a lei forte implica a lei fraca, e existem sequências que convergem em probabilidade sem convergir quase certamente. A lei fraca precisa apenas de variância finita para a prova por Chebyshev, enquanto a lei forte vale sob média finita. Saber qual modo um resultado utiliza é o que indica quão forte a hipótese precisa ser.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "No memory of the past",
-    "section": "No memory of the past",
+    "label": "Sem memória do passado",
+    "section": "Sem memória do passado",
     "subgoals": [
-      "Condition on the past survival",
-      "Compare with the fresh lifetime",
-      "State that age carries no information"
+      "Condicionar à sobrevivência passada",
+      "Comparar com o tempo de vida novo",
+      "Afirmar que a idade não carrega informação"
     ]
   },
   {
-    "label": "Worked: the geometric distribution",
-    "section": "Worked: the geometric distribution",
+    "label": "Resolvido: a distribuição geométrica",
+    "section": "Resolvido: a distribuição geométrica",
     "subgoals": [
-      "Write the geometric survival probability",
-      "Divide the two survival probabilities",
-      "Recognise the remaining-time probability"
+      "Escrever a probabilidade de sobrevivência geométrica",
+      "Dividir as duas probabilidades de sobrevivência",
+      "Reconhecer a probabilidade do tempo restante"
     ]
   },
   {
-    "label": "Why only two distributions",
-    "section": "Why only two distributions",
+    "label": "Por que apenas duas distribuições",
+    "section": "Por que apenas duas distribuições",
     "subgoals": [
-      "Turn memorylessness into an equation",
-      "Solve S(s+t) equals S(s)S(t)",
-      "Conclude geometric and exponential only"
+      "Transformar a ausência de memória em uma equação",
+      "Resolver S(s+t) igual a S(s)S(t)",
+      "Concluir que apenas a geométrica e a exponencial"
     ]
   }
 ]

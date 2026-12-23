@@ -1,29 +1,29 @@
 [
   {
-    "label": "Changing variables",
-    "section": "Changing variables",
+    "label": "Mudança de variáveis",
+    "section": "Mudança de variáveis",
     "subgoals": [
-      "Invert the transformation",
-      "Evaluate the density at the inverse",
-      "Multiply by the derivative of the inverse"
+      "Inverter a transformação",
+      "Calcular a densidade na inversa",
+      "Multiplicar pela derivada da inversa"
     ]
   },
   {
-    "label": "Worked: a linear map",
-    "section": "Worked: a linear map",
+    "label": "Resolvido: uma transformação linear",
+    "section": "Exemplo resolvido: uma aplicação linear",
     "subgoals": [
-      "Invert the linear map",
-      "See the derivative is constant",
-      "Read the new uniform interval"
+      "Inverter a transformação linear",
+      "Observar que a derivada é constante",
+      "Identificar o novo intervalo uniforme"
     ]
   },
   {
-    "label": "Variance under scaling",
-    "section": "Variance under scaling",
+    "label": "Variância sob mudança de escala",
+    "section": "Variância sob mudança de escala",
     "subgoals": [
-      "Shift the mean",
-      "Scale the mean by the multiplier",
-      "Square the multiplier for the variance"
+      "Deslocar a média",
+      "Multiplicar a média pelo fator",
+      "Elevar o fator ao quadrado para a variância"
     ]
   }
 ]

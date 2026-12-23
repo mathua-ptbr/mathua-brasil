@@ -1,15 +1,15 @@
-# Continuity of Probability
+# Continuidade da Probabilidade
 
-**Continuity from below:** If the events $A_1 \subseteq A_2 \subseteq \cdots$ increase to a union $A$, then $P(A_n)$ tends to $P(A)$.
+**Continuidade por baixo:** Se os eventos $A_1 \subseteq A_2 \subseteq \cdots$ crescem para uma união $A$, então $P(A_n)$ tende a $P(A)$.
 
-## Increasing sequences
+## Sequências crescentes
 
-The union of an increasing sequence can be written as a disjoint union of the increments: the first event, then each new event with the previous one removed. Countable additivity applies to those disjoint increments, and the resulting series has partial sums exactly $P(A_n)$. Letting $n$ grow gives the limit, which is why continuity is not an extra axiom but a theorem about the original ones.
+A união de uma sequência crescente pode ser escrita como uma união disjunta dos incrementos: o primeiro evento, depois cada novo evento com o anterior removido. A aditividade enumerável se aplica a esses incrementos disjuntos, e a série resultante tem somas parciais exatamente iguais a $P(A_n)$. Deixar $n$ crescer fornece o limite, e é por isso que a continuidade não é um axioma extra, mas um teorema sobre os axiomas originais.
 
-## Worked: a geometric union
+## Exemplo resolvido: uma união geométrica
 
-Let the events be nested with $P(A_n) = 1 - 2^{-n}$. The sequence increases to probability one, so the union has probability one even though no single $A_n$ ever attains it. Continuity makes the limiting statement meaningful: the probability of the whole union is the limit of the finite probabilities, not a value assumed at some finite stage.
+Sejam os eventos encaixados com $P(A_n) = 1 - 2^{-n}$. A sequência cresce para probabilidade um, então a união tem probabilidade um, ainda que nenhum $A_n$ isolado jamais a atinja. A continuidade torna a afirmação limite significativa: a probabilidade da união inteira é o limite das probabilidades finitas, não um valor assumido em alguma etapa finita.
 
-## Continuity from above
+## Continuidade por cima
 
-For a decreasing sequence $A_1 \supseteq A_2 \supseteq \cdots$ with intersection $A$, the same argument on complements gives $P(A_n) \to P(A)$, provided the first event has finite probability. The finiteness condition is not decorative: with an infinite starting measure, subtracting limits can produce an indeterminate form. Both directions together are called the continuity of probability.
+Para uma sequência decrescente $A_1 \supseteq A_2 \supseteq \cdots$ com interseção $A$, o mesmo argumento aplicado aos complementos fornece $P(A_n) \to P(A)$, desde que o primeiro evento tenha probabilidade finita. A condição de finitude não é decorativa: com uma medida inicial infinita, subtrair limites pode produzir uma forma indeterminada. As duas direções juntas são chamadas de continuidade da probabilidade.

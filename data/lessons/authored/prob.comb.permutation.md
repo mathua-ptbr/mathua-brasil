@@ -1,21 +1,21 @@
-# Random permutations
+# Permutações aleatórias
 
-A uniformly random permutation has a cycle structure described by the Stirling numbers and a typical number of cycles near \(\log n\).
+Uma permutação uniformemente aleatória tem uma estrutura de ciclos descrita pelos números de Stirling e um número típico de ciclos próximo de \(\log n\).
 
-## Cycles
+## Ciclos
 
-The number of permutations of \(n\) elements with \(k\) cycles is the unsigned Stirling number of the first kind.
+O número de permutações de \(n\) elementos com \(k\) ciclos é o número de Stirling de primeira espécie sem sinal.
 
-## Fixed points
+## Pontos fixos
 
-The expected number of fixed points is one for every \(n\), and the count converges to a Poisson law.
+O número esperado de pontos fixos é um para todo \(n\), e a contagem converge para uma lei de Poisson.
 
-## Longest cycle
+## Ciclo mais longo
 
-The longest cycle has length about a constant fraction of \(n\), with a known limiting distribution.
+O ciclo mais longo tem comprimento aproximadamente igual a uma fração constante de \(n\), com uma distribuição limite conhecida.
 
-To check your understanding, count permutations by cycles, use linearity and scale by n.
+Para verificar sua compreensão, conte permutações por ciclos, use a linearidade e faça a escala por n.
 
-Random permutations are cycle structures with logarithmic cycle counts.
+Permutações aleatórias são estruturas de ciclos com contagens de ciclos logarítmicas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um erro de sinal ou de ordem das operações, não uma aproximação.

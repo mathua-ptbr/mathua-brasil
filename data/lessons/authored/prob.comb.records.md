@@ -1,21 +1,21 @@
-# Records of a sequence
+# Registros de uma sequência
 
-A record occurs when a new observation exceeds every earlier one. For independent continuous observations the record indicators are independent.
+Um registro ocorre quando uma nova observação supera todas as anteriores. Para observações contínuas independentes, os indicadores de registro são independentes.
 
-## Record probability
+## Probabilidade de registro
 
-The \(k\)-th observation is a record with probability \(1/k\), because all orders of the first \(k\) values are equally likely.
+A \(k\)-ésima observação é um registro com probabilidade \(1/k\), porque todas as ordens dos primeiros \(k\) valores são igualmente prováveis.
 
-## Expected count
+## Contagem esperada
 
-The expected number of records among \(n\) observations is the harmonic number \(H_n\).
+O número esperado de registros entre \(n\) observações é o número harmônico \(H_n\).
 
-## Independence
+## Independência
 
-The record indicators are independent, a stronger fact than the product of their probabilities.
+Os indicadores de registro são independentes, um fato mais forte do que o produto de suas probabilidades.
 
-To check your understanding, compare the k-th value, sum the probabilities and take two record indicators.
+Para verificar seu entendimento, compare o k-ésimo valor, some as probabilidades e tome dois indicadores de registro.
 
-Records are rare in a harmonic pattern.
+Registros são raros em um padrão harmônico.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

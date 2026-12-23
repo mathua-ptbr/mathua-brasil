@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lattice correction",
-    "section": "Lattice correction",
+    "label": "Correção de reticulado",
+    "section": "Correção de reticulado",
     "subgoals": [
-      "Identify the data for lattice correction",
-      "Apply the the local central limit theorem relation",
-      "State the resulting integer for lattice correction"
+      "Identificar os dados para a correção de reticulado",
+      "Aplicar a relação do teorema central do limite local",
+      "Indicar o número inteiro resultante para a correção de reticulado"
     ]
   },
   {
-    "label": "Point probability",
-    "section": "Point probability",
+    "label": "Probabilidade pontual",
+    "section": "Probabilidade pontual",
     "subgoals": [
-      "Identify the data for point probability",
-      "Apply the the local central limit theorem relation",
-      "State the resulting integer for point probability"
+      "Identificar os dados para a probabilidade pontual",
+      "Aplicar a relação do teorema central do limite local",
+      "Indicar o número inteiro resultante para a probabilidade pontual"
     ]
   },
   {
-    "label": "Approximation",
-    "section": "Approximation",
+    "label": "Aproximação",
+    "section": "Aproximação",
     "subgoals": [
-      "Identify the data for approximation",
-      "Apply the the local central limit theorem relation",
-      "State the resulting integer for approximation"
+      "Identificar os dados para a aproximação",
+      "Aplicar a relação do teorema central do limite local",
+      "Indicar o número inteiro resultante para a aproximação"
     ]
   }
 ]

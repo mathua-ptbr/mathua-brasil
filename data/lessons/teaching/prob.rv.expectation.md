@@ -1,15 +1,15 @@
-# Expectation of a Function
+# Esperança de uma Função
 
-**Law of the unconscious statistician:** For a function $g$, the expectation of $g(X)$ is $\sum g(x)p(x)$ in the discrete case and $\int g(x)f(x)\,dx$ in the continuous case, without first finding the distribution of $g(X)$.
+**Lei do estatístico inconsciente:** Para uma função $g$, a esperança de $g(X)$ é $\sum g(x)p(x)$ no caso discreto e $\int g(x)f(x)\,dx$ no caso contínuo, sem primeiro encontrar a distribuição de $g(X)$.
 
-## The law of the unconscious statistician
+## A lei do estatístico inconsciente
 
-To compute the expectation of a function of $X$ one never needs the distribution of the new variable. Each value of $X$ is weighted by its own probability and transformed by $g$ at the same time. The identity is the reason the second moment, the variance and the moment generating function are all routine sums or integrals of the original variable.
+Para calcular a esperança de uma função de $X$ nunca é necessário conhecer a distribuição da nova variável. Cada valor de $X$ é ponderado pela sua própria probabilidade e transformado por $g$ ao mesmo tempo. Essa identidade é a razão pela qual o segundo momento, a variância e a função geradora de momentos são todos somas ou integrais rotineiras da variável original.
 
-## Worked: the second moment
+## Resolvido: o segundo momento
 
-A discrete variable takes the values zero, one and two with probabilities each proportional to weights two, three and five, so the probabilities are 0.2, 0.3 and 0.5. The second moment is $0 \cdot 0.2 + 1 \cdot 0.3 + 4 \cdot 0.5 = 2.3$. The squares are weighted, not the values, which is exactly what the law prescribes for $g(x) = x^2$.
+Uma variável discreta assume os valores zero, um e dois com probabilidades proporcionais aos pesos dois, três e cinco, de modo que as probabilidades são 0,2, 0,3 e 0,5. O segundo momento é $0 \cdot 0,2 + 1 \cdot 0,3 + 4 \cdot 0,5 = 2,3$. Os quadrados é que são ponderados, não os valores, que é exatamente o que a lei prescreve para $g(x) = x^2$.
 
-## Linearity and moments
+## Linearidade e momentos
 
-Expectation is linear: $E[aX + b] = aE[X] + b$ whatever the distribution, and the same holds for sums of random variables even when they are dependent. Linearity is what makes the sample mean an unbiased estimate of the population mean. Higher moments are computed the same way, and the collection of moments, when it exists, pins down many distributions.
+A esperança é linear: $E[aX + b] = aE[X] + b$ qualquer que seja a distribuição, e o mesmo vale para somas de variáveis aleatórias mesmo quando elas são dependentes. A linearidade é o que faz da média amostral uma estimativa não viesada da média populacional. Os momentos de ordem superior são calculados da mesma forma, e a coleção de momentos, quando existe, determina muitas distribuições.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Row stochastic matrices",
-    "section": "Row stochastic matrices",
+    "label": "Matrizes estocásticas por linhas",
+    "section": "Matrizes estocásticas por linhas",
     "subgoals": [
-      "Check nonnegativity",
-      "Check that each row sums to one",
-      "See that probability vectors stay probability vectors"
+      "Verificar a não negatividade",
+      "Verificar que cada linha soma um",
+      "Observar que vetores de probabilidade permanecem vetores de probabilidade"
     ]
   },
   {
-    "label": "Worked: one step forward",
-    "section": "Worked: one step forward",
+    "label": "Resolvido: um passo à frente",
+    "section": "Resolvido: um passo à frente",
     "subgoals": [
-      "Write the two contributions to state one",
-      "Weight by the starting distribution",
-      "Add for the new probability"
+      "Escrever as duas contribuições para o estado um",
+      "Ponderar pela distribuição inicial",
+      "Somar para obter a nova probabilidade"
     ]
   },
   {
-    "label": "Powers give multi-step probabilities",
-    "section": "Powers give multi-step probabilities",
+    "label": "As potências fornecem probabilidades de vários passos",
+    "section": "As potências dão probabilidades de vários passos",
     "subgoals": [
-      "Multiply the matrix by itself",
-      "Read the entry for the required step count",
-      "Interpret it as a sum over routes"
+      "Multiplicar a matriz por ela mesma",
+      "Ler a entrada correspondente ao número de passos pedido",
+      "Interpretá-la como uma soma sobre as rotas"
     ]
   }
 ]

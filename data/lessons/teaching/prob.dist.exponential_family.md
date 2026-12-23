@@ -1,15 +1,15 @@
-# The Exponential Family
+# A Família Exponencial
 
-**Exponential family:** a family of distributions whose mass or density can be written $h(x) \exp(\eta(\theta) T(x) - A(\theta))$, with $h$ an $x$-only factor, $T$ the sufficient statistic, $\eta$ the natural parameter and $A$ the log-partition function.
+**Família exponencial:** uma família de distribuições cuja função de probabilidade ou densidade pode ser escrita como $h(x) \exp(\eta(\theta) T(x) - A(\theta))$, com $h$ um fator que depende apenas de $x$, $T$ a estatística suficiente, $\eta$ o parâmetro natural e $A$ a função log-partição.
 
-## The canonical form
+## A forma canônica
 
-The form separates the density into a factor that depends only on the data and an exponential whose argument is linear in a statistic and a parameter. The statistic $T(x)$ summarises the data, the natural parameter $\eta(\theta)$ multiplies it, and the log-partition function $A(\theta)$ is the constant that makes the integral over the support equal one. Any family with this shape shares the same machinery.
+A forma separa a densidade em um fator que depende apenas dos dados e uma exponencial cujo argumento é linear em uma estatística e um parâmetro. A estatística $T(x)$ resume os dados, o parâmetro natural $\eta(\theta)$ a multiplica, e a função log-partição $A(\theta)$ é a constante que faz a integral sobre o suporte ser igual a um. Qualquer família com essa forma compartilha a mesma maquinaria.
 
-## Worked: reading a Bernoulli
+## Resolvido: lendo uma Bernoulli
 
-A Bernoulli variable with success probability $p$ has mass $p^x (1-p)^{1-x}$ on the values zero and one. Factoring it gives $(1-p)\exp(x \log(p/(1-p)))$, so the sufficient statistic is $x$, the natural parameter is the log-odds, and the log-partition function is $-\log(1-p)$. Reading those three pieces off a familiar mass function is the standard exercise.
+Uma variável de Bernoulli com probabilidade de sucesso $p$ tem função de probabilidade $p^x (1-p)^{1-x}$ nos valores zero e um. Fatorando-a, obtém-se $(1-p)\exp(x \log(p/(1-p)))$, de modo que a estatística suficiente é $x$, o parâmetro natural é o logaritmo das chances e a função log-partição é $-\log(1-p)$. Ler essas três peças de uma função de probabilidade familiar é o exercício padrão.
 
-## Members and non-members
+## Membros e não membros
 
-The Poisson, binomial, exponential, normal, gamma and beta families all belong, because each can be put into the canonical form. The Cauchy does not, because its logarithmic term does not separate into a statistic times a parameter. A uniform whose support depends on the parameter, or a mixture of two distributions, generally does not belong either, and the boundary is exactly where the factorisation fails.
+As famílias de Poisson, binomial, exponencial, normal, gama e beta todas pertencem, porque cada uma pode ser colocada na forma canônica. A de Cauchy não pertence, porque seu termo logarítmico não se separa em uma estatística multiplicada por um parâmetro. Uma uniforme cujo suporte depende do parâmetro, ou uma mistura de duas distribuições, em geral também não pertence, e a fronteira está exatamente onde a fatoração falha.

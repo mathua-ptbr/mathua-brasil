@@ -1,21 +1,21 @@
-# Mean time between failures
+# Tempo médio entre falhas
 
-Mean time between failures is the expected operating time between consecutive failures of a repairable system.
+O tempo médio entre falhas é o tempo esperado de operação entre falhas consecutivas de um sistema reparável.
 
-## Constant hazard
+## Taxa de falha constante
 
-For an exponential lifetime with rate \(\lambda\), the mean time between failures is \(1/\lambda\).
+Para um tempo de vida exponencial com taxa \(\lambda\), o tempo médio entre falhas é \(1/\lambda\).
 
-## Repair
+## Reparo
 
-With instantaneous repair the failure process is Poisson, so the mean inter-arrival time is the reciprocal rate.
+Com reparo instantâneo, o processo de falhas é de Poisson, então o tempo médio entre chegadas é o inverso da taxa.
 
-## Distinction
+## Distinção
 
-Mean time to failure describes a non-repairable component, while mean time between failures describes a repaired one.
+O tempo médio até a falha descreve um componente não reparável, enquanto o tempo médio entre falhas descreve um componente reparado.
 
-To check your understanding, take the rate, assume instantaneous repair and separate the two acronyms.
+Para verificar seu entendimento, tome a taxa, suponha reparo instantâneo e separe as duas siglas.
 
-MTBF is a reciprocal rate under a constant hazard.
+O MTBF é o inverso de uma taxa sob taxa de falha constante.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

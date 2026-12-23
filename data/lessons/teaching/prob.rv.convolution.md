@@ -1,23 +1,23 @@
-# Convolution of Random Variables
+# Convolução de Variáveis Aleatórias
 
-**Convolution** gives the distribution of a sum of independent random variables from the distributions of the summands.
+A **convolução** fornece a distribuição de uma soma de variáveis aleatórias independentes a partir das distribuições das parcelas.
 
-## Sums of independent variables
+## Somas de variáveis independentes
 
-If $X$ and $Y$ are independent, then means add and variances add:
+Se $X$ e $Y$ são independentes, então as médias se somam e as variâncias se somam:
 $$E[X+Y] = E[X] + E[Y], \qquad \operatorname{Var}(X+Y) = \operatorname{Var}(X) + \operatorname{Var}(Y).$$
-Named families often stay inside the same family. Independent Poisson variables add their rates. Independent normal variables add their means and their variances. A sum of independent Bernoulli variables with the same success probability is binomial.
+Famílias nomeadas frequentemente permanecem dentro da mesma família. Variáveis de Poisson independentes somam suas taxas. Variáveis normais independentes somam suas médias e suas variâncias. Uma soma de variáveis de Bernoulli independentes com a mesma probabilidade de sucesso é binomial.
 
-## The convolution formula
+## A fórmula da convolução
 
-For discrete variables the mass of a sum is a sum over all splits of the target value:
+Para variáveis discretas, a massa de uma soma é uma soma sobre todas as divisões do valor alvo:
 $$P(X+Y=k) = \sum_x P(X=x)P(Y=k-x).$$
-For continuous variables the same idea becomes an integral:
+Para variáveis contínuas, a mesma ideia se torna uma integral:
 $$f_{X+Y}(z) = \int_{-\infty}^{\infty} f_X(x) f_Y(z-x)\,dx.$$
-The formula uses independence: the joint probability of the pair factors into the product of the two marginal probabilities.
+A fórmula usa a independência: a probabilidade conjunta do par se fatora no produto das duas probabilidades marginais.
 
-## Discrete and continuous examples
+## Exemplos discretos e contínuos
 
-Let $X$ and $Y$ be independent Bernoulli variables with success probability $1/2$. Their sum is 0 with probability $1/4$, 1 with probability $1/2$, and 2 with probability $1/4$. The middle value has two possible splits, so its probability is doubled.
+Sejam $X$ e $Y$ variáveis de Bernoulli independentes com probabilidade de sucesso $1/2$. A soma delas é 0 com probabilidade $1/4$, 1 com probabilidade $1/2$ e 2 com probabilidade $1/4$. O valor do meio tem duas divisões possíveis, então sua probabilidade é dobrada.
 
-For continuous variables, let $X$ and $Y$ be independent uniform variables on the interval from 0 to 1. Their sum has a triangular density: it rises from 0 to 1 and then falls back to 0. At the midpoint the density is 1. At a point one quarter of the way from an endpoint it is $1/4$. Two independent exponential variables with rate $\lambda$ add to a gamma variable with shape 2 and rate $\lambda$.
+Para variáveis contínuas, sejam $X$ e $Y$ variáveis uniformes independentes no intervalo de 0 a 1. A soma delas tem densidade triangular: ela sobe de 0 até 1 e depois cai de volta até 0. No ponto médio, a densidade é 1. Em um ponto a um quarto do caminho a partir de um extremo, ela é $1/4$. Duas variáveis exponenciais independentes com taxa $\lambda$ somam-se em uma variável gama com forma 2 e taxa $\lambda$.

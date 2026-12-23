@@ -1,49 +1,49 @@
 [
   {
-    "label": "Conditioning on an event",
-    "section": "Conditioning on an event",
+    "label": "Condicionar a um evento",
+    "section": "Condicionar a um evento",
     "subgoals": [
-      "Define the conditional probability",
-      "Restrict the sample space to the conditioning event",
-      "Explain why the denominator is P(B)"
+      "Definir a probabilidade condicional",
+      "Restringir o espaço amostral ao evento condicionante",
+      "Explicar por que o denominador é P(B)"
     ],
     "visual": {
       "type": "prob.tree",
-      "title": "The conditioning event becomes the denominator",
-      "caption": "The tree splits the sample space by disease status, then by test result. A conditional probability restricts attention to one branch such as the positive result, so its denominator is the total probability of that branch, not the whole space.",
+      "title": "O evento condicionante se torna o denominador",
+      "caption": "A árvore divide o espaço amostral pelo estado da doença e, em seguida, pelo resultado do teste. Uma probabilidade condicional restringe a atenção a um ramo, como o resultado positivo, de modo que seu denominador é a probabilidade total desse ramo, e não o espaço inteiro.",
       "params": {
         "prior": 0.01,
         "sensitivity": 0.95,
         "specificity": 0.9
       },
       "predict": {
-        "question": "A person tests positive. Which quantity conditions on the test result?",
+        "question": "Uma pessoa testa positivo. Qual quantidade condiciona ao resultado do teste?",
         "options": [
-          "P(D), the prior",
-          "P(+ | D), the sensitivity",
-          "P(D | +), the posterior"
+          "P(D), a probabilidade a priori",
+          "P(+ | D), a sensibilidade",
+          "P(D | +), a probabilidade a posteriori"
         ],
         "answer": 2,
-        "explain": "P(D | +) restricts the sample space to the positive test results. The positive leaves form the denominator, and the disease-positive leaf is the numerator."
+        "explain": "P(D | +) restringe o espaço amostral aos resultados positivos do teste. As folhas positivas formam o denominador, e a folha doença-positivo é o numerador."
       }
     }
   },
   {
-    "label": "The conditional probability formula",
-    "section": "The conditional probability formula",
+    "label": "A fórmula da probabilidade condicional",
+    "section": "A fórmula da probabilidade condicional",
     "subgoals": [
-      "Identify the joint event",
-      "Divide by the conditioning probability",
-      "Check that the result lies between zero and one"
+      "Identificar o evento conjunto",
+      "Dividir pela probabilidade condicionante",
+      "Verificar que o resultado está entre zero e um"
     ]
   },
   {
-    "label": "Updating a sample space",
-    "section": "Updating a sample space",
+    "label": "Atualizar um espaço amostral",
+    "section": "Atualizar um espaço amostral",
     "subgoals": [
-      "Read a two-way table",
-      "Use the row or column total as the denominator",
-      "Compare P(A | B) with P(B | A)"
+      "Ler uma tabela de dupla entrada",
+      "Usar o total da linha ou da coluna como denominador",
+      "Comparar P(A | B) com P(B | A)"
     ]
   }
 ]

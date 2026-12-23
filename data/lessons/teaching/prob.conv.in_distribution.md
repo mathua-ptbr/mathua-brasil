@@ -1,15 +1,15 @@
-# Convergence in Distribution
+# Convergência em Distribuição
 
-**Convergence in distribution:** a sequence converges to a limit law when the distribution functions converge at every point where the limit function is continuous.
+**Convergência em distribuição:** uma sequência converge para uma lei limite quando as funções de distribuição convergem em todo ponto em que a função limite é contínua.
 
-## Weak convergence of laws
+## Convergência fraca de leis
 
-Convergence in distribution constrains the laws, not the variables. The classical definition asks for pointwise convergence of the distribution functions away from the discontinuity points of the limit, and an equivalent formulation asks that the expectation of every bounded continuous function converge. It is the weakest mode, and it is the one limit theorems usually establish.
+A convergência em distribuição restringe as leis, não as variáveis. A definição clássica exige a convergência pontual das funções de distribuição fora dos pontos de descontinuidade do limite, e uma formulação equivalente exige que a esperança de toda função contínua limitada convirja. É o modo mais fraco, e é o que os teoremas de limite costumam estabelecer.
 
-## What it controls and what it does not
+## O que ela controla e o que ela não controla
 
-Because only the marginal laws are constrained, the joint behaviour of the variables is invisible. A sequence can converge in distribution yet fail to converge in probability when the variables are not tied to a common limit on one probability space. This is why theorem statements say weak convergence and then need a separate argument for stronger modes.
+Como apenas as leis marginais são restringidas, o comportamento conjunto das variáveis é invisível. Uma sequência pode convergir em distribuição e, ainda assim, não convergir em probabilidade quando as variáveis não estão atreladas a um limite comum em um mesmo espaço de probabilidade. É por isso que os enunciados dos teoremas dizem convergência fraca e depois precisam de um argumento separado para os modos mais fortes.
 
-## The central limit theorem as its central example
+## O teorema central do limite como seu exemplo central
 
-The central limit theorem says that standardised sums converge in distribution to the standard normal. Each summand's law is irrelevant beyond its mean and variance, and the limit is stated through the distribution functions. Convergence in distribution is the native mode of the central limit theorem and of most asymptotic statements about laws.
+O teorema central do limite diz que as somas padronizadas convergem em distribuição para a normal padrão. A lei de cada parcela é irrelevante além de sua média e sua variância, e o limite é enunciado por meio das funções de distribuição. A convergência em distribuição é o modo natural do teorema central do limite e da maioria dos enunciados assintóticos sobre leis.

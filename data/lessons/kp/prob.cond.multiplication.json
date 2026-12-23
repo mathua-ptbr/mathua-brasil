@@ -1,49 +1,49 @@
 [
   {
-    "label": "Conditioning step by step",
-    "section": "Conditioning step by step",
+    "label": "Condicionando passo a passo",
+    "section": "Condicionando passo a passo",
     "subgoals": [
-      "Define the conditional probability",
-      "Restrict the sample space to A",
-      "Multiply back to the joint probability"
+      "Definir a probabilidade condicional",
+      "Restringir o espaço amostral a A",
+      "Multiplicar de volta para a probabilidade conjunta"
     ],
     "visual": {
       "type": "prob.area",
-      "title": "The band inside the column",
-      "caption": "The B column has width P(B) and the A band inside it has height P(A|B). Their product is the area of the overlap, which is the multiplication rule drawn rather than asserted.",
+      "title": "A faixa dentro da coluna",
+      "caption": "A coluna B tem largura P(B) e a faixa A dentro dela tem altura P(A|B). O produto delas é a área da interseção, que é a regra da multiplicação desenhada em vez de apenas afirmada.",
       "params": {
         "pB": 0.4,
         "pAgivenB": 0.8,
         "pAgivenBc": 0.3
       },
       "predict": {
-        "question": "P(A ∩ B) equals:",
+        "question": "P(A ∩ B) é igual a:",
         "options": [
           "P(B) · P(A|B)",
           "P(A) · P(B)",
-          "P(A|B) alone"
+          "P(A|B) sozinho"
         ],
         "answer": 0,
-        "explain": "The overlap inside the B column has area P(B) × P(A|B), which is the multiplication rule. Here 0.4 × 0.8 = 0.32."
+        "explain": "A interseção dentro da coluna B tem área P(B) × P(A|B), que é a regra da multiplicação. Aqui 0,4 × 0,8 = 0,32."
       }
     }
   },
   {
-    "label": "Worked: drawing without replacement",
-    "section": "Worked: drawing without replacement",
+    "label": "Resolvido: retirada sem reposição",
+    "section": "Resolvido: retirada sem reposição",
     "subgoals": [
-      "Condition on the first attribute",
-      "Use the conditional chance of the second",
-      "Multiply to the joint probability"
+      "Condicionar ao primeiro atributo",
+      "Usar a chance condicional do segundo",
+      "Multiplicar para a probabilidade conjunta"
     ]
   },
   {
-    "label": "The chain rule",
-    "section": "The chain rule",
+    "label": "A regra da cadeia",
+    "section": "A regra da cadeia",
     "subgoals": [
-      "Factor a triple intersection",
-      "Condition each factor on the earlier events",
-      "Telescope to the joint probability"
+      "Fatorar uma interseção tripla",
+      "Condicionar cada fator aos eventos anteriores",
+      "Telescopar para a probabilidade conjunta"
     ]
   }
 ]

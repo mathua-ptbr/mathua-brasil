@@ -1,21 +1,21 @@
-# Conditional Probability
+# Probabilidade Condicional
 
-**Conditional probability** is the chance of an event after the sample space has been restricted to another event.
+**Probabilidade condicional** é a chance de um evento depois que o espaço amostral foi restringido a outro evento.
 
-## Conditioning on an event
+## Condicionar a um evento
 
-For events $A$ and $B$ with $P(B)>0$, the conditional probability of $A$ given $B$ is
+Para eventos $A$ e $B$ com $P(B)>0$, a probabilidade condicional de $A$ dado $B$ é
 $$P(A \mid B) = \frac{P(A \cap B)}{P(B)}.$$
-The denominator rescales the probability so that the outcomes outside $B$ no longer count. Conditioning is therefore not a new probability rule. It is the ordinary rule applied to the smaller sample space $B$.
+O denominador reescala a probabilidade de modo que os resultados fora de $B$ não contam mais. Condicionar, portanto, não é uma nova regra de probabilidade. É a regra comum aplicada ao espaço amostral menor $B$.
 
-## The conditional probability formula
+## A fórmula da probabilidade condicional
 
-A school has 40 students in the band, and 6 of them also play in the orchestra. If a band member is chosen at random, the chance that the student also plays in the orchestra is
-$$P(\text{orchestra} \mid \text{band}) = \frac{6}{40} \Big/ \frac{40}{40} = \frac{6}{40} = 0.15.$$
-The numerator counts the students in both groups. The denominator counts only the students in the conditioning group, so students outside the band never enter the calculation.
+Uma escola tem 40 alunos na banda, e 6 deles também tocam na orquestra. Se um membro da banda é escolhido ao acaso, a chance de que o aluno também toque na orquestra é
+$$P(\text{orquestra} \mid \text{banda}) = \frac{6}{40} \Big/ \frac{40}{40} = \frac{6}{40} = 0,15.$$
+O numerador conta os alunos nos dois grupos. O denominador conta apenas os alunos do grupo condicionante, então alunos fora da banda nunca entram no cálculo.
 
-## Updating a sample space
+## Atualizar um espaço amostral
 
-A two-way table makes the restricted sample space visible. Put the conditioning event in one row or column, then divide the joint count by that row or column total. If 25 students play a sport, and 10 of those also play an instrument, then
-$$P(\text{instrument} \mid \text{sport}) = \frac{10}{25} = 0.4.$$
-The same table also gives $P(\text{sport} \mid \text{instrument})$ with a different denominator. Reversing the condition reverses which total is used, which is why $P(A \mid B)$ and $P(B \mid A)$ are usually different.
+Uma tabela de dupla entrada torna visível o espaço amostral restrito. Coloque o evento condicionante em uma linha ou coluna, depois divida a contagem conjunta pelo total dessa linha ou coluna. Se 25 alunos praticam um esporte, e 10 desses também tocam um instrumento, então
+$$P(\text{instrumento} \mid \text{esporte}) = \frac{10}{25} = 0,4.$$
+A mesma tabela também fornece $P(\text{esporte} \mid \text{instrumento})$ com um denominador diferente. Inverter a condição inverte qual total é usado, e é por isso que $P(A \mid B)$ e $P(B \mid A)$ geralmente são diferentes.

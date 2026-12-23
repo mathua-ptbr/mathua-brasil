@@ -1,29 +1,29 @@
 [
   {
-    "label": "Probability as area",
-    "section": "Probability as area",
+    "label": "Probabilidade como área",
+    "section": "Probabilidade como área",
     "subgoals": [
-      "Read probability as an integral",
-      "Notice a density may exceed one",
-      "Keep the units straight"
+      "Ler probabilidade como uma integral",
+      "Observar que uma densidade pode exceder um",
+      "Manter as unidades coerentes"
     ]
   },
   {
-    "label": "Worked: integrating a density",
-    "section": "Worked: integrating a density",
+    "label": "Resolvido: integrando uma densidade",
+    "section": "Resolvido: integrando uma densidade",
     "subgoals": [
-      "Integrate the density to a",
-      "Evaluate at a named point",
-      "Check the total integral is one"
+      "Integrar a densidade até a",
+      "Calcular o valor em um ponto nomeado",
+      "Verificar que a integral total é um"
     ]
   },
   {
-    "label": "Points have probability zero",
-    "section": "Points have probability zero",
+    "label": "Pontos têm probabilidade zero",
+    "section": "Pontos têm probabilidade zero",
     "subgoals": [
-      "Integrate over a single point",
-      "Conclude every point has probability zero",
-      "See a density can be changed at points"
+      "Integrar sobre um único ponto",
+      "Concluir que todo ponto tem probabilidade zero",
+      "Perceber que uma densidade pode ser alterada em pontos"
     ]
   }
 ]

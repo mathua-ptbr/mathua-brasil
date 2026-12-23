@@ -1,15 +1,15 @@
-# The Continuity Theorem
+# O Teorema da Continuidade
 
-**Continuity theorem:** a sequence of distributions converges weakly if and only if its characteristic functions converge pointwise to a function that is continuous at zero.
+**Teorema da continuidade:** uma sequência de distribuições converge fracamente se, e somente se, suas funções características convergem ponto a ponto para uma função que é contínua em zero.
 
-## Transforms identify laws
+## As transformadas identificam as leis
 
-The theorem says that weak convergence of distributions is equivalent to pointwise convergence of their transforms, provided the limit is continuous at the origin. Because a characteristic function determines its distribution uniquely, recognising the limit transform identifies the limit law. This is the bridge between the analytic computation and the probabilistic conclusion.
+O teorema afirma que a convergência fraca de distribuições é equivalente à convergência ponto a ponto de suas transformadas, desde que o limite seja contínuo na origem. Como uma função característica determina sua distribuição de forma única, reconhecer a transformada limite identifica a lei limite. Esta é a ponte entre o cálculo analítico e a conclusão probabilística.
 
-## The role of continuity at zero
+## O papel da continuidade em zero
 
-Continuity of the limit at the origin is the technical condition that prevents probability from escaping to infinity along the sequence. Without it the transforms could converge to a function that is not a characteristic function, and no limiting distribution need exist. The condition is exactly what tightness reduces to in the transform language.
+A continuidade do limite na origem é a condição técnica que impede a probabilidade de escapar para o infinito ao longo da sequência. Sem ela, as transformadas poderiam convergir para uma função que não é uma função característica, e nenhuma distribuição limite precisaria existir. A condição é exatamente aquilo em que a tensão (tightness) se reduz na linguagem das transformadas.
 
-## The central limit theorem
+## O teorema central do limite
 
-The main use of the theorem is to prove the central limit theorem, by showing that the transforms of the standardised sums converge to the normal transform. Once the limit transform is recognised, the theorem turns that analytic convergence into weak convergence of the distributions. The continuity theorem is the machinery that closes the argument.
+O principal uso do teorema é provar o teorema central do limite, mostrando que as transformadas das somas padronizadas convergem para a transformada normal. Uma vez reconhecida a transformada limite, o teorema converte essa convergência analítica em convergência fraca das distribuições. O teorema da continuidade é o maquinário que fecha o argumento.

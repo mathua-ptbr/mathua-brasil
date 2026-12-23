@@ -1,29 +1,29 @@
 [
   {
-    "label": "The factorisation",
-    "section": "The factorisation",
+    "label": "A fatoração",
+    "section": "A fatoração",
     "subgoals": [
-      "State the product rule at every pair",
-      "Translate it into events",
-      "Recover the joint from the margins"
+      "Enunciar a regra do produto em cada par",
+      "Traduzi-la em eventos",
+      "Recuperar a conjunta a partir das marginais"
     ]
   },
   {
-    "label": "Worked: expectations factor",
-    "section": "Worked: expectations factor",
+    "label": "Resolvido: as esperanças se fatoram",
+    "section": "Resolvido: as esperanças se fatoram",
     "subgoals": [
-      "Factor the double expectation",
-      "Compute the product of the two means",
-      "Read off the covariance"
+      "Fatorar a esperança dupla",
+      "Calcular o produto das duas médias",
+      "Ler a covariância"
     ]
   },
   {
-    "label": "Stronger than uncorrelatedness",
-    "section": "Stronger than uncorrelatedness",
+    "label": "Mais forte que a não correlação",
+    "section": "Mais forte que a ausência de correlação",
     "subgoals": [
-      "Construct a nonlinear dependence",
-      "Show its covariance vanishes",
-      "Conclude that uncorrelated is weaker than independent"
+      "Construir uma dependência não linear",
+      "Mostrar que sua covariância se anula",
+      "Concluir que não correlacionadas é mais fraco que independentes"
     ]
   }
 ]

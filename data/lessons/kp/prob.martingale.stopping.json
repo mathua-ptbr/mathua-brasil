@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stopping times",
-    "section": "Stopping times",
+    "label": "Tempos de parada",
+    "section": "Tempos de parada",
     "subgoals": [
-      "Explain stopping times",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar os tempos de parada",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "The gambler's ruin calculation",
-    "section": "The gambler's ruin calculation",
+    "label": "O cálculo da ruína do jogador",
+    "section": "O cálculo da ruína do jogador",
     "subgoals": [
-      "Explain the gambler's ruin calculation",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar o cálculo da ruína do jogador",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "When the identity fails",
-    "section": "When the identity fails",
+    "label": "Quando a identidade falha",
+    "section": "Quando a identidade falha",
     "subgoals": [
-      "Explain when the identity fails",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar quando a identidade falha",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   }
 ]

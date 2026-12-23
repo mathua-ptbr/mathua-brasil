@@ -1,21 +1,21 @@
-# Balls into bins
+# Bolas em caixas
 
-Balls into bins asks how full the fullest bin becomes when balls are thrown independently and uniformly.
+Bolas em caixas pergunta quão cheia fica a caixa mais cheia quando as bolas são lançadas de forma independente e uniforme.
 
-## Maximum load
+## Carga máxima
 
-With \(n\) balls and \(n\) bins the maximum load is about \(\log n/\log\log n\) with high probability.
+Com \(n\) bolas e \(n\) caixas, a carga máxima é cerca de \(\log n/\log\log n\) com alta probabilidade.
 
-## Two choices
+## Duas escolhas
 
-Giving each ball two random choices and placing it in the lighter bin reduces the maximum load to about \(\log\log n\).
+Dar a cada bola duas escolhas aleatórias e colocá-la na caixa menos cheia reduz a carga máxima para cerca de \(\log\log n\).
 
-## Concentration
+## Concentração
 
-The maximum load concentrates because each bin's load is a sum of independent indicators.
+A carga máxima se concentra porque a carga de cada caixa é uma soma de indicadores independentes.
 
-To check your understanding, throw n balls, sample two bins and write a bin load.
+Para verificar seu entendimento, lance n bolas, sorteie duas caixas e escreva a carga de uma caixa.
 
-Random placement leaves a logarithmically full bin, and two choices almost flatten it.
+O posicionamento aleatório deixa uma caixa logaritmicamente cheia, e duas escolhas quase a nivelam.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

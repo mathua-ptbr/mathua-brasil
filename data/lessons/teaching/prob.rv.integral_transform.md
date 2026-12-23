@@ -1,30 +1,29 @@
-# The Probability Integral Transform
+# A Transformação Integral de Probabilidade
 
-This lesson develops the definition, the main calculation and the interpretation of the idea.
+Esta aula desenvolve a definição, o cálculo principal e a interpretação da ideia.
 
-## Uniform from any continuous CDF
+## Uniforme a partir de qualquer FDA contínua
 
-If $X$ has a continuous distribution function $F$, then
+Se $X$ tem função de distribuição $F$ contínua, então
 
 $$U=F(X)$$
 
-has a uniform distribution on the interval from zero to one. This is the probability integral transform. The reason is that $F$ maps the support of $X$ onto the unit interval and preserves cumulative probability.
+tem distribuição uniforme no intervalo de zero a um. Esta é a transformação integral de probabilidade. A razão é que $F$ leva o suporte de $X$ no intervalo unitário e preserva a probabilidade acumulada.
 
-The result fails at atoms. A discrete variable has jumps in $F$, and the transformed variable is not continuous, so the uniform conclusion needs the continuous case.
+O resultado falha em átomos. Uma variável discreta tem saltos em $F$, e a variável transformada não é contínua, então a conclusão de uniformidade precisa do caso contínuo.
 
-## Simulating from a distribution
+## Simulando a partir de uma distribuição
 
-The transform runs in reverse for simulation. Draw $U$ uniform on the unit interval and set
+A transformação funciona ao contrário para simulação. Sorteie $U$ uniforme no intervalo unitário e defina
 
 $$X=F^{-1}(U).$$
 
-Then $X$ has distribution $F$. For an exponential variable with rate $\lambda$, the quantile function is $x=-\ln(1-u)/\lambda$, so a uniform draw becomes an exponential draw after a logarithm.
+Então $X$ tem distribuição $F$. Para uma variável exponencial com taxa $\lambda$, a função quantil é $x=-\ln(1-u)/\lambda$, então um sorteio uniforme se torna um sorteio exponencial após um logaritmo.
 
-The inverse need not have a closed form. Numerical inversion, rejection sampling or specialised algorithms are used when it does not.
+A inversa não precisa ter forma fechada. Inversão numérica, amostragem por rejeição ou algoritmos especializados são usados quando ela não tem.
 
-## Checking a model
+## Verificando um modelo
 
-The transform is also a diagnostic. If a fitted distribution is correct, the transformed observations should look uniform. A histogram or a uniform quantile plot that departs from flatness points to a mismatch in the tails or the centre.
+A transformação também é um diagnóstico. Se uma distribuição ajustada está correta, as observações transformadas devem parecer uniformes. Um histograma ou um gráfico de quantis uniformes que se afasta da planura aponta para uma incompatibilidade nas caudas ou no centro.
 
-The check is not a proof, especially with a small sample, but it is a fast way to see whether a fitted model is plausible before a formal test is chosen.
-
+A verificação não é uma prova, especialmente com uma amostra pequena, mas é uma maneira rápida de ver se um modelo ajustado é plausível antes de se escolher um teste formal.

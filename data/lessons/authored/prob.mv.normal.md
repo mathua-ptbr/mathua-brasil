@@ -1,21 +1,21 @@
-# The multivariate normal
+# A normal multivariada
 
-The multivariate normal is determined by a mean vector and a positive semidefinite covariance matrix. Every linear combination of its coordinates is normal.
+A normal multivariada é determinada por um vetor de médias e uma matriz de covariância semidefinida positiva. Toda combinação linear de suas coordenadas é normal.
 
-## Density
+## Densidade
 
-When the covariance is invertible, the density is proportional to the exponential of minus half the squared Mahalanobis distance.
+Quando a covariância é invertível, a densidade é proporcional à exponencial de menos a metade da distância de Mahalanobis ao quadrado.
 
-## Linear maps
+## Transformações lineares
 
-An affine map sends a multivariate normal to another multivariate normal with transformed mean and covariance.
+Uma transformação afim leva uma normal multivariada a outra normal multivariada com média e covariância transformadas.
 
-## Independence
+## Independência
 
-Jointly normal coordinates are independent exactly when their covariance is zero, a property that fails for general distributions.
+Coordenadas conjuntamente normais são independentes exatamente quando sua covariância é zero, uma propriedade que falha para distribuições gerais.
 
-To check your understanding, invert the covariance, transform the mean and check the covariance.
+Para verificar seu entendimento, inverta a covariância, transforme a média e confira a covariância.
 
-The multivariate normal is closed under affine maps and conditioning.
+A normal multivariada é fechada sob transformações afins e condicionamento.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

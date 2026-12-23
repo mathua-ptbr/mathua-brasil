@@ -1,29 +1,29 @@
 [
   {
-    "label": "The product rule",
-    "section": "The product rule",
+    "label": "A regra do produto",
+    "section": "A regra do produto",
     "subgoals": [
-      "Write the exponential of the sum as a product",
-      "Factor the expectation by independence",
-      "Read the product of transforms"
+      "Escrever a exponencial da soma como um produto",
+      "Fatorar a esperança usando a independência",
+      "Ler o produto das transformadas"
     ]
   },
   {
-    "label": "Convolution becomes multiplication",
-    "section": "Convolution becomes multiplication",
+    "label": "A convolução vira multiplicação",
+    "section": "A convolução se torna multiplicação",
     "subgoals": [
-      "Recognise the sum law as a convolution",
-      "Transform it into a product",
-      "Work with the transforms instead"
+      "Reconhecer a lei da soma como uma convolução",
+      "Transformá-la em um produto",
+      "Trabalhar com as transformadas em vez disso"
     ]
   },
   {
-    "label": "Without independence",
-    "section": "Without independence",
+    "label": "Sem independência",
+    "section": "Sem independência",
     "subgoals": [
-      "Use the joint transform for dependent variables",
-      "Evaluate it on the diagonal",
-      "See factorisation as equivalent to independence"
+      "Usar a transformada conjunta para variáveis dependentes",
+      "Calculá-la na diagonal",
+      "Ver a fatoração como equivalente à independência"
     ]
   }
 ]

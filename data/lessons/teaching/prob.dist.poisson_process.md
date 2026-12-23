@@ -1,15 +1,15 @@
-# The Poisson Process
+# O Processo de Poisson
 
-**Poisson process:** arrivals occur so that the number in an interval of length $t$ is Poisson with mean $\lambda t$, and the counts in disjoint intervals are independent.
+**Processo de Poisson:** as chegadas ocorrem de modo que o número em um intervalo de comprimento $t$ é Poisson com média $\lambda t$, e as contagens em intervalos disjuntos são independentes.
 
-## Arrivals as a Poisson count
+## Chegadas como uma contagem de Poisson
 
-The count of arrivals in an interval of length $t$ has a Poisson distribution whose mean is the rate times the length. Its probability of exactly $k$ arrivals is $e^{-m} m^k / k!$ with $m = \lambda t$. The single parameter $m$ carries both the rate and the length of the window, which is why only the product matters.
+A contagem de chegadas em um intervalo de comprimento $t$ tem distribuição de Poisson cuja média é a taxa vezes o comprimento. Sua probabilidade de exatamente $k$ chegadas é $e^{-m} m^k / k!$ com $m = \lambda t$. O único parâmetro $m$ carrega tanto a taxa quanto o comprimento da janela, e é por isso que apenas o produto importa.
 
-## Worked: a rate over an interval
+## Resolvido: uma taxa ao longo de um intervalo
 
-If the mean number of arrivals in the interval is two, the chance of exactly one arrival is $e^{-2} \cdot 2 = 0.270671$ to six places. The chance of no arrival at all is $e^{-2} = 0.135335$. Computing the whole distribution from the single mean is the routine part of a Poisson model.
+Se o número médio de chegadas no intervalo é dois, a chance de exatamente uma chegada é $e^{-2} \cdot 2 = 0,270671$ com seis casas decimais. A chance de nenhuma chegada é $e^{-2} = 0,135335$. Calcular toda a distribuição a partir da única média é a parte rotineira de um modelo de Poisson.
 
-## Waiting times are exponential
+## Os tempos de espera são exponenciais
 
-The time from one arrival to the next is exponential with rate $\lambda$, and the interarrival times are independent. The exponential has no memory, so the expected wait does not depend on how long the current gap has already lasted. This is the continuous counterpart of the geometric waiting time in a sequence of trials, and it links the process to the memoryless property.
+O tempo de uma chegada até a próxima é exponencial com taxa $\lambda$, e os tempos entre chegadas são independentes. A exponencial não tem memória, então a espera esperada não depende de quanto tempo o intervalo atual já durou. Este é o análogo contínuo do tempo de espera geométrico em uma sequência de tentativas, e liga o processo à propriedade sem memória.

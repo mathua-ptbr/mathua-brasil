@@ -1,15 +1,15 @@
-# Markov's Inequality
+# Desigualdade de Markov
 
-**Markov's inequality:** If $X$ is nonnegative, then $P(X \ge a) \le E[X]/a$ for every positive $a$.
+**Desigualdade de Markov:** Se $X$ é não negativa, então $P(X \ge a) \le E[X]/a$ para todo $a$ positivo.
 
-## A bound from the mean
+## Uma cota a partir da média
 
-On the event that $X$ is at least $a$, the variable itself is at least $a$, so its contribution to the expectation is at least $a$ times the probability of that event. Since the rest of the expectation is nonnegative, the whole expectation is at least that contribution. Dividing by $a$ gives the bound. Only nonnegativity and a finite mean are needed.
+No evento em que $X$ é pelo menos $a$, a própria variável é pelo menos $a$, então sua contribuição para a esperança é pelo menos $a$ vezes a probabilidade desse evento. Como o restante da esperança é não negativo, a esperança total é pelo menos essa contribuição. Dividindo por $a$, obtém-se a cota. Apenas a não negatividade e uma média finita são necessárias.
 
-## Worked: an application
+## Resolvido: uma aplicação
 
-A nonnegative variable has mean ten. Markov's inequality bounds $P(X \ge 25)$ by $10/25 = 0.4$. The bound is valid for every distribution with that mean, which makes it a useful first estimate when the shape is unknown. It is the ancestor of the second-moment bounds such as Chebyshev's inequality.
+Uma variável não negativa tem média dez. A desigualdade de Markov limita $P(X \ge 25)$ por $10/25 = 0,4$. A cota é válida para toda distribuição com essa média, o que a torna uma estimativa inicial útil quando a forma é desconhecida. Ela é a ancestral das cotas de segundo momento, como a desigualdade de Chebyshev.
 
-## Why it is loose
+## Por que ela é frouxa
 
-Markov's inequality ignores everything except the mean, so it cannot be sharp for all distributions at once. For a variable that is often zero and occasionally large, the bound can be close to the truth; for a variable concentrated near its mean it is far too generous. Its value is not accuracy but universality, and it is the first step of many stronger inequalities.
+A desigualdade de Markov ignora tudo, exceto a média, então não pode ser exata para todas as distribuições ao mesmo tempo. Para uma variável que é frequentemente zero e ocasionalmente grande, a cota pode ficar próxima da verdade; para uma variável concentrada perto de sua média, ela é generosa demais. Seu valor não está na precisão, mas na universalidade, e ela é o primeiro passo de muitas desigualdades mais fortes.

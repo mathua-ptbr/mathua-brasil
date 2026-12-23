@@ -1,21 +1,21 @@
-# Martingale representation
+# Representação de martingais
 
-Every square-integrable martingale adapted to a Brownian filtration is a stochastic integral against that Brownian motion.
+Toda martingal de quadrado integrável adaptada a uma filtração browniana é uma integral estocástica em relação a esse movimento browniano.
 
-## Statement
+## Enunciado
 
-For such a martingale \(M_t\), there is an adapted \(H\) with \(M_t=M_0+\int_0^t H_s dB_s\).
+Para tal martingal \(M_t\), existe um \(H\) adaptado com \(M_t=M_0+\int_0^t H_s dB_s\).
 
-## Consequence
+## Consequência
 
-The Brownian motion is the only source of randomness, so hedging strategies can replicate any square-integrable claim.
+O movimento browniano é a única fonte de aleatoriedade, de modo que estratégias de hedge podem replicar qualquer payoff de quadrado integrável.
 
-## Uniqueness
+## Unicidade
 
-The integrand is unique up to equality almost everywhere in time and probability.
+O integrando é único a menos de igualdade quase certamente em tempo e probabilidade.
 
-To check your understanding, start from the initial value, replicate a claim and compare two integrands.
+Para verificar sua compreensão, comece pelo valor inicial, replique um payoff e compare dois integrandos.
 
-Brownian filtrations have a single generator.
+As filtrações brownianas têm um único gerador.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

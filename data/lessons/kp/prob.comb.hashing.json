@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expected collisions",
-    "section": "Expected collisions",
+    "label": "Colisões esperadas",
+    "section": "Colisões esperadas",
     "subgoals": [
-      "Count the key pairs",
-      "Divide by the buckets",
-      "Read the expectation"
+      "Contar os pares de chaves",
+      "Dividir pelo número de baldes",
+      "Ler o valor esperado"
     ]
   },
   {
-    "label": "Load factor",
-    "section": "Load factor",
+    "label": "Fator de carga",
+    "section": "Fator de carga",
     "subgoals": [
-      "Divide keys by buckets",
-      "Relate to bucket length",
-      "Predict the lookup cost"
+      "Dividir as chaves pelos baldes",
+      "Relacionar ao comprimento do balde",
+      "Prever o custo da busca"
     ]
   },
   {
-    "label": "Universal hashing",
-    "section": "Universal hashing",
+    "label": "Hashing universal",
+    "section": "Hashing universal",
     "subgoals": [
-      "Bound a pair collision",
-      "Sum over pairs",
-      "Bound the total"
+      "Limitar a colisão de um par",
+      "Somar sobre os pares",
+      "Limitar o total"
     ]
   }
 ]

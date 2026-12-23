@@ -1,29 +1,29 @@
 [
   {
-    "label": "Accumulating probability",
-    "section": "Accumulating probability",
+    "label": "Acumulando probabilidade",
+    "section": "Acumulando probabilidade",
     "subgoals": [
-      "Grow the events as x increases",
-      "Attach the probability to each threshold",
-      "Check the two endpoint limits"
+      "Ampliar os eventos conforme x aumenta",
+      "Associar a probabilidade a cada limiar",
+      "Verificar os dois limites nos extremos"
     ]
   },
   {
-    "label": "Worked: an interval",
-    "section": "Worked: an interval",
+    "label": "Resolvido: um intervalo",
+    "section": "Resolvido: um intervalo",
     "subgoals": [
-      "Subtract the two accumulated probabilities",
-      "Read a jump as the probability of a point",
-      "Note that a continuous variable has no jumps"
+      "Subtrair as duas probabilidades acumuladas",
+      "Interpretar um salto como a probabilidade de um ponto",
+      "Observar que uma variável contínua não tem saltos"
     ]
   },
   {
-    "label": "Jumps and densities",
-    "section": "Jumps and densities",
+    "label": "Saltos e densidades",
+    "section": "Saltos e densidades",
     "subgoals": [
-      "Recognise a step function as discrete",
-      "Recognise an integral as continuous",
-      "Read a mixed distribution"
+      "Reconhecer uma função escada como discreta",
+      "Reconhecer uma integral como contínua",
+      "Interpretar uma distribuição mista"
     ]
   }
 ]

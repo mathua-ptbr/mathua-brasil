@@ -1,21 +1,21 @@
-# Bias of an estimator
+# Viés de um estimador
 
-The bias of an estimator is the difference between its expected value and the true parameter. An unbiased estimator is correct on average.
+O viés de um estimador é a diferença entre seu valor esperado e o parâmetro verdadeiro. Um estimador não viesado é correto em média.
 
-## Definition
+## Definição
 
-Bias is \(E[\hat\theta]-\theta\). It can be positive, negative or zero.
+O viés é \(E[\hat\theta]-\theta\). Ele pode ser positivo, negativo ou nulo.
 
-## Sample variance
+## Variância amostral
 
-Dividing by \(n-1\) instead of \(n\) removes the bias caused by using the sample mean.
+Dividir por \(n-1\) em vez de \(n\) remove o viés causado pelo uso da média amostral.
 
-## Trade-off
+## Compromisso
 
-A small bias can be worth a large reduction in variance, which is why biased estimators are sometimes preferred.
+Um viés pequeno pode valer uma grande redução na variância, e é por isso que estimadores viesados às vezes são preferidos.
 
-To check your understanding, take the expectation, compute the plug-in variance and compare bias.
+Para verificar sua compreensão, calcule a esperança, obtenha a variância pela fórmula direta e compare o viés.
 
-Bias measures average error, not error on one sample.
+O viés mede o erro médio, não o erro em uma única amostra.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

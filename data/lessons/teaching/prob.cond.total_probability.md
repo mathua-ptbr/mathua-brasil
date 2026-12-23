@@ -1,15 +1,15 @@
-# The Law of Total Probability
+# A Lei da Probabilidade Total
 
-**Law of total probability:** If the events $B_1, \dots, B_n$ partition the sample space, then $P(A) = \sum P(A \mid B_i) P(B_i)$.
+**Lei da probabilidade total:** Se os eventos $B_1, \dots, B_n$ particionam o espaço amostral, então $P(A) = \sum P(A \mid B_i) P(B_i)$.
 
-## Partitioning the sample space
+## Particionando o espaço amostral
 
-A partition is a family of disjoint events whose union is the whole space, so every outcome lies in exactly one part. The event $A$ is then the disjoint union of its pieces $A \cap B_i$, and countable additivity makes the pieces add. Writing each piece as $P(A \mid B_i)P(B_i)$ turns that sum into a weighted average of the conditional probabilities, with the prior probabilities as the weights.
+Uma partição é uma família de eventos disjuntos cuja união é todo o espaço, de modo que cada resultado pertence a exatamente uma parte. O evento $A$ é, então, a união disjunta de suas partes $A \cap B_i$, e a aditividade enumerável faz com que as partes se somem. Escrever cada parte como $P(A \mid B_i)P(B_i)$ transforma essa soma em uma média ponderada das probabilidades condicionais, com as probabilidades a priori como pesos.
 
-## Worked: two boxes
+## Resolvido: duas caixas
 
-Two boxes are equally likely. Box one yields the event with probability three quarters and box two with probability one quarter. The two priors are one half each, so the total probability is $(1/2)(3/4) + (1/2)(1/4) = 0.5$. The answer is exactly between the two conditional chances because the boxes are equally likely, and unequal priors would pull it toward the more likely box.
+Duas caixas são igualmente prováveis. A caixa um produz o evento com probabilidade três quartos e a caixa dois com probabilidade um quarto. As duas probabilidades a priori são um meio cada, então a probabilidade total é $(1/2)(3/4) + (1/2)(1/4) = 0,5$. A resposta fica exatamente entre as duas chances condicionais porque as caixas são igualmente prováveis, e probabilidades a priori desiguais a puxariam em direção à caixa mais provável.
 
-## The denominator of Bayes
+## O denominador de Bayes
 
-The quantity $\sum P(E \mid H_i)P(H_i)$ is the denominator of Bayes' theorem, so the law of total probability is what makes the posterior over a partition sum to one. Computing the unconditional probability of the evidence first, then dividing each weighted likelihood by it, is the standard two-step route from priors to posteriors.
+A quantidade $\sum P(E \mid H_i)P(H_i)$ é o denominador do teorema de Bayes, então a lei da probabilidade total é o que faz a posteriori sobre uma partição somar um. Calcular primeiro a probabilidade incondicional da evidência e, em seguida, dividir cada verossimilhança ponderada por ela é o caminho padrão em duas etapas das probabilidades a priori às posteriores.

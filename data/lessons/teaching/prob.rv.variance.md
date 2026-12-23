@@ -1,15 +1,15 @@
-# Variance by the Second Moment
+# Variância pelo Segundo Momento
 
-**Variance:** $\operatorname{Var}(X) = E[(X - \mu)^2] = E[X^2] - \mu^2$, where $\mu = E[X]$.
+**Variância:** $\operatorname{Var}(X) = E[(X - \mu)^2] = E[X^2] - \mu^2$, em que $\mu = E[X]$.
 
-## Spread about the mean
+## Dispersão em torno da média
 
-Variance averages the squared distance from the mean, so it measures spread rather than location. Expanding the square and using linearity gives the computational form $E[X^2] - \mu^2$, which needs only the first two moments and avoids subtracting from every value. Squaring makes large deviations count disproportionately and keeps the two sides from cancelling.
+A variância calcula a média das distâncias ao quadrado em relação à média, de modo que mede a dispersão, e não a posição. Expandir o quadrado e usar a linearidade fornece a forma de cálculo $E[X^2] - \mu^2$, que precisa apenas dos dois primeiros momentos e evita subtrair de cada valor. Elevar ao quadrado faz com que grandes desvios contem de forma desproporcional e impede que os dois lados se cancelem.
 
-## Worked: a three-point pmf
+## Exemplo resolvido: uma função de probabilidade com três pontos
 
-A variable takes zero, one and two with probabilities one quarter, one half and one quarter. The mean is one, and the second moment is $0 + 0.5 + 1 = 1.5$, so the variance is $1.5 - 1 = 0.5$. The same numbers from the definition give $0.25(1)^2 + 0.5(0)^2 + 0.25(1)^2 = 0.5$, which checks the two forms agree.
+Uma variável assume zero, um e dois com probabilidades de um quarto, um meio e um quarto. A média é um, e o segundo momento é $0 + 0,5 + 1 = 1,5$, logo a variância é $1,5 - 1 = 0,5$. Os mesmos números a partir da definição dão $0,25(1)^2 + 0,5(0)^2 + 0,25(1)^2 = 0,5$, o que confirma que as duas formas coincidem.
 
-## Scaling and units
+## Escala e unidades
 
-Variance is in squared units of the variable, so its square root, the standard deviation, is the quantity to compare with the values themselves. Shifting a variable does not change its variance, while scaling it by a constant multiplies the variance by the square of that constant. Those two rules are the whole effect of a linear transformation on spread.
+A variância está em unidades ao quadrado da variável, então sua raiz quadrada, o desvio padrão, é a grandeza a ser comparada com os próprios valores. Deslocar uma variável não altera sua variância, enquanto multiplicá-la por uma constante multiplica a variância pelo quadrado dessa constante. Essas duas regras resumem todo o efeito de uma transformação linear sobre a dispersão.

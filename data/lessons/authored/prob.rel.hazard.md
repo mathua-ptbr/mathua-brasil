@@ -1,21 +1,21 @@
-# The hazard rate
+# A taxa de falha
 
-The hazard rate is the instantaneous failure rate conditional on survival to the current time. It describes ageing directly.
+A taxa de falha é a taxa instantânea de falha condicionada à sobrevivência até o instante atual. Ela descreve diretamente o envelhecimento.
 
-## Definition
+## Definição
 
-The hazard is the density divided by the survival function, \(h(t)=f(t)/S(t)\).
+A taxa de falha é a densidade dividida pela função de sobrevivência, \(h(t)=f(t)/S(t)\).
 
-## From survival
+## A partir da sobrevivência
 
-The survival function is the exponential of the negative cumulative hazard, so the hazard determines the lifetime law.
+A função de sobrevivência é a exponencial do negativo da taxa de falha acumulada, de modo que a taxa de falha determina a lei de duração da vida.
 
-## Shapes
+## Formas
 
-A decreasing hazard describes infant mortality, a constant hazard describes memorylessness and an increasing hazard describes wear-out.
+Uma taxa de falha decrescente descreve a mortalidade infantil, uma taxa de falha constante descreve a ausência de memória e uma taxa de falha crescente descreve o desgaste.
 
-To check your understanding, take the density, integrate the hazard and name a decreasing case.
+Para verificar sua compreensão, tome a densidade, integre a taxa de falha e nomeie um caso decrescente.
 
-The hazard rate is failure risk per unit time among survivors.
+A taxa de falha é o risco de falha por unidade de tempo entre os sobreviventes.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

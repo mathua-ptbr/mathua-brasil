@@ -1,26 +1,25 @@
-# Optional Stopping
+# Parada Opcional
 
-This lesson develops the definition, the main calculation and the interpretation of the idea.
+Esta lição desenvolve a definição, o cálculo principal e a interpretação da ideia.
 
-## Stopping times
+## Tempos de parada
 
-A stopping time is a random time whose value can be determined from the information available up to that time. The first moment a random walk reaches a level is a stopping time, because at each step you know whether the level has been reached. A time chosen by looking into the future is not.
+Um tempo de parada é um tempo aleatório cujo valor pode ser determinado a partir das informações disponíveis até aquele momento. O primeiro instante em que uma caminhada aleatória atinge um nível é um tempo de parada, porque a cada passo você sabe se o nível foi atingido. Um tempo escolhido olhando para o futuro não é.
 
-Optional stopping asks when the identity $E[X_T]=E[X_0]$ holds for a martingale $X$ and a stopping time $T$. The answer is not automatic: the stopped process must be well behaved, and the usual sufficient conditions bound the stopped variables or the stopping time.
+A parada opcional pergunta quando a identidade $E[X_T]=E[X_0]$ vale para um martingal $X$ e um tempo de parada $T$. A resposta não é automática: o processo parado deve ter bom comportamento, e as condições suficientes usuais limitam as variáveis paradas ou o tempo de parada.
 
-## The gambler's ruin calculation
+## O cálculo da ruína do jogador
 
-A symmetric random walk on the integers starts at $k$ and stops when it reaches zero or $N$. The probability of reaching $N$ before zero is
+Uma caminhada aleatória simétrica sobre os inteiros começa em $k$ e para quando atinge zero ou $N$. A probabilidade de atingir $N$ antes de zero é
 
 $$P=\frac{k}{N}.$$
 
-The expected number of steps until absorption is $k(N-k)$. Both results follow from martingales: the position is a martingale, and the squared position minus the step count is also a martingale.
+O número esperado de passos até a absorção é $k(N-k)$. Ambos os resultados decorrem de martingais: a posição é um martingal, e o quadrado da posição menos a contagem de passos também é um martingal.
 
-These formulas are a useful check on a simulation. They also show why a fair game cannot turn a profit in expectation when the stopping rule is honest.
+Essas fórmulas são uma verificação útil de uma simulação. Elas também mostram por que um jogo justo não pode gerar lucro em expectativa quando a regra de parada é honesta.
 
-## When the identity fails
+## Quando a identidade falha
 
-Optional stopping can fail when the stopping time is unbounded or the stopped variable is not integrable. A martingale that doubles its stake after every loss can be stopped at the first win with a guaranteed profit, but the expected stake at the stopping time is infinite, so the hypotheses do not hold.
+A parada opcional pode falhar quando o tempo de parada é ilimitado ou a variável parada não é integrável. Um martingal que dobra a aposta após cada perda pode ser parado na primeira vitória com lucro garantido, mas a aposta esperada no tempo de parada é infinita, então as hipóteses não se verificam.
 
-The practical lesson is to verify the conditions rather than apply the identity mechanically. Bounded stopping times and bounded increments are the simplest safe cases.
-
+A lição prática é verificar as condições em vez de aplicar a identidade mecanicamente. Tempos de parada limitados e incrementos limitados são os casos seguros mais simples.

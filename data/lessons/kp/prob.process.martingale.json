@@ -1,29 +1,29 @@
 [
   {
-    "label": "The conditional-mean property",
-    "section": "The conditional-mean property",
+    "label": "A propriedade da média condicional",
+    "section": "A propriedade da média condicional",
     "subgoals": [
-      "Condition on the past",
-      "Set the conditional mean equal to the present",
-      "Read off the constant mean"
+      "Condicionar ao passado",
+      "Igualar a média condicional ao presente",
+      "Identificar a média constante"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Check the symmetric walk",
-      "Test the square against the definition",
-      "Subtract the compensating drift"
+      "Verificar a caminhada simétrica",
+      "Testar o quadrado contra a definição",
+      "Subtrair a deriva compensatória"
     ]
   },
   {
-    "label": "Optional stopping",
-    "section": "Optional stopping",
+    "label": "Parada opcional",
+    "section": "Parada opcional",
     "subgoals": [
-      "State the optional stopping conclusion",
-      "List the boundedness conditions",
-      "Show a stopping rule that fails without them"
+      "Enunciar a conclusão da parada opcional",
+      "Listar as condições de limitação",
+      "Mostrar uma regra de parada que falha sem elas"
     ]
   }
 ]

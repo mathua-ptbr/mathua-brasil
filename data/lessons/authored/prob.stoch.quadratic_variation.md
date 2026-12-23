@@ -1,21 +1,21 @@
-# Quadratic variation
+# Variação quadrática
 
-The quadratic variation of a process accumulates squared increments. Brownian motion has finite quadratic variation even though its paths have infinite total variation.
+A variação quadrática de um processo acumula os incrementos ao quadrado. O movimento browniano tem variação quadrática finita, embora suas trajetórias tenham variação total infinita.
 
-## Definition
+## Definição
 
-For a partition with mesh tending to zero, the sum of squared increments converges in probability to the quadratic variation. For Brownian motion on \([0,t]\), that limit is \(t\).
+Para uma partição cuja malha tende a zero, a soma dos incrementos ao quadrado converge em probabilidade para a variação quadrática. Para o movimento browniano em \([0,t]\), esse limite é \(t\).
 
-## Why it matters
+## Por que isso importa
 
-Ordinary calculus assumes squared increments vanish faster than the first power. Brownian paths violate that, so a second-order term survives in the Ito expansion.
+O cálculo comum supõe que os incrementos ao quadrado desaparecem mais rápido que a primeira potência. As trajetórias brownianas violam isso, de modo que um termo de segunda ordem sobrevive na expansão de Itô.
 
-## Computing it
+## Como calculá-la
 
-For \(B_t\), the variation over \(n\) equal subintervals is a sum of \(n\) squared Gaussian increments whose expectation is the interval length.
+Para \(B_t\), a variação ao longo de \(n\) subintervalos iguais é uma soma de \(n\) incrementos gaussianos ao quadrado cuja esperança é o comprimento do intervalo.
 
-To check your understanding, sum squared increments, compare with total variation and count the subintervals.
+Para verificar seu entendimento, some os incrementos ao quadrado, compare com a variação total e conte os subintervalos.
 
-Quadratic variation is the correction term that makes stochastic calculus different.
+A variação quadrática é o termo de correção que torna o cálculo estocástico diferente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

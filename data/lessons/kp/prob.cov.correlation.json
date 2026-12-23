@@ -1,29 +1,29 @@
 [
   {
-    "label": "Standardising the covariance",
-    "section": "Standardising the covariance",
+    "label": "Padronizando a covariância",
+    "section": "Padronizando a covariância",
     "subgoals": [
-      "Divide the covariance by the two standard deviations",
-      "Check that the result is dimensionless",
-      "Read the value between the two bounds"
+      "Divida a covariância pelos dois desvios padrão",
+      "Verifique que o resultado é adimensional",
+      "Leia o valor entre os dois limites"
     ]
   },
   {
-    "label": "Worked: from covariance and scales",
-    "section": "Worked: from covariance and scales",
+    "label": "Resolvido: a partir da covariância e das escalas",
+    "section": "Exemplo resolvido: a partir da covariância e das escalas",
     "subgoals": [
-      "Multiply the two standard deviations",
-      "Divide the covariance by the product",
-      "Interpret the sign and size"
+      "Multiplique os dois desvios padrão",
+      "Divida a covariância pelo produto",
+      "Interprete o sinal e a magnitude"
     ]
   },
   {
-    "label": "Interpreting the sign and size",
-    "section": "Interpreting the sign and size",
+    "label": "Interpretando o sinal e a magnitude",
+    "section": "Interpretando o sinal e o tamanho",
     "subgoals": [
-      "Read the extremes as exact linearity",
-      "Treat near-zero as weak linear association",
-      "Recall that nonlinear dependence can hide"
+      "Leia os extremos como linearidade exata",
+      "Trate valores próximos de zero como associação linear fraca",
+      "Lembre-se de que dependências não lineares podem se ocultar"
     ]
   }
 ]

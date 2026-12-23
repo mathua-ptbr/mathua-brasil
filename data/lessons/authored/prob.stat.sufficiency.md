@@ -1,21 +1,21 @@
-# Sufficient statistics
+# Estatísticas suficientes
 
-A statistic is sufficient when the conditional distribution of the sample given the statistic does not depend on the parameter.
+Uma estatística é suficiente quando a distribuição condicional da amostra, dada a estatística, não depende do parâmetro.
 
-## Factorisation
+## Fatoração
 
-The Fisher-Neyman criterion factors the likelihood into a term depending on the sample only through the statistic and a term free of the parameter.
+O critério de Fisher-Neyman fatora a verossimilhança em um termo que depende da amostra apenas por meio da estatística e um termo livre do parâmetro.
 
-## Examples
+## Exemplos
 
-For a Bernoulli sample the sum of successes is sufficient, and for a normal sample the pair of sample mean and sample variance is sufficient.
+Para uma amostra de Bernoulli, a soma dos sucessos é suficiente, e para uma amostra normal, o par formado pela média amostral e pela variância amostral é suficiente.
 
-## Meaning
+## Significado
 
-A sufficient statistic carries all the information about the parameter that the sample holds.
+Uma estatística suficiente carrega todas as informações sobre o parâmetro que a amostra contém.
 
-To check your understanding, write the likelihood, count Bernoulli successes and condition on the statistic.
+Para verificar sua compreensão, escreva a verossimilhança, conte os sucessos de Bernoulli e condicione na estatística.
 
-Sufficiency is about information, not about size.
+A suficiência diz respeito à informação, não ao tamanho.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

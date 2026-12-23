@@ -1,49 +1,49 @@
 [
   {
-    "label": "The product rule",
-    "section": "The product rule",
+    "label": "A regra do produto",
+    "section": "A regra do produto",
     "subgoals": [
-      "Write the product rule",
-      "Divide to get the conditional form",
-      "Interpret it as no change under conditioning"
+      "Escrever a regra do produto",
+      "Dividir para obter a forma condicional",
+      "Interpretar como ausência de mudança sob condicionamento"
     ],
     "visual": {
       "type": "prob.area",
-      "title": "Level bands mean independence",
-      "caption": "When the two bands are the same height, conditioning on B does not change the chance of A. The right square is the B column stretched to full width, and it looks exactly like the conditional band.",
+      "title": "Faixas de mesmo nível significam independência",
+      "caption": "Quando as duas faixas têm a mesma altura, condicionar a B não altera a chance de A. O quadrado da direita é a coluna de B esticada até a largura total, e ele se parece exatamente com a faixa condicional.",
       "params": {
         "pB": 0.4,
         "pAgivenB": 0.5,
         "pAgivenBc": 0.5
       },
       "predict": {
-        "question": "The two conditional probabilities are equal. What follows?",
+        "question": "As duas probabilidades condicionais são iguais. O que se conclui?",
         "options": [
-          "A and B are independent",
-          "A and B are disjoint",
-          "B has probability 1/2"
+          "A e B são independentes",
+          "A e B são disjuntos",
+          "B tem probabilidade 1/2"
         ],
         "answer": 0,
-        "explain": "P(A|B) = P(A|Bᶜ) means conditioning on B leaves P(A) unchanged. That is the definition of independence, and it gives P(A ∩ B) = P(A)P(B)."
+        "explain": "P(A|B) = P(A|Bᶜ) significa que condicionar a B deixa P(A) inalterada. Essa é a definição de independência, e dela resulta P(A ∩ B) = P(A)P(B)."
       }
     }
   },
   {
-    "label": "Worked: pairwise is not mutual",
-    "section": "Worked: pairwise is not mutual",
+    "label": "Resolvido: dois a dois não é mútuo",
+    "section": "Resolvido: dois a dois não é mútua",
     "subgoals": [
-      "Check each pair's product rule",
-      "Show the triple product fails",
-      "Conclude the two notions differ"
+      "Verificar a regra do produto para cada par",
+      "Mostrar que o produto triplo falha",
+      "Concluir que as duas noções são diferentes"
     ]
   },
   {
-    "label": "Independence and disjointness",
-    "section": "Independence and disjointness",
+    "label": "Independência e disjunção",
+    "section": "Independência e disjunção",
     "subgoals": [
-      "Distinguish disjoint from independent",
-      "Compute the conditional probability of a disjoint event",
-      "Recognise the dependence"
+      "Distinguir disjunto de independente",
+      "Calcular a probabilidade condicional de um evento disjunto",
+      "Reconhecer a dependência"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expected time",
-    "section": "Expected time",
+    "label": "Tempo esperado",
+    "section": "Tempo esperado",
     "subgoals": [
-      "Wait for a new coupon",
-      "Sum the geometric means",
-      "Recognise the harmonic number"
+      "Esperar por um novo cupom",
+      "Somar as médias geométricas",
+      "Reconhecer o número harmônico"
     ]
   },
   {
-    "label": "Tail",
-    "section": "Tail",
+    "label": "Cauda",
+    "section": "Cauda",
     "subgoals": [
-      "Use independence",
-      "Bound the sum",
-      "Concentrate around the mean"
+      "Usar a independência",
+      "Limitar a soma",
+      "Concentrar em torno da média"
     ]
   },
   {
-    "label": "Variants",
-    "section": "Variants",
+    "label": "Variantes",
+    "section": "Variantes",
     "subgoals": [
-      "Unequal probabilities",
-      "Recompute the waits",
-      "Keep the log order"
+      "Probabilidades desiguais",
+      "Recalcular as esperas",
+      "Manter a ordem logarítmica"
     ]
   }
 ]

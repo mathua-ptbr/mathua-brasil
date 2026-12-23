@@ -1,15 +1,15 @@
-# Transformations of Random Variables
+# Transformações de Variáveis Aleatórias
 
-**Transformation:** If $Y = g(X)$ for a strictly monotone differentiable $g$, then the density of $Y$ is $f_Y(y) = f_X(g^{-1}(y))\,|\tfrac{d}{dy}g^{-1}(y)|$.
+**Transformação:** Se $Y = g(X)$ para uma função $g$ estritamente monótona e diferenciável, então a densidade de $Y$ é $f_Y(y) = f_X(g^{-1}(y))\,|\tfrac{d}{dy}g^{-1}(y)|$.
 
-## Changing variables
+## Mudança de variáveis
 
-A transformation moves probability mass from the scale of $X$ to the scale of $Y$. The inverse function relocates the density, and the derivative of the inverse corrects for how much the transformation stretches or compresses the axis. The absolute value keeps the density positive regardless of whether $g$ increases or decreases, and the correction is the smooth change-of-variables factor from calculus.
+Uma transformação desloca a massa de probabilidade da escala de $X$ para a escala de $Y$. A função inversa reposiciona a densidade, e a derivada da inversa corrige o quanto a transformação estica ou comprime o eixo. O valor absoluto mantém a densidade positiva independentemente de $g$ ser crescente ou decrescente, e a correção é o fator suave de mudança de variáveis do cálculo.
 
-## Worked: a linear map
+## Exemplo resolvido: uma aplicação linear
 
-If $X$ is uniform on the unit interval then $Y = aX + b$ is uniform on the interval from $b$ to $a + b$. The inverse is $y \mapsto (y - b)/a$, whose derivative is constant, so the density stays constant and the interval simply moves and stretches. The probability that $Y$ is at most a value is then the same linear proportion as before the transformation.
+Se $X$ é uniforme no intervalo unitário, então $Y = aX + b$ é uniforme no intervalo de $b$ a $a + b$. A inversa é $y \mapsto (y - b)/a$, cuja derivada é constante, de modo que a densidade permanece constante e o intervalo simplesmente se desloca e se estica. A probabilidade de que $Y$ seja no máximo um determinado valor é, então, a mesma proporção linear de antes da transformação.
 
-## Variance under scaling
+## Variância sob mudança de escala
 
-For a linear transformation the effect on the first two moments is exact: $E[aX + b] = aE[X] + b$ and $\operatorname{Var}(aX + b) = a^2\operatorname{Var}(X)$. The additive constant shifts the location and drops out of the variance, while the multiplier scales the spread by its square. This is the linear transformation rule in its most used form.
+Para uma transformação linear, o efeito sobre os dois primeiros momentos é exato: $E[aX + b] = aE[X] + b$ e $\operatorname{Var}(aX + b) = a^2\operatorname{Var}(X)$. A constante aditiva desloca a posição e desaparece da variância, enquanto o multiplicador escala a dispersão pelo seu quadrado. Esta é a regra da transformação linear em sua forma mais utilizada.

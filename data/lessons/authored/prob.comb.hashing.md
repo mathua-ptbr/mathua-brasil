@@ -1,21 +1,21 @@
-# Hashing collisions
+# Colisões de hashing
 
-Hashing maps keys to buckets. Collisions are unavoidable, and their number is an occupancy problem in disguise.
+O hashing mapeia chaves para baldes. As colisões são inevitáveis, e seu número é um problema de ocupação disfarçado.
 
-## Expected collisions
+## Colisões esperadas
 
-With \(m\) keys and \(n\) buckets, the expected number of colliding pairs is \(\binom{m}{2}/n\).
+Com \(m\) chaves e \(n\) baldes, o número esperado de pares em colisão é \(\binom{m}{2}/n\).
 
-## Load factor
+## Fator de carga
 
-The ratio \(m/n\) controls the average bucket length and therefore the cost of a lookup.
+A razão \(m/n\) controla o comprimento médio dos baldes e, portanto, o custo de uma busca.
 
-## Universal hashing
+## Hashing universal
 
-A family is universal when every distinct pair collides with probability at most \(1/n\), which bounds the expected collision count.
+Uma família é universal quando todo par distinto colide com probabilidade no máximo \(1/n\), o que limita o número esperado de colisões.
 
-To check your understanding, count the key pairs, divide keys by buckets and bound a pair collision.
+Para verificar seu entendimento, conte os pares de chaves, divida as chaves pelos baldes e limite a colisão de um par.
 
-Hashing is balls into bins with a cost model.
+O hashing é o problema de bolas em caixas com um modelo de custo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The density",
-    "section": "The density",
+    "label": "A densidade",
+    "section": "A densidade",
     "subgoals": [
-      "Build the exponential martingale",
-      "Subtract half the variation",
-      "Check positivity"
+      "Construir o martingal exponencial",
+      "Subtrair metade da variação",
+      "Verificar a positividade"
     ]
   },
   {
-    "label": "Effect on drift",
-    "section": "Effect on drift",
+    "label": "Efeito sobre o drift",
+    "section": "Efeito sobre a deriva",
     "subgoals": [
-      "Shift the process",
-      "Name the new Brownian motion",
-      "Remove the drift"
+      "Deslocar o processo",
+      "Nomear o novo movimento browniano",
+      "Remover o drift"
     ]
   },
   {
-    "label": "Condition",
-    "section": "Condition",
+    "label": "Condição",
+    "section": "Condição",
     "subgoals": [
-      "State Novikov",
-      "Bound the exponential moment",
-      "Conclude the density is a martingale"
+      "Enunciar Novikov",
+      "Limitar o momento exponencial",
+      "Concluir que a densidade é um martingal"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The Fokker-Planck equation
+# A equação de Fokker-Planck
 
-The Fokker-Planck equation describes how the density of a diffusion evolves in time. It is the forward equation dual to the backward generator.
+A equação de Fokker-Planck descreve como a densidade de uma difusão evolui no tempo. É a equação direta (forward) dual ao gerador reverso (backward).
 
-## The equation
+## A equação
 
-The density satisfies \(\partial_t p=-\partial_x(b p)+\tfrac12\partial_{xx}(\sigma^2 p)\), with drift \(b\) and diffusion \(\sigma\).
+A densidade satisfaz \(\partial_t p=-\partial_x(b p)+\tfrac12\partial_{xx}(\sigma^2 p)\), com deriva (drift) \(b\) e difusão \(\sigma\).
 
-## Interpretation
+## Interpretação
 
-The first term transports probability with the drift and the second spreads it with the diffusion.
+O primeiro termo transporta a probabilidade com a deriva e o segundo a espalha com a difusão.
 
-## Stationary case
+## Caso estacionário
 
-Setting the time derivative to zero gives the invariant density, which for constant coefficients is Gaussian.
+Igualar a derivada temporal a zero fornece a densidade invariante, que, para coeficientes constantes, é gaussiana.
 
-To check your understanding, write the drift term, read transport and drop the time derivative.
+Para verificar sua compreensão, escreva o termo de deriva, leia transporte e elimine a derivada temporal.
 
-The forward equation moves densities, not paths.
+A equação direta (forward) move densidades, não trajetórias.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

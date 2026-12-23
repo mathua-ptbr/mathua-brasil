@@ -1,29 +1,29 @@
 [
   {
-    "label": "Constant hazard",
-    "section": "Constant hazard",
+    "label": "Taxa de falha constante",
+    "section": "Taxa de falha constante",
     "subgoals": [
-      "Take the rate",
-      "Invert it",
-      "Read the mean time"
+      "Tomar a taxa",
+      "Inverter a taxa",
+      "Ler o tempo médio"
     ]
   },
   {
-    "label": "Repair",
-    "section": "Repair",
+    "label": "Reparo",
+    "section": "Reparo",
     "subgoals": [
-      "Assume instantaneous repair",
-      "Identify the Poisson process",
-      "Take the inter-arrival mean"
+      "Supor reparo instantâneo",
+      "Identificar o processo de Poisson",
+      "Tomar a média dos intervalos entre chegadas"
     ]
   },
   {
-    "label": "Distinction",
-    "section": "Distinction",
+    "label": "Distinção",
+    "section": "Distinção",
     "subgoals": [
-      "Separate the two acronyms",
-      "Choose the repairable case",
-      "Choose the one-shot case"
+      "Separar as duas siglas",
+      "Escolher o caso reparável",
+      "Escolher o caso de uso único"
     ]
   }
 ]

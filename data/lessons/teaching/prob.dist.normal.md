@@ -1,30 +1,29 @@
-# The Normal Distribution
+# A Distribuição Normal
 
-This lesson develops the definition, the main calculation and the interpretation of the idea.
+Esta aula desenvolve a definição, o cálculo principal e a interpretação da ideia.
 
-## The bell curve
+## A curva em sino
 
-A normal random variable with mean $\mu$ and variance $\sigma^2$ has density
+Uma variável aleatória normal com média $\mu$ e variância $\sigma^2$ tem densidade
 
 $$f(x)=\frac{1}{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}.$$
 
-The curve is symmetric about $\mu$. The standard deviation $\sigma$ sets the width: a larger $\sigma$ makes the curve lower and wider, while the total area stays one.
+A curva é simétrica em relação a $\mu$. O desvio padrão $\sigma$ define a largura: um $\sigma$ maior torna a curva mais baixa e mais larga, enquanto a área total permanece igual a um.
 
-The normal family is closed under adding independent members and under affine changes. Those two facts explain why averages of many small independent effects are often approximately normal.
+A família normal é fechada sob a adição de membros independentes e sob transformações afins. Esses dois fatos explicam por que médias de muitos efeitos independentes pequenos costumam ser aproximadamente normais.
 
-## Standardising
+## Padronização
 
-Every normal question can be reduced to the standard normal $Z$ with mean zero and variance one. The standardisation is
+Toda questão sobre a normal pode ser reduzida à normal padrão $Z$ com média zero e variância um. A padronização é
 
 $$z=\frac{x-\mu}{\sigma}.$$
 
-A value below the mean gives a negative $z$, and a value above the mean gives a positive $z$. The standard normal table or a numerical routine then supplies probabilities such as $P(Z\le z)$.
+Um valor abaixo da média fornece um $z$ negativo, e um valor acima da média fornece um $z$ positivo. A tabela da normal padrão ou uma rotina numérica fornece então probabilidades como $P(Z\le z)$.
 
-The transformation is reversible: $x=\mu+\sigma z$. Reversing it is how a probability is turned back into a measurement on the original scale.
+A transformação é reversível: $x=\mu+\sigma z$. Revertê-la é como uma probabilidade é convertida de volta em uma medida na escala original.
 
-## The empirical rule
+## A regra empírica
 
-For any normal distribution, about 68 percent of the probability lies within one standard deviation of the mean, about 95 percent within two, and about 99.7 percent within three. These figures are approximations, not exact identities, but they are accurate enough for a quick check.
+Para qualquer distribuição normal, cerca de 68 por cento da probabilidade está dentro de um desvio padrão em relação à média, cerca de 95 por cento dentro de dois, e cerca de 99,7 por cento dentro de três. Esses números são aproximações, não identidades exatas, mas são precisos o suficiente para uma verificação rápida.
 
-A value more than three standard deviations from the mean is unusual under the model. That does not by itself prove an error or an outlier, because unusual values do occur, but it is a reason to inspect the observation and the model.
-
+Um valor a mais de três desvios padrões da média é incomum sob o modelo. Isso, por si só, não prova um erro ou um valor atípico, porque valores incomuns de fato ocorrem, mas é um motivo para inspecionar a observação e o modelo.

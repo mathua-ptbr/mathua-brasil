@@ -1,21 +1,21 @@
-# The Ito formula
+# A fórmula de Itô
 
-The Ito formula is the chain rule for stochastic integrals. A second-derivative term appears because quadratic variation does not vanish.
+A fórmula de Itô é a regra da cadeia para integrais estocásticas. Um termo de segunda derivada aparece porque a variação quadrática não se anula.
 
-## Statement
+## Enunciado
 
-For \(f\) twice differentiable, \(df(B_t)=f'(B_t)dB_t+\tfrac12 f''(B_t)dt\). The extra term is the Ito correction.
+Para \(f\) duas vezes diferenciável, \(df(B_t)=f'(B_t)dB_t+\tfrac12 f''(B_t)dt\). O termo extra é a correção de Itô.
 
-## The correction
+## A correção
 
-The correction integrates the second derivative against the quadratic variation. It is what keeps \(B_t^2-t\) a martingale.
+A correção integra a segunda derivada em relação à variação quadrática. É o que mantém \(B_t^2-t\) um martingal.
 
-## Worked check
+## Verificação resolvida
 
-Taking \(f(x)=x^2\) gives \(d(B_t^2)=2B_t dB_t+dt\), so \(B_t^2-t\) has zero drift.
+Tomando \(f(x)=x^2\), obtém-se \(d(B_t^2)=2B_t dB_t+dt\), de modo que \(B_t^2-t\) tem deriva zero.
 
-To check your understanding, write the first derivative term, integrate against time and apply f(x)=x squared.
+Para verificar seu entendimento, escreva o termo da primeira derivada, integre em relação ao tempo e aplique f(x)=x ao quadrado.
 
-The Ito formula is the chain rule with a drift correction.
+A fórmula de Itô é a regra da cadeia com uma correção de deriva.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

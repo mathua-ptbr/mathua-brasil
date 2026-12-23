@@ -1,21 +1,21 @@
-# Levy's characterisation
+# Caracterização de Lévy
 
-Levy's characterisation says a continuous local martingale with quadratic variation \(t\) is a Brownian motion.
+A caracterização de Lévy diz que um martingal local contínuo com variação quadrática \(t\) é um movimento browniano.
 
-## Statement
+## Enunciado
 
-If \(M\) is a continuous local martingale started at zero and \([M]_t=t\), then \(M\) is a standard Brownian motion.
+Se \(M\) é um martingal local contínuo iniciado em zero e \([M]_t=t\), então \(M\) é um movimento browniano padrão.
 
-## Why continuity matters
+## Por que a continuidade importa
 
-Without continuity the jump part can carry the same quadratic variation, so the conclusion fails.
+Sem continuidade, a parte de saltos pode carregar a mesma variação quadrática, de modo que a conclusão falha.
 
-## Use
+## Uso
 
-The criterion identifies Brownian motion from its martingale property and its variation alone, without checking Gaussian increments.
+O critério identifica o movimento browniano a partir de sua propriedade de martingal e de sua variação apenas, sem verificar incrementos gaussianos.
 
-To check your understanding, start at zero, add a jump component and check the martingale property.
+Para verificar seu entendimento, comece em zero, acrescente uma componente de salto e confira a propriedade de martingal.
 
-Variation plus the martingale property identifies Brownian motion.
+A variação somada à propriedade de martingal identifica o movimento browniano.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

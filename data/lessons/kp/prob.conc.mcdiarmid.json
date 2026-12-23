@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bounded difference",
-    "section": "Bounded difference",
+    "label": "Diferença limitada",
+    "section": "Diferença limitada",
     "subgoals": [
-      "Identify the data for bounded difference",
-      "Apply the mcdiarmid's inequality relation",
-      "State the resulting integer for bounded difference"
+      "Identificar os dados para diferença limitada",
+      "Aplicar a relação da desigualdade de McDiarmid",
+      "Indicar o número inteiro resultante para diferença limitada"
     ]
   },
   {
-    "label": "Bound",
-    "section": "Bound",
+    "label": "Limite",
+    "section": "Cota",
     "subgoals": [
-      "Identify the data for bound",
-      "Apply the mcdiarmid's inequality relation",
-      "State the resulting integer for bound"
+      "Identificar os dados para limite",
+      "Aplicar a relação da desigualdade de McDiarmid",
+      "Indicar o número inteiro resultante para limite"
     ]
   },
   {
-    "label": "Function of independent variables",
-    "section": "Function of independent variables",
+    "label": "Função de variáveis independentes",
+    "section": "Função de variáveis independentes",
     "subgoals": [
-      "Identify the data for function of independent variables",
-      "Apply the mcdiarmid's inequality relation",
-      "State the resulting integer for function of independent variables"
+      "Identificar os dados para função de variáveis independentes",
+      "Aplicar a relação da desigualdade de McDiarmid",
+      "Indicar o número inteiro resultante para função de variáveis independentes"
     ]
   }
 ]

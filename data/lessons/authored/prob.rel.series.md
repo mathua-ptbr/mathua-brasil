@@ -1,21 +1,21 @@
-# Series systems
+# Sistemas em série
 
-A series system works only when every component works, so its reliability is the product of the component reliabilities.
+Um sistema em série funciona apenas quando todos os componentes funcionam, então sua confiabilidade é o produto das confiabilidades dos componentes.
 
-## Reliability
+## Confiabilidade
 
-With independent components, series reliability is the product \(R_1\cdots R_n\).
+Com componentes independentes, a confiabilidade em série é o produto \(R_1\cdots R_n\).
 
-## Hazard
+## Taxa de falha
 
-Hazards add in series, because the log reliability is a sum of log reliabilities.
+As taxas de falha se somam em série, porque o logaritmo da confiabilidade é uma soma de logaritmos de confiabilidades.
 
-## Weakest link
+## Elo mais fraco
 
-The system is no more reliable than its least reliable component, so a long series degrades quickly.
+O sistema não é mais confiável do que seu componente menos confiável, então uma série longa se degrada rapidamente.
 
-To check your understanding, multiply the components, take logs and find the smallest factor.
+Para verificar seu entendimento, multiplique os componentes, tome os logaritmos e encontre o menor fator.
 
-Series systems multiply reliability and add hazard.
+Sistemas em série multiplicam a confiabilidade e somam a taxa de falha.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

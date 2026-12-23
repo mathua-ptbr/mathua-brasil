@@ -1,29 +1,29 @@
 [
   {
-    "label": "A function, not a number",
-    "section": "A function, not a number",
+    "label": "Uma função, não um número",
+    "section": "Uma função, não um número",
     "subgoals": [
-      "Read X as a function on outcomes",
-      "Send each outcome to a real number",
-      "Require the level sets to be events"
+      "Ler X como uma função sobre os resultados",
+      "Levar cada resultado a um número real",
+      "Exigir que os conjuntos de nível sejam eventos"
     ]
   },
   {
-    "label": "Worked: the indicator variable",
-    "section": "Worked: the indicator variable",
+    "label": "Resolvido: a variável indicadora",
+    "section": "Resolvido: a variável indicadora",
     "subgoals": [
-      "Define the indicator of an event",
-      "Compute its expectation",
-      "Read it as a set statement in arithmetic"
+      "Definir a indicadora de um evento",
+      "Calcular sua esperança",
+      "Lê-la como uma afirmação de conjunto em aritmética"
     ]
   },
   {
-    "label": "Discrete and continuous",
-    "section": "Discrete and continuous",
+    "label": "Discreta e contínua",
+    "section": "Discretas e contínuas",
     "subgoals": [
-      "List the values of a discrete variable",
-      "Use a density in the continuous case",
-      "Use the distribution function for both"
+      "Listar os valores de uma variável discreta",
+      "Usar uma densidade no caso contínuo",
+      "Usar a função de distribuição para ambas"
     ]
   }
 ]

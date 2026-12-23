@@ -1,21 +1,21 @@
-# The Wishart distribution
+# A distribuição de Wishart
 
-The Wishart distribution is the law of a sum of outer products of independent Gaussian vectors. It generalises the chi-squared distribution to matrices.
+A distribuição de Wishart é a lei de uma soma de produtos externos de vetores gaussianos independentes. Ela generaliza a distribuição qui-quadrado para matrizes.
 
-## Definition
+## Definição
 
-For \(n\) independent centred Gaussian vectors with covariance \(\Sigma\), the sum of their outer products is Wishart with \(n\) degrees of freedom.
+Para \(n\) vetores gaussianos centrados independentes com covariância \(\Sigma\), a soma de seus produtos externos é Wishart com \(n\) graus de liberdade.
 
-## Mean
+## Média
 
-The expectation is \(n\Sigma\), so the normalised matrix is an unbiased estimator of the covariance.
+A esperança é \(n\Sigma\), então a matriz normalizada é um estimador não viesado da covariância.
 
-## Special case
+## Caso especial
 
-In one dimension the Wishart law reduces to a scaled chi-squared law.
+Em uma dimensão, a lei de Wishart se reduz a uma lei qui-quadrado escalonada.
 
-To check your understanding, draw Gaussian vectors, multiply the covariance and take one dimension.
+Para verificar seu entendimento, sorteie vetores gaussianos, multiplique a covariância e tome uma dimensão.
 
-The Wishart is the sample covariance matrix's law.
+A Wishart é a lei da matriz de covariância amostral.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

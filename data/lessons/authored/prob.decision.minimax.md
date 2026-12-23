@@ -1,17 +1,17 @@
-# Minimax decision rules
+# Regras de decisão minimax
 
-Minimax decision rules belongs to probability_theory.foundations. This lesson separates the idea into three question families: minimax value, least favorable prior and compare Bayes risk. Each section names the object, shows the computation and states how to check the result.
+As regras de decisão minimax pertencem a probability_theory.foundations. Esta aula separa a ideia em três famílias de perguntas: valor minimax, priori menos favorável e comparar o risco de Bayes. Cada seção nomeia o objeto, mostra o cálculo e indica como verificar o resultado.
 
-## Minimax value
+## Valor minimax
 
-The first family asks for minimax value. Start by writing the definition, recurrence or condition that connects the given data to the requested integer. Substitute the values and reduce the expression step by step. A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+A primeira família pede o valor minimax. Comece escrevendo a definição, a recorrência ou a condição que conecta os dados fornecidos ao número inteiro pedido. Substitua os valores e reduza a expressão passo a passo. Uma verificação útil é variar uma entrada e confirmar que a resposta muda na direção que a definição prevê.
 
-## Least favorable prior
+## Priori menos favorável
 
-The second family asks for least favorable prior. Use the same object from a different angle: reverse the relation, count the admissible choices or compare two candidate answers. Keep the assumptions visible, because a condition that is easy to overlook is often the whole content of the question. State the resulting integer and explain why the alternative would fail.
+A segunda família pede a priori menos favorável. Use o mesmo objeto sob outro ângulo: inverta a relação, conte as escolhas admissíveis ou compare duas respostas candidatas. Mantenha as hipóteses visíveis, porque uma condição fácil de passar despercebida muitas vezes é todo o conteúdo da questão. Enuncie o número inteiro resultante e explique por que a alternativa falharia.
 
-## Compare Bayes risk
+## Comparar o risco de Bayes
 
-The third family asks for compare Bayes risk. This is the interpretation or synthesis step. Connect the calculation to the original definition, check the range or sign of the result and say what the answer means for the problem. If a second method is available, compare the two results before moving on.
+A terceira família pede comparar o risco de Bayes. Este é o passo de interpretação ou síntese. Conecte o cálculo à definição original, verifique o intervalo ou o sinal do resultado e diga o que a resposta significa para o problema. Se houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-The three sections form one progression. The first fixes the definition, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so a learner who can move through all three has understood minimax decision rules, not just memorised a formula.
+As três seções formam uma progressão. A primeira fixa a definição, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, então um estudante que consegue percorrer as três compreendeu as regras de decisão minimax, e não apenas memorizou uma fórmula.

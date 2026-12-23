@@ -1,29 +1,29 @@
 [
   {
-    "label": "The bell curve",
-    "section": "The bell curve",
+    "label": "A curva em sino",
+    "section": "A curva em sino",
     "subgoals": [
-      "Explain the bell curve",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a curva em sino",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Standardising",
-    "section": "Standardising",
+    "label": "Padronização",
+    "section": "Padronização",
     "subgoals": [
-      "Explain standardising",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a padronização",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "The empirical rule",
-    "section": "The empirical rule",
+    "label": "A regra empírica",
+    "section": "A regra empírica",
     "subgoals": [
-      "Explain the empirical rule",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a regra empírica",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   }
 ]

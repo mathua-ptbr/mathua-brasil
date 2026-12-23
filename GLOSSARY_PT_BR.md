@@ -316,3 +316,36 @@
 | multiple / polynomial / logistic / Poisson / quantile / ridge regression | regressão múltipla / polinomial / logística / de Poisson / quantílica / ridge |
 | prediction interval / Cook's distance / information criteria | intervalo de previsão / distância de Cook / critérios de informação |
 | study design / sampling methods / levels of measurement / false discovery rate | delineamento de estudo / métodos de amostragem / níveis de mensuração / taxa de falsas descobertas |
+
+## 18. Probabilidade (`prob.*`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| sigma-algebra / event / probability axioms / inclusion-exclusion | sigma-álgebra / evento / axiomas de probabilidade / inclusão-exclusão |
+| conditional probability / multiplication rule / law of total probability | probabilidade condicional / regra da multiplicação / lei da probabilidade total |
+| Bayes' theorem / conjugate prior / posterior predictive distribution | teorema de Bayes / distribuição a priori conjugada / distribuição preditiva a posteriori |
+| pairwise and mutual independence | independência dois a dois e mútua |
+| random variable / random vector / convolution | variável aleatória / vetor aleatório / convolução |
+| probability mass function (PMF) / probability density function (PDF) | função de probabilidade / função densidade de probabilidade (FDP) |
+| distribution function (CDF) / joint / marginal / conditional density | função de distribuição (FDA) / densidade conjunta / marginal / condicional |
+| expectation / conditional expectation / law of total expectation / variance | esperança / esperança condicional / lei da esperança total / lei da variância total |
+| moment generating function (MGF) / probability generating function (PGF) | função geradora de momentos (FGM) / função geradora de probabilidades (FGP) |
+| characteristic function / continuity theorem / skewness and kurtosis | função característica / teorema da continuidade / assimetria e curtose |
+| covariance / correlation / covariance matrix | covariância / correlação / matriz de covariância |
+| order statistics / probability integral transform / memoryless property | estatísticas de ordem / transformação integral de probabilidade / propriedade sem memória |
+| exponential family / Poisson process / binomial / geometric / Poisson / normal | família exponencial / processo de Poisson / distribuição binomial / geométrica / de Poisson / normal |
+| weak law / strong law of large numbers / central limit theorem (CLT) / local CLT | lei fraca / lei forte dos grandes números / teorema central do limite (TCL) / TCL local |
+| convergence almost surely / in probability / in distribution | convergência quase certa / em probabilidade / em distribuição |
+| Borel-Cantelli lemmas / Slutsky's theorem / delta method / Berry-Esseen / Lindeberg | lemas de Borel-Cantelli / teorema de Slutsky / método delta / teorema de Berry-Esseen / condição de Lindeberg |
+| Markov / Chebyshev / Chernoff / Hoeffding / Bernstein / McDiarmid inequality | desigualdade de Markov / de Chebyshev / limites de Chernoff / de Hoeffding / de Bernstein / de McDiarmid |
+| Markov chain / transition matrix / stationary distribution / recurrence | cadeia de Markov / matriz de transição / distribuição estacionária / recorrência e tempos de retorno |
+| random walk / branching process / renewal theory / queueing process / Brownian motion | caminhada aleatória / processo de ramificação / teoria da renovação / processo de filas / movimento browniano |
+| martingale / optional stopping / martingale representation | martingal / parada opcional / representação de martingais |
+| quadratic variation / Itô integral / Itô's formula / Itô isometry / SDE | variação quadrática / integral de Itô / fórmula de Itô / isometria de Itô / equação diferencial estocástica (EDE) |
+| Girsanov's theorem / Fokker-Planck equation / Lévy's characterisation | teorema de Girsanov / equação de Fokker-Planck / caracterização de Lévy |
+| Gaussian process / hidden Markov model / Kalman filter | processo gaussiano / modelo oculto de Markov / filtro de Kalman |
+| Bayes risk / minimax decision rules / entropy / relative entropy / mutual information | risco de Bayes / regras de decisão minimax / entropia / entropia relativa / informação mútua |
+| estimator / bias / consistency / sufficient statistic / Cramér-Rao bound / MLE | estimador / viés / consistência / estatística suficiente / limite de Cramér-Rao / máxima verossimilhança |
+| multivariate normal / Dirichlet / Wishart / copula / elliptical distribution | normal multivariada / distribuição de Dirichlet / distribuição de Wishart / cópula / distribuição elíptica |
+| coupon collector / birthday problem / occupancy / balls into bins / hashing collisions | colecionador de cupons / problema do aniversário / problemas de ocupação / bolas em caixas / colisões de hashing |
+| hazard rate / survival function / reliability function / MTBF / series and parallel | taxa de falha / função de sobrevivência / função de confiabilidade / tempo médio entre falhas / sistemas em série e em paralelo |

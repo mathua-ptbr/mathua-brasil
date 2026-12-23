@@ -1,49 +1,49 @@
 [
   {
-    "label": "Prior, likelihood, posterior",
-    "section": "Prior, likelihood, posterior",
+    "label": "Prior, verossimilhança, posterior",
+    "section": "Priori, verossimilhança, posteriori",
     "subgoals": [
-      "Name the prior",
-      "Name the likelihood",
-      "Combine them into the posterior"
+      "Nomear o prior",
+      "Nomear a verossimilhança",
+      "Combiná-los no posterior"
     ],
     "visual": {
       "type": "prob.tree",
-      "title": "A positive test does not replace the prior",
-      "caption": "The prior sets the first split. A positive test moves probability toward disease, but when the disease is rare the healthy-positive leaf can still be much larger, so the posterior stays small.",
+      "title": "Um teste positivo não substitui o prior",
+      "caption": "O prior define a primeira divisão. Um teste positivo desloca a probabilidade em direção à doença, mas quando a doença é rara a folha de saudáveis com positivo ainda pode ser muito maior, então o posterior permanece pequeno.",
       "params": {
         "prior": 0.01,
         "sensitivity": 0.95,
         "specificity": 0.9
       },
       "predict": {
-        "question": "With prior 1%, sensitivity 95% and specificity 90%, P(D | +) is about",
+        "question": "Com prior de 1%, sensibilidade de 95% e especificidade de 90%, P(D | +) é aproximadamente",
         "options": [
-          "8.8%",
+          "8,8%",
           "50%",
           "95%"
         ],
         "answer": 0,
-        "explain": "The positive leaves are 0.0095 and 0.099. Dividing the disease leaf by their sum gives 0.0095 / 0.1085, about 0.0876, or 8.8%. The sensitivity alone is not the posterior."
+        "explain": "As folhas de positivos são 0,0095 e 0,099. Dividindo a folha da doença pela soma delas, obtém-se 0,0095 / 0,1085, aproximadamente 0,0876, ou 8,8%. A sensibilidade sozinha não é o posterior."
       }
     }
   },
   {
-    "label": "Worked: two boxes",
-    "section": "Worked: two boxes",
+    "label": "Resolvido: duas caixas",
+    "section": "Resolvido: duas caixas",
     "subgoals": [
-      "Write the two likelihoods",
-      "Cancel the equal priors",
-      "Divide to the posterior"
+      "Escrever as duas verossimilhanças",
+      "Cancelar os priors iguais",
+      "Dividir para obter o posterior"
     ]
   },
   {
-    "label": "The law of total probability",
-    "section": "The law of total probability",
+    "label": "A lei da probabilidade total",
+    "section": "A lei da probabilidade total",
     "subgoals": [
-      "Partition the hypotheses",
-      "Weight each likelihood by its prior",
-      "Sum to the unconditional probability"
+      "Particionar as hipóteses",
+      "Ponderar cada verossimilhança pelo seu prior",
+      "Somar para obter a probabilidade incondicional"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Variance term",
-    "section": "Variance term",
+    "label": "Termo de variância",
+    "section": "Termo de variância",
     "subgoals": [
-      "Identify the data for variance term",
-      "Apply the bernstein's inequality relation",
-      "State the resulting integer for variance term"
+      "Identificar os dados para o termo de variância",
+      "Aplicar a relação da desigualdade de Bernstein",
+      "Indicar o número inteiro resultante para o termo de variância"
     ]
   },
   {
-    "label": "Bound",
-    "section": "Bound",
+    "label": "Limite",
+    "section": "Cota",
     "subgoals": [
-      "Identify the data for bound",
-      "Apply the bernstein's inequality relation",
-      "State the resulting integer for bound"
+      "Identificar os dados para o limite",
+      "Aplicar a relação da desigualdade de Bernstein",
+      "Indicar o número inteiro resultante para o limite"
     ]
   },
   {
-    "label": "Compare Hoeffding",
-    "section": "Compare Hoeffding",
+    "label": "Comparar com Hoeffding",
+    "section": "Comparação com Hoeffding",
     "subgoals": [
-      "Identify the data for compare Hoeffding",
-      "Apply the bernstein's inequality relation",
-      "State the resulting integer for compare Hoeffding"
+      "Identificar os dados para comparar com Hoeffding",
+      "Aplicar a relação da desigualdade de Bernstein",
+      "Indicar o número inteiro resultante para comparar com Hoeffding"
     ]
   }
 ]

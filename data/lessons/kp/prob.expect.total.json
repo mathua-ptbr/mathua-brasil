@@ -1,29 +1,29 @@
 [
   {
-    "label": "Averaging the conditional means",
-    "section": "Averaging the conditional means",
+    "label": "Média das médias condicionais",
+    "section": "Calculando a média das médias condicionais",
     "subgoals": [
-      "Compute a conditional mean per slice",
-      "Weight by the slice probabilities",
-      "Add the weighted means"
+      "Calcular uma média condicional por fatia",
+      "Ponderar pelas probabilidades da fatia",
+      "Somar as médias ponderadas"
     ]
   },
   {
-    "label": "Worked: two groups",
-    "section": "Worked: two groups",
+    "label": "Resolvido: dois grupos",
+    "section": "Exemplo resolvido: dois grupos",
     "subgoals": [
-      "Write the two conditional means",
-      "Weight them by their probabilities",
-      "Add"
+      "Escrever as duas médias condicionais",
+      "Ponderá-las por suas probabilidades",
+      "Somar"
     ]
   },
   {
-    "label": "The tower property",
-    "section": "The tower property",
+    "label": "A propriedade da torre",
+    "section": "A propriedade da torre",
     "subgoals": [
-      "State the tower identity",
-      "Apply it twice",
-      "See conditioning as a projection"
+      "Enunciar a identidade da torre",
+      "Aplicá-la duas vezes",
+      "Ver o condicionamento como uma projeção"
     ]
   }
 ]

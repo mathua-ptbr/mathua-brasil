@@ -1,29 +1,29 @@
 [
   {
-    "label": "Density",
-    "section": "Density",
+    "label": "Densidade",
+    "section": "Densidade",
     "subgoals": [
-      "Normalise the weights",
-      "Raise each coordinate",
-      "Read the parameters"
+      "Normalizar os pesos",
+      "Elevar cada coordenada",
+      "Ler os parâmetros"
     ]
   },
   {
-    "label": "Moments",
-    "section": "Moments",
+    "label": "Momentos",
+    "section": "Momentos",
     "subgoals": [
-      "Divide by the total",
-      "Compute the variance",
-      "Identify the concentration"
+      "Dividir pelo total",
+      "Calcular a variância",
+      "Identificar a concentração"
     ]
   },
   {
-    "label": "Aggregation",
-    "section": "Aggregation",
+    "label": "Agregação",
+    "section": "Agregação",
     "subgoals": [
-      "Merge two coordinates",
-      "Add their parameters",
-      "Stay in the family"
+      "Fundir duas coordenadas",
+      "Somar seus parâmetros",
+      "Permanecer na família"
     ]
   }
 ]

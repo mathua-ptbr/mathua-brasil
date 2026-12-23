@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Start from the initial value",
-      "Write the stochastic integral",
-      "Require square integrability"
+      "Partir do valor inicial",
+      "Escrever a integral estocástica",
+      "Exigir integrabilidade quadrática"
     ]
   },
   {
-    "label": "Consequence",
-    "section": "Consequence",
+    "label": "Consequência",
+    "section": "Consequência",
     "subgoals": [
-      "Replicate a claim",
-      "Identify the hedge",
-      "Use one source of noise"
+      "Replicar um título",
+      "Identificar o hedge",
+      "Usar uma única fonte de ruído"
     ]
   },
   {
-    "label": "Uniqueness",
-    "section": "Uniqueness",
+    "label": "Unicidade",
+    "section": "Unicidade",
     "subgoals": [
-      "Compare two integrands",
-      "Use the isometry",
-      "Conclude almost-everywhere equality"
+      "Comparar dois integrandos",
+      "Usar a isometria",
+      "Concluir a igualdade quase certa"
     ]
   }
 ]

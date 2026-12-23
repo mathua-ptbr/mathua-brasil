@@ -1,29 +1,29 @@
 [
   {
-    "label": "Variance within plus variance between",
-    "section": "Variance within plus variance between",
+    "label": "Variância dentro mais variância entre",
+    "section": "Variância dentro mais variância entre",
     "subgoals": [
-      "Average the within-slice variances",
-      "Take the variance of the slice means",
-      "Add the two parts"
+      "Calcular a média das variâncias dentro de cada fatia",
+      "Calcular a variância das médias das fatias",
+      "Somar as duas partes"
     ]
   },
   {
-    "label": "Worked: two equally likely groups",
-    "section": "Worked: two equally likely groups",
+    "label": "Resolvido: dois grupos igualmente prováveis",
+    "section": "Resolvido: dois grupos igualmente prováveis",
     "subgoals": [
-      "Average the conditional variances",
-      "Compute the variance of the two means",
-      "Add"
+      "Calcular a média das variâncias condicionais",
+      "Calcular a variância das duas médias",
+      "Somar"
     ]
   },
   {
-    "label": "Why the terms are the only ones",
-    "section": "Why the terms are the only ones",
+    "label": "Por que esses são os únicos termos",
+    "section": "Por que os termos são apenas esses",
     "subgoals": [
-      "Expand the variance",
-      "Substitute the conditional moments",
-      "Show the cross term vanishes"
+      "Expandir a variância",
+      "Substituir os momentos condicionais",
+      "Mostrar que o termo cruzado se anula"
     ]
   }
 ]

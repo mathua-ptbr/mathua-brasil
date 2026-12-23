@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sorting the sample",
-    "section": "Sorting the sample",
+    "label": "Ordenando a amostra",
+    "section": "Ordenando a amostra",
     "subgoals": [
-      "Sort the observations",
-      "Name the maximum and minimum",
-      "Write the maximum event as an intersection"
+      "Ordenar as observações",
+      "Nomear o máximo e o mínimo",
+      "Escrever o evento do máximo como uma interseção"
     ]
   },
   {
-    "label": "Worked: the maximum of uniforms",
-    "section": "Worked: the maximum of uniforms",
+    "label": "Resolvido: o máximo de uniformes",
+    "section": "Exemplo resolvido: o máximo de uniformes",
     "subgoals": [
-      "Intersect the n events",
-      "Multiply the per-observation probabilities",
-      "Evaluate x to the n at a point"
+      "Interseccionar os n eventos",
+      "Multiplicar as probabilidades por observação",
+      "Calcular x elevado a n em um ponto"
     ]
   },
   {
-    "label": "The minimum and the density",
-    "section": "The minimum and the density",
+    "label": "O mínimo e a densidade",
+    "section": "O mínimo e a densidade",
     "subgoals": [
-      "Write the minimum's survival probability",
-      "Differentiate for the maximum's density",
-      "Use the density to get an expectation"
+      "Escrever a probabilidade de sobrevivência do mínimo",
+      "Derivar para obter a densidade do máximo",
+      "Usar a densidade para obter uma esperança"
     ]
   }
 ]

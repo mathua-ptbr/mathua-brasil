@@ -1,21 +1,21 @@
-# The coupon collector
+# O colecionador de cupons
 
-The coupon collector collects one of \(n\) equally likely coupons per draw. The expected time to complete the set grows like \(n\log n\).
+O colecionador de cupons coleta um entre \(n\) cupons igualmente prováveis por retirada. O tempo esperado para completar o conjunto cresce como \(n\log n\).
 
-## Expected time
+## Tempo esperado
 
-The waiting time for the \(k\)-th new coupon is geometric with success probability \((n-k+1)/n\), so the expectations sum to \(nH_n\).
+O tempo de espera pelo \(k\)-ésimo cupom novo é geométrico com probabilidade de sucesso \((n-k+1)/n\), então as esperanças somam \(nH_n\).
 
-## Tail
+## Cauda
 
-Concentration around the harmonic sum follows from independence of the waiting times.
+A concentração em torno da soma harmônica decorre da independência dos tempos de espera.
 
-## Variants
+## Variantes
 
-Unequal coupon probabilities change the constants but not the logarithmic order.
+Probabilidades desiguais dos cupons mudam as constantes, mas não a ordem logarítmica.
 
-To check your understanding, wait for a new coupon, use independence and unequal probabilities.
+Para verificar seu entendimento, espere por um cupom novo, use independência e probabilidades desiguais.
 
-Collecting all coupons takes about n log n draws.
+Coletar todos os cupons leva cerca de n log n retiradas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

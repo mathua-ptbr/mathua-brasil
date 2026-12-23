@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Markov property",
-    "section": "The Markov property",
+    "label": "A propriedade de Markov",
+    "section": "A propriedade de Markov",
     "subgoals": [
-      "Condition on the present state",
-      "Detach the future from the past",
-      "Describe the chain by one-step probabilities"
+      "Condicionar ao estado presente",
+      "Desvincular o futuro do passado",
+      "Descrever a cadeia por probabilidades de um passo"
     ]
   },
   {
-    "label": "Worked: a two-step transition",
-    "section": "Worked: a two-step transition",
+    "label": "Resolvido: uma transição em dois passos",
+    "section": "Resolvido: uma transição de dois passos",
     "subgoals": [
-      "List the two routes through the intermediate state",
-      "Multiply along each route",
-      "Add the route probabilities"
+      "Listar as duas rotas pelo estado intermediário",
+      "Multiplicar ao longo de cada rota",
+      "Somar as probabilidades das rotas"
     ]
   },
   {
-    "label": "The transition matrix",
-    "section": "The transition matrix",
+    "label": "A matriz de transição",
+    "section": "A matriz de transição",
     "subgoals": [
-      "Arrange the probabilities in a matrix",
-      "Check that each row sums to one",
-      "Use powers for several steps"
+      "Organizar as probabilidades em uma matriz",
+      "Verificar que cada linha soma um",
+      "Usar potências para vários passos"
     ]
   }
 ]

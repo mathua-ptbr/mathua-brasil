@@ -1,15 +1,15 @@
-# Covariance
+# Covariância
 
-**Covariance:** a signed measure of how two variables move together, $Cov(X, Y) = E[XY] - E[X]E[Y]$.
+**Covariância:** uma medida com sinal de como duas variáveis variam juntas, $Cov(X, Y) = E[XY] - E[X]E[Y]$.
 
-## The definition
+## A definição
 
-Covariance is the average of the product of the two centred variables. Expanding the product gives the shortcut form, the mean of the product minus the product of the means, which is usually the faster computation. A positive value means the variables tend to be large together, a negative value that one tends to be large when the other is small.
+A covariância é a média do produto das duas variáveis centradas. Expandir o produto fornece a forma abreviada, a média do produto menos o produto das médias, que geralmente é o cálculo mais rápido. Um valor positivo significa que as variáveis tendem a ser grandes juntas; um valor negativo, que uma tende a ser grande quando a outra é pequena.
 
-## Worked: a joint table
+## Exemplo resolvido: uma tabela conjunta
 
-A joint mass function on the four pairs from zero to one is proportional to the weights one, one, one and seven. Only the pair with both coordinates one contributes to the product, giving $E[XY] = 0.7$, while each mean is 0.8. The covariance is $0.7 - 0.64 = 0.06$, a small positive value from a strong diagonal pull.
+Uma função de probabilidade conjunta sobre os quatro pares de zero a um é proporcional aos pesos um, um, um e sete. Apenas o par com ambas as coordenadas iguais a um contribui para o produto, dando $E[XY] = 0,7$, enquanto cada média é 0,8. A covariância é $0,7 - 0,64 = 0,06$, um pequeno valor positivo decorrente de uma forte atração diagonal.
 
-## Properties
+## Propriedades
 
-Covariance is symmetric and bilinear, so it distributes over sums and pulls out constants. The covariance of a variable with itself is its variance, and independent variables have zero covariance. These properties make covariance the natural inner product on centred variables, and they carry the whole algebra of linear combinations of variables.
+A covariância é simétrica e bilinear, de modo que se distribui sobre somas e coloca constantes em evidência. A covariância de uma variável com ela mesma é a sua variância, e variáveis independentes têm covariância zero. Essas propriedades fazem da covariância o produto interno natural sobre variáveis centradas, e elas carregam toda a álgebra das combinações lineares de variáveis.

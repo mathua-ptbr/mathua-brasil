@@ -1,15 +1,15 @@
-# The Memoryless Property
+# A Propriedade Sem Memória
 
-**Memoryless:** A lifetime is memoryless when $P(X > s + t \mid X > s) = P(X > t)$ for all positive $s$ and $t$. The geometric and exponential distributions have this property.
+**Sem memória:** Um tempo de vida é sem memória quando $P(X > s + t \mid X > s) = P(X > t)$ para todos os $s$ e $t$ positivos. As distribuições geométrica e exponencial têm essa propriedade.
 
-## No memory of the past
+## Sem memória do passado
 
-The conditional probability that the lifetime exceeds $s + t$, given that it already exceeded $s$, equals the unconditional probability of exceeding $t$. Age carries no information: a used item is as good as a new one, in the model. This is a strong assumption that fits waiting times between independent events and discrete success counts, and it is clearly false for a machine that wears out.
+A probabilidade condicional de que o tempo de vida ultrapasse $s + t$, dado que já ultrapassou $s$, é igual à probabilidade incondicional de ultrapassar $t$. A idade não carrega informação: um item usado é tão bom quanto um novo, no modelo. Essa é uma hipótese forte que se ajusta a tempos de espera entre eventos independentes e a contagens discretas de sucessos, e é claramente falsa para uma máquina que se desgasta.
 
-## Worked: the geometric distribution
+## Resolvido: a distribuição geométrica
 
-For a geometric variable counting trials until the first success, $P(X > n) = (1-p)^n$. Then $P(X > s + t \mid X > s) = (1-p)^{s+t}/(1-p)^s = (1-p)^t = P(X > t)$. The calculation works because the survival probabilities are powers, so the ratio depends only on the remaining time. The exponential distribution has the same power structure in continuous time.
+Para uma variável geométrica que conta tentativas até o primeiro sucesso, $P(X > n) = (1-p)^n$. Então $P(X > s + t \mid X > s) = (1-p)^{s+t}/(1-p)^s = (1-p)^t = P(X > t)$. O cálculo funciona porque as probabilidades de sobrevivência são potências, de modo que a razão depende apenas do tempo restante. A distribuição exponencial tem a mesma estrutura de potências no tempo contínuo.
 
-## Why only two distributions
+## Por que apenas duas distribuições
 
-The memoryless equation forces the survival function to satisfy $S(s+t) = S(s)S(t)$, and the only well-behaved nonnegative solutions are exponentials. Discrete trials give the geometric distribution; continuous time gives the exponential. This uniqueness is why the property is a strong modelling claim rather than a general convenience: adopting it commits the model to one shape.
+A equação sem memória força a função de sobrevivência a satisfazer $S(s+t) = S(s)S(t)$, e as únicas soluções não negativas bem comportadas são exponenciais. Tentativas discretas dão a distribuição geométrica; o tempo contínuo dá a exponencial. Essa unicidade é o motivo pelo qual a propriedade é uma afirmação forte de modelagem, e não uma conveniência geral: adotá-la compromete o modelo com uma única forma.

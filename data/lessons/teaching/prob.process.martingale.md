@@ -1,15 +1,15 @@
-# Martingales
+# Martingais
 
-**Martingale:** a sequence whose next value, given the whole past, has conditional expectation equal to the present value, the mathematical model of a fair game.
+**Martingal:** uma sequência cujo próximo valor, dado todo o passado, tem esperança condicional igual ao valor presente, o modelo matemático de um jogo justo.
 
-## The conditional-mean property
+## A propriedade da média condicional
 
-For a martingale the best forecast of tomorrow given everything known today is today's value. Taking expectations of the defining identity shows that the mean is constant over time, so a martingale has no drift. This is the precise sense in which a fair game offers no advantage.
+Para um martingal, a melhor previsão de amanhã, dado tudo o que se conhece hoje, é o valor de hoje. Tomar as esperanças da identidade que o define mostra que a média é constante ao longo do tempo, de modo que um martingal não tem tendência (drift). Este é o sentido preciso no qual um jogo justo não oferece vantagem.
 
-## Examples
+## Exemplos
 
-A symmetric random walk is a martingale, because each step has mean zero. The square of a symmetric walk is not, but subtracting the number of steps restores the property, since the second moment grows exactly linearly. Building a martingale out of a process is often the first step in proving a limit theorem about it.
+Uma caminhada aleatória simétrica é um martingal, porque cada passo tem média zero. O quadrado de uma caminhada simétrica não é, mas subtrair o número de passos restaura a propriedade, já que o segundo momento cresce exatamente de forma linear. Construir um martingal a partir de um processo costuma ser o primeiro passo para provar um teorema de limite sobre ele.
 
-## Optional stopping
+## Parada opcional
 
-The optional stopping theorem says that stopping a martingale at a suitable random time does not change its mean. The conditions matter: without boundedness or integrability the conclusion can fail, which is why the theorem is a common source of errors. Gambling systems that look profitable usually violate exactly these conditions.
+O teorema da parada opcional diz que parar um martingal em um instante aleatório adequado não altera sua média. As condições importam: sem limitação ou integrabilidade, a conclusão pode falhar, e é por isso que o teorema é uma fonte comum de erros. Sistemas de apostas que parecem lucrativos geralmente violam exatamente essas condições.

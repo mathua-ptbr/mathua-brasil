@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Draw Gaussian vectors",
-      "Form outer products",
-      "Sum them"
+      "Sortear vetores gaussianos",
+      "Formar produtos externos",
+      "Somá-los"
     ]
   },
   {
-    "label": "Mean",
-    "section": "Mean",
+    "label": "Média",
+    "section": "Média",
     "subgoals": [
-      "Multiply the covariance",
-      "Count the degrees of freedom",
-      "Normalise"
+      "Multiplicar a covariância",
+      "Contar os graus de liberdade",
+      "Normalizar"
     ]
   },
   {
-    "label": "Special case",
-    "section": "Special case",
+    "label": "Caso particular",
+    "section": "Caso especial",
     "subgoals": [
-      "Take one dimension",
-      "Compare with chi-squared",
-      "Match the scale"
+      "Tomar uma dimensão",
+      "Comparar com o qui-quadrado",
+      "Ajustar a escala"
     ]
   }
 ]

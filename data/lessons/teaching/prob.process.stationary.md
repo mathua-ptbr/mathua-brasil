@@ -1,15 +1,15 @@
-# Stationary Distributions
+# Distribuições estacionárias
 
-**Stationary distribution:** a probability vector $\pi$ that the transition matrix leaves unchanged, $\pi P = \pi$, so the law of the state does not vary in time.
+**Distribuição estacionária:** um vetor de probabilidades $\pi$ que a matriz de transição deixa inalterado, $\pi P = \pi$, de modo que a lei do estado não varia com o tempo.
 
-## The balance equations
+## As equações de balanço
 
-Stationarity says that the probability flowing into each state equals the probability flowing out, so the distribution is unchanged after one step. Writing the equations out and solving gives the stationary law. For a two-state chain the flow balance gives the stationary probability of state one as the upward rate divided by the sum of the two rates.
+A estacionariedade diz que a probabilidade que entra em cada estado é igual à probabilidade que sai, de modo que a distribuição permanece inalterada após um passo. Escrever as equações e resolvê-las fornece a lei estacionária. Para uma cadeia de dois estados, o balanço de fluxo dá a probabilidade estacionária do estado um como a taxa de subida dividida pela soma das duas taxas.
 
-## Worked: a two-state chain
+## Resolvido: uma cadeia de dois estados
 
-A chain moves from state zero to state one with probability nought point three and from state one to state zero with probability nought point seven. The stationary probability of state one is nought point three divided by the sum nought point three plus nought point seven, which is 0.3. At stationarity the chance of being in state one barely exceeds the chance of being in state zero because the downward rate is higher.
+Uma cadeia passa do estado zero para o estado um com probabilidade zero vírgula três e do estado um para o estado zero com probabilidade zero vírgula sete. A probabilidade estacionária do estado um é zero vírgula três dividido pela soma zero vírgula três mais zero vírgula sete, que é 0,3. Na estacionariedade, a chance de estar no estado um supera ligeiramente a chance de estar no estado zero porque a taxa de descida é maior.
 
-## Existence and uniqueness
+## Existência e unicidade
 
-A finite chain that is irreducible, meaning every state can be reached from every other, and aperiodic has a unique stationary distribution, and the distribution after many steps converges to it regardless of the starting point. If the chain is not irreducible there may be several stationary laws. These are the standard sufficient conditions for the long-run behaviour to be well defined.
+Uma cadeia finita que é irredutível, ou seja, todo estado pode ser alcançado a partir de qualquer outro, e aperiódica tem uma única distribuição estacionária, e a distribuição após muitos passos converge para ela independentemente do ponto de partida. Se a cadeia não for irredutível, pode haver várias leis estacionárias. Essas são as condições suficientes padrão para que o comportamento de longo prazo esteja bem definido.

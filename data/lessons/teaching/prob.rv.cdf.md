@@ -1,15 +1,15 @@
-# The Distribution Function
+# A Função de Distribuição
 
-**Distribution function:** $F(x) = P(X \le x)$. It is non-decreasing and right-continuous, with limit zero at minus infinity and limit one at plus infinity.
+**Função de distribuição:** $F(x) = P(X \le x)$. Ela é não decrescente e contínua à direita, com limite zero em menos infinito e limite um em mais infinito.
 
-## Accumulating probability
+## Acumulando probabilidade
 
-The distribution function gathers all the probability up to the point $x$. Monotonicity follows because the events $\{X \le x\}$ grow as $x$ increases. Right-continuity is a convention that matches the use of a closed inequality, and the two endpoint limits record that the variable is finite with probability one. Together these properties characterise distribution functions completely.
+A função de distribuição reúne toda a probabilidade até o ponto $x$. A monotonicidade decorre do fato de que os eventos $\{X \le x\}$ crescem à medida que $x$ aumenta. A continuidade à direita é uma convenção que combina com o uso de uma desigualdade fechada, e os dois limites nos extremos registram que a variável é finita com probabilidade um. Juntas, essas propriedades caracterizam completamente as funções de distribuição.
 
-## Worked: an interval
+## Resolvido: um intervalo
 
-The probability that $X$ falls in the interval $(a, b]$ is $F(b) - F(a)$, because subtracting the accumulated probability below $a$ leaves the probability of the interval ending at $b$. If the distribution function jumps at a point, the size of the jump is the probability that $X$ equals that point exactly. Continuous random variables have no jumps, so every single point has probability zero.
+A probabilidade de que $X$ caia no intervalo $(a, b]$ é $F(b) - F(a)$, porque subtrair a probabilidade acumulada abaixo de $a$ deixa a probabilidade do intervalo que termina em $b$. Se a função de distribuição salta em um ponto, o tamanho do salto é a probabilidade de que $X$ seja exatamente igual a esse ponto. Variáveis aleatórias contínuas não têm saltos, então cada ponto individual tem probabilidade zero.
 
-## Jumps and densities
+## Saltos e densidades
 
-A distribution function is a step function exactly when the random variable is discrete. It is an integral of a density, and hence continuous, when the random variable is continuous. The general distribution function may do both: a staircase with a smooth part between the steps. This is why one object, the distribution function, describes every random variable without a case split.
+Uma função de distribuição é uma função escada exatamente quando a variável aleatória é discreta. Ela é uma integral de uma densidade, e portanto contínua, quando a variável aleatória é contínua. A função de distribuição geral pode fazer as duas coisas: uma escada com uma parte suave entre os degraus. É por isso que um único objeto, a função de distribuição, descreve toda variável aleatória sem precisar separar em casos.

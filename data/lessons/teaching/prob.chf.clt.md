@@ -1,15 +1,15 @@
-# The Central Limit Theorem by Characteristic Functions
+# O Teorema Central do Limite por Funções Características
 
-**Central limit theorem by characteristic functions:** the transform of a standardised sum converges to the exponential of minus half the square, the transform of the standard normal.
+**Teorema central do limite por funções características:** a transformada de uma soma padronizada converge para a exponencial de menos metade do quadrado, a transformada da normal padrão.
 
-## Expanding the log transform
+## Expandindo o logaritmo da transformada
 
-Near the origin the logarithm of the transform of a single standardised summand is minus half the square of the parameter over the index, plus a remainder that vanishes faster. The expansion uses only the first two moments, which is why the limit depends on the summands only through their mean and variance. Independence is not even needed for the expansion step.
+Próximo da origem, o logaritmo da transformada de uma única parcela padronizada é menos metade do quadrado do parâmetro dividido pelo índice, mais um resto que tende a zero mais rapidamente. A expansão usa apenas os dois primeiros momentos, e é por isso que o limite depende das parcelas somente por meio de sua média e variância. A independência nem sequer é necessária para a etapa de expansão.
 
-## Multiplying and taking the limit
+## Multiplicando e tomando o limite
 
-Because the summands are independent, the transform of the sum is the product of the individual transforms, and taking logarithms turns that product into a sum. The sum of the quadratic terms accumulates to minus half the square, while the remainders vanish. Exponentiation returns the transform of the standard normal.
+Como as parcelas são independentes, a transformada da soma é o produto das transformadas individuais, e tomar logaritmos transforma esse produto em uma soma. A soma dos termos quadráticos acumula-se em menos metade do quadrado, enquanto os restos tendem a zero. A exponenciação retorna a transformada da normal padrão.
 
-## Identifying the limit law
+## Identificando a lei limite
 
-The limit transform is continuous at zero and is recognised as that of the standard normal. The continuity theorem then converts this pointwise convergence of transforms into weak convergence of the standardised sums. The whole proof is an analytic computation followed by a single probabilistic theorem.
+A transformada limite é contínua em zero e é reconhecida como a da normal padrão. O teorema da continuidade então converte essa convergência pontual das transformadas em convergência fraca das somas padronizadas. Toda a demonstração é um cálculo analítico seguido de um único teorema probabilístico.

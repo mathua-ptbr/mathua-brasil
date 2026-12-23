@@ -1,15 +1,15 @@
-# Random Variables
+# Variáveis Aleatórias
 
-**Random variable:** A random variable is a measurable function $X$ from the sample space $\Omega$ to the real numbers. Measurability means that every set of the form $\{X \le x\}$ is an event.
+**Variável aleatória:** Uma variável aleatória é uma função mensurável $X$ do espaço amostral $\Omega$ nos números reais. Mensurabilidade significa que todo conjunto da forma $\{X \le x\}$ é um evento.
 
-## A function, not a number
+## Uma função, não um número
 
-The word random hides the definition: a random variable is an ordinary function, and its randomness comes entirely from the probability on its domain. It assigns a real number to each outcome. Measurability ensures that the sets a probability is asked about are members of the sigma-algebra, so quantities such as $P(X \le x)$ are well defined.
+A palavra aleatória esconde a definição: uma variável aleatória é uma função comum, e seu caráter aleatório vem inteiramente da probabilidade em seu domínio. Ela associa um número real a cada resultado. A mensurabilidade garante que os conjuntos sobre os quais se pergunta uma probabilidade sejam membros da sigma-álgebra, de modo que quantidades como $P(X \le x)$ estejam bem definidas.
 
-## Worked: the indicator variable
+## Resolvido: a variável indicadora
 
-For an event $A$, the indicator $\mathbf{1}_A$ takes the value one on $A$ and zero outside. It is a random variable, and its expectation is $P(A)$. Indicators turn set statements into arithmetic and are the smallest pieces from which more complicated random variables are built by summing and scaling.
+Para um evento $A$, a indicadora $\mathbf{1}_A$ assume o valor um em $A$ e zero fora dele. É uma variável aleatória, e sua esperança é $P(A)$. As indicadoras transformam afirmações sobre conjuntos em aritmética e são as menores peças a partir das quais variáveis aleatórias mais complicadas são construídas por meio de somas e escalonamentos.
 
-## Discrete and continuous
+## Discretas e contínuas
 
-A random variable is discrete when it takes countably many values, and continuous when its distribution is given by a density. The two cases need different bookkeeping: masses for the discrete case and integrals for the continuous one. Some variables are mixed, with both a continuous part and atoms of positive probability, which is why the distribution function is the general description that covers every case.
+Uma variável aleatória é discreta quando assume uma quantidade enumerável de valores, e contínua quando sua distribuição é dada por uma densidade. Os dois casos exigem contabilidades diferentes: massas para o caso discreto e integrais para o contínuo. Algumas variáveis são mistas, com uma parte contínua e átomos de probabilidade positiva, e é por isso que a função de distribuição é a descrição geral que cobre todos os casos.

@@ -1,21 +1,21 @@
-# Reliability functions
+# Funções de confiabilidade
 
-A reliability function is the probability that a component performs its function for a stated period under stated conditions.
+Uma função de confiabilidade é a probabilidade de que um componente desempenhe sua função por um período determinado sob condições determinadas.
 
-## Definition
+## Definição
 
-Reliability at time \(t\) is the survival probability, so the two notions coincide for non-repairable components.
+A confiabilidade no tempo \(t\) é a probabilidade de sobrevivência, então as duas noções coincidem para componentes não reparáveis.
 
-## Bath tub curve
+## Curva da banheira
 
-Failure over a lifetime often combines infant mortality, a useful life and wear-out, giving a hazard that falls, stays flat and then rises.
+A falha ao longo da vida útil frequentemente combina mortalidade infantil, vida útil e desgaste, resultando em uma taxa de falha que cai, permanece constante e depois sobe.
 
-## Design
+## Projeto
 
-Redundancy raises reliability at the cost of components, and the gain depends on the failure dependence between them.
+A redundância aumenta a confiabilidade ao custo de componentes, e o ganho depende da dependência de falha entre eles.
 
-To check your understanding, fix a mission time, name the early phase and add a redundant part.
+Para verificar seu entendimento, fixe um tempo de missão, nomeie a fase inicial e adicione uma parte redundante.
 
-Reliability is survival under a stated mission.
+A confiabilidade é a sobrevivência sob uma missão determinada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um erro de sinal ou de ordem das operações, não uma aproximação.

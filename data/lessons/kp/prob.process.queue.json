@@ -1,29 +1,29 @@
 [
   {
-    "label": "Traffic intensity",
-    "section": "Traffic intensity",
+    "label": "Intensidade de tráfego",
+    "section": "Intensidade de tráfego",
     "subgoals": [
-      "Identify the data for traffic intensity",
-      "Apply the queueing processes relation",
-      "State the resulting integer for traffic intensity"
+      "Identificar os dados para a intensidade de tráfego",
+      "Aplicar a relação dos processos de filas",
+      "Indicar o número inteiro resultante para a intensidade de tráfego"
     ]
   },
   {
-    "label": "Stationary distribution",
-    "section": "Stationary distribution",
+    "label": "Distribuição estacionária",
+    "section": "Distribuição estacionária",
     "subgoals": [
-      "Identify the data for stationary distribution",
-      "Apply the queueing processes relation",
-      "State the resulting integer for stationary distribution"
+      "Identificar os dados para a distribuição estacionária",
+      "Aplicar a relação dos processos de filas",
+      "Indicar o número inteiro resultante para a distribuição estacionária"
     ]
   },
   {
-    "label": "Expected queue length",
-    "section": "Expected queue length",
+    "label": "Comprimento esperado da fila",
+    "section": "Comprimento esperado da fila",
     "subgoals": [
-      "Identify the data for expected queue length",
-      "Apply the queueing processes relation",
-      "State the resulting integer for expected queue length"
+      "Identificar os dados para o comprimento esperado da fila",
+      "Aplicar a relação dos processos de filas",
+      "Indicar o número inteiro resultante para o comprimento esperado da fila"
     ]
   }
 ]

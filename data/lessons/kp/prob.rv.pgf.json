@@ -1,29 +1,29 @@
 [
   {
-    "label": "Encoding a count distribution",
-    "section": "Encoding a count distribution",
+    "label": "Codificando uma distribuição de contagem",
+    "section": "Codificando uma distribuição de contagem",
     "subgoals": [
-      "Explain encoding a count distribution",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a codificação de uma distribuição de contagem",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Derivatives and moments",
-    "section": "Derivatives and moments",
+    "label": "Derivadas e momentos",
+    "section": "Derivadas e momentos",
     "subgoals": [
-      "Explain derivatives and moments",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar derivadas e momentos",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Sums of independent counts",
-    "section": "Sums of independent counts",
+    "label": "Somas de contagens independentes",
+    "section": "Somas de contagens independentes",
     "subgoals": [
-      "Explain sums of independent counts",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar somas de contagens independentes",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   }
 ]

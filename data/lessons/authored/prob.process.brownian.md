@@ -1,17 +1,17 @@
-# Brownian motion
+# Movimento browniano
 
-Brownian motion is the continuous-time limit of a random walk. Its increments are Gaussian, independent over disjoint intervals and stationary.
+O movimento browniano é o limite de tempo contínuo de uma caminhada aleatória. Seus incrementos são gaussianos, independentes em intervalos disjuntos e estacionários.
 
-## Gaussian increments
+## Incrementos gaussianos
 
-Standard Brownian motion starts at zero. The increment over an interval of length t has mean zero and variance t. Disjoint increments are independent, which makes the process a continuous Gaussian process.
+O movimento browniano padrão começa em zero. O incremento ao longo de um intervalo de comprimento t tem média zero e variância t. Incrementos disjuntos são independentes, o que torna o processo um processo gaussiano contínuo.
 
-## Covariance
+## Covariância
 
-The covariance of B_s and B_t is the smaller of s and t. If s is smaller, the later increment is independent of the earlier value. This covariance kernel is the defining positive-definite kernel of Brownian motion.
+A covariância de B_s e B_t é o menor entre s e t. Se s for menor, o incremento posterior é independente do valor anterior. Esse núcleo de covariância é o núcleo positivo-definido que define o movimento browniano.
 
-## Hitting probabilities
+## Probabilidades de atingimento
 
-For driftless Brownian motion started at zero, the probability of hitting a before negative b is b divided by a plus b. The scale function is linear, which makes the hitting probability a ratio of distances. Multiplying by a plus b clears the fraction.
+Para o movimento browniano sem deriva iniciado em zero, a probabilidade de atingir a antes de b negativo é b dividido por a mais b. A função de escala é linear, o que faz da probabilidade de atingimento uma razão de distâncias. Multiplicar por a mais b elimina a fração.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

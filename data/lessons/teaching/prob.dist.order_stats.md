@@ -1,15 +1,15 @@
-# Order Statistics
+# Estatísticas de ordem
 
-**Order statistics:** For observations $X_1, \dots, X_n$, the sorted values $X_{(1)} \le \cdots \le X_{(n)}$ are the order statistics. The maximum is $X_{(n)}$ and the minimum is $X_{(1)}$.
+**Estatísticas de ordem:** Para observações $X_1, \dots, X_n$, os valores ordenados $X_{(1)} \le \cdots \le X_{(n)}$ são as estatísticas de ordem. O máximo é $X_{(n)}$ e o mínimo é $X_{(1)}$.
 
-## Sorting the sample
+## Ordenando a amostra
 
-Order statistics record the positions of the observations rather than their labels. The maximum and minimum are the most-used members, and their distributions are simple for independent observations. The indicator that the maximum is at most a threshold becomes the intersection of the indicators that every observation is at most that threshold, which is where the product structure comes from.
+As estatísticas de ordem registram as posições das observações em vez de seus rótulos. O máximo e o mínimo são os membros mais utilizados, e suas distribuições são simples para observações independentes. O indicador de que o máximo é no máximo um limiar torna-se a interseção dos indicadores de que cada observação é no máximo esse limiar, e é daí que vem a estrutura de produto.
 
-## Worked: the maximum of uniforms
+## Exemplo resolvido: o máximo de uniformes
 
-If the observations are independent and uniform on the unit interval, then the maximum is at most $x$ exactly when all of them are, so its distribution function is $x^n$. For three observations the probability that the maximum is at most one half is $(1/2)^3 = 0.125$. The maximum is driven toward one as the sample grows, because it must exceed every observation.
+Se as observações são independentes e uniformes no intervalo unitário, então o máximo é no máximo $x$ exatamente quando todas elas são, de modo que sua função de distribuição é $x^n$. Para três observações, a probabilidade de que o máximo seja no máximo um meio é $(1/2)^3 = 0,125$. O máximo é empurrado em direção a um à medida que a amostra cresce, porque ele deve exceder todas as observações.
 
-## The minimum and the density
+## O mínimo e a densidade
 
-The minimum exceeds a threshold exactly when every observation does, so its distribution function is $(1 - x)^n$ on the unit interval. Differentiating an order statistic's distribution function gives its density, which for the maximum is $n x^{n-1}$. These formulas are the basis of tests and estimators that rely on extremes rather than on averages.
+O mínimo excede um limiar exatamente quando todas as observações o excedem, de modo que sua função de distribuição é $(1 - x)^n$ no intervalo unitário. Derivar a função de distribuição de uma estatística de ordem fornece sua densidade, que para o máximo é $n x^{n-1}$. Essas fórmulas são a base de testes e estimadores que dependem de extremos em vez de médias.

@@ -1,15 +1,15 @@
-# Probability Axioms
+# Axiomas de Probabilidade
 
-**Kolmogorov's axioms:** A probability on a sample space $\Omega$ is a function $P$ on the events of $\Omega$ with three properties: $P(A) \ge 0$ for every event, $P(\Omega) = 1$, and $P(\bigcup A_i) = \sum P(A_i)$ for any countable family of pairwise disjoint events.
+**Axiomas de Kolmogorov:** Uma probabilidade em um espaço amostral $\Omega$ é uma função $P$ sobre os eventos de $\Omega$ com três propriedades: $P(A) \ge 0$ para todo evento, $P(\Omega) = 1$, e $P(\bigcup A_i) = \sum P(A_i)$ para qualquer família enumerável de eventos dois a dois disjuntos.
 
-## The three axioms
+## Os três axiomas
 
-Nonnegativity says no event has a negative probability. Normalisation fixes the whole sample space at probability one. Countable additivity makes disjoint unions add, and it is the axiom that separates a genuine measure from a merely finitely additive set function. Every other rule of probability is a consequence of these three, which is why the axioms can be stated so briefly.
+A não negatividade diz que nenhum evento tem probabilidade negativa. A normalização fixa o espaço amostral inteiro com probabilidade um. A aditividade enumerável faz com que uniões disjuntas se somem, e é o axioma que separa uma medida genuína de uma função de conjunto meramente finitamente aditiva. Todas as outras regras da probabilidade são consequência desses três, e é por isso que os axiomas podem ser enunciados de forma tão breve.
 
-## Worked: the complement rule
+## Resolvido: a regra do complemento
 
-The events $A$ and its complement are disjoint and their union is $\Omega$. Countable additivity applied to this two-event family gives $P(A) + P(\text{not } A) = P(\Omega)$, and normalisation turns the right side into one. Rearranging gives $P(\text{not } A) = 1 - P(A)$. The same argument with the empty event shows that $P(\emptyset)$ is zero, because $\Omega$ and the empty set partition $\Omega$.
+Os eventos $A$ e seu complemento são disjuntos e sua união é $\Omega$. A aditividade enumerável aplicada a essa família de dois eventos dá $P(A) + P(\text{não } A) = P(\Omega)$, e a normalização transforma o lado direito em um. Reorganizando, obtém-se $P(\text{não } A) = 1 - P(A)$. O mesmo argumento com o evento vazio mostra que $P(\emptyset)$ é zero, porque $\Omega$ e o conjunto vazio particionam $\Omega$.
 
-## Consequences and independence
+## Consequências e independência
 
-Monotonicity, the inclusion-exclusion identity and the union bound all follow from the axioms. Independence does not: it is an extra modelling assumption, the equation $P(A \cap B) = P(A)P(B)$ imposed on top of the measure. Keeping the two ideas separate matters because a probability can satisfy the axioms and still fail every independence claim a careless model makes.
+A monotonicidade, a identidade da inclusão-exclusão e a cota da união decorrem todas dos axiomas. A independência não: ela é uma suposição de modelagem adicional, a equação $P(A \cap B) = P(A)P(B)$ imposta sobre a medida. Manter as duas ideias separadas é importante porque uma probabilidade pode satisfazer os axiomas e ainda assim falhar em toda afirmação de independência que um modelo descuidado faz.

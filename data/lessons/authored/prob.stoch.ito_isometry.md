@@ -1,21 +1,21 @@
-# The Ito isometry
+# A isometria de Itô
 
-The Ito isometry turns a second moment of a stochastic integral into an ordinary integral of a squared integrand.
+A isometria de Itô transforma um segundo momento de uma integral estocástica em uma integral comum de um integrando ao quadrado.
 
-## Statement
+## Enunciado
 
-For adapted \(H\), the expectation of the square of \(\int H\,dB\) equals the expectation of \(\int H^2\,dt\).
+Para \(H\) adaptado, a esperança do quadrado de \(\int H\,dB\) é igual à esperança de \(\int H^2\,dt\).
 
-## Use
+## Uso
 
-It lets a stochastic integral be treated as an \(L^2\) object, so convergence arguments apply as they do for deterministic integrals.
+Ela permite tratar uma integral estocástica como um objeto \(L^2\), de modo que argumentos de convergência se aplicam como nas integrais determinísticas.
 
-## A check
+## Uma verificação
 
-For constant \(H=c\) on \([0,t]\), the integral is \(cB_t\), whose variance is \(c^2t\).
+Para \(H=c\) constante em \([0,t]\), a integral é \(cB_t\), cuja variância é \(c^2t\).
 
-To check your understanding, square the integral, place the integral in L2 and take a constant integrand.
+Para verificar seu entendimento, eleve a integral ao quadrado, coloque a integral em L2 e tome um integrando constante.
 
-The isometry converts stochastic variance into a deterministic integral.
+A isometria converte variância estocástica em uma integral determinística.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

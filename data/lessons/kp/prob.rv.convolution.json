@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sums of independent variables",
-    "section": "Sums of independent variables",
+    "label": "Somas de variáveis independentes",
+    "section": "Somas de variáveis independentes",
     "subgoals": [
-      "Add means",
-      "Add variances under independence",
-      "Recognise families closed under sums"
+      "Somar as médias",
+      "Somar as variâncias sob independência",
+      "Reconhecer famílias fechadas sob somas"
     ]
   },
   {
-    "label": "The convolution formula",
-    "section": "The convolution formula",
+    "label": "A fórmula da convolução",
+    "section": "A fórmula da convolução",
     "subgoals": [
-      "Write the discrete convolution sum",
-      "Write the continuous convolution integral",
-      "Use independence to factor the joint law"
+      "Escrever o somatório da convolução discreta",
+      "Escrever a integral da convolução contínua",
+      "Usar a independência para fatorar a lei conjunta"
     ]
   },
   {
-    "label": "Discrete and continuous examples",
-    "section": "Discrete and continuous examples",
+    "label": "Exemplos discretos e contínuos",
+    "section": "Exemplos discretos e contínuos",
     "subgoals": [
-      "Convolve two Bernoulli variables",
-      "Describe the triangular sum of two uniforms",
-      "Identify a gamma sum of exponentials"
+      "Convoluir duas variáveis de Bernoulli",
+      "Descrever a soma triangular de duas uniformes",
+      "Identificar uma soma gama de exponenciais"
     ]
   }
 ]

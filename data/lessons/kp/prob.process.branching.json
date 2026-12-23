@@ -1,29 +1,29 @@
 [
   {
-    "label": "Offspring distribution",
-    "section": "Offspring distribution",
+    "label": "Distribuição do número de descendentes",
+    "section": "Distribuição do número de descendentes",
     "subgoals": [
-      "State the governing relation for branching processes",
-      "Identify the quantities in the offspring distribution step",
-      "Carry out the offspring distribution computation"
+      "Enunciar a relação que rege os processos de ramificação",
+      "Identificar as grandezas na etapa da distribuição do número de descendentes",
+      "Realizar o cálculo da distribuição do número de descendentes"
     ]
   },
   {
-    "label": "Extinction probability",
-    "section": "Extinction probability",
+    "label": "Probabilidade de extinção",
+    "section": "Probabilidade de extinção",
     "subgoals": [
-      "State the governing relation for branching processes",
-      "Identify the quantities in the extinction probability step",
-      "Carry out the extinction probability computation"
+      "Enunciar a relação que rege os processos de ramificação",
+      "Identificar as grandezas na etapa da probabilidade de extinção",
+      "Realizar o cálculo da probabilidade de extinção"
     ]
   },
   {
-    "label": "Generation by generation",
-    "section": "Generation by generation",
+    "label": "Geração por geração",
+    "section": "Geração por geração",
     "subgoals": [
-      "State the governing relation for branching processes",
-      "Identify the quantities in the generation by generation step",
-      "Carry out the generation by generation computation"
+      "Enunciar a relação que rege os processos de ramificação",
+      "Identificar as grandezas na etapa de geração por geração",
+      "Realizar o cálculo de geração por geração"
     ]
   }
 ]

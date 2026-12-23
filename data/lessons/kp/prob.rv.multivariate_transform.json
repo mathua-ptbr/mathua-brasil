@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Jacobian",
-    "section": "The Jacobian",
+    "label": "O jacobiano",
+    "section": "O Jacobiano",
     "subgoals": [
-      "Explain the jacobian",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar o jacobiano",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Linear changes of variable",
-    "section": "Linear changes of variable",
+    "label": "Mudanças de variável lineares",
+    "section": "Mudanças lineares de variável",
     "subgoals": [
-      "Explain linear changes of variable",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar mudanças de variável lineares",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Sums and differences",
-    "section": "Sums and differences",
+    "label": "Somas e diferenças",
+    "section": "Somas e diferenças",
     "subgoals": [
-      "Explain sums and differences",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar somas e diferenças",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convergence on almost every path",
-    "section": "Convergence on almost every path",
+    "label": "Convergência em quase todos os caminhos",
+    "section": "Convergência em quase todos os caminhos",
     "subgoals": [
-      "Fix an outcome and read a numerical sequence",
-      "Require convergence there",
-      "Collect the failures into a null set"
+      "Fixe um resultado e leia uma sequência numérica",
+      "Exija convergência nesse ponto",
+      "Reúna as falhas em um conjunto nulo"
     ]
   },
   {
-    "label": "It implies convergence in probability",
-    "section": "It implies convergence in probability",
+    "label": "Implica convergência em probabilidade",
+    "section": "Implica a convergência em probabilidade",
     "subgoals": [
-      "Derive the epsilon condition from pointwise convergence",
-      "Apply the subsequence theorem",
-      "Note that the whole sequence may still fail"
+      "Deduza a condição do épsilon a partir da convergência pontual",
+      "Aplique o teorema da subsequência",
+      "Observe que a sequência inteira ainda pode falhar"
     ]
   },
   {
-    "label": "Borel-Cantelli as the tool",
-    "section": "Borel-Cantelli as the tool",
+    "label": "Borel-Cantelli como ferramenta",
+    "section": "Borel-Cantelli como ferramenta",
     "subgoals": [
-      "Bound the tail probabilities",
-      "Sum them",
-      "Invoke Borel-Cantelli for the almost-sure statement"
+      "Limite as probabilidades da cauda",
+      "Some-as",
+      "Invoque Borel-Cantelli para a afirmação quase certa"
     ]
   }
 ]

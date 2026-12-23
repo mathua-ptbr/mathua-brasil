@@ -1,21 +1,21 @@
-# Survival functions
+# Funções de sobrevivência
 
-The survival function gives the probability that a lifetime exceeds a given time. It is one minus the distribution function.
+A função de sobrevivência fornece a probabilidade de que um tempo de vida ultrapasse um dado instante. Ela é igual a um menos a função de distribuição.
 
-## Properties
+## Propriedades
 
-Survival is non-increasing, starts at one and tends to zero, with the limit equal to the probability of immortality.
+A sobrevivência é não crescente, começa em um e tende a zero, com o limite igual à probabilidade de imortalidade.
 
-## Moments
+## Momentos
 
-The mean lifetime is the integral of the survival function over the positive half-line.
+O tempo médio de vida é a integral da função de sobrevivência sobre a semirreta positiva.
 
-## Comparison
+## Comparação
 
-Stochastic ordering compares survival functions pointwise, which is stronger than comparing means.
+A ordenação estocástica compara funções de sobrevivência ponto a ponto, o que é mais forte do que comparar médias.
 
-To check your understanding, start at one, integrate survival and compare two curves.
+Para verificar sua compreensão, comece em um, integre a sobrevivência e compare duas curvas.
 
-Survival curves encode the whole lifetime law.
+As curvas de sobrevivência codificam toda a lei do tempo de vida.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

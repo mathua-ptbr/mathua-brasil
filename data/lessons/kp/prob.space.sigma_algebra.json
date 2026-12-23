@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed under the set operations",
-    "section": "Closed under the set operations",
+    "label": "Fechado sob as operações de conjunto",
+    "section": "Fechada sob as operações de conjunto",
     "subgoals": [
-      "Show the empty set is an event",
-      "Use De Morgan for intersections",
-      "Derive differences of events"
+      "Mostrar que o conjunto vazio é um evento",
+      "Usar De Morgan para interseções",
+      "Deduzir diferenças de eventos"
     ]
   },
   {
-    "label": "Worked: the smallest and largest",
-    "section": "Worked: the smallest and largest",
+    "label": "Resolvido: a menor e a maior",
+    "section": "Resolvido: a menor e a maior",
     "subgoals": [
-      "Check the trivial sigma-algebra",
-      "Check the power set",
-      "Choose a sigma-algebra for a finite space"
+      "Verificar a sigma-álgebra trivial",
+      "Verificar o conjunto das partes",
+      "Escolher uma sigma-álgebra para um espaço finito"
     ]
   },
   {
-    "label": "Why measurability matters",
-    "section": "Why measurability matters",
+    "label": "Por que a mensurabilidade importa",
+    "section": "Por que a mensurabilidade importa",
     "subgoals": [
-      "Generate the Borel sets from intervals",
-      "See that the power set is too large",
-      "Require measurability before a probability"
+      "Gerar os conjuntos de Borel a partir de intervalos",
+      "Perceber que o conjunto das partes é grande demais",
+      "Exigir mensurabilidade antes de uma probabilidade"
     ]
   }
 ]

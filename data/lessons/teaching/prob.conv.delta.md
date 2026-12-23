@@ -1,15 +1,15 @@
-# The Delta Method
+# O Método Delta
 
-**Delta method:** when a sample mean is asymptotically normal, a differentiable transformation of it is also asymptotically normal, with variance equal to the square of the derivative times the original variance.
+**Método delta:** quando a média amostral é assintoticamente normal, uma transformação diferenciável dela também é assintoticamente normal, com variância igual ao quadrado da derivada vezes a variância original.
 
-## The first-order expansion
+## A expansão de primeira ordem
 
-Expanding the transformation in a Taylor series about the true mean gives the transformed value as the transform of the mean plus the derivative times the small error, to first order. The error is asymptotically normal, so a linear function of it is too. The derivative therefore scales the asymptotic variance by its square.
+Expandir a transformação em série de Taylor em torno da média verdadeira fornece o valor transformado como a transformação da média mais a derivada vezes o erro pequeno, até a primeira ordem. O erro é assintoticamente normal, então uma função linear dele também é. A derivada, portanto, escala a variância assintótica pelo seu quadrado.
 
-## Worked: the square
+## Exemplo resolvido: o quadrado
 
-The sample mean has mean two and variance one, and the transformation is the square. The derivative at two is four, so the asymptotic variance of the square is the derivative squared, sixteen. Squaring a noisy mean magnifies its spread by the square of the slope, which is the whole content of the method.
+A média amostral tem média dois e variância um, e a transformação é o quadrado. A derivada em dois é quatro, então a variância assintótica do quadrado é a derivada ao quadrado, dezesseis. Elevar ao quadrado uma média ruidosa amplifica sua dispersão pelo quadrado da inclinação, que é todo o conteúdo do método.
 
-## When it applies
+## Quando se aplica
 
-The transformation must be differentiable at the mean with a nonzero derivative. If the derivative vanishes the linear term disappears and the second-order term dominates, so a different limit law is needed. The method is a first-order tool, and its hypotheses are exactly the ones that make the first-order term the leading one.
+A transformação deve ser diferenciável na média com derivada não nula. Se a derivada se anula, o termo linear desaparece e o termo de segunda ordem domina, de modo que uma lei de limite diferente é necessária. O método é uma ferramenta de primeira ordem, e suas hipóteses são exatamente as que fazem o termo de primeira ordem ser o dominante.

@@ -1,21 +1,21 @@
-# The Cramer-Rao bound
+# O limite de Cramér-Rao
 
-The Cramer-Rao bound limits the variance of an unbiased estimator by the reciprocal of the Fisher information.
+O limite de Cramér-Rao limita a variância de um estimador não viesado pelo inverso da informação de Fisher.
 
-## Statement
+## Enunciado
 
-For an unbiased estimator, the variance is at least one over the Fisher information of the sample.
+Para um estimador não viesado, a variância é de pelo menos um sobre a informação de Fisher da amostra.
 
-## Fisher information
+## Informação de Fisher
 
-Information is the expected squared score, the derivative of the log likelihood with respect to the parameter.
+A informação é o valor esperado do escore ao quadrado, a derivada do logaritmo da verossimilhança em relação ao parâmetro.
 
-## Equality
+## Igualdade
 
-Equality holds when the score is proportional to the estimation error, which happens for exponential families in natural parameters.
+A igualdade vale quando o escore é proporcional ao erro de estimação, o que acontece para famílias exponenciais em parâmetros naturais.
 
-To check your understanding, assume unbiasedness, differentiate the log likelihood and relate score to error.
+Para verificar seu entendimento, suponha a ausência de viés, derive o logaritmo da verossimilhança e relacione o escore ao erro.
 
-Information sets a floor on the variance of unbiased estimators.
+A informação estabelece um piso para a variância de estimadores não viesados.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

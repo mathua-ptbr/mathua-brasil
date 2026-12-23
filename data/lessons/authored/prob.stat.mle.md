@@ -1,21 +1,21 @@
-# Maximum likelihood
+# Máxima verossimilhança
 
-The maximum likelihood estimator chooses the parameter that makes the observed sample most probable.
+O estimador de máxima verossimilhança escolhe o parâmetro que torna a amostra observada mais provável.
 
-## Definition
+## Definição
 
-The estimator maximises the likelihood, or equivalently the log likelihood, over the parameter space.
+O estimador maximiza a verossimilhança, ou de forma equivalente o logaritmo da verossimilhança, sobre o espaço paramétrico.
 
-## Properties
+## Propriedades
 
-Under regularity the estimator is consistent and asymptotically normal, with asymptotic variance given by the inverse Fisher information.
+Sob condições de regularidade, o estimador é consistente e assintoticamente normal, com variância assintótica dada pelo inverso da informação de Fisher.
 
-## Computation
+## Cálculo
 
-Setting the score to zero gives the likelihood equations, which are often solvable in closed form for exponential families.
+Igualar a função escore a zero fornece as equações de verossimilhança, que muitas vezes são solucionáveis de forma fechada para famílias exponenciais.
 
-To check your understanding, write the likelihood, use consistency and set the score to zero.
+Para verificar seu entendimento, escreva a verossimilhança, use a consistência e iguale a função escore a zero.
 
-Maximum likelihood turns a model into an estimating equation.
+A máxima verossimilhança transforma um modelo em uma equação de estimação.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

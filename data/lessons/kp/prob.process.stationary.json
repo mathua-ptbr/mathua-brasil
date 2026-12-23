@@ -1,29 +1,29 @@
 [
   {
-    "label": "The balance equations",
-    "section": "The balance equations",
+    "label": "As equações de balanço",
+    "section": "As equações de balanço",
     "subgoals": [
-      "Write the flow balance for each state",
-      "Solve the linear equations",
-      "Normalise the solution to a probability vector"
+      "Escrever o balanço de fluxo para cada estado",
+      "Resolver as equações lineares",
+      "Normalizar a solução para um vetor de probabilidades"
     ]
   },
   {
-    "label": "Worked: a two-state chain",
-    "section": "Worked: a two-state chain",
+    "label": "Resolvido: uma cadeia de dois estados",
+    "section": "Resolvido: uma cadeia de dois estados",
     "subgoals": [
-      "Read the upward and downward rates",
-      "Divide the upward rate by their sum",
-      "Report the stationary probability"
+      "Ler as taxas de subida e de descida",
+      "Dividir a taxa de subida pela soma delas",
+      "Indicar a probabilidade estacionária"
     ]
   },
   {
-    "label": "Existence and uniqueness",
-    "section": "Existence and uniqueness",
+    "label": "Existência e unicidade",
+    "section": "Existência e unicidade",
     "subgoals": [
-      "Require irreducibility",
-      "Require aperiodicity",
-      "Conclude uniqueness and convergence"
+      "Exigir irredutibilidade",
+      "Exigir aperiocidade",
+      "Concluir unicidade e convergência"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Fix a mission time",
-      "Read the survival probability",
-      "State the conditions"
+      "Fixar um tempo de missão",
+      "Ler a probabilidade de sobrevivência",
+      "Enunciar as condições"
     ]
   },
   {
-    "label": "Bath tub curve",
-    "section": "Bath tub curve",
+    "label": "Curva da banheira",
+    "section": "Curva da banheira",
     "subgoals": [
-      "Name the early phase",
-      "Name the useful life",
-      "Name the wear-out phase"
+      "Nomear a fase inicial",
+      "Nomear a vida útil",
+      "Nomear a fase de desgaste"
     ]
   },
   {
-    "label": "Design",
-    "section": "Design",
+    "label": "Projeto",
+    "section": "Projeto",
     "subgoals": [
-      "Add a redundant part",
-      "Assume independence",
-      "Compare reliability"
+      "Adicionar uma peça redundante",
+      "Supor independência",
+      "Comparar a confiabilidade"
     ]
   }
 ]

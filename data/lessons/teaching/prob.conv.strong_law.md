@@ -1,15 +1,15 @@
-# The Strong Law of Large Numbers
+# A Lei Forte dos Grandes Números
 
-**Strong law of large numbers:** independent, identically distributed observations with a finite mean have a sample mean that converges to that mean almost surely.
+**Lei forte dos grandes números:** observações independentes e identicamente distribuídas com média finita têm média amostral que converge para essa média quase certamente.
 
-## The almost-sure statement
+## A afirmação quase certa
 
-The strong law strengthens the weak law by making the convergence almost sure rather than merely in probability. For almost every outcome the running averages settle down to the population mean, not just typically. The conclusion is therefore about the whole sequence at once.
+A lei forte reforça a lei fraca ao tornar a convergência quase certa, e não apenas em probabilidade. Para quase todo resultado, as médias acumuladas se estabilizam na média populacional, não apenas tipicamente. A conclusão, portanto, diz respeito a toda a sequência de uma só vez.
 
-## The hypotheses
+## As hipóteses
 
-Independence, identical distribution and a finite mean are enough. A finite variance is not required, even though it makes the proof easier. This economy of assumptions is one of the reasons the strong law is regarded as the definitive statement about sample averages.
+Independência, distribuição idêntica e média finita são suficientes. Não se exige variância finita, ainda que ela facilite a demonstração. Essa economia de hipóteses é uma das razões pelas quais a lei forte é considerada a afirmação definitiva sobre médias amostrais.
 
-## Failure without a mean
+## Falha sem média
 
-When the mean does not exist the strong law can fail. The Cauchy distribution is the standard example: it is symmetric, yet its sample average never settles down, because the heavy tails keep producing large observations that reset the running mean. A finite mean is not a technical convenience; it is what the theorem is about.
+Quando a média não existe, a lei forte pode falhar. A distribuição de Cauchy é o exemplo padrão: ela é simétrica, mas sua média amostral nunca se estabiliza, porque as caudas pesadas continuam produzindo observações grandes que redefinem a média acumulada. Uma média finita não é uma conveniência técnica; é justamente o objeto do teorema.

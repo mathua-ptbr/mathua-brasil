@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reliability",
-    "section": "Reliability",
+    "label": "Confiabilidade",
+    "section": "Confiabilidade",
     "subgoals": [
-      "Multiply the failure probabilities",
-      "Subtract from one",
-      "Read the reliability"
+      "Multiplique as probabilidades de falha",
+      "Subtraia de um",
+      "Leia a confiabilidade"
     ]
   },
   {
-    "label": "Two components",
-    "section": "Two components",
+    "label": "Dois componentes",
+    "section": "Dois componentes",
     "subgoals": [
-      "Add the reliabilities",
-      "Subtract the overlap",
-      "Compare with one component"
+      "Some as confiabilidades",
+      "Subtraia a interseção",
+      "Compare com um componente"
     ]
   },
   {
-    "label": "Limit",
-    "section": "Limit",
+    "label": "Limite",
+    "section": "Limite",
     "subgoals": [
-      "Add a component",
-      "Multiply the failures",
-      "Watch the diminishing gain"
+      "Adicione um componente",
+      "Multiplique as falhas",
+      "Observe o ganho decrescente"
     ]
   }
 ]

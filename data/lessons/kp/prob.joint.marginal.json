@@ -1,29 +1,29 @@
 [
   {
-    "label": "Summing out a variable",
-    "section": "Summing out a variable",
+    "label": "Somar sobre uma variável",
+    "section": "Somando uma variável",
     "subgoals": [
-      "Sum the joint over the other coordinate",
-      "Read a row or column total",
-      "Recognise the margin as a one-variable law"
+      "Somar a conjunta sobre a outra coordenada",
+      "Ler o total de uma linha ou coluna",
+      "Reconhecer a marginal como uma lei de uma variável"
     ]
   },
   {
-    "label": "Worked: a joint table",
-    "section": "Worked: a joint table",
+    "label": "Resolvido: uma tabela conjunta",
+    "section": "Resolvido: uma tabela conjunta",
     "subgoals": [
-      "Add the weights with X equal to one",
-      "Divide by the total",
-      "Report the marginal probability"
+      "Somar os pesos com X igual a um",
+      "Dividir pelo total",
+      "Reportar a probabilidade marginal"
     ]
   },
   {
-    "label": "Marginals do not determine the joint",
-    "section": "Marginals do not determine the joint",
+    "label": "As marginais não determinam a conjunta",
+    "section": "As marginais não determinam a conjunta",
     "subgoals": [
-      "Produce two joints with the same margins",
-      "Compare their off-diagonal mass",
-      "Conclude that the joint is not recoverable from the margins"
+      "Produzir duas conjuntas com as mesmas marginais",
+      "Comparar suas massas fora da diagonal",
+      "Concluir que a conjunta não é recuperável a partir das marginais"
     ]
   }
 ]

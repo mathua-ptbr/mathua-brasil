@@ -1,15 +1,15 @@
-# Transition Matrices
+# Matrizes de transição
 
-**Transition matrix:** the matrix $P$ whose row $i$, column $j$ entry is the probability of moving from state $i$ to state $j$, with every row summing to one.
+**Matriz de transição:** a matriz $P$ cuja entrada da linha $i$ e coluna $j$ é a probabilidade de passar do estado $i$ para o estado $j$, com cada linha somando um.
 
-## Row stochastic matrices
+## Matrizes estocásticas por linhas
 
-A transition matrix is row stochastic: its entries are nonnegative and each row adds to one. The row sums to one because from a given state the chain moves somewhere with probability one. Matrices of this kind preserve the property of being a probability vector, which is why multiplying a distribution by the matrix produces another distribution.
+Uma matriz de transição é estocástica por linhas: suas entradas são não negativas e cada linha soma um. A linha soma um porque, a partir de um dado estado, a cadeia se move para algum lugar com probabilidade um. Matrizes desse tipo preservam a propriedade de ser um vetor de probabilidades, e é por isso que multiplicar uma distribuição pela matriz produz outra distribuição.
 
-## Worked: one step forward
+## Resolvido: um passo à frente
 
-A chain starts with probability one half in each state, and from state zero the chance of moving to state one is nought point four, while from state one the chance of staying is nought point eight. The probability of being in state one after one step is one half times nought point four plus one half times nought point eight, which is 0.6. The new distribution is the old one multiplied by the matrix.
+Uma cadeia começa com probabilidade um meio em cada estado, e do estado zero a chance de passar para o estado um é zero vírgula quatro, enquanto do estado um a chance de permanecer é zero vírgula oito. A probabilidade de estar no estado um após um passo é um meio vezes zero vírgula quatro mais um meio vezes zero vírgula oito, que é 0,6. A nova distribuição é a antiga multiplicada pela matriz.
 
-## Powers give multi-step probabilities
+## As potências dão probabilidades de vários passos
 
-The row $i$, column $j$ entry of the matrix power counts all the routes of that many steps from $i$ to $j$, weighted by their probabilities. Adding over the intermediate states is exactly matrix multiplication. Thus the whole multi-step structure of the chain is encoded in the powers of a single matrix.
+A entrada da linha $i$ e coluna $j$ da potência da matriz conta todas as rotas com essa quantidade de passos de $i$ até $j$, ponderadas por suas probabilidades. Somar sobre os estados intermediários é exatamente a multiplicação de matrizes. Assim, toda a estrutura de vários passos da cadeia está codificada nas potências de uma única matriz.

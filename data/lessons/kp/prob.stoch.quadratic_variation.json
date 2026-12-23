@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Sum squared increments",
-      "Take the mesh to zero",
-      "Identify the limit"
+      "Somar os incrementos ao quadrado",
+      "Levar a malha a zero",
+      "Identificar o limite"
     ]
   },
   {
-    "label": "Why it matters",
-    "section": "Why it matters",
+    "label": "Por que isso importa",
+    "section": "Por que isso importa",
     "subgoals": [
-      "Compare with total variation",
-      "See which term survives",
-      "Name the correction"
+      "Comparar com a variação total",
+      "Ver qual termo sobrevive",
+      "Nomear a correção"
     ]
   },
   {
-    "label": "Computing it",
-    "section": "Computing it",
+    "label": "Calculando",
+    "section": "Como calculá-la",
     "subgoals": [
-      "Count the subintervals",
-      "Average the squared increments",
-      "Recover the time length"
+      "Contar os subintervalos",
+      "Calcular a média dos incrementos ao quadrado",
+      "Recuperar a duração de tempo"
     ]
   }
 ]

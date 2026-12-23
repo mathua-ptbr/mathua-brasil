@@ -1,34 +1,33 @@
-# Conditional Densities
+# Densidades Condicionais
 
-This lesson develops the definition, the main calculation and the interpretation of the idea.
+Esta aula desenvolve a definição, o cálculo principal e a interpretação da ideia.
 
-## Conditioning on a continuous value
+## Condicionar a um valor contínuo
 
-For jointly continuous variables, the conditional density of $X$ given $Y=y$ is
+Para variáveis conjuntamente contínuas, a densidade condicional de $X$ dado $Y=y$ é
 
 $$f_{X\mid Y}(x\mid y)=\frac{f_{X,Y}(x,y)}{f_Y(y)},$$
 
-provided the marginal density $f_Y(y)$ is positive. The definition mirrors conditional probability, but the denominator is a density rather than a probability.
+desde que a densidade marginal $f_Y(y)$ seja positiva. A definição espelha a probabilidade condicional, mas o denominador é uma densidade, e não uma probabilidade.
 
-Because the conditioning event has probability zero, the conditional density is defined as a limit. The formula is the practical form: divide the joint density by the marginal density at the fixed value of $Y$.
+Como o evento condicionante tem probabilidade zero, a densidade condicional é definida como um limite. A fórmula é a forma prática: divida a densidade conjunta pela densidade marginal no valor fixado de $Y$.
 
-## A conditional mean
+## Uma média condicional
 
-The conditional expectation given $Y=y$ is
+A esperança condicional dado $Y=y$ é
 
 $$E[X\mid Y=y]=\int x\,f_{X\mid Y}(x\mid y)\,dx.$$
 
-For a uniform conditional distribution on an interval, the mean is the midpoint. For example, if $X$ is uniform on the interval from zero to $y$, the conditional mean is $y/2$. The answer depends on $y$, so the conditional mean is a function of the conditioning value.
+Para uma distribuição condicional uniforme em um intervalo, a média é o ponto médio. Por exemplo, se $X$ é uniforme no intervalo de zero a $y$, a média condicional é $y/2$. A resposta depende de $y$, então a média condicional é uma função do valor condicionante.
 
-A conditional probability is found the same way, by integrating the conditional density over the event of interest.
+Uma probabilidade condicional é obtida da mesma forma, integrando a densidade condicional sobre o evento de interesse.
 
-## Independence through densities
+## Independência por meio das densidades
 
-Two continuous variables are independent exactly when their joint density factors:
+Duas variáveis contínuas são independentes exatamente quando sua densidade conjunta se fatora:
 
 $$f_{X,Y}(x,y)=f_X(x)f_Y(y)$$
 
-for almost every pair. Equivalently, the conditional density of $X$ given $Y=y$ does not depend on $y$.
+para quase todo par. De modo equivalente, a densidade condicional de $X$ dado $Y=y$ não depende de $y$.
 
-A rectangular support with a constant joint density is the simplest independent case. A triangular support usually signals dependence, because the allowable range of one variable changes with the other.
-
+Um suporte retangular com densidade conjunta constante é o caso independente mais simples. Um suporte triangular geralmente sinaliza dependência, porque o intervalo admissível de uma variável muda com a outra.

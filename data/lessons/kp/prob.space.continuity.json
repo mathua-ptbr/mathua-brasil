@@ -1,29 +1,29 @@
 [
   {
-    "label": "Increasing sequences",
-    "section": "Increasing sequences",
+    "label": "Sequências crescentes",
+    "section": "Sequências crescentes",
     "subgoals": [
-      "Write the union as disjoint increments",
-      "Sum the increments with additivity",
-      "Recognise the partial sums as P(A_n)"
+      "Escrever a união como incrementos disjuntos",
+      "Somar os incrementos com a aditividade",
+      "Reconhecer as somas parciais como P(A_n)"
     ]
   },
   {
-    "label": "Worked: a geometric union",
-    "section": "Worked: a geometric union",
+    "label": "Resolvido: uma união geométrica",
+    "section": "Exemplo resolvido: uma união geométrica",
     "subgoals": [
-      "Identify the nested events",
-      "Take the limit of the probabilities",
-      "Read the union probability"
+      "Identificar os eventos encaixados",
+      "Tomar o limite das probabilidades",
+      "Ler a probabilidade da união"
     ]
   },
   {
-    "label": "Continuity from above",
-    "section": "Continuity from above",
+    "label": "Continuidade por cima",
+    "section": "Continuidade por cima",
     "subgoals": [
-      "Complement a decreasing sequence",
-      "Require the first probability to be finite",
-      "Take the limit of the intersections"
+      "Complementar uma sequência decrescente",
+      "Exigir que a primeira probabilidade seja finita",
+      "Tomar o limite das interseções"
     ]
   }
 ]

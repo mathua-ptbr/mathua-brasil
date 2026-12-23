@@ -1,21 +1,21 @@
-# Copulas
+# Cópulas
 
-A copula separates the dependence structure of a random vector from its marginal distributions.
+Uma cópula separa a estrutura de dependência de um vetor aleatório de suas distribuições marginais.
 
-## Sklar's theorem
+## Teorema de Sklar
 
-Every joint distribution can be written as a copula evaluated at the marginal distribution functions.
+Toda distribuição conjunta pode ser escrita como uma cópula calculada nas funções de distribuição marginais.
 
-## Gaussian copula
+## Cópula gaussiana
 
-The Gaussian copula applies the normal joint distribution to transformed uniforms, giving a dependence model with arbitrary margins.
+A cópula gaussiana aplica a distribuição normal conjunta a uniformes transformados, fornecendo um modelo de dependência com marginais arbitrárias.
 
-## Invariance
+## Invariância
 
-Copulas are invariant under strictly increasing transformations of each coordinate, so they capture rank dependence only.
+As cópulas são invariantes sob transformações estritamente crescentes de cada coordenada, de modo que capturam apenas a dependência de postos.
 
-To check your understanding, apply the marginal CDFs, transform to uniforms and transform one coordinate.
+Para verificar seu entendimento, aplique as funções de distribuição marginais, transforme em uniformes e transforme uma coordenada.
 
-A copula is dependence without margins.
+Uma cópula é dependência sem marginais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

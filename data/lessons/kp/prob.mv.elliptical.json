@@ -1,29 +1,29 @@
 [
   {
-    "label": "Representation",
-    "section": "Representation",
+    "label": "Representação",
+    "section": "Representação",
     "subgoals": [
-      "Pick a random direction",
-      "Scale it",
-      "Add the location"
+      "Escolher uma direção aleatória",
+      "Escalar essa direção",
+      "Adicionar a localização"
     ]
   },
   {
-    "label": "Covariance",
-    "section": "Covariance",
+    "label": "Covariância",
+    "section": "Covariância",
     "subgoals": [
-      "Compute the scale moment",
-      "Multiply the matrix",
-      "Read the shape"
+      "Calcular o momento de escala",
+      "Multiplicar a matriz",
+      "Ler a forma"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Name a Gaussian case",
-      "Name a heavy-tailed case",
-      "Compare the tails"
+      "Nomear um caso gaussiano",
+      "Nomear um caso de cauda pesada",
+      "Comparar as caudas"
     ]
   }
 ]

@@ -1,25 +1,25 @@
-# The Binomial Distribution
+# A Distribuição Binomial
 
-**The binomial distribution** counts successes in a fixed number of independent trials with the same success probability.
+**A distribuição binomial** conta sucessos em um número fixo de tentativas independentes com a mesma probabilidade de sucesso.
 
-## Bernoulli trials
+## Ensaios de Bernoulli
 
-A Bernoulli trial has two outcomes, usually called success and failure. Repeat the trial $n$ times, independently, with success probability $p$ on every trial. The random variable $X$ records the total number of successes. Its possible values are the integers from 0 to $n$.
+Um ensaio de Bernoulli tem dois resultados, geralmente chamados de sucesso e fracasso. Repita o ensaio $n$ vezes, de forma independente, com probabilidade de sucesso $p$ em cada tentativa. A variável aleatória $X$ registra o número total de sucessos. Seus valores possíveis são os números inteiros de 0 a $n$.
 
-The order of the successes does not matter for the count, but different orders are different outcomes. For example, with three trials the sequences $SFF$, $FSF$ and $FFS$ all produce one success, so the probability of exactly one success is three times the probability of any one sequence.
+A ordem dos sucessos não importa para a contagem, mas ordens diferentes são resultados diferentes. Por exemplo, com três tentativas as sequências $SFF$, $FSF$ e $FFS$ produzem todas um sucesso, então a probabilidade de exatamente um sucesso é três vezes a probabilidade de qualquer uma das sequências.
 
-## The binomial probability formula
+## A fórmula da probabilidade binomial
 
-The number of sequences with exactly $k$ successes is the binomial coefficient
+O número de sequências com exatamente $k$ sucessos é o coeficiente binomial
 $$\binom{n}{k} = \frac{n!}{k!(n-k)!}.$$
-Each such sequence has probability $p^k(1-p)^{n-k}$, so
+Cada uma dessas sequências tem probabilidade $p^k(1-p)^{n-k}$, logo
 $$P(X=k) = \binom{n}{k} p^k(1-p)^{n-k}.$$
-For five trials with success probability 0.4, the chance of exactly two successes is
-$$\binom{5}{2}(0.4)^2(0.6)^3 = 10 \cdot 0.16 \cdot 0.216 = 0.3456.$$
-The binomial coefficients account for all orderings and the powers account for the successes and failures.
+Para cinco tentativas com probabilidade de sucesso 0,4, a chance de exatamente dois sucessos é
+$$\binom{5}{2}(0,4)^2(0,6)^3 = 10 \cdot 0,16 \cdot 0,216 = 0,3456.$$
+Os coeficientes binomiais contabilizam todos os ordenamentos e as potências contabilizam os sucessos e os fracassos.
 
-## Mean and variance
+## Média e variância
 
-The mean number of successes is $np$. The variance is $np(1-p)$, and the standard deviation is its square root. These formulas come from adding $n$ independent Bernoulli variables, each with mean $p$ and variance $p(1-p)$.
+O número médio de sucessos é $np$. A variância é $np(1-p)$, e o desvio padrão é a sua raiz quadrada. Essas fórmulas vêm da soma de $n$ variáveis de Bernoulli independentes, cada uma com média $p$ e variância $p(1-p)$.
 
-The variance is largest when $p=0.5$ and shrinks toward zero as $p$ approaches 0 or 1. A binomial count is therefore most predictable when the trials are strongly biased and least predictable when success and failure are equally likely.
+A variância é maior quando $p=0,5$ e diminui em direção a zero conforme $p$ se aproxima de 0 ou 1. Uma contagem binomial é, portanto, mais previsível quando as tentativas são fortemente enviesadas e menos previsível quando sucesso e fracasso são igualmente prováveis.

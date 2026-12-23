@@ -1,15 +1,15 @@
-# Marginal Distributions
+# Distribuições marginais
 
-**Marginal distribution:** the distribution of one variable of a pair, obtained by summing the joint mass function over all values of the other variable, or integrating the joint density over it.
+**Distribuição marginal:** a distribuição de uma variável de um par, obtida somando a função de probabilidade conjunta sobre todos os valores da outra variável, ou integrando a densidade conjunta em relação a ela.
 
-## Summing out a variable
+## Somando uma variável
 
-For a discrete pair the marginal of $X$ is $p_X(x) = \sum_y p(x, y)$, and the marginal of $Y$ is the symmetric sum. In the continuous case the sum becomes an integral over the other coordinate. The operation simply forgets the second variable, collapsing a table onto one of its margins, and what remains is a genuine one-variable distribution.
+Para um par discreto, a marginal de $X$ é $p_X(x) = \sum_y p(x, y)$, e a marginal de $Y$ é a soma simétrica. No caso contínuo, a soma se torna uma integral em relação à outra coordenada. A operação simplesmente esquece a segunda variável, colapsando uma tabela sobre uma de suas margens, e o que resta é uma distribuição genuína de uma única variável.
 
-## Worked: a joint table
+## Resolvido: uma tabela conjunta
 
-A joint mass function on the four pairs from zero to one is proportional to the weights one, two, three and four. The weights sum to ten, and the pairs with $X = 1$ carry the last two weights, so the marginal probability that $X$ is one is $(3 + 4)/10 = 0.7$. Adding a column of the table is the whole computation.
+Uma função de probabilidade conjunta sobre os quatro pares de zero a um é proporcional aos pesos um, dois, três e quatro. Os pesos somam dez, e os pares com $X = 1$ carregam os dois últimos pesos, então a probabilidade marginal de que $X$ seja um é $(3 + 4)/10 = 0,7$. Somar uma coluna da tabela é todo o cálculo.
 
-## Marginals do not determine the joint
+## As marginais não determinam a conjunta
 
-Two different joint distributions can share the same pair of marginals, so the margins alone do not describe the dependence. For example, a joint law concentrated on the diagonal and an independent law with the same margins both have those margins, yet they assign very different mass to the off-diagonal cells. The joint law carries strictly more information than the two margins together.
+Duas distribuições conjuntas diferentes podem compartilhar o mesmo par de marginais, então as margens sozinhas não descrevem a dependência. Por exemplo, uma lei conjunta concentrada na diagonal e uma lei independente com as mesmas margens têm ambas essas margens, mas atribuem massas bem diferentes às células fora da diagonal. A lei conjunta carrega estritamente mais informação do que as duas margens juntas.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Third and fourth moments",
-    "section": "Third and fourth moments",
+    "label": "Terceiro e quarto momentos",
+    "section": "Terceiro e quarto momentos",
     "subgoals": [
-      "Explain third and fourth moments",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar o terceiro e o quarto momentos",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Reading skewness",
-    "section": "Reading skewness",
+    "label": "Interpretação da assimetria",
+    "section": "Interpretando a assimetria",
     "subgoals": [
-      "Explain reading skewness",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a interpretação da assimetria",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Excess kurtosis",
-    "section": "Excess kurtosis",
+    "label": "Curtose em excesso",
+    "section": "Curtose em excesso",
     "subgoals": [
-      "Explain excess kurtosis",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a curtose em excesso",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   }
 ]

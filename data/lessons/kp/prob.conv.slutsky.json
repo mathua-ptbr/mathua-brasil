@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mixing the two modes",
-    "section": "Mixing the two modes",
+    "label": "Misturando os dois modos",
+    "section": "Misturando os dois modos",
     "subgoals": [
-      "Let one factor converge weakly",
-      "Let the other converge to a constant",
-      "Combine them in the limit"
+      "Deixe um fator convergir fracamente",
+      "Deixe o outro convergir para uma constante",
+      "Combine-os no limite"
     ]
   },
   {
-    "label": "Replacing a random scale",
-    "section": "Replacing a random scale",
+    "label": "Substituindo uma escala aleatória",
+    "section": "Substituindo uma escala aleatória",
     "subgoals": [
-      "Estimate the scale consistently",
-      "Replace it by its limit",
-      "Keep the distributional limit of the ratio"
+      "Estime a escala de forma consistente",
+      "Substitua-a pelo seu limite",
+      "Mantenha o limite em distribuição da razão"
     ]
   },
   {
-    "label": "From continuous mapping",
-    "section": "From continuous mapping",
+    "label": "A partir da aplicação contínua",
+    "section": "A partir da aplicação contínua",
     "subgoals": [
-      "Apply the continuous mapping theorem",
-      "Insert the constant limit",
-      "Use tightness for the product"
+      "Aplique o teorema da aplicação contínua",
+      "Insira o limite constante",
+      "Use a tensão para o produto"
     ]
   }
 ]

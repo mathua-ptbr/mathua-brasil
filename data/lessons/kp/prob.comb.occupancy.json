@@ -1,29 +1,29 @@
 [
   {
-    "label": "Empty boxes",
-    "section": "Empty boxes",
+    "label": "Caixas vazias",
+    "section": "Caixas vazias",
     "subgoals": [
-      "Fix a box",
-      "Compute emptiness",
-      "Sum over boxes"
+      "Fixar uma caixa",
+      "Calcular a probabilidade de estar vazia",
+      "Somar sobre as caixas"
     ]
   },
   {
-    "label": "Poisson limit",
-    "section": "Poisson limit",
+    "label": "Limite de Poisson",
+    "section": "Limite de Poisson",
     "subgoals": [
-      "Let both counts grow",
-      "Approximate by a Poisson mean",
-      "Use independence"
+      "Deixar ambas as contagens crescerem",
+      "Aproximar por uma média de Poisson",
+      "Usar a independência"
     ]
   },
   {
-    "label": "Maximum load",
-    "section": "Maximum load",
+    "label": "Carga máxima",
+    "section": "Carga máxima",
     "subgoals": [
-      "Compare n balls with n boxes",
-      "Find the largest pile",
-      "Read the log-log rate"
+      "Comparar n bolas com n caixas",
+      "Encontrar a maior pilha",
+      "Ler a taxa log-log"
     ]
   }
 ]

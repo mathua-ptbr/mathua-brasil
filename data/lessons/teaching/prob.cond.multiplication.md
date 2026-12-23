@@ -1,15 +1,15 @@
-# The Multiplication Rule
+# A Regra da Multiplicação
 
-**Multiplication rule:** For events with $P(A)$ positive, $P(A \cap B) = P(A) \cdot P(B \mid A)$.
+**Regra da multiplicação:** Para eventos com $P(A)$ positivo, $P(A \cap B) = P(A) \cdot P(B \mid A)$.
 
-## Conditioning step by step
+## Condicionando passo a passo
 
-The conditional probability $P(B \mid A)$ rescales the probability of $B$ by restricting attention to the outcomes in $A$. Multiplying back by $P(A)$ restores the correct scale and returns the joint probability. This is the definition of conditional probability read in reverse, and it is the first step of every chain-rule calculation on a tree of events.
+A probabilidade condicional $P(B \mid A)$ reescala a probabilidade de $B$ restringindo a atenção aos resultados em $A$. Multiplicar de volta por $P(A)$ restaura a escala correta e retorna a probabilidade conjunta. Esta é a definição de probabilidade condicional lida ao contrário, e é o primeiro passo de todo cálculo pela regra da cadeia em uma árvore de eventos.
 
-## Worked: drawing without replacement
+## Resolvido: retirada sem reposição
 
-A bag has twenty marbles, ten of them red. Of the red marbles, six are large. Drawing one marble at random, the chance it is red is $10/20$, and given that it is red the chance it is also large is $6/10$. The multiplication rule gives $P(\text{red and large}) = (10/20)(6/10) = 6/20 = 0.3$, which is simply the six large red marbles out of twenty.
+Uma sacola tem vinte bolinhas de gude, dez delas vermelhas. Das bolinhas vermelhas, seis são grandes. Retirando uma bolinha ao acaso, a chance de ela ser vermelha é $10/20$, e dado que ela é vermelha a chance de também ser grande é $6/10$. A regra da multiplicação dá $P(\text{vermelha e grande}) = (10/20)(6/10) = 6/20 = 0,3$, que é simplesmente as seis bolinhas vermelhas grandes entre vinte.
 
-## The chain rule
+## A regra da cadeia
 
-For a list of events the rule extends to $P(A \cap B \cap C) = P(A)P(B \mid A)P(C \mid A \cap B)$. Each factor conditions on everything before it, so the product telescopes to the probability of the intersection. The chain rule is what lets a model factor a complicated joint distribution into a sequence of simpler conditional pieces, one decision at a time.
+Para uma lista de eventos a regra se estende a $P(A \cap B \cap C) = P(A)P(B \mid A)P(C \mid A \cap B)$. Cada fator condiciona a tudo que vem antes dele, de modo que o produto se telescopa na probabilidade da interseção. A regra da cadeia é o que permite a um modelo fatorar uma distribuição conjunta complicada em uma sequência de partes condicionais mais simples, uma decisão de cada vez.

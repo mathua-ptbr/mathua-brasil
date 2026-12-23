@@ -1,29 +1,29 @@
 [
   {
-    "label": "Steps and partial sums",
-    "section": "Steps and partial sums",
+    "label": "Passos e somas parciais",
+    "section": "Passos e somas parciais",
     "subgoals": [
-      "Take one step's mean and variance",
-      "Add the contributions across steps",
-      "See the linear growth"
+      "Obter a média e a variância de um passo",
+      "Somar as contribuições ao longo dos passos",
+      "Observar o crescimento linear"
     ]
   },
   {
-    "label": "Worked: variance after several steps",
-    "section": "Worked: variance after several steps",
+    "label": "Resolvido: variância após vários passos",
+    "section": "Resolvido: variância após vários passos",
     "subgoals": [
-      "Compute the per-step variance",
-      "Multiply by the number of steps",
-      "Report the variance of the sum"
+      "Calcular a variância por passo",
+      "Multiplicar pelo número de passos",
+      "Indicar a variância da soma"
     ]
   },
   {
-    "label": "Recurrence and transience",
-    "section": "Recurrence and transience",
+    "label": "Recorrência e transiência",
+    "section": "Recorrência e transitoriedade",
     "subgoals": [
-      "State recurrence in one dimension",
-      "Note recurrence in two",
-      "Note transience in three"
+      "Enunciar a recorrência em uma dimensão",
+      "Observar a recorrência em duas",
+      "Observar a transiência em três"
     ]
   }
 ]

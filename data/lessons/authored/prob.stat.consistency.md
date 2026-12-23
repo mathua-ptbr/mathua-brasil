@@ -1,21 +1,21 @@
-# Consistency
+# Consistência
 
-An estimator is consistent when it converges in probability to the parameter as the sample grows.
+Um estimador é consistente quando converge em probabilidade para o parâmetro à medida que a amostra cresce.
 
-## Definition
+## Definição
 
-Consistency requires that for every positive tolerance, the probability of an error larger than that tolerance tends to zero.
+A consistência exige que, para toda tolerância positiva, a probabilidade de um erro maior que essa tolerância tenda a zero.
 
-## Sufficient conditions
+## Condições suficientes
 
-Vanishing bias and vanishing variance together imply consistency by Chebyshev's inequality.
+Viés que tende a zero e variância que tende a zero juntos implicam consistência pela desigualdade de Chebyshev.
 
-## Failure
+## Falha
 
-An estimator can be unbiased at every sample size and still fail to converge if its variance does not shrink.
+Um estimador pode ser não viesado em todos os tamanhos de amostra e ainda assim não convergir se sua variância não diminuir.
 
-To check your understanding, fix a tolerance, send the bias to zero and keep the estimator unbiased.
+Para verificar seu entendimento, fixe uma tolerância, faça o viés tender a zero e mantenha o estimador não viesado.
 
-Consistency is a large-sample statement about concentration.
+A consistência é uma afirmação de grandes amostras sobre concentração.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

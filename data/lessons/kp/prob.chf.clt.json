@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expanding the log transform",
-    "section": "Expanding the log transform",
+    "label": "Expandindo a transformação logarítmica",
+    "section": "Expandindo o logaritmo da transformada",
     "subgoals": [
-      "Expand the log transform near zero",
-      "Keep the quadratic term",
-      "Discard the higher-order remainder"
+      "Expandir a transformação logarítmica perto de zero",
+      "Manter o termo quadrático",
+      "Descartar o resto de ordem superior"
     ]
   },
   {
-    "label": "Multiplying and taking the limit",
-    "section": "Multiplying and taking the limit",
+    "label": "Multiplicando e tomando o limite",
+    "section": "Multiplicando e tomando o limite",
     "subgoals": [
-      "Multiply the transforms of the summands",
-      "Sum their logarithms",
-      "Exponentiate the limit"
+      "Multiplicar as transformações das parcelas",
+      "Somar seus logaritmos",
+      "Exponenciar o limite"
     ]
   },
   {
-    "label": "Identifying the limit law",
-    "section": "Identifying the limit law",
+    "label": "Identificando a lei limite",
+    "section": "Identificando a lei limite",
     "subgoals": [
-      "Recognise the limit transform",
-      "Apply the continuity theorem",
-      "Conclude weak convergence to the normal"
+      "Reconhecer a transformação limite",
+      "Aplicar o teorema da continuidade",
+      "Concluir a convergência fraca para a normal"
     ]
   }
 ]

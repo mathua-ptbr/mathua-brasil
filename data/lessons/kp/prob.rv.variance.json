@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spread about the mean",
-    "section": "Spread about the mean",
+    "label": "Dispersão em torno da média",
+    "section": "Dispersão em torno da média",
     "subgoals": [
-      "Subtract the mean from each value",
-      "Square and average",
-      "Expand to the second-moment form"
+      "Subtraia a média de cada valor",
+      "Eleve ao quadrado e calcule a média",
+      "Expanda para a forma do segundo momento"
     ]
   },
   {
-    "label": "Worked: a three-point pmf",
-    "section": "Worked: a three-point pmf",
+    "label": "Resolvido: uma função de probabilidade com três pontos",
+    "section": "Exemplo resolvido: uma função de probabilidade com três pontos",
     "subgoals": [
-      "Compute the mean",
-      "Compute the second moment",
-      "Subtract the mean squared"
+      "Calcule a média",
+      "Calcule o segundo momento",
+      "Subtraia o quadrado da média"
     ]
   },
   {
-    "label": "Scaling and units",
-    "section": "Scaling and units",
+    "label": "Escalas e unidades",
+    "section": "Escala e unidades",
     "subgoals": [
-      "Take the square root for units",
-      "Shift without changing variance",
-      "Scale the variance by the square"
+      "Extraia a raiz quadrada para obter as unidades",
+      "Desloque sem alterar a variância",
+      "Escale a variância pelo quadrado"
     ]
   }
 ]

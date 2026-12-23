@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sklar's theorem",
-    "section": "Sklar's theorem",
+    "label": "Teorema de Sklar",
+    "section": "Teorema de Sklar",
     "subgoals": [
-      "Apply the marginal CDFs",
-      "Evaluate the copula",
-      "Recover the joint law"
+      "Aplicar as funções de distribuição marginais",
+      "Calcular o valor da cópula",
+      "Recuperar a lei conjunta"
     ]
   },
   {
-    "label": "Gaussian copula",
-    "section": "Gaussian copula",
+    "label": "Cópula gaussiana",
+    "section": "Cópula gaussiana",
     "subgoals": [
-      "Transform to uniforms",
-      "Apply a normal joint law",
-      "Choose arbitrary margins"
+      "Transformar em uniformes",
+      "Aplicar uma lei conjunta normal",
+      "Escolher marginais arbitrárias"
     ]
   },
   {
-    "label": "Invariance",
-    "section": "Invariance",
+    "label": "Invariância",
+    "section": "Invariância",
     "subgoals": [
-      "Transform one coordinate",
-      "Keep the ranks",
-      "Keep the copula"
+      "Transformar uma coordenada",
+      "Manter os postos",
+      "Manter a cópula"
     ]
   }
 ]

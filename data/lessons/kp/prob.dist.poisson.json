@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting rare events",
-    "section": "Counting rare events",
+    "label": "Contagem de eventos raros",
+    "section": "Contando eventos raros",
     "subgoals": [
-      "Explain counting rare events",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a contagem de eventos raros",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "The Poisson formula",
-    "section": "The Poisson formula",
+    "label": "A fórmula de Poisson",
+    "section": "A fórmula de Poisson",
     "subgoals": [
-      "Explain the poisson formula",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a fórmula de Poisson",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Working with the formula",
-    "section": "Working with the formula",
+    "label": "Trabalhando com a fórmula",
+    "section": "Trabalhando com a fórmula",
     "subgoals": [
-      "Explain working with the formula",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar o trabalho com a fórmula",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   }
 ]

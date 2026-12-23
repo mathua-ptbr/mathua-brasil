@@ -1,28 +1,27 @@
-# Recurrence and Return Times
+# Recorrência e Tempos de Retorno
 
-This lesson develops the definition, the main calculation and the interpretation of the idea.
+Esta aula desenvolve a definição, o cálculo principal e a interpretação da ideia.
 
-## Returning to a state
+## Retornando a um estado
 
-A state is recurrent when a chain that starts there returns with probability one. It is transient when the return probability is less than one. Recurrence is a property of the whole chain, not of a single path, so it is computed from the transition structure.
+Um estado é recorrente quando uma cadeia que começa nele retorna com probabilidade um. Ele é transiente quando a probabilidade de retorno é menor que um. A recorrência é uma propriedade de toda a cadeia, não de um único caminho, por isso é calculada a partir da estrutura de transição.
 
-For an irreducible finite chain, every state is recurrent. Infinite chains can have transient states even when every state communicates with every other, as the simple random walk on the integers shows.
+Para uma cadeia finita irredutível, todo estado é recorrente. Cadeias infinitas podem ter estados transientes mesmo quando todo estado se comunica com todos os outros, como mostra a caminhada aleatória simples sobre os inteiros.
 
-The first return time is the number of steps until the chain comes back. Its expectation is finite for a positive recurrent state and infinite for a null recurrent state.
+O primeiro tempo de retorno é o número de passos até que a cadeia volte. Sua esperança é finita para um estado recorrente positivo e infinita para um estado recorrente nulo.
 
-## Stationary probabilities and return times
+## Probabilidades estacionárias e tempos de retorno
 
-For an irreducible positive recurrent chain with stationary distribution $\pi$, the expected return time to state $i$ is
+Para uma cadeia irredutível recorrente positiva com distribuição estacionária $\pi$, o tempo esperado de retorno ao estado $i$ é
 
 $$m_i=\frac{1}{\pi_i}.$$
 
-This is a mean over returns, not a guarantee about the next return. A state with stationary probability one quarter is visited, on average, once every four steps.
+Esta é uma média sobre os retornos, não uma garantia sobre o próximo retorno. Um estado com probabilidade estacionária de um quarto é visitado, em média, uma vez a cada quatro passos.
 
-The identity connects the long-run fraction of time spent in a state with the waiting time between visits. It is the reason a stationary distribution can be estimated by counting visits in a long simulation.
+A identidade conecta a fração de tempo de longo prazo passada em um estado com o tempo de espera entre visitas. É a razão pela qual uma distribuição estacionária pode ser estimada contando visitas em uma longa simulação.
 
-## Recurrence in practice
+## Recorrência na prática
 
-To decide recurrence from a transition matrix, look at the return probabilities and their sum. A state is recurrent exactly when the expected number of visits is infinite.
+Para decidir a recorrência a partir de uma matriz de transição, observe as probabilidades de retorno e sua soma. Um estado é recorrente exatamente quando o número esperado de visitas é infinito.
 
-For the simple symmetric random walk on the integers, the return probability is one, but the expected return time is infinite. The walk returns eventually, yet the average wait is unbounded. That distinction separates recurrence from positive recurrence and matters when a model is used to predict waiting times.
-
+Para a caminhada aleatória simples e simétrica sobre os inteiros, a probabilidade de retorno é um, mas o tempo esperado de retorno é infinito. A caminhada retorna eventualmente, porém a espera média é ilimitada. Essa distinção separa a recorrência da recorrência positiva e importa quando um modelo é usado para prever tempos de espera.

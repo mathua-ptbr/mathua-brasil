@@ -1,29 +1,29 @@
 [
   {
-    "label": "Predict step",
-    "section": "Predict step",
+    "label": "Etapa de predição",
+    "section": "Etapa de predição",
     "subgoals": [
-      "Identify the data for predict step",
-      "Apply the the kalman filter relation",
-      "State the resulting integer for predict step"
+      "Identificar os dados para a etapa de predição",
+      "Aplicar a relação do filtro de Kalman",
+      "Indicar o número inteiro resultante para a etapa de predição"
     ]
   },
   {
-    "label": "Update gain",
-    "section": "Update gain",
+    "label": "Atualizar o ganho",
+    "section": "Ganho de atualização",
     "subgoals": [
-      "Identify the data for update gain",
-      "Apply the the kalman filter relation",
-      "State the resulting integer for update gain"
+      "Identificar os dados para atualizar o ganho",
+      "Aplicar a relação do filtro de Kalman",
+      "Indicar o número inteiro resultante para atualizar o ganho"
     ]
   },
   {
-    "label": "Posterior mean",
-    "section": "Posterior mean",
+    "label": "Média a posteriori",
+    "section": "Média a posteriori",
     "subgoals": [
-      "Identify the data for posterior mean",
-      "Apply the the kalman filter relation",
-      "State the resulting integer for posterior mean"
+      "Identificar os dados para a média a posteriori",
+      "Aplicar a relação do filtro de Kalman",
+      "Indicar o número inteiro resultante para a média a posteriori"
     ]
   }
 ]

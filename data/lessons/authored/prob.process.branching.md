@@ -1,17 +1,17 @@
-# Branching processes
+# Processos de ramificação
 
-A branching process follows the size of a population in which each individual produces a random number of offspring. The offspring distribution determines the mean growth and the probability of extinction.
+Um processo de ramificação acompanha o tamanho de uma população na qual cada indivíduo gera um número aleatório de descendentes. A distribuição do número de descendentes determina o crescimento médio e a probabilidade de extinção.
 
-## Offspring distribution
+## Distribuição do número de descendentes
 
-Let the offspring counts have probabilities p0, p1 and p2. The mean offspring count is p1 plus twice p2. This mean controls whether the expected population grows, stays constant or shrinks.
+Sejam as probabilidades dos números de descendentes dadas por p0, p1 e p2. O número médio de descendentes é p1 mais duas vezes p2. Essa média controla se a população esperada cresce, permanece constante ou diminui.
 
-## Extinction probability
+## Probabilidade de extinção
 
-The extinction probability is the smallest fixed point of the generating function in the unit interval. A mean of at most one forces extinction with probability one, apart from degenerate cases. A mean above one can leave a positive survival probability.
+A probabilidade de extinção é o menor ponto fixo da função geradora no intervalo unitário. Uma média de no máximo um força a extinção com probabilidade um, salvo casos degenerados. Uma média acima de um pode deixar uma probabilidade de sobrevivência positiva.
 
-## Generation by generation
+## Geração por geração
 
-The probability of extinction by generation n is obtained by iterating the generating function from zero. The first step gives p0. The second step includes one individual producing one or two offspring, each of which must then die out.
+A probabilidade de extinção até a geração n é obtida iterando a função geradora a partir de zero. O primeiro passo dá p0. O segundo passo inclui um indivíduo gerando um ou dois descendentes, cada um dos quais deve então se extinguir.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

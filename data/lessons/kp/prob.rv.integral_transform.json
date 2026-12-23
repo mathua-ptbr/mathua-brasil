@@ -1,29 +1,29 @@
 [
   {
-    "label": "Uniform from any continuous CDF",
-    "section": "Uniform from any continuous CDF",
+    "label": "Uniforme a partir de qualquer FDA contínua",
+    "section": "Uniforme a partir de qualquer FDA contínua",
     "subgoals": [
-      "Explain uniform from any continuous cdf",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar uniforme a partir de qualquer FDA contínua",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Simulating from a distribution",
-    "section": "Simulating from a distribution",
+    "label": "Simulação a partir de uma distribuição",
+    "section": "Simulando a partir de uma distribuição",
     "subgoals": [
-      "Explain simulating from a distribution",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a simulação a partir de uma distribuição",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   },
   {
-    "label": "Checking a model",
-    "section": "Checking a model",
+    "label": "Verificação de um modelo",
+    "section": "Verificando um modelo",
     "subgoals": [
-      "Explain checking a model",
-      "Apply the definition to a worked case",
-      "Recognise a common mistake"
+      "Explicar a verificação de um modelo",
+      "Aplicar a definição a um caso resolvido",
+      "Reconhecer um erro comum"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Moment Generating Functions
+# Funções geradoras de momentos
 
-**Moment generating function:** $M(t) = E[e^{tX}]$, defined for the values of $t$ where the expectation is finite. Its derivatives at zero are the moments of $X$.
+**Função geradora de momentos:** $M(t) = E[e^{tX}]$, definida para os valores de $t$ em que a esperança é finita. Suas derivadas em zero são os momentos de $X$.
 
-## Generating the moments
+## Gerando os momentos
 
-Expanding $e^{tX}$ as a power series and taking expectations term by term shows that the coefficient of $t^n/n!$ is the $n$-th moment. Differentiating $n$ times at zero therefore extracts that moment. The function is called generating because a single expression encodes the entire moment sequence, when the series converges around zero.
+Expandindo $e^{tX}$ como uma série de potências e tomando as esperanças termo a termo, mostra-se que o coeficiente de $t^n/n!$ é o $n$-ésimo momento. Derivar $n$ vezes em zero, portanto, extrai esse momento. A função é chamada de geradora porque uma única expressão codifica toda a sequência de momentos, quando a série converge em torno de zero.
 
-## Worked: reading the normal
+## Resolvido: lendo a normal
 
-The normal distribution with mean $\mu$ and variance $\sigma^2$ has $M(t) = e^{\mu t + \sigma^2 t^2/2}$. Reading the exponent, the coefficient of $t$ is the mean and twice the coefficient of $t^2$ is the variance. For $M(t) = e^{2t + 2t^2}$ the mean is two and the variance is four, which can be confirmed by differentiating twice at zero.
+A distribuição normal com média $\mu$ e variância $\sigma^2$ tem $M(t) = e^{\mu t + \sigma^2 t^2/2}$. Lendo o expoente, o coeficiente de $t$ é a média e o dobro do coeficiente de $t^2$ é a variância. Para $M(t) = e^{2t + 2t^2}$ a média é dois e a variância é quatro, o que pode ser confirmado derivando duas vezes em zero.
 
-## Sums of independent variables
+## Somas de variáveis independentes
 
-If two independent variables have moment generating functions $M_X$ and $M_Y$, then their sum has $M_X M_Y$, because the exponential of a sum factors and independence splits the expectation. This turns the distribution of a sum into a product of functions, which is how the binomial, Poisson and normal families are shown to be closed under the appropriate sums.
+Se duas variáveis independentes têm funções geradoras de momentos $M_X$ e $M_Y$, então sua soma tem $M_X M_Y$, porque a exponencial de uma soma se fatora e a independência separa a esperança. Isso transforma a distribuição de uma soma em um produto de funções, que é como se mostra que as famílias binomial, de Poisson e normal são fechadas sob as somas apropriadas.

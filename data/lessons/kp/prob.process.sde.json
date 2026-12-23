@@ -1,29 +1,29 @@
 [
   {
-    "label": "Drift and diffusion",
-    "section": "Drift and diffusion",
+    "label": "Deriva e difusão",
+    "section": "Deriva e difusão",
     "subgoals": [
-      "Identify the data for drift and diffusion",
-      "Apply the stochastic differential equations relation",
-      "State the resulting integer for drift and diffusion"
+      "Identificar os dados para deriva e difusão",
+      "Aplicar a relação das equações diferenciais estocásticas",
+      "Indicar o número inteiro resultante para deriva e difusão"
     ]
   },
   {
-    "label": "Euler step",
-    "section": "Euler step",
+    "label": "Passo de Euler",
+    "section": "Passo de Euler",
     "subgoals": [
-      "Identify the data for Euler step",
-      "Apply the stochastic differential equations relation",
-      "State the resulting integer for Euler step"
+      "Identificar os dados para o passo de Euler",
+      "Aplicar a relação das equações diferenciais estocásticas",
+      "Indicar o número inteiro resultante para o passo de Euler"
     ]
   },
   {
-    "label": "Solution mean",
-    "section": "Solution mean",
+    "label": "Média da solução",
+    "section": "Média da solução",
     "subgoals": [
-      "Identify the data for solution mean",
-      "Apply the stochastic differential equations relation",
-      "State the resulting integer for solution mean"
+      "Identificar os dados para a média da solução",
+      "Aplicar a relação das equações diferenciais estocásticas",
+      "Indicar o número inteiro resultante para a média da solução"
     ]
   }
 ]

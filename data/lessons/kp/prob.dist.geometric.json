@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Geometric Model",
-    "section": "The Geometric Model",
+    "label": "O Modelo Geométrico",
+    "section": "O modelo geométrico",
     "subgoals": [
-      "Explain the geometric model",
-      "Apply the geometric model in a worked example",
-      "Check the result against the definition"
+      "Explicar o modelo geométrico",
+      "Aplicar o modelo geométrico em um exemplo resolvido",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Mean and Variance",
-    "section": "Mean and Variance",
+    "label": "Média e Variância",
+    "section": "Média e variância",
     "subgoals": [
-      "Explain mean and variance",
-      "Apply mean and variance in a worked example",
-      "Check the result against the definition"
+      "Explicar média e variância",
+      "Aplicar média e variância em um exemplo resolvido",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "The Memoryless Property",
-    "section": "The Memoryless Property",
+    "label": "A Propriedade Sem Memória",
+    "section": "A propriedade sem memória",
     "subgoals": [
-      "Explain the memoryless property",
-      "Apply the memoryless property in a worked example",
-      "Check the result against the definition"
+      "Explicar a propriedade sem memória",
+      "Aplicar a propriedade sem memória em um exemplo resolvido",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

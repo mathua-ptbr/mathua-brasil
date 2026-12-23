@@ -1,29 +1,29 @@
 [
   {
-    "label": "Condition check",
-    "section": "Condition check",
+    "label": "Verificação da condição",
+    "section": "Verificação da condição",
     "subgoals": [
-      "Identify the data for condition check",
-      "Apply the the lindeberg condition relation",
-      "State the resulting integer for condition check"
+      "Identificar os dados para a verificação da condição",
+      "Aplicar a relação da condição de Lindeberg",
+      "Indicar o número inteiro resultante para a verificação da condição"
     ]
   },
   {
-    "label": "Triangular array",
-    "section": "Triangular array",
+    "label": "Arranjo triangular",
+    "section": "Arranjo triangular",
     "subgoals": [
-      "Identify the data for triangular array",
-      "Apply the the lindeberg condition relation",
-      "State the resulting integer for triangular array"
+      "Identificar os dados para o arranjo triangular",
+      "Aplicar a relação da condição de Lindeberg",
+      "Indicar o número inteiro resultante para o arranjo triangular"
     ]
   },
   {
-    "label": "CLT conclusion",
-    "section": "CLT conclusion",
+    "label": "Conclusão do TCL",
+    "section": "Conclusão do TCL",
     "subgoals": [
-      "Identify the data for CLT conclusion",
-      "Apply the the lindeberg condition relation",
-      "State the resulting integer for CLT conclusion"
+      "Identificar os dados para a conclusão do TCL",
+      "Aplicar a relação da condição de Lindeberg",
+      "Indicar o número inteiro resultante para a conclusão do TCL"
     ]
   }
 ]

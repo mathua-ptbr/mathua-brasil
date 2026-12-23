@@ -1,15 +1,15 @@
-# Characteristic Functions of Sums
+# Funções Características de Somas
 
-**Sums:** the characteristic function of a sum of independent variables is the product of their characteristic functions, so convolution of distributions becomes multiplication of transforms.
+**Somas:** a função característica de uma soma de variáveis independentes é o produto de suas funções características, de modo que a convolução das distribuições se torna a multiplicação das transformadas.
 
-## The product rule
+## A regra do produto
 
-For independent variables the expectation of the exponential of the sum factors into the product of the two expectations, because the exponential of a sum is the product of the exponentials and independence factors expectations. The transform of the sum is therefore the product of the two transforms. This is the single most useful property of the transform.
+Para variáveis independentes, a esperança da exponencial da soma se fatora no produto das duas esperanças, porque a exponencial de uma soma é o produto das exponenciais e a independência fatora as esperanças. A transformada da soma é, portanto, o produto das duas transformadas. Esta é a propriedade mais útil da transformada.
 
-## Convolution becomes multiplication
+## A convolução se torna multiplicação
 
-The distribution of a sum of independent variables is the convolution of their distributions. Under the transform the convolution becomes an ordinary product, so hard convolution integrals are replaced by algebra. This is why the transform is the standard tool for sums, and why it is a Fourier transform in disguise.
+A distribuição de uma soma de variáveis independentes é a convolução de suas distribuições. Sob a transformada, a convolução se torna um produto comum, de modo que integrais de convolução difíceis são substituídas por álgebra. É por isso que a transformada é a ferramenta padrão para somas, e por isso ela é uma transformada de Fourier disfarçada.
 
-## Without independence
+## Sem independência
 
-When the variables are dependent the product rule fails and the joint transform is needed, evaluated along the diagonal where the two parameters agree. Factorisation of the joint transform is in fact equivalent to independence, which is a stronger statement than the vanishing of the covariance. Independence is exactly the hypothesis that makes the product rule available.
+Quando as variáveis são dependentes, a regra do produto falha e a transformada conjunta é necessária, calculada ao longo da diagonal onde os dois parâmetros coincidem. A fatoração da transformada conjunta é, de fato, equivalente à independência, o que é uma afirmação mais forte do que o anulamento da covariância. A independência é exatamente a hipótese que torna a regra do produto disponível.
