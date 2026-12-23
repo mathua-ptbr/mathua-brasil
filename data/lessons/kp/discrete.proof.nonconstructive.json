@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting",
-    "section": "Counting",
+    "label": "Contagem",
+    "section": "Contagem",
     "subgoals": [
-      "Count both classes",
-      "Compare the sizes",
-      "Conclude existence"
+      "Contar ambas as classes",
+      "Comparar os tamanhos",
+      "Concluir a existência"
     ]
   },
   {
-    "label": "Contradiction",
-    "section": "Contradiction",
+    "label": "Contradição",
+    "section": "Contradição",
     "subgoals": [
-      "Assume nonexistence",
-      "Derive a contradiction",
-      "Conclude existence"
+      "Supor a inexistência",
+      "Deduzir uma contradição",
+      "Concluir a existência"
     ]
   },
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "Note the missing witness",
-      "Contrast with construction",
-      "Keep the bound"
+      "Observar a testemunha ausente",
+      "Contrastar com a construção",
+      "Manter o limite"
     ]
   }
 ]

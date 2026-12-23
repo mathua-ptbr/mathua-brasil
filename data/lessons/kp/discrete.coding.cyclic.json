@@ -1,29 +1,29 @@
 [
   {
-    "label": "Shift",
-    "section": "Shift",
+    "label": "Deslocamento",
+    "section": "Deslocamento",
     "subgoals": [
-      "Identify the data for shift",
-      "Apply the cyclic codes relation",
-      "State the resulting integer for shift"
+      "Identificar os dados para o deslocamento",
+      "Aplicar a relação dos códigos cíclicos",
+      "Indicar o número inteiro resultante para o deslocamento"
     ]
   },
   {
-    "label": "Polynomial representation",
-    "section": "Polynomial representation",
+    "label": "Representação polinomial",
+    "section": "Representação polinomial",
     "subgoals": [
-      "Identify the data for polynomial representation",
-      "Apply the cyclic codes relation",
-      "State the resulting integer for polynomial representation"
+      "Identificar os dados para a representação polinomial",
+      "Aplicar a relação dos códigos cíclicos",
+      "Indicar o número inteiro resultante para a representação polinomial"
     ]
   },
   {
-    "label": "Generator polynomial degree",
-    "section": "Generator polynomial degree",
+    "label": "Grau do polinômio gerador",
+    "section": "Grau do polinômio gerador",
     "subgoals": [
-      "Identify the data for generator polynomial degree",
-      "Apply the cyclic codes relation",
-      "State the resulting integer for generator polynomial degree"
+      "Identificar os dados para o grau do polinômio gerador",
+      "Aplicar a relação dos códigos cíclicos",
+      "Indicar o número inteiro resultante para o grau do polinômio gerador"
     ]
   }
 ]

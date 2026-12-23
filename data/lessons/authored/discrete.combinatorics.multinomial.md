@@ -1,29 +1,29 @@
-# Arrangements of a multiset
+# Arranjos de um multiconjunto
 
-## When letters repeat
+## Quando as letras se repetem
 
-Arranging the letters of \(ABC\) gives \(3! = 6\) orders, but arranging the letters of \(AAB\) gives 3: the two \(A\)s are interchangeable, so each order appears twice in the list of \(3! = 6\) permutations and the doubling must be divided out.
+Arranjar as letras de \(ABC\) dá \(3! = 6\) ordens, mas arranjar as letras de \(AAB\) dá 3: os dois \(A\)s são intercambiáveis, então cada ordem aparece duas vezes na lista das \(3! = 6\) permutações e essa duplicação deve ser dividida.
 
-The general rule divides by the factorial of every group of identical items. A multiset with \(k\) distinct letters, appearing \(n_1, n_2, \ldots, n_k\) times, has
+A regra geral divide pelo fatorial de cada grupo de itens idênticos. Um multiconjunto com \(k\) letras distintas, aparecendo \(n_1, n_2, \ldots, n_k\) vezes, tem
 
 \[\frac{n!}{n_1!\, n_2! \cdots n_k!}\]
 
-distinct arrangements, where \(n = n_1 + n_2 + \cdots + n_k\).
+arranjos distintos, em que \(n = n_1 + n_2 + \cdots + n_k\).
 
-## The multinomial formula
+## A fórmula multinomial
 
-That expression is the **multinomial coefficient**, written \(\binom{n}{n_1, n_2, \ldots, n_k}\). It equals 1 only when some group has every item, and it equals \(n!\) when every group has one item.
+Essa expressão é o **coeficiente multinomial**, escrito \(\binom{n}{n_1, n_2, \ldots, n_k}\). Ele é igual a 1 apenas quando algum grupo contém todos os itens, e é igual a \(n!\) quando cada grupo tem um item.
 
-The word \(AABBC\) has \(n = 5\) letters, with two \(A\)s, two \(B\)s and one \(C\), so it has
+A palavra \(AABBC\) tem \(n = 5\) letras, com dois \(A\)s, dois \(B\)s e um \(C\), então ela tem
 
 \[\frac{5!}{2!\,2!\,1!} = \frac{120}{4} = 30\]
 
-distinct arrangements.
+arranjos distintos.
 
-## Worked example
+## Exemplo resolvido
 
-To count the rearrangements of the word \(LEVEL\), first tally the letters: two \(L\)s, two \(E\)s and one \(V\), so \(n = 5\) and
+Para contar os rearranjos da palavra \(LEVEL\), primeiro conte as letras: dois \(L\)s, dois \(E\)s e um \(V\), então \(n = 5\) e
 
 \[\frac{5!}{2!\,2!\,1!} = 30.\]
 
-A useful check is to list the multiset in two different orders of the groups: the denominator does not depend on the order the groups are written in, so 30 is the only sensible answer, and an answer that changed with the order would show a mistake in the tally rather than in the formula.
+Uma verificação útil é listar o multiconjunto em duas ordens diferentes dos grupos: o denominador não depende da ordem em que os grupos são escritos, então 30 é a única resposta razoável, e uma resposta que mudasse com a ordem mostraria um erro na contagem, e não na fórmula.

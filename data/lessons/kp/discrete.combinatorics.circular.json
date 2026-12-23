@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why rotations are the same",
-    "section": "Why rotations are the same",
+    "label": "Por que rotações são iguais",
+    "section": "Por que rotações são iguais",
     "subgoals": [
-      "Contrast a row with a circle",
-      "Explain why n rotations collapse to one",
-      "Count the row orders that give one seating"
+      "Contrastar uma fila com um círculo",
+      "Explicar por que n rotações se reduzem a uma",
+      "Contar as ordens em fila que dão uma mesma disposição"
     ]
   },
   {
-    "label": "The (n-1)! rule",
-    "section": "The (n-1)! rule",
+    "label": "A regra (n-1)!",
+    "section": "A regra (n-1)!",
     "subgoals": [
-      "Apply the rule to 4 people",
-      "Count necklaces on all-different beads",
-      "Explain where the division by n comes from"
+      "Aplicar a regra a 4 pessoas",
+      "Contar colares com contas todas diferentes",
+      "Explicar de onde vem a divisão por n"
     ]
   },
   {
-    "label": "Reversals and reflections",
-    "section": "Reversals and reflections",
+    "label": "Inversões e reflexões",
+    "section": "Inversões e reflexões",
     "subgoals": [
-      "Decide when a reflection is a new seating",
-      "Divide by 2 and check the small case",
-      "Count seatings with reflections identified"
+      "Decidir quando uma reflexão é uma nova disposição",
+      "Dividir por 2 e verificar o caso pequeno",
+      "Contar disposições com reflexões identificadas"
     ]
   }
 ]

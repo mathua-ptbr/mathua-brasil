@@ -1,21 +1,21 @@
-# The Singleton bound
+# O limite de Singleton
 
-The Singleton bound says a code of length \(n\), size \(M\) and minimum distance \(d\) over an alphabet of size \(q\) satisfies \(M\le q^{n-d+1}\). Codes meeting it are called MDS.
+O limite de Singleton diz que um código de comprimento \(n\), tamanho \(M\) e distância mínima \(d\) sobre um alfabeto de tamanho \(q\) satisfaz \(M\le q^{n-d+1}\). Códigos que atingem essa igualdade são chamados de MDS.
 
-## The bound
+## O limite
 
-Puncturing the last \(d-1\) coordinates must leave distinct words, otherwise two codewords would differ in at most \(d-1\) places. Hence \(M\le q^{n-d+1}\).
+Perfurar as últimas \(d-1\) coordenadas deve deixar palavras distintas, caso contrário duas palavras-código difeririam em no máximo \(d-1\) posições. Portanto, \(M\le q^{n-d+1}\).
 
-## MDS codes
+## Códigos MDS
 
-Reed-Solomon codes meet the bound with equality. Their parameters are optimal for the given length and distance.
+Os códigos de Reed-Solomon atingem o limite com igualdade. Seus parâmetros são ótimos para o comprimento e a distância dados.
 
-## Consequences
+## Consequências
 
-The bound limits how much redundancy is needed. It is weaker than the Hamming bound for some parameter ranges and stronger for others.
+O limite restringe quanta redundância é necessária. Ele é mais fraco que o limite de Hamming para algumas faixas de parâmetros e mais forte para outras.
 
-To check your understanding, puncture the last coordinates, check equality and compare with Hamming.
+Para verificar sua compreensão, perfure as últimas coordenadas, confira a igualdade e compare com Hamming.
 
-The Singleton bound is a puncturing argument, not a sphere-packing one. It is the right tool when the alphabet is large and the distance is the design target.
+O limite de Singleton é um argumento de perfuração, não de empacotamento de esferas. É a ferramenta certa quando o alfabeto é grande e a distância é o alvo do projeto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

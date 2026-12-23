@@ -1,29 +1,29 @@
 [
   {
-    "label": "DFAs and regular languages",
-    "section": "DFAs and regular languages",
+    "label": "AFDs e linguagens regulares",
+    "section": "AFDs e linguagens regulares",
     "subgoals": [
-      "State the governing relation for regular expressions and finite automata",
-      "Identify the quantities in the dfas and regular languages step",
-      "Carry out the dfas and regular languages computation"
+      "Enunciar a relação que rege expressões regulares e autômatos finitos",
+      "Identificar as grandezas na etapa de AFDs e linguagens regulares",
+      "Executar o cálculo de AFDs e linguagens regulares"
     ]
   },
   {
-    "label": "Counting words by length",
-    "section": "Counting words by length",
+    "label": "Contagem de palavras por comprimento",
+    "section": "Contagem de palavras por comprimento",
     "subgoals": [
-      "State the governing relation for regular expressions and finite automata",
-      "Identify the quantities in the counting words by length step",
-      "Carry out the counting words by length computation"
+      "Enunciar a relação que rege expressões regulares e autômatos finitos",
+      "Identificar as grandezas na etapa de contagem de palavras por comprimento",
+      "Executar o cálculo de contagem de palavras por comprimento"
     ]
   },
   {
-    "label": "Membership tests",
-    "section": "Membership tests",
+    "label": "Testes de pertinência",
+    "section": "Testes de pertinência",
     "subgoals": [
-      "State the governing relation for regular expressions and finite automata",
-      "Identify the quantities in the membership tests step",
-      "Carry out the membership tests computation"
+      "Enunciar a relação que rege expressões regulares e autômatos finitos",
+      "Identificar as grandezas na etapa de testes de pertinência",
+      "Executar o cálculo de testes de pertinência"
     ]
   }
 ]

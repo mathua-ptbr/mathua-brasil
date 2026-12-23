@@ -1,17 +1,17 @@
-# Standard Young tableaux
+# Tableaux de Young padrão
 
-Standard Young tableaux belongs to discrete_math.combinatorics. This lesson separates the idea into three question families: shape or standard tableau, hook length and count tableaux. Each section names the object, shows the computation and states how to check the result.
+Os tableaux de Young padrão pertencem a discrete_math.combinatorics. Esta lição separa a ideia em três famílias de questões: forma ou tableau padrão, comprimento de gancho e contagem de tableaux. Cada seção nomeia o objeto, mostra o cálculo e indica como verificar o resultado.
 
-## Shape or standard tableau
+## Forma ou tableau padrão
 
-The first family asks for shape or standard tableau. Start by writing the definition, recurrence or condition that connects the given data to the requested integer. Substitute the values and reduce the expression step by step. A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+A primeira família pede a forma ou o tableau padrão. Comece escrevendo a definição, a recorrência ou a condição que liga os dados fornecidos ao número inteiro pedido. Substitua os valores e reduza a expressão passo a passo. Uma verificação útil é variar uma entrada e confirmar que a resposta muda na direção que a definição prevê.
 
-## Hook length
+## Comprimento de gancho
 
-The second family asks for hook length. Use the same object from a different angle: reverse the relation, count the admissible choices or compare two candidate answers. Keep the assumptions visible, because a condition that is easy to overlook is often the whole content of the question. State the resulting integer and explain why the alternative would fail.
+A segunda família pede o comprimento de gancho. Use o mesmo objeto sob outro ângulo: inverta a relação, conte as escolhas admissíveis ou compare duas respostas candidatas. Mantenha as hipóteses visíveis, porque uma condição fácil de passar despercebida muitas vezes é todo o conteúdo da questão. Enuncie o número inteiro resultante e explique por que a alternativa falharia.
 
-## Count tableaux
+## Contagem de tableaux
 
-The third family asks for count tableaux. This is the interpretation or synthesis step. Connect the calculation to the original definition, check the range or sign of the result and say what the answer means for the problem. If a second method is available, compare the two results before moving on.
+A terceira família pede a contagem de tableaux. Este é o passo de interpretação ou síntese. Relacione o cálculo à definição original, verifique o intervalo ou o sinal do resultado e diga o que a resposta significa para o problema. Se houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-The three sections form one progression. The first fixes the definition, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so a learner who can move through all three has understood standard young tableaux, not just memorised a formula.
+As três seções formam uma progressão. A primeira fixa a definição, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que um estudante capaz de percorrer as três compreendeu os tableaux de Young padrão, e não apenas memorizou uma fórmula.

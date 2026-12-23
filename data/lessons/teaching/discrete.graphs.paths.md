@@ -1,43 +1,24 @@
-# Paths, Cycles, and Connectivity
+# Caminhos, Ciclos e Conexidade
 
-A graph is more than a pile of edges: what matters is how vertices link
-together. This lesson defines walks, paths, and cycles, then uses them to
-say when a graph hangs together and how far apart two vertices are.
+Um grafo é mais do que um amontoado de arestas: o que importa é como os vértices se ligam entre si. Esta aula define caminhadas, caminhos e ciclos, e depois os usa para dizer quando um grafo se mantém unido e quão distantes dois vértices estão.
 
-## Walks, Trails, and Paths
+## Caminhadas, Trilhas e Caminhos
 
-A **walk** is a sequence of vertices \(v_0, v_1, \dots, v_k\) where each
-consecutive pair is joined by an edge. Vertices and edges may repeat. The
-**length** of a walk is its number of edges, \(k\).
+Uma **caminhada** é uma sequência de vértices \(v_0, v_1, \dots, v_k\) em que cada par consecutivo é unido por uma aresta. Vértices e arestas podem se repetir. O **comprimento** de uma caminhada é o seu número de arestas, \(k\).
 
-- A **trail** is a walk with no repeated edge.
-- A **path** is a walk with no repeated vertex (except that a closed walk
-  returning to its start is a **circuit**, and a circuit with no other
-  repetition is a **cycle**).
+- Uma **trilha** é uma caminhada sem aresta repetida.
+- Um **caminho** é uma caminhada sem vértice repetido (exceto que uma caminhada fechada que retorna ao seu início é um **circuito**, e um circuito sem outra repetição é um **ciclo**).
 
-For example, in the graph with edges \(\{A-B, B-C, C-D\}\), the sequence
-\(A-B-C-D\) is a path of length 3. The sequence \(A-B-A\) is a walk but
-not a path, because \(A\) repeats.
+Por exemplo, no grafo com arestas \(\{A-B, B-C, C-D\}\), a sequência \(A-B-C-D\) é um caminho de comprimento 3. A sequência \(A-B-A\) é uma caminhada, mas não um caminho, porque \(A\) se repete.
 
-## Connected Graphs and Components
+## Grafos Conexos e Componentes
 
-A graph is **connected** if there is a path between every pair of vertices,
-and **disconnected** otherwise. A **connected component** (or just
-component) is a maximal connected piece: a vertex with no edges at all is
-its own component, an **isolated vertex**.
+Um grafo é **conexo** se existe um caminho entre cada par de vértices, e **desconexo** caso contrário. Uma **componente conexa** (ou apenas componente) é uma peça conexa maximal: um vértice sem nenhuma aresta é sua própria componente, um **vértice isolado**.
 
-For example, the graph with edges \(\{A-B, B-C, C-D\}\) is connected: every
-vertex reaches every other along the chain. The graph with edges
-\(\{A-B, C-D\}\) is disconnected, with two components \(\{A, B\}\) and
-\(\{C, D\}\). There is no path from \(A\) to \(D\) in it.
+Por exemplo, o grafo com arestas \(\{A-B, B-C, C-D\}\) é conexo: todo vértice alcança qualquer outro ao longo da cadeia. O grafo com arestas \(\{A-B, C-D\}\) é desconexo, com duas componentes \(\{A, B\}\) e \(\{C, D\}\). Não há caminho de \(A\) até \(D\) nele.
 
-## Distance and Shortest Paths
+## Distância e Caminhos Mais Curtos
 
-The **distance** \(d(u, v)\) between two vertices is the length of the
-shortest path joining them. If no path exists, the distance is undefined:
-we write **none**.
+A **distância** \(d(u, v)\) entre dois vértices é o comprimento do caminho mais curto que os une. Se não existe caminho, a distância é indefinida: escrevemos **nenhum**.
 
-For example, with edges \(\{A-B, B-C, C-D\}\), the distance from \(A\) to
-\(D\) is 3, via the unique shortest path \(A-B-C-D\). With edges
-\(\{A-B, C-D\}\), there is no path from \(A\) to \(D\), so the answer is
-none.
+Por exemplo, com arestas \(\{A-B, B-C, C-D\}\), a distância de \(A\) até \(D\) é 3, pelo único caminho mais curto \(A-B-C-D\). Com arestas \(\{A-B, C-D\}\), não há caminho de \(A\) até \(D\), então a resposta é nenhum.

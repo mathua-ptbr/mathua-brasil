@@ -1,19 +1,19 @@
 {
   "concept": "discrete.sets.partial_order",
-  "setup": "The set is the divisors of \\([[N]]\\), ordered by divisibility: \\([[set]]\\).",
+  "setup": "O conjunto é o dos divisores de \\([[N]]\\), ordenado pela divisibilidade: \\([[set]]\\).",
   "steps": [
     {
       "fact": "N",
-      "say": "A pair counts when the smaller element divides the larger, so the relation is read from the factorisation rather than by checking every pair blindly."
+      "say": "Um par conta quando o elemento menor divide o maior, então a relação é lida a partir da fatoração em vez de verificar cada par às cegas."
     },
     {
       "fact": "set",
-      "say": "The elements are \\([[set]]\\)."
+      "say": "Os elementos são \\([[set]]\\)."
     },
     {
       "fact": "value",
-      "say": "Enumerating each element against its multiples that are also divisors of \\([[N]]\\) gives [[value]] comparable pairs with a strict inequality."
+      "say": "Enumerar cada elemento em relação aos seus múltiplos que também são divisores de \\([[N]]\\) fornece [[value]] pares comparáveis com uma desigualdade estrita."
     }
   ],
-  "answer": "So there are [[value]] such pairs."
+  "answer": "Portanto, há [[value]] pares desse tipo."
 }

@@ -1,26 +1,26 @@
 [
   {
-    "label": "Clauses and Resolvents",
-    "section": "Clauses and Resolvents",
+    "label": "Cláusulas e resolventes",
+    "section": "Cláusulas e Resolventes",
     "subgoals": [
-      "Explain clauses and resolvents.",
-      "Apply clauses and resolvents to a worked example."
+      "Explicar cláusulas e resolventes.",
+      "Aplicar cláusulas e resolventes a um exemplo resolvido."
     ]
   },
   {
-    "label": "Deriving the Empty Clause",
-    "section": "Deriving the Empty Clause",
+    "label": "Dedução da cláusula vazia",
+    "section": "Deduzindo a Cláusula Vazia",
     "subgoals": [
-      "Explain deriving the empty clause.",
-      "Apply deriving the empty clause to a worked example."
+      "Explicar a dedução da cláusula vazia.",
+      "Aplicar a dedução da cláusula vazia a um exemplo resolvido."
     ]
   },
   {
-    "label": "Reading a Refutation",
-    "section": "Reading a Refutation",
+    "label": "Leitura de uma refutação",
+    "section": "Lendo uma Refutação",
     "subgoals": [
-      "Explain reading a refutation.",
-      "Apply reading a refutation to a worked example."
+      "Explicar a leitura de uma refutação.",
+      "Aplicar a leitura de uma refutação a um exemplo resolvido."
     ]
   }
 ]

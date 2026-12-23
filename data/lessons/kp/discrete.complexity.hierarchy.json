@@ -1,29 +1,29 @@
 [
   {
-    "label": "Diagonalisation",
-    "section": "Diagonalisation",
+    "label": "Diagonalização",
+    "section": "Diagonalização",
     "subgoals": [
-      "Enumerate the machines",
-      "Disagree on the diagonal",
-      "Conclude separation"
+      "Enumerar as máquinas",
+      "Discordar na diagonal",
+      "Concluir a separação"
     ]
   },
   {
-    "label": "Time constructibility",
-    "section": "Time constructibility",
+    "label": "Construtibilidade em tempo",
+    "section": "Construtibilidade em tempo",
     "subgoals": [
-      "Simulate within the bound",
-      "Budget the steps",
-      "State the condition"
+      "Simular dentro do limite",
+      "Orçar os passos",
+      "Enunciar a condição"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Separate P from EXP",
-      "Explain the NP gap",
-      "Compare with space"
+      "Separar P de EXP",
+      "Explicar a lacuna de NP",
+      "Comparar com espaço"
     ]
   }
 ]

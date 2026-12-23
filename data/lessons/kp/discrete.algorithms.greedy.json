@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exchange argument",
-    "section": "Exchange argument",
+    "label": "Argumento de troca",
+    "section": "Argumento de troca",
     "subgoals": [
-      "Identify the data for exchange argument",
-      "Apply the greedy algorithms and exchange arguments relation",
-      "State the resulting integer for exchange argument"
+      "Identificar os dados para o argumento de troca",
+      "Aplicar a relação entre algoritmos gulosos e argumentos de troca",
+      "Indicar o número inteiro resultante para o argumento de troca"
     ]
   },
   {
-    "label": "Greedy choice",
-    "section": "Greedy choice",
+    "label": "Escolha gulosa",
+    "section": "Escolha gulosa",
     "subgoals": [
-      "Identify the data for greedy choice",
-      "Apply the greedy algorithms and exchange arguments relation",
-      "State the resulting integer for greedy choice"
+      "Identificar os dados para a escolha gulosa",
+      "Aplicar a relação entre algoritmos gulosos e argumentos de troca",
+      "Indicar o número inteiro resultante para a escolha gulosa"
     ]
   },
   {
-    "label": "Counterexample",
-    "section": "Counterexample",
+    "label": "Contraexemplo",
+    "section": "Contraexemplo",
     "subgoals": [
-      "Identify the data for counterexample",
-      "Apply the greedy algorithms and exchange arguments relation",
-      "State the resulting integer for counterexample"
+      "Identificar os dados para o contraexemplo",
+      "Aplicar a relação entre algoritmos gulosos e argumentos de troca",
+      "Indicar o número inteiro resultante para o contraexemplo"
     ]
   }
 ]

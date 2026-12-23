@@ -1,21 +1,21 @@
-# Merge sort
+# Ordenação por intercalação (merge sort)
 
-Merge sort splits the array in half, sorts each half, and merges the two sorted runs. Every case costs linearithmic time and the merge is stable.
+A ordenação por intercalação divide o vetor ao meio, ordena cada metade e intercala as duas sequências ordenadas. Em todos os casos o custo é de tempo linearítmico e a intercalação é estável.
 
-## Divide and merge
+## Dividir e intercalar
 
-The array is halved until runs have length one. A linear merge then combines two sorted runs by repeatedly taking the smaller front element.
+O vetor é dividido ao meio até que as sequências tenham comprimento um. Em seguida, uma intercalação linear combina duas sequências ordenadas tomando repetidamente o menor elemento da frente.
 
-## The recurrence
+## A recorrência
 
-Splitting into equal halves gives \(T(n)=2T(n/2)+O(n)\), which the master theorem resolves to \(O(n\log n)\).
+Dividir em metades iguais dá \(T(n)=2T(n/2)+O(n)\), que o teorema mestre resolve para \(O(n\log n)\).
 
-## Stability
+## Estabilidade
 
-Taking the left element on ties preserves the original order of equal keys, so merge sort is stable without extra comparisons.
+Tomar o elemento da esquerda em caso de empate preserva a ordem original das chaves iguais, de modo que a ordenação por intercalação é estável sem comparações extras.
 
-To check your understanding, halve the array, write the halving recurrence and break ties to the left.
+Para verificar seu entendimento, divida o vetor ao meio, escreva a recorrência da divisão e desempate sempre para a esquerda.
 
-Merge sort trades the extra array of a merge for a guaranteed bound. That guarantee is why it is the fallback when quicksort's worst case is unacceptable.
+A ordenação por intercalação troca o vetor extra de uma intercalação por um limite garantido. Essa garantia é o motivo pelo qual ela é a alternativa quando o pior caso do quicksort é inaceitável.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# Loop invariants
+# Invariantes de laço
 
-A loop invariant is a statement true before the loop, preserved by every iteration, and strong enough at exit to prove the postcondition. It is the standard tool for proving iterative algorithms correct.
+Um invariante de laço é uma afirmação verdadeira antes do laço, preservada por cada iteração e forte o suficiente na saída para provar a pós-condição. É a ferramenta padrão para provar a correção de algoritmos iterativos.
 
-## Initialisation
+## Inicialização
 
-The invariant must hold before the first iteration. For a search over an array, the interval bounds start at the full array.
+O invariante deve valer antes da primeira iteração. Para uma busca em um vetor, os limites do intervalo começam no vetor completo.
 
-## Preservation
+## Preservação
 
-Assuming the invariant before an iteration, the body must restore it afterwards. This is the inductive step of the correctness proof.
+Supondo o invariante antes de uma iteração, o corpo deve restabelecê-lo depois. Este é o passo indutivo da prova de correção.
 
-## Termination
+## Terminação
 
-At exit the invariant and the negation of the loop guard together imply the postcondition. A separate argument shows the loop terminates.
+Na saída, o invariante e a negação da condição de parada do laço implicam juntos a pós-condição. Um argumento separado mostra que o laço termina.
 
-To check your understanding, state the invariant, assume before the body and combine with the exit guard.
+Para verificar seu entendimento, enuncie o invariante, suponha-o antes do corpo e combine-o com a condição de saída.
 
-An invariant is an induction hypothesis carried through the loop. Initialisation is the base case, preservation is the step, and exit combines the invariant with the guard.
+Um invariante é uma hipótese de indução carregada ao longo do laço. A inicialização é o caso base, a preservação é o passo indutivo, e a saída combina o invariante com a condição de parada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partitioning",
-    "section": "Partitioning",
+    "label": "Particionamento",
+    "section": "Particionamento",
     "subgoals": [
-      "Move smaller elements left",
-      "Place the pivot",
-      "Scan once per pass"
+      "Mover os elementos menores para a esquerda",
+      "Posicionar o pivô",
+      "Percorrer uma vez por passagem"
     ]
   },
   {
-    "label": "Expected cost",
-    "section": "Expected cost",
+    "label": "Custo esperado",
+    "section": "Custo esperado",
     "subgoals": [
-      "Write the recurrence",
-      "Balance the two sides",
-      "Count the partition work"
+      "Escrever a recorrência",
+      "Equilibrar os dois lados",
+      "Contar o trabalho de particionamento"
     ]
   },
   {
-    "label": "Worst case",
-    "section": "Worst case",
+    "label": "Pior caso",
+    "section": "Pior caso",
     "subgoals": [
-      "Identify the degenerate split",
-      "Count the passes",
-      "Compare with merge sort"
+      "Identificar a divisão degenerada",
+      "Contar as passagens",
+      "Comparar com o mergesort"
     ]
   }
 ]

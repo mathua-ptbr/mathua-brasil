@@ -1,21 +1,21 @@
-# Approximation algorithms
+# Algoritmos de aproximação
 
-An approximation algorithm returns a feasible solution whose value is within a proven factor of the optimum. The factor is the price paid for polynomial running time on a hard problem.
+Um algoritmo de aproximação retorna uma solução viável cujo valor está dentro de um fator comprovado do ótimo. O fator é o preço pago pelo tempo de execução polinomial em um problema difícil.
 
-## The ratio
+## A razão
 
-For minimisation, a \(\rho\)-approximation satisfies \(\mathrm{cost}\le\rho\cdot\mathrm{OPT}\). For maximisation the inequality reverses.
+Para minimização, uma \(\rho\)-aproximação satisfaz \(\mathrm{cost}\le\rho\cdot\mathrm{OPT}\). Para maximização, a desigualdade se inverte.
 
-## Schemes
+## Esquemas
 
-A PTAS achieves ratio \(1+\epsilon\) in time polynomial in the input for fixed \(\epsilon\). An FPTAS is additionally polynomial in \(1/\epsilon\).
+Um PTAS atinge razão \(1+\epsilon\) em tempo polinomial no tamanho da entrada para \(\epsilon\) fixo. Um FPTAS é, adicionalmente, polinomial em \(1/\epsilon\).
 
-## Hardness of approximation
+## Dificuldade de aproximação
 
-Some problems admit no constant-factor approximation unless P equals NP. The PCP theorem supplies many such thresholds.
+Alguns problemas não admitem aproximação com fator constante a menos que P seja igual a NP. O teorema PCP fornece muitos desses limiares.
 
-To check your understanding, compare with the optimum, fix epsilon and name the threshold.
+Para verificar sua compreensão, compare com o ótimo, fixe epsilon e nomeie o limiar.
 
-Approximation is a contract: a proven ratio in polynomial time. The ratio is a worst-case promise, not an average-case observation.
+A aproximação é um contrato: uma razão comprovada em tempo polinomial. A razão é uma promessa de pior caso, não uma observação de caso médio.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

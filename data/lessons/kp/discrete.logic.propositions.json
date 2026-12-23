@@ -1,94 +1,94 @@
 [
   {
-    "label": "Decide if a sentence is a proposition",
+    "label": "Decidir se uma frase é uma proposição",
     "section": "",
     "subgoals": [
-      "Test for a declarative sentence form",
-      "Check it has one definite truth value",
-      "Reject questions, commands, and paradoxes"
+      "Testar se tem forma de frase declarativa",
+      "Verificar se tem um único valor-verdade definido",
+      "Rejeitar perguntas, ordens e paradoxos"
     ],
     "slice": {
-      "rule": "A proposition is a declarative sentence that has one definite truth value: it is either true or false, and there is no third option. A question or a command is not a proposition, because it asserts nothing for a truth value to attach to. A sentence that looks declarative but leaves its truth unsettled — *this number is large* — is not a proposition either.",
+      "rule": "Uma proposição é uma frase declarativa que tem um único valor-verdade definido: ou é verdadeira, ou é falsa, e não há uma terceira opção. Uma pergunta ou uma ordem não é uma proposição, porque não afirma nada a que se possa atribuir um valor-verdade. Uma frase que parece declarativa, mas deixa sua verdade indefinida — *este número é grande* — também não é uma proposição.",
       "examples": [
         {
-          "item": "The Earth orbits the Sun.",
-          "says": "true, so a proposition"
+          "item": "A Terra orbita o Sol.",
+          "says": "verdadeira, então é uma proposição"
         },
         {
           "item": "$2 + 2 = 4$.",
-          "says": "true, so a proposition"
+          "says": "verdadeira, então é uma proposição"
         },
         {
-          "item": "The Moon is made of green cheese.",
-          "says": "false, but still a proposition"
+          "item": "A Lua é feita de queijo verde.",
+          "says": "falsa, mas ainda é uma proposição"
         },
         {
-          "item": "What time is it?",
-          "says": "a question, so not a proposition"
+          "item": "Que horas são?",
+          "says": "uma pergunta, então não é uma proposição"
         },
         {
-          "item": "Close the window.",
-          "says": "a command, so not a proposition"
+          "item": "Feche a janela.",
+          "says": "uma ordem, então não é uma proposição"
         }
       ],
-      "note": "A false statement is a proposition. Only statements with no truth value at all are rejected."
+      "note": "Uma afirmação falsa é uma proposição. Só são rejeitadas as afirmações que não têm valor-verdade algum."
     }
   },
   {
-    "label": "Sort true, false, and non-propositions",
+    "label": "Classificar verdadeiras, falsas e não proposições",
     "section": "",
     "subgoals": [
-      "Accept false statements as propositions",
-      "Flag vague open sentences like x is large",
-      "Count propositions in a mixed list"
+      "Aceitar afirmações falsas como proposições",
+      "Sinalizar sentenças abertas vagas como x é grande",
+      "Contar proposições em uma lista mista"
     ],
     "slice": {
-      "rule": "Sort in two passes. First ask whether the sentence asserts anything: a question or command goes straight out. Then, for whatever is left, decide whether it is true or false. That second step never changes the category — it only assigns a value — so a false statement stays a proposition.",
+      "rule": "Classifique em duas etapas. Primeiro pergunte se a frase afirma algo: uma pergunta ou ordem é descartada de imediato. Depois, para o que restar, decida se é verdadeira ou falsa. Essa segunda etapa nunca muda a categoria — ela apenas atribui um valor —, então uma afirmação falsa continua sendo uma proposição.",
       "examples": [
         {
           "item": "$0 = 1$",
-          "says": "asserts something, so a proposition, and it is false"
+          "says": "afirma algo, então é uma proposição, e é falsa"
         },
         {
-          "item": "Every prime is odd.",
-          "says": "a proposition, and false"
+          "item": "Todo primo é ímpar.",
+          "says": "uma proposição, e falsa"
         },
         {
-          "item": "Please sit down.",
-          "says": "a request, so not a proposition"
+          "item": "Por favor, sente-se.",
+          "says": "um pedido, então não é uma proposição"
         },
         {
-          "item": "Is this a proposition?",
-          "says": "a question, so not a proposition"
+          "item": "Isto é uma proposição?",
+          "says": "uma pergunta, então não é uma proposição"
         }
       ]
     }
   },
   {
-    "label": "Apply the proposition test at speed",
+    "label": "Aplicar o teste de proposição com rapidez",
     "section": "",
     "subgoals": [
-      "Scan three statements for truth-valuedness",
-      "Tally how many qualify",
-      "Name the disqualifier for each reject"
+      "Examinar três afirmações quanto a ter valor-verdade",
+      "Contar quantas se qualificam",
+      "Nomear o motivo da rejeição para cada descarte"
     ],
     "slice": {
-      "rule": "Run one pass over a mixed list. For each sentence ask only: does this assert something with a definite truth value? Reject questions, commands and requests on sight, and reject anything whose truth value is genuinely unsettled. When you reject one, name the disqualifier rather than leaving the reason implicit.",
+      "rule": "Faça uma única passagem por uma lista mista. Para cada frase pergunte apenas: isto afirma algo com um valor-verdade definido? Rejeite perguntas, ordens e pedidos à primeira vista, e rejeite qualquer coisa cujo valor-verdade seja genuinamente indefinido. Ao rejeitar uma, nomeie o motivo da rejeição em vez de deixar a razão implícita.",
       "examples": [
         {
-          "item": "(a) Please sit down.",
-          "says": "command — rejected"
+          "item": "(a) Por favor, sente-se.",
+          "says": "ordem — rejeitada"
         },
         {
-          "item": "(b) What time is it?",
-          "says": "question — rejected"
+          "item": "(b) Que horas são?",
+          "says": "pergunta — rejeitada"
         },
         {
           "item": "(c) $2 + 2 = 4$",
-          "says": "declarative with a definite value — kept"
+          "says": "declarativa com valor definido — mantida"
         }
       ],
-      "note": "Naming the disqualifier is most of the work: a rejection without a reason is not a decision yet."
+      "note": "Nomear o motivo da rejeição é a maior parte do trabalho: uma rejeição sem justificativa ainda não é uma decisão."
     }
   }
 ]

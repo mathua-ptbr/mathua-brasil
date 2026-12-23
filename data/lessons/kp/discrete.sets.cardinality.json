@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bijective definition",
-    "section": "Bijective definition",
+    "label": "Definição de bijeção",
+    "section": "Definição por bijeção",
     "subgoals": [
-      "Exhibit a bijection",
-      "Compare sizes",
-      "Extend to infinite sets"
+      "Exibir uma bijeção",
+      "Comparar tamanhos",
+      "Estender para conjuntos infinitos"
     ]
   },
   {
-    "label": "Sums and products",
-    "section": "Sums and products",
+    "label": "Somas e produtos",
+    "section": "Somas e produtos",
     "subgoals": [
-      "Add disjoint sizes",
-      "Multiply product sizes",
-      "Correct an overlap"
+      "Somar tamanhos de conjuntos disjuntos",
+      "Multiplicar tamanhos de produtos",
+      "Corrigir uma sobreposição"
     ]
   },
   {
-    "label": "Subsets",
-    "section": "Subsets",
+    "label": "Subconjuntos",
+    "section": "Subconjuntos",
     "subgoals": [
-      "Count all subsets",
-      "Fix a size",
-      "Use the binomial coefficient"
+      "Contar todos os subconjuntos",
+      "Fixar um tamanho",
+      "Usar o coeficiente binomial"
     ]
   }
 ]

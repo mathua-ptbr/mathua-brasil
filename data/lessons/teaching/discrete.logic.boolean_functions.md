@@ -1,25 +1,25 @@
-# Boolean Functions
+# Funções booleanas
 
-## From Truth Tables to Functions
+## De tabelas-verdade a funções
 
-A Boolean function takes n input bits and returns one output bit. Its behaviour is completely described by a truth table with 2 to the power n rows, one for each assignment of the inputs.
+Uma função booleana recebe n bits de entrada e retorna um bit de saída. Seu comportamento é completamente descrito por uma tabela-verdade com 2 elevado a n linhas, uma para cada atribuição das entradas.
 
-Two functions are equal when they agree on every row. A formula is only a description of a function; different formulas can describe the same function.
+Duas funções são iguais quando coincidem em todas as linhas. Uma fórmula é apenas uma descrição de uma função; fórmulas diferentes podem descrever a mesma função.
 
-The number of possible functions grows very quickly with n, which is why Boolean functions are usually described by formulas or by a list of the rows where the output is one.
+O número de funções possíveis cresce muito rapidamente com n, e é por isso que as funções booleanas costumam ser descritas por fórmulas ou por uma lista das linhas em que a saída é um.
 
-## Minterms and Normal Forms
+## Mintermos e formas normais
 
-Each row where the output is one contributes a minterm, a conjunction that is true on exactly that assignment. Joining the minterms with OR gives the disjunctive normal form.
+Cada linha em que a saída é um contribui com um mintermo, uma conjunção que é verdadeira exatamente naquela atribuição. Unir os mintermos com OU dá a forma normal disjuntiva.
 
-The number of minterms is the number of ones in the truth table. A function with no minterms is the constant zero, and a function with every row a minterm is the constant one.
+O número de mintermos é o número de uns na tabela-verdade. Uma função sem mintermos é a constante zero, e uma função em que toda linha é um mintermo é a constante um.
 
-Simplifying a normal form means finding a shorter formula for the same set of rows.
+Simplificar uma forma normal significa encontrar uma fórmula mais curta para o mesmo conjunto de linhas.
 
-## Counting and Evaluating
+## Contagem e avaliação
 
-Counting the ones in a table is the most direct way to identify a Boolean function. Evaluating a formula at an assignment is the same process in the other direction.
+Contar os uns em uma tabela é a maneira mais direta de identificar uma função booleana. Calcular o valor de uma fórmula em uma atribuição é o mesmo processo na direção oposta.
 
-Use the standard precedence NOT, then AND, then OR, and parenthesise anything unusual. A single wrong row is enough to change the function.
+Use a precedência padrão NÃO, depois E, depois OU, e coloque parênteses em qualquer coisa incomum. Uma única linha errada já é suficiente para mudar a função.
 
-These skills support circuits, satisfiability and coding, where the exact set of accepting assignments is the object of interest.
+Essas habilidades dão suporte a circuitos, satisfatibilidade e codificação, em que o conjunto exato de atribuições que aceitam é o objeto de interesse.

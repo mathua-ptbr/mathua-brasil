@@ -1,15 +1,15 @@
-# Bell numbers
+# Números de Bell
 
-## Partitions of a set
+## Partições de um conjunto
 
-The Bell number \(B(n)\) counts all the ways to split \(n\) distinct items into non-empty groups, with no fixed number of groups and the groups unlabelled. For three items the partitions are one group of three and the three ways to make a pair plus a single, giving \(B(3) = 5\).
+O número de Bell \(B(n)\) conta todas as maneiras de dividir \(n\) itens distintos em grupos não vazios, sem um número fixo de grupos e com os grupos não rotulados. Para três itens, as partições são um grupo de três e as três maneiras de formar um par mais um item isolado, o que dá \(B(3) = 5\).
 
-The sequence begins \(1, 2, 5, 15, 52, 203, 877\) for \(n = 1, 2, \ldots\).
+A sequência começa com \(1, 2, 5, 15, 52, 203, 877\) para \(n = 1, 2, \ldots\).
 
-## Summing the Stirling numbers
+## Somando os números de Stirling
 
-\(B(n)\) is the sum of \(S(n,k)\) over every \(k\) from 1 to \(n\), because a partition has some number of blocks and the Stirling number counts the partitions with exactly that many. There is no closed form and no recurrence in a single previous value, so the numbers are usually tabulated.
+\(B(n)\) é a soma de \(S(n,k)\) para todo \(k\) de 1 a \(n\), porque uma partição tem um certo número de blocos e o número de Stirling conta as partições com exatamente essa quantidade de blocos. Não há forma fechada nem recorrência em um único valor anterior, por isso os números costumam ser tabelados.
 
-## Why it grows so fast
+## Por que cresce tão rápido
 
-The Bell numbers grow faster than exponentially but slower than factorially: by \(n = 8\) there are already 4140 partitions of a set of eight items. That growth is what makes them the natural count for questions about grouping, clustering and equivalence relations, since a partition of a set and an equivalence relation on it are the same object.
+Os números de Bell crescem mais rápido que exponencialmente, mas mais devagar que fatorialmente: para \(n = 8\) já existem 4140 partições de um conjunto de oito itens. Esse crescimento é o que os torna a contagem natural para questões sobre agrupamento, clusterização e relações de equivalência, já que uma partição de um conjunto e uma relação de equivalência sobre ele são o mesmo objeto.

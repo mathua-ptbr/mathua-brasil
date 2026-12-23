@@ -1,30 +1,30 @@
-# Binomial Coefficient
+# Coeficiente Binomial
 
 
-## Introduction
+## Introdução
 
-Given two non-negative natural numbers \(k\) and \(n\), the binomial coefficient denotes the number of ways to combine a specific number of elements \(k\) from a larger set of \(n\) elements, disregarding the selection order. It is denoted by the notation \(n\) choose \(k\), and its formula is:
+Dados dois números naturais não negativos \(k\) e \(n\), o coeficiente binomial indica o número de maneiras de combinar uma quantidade específica de elementos \(k\) a partir de um conjunto maior de \(n\) elementos, desconsiderando a ordem da seleção. É denotado pela notação \(n\) escolhe \(k\), e sua fórmula é:
 
-\[ \binom{n}{k} = \begin{cases} \displaystyle\frac{n!}{k!\\,(n-k)!} & \text{if}\\,0 \leq k
- \leq n \\\\[6pt] 0 & \text{if}\,k > n \end{cases} \]
+\[ \binom{n}{k} = \begin{cases} \displaystyle\frac{n!}{k!\\,(n-k)!} & \text{se}\\,0 \leq k
+ \leq n \\\\[6pt] 0 & \text{se}\,k > n \end{cases} \]
 
-* \(n\) represents the number of elements in the set.
-* \(k\) indicates the number of elements to be selected.
-* \(n!\) and \((n-k)!\) are two factorials.
+* \(n\) representa o número de elementos do conjunto.
+* \(k\) indica o número de elementos a serem selecionados.
+* \(n!\) e \((n-k)!\) são dois fatoriais.
 
-For example, to determine the value of the binomial coefficient \( \large{4 \choose 2} \), we count the number of pairs that can be formed from a set of four elements. Starting from a generic set \(P=(p,q,r,s)\), the number of subsets formed by two elements is six, and they are:
+Por exemplo, para determinar o valor do coeficiente binomial \( \large{4 \choose 2} \), contamos o número de pares que podem ser formados a partir de um conjunto de quatro elementos. Partindo de um conjunto genérico \(P=(p,q,r,s)\), o número de subconjuntos formados por dois elementos é seis, e são eles:
 
 \[ (p,q) \quad (p,r) \quad (p,s) \quad (q,r) \quad (q,s) \quad (r,s) \]
 
-Unlike permutations, where order matters, the pairs \((p,q)\) and \((q,p)\) describe the same selection and are counted once. The expression \( \frac{n!}{(n-k)!} \) counts the ordered selections of \(k\) elements from a set of \(n\): since order does not matter, each unordered subset is counted \(k!\) times, once per arrangement of its elements. Dividing by \(k!\) removes the double counting and yields:
+Diferentemente das permutações, em que a ordem importa, os pares \((p,q)\) e \((q,p)\) descrevem a mesma seleção e são contados uma única vez. A expressão \( \frac{n!}{(n-k)!} \) conta as seleções ordenadas de \(k\) elementos de um conjunto de \(n\): como a ordem não importa, cada subconjunto não ordenado é contado \(k!\) vezes, uma para cada arranjo de seus elementos. Dividir por \(k!\) elimina a contagem dupla e resulta em:
 
 \[ \binom{n}{k} = \frac{n!}{(n-k)!} \cdot \frac{1}{k!} = \frac{n!}{k!\\,(n-k)!} \]
 
-> The binomial coefficient appears in the binomial theorem, where it gives the coefficients of each term in the expansion of \((a+b)^n\).
+> O coeficiente binomial aparece no teorema binomial, em que fornece os coeficientes de cada termo na expansão de \((a+b)^n\).
 
-## Pascal's triangle
+## Triângulo de Pascal
 
-Pascal's triangle is a triangular arrangement of binomial coefficients, the coefficients that appear in the expansion of the binomial \((a+b)\) raised to a non-negative integer power \(n\). The first row contains only 1, and each number in the subsequent rows is the sum of the two numbers directly above it. The outermost elements of every row are always 1. Here are the first six rows:
+O triângulo de Pascal é um arranjo triangular de coeficientes binomiais, os coeficientes que aparecem na expansão do binômio \((a+b)\) elevado a uma potência inteira não negativa \(n\). A primeira linha contém apenas 1, e cada número das linhas seguintes é a soma dos dois números diretamente acima dele. Os elementos das extremidades de cada linha são sempre 1. Aqui estão as seis primeiras linhas:
 
 \[
 \begin{array}{c}
@@ -38,138 +38,138 @@ Pascal's triangle is a triangular arrangement of binomial coefficients, the coef
 \]
 
 
-Each element in row \( n \) and column \( k \) corresponds to the binomial coefficient. For example, the number at \( n = 4, k = 2 \) is:
+Cada elemento na linha \( n \) e coluna \( k \) corresponde ao coeficiente binomial. Por exemplo, o número em \( n = 4, k = 2 \) é:
 
 \[
 \binom {4}{2} = \frac{4!}{2!(4 - 2)!} = \frac{4!}{2!2!} = \frac{24}{4} = 6
 \]
 
-And indeed, in the fourth row, the third number is 6.
+E, de fato, na quarta linha, o terceiro número é 6.
 
 
-Pascal's Triangle satisfies the recurrence relation which directly follows from the triangle's construction:
+O Triângulo de Pascal satisfaz a relação de recorrência que decorre diretamente da construção do triângulo:
 
 \[
 \binom{n}{k} = \binom{n - 1}{k - 1} + \binom{n - 1}{k}
 \]
 
-## Fundamental properties of the binomial coefficient
+## Propriedades fundamentais do coeficiente binomial
 
-The edge property of the binomial coefficient expresses a basic rule that appears along the borders of Pascal’s triangle. It states that the coefficients located at the two ends of each row are always equal to one:
+A propriedade das extremidades do coeficiente binomial expressa uma regra básica que aparece ao longo das bordas do triângulo de Pascal. Ela afirma que os coeficientes localizados nas duas extremidades de cada linha são sempre iguais a um:
 
 \[
 \binom{n}{0} = \binom{n}{n} = 1
 \]
 
-For any natural number \( n \), there is exactly one possible way to choose none of the available elements, and likewise only one way to choose all of them.
+Para qualquer número natural \( n \), existe exatamente uma maneira possível de não escolher nenhum dos elementos disponíveis e, da mesma forma, apenas uma maneira de escolher todos eles.
 
 
-The symmetry property is observed when selecting a subset of \(k\) elements from a set of \(n\) elements, with the number of ways to do this always equal to the number of ways to select the remaining \(n-k\) elements. This symmetry is reflected in the equivalence:
+A propriedade de simetria é observada ao selecionar um subconjunto de \(k\) elementos de um conjunto de \(n\) elementos, com o número de maneiras de fazer isso sempre igual ao número de maneiras de selecionar os \(n-k\) elementos restantes. Essa simetria se reflete na equivalência:
 
 \[ \binom{n}{k} = \binom{n}{n-k} \]
 
-This principle of symmetric selection is not just a theoretical idea, but a practical tool used in various fields. It is particularly useful in probability theory, combinatorics, and statistics, where it helps in calculating probabilities, counting possibilities, and analyzing data.
+Esse princípio de seleção simétrica não é apenas uma ideia teórica, mas uma ferramenta prática usada em diversas áreas. É particularmente útil na teoria das probabilidades, na combinatória e na estatística, em que ajuda a calcular probabilidades, contar possibilidades e analisar dados.
 
 
-The additive property of the binomial coefficient establishes a relationship between consecutive binomial coefficients. If we consider the binomial coefficients \( \large{n \choose k} \) and \( \large{{n \choose k+1}}\), then:
+A propriedade aditiva do coeficiente binomial estabelece uma relação entre coeficientes binomiais consecutivos. Se considerarmos os coeficientes binomiais \( \large{n \choose k} \) e \( \large{{n \choose k+1}}\), então:
 
 \[{n \choose k} + {n \choose k+1} = {n+1 \choose k+1} \]
 
-This property is fundamental in practical applications, as it provides a way to quickly compute the value of the next binomial coefficient, knowing the previous ones. It relies on the definition of the binomial coefficient and its recursive relationship, which allows the expression of a binomial coefficient in terms of preceding binomial coefficients.
+Essa propriedade é fundamental em aplicações práticas, pois fornece uma maneira de calcular rapidamente o valor do próximo coeficiente binomial, conhecendo os anteriores. Ela se baseia na definição do coeficiente binomial e em sua relação recursiva, que permite expressar um coeficiente binomial em termos dos coeficientes binomiais anteriores.
 
 
-The recursive property describes how each binomial coefficient can be derived from those in the previous row of Pascal’s triangle. According to this relationship, every coefficient is obtained as the sum of the two elements positioned directly above it:
+A propriedade recursiva descreve como cada coeficiente binomial pode ser obtido a partir dos coeficientes da linha anterior do triângulo de Pascal. De acordo com essa relação, todo coeficiente é obtido como a soma dos dois elementos posicionados diretamente acima dele:
 
 \[
 \binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}
 \]
 
-This rule provides a recursive definition for the binomial coefficient and explains the additive structure underlying Pascal’s triangle.
+Essa regra fornece uma definição recursiva para o coeficiente binomial e explica a estrutura aditiva subjacente ao triângulo de Pascal.
 
-## Notable identities of the binomial coefficient
+## Identidades notáveis do coeficiente binomial
 
-Beyond the core properties, the binomial coefficient satisfies a number of deeper identities that appear repeatedly across combinatorics, probability, and analysis. Each of them reflects a structural truth about how counting works.
+Além das propriedades centrais, o coeficiente binomial satisfaz uma série de identidades mais profundas que aparecem repetidamente na combinatória, na probabilidade e na análise. Cada uma delas reflete uma verdade estrutural sobre como a contagem funciona.
 
-The row sum identity states that the sum of all binomial coefficients in
-row \( n \) of Pascal's triangle equals \( 2^n \):
+A identidade da soma da linha afirma que a soma de todos os coeficientes binomiais na
+linha \( n \) do triângulo de Pascal é igual a \( 2^n \):
 
 \[
 \sum_{k=0}^{n} \binom{n}{k} = 2^n
 \]
 
-One way to see why this is true: consider a set of \( n \) elements. Each element can either be included in a subset or not, giving two independent choices per element. The total number of subsets is therefore \( 2^n \), and since \( \binom{n}{k} \) counts the subsets of exactly \( k \) elements, summing over all possible values of \( k \) from 0 to \( n \) recovers the same count.
+Uma maneira de ver por que isso é verdadeiro: considere um conjunto de \( n \) elementos. Cada elemento pode ser incluído em um subconjunto ou não, o que dá duas escolhas independentes por elemento. O número total de subconjuntos é, portanto, \( 2^n \), e como \( \binom{n}{k} \) conta os subconjuntos de exatamente \( k \) elementos, somar sobre todos os valores possíveis de \( k \) de 0 a \( n \) recupera a mesma contagem.
 
 
-The alternating sum identity is a close relative of the row sum, but with alternating signs:
+A identidade da soma alternada é uma parente próxima da soma da linha, mas com sinais alternados:
 
 \[
 \sum_{k=0}^{n} (-1)^k \binom{n}{k} = 0
 \]
 
-This follows directly from evaluating the binomial theorem at \( a = 1 \) and \( b = -1 \). The result reflects a symmetry between subsets of even and odd size: for any \( n \geq 1 \), there are exactly as many even-sized subsets of an \( n \)-element set as there are odd-sized ones.
+Isso decorre diretamente de calcular o teorema binomial em \( a = 1 \) e \( b = -1 \). O resultado reflete uma simetria entre subconjuntos de tamanho par e ímpar: para qualquer \( n \geq 1 \), há exatamente tantos subconjuntos de tamanho par de um conjunto de \( n \) elementos quantos de tamanho ímpar.
 
 
-The Vandermonde identity describes what happens when two independent selections are combined into a single one. Given two disjoint groups of \( m \) and \( n \) elements respectively, the number of ways to choose \( r \) elements from the combined group equals:
+A identidade de Vandermonde descreve o que acontece quando duas seleções independentes são combinadas em uma única. Dados dois grupos disjuntos de \( m \) e \( n \) elementos, respectivamente, o número de maneiras de escolher \( r \) elementos do grupo combinado é igual a:
 
 \[
 \binom{m+n}{r} = \sum_{k=0}^{r} \binom{m}{k} \binom{n}{r-k}
 \]
 
-The reasoning is direct: any selection of \( r \) elements from the  combined group must draw exactly \( k \) elements from the first group and  \( r - k \) from the second, for some value of \( k \) between 0 and \( r \). Each such split contributes \( \binom{m}{k} \cdot \binom{n}{r-k} \) combinations, and summing over all valid values of \( k \) gives the total. A particularly useful special case arises when \( m = n \) and \( r = n \):
+O raciocínio é direto: qualquer seleção de \( r \) elementos do grupo combinado deve retirar exatamente \( k \) elementos do primeiro grupo e \( r - k \) do segundo, para algum valor de \( k \) entre 0 e \( r \). Cada uma dessas divisões contribui com \( \binom{m}{k} \cdot \binom{n}{r-k} \) combinações, e somar sobre todos os valores válidos de \( k \) dá o total. Um caso especial particularmente útil surge quando \( m = n \) e \( r = n \):
 
 \[
 \binom{2n}{n} = \sum_{k=0}^{n} \binom{n}{k}^2
 \]
 
-This tells us that the central binomial coefficient, the middle entry of row  \( 2n \) in Pascal's triangle, counts the number of ways to select \( n \) elements from a group of \( 2n \), which can always be decomposed as choosing \( k \) from one half and \( n - k \) from the other.
+Isso nos diz que o coeficiente binomial central, a entrada do meio da linha \( 2n \) do triângulo de Pascal, conta o número de maneiras de selecionar \( n \) elementos de um grupo de \( 2n \), o que sempre pode ser decomposto como escolher \( k \) de uma metade e \( n - k \) da outra.
 
 
-The upper summation identity relates a binomial coefficient to a sum of coefficients from earlier rows:
+A identidade da soma superior relaciona um coeficiente binomial a uma soma de coeficientes de linhas anteriores:
 
 \[
 \sum_{i=0}^{r} \binom{n+i}{i} = \binom{n+r+1}{r}
 \]
 
-The name comes from the shape this identity traces in Pascal's triangle:  a diagonal run of entries whose sum equals a single entry one step to the right and one step down, resembling the blade and handle of a hockey stick. This identity is especially useful when computing cumulative counts that build row by row.
+O nome vem do formato que essa identidade traça no triângulo de Pascal: uma sequência diagonal de entradas cuja soma é igual a uma única entrada um passo à direita e um passo abaixo, lembrando a lâmina e o cabo de um taco de hóquei. Essa identidade é especialmente útil ao calcular contagens cumulativas que se acumulam linha a linha.
 
-## Generalized binomial coefficient
+## Coeficiente binomial generalizado
 
-The definition introduced at the start of this page requires \( n \) and \( k \) to be natural numbers. This constraint, however, is not as rigid as it appears. The factorial in the numerator can be replaced by a product that makes sense for any real number \( \alpha \), leading to the generalized binomial coefficient:
+A definição apresentada no início desta página exige que \( n \) e \( k \) sejam números naturais. Essa restrição, no entanto, não é tão rígida quanto parece. O fatorial no numerador pode ser substituído por um produto que faz sentido para qualquer número real \( \alpha \), o que leva ao coeficiente binomial generalizado:
 
 \[
 \binom{\alpha}{k} = \frac{\alpha(\alpha - 1)(\alpha - 2) \cdots (\alpha - k + 1)}{k!}
 \]
 
-where \( \alpha \in \mathbb{R} \) and \( k \) remains a non-negative integer. When \( \alpha \) is a natural number and \( k \leq \alpha \), this expression reduces to the standard binomial coefficient. When \( \alpha \) is not a natural number or when \( k > \alpha \) it produces values that are no longer integers, but remain well-defined. This generalization is what allows the binomial theorem
-to extend beyond integer exponents. For \( |x| < 1 \), Newton showed that:
+em que \( \alpha \in \mathbb{R} \) e \( k \) permanece um número inteiro não negativo. Quando \( \alpha \) é um número natural e \( k \leq \alpha \), essa expressão se reduz ao coeficiente binomial padrão. Quando \( \alpha \) não é um número natural ou quando \( k > \alpha \), ela produz valores que não são mais inteiros, mas permanecem bem definidos. É essa generalização que permite ao teorema binomial
+se estender além de expoentes inteiros. Para \( |x| < 1 \), Newton mostrou que:
 
 \[
 (1 + x)^{\alpha} = \sum_{k=0}^{\infty} \binom{\alpha}{k} x^k
 \]
 
-Unlike the standard binomial theorem, this sum does not terminate and it is an infinite series. Two cases are worth noting. Taking \( \alpha = -1 \) recovers the geometric series:
+Diferentemente do teorema binomial padrão, essa soma não termina e é uma série infinita. Dois casos merecem destaque. Tomar \( \alpha = -1 \) recupera a série geométrica:
 
 \[
 \frac{1}{1+x} = \sum_{k=0}^{\infty} (-1)^k x^k
 \]
 
-Taking \( \alpha = \tfrac{1}{2} \) produces the expansion of \( \sqrt{1+x} \):
+Tomar \( \alpha = \tfrac{1}{2} \) produz a expansão de \( \sqrt{1+x} \):
 
 \[
 \sqrt{1+x} = 1 + \frac{1}{2}x - \frac{1}{8}x^2 + \frac{1}{16}x^3 - \cdots
 \]
 
-an approximation used routinely in physics and engineering when \( x \) is small. In both cases, the coefficients are computed directly from the generalized binomial coefficient (the same formula, with \( \alpha \) no longer restricted to a whole number).
+uma aproximação usada rotineiramente na física e na engenharia quando \( x \) é pequeno. Em ambos os casos, os coeficientes são calculados diretamente a partir do coeficiente binomial generalizado (a mesma fórmula, com \( \alpha \) não mais restrito a um número inteiro).
 
-## Example 1
+## Exemplo 1
 
-A research team is made up of 7 scientists and 8 engineers. In how many ways can we form a working group consisting of 3 scientists and 4 engineers? To form the group, we must independently select 3 scientists from 7 and 4 engineers from 8. Since the two selections are independent, the total number of possible combinations is given by:
+Uma equipe de pesquisa é formada por 7 cientistas e 8 engenheiros. De quantas maneiras podemos formar um grupo de trabalho composto por 3 cientistas e 4 engenheiros? Para formar o grupo, devemos selecionar de forma independente 3 cientistas entre 7 e 4 engenheiros entre 8. Como as duas seleções são independentes, o número total de combinações possíveis é dado por:
 
 \[
 N = \binom{7}{3} \times \binom{8}{4}
 \]
 
-Now, compute each term:
+Agora, calcule cada termo:
 
 \[
 \binom{7}{3} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35
@@ -179,78 +179,78 @@ Now, compute each term:
 \binom{8}{4} = \frac{8 \times 7 \times 6 \times 5}{4 \times 3 \times 2 \times 1} = 70
 \]
 
-Therefore, by combining the possible selections of scientists and engineers, we obtain:
+Portanto, combinando as seleções possíveis de cientistas e engenheiros, obtemos:
 
 \[
 N = 35 \times 70 = 2450
 \]
 
->This means that, based on our group of scientists and engineers, we can form 2,450 distinct working teams composed of 3 scientists and 4 engineers.
+>Isso significa que, com base em nosso grupo de cientistas e engenheiros, podemos formar 2.450 equipes de trabalho distintas compostas por 3 cientistas e 4 engenheiros.
 
-## Example 2
+## Exemplo 2
 
-Let’s now consider the same situation described in Example 1, but with an additional condition: if 2 engineers have a disagreement and cannot be assigned to the same group, how many valid combinations can be formed? We already know that the total number of possible groups, without any restriction, is 2450.
+Consideremos agora a mesma situação descrita no Exemplo 1, mas com uma condição adicional: se 2 engenheiros têm uma desavença e não podem ser designados para o mesmo grupo, quantas combinações válidas podem ser formadas? Já sabemos que o número total de grupos possíveis, sem qualquer restrição, é 2450.
 
-Now, we must exclude the groups that include both of the two engineers who cannot work together. If both conflicting engineers are included in the same group, we have already chosen 2 specific engineers, so we only need to select the remaining 2 engineers from the other 6:
+Agora, devemos excluir os grupos que incluem os dois engenheiros que não podem trabalhar juntos. Se ambos os engenheiros em conflito forem incluídos no mesmo grupo, já escolhemos 2 engenheiros específicos, então só precisamos selecionar os 2 engenheiros restantes entre os outros 6:
 
 \[
 \binom{6}{2}
 \]
 
-At the same time, we still need to select 3 scientists from the 7 available:
+Ao mesmo tempo, ainda precisamos selecionar 3 cientistas entre os 7 disponíveis:
 
 \[
 \binom{7}{3}
 \]
 
-The number of invalid groups that contain both conflicting engineers is therefore:
+O número de grupos inválidos que contêm ambos os engenheiros em conflito é, portanto:
 
 \[
-N_{\text{invalid}} = \binom{7}{3} \times \binom{6}{2}
+N_{\text{inválidos}} = \binom{7}{3} \times \binom{6}{2}
 \]
 
-Substituting the values we have:
+Substituindo os valores, temos:
 
 \[
 \binom{7}{3} = 35 \qquad \binom{6}{2} = 15
 \]
 
 \[
-N_{\text{invalid}} = 35 \times 15 = 525
+N_{\text{inválidos}} = 35 \times 15 = 525
 \]
 
-Finally, subtract these invalid cases from the total to find the number of valid combinations:
+Por fim, subtraia esses casos inválidos do total para encontrar o número de combinações válidas:
 
 \[
-N_{\text{valid}} = N_{\text{total}} - N_{\text{invalid}} = 2450 - 525 = 1925
+N_{\text{válidos}} = N_{\text{total}} - N_{\text{inválidos}} = 2450 - 525 = 1925
 \]
 
-There are 1,925 valid combinations if the two conflicting engineers cannot be assigned to the same group.
+Há 1.925 combinações válidas se os dois engenheiros em conflito não puderem ser designados para o mesmo grupo.
 
-## Recursion
+## Recursão
 
-The binomial coefficient has a natural recursive structure: to count the ways to choose \( k \) elements from \( n \), it is enough to know the answers to two smaller versions of the same problem.
+O coeficiente binomial tem uma estrutura recursiva natural: para contar as maneiras de escolher \( k \) elementos entre \( n \), basta conhecer as respostas de duas versões menores do mesmo problema.
 
 \[ \binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k} \]
 
-The reasoning is combinatorial. Fix one element from the set, call it \( x \). Every subset of size \( k \) either contains \( x \) or it does not. If it does, the remaining \( k-1 \) elements must be chosen from the other \( n-1 \), giving \( \binom{n-1}{k-1} \). If it does not, all \( k \) elements come from the remaining \( n-1 \), giving \( \binom{n-1}{k} \). The two cases are mutually exclusive and together cover all possibilities. For example:
+O raciocínio é combinatório. Fixe um elemento do conjunto, chame-o de \( x \). Todo subconjunto de tamanho \( k \) ou contém \( x \) ou não contém. Se contém, os \( k-1 \) elementos restantes devem ser escolhidos entre os outros \( n-1 \), o que dá \( \binom{n-1}{k-1} \). Se não contém, todos os \( k \) elementos vêm dos \( n-1 \) restantes, o que dá \( \binom{n-1}{k} \). Os dois casos são mutuamente exclusivos e, juntos, cobrem todas as possibilidades. Por exemplo:
 
 \[ \binom{3}{2} = \binom{2}{1} + \binom{2}{2} = 2 + 1 = 3 \]
 
-What makes this identity particularly useful in computing is that the recursion is not imposed on the problem from the outside: it is already there in the mathematics. A recursive function does nothing more than follow that structure directly, reducing each call to two smaller ones until it reaches the base cases:
+O que torna essa identidade particularmente útil na computação é que a recursão não é imposta ao problema de fora: ela já está na própria matemática. Uma função recursiva não faz nada além de seguir essa estrutura diretamente, reduzindo cada chamada a duas chamadas menores até atingir os casos base:
 
 \[
 \binom{n}{0} = \binom{n}{n} = 1
 \]
 
-> Note that recursion recalculates the same values multiple times. The computational cost grows quickly with \( n, \) a problem that memoization solves by storing intermediate results as they are computed. This trade-off between simplicity and efficiency is explored in depth in the analysis of Big O notation.
+> Observe que a recursão recalcula os mesmos valores várias vezes. O custo computacional cresce rapidamente com \( n, \) um problema que a memoização resolve armazenando os resultados intermediários à medida que são calculados. Esse compromisso entre simplicidade e eficiência é explorado em profundidade na análise da notação Big O.
 
-## Foundation of the binomial distribution
+## Fundamentos da distribuição binomial
 
-The binomial coefficient provides the foundation for the binomial distribution, which describes the probability of obtaining a specific number of successes in a fixed number of independent trials. If each trial has only two possible outcomes, success with probability \( p \) and failure with probability \( q = 1 - p \), the probability of observing exactly \( x \) successes in \( n \) trials is given by:
+O coeficiente binomial fornece a base para a distribuição binomial, que descreve a probabilidade de obter um número específico de sucessos em um número fixo de tentativas independentes. Se cada tentativa tem apenas dois resultados possíveis, sucesso com probabilidade \( p \) e fracasso com probabilidade \( q = 1 - p \), a probabilidade de observar exatamente \( x \) sucessos em \( n \) tentativas é dada por:
 
 \[
 b(x; n, p) = \binom{n}{x} p^{x} q^{n - x}
 \]
 
-This expression combines the binomial coefficient, which counts the number of ways \( x \) successes can be arranged across \( n \) trials, and the factor \( p^x q^{n-x} \), which measures the probability of any one such arrangement. Fixing \( n \) and \( p \), and letting \( x \) vary from 0 to \( n \), gives the full distribution, with each outcome weighted by the number of ways it can occur.
+Essa expressão combina o coeficiente binomial, que conta o número de maneiras pelas quais \( x \) sucessos podem ser distribuídos ao longo de \( n \) tentativas, e o fator \( p^x q^{n-x} \), que mede a probabilidade de qualquer um desses arranjos. Fixando \( n \) e \( p \), e deixando \( x \) variar de 0 a \( n \), obtém-se a distribuição completa, com cada resultado ponderado pelo número de maneiras pelas quais ele pode ocorrer.

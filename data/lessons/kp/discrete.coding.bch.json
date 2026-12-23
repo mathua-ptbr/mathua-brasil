@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cyclic structure",
-    "section": "Cyclic structure",
+    "label": "Estrutura cíclica",
+    "section": "Estrutura cíclica",
     "subgoals": [
-      "Shift a codeword",
-      "Reduce modulo x^n-1",
-      "Identify the generator"
+      "Deslocar uma palavra-código",
+      "Reduzir módulo x^n-1",
+      "Identificar o gerador"
     ]
   },
   {
-    "label": "Designed distance",
-    "section": "Designed distance",
+    "label": "Distância projetada",
+    "section": "Distância projetada",
     "subgoals": [
-      "Count consecutive roots",
-      "State the distance bound",
-      "Compare with the true distance"
+      "Contar raízes consecutivas",
+      "Enunciar o limite de distância",
+      "Comparar com a distância verdadeira"
     ]
   },
   {
-    "label": "Decoding",
-    "section": "Decoding",
+    "label": "Decodificação",
+    "section": "Decodificação",
     "subgoals": [
-      "Evaluate syndromes",
-      "Run Berlekamp-Massey",
-      "Locate the errors"
+      "Calcular as síndromes",
+      "Executar Berlekamp-Massey",
+      "Localizar os erros"
     ]
   }
 ]

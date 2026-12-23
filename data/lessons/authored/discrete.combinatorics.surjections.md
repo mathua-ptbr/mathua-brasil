@@ -1,45 +1,45 @@
-# Counting onto functions
+# Contando funções sobrejetoras
 
-## Choosing the image set
+## Escolhendo o conjunto imagem
 
-A function from an \(m\)-element set to an \(n\)-element set is onto when every element of the codomain is hit at least once. Counting them means removing the cases that miss an image.
+Uma função de um conjunto de \(m\) elementos para um conjunto de \(n\) elementos é sobrejetora quando todo elemento do contradomínio é atingido pelo menos uma vez. Contá-las significa remover os casos que deixam de atingir alguma imagem.
 
-The removal is the hard part, because the cases overlap. To count by image set instead, fix which elements are hit: if the image has exactly \(n\) elements there is nothing to choose, but a surjection is equivalently a partition of the \(m\)-element domain into \(n\) nonempty labelled blocks, each block being the preimage of one codomain element. Splitting the count that way gives
+A remoção é a parte difícil, porque os casos se sobrepõem. Para contar pelo conjunto imagem, em vez disso, fixe quais elementos são atingidos: se a imagem tem exatamente \(n\) elementos não há nada a escolher, mas uma sobrejeção é equivalentemente uma partição do domínio de \(m\) elementos em \(n\) blocos rotulados não vazios, sendo cada bloco a pré-imagem de um elemento do contradomínio. Dividir a contagem dessa forma dá
 
 \[\operatorname{onto}(m,n) = n!\,S(m,n),\]
 
-where \(S(m,n)\) is the Stirling number of the second kind, the number of ways to split \(m\) labelled objects into \(n\) unlabelled nonempty blocks. The \(n!\) puts the labels back. This is the version to use when the blocks are what you are counting; the inclusion-exclusion formula below is the version to use when you only want the number.
+onde \(S(m,n)\) é o número de Stirling de segunda espécie, o número de maneiras de dividir \(m\) objetos rotulados em \(n\) blocos não rotulados não vazios. O \(n!\) recoloca os rótulos. Esta é a versão a usar quando os blocos são o que você está contando; a fórmula de inclusão-exclusão abaixo é a versão a usar quando você quer apenas o número.
 
-## Inclusion and exclusion
+## Inclusão e exclusão
 
-Start from all \(n^m\) functions and subtract those that miss at least one image. Missing a specific image leaves \((n-1)^m\) functions, there are \(n\) images to miss, and adding back the ones that miss two keeps the accounting right:
+Comece com todas as \(n^m\) funções e subtraia aquelas que deixam de atingir pelo menos uma imagem. Deixar de atingir uma imagem específica deixa \((n-1)^m\) funções, há \(n\) imagens para deixar de atingir, e somar de volta as que deixam de atingir duas mantém a contabilidade correta:
 
 \[\sum_{i=0}^{n} (-1)^i \binom{n}{i} (n-i)^m.\]
 
-For \(m = 4\) and \(n = 2\) the value is \(2^4 - 2 \cdot 1^4 = 14\). The sum alternates because a function missing \(k\) images has been subtracted \(k\) times and added back \(\binom{k}{2}\) times.
+Para \(m = 4\) e \(n = 2\) o valor é \(2^4 - 2 \cdot 1^4 = 14\). A soma alterna porque uma função que deixa de atingir \(k\) imagens foi subtraída \(k\) vezes e somada de volta \(\binom{k}{2}\) vezes.
 
-The alternating sum is the inclusion-exclusion principle applied to the events \(A_j\) = "image \(j\) is missed". A function that misses exactly \(k\) images lies in \(\binom{k}{i}\) of the \(i\)-fold intersections, so its total contribution is \(\sum_i (-1)^i\binom{k}{i}\), which is 0 unless \(k=0\), and 1 when \(k=0\). Every non-surjection cancels and every surjection counts once.
+A soma alternada é o princípio da inclusão-exclusão aplicado aos eventos \(A_j\) = "a imagem \(j\) não é atingida". Uma função que deixa de atingir exatamente \(k\) imagens está em \(\binom{k}{i}\) das interseções de \(i\) conjuntos, então sua contribuição total é \(\sum_i (-1)^i\binom{k}{i}\), que é 0 a menos que \(k=0\), e 1 quando \(k=0\). Toda não sobrejeção se cancela e toda sobrejeção conta uma vez.
 
-Two more values are worth computing to see the formula work. For \(m=5\), \(n=3\):
+Vale calcular mais dois valores para ver a fórmula funcionar. Para \(m=5\), \(n=3\):
 
 \[3^5 - 3\cdot2^5 + 3\cdot1^5 = 243 - 96 + 3 = 150,\]
 
-and the bookkeeping agrees: \(S(5,3)=25\), so \(3!\cdot25=150\). For \(m=4\), \(n=4\) the sum is \(4^4 - 4\cdot3^4 + 6\cdot2^4 - 4\cdot1^4 = 256 - 324 + 96 - 4 = 24\), which is \(4!\), as it must be.
+e a contabilidade confere: \(S(5,3)=25\), então \(3!\cdot25=150\). Para \(m=4\), \(n=4\) a soma é \(4^4 - 4\cdot3^4 + 6\cdot2^4 - 4\cdot1^4 = 256 - 324 + 96 - 4 = 24\), que é \(4!\), como deve ser.
 
-## The case that matters
+## O caso que importa
 
-The count is zero when \(n > m\), which the formula produces on its own rather than needing a separate rule, and it is \(n!\) when \(m = n\), since an onto function between equal finite sets is a bijection.
+A contagem é zero quando \(n > m\), o que a fórmula produz por si só em vez de precisar de uma regra separada, e é \(n!\) quando \(m = n\), já que uma função sobrejetora entre conjuntos finitos de mesma cardinalidade é uma bijeção.
 
-The two boundaries have a common explanation. A surjection needs at least one domain element per image, so \(n>m\) is impossible and the alternating sum cancels to 0; and when \(m=n\) the blocks are all singletons, so the only freedom is which domain element goes to which image, which is \(n!\).
+Os dois extremos têm uma explicação comum. Uma sobrejeção precisa de pelo menos um elemento do domínio por imagem, então \(n>m\) é impossível e a soma alternada se cancela para 0; e quando \(m=n\) os blocos são todos unitários, então a única liberdade é qual elemento do domínio vai para qual imagem, o que dá \(n!\).
 
-The first case past the diagonal is worth having, because it is where the formula stops being an alternating cancellation and starts being combinatorial. With \(m=n+1\), exactly one image is hit twice and the rest once, so
+Vale conhecer o primeiro caso além da diagonal, porque é onde a fórmula deixa de ser um cancelamento alternado e passa a ser combinatória. Com \(m=n+1\), exatamente uma imagem é atingida duas vezes e as demais uma vez, então
 
 \[\operatorname{onto}(n+1,n) = n!\binom{n+1}{2},\]
 
-choosing the pair that shares an image and then labelling the \(n\) images. For \(n=3\) that is \(6\cdot6=36\). The alternating sum gives the same number for \(m=4\), \(n=3\):
+escolhendo o par que compartilha uma imagem e depois rotulando as \(n\) imagens. Para \(n=3\) isso dá \(6\cdot6=36\). A soma alternada dá o mesmo número para \(m=4\), \(n=3\):
 
 \[3^4 - 3\cdot2^4 + 3\cdot1^4 = 81 - 48 + 3 = 36.\]
 
-The two routes are the same count, which is the point of keeping both: the Stirling form says what a surjection *is*, and the alternating sum computes how many there are.
+Os dois caminhos são a mesma contagem, que é o ponto de manter ambos: a forma de Stirling diz o que uma sobrejeção *é*, e a soma alternada calcula quantas existem.
 
-A common error is to count the onto functions as \(n!\cdot S(m,n)\) with the blocks filled in the wrong order, or to use \(n^m - n(n-1)^m\) and stop there. The second undercounts precisely when \(m\) is large enough for a function to miss two images, which the \(m=5, n=3\) value shows: the truncated expression gives \(243-96=147\), and 150 is right.
+Um erro comum é contar as funções sobrejetoras como \(n!\cdot S(m,n)\) com os blocos preenchidos na ordem errada, ou usar \(n^m - n(n-1)^m\) e parar por aí. O segundo subconta exatamente quando \(m\) é grande o suficiente para uma função deixar de atingir duas imagens, o que o valor \(m=5, n=3\) mostra: a expressão truncada dá \(243-96=147\), e 150 é o correto.

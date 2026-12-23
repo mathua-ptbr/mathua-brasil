@@ -1,29 +1,29 @@
 [
   {
-    "label": "The resource",
-    "section": "The resource",
+    "label": "O recurso",
+    "section": "O recurso",
     "subgoals": [
-      "Count working cells",
-      "Exclude the input tape",
-      "Take the maximum"
+      "Contar as células de trabalho",
+      "Excluir a fita de entrada",
+      "Tomar o máximo"
     ]
   },
   {
-    "label": "Inclusions",
-    "section": "Inclusions",
+    "label": "Inclusões",
+    "section": "Inclusões",
     "subgoals": [
-      "Place P inside NP",
-      "Place NP inside PSPACE",
-      "Explain the chain"
+      "Colocar P dentro de NP",
+      "Colocar NP dentro de PSPACE",
+      "Explicar a cadeia"
     ]
   },
   {
-    "label": "Savitch's theorem",
-    "section": "Savitch's theorem",
+    "label": "Teorema de Savitch",
+    "section": "Teorema de Savitch",
     "subgoals": [
-      "Square the space",
-      "Remove nondeterminism",
-      "Compare with time"
+      "Elevar o espaço ao quadrado",
+      "Remover o não determinismo",
+      "Comparar com o tempo"
     ]
   }
 ]

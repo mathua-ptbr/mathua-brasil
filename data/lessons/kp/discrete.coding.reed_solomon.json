@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluation codeword",
-    "section": "Evaluation codeword",
+    "label": "Palavra-código de avaliação",
+    "section": "Palavra-código por avaliação",
     "subgoals": [
-      "Identify the data for evaluation codeword",
-      "Apply the reed-solomon codes relation",
-      "State the resulting integer for evaluation codeword"
+      "Identificar os dados para a palavra-código de avaliação",
+      "Aplicar a relação dos códigos de Reed-Solomon",
+      "Indicar o número inteiro resultante para a palavra-código de avaliação"
     ]
   },
   {
-    "label": "Distance",
-    "section": "Distance",
+    "label": "Distância",
+    "section": "Distância",
     "subgoals": [
-      "Identify the data for distance",
-      "Apply the reed-solomon codes relation",
-      "State the resulting integer for distance"
+      "Identificar os dados para a distância",
+      "Aplicar a relação dos códigos de Reed-Solomon",
+      "Indicar o número inteiro resultante para a distância"
     ]
   },
   {
-    "label": "Correct errors",
-    "section": "Correct errors",
+    "label": "Corrigir erros",
+    "section": "Correção de erros",
     "subgoals": [
-      "Identify the data for correct errors",
-      "Apply the reed-solomon codes relation",
-      "State the resulting integer for correct errors"
+      "Identificar os dados para corrigir erros",
+      "Aplicar a relação dos códigos de Reed-Solomon",
+      "Indicar o número inteiro resultante para corrigir erros"
     ]
   }
 ]

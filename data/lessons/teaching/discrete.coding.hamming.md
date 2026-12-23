@@ -1,25 +1,25 @@
-# Hamming Codes
+# Códigos de Hamming
 
-## Parity and Redundancy
+## Paridade e Redundância
 
-A Hamming code protects m data bits by adding r parity bits. The parity bits are placed at positions that are powers of two and each covers a different pattern of positions.
+Um código de Hamming protege m bits de dados adicionando r bits de paridade. Os bits de paridade são colocados em posições que são potências de dois e cada um cobre um padrão diferente de posições.
 
-The receiver recomputes the parity checks. The pattern of failures, called the syndrome, identifies the position of a single flipped bit, which can then be corrected.
+O receptor recalcula as verificações de paridade. O padrão de falhas, chamado de síndrome, identifica a posição de um único bit invertido, que pode então ser corrigido.
 
-Redundancy is the price of correction: the transmitted word is longer than the data it carries.
+A redundância é o preço da correção: a palavra transmitida é mais longa do que os dados que ela carrega.
 
-## Choosing the Number of Parity Bits
+## Escolha do Número de Bits de Paridade
 
-The r parity bits must be able to name every one of the m + r positions plus the no-error case, so the condition is 2 to the power r at least m + r + 1.
+Os r bits de paridade devem ser capazes de nomear cada uma das m + r posições mais o caso sem erro, então a condição é 2 elevado a r pelo menos m + r + 1.
 
-For small data sizes the smallest valid r can be found by testing r equal to one, two, three and so on. The resulting code length is m + r.
+Para tamanhos pequenos de dados, o menor r válido pode ser encontrado testando r igual a um, dois, três e assim por diante. O comprimento resultante do código é m + r.
 
-A code with minimum distance three corrects one error, because the received word is always closest to a unique codeword.
+Um código com distância mínima três corrige um erro, porque a palavra recebida está sempre mais próxima de uma única palavra-código.
 
-## Codewords and Correction
+## Palavras-código e Correção
 
-A systematic Hamming code keeps the data bits in their original order and inserts parity bits between them. A non-systematic code mixes them, but the number of codewords is still 2 to the power m.
+Um código de Hamming sistemático mantém os bits de dados em sua ordem original e insere bits de paridade entre eles. Um código não sistemático os mistura, mas o número de palavras-código continua sendo 2 elevado a m.
 
-The minimum distance of the code determines how many errors can be detected and corrected. Distance d corrects the floor of (d - 1)/2 errors.
+A distância mínima do código determina quantos erros podem ser detectados e corrigidos. A distância d corrige o piso de (d - 1)/2 erros.
 
-These counts let you compare codes by rate and by protection without listing every codeword.
+Essas contagens permitem comparar códigos por taxa e por proteção sem listar cada palavra-código.

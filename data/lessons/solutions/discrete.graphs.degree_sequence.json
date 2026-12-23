@@ -1,19 +1,19 @@
 {
   "concept": "discrete.graphs.degree_sequence",
-  "setup": "The graph is the complete bipartite graph \\(K_{[[a]],[[b]]}\\).",
+  "setup": "O grafo é o grafo bipartido completo \\(K_{[[a]],[[b]]}\\).",
   "steps": [
     {
       "fact": "a",
-      "say": "Every vertex in the first part is joined to all \\([[b]]\\) vertices of the second, so each has degree \\([[b]]\\); the \\([[b]]\\) vertices of the second part each have degree \\([[a]]\\)."
+      "say": "Cada vértice da primeira parte está ligado a todos os \\([[b]]\\) vértices da segunda, então cada um tem grau \\([[b]]\\); os \\([[b]]\\) vértices da segunda parte têm cada um grau \\([[a]]\\)."
     },
     {
       "fact": "sequence",
-      "say": "In non-increasing order the degrees are [[sequence]]."
+      "say": "Em ordem não crescente, os graus são [[sequence]]."
     },
     {
       "fact": "sum",
-      "say": "Their sum is [[sum]], which equals \\(2 \\cdot [[edges]]\\), the handshake lemma's check."
+      "say": "A soma deles é [[sum]], que é igual a \\(2 \\cdot [[edges]]\\), a verificação do lema do aperto de mãos."
     }
   ],
-  "answer": "So the degree sequence is [[sequence]]."
+  "answer": "Portanto, a sequência de graus é [[sequence]]."
 }

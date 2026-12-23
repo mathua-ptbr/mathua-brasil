@@ -1,21 +1,21 @@
-# Continued fraction expansions
+# Expansões em frações continuadas
 
-A continued fraction expands a number as a nested sequence of integer parts and reciprocals. Truncating the expansion gives convergents, which are the best rational approximations with small denominators.
+Uma fração continuada expande um número como uma sequência aninhada de partes inteiras e inversos. Truncar a expansão fornece os convergentes, que são as melhores aproximações racionais com denominadores pequenos.
 
-## The expansion
+## A expansão
 
-The algorithm repeatedly takes the integer part and inverts the fractional part. Rational inputs terminate and irrational inputs continue forever.
+O algoritmo toma repetidamente a parte inteira e inverte a parte fracionária. Entradas racionais terminam e entradas irracionais continuam indefinidamente.
 
-## Convergents
+## Convergentes
 
-The truncations satisfy a two-term recurrence. Even convergents lie below the value and odd convergents above, alternating toward it.
+Os truncamentos satisfazem uma recorrência de dois termos. Os convergentes de índice par ficam abaixo do valor e os de índice ímpar acima, alternando em direção a ele.
 
-## Best approximation
+## Melhor aproximação
 
-No fraction with a smaller denominator is closer to the target. That optimality is what makes continued fractions useful for rational reconstruction.
+Nenhuma fração com denominador menor é mais próxima do alvo. Essa otimalidade é o que torna as frações continuadas úteis para a reconstrução racional.
 
-To check your understanding, take the integer part, truncate the expansion and compare denominators.
+Para verificar sua compreensão, tome a parte inteira, trunque a expansão e compare os denominadores.
 
-Continued fractions encode a number by its integer-part sequence. The convergent recurrence is the same second-order linear recurrence that appears throughout the domain.
+As frações continuadas codificam um número por sua sequência de partes inteiras. A recorrência dos convergentes é a mesma recorrência linear de segunda ordem que aparece em todo o domínio.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

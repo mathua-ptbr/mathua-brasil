@@ -1,17 +1,17 @@
-# Dynamic programming
+# Programação dinâmica
 
-Dynamic programming solves a problem by storing the answers to overlapping subproblems. The table is filled in an order that makes every dependency available.
+A programação dinâmica resolve um problema armazenando as respostas de subproblemas que se sobrepõem. A tabela é preenchida em uma ordem que torna cada dependência disponível.
 
-## Optimal substructure
+## Subestrutura ótima
 
-A problem has optimal substructure when an optimal solution contains optimal solutions to its subproblems. This is the condition that lets a recurrence compute the answer from smaller cases. Without it, a table of subproblem values would not compose.
+Um problema tem subestrutura ótima quando uma solução ótima contém soluções ótimas para seus subproblemas. Essa é a condição que permite a uma recorrência calcular a resposta a partir de casos menores. Sem ela, uma tabela de valores de subproblemas não se comporia.
 
-## The table recurrence
+## A recorrência da tabela
 
-The state records the part of the problem that remains. The recurrence expresses the value at one state through smaller states. Filling the table from small to large gives every value once.
+O estado registra a parte do problema que resta. A recorrência expressa o valor em um estado por meio de estados menores. Preencher a tabela do menor para o maior fornece cada valor uma única vez.
 
-## Counting and reconstruction
+## Contagem e reconstrução
 
-A table can count solutions as well as find an optimum. A separate choice table records which transition produced each value. Following the choices reconstructs an optimal solution, while the final table entry gives its value.
+Uma tabela pode contar soluções, além de encontrar um ótimo. Uma tabela de escolhas separada registra qual transição produziu cada valor. Seguir as escolhas reconstrói uma solução ótima, enquanto a entrada final da tabela fornece seu valor.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

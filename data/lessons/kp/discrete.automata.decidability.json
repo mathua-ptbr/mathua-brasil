@@ -1,29 +1,29 @@
 [
   {
-    "label": "Classify language",
-    "section": "Classify language",
+    "label": "Classificar linguagem",
+    "section": "Classificar a linguagem",
     "subgoals": [
-      "Identify the data for classify language",
-      "Apply the decidable and undecidable languages relation",
-      "State the resulting integer for classify language"
+      "Identificar os dados para classificar linguagem",
+      "Aplicar a relação entre linguagens decidíveis e indecidíveis",
+      "Indicar o número inteiro resultante para classificar linguagem"
     ]
   },
   {
-    "label": "Reduction direction",
-    "section": "Reduction direction",
+    "label": "Direção da redução",
+    "section": "Direção da redução",
     "subgoals": [
-      "Identify the data for reduction direction",
-      "Apply the decidable and undecidable languages relation",
-      "State the resulting integer for reduction direction"
+      "Identificar os dados para a direção da redução",
+      "Aplicar a relação entre linguagens decidíveis e indecidíveis",
+      "Indicar o número inteiro resultante para a direção da redução"
     ]
   },
   {
-    "label": "Closure property",
-    "section": "Closure property",
+    "label": "Propriedade de fechamento",
+    "section": "Propriedade de fechamento",
     "subgoals": [
-      "Identify the data for closure property",
-      "Apply the decidable and undecidable languages relation",
-      "State the resulting integer for closure property"
+      "Identificar os dados para a propriedade de fechamento",
+      "Aplicar a relação entre linguagens decidíveis e indecidíveis",
+      "Indicar o número inteiro resultante para a propriedade de fechamento"
     ]
   }
 ]

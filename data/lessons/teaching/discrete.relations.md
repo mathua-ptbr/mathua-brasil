@@ -1,25 +1,25 @@
-# Relations, Equivalence and Partitions
+# Relações, Equivalência e Partições
 
-**Relation:** A subset $R\subseteq A\times A$. It is an **equivalence relation** when reflexive ($(a,a)\in R$ for all $a$), symmetric ($(a,b)\in R\Rightarrow(b,a)\in R$), and transitive ($(a,b),(b,c)\in R\Rightarrow(a,c)\in R$). Each $a$ then defines a class $[a]=\{b:(a,b)\in R\}$, and distinct classes are disjoint and cover $A$: a partition.
+**Relação:** Um subconjunto $R\subseteq A\times A$. É uma **relação de equivalência** quando é reflexiva ($(a,a)\in R$ para todo $a$), simétrica ($(a,b)\in R\Rightarrow(b,a)\in R$) e transitiva ($(a,b),(b,c)\in R\Rightarrow(a,c)\in R$). Cada $a$ define então uma classe $[a]=\{b:(a,b)\in R\}$, e classes distintas são disjuntas e cobrem $A$: uma partição.
 
-## Worked: one property can fail
+## Resolvido: uma propriedade pode falhar
 
-Test $R=\{(1,1),(2,2),(1,2)\}$ on $\{1,2\}$:
-1. Reflexive: both loops $(1,1)$ and $(2,2)$ are present, so yes.
-2. Symmetric: $(1,2)$ is present but $(2,1)$ is missing, so no.
-3. One failure is enough: $R$ is not an equivalence relation and defines no partition.
+Teste $R=\{(1,1),(2,2),(1,2)\}$ em $\{1,2\}$:
+1. Reflexiva: ambos os laços $(1,1)$ e $(2,2)$ estão presentes, então sim.
+2. Simétrica: $(1,2)$ está presente, mas $(2,1)$ está faltando, então não.
+3. Uma falha é suficiente: $R$ não é uma relação de equivalência e não define nenhuma partição.
 
-So all three properties must be checked independently; two out of three buys nothing.
+Portanto, as três propriedades devem ser verificadas independentemente; duas de três não garante nada.
 
-## Worked: congruence mod 3
+## Resolvido: congruência módulo 3
 
-Test $R=\{(a,b):a\equiv b\pmod 3\}$ on $\mathbb Z$:
-1. Reflexive: $a-a=0$ is divisible by 3 for every $a$.
-2. Symmetric: if $a-b=3k$ then $b-a=3(-k)$, still divisible by 3.
-3. Transitive: $a-b=3k$ and $b-c=3\ell$ give $a-c=3(k+\ell)$.
+Teste $R=\{(a,b):a\equiv b\pmod 3\}$ em $\mathbb Z$:
+1. Reflexiva: $a-a=0$ é divisível por 3 para todo $a$.
+2. Simétrica: se $a-b=3k$, então $b-a=3(-k)$, ainda divisível por 3.
+3. Transitiva: $a-b=3k$ e $b-c=3\ell$ dão $a-c=3(k+\ell)$.
 
-So congruence mod 3 is an equivalence relation with classes $[0],[1],[2]$, and mod $n$ partitions $\mathbb Z$ into $n$ residue classes generally.
+Assim, a congruência módulo 3 é uma relação de equivalência com classes $[0],[1],[2]$, e módulo $n$ particiona $\mathbb Z$ em $n$ classes de restos em geral.
 
-## Counting partitions with Bell numbers
+## Contando partições com os números de Bell
 
-Equivalent elements clump into blocks: each block is one class, blocks never overlap, and every element sits in exactly one. On $\{1,2,3\}$ the partitions are $\{123\}$, three of type $\{12|3\}$, and $\{1|2|3\}$: 5 total. So the number of equivalence relations on a 3-element set is the Bell number $B_3=5$, and $B_n$ counts them for $n$ generally.
+Elementos equivalentes se agrupam em blocos: cada bloco é uma classe, os blocos nunca se sobrepõem e todo elemento está em exatamente um. Em $\{1,2,3\}$ as partições são $\{123\}$, três do tipo $\{12|3\}$ e $\{1|2|3\}$: 5 no total. Assim, o número de relações de equivalência em um conjunto de 3 elementos é o número de Bell $B_3=5$, e $B_n$ os conta para $n$ em geral.

@@ -1,17 +1,17 @@
-# Counting the same set two ways
+# Contando o mesmo conjunto de duas maneiras
 
-## The method
+## O método
 
-Double counting means counting one collection in two different ways and setting the results equal. The equation is the result, and it is often the only way to prove an identity about binomial coefficients.
+Contagem dupla significa contar uma mesma coleção de duas maneiras diferentes e igualar os resultados. A equação é o resultado, e muitas vezes é a única forma de provar uma identidade sobre coeficientes binomiais.
 
-## A worked count
+## Uma contagem resolvida
 
-How many subsets of an \(n\)-element set contain a particular element? Every subset of the other \(n-1\) elements can be extended by that element, so the answer is \(2^{n-1}\).
+Quantos subconjuntos de um conjunto de \(n\) elementos contêm um elemento em particular? Todo subconjunto dos outros \(n-1\) elementos pode ser acrescido desse elemento, então a resposta é \(2^{n-1}\).
 
-The same number comes from counting pairs of the form (element, subset containing it). Each element lies in \(2^{n-1}\) subsets, so there are \(n \cdot 2^{n-1}\) pairs; and a subset of size \(k\) contributes \(k\) pairs, so the total is also the sum of the sizes of all subsets. The two expressions are equal, which is an identity about the rows of Pascal's triangle.
+O mesmo número vem da contagem de pares da forma (elemento, subconjunto que o contém). Cada elemento está em \(2^{n-1}\) subconjuntos, então há \(n \cdot 2^{n-1}\) pares; e um subconjunto de tamanho \(k\) contribui com \(k\) pares, então o total também é a soma dos tamanhos de todos os subconjuntos. As duas expressões são iguais, o que é uma identidade sobre as linhas do triângulo de Pascal.
 
-## When to reach for it
+## Quando recorrer a ela
 
-Double counting is the method to try when a question asks how many objects have a property and one way of grouping them is obvious while the other is what makes the arithmetic work.
+A contagem dupla é o método a tentar quando uma questão pergunta quantos objetos têm uma propriedade e uma forma de agrupá-los é óbvia, enquanto a outra é o que faz a aritmética funcionar.
 
-The handshake count is the standard example: \(n\) people each shake \(n-1\) hands, which counts each handshake twice, so there are \(n(n-1)/2\) handshakes.
+A contagem de apertos de mão é o exemplo padrão: \(n\) pessoas cada uma aperta \(n-1\) mãos, o que conta cada aperto de mão duas vezes, então há \(n(n-1)/2\) apertos de mão.

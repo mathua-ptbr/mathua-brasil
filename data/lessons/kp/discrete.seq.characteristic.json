@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distinct roots",
-    "section": "Distinct roots",
+    "label": "Raízes distintas",
+    "section": "Raízes distintas",
     "subgoals": [
-      "Form the roots",
-      "Assign constants",
-      "Solve for the initial values"
+      "Formar as raízes",
+      "Atribuir constantes",
+      "Resolver para os valores iniciais"
     ]
   },
   {
-    "label": "Repeated roots",
-    "section": "Repeated roots",
+    "label": "Raízes repetidas",
+    "section": "Raízes repetidas",
     "subgoals": [
-      "Count multiplicity",
-      "Multiply by powers of n",
-      "Span the solutions"
+      "Contar a multiplicidade",
+      "Multiplicar por potências de n",
+      "Gerar o espaço das soluções"
     ]
   },
   {
-    "label": "Dominant root",
-    "section": "Dominant root",
+    "label": "Raiz dominante",
+    "section": "Raiz dominante",
     "subgoals": [
-      "Compare moduli",
-      "Read the growth rate",
-      "Handle a tie"
+      "Comparar os módulos",
+      "Identificar a taxa de crescimento",
+      "Tratar um empate"
     ]
   }
 ]

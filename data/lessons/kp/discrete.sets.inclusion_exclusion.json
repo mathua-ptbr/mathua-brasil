@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: two sets",
-    "section": "Worked: two sets",
+    "label": "Resolvido: dois conjuntos",
+    "section": "Resolvido: dois conjuntos",
     "subgoals": [
-      "Add the two set sizes",
-      "Subtract the doubly-counted overlap once",
-      "Check against the three disjoint regions"
+      "Some os tamanhos dos dois conjuntos",
+      "Subtraia uma vez a interseção contada em dobro",
+      "Confira com as três regiões disjuntas"
     ]
   },
   {
-    "label": "Worked: integers up to 10 coprime to 6",
-    "section": "Worked: integers up to 10 coprime to 6",
+    "label": "Resolvido: inteiros até 10 coprimos com 6",
+    "section": "Resolvido: inteiros até 10 coprimos com 6",
     "subgoals": [
-      "Count multiples of 2, of 3, and of 6",
-      "Sieve with 10 - 5 - 3 + 1",
-      "List survivors 1, 5, 7 to verify"
+      "Conte os múltiplos de 2, de 3 e de 6",
+      "Filtre com 10 - 5 - 3 + 1",
+      "Liste os sobreviventes 1, 5, 7 para verificar"
     ]
   },
   {
-    "label": "Three sets and derangements",
-    "section": "Three sets and derangements",
+    "label": "Três conjuntos e desarranjos",
+    "section": "Três conjuntos e desarranjos",
     "subgoals": [
-      "Write all 7 signed intersection terms",
-      "Sieve fixed points out of n! permutations",
-      "Alternate signs over larger intersections"
+      "Escreva todos os 7 termos de interseção com sinais",
+      "Filtre os pontos fixos das n! permutações",
+      "Alterne os sinais nas interseções maiores"
     ]
   }
 ]

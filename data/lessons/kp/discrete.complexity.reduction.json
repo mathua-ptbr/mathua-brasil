@@ -1,29 +1,29 @@
 [
   {
-    "label": "Map instance",
-    "section": "Map instance",
+    "label": "Mapear instância",
+    "section": "Mapear a instância",
     "subgoals": [
-      "Identify the data for map instance",
-      "Apply the polynomial-time reductions relation",
-      "State the resulting integer for map instance"
+      "Identificar os dados para mapear instância",
+      "Aplicar a relação de reduções em tempo polinomial",
+      "Indicar o número inteiro resultante para mapear instância"
     ]
   },
   {
-    "label": "Preserve yes or no",
-    "section": "Preserve yes or no",
+    "label": "Preservar sim ou não",
+    "section": "Preservar sim ou não",
     "subgoals": [
-      "Identify the data for preserve yes or no",
-      "Apply the polynomial-time reductions relation",
-      "State the resulting integer for preserve yes or no"
+      "Identificar os dados para preservar sim ou não",
+      "Aplicar a relação de reduções em tempo polinomial",
+      "Indicar o número inteiro resultante para preservar sim ou não"
     ]
   },
   {
-    "label": "Compose reductions",
-    "section": "Compose reductions",
+    "label": "Compor reduções",
+    "section": "Compor reduções",
     "subgoals": [
-      "Identify the data for compose reductions",
-      "Apply the polynomial-time reductions relation",
-      "State the resulting integer for compose reductions"
+      "Identificar os dados para compor reduções",
+      "Aplicar a relação de reduções em tempo polinomial",
+      "Indicar o número inteiro resultante para compor reduções"
     ]
   }
 ]

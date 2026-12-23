@@ -1,29 +1,29 @@
 [
   {
-    "label": "Section 0.2 Mathematical Statements",
-    "section": "Section 0.2 Mathematical Statements",
+    "label": "Seção 0.2 Afirmações matemáticas",
+    "section": "Seção 0.2 Sentenças Matemáticas",
     "subgoals": [
-      "Sort claims into true/false/non-statements",
-      "Flag questions and commands as non-statements",
-      "Spot the open sentence 3+x = 12"
+      "Classificar afirmações em verdadeiras/falsas/não afirmações",
+      "Marcar perguntas e comandos como não afirmações",
+      "Identificar a sentença aberta 3+x = 12"
     ]
   },
   {
-    "label": "Subsection  Atomic and Molecular Statements",
-    "section": "Subsection  Atomic and Molecular Statements",
+    "label": "Subseção Afirmações atômicas e moleculares",
+    "section": "Subseção Sentenças Atômicas e Moleculares",
     "subgoals": [
-      "Glue atoms with AND, OR, IMPLIES",
-      "Evaluate 3+7 = 12 as false",
-      "Test each row of the truth conditions"
+      "Combinar átomos com E, OU, IMPLICA",
+      "Calcular 3+7 = 12 como falsa",
+      "Testar cada linha das condições de verdade"
     ]
   },
   {
-    "label": "Logical Connectives.",
-    "section": "Logical Connectives.",
+    "label": "Conectivos lógicos.",
+    "section": "Conectivos Lógicos.",
     "subgoals": [
-      "Negate FORALL into EXISTS with flipped predicate",
-      "Negate EXISTS into FORALL with flipped predicate",
-      "Translate 'if and only if' into two implications"
+      "Negar PARA TODO em EXISTE com predicado invertido",
+      "Negar EXISTE em PARA TODO com predicado invertido",
+      "Traduzir 'se e somente se' em duas implicações"
     ]
   }
 ]

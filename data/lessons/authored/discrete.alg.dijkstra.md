@@ -1,21 +1,21 @@
-# Dijkstra's algorithm
+# Algoritmo de Dijkstra
 
-Dijkstra's algorithm grows a set of settled vertices, always settling the unsettled vertex with the smallest tentative distance. Non-negative edge weights are what make the greedy choice safe.
+O algoritmo de Dijkstra faz crescer um conjunto de vértices fixados, sempre fixando o vértice não fixado com a menor distância provisória. Pesos de aresta não negativos são o que torna a escolha gulosa segura.
 
-## Relaxation
+## Relaxamento
 
-Settling a vertex relaxes each outgoing edge: if the tentative distance plus the edge weight is smaller, the neighbour's distance is replaced.
+Fixar um vértice relaxa cada aresta que sai dele: se a distância provisória mais o peso da aresta for menor, a distância do vizinho é substituída.
 
-## The priority queue
+## A fila de prioridade
 
-A min-heap returns the closest unsettled vertex in logarithmic time. With a binary heap the whole algorithm costs \(O((V+E)\log V)\).
+Um heap mínimo devolve o vértice não fixado mais próximo em tempo logarítmico. Com um heap binário, o algoritmo inteiro custa \(O((V+E)\log V)\).
 
-## Why weights must be non-negative
+## Por que os pesos devem ser não negativos
 
-A negative edge could make a later path shorter than a settled distance, which would break the greedy invariant that settled distances are final.
+Uma aresta negativa poderia tornar um caminho posterior mais curto do que uma distância já fixada, o que quebraria o invariante guloso de que as distâncias fixadas são definitivas.
 
-To check your understanding, settle the closest vertex, extract the minimum and find the failing edge.
+Para verificar sua compreensão, fixe o vértice mais próximo, extraia o mínimo e encontre a aresta que falha.
 
-Dijkstra is a greedy algorithm with a proof obligation: each settled distance is the true shortest distance because no non-negative edge can improve it later.
+O Dijkstra é um algoritmo guloso com uma obrigação de prova: cada distância fixada é a verdadeira distância mais curta porque nenhuma aresta não negativa pode melhorá-la depois.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a fixar, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

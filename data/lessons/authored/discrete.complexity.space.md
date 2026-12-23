@@ -1,19 +1,19 @@
-# Space complexity
+# Complexidade de espaço
 
-Space complexity counts the working tape cells a Turing machine uses. PSPACE collects the problems solvable in polynomial space, and it contains NP because a polynomial computation cannot write down more than polynomially many configurations.
+A complexidade de espaço conta as células da fita de trabalho que uma máquina de Turing utiliza. PSPACE reúne os problemas solucionáveis em espaço polinomial e contém NP, pois uma computação polinomial não pode escrever mais do que uma quantidade polinomial de configurações.
 
-## The resource
+## O recurso
 
-A machine's space is the number of tape cells it visits, excluding the read-only input. Reusing cells is allowed, so the count is the maximum over the run.
+O espaço de uma máquina é o número de células da fita que ela visita, excluindo a entrada somente leitura. É permitido reutilizar células, então a contagem é o máximo ao longo da execução.
 
-## Inclusions
+## Inclusões
 
-\(\mathrm{P}\subseteq\mathrm{NP}\subseteq\mathrm{PSPACE}\). The second inclusion holds because a polynomial-time computation touches only polynomially many cells.
+\(\mathrm{P}\subseteq\mathrm{NP}\subseteq\mathrm{PSPACE}\). A segunda inclusão vale porque uma computação em tempo polinomial toca apenas uma quantidade polinomial de células.
 
-## Savitch's theorem
+## Teorema de Savitch
 
-Nondeterministic polynomial space equals deterministic polynomial space, so PSPACE is closed under nondeterminism in a way NP is not known to be.
+Espaço polinomial não determinístico é igual a espaço polinomial determinístico, então PSPACE é fechado sob não determinismo de uma forma que não se sabe se NP é.
 
-To check your understanding, count working cells, place P inside NP and square the space.
+Para verificar sua compreensão, conte as células de trabalho, coloque P dentro de NP e eleve o espaço ao quadrado.
 
-Space is a more forgiving resource than time because configurations can be reused. That is why PSPACE contains NP and why Savitch can remove nondeterminism.
+O espaço é um recurso mais tolerante que o tempo porque as configurações podem ser reutilizadas. É por isso que PSPACE contém NP e por que Savitch consegue remover o não determinismo.

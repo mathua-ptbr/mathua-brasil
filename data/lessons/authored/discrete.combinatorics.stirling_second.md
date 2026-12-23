@@ -1,19 +1,19 @@
-# Stirling numbers of the second kind
+# Números de Stirling do segundo tipo
 
-## Partitions into blocks
+## Partições em blocos
 
-The Stirling number of the second kind \(S(m,n)\) counts the ways to split a set of \(m\) distinct items into exactly \(n\) non-empty groups, where the groups are not labelled. Splitting three items into two groups gives \(S(3,2) = 3\).
+O número de Stirling do segundo tipo \(S(m,n)\) conta as maneiras de dividir um conjunto de \(m\) itens distintos em exatamente \(n\) grupos não vazios, em que os grupos não são rotulados. Dividir três itens em dois grupos dá \(S(3,2) = 3\).
 
-The groups being unlabelled is the only difference from counting onto functions: an onto function to \(n\) images labels them by which image is hit.
+Os grupos não serem rotulados é a única diferença em relação à contagem de funções sobrejetoras: uma função sobrejetora com \(n\) imagens rotula os grupos por qual imagem é atingida.
 
-## The recurrence
+## A recorrência
 
-Every partition of \(m\) items into \(n\) blocks either puts the last item in a block by itself or adds it to one of the existing blocks:
+Toda partição de \(m\) itens em \(n\) blocos ou coloca o último item em um bloco sozinho, ou o adiciona a um dos blocos já existentes:
 
 \[S(m,n) = S(m-1,n-1) + n\,S(m-1,n).\]
 
-The seeds are \(S(m,1) = 1\) and \(S(m,m) = 1\), and the recurrence computes every value with integers alone.
+Os valores iniciais são \(S(m,1) = 1\) e \(S(m,m) = 1\), e a recorrência calcula todos os valores apenas com números inteiros.
 
-## Relation to onto functions
+## Relação com funções sobrejetoras
 
-Labelling the \(n\) blocks can be done in \(n!\) ways, so the number of onto functions is \(n!\,S(m,n)\), which is another way to write the inclusion-exclusion sum of the previous concept. The two formulas agree because they count the same objects with the labels kept and dropped.
+Rotular os \(n\) blocos pode ser feito de \(n!\) maneiras, então o número de funções sobrejetoras é \(n!\,S(m,n)\), que é outra forma de escrever a soma por inclusão-exclusão do conceito anterior. As duas fórmulas coincidem porque contam os mesmos objetos, com os rótulos mantidos e descartados.

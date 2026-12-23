@@ -1,21 +1,21 @@
-# Power sets and counting subsets
+# Conjuntos das partes e contagem de subconjuntos
 
-The **power set** of \(A\), written \(\mathcal{P}(A)\), is the set of all subsets of \(A\). A set with \(n\) elements has \(2^n\) subsets, because each element is independently either in or out, and the \(n\) independent choices give \(2^n\) outcomes.
+O **conjunto das partes** de \(A\), escrito \(\mathcal{P}(A)\), é o conjunto de todos os subconjuntos de \(A\). Um conjunto com \(n\) elementos tem \(2^n\) subconjuntos, porque cada elemento está independentemente dentro ou fora, e as \(n\) escolhas independentes dão \(2^n\) resultados.
 
-## The power set
+## O conjunto das partes
 
-For \(A = \{1,2,3\}\) the power set has eight members: the empty set, the three singletons, the three pairs, and \(A\) itself. The empty set and \(A\) are always members, which is why the count starts at two rather than at one.
+Para \(A = \{1,2,3\}\) o conjunto das partes tem oito membros: o conjunto vazio, os três conjuntos unitários, os três pares e o próprio \(A\). O conjunto vazio e \(A\) são sempre membros, e é por isso que a contagem começa em dois, e não em um.
 
-The power set is a set whose elements are sets, and that is the first place where the distinction between a member and a subset matters: \(\{1\}\) is an element of \(\mathcal{P}(A)\), while 1 is an element of \(A\).
+O conjunto das partes é um conjunto cujos elementos são conjuntos, e esse é o primeiro lugar em que a distinção entre ser membro e ser subconjunto importa: \(\{1\}\) é um elemento de \(\mathcal{P}(A)\), enquanto 1 é um elemento de \(A\).
 
-## Counting subsets
+## Contagem de subconjuntos
 
-A subset of size \(k\) is a choice of \(k\) elements from \(n\), so the number of \(k\)-element subsets is \(\binom{n}{k}\). Summing over all \(k\) recovers the total: \(\sum_k \binom{n}{k} = 2^n\), which is the binomial theorem at \(x = y = 1\).
+Um subconjunto de tamanho \(k\) é uma escolha de \(k\) elementos entre \(n\), então o número de subconjuntos com \(k\) elementos é \(\binom{n}{k}\). Somando em todos os \(k\) recuperamos o total: \(\sum_k \binom{n}{k} = 2^n\), que é o teorema binomial em \(x = y = 1\).
 
-For a set with six elements, the number of two-element subsets is \(\binom{6}{2} = 15\). The total of 64 splits into \(1 + 6 + 15 + 20 + 15 + 6 + 1\) by subset size.
+Para um conjunto com seis elementos, o número de subconjuntos com dois elementos é \(\binom{6}{2} = 15\). O total de 64 se decompõe em \(1 + 6 + 15 + 20 + 15 + 6 + 1\) conforme o tamanho do subconjunto.
 
-## Choosing which side to count
+## Escolher qual lado contar
 
-Some questions are easier by counting the complement. The number of subsets of an \(n\)-element set that **avoid** a fixed element \(a\) is \(2^{n-1}\), since the remaining elements are free; the number that **contain** \(a\) is the same, since the choice of \(a\) is forced and the rest are free.
+Algumas questões ficam mais fáceis contando o complemento. O número de subconjuntos de um conjunto de \(n\) elementos que **evitam** um elemento fixo \(a\) é \(2^{n-1}\), já que os elementos restantes ficam livres; o número dos que **contêm** \(a\) é o mesmo, pois a escolha de \(a\) é forçada e o restante fica livre.
 
-So "subsets containing \(a\)" and "subsets avoiding \(a\)" are both \(2^{n-1}\), and the two counts partition the \(2^n\) subsets into equal halves. Recognising which side of a constraint is the smaller count is the same move as counting by complement, one level up.
+Assim, "subconjuntos que contêm \(a\)" e "subconjuntos que evitam \(a\)" são ambos \(2^{n-1}\), e as duas contagens dividem os \(2^n\) subconjuntos em metades iguais. Reconhecer qual lado de uma restrição tem a contagem menor é o mesmo movimento de contar pelo complemento, um nível acima.

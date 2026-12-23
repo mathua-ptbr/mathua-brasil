@@ -1,21 +1,21 @@
-# Cardinality of finite sets
+# Cardinalidade de conjuntos finitos
 
-The cardinality of a finite set is its number of elements. Equality of cardinalities is witnessed by a bijection, which is the definition that generalises to infinite sets.
+A cardinalidade de um conjunto finito é o seu número de elementos. A igualdade de cardinalidades é testemunhada por uma bijeção, que é a definição que se generaliza para conjuntos infinitos.
 
-## Bijective definition
+## Definição por bijeção
 
-Two sets have the same cardinality when a bijection exists between them. For finite sets this reduces to counting.
+Dois conjuntos têm a mesma cardinalidade quando existe uma bijeção entre eles. Para conjuntos finitos, isso se reduz a contar.
 
-## Sums and products
+## Somas e produtos
 
-Cardinality is additive over disjoint unions and multiplicative over Cartesian products. Inclusion-exclusion corrects the overlap for non-disjoint unions.
+A cardinalidade é aditiva sobre uniões disjuntas e multiplicativa sobre produtos cartesianos. O princípio da inclusão-exclusão corrige a sobreposição para uniões não disjuntas.
 
-## Subsets
+## Subconjuntos
 
-A set of size \(n\) has \(2^n\) subsets and \(\binom{n}{k}\) subsets of size \(k\). These counts are the bridge to combinatorics.
+Um conjunto de tamanho \(n\) tem \(2^n\) subconjuntos e \(\binom{n}{k}\) subconjuntos de tamanho \(k\). Essas contagens são a ponte para a combinatória.
 
-To check your understanding, exhibit a bijection, add disjoint sizes and count all subsets.
+Para verificar sua compreensão, exiba uma bijeção, some tamanhos disjuntos e conte todos os subconjuntos.
 
-Counting is the finite shadow of bijection. Once cardinality is defined by bijections, the same language extends to infinite sets without a new theory.
+Contar é a sombra finita da bijeção. Uma vez que a cardinalidade é definida por bijeções, a mesma linguagem se estende a conjuntos infinitos sem uma nova teoria.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

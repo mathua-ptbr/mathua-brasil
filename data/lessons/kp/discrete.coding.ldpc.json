@@ -1,29 +1,29 @@
 [
   {
-    "label": "The parity-check matrix",
-    "section": "The parity-check matrix",
+    "label": "A matriz de verificação de paridade",
+    "section": "A matriz de verificação de paridade",
     "subgoals": [
-      "Check a codeword",
-      "Count nonzeros per row",
-      "Compute the rate"
+      "Verificar uma palavra-código",
+      "Contar os elementos não nulos por linha",
+      "Calcular a taxa"
     ]
   },
   {
-    "label": "Iterative decoding",
-    "section": "Iterative decoding",
+    "label": "Decodificação iterativa",
+    "section": "Decodificação iterativa",
     "subgoals": [
-      "Send variable messages",
-      "Send check messages",
-      "Repeat rounds"
+      "Enviar mensagens das variáveis",
+      "Enviar mensagens de verificação",
+      "Repetir as rodadas"
     ]
   },
   {
-    "label": "The rate",
-    "section": "The rate",
+    "label": "A taxa",
+    "section": "A taxa",
     "subgoals": [
-      "Subtract the rank",
-      "Divide by the length",
-      "Compare with repetition"
+      "Subtrair o posto",
+      "Dividir pelo comprimento",
+      "Comparar com a repetição"
     ]
   }
 ]

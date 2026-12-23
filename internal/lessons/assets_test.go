@@ -296,12 +296,12 @@ func TestPlacedFiguresAreInTheSectionTheirPlacementNamed(t *testing.T) {
 		{"power-series.md", "power-series-2.svg", "radius of convergence"},
 		{"integers.md", "integers-1.svg", "definition"},
 		{"integers.md", "integers-2.svg", "definition"},
-		{"sets.md", "sets-1.svg", "set operations"},
-		{"sets.md", "sets-2.svg", "set operations"},
-		{"sets.md", "sets-3.svg", "set operations"},
-		{"sets.md", "sets-4.svg", "set operations"},
-		{"sets.md", "sets-5.svg", "set operations"},
-		{"sets.md", "sets-6.svg", "properties of set operations"},
+		{"sets.md", "sets-1.svg", "operações com conjuntos"},
+		{"sets.md", "sets-2.svg", "operações com conjuntos"},
+		{"sets.md", "sets-3.svg", "operações com conjuntos"},
+		{"sets.md", "sets-4.svg", "operações com conjuntos"},
+		{"sets.md", "sets-5.svg", "operações com conjuntos"},
+		{"sets.md", "sets-6.svg", "propriedades das operações com conjuntos"},
 		{"eigenvalues-and-eigenvectors.md", "eigenvalues-and-eigenvectors-1.svg", "definição"},
 	}
 

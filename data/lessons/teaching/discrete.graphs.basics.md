@@ -1,323 +1,323 @@
-> Content sourced from [Discrete Mathematics: An Open Introduction, 3rd ed](https://discrete.openmathbooks.org/dmoi3/sec_gt-intro.html) by Oscar Levin, CC BY-SA 4.0
+> Conteúdo obtido de [Discrete Mathematics: An Open Introduction, 3rd ed](https://discrete.openmathbooks.org/dmoi3/sec_gt-intro.html) de Oscar Levin, CC BY-SA 4.0
 
-# Graph Theory Basics
+# Noções Básicas de Teoria dos Grafos
 
-##  Section 4.1 Definitions
+##  Seção 4.1 Definições
 
-######  Investigate!
+######  Investigue!
 
-Which (if any) of the graphs below are the same?
+Quais (se houver algum) dos grafos abaixo são iguais?
 
-![Five vertices in two rows, with every top vertex connected to every bottom vertex](/diagrams/graphs/sec_gt-intro-2-2-1.svg)
-![Five vertices in a pentagon, each connected to its two neighbours](/diagrams/graphs/sec_gt-intro-2-2-2.svg)
-![Five vertices in a diamond with one in the middle](/diagrams/graphs/sec_gt-intro-2-2-3.svg)
-![Five vertices in a pentagon, joined as a five-pointed star](/diagrams/graphs/sec_gt-intro-2-2-4.svg)
-![Five vertices, with the centre vertex joined to all four outer vertices](/diagrams/graphs/sec_gt-intro-2-2-5.svg)
+![Cinco vértices em duas linhas, com cada vértice de cima conectado a cada vértice de baixo](/diagrams/graphs/sec_gt-intro-2-2-1.svg)
+![Cinco vértices em um pentágono, cada um conectado aos seus dois vizinhos](/diagrams/graphs/sec_gt-intro-2-2-2.svg)
+![Cinco vértices em um losango com um no meio](/diagrams/graphs/sec_gt-intro-2-2-3.svg)
+![Cinco vértices em um pentágono, unidos como uma estrela de cinco pontas](/diagrams/graphs/sec_gt-intro-2-2-4.svg)
+![Cinco vértices, com o vértice central unido a todos os quatro vértices externos](/diagrams/graphs/sec_gt-intro-2-2-5.svg)
 
-The graphs above are unlabeled. Usually we think of a graph as having a specific set of vertices. Which (if any) of the graphs below are the same?
+Os grafos acima não têm rótulos. Normalmente pensamos em um grafo como tendo um conjunto específico de vértices. Quais (se houver algum) dos grafos abaixo são iguais?
 
-![Six labeled vertices in two rows, joined like two crossing squares](/diagrams/graphs/sec_gt-intro-2-4-1.svg)
-![Six labeled vertices in two rows, joined like two adjacent squares](/diagrams/graphs/sec_gt-intro-2-4-2.svg)
-![Six labeled vertices in two rows, with the middle labels swapped](/diagrams/graphs/sec_gt-intro-2-4-3.svg)
-![Six labeled vertices in two rows, using v labels](/diagrams/graphs/sec_gt-intro-2-4-4.svg)
+![Seis vértices rotulados em duas linhas, unidos como dois quadrados que se cruzam](/diagrams/graphs/sec_gt-intro-2-4-1.svg)
+![Seis vértices rotulados em duas linhas, unidos como dois quadrados adjacentes](/diagrams/graphs/sec_gt-intro-2-4-2.svg)
+![Seis vértices rotulados em duas linhas, com os rótulos do meio trocados](/diagrams/graphs/sec_gt-intro-2-4-3.svg)
+![Seis vértices rotulados em duas linhas, usando rótulos v](/diagrams/graphs/sec_gt-intro-2-4-4.svg)
 
-Actually, all the graphs we have seen above are just _drawings_ of graphs. A graph is really an abstract mathematical object consisting of two sets \(V\) and \(E\) where \(E\) is a set of 2-element subsets of \(V\text{.}\) Are the graphs below the same or different?
+Na verdade, todos os grafos que vimos acima são apenas _desenhos_ de grafos. Um grafo é realmente um objeto matemático abstrato que consiste em dois conjuntos \(V\) e \(E\), onde \(E\) é um conjunto de subconjuntos de 2 elementos de \(V\text{.}\) Os grafos abaixo são iguais ou diferentes?
 
-Graph 1:
+Grafo 1:
 
 \(V = \{a, b, c, d, e\}\text{,}\)
 
 \(E = \{\{a,b\}, \{a, c\}, \{a,d\}, \{a,e\}, \{b,c\}, \{d,e\}\}\text{.}\)
 
-Graph 2:
+Grafo 2:
 
 \(V = \{v_1, v_2, v_3, v_4, v_5\}\text{,}\)
 
 \(E = \{\{v_1, v_3\}, \{v_1, v_5\}, \{v_2, v_4\}, \{v_2, v_5\}, \{v_3, v_5\}, \{v_4, v_5\}\}\text{.}\)
 
-Before we start studying graphs, we need to agree upon what a graph is. While we almost always think of graphs as pictures (dots connected by lines) this is fairly ambiguous. Do the lines need to be straight? Does it matter how long the lines are or how large the dots are? Can there be two lines connecting the same pair of dots? Can one line connect three dots?
+Antes de começarmos a estudar grafos, precisamos concordar sobre o que é um grafo. Embora quase sempre pensemos em grafos como figuras (pontos conectados por linhas), isso é bastante ambíguo. As linhas precisam ser retas? Importa o comprimento das linhas ou o tamanho dos pontos? Pode haver duas linhas conectando o mesmo par de pontos? Uma linha pode conectar três pontos?
 
-The way we avoid ambiguities in mathematics is to provide concrete and rigorous _definitions_. Crafting good definitions is not easy, but it is incredibly important. The definition is the agreed upon starting point from which all truths in mathematics proceed. Is there a graph with no edges? We have to look at the definition to see if this is possible.
+A maneira como evitamos ambiguidades na matemática é fornecer _definições_ concretas e rigorosas. Elaborar boas definições não é fácil, mas é incrivelmente importante. A definição é o ponto de partida acordado a partir do qual todas as verdades da matemática prosseguem. Existe um grafo sem arestas? Temos que olhar para a definição para ver se isso é possível.
 
-We want our definition to be precise and unambiguous, but it also must agree with our intuition for the objects we are studying. It needs to be useful: we _could_ define a graph to be a six legged mammal, but that would not let us solve any problems about bridges. Instead, here is the (now) standard definition of a graph.
+Queremos que nossa definição seja precisa e sem ambiguidade, mas também deve concordar com nossa intuição sobre os objetos que estamos estudando. Ela precisa ser útil: _poderíamos_ definir um grafo como um mamífero de seis patas, mas isso não nos permitiria resolver nenhum problema sobre pontes. Em vez disso, aqui está a definição (agora) padrão de um grafo.
 
-### Graph Definition.
+### Definição de Grafo.
 
-A graph is an ordered pair \(G = (V, E)\) consisting of a nonempty set \(V\) (called the vertices) and a set \(E\) (called the edges) of two-element subsets of \(V\text{.}\)
+Um grafo é um par ordenado \(G = (V, E)\) que consiste em um conjunto não vazio \(V\) (chamado de vértices) e um conjunto \(E\) (chamado de arestas) de subconjuntos de dois elementos de \(V\text{.}\)
 
-Strange. Nowhere in the definition is there talk of dots or lines. From the definition, a graph could be
+Estranho. Em nenhum lugar da definição se fala de pontos ou linhas. A partir da definição, um grafo poderia ser
 
 $$
 (\{a,b,c,d\}, \{\{a,b\}, \{a,c\}, \{b,c\}, \{b,d\}, \{c,d\}\})\text{.}
 $$
 
-Here we have a graph with four vertices (the letters \(a, b, c, d\)) and five edges (the pairs \(\{a,b\}, \{a,c\}, \{b,c\}, \{b,d\}, \{c,d\})\)).
+Aqui temos um grafo com quatro vértices (as letras \(a, b, c, d\)) e cinco arestas (os pares \(\{a,b\}, \{a,c\}, \{b,c\}, \{b,d\}, \{c,d\})\)).
 
-Looking at sets and sets of 2-element sets is difficult to process. That is why we often draw a representation of these sets. We put a dot down for each vertex, and connect two dots with a line precisely when those two vertices are one of the 2-element subsets in our set of edges. Thus one way to draw the graph described above is this:
+Olhar para conjuntos e conjuntos de conjuntos de 2 elementos é difícil de processar. É por isso que frequentemente desenhamos uma representação desses conjuntos. Colocamos um ponto para cada vértice e conectamos dois pontos com uma linha precisamente quando esses dois vértices formam um dos subconjuntos de 2 elementos em nosso conjunto de arestas. Assim, uma maneira de desenhar o grafo descrito acima é esta:
 
-![Four vertices in a square, with edges on the border and one diagonal](/diagrams/graphs/sec_gt-intro-9.svg)
+![Quatro vértices em um quadrado, com arestas na borda e uma diagonal](/diagrams/graphs/sec_gt-intro-9.svg)
 
-However we could also have drawn the graph differently. For example either of these:
+No entanto, também poderíamos ter desenhado o grafo de forma diferente. Por exemplo, qualquer um destes:
 
-![The same graph drawn with a different placement of the vertices](/diagrams/graphs/sec_gt-intro-11-1.svg)
-![The same graph drawn as a row with two crossing curved edges](/diagrams/graphs/sec_gt-intro-11-2.svg)
+![O mesmo grafo desenhado com uma disposição diferente dos vértices](/diagrams/graphs/sec_gt-intro-11-1.svg)
+![O mesmo grafo desenhado como uma linha com duas arestas curvas que se cruzam](/diagrams/graphs/sec_gt-intro-11-2.svg)
 
-We should be careful about what it means for two graphs to be “the same.” Actually, given our definition, this is easy: Are the vertex sets equal? Are the edge sets equal? We know what it means for sets to be equal, and graphs are nothing but a pair of two special sorts of sets.
+Devemos ter cuidado com o que significa dois grafos serem "o mesmo". Na verdade, dada a nossa definição, isso é fácil: os conjuntos de vértices são iguais? Os conjuntos de arestas são iguais? Sabemos o que significa dois conjuntos serem iguais, e grafos nada mais são do que um par de dois tipos especiais de conjuntos.
 
-###  Example 4.1.1.
+###  Exemplo 4.1.1.
 
-Are the graphs below equal?
+Os grafos abaixo são iguais?
 
 $$
 G_1 = (\{a,b,c\}, \{\{a,b\}, \{b,c\}\}); \qquad G_2 = (\{a,b,c\}, \{\{a,c\}, \{c, b\}\})\text{.}
 $$
 
-Even if two graphs are not _equal_ , they might be _basically_ the same. The graphs in the previous example could be drawn like this:
+Mesmo que dois grafos não sejam _iguais_, eles podem ser _basicamente_ os mesmos. Os grafos do exemplo anterior poderiam ser desenhados assim:
 
-![Two three-vertex graphs drawn as rows, showing the same path with different labels](/diagrams/graphs/sec_gt-intro-15.svg)
+![Dois grafos de três vértices desenhados como linhas, mostrando o mesmo caminho com rótulos diferentes](/diagrams/graphs/sec_gt-intro-15.svg)
 
-Graphs that are basically the same (but perhaps not equal) are called isomorphic. We will give a precise definition of this term after a quick example:
+Grafos que são basicamente os mesmos (mas talvez não iguais) são chamados de isomorfos. Daremos uma definição precisa desse termo após um exemplo rápido:
 
-###  Example 4.1.2.
+###  Exemplo 4.1.2.
 
-Consider the graphs:
+Considere os grafos:
 
 $$
-G_1 = (V_1, E_1) \text{ where }
-V_1 = \{a, b, c\} \text{ and } E_1 = \{\{a,b\}, \{a,c\}, \{b,c\}\};
+G_1 = (V_1, E_1) \text{ onde }
+V_1 = \{a, b, c\} \text{ e } E_1 = \{\{a,b\}, \{a,c\}, \{b,c\}\};
 $$ $$
-G_2 = (V_2, E_2) \text{ where }
-V_2 = \{u,v,w\} \text{ and }E_2 = \{\{u,v\}, \{u,w\}, \{v,w\}\}.
+G_2 = (V_2, E_2) \text{ onde }
+V_2 = \{u,v,w\} \text{ e }E_2 = \{\{u,v\}, \{u,w\}, \{v,w\}\}.
 $$
 
-![A triangle with vertices a, b and c](/diagrams/graphs/sec_gt-intro-17-2-2-1.svg)
-![A triangle with vertices u, v and w](/diagrams/graphs/sec_gt-intro-17-2-2-2.svg)
+![Um triângulo com vértices a, b e c](/diagrams/graphs/sec_gt-intro-17-2-2-1.svg)
+![Um triângulo com vértices u, v e w](/diagrams/graphs/sec_gt-intro-17-2-2-2.svg)
 
-Are these graphs the same?
+Esses grafos são iguais?
 
-Intuitively, graphs are isomorphic if they are basically the same, or better yet, if they are the same except for the names of the vertices. To make the concept of renaming vertices precise, we give the following definitions:
+Intuitivamente, grafos são isomorfos se são basicamente os mesmos, ou melhor ainda, se são os mesmos exceto pelos nomes dos vértices. Para tornar preciso o conceito de renomear vértices, damos as seguintes definições:
 
-### Isomorphic Graphs.
+### Grafos Isomorfos.
 
-An isomorphism between two graphs \(G_1\) and \(G_2\) is a bijection \(f:V_1 \to V_2\) between the vertices of the graphs such that \(\{a,b\}\) is an edge in \(G_1\) if and only if \(\{f(a), f(b)\}\) is an edge in \(G_2\text{.}\)
+Um isomorfismo entre dois grafos \(G_1\) e \(G_2\) é uma bijeção \(f:V_1 \to V_2\) entre os vértices dos grafos tal que \(\{a,b\}\) é uma aresta em \(G_1\) se e somente se \(\{f(a), f(b)\}\) é uma aresta em \(G_2\text{.}\)
 
-Two graphs are isomorphic if there is an isomorphism between them. In this case we write \(G_1 \cong G_2\text{.}\)
+Dois grafos são isomorfos se existe um isomorfismo entre eles. Nesse caso, escrevemos \(G_1 \cong G_2\text{.}\)
 
-An isomorphism is simply a function which renames the vertices. It must be a bijection so every vertex gets a new name. These newly named vertices must be connected by edges precisely when they were connected by edges with their old names.
+Um isomorfismo é simplesmente uma função que renomeia os vértices. Ela deve ser uma bijeção para que cada vértice receba um novo nome. Esses vértices recém-nomeados devem estar conectados por arestas precisamente quando estavam conectados por arestas com seus nomes antigos.
 
-###  Example 4.1.3.
+###  Exemplo 4.1.3.
 
-Decide whether the graphs \(G_1 = (V_1, E_1)\) and \(G_2 = (V_2, E_2)\) are equal or isomorphic.
+Decida se os grafos \(G_1 = (V_1, E_1)\) e \(G_2 = (V_2, E_2)\) são iguais ou isomorfos.
 
 \(V_1 = \{a,b,c,d\}\text{,}\) \(E_1 = \{\{a,b\}, \{a,c\}, \{a,d\}, \{c,d\}\}\)
 
 \(V_2 = \{a,b,c,d\}\text{,}\) \(E_2 = \{\{a,b\}, \{a,c\}, \{b,c\}, \{c,d\}\}\)
 
-![The first four-vertex graph drawn as a diamond](/diagrams/graphs/sec_gt-intro-21-3-4-1.svg)
-![The second four-vertex graph drawn as a diamond](/diagrams/graphs/sec_gt-intro-21-3-4-2.svg)
+![O primeiro grafo de quatro vértices desenhado como um losango](/diagrams/graphs/sec_gt-intro-21-3-4-1.svg)
+![O segundo grafo de quatro vértices desenhado como um losango](/diagrams/graphs/sec_gt-intro-21-3-4-2.svg)
 
-Sometimes we will talk about a graph with a special name (like \(K_n\) or the _Petersen graph_) or perhaps draw a graph without any labels. In this case we are really referring to _all_ graphs isomorphic to any copy of that particular graph. A collection of isomorphic graphs is often called an isomorphism class.  1
+Às vezes falaremos sobre um grafo com um nome especial (como \(K_n\) ou o _grafo de Petersen_) ou talvez desenharemos um grafo sem nenhum rótulo. Nesse caso, estamos realmente nos referindo a _todos_ os grafos isomorfos a qualquer cópia desse grafo em particular. Uma coleção de grafos isomorfos é frequentemente chamada de classe de isomorfismo.  1
 
-This is not unlike geometry, where we might have more than one copy of a particular triangle. There instead of _isomorphic_ we say _congruent_.
+Isso não é diferente da geometria, onde podemos ter mais de uma cópia de um triângulo em particular. Lá, em vez de _isomorfos_, dizemos _congruentes_.
 
-There are other relationships between graphs that we care about, other than equality and being isomorphic. For example, compare the following pair of graphs:
+Existem outras relações entre grafos que nos interessam, além da igualdade e do isomorfismo. Por exemplo, compare o seguinte par de grafos:
 
-![A complete graph on six vertices drawn as a hexagon](/diagrams/graphs/sec_gt-intro-24-1.svg)
-![A complete graph on four vertices drawn as a diamond](/diagrams/graphs/sec_gt-intro-24-2.svg)
+![Um grafo completo em seis vértices desenhado como um hexágono](/diagrams/graphs/sec_gt-intro-24-1.svg)
+![Um grafo completo em quatro vértices desenhado como um losango](/diagrams/graphs/sec_gt-intro-24-2.svg)
 
-These are definitely not isomorphic, but notice that the graph on the right looks like it might be part of the graph on the left, especially if we draw it like this:
+Esses definitivamente não são isomorfos, mas observe que o grafo à direita parece que pode ser parte do grafo à esquerda, especialmente se o desenharmos assim:
 
-![The six-vertex graph with a four-vertex subgraph highlighted](/diagrams/graphs/sec_gt-intro-26.svg)
+![O grafo de seis vértices com um subgrafo de quatro vértices destacado](/diagrams/graphs/sec_gt-intro-26.svg)
 
-We would like to say that the smaller graph is a _subgraph_ of the larger.
+Gostaríamos de dizer que o grafo menor é um _subgrafo_ do maior.
 
-We should give a careful definition of this. In fact, there are two reasonable notions for what a subgraph should mean.
+Devemos dar uma definição cuidadosa disso. Na verdade, existem duas noções razoáveis para o que um subgrafo deve significar.
 
-### Subgraphs.
+### Subgrafos.
 
-We say that \(G' = (V', E')\) is a subgraph of \(G = (V, E)\text{,}\) and write \(G' \subseteq G\text{,}\) provided \(V' \subseteq V\) and \(E' \subseteq E\text{.}\)
+Dizemos que \(G' = (V', E')\) é um subgrafo de \(G = (V, E)\text{,}\) e escrevemos \(G' \subseteq G\text{,}\) desde que \(V' \subseteq V\) e \(E' \subseteq E\text{.}\)
 
-We say that \(G' = (V', E')\) is an induced subgraph of \(G = (V, E)\) provided \(V' \subseteq V\) and every edge in \(E\) whose vertices are still in \(V'\) is also an edge in \(E'\text{.}\)
+Dizemos que \(G' = (V', E')\) é um subgrafo induzido de \(G = (V, E)\) desde que \(V' \subseteq V\) e toda aresta em \(E\) cujos vértices ainda estão em \(V'\) também seja uma aresta em \(E'\text{.}\)
 
-Notice that every induced subgraph is also an ordinary subgraph, but not conversely. Think of a subgraph as the result of deleting some vertices and edges from the larger graph. For the subgraph to be an induced subgraph, we can still delete vertices, but now we only delete those edges that included the deleted vertices.
+Observe que todo subgrafo induzido também é um subgrafo comum, mas não o contrário. Pense em um subgrafo como o resultado de excluir alguns vértices e arestas do grafo maior. Para que o subgrafo seja um subgrafo induzido, ainda podemos excluir vértices, mas agora só excluímos as arestas que incluíam os vértices excluídos.
 
-###  Example 4.1.4.
+###  Exemplo 4.1.4.
 
-Consider the graphs:
+Considere os grafos:
 
-![The large graph G1 on six vertices](/diagrams/graphs/sec_gt-intro-31-1-2-1.svg)
-![The induced subgraph G2](/diagrams/graphs/sec_gt-intro-31-1-2-2.svg)
-![A subgraph G3 that deletes an edge as well as vertices](/diagrams/graphs/sec_gt-intro-31-1-2-3.svg)
-![A graph G4 that is not a subgraph of G1](/diagrams/graphs/sec_gt-intro-31-1-2-4.svg)
+![O grafo grande G1 em seis vértices](/diagrams/graphs/sec_gt-intro-31-1-2-1.svg)
+![O subgrafo induzido G2](/diagrams/graphs/sec_gt-intro-31-1-2-2.svg)
+![Um subgrafo G3 que exclui uma aresta além de vértices](/diagrams/graphs/sec_gt-intro-31-1-2-3.svg)
+![Um grafo G4 que não é um subgrafo de G1](/diagrams/graphs/sec_gt-intro-31-1-2-4.svg)
 
-Here both \(G_2\) and \(G_3\) are subgraphs of \(G_1\text{.}\) But only \(G_2\) is an _induced_ subgraph. Every edge in \(G_1\) that connects vertices in \(G_2\) is also an edge in \(G_2\text{.}\) In \(G_3\text{,}\) the edge \(\{a,b\}\) is in \(E_1\) but not \(E_3\text{,}\) even though vertices \(a\) and \(b\) are in \(V_3\text{.}\)
+Aqui tanto \(G_2\) quanto \(G_3\) são subgrafos de \(G_1\text{.}\) Mas apenas \(G_2\) é um subgrafo _induzido_. Toda aresta em \(G_1\) que conecta vértices em \(G_2\) também é uma aresta em \(G_2\text{.}\) Em \(G_3\text{,}\) a aresta \(\{a,b\}\) está em \(E_1\) mas não em \(E_3\text{,}\) mesmo que os vértices \(a\) e \(b\) estejam em \(V_3\text{.}\)
 
-The graph \(G_4\) is NOT a subgraph of \(G_1\text{,}\) even though it looks like all we did is remove vertex \(e\text{.}\) The reason is that in \(E_4\) we have the edge \(\{c,f\}\) but this is not an element of \(E_1\text{,}\) so we don’t have the required \(E_4 \subseteq E_1\text{.}\)
+O grafo \(G_4\) NÃO é um subgrafo de \(G_1\text{,}\) mesmo que pareça que tudo o que fizemos foi remover o vértice \(e\text{.}\) A razão é que em \(E_4\) temos a aresta \(\{c,f\}\), mas esta não é um elemento de \(E_1\text{,}\) então não temos o necessário \(E_4 \subseteq E_1\text{.}\)
 
-Back to some basic graph theory definitions. Notice that all the graphs we have drawn above have the property that no pair of vertices is connected more than once, and no vertex is connected to itself. Graphs like these are sometimes called simple, although we will just call them _graphs_. This is because our definition for a graph says that the edges form a set of 2-element subsets of the vertices. Remember that it doesn’t make sense to say a set contains an element more than once. So no pair of vertices can be connected by an edge more than once. Also, since each edge must be a set containing two vertices, we cannot have a single vertex connected to itself by an edge.
+Voltemos a algumas definições básicas de teoria dos grafos. Observe que todos os grafos que desenhamos acima têm a propriedade de que nenhum par de vértices está conectado mais de uma vez, e nenhum vértice está conectado a si mesmo. Grafos como esses são às vezes chamados de simples, embora nós os chamaremos apenas de _grafos_. Isso porque nossa definição de grafo diz que as arestas formam um conjunto de subconjuntos de 2 elementos dos vértices. Lembre-se de que não faz sentido dizer que um conjunto contém um elemento mais de uma vez. Portanto, nenhum par de vértices pode ser conectado por uma aresta mais de uma vez. Além disso, como cada aresta deve ser um conjunto contendo dois vértices, não podemos ter um único vértice conectado a si mesmo por uma aresta.
 
-That said, there are times we want to consider double (or more) edges and single edge loops. For example, the “graph” we drew for the Bridges of Königsberg problem had double edges because there really are two bridges connecting a particular island to the near shore. We will call these objects multigraphs. This is a good name: a _multiset_ is a set in which we are allowed to include a single element multiple times.
+Dito isso, há momentos em que queremos considerar arestas duplas (ou mais) e laços de aresta única. Por exemplo, o "grafo" que desenhamos para o problema das Pontes de Königsberg tinha arestas duplas porque realmente existem duas pontes conectando uma ilha específica à margem próxima. Chamaremos esses objetos de multigrafos. Este é um bom nome: um _multiconjunto_ é um conjunto no qual podemos incluir um único elemento várias vezes.
 
-The graphs above are also connected: you can get from any vertex to any other vertex by following some path of edges. A graph that is not connected can be thought of as two separate graphs drawn close together. For example, the following graph is NOT connected because there is no path from \(a\) to \(b\text{:}\)
+Os grafos acima também são conexos: você pode ir de qualquer vértice a qualquer outro vértice seguindo algum caminho de arestas. Um grafo que não é conexo pode ser pensado como dois grafos separados desenhados próximos um do outro. Por exemplo, o grafo a seguir NÃO é conexo porque não há caminho de \(a\) a \(b\text{:}\)
 
-![A graph made of two separate diamond-shaped components, labeled a on the left and b on the right](/diagrams/graphs/ex-gt-non-connected.svg)
+![Um grafo formado por dois componentes separados em forma de losango, rotulados a à esquerda e b à direita](/diagrams/graphs/ex-gt-non-connected.svg)
 
-Vertices in a graph do not always have edges between them. If we add all possible edges, then the resulting graph is called complete. That is, a graph is complete if every pair of vertices is connected by an edge. Since a graph is determined completely by which vertices are adjacent to which other vertices, there is only one complete graph with a given number of vertices. We give these a special name: \(K_n\) is the complete graph on \(n\) vertices.
+Vértices em um grafo nem sempre têm arestas entre eles. Se adicionarmos todas as arestas possíveis, o grafo resultante é chamado de completo. Ou seja, um grafo é completo se todo par de vértices está conectado por uma aresta. Como um grafo é determinado completamente por quais vértices são adjacentes a quais outros vértices, existe apenas um grafo completo com um dado número de vértices. Damos a esses um nome especial: \(K_n\) é o grafo completo em \(n\) vértices.
 
-Each vertex in \(K_n\) is adjacent to \(n-1\) other vertices. We call the number of edges emanating from a given vertex the degree of that vertex. So every vertex in \(K_n\) has degree \(n-1\text{.}\) How many edges does \(K_n\) have? One might think the answer should be \(n(n-1)\text{,}\) since we count \(n-1\) edges \(n\) times (once for each vertex). However, each edge is incident to 2 vertices, so we counted every edge exactly twice. Thus there are \(n(n-1)/2\) edges in \(K_n\text{.}\) Alternatively, we can say there are \({n \choose 2}\) edges, since to draw an edge we must choose 2 of the \(n\) vertices.
+Cada vértice em \(K_n\) é adjacente a \(n-1\) outros vértices. Chamamos o número de arestas que partem de um dado vértice de grau desse vértice. Então todo vértice em \(K_n\) tem grau \(n-1\text{.}\) Quantas arestas \(K_n\) tem? Alguém poderia pensar que a resposta deveria ser \(n(n-1)\text{,}\) já que contamos \(n-1\) arestas \(n\) vezes (uma para cada vértice). No entanto, cada aresta é incidente a 2 vértices, então contamos cada aresta exatamente duas vezes. Assim, há \(n(n-1)/2\) arestas em \(K_n\text{.}\) Alternativamente, podemos dizer que há \({n \choose 2}\) arestas, já que para desenhar uma aresta devemos escolher 2 dos \(n\) vértices.
 
-In general, if we know the degrees of all the vertices in a graph, we can find the number of edges. The sum of the degrees of all vertices will always be _twice_ the number of edges, since each edge adds to the degree of two vertices. Notice this means that the sum of the degrees of all vertices in any graph must be even!
+Em geral, se conhecemos os graus de todos os vértices em um grafo, podemos encontrar o número de arestas. A soma dos graus de todos os vértices será sempre o _dobro_ do número de arestas, já que cada aresta contribui para o grau de dois vértices. Observe que isso significa que a soma dos graus de todos os vértices em qualquer grafo deve ser par!
 
-This is our first example of a general result about all graphs. It seems innocent enough, but we will use it to prove all sorts of other statements. So let’s give it a name and state it formally.
+Este é o nosso primeiro exemplo de um resultado geral sobre todos os grafos. Parece inofensivo o suficiente, mas o usaremos para provar todos os tipos de outras afirmações. Então vamos dar-lhe um nome e enunciá-lo formalmente.
 
-###  Lemma 4.1.5. Handshake Lemma.
+###  Lema 4.1.5. Lema do Aperto de Mãos.
 
-In any graph, the sum of the degrees of vertices in the graph is always twice the number of edges.
+Em qualquer grafo, a soma dos graus dos vértices do grafo é sempre o dobro do número de arestas.
 
-The handshake lemma 2
+O lema do aperto de mãos 2
 
-A _lemma_ is a mathematical statement that is primarily of importance in that it is used to establish other results.
+Um _lema_ é uma afirmação matemática que é principalmente importante por ser usada para estabelecer outros resultados.
 
-is sometimes called the _degree sum formula_ , and can be written symbolically as
+é às vezes chamado de _fórmula da soma dos graus_, e pode ser escrito simbolicamente como
 
 $$
 \sum_{v\in V} d(v) = 2e\text{.}
 $$
 
-Here we are using the notation \(d(v)\) for the degree of the vertex \(v\text{.}\)
+Aqui estamos usando a notação \(d(v)\) para o grau do vértice \(v\text{.}\)
 
-One use for the lemma is to actually find the number of edges in a graph. To do this, you must be given the degree sequence for the graph (or be able to find it from other information). This is a list of every degree of every vertex in the graph, generally written in non-increasing order.
+Um uso do lema é realmente encontrar o número de arestas em um grafo. Para fazer isso, você deve receber a sequência de graus do grafo (ou ser capaz de encontrá-la a partir de outras informações). Esta é uma lista de cada grau de cada vértice do grafo, geralmente escrita em ordem não crescente.
 
-###  Example 4.1.6.
+###  Exemplo 4.1.6.
 
-How many vertices and edges must a graph have if its degree sequence is
+Quantos vértices e arestas um grafo deve ter se sua sequência de graus é
 
 $$
 (4, 4, 3, 3, 3, 2, 1)\text{?}
 $$
 
-The handshake lemma also tells us what is not possible.
+O lema do aperto de mãos também nos diz o que não é possível.
 
-###  Example 4.1.7.
+###  Exemplo 4.1.7.
 
-At a recent math seminar, 9 mathematicians greeted each other by shaking hands. Is it possible that each mathematician shook hands with exactly 7 people at the seminar?
+Em um seminário de matemática recente, 9 matemáticos se cumprimentaram apertando as mãos. É possível que cada matemático tenha apertado a mão de exatamente 7 pessoas no seminário?
 
-We can generalize the previous example to get the following proposition. 3
+Podemos generalizar o exemplo anterior para obter a seguinte proposição. 3
 
-A proposition is a general statement in mathematics, similar to a theorem, although generally of lesser importance.
+Uma proposição é uma afirmação geral em matemática, semelhante a um teorema, embora geralmente de menor importância.
 
-###  Proposition 4.1.8.
+###  Proposição 4.1.8.
 
-In any graph, the number of vertices with odd degree must be even.
+Em qualquer grafo, o número de vértices com grau ímpar deve ser par.
 
-### Proof.
+### Prova.
 
-Suppose there were a graph with an odd number of vertices with odd degree. Then the sum of the degrees in the graph would be odd, which is impossible, by the handshake lemma.
+Suponha que houvesse um grafo com um número ímpar de vértices com grau ímpar. Então a soma dos graus no grafo seria ímpar, o que é impossível, pelo lema do aperto de mãos.
 
-We will consider further applications of the handshake lemma in the exercises.
+Consideraremos outras aplicações do lema do aperto de mãos nos exercícios.
 
-One final definition: we say a graph is bipartite if the vertices can be divided into two sets, \(A\) and \(B\text{,}\) with no two vertices in \(A\) adjacent and no two vertices in \(B\) adjacent. The vertices in \(A\) can be adjacent to some or all of the vertices in \(B\text{.}\) If each vertex in \(A\) is adjacent to all the vertices in \(B\text{,}\) then the graph is a complete bipartite graph, and gets a special name: \(K_{m,n}\text{,}\) where \(|A| = m\) and \(|B| = n\text{.}\) The graph in the houses and utilities puzzle is \(K_{3,3}\text{.}\)
+Uma definição final: dizemos que um grafo é bipartido se os vértices podem ser divididos em dois conjuntos, \(A\) e \(B\text{,}\) sem que dois vértices em \(A\) sejam adjacentes e sem que dois vértices em \(B\) sejam adjacentes. Os vértices em \(A\) podem ser adjacentes a alguns ou a todos os vértices em \(B\text{.}\) Se cada vértice em \(A\) é adjacente a todos os vértices em \(B\text{,}\) então o grafo é um grafo bipartido completo, e recebe um nome especial: \(K_{m,n}\text{,}\) onde \(|A| = m\) e \(|B| = n\text{.}\) O grafo no quebra-cabeça das casas e serviços é \(K_{3,3}\text{.}\)
 
-### Named Graphs.
+### Grafos Nomeados.
 
-Some graphs are used more than others, and get special names.
+Alguns grafos são usados mais do que outros e recebem nomes especiais.
 
 \(K_n\)
 
-The complete graph on \(n\) vertices.
+O grafo completo em \(n\) vértices.
 
-![The complete graph K5](/diagrams/graphs/sec_gt-intro-50-11-1.svg)
+![O grafo completo K5](/diagrams/graphs/sec_gt-intro-50-11-1.svg)
 
 \(K_{m,n}\)
 
-The complete bipartite graph with sets of \(m\) and \(n\) vertices.
+O grafo bipartido completo com conjuntos de \(m\) e \(n\) vértices.
 
-![The complete bipartite graph K2,3](/diagrams/graphs/sec_gt-intro-50-11-2.svg)
+![O grafo bipartido completo K2,3](/diagrams/graphs/sec_gt-intro-50-11-2.svg)
 
 \(C_n\)
 
-The cycle on \(n\) vertices, just one big loop.
+O ciclo em \(n\) vértices, apenas um grande laço.
 
-![The cycle C6](/diagrams/graphs/sec_gt-intro-50-11-3.svg)
+![O ciclo C6](/diagrams/graphs/sec_gt-intro-50-11-3.svg)
 
 \(P_n\)
 
-The path on \(n+1\) vertices (so \(n\) edges), just one long path.
+O caminho em \(n+1\) vértices (portanto \(n\) arestas), apenas um longo caminho.
 
-![The path P5 on six vertices](/diagrams/graphs/sec_gt-intro-50-11-4.svg)
+![O caminho P5 em seis vértices](/diagrams/graphs/sec_gt-intro-50-11-4.svg)
 
-### Graph Theory Definitions.
+### Definições de Teoria dos Grafos.
 
-There are a lot of definitions to keep track of in graph theory. Here is a glossary of the terms we have already used and will soon encounter.
+Há muitas definições para acompanhar na teoria dos grafos. Aqui está um glossário dos termos que já usamos e que logo encontraremos.
 
-Graph
+Grafo
 
-A collection of vertices, some of which are connected by edges. More precisely, a pair of sets \(V\) and \(E\) where \(V\) is a set of vertices and \(E\) is a set of 2-element subsets of \(V\text{.}\)
+Uma coleção de vértices, alguns dos quais estão conectados por arestas. Mais precisamente, um par de conjuntos \(V\) e \(E\), onde \(V\) é um conjunto de vértices e \(E\) é um conjunto de subconjuntos de 2 elementos de \(V\text{.}\)
 
-Adjacent
+Adjacente
 
-Two vertices are adjacent if they are connected by an edge. Two edges are adjacent if they share a vertex.
+Dois vértices são adjacentes se estão conectados por uma aresta. Duas arestas são adjacentes se compartilham um vértice.
 
-Bipartite graph
+Grafo bipartido
 
-A graph for which it is possible to divide the vertices into two disjoint sets such that there are no edges between any two vertices in the same set.
+Um grafo para o qual é possível dividir os vértices em dois conjuntos disjuntos de modo que não haja arestas entre dois vértices quaisquer do mesmo conjunto.
 
-Complete bipartite graph
+Grafo bipartido completo
 
-A bipartite graph for which every vertex in the first set is adjacent to every vertex in the second set.
+Um grafo bipartido para o qual todo vértice do primeiro conjunto é adjacente a todo vértice do segundo conjunto.
 
-Complete graph
+Grafo completo
 
-A graph in which every pair of vertices is adjacent.
+Um grafo no qual todo par de vértices é adjacente.
 
-Connected
+Conexo
 
-A graph is connected if there is a path from any vertex to any other vertex.
+Um grafo é conexo se existe um caminho de qualquer vértice a qualquer outro vértice.
 
-Chromatic number
+Número cromático
 
-The minimum number of colors required in a proper vertex coloring of the graph.
+O número mínimo de cores necessário em uma coloração própria de vértices do grafo.
 
-Cycle
+Ciclo
 
-A path (see below) that starts and stops at the same vertex, but contains no other repeated vertices.
+Um caminho (veja abaixo) que começa e termina no mesmo vértice, mas não contém nenhum outro vértice repetido.
 
-Degree of a vertex
+Grau de um vértice
 
-The number of edges incident to a vertex.
+O número de arestas incidentes a um vértice.
 
-Euler path
+Caminho euleriano
 
-A walk which uses each edge exactly once.
+Um percurso que usa cada aresta exatamente uma vez.
 
-Euler circuit
+Circuito euleriano
 
-An Euler path which starts and stops at the same vertex.
+Um caminho euleriano que começa e termina no mesmo vértice.
 
-Multigraph
+Multigrafo
 
-A multigraph is just like a graph but can contain multiple edges between two vertices as well as single edge loops (that is an edge from a vertex to itself).
+Um multigrafo é como um grafo, mas pode conter múltiplas arestas entre dois vértices, bem como laços de aresta única (ou seja, uma aresta de um vértice a si mesmo).
 
-Path
+Caminho
 
-A path is a walk that doesn’t repeat any vertices (or edges) except perhaps the first and last. If a path starts and ends at the same vertex, it is called a cycle.
+Um caminho é um percurso que não repete nenhum vértice (ou aresta), exceto talvez o primeiro e o último. Se um caminho começa e termina no mesmo vértice, ele é chamado de ciclo.
 
 Planar
 
-A graph which can be drawn (in the plane) without any edges crossing.
+Um grafo que pode ser desenhado (no plano) sem que nenhuma aresta se cruze.
 
-Subgraph
+Subgrafo
 
-We say that \(H\) is a subgraph of \(G\) if every vertex and edge of \(H\) is also a vertex or edge of \(G\text{.}\) We say \(H\) is an induced subgraph of \(G\) if every vertex of \(H\) is a vertex of \(G\) and each pair of vertices in \(H\) are adjacent in \(H\) if and only if they are adjacent in \(G\text{.}\)
+Dizemos que \(H\) é um subgrafo de \(G\) se todo vértice e aresta de \(H\) também é um vértice ou aresta de \(G\text{.}\) Dizemos que \(H\) é um subgrafo induzido de \(G\) se todo vértice de \(H\) é um vértice de \(G\) e cada par de vértices em \(H\) é adjacente em \(H\) se e somente se são adjacentes em \(G\text{.}\)
 
-Tree
+Árvore
 
-A connected graph with no cycles. (If we remove the requirement that the graph is connected, the graph is called a forest.) The vertices in a tree with degree 1 are called leaves.
+Um grafo conexo sem ciclos. (Se removermos a exigência de que o grafo seja conexo, o grafo é chamado de floresta.) Os vértices em uma árvore com grau 1 são chamados de folhas.
 
-Vertex coloring
+Coloração de vértices
 
-An assignment of colors to each of the vertices of a graph. A vertex coloring is proper if adjacent vertices are always colored differently.
+Uma atribuição de cores a cada um dos vértices de um grafo. Uma coloração de vértices é própria se vértices adjacentes são sempre coloridos de forma diferente.
 
-Walk
+Percurso
 
-A sequence of vertices such that consecutive vertices (in the sequence) are adjacent (in the graph). A walk in which no edge is repeated is called a trail, and a trail in which no vertex is repeated (except possibly the first and last) is called a path.
+Uma sequência de vértices tal que vértices consecutivos (na sequência) são adjacentes (no grafo). Um percurso no qual nenhuma aresta é repetida é chamado de trilha, e uma trilha na qual nenhum vértice é repetido (exceto possivelmente o primeiro e o último) é chamada de caminho.

@@ -1,25 +1,25 @@
-# Resolution
+# Resolução
 
-## Clauses and Resolvents
+## Cláusulas e Resolventes
 
-Resolution works with clauses, which are disjunctions of literals. A literal is a variable or its negation. A formula in conjunctive normal form is a set of clauses that must all be true.
+A resolução trabalha com cláusulas, que são disjunções de literais. Um literal é uma variável ou sua negação. Uma fórmula na forma normal conjuntiva é um conjunto de cláusulas que devem ser todas verdadeiras.
 
-Two clauses can be resolved when one contains a variable and the other contains its negation. Delete the complementary pair and join the remaining literals to form the resolvent.
+Duas cláusulas podem ser resolvidas quando uma contém uma variável e a outra contém sua negação. Elimine o par complementar e una os literais restantes para formar o resolvente.
 
-The resolvent is a logical consequence of the two parent clauses, so adding it preserves satisfiability.
+O resolvente é uma consequência lógica das duas cláusulas originais, portanto adicioná-lo preserva a satisfatibilidade.
 
-## Deriving the Empty Clause
+## Deduzindo a Cláusula Vazia
 
-Repeated resolution is a complete refutation method for propositional logic. If a set of clauses is unsatisfiable, some sequence of resolutions derives the empty clause.
+A resolução repetida é um método de refutação completo para a lógica proposicional. Se um conjunto de cláusulas é insatisfatível, alguma sequência de resoluções deduz a cláusula vazia.
 
-The empty clause represents a contradiction. Deriving it proves that the original formula has no satisfying assignment.
+A cláusula vazia representa uma contradição. Deduzi-la prova que a fórmula original não tem atribuição satisfatível.
 
-Unit resolution is the special case where one parent is a single literal, and it is often the fastest way to expose a contradiction.
+A resolução unitária é o caso especial em que uma das cláusulas originais é um único literal, e costuma ser a maneira mais rápida de expor uma contradição.
 
-## Reading a Refutation
+## Lendo uma Refutação
 
-Count the literals in a resolvent by adding the sizes of the parents and subtracting two for the complementary pair. A unit resolvent has one literal, and the empty resolvent has none.
+Conte os literais de um resolvente somando os tamanhos das cláusulas originais e subtraindo dois pelo par complementar. Um resolvente unitário tem um literal, e o resolvente vazio não tem nenhum.
 
-When several pairs are complementary, resolve one pair at a time and keep track of the clauses produced. The order affects the length of the derivation but not whether a refutation exists.
+Quando vários pares são complementares, resolva um par de cada vez e acompanhe as cláusulas produzidas. A ordem afeta o comprimento da dedução, mas não se existe uma refutação.
 
-Resolution is the basis of practical satisfiability solvers, which add heuristics for choosing the next pair.
+A resolução é a base dos solucionadores de satisfatibilidade práticos, que acrescentam heurísticas para escolher o próximo par.

@@ -1,25 +1,25 @@
-# The Master Theorem
+# O Teorema Mestre
 
-## The Divide-and-Conquer Recurrence
+## A Recorrência de Divisão e Conquista
 
-A divide-and-conquer algorithm splits an input of size n into a smaller subproblems, each of size n/b, and spends f(n) work outside the recursive calls. Its running time obeys a recurrence of the form T(n) = a T(n/b) + f(n).
+Um algoritmo de divisão e conquista divide uma entrada de tamanho n em a subproblemas menores, cada um de tamanho n/b, e gasta f(n) trabalho fora das chamadas recursivas. Seu tempo de execução obedece a uma recorrência da forma T(n) = a T(n/b) + f(n).
 
-The master theorem compares the growth of the recursive part with the growth of the extra work. The key quantity is log base b of a, the rate at which the number of subproblems outgrows the shrinking input size.
+O teorema mestre compara o crescimento da parte recursiva com o crescimento do trabalho extra. A quantidade-chave é o log de a na base b, a taxa com que o número de subproblemas supera o tamanho decrescente da entrada.
 
-Write the recurrence in this standard shape before applying any case. Constants outside the recursion belong in f(n), and the base case is handled separately.
+Escreva a recorrência nessa forma padrão antes de aplicar qualquer caso. As constantes fora da recursão pertencem a f(n), e o caso base é tratado separadamente.
 
-## Which Case Applies
+## Qual Caso se Aplica
 
-When f(n) grows more slowly than n raised to log base b of a, the recursion dominates and the solution has that same exponent. When the two grow at the same rate, the solution gains an extra logarithmic factor.
+Quando f(n) cresce mais lentamente que n elevado a log de a na base b, a recursão domina e a solução tem esse mesmo expoente. Quando os dois crescem à mesma taxa, a solução ganha um fator logarítmico extra.
 
-When f(n) grows faster and satisfies a regularity condition, the extra work dominates and the solution follows f(n). Comparing exponents is enough for the polynomial examples in this course.
+Quando f(n) cresce mais rapidamente e satisfaz uma condição de regularidade, o trabalho extra domina e a solução segue f(n). Comparar os expoentes é suficiente para os exemplos polinomiais deste curso.
 
-A quick check on a small input confirms that the exponent is plausible, but the theorem itself supplies the asymptotic conclusion.
+Uma verificação rápida em uma entrada pequena confirma que o expoente é plausível, mas o próprio teorema fornece a conclusão assintótica.
 
-## Reading the Exponent
+## Lendo o Expoente
 
-The exponent of n in the solution is the larger of log base b of a and the polynomial exponent of f(n), with a logarithmic tie-breaker. Many exam questions ask only for that exponent.
+O expoente de n na solução é o maior entre o log de a na base b e o expoente polinomial de f(n), com um desempate logarítmico. Muitas questões de prova pedem apenas esse expoente.
 
-For example, two halves with linear extra work gives an exponent of one and an extra log factor, while two halves with quadratic extra work gives an exponent of two. The arithmetic is in the exponents, not the constants.
+Por exemplo, duas metades com trabalho extra linear dão um expoente igual a um e um fator log extra, enquanto duas metades com trabalho extra quadrático dão um expoente igual a dois. A aritmética está nos expoentes, não nas constantes.
 
-Practice with several triples of a, b and f until the comparison is automatic.
+Pratique com vários ternos de a, b e f até que a comparação se torne automática.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Degree sequences",
-    "section": "Reading a degree sequence",
+    "label": "Sequências de graus",
+    "section": "Leitura de uma sequência de graus",
     "subgoals": [
-      "List degrees in non-increasing order",
-      "Read a sequence off a graph",
-      "See it is an invariant, not a classifier"
+      "Listar os graus em ordem não crescente",
+      "Ler uma sequência a partir de um grafo",
+      "Perceber que é um invariante, não um classificador"
     ]
   },
   {
-    "label": "The handshake lemma",
-    "section": "The handshake lemma",
+    "label": "O lema do aperto de mãos",
+    "section": "O lema do aperto de mãos",
     "subgoals": [
-      "Sum the degrees",
-      "Divide by two for the edge count",
-      "Count odd degrees as even"
+      "Somar os graus",
+      "Dividir por dois para obter o número de arestas",
+      "Contar graus ímpares como pares"
     ]
   },
   {
-    "label": "Feasibility",
-    "section": "Feasibility",
+    "label": "Viabilidade",
+    "section": "Viabilidade",
     "subgoals": [
-      "Apply the parity test",
-      "Run Havel-Hakimi",
-      "Recognise a non-graphical sequence"
+      "Aplicar o teste de paridade",
+      "Executar Havel-Hakimi",
+      "Reconhecer uma sequência não gráfica"
     ]
   }
 ]

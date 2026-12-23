@@ -1,29 +1,29 @@
 [
   {
-    "label": "Codeword from matrix",
-    "section": "Codeword from matrix",
+    "label": "Palavra-código a partir da matriz",
+    "section": "Palavra-código a partir da matriz",
     "subgoals": [
-      "Identify the data for codeword from matrix",
-      "Apply the generator and parity-check matrices relation",
-      "State the resulting integer for codeword from matrix"
+      "Identificar os dados para a palavra-código a partir da matriz",
+      "Aplicar a relação entre as matrizes geradora e de verificação de paridade",
+      "Indicar o número inteiro resultante para a palavra-código a partir da matriz"
     ]
   },
   {
-    "label": "Nullspace or parity check",
-    "section": "Nullspace or parity check",
+    "label": "Espaço nulo ou verificação de paridade",
+    "section": "Espaço nulo ou verificação de paridade",
     "subgoals": [
-      "Identify the data for nullspace or parity check",
-      "Apply the generator and parity-check matrices relation",
-      "State the resulting integer for nullspace or parity check"
+      "Identificar os dados para o espaço nulo ou verificação de paridade",
+      "Aplicar a relação entre as matrizes geradora e de verificação de paridade",
+      "Indicar o número inteiro resultante para o espaço nulo ou verificação de paridade"
     ]
   },
   {
-    "label": "Rank and dimension",
-    "section": "Rank and dimension",
+    "label": "Posto e dimensão",
+    "section": "Posto e dimensão",
     "subgoals": [
-      "Identify the data for rank and dimension",
-      "Apply the generator and parity-check matrices relation",
-      "State the resulting integer for rank and dimension"
+      "Identificar os dados para o posto e a dimensão",
+      "Aplicar a relação entre as matrizes geradora e de verificação de paridade",
+      "Indicar o número inteiro resultante para o posto e a dimensão"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Convolutional codes
+# Códigos convolucionais
 
-A convolutional code emits output bits from a sliding window of recent input bits. The encoder is a shift register, and the decoder searches a trellis for the most likely path.
+Um código convolucional emite bits de saída a partir de uma janela deslizante dos bits de entrada recentes. O codificador é um registrador de deslocamento, e o decodificador busca em uma treliça o caminho mais provável.
 
-## The shift register
+## O registrador de deslocamento
 
-Each input bit shifts into a register. Output bits are linear combinations of the register contents, so the code is linear but not block-aligned.
+Cada bit de entrada desloca-se para dentro de um registrador. Os bits de saída são combinações lineares do conteúdo do registrador, de modo que o código é linear, mas não alinhado em blocos.
 
-## The trellis
+## A treliça
 
-States are register contents. Each input bit labels a transition, and a received sequence is a path through the trellis.
+Os estados são os conteúdos do registrador. Cada bit de entrada rotula uma transição, e uma sequência recebida é um caminho através da treliça.
 
-## Viterbi decoding
+## Decodificação de Viterbi
 
-Dynamic programming keeps the best path into each state at every time step, so the search cost grows linearly with the sequence length.
+A programação dinâmica mantém o melhor caminho até cada estado em cada passo de tempo, de modo que o custo da busca cresce linearmente com o comprimento da sequência.
 
-To check your understanding, shift in one bit, label states by register and keep the best path per state.
+Para verificar sua compreensão, desloque um bit para dentro, rotule os estados pelo registrador e mantenha o melhor caminho por estado.
 
-Convolutional codes spread redundancy across time rather than within a block. Viterbi decoding turns maximum-likelihood decoding into a shortest-path problem on a trellis.
+Os códigos convolucionais espalham a redundância ao longo do tempo, em vez de dentro de um bloco. A decodificação de Viterbi transforma a decodificação de máxima verossimilhança em um problema de caminho mais curto em uma treliça.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a fechar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Labelled trees",
-    "section": "Counting labelled trees",
+    "label": "Árvores rotuladas",
+    "section": "Contagem de árvores rotuladas",
     "subgoals": [
-      "Count small labelled trees",
-      "Read the exponent n-2",
-      "Distinguish shape from labelling"
+      "Contar árvores rotuladas pequenas",
+      "Ler o expoente n-2",
+      "Distinguir forma de rotulagem"
     ]
   },
   {
-    "label": "Prüfer sequences",
-    "section": "Prüfer sequences",
+    "label": "Sequências de Prüfer",
+    "section": "Sequências de Prüfer",
     "subgoals": [
-      "Delete the smallest leaf and record",
-      "Recover the tree from the record",
-      "Count sequences of length n-2"
+      "Excluir a menor folha e registrar",
+      "Recuperar a árvore a partir do registro",
+      "Contar sequências de comprimento n-2"
     ]
   },
   {
-    "label": "Using the formula",
-    "section": "Using the formula",
+    "label": "Usando a fórmula",
+    "section": "Uso da fórmula",
     "subgoals": [
-      "Apply n^(n-2)",
-      "Compute for five and six vertices",
-      "Connect degree to label frequency"
+      "Aplicar n^(n-2)",
+      "Calcular para cinco e seis vértices",
+      "Relacionar grau à frequência do rótulo"
     ]
   }
 ]

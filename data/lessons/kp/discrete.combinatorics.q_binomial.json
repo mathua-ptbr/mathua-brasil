@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate at q",
-    "section": "Evaluate at q",
+    "label": "Calcular em q",
+    "section": "Calcular em q",
     "subgoals": [
-      "Identify the data for evaluate at q",
-      "Apply the gaussian binomial coefficients relation",
-      "State the resulting integer for evaluate at q"
+      "Identificar os dados para calcular em q",
+      "Aplicar a relação dos coeficientes binomiais gaussianos",
+      "Indicar o número inteiro resultante para calcular em q"
     ]
   },
   {
-    "label": "Lattice-path interpretation",
-    "section": "Lattice-path interpretation",
+    "label": "Interpretação por caminhos em reticulado",
+    "section": "Interpretação por caminhos em reticulado",
     "subgoals": [
-      "Identify the data for lattice-path interpretation",
-      "Apply the gaussian binomial coefficients relation",
-      "State the resulting integer for lattice-path interpretation"
+      "Identificar os dados para a interpretação por caminhos em reticulado",
+      "Aplicar a relação dos coeficientes binomiais gaussianos",
+      "Indicar o número inteiro resultante para a interpretação por caminhos em reticulado"
     ]
   },
   {
-    "label": "Recurrence",
-    "section": "Recurrence",
+    "label": "Recorrência",
+    "section": "Recorrência",
     "subgoals": [
-      "Identify the data for recurrence",
-      "Apply the gaussian binomial coefficients relation",
-      "State the resulting integer for recurrence"
+      "Identificar os dados para a recorrência",
+      "Aplicar a relação dos coeficientes binomiais gaussianos",
+      "Indicar o número inteiro resultante para a recorrência"
     ]
   }
 ]

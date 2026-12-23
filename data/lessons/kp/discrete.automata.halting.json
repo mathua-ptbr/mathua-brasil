@@ -1,29 +1,29 @@
 [
   {
-    "label": "Diagonal argument",
-    "section": "Diagonal argument",
+    "label": "Argumento diagonal",
+    "section": "Argumento diagonal",
     "subgoals": [
-      "Identify the data for diagonal argument",
-      "Apply the the halting problem relation",
-      "State the resulting integer for diagonal argument"
+      "Identificar os dados para o argumento diagonal",
+      "Aplicar a relação do problema da parada",
+      "Enunciar o número inteiro resultante para o argumento diagonal"
     ]
   },
   {
-    "label": "Reduction",
-    "section": "Reduction",
+    "label": "Redução",
+    "section": "Redução",
     "subgoals": [
-      "Identify the data for reduction",
-      "Apply the the halting problem relation",
-      "State the resulting integer for reduction"
+      "Identificar os dados para a redução",
+      "Aplicar a relação do problema da parada",
+      "Enunciar o número inteiro resultante para a redução"
     ]
   },
   {
-    "label": "Restricted decidable case",
-    "section": "Restricted decidable case",
+    "label": "Caso decidível restrito",
+    "section": "Caso decidível restrito",
     "subgoals": [
-      "Identify the data for restricted decidable case",
-      "Apply the the halting problem relation",
-      "State the resulting integer for restricted decidable case"
+      "Identificar os dados para o caso decidível restrito",
+      "Aplicar a relação do problema da parada",
+      "Enunciar o número inteiro resultante para o caso decidível restrito"
     ]
   }
 ]

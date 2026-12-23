@@ -1,21 +1,21 @@
 # PSPACE
 
-PSPACE is the class of problems a Turing machine can solve using polynomially many tape cells. Quantified Boolean formulas are its standard complete problem.
+PSPACE é a classe dos problemas que uma máquina de Turing consegue resolver usando uma quantidade polinomial de células de fita. As fórmulas booleanas quantificadas são o seu problema completo padrão.
 
-## Polynomial space
+## Espaço polinomial
 
-The machine may run for exponential time but may not touch more than a polynomial number of cells. Reuse makes this generous.
+A máquina pode executar por tempo exponencial, mas não pode tocar mais do que um número polinomial de células. O reúso torna isso generoso.
 
-## QBF completeness
+## Completude do QBF
 
-Evaluating a quantified Boolean formula with alternating quantifiers is in PSPACE and is PSPACE-complete under polynomial reductions.
+Calcular o valor de uma fórmula booleana quantificada com quantificadores alternados está em PSPACE e é PSPACE-completo sob reduções polinomiais.
 
-## Inclusions
+## Inclusões
 
-\(\mathrm{NP}\subseteq\mathrm{PSPACE}\subseteq\mathrm{EXP}\). Both inclusions are believed strict, and neither strictness is known.
+\(\mathrm{NP}\subseteq\mathrm{PSPACE}\subseteq\mathrm{EXP}\). Acredita-se que ambas as inclusões sejam estritas, e não se sabe se nenhuma delas é estrita.
 
-To check your understanding, bound the tape, read the quantifiers and place NP inside.
+Para verificar sua compreensão, limite a fita, leia os quantificadores e coloque NP dentro.
 
-PSPACE captures games with polynomial board size, because a winning strategy is a quantified formula. Space, not time, is the resource that makes this class natural.
+PSPACE captura jogos com tabuleiro de tamanho polinomial, porque uma estratégia vencedora é uma fórmula quantificada. O espaço, e não o tempo, é o recurso que torna essa classe natural.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

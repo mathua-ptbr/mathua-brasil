@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stack operation",
-    "section": "Stack operation",
+    "label": "Operação de pilha",
+    "section": "Operação de pilha",
     "subgoals": [
-      "Identify the data for stack operation",
-      "Apply the pushdown automata relation",
-      "State the resulting integer for stack operation"
+      "Identificar os dados para a operação de pilha",
+      "Aplicar a relação do autômato de pilha",
+      "Indicar o número inteiro resultante para a operação de pilha"
     ]
   },
   {
-    "label": "Acceptance",
-    "section": "Acceptance",
+    "label": "Aceitação",
+    "section": "Aceitação",
     "subgoals": [
-      "Identify the data for acceptance",
-      "Apply the pushdown automata relation",
-      "State the resulting integer for acceptance"
+      "Identificar os dados para a aceitação",
+      "Aplicar a relação do autômato de pilha",
+      "Indicar o número inteiro resultante para a aceitação"
     ]
   },
   {
-    "label": "State-stack trace",
-    "section": "State-stack trace",
+    "label": "Rastreamento estado-pilha",
+    "section": "Rastreamento de estado-pilha",
     "subgoals": [
-      "Identify the data for state-stack trace",
-      "Apply the pushdown automata relation",
-      "State the resulting integer for state-stack trace"
+      "Identificar os dados para o rastreamento estado-pilha",
+      "Aplicar a relação do autômato de pilha",
+      "Indicar o número inteiro resultante para o rastreamento estado-pilha"
     ]
   }
 ]

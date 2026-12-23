@@ -1,21 +1,21 @@
-# Comparing growth rates
+# Comparando taxas de crescimento
 
-Two functions can both grow without bound and still be far apart. Comparing them as \(n \to \infty\) is what makes statements about algorithms meaningful, because the constant factors stop mattering and the shape of the growth decides.
+Duas funções podem ambas crescer sem limite e ainda assim estarem muito distantes uma da outra. Compará-las quando \(n \to \infty\) é o que torna significativas as afirmações sobre algoritmos, porque os fatores constantes deixam de importar e o formato do crescimento é que decide.
 
-## Comparing growth
+## Comparando crescimentos
 
-Write \(f \prec g\) when \(f(n)/g(n) \to 0\): \(g\) eventually dwarfs \(f\), no matter how large the constants. Logarithms are the slowest of the common functions, then powers, then exponentials, then factorials; within each family the exponent decides.
+Escrevemos \(f \prec g\) quando \(f(n)/g(n) \to 0\): \(g\) eventualmente supera \(f\) em muito, não importa quão grandes sejam as constantes. Os logaritmos são as mais lentas das funções comuns, depois vêm as potências, depois as exponenciais e depois os fatoriais; dentro de cada família, o expoente é que decide.
 
-The order is not about a particular \(n\). \(2^n\) starts below \(n^3\) and overtakes it at \(n = 10\), which is why comparing a few values is not a comparison of growth.
+A ordem não diz respeito a um \(n\) em particular. \(2^n\) começa abaixo de \(n^3\) e a ultrapassa em \(n = 10\), e é por isso que comparar alguns valores não é uma comparação de crescimento.
 
-## Logs, powers and factorials
+## Logaritmos, potências e fatoriais
 
-\(\log n \prec \sqrt{n} \prec n \prec n \log n \prec n^2 \prec n^3 \prec 2^n \prec n!\). Each step is a statement about a ratio: \(n/\log n \to \infty\), \(n^2/(n \log n) = n/\log n \to \infty\), and \(2^n/n^3 \to \infty\) because an exponential beats any polynomial.
+\(\log n \prec \sqrt{n} \prec n \prec n \log n \prec n^2 \prec n^3 \prec 2^n \prec n!\). Cada passo é uma afirmação sobre uma razão: \(n/\log n \to \infty\), \(n^2/(n \log n) = n/\log n \to \infty\), e \(2^n/n^3 \to \infty\) porque uma exponencial vence qualquer polinômio.
 
-The factorial is the fastest of the common sequences: \(n! \ge (n/2)^{n/2}\), which is already exponential in \(n \log n\). This is why brute-force enumeration over permutations is only viable for small \(n\).
+O fatorial é o mais rápido das sequências comuns: \(n! \ge (n/2)^{n/2}\), que já é exponencial em \(n \log n\). É por isso que a enumeração por força bruta sobre permutações só é viável para \(n\) pequeno.
 
-## Limits that decide
+## Limites que decidem
 
-The reliable test is the limit of the ratio. If \(f/g \to 0\) then \(f \prec g\); if it tends to a positive constant the two have the same growth; and if it diverges then the inequality runs the other way. L'Hôpital's rule and the standard limits handle most cases once the ratio is written down.
+O teste confiável é o limite da razão. Se \(f/g \to 0\), então \(f \prec g\); se tende a uma constante positiva, as duas têm o mesmo crescimento; e se diverge, então a desigualdade corre no sentido oposto. A regra de L'Hôpital e os limites padrão dão conta da maioria dos casos, uma vez que a razão esteja escrita.
 
-For \(n \log n\) against \(n^{1.5}\) the ratio is \(\log n / \sqrt{n}\), which tends to zero, so \(n \log n\) is the slower one. That single limit is why comparison sorting in \(n \log n\) beats a quadratic sort, and it is the kind of question the exam asks.
+Para \(n \log n\) contra \(n^{1{,}5}\), a razão é \(\log n / \sqrt{n}\), que tende a zero, logo \(n \log n\) é a mais lenta. Esse único limite é o motivo pelo qual a ordenação por comparação em \(n \log n\) vence uma ordenação quadrática, e é o tipo de questão que a prova pede.

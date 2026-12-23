@@ -1,21 +1,21 @@
-# Characteristic roots
+# Raízes características
 
-The characteristic roots of a linear recurrence determine its growth. Distinct roots give pure exponentials, while a repeated root of multiplicity \(m\) contributes a polynomial factor of degree \(m-1\).
+As raízes características de uma recorrência linear determinam seu crescimento. Raízes distintas dão exponenciais puras, enquanto uma raiz repetida de multiplicidade \(m\) contribui com um fator polinomial de grau \(m-1\).
 
-## Distinct roots
+## Raízes distintas
 
-Each root \(r_i\) contributes a term \(A_ir_i^n\). The constants \(A_i\) are fixed by the initial values.
+Cada raiz \(r_i\) contribui com um termo \(A_ir_i^n\). As constantes \(A_i\) são determinadas pelos valores iniciais.
 
-## Repeated roots
+## Raízes repetidas
 
-A root of multiplicity \(m\) contributes \(n^j r^n\) for \(j=0,\ldots,m-1\). The polynomial factor is what distinguishes the solutions.
+Uma raiz de multiplicidade \(m\) contribui com \(n^j r^n\) para \(j=0,\ldots,m-1\). O fator polinomial é o que distingue as soluções.
 
-## Dominant root
+## Raiz dominante
 
-The root of largest modulus controls the asymptotic growth. Ties in modulus produce oscillating or polynomial behaviour.
+A raiz de maior módulo controla o crescimento assintótico. Empates no módulo produzem comportamento oscilatório ou polinomial.
 
-To check your understanding, form the roots, count multiplicity and compare moduli.
+Para verificar sua compreensão, forme as raízes, conte a multiplicidade e compare os módulos.
 
-Characteristic roots convert a recurrence into a closed form. The multiplicity bookkeeping is the only subtle part.
+As raízes características convertem uma recorrência em uma forma fechada. A contabilidade das multiplicidades é a única parte sutil.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

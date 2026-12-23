@@ -1,26 +1,26 @@
 [
   {
-    "label": "Symmetry and Orbits",
-    "section": "Symmetry and Orbits",
+    "label": "Simetria e órbitas",
+    "section": "Simetria e órbitas",
     "subgoals": [
-      "Explain symmetry and orbits.",
-      "Apply symmetry and orbits to a worked example."
+      "Explicar simetria e órbitas.",
+      "Aplicar simetria e órbitas a um exemplo resolvido."
     ]
   },
   {
-    "label": "Fixed Configurations",
-    "section": "Fixed Configurations",
+    "label": "Configurações fixas",
+    "section": "Configurações fixadas",
     "subgoals": [
-      "Explain fixed configurations.",
-      "Apply fixed configurations to a worked example."
+      "Explicar configurações fixas.",
+      "Aplicar configurações fixas a um exemplo resolvido."
     ]
   },
   {
-    "label": "Counting the Orbits",
-    "section": "Counting the Orbits",
+    "label": "Contagem das órbitas",
+    "section": "Contando as órbitas",
     "subgoals": [
-      "Explain counting the orbits.",
-      "Apply counting the orbits to a worked example."
+      "Explicar a contagem das órbitas.",
+      "Aplicar a contagem das órbitas a um exemplo resolvido."
     ]
   }
 ]

@@ -1,25 +1,25 @@
-# Eulerian Trails, Hamiltonian Cycles and Degree Tests
+# Trilhas eulerianas, ciclos hamiltonianos e testes de grau
 
-**Eulerian circuit:** A closed trail using every edge exactly once. A connected graph has one iff every vertex has even degree; it has an (open) Eulerian trail iff zero or two vertices have odd degree, and then the trail runs between the two odds. **Hamiltonian cycle** is a different demand: one cycle visiting every vertex exactly once, with no degree test.
+**Circuito euleriano:** uma trilha fechada que usa cada aresta exatamente uma vez. Um grafo conexo tem um se, e somente se, todo vértice tem grau par; ele tem uma trilha euleriana (aberta) se, e somente se, zero ou dois vértices têm grau ímpar, e então a trilha vai de um ímpar ao outro. **Ciclo hamiltoniano** é uma exigência diferente: um ciclo que visita cada vértice exatamente uma vez, sem teste de grau.
 
-## Worked: $K_3$ is Eulerian
+## Resolvido: $K_3$ é euleriano
 
-Take the triangle with vertices $A,B,C$:
-1. Each vertex has degree 2, all even, and the graph is connected.
-2. Walk $A\to B\to C\to A$: it uses each of the 3 edges exactly once and returns to $A$.
-3. That closed trail is the Eulerian circuit the even-degree test promises.
+Considere o triângulo com vértices $A,B,C$:
+1. Cada vértice tem grau 2, todos pares, e o grafo é conexo.
+2. Percorra $A\to B\to C\to A$: usa cada uma das 3 arestas exatamente uma vez e retorna a $A$.
+3. Essa trilha fechada é o circuito euleriano que o teste de grau par promete.
 
-So a connected graph with all degrees even always closes up: entering a vertex on an unused edge leaves an unused edge to exit by until every edge is spent.
+Assim, um grafo conexo com todos os graus pares sempre se fecha: ao entrar em um vértice por uma aresta não usada, sai-se por uma aresta não usada até que todas as arestas sejam gastas.
 
-## Worked: a trail between two odds
+## Resolvido: uma trilha entre dois ímpares
 
-Take the path $A-B-C$ with degrees 1, 2, 1:
-1. Exactly two vertices, $A$ and $C$, have odd degree; $B$ is even.
-2. Start at $A$: the only unused edge forces $A\to B$, then $B\to C$, using each edge once.
-3. The trail ends at $C$, the other odd vertex, and cannot close since $A$ has no unused edge left.
+Considere o caminho $A-B-C$ com graus 1, 2, 1:
+1. Exatamente dois vértices, $A$ e $C$, têm grau ímpar; $B$ é par.
+2. Comece em $A$: a única aresta não usada força $A\to B$, depois $B\to C$, usando cada aresta uma vez.
+3. A trilha termina em $C$, o outro vértice ímpar, e não pode se fechar, pois $A$ não tem mais aresta não usada.
 
-So with exactly two odds the trail must start at one odd vertex and die at the other; with four or more odds no single trail covers every edge.
+Assim, com exatamente dois ímpares, a trilha deve começar em um vértice ímpar e terminar no outro; com quatro ou mais ímpares, nenhuma trilha única cobre todas as arestas.
 
-## Eulerian is not Hamiltonian
+## Euleriano não é hamiltoniano
 
-The Petersen graph is connected with all vertices of degree 3, yet it has no Hamiltonian cycle: no degree parity test can certify a vertex-covering cycle. Meanwhile $K_{3,3}$ is bipartite, so $\chi(K_{3,3})=2$, and every tree is bipartite too. In general, Eulerian questions are about edges and parity, while Hamiltonian and coloring questions are about vertices and need separate arguments.
+O grafo de Petersen é conexo com todos os vértices de grau 3, mas não tem ciclo hamiltoniano: nenhum teste de paridade de grau pode certificar um ciclo que cobre vértices. Enquanto isso, $K_{3,3}$ é bipartido, então $\chi(K_{3,3})=2$, e toda árvore também é bipartida. Em geral, questões eulerianas tratam de arestas e paridade, enquanto questões hamiltonianas e de coloração tratam de vértices e exigem argumentos separados.

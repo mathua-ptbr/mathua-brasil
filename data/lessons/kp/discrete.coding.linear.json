@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Hamming code",
-    "section": "The Hamming code",
+    "label": "O código de Hamming",
+    "section": "O código de Hamming",
     "subgoals": [
-      "State the governing relation for linear codes",
-      "Identify the quantities in the the hamming code step",
-      "Carry out the the hamming code computation"
+      "Enunciar a relação que rege os códigos lineares",
+      "Identificar as grandezas na etapa do código de Hamming",
+      "Realizar o cálculo do código de Hamming"
     ]
   },
   {
-    "label": "Distance and error correction",
-    "section": "Distance and error correction",
+    "label": "Distância e correção de erros",
+    "section": "Distância e correção de erros",
     "subgoals": [
-      "State the governing relation for linear codes",
-      "Identify the quantities in the distance and error correction step",
-      "Carry out the distance and error correction computation"
+      "Enunciar a relação que rege os códigos lineares",
+      "Identificar as grandezas na etapa de distância e correção de erros",
+      "Realizar o cálculo de distância e correção de erros"
     ]
   },
   {
-    "label": "Encoding messages",
-    "section": "Encoding messages",
+    "label": "Codificação de mensagens",
+    "section": "Codificação de mensagens",
     "subgoals": [
-      "State the governing relation for linear codes",
-      "Identify the quantities in the encoding messages step",
-      "Carry out the encoding messages computation"
+      "Enunciar a relação que rege os códigos lineares",
+      "Identificar as grandezas na etapa de codificação de mensagens",
+      "Realizar o cálculo de codificação de mensagens"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "discrete.graphs.bipartite",
-  "setup": "The bipartite graph has left vertices [[left]], right vertices [[right]], and edges [[edges]].",
+  "setup": "O grafo bipartido tem vértices à esquerda [[left]], vértices à direita [[right]] e arestas [[edges]].",
   "steps": [
     {
       "fact": "edges",
-      "say": "A matching pairs left and right vertices along edges, using each vertex at most once, so the search is over assignments rather than over edges."
+      "say": "Um emparelhamento associa vértices da esquerda e da direita ao longo das arestas, usando cada vértice no máximo uma vez, então a busca é sobre atribuições e não sobre arestas."
     },
     {
       "fact": "value",
-      "say": "Pairing as many as possible gives [[value]] pairs, and no matching of size one more exists because it would need more distinct right vertices than the edges allow."
+      "say": "Emparelhar o máximo possível dá [[value]] pares, e não existe emparelhamento de tamanho um a mais porque ele precisaria de mais vértices distintos à direita do que as arestas permitem."
     }
   ],
-  "answer": "So the maximum matching has size [[value]]."
+  "answer": "Portanto, o emparelhamento máximo tem tamanho [[value]]."
 }

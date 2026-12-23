@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partitions into blocks",
-    "section": "Partitions into blocks",
+    "label": "Partições em blocos",
+    "section": "Partições em blocos",
     "subgoals": [
-      "Define S(m,n)",
-      "State what unlabelled changes",
-      "Compute S(3,2)"
+      "Definir S(m,n)",
+      "Explicar o que muda sem rótulos",
+      "Calcular S(3,2)"
     ]
   },
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "Write the recurrence",
-      "Use its two seeds",
-      "Compute a value from smaller ones"
+      "Escrever a recorrência",
+      "Usar seus dois valores iniciais",
+      "Calcular um valor a partir de valores menores"
     ]
   },
   {
-    "label": "Relation to onto functions",
-    "section": "Relation to onto functions",
+    "label": "Relação com funções sobrejetoras",
+    "section": "Relação com funções sobrejetoras",
     "subgoals": [
-      "Relate Stirling numbers to onto functions",
-      "Count with and without labels",
-      "Connect it to inclusion and exclusion"
+      "Relacionar os números de Stirling com funções sobrejetoras",
+      "Contar com e sem rótulos",
+      "Conectar com o princípio da inclusão-exclusão"
     ]
   }
 ]

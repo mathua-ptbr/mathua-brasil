@@ -1,29 +1,29 @@
 [
   {
-    "label": "Induction over a definition",
-    "section": "Induction over a definition",
+    "label": "Indução sobre uma definição",
+    "section": "Indução sobre uma definição",
     "subgoals": [
-      "Read the recursive definition",
-      "Match one case per rule",
-      "Assume the property for sub-objects"
+      "Ler a definição recursiva",
+      "Associar um caso por regra",
+      "Supor a propriedade para os subobjetos"
     ]
   },
   {
-    "label": "The two cases",
-    "section": "The two cases",
+    "label": "Os dois casos",
+    "section": "Os dois casos",
     "subgoals": [
-      "Prove the base case",
-      "Prove the step for the constructor",
-      "Use the hypothesis on every part"
+      "Provar o caso base",
+      "Provar o passo para o construtor",
+      "Usar a hipótese em cada parte"
     ]
   },
   {
-    "label": "Choosing the principle",
-    "section": "Choosing the principle",
+    "label": "Escolher o princípio",
+    "section": "Escolhendo o princípio",
     "subgoals": [
-      "Tell structural from strong induction",
-      "See why vertex count fails as the index",
-      "Follow the definition's recursion"
+      "Distinguir indução estrutural de indução forte",
+      "Entender por que a contagem de vértices falha como índice",
+      "Seguir a recursão da definição"
     ]
   }
 ]

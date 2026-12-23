@@ -1,21 +1,21 @@
-# Constructive proofs
+# Provas construtivas
 
-A constructive proof of an existential statement exhibits the object it claims exists. The witness may come with an algorithm, which makes the proof computationally useful.
+Uma prova construtiva de um enunciado existencial exibe o objeto cuja existência ela afirma. A testemunha pode vir acompanhada de um algoritmo, o que torna a prova computacionalmente útil.
 
-## Witnesses
+## Testemunhas
 
-To prove \(\exists x\,P(x)\), produce a specific \(x\) and verify \(P(x)\). The verification is part of the proof and cannot be omitted.
+Para provar \(\exists x\,P(x)\), produza um \(x\) específico e verifique \(P(x)\). A verificação faz parte da prova e não pode ser omitida.
 
-## Algorithms as witnesses
+## Algoritmos como testemunhas
 
-A procedure that computes the object for every admissible input is a constructive proof of existence. Its termination and correctness are the verification.
+Um procedimento que calcula o objeto para toda entrada admissível é uma prova construtiva de existência. Sua terminação e correção constituem a verificação.
 
-## Constructive logic
+## Lógica construtiva
 
-Some schools of mathematics accept only constructive existence. In that setting a proof by contradiction of a negated universal is not enough.
+Algumas escolas da matemática aceitam apenas a existência construtiva. Nesse contexto, uma prova por contradição de um universal negado não é suficiente.
 
-To check your understanding, exhibit the object, describe the procedure and contrast with contradiction.
+Para verificar sua compreensão, exiba o objeto, descreva o procedimento e contraste com a contradição.
 
-Constructive existence is stronger than nonconstructive existence because it carries the object. In ordinary mathematics both are accepted, but the constructive version gives more information.
+A existência construtiva é mais forte que a existência não construtiva porque carrega consigo o objeto. Na matemática comum, ambas são aceitas, mas a versão construtiva fornece mais informação.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

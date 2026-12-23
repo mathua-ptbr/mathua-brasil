@@ -1,17 +1,17 @@
-# Proof by contrapositive
+# Prova por contrapositiva
 
-The **contrapositive** of \(p \to q\) is \(\lnot q \to \lnot p\). The two are logically equivalent, they have the same truth table, so proving one proves the other. A proof by contrapositive assumes \(\lnot q\) and derives \(\lnot p\), and it is the right choice when the negated conclusion is easier to work with than the hypothesis.
+A **contrapositiva** de \(p \to q\) é \(\lnot q \to \lnot p\). As duas são logicamente equivalentes, têm a mesma tabela-verdade, então provar uma prova a outra. Uma prova por contrapositiva assume \(\lnot q\) e deriva \(\lnot p\), e é a escolha certa quando a negação da conclusão é mais fácil de trabalhar do que a hipótese.
 
-## The contrapositive
+## A contrapositiva
 
-For the statement "if \(n\) is even then \(n^2\) is even", the contrapositive is "if \(n^2\) is odd then \(n\) is odd". Neither is easier there. For "if \(n^2\) is even then \(n\) is even" the direct proof has nothing to grab, an even square says nothing directly about \(n\), while the contrapositive assumes \(n\) odd, writes \(n = 2k+1\), and computes \(n^2 = 4k^2+4k+1\), which is odd. That is the standard use: the contrapositive turns a claim about a square back into a claim about its root.
+Para a afirmação "se \(n\) é par então \(n^2\) é par", a contrapositiva é "se \(n^2\) é ímpar então \(n\) é ímpar". Nenhuma das duas é mais fácil aí. Para "se \(n^2\) é par então \(n\) é par", a prova direta não tem por onde pegar, um quadrado par não diz nada diretamente sobre \(n\), enquanto a contrapositiva assume \(n\) ímpar, escreve \(n = 2k+1\) e calcula \(n^2 = 4k^2+4k+1\), que é ímpar. Esse é o uso padrão: a contrapositiva transforma uma afirmação sobre um quadrado de volta em uma afirmação sobre sua raiz.
 
-## Converse and inverse
+## Recíproca e inversa
 
-Two nearby statements are **not** equivalent to the original. The **converse** is \(q \to p\), and the **inverse** is \(\lnot p \to \lnot q\). They are equivalent to each other (each is the contrapositive of the other) but not to the original: "if it is a square then it is a rectangle" is true, while its converse "if it is a rectangle then it is a square" is false.
+Duas afirmações próximas **não** são equivalentes à original. A **recíproca** é \(q \to p\), e a **inversa** é \(\lnot p \to \lnot q\). Elas são equivalentes entre si (cada uma é a contrapositiva da outra), mas não à original: "se é um quadrado então é um retângulo" é verdadeira, enquanto sua recíproca "se é um retângulo então é um quadrado" é falsa.
 
-Keeping the three apart is the practical skill. A proof of the converse proves something else entirely, and a common error is to prove the converse while claiming the original.
+Manter as três separadas é a habilidade prática. Uma prova da recíproca prova algo completamente diferente, e um erro comum é provar a recíproca alegando ter provado a original.
 
-## When to prove it instead
+## Quando provar por ela em vez disso
 
-Choose the contrapositive when the hypothesis is a negative or an absence ("\(x\) is not a perfect square") and the conclusion gives you something concrete to compute with. Choose contradiction only when you need to derive a statement and its negation from the assumption, as in the irrationality of \(\sqrt{2}\); the contrapositive is the sharper tool whenever it applies, because it derives a specific claim rather than an impossibility.
+Escolha a contrapositiva quando a hipótese é uma negação ou uma ausência ("\(x\) não é um quadrado perfeito") e a conclusão lhe dá algo concreto com que calcular. Escolha a contradição apenas quando precisar derivar uma afirmação e sua negação a partir da suposição, como na irracionalidade de \(\sqrt{2}\); a contrapositiva é a ferramenta mais precisa sempre que se aplica, porque deriva uma afirmação específica em vez de uma impossibilidade.

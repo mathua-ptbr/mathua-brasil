@@ -1,25 +1,25 @@
-# Exponential Generating Functions
+# Funções geradoras exponenciais
 
-## Labelled Structures
+## Estruturas rotuladas
 
-An ordinary generating function encodes a sequence by placing the coefficient of x to the power n in front of x to the power n. This is natural when the objects are unlabelled and order matters only through size.
+Uma função geradora ordinária codifica uma sequência colocando o coeficiente de x elevado a n na frente de x elevado a n. Isso é natural quando os objetos não são rotulados e a ordem importa apenas pelo tamanho.
 
-When the n positions are labelled, the natural encoding divides the coefficient by n factorial. The resulting series is an exponential generating function, and its coefficients count labelled structures.
+Quando as n posições são rotuladas, a codificação natural divide o coeficiente por n fatorial. A série resultante é uma função geradora exponencial, e seus coeficientes contam estruturas rotuladas.
 
-The factorial denominator is bookkeeping for the labels, not part of the count itself.
+O denominador fatorial é uma contabilidade dos rótulos, não parte da contagem em si.
 
-## Standard Series
+## Séries padrão
 
-The exponential series has coefficient one over n factorial, so its exponential generating function is e to the power x. Multiplying the exponent by k multiplies the n-th coefficient by k to the power n.
+A série exponencial tem coeficiente um sobre n fatorial, então sua função geradora exponencial é e elevado a x. Multiplicar o expoente por k multiplica o n-ésimo coeficiente por k elevado a n.
 
-The geometric series one over one minus x has ordinary coefficients all equal to one, so as an exponential generating function its n-th coefficient is n factorial.
+A série geométrica um sobre um menos x tem coeficientes ordinários todos iguais a um, então, como função geradora exponencial, seu n-ésimo coeficiente é n fatorial.
 
-Recognising these standard series lets you read off counts without expanding every term.
+Reconhecer essas séries padrão permite ler as contagens sem expandir cada termo.
 
-## Products and Selections
+## Produtos e seleções
 
-Multiplying exponential generating functions corresponds to labelling a structure by splitting the label set between two independent parts. This is the labelled analogue of the product rule for ordinary generating functions.
+Multiplicar funções geradoras exponenciais corresponde a rotular uma estrutura dividindo o conjunto de rótulos entre duas partes independentes. Esse é o análogo rotulado da regra do produto para funções geradoras ordinárias.
 
-The coefficient of x to the power n over n factorial in a product is a sum of binomial choices, which is exactly the number of ways to allocate labels.
+O coeficiente de x elevado a n sobre n fatorial em um produto é uma soma de escolhas binomiais, que é exatamente o número de maneiras de distribuir os rótulos.
 
-Use exponential generating functions when the objects are permutations, functions or other labelled arrangements, and ordinary generating functions when only sizes matter.
+Use funções geradoras exponenciais quando os objetos forem permutações, funções ou outros arranjos rotulados, e funções geradoras ordinárias quando apenas os tamanhos importarem.

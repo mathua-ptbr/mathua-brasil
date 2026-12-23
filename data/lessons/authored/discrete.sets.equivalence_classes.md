@@ -1,21 +1,21 @@
-# Equivalence classes
+# Classes de equivalência
 
-An equivalence relation partitions a set into classes of mutually related elements. The classes are disjoint, cover the set, and any member can represent its class.
+Uma relação de equivalência particiona um conjunto em classes de elementos mutuamente relacionados. As classes são disjuntas, cobrem o conjunto e qualquer membro pode representar sua classe.
 
-## The three properties
+## As três propriedades
 
-Reflexivity, symmetry and transitivity are exactly what makes the classes partition the set. Dropping any one of them breaks the partition.
+Reflexividade, simetria e transitividade são exatamente o que faz as classes particionarem o conjunto. Remover qualquer uma delas quebra a partição.
 
-## The partition
+## A partição
 
-Two classes are either identical or disjoint. If they shared an element, transitivity would relate every member of one to every member of the other.
+Duas classes são idênticas ou disjuntas. Se compartilhassem um elemento, a transitividade relacionaria todo membro de uma a todo membro da outra.
 
-## Quotients
+## Quocientes
 
-The set of classes is the quotient set. A function on the quotient is well defined only when it gives the same value on every representative.
+O conjunto das classes é o conjunto quociente. Uma função no quociente é bem definida somente quando dá o mesmo valor em todo representante.
 
-To check your understanding, check reflexivity, show classes cover and form the class set.
+Para verificar sua compreensão, confira a reflexividade, mostre que as classes cobrem o conjunto e formam o conjunto das classes.
 
-Equivalence classes are the set-theoretic version of identifying objects that behave the same. Well-definedness on a quotient is the recurring proof obligation.
+As classes de equivalência são a versão conjuntista de identificar objetos que se comportam do mesmo modo. A boa definição em um quociente é a obrigação de prova recorrente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

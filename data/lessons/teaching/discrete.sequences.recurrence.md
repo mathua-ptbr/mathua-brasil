@@ -1,174 +1,171 @@
-> Content sourced from [Discrete Mathematics: An Open Introduction, 3e](https://discrete.openmathbooks.org/dmoi3/sec_recurrence.html) by Oscar Levin, CC BY-SA 4.0
-##  Section 2.4 Solving Recurrence Relations
+> Conteúdo obtido de [Discrete Mathematics: An Open Introduction, 3e](https://discrete.openmathbooks.org/dmoi3/sec_recurrence.html) de Oscar Levin, CC BY-SA 4.0
+##  Seção 2.4 Resolvendo Relações de Recorrência
 
-######  Investigate!
+######  Investigue!
 
-Consider the recurrence relation
+Considere a relação de recorrência
 
 \begin{equation*} a_n = 5a_{n-1} - 6a_{n-2}\text{.} \end{equation*} 
 
-  1. What sequence do you get if the initial conditions are \(a_0 = 1\text{,}\) \(a_1 = 2\text{?}\) Give a closed formula for this sequence.
+  1. Que sequência você obtém se as condições iniciais forem \(a_0 = 1\text{,}\) \(a_1 = 2\text{?}\) Dê uma fórmula fechada para essa sequência.
 
 
 
-  2. What sequence do you get if the initial conditions are \(a_0 = 1\text{,}\) \(a_1 = 3\text{?}\) Give a closed formula.
+  2. Que sequência você obtém se as condições iniciais forem \(a_0 = 1\text{,}\) \(a_1 = 3\text{?}\) Dê uma fórmula fechada.
 
 
 
-  3. What if \(a_0 = 2\) and \(a_1 = 5\text{?}\) Find a closed formula.
+  3. E se \(a_0 = 2\) e \(a_1 = 5\text{?}\) Encontre uma fórmula fechada.
 
 
 
 
 
-We have seen that it is often easier to find recursive definitions than closed formulas. Lucky for us, there are a few techniques for converting recursive definitions to closed formulas. Doing so is called solving a recurrence relation. Recall that the recurrence relation is a recursive definition without the initial conditions. For example, the recurrence relation for the Fibonacci sequence is \(F_n = F_{n-1} + F_{n-2}\text{.}\) (This, together with the initial conditions \(F_0 = 0\) and \(F_1 = 1\) give the entire recursive _definition_ for the sequence.)
+Vimos que muitas vezes é mais fácil encontrar definições recursivas do que fórmulas fechadas. Felizmente para nós, existem algumas técnicas para converter definições recursivas em fórmulas fechadas. Fazer isso é chamado de resolver uma relação de recorrência. Lembre-se de que a relação de recorrência é uma definição recursiva sem as condições iniciais. Por exemplo, a relação de recorrência da sequência de Fibonacci é \(F_n = F_{n-1} + F_{n-2}\text{.}\) (Isso, junto com as condições iniciais \(F_0 = 0\) e \(F_1 = 1\), dá toda a _definição_ recursiva da sequência.)
 
 
-###  Example 2.4.1.
+###  Exemplo 2.4.1.
 
-Find a recurrence relation and initial conditions for \(1, 5, 17, 53, 161, 485\ldots\text{.}\)
-
-
-
-We are going to try to _solve_ these recurrence relations. By this we mean something very similar to solving differential equations: we want to find a function of \(n\) (a closed formula) which satisfies the recurrence relation, as well as the initial condition. 2 
-
-Recurrence relations are sometimes called difference equations since they can describe the difference between terms and this highlights the relation to differential equations further.
-
-Just like for differential equations, finding a solution might be tricky, but checking that the solution is correct is easy. 
-
-
-###  Example 2.4.2.
-
-Check that \(a_n = 2^n + 1\) is a solution to the recurrence relation \(a_n = 2a_{n-1} - 1\) with \(a_1 = 3\text{.}\)
+Encontre uma relação de recorrência e as condições iniciais para \(1, 5, 17, 53, 161, 485\ldots\text{.}\)
 
 
 
-Sometimes we can be clever and solve a recurrence relation by inspection. We generate the sequence using the recurrence relation and keep track of what we are doing so that we can see how to jump to finding just the \(a_n\) term. Here are two examples of how you might do that.
+Vamos tentar _resolver_ essas relações de recorrência. Com isso queremos dizer algo muito semelhante a resolver equações diferenciais: queremos encontrar uma função de \(n\) (uma fórmula fechada) que satisfaça a relação de recorrência, bem como a condição inicial. 2 
+
+As relações de recorrência às vezes são chamadas de equações de diferenças, pois podem descrever a diferença entre termos, e isso destaca ainda mais a relação com as equações diferenciais.
+
+Assim como nas equações diferenciais, encontrar uma solução pode ser complicado, mas verificar que a solução está correta é fácil. 
 
 
-Telescoping refers to the phenomenon when many terms in a large sum cancel out, so the sum “telescopes.” For example:
+###  Exemplo 2.4.2.
+
+Verifique que \(a_n = 2^n + 1\) é uma solução da relação de recorrência \(a_n = 2a_{n-1} - 1\) com \(a_1 = 3\text{.}\)
+
+
+
+Às vezes podemos ser espertos e resolver uma relação de recorrência por inspeção. Geramos a sequência usando a relação de recorrência e acompanhamos o que estamos fazendo, para que possamos ver como pular direto para encontrar apenas o termo \(a_n\). Aqui estão dois exemplos de como você pode fazer isso.
+
+
+Telescopagem refere-se ao fenômeno em que muitos termos de uma soma grande se cancelam, de modo que a soma “se telescopa”. Por exemplo:
 
 \begin{equation*} (2 - 1) + (3 - 2) + (4 - 3) + \cdots + (100 - 99) + (101 - 100) = -1 + 101 \end{equation*} 
 
-because every third term looks like: \(2 + -2 = 0\text{,}\) and then \(3 + -3 = 0\) and so on.
+porque cada terceiro termo se parece com: \(2 + -2 = 0\text{,}\) e então \(3 + -3 = 0\) e assim por diante.
 
 
-We can use this behavior to solve recurrence relations. Here is an example.
+Podemos usar esse comportamento para resolver relações de recorrência. Aqui está um exemplo.
 
 
-###  Example 2.4.3.
+###  Exemplo 2.4.3.
 
-Solve the recurrence relation \(a_n = a_{n-1} + n\) with initial term \(a_0 = 4\text{.}\)
-
-
-
-The above example shows a way to solve recurrence relations of the form \(a_n = a_{n-1} + f(n)\) where \(\sum_{k = 1}^n f(k)\) has a known closed formula. If you rewrite the recurrence relation as \(a_n - a_{n-1} = f(n)\text{,}\) and then add up all the different equations with \(n\) ranging between 1 and \(n\text{,}\) the left-hand side will always give you \(a_n - a_0\text{.}\) The right-hand side will be \(\sum_{k = 1}^n f(k)\text{,}\) which is why we need to know the closed formula for that sum.
-
-
-However, telescoping will not help us with a recursion such as \(a_n = 3a_{n-1} + 2\) since the left-hand side will not telescope. You will have \(-3a_{n-1}\)’s but only one \(a_{n-1}\text{.}\) However, we can still be clever if we use iteration.
-
-
-We have already seen an example of iteration when we found the closed formula for arithmetic and geometric sequences. The idea is, we _iterate_ the process of finding the next term, starting with the known initial condition, up until we have \(a_n\text{.}\) Then we simplify. In the arithmetic sequence example, we simplified by multiplying \(d\) by the number of times we add it to \(a\) when we get to \(a_n\text{,}\) to get from \(a_n = a + d + d + d + \cdots + d\) to \(a_n = a + dn\text{.}\)
-
-
-To see how this works, let’s go through the same example we used for telescoping, but this time use iteration.
-
-
-###  Example 2.4.4.
-
-Use iteration to solve the recurrence relation \(a_n = a_{n-1} + n\) with \(a_0 = 4\text{.}\)
+Resolva a relação de recorrência \(a_n = a_{n-1} + n\) com termo inicial \(a_0 = 4\text{.}\)
 
 
 
-Of course in this case we still needed to know formula for the sum of \(1,\ldots,n\text{.}\) Let’s try iteration with a sequence for which telescoping doesn’t work.
+O exemplo acima mostra uma maneira de resolver relações de recorrência da forma \(a_n = a_{n-1} + f(n)\), em que \(\sum_{k = 1}^n f(k)\) tem uma fórmula fechada conhecida. Se você reescrever a relação de recorrência como \(a_n - a_{n-1} = f(n)\text{,}\) e então somar todas as diferentes equações com \(n\) variando entre 1 e \(n\text{,}\) o lado esquerdo sempre dará \(a_n - a_0\text{.}\) O lado direito será \(\sum_{k = 1}^n f(k)\text{,}\) e é por isso que precisamos conhecer a fórmula fechada dessa soma.
 
 
-###  Example 2.4.5.
-
-Solve the recurrence relation \(a_n = 3a_{n-1} + 2\) subject to \(a_0 = 1\text{.}\)
+No entanto, a telescopagem não nos ajudará com uma recursão como \(a_n = 3a_{n-1} + 2\), pois o lado esquerdo não se telescopa. Você terá \(-3a_{n-1}\) mas apenas um \(a_{n-1}\text{.}\) Ainda assim, podemos ser espertos se usarmos iteração.
 
 
-
-Iteration can be messy, but when the recurrence relation only refers to one previous term (and maybe some function of \(n\)) it can work well. However, trying to iterate a recurrence relation such as \(a_n = 2 a_{n-1} + 3 a_{n-2}\) will be way too complicated. We would need to keep track of two sets of previous terms, each of which were expressed by two previous terms, and so on. The length of the formula would grow exponentially (double each time, in fact). Luckily there happens to be a method for solving recurrence relations which works very well on relations like this.
-
-
-###  Subsection The Characteristic Root Technique
-
-Suppose we want to solve a recurrence relation expressed as a combination of the two previous terms, such as \(a_n = a_{n-1} + 6a_{n-2}\text{.}\) In other words, we want to find a function of \(n\) which satisfies \(a_n - a_{n-1} - 6a_{n-2} = 0\text{.}\) Now iteration is too complicated, but think just for a second what would happen if we _did_ iterate. In each step, we would, among other things, multiply a previous iteration by 6. So our closed formula would include 6 multiplied some number of times. Thus it is reasonable to guess the solution will contain parts that look geometric. Perhaps the solution will take the form \(r^n\) for some constant \(r\text{.}\)
+Já vimos um exemplo de iteração quando encontramos a fórmula fechada para sequências aritméticas e geométricas. A ideia é _iterar_ o processo de encontrar o próximo termo, começando com a condição inicial conhecida, até chegarmos a \(a_n\text{.}\) Depois simplificamos. No exemplo da sequência aritmética, simplificamos multiplicando \(d\) pelo número de vezes que o somamos a \(a\) até chegar a \(a_n\text{,}\) para ir de \(a_n = a + d + d + d + \cdots + d\) a \(a_n = a + dn\text{.}\)
 
 
-The nice thing is, we know how to check whether a formula is actually a solution to a recurrence relation: plug it in. What happens if we plug in \(r^n\) into the recursion above? We get
+Para ver como isso funciona, vamos percorrer o mesmo exemplo que usamos para telescopagem, mas desta vez usando iteração.
+
+
+###  Exemplo 2.4.4.
+
+Use iteração para resolver a relação de recorrência \(a_n = a_{n-1} + n\) com \(a_0 = 4\text{.}\)
+
+
+
+É claro que, neste caso, ainda precisávamos conhecer a fórmula da soma de \(1,\ldots,n\text{.}\) Vamos tentar a iteração com uma sequência para a qual a telescopagem não funciona.
+
+
+###  Exemplo 2.4.5.
+
+Resolva a relação de recorrência \(a_n = 3a_{n-1} + 2\) sujeita a \(a_0 = 1\text{.}\)
+
+
+
+A iteração pode ser confusa, mas quando a relação de recorrência se refere a apenas um termo anterior (e talvez a alguma função de \(n\)), ela pode funcionar bem. No entanto, tentar iterar uma relação de recorrência como \(a_n = 2 a_{n-1} + 3 a_{n-2}\) será complicado demais. Precisaríamos acompanhar dois conjuntos de termos anteriores, cada um dos quais expresso por dois termos anteriores, e assim por diante. O comprimento da fórmula cresceria exponencialmente (dobrando a cada vez, na verdade). Felizmente, existe um método para resolver relações de recorrência que funciona muito bem em relações como essa.
+
+
+###  Subseção A Técnica da Raiz Característica
+
+Suponha que queiramos resolver uma relação de recorrência expressa como uma combinação dos dois termos anteriores, como \(a_n = a_{n-1} + 6a_{n-2}\text{.}\) Em outras palavras, queremos encontrar uma função de \(n\) que satisfaça \(a_n - a_{n-1} - 6a_{n-2} = 0\text{.}\) Agora a iteração é complicada demais, mas pense por um segundo no que aconteceria se _iterássemos_. Em cada passo, entre outras coisas, multiplicaríamos uma iteração anterior por 6. Assim, nossa fórmula fechada incluiria 6 multiplicado um certo número de vezes. Portanto, é razoável supor que a solução conterá partes que parecem geométricas. Talvez a solução assuma a forma \(r^n\) para alguma constante \(r\text{.}\)
+
+
+O bom é que sabemos verificar se uma fórmula é realmente uma solução de uma relação de recorrência: basta substituí-la. O que acontece se substituirmos \(r^n\) na recursão acima? Obtemos
 
 \begin{equation*} r^n - r^{n-1} - 6r^{n-2} = 0\text{.} \end{equation*} 
 
 
-Now solve for \(r\text{:}\)
+Agora resolvemos para \(r\text{:}\)
 
 \begin{equation*} r^{n-2}(r^2 - r - 6) = 0\text{,} \end{equation*} 
 
-so by factoring, \(r = -2\) or \(r = 3\) (or \(r = 0\text{,}\) although this does not help us). This tells us that \(a_n = (-2)^n\) is a solution to the recurrence relation, as is \(a_n = 3^n\text{.}\) Which one is correct? They both are, unless we specify initial conditions. Notice we could also have \(a_n = (-2)^n + 3^n\text{.}\) Or \(a_n = 7(-2)^n + 4\cdot 3^n\text{.}\) In fact, for any \(a\) and \(b\text{,}\) \(a_n = a(-2)^n + b 3^n\) is a solution (try plugging this into the recurrence relation). To find the values of \(a\) and \(b\text{,}\) use the initial conditions.
+então, fatorando, \(r = -2\) ou \(r = 3\) (ou \(r = 0\text{,}\) embora isso não nos ajude). Isso nos diz que \(a_n = (-2)^n\) é uma solução da relação de recorrência, assim como \(a_n = 3^n\text{.}\) Qual delas está correta? Ambas estão, a menos que especifiquemos as condições iniciais. Observe que também poderíamos ter \(a_n = (-2)^n + 3^n\text{.}\) Ou \(a_n = 7(-2)^n + 4\cdot 3^n\text{.}\) De fato, para quaisquer \(a\) e \(b\text{,}\) \(a_n = a(-2)^n + b 3^n\) é uma solução (tente substituir isso na relação de recorrência). Para encontrar os valores de \(a\) e \(b\text{,}\) use as condições iniciais.
 
 
-This points us in the direction of a more general technique for solving recurrence relations. Notice we will always be able to factor out the \(r^{n-2}\) as we did above. So we really only care about the other part. We call this other part the characteristic equation for the recurrence relation. We are interested in finding the roots of the characteristic equation, which are called (surprise) the characteristic roots.
+Isso nos aponta na direção de uma técnica mais geral para resolver relações de recorrência. Observe que sempre poderemos colocar \(r^{n-2}\) em evidência, como fizemos acima. Então, na verdade, só nos importamos com a outra parte. Chamamos essa outra parte de equação característica da relação de recorrência. Estamos interessados em encontrar as raízes da equação característica, que são chamadas (surpresa) de raízes características.
 
 
-#### Characteristic Roots.
+#### Raízes Características.
 
-Given a recurrence relation \(a_n + \alpha a_{n-1} + \beta a_{n-2} = 0\text{,}\) the characteristic polynomial is 
+Dada uma relação de recorrência \(a_n + \alpha a_{n-1} + \beta a_{n-2} = 0\text{,}\) o polinômio característico é 
 
 \begin{equation*} x^2 + \alpha x + \beta \end{equation*} 
 
-giving the characteristic equation: 
+o que dá a equação característica: 
 
 \begin{equation*} x^2 + \alpha x + \beta = 0\text{.} \end{equation*} 
 
 
-If \(r_1\) and \(r_2\) are two distinct roots of the characteristic polynomial (i.e., solutions to the characteristic equation), then the solution to the recurrence relation is
+Se \(r_1\) e \(r_2\) são duas raízes distintas do polinômio característico (isto é, soluções da equação característica), então a solução da relação de recorrência é
 
 \begin{equation*} a_n = ar_1^n + br_2^n\text{,} \end{equation*} 
 
-where \(a\) and \(b\) are constants determined by the initial conditions.
+em que \(a\) e \(b\) são constantes determinadas pelas condições iniciais.
 
 
 
-####  Example 2.4.6.
+####  Exemplo 2.4.6.
 
-Solve the recurrence relation \(a_n = 7a_{n-1} - 10 a_{n-2}\) with \(a_0 = 2\) and \(a_1 = 3\text{.}\)
-
-
-
-Perhaps the most famous recurrence relation is \(F_n = F_{n-1} + F_{n-2}\text{,}\) which together with the initial conditions \(F_0 = 0\) and \(F_1= 1\) defines the Fibonacci sequence. But notice that this is precisely the type of recurrence relation on which we can use the characteristic root technique. When you do, the only thing that changes is that the characteristic equation does not factor, so you need to use the quadratic formula to find the characteristic roots. In fact, doing so gives the third most famous irrational number, \(\varphi\text{,}\) the golden ratio. 
+Resolva a relação de recorrência \(a_n = 7a_{n-1} - 10 a_{n-2}\) com \(a_0 = 2\) e \(a_1 = 3\text{.}\)
 
 
-Before leaving the characteristic root technique, we should think about what might happen when you solve the characteristic equation. We have an example above in which the characteristic polynomial has two distinct roots. These roots can be integers, or perhaps irrational numbers (requiring the quadratic formula to find them). In these cases, we know what the solution to the recurrence relation looks like.
+
+Talvez a relação de recorrência mais famosa seja \(F_n = F_{n-1} + F_{n-2}\text{,}\) que, junto com as condições iniciais \(F_0 = 0\) e \(F_1= 1\), define a sequência de Fibonacci. Mas observe que este é precisamente o tipo de relação de recorrência na qual podemos usar a técnica da raiz característica. Quando você faz isso, a única coisa que muda é que a equação característica não se fatora, então você precisa usar a fórmula de Bhaskara para encontrar as raízes características. De fato, ao fazer isso, obtém-se o terceiro número irracional mais famoso, \(\varphi\text{,}\) a razão áurea. 
 
 
-However, it is possible for the characteristic polynomial to have only one root. This can happen if the characteristic polynomial factors as \((x - r)^2\text{.}\) It is still the case that \(r^n\) would be a solution to the recurrence relation, but we won’t be able to find solutions for all initial conditions using the general form \(a_n = ar_1^n + br_2^n\text{,}\) since we can’t distinguish between \(r_1^n\) and \(r_2^n\text{.}\) We are in luck though:
+Antes de deixar a técnica da raiz característica, devemos pensar no que pode acontecer quando você resolve a equação característica. Temos um exemplo acima em que o polinômio característico tem duas raízes distintas. Essas raízes podem ser inteiras, ou talvez números irracionais (exigindo a fórmula de Bhaskara para encontrá-las). Nesses casos, sabemos como é a solução da relação de recorrência.
 
 
-#### Characteristic Root Technique for Repeated Roots.
+No entanto, é possível que o polinômio característico tenha apenas uma raiz. Isso pode acontecer se o polinômio característico se fatorar como \((x - r)^2\text{.}\) Ainda é verdade que \(r^n\) seria uma solução da relação de recorrência, mas não conseguiremos encontrar soluções para todas as condições iniciais usando a forma geral \(a_n = ar_1^n + br_2^n\text{,}\) já que não podemos distinguir entre \(r_1^n\) e \(r_2^n\text{.}\) Temos sorte, porém:
 
-Suppose the recurrence relation \(a_n = \alpha a_{n-1} + \beta a_{n-2}\) has a characteristic polynomial with only one root \(r\text{.}\) Then the solution to the recurrence relation is
+
+#### Técnica da Raiz Característica para Raízes Repetidas.
+
+Suponha que a relação de recorrência \(a_n = \alpha a_{n-1} + \beta a_{n-2}\) tenha um polinômio característico com apenas uma raiz \(r\text{.}\) Então a solução da relação de recorrência é
 
 \begin{equation*} a_n = ar^n + bnr^n \end{equation*} 
 
-where \(a\) and \(b\) are constants determined by the initial conditions.
+em que \(a\) e \(b\) são constantes determinadas pelas condições iniciais.
 
 
 
-Notice the extra \(n\) in \(bnr^n\text{.}\) This allows us to solve for the constants \(a\) and \(b\) from the initial conditions.
+Observe o \(n\) extra em \(bnr^n\text{.}\) Isso nos permite resolver as constantes \(a\) e \(b\) a partir das condições iniciais.
 
 
-####  Example 2.4.7.
+####  Exemplo 2.4.7.
 
-Solve the recurrence relation \(a_n = 6a_{n-1} - 9a_{n-2}\) with initial conditions \(a_0 = 1\) and \(a_1 = 4\text{.}\)
-
-
-
-Although we will not consider examples more complicated than these, this characteristic root technique can be applied to much more complicated recurrence relations. For example, \(a_n = 2a_{n-1} + a_{n-2} - 3a_{n-3}\) has characteristic polynomial \(x^3 - 2 x^2 - x + 3\text{.}\) Assuming you see how to factor such a degree 3 (or more) polynomial you can easily find the characteristic roots and as such solve the recurrence relation (the solution would look like \(a_n = ar_1^n + br_2^n + cr_3^n\) if there were 3 distinct roots). It is also possible that the characteristics roots are complex numbers. 
-
-
-However, the characteristic root technique is only useful for solving recurrence relations in a particular form: \(a_n\) is given as a linear combination of some number of previous terms. These recurrence relations are called linear homogeneous recurrence relations with constant coefficients. The “homogeneous” refers to the fact that there is no additional term in the recurrence relation other than a multiple of \(a_j\) terms. For example, \(a_n = 2a_{n-1} + 1\) is _non-homogeneous_ because of the additional constant 1. There are general methods of solving such things, but we will not consider them here, other than through the use of telescoping or iteration described above.
+Resolva a relação de recorrência \(a_n = 6a_{n-1} - 9a_{n-2}\) com condições iniciais \(a_0 = 1\) e \(a_1 = 4\text{.}\)
 
 
 
+Embora não consideremos exemplos mais complicados do que esses, esta técnica da raiz característica pode ser aplicada a relações de recorrência muito mais complicadas. Por exemplo, \(a_n = 2a_{n-1} + a_{n-2} - 3a_{n-3}\) tem polinômio característico \(x^3 - 2 x^2 - x + 3\text{.}\) Supondo que você veja como fatorar um polinômio desse grau 3 (ou maior), você pode facilmente encontrar as raízes características e, assim, resolver a relação de recorrência (a solução seria \(a_n = ar_1^n + br_2^n + cr_3^n\) se houvesse 3 raízes distintas). Também é possível que as raízes características sejam números complexos. 
+
+
+No entanto, a técnica da raiz característica só é útil para resolver relações de recorrência em uma forma particular: \(a_n\) é dada como uma combinação linear de um certo número de termos anteriores. Essas relações de recorrência são chamadas de relações de recorrência lineares homogêneas com coeficientes constantes. O termo “homogêneas” refere-se ao fato de que não há termo adicional na relação de recorrência além de um múltiplo de termos \(a_j\). Por exemplo, \(a_n = 2a_{n-1} + 1\) é _não homogênea_ por causa da constante adicional 1. Existem métodos gerais para resolver tais coisas, mas não os consideraremos aqui, exceto pelo uso da telescopagem ou da iteração descritas acima.

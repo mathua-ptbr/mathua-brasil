@@ -1,29 +1,29 @@
 [
- {
-  "label": "Worked: De Morgan for AND",
-  "section": "Worked: De Morgan for AND",
-  "subgoals": [
-   "Find the single row falsifying the left side",
-   "Find the single row falsifying the right side",
-   "Match the columns to conclude equivalence"
-  ]
- },
- {
-  "label": "Worked: implication in CNF",
-  "section": "Worked: implication in CNF",
-  "subgoals": [
-   "Locate the row where the implication is false",
-   "Check ¬p∨q fails in exactly that row",
-   "Read the result as a CNF clause"
-  ]
- },
- {
-  "label": "Worked: biconditional as DNF",
-  "section": "Worked: biconditional as DNF",
-  "subgoals": [
-   "Collect the two rows where the biconditional holds",
-   "Write one minterm per true row",
-   "Regroup as (p→q)∧(q→p)"
-  ]
- }
+  {
+    "label": "Resolvido: De Morgan para E",
+    "section": "Resolvido: De Morgan para o E",
+    "subgoals": [
+      "Encontre a única linha que falsifica o lado esquerdo",
+      "Encontre a única linha que falsifica o lado direito",
+      "Compare as colunas para concluir a equivalência"
+    ]
+  },
+  {
+    "label": "Resolvido: implicação na FNC",
+    "section": "Resolvido: implicação na FNC",
+    "subgoals": [
+      "Localize a linha em que a implicação é falsa",
+      "Verifique que ¬p∨q falha exatamente nessa linha",
+      "Leia o resultado como uma cláusula da FNC"
+    ]
+  },
+  {
+    "label": "Resolvido: bicondicional como FND",
+    "section": "Resolvido: bicondicional como FND",
+    "subgoals": [
+      "Reúna as duas linhas em que o bicondicional é verdadeiro",
+      "Escreva um mintermo para cada linha verdadeira",
+      "Reagrupe como (p→q)∧(q→p)"
+    ]
+  }
 ]

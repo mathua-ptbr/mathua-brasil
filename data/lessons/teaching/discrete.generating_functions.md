@@ -1,25 +1,25 @@
-# Generating Functions
+# Funções geradoras
 
-**Ordinary generating function:** For a sequence $(a_n)$, $A(x)=\sum_{n\ge0}a_nx^n$. Convolution $c_n=\sum_k a_kb_{n-k}$ is exactly coefficient extraction from the product $C(x)=A(x)B(x)$. The **exponential** generating function $E(x)=\sum a_nx^n/n!$ plays the same role for labelled structures, where products give binomial convolution.
+**Função geradora ordinária:** Para uma sequência $(a_n)$, $A(x)=\sum_{n\ge0}a_nx^n$. A convolução $c_n=\sum_k a_kb_{n-k}$ é exatamente a extração de coeficientes do produto $C(x)=A(x)B(x)$. A função geradora **exponencial** $E(x)=\sum a_nx^n/n!$ desempenha o mesmo papel para estruturas rotuladas, em que os produtos dão convolução binomial.
 
-## Worked: $1/(1-x)$ holds all ones
+## Resolvido: $1/(1-x)$ contém todos os uns
 
-Multiply out $(1-x)(1+x+x^2+\cdots)$:
-1. $x^k-x^{k+1}$ telescopes: every power cancels except the leading 1.
-2. So $(1-x)\sum_{n\ge0}x^n=1$, i.e. $\sum_{n\ge0}x^n=1/(1-x)$.
-3. Every coefficient is 1, matching the constant sequence $a_n=1$.
+Multiplique $(1-x)(1+x+x^2+\cdots)$:
+1. $x^k-x^{k+1}$ telescopa: toda potência se cancela, exceto o 1 inicial.
+2. Logo $(1-x)\sum_{n\ge0}x^n=1$, ou seja, $\sum_{n\ge0}x^n=1/(1-x)$.
+3. Todo coeficiente é 1, coincidindo com a sequência constante $a_n=1$.
 
-So $1/(1-x)$ is the ordinary generating function of $(1,1,1,\dots)$, and shifting gives $x^k/(1-x)$ for the sequence starting with $k$ zeros.
+Assim, $1/(1-x)$ é a função geradora ordinária de $(1,1,1,\dots)$, e um deslocamento dá $x^k/(1-x)$ para a sequência que começa com $k$ zeros.
 
-## Worked: Fibonacci closed form
+## Resolvido: forma fechada de Fibonacci
 
-Let $A(x)=\sum_{n\ge0}a_nx^n$ with $a_0=0$, $a_1=1$, $a_n=a_{n-1}+a_{n-2}$:
-1. $A-xA-x^2A$ kills every recurrence relation, leaving only the $a_1$ term: $A(x)-xA(x)-x^2A(x)=x$.
-2. Solve: $A(x)=x/(1-x-x^2)$.
-3. Expand: $x+x^2+2x^3+3x^4+5x^5+\cdots$, and the coefficients $0,1,1,2,3,5,\dots$ are the Fibonacci numbers.
+Seja $A(x)=\sum_{n\ge0}a_nx^n$ com $a_0=0$, $a_1=1$, $a_n=a_{n-1}+a_{n-2}$:
+1. $A-xA-x^2A$ elimina toda a relação de recorrência, deixando apenas o termo $a_1$: $A(x)-xA(x)-x^2A(x)=x$.
+2. Resolva: $A(x)=x/(1-x-x^2)$.
+3. Expanda: $x+x^2+2x^3+3x^4+5x^5+\cdots$, e os coeficientes $0,1,1,2,3,5,\dots$ são os números de Fibonacci.
 
-So a linear recurrence becomes one algebraic equation for $A(x)$, and series expansion reads the sequence back off.
+Assim, uma recorrência linear se transforma em uma única equação algébrica para $A(x)$, e a expansão em série lê a sequência de volta.
 
-## Ordinary versus exponential
+## Ordinária versus exponencial
 
-For unlabelled classes use ordinary products; for labelled ones divide by factorials first. The product $E(x)=e^x\cdot e^x$ has coefficients $\sum_k\binom{n}{k}=2^n$: choosing which $k$ of $n$ labels go left is binomial convolution. In general, ordinary generating functions multiply by convolution, exponential ones by binomial convolution.
+Para classes não rotuladas, use produtos ordinários; para as rotuladas, divida por fatoriais primeiro. O produto $E(x)=e^x\cdot e^x$ tem coeficientes $\sum_k\binom{n}{k}=2^n$: escolher quais $k$ dos $n$ rótulos vão para a esquerda é convolução binomial. Em geral, as funções geradoras ordinárias se multiplicam por convolução, e as exponenciais por convolução binomial.

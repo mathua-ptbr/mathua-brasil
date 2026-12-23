@@ -1,21 +1,21 @@
-# LDPC codes
+# Códigos LDPC
 
-A low-density parity-check code has a sparse parity-check matrix. Sparsity makes iterative belief propagation cheap, and well-designed codes approach the Shannon limit.
+Um código de verificação de paridade de baixa densidade tem uma matriz de verificação de paridade esparsa. A esparsidade torna a propagação de crenças iterativa barata, e códigos bem projetados se aproximam do limite de Shannon.
 
-## The parity-check matrix
+## A matriz de verificação de paridade
 
-Codewords are the vectors orthogonal to every row of a sparse matrix \(H\). Each row is a parity check on a small set of bits.
+As palavras-código são os vetores ortogonais a cada linha de uma matriz esparsa \(H\). Cada linha é uma verificação de paridade sobre um pequeno conjunto de bits.
 
-## Iterative decoding
+## Decodificação iterativa
 
-Variable nodes and check nodes exchange messages along the edges of a bipartite graph. Each round improves the posterior estimates.
+Nós de variável e nós de verificação trocam mensagens ao longo das arestas de um grafo bipartido. Cada rodada melhora as estimativas a posteriori.
 
-## The rate
+## A taxa
 
-For an \(m\times n\) check matrix of rank \(m\), the code rate is \((n-m)/n\). Sparsity keeps both memory and per-round work linear.
+Para uma matriz de verificação \(m\times n\) de posto \(m\), a taxa do código é \((n-m)/n\). A esparsidade mantém tanto a memória quanto o trabalho por rodada lineares.
 
-To check your understanding, check a codeword, send variable messages and subtract the rank.
+Para verificar seu entendimento, verifique uma palavra-código, envie mensagens de variável e subtraia o posto.
 
-LDPC codes trade algebraic structure for graph structure. Their performance comes from message passing on a sparse graph rather than from a closed-form decoder.
+Os códigos LDPC trocam estrutura algébrica por estrutura de grafo. Seu desempenho vem da passagem de mensagens em um grafo esparso, e não de um decodificador de forma fechada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

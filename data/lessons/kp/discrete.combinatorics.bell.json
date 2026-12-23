@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partitions of a set",
-    "section": "Partitions of a set",
+    "label": "Partições de um conjunto",
+    "section": "Partições de um conjunto",
     "subgoals": [
-      "Define the Bell number",
-      "List the partitions of three items",
-      "State the first values"
+      "Definir o número de Bell",
+      "Listar as partições de três elementos",
+      "Enunciar os primeiros valores"
     ]
   },
   {
-    "label": "Summing the Stirling numbers",
-    "section": "Summing the Stirling numbers",
+    "label": "Somar os números de Stirling",
+    "section": "Somando os números de Stirling",
     "subgoals": [
-      "Relate B(n) to the Stirling numbers",
-      "Say why no closed form is used",
-      "Tabulate a small value"
+      "Relacionar B(n) com os números de Stirling",
+      "Explicar por que não se usa uma forma fechada",
+      "Tabelar um valor pequeno"
     ]
   },
   {
-    "label": "Why it grows so fast",
-    "section": "Why it grows so fast",
+    "label": "Por que cresce tão rápido",
+    "section": "Por que cresce tão rápido",
     "subgoals": [
-      "Compare its growth with exponentials",
-      "Count partitions of eight items",
-      "Connect partitions to equivalence relations"
+      "Comparar seu crescimento com o das exponenciais",
+      "Contar as partições de oito elementos",
+      "Relacionar partições com relações de equivalência"
     ]
   }
 ]

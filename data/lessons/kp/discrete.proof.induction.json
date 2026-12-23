@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inductive set",
+    "label": "Conjunto indutivo",
     "section": "Conjunto indutivo",
     "subgoals": [
-      "Check 0 lands in A",
-      "Close under x -> x+1",
-      "Intersect two inductive sets element by element"
+      "Verificar que 0 pertence a A",
+      "Fechar em relação a x -> x+1",
+      "Interseção de dois conjuntos indutivos elemento por elemento"
     ]
   },
   {
-    "label": "Mathematical induction",
+    "label": "Indução matemática",
     "section": "Indução matemática",
     "subgoals": [
-      "Anchor the base case at n = 0",
-      "Assume the statement at n = k",
-      "Derive it at k+1 from the hypothesis"
+      "Fixar o caso base em n = 0",
+      "Supor a afirmação para n = k",
+      "Deduzi-la para k+1 a partir da hipótese"
     ]
   },
   {
-    "label": "Applications: divisibility",
+    "label": "Aplicações: divisibilidade",
     "section": "Aplicações: divisibilidade",
     "subgoals": [
-      "Evaluate the base number directly",
-      "Factor the k+1 expression to expose the hypothesis",
-      "Pull out the divisor from each term"
+      "Calcular o valor do número base diretamente",
+      "Fatorar a expressão para k+1 para evidenciar a hipótese",
+      "Colocar o divisor em evidência em cada termo"
     ]
   }
 ]

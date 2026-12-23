@@ -1,29 +1,29 @@
 [
   {
-    "label": "Choosing the image set",
-    "section": "Choosing the image set",
+    "label": "Escolhendo o conjunto imagem",
+    "section": "Escolhendo o conjunto imagem",
     "subgoals": [
-      "Define an onto function",
-      "Count all functions first",
-      "Name the cases to remove"
+      "Definir uma função sobrejetora",
+      "Contar todas as funções primeiro",
+      "Nomear os casos a remover"
     ]
   },
   {
-    "label": "Inclusion and exclusion",
-    "section": "Inclusion and exclusion",
+    "label": "Inclusão e exclusão",
+    "section": "Inclusão e exclusão",
     "subgoals": [
-      "Write the alternating sum",
-      "Evaluate a small case",
-      "Explain why the signs alternate"
+      "Escrever a soma alternada",
+      "Calcular um caso pequeno",
+      "Explicar por que os sinais se alternam"
     ]
   },
   {
-    "label": "The case that matters",
-    "section": "The case that matters",
+    "label": "O caso que importa",
+    "section": "O caso que importa",
     "subgoals": [
-      "See why n > m gives zero",
-      "Explain the n = m case",
-      "Connect onto maps to bijections"
+      "Ver por que n > m dá zero",
+      "Explicar o caso n = m",
+      "Relacionar funções sobrejetoras com bijeções"
     ]
   }
 ]

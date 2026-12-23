@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Multiply n.(n-1)...1",
-      "Anchor 0! at 1",
-      "Evaluate 4! as 24"
+      "Multiplicar n.(n-1)...1",
+      "Fixar 0! em 1",
+      "Calcular 4! como 24"
     ]
   },
   {
-    "label": "Simplifying factorial ratios",
-    "section": "Simplifying factorial ratios",
+    "label": "Simplificação de razões de fatoriais",
+    "section": "Simplificando razões entre fatoriais",
     "subgoals": [
-      "Cancel shared factors top and bottom",
-      "Collapse n!/(n-k)! to a falling product",
-      "Strip the common tail"
+      "Cancelar fatores comuns no numerador e no denominador",
+      "Reduzir n!/(n-k)! a um produto decrescente",
+      "Eliminar a cauda comum"
     ]
   },
   {
-    "label": "Factorial in combinatorics",
-    "section": "Factorial in combinatorics",
+    "label": "Fatorial na combinatória",
+    "section": "Fatorial na combinatória",
     "subgoals": [
-      "Count orderings of n distinct objects",
-      "Multiply choices n.(n-1)...1",
-      "Divide by k! when order stops mattering"
+      "Contar ordenações de n objetos distintos",
+      "Multiplicar escolhas n.(n-1)...1",
+      "Dividir por k! quando a ordem deixa de importar"
     ]
   }
 ]

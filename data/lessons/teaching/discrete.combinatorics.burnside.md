@@ -1,25 +1,25 @@
-# Burnside's Lemma
+# Lema de Burnside
 
-## Symmetry and Orbits
+## Simetria e órbitas
 
-When configurations are considered the same up to rotation or reflection, the objects of interest are orbits of a group action. Burnside's lemma counts orbits by averaging the number of configurations fixed by each group element.
+Quando configurações são consideradas iguais a menos de rotação ou reflexão, os objetos de interesse são órbitas de uma ação de grupo. O lema de Burnside conta órbitas calculando a média do número de configurações fixadas por cada elemento do grupo.
 
-The group is usually a cyclic group of rotations or a dihedral group of rotations and reflections. Each element permutes the positions, and a configuration is fixed when every position receives the same colour as its image.
+O grupo é geralmente um grupo cíclico de rotações ou um grupo diedral de rotações e reflexões. Cada elemento permuta as posições, e uma configuração é fixada quando toda posição recebe a mesma cor que sua imagem.
 
-The average is over group elements, not over configurations, which is what makes the count tractable.
+A média é feita sobre os elementos do grupo, não sobre as configurações, e é isso que torna a contagem tratável.
 
-## Fixed Configurations
+## Configurações fixadas
 
-A rotation of n positions by d steps splits the positions into cycles of length n divided by the greatest common divisor of n and d. A colouring is fixed by that rotation exactly when every cycle is constant.
+Uma rotação de n posições em d passos divide as posições em ciclos de comprimento n dividido pelo máximo divisor comum de n e d. Uma coloração é fixada por essa rotação exatamente quando todo ciclo é constante.
 
-With k colours, a rotation with c cycles therefore fixes k to the power c configurations. Reflections require separate cycle counts because their cycle structure differs from rotations.
+Com k cores, uma rotação com c ciclos fixa, portanto, k elevado a c configurações. As reflexões exigem contagens de ciclos separadas, porque sua estrutura de ciclos difere da das rotações.
 
-Listing the cycle count for every group element is the main computational step.
+Listar a contagem de ciclos para cada elemento do grupo é o principal passo computacional.
 
-## Counting the Orbits
+## Contando as órbitas
 
-Add the fixed counts over all group elements and divide by the size of the group. For rotations the group size is n; for the full dihedral group it is 2n.
+Some as contagens de configurações fixadas sobre todos os elementos do grupo e divida pelo tamanho do grupo. Para rotações, o tamanho do grupo é n; para o grupo diedral completo, é 2n.
 
-The result is always an integer, which is a useful check on the arithmetic. Small cases such as a square with two colours can be checked by drawing the orbits.
+O resultado é sempre um número inteiro, o que é uma verificação útil da aritmética. Casos pequenos, como um quadrado com duas cores, podem ser conferidos desenhando as órbitas.
 
-Burnside's lemma is the bridge between group actions and ordinary counting problems.
+O lema de Burnside é a ponte entre ações de grupo e problemas comuns de contagem.

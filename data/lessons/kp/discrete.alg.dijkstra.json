@@ -1,29 +1,29 @@
 [
   {
-    "label": "Relaxation",
-    "section": "Relaxation",
+    "label": "Relaxamento",
+    "section": "Relaxamento",
     "subgoals": [
-      "Settle the closest vertex",
-      "Relax outgoing edges",
-      "Update tentative distances"
+      "Fixar o vértice mais próximo",
+      "Relaxar as arestas de saída",
+      "Atualizar as distâncias provisórias"
     ]
   },
   {
-    "label": "The priority queue",
-    "section": "The priority queue",
+    "label": "A fila de prioridade",
+    "section": "A fila de prioridade",
     "subgoals": [
-      "Extract the minimum",
-      "Insert improved keys",
-      "Count heap operations"
+      "Extrair o mínimo",
+      "Inserir chaves melhoradas",
+      "Contar as operações no heap"
     ]
   },
   {
-    "label": "Why weights must be non-negative",
-    "section": "Why weights must be non-negative",
+    "label": "Por que os pesos devem ser não negativos",
+    "section": "Por que os pesos devem ser não negativos",
     "subgoals": [
-      "Find the failing edge",
-      "State the invariant",
-      "Compare with Bellman-Ford"
+      "Encontrar a aresta que falha",
+      "Enunciar o invariante",
+      "Comparar com Bellman-Ford"
     ]
   }
 ]

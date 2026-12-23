@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one property can fail",
-    "section": "Worked: one property can fail",
+    "label": "Resolvido: uma propriedade pode falhar",
+    "section": "Resolvido: uma propriedade pode falhar",
     "subgoals": [
-      "Verify both loops for reflexivity",
-      "Spot the missing (2,1) breaking symmetry",
-      "Reject the equivalence claim on one failure"
+      "Verificar os dois laços para a reflexividade",
+      "Identificar o (2,1) ausente que quebra a simetria",
+      "Rejeitar a afirmação de equivalência com uma única falha"
     ]
   },
   {
-    "label": "Worked: congruence mod 3",
-    "section": "Worked: congruence mod 3",
+    "label": "Resolvido: congruência módulo 3",
+    "section": "Resolvido: congruência módulo 3",
     "subgoals": [
-      "Check a - a = 0 for reflexivity",
-      "Negate the multiple for symmetry",
-      "Add multiples for transitivity"
+      "Verificar a - a = 0 para a reflexividade",
+      "Negar o múltiplo para a simetria",
+      "Somar múltiplos para a transitividade"
     ]
   },
   {
-    "label": "Counting partitions with Bell numbers",
-    "section": "Counting partitions with Bell numbers",
+    "label": "Contando partições com os números de Bell",
+    "section": "Contando partições com os números de Bell",
     "subgoals": [
-      "Group mutually related elements into blocks",
-      "List all 5 partitions of a 3-element set",
-      "Read the count as Bell number B_3 = 5"
+      "Agrupar elementos mutuamente relacionados em blocos",
+      "Listar todas as 5 partições de um conjunto de 3 elementos",
+      "Ler a contagem como o número de Bell B_3 = 5"
     ]
   }
 ]

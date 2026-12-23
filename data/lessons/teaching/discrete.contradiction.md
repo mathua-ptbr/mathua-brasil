@@ -1,25 +1,25 @@
-# Proof by Contradiction
+# Prova por Contradição
 
-**Contradiction:** To prove $P$, assume $\lnot P$ and derive something false, $Q\land\lnot Q$; then $\lnot P$ is impossible, so $P$ holds. This differs from contrapositive, which proves $\lnot Q\to\lnot P$ directly without deriving anything false.
+**Contradição:** Para provar $P$, assuma $\lnot P$ e deduza algo falso, $Q\land\lnot Q$; então $\lnot P$ é impossível, logo $P$ vale. Isso difere da contrapositiva, que prova $\lnot Q\to\lnot P$ diretamente sem deduzir nada falso.
 
-## Worked: sqrt(2) is irrational
+## Resolvido: sqrt(2) é irracional
 
-Assume $\sqrt2=p/q$ with $p,q$ positive integers in lowest terms:
-1. Squaring gives $2q^2=p^2$, so $p^2$ is even and hence $p$ is even, say $p=2r$.
-2. Then $2q^2=4r^2$, so $q^2=2r^2$ and $q$ is even too.
-3. Both $p$ and $q$ even contradicts lowest terms, so the assumption is false.
+Assuma $\sqrt2=p/q$ com $p,q$ inteiros positivos na forma irredutível:
+1. Elevando ao quadrado, obtém-se $2q^2=p^2$, então $p^2$ é par e, portanto, $p$ é par, digamos $p=2r$.
+2. Então $2q^2=4r^2$, logo $q^2=2r^2$ e $q$ também é par.
+3. Tanto $p$ quanto $q$ serem pares contradiz a forma irredutível, então a suposição é falsa.
 
-So $\sqrt2$ cannot be written as a fraction: it is irrational.
+Assim, $\sqrt2$ não pode ser escrito como uma fração: é irracional.
 
-## Worked: infinitely many primes
+## Resolvido: infinitos primos
 
-Assume only finitely many primes exist, $p_1,\dots,p_k$:
-1. Form $N=p_1\cdots p_k+1$, one more than their product.
-2. $N>1$ has some prime divisor $p$, and $p$ cannot be any $p_i$ since $N$ leaves remainder 1 upon division by each $p_i$.
-3. That $p$ is a prime off the list, contradicting completeness.
+Assuma que existem apenas finitos primos, $p_1,\dots,p_k$:
+1. Forme $N=p_1\cdots p_k+1$, um a mais que o produto deles.
+2. $N>1$ tem algum divisor primo $p$, e $p$ não pode ser nenhum $p_i$, pois $N$ deixa resto 1 na divisão por cada $p_i$.
+3. Esse $p$ é um primo fora da lista, contradizendo a completude.
 
-So no finite list holds all primes: there are infinitely many.
+Assim, nenhuma lista finita contém todos os primos: existem infinitos.
 
-## Contradiction versus contrapositive
+## Contradição versus contrapositiva
 
-To show $P\to Q$ by contrapositive, assume $\lnot Q$ and deduce $\lnot P$: every step is a true implication, nothing false is derived. By contradiction, assume $P\land\lnot Q$ and force $Q\land\lnot Q$. In general, reach for contradiction when $\lnot P$ hands you a concrete equation or object to push until it breaks.
+Para mostrar $P\to Q$ por contrapositiva, assuma $\lnot Q$ e deduza $\lnot P$: cada passo é uma implicação verdadeira, nada falso é deduzido. Por contradição, assuma $P\land\lnot Q$ e force $Q\land\lnot Q$. Em geral, recorra à contradição quando $\lnot P$ lhe entrega uma equação ou objeto concreto para forçar até que se rompa.

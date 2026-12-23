@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pumping length",
-    "section": "Pumping length",
+    "label": "Comprimento de bombeamento",
+    "section": "Comprimento de bombeamento",
     "subgoals": [
-      "Identify the data for pumping length",
-      "Apply the the pumping lemma for regular languages relation",
-      "State the resulting integer for pumping length"
+      "Identificar os dados para o comprimento de bombeamento",
+      "Aplicar a relação do lema do bombeamento para linguagens regulares",
+      "Indicar o número inteiro resultante para o comprimento de bombeamento"
     ]
   },
   {
-    "label": "Decomposition",
-    "section": "Decomposition",
+    "label": "Decomposição",
+    "section": "Decomposição",
     "subgoals": [
-      "Identify the data for decomposition",
-      "Apply the the pumping lemma for regular languages relation",
-      "State the resulting integer for decomposition"
+      "Identificar os dados para a decomposição",
+      "Aplicar a relação do lema do bombeamento para linguagens regulares",
+      "Indicar o número inteiro resultante para a decomposição"
     ]
   },
   {
-    "label": "Prove nonregular",
-    "section": "Prove nonregular",
+    "label": "Provar que não é regular",
+    "section": "Provar que não é regular",
     "subgoals": [
-      "Identify the data for prove nonregular",
-      "Apply the the pumping lemma for regular languages relation",
-      "State the resulting integer for prove nonregular"
+      "Identificar os dados para provar que não é regular",
+      "Aplicar a relação do lema do bombeamento para linguagens regulares",
+      "Indicar o número inteiro resultante para provar que não é regular"
     ]
   }
 ]

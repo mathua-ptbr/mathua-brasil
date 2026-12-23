@@ -1,21 +1,21 @@
 # coNP
 
-coNP is the class of problems whose complements lie in NP. A no-instance of a coNP problem has a short certificate, just as a yes-instance of an NP problem does.
+coNP é a classe dos problemas cujos complementos estão em NP. Uma instância negativa de um problema em coNP tem um certificado curto, assim como uma instância positiva de um problema em NP.
 
-## The definition
+## A definição
 
-\(L\in\mathrm{coNP}\) exactly when its complement is in NP. Tautology, the complement of satisfiability, is the standard complete example.
+\(L\in\mathrm{coNP}\) exatamente quando seu complemento está em NP. Tautologia, o complemento da satisfatibilidade, é o exemplo completo padrão.
 
-## Certificates
+## Certificados
 
-A coNP certificate refutes membership. For a tautology, a falsifying assignment would be such a certificate, and none exists.
+Um certificado de coNP refuta a pertinência. Para uma tautologia, uma atribuição falsificadora seria tal certificado, e nenhuma existe.
 
-## The open question
+## A questão em aberto
 
-\(\mathrm{NP}=\mathrm{coNP}\) is open. If it held, every NP problem would have short certificates for no-instances as well.
+\(\mathrm{NP}=\mathrm{coNP}\) está em aberto. Se fosse verdade, todo problema em NP teria certificados curtos também para instâncias negativas.
 
-To check your understanding, complement the language, refute membership and state NP versus coNP.
+Para verificar seu entendimento, complemente a linguagem, refute a pertinência e afirme NP versus coNP.
 
-coNP is not the complement of NP as a set of languages; it is the class of complements. The asymmetry between yes and no certificates is the whole content of the definition.
+coNP não é o complemento de NP como conjunto de linguagens; é a classe dos complementos. A assimetria entre certificados de sim e de não é todo o conteúdo da definição.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Shortest paths on a grid",
-    "section": "Shortest paths on a grid",
+    "label": "Caminhos mais curtos em uma grade",
+    "section": "Caminhos mais curtos em uma grade",
     "subgoals": [
-      "Count the steps of a shortest path",
-      "Choose the positions of the right steps",
-      "Compute a small grid"
+      "Contar os passos de um caminho mais curto",
+      "Escolher as posições dos passos para a direita",
+      "Calcular uma grade pequena"
     ]
   },
   {
-    "label": "Words and paths",
-    "section": "Words and paths",
+    "label": "Palavras e caminhos",
+    "section": "Palavras e caminhos",
     "subgoals": [
-      "Map a path to a word",
-      "Recognise the multinomial case",
-      "Count words with two letters"
+      "Associar um caminho a uma palavra",
+      "Reconhecer o caso multinomial",
+      "Contar palavras com duas letras"
     ]
   },
   {
-    "label": "Paths that stay on one side",
-    "section": "Paths that stay on one side",
+    "label": "Caminhos que permanecem em um lado",
+    "section": "Caminhos que permanecem de um lado",
     "subgoals": [
-      "State the diagonal restriction",
-      "Recall the Catalan count",
-      "Connect it to balanced strings"
+      "Enunciar a restrição diagonal",
+      "Recordar a contagem de Catalan",
+      "Conectá-la a cadeias balanceadas"
     ]
   }
 ]

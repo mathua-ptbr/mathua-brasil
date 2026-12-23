@@ -1,29 +1,29 @@
 [
   {
-    "label": "The expansion",
-    "section": "The expansion",
+    "label": "A expansão",
+    "section": "A expansão",
     "subgoals": [
-      "Take the integer part",
-      "Invert the remainder",
-      "Repeat"
+      "Tomar a parte inteira",
+      "Inverter o resto",
+      "Repetir"
     ]
   },
   {
-    "label": "Convergents",
-    "section": "Convergents",
+    "label": "Convergentes",
+    "section": "Convergentes",
     "subgoals": [
-      "Truncate the expansion",
-      "Apply the recurrence",
-      "Alternate the bounds"
+      "Truncar a expansão",
+      "Aplicar a recorrência",
+      "Alternar os limitantes"
     ]
   },
   {
-    "label": "Best approximation",
-    "section": "Best approximation",
+    "label": "Melhor aproximação",
+    "section": "Melhor aproximação",
     "subgoals": [
-      "Compare denominators",
-      "Check closeness",
-      "Reconstruct a rational"
+      "Comparar denominadores",
+      "Verificar a proximidade",
+      "Reconstruir um racional"
     ]
   }
 ]

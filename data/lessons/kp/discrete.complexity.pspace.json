@@ -1,29 +1,29 @@
 [
   {
-    "label": "Polynomial space",
-    "section": "Polynomial space",
+    "label": "Espaço polinomial",
+    "section": "Espaço polinomial",
     "subgoals": [
-      "Bound the tape",
-      "Allow long runs",
-      "Reuse cells"
+      "Limitar a fita",
+      "Permitir execuções longas",
+      "Reutilizar células"
     ]
   },
   {
-    "label": "QBF completeness",
-    "section": "QBF completeness",
+    "label": "Completude do QBF",
+    "section": "Completude do QBF",
     "subgoals": [
-      "Read the quantifiers",
-      "Alternate players",
-      "Reduce from QBF"
+      "Ler os quantificadores",
+      "Alternar jogadores",
+      "Reduzir a partir do QBF"
     ]
   },
   {
-    "label": "Inclusions",
-    "section": "Inclusions",
+    "label": "Inclusões",
+    "section": "Inclusões",
     "subgoals": [
-      "Place NP inside",
-      "Place inside EXP",
-      "State the open gaps"
+      "Colocar NP dentro",
+      "Colocar dentro de EXP",
+      "Enunciar as lacunas em aberto"
     ]
   }
 ]

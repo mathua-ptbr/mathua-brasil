@@ -1,21 +1,21 @@
 # Backtracking
 
-Backtracking explores a decision tree depth first and abandons a branch as soon as its partial assignment violates a constraint. It is exhaustive search with early pruning.
+O backtracking explora uma árvore de decisões em profundidade e abandona um ramo assim que sua atribuição parcial viola uma restrição. É uma busca exaustiva com poda antecipada.
 
-## The search tree
+## A árvore de busca
 
-Each level fixes one decision. A node is a partial assignment, and a leaf is either a complete solution or a dead end.
+Cada nível fixa uma decisão. Um nó é uma atribuição parcial, e uma folha é ou uma solução completa ou um beco sem saída.
 
-## Pruning
+## A poda
 
-A partial assignment that already violates a constraint cannot be completed, so the whole subtree is skipped. Good pruning decides whether backtracking is practical.
+Uma atribuição parcial que já viola uma restrição não pode ser completada, então toda a subárvore é ignorada. Uma boa poda decide se o backtracking é viável na prática.
 
-## N queens
+## As N rainhas
 
-Placing queens row by row, the constraints are column and both diagonals. A partial board with two queens attacking is pruned immediately.
+Colocando as rainhas linha por linha, as restrições são a coluna e as duas diagonais. Um tabuleiro parcial com duas rainhas se atacando é podado imediatamente.
 
-To check your understanding, fix one decision per level, detect a violated constraint and place row by row.
+Para verificar sua compreensão, fixe uma decisão por nível, detecte uma restrição violada e coloque linha por linha.
 
-Backtracking is complete because it explores every branch that survives pruning. Its cost is governed by how early the constraints fail.
+O backtracking é completo porque explora todo ramo que sobrevive à poda. Seu custo é governado por quão cedo as restrições falham.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

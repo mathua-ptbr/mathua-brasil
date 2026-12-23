@@ -1,29 +1,29 @@
 [
   {
-    "label": "Order does not matter",
-    "section": "Order does not matter",
+    "label": "A ordem não importa",
+    "section": "A ordem não importa",
     "subgoals": [
-      "Define a partition",
-      "Contrast it with a composition",
-      "Count the partitions of 5"
+      "Definir uma partição",
+      "Contrastá-la com uma composição",
+      "Contar as partições de 5"
     ]
   },
   {
-    "label": "No closed form",
-    "section": "No closed form",
+    "label": "Sem forma fechada",
+    "section": "Não há forma fechada",
     "subgoals": [
-      "Say why tabulation is used",
-      "Name the recurrence's shape",
-      "See the asymptotic as a bound"
+      "Explicar por que se usa tabulação",
+      "Nomear a forma da recorrência",
+      "Ver a assíntota como um limitante"
     ]
   },
   {
-    "label": "Counting by largest part",
-    "section": "Counting by largest part",
+    "label": "Contagem pela maior parte",
+    "section": "Contagem pela maior parte",
     "subgoals": [
-      "State the transposition theorem",
-      "Draw the diagram",
-      "Explain why it is a bijection"
+      "Enunciar o teorema da transposição",
+      "Desenhar o diagrama",
+      "Explicar por que é uma bijeção"
     ]
   }
 ]

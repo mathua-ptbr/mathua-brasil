@@ -1,8 +1,8 @@
-# Factorial
+# Fatorial
 
-## Definition
+## Definição
 
-The factorial of a non-negative integer \(n\), written \(n!\), is the product of all positive integers from 1 to \(n\):
+O fatorial de um número inteiro não negativo \(n\), escrito \(n!\), é o produto de todos os números inteiros positivos de 1 até \(n\):
 
 \[
 \begin{align}
@@ -11,61 +11,61 @@ n! &= n \cdot (n-1) \cdot (n-2) \cdot \ldots \cdot 2 \cdot 1 \\\\[6pt]
 \end{align}
 \]
 
-For example, the factorial of 4 is computed as follows:
+Por exemplo, o fatorial de 4 é calculado da seguinte forma:
 
 \[
 4! = 4 \cdot 3 \cdot 2 \cdot 1 = 24
 \]
 
-By convention, the factorial of 0 is equal to 1.
+Por convenção, o fatorial de 0 é igual a 1.
 
-The factorial can also be expressed through a recursive function defined by cases:
-
-\[
-n! =
-\begin{cases}
-n \cdot (n-1)! & \text{if } n \in \mathbb{N},\ n > 0 \\\\[6pt]
-1 & \text{if } n = 0
-\end{cases}
-\]
-
-The same definition can be written more compactly using the product symbol \(\prod\), where the index \(k\) ranges from 1 to \(n\):
+O fatorial também pode ser expresso por meio de uma função recursiva definida por casos:
 
 \[
 n! =
 \begin{cases}
-\displaystyle\prod_{k=1}^{n} k & \text{if } n \in \mathbb{N},\ n > 0 \\\\[6pt]
-1 & \text{if } n = 0
+n \cdot (n-1)! & \text{se } n \in \mathbb{N},\ n > 0 \\\\[6pt]
+1 & \text{se } n = 0
 \end{cases}
 \]
 
-The factorial is used to compute the binomial coefficient, which represents the number of ways to select a given number of elements from a larger set.
+A mesma definição pode ser escrita de forma mais compacta usando o símbolo de produtório \(\prod\), em que o índice \(k\) varia de 1 até \(n\):
+
+\[
+n! =
+\begin{cases}
+\displaystyle\prod_{k=1}^{n} k & \text{se } n \in \mathbb{N},\ n > 0 \\\\[6pt]
+1 & \text{se } n = 0
+\end{cases}
+\]
+
+O fatorial é usado para calcular o coeficiente binomial, que representa o número de maneiras de selecionar uma determinada quantidade de elementos de um conjunto maior.
 
 -
-## Simplifying factorial ratios
+## Simplificando razões entre fatoriais
 
-Suppose we are given two non-negative integers \(n\) and \(k\) with \(n > k\), and we want to compute the following ratio:
+Suponha que sejam dados dois números inteiros não negativos \(n\) e \(k\), com \(n > k\), e que se queira calcular a seguinte razão:
 
 \[
 \frac{n!}{(n-k)!}
 \]
 
-The denominator cancels the factors from \((n-k)\) to 1, leaving \(k\) terms in the numerator.
+O denominador cancela os fatores de \((n-k)\) até 1, deixando \(k\) fatores no numerador.
 
 \[
 \frac{n!}{(n-k)!} = n \cdot (n-1) \cdot \ldots \cdot (n-k+1)
 \]
 
-Consider the ratio between \(7!\) and \(4!\). The factors from 4 down to 1 appear in both numerator and denominator and therefore cancel. What remains in the numerator is the product of the integers from 7 down to 5, which is equal to 210:
+Considere a razão entre \(7!\) e \(4!\). Os fatores de 4 até 1 aparecem tanto no numerador quanto no denominador e, portanto, se cancelam. O que resta no numerador é o produto dos números inteiros de 7 até 5, que é igual a 210:
 
 \[
 \frac{7!}{4!} = \frac{7 \cdot 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}{4 \cdot 3 \cdot 2 \cdot 1} = 7 \cdot 6 \cdot 5 = 210
 \]
 
 
-## Factorial in combinatorics
+## Fatorial na combinatória
 
-In combinatorics, \(n!\) counts the possible permutations of \(n\) objects. For example, with \(n = 3\) objects there are \(3! = 6\) possible permutations:
+Na combinatória, \(n!\) conta as permutações possíveis de \(n\) objetos. Por exemplo, com \(n = 3\) objetos há \(3! = 6\) permutações possíveis:
 
 \[
 \begin{array}{rrrr}
@@ -80,70 +80,70 @@ In combinatorics, \(n!\) counts the possible permutations of \(n\) objects. For 
 \end{array}
 \]
 
-If the order of selection does not matter, many of these orderings become equivalent. Choosing the objects \(1, 2, 3\) is the same as choosing \(3, 2, 1\) or any other arrangement of the same three elements. Since each group of \(k\) elements can be arranged in \(k!\) different ways, dividing by \(k!\) eliminates these repetitions and yields the binomial coefficient:
+Se a ordem da seleção não importa, muitas dessas ordenações se tornam equivalentes. Escolher os objetos \(1, 2, 3\) é o mesmo que escolher \(3, 2, 1\) ou qualquer outro arranjo dos mesmos três elementos. Como cada grupo de \(k\) elementos pode ser arranjado de \(k!\) maneiras diferentes, dividir por \(k!\) elimina essas repetições e fornece o coeficiente binomial:
 
 \[
 \binom{n}{k} = \frac{n!}{k! \\, (n-k)!}
 \]
 
 
-## A useful identity involving factorial
+## Uma identidade útil envolvendo o fatorial
 
-Starting from the recursive definition \(n! = n \cdot (n-1)!\) and substituting it into the denominator of the fraction \(n/n!\), the factor \(n\) cancels out and we obtain the following identity, which is often useful to simplify expressions involving factorials:
+Partindo da definição recursiva \(n! = n \cdot (n-1)!\) e substituindo-a no denominador da fração \(n/n!\), o fator \(n\) se cancela e obtemos a seguinte identidade, frequentemente útil para simplificar expressões que envolvem fatoriais:
 
 \[
 \frac{n}{n!} = \frac{n}{n \cdot (n-1)!} = \frac{1}{(n-1)!}
 \]
 
-A typical application is the derivation of the mean of the Poisson distribution or the rewriting of binomial coefficients in a simpler form.
+Uma aplicação típica é a dedução da média da distribuição de Poisson ou a reescrita de coeficientes binomiais de uma forma mais simples.
 
 
-## Relationship between the factorial and the gamma function
+## Relação entre o fatorial e a função gama
 
-The gamma function can be seen as the natural extension of the factorial. Where the factorial is defined only on the natural numbers, the gamma function is defined for every positive real value. For any \(c \in \mathbb{R}^+\), the gamma function is defined by the following integral:
+A função gama pode ser vista como a extensão natural do fatorial. Enquanto o fatorial é definido apenas nos números naturais, a função gama é definida para todo valor real positivo. Para qualquer \(c \in \mathbb{R}^+\), a função gama é definida pela seguinte integral:
 
 \[
 \Gamma\(c\) = \int_{0}^{+\infty} x^{c - 1} e^{-x} \\, dx
 \]
 
-For integer arguments, the gamma function agrees with the factorial, as shown by the identity below:
+Para argumentos inteiros, a função gama coincide com o fatorial, como mostra a identidade abaixo:
 
 \[
 \Gamma(n) = (n - 1)!
 \]
 
-So the factorial can be seen as the discrete restriction of the gamma function to the natural numbers.
+Assim, o fatorial pode ser visto como a restrição discreta da função gama aos números naturais.
 
-> The gamma function also appears in the Beta distribution, where it provides the normalizing constant that makes the total probability integrate to one.
+> A função gama também aparece na distribuição Beta, em que fornece a constante de normalização que faz a probabilidade total integrar até um.
 
 
-## Stirling's approximation
+## Aproximação de Stirling
 
-Stirling's approximation is used to estimate \(n!\) for large values of \(n\) when direct multiplication of all terms is not practical. It gives the following asymptotic form:
+A aproximação de Stirling é usada para estimar \(n!\) para valores grandes de \(n\) quando a multiplicação direta de todos os fatores não é prática. Ela fornece a seguinte forma assintótica:
 
 \[
 n! \approx \sqrt{2\pi n} \left(\frac{n}{e}\right)^n
 \]
 
-This approximation is needed because the factorial grows faster than both polynomial and exponential functions. Already for relatively small values, it can exceed \(10^6\), while \(2^n\) is still around \(10^3\).
+Essa aproximação é necessária porque o fatorial cresce mais rápido do que tanto as funções polinomiais quanto as exponenciais. Já para valores relativamente pequenos, ele pode ultrapassar \(10^6\), enquanto \(2^n\) ainda está em torno de \(10^3\).
 
-| \(n\) | Polynomial \(n^2\) | Exponential \(2^n\) | Factorial \(n!\) |
+| \(n\) | Polinomial \(n^2\) | Exponencial \(2^n\) | Fatorial \(n!\) |
 |--------|---------------------|----------------------|-------------------|
 | 2 | 4 | 4 | 2 |
 | 5 | 25 | 32 | 120 |
-| 10 | 100 | 1,024 | 3,628,800 |
-| 15 | 225 | 32,768 | ~1.307 billion |
+| 10 | 100 | 1.024 | 3.628.800 |
+| 15 | 225 | 32.768 | ~1,308 trilhão |
 
-The ratio between \(n!\) and its Stirling approximation tends to 1 as \(n\) grows without bound:
+A razão entre \(n!\) e sua aproximação de Stirling tende a 1 à medida que \(n\) cresce sem limite:
 
 \[
 \lim_{n \to \infty} \frac{n!}{\sqrt{2\pi n}\left(\dfrac{n}{e}\right)^n} = 1
 \]
 
-This approximation becomes increasingly accurate as \(n\) grows. At \(n = 10\), the exact value \(10! = 3{,}628{,}800\) compares with Stirling's estimate of roughly \(3{,}598{,}696\), an error below \(1\\%\), while for \(n > 100\) the relative error drops under \(0.1\\%\). Another way to express the approximation is by introducing a correction term:
+Essa aproximação se torna cada vez mais precisa à medida que \(n\) cresce. Em \(n = 10\), o valor exato \(10! = 3.628.800\) se compara com a estimativa de Stirling de aproximadamente \(3.598.696\), um erro abaixo de \(1\\%\), enquanto para \(n > 100\) o erro relativo cai para menos de \(0,1\\%\). Outra forma de expressar a aproximação é introduzindo um termo de correção:
 
 \[
 n! \approx \sqrt{2\pi n} \left(\frac{n}{e}\right)^n \left(1 + \frac{1}{12n}\right)
 \]
 
-> Stirling's approximation is used in the asymptotic analysis of binomial coefficients. For any base \(a > 1\), the factorial \(n!\) always dominates the exponential \(a^n\), that is, \(\lim_{n \to \infty} a^n/n! = 0\).
+> A aproximação de Stirling é usada na análise assintótica de coeficientes binomiais. Para qualquer base \(a > 1\), o fatorial \(n!\) sempre domina a exponencial \(a^n\), ou seja, \(\lim_{n \to \infty} a^n/n! = 0\).

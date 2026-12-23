@@ -1,29 +1,29 @@
 [
- {
-  "label": "Coloring complete graphs",
-  "section": "Coloring complete graphs",
-  "subgoals": [
-   "Force n colors on K_n from pairwise adjacency",
-   "2-color a bipartite graph by sides",
-   "Read chi off the densest forced subgraph"
-  ]
- },
- {
-  "label": "Worked: C_5 needs 3 colors",
-  "section": "Worked: C_5 needs 3 colors",
-  "subgoals": [
-   "Alternate 2 colors around the first four vertices",
-   "Show the fifth vertex touches both colors",
-   "Conclude odd cycles need a third color"
-  ]
- },
- {
-  "label": "Worked: the greedy bound",
-  "section": "Worked: the greedy bound",
-  "subgoals": [
-   "Count already-colored neighbors of the next vertex",
-   "Pick the first color none of them uses",
-   "Conclude chi(G) <= Delta+1"
-  ]
- }
+  {
+    "label": "Coloração de grafos completos",
+    "section": "Coloração de grafos completos",
+    "subgoals": [
+      "Forçar n cores em K_n a partir da adjacência par a par",
+      "Colorir um grafo bipartido com 2 cores pelos lados",
+      "Ler o número cromático chi no subgrafo forçado mais denso"
+    ]
+  },
+  {
+    "label": "Resolvido: C_5 precisa de 3 cores",
+    "section": "Resolvido: C_5 precisa de 3 cores",
+    "subgoals": [
+      "Alternar 2 cores nos quatro primeiros vértices",
+      "Mostrar que o quinto vértice toca ambas as cores",
+      "Concluir que ciclos ímpares precisam de uma terceira cor"
+    ]
+  },
+  {
+    "label": "Resolvido: o limitante guloso",
+    "section": "Resolvido: o limite do algoritmo guloso",
+    "subgoals": [
+      "Contar os vizinhos já coloridos do próximo vértice",
+      "Escolher a primeira cor que nenhum deles usa",
+      "Concluir que chi(G) <= Delta+1"
+    ]
+  }
 ]

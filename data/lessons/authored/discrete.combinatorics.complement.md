@@ -1,21 +1,21 @@
-# Counting by complement
+# Contagem pelo complemento
 
-When the objects you want are awkward to describe and the ones you do not want are easy, count the whole and subtract. **Counting by complement** is the rule \(\lvert A \rvert = \lvert U \rvert - \lvert A^{c} \rvert\) for a universe \(U\) and a subset \(A\).
+Quando os objetos que você quer são difíceis de descrever e os que você não quer são fáceis, conte o todo e subtraia. **Contagem pelo complemento** é a regra \(\lvert A \rvert = \lvert U \rvert - \lvert A^{c} \rvert\) para um universo \(U\) e um subconjunto \(A\).
 
-## The complement move
+## O movimento do complemento
 
-The move is only worth making when the complement is simpler. "How many of these strings contain at least one \(a\)?" forces you to separate the cases of one \(a\), two \(a\)'s and so on; "how many contain no \(a\)?" is one multiplication, because every position is restricted to the other letters.
+O movimento só vale a pena quando o complemento é mais simples. "Quantas dessas cadeias contêm pelo menos um \(a\)?" obriga você a separar os casos de um \(a\), dois \(a\)'s e assim por diante; "quantas não contêm nenhum \(a\)?" é uma única multiplicação, porque cada posição fica restrita às outras letras.
 
-That is the shape of every complement count: the condition "at least one" becomes "not none", and "not none" is one case instead of many.
+Essa é a forma de toda contagem pelo complemento: a condição "pelo menos um" vira "nenhum", e "nenhum" é um único caso em vez de muitos.
 
-## At least one
+## Pelo menos um
 
-Take strings of length 4 over the three letters \(\{a, b, c\}\). There are \(3^4 = 81\) strings in all, and \(2^4 = 16\) of them use only \(b\) and \(c\). So \(81 - 16 = 65\) contain at least one \(a\).
+Considere cadeias de comprimento 4 sobre as três letras \(\{a, b, c\}\). Há \(3^4 = 81\) cadeias no total, e \(2^4 = 16\) delas usam apenas \(b\) e \(c\). Logo \(81 - 16 = 65\) contêm pelo menos um \(a\).
 
-The subtraction is exact because the two sets partition the universe: every string either contains an \(a\) or it does not. No inclusion-exclusion is needed, which is what makes this cheaper than counting the overlapping cases directly.
+A subtração é exata porque os dois conjuntos particionam o universo: toda cadeia ou contém um \(a\) ou não contém. Não é preciso usar o princípio da inclusão-exclusão, e é isso que torna essa contagem mais barata do que contar diretamente os casos que se sobrepõem.
 
-## Choosing the smaller side
+## Escolhendo o lado menor
 
-The same rule applies to sets in a set problem: "how many subsets contain at least one of these two elements" is easier as the total minus the subsets containing neither. The count is \(2^n - 2^{n-2}\) when the two elements are distinct.
+A mesma regra se aplica a conjuntos em um problema de conjuntos: "quantos subconjuntos contêm pelo menos um destes dois elementos" fica mais fácil como o total menos os subconjuntos que não contêm nenhum dos dois. A contagem é \(2^n - 2^{n-2}\) quando os dois elementos são distintos.
 
-Deciding which side to count is a judgement, and the test is which side has fewer constraints. The complement usually wins when the wanted property is an existence claim and the unwanted one is an absence.
+Decidir qual lado contar é uma questão de julgamento, e o critério é qual lado tem menos restrições. O complemento geralmente vence quando a propriedade desejada é uma afirmação de existência e a indesejada é uma ausência.

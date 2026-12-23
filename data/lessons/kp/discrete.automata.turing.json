@@ -1,29 +1,29 @@
 [
   {
-    "label": "Transition",
-    "section": "Transition",
+    "label": "Transição",
+    "section": "Transição",
     "subgoals": [
-      "Identify the data for transition",
-      "Apply the turing machines relation",
-      "State the resulting integer for transition"
+      "Identificar os dados para a transição",
+      "Aplicar a relação das máquinas de Turing",
+      "Indicar o número inteiro resultante para a transição"
     ]
   },
   {
-    "label": "Tape after steps",
-    "section": "Tape after steps",
+    "label": "Fita após os passos",
+    "section": "Fita após passos",
     "subgoals": [
-      "Identify the data for tape after steps",
-      "Apply the turing machines relation",
-      "State the resulting integer for tape after steps"
+      "Identificar os dados para a fita após os passos",
+      "Aplicar a relação das máquinas de Turing",
+      "Indicar o número inteiro resultante para a fita após os passos"
     ]
   },
   {
-    "label": "Accept or reject",
-    "section": "Accept or reject",
+    "label": "Aceitar ou rejeitar",
+    "section": "Aceitar ou rejeitar",
     "subgoals": [
-      "Identify the data for accept or reject",
-      "Apply the turing machines relation",
-      "State the resulting integer for accept or reject"
+      "Identificar os dados para aceitar ou rejeitar",
+      "Aplicar a relação das máquinas de Turing",
+      "Indicar o número inteiro resultante para aceitar ou rejeitar"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Balanced parentheses",
-    "section": "Balanced parentheses",
+    "label": "Parênteses balanceados",
+    "section": "Parênteses balanceados",
     "subgoals": [
-      "Define a balanced string",
-      "Count all strings of 3 pairs",
-      "List the 5 balanced ones"
+      "Definir uma cadeia balanceada",
+      "Contar todas as cadeias de 3 pares",
+      "Listar as 5 balanceadas"
     ]
   },
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "State the Catalan recurrence",
-      "Explain the split at a first return",
-      "Evaluate C4 from the closed form"
+      "Enunciar a recorrência de Catalan",
+      "Explicar a divisão no primeiro retorno",
+      "Calcular C4 a partir da forma fechada"
     ]
   },
   {
-    "label": "Where they appear",
-    "section": "Where they appear",
+    "label": "Onde eles aparecem",
+    "section": "Onde eles aparecem",
     "subgoals": [
-      "Match a polygon triangulation to Cn",
-      "Count full binary trees with n+1 leaves",
-      "Choose the formula for a new shape"
+      "Relacionar uma triangulação de polígono a Cn",
+      "Contar árvores binárias completas com n+1 folhas",
+      "Escolher a fórmula para uma nova forma"
     ]
   }
 ]

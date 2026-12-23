@@ -1,29 +1,29 @@
 [
   {
-    "label": "The bound",
-    "section": "The bound",
+    "label": "O limite",
+    "section": "O limite",
     "subgoals": [
-      "Puncture the last coordinates",
-      "Argue distinctness",
-      "Derive the exponent"
+      "Perfurar as últimas coordenadas",
+      "Argumentar a distinção",
+      "Deduzir o expoente"
     ]
   },
   {
-    "label": "MDS codes",
-    "section": "MDS codes",
+    "label": "Códigos MDS",
+    "section": "Códigos MDS",
     "subgoals": [
-      "Check equality",
-      "Name Reed-Solomon",
-      "Compare parameters"
+      "Verificar a igualdade",
+      "Nomear Reed-Solomon",
+      "Comparar parâmetros"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Compare with Hamming",
-      "Count redundancy",
-      "Choose the bound"
+      "Comparar com Hamming",
+      "Contar a redundância",
+      "Escolher o limite"
     ]
   }
 ]

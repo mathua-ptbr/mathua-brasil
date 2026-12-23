@@ -1,25 +1,25 @@
-# Proof by Cases
+# Prova por Casos
 
-## Splitting into Cases
+## Dividindo em Casos
 
-A proof by cases divides the situation into possibilities that cover every outcome, proves the claim in each case and concludes that the claim always holds.
+Uma prova por casos divide a situação em possibilidades que cobrem todos os resultados, prova a afirmação em cada caso e conclui que a afirmação sempre vale.
 
-The cases must be exhaustive, and they may overlap as long as every object falls into at least one of them. A missing case leaves a gap in the proof.
+Os casos devem ser exaustivos, e podem se sobrepor desde que todo objeto caia em pelo menos um deles. Um caso faltante deixa uma lacuna na prova.
 
-A good division makes each case simpler than the original problem, often by fixing a parity, a sign or an ordering.
+Uma boa divisão torna cada caso mais simples que o problema original, muitas vezes fixando uma paridade, um sinal ou uma ordenação.
 
-## Choosing the Cases
+## Escolhendo os Casos
 
-Parity gives two cases, even and odd. Residues modulo m give m cases. Sign analysis of a product of k factors gives 2 to the power k sign patterns.
+A paridade fornece dois casos, par e ímpar. Os restos módulo m fornecem m casos. A análise de sinais de um produto de k fatores fornece 2 elevado a k padrões de sinais.
 
-The number of cases should match the structure of the claim. Too few cases hide work, and too many repeat the same argument.
+O número de casos deve corresponder à estrutura da afirmação. Poucos casos escondem trabalho, e casos demais repetem o mesmo argumento.
 
-State the cases explicitly before proving them so a reader can check that the list is exhaustive.
+Enuncie os casos explicitamente antes de prová-los, para que o leitor possa verificar que a lista é exaustiva.
 
-## Writing the Proof
+## Escrevendo a Prova
 
-Begin by announcing the case split, then prove each case under its own heading. Use the case assumption in the argument and avoid relying on facts that hold only in another case.
+Comece anunciando a divisão em casos, depois prove cada caso sob seu próprio título. Use a hipótese do caso no argumento e evite apoiar-se em fatos que valem apenas em outro caso.
 
-At the end, state that the cases exhaust the possibilities and therefore the claim is proved. That sentence is part of the proof, not decoration.
+Ao final, afirme que os casos esgotam as possibilidades e, portanto, a afirmação está provada. Essa frase faz parte da prova, não é decoração.
 
-Proof by cases is often combined with contradiction or with a direct algebraic argument inside each case.
+A prova por casos é frequentemente combinada com contradição ou com um argumento algébrico direto dentro de cada caso.

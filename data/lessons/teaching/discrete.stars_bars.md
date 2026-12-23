@@ -1,30 +1,30 @@
-# Stars and Bars
+# Estrelas e barras
 
-**Stars and bars:** The number of nonnegative integer solutions to $x_1+\cdots+x_k=n$ is $\binom{n+k-1}{k-1}$: arrange $n$ stars and $k-1$ bars in a row, and the bars split the stars into $k$ boxes. This also counts distributions of $n$ identical objects into $k$ distinct boxes.
+**Estrelas e barras:** O número de soluções inteiras não negativas de $x_1+\cdots+x_k=n$ é $\binom{n+k-1}{k-1}$: disponha $n$ estrelas e $k-1$ barras em uma linha, e as barras dividem as estrelas em $k$ caixas. Isso também conta as distribuições de $n$ objetos idênticos em $k$ caixas distintas.
 
-## Worked: x1+x2 = 3
+## Resolvido: x1+x2 = 3
 
-List all nonnegative solutions directly:
-1. $x_1$ can be 0, 1, 2, or 3, forcing $x_2=3,2,1,0$: pairs $(3,0),(2,1),(1,2),(0,3)$.
-2. That is 4 solutions, and the formula gives $\binom{3+2-1}{2-1}=\binom{4}{1}=4$.
-3. Each solution is one placement of a single bar among 4 slots: $3\star|\star$, $\star\star|\star\star$ up to ordering.
+Liste todas as soluções não negativas diretamente:
+1. $x_1$ pode ser 0, 1, 2 ou 3, forçando $x_2=3,2,1,0$: pares $(3,0),(2,1),(1,2),(0,3)$.
+2. Isso dá 4 soluções, e a fórmula fornece $\binom{3+2-1}{2-1}=\binom{4}{1}=4$.
+3. Cada solução é uma colocação de uma única barra entre 4 posições: $3\star|\star$, $\star\star|\star\star$ a menos da ordenação.
 
-So one bar cutting a row of 3 stars enumerates every solution exactly once.
+Assim, uma barra cortando uma linha de 3 estrelas enumera cada solução exatamente uma vez.
 
-## Worked: 4 identical balls into 3 boxes
+## Resolvido: 4 bolas idênticas em 3 caixas
 
-Encode each distribution as stars and bars:
-1. Write 4 stars $\star\star\star\star$ and 2 bars splitting them into 3 groups, e.g. $\star\star||\star\star$ means 2, 0, 2.
-2. Every arrangement is a choice of 2 bar positions among $4+2=6$ slots.
-3. Count: $\binom{6}{2}=15$ distributions.
+Codifique cada distribuição como estrelas e barras:
+1. Escreva 4 estrelas $\star\star\star\star$ e 2 barras dividindo-as em 3 grupos, por exemplo $\star\star||\star\star$ significa 2, 0, 2.
+2. Cada arranjo é uma escolha de 2 posições de barra entre $4+2=6$ posições.
+3. Contagem: $\binom{6}{2}=15$ distribuições.
 
-So identical balls into distinct boxes is $\binom{n+k-1}{k-1}$ with $n=4$, $k=3$.
+Assim, bolas idênticas em caixas distintas é $\binom{n+k-1}{k-1}$ com $n=4$, $k=3$.
 
-## Worked: positive solutions to x1+x2+x3 = 5
+## Resolvido: soluções positivas de x1+x2+x3 = 5
 
-Require $x_i\ge1$ and shift down to the nonnegative case:
-1. Set $y_i=x_i-1$, so $y_i\ge0$ and $y_1+y_2+y_3=5-3=2$.
-2. Nonnegative solutions in 3 variables: $\binom{2+3-1}{3-1}=\binom{4}{2}=6$.
-3. Each $y$-solution lifts to exactly one $x$-solution by adding 1 back.
+Exija $x_i\ge1$ e faça a mudança para o caso não negativo:
+1. Defina $y_i=x_i-1$, de modo que $y_i\ge0$ e $y_1+y_2+y_3=5-3=2$.
+2. Soluções não negativas em 3 variáveis: $\binom{2+3-1}{3-1}=\binom{4}{2}=6$.
+3. Cada solução em $y$ corresponde a exatamente uma solução em $x$ ao somar 1 de volta.
 
-So positive solutions to $k$ variables summing to $n$ number $\binom{n-1}{k-1}$.
+Assim, as soluções positivas de $k$ variáveis cuja soma é $n$ totalizam $\binom{n-1}{k-1}$.

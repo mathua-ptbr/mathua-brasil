@@ -1,29 +1,29 @@
 [
   {
-    "label": "Certificate check",
-    "section": "Certificate check",
+    "label": "Verificação de certificado",
+    "section": "Verificação de certificado",
     "subgoals": [
-      "Identify the data for certificate check",
-      "Apply the np-complete problems relation",
-      "State the resulting integer for certificate check"
+      "Identificar os dados para a verificação de certificado",
+      "Aplicar a relação de problemas NP-completos",
+      "Indicar o número inteiro resultante para a verificação de certificado"
     ]
   },
   {
-    "label": "Reduction direction",
-    "section": "Reduction direction",
+    "label": "Direção da redução",
+    "section": "Direção da redução",
     "subgoals": [
-      "Identify the data for reduction direction",
-      "Apply the np-complete problems relation",
-      "State the resulting integer for reduction direction"
+      "Identificar os dados para a direção da redução",
+      "Aplicar a relação de problemas NP-completos",
+      "Indicar o número inteiro resultante para a direção da redução"
     ]
   },
   {
-    "label": "Class membership",
-    "section": "Class membership",
+    "label": "Pertencimento à classe",
+    "section": "Pertencimento à classe",
     "subgoals": [
-      "Identify the data for class membership",
-      "Apply the np-complete problems relation",
-      "State the resulting integer for class membership"
+      "Identificar os dados para o pertencimento à classe",
+      "Aplicar a relação de problemas NP-completos",
+      "Indicar o número inteiro resultante para o pertencimento à classe"
     ]
   }
 ]

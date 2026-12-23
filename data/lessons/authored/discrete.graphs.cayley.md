@@ -1,21 +1,21 @@
-# Labelled trees
+# Árvores rotuladas
 
-A **labelled tree** is a tree on a fixed vertex set, so two trees count as different when they use different edges even if they have the same shape. **Cayley's formula** counts them: there are \(n^{n-2}\) labelled trees on \(n\) given vertices.
+Uma **árvore rotulada** é uma árvore sobre um conjunto fixo de vértices, de modo que duas árvores contam como diferentes quando usam arestas diferentes, mesmo que tenham a mesma forma. A **fórmula de Cayley** as conta: há \(n^{n-2}\) árvores rotuladas sobre \(n\) vértices dados.
 
-## Counting labelled trees
+## Contagem de árvores rotuladas
 
-For three vertices the formula gives \(3^1 = 3\), which is right: the three trees are the three choices of which vertex sits in the middle. For four vertices it gives \(4^2 = 16\), and the count includes the four path shapes and the twelve stars-with-a-tail arrangements.
+Para três vértices, a fórmula dá \(3^1 = 3\), o que está correto: as três árvores são as três escolhas de qual vértice fica no meio. Para quatro vértices, ela dá \(4^2 = 16\), e a contagem inclui as quatro formas de caminho e as doze disposições em estrela com uma cauda.
 
-The exponent \(n - 2\) is what makes the formula memorable, and the usual proof is a bijection rather than a count.
+O expoente \(n - 2\) é o que torna a fórmula memorável, e a demonstração usual é uma bijeção, e não uma contagem.
 
-## Prüfer sequences
+## Sequências de Prüfer
 
-A **Prüfer sequence** is a string of \(n - 2\) labels from the \(n\) vertices. It is built from a tree by repeatedly deleting the smallest leaf and recording its neighbour; it is turned back into a tree by reversing the record.
+Uma **sequência de Prüfer** é uma sequência de \(n - 2\) rótulos escolhidos entre os \(n\) vértices. Ela é construída a partir de uma árvore removendo repetidamente a menor folha e registrando seu vizinho; ela é convertida de volta em uma árvore invertendo-se o registro.
 
-The correspondence is a bijection between labelled trees and sequences of length \(n-2\) over an alphabet of size \(n\), so the count is \(n^{n-2}\) by counting sequences. The smallest-leaf rule is what makes the correspondence canonical: without a fixed deletion rule the map would not be well defined.
+A correspondência é uma bijeção entre árvores rotuladas e sequências de comprimento \(n-2\) sobre um alfabeto de tamanho \(n\), de modo que a contagem é \(n^{n-2}\) por contagem de sequências. A regra da menor folha é o que torna a correspondência canônica: sem uma regra de remoção fixa, a aplicação não estaria bem definida.
 
-## Using the formula
+## Uso da fórmula
 
-For five vertices, \(5^3 = 125\) labelled trees; for six, \(6^4 = 1296\). The numbers grow fast enough that enumerating by hand is hopeless beyond five vertices, which is the point of a closed formula.
+Para cinco vértices, \(5^3 = 125\) árvores rotuladas; para seis, \(6^4 = 1296\). Os números crescem rápido o suficiente para que a enumeração manual seja inviável além de cinco vértices, o que é justamente o propósito de uma fórmula fechada.
 
-The formula also settles questions about random trees: if a tree is chosen uniformly, the Prüfer sequence is a uniform random string, so the degree of a vertex is one plus the number of times its label appears, a geometric distribution with mean approaching two for large \(n\).
+A fórmula também resolve questões sobre árvores aleatórias: se uma árvore é escolhida uniformemente, a sequência de Prüfer é uma sequência aleatória uniforme, de modo que o grau de um vértice é um mais o número de vezes que seu rótulo aparece, uma distribuição geométrica com média tendendo a dois para \(n\) grande.

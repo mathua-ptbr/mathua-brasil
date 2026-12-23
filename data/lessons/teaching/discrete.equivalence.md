@@ -1,30 +1,30 @@
-# Logical Equivalence, De Morgan and Normal Forms
+# Equivalência Lógica, De Morgan e Formas Normais
 
-**Logical equivalence:** $P\equiv Q$ means $P$ and $Q$ agree in every row of their joint truth table. De Morgan's laws, $\lnot(p\land q)\equiv\lnot p\lor\lnot q$ and $\lnot(p\lor q)\equiv\lnot p\land\lnot q$, push negations onto literals. Implication and biconditional reduce the same way: $p\to q\equiv\lnot p\lor q$ and $p\leftrightarrow q\equiv(p\to q)\land(q\to p)$.
+**Equivalência lógica:** $P\equiv Q$ significa que $P$ e $Q$ concordam em todas as linhas de sua tabela-verdade conjunta. As leis de De Morgan, $\lnot(p\land q)\equiv\lnot p\lor\lnot q$ e $\lnot(p\lor q)\equiv\lnot p\land\lnot q$, empurram as negações para os literais. A implicação e a bicondicional se reduzem da mesma forma: $p\to q\equiv\lnot p\lor q$ e $p\leftrightarrow q\equiv(p\to q)\land(q\to p)$.
 
-## Worked: De Morgan for AND
+## Resolvido: De Morgan para o E
 
-Compare the two sides row by row over $p,q$:
-1. $\lnot(p\land q)$ is false in exactly one row: $p$ true and $q$ true.
-2. $\lnot p\lor\lnot q$ is false exactly when both disjuncts fail, i.e. $p$ true and $q$ true, the same row.
-3. True in the other three rows each, so both columns match everywhere.
+Compare os dois lados linha por linha sobre $p,q$:
+1. $\lnot(p\land q)$ é falsa em exatamente uma linha: $p$ verdadeira e $q$ verdadeira.
+2. $\lnot p\lor\lnot q$ é falsa exatamente quando ambos os disjuntos falham, ou seja, $p$ verdadeira e $q$ verdadeira, a mesma linha.
+3. Verdadeira nas outras três linhas em cada caso, então ambas as colunas coincidem em todos os lugares.
 
-So negating a conjunction flips it to a disjunction of negations, and dually for disjunctions.
+Assim, negar uma conjunção a transforma em uma disjunção de negações, e dualmente para as disjunções.
 
-## Worked: implication in CNF
+## Resolvido: implicação na FNC
 
-Check where each side is false:
-1. $p\to q$ is false in exactly one row: $p$ true, $q$ false.
-2. $\lnot p\lor q$ fails exactly when $\lnot p$ and $q$ both fail: $p$ true, $q$ false, the same row.
-3. $\lnot p\lor q$ is a disjunction of literals, hence already a CNF clause.
+Verifique onde cada lado é falso:
+1. $p\to q$ é falsa em exatamente uma linha: $p$ verdadeira, $q$ falsa.
+2. $\lnot p\lor q$ falha exatamente quando $\lnot p$ e $q$ falham ambos: $p$ verdadeira, $q$ falsa, a mesma linha.
+3. $\lnot p\lor q$ é uma disjunção de literais, portanto já é uma cláusula da FNC.
 
-So $p\to q\equiv\lnot p\lor q$ is the CNF of the implication.
+Logo, $p\to q\equiv\lnot p\lor q$ é a FNC da implicação.
 
-## Worked: biconditional as DNF
+## Resolvido: bicondicional como FND
 
-Find the rows where the biconditional is true:
-1. $p\leftrightarrow q$ is true in two rows: both true, and both false.
-2. Those rows give minterms $(p\land q)$ and $(\lnot p\land\lnot q)$, so $p\leftrightarrow q\equiv(p\land q)\lor(\lnot p\land\lnot q)$.
-3. Grouping differently, the same table is $(p\to q)\land(q\to p)$: each implication kills one false row.
+Encontre as linhas em que a bicondicional é verdadeira:
+1. $p\leftrightarrow q$ é verdadeira em duas linhas: ambas verdadeiras, e ambas falsas.
+2. Essas linhas dão os mintermos $(p\land q)$ e $(\lnot p\land\lnot q)$, então $p\leftrightarrow q\equiv(p\land q)\lor(\lnot p\land\lnot q)$.
+3. Agrupando de outra forma, a mesma tabela é $(p\to q)\land(q\to p)$: cada implicação elimina uma linha falsa.
 
-So the biconditional is both a conjunction of implications and a disjunction of agreement minterms.
+Assim, a bicondicional é tanto uma conjunção de implicações quanto uma disjunção de mintermos de concordância.

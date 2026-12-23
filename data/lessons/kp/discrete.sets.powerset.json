@@ -1,29 +1,29 @@
 [
   {
-    "label": "The power set",
-    "section": "The power set",
+    "label": "O conjunto das partes",
+    "section": "O conjunto das partes",
     "subgoals": [
-      "List the subsets of a small set",
-      "See the empty set and A as members",
-      "Distinguish membership from inclusion"
+      "Listar os subconjuntos de um conjunto pequeno",
+      "Ver o conjunto vazio e A como elementos",
+      "Distinguir pertinência de inclusão"
     ]
   },
   {
-    "label": "Counting subsets",
-    "section": "Counting subsets",
+    "label": "Contando subconjuntos",
+    "section": "Contagem de subconjuntos",
     "subgoals": [
-      "Count by independent choices",
-      "Count k-subsets with a binomial coefficient",
-      "Sum the sizes to 2^n"
+      "Contar por escolhas independentes",
+      "Contar subconjuntos de k elementos com um coeficiente binomial",
+      "Somar as quantidades para obter 2^n"
     ]
   },
   {
-    "label": "Choosing which side to count",
-    "section": "Choosing which side to count",
+    "label": "Escolhendo qual lado contar",
+    "section": "Escolher qual lado contar",
     "subgoals": [
-      "Count subsets avoiding an element",
-      "Count subsets containing it",
-      "See the equal halves"
+      "Contar subconjuntos que evitam um elemento",
+      "Contar subconjuntos que o contêm",
+      "Ver as metades iguais"
     ]
   }
 ]

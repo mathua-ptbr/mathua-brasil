@@ -1,21 +1,21 @@
-# Compositions of an integer
+# Composições de um número inteiro
 
-## Ordered sums
+## Somas ordenadas
 
-A composition of \(n\) is a way of writing \(n\) as a sum of positive integers where the order matters, so \(1+2\) and \(2+1\) are different compositions of 3.
+Uma composição de \(n\) é uma maneira de escrever \(n\) como uma soma de números inteiros positivos em que a ordem importa, então \(1+2\) e \(2+1\) são composições diferentes de 3.
 
-Fixing the number of parts gives a binomial coefficient: the number of compositions of \(n\) into exactly \(k\) positive parts is
+Fixar o número de partes dá um coeficiente binomial: o número de composições de \(n\) em exatamente \(k\) partes positivas é
 
 \[\binom{n-1}{k-1}.\]
 
-For \(n = 5\) and \(k = 2\) that is \(\binom{4}{1} = 4\), the four splits \(1+4\), \(2+3\), \(3+2\) and \(4+1\).
+Para \(n = 5\) e \(k = 2\), isso é \(\binom{4}{1} = 4\), as quatro divisões \(1+4\), \(2+3\), \(3+2\) e \(4+1\).
 
-## Stars and bars with a twist
+## Estrelas e barras com um detalhe
 
-The formula is the stars-and-bars count with the bars placed between items rather than among them. Writing \(n\) ones in a row leaves \(n-1\) gaps, and choosing \(k-1\) gaps to cut gives the ordered parts directly.
+A fórmula é a contagem de estrelas e barras com as barras colocadas entre os itens, e não no meio deles. Escrever \(n\) uns em uma linha deixa \(n-1\) espaços, e escolher \(k-1\) espaços para cortar dá diretamente as partes ordenadas.
 
-Allowing zero parts is the ordinary stars and bars: non-negative solutions of \(x_1 + \cdots + x_k = n\) number \(\binom{n+k-1}{k-1}\), and insisting that every part be at least one is what removes the extra freedom.
+Permitir partes nulas é o caso comum de estrelas e barras: as soluções não negativas de \(x_1 + \cdots + x_k = n\) são em número de \(\binom{n+k-1}{k-1}\), e exigir que cada parte seja pelo menos um é o que remove a liberdade extra.
 
-## Counting all of them
+## Contando todas elas
 
-Summing over \(k\) gives \(2^{n-1}\) compositions of \(n\) in total, since each of the \(n-1\) gaps is either cut or not. That is the fastest check on the formula: at \(n = 4\) the four values of \(k\) give \(1 + 3 + 3 + 1 = 8 = 2^3\).
+Somando em \(k\), obtém-se \(2^{n-1}\) composições de \(n\) no total, já que cada um dos \(n-1\) espaços é cortado ou não. Essa é a verificação mais rápida da fórmula: em \(n = 4\), os quatro valores de \(k\) dão \(1 + 3 + 3 + 1 = 8 = 2^3\).

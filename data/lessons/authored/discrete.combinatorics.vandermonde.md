@@ -1,21 +1,21 @@
-# Vandermonde's identity
+# Identidade de Vandermonde
 
-## A sum of products
+## Uma soma de produtos
 
-Choosing \(r\) items from two groups of sizes \(a\) and \(b\) can be done by splitting the choice according to how many come from the first group:
+Escolher \(r\) itens de dois grupos de tamanhos \(a\) e \(b\) pode ser feito dividindo a escolha de acordo com quantos vêm do primeiro grupo:
 
 \[\binom{a+b}{r} = \sum_{i=0}^{r} \binom{a}{i}\binom{b}{r-i}.\]
 
-Each term picks \(i\) from the first group and the remaining \(r-i\) from the second, and the terms are disjoint because they differ in \(i\), so they add.
+Cada termo escolhe \(i\) do primeiro grupo e os \(r-i\) restantes do segundo, e os termos são disjuntos porque diferem em \(i\), então eles se somam.
 
-## Evaluating the sum
+## Calculando a soma
 
-The identity turns a convolution of two binomial rows into a single coefficient. For \(a = 3\), \(b = 4\) and \(r = 2\) the sum is \(\binom{7}{2} = 21\), which is faster than adding the four products.
+A identidade transforma uma convolução de duas linhas do triângulo de Pascal em um único coeficiente. Para \(a = 3\), \(b = 4\) e \(r = 2\), a soma é \(\binom{7}{2} = 21\), o que é mais rápido do que somar os quatro produtos.
 
-When an index falls outside its range the corresponding coefficient is zero, which is what makes the sum run only over the pairs that make sense.
+Quando um índice cai fora do seu intervalo, o coeficiente correspondente é zero, o que faz com que a soma percorra apenas os pares que fazem sentido.
 
-## Where it appears
+## Onde ela aparece
 
-The identity says the rows of Pascal's triangle convolve to later rows, and it underlies the convolution of two generating functions: the coefficients of a product are sums of products of the two sequences' coefficients.
+A identidade diz que as linhas do triângulo de Pascal se convolvem em linhas posteriores, e ela está por trás da convolução de duas funções geradoras: os coeficientes de um produto são somas de produtos dos coeficientes das duas sequências.
 
-Recognising a convolution of binomial coefficients is usually faster than expanding it term by term.
+Reconhecer uma convolução de coeficientes binomiais costuma ser mais rápido do que expandi-la termo a termo.

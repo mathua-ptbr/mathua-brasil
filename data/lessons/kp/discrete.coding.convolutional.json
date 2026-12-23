@@ -1,29 +1,29 @@
 [
   {
-    "label": "The shift register",
-    "section": "The shift register",
+    "label": "O registrador de deslocamento",
+    "section": "O registrador de deslocamento",
     "subgoals": [
-      "Shift in one bit",
-      "Combine register taps",
-      "Emit output bits"
+      "Deslocar um bit",
+      "Combinar as derivações do registrador",
+      "Emitir os bits de saída"
     ]
   },
   {
-    "label": "The trellis",
-    "section": "The trellis",
+    "label": "O treliçado",
+    "section": "A treliça",
     "subgoals": [
-      "Label states by register",
-      "Follow transition labels",
-      "Trace a received path"
+      "Rotular os estados pelo registrador",
+      "Seguir os rótulos das transições",
+      "Traçar um caminho recebido"
     ]
   },
   {
-    "label": "Viterbi decoding",
-    "section": "Viterbi decoding",
+    "label": "Decodificação de Viterbi",
+    "section": "Decodificação de Viterbi",
     "subgoals": [
-      "Keep the best path per state",
-      "Advance one time step",
-      "Backtrack the survivor"
+      "Manter o melhor caminho por estado",
+      "Avançar um passo de tempo",
+      "Retroceder pelo sobrevivente"
     ]
   }
 ]

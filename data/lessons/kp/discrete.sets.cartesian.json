@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ordered pairs",
-    "section": "Ordered pairs",
+    "label": "Pares ordenados",
+    "section": "Pares ordenados",
     "subgoals": [
-      "Pair each element",
-      "Respect order",
-      "Compare with a set"
+      "Emparelhar cada elemento",
+      "Respeitar a ordem",
+      "Comparar com um conjunto"
     ]
   },
   {
-    "label": "Size",
-    "section": "Size",
+    "label": "Tamanho",
+    "section": "Tamanho",
     "subgoals": [
-      "Multiply the sizes",
-      "Count independent choices",
-      "Check the empty set"
+      "Multiplicar os tamanhos",
+      "Contar escolhas independentes",
+      "Verificar o conjunto vazio"
     ]
   },
   {
-    "label": "Relations and functions",
-    "section": "Relations and functions",
+    "label": "Relações e funções",
+    "section": "Relações e funções",
     "subgoals": [
-      "Take a subset of pairs",
-      "Enforce one output",
-      "Count the relations"
+      "Tomar um subconjunto de pares",
+      "Impor uma única saída",
+      "Contar as relações"
     ]
   }
 ]

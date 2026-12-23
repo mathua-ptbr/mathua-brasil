@@ -1,29 +1,29 @@
 [
   {
-    "label": "The contrapositive",
-    "section": "The contrapositive",
+    "label": "A contrapositiva",
+    "section": "A contrapositiva",
     "subgoals": [
-      "Form not-q implies not-p",
-      "Cite the equivalence",
-      "Assume the negated conclusion"
+      "Formar não-q implica não-p",
+      "Citar a equivalência",
+      "Supor a negação da conclusão"
     ]
   },
   {
-    "label": "Converse and inverse",
-    "section": "Converse and inverse",
+    "label": "Recíproca e inversa",
+    "section": "Recíproca e inversa",
     "subgoals": [
-      "Tell the three statements apart",
-      "See that converse and inverse are equivalent",
-      "Avoid proving the converse by mistake"
+      "Distinguir as três proposições",
+      "Ver que a recíproca e a inversa são equivalentes",
+      "Evitar provar a recíproca por engano"
     ]
   },
   {
-    "label": "When to prove it instead",
-    "section": "When to prove it instead",
+    "label": "Quando provar a contrapositiva em vez disso",
+    "section": "Quando provar por ela em vez disso",
     "subgoals": [
-      "Prefer it when the hypothesis is negative",
-      "Compute with the negated conclusion",
-      "Reserve contradiction for impossibilities"
+      "Preferi-la quando a hipótese é negativa",
+      "Calcular com a negação da conclusão",
+      "Reservar a contradição para impossibilidades"
     ]
   }
 ]

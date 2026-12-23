@@ -1,29 +1,29 @@
 [
   {
-    "label": "Section 4.2 Trees",
-    "section": "Section 4.2 Trees",
+    "label": "Seção 4.2 Árvores",
+    "section": "Seção 4.2 Árvores",
     "subgoals": [
-      "Delete edges until no cycle remains",
-      "Keep every vertex connected",
-      "Count edges to verify n-1"
+      "Remover arestas até que não reste nenhum ciclo",
+      "Manter todos os vértices conectados",
+      "Contar as arestas para verificar n-1"
     ]
   },
   {
-    "label": "Definition of a Tree.",
-    "section": "Definition of a Tree.",
+    "label": "Definição de árvore.",
+    "section": "Definição de uma árvore.",
     "subgoals": [
-      "Test connectedness across all pairs",
-      "Search for any cycle to fail the test",
-      "Accept connected plus acyclic as a tree"
+      "Testar a conexidade entre todos os pares",
+      "Procurar qualquer ciclo para reprovar no teste",
+      "Aceitar como árvore o que é conexo e acíclico"
     ]
   },
   {
-    "label": "Subsection  Properties of Trees",
-    "section": "Subsection  Properties of Trees",
+    "label": "Subseção  Propriedades das árvores",
+    "section": "Subseção Propriedades das árvores",
     "subgoals": [
-      "Count edges against vertices minus one",
-      "Remove any edge to disconnect the tree",
-      "Add any edge to create exactly one cycle"
+      "Comparar o número de arestas com o número de vértices menos um",
+      "Remover qualquer aresta para desconectar a árvore",
+      "Adicionar qualquer aresta para criar exatamente um ciclo"
     ]
   }
 ]

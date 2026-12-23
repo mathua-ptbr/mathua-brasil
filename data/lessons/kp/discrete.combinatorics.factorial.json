@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Read a factorial as a product",
-      "Compute a small factorial",
-      "Use the empty product 0! = 1"
+      "Ler um fatorial como um produto",
+      "Calcular um fatorial pequeno",
+      "Usar o produto vazio 0! = 1"
     ]
   },
   {
-    "label": "Counting arrangements",
-    "section": "Counting arrangements",
+    "label": "Contagem de arranjos",
+    "section": "Contagem de arranjos",
     "subgoals": [
-      "Arrange n distinct objects in a row",
-      "Multiply the choices step by step",
-      "Predict how adding one object changes the count"
+      "Arranjar n objetos distintos em uma fila",
+      "Multiplicar as escolhas passo a passo",
+      "Prever como acrescentar um objeto altera a contagem"
     ]
   },
   {
-    "label": "Growth",
-    "section": "Growth",
+    "label": "Crescimento",
+    "section": "Crescimento",
     "subgoals": [
-      "Compare a factorial with an exponential",
-      "Explain why formulas divide by factorials",
-      "Cancel a ratio of factorials before multiplying"
+      "Comparar um fatorial com uma exponencial",
+      "Explicar por que as fórmulas dividem por fatoriais",
+      "Cancelar uma razão de fatoriais antes de multiplicar"
     ]
   }
 ]

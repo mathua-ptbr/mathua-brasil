@@ -1,21 +1,21 @@
-# Shannon entropy
+# Entropia de Shannon
 
-Shannon entropy measures the average surprise of a source. It is the expected negative logarithm of the symbol probability and bounds the best possible prefix-code length.
+A entropia de Shannon mede a surpresa média de uma fonte. Ela é o valor esperado do logaritmo negativo da probabilidade do símbolo e limita o melhor comprimento possível de um código de prefixo.
 
-## The definition
+## A definição
 
-For probabilities \(p_i\), entropy is \(H=-\sum p_i\log_2 p_i\) bits. A fair coin has one bit and a certain symbol has none.
+Para probabilidades \(p_i\), a entropia é \(H=-\sum p_i\log_2 p_i\) bits. Uma moeda honesta tem um bit e um símbolo certo tem nenhum.
 
-## Units
+## Unidades
 
-Base-two logarithms measure bits, natural logarithms measure nats, and the two differ by the constant \(\ln 2\).
+Logaritmos na base dois medem bits, logaritmos naturais medem nats, e os dois diferem pela constante \(\ln 2\).
 
-## The coding bound
+## O limite da codificação
 
-Any prefix code has average length at least \(H\), and Huffman coding comes within one bit of it.
+Qualquer código de prefixo tem comprimento médio de pelo menos \(H\), e a codificação de Huffman fica a menos de um bit desse valor.
 
-To check your understanding, weight by probability, choose the logarithm base and compare average length.
+Para verificar seu entendimento, pondere pela probabilidade, escolha a base do logaritmo e compare o comprimento médio.
 
-Entropy is a property of the source, not of a particular code. It sets the floor that every lossless code must respect.
+A entropia é uma propriedade da fonte, não de um código específico. Ela estabelece o piso que todo código sem perdas deve respeitar.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

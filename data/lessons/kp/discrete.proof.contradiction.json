@@ -1,29 +1,29 @@
 [
- {
-  "label": "Worked: sqrt(2) is irrational",
-  "section": "Worked: sqrt(2) is irrational",
-  "subgoals": [
-   "Assume sqrt(2) = p/q in lowest terms",
-   "Force p even, then q even, from 2q^2 = p^2",
-   "Contradict lowest terms to conclude irrational"
-  ]
- },
- {
-  "label": "Worked: infinitely many primes",
-  "section": "Worked: infinitely many primes",
-  "subgoals": [
-   "Assume a complete finite prime list",
-   "Build N = product + 1 with a new prime factor",
-   "Contradict completeness to conclude infinitude"
-  ]
- },
- {
-  "label": "Contradiction versus contrapositive",
-  "section": "Contradiction versus contrapositive",
-  "subgoals": [
-   "State the assumed negation precisely",
-   "Push it until a Q-and-not-Q pair appears",
-   "Discharge the assumption to conclude P"
-  ]
- }
+  {
+    "label": "Resolvido: sqrt(2) é irracional",
+    "section": "Resolvido: sqrt(2) é irracional",
+    "subgoals": [
+      "Suponha sqrt(2) = p/q na forma irredutível",
+      "Force p par, então q par, a partir de 2q^2 = p^2",
+      "Contradiga a forma irredutível para concluir irracional"
+    ]
+  },
+  {
+    "label": "Resolvido: infinitos primos",
+    "section": "Resolvido: infinitos primos",
+    "subgoals": [
+      "Suponha uma lista completa e finita de primos",
+      "Construa N = produto + 1 com um novo fator primo",
+      "Contradiga a completude para concluir a infinitude"
+    ]
+  },
+  {
+    "label": "Contradição versus contrapositiva",
+    "section": "Contradição versus contrapositiva",
+    "subgoals": [
+      "Enuncie a negação suposta com precisão",
+      "Desenvolva-a até aparecer um par Q e não-Q",
+      "Descarte a suposição para concluir P"
+    ]
+  }
 ]

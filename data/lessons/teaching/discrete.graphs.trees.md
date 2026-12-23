@@ -1,167 +1,167 @@
-> Content sourced from [Discrete Mathematics: An Open Introduction, 3rd ed](https://discrete.openmathbooks.org/dmoi3/sec_trees.html) by Oscar Levin, CC BY-SA 4.0
+> Conteúdo obtido de [Discrete Mathematics: An Open Introduction, 3rd ed](https://discrete.openmathbooks.org/dmoi3/sec_trees.html) por Oscar Levin, CC BY-SA 4.0
 
-# Trees
+# Árvores
 
-##  Section 4.2 Trees
+##  Seção 4.2 Árvores
 
-######  Investigate!
+######  Investigue!
 
-Consider the graph drawn below.
+Considere o grafo desenhado abaixo.
 
-  1. Find a subgraph with the smallest number of edges that is still connected and contains all the vertices.
+  1. Encontre um subgrafo com o menor número de arestas que ainda seja conexo e contenha todos os vértices.
 
-  2. Find a subgraph with the largest number of edges that doesn’t contain any cycles.
+  2. Encontre um subgrafo com o maior número de arestas que não contenha nenhum ciclo.
 
-  3. What do you notice about the number of edges in your examples above? Is this a coincidence?
+  3. O que você observa sobre o número de arestas nos seus exemplos acima? Isso é coincidência?
 
-One very useful and common approach to studying graph theory is to restrict your focus to graphs of a particular kind. For example, you could try to really understand just complete graphs or just bipartite graphs, instead of trying to understand all graphs in general. That is what we are going to do now, looking at _trees_. Hopefully by the end of this section we will have a better understanding of this class of graph, and also understand why it is important enough to warrant its own section.
+Uma abordagem muito útil e comum para estudar teoria dos grafos é restringir o foco a grafos de um tipo particular. Por exemplo, você poderia tentar entender de verdade apenas grafos completos ou apenas grafos bipartidos, em vez de tentar entender todos os grafos em geral. É isso que faremos agora, olhando para as _árvores_. Esperamos que, ao final desta seção, tenhamos uma melhor compreensão dessa classe de grafos e também entendamos por que ela é importante o suficiente para merecer uma seção própria.
 
-### Definition of a Tree.
+### Definição de uma árvore.
 
-A tree is a connected graph containing no cycles. 4
+Uma árvore é um grafo conexo que não contém ciclos. 4
 
-Sometimes this is stated as “a tree is an acyclic connected graph;” “acyclic” is just a fancy word for “containing no cycles.”
+Às vezes isso é enunciado como "uma árvore é um grafo acíclico conexo"; "acíclico" é apenas uma palavra rebuscada para "que não contém ciclos".
 
-A forest is a graph containing no cycles. Note that this means that a connected forest is a tree.
+Uma floresta é um grafo que não contém ciclos. Observe que isso significa que uma floresta conexa é uma árvore.
 
-Does the definition above agree with your intuition for what graphs we should call trees? Try thinking of examples of trees and make sure they satisfy the definition. One thing to keep in mind is that while the trees we study in graph theory are related to trees you might see in other subjects, the correspondence is not exact. For instance, in anthropology, you might study family trees, like the one below,
+A definição acima concorda com sua intuição sobre quais grafos deveríamos chamar de árvores? Tente pensar em exemplos de árvores e certifique-se de que eles satisfazem a definição. Uma coisa a ter em mente é que, embora as árvores que estudamos em teoria dos grafos estejam relacionadas às árvores que você pode ver em outras áreas, a correspondência não é exata. Por exemplo, em antropologia, você pode estudar árvores genealógicas, como a de baixo,
 
-So far so good, but while your grandparents are (probably) not blood-relatives, if we go back far enough, it is likely that they did have _some_ common ancestor. If you trace the tree back from you to that common ancestor, then down through your other grandparent, you would have a cycle, and thus the graph would not be a tree.
+Até aqui tudo bem, mas embora seus avós (provavelmente) não sejam parentes consanguíneos, se voltarmos o suficiente no tempo, é provável que eles tenham tido _algum_ ancestral comum. Se você traçar a árvore de você até esse ancestral comum e depois descer pelo seu outro avô, você teria um ciclo e, portanto, o grafo não seria uma árvore.
 
-You might also have seen something called a _decision tree_ (such as the algorithm for deciding whether a series converges or diverges). Sometimes these too contain cycles, as the decision for one node might lead you back to a previous step.
+Você também pode ter visto algo chamado de _árvore de decisão_ (como o algoritmo para decidir se uma série converge ou diverge). Às vezes, essas também contêm ciclos, pois a decisão de um nó pode levar você de volta a um passo anterior.
 
-Both the examples of trees above also have another feature worth mentioning: there is a clear order to the vertices in the tree. In general, there is no reason for a tree to have this added structure, although we can impose such a structure by considering rooted trees, where we simply designate one vertex as the _root_. We will consider such trees in more detail later in this section.
+Ambos os exemplos de árvores acima também têm outra característica que vale mencionar: há uma ordem clara para os vértices da árvore. Em geral, não há razão para que uma árvore tenha essa estrutura adicional, embora possamos impor tal estrutura considerando árvores enraizadas, nas quais simplesmente designamos um vértice como a _raiz_. Consideraremos tais árvores com mais detalhes adiante nesta seção.
 
-###  Subsection Properties of Trees
+###  Subseção Propriedades das árvores
 
-We wish to really understand trees. This means we should discover properties of trees; what makes them special and what is special about them.
+Desejamos realmente entender as árvores. Isso significa que devemos descobrir propriedades das árvores; o que as torna especiais e o que há de especial nelas.
 
-A tree is a connected graph with no cycles. Is there anything else we can say? It would be nice to have other equivalent conditions for a graph to be a tree. That is, we would like to know whether there are any graph theoretic properties that all trees have, and perhaps even that _only_ trees have.
+Uma árvore é um grafo conexo sem ciclos. Há mais alguma coisa que possamos dizer? Seria bom ter outras condições equivalentes para que um grafo seja uma árvore. Ou seja, gostaríamos de saber se existem propriedades da teoria dos grafos que todas as árvores possuem e, talvez, que _somente_ as árvores possuem.
 
-To get a feel for the sorts of things we can say, we will consider three _propositions_ about trees. These will also illustrate important proof techniques that apply to graphs in general, and happen to be a little easier for trees.
+Para ter uma noção dos tipos de coisas que podemos dizer, consideraremos três _proposições_ sobre árvores. Elas também ilustrarão técnicas de demonstração importantes que se aplicam a grafos em geral e que, por acaso, são um pouco mais fáceis para árvores.
 
-Our first proposition gives an alternate definition for a tree. That is, it gives necessary and sufficient conditions for a graph to be a tree.
+Nossa primeira proposição fornece uma definição alternativa para árvore. Ou seja, ela fornece condições necessárias e suficientes para que um grafo seja uma árvore.
 
-####  Proposition 4.2.1.
+####  Proposição 4.2.1.
 
-A graph \(T\) is a tree if and only if between every pair of distinct vertices of \(T\) there is a unique path.
+Um grafo \(T\) é uma árvore se, e somente se, entre cada par de vértices distintos de \(T\) existe um único caminho.
 
-#### Proof.
+#### Demonstração.
 
-This is an “if and only if” statement, so we must prove two implications. We start by proving that if \(T\) is a tree, then between every pair of distinct vertices there is a unique path.
+Esta é uma afirmação "se, e somente se", então devemos provar duas implicações. Começamos provando que, se \(T\) é uma árvore, então entre cada par de vértices distintos existe um único caminho.
 
-Assume \(T\) is a tree, and let \(u\) and \(v\) be distinct vertices (if \(T\) only has one vertex, then the conclusion is satisfied automatically). We must show two things to show that there is a unique path between \(u\) and \(v\text{:}\) that there is a path, and that there is not more than one path. The first of these is automatic, since \(T\) is a tree, it is connected, so there is a path between any pair of vertices.
+Suponha que \(T\) é uma árvore e sejam \(u\) e \(v\) vértices distintos (se \(T\) tem apenas um vértice, então a conclusão é satisfeita automaticamente). Devemos mostrar duas coisas para mostrar que existe um único caminho entre \(u\) e \(v\text{:}\) que existe um caminho e que não existe mais de um caminho. A primeira delas é automática, pois \(T\) é uma árvore, é conexa, então existe um caminho entre qualquer par de vértices.
 
-To show the path is unique, we suppose there are two paths between \(u\) and \(v\text{,}\) and get a contradiction. The two paths might start out the same, but since they are different, there is some first vertex \(u'\) after which the two paths diverge. However, since the two paths both end at \(v\text{,}\) there is some first vertex after \(u'\) that they have in common, call it \(v'\text{.}\) Now consider the two paths from \(u'\) to \(v'\text{.}\) Taken together, these form a cycle, which contradicts our assumption that \(T\) is a tree.
+Para mostrar que o caminho é único, supomos que existem dois caminhos entre \(u\) e \(v\text{,}\) e obtemos uma contradição. Os dois caminhos podem começar iguais, mas, como são diferentes, existe algum primeiro vértice \(u'\) após o qual os dois caminhos divergem. No entanto, como os dois caminhos terminam em \(v\text{,}\) existe algum primeiro vértice após \(u'\) que eles têm em comum, chame-o de \(v'\text{.}\) Agora considere os dois caminhos de \(u'\) a \(v'\text{.}\) Tomados em conjunto, eles formam um ciclo, o que contradiz nossa suposição de que \(T\) é uma árvore.
 
-Now we consider the converse: if between every pair of distinct vertices of \(T\) there is a unique path, then \(T\) is a tree. So assume the hypothesis: between every pair of distinct vertices of \(T\) there is a unique path. To prove that \(T\) is a tree, we must show it is connected and contains no cycles.
+Agora consideramos a recíproca: se entre cada par de vértices distintos de \(T\) existe um único caminho, então \(T\) é uma árvore. Então suponha a hipótese: entre cada par de vértices distintos de \(T\) existe um único caminho. Para provar que \(T\) é uma árvore, devemos mostrar que ela é conexa e não contém ciclos.
 
-The first half of this is easy: \(T\) is connected, because there is a path between every pair of vertices. To show that \(T\) has no cycles, we assume it does, for the sake of contradiction. Let \(u\) and \(v\) be two distinct vertices in a cycle of \(T\text{.}\) Since we can get from \(u\) to \(v\) by going clockwise or counterclockwise around the cycle, there are two paths from \(u\) and \(v\text{,}\) contradicting our assumption.
+A primeira metade disso é fácil: \(T\) é conexa, porque existe um caminho entre cada par de vértices. Para mostrar que \(T\) não tem ciclos, supomos que tem, para obter uma contradição. Sejam \(u\) e \(v\) dois vértices distintos em um ciclo de \(T\text{.}\) Como podemos ir de \(u\) a \(v\) percorrendo o ciclo no sentido horário ou anti-horário, existem dois caminhos de \(u\) a \(v\text{,}\) contradizendo nossa suposição.
 
-We have established both directions so we have completed the proof.
+Estabelecemos ambas as direções, então completamos a demonstração.
 
-Read the proof above very carefully. Notice that both directions had two parts: the existence of paths, and the uniqueness of paths (which related to the fact that there were no cycles). In this case, these two parts were really separate. In fact, if we just considered graphs with no cycles (a forest), then we could still do the parts of the proof that explore the uniqueness of paths between vertices, even if there might not _exist_ paths between vertices.
+Leia a demonstração acima com muito cuidado. Observe que ambas as direções tinham duas partes: a existência de caminhos e a unicidade dos caminhos (que se relacionava ao fato de não haver ciclos). Neste caso, essas duas partes eram realmente separadas. De fato, se considerássemos apenas grafos sem ciclos (uma floresta), ainda poderíamos fazer as partes da demonstração que exploram a unicidade dos caminhos entre vértices, mesmo que possam não _existir_ caminhos entre vértices.
 
-This observation allows us to state the following _corollary_ : 5
+Essa observação nos permite enunciar o seguinte _corolário_ : 5
 
-A corollary is another sort of provable statement, like a proposition or theorem, but one that follows direction from another already established statement, or its proof.
+Um corolário é outro tipo de afirmação demonstrável, como uma proposição ou teorema, mas que decorre diretamente de outra afirmação já estabelecida, ou de sua demonstração.
 
-####  Corollary 4.2.2.
+####  Corolário 4.2.2.
 
-A graph \(F\) is a forest if and only if between any pair of vertices in \(F\) there is at most one path.
+Um grafo \(F\) é uma floresta se, e somente se, entre qualquer par de vértices em \(F\) existe no máximo um caminho.
 
-We do not give a proof of the corollary (it is, after all, supposed to follow directly from the proposition) but for practice, you are asked to give a careful proof in the exercises. When you do so, try to use proof by contrapositive instead of proof by contradiction.
+Não apresentamos uma demonstração do corolário (afinal, espera-se que ele decorra diretamente da proposição), mas, para praticar, pede-se que você apresente uma demonstração cuidadosa nos exercícios. Ao fazê-lo, tente usar a demonstração por contrapositiva em vez da demonstração por contradição.
 
-Our second proposition tells us that all trees have leaves: vertices of degree one.
+Nossa segunda proposição nos diz que todas as árvores têm folhas: vértices de grau um.
 
-####  Proposition 4.2.3.
+####  Proposição 4.2.3.
 
-Any tree with at least two vertices has at least two vertices of degree one.
+Qualquer árvore com pelo menos dois vértices tem pelo menos dois vértices de grau um.
 
-#### Proof.
+#### Demonstração.
 
-We give a proof by contradiction. Let \(T\) be a tree with at least two vertices, and suppose, contrary to stipulation, that there are not two vertices of degree one.
+Damos uma demonstração por contradição. Seja \(T\) uma árvore com pelo menos dois vértices e suponha, ao contrário do estipulado, que não existem dois vértices de grau um.
 
-Let \(P\) be a path in \(T\) of longest possible length. Let \(u\) and \(v\) be the endpoints of the path. Since \(T\) does not have two vertices of degree one, at least one of these must have degree two or higher. Say that it is \(u\text{.}\) We know that \(u\) is adjacent to a vertex in the path \(P\text{,}\) but now it must also be adjacent to another vertex, call it \(u'\text{.}\)
+Seja \(P\) um caminho em \(T\) de maior comprimento possível. Sejam \(u\) e \(v\) as extremidades do caminho. Como \(T\) não tem dois vértices de grau um, pelo menos um deles deve ter grau dois ou maior. Digamos que seja \(u\text{.}\) Sabemos que \(u\) é adjacente a um vértice no caminho \(P\text{,}\) mas agora ele também deve ser adjacente a outro vértice, chame-o de \(u'\text{.}\)
 
-Where is \(u'\text{?}\) It cannot be a vertex of \(P\text{,}\) because if it was, there would be two distinct paths from \(u\) to \(u'\text{:}\) the edge between them, and the first part of \(P\) (up to \(u'\)). But \(u'\) also cannot be outside of \(P\text{,}\) for if it was, there would be a path from \(u'\) to \(v\) that was longer than \(P\text{,}\) which has longest possible length.
+Onde está \(u'\text{?}\) Ele não pode ser um vértice de \(P\text{,}\) porque, se fosse, haveria dois caminhos distintos de \(u\) a \(u'\text{:}\) a aresta entre eles e a primeira parte de \(P\) (até \(u'\)). Mas \(u'\) também não pode estar fora de \(P\text{,}\) pois, se estivesse, haveria um caminho de \(u'\) a \(v\) mais longo que \(P\text{,}\) que tem o maior comprimento possível.
 
-This contradiction proves that there must be at least two vertices of degree one. In fact, we can say a little more: \(u\) and \(v\) must _both_ have degree one.
+Essa contradição prova que deve haver pelo menos dois vértices de grau um. De fato, podemos dizer um pouco mais: \(u\) e \(v\) devem _ambos_ ter grau um.
 
-The proposition is quite useful when proving statements about trees, because we often prove statements about trees by _induction_. To do so, we need to reduce a given tree to a smaller tree (so we can apply the inductive hypothesis). Getting rid of a vertex of degree one is an obvious choice, and now we know there is always one to get rid of.
+A proposição é bastante útil ao provar afirmações sobre árvores, porque frequentemente provamos afirmações sobre árvores por _indução_. Para isso, precisamos reduzir uma árvore dada a uma árvore menor (para podermos aplicar a hipótese de indução). Livrar-nos de um vértice de grau um é uma escolha óbvia, e agora sabemos que sempre há um do qual nos livrar.
 
-To illustrate how induction is used on trees, we will consider the relationship between the number of vertices and number of edges in trees. Is there a tree with exactly 7 vertices and 7 edges? Try to draw one. Could a tree with 7 vertices have only 5 edges? There is a good reason that these seem impossible to draw.
+Para ilustrar como a indução é usada em árvores, consideraremos a relação entre o número de vértices e o número de arestas em árvores. Existe uma árvore com exatamente 7 vértices e 7 arestas? Tente desenhar uma. Uma árvore com 7 vértices poderia ter apenas 5 arestas? Há uma boa razão para que essas pareçam impossíveis de desenhar.
 
-####  Proposition 4.2.4.
+####  Proposição 4.2.4.
 
-Let \(T\) be a tree with \(v\) vertices and \(e\) edges. Then \(e = v-1\text{.}\)
+Seja \(T\) uma árvore com \(v\) vértices e \(e\) arestas. Então \(e = v-1\text{.}\)
 
-#### Proof.
+#### Demonstração.
 
-We will give a proof by induction on the number of vertices in the tree. That is, we will prove that every tree with \(v\) vertices has exactly \(v-1\) edges, and then use induction to show this is true for all \(v \ge 1\text{.}\)
+Daremos uma demonstração por indução sobre o número de vértices da árvore. Ou seja, provaremos que toda árvore com \(v\) vértices tem exatamente \(v-1\) arestas e, em seguida, usaremos indução para mostrar que isso é verdade para todo \(v \ge 1\text{.}\)
 
-For the base case, consider all trees with \(v = 1\) vertices. There is only one such tree: the graph with a single isolated vertex. This graph has \(e = 0\) edges, so we see that \(e = v-1\) as needed.
+Para o caso base, considere todas as árvores com \(v = 1\) vértices. Existe apenas uma tal árvore: o grafo com um único vértice isolado. Esse grafo tem \(e = 0\) arestas, então vemos que \(e = v-1\) conforme necessário.
 
-Now for the inductive case, fix \(k \ge 1\) and assume that all trees with \(v=k\) vertices have exactly \(e=k-1\) edges. Now consider an arbitrary tree \(T\) with \(v = k+1\) vertices. By Proposition 4.2.3, \(T\) has a vertex \(v_0\) of degree one. Let \(T'\) be the tree resulting from removing \(v_0\) from \(T\) (together with its incident edge). Since we removed a leaf, \(T'\) is still a tree (the unique paths between pairs of vertices in \(T'\) are the same as the unique paths between them in \(T\)).
+Agora, para o caso indutivo, fixe \(k \ge 1\) e suponha que todas as árvores com \(v=k\) vértices têm exatamente \(e=k-1\) arestas. Agora considere uma árvore arbitrária \(T\) com \(v = k+1\) vértices. Pela Proposição 4.2.3, \(T\) tem um vértice \(v_0\) de grau um. Seja \(T'\) a árvore resultante de remover \(v_0\) de \(T\) (junto com sua aresta incidente). Como removemos uma folha, \(T'\) ainda é uma árvore (os caminhos únicos entre pares de vértices em \(T'\) são os mesmos caminhos únicos entre eles em \(T\)).
 
-Now \(T'\) has \(k\) vertices, so by the inductive hypothesis, has \(k-1\) edges. What can we say about \(T\text{?}\) Well, it has one more edge than \(T'\text{,}\) so it has \(k\) edges. But this is exactly what we wanted: \(v=k+1\text{,}\) \(e=k\) so indeed \(e = v-1\text{.}\) This completes the inductive case, and the proof.
+Agora \(T'\) tem \(k\) vértices, então, pela hipótese de indução, tem \(k-1\) arestas. O que podemos dizer sobre \(T\text{?}\) Bem, ela tem uma aresta a mais que \(T'\text{,}\) então tem \(k\) arestas. Mas isso é exatamente o que queríamos: \(v=k+1\text{,}\) \(e=k\) então, de fato, \(e = v-1\text{.}\) Isso completa o caso indutivo e a demonstração.
 
-There is a very important feature of this induction proof that is worth noting. Induction makes sense for proofs about graphs because we can think of graphs as growing into larger graphs. However, this does NOT work. It would not be correct to start with a tree with \(k\) vertices, and then add a new vertex and edge to get a tree with \(k+1\) vertices, and note that the number of edges also grew by one. Why is this bad? Because how do you know that _every_ tree with \(k+1\) vertices is the result of adding a vertex to your arbitrary starting tree? You don’t!
+Há uma característica muito importante dessa demonstração por indução que vale a pena observar. A indução faz sentido para demonstrações sobre grafos porque podemos pensar nos grafos como crescendo para grafos maiores. No entanto, isso NÃO funciona. Não seria correto começar com uma árvore com \(k\) vértices e, em seguida, adicionar um novo vértice e uma nova aresta para obter uma árvore com \(k+1\) vértices, e observar que o número de arestas também cresceu em um. Por que isso é ruim? Porque como você sabe que _toda_ árvore com \(k+1\) vértices é o resultado de adicionar um vértice à sua árvore inicial arbitrária? Você não sabe!
 
-The point is that whenever you give an induction proof that a statement about graphs that holds for all graphs with \(v\) vertices, you must start with an arbitrary graph with \(v+1\) vertices, then _reduce_ that graph to a graph with \(v\) vertices, to which you can apply your inductive hypothesis.
+O ponto é que, sempre que você apresentar uma demonstração por indução de uma afirmação sobre grafos que vale para todos os grafos com \(v\) vértices, você deve começar com um grafo arbitrário com \(v+1\) vértices e, em seguida, _reduzir_ esse grafo a um grafo com \(v\) vértices, ao qual você pode aplicar sua hipótese de indução.
 
-###  Subsection Rooted Trees
+###  Subseção Árvores enraizadas
 
-So far, we have thought of trees only as a particular kind of graph. However, it is often useful to add additional structure to trees to help solve problems. Data is often structured like a tree. This book, for example, has a tree structure: draw a vertex for the book itself. Then draw vertices for each chapter, connected to the book vertex. Under each chapter, draw a vertex for each section, connecting it to the chapter it belongs to. The graph will not have any cycles; it will be a tree. But a tree with clear hierarchy which is not present if we don’t identify the book vertex as the “top”.
+Até agora, pensamos nas árvores apenas como um tipo particular de grafo. No entanto, muitas vezes é útil adicionar estrutura adicional às árvores para ajudar a resolver problemas. Os dados frequentemente são estruturados como uma árvore. Este livro, por exemplo, tem uma estrutura de árvore: desenhe um vértice para o próprio livro. Em seguida, desenhe vértices para cada capítulo, conectados ao vértice do livro. Sob cada capítulo, desenhe um vértice para cada seção, conectando-o ao capítulo ao qual pertence. O grafo não terá nenhum ciclo; será uma árvore. Mas uma árvore com hierarquia clara, que não está presente se não identificarmos o vértice do livro como o "topo".
 
-As soon as one vertex of a tree is designated as the root, then every other vertex on the tree can be characterized by its position relative to the root. This works because there is a unique path between any two vertices in a tree. So from any vertex, we can travel back to the root in exactly one way. This also allows us to describe how distinct vertices in a rooted tree are related.
+Assim que um vértice de uma árvore é designado como a raiz, todo outro vértice da árvore pode ser caracterizado por sua posição em relação à raiz. Isso funciona porque existe um único caminho entre quaisquer dois vértices em uma árvore. Então, a partir de qualquer vértice, podemos voltar à raiz de exatamente uma maneira. Isso também nos permite descrever como vértices distintos em uma árvore enraizada se relacionam.
 
-If two vertices are adjacent, then we say one of them is the parent of the other, which is called the child of the parent. Of the two, the parent is the vertex that is closer to the root. Thus the root of a tree is a parent, but is not the child of any vertex (and is unique in this respect: all non-root vertices have _exactly one_ parent).
+Se dois vértices são adjacentes, então dizemos que um deles é o pai do outro, que é chamado de filho do pai. Dos dois, o pai é o vértice que está mais próximo da raiz. Assim, a raiz de uma árvore é um pai, mas não é filho de nenhum vértice (e é única nesse aspecto: todos os vértices que não são a raiz têm _exatamente um_ pai).
 
-Not surprisingly, the child of a child of a vertex is called the grandchild of the vertex (and it is the grandparent). More in general, we say that a vertex \(v\) is a descendent of a vertex \(u\) provided \(u\) is a vertex on the path from \(v\) to the root. Then we would call \(u\) an ancestor of \(v\text{.}\)
+Não surpreendentemente, o filho de um filho de um vértice é chamado de neto do vértice (e ele é o avô). De modo mais geral, dizemos que um vértice \(v\) é um descendente de um vértice \(u\) desde que \(u\) seja um vértice no caminho de \(v\) até a raiz. Então chamaríamos \(u\) de ancestral de \(v\text{.}\)
 
-For most trees (in fact, all except paths with one end the root), there will be pairs of vertices neither of which is a descendant of the other. We might call these cousins or siblings. In fact, vertices \(u\) and \(v\) are called siblings provided they have the same parent. Note that siblings are never adjacent (do you see why?).
+Para a maioria das árvores (de fato, todas exceto os caminhos com uma extremidade sendo a raiz), haverá pares de vértices em que nenhum dos dois é descendente do outro. Poderíamos chamá-los de primos ou irmãos. De fato, os vértices \(u\) e \(v\) são chamados de irmãos desde que tenham o mesmo pai. Observe que irmãos nunca são adjacentes (você vê por quê?).
 
-####  Example 4.2.5.
+####  Exemplo 4.2.5.
 
-Consider the tree below.
+Considere a árvore abaixo.
 
-If we designate vertex \(f\) as the root, then \(e\text{,}\) \(h\text{,}\) and \(i\) are the children of \(f\text{,}\) and are siblings of each other. Among the other things we cay say are that \(a\) is a child of \(c\text{,}\) and a descendant of \(f\text{.}\) The vertex \(g\) is a descendant of \(f\text{,}\) in fact, is a grandchild of \(f\text{.}\) Vertices \(g\) and \(d\) are siblings, since they have the common parent \(e\text{.}\)
+Se designarmos o vértice \(f\) como a raiz, então \(e\text{,}\) \(h\text{,}\) e \(i\) são os filhos de \(f\text{,}\) e são irmãos entre si. Entre as outras coisas que podemos dizer estão que \(a\) é filho de \(c\text{,}\) e um descendente de \(f\text{.}\) O vértice \(g\) é um descendente de \(f\text{,}\) de fato, é um neto de \(f\text{.}\) Os vértices \(g\) e \(d\) são irmãos, pois têm o pai comum \(e\text{.}\)
 
-Notice how this changes if we pick a different vertex for the root. If \(a\) is the root, then its lone child is \(c\text{,}\) which also has only one child, namely \(e\text{.}\) We would then have \(f\) the child of \(e\) (instead of the other way around), and \(f\) is the descendant of \(a\text{,}\) instead of the ancestor. \(f\) and \(g\) are now siblings.
+Observe como isso muda se escolhermos um vértice diferente para a raiz. Se \(a\) é a raiz, então seu único filho é \(c\text{,}\) que também tem apenas um filho, a saber, \(e\text{.}\) Teríamos então \(f\) como filho de \(e\) (em vez do contrário), e \(f\) é o descendente de \(a\text{,}\) em vez do ancestral. \(f\) e \(g\) agora são irmãos.
 
-All of this flowery language helps us describe how to _navigate_ through a tree. Traversing a tree, visiting each vertex in some order, is a key step in many algorithms. Even if the tree is not rooted, we can always form a rooted tree by picking any vertex as the root. Here is an example of why doing so can be helpful.
+Toda essa linguagem floreada nos ajuda a descrever como _navegar_ por uma árvore. Percorrer uma árvore, visitando cada vértice em alguma ordem, é um passo fundamental em muitos algoritmos. Mesmo que a árvore não seja enraizada, podemos sempre formar uma árvore enraizada escolhendo qualquer vértice como a raiz. Aqui está um exemplo de por que fazer isso pode ser útil.
 
-####  Example 4.2.6.
+####  Exemplo 4.2.6.
 
-Explain why every tree is a bipartite graph.
+Explique por que toda árvore é um grafo bipartido.
 
-The key to how we partitioned the tree in the example was to know which vertex to assign to a set next. We chose to visit all vertices in the same generation before any vertices of the next generation. This is usually called a breadth first search (we say “search” because you often traverse a tree looking for vertices with certain properties).
+A chave de como particionamos a árvore no exemplo foi saber qual vértice atribuir a um conjunto em seguida. Escolhemos visitar todos os vértices da mesma geração antes de qualquer vértice da próxima geração. Isso geralmente é chamado de busca em largura (dizemos "busca" porque você frequentemente percorre uma árvore procurando vértices com certas propriedades).
 
-In contrast, we could also have partitioned the tree in a different order. Start with the root, put it in \(A\text{.}\) Then look for one child of the root to put in \(B\text{.}\) Then find a child of that vertex, into \(A\text{,}\) and then find its child, into \(B\text{,}\) and so on. When you get to a vertex with no children, retreat to its parent and see if the parent has any other children. So we travel as far from the root as fast as possible, then backtrack until we can move forward again. This is called depth first search.
+Em contraste, também poderíamos ter particionado a árvore em uma ordem diferente. Comece pela raiz, coloque-a em \(A\text{.}\) Em seguida, procure um filho da raiz para colocar em \(B\text{.}\) Depois encontre um filho desse vértice, para \(A\text{,}\) e então encontre seu filho, para \(B\text{,}\) e assim por diante. Quando você chegar a um vértice sem filhos, volte ao seu pai e veja se o pai tem outros filhos. Assim, viajamos o mais longe possível da raiz o mais rápido possível e, em seguida, retrocedemos até podermos avançar novamente. Isso é chamado de busca em profundidade.
 
-These algorithmic explanations can serve as a proof that every tree is bipartite, although care needs to be spent to prove that the algorithms are _correct_. Another approach to prove that all trees are bipartite, using induction, is requested in the exercises.
+Essas explicações algorítmicas podem servir como uma demonstração de que toda árvore é bipartida, embora seja preciso ter cuidado para provar que os algoritmos estão _corretos_. Outra abordagem para provar que todas as árvores são bipartidas, usando indução, é solicitada nos exercícios.
 
-###  Subsection Spanning Trees
+###  Subseção Árvores geradoras
 
-One of the advantages of trees is that they give us a few simple ways to travel through the vertices. If a connected graph is not a tree, then we can still use these traversal algorithms if we identify a subgraph that _is_ a tree.
+Uma das vantagens das árvores é que elas nos dão algumas maneiras simples de percorrer os vértices. Se um grafo conexo não é uma árvore, ainda podemos usar esses algoritmos de percurso se identificarmos um subgrafo que _é_ uma árvore.
 
-First we should consider if this even makes sense. Given any connected graph \(G\text{,}\) will there always be a subgraph that is a tree? Well, that is actually too easy: you could just take a single vertex of \(G\text{.}\) If we want to use this subgraph to tell us how to visit all vertices, then we want our subgraph to include all of the vertices. We call such a tree a spanning tree. It turns out that every connected graph has one (and usually many).
+Primeiro devemos considerar se isso faz sentido. Dado qualquer grafo conexo \(G\text{,}\) sempre haverá um subgrafo que é uma árvore? Bem, isso é, na verdade, fácil demais: você poderia simplesmente tomar um único vértice de \(G\text{.}\) Se quisermos usar esse subgrafo para nos dizer como visitar todos os vértices, então queremos que nosso subgrafo inclua todos os vértices. Chamamos tal árvore de árvore geradora. Acontece que todo grafo conexo tem uma (e geralmente muitas).
 
-#### Spanning tree.
+#### Árvore geradora.
 
-Given a connected graph \(G\text{,}\) a spanning tree of \(G\) is a subgraph of \(G\) which is a tree and includes all the vertices of \(G\text{.}\)
+Dado um grafo conexo \(G\text{,}\) uma árvore geradora de \(G\) é um subgrafo de \(G\) que é uma árvore e inclui todos os vértices de \(G\text{.}\)
 
-Every connected graph has a spanning tree.
+Todo grafo conexo tem uma árvore geradora.
 
-How do we know? We can give an algorithm for _finding_ a spanning tree! Start with a connected graph \(G\text{.}\) If there is no cycle, then \(G\) is already a tree and we are done. If there is a cycle, let \(e\) be any edge in that cycle and consider the new graph \(G_1 = G - e\) (i.e., the graph you get by deleting \(e\)). This tree is still connected since \(e\) belonged to a cycle, there were at least two paths between its incident vertices. Now repeat: if \(G_1\) has no cycles, we are done, otherwise define \(G_2\) to be \(G_1 - e_1\text{,}\) where \(e_1\) is an edge in a cycle in \(G_1\text{.}\) Keep going. This process must eventually stop, since there are only a finite number of edges to remove. The result will be a tree, and since we never removed any vertex, a _spanning_ tree.
+Como sabemos disso? Podemos dar um algoritmo para _encontrar_ uma árvore geradora! Comece com um grafo conexo \(G\text{.}\) Se não houver ciclo, então \(G\) já é uma árvore e terminamos. Se houver um ciclo, seja \(e\) qualquer aresta desse ciclo e considere o novo grafo \(G_1 = G - e\) (ou seja, o grafo que você obtém ao excluir \(e\)). Esse grafo ainda é conexo, pois \(e\) pertencia a um ciclo, havia pelo menos dois caminhos entre seus vértices incidentes. Agora repita: se \(G_1\) não tem ciclos, terminamos; caso contrário, defina \(G_2\) como \(G_1 - e_1\text{,}\) onde \(e_1\) é uma aresta em um ciclo de \(G_1\text{.}\) Continue. Esse processo deve eventualmente parar, pois há apenas um número finito de arestas a remover. O resultado será uma árvore e, como nunca removemos nenhum vértice, uma árvore _geradora_.
 
-This is by no means the only algorithm for finding a spanning tree. You could have started with the empty graph and added edges that belong to \(G\) as long as adding them would not create a cycle. You have some choices as to which edges you add first: you could always add an edge adjacent to edges you have already added (after the first one, of course), or add them using some other order. Which spanning tree you end up with depends on these choices.
+Esse não é, de forma alguma, o único algoritmo para encontrar uma árvore geradora. Você poderia ter começado com o grafo vazio e adicionado arestas que pertencem a \(G\) desde que adicioná-las não criasse um ciclo. Você tem algumas escolhas quanto a quais arestas adicionar primeiro: você poderia sempre adicionar uma aresta adjacente às arestas que já adicionou (após a primeira, é claro), ou adicioná-las usando alguma outra ordem. Qual árvore geradora você obtém depende dessas escolhas.
 
-####  Example 4.2.7.
+####  Exemplo 4.2.7.
 
-Find two different spanning trees of the graph,
+Encontre duas árvores geradoras diferentes do grafo,
 
-Although we will not consider this in detail, these algorithms are usually applied to _weighted_ graphs. Here every edge has some weight or cost assigned to it. The goal is to find a spanning tree that has the smallest possible combined weight. Such a tree is called a minimum spanning tree. Finding the minimum spanning tree uses basically the same algorithms as we described above, but when picking an edge to add, you always pick the smallest (or when removing an edge, you always remove the largest). 6
+Embora não consideraremos isso em detalhes, esses algoritmos geralmente são aplicados a grafos _ponderados_. Aqui, cada aresta tem algum peso ou custo atribuído a ela. O objetivo é encontrar uma árvore geradora que tenha o menor peso combinado possível. Tal árvore é chamada de árvore geradora mínima. Encontrar a árvore geradora mínima usa basicamente os mesmos algoritmos que descrevemos acima, mas, ao escolher uma aresta para adicionar, você sempre escolhe a menor (ou, ao remover uma aresta, você sempre remove a maior). 6
 
-If you add the smallest edge adjacent to edges you have already added, you are doing _Prim’s algorithm_. If you add the smallest edge in the entire graph, you are following _Kruskal’s algorithm_.
+Se você adiciona a menor aresta adjacente às arestas que já adicionou, você está fazendo o _algoritmo de Prim_. Se você adiciona a menor aresta de todo o grafo, você está seguindo o _algoritmo de Kruskal_.

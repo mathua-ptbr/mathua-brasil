@@ -1,25 +1,25 @@
-# Finite State Machines
+# Máquinas de Estados Finitos
 
-## States and Transitions
+## Estados e Transições
 
-A finite state machine has a finite set of states, an input alphabet and a transition function that maps a state and an input symbol to a new state. Some states are designated as accepting.
+Uma máquina de estados finitos tem um conjunto finito de estados, um alfabeto de entrada e uma função de transição que associa um estado e um símbolo de entrada a um novo estado. Alguns estados são designados como de aceitação.
 
-The machine reads an input string one symbol at a time, starting in the start state. The string is accepted when the machine finishes in an accepting state.
+A máquina lê uma cadeia de entrada um símbolo por vez, começando no estado inicial. A cadeia é aceita quando a máquina termina em um estado de aceitação.
 
-The entire behaviour is determined by the transition table, so two machines are equivalent when their tables produce the same accept or reject answer for every string.
+Todo o comportamento é determinado pela tabela de transição, portanto duas máquinas são equivalentes quando suas tabelas produzem a mesma resposta de aceitação ou rejeição para toda cadeia.
 
-## Running a Machine
+## Executando uma Máquina
 
-To run a machine, follow the arrow for each input symbol and record the state after every step. A common design counts positions modulo a fixed number, so the state after k steps is the starting state plus k modulo the modulus.
+Para executar uma máquina, siga a seta para cada símbolo de entrada e registre o estado após cada passo. Um projeto comum conta posições módulo um número fixo, de modo que o estado após k passos é o estado inicial mais k módulo o módulo.
 
-The number of states is fixed by the design, not by the length of the input. This is what separates finite automata from machines with unbounded memory.
+O número de estados é fixado pelo projeto, não pelo comprimento da entrada. É isso que separa os autômatos finitos das máquinas com memória ilimitada.
 
-Diagrams and tables are two views of the same transition function.
+Diagramas e tabelas são duas visões da mesma função de transição.
 
-## Counting States and Strings
+## Contando Estados e Cadeias
 
-The product of two machines has one state for each pair of states, so its state count is the product of the two state counts. The number of strings of length n over an alphabet of size a is a to the power n.
+O produto de duas máquinas tem um estado para cada par de estados, portanto sua contagem de estados é o produto das duas contagens de estados. O número de cadeias de comprimento n sobre um alfabeto de tamanho a é a elevado à potência n.
 
-Accepting counts depend on the transition structure. For a modulo counter with a single accepting state, exactly one residue class is accepted in each length.
+As contagens de aceitação dependem da estrutura de transição. Para um contador módulo com um único estado de aceitação, exatamente uma classe de resto é aceita em cada comprimento.
 
-These counts explain why finite automata are useful for pattern matching and protocol checking.
+Essas contagens explicam por que os autômatos finitos são úteis para correspondência de padrões e verificação de protocolos.

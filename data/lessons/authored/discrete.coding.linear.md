@@ -1,17 +1,17 @@
-# Linear codes
+# Códigos lineares
 
-A linear code is a vector subspace of a finite vector space. The Hamming code encodes four message bits into seven transmitted bits and corrects one error.
+Um código linear é um subespaço vetorial de um espaço vetorial finito. O código de Hamming codifica quatro bits de mensagem em sete bits transmitidos e corrige um erro.
 
-## The Hamming code
+## O código de Hamming
 
-The Hamming [7,4] code has four message positions and three parity positions. Each parity bit checks a fixed subset of the message bits. The resulting codewords are the binary vectors whose parity checks vanish.
+O código de Hamming [7,4] tem quatro posições de mensagem e três posições de paridade. Cada bit de paridade verifica um subconjunto fixo dos bits de mensagem. As palavras-código resultantes são os vetores binários cujas verificações de paridade se anulam.
 
-## Distance and error correction
+## Distância e correção de erros
 
-The Hamming distance between two words is the number of positions in which they differ. A code with minimum distance three corrects one error. The nearest codeword to a received word is the unique codeword at distance at most one.
+A distância de Hamming entre duas palavras é o número de posições em que elas diferem. Um código com distância mínima três corrige um erro. A palavra-código mais próxima de uma palavra recebida é a única palavra-código a uma distância de no máximo um.
 
-## Encoding messages
+## Codificação de mensagens
 
-Write the four message bits in the first four positions. Compute each parity bit as the sum modulo two of its assigned message positions. The seven bits together form the codeword.
+Escreva os quatro bits de mensagem nas quatro primeiras posições. Calcule cada bit de paridade como a soma módulo dois das posições de mensagem a ele atribuídas. Os sete bits juntos formam a palavra-código.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

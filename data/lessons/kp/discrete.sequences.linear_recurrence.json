@@ -1,29 +1,29 @@
 [
   {
-    "label": "The characteristic equation",
-    "section": "The characteristic equation",
+    "label": "A equação característica",
+    "section": "A equação característica",
     "subgoals": [
-      "Substitute r^n",
-      "Form the quadratic",
-      "Read the two roots"
+      "Substituir r^n",
+      "Formar a equação do 2º grau",
+      "Ler as duas raízes"
     ]
   },
   {
-    "label": "Initial conditions",
-    "section": "Initial conditions",
+    "label": "Condições iniciais",
+    "section": "Condições iniciais",
     "subgoals": [
-      "Write the two equations",
-      "Solve for the coefficients",
-      "State the closed form"
+      "Escrever as duas equações",
+      "Resolver para os coeficientes",
+      "Enunciar a forma fechada"
     ]
   },
   {
-    "label": "Checking the closed form",
-    "section": "Checking the closed form",
+    "label": "Verificando a forma fechada",
+    "section": "Verificando a forma fechada",
     "subgoals": [
-      "Substitute n = 0 and n = 1",
-      "See equivalent forms as equal",
-      "Reject right roots with wrong coefficients"
+      "Substituir n = 0 e n = 1",
+      "Reconhecer formas equivalentes como iguais",
+      "Rejeitar raízes corretas com coeficientes errados"
     ]
   }
 ]

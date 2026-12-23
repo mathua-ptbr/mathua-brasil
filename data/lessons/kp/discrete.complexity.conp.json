@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Complement the language",
-      "Place it in NP",
-      "Name tautology"
+      "Complementar a linguagem",
+      "Colocá-la em NP",
+      "Nomear tautologia"
     ]
   },
   {
-    "label": "Certificates",
-    "section": "Certificates",
+    "label": "Certificados",
+    "section": "Certificados",
     "subgoals": [
-      "Refute membership",
-      "Exhibit a falsifier",
-      "Connect to SAT"
+      "Refutar a pertinência",
+      "Exibir um falsificador",
+      "Conectar com SAT"
     ]
   },
   {
-    "label": "The open question",
-    "section": "The open question",
+    "label": "A questão em aberto",
+    "section": "A questão em aberto",
     "subgoals": [
-      "State NP versus coNP",
-      "Explain the consequence",
-      "Compare with P"
+      "Enunciar NP versus coNP",
+      "Explicar a consequência",
+      "Comparar com P"
     ]
   }
 ]

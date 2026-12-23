@@ -1,29 +1,29 @@
 [
   {
-    "label": "Valid forms",
-    "section": "Valid forms",
+    "label": "Formas válidas",
+    "section": "Formas válidas",
     "subgoals": [
-      "Name modus ponens and modus tollens",
-      "Say why each is valid",
-      "Recognise disjunctive syllogism"
+      "Nomear modus ponens e modus tollens",
+      "Explicar por que cada uma é válida",
+      "Reconhecer o silogismo disjuntivo"
     ]
   },
   {
-    "label": "The two fallacies",
-    "section": "The two fallacies",
+    "label": "As duas falácias",
+    "section": "As duas falácias",
     "subgoals": [
-      "Distinguish affirming the consequent",
-      "Distinguish denying the antecedent",
-      "Give a counterexample assignment"
+      "Distinguir a afirmação do consequente",
+      "Distinguir a negação do antecedente",
+      "Dar uma atribuição de contraexemplo"
     ]
   },
   {
-    "label": "Reading an argument",
-    "section": "Reading an argument",
+    "label": "Lendo um argumento",
+    "section": "Lendo um argumento",
     "subgoals": [
-      "Write the argument in standard form",
-      "Match it to a known form",
-      "Decide validity from the form alone"
+      "Escrever o argumento na forma padrão",
+      "Relacioná-lo a uma forma conhecida",
+      "Decidir a validade apenas pela forma"
     ]
   }
 ]

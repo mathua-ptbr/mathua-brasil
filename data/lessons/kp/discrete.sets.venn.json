@@ -1,49 +1,49 @@
 [
   {
-    "label": "Section 0.3 Sets",
-    "section": "Section 0.3 Sets",
+    "label": "Seção 0.3 Conjuntos",
+    "section": "Seção 0.3 Conjuntos",
     "subgoals": [
-      "Parse {x | x+3 IN N} by set-builder",
-      "List {-3,-2,...} by enumeration",
-      "Test -3+3 = 0 for membership"
+      "Interpretar {x | x+3 IN N} pela notação de construção de conjuntos",
+      "Listar {-3,-2,...} por enumeração",
+      "Testar -3+3 = 0 para verificar a pertinência"
     ],
     "visual": {
       "type": "discrete.lab",
-      "title": "Membership decides the result",
-      "caption": "The two sets are drawn from their actual members. A point is in the result when the set operation says its membership bit is on.",
+      "title": "A pertinência decide o resultado",
+      "caption": "Os dois conjuntos são desenhados a partir de seus membros reais. Um ponto está no resultado quando a operação de conjuntos indica que seu bit de pertinência está ligado.",
       "params": {
         "mode": "sets",
         "leftMask": 7,
         "rightMask": 28
       },
       "predict": {
-        "question": "A is 1, 2, 3 and B is 3, 4, 5. What is their intersection?",
+        "question": "A é 1, 2, 3 e B é 3, 4, 5. Qual é a interseção deles?",
         "options": [
           "1, 2, 3, 4, 5",
           "3",
           "1, 2, 4, 5"
         ],
         "answer": 1,
-        "explain": "The only element in both sets is 3."
+        "explain": "O único elemento presente nos dois conjuntos é 3."
       }
     }
   },
   {
-    "label": "Subsection  Notation",
-    "section": "Subsection  Notation",
+    "label": "Subseção  Notação",
+    "section": "Subseção Notação",
     "subgoals": [
-      "Write x IN N for membership",
-      "Join conditions with AND and OR",
-      "Read x IN N AND -x IN N as {0}"
+      "Escrever x IN N para indicar pertinência",
+      "Combinar condições com E e OU",
+      "Ler x IN N E -x IN N como {0}"
     ]
   },
   {
-    "label": "Special sets.",
-    "section": "Special sets.",
+    "label": "Conjuntos especiais.",
+    "section": "Conjuntos especiais.",
     "subgoals": [
-      "Name N, Z, Q, R in the hierarchy",
-      "Spot the empty set with no elements",
-      "Place each number in its smallest set"
+      "Nomear N, Z, Q, R na hierarquia",
+      "Identificar o conjunto vazio, sem elementos",
+      "Colocar cada número em seu menor conjunto"
     ]
   }
 ]

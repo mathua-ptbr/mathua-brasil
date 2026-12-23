@@ -1,19 +1,19 @@
 {
   "concept": "discrete.proof.counterexample",
-  "setup": "The claim is that \\(f(n) = n^2 + n + [[c]]\\) is prime for every positive integer \\(n\\).",
+  "setup": "A afirmação é que \\(f(n) = n^2 + n + [[c]]\\) é primo para todo número inteiro positivo \\(n\\).",
   "steps": [
     {
       "fact": "c",
-      "say": "A single \\(n\\) with a composite value refutes the claim, so the task is to find the smallest such \\(n\\) rather than to argue about all of them."
+      "say": "Um único \\(n\\) com valor composto refuta a afirmação, então a tarefa é encontrar o menor \\(n\\) desse tipo, em vez de argumentar sobre todos eles."
     },
     {
       "fact": "last_prime",
-      "say": "Testing in order, \\(f(n)\\) is prime for every \\(n\\) from 0 to [[last_prime]], so no smaller positive \\(n\\) refutes the claim."
+      "say": "Testando em ordem, \\(f(n)\\) é primo para todo \\(n\\) de 0 até [[last_prime]], então nenhum \\(n\\) positivo menor refuta a afirmação."
     },
     {
       "fact": "value",
-      "say": "At \\(n = [[n]]\\) the value is \\([[value]]\\), and [[value]] = [[factor1]] \\cdot [[factor2]], so it is not prime."
+      "say": "Em \\(n = [[n]]\\) o valor é \\([[value]]\\), e [[value]] = [[factor1]] \\cdot [[factor2]], então não é primo."
     }
   ],
-  "answer": "So the smallest counterexample is \\(n = [[n]]\\)."
+  "answer": "Portanto, o menor contraexemplo é \\(n = [[n]]\\)."
 }

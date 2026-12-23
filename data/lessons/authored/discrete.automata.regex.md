@@ -1,17 +1,17 @@
-# Regular expressions and finite automata
+# Expressões regulares e autômatos finitos
 
-Regular expressions and finite automata describe the same languages. A DFA can be converted to a regular expression by eliminating states, and a regular expression can be converted to an NFA.
+Expressões regulares e autômatos finitos descrevem as mesmas linguagens. Um AFD pode ser convertido em uma expressão regular pela eliminação de estados, e uma expressão regular pode ser convertida em um AFN.
 
-## DFAs and regular languages
+## AFDs e linguagens regulares
 
-A deterministic finite automaton has one transition per state and letter. Its accepted language is regular. Counting accepted words of a fixed length is a path-counting problem on the transition graph.
+Um autômato finito determinístico tem uma transição por estado e por letra. A linguagem que ele aceita é regular. Contar palavras aceitas de um comprimento fixo é um problema de contagem de caminhos no grafo de transições.
 
-## Counting words by length
+## Contagem de palavras por comprimento
 
-Start with one path at the start state and propagate counts through the transitions. After the required number of letters, add the counts at accepting states. Summing over lengths gives the number of accepted words up to a bound.
+Comece com um caminho no estado inicial e propague as contagens pelas transições. Após o número exigido de letras, some as contagens nos estados de aceitação. Somar ao longo dos comprimentos dá o número de palavras aceitas até um limite.
 
-## Membership tests
+## Testes de pertinência
 
-Run the DFA from the start state, following one transition per letter. The word is accepted exactly when the final state is accepting. This test is deterministic and takes time proportional to the word length.
+Execute o AFD a partir do estado inicial, seguindo uma transição por letra. A palavra é aceita exatamente quando o estado final é de aceitação. Esse teste é determinístico e leva tempo proporcional ao comprimento da palavra.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

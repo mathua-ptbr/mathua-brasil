@@ -1,29 +1,29 @@
 [
   {
-    "label": "Initialisation",
-    "section": "Initialisation",
+    "label": "Inicialização",
+    "section": "Inicialização",
     "subgoals": [
-      "State the invariant",
-      "Check before the loop",
-      "Choose the bounds"
+      "Enunciar o invariante",
+      "Verificar antes do laço",
+      "Escolher os limites"
     ]
   },
   {
-    "label": "Preservation",
-    "section": "Preservation",
+    "label": "Preservação",
+    "section": "Preservação",
     "subgoals": [
-      "Assume before the body",
-      "Restore after the body",
-      "Close the induction"
+      "Supor antes do corpo",
+      "Restaurar após o corpo",
+      "Concluir a indução"
     ]
   },
   {
-    "label": "Termination",
-    "section": "Termination",
+    "label": "Terminação",
+    "section": "Terminação",
     "subgoals": [
-      "Combine with the exit guard",
-      "Derive the postcondition",
-      "Show the loop ends"
+      "Combinar com a condição de saída",
+      "Deduzir a pós-condição",
+      "Mostrar que o laço termina"
     ]
   }
 ]

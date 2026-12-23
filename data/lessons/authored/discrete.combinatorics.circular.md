@@ -1,21 +1,21 @@
-# Circular arrangements
+# Arranjos circulares
 
-## Why rotations are the same
+## Por que rotações são iguais
 
-Arranging \(n\) people around a round table counts fewer orders than arranging them in a row, because a rotation of the whole table is not a new seating. The row has \(n!\) orders, and each seating at the table is written by exactly \(n\) of them, one for each person who could be counted as first.
+Organizar \(n\) pessoas ao redor de uma mesa redonda conta menos ordens do que organizá-las em uma fila, porque uma rotação da mesa inteira não é uma nova disposição. A fila tem \(n!\) ordens, e cada disposição à mesa é escrita por exatamente \(n\) delas, uma para cada pessoa que poderia ser contada como primeira.
 
-## The (n-1)! rule
+## A regra (n-1)!
 
-Dividing the \(n!\) row orders by the \(n\) rotations gives
+Dividindo as \(n!\) ordens da fila pelas \(n\) rotações, obtemos
 
 \[(n-1)!\]
 
-seatings around the table. Four people sit in \(3! = 6\) distinct ways, not \(4! = 24\).
+disposições ao redor da mesa. Quatro pessoas sentam-se de \(3! = 6\) maneiras distintas, e não de \(4! = 24\).
 
-The same count answers a different question about a loop: the number of distinct necklaces on \(n\) beads, all different, is \((n-1)!\), because a necklace is a circle of beads and turning the necklace is not a change.
+A mesma contagem responde a uma pergunta diferente sobre um ciclo: o número de colares distintos com \(n\) contas, todas diferentes, é \((n-1)!\), porque um colar é um círculo de contas e girar o colar não é uma mudança.
 
-## Reversals and reflections
+## Inversões e reflexões
 
-If a seating and its mirror image are also the same, divide by 2 as well, which is allowed only when \(n \ge 3\), because with two people the mirror of a seating is a rotation of it and dividing by 2 would count the single seating as a half.
+Se uma disposição e sua imagem no espelho também são a mesma, dividimos por 2 também, o que só é permitido quando \(n \ge 3\), porque com duas pessoas o espelho de uma disposição é uma rotação dela e dividir por 2 contaria a única disposição como meia.
 
-Six people can be seated around a table in \(5! = 120\) ways, and in \(120/2 = 60\) ways once reflections are counted as the same seating.
+Seis pessoas podem sentar-se ao redor de uma mesa de \(5! = 120\) maneiras, e de \(120/2 = 60\) maneiras quando as reflexões são contadas como a mesma disposição.

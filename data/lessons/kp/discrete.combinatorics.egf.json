@@ -1,26 +1,26 @@
 [
   {
-    "label": "Labelled Structures",
-    "section": "Labelled Structures",
+    "label": "Estruturas rotuladas",
+    "section": "Estruturas rotuladas",
     "subgoals": [
-      "Explain labelled structures.",
-      "Apply labelled structures to a worked example."
+      "Explicar estruturas rotuladas.",
+      "Aplicar estruturas rotuladas a um exemplo resolvido."
     ]
   },
   {
-    "label": "Standard Series",
-    "section": "Standard Series",
+    "label": "Séries padrão",
+    "section": "Séries padrão",
     "subgoals": [
-      "Explain standard series.",
-      "Apply standard series to a worked example."
+      "Explicar séries padrão.",
+      "Aplicar séries padrão a um exemplo resolvido."
     ]
   },
   {
-    "label": "Products and Selections",
-    "section": "Products and Selections",
+    "label": "Produtos e seleções",
+    "section": "Produtos e seleções",
     "subgoals": [
-      "Explain products and selections.",
-      "Apply products and selections to a worked example."
+      "Explicar produtos e seleções.",
+      "Aplicar produtos e seleções a um exemplo resolvido."
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Lattices
+# Reticulados
 
-A lattice is a partially ordered set in which every pair of elements has a least upper bound and a greatest lower bound. Meet and join are the two binary operations those bounds define.
+Um reticulado é um conjunto parcialmente ordenado no qual todo par de elementos tem um supremo e um ínfimo. Encontro e junção são as duas operações binárias que esses limites definem.
 
-## Meet and join
+## Encontro e junção
 
-The join \(a\vee b\) is the least element above both, and the meet \(a\wedge b\) is the greatest element below both. Both must exist for every pair.
+A junção \(a\vee b\) é o menor elemento acima de ambos, e o encontro \(a\wedge b\) é o maior elemento abaixo de ambos. Ambos devem existir para todo par.
 
-## Algebraic laws
+## Leis algébricas
 
-Meet and join are commutative, associative and idempotent, and they absorb each other. Those identities can replace the order definition.
+Encontro e junção são comutativos, associativos e idempotentes, e absorvem um ao outro. Essas identidades podem substituir a definição por ordem.
 
-## Distributivity
+## Distributividade
 
-A distributive lattice satisfies \(a\wedge(b\vee c)=(a\wedge b)\vee(a\wedge c)\). Boolean algebras are the complemented distributive case.
+Um reticulado distributivo satisfaz \(a\wedge(b\vee c)=(a\wedge b)\vee(a\wedge c)\). As álgebras booleanas são o caso distributivo complementado.
 
-To check your understanding, find the least upper bound, apply absorption and distribute meet over join.
+Para verificar sua compreensão, encontre o supremo, aplique a absorção e distribua o encontro sobre a junção.
 
-A lattice is an order with two canonical binary operations. The algebraic identities and the order definition describe the same structure.
+Um reticulado é uma ordem com duas operações binárias canônicas. As identidades algébricas e a definição por ordem descrevem a mesma estrutura.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# Solving linear recurrences
+# Resolvendo recorrências lineares
 
-A **linear homogeneous recurrence** expresses each term as a fixed linear combination of earlier terms, such as \(a_n = 5a_{n-1} - 6a_{n-2}\). Its solutions are built from the roots of a polynomial, and the initial conditions fix the coefficients.
+Uma **recorrência linear homogênea** expressa cada termo como uma combinação linear fixa de termos anteriores, como \(a_n = 5a_{n-1} - 6a_{n-2}\). Suas soluções são construídas a partir das raízes de um polinômio, e as condições iniciais determinam os coeficientes.
 
-## The characteristic equation
+## A equação característica
 
-Substituting the guess \(a_n = r^n\) gives \(r^n = 5r^{n-1} - 6r^{n-2}\), and dividing by \(r^{n-2}\) leaves the **characteristic equation** \(r^2 - 5r + 6 = 0\). Its roots are 2 and 3, so both \(2^n\) and \(3^n\) solve the recurrence.
+Substituindo o palpite \(a_n = r^n\), obtém-se \(r^n = 5r^{n-1} - 6r^{n-2}\), e dividindo por \(r^{n-2}\) chega-se à **equação característica** \(r^2 - 5r + 6 = 0\). Suas raízes são 2 e 3, então tanto \(2^n\) quanto \(3^n\) satisfazem a recorrência.
 
-Because the recurrence is linear and homogeneous, any combination \(A \cdot 2^n + B \cdot 3^n\) also solves it. That is the general solution when the roots are distinct; a repeated root introduces a factor of \(n\).
+Como a recorrência é linear e homogênea, qualquer combinação \(A \cdot 2^n + B \cdot 3^n\) também a satisfaz. Essa é a solução geral quando as raízes são distintas; uma raiz repetida introduz um fator \(n\).
 
-## Initial conditions
+## Condições iniciais
 
-The coefficients come from the first two terms. With \(a_0 = 2\) and \(a_1 = 5\), the equations are \(A + B = 2\) and \(2A + 3B = 5\). Subtracting twice the first from the second gives \(B = 1\), so \(A = 1\), and \(a_n = 2^n + 3^n\).
+Os coeficientes vêm dos dois primeiros termos. Com \(a_0 = 2\) e \(a_1 = 5\), as equações são \(A + B = 2\) e \(2A + 3B = 5\). Subtraindo o dobro da primeira da segunda, obtém-se \(B = 1\), logo \(A = 1\), e \(a_n = 2^n + 3^n\).
 
-The check is a substitution rather than a rearrangement: \(a_0 = 1 + 1 = 2\), \(a_1 = 2 + 3 = 5\), and \(5a_{n-1} - 6a_{n-2} = 5(2^{n-1} + 3^{n-1}) - 6(2^{n-2} + 3^{n-2})\), which simplifies to \(2^n + 3^n\).
+A verificação é uma substituição, e não um rearranjo: \(a_0 = 1 + 1 = 2\), \(a_1 = 2 + 3 = 5\), e \(5a_{n-1} - 6a_{n-2} = 5(2^{n-1} + 3^{n-1}) - 6(2^{n-2} + 3^{n-2})\), que se simplifica para \(2^n + 3^n\).
 
-## Checking the closed form
+## Verificando a forma fechada
 
-A closed form can be written in more than one way, and equivalent expressions are equally correct: \(3^n + 2^n\) is the same function as \(2^n + 3^n\). What is not equivalent is a wrong combination, such as \(2 \cdot 3^n\), which satisfies the recurrence but not the initial conditions.
+Uma forma fechada pode ser escrita de mais de uma maneira, e expressões equivalentes são igualmente corretas: \(3^n + 2^n\) é a mesma função que \(2^n + 3^n\). O que não é equivalente é uma combinação errada, como \(2 \cdot 3^n\), que satisfaz a recorrência, mas não as condições iniciais.
 
-The general solution always has as many free coefficients as the order of the recurrence, and the initial conditions are what pin them down. A formula with the right roots and the wrong coefficients is the most common error, and substituting \(n = 0\) and \(n = 1\) catches it.
+A solução geral sempre tem tantos coeficientes livres quanto a ordem da recorrência, e são as condições iniciais que os determinam. Uma fórmula com as raízes certas e os coeficientes errados é o erro mais comum, e substituir \(n = 0\) e \(n = 1\) o detecta.

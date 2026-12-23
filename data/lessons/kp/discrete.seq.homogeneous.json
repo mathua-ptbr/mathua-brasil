@@ -1,29 +1,29 @@
 [
   {
-    "label": "The form",
-    "section": "The form",
+    "label": "A forma",
+    "section": "A forma",
     "subgoals": [
-      "Identify the order",
-      "Collect the coefficients",
-      "Read the initial values"
+      "Identificar a ordem",
+      "Coletar os coeficientes",
+      "Ler os valores iniciais"
     ]
   },
   {
-    "label": "The characteristic equation",
-    "section": "The characteristic equation",
+    "label": "A equação característica",
+    "section": "A equação característica",
     "subgoals": [
-      "Substitute r^n",
-      "Collect the polynomial",
-      "Find the roots"
+      "Substituir r^n",
+      "Coletar o polinômio",
+      "Encontrar as raízes"
     ]
   },
   {
-    "label": "Superposition",
-    "section": "Superposition",
+    "label": "Superposição",
+    "section": "Superposição",
     "subgoals": [
-      "Combine two solutions",
-      "Count the basis",
-      "Match initial values"
+      "Combinar duas soluções",
+      "Contar a base",
+      "Ajustar os valores iniciais"
     ]
   }
 ]

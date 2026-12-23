@@ -1,29 +1,29 @@
 [
   {
-    "label": "Derive string",
-    "section": "Derive string",
+    "label": "Derivar cadeia",
+    "section": "Derivar cadeia",
     "subgoals": [
-      "Identify the data for derive string",
-      "Apply the context-free grammars relation",
-      "State the resulting integer for derive string"
+      "Identificar os dados para derivar cadeia",
+      "Aplicar a relação de gramáticas livres de contexto",
+      "Indicar o número inteiro resultante para derivar cadeia"
     ]
   },
   {
-    "label": "Parse-tree count",
-    "section": "Parse-tree count",
+    "label": "Contagem de árvores de derivação",
+    "section": "Contagem de árvores de derivação",
     "subgoals": [
-      "Identify the data for parse-tree count",
-      "Apply the context-free grammars relation",
-      "State the resulting integer for parse-tree count"
+      "Identificar os dados para a contagem de árvores de derivação",
+      "Aplicar a relação de gramáticas livres de contexto",
+      "Indicar o número inteiro resultante para a contagem de árvores de derivação"
     ]
   },
   {
-    "label": "Language membership",
-    "section": "Language membership",
+    "label": "Pertencimento à linguagem",
+    "section": "Pertinência à linguagem",
     "subgoals": [
-      "Identify the data for language membership",
-      "Apply the context-free grammars relation",
-      "State the resulting integer for language membership"
+      "Identificar os dados para o pertencimento à linguagem",
+      "Aplicar a relação de gramáticas livres de contexto",
+      "Indicar o número inteiro resultante para o pertencimento à linguagem"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: 1/(1-x) holds all ones",
-    "section": "Worked: 1/(1-x) holds all ones",
+    "label": "Resolvido: 1/(1-x) contém todos os uns",
+    "section": "Resolvido: $1/(1-x)$ contém todos os uns",
     "subgoals": [
-      "Multiply (1-x) against the geometric series",
-      "Cancel by telescoping to leave 1",
-      "Read off the all-ones coefficients"
+      "Multiplique (1-x) pela série geométrica",
+      "Cancele por telescopia para deixar 1",
+      "Leia os coeficientes todos iguais a um"
     ]
   },
   {
-    "label": "Worked: Fibonacci closed form",
-    "section": "Worked: Fibonacci closed form",
+    "label": "Resolvido: forma fechada de Fibonacci",
+    "section": "Resolvido: forma fechada de Fibonacci",
     "subgoals": [
-      "Subtract xA and x^2A to isolate x",
-      "Solve A(x) = x/(1-x-x^2)",
-      "Expand to recover Fibonacci coefficients"
+      "Subtraia xA e x^2A para isolar x",
+      "Resolva A(x) = x/(1-x-x^2)",
+      "Expanda para recuperar os coeficientes de Fibonacci"
     ]
   },
   {
-    "label": "Ordinary versus exponential",
-    "section": "Ordinary versus exponential",
+    "label": "Ordinária versus exponencial",
+    "section": "Ordinária versus exponencial",
     "subgoals": [
-      "Match convolution to ordinary products",
-      "Match binomial convolution to exponential products",
-      "Pick the series type by labelled or not"
+      "Relacione a convolução aos produtos ordinários",
+      "Relacione a convolução binomial aos produtos exponenciais",
+      "Escolha o tipo de série conforme seja rotulada ou não"
     ]
   }
 ]

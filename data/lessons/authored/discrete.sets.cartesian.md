@@ -1,21 +1,21 @@
-# Cartesian products
+# Produtos cartesianos
 
-The Cartesian product of two sets is the set of ordered pairs with the first coordinate from one set and the second from the other. Its size is the product of the sizes.
+O produto cartesiano de dois conjuntos é o conjunto dos pares ordenados cuja primeira coordenada pertence a um conjunto e a segunda, ao outro. Seu tamanho é o produto dos tamanhos.
 
-## Ordered pairs
+## Pares ordenados
 
-\(A\times B=\{(a,b):a\in A,\ b\in B\}\). Order matters, so \((a,b)\) and \((b,a)\) are different unless the coordinates coincide.
+\(A\times B=\{(a,b):a\in A,\ b\in B\}\). A ordem importa, então \((a,b)\) e \((b,a)\) são diferentes, a menos que as coordenadas coincidam.
 
-## Size
+## Tamanho
 
-For finite sets \(|A\times B|=|A|\cdot|B|\). The counting principle for independent choices is exactly this product rule.
+Para conjuntos finitos, \(|A\times B|=|A|\cdot|B|\). O princípio de contagem para escolhas independentes é exatamente essa regra do produto.
 
-## Relations and functions
+## Relações e funções
 
-A relation from \(A\) to \(B\) is a subset of \(A\times B\). A function is a relation with exactly one pair for each first coordinate.
+Uma relação de \(A\) em \(B\) é um subconjunto de \(A\times B\). Uma função é uma relação com exatamente um par para cada primeira coordenada.
 
-To check your understanding, pair each element, multiply the sizes and take a subset of pairs.
+Para verificar sua compreensão, forme cada par, multiplique os tamanhos e tome um subconjunto de pares.
 
-The product rule of counting is the cardinality of a Cartesian product. Every finite counting argument can be phrased as a product of choices.
+A regra do produto da contagem é a cardinalidade de um produto cartesiano. Todo argumento de contagem finita pode ser expresso como um produto de escolhas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# Structural induction
+# Indução estrutural
 
-Objects defined recursively are proved about recursively. **Structural induction** has one case per rule of the definition: the base case proves the property for the objects the definition builds from nothing, and the step proves it for an object built by a rule, assuming it for the objects that rule used.
+Objetos definidos recursivamente são provados recursivamente. A **indução estrutural** tem um caso por regra da definição: o caso base prova a propriedade para os objetos que a definição constrói a partir do nada, e o passo prova-a para um objeto construído por uma regra, assumindo-a para os objetos que essa regra utilizou.
 
-## Induction over a definition
+## Indução sobre uma definição
 
-Take the definition "a binary tree is a leaf, or a node with a left and a right subtree". A property \(P\) holds for every such tree if it holds for every leaf, and if whenever it holds for two trees it holds for the node built from them.
+Tome a definição "uma árvore binária é uma folha, ou um nó com uma subárvore esquerda e uma direita". Uma propriedade \(P\) vale para toda árvore desse tipo se valer para toda folha, e se, sempre que valer para duas árvores, valer para o nó construído a partir delas.
 
-That is exactly the shape of ordinary induction, with the definition taking the place of "\(n\) follows \(n-1\)". The difference is that a rule may consume several smaller objects, which is why the hypothesis covers all of them rather than only the immediate predecessor.
+Essa é exatamente a forma da indução comum, com a definição ocupando o lugar de "\(n\) segue \(n-1\)". A diferença é que uma regra pode consumir vários objetos menores, e é por isso que a hipótese cobre todos eles, e não apenas o predecessor imediato.
 
-## The two cases
+## Os dois casos
 
-For the tree definition, the base case is a single leaf and the step is a node with two subtrees. Proving that every full binary tree has an odd number of nodes goes: a leaf has one node; a node with subtrees of \(2a+1\) and \(2b+1\) nodes has \(2a+2b+3\), which is odd.
+Para a definição de árvore, o caso base é uma única folha e o passo é um nó com duas subárvores. Provar que toda árvore binária cheia tem um número ímpar de nós segue assim: uma folha tem um nó; um nó com subárvores de \(2a+1\) e \(2b+1\) nós tem \(2a+2b+3\), que é ímpar.
 
-For a grammar such as \(S \to a \mid aS\), the base case is the string \(a\) and the step prepends an \(a\) to a string already known to have the property. Strings built this way have length equal to their number of \(a\)'s, and the two-case proof writes itself.
+Para uma gramática como \(S \to a \mid aS\), o caso base é a cadeia \(a\) e o passo acrescenta um \(a\) à frente de uma cadeia que já se sabe ter a propriedade. Cadeias construídas assim têm comprimento igual ao seu número de \(a\)'s, e a prova de dois casos escreve-se por si.
 
-## Choosing the principle
+## Escolhendo o princípio
 
-Use structural induction when the object is defined by rules rather than by a number, and use strong induction when the object is a natural number but the step needs several earlier values. The two are the same idea, well-founded recursion, applied to different orders.
+Use indução estrutural quando o objeto é definido por regras em vez de por um número, e use indução forte quando o objeto é um número natural, mas o passo precisa de vários valores anteriores. Os dois são a mesma ideia, a recursão bem fundamentada, aplicada a ordens diferentes.
 
-What does not work is ordinary induction on "the number of vertices" when the step removes an arbitrary vertex: the remainder need not be the same kind of object, and the hypothesis does not apply. The cases have to follow the definition.
+O que não funciona é a indução comum sobre "o número de vértices" quando o passo remove um vértice arbitrário: o que resta não precisa ser o mesmo tipo de objeto, e a hipótese não se aplica. Os casos têm de seguir a definição.

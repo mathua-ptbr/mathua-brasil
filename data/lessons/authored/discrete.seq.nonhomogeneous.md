@@ -1,19 +1,19 @@
-# Nonhomogeneous recurrences
+# Recorrências não homogêneas
 
-A nonhomogeneous linear recurrence adds a forcing term to the homogeneous part. Its general solution is one particular solution plus the general homogeneous solution.
+Uma recorrência linear não homogênea adiciona um termo forçante à parte homogênea. Sua solução geral é uma solução particular mais a solução geral homogênea.
 
-## Particular plus homogeneous
+## Particular mais homogênea
 
-If \(a^{(p)}_n\) solves the full recurrence, then every solution is \(a^{(p)}_n+h_n\) with \(h_n\) homogeneous. The initial values fix the homogeneous constants.
+Se \(a^{(p)}_n\) resolve a recorrência completa, então toda solução é \(a^{(p)}_n+h_n\) com \(h_n\) homogênea. Os valores iniciais determinam as constantes da parte homogênea.
 
-## Guessing a particular solution
+## Conjecturando uma solução particular
 
-A polynomial forcing term suggests a polynomial particular solution, and an exponential forcing term suggests the same exponential unless it is already a homogeneous root.
+Um termo forçante polinomial sugere uma solução particular polinomial, e um termo forçante exponencial sugere a mesma exponencial, a menos que ela já seja raiz da equação homogênea.
 
-## Resonance
+## Ressonância
 
-When the forcing matches a homogeneous root, the guess must be multiplied by \(n\). Otherwise the substitution produces a zero left side.
+Quando o termo forçante coincide com uma raiz da homogênea, a conjectura deve ser multiplicada por \(n\). Caso contrário, a substituição produz lado esquerdo nulo.
 
-To check your understanding, find one particular solution, match the forcing shape and check the homogeneous roots.
+Para verificar seu entendimento, encontre uma solução particular, identifique o formato do termo forçante e verifique as raízes da homogênea.
 
-Nonhomogeneous recurrences split into a transient homogeneous part and a persistent forced part. Resonance is the case where the two parts share a rate.
+As recorrências não homogêneas se dividem em uma parte homogênea transitória e uma parte forçada persistente. A ressonância é o caso em que as duas partes compartilham a mesma taxa.

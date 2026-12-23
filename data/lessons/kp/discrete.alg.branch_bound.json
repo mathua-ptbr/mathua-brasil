@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bounding",
-    "section": "Bounding",
+    "label": "Limitante",
+    "section": "Limitante",
     "subgoals": [
-      "Build an optimistic bound",
-      "Relax a constraint",
-      "Compare with the incumbent"
+      "Construir um limitante otimista",
+      "Relaxar uma restrição",
+      "Comparar com o incumbente"
     ]
   },
   {
-    "label": "Pruning by bound",
-    "section": "Pruning by bound",
+    "label": "Poda pelo limitante",
+    "section": "Poda pelo limitante",
     "subgoals": [
-      "Keep the best feasible value",
-      "Discard dominated nodes",
-      "Prove the bound is safe"
+      "Manter o melhor valor viável",
+      "Descartar nós dominados",
+      "Provar que o limitante é seguro"
     ]
   },
   {
-    "label": "Branching order",
-    "section": "Branching order",
+    "label": "Ordem de ramificação",
+    "section": "Ordem de ramificação",
     "subgoals": [
-      "Order children by bound",
-      "Raise the incumbent early",
-      "Count pruned nodes"
+      "Ordenar os filhos pelo limitante",
+      "Elevar o incumbente cedo",
+      "Contar os nós podados"
     ]
   }
 ]

@@ -1,323 +1,323 @@
-> Content sourced from [Discrete Mathematics: An Open Introduction, 3rd ed](https://discrete.openmathbooks.org/dmoi3/sec_intro-statements.html) by Oscar Levin, CC BY-SA 4.0
+> Conteúdo extraído de [Discrete Mathematics: An Open Introduction, 3rd ed](https://discrete.openmathbooks.org/dmoi3/sec_intro-statements.html) de Oscar Levin, CC BY-SA 4.0
 
-# Predicates and Quantifiers
+# Predicados e Quantificadores
 
-##  Section 0.2 Mathematical Statements
+##  Seção 0.2 Sentenças Matemáticas
 
-######  Investigate!
+######  Investigue!
 
-While walking through a fictional forest, you encounter three trolls guarding a bridge. Each is either a _knight_ , who always tells the truth, or a _knave_ , who always lies. The trolls will not let you pass until you correctly identify each as either a knight or a knave. Each troll makes a single statement:
+Enquanto caminha por uma floresta fictícia, você encontra três trolls guardando uma ponte. Cada um é ou um _cavaleiro_, que sempre diz a verdade, ou um _trapaceiro_, que sempre mente. Os trolls não deixarão você passar até que você identifique corretamente cada um como cavaleiro ou trapaceiro. Cada troll faz uma única afirmação:
 
-> Troll 1: If I am a knave, then there are exactly two knights here.
+> Troll 1: Se eu sou um trapaceiro, então há exatamente dois cavaleiros aqui.
 >
-> Troll 2: Troll 1 is lying.
+> Troll 2: O Troll 1 está mentindo.
 >
-> Troll 3: Either we are all knaves or at least one of us is a knight.
+> Troll 3: Ou somos todos trapaceiros ou pelo menos um de nós é um cavaleiro.
 
-Which troll is which?
+Qual troll é qual?
 
-In order to _do_ mathematics, we must be able to _talk_ and _write_ about mathematics. Perhaps your experience with mathematics so far has mostly involved finding answers to problems. As we embark towards more advanced and abstract mathematics, writing will play a more prominent role in the mathematical process.
+Para _fazer_ matemática, precisamos ser capazes de _falar_ e _escrever_ sobre matemática. Talvez sua experiência com matemática até agora tenha envolvido principalmente encontrar respostas para problemas. À medida que avançamos em direção a uma matemática mais avançada e abstrata, a escrita desempenhará um papel mais proeminente no processo matemático.
 
-Communication in mathematics requires more precision than many other subjects, and thus we should take a few pages here to consider the basic building blocks: _mathematical statements_.
+A comunicação em matemática exige mais precisão do que muitas outras disciplinas e, portanto, devemos dedicar algumas páginas aqui para considerar os blocos de construção básicos: as _sentenças matemáticas_.
 
-###  Subsection Atomic and Molecular Statements
+###  Subseção Sentenças Atômicas e Moleculares
 
-A statement is any declarative sentence which is either true or false. A statement is atomic if it cannot be divided into smaller statements, otherwise it is called molecular.
+Uma sentença é qualquer frase declarativa que seja verdadeira ou falsa. Uma sentença é atômica se não puder ser dividida em sentenças menores; caso contrário, é chamada de molecular.
 
-####  Example 0.2.1.
+####  Exemplo 0.2.1.
 
-These are statements (in fact, _atomic_ statements):
+Estas são sentenças (na verdade, sentenças _atômicas_):
 
-  * Telephone numbers in the USA have 10 digits.
+  * Números de telefone nos EUA têm 10 dígitos.
 
-  * The moon is made of cheese.
+  * A lua é feita de queijo.
 
-  * 42 is a perfect square.
+  * 42 é um quadrado perfeito.
 
-  * Every even number greater than 2 can be expressed as the sum of two primes.
+  * Todo número par maior que 2 pode ser expresso como a soma de dois primos.
 
   * \(\displaystyle 3+7 = 12\)
 
-And these are not statements:
+E estas não são sentenças:
 
-  * Would you like some cake?
+  * Você gostaria de um pouco de bolo?
 
-  * The sum of two squares.
+  * A soma de dois quadrados.
 
   * \(1+3+5+7+\cdots+2n+1\text{.}\)
 
-  * Go to your room!
+  * Vá para o seu quarto!
 
   * \(\displaystyle 3+x = 12\)
 
-The reason the sentence “\(3 + x = 12\)” is not a statement is that it contains a variable. Depending on what \(x\) is, the sentence is either true or false, but right now it is neither. One way to make the _sentence_ into a _statement_ is to specify the value of the variable in some way. This could be done by specifying a specific substitution, for example, “\(3+x = 12\) where \(x = 9\text{,}\)” which is a true statement. Or you could _capture_ the free variable by _quantifying_ over it, as in, “for all values of \(x\text{,}\) \(3+x = 12\text{,}\)” which is false. We will discuss quantifiers in more detail at the end of this section.
+A razão pela qual a frase “\(3 + x = 12\)” não é uma sentença é que ela contém uma variável. Dependendo do valor de \(x\), a frase é verdadeira ou falsa, mas no momento não é nem uma coisa nem outra. Uma maneira de transformar a _frase_ em uma _sentença_ é especificar o valor da variável de alguma forma. Isso poderia ser feito especificando uma substituição específica, por exemplo, “\(3+x = 12\) onde \(x = 9\text{,}\)” que é uma sentença verdadeira. Ou você poderia _capturar_ a variável livre _quantificando_ sobre ela, como em, “para todos os valores de \(x\text{,}\) \(3+x = 12\text{,}\)” que é falsa. Discutiremos quantificadores com mais detalhes no final desta seção.
 
-You can build more complicated (molecular) statements out of simpler (atomic or molecular) ones using logical connectives. For example, this is a molecular statement:
+Você pode construir sentenças mais complicadas (moleculares) a partir de sentenças mais simples (atômicas ou moleculares) usando conectivos lógicos. Por exemplo, esta é uma sentença molecular:
 
-> Telephone numbers in the USA have 10 digits and 42 is a perfect square.
+> Números de telefone nos EUA têm 10 dígitos e 42 é um quadrado perfeito.
 
-Note that we can break this down into two smaller statements. The two shorter statements are _connected_ by an “and.” We will consider 5 connectives: “and” (Sam is a man and Chris is a woman), “or” (Sam is a man or Chris is a woman), “if…, then…” (if Sam is a man, then Chris is a woman), “if and only if” (Sam is a man if and only if Chris is a woman), and “not” (Sam is not a man). The first four are called binary connectives (because they connect two statements) while “not” is an example of a unary connective (since it applies to a single statement).
+Observe que podemos decompor isso em duas sentenças menores. As duas sentenças mais curtas estão _conectadas_ por um “e”. Consideraremos 5 conectivos: “e” (Sam é um homem e Chris é uma mulher), “ou” (Sam é um homem ou Chris é uma mulher), “se…, então…” (se Sam é um homem, então Chris é uma mulher), “se e somente se” (Sam é um homem se e somente se Chris é uma mulher), e “não” (Sam não é um homem). Os quatro primeiros são chamados de conectivos binários (porque conectam duas sentenças), enquanto “não” é um exemplo de conectivo unário (já que se aplica a uma única sentença).
 
-These molecular statements are of course still statements, so they must be either true or false. The absolutely key observation here is that which truth value the molecular statement achieves is completely determined by the type of connective and the truth values of the parts. We do not need to know what the parts actually say, only whether those parts are true or false. So to analyze logical connectives, it is enough to consider propositional variables (sometimes called _sentential_ variables), usually capital letters in the middle of the alphabet: \(P, Q, R, S, \ldots\text{.}\) We think of these as standing in for (usually atomic) statements, but there are only two _values_ the variables can achieve: true or false. 1
+Essas sentenças moleculares são, é claro, ainda sentenças, então devem ser verdadeiras ou falsas. A observação absolutamente fundamental aqui é que o valor-verdade que a sentença molecular assume é completamente determinado pelo tipo de conectivo e pelos valores-verdade das partes. Não precisamos saber o que as partes realmente dizem, apenas se essas partes são verdadeiras ou falsas. Então, para analisar conectivos lógicos, é suficiente considerar variáveis proposicionais (às vezes chamadas de variáveis _sentenciais_), geralmente letras maiúsculas no meio do alfabeto: \(P, Q, R, S, \ldots\text{.}\) Pensamos nelas como representando sentenças (geralmente atômicas), mas há apenas dois _valores_ que as variáveis podem assumir: verdadeiro ou falso. 1
 
-In computer programming, we should call such variables Boolean variables.
+Em programação de computadores, deveríamos chamar tais variáveis de variáveis booleanas.
 
-We also have symbols for the logical connectives: \(\wedge\text{,}\) \(\vee\text{,}\) \(\imp\text{,}\) \(\iff\text{,}\) \(\neg\text{.}\)
+Também temos símbolos para os conectivos lógicos: \(\wedge\text{,}\) \(\vee\text{,}\) \(\imp\text{,}\) \(\iff\text{,}\) \(\neg\text{.}\)
 
-#### Logical Connectives.
+#### Conectivos Lógicos.
 
-  * \(P \wedge Q\) is read “\(P\) and \(Q\text{,}\)” and called a conjunction.
+  * \(P \wedge Q\) é lido como “\(P\) e \(Q\text{,}\)” e chamado de conjunção.
 
-  * \(P \vee Q\) is read “\(P\) or \(Q\text{,}\)” and called a disjunction.
+  * \(P \vee Q\) é lido como “\(P\) ou \(Q\text{,}\)” e chamado de disjunção.
 
-  * \(P \imp Q\) is read “if \(P\) then \(Q\text{,}\)” and called an implication or conditional.
+  * \(P \imp Q\) é lido como “se \(P\) então \(Q\text{,}\)” e chamado de implicação ou condicional.
 
-  * \(P \iff Q\) is read “\(P\) if and only if \(Q\text{,}\)” and called a biconditional.
+  * \(P \iff Q\) é lido como “\(P\) se e somente se \(Q\text{,}\)” e chamado de bicondicional.
 
-  * \(\neg P\) is read “not \(P\text{,}\)” and called a negation.
+  * \(\neg P\) é lido como “não \(P\text{,}\)” e chamado de negação.
 
-The truth value of a statement is determined by the truth value(s) of its part(s), depending on the connectives:
+O valor-verdade de uma sentença é determinado pelo(s) valor(es)-verdade de sua(s) parte(s), dependendo dos conectivos:
 
-#### Truth Conditions for Connectives.
+#### Condições de Verdade para Conectivos.
 
-  * \(P \wedge Q\) is true when both \(P\) and \(Q\) are true.
+  * \(P \wedge Q\) é verdadeira quando tanto \(P\) quanto \(Q\) são verdadeiras.
 
-  * \(P \vee Q\) is true when \(P\) or \(Q\) or both are true.
+  * \(P \vee Q\) é verdadeira quando \(P\) ou \(Q\) ou ambas são verdadeiras.
 
-  * \(P \imp Q\) is true when \(P\) is false or \(Q\) is true or both.
+  * \(P \imp Q\) é verdadeira quando \(P\) é falsa ou \(Q\) é verdadeira ou ambas.
 
-  * \(P \iff Q\) is true when \(P\) and \(Q\) are both true, or both false.
+  * \(P \iff Q\) é verdadeira quando \(P\) e \(Q\) são ambas verdadeiras, ou ambas falsas.
 
-  * \(\neg P\) is true when \(P\) is false.
+  * \(\neg P\) é verdadeira quando \(P\) é falsa.
 
-Note that for us, _or_ is the inclusive or (and not the sometimes used _exclusive or_) meaning that \(P \vee Q\) is in fact true when both \(P\) and \(Q\) are true. As for the other connectives, “and” behaves as you would expect, as does negation. The biconditional (if and only if) might seem a little strange, but you should think of this as saying the two parts of the statements are _equivalent_ in that they have the same truth value. This leaves only the conditional \(P \imp Q\) which has a slightly different meaning in mathematics than it does in ordinary usage. However, implications are so common and useful in mathematics, that we must develop fluency with their use, and as such, they deserve their own subsection.
+Observe que, para nós, _ou_ é o ou inclusivo (e não o às vezes usado _ou exclusivo_), significando que \(P \vee Q\) é de fato verdadeira quando tanto \(P\) quanto \(Q\) são verdadeiras. Quanto aos outros conectivos, “e” se comporta como você esperaria, assim como a negação. O bicondicional (se e somente se) pode parecer um pouco estranho, mas você deve pensar nisso como dizendo que as duas partes das sentenças são _equivalentes_ no sentido de que têm o mesmo valor-verdade. Isso deixa apenas o condicional \(P \imp Q\), que tem um significado ligeiramente diferente em matemática do que no uso comum. No entanto, as implicações são tão comuns e úteis em matemática que devemos desenvolver fluência em seu uso e, como tal, elas merecem sua própria subseção.
 
-###  Subsection Implications
+###  Subseção Implicações
 
-#### Implications.
+#### Implicações.
 
-An implication or conditional is a molecular statement of the form
+Uma implicação ou condicional é uma sentença molecular da forma
 
 $$
 P \imp Q
 $$
 
-where \(P\) and \(Q\) are statements. We say that
+onde \(P\) e \(Q\) são sentenças. Dizemos que
 
-  * \(P\) is the hypothesis (or antecedent).
+  * \(P\) é a hipótese (ou antecedente).
 
-  * \(Q\) is the conclusion (or consequent).
+  * \(Q\) é a conclusão (ou consequente).
 
-An implication is _true_ provided \(P\) is false or \(Q\) is true (or both), and _false_ otherwise. In particular, the only way for \(P \imp Q\) to be false is for \(P\) to be true _and_ \(Q\) to be false.
+Uma implicação é _verdadeira_ desde que \(P\) seja falsa ou \(Q\) seja verdadeira (ou ambas), e _falsa_ caso contrário. Em particular, a única maneira de \(P \imp Q\) ser falsa é que \(P\) seja verdadeira _e_ \(Q\) seja falsa.
 
-Easily the most common type of statement in mathematics is the implication. Even statements that do not at first look like they have this form conceal an implication at their heart. Consider the _Pythagorean Theorem_. Many a college freshman would quote this theorem as “\(a^2 + b^2 = c^2\text{.}\)” This is absolutely not correct. For one thing, that is not a statement since it has three variables in it. Perhaps they imply that this should be true for any values of the variables? So \(1^2 + 5^2 = 2^2\text{???}\) How can we fix this? Well, the equation is true as long as \(a\) and \(b\) are the legs of a right triangle and \(c\) is the hypotenuse. In other words:
+Facilmente o tipo mais comum de sentença em matemática é a implicação. Mesmo sentenças que à primeira vista não parecem ter essa forma escondem uma implicação em seu cerne. Considere o _Teorema de Pitágoras_. Muitos calouros universitários citariam esse teorema como “\(a^2 + b^2 = c^2\text{.}\)” Isso não está absolutamente correto. Por um lado, isso não é uma sentença, pois tem três variáveis. Talvez eles impliquem que isso deveria ser verdadeiro para quaisquer valores das variáveis? Então \(1^2 + 5^2 = 2^2\text{???}\) Como podemos corrigir isso? Bem, a equação é verdadeira desde que \(a\) e \(b\) sejam os catetos de um triângulo retângulo e \(c\) seja a hipotenusa. Em outras palavras:
 
-> _If_ \(a\) and \(b\) are the legs of a right triangle with hypotenuse \(c\text{,}\) _then_ \(a^2 + b^2 = c^2\text{.}\)
+> _Se_ \(a\) e \(b\) são os catetos de um triângulo retângulo com hipotenusa \(c\text{,}\) _então_ \(a^2 + b^2 = c^2\text{.}\)
 
-This is a reasonable way to think about implications: our claim is that the conclusion (“then” part) is true, but on the assumption that the hypothesis (“if” part) is true. We make no claim about the conclusion in situations when the hypothesis is false. 2
+Esta é uma maneira razoável de pensar sobre implicações: nossa afirmação é que a conclusão (parte do “então”) é verdadeira, mas sob a suposição de que a hipótese (parte do “se”) é verdadeira. Não fazemos nenhuma afirmação sobre a conclusão em situações em que a hipótese é falsa. 2
 
-However, note that in the case of the Pythagorean Theorem, it is also the case that _if_ \(a^2 + b^2 = c^2\text{,}\) _then_ \(a\) and \(b\) are the legs of a right triangle with hypotenuse \(c\text{.}\) So we could have also expressed this theorem as a biconditional: “\(a\) and \(b\) are the legs of a right triangle with hypotenuse \(c\) _if and only if_ \(a^2 + b^2 = c^2\text{.}\)”
+No entanto, observe que, no caso do Teorema de Pitágoras, também é o caso que _se_ \(a^2 + b^2 = c^2\text{,}\) _então_ \(a\) e \(b\) são os catetos de um triângulo retângulo com hipotenusa \(c\text{.}\) Então poderíamos também ter expressado esse teorema como um bicondicional: “\(a\) e \(b\) são os catetos de um triângulo retângulo com hipotenusa \(c\) _se e somente se_ \(a^2 + b^2 = c^2\text{.}\)”
 
-Still, it is important to remember that an implication is a statement, and therefore is either true or false. The truth value of the implication is determined by the truth values of its two parts. To agree with the usage above, we say that an implication is true either when the hypothesis is false, or when the conclusion is true. This leaves only one way for an implication to be false: when the hypothesis is true and the conclusion is false.
+Ainda assim, é importante lembrar que uma implicação é uma sentença e, portanto, é verdadeira ou falsa. O valor-verdade da implicação é determinado pelos valores-verdade de suas duas partes. Para concordar com o uso acima, dizemos que uma implicação é verdadeira ou quando a hipótese é falsa, ou quando a conclusão é verdadeira. Isso deixa apenas uma maneira de uma implicação ser falsa: quando a hipótese é verdadeira e a conclusão é falsa.
 
-####  Example 0.2.2.
+####  Exemplo 0.2.2.
 
-Consider the statement:
+Considere a sentença:
 
-> If Bob gets a 90 on the final, then Bob will pass the class.
+> Se Bob tirar 90 na prova final, então Bob passará na disciplina.
 
-This is definitely an implication: \(P\) is the statement “Bob gets a 90 on the final,” and \(Q\) is the statement “Bob will pass the class.”
+Esta é definitivamente uma implicação: \(P\) é a sentença “Bob tira 90 na prova final,” e \(Q\) é a sentença “Bob passará na disciplina.”
 
-Suppose I made that statement to Bob. In what circumstances would it be fair to call me a liar? What if Bob really did get a 90 on the final, and he did pass the class? Then I have not lied; my statement is true. However, if Bob did get a 90 on the final and did not pass the class, then I lied, making the statement false. The tricky case is this: what if Bob did not get a 90 on the final? Maybe he passes the class, maybe he doesn’t. Did I lie in either case? I think not. In these last two cases, \(P\) was false, and the statement \(P \imp Q\) was true. In the first case, \(Q\) was true, and so was \(P \imp Q\text{.}\) So \(P \imp Q\) is true when either \(P\) is false or \(Q\) is true.
+Suponha que eu tenha feito essa afirmação a Bob. Em que circunstâncias seria justo me chamar de mentiroso? E se Bob realmente tirou 90 na prova final e passou na disciplina? Então eu não menti; minha sentença é verdadeira. No entanto, se Bob tirou 90 na prova final e não passou na disciplina, então eu menti, tornando a sentença falsa. O caso complicado é este: e se Bob não tirou 90 na prova final? Talvez ele passe na disciplina, talvez não. Eu menti em qualquer um dos casos? Acho que não. Nesses dois últimos casos, \(P\) era falsa, e a sentença \(P \imp Q\) era verdadeira. No primeiro caso, \(Q\) era verdadeira, e \(P \imp Q\) também. Então \(P \imp Q\) é verdadeira quando \(P\) é falsa ou \(Q\) é verdadeira.
 
-Just to be clear, although we sometimes read \(P \imp Q\) as “\(P\) _implies_ \(Q\)”, we are not insisting that there is some causal relationship between the statements \(P\) and \(Q\text{.}\) In particular, if you claim that \(P \imp Q\) is _false_ , you are not saying that \(P\) does not imply \(Q\text{,}\) but rather that \(P\) is true and \(Q\) is false.
+Só para deixar claro, embora às vezes leiamos \(P \imp Q\) como “\(P\) _implica_ \(Q\)”, não estamos insistindo que exista alguma relação causal entre as sentenças \(P\) e \(Q\text{.}\) Em particular, se você afirma que \(P \imp Q\) é _falsa_, você não está dizendo que \(P\) não implica \(Q\text{,}\) mas sim que \(P\) é verdadeira e \(Q\) é falsa.
 
-####  Example 0.2.3.
+####  Exemplo 0.2.3.
 
-Decide which of the following statements are true and which are false. Briefly explain.
+Decida quais das seguintes sentenças são verdadeiras e quais são falsas. Explique brevemente.
 
-  1. If \(1=1\text{,}\) then most horses have 4 legs.
+  1. Se \(1=1\text{,}\) então a maioria dos cavalos tem 4 patas.
 
-  2. If \(0=1\text{,}\) then \(1=1\text{.}\)
+  2. Se \(0=1\text{,}\) então \(1=1\text{.}\)
 
-  3. If 8 is a prime number, then the 7624th digit of \(\pi\) is an 8.
+  3. Se 8 é um número primo, então o 7624º dígito de \(\pi\) é um 8.
 
-  4. If the 7624th digit of \(\pi\) is an 8, then \(2+2 = 4\text{.}\)
+  4. Se o 7624º dígito de \(\pi\) é um 8, então \(2+2 = 4\text{.}\)
 
-It is important to understand the conditions under which an implication is true not only to decide whether a mathematical statement is true, but in order to _prove_ that it is. Proofs might seem scary (especially if you have had a bad high school geometry experience) but all we are really doing is explaining (very carefully) why a statement is true. If you understand the truth conditions for an implication, you already have the outline for a proof.
+É importante entender as condições sob as quais uma implicação é verdadeira não apenas para decidir se uma sentença matemática é verdadeira, mas para _provar_ que ela é. As provas podem parecer assustadoras (especialmente se você teve uma experiência ruim com geometria no ensino médio), mas tudo o que realmente estamos fazendo é explicar (com muito cuidado) por que uma sentença é verdadeira. Se você entende as condições de verdade para uma implicação, você já tem o esboço de uma prova.
 
-#### Direct Proofs of Implications.
+#### Provas Diretas de Implicações.
 
-To prove an implication \(P \imp Q\text{,}\) it is enough to assume \(P\text{,}\) and from it, deduce \(Q\text{.}\)
+Para provar uma implicação \(P \imp Q\text{,}\) é suficiente supor \(P\) e, a partir disso, deduzir \(Q\text{.}\)
 
-Perhaps a better way to say this is that to prove a statement of the form \(P \imp Q\) directly, you must explain why \(Q\) is true, but you _get to_ assume \(P\) is true first. After all, you only care about whether \(Q\) is true in the case that \(P\) is as well.
+Talvez uma maneira melhor de dizer isso seja que, para provar diretamente uma sentença da forma \(P \imp Q\), você deve explicar por que \(Q\) é verdadeira, mas você _pode_ supor que \(P\) é verdadeira primeiro. Afinal, você só se importa se \(Q\) é verdadeira no caso em que \(P\) também é.
 
-There are other techniques to prove statements (implications and others) that we will encounter throughout our studies, and new proof techniques are discovered all the time. Direct proof is the easiest and most elegant style of proof and has the advantage that such a proof often does a great job of explaining _why_ the statement is true.
+Existem outras técnicas para provar sentenças (implicações e outras) que encontraremos ao longo de nossos estudos, e novas técnicas de prova são descobertas o tempo todo. A prova direta é o estilo de prova mais fácil e elegante e tem a vantagem de que tal prova frequentemente faz um ótimo trabalho ao explicar _por que_ a sentença é verdadeira.
 
-####  Example 0.2.4.
+####  Exemplo 0.2.4.
 
-Prove: If two numbers \(a\) and \(b\) are even, then their sum \(a+b\) is even.
+Prove: Se dois números \(a\) e \(b\) são pares, então sua soma \(a+b\) é par.
 
-This sort of argument shows up outside of math as well. If you ever found yourself starting an argument with “hypothetically, let’s assume …,” then you have attempted a direct proof of your desired conclusion.
+Esse tipo de argumento aparece fora da matemática também. Se você alguma vez se pegou começando um argumento com “hipoteticamente, vamos supor que…,” então você tentou uma prova direta da conclusão desejada.
 
-An implication is a way of expressing a relationship between two statements. It is often interesting to ask whether there are other relationships between the statements. Here we introduce some common language to address this question.
+Uma implicação é uma maneira de expressar uma relação entre duas sentenças. Muitas vezes é interessante perguntar se existem outras relações entre as sentenças. Aqui introduzimos alguma linguagem comum para abordar essa questão.
 
-#### Converse and Contrapositive.
+#### Recíproca e Contrapositiva.
 
-  * The converse of an implication \(P \imp Q\) is the implication \(Q \imp P\text{.}\) The converse is NOT logically equivalent to the original implication. That is, whether the converse of an implication is true is independent of the truth of the implication.
+  * A recíproca de uma implicação \(P \imp Q\) é a implicação \(Q \imp P\text{.}\) A recíproca NÃO é logicamente equivalente à implicação original. Ou seja, se a recíproca de uma implicação é verdadeira é independente da verdade da implicação.
 
-  * The contrapositive of an implication \(P \imp Q\) is the statement \(\neg Q \imp \neg P\text{.}\) An implication and its contrapositive are logically equivalent (they are either both true or both false).
+  * A contrapositiva de uma implicação \(P \imp Q\) é a sentença \(\neg Q \imp \neg P\text{.}\) Uma implicação e sua contrapositiva são logicamente equivalentes (ambas são verdadeiras ou ambas são falsas).
 
-Mathematics is overflowing with examples of true implications which have a false converse. If a number greater than 2 is prime, then that number is odd. However, just because a number is odd does not mean it is prime. If a shape is a square, then it is a rectangle. But it is false that if a shape is a rectangle, then it is a square.
+A matemática está transbordando de exemplos de implicações verdadeiras que têm recíproca falsa. Se um número maior que 2 é primo, então esse número é ímpar. No entanto, só porque um número é ímpar não significa que ele seja primo. Se uma forma é um quadrado, então ela é um retângulo. Mas é falso que se uma forma é um retângulo, então ela é um quadrado.
 
-However, sometimes the converse of a true statement is also true. For example, the Pythagorean theorem has a true converse: if \(a^2 + b^2 = c^2\text{,}\) then the triangle with sides \(a\text{,}\) \(b\text{,}\) and \(c\) is a _right_ triangle. Whenever you encounter an implication in mathematics, it is always reasonable to ask whether the converse is true.
+No entanto, às vezes a recíproca de uma sentença verdadeira também é verdadeira. Por exemplo, o teorema de Pitágoras tem uma recíproca verdadeira: se \(a^2 + b^2 = c^2\text{,}\) então o triângulo com lados \(a\text{,}\) \(b\text{,}\) e \(c\) é um triângulo _retângulo_. Sempre que você encontra uma implicação em matemática, é sempre razoável perguntar se a recíproca é verdadeira.
 
-The contrapositive, on the other hand, always has the same truth value as its original implication. This can be very helpful in deciding whether an implication is true: often it is easier to analyze the contrapositive.
+A contrapositiva, por outro lado, sempre tem o mesmo valor-verdade que sua implicação original. Isso pode ser muito útil para decidir se uma implicação é verdadeira: muitas vezes é mais fácil analisar a contrapositiva.
 
-####  Example 0.2.5.
+####  Exemplo 0.2.5.
 
-True or false: If you draw any nine playing cards from a regular deck, then you will have at least three cards all of the same suit. Is the converse true?
+Verdadeiro ou falso: Se você tirar quaisquer nove cartas de baralho de um baralho comum, então você terá pelo menos três cartas todas do mesmo naipe. A recíproca é verdadeira?
 
-Understanding converses and contrapositives can help understand implications and their truth values:
+Entender recíprocas e contrapositivas pode ajudar a entender implicações e seus valores-verdade:
 
-####  Example 0.2.6.
+####  Exemplo 0.2.6.
 
-Suppose I tell Sue that if she gets a 93% on her final, then she will get an A in the class. Assuming that what I said is true, what can you conclude in the following cases:
+Suponha que eu diga a Sue que, se ela tirar 93% na prova final, então ela obterá um A na disciplina. Assumindo que o que eu disse é verdade, o que você pode concluir nos seguintes casos:
 
-  1. Sue gets a 93% on her final.
+  1. Sue tira 93% na prova final.
 
-  2. Sue gets an A in the class.
+  2. Sue obtém um A na disciplina.
 
-  3. Sue does not get a 93% on her final.
+  3. Sue não tira 93% na prova final.
 
-  4. Sue does not get an A in the class.
+  4. Sue não obtém um A na disciplina.
 
-As we said above, an implication is not logically equivalent to its converse, but it is possible that both the implication and its converse are true. In this case, when both \(P \imp Q\) and \(Q \imp P\) are true, we say that \(P\) and \(Q\) are equivalent and write \(P \iff Q\text{.}\) This is the biconditional we mentioned earlier.
+Como dissemos acima, uma implicação não é logicamente equivalente à sua recíproca, mas é possível que tanto a implicação quanto sua recíproca sejam verdadeiras. Nesse caso, quando tanto \(P \imp Q\) quanto \(Q \imp P\) são verdadeiras, dizemos que \(P\) e \(Q\) são equivalentes e escrevemos \(P \iff Q\text{.}\) Este é o bicondicional que mencionamos anteriormente.
 
-#### If and only if.
+#### Se e somente se.
 
-> \(P \iff Q\) is logically equivalent to \((P \imp Q) \wedge (Q \imp P)\text{.}\)
+> \(P \iff Q\) é logicamente equivalente a \((P \imp Q) \wedge (Q \imp P)\text{.}\)
 
-Example: Given an integer \(n\text{,}\) it is true that \(n\) is even if and only if \(n^2\) is even. That is, if \(n\) is even, then \(n^2\) is even, as well as the converse: if \(n^2\) is even, then \(n\) is even.
+Exemplo: Dado um número inteiro \(n\text{,}\) é verdade que \(n\) é par se e somente se \(n^2\) é par. Ou seja, se \(n\) é par, então \(n^2\) é par, bem como a recíproca: se \(n^2\) é par, então \(n\) é par.
 
-You can think of “if and only if” statements as having two parts: an implication and its converse. We might say one is the “if” part, and the other is the “only if” part. We also sometimes say that “if and only if” statements have two directions: a forward direction \((P \imp Q)\) and a backwards direction (\(P \leftarrow Q\text{,}\) which is really just sloppy notation for \(Q \imp P\)).
+Você pode pensar em sentenças “se e somente se” como tendo duas partes: uma implicação e sua recíproca. Podemos dizer que uma é a parte do “se”, e a outra é a parte do “somente se”. Também às vezes dizemos que sentenças “se e somente se” têm duas direções: uma direção para frente \((P \imp Q)\) e uma direção para trás (\(P \leftarrow Q\text{,}\) que na verdade é apenas uma notação descuidada para \(Q \imp P\)).
 
-Let’s think a little about which part is which. Is \(P \imp Q\) the “if” part or the “only if” part? Consider an example.
+Vamos pensar um pouco sobre qual parte é qual. \(P \imp Q\) é a parte do “se” ou a parte do “somente se”? Considere um exemplo.
 
-####  Example 0.2.7.
+####  Exemplo 0.2.7.
 
-Suppose it is true that I sing if and only if I’m in the shower. We know this means both that if I sing, then I’m in the shower, and also the converse, that if I’m in the shower, then I sing. Let \(P\) be the statement, “I sing,” and \(Q\) be, “I’m in the shower.” So \(P \imp Q\) is the statement “if I sing, then I’m in the shower.” Which part of the if and only if statement is this?
+Suponha que seja verdade que eu canto se e somente se estou no chuveiro. Sabemos que isso significa tanto que, se eu canto, então estou no chuveiro, quanto a recíproca, que, se estou no chuveiro, então eu canto. Seja \(P\) a sentença, “Eu canto,” e \(Q\) seja, “Estou no chuveiro.” Então \(P \imp Q\) é a sentença “se eu canto, então estou no chuveiro.” Qual parte da sentença se e somente se é esta?
 
-What we are really asking for is the meaning of “I sing _if_ I’m in the shower” and “I sing _only if_ I’m in the shower.” When is the first one (the “if” part) _false_? When I am in the shower but not singing. That is the same condition on being false as the statement “if I’m in the shower, then I sing.” So the “if” part is \(Q \imp P\text{.}\) On the other hand, to say, “I sing only if I’m in the shower” is equivalent to saying “if I sing, then I’m in the shower,” so the “only if” part is \(P \imp Q\text{.}\)
+O que realmente estamos perguntando é o significado de “Eu canto _se_ estou no chuveiro” e “Eu canto _somente se_ estou no chuveiro.” Quando a primeira (a parte do “se”) é _falsa_? Quando estou no chuveiro mas não canto. Essa é a mesma condição de ser falsa que a sentença “se estou no chuveiro, então eu canto.” Então a parte do “se” é \(Q \imp P\text{.}\) Por outro lado, dizer “Eu canto somente se estou no chuveiro” é equivalente a dizer “se eu canto, então estou no chuveiro,” então a parte do “somente se” é \(P \imp Q\text{.}\)
 
-It is not terribly important to know which part is the “if” or “only if” part, but this does illustrate something very, very important: _there are many ways to state an implication!_
+Não é terrivelmente importante saber qual parte é a do “se” ou a do “somente se”, mas isso ilustra algo muito, muito importante: _há muitas maneiras de enunciar uma implicação!_
 
-####  Example 0.2.8.
+####  Exemplo 0.2.8.
 
-Rephrase the implication, “if I dream, then I am asleep” in as many different ways as possible. Then do the same for the converse.
+Reformule a implicação, “se eu sonho, então estou dormindo” da maior quantidade possível de maneiras diferentes. Depois faça o mesmo para a recíproca.
 
-Hopefully you agree with the above example. We include the “necessary and sufficient” versions because those are common when discussing mathematics. In fact, let’s agree once and for all what they mean.
+Esperamos que você concorde com o exemplo acima. Incluímos as versões “necessário e suficiente” porque essas são comuns ao discutir matemática. De fato, vamos concordar de uma vez por todas o que elas significam.
 
-#### Necessary and Sufficient.
+#### Necessário e Suficiente.
 
-  * “\(P\) is necessary for \(Q\)” means \(Q \imp P\text{.}\)
+  * “\(P\) é necessário para \(Q\)” significa \(Q \imp P\text{.}\)
 
-  * “\(P\) is sufficient for \(Q\)” means \(P \imp Q\text{.}\)
+  * “\(P\) é suficiente para \(Q\)” significa \(P \imp Q\text{.}\)
 
-  * If \(P\) is necessary and sufficient for \(Q\text{,}\) then \(P \iff Q\text{.}\)
+  * Se \(P\) é necessário e suficiente para \(Q\text{,}\) então \(P \iff Q\text{.}\)
 
-To be honest, I have trouble with these if I’m not very careful. I find it helps to keep a standard example for reference.
+Para ser honesto, tenho dificuldade com isso se não for muito cuidadoso. Acho útil manter um exemplo padrão para referência.
 
-####  Example 0.2.9.
+####  Exemplo 0.2.9.
 
-Recall from calculus, if a function is differentiable at a point \(c\text{,}\) then it is continuous at \(c\text{,}\) but that the converse of this statement is not true (for example, \(f(x) = |x|\) at the point 0). Restate this fact using “necessary and sufficient” language.
+Lembre-se do cálculo: se uma função é diferenciável em um ponto \(c\text{,}\) então ela é contínua em \(c\text{,}\) mas a recíproca dessa sentença não é verdadeira (por exemplo, \(f(x) = |x|\) no ponto 0). Reafirme esse fato usando a linguagem de “necessário e suficiente”.
 
-Thinking about the necessity and sufficiency of conditions can also help when writing proofs and justifying conclusions. If you want to establish some mathematical fact, it is helpful to think what other facts would _be enough_ (be sufficient) to prove your fact. If you have an assumption, think about what must also be necessary if that hypothesis is true.
+Pensar sobre a necessidade e a suficiência de condições também pode ajudar ao escrever provas e justificar conclusões. Se você quer estabelecer algum fato matemático, é útil pensar quais outros fatos _seriam suficientes_ (seriam suficientes) para provar seu fato. Se você tem uma suposição, pense sobre o que também deve ser necessário se essa hipótese for verdadeira.
 
-###  Subsection Predicates and Quantifiers
+###  Subseção Predicados e Quantificadores
 
-######  Investigate!
+######  Investigue!
 
-Consider the statements below. Decide whether any are equivalent to each other, or whether any imply any others.
+Considere as sentenças abaixo. Decida se alguma é equivalente a outra, ou se alguma implica alguma outra.
 
-  1. You can fool some people all of the time.
+  1. Você pode enganar algumas pessoas o tempo todo.
 
-  2. You can fool everyone some of the time.
+  2. Você pode enganar todo mundo algumas vezes.
 
-  3. You can always fool some people.
+  3. Você pode sempre enganar algumas pessoas.
 
-  4. Sometimes you can fool everyone.
+  4. Às vezes você pode enganar todo mundo.
 
-It would be nice to use variables in our mathematical sentences. For example, suppose we wanted to claim that if \(n\) is prime, then \(n+7\) is not prime. This looks like an implication. I would like to write something like
+Seria bom usar variáveis em nossas sentenças matemáticas. Por exemplo, suponha que quiséssemos afirmar que, se \(n\) é primo, então \(n+7\) não é primo. Isso se parece com uma implicação. Eu gostaria de escrever algo como
 
 $$
 P(n) \imp \neg P(n+7)
 $$
 
-where \(P(n)\) means “\(n\) is prime.” But this is not quite right. For one thing, because this sentence has a free variable (that is, a variable that we have not specified anything about), it is not a statement. A sentence that contains variables is called a predicate.
+onde \(P(n)\) significa “\(n\) é primo.” Mas isso não está bem certo. Por um lado, porque essa sentença tem uma variável livre (isto é, uma variável sobre a qual não especificamos nada), ela não é uma sentença. Uma sentença que contém variáveis é chamada de predicado.
 
-Now, if we plug in a specific value for \(n\text{,}\) we do get a statement. In fact, it turns out that no matter what value we plug in for \(n\text{,}\) we get a true implication in this case. What we really want to say is that _for all_ values of \(n\text{,}\) if \(n\) is prime, then \(n+7\) is not. We need to _quantify_ the variable.
+Agora, se substituirmos um valor específico para \(n\text{,}\) obtemos uma sentença. De fato, acontece que, não importa qual valor substituamos para \(n\text{,}\) obtemos uma implicação verdadeira neste caso. O que realmente queremos dizer é que _para todos_ os valores de \(n\text{,}\) se \(n\) é primo, então \(n+7\) não é. Precisamos _quantificar_ a variável.
 
-Although there are many types of _quantifiers_ in English (e.g., many, few, most, etc.) in mathematics we, for the most part, stick to two: existential and universal.
+Embora existam muitos tipos de _quantificadores_ em português (por exemplo, muitos, poucos, a maioria, etc.), em matemática, na maior parte, ficamos com dois: existencial e universal.
 
-#### Universal and Existential Quantifiers.
+#### Quantificadores Universal e Existencial.
 
-The existential quantifier is \(\exists\) and is read “there exists” or “there is.” For example,
+O quantificador existencial é \(\exists\) e é lido como “existe” ou “há.” Por exemplo,
 
 $$
 \exists x (x \lt 0)
 $$
 
-asserts that there is a number less than 0.
+afirma que existe um número menor que 0.
 
-The universal quantifier is \(\forall\) and is read “for all” or “every.” For example,
+O quantificador universal é \(\forall\) e é lido como “para todo” ou “todo.” Por exemplo,
 
 $$
 \forall x (x \ge 0)
 $$
 
-asserts that every number is greater than or equal to 0.
+afirma que todo número é maior ou igual a 0.
 
-As with all mathematical statements, we would like to decide whether quantified statements are true or false. Consider the statement
+Como com todas as sentenças matemáticas, gostaríamos de decidir se sentenças quantificadas são verdadeiras ou falsas. Considere a sentença
 
 $$
 \forall x \exists y (y \lt x)\text{.}
 $$
 
-You would read this, “for every \(x\) there is some \(y\) such that \(y\) is less than \(x\text{.}\)” Is this true? The answer depends on what our _domain of discourse_ is: when we say “for all” \(x\text{,}\) do we mean all positive integers or all real numbers or all elements of some other set? Usually this information is implied. In discrete mathematics, we almost always quantify over the _natural numbers_ , 0, 1, 2, …, so let’s take that for our domain of discourse here.
+Você leria isso como, “para todo \(x\) existe algum \(y\) tal que \(y\) é menor que \(x\text{.}\)” Isso é verdade? A resposta depende de qual é o nosso _domínio de discurso_: quando dizemos “para todo” \(x\text{,}\) queremos dizer todos os inteiros positivos ou todos os números reais ou todos os elementos de algum outro conjunto? Geralmente essa informação está implícita. Em matemática discreta, quase sempre quantificamos sobre os _números naturais_, 0, 1, 2, …, então vamos tomar isso como nosso domínio de discurso aqui.
 
-For the statement to be true, we need it to be the case that no matter what natural number we select, there is always some natural number that is strictly smaller. Perhaps we could let \(y\) be \(x-1\text{?}\) But here is the problem: what if \(x = 0\text{?}\) Then \(y = -1\) and that is _not a number!_ (in our domain of discourse). Thus we see that the statement is false because there is a number which is less than or equal to all other numbers. In symbols,
+Para que a sentença seja verdadeira, precisamos que, não importa qual número natural selecionemos, sempre haja algum número natural estritamente menor. Talvez pudéssemos deixar \(y\) ser \(x-1\text{?}\) Mas aqui está o problema: e se \(x = 0\text{?}\) Então \(y = -1\) e isso _não é um número!_ (no nosso domínio de discurso). Assim vemos que a sentença é falsa porque existe um número que é menor ou igual a todos os outros números. Em símbolos,
 
 $$
 \exists x \forall y (y \ge x)\text{.}
 $$
 
-To show that the original statement is false, we proved that the _negation_ was true. Notice how the negation and original statement compare. This is typical.
+Para mostrar que a sentença original é falsa, provamos que a _negação_ era verdadeira. Observe como a negação e a sentença original se comparam. Isso é típico.
 
-#### Quantifiers and Negation.
+#### Quantificadores e Negação.
 
-> \(\neg \forall x P(x)\) is equivalent to \(\exists x \neg P(x)\text{.}\)
+> \(\neg \forall x P(x)\) é equivalente a \(\exists x \neg P(x)\text{.}\)
 >
-> \(\neg \exists x P(x)\) is equivalent to \(\forall x \neg P(x) \text{.}\)
+> \(\neg \exists x P(x)\) é equivalente a \(\forall x \neg P(x) \text{.}\)
 
-Essentially, we can pass the negation symbol over a quantifier, but that causes the quantifier to switch type. This should not be surprising: if not everything has a property, then something doesn’t have that property. And if there is not something with a property, then everything doesn’t have that property.
+Essencialmente, podemos passar o símbolo de negação por cima de um quantificador, mas isso faz com que o quantificador mude de tipo. Isso não deveria ser surpreendente: se nem tudo tem uma propriedade, então algo não tem essa propriedade. E se não existe algo com uma propriedade, então tudo não tem essa propriedade.
 
-#### Implicit Quantifiers.
+#### Quantificadores Implícitos.
 
-It is always a good idea to be precise in mathematics. Sometimes though, we can relax a little bit, as long as we all agree on a convention. An example of such a convention is to assume that sentences containing predicates with free variables are intended as statements, where the variables are universally quantified.
+É sempre uma boa ideia ser preciso em matemática. Às vezes, porém, podemos relaxar um pouco, desde que todos concordemos com uma convenção. Um exemplo de tal convenção é supor que sentenças contendo predicados com variáveis livres são pretendidas como sentenças, onde as variáveis são universalmente quantificadas.
 
-For example, do you believe that if a shape is a square, then it is a rectangle? But how can that be true if it is not a statement? To be a little more precise, we have two predicates: \(S(x)\) standing for “\(x\) is a square” and \(R(x)\) standing for “\(x\) is a rectangle”. The _sentence_ we are looking at is,
+Por exemplo, você acredita que, se uma forma é um quadrado, então ela é um retângulo? Mas como isso pode ser verdade se não é uma sentença? Para ser um pouco mais preciso, temos dois predicados: \(S(x)\) representando “\(x\) é um quadrado” e \(R(x)\) representando “\(x\) é um retângulo”. A _sentença_ que estamos olhando é,
 
 $$
 S(x) \imp R(x)\text{.}
 $$
 
-This is neither true nor false, as it is not a statement. But come on! We all know that we meant to consider the statement,
+Isso não é nem verdadeiro nem falso, pois não é uma sentença. Mas, convenhamos! Todos sabemos que pretendíamos considerar a sentença,
 
 $$
 \forall x (S(x) \imp R(x))\text{,}
 $$
 
-and this is what our convention tells us to consider.
+e é isso que nossa convenção nos diz para considerar.
 
-Similarly, we will often be a bit sloppy about the distinction between a predicate and a statement. For example, we might write, _let \(P(n)\) be the _statement_ , “\(n\) is prime,”_ which is technically incorrect. It is implicit that we mean that we are defining \(P(n)\) to be a predicate, which for each \(n\) becomes the statement, \(n\) is prime.
+Da mesma forma, muitas vezes seremos um pouco descuidados quanto à distinção entre um predicado e uma sentença. Por exemplo, podemos escrever, _seja \(P(n)\) a _sentença_, “\(n\) é primo,”_ o que é tecnicamente incorreto. Está implícito que queremos dizer que estamos definindo \(P(n)\) como um predicado, que para cada \(n\) se torna a sentença, \(n\) é primo.

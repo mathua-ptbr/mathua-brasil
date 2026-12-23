@@ -1,29 +1,29 @@
 [
   {
-    "label": "The method",
-    "section": "The method",
+    "label": "O método",
+    "section": "O método",
     "subgoals": [
-      "Define double counting",
-      "Set two expressions equal",
-      "Say what the equation proves"
+      "Definir contagem dupla",
+      "Igualar duas expressões",
+      "Dizer o que a equação prova"
     ]
   },
   {
-    "label": "A worked count",
-    "section": "A worked count",
+    "label": "Uma contagem resolvida",
+    "section": "Uma contagem resolvida",
     "subgoals": [
-      "Count subsets containing a fixed element",
-      "Count (element, subset) pairs",
-      "Recover the binomial identity"
+      "Contar subconjuntos que contêm um elemento fixo",
+      "Contar pares (elemento, subconjunto)",
+      "Recuperar a identidade binomial"
     ]
   },
   {
-    "label": "When to reach for it",
-    "section": "When to reach for it",
+    "label": "Quando recorrer a ela",
+    "section": "Quando recorrer a ela",
     "subgoals": [
-      "Spot a property question",
-      "Choose the two groupings",
-      "Do the handshake count"
+      "Identificar uma questão de propriedade",
+      "Escolher os dois agrupamentos",
+      "Fazer a contagem de apertos de mão"
     ]
   }
 ]

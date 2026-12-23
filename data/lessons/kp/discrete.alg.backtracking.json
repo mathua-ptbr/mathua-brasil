@@ -1,29 +1,29 @@
 [
   {
-    "label": "The search tree",
-    "section": "The search tree",
+    "label": "A árvore de busca",
+    "section": "A árvore de busca",
     "subgoals": [
-      "Fix one decision per level",
-      "Recognise a partial assignment",
-      "Stop at a leaf"
+      "Fixar uma decisão por nível",
+      "Reconhecer uma atribuição parcial",
+      "Parar em uma folha"
     ]
   },
   {
-    "label": "Pruning",
-    "section": "Pruning",
+    "label": "Poda",
+    "section": "A poda",
     "subgoals": [
-      "Detect a violated constraint",
-      "Skip the subtree",
-      "Order the choices"
+      "Detectar uma restrição violada",
+      "Pular a subárvore",
+      "Ordenar as escolhas"
     ]
   },
   {
-    "label": "N queens",
-    "section": "N queens",
+    "label": "N rainhas",
+    "section": "As N rainhas",
     "subgoals": [
-      "Place row by row",
-      "Check columns and diagonals",
-      "Count pruned boards"
+      "Posicionar linha por linha",
+      "Verificar colunas e diagonais",
+      "Contar tabuleiros podados"
     ]
   }
 ]

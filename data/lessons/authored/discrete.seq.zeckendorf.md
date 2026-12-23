@@ -1,19 +1,19 @@
-# Zeckendorf representation
+# Representação de Zeckendorf
 
-Zeckendorf's theorem writes every positive integer uniquely as a sum of non-consecutive Fibonacci numbers. The greedy choice of the largest Fibonacci number produces the representation.
+O teorema de Zeckendorf escreve todo número inteiro positivo de forma única como uma soma de números de Fibonacci não consecutivos. A escolha gulosa do maior número de Fibonacci produz a representação.
 
-## The theorem
+## O teorema
 
-Use \(F_2=1,F_3=2,\ldots\) and forbid consecutive indices. Every positive integer has exactly one such sum.
+Use \(F_2=1,F_3=2,\ldots\) e proíba índices consecutivos. Todo número inteiro positivo tem exatamente uma soma desse tipo.
 
-## The greedy algorithm
+## O algoritmo guloso
 
-Take the largest Fibonacci number not exceeding the remainder, subtract it, and repeat. The gap left is always smaller than the previous Fibonacci number, so indices cannot be consecutive.
+Tome o maior número de Fibonacci que não excede o resto, subtraia-o e repita. A diferença deixada é sempre menor que o número de Fibonacci anterior, então os índices não podem ser consecutivos.
 
-## Uniqueness
+## Unicidade
 
-Two representations would differ at the largest index used by one and not the other. The remaining sum is then too small to reach that Fibonacci number, which is a contradiction.
+Duas representações difeririam no maior índice usado por uma e não pela outra. A soma restante é, então, pequena demais para alcançar esse número de Fibonacci, o que é uma contradição.
 
-To check your understanding, list the Fibonacci numbers, take the largest term and compare largest terms.
+Para verificar seu entendimento, liste os números de Fibonacci, tome o maior termo e compare os maiores termos.
 
-Zeckendorf representation is a numeral system with Fibonacci place values and a no-consecutive-digits rule. Its greedy algorithm is optimal because Fibonacci numbers grow fast enough.
+A representação de Zeckendorf é um sistema de numeração com valores posicionais de Fibonacci e uma regra de não consecutividade dos dígitos. Seu algoritmo guloso é ótimo porque os números de Fibonacci crescem rápido o suficiente.

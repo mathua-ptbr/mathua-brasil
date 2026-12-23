@@ -1,26 +1,26 @@
 [
   {
-    "label": "Reflexive and Symmetric Closure",
-    "section": "Reflexive and Symmetric Closure",
+    "label": "Fecho reflexivo e simétrico",
+    "section": "Fecho Reflexivo e Simétrico",
     "subgoals": [
-      "Explain reflexive and symmetric closure.",
-      "Apply reflexive and symmetric closure to a worked example."
+      "Explicar o fecho reflexivo e simétrico.",
+      "Aplicar o fecho reflexivo e simétrico a um exemplo resolvido."
     ]
   },
   {
-    "label": "Transitive Closure",
-    "section": "Transitive Closure",
+    "label": "Fecho transitivo",
+    "section": "Fecho Transitivo",
     "subgoals": [
-      "Explain transitive closure.",
-      "Apply transitive closure to a worked example."
+      "Explicar o fecho transitivo.",
+      "Aplicar o fecho transitivo a um exemplo resolvido."
     ]
   },
   {
-    "label": "Counting the Additions",
-    "section": "Counting the Additions",
+    "label": "Contagem das adições",
+    "section": "Contando as Adições",
     "subgoals": [
-      "Explain counting the additions.",
-      "Apply counting the additions to a worked example."
+      "Explicar a contagem das adições.",
+      "Aplicar a contagem das adições a um exemplo resolvido."
     ]
   }
 ]

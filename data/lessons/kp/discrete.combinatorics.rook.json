@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rook polynomial of a small board",
-    "section": "Rook polynomial of a small board",
+    "label": "Polinômio de torres de um tabuleiro pequeno",
+    "section": "Polinômio de torres de um tabuleiro pequeno",
     "subgoals": [
-      "Identify the data for rook polynomial of a small board",
-      "Apply the rook polynomials relation",
-      "State the resulting integer for rook polynomial of a small board"
+      "Identificar os dados para o polinômio de torres de um tabuleiro pequeno",
+      "Aplicar a relação dos polinômios de torres",
+      "Indicar o número inteiro resultante para o polinômio de torres de um tabuleiro pequeno"
     ]
   },
   {
-    "label": "Forbidden positions",
-    "section": "Forbidden positions",
+    "label": "Posições proibidas",
+    "section": "Posições proibidas",
     "subgoals": [
-      "Identify the data for forbidden positions",
-      "Apply the rook polynomials relation",
-      "State the resulting integer for forbidden positions"
+      "Identificar os dados para posições proibidas",
+      "Aplicar a relação dos polinômios de torres",
+      "Indicar o número inteiro resultante para posições proibidas"
     ]
   },
   {
-    "label": "Inclusion-exclusion count",
-    "section": "Inclusion-exclusion count",
+    "label": "Contagem por inclusão-exclusão",
+    "section": "Contagem por inclusão-exclusão",
     "subgoals": [
-      "Identify the data for inclusion-exclusion count",
-      "Apply the rook polynomials relation",
-      "State the resulting integer for inclusion-exclusion count"
+      "Identificar os dados para a contagem por inclusão-exclusão",
+      "Aplicar a relação dos polinômios de torres",
+      "Indicar o número inteiro resultante para a contagem por inclusão-exclusão"
     ]
   }
 ]

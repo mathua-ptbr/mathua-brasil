@@ -253,3 +253,35 @@
 | tensor product / exterior square / wedge product | produto tensorial / quadrado exterior / produto wedge |
 | condition number / pivoting | número de condição / pivoteamento |
 | forward error / backward error / machine epsilon | erro direto / erro reverso / épsilon de máquina |
+
+## 16. Matemática Discreta (`discrete.*`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| permutation / combination / arrangement | permutação / combinação / arranjo |
+| factorial / binomial coefficient / Pascal's triangle | fatorial / coeficiente binomial / triângulo de Pascal |
+| pigeonhole principle / stars and bars / inclusion-exclusion | princípio da casa dos pombos / estrelas e barras / princípio da inclusão-exclusão |
+| set / subset / power set / Cartesian product | conjunto / subconjunto / conjunto das partes / produto cartesiano |
+| union / intersection / complement / symmetric difference | união / interseção / complemento / diferença simétrica |
+| relation / equivalence relation / partial order / poset | relação / relação de equivalência / ordem parcial / conjunto parcialmente ordenado |
+| countable / uncountable / Cantor's diagonal argument | enumerável / não enumerável / argumento diagonal de Cantor |
+| proposition / truth value / truth table / tautology / contradiction | proposição / valor-verdade / tabela-verdade / tautologia / contradição |
+| logical connective / implication / biconditional / converse / contrapositive | conectivo lógico / implicação / bicondicional / recíproca / contrapositiva |
+| quantifier (universal / existential) / nested quantifiers | quantificador (universal / existencial) / quantificadores aninhados |
+| conjunctive / disjunctive normal form (CNF / DNF) | forma normal conjuntiva / disjuntiva (FNC / FND) |
+| mathematical induction / strong induction / well-ordering / structural induction | indução matemática / indução forte / boa ordenação / indução estrutural |
+| proof by contradiction / counterexample / loop invariant | prova por contradição / contraexemplo / invariante de laço |
+| graph / vertex (vertices) / edge / degree / adjacency | grafo / vértice (vértices) / aresta / grau / adjacência |
+| path / cycle / connected / tree / spanning tree | caminho / ciclo / conexo / árvore / árvore geradora |
+| Eulerian trail / Hamiltonian cycle / bipartite / matching | trilha euleriana / ciclo hamiltoniano / bipartido / emparelhamento |
+| planar graph / graph coloring / chromatic number | grafo planar / coloração de grafos / número cromático |
+| recurrence relation / generating function / master theorem | relação de recorrência / função geradora / teorema mestre |
+| continued fraction / Zeckendorf representation | fração continuada / representação de Zeckendorf |
+| finite state machine (DFA / NFA) / regular expression | máquina de estados finitos (AFD / AFN) / expressão regular |
+| pumping lemma / context-free grammar / pushdown automaton / Turing machine | lema do bombeamento / gramática livre de contexto / autômato de pilha / máquina de Turing |
+| decidable / undecidable / halting problem | decidível / indecidível / problema da parada |
+| polynomial-time reduction / satisfiability (SAT) / NP-complete | redução em tempo polinomial / satisfatibilidade (SAT) / NP-completo |
+| greedy algorithm / dynamic programming / divide and conquer / backtracking | algoritmo guloso / programação dinâmica / divisão e conquista / backtracking |
+| binary search / quicksort / mergesort / Dijkstra's algorithm | busca binária / quicksort / mergesort / algoritmo de Dijkstra |
+| Hamming code / linear code / parity-check matrix / Shannon entropy | código de Hamming / código linear / matriz de verificação de paridade / entropia de Shannon |
+

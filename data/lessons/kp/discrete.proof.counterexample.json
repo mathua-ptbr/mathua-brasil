@@ -1,29 +1,29 @@
 [
   {
-    "label": "Disproof by counterexample",
-    "section": "One witness is enough",
+    "label": "Refutação por contraexemplo",
+    "section": "Uma testemunha é suficiente",
     "subgoals": [
-      "One witness refutes a universal claim",
-      "Check the claim's domain",
-      "State the witness and why it fails"
+      "Um único exemplo refuta uma afirmação universal",
+      "Verifique o domínio da afirmação",
+      "Apresente o exemplo e por que ele falha"
     ]
   },
   {
-    "label": "Euler's polynomial",
-    "section": "Euler's polynomial",
+    "label": "Polinômio de Euler",
+    "section": "O polinômio de Euler",
     "subgoals": [
-      "Check the long prime run",
-      "Compute f(40) = 1681",
-      "See the c-1 factorisation pattern"
+      "Verifique a longa sequência de primos",
+      "Calcule f(40) = 1681",
+      "Observe o padrão de fatoração c-1"
     ]
   },
   {
-    "label": "Searching for the first failure",
-    "section": "Searching for the first failure",
+    "label": "Buscando a primeira falha",
+    "section": "Procurando a primeira falha",
     "subgoals": [
-      "Scan n in order",
-      "Stop at the first composite value",
-      "Report the smallest witness"
+      "Percorra n em ordem",
+      "Pare no primeiro valor composto",
+      "Informe o menor exemplo"
     ]
   }
 ]

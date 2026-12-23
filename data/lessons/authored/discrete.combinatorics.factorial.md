@@ -1,21 +1,21 @@
-# Factorials
+# Fatoriais
 
-## Definition
+## Definição
 
-For a whole number \(n \ge 1\), the **factorial** \(n!\) is the product of every whole number from 1 to \(n\):
+Para um número inteiro \(n \ge 1\), o **fatorial** \(n!\) é o produto de todos os números inteiros de 1 até \(n\):
 
 \[n! = 1 \times 2 \times \cdots \times n\]
 
-So \(3! = 1 \times 2 \times 3 = 6\) and \(5! = 120\). The empty product is defined as \(0! = 1\), which is the value that makes the counting formulas below work for the empty case rather than a convention invented for its own sake.
+Assim, \(3! = 1 \times 2 \times 3 = 6\) e \(5! = 120\). O produto vazio é definido como \(0! = 1\), que é o valor que faz as fórmulas de contagem abaixo funcionarem para o caso vazio, e não uma convenção inventada por si só.
 
-## Counting arrangements
+## Contagem de arranjos
 
-A factorial counts *orderings*. The number of ways to arrange \(n\) distinct objects in a row is \(n!\): pick which object goes first, \(n\) ways, then which goes second, \(n-1\) ways, and so on down to 1, and the product rule multiplies them.
+Um fatorial conta *ordenações*. O número de maneiras de organizar \(n\) objetos distintos em uma fila é \(n!\): escolha qual objeto vem primeiro, \(n\) maneiras, depois qual vem em segundo, \(n-1\) maneiras, e assim por diante até 1, e o princípio multiplicativo multiplica todas elas.
 
-Five distinct books can be shelved in \(5! = 120\) orders. Add one book and the count multiplies by 6, because the sixth book can be inserted into any of the six gaps in each existing order.
+Cinco livros distintos podem ser organizados em uma estante de \(5! = 120\) ordens. Acrescente um livro e a contagem é multiplicada por 6, porque o sexto livro pode ser inserido em qualquer uma das seis lacunas de cada ordem existente.
 
-## Growth
+## Crescimento
 
-Factorials grow faster than any fixed power or exponential of \(n\), which is why they appear as the dividing factor in every counting formula that treats some objects as identical. Comparing \(10! = 3{,}628{,}800\) with \(2^{10} = 1024\) shows the difference early; by \(20!\) the value has passed \(2.4 \times 10^{18}\).
+Os fatoriais crescem mais rápido do que qualquer potência fixa ou exponencial de \(n\), e é por isso que eles aparecem como o fator divisor em toda fórmula de contagem que trata alguns objetos como idênticos. Comparar \(10! = 3.628.800\) com \(2^{10} = 1024\) mostra a diferença desde cedo; em \(20!\) o valor já ultrapassou \(2,4 \times 10^{18}\).
 
-Because the growth is so fast, count with the formula and cancel before multiplying, rather than computing a factorial and dividing afterwards.
+Como o crescimento é tão rápido, conte com a fórmula e simplifique antes de multiplicar, em vez de calcular um fatorial e dividir depois.

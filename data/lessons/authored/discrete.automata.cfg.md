@@ -1,17 +1,17 @@
-# Context-free grammars
+# Gramáticas livres de contexto
 
-Context-free grammars belongs to discrete_math.automata. This lesson separates the idea into three question families: derive string, parse-tree count and language membership. Each section names the object, shows the computation and states how to check the result.
+Gramáticas livres de contexto pertencem a discrete_math.automata. Esta aula separa a ideia em três famílias de questões: derivar cadeia, contagem de árvores de derivação e pertinência à linguagem. Cada seção nomeia o objeto, mostra o cálculo e indica como verificar o resultado.
 
-## Derive string
+## Derivar cadeia
 
-The first family asks for derive string. Start by writing the definition, recurrence or condition that connects the given data to the requested integer. Substitute the values and reduce the expression step by step. A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+A primeira família pede para derivar cadeia. Comece escrevendo a definição, a recorrência ou a condição que liga os dados fornecidos ao número inteiro pedido. Substitua os valores e reduza a expressão passo a passo. Uma verificação útil é variar uma entrada e confirmar que a resposta muda na direção que a definição prevê.
 
-## Parse-tree count
+## Contagem de árvores de derivação
 
-The second family asks for parse-tree count. Use the same object from a different angle: reverse the relation, count the admissible choices or compare two candidate answers. Keep the assumptions visible, because a condition that is easy to overlook is often the whole content of the question. State the resulting integer and explain why the alternative would fail.
+A segunda família pede a contagem de árvores de derivação. Use o mesmo objeto sob outro ângulo: inverta a relação, conte as escolhas admissíveis ou compare duas respostas candidatas. Mantenha as hipóteses visíveis, pois uma condição fácil de passar despercebida muitas vezes é todo o conteúdo da questão. Enuncie o número inteiro resultante e explique por que a alternativa falharia.
 
-## Language membership
+## Pertinência à linguagem
 
-The third family asks for language membership. This is the interpretation or synthesis step. Connect the calculation to the original definition, check the range or sign of the result and say what the answer means for the problem. If a second method is available, compare the two results before moving on.
+A terceira família pede a pertinência à linguagem. Este é o passo de interpretação ou síntese. Relacione o cálculo à definição original, verifique o intervalo ou o sinal do resultado e diga o que a resposta significa para o problema. Se houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-The three sections form one progression. The first fixes the definition, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so a learner who can move through all three has understood context-free grammars, not just memorised a formula.
+As três seções formam uma progressão. A primeira fixa a definição, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que um estudante capaz de percorrer as três compreendeu gramáticas livres de contexto, e não apenas memorizou uma fórmula.

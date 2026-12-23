@@ -1,26 +1,26 @@
 [
   {
-    "label": "From Truth Tables to Functions",
-    "section": "From Truth Tables to Functions",
+    "label": "De tabelas-verdade para funções",
+    "section": "De tabelas-verdade a funções",
     "subgoals": [
-      "Explain from truth tables to functions.",
-      "Apply from truth tables to functions to a worked example."
+      "Explicar de tabelas-verdade para funções.",
+      "Aplicar de tabelas-verdade para funções a um exemplo resolvido."
     ]
   },
   {
-    "label": "Minterms and Normal Forms",
-    "section": "Minterms and Normal Forms",
+    "label": "Mintermos e formas normais",
+    "section": "Mintermos e formas normais",
     "subgoals": [
-      "Explain minterms and normal forms.",
-      "Apply minterms and normal forms to a worked example."
+      "Explicar mintermos e formas normais.",
+      "Aplicar mintermos e formas normais a um exemplo resolvido."
     ]
   },
   {
-    "label": "Counting and Evaluating",
-    "section": "Counting and Evaluating",
+    "label": "Contagem e avaliação",
+    "section": "Contagem e avaliação",
     "subgoals": [
-      "Explain counting and evaluating.",
-      "Apply counting and evaluating to a worked example."
+      "Explicar contagem e avaliação.",
+      "Aplicar contagem e avaliação a um exemplo resolvido."
     ]
   }
 ]

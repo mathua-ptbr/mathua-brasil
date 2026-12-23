@@ -1,29 +1,29 @@
 [
   {
-    "label": "Meet and join",
-    "section": "Meet and join",
+    "label": "Ínfimo e supremo",
+    "section": "Encontro e junção",
     "subgoals": [
-      "Find the least upper bound",
-      "Find the greatest lower bound",
-      "Check both exist"
+      "Encontrar o supremo (menor limite superior)",
+      "Encontrar o ínfimo (maior limite inferior)",
+      "Verificar se ambos existem"
     ]
   },
   {
-    "label": "Algebraic laws",
-    "section": "Algebraic laws",
+    "label": "Leis algébricas",
+    "section": "Leis algébricas",
     "subgoals": [
-      "Apply absorption",
-      "Use associativity",
-      "Switch to the identities"
+      "Aplicar a absorção",
+      "Usar a associatividade",
+      "Passar para as identidades"
     ]
   },
   {
-    "label": "Distributivity",
-    "section": "Distributivity",
+    "label": "Distributividade",
+    "section": "Distributividade",
     "subgoals": [
-      "Distribute meet over join",
-      "Compare the dual law",
-      "Identify a Boolean algebra"
+      "Distribuir o ínfimo sobre o supremo",
+      "Comparar a lei dual",
+      "Identificar uma álgebra de Boole"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The halving",
-    "section": "The halving",
+    "label": "A divisão pela metade",
+    "section": "A divisão pela metade",
     "subgoals": [
-      "Compare with the middle",
-      "Discard one half",
-      "Repeat on the other"
+      "Comparar com o elemento do meio",
+      "Descartar uma metade",
+      "Repetir na outra metade"
     ]
   },
   {
-    "label": "The invariant",
-    "section": "The invariant",
+    "label": "O invariante",
+    "section": "O invariante",
     "subgoals": [
-      "State the bound invariant",
-      "Check the crossing case",
-      "Handle duplicates"
+      "Enunciar o invariante dos limites",
+      "Verificar o caso de cruzamento",
+      "Tratar elementos duplicados"
     ]
   },
   {
-    "label": "Logarithmic steps",
-    "section": "Logarithmic steps",
+    "label": "Passos logarítmicos",
+    "section": "Passos logarítmicos",
     "subgoals": [
-      "Halve the candidate count",
-      "Count comparisons",
-      "Take the ceiling"
+      "Dividir pela metade a quantidade de candidatos",
+      "Contar as comparações",
+      "Tomar o teto"
     ]
   }
 ]

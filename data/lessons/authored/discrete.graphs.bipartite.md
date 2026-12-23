@@ -1,21 +1,21 @@
-# Bipartite graphs and matchings
+# Grafos bipartidos e emparelhamentos
 
-A graph is **bipartite** when its vertices split into two parts with every edge running between them. Equivalently, it is bipartite exactly when it is 2-colourable: colour one part black and the other white, and every edge joins different colours.
+Um grafo é **bipartido** quando seus vértices se dividem em duas partes e toda aresta liga uma parte à outra. De forma equivalente, ele é bipartido exatamente quando é 2-colorível: pinte uma parte de preto e a outra de branco, e toda aresta une cores diferentes.
 
-## Two-colourable graphs
+## Grafos 2-coloríveis
 
-The equivalence is operational. Colour a vertex, colour its neighbours the other colour, and continue; a conflict means an odd cycle, and a graph is bipartite precisely when it has no odd cycle. So bipartiteness is testable by breadth-first colouring, and a single odd cycle is the obstruction.
+A equivalência é operacional. Pinte um vértice, pinte seus vizinhos com a outra cor e continue; um conflito significa um ciclo ímpar, e um grafo é bipartido precisamente quando não tem ciclo ímpar. Assim, o caráter bipartido é testável por coloração em largura, e um único ciclo ímpar é a obstrução.
 
-Complete bipartite graphs \(K_{m,n}\) have all \(mn\) edges between the parts and none inside. Their degrees are read off the parts: each of the \(m\) vertices has degree \(n\), and each of the \(n\) has degree \(m\).
+Grafos bipartidos completos \(K_{m,n}\) têm todas as \(mn\) arestas entre as partes e nenhuma dentro delas. Seus graus são lidos a partir das partes: cada um dos \(m\) vértices tem grau \(n\), e cada um dos \(n\) tem grau \(m\).
 
-## Matchings
+## Emparelhamentos
 
-A **matching** is a set of edges with no shared endpoint. In a bipartite graph the question is how many pairs can be formed at once, and the maximum matching size is the answer to assignment problems: workers to jobs, machines to tasks.
+Um **emparelhamento** é um conjunto de arestas sem extremidade em comum. Em um grafo bipartido, a questão é quantos pares podem ser formados ao mesmo tempo, e o tamanho do emparelhamento máximo é a resposta a problemas de designação: trabalhadores para tarefas, máquinas para serviços.
 
-For a small graph the maximum is found by trying assignments: left vertices \(a, b, c\) with edges \(a1, a2, b2, c3\) admit the matching \(\{a1, b2, c3\}\), of size three, and no matching can be larger because there are only three left vertices.
+Para um grafo pequeno, o máximo é encontrado testando designações: os vértices da esquerda \(a, b, c\) com arestas \(a1, a2, b2, c3\) admitem o emparelhamento \(\{a1, b2, c3\}\), de tamanho três, e nenhum emparelhamento pode ser maior porque há apenas três vértices à esquerda.
 
-## Hall's condition
+## Condição de Hall
 
-**Hall's theorem** says a matching saturating the left part exists exactly when every set \(S\) of left vertices has at least \(\lvert S \rvert\) neighbours. The condition is necessary because those neighbours must supply the partners, and it is sufficient, which is the hard direction and the content of the theorem.
+O **teorema de Hall** diz que existe um emparelhamento que satura a parte da esquerda exatamente quando todo conjunto \(S\) de vértices da esquerda tem pelo menos \(\lvert S \rvert\) vizinhos. A condição é necessária porque esses vizinhos devem fornecer os parceiros, e é suficiente, o que é a direção difícil e o conteúdo do teorema.
 
-Hall's condition is also a way to *prove* a maximum is not larger than it is: exhibit a set \(S\) whose neighbourhood is smaller than \(S\), and no matching can saturate \(S\). That is the certificate a learner can check without searching.
+A condição de Hall também é uma forma de *provar* que um máximo não é maior do que é: exiba um conjunto \(S\) cuja vizinhança é menor que \(S\), e nenhum emparelhamento pode saturar \(S\). Esse é o certificado que o estudante pode verificar sem fazer busca.

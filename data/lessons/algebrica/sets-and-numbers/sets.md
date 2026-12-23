@@ -1,100 +1,100 @@
-# Sets
+# Conjuntos
 
-## Introduction
+## Introdução
 
-A set is a collection of objects called elements that are considered as a whole. They are represented by uppercase letters \(A\), \(B\), \(C\), and their elements by lowercase letters. The notation \(x \in A\) indicates that an object \(x\) belongs to the set \(A\) while \(x \notin A\) indicates that \(x\) is not an element of \(A\). For any given object, it is always possible to determine unambiguously if the object belongs to the collection or not.
-A set can be described by enumeration or by the set-builder notation.
-Enumeration consists of explicitly listing each element of the set and is practical when the cardinality of the set is finite or small:
+Um conjunto é uma coleção de objetos chamados elementos que são considerados como um todo. Eles são representados por letras maiúsculas \(A\), \(B\), \(C\), e seus elementos por letras minúsculas. A notação \(x \in A\) indica que um objeto \(x\) pertence ao conjunto \(A\), enquanto \(x \notin A\) indica que \(x\) não é um elemento de \(A\). Para qualquer objeto dado, é sempre possível determinar de forma inequívoca se o objeto pertence à coleção ou não.
+Um conjunto pode ser descrito por enumeração ou pela notação de construção de conjuntos.
+A enumeração consiste em listar explicitamente cada elemento do conjunto e é prática quando a cardinalidade do conjunto é finita ou pequena:
 \[
 A = \\{a_1, a_2, a_3, a_4\\}
 \]
-When the elements are numerous or infinite, set-builder notation becomes preferable. In this case the set is described by the property that each element must satisfy in order to belong to it:
+Quando os elementos são numerosos ou infinitos, a notação de construção de conjuntos torna-se preferível. Nesse caso, o conjunto é descrito pela propriedade que cada elemento deve satisfazer para pertencer a ele:
 \[
 A = \\{ x \in \mathbb{Z} \mid x > 4, \\, x \leq 8 \\}
 \]
-The previous notation defines \(A\) as the set of all integers \(x\) such that \(x > 4\) and \(x \leq 8\), that is, the set of the following integers:
+A notação anterior define \(A\) como o conjunto de todos os inteiros \(x\) tais que \(x > 4\) e \(x \leq 8\), ou seja, o conjunto dos seguintes inteiros:
 \[
 A = \\{5, 6, 7, 8\\}
 \]
-The empty set is the set that contain no elements, is denoted by \(\emptyset\) or \(\\{\\}\) and serves a role in set theory analogous to that of zero in arithmetic.
+O conjunto vazio é o conjunto que não contém elementos, é denotado por \(\emptyset\) ou \(\\{\\}\) e desempenha na teoria dos conjuntos um papel análogo ao do zero na aritmética.
 
 
-## The universal set
+## O conjunto universo
 
-Often, we specify a main collection containing all objects we are considering, called the universal set and it is written as \(U\). All sets in this context are subsets of \(U\). The choice of \(U\) depends on the situation. In elementary number theory, one often works with \(U = \mathbb{Z}\), whereas in real analysis the usual choice is \(U = \mathbb{R}\).
+Frequentemente, especificamos uma coleção principal contendo todos os objetos que estamos considerando, chamada de conjunto universo, e ela é escrita como \(U\). Todos os conjuntos nesse contexto são subconjuntos de \(U\). A escolha de \(U\) depende da situação. Na teoria elementar dos números, costuma-se trabalhar com \(U = \mathbb{Z}\), enquanto na análise real a escolha usual é \(U = \mathbb{R}\).
 
-> The universal set is a way to define the concept of set complement unambiguously as illustrated in the section on set operations.
+> O conjunto universo é uma forma de definir o conceito de complemento de conjunto de maneira inequívoca, como ilustrado na seção sobre operações com conjuntos.
 
 
-## Cardinality of finite sets
+## Cardinalidade de conjuntos finitos
 
-The cardinality of a set \(A\), denoted \(|A|\), is the number of elements the set contains. The cardinality can be measured in different cases, as follows.
+A cardinalidade de um conjunto \(A\), denotada \(|A|\), é o número de elementos que o conjunto contém. A cardinalidade pode ser medida em diferentes casos, como segue.
 
-The empty set has cardinality \(|\emptyset| = 0\).
+O conjunto vazio tem cardinalidade \(|\emptyset| = 0\).
 
-Two finite sets have the same cardinality if and only if they contain the same number of elements.
+Dois conjuntos finitos têm a mesma cardinalidade se e somente se contêm o mesmo número de elementos.
 
-The cardinality of the power set of a finite set \(A\) with \(n\) elements is given by:
+A cardinalidade do conjunto das partes de um conjunto finito \(A\) com \(n\) elementos é dada por:
 
 \[
 |\mathcal{P}(A)| = 2^n
 \]
 
-The cardinality of the Cartesian product of two finite sets \(A\) and \(B\) is given by:
+A cardinalidade do produto cartesiano de dois conjuntos finitos \(A\) e \(B\) é dada por:
 
 \[
 |A \times B| = |A| \cdot |B|
 \]
 
-In this case each element of \(A\) can be paired with every element of \(B\), producing \(|A| \cdot |B|\) ordered pairs.
+Nesse caso, cada elemento de \(A\) pode ser pareado com cada elemento de \(B\), produzindo \(|A| \cdot |B|\) pares ordenados.
 
-The cardinality of the union of two sets \(A\) and \(B\) is given by:
+A cardinalidade da união de dois conjuntos \(A\) e \(B\) é dada por:
 
 \[
 |A \cup B| = |A| + |B| - |A \cap B|
 \]
 
-The previous expression is known as the inclusion-exclusion principle, which ensures that elements common to both sets are counted once. Every element of \(A \cup B\) appears in the sum \(|A| + |B|\). Elements lying in \(A \cap B\) are counted twice so the term is subtracted to assure the correct count.
+A expressão anterior é conhecida como princípio da inclusão-exclusão, que garante que os elementos comuns a ambos os conjuntos sejam contados uma única vez. Todo elemento de \(A \cup B\) aparece na soma \(|A| + |B|\). Os elementos que estão em \(A \cap B\) são contados duas vezes, então o termo é subtraído para assegurar a contagem correta.
 
-The principle can also be extended to three sets, as expressed by:
+O princípio também pode ser estendido para três conjuntos, como expresso por:
 
 \[
 |A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |A \cap C| - |B \cap C| + |A \cap B \cap C|
 \]
 
-In this case:
+Nesse caso:
 
-+ Elements belonging to one set are counted a single time.
-+ Elements shared by two sets are added twice and subtracted once, giving a net contribution of one.
-+ Elements lying in all three sets are added three times, subtracted three times, and added back once through the triple intersection, again producing a net contribution of one.
++ Os elementos que pertencem a um único conjunto são contados uma única vez.
++ Os elementos compartilhados por dois conjuntos são adicionados duas vezes e subtraídos uma vez, resultando em uma contribuição líquida de um.
++ Os elementos que estão nos três conjuntos são adicionados três vezes, subtraídos três vezes e adicionados de volta uma vez por meio da interseção tripla, produzindo novamente uma contribuição líquida de um.
 
 
-## Subsets and power sets
+## Subconjuntos e conjuntos das partes
 
-In this section, we examine the definitions of subset and power set. Intuitively, the former are sets whose elements all belong to another set, while the latter are sets whose elements are themselves subsets of a given set. A set \(A\) is a subset of \(B\) if every element of \(A\) is also an element of \(B\):
+Nesta seção, examinamos as definições de subconjunto e de conjunto das partes. Intuitivamente, os primeiros são conjuntos cujos elementos todos pertencem a outro conjunto, enquanto os últimos são conjuntos cujos elementos são eles próprios subconjuntos de um conjunto dado. Um conjunto \(A\) é um subconjunto de \(B\) se todo elemento de \(A\) também é um elemento de \(B\):
 
 \[
 A \subseteq B \iff \forall \\, x, \\, x \in A \rightarrow x \in B
 \]
 
-Two sets are equal if and only if each is contained in the other, which is the standard way to establish set equality in mathematics:
+Dois conjuntos são iguais se e somente se cada um está contido no outro, que é a maneira padrão de estabelecer a igualdade de conjuntos em matemática:
 
 \[
-A = B \iff A \subseteq B \text{ and } B \subseteq A
+A = B \iff A \subseteq B \text{ e } B \subseteq A
 \]
 
-If \(A \subseteq B\) and \(A \neq B\), then \(A\) is a proper subset of \(B\), denoted \(A \subsetneq B\) and in this case, there exists at least one element in \(B\) that does not belong to \(A\). The empty set is a subset of every set. The inclusion \(\emptyset \subseteq A\) holds for any set \(A\), because the implication \(x \in \emptyset \Rightarrow x \in A\) is vacuously true.
+Se \(A \subseteq B\) e \(A \neq B\), então \(A\) é um subconjunto próprio de \(B\), denotado \(A \subsetneq B\), e nesse caso existe pelo menos um elemento em \(B\) que não pertence a \(A\). O conjunto vazio é subconjunto de todo conjunto. A inclusão \(\emptyset \subseteq A\) vale para qualquer conjunto \(A\), porque a implicação \(x \in \emptyset \Rightarrow x \in A\) é vacuamente verdadeira.
 
-The power set of a set \(A\) is the set of all subsets of \(A\) and is denoted \(\mathcal{P}(A)\). It includes the empty set \(\emptyset\) and the set \(A\) itself. If \(A\) has \(n\) elements, then \(\mathcal{P}(A)\) has \(2^n\) elements. For example, if \(A = \\{a, b, c\\}\), then the power set contains \(2^3 = 8\) elements:
+O conjunto das partes de um conjunto \(A\) é o conjunto de todos os subconjuntos de \(A\) e é denotado \(\mathcal{P}(A)\). Ele inclui o conjunto vazio \(\emptyset\) e o próprio conjunto \(A\). Se \(A\) tem \(n\) elementos, então \(\mathcal{P}(A)\) tem \(2^n\) elementos. Por exemplo, se \(A = \\{a, b, c\\}\), então o conjunto das partes contém \(2^3 = 8\) elementos:
 
 \[
 \mathcal{P}(A) = \\{\emptyset, \\, \\{a\\}, \\, \\{b\\}, \\, \\{c\\}, \\, \\{a,b\\}, \\, \\{a,c\\}, \\, \\{b,c\\}, \\, \\{a,b,c\\}\\}
 \]
 
 
-## Partitions
+## Partições
 
-A partition of a set \(A\) is a family of non-empty subsets \(\\{A_i\\}_{i \in I}\) that do not overlap and cover the whole of \(A\), which means the following conditions must hold:
+Uma partição de um conjunto \(A\) é uma família de subconjuntos não vazios \(\\{A_i\\}_{i \in I}\) que não se sobrepõem e cobrem todo o \(A\), o que significa que as seguintes condições devem valer:
 
 \[
 \begin{align}
@@ -104,76 +104,76 @@ A partition of a set \(A\) is a family of non-empty subsets \(\\{A_i\\}_{i \in I
 \end{align}
 \]
 
-The subsets \(A_i\) are called the blocks of the partition and each element of \(A\) belongs to exactly one of them. A simple example is the set of integers \(\mathbb{Z}\), which can be partitioned into the set of even integers and the set of odd integers, since these two blocks are non-empty, disjoint, and together cover the whole of \(\mathbb{Z}\).
+Os subconjuntos \(A_i\) são chamados de blocos da partição e cada elemento de \(A\) pertence a exatamente um deles. Um exemplo simples é o conjunto dos inteiros \(\mathbb{Z}\), que pode ser particionado no conjunto dos inteiros pares e no conjunto dos inteiros ímpares, já que esses dois blocos são não vazios, disjuntos e juntos cobrem todo o \(\mathbb{Z}\).
 
-Partitions are related to equivalence relations. Given an equivalence relation on \(A\) we have:
+As partições estão relacionadas às relações de equivalência. Dada uma relação de equivalência em \(A\), temos:
 
-* The equivalence classes it induces form a partition of \(A\).
-* Any partition of \(A\) defines an equivalence relation by declaring two elements equivalent whenever they belong to the same block.
+* As classes de equivalência que ela induz formam uma partição de \(A\).
+* Qualquer partição de \(A\) define uma relação de equivalência ao declarar dois elementos equivalentes sempre que eles pertencem ao mesmo bloco.
 
 
-## Set operations
+## Operações com conjuntos
 
-Set operations generate new sets by combining the elements of different sets in different ways. The main operations are union, intersection, complement, and difference, which are illustrated below.
+As operações com conjuntos geram novos conjuntos combinando os elementos de diferentes conjuntos de maneiras distintas. As principais operações são união, interseção, complemento e diferença, que são ilustradas a seguir.
 
-The union of \(A\) and \(B\) is the set of all elements that belong to at least one of the two sets. Elements common to \(A\) and \(B\) are listed only once, since sets do not allow repetitions.
-
-\[
-A \cup B = \\{x \mid x \in A \text{ or } x \in B\\}
-\]
-
-![Venn diagram of the union $A \cup B$ of sets $A$ and $B$ within a universal set $U$.](/diagrams/algebrica/sets-1.svg)
-
-The intersection of \(A\) and \(B\) is the set of elements that belong to both sets:
+A união de \(A\) e \(B\) é o conjunto de todos os elementos que pertencem a pelo menos um dos dois conjuntos. Os elementos comuns a \(A\) e \(B\) são listados apenas uma vez, já que os conjuntos não admitem repetições.
 
 \[
-A \cap B = \\{x \mid x \in A \text{ and } x \in B\\}
+A \cup B = \\{x \mid x \in A \text{ ou } x \in B\\}
 \]
 
-![Venn diagram of the intersection $A \cap B$ of sets $A$ and $B$.](/diagrams/algebrica/sets-2.svg)
+![Diagrama de Venn da união $A \cup B$ dos conjuntos $A$ e $B$ dentro de um conjunto universo $U$.](/diagrams/algebrica/sets-1.svg)
 
-If \(A \cap B = \emptyset\), the two sets are disjoint and share no elements.
+A interseção de \(A\) e \(B\) é o conjunto dos elementos que pertencem a ambos os conjuntos:
 
-The complement of \(A\) with respect to a universal set \(U\) is the set of all elements in \(U\) that do not belong to \(A\). It is written as:
+\[
+A \cap B = \\{x \mid x \in A \text{ e } x \in B\\}
+\]
+
+![Diagrama de Venn da interseção $A \cap B$ dos conjuntos $A$ e $B$.](/diagrams/algebrica/sets-2.svg)
+
+Se \(A \cap B = \emptyset\), os dois conjuntos são disjuntos e não compartilham elementos.
+
+O complemento de \(A\) em relação a um conjunto universo \(U\) é o conjunto de todos os elementos de \(U\) que não pertencem a \(A\). Escreve-se:
 
 \[
 A^c = \\{x \in U \mid x \notin A\\}
 \]
 
-![Venn diagram of the complement $A^c$ of $A$ within the universal set $U$.](/diagrams/algebrica/sets-3.svg)
+![Diagrama de Venn do complemento $A^c$ de $A$ dentro do conjunto universo $U$.](/diagrams/algebrica/sets-3.svg)
 
-Another way to represent the complement of \(A\) is \(\overline{A}\) or \(U \setminus A\). A single set may yield different complements when \(U\) changes, since the elements of the complement vary with the universal set we pick.
+Outra forma de representar o complemento de \(A\) é \(\overline{A}\) ou \(U \setminus A\). Um mesmo conjunto pode gerar complementos diferentes quando \(U\) muda, já que os elementos do complemento variam conforme o conjunto universo que escolhemos.
 
-The difference of \(A\) and \(B\), \(A \setminus B\), is the set of elements that belong to \(A\) but not to \(B\):
+A diferença de \(A\) e \(B\), \(A \setminus B\), é o conjunto dos elementos que pertencem a \(A\) mas não a \(B\):
 
 \[
-A \setminus B = \\{x \mid x \in A \text{ and } x \notin B\\}
+A \setminus B = \\{x \mid x \in A \text{ e } x \notin B\\}
 \]
 
-![Venn diagram of the difference $A \setminus B$: the part of $A$ outside $B$.](/diagrams/algebrica/sets-4.svg)
+![Diagrama de Venn da diferença $A \setminus B$: a parte de $A$ fora de $B$.](/diagrams/algebrica/sets-4.svg)
 
-The relation \(A \setminus B \neq B \setminus A\) holds, since the difference between sets is not a commutative operation. For any universal set that contains both \(A\) and \(B\) the identity \(A \setminus B = A \cap B^c\) holds, linking the difference to the complement.
+Vale a relação \(A \setminus B \neq B \setminus A\), já que a diferença entre conjuntos não é uma operação comutativa. Para qualquer conjunto universo que contenha tanto \(A\) quanto \(B\), vale a identidade \(A \setminus B = A \cap B^c\), que relaciona a diferença ao complemento.
 
-The symmetric difference of \(A\) and \(B\), \(A \triangle B\), is the set of elements that belong to one of the two sets but not to both:
+A diferença simétrica de \(A\) e \(B\), \(A \triangle B\), é o conjunto dos elementos que pertencem a um dos dois conjuntos mas não a ambos:
 
 \[
 A \triangle B = (A \setminus B) \cup (B \setminus A)
 \]
 
-![Venn diagram of the symmetric difference $A \triangle B$: the part of exactly one of $A$ and $B$.](/diagrams/algebrica/sets-5.svg)
+![Diagrama de Venn da diferença simétrica $A \triangle B$: a parte de exatamente um dos conjuntos $A$ e $B$.](/diagrams/algebrica/sets-5.svg)
 
-An equivalent representation is given by the following expression:
+Uma representação equivalente é dada pela seguinte expressão:
 
 \[
 A \triangle B = (A \cup B) \setminus (A \cap B)
 \]
 
-The symmetric difference is commutative and associative, and satisfies \(A \triangle A = \emptyset\) and \(A \triangle \emptyset = A\). Together with intersection, it gives the collection of all subsets of a given set the structure of a boolean ring.
+A diferença simétrica é comutativa e associativa, e satisfaz \(A \triangle A = \emptyset\) e \(A \triangle \emptyset = A\). Juntamente com a interseção, ela confere à coleção de todos os subconjuntos de um conjunto dado a estrutura de um anel booleano.
 
 
-## Properties of set operations
+## Propriedades das operações com conjuntos
 
-The set operations satisfy a series of identities that form the foundation of Boolean algebra and hold for any sets \(A\), \(B\), and \(C\) within a universal set \(U\). Union and intersection are commutative operations. The order in which two sets are combined does not affect the result.
+As operações com conjuntos satisfazem uma série de identidades que formam a base da álgebra booleana e valem para quaisquer conjuntos \(A\), \(B\) e \(C\) dentro de um conjunto universo \(U\). A união e a interseção são operações comutativas. A ordem em que dois conjuntos são combinados não afeta o resultado.
 
 \[
 \begin{align}
@@ -182,7 +182,7 @@ A \cap B &= B \cap A
 \end{align}
 \]
 
-Both operations are also associative, meaning that when three sets are combined, the grouping of the operands is irrelevant.
+Ambas as operações também são associativas, o que significa que, quando três conjuntos são combinados, o agrupamento dos operandos é irrelevante.
 
 \[
 \begin{align}
@@ -191,7 +191,7 @@ Both operations are also associative, meaning that when three sets are combined,
 \end{align}
 \]
 
-Union and intersection distribute over each other, in a manner analogous to the distributive law of arithmetic.
+A união e a interseção se distribuem uma em relação à outra, de maneira análoga à propriedade distributiva da aritmética.
 
 \[
 \begin{align}
@@ -200,8 +200,8 @@ A \cup (B \cap C) &= (A \cup B) \cap (A \cup C)
 \end{align}
 \]
 
-The empty set and the universal set act as the identity element respectively for union and for intersection. Combining any set with either of them brings back the original set.
-![Venn diagram of the distributive identity $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$.](/diagrams/algebrica/sets-6.svg)
+O conjunto vazio e o conjunto universo atuam como elemento neutro, respectivamente, para a união e para a interseção. Combinar qualquer conjunto com um deles devolve o conjunto original.
+![Diagrama de Venn da identidade distributiva $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$.](/diagrams/algebrica/sets-6.svg)
 
 
 \[
@@ -211,7 +211,7 @@ A \cap U &= A
 \end{align}
 \]
 
-The empty set annihilates intersection and the universal set annihilates union. Combining any set with these elements gives back the absorbing element rather than the original set:
+O conjunto vazio anula a interseção e o conjunto universo anula a união. Combinar qualquer conjunto com esses elementos devolve o elemento absorvente em vez do conjunto original:
 
 \[
 \begin{align}
@@ -220,7 +220,7 @@ A \cup U &= U
 \end{align}
 \]
 
-Each element of \(U\) lies either in \(A\) or in its complement, never in both, and applying the complement operation a second time, in succession, brings the original set back:
+Cada elemento de \(U\) está em \(A\) ou em seu complemento, nunca em ambos, e aplicar a operação de complemento uma segunda vez, em sequência, traz de volta o conjunto original:
 
 \[
 \begin{align}
@@ -230,9 +230,9 @@ A \cap A^c &= \emptyset \\\\[6pt]
 \end{align}
 \]
 
-## De Morgan's laws
+## Leis de De Morgan
 
-De Morgan's laws are algebraic identities that describe how union and intersection behave under the complement operation. These identities allow set expressions to be rewritten in equivalent forms, helping to simplify the operations.
+As leis de De Morgan são identidades algébricas que descrevem como a união e a interseção se comportam sob a operação de complemento. Essas identidades permitem reescrever expressões com conjuntos em formas equivalentes, ajudando a simplificar as operações.
 
 \[
 \begin{align}
@@ -241,11 +241,11 @@ De Morgan's laws are algebraic identities that describe how union and intersecti
 \end{align}
 \]
 
-The first law states that the complement of a union equals the intersection of the complements. An element is missing from \(A \cup B\) only when it is missing from both \(A\) and \(B\), and this is the same as belonging to both \(A^c\) and \(B^c\).
+A primeira lei afirma que o complemento de uma união é igual à interseção dos complementos. Um elemento está ausente de \(A \cup B\) apenas quando está ausente tanto de \(A\) quanto de \(B\), e isso é o mesmo que pertencer a ambos \(A^c\) e \(B^c\).
 
-The second law states that an element is not in the intersection \(A \cap B\) when it is missing from at least one of the two sets, and this places it in \(A^c \cup B^c\).
+A segunda lei afirma que um elemento não está na interseção \(A \cap B\) quando está ausente de pelo menos um dos dois conjuntos, e isso o coloca em \(A^c \cup B^c\).
 
-These laws generalise to arbitrary finite collections of sets. For example, for the sets \(A_1, A_2, \ldots, A_n\) we have the following relations:
+Essas leis se generalizam para coleções finitas arbitrárias de conjuntos. Por exemplo, para os conjuntos \(A_1, A_2, \ldots, A_n\) temos as seguintes relações:
 
 \[
 \begin{align}
@@ -254,7 +254,7 @@ These laws generalise to arbitrary finite collections of sets. For example, for 
 \end{align}
 \]
 
-There exists a relation between the algebraic structure of sets and that of the logical connectives of propositional logic. De Morgan's laws correspond, in fact, to the following equivalences in propositional logic:
+Existe uma relação entre a estrutura algébrica dos conjuntos e a dos conectivos lógicos da lógica proposicional. As leis de De Morgan correspondem, de fato, às seguintes equivalências na lógica proposicional:
 
 \[
 \neg(P \lor Q) \equiv \neg P \land \neg Q
@@ -265,9 +265,9 @@ There exists a relation between the algebraic structure of sets and that of the 
 \]
 
 
-## Example
+## Exemplo
 
-Let \(U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}\) be the universal set, and define the following two subsets:
+Seja \(U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}\) o conjunto universo, e defina os dois subconjuntos a seguir:
 
 \[
 \begin{align}
@@ -276,7 +276,7 @@ B &= \\{2, 4, 6, 8, 10\\}
 \end{align}
 \]
 
-The union and intersection of the two sets are computed from the definitions:
+A união e a interseção dos dois conjuntos são calculadas a partir das definições:
 
 \[
 \begin{align}
@@ -285,7 +285,7 @@ A \cap B &= \\{2, 4, 6\\}
 \end{align}
 \]
 
-The complements with respect to \(U\) are the elements excluded from each set:
+Os complementos em relação a \(U\) são os elementos excluídos de cada conjunto:
 
 \[
 \begin{align}
@@ -294,13 +294,13 @@ B^c &= \\{1, 3, 5, 7, 9\\}
 \end{align}
 \]
 
-We now verify the first De Morgan law. The complement of the union is:
+Verificamos agora a primeira lei de De Morgan. O complemento da união é:
 
 \[
 (A \cup B)^c = U \setminus (A \cup B) = \\{5, 7, 9\\}
 \]
 
-The intersection of the complements gives:
+A interseção dos complementos dá:
 
 \[
 \begin{align}
@@ -309,7 +309,7 @@ A^c \cap B^c &= \\{5, 7, 8, 9, 10\\} \cap \\{1, 3, 5, 7, 9\\} \\\\[6pt]
 \end{align}
 \]
 
-The two sets coincide, confirming the first De Morgan law. We now verify the inclusion-exclusion principle using cardinalities.
+Os dois conjuntos coincidem, confirmando a primeira lei de De Morgan. Verificamos agora o princípio da inclusão-exclusão usando cardinalidades.
 
 \[
 |A| = 5 \quad |B| = 5 \quad |A \cap B| = 3
@@ -319,21 +319,21 @@ The two sets coincide, confirming the first De Morgan law. We now verify the inc
 |A \cup B| = 5 + 5 - 3 = 7
 \]
 
-A direct count of the elements of \(A \cup B = \\{1, 2, 3, 4, 6, 8, 10\\}\) confirms that \(|A \cup B| = 7\).
+Uma contagem direta dos elementos de \(A \cup B = \\{1, 2, 3, 4, 6, 8, 10\\}\) confirma que \(|A \cup B| = 7\).
 
-Lastly, we compute the symmetric difference and check how it relates to the other operations.
+Por fim, calculamos a diferença simétrica e verificamos como ela se relaciona com as outras operações.
 
 \[
 A \triangle B = (A \setminus B) \cup (B \setminus A)
 \]
 
-The two differences are \(A \setminus B = \\{1, 3\\}\) and \(B \setminus A = \\{8, 10\\}\), giving:
+As duas diferenças são \(A \setminus B = \\{1, 3\\}\) e \(B \setminus A = \\{8, 10\\}\), dando:
 
 \[
 A \triangle B = \\{1, 3, 8, 10\\}
 \]
 
-The same result can be obtained through the equivalent characterisation that uses union and intersection:
+O mesmo resultado pode ser obtido por meio da caracterização equivalente que usa união e interseção:
 
 \[
 \begin{align}
@@ -343,49 +343,49 @@ The same result can be obtained through the equivalent characterisation that use
 \]
 
 
-## Cartesian product
+## Produto cartesiano
 
-Given two sets \(A\) and \(B\), the Cartesian product \(A \times B\) is the set of all ordered pairs \((a, b)\) such that \(a\) belongs to \(A\) and \(b\) belongs to \(B\):
+Dados dois conjuntos \(A\) e \(B\), o produto cartesiano \(A \times B\) é o conjunto de todos os pares ordenados \((a, b)\) tais que \(a\) pertence a \(A\) e \(b\) pertence a \(B\):
 
 \[
 A \times B = \\{(a, b) \mid a \in A, \\, b \in B\\}
 \]
 
-An ordered pair is asymmetric: \((a, b)\) differs from \((b, a)\) if \(a\) and \(b\) are not the same. Two ordered pairs are equal if and only if their corresponding components are equal, as expressed by the following condition:
+Um par ordenado é assimétrico: \((a, b)\) difere de \((b, a)\) se \(a\) e \(b\) não forem iguais. Dois pares ordenados são iguais se e somente se suas componentes correspondentes são iguais, como expresso pela seguinte condição:
 
 \[
-(a, b) = (a', b') \iff a = a' \text{ and } b = b'
+(a, b) = (a', b') \iff a = a' \text{ e } b = b'
 \]
 
-In general \(A \times B\) and \(B \times A\) are not the same. If set \(A\) contains \(m\) elements and set \(B\) contains \(n\) elements, then \(A \times B\) contains \(mn\) elements. For example \(\mathbb{R} \times \mathbb{R}\), which represents the set of all pairs of real numbers corresponding to the Cartesian plane, contains \(\mathbb{R}^2\) elements.
+Em geral \(A \times B\) e \(B \times A\) não são iguais. Se o conjunto \(A\) contém \(m\) elementos e o conjunto \(B\) contém \(n\) elementos, então \(A \times B\) contém \(mn\) elementos. Por exemplo, \(\mathbb{R} \times \mathbb{R}\), que representa o conjunto de todos os pares de números reais correspondentes ao plano cartesiano, contém \(\mathbb{R}^2\) elementos.
 
-Given the sets \(A_1, A_2, \ldots, A_n\), their Cartesian product is the set of all ordered \(n\)-tuples:
+Dados os conjuntos \(A_1, A_2, \ldots, A_n\), seu produto cartesiano é o conjunto de todas as \(n\)-uplas ordenadas:
 
 \[
-A_1 \times A_2 \times \cdots \times A_n = \\{(a_1, a_2, \ldots, a_n) \mid a_i \in A_i \\, \text{for each } \\, i = 1, \ldots, n\\}
+A_1 \times A_2 \times \cdots \times A_n = \\{(a_1, a_2, \ldots, a_n) \mid a_i \in A_i \\, \text{para cada } \\, i = 1, \ldots, n\\}
 \]
 
-An \(n\)-tuple \((a_1, \ldots, a_n)\) is an ordered sequence of \(n\) elements, and two \(n\)-tuples are equal if and only if all corresponding components are equal. If all sets are identical, that is, \(A_i = A\) for every \(i\), the product is \(A^n\). The space \(\mathbb{R}^n\) is the \(n\)-fold Cartesian product of \(\mathbb{R}\) with itself, and its elements are \(n\)-tuples of real numbers.
+Uma \(n\)-upla \((a_1, \ldots, a_n)\) é uma sequência ordenada de \(n\) elementos, e duas \(n\)-uplas são iguais se e somente se todas as componentes correspondentes são iguais. Se todos os conjuntos são idênticos, isto é, \(A_i = A\) para todo \(i\), o produto é \(A^n\). O espaço \(\mathbb{R}^n\) é o produto cartesiano de \(\mathbb{R}\) por ele mesmo \(n\) vezes, e seus elementos são \(n\)-uplas de números reais.
 
 
-## The ordered pair
+## O par ordenado
 
-The discussion so far has treated the ordered pair \((a, b)\) as an intuitive notion, namely a pair of objects in which the first component is \(a\) and the second is \(b\). In formal terms, the ordered pair can be defined set-theoretically as a set containing two elements:
+A discussão até aqui tratou o par ordenado \((a, b)\) como uma noção intuitiva, ou seja, um par de objetos em que a primeira componente é \(a\) e a segunda é \(b\). Em termos formais, o par ordenado pode ser definido na teoria dos conjuntos como um conjunto contendo dois elementos:
 
 \[
 (a, b) = \\{\\{a\\}, \\, \\{a, b\\}\\}
 \]
 
-The term \(\\{a\\}\) is the singleton, and \(\\{a, b\\}\) is the unordered pair. The element \(a\) appears in both, whereas \(b\) appears only in one. This definition is justified by the following result:
+O termo \(\\{a\\}\) é o conjunto unitário, e \(\\{a, b\\}\) é o par não ordenado. O elemento \(a\) aparece em ambos, enquanto \(b\) aparece apenas em um. Essa definição se justifica pelo seguinte resultado:
 
 \[
-(a, b) = (c, d) \implies a = c \text{ and } b = d
+(a, b) = (c, d) \implies a = c \text{ e } b = d
 \]
 
-To verify this property, suppose \(\\{\\{a\\}, \\{a, b\\}\\} = \\{\\{c\\}, \\{c, d\\}\\}\). We have two cases, depending on whether \(a = b\) or \(a \neq b\).
+Para verificar essa propriedade, suponha \(\\{\\{a\\}, \\{a, b\\}\\} = \\{\\{c\\}, \\{c, d\\}\\}\). Temos dois casos, dependendo de \(a = b\) ou \(a \neq b\).
 
-In the first case, when \(a = b\) we have \(\\{a, b\\} = \\{a\\}\), so the left-hand side becomes \(\\{\\{a\\}\\}\), a singleton set. For equality, the right-hand side must also be a singleton, which requires \(\\{c\\} = \\{c, d\\}\), implying \(c = d\). The single element on each side must coincide, so \(\\{a\\} = \\{c\\}\), and thus \(a = c\). Therefore, since \(b = a = c = d\), it follows that \(a = c\) and \(b = d\).
+No primeiro caso, quando \(a = b\), temos \(\\{a, b\\} = \\{a\\}\), então o lado esquerdo se torna \(\\{\\{a\\}\\}\), um conjunto unitário. Para a igualdade, o lado direito também deve ser um conjunto unitário, o que exige \(\\{c\\} = \\{c, d\\}\), implicando \(c = d\). O único elemento de cada lado deve coincidir, então \(\\{a\\} = \\{c\\}\), e portanto \(a = c\). Logo, como \(b = a = c = d\), segue que \(a = c\) e \(b = d\).
 
-If \(a \neq b\), then the left-hand side contains two distinct elements: \(\\{a\\}\) and \(\\{a, b\\}\). The singleton \(\\{a\\}\) must correspond to either \(\\{c\\}\) or \(\\{c, d\\}\) on the right-hand side. If \(\\{a\\} = \\{c, d\\}\), then \(c = d = a\), which would make \(\\{c\\} = \\{c, d\\}\), resulting in a singleton on the right, contradicting the presence of two distinct elements on the left. Therefore, \(\\{a\\} = \\{c\\}\), so \(a = c\). It follows that \(\\{a, b\\} = \\{c, d\\} = \\{a, d\\}\), and since \(a \neq b\), it must be that \(b = d\).
+Se \(a \neq b\), então o lado esquerdo contém dois elementos distintos: \(\\{a\\}\) e \(\\{a, b\\}\). O conjunto unitário \(\\{a\\}\) deve corresponder a \(\\{c\\}\) ou a \(\\{c, d\\}\) no lado direito. Se \(\\{a\\} = \\{c, d\\}\), então \(c = d = a\), o que faria \(\\{c\\} = \\{c, d\\}\), resultando em um conjunto unitário no lado direito, contradizendo a presença de dois elementos distintos no lado esquerdo. Portanto, \(\\{a\\} = \\{c\\}\), então \(a = c\). Segue que \(\\{a, b\\} = \\{c, d\\} = \\{a, d\\}\), e como \(a \neq b\), deve ser que \(b = d\).
 
-In both cases, \(a = c\) and \(b = d\), as required. The converse is straightforward, since if \(a = c\) and \(b = d\) then the two sets are identical by substitution.
+Em ambos os casos, \(a = c\) e \(b = d\), como requerido. A recíproca é direta, pois se \(a = c\) e \(b = d\), então os dois conjuntos são idênticos por substituição.

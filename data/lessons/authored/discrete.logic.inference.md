@@ -1,21 +1,21 @@
-# Valid argument forms and fallacies
+# Formas de argumento válidas e falácias
 
-An argument is a list of premises and a conclusion, and it is **valid** when every assignment that makes the premises true also makes the conclusion true. Validity says nothing about whether the premises happen to be true: it is a claim about the shape of the inference.
+Um argumento é uma lista de premissas e uma conclusão, e é **válido** quando toda atribuição que torna as premissas verdadeiras também torna a conclusão verdadeira. A validade nada diz sobre se as premissas são de fato verdadeiras: é uma afirmação sobre a forma da inferência.
 
-## Valid forms
+## Formas válidas
 
-Two forms carry most of the work. **Modus ponens** has premises \(p \to q\) and \(p\), and concludes \(q\). **Modus tollens** has premises \(p \to q\) and \(\lnot q\), and concludes \(\lnot p\). Both are valid for the same reason: the implication rules out exactly one case, \(p\) true with \(q\) false, so ruling out either half of that case forces the other.
+Duas formas fazem a maior parte do trabalho. O **modus ponens** tem premissas \(p \to q\) e \(p\), e conclui \(q\). O **modus tollens** tem premissas \(p \to q\) e \(\lnot q\), e conclui \(\lnot p\). Ambos são válidos pelo mesmo motivo: a implicação exclui exatamente um caso, \(p\) verdadeiro com \(q\) falso, então excluir qualquer uma das metades desse caso força a outra.
 
-Disjunctive syllogism, \(p \lor q\) with \(\lnot p\) concluding \(q\), is the third form worth naming. Each is a truth-table fact before it is a rule of reasoning.
+O silogismo disjuntivo, \(p \lor q\) com \(\lnot p\) concluindo \(q\), é a terceira forma que vale a pena nomear. Cada uma é um fato de tabela-verdade antes de ser uma regra de raciocínio.
 
-## The two fallacies
+## As duas falácias
 
-**Affirming the consequent** takes \(p \to q\) and \(q\) and concludes \(p\). It is invalid: \(q\) may be true because of something else. Rain makes the ground wet, and a sprinkler does too, so "the ground is wet" does not establish rain.
+A **afirmação do consequente** toma \(p \to q\) e \(q\) e conclui \(p\). É inválida: \(q\) pode ser verdadeiro por causa de outra coisa. A chuva molha o chão, e um aspersor também, então "o chão está molhado" não estabelece chuva.
 
-**Denying the antecedent** takes \(p \to q\) and \(\lnot p\) and concludes \(\lnot q\). It is invalid for the same reason in the other direction: the implication says nothing about what happens when \(p\) is false.
+A **negação do antecedente** toma \(p \to q\) e \(\lnot p\) e conclui \(\lnot q\). É inválida pelo mesmo motivo na direção oposta: a implicação nada diz sobre o que acontece quando \(p\) é falso.
 
-## Reading an argument
+## Lendo um argumento
 
-To classify an argument, write it in the standard form and match it against the forms you know. Premises "if the machine is on then the light is green" and "the light is green", with conclusion "the machine is on", match affirming the consequent: it is invalid, and one counterexample assignment, machine off, light green, satisfies both premises and falsifies the conclusion.
+Para classificar um argumento, escreva-o na forma padrão e compare-o com as formas que você conhece. As premissas "se a máquina está ligada então a luz está verde" e "a luz está verde", com conclusão "a máquina está ligada", correspondem à afirmação do consequente: é inválido, e uma atribuição como contraexemplo, máquina desligada, luz verde, satisfaz ambas as premissas e falsifica a conclusão.
 
-The same two premises with the conclusion "if the light is not green then the machine is off" is the contrapositive of the first premise, and that argument is valid because it restates the premise.
+As mesmas duas premissas com a conclusão "se a luz não está verde então a máquina está desligada" é a contrapositiva da primeira premissa, e esse argumento é válido porque apenas reafirma a premissa.

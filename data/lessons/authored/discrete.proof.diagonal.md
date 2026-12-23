@@ -1,21 +1,21 @@
-# Cantor's diagonal argument
+# O argumento diagonal de Cantor
 
-Cantor's diagonal argument shows that the real numbers cannot be listed. Given any listing, a number is constructed to differ from the \(n\)-th entry at the \(n\)-th digit.
+O argumento diagonal de Cantor mostra que os números reais não podem ser listados. Dada qualquer listagem, constrói-se um número que difere da \(n\)-ésima entrada no \(n\)-ésimo dígito.
 
-## Assuming a listing
+## Supondo uma listagem
 
-Suppose every real in an interval appears in a sequence. Write each expansion as a digit string and arrange them in rows.
+Suponha que todo real de um intervalo apareça em uma sequência. Escreva cada expansão como uma sequência de dígitos e organize-as em linhas.
 
-## The diagonal
+## A diagonal
 
-Change the \(n\)-th digit of the \(n\)-th row, choosing a digit different from 9 to avoid the ambiguity of trailing nines. The resulting string is not any row.
+Altere o \(n\)-ésimo dígito da \(n\)-ésima linha, escolhendo um dígito diferente de 9 para evitar a ambiguidade dos noves finais. A sequência resultante não é nenhuma das linhas.
 
-## The contradiction
+## A contradição
 
-The constructed number differs from every listed number at one digit, so the listing was incomplete. No listing can exist.
+O número construído difere de todo número listado em um dígito, logo a listagem estava incompleta. Nenhuma listagem pode existir.
 
-To check your understanding, enumerate the rows, change the diagonal digit and compare with every row.
+Para verificar sua compreensão, enumere as linhas, altere o dígito da diagonal e compare com cada linha.
 
-Diagonalisation is a general technique for proving that a set cannot be enumerated. It later reappears in the halting problem and in the time hierarchy theorem.
+A diagonalização é uma técnica geral para provar que um conjunto não pode ser enumerado. Ela reaparece mais tarde no problema da parada e no teorema da hierarquia de tempo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

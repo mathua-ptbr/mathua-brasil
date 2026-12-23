@@ -1,17 +1,17 @@
-# Lattice paths
+# Caminhos em reticulado
 
-## Shortest paths on a grid
+## Caminhos mais curtos em uma grade
 
-A shortest path from \((0,0)\) to \((m,n)\) that steps only right and up uses exactly \(m\) right steps and \(n\) up steps, in some order. Choosing which of the \(m+n\) positions hold the right steps determines the path, so the number is
+Um caminho mais curto de \((0,0)\) até \((m,n)\) que dá passos apenas para a direita e para cima usa exatamente \(m\) passos para a direita e \(n\) passos para cima, em alguma ordem. Escolher quais das \(m+n\) posições contêm os passos para a direita determina o caminho, então o número é
 
 \[\binom{m+n}{m}.\]
 
-To \((3,2)\) there are \(\binom{5}{3} = 10\) paths.
+Até \((3,2)\) há \(\binom{5}{3} = 10\) caminhos.
 
-## Words and paths
+## Palavras e caminhos
 
-The same count is the number of words with \(m\) of one letter and \(n\) of another, which is the simplest case of the multinomial coefficient. The correspondence between paths and words is what makes lattice paths the usual model for a counting problem that looks geometric.
+A mesma contagem é o número de palavras com \(m\) de uma letra e \(n\) de outra, que é o caso mais simples do coeficiente multinomial. A correspondência entre caminhos e palavras é o que faz dos caminhos em reticulado o modelo usual para um problema de contagem que parece geométrico.
 
-## Paths that stay on one side
+## Caminhos que permanecem de um lado
 
-If a path may not cross the diagonal, the count changes from a binomial coefficient to a Catalan number: the paths from \((0,0)\) to \((n,n)\) that never rise above the diagonal are the \(n\)th Catalan number, by the reflection principle. That is the same reflection that counts balanced strings of parentheses, seen as a picture rather than as a word.
+Se um caminho não pode cruzar a diagonal, a contagem muda de um coeficiente binomial para um número de Catalan: os caminhos de \((0,0)\) até \((n,n)\) que nunca sobem acima da diagonal são o \(n\)-ésimo número de Catalan, pelo princípio da reflexão. É a mesma reflexão que conta cadeias balanceadas de parênteses, vista como figura em vez de como palavra.

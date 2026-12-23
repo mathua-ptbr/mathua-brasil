@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quantifier order",
-    "section": "Quantifier order",
+    "label": "Ordem dos quantificadores",
+    "section": "Ordem dos quantificadores",
     "subgoals": [
-      "Read quantifiers left to right",
-      "Say which variable may depend on which",
-      "State the one-directional implication"
+      "Ler os quantificadores da esquerda para a direita",
+      "Dizer qual variável pode depender de qual",
+      "Enunciar a implicação em um único sentido"
     ]
   },
   {
-    "label": "Negating a quantified statement",
-    "section": "Negating a quantified statement",
+    "label": "Negação de uma sentença quantificada",
+    "section": "Negar uma afirmação quantificada",
     "subgoals": [
-      "Flip each quantifier",
-      "Negate the inner relation",
-      "Keep the order of the variables"
+      "Inverter cada quantificador",
+      "Negar a relação interna",
+      "Manter a ordem das variáveis"
     ]
   },
   {
-    "label": "What the order costs",
-    "section": "What the order costs",
+    "label": "O que a ordem custa",
+    "section": "O que a ordem custa",
     "subgoals": [
-      "See why a witness may depend on x",
-      "See why a uniform witness needs a proof",
-      "Use the order to test a claim"
+      "Ver por que uma testemunha pode depender de x",
+      "Ver por que uma testemunha uniforme exige uma prova",
+      "Usar a ordem para testar uma afirmação"
     ]
   }
 ]

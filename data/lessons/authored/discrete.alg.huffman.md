@@ -1,21 +1,21 @@
-# Huffman coding
+# Codificação de Huffman
 
-Huffman coding builds an optimal prefix code by repeatedly merging the two least frequent symbols. The merged node's frequency is their sum, and the final tree is read as binary code words.
+A codificação de Huffman constrói um código de prefixo ótimo ao mesclar repetidamente os dois símbolos menos frequentes. A frequência do nó mesclado é a soma delas, e a árvore final é lida como palavras-código binárias.
 
-## The greedy merge
+## A mesclagem gulosa
 
-Start with one leaf per symbol weighted by frequency. Merge the two smallest weights, insert the parent, and repeat until one root remains.
+Comece com uma folha por símbolo, ponderada pela frequência. Mescle os dois menores pesos, insira o pai e repita até que reste uma única raiz.
 
-## Prefix codes
+## Códigos de prefixo
 
-Leaves carry symbols, so no code word is a prefix of another. A stream can therefore be decoded without separators.
+As folhas carregam os símbolos, então nenhuma palavra-código é prefixo de outra. Assim, um fluxo pode ser decodificado sem separadores.
 
-## Optimality
+## Otimalidade
 
-An exchange argument shows that the two least frequent symbols may be placed at maximum depth, which justifies each greedy merge.
+Um argumento de troca mostra que os dois símbolos menos frequentes podem ser colocados na profundidade máxima, o que justifica cada mesclagem gulosa.
 
-To check your understanding, take two smallest weights, place symbols at leaves and exchange the deepest pair.
+Para verificar sua compreensão, tome os dois menores pesos, coloque os símbolos nas folhas e troque o par mais profundo.
 
-Huffman's tree is optimal among prefix codes for the given frequencies. The algorithm is a clean example of a greedy choice proved by exchange.
+A árvore de Huffman é ótima entre os códigos de prefixo para as frequências dadas. O algoritmo é um exemplo claro de escolha gulosa provada por troca.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

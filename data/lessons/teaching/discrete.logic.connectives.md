@@ -1,207 +1,207 @@
-> Content sourced from [Discrete Mathematics: An Open Introduction, 3rd ed](https://discrete.openmathbooks.org/dmoi3/sec_propositional.html) by Oscar Levin, CC BY-SA 4.0
+> Conteúdo obtido de [Discrete Mathematics: An Open Introduction, 3rd ed](https://discrete.openmathbooks.org/dmoi3/sec_propositional.html) por Oscar Levin, CC BY-SA 4.0
 
-# Propositional Logic
+# Lógica Proposicional
 
-##  Section 3.1 Propositional Logic
+##  Seção 3.1 Lógica Proposicional
 
-######  Investigate!
+######  Investigue!
 
-You stumble upon two trolls playing Stratego®. They tell you:
+Você encontra dois trolls jogando Stratego®. Eles lhe dizem:
 
-> Troll 1: If we are cousins, then we are both knaves.
+> Troll 1: Se somos primos, então ambos somos trapaceiros.
 >
-> Troll 2: We are cousins or we are both knaves.
+> Troll 2: Somos primos ou ambos somos trapaceiros.
 
-Could both trolls be knights? Recall that all trolls are either always-truth-telling knights or always-lying knaves.
+Poderiam os dois trolls ser cavaleiros? Lembre-se de que todos os trolls são ou cavaleiros que sempre dizem a verdade, ou trapaceiros que sempre mentem.
 
-A proposition is simply a statement. Propositional logic studies the ways statements can interact with each other. It is important to remember that propositional logic does not really care about the content of the statements. For example, in terms of propositional logic, the claims, “if the moon is made of cheese then basketballs are round,” and “if spiders have eight legs then Sam walks with a limp” are exactly the same. They are both implications: statements of the form, \(P \imp Q\text{.}\)
+Uma proposição é simplesmente uma afirmação. A lógica proposicional estuda as maneiras pelas quais as afirmações podem interagir entre si. É importante lembrar que a lógica proposicional não se importa realmente com o conteúdo das afirmações. Por exemplo, em termos de lógica proposicional, as afirmações "se a lua é feita de queijo, então as bolas de basquete são redondas" e "se as aranhas têm oito patas, então Sam manca ao andar" são exatamente a mesma coisa. Ambas são implicações: afirmações da forma \(P \imp Q\text{.}\)
 
-###  Subsection Truth Tables
+###  Subseção Tabelas-Verdade
 
-Here’s a question about playing Monopoly:
+Aqui está uma pergunta sobre jogar Banco Imobiliário:
 
-> If you get more doubles than any other player then you will lose, or if you lose then you must have bought the most properties.
+> Se você tirar mais duplas do que qualquer outro jogador, então você vai perder, ou se você perder, então você deve ter comprado o maior número de propriedades.
 
-True or false? We will answer this question, and won’t need to know anything about Monopoly. Instead we will look at the logical _form_ of the statement.
+Verdadeiro ou falso? Vamos responder a essa pergunta e não precisaremos saber nada sobre Banco Imobiliário. Em vez disso, vamos olhar para a _forma_ lógica da afirmação.
 
-We need to decide when the statement \((P \imp Q) \vee (Q \imp R)\) is true. Using the definitions of the connectives in Section 0.2, we see that for this to be true, either \(P \imp Q\) must be true or \(Q \imp R\) must be true (or both). Those are true if either \(P\) is false or \(Q\) is true (in the first case) and \(Q\) is false or \(R\) is true (in the second case). So—yeah, it gets kind of messy. Luckily, we can make a chart to keep track of all the possibilities. Enter truth tables. The idea is this: on each row, we list a possible combination of T’s and F’s (for true and false) for each of the sentential variables, and then mark down whether the statement in question is true or false in that case. We do this for every possible combination of T’s and F’s. Then we can clearly see in which cases the statement is true or false. For complicated statements, we will first fill in values for each part of the statement, as a way of breaking up our task into smaller, more manageable pieces.
+Precisamos decidir quando a afirmação \((P \imp Q) \vee (Q \imp R)\) é verdadeira. Usando as definições dos conectivos da Seção 0.2, vemos que, para que isso seja verdadeiro, ou \(P \imp Q\) deve ser verdadeiro, ou \(Q \imp R\) deve ser verdadeiro (ou ambos). Essas são verdadeiras se ou \(P\) é falso ou \(Q\) é verdadeiro (no primeiro caso) e \(Q\) é falso ou \(R\) é verdadeiro (no segundo caso). Então — é, fica meio confuso. Felizmente, podemos fazer uma tabela para acompanhar todas as possibilidades. Entram as tabelas-verdade. A ideia é esta: em cada linha, listamos uma combinação possível de V's e F's (para verdadeiro e falso) para cada uma das variáveis sentenciais, e então marcamos se a afirmação em questão é verdadeira ou falsa naquele caso. Fazemos isso para cada combinação possível de V's e F's. Então podemos ver claramente em quais casos a afirmação é verdadeira ou falsa. Para afirmações complicadas, primeiro preencheremos os valores de cada parte da afirmação, como uma forma de dividir nossa tarefa em partes menores e mais gerenciáveis.
 
-Since the truth value of a statement is completely determined by the truth values of its parts and how they are connected, all you really need to know is the truth tables for each of the logical connectives. Here they are:
+Como o valor-verdade de uma afirmação é completamente determinado pelos valores-verdade de suas partes e por como elas estão conectadas, tudo o que você realmente precisa saber são as tabelas-verdade de cada um dos conectivos lógicos. Aqui estão elas:
 
 \(P\) | \(Q\) | \(P\wedge Q\)
 ---|---|---
-T | T | T
-T | F | F
-F | T | F
+V | V | V
+V | F | F
+F | V | F
 F | F | F
 
 \(P\) | \(Q\) | \(P\vee Q\)
 ---|---|---
-T | T | T
-T | F | T
-F | T | T
+V | V | V
+V | F | V
+F | V | V
 F | F | F
 
 \(P\) | \(Q\) | \(P\imp Q\)
 ---|---|---
-T | T | T
-T | F | F
-F | T | T
-F | F | T
+V | V | V
+V | F | F
+F | V | V
+F | F | V
 
 \(P\) | \(Q\) | \(P\iff Q\)
 ---|---|---
-T | T | T
-T | F | F
-F | T | F
-F | F | T
+V | V | V
+V | F | F
+F | V | F
+F | F | V
 
-The truth table for negation looks like this:
+A tabela-verdade da negação é assim:
 
 \(P\) | \(\neg P\)
 ---|---
-T | F
-F | T
+V | F
+F | V
 
-None of these truth tables should come as a surprise; they are all just restating the definitions of the connectives. Let’s try another one.
+Nenhuma dessas tabelas-verdade deve ser uma surpresa; todas são apenas reafirmações das definições dos conectivos. Vamos tentar outra.
 
-####  Example 3.1.1.
+####  Exemplo 3.1.1.
 
-Make a truth table for the statement \(\neg P \vee Q\text{.}\)
+Faça uma tabela-verdade para a afirmação \(\neg P \vee Q\text{.}\)
 
-Now let’s answer our question about monopoly:
+Agora vamos responder à nossa pergunta sobre o Banco Imobiliário:
 
-####  Example 3.1.2.
+####  Exemplo 3.1.2.
 
-Analyze the statement, “if you get more doubles than any other player you will lose, or that if you lose you must have bought the most properties,” using truth tables.
+Analise a afirmação "se você tirar mais duplas do que qualquer outro jogador, você vai perder, ou que se você perder, você deve ter comprado o maior número de propriedades", usando tabelas-verdade.
 
-The statement about monopoly is an example of a tautology, a statement which is true on the basis of its logical form alone. Tautologies are always true but they don’t tell us much about the world. No knowledge about monopoly was required to determine that the statement was true. In fact, it is equally true that “If the moon is made of cheese, then Elvis is still alive, or if Elvis is still alive, then unicorns have 5 legs.”
+A afirmação sobre o Banco Imobiliário é um exemplo de tautologia, uma afirmação que é verdadeira com base apenas em sua forma lógica. As tautologias são sempre verdadeiras, mas não nos dizem muito sobre o mundo. Nenhum conhecimento sobre o Banco Imobiliário foi necessário para determinar que a afirmação era verdadeira. De fato, é igualmente verdadeiro que "Se a lua é feita de queijo, então Elvis ainda está vivo, ou se Elvis ainda está vivo, então os unicórnios têm 5 patas."
 
-###  Subsection Logical Equivalence
+###  Subseção Equivalência Lógica
 
-You might have noticed in Example 3.1.1 that the final column in the truth table for \(\neg P \vee Q\) is identical to the final column in the truth table for \(P \imp Q\text{:}\)
+Você deve ter notado no Exemplo 3.1.1 que a coluna final da tabela-verdade de \(\neg P \vee Q\) é idêntica à coluna final da tabela-verdade de \(P \imp Q\text{:}\)
 
 \(P\) | \(Q\) | \(P \imp Q\) | \(\neg P \vee Q\)
 ---|---|---|---
-T | T | T | T
-T | F | F | F
-F | T | T | T
-F | F | T | T
+V | V | V | V
+V | F | F | F
+F | V | V | V
+F | F | V | V
 
-This says that no matter what \(P\) and \(Q\) are, the statements \(\neg P \vee Q\) and \(P \imp Q\) either both true or both false. We therefore say these statements are logically equivalent.
+Isso diz que, não importa o que \(P\) e \(Q\) sejam, as afirmações \(\neg P \vee Q\) e \(P \imp Q\) são ambas verdadeiras ou ambas falsas. Dizemos, portanto, que essas afirmações são logicamente equivalentes.
 
-#### Logical Equivalence.
+#### Equivalência Lógica.
 
-Two (molecular) statements \(P\) and \(Q\) are logically equivalent provided \(P\) is true precisely when \(Q\) is true. That is, \(P\) and \(Q\) have the same truth value under any assignment of truth values to their atomic parts.
+Duas afirmações (moleculares) \(P\) e \(Q\) são logicamente equivalentes desde que \(P\) seja verdadeira precisamente quando \(Q\) for verdadeira. Isto é, \(P\) e \(Q\) têm o mesmo valor-verdade sob qualquer atribuição de valores-verdade às suas partes atômicas.
 
-To verify that two statements are logically equivalent, you can make a truth table for each and check whether the columns for the two statements are identical.
+Para verificar que duas afirmações são logicamente equivalentes, você pode fazer uma tabela-verdade para cada uma e verificar se as colunas das duas afirmações são idênticas.
 
-Recognizing two statements as logically equivalent can be very helpful. Rephrasing a mathematical statement can often lend insight into what it is saying, or how to prove or refute it. By using truth tables we can systematically verify that two statements are indeed logically equivalent.
+Reconhecer duas afirmações como logicamente equivalentes pode ser muito útil. Reformular uma afirmação matemática frequentemente pode trazer compreensão sobre o que ela está dizendo, ou sobre como prová-la ou refutá-la. Usando tabelas-verdade, podemos verificar sistematicamente que duas afirmações são de fato logicamente equivalentes.
 
-####  Example 3.1.3.
+####  Exemplo 3.1.3.
 
-Are the statements, “it will not rain or snow” and “it will not rain and it will not snow” logically equivalent?
+As afirmações "não vai chover nem nevar" e "não vai chover e não vai nevar" são logicamente equivalentes?
 
-Notice that this example gives us a way to “distribute” a negation over a disjunction (an “or”). We have a similar rule for distributing over conjunctions (“and”s):
+Observe que este exemplo nos dá uma maneira de "distribuir" uma negação sobre uma disjunção (um "ou"). Temos uma regra semelhante para distribuir sobre conjunções ("e"s):
 
-#### De Morgan’s Laws.
+#### Leis de De Morgan.
 
 $$
-\neg(P \wedge Q) \text{ is logically equivalent to } \neg P \vee \neg Q\text{.}
+\neg(P \wedge Q) \text{ é logicamente equivalente a } \neg P \vee \neg Q\text{.}
 $$ $$
-\neg(P \vee Q) \text{ is logically equivalent to } \neg P \wedge \neg Q\text{.}
+\neg(P \vee Q) \text{ é logicamente equivalente a } \neg P \wedge \neg Q\text{.}
 $$
 
-This suggests there might be a sort of “algebra” you could apply to statements (okay, there is: it is called _Boolean algebra_) to transform one statement into another. We can start collecting useful examples of logical equivalence, and apply them in succession to a statement, instead of writing out a complicated truth table.
+Isso sugere que pode haver uma espécie de "álgebra" que você poderia aplicar às afirmações (ok, existe: chama-se _álgebra booleana_) para transformar uma afirmação em outra. Podemos começar a coletar exemplos úteis de equivalência lógica e aplicá-los em sequência a uma afirmação, em vez de escrever uma tabela-verdade complicada.
 
-De Morgan’s laws do not do not directly help us with implications, but as we saw above, every implication can be written as a disjunction:
+As leis de De Morgan não nos ajudam diretamente com implicações, mas, como vimos acima, toda implicação pode ser escrita como uma disjunção:
 
-#### Implications are Disjunctions.
-
-$$
-P \imp Q \text{ is logically equivalent to } \neg P \vee Q\text{.}
-$$
-
-Example: “If a number is a multiple of 4, then it is even” is equivalent to, “a number is not a multiple of 4 or (else) it is even.”
-
-With this and De Morgan’s laws, you can take any statement and _simplify_ it to the point where negations are only being applied to atomic propositions. Well, actually not, because you could get multiple negations stacked up. But this can be easily dealt with:
-
-#### Double Negation.
+#### Implicações são Disjunções.
 
 $$
-\neg \neg P \text{ is logically equivalent to } P\text{.}
+P \imp Q \text{ é logicamente equivalente a } \neg P \vee Q\text{.}
 $$
 
-Example: “It is not the case that \(c\) is not odd” means “\(c\) is odd.”
+Exemplo: "Se um número é múltiplo de 4, então ele é par" é equivalente a "um número não é múltiplo de 4 ou (então) ele é par."
 
-Let’s see how we can apply the equivalences we have encountered so far.
+Com isso e as leis de De Morgan, você pode pegar qualquer afirmação e _simplificá-la_ até o ponto em que as negações estejam sendo aplicadas apenas a proposições atômicas. Bem, na verdade não, porque você poderia obter múltiplas negações empilhadas. Mas isso pode ser facilmente resolvido:
 
-####  Example 3.1.4.
-
-Prove that the statements \(\neg(P \imp Q)\) and \(P\wedge \neg Q\) are logically equivalent without using truth tables.
-
-Notice that the above example illustrates that the negation of an implication is NOT an implication: it is a conjunction! We saw this before, in Section 0.2, but it is so important and useful, it warants a second blue box here:
-
-#### Negation of an Implication.
-
-The negation of an implication is a conjunction:
+#### Dupla Negação.
 
 $$
-\neg(P \imp Q) \text{ is logically equivalent to } P \wedge \neg Q\text{.}
+\neg \neg P \text{ é logicamente equivalente a } P\text{.}
 $$
 
-That is, the only way for an implication to be false is for the hypothesis to be true _AND_ the conclusion to be false.
+Exemplo: "Não é o caso que \(c\) não é ímpar" significa "\(c\) é ímpar."
 
-To verify that two statements are logically equivalent, you can use truth tables or a sequence of logically equivalent replacements. The truth table method, although cumbersome, has the advantage that it can verify that two statements are NOT logically equivalent.
+Vamos ver como podemos aplicar as equivalências que encontramos até agora.
 
-####  Example 3.1.5.
+####  Exemplo 3.1.4.
 
-Are the statements \((P \vee Q) \imp R\) and \((P \imp R) \vee (Q \imp R)\) logically equivalent?
+Prove que as afirmações \(\neg(P \imp Q)\) e \(P\wedge \neg Q\) são logicamente equivalentes sem usar tabelas-verdade.
 
-###  Subsection Deductions
+Observe que o exemplo acima ilustra que a negação de uma implicação NÃO é uma implicação: é uma conjunção! Vimos isso antes, na Seção 0.2, mas é tão importante e útil que merece uma segunda caixa azul aqui:
 
-######  Investigate!
+#### Negação de uma Implicação.
 
-Holmes owns two suits: one black and one tweed. He always wears either a tweed suit or sandals. Whenever he wears his tweed suit and a purple shirt, he chooses to not wear a tie. He never wears the tweed suit unless he is also wearing either a purple shirt or sandals. Whenever he wears sandals, he also wears a purple shirt. Yesterday, Holmes wore a bow tie. What else did he wear?
+A negação de uma implicação é uma conjunção:
 
-Earlier we claimed that the following was a valid argument:
+$$
+\neg(P \imp Q) \text{ é logicamente equivalente a } P \wedge \neg Q\text{.}
+$$
 
-> If Edith eats her vegetables, then she can have a cookie. Edith ate her vegetables. Therefore Edith gets a cookie.
+Isto é, a única maneira de uma implicação ser falsa é que a hipótese seja verdadeira _E_ a conclusão seja falsa.
 
-How do we know this is valid? Let’s look at the form of the statements. Let \(P\) denote “Edith eats her vegetables” and \(Q\) denote “Edith can have a cookie.” The logical form of the argument is then:
+Para verificar que duas afirmações são logicamente equivalentes, você pode usar tabelas-verdade ou uma sequência de substituições logicamente equivalentes. O método da tabela-verdade, embora trabalhoso, tem a vantagem de poder verificar que duas afirmações NÃO são logicamente equivalentes.
+
+####  Exemplo 3.1.5.
+
+As afirmações \((P \vee Q) \imp R\) e \((P \imp R) \vee (Q \imp R)\) são logicamente equivalentes?
+
+###  Subseção Deduções
+
+######  Investigue!
+
+Holmes possui dois ternos: um preto e um de tweed. Ele sempre usa ou um terno de tweed ou sandálias. Sempre que usa seu terno de tweed e uma camisa roxa, ele escolhe não usar gravata. Ele nunca usa o terno de tweed a menos que também esteja usando ou uma camisa roxa ou sandálias. Sempre que usa sandálias, também usa uma camisa roxa. Ontem, Holmes usou uma gravata borboleta. O que mais ele usou?
+
+Anteriormente, afirmamos que o seguinte era um argumento válido:
+
+> Se Edith come seus legumes, então ela pode comer um biscoito. Edith comeu seus legumes. Portanto, Edith ganha um biscoito.
+
+Como sabemos que isso é válido? Vamos olhar para a forma das afirmações. Seja \(P\) a afirmação "Edith come seus legumes" e \(Q\) a afirmação "Edith pode comer um biscoito." A forma lógica do argumento é então:
 
 | \(P \imp Q\)
 ---|---
 | \(P\)
 \(\therefore\) | \(Q\)
 
-This is an example of a deduction rule, an argument form which is always valid. This one is a particularly famous rule called _modus ponens_. Are you convinced that it is a valid deduction rule? If not, consider the following truth table:
+Este é um exemplo de regra de dedução, uma forma de argumento que é sempre válida. Esta é uma regra particularmente famosa chamada _modus ponens_. Você está convencido de que é uma regra de dedução válida? Se não, considere a seguinte tabela-verdade:
 
 \(P\) | \(Q\) | \(P\imp Q\)
 ---|---|---
-T | T | T
-T | F | F
-F | T | T
-F | F | T
+V | V | V
+V | F | F
+F | V | V
+F | F | V
 
-This is just the truth table for \(P \imp Q\text{,}\) but what matters here is that all the lines in the deduction rule have their own column in the truth table. Remember that an argument is valid provided the conclusion must be true given that the premises are true. The premises in this case are \(P \imp Q\) and \(P\text{.}\) Which _rows_ of the truth table correspond to both of these being true? \(P\) is true in the first two rows, and of those, only the first row has \(P \imp Q\) true as well. And lo-and-behold, in this one case, \(Q\) is also true. So if \(P\imp Q\) and \(P\) are both true, we see that \(Q\) must be true as well.
+Esta é apenas a tabela-verdade de \(P \imp Q\text{,}\) mas o que importa aqui é que todas as linhas da regra de dedução têm sua própria coluna na tabela-verdade. Lembre-se de que um argumento é válido desde que a conclusão deva ser verdadeira, dado que as premissas são verdadeiras. As premissas neste caso são \(P \imp Q\) e \(P\text{.}\) Quais _linhas_ da tabela-verdade correspondem a ambas sendo verdadeiras? \(P\) é verdadeira nas duas primeiras linhas e, dessas, apenas a primeira linha tem \(P \imp Q\) verdadeira também. E veja só, neste único caso, \(Q\) também é verdadeira. Então, se \(P\imp Q\) e \(P\) são ambas verdadeiras, vemos que \(Q\) também deve ser verdadeira.
 
-Here are a few more examples.
+Aqui estão mais alguns exemplos.
 
-####  Example 3.1.6.
+####  Exemplo 3.1.6.
 
-Show that
+Mostre que
 
 | \(P \imp Q\)
 ---|---
 | \(\neg P \imp Q\)
 \(\therefore\) | \(Q\)
 
-is a valid deduction rule.
+é uma regra de dedução válida.
 
-####  Example 3.1.7.
+####  Exemplo 3.1.7.
 
-Decide whether
+Decida se
 
 | \(P \imp R\)
 ---|---
@@ -209,50 +209,50 @@ Decide whether
 | \(R\)
 \(\therefore\) | \(P \vee Q\)
 
-is a valid deduction rule.
+é uma regra de dedução válida.
 
-###  Subsection Beyond Propositions
+###  Subseção Além das Proposições
 
-As we saw in Section 0.2, not every statement can be analyzed using logical connectives alone. For example, we might want to work with the statement:
+Como vimos na Seção 0.2, nem toda afirmação pode ser analisada usando apenas conectivos lógicos. Por exemplo, podemos querer trabalhar com a afirmação:
 
-> All primes greater than 2 are odd.
+> Todos os primos maiores que 2 são ímpares.
 
-To write this statement symbolically, we must use quantifiers. We can translate as follows:
+Para escrever essa afirmação simbolicamente, devemos usar quantificadores. Podemos traduzir da seguinte forma:
 
 $$
 \forall x ((P(x) \wedge x \gt 2) \imp O(x))\text{.}
 $$
 
-In this case, we are using \(P(x)\) to denote “\(x\) is prime” and \(O(x)\) to denote “\(x\) is odd.” These are not propositions, since their truth value depends on the input \(x\text{.}\) Better to think of \(P\) and \(O\) as denoting _properties_ of their input. The technical term for these is predicates and when we study them in logic, we need to use predicate logic.
+Neste caso, estamos usando \(P(x)\) para denotar "\(x\) é primo" e \(O(x)\) para denotar "\(x\) é ímpar." Estas não são proposições, pois seu valor-verdade depende da entrada \(x\text{.}\) É melhor pensar em \(P\) e \(O\) como denotando _propriedades_ de sua entrada. O termo técnico para estas é predicados e, quando as estudamos em lógica, precisamos usar lógica de predicados.
 
-It is important to stress that predicate logic _extends_ propositional logic (much in the way quantum mechanics extends classical mechanics). You will notice that our statement above still used the (propositional) logical connectives. Everything that we learned about logical equivalence and deductions still applies. However, predicate logic allows us to analyze statements at a higher resolution, digging down into the individual propositions \(P\text{,}\) \(Q\text{,}\) etc.
+É importante enfatizar que a lógica de predicados _estende_ a lógica proposicional (muito na linha do que a mecânica quântica estende a mecânica clássica). Você notará que nossa afirmação acima ainda usava os conectivos lógicos (proposicionais). Tudo o que aprendemos sobre equivalência lógica e deduções ainda se aplica. No entanto, a lógica de predicados nos permite analisar afirmações em uma resolução mais alta, aprofundando-nos nas proposições individuais \(P\text{,}\) \(Q\text{,}\) etc.
 
-A full treatment of predicate logic is beyond the scope of this text. One reason is that there is no systematic procedure for deciding whether two statements in predicate logic are logically equivalent (i.e., there is no analogue to truth tables here). Rather, we end with a two examples of logical equivalence and deduction, to pique your interest.
+Um tratamento completo da lógica de predicados está além do escopo deste texto. Uma razão é que não há procedimento sistemático para decidir se duas afirmações na lógica de predicados são logicamente equivalentes (isto é, não há análogo às tabelas-verdade aqui). Em vez disso, terminamos com dois exemplos de equivalência lógica e dedução, para despertar seu interesse.
 
-####  Example 3.1.8.
+####  Exemplo 3.1.8.
 
-Suppose we claim that there is no smallest number. We can translate this into symbols as
+Suponha que afirmemos que não existe o menor número. Podemos traduzir isso para símbolos como
 
 $$
 \neg \exists x \forall y (x \le y)
 $$
 
-(literally, “it is not true that there is a number \(x\) such that for all numbers \(y\text{,}\) \(x\) is less than or equal to \(y\)”).
+(literalmente, "não é verdade que existe um número \(x\) tal que, para todos os números \(y\text{,}\) \(x\) é menor ou igual a \(y\)").
 
-However, we know how negation interacts with quantifiers: we can pass a negation over a quantifier by switching the quantifier type (between universal and existential). So the statement above should be _logically equivalent_ to
+No entanto, sabemos como a negação interage com os quantificadores: podemos passar uma negação sobre um quantificador trocando o tipo do quantificador (entre universal e existencial). Então a afirmação acima deve ser _logicamente equivalente_ a
 
 $$
 \forall x \exists y (y \lt x)\text{.}
 $$
 
-Notice that \(y \lt x\) is the negation of \(x \le y\text{.}\) This literally says, “for every number \(x\) there is a number \(y\) which is smaller than \(x\text{.}\)” We see that this is another way to make our original claim.
+Observe que \(y \lt x\) é a negação de \(x \le y\text{.}\) Isso diz literalmente: "para cada número \(x\), existe um número \(y\) que é menor que \(x\text{.}\)" Vemos que esta é outra maneira de fazer nossa afirmação original.
 
-####  Example 3.1.9.
+####  Exemplo 3.1.9.
 
-Can you switch the order of quantifiers? For example, consider the two statements:
+Você pode trocar a ordem dos quantificadores? Por exemplo, considere as duas afirmações:
 
 $$
-\forall x \exists y P(x,y) \qquad \mathrm{ and } \qquad \exists y \forall x P(x,y)\text{.}
+\forall x \exists y P(x,y) \qquad \mathrm{ e } \qquad \exists y \forall x P(x,y)\text{.}
 $$
 
-Are these logically equivalent?
+Estas são logicamente equivalentes?

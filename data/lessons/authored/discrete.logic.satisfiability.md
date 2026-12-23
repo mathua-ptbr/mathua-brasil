@@ -1,21 +1,21 @@
-# Tautologies, contradictions and contingencies
+# Tautologias, contradições e contingências
 
-Every formula in \(n\) variables has a truth table with \(2^n\) rows, and the formula falls into exactly one of three classes depending on which rows satisfy it: **tautology** if all of them do, **contradiction** if none does, and **contingent** if some do and some do not.
+Toda fórmula em \(n\) variáveis tem uma tabela-verdade com \(2^n\) linhas, e a fórmula se enquadra em exatamente uma de três classes, dependendo de quais linhas a satisfazem: **tautologia** se todas a satisfazem, **contradição** se nenhuma a satisfaz, e **contingente** se algumas a satisfazem e outras não.
 
-## The three classes
+## As três classes
 
-The classes are exhaustive and exclusive: a formula cannot be both satisfied by every row and by none, so classifying it is a matter of counting the satisfied rows. The empty distinction is worth stating: a contradiction is not the same as a false statement under one assignment, and a tautology is not simply true under the assignment a learner happened to try.
+As classes são exaustivas e exclusivas: uma fórmula não pode ser satisfeita por todas as linhas e por nenhuma ao mesmo tempo, então classificá-la é uma questão de contar as linhas satisfeitas. Vale destacar a distinção vazia: uma contradição não é o mesmo que uma afirmação falsa sob uma atribuição, e uma tautologia não é simplesmente verdadeira sob a atribuição que o estudante por acaso testou.
 
-Two formulas are logically equivalent exactly when their biconditional is a tautology, which is why classification is the tool behind equivalence.
+Duas fórmulas são logicamente equivalentes exatamente quando seu bicondicional é uma tautologia, e é por isso que a classificação é a ferramenta por trás da equivalência.
 
-## Deciding by truth table
+## Decidir pela tabela-verdade
 
-Write a column for each subformula, then fill the rows. For \((p \land q) \to p\), the antecedent \(p \land q\) is true only in the row where both are true, and \(p\) is true there, so the implication is true in all four rows: a tautology.
+Escreva uma coluna para cada subfórmula e depois preencha as linhas. Para \((p \land q) \to p\), o antecedente \(p \land q\) é verdadeiro apenas na linha em que ambos são verdadeiros, e \(p\) é verdadeiro nessa linha, então a implicação é verdadeira nas quatro linhas: uma tautologia.
 
-For \(p \land \lnot p\), no row makes both conjuncts true, so the formula is false in all four rows: a contradiction. For \(p \to q\), the implication fails only in the row \(p\) true, \(q\) false, so the other three satisfy it: contingent.
+Para \(p \land \lnot p\), nenhuma linha torna ambos os conjuntos verdadeiros, então a fórmula é falsa nas quatro linhas: uma contradição. Para \(p \to q\), a implicação falha apenas na linha em que \(p\) é verdadeiro e \(q\) é falso, então as outras três a satisfazem: contingente.
 
-## Why the classification matters
+## Por que a classificação importa
 
-Classification turns several questions into one. Asking whether a formula is a tautology, whether its negation is a contradiction, and whether it is implied by the empty set of premises are the same question about the same column of the table.
+A classificação transforma várias perguntas em uma só. Perguntar se uma fórmula é uma tautologia, se sua negação é uma contradição e se ela é implicada pelo conjunto vazio de premissas são a mesma pergunta sobre a mesma coluna da tabela.
 
-It also separates two claims that sound alike: "true in this instance" is a statement about a row, and "true in every row" is the classification. A learner who checks one row has checked an instance, not the formula.
+Ela também separa duas afirmações que soam parecidas: "verdadeira neste caso" é uma afirmação sobre uma linha, e "verdadeira em todas as linhas" é a classificação. Um estudante que verifica uma linha verificou um caso, não a fórmula.

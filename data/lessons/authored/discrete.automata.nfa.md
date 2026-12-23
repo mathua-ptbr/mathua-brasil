@@ -1,17 +1,17 @@
-# Nondeterministic finite automata
+# Autômatos finitos não determinísticos
 
-A nondeterministic finite automaton may have several transitions for one symbol and may change state without reading input. Determinisation turns it into an equivalent DFA.
+Um autômato finito não determinístico pode ter várias transições para um mesmo símbolo e pode mudar de estado sem ler entrada. A determinização o transforma em um AFD equivalente.
 
-## States and transitions
+## Estados e transições
 
-An NFA has a finite state set, an alphabet, a transition relation and a set of accepting states. A transition relation may offer zero, one or several next states. Epsilon edges allow a state change without consuming a letter.
+Um AFN tem um conjunto finito de estados, um alfabeto, uma relação de transição e um conjunto de estados de aceitação. Uma relação de transição pode oferecer zero, um ou vários próximos estados. Arestas épsilon permitem uma mudança de estado sem consumir uma letra.
 
-## Subset construction
+## Construção de subconjuntos
 
-The subset construction starts from the epsilon closure of the start state. Each letter moves every state in the current subset and then closes the result under epsilon edges. The reachable subsets become the states of an equivalent DFA.
+A construção de subconjuntos começa pelo fecho épsilon do estado inicial. Cada letra move todos os estados do subconjunto atual e, em seguida, fecha o resultado sob as arestas épsilon. Os subconjuntos alcançáveis tornam-se os estados de um AFD equivalente.
 
-## Membership and epsilon closures
+## Pertencimento e fechos épsilon
 
-A string is accepted when some run ends in an accepting state. Simulating all runs at once means carrying a set of states and closing it after every letter. The epsilon closure is the set of states reachable by epsilon edges alone.
+Uma cadeia é aceita quando alguma execução termina em um estado de aceitação. Simular todas as execuções ao mesmo tempo significa carregar um conjunto de estados e fechá-lo após cada letra. O fecho épsilon é o conjunto de estados alcançáveis apenas por arestas épsilon.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza a computação e a terceira lê o resultado em contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

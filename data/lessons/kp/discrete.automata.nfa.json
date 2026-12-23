@@ -1,29 +1,29 @@
 [
   {
-    "label": "States and transitions",
-    "section": "States and transitions",
+    "label": "Estados e transições",
+    "section": "Estados e transições",
     "subgoals": [
-      "State the governing relation for nondeterministic finite automata",
-      "Identify the quantities in the states and transitions step",
-      "Carry out the states and transitions computation"
+      "Enunciar a relação que rege os autômatos finitos não determinísticos",
+      "Identificar as grandezas na etapa de estados e transições",
+      "Executar o cálculo de estados e transições"
     ]
   },
   {
-    "label": "Subset construction",
-    "section": "Subset construction",
+    "label": "Construção de subconjuntos",
+    "section": "Construção de subconjuntos",
     "subgoals": [
-      "State the governing relation for nondeterministic finite automata",
-      "Identify the quantities in the subset construction step",
-      "Carry out the subset construction computation"
+      "Enunciar a relação que rege os autômatos finitos não determinísticos",
+      "Identificar as grandezas na etapa de construção de subconjuntos",
+      "Executar o cálculo da construção de subconjuntos"
     ]
   },
   {
-    "label": "Membership and epsilon closures",
-    "section": "Membership and epsilon closures",
+    "label": "Pertinência e fechamentos épsilon",
+    "section": "Pertencimento e fechos épsilon",
     "subgoals": [
-      "State the governing relation for nondeterministic finite automata",
-      "Identify the quantities in the membership and epsilon closures step",
-      "Carry out the membership and epsilon closures computation"
+      "Enunciar a relação que rege os autômatos finitos não determinísticos",
+      "Identificar as grandezas na etapa de pertinência e fechamentos épsilon",
+      "Executar o cálculo de pertinência e fechamentos épsilon"
     ]
   }
 ]

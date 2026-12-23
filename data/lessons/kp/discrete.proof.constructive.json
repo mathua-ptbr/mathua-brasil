@@ -1,29 +1,29 @@
 [
   {
-    "label": "Witnesses",
-    "section": "Witnesses",
+    "label": "Testemunhas",
+    "section": "Testemunhas",
     "subgoals": [
-      "Exhibit the object",
-      "Verify the property",
-      "Name the quantifier"
+      "Exibir o objeto",
+      "Verificar a propriedade",
+      "Nomear o quantificador"
     ]
   },
   {
-    "label": "Algorithms as witnesses",
-    "section": "Algorithms as witnesses",
+    "label": "Algoritmos como testemunhas",
+    "section": "Algoritmos como testemunhas",
     "subgoals": [
-      "Describe the procedure",
-      "Prove termination",
-      "Prove correctness"
+      "Descrever o procedimento",
+      "Provar a terminação",
+      "Provar a correção"
     ]
   },
   {
-    "label": "Constructive logic",
-    "section": "Constructive logic",
+    "label": "Lógica construtiva",
+    "section": "Lógica construtiva",
     "subgoals": [
-      "Contrast with contradiction",
-      "Check the negation",
-      "State the school"
+      "Contrastar com a contradição",
+      "Verificar a negação",
+      "Declarar a escola"
     ]
   }
 ]

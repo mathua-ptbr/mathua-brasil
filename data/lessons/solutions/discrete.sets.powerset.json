@@ -1,10 +1,10 @@
 {
   "concept": "discrete.sets.powerset",
-  "setup": "The set has \\([[n]]\\) elements, and the question counts its \\([[k]]\\)-element subsets.",
+  "setup": "O conjunto tem \\([[n]]\\) elementos, e a questão conta seus subconjuntos de \\([[k]]\\) elementos.",
   "steps": [
     {
       "fact": "n",
-      "say": "A subset of size \\(k\\) is a choice of \\(k\\) elements from \\([[n]]\\), with no order and no repeats, so it is counted by \\(\\binom{[[n]]}{[[k]]}\\)."
+      "say": "Um subconjunto de tamanho \\(k\\) é uma escolha de \\(k\\) elementos entre \\([[n]]\\), sem ordem e sem repetição, então é contado por \\(\\binom{[[n]]}{[[k]]}\\)."
     },
     {
       "fact": "value",
@@ -12,8 +12,8 @@
     },
     {
       "fact": "total",
-      "say": "The whole power set has \\(2^{[[n]]} = [[total]]\\) members, since each element is independently in or out."
+      "say": "O conjunto das partes inteiro tem \\(2^{[[n]]} = [[total]]\\) membros, pois cada elemento está independentemente dentro ou fora."
     }
   ],
-  "answer": "So there are [[value]] such subsets."
+  "answer": "Portanto, há [[value]] subconjuntos desse tipo."
 }

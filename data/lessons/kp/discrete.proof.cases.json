@@ -1,26 +1,26 @@
 [
   {
-    "label": "Splitting into Cases",
-    "section": "Splitting into Cases",
+    "label": "Dividindo em casos",
+    "section": "Dividindo em Casos",
     "subgoals": [
-      "Explain splitting into cases.",
-      "Apply splitting into cases to a worked example."
+      "Explicar a divisão em casos.",
+      "Aplicar a divisão em casos a um exemplo resolvido."
     ]
   },
   {
-    "label": "Choosing the Cases",
-    "section": "Choosing the Cases",
+    "label": "Escolhendo os casos",
+    "section": "Escolhendo os Casos",
     "subgoals": [
-      "Explain choosing the cases.",
-      "Apply choosing the cases to a worked example."
+      "Explicar a escolha dos casos.",
+      "Aplicar a escolha dos casos a um exemplo resolvido."
     ]
   },
   {
-    "label": "Writing the Proof",
-    "section": "Writing the Proof",
+    "label": "Escrevendo a prova",
+    "section": "Escrevendo a Prova",
     "subgoals": [
-      "Explain writing the proof.",
-      "Apply writing the proof to a worked example."
+      "Explicar a escrita da prova.",
+      "Aplicar a escrita da prova a um exemplo resolvido."
     ]
   }
 ]

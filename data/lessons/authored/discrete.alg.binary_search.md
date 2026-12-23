@@ -1,21 +1,21 @@
-# Binary search
+# Busca binária
 
-Binary search halves a sorted interval after each comparison. It finds a key in logarithmic time, provided the invariant that the key can only lie inside the interval is maintained.
+A busca binária divide um intervalo ordenado pela metade após cada comparação. Ela encontra uma chave em tempo logarítmico, desde que seja mantido o invariante de que a chave só pode estar dentro do intervalo.
 
-## The halving
+## A divisão pela metade
 
-Compare the key with the middle element. One comparison discards half of the remaining interval, so the interval length follows a geometric sequence.
+Compare a chave com o elemento do meio. Uma comparação descarta metade do intervalo restante, de modo que o comprimento do intervalo segue uma progressão geométrica.
 
-## The invariant
+## O invariante
 
-At every step the key, if present, lies between the low and high bounds inclusive. The loop stops when the bounds cross, which is the not-found case.
+A cada passo, a chave, se estiver presente, está entre os limites inferior e superior, inclusive. O laço para quando os limites se cruzam, que é o caso de não encontrada.
 
-## Logarithmic steps
+## Passos logarítmicos
 
-After \(k\) comparisons at most \(n/2^k\) candidates remain, so the loop runs at most \(\lceil\log_2 n\rceil\) times.
+Após \(k\) comparações, restam no máximo \(n/2^k\) candidatos, então o laço executa no máximo \(\lceil\log_2 n\rceil\) vezes.
 
-To check your understanding, compare with the middle, state the bound invariant and halve the candidate count.
+Para verificar seu entendimento, compare com o elemento do meio, declare o invariante dos limites e divida a contagem de candidatos pela metade.
 
-Binary search is the canonical example of an algorithm whose correctness rests on an invariant rather than on the code alone. Off-by-one errors in the bounds are the usual failure.
+A busca binária é o exemplo canônico de um algoritmo cuja correção se apoia em um invariante, e não apenas no código. Erros de um a mais ou a menos nos limites são a falha habitual.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

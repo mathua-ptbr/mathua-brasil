@@ -1,29 +1,29 @@
 [
   {
-    "label": "Assuming a listing",
-    "section": "Assuming a listing",
+    "label": "Supondo uma listagem",
+    "section": "Supondo uma listagem",
     "subgoals": [
-      "Enumerate the rows",
-      "Write digit expansions",
-      "Index the entries"
+      "Enumerar as linhas",
+      "Escrever as expansões decimais",
+      "Indexar as entradas"
     ]
   },
   {
-    "label": "The diagonal",
-    "section": "The diagonal",
+    "label": "A diagonal",
+    "section": "A diagonal",
     "subgoals": [
-      "Change the diagonal digit",
-      "Avoid trailing nines",
-      "Build the new number"
+      "Alterar o dígito da diagonal",
+      "Evitar noves repetidos no final",
+      "Construir o novo número"
     ]
   },
   {
-    "label": "The contradiction",
-    "section": "The contradiction",
+    "label": "A contradição",
+    "section": "A contradição",
     "subgoals": [
-      "Compare with every row",
-      "Find a differing digit",
-      "Conclude no listing"
+      "Comparar com cada linha",
+      "Encontrar um dígito diferente",
+      "Concluir que não existe listagem"
     ]
   }
 ]

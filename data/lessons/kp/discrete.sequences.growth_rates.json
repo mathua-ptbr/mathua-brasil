@@ -1,29 +1,29 @@
 [
   {
-    "label": "Comparing growth",
-    "section": "Comparing growth",
+    "label": "Comparando crescimentos",
+    "section": "Comparando crescimentos",
     "subgoals": [
-      "Define f slower than g by a ratio",
-      "Ignore constant factors",
-      "Order the standard families"
+      "Definir f mais lenta que g por meio de uma razão",
+      "Ignorar fatores constantes",
+      "Ordenar as famílias padrão"
     ]
   },
   {
-    "label": "Logs, powers and factorials",
-    "section": "Logs, powers and factorials",
+    "label": "Logaritmos, potências e fatoriais",
+    "section": "Logaritmos, potências e fatoriais",
     "subgoals": [
-      "Place log, powers, exponentials, factorial",
-      "See 2^n overtake n^3",
-      "Use the factorial lower bound"
+      "Posicionar logaritmo, potências, exponenciais, fatorial",
+      "Ver que 2^n ultrapassa n^3",
+      "Usar a cota inferior do fatorial"
     ]
   },
   {
-    "label": "Limits that decide",
-    "section": "Limits that decide",
+    "label": "Limites que decidem",
+    "section": "Limites que decidem",
     "subgoals": [
-      "Write the ratio",
-      "Take the limit",
-      "Read the comparison from the limit"
+      "Escrever a razão",
+      "Calcular o limite",
+      "Ler a comparação a partir do limite"
     ]
   }
 ]

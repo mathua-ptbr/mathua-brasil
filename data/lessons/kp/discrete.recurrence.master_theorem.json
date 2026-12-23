@@ -1,26 +1,26 @@
 [
   {
-    "label": "The Divide-and-Conquer Recurrence",
-    "section": "The Divide-and-Conquer Recurrence",
+    "label": "A recorrência de divisão e conquista",
+    "section": "A Recorrência de Divisão e Conquista",
     "subgoals": [
-      "Explain the divide-and-conquer recurrence.",
-      "Apply the divide-and-conquer recurrence to a worked example."
+      "Explicar a recorrência de divisão e conquista.",
+      "Aplicar a recorrência de divisão e conquista a um exemplo resolvido."
     ]
   },
   {
-    "label": "Which Case Applies",
-    "section": "Which Case Applies",
+    "label": "Qual caso se aplica",
+    "section": "Qual Caso se Aplica",
     "subgoals": [
-      "Explain which case applies.",
-      "Apply which case applies to a worked example."
+      "Explicar qual caso se aplica.",
+      "Aplicar qual caso se aplica a um exemplo resolvido."
     ]
   },
   {
-    "label": "Reading the Exponent",
-    "section": "Reading the Exponent",
+    "label": "Lendo o expoente",
+    "section": "Lendo o Expoente",
     "subgoals": [
-      "Explain reading the exponent.",
-      "Apply reading the exponent to a worked example."
+      "Explicar a leitura do expoente.",
+      "Aplicar a leitura do expoente a um exemplo resolvido."
     ]
   }
 ]

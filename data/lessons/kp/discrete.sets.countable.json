@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cardinality as a bijection",
-    "section": "Cardinality as a bijection",
+    "label": "Cardinalidade como bijeção",
+    "section": "Cardinalidade como bijeção",
     "subgoals": [
-      "Match sets by a bijection",
-      "Accept a proper subset of the same size",
-      "Read a list as a bijection with N"
+      "Emparelhar conjuntos por uma bijeção",
+      "Aceitar um subconjunto próprio de mesmo tamanho",
+      "Ler uma lista como bijeção com N"
     ]
   },
   {
-    "label": "Countable sets",
-    "section": "Countable sets",
+    "label": "Conjuntos enumeráveis",
+    "section": "Conjuntos enumeráveis",
     "subgoals": [
-      "List the integers",
-      "List the rationals diagonally",
-      "See algebraic numbers are countable"
+      "Listar os inteiros",
+      "Listar os racionais na diagonal",
+      "Ver que os números algébricos são enumeráveis"
     ]
   },
   {
-    "label": "Cantor's diagonal argument",
-    "section": "Cantor's diagonal argument",
+    "label": "Argumento diagonal de Cantor",
+    "section": "O argumento diagonal de Cantor",
     "subgoals": [
-      "Assume a complete list",
-      "Build the escaping number",
-      "Conclude the reals are uncountable"
+      "Supor uma lista completa",
+      "Construir o número que escapa",
+      "Concluir que os reais são não enumeráveis"
     ]
   }
 ]

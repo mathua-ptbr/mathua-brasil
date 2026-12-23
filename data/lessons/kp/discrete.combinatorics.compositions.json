@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ordered sums",
-    "section": "Ordered sums",
+    "label": "Somas ordenadas",
+    "section": "Somas ordenadas",
     "subgoals": [
-      "Define a composition",
-      "Contrast it with a partition",
-      "Count compositions into two parts"
+      "Definir uma composição",
+      "Contrastar com uma partição",
+      "Contar composições em duas partes"
     ]
   },
   {
-    "label": "Stars and bars with a twist",
-    "section": "Stars and bars with a twist",
+    "label": "Estrelas e barras com um detalhe",
+    "section": "Estrelas e barras com um detalhe",
     "subgoals": [
-      "Derive the binomial coefficient",
-      "Compare with non-negative solutions",
-      "See why positive parts remove freedom"
+      "Deduzir o coeficiente binomial",
+      "Comparar com soluções não negativas",
+      "Ver por que partes positivas removem a liberdade"
     ]
   },
   {
-    "label": "Counting all of them",
-    "section": "Counting all of them",
+    "label": "Contando todas elas",
+    "section": "Contando todas elas",
     "subgoals": [
-      "Sum over the number of parts",
-      "Recover the power of two",
-      "Check the formula at n = 4"
+      "Somar sobre o número de partes",
+      "Recuperar a potência de dois",
+      "Verificar a fórmula em n = 4"
     ]
   }
 ]

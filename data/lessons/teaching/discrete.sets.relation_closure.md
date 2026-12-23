@@ -1,25 +1,25 @@
-# Closures of Relations
+# Fechos de Relações
 
-## Reflexive and Symmetric Closure
+## Fecho Reflexivo e Simétrico
 
-A relation on a set may lack a property that we need. The reflexive closure adds exactly the missing pairs of the form (a, a), and no others.
+Uma relação em um conjunto pode não ter uma propriedade de que precisamos. O fecho reflexivo adiciona exatamente os pares que faltam da forma (a, a), e nenhum outro.
 
-The symmetric closure adds the reverse of every pair that is present. If a pair and its reverse are both already present, nothing is added for that pair.
+O fecho simétrico adiciona o inverso de cada par que está presente. Se um par e seu inverso já estão ambos presentes, nada é adicionado para esse par.
 
-Closures are the smallest relations containing the original and satisfying the required property, which is why no unnecessary pairs are included.
+Os fechos são as menores relações que contêm a original e satisfazem a propriedade exigida, e é por isso que nenhum par desnecessário é incluído.
 
-## Transitive Closure
+## Fecho Transitivo
 
-The transitive closure adds a pair (a, c) whenever there is a path from a to c through the original relation. It is the reachability relation of the corresponding directed graph.
+O fecho transitivo adiciona um par (a, c) sempre que existe um caminho de a até c pela relação original. É a relação de alcançabilidade do grafo dirigido correspondente.
 
-Computing it by repeated composition works for small relations. Warshall's algorithm is the standard systematic method, and it updates a matrix of reachable pairs one intermediate vertex at a time.
+Calculá-lo por composição repetida funciona para relações pequenas. O algoritmo de Warshall é o método sistemático padrão, e ele atualiza uma matriz de pares alcançáveis um vértice intermediário por vez.
 
-The transitive closure is reflexive only if every vertex reaches itself, so reflexive and transitive closures are different operations.
+O fecho transitivo é reflexivo apenas se todo vértice alcança a si mesmo, então os fechos reflexivo e transitivo são operações diferentes.
 
-## Counting the Additions
+## Contando as Adições
 
-Questions about closures usually ask how many pairs must be added, or whether a particular pair belongs. Counting is easiest by comparing the original set with the closure set.
+Questões sobre fechos geralmente perguntam quantos pares devem ser adicionados, ou se um par específico pertence. A contagem é mais fácil comparando o conjunto original com o conjunto do fecho.
 
-For a reflexive closure on a set of n elements, the answer is n minus the number of diagonal pairs already present. For a symmetric closure, count the pairs whose reverse is missing.
+Para um fecho reflexivo em um conjunto de n elementos, a resposta é n menos o número de pares diagonais já presentes. Para um fecho simétrico, conte os pares cujo inverso está faltando.
 
-Transitive closures can add many pairs at once, so list the paths rather than guessing.
+Os fechos transitivos podem adicionar muitos pares de uma só vez, então liste os caminhos em vez de adivinhar.

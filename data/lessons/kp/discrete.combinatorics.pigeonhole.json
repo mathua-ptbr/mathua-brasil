@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: 13 people, 12 months",
-    "section": "Worked: 13 people, 12 months",
+    "label": "Resolvido: 13 pessoas, 12 meses",
+    "section": "Resolvido: 13 pessoas, 12 meses",
     "subgoals": [
-      "Place 13 birthdays into 12 month-holes",
-      "Force the 13th into an occupied month",
-      "Confirm the bound ceil(13/12) = 2"
+      "Colocar 13 aniversários em 12 meses-caixas",
+      "Forçar o 13º em um mês já ocupado",
+      "Confirmar o limite teto(13/12) = 2"
     ]
   },
   {
-    "label": "Worked: 30 students, 4 grades",
-    "section": "Worked: 30 students, 4 grades",
+    "label": "Resolvido: 30 estudantes, 4 notas",
+    "section": "Resolvido: 30 estudantes, 4 notas",
     "subgoals": [
-      "Bound capacity at 7 per grade: 28 < 30",
-      "Compute ceil(30/4) = 8",
-      "Check sharpness with a 29-student split"
+      "Limitar a capacidade em 7 por nota: 28 < 30",
+      "Calcular teto(30/4) = 8",
+      "Verificar a exatidão com uma divisão de 29 estudantes"
     ]
   },
   {
-    "label": "Worked: 5 points in a unit square",
-    "section": "Worked: 5 points in a unit square",
+    "label": "Resolvido: 5 pontos em um quadrado unitário",
+    "section": "Resolvido: 5 pontos em um quadrado unitário",
     "subgoals": [
-      "Partition the square into 4 quarters",
-      "Trap two points in one quarter",
-      "Bound their distance by the diagonal sqrt(2)/2"
+      "Dividir o quadrado em 4 quadrantes",
+      "Prender dois pontos em um mesmo quadrante",
+      "Limitar a distância entre eles pela diagonal sqrt(2)/2"
     ]
   }
 ]

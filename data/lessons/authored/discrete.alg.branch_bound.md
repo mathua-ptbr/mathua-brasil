@@ -1,21 +1,21 @@
-# Branch-and-bound search
+# Busca por branch-and-bound
 
-Branch and bound searches for an optimum by branching on decisions and bounding the best value any completion of a node can achieve. A node is discarded when its bound cannot beat the incumbent.
+A busca por branch-and-bound procura um ótimo ramificando nas decisões e limitando o melhor valor que qualquer conclusão de um nó pode alcançar. Um nó é descartado quando seu limite não consegue superar o incumbente.
 
-## Bounding
+## Limitante
 
-Each node carries an optimistic bound: the best value reachable if every remaining choice went perfectly. A relaxation such as ignoring a constraint supplies one.
+Cada nó carrega um limitante otimista: o melhor valor alcançável se todas as escolhas restantes fossem perfeitas. Uma relaxação, como ignorar uma restrição, fornece um.
 
-## Pruning by bound
+## Poda pelo limitante
 
-Keep an incumbent, the best known feasible solution. A node whose bound is no better than the incumbent cannot contain a better solution and is discarded.
+Mantenha um incumbente, a melhor solução viável conhecida. Um nó cujo limitante não é melhor que o incumbente não pode conter uma solução melhor e é descartado.
 
-## Branching order
+## Ordem de ramificação
 
-Exploring the most promising child first raises the incumbent early, which prunes more of the remaining tree.
+Explorar primeiro o filho mais promissor eleva o incumbente cedo, o que poda mais da árvore restante.
 
-To check your understanding, build an optimistic bound, keep the best feasible value and order children by bound.
+Para verificar sua compreensão, construa um limitante otimista, mantenha o melhor valor viável e ordene os filhos pelo limitante.
 
-Branch and bound is exact, unlike a heuristic, because the bound is optimistic. If it is wrong in the unsafe direction the search can discard the true optimum.
+A busca por branch-and-bound é exata, ao contrário de uma heurística, porque o limitante é otimista. Se ele estiver errado na direção insegura, a busca pode descartar o ótimo verdadeiro.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

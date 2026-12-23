@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Weight by probability",
-      "Take the logarithm",
-      "Sum the surprises"
+      "Ponderar pela probabilidade",
+      "Aplicar o logaritmo",
+      "Somar as surpresas"
     ]
   },
   {
-    "label": "Units",
-    "section": "Units",
+    "label": "Unidades",
+    "section": "Unidades",
     "subgoals": [
-      "Choose the logarithm base",
-      "Convert nats to bits",
-      "Read the bound in bits"
+      "Escolher a base do logaritmo",
+      "Converter nats em bits",
+      "Ler o limite em bits"
     ]
   },
   {
-    "label": "The coding bound",
-    "section": "The coding bound",
+    "label": "O limite da codificação",
+    "section": "O limite da codificação",
     "subgoals": [
-      "Compare average length",
-      "State the lower bound",
-      "Place Huffman within one bit"
+      "Comparar o comprimento médio",
+      "Enunciar o limite inferior",
+      "Situar Huffman dentro de um bit"
     ]
   }
 ]

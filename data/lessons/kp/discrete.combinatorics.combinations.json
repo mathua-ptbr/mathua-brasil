@@ -1,49 +1,49 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Count k-subsets ignoring order",
-      "Compute n!/(k!(n-k)!)",
-      "Return 0 when k > n"
+      "Contar subconjuntos de k elementos ignorando a ordem",
+      "Calcular n!/(k!(n-k)!)",
+      "Retornar 0 quando k > n"
     ],
     "visual": {
       "type": "discrete.lab",
-      "title": "List the two-subsets",
-      "caption": "A combination ignores order, so each k-subset is listed once. Counting the listed rows gives the binomial coefficient.",
+      "title": "Liste os subconjuntos de dois elementos",
+      "caption": "Uma combinação ignora a ordem, então cada subconjunto de k elementos é listado uma vez. Contar as linhas listadas fornece o coeficiente binomial.",
       "params": {
         "mode": "combinations",
         "n": 5,
         "k": 2
       },
       "predict": {
-        "question": "How many two-element subsets does a five-element set have?",
+        "question": "Quantos subconjuntos de dois elementos tem um conjunto de cinco elementos?",
         "options": [
           "10",
           "20",
           "25"
         ],
         "answer": 0,
-        "explain": "5 choose 2 is 10, and the figure lists exactly ten unordered pairs."
+        "explain": "5 escolhe 2 é 10, e a figura lista exatamente dez pares não ordenados."
       }
     }
   },
   {
-    "label": "Pascal's triangle",
-    "section": "Pascal's triangle",
+    "label": "Triângulo de Pascal",
+    "section": "Triângulo de Pascal",
     "subgoals": [
-      "Add the two entries above for Pascal's rule",
-      "Read C(n,k) off row n",
-      "Walk down the triangle to row n"
+      "Somar as duas entradas acima para a regra de Pascal",
+      "Ler C(n,k) na linha n",
+      "Percorrer o triângulo até a linha n"
     ]
   },
   {
-    "label": "Fundamental properties of the binomial coefficient",
-    "section": "Fundamental properties of the binomial coefficient",
+    "label": "Propriedades fundamentais do coeficiente binomial",
+    "section": "Propriedades fundamentais do coeficiente binomial",
     "subgoals": [
-      "Cancel k! against n! term by term",
-      "Apply symmetry C(n,k) = C(n,n-k)",
-      "Sum the row to 2^n"
+      "Cancelar k! com n! termo a termo",
+      "Aplicar a simetria C(n,k) = C(n,n-k)",
+      "Somar a linha até 2^n"
     ]
   }
 ]

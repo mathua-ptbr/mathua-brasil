@@ -1,29 +1,29 @@
 [
   {
-    "label": "Divide and merge",
-    "section": "Divide and merge",
+    "label": "Dividir e intercalar",
+    "section": "Dividir e intercalar",
     "subgoals": [
-      "Halve the array",
-      "Merge two sorted runs",
-      "Take the smaller front element"
+      "Dividir o vetor pela metade",
+      "Intercalar duas sequências ordenadas",
+      "Escolher o menor elemento da frente"
     ]
   },
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "Write the halving recurrence",
-      "Apply the master theorem",
-      "Count the merge work"
+      "Escrever a recorrência da divisão pela metade",
+      "Aplicar o teorema mestre",
+      "Contar o trabalho de intercalação"
     ]
   },
   {
-    "label": "Stability",
-    "section": "Stability",
+    "label": "Estabilidade",
+    "section": "Estabilidade",
     "subgoals": [
-      "Break ties to the left",
-      "Preserve equal keys",
-      "Compare with quicksort"
+      "Desempatar para a esquerda",
+      "Preservar chaves iguais",
+      "Comparar com o quicksort"
     ]
   }
 ]

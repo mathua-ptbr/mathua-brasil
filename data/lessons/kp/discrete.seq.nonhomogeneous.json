@@ -1,29 +1,29 @@
 [
   {
-    "label": "Particular plus homogeneous",
-    "section": "Particular plus homogeneous",
+    "label": "Solução particular mais homogênea",
+    "section": "Particular mais homogênea",
     "subgoals": [
-      "Find one particular solution",
-      "Add the homogeneous part",
-      "Fit the initial values"
+      "Encontrar uma solução particular",
+      "Adicionar a parte homogênea",
+      "Ajustar os valores iniciais"
     ]
   },
   {
-    "label": "Guessing a particular solution",
-    "section": "Guessing a particular solution",
+    "label": "Conjecturar uma solução particular",
+    "section": "Conjecturando uma solução particular",
     "subgoals": [
-      "Match the forcing shape",
-      "Substitute the guess",
-      "Solve the coefficients"
+      "Igualar à forma do termo forçante",
+      "Substituir a conjectura",
+      "Resolver os coeficientes"
     ]
   },
   {
-    "label": "Resonance",
-    "section": "Resonance",
+    "label": "Ressonância",
+    "section": "Ressonância",
     "subgoals": [
-      "Check the homogeneous roots",
-      "Multiply by n",
-      "Re-substitute"
+      "Verificar as raízes da homogênea",
+      "Multiplicar por n",
+      "Substituir novamente"
     ]
   }
 ]

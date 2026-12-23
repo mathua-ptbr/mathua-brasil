@@ -1,29 +1,29 @@
 [
   {
-    "label": "A sum of products",
-    "section": "A sum of products",
+    "label": "Uma soma de produtos",
+    "section": "Uma soma de produtos",
     "subgoals": [
-      "Write Vandermonde's identity",
-      "Explain why the terms are disjoint",
-      "Split a choice between two groups"
+      "Escrever a identidade de Vandermonde",
+      "Explicar por que os termos são disjuntos",
+      "Dividir uma escolha entre dois grupos"
     ]
   },
   {
-    "label": "Evaluating the sum",
-    "section": "Evaluating the sum",
+    "label": "Calculando a soma",
+    "section": "Calculando a soma",
     "subgoals": [
-      "Evaluate a small convolution",
-      "Treat out-of-range coefficients as zero",
-      "Compare it with direct addition"
+      "Calcular uma convolução pequena",
+      "Tratar coeficientes fora do intervalo como zero",
+      "Comparar com a adição direta"
     ]
   },
   {
-    "label": "Where it appears",
-    "section": "Where it appears",
+    "label": "Onde isso aparece",
+    "section": "Onde ela aparece",
     "subgoals": [
-      "Relate it to Pascal's triangle",
-      "See it as a generating-function product",
-      "Recognise a binomial convolution"
+      "Relacionar com o triângulo de Pascal",
+      "Ver como um produto de funções geradoras",
+      "Reconhecer uma convolução binomial"
     ]
   }
 ]

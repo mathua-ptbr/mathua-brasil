@@ -1,21 +1,21 @@
 # Quicksort
 
-Quicksort partitions an array around a pivot, then sorts the two sides recursively. Its expected running time is linearithmic, and its worst case is quadratic.
+O quicksort particiona um vetor em torno de um pivô e, em seguida, ordena os dois lados recursivamente. Seu tempo de execução esperado é linearítmico, e seu pior caso é quadrático.
 
-## Partitioning
+## Particionamento
 
-A partition pass moves every element smaller than the pivot to its left and every larger element to its right. The pivot then sits in its final position.
+Uma passagem de particionamento move todo elemento menor que o pivô para a sua esquerda e todo elemento maior para a sua direita. O pivô então fica em sua posição final.
 
-## Expected cost
+## Custo esperado
 
-With random pivots the recurrence is \(T(n)=2T(n/2)+O(n)\), giving \(O(n\log n)\) expected time. Balanced splits are typical, not guaranteed.
+Com pivôs aleatórios, a recorrência é \(T(n)=2T(n/2)+O(n)\), o que dá tempo esperado \(O(n\log n)\). Divisões equilibradas são típicas, não garantidas.
 
-## Worst case
+## Pior caso
 
-An already sorted array with a first-element pivot splits off one element per pass, so the recurrence degenerates to \(T(n)=T(n-1)+O(n)\).
+Um vetor já ordenado com o primeiro elemento como pivô separa um elemento por passagem, de modo que a recorrência degenera para \(T(n)=T(n-1)+O(n)\).
 
-To check your understanding, move smaller elements left, write the recurrence and identify the degenerate split.
+Para verificar seu entendimento, mova os elementos menores para a esquerda, escreva a recorrência e identifique a divisão degenerada.
 
-Quicksort is fast in expectation because random pivots balance the recursion with high probability. The deterministic worst case is why production implementations randomise or sample three pivots.
+O quicksort é rápido em expectativa porque pivôs aleatórios equilibram a recursão com alta probabilidade. O pior caso determinístico é o motivo pelo qual implementações de produção aleatorizam ou amostram três pivôs.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um erro de sinal ou de ordem das operações, não uma aproximação.

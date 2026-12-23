@@ -1,21 +1,21 @@
-# The product and sum rules
+# As regras do produto e da soma
 
-Counting starts from two rules that turn a description of choices into a number.
+A contagem começa com duas regras que transformam uma descrição de escolhas em um número.
 
-## The product rule
+## A regra do produto
 
-If a task is done in two steps, and the first step has \(m\) outcomes while the second has \(n\) outcomes whatever the first was, then the task has \(m \times n\) outcomes. A deli with 3 kinds of bread and 4 kinds of filling makes \(3 \times 4 = 12\) sandwiches, because each bread pairs with each filling.
+Se uma tarefa é feita em duas etapas, e a primeira etapa tem \(m\) resultados enquanto a segunda tem \(n\) resultados qualquer que tenha sido o resultado da primeira, então a tarefa tem \(m \times n\) resultados. Uma lanchonete com 3 tipos de pão e 4 tipos de recheio faz \(3 \times 4 = 12\) sanduíches, porque cada pão se combina com cada recheio.
 
-The rule extends to any number of steps: multiply the outcomes at every step. Four shirts, 5 pairs of trousers and 2 hats give \(4 \times 5 \times 2 = 40\) outfits.
+A regra se estende a qualquer número de etapas: multiplique os resultados em cada etapa. Quatro camisas, 5 pares de calças e 2 chapéus dão \(4 \times 5 \times 2 = 40\) combinações de roupa.
 
-## The sum rule
+## A regra da soma
 
-If a task is done in one of several *disjoint* ways, and the ways have \(m\) and \(n\) outcomes with none counted twice, then the task has \(m + n\) outcomes. A trip can be made on 5 trains or on 3 buses, and no bus is a train, so there are \(5 + 3 = 8\) ways to travel.
+Se uma tarefa é feita de uma entre várias maneiras *disjuntas*, e as maneiras têm \(m\) e \(n\) resultados sem nenhum contado duas vezes, então a tarefa tem \(m + n\) resultados. Uma viagem pode ser feita em 5 trens ou em 3 ônibus, e nenhum ônibus é um trem, então há \(5 + 3 = 8\) maneiras de viajar.
 
-The word *disjoint* carries the work. If the two sets of outcomes overlapped, adding would count the shared ones twice, and the count would need the subtraction that inclusion and exclusion provides.
+A palavra *disjuntas* carrega o trabalho. Se os dois conjuntos de resultados se sobrepusessem, a soma contaria os resultados compartilhados duas vezes, e a contagem precisaria da subtração que o princípio da inclusão-exclusão fornece.
 
-## Using both rules
+## Usando as duas regras
 
-Most problems need both, and the order is what makes the working readable. To count the 4-character codes that begin with a letter and end with a digit: 26 choices for each of the first three characters and 10 for the last, so the product rule gives \(26^3 \times 10 = 175{,}760\).
+A maioria dos problemas precisa das duas, e a ordem é o que torna o desenvolvimento legível. Para contar os códigos de 4 caracteres que começam com uma letra e terminam com um dígito: 26 escolhas para cada um dos três primeiros caracteres e 10 para o último, então a regra do produto dá \(26^3 \times 10 = 175.760\).
 
-When a problem splits into cases that cannot both happen, count each case with the product rule and add the results with the sum rule.
+Quando um problema se divide em casos que não podem acontecer ao mesmo tempo, conte cada caso com a regra do produto e some os resultados com a regra da soma.

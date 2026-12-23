@@ -1,29 +1,29 @@
 [
   {
-    "label": "The greedy merge",
-    "section": "The greedy merge",
+    "label": "A fusão gulosa",
+    "section": "A mesclagem gulosa",
     "subgoals": [
-      "Take two smallest weights",
-      "Merge into a parent",
-      "Repeat to one root"
+      "Tomar os dois menores pesos",
+      "Fundir em um nó pai",
+      "Repetir até uma única raiz"
     ]
   },
   {
-    "label": "Prefix codes",
-    "section": "Prefix codes",
+    "label": "Códigos de prefixo",
+    "section": "Códigos de prefixo",
     "subgoals": [
-      "Place symbols at leaves",
-      "Check the prefix rule",
-      "Decode without separators"
+      "Colocar os símbolos nas folhas",
+      "Verificar a regra do prefixo",
+      "Decodificar sem separadores"
     ]
   },
   {
-    "label": "Optimality",
-    "section": "Optimality",
+    "label": "Otimização",
+    "section": "Otimalidade",
     "subgoals": [
-      "Exchange the deepest pair",
-      "Compare code lengths",
-      "Prove the greedy step"
+      "Trocar o par mais profundo",
+      "Comparar os comprimentos dos códigos",
+      "Provar o passo guloso"
     ]
   }
 ]

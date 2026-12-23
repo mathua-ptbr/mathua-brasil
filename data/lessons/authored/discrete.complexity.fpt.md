@@ -1,21 +1,21 @@
-# Fixed-parameter tractability
+# Tratabilidade por parâmetro fixo
 
-A problem is fixed-parameter tractable when it can be solved in time \(f(k)\cdot n^{c}\) for a parameter \(k\) and a constant \(c\). The exponential cost is confined to the parameter.
+Um problema é tratável por parâmetro fixo quando pode ser resolvido em tempo \(f(k)\cdot n^{c}\) para um parâmetro \(k\) e uma constante \(c\). O custo exponencial fica confinado ao parâmetro.
 
-## The definition
+## A definição
 
-FPT requires the input size to appear only polynomially. A running time of \(n^k\) is not FPT because the exponent depends on the parameter.
+FPT exige que o tamanho da entrada apareça apenas polinomialmente. Um tempo de execução de \(n^k\) não é FPT porque o expoente depende do parâmetro.
 
 ## Kernels
 
-A kernelisation reduces an instance to one of size bounded by a function of \(k\) in polynomial time. A problem with a kernel is FPT.
+Uma kernelização reduz uma instância a uma de tamanho limitado por uma função de \(k\) em tempo polinomial. Um problema com kernel é FPT.
 
-## Examples
+## Exemplos
 
-Vertex cover parameterised by solution size is FPT. Independent set is not known to be, which is why the choice of parameter matters.
+A cobertura de vértices parametrizada pelo tamanho da solução é FPT. O conjunto independente não se sabe se é, e é por isso que a escolha do parâmetro importa.
 
-To check your understanding, separate parameter from size, reduce in polynomial time and parameterise vertex cover.
+Para verificar seu entendimento, separe parâmetro de tamanho, reduza em tempo polinomial e parametrize a cobertura de vértices.
 
-Parameterised complexity explains why some NP-hard problems are easy on real instances: the hardness sits in a small parameter that can be isolated.
+A complexidade parametrizada explica por que alguns problemas NP-difíceis são fáceis em instâncias reais: a dificuldade está em um parâmetro pequeno que pode ser isolado.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

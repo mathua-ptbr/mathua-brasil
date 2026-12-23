@@ -1,29 +1,29 @@
 [
- {
-  "label": "Worked: every n > 1 factors into primes",
-  "section": "Worked: every n > 1 factors into primes",
-  "subgoals": [
-   "Take 2 prime as the base case",
-   "Split composite n = ab below n",
-   "Concatenate the factors from the hypothesis"
-  ]
- },
- {
-  "label": "Worked: Fibonacci growth needs two priors",
-  "section": "Worked: Fibonacci growth needs two priors",
-  "subgoals": [
-   "Check both base cases P(1) and P(2)",
-   "Invoke a(n-1) and a(n-2) bounds together",
-   "Add them under 2^n"
-  ]
- },
- {
-  "label": "Minimal counterexamples",
-  "section": "Minimal counterexamples",
-  "subgoals": [
-   "Assume a failing set and take its least element",
-   "Apply the step to all smaller cases",
-   "Contradict minimality to close the induction"
-  ]
- }
+  {
+    "label": "Resolvido: todo n > 1 se decompõe em fatores primos",
+    "section": "Resolvido: todo n > 1 se fatora em primos",
+    "subgoals": [
+      "Tomar 2 primo como caso base",
+      "Dividir o composto n = ab em fatores menores que n",
+      "Concatenar os fatores obtidos pela hipótese"
+    ]
+  },
+  {
+    "label": "Resolvido: o crescimento de Fibonacci precisa de dois anteriores",
+    "section": "Resolvido: o crescimento de Fibonacci precisa de dois anteriores",
+    "subgoals": [
+      "Verificar os dois casos base P(1) e P(2)",
+      "Invocar juntas as cotas de a(n-1) e a(n-2)",
+      "Somá-las sob 2^n"
+    ]
+  },
+  {
+    "label": "Contraexemplos mínimos",
+    "section": "Contraexemplos mínimos",
+    "subgoals": [
+      "Supor um conjunto de falhas e tomar seu menor elemento",
+      "Aplicar o passo a todos os casos menores",
+      "Contradizer a minimalidade para concluir a indução"
+    ]
+  }
 ]

@@ -1,48 +1,48 @@
 [
   {
-    "label": "Section 3.1 Propositional Logic",
-    "section": "Section 3.1 Propositional Logic",
+    "label": "Seção 3.1 Lógica Proposicional",
+    "section": "Seção 3.1 Lógica Proposicional",
     "subgoals": [
-      "Split the compound claim into atoms P and Q",
-      "Enumerate the four T/F rows",
-      "Evaluate each connective column by column"
+      "Divida a afirmação composta nos átomos P e Q",
+      "Enumere as quatro linhas V/F",
+      "Calcule cada coluna de conectivo, coluna por coluna"
     ],
     "visual": {
       "type": "discrete.lab",
-      "title": "Every row of an implication",
-      "caption": "A truth table enumerates all four assignments of P and Q. The implication is false only when P is true and Q is false.",
+      "title": "Cada linha de uma implicação",
+      "caption": "Uma tabela-verdade enumera as quatro atribuições de P e Q. A implicação é falsa apenas quando P é verdadeira e Q é falsa.",
       "params": {
         "mode": "truth",
         "op": "implies"
       },
       "predict": {
-        "question": "When is P implies Q false?",
+        "question": "Quando P implica Q é falsa?",
         "options": [
-          "When P is true and Q is false",
-          "When both are false",
-          "When P is false and Q is true"
+          "Quando P é verdadeira e Q é falsa",
+          "Quando ambas são falsas",
+          "Quando P é falsa e Q é verdadeira"
         ],
         "answer": 0,
-        "explain": "An implication fails exactly on the row with a true premise and a false conclusion."
+        "explain": "Uma implicação falha exatamente na linha com premissa verdadeira e conclusão falsa."
       }
     }
   },
   {
-    "label": "Subsection  Truth Tables",
-    "section": "Subsection  Truth Tables",
+    "label": "Subseção  Tabelas-Verdade",
+    "section": "Subseção Tabelas-verdade",
     "subgoals": [
-      "List all four T/F rows for P,Q",
-      "Fill P AND Q and P OR Q columns",
-      "Fill P IMPLIES Q false only on T->F"
+      "Liste as quatro linhas V/F para P,Q",
+      "Preencha as colunas P E Q e P OU Q",
+      "Preencha P IMPLICA Q como falsa apenas em V->F"
     ]
   },
   {
-    "label": "Subsection  Logical Equivalence",
-    "section": "Subsection  Logical Equivalence",
+    "label": "Subseção  Equivalência Lógica",
+    "section": "Subseção Equivalência Lógica",
     "subgoals": [
-      "Compare whole columns row by row",
-      "Rewrite P IMPLIES Q as (NOT P) OR Q",
-      "Push negations inside via De Morgan"
+      "Compare colunas inteiras linha por linha",
+      "Reescreva P IMPLICA Q como (NÃO P) OU Q",
+      "Leve as negações para dentro usando De Morgan"
     ]
   }
 ]

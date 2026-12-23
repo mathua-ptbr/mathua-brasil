@@ -1,30 +1,30 @@
-# Pigeonhole Principle
+# Princípio da casa dos pombos
 
-**Pigeonhole principle:** If $n$ pigeons go into $k$ holes and $n>k$, some hole holds at least $\lceil n/k\rceil$ pigeons. The basic case $k+1$ pigeons in $k$ holes forces a collision of at least 2.
+**Princípio da casa dos pombos:** Se $n$ pombos entram em $k$ casas e $n>k$, alguma casa contém pelo menos $\lceil n/k\rceil$ pombos. O caso básico de $k+1$ pombos em $k$ casas força uma colisão de pelo menos 2.
 
-## Worked: 13 people, 12 months
+## Resolvido: 13 pessoas, 12 meses
 
-Put 13 birthdays into 12 month-holes:
-1. With 12 or fewer people each month could hold at most one birthday.
-2. The 13th person lands in an occupied month, so some month holds at least 2.
-3. The ceiling confirms it: $\lceil13/12\rceil=2$.
+Coloque 13 aniversários em 12 casas-mês:
+1. Com 12 pessoas ou menos, cada mês poderia conter no máximo um aniversário.
+2. A 13ª pessoa cai em um mês já ocupado, então algum mês contém pelo menos 2.
+3. O teto confirma isso: $\lceil13/12\rceil=2$.
 
-So any 13 people contain two sharing a birth month, and likewise $n+1$ integers contain two with the same remainder mod $n$.
+Assim, quaisquer 13 pessoas contêm duas que compartilham o mês de nascimento, e igualmente $n+1$ inteiros contêm dois com o mesmo resto módulo $n$.
 
-## Worked: 30 students, 4 grades
+## Resolvido: 30 estudantes, 4 notas
 
-Bound the largest grade group among 30 students and 4 possible grades:
-1. If every grade held at most 7 students, the class would hold at most $4\cdot7=28<30$.
-2. So some grade holds at least 8, and $\lceil30/4\rceil=\lceil7.5\rceil=8$ is the exact bound.
-3. The bound is sharp: 29 students can split 8, 7, 7, 7 with no grade above 8.
+Limite o maior grupo de notas entre 30 estudantes e 4 notas possíveis:
+1. Se cada nota tivesse no máximo 7 estudantes, a turma teria no máximo $4\cdot7=28<30$.
+2. Logo, alguma nota tem pelo menos 8, e $\lceil30/4\rceil=\lceil7,5\rceil=8$ é o limite exato.
+3. O limite é justo: 29 estudantes podem se dividir em 8, 7, 7, 7 sem nenhuma nota acima de 8.
 
-So $\lceil n/k\rceil$ is the best guarantee obtainable from counts alone.
+Portanto, $\lceil n/k\rceil$ é a melhor garantia que se pode obter apenas com as contagens.
 
-## Worked: 5 points in a unit square
+## Resolvido: 5 pontos em um quadrado unitário
 
-Force two close points among 5 in a $1\times1$ square:
-1. Cut the square into 4 quarter-squares of side $1/2$.
-2. With 5 points and 4 quarters, some quarter holds at least 2 points.
-3. Two points in one quarter are at most a diagonal apart: $\sqrt2/2$.
+Force dois pontos próximos entre 5 em um quadrado $1\times1$:
+1. Corte o quadrado em 4 quadrados menores de lado $1/2$.
+2. Com 5 pontos e 4 quadrados menores, algum quadrado contém pelo menos 2 pontos.
+3. Dois pontos em um mesmo quadrado estão no máximo a uma diagonal de distância: $\sqrt2/2$.
 
-So geometry plus counting guarantees a pair within $\sqrt2/2$, and the partition is the whole trick.
+Assim, a geometria somada à contagem garante um par a uma distância de no máximo $\sqrt2/2$, e a partição é todo o truque.

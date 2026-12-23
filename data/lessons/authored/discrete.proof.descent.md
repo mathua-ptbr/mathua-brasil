@@ -1,21 +1,21 @@
-# Infinite descent
+# Descida infinita
 
-Infinite descent proves a statement by assuming a smallest counterexample and constructing a smaller one. The contradiction is with well-ordering, not with the statement directly.
+A descida infinita prova uma afirmação assumindo um menor contraexemplo e construindo um contraexemplo ainda menor. A contradição é com a boa ordenação, não com a afirmação diretamente.
 
-## Well-ordering
+## Boa ordenação
 
-Every nonempty set of positive integers has a least element. Descent uses that least element as the starting point.
+Todo conjunto não vazio de inteiros positivos tem um menor elemento. A descida usa esse menor elemento como ponto de partida.
 
-## The descent step
+## O passo de descida
 
-From a counterexample the proof derives a strictly smaller counterexample. The construction must preserve the property that makes the example a counterexample.
+A partir de um contraexemplo, a prova deriva um contraexemplo estritamente menor. A construção deve preservar a propriedade que faz do exemplo um contraexemplo.
 
-## The contradiction
+## A contradição
 
-The smaller counterexample contradicts minimality. Hence no counterexample exists and the statement holds for all positive integers.
+O contraexemplo menor contradiz a minimalidade. Logo, não existe contraexemplo e a afirmação vale para todos os inteiros positivos.
 
-To check your understanding, assume a counterexample, construct a smaller witness and compare with minimality.
+Para verificar sua compreensão, assuma um contraexemplo, construa um testemunho menor e compare com a minimalidade.
 
-Descent is minimal-counterexample induction read backwards. The creative work is always the step that produces a smaller witness.
+A descida é a indução do menor contraexemplo lida de trás para frente. O trabalho criativo é sempre o passo que produz um testemunho menor.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

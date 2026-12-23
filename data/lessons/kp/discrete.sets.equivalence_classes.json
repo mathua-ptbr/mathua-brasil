@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three properties",
-    "section": "The three properties",
+    "label": "As três propriedades",
+    "section": "As três propriedades",
     "subgoals": [
-      "Check reflexivity",
-      "Check symmetry",
-      "Check transitivity"
+      "Verificar a reflexividade",
+      "Verificar a simetria",
+      "Verificar a transitividade"
     ]
   },
   {
-    "label": "The partition",
-    "section": "The partition",
+    "label": "A partição",
+    "section": "A partição",
     "subgoals": [
-      "Show classes cover",
-      "Show disjointness",
-      "Identify the class of an element"
+      "Mostrar que as classes cobrem",
+      "Mostrar a disjunção",
+      "Identificar a classe de um elemento"
     ]
   },
   {
-    "label": "Quotients",
-    "section": "Quotients",
+    "label": "Quocientes",
+    "section": "Quocientes",
     "subgoals": [
-      "Form the class set",
-      "Choose representatives",
-      "Prove well-definedness"
+      "Formar o conjunto das classes",
+      "Escolher representantes",
+      "Provar a boa definição"
     ]
   }
 ]

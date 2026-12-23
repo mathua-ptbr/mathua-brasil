@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Separate parameter from size",
-      "Confine the exponential",
-      "Compare with n^k"
+      "Separar parâmetro de tamanho",
+      "Confinar o exponencial",
+      "Comparar com n^k"
     ]
   },
   {
     "label": "Kernels",
     "section": "Kernels",
     "subgoals": [
-      "Reduce in polynomial time",
-      "Bound the kernel size",
-      "Derive an FPT algorithm"
+      "Reduzir em tempo polinomial",
+      "Limitar o tamanho do kernel",
+      "Deduzir um algoritmo FPT"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Parameterise vertex cover",
-      "Contrast independent set",
-      "Choose the parameter"
+      "Parametrizar a cobertura de vértices",
+      "Contrastar com o conjunto independente",
+      "Escolher o parâmetro"
     ]
   }
 ]

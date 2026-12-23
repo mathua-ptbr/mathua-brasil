@@ -1,25 +1,25 @@
-# Graph Coloring and Chromatic Number
+# Coloração de Grafos e Número Cromático
 
-**Chromatic number:** For a graph $G$, $\chi(G)$ is the fewest colors needed so adjacent vertices get different colors. Complete graphs need the most: $\chi(K_n)=n$, since every pair is adjacent. Bipartite graphs need only 2, and odd cycles need 3.
+**Número cromático:** Para um grafo $G$, $\chi(G)$ é a menor quantidade de cores necessária para que vértices adjacentes recebam cores diferentes. Os grafos completos são os que mais precisam: $\chi(K_n)=n$, pois todo par é adjacente. Grafos bipartidos precisam de apenas 2, e ciclos ímpares precisam de 3.
 
-## Coloring complete graphs
+## Coloração de grafos completos
 
-Take $K_3$, the triangle: each vertex touches the other two, so no two share a color and $\chi(K_3)=3$. In $K_n$ every vertex is adjacent to all $n-1$ others, forcing $n$ distinct colors. At the other extreme, a bipartite graph splits into two independent sides, so 2 colors always suffice and $\chi=2$ for any bipartite graph with at least one edge.
+Tome $K_3$, o triângulo: cada vértice toca os outros dois, então dois vértices não podem compartilhar uma cor e $\chi(K_3)=3$. Em $K_n$ todo vértice é adjacente aos outros $n-1$, o que força $n$ cores distintas. No outro extremo, um grafo bipartido se divide em dois lados independentes, então 2 cores sempre bastam e $\chi=2$ para qualquer grafo bipartido com pelo menos uma aresta.
 
-## Worked: C_5 needs 3 colors
+## Resolvido: C_5 precisa de 3 cores
 
-Try 2-coloring the 5-cycle $C_5$ with vertices $v_1,\dots,v_5$ in order:
-1. Alternate colors: $v_1,v_3$ red and $v_2,v_4$ blue satisfies every edge among the first four.
-2. $v_5$ is adjacent to both $v_4$ (blue) and $v_1$ (red), so neither color fits $v_5$.
-3. A third color for $v_5$ completes a valid coloring, so $\chi(C_5)=3$.
+Tente colorir com 2 cores o ciclo de 5 vértices $C_5$ com vértices $v_1,\dots,v_5$ em ordem:
+1. Alterne as cores: $v_1,v_3$ vermelho e $v_2,v_4$ azul satisfaz todas as arestas entre os quatro primeiros.
+2. $v_5$ é adjacente tanto a $v_4$ (azul) quanto a $v_1$ (vermelho), então nenhuma das cores serve para $v_5$.
+3. Uma terceira cor para $v_5$ completa uma coloração válida, então $\chi(C_5)=3$.
 
-So an even cycle needs only 2 colors but an odd cycle $C_{2k+1}$ always needs 3: the alternation fails exactly at the closing edge.
+Assim, um ciclo par precisa de apenas 2 cores, mas um ciclo ímpar $C_{2k+1}$ sempre precisa de 3: a alternância falha exatamente na aresta de fechamento.
 
-## Worked: the greedy bound
+## Resolvido: o limite do algoritmo guloso
 
-Order the vertices arbitrarily and color each with the first available color:
-1. When a vertex $v$ is colored, at most $\Delta$ of its neighbors are already colored, where $\Delta$ is the maximum degree.
-2. Those neighbors block at most $\Delta$ colors, so among colors $1,\dots,\Delta+1$ at least one is free.
-3. Giving $v$ the first free color keeps the coloring valid at every step.
+Ordene os vértices arbitrariamente e colora cada um com a primeira cor disponível:
+1. Quando um vértice $v$ é colorido, no máximo $\Delta$ de seus vizinhos já estão coloridos, onde $\Delta$ é o grau máximo.
+2. Esses vizinhos bloqueiam no máximo $\Delta$ cores, então entre as cores $1,\dots,\Delta+1$ pelo menos uma está livre.
+3. Dar a $v$ a primeira cor livre mantém a coloração válida em cada passo.
 
-So greedy coloring never needs more than $\Delta+1$ colors, and $\chi(G)\le\Delta+1$ for every graph $G$.
+Assim, a coloração gulosa nunca precisa de mais de $\Delta+1$ cores, e $\chi(G)\le\Delta+1$ para todo grafo $G$.

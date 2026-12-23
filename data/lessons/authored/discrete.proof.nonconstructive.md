@@ -1,21 +1,21 @@
-# Nonconstructive proofs
+# Provas não construtivas
 
-A nonconstructive proof establishes that an object exists without producing it. Counting arguments and contradiction are the usual routes.
+Uma prova não construtiva estabelece que um objeto existe sem produzi-lo. Argumentos de contagem e contradição são os caminhos usuais.
 
-## Counting
+## Contagem
 
-If more objects have a property than fail it, one with the property must exist. The proof never names that object.
+Se mais objetos têm uma propriedade do que falham nela, um objeto com a propriedade deve existir. A prova nunca nomeia esse objeto.
 
-## Contradiction
+## Contradição
 
-Assuming no object exists leads to a contradiction. The argument proves existence but gives no witness.
+Supor que nenhum objeto existe leva a uma contradição. O argumento prova a existência, mas não fornece nenhuma testemunha.
 
-## The cost
+## O custo
 
-A nonconstructive proof cannot be run. It may still establish a bound or decide a question that a constructive search could not.
+Uma prova não construtiva não pode ser executada. Ela ainda pode estabelecer um limite ou decidir uma questão que uma busca construtiva não conseguiria.
 
-To check your understanding, count both classes, assume nonexistence and note the missing witness.
+Para verificar sua compreensão, conte ambas as classes, suponha a inexistência e observe a testemunha ausente.
 
-Nonconstructive existence is a valid mathematical result with no algorithm attached. The distinction matters when the object is meant to be computed rather than merely known to exist.
+A existência não construtiva é um resultado matemático válido sem algoritmo associado. A distinção importa quando o objeto deve ser calculado, e não apenas ter sua existência conhecida.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Tableau size",
-    "section": "Tableau size",
+    "label": "Tamanho do tableau",
+    "section": "Tamanho do tableau",
     "subgoals": [
-      "Identify the data for tableau size",
-      "Apply the the cook-levin theorem relation",
-      "State the resulting integer for tableau size"
+      "Identificar os dados para o tamanho do tableau",
+      "Aplicar a relação do teorema de Cook-Levin",
+      "Indicar o número inteiro resultante para o tamanho do tableau"
     ]
   },
   {
-    "label": "Clause count",
-    "section": "Clause count",
+    "label": "Contagem de cláusulas",
+    "section": "Contagem de cláusulas",
     "subgoals": [
-      "Identify the data for clause count",
-      "Apply the the cook-levin theorem relation",
-      "State the resulting integer for clause count"
+      "Identificar os dados para a contagem de cláusulas",
+      "Aplicar a relação do teorema de Cook-Levin",
+      "Indicar o número inteiro resultante para a contagem de cláusulas"
     ]
   },
   {
-    "label": "Reduction gadget",
-    "section": "Reduction gadget",
+    "label": "Gadget de redução",
+    "section": "Gadget de redução",
     "subgoals": [
-      "Identify the data for reduction gadget",
-      "Apply the the cook-levin theorem relation",
-      "State the resulting integer for reduction gadget"
+      "Identificar os dados para o gadget de redução",
+      "Aplicar a relação do teorema de Cook-Levin",
+      "Indicar o número inteiro resultante para o gadget de redução"
     ]
   }
 ]

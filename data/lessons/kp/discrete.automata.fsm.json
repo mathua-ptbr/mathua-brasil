@@ -1,26 +1,26 @@
 [
   {
-    "label": "States and Transitions",
-    "section": "States and Transitions",
+    "label": "Estados e transições",
+    "section": "Estados e Transições",
     "subgoals": [
-      "Explain states and transitions.",
-      "Apply states and transitions to a worked example."
+      "Explicar estados e transições.",
+      "Aplicar estados e transições a um exemplo resolvido."
     ]
   },
   {
-    "label": "Running a Machine",
-    "section": "Running a Machine",
+    "label": "Executando uma máquina",
+    "section": "Executando uma Máquina",
     "subgoals": [
-      "Explain running a machine.",
-      "Apply running a machine to a worked example."
+      "Explicar a execução de uma máquina.",
+      "Aplicar a execução de uma máquina a um exemplo resolvido."
     ]
   },
   {
-    "label": "Counting States and Strings",
-    "section": "Counting States and Strings",
+    "label": "Contagem de estados e cadeias",
+    "section": "Contando Estados e Cadeias",
     "subgoals": [
-      "Explain counting states and strings.",
-      "Apply counting states and strings to a worked example."
+      "Explicar a contagem de estados e cadeias.",
+      "Aplicar a contagem de estados e cadeias a um exemplo resolvido."
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The ratio",
-    "section": "The ratio",
+    "label": "A razão",
+    "section": "A razão",
     "subgoals": [
-      "Compare with the optimum",
-      "State the factor",
-      "Handle both directions"
+      "Comparar com o ótimo",
+      "Indicar o fator",
+      "Tratar as duas direções"
     ]
   },
   {
-    "label": "Schemes",
-    "section": "Schemes",
+    "label": "Esquemas",
+    "section": "Esquemas",
     "subgoals": [
-      "Fix epsilon",
-      "Bound the running time",
-      "Distinguish PTAS from FPTAS"
+      "Fixar épsilon",
+      "Limitar o tempo de execução",
+      "Distinguir PTAS de FPTAS"
     ]
   },
   {
-    "label": "Hardness of approximation",
-    "section": "Hardness of approximation",
+    "label": "Dificuldade de aproximação",
+    "section": "Dificuldade de aproximação",
     "subgoals": [
-      "Name the threshold",
-      "Cite PCP",
-      "Explain the gap"
+      "Nomear o limiar",
+      "Citar PCP",
+      "Explicar a lacuna"
     ]
   }
 ]

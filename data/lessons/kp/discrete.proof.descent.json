@@ -1,29 +1,29 @@
 [
   {
-    "label": "Well-ordering",
-    "section": "Well-ordering",
+    "label": "Boa ordenação",
+    "section": "Boa ordenação",
     "subgoals": [
-      "Assume a counterexample",
-      "Take the least one",
-      "Use positivity"
+      "Suponha um contraexemplo",
+      "Tome o menor deles",
+      "Use a positividade"
     ]
   },
   {
-    "label": "The descent step",
-    "section": "The descent step",
+    "label": "O passo de descida",
+    "section": "O passo de descida",
     "subgoals": [
-      "Construct a smaller witness",
-      "Preserve the property",
-      "Check strict decrease"
+      "Construa um testemunho menor",
+      "Preserve a propriedade",
+      "Verifique a diminuição estrita"
     ]
   },
   {
-    "label": "The contradiction",
-    "section": "The contradiction",
+    "label": "A contradição",
+    "section": "A contradição",
     "subgoals": [
-      "Compare with minimality",
-      "Conclude no witness",
-      "State the theorem"
+      "Compare com a minimalidade",
+      "Conclua que não há testemunho",
+      "Enuncie o teorema"
     ]
   }
 ]

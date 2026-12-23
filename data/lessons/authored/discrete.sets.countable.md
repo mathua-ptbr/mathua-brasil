@@ -1,21 +1,21 @@
-# Countable and uncountable sets
+# Conjuntos enumeráveis e não enumeráveis
 
-Two sets have the same **cardinality** when there is a bijection between them. That definition is what makes infinite cardinalities comparable at all: the even integers and the integers are matched by \(n \mapsto 2n\), so they have the same size despite one being a proper subset of the other.
+Dois conjuntos têm a mesma **cardinalidade** quando existe uma bijeção entre eles. É essa definição que torna as cardinalidades infinitas comparáveis: os inteiros pares e os inteiros são associados por \(n \mapsto 2n\), então têm o mesmo tamanho apesar de um ser subconjunto próprio do outro.
 
-## Cardinality as a bijection
+## Cardinalidade como bijeção
 
-A set is **countable** when it is finite or in bijection with the natural numbers, which means its elements can be listed in a sequence that eventually reaches every one of them. The list is the witness; a bijection is the same information written as a function.
+Um conjunto é **enumerável** quando é finito ou está em bijeção com os números naturais, o que significa que seus elementos podem ser listados em uma sequência que acaba alcançando todos eles. A lista é a testemunha; uma bijeção é a mesma informação escrita como uma função.
 
-This is the first place where "same size" stops meaning "same number of elements". The bijection is the definition, and the proper-subset intuition is the thing the definition overrides.
+Este é o primeiro ponto em que "mesmo tamanho" deixa de significar "mesma quantidade de elementos". A bijeção é a definição, e a intuição de subconjunto próprio é o que a definição substitui.
 
-## Countable sets
+## Conjuntos enumeráveis
 
-The integers are countable: list \(0, 1, -1, 2, -2, \dots\). The rational numbers are countable too, by listing the fractions by the sum of numerator and denominator, which walks the grid diagonally and reaches every fraction.
+Os inteiros são enumeráveis: liste \(0, 1, -1, 2, -2, \dots\). Os números racionais também são enumeráveis, listando as frações pela soma do numerador e do denominador, o que percorre a grade na diagonal e alcança todas as frações.
 
-The algebraic numbers, roots of polynomials with integer coefficients, are countable, because there are countably many such polynomials and each has finitely many roots. The finite binary strings are countable: list them by length, then lexicographically within each length.
+Os números algébricos, raízes de polinômios com coeficientes inteiros, são enumeráveis, porque há uma quantidade enumerável de tais polinômios e cada um tem um número finito de raízes. As cadeias binárias finitas são enumeráveis: liste-as por comprimento e, dentro de cada comprimento, em ordem lexicográfica.
 
-## Cantor's diagonal argument
+## O argumento diagonal de Cantor
 
-The real numbers are not countable. Suppose the reals in \((0,1)\) could be listed as decimals \(0.d_{n1}d_{n2}\dots\). Build a number whose \(n\)-th digit differs from \(d_{nn}\); it differs from the \(n\)-th listed number at position \(n\), so it is not on the list, and the list was supposed to be complete.
+Os números reais não são enumeráveis. Suponha que os reais em \((0,1)\) pudessem ser listados como decimais \(0.d_{n1}d_{n2}\dots\). Construa um número cujo \(n\)-ésimo dígito difere de \(d_{nn}\); ele difere do \(n\)-ésimo número listado na posição \(n\), logo não está na lista, e a lista deveria ser completa.
 
-The same argument shows that the power set of any set is larger than the set, and that the set of functions from the naturals to two values is uncountable. The pattern is always the same: assume a complete list, then build the object that escapes it.
+O mesmo argumento mostra que o conjunto das partes de qualquer conjunto é maior que o conjunto, e que o conjunto das funções dos naturais para dois valores é não enumerável. O padrão é sempre o mesmo: suponha uma lista completa e depois construa o objeto que escapa dela.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Section 4.1 Definitions",
-    "section": "Section 4.1 Definitions",
+    "label": "Seção 4.1 Definições",
+    "section": "Seção 4.1 Definições",
     "subgoals": [
-      "List the vertex set V",
-      "List the edge set E as pairs",
-      "Compute deg(v) by counting incident edges"
+      "Listar o conjunto de vértices V",
+      "Listar o conjunto de arestas E como pares",
+      "Calcular deg(v) contando as arestas incidentes"
     ]
   },
   {
-    "label": "Graph Definition.",
-    "section": "Graph Definition.",
+    "label": "Definição de grafo.",
+    "section": "Definição de Grafo.",
     "subgoals": [
-      "Write G = (V,E) explicitly",
-      "Test each edge for two endpoints",
-      "Count loops twice toward the degree"
+      "Escrever G = (V,E) explicitamente",
+      "Testar cada aresta quanto a dois extremos",
+      "Contar os laços duas vezes no grau"
     ]
   },
   {
-    "label": "Isomorphic Graphs.",
-    "section": "Isomorphic Graphs.",
+    "label": "Grafos isomorfos.",
+    "section": "Grafos Isomorfos.",
     "subgoals": [
-      "Match vertices by a bijection f",
-      "Check uv is an edge iff f(u)f(v) is",
-      "Compare degree sequences to reject mismatch"
+      "Emparelhar os vértices por uma bijeção f",
+      "Verificar que uv é uma aresta se, e somente se, f(u)f(v) também é",
+      "Comparar as sequências de graus para rejeitar incompatibilidades"
     ]
   }
 ]

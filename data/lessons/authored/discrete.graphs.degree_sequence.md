@@ -1,21 +1,21 @@
-# Degree sequences
+# Sequências de graus
 
-The **degree sequence** of a graph is the list of its vertex degrees, usually written in non-increasing order. It records how many edges meet each vertex without recording which vertices they are.
+A **sequência de graus** de um grafo é a lista dos graus de seus vértices, geralmente escrita em ordem não crescente. Ela registra quantas arestas incidem em cada vértice, sem registrar quais vértices são esses.
 
-## Reading a degree sequence
+## Leitura de uma sequência de graus
 
-Writing the sequence in non-increasing order makes it canonical, so two graphs with the same sequence can be compared directly. For \(K_{2,3}\) the two vertices in the small part each have degree three and the three in the large part each have degree two, so the sequence is \(3, 3, 2, 2, 2\).
+Escrever a sequência em ordem não crescente a torna canônica, de modo que dois grafos com a mesma sequência podem ser comparados diretamente. Para \(K_{2,3}\), os dois vértices da parte menor têm grau três cada um e os três da parte maior têm grau dois cada um, então a sequência é \(3, 3, 2, 2, 2\).
 
-The sequence is an invariant, not a complete description: non-isomorphic graphs can share one, so a matching degree sequence does not prove two graphs are the same.
+A sequência é um invariante, não uma descrição completa: grafos não isomorfos podem compartilhar uma mesma sequência, portanto uma sequência de graus coincidente não prova que dois grafos são iguais.
 
-## The handshake lemma
+## O lema do aperto de mãos
 
-Every edge contributes one to the degree of each of its two endpoints, so the degrees sum to twice the number of edges: \(\sum_v \deg(v) = 2\lvert E \rvert\). For the sequence above the sum is twelve, so the graph has six edges, which matches \(2 \cdot 3 = 6\).
+Cada aresta contribui com um para o grau de cada uma de suas duas extremidades, então os graus somam o dobro do número de arestas: \(\sum_v \deg(v) = 2\lvert E \rvert\). Para a sequência acima, a soma é doze, então o grafo tem seis arestas, o que confere com \(2 \cdot 3 = 6\).
 
-A consequence is that the number of odd degrees is even, because the sum is even. A sequence with an odd number of odd entries cannot be the degree sequence of any graph, which is the first feasibility test.
+Uma consequência é que o número de graus ímpares é par, pois a soma é par. Uma sequência com um número ímpar de entradas ímpares não pode ser a sequência de graus de nenhum grafo, o que constitui o primeiro teste de viabilidade.
 
-## Feasibility
+## Viabilidade
 
-**Havel–Hakimi** decides whether a sequence is graphical: take the largest degree \(d\), connect that vertex to the \(d\) next-largest, remove it, and repeat; the sequence is graphical exactly when the process ends at all zeros.
+O algoritmo de **Havel–Hakimi** decide se uma sequência é gráfica: tome o maior grau \(d\), conecte esse vértice aos \(d\) seguintes maiores, remova-o e repita; a sequência é gráfica exatamente quando o processo termina em todos zeros.
 
-For \(3, 3, 2, 2, 2\): connect the first vertex to the next three, leaving \(2, 1, 1, 2\); reorder to \(2, 2, 1, 1\); connect and continue, and the process reaches zeros. For \(3, 3, 3, 1\) the same procedure fails, and no graph has that sequence, the handshake test passes there, so feasibility needs the stronger algorithm.
+Para \(3, 3, 2, 2, 2\): conecte o primeiro vértice aos três seguintes, restando \(2, 1, 1, 2\); reordene para \(2, 2, 1, 1\); conecte e continue, e o processo chega a zeros. Para \(3, 3, 3, 1\), o mesmo procedimento falha, e nenhum grafo tem essa sequência; o teste do aperto de mãos passa nesse caso, então a viabilidade exige o algoritmo mais forte.

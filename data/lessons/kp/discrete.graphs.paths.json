@@ -1,29 +1,29 @@
 [
   {
-    "label": "Walks, Trails, and Paths",
-    "section": "Walks, Trails, and Paths",
+    "label": "Caminhos, trilhas e percursos",
+    "section": "Caminhadas, Trilhas e Caminhos",
     "subgoals": [
-      "Tell walks, trails, and paths apart",
-      "Spot repeated vertices and edges",
-      "Name the length of a walk"
+      "Distinguir caminhos, trilhas e percursos",
+      "Identificar vértices e arestas repetidos",
+      "Nomear o comprimento de um percurso"
     ]
   },
   {
-    "label": "Connected Graphs and Components",
-    "section": "Connected Graphs and Components",
+    "label": "Grafos conexos e componentes",
+    "section": "Grafos Conexos e Componentes",
     "subgoals": [
-      "Test whether a graph is connected",
-      "Split a graph into components",
-      "Find isolated vertices"
+      "Testar se um grafo é conexo",
+      "Dividir um grafo em componentes",
+      "Encontrar vértices isolados"
     ]
   },
   {
-    "label": "Distance and Shortest Paths",
-    "section": "Distance and Shortest Paths",
+    "label": "Distância e caminhos mais curtos",
+    "section": "Distância e Caminhos Mais Curtos",
     "subgoals": [
-      "Measure distance as shortest length",
-      "Say none when no path exists",
-      "Trace a shortest path"
+      "Medir a distância como o menor comprimento",
+      "Dizer nenhum quando não existe caminho",
+      "Traçar um caminho mais curto"
     ]
   }
 ]

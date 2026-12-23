@@ -1,29 +1,29 @@
 [
   {
-    "label": "Shape or standard tableau",
-    "section": "Shape or standard tableau",
+    "label": "Forma ou quadro padrão",
+    "section": "Forma ou tableau padrão",
     "subgoals": [
-      "Identify the data for shape or standard tableau",
-      "Apply the standard young tableaux relation",
-      "State the resulting integer for shape or standard tableau"
+      "Identificar os dados para forma ou quadro padrão",
+      "Aplicar a relação dos quadros de Young padrão",
+      "Indicar o número inteiro resultante para forma ou quadro padrão"
     ]
   },
   {
-    "label": "Hook length",
-    "section": "Hook length",
+    "label": "Comprimento do gancho",
+    "section": "Comprimento de gancho",
     "subgoals": [
-      "Identify the data for hook length",
-      "Apply the standard young tableaux relation",
-      "State the resulting integer for hook length"
+      "Identificar os dados para comprimento do gancho",
+      "Aplicar a relação dos quadros de Young padrão",
+      "Indicar o número inteiro resultante para comprimento do gancho"
     ]
   },
   {
-    "label": "Count tableaux",
-    "section": "Count tableaux",
+    "label": "Contar quadros",
+    "section": "Contagem de tableaux",
     "subgoals": [
-      "Identify the data for count tableaux",
-      "Apply the standard young tableaux relation",
-      "State the resulting integer for count tableaux"
+      "Identificar os dados para contar quadros",
+      "Aplicar a relação dos quadros de Young padrão",
+      "Indicar o número inteiro resultante para contar quadros"
     ]
   }
 ]

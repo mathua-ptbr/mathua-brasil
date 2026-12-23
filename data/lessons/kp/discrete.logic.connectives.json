@@ -1,29 +1,29 @@
 [
   {
-    "label": "Section 3.1 Propositional Logic",
-    "section": "Section 3.1 Propositional Logic",
+    "label": "Seção 3.1 Lógica Proposicional",
+    "section": "Seção 3.1 Lógica Proposicional",
     "subgoals": [
-      "Split the troll sentence into P and Q",
-      "Assign T/F to each atom",
-      "Combine with AND, OR, IMPLIES"
+      "Divida a frase do troll em P e Q",
+      "Atribua V/F a cada átomo",
+      "Combine com E, OU, IMPLICA"
     ]
   },
   {
-    "label": "Subsection  Truth Tables",
-    "section": "Subsection  Truth Tables",
+    "label": "Subseção  Tabelas-Verdade",
+    "section": "Subseção Tabelas-Verdade",
     "subgoals": [
-      "List all four T/F rows for P,Q",
-      "Compute P AND Q down the column",
-      "Compute P IMPLIES Q with only T->F false"
+      "Liste todas as quatro linhas V/F para P,Q",
+      "Calcule P E Q ao longo da coluna",
+      "Calcule P IMPLICA Q com apenas V->F falso"
     ]
   },
   {
-    "label": "Subsection  Logical Equivalence",
-    "section": "Subsection  Logical Equivalence",
+    "label": "Subseção  Equivalência Lógica",
+    "section": "Subseção Equivalência Lógica",
     "subgoals": [
-      "Compare columns row by row",
-      "Rewrite P IMPLIES Q as (NOT P) OR Q",
-      "Push negations inside via De Morgan"
+      "Compare as colunas linha por linha",
+      "Reescreva P IMPLICA Q como (NÃO P) OU Q",
+      "Empurre as negações para dentro via De Morgan"
     ]
   }
 ]

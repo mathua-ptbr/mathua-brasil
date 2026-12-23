@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partial orders",
-    "section": "Partial orders",
+    "label": "Ordens parciais",
+    "section": "Ordens parciais",
     "subgoals": [
-      "Check reflexive, antisymmetric, transitive",
-      "Distinguish partial from total",
-      "Read a Hasse diagram"
+      "Verificar reflexiva, antissimétrica, transitiva",
+      "Distinguir parcial de total",
+      "Ler um diagrama de Hasse"
     ]
   },
   {
-    "label": "Comparability",
-    "section": "Comparability",
+    "label": "Comparabilidade",
+    "section": "Comparabilidade",
     "subgoals": [
-      "Define comparable pairs",
-      "Compare with the total-order count",
-      "Identify incomparable elements"
+      "Definir pares comparáveis",
+      "Comparar com a contagem da ordem total",
+      "Identificar elementos incomparáveis"
     ]
   },
   {
-    "label": "Counting comparable pairs",
-    "section": "Counting comparable pairs",
+    "label": "Contagem de pares comparáveis",
+    "section": "Contagem de pares comparáveis",
     "subgoals": [
-      "Enumerate the smaller element",
-      "Count its multiples in the set",
-      "Check the total against C(n,2)"
+      "Enumerar o elemento menor",
+      "Contar seus múltiplos no conjunto",
+      "Conferir o total com C(n,2)"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The theorem",
-    "section": "The theorem",
+    "label": "O teorema",
+    "section": "O teorema",
     "subgoals": [
-      "List the Fibonacci numbers",
-      "Forbid consecutive indices",
-      "State uniqueness"
+      "Listar os números de Fibonacci",
+      "Proibir índices consecutivos",
+      "Enunciar a unicidade"
     ]
   },
   {
-    "label": "The greedy algorithm",
-    "section": "The greedy algorithm",
+    "label": "O algoritmo guloso",
+    "section": "O algoritmo guloso",
     "subgoals": [
-      "Take the largest term",
-      "Subtract and repeat",
-      "Check the gap"
+      "Tomar o maior termo",
+      "Subtrair e repetir",
+      "Verificar a lacuna"
     ]
   },
   {
-    "label": "Uniqueness",
-    "section": "Uniqueness",
+    "label": "Unicidade",
+    "section": "Unicidade",
     "subgoals": [
-      "Compare largest terms",
-      "Bound the remainder",
-      "Derive the contradiction"
+      "Comparar os maiores termos",
+      "Limitar o resto",
+      "Deduzir a contradição"
     ]
   }
 ]

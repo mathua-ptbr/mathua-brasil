@@ -1,29 +1,29 @@
 [
   {
-    "label": "Truth assignment",
-    "section": "Truth assignment",
+    "label": "Atribuição de valores-verdade",
+    "section": "Atribuição de verdade",
     "subgoals": [
-      "Identify the data for truth assignment",
-      "Apply the boolean satisfiability relation",
-      "State the resulting integer for truth assignment"
+      "Identificar os dados para a atribuição de valores-verdade",
+      "Aplicar a relação de satisfatibilidade booleana",
+      "Indicar o número inteiro resultante para a atribuição de valores-verdade"
     ]
   },
   {
-    "label": "Clause satisfaction count",
-    "section": "Clause satisfaction count",
+    "label": "Contagem de cláusulas satisfeitas",
+    "section": "Contagem de cláusulas satisfeitas",
     "subgoals": [
-      "Identify the data for clause satisfaction count",
-      "Apply the boolean satisfiability relation",
-      "State the resulting integer for clause satisfaction count"
+      "Identificar os dados para a contagem de cláusulas satisfeitas",
+      "Aplicar a relação de satisfatibilidade booleana",
+      "Indicar o número inteiro resultante para a contagem de cláusulas satisfeitas"
     ]
   },
   {
-    "label": "3-SAT instance",
-    "section": "3-SAT instance",
+    "label": "Instância 3-SAT",
+    "section": "Instância 3-SAT",
     "subgoals": [
-      "Identify the data for 3-SAT instance",
-      "Apply the boolean satisfiability relation",
-      "State the resulting integer for 3-SAT instance"
+      "Identificar os dados para a instância 3-SAT",
+      "Aplicar a relação de satisfatibilidade booleana",
+      "Indicar o número inteiro resultante para a instância 3-SAT"
     ]
   }
 ]

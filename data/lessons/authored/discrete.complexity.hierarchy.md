@@ -1,21 +1,21 @@
-# The time hierarchy theorem
+# O teorema da hierarquia de tempo
 
-The time hierarchy theorem says more time buys strictly more problems: if \(f\) is time constructible and grows fast enough, then \(\mathrm{DTIME}(f(n))\) is a proper subset of \(\mathrm{DTIME}(f(n)\log f(n))\).
+O teorema da hierarquia de tempo diz que mais tempo compra estritamente mais problemas: se \(f\) é construtível em tempo e cresce suficientemente rápido, então \(\mathrm{DTIME}(f(n))\) é um subconjunto próprio de \(\mathrm{DTIME}(f(n)\log f(n))\).
 
-## Diagonalisation
+## Diagonalização
 
-Enumerate machines and define a language that disagrees with machine \(i\) on input \(i\). The disagreement is built in, so no machine in the class decides the language.
+Enumere as máquinas e defina uma linguagem que discorda da máquina \(i\) na entrada \(i\). A discordância é construída de propósito, então nenhuma máquina da classe decide a linguagem.
 
-## Time constructibility
+## Construtibilidade em tempo
 
-The bound must be computable within the time it names, otherwise the simulating machine cannot budget its steps.
+O limite deve ser computável dentro do tempo que ele nomeia, caso contrário a máquina que simula não consegue orçar seus passos.
 
-## Consequences
+## Consequências
 
-\(\mathrm{P}\ne\mathrm{EXP}\) follows immediately. The theorem does not separate P from NP because their gap is not known to be large enough.
+\(\mathrm{P}\ne\mathrm{EXP}\) segue imediatamente. O teorema não separa P de NP porque não se sabe se a diferença entre eles é suficientemente grande.
 
-To check your understanding, enumerate the machines, simulate within the bound and separate P from EXP.
+Para verificar sua compreensão, enumere as máquinas, simule dentro do limite e separe P de EXP.
 
-The hierarchy theorem is the diagonal argument applied to running time. It proves separation by construction rather than by conjecture.
+O teorema da hierarquia é o argumento diagonal aplicado ao tempo de execução. Ele prova a separação por construção, e não por conjectura.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.
