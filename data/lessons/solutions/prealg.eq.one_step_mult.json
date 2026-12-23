@@ -1,15 +1,15 @@
 {
   "concept": "prealg.eq.one_step_mult",
-  "setup": "The equation is [[coeff]]x = [[rhs]].",
+  "setup": "A equação é [[coeff]]x = [[rhs]].",
   "steps": [
     {
       "fact": "coeff",
-      "say": "x is being multiplied by [[coeff]], so undo it by dividing both sides by the same number."
+      "say": "x está sendo multiplicado por [[coeff]], então desfaça isso dividindo ambos os lados pelo mesmo número."
     },
     {
       "fact": "x",
-      "say": "That gives x = [[x]]."
+      "say": "Isso dá x = [[x]]."
     }
   ],
-  "answer": "So x = [[x]]."
+  "answer": "Portanto, x = [[x]]."
 }

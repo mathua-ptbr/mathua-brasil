@@ -1,48 +1,48 @@
 [
   {
-    "label": "Read tenths on the line",
-    "section": "Reading Tenths on a Number Line",
+    "label": "Ler décimos na reta",
+    "section": "Leitura de décimos na reta numérica",
     "subgoals": [
-      "Divide the unit interval into ten equal parts",
-      "Count steps to the right of zero",
-      "Name the decimal at the marked point"
+      "Dividir o intervalo unitário em dez partes iguais",
+      "Contar os passos à direita do zero",
+      "Nomear o decimal no ponto marcado"
     ],
     "visual": {
       "type": "arith.line",
-      "title": "Seven tenths on the line",
-      "caption": "The interval from 0 to 1 is split into ten equal parts. Counting seven parts from zero lands on the decimal 0.7.",
+      "title": "Sete décimos na reta",
+      "caption": "O intervalo de 0 a 1 é dividido em dez partes iguais. Contar sete partes a partir do zero chega ao decimal 0,7.",
       "params": {
         "mode": "decimal",
         "tenths": 7
       },
       "predict": {
-        "question": "Where does 0.7 sit on the line from 0 to 1?",
+        "question": "Onde fica o 0,7 na reta de 0 a 1?",
         "options": [
-          "Three tenths from 0",
-          "Seven tenths from 0",
-          "Seven units from 0"
+          "Três décimos a partir de 0",
+          "Sete décimos a partir de 0",
+          "Sete unidades a partir de 0"
         ],
         "answer": 1,
-        "explain": "The tenths marks divide one unit into ten parts. Seven steps from zero reach 0.7."
+        "explain": "As marcas dos décimos dividem uma unidade em dez partes. Sete passos a partir do zero chegam a 0,7."
       }
     }
   },
   {
-    "label": "Place a decimal between integers",
-    "section": "Locating a Decimal Between Two Integers",
+    "label": "Posicionar um decimal entre números inteiros",
+    "section": "Localização de um decimal entre dois números inteiros",
     "subgoals": [
-      "Find the two integers that bound the value",
-      "Split the interval into tenths",
-      "Move the right number of steps from the lower integer"
+      "Encontrar os dois números inteiros que limitam o valor",
+      "Dividir o intervalo em décimos",
+      "Mover o número certo de passos a partir do número inteiro menor"
     ]
   },
   {
-    "label": "Measure between two decimals",
-    "section": "Distance Between Decimal Points",
+    "label": "Medir entre dois decimais",
+    "section": "Distância entre pontos decimais",
     "subgoals": [
-      "Subtract the smaller position from the larger",
-      "Count the steps across whole numbers",
-      "Report the distance as a positive value"
+      "Subtrair a posição menor da maior",
+      "Contar os passos ao longo dos números inteiros",
+      "Indicar a distância como um valor positivo"
     ]
   }
 ]

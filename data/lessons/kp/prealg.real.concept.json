@@ -1,29 +1,29 @@
 [
   {
-    "label": "Field and order structure",
+    "label": "Estrutura de corpo e ordem",
     "section": "Field and order structure",
     "subgoals": [
-      "Recognize the arithmetic operations on reals",
-      "Apply the ordering of reals",
-      "Combine structure with intuition"
+      "Reconhecer as operações aritméticas nos reais",
+      "Aplicar a ordenação dos reais",
+      "Combinar estrutura com intuição"
     ]
   },
   {
-    "label": "The real line",
+    "label": "A reta real",
     "section": "The real line",
     "subgoals": [
-      "Place every real number on a line",
-      "Locate negatives and fractions",
-      "Compare positions"
+      "Posicionar todo número real em uma reta",
+      "Localizar negativos e frações",
+      "Comparar posições"
     ]
   },
   {
-    "label": "The completeness axiom",
+    "label": "O axioma da completude",
     "section": "The completeness axiom",
     "subgoals": [
-      "State the axiom in words",
-      "See why fractions have limits",
-      "Use it to place irrationals"
+      "Enunciar o axioma em palavras",
+      "Entender por que as frações têm limites",
+      "Usá-lo para posicionar irracionais"
     ]
   }
 ]

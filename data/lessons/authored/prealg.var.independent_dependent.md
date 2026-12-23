@@ -1,19 +1,19 @@
-# Independent and dependent variables
+# Variáveis independente e dependente
 
-## Input and Output
+## Entrada e saída
 
-A relationship has an input and an output. The input is chosen or observed first. The output responds to it. If a job pays 12 dollars per hour, hours are the input and pay is the output.
+Uma relação tem uma entrada e uma saída. A entrada é escolhida ou observada primeiro. A saída responde a ela. Se um trabalho paga 12 reais por hora, as horas são a entrada e o pagamento é a saída.
 
-For 5 hours the pay is \\(12 \\times 5 = 60\\) dollars. Naming the input before computing keeps the rule in one direction, which matters once the relationship is written as an equation.
+Para 5 horas, o pagamento é \\(12 \\times 5 = 60\\) reais. Nomear a entrada antes de calcular mantém a regra em uma única direção, o que importa quando a relação é escrita como uma equação.
 
-## Choosing the Independent Variable
+## Escolhendo a variável independente
 
-The independent variable is the one you control or measure freely. Time is usually independent, so distance travelled depends on it, not the reverse. A quantity bought is independent, so the total cost depends on it.
+A variável independente é aquela que você controla ou mede livremente. O tempo geralmente é independente, então a distância percorrida depende dele, e não o contrário. Uma quantidade comprada é independente, então o custo total depende dela.
 
-Ask which quantity can be set without waiting for the other. A van booked for 4 hours at 60 kilometres per hour covers 240 kilometres, so the time was set first and the distance followed. In a data table, the independent variable sits in the first column by convention. The dependent variable follows in the second. The axes follow the same order.
+Pergunte qual quantidade pode ser definida sem esperar pela outra. Uma van alugada por 4 horas a 60 quilômetros por hora percorre 240 quilômetros, então o tempo foi definido primeiro e a distância veio em seguida. Em uma tabela de dados, a variável independente fica na primeira coluna, por convenção. A variável dependente vem em seguida, na segunda coluna. Os eixos seguem a mesma ordem.
 
-## Reading a Rule
+## Lendo uma regra
 
-A rule such as \\(y = 12x\\) states the output in terms of the input. Here \\(x\\) is the input and \\(y\\) is the output. Substituting 7.5 hours gives \\(y = 12 \\times 7.5 = 90\\) dollars.
+Uma regra como \\(y = 12x\\) expressa a saída em termos da entrada. Aqui \\(x\\) é a entrada e \\(y\\) é a saída. Substituindo 7,5 horas, obtém-se \\(y = 12 \\times 7,5 = 90\\) reais.
 
-Reading a rule backwards is a different task. It needs solving rather than substituting. A pay of 90 dollars corresponds to \\(x = 7.5\\) hours, which requires dividing rather than multiplying.
+Ler uma regra ao contrário é uma tarefa diferente. Ela exige resolver, em vez de substituir. Um pagamento de 90 reais corresponde a \\(x = 7,5\\) horas, o que exige dividir em vez de multiplicar.

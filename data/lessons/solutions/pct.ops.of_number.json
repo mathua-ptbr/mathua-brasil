@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.of_number",
-  "setup": "You want [[p]]% of [[n]].",
+  "setup": "Você quer [[p]]% de [[n]].",
   "steps": [
     {
       "fact": "p",
-      "say": "\"Of\" means multiply, and a percent is not yet a decimal — so convert first: [[p]]% = [[rate]]."
+      "say": "\"De\" significa multiplicar, e uma porcentagem ainda não é um decimal — então converta primeiro: [[p]]% = [[rate]]."
     },
     {
       "fact": "n",
-      "say": "Then [[rate]] × [[n]] = [[result]]."
+      "say": "Depois, [[rate]] × [[n]] = [[result]]."
     }
   ],
-  "answer": "[[p]]% of [[n]] is [[result]]."
+  "answer": "[[p]]% de [[n]] é [[result]]."
 }

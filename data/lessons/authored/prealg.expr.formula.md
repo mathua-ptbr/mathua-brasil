@@ -1,27 +1,27 @@
-# Evaluating a formula
+# Calculando o valor de uma fórmula
 
-A formula is an equation that states a relationship between quantities. Evaluating a formula means substituting given values for its variables and calculating the result.
+Uma fórmula é uma equação que estabelece uma relação entre grandezas. Calcular o valor de uma fórmula significa substituir os valores dados em suas variáveis e calcular o resultado.
 
-## Substitute the given values
+## Substitua os valores dados
 
-Replace each variable with its value, and use parentheses to keep the structure visible. For the perimeter formula \(P = 2l + 2w\), with \(l = 7\) and \(w = 4\),
+Substitua cada variável pelo seu valor e use parênteses para manter a estrutura visível. Para a fórmula do perímetro \(P = 2l + 2w\), com \(l = 7\) e \(w = 4\),
 
 \[
 P = 2(7) + 2(4).
 \]
 
-The parentheses show that each variable is multiplied by 2 before the addition.
+Os parênteses mostram que cada variável é multiplicada por 2 antes da adição.
 
-## Follow the order of operations
+## Siga a ordem das operações
 
-Multiply before adding:
+Multiplique antes de somar:
 
 \[
 2(7) + 2(4) = 14 + 8 = 22.
 \]
 
-The perimeter is 22. For the triangle-area formula \(A = \frac{bh}{2}\), multiply the base and height first, then divide by 2. For the distance formula \(d = rt\), multiply the rate and the time.
+O perímetro é 22. Para a fórmula da área do triângulo \(A = \frac{bh}{2}\), multiplique a base pela altura primeiro e depois divida por 2. Para a fórmula da distância \(d = rt\), multiplique a taxa pelo tempo.
 
-## Keep the units and the meaning
+## Mantenha as unidades e o significado
 
-The result has the unit of the quantity being found: perimeter in linear units, area in square units, and distance in the units of rate times time. A formula is a general relationship, and substituting values produces one instance of it. Check that the size of the result is reasonable for the units.
+O resultado tem a unidade da grandeza que está sendo calculada: perímetro em unidades lineares, área em unidades quadradas e distância nas unidades da taxa multiplicada pelo tempo. Uma fórmula é uma relação geral, e substituir valores produz um caso particular dela. Verifique se o tamanho do resultado é razoável para as unidades.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Imagine filling in the blanks",
-    "section": "Imagine Filling in the Blanks",
+    "label": "Imagine preencher as lacunas",
+    "section": "Imagine Preenchendo as Lacunas",
     "subgoals": [
-      "Guess a candidate value",
-      "Check it in the equation",
-      "Adjust until it works"
+      "Chute um valor candidato",
+      "Verifique-o na equação",
+      "Ajuste até funcionar"
     ]
   },
   {
-    "label": "Basic principle of algebra",
-    "section": "The Basic Principle of Algebra",
+    "label": "Princípio básico da álgebra",
+    "section": "O Princípio Básico da Álgebra",
     "subgoals": [
-      "Do the same to both sides",
-      "Undo multiplication with division",
-      "Keep the equation balanced"
+      "Faça o mesmo nos dois lados",
+      "Desfaça a multiplicação com a divisão",
+      "Mantenha a equação equilibrada"
     ]
   },
   {
-    "label": "Solve one-step equations",
-    "section": "Solving One-Step Equations and Stating Solution Sets",
+    "label": "Resolva equações de um passo",
+    "section": "Resolvendo Equações de Um Passo e Declarando Conjuntos Solução",
     "subgoals": [
-      "Identify the coefficient",
-      "Divide both sides by it",
-      "State the solution set"
+      "Identifique o coeficiente",
+      "Divida os dois lados por ele",
+      "Enuncie o conjunto solução"
     ]
   }
 ]

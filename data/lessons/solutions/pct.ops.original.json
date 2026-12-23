@@ -1,19 +1,19 @@
 {
   "concept": "pct.ops.original",
-  "setup": "After a [[percent]]% [[direction]], the amount is [[new]].",
+  "setup": "Após um [[direction]] de [[percent]]%, o valor é [[new]].",
   "steps": [
     {
       "fact": "percent",
-      "say": "The percent change is [[percent]]%."
+      "say": "A variação percentual é [[percent]]%."
     },
     {
       "fact": "original",
-      "say": "The original amount is [[original]]."
+      "say": "O valor original é [[original]]."
     },
     {
       "fact": "change",
-      "say": "The amount of change is [[change]]."
+      "say": "O valor da variação é [[change]]."
     }
   ],
-  "answer": "The requested value is [[answer]]."
+  "answer": "O valor solicitado é [[answer]]."
 }

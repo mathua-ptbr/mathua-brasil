@@ -1,19 +1,19 @@
-# Solving equations that are proportions
+# Resolvendo equações que são proporções
 
-## Cross Multiplication
+## Multiplicação cruzada
 
-A proportion states that two ratios are equal. Cross multiplication turns it into a linear equation by multiplying each numerator by the opposite denominator. For \\(\\frac{x}{4} = \\frac{6}{8}\\), the products are \\(8x\\) and 24, so \\(8x = 24\\) and \\(x = 3\\).
+Uma proporção afirma que duas razões são iguais. A multiplicação cruzada a transforma em uma equação linear, multiplicando cada numerador pelo denominador oposto. Para \\(\\frac{x}{4} = \\frac{6}{8}\\), os produtos são \\(8x\\) e 24, então \\(8x = 24\\) e \\(x = 3\\).
 
-The method works because multiplying both sides by both denominators clears every fraction at once. Write the cross products as one equation before simplifying, so the structure stays visible.
+O método funciona porque multiplicar ambos os lados pelos dois denominadores elimina todas as frações de uma só vez. Escreva os produtos cruzados como uma única equação antes de simplificar, para que a estrutura permaneça visível.
 
-## The Variable in the Denominator
+## A variável no denominador
 
-When the variable sits in a denominator, cross multiplication still applies. Take \\(\\frac{5}{x} = \\frac{10}{6}\\). The cross products are 30 and \\(10x\\), so \\(10x = 30\\) and \\(x = 3\\).
+Quando a variável está em um denominador, a multiplicação cruzada ainda se aplica. Considere \\(\\frac{5}{x} = \\frac{10}{6}\\). Os produtos cruzados são 30 e \\(10x\\), então \\(10x = 30\\) e \\(x = 3\\).
 
-One restriction appears here: a denominator may never be zero, so \\(x = 0\\) is excluded before any solving begins. If the algebra produces zero for such a proportion, the equation has no valid solution rather than a surprising one.
+Uma restrição aparece aqui: um denominador nunca pode ser zero, então \\(x = 0\\) é excluído antes de qualquer resolução começar. Se a álgebra produzir zero para essa proporção, a equação não tem solução válida, em vez de uma solução surpreendente.
 
-## Proportions With a Sum
+## Proporções com uma soma
 
-A numerator may hold an expression rather than a single letter. For \\(\\frac{x + 2}{5} = \\frac{6}{3}\\), cross multiplication gives \\(3(x + 2) = 30\\).
+Um numerador pode conter uma expressão em vez de uma única letra. Para \\(\\frac{x + 2}{5} = \\frac{6}{3}\\), a multiplicação cruzada dá \\(3(x + 2) = 30\\).
 
-Divide both sides by 3 to get \\(x + 2 = 10\\), then \\(x = 8\\). Divide before distributing when one side divides evenly, because the smaller numbers are easier to check. Substituting 8 recovers the ratio \\(\\frac{10}{5}\\), which equals 2 on both sides.
+Divida ambos os lados por 3 para obter \\(x + 2 = 10\\), depois \\(x = 8\\). Divida antes de distribuir quando um dos lados se divide exatamente, porque os números menores são mais fáceis de verificar. Substituindo 8, obtém-se a razão \\(\\frac{10}{5}\\), que é igual a 2 em ambos os lados.

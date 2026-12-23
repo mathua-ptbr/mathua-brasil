@@ -1,15 +1,15 @@
 {
   "concept": "dec.convert.to_frac",
-  "setup": "You are converting the decimal [[dec]] to a fraction.",
+  "setup": "Você está convertendo o decimal [[dec]] em uma fração.",
   "steps": [
     {
       "fact": "over_1000",
-      "say": "A decimal is a fraction over a power of ten: [[dec]] = [[over_1000]]/1000. The three zeros come from the three decimal places."
+      "say": "Um decimal é uma fração sobre uma potência de dez: [[dec]] = [[over_1000]]/1000. Os três zeros vêm das três casas decimais."
     },
     {
       "fact": "num",
-      "say": "Then reduce, dividing top and bottom by their common factor."
+      "say": "Em seguida, simplifique, dividindo o numerador e o denominador pelo fator comum."
     }
   ],
-  "answer": "In simplest form that is [[num]]/[[den]]."
+  "answer": "Na forma irredutível, isso é [[num]]/[[den]]."
 }

@@ -1,15 +1,15 @@
 {
   "concept": "ratio.basics.concept",
-  "setup": "The ratio asked for is [[a]] to [[b]].",
+  "setup": "A razão pedida é de [[a]] para [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "A ratio compares two quantities of the same kind, and it is written [[a]]:[[b]] with no units."
+      "say": "Uma razão compara duas quantidades da mesma natureza e é escrita [[a]]:[[b]] sem unidades."
     },
     {
       "fact": "b",
-      "say": "Read it as \"[[a]] for every [[b]]\" — the same as the fraction [[a]]/[[b]]."
+      "say": "Leia como \"[[a]] para cada [[b]]\" — o mesmo que a fração [[a]]/[[b]]."
     }
   ],
-  "answer": "So the ratio is [[a]]:[[b]]."
+  "answer": "Portanto, a razão é [[a]]:[[b]]."
 }

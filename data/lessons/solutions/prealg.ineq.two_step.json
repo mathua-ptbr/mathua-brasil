@@ -1,15 +1,15 @@
 {
   "concept": "prealg.ineq.two_step",
-  "setup": "The inequality is [[q]].",
+  "setup": "A inequação é [[q]].",
   "steps": [
     {
       "fact": "q",
-      "say": "Collect the x terms on the left: [[a]]x < [[rhs]]."
+      "say": "Reúna os termos com x no lado esquerdo: [[a]]x < [[rhs]]."
     },
     {
       "fact": "bound",
-      "say": "Dividing by [[a]] gives x < [[bound]]."
+      "say": "Dividindo por [[a]], obtemos x < [[bound]]."
     }
   ],
-  "answer": "So x = [[x]]."
+  "answer": "Portanto, x = [[x]]."
 }

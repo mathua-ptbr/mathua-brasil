@@ -1,15 +1,15 @@
 {
   "concept": "prealg.expr.distribute",
-  "setup": "You are simplifying [[a]]([[b]]x + [[c]]).",
+  "setup": "Você está simplificando [[a]]([[b]]x + [[c]]).",
   "steps": [
     {
       "fact": "a",
-      "say": "Distributing means multiplying the outside factor into every term inside the brackets — here by [[a]]."
+      "say": "Distribuir significa multiplicar o fator de fora por cada termo dentro dos parênteses — aqui por [[a]]."
     },
     {
       "fact": "out_b",
       "say": "[[a]] × [[b]]x = [[out_b]]x."
     }
   ],
-  "answer": "So it simplifies to [[out_b]]x + [[out_c]]."
+  "answer": "Então simplifica para [[out_b]]x + [[out_c]]."
 }

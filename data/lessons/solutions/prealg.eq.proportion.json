@@ -1,14 +1,14 @@
 {
   "concept": "prealg.eq.proportion",
-  "setup": "The proportion involves the values [[a]], [[b]] and [[c]].",
+  "setup": "A proporção envolve os valores [[a]], [[b]] e [[c]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Cross multiply so the products sit on opposite sides."
+      "say": "Multiplique em cruz para que os produtos fiquem em lados opostos."
     },
     {
       "fact": "b",
-      "say": "Divide by the coefficient that is attached to x."
+      "say": "Divida pelo coeficiente que está ligado a x."
     }
   ],
   "answer": "x = [[answer]]."

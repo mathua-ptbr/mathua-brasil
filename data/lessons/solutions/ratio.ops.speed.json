@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.speed",
-  "setup": "A vehicle moves at a steady rate of [[rate]] for [[time]] units of time.",
+  "setup": "Um veículo se move a uma taxa constante de [[rate]] durante [[time]] unidades de tempo.",
   "steps": [
     {
       "fact": "rate",
-      "say": "Distance equals rate multiplied by time."
+      "say": "A distância é igual à taxa multiplicada pelo tempo."
     },
     {
       "fact": "distance",
-      "say": "The full trip covers [[distance]] distance units."
+      "say": "O percurso completo cobre [[distance]] unidades de distância."
     }
   ],
-  "answer": "The value the question asks for is [[answer]]."
+  "answer": "O valor que a questão pede é [[answer]]."
 }

@@ -1,37 +1,37 @@
-# Inequality word problems
+# Problemas com inequações
 
-An inequality word problem describes a range of allowed values rather than one exact value. The words "at most" and "at least" decide the direction of the inequality.
+Um problema com inequação descreve um intervalo de valores permitidos, e não um único valor exato. As palavras "no máximo" e "no mínimo" determinam a direção da inequação.
 
-## Choose the inequality symbol
+## Escolha o símbolo da inequação
 
-"At most" means the quantity cannot exceed a limit, so use \(\le\). "At least" means the quantity must reach a minimum, so use \(\ge\). "No more than" is another way to say "at most", and "no less than" is another way to say "at least".
+"No máximo" significa que a quantidade não pode ultrapassar um limite, então use \(\le\). "No mínimo" significa que a quantidade deve atingir um valor mínimo, então use \(\ge\). "Não mais que" é outra forma de dizer "no máximo", e "não menos que" é outra forma de dizer "no mínimo".
 
-## Write the inequality
+## Escreva a inequação
 
-Let \(x\) be the unknown number of items, miles, hours, or people. A fixed amount plus a repeated amount has the form
+Seja \(x\) o número desconhecido de itens, quilômetros, horas ou pessoas. Um valor fixo mais um valor que se repete tem a forma
 
 \[
-\text{rate} \cdot x + \text{fixed}.
+\text{taxa} \cdot x + \text{fixo}.
 \]
 
-Compare that expression with the limit. A taxi that charges \(\$5\) plus \(\$3\) per mile, with at most \(\$17\) to spend, gives
+Compare essa expressão com o limite. Um táxi que cobra \(\$5\) mais \(\$3\) por quilômetro, com no máximo \(\$17\) para gastar, dá
 
 \[
 3x + 5 \le 17.
 \]
 
-## Solve and interpret the whole-number answer
+## Resolva e interprete a resposta em números inteiros
 
-Subtract the fixed amount from both sides:
+Subtraia o valor fixo dos dois lados:
 
 \[
 3x \le 12.
 \]
 
-Divide by 3:
+Divida por 3:
 
 \[
 x \le 4.
 \]
 
-The greatest whole number of miles is 4. When the question asks for the least whole number and the inequality points to the right, round up to the first whole number that satisfies it. Always return to the story to check that a fractional answer makes sense.
+O maior número inteiro de quilômetros é 4. Quando a pergunta pede o menor número inteiro e a inequação aponta para a direita, arredonde para cima até o primeiro número inteiro que a satisfaz. Sempre volte ao enunciado para verificar se uma resposta fracionária faz sentido.

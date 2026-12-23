@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve two-step equations",
-    "section": "Solving Two-Step Equations",
+    "label": "Resolver equações de dois passos",
+    "section": "Resolvendo Equações de Duas Etapas",
     "subgoals": [
-      "Undo addition or subtraction first",
-      "Then undo multiplication or division",
-      "Check the solution"
+      "Desfazer a adição ou a subtração primeiro",
+      "Depois, desfazer a multiplicação ou a divisão",
+      "Verificar a solução"
     ]
   },
   {
-    "label": "Solve multistep equations",
-    "section": "Solving Multistep Linear Equations",
+    "label": "Resolver equações de vários passos",
+    "section": "Resolvendo Equações Lineares com Várias Etapas",
     "subgoals": [
-      "Distribute when needed",
-      "Combine like terms",
-      "Isolate the variable"
+      "Aplicar a propriedade distributiva quando necessário",
+      "Reduzir termos semelhantes",
+      "Isolar a variável"
     ]
   },
   {
-    "label": "Revisiting applications",
-    "section": "Revisiting Applications",
+    "label": "Retomando aplicações",
+    "section": "Revisitando Aplicações",
     "subgoals": [
-      "Translate the story into an equation",
-      "Solve step by step",
-      "Answer with units"
+      "Traduzir o problema para uma equação",
+      "Resolver passo a passo",
+      "Responder com unidades"
     ]
   }
 ]

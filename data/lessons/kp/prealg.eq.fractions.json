@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Fractional Coefficient",
-    "section": "The Fractional Coefficient",
+    "label": "O Coeficiente Fracionário",
+    "section": "O Coeficiente Fracionário",
     "subgoals": [
-      "A coefficient such as one third means the variable is divided by three.",
-      "The reciprocal of a fraction is its flip.",
-      "Keep the equation balanced: whatever operation clears the fraction on one side must be applied to the other side."
+      "Um coeficiente como um terço significa que a variável é dividida por três.",
+      "O inverso de uma fração é a sua troca de posição (numerador e denominador).",
+      "Mantenha a equação equilibrada: qualquer operação que elimine a fração de um lado deve ser aplicada ao outro lado."
     ]
   },
   {
-    "label": "Clearing Denominators",
-    "section": "Clearing Denominators",
+    "label": "Eliminando os Denominadores",
+    "section": "Eliminando os Denominadores",
     "subgoals": [
-      "When several fractions appear, multiply every term by the least common denominator.",
-      "For x/2 + x/3 = 5, multiply by 6 to get 3x + 2x = 30, so x = 6.",
-      "Clearing denominators is a convenience, not a requirement."
+      "Quando várias frações aparecem, multiplique cada termo pelo menor denominador comum.",
+      "Para x/2 + x/3 = 5, multiplique por 6 para obter 3x + 2x = 30, logo x = 6.",
+      "Eliminar os denominadores é uma conveniência, não uma obrigação."
     ]
   },
   {
-    "label": "Checking the Solution",
-    "section": "Checking the Solution",
+    "label": "Verificando a Solução",
+    "section": "Verificando a Solução",
     "subgoals": [
-      "Substitute the answer into the original equation and simplify both sides independently.",
-      "A fractional answer is acceptable.",
-      "If the check fails, look for a sign error or a term that was not multiplied by the common denominator."
+      "Substitua a resposta na equação original e simplifique os dois lados independentemente.",
+      "Uma resposta fracionária é aceitável.",
+      "Se a verificação falhar, procure um erro de sinal ou um termo que não foi multiplicado pelo denominador comum."
     ]
   }
 ]

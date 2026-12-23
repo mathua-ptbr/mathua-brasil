@@ -1,15 +1,15 @@
 {
   "concept": "dec.ops.mult",
-  "setup": "You are multiplying [[a]] by [[b]].",
+  "setup": "Você está multiplicando [[a]] por [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Multiply as if they were whole numbers and count the total number of decimal places in the two factors together."
+      "say": "Multiplique como se fossem números inteiros e conte o total de casas decimais dos dois fatores juntos."
     },
     {
       "fact": "result",
-      "say": "That gives [[result]], with the decimal point placed to match."
+      "say": "Isso dá [[result]], com a vírgula decimal colocada de acordo."
     }
   ],
-  "answer": "The product is [[result]]."
+  "answer": "O produto é [[result]]."
 }

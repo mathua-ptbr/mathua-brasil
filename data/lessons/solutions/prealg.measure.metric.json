@@ -1,14 +1,14 @@
 {
   "concept": "prealg.measure.metric",
-  "setup": "Convert [[value]] [[from_unit]] to [[to_unit]].",
+  "setup": "Converta [[value]] [[from_unit]] para [[to_unit]].",
   "steps": [
     {
       "fact": "power",
-      "say": "The metric prefix changes the unit by 10 to the power [[power]]."
+      "say": "O prefixo métrico altera a unidade por 10 elevado a [[power]]."
     },
     {
       "fact": "value",
-      "say": "Move the decimal point [[power]] places: [[value]] [[from_unit]]."
+      "say": "Desloque a vírgula decimal [[power]] casas: [[value]] [[from_unit]]."
     }
   ],
   "answer": "[[value]] [[from_unit]] = [[answer]] [[to_unit]]."

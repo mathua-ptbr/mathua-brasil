@@ -1,15 +1,15 @@
 {
   "concept": "prealg.expr.like_terms",
-  "setup": "You are combining [[a]]x + [[b]]x + [[c]].",
+  "setup": "Você está reduzindo [[a]]x + [[b]]x + [[c]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Like terms are terms with the same variable part, so [[a]]x and [[b]]x combine by adding their coefficients: [[a]] + [[b]] = [[coef]]."
+      "say": "Termos semelhantes são termos com a mesma parte variável, então [[a]]x e [[b]]x se combinam somando seus coeficientes: [[a]] + [[b]] = [[coef]]."
     },
     {
       "fact": "c",
-      "say": "The constant [[c]] stands alone and is written as [[c]] itself."
+      "say": "O termo constante [[c]] fica sozinho e é escrito como o próprio [[c]]."
     }
   ],
-  "answer": "So the result is [[coef]]x + [[c]]."
+  "answer": "Portanto, o resultado é [[coef]]x + [[c]]."
 }

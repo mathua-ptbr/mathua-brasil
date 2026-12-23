@@ -1,29 +1,29 @@
 [
   {
-    "label": "Basic percent equations",
-    "section": "Translate and Solve Basic Percent Equations",
+    "label": "Equações básicas de porcentagem",
+    "section": "Traduzir e resolver equações básicas de porcentagem",
     "subgoals": [
-      "Identify the part and the base",
-      "Write the ratio part over base",
-      "Convert to a percent"
+      "Identificar a parte e o todo (base)",
+      "Escrever a razão parte sobre base",
+      "Converter para porcentagem"
     ]
   },
   {
-    "label": "Applications of percent",
-    "section": "Solve Applications of Percent",
+    "label": "Aplicações de porcentagem",
+    "section": "Resolver aplicações de porcentagem",
     "subgoals": [
-      "Ask what percent A is of B",
-      "Divide A by B",
-      "Convert the quotient to a percent"
+      "Perguntar qual porcentagem A é de B",
+      "Dividir A por B",
+      "Converter o quociente para porcentagem"
     ]
   },
   {
-    "label": "Solve an application",
-    "section": "Solve an application",
+    "label": "Resolver uma aplicação",
+    "section": "Resolver uma aplicação",
     "subgoals": [
-      "Extract the numbers from the story",
-      "Set up the rate",
-      "State the percentage"
+      "Extrair os números do problema",
+      "Montar a taxa",
+      "Indicar a porcentagem"
     ]
   }
 ]

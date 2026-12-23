@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.density",
-  "setup": "A material has density [[density]] and volume [[volume]].",
+  "setup": "Um material tem densidade [[density]] e volume [[volume]].",
   "steps": [
     {
       "fact": "density",
-      "say": "Mass equals density multiplied by volume."
+      "say": "A massa é igual à densidade multiplicada pelo volume."
     },
     {
       "fact": "mass",
-      "say": "The full volume has mass [[mass]]."
+      "say": "O volume total tem massa [[mass]]."
     }
   ],
-  "answer": "The value the question asks for is [[answer]]."
+  "answer": "O valor que a questão pede é [[answer]]."
 }

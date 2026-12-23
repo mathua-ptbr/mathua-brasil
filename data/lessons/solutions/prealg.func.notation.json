@@ -1,15 +1,15 @@
 {
   "concept": "prealg.func.notation",
-  "setup": "The function is f(x) = [[a]]x + [[b]].",
+  "setup": "A função é f(x) = [[a]]x + [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Substitute the given input wherever x appears."
+      "say": "Substitua a entrada dada em todos os lugares em que x aparece."
     },
     {
       "fact": "b",
-      "say": "Apply the multiplier and then the constant."
+      "say": "Aplique o multiplicador e, em seguida, a constante."
     }
   ],
-  "answer": "The result is [[answer]]."
+  "answer": "O resultado é [[answer]]."
 }

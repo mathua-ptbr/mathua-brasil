@@ -1,14 +1,14 @@
 {
   "concept": "prealg.eq.variables_both_sides",
-  "setup": "Solve [[a]]x + [[b]] = [[c]]x + [[d]].",
+  "setup": "Resolva [[a]]x + [[b]] = [[c]]x + [[d]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Collect the x terms on one side by subtracting the smaller coefficient."
+      "say": "Reúna os termos com x em um lado subtraindo o menor coeficiente."
     },
     {
       "fact": "b",
-      "say": "Move the constants to the other side, then divide by the remaining coefficient."
+      "say": "Mova as constantes para o outro lado e, em seguida, divida pelo coeficiente restante."
     }
   ],
   "answer": "x = [[answer]]."

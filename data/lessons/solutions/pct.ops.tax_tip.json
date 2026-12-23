@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.tax_tip",
-  "setup": "The [[item]] is [[amount]] and the rate is [[rate]]%.",
+  "setup": "O [[item]] é [[amount]] e a taxa é [[rate]]%.",
   "steps": [
     {
       "fact": "rate",
-      "say": "The amount added is [[rate]]% of the [[item]], which is [[tip]]."
+      "say": "O valor acrescentado é [[rate]]% do [[item]], que é [[tip]]."
     },
     {
       "fact": "item",
-      "say": "Add it to the original: [[amount]] + [[tip]]."
+      "say": "Some ao valor original: [[amount]] + [[tip]]."
     }
   ],
-  "answer": "The total is [[result]]."
+  "answer": "O total é [[result]]."
 }

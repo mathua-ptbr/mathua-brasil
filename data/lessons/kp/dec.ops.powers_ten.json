@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplying",
-    "section": "Multiplying",
+    "label": "Multiplicação",
+    "section": "Multiplicação",
     "subgoals": [
-      "Multiplying by ten moves the decimal point one place to the right.",
-      "The digits keep their order; only the position of the decimal point changes.",
-      "Multiplying by a power of ten makes a number larger, so the point must move right."
+      "Multiplicar por dez desloca a vírgula decimal uma casa para a direita.",
+      "Os algarismos mantêm a ordem; apenas a posição da vírgula decimal muda.",
+      "Multiplicar por uma potência de dez torna o número maior, então a vírgula deve se deslocar para a direita."
     ]
   },
   {
-    "label": "Dividing",
-    "section": "Dividing",
+    "label": "Divisão",
+    "section": "Divisão",
     "subgoals": [
-      "Dividing by ten moves the decimal point one place to the left.",
-      "Division by a power of ten makes a number smaller, so the point moves left.",
-      "The exponent of ten counts the places moved."
+      "Dividir por dez desloca a vírgula decimal uma casa para a esquerda.",
+      "A divisão por uma potência de dez torna o número menor, então a vírgula se desloca para a esquerda.",
+      "O expoente de dez conta as casas deslocadas."
     ]
   },
   {
-    "label": "Checking the Direction",
-    "section": "Checking the Direction",
+    "label": "Conferindo a Direção",
+    "section": "Conferindo a direção",
     "subgoals": [
-      "Estimate first: 4.",
-      "The number of places moved equals the exponent when multiplying.",
-      "Powers of ten are the reason metric conversions are simple: each prefix step is a factor of ten."
+      "Estime primeiro: 4.",
+      "O número de casas deslocadas é igual ao expoente ao multiplicar.",
+      "As potências de dez são a razão pela qual as conversões métricas são simples: cada passo de prefixo é um fator de dez."
     ]
   }
 ]

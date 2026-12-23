@@ -1,15 +1,15 @@
 {
   "concept": "prealg.measure.temperature",
-  "setup": "Convert [[value]] degrees [[from_unit]] to degrees [[to_unit]].",
+  "setup": "Converta [[value]] graus [[from_unit]] para graus [[to_unit]].",
   "steps": [
     {
       "fact": "formula",
-      "say": "Use the formula \\([[formula]]\\)."
+      "say": "Use a fórmula \\([[formula]]\\)."
     },
     {
       "fact": "substituted",
-      "say": "Substitute the value: \\([[substituted]]\\)."
+      "say": "Substitua o valor: \\([[substituted]]\\)."
     }
   ],
-  "answer": "The result is [[answer]] degrees [[to_unit]]."
+  "answer": "O resultado é [[answer]] graus [[to_unit]]."
 }

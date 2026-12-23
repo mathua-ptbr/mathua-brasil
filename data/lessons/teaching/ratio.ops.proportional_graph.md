@@ -1,26 +1,25 @@
-# Graphs of Proportional Relationships
+# Gráficos de Relações Proporcionais
 
-## A Line Through the Origin
+## Uma Reta que Passa pela Origem
 
-Two quantities are proportional when their graph is a straight line through the origin. The constant of proportionality is the slope.
+Duas grandezas são proporcionais quando seu gráfico é uma reta que passa pela origem. A constante de proporcionalidade é o coeficiente angular.
 
-A point such as (4, 10) means that four units of the first quantity correspond to ten of the second, so the constant is 10/4 = 2.5.
+Um ponto como (4, 10) significa que quatro unidades da primeira grandeza correspondem a dez da segunda, então a constante é 10/4 = 2,5.
 
-A line that does not pass through the origin describes a relationship with an initial amount, not a proportional one.
+Uma reta que não passa pela origem descreve uma relação com uma quantidade inicial, e não uma relação proporcional.
 
-## Reading Points
+## Leitura de Pontos
 
-Each point on the graph is a pair of corresponding values. To predict a value, locate the known coordinate and read the other from the line.
+Cada ponto do gráfico é um par de valores correspondentes. Para prever um valor, localize a coordenada conhecida e leia a outra na reta.
 
-The unit rate is the y-coordinate when x equals one. It can be read directly from the graph or computed from any point.
+A taxa unitária é a coordenada y quando x é igual a um. Ela pode ser lida diretamente no gráfico ou calculada a partir de qualquer ponto.
 
-Tables, equations and graphs describe the same relationship. Convert between them to check that the constant agrees.
+Tabelas, equações e gráficos descrevem a mesma relação. Converta entre eles para verificar se a constante é coerente.
 
-## Comparing Relationships
+## Comparação de Relações
 
-Two proportional graphs can be compared by their slopes. The steeper line has the larger constant of proportionality.
+Dois gráficos proporcionais podem ser comparados por seus coeficientes angulares. A reta mais inclinada tem a maior constante de proporcionalidade.
 
-If one graph passes through (1, 3) and another through (1, 5), the second represents a faster rate.
+Se um gráfico passa por (1, 3) e outro por (1, 5), o segundo representa uma taxa maior.
 
-A graph that starts at a positive y-intercept is not proportional, even when it is a straight line.
-
+Um gráfico que começa em um intercepto y positivo não é proporcional, mesmo quando é uma reta.

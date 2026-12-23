@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.percent_proportion",
-  "setup": "The part is [[part]] and the percent is [[percent]]%.",
+  "setup": "A parte é [[part]] e a porcentagem é [[percent]]%.",
   "steps": [
     {
       "fact": "part",
-      "say": "Write the proportion with the unknown whole: [[part]] / w = [[percent]] / 100."
+      "say": "Escreva a proporção com o todo desconhecido: [[part]] / w = [[percent]] / 100."
     },
     {
       "fact": "percent",
-      "say": "Cross-multiply: 100 x [[part]] = [[percent]] x w."
+      "say": "Multiplique em cruz: 100 x [[part]] = [[percent]] x w."
     }
   ],
-  "answer": "Divide both sides by [[percent]]: w = [[whole]]."
+  "answer": "Divida ambos os lados por [[percent]]: w = [[whole]]."
 }

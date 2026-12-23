@@ -1,29 +1,29 @@
 [
   {
-    "label": "From counts to a ratio",
-    "section": "From counts to a ratio",
+    "label": "De contagens para uma razão",
+    "section": "De contagens para uma razão",
     "subgoals": [
-      "Add the part to the other part to find the whole.",
-      "Write the part first and the whole second.",
-      "Reduce the part-to-whole ratio by its common factor."
+      "Some a parte à outra parte para encontrar o todo.",
+      "Escreva a parte primeiro e o todo em segundo.",
+      "Reduza a razão parte-todo pelo seu fator comum."
     ]
   },
   {
-    "label": "Finding the whole",
-    "section": "Finding the whole",
+    "label": "Encontrando o todo",
+    "section": "Encontrando o todo",
     "subgoals": [
-      "Find the scale factor from the known part.",
-      "Multiply the whole ratio term by the scale factor.",
-      "Check that the other part completes the whole."
+      "Encontre o fator de escala a partir da parte conhecida.",
+      "Multiplique o termo do todo da razão pelo fator de escala.",
+      "Verifique se a outra parte completa o todo."
     ]
   },
   {
-    "label": "Comparing part to part",
-    "section": "Comparing part to part",
+    "label": "Comparando parte com parte",
+    "section": "Comparando parte com parte",
     "subgoals": [
-      "Distinguish a part-to-part ratio from a part-to-whole ratio.",
-      "Add the two parts to form the whole.",
-      "Choose the denominator the question asks for."
+      "Distinga uma razão parte-parte de uma razão parte-todo.",
+      "Some as duas partes para formar o todo.",
+      "Escolha o denominador que a questão pede."
     ]
   }
 ]

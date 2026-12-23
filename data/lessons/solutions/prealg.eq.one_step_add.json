@@ -1,15 +1,15 @@
 {
   "concept": "prealg.eq.one_step_add",
-  "setup": "The equation is x + [[b]] = [[rhs]].",
+  "setup": "A equação é x + [[b]] = [[rhs]].",
   "steps": [
     {
       "fact": "b",
-      "say": "Whatever is on one side of the equals sign must be on the other too, so undo the addition by subtracting [[b]] from both sides — doing it to both sides is what keeps them equal."
+      "say": "O que está de um lado do sinal de igual também deve estar do outro, então desfaça a adição subtraindo [[b]] de ambos os lados — fazer isso nos dois lados é o que mantém a igualdade."
     },
     {
       "fact": "x",
-      "say": "That leaves x = [[x]]."
+      "say": "Assim, resta x = [[x]]."
     }
   ],
-  "answer": "So x = [[x]]."
+  "answer": "Portanto, x = [[x]]."
 }

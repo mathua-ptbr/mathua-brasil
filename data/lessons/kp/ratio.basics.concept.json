@@ -1,49 +1,49 @@
 [
   {
-    "label": "Write a ratio as a fraction",
-    "section": "Write a Ratio as a Fraction",
+    "label": "Escrever uma razão como fração",
+    "section": "Escrever uma razão como fração",
     "subgoals": [
-      "Write the comparison as a fraction",
-      "Order the quantities correctly",
-      "Simplify when possible"
+      "Escrever a comparação como fração",
+      "Ordenar as quantidades corretamente",
+      "Simplificar quando possível"
     ],
     "visual": {
       "type": "arith.line",
-      "title": "Six to four as a fraction",
-      "caption": "A ratio compares two quantities in order. The two tapes show six parts and four parts, and dividing both by two gives the simplified ratio 3 to 2.",
+      "title": "Seis para quatro como fração",
+      "caption": "Uma razão compara duas quantidades em ordem. As duas faixas mostram seis partes e quatro partes, e dividir ambas por dois dá a razão simplificada de 3 para 2.",
       "params": {
         "mode": "ratio",
         "ratioA": 6,
         "ratioB": 4
       },
       "predict": {
-        "question": "What is the ratio 6 to 4 in simplest form?",
+        "question": "Qual é a razão de 6 para 4 na forma irredutível?",
         "options": [
-          "2 to 3",
-          "3 to 2",
-          "6 to 2"
+          "2 para 3",
+          "3 para 2",
+          "6 para 2"
         ],
         "answer": 1,
-        "explain": "Both terms share the factor 2, so 6 to 4 simplifies to 3 to 2."
+        "explain": "Ambos os termos compartilham o fator 2, então 6 para 4 simplifica para 3 para 2."
       }
     }
   },
   {
-    "label": "Ratios",
-    "section": "Ratios",
+    "label": "Razões",
+    "section": "Razões",
     "subgoals": [
-      "Define a ratio as a comparison",
-      "Use colon and fraction forms",
-      "Read ratios in context"
+      "Definir uma razão como uma comparação",
+      "Usar as formas com dois-pontos e com fração",
+      "Ler razões em contexto"
     ]
   },
   {
-    "label": "Ratios involving decimals",
-    "section": "Ratios Involving Decimals",
+    "label": "Razões envolvendo decimais",
+    "section": "Razões envolvendo decimais",
     "subgoals": [
-      "Clear the decimals",
-      "Scale to whole numbers",
-      "Simplify the ratio"
+      "Eliminar os decimais",
+      "Escalar para números inteiros",
+      "Simplificar a razão"
     ]
   }
 ]

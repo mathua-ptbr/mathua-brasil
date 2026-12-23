@@ -1,362 +1,362 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 6.2 Solve General Applications of Percent
+## 6.2 Resolver aplicações gerais de porcentagem
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Translate and solve basic percent equations
-- Solve applications of percent
-- Find percent increase and percent decrease
+- Traduzir e resolver equações básicas de porcentagem
+- Resolver aplicações de porcentagem
+- Encontrar aumento percentual e redução percentual
 
-### Translate and Solve Basic Percent Equations
+### Traduzir e resolver equações básicas de porcentagem
 
-We will solve percent equations by using the methods we used to solve equations with fractions or decimals. In the past, you may have solved percent problems by setting them up as proportions. That was the best method available when you did not have the tools of algebra. Now as a prealgebra student, you can translate word sentences into algebraic equations, and then solve the equations.
+Vamos resolver equações de porcentagem usando os métodos que usamos para resolver equações com frações ou decimais. No passado, você pode ter resolvido problemas de porcentagem montando-os como proporções. Esse era o melhor método disponível quando você não tinha as ferramentas da álgebra. Agora, como estudante de pré-álgebra, você pode traduzir frases em palavras para equações algébricas e, em seguida, resolver as equações.
 
-We'll look at a common application of percent, tips to a server at a restaurant, to see how to set up a basic percent application.
+Vamos analisar uma aplicação comum de porcentagem, a gorjeta para um atendente em um restaurante, para ver como montar uma aplicação básica de porcentagem.
 
-When Aolani and her friends ate dinner at a restaurant, the bill came to $\text{\$80}.$ They wanted to leave a $\text{20\%}$ tip. What amount would the tip be?
+Quando Aolani e seus amigos jantaram em um restaurante, a conta ficou em $\text{\$80}.$ Eles queriam deixar uma gorjeta de $\text{20\%}$. Qual seria o valor da gorjeta?
 
-To solve this, we want to find what *amount* is $\text{20\%}$ of $\text{\$80}.$ The $\text{\$80}$ is called the *base*. The amount of the tip would be $0.20(80),$ or $\text{\$16}$ See Figure 6.6. To find the amount of the tip, we multiplied the percent by the base.
+Para resolver isso, queremos encontrar qual *valor* é $\text{20\%}$ de $\text{\$80}.$ O $\text{\$80}$ é chamado de *base*. O valor da gorjeta seria $0,20(80),$ ou $\text{\$16}$ Veja a Figura 6.6. Para encontrar o valor da gorjeta, multiplicamos a porcentagem pela base.
 
-![A 20% tip for an \$80 restaurant bill comes out to \$16.](/diagrams/prealgebra/6.6.png)
+![Uma gorjeta de 20% para uma conta de restaurante de \$80 resulta em \$16.](/diagrams/prealgebra/6.6.png)
 
-*Figure 6.6 A $\text{20\%}$ tip for an $\text{\$80}$ restaurant bill comes out to $\text{\$16}.$*
+*Figura 6.6 Uma gorjeta de $\text{20\%}$ para uma conta de restaurante de $\text{\$80}$ resulta em $\text{\$16}.$*
 
-In the next examples, we will find the amount. We must be sure to change the given percent to a decimal when we translate the words into an equation.
+Nos próximos exemplos, vamos encontrar o valor. Devemos ter certeza de converter a porcentagem dada em decimal quando traduzimos as palavras para uma equação.
 
-### Example 6.14
+### Exemplo 6.14
 
-What number is $\text{35\%}$ of $90?$
+Que número é $\text{35\%}$ de $90?$
 
-#### Solution
-
-|  |  |
-|----|----|
-| Translate into algebra. Let $n = $the number. |  |
-| Multiply. |  |
-|  | 31.5 is $35\%$ of 90 |
-
-### Try It 6.27
-
-What number is $\text{45\%}$ of $80?$
-
-### Try It 6.28
-
-What number is $\text{55\%}$ of $60?$
-
-### Example 6.15
-
-$\text{125\%}$ of 28 is what number?
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| Translate into algebra. Let $a\  = $the number. |  |
-| Multiply. |  |
-|  | $125\%$ of 28 is 35. |
+| Traduza para a álgebra. Seja $n = $ o número. |  |
+| Multiplique. |  |
+|  | 31,5 é $35\%$ de 90 |
 
-Remember that a percent over 100 is a number greater than 1. We found that $\text{125\%}$ of 28 is 35, which is greater than 28.
+### Tente 6.27
 
-### Try It 6.29
+Que número é $\text{45\%}$ de $80?$
 
-$\text{150\%}$ of 78 is what number?
+### Tente 6.28
 
-### Try It 6.30
+Que número é $\text{55\%}$ de $60?$
 
-$\text{175\%}$ of 72 is what number?
+### Exemplo 6.15
 
-In the next examples, we are asked to find the base.
+$\text{125\%}$ de 28 é que número?
 
-### Example 6.16
+#### Solução
 
-Translate and solve: 36 is $\text{75\%}$ of what number?
+|  |  |
+|----|----|
+| Traduza para a álgebra. Seja $a\  = $ o número. |  |
+| Multiplique. |  |
+|  | $125\%$ de 28 é 35. |
 
-#### Solution
+Lembre-se de que uma porcentagem acima de 100 é um número maior que 1. Descobrimos que $\text{125\%}$ de 28 é 35, que é maior que 28.
+
+### Tente 6.29
+
+$\text{150\%}$ de 78 é que número?
+
+### Tente 6.30
+
+$\text{175\%}$ de 72 é que número?
+
+Nos próximos exemplos, pede-se que encontremos a base.
+
+### Exemplo 6.16
+
+Traduza e resolva: 36 é $\text{75\%}$ de que número?
+
+#### Solução
 
 |                                    |     |
 |------------------------------------|-----|
-| Translate. Let $b =$ the number. |     |
-| Divide both sides by 0.75.         |     |
-| Simplify.                          |     |
+| Traduza. Seja $b =$ o número. |     |
+| Divida ambos os lados por 0,75.         |     |
+| Simplifique.                          |     |
 
-### Try It 6.31
+### Tente 6.31
 
-17 is $\text{25\%}$ of what number?
+17 é $\text{25\%}$ de que número?
 
-### Try It 6.32
+### Tente 6.32
 
-40 is $\text{62.5\%}$ of what number?
+40 é $\text{62,5\%}$ de que número?
 
-### Example 6.17
+### Exemplo 6.17
 
-$\text{6.5\%}$ of what number is $\text{\$1.17}?$
+$\text{6,5\%}$ de que número é $\text{\$1,17}?$
 
-#### Solution
+#### Solução
 
 |                                    |     |
 |------------------------------------|-----|
-| Translate. Let $b =$ the number. |     |
-| Divide both sides by 0.065.        |     |
-| Simplify.                          |     |
+| Traduza. Seja $b =$ o número. |     |
+| Divida ambos os lados por 0,065.        |     |
+| Simplifique.                          |     |
 
-### Try It 6.33
+### Tente 6.33
 
-$\text{7.5\%}$ of what number is $\text{\$1.95}?$
+$\text{7,5\%}$ de que número é $\text{\$1,95}?$
 
-### Try It 6.34
+### Tente 6.34
 
-$\text{8.5\%}$ of what number is $\text{\$3.06}?$
+$\text{8,5\%}$ de que número é $\text{\$3,06}?$
 
-In the next examples, we will solve for the percent.
+Nos próximos exemplos, vamos resolver para a porcentagem.
 
-### Example 6.18
+### Exemplo 6.18
 
-What percent of 36 is $9?$
+Que porcentagem de 36 é $9?$
 
-#### Solution
-
-|                                                  |     |
-|--------------------------------------------------|-----|
-| Translate into algebra. Let $p =$ the percent. |     |
-| Divide by 36.                                    |     |
-| Simplify.                                        |     |
-| Convert to decimal form.                         |     |
-| Convert to percent.                              |     |
-
-### Try It 6.35
-
-What percent of 76 is $57?$
-
-### Try It 6.36
-
-What percent of 120 is $96?$
-
-### Example 6.19
-
-144 is what percent of $96?$
-
-#### Solution
+#### Solução
 
 |                                                  |     |
 |--------------------------------------------------|-----|
-| Translate into algebra. Let $p =$ the percent. |     |
-| Divide by 96.                                    |     |
-| Simplify.                                        |     |
-| Convert to percent.                              |     |
+| Traduza para a álgebra. Seja $p =$ a porcentagem. |     |
+| Divida por 36.                                    |     |
+| Simplifique.                                        |     |
+| Converta para a forma decimal.                         |     |
+| Converta para porcentagem.                              |     |
 
-### Try It 6.37
+### Tente 6.35
 
-110 is what percent of $88?$
+Que porcentagem de 76 é $57?$
 
-### Try It 6.38
+### Tente 6.36
 
-126 is what percent of $72?$
+Que porcentagem de 120 é $96?$
 
-### Solve Applications of Percent
+### Exemplo 6.19
 
-Many applications of percent occur in our daily lives, such as tips, sales tax, discount, and interest. To solve these applications we'll translate to a basic percent equation, just like those we solved in the previous examples in this section. Once you translate the sentence into a percent equation, you know how to solve it.
+144 é que porcentagem de $96?$
 
-We will update the strategy we used in our earlier applications to include equations now. Notice that we will translate a sentence into an equation.
+#### Solução
 
-### How To
+|                                                  |     |
+|--------------------------------------------------|-----|
+| Traduza para a álgebra. Seja $p =$ a porcentagem. |     |
+| Divida por 96.                                    |     |
+| Simplifique.                                        |     |
+| Converta para porcentagem.                              |     |
 
-#### Solve an application
+### Tente 6.37
 
-1.  Step 1. Identify what you are asked to find and choose a variable to represent it.
-2.  Step 2. Write a sentence that gives the information to find it.
-3.  Step 3. Translate the sentence into an equation.
-4.  Step 4. Solve the equation using good algebra techniques.
-5.  Step 5. Check the answer in the problem and make sure it makes sense.
-6.  Step 6. Write a complete sentence that answers the question.
+110 é que porcentagem de $88?$
 
-Now that we have the strategy to refer to, and have practiced solving basic percent equations, we are ready to solve percent applications. Be sure to ask yourself if your final answer makes sense, since many of the applications we'll solve involve everyday situations, you can rely on your own experience.
+### Tente 6.38
 
-### Example 6.20
+126 é que porcentagem de $72?$
 
-Dezohn and his girlfriend enjoyed a dinner at a restaurant, and the bill was $\text{\$68.50}.$ They want to leave an $\text{18\%}$ tip. If the tip will be $\text{18\%}$ of the total bill, how much should the tip be?
+### Resolver aplicações de porcentagem
 
-#### Solution
+Muitas aplicações de porcentagem ocorrem em nossa vida diária, como gorjetas, imposto sobre vendas, desconto e juros. Para resolver essas aplicações, vamos traduzir para uma equação básica de porcentagem, assim como as que resolvemos nos exemplos anteriores desta seção. Depois de traduzir a frase para uma equação de porcentagem, você já sabe como resolvê-la.
 
-<table class="unnumbered unstyled" data-id="eip-id1168468710061" data-label="" data-summary="The figure shows the steps to translate the question &#39;144 is what percent of 96?&#39; The first step is to translate the words into algebra, writing 144 as 144, representing the word &#39;is&#39; with an equals sign, letting the variable p be equal to the percent, representing the word &#39;of&#39; with a multiplication dot, and writing 96 as 96. The result is the equation 144 = p · 96. The second step is to divide both sides of the equation by 96. The third step is to simplify. The result is 1.5 = p. The fourth step is to convert the decimal to a percent. 150% = p. 144 is 150% of 96." role="presentation">
+Vamos atualizar a estratégia que usamos em nossas aplicações anteriores para incluir equações agora. Observe que vamos traduzir uma frase para uma equação.
+
+### Como fazer
+
+#### Resolver uma aplicação
+
+1.  Passo 1. Identifique o que se pede para encontrar e escolha uma variável para representá-lo.
+2.  Passo 2. Escreva uma frase que forneça as informações para encontrá-lo.
+3.  Passo 3. Traduza a frase para uma equação.
+4.  Passo 4. Resolva a equação usando boas técnicas de álgebra.
+5.  Passo 5. Verifique a resposta no problema e certifique-se de que faz sentido.
+6.  Passo 6. Escreva uma frase completa que responda à pergunta.
+
+Agora que temos a estratégia para consultar e praticamos a resolução de equações básicas de porcentagem, estamos prontos para resolver aplicações de porcentagem. Certifique-se de se perguntar se sua resposta final faz sentido, pois muitas das aplicações que resolveremos envolvem situações do dia a dia, você pode contar com sua própria experiência.
+
+### Exemplo 6.20
+
+Dezohn e sua namorada jantaram em um restaurante, e a conta ficou em $\text{\$68,50}.$ Eles querem deixar uma gorjeta de $\text{18\%}$. Se a gorjeta for $\text{18\%}$ da conta total, quanto deve ser a gorjeta?
+
+#### Solução
+
+<table class="unnumbered unstyled" data-id="eip-id1168468710061" data-label="" data-summary="A figura mostra os passos para traduzir a pergunta &#39;144 é que porcentagem de 96?&#39; O primeiro passo é traduzir as palavras para a álgebra, escrevendo 144 como 144, representando a palavra &#39;é&#39; com um sinal de igual, deixando a variável p ser igual à porcentagem, representando a palavra &#39;de&#39; com um ponto de multiplicação e escrevendo 96 como 96. O resultado é a equação 144 = p · 96. O segundo passo é dividir ambos os lados da equação por 96. O terceiro passo é simplificar. O resultado é 1,5 = p. O quarto passo é converter o decimal para porcentagem. 150% = p. 144 é 150% de 96." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
 <tbody>
 <tr>
-<td>What are you asked to find?</td>
-<td>the amount of the tip</td>
+<td>O que se pede para encontrar?</td>
+<td>o valor da gorjeta</td>
 </tr>
 <tr>
-<td>Choose a variable to represent it.</td>
-<td>Let $t=$ amount of tip.</td>
+<td>Escolha uma variável para representá-lo.</td>
+<td>Seja $t=$ o valor da gorjeta.</td>
 </tr>
 <tr>
-<td>Write a sentence that give the information to find it.</td>
-<td>The tip is 18% of the total bill.</td>
+<td>Escreva uma frase que forneça as informações para encontrá-lo.</td>
+<td>A gorjeta é 18% da conta total.</td>
 </tr>
 <tr>
-<td>Translate the sentence into an equation.</td>
+<td>Traduza a frase para uma equação.</td>
 <td></td>
 </tr>
 <tr>
-<td>Multiply.</td>
+<td>Multiplique.</td>
 <td></td>
 </tr>
 <tr>
-<td>Check. Is this answer reasonable?</td>
+<td>Verifique. Esta resposta é razoável?</td>
 <td></td>
 </tr>
 <tr>
-<td>If we approximate the bill to $70 and the percent to 20%, we would have a tip of $14.<br />
-So a tip of \$12.33 seems reasonable.</td>
+<td>Se aproximarmos a conta para $70 e a porcentagem para 20%, teríamos uma gorjeta de $14.<br />
+Então uma gorjeta de \$12,33 parece razoável.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write a complete sentence that answers the question.</td>
-<td>The couple should leave a tip of \$12.33.</td>
+<td>Escreva uma frase completa que responda à pergunta.</td>
+<td>O casal deve deixar uma gorjeta de \$12,33.</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 6.39
+### Tente 6.39
 
-Cierra and her sister enjoyed a special dinner in a restaurant, and the bill was $\text{\$81.50}.$ If she wants to leave $\text{18\%}$ of the total bill as her tip, how much should she leave?
+Cierra e sua irmã desfrutaram de um jantar especial em um restaurante, e a conta ficou em $\text{\$81,50}.$ Se ela quer deixar $\text{18\%}$ da conta total como gorjeta, quanto ela deve deixar?
 
-### Try It 6.40
+### Tente 6.40
 
-Kimngoc had lunch at her favorite restaurant. She wants to leave $\text{15\%}$ of the total bill as her tip. If her bill was $\text{\$14.40},$ how much will she leave for the tip?
+Kimngoc almoçou em seu restaurante favorito. Ela quer deixar $\text{15\%}$ da conta total como gorjeta. Se a conta dela foi de $\text{\$14,40},$ quanto ela deixará de gorjeta?
 
-### Example 6.21
+### Exemplo 6.21
 
-The label on Masao's breakfast cereal said that one serving of cereal provides 85 milligrams (mg) of potassium, which is $\text{2\%}$ of the recommended daily amount. What is the total recommended daily amount of potassium?
+O rótulo do cereal matinal de Masao dizia que uma porção de cereal fornece 85 miligramas (mg) de potássio, o que é $\text{2\%}$ da quantidade diária recomendada. Qual é a quantidade diária total recomendada de potássio?
 
-#### Solution
-
-|  |  |
-|----|----|
-| What are you asked to find? | the total amount of potassium recommended |
-| Choose a variable to represent it. | Let $a =$ total amount of potassium. |
-| Write a sentence that gives the information to find it. | 85 mg is 2% of the total amount. |
-| Translate the sentence into an equation. |  |
-| Divide both sides by 0.02. |  |
-| Simplify. |  |
-| Check: Is this answer reasonable? |  |
-| Yes. 2% is a small percent and 85 is a small part of 4,250. |  |
-| Write a complete sentence that answers the question. | The amount of potassium that is recommended is 4250 mg. |
-
-### Try It 6.41
-
-One serving of wheat square cereal has 7 grams of fiber, which is $\text{29\%}$ of the recommended daily amount. What is the total recommended daily amount of fiber?
-
-### Try It 6.42
-
-One serving of rice cereal has 190 mg of sodium, which is $\text{8\%}$ of the recommended daily amount. What is the total recommended daily amount of sodium?
-
-### Example 6.22
-
-Mitzi received some gourmet brownies as a gift. The wrapper said each brownie was 480 calories, and had 240 calories of fat. What percent of the total calories in each brownie comes from fat?
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| What are you asked to find? | the percent of the total calories from fat |
-| Choose a variable to represent it. | Let $p =$ percent from fat. |
-| Write a sentence that gives the information to find it. | What percent of 480 is 240? |
-| Translate the sentence into an equation. |  |
-| Divide both sides by 480. |  |
-| Simplify. |  |
-| Convert to percent form. |  |
-| Check. Is this answer reasonable? |  |
-| Yes. 240 is half of 480, so 50% makes sense. |  |
-| Write a complete sentence that answers the question. | Of the total calories in each brownie, 50% is fat. |
+| O que se pede para encontrar? | a quantidade total de potássio recomendada |
+| Escolha uma variável para representá-lo. | Seja $a =$ a quantidade total de potássio. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | 85 mg é 2% da quantidade total. |
+| Traduza a frase para uma equação. |  |
+| Divida ambos os lados por 0,02. |  |
+| Simplifique. |  |
+| Verifique: Esta resposta é razoável? |  |
+| Sim. 2% é uma porcentagem pequena e 85 é uma parte pequena de 4.250. |  |
+| Escreva uma frase completa que responda à pergunta. | A quantidade de potássio recomendada é 4250 mg. |
 
-### Try It 6.43
+### Tente 6.41
 
-Veronica is planning to make muffins from a mix. The package says each muffin will be 230 calories and 60 calories will be from fat. What percent of the total calories is from fat? (Round to the nearest whole percent.)
+Uma porção de cereal de trigo quadrado tem 7 gramas de fibra, o que é $\text{29\%}$ da quantidade diária recomendada. Qual é a quantidade diária total recomendada de fibra?
 
-### Try It 6.44
+### Tente 6.42
 
-The brownie mix Ricardo plans to use says that each brownie will be 190 calories, and 70 calories are from fat. What percent of the total calories are from fat?
+Uma porção de cereal de arroz tem 190 mg de sódio, o que é $\text{8\%}$ da quantidade diária recomendada. Qual é a quantidade diária total recomendada de sódio?
 
-### Find Percent Increase and Percent Decrease
+### Exemplo 6.22
 
-People in the media often talk about how much an amount has increased or decreased over a certain period of time. They usually express this increase or decrease as a percent.
+Mitzi recebeu alguns brownies gourmet de presente. A embalagem dizia que cada brownie tinha 480 calorias e tinha 240 calorias de gordura. Que porcentagem do total de calorias em cada brownie vem da gordura?
 
-To find the percent increase, first we find the amount of increase, which is the difference between the new amount and the original amount. Then we find what percent the amount of increase is of the original amount.
-
-### How To
-
-#### Find Percent Increase.
-
-Step 1. Find the amount of increase.
-
-- $\text{increase} = \text{new amount} - \text{original amount}$
-
-Step 2. Find the percent increase as a percent of the original amount.
-
-### Example 6.23
-
-In 2011, the California governor proposed raising community college fees from $\text{\$26}$ per unit to $\text{\$36}$ per unit. Find the percent increase. (Round to the nearest tenth of a percent.)
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| What are you asked to find? | the percent increase |
-| Choose a variable to represent it. | Let $p =$ percent. |
-| Find the amount of increase. |  |
-| Find the percent increase. | The increase is what percent of the original amount? |
-| Translate to an equation. |  |
-| Divide both sides by 26. |  |
-| Round to the nearest thousandth. |  |
-| Convert to percent form. |  |
-| Write a complete sentence. | The new fees represent a 38.4% increase over the old fees. |
+| O que se pede para encontrar? | a porcentagem do total de calorias proveniente da gordura |
+| Escolha uma variável para representá-lo. | Seja $p =$ a porcentagem proveniente da gordura. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | Que porcentagem de 480 é 240? |
+| Traduza a frase para uma equação. |  |
+| Divida ambos os lados por 480. |  |
+| Simplifique. |  |
+| Converta para a forma de porcentagem. |  |
+| Verifique. Esta resposta é razoável? |  |
+| Sim. 240 é metade de 480, então 50% faz sentido. |  |
+| Escreva uma frase completa que responda à pergunta. | Do total de calorias em cada brownie, 50% é gordura. |
 
-### Try It 6.45
+### Tente 6.43
 
-In 2011, the IRS increased the deductible mileage cost to 55.5 cents from 51 cents. Find the percent increase. (Round to the nearest tenth of a percent.)
+Veronica está planejando fazer muffins a partir de uma mistura. O pacote diz que cada muffin terá 230 calorias e 60 calorias serão de gordura. Que porcentagem do total de calorias é proveniente da gordura? (Arredonde para a porcentagem inteira mais próxima.)
 
-### Try It 6.46
+### Tente 6.44
 
-In 1995, the standard bus fare in Chicago was $\text{\$1.50}.$ In 2008, the standard bus fare was $\text{\$2.25}.$ Find the percent increase. (Round to the nearest tenth of a percent.)
+A mistura de brownie que Ricardo planeja usar diz que cada brownie terá 190 calorias, e 70 calorias são de gordura. Que porcentagem do total de calorias é proveniente da gordura?
 
-Finding the percent decrease is very similar to finding the percent increase, but now the amount of decrease is the difference between the original amount and the final amount. Then we find what percent the amount of decrease is of the original amount.
+### Encontrar aumento percentual e redução percentual
 
-### How To
+Pessoas na mídia frequentemente falam sobre quanto um valor aumentou ou diminuiu ao longo de um certo período de tempo. Elas geralmente expressam esse aumento ou redução como uma porcentagem.
 
-#### Find percent decrease.
+Para encontrar o aumento percentual, primeiro encontramos o valor do aumento, que é a diferença entre o novo valor e o valor original. Em seguida, encontramos que porcentagem o valor do aumento representa do valor original.
 
-1.  Step 1. Find the amount of decrease.
-    - $\text{decrease} = \text{original amount} - \text{new amount}$
-2.  Step 2. Find the percent decrease as a percent of the original amount.
+### Como fazer
 
-### Example 6.24
+#### Encontrar o aumento percentual.
 
-The average price of a gallon of gas in one city in June 2014 was $\text{\$3.71}.$ The average price in that city in July was $\text{\$3.64}.$ Find the percent decrease.
+Passo 1. Encontre o valor do aumento.
 
-#### Solution
+- $\text{aumento} = \text{novo valor} - \text{valor original}$
+
+Passo 2. Encontre o aumento percentual como uma porcentagem do valor original.
+
+### Exemplo 6.23
+
+Em 2011, o governador da Califórnia propôs aumentar as taxas da faculdade comunitária de $\text{\$26}$ por unidade para $\text{\$36}$ por unidade. Encontre o aumento percentual. (Arredonde para o décimo de porcentagem mais próximo.)
+
+#### Solução
 
 |  |  |
 |----|----|
-| What are you asked to find? | the percent decrease |
-| Choose a variable to represent it. | Let $p =$ percent. |
-| Find the amount of decrease. |  |
-| Find the percent of decrease. | The decrease is what percent of the original amount? |
-| Translate to an equation. |  |
-| Divide both sides by 3.71. |  |
-| Round to the nearest thousandth. |  |
-| Convert to percent form. |  |
-| Write a complete sentence. | The price of gas decreased 1.9%. |
+| O que se pede para encontrar? | o aumento percentual |
+| Escolha uma variável para representá-lo. | Seja $p =$ a porcentagem. |
+| Encontre o valor do aumento. |  |
+| Encontre o aumento percentual. | O aumento é que porcentagem do valor original? |
+| Traduza para uma equação. |  |
+| Divida ambos os lados por 26. |  |
+| Arredonde para o milésimo mais próximo. |  |
+| Converta para a forma de porcentagem. |  |
+| Escreva uma frase completa. | As novas taxas representam um aumento de 38,4% sobre as taxas antigas. |
 
-### Try It 6.47
+### Tente 6.45
 
-The population of one city was about 672,000 in 2010. The population of the city is projected to be about 630,000 in 2020. Find the percent decrease. (Round to the nearest tenth of a percent.)
+Em 2011, a Receita Federal aumentou o custo dedutível por milhagem para 55,5 centavos, de 51 centavos. Encontre o aumento percentual. (Arredonde para o décimo de porcentagem mais próximo.)
 
-### Try It 6.48
+### Tente 6.46
 
-Last year Sheila's salary was $\text{\$42,000}.$ Because of furlough days, this year her salary was $\text{\$37,800}.$ Find the percent decrease. (Round to the nearest tenth of a percent.)
+Em 1995, a tarifa padrão de ônibus em Chicago era $\text{\$1,50}.$ Em 2008, a tarifa padrão de ônibus era $\text{\$2,25}.$ Encontre o aumento percentual. (Arredonde para o décimo de porcentagem mais próximo.)
+
+Encontrar a redução percentual é muito semelhante a encontrar o aumento percentual, mas agora o valor da redução é a diferença entre o valor original e o valor final. Em seguida, encontramos que porcentagem o valor da redução representa do valor original.
+
+### Como fazer
+
+#### Encontrar a redução percentual.
+
+1.  Passo 1. Encontre o valor da redução.
+    - $\text{redução} = \text{valor original} - \text{novo valor}$
+2.  Passo 2. Encontre a redução percentual como uma porcentagem do valor original.
+
+### Exemplo 6.24
+
+O preço médio de um galão de gasolina em uma cidade em junho de 2014 era $\text{\$3,71}.$ O preço médio naquela cidade em julho era $\text{\$3,64}.$ Encontre a redução percentual.
+
+#### Solução
+
+|  |  |
+|----|----|
+| O que se pede para encontrar? | a redução percentual |
+| Escolha uma variável para representá-lo. | Seja $p =$ a porcentagem. |
+| Encontre o valor da redução. |  |
+| Encontre a porcentagem de redução. | A redução é que porcentagem do valor original? |
+| Traduza para uma equação. |  |
+| Divida ambos os lados por 3,71. |  |
+| Arredonde para o milésimo mais próximo. |  |
+| Converta para a forma de porcentagem. |  |
+| Escreva uma frase completa. | O preço da gasolina diminuiu 1,9%. |
+
+### Tente 6.47
+
+A população de uma cidade era cerca de 672.000 em 2010. A população da cidade está projetada para ser cerca de 630.000 em 2020. Encontre a redução percentual. (Arredonde para o décimo de porcentagem mais próximo.)
+
+### Tente 6.48
+
+No ano passado, o salário de Sheila era $\text{\$42.000}.$ Devido a dias de licença não remunerada, este ano seu salário foi $\text{\$37.800}.$ Encontre a redução percentual. (Arredonde para o décimo de porcentagem mais próximo.)

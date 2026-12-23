@@ -1,29 +1,29 @@
 [
   {
-    "label": "Applications of ratios",
-    "section": "Applications of Ratios",
+    "label": "Aplicações de razões",
+    "section": "Aplicações das razões",
     "subgoals": [
-      "Read the scale ratio",
-      "Set up the proportion",
-      "Solve for the real size"
+      "Ler a razão de escala",
+      "Montar a proporção",
+      "Resolver para o tamanho real"
     ]
   },
   {
-    "label": "Ratios of measurements",
-    "section": "Ratios of Two Measurements in Different Units",
+    "label": "Razões de medidas",
+    "section": "Razões de duas medidas em unidades diferentes",
     "subgoals": [
-      "Convert the units first",
-      "Write the ratio",
-      "Simplify"
+      "Converter as unidades primeiro",
+      "Escrever a razão",
+      "Simplificar"
     ]
   },
   {
-    "label": "Write a rate as a fraction",
-    "section": "Write a Rate as a Fraction",
+    "label": "Escrever uma taxa como fração",
+    "section": "Escrever uma taxa como fração",
     "subgoals": [
-      "Write map distance over real distance",
-      "Keep units consistent",
-      "Interpret the scale"
+      "Escrever a distância no mapa sobre a distância real",
+      "Manter as unidades consistentes",
+      "Interpretar a escala"
     ]
   }
 ]

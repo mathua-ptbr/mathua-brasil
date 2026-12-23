@@ -1,29 +1,29 @@
 [
   {
-    "label": "Write the rate from the story",
-    "section": "Write a Rate as a Fraction",
+    "label": "Escreva a taxa a partir do problema",
+    "section": "Escrever uma taxa como fração",
     "subgoals": [
-      "Find the two amounts the story compares",
-      "Keep them in the order the question asks for",
-      "Write the comparison as a fraction"
+      "Encontre as duas grandezas que o problema compara",
+      "Mantenha-as na ordem pedida pela pergunta",
+      "Escreva a comparação como uma fração"
     ]
   },
   {
-    "label": "Find the rate for one unit",
-    "section": "Find Unit Rates",
+    "label": "Encontre a taxa para uma unidade",
+    "section": "Encontrar taxas unitárias",
     "subgoals": [
-      "Divide the amount by the time or the count",
-      "Write the answer as an amount per one",
-      "Carry the units through the division"
+      "Divida a quantidade pelo tempo ou pela contagem",
+      "Escreva a resposta como uma quantidade por um",
+      "Leve as unidades ao longo da divisão"
     ]
   },
   {
-    "label": "Answer the question in its units",
-    "section": "Applications of Ratios",
+    "label": "Responda à pergunta em suas unidades",
+    "section": "Aplicações das razões",
     "subgoals": [
-      "Return to the words of the story",
-      "Attach the unit the question asked for",
-      "Check the rate is sensible for the story"
+      "Volte às palavras do problema",
+      "Anexe a unidade pedida pela pergunta",
+      "Verifique se a taxa faz sentido para o problema"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Function notation
+# Notação de função
 
-## Reading f of x
+## Lendo f de x
 
-Function notation names a rule with a letter and shows the input in brackets. In \\(f(x) = 3x + 1\\) the letter f is the name of the rule. The x inside the brackets is the input. The expression is not f multiplied by x.
+A notação de função nomeia uma regra com uma letra e mostra a entrada entre parênteses. Em \(f(x) = 3x + 1\), a letra f é o nome da regra. O x dentro dos parênteses é a entrada. A expressão não é f multiplicado por x.
 
-The output is written the same way. The statement \\(f(4) = 13\\) says that the rule turns an input of 4 into an output of 13. Read it as "f of 4 equals 13" and the notation stops looking like multiplication.
+A saída é escrita da mesma forma. A afirmação \(f(4) = 13\) diz que a regra transforma uma entrada 4 em uma saída 13. Leia como "f de 4 é igual a 13" e a notação deixa de parecer uma multiplicação.
 
-## Evaluating Function Notation
+## Calculando o valor com notação de função
 
-Evaluating means replacing the input everywhere it appears. Using \\(f(x) = 3x + 1\\), the value at an input of -2 is \\(f(-2) = 3(-2) + 1\\), which simplifies to \\(-6 + 1 = -5\\).
+Calcular o valor significa substituir a entrada em todos os lugares em que ela aparece. Usando \(f(x) = 3x + 1\), o valor para uma entrada -2 é \(f(-2) = 3(-2) + 1\), que simplifica para \(-6 + 1 = -5\).
 
-The brackets around the input carry the sign, so a negative input stays negative through the multiplication. A second input, say 10, gives \\(f(10) = 31\\). The two results differ because the rule is a relationship, not a constant.
+Os parênteses em torno da entrada carregam o sinal, então uma entrada negativa permanece negativa ao longo da multiplicação. Uma segunda entrada, digamos 10, dá \(f(10) = 31\). Os dois resultados são diferentes porque a regra é uma relação, não uma constante.
 
-## Solving f of x for an Input
+## Resolvendo f de x para uma entrada
 
-Sometimes the output is known and the input is wanted. If \\(f(x) = 16\\), then \\(3x + 1 = 16\\), so \\(3x = 15\\) and \\(x = 5\\).
+Às vezes a saída é conhecida e a entrada é desejada. Se \(f(x) = 16\), então \(3x + 1 = 16\), logo \(3x = 15\) e \(x = 5\).
 
-The answer is an input, not an output, so it needs no f written around it. Check it by evaluating: \\(f(5) = 16\\), which matches the given value and confirms the direction of the work.
+A resposta é uma entrada, não uma saída, então não precisa de f escrita em torno dela. Verifique calculando o valor: \(f(5) = 16\), que corresponde ao valor dado e confirma a direção do trabalho.

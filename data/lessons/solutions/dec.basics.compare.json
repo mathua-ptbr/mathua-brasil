@@ -1,14 +1,14 @@
 {
   "concept": "dec.basics.compare",
-  "setup": "The two decimals to compare are [[a]] and [[b]].",
+  "setup": "Os dois decimais a comparar são [[a]] e [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Line the decimal points up and read each number in the same order of magnitude. Here both have two decimal places, so the comparison is decided by tenths and hundredths."
+      "say": "Alinhe as vírgulas decimais e leia cada número na mesma ordem de grandeza. Aqui ambos têm duas casas decimais, então a comparação é decidida pelos décimos e centésimos."
     },
     {
       "fact": "op",
-      "say": "[[a]] and [[b]] are not equal, and the larger one comes first, so the sign between them is [[op]]."
+      "say": "[[a]] e [[b]] não são iguais, e o maior vem primeiro, então o sinal entre eles é [[op]]."
     }
   ],
   "answer": "[[a]] [[op]] [[b]]."

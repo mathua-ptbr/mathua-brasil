@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.find_rate",
-  "setup": "[[part]] is what percent of [[total]]?",
+  "setup": "[[part]] é que porcentagem de [[total]]?",
   "steps": [
     {
       "fact": "part",
-      "say": "Take the part as a fraction of the whole: [[part]]/[[total]]. A percent is that same fraction written over 100."
+      "say": "Tome a parte como uma fração do todo: [[part]]/[[total]]. Uma porcentagem é essa mesma fração escrita sobre 100."
     },
     {
       "fact": "p",
-      "say": "Putting it over 100 gives [[p]]/100, which is [[p]]%."
+      "say": "Colocando-a sobre 100, obtemos [[p]]/100, que é [[p]]%."
     }
   ],
-  "answer": "So [[part]] is [[p]]% of [[total]]."
+  "answer": "Portanto, [[part]] é [[p]]% de [[total]]."
 }

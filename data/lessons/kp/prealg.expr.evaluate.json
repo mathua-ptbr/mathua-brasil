@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to variables",
-    "section": "Introduction to Variables",
+    "label": "Introdução às variáveis",
+    "section": "Introdução às Variáveis",
     "subgoals": [
-      "Recognize a variable as a placeholder",
-      "Substitute the given value",
-      "Prepare to evaluate"
+      "Reconhecer uma variável como um espaço reservado",
+      "Substituir o valor dado",
+      "Preparar para calcular o valor"
     ]
   },
   {
-    "label": "Algebraic expressions",
-    "section": "Algebraic Expressions",
+    "label": "Expressões algébricas",
+    "section": "Expressões Algébricas",
     "subgoals": [
-      "Replace each variable with its value",
-      "Apply the order of operations",
-      "Simplify to a number"
+      "Substituir cada variável pelo seu valor",
+      "Aplicar a ordem das operações",
+      "Simplificar até obter um número"
     ]
   },
   {
-    "label": "Evaluating with negative numbers",
-    "section": "Evaluating Expressions with Negative Numbers",
+    "label": "Cálculo com números negativos",
+    "section": "Calculando o Valor de Expressões com Números Negativos",
     "subgoals": [
-      "Substitute negative values carefully",
-      "Track signs in multiplication",
-      "Simplify the result"
+      "Substituir valores negativos com atenção",
+      "Acompanhar os sinais na multiplicação",
+      "Simplificar o resultado"
     ]
   }
 ]

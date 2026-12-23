@@ -1,19 +1,19 @@
-# Speed as a unit rate
+# Velocidade como taxa unitária
 
-## Distance From Rate and Time
+## Distância a partir da taxa e do tempo
 
-Speed is a rate that compares distance with time. A car travelling at 60 kilometres per hour for 2.5 hours covers \\(60 \\times 2.5 = 150\\) kilometres. The unit rate carries the units, so hours cancel and kilometres remain.
+A velocidade é uma taxa que compara distância com tempo. Um carro viajando a 60 quilômetros por hora durante 2,5 horas percorre \\(60 \\times 2,5 = 150\\) quilômetros. A taxa unitária carrega as unidades, então as horas se cancelam e os quilômetros permanecem.
 
-Keep the units consistent before multiplying. Minutes must become a fraction of an hour, so 30 minutes is 0.5 hours. Multiplying by 30 instead of 0.5 inflates the distance by a factor of sixty.
+Mantenha as unidades consistentes antes de multiplicar. Minutos devem se tornar uma fração de hora, então 30 minutos são 0,5 hora. Multiplicar por 30 em vez de 0,5 infla a distância por um fator de sessenta.
 
-## Time From Distance and Speed
+## Tempo a partir da distância e da velocidade
 
-Time is distance divided by speed. A journey of 210 kilometres at 70 kilometres per hour takes \\(210 \\div 70 = 3\\) hours.
+O tempo é a distância dividida pela velocidade. Uma viagem de 210 quilômetros a 70 quilômetros por hora leva \\(210 \\div 70 = 3\\) horas.
 
-Rearrange the rate relationship rather than memorising three formulas: distance is rate times time, so time is distance divided by rate. The result should look reasonable against experience. A time of 30 hours for 210 kilometres suggests a decimal error.
+Reorganize a relação da taxa em vez de memorizar três fórmulas: a distância é a taxa vezes o tempo, então o tempo é a distância dividida pela taxa. O resultado deve parecer razoável diante da experiência. Um tempo de 30 horas para 210 quilômetros sugere um erro decimal.
 
-## Speed From Distance and Time
+## Velocidade a partir da distância e do tempo
 
-Average speed is total distance divided by total time. Covering 150 kilometres in 2.5 hours gives \\(150 \\div 2.5 = 60\\) kilometres per hour.
+A velocidade média é a distância total dividida pelo tempo total. Percorrer 150 quilômetros em 2,5 horas dá \\(150 \\div 2,5 = 60\\) quilômetros por hora.
 
-Average speed is not the average of the speeds on each stretch, because time spent at a slow speed weighs more. Use the total distance and the total time whenever a journey has several parts.
+A velocidade média não é a média das velocidades em cada trecho, porque o tempo gasto a uma velocidade baixa pesa mais. Use a distância total e o tempo total sempre que uma viagem tiver várias partes.

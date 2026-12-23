@@ -1,29 +1,29 @@
 [
   {
-    "label": "Read f of x",
-    "section": "Reading f of x",
+    "label": "Ler f de x",
+    "section": "Lendo f de x",
     "subgoals": [
-      "Name the rule and its input",
-      "Read f(4) as an output",
-      "Avoid treating f as a multiplier"
+      "Nomear a lei de formação e sua entrada",
+      "Ler f(4) como uma saída",
+      "Evitar tratar f como um multiplicador"
     ]
   },
   {
-    "label": "Evaluate function notation",
-    "section": "Evaluating Function Notation",
+    "label": "Calcular o valor da notação de função",
+    "section": "Calculando o valor com notação de função",
     "subgoals": [
-      "Replace every x with the input",
-      "Keep brackets around negatives",
-      "Simplify by the order of operations"
+      "Substituir cada x pela entrada",
+      "Manter os parênteses em torno de números negativos",
+      "Simplificar pela ordem das operações"
     ]
   },
   {
-    "label": "Solve for an input",
-    "section": "Solving f of x for an Input",
+    "label": "Resolver para uma entrada",
+    "section": "Resolvendo f de x para uma entrada",
     "subgoals": [
-      "Set the rule equal to the output",
-      "Solve the resulting equation",
-      "Report the answer as an input"
+      "Igualar a lei de formação à saída",
+      "Resolver a equação resultante",
+      "Apresentar a resposta como uma entrada"
     ]
   }
 ]

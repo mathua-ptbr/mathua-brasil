@@ -1,15 +1,15 @@
 {
   "concept": "prealg.expr.substitute_negative",
-  "setup": "Evaluate the expression [[a]]x + [[b]] at x = [[x]].",
+  "setup": "Calcule o valor da expressão [[a]]x + [[b]] para x = [[x]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Multiply [[a]] by [[x]], keeping the sign of the negative value."
+      "say": "Multiplique [[a]] por [[x]], mantendo o sinal do valor negativo."
     },
     {
       "fact": "b",
-      "say": "Add [[b]] to that product."
+      "say": "Some [[b]] a esse produto."
     }
   ],
-  "answer": "The value of the expression is [[answer]]."
+  "answer": "O valor da expressão é [[answer]]."
 }

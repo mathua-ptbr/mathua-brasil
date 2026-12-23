@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.markup",
-  "setup": "The cost is $[[cost]] and the markup rate is [[rate]]%.",
+  "setup": "O custo é $[[cost]] e a taxa de markup é [[rate]]%.",
   "steps": [
     {
       "fact": "markup",
-      "say": "The markup is [[rate]]% of $[[cost]], which is $[[markup]]."
+      "say": "O markup é [[rate]]% de $[[cost]], que é $[[markup]]."
     },
     {
       "fact": "cost",
-      "say": "Add the markup to the cost: $[[cost]] + $[[markup]]."
+      "say": "Adicione o markup ao custo: $[[cost]] + $[[markup]]."
     }
   ],
-  "answer": "The selling price is $[[price]]."
+  "answer": "O preço de venda é $[[price]]."
 }

@@ -1,19 +1,19 @@
-# Ordering decimals
+# Ordenação de decimais
 
-## Comparing Decimals Digit by Digit
+## Comparando decimais dígito a dígito
 
-To compare two decimals, line up their decimal points and compare place by place from the left. The first place where the digits differ decides the comparison. Compare 0.6 and 0.58. The tenths are 6 and 5, so 0.6 is greater.
+Para comparar dois decimais, alinhe as vírgulas decimais e compare casa por casa, da esquerda para a direita. A primeira casa em que os dígitos diferem decide a comparação. Compare 0,6 e 0,58. Os décimos são 6 e 5, então 0,6 é maior.
 
-Padding with zeros makes the columns visible without changing any value. Write 0.6 as 0.60, then compare 60 hundredths with 58 hundredths. A longer decimal is not automatically larger, since 0.58 is less than 0.6 even though it has more digits.
+Completar com zeros deixa as colunas visíveis sem alterar nenhum valor. Escreva 0,6 como 0,60 e compare 60 centésimos com 58 centésimos. Um decimal mais longo não é automaticamente maior, pois 0,58 é menor que 0,6 mesmo tendo mais dígitos.
 
-## Ordering a List of Decimals
+## Ordenando uma lista de decimais
 
-To order a list, sort by the digits in the highest place first, then break ties with the next place. Take 0.7, 0.07 and 0.75. The tenths are 7, 0 and 7, so 0.07 is smallest. Between 0.7 and 0.75, the hundredths are 0 and 5, giving 0.7 then 0.75.
+Para ordenar uma lista, classifique primeiro pelos dígitos da casa mais alta e, em caso de empate, use a casa seguinte. Considere 0,7, 0,07 e 0,75. Os décimos são 7, 0 e 7, então 0,07 é o menor. Entre 0,7 e 0,75, os centésimos são 0 e 5, resultando em 0,7 e depois 0,75.
 
-The ordered list is 0.07, 0.7 and 0.75. Check each neighboring pair, because a single misplaced value usually breaks one of them.
+A lista ordenada é 0,07, 0,7 e 0,75. Verifique cada par vizinho, porque um único valor fora de lugar costuma quebrar um deles.
 
-## Decimals Below Zero
+## Decimais abaixo de zero
 
-Negative decimals follow the same rule with one reversal: the value farther from zero is smaller. Compare -0.3 and -0.8. The point -0.8 is farther left, so it is the smaller number.
+Os decimais negativos seguem a mesma regra com uma inversão: o valor mais distante de zero é menor. Compare -0,3 e -0,8. O ponto -0,8 está mais à esquerda, então é o número menor.
 
-Order -0.8, -0.3 and 0.05 by placing them on the line. The two negatives sit left of zero with -0.8 leftmost. The value 0.05 sits just right of zero. A negative decimal is always less than a positive one.
+Ordene -0,8, -0,3 e 0,05 colocando-os na reta. Os dois negativos ficam à esquerda do zero, com -0,8 mais à esquerda. O valor 0,05 fica logo à direita do zero. Um decimal negativo é sempre menor que um positivo.

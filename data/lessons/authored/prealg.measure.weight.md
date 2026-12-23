@@ -1,19 +1,19 @@
-# Converting units of weight and mass
+# Conversão de unidades de peso e massa
 
-## Ounces and Pounds
+## Onças e libras
 
-One pound holds 16 ounces. A package of 2.5 pounds weighs \\(2.5 \\times 16 = 40\\) ounces. In the other direction, 26 ounces is 1 pound and 10 ounces, since \\(26 \\div 16 = 1\\) with a remainder of 10.
+Uma libra contém 16 onças. Um pacote de 2,5 libras pesa \\(2,5 \\times 16 = 40\\) onças. No sentido inverso, 26 onças é 1 libra e 10 onças, pois \\(26 \\div 16 = 1\\) com resto 10.
 
-The remainder stays in ounces, which is why the answer has two units. Writing 1.625 pounds is also correct, but a mixed unit reads better on a shipping label.
+O resto permanece em onças, e é por isso que a resposta tem duas unidades. Escrever 1,625 libra também está correto, mas uma unidade mista fica melhor em uma etiqueta de envio.
 
-## Grams and Kilograms
+## Gramas e quilogramas
 
-Metric mass units step by powers of ten. One kilogram is 1,000 grams, so 2.5 kilograms is 2,500 grams. Also 0.75 kilograms is 750 grams. Divide by 1,000 to go back to kilograms.
+As unidades métricas de massa variam em potências de dez. Um quilograma é 1.000 gramas, então 2,5 quilogramas é 2.500 gramas. Além disso, 0,75 quilograma é 750 gramas. Divida por 1.000 para voltar a quilogramas.
 
-The decimal point moves three places, which is the whole conversion. That simplicity is why science prefers metric units. It also makes an answer of 25,000 grams for 2.5 kilograms easy to spot as a slip.
+A vírgula decimal se desloca três casas, e essa é toda a conversão. Essa simplicidade é o motivo pelo qual a ciência prefere unidades métricas. Ela também faz com que uma resposta de 25.000 gramas para 2,5 quilogramas seja facilmente identificada como um deslize.
 
-## Pounds and Tons
+## Libras e toneladas
 
-One ton is 2,000 pounds in the customary system. A load of 3.5 tons weighs \\(3.5 \\times 2000 = 7000\\) pounds. In the other direction, 9,000 pounds is 4.5 tons.
+Uma tonelada é 2.000 libras no sistema usual. Uma carga de 3,5 toneladas pesa \\(3,5 \\times 2000 = 7000\\) libras. No sentido inverso, 9.000 libras é 4,5 toneladas.
 
-Keep the short ton and the metric tonne apart. A metric tonne is 1,000 kilograms, close to 2,205 pounds, so the two units are similar but not interchangeable. Name the system whenever a weight crosses a border.
+Não confunda a tonelada curta com a tonelada métrica. Uma tonelada métrica é 1.000 quilogramas, próxima de 2.205 libras, então as duas unidades são semelhantes, mas não intercambiáveis. Nomeie o sistema sempre que um peso cruzar uma fronteira.

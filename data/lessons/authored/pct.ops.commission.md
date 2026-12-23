@@ -1,27 +1,27 @@
-# Commission
+# Comissão
 
-A commission is a payment based on a percentage of sales. It is a percent-of-a-number problem with a workplace context: the sales amount is the whole, and the commission rate is the percent.
+Uma comissão é um pagamento baseado em uma porcentagem das vendas. É um problema de porcentagem de um número com um contexto de trabalho: o valor das vendas é o todo, e a taxa de comissão é a porcentagem.
 
-## Commission is a percent of sales
+## A comissão é uma porcentagem das vendas
 
-The commission equals the rate multiplied by the sales amount:
-
-\[
-\text{commission} = \text{rate} \times \text{sales}.
-\]
-
-A salesperson who earns \(6\%\) on \(\$1{,}200\) in sales earns a commission on the full \(\$1{,}200\), not on the number of items sold.
-
-## Convert the rate to a decimal
-
-Write the percent as a decimal before multiplying. \(6\% = 0.06\), so
+A comissão é igual à taxa multiplicada pelo valor das vendas:
 
 \[
-0.06 \times 1200 = 72.
+\text{comissão} = \text{taxa} \times \text{vendas}.
 \]
 
-The commission is \(\$72\). Multiplying by 6 instead of 0.06 gives \(\$7{,}200\), which is larger than the sales and cannot be a commission below \(100\%\).
+Um vendedor que ganha \(6\%\) sobre \(\$1.200\) em vendas recebe comissão sobre o valor total de \(\$1.200\), e não sobre o número de itens vendidos.
 
-## Check the amount
+## Converta a taxa para decimal
 
-A commission is part of the sales, so it must be less than the sales when the rate is below \(100\%\). Keep the decimal point aligned with the money: \(\$72.00\), not \(\$720.00\). If the rate is \(6\%\), six cents of every dollar of sales goes to the salesperson.
+Escreva a porcentagem como decimal antes de multiplicar. \(6\% = 0,06\), então
+
+\[
+0,06 \times 1200 = 72.
+\]
+
+A comissão é \(\$72\). Multiplicar por 6 em vez de 0,06 dá \(\$7.200\), que é maior que as vendas e não pode ser uma comissão abaixo de \(100\%\).
+
+## Verifique o valor
+
+A comissão é uma parte das vendas, então deve ser menor que as vendas quando a taxa é inferior a \(100\%\). Mantenha a vírgula decimal alinhada com o dinheiro: \(\$72,00\), e não \(\$720,00\). Se a taxa é \(6\%\), seis centavos de cada dólar de vendas vão para o vendedor.

@@ -1,21 +1,21 @@
-# Reverse percentages
+# Porcentagens inversas
 
-## Finding the whole
+## Encontrando o todo
 
-A part and its percentage can recover the whole. Divide the part by the percentage written as a decimal. If 30 is 25 percent of a number, the number is 30 / 0.25 = 120.
+Uma parte e sua porcentagem podem recuperar o todo. Divida a parte pela porcentagem escrita como decimal. Se 30 é 25 por cento de um número, o número é 30 / 0,25 = 120.
 
-The whole must be larger than the part when the percentage is below 100. If the answer is smaller, the decimal point or the division is wrong. Check by taking the percentage of the recovered whole.
+O todo deve ser maior que a parte quando a porcentagem é menor que 100. Se a resposta for menor, a vírgula decimal ou a divisão está errada. Verifique calculando a porcentagem do todo recuperado.
 
-## Finding the part
+## Encontrando a parte
 
-When the whole and the percentage are known, multiply the whole by the decimal form of the percentage. This is the forward direction of the same relationship.
+Quando o todo e a porcentagem são conhecidos, multiplique o todo pela forma decimal da porcentagem. Esta é a direção direta da mesma relação.
 
-Keep the percentage and the whole in the same units. A percentage has no units, so it multiplies a quantity and returns a quantity of the same kind.
+Mantenha a porcentagem e o todo nas mesmas unidades. Uma porcentagem não tem unidades, então ela multiplica uma quantidade e retorna uma quantidade do mesmo tipo.
 
-## Finding the percent
+## Encontrando a porcentagem
 
-Divide the part by the whole and multiply by 100 to express the comparison as a percent. The part may be larger than the whole when the percentage is above 100.
+Divida a parte pelo todo e multiplique por 100 para expressar a comparação como porcentagem. A parte pode ser maior que o todo quando a porcentagem é maior que 100.
 
-Check that the percent describes the intended comparison. The denominator is the quantity that represents the whole, not automatically the larger number.
+Verifique se a porcentagem descreve a comparação pretendida. O denominador é a quantidade que representa o todo, não automaticamente o número maior.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

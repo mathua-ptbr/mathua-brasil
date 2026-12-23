@@ -1,13 +1,13 @@
-# Three-term ratios
+# Razões de três termos
 
-## Writing and reducing
+## Escrita e redução
 
-A three-term ratio compares three quantities in a fixed order. The ratio 2:3:4 means the first quantity has 2 parts, the second has 3 parts and the third has 4 parts. The order matters: 2:3:4 is not the same as 4:3:2. Count each quantity in the same unit. Divide all three terms by their greatest common factor. If a bag holds 12 red, 18 blue and 24 green counters, the common factor is 6, so the ratio is 2:3:4. A ratio is fully reduced when the only common factor of all three terms is 1.
+Uma razão de três termos compara três quantidades em uma ordem fixa. A razão 2:3:4 significa que a primeira quantidade tem 2 partes, a segunda tem 3 partes e a terceira tem 4 partes. A ordem importa: 2:3:4 não é o mesmo que 4:3:2. Conte cada quantidade na mesma unidade. Divida os três termos pelo máximo divisor comum entre eles. Se um saco contém 12 fichas vermelhas, 18 azuis e 24 verdes, o fator comum é 6, então a razão é 2:3:4. Uma razão está totalmente reduzida quando o único fator comum dos três termos é 1.
 
-## Scaling to a total
+## Escalonamento para um total
 
-When a ratio is given with a total, find the value of one part first. If the ratio is 2:3:5 and the total is 50, the ratio has 2 + 3 + 5 = 10 parts. One part is 50 / 10 = 5, so the quantities are 10, 15 and 25. The largest share is 5 parts, or 25. Keep the order of the ratio when you assign the shares.
+Quando uma razão é dada junto com um total, encontre primeiro o valor de uma parte. Se a razão é 2:3:5 e o total é 50, a razão tem 2 + 3 + 5 = 10 partes. Uma parte é 50 / 10 = 5, então as quantidades são 10, 15 e 25. A maior parte é 5 partes, ou 25. Mantenha a ordem da razão ao atribuir as partes.
 
-## Checking the parts
+## Conferindo as partes
 
-Add the scaled parts and compare the sum with the stated total. Then divide each part by the same factor and check that the reduced ratio matches the original. A common error is to divide only one term, which changes the comparison rather than simplifying it. Another check is to confirm that the largest share corresponds to the largest term in the ratio.
+Some as partes escalonadas e compare a soma com o total informado. Em seguida, divida cada parte pelo mesmo fator e verifique se a razão reduzida corresponde à original. Um erro comum é dividir apenas um termo, o que altera a comparação em vez de simplificá-la. Outra verificação é confirmar que a maior parte corresponde ao maior termo da razão.

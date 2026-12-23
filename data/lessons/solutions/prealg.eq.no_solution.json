@@ -1,15 +1,15 @@
 {
   "concept": "prealg.eq.no_solution",
-  "setup": "Compare [[a]]x + [[b]] with [[c]]x + [[d]].",
+  "setup": "Compare [[a]]x + [[b]] com [[c]]x + [[d]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Look first at the coefficients of x."
+      "say": "Observe primeiro os coeficientes de x."
     },
     {
       "fact": "b",
-      "say": "If the coefficients match, compare the constants to decide between no solution and every number."
+      "say": "Se os coeficientes forem iguais, compare as constantes para decidir entre sem solução e todos os números."
     }
   ],
-  "answer": "The number of solutions is [[answer]], where 2 means infinitely many."
+  "answer": "O número de soluções é [[answer]], em que 2 significa infinitas soluções."
 }

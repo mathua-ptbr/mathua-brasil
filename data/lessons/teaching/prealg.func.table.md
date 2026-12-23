@@ -1,26 +1,25 @@
-# Function Tables
+# Tabelas de Função
 
-## Inputs and Outputs
+## Entradas e Saídas
 
-A function table lists inputs beside their outputs. Each input has exactly one output, which is what makes the rule a function.
+Uma tabela de função lista entradas ao lado de suas saídas. Cada entrada tem exatamente uma saída, o que faz da regra uma função.
 
-To fill a missing output, substitute the input into the rule and compute. To fill a missing input, solve the rule for the input.
+Para preencher uma saída que falta, substitua a entrada na regra e calcule. Para preencher uma entrada que falta, resolva a regra para a entrada.
 
-The same rule can be written as an equation, a table or a graph. All three must agree on every pair.
+A mesma regra pode ser escrita como uma equação, uma tabela ou um gráfico. As três devem concordar em cada par.
 
-## Finding the Rule
+## Encontrando a Regra
 
-Look for a constant difference or a constant multiplier between consecutive outputs. That pattern suggests the operation in the rule.
+Procure uma diferença constante ou um multiplicador constante entre saídas consecutivas. Esse padrão sugere a operação na regra.
 
-A linear rule has equal steps in the output for equal steps in the input. The step size is the coefficient of the input.
+Uma regra linear tem passos iguais na saída para passos iguais na entrada. O tamanho do passo é o coeficiente da entrada.
 
-Test a candidate rule on at least two rows before trusting it. One row can match by coincidence.
+Teste uma regra candidata em pelo menos duas linhas antes de confiar nela. Uma linha pode coincidir por acaso.
 
-## Using a Table
+## Usando uma Tabela
 
-Tables are useful when the rule is unknown or when only selected values are needed. Interpolation estimates between listed inputs.
+As tabelas são úteis quando a regra é desconhecida ou quando apenas valores selecionados são necessários. A interpolação estima entre entradas listadas.
 
-Extrapolation continues the pattern beyond the table, but it is only reliable when the rule is known to continue.
+A extrapolação continua o padrão além da tabela, mas só é confiável quando se sabe que a regra continua.
 
-Always state the units of the output and check that the table is consistent at both ends.
-
+Sempre indique as unidades da saída e verifique se a tabela é consistente nas duas extremidades.

@@ -1,21 +1,21 @@
-# Coefficients and constant terms
+# Coeficientes e termos constantes
 
-## Coefficients
+## Coeficientes
 
-The coefficient of a variable is the number multiplying it. In 7x the coefficient is 7. When several like terms appear, add their coefficients and keep the variable once.
+O coeficiente de uma variável é o número que a multiplica. Em 7x, o coeficiente é 7. Quando vários termos semelhantes aparecem, some seus coeficientes e mantenha a variável uma única vez.
 
-A coefficient of 1 is usually not written. The expression x + 3 has coefficient 1 on x. Recognizing the hidden 1 prevents errors when combining terms.
+Um coeficiente igual a 1 geralmente não é escrito. A expressão x + 3 tem coeficiente 1 em x. Reconhecer o 1 oculto evita erros ao reduzir termos semelhantes.
 
-## Constant terms
+## Termos constantes
 
-A constant term has no variable. In 4x + 9, the constant term is 9. Constants and variable terms are not like terms, so they cannot be combined into one term.
+Um termo constante não tem variável. Em 4x + 9, o termo constante é 9. Constantes e termos com variável não são termos semelhantes, portanto não podem ser combinados em um único termo.
 
-Keep the sign with the term. In 4x - 9 the constant term is -9, not 9. The sign belongs to the term that follows it.
+Mantenha o sinal junto ao termo. Em 4x - 9, o termo constante é -9, e não 9. O sinal pertence ao termo que o segue.
 
-## Counting terms
+## Contando termos
 
-After combining like terms, count the separate pieces joined by plus or minus signs. The expression 5x + 2 has two terms. If the constant is zero, only the variable term remains.
+Depois de reduzir os termos semelhantes, conte as partes separadas unidas por sinais de mais ou de menos. A expressão 5x + 2 tem dois termos. Se a constante for zero, resta apenas o termo com variável.
 
-Counting terms is a check on simplification. Combining like terms should reduce the number of variable terms without changing the number of constant terms.
+Contar os termos é uma verificação da simplificação. Reduzir termos semelhantes deve diminuir o número de termos com variável sem alterar o número de termos constantes.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for razoável e as unidades coincidirem, o cálculo está pronto.

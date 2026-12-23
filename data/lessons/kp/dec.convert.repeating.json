@@ -1,29 +1,29 @@
 [
   {
-    "label": "Show why one third repeats",
-    "section": "Why 0.333... Equals One Third",
+    "label": "Mostre por que um terço se repete",
+    "section": "Por que 0,333... é igual a um terço",
     "subgoals": [
-      "Set the repeating decimal equal to x",
-      "Shift one place by multiplying by ten",
-      "Subtract and solve for x"
+      "Iguale a dízima periódica a x",
+      "Desloque uma casa multiplicando por dez",
+      "Subtraia e resolva para x"
     ]
   },
   {
-    "label": "Handle repeated blocks",
-    "section": "Repeating Nines and Repeated Digits",
+    "label": "Lide com blocos repetidos",
+    "section": "Noves que se repetem e algarismos repetidos",
     "subgoals": [
-      "Shift by the length of the repeating block",
-      "Subtract the two shifted equations",
-      "Reduce the resulting fraction"
+      "Desloque pelo comprimento do bloco que se repete",
+      "Subtraia as duas equações deslocadas",
+      "Reduza a fração resultante"
     ]
   },
   {
-    "label": "Convert a repeating decimal",
-    "section": "Writing a Repeating Decimal as a Fraction",
+    "label": "Converta uma dízima periódica",
+    "section": "Escrevendo uma dízima periódica como fração",
     "subgoals": [
-      "Shift past the non-repeating digits",
-      "Subtract the shifted forms",
-      "Divide by the difference of powers of ten"
+      "Desloque além dos dígitos que não se repetem",
+      "Subtraia as formas deslocadas",
+      "Divida pela diferença das potências de dez"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Substitute the given values",
-    "section": "Substitute the given values",
+    "label": "Substitua os valores dados",
+    "section": "Substitua os valores dados",
     "subgoals": [
-      "Replace each variable with its value",
-      "Use parentheses around substituted values",
-      "Keep the structure of the formula"
+      "Substitua cada variável pelo seu valor",
+      "Use parênteses em torno dos valores substituídos",
+      "Mantenha a estrutura da fórmula"
     ]
   },
   {
-    "label": "Follow the order of operations",
-    "section": "Follow the order of operations",
+    "label": "Siga a ordem das operações",
+    "section": "Siga a ordem das operações",
     "subgoals": [
-      "Multiply before adding",
-      "Divide after multiplying in a fraction",
-      "Compute the result step by step"
+      "Multiplique antes de somar",
+      "Divida após multiplicar em uma fração",
+      "Calcule o resultado passo a passo"
     ]
   },
   {
-    "label": "Keep the units and the meaning",
-    "section": "Keep the units and the meaning",
+    "label": "Mantenha as unidades e o significado",
+    "section": "Mantenha as unidades e o significado",
     "subgoals": [
-      "Attach the unit of the quantity",
-      "Check the size of the result",
-      "Read the formula as a relationship"
+      "Anexe a unidade da grandeza",
+      "Verifique a ordem de grandeza do resultado",
+      "Leia a fórmula como uma relação"
     ]
   }
 ]

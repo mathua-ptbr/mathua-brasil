@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.rate",
-  "setup": "The journey covers [[dist]] miles in [[time]] hours.",
+  "setup": "O percurso cobre [[dist]] km em [[time]] horas.",
   "steps": [
     {
       "fact": "dist",
-      "say": "A unit rate is the distance per one unit of time, so divide the distance by the hours."
+      "say": "Uma taxa unitária é a distância por uma unidade de tempo, então divida a distância pelas horas."
     },
     {
       "fact": "speed",
       "say": "[[dist]] ÷ [[time]] = [[speed]]."
     }
   ],
-  "answer": "The rate is [[speed]] miles per hour."
+  "answer": "A taxa é [[speed]] km por hora."
 }

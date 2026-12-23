@@ -1,29 +1,29 @@
 [
   {
-    "label": "Scale servings up",
-    "section": "Scaling Servings Up",
+    "label": "Aumentar o número de porções",
+    "section": "Aumentando as porções",
     "subgoals": [
-      "Divide new servings by old servings",
-      "Multiply each ingredient amount",
-      "Expect every amount to grow"
+      "Dividir o novo número de porções pelo antigo",
+      "Multiplicar a quantidade de cada ingrediente",
+      "Esperar que todas as quantidades aumentem"
     ]
   },
   {
-    "label": "Scale servings down",
-    "section": "Scaling Servings Down",
+    "label": "Reduzir o número de porções",
+    "section": "Diminuindo as porções",
     "subgoals": [
-      "Build a factor below one",
-      "Reduce each ingredient amount",
-      "Convert tiny measures to millilitres"
+      "Construir um fator menor que um",
+      "Reduzir a quantidade de cada ingrediente",
+      "Converter medidas muito pequenas para mililitros"
     ]
   },
   {
-    "label": "Find the scale factor",
-    "section": "Finding the Scale Factor",
+    "label": "Encontrar o fator de escala",
+    "section": "Encontrando o fator de escala",
     "subgoals": [
-      "Divide the new quantity by the old",
-      "Multiply every ingredient by it",
-      "Check one amount against a rough double"
+      "Dividir a nova quantidade pela antiga",
+      "Multiplicar cada ingrediente por ele",
+      "Conferir uma quantidade comparando com o dobro aproximado"
     ]
   }
 ]

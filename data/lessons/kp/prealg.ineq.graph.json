@@ -1,29 +1,29 @@
 [
   {
-    "label": "Draw the boundary",
-    "section": "Draw the boundary",
+    "label": "Desenhar a fronteira",
+    "section": "Desenhar a fronteira",
     "subgoals": [
-      "Locate the boundary number",
-      "Use an open circle for strict inequalities",
-      "Use a closed circle for non-strict inequalities"
+      "Localizar o número da fronteira",
+      "Usar um círculo aberto para inequações estritas",
+      "Usar um círculo fechado para inequações não estritas"
     ]
   },
   {
-    "label": "Shade the solution side",
-    "section": "Shade the solution side",
+    "label": "Sombra do lado da solução",
+    "section": "Sombrear o lado da solução",
     "subgoals": [
-      "Shade right for greater than",
-      "Shade left for less than",
-      "Keep the circle and direction separate"
+      "Sombra à direita para maior que",
+      "Sombra à esquerda para menor que",
+      "Manter o círculo e a direção separados"
     ]
   },
   {
-    "label": "Check a test point",
-    "section": "Check a test point",
+    "label": "Verificar um ponto de teste",
+    "section": "Verificar um ponto de teste",
     "subgoals": [
-      "Pick a point in the shaded region",
-      "Substitute it into the inequality",
-      "Confirm the unshaded side fails"
+      "Escolher um ponto na região sombreada",
+      "Substituí-lo na inequação",
+      "Confirmar que o lado não sombreado falha"
     ]
   }
 ]

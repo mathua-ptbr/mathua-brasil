@@ -1,19 +1,19 @@
-# Equations with variables on both sides
+# Equações com variáveis em ambos os lados
 
-## Collecting Variables on One Side
+## Reunindo as variáveis em um lado
 
-When a variable appears on both sides, move all its terms to one side and all numbers to the other. Take \\(5x + 3 = 2x + 12\\). Subtract \\(2x\\) from both sides to get \\(3x + 3 = 12\\).
+Quando uma variável aparece em ambos os lados, mova todos os seus termos para um lado e todos os números para o outro. Considere \\(5x + 3 = 2x + 12\\). Subtraia \\(2x\\) de ambos os lados para obter \\(3x + 3 = 12\\).
 
-Then subtract 3, leaving \\(3x = 9\\), so \\(x = 3\\). The choice of side is free, but moving the smaller variable term keeps the coefficient positive, which makes the division easier to read.
+Em seguida, subtraia 3, ficando com \\(3x = 9\\), logo \\(x = 3\\). A escolha do lado é livre, mas mover o termo com a variável de menor coeficiente mantém o coeficiente positivo, o que torna a divisão mais fácil de ler.
 
-## Equations With Variables Twice
+## Equações com a variável em mais de dois lugares
 
-Some equations carry the variable in more than two places. Combine like terms on each side first, then collect. Take \\(7x + 2 = 3x + 18\\). Subtracting \\(3x\\) gives \\(4x + 2 = 18\\). Subtracting 2 gives \\(4x = 16\\), so \\(x = 4\\).
+Algumas equações trazem a variável em mais de dois lugares. Reduza os termos semelhantes em cada lado primeiro e depois reúna. Considere \\(7x + 2 = 3x + 18\\). Subtraindo \\(3x\\), obtemos \\(4x + 2 = 18\\). Subtraindo 2, obtemos \\(4x = 16\\), logo \\(x = 4\\).
 
-If a side holds two variable terms, such as \\(2x + 5x\\), add them before moving anything. Collecting before combining usually produces a longer path to the same answer.
+Se um lado contém dois termos com a variável, como \\(2x + 5x\\), some-os antes de mover qualquer coisa. Reunir antes de reduzir costuma produzir um caminho mais longo até a mesma resposta.
 
-## Checking Both Sides
+## Conferindo os dois lados
 
-A solution to an equation with variables on both sides must make the two sides equal. Substitute \\(x = 3\\) into \\(5x + 3 = 2x + 12\\). The left side is 18 and the right side is also 18.
+Uma solução de uma equação com variáveis em ambos os lados deve tornar os dois lados iguais. Substitua \\(x = 3\\) em \\(5x + 3 = 2x + 12\\). O lado esquerdo é 18 e o lado direito também é 18.
 
-Check the second equation too: at \\(x = 4\\), both \\(7x + 2\\) and \\(3x + 18\\) equal 30. A mismatch means a sign error in the collection step, so redo that step before changing the answer.
+Confira também a segunda equação: em \\(x = 4\\), tanto \\(7x + 2\\) quanto \\(3x + 18\\) são iguais a 30. Uma diferença indica um erro de sinal na etapa de reunir os termos, então refaça essa etapa antes de mudar a resposta.

@@ -1,26 +1,25 @@
-# Ratio Tables
+# Tabelas de Razão
 
-## Equivalent Ratios
+## Razões Equivalentes
 
-A ratio table lists pairs that describe the same relationship. Multiplying or dividing both quantities by the same number produces a new column.
+Uma tabela de razão lista pares que descrevem a mesma relação. Multiplicar ou dividir ambas as quantidades pelo mesmo número produz uma nova coluna.
 
-If 3 tickets cost 12, then 6 tickets cost 24 and 1 ticket costs 4. Each column keeps the same unit rate.
+Se 3 ingressos custam 12, então 6 ingressos custam 24 e 1 ingresso custa 4. Cada coluna mantém a mesma taxa unitária.
 
-The table can be extended in either direction, but the multiplier must be applied to both rows.
+A tabela pode ser estendida em qualquer direção, mas o multiplicador deve ser aplicado a ambas as linhas.
 
-## Finding a Missing Entry
+## Encontrando uma Entrada Faltante
 
-Use the unit rate, or find the multiplier between a known column and the missing one.
+Use a taxa unitária, ou encontre o multiplicador entre uma coluna conhecida e a coluna com a entrada faltante.
 
-If the input column is multiplied by 5, the output column must also be multiplied by 5.
+Se a coluna de entrada for multiplicada por 5, a coluna de saída também deve ser multiplicada por 5.
 
-Cross multiplication is another way to solve the proportion that the table represents.
+A multiplicação cruzada é outra forma de resolver a proporção que a tabela representa.
 
-## Using Ratio Tables
+## Usando Tabelas de Razão
 
-Tables make scaling and comparison visible. They are a bridge between informal reasoning and proportional equations.
+As tabelas tornam visíveis o escalonamento e a comparação. Elas são uma ponte entre o raciocínio informal e as equações proporcionais.
 
-A table with a constant difference rather than a constant multiplier describes a linear relationship, not a proportional one.
+Uma tabela com diferença constante em vez de multiplicador constante descreve uma relação linear, não uma relação proporcional.
 
-Check the unit rate in two different columns before concluding that the table is proportional.
-
+Verifique a taxa unitária em duas colunas diferentes antes de concluir que a tabela é proporcional.

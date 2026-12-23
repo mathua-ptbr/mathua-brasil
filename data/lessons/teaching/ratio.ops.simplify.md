@@ -1,90 +1,90 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction), de Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 5.6 Ratios and Rate
+## 5.6 Razões e taxas
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Write a ratio as a fraction
-- Write a rate as a fraction
-- Find unit rates
-- Find unit price
-- Translate phrases to expressions with fractions
+- Escrever uma razão como fração
+- Escrever uma taxa como fração
+- Encontrar taxas unitárias
+- Encontrar o preço unitário
+- Traduzir frases para expressões com frações
 
-### Write a Ratio as a Fraction
+### Escrever uma razão como fração
 
-When you apply for a mortgage, the loan officer will compare your total debt to your total income to decide if you qualify for the loan. This comparison is called the debt-to-income ratio. A ratio compares two quantities that are measured with the same unit. If we compare $a$ and $b$, the ratio is written as ${a\ \text{to}\ b,}\ {\frac{a}{b},\ \text{or}\ \textit{a}\text{:}\textit{b}\text{.}}$
+Quando você solicita uma hipoteca, o analista de crédito compara sua dívida total com sua renda total para decidir se você se qualifica para o empréstimo. Essa comparação é chamada de razão dívida-renda. Uma razão compara duas quantidades medidas com a mesma unidade. Se compararmos $a$ e $b$, a razão é escrita como ${a\ \text{para}\ b,}\ {\frac{a}{b},\ \text{ou}\ \textit{a}\text{:}\textit{b}\text{.}}$
 
-### Ratios
+### Razões
 
-A ratio compares two numbers or two quantities that are measured with the same unit. The ratio of $a$ to $b$ is written ${a\ \text{to}\ b,}\ {\frac{a}{b},\ \text{or}\ \textit{a}\text{:}\textit{b}\text{.}}$
+Uma razão compara dois números ou duas quantidades medidas com a mesma unidade. A razão de $a$ para $b$ é escrita como ${a\ \text{para}\ b,}\ {\frac{a}{b},\ \text{ou}\ \textit{a}\text{:}\textit{b}\text{.}}$
 
-In this section, we will use the fraction notation. When a ratio is written in fraction form, the fraction should be simplified. If it is an improper fraction, we do not change it to a mixed number. Because a ratio compares two quantities, we would leave a ratio as $\frac{4}{1}$ instead of simplifying it to 4 so that we can see the two parts of the ratio.
+Nesta seção, usaremos a notação de fração. Quando uma razão é escrita na forma de fração, a fração deve ser simplificada. Se for uma fração imprópria, não a transformamos em número misto. Como uma razão compara duas quantidades, deixaríamos uma razão como $\frac{4}{1}$ em vez de simplificá-la para 4, para que possamos ver as duas partes da razão.
 
-### Example 5.58
+### Exemplo 5.58
 
-Write each ratio as a fraction: (a)$15\ \text{to}\ 27$(b)$45\ \text{to}\ 18.$
+Escreva cada razão como fração: (a)$15\ \text{para}\ 27$(b)$45\ \text{para}\ 18.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 | (a) |  |
-|  | $\text{15 to 27}$ |
-| Write as a fraction with the first number in the numerator and the second in the denominator. | $\frac{15}{27}$ |
-| Simplify the fraction. | $\frac{5}{9}$ |
+|  | $\text{15 para 27}$ |
+| Escreva como fração com o primeiro número no numerador e o segundo no denominador. | $\frac{15}{27}$ |
+| Simplifique a fração. | $\frac{5}{9}$ |
 
 |  |  |
 |----|----|
 | (b) |  |
-|  | $\text{45 to 18}$ |
-| Write as a fraction with the first number in the numerator and the second in the denominator. | $\frac{45}{18}$ |
-| Simplify. | $\frac{5}{2}$ |
+|  | $\text{45 para 18}$ |
+| Escreva como fração com o primeiro número no numerador e o segundo no denominador. | $\frac{45}{18}$ |
+| Simplifique. | $\frac{5}{2}$ |
 
-We leave the ratio in (b) as an improper fraction.
+Deixamos a razão em (b) como fração imprópria.
 
-### Try It 5.115
+### Tente 5.115
 
-Write each ratio as a fraction: (a)$21\ \text{to}\ 56$(b)$48\ \text{to}\ 32.$
+Escreva cada razão como fração: (a)$21\ \text{para}\ 56$(b)$48\ \text{para}\ 32.$
 
-### Try It 5.116
+### Tente 5.116
 
-Write each ratio as a fraction: (a)$27\ \text{to}\ 72$(b)$51\ \text{to}\ 34.$
+Escreva cada razão como fração: (a)$27\ \text{para}\ 72$(b)$51\ \text{para}\ 34.$
 
-#### Ratios Involving Decimals
+#### Razões envolvendo decimais
 
-We will often work with ratios of decimals, especially when we have ratios involving money. In these cases, we can eliminate the decimals by using the Equivalent Fractions Property to convert the ratio to a fraction with whole numbers in the numerator and denominator.
+Frequentemente trabalharemos com razões de decimais, especialmente quando temos razões envolvendo dinheiro. Nesses casos, podemos eliminar os decimais usando a Propriedade das Frações Equivalentes para converter a razão em uma fração com números inteiros no numerador e no denominador.
 
-For example, consider the ratio $0.8\ \text{to}\ 0.05.$ We can write it as a fraction with decimals and then multiply the numerator and denominator by 100 to eliminate the decimals.
+Por exemplo, considere a razão $0,8\ \text{para}\ 0,05.$ Podemos escrevê-la como uma fração com decimais e depois multiplicar o numerador e o denominador por 100 para eliminar os decimais.
 
-Do you see a shortcut to find the equivalent fraction? Notice that $0.8 = \frac{8}{10}$ and $0.05 = \frac{5}{100}.$ The least common denominator of $\frac{8}{10}$ and $\frac{5}{100}$ is 100. By multiplying the numerator and denominator of $\frac{0.8}{0.05}$ by 100, we ‘moved’ the decimal two places to the right to get the equivalent fraction with no decimals. Now that we understand the math behind the process, we can find the fraction with no decimals like this:
+Você percebe um atalho para encontrar a fração equivalente? Observe que $0,8 = \frac{8}{10}$ e $0,05 = \frac{5}{100}.$ O menor denominador comum de $\frac{8}{10}$ e $\frac{5}{100}$ é 100. Multiplicando o numerador e o denominador de $\frac{0,8}{0,05}$ por 100, "movemos" a vírgula decimal duas casas para a direita para obter a fração equivalente sem decimais. Agora que entendemos a matemática por trás do processo, podemos encontrar a fração sem decimais assim:
 
 |                              |                  |
 |------------------------------|------------------|
 |                              |                  |
-| "Move" the decimal 2 places. | $\frac{80}{5}$ |
-| Simplify.                    | $\frac{16}{1}$ |
+| "Mova" a vírgula decimal 2 casas. | $\frac{80}{5}$ |
+| Simplifique.                    | $\frac{16}{1}$ |
 
-You do not have to write out every step when you multiply the numerator and denominator by powers of ten. As long as you move both decimal places the same number of places, the ratio will remain the same.
+Você não precisa escrever cada passo quando multiplica o numerador e o denominador por potências de dez. Desde que você mova as duas casas decimais o mesmo número de casas, a razão permanecerá a mesma.
 
-### Example 5.59
+### Exemplo 5.59
 
-Write each ratio as a fraction of whole numbers:
+Escreva cada razão como uma fração de números inteiros:
 
-1.  (a)$4.8\ \text{to}\ 11.2$
-2.  (b)$2.7\ \text{to}\ 0.54$
+1.  (a)$4,8\ \text{para}\ 11,2$
+2.  (b)$2,7\ \text{para}\ 0,54$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| (a)$\text{4.8 to 11.2}$ |  |
-| Write as a fraction. | $\frac{4.8}{11.2}$ |
-| Rewrite as an equivalent fraction without decimals, by moving both decimal points 1 place to the right. | $\frac{48}{112}$ |
-| Simplify. | $\frac{3}{7}$ |
+| (a)$\text{4,8 para 11,2}$ |  |
+| Escreva como fração. | $\frac{4,8}{11,2}$ |
+| Reescreva como uma fração equivalente sem decimais, movendo as duas vírgulas decimais 1 casa para a direita. | $\frac{48}{112}$ |
+| Simplifique. | $\frac{3}{7}$ |
 
-So $4.8\ \text{to}\ 11.2$ is equivalent to $\frac{3}{7}.$
+Então $4,8\ \text{para}\ 11,2$ é equivalente a $\frac{3}{7}.$
 
 <table class="unnumbered unstyled" data-id="eip-id1168468703868" data-label="" data-summary="." role="presentation">
 <colgroup>
@@ -94,345 +94,345 @@ So $4.8\ \text{to}\ 11.2$ is equivalent to $\frac{3}{7}.$
 <tbody>
 <tr>
 <td>(b)<br />
-The numerator has one decimal place and the denominator has 2. To clear both decimals we need to move the decimal 2 places to the right.<br />
-$2.7 to 0.54$</td>
+O numerador tem uma casa decimal e o denominador tem 2. Para eliminar os dois decimais, precisamos mover a vírgula decimal 2 casas para a direita.<br />
+$2,7 para 0,54$</td>
 <td></td>
 </tr>
 <tr>
-<td>Write as a fraction.</td>
-<td>$$\frac{2.7}{0.54}$$</td>
+<td>Escreva como fração.</td>
+<td>$$\frac{2,7}{0,54}$$</td>
 </tr>
 <tr>
-<td>Move both decimals right two places.</td>
+<td>Mova as duas vírgulas decimais duas casas para a direita.</td>
 <td>$$\frac{270}{54}$$</td>
 </tr>
 <tr>
-<td>Simplify.</td>
+<td>Simplifique.</td>
 <td>$$\frac{5}{1}$$</td>
 </tr>
 </tbody>
 </table>
 
-So $2.7\ \text{to}\ 0.54$ is equivalent to $\frac{5}{1}.$
+Então $2,7\ \text{para}\ 0,54$ é equivalente a $\frac{5}{1}.$
 
-### Try It 5.117
+### Tente 5.117
 
-Write each ratio as a fraction: (a)$4.6\ \text{to}\ 11.5$(b)$2.3\ \text{to}\ 0.69.$
+Escreva cada razão como fração: (a)$4,6\ \text{para}\ 11,5$(b)$2,3\ \text{para}\ 0,69.$
 
-### Try It 5.118
+### Tente 5.118
 
-Write each ratio as a fraction: (a)$3.4\ \text{to}\ 15.3$(b)$3.4\ \text{to}\ 0.68.$
+Escreva cada razão como fração: (a)$3,4\ \text{para}\ 15,3$(b)$3,4\ \text{para}\ 0,68.$
 
-Some ratios compare two mixed numbers. Remember that to divide mixed numbers, you first rewrite them as improper fractions.
+Algumas razões comparam dois números mistos. Lembre-se de que, para dividir números mistos, primeiro você os reescreve como frações impróprias.
 
-### Example 5.60
+### Exemplo 5.60
 
-Write the ratio of $1\frac{1}{4}\ \text{to}\ 2\frac{3}{8}$ as a fraction.
+Escreva a razão de $1\frac{1}{4}\ \text{para}\ 2\frac{3}{8}$ como fração.
 
-#### Solution
-
-|  |  |
-|----|----|
-|  | $1\frac{1}{4}\ \text{to}\ 2\frac{3}{8}$ |
-| Write as a fraction. | $\frac{1\frac{1}{4}}{2\frac{3}{8}}$ |
-| Convert the numerator and denominator to improper fractions. | $\frac{\frac{5}{4}}{\frac{19}{8}}$ |
-| Rewrite as a division of fractions. | $\frac{5}{4} \div \frac{19}{8}$ |
-| Invert the divisor and multiply. | $\frac{5}{4} \cdot \frac{8}{19}$ |
-| Simplify. | $\frac{10}{19}$ |
-
-### Try It 5.119
-
-Write each ratio as a fraction: $1\frac{3}{4}\ \text{to}\ 2\frac{5}{8}.$
-
-### Try It 5.120
-
-Write each ratio as a fraction: $1\frac{1}{8}\ \text{to}\ 2\frac{3}{4}.$
-
-#### Applications of Ratios
-
-One real-world application of ratios that affects many people involves measuring cholesterol in blood. The ratio of total cholesterol to HDL cholesterol is one way doctors assess a person's overall health. A ratio of less than 5 to 1 is considered good.
-
-### Example 5.61
-
-Hector's total cholesterol is 249 mg/dl and his HDL cholesterol is 39 mg/dl. (a) Find the ratio of his total cholesterol to his HDL cholesterol. (b) Assuming that a ratio less than 5 to 1 is considered good, what would you suggest to Hector?
-
-#### Solution
-
-(a) First, write the words that express the ratio. We want to know the ratio of Hector's total cholesterol to his HDL cholesterol.
+#### Solução
 
 |  |  |
 |----|----|
-| Write as a fraction. | $\frac{\text{total cholesterol}}{\text{HDL cholesterol}}$ |
-| Substitute the values. | $\frac{249}{39}$ |
-| Simplify. | $\frac{83}{13}$ |
+|  | $1\frac{1}{4}\ \text{para}\ 2\frac{3}{8}$ |
+| Escreva como fração. | $\frac{1\frac{1}{4}}{2\frac{3}{8}}$ |
+| Converta o numerador e o denominador em frações impróprias. | $\frac{\frac{5}{4}}{\frac{19}{8}}$ |
+| Reescreva como uma divisão de frações. | $\frac{5}{4} \div \frac{19}{8}$ |
+| Inverta o divisor e multiplique. | $\frac{5}{4} \cdot \frac{8}{19}$ |
+| Simplifique. | $\frac{10}{19}$ |
 
-(b) Is Hector's cholesterol ratio ok? If we divide 83 by 13 we obtain approximately 6.4, so $\frac{83}{13} \approx \frac{6.4}{1}.$ Hector's cholesterol ratio is high! Hector should either lower his total cholesterol or raise his HDL cholesterol.
+### Tente 5.119
 
-### Try It 5.121
+Escreva cada razão como fração: $1\frac{3}{4}\ \text{para}\ 2\frac{5}{8}.$
 
-Find the patient's ratio of total cholesterol to HDL cholesterol using the given information.
+### Tente 5.120
 
-Total cholesterol is 185 mg/dL and HDL cholesterol is 40 mg/dL.
+Escreva cada razão como fração: $1\frac{1}{8}\ \text{para}\ 2\frac{3}{4}.$
 
-### Try It 5.122
+#### Aplicações das razões
 
-Find the patient’s ratio of total cholesterol to HDL cholesterol using the given information.
+Uma aplicação real das razões que afeta muitas pessoas envolve a medição do colesterol no sangue. A razão entre o colesterol total e o colesterol HDL é uma forma que os médicos usam para avaliar a saúde geral de uma pessoa. Uma razão menor que 5 para 1 é considerada boa.
 
-Total cholesterol is 204 mg/dL and HDL cholesterol is 38 mg/dL.
+### Exemplo 5.61
 
-#### Ratios of Two Measurements in Different Units
+O colesterol total de Hector é 249 mg/dl e seu colesterol HDL é 39 mg/dl. (a) Encontre a razão entre seu colesterol total e seu colesterol HDL. (b) Supondo que uma razão menor que 5 para 1 seja considerada boa, o que você sugeriria a Hector?
 
-To find the ratio of two measurements, we must make sure the quantities have been measured with the same unit. If the measurements are not in the same units, we must first convert them to the same units.
+#### Solução
 
-We know that to simplify a fraction, we divide out common factors. Similarly in a ratio of measurements, we divide out the common unit.
-
-### Example 5.62
-
-The Americans with Disabilities Act (ADA) Guidelines for wheel chair ramps require a maximum vertical rise of 1 inch for every 1 foot of horizontal run. What is the ratio of the rise to the run?
-
-#### Solution
-
-In a ratio, the measurements must be in the same units. We can change feet to inches, or inches to feet. It is usually easier to convert to the smaller unit, since this avoids introducing more fractions into the problem.
-
-Write the words that express the ratio.
+(a) Primeiro, escreva as palavras que expressam a razão. Queremos saber a razão entre o colesterol total de Hector e seu colesterol HDL.
 
 |  |  |
 |----|----|
-|  | Ratio of the rise to the run |
-| Write the ratio as a fraction. | $\frac{\text{rise}}{\text{run}}$ |
-| Substitute in the given values. | $\frac{\text{1 inch}}{\text{1 foot}}$ |
-| Convert 1 foot to inches. | $\frac{\text{1 inch}}{\text{12 inches}}$ |
-| Simplify, dividing out common factors and units. | $\frac{1}{12}$ |
+| Escreva como fração. | $\frac{\text{colesterol total}}{\text{colesterol HDL}}$ |
+| Substitua os valores. | $\frac{249}{39}$ |
+| Simplifique. | $\frac{83}{13}$ |
 
-So the ratio of rise to run is 1 to 12. This means that the ramp should rise 1 inch for every 12 inches of horizontal run to comply with the guidelines.
+(b) A razão de colesterol de Hector está boa? Se dividirmos 83 por 13, obtemos aproximadamente 6,4, então $\frac{83}{13} \approx \frac{6,4}{1}.$ A razão de colesterol de Hector está alta! Hector deveria reduzir seu colesterol total ou aumentar seu colesterol HDL.
 
-### Try It 5.123
+### Tente 5.121
 
-Find the ratio of the first length to the second length: 32 inches to 1 foot.
+Encontre a razão entre o colesterol total e o colesterol HDL do paciente usando as informações dadas.
 
-### Try It 5.124
+O colesterol total é 185 mg/dL e o colesterol HDL é 40 mg/dL.
 
-Find the ratio of the first length to the second length: 1 foot to 54 inches.
+### Tente 5.122
 
-### Write a Rate as a Fraction
+Encontre a razão entre o colesterol total e o colesterol HDL do paciente usando as informações dadas.
 
-Frequently we want to compare two different types of measurements, such as miles to gallons. To make this comparison, we use a rate. Examples of rates are 120 miles in 2 hours, 160 words in 4 minutes, and $\text{\$5}$ dollars per 64 ounces.
+O colesterol total é 204 mg/dL e o colesterol HDL é 38 mg/dL.
 
-### Rate
+#### Razões de duas medidas em unidades diferentes
 
-A rate compares two quantities of different units. A rate is usually written as a fraction.
+Para encontrar a razão de duas medidas, devemos garantir que as quantidades tenham sido medidas com a mesma unidade. Se as medidas não estiverem nas mesmas unidades, devemos primeiro convertê-las para as mesmas unidades.
 
-When writing a fraction as a rate, we put the first given amount with its units in the numerator and the second amount with its units in the denominator. When rates are simplified, the units remain in the numerator and denominator.
+Sabemos que, para simplificar uma fração, dividimos por fatores comuns. Da mesma forma, em uma razão de medidas, dividimos pela unidade comum.
 
-### Example 5.63
+### Exemplo 5.62
 
-Bob drove his car 525 miles in 9 hours. Write this rate as a fraction.
+As Diretrizes da Lei dos Americanos com Deficiências (ADA) para rampas de cadeira de rodas exigem uma elevação vertical máxima de 1 polegada para cada 1 pé de percurso horizontal. Qual é a razão entre a elevação e o percurso?
 
-#### Solution
+#### Solução
+
+Em uma razão, as medidas devem estar nas mesmas unidades. Podemos converter pés em polegadas, ou polegadas em pés. Geralmente é mais fácil converter para a unidade menor, pois isso evita introduzir mais frações no problema.
+
+Escreva as palavras que expressam a razão.
 
 |  |  |
 |----|----|
-|  | $\text{525 miles in 9 hours}$ |
-| Write as a fraction, with 525 miles in the numerator and 9 hours in the denominator. | $\frac{\text{525 miles}}{\text{9 hours}}$ |
-|  | $\frac{\text{175 miles}}{\text{3 hours}}$ |
+|  | Razão entre a elevação e o percurso |
+| Escreva a razão como fração. | $\frac{\text{elevação}}{\text{percurso}}$ |
+| Substitua os valores dados. | $\frac{\text{1 polegada}}{\text{1 pé}}$ |
+| Converta 1 pé em polegadas. | $\frac{\text{1 polegada}}{\text{12 polegadas}}$ |
+| Simplifique, dividindo por fatores e unidades comuns. | $\frac{1}{12}$ |
 
-So 525 miles in 9 hours is equivalent to $\frac{\text{175 miles}}{\text{3 hours}}.$
+Então a razão entre a elevação e o percurso é 1 para 12. Isso significa que a rampa deve subir 1 polegada para cada 12 polegadas de percurso horizontal para cumprir as diretrizes.
 
-### Try It 5.125
+### Tente 5.123
 
-Write the rate as a fraction: 492 miles in 8 hours.
+Encontre a razão entre o primeiro comprimento e o segundo comprimento: 32 polegadas para 1 pé.
 
-### Try It 5.126
+### Tente 5.124
 
-Write the rate as a fraction: 242 miles in 6 hours.
+Encontre a razão entre o primeiro comprimento e o segundo comprimento: 1 pé para 54 polegadas.
 
-### Find Unit Rates
+### Escrever uma taxa como fração
 
-In the last example, we calculated that Bob was driving at a rate of $\frac{\text{175 miles}}{\text{3 hours}}.$ This tells us that every three hours, Bob will travel 175 miles. This is correct, but not very useful. We usually want the rate to reflect the number of miles in one hour. A rate that has a denominator of 1 unit is referred to as a unit rate.
+Frequentemente queremos comparar dois tipos diferentes de medidas, como milhas e galões. Para fazer essa comparação, usamos uma taxa. Exemplos de taxas são 120 milhas em 2 horas, 160 palavras em 4 minutos e $\text{\$5}$ dólares por 64 onças.
 
-### Unit Rate
+### Taxa
 
-A unit rate is a rate with denominator of 1 unit.
+Uma taxa compara duas quantidades de unidades diferentes. Uma taxa é geralmente escrita como uma fração.
 
-Unit rates are very common in our lives. For example, when we say that we are driving at a speed of 68 miles per hour we mean that we travel 68 miles in 1 hour. We would write this rate as 68 miles/hour (read 68 miles per hour). The common abbreviation for this is 68 mph. Note that when no number is written before a unit, it is assumed to be 1.
+Ao escrever uma fração como taxa, colocamos a primeira quantidade dada com suas unidades no numerador e a segunda quantidade com suas unidades no denominador. Quando as taxas são simplificadas, as unidades permanecem no numerador e no denominador.
 
-So 68 miles/hour really means $\text{68 miles/1 hour.}$
+### Exemplo 5.63
 
-Two rates we often use when driving can be written in different forms, as shown:
+Bob dirigiu seu carro 525 milhas em 9 horas. Escreva essa taxa como fração.
 
-| Example | Rate | Write | Abbreviate | Read |
+#### Solução
+
+|  |  |
+|----|----|
+|  | $\text{525 milhas em 9 horas}$ |
+| Escreva como fração, com 525 milhas no numerador e 9 horas no denominador. | $\frac{\text{525 milhas}}{\text{9 horas}}$ |
+|  | $\frac{\text{175 milhas}}{\text{3 horas}}$ |
+
+Então 525 milhas em 9 horas é equivalente a $\frac{\text{175 milhas}}{\text{3 horas}}.$
+
+### Tente 5.125
+
+Escreva a taxa como fração: 492 milhas em 8 horas.
+
+### Tente 5.126
+
+Escreva a taxa como fração: 242 milhas em 6 horas.
+
+### Encontrar taxas unitárias
+
+No último exemplo, calculamos que Bob estava dirigindo a uma taxa de $\frac{\text{175 milhas}}{\text{3 horas}}.$ Isso nos diz que a cada três horas, Bob percorrerá 175 milhas. Isso está correto, mas não é muito útil. Geralmente queremos que a taxa reflita o número de milhas em uma hora. Uma taxa que tem denominador de 1 unidade é chamada de taxa unitária.
+
+### Taxa unitária
+
+Uma taxa unitária é uma taxa com denominador de 1 unidade.
+
+As taxas unitárias são muito comuns em nossas vidas. Por exemplo, quando dizemos que estamos dirigindo a uma velocidade de 68 milhas por hora, queremos dizer que percorremos 68 milhas em 1 hora. Escreveríamos essa taxa como 68 milhas/hora (leia-se 68 milhas por hora). A abreviação comum para isso é 68 mph. Observe que, quando nenhum número é escrito antes de uma unidade, assume-se que é 1.
+
+Então 68 milhas/hora realmente significa $\text{68 milhas/1 hora.}$
+
+Duas taxas que frequentemente usamos ao dirigir podem ser escritas em formas diferentes, como mostrado:
+
+| Exemplo | Taxa | Escreva | Abrevie | Leia |
 |----|----|----|----|----|
-| 68 miles in 1 hour | $\frac{\text{68 miles}}{\text{1 hour}}$ | 68 miles/hour | 68 mph | $\text{68 miles per hour}$ |
-| 36 miles to 1 gallon | $\frac{\text{36 miles}}{\text{1 gallon}}$ | 36 miles/gallon | 36 mpg | $\text{36 miles per gallon}$ |
+| 68 milhas em 1 hora | $\frac{\text{68 milhas}}{\text{1 hora}}$ | 68 milhas/hora | 68 mph | $\text{68 milhas por hora}$ |
+| 36 milhas para 1 galão | $\frac{\text{36 milhas}}{\text{1 galão}}$ | 36 milhas/galão | 36 mpg | $\text{36 milhas por galão}$ |
 
-Another example of unit rate that you may already know about is hourly pay rate. It is usually expressed as the amount of money earned for one hour of work. For example, if you are paid $\text{\$12.50}$ for each hour you work, you could write that your hourly (unit) pay rate is $\text{\$12.50/hour}$ (read $\text{\$12.50}$ per hour.)
+Outro exemplo de taxa unitária que você talvez já conheça é a taxa de pagamento por hora. Ela geralmente é expressa como a quantia de dinheiro ganha por uma hora de trabalho. Por exemplo, se você recebe $\text{\$12,50}$ por cada hora que trabalha, você poderia escrever que sua taxa de pagamento por hora (unitária) é $\text{\$12,50/hora}$ (leia-se $\text{\$12,50}$ por hora.)
 
-To convert a rate to a unit rate, we divide the numerator by the denominator. This gives us a denominator of 1.
+Para converter uma taxa em uma taxa unitária, dividimos o numerador pelo denominador. Isso nos dá um denominador de 1.
 
-### Example 5.64
+### Exemplo 5.64
 
-Anita was paid $\text{\$384}$ last week for working $\text{32 hours}.$ What is Anita’s hourly pay rate?
+Anita recebeu $\text{\$384}$ na semana passada por trabalhar $\text{32 horas}.$ Qual é a taxa de pagamento por hora de Anita?
 
-#### Solution
-
-|  |  |
-|----|----|
-| Start with a rate of dollars to hours. Then divide. | $\text{\$384 last week for 32 hours}$ |
-| Write as a rate. | $\frac{\$ 384}{\text{32 hours}}$ |
-| Divide the numerator by the denominator. | $\frac{\$ 12}{\text{1 hour}}$ |
-| Rewrite as a rate. | $\$ 12/\text{hour}$ |
-
-Anita’s hourly pay rate is $\text{\$12}$ per hour.
-
-### Try It 5.127
-
-Find the unit rate: $\text{\$630}$ for 35 hours.
-
-### Try It 5.128
-
-Find the unit rate: $\text{\$684}$ for 36 hours.
-
-### Example 5.65
-
-Sven drives his car 455 miles, using 14 gallons of gasoline. How many miles per gallon does his car get?
-
-#### Solution
-
-Start with a rate of miles to gallons. Then divide.
+#### Solução
 
 |  |  |
 |----|----|
-|  | $\text{455 miles to 14 gallons of gas}$ |
-| Write as a rate. | $\frac{\text{455 miles}}{\text{14 gallons}}$ |
-| Divide 455 by 14 to get the unit rate. | $\frac{\text{32.5 miles}}{\text{1 gallon}}$ |
+| Comece com uma taxa de dólares para horas. Depois divida. | $\text{\$384 na semana passada por 32 horas}$ |
+| Escreva como taxa. | $\frac{\$ 384}{\text{32 horas}}$ |
+| Divida o numerador pelo denominador. | $\frac{\$ 12}{\text{1 hora}}$ |
+| Reescreva como taxa. | $\$ 12/\text{hora}$ |
 
-Sven’s car gets 32.5 miles/gallon, or 32.5 mpg.
+A taxa de pagamento por hora de Anita é $\text{\$12}$ por hora.
 
-### Try It 5.129
+### Tente 5.127
 
-Find the unit rate: 423 miles to 18 gallons of gas.
+Encontre a taxa unitária: $\text{\$630}$ por 35 horas.
 
-### Try It 5.130
+### Tente 5.128
 
-Find the unit rate: 406 miles to 14.5 gallons of gas.
+Encontre a taxa unitária: $\text{\$684}$ por 36 horas.
 
-### Find Unit Price
+### Exemplo 5.65
 
-Sometimes we buy common household items ‘in bulk’, where several items are packaged together and sold for one price. To compare the prices of different sized packages, we need to find the unit price. To find the unit price, divide the total price by the number of items. A unit price is a unit rate for one item.
+Sven dirige seu carro 455 milhas, usando 14 galões de gasolina. Quantas milhas por galão seu carro faz?
 
-### Unit price
+#### Solução
 
-A unit price is a unit rate that gives the price of one item.
-
-### Example 5.66
-
-The grocery store charges $\text{\$3.99}$ for a case of 24 bottles of water. What is the unit price?
-
-#### Solution
-
-What are we asked to find? We are asked to find the unit price, which is the price per bottle.
+Comece com uma taxa de milhas para galões. Depois divida.
 
 |  |  |
 |----|----|
-| Write as a rate. | $\frac{\$ 3.99}{\text{24 bottles}}$ |
-| Divide to find the unit price. | $\frac{\$ 0.16625}{\text{1 bottle}}$ |
-| Round the result to the nearest penny. | $\frac{\$ 0.17}{\text{1 bottle}}$ |
+|  | $\text{455 milhas para 14 galões de gasolina}$ |
+| Escreva como taxa. | $\frac{\text{455 milhas}}{\text{14 galões}}$ |
+| Divida 455 por 14 para obter a taxa unitária. | $\frac{\text{32,5 milhas}}{\text{1 galão}}$ |
 
-The unit price is approximately $\text{\$0.17}$ per bottle. Each bottle costs about $\text{\$0.17}.$
+O carro de Sven faz 32,5 milhas/galão, ou 32,5 mpg.
 
-### Try It 5.131
+### Tente 5.129
 
-Find the unit price. Round your answer to the nearest cent if necessary.
+Encontre a taxa unitária: 423 milhas para 18 galões de gasolina.
 
-$\text{24-pack}$ of juice boxes for $\text{\$6.99}$
+### Tente 5.130
 
-### Try It 5.132
+Encontre a taxa unitária: 406 milhas para 14,5 galões de gasolina.
 
-Find the unit price. Round your answer to the nearest cent if necessary.
+### Encontrar o preço unitário
 
-$\text{24-pack}$ of bottles of ice tea for $\text{\$12.72}$
+Às vezes compramos itens domésticos comuns "em quantidade", em que vários itens são embalados juntos e vendidos por um único preço. Para comparar os preços de embalagens de tamanhos diferentes, precisamos encontrar o preço unitário. Para encontrar o preço unitário, divida o preço total pelo número de itens. Um preço unitário é uma taxa unitária para um item.
 
-Unit prices are very useful if you comparison shop. The *better buy* is the item with the lower unit price. Most grocery stores list the unit price of each item on the shelves.
+### Preço unitário
 
-### Example 5.67
+Um preço unitário é uma taxa unitária que dá o preço de um item.
 
-Paul is shopping for laundry detergent. At the grocery store, the liquid detergent is priced at $\text{\$14.99}$ for 64 loads of laundry and the same brand of powder detergent is priced at $\text{\$15.99}$ for 80 loads.
+### Exemplo 5.66
 
-Which is the better buy, the liquid or the powder detergent?
+O supermercado cobra $\text{\$3,99}$ por um engradado de 24 garrafas de água. Qual é o preço unitário?
 
-#### Solution
+#### Solução
 
-To compare the prices, we first find the unit price for each type of detergent.  
+O que nos pedem para encontrar? Pedem-nos para encontrar o preço unitário, que é o preço por garrafa.
+
+|  |  |
+|----|----|
+| Escreva como taxa. | $\frac{\$ 3,99}{\text{24 garrafas}}$ |
+| Divida para encontrar o preço unitário. | $\frac{\$ 0,16625}{\text{1 garrafa}}$ |
+| Arredonde o resultado para o centavo mais próximo. | $\frac{\$ 0,17}{\text{1 garrafa}}$ |
+
+O preço unitário é aproximadamente $\text{\$0,17}$ por garrafa. Cada garrafa custa cerca de $\text{\$0,17}.$
+
+### Tente 5.131
+
+Encontre o preço unitário. Arredonde sua resposta para o centavo mais próximo, se necessário.
+
+Pacote de $\text{24}$ caixinhas de suco por $\text{\$6,99}$
+
+### Tente 5.132
+
+Encontre o preço unitário. Arredonde sua resposta para o centavo mais próximo, se necessário.
+
+Pacote de $\text{24}$ garrafas de chá gelado por $\text{\$12,72}$
+
+Os preços unitários são muito úteis se você compara preços. A *melhor compra* é o item com o menor preço unitário. A maioria dos supermercados lista o preço unitário de cada item nas prateleiras.
+
+### Exemplo 5.67
+
+Paul está comprando sabão em pó para lavar roupa. No supermercado, o detergente líquido está com preço de $\text{\$14,99}$ para 64 lavagens de roupa e o mesmo tipo de sabão em pó está com preço de $\text{\$15,99}$ para 80 lavagens.
+
+Qual é a melhor compra, o detergente líquido ou o sabão em pó?
+
+#### Solução
+
+Para comparar os preços, primeiro encontramos o preço unitário de cada tipo de detergente.  
 
 |  |  |  |
 |----|----|----|
-|  | Liquid | Powder |
-| Write as a rate. | $\frac{\text{\$14.99}}{\text{64 loads}}$ | $\frac{\text{\$15.99}}{\text{80 loads}}$ |
-| Find the unit price. | $\frac{\text{\$0.234…}}{\text{1 load}}$ | $\frac{\text{\$0.199…}}{\text{1 load}}$ |
-| Round to the nearest cent. | \$\begin{array}{l}
-\text{\$0.23/load} \\
-\text{(23 cents per load.)}
+|  | Líquido | Pó |
+| Escreva como taxa. | $\frac{\text{\$14,99}}{\text{64 lavagens}}$ | $\frac{\text{\$15,99}}{\text{80 lavagens}}$ |
+| Encontre o preço unitário. | $\frac{\text{\$0,234…}}{\text{1 lavagem}}$ | $\frac{\text{\$0,199…}}{\text{1 lavagem}}$ |
+| Arredonde para o centavo mais próximo. | \$\begin{array}{l}
+\text{\$0,23/lavagem} \\
+\text{(23 centavos por lavagem.)}
 \end{array}$ | $\begin{array}{l}
-\text{\$0.20/load} \\
-\text{(20 cents per load)}
+\text{\$0,20/lavagem} \\
+\text{(20 centavos por lavagem)}
 \end{array}\$ |
 
-Now we compare the unit prices. The unit price of the liquid detergent is about $\text{\$0.23}$ per load and the unit price of the powder detergent is about $\text{\$0.20}$ per load. The powder is the better buy.
+Agora comparamos os preços unitários. O preço unitário do detergente líquido é cerca de $\text{\$0,23}$ por lavagem e o preço unitário do sabão em pó é cerca de $\text{\$0,20}$ por lavagem. O sabão em pó é a melhor compra.
 
-### Try It 5.133
+### Tente 5.133
 
-Find each unit price and then determine the better buy. Round to the nearest cent if necessary.
+Encontre cada preço unitário e depois determine a melhor compra. Arredonde para o centavo mais próximo, se necessário.
 
-Brand A Storage Bags, $\text{\$4.59}$ for 40 count, or Brand B Storage Bags, $\text{\$3.99}$ for 30 count
+Sacos de armazenamento da Marca A, $\text{\$4,59}$ por 40 unidades, ou sacos de armazenamento da Marca B, $\text{\$3,99}$ por 30 unidades
 
-### Try It 5.134
+### Tente 5.134
 
-Find each unit price and then determine the better buy. Round to the nearest cent if necessary.
+Encontre cada preço unitário e depois determine a melhor compra. Arredonde para o centavo mais próximo, se necessário.
 
-Brand C Chicken Noodle Soup, $\text{\$1.89}$ for 26 ounces, or Brand D Chicken Noodle Soup, $\text{\$0.95}$ for 10.75 ounces
+Sopa de macarrão com frango da Marca C, $\text{\$1,89}$ por 26 onças, ou sopa de macarrão com frango da Marca D, $\text{\$0,95}$ por 10,75 onças
 
-Notice in Example 5.67 that we rounded the unit price to the nearest cent. Sometimes we may need to carry the division to one more place to see the difference between the unit prices.
+Observe no Exemplo 5.67 que arredondamos o preço unitário para o centavo mais próximo. Às vezes podemos precisar levar a divisão a mais uma casa para ver a diferença entre os preços unitários.
 
-### Translate Phrases to Expressions with Fractions
+### Traduzir frases para expressões com frações
 
-Have you noticed that the examples in this section used the comparison words *ratio of, to, per, in, for, on*, and *from*? When you translate phrases that include these words, you should think either ratio or rate. If the units measure the same quantity (length, time, etc.), you have a ratio. If the units are different, you have a rate. In both cases, you write a fraction.
+Você notou que os exemplos desta seção usaram as palavras de comparação *razão de, para, por, em, por, sobre* e *de*? Quando você traduz frases que incluem essas palavras, deve pensar em razão ou taxa. Se as unidades medem a mesma quantidade (comprimento, tempo, etc.), você tem uma razão. Se as unidades são diferentes, você tem uma taxa. Em ambos os casos, você escreve uma fração.
 
-### Example 5.68
+### Exemplo 5.68
 
-Translate the word phrase into an algebraic expression:
+Traduza a frase em palavras para uma expressão algébrica:
 
-1.  (a)427 miles per $h$ hours
-2.  (b)$x$ students to 3 teachers
-3.  (c)$y$ dollars for 18 hours
+1.  (a)427 milhas por $h$ horas
+2.  (b)$x$ alunos para 3 professores
+3.  (c)$y$ dólares por 18 horas
 
-#### Solution
+#### Solução
 
 |                  |                                              |
 |------------------|----------------------------------------------|
 | (a)                |                                              |
-|                  | $\text{427 miles per}\ h\ \text{hours}$    |
-| Write as a rate. | $\frac{\text{427 miles}}{h\ \text{hours}}$ |
+|                  | $\text{427 milhas por}\ h\ \text{horas}$    |
+| Escreva como taxa. | $\frac{\text{427 milhas}}{h\ \text{horas}}$ |
 
 |                  |                                                  |
 |------------------|--------------------------------------------------|
 | (b)                |                                                  |
-|                  | $x\ \text{students to 3 teachers}$             |
-| Write as a rate. | $\frac{x\ \text{students}}{\text{3 teachers}}$ |
+|                  | $x\ \text{alunos para 3 professores}$             |
+| Escreva como taxa. | $\frac{x\ \text{alunos}}{\text{3 professores}}$ |
 
 |                  |                                    |
 |------------------|------------------------------------|
 | (c)                |                                    |
-|                  | $y\ \text{dollars for 18 hours}$ |
-| Write as a rate. | $\frac{\$ y}{\text{18 hours}}$   |
+|                  | $y\ \text{dólares por 18 horas}$ |
+| Escreva como taxa. | $\frac{\$ y}{\text{18 horas}}$   |
 
-### Try It 5.135
+### Tente 5.135
 
-Translate the word phrase into an algebraic expression.
+Traduza a frase em palavras para uma expressão algébrica.
 
-(a)689 miles per $h$ hours (b) $y$ parents to 22 students (c) $d$ dollars for 9 minutes
+(a)689 milhas por $h$ horas (b) $y$ pais para 22 alunos (c) $d$ dólares por 9 minutos
 
-### Try It 5.136
+### Tente 5.136
 
-Translate the word phrase into an algebraic expression.
+Traduza a frase em palavras para uma expressão algébrica.
 
-(a) $m$ miles per 9 hours (b) $x$ students to 8 buses (c) $y$ dollars for 40 hours
+(a) $m$ milhas por 9 horas (b) $x$ alunos para 8 ônibus (c) $y$ dólares por 40 horas

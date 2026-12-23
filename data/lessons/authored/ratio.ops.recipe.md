@@ -1,19 +1,19 @@
-# Scaling a recipe with ratios
+# Escalando uma receita com razões
 
-## Scaling Servings Up
+## Aumentando as porções
 
-A recipe is a ratio of ingredients to servings, so changing the servings changes every ingredient by one factor. A recipe for 4 servings that uses 3 cups of flour scaled to 10 servings needs a factor of \\(10 \\div 4 = 2.5\\).
+Uma receita é uma razão entre ingredientes e porções, então mudar as porções altera cada ingrediente por um único fator. Uma receita para 4 porções que usa 3 xícaras de farinha, escalada para 10 porções, precisa de um fator de \\(10 \\div 4 = 2,5\\).
 
-Multiply each amount by that factor: \\(2.5 \\times 3 = 7.5\\) cups of flour. The factor is greater than one here, so every amount grows. A smaller result signals a factor written upside down.
+Multiplique cada quantidade por esse fator: \\(2,5 \\times 3 = 7,5\\) xícaras de farinha. O fator é maior que um aqui, então cada quantidade aumenta. Um resultado menor indica um fator escrito de cabeça para baixo.
 
-## Scaling Servings Down
+## Diminuindo as porções
 
-A smaller batch uses a factor below one. Going from 4 servings to 2 gives a factor of \\(2 \\div 4 = 0.5\\). The 3 cups of flour become 1.5 cups. Two teaspoons of salt become 1 teaspoon.
+Um lote menor usa um fator abaixo de um. Passar de 4 porções para 2 dá um fator de \\(2 \\div 4 = 0,5\\). As 3 xícaras de farinha se tornam 1,5 xícara. Duas colheres de chá de sal se tornam 1 colher de chá.
 
-Halving is easy, but other reductions need care with fractions of a teaspoon. Convert to millilitres when a measure becomes too small to read, because a rounded spoon is a larger error at small scale.
+Dividir pela metade é fácil, mas outras reduções exigem cuidado com frações de colher de chá. Converta para mililitros quando uma medida ficar pequena demais para ler, porque uma colher arredondada é um erro maior em escala pequena.
 
-## Finding the Scale Factor
+## Encontrando o fator de escala
 
-The scale factor is always the new quantity divided by the old one. Confirm it before multiplying, since one division controls every line of the recipe. For 10 servings from 4, the factor is 2.5. Another ingredient needing 2 teaspoons then becomes \\(2.5 \\times 2 = 5\\) teaspoons.
+O fator de escala é sempre a nova quantidade dividida pela antiga. Confirme-o antes de multiplicar, pois uma única divisão controla cada linha da receita. Para 10 porções a partir de 4, o fator é 2,5. Outro ingrediente que precisa de 2 colheres de chá então se torna \\(2,5 \\times 2 = 5\\) colheres de chá.
 
-Check one converted amount against a rough double. If the new amount is not near twice the old for a factor of 2.5, the multiplication has slipped.
+Confira uma quantidade convertida contra um dobro aproximado. Se a nova quantidade não estiver próxima do dobro da antiga para um fator de 2,5, a multiplicação escorregou.

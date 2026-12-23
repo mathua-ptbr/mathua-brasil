@@ -1,19 +1,19 @@
-# The constant of proportionality
+# A constante de proporcionalidade
 
-## Finding the constant
+## Encontrando a constante
 
-A proportional table pairs each input with an output that is a fixed multiple of the input. That fixed multiple is the constant of proportionality. Divide any output by its matching input to find it, provided the input is not zero.
+Uma tabela proporcional associa cada entrada a uma saída que é um múltiplo fixo da entrada. Esse múltiplo fixo é a constante de proporcionalidade. Divida qualquer saída pela entrada correspondente para encontrá-la, desde que a entrada não seja zero.
 
-Use the same constant for every row. If one row gives a different quotient, the table is not proportional. A quick check is to multiply each input by the constant and compare the result with the output.
+Use a mesma constante para todas as linhas. Se uma linha fornecer um quociente diferente, a tabela não é proporcional. Uma verificação rápida é multiplicar cada entrada pela constante e comparar o resultado com a saída.
 
-## Using the constant
+## Usando a constante
 
-Once the constant is known, multiply it by a new input to predict the output. To recover an input from an output, divide the output by the constant. These two operations are inverses of each other.
+Uma vez conhecida a constante, multiplique-a por uma nova entrada para prever a saída. Para recuperar uma entrada a partir de uma saída, divida a saída pela constante. Essas duas operações são inversas uma da outra.
 
-Keep the units attached to the constant. A constant of 3 dollars per item means each item costs 3 dollars, not that the total is always 3. The units explain why multiplication and division are the correct operations.
+Mantenha as unidades associadas à constante. Uma constante de 3 reais por item significa que cada item custa 3 reais, e não que o total seja sempre 3. As unidades explicam por que a multiplicação e a divisão são as operações corretas.
 
-## Checking proportionality
+## Verificando a proporcionalidade
 
-A table is proportional only when every pair has the same quotient. Check at least two rows, and check the row with the largest values because rounding errors are easier to see there.
+Uma tabela é proporcional apenas quando todos os pares têm o mesmo quociente. Verifique pelo menos duas linhas e verifique a linha com os maiores valores, porque erros de arredondamento são mais fáceis de perceber ali.
 
-A graph of a proportional relationship is a straight line through the origin. A straight line that misses the origin is not proportional. The constant is the slope of that line.
+O gráfico de uma relação proporcional é uma reta que passa pela origem. Uma reta que não passa pela origem não é proporcional. A constante é o coeficiente angular dessa reta.

@@ -1,19 +1,19 @@
-# Equations with no solution or infinitely many solutions
+# Equações sem solução ou com infinitas soluções
 
-## One Solution
+## Uma solução
 
-Most linear equations have exactly one value that makes them true. For \\(4x + 1 = 9\\), subtract 1 to get \\(4x = 8\\), then divide by 4 for \\(x = 2\\).
+A maioria das equações lineares tem exatamente um valor que as torna verdadeiras. Para \\(4x + 1 = 9\\), subtraia 1 para obter \\(4x = 8\\), depois divida por 4 para obter \\(x = 2\\).
 
-The variable survives the collection step with a nonzero coefficient. Dividing by that coefficient produces the single answer. Substitute it back to confirm that both sides agree at 9. A single solution is the ordinary case, not the only possible one.
+A variável sobrevive à etapa de redução com um coeficiente diferente de zero. Dividir por esse coeficiente produz a única resposta. Substitua-a de volta para confirmar que ambos os lados resultam em 9. Uma única solução é o caso comum, não o único possível.
 
-## No Solution
+## Sem solução
 
-Sometimes the variable cancels from both sides and leaves a false statement. Take \\(2x + 5 = 2x + 7\\). Subtract \\(2x\\) and the equation becomes \\(5 = 7\\), which is false for every value of x.
+Às vezes a variável se cancela em ambos os lados e deixa uma afirmação falsa. Considere \\(2x + 5 = 2x + 7\\). Subtraia \\(2x\\) e a equação se torna \\(5 = 7\\), que é falsa para todo valor de x.
 
-No number can make a false statement true, so the equation has no solution. Spot the case by watching for the variable disappearing entirely, then read the leftover statement literally instead of forcing an answer.
+Nenhum número pode tornar verdadeira uma afirmação falsa, então a equação não tem solução. Identifique esse caso observando quando a variável desaparece por completo e, em seguida, leia a afirmação restante literalmente, em vez de forçar uma resposta.
 
-## Infinitely Many Solutions
+## Infinitas soluções
 
-Other equations reduce to a true statement that mentions no variable. For \\(3(x + 2) = 3x + 6\\), distributing gives \\(3x + 6 = 3x + 6\\). Subtracting \\(3x\\) leaves \\(6 = 6\\), which holds always.
+Outras equações se reduzem a uma afirmação verdadeira que não menciona nenhuma variável. Para \\(3(x + 2) = 3x + 6\\), aplicando a propriedade distributiva obtemos \\(3x + 6 = 3x + 6\\). Subtraindo \\(3x\\), resta \\(6 = 6\\), que é sempre verdadeira.
 
-Every number is a solution, so the equation is an identity. The two sides are the same expression written differently, which is why no single value can be singled out. Distinguishing this case from the previous one is simply a matter of whether the leftover statement is true or false.
+Todo número é solução, então a equação é uma identidade. Os dois lados são a mesma expressão escrita de formas diferentes, e é por isso que nenhum valor único pode ser destacado. Distinguir este caso do anterior é simplesmente uma questão de a afirmação restante ser verdadeira ou falsa.

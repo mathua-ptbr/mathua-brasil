@@ -1,15 +1,15 @@
 {
   "concept": "prealg.expr.evaluate",
-  "setup": "You are evaluating [[a]]x + [[b]] when x = [[x]].",
+  "setup": "Você está calculando o valor de [[a]]x + [[b]] quando x = [[x]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Substitute the value for x wherever it appears, keeping the brackets so the multiplication stays visible."
+      "say": "Substitua o valor de x onde ele aparecer, mantendo os parênteses para que a multiplicação fique visível."
     },
     {
       "fact": "ax",
       "say": "[[a]] × [[x]] = [[ax]]."
     }
   ],
-  "answer": "The value is [[result]]."
+  "answer": "O valor é [[result]]."
 }

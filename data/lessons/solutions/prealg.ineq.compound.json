@@ -1,15 +1,15 @@
 {
   "concept": "prealg.ineq.compound",
-  "setup": "The compound inequality uses the bounds [[lo]] and [[hi]].",
+  "setup": "A inequação composta usa os limites [[lo]] e [[hi]].",
   "steps": [
     {
       "fact": "lo",
-      "say": "Start at the lower bound [[lo]] and list the integers from there."
+      "say": "Comece no limite inferior [[lo]] e liste os números inteiros a partir dele."
     },
     {
       "fact": "hi",
-      "say": "Stop at the upper bound [[hi]] and count how many integers the interval contains."
+      "say": "Pare no limite superior [[hi]] e conte quantos números inteiros o intervalo contém."
     }
   ],
-  "answer": "There are [[answer]] integers in the interval."
+  "answer": "Há [[answer]] números inteiros no intervalo."
 }

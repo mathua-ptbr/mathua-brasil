@@ -1,14 +1,14 @@
 {
   "concept": "prealg.measure.convert",
-  "setup": "Convert [[value]] [[from_unit]] to [[to_unit]].",
+  "setup": "Converta [[value]] [[from_unit]] para [[to_unit]].",
   "steps": [
     {
       "fact": "factor",
-      "say": "Each [[from_unit]] equals [[factor]] [[to_unit]]."
+      "say": "Cada [[from_unit]] equivale a [[factor]] [[to_unit]]."
     },
     {
       "fact": "value",
-      "say": "Multiply [[value]] by [[factor]]."
+      "say": "Multiplique [[value]] por [[factor]]."
     }
   ],
   "answer": "[[value]] [[from_unit]] = [[answer]] [[to_unit]]."

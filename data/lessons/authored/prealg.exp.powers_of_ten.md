@@ -1,19 +1,19 @@
-# Powers of ten and their exponents
+# Potências de dez e seus expoentes
 
-## Ten to a Whole Power
+## Dez elevado a um expoente inteiro
 
-A power of ten counts how many tens are multiplied together. The exponent records that count. \\(10^3\\) means \\(10 \\times 10 \\times 10\\), which is 1000. The exponent 3 matches the three zeros in the answer.
+Uma potência de dez conta quantos dez são multiplicados entre si. O expoente registra essa contagem. \(10^3\) significa \(10 \times 10 \times 10\), que é 1000. O expoente 3 corresponde aos três zeros na resposta.
 
-The pattern continues upward without any new rule. \\(10^4 = 10000\\) has four zeros. The power \\(10^5\\) has five. Recognising the pattern lets you write large numbers without counting digits by hand.
+O padrão continua para cima sem nenhuma regra nova. \(10^4 = 10000\) tem quatro zeros. A potência \(10^5\) tem cinco. Reconhecer o padrão permite escrever números grandes sem contar os dígitos à mão.
 
-## The Zero and First Powers
+## As potências zero e um
 
-The first power of ten is ten itself, because \\(10^1\\) means one factor of ten. The zero power looks strange but follows from division: dividing \\(10^2\\) by \\(10^2\\) gives 1, while subtracting exponents gives \\(10^0\\). So \\(10^0 = 1\\).
+A primeira potência de dez é o próprio dez, porque \(10^1\) significa um fator de dez. A potência zero parece estranha, mas decorre da divisão: dividir \(10^2\) por \(10^2\) dá 1, enquanto subtrair os expoentes dá \(10^0\). Logo, \(10^0 = 1\).
 
-Any nonzero number raised to the zero power is 1 for the same reason. Zero is the exception, since \\(0^0\\) is not defined in this course.
+Qualquer número diferente de zero elevado à potência zero é 1 pelo mesmo motivo. O zero é a exceção, pois \(0^0\) não é definido neste curso.
 
-## Multiplying Powers of Ten
+## Multiplicando potências de dez
 
-Multiplying powers of ten adds their exponents. \\(10^2 \\times 10^3\\) contains five factors of ten, so the product is \\(10^5\\), which is 100000.
+Multiplicar potências de dez soma seus expoentes. \(10^2 \times 10^3\) contém cinco fatores de dez, então o produto é \(10^5\), que é 100000.
 
-Coefficients multiply separately from the powers. Take \\((3 \\times 10^2)(4 \\times 10^3)\\). The coefficients give 12. The exponents add to 5, so the result is 1,200,000. Convert to standard form at the end, because a coefficient above ten is usually rewritten.
+Os coeficientes se multiplicam separadamente das potências. Considere \((3 \times 10^2)(4 \times 10^3)\). Os coeficientes dão 12. Os expoentes somam 5, então o resultado é 1.200.000. Converta para a forma padrão no final, porque um coeficiente maior que dez geralmente é reescrito.

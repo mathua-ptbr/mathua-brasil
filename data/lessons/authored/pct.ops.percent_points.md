@@ -1,19 +1,19 @@
-# Percentage points
+# Pontos percentuais
 
-## Points versus percent
+## Pontos versus porcentagem
 
-A percentage point is the arithmetic difference between two percentages. A rate that moves from 20 percent to 25 percent has risen by 5 percentage points. This is different from a 25 percent relative increase.
+Um ponto percentual é a diferença aritmética entre duas porcentagens. Uma taxa que passa de 20 por cento para 25 por cento subiu 5 pontos percentuais. Isso é diferente de um aumento relativo de 25 por cento.
 
-Keep the two descriptions separate. Points describe the gap on the percentage scale. Percent change describes the size of the gap relative to the starting rate.
+Mantenha as duas descrições separadas. Os pontos descrevem a diferença na escala percentual. A variação percentual descreve o tamanho da diferença em relação à taxa inicial.
 
-## Converting points to percent
+## Convertendo pontos em porcentagem
 
-To convert a point change into a percent change, divide the point change by the old rate and multiply by 100. A 5 point rise from 20 percent is 5/20 x 100 = 25 percent.
+Para converter uma variação em pontos em uma variação percentual, divida a variação em pontos pela taxa antiga e multiplique por 100. Um aumento de 5 pontos a partir de 20 por cento é 5/20 x 100 = 25 por cento.
 
-The denominator is always the old rate, not the new rate. Using the new rate gives a different number and answers a different question. Write the old rate first so the denominator is clear.
+O denominador é sempre a taxa antiga, não a nova taxa. Usar a nova taxa fornece um número diferente e responde a uma pergunta diferente. Escreva a taxa antiga primeiro para que o denominador fique claro.
 
-## Recovering the old rate
+## Recuperando a taxa antiga
 
-If the new rate and the point change are known, subtract the change for a rise or add it for a fall. The result is the old rate. Check by recomputing the point difference from the two rates.
+Se a nova taxa e a variação em pontos são conhecidas, subtraia a variação no caso de um aumento ou some-a no caso de uma queda. O resultado é a taxa antiga. Confira recalculando a diferença em pontos a partir das duas taxas.
 
-Do not confuse a point change with a percent change when the question uses the word points. The word points is a signal to subtract the percentages directly.
+Não confunda uma variação em pontos com uma variação percentual quando a questão usar a palavra pontos. A palavra pontos é um sinal para subtrair as porcentagens diretamente.

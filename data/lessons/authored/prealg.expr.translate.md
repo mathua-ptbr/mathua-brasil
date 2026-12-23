@@ -1,26 +1,26 @@
-# Translating words into expressions
+# Traduzindo palavras em expressões
 
-An algebraic expression uses numbers, variables, and operations to describe a quantity. Translating a phrase into an expression means matching each word or group of words to an operation.
+Uma expressão algébrica usa números, variáveis e operações para descrever uma quantidade. Traduzir uma frase em uma expressão significa associar cada palavra ou grupo de palavras a uma operação.
 
-## Identify the operations
+## Identifique as operações
 
-Common signals are:
+Os sinais comuns são:
 
-- "more than" or "the sum" for addition;
-- "less than" or "the difference" for subtraction;
-- "times", "product", or "of" for multiplication;
-- "quotient" or "divided by" for division.
+- "mais que" ou "a soma" para adição;
+- "menos que" ou "a diferença" para subtração;
+- "vezes", "produto" ou "de" para multiplicação;
+- "quociente" ou "dividido por" para divisão.
 
-The variable \(x\) stands for the unknown number. "Five more than three times a number" becomes \(3x + 5\).
+A variável \(x\) representa o número desconhecido. "Cinco mais que três vezes um número" se torna \(3x + 5\).
 
-## Keep the order of subtraction and division
+## Mantenha a ordem da subtração e da divisão
 
-Subtraction and division are not commutative, so the order of the words matters. "Four less than the product of six and \(x\)" means \(6x - 4\), not \(4 - 6x\). The phrase "less than" reverses the order: the product comes first, and 4 is subtracted from it.
+A subtração e a divisão não são comutativas, então a ordem das palavras importa. "Quatro menos que o produto de seis e \(x\)" significa \(6x - 4\), e não \(4 - 6x\). A expressão "menos que" inverte a ordem: o produto vem primeiro, e 4 é subtraído dele.
 
-"The quotient of \(x\) and 5" means \(\frac{x}{5}\), not \(\frac{5}{x}\). The number named first is the numerator or the dividend.
+"O quociente de \(x\) e 5" significa \(\frac{x}{5}\), e não \(\frac{5}{x}\). O número citado primeiro é o numerador ou o dividendo.
 
-## Use grouping for a difference or sum
+## Use agrupamento para uma diferença ou soma
 
-When a phrase describes a difference or a sum and then multiplies the result, use parentheses. "Eight times the difference of \(x\) and 2" means \(8(x - 2)\), because the difference is calculated first.
+Quando uma frase descreve uma diferença ou uma soma e depois multiplica o resultado, use parênteses. "Oito vezes a diferença de \(x\) e 2" significa \(8(x - 2)\), porque a diferença é calculada primeiro.
 
-Test the translation with a value. If \(x = 5\), the difference is 3, and eight times it is 24. The expression \(8x - 2\) would give 38, so it is not the same phrase.
+Teste a tradução com um valor. Se \(x = 5\), a diferença é 3, e oito vezes ela é 24. A expressão \(8x - 2\) daria 38, então não é a mesma frase.

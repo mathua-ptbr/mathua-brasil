@@ -1,48 +1,48 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Solving Multistep Linear Inequalities
+# Resolvendo Inequações Lineares com Várias Etapas
 
-We solved inequalities in  the section  where only one step was needed to isolate the variable. Now we will work with inequalities that need more than one step.
+Resolvemos inequações na seção em que era necessária apenas uma etapa para isolar a variável. Agora vamos trabalhar com inequações que precisam de mais de uma etapa.
 
-## Solving Multistep Inequalities
+## Resolvendo Inequações com Várias Etapas
 
-When solving a linear inequality, we almost follow the exact same steps as we do in  Process . One difference is that when we multiply or divide by a negative number on both sides of an inequality, the direction of the inequality symbol must switch. The other difference is that checking a solution set takes more effort.
+Ao resolver uma inequação linear, seguimos quase exatamente os mesmos passos do Processo. Uma diferença é que, quando multiplicamos ou dividimos por um número negativo em ambos os lados de uma inequação, o sentido do símbolo de desigualdade deve ser invertido. A outra diferença é que verificar um conjunto solução exige mais esforço.
 
-Steps to Solve Linear Inequalities
+Passos para Resolver Inequações Lineares
 
-**Example**
+**Exemplo**
 
-Solve for $t$ in the inequality $-3t+5\geq11$. Write the solution set in both set-builder notation and interval notation.
+Resolva para $t$ a inequação $-3t+5\geq11$. Escreva o conjunto solução tanto na notação de conjunto quanto na notação de intervalo.
 
-We'll handle this much like we would handle an equation, at least for the first step.
+Vamos lidar com isso de forma muito parecida com o que faríamos com uma equação, pelo menos na primeira etapa.
 
 $$
 \begin{aligned}-3t+5&\geq11 \\ -3t+5\subtractright{5}&\geq11\subtractright{5} \\ -3t&\geq6 \\ \divideunder{-3t}{-3}&\mathbin{\secondhighlight{\le}}\divideunder{6}{-3} \\ t&\leq-2\end{aligned}
 $$
 
-Note that when we divided both sides of the inequality by $-3$, we had to switch the direction of the inequality symbol. At this point we think that the solution set in set-builder notation is $\{t\mid t\leq-2\}$, and the solution set in interval notation is $(-\infty,-2]$.
+Observe que, ao dividirmos ambos os lados da inequação por $-3$, tivemos que inverter o sentido do símbolo de desigualdade. Neste ponto, pensamos que o conjunto solução na notação de conjunto é $\{t\mid t\leq-2\}$, e o conjunto solução na notação de intervalo é $(-\infty,-2]$.
 
-Since there are infinitely many solutions, it's impossible to literally check them all. We believe that all values of $t$ for which $t\leq-2$ are solutions. We check that one number less than $-2$ (any number, your choice) satisfies the inequality. *And* that $-2$ satisfies the inequality. *And* that one number greater than $-2$ (any number, your choice) does *not* satisfy the inequality. We choose to check the values $-10$, $-2$, and 0.
+Como há infinitas soluções, é impossível verificá-las todas literalmente. Acreditamos que todos os valores de $t$ para os quais $t\leq-2$ são soluções. Verificamos que um número menor que $-2$ (qualquer número, à sua escolha) satisfaz a inequação. *E* que $-2$ satisfaz a inequação. *E* que um número maior que $-2$ (qualquer número, à sua escolha) *não* satisfaz a inequação. Escolhemos verificar os valores $-10$, $-2$ e 0.
 
 $$
 \begin{aligned}&& -3t+5&\ge11& & \\ -3(\substitute{-10})+5&\wonder{\geq}11& -3(\substitute{-2})+5&\wonder{\geq}11& -3(\substitute{0})+5&\wonder{\geq}11 \\ 30+5&\wonder{\geq}11& 6+5&\wonder{\geq}11& 0+5&\wonder{\geq}11 \\ 35&\confirm{\geq}11& 11&\confirm{\geq}11& 5&\reject{\geq}11\end{aligned}
 $$
 
-So both $-10$ and $-2$ are solutions as expected, while 0 is not. This is evidence that our solution set is correct. Making these checks would help us catch an error if we had made one. While it certainly does take time and space to make three checks like this, it has its value.
+Assim, tanto $-10$ quanto $-2$ são soluções, como esperado, enquanto 0 não é. Isso é evidência de que nosso conjunto solução está correto. Fazer essas verificações nos ajudaria a detectar um erro, caso tivéssemos cometido algum. Embora certamente leve tempo e espaço para fazer três verificações como essas, isso tem seu valor.
 
-**Example**
+**Exemplo**
 
-Solve for $z$ in the inequality $(6z+5)-(2z-3)\gt-12$. Write the solution set in both set-builder notation and interval notation.
+Resolva para $z$ a inequação $(6z+5)-(2z-3)\gt-12$. Escreva o conjunto solução tanto na notação de conjunto quanto na notação de intervalo.
 
-Here, our first step will be simplifying the left side.
+Aqui, nossa primeira etapa será simplificar o lado esquerdo.
 
 $$
 \begin{aligned}(6z+5)-(2z-3)&\gt-12 \\ 6z+5-2z+3&\gt-12 \\ 4z+8&\gt-12 \\ 4z+8\subtractright{8}&\gt-12\subtractright{8} \\ 4z&\gt-20 \\ \divideunder{4z}{4}&\gt\divideunder{-20}{4} \\ z&\gt -5\end{aligned}
 $$
 
-Note that we divided both sides of the inequality by 4 and since this is a positive number we did *not* need to switch the direction of the inequality symbol. At this point we think that the solution set in set-builder notation is $\{z\mid z\gt-5\}$, and the solution set in interval notation is $(-5,\infty)$.
+Observe que dividimos ambos os lados da inequação por 4 e, como esse é um número positivo, *não* precisamos inverter o sentido do símbolo de desigualdade. Neste ponto, pensamos que o conjunto solução na notação de conjunto é $\{z\mid z\gt-5\}$, e o conjunto solução na notação de intervalo é $(-5,\infty)$.
 
-Since there are infinitely many solutions, it's impossible to literally check them all. We believe that all values of $z$ for which $z\gt-5$ are solutions. We check that one number less than $-5$ (any number, your choice) does *not* satisfy the inequality. *And* that $-5$ does *not* satisfy the inequality. *And* that one number greater than $-5$ (any number, your choice) *does* satisfy the inequality. We choose to check the values $-10$, $-5$, and 0.
+Como há infinitas soluções, é impossível verificá-las todas literalmente. Acreditamos que todos os valores de $z$ para os quais $z\gt-5$ são soluções. Verificamos que um número menor que $-5$ (qualquer número, à sua escolha) *não* satisfaz a inequação. *E* que $-5$ *não* satisfaz a inequação. *E* que um número maior que $-5$ (qualquer número, à sua escolha) *satisfaz* a inequação. Escolhemos verificar os valores $-10$, $-5$ e 0.
 
 $$
 \begin{aligned}(6(\substitute{-10})+5)-(2(\substitute{-10})-3)&\wonder{\gt}-12 \\ (-60+5)-(-20-3)&\wonder{\gt}-12 \\ -55-(-23)&\wonder{\gt}-12 \\ -32&\reject{\gt}-12\end{aligned}
@@ -56,52 +56,52 @@ $$
 \begin{aligned}(6(\substitute{0})+5)-(2(\substitute{0})-3)&\wonder{\gt}-12 \\ (0+5)-(0-3)&\wonder{\gt}-12 \\ 5-(-3)&\wonder{\gt}-12 \\ 8&\confirm{\gt}-12\end{aligned}
 $$
 
-So both $-10$ and $-5$ are not solutions as expected, while 0 is a solution. This is evidence that our solution set is correct. The solution set in set-builder notation is $\{z\mid z\gt-5\}$. The solution set in interval notation is $(-5,\infty)$.
+Assim, tanto $-10$ quanto $-5$ não são soluções, como esperado, enquanto 0 é uma solução. Isso é evidência de que nosso conjunto solução está correto. O conjunto solução na notação de conjunto é $\{z\mid z\gt-5\}$. O conjunto solução na notação de intervalo é $(-5,\infty)$.
 
-**Exercise**
+**Exercício**
 
-## Applications
+## Aplicações
 
-**Example**
+**Exemplo**
 
-Rate Problem
+Problema de Taxa
 
-When an experiment started, the pressure inside a gas container was 4.2 atm (one atm is the standard pressure air at sea level). As the container was heated, the pressure increased by 0.7 atm per minute. The maximum pressure the container is rated to handle is 21.7 atm. Heating must be stopped once the pressure reaches 21.7 atm. Over what time interval was the container in a safe state (meaning the pressure was less than or equal to 21.7 atm)?
+Quando um experimento começou, a pressão dentro de um recipiente de gás era de 4,2 atm (uma atm é a pressão padrão do ar ao nível do mar). À medida que o recipiente era aquecido, a pressão aumentava 0,7 atm por minuto. A pressão máxima que o recipiente suporta é de 21,7 atm. O aquecimento deve ser interrompido assim que a pressão atingir 21,7 atm. Em que intervalo de tempo o recipiente esteve em estado seguro (ou seja, a pressão era menor ou igual a 21,7 atm)?
 
-This is a situation where something had an initial value (the pressure starts at 4.2 atm) and then changed at a constant rate (it increased by 0.7 atm per minute). So we can use  the rate model formula . Except we are not exactly interested in the pressure *equaling* the final value of 21.7 atm. Instead, we are asked about when the pressure was *less than or equal to*21.7 atm. So we have the inequality:
-
-$$
-\begin{aligned}0.7t+4.2&\leq21.7 \\ 0.7t+4.2\subtractright{4.2}&\leq21.7\subtractright{4.2} \\ 0.7t&\leq17.5 \\ \divideunder{0.7t}{0.7}&\leq\divideunder{17.5}{0.7} \\ t&\leq25\end{aligned}
-$$
-
-In summary, the container was safe as long as $t\leq25$. Assuming that the time $t$ also must be greater than or equal to zero, this means $0\leq t\leq 25$. We can write this as the time interval as $[0,25]$. Thus the container was safe between 0 minutes and 25 minutes.
-
-**Example**
-
-Percent Problem
-
-The population of a certain country grew by $7\%$ over the course of the past decade. One town in this country grew in population too, but not as fast as the country did overall. Its current population is $22{,}341$. What might its population have been ten years ago?
-
-Let $x$ be the town's population from ten years ago. If the town had grown by $7\%$, then it's population would be $x + 0.07x$. But since it actually grew less quickly than $7\%$ per decade, $x + 0.07x$ would work out to more than the town's current population of $22{,}341$. So we have the inequality:
+Esta é uma situação em que algo tinha um valor inicial (a pressão começa em 4,2 atm) e depois variou a uma taxa constante (aumentou 0,7 atm por minuto). Assim, podemos usar a fórmula do modelo de taxa. Exceto que não estamos exatamente interessados na pressão *igual* ao valor final de 21,7 atm. Em vez disso, perguntamos quando a pressão era *menor ou igual a* 21,7 atm. Então temos a inequação:
 
 $$
-\begin{aligned}x + 0.07x&\gt22341 \\ 1.07x&\gt22341 \\ \divideunder{1.07x}{1.07}&\gt\divideunder{22341}{1.07} \\ x&\gt20879.4\ldots\end{aligned}
+\begin{aligned}0{,}7t+4{,}2&\leq21{,}7 \\ 0{,}7t+4{,}2\subtractright{4{,}2}&\leq21{,}7\subtractright{4{,}2} \\ 0{,}7t&\leq17{,}5 \\ \divideunder{0{,}7t}{0{,}7}&\leq\divideunder{17{,}5}{0{,}7} \\ t&\leq25\end{aligned}
 $$
 
-So the town's population from ten years ago was at least 20880.
+Em resumo, o recipiente esteve seguro enquanto $t\leq25$. Supondo que o tempo $t$ também deva ser maior ou igual a zero, isso significa $0\leq t\leq 25$. Podemos escrever isso como o intervalo de tempo $[0,25]$. Assim, o recipiente esteve seguro entre 0 minuto e 25 minutos.
+
+**Exemplo**
+
+Problema de Porcentagem
+
+A população de um certo país cresceu $7\%$ ao longo da última década. Uma cidade desse país também cresceu em população, mas não tão rápido quanto o país como um todo. Sua população atual é $22.341$. Qual poderia ter sido sua população há dez anos?
+
+Seja $x$ a população da cidade há dez anos. Se a cidade tivesse crescido $7\%$, então sua população seria $x + 0{,}07x$. Mas, como na verdade ela cresceu menos que $7\%$ por década, $x + 0{,}07x$ resultaria em mais do que a população atual da cidade, $22.341$. Então temos a inequação:
+
+$$
+\begin{aligned}x + 0{,}07x&\gt22341 \\ 1{,}07x&\gt22341 \\ \divideunder{1{,}07x}{1{,}07}&\gt\divideunder{22341}{1{,}07} \\ x&\gt20879{,}4\ldots\end{aligned}
+$$
+
+Assim, a população da cidade há dez anos era de pelo menos 20880.
 
 ##
 
-**Exercise**
+**Exercício**
 
-When solving an inequality, what are the conditions when you have to reverse the direction of the inequality symbol?
+Ao resolver uma inequação, quais são as condições em que você deve inverter o sentido do símbolo de desigualdade?
 
-**Exercise**
+**Exercício**
 
-How is the solution set to a linear inequality different from the solution set to a linear equation?
+Como o conjunto solução de uma inequação linear é diferente do conjunto solução de uma equação linear?
 
-**Exercise**
+**Exercício**
 
-If you want to check your solution set to a linear inequality, what exactly are you going to do?
+Se você quiser verificar seu conjunto solução de uma inequação linear, o que exatamente você vai fazer?
 
 ##

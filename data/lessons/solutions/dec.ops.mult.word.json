@@ -1,19 +1,19 @@
 {
   "concept": "dec.ops.mult.word",
-  "setup": "One [[item]] costs $[[unit]] and you buy [[qty]] of them.",
+  "setup": "Um [[item]] custa [[unit]] reais e você compra [[qty]] deles.",
   "steps": [
     {
       "fact": "unit",
-      "say": "The unit price is $[[unit]]."
+      "say": "O preço unitário é [[unit]] reais."
     },
     {
       "fact": "qty",
-      "say": "You buy [[qty]], so multiply the unit price by [[qty]]."
+      "say": "Você compra [[qty]], então multiplique o preço unitário por [[qty]]."
     },
     {
       "fact": "total",
-      "say": "$[[unit]] x [[qty]] = $[[total]]."
+      "say": "[[unit]] x [[qty]] = [[total]]."
     }
   ],
-  "answer": "The cost is $[[total]]."
+  "answer": "O custo é [[total]] reais."
 }

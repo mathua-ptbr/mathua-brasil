@@ -1,29 +1,29 @@
 [
   {
-    "label": "Read the prefix",
-    "section": "Read the prefix",
+    "label": "Leia o prefixo",
+    "section": "Leia o prefixo",
     "subgoals": [
-      "Relate kilo- to 1000",
-      "Relate centi- to one hundredth",
-      "Relate milli- to one thousandth"
+      "Relacione quilo- a 1000",
+      "Relacione centi- a um centésimo",
+      "Relacione mili- a um milésimo"
     ]
   },
   {
-    "label": "Move the decimal point",
-    "section": "Move the decimal point",
+    "label": "Mova a vírgula decimal",
+    "section": "Desloque a vírgula decimal",
     "subgoals": [
-      "Count the places in the power of ten",
-      "Move right for a smaller unit",
-      "Keep the digits in order"
+      "Conte as casas na potência de dez",
+      "Mova para a direita para uma unidade menor",
+      "Mantenha os algarismos em ordem"
     ]
   },
   {
-    "label": "Check the direction",
-    "section": "Check the direction",
+    "label": "Verifique a direção",
+    "section": "Verifique a direção",
     "subgoals": [
-      "Compare the size of the units",
-      "Check that the number grows when the unit shrinks",
-      "Confirm the measurement is unchanged"
+      "Compare o tamanho das unidades",
+      "Verifique que o número cresce quando a unidade diminui",
+      "Confirme que a medida não mudou"
     ]
   }
 ]

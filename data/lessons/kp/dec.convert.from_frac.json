@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convert fractions to decimals",
-    "section": "Convert Fractions to Decimals",
+    "label": "Converter frações em decimais",
+    "section": "Converter Frações em Decimais",
     "subgoals": [
-      "Divide the numerator by the denominator",
-      "Write the quotient as a decimal",
-      "Handle terminating results"
+      "Divida o numerador pelo denominador",
+      "Escreva o quociente como decimal",
+      "Lidar com resultados exatos"
     ]
   },
   {
-    "label": "Convert a fraction to a decimal",
-    "section": "Convert a Fraction to a Decimal",
+    "label": "Converter uma fração em decimal",
+    "section": "Converter uma Fração em um Decimal",
     "subgoals": [
-      "Set up the long division",
-      "Place the decimal point",
-      "State the decimal value"
+      "Montar a divisão longa",
+      "Posicionar a vírgula decimal",
+      "Indicar o valor decimal"
     ]
   },
   {
-    "label": "Repeating decimals",
-    "section": "Repeating Decimals",
+    "label": "Dízimas periódicas",
+    "section": "Dízimas Periódicas",
     "subgoals": [
-      "Recognize a repeating quotient",
-      "Use the bar notation",
-      "Compare repeating decimals"
+      "Reconhecer um quociente periódico",
+      "Usar a notação de barra",
+      "Comparar dízimas periódicas"
     ]
   }
 ]

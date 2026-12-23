@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two increases",
-    "section": "Two increases",
+    "label": "Dois aumentos",
+    "section": "Dois aumentos",
     "subgoals": [
-      "Identify the given information for two increases.",
-      "Apply the relationship in two increases.",
-      "Check the result against the original successive percentage change problem."
+      "Identificar as informações dadas para dois aumentos.",
+      "Aplicar a relação em dois aumentos.",
+      "Conferir o resultado com o problema original de variação percentual sucessiva."
     ]
   },
   {
-    "label": "Increase then decrease",
-    "section": "Increase then decrease",
+    "label": "Aumento seguido de redução",
+    "section": "Aumento seguido de redução",
     "subgoals": [
-      "Identify the given information for increase then decrease.",
-      "Apply the relationship in increase then decrease.",
-      "Check the result against the original successive percentage change problem."
+      "Identificar as informações dadas para aumento seguido de redução.",
+      "Aplicar a relação em aumento seguido de redução.",
+      "Conferir o resultado com o problema original de variação percentual sucessiva."
     ]
   },
   {
-    "label": "The net multiplier",
-    "section": "The net multiplier",
+    "label": "O fator multiplicativo líquido",
+    "section": "O fator multiplicativo líquido",
     "subgoals": [
-      "Identify the given information for the net multiplier.",
-      "Apply the relationship in the net multiplier.",
-      "Check the result against the original successive percentage change problem."
+      "Identificar as informações dadas para o fator multiplicativo líquido.",
+      "Aplicar a relação no fator multiplicativo líquido.",
+      "Conferir o resultado com o problema original de variação percentual sucessiva."
     ]
   }
 ]

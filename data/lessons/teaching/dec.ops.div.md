@@ -1,212 +1,212 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo proveniente de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction), de Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 5.2 Decimal Operations
+## 5.2 Operações com decimais
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Add and subtract decimals
-- Multiply decimals
-- Divide decimals
-- Use decimals in money applications
+- Adicionar e subtrair decimais
+- Multiplicar decimais
+- Dividir decimais
+- Usar decimais em aplicações com dinheiro
 
-### Add and Subtract Decimals
+### Adicionar e subtrair decimais
 
-Let’s take one more look at the lunch order from the start of Decimals, this time noticing how the numbers were added together.
+Vamos dar mais uma olhada no pedido de almoço do início de Decimais, desta vez observando como os números foram somados.
 
-All three items (sandwich, water, tax) were priced in dollars and cents, so we lined up the dollars under the dollars and the cents under the cents, with the decimal points lined up between them. Then we just added each column, as if we were adding whole numbers. By lining up decimals this way, we can add or subtract the corresponding place values just as we did with whole numbers.
+Todos os três itens (sanduíche, água, imposto) tinham preços em reais e centavos, então alinhamos os reais sob os reais e os centavos sob os centavos, com as vírgulas decimais alinhadas entre eles. Depois, apenas somamos cada coluna, como se estivéssemos somando números inteiros. Ao alinhar os decimais dessa forma, podemos adicionar ou subtrair os valores posicionais correspondentes exatamente como fizemos com números inteiros.
 
-### How To
+### Como fazer
 
-#### Add or subtract decimals.
+#### Adicionar ou subtrair decimais.
 
-1.  Step 1. Write the numbers vertically so the decimal points line up.
-2.  Step 2. Use zeros as place holders, as needed.
-3.  Step 3. Add or subtract the numbers as if they were whole numbers. Then place the decimal in the answer under the decimal points in the given numbers.
+1.  Passo 1. Escreva os números na vertical de modo que as vírgulas decimais fiquem alinhadas.
+2.  Passo 2. Use zeros como espaços reservados, conforme necessário.
+3.  Passo 3. Adicione ou subtraia os números como se fossem números inteiros. Em seguida, coloque a vírgula decimal na resposta sob as vírgulas decimais dos números dados.
 
-### Example 5.11
+### Exemplo 5.11
 
-Add: $3.7 + 12.4.$
+Adicione: $3{,}7 + 12{,}4.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-|  | $3.7 + 12.4$ |
-| Write the numbers vertically so the decimal points line up. | \$\begin{array}{r}
+|  | $3{,}7 + 12{,}4$ |
+| Escreva os números na vertical de modo que as vírgulas decimais fiquem alinhadas. | \$\begin{array}{r}
 3.7 \\
 \underset{\text{\_\_\_\_\_}}{+12.4}
 \end{array}\$ |
-| Place holders are not needed since both numbers have the same number of decimal places. |  |
-| Add the numbers as if they were whole numbers. Then place the decimal in the answer under the decimal points in the given numbers. | \$\begin{array}{r}
+| Não são necessários espaços reservados, pois ambos os números têm a mesma quantidade de casas decimais. |  |
+| Adicione os números como se fossem números inteiros. Em seguida, coloque a vírgula decimal na resposta sob as vírgulas decimais dos números dados. | \$\begin{array}{r}
 {\overset{1}{3}.7} \\
 \underset{\text{\_\_\_\_\_}}{+12.4} \\
 16.1
 \end{array}\$ |
 
-### Try It 5.21
+### Tente 5.21
 
-Add: $5.7 + 11.9.$
+Adicione: $5{,}7 + 11{,}9.$
 
-### Try It 5.22
+### Tente 5.22
 
-Add: $18.32 + 14.79.$
+Adicione: $18{,}32 + 14{,}79.$
 
-### Example 5.12
+### Exemplo 5.12
 
-Add: $23.5 + 41.38.$
+Adicione: $23{,}5 + 41{,}38.$
 
-#### Solution
-
-|  |  |
-|----|----|
-|  | $23.5 + 41.38$ |
-| Write the numbers vertically so the decimal points line up. |  |
-| Place 0 as a place holder after the 5 in 23.5, so that both numbers have two decimal places. |  |
-| Add the numbers as if they were whole numbers. Then place the decimal in the answer under the decimal points in the given numbers. |  |
-
-### Try It 5.23
-
-Add: $4.8 + 11.69.$
-
-### Try It 5.24
-
-Add: $5.123 + 18.47.$
-
-How much change would you get if you handed the cashier a $\text{\$20}$ bill for a $\text{\$14.65}$ purchase? We will show the steps to calculate this in the next example.
-
-### Example 5.13
-
-Subtract: $20 - 14.65.$
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-|  | $20 - 14.65$ |
-| Write the numbers vertically so the decimal points line up. Remember 20 is a whole number, so place the decimal point after the 0. |  |
-| Place two zeros after the decimal point in 20, as place holders so that both numbers have two decimal places. |  |
-| Subtract the numbers as if they were whole numbers. Then place the decimal in the answer under the decimal points in the given numbers. |  |
+|  | $23{,}5 + 41{,}38$ |
+| Escreva os números na vertical de modo que as vírgulas decimais fiquem alinhadas. |  |
+| Coloque 0 como espaço reservado depois do 5 em 23.5, para que ambos os números tenham duas casas decimais. |  |
+| Adicione os números como se fossem números inteiros. Em seguida, coloque a vírgula decimal na resposta sob as vírgulas decimais dos números dados. |  |
 
-### Try It 5.25
+### Tente 5.23
 
-Subtract:
+Adicione: $4{,}8 + 11{,}69.$
 
-$10 - 9.58.$
+### Tente 5.24
 
-### Try It 5.26
+Adicione: $5{,}123 + 18{,}47.$
 
-Subtract:
+Quanto de troco você receberia se entregasse ao caixa uma nota de $\text{\$20}$ por uma compra de $\text{\$14.65}$? Mostraremos os passos para calcular isso no próximo exemplo.
 
-$50 - 37.42.$
+### Exemplo 5.13
 
-### Example 5.14
+Subtraia: $20 - 14{,}65.$
 
-Subtract: $2.51 - 7.4.$
-
-#### Solution
-
-If we subtract 7.4 from 2.51, the answer will be negative since $7.4 > 2.51.$ To subtract easily, we can subtract 2.51 from 7.4. Then we will place the negative sign in the result.  
+#### Solução
 
 |  |  |
 |----|----|
-|  | $2.51 - 7.4$ |
-| Write the numbers vertically so the decimal points line up. |  |
-| Place zero after the 4 in 7.4 as a place holder, so that both numbers have two decimal places. |  |
-| Subtract and place the decimal in the answer. |  |
-| Remember that we are really subtracting $2.51 - 7.4$ so the answer is negative. | $2.51 - 7.4 = - 4.89$ |
+|  | $20 - 14{,}65$ |
+| Escreva os números na vertical de modo que as vírgulas decimais fiquem alinhadas. Lembre-se de que 20 é um número inteiro, então coloque a vírgula decimal depois do 0. |  |
+| Coloque dois zeros depois da vírgula decimal em 20, como espaços reservados, para que ambos os números tenham duas casas decimais. |  |
+| Subtraia os números como se fossem números inteiros. Em seguida, coloque a vírgula decimal na resposta sob as vírgulas decimais dos números dados. |  |
 
-### Try It 5.27
+### Tente 5.25
 
-Subtract: $4.77 - 6.3.$
+Subtraia:
 
-### Try It 5.28
+$10 - 9{,}58.$
 
-Subtract: $8.12 - 11.7.$
+### Tente 5.26
 
-### Multiply Decimals
+Subtraia:
 
-Multiplying decimals is very much like multiplying whole numbers, we just have to determine where to place the decimal point. The procedure for multiplying decimals will make sense if we first review multiplying fractions.
+$50 - 37{,}42.$
 
-Do you remember how to multiply fractions? To multiply fractions, you multiply the numerators and then multiply the denominators.
+### Exemplo 5.14
 
-So let’s see what we would get as the product of decimals by converting them to fractions first. We will do two examples side-by-side in Table 5.3. Look for a pattern.
+Subtraia: $2{,}51 - 7{,}4.$
+
+#### Solução
+
+Se subtrairmos 7.4 de 2.51, a resposta será negativa, pois $7{,}4 > 2{,}51.$ Para subtrair com facilidade, podemos subtrair 2.51 de 7.4. Em seguida, colocaremos o sinal negativo no resultado.  
+
+|  |  |
+|----|----|
+|  | $2{,}51 - 7{,}4$ |
+| Escreva os números na vertical de modo que as vírgulas decimais fiquem alinhadas. |  |
+| Coloque zero depois do 4 em 7.4 como espaço reservado, para que ambos os números tenham duas casas decimais. |  |
+| Subtraia e coloque a vírgula decimal na resposta. |  |
+| Lembre-se de que estamos realmente subtraindo $2{,}51 - 7{,}4$, então a resposta é negativa. | $2{,}51 - 7{,}4 = - 4{,}89$ |
+
+### Tente 5.27
+
+Subtraia: $4{,}77 - 6{,}3.$
+
+### Tente 5.28
+
+Subtraia: $8{,}12 - 11{,}7.$
+
+### Multiplicar decimais
+
+Multiplicar decimais é muito parecido com multiplicar números inteiros; só precisamos determinar onde colocar a vírgula decimal. O procedimento para multiplicar decimais fará sentido se primeiro revisarmos a multiplicação de frações.
+
+Você se lembra de como multiplicar frações? Para multiplicar frações, você multiplica os numeradores e depois multiplica os denominadores.
+
+Então vamos ver o que obteríamos como produto de decimais convertendo-os primeiro em frações. Faremos dois exemplos lado a lado na Tabela 5.3. Procure um padrão.
 
 |  | A | B |
 |----|----|----|
-|  | $(0.3)(0.7)$ | $(0.2)(0.46)$ |
-| Convert to fractions. | $\left( \frac{3}{10} \right)\left( \frac{7}{10} \right)$ | $\left( \frac{2}{10} \right)\left( \frac{46}{100} \right)$ |
-| Multiply. | $\frac{21}{100}$ | $\frac{92}{1000}$ |
-| Convert back to decimals. | 0.21 | 0.092 |
+|  | $(0{,}3)(0{,}7)$ | $(0{,}2)(0{,}46)$ |
+| Converta em frações. | $\left( \frac{3}{10} \right)\left( \frac{7}{10} \right)$ | $\left( \frac{2}{10} \right)\left( \frac{46}{100} \right)$ |
+| Multiplique. | $\frac{21}{100}$ | $\frac{92}{1000}$ |
+| Converta de volta em decimais. | 0,21 | 0,092 |
 
-Table 5.3
+Tabela 5.3
 
-There is a pattern that we can use. In A, we multiplied two numbers that each had one decimal place, and the product had two decimal places. In B, we multiplied a number with one decimal place by a number with two decimal places, and the product had three decimal places.
+Há um padrão que podemos usar. Em A, multiplicamos dois números que tinham cada um uma casa decimal, e o produto tinha duas casas decimais. Em B, multiplicamos um número com uma casa decimal por um número com duas casas decimais, e o produto tinha três casas decimais.
 
-How many decimal places would you expect for the product of $(0.01)(0.004)?$ If you said “five”, you recognized the pattern. When we multiply two numbers with decimals, we count all the decimal places in the factors, in this case two plus three, to get the number of decimal places in the product, in this case five.
+Quantas casas decimais você esperaria para o produto de $(0{,}01)(0{,}004)?$ Se você disse "cinco", reconheceu o padrão. Quando multiplicamos dois números com decimais, contamos todas as casas decimais dos fatores, neste caso duas mais três, para obter o número de casas decimais do produto, neste caso cinco.
 
-Once we know how to determine the number of digits after the decimal point, we can multiply decimal numbers without converting them to fractions first. The number of decimal places in the product is the sum of the number of decimal places in the factors.
+Depois de sabermos determinar o número de algarismos após a vírgula decimal, podemos multiplicar números decimais sem convertê-los primeiro em frações. O número de casas decimais do produto é a soma do número de casas decimais dos fatores.
 
-The rules for multiplying positive and negative numbers apply to decimals, too, of course.
+As regras para multiplicar números positivos e negativos também se aplicam aos decimais, é claro.
 
-### Multiplying Two Numbers
+### Multiplicar dois números
 
-When multiplying two numbers,
+Ao multiplicar dois números,
 
-- if their signs are the same, the product is positive.
-- if their signs are different, the product is negative.
+- se os sinais forem iguais, o produto é positivo.
+- se os sinais forem diferentes, o produto é negativo.
 
-When you multiply signed decimals, first determine the sign of the product and then multiply as if the numbers were both positive. Finally, write the product with the appropriate sign.
+Ao multiplicar decimais com sinal, primeiro determine o sinal do produto e depois multiplique como se os números fossem ambos positivos. Por fim, escreva o produto com o sinal apropriado.
 
-### How To
+### Como fazer
 
-#### Multiply decimal numbers.
+#### Multiplicar números decimais.
 
-1.  Step 1. Determine the sign of the product.
-2.  Step 2. Write the numbers in vertical format, lining up the numbers on the right.
-3.  Step 3. Multiply the numbers as if they were whole numbers, temporarily ignoring the decimal points.
-4.  Step 4. Place the decimal point. The number of decimal places in the product is the sum of the number of decimal places in the factors. If needed, use zeros as placeholders.
-5.  Step 5. Write the product with the appropriate sign.
+1.  Passo 1. Determine o sinal do produto.
+2.  Passo 2. Escreva os números no formato vertical, alinhando os números à direita.
+3.  Passo 3. Multiplique os números como se fossem números inteiros, ignorando temporariamente as vírgulas decimais.
+4.  Passo 4. Coloque a vírgula decimal. O número de casas decimais do produto é a soma do número de casas decimais dos fatores. Se necessário, use zeros como espaços reservados.
+5.  Passo 5. Escreva o produto com o sinal apropriado.
 
-### Example 5.15
+### Exemplo 5.15
 
-Multiply: ${(3.9)}{(4.075)}.$
+Multiplique: ${(3{,}9)}{(4{,}075)}.$
 
-#### Solution
-
-|  |  |
-|----|----|
-|  | $(3.9)(4.075)$ |
-| Determine the sign of the product. The signs are the same. | The product will be positive. |
-| Write the numbers in vertical format, lining up the numbers on the right. |  |
-| Multiply the numbers as if they were whole numbers, temporarily ignoring the decimal points. |  |
-| Place the decimal point. Add the number of decimal places in the factors $(1 + 3\text{).}$ Place the decimal point 4 places from the right. |  |
-| The product is positive. | $(3.9)(4.075) = 15.8925$ |
-
-### Try It 5.29
-
-Multiply: $4.5(6.107\text{).}$
-
-### Try It 5.30
-
-Multiply: $10.79(8.12\text{).}$
-
-### Example 5.16
-
-Multiply: $(-8.2)\text{(}5.19\text{).}$
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-|  | $(-8.2)(5.19)$ |
-| The signs are different. | The product will be negative. |
-| Write in vertical format, lining up the numbers on the right. | \$\begin{array}{r}
+|  | $(3{,}9)(4{,}075)$ |
+| Determine o sinal do produto. Os sinais são iguais. | O produto será positivo. |
+| Escreva os números no formato vertical, alinhando os números à direita. |  |
+| Multiplique os números como se fossem números inteiros, ignorando temporariamente as vírgulas decimais. |  |
+| Coloque a vírgula decimal. Some o número de casas decimais dos fatores $(1 + 3\text{).}$ Coloque a vírgula decimal a 4 casas da direita. |  |
+| O produto é positivo. | $(3{,}9)(4{,}075) = 15{,}8925$ |
+
+### Tente 5.29
+
+Multiplique: $4{,}5(6{,}107\text{).}$
+
+### Tente 5.30
+
+Multiplique: $10{,}79(8{,}12\text{).}$
+
+### Exemplo 5.16
+
+Multiplique: $(-8{,}2)\text{(}5{,}19\text{).}$
+
+#### Solução
+
+|  |  |
+|----|----|
+|  | $(-8{,}2)(5{,}19)$ |
+| Os sinais são diferentes. | O produto será negativo. |
+| Escreva no formato vertical, alinhando os números à direita. | \$\begin{array}{r}
 5.19 \\
 \underset{\text{\_\_\_\_\_}}{\times 8.2}
 \end{array}\$ |
-| Multiply. | \$\begin{matrix}
+| Multiplique. | \$\begin{matrix}
 5.19 \\
 \underset{\text{\_\_\_\_\_}}{\times 8.2} \\
 1038 \\
@@ -220,25 +220,25 @@ Multiply: $(-8.2)\text{(}5.19\text{).}$
 \underset{\text{\_\_\_\_\_}}{4152} \\
 42.558
 \end{matrix}\$ |
-| The product is negative. | $(-8.2)(5.19) = -42.558$ |
+| O produto é negativo. | $(-8{,}2)(5{,}19) = -42{,}558$ |
 
-### Try It 5.31
+### Tente 5.31
 
-Multiply: $(4.63)(-2.9)\text{.}$
+Multiplique: $(4{,}63)(-2{,}9)\text{.}$
 
-### Try It 5.32
+### Tente 5.32
 
-Multiply: $(-7.78)(4.9)\text{.}$
+Multiplique: $(-7{,}78)(4{,}9)\text{.}$
 
-In the next example, we’ll need to add several placeholder zeros to properly place the decimal point.
+No próximo exemplo, precisaremos adicionar vários zeros como espaços reservados para posicionar corretamente a vírgula decimal.
 
-### Example 5.17
+### Exemplo 5.17
 
-Multiply: $(0.03)\text{(}0.045\text{).}$
+Multiplique: $(0{,}03)\text{(}0{,}045\text{).}$
 
-#### Solution
+#### Solução
 
-<table class="unnumbered unstyled" data-id="eip-id1168469489639" data-label="" data-summary="The first line says 0.03 times 0.045. The next line says, “The product is positive.” Then, “Write in vertical format, lining up the numbers on the right,” and shows a vertical multiplication problem with 0.045 times 0.03. The next line says to multiply and shows 0.045 above 0.03 with a line beneath the numbers. Below the line is 135. The next line says, “The decimal point must be 5 places from the right.” It shows that 0.045 has three places and 0.03 has two places. The next line says, “Add zeros as needed to get the 5 places.” It then shows the entire vertical multiplication problem with 0.00135 at the bottom. The added zeros are in red and there is an arrow from after the 5 to where the decimal point is. The last line says, “The product is positive,” and shows that 0.03 times 0.045 equals 0.00135." role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168469489639" data-label="" data-summary="A primeira linha diz 0,03 vezes 0,045. A linha seguinte diz: “O produto é positivo.” Em seguida, “Escreva no formato vertical, alinhando os números à direita”, e mostra um problema de multiplicação vertical com 0,045 vezes 0,03. A linha seguinte diz para multiplicar e mostra 0,045 acima de 0,03 com uma linha sob os números. Abaixo da linha está 135. A linha seguinte diz: “A vírgula decimal deve estar a 5 casas da direita.” Mostra que 0,045 tem três casas e 0,03 tem duas casas. A linha seguinte diz: “Adicione zeros conforme necessário para obter as 5 casas.” Em seguida, mostra todo o problema de multiplicação vertical com 0,00135 na parte inferior. Os zeros adicionados estão em vermelho e há uma seta de depois do 5 até onde está a vírgula decimal. A última linha diz: “O produto é positivo”, e mostra que 0,03 vezes 0,045 é igual a 0,00135." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -246,45 +246,45 @@ Multiply: $(0.03)\text{(}0.045\text{).}$
 <tbody>
 <tr>
 <td></td>
-<td>$(0.03)(0.045)$</td>
+<td>$(0{,}03)(0{,}045)$</td>
 </tr>
 <tr>
-<td>The product is positive.</td>
+<td>O produto é positivo.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write in vertical format, lining up the numbers on the right.</td>
+<td>Escreva no formato vertical, alinhando os números à direita.</td>
 <td></td>
 </tr>
 <tr>
-<td>Multiply.</td>
+<td>Multiplique.</td>
 <td></td>
 </tr>
 <tr>
 <td><br />
-Add zeros as needed to get the 5 places.</td>
+Adicione zeros conforme necessário para obter as 5 casas.</td>
 <td></td>
 </tr>
 <tr>
-<td>The product is positive.</td>
-<td>$(0.03)(0.045) = 0.00135$</td>
+<td>O produto é positivo.</td>
+<td>$(0{,}03)(0{,}045) = 0{,}00135$</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 5.33
+### Tente 5.33
 
-Multiply: $(0.04)(0.087)\text{.}$
+Multiplique: $(0{,}04)(0{,}087)\text{.}$
 
-### Try It 5.34
+### Tente 5.34
 
-Multiply: $(0.09)(0.067)\text{.}$
+Multiplique: $(0{,}09)(0{,}067)\text{.}$
 
-#### Multiply by Powers of 10
+#### Multiplicar por potências de 10
 
-In many fields, especially in the sciences, it is common to multiply decimals by powers of 10. Let’s see what happens when we multiply 1.9436 by some powers of 10.
+Em muitas áreas, especialmente nas ciências, é comum multiplicar decimais por potências de 10. Vamos ver o que acontece quando multiplicamos 1,9436 por algumas potências de 10.
 
-Look at the results without the final zeros. Do you notice a pattern?
+Observe os resultados sem os zeros finais. Você percebe um padrão?
 
 \$\qquad\begin{array}{lcl}
 {1.9436(10)} & = & 19.436 \\
@@ -292,170 +292,170 @@ Look at the results without the final zeros. Do you notice a pattern?
 {1.9436(1000)} & = & 1943.6
 \end{array}\$
 
-The number of places that the decimal point moved is the same as the number of zeros in the power of ten. Table 5.4 summarizes the results.
+O número de casas que a vírgula decimal se deslocou é o mesmo que o número de zeros na potência de dez. A Tabela 5.4 resume os resultados.
 
-| Multiply by | Number of zeros | Number of places decimal point moves |
+| Multiplicar por | Número de zeros | Número de casas que a vírgula decimal se desloca |
 |-------------|-----------------|--------------------------------------|
-| 10      | 1           | 1 place to the right             |
-| 100     | 2           | 2 places to the right            |
-| 1,000   | 3           | 3 places to the right            |
-| 10,000  | 4           | 4 places to the right            |
+| 10      | 1           | 1 casa para a direita             |
+| 100     | 2           | 2 casas para a direita            |
+| 1.000   | 3           | 3 casas para a direita            |
+| 10.000  | 4           | 4 casas para a direita            |
 
-Table 5.4
+Tabela 5.4
 
-We can use this pattern as a shortcut to multiply by powers of ten instead of multiplying using the vertical format. We can count the zeros in the power of 10 and then move the decimal point that same of places to the right.
+Podemos usar esse padrão como um atalho para multiplicar por potências de dez, em vez de multiplicar usando o formato vertical. Podemos contar os zeros na potência de 10 e depois deslocar a vírgula decimal esse mesmo número de casas para a direita.
 
-So, for example, to multiply 45.86 by 100, move the decimal point 2 places to the right.
+Assim, por exemplo, para multiplicar 45,86 por 100, desloque a vírgula decimal 2 casas para a direita.
 
-Sometimes when we need to move the decimal point, there are not enough decimal places. In that case, we use zeros as placeholders. For example, let’s multiply 2.4 by 100. We need to move the decimal point 2 places to the right. Since there is only one digit to the right of the decimal point, we must write a 0 in the hundredths place.
+Às vezes, quando precisamos deslocar a vírgula decimal, não há casas decimais suficientes. Nesse caso, usamos zeros como espaços reservados. Por exemplo, vamos multiplicar 2,4 por 100. Precisamos deslocar a vírgula decimal 2 casas para a direita. Como há apenas um algarismo à direita da vírgula decimal, devemos escrever um 0 na casa dos centésimos.
 
-### How To
+### Como fazer
 
-#### Multiply a decimal by a power of 10.
+#### Multiplicar um decimal por uma potência de 10.
 
-1.  Step 1. Move the decimal point to the right the same number of places as the number of zeros in the power of 10.
-2.  Step 2. Write zeros at the end of the number as placeholders if needed.
+1.  Passo 1. Desloque a vírgula decimal para a direita o mesmo número de casas que o número de zeros na potência de 10.
+2.  Passo 2. Escreva zeros no final do número como espaços reservados, se necessário.
 
-### Example 5.18
+### Exemplo 5.18
 
-Multiply 5.63 by factors of (a)10 (b)100(c)1000.
+Multiplique 5,63 por fatores de (a)10 (b)100(c)1000.
 
-#### Solution
+#### Solução
 
-By looking at the number of zeros in the multiple of ten, we see the number of places we need to move the decimal to the right.
+Observando o número de zeros no múltiplo de dez, vemos o número de casas que precisamos deslocar a vírgula decimal para a direita.
 
 |  |  |
 |----|----|
 | (a) |  |
-|  | $56.3(10)$ |
-| There is 1 zero in 10, so move the decimal point 1 place to the right. |  |
-|  | 56.3 |
+|  | $56{,}3(10)$ |
+| Há 1 zero em 10, então desloque a vírgula decimal 1 casa para a direita. |  |
+|  | 56,3 |
 
 |  |  |
 |----|----|
 | (b) |  |
-|  | $5.63(100)$ |
-| There are 2 zeros in 100, so move the decimal point 2 places to the right. |  |
+|  | $5{,}63(100)$ |
+| Há 2 zeros em 100, então desloque a vírgula decimal 2 casas para a direita. |  |
 |  | 563 |
 
 |  |  |
 |----|----|
 | (c) |  |
-|  | $5.63(1000)$ |
-| There are 3 zeros in 1000, so move the decimal point 3 places to the right. |  |
-| A zero must be added at the end. | 5,630 |
+|  | $5{,}63(1000)$ |
+| Há 3 zeros em 1000, então desloque a vírgula decimal 3 casas para a direita. |  |
+| Um zero deve ser adicionado no final. | 5.630 |
 
-### Try It 5.35
+### Tente 5.35
 
-Multiply 2.58 by factors of (a)10 (b)100 (c)1000.
+Multiplique 2,58 por fatores de (a)10 (b)100 (c)1000.
 
-### Try It 5.36
+### Tente 5.36
 
-Multiply 14.2 by factors of (a)10 (b)100 (c)1000.
+Multiplique 14,2 por fatores de (a)10 (b)100 (c)1000.
 
-### Divide Decimals
+### Dividir decimais
 
-Just as with multiplication, division of decimals is very much like dividing whole numbers. We just have to figure out where the decimal point must be placed.
+Assim como na multiplicação, a divisão de decimais é muito parecida com a divisão de números inteiros. Só precisamos descobrir onde a vírgula decimal deve ser colocada.
 
-To understand decimal division, let’s consider the multiplication problem
-
-$$
-(0.2)(4) = 0.8
-$$
-
-Remember, a multiplication problem can be rephrased as a division problem. So we can write
+Para entender a divisão de decimais, vamos considerar o problema de multiplicação
 
 $$
-0.8 \div 4 = 0.2
+(0{,}2)(4) = 0{,}8
 $$
 
-We can think of this as “If we divide 8 tenths into four groups, how many are in each group?” Figure 5.5 shows that there are four groups of two-tenths in eight-tenths. So $0.8 \div 4 = 0.2.$
+Lembre-se: um problema de multiplicação pode ser reescrito como um problema de divisão. Então podemos escrever
 
-![A number line is shown with 0, 0.2, 0.4, 0.6, 0.8, and 1. There are braces showing a distance of 0.2 between each adjacent set of 2 numbers.](/diagrams/arithmetic/decimal-number-line.svg)
+$$
+0{,}8 \div 4 = 0{,}2
+$$
 
-*Figure 5.5*
+Podemos pensar nisso como "Se dividirmos 8 décimos em quatro grupos, quantos há em cada grupo?" A Figura 5.5 mostra que há quatro grupos de dois décimos em oito décimos. Então $0{,}8 \div 4 = 0{,}2.$
 
-Using long division notation, we would write
+![Uma reta numérica é mostrada com 0, 0,2, 0,4, 0,6, 0,8 e 1. Há chaves mostrando uma distância de 0,2 entre cada par adjacente de 2 números.](/diagrams/arithmetic/decimal-number-line.svg)
 
-Notice that the decimal point in the quotient is directly above the decimal point in the dividend.
+*Figura 5.5*
 
-To divide a decimal by a whole number, we place the decimal point in the quotient above the decimal point in the dividend and then divide as usual. Sometimes we need to use extra zeros at the end of the dividend to keep dividing until there is no remainder.
+Usando a notação de divisão longa, escreveríamos
 
-### How To
+Observe que a vírgula decimal no quociente está diretamente acima da vírgula decimal no dividendo.
 
-#### Divide a decimal by a whole number.
+Para dividir um decimal por um número inteiro, colocamos a vírgula decimal no quociente acima da vírgula decimal no dividendo e depois dividimos como de costume. Às vezes, precisamos usar zeros extras no final do dividendo para continuar dividindo até que não haja resto.
 
-1.  Step 1. Write as long division, placing the decimal point in the quotient above the decimal point in the dividend.
-2.  Step 2. Divide as usual.
+### Como fazer
 
-### Example 5.19
+#### Dividir um decimal por um número inteiro.
 
-Divide: $0.12 \div 3.$
+1.  Passo 1. Escreva como divisão longa, colocando a vírgula decimal no quociente acima da vírgula decimal no dividendo.
+2.  Passo 2. Divida como de costume.
 
-#### Solution
+### Exemplo 5.19
+
+Divida: $0{,}12 \div 3.$
+
+#### Solução
 
 |  |  |
 |----|----|
-|  | $0.12 \div 3$ |
-| Write as long division, placing the decimal point in the quotient above the decimal point in the dividend. |  |
-| Divide as usual. Since 3 does not go into 0 or 1 we use zeros as placeholders. |  |
-|  | $0.12 \div 3 = 0.04$ |
+|  | $0{,}12 \div 3$ |
+| Escreva como divisão longa, colocando a vírgula decimal no quociente acima da vírgula decimal no dividendo. |  |
+| Divida como de costume. Como 3 não cabe em 0 nem em 1, usamos zeros como espaços reservados. |  |
+|  | $0{,}12 \div 3 = 0{,}04$ |
 
-### Try It 5.37
+### Tente 5.37
 
-Divide: $0.28 \div 4.$
+Divida: $0{,}28 \div 4.$
 
-### Try It 5.38
+### Tente 5.38
 
-Divide: $0.56 \div 7.$
+Divida: $0{,}56 \div 7.$
 
-In everyday life, we divide whole numbers into decimals, money, to find the price of one item. For example, suppose a case of 24 water bottles cost $\text{\$3.99}.$ To find the price per water bottle, we would divide $\text{\$3.99}$ by 24, and round the answer to the nearest cent (hundredth).
+Na vida cotidiana, dividimos números inteiros em decimais, dinheiro, para encontrar o preço de um item. Por exemplo, suponha que um engradado de 24 garrafas de água custe $\text{\$3.99}.$ Para encontrar o preço por garrafa de água, dividiríamos $\text{\$3.99}$ por 24 e arredondaríamos a resposta para o centavo mais próximo (centésimo).
 
-### Example 5.20
+### Exemplo 5.20
 
-Divide: $\text{\$3.99} \div 24.$
+Divida: $\text{\$3.99} \div 24.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\$ 3.99 \div 24$ |
-| Place the decimal point in the quotient above the decimal point in the dividend. |  |
-| Divide as usual. When do we stop? Since this division involves money, we round it to the nearest cent (hundredth). To do this, we must carry the division to the thousandths place. |  |
-| Round to the nearest cent. | $\$ 0.166 \approx \$ 0.17$ |
+| Coloque a vírgula decimal no quociente acima da vírgula decimal no dividendo. |  |
+| Divida como de costume. Quando paramos? Como essa divisão envolve dinheiro, arredondamos para o centavo mais próximo (centésimo). Para fazer isso, devemos levar a divisão até a casa dos milésimos. |  |
+| Arredonde para o centavo mais próximo. | $\$ 0.166 \approx \$ 0.17$ |
 |  | $\$ 3.99 \div 24 \approx \$ 0.17$ |
 
-This means the price per bottle is 17 cents.
+Isso significa que o preço por garrafa é 17 centavos.
 
-### Try It 5.39
+### Tente 5.39
 
-Divide: $\text{\$6.99} \div 36.$
+Divida: $\text{\$6.99} \div 36.$
 
-### Try It 5.40
+### Tente 5.40
 
-Divide: $\text{\$4.99} \div 12.$
+Divida: $\text{\$4.99} \div 12.$
 
-#### Divide a Decimal by Another Decimal
+#### Dividir um decimal por outro decimal
 
-So far, we have divided a decimal by a whole number. What happens when we divide a decimal by another decimal? Let’s look at the same multiplication problem we looked at earlier, but in a different way.
-
-$$
-(0.2)(4) = 0.8
-$$
-
-Remember, again, that a multiplication problem can be rephrased as a division problem. This time we ask, “How many times does 0.2 go into $0.8\text{?”}$ Because $(0.2)(4) = 0.8,$ we can say that 0.2 goes into 0.8 four times. This means that 0.8 divided by 0.2 is 4.
+Até agora, dividimos um decimal por um número inteiro. O que acontece quando dividimos um decimal por outro decimal? Vamos olhar o mesmo problema de multiplicação que vimos antes, mas de uma maneira diferente.
 
 $$
-0.8 \div 0.2 = 4
+(0{,}2)(4) = 0{,}8
 $$
 
-We would get the same answer, 4, if we divide 8 by 2, both whole numbers. Why is this so? Let’s think about the division problem as a fraction.
+Lembre-se, novamente, de que um problema de multiplicação pode ser reescrito como um problema de divisão. Desta vez perguntamos: "Quantas vezes 0,2 cabe em $0{,}8\text{?"}$ Como $(0{,}2)(4) = 0{,}8,$ podemos dizer que 0,2 cabe em 0,8 quatro vezes. Isso significa que 0,8 dividido por 0,2 é 4.
+
+$$
+0{,}8 \div 0{,}2 = 4
+$$
+
+Obteríamos a mesma resposta, 4, se dividíssemos 8 por 2, ambos números inteiros. Por que isso acontece? Vamos pensar no problema de divisão como uma fração.
 
 $$
 \begin{matrix}
-\frac{0.8}{0.2} \\
+\frac{0{,}8}{0{,}2} \\
  \\
-\frac{(0.8)10}{(0.2)10} \\
+\frac{(0{,}8)10}{(0{,}2)10} \\
  \\
 \frac{8}{2} \\
  \\
@@ -463,49 +463,49 @@ $$
 \end{matrix}
 $$
 
-We multiplied the numerator and denominator by 10 and ended up just dividing 8 by 4. To divide decimals, we multiply both the numerator and denominator by the same power of 10 to make the denominator a whole number. Because of the Equivalent Fractions Property, we haven’t changed the value of the fraction. The effect is to move the decimal points in the numerator and denominator the same number of places to the right.
+Multiplicamos o numerador e o denominador por 10 e acabamos apenas dividindo 8 por 4. Para dividir decimais, multiplicamos tanto o numerador quanto o denominador pela mesma potência de 10 para tornar o denominador um número inteiro. Por causa da Propriedade das Frações Equivalentes, não alteramos o valor da fração. O efeito é deslocar as vírgulas decimais no numerador e no denominador o mesmo número de casas para a direita.
 
-We use the rules for dividing positive and negative numbers with decimals, too. When dividing signed decimals, first determine the sign of the quotient and then divide as if the numbers were both positive. Finally, write the quotient with the appropriate sign.
+Também usamos as regras para dividir números positivos e negativos com decimais. Ao dividir decimais com sinal, primeiro determine o sinal do quociente e depois divida como se os números fossem ambos positivos. Por fim, escreva o quociente com o sinal apropriado.
 
-It may help to review the vocabulary for division:
+Pode ajudar revisar o vocabulário da divisão:
 
-### How To
+### Como fazer
 
-#### Divide decimal numbers.
+#### Dividir números decimais.
 
-1.  Step 1. Determine the sign of the quotient.
-2.  Step 2. Make the divisor a whole number by moving the decimal point all the way to the right. Move the decimal point in the dividend the same number of places to the right, writing zeros as needed.
-3.  Step 3. Divide. Place the decimal point in the quotient above the decimal point in the dividend.
-4.  Step 4. Write the quotient with the appropriate sign.
+1.  Passo 1. Determine o sinal do quociente.
+2.  Passo 2. Torne o divisor um número inteiro deslocando a vírgula decimal até o final à direita. Desloque a vírgula decimal no dividendo o mesmo número de casas para a direita, escrevendo zeros conforme necessário.
+3.  Passo 3. Divida. Coloque a vírgula decimal no quociente acima da vírgula decimal no dividendo.
+4.  Passo 4. Escreva o quociente com o sinal apropriado.
 
-### Example 5.21
+### Exemplo 5.21
 
-Divide: $-2.89 \div \text{(}3.4\text{)}.$
+Divida: $-2{,}89 \div \text{(}3{,}4\text{)}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| Determine the sign of the quotient. | The quotient will be negative. |
-| Make the divisor the whole number by 'moving' the decimal point all the way to the right. 'Move' the decimal point in the dividend the same number of places to the right. |  |
-| Divide. Place the decimal point in the quotient above the decimal point in the dividend. Add zeros as needed until the remainder is zero. |  |
-| Write the quotient with the appropriate sign. | $-2.89 \div (3.4) = -0.85$ |
+| Determine o sinal do quociente. | O quociente será negativo. |
+| Torne o divisor um número inteiro 'deslocando' a vírgula decimal até o final à direita. 'Desloque' a vírgula decimal no dividendo o mesmo número de casas para a direita. |  |
+| Divida. Coloque a vírgula decimal no quociente acima da vírgula decimal no dividendo. Adicione zeros conforme necessário até que o resto seja zero. |  |
+| Escreva o quociente com o sinal apropriado. | $-2{,}89 \div (3{,}4) = -0{,}85$ |
 
-### Try It 5.41
+### Tente 5.41
 
-Divide: $-1.989 \div 5.1.$
+Divida: $-1{,}989 \div 5{,}1.$
 
-### Try It 5.42
+### Tente 5.42
 
-Divide: $-2.04 \div 5.1.$
+Divida: $-2{,}04 \div 5{,}1.$
 
-### Example 5.22
+### Exemplo 5.22
 
-Divide: $-25.65 \div \text{(}-0.06\text{).}$
+Divida: $-25{,}65 \div \text{(}-0{,}06\text{).}$
 
-#### Solution
+#### Solução
 
-<table class="unnumbered unstyled" data-id="eip-id1168469481183" data-label="" data-summary="The first line says, “The signs are the same. The quotient is positive.” The next line says, “Make the divisor a whole number by &#39;moving&#39; the decimal point all the way to the right. &#39;Move&#39; the decimal point in the dividend the same number of places to the right.” A division problem is shown with 25.65 inside the division sign and 0.06 on the outside. The next step says, “Divide. Place the decimal point in the quotient above the decimal point in the dividend. “The division problem is shown as 2565.0 divided by 006. Above the division sign is 427.5. Below 2565.0 is 24, a line, 16, 12, a line, 45, 42, a line, 30, 30, a line, 0. The last line says, “Write the quotient with the appropriate sign,” and negative 25.65 divided by negative 0.06 equals 427.5." role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168469481183" data-label="" data-summary="A primeira linha diz: “Os sinais são iguais. O quociente é positivo.” A linha seguinte diz: “Torne o divisor um número inteiro 'deslocando' a vírgula decimal até o final à direita. 'Desloque' a vírgula decimal no dividendo o mesmo número de casas para a direita.” Um problema de divisão é mostrado com 25,65 dentro do sinal de divisão e 0,06 do lado de fora. O passo seguinte diz: “Divida. Coloque a vírgula decimal no quociente acima da vírgula decimal no dividendo.” O problema de divisão é mostrado como 2565,0 dividido por 006. Acima do sinal de divisão está 427,5. Abaixo de 2565,0 está 24, uma linha, 16, 12, uma linha, 45, 42, uma linha, 30, 30, uma linha, 0. A última linha diz: “Escreva o quociente com o sinal apropriado”, e menos 25,65 dividido por menos 0,06 é igual a 427,5." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -513,46 +513,46 @@ Divide: $-25.65 \div \text{(}-0.06\text{).}$
 <tbody>
 <tr>
 <td></td>
-<td>$-25.65 \div (-0.06)$</td>
+<td>$-25{,}65 \div (-0{,}06)$</td>
 </tr>
 <tr>
-<td>The signs are the same.</td>
-<td>The quotient is positive.</td>
+<td>Os sinais são iguais.</td>
+<td>O quociente é positivo.</td>
 </tr>
 <tr>
-<td>Make the divisor a whole number by 'moving' the decimal point all the way to the right.<br />
-'Move' the decimal point in the dividend the same number of places.</td>
+<td>Torne o divisor um número inteiro 'deslocando' a vírgula decimal até o final à direita.<br />
+'Desloque' a vírgula decimal no dividendo o mesmo número de casas.</td>
 <td></td>
 </tr>
 <tr>
-<td>Divide.<br />
-Place the decimal point in the quotient above the decimal point in the dividend.</td>
+<td>Divida.<br />
+Coloque a vírgula decimal no quociente acima da vírgula decimal no dividendo.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write the quotient with the appropriate sign.</td>
-<td>$-25.65 \div (-0.06) = 427.5$</td>
+<td>Escreva o quociente com o sinal apropriado.</td>
+<td>$-25{,}65 \div (-0{,}06) = 427{,}5$</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 5.43
+### Tente 5.43
 
-Divide: $-23.492 \div (-0.04)\text{.}$
+Divida: $-23{,}492 \div (-0{,}04)\text{.}$
 
-### Try It 5.44
+### Tente 5.44
 
-Divide: $-4.11 \div (-0.12)\text{.}$
+Divida: $-4{,}11 \div (-0{,}12)\text{.}$
 
-Now we will divide a whole number by a decimal number.
+Agora vamos dividir um número inteiro por um número decimal.
 
-### Example 5.23
+### Exemplo 5.23
 
-Divide: $4 \div 0.05.$
+Divida: $4 \div 0{,}05.$
 
-#### Solution
+#### Solução
 
-<table class="unnumbered unstyled" data-id="eip-id1168468408069" data-label="" data-summary="The first line says 4 divided by 0.05. The next line says, “The signs are the same. The quotient is positive.” The next line says, “Make the divisor a whole number by &#39;moving&#39; the decimal point all the way to the right. &#39;Move&#39; the decimal point in the dividend the same number of places - adding zeros as needed.” A division problem is shown with 4.00 inside the division sign and 0.05 on the outside. The next step says, “Divide. Place the decimal point in the quotient above the decimal point in the dividend. “The division problem is shown as 400 divided by 5. Above the division sign is 80. Below 400 is 40, a line, 0, 0, a line, 0. The last line says, “Write the quotient with the appropriate sign,” and 4 divided by 0.05 equals 80." role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168468408069" data-label="" data-summary="A primeira linha diz 4 dividido por 0,05. A linha seguinte diz: “Os sinais são iguais. O quociente é positivo.” A linha seguinte diz: “Torne o divisor um número inteiro 'deslocando' a vírgula decimal até o final à direita. 'Desloque' a vírgula decimal no dividendo o mesmo número de casas - adicionando zeros conforme necessário.” Um problema de divisão é mostrado com 4,00 dentro do sinal de divisão e 0,05 do lado de fora. O passo seguinte diz: “Divida. Coloque a vírgula decimal no quociente acima da vírgula decimal no dividendo.” O problema de divisão é mostrado como 400 dividido por 5. Acima do sinal de divisão está 80. Abaixo de 400 está 40, uma linha, 0, 0, uma linha, 0. A última linha diz: “Escreva o quociente com o sinal apropriado”, e 4 dividido por 0,05 é igual a 80." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -560,143 +560,143 @@ Divide: $4 \div 0.05.$
 <tbody>
 <tr>
 <td></td>
-<td>$4 \div 0.05$</td>
+<td>$4 \div 0{,}05$</td>
 </tr>
 <tr>
-<td>The signs are the same.</td>
-<td>The quotient is positive.</td>
+<td>Os sinais são iguais.</td>
+<td>O quociente é positivo.</td>
 </tr>
 <tr>
-<td>Make the divisor a whole number by 'moving' the decimal point all the way to the right.<br />
-Move the decimal point in the dividend the same number of places, adding zeros as needed.</td>
+<td>Torne o divisor um número inteiro 'deslocando' a vírgula decimal até o final à direita.<br />
+Desloque a vírgula decimal no dividendo o mesmo número de casas, adicionando zeros conforme necessário.</td>
 <td></td>
 </tr>
 <tr>
-<td>Divide.<br />
-Place the decimal point in the quotient above the decimal point in the dividend.</td>
+<td>Divida.<br />
+Coloque a vírgula decimal no quociente acima da vírgula decimal no dividendo.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write the quotient with the appropriate sign.</td>
-<td>$4 \div 0.05 = 80$</td>
+<td>Escreva o quociente com o sinal apropriado.</td>
+<td>$4 \div 0{,}05 = 80$</td>
 </tr>
 </tbody>
 </table>
 
-We can relate this example to money. How many nickels are there in four dollars? Because $4 \div 0.05 = 80,$ there are 80 nickels in $\text{\$4}.$
+Podemos relacionar este exemplo com dinheiro. Quantas moedas de cinco centavos há em quatro reais? Como $4 \div 0{,}05 = 80,$ há 80 moedas de cinco centavos em $\text{\$4}.$
 
-### Try It 5.45
+### Tente 5.45
 
-Divide: $6 \div 0.03.$
+Divida: $6 \div 0{,}03.$
 
-### Try It 5.46
+### Tente 5.46
 
-Divide: $7 \div 0.02.$
+Divida: $7 \div 0{,}02.$
 
-### Use Decimals in Money Applications
+### Usar decimais em aplicações com dinheiro
 
-We often apply decimals in real life, and most of the applications involving money. The Strategy for Applications we used in The Language of Algebra gives us a plan to follow to help find the answer. Take a moment to review that strategy now.
+Frequentemente aplicamos decimais na vida real, e a maioria das aplicações envolve dinheiro. A Estratégia para Aplicações que usamos em A Linguagem da Álgebra nos dá um plano a seguir para ajudar a encontrar a resposta. Reserve um momento para revisar essa estratégia agora.
 
-### Strategy for Applications
+### Estratégia para aplicações
 
-1.  Identify what you are asked to find.
-2.  Write a phrase that gives the information to find it.
-3.  Translate the phrase to an expression.
-4.  Simplify the expression.
-5.  Answer the question with a complete sentence.
+1.  Identifique o que se pede para encontrar.
+2.  Escreva uma frase que forneça as informações para encontrá-lo.
+3.  Traduza a frase para uma expressão.
+4.  Simplifique a expressão.
+5.  Responda à pergunta com uma frase completa.
 
-### Example 5.24
+### Exemplo 5.24
 
-Paul received $\text{\$50}$ for his birthday. He spent $\text{\$31.64}$ on a video game. How much of Paul’s birthday money was left?
+Paul recebeu $\text{\$50}$ de aniversário. Ele gastou $\text{\$31.64}$ em um videogame. Quanto sobrou do dinheiro de aniversário de Paul?
 
-#### Solution
+#### Solução
 
 |                             |                              |
 |-----------------------------|------------------------------|
-| What are you asked to find? | How much did Paul have left? |
-| Write a phrase.             | \$50 less \$31.64            |
-| Translate.                  | $50 - 31.64$               |
-| Simplify.                   | 18.36                        |
-| Write a sentence.           | Paul has \$18.36 left.       |
+| O que se pede para encontrar? | Quanto sobrou para Paul? |
+| Escreva uma frase.             | \$50 menos \$31.64            |
+| Traduza.                  | $50 - 31{,}64$               |
+| Simplifique.                   | 18,36                        |
+| Escreva uma frase.           | Paul tem \$18.36 sobrando.       |
 
-### Try It 5.47
+### Tente 5.47
 
-Nicole earned $\text{\$35}$ for babysitting her cousins, then went to the bookstore and spent $\text{\$18.48}$ on books and coffee. How much of her babysitting money was left?
+Nicole ganhou $\text{\$35}$ cuidando de seus primos e depois foi à livraria e gastou $\text{\$18.48}$ em livros e café. Quanto sobrou do dinheiro que ela ganhou cuidando dos primos?
 
-### Try It 5.48
+### Tente 5.48
 
-Amber bought a pair of shoes for $\text{\$24.75}$ and a purse for $\text{\$36.90}.$ The sales tax was $\text{\$4.32}.$ How much did Amber spend?
+Amber comprou um par de sapatos por $\text{\$24.75}$ e uma bolsa por $\text{\$36.90}.$ O imposto sobre vendas foi de $\text{\$4.32}.$ Quanto Amber gastou?
 
-### Example 5.25
+### Exemplo 5.25
 
-Jessie put 8 gallons of gas in her car. One gallon of gas costs $\text{\$3.529}.$ How much does Jessie owe for the gas? (Round the answer to the nearest cent.)
+Jessie colocou 8 galões de gasolina em seu carro. Um galão de gasolina custa $\text{\$3.529}.$ Quanto Jessie deve pela gasolina? (Arredonde a resposta para o centavo mais próximo.)
 
-#### Solution
+#### Solução
 
 |                             |                                           |
 |-----------------------------|-------------------------------------------|
-| What are you asked to find? | How much did Jessie owe for all the gas?  |
-| Write a phrase.             | 8 times the cost of one gallon of gas     |
-| Translate.                  | $8(\$ 3.529)$                           |
-| Simplify.                   | \$28.232                                  |
-| Round to the nearest cent.  | \$28.23                                   |
-| Write a sentence.           | Jessie owes \$28.23 for her gas purchase. |
+| O que se pede para encontrar? | Quanto Jessie deve por toda a gasolina?  |
+| Escreva uma frase.             | 8 vezes o custo de um galão de gasolina     |
+| Traduza.                  | $8(\$ 3.529)$                           |
+| Simplifique.                   | \$28.232                                  |
+| Arredonde para o centavo mais próximo.  | \$28.23                                   |
+| Escreva uma frase.           | Jessie deve \$28.23 pela compra de gasolina. |
 
-### Try It 5.49
+### Tente 5.49
 
-Hector put 13 gallons of gas into his car. One gallon of gas costs $\text{\$3.175}.$ How much did Hector owe for the gas? Round to the nearest cent.
+Hector colocou 13 galões de gasolina em seu carro. Um galão de gasolina custa $\text{\$3.175}.$ Quanto Hector deve pela gasolina? Arredonde para o centavo mais próximo.
 
-### Try It 5.50
+### Tente 5.50
 
-Christopher bought 5 pizzas for the team. Each pizza cost $\text{\$9.75}.$ How much did all the pizzas cost?
+Christopher comprou 5 pizzas para o time. Cada pizza custou $\text{\$9.75}.$ Quanto custaram todas as pizzas?
 
-### Example 5.26
+### Exemplo 5.26
 
-Four friends went out for dinner. They shared a large pizza and a pitcher of soda. The total cost of their dinner was $\text{\$31.76}.$ If they divide the cost equally, how much should each friend pay?
+Quatro amigos saíram para jantar. Eles dividiram uma pizza grande e uma jarra de refrigerante. O custo total do jantar foi de $\text{\$31.76}.$ Se dividirem o custo igualmente, quanto cada amigo deve pagar?
 
-#### Solution
-
-|  |  |
-|----|----|
-| What are you asked to find? | How much should each friend pay? |
-| Write a phrase. | \$31.76 divided equally among the four friends. |
-| Translate to an expression. | $\$ 31.76 \div 4$ |
-| Simplify. | \$7.94 |
-| Write a sentence. | Each friend should pay \$7.94 for his share of the dinner. |
-
-### Try It 5.51
-
-Six friends went out for dinner. The total cost of their dinner was $\text{\$92.82}.$ If they divide the bill equally, how much should each friend pay?
-
-### Try It 5.52
-
-Chad worked 40 hours last week and his paycheck was $\text{\$570}.$ How much does he earn per hour?
-
-Be careful to follow the order of operations in the next example. Remember to multiply before you add.
-
-### Example 5.27
-
-Marla buys 6 bananas that cost $\text{\$0.22}$ each and 4 oranges that cost $\text{\$0.49}$ each. How much is the total cost of the fruit?
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| What are you asked to find? | How much is the total cost of the fruit? |
-| Write a phrase. | 6 times the cost of each banana plus 4 times the cost of each orange |
-| Translate to an expression. | $6(\$ 0.22) + 4(\$ 0.49)$ |
-| Simplify. | $\$ 1.32 + \$ 1.96$ |
-| Add. | \$3.28 |
-| Write a sentence. | Marla's total cost for the fruit is \$3.28. |
+| O que se pede para encontrar? | Quanto cada amigo deve pagar? |
+| Escreva uma frase. | \$31.76 dividido igualmente entre os quatro amigos. |
+| Traduza para uma expressão. | $\$ 31.76 \div 4$ |
+| Simplifique. | \$7.94 |
+| Escreva uma frase. | Cada amigo deve pagar \$7.94 por sua parte do jantar. |
 
-### Try It 5.53
+### Tente 5.51
 
-Suzanne buys 3 cans of beans that cost $\text{\$0.75}$ each and 6 cans of corn that cost $\text{\$0.62}$ each. How much is the total cost of these groceries?
+Seis amigos saíram para jantar. O custo total do jantar foi de $\text{\$92.82}.$ Se dividirem a conta igualmente, quanto cada amigo deve pagar?
 
-### Try It 5.54
+### Tente 5.52
 
-Lydia bought movie tickets for the family. She bought two adult tickets for $\text{\$9.50}$ each and four children’s tickets for $\text{\$6.00}$ each. How much did the tickets cost Lydia in all?
+Chad trabalhou 40 horas na semana passada e seu contracheque foi de $\text{\$570}.$ Quanto ele ganha por hora?
 
-### Links To Literacy
+Tenha cuidado para seguir a ordem das operações no próximo exemplo. Lembre-se de multiplicar antes de adicionar.
 
-The *Links to Literacy* activity "Alexander Who Used to be Rich Last Sunday" will provide you with another view of the topics covered in this section.
+### Exemplo 5.27
+
+Marla compra 6 bananas que custam $\text{\$0.22}$ cada e 4 laranjas que custam $\text{\$0.49}$ cada. Qual é o custo total da fruta?
+
+#### Solução
+
+|  |  |
+|----|----|
+| O que se pede para encontrar? | Qual é o custo total da fruta? |
+| Escreva uma frase. | 6 vezes o custo de cada banana mais 4 vezes o custo de cada laranja |
+| Traduza para uma expressão. | $6(\$ 0.22) + 4(\$ 0.49)$ |
+| Simplifique. | $\$ 1.32 + \$ 1.96$ |
+| Adicione. | \$3.28 |
+| Escreva uma frase. | O custo total da fruta para Marla é \$3.28. |
+
+### Tente 5.53
+
+Suzanne compra 3 latas de feijão que custam $\text{\$0.75}$ cada e 6 latas de milho que custam $\text{\$0.62}$ cada. Qual é o custo total dessas compras?
+
+### Tente 5.54
+
+Lydia comprou ingressos de cinema para a família. Ela comprou dois ingressos de adulto por $\text{\$9.50}$ cada e quatro ingressos infantis por $\text{\$6.00}$ cada. Quanto custaram os ingressos para Lydia no total?
+
+### Links para a alfabetização
+
+A atividade *Links para a alfabetização* "Alexander Who Used to be Rich Last Sunday" proporcionará a você outra visão dos tópicos abordados nesta seção.

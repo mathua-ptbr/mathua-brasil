@@ -1,19 +1,19 @@
-# Expanded form of decimals
+# Forma expandida de decimais
 
-## Place values
+## Valores posicionais
 
-Every digit in a decimal has a place value. To the right of the decimal point the places are tenths, hundredths and thousandths. The digit 4 in 3.47 is in the tenths place and contributes 0.4.
+Cada algarismo de um decimal tem um valor posicional. À direita da vírgula decimal, as casas são os décimos, os centésimos e os milésimos. O algarismo 4 em 3,47 está na casa dos décimos e contribui com 0,4.
 
-The place value is not the same as the digit. The digit tells how many of that place are present, and the place tells what each one is worth.
+O valor posicional não é o mesmo que o algarismo. O algarismo indica quantos daquela casa estão presentes, e a casa indica quanto vale cada um.
 
-## Expanded sums
+## Somas expandidas
 
-Expanded form writes a number as the sum of its place-value pieces. The number 3.47 is 3 + 0.4 + 0.07. The pieces may be written with multiplication, as 3 x 1 + 4 x 0.1 + 7 x 0.01.
+A forma expandida escreve um número como a soma de suas partes de valor posicional. O número 3,47 é 3 + 0,4 + 0,07. As partes podem ser escritas com multiplicação, como 3 x 1 + 4 x 0,1 + 7 x 0,01.
 
-Add the pieces to recover the standard number. If the sum does not match the original, one place value has been read incorrectly.
+Some as partes para recuperar o número na forma padrão. Se a soma não corresponder ao original, algum valor posicional foi lido incorretamente.
 
-## Returning to standard form
+## Retornando à forma padrão
 
-To return from expanded form to a decimal, align the place values and add. Keep the decimal point in the same position for every piece. Trailing zeros after the final nonzero digit do not change the value.
+Para retornar da forma expandida para um decimal, alinhe os valores posicionais e some. Mantenha a vírgula decimal na mesma posição para cada parte. Zeros à direita após o último algarismo não nulo não alteram o valor.
 
-A quick check is to count the digits after the decimal point. The number of decimal places in the standard form must match the smallest place value used in the expanded form.
+Uma verificação rápida é contar os algarismos após a vírgula decimal. O número de casas decimais na forma padrão deve corresponder ao menor valor posicional usado na forma expandida.

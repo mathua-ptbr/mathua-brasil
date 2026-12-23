@@ -1,19 +1,19 @@
-# Multi-step decimal word problems
+# Problemas de várias etapas com decimais
 
-## Finding a Total Cost
+## Como encontrar um custo total
 
-A shopping problem usually asks for a sum of several decimal prices. Multiply before adding when an item appears more than once. Three notebooks at 2.75 each cost 8.25, because \\(3 \\times 2.75 = 8.25\\). Add a pen at 1.40 to reach 9.65.
+Um problema de compras geralmente pede a soma de vários preços decimais. Multiplique antes de somar quando um item aparece mais de uma vez. Três cadernos a 2,75 cada custam 8,25, porque \\(3 \\times 2,75 = 8,25\\). Some uma caneta de 1,40 para chegar a 9,65.
 
-Keep the decimal points aligned as you add. Write every price with two places. The total 9.65 means nine dollars and sixty-five cents, so the cents part is never allowed to exceed 99 in the answer.
+Mantenha as vírgulas decimais alinhadas ao somar. Escreva cada preço com duas casas. O total 9,65 significa nove reais e sessenta e cinco centavos, então a parte dos centavos nunca pode ultrapassar 99 na resposta.
 
-## Working With Change
+## Como trabalhar com troco
 
-Change is the amount paid minus the total cost. A customer paying with a 20 dollar bill for a 9.65 purchase receives 10.35, since \\(20 - 9.65 = 10.35\\).
+O troco é o valor pago menos o custo total. Um cliente que paga com uma nota de 20 reais por uma compra de 9,65 recebe 10,35, pois \\(20 - 9,65 = 10,35\\).
 
-Estimate first to catch a misplaced point. Round 9.65 to 10, so the change should be near 10. An answer of 1.035 or 103.5 is off by a factor of ten. The rough estimate rejects either one before the receipt is printed.
+Estime primeiro para detectar uma vírgula mal posicionada. Arredonde 9,65 para 10, então o troco deve ficar próximo de 10. Uma resposta de 1,035 ou 103,5 está errada por um fator de dez. A estimativa aproximada rejeita qualquer uma delas antes de o recibo ser impresso.
 
-## Combining Price and Fee
+## Como combinar preço e taxa
 
-Some problems add a fee or a tax after the subtotal. Apply the fee to the subtotal, then add. A subtotal of 9.65 with shipping 4.95 and tax 0.87 becomes 15.47.
+Alguns problemas acrescentam uma taxa ou um imposto depois do subtotal. Aplique a taxa ao subtotal e depois some. Um subtotal de 9,65 com frete de 4,95 e imposto de 0,87 passa a ser 15,47.
 
-Work in a fixed order: multiply quantities, add to get the subtotal, add fees, then subtract from the amount paid. With 20 paid, the change is 4.53. Writing the steps in that order keeps each intermediate number meaningful and easy to check.
+Trabalhe em uma ordem fixa: multiplique as quantidades, some para obter o subtotal, acrescente as taxas e depois subtraia do valor pago. Com 20 pagos, o troco é 4,53. Escrever as etapas nessa ordem mantém cada número intermediário significativo e fácil de conferir.

@@ -1,15 +1,15 @@
 {
   "concept": "prealg.func.rule",
-  "setup": "A table follows the rule y = [[a]]x + [[b]], and the question uses x = [[x]].",
+  "setup": "Uma tabela segue a lei de formação y = [[a]]x + [[b]], e a questão usa x = [[x]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The multiplier that takes each input to the next output is [[a]]."
+      "say": "O multiplicador que leva cada entrada à próxima saída é [[a]]."
     },
     {
       "fact": "b",
-      "say": "The starting value, the output when x is 0, is [[b]]."
+      "say": "O valor inicial, a saída quando x é 0, é [[b]]."
     }
   ],
-  "answer": "The requested value is [[answer]]."
+  "answer": "O valor solicitado é [[answer]]."
 }

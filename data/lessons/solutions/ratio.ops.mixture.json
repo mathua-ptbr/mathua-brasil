@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.mixture",
-  "setup": "Paint is mixed in the ratio [[part_a]] to [[part_b]], and the batch totals [[total]].",
+  "setup": "A tinta é misturada na razão [[part_a]] para [[part_b]], e a mistura totaliza [[total]].",
   "steps": [
     {
       "fact": "part_a",
-      "say": "Add the two ratio numbers to find the number of equal parts."
+      "say": "Some os dois números da razão para encontrar o número de partes iguais."
     },
     {
       "fact": "part_b",
-      "say": "Take the share that belongs to the part the question names."
+      "say": "Tome a parte que pertence ao componente indicado na pergunta."
     }
   ],
-  "answer": "The amount is [[answer]]."
+  "answer": "A quantidade é [[answer]]."
 }

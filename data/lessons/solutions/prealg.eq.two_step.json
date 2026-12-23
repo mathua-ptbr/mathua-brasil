@@ -1,19 +1,19 @@
 {
   "concept": "prealg.eq.two_step",
-  "setup": "The equation is [[lhs]] = [[rhs]].",
+  "setup": "A equação é [[lhs]] = [[rhs]].",
   "steps": [
     {
       "fact": "move",
-      "say": "First get the x terms alone on the left. Whatever is attached to them on the left has to be undone on the right too, so [[move]] from both sides — doing it to both sides is what keeps them equal."
+      "say": "Primeiro, deixe os termos com x sozinhos no lado esquerdo. O que estiver ligado a eles no lado esquerdo também precisa ser desfeito no lado direito, então [[move]] dos dois lados — fazer isso nos dois lados é o que mantém a igualdade."
     },
     {
       "fact": "ax_rhs",
-      "say": "That leaves [[a]]x on the left and [[ax_rhs]] on the right."
+      "say": "Isso deixa [[a]]x no lado esquerdo e [[ax_rhs]] no lado direito."
     },
     {
       "fact": "x",
-      "say": "Dividing both sides by [[a]] isolates x."
+      "say": "Dividir os dois lados por [[a]] isola o x."
     }
   ],
-  "answer": "So x = [[x]]."
+  "answer": "Portanto, x = [[x]]."
 }

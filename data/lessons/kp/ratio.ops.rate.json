@@ -1,29 +1,29 @@
 [
   {
-    "label": "Write a rate as a fraction",
-    "section": "Write a Rate as a Fraction",
+    "label": "Escrever uma taxa como fração",
+    "section": "Escrever uma taxa como fração",
     "subgoals": [
-      "Put the two units in ratio form",
-      "Keep the units in order",
-      "Simplify the fraction"
+      "Colocar as duas unidades na forma de razão",
+      "Manter as unidades na ordem",
+      "Simplificar a fração"
     ]
   },
   {
-    "label": "Rate",
-    "section": "Rate",
+    "label": "Taxa",
+    "section": "Taxa",
     "subgoals": [
-      "Define a rate with two different units",
-      "Recognize rates in problems",
-      "Compare rates"
+      "Definir uma taxa com duas unidades diferentes",
+      "Reconhecer taxas em problemas",
+      "Comparar taxas"
     ]
   },
   {
-    "label": "Find unit rates",
-    "section": "Find Unit Rates",
+    "label": "Encontrar taxas unitárias",
+    "section": "Encontrar taxas unitárias",
     "subgoals": [
-      "Divide to get a denominator of 1",
-      "State the per-unit value",
-      "Use the unit rate to compare"
+      "Dividir para obter denominador 1",
+      "Indicar o valor por unidade",
+      "Usar a taxa unitária para comparar"
     ]
   }
 ]

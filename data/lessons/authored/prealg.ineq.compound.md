@@ -1,19 +1,19 @@
-# Compound inequalities in one variable
+# Inequações compostas em uma variável
 
-## Between Two Bounds
+## Entre dois limites
 
-A compound inequality traps the variable between two limits. The same operations apply to all three parts. Take \\(3 < 2x + 1 < 11\\). Subtract 1 across the whole statement to get \\(2 < 2x < 10\\).
+Uma inequação composta prende a variável entre dois limites. As mesmas operações se aplicam às três partes. Considere \\(3 < 2x + 1 < 11\\). Subtraia 1 em toda a sentença para obter \\(2 < 2x < 10\\).
 
-Divide every part by 2, which is positive, so the directions stay unchanged: \\(1 < x < 5\\). The solution is one interval, not two. Any number inside it satisfies both original comparisons at once.
+Divida cada parte por 2, que é positivo, então os sentidos permanecem inalterados: \\(1 < x < 5\\). A solução é um único intervalo, não dois. Qualquer número dentro dele satisfaz as duas comparações originais ao mesmo tempo.
 
-## Including the Endpoints
+## Incluindo os extremos
 
-A strict inequality excludes its endpoint, while a version with a bar beneath the sign includes it. The statement \\(-2 \\le x \\le 3\\) includes both -2 and 3, so the interval is closed at both ends.
+Uma inequação estrita exclui seu extremo, enquanto uma versão com uma barra sob o sinal o inclui. A sentença \\(-2 \\le x \\le 3\\) inclui tanto -2 quanto 3, então o intervalo é fechado nas duas extremidades.
 
-The length of that interval is \\(3 - (-2) = 5\\). Endpoints rarely change the arithmetic, but they decide whether a boundary value is an answer. Read the symbols before writing the final interval.
+O comprimento desse intervalo é \\(3 - (-2) = 5\\). Os extremos raramente mudam a aritmética, mas decidem se um valor de fronteira é uma resposta. Leia os símbolos antes de escrever o intervalo final.
 
-## Counting Integers in an Interval
+## Contando inteiros em um intervalo
 
-Counting whole numbers inside an interval needs care at both ends. The integers satisfying \\(-2 \\le x \\le 3\\) are -2, -1, 0, 1, 2 and 3.
+Contar números inteiros dentro de um intervalo exige cuidado nas duas extremidades. Os inteiros que satisfazem \\(-2 \\le x \\le 3\\) são -2, -1, 0, 1, 2 e 3.
 
-There are six of them, found from \\(3 - (-2) + 1 = 6\\). The extra 1 appears because both endpoints count. With a strict inequality at one end, omit that endpoint and subtract one from the count, which is where most counting errors begin.
+Há seis deles, encontrados a partir de \\(3 - (-2) + 1 = 6\\). O 1 extra aparece porque os dois extremos contam. Com uma inequação estrita em uma extremidade, omita esse extremo e subtraia um da contagem, que é onde a maioria dos erros de contagem começa.

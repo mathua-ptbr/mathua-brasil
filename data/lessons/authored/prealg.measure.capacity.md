@@ -1,19 +1,19 @@
-# Converting units of capacity
+# Conversão de unidades de capacidade
 
-## Cups, Pints, and Quarts
+## Xícaras, pints e quarts
 
-Capacity units in the customary system step by twos. One pint holds 2 cups. One quart holds 2 pints, which is 4 cups. Multiply when converting to a smaller unit. Divide when converting to a larger one.
+As unidades de capacidade no sistema usual avançam de dois em dois. Um pint comporta 2 xícaras. Um quart comporta 2 pints, o que equivale a 4 xícaras. Multiplique ao converter para uma unidade menor. Divida ao converter para uma unidade maior.
 
-Six cups become 3 pints, because \\(6 \\div 2 = 3\\). The same six cups are 1.5 quarts, because \\(6 \\div 4 = 1.5\\). Naming the conversion factor before dividing keeps the direction straight.
+Seis xícaras viram 3 pints, porque \\(6 \\div 2 = 3\\). Essas mesmas seis xícaras são 1,5 quart, porque \\(6 \\div 4 = 1,5\\). Nomear o fator de conversão antes de dividir mantém a direção correta.
 
-## Quarts and Gallons
+## Quarts e galões
 
-One gallon holds 4 quarts. A container of 10 quarts therefore holds \\(10 \\div 4 = 2.5\\) gallons. Going the other way, 3 gallons become \\(3 \\times 4 = 12\\) quarts.
+Um galão comporta 4 quarts. Portanto, um recipiente de 10 quarts comporta \\(10 \\div 4 = 2,5\\) galões. No sentido inverso, 3 galões viram \\(3 \\times 4 = 12\\) quarts.
 
-These factors are exact, so a conversion never needs rounding unless the measurement itself was rounded. Keep the decimal in the answer, since 2.5 gallons is more precise than 2 gallons or 3 gallons.
+Esses fatores são exatos, então uma conversão nunca precisa de arredondamento, a menos que a própria medida tenha sido arredondada. Mantenha o decimal na resposta, pois 2,5 galões é mais preciso do que 2 galões ou 3 galões.
 
-## Converting a Capacity
+## Convertendo uma capacidade
 
-A two-unit measurement converts in stages. Three gallons and 2 quarts first becomes quarts: 3 gallons is 12 quarts. Adding 2 gives 14 quarts. In cups that is \\(14 \\times 4 = 56\\) cups.
+Uma medida com duas unidades é convertida em etapas. Três galões e 2 quarts primeiro viram quarts: 3 galões são 12 quarts. Somando 2, obtemos 14 quarts. Em xícaras, isso é \\(14 \\times 4 = 56\\) xícaras.
 
-Choose one unit as the target and convert each part into it before adding. Mixing the order, such as adding gallons to cups, produces a number with no meaning even when the arithmetic is correct.
+Escolha uma unidade como alvo e converta cada parte para ela antes de somar. Misturar a ordem, como somar galões com xícaras, produz um número sem significado, mesmo quando a aritmética está correta.

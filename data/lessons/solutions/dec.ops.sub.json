@@ -1,15 +1,15 @@
 {
   "concept": "dec.ops.sub",
-  "setup": "You are subtracting [[b]] from [[a]].",
+  "setup": "Você está subtraindo [[b]] de [[a]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Line the decimal points up so each column means the same place value; without that alignment the columns are not comparable."
+      "say": "Alinhe as vírgulas decimais para que cada coluna represente o mesmo valor posicional; sem esse alinhamento, as colunas não são comparáveis."
     },
     {
       "fact": "result",
-      "say": "Work right to left, borrowing where a column is too small: [[a]] − [[b]] = [[result]]."
+      "say": "Trabalhe da direita para a esquerda, fazendo empréstimo quando uma coluna for pequena demais: [[a]] − [[b]] = [[result]]."
     }
   ],
-  "answer": "The difference is [[result]]."
+  "answer": "A diferença é [[result]]."
 }

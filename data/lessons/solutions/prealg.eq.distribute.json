@@ -1,14 +1,14 @@
 {
   "concept": "prealg.eq.distribute",
-  "setup": "Solve [[a]](x + [[b]]) = [[c]].",
+  "setup": "Resolva [[a]](x + [[b]]) = [[c]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Distribute [[a]] over the parentheses before doing anything else."
+      "say": "Aplique a propriedade distributiva de [[a]] sobre os parênteses antes de qualquer outra coisa."
     },
     {
       "fact": "b",
-      "say": "Then isolate x with inverse operations."
+      "say": "Em seguida, isole x com operações inversas."
     }
   ],
   "answer": "x = [[answer]]."

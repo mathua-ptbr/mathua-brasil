@@ -1,318 +1,317 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Solving One-Step Equations
+# Resolvendo Equações de Um Passo
 
-In  the section  we learned how to check whether or not a give number is a solution to an equation. But the number to check was always given to us. In this section, we begin learning how to find solution(s) ourselves.
+Na seção anterior, aprendemos como verificar se um determinado número é ou não solução de uma equação. Mas o número a ser verificado sempre nos era dado. Nesta seção, começamos a aprender como encontrar a(s) solução(ões) por conta própria.
 
-## Imagine Filling in the Blanks
+## Imagine Preenchendo as Lacunas
 
-Let's start with a simple situation---so simple that you might not need algebra, but the example serves as a warm-up.
+Vamos começar com uma situação simples — tão simples que você talvez nem precise de álgebra, mas o exemplo serve como aquecimento.
 
-**Example**
+**Exemplo**
 
-A number plus 2 is 6. What is that number?
+Um número mais 2 é 6. Qual é esse número?
 
-You may be so familiar with arithmetic that you know the answer already. The *algebra* approach is to translate "A number plus 2 is 6" into an equation:
-
-$$
- x+2=6 
-$$
-
-where $x$ is the number we are trying to find. How do we find the value for $x$ that makes the equation true?
-
-One valid option is to *imagine* what number you could put in place of $x$ that would result in a true equation.
-
-- Would 0 work? No, that would mean $0+2=6$, which is false.
-- Would 17 work? No, that would mean $17+2=6$, which is false.
-- Would 4 work? Yes, because $4+2=6$ is a true equation.
-
-So one solution to the equation is 4. No other numbers can be a solution, because when you add 2 to something smaller than 4, the result is smaller than 6. And when you add 2 to something larger than 4, the result is larger than 6.
-
-This approach ("imagining" what number works in the equation) might work for you to solve *very basic* equations. It's not going to work in general with more complicated equations. And so we move on to a more systematic approach that you can use all the time.
-
-## The Basic Principle of Algebra
-
-Let's revisit  the example , but think it through differently.
-
-**Example**
-
-If a number plus 2 is 6, what is the number?
-
-If a number *plus*2 equals 6, then the number is a little smaller than 6. We should be able to *subtract*2 from 6 to get that unknown number. (We are using the *opposite* operation from addition, which is subtraction.)
-
-*Add 2 to mystery number to get 6, or subtract 2 from 6 to get mystery number*
-
-Doing that subtraction: $6-2=4$.
-
-Let's try this strategy with another example.
-
-**Example**
-
-If a number *minus*2 equals 6, what is that number? The mystery number must be a little larger than 6. The opposite of subtraction is addition, so if we *add*2 to 6 we will find the unknown number. So the unknown number is $6+2=8$.
-
-Does this strategy work with multiplication and division?
-
-**Example**
-
-If a number multiplied by 2 makes 6, what is that number? The mystery number is small, since it gets multiplied by 2 to make 6. If we *divide*6 by 2, we will find the unknown number. Note that division is the opposite action of multiplication.
-
-*Multiply mystery number by 2 to get 6, or divide 6 by 2 to get mystery number*
-
-So the unknown number is $\frac{6}{2}=3$.
-
-**Example**
-
-If a number divided by 2 equals 6, what is the number? We must be starting with a larger number, since cutting it in half makes 6. If we *multiply*6 by 2 (because multiplying is the opposite of dividing) then we find the unknown number is $6\cdot2=12$.
-
-These examples explore an important principle for solving an equation---applying an opposite arithmetic operation. We can revisit  the example  and apply this strategy with more care and intentionality. If a number plus 2 is 6, what is the number? We will use $x$ to represent the unknown number. The question translates into the math equation
+Você pode estar tão familiarizado com a aritmética que já sabe a resposta. A abordagem *algébrica* é traduzir "Um número mais 2 é 6" em uma equação:
 
 $$
  x+2=6 
 $$
 
-. Picture the equal sign as the middle of a balanced scale. The left side has a brick labeled "$x$ lb" together with 2 one-pound bricks. So the total weight on the left is $x+2$. The right side has 6 one-pound bricks.  the figure  (left side) shows the scale.
+onde $x$ é o número que estamos tentando encontrar. Como encontramos o valor de $x$ que torna a equação verdadeira?
 
-*Balance scale representing $x+2=6$, and the solution after taking away 2 from each side*
+Uma opção válida é *imaginar* qual número você poderia colocar no lugar de $x$ que resultaria em uma equação verdadeira.
 
-To find the weight of the unknown brick, we can take away 2 one-pound bricks from *each* side of the scale and that will keep the scale balanced.  the figure  (right side) shows the solution.
+- O 0 funcionaria? Não, pois isso significaria $0+2=6$, o que é falso.
+- O 17 funcionaria? Não, pois isso significaria $17+2=6$, o que é falso.
+- O 4 funcionaria? Sim, porque $4+2=6$ é uma equação verdadeira.
 
-An equation is like a balanced scale: the two sides of the equation are equal, and the two sides of the balanced scale have equal weight. Just like we can take away 2 lb from each side of a balanced scale, we can subtract 2 from each side of an equation. Instead of drawing two pictures of balance scales, we can use algebra symbols and solve the equation $x+2=6$ in the following way:
+Então uma solução para a equação é 4. Nenhum outro número pode ser solução, porque quando você soma 2 a algo menor que 4, o resultado é menor que 6. E quando você soma 2 a algo maior que 4, o resultado é maior que 6.
+
+Essa abordagem ("imaginar" qual número funciona na equação) pode funcionar para você resolver equações *muito básicas*. Não vai funcionar em geral com equações mais complicadas. E então passamos a uma abordagem mais sistemática que você pode usar o tempo todo.
+
+## O Princípio Básico da Álgebra
+
+Vamos revisitar o exemplo anterior, mas pensando nele de forma diferente.
+
+**Exemplo**
+
+Se um número mais 2 é 6, qual é o número?
+
+Se um número *mais* 2 é igual a 6, então o número é um pouco menor que 6. Devemos conseguir *subtrair* 2 de 6 para obter esse número desconhecido. (Estamos usando a operação *oposta* à adição, que é a subtração.)
+
+*Some 2 ao número misterioso para obter 6, ou subtraia 2 de 6 para obter o número misterioso*
+
+Fazendo essa subtração: $6-2=4$.
+
+Vamos tentar essa estratégia com outro exemplo.
+
+**Exemplo**
+
+Se um número *menos* 2 é igual a 6, qual é esse número? O número misterioso deve ser um pouco maior que 6. O oposto da subtração é a adição, então se *somarmos* 2 a 6 encontraremos o número desconhecido. Assim, o número desconhecido é $6+2=8$.
+
+Essa estratégia funciona com multiplicação e divisão?
+
+**Exemplo**
+
+Se um número multiplicado por 2 dá 6, qual é esse número? O número misterioso é pequeno, já que é multiplicado por 2 para dar 6. Se *dividirmos* 6 por 2, encontraremos o número desconhecido. Observe que a divisão é a ação oposta da multiplicação.
+
+*Multiplique o número misterioso por 2 para obter 6, ou divida 6 por 2 para obter o número misterioso*
+
+Então o número desconhecido é $\frac{6}{2}=3$.
+
+**Exemplo**
+
+Se um número dividido por 2 é igual a 6, qual é o número? Devemos estar partindo de um número maior, já que cortá-lo pela metade dá 6. Se *multiplicarmos* 6 por 2 (porque multiplicar é o oposto de dividir), então encontramos que o número desconhecido é $6\cdot2=12$.
+
+Esses exemplos exploram um princípio importante para resolver uma equação — aplicar uma operação aritmética oposta. Podemos revisitar o exemplo anterior e aplicar essa estratégia com mais cuidado e intencionalidade. Se um número mais 2 é 6, qual é o número? Usaremos $x$ para representar o número desconhecido. A pergunta se traduz na equação matemática
 
 $$
-\begin{aligned}x+2&=6&&\text{like a balanced scale} \\ x+2\subtractright{2}&=6\subtractright{2}&&\text{remove the same quantity from each side} \\ x&=4&&\text{still balanced; now it straight up tells you the solution}\end{aligned}
+ x+2=6 
 $$
 
-Each line of the algebra above shows what is called an *equivalent equation*.  Each of those equations is "algebraically equivalent" to the one that came before it,  meaning it has exactly the same solution(s). The final equivalent equation $x=4$ tells us directly that the solution to the equation is 4.
+. Imagine o sinal de igual como o meio de uma balança equilibrada. O lado esquerdo tem um tijolo rotulado "$x$ lb" junto com 2 tijolos de meio quilo. Então o peso total à esquerda é $x+2$. O lado direito tem 6 tijolos de meio quilo. A figura (lado esquerdo) mostra a balança.
 
-In theory, there could have been more than one solution to the equation (although that is not the case with this equation). So conceptually, there is a *collection* of solutions to any given equation. We call this collection a *solution set*.  Any set of numbers that only has one or a few numbers in it  is written using curly braces. In this case, the solution set is $\{4\}$. Using braces to surround a collection of numbers listed out is called *set notation*, not to be confused with set-builder notation from  the section .
+*Balança representando $x+2=6$, e a solução após retirar 2 de cada lado*
 
-We have learned we can add or subtract the same number on each side of the equal sign, just like we can add or remove the same amount of weight on a balanced scale. Can we multiply and divide the same number on each side of the equal sign? Let's look at  the example  again: If a number times 2 is 6, what is the number? Another balance scale can help visualize this.
+Para encontrar o peso do tijolo desconhecido, podemos retirar 2 tijolos de meio quilo de *cada* lado da balança e isso manterá a balança equilibrada. A figura (lado direito) mostra a solução.
 
-*Balance scale representing $2x=6$, and the solution after taking away half from each side*
+Uma equação é como uma balança equilibrada: os dois lados da equação são iguais, e os dois lados da balança equilibrada têm peso igual. Assim como podemos retirar 2 lb de cada lado de uma balança equilibrada, podemos subtrair 2 de cada lado de uma equação. Em vez de desenhar duas figuras de balanças, podemos usar símbolos algébricos e resolver a equação $x+2=6$ da seguinte forma:
 
-At first, the scale is balanced. If we cut the weight in half on both sides, it should still be balanced. We can see from the scale that $x=3$ is correct.
+$$
+\begin{aligned}x+2&=6&&\text{como uma balança equilibrada} \\ x+2\subtractright{2}&=6\subtractright{2}&&\text{remova a mesma quantidade de cada lado} \\ x&=4&&\text{ainda equilibrada; agora ela diz diretamente a solução}\end{aligned}
+$$
 
-Removing half of the weight from each side of the scale is like dividing both sides of an equation by 2:
+Cada linha da álgebra acima mostra o que chamamos de *equação equivalente*. Cada uma dessas equações é "algebricamente equivalente" à que veio antes, ou seja, tem exatamente a(s) mesma(s) solução(ões). A equação equivalente final $x=4$ nos diz diretamente que a solução da equação é 4.
+
+Em teoria, poderia haver mais de uma solução para a equação (embora não seja o caso desta equação). Então, conceitualmente, existe uma *coleção* de soluções para qualquer equação dada. Chamamos essa coleção de *conjunto solução*. Qualquer conjunto de números que tenha apenas um ou poucos números é escrito usando chaves. Neste caso, o conjunto solução é $\{4\}$. Usar chaves para envolver uma coleção de números listados é chamado de *notação de conjunto*, que não deve ser confundida com a notação de construção de conjunto da seção anterior.
+
+Aprendemos que podemos somar ou subtrair o mesmo número em cada lado do sinal de igual, assim como podemos adicionar ou remover a mesma quantidade de peso em uma balança equilibrada. Podemos multiplicar e dividir pelo mesmo número em cada lado do sinal de igual? Vamos olhar o exemplo anterior novamente: Se um número vezes 2 é 6, qual é o número? Outra balança pode ajudar a visualizar isso.
+
+*Balança representando $2x=6$, e a solução após retirar metade de cada lado*
+
+No início, a balança está equilibrada. Se cortarmos o peso pela metade em ambos os lados, ela ainda deve permanecer equilibrada. Podemos ver pela balança que $x=3$ está correto.
+
+Remover metade do peso de cada lado da balança é como dividir ambos os lados de uma equação por 2:
 
 $$
 \begin{aligned}2x&=6 \\ \divideunder{2x}{2}&=\divideunder{6}{2} \\ x&=3\end{aligned}
 $$
 
-The equivalent equation in this example is $x=3$, which tells us that the solution to the equation is 3 and the solution set is $\{3\}$.
+A equação equivalente neste exemplo é $x=3$, que nos diz que a solução da equação é 3 e o conjunto solução é $\{3\}$.
 
-**Remark**
+**Observação**
 
-Note that when we divide each side of an equation by a number, we use a fraction bar, not a division symbol. The equation $\divideunder{2x}{2}=\divideunder{6}{2}$ could be written as $2x\divideright{2}=6\divideright{2}$, but algebra tends to avoid using the $\div$ symbol. In part, this is because when writing by hand, it might be confused with a subtraction sign.
+Note que quando dividimos cada lado de uma equação por um número, usamos uma barra de fração, não um símbolo de divisão. A equação $\divideunder{2x}{2}=\divideunder{6}{2}$ poderia ser escrita como $2x\divideright{2}=6\divideright{2}$, mas a álgebra tende a evitar o uso do símbolo $\div$. Em parte, isso ocorre porque, ao escrever à mão, ele pode ser confundido com um sinal de subtração.
 
-Similarly, we can multiply each side of an equation by 2 if that is helpful, and it will keep a scale in balance. We can summarize these properties.
+Da mesma forma, podemos multiplicar cada lado de uma equação por 2 se isso for útil, e isso manterá a balança equilibrada. Podemos resumir essas propriedades.
 
-**Fact**
+**Fato**
 
-Properties of Equivalent Equations
+Propriedades das Equações Equivalentes
 
-If there is an equation $\text{Left}=\text{Right}$, we can do the following to obtain an equivalent equation.
-
-$$
-\text{Left}\addright{c}=\text{Right}\addright{c}
-$$
-
-(add the same number to each side)
+Se temos uma equação $\text{Esquerda}=\text{Direita}$, podemos fazer o seguinte para obter uma equação equivalente.
 
 $$
-\text{Left}\subtractright{c}=\text{Right}\subtractright{c}
+\text{Esquerda}\addright{c}=\text{Direita}\addright{c}
 $$
 
-(subtract the same number from each side)
+(somar o mesmo número a cada lado)
 
 $$
-\text{(Left)}\multiplyright{c}=\text{(Right)}\multiplyright{c}
+\text{Esquerda}\subtractright{c}=\text{Direita}\subtractright{c}
 $$
 
-(multiply each side of the equation by the same *nonzero* number)
+(subtrair o mesmo número de cada lado)
 
 $$
-\displaystyle\divideunder{\text{Left}}{c}=\divideunder{\text{Right}}{c}
+\text{(Esquerda)}\multiplyright{c}=\text{(Direita)}\multiplyright{c}
 $$
 
-(divide each side of the equation by the same *nonzero* number)
+(multiplicar cada lado da equação pelo mesmo número *não nulo*)
 
-## Solving One-Step Equations and Stating Solution Sets
+$$
+\displaystyle\divideunder{\text{Esquerda}}{c}=\divideunder{\text{Direita}}{c}
+$$
 
-Notice when we solved equations in  the subsection , the final equation looked like $x=\text{number}$, where the variable $x$ stands alone on one side of the equal sign. The goal of solving any equation is to *isolate the variable* in this same manner.
+(dividir cada lado da equação pelo mesmo número *não nulo*)
 
-Putting together both strategies (applying the opposite operation and balancing equations like a scale) that we just explored, we summarize how to solve a one-step linear equation.
+## Resolvendo Equações de Um Passo e Declarando Conjuntos Solução
 
-Steps to Solving Simple (One-Step) Linear Equations
+Observe que quando resolvemos equações na subseção anterior, a equação final ficou como $x=\text{número}$, onde a variável $x$ fica sozinha em um lado do sinal de igual. O objetivo de resolver qualquer equação é *isolar a variável* dessa mesma maneira.
+
+Juntando as duas estratégias (aplicar a operação oposta e equilibrar equações como uma balança) que acabamos de explorar, resumimos como resolver uma equação linear de um passo.
+
+Passos para Resolver Equações Lineares Simples (de Um Passo)
 
 
 
-Let's look at a few examples.
+Vamos ver alguns exemplos.
 
-**Example**
+**Exemplo**
 
-Solve for $y$ in the equation $7+y=3$.
+Resolva para $y$ na equação $7+y=3$.
 
-To isolate $y$, we need to remove 7 from the left side. Since 7 is being *added* to $y$, we need to *subtract*7 from each side of the equation.
+Para isolar $y$, precisamos remover 7 do lado esquerdo. Como 7 está sendo *somado* a $y$, precisamos *subtrair* 7 de cada lado da equação.
 
 $$
 \begin{aligned}7+y&=3 \\ 7+y\subtractright{7}&=3\subtractright{7} \\ y&=-4\end{aligned}
 $$
 
-We should check the solution. To do that, substitute $-4$ in for $y$ in the original equation:
+Devemos verificar a solução. Para isso, substitua $-4$ no lugar de $y$ na equação original:
 
 $$
 \begin{aligned}7+y&=3 \\ 7+(\substitute{-4})&\wonder{=}3 \\ 3&\confirm{=}3\end{aligned}
 $$
 
-The solution $-4$ is checked, and the solution set is $\{-4\}$.
+A solução $-4$ está verificada, e o conjunto solução é $\{-4\}$.
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-Note that when solving the equation in  the exercise  we found $-3=a$, and did not bother to write it the other way round as $a=-3$. All that really matters is that we ended with a clear statement of the solution set, which was $\{-3\}$.
+Observe que ao resolver a equação no exercício anterior encontramos $-3=a$, e não nos preocupamos em escrever o contrário como $a=-3$. O que realmente importa é que terminamos com uma declaração clara do conjunto solução, que era $\{-3\}$.
 
-**Example**
+**Exemplo**
 
-The formula for a circle's circumference is $c=\pi d$, where $c$ represents circumference, $d$ represents diameter, and $\pi$ is a constant with the value of $3.1415926\ldots$.
+A fórmula para a circunferência de um círculo é $c=\pi d$, onde $c$ representa a circunferência, $d$ representa o diâmetro, e $\pi$ é uma constante com o valor de $3,1415926\ldots$.
 
-If a circle's circumference is $12\pi\,\text{ft}$, find the circle's diameter.
+Se a circunferência de um círculo é $12\pi\,\text{m}$, encontre o diâmetro do círculo.
 
-The circumference is given as $12\pi$ feet, so we will substitute $c$ in the formula with $12\pi$, giving the equation $12\pi=\pi d$. Now we will solve for $d$:
+A circunferência é dada como $12\pi$ metros, então substituiremos $c$ na fórmula por $12\pi$, obtendo a equação $12\pi=\pi d$. Agora resolveremos para $d$:
 
 $$
 \begin{aligned}12\pi&=\pi d \\ \divideunder{12\pi}{\pi}&=\divideunder{\pi d}{\pi} \\ 12&=d\end{aligned}
 $$
 
-We should check the solution by substituting 12 in for $d$ in the original equation:
+Devemos verificar a solução substituindo 12 no lugar de $d$ na equação original:
 
 $$
 \begin{aligned}12\pi&=\pi d \\ 12\pi&\wonder{=}\pi \substitute{(12)} \\ 12\pi&\confirm{=}12\pi\end{aligned}
 $$
 
-This checks out, so the circle's diameter is $12\,\text{ft}$.
+Isso confere, então o diâmetro do círculo é $12\,\text{m}$.
 
-**Exercise**
+**Exercício**
 
-Examples so far have solved an equation by undoing addition, subtraction, multiplication, or division. There is one last arithmetic action that we will look into undoing: *negation*. Negation is when you apply the negative sign to a number.  Undoing negation is simple though: just negate again. For example, $-(-42)=42$.
+Os exemplos até agora resolveram uma equação desfazendo adição, subtração, multiplicação ou divisão. Há uma última ação aritmética que vamos investigar como desfazer: a *negação*. A negação ocorre quando você aplica o sinal negativo a um número. Desfazer a negação é simples: basta negar novamente. Por exemplo, $-(-42)=42$.
 
-**Example**
+**Exemplo**
 
-Solve the equation $-b=2$ for $b$.
+Resolva a equação $-b=2$ para $b$.
 
-Our variable $b$ is not yet isolated because of the negative sign in front. To attack that negative sign, we can "negate" each side:
+Nossa variável $b$ ainda não está isolada por causa do sinal negativo na frente. Para lidar com esse sinal negativo, podemos "negar" cada lado:
 
 $$
 \begin{aligned}-b&=2 \\ \negate{-b}&=\negate{2} \\ b&=-2\end{aligned}
 $$
 
-We removed the negative sign from $-b$ by negating both sides, and we can see that the solution set is $\{-2\}$.
+Removemos o sinal negativo de $-b$ negando ambos os lados, e podemos ver que o conjunto solução é $\{-2\}$.
 
-An alternative is to think of the original negative sign as multiplication by $-1$. In that case, dividing each side by $-1$ will successfully isolate $b$.
+Uma alternativa é pensar no sinal negativo original como uma multiplicação por $-1$. Nesse caso, dividir cada lado por $-1$ isolará $b$ com sucesso.
 
 $$
 \begin{aligned}-b&=2 \\ -1\cdot b&=2 \\ \divideunder{-1\cdot b}{-1}&=\divideunder{2}{-1} \\ b&=-2\end{aligned}
 $$
 
-Another alternative is to recognize that multiplying on each side by $-1$ will also cancel that unwanted negative sign.
+Outra alternativa é reconhecer que multiplicar cada lado por $-1$ também cancelará esse sinal negativo indesejado.
 
 $$
 \begin{aligned}-b&=2 \\ \multiplyleft{-1}(-b)&=\multiplyleft{-1}(2) \\ b&=-2\end{aligned}
 $$
 
-It is recommended that you review these three approaches for undoing negation, settle on the method that you like, and use it consistently.
+Recomenda-se que você revise essas três abordagens para desfazer a negação, escolha o método de que gosta e o use de forma consistente.
 
-We should check the solution by substituting $-2$ in for $b$ in the original equation:
+Devemos verificar a solução substituindo $-2$ no lugar de $b$ na equação original:
 
 $$
 \begin{aligned}-b&=2 \\ -(\substitute{-2})&\confirm{=}2\end{aligned}
 $$
 
-The solution $-2$ is checked, and the solution set is $\{-2\}$.
+A solução $-2$ está verificada, e o conjunto solução é $\{-2\}$.
 
-## Equations with Fractions
+## Equações com Frações
 
-When an equation has fractions, solving it uses the same principles. Of course you may need to use fraction arithmetic. Also, you might make good use of the reciprocal of a fraction as described in  the example .
+Quando uma equação tem frações, resolvê-la usa os mesmos princípios. É claro que você pode precisar usar aritmética de frações. Além disso, você pode fazer bom uso do inverso de uma fração, como descrito no exemplo anterior.
 
-**Example**
+**Exemplo**
 
-Solve the equation $\frac{2}{3}+g=\frac{1}{2}$ for $g$.
+Resolva a equação $\frac{2}{3}+g=\frac{1}{2}$ para $g$.
 
-Since $\frac23$ is added to $g$, we will subtract $\frac23$ from each side.
+Como $\frac23$ está somado a $g$, subtrairemos $\frac23$ de cada lado.
 
 $$
 \begin{aligned}\frac{2}{3}+g&=\frac{1}{2} \\ \frac{2}{3}+g\subtractright{\frac{2}{3}}&=\frac{1}{2}\subtractright{\frac{2}{3}} \\ g&=\highlight{\frac{3}{6}}-\highlight{\frac{4}{6}} \\ g&=-\frac{1}{6}\end{aligned}
 $$
 
-We should check the solution by substituting $-\frac{1}{6}$ in for $g$:
+Devemos verificar a solução substituindo $-\frac{1}{6}$ no lugar de $g$:
 
 $$
 \begin{aligned}\frac{2}{3}+g&=\frac{1}{2} \\ \frac{2}{3}+\left(\substitute{-\frac{1}{6}}\right)&\wonder{=}\frac{1}{2} \\ \frac{4}{6}+\left(-\frac{1}{6}\right)&\wonder{=}\frac{1}{2} \\ \frac{3}{6}&\confirm{=}\frac{1}{2}\end{aligned}
 $$
 
-The solution $-\frac{1}{6}$ is checked, and the solution set is $\left\{-\frac{1}{6}\right\}$.
+A solução $-\frac{1}{6}$ está verificada, e o conjunto solução é $\left\{-\frac{1}{6}\right\}$.
 
-**Exercise**
+**Exercício**
 
-When the variable in an equation is multiplied by a fraction, you can use the reciprocal of that fraction to help solve the equation. The *reciprocal* of a fraction is the fraction you get  from swapping the numerator and denominator. For example, the reciprocal of $\frac{2}{3}$ is $\frac{3}{2}$.
+Quando a variável em uma equação é multiplicada por uma fração, você pode usar o inverso dessa fração para ajudar a resolver a equação. O *inverso* de uma fração é a fração que você obtém trocando o numerador e o denominador. Por exemplo, o inverso de $\frac{2}{3}$ é $\frac{3}{2}$.
 
-A reciprocal is useful because when a fraction is multiplied by its reciprocal, the result is 1. For example, $\frac{2}{3}\cdot\frac{3}{2}=1$. This helps us remove a fraction when it is multiplied by the variable.
+Um inverso é útil porque, quando uma fração é multiplicada pelo seu inverso, o resultado é 1. Por exemplo, $\frac{2}{3}\cdot\frac{3}{2}=1$. Isso nos ajuda a remover uma fração quando ela está multiplicando a variável.
 
-**Example**
+**Exemplo**
 
-Solve the equation $\frac{5}{8}d=7$ for $d$.
+Resolva a equação $\frac{5}{8}d=7$ para $d$.
 
-Our variable $d$ is multiplied by the fraction $\frac{5}{8}$. While we *could* divide on each side by $\frac{5}{8}$, that leads to a messy four-level equation: $\frac{\frac{5}{8}d}{\frac{5}{8}}=\frac{7}{\frac{5}{8}}$. To avoid this, we can just *multiply* on each side by the reciprocal of $\frac{5}{8}$.
+Nossa variável $d$ está multiplicada pela fração $\frac{5}{8}$. Embora *pudéssemos* dividir cada lado por $\frac{5}{8}$, isso levaria a uma equação confusa de quatro níveis: $\frac{\frac{5}{8}d}{\frac{5}{8}}=\frac{7}{\frac{5}{8}}$. Para evitar isso, podemos simplesmente *multiplicar* cada lado pelo inverso de $\frac{5}{8}$.
 
 $$
 \begin{aligned}\frac{5}{8}d&=7 \\ \multiplyleft{\frac{8}{5}}\frac{5}{8}d&=\multiplyleft{\frac{8}{5}}7 \\ 1d&=\frac{8}{5}\cdot\highlight{\frac{7}{1}} \\ d&=\frac{56}{5}\end{aligned}
 $$
 
-We should check the solution by substituting $\frac{56}{5}$ in for $d$:
+Devemos verificar a solução substituindo $\frac{56}{5}$ no lugar de $d$:
 
 $$
 \begin{aligned}\frac{5}{8}\substitute{\left(\frac{56}{5}\right)}&\wonder{=}7 \\ \frac{\cancel{5}}{8}\left(\frac{56}{\cancel{5}}\right)&\wonder{=}7 \\ \frac{1}{\cancel{8}}\left(\frac{\cancelto{7}{56}}{1}\right)&\wonder{=}7 \\ \frac{7}{1}&\confirm{=}7\end{aligned}
 $$
 
-The solution $\frac{56}{5}$ is checked, and the solution set is $\left\{\frac{56}{5}\right\}$.
+A solução $\frac{56}{5}$ está verificada, e o conjunto solução é $\left\{\frac{56}{5}\right\}$.
 
-**Exercise**
+**Exercício**
 
-Sometimes the variable is in the numerator of a fraction, like in $\frac{3x}{4}$. This is actually the same as $\frac{3}{4}x$. Either way, $x$ is multiplied by 3 and divided by 4. So this is another situation where the reciprocal of a fraction can help.
+Às vezes a variável está no numerador de uma fração, como em $\frac{3x}{4}$. Isso é, na verdade, o mesmo que $\frac{3}{4}x$. De qualquer forma, $x$ é multiplicado por 3 e dividido por 4. Então esta é outra situação em que o inverso de uma fração pode ajudar.
 
-**Example**
+**Exemplo**
 
-Solve the equation $\frac{3x}{4}=10$ for $x$.
+Resolva a equação $\frac{3x}{4}=10$ para $x$.
 
-We can multiply on each side by $\frac{4}{3}$ and that will isolate $x$:
+Podemos multiplicar cada lado por $\frac{4}{3}$ e isso isolará $x$:
 
 $$
 \begin{aligned}\frac{3x}{4}&=10 \\ \multiplyleft{\frac{4}{3}}\left(\frac{3x}{4}\right)&=\multiplyleft{\frac{4}{3}}(10) \\ \frac{4}{\cancel{3}}\left(\frac{\cancel{3}x}{4}\right)&=\frac{4}{3}\left(\highlight{\frac{10}{1}}\right) \\ \frac{\cancel{4}}{1}\left(\frac{x}{\cancel{4}}\right)&=\frac{40}{3} \\ x&=\frac{40}{3}\end{aligned}
 $$
 
-We should check the solution by substituting $\frac{40}{3}$ in for $x$ in the original equation:
+Devemos verificar a solução substituindo $\frac{40}{3}$ no lugar de $x$ na equação original:
 
 $$
 \begin{aligned}\frac{3x}{4}&=10 \\ \frac{3\left(\substitute{\frac{40}{3}}\right)}{4}&\wonder{=}10 \\ \frac{40}{4}&\wonder{=}10 \\ 10&\confirm{=}10\end{aligned}
 $$
 
-The solution $\frac{40}{3}$ is checked, and the solution set is $\left\{\frac{40}{3}\right\}$.
+A solução $\frac{40}{3}$ está verificada, e o conjunto solução é $\left\{\frac{40}{3}\right\}$.
 
-**Exercise**
-
-##
-
-**Exercise**
-
-If you imagine the equation $2x+3=11$ as a balance scale with bricks on each side, how many bricks do you imagine are on the left side? How many *types* of brick do you imagine being on the left side?
-
-**Exercise**
-
-What is the opposite operation of multiplying by a negative number?
-
-**Exercise**
-
-Each time you solve an algebra equation, there is something you should be in the habit of doing at the end. Describe that thing you should do.
+**Exercício**
 
 ##
 
+**Exercício**
+
+Se você imaginar a equação $2x+3=11$ como uma balança com tijolos em cada lado, quantos tijolos você imagina que estão no lado esquerdo? Quantos *tipos* de tijolo você imagina que estão no lado esquerdo?
+
+**Exercício**
+
+Qual é a operação oposta de multiplicar por um número negativo?
+
+**Exercício**
+
+Cada vez que você resolve uma equação algébrica, há algo que você deveria ter o hábito de fazer no final. Descreva essa coisa que você deveria fazer.
+
+##

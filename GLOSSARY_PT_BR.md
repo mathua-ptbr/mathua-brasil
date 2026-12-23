@@ -67,3 +67,67 @@
 | unit price / unit rate | preço unitário / taxa unitária | |
 | reasonable / estimate | razoável / estimar (estimativa) | |
 | regroup / carry / borrow | reagrupamento / empréstimo | |
+
+## 6. Decimais (`dec.*`)
+| Inglês | Português (`pt-BR`) | Observação |
+|---|---|---|
+| terminating decimal | decimal exato | |
+| repeating decimal | dízima periódica | |
+| tenths / hundredths / thousandths | décimos / centésimos / milésimos | |
+| decimal point | vírgula decimal | No `pt-BR` usar vírgula (`,`) em decimais |
+| unit price | preço unitário | |
+| change (money) | troco | |
+
+## 7. Porcentagem (`pct.*`)
+| Inglês | Português (`pt-BR`) | Observação |
+|---|---|---|
+| percent / percentage | porcentagem (ou por cento) | *por cento* após número (ex.: *20 por cento*) |
+| benchmark percent | porcentagem de referência | ex.: 10%, 25%, 50% |
+| percent increase / decrease | aumento / redução percentual | |
+| percent change | variação percentual | |
+| percent error | erro percentual | |
+| percentage points | pontos percentuais | Não confundir com variação percentual |
+| discount / sale price | desconto / preço promocional | |
+| sales tax / tip | imposto / gorjeta | |
+| commission | comissão | |
+| markup / selling price | markup (acréscimo) / preço de venda | |
+| simple interest | juros simples | *principal* = capital inicial |
+| depreciation | depreciação | |
+| reverse percent / original value | porcentagem inversa / valor original | |
+| concentration | concentração | |
+
+## 8. Razão e Proporção (`ratio.*`)
+| Inglês | Português (`pt-BR`) | Observação |
+|---|---|---|
+| ratio | razão | |
+| proportion | proporção | |
+| rate / unit rate | taxa / taxa unitária | |
+| ratio table | tabela de razão (ou tabela de proporção) | |
+| proportional relationship | relação proporcional | |
+| constant of proportionality | constante de proporcionalidade | |
+| scale drawing / scale factor | desenho em escala / fator de escala (ou escala) | |
+| similar figures | figuras semelhantes | |
+| tape diagram | diagrama de barras | |
+| part-to-whole ratio | razão parte-todo | |
+| better buy | melhor compra | |
+| density / speed | densidade / velocidade | |
+
+## 9. Pré-Álgebra (`prealg.*`)
+| Inglês | Português (`pt-BR`) | Observação |
+|---|---|---|
+| variable / constant term | variável / termo constante | |
+| independent / dependent variable | variável independente / dependente | |
+| algebraic expression | expressão algébrica | |
+| evaluate an expression | calcular o valor da expressão | Evitar calque *"avaliar"* |
+| like terms / combine like terms | termos semelhantes / reduzir termos semelhantes | |
+| coefficient | coeficiente | |
+| distributive property | propriedade distributiva | |
+| factor out (common factor) | colocar um fator comum em evidência | |
+| equation / literal equation | equação / equação literal (fórmula) | |
+| inequality / compound inequality | inequação / inequação composta | |
+| solution / no solution / infinitely many solutions | solução / sem solução (impossível) / infinitas soluções | |
+| function table / function notation / function rule | tabela de função / notação de função / lei de formação (lei da função) | |
+| rational / irrational / real numbers | números racionais / irracionais / reais | |
+| dimensional analysis | análise dimensional | |
+| significant figures / precision | algarismos significativos / precisão | |
+| US customary units (`prealg.measure.*`) | unidades usuais (imperiais) | **Exceção à seção 2:** quando a aula *ensina* conversão de unidades usuais/imperiais (ex.: `prealg.measure.convert`, `capacity`, `weight`, `dimensional`, `temperature` °C↔°F), preservar as unidades ensinadas como conteúdo matemático |

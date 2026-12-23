@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve linear inequalities",
-    "section": "Solving Linear Inequalities",
+    "label": "Resolver inequações lineares",
+    "section": "Resolvendo Inequações Lineares",
     "subgoals": [
-      "Isolate the variable",
-      "Keep the inequality direction",
-      "Graph the solution set"
+      "Isolar a variável",
+      "Manter o sentido da inequação",
+      "Representar graficamente o conjunto solução"
     ]
   },
   {
-    "label": "Negation",
-    "section": "Negation",
+    "label": "Negação",
+    "section": "Negação",
     "subgoals": [
-      "Negate both sides carefully",
-      "Reverse the inequality sign",
-      "Check the direction"
+      "Negar ambos os lados com cuidado",
+      "Inverter o sinal da inequação",
+      "Conferir o sentido"
     ]
   },
   {
-    "label": "Check the solution",
+    "label": "Verificar a solução",
     "section": "",
     "subgoals": [
-      "Pick a value from the solution set",
-      "Verify it satisfies the inequality",
-      "Pick one outside to confirm"
+      "Escolher um valor do conjunto solução",
+      "Verificar se ele satisfaz a inequação",
+      "Escolher um valor fora para confirmar"
     ]
   }
 ]

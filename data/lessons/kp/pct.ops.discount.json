@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve discount applications",
-    "section": "Solve Discount Applications",
+    "label": "Resolver aplicações de desconto",
+    "section": "Resolver aplicações de desconto",
     "subgoals": [
-      "Find the discount amount",
-      "Subtract it from the original price",
-      "State the sale price"
+      "Encontrar o valor do desconto",
+      "Subtrair do preço original",
+      "Indicar o preço promocional"
     ]
   },
   {
-    "label": "Discount",
-    "section": "Discount",
+    "label": "Desconto",
+    "section": "Desconto",
     "subgoals": [
-      "Write the discount as a percent equation",
-      "Solve for the amount off",
-      "Verify the sale price"
+      "Escrever o desconto como uma equação de porcentagem",
+      "Calcular o valor do desconto",
+      "Verificar o preço promocional"
     ]
   },
   {
-    "label": "Solve mark-up applications",
-    "section": "Solve Mark-up Applications",
+    "label": "Resolver aplicações de acréscimo (markup)",
+    "section": "Resolver aplicações de markup (acréscimo)",
     "subgoals": [
-      "Find the mark-up amount",
-      "Add it to the cost",
-      "State the selling price"
+      "Encontrar o valor do acréscimo",
+      "Adicionar ao custo",
+      "Indicar o preço de venda"
     ]
   }
 ]

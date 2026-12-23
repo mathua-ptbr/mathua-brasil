@@ -1,29 +1,29 @@
 [
   {
-    "label": "Locate decimals on the number line",
-    "section": "Locate Decimals on the Number Line",
+    "label": "Localizar decimais na reta numérica",
+    "section": "Localizar decimais na reta numérica",
     "subgoals": [
-      "Divide the interval into tenths and hundredths",
-      "Place the decimal exactly",
-      "Read its position"
+      "Dividir o intervalo em décimos e centésimos",
+      "Posicionar o decimal exatamente",
+      "Ler sua posição"
     ]
   },
   {
-    "label": "Order decimals",
-    "section": "Order Decimals",
+    "label": "Ordenar decimais",
+    "section": "Ordenar decimais",
     "subgoals": [
-      "Compare digit by digit from left to right",
-      "Align the decimal points",
-      "Order the set"
+      "Comparar dígito a dígito da esquerda para a direita",
+      "Alinhar as vírgulas decimais",
+      "Ordenar o conjunto"
     ]
   },
   {
-    "label": "Equivalent decimals",
-    "section": "Equivalent Decimals",
+    "label": "Decimais equivalentes",
+    "section": "Decimais equivalentes",
     "subgoals": [
-      "Recognize trailing zeros as equal",
-      "Use equivalent forms to compare",
-      "Write the comparison"
+      "Reconhecer zeros à direita como iguais",
+      "Usar formas equivalentes para comparar",
+      "Escrever a comparação"
     ]
   }
 ]

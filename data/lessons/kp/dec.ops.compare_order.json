@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compare decimals place by place",
-    "section": "Comparing Decimals Digit by Digit",
+    "label": "Comparar decimais casa por casa",
+    "section": "Comparando decimais dígito a dígito",
     "subgoals": [
-      "Line up the decimal points",
-      "Pad the shorter decimal with zeros",
-      "Let the first differing place decide"
+      "Alinhar as vírgulas decimais",
+      "Completar o decimal mais curto com zeros",
+      "Deixar a primeira casa diferente decidir"
     ]
   },
   {
-    "label": "Order a decimal list",
-    "section": "Ordering a List of Decimals",
+    "label": "Ordenar uma lista de decimais",
+    "section": "Ordenando uma lista de decimais",
     "subgoals": [
-      "Sort by the highest place value first",
-      "Break ties with the next place",
-      "Check each neighboring pair"
+      "Ordenar primeiro pelo maior valor posicional",
+      "Desempatar com a próxima casa",
+      "Conferir cada par vizinho"
     ]
   },
   {
-    "label": "Order signed decimals",
-    "section": "Decimals Below Zero",
+    "label": "Ordenar decimais com sinal",
+    "section": "Decimais abaixo de zero",
     "subgoals": [
-      "Locate each negative decimal left of zero",
-      "Treat the value farther from zero as smaller",
-      "Place positives after negatives"
+      "Localizar cada decimal negativo à esquerda do zero",
+      "Tratar o valor mais distante do zero como menor",
+      "Colocar os positivos depois dos negativos"
     ]
   }
 ]

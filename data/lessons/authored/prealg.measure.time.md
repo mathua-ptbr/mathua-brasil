@@ -1,21 +1,21 @@
-# Converting units of time
+# Conversão de unidades de tempo
 
-## Hours and minutes
+## Horas e minutos
 
-One hour contains 60 minutes. Multiply the number of hours by 60 and add any extra minutes. Two hours and 15 minutes is 135 minutes.
+Uma hora contém 60 minutos. Multiplique o número de horas por 60 e some os minutos extras. Duas horas e 15 minutos são 135 minutos.
 
-Keep the units in the calculation. Multiplying hours by 60 changes the unit from hours to minutes, so the result is a number of minutes.
+Mantenha as unidades no cálculo. Multiplicar horas por 60 muda a unidade de horas para minutos, então o resultado é um número de minutos.
 
-## Minutes and seconds
+## Minutos e segundos
 
-One minute contains 60 seconds. Multiply the number of minutes by 60 to convert to seconds. A time given in hours and minutes can first be converted to minutes and then to seconds.
+Um minuto contém 60 segundos. Multiplique o número de minutos por 60 para converter em segundos. Um tempo dado em horas e minutos pode primeiro ser convertido em minutos e depois em segundos.
 
-When a time has several units, convert from the largest unit to the smallest one step at a time. This keeps each multiplication easy to check.
+Quando um tempo tem várias unidades, converta da maior unidade para a menor, uma etapa de cada vez. Isso mantém cada multiplicação fácil de conferir.
 
-## Elapsed time
+## Tempo decorrido
 
-Elapsed time is the difference between an end time and a start time. Convert both times to the same unit before subtracting. If the end time is after midnight, add 24 hours to the end time before subtracting.
+O tempo decorrido é a diferença entre um horário final e um horário inicial. Converta os dois horários para a mesma unidade antes de subtrair. Se o horário final for depois da meia-noite, some 24 horas ao horário final antes de subtrair.
 
-Check the elapsed time by adding it back to the start time. The result must equal the end time.
+Confira o tempo decorrido somando-o de volta ao horário inicial. O resultado deve ser igual ao horário final.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

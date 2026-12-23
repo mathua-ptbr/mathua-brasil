@@ -1,29 +1,29 @@
 [
   {
-    "label": "Write a ratio as a fraction",
-    "section": "Write a Ratio as a Fraction",
+    "label": "Escrever uma razão como fração",
+    "section": "Escrever uma razão como fração",
     "subgoals": [
-      "Write the comparison as a fraction",
-      "Cancel common units",
-      "Reduce the numbers"
+      "Escrever a comparação como fração",
+      "Cancelar unidades comuns",
+      "Reduzir os números"
     ]
   },
   {
-    "label": "Ratios",
-    "section": "Ratios",
+    "label": "Razões",
+    "section": "Razões",
     "subgoals": [
-      "Express the ratio in lowest terms",
-      "Use equivalent forms",
-      "Keep the order of quantities"
+      "Expressar a razão na forma irredutível",
+      "Usar formas equivalentes",
+      "Manter a ordem das quantidades"
     ]
   },
   {
-    "label": "Applications of ratios",
-    "section": "Applications of Ratios",
+    "label": "Aplicações de razões",
+    "section": "Aplicações das razões",
     "subgoals": [
-      "Simplify ratios in context",
-      "Scale quantities by the same factor",
-      "Verify the comparison"
+      "Simplificar razões em contexto",
+      "Escalar quantidades pelo mesmo fator",
+      "Verificar a comparação"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "dec.ops.div",
-  "setup": "You are dividing [[a]] by [[b]].",
+  "setup": "Você está dividindo [[a]] por [[b]].",
   "steps": [
     {
       "fact": "b",
-      "say": "Dividing by a decimal is the same as dividing by a fraction, so move the point in the divisor to make it a whole number — and move it the same number of places in the dividend so the answer keeps its place."
+      "say": "Dividir por um decimal é o mesmo que dividir por uma fração, então mova a vírgula do divisor para torná-lo um número inteiro — e mova-a o mesmo número de casas no dividendo para que o quociente mantenha seu valor posicional."
     },
     {
       "fact": "result",
-      "say": "The quotient is [[result]]."
+      "say": "O quociente é [[result]]."
     }
   ],
-  "answer": "The quotient is [[result]]."
+  "answer": "O quociente é [[result]]."
 }

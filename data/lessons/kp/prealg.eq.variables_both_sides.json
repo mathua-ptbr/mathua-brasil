@@ -1,29 +1,29 @@
 [
   {
-    "label": "Collect variables on one side",
-    "section": "Collecting Variables on One Side",
+    "label": "Reunir as variáveis em um lado",
+    "section": "Reunindo as variáveis em um lado",
     "subgoals": [
-      "Subtract the smaller variable term",
-      "Move the constants to the other side",
-      "Divide by the coefficient"
+      "Subtrair o termo com a variável de menor valor",
+      "Mover as constantes para o outro lado",
+      "Dividir pelo coeficiente"
     ]
   },
   {
-    "label": "Combine repeated variable terms",
-    "section": "Equations With Variables Twice",
+    "label": "Reduzir termos com variável repetidos",
+    "section": "Equações com a variável em mais de dois lugares",
     "subgoals": [
-      "Combine like terms on each side",
-      "Collect the variable on one side",
-      "Solve and simplify"
+      "Reduzir termos semelhantes em cada lado",
+      "Reunir a variável em um lado",
+      "Resolver e simplificar"
     ]
   },
   {
-    "label": "Check both sides",
-    "section": "Checking Both Sides",
+    "label": "Conferir os dois lados",
+    "section": "Conferindo os dois lados",
     "subgoals": [
-      "Substitute the solution into each side",
-      "Compare the two values",
-      "Recheck the collection step on a mismatch"
+      "Substituir a solução em cada lado",
+      "Comparar os dois valores",
+      "Revisar a etapa de reagrupamento em caso de divergência"
     ]
   }
 ]

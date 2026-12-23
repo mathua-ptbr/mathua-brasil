@@ -1,29 +1,29 @@
-# Simple interest
+# Juros simples
 
-Simple interest is a charge for borrowing money or a payment for saving money. It is calculated on the original principal only, so the interest does not compound.
+Juros simples são uma cobrança pelo empréstimo de dinheiro ou um pagamento por guardar dinheiro. São calculados apenas sobre o capital inicial, portanto os juros não são compostos.
 
-## The simple-interest formula
+## A fórmula dos juros simples
 
-The formula is
+A fórmula é
 
 \[
 I = P \times r \times t,
 \]
 
-where \(P\) is the principal, \(r\) is the annual interest rate written as a decimal, and \(t\) is the time in years. The result \(I\) is the interest, not the total balance.
+em que \(P\) é o capital inicial, \(r\) é a taxa de juros anual escrita como decimal e \(t\) é o tempo em anos. O resultado \(I\) é o juro, não o saldo total.
 
-## Convert the rate and keep time in years
+## Converta a taxa e mantenha o tempo em anos
 
-Write the percent as a decimal before multiplying. \(5\% = 0.05\). If the time is given in months, convert it to years first: 6 months is 0.5 year, and 18 months is 1.5 years.
+Escreva a porcentagem como decimal antes de multiplicar. \(5\% = 0,05\). Se o tempo for dado em meses, converta-o para anos primeiro: 6 meses são 0,5 ano, e 18 meses são 1,5 ano.
 
-For \(\$1{,}200\) at \(5\%\) for 3 years,
+Para \(\$1.200\) a \(5\%\) por 3 anos,
 
 \[
-I = 1200 \times 0.05 \times 3 = 180.
+I = 1200 \times 0,05 \times 3 = 180.
 \]
 
-The interest is \(\$180\).
+O juro é \(\$180\).
 
-## Interest is not the balance
+## O juro não é o saldo
 
-The interest is the extra amount. The total amount owed or available is principal plus interest: \(1200 + 180 = 1380\). Simple interest uses the original principal every year; it does not add the first year's interest to the principal before calculating the second year's interest.
+O juro é o valor adicional. O valor total devido ou disponível é o capital inicial mais o juro: \(1200 + 180 = 1380\). Os juros simples usam o capital inicial todos os anos; eles não somam o juro do primeiro ano ao capital antes de calcular o juro do segundo ano.

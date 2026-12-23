@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cross multiply a proportion",
-    "section": "Cross Multiplication",
+    "label": "Multiplicar em cruz uma proporção",
+    "section": "Multiplicação cruzada",
     "subgoals": [
-      "Multiply each numerator by the opposite denominator",
-      "Set the two products equal",
-      "Solve the linear equation"
+      "Multiplicar cada numerador pelo denominador oposto",
+      "Igualar os dois produtos",
+      "Resolver a equação linear"
     ]
   },
   {
-    "label": "Solve for a denominator",
-    "section": "The Variable in the Denominator",
+    "label": "Resolver para um denominador",
+    "section": "A variável no denominador",
     "subgoals": [
-      "Cross multiply as usual",
-      "Exclude a zero denominator",
-      "Divide by the coefficient"
+      "Multiplicar em cruz como de costume",
+      "Excluir um denominador igual a zero",
+      "Dividir pelo coeficiente"
     ]
   },
   {
-    "label": "Handle a sum in a numerator",
-    "section": "Proportions With a Sum",
+    "label": "Lidar com uma soma em um numerador",
+    "section": "Proporções com uma soma",
     "subgoals": [
-      "Cross multiply the expression",
-      "Divide before distributing when possible",
-      "Substitute to confirm both ratios"
+      "Multiplicar a expressão em cruz",
+      "Dividir antes de distribuir quando possível",
+      "Substituir para confirmar as duas razões"
     ]
   }
 ]

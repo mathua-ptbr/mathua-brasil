@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rounding decimals",
-    "section": "Rounding decimals",
+    "label": "Arredondamento de decimais",
+    "section": "Arredondamento de decimais",
     "subgoals": [
-      "Identify the given information for rounding decimals.",
-      "Apply the relationship in rounding decimals.",
-      "Check the result against the original decimal estimate problem."
+      "Identificar as informações dadas para arredondar decimais.",
+      "Aplicar a relação no arredondamento de decimais.",
+      "Conferir o resultado com o problema original de estimativa com decimais."
     ]
   },
   {
-    "label": "Estimating sums and products",
-    "section": "Estimating sums and products",
+    "label": "Estimativa de somas e produtos",
+    "section": "Estimando somas e produtos",
     "subgoals": [
-      "Identify the given information for estimating sums and products.",
-      "Apply the relationship in estimating sums and products.",
-      "Check the result against the original decimal estimate problem."
+      "Identificar as informações dadas para estimar somas e produtos.",
+      "Aplicar a relação na estimativa de somas e produtos.",
+      "Conferir o resultado com o problema original de estimativa com decimais."
     ]
   },
   {
-    "label": "Comparing with the exact value",
-    "section": "Comparing with the exact value",
+    "label": "Comparação com o valor exato",
+    "section": "Comparando com o valor exato",
     "subgoals": [
-      "Identify the given information for comparing with the exact value.",
-      "Apply the relationship in comparing with the exact value.",
-      "Check the result against the original decimal estimate problem."
+      "Identificar as informações dadas para comparar com o valor exato.",
+      "Aplicar a relação na comparação com o valor exato.",
+      "Conferir o resultado com o problema original de estimativa com decimais."
     ]
   }
 ]

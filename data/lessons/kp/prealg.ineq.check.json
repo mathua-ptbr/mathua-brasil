@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test a candidate value",
-    "section": "Testing a Value",
+    "label": "Testar um valor candidato",
+    "section": "Testando um valor",
     "subgoals": [
-      "Substitute the value for the variable",
-      "Simplify each side",
-      "Compare the two sides"
+      "Substituir o valor na variável",
+      "Simplificar cada lado",
+      "Comparar os dois lados"
     ]
   },
   {
-    "label": "Test the boundary",
-    "section": "The Boundary Value",
+    "label": "Testar a fronteira",
+    "section": "O valor de fronteira",
     "subgoals": [
-      "Solve to find the boundary",
-      "Substitute the boundary value",
-      "Decide from the inequality sign"
+      "Resolver para encontrar a fronteira",
+      "Substituir o valor da fronteira",
+      "Decidir a partir do sinal da inequação"
     ]
   },
   {
-    "label": "Accept or reject a value",
-    "section": "Accepting or Rejecting",
+    "label": "Aceitar ou rejeitar um valor",
+    "section": "Aceitando ou rejeitando",
     "subgoals": [
-      "Test a value outside the interval",
-      "Test a value inside the interval",
-      "Report each verdict separately"
+      "Testar um valor fora do intervalo",
+      "Testar um valor dentro do intervalo",
+      "Relatar cada veredito separadamente"
     ]
   }
 ]

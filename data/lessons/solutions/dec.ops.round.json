@@ -1,15 +1,15 @@
 {
   "concept": "dec.ops.round",
-  "setup": "You are rounding [[n]] to two decimal places.",
+  "setup": "Você está arredondando [[n]] para duas casas decimais.",
   "steps": [
     {
       "fact": "third",
-      "say": "Look at the third decimal digit — the one that would be dropped. Here it is [[third]]."
+      "say": "Observe o terceiro algarismo decimal — aquele que será descartado. Aqui ele é [[third]]."
     },
     {
       "fact": "n",
-      "say": "If it is 5 or more the hundredths round up; if less, they stay. Applying that to [[n]] gives the value below."
+      "say": "Se ele for 5 ou mais, os centésimos aumentam em uma unidade; se for menor, permanecem. Aplicando isso a [[n]], obtemos o valor abaixo."
     }
   ],
-  "answer": "Rounded to the nearest hundredth, [[n]] is [[result]]."
+  "answer": "Arredondado para o centésimo mais próximo, [[n]] é [[result]]."
 }

@@ -1,19 +1,19 @@
-# Checking a solution to an inequality
+# Verificando a solução de uma inequação
 
-## Testing a Value
+## Testando um valor
 
-Checking an inequality means substituting the value and comparing the two sides. For \\(3x - 1 < 8\\), test \\(x = 2\\). The left side is \\(3(2) - 1 = 5\\). Since 5 is less than 8, the value is a solution.
+Verificar uma inequação significa substituir o valor e comparar os dois lados. Para \\(3x - 1 < 8\\), teste \\(x = 2\\). O lado esquerdo é \\(3(2) - 1 = 5\\). Como 5 é menor que 8, o valor é uma solução.
 
-Substitution is the same as for an equation, but the conclusion depends on a comparison rather than on equality. Write the substituted statement in full before deciding, because a quick mental comparison is where sign errors survive.
+A substituição é igual à de uma equação, mas a conclusão depende de uma comparação, e não de uma igualdade. Escreva a sentença substituída por completo antes de decidir, pois é na comparação mental rápida que os erros de sinal sobrevivem.
 
-## The Boundary Value
+## O valor de fronteira
 
-Solving the inequality gives the boundary. From \\(3x - 1 < 8\\), add 1 and divide by 3 to get \\(x < 3\\). The value 3 is the boundary. It is not a solution because the inequality is strict.
+Resolver a inequação fornece a fronteira. De \\(3x - 1 < 8\\), some 1 e divida por 3 para obter \\(x < 3\\). O valor 3 é a fronteira. Ele não é uma solução porque a inequação é estrita.
 
-Substituting 3 gives \\(8 < 8\\), which is false. A boundary is a solution only when the sign includes equality, as in \\(x \\le 3\\). Test the boundary separately, since it is the one value the algebra treats specially.
+Substituir 3 dá \\(8 < 8\\), o que é falso. Uma fronteira é solução apenas quando o sinal inclui a igualdade, como em \\(x \\le 3\\). Teste a fronteira separadamente, pois é o único valor que a álgebra trata de modo especial.
 
-## Accepting or Rejecting
+## Aceitando ou rejeitando
 
-A single test decides one candidate, so test each value that matters. Take \\(x = 4\\) for the same inequality. The left side is 11. Since 11 is not less than 8, the value 4 is rejected.
+Um único teste decide um candidato, então teste cada valor que importa. Tome \\(x = 4\\) para a mesma inequação. O lado esquerdo é 11. Como 11 não é menor que 8, o valor 4 é rejeitado.
 
-Then test \\(x = 0\\). The left side is -1, which is less than 8, so 0 is accepted. Avoid testing only a value that works, because a rejected candidate is the one that exposes a reversed inequality sign.
+Em seguida, teste \\(x = 0\\). O lado esquerdo é -1, que é menor que 8, então 0 é aceito. Evite testar apenas um valor que funciona, pois é um candidato rejeitado que expõe um sinal de inequação invertido.

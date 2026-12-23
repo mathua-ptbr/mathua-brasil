@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.commission",
-  "setup": "The sales amount is $[[sales]] and the commission rate is [[rate]]%.",
+  "setup": "O valor das vendas é [[sales]] e a taxa de comissão é [[rate]]%.",
   "steps": [
     {
       "fact": "sales",
-      "say": "Start with the sales amount, $[[sales]]."
+      "say": "Comece com o valor das vendas, [[sales]]."
     },
     {
       "fact": "rate",
-      "say": "Write the rate as [[rate]]/100 and multiply it by the sales."
+      "say": "Escreva a taxa como [[rate]]/100 e multiplique pelo valor das vendas."
     }
   ],
-  "answer": "The commission is $[[commission]]."
+  "answer": "A comissão é [[commission]]."
 }

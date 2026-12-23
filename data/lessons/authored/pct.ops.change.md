@@ -1,25 +1,25 @@
-# Percent change
+# Variação percentual
 
-Percent change compares the amount of change with the original value. It answers a different question from "what is the new value?", because the same change is a different percentage depending on where it started.
+A variação percentual compara a quantidade de variação com o valor original. Ela responde a uma pergunta diferente de "qual é o novo valor?", porque a mesma variação representa uma porcentagem diferente dependendo de onde ela começou.
 
-## Find the amount of change
+## Encontre a quantidade de variação
 
-Subtract the smaller value from the larger. For an increase, the change is new minus old. For a decrease, the change is old minus new. Keep the change positive; the direction is a separate fact.
+Subtraia o menor valor do maior. Para um aumento, a variação é o novo menos o antigo. Para uma redução, a variação é o antigo menos o novo. Mantenha a variação positiva; a direção é um fato separado.
 
-For a change from 80 to 100, the amount of change is \(100 - 80 = 20\).
+Para uma variação de 80 para 100, a quantidade de variação é \(100 - 80 = 20\).
 
-## Divide by the original value
+## Divida pelo valor original
 
-Percent change always uses the original value as the denominator:
+A variação percentual sempre usa o valor original como denominador:
 
 \[
-\text{percent change} = \frac{\text{change}}{\text{original}} \times 100.
+\text{variação percentual} = \frac{\text{variação}}{\text{original}} \times 100.
 \]
 
-For the change from 80 to 100, \(\frac{20}{80} \times 100 = 25\%\). Dividing by the new value instead would answer a different question and give \(20\%\), which is not the percent change from 80.
+Para a variação de 80 para 100, \(\frac{20}{80} \times 100 = 25\%\). Dividir pelo novo valor em vez disso responderia a uma pergunta diferente e daria \(20\%\), que não é a variação percentual a partir de 80.
 
-## Name the direction
+## Nomeie a direção
 
-If the new value is larger, the change is a percent increase. If the new value is smaller, it is a percent decrease. The percent itself stays positive.
+Se o novo valor for maior, a variação é um aumento percentual. Se o novo valor for menor, é uma redução percentual. A porcentagem em si permanece positiva.
 
-A change from 100 to 80 is a \(20\%\) decrease, because \(\frac{20}{100} \times 100 = 20\). Notice that 80 to 100 is a \(25\%\) increase while 100 to 80 is a \(20\%\) decrease. The two changes have the same size, but they do not have the same percentage, because the original value is different.
+Uma variação de 100 para 80 é uma redução de \(20\%\), porque \(\frac{20}{100} \times 100 = 20\). Observe que 80 para 100 é um aumento de \(25\%\), enquanto 100 para 80 é uma redução de \(20\%\). As duas variações têm o mesmo tamanho, mas não têm a mesma porcentagem, porque o valor original é diferente.

@@ -1,19 +1,19 @@
-# Graphing an inequality
+# Representar graficamente uma inequação
 
-The graph of an inequality shows every number that makes the inequality true. On a number line, the graph has a boundary point and a shaded side.
+O gráfico de uma inequação mostra todos os números que tornam a inequação verdadeira. Na reta numérica, o gráfico tem um ponto de fronteira e um lado sombreado.
 
-## Draw the boundary
+## Desenhar a fronteira
 
-Locate the boundary number on the number line. Use an open circle for \(<\) or \(>\), because the boundary is not part of the solution. Use a closed circle for \(\le\) or \(\ge\), because the boundary is included.
+Localize o número da fronteira na reta numérica. Use um círculo aberto para \(<\) ou \(>\), porque a fronteira não faz parte da solução. Use um círculo fechado para \(\le\) ou \(\ge\), porque a fronteira está incluída.
 
-For \(x \ge -2\), draw a closed circle at \(-2\).
+Para \(x \ge -2\), desenhe um círculo fechado em \(-2\).
 
-## Shade the solution side
+## Sombrear o lado da solução
 
-For \(x > a\) or \(x \ge a\), shade to the right, where the numbers are larger. For \(x < a\) or \(x \le a\), shade to the left, where the numbers are smaller. The circle and the direction are two separate decisions.
+Para \(x > a\) ou \(x \ge a\), sombreie à direita, onde os números são maiores. Para \(x < a\) ou \(x \le a\), sombreie à esquerda, onde os números são menores. O círculo e a direção são duas decisões separadas.
 
-The graph of \(x \ge -2\) is a closed circle at \(-2\) with shading to the right.
+O gráfico de \(x \ge -2\) é um círculo fechado em \(-2\) com sombreamento à direita.
 
-## Check a test point
+## Verificar um ponto de teste
 
-Pick a number in the shaded region and substitute it into the inequality. For \(x \ge -2\), test 0: \(0 \ge -2\) is true. Pick a number on the unshaded side, such as \(-3\): \(-3 \ge -2\) is false. The test confirms both the circle and the direction.
+Escolha um número na região sombreada e substitua-o na inequação. Para \(x \ge -2\), teste 0: \(0 \ge -2\) é verdadeiro. Escolha um número no lado não sombreado, como \(-3\): \(-3 \ge -2\) é falso. O teste confirma tanto o círculo quanto a direção.

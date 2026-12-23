@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition of percent",
-    "section": "Use the Definition of Percent",
+    "label": "Definição de porcentagem",
+    "section": "Usar a definição de porcentagem",
     "subgoals": [
-      "Read percent as parts per hundred",
-      "Write a percent as a fraction over 100",
-      "Interpret a percent visually"
+      "Ler porcentagem como partes por cem",
+      "Escrever uma porcentagem como fração de denominador 100",
+      "Interpretar uma porcentagem visualmente"
     ]
   },
   {
-    "label": "Percent",
-    "section": "Percent",
+    "label": "Porcentagem",
+    "section": "Porcentagem",
     "subgoals": [
-      "State the meaning of the word percent",
-      "Relate percents to decimals and fractions",
-      "Compare percents"
+      "Enunciar o significado da palavra porcentagem",
+      "Relacionar porcentagens a decimais e frações",
+      "Comparar porcentagens"
     ]
   },
   {
-    "label": "Convert percents",
-    "section": "Convert Percents to Fractions and Decimals",
+    "label": "Converter porcentagens",
+    "section": "Converter porcentagens em frações e decimais",
     "subgoals": [
-      "Write a percent as a fraction",
-      "Write a percent as a decimal",
-      "Convert in both directions"
+      "Escrever uma porcentagem como fração",
+      "Escrever uma porcentagem como decimal",
+      "Converter nos dois sentidos"
     ]
   }
 ]

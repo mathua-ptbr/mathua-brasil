@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve for one value",
-    "section": "One Solution",
+    "label": "Resolver para um valor",
+    "section": "Uma solução",
     "subgoals": [
-      "Collect the variable terms",
-      "Divide by a nonzero coefficient",
-      "Substitute the answer back"
+      "Reunir os termos com a variável",
+      "Dividir por um coeficiente não nulo",
+      "Substituir a resposta de volta"
     ]
   },
   {
-    "label": "Recognize no solution",
-    "section": "No Solution",
+    "label": "Reconhecer que não há solução",
+    "section": "Sem solução",
     "subgoals": [
-      "Collect and cancel the variable",
-      "Read the leftover statement",
-      "Reject a false statement"
+      "Reunir e cancelar a variável",
+      "Ler a afirmação restante",
+      "Rejeitar uma afirmação falsa"
     ]
   },
   {
-    "label": "Recognize an identity",
-    "section": "Infinitely Many Solutions",
+    "label": "Reconhecer uma identidade",
+    "section": "Infinitas soluções",
     "subgoals": [
-      "Simplify both sides",
-      "Read the leftover statement",
-      "Accept a true statement for every value"
+      "Simplificar ambos os lados",
+      "Ler a afirmação restante",
+      "Aceitar uma afirmação verdadeira para todo valor"
     ]
   }
 ]

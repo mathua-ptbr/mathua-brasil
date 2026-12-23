@@ -1,15 +1,15 @@
 {
   "concept": "dec.basics.number_line",
-  "setup": "The point sits at [[value]] on the number line.",
+  "setup": "O ponto está em [[value]] na reta numérica.",
   "steps": [
     {
       "fact": "base",
-      "say": "The integer just below the point is [[base]]."
+      "say": "O número inteiro imediatamente abaixo do ponto é [[base]]."
     },
     {
       "fact": "tenths",
-      "say": "Counting up from [[base]], the point is [[tenths]] tenths along."
+      "say": "Contando a partir de [[base]], o ponto está a [[tenths]] décimos adiante."
     }
   ],
-  "answer": "So the point is [[answer]] tenths above the lower integer."
+  "answer": "Portanto, o ponto está [[answer]] décimos acima do número inteiro inferior."
 }

@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.simplify",
-  "setup": "You are simplifying [[a]]:[[b]].",
+  "setup": "Você está simplificando [[a]]:[[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "A ratio is a fraction, and a fraction is simplified the same way: divide top and bottom by their common factor [[d]]."
+      "say": "Uma razão é uma fração, e uma fração é simplificada da mesma forma: divida o numerador e o denominador pelo fator comum [[d]]."
     },
     {
       "fact": "out_a",
-      "say": "[[a]] ÷ [[d]] = [[out_a]], and [[b]] ÷ [[d]] = [[out_b]]."
+      "say": "[[a]] ÷ [[d]] = [[out_a]], e [[b]] ÷ [[d]] = [[out_b]]."
     }
   ],
-  "answer": "In simplest form it is [[out_a]]:[[out_b]]."
+  "answer": "Na forma irredutível, é [[out_a]]:[[out_b]]."
 }

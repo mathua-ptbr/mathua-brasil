@@ -1,19 +1,19 @@
-# Evaluating expressions at negative values
+# Calculando o valor de expressões em valores negativos
 
-## Substituting a Negative Value
+## Substituindo um valor negativo
 
-To evaluate an expression, replace each variable with its value and follow the order of operations. Put the substituted number in brackets so the sign stays attached. For \\(3x + 2\\) at \\(x = -4\\), write \\(3(-4) + 2\\), which is \\(-12 + 2 = -10\\).
+Para calcular o valor de uma expressão, substitua cada variável pelo seu valor e siga a ordem das operações. Coloque o número substituído entre parênteses para que o sinal permaneça ligado a ele. Para \\(3x + 2\\) em \\(x = -4\\), escreva \\(3(-4) + 2\\), que é \\(-12 + 2 = -10\\).
 
-Without brackets, a hasty reader sees 3 minus 4 and gets a different answer. The brackets are not decoration; they record that the negative number is multiplied by three.
+Sem os parênteses, um leitor apressado vê 3 menos 4 e obtém uma resposta diferente. Os parênteses não são decoração; eles registram que o número negativo é multiplicado por três.
 
-## Squares of Negative Numbers
+## Quadrados de números negativos
 
-A square applies to whatever is inside the brackets. So \\((-5)^2 = 25\\), because a negative times a negative is positive. Written as \\(-5^2\\), the square applies only to 5, giving -25.
+Um quadrado se aplica a tudo o que está dentro dos parênteses. Assim, \\((-5)^2 = 25\\), porque negativo vezes negativo dá positivo. Escrito como \\(-5^2\\), o quadrado se aplica apenas ao 5, resultando em -25.
 
-Evaluate \\(x^2 - 2x\\) at \\(x = -3\\). The first term is \\((-3)^2 = 9\\). The second is \\(-2(-3) = 6\\), so the value is \\(9 + 6 = 15\\). Watch the second term, because subtracting a negative product adds.
+Calcule o valor de \\(x^2 - 2x\\) em \\(x = -3\\). O primeiro termo é \\((-3)^2 = 9\\). O segundo é \\(-2(-3) = 6\\), então o valor é \\(9 + 6 = 15\\). Atenção ao segundo termo, porque subtrair um produto negativo soma.
 
-## Subtracting a Product
+## Subtraindo um produto
 
-A minus sign before a product applies to the whole product. Evaluate \\(10 - 4x\\) at \\(x = -2\\). The product is \\(4(-2) = -8\\), so the expression becomes \\(10 - (-8)\\), which equals 18.
+Um sinal de menos antes de um produto se aplica ao produto inteiro. Calcule o valor de \\(10 - 4x\\) em \\(x = -2\\). O produto é \\(4(-2) = -8\\), então a expressão se torna \\(10 - (-8)\\), que é igual a 18.
 
-Do the multiplication first and only then subtract. Combining the signs early often turns a gain into a loss. The error is invisible once the intermediate step is skipped. Write the substitution line before simplifying.
+Faça a multiplicação primeiro e só depois subtraia. Combinar os sinais cedo demais muitas vezes transforma um ganho em perda. O erro fica invisível quando a etapa intermediária é pulada. Escreva a linha da substituição antes de simplificar.

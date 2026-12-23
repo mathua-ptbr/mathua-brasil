@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply decimals",
-    "section": "Multiply Decimals",
+    "label": "Multiplicar decimais",
+    "section": "Multiplicar decimais",
     "subgoals": [
-      "Ignore the decimal points and multiply",
-      "Count the total decimal places",
-      "Place the point in the product"
+      "Ignorar as vírgulas decimais e multiplicar",
+      "Contar o total de casas decimais",
+      "Colocar a vírgula no produto"
     ]
   },
   {
-    "label": "Multiply decimal numbers",
-    "section": "Multiply decimal numbers.",
+    "label": "Multiplicar números decimais",
+    "section": "Multiplicar números decimais.",
     "subgoals": [
-      "Multiply digit by digit",
-      "Count places in both factors",
-      "Write the product correctly"
+      "Multiplicar dígito por dígito",
+      "Contar as casas decimais nos dois fatores",
+      "Escrever o produto corretamente"
     ]
   },
   {
-    "label": "Multiply by powers of 10",
-    "section": "Multiply by Powers of $10$",
+    "label": "Multiplicar por potências de 10",
+    "section": "Multiplicar por potências de 10",
     "subgoals": [
-      "Move the decimal point right",
-      "Shift once per power of 10",
-      "Fill zeros when needed"
+      "Deslocar a vírgula decimal para a direita",
+      "Deslocar uma casa por potência de 10",
+      "Preencher com zeros quando necessário"
     ]
   }
 ]

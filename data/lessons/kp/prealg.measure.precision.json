@@ -1,29 +1,29 @@
 [
   {
-    "label": "Significant digits",
-    "section": "Significant digits",
+    "label": "Algarismos significativos",
+    "section": "Algarismos significativos",
     "subgoals": [
-      "Identify the given information for significant digits.",
-      "Apply the relationship in significant digits.",
-      "Check the result against the original measurement precision problem."
+      "Identificar as informações dadas para algarismos significativos.",
+      "Aplicar a relação em algarismos significativos.",
+      "Conferir o resultado com o problema original de precisão de medidas."
     ]
   },
   {
-    "label": "Rounding to a precision",
-    "section": "Rounding to a precision",
+    "label": "Arredondar para uma precisão",
+    "section": "Arredondamento para uma precisão",
     "subgoals": [
-      "Identify the given information for rounding to a precision.",
-      "Apply the relationship in rounding to a precision.",
-      "Check the result against the original measurement precision problem."
+      "Identificar as informações dadas para arredondar para uma precisão.",
+      "Aplicar a relação em arredondar para uma precisão.",
+      "Conferir o resultado com o problema original de precisão de medidas."
     ]
   },
   {
-    "label": "Comparing measurements",
-    "section": "Comparing measurements",
+    "label": "Comparar medidas",
+    "section": "Comparando medidas",
     "subgoals": [
-      "Identify the given information for comparing measurements.",
-      "Apply the relationship in comparing measurements.",
-      "Check the result against the original measurement precision problem."
+      "Identificar as informações dadas para comparar medidas.",
+      "Aplicar a relação em comparar medidas.",
+      "Conferir o resultado com o problema original de precisão de medidas."
     ]
   }
 ]

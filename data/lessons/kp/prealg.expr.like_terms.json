@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identifying terms",
-    "section": "Identifying Terms",
+    "label": "Identificando termos",
+    "section": "Identificando Termos",
     "subgoals": [
-      "Separate an expression into terms",
-      "Recognize the variable parts",
-      "Classify like terms"
+      "Separar uma expressão em termos",
+      "Reconhecer as partes variáveis",
+      "Classificar termos semelhantes"
     ]
   },
   {
-    "label": "Combining like terms",
-    "section": "Combining Like Terms",
+    "label": "Reduzindo termos semelhantes",
+    "section": "Reduzindo Termos Semelhantes",
     "subgoals": [
-      "Add the coefficients of like terms",
-      "Keep the variable part unchanged",
-      "Simplify the expression"
+      "Somar os coeficientes dos termos semelhantes",
+      "Manter a parte variável inalterada",
+      "Simplificar a expressão"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Apply combining to word contexts",
-      "Simplify the model",
-      "Evaluate when needed"
+      "Aplicar a redução em contextos de problemas",
+      "Simplificar o modelo",
+      "Calcular o valor quando necessário"
     ]
   }
 ]

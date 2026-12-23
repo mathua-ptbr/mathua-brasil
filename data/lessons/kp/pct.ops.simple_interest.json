@@ -1,29 +1,29 @@
 [
   {
-    "label": "The simple-interest formula",
-    "section": "The simple-interest formula",
+    "label": "A fórmula dos juros simples",
+    "section": "A fórmula dos juros simples",
     "subgoals": [
-      "Name the principal",
-      "Name the annual rate",
-      "Name the time in years"
+      "Identificar o capital inicial",
+      "Identificar a taxa anual",
+      "Identificar o tempo em anos"
     ]
   },
   {
-    "label": "Convert the rate and keep time in years",
-    "section": "Convert the rate and keep time in years",
+    "label": "Converter a taxa e manter o tempo em anos",
+    "section": "Converta a taxa e mantenha o tempo em anos",
     "subgoals": [
-      "Write the percent as a decimal",
-      "Convert months to years",
-      "Multiply principal, rate, and time"
+      "Escrever a porcentagem como decimal",
+      "Converter meses em anos",
+      "Multiplicar capital, taxa e tempo"
     ]
   },
   {
-    "label": "Interest is not the balance",
-    "section": "Interest is not the balance",
+    "label": "Juros não são o saldo",
+    "section": "O juro não é o saldo",
     "subgoals": [
-      "Keep interest separate from principal",
-      "Add interest to principal for the total",
-      "Do not compound the interest"
+      "Manter os juros separados do capital",
+      "Somar os juros ao capital para obter o total",
+      "Não capitalizar os juros"
     ]
   }
 ]

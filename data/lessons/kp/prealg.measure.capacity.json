@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convert cups to quarts",
-    "section": "Cups, Pints, and Quarts",
+    "label": "Converter xícaras em quartos",
+    "section": "Xícaras, pints e quarts",
     "subgoals": [
-      "Recall two cups per pint",
-      "Recall four cups per quart",
-      "Divide for a larger unit"
+      "Lembrar que há duas xícaras por pinta",
+      "Lembrar que há quatro xícaras por quarto",
+      "Dividir para uma unidade maior"
     ]
   },
   {
-    "label": "Convert quarts to gallons",
-    "section": "Quarts and Gallons",
+    "label": "Converter quartos em galões",
+    "section": "Quarts e galões",
     "subgoals": [
-      "Recall four quarts per gallon",
-      "Divide quarts by four",
-      "Multiply gallons by four"
+      "Lembrar que há quatro quartos por galão",
+      "Dividir quartos por quatro",
+      "Multiplicar galões por quatro"
     ]
   },
   {
-    "label": "Convert a mixed capacity",
-    "section": "Converting a Capacity",
+    "label": "Converter uma capacidade mista",
+    "section": "Convertendo uma capacidade",
     "subgoals": [
-      "Choose one target unit",
-      "Convert each part into it",
-      "Add the converted parts"
+      "Escolher uma unidade de destino",
+      "Converter cada parte para ela",
+      "Somar as partes convertidas"
     ]
   }
 ]

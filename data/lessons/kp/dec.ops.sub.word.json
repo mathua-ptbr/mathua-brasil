@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subtract the price",
-    "section": "Add and Subtract Decimals",
+    "label": "Subtraia o preço",
+    "section": "Adicionar e subtrair decimais",
     "subgoals": [
-      "Line up the decimal points",
-      "Subtract the digits column by column",
-      "Place the decimal point in the difference"
+      "Alinhe as vírgulas decimais",
+      "Subtraia os algarismos coluna por coluna",
+      "Coloque a vírgula decimal na diferença"
     ]
   },
   {
-    "label": "Write the change problem",
-    "section": "Use Decimals in Money Applications",
+    "label": "Escreva o problema do troco",
+    "section": "Usar decimais em aplicações com dinheiro",
     "subgoals": [
-      "Name the amount paid",
-      "Name the price of the item",
-      "Subtract the price from the amount paid"
+      "Identifique o valor pago",
+      "Identifique o preço do item",
+      "Subtraia o preço do valor pago"
     ]
   },
   {
-    "label": "Answer in dollars",
-    "section": "Strategy for Applications",
+    "label": "Responda em reais",
+    "section": "Estratégia para aplicações",
     "subgoals": [
-      "Subtract in cents",
-      "Give the answer to two decimal places",
-      "Label the answer in dollars"
+      "Subtraia em centavos",
+      "Dê a resposta com duas casas decimais",
+      "Indique a resposta em reais"
     ]
   }
 ]

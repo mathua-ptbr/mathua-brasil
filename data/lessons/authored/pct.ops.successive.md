@@ -1,19 +1,19 @@
-# Successive percentage changes
+# Variações percentuais sucessivas
 
-## Two increases
+## Dois aumentos
 
-Successive changes multiply. After a 20 percent increase the multiplier is 1.20. A second 10 percent increase multiplies that result by 1.10, so the combined multiplier is 1.32.
+Variações sucessivas se multiplicam. Após um aumento de 20 por cento, o fator multiplicativo é 1,20. Um segundo aumento de 10 por cento multiplica esse resultado por 1,10, então o fator multiplicativo combinado é 1,32.
 
-Apply the changes in order and keep each intermediate value. Adding the two percentages gives 30 percent, but the true increase is 32 percent because the second increase also applies to the first increase.
+Aplique as variações na ordem e mantenha cada valor intermediário. Somar as duas porcentagens dá 30 por cento, mas o aumento verdadeiro é de 32 por cento, porque o segundo aumento também incide sobre o primeiro aumento.
 
-## Increase then decrease
+## Aumento seguido de redução
 
-An increase followed by a decrease uses one multiplier above 1 and one below 1. A 20 percent increase followed by a 20 percent decrease has multiplier 1.20 x 0.80 = 0.96, so the net result is a 4 percent decrease.
+Um aumento seguido de uma redução usa um fator multiplicativo maior que 1 e outro menor que 1. Um aumento de 20 por cento seguido de uma redução de 20 por cento tem fator multiplicativo 1,20 x 0,80 = 0,96, então o resultado líquido é uma redução de 4 por cento.
 
-Equal percentage changes in opposite directions do not cancel. The decrease applies to the larger intermediate value, which is why the final value is below the starting value.
+Variações percentuais iguais em sentidos opostos não se cancelam. A redução incide sobre o valor intermediário maior, e é por isso que o valor final fica abaixo do valor inicial.
 
-## The net multiplier
+## O fator multiplicativo líquido
 
-Multiply all the individual multipliers to get the net multiplier. Subtract 1 and multiply by 100 to express the result as a net percent change. A net multiplier below 1 is a net decrease.
+Multiplique todos os fatores multiplicativos individuais para obter o fator multiplicativo líquido. Subtraia 1 e multiplique por 100 para expressar o resultado como uma variação percentual líquida. Um fator multiplicativo líquido menor que 1 é uma redução líquida.
 
-Check the sign and the size. A net multiplier of 0.96 means 96 percent remains, so the change is a 4 percent decrease. The order of multiplication does not change the net multiplier.
+Verifique o sinal e a magnitude. Um fator multiplicativo líquido de 0,96 significa que restam 96 por cento, então a variação é uma redução de 4 por cento. A ordem da multiplicação não altera o fator multiplicativo líquido.

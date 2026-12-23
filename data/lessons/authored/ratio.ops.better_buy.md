@@ -1,33 +1,33 @@
-# Unit price and the better buy
+# Preço unitário e a melhor compra
 
-A larger package is not automatically a better deal. To compare two packages fairly, compare their prices for the same amount of product. That price is the unit price.
+Um pacote maior não é automaticamente um negócio melhor. Para comparar dois pacotes de forma justa, compare os preços deles para a mesma quantidade de produto. Esse preço é o preço unitário.
 
-## Find each unit price
+## Encontre cada preço unitário
 
-Divide the price by the number of units:
-
-\[
-\text{unit price} = \frac{\text{price}}{\text{quantity}}.
-\]
-
-Use the same unit for both packages. If one package is measured in ounces and the other in pounds, convert one first. For 12 ounces at \(\$3.60\),
+Divida o preço pelo número de unidades:
 
 \[
-\frac{3.60}{12} = 0.30.
+\text{preço unitário} = \frac{\text{preço}}{\text{quantidade}}.
 \]
 
-The unit price is \(\$0.30\) per ounce.
-
-## Compare the unit prices
-
-The lower unit price is the better buy. For a second package of 16 ounces at \(\$4.00\),
+Use a mesma unidade para os dois pacotes. Se um pacote é medido em gramas e o outro em quilogramas, converta um deles primeiro. Para 340 g a \(\$3{,}60\),
 
 \[
-\frac{4.00}{16} = 0.25.
+\frac{3{,}60}{340} = 0{,}0106.
 \]
 
-The second package costs \(\$0.25\) per ounce, so it is the better buy even though its total price is higher.
+O preço unitário é \(\$0{,}0106\) por grama.
 
-## Check the comparison
+## Compare os preços unitários
 
-Multiply the unit price back by the quantity to recover the total price. For the 16-ounce package, \(16 \times 0.25 = 4.00\). Comparing total prices alone would pick the cheaper package, but comparing unit prices answers the real question: which package gives more product for each dollar?
+O menor preço unitário é a melhor compra. Para um segundo pacote de 454 g a \(\$4{,}00\),
+
+\[
+\frac{4{,}00}{454} = 0{,}0088.
+\]
+
+O segundo pacote custa \(\$0{,}0088\) por grama, então é a melhor compra, mesmo que seu preço total seja maior.
+
+## Confira a comparação
+
+Multiplique o preço unitário de volta pela quantidade para recuperar o preço total. Para o pacote de 454 g, \(454 \times 0{,}0088 = 4{,}00\). Comparar apenas os preços totais escolheria o pacote mais barato, mas comparar os preços unitários responde à pergunta real: qual pacote oferece mais produto por real?

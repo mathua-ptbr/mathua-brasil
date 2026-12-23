@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find a total cost",
-    "section": "Finding a Total Cost",
+    "label": "Encontrar um custo total",
+    "section": "Como encontrar um custo total",
     "subgoals": [
-      "Multiply the price by the quantity",
-      "Align the decimal points",
-      "Add the line items"
+      "Multiplicar o preço pela quantidade",
+      "Alinhar as vírgulas decimais",
+      "Somar os itens da lista"
     ]
   },
   {
-    "label": "Work out change",
-    "section": "Working With Change",
+    "label": "Calcular o troco",
+    "section": "Como trabalhar com troco",
     "subgoals": [
-      "Subtract the total from the amount paid",
-      "Estimate to catch a misplaced point",
-      "Write the change with two decimal places"
+      "Subtrair o total do valor pago",
+      "Estimar para detectar uma vírgula mal posicionada",
+      "Escrever o troco com duas casas decimais"
     ]
   },
   {
-    "label": "Add fees to a subtotal",
-    "section": "Combining Price and Fee",
+    "label": "Adicionar taxas a um subtotal",
+    "section": "Como combinar preço e taxa",
     "subgoals": [
-      "Compute the subtotal first",
-      "Add shipping and tax",
-      "Subtract the final total from the payment"
+      "Calcular o subtotal primeiro",
+      "Adicionar frete e imposto",
+      "Subtrair o total final do pagamento"
     ]
   }
 ]

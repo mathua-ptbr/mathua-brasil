@@ -1,13 +1,13 @@
-# Part-to-whole ratios
+# Razões parte-todo
 
-## From counts to a ratio
+## De contagens para uma razão
 
-A part-to-whole ratio compares one group with the entire set. If a class has 8 boys and 12 girls, the part-to-part ratio of boys to girls is 8:12, or 2:3. The part-to-whole ratio of boys to all students is 8:20, or 2:5. Add the parts to get the whole, then divide the part and the whole by their common factor. The order is part first and whole second.
+Uma razão parte-todo compara um grupo com o conjunto inteiro. Se uma turma tem 8 meninos e 12 meninas, a razão parte-parte de meninos para meninas é 8:12, ou 2:3. A razão parte-todo de meninos para todos os alunos é 8:20, ou 2:5. Some as partes para obter o todo, depois divida a parte e o todo pelo fator comum. A ordem é a parte primeiro e o todo em segundo.
 
-## Finding the whole
+## Encontrando o todo
 
-When a part and its part-to-whole ratio are known, use the scale factor. If the ratio is 2:5 and the part is 14, one ratio part is 14 / 2 = 7. The whole is 5 parts, or 35. Check that the other part is 35 - 14 = 21 and that 14:35 reduces to 2:5. The scale factor is the same for the part and the whole.
+Quando uma parte e sua razão parte-todo são conhecidas, use o fator de escala. Se a razão é 2:5 e a parte é 14, uma parte da razão é 14 / 2 = 7. O todo é 5 partes, ou 35. Verifique que a outra parte é 35 - 14 = 21 e que 14:35 se reduz a 2:5. O fator de escala é o mesmo para a parte e para o todo.
 
-## Comparing part to part
+## Comparando parte com parte
 
-A part-to-part ratio and a part-to-whole ratio answer different questions. The ratio 2:3 compares boys with girls, while 2:5 compares boys with all students. To convert, add the two parts to form the whole. Do not use the other part as the denominator unless the question asks for a part-to-part comparison. Read the wording carefully before writing the ratio.
+Uma razão parte-parte e uma razão parte-todo respondem a perguntas diferentes. A razão 2:3 compara meninos com meninas, enquanto 2:5 compara meninos com todos os alunos. Para converter, some as duas partes para formar o todo. Não use a outra parte como denominador, a menos que a pergunta peça uma comparação parte-parte. Leia o enunciado com atenção antes de escrever a razão.

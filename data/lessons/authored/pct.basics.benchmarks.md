@@ -1,19 +1,19 @@
-# Benchmark percentages
+# Porcentagens de referência
 
-## Ten Percent as a Benchmark
+## Dez por cento como referência
 
-Ten percent is the easiest benchmark because dividing by ten only moves the decimal point. Ten percent of 240 is 24. Build other friendly percents from that one value by multiplying or adding.
+Dez por cento é a referência mais fácil, porque dividir por dez apenas desloca a vírgula decimal. Dez por cento de 240 é 24. Construa outras porcentagens amigáveis a partir desse valor multiplicando ou somando.
 
-Thirty percent is three copies of ten percent, so \\(3 \\times 24 = 72\\). Fifteen percent is ten percent plus half of ten percent, which gives \\(24 + 12 = 36\\). Practise these two moves until they need no written work.
+Trinta por cento é três cópias de dez por cento, então \\(3 \\times 24 = 72\\). Quinze por cento é dez por cento mais metade de dez por cento, o que dá \\(24 + 12 = 36\\). Pratique esses dois movimentos até que não precisem de cálculo escrito.
 
-## Fifty Percent and One Quarter
+## Cinquenta por cento e um quarto
 
-Fifty percent is half, so fifty percent of 240 is 120. One quarter is half of a half, so 25 percent of 240 is 60. Seventy-five percent is three quarters, which gives 180.
+Cinquenta por cento é metade, então cinquenta por cento de 240 é 120. Um quarto é metade da metade, então 25 por cento de 240 é 60. Setenta e cinco por cento é três quartos, o que dá 180.
 
-These benchmarks combine well. A discount of 75 percent leaves 25 percent, so a 240 dollar item sells for 60. Finding the complement is often quicker than finding the part, especially when the percent is close to one hundred.
+Essas referências se combinam bem. Um desconto de 75 por cento deixa 25 por cento, então um item de 240 reais é vendido por 60. Encontrar o complemento costuma ser mais rápido do que encontrar a parte, especialmente quando a porcentagem está próxima de cem.
 
-## One Percent of a Number
+## Um por cento de um número
 
-One percent moves the decimal point two places, so one percent of 240 is 2.4. From there any small whole percent is a short multiplication. Seven percent of 240 is \\(7 \\times 2.4 = 16.8\\).
+Um por cento desloca a vírgula decimal duas casas, então um por cento de 240 é 2,4. A partir daí, qualquer porcentagem inteira pequena é uma multiplicação curta. Sete por cento de 240 é \\(7 \\times 2,4 = 16,8\\).
 
-Add benchmarks to reach awkward rates. Seventeen percent is ten percent plus seven percent, giving \\(24 + 16.8 = 40.8\\). Each piece stays small enough to check by eye. The sum is easy to audit against a rough estimate.
+Some referências para chegar a taxas incômodas. Dezessete por cento é dez por cento mais sete por cento, o que dá \\(24 + 16,8 = 40,8\\). Cada parte permanece pequena o suficiente para conferir de cabeça. A soma é fácil de auditar contra uma estimativa aproximada.

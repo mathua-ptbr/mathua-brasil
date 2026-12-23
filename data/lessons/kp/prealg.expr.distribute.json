@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distributive property",
-    "section": "Distributive Property",
+    "label": "Propriedade distributiva",
+    "section": "Propriedade distributiva",
     "subgoals": [
-      "Multiply the term by each term inside",
-      "Keep the signs",
-      "Combine the products"
+      "Multiplique o termo por cada termo dentro dos parênteses",
+      "Mantenha os sinais",
+      "Combine os produtos"
     ]
   },
   {
-    "label": "Applying the properties",
-    "section": "Applying the Commutative, Associative, and Distributive Properties",
+    "label": "Aplicando as propriedades",
+    "section": "Aplicando as propriedades comutativa, associativa e distributiva",
     "subgoals": [
-      "Reorder terms with commutativity",
-      "Regroup with associativity",
-      "Distribute to simplify"
+      "Reordene os termos com a comutatividade",
+      "Reagrupe com a associatividade",
+      "Distribua para simplificar"
     ]
   },
   {
-    "label": "Role of order of operations",
-    "section": "The Role of the Order of Operations",
+    "label": "Papel da ordem das operações",
+    "section": "O papel da ordem das operações",
     "subgoals": [
-      "Simplify inside grouping first",
-      "Multiply and divide before adding",
-      "Compare with and without distribution"
+      "Simplifique primeiro dentro dos agrupamentos",
+      "Multiplique e divida antes de somar",
+      "Compare com e sem a distribuição"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separate input and output",
-    "section": "Input and Output",
+    "label": "Separar entrada e saída",
+    "section": "Entrada e saída",
     "subgoals": [
-      "Name the quantity chosen first",
-      "Name the quantity that responds",
-      "Compute one output from an input"
+      "Nomear a quantidade escolhida primeiro",
+      "Nomear a quantidade que responde",
+      "Calcular uma saída a partir de uma entrada"
     ]
   },
   {
-    "label": "Choose the independent variable",
-    "section": "Choosing the Independent Variable",
+    "label": "Escolher a variável independente",
+    "section": "Escolhendo a variável independente",
     "subgoals": [
-      "Ask which quantity can be set freely",
-      "Place it in the first column",
-      "Label the axes in the same order"
+      "Perguntar qual quantidade pode ser definida livremente",
+      "Colocá-la na primeira coluna",
+      "Rotular os eixos na mesma ordem"
     ]
   },
   {
-    "label": "Read a rule",
-    "section": "Reading a Rule",
+    "label": "Ler uma lei de formação",
+    "section": "Lendo uma regra",
     "subgoals": [
-      "Identify the input in the equation",
-      "Substitute to find the output",
-      "Divide when reading backwards"
+      "Identificar a entrada na equação",
+      "Substituir para encontrar a saída",
+      "Dividir ao ler no sentido inverso"
     ]
   }
 ]

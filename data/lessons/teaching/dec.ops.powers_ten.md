@@ -1,26 +1,25 @@
-# Decimals and Powers of Ten
+# Decimais e potências de dez
 
-## Multiplying
+## Multiplicação
 
-Multiplying by ten moves the decimal point one place to the right. Multiplying by one hundred moves it two places.
+Multiplicar por dez desloca a vírgula decimal uma casa para a direita. Multiplicar por cem desloca duas casas.
 
-The digits keep their order; only the position of the decimal point changes. Add zeros when the number runs out of digits.
+Os algarismos mantêm a ordem; apenas a posição da vírgula decimal muda. Acrescente zeros quando os algarismos do número acabarem.
 
-Multiplying by a power of ten makes a number larger, so the point must move right.
+Multiplicar por uma potência de dez torna o número maior, então a vírgula deve se deslocar para a direita.
 
-## Dividing
+## Divisão
 
-Dividing by ten moves the decimal point one place to the left. Dividing by one thousand moves it three places.
+Dividir por dez desloca a vírgula decimal uma casa para a esquerda. Dividir por mil desloca três casas.
 
-Division by a power of ten makes a number smaller, so the point moves left. Leading zeros may be needed.
+A divisão por uma potência de dez torna o número menor, então a vírgula se desloca para a esquerda. Pode ser necessário acrescentar zeros à esquerda.
 
-The exponent of ten counts the places moved. A positive exponent multiplies; a negative exponent divides.
+O expoente de dez conta as casas deslocadas. Um expoente positivo multiplica; um expoente negativo divide.
 
-## Checking the Direction
+## Conferindo a direção
 
-Estimate first: 4.5 times 100 should be near 450, not 45. The estimate catches a point moved the wrong way.
+Estime primeiro: 4,5 vezes 100 deve ficar próximo de 450, não de 45. A estimativa detecta uma vírgula deslocada na direção errada.
 
-The number of places moved equals the exponent when multiplying. Keep that count separate from the digits.
+O número de casas deslocadas é igual ao expoente ao multiplicar. Mantenha essa contagem separada dos algarismos.
 
-Powers of ten are the reason metric conversions are simple: each prefix step is a factor of ten.
-
+As potências de dez são a razão pela qual as conversões métricas são simples: cada passo de prefixo é um fator de dez.

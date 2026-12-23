@@ -1,29 +1,29 @@
 [
   {
-    "label": "Substitute a negative value",
-    "section": "Substituting a Negative Value",
+    "label": "Substituir um valor negativo",
+    "section": "Substituindo um valor negativo",
     "subgoals": [
-      "Replace the variable with brackets",
-      "Apply the order of operations",
-      "Keep the sign attached to the number"
+      "Substituir a variável por parênteses",
+      "Aplicar a ordem das operações",
+      "Manter o sinal junto ao número"
     ]
   },
   {
-    "label": "Square a negative number",
-    "section": "Squares of Negative Numbers",
+    "label": "Elevar um número negativo ao quadrado",
+    "section": "Quadrados de números negativos",
     "subgoals": [
-      "Square the bracketed value",
-      "Compare with the unbracketed square",
-      "Evaluate each term before adding"
+      "Elevar ao quadrado o valor entre parênteses",
+      "Comparar com o quadrado sem parênteses",
+      "Calcular cada termo antes de somar"
     ]
   },
   {
-    "label": "Subtract a product",
-    "section": "Subtracting a Product",
+    "label": "Subtrair um produto",
+    "section": "Subtraindo um produto",
     "subgoals": [
-      "Multiply before subtracting",
-      "Turn minus a negative into addition",
-      "Write the substitution line first"
+      "Multiplicar antes de subtrair",
+      "Transformar menos um negativo em adição",
+      "Escrever primeiro a linha da substituição"
     ]
   }
 ]

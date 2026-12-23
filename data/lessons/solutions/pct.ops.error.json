@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.error",
-  "setup": "The measured value is [[measured]] and the accepted value is [[actual]].",
+  "setup": "O valor medido é [[measured]] e o valor aceito é [[actual]].",
   "steps": [
     {
       "fact": "difference",
-      "say": "Take the absolute difference: |[[measured]] - [[actual]]| = [[difference]]."
+      "say": "Calcule a diferença absoluta: |[[measured]] - [[actual]]| = [[difference]]."
     },
     {
       "fact": "percent",
-      "say": "Divide by the accepted value and multiply by 100: [[difference]] / [[actual]] x 100 = [[percent]]%."
+      "say": "Divida pelo valor aceito e multiplique por 100: [[difference]] / [[actual]] x 100 = [[percent]]%."
     }
   ],
-  "answer": "The percent error is [[percent]]%."
+  "answer": "O erro percentual é [[percent]]%."
 }

@@ -1,15 +1,15 @@
 {
   "concept": "prealg.expr.translate",
-  "setup": "Translate the phrase into an algebraic expression.",
+  "setup": "Traduza a frase para uma expressão algébrica.",
   "steps": [
     {
       "fact": "phrase",
-      "say": "The phrase is \"[[phrase]]\"."
+      "say": "A frase é \"[[phrase]]\"."
     },
     {
       "fact": "reason",
       "say": "[[reason]]"
     }
   ],
-  "answer": "The expression is \\([[answer]]\\)."
+  "answer": "A expressão é \\([[answer]]\\)."
 }

@@ -1,19 +1,19 @@
-# Ratios in similar figures
+# Razões em figuras semelhantes
 
-## Corresponding Sides
+## Lados correspondentes
 
-Similar figures have the same shape, so every side of one matches a side of the other in a fixed ratio. Match sides by position and angle, not by length. Two triangles with corresponding sides 6 and 9 have a ratio of \\(6 \\div 9 = \\frac{2}{3}\\), which means the larger is 1.5 times the smaller.
+Figuras semelhantes têm a mesma forma, então cada lado de uma corresponde a um lado da outra em uma razão fixa. Faça a correspondência dos lados pela posição e pelo ângulo, não pelo comprimento. Dois triângulos com lados correspondentes 6 e 9 têm razão \\(6 \\div 9 = \\frac{2}{3}\\), o que significa que o maior é 1,5 vez o menor.
 
-Write the ratio in one direction and keep that direction for every pair. Mixing the order produces a scale factor that is upside down. Every later answer then inherits the error.
+Escreva a razão em um sentido e mantenha esse sentido para todos os pares. Inverter a ordem produz um fator de escala de cabeça para baixo. Todas as respostas seguintes herdam o erro.
 
-## Finding a Missing Side
+## Encontrando um lado que falta
 
-A proportion turns one known pair into any missing side. If the smaller triangle has a side of 8 that corresponds to an unknown side, use \\(\\frac{6}{9} = \\frac{8}{x}\\). Cross multiplication gives \\(6x = 72\\), so \\(x = 12\\).
+Uma proporção transforma um par conhecido em qualquer lado que falta. Se o triângulo menor tem um lado de 8 que corresponde a um lado desconhecido, use \\(\\frac{6}{9} = \\frac{8}{x}\\). A multiplicação cruzada dá \\(6x = 72\\), logo \\(x = 12\\).
 
-The answer is larger than 8, as it must be, because the other triangle is larger. Check the ratio of the new pair: 8 divided by 12 is also two thirds, which confirms the match.
+A resposta é maior que 8, como deve ser, porque o outro triângulo é maior. Verifique a razão do novo par: 8 dividido por 12 também é dois terços, o que confirma a correspondência.
 
-## Perimeters of Similar Figures
+## Perímetros de figuras semelhantes
 
-Perimeters add lengths, so they scale by the same factor as the sides. A small figure with perimeter 20 pairs with a large figure of perimeter 30 when the scale factor is 1.5.
+Os perímetros somam comprimentos, então escalam pelo mesmo fator que os lados. Uma figura pequena com perímetro 20 forma par com uma figura grande de perímetro 30 quando o fator de escala é 1,5.
 
-Areas do not follow that rule, because area counts square units and both dimensions grow. An area scales by the square of the factor, so a factor of 1.5 multiplies area by 2.25. Confusing the two is the commonest mistake with similar figures.
+As áreas não seguem essa regra, porque a área conta unidades quadradas e ambas as dimensões crescem. Uma área escala pelo quadrado do fator, então um fator de 1,5 multiplica a área por 2,25. Confundir as duas é o erro mais comum com figuras semelhantes.

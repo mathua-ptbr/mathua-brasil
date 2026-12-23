@@ -1,19 +1,19 @@
-# Absolute value inequalities
+# Inequações com valor absoluto
 
-## Distance From Zero
+## Distância até zero
 
-Absolute value measures distance from zero, so an inequality in absolute value describes a stretch of the number line. The statement \\(|x| < 4\\) asks which numbers lie closer to zero than 4 units.
+O valor absoluto mede a distância até zero, então uma inequação com valor absoluto descreve um trecho da reta numérica. A sentença \\(|x| < 4\\) pergunta quais números estão mais próximos de zero do que 4 unidades.
 
-Both directions count, so the answer is \\(-4 < x < 4\\). The single absolute value inequality splits into a compound one. Writing only \\(x < 4\\) would leave out every negative number that also satisfies the condition.
+As duas direções contam, então a resposta é \\(-4 < x < 4\\). A única inequação com valor absoluto se divide em uma inequação composta. Escrever apenas \\(x < 4\\) deixaria de fora todos os números negativos que também satisfazem a condição.
 
-## Strict Absolute Value Inequalities
+## Inequações estritas com valor absoluto
 
-Shifted expressions work the same way after the centre is identified. For \\(|x - 3| < 2\\), the distance from 3 must be less than 2, so \\(1 < x < 5\\).
+Expressões deslocadas funcionam da mesma forma depois que o centro é identificado. Para \\(|x - 3| < 2\\), a distância até 3 deve ser menor que 2, então \\(1 < x < 5\\).
 
-A greater-than sign points outward instead. The statement \\(|x - 3| > 2\\) gives \\(x < 1\\) or \\(x > 5\\), two rays rather than one interval. The direction of the inequality decides whether the answer is a middle stretch or two outer pieces.
+Um sinal de maior que aponta para fora. A sentença \\(|x - 3| > 2\\) dá \\(x < 1\\) ou \\(x > 5\\), duas semirretas em vez de um único intervalo. A direção da inequação decide se a resposta é um trecho do meio ou duas partes externas.
 
-## Counting Integer Solutions
+## Contando soluções inteiras
 
-Count integers only after the interval is correct. For \\(|x - 3| < 2\\) the solution is \\(1 < x < 5\\). The integers inside are 2, 3 and 4.
+Conte os números inteiros somente depois que o intervalo estiver correto. Para \\(|x - 3| < 2\\), a solução é \\(1 < x < 5\\). Os números inteiros dentro dele são 2, 3 e 4.
 
-There are three of them. The endpoints 1 and 5 are excluded because the inequality is strict. Including either one would give four. Checking each candidate against the original absolute value is the safest way to confirm the count.
+Há três deles. Os extremos 1 e 5 são excluídos porque a inequação é estrita. Incluir qualquer um deles daria quatro. Verificar cada candidato na expressão original com valor absoluto é a maneira mais segura de confirmar a contagem.

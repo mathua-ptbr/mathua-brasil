@@ -1,15 +1,15 @@
 {
   "concept": "prealg.expr.factor_common",
-  "setup": "The terms are [[a]] and [[b]].",
+  "setup": "Os termos são [[a]] e [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "List the factors of each term, including the numerical ones."
+      "say": "Liste os fatores de cada termo, incluindo os numéricos."
     },
     {
       "fact": "gcf",
-      "say": "The greatest factor the terms share is [[gcf]]."
+      "say": "O maior fator que os termos têm em comum é [[gcf]]."
     }
   ],
-  "answer": "The greatest common factor is [[answer]]."
+  "answer": "O máximo divisor comum é [[answer]]."
 }

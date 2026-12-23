@@ -1,19 +1,19 @@
-# Splitting a bill that includes a tip
+# Dividindo uma conta que inclui gorjeta
 
-## Computing the Tip
+## Calculando a gorjeta
 
-A tip is a percent of the bill before any tip is added. For a bill of 84 dollars and a tip rate of 18 percent, the tip is \\(0.18 \\times 84 = 15.12\\) dollars.
+A gorjeta é uma porcentagem da conta antes de qualquer gorjeta ser adicionada. Para uma conta de 84 dólares e uma taxa de gorjeta de 18 por cento, a gorjeta é \\(0,18 \\times 84 = 15,12\\) dólares.
 
-Compute the tip on the food and drink subtotal, not on the total that already includes tax, unless the custom in that place says otherwise. Use a benchmark to check: 10 percent of 84 is 8.40, so 18 percent must be a little less than double that value.
+Calcule a gorjeta sobre o subtotal de comida e bebida, não sobre o total que já inclui o imposto, a menos que o costume do local diga o contrário. Use uma referência para conferir: 10 por cento de 84 é 8,40, então 18 por cento deve ser um pouco menos que o dobro desse valor.
 
-## Splitting the Total
+## Dividindo o total
 
-The amount shared is the bill plus the tip, which is 99.12 dollars. Four diners each pay \\(99.12 \\div 4 = 24.78\\) dollars.
+O valor a ser dividido é a conta mais a gorjeta, que é 99,12 dólares. Quatro pessoas pagam cada uma \\(99,12 \\div 4 = 24,78\\) dólares.
 
-Split after adding the tip, never before. Splitting the bill first and tipping separately gives the same total only when every diner tips at the same rate. Rounding each share can leave the group a few cents short.
+Divida depois de adicionar a gorjeta, nunca antes. Dividir a conta primeiro e dar gorjeta separadamente dá o mesmo total apenas quando cada pessoa dá gorjeta com a mesma taxa. Arredondar cada parte pode deixar o grupo com alguns centavos a menos.
 
-## Tip, Tax, and Shares
+## Gorjeta, imposto e partes
 
-Some bills carry both tax and tip. Each is a percent of a different base in strict practice. A meal of 60 dollars with 5 percent tax and a 20 percent tip gives tax of 3.00 and a tip of 12.00, so the total is 75.00 dollars.
+Algumas contas trazem tanto imposto quanto gorjeta. Cada um é uma porcentagem de uma base diferente, em rigor. Uma refeição de 60 dólares com 5 por cento de imposto e 20 por cento de gorjeta dá imposto de 3,00 e gorjeta de 12,00, então o total é 75,00 dólares.
 
-Five diners then pay 15.00 each. Write the three amounts separately before dividing, because a single combined percentage hides which base produced it and makes the check impossible.
+Cinco pessoas pagam então 15,00 cada uma. Escreva os três valores separadamente antes de dividir, porque uma única porcentagem combinada esconde qual base a produziu e torna a conferência impossível.

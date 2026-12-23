@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve multistep inequalities",
-    "section": "Solving Multistep Inequalities",
+    "label": "Resolver inequações com várias etapas",
+    "section": "Resolvendo Inequações com Várias Etapas",
     "subgoals": [
-      "Undo addition or subtraction first",
-      "Then undo multiplication or division",
-      "Reverse the sign when dividing by a negative"
+      "Desfazer primeiro a adição ou a subtração",
+      "Depois desfazer a multiplicação ou a divisão",
+      "Inverter o sinal ao dividir por um número negativo"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Translate the constraint into an inequality",
-      "Solve for the variable",
-      "Interpret the range of answers"
+      "Traduzir a restrição para uma inequação",
+      "Resolver para a variável",
+      "Interpretar o intervalo de respostas"
     ]
   },
   {
-    "label": "Graph the solution set",
+    "label": "Representar graficamente o conjunto solução",
     "section": "",
     "subgoals": [
-      "Mark the boundary on a number line",
-      "Shade the valid side",
-      "Use an open or closed circle"
+      "Marcar o limite na reta numérica",
+      "Sombra o lado válido",
+      "Usar um círculo aberto ou fechado"
     ]
   }
 ]

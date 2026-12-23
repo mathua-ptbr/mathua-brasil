@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distribute before solving",
-    "section": "Distributing Before Solving",
+    "label": "Distribuir antes de resolver",
+    "section": "Distribuir antes de resolver",
     "subgoals": [
-      "Multiply each term inside the bracket",
-      "Move the constant term",
-      "Divide by the coefficient"
+      "Multiplicar cada termo dentro dos parênteses",
+      "Mover o termo constante",
+      "Dividir pelo coeficiente"
     ]
   },
   {
-    "label": "Distribute a negative multiplier",
-    "section": "A Negative Multiplier",
+    "label": "Distribuir um multiplicador negativo",
+    "section": "Um multiplicador negativo",
     "subgoals": [
-      "Change the sign of every inside term",
-      "Solve the two step equation",
-      "Check with the bracketed value"
+      "Mudar o sinal de cada termo interno",
+      "Resolver a equação de dois passos",
+      "Conferir com o valor entre parênteses"
     ]
   },
   {
-    "label": "Finish a two step equation",
-    "section": "Two Steps After Distributing",
+    "label": "Concluir uma equação de dois passos",
+    "section": "Dois passos após distribuir",
     "subgoals": [
-      "Simplify after distributing",
-      "Undo subtraction then multiplication",
-      "Substitute the answer back"
+      "Simplificar após distribuir",
+      "Desfazer a subtração e depois a multiplicação",
+      "Substituir a resposta de volta"
     ]
   }
 ]

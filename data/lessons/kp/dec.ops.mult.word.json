@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply the decimals",
-    "section": "Multiply Decimals",
+    "label": "Multiplicar os decimais",
+    "section": "Multiplicar decimais",
     "subgoals": [
-      "Multiply the digits as whole numbers",
-      "Count the decimal places in both factors",
-      "Place the decimal point in the product"
+      "Multiplicar os algarismos como números inteiros",
+      "Contar as casas decimais nos dois fatores",
+      "Posicionar a vírgula decimal no produto"
     ]
   },
   {
-    "label": "Price of several items",
-    "section": "Use Decimals in Money Applications",
+    "label": "Preço de vários itens",
+    "section": "Usar decimais em aplicações com dinheiro",
     "subgoals": [
-      "Read the price of one item",
-      "Read how many are bought",
-      "Multiply the unit price by the count"
+      "Ler o preço de um item",
+      "Ler quantos são comprados",
+      "Multiplicar o preço unitário pela quantidade"
     ]
   },
   {
-    "label": "Answer in dollars",
-    "section": "Strategy for Applications",
+    "label": "Responder em reais",
+    "section": "Estratégia para aplicações",
     "subgoals": [
-      "Multiply in cents",
-      "Give the answer to two decimal places",
-      "Label the answer in dollars"
+      "Multiplicar em centavos",
+      "Dar a resposta com duas casas decimais",
+      "Indicar a resposta em reais"
     ]
   }
 ]

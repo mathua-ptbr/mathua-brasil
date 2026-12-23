@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve sales tax applications",
-    "section": "Solve Sales Tax Applications",
+    "label": "Resolver aplicações de imposto sobre vendas",
+    "section": "Resolver aplicações de imposto sobre vendas",
     "subgoals": [
-      "Find the tax amount",
-      "Add it to the price",
-      "State the total cost"
+      "Encontrar o valor do imposto",
+      "Adicioná-lo ao preço",
+      "Indicar o custo total"
     ]
   },
   {
-    "label": "Sales tax",
-    "section": "Sales Tax",
+    "label": "Imposto sobre vendas",
+    "section": "Imposto sobre vendas",
     "subgoals": [
-      "Write the tax as a percent equation",
-      "Compute the tax",
-      "Round to cents"
+      "Escrever o imposto como uma equação percentual",
+      "Calcular o imposto",
+      "Arredondar para centavos"
     ]
   },
   {
-    "label": "Solve commission applications",
-    "section": "Solve Commission Applications",
+    "label": "Resolver aplicações de comissão",
+    "section": "Resolver aplicações de comissão",
     "subgoals": [
-      "Find the commission amount",
-      "Add it to any base pay",
-      "State the total"
+      "Encontrar o valor da comissão",
+      "Adicioná-lo a qualquer pagamento base",
+      "Indicar o total"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convert ounces and pounds",
-    "section": "Ounces and Pounds",
+    "label": "Converter onças e libras",
+    "section": "Onças e libras",
     "subgoals": [
-      "Multiply pounds by sixteen",
-      "Divide ounces by sixteen",
-      "Keep the remainder in ounces"
+      "Multiplicar libras por dezesseis",
+      "Dividir onças por dezesseis",
+      "Manter o resto em onças"
     ]
   },
   {
-    "label": "Convert grams and kilograms",
-    "section": "Grams and Kilograms",
+    "label": "Converter gramas e quilogramas",
+    "section": "Gramas e quilogramas",
     "subgoals": [
-      "Move the decimal three places",
-      "Multiply kilograms by one thousand",
-      "Divide grams by one thousand"
+      "Deslocar a vírgula três casas",
+      "Multiplicar quilogramas por mil",
+      "Dividir gramas por mil"
     ]
   },
   {
-    "label": "Convert pounds and tons",
-    "section": "Pounds and Tons",
+    "label": "Converter libras e toneladas",
+    "section": "Libras e toneladas",
     "subgoals": [
-      "Multiply tons by two thousand",
-      "Divide pounds by two thousand",
-      "Keep tons and tonnes apart"
+      "Multiplicar toneladas por dois mil",
+      "Dividir libras por dois mil",
+      "Não confundir tonelada (curta) com tonelada (métrica)"
     ]
   }
 ]

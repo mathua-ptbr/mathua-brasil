@@ -1,28 +1,28 @@
-# Ordering Rational Numbers
+# Ordenação de Números Racionais
 
-## A Common Form
+## Uma Forma Comum
 
-Rational numbers can be written as fractions, decimals or integers. Convert them to one form before comparing.
+Os números racionais podem ser escritos como frações, decimais ou inteiros. Converta-os para uma única forma antes de comparar.
 
-Decimals compare place by place. Fractions with the same denominator compare by numerator; otherwise use a common denominator.
+Os decimais se comparam casa por casa. Frações com o mesmo denominador se comparam pelo numerador; caso contrário, use um denominador comum.
 
-Negative numbers are ordered in reverse: -5 is less than -2 even though 5 is greater than 2.
+Os números negativos são ordenados de forma inversa: -5 é menor que -2, embora 5 seja maior que 2.
 
-## Comparing Pairs
+## Comparando Pares
 
-On a number line, the number farther left is smaller. This rule holds for every rational number.
+Na reta numérica, o número mais à esquerda é o menor. Essa regra vale para todo número racional.
 
-For -3/4 and -0.7, write both as decimals: -0.75 < -0.7, so -3/4 is smaller.
+Para -3/4 e -0,7, escreva ambos como decimais: -0,75 < -0,7, então -3/4 é menor.
 
-A quick benchmark such as zero, one half or one can often settle a comparison without exact conversion.
+Uma referência rápida, como zero, um meio ou um, muitas vezes resolve uma comparação sem conversão exata.
 
-## Ordering Lists
+## Ordenando Listas
 
-Sort a list by repeatedly comparing neighbours, or place every number on a sketch of the number line.
+Ordene uma lista comparando repetidamente os vizinhos, ou coloque cada número em um esboço da reta numérica.
 
-Check the final order by reading from left to right. Each number must be no greater than the one after it.
+Confira a ordem final lendo da esquerda para a direita. Cada número deve ser menor ou igual ao que vem depois dele.
 
-Ordering is the first step in finding a median, a range or a solution interval.
+A ordenação é o primeiro passo para encontrar uma mediana, uma amplitude ou um intervalo de solução.
 
 
-A common mistake is to treat a longer decimal as a larger number. Place value decides, so 0.45 is greater than 0.405 even though it has fewer digits. Writing both numbers with the same number of decimal places removes that trap before the comparison begins.
+Um erro comum é tratar um decimal com mais casas como um número maior. O valor posicional decide, então 0,45 é maior que 0,405, embora tenha menos algarismos. Escrever os dois números com a mesma quantidade de casas decimais elimina essa armadilha antes que a comparação comece.

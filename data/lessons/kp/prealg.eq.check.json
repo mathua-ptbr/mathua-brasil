@@ -1,29 +1,29 @@
 [
   {
-    "label": "Substituting both sides",
-    "section": "Substituting both sides",
+    "label": "Substituir em ambos os lados",
+    "section": "Substituindo os dois lados",
     "subgoals": [
-      "Identify the given information for substituting both sides.",
-      "Apply the relationship in substituting both sides.",
-      "Check the result against the original equation check problem."
+      "Identificar as informações dadas para substituir em ambos os lados.",
+      "Aplicar a relação ao substituir em ambos os lados.",
+      "Conferir o resultado com o problema original de verificação de equação."
     ]
   },
   {
-    "label": "Reading the difference",
-    "section": "Reading the difference",
+    "label": "Ler a diferença",
+    "section": "Lendo a diferença",
     "subgoals": [
-      "Identify the given information for reading the difference.",
-      "Apply the relationship in reading the difference.",
-      "Check the result against the original equation check problem."
+      "Identificar as informações dadas para ler a diferença.",
+      "Aplicar a relação ao ler a diferença.",
+      "Conferir o resultado com o problema original de verificação de equação."
     ]
   },
   {
-    "label": "Solving and checking",
-    "section": "Solving and checking",
+    "label": "Resolver e conferir",
+    "section": "Resolvendo e verificando",
     "subgoals": [
-      "Identify the given information for solving and checking.",
-      "Apply the relationship in solving and checking.",
-      "Check the result against the original equation check problem."
+      "Identificar as informações dadas para resolver e conferir.",
+      "Aplicar a relação ao resolver e conferir.",
+      "Conferir o resultado com o problema original de verificação de equação."
     ]
   }
 ]

@@ -1,16 +1,16 @@
 [
   {
-    "label": "Basic principle of algebra",
-    "section": "The Basic Principle of Algebra",
+    "label": "Princípio básico da álgebra",
+    "section": "O Princípio Básico da Álgebra",
     "subgoals": [
-      "Do the same to both sides",
-      "Keep the equation balanced",
-      "Undo addition with subtraction"
+      "Faça o mesmo nos dois lados",
+      "Mantenha a equação equilibrada",
+      "Desfaça a adição com a subtração"
     ],
     "visual": {
       "type": "arith.line",
-      "title": "Keep the beam balanced",
-      "caption": "The balance shows x + 3 on the left and 8 on the right. Subtracting 3 from both sides keeps the beam level and leaves x = 5.",
+      "title": "Mantenha a balança equilibrada",
+      "caption": "A balança mostra x + 3 no lado esquerdo e 8 no lado direito. Subtrair 3 dos dois lados mantém a balança nivelada e deixa x = 5.",
       "params": {
         "mode": "balance",
         "guess": 2,
@@ -18,33 +18,33 @@
         "total": 8
       },
       "predict": {
-        "question": "If x + 3 = 8, what is x?",
+        "question": "Se x + 3 = 8, qual é o valor de x?",
         "options": [
           "3",
           "5",
           "11"
         ],
         "answer": 1,
-        "explain": "Subtract 3 from both sides: x = 8 - 3 = 5. The balance reads equal at that value."
+        "explain": "Subtraia 3 dos dois lados: x = 8 - 3 = 5. A balança fica equilibrada nesse valor."
       }
     }
   },
   {
-    "label": "Solve one-step equations",
-    "section": "Solving One-Step Equations and Stating Solution Sets",
+    "label": "Resolver equações de um passo",
+    "section": "Resolvendo Equações de Um Passo e Declarando Conjuntos Solução",
     "subgoals": [
-      "Identify the operation on the variable",
-      "Apply the inverse operation",
-      "State the solution set"
+      "Identifique a operação sobre a variável",
+      "Aplique a operação inversa",
+      "Apresente o conjunto solução"
     ]
   },
   {
-    "label": "Equations with fractions",
-    "section": "Equations with Fractions",
+    "label": "Equações com frações",
+    "section": "Equações com Frações",
     "subgoals": [
-      "Undo a fraction with multiplication",
-      "Clear the denominator",
-      "Solve the resulting equation"
+      "Desfaça uma fração com multiplicação",
+      "Elimine o denominador",
+      "Resolva a equação resultante"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compute the tip",
-    "section": "Computing the Tip",
+    "label": "Calcular a gorjeta",
+    "section": "Calculando a gorjeta",
     "subgoals": [
-      "Take the percent of the subtotal",
-      "Keep tax out of the tip base",
-      "Check with a ten percent benchmark"
+      "Calcular a porcentagem sobre o subtotal",
+      "Não incluir o imposto na base da gorjeta",
+      "Conferir com a referência de dez por cento"
     ]
   },
   {
-    "label": "Split the total",
-    "section": "Splitting the Total",
+    "label": "Dividir o total",
+    "section": "Dividindo o total",
     "subgoals": [
-      "Add the tip to the bill",
-      "Divide by the number of diners",
-      "Split after tipping, not before"
+      "Somar a gorjeta à conta",
+      "Dividir pelo número de pessoas",
+      "Dividir depois de acrescentar a gorjeta, não antes"
     ]
   },
   {
-    "label": "Separate tax and tip",
-    "section": "Tip, Tax, and Shares",
+    "label": "Separar imposto e gorjeta",
+    "section": "Gorjeta, imposto e partes",
     "subgoals": [
-      "Compute tax on the meal",
-      "Compute the tip on the meal",
-      "Divide the final total into shares"
+      "Calcular o imposto sobre a refeição",
+      "Calcular a gorjeta sobre a refeição",
+      "Dividir o total final em partes"
     ]
   }
 ]

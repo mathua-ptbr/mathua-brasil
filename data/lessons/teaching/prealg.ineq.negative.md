@@ -1,26 +1,25 @@
-# Inequalities with Negative Coefficients
+# Inequações com Coeficientes Negativos
 
-## Dividing by a Negative
+## Divisão por um Número Negativo
 
-When you divide both sides of an inequality by a negative number, the direction of the inequality reverses. A negative coefficient behaves the same way: isolate x and flip the sign.
+Quando você divide ambos os lados de uma inequação por um número negativo, o sentido da desigualdade se inverte. Um coeficiente negativo se comporta da mesma forma: isole x e inverta o sinal.
 
-Check the reversal with a test value. If -3x < 9, then x > -3, so x = 0 should satisfy the original inequality.
+Verifique a inversão com um valor de teste. Se -3x < 9, então x > -3, logo x = 0 deve satisfazer a inequação original.
 
-A common error is to reverse only one side. Reverse the comparison symbol once, and never change the numbers themselves.
+Um erro comum é inverter apenas um lado. Inverta o símbolo de comparação uma vez, e nunca altere os próprios números.
 
-## Solving Step by Step
+## Resolvendo Passo a Passo
 
-Move constants first so the variable term stands alone. Then divide by the coefficient, watching its sign.
+Mova as constantes primeiro para que o termo com a variável fique isolado. Em seguida, divida pelo coeficiente, observando seu sinal.
 
-For -2x + 5 > 11, subtract 5 to get -2x > 6, then divide by -2 to get x < -3. Both steps are shown so the reversal is visible.
+Para -2x + 5 > 11, subtraia 5 para obter -2x > 6, depois divida por -2 para obter x < -3. Ambos os passos são mostrados para que a inversão fique visível.
 
-Write the solution as an inequality and test one number on each side of the boundary.
+Escreva a solução como uma inequação e teste um número de cada lado do limite.
 
-## Integer Solutions
+## Soluções Inteiras
 
-Word problems often ask for the greatest or least integer that satisfies the inequality. Solve the inequality first, then read the boundary.
+Problemas frequentemente pedem o maior ou o menor número inteiro que satisfaz a inequação. Resolva a inequação primeiro, depois leia o limite.
 
-If x < -3, the greatest integer solution is -4, because -3 itself is excluded. The boundary is not always a solution.
+Se x < -3, a maior solução inteira é -4, porque o próprio -3 está excluído. O limite nem sempre é uma solução.
 
-Sketch the solution on a number line and mark whether the endpoint is filled or open before naming an integer.
-
+Esboce a solução em uma reta numérica e marque se o extremo é preenchido ou aberto antes de nomear um número inteiro.

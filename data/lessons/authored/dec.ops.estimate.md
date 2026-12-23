@@ -1,19 +1,19 @@
-# Estimating with decimals
+# Estimando com decimais
 
-## Rounding decimals
+## Arredondamento de decimais
 
-Round each decimal to a convenient whole number before estimating. Look at the digit to the right of the rounding place. A digit of 5 or more rounds up, and a digit below 5 rounds down.
+Arredonde cada decimal para um número inteiro conveniente antes de estimar. Observe o algarismo à direita da casa de arredondamento. Um algarismo de 5 ou mais arredonda para cima, e um algarismo abaixo de 5 arredonda para baixo.
 
-State the rounded values in the explanation so the estimate can be checked. Rounding both numbers in the same direction can make the estimate noticeably high or low.
+Indique os valores arredondados na explicação para que a estimativa possa ser conferida. Arredondar os dois números na mesma direção pode deixar a estimativa visivelmente alta ou baixa.
 
-## Estimating sums and products
+## Estimando somas e produtos
 
-For a sum, add the rounded values. For a product, multiply the rounded values. The estimate is not the exact answer, so do not present it as one.
+Para uma soma, adicione os valores arredondados. Para um produto, multiplique os valores arredondados. A estimativa não é a resposta exata, portanto não a apresente como se fosse.
 
-Use the estimate to judge whether an exact answer is reasonable. An exact answer that is far from the estimate usually contains a place-value or operation error.
+Use a estimativa para julgar se uma resposta exata é razoável. Uma resposta exata que está distante da estimativa geralmente contém um erro de valor posicional ou de operação.
 
-## Comparing with the exact value
+## Comparando com o valor exato
 
-Compute the exact value after estimating and compare the two results. The difference shows how much the rounding changed the answer. A small difference is expected when the decimals are close to whole numbers.
+Calcule o valor exato após estimar e compare os dois resultados. A diferença mostra o quanto o arredondamento alterou a resposta. Uma diferença pequena é esperada quando os decimais estão próximos de números inteiros.
 
-The comparison is a check on the arithmetic, not a reason to replace the exact answer with the estimate. Keep the exact value when the question asks for it.
+A comparação é uma verificação da aritmética, não um motivo para substituir a resposta exata pela estimativa. Mantenha o valor exato quando a questão pedir por ele.

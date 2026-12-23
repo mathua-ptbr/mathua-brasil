@@ -1,13 +1,13 @@
-# Finding the original amount
+# Encontrando o valor original
 
-## Recovering after an increase
+## Recuperando após um aumento
 
-A percent change starts from an original amount. The new amount is the original plus or minus a percentage of it. If a price rises by 25%, the new price is 125% of the original. Write 125% as 1.25 and divide the new price by 1.25. A new price of 150 gives an original of 150 / 1.25 = 120. Subtracting 25% of 150 would give 112.50, which is too small because the percentage was taken from the original.
+Uma variação percentual parte de um valor original. O novo valor é o original mais ou menos uma porcentagem dele. Se um preço sobe 25%, o novo preço é 125% do original. Escreva 125% como 1,25 e divida o novo preço por 1,25. Um novo preço de 150 dá um original de 150 / 1,25 = 120. Subtrair 25% de 150 daria 112,50, que é pequeno demais porque a porcentagem foi calculada a partir do original.
 
-## Recovering after a decrease
+## Recuperando após uma redução
 
-If a price falls by 20%, the new price is 80% of the original. Divide by 0.80. A new price of 64 gives an original of 64 / 0.80 = 80. The multiplier is always 1 plus the rate for an increase and 1 minus the rate for a decrease. Keep the multiplier greater than zero, because a decrease of 100% would leave nothing.
+Se um preço cai 20%, o novo preço é 80% do original. Divida por 0,80. Um novo preço de 64 dá um original de 64 / 0,80 = 80. O fator multiplicador é sempre 1 mais a taxa para um aumento e 1 menos a taxa para uma redução. Mantenha o fator multiplicador maior que zero, porque uma redução de 100% não deixaria nada.
 
-## Checking the result
+## Conferindo o resultado
 
-Apply the original percent change to the recovered amount and compare with the stated new amount. For an increase, add the same percentage of the original. For a decrease, subtract it. The check catches the common mistake of applying the percentage to the new amount. A correct recovery always returns the stated new value.
+Aplique a variação percentual original ao valor recuperado e compare com o novo valor informado. Para um aumento, some a mesma porcentagem do original. Para uma redução, subtraia-a. A conferência detecta o erro comum de aplicar a porcentagem ao novo valor. Uma recuperação correta sempre retorna o novo valor informado.

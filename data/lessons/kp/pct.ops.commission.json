@@ -1,29 +1,29 @@
 [
   {
-    "label": "Commission is a percent of sales",
-    "section": "Commission is a percent of sales",
+    "label": "A comissão é uma porcentagem das vendas",
+    "section": "A comissão é uma porcentagem das vendas",
     "subgoals": [
-      "Identify the sales amount as the whole",
-      "Identify the commission rate as the percent",
-      "Multiply the rate by the sales"
+      "Identificar o valor das vendas como o todo",
+      "Identificar a taxa de comissão como a porcentagem",
+      "Multiplicar a taxa pelas vendas"
     ]
   },
   {
-    "label": "Convert the rate to a decimal",
-    "section": "Convert the rate to a decimal",
+    "label": "Converter a taxa para decimal",
+    "section": "Converta a taxa para decimal",
     "subgoals": [
-      "Write the percent over 100",
-      "Multiply by the sales amount",
-      "Place the decimal point in the money"
+      "Escrever a porcentagem sobre 100",
+      "Multiplicar pelo valor das vendas",
+      "Posicionar a vírgula decimal no valor em dinheiro"
     ]
   },
   {
-    "label": "Check the amount",
-    "section": "Check the amount",
+    "label": "Verificar o valor",
+    "section": "Verifique o valor",
     "subgoals": [
-      "Keep the commission below the sales",
-      "Check the decimal place",
-      "Read the commission as cents per dollar of sales"
+      "Manter a comissão abaixo das vendas",
+      "Conferir a casa decimal",
+      "Ler a comissão como centavos por real de vendas"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "dec.ops.word_multi_step",
-  "setup": "The bill combines [[items]] items at [[price]] each with a fee or adjustment of [[fee]].",
+  "setup": "A conta combina [[items]] itens a [[price]] cada um com uma taxa ou ajuste de [[fee]].",
   "steps": [
     {
       "fact": "items",
-      "say": "Multiply the quantity by the unit price first."
+      "say": "Multiplique a quantidade pelo preço unitário primeiro."
     },
     {
       "fact": "fee",
-      "say": "Then apply the fee or adjustment of [[fee]], adding or subtracting as the story says."
+      "say": "Em seguida, aplique a taxa ou o ajuste de [[fee]], somando ou subtraindo conforme o enunciado indica."
     }
   ],
-  "answer": "The amount the question asks for is [[answer]]."
+  "answer": "O valor que a questão pede é [[answer]]."
 }

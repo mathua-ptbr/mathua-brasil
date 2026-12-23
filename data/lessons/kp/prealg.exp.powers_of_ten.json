@@ -1,29 +1,29 @@
 [
   {
-    "label": "Read a whole power of ten",
-    "section": "Ten to a Whole Power",
+    "label": "Ler uma potência de dez inteira",
+    "section": "Dez elevado a um expoente inteiro",
     "subgoals": [
-      "Expand the power as repeated tens",
-      "Count the zeros in the answer",
-      "Match zeros to the exponent"
+      "Expandir a potência como dez multiplicado repetidamente",
+      "Contar os zeros na resposta",
+      "Relacionar os zeros ao expoente"
     ]
   },
   {
-    "label": "Explain the zero power",
-    "section": "The Zero and First Powers",
+    "label": "Explicar a potência de expoente zero",
+    "section": "As potências zero e um",
     "subgoals": [
-      "Read the first power as ten",
-      "Divide equal powers to reach zero",
-      "Accept that ten to zero is one"
+      "Ler a primeira potência como dez",
+      "Dividir potências iguais para chegar a zero",
+      "Aceitar que dez elevado a zero é um"
     ]
   },
   {
-    "label": "Multiply powers of ten",
-    "section": "Multiplying Powers of Ten",
+    "label": "Multiplicar potências de dez",
+    "section": "Multiplicando potências de dez",
     "subgoals": [
-      "Add the exponents",
-      "Multiply the coefficients separately",
-      "Rewrite in standard form"
+      "Somar os expoentes",
+      "Multiplicar os coeficientes separadamente",
+      "Reescrever na forma padrão"
     ]
   }
 ]

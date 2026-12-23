@@ -1,21 +1,21 @@
-# Checking a solution
+# Verificando uma solução
 
-## Substituting both sides
+## Substituindo os dois lados
 
-A solution is correct when substituting it into the equation makes the two sides equal. Replace x with the proposed value on the left and evaluate, then compare with the right side.
+Uma solução está correta quando substituí-la na equação faz os dois lados ficarem iguais. Substitua x pelo valor proposto no lado esquerdo e calcule, depois compare com o lado direito.
 
-Use parentheses around the proposed value, especially when it is negative. The equation 2x + 1 = 7 with x = 3 gives 2(3) + 1 = 7, so the solution checks.
+Use parênteses em torno do valor proposto, especialmente quando ele for negativo. A equação 2x + 1 = 7 com x = 3 dá 2(3) + 1 = 7, então a solução confere.
 
-## Reading the difference
+## Lendo a diferença
 
-Subtract the right side from the left side after substitution. A difference of zero means the proposed value is a solution. A nonzero difference is the amount by which the check fails.
+Subtraia o lado direito do lado esquerdo após a substituição. Uma diferença igual a zero significa que o valor proposto é uma solução. Uma diferença diferente de zero é o quanto a verificação falha.
 
-The sign of the difference tells which side is larger, but the size is what matters for the check. Report zero as a successful check.
+O sinal da diferença indica qual lado é maior, mas o que importa para a verificação é o tamanho. Registre zero como uma verificação bem-sucedida.
 
-## Solving and checking
+## Resolvendo e verificando
 
-Solve the equation independently by undoing the operations. Then substitute the solution into the original equation. The two methods should agree.
+Resolva a equação de forma independente desfazendo as operações. Em seguida, substitua a solução na equação original. Os dois métodos devem concordar.
 
-Checking is not a repeat of solving. Solving finds a candidate, and checking tests that candidate against the original equation.
+Verificar não é repetir a resolução. Resolver encontra um candidato, e verificar testa esse candidato na equação original.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for razoável e as unidades coincidirem, o cálculo está pronto.

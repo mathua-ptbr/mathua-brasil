@@ -1,19 +1,19 @@
-# Repeating decimals as fractions
+# Dízimas periódicas como frações
 
-## Why 0.333... Equals One Third
+## Por que 0,333... é igual a um terço
 
-A repeating decimal hides an infinite sum. Algebra can collapse it. Let \\(x = 0.333...\\). Multiply by 10, which shifts the digits one place: \\(10x = 3.333...\\). Subtract the first equation from the second and the tails cancel, leaving \\(9x = 3\\).
+Uma dízima periódica esconde uma soma infinita. A álgebra pode reduzi-la. Seja \(x = 0,333...\). Multiplique por 10, o que desloca os algarismos uma casa: \(10x = 3,333...\). Subtraia a primeira equação da segunda e as caudas se cancelam, restando \(9x = 3\).
 
-Divide both sides by 9 to get \\(x = \\frac{3}{9}\\), which reduces to \\(\\frac{1}{3}\\). The step works because the repeating block has one digit, so one shift aligns identical tails. A two-digit block needs a shift of two places.
+Divida ambos os lados por 9 para obter \(x = \frac{3}{9}\), que se reduz a \(\frac{1}{3}\). O passo funciona porque o bloco que se repete tem um algarismo, então um deslocamento alinha caudas idênticas. Um bloco de dois algarismos precisa de um deslocamento de duas casas.
 
-## Repeating Nines and Repeated Digits
+## Noves que se repetem e algarismos repetidos
 
-The same method settles the strange case of 0.999... Let \\(x = 0.999...\\), so \\(10x = 9.999...\\). Subtracting gives \\(9x = 9\\), so \\(x = 1\\). The decimal and the whole number name one value, which is why two different decimal strings can represent the same point.
+O mesmo método resolve o caso estranho de 0,999... Seja \(x = 0,999...\), então \(10x = 9,999...\). Subtraindo, obtém-se \(9x = 9\), logo \(x = 1\). A dízima e o número inteiro nomeiam um mesmo valor, e é por isso que duas cadeias decimais diferentes podem representar o mesmo ponto.
 
-A repeated block of two digits needs a shift of two places. For 0.272727..., write \\(x = 0.272727...\\) and \\(100x = 27.272727...\\). Then \\(99x = 27\\), so \\(x = \\frac{27}{99} = \\frac{3}{11}\\).
+Um bloco repetido de dois algarismos precisa de um deslocamento de duas casas. Para 0,272727..., escreva \(x = 0,272727...\) e \(100x = 27,272727...\). Então \(99x = 27\), logo \(x = \frac{27}{99} = \frac{3}{11}\).
 
-## Writing a Repeating Decimal as a Fraction
+## Escrevendo uma dízima periódica como fração
 
-For 0.1666..., only the 6 repeats, so shift past the non-repeating digit first. Let \\(x = 0.1666...\\), then \\(10x = 1.666...\\) and \\(100x = 16.666...\\). Subtracting the two shifted forms gives \\(90x = 15\\), so \\(x = \\frac{15}{90} = \\frac{1}{6}\\).
+Para 0,1666..., apenas o 6 se repete, então desloque primeiro além do algarismo que não se repete. Seja \(x = 0,1666...\), então \(10x = 1,666...\) e \(100x = 16,666...\). Subtraindo as duas formas deslocadas, obtém-se \(90x = 15\), logo \(x = \frac{15}{90} = \frac{1}{6}\).
 
-Check by dividing: 1 divided by 6 gives 0.1666... . The denominator always comes from the difference of the two powers of ten, which is 90 here.
+Confira dividindo: 1 dividido por 6 dá 0,1666... . O denominador sempre vem da diferença das duas potências de dez, que aqui é 90.

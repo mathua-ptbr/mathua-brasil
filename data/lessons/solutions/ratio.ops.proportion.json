@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.proportion",
-  "setup": "The proportion is [[a]]/[[b]] = x/[[c]].",
+  "setup": "A proporção é [[a]]/[[b]] = x/[[c]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Cross-multiply — multiply the tops together and the bottoms together, which is what keeps the two fractions equal: [[b]]x = [[a]] × [[c]] = [[bc]]."
+      "say": "Multiplique em cruz — multiplique os numeradores entre si e os denominadores entre si, o que mantém as duas frações iguais: [[b]]x = [[a]] × [[c]] = [[bc]]."
     },
     {
       "fact": "x",
-      "say": "Divide both sides by [[b]] to isolate x."
+      "say": "Divida ambos os lados por [[b]] para isolar x."
     }
   ],
-  "answer": "So x = [[x]]."
+  "answer": "Portanto, x = [[x]]."
 }

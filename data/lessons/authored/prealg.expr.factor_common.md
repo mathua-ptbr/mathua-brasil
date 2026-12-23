@@ -1,19 +1,19 @@
-# Factoring out a common factor
+# Colocando um fator comum em evidência
 
-## Finding the Greatest Common Factor
+## Encontrando o máximo divisor comum
 
-Factoring undoes distribution, so it starts by finding a factor shared by every term. The greatest common factor of the coefficients is the largest number that divides each one. For 12 and 18 the divisors 1, 2, 3 and 6 are shared. The largest is 6.
+Colocar em evidência desfaz a distribuição, então começa pela busca de um fator comum a todos os termos. O máximo divisor comum dos coeficientes é o maior número que divide cada um deles. Para 12 e 18, os divisores 1, 2, 3 e 6 são comuns. O maior é 6.
 
-Include variables only when every term contains them. Take the smallest power present. A term with \\(x^2\\) beside a term with \\(x\\) shares one \\(x\\), never two. The shared factor must divide each term exactly.
+Inclua variáveis apenas quando todos os termos as contiverem. Tome a menor potência presente. Um termo com \\(x^2\\) ao lado de um termo com \\(x\\) compartilha um \\(x\\), nunca dois. O fator comum deve dividir cada termo exatamente.
 
-## Factoring Two Terms
+## Colocando em evidência dois termos
 
-Divide each term by the common factor and write the factor outside a bracket. Since 12 and 18 share 6, the expression \\(12x + 18\\) becomes \\(6(2x + 3)\\). Check each inside term: six times two is 12. Six times three is 18.
+Divida cada termo pelo fator comum e escreva o fator fora dos parênteses. Como 12 e 18 compartilham 6, a expressão \\(12x + 18\\) se torna \\(6(2x + 3)\\). Confira cada termo interno: seis vezes dois é 12. Seis vezes três é 18.
 
-If a term equals the factor itself, its place inside the bracket is 1, not 0. The expression \\(5x + 5\\) factors as \\(5(x + 1)\\). Dropping that 1 changes the value at every input.
+Se um termo for igual ao próprio fator, seu lugar dentro dos parênteses é 1, não 0. A expressão \\(5x + 5\\) fatorada fica \\(5(x + 1)\\). Omitir esse 1 altera o valor em qualquer entrada.
 
-## Checking by Distributing
+## Conferindo pela distribuição
 
-Distribution reverses factoring, so it is the check. Multiply the outside factor by each inside term and confirm the original expression returns. For \\(6(2x + 3)\\), the product is \\(12x + 18\\), which matches.
+A distribuição reverte a fatoração, então é a conferência. Multiplique o fator externo por cada termo interno e confirme que a expressão original reaparece. Para \\(6(2x + 3)\\), o produto é \\(12x + 18\\), que confere.
 
-A second example: \\(8x - 20\\) factors as \\(4(2x - 5)\\). Distributing gives \\(8x - 20\\). When the check fails, the usual cause is a sign, because the negative term needs a negative inside the bracket.
+Um segundo exemplo: \\(8x - 20\\) fatorada fica \\(4(2x - 5)\\). Distribuindo, obtém-se \\(8x - 20\\). Quando a conferência falha, a causa usual é um sinal, pois o termo negativo exige um negativo dentro dos parênteses.

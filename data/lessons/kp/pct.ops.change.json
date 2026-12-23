@@ -1,49 +1,49 @@
 [
   {
-    "label": "Find the amount of change",
-    "section": "Find the amount of change",
+    "label": "Encontrar a quantidade de variação",
+    "section": "Encontre a quantidade de variação",
     "subgoals": [
-      "Subtract the smaller value from the larger",
-      "Keep the change positive",
-      "Decide whether the new value is higher or lower"
+      "Subtraia o menor valor do maior",
+      "Mantenha a variação positiva",
+      "Decida se o novo valor é maior ou menor"
     ],
     "visual": {
       "type": "arith.line",
-      "title": "A change of 25 percent",
-      "caption": "The bar starts at the base amount and the change is a fraction of that base. The result is the base plus the signed change.",
+      "title": "Uma variação de 25 por cento",
+      "caption": "A barra começa no valor base e a variação é uma fração dessa base. O resultado é a base mais a variação com sinal.",
       "params": {
         "mode": "percent",
         "percent": 25,
         "base": 80
       },
       "predict": {
-        "question": "An 80 dollar price rises by 25 percent. What is the new price?",
+        "question": "Um preço de 80 reais aumenta em 25 por cento. Qual é o novo preço?",
         "options": [
-          "20 dollars",
-          "100 dollars",
-          "105 dollars"
+          "20 reais",
+          "100 reais",
+          "105 reais"
         ],
         "answer": 1,
-        "explain": "25 percent of 80 is 20. The new price is 80 + 20 = 100 dollars."
+        "explain": "25 por cento de 80 é 20. O novo preço é 80 + 20 = 100 reais."
       }
     }
   },
   {
-    "label": "Divide by the original value",
-    "section": "Divide by the original value",
+    "label": "Dividir pelo valor original",
+    "section": "Divida pelo valor original",
     "subgoals": [
-      "Use the original value as the denominator",
-      "Multiply the quotient by 100",
-      "Do not divide by the new value"
+      "Use o valor original como denominador",
+      "Multiplique o quociente por 100",
+      "Não divida pelo novo valor"
     ]
   },
   {
-    "label": "Name the direction",
-    "section": "Name the direction",
+    "label": "Nomear a direção",
+    "section": "Nomeie a direção",
     "subgoals": [
-      "Call a rise a percent increase",
-      "Call a fall a percent decrease",
-      "Compare the two percentages when the originals differ"
+      "Chame um aumento de aumento percentual",
+      "Chame uma queda de redução percentual",
+      "Compare as duas porcentagens quando os valores originais forem diferentes"
     ]
   }
 ]

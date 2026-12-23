@@ -1,99 +1,99 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 6.5 Solve Proportions and their Applications
+## 6.5 Resolver proporções e suas aplicações
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Use the definition of proportion
-- Solve proportions
-- Solve applications using proportions
-- Write percent equations as proportions
-- Translate and solve percent proportions
+- Usar a definição de proporção
+- Resolver proporções
+- Resolver aplicações usando proporções
+- Escrever equações de porcentagem como proporções
+- Traduzir e resolver proporções de porcentagem
 
-### Use the Definition of Proportion
+### Usar a definição de proporção
 
-In the section on Ratios and Rates we saw some ways they are used in our daily lives. When two ratios or rates are equal, the equation relating them is called a proportion.
+Na seção sobre Razões e Taxas, vimos algumas maneiras como elas são usadas em nosso dia a dia. Quando duas razões ou taxas são iguais, a equação que as relaciona é chamada de proporção.
 
-### Proportion
+### Proporção
 
-A proportion is an equation of the form $\frac{a}{b} = \frac{c}{d},$ where ${b \neq 0,}{d \neq 0.}$
+Uma proporção é uma equação da forma $\frac{a}{b} = \frac{c}{d},$ em que ${b \neq 0,}{d \neq 0.}$
 
-The proportion states two ratios or rates are equal. The proportion is read $\text{“}a$ is to $b,$ as $c$ is to $d\text{”.}$
+A proporção afirma que duas razões ou taxas são iguais. A proporção é lida como $\text{“}a$ está para $b,$ assim como $c$ está para $d\text{”.}$
 
-The equation $\frac{1}{2} = \frac{4}{8}$ is a proportion because the two fractions are equal. The proportion $\frac{1}{2} = \frac{4}{8}$ is read $\text{“}1$ is to 2 as 4 is to $8\text{”.}$
+A equação $\frac{1}{2} = \frac{4}{8}$ é uma proporção porque as duas frações são iguais. A proporção $\frac{1}{2} = \frac{4}{8}$ é lida como $\text{“}1$ está para 2 assim como 4 está para $8\text{”.}$
 
-If we compare quantities with units, we have to be sure we are comparing them in the right order. For example, in the proportion $\frac{\text{20 students}}{\text{1 teacher}} = \frac{\text{60 students}}{\text{3 teachers}}$ we compare the number of students to the number of teachers. We put students in the numerators and teachers in the denominators.
+Se compararmos quantidades com unidades, temos que ter certeza de que as estamos comparando na ordem correta. Por exemplo, na proporção $\frac{\text{20 estudantes}}{\text{1 professor}} = \frac{\text{60 estudantes}}{\text{3 professores}}$ comparamos o número de estudantes com o número de professores. Colocamos os estudantes nos numeradores e os professores nos denominadores.
 
-### Example 6.40
+### Exemplo 6.40
 
-Write each sentence as a proportion:
+Escreva cada frase como uma proporção:
 
-1.  (a)3 is to 7 as 15 is to 35.
-2.  (b)5 hits in 8 at bats is the same as 30 hits in 48 at-bats.
-3.  (c)$\text{\$1.50}$ for 6 ounces is equivalent to $\text{\$2.25}$ for 9 ounces.
+1.  (a)3 está para 7 assim como 15 está para 35.
+2.  (b)5 acertos em 8 vezes ao bastão é o mesmo que 30 acertos em 48 vezes ao bastão.
+3.  (c)$\text{\$1,50}$ por 6 onças é equivalente a $\text{\$2,25}$ por 9 onças.
 
-#### Solution
+#### Solução
 
 |                        |                                 |
 |------------------------|---------------------------------|
 | (a)                      |                                 |
-|                        | 3 is to 7 as 15 is to 35.       |
-| Write as a proportion. | $\frac{3}{7} = \frac{15}{35}$ |
+|                        | 3 está para 7 assim como 15 está para 35.       |
+| Escreva como uma proporção. | $\frac{3}{7} = \frac{15}{35}$ |
 
 |  |  |
 |----|----|
 | (b) |  |
-|  | 5 hits in 8 at-bats is the same as 30 hits in 48 at-bats. |
-| Write each fraction to compare hits to at-bats. | $\frac{\text{hits}}{\text{at-bats}} = \frac{\text{hits}}{\text{at-bats}}$ |
-| Write as a proportion. | $\frac{5}{8} = \frac{30}{48}$ |
+|  | 5 acertos em 8 vezes ao bastão é o mesmo que 30 acertos em 48 vezes ao bastão. |
+| Escreva cada fração para comparar acertos com vezes ao bastão. | $\frac{\text{acertos}}{\text{vezes ao bastão}} = \frac{\text{acertos}}{\text{vezes ao bastão}}$ |
+| Escreva como uma proporção. | $\frac{5}{8} = \frac{30}{48}$ |
 
 |  |  |
 |----|----|
 | (c) |  |
-|  | \$1.50 for 6 ounces is equivalent to \$2.25 for 9 ounces. |
-| Write each fraction to compare dollars to ounces. | $\frac{\$}{\text{ounces}} = \frac{\$}{\text{ounces}}$ |
-| Write as a proportion. | $\frac{1.50}{6} = \frac{2.25}{9}$ |
+|  | \$1,50 por 6 onças é equivalente a \$2,25 por 9 onças. |
+| Escreva cada fração para comparar dólares com onças. | $\frac{\$}{\text{onças}} = \frac{\$}{\text{onças}}$ |
+| Escreva como uma proporção. | $\frac{1,50}{6} = \frac{2,25}{9}$ |
 
-### Try It 6.79
+### Tente 6.79
 
-Write each sentence as a proportion:
+Escreva cada frase como uma proporção:
 
-1.  (a)5 is to 9 as 20 is to 36.
-2.  (b)7 hits in 11 at-bats is the same as 28 hits in 44 at-bats.
-3.  (c)$\text{\$2.50}$ for 8 ounces is equivalent to $\text{\$3.75}$ for 12 ounces.
+1.  (a)5 está para 9 assim como 20 está para 36.
+2.  (b)7 acertos em 11 vezes ao bastão é o mesmo que 28 acertos em 44 vezes ao bastão.
+3.  (c)$\text{\$2,50}$ por 8 onças é equivalente a $\text{\$3,75}$ por 12 onças.
 
-### Try It 6.80
+### Tente 6.80
 
-Write each sentence as a proportion:
+Escreva cada frase como uma proporção:
 
-1.  (a)6 is to 7 as 36 is to 42.
-2.  (b)8 adults for 36 children is the same as 12 adults for 54 children.
-3.  (c)$\text{\$3.75}$ for 6 ounces is equivalent to $\text{\$2.50}$ for 4 ounces.
+1.  (a)6 está para 7 assim como 36 está para 42.
+2.  (b)8 adultos para 36 crianças é o mesmo que 12 adultos para 54 crianças.
+3.  (c)$\text{\$3,75}$ por 6 onças é equivalente a $\text{\$2,50}$ por 4 onças.
 
-Look at the proportions $\frac{1}{2} = \frac{4}{8}$ and $\frac{2}{3} = \frac{6}{9}.$ From our work with equivalent fractions we know these equations are true. But how do we know if an equation is a proportion with equivalent fractions if it contains fractions with larger numbers?
+Observe as proporções $\frac{1}{2} = \frac{4}{8}$ e $\frac{2}{3} = \frac{6}{9}.$ Pelo nosso trabalho com frações equivalentes, sabemos que essas equações são verdadeiras. Mas como sabemos se uma equação é uma proporção com frações equivalentes quando ela contém frações com números maiores?
 
-To determine if a proportion is true, we find the **cross products** of each proportion. To find the cross products, we multiply each denominator with the opposite numerator (diagonally across the equal sign). The results are called a cross products because of the cross formed. The cross products of a proportion are equal.
+Para determinar se uma proporção é verdadeira, encontramos os **produtos cruzados** de cada proporção. Para encontrar os produtos cruzados, multiplicamos cada denominador pelo numerador oposto (na diagonal, atravessando o sinal de igual). Os resultados são chamados de produtos cruzados por causa da cruz formada. Os produtos cruzados de uma proporção são iguais.
 
-### Cross Products of a Proportion
+### Produtos cruzados de uma proporção
 
-For any proportion of the form $\frac{a}{b} = \frac{c}{d},$ where ${b \neq 0,}{d \neq 0,}$ its cross products are equal.
+Para qualquer proporção da forma $\frac{a}{b} = \frac{c}{d},$ em que ${b \neq 0,}{d \neq 0,}$ seus produtos cruzados são iguais.
 
-Cross products can be used to test whether a proportion is true. To test whether an equation makes a proportion, we find the cross products. If they are the equal, we have a proportion.
+Os produtos cruzados podem ser usados para testar se uma proporção é verdadeira. Para testar se uma equação forma uma proporção, encontramos os produtos cruzados. Se forem iguais, temos uma proporção.
 
-### Example 6.41
+### Exemplo 6.41
 
-Determine whether each equation is a proportion:
+Determine se cada equação é uma proporção:
 
 1.  (a)$\frac{4}{9} = \frac{12}{28}$
-2.  (b)$\frac{17.5}{37.5} = \frac{7}{15}$
+2.  (b)$\frac{17,5}{37,5} = \frac{7}{15}$
 
-#### Solution
+#### Solução
 
-To determine if the equation is a proportion, we find the cross products. If they are equal, the equation is a proportion.
+Para determinar se a equação é uma proporção, encontramos os produtos cruzados. Se forem iguais, a equação é uma proporção.
 
-<table class="unnumbered unstyled" data-id="eip-id1168468703669" data-label="" data-summary="The figure shows the steps to finding the cross products of the proportion 4 is to 9 as 12 is to 28. The cross multiplication shown is 28 times 4 = 112 and 9 times 12 = 28." role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168468703669" data-label="" data-summary="A figura mostra os passos para encontrar os produtos cruzados da proporção 4 está para 9 assim como 12 está para 28. A multiplicação cruzada mostrada é 28 vezes 4 = 112 e 9 vezes 12 = 28." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -108,16 +108,16 @@ To determine if the equation is a proportion, we find the cross products. If the
 <td></td>
 </tr>
 <tr>
-<td>Find the cross products.</td>
+<td>Encontre os produtos cruzados.</td>
 <td>$28 ⋅ 4 = 112   9 ⋅ 12 = 108$<br />
 </td>
 </tr>
 </tbody>
 </table>
 
-Since the cross products are not equal, $28 \cdot 4 \neq 9 \cdot 12,$ the equation is not a proportion.
+Como os produtos cruzados não são iguais, $28 \cdot 4 \neq 9 \cdot 12,$ a equação não é uma proporção.
 
-<table class="unnumbered unstyled" data-id="eip-id1168469699712" data-label="" data-summary="The figure shows the steps to finding the cross products of the proportion 17.5 is to 37.5 as 7 is to 15. The cross multiplication shown is 15 times 17.5 = 262.5 and 37.5 times 7 = 262.5." role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168469699712" data-label="" data-summary="A figura mostra os passos para encontrar os produtos cruzados da proporção 17,5 está para 37,5 assim como 7 está para 15. A multiplicação cruzada mostrada é 15 vezes 17,5 = 262,5 e 37,5 vezes 7 = 262,5." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -132,419 +132,419 @@ Since the cross products are not equal, $28 \cdot 4 \neq 9 \cdot 12,$ the equati
 <td></td>
 </tr>
 <tr>
-<td>Find the cross products.</td>
-<td>$15 ⋅ 17.5 = 262.5   37.5 ⋅ 7 = 262.5$<br />
+<td>Encontre os produtos cruzados.</td>
+<td>$15 ⋅ 17,5 = 262,5   37,5 ⋅ 7 = 262,5$<br />
 </td>
 </tr>
 </tbody>
 </table>
 
-Since the cross products are equal, $15 \cdot 17.5 = 37.5 \cdot 7,$ the equation is a proportion.
+Como os produtos cruzados são iguais, $15 \cdot 17,5 = 37,5 \cdot 7,$ a equação é uma proporção.
 
-### Try It 6.81
+### Tente 6.81
 
-Determine whether each equation is a proportion:
+Determine se cada equação é uma proporção:
 
 1.  (a)$\frac{7}{9} = \frac{54}{72}$
-2.  (b)$\frac{24.5}{45.5} = \frac{7}{13}$
+2.  (b)$\frac{24,5}{45,5} = \frac{7}{13}$
 
-### Try It 6.82
+### Tente 6.82
 
-Determine whether each equation is a proportion:
+Determine se cada equação é uma proporção:
 
 1.  (a)$\frac{8}{9} = \frac{56}{73}$
-2.  (b)$\frac{28.5}{52.5} = \frac{8}{15}$
+2.  (b)$\frac{28,5}{52,5} = \frac{8}{15}$
 
-### Solve Proportions
+### Resolver proporções
 
-To solve a proportion containing a variable, we remember that the proportion is an equation. All of the techniques we have used so far to solve equations still apply. In the next example, we will solve a proportion by multiplying by the Least Common Denominator (LCD) using the Multiplication Property of Equality.
+Para resolver uma proporção que contém uma variável, lembramos que a proporção é uma equação. Todas as técnicas que usamos até agora para resolver equações continuam valendo. No próximo exemplo, resolveremos uma proporção multiplicando pelo Menor Denominador Comum (MDC) usando a Propriedade da Multiplicação da Igualdade.
 
-### Example 6.42
+### Exemplo 6.42
 
-Solve: $\frac{x}{63} = \frac{4}{7}.$
+Resolva: $\frac{x}{63} = \frac{4}{7}.$
 
-#### Solution
+#### Solução
 
 |  |  |  |
 |----|----|----|
 |  |  |  |
-| To isolate $x$, multiply both sides by the LCD, 63. |  |  |
-| Simplify. |  |  |
-| Divide the common factors. |  |  |
-| Check: To check our answer, we substitute into the original proportion. |  |  |
+| Para isolar $x$, multiplique ambos os lados pelo MDC, 63. |  |  |
+| Simplifique. |  |  |
+| Divida os fatores comuns. |  |  |
+| Verifique: Para verificar nossa resposta, substituímos na proporção original. |  |  |
 |  |  |  |
 |  |  |  |
-| Show common factors. |  |  |
-| Simplify. |  |  |
+| Mostre os fatores comuns. |  |  |
+| Simplifique. |  |  |
 
-### Try It 6.83
+### Tente 6.83
 
-Solve the proportion: $\frac{n}{84} = \frac{11}{12}.$
+Resolva a proporção: $\frac{n}{84} = \frac{11}{12}.$
 
-### Try It 6.84
+### Tente 6.84
 
-Solve the proportion: $\frac{y}{96} = \frac{13}{12}.$
+Resolva a proporção: $\frac{y}{96} = \frac{13}{12}.$
 
-When the variable is in a denominator, we’ll use the fact that the cross products of a proportion are equal to solve the proportions.
+Quando a variável está em um denominador, usaremos o fato de que os produtos cruzados de uma proporção são iguais para resolver as proporções.
 
-We can find the cross products of the proportion and then set them equal. Then we solve the resulting equation using our familiar techniques.
+Podemos encontrar os produtos cruzados da proporção e então igualá-los. Em seguida, resolvemos a equação resultante usando nossas técnicas conhecidas.
 
-### Example 6.43
+### Exemplo 6.43
 
-Solve: $\frac{144}{a} = \frac{9}{4}.$
+Resolva: $\frac{144}{a} = \frac{9}{4}.$
 
-#### Solution
+#### Solução
 
-Notice that the variable is in the denominator, so we will solve by finding the cross products and setting them equal.
+Observe que a variável está no denominador, então resolveremos encontrando os produtos cruzados e igualando-os.
 
 |                                             |     |     |
 |---------------------------------------------|-----|-----|
 |                                             |     |     |
-| Find the cross products and set them equal. |     |     |
-| Simplify.                                   |     |     |
-| Divide both sides by 9.                     |     |     |
-| Simplify.                                   |     |     |
-| Check your answer.                          |     |     |
+| Encontre os produtos cruzados e iguale-os. |     |     |
+| Simplifique.                                   |     |     |
+| Divida ambos os lados por 9.                     |     |     |
+| Simplifique.                                   |     |     |
+| Verifique sua resposta.                          |     |     |
 |                                             |     |     |
 |                                             |     |     |
-| Show common factors..                       |     |     |
-| Simplify.                                   |     |     |
+| Mostre os fatores comuns.                       |     |     |
+| Simplifique.                                   |     |     |
 
-Another method to solve this would be to multiply both sides by the LCD, $4a.$ Try it and verify that you get the same solution.
+Outro método para resolver isso seria multiplicar ambos os lados pelo MDC, $4a.$ Tente e verifique se você obtém a mesma solução.
 
-### Try It 6.85
+### Tente 6.85
 
-Solve the proportion: $\frac{91}{b} = \frac{7}{5}.$
+Resolva a proporção: $\frac{91}{b} = \frac{7}{5}.$
 
-### Try It 6.86
+### Tente 6.86
 
-Solve the proportion: $\frac{39}{c} = \frac{13}{8}.$
+Resolva a proporção: $\frac{39}{c} = \frac{13}{8}.$
 
-### Example 6.44
+### Exemplo 6.44
 
-Solve: $\frac{52}{91} = \frac{-4}{y}.$
+Resolva: $\frac{52}{91} = \frac{-4}{y}.$
 
-#### Solution
+#### Solução
 
 |                                             |     |     |
 |---------------------------------------------|-----|-----|
-| Find the cross products and set them equal. |     |     |
+| Encontre os produtos cruzados e iguale-os. |     |     |
 |                                             |     |     |
-| Simplify.                                   |     |     |
-| Divide both sides by 52.                    |     |     |
-| Simplify.                                   |     |     |
-| Check:                                      |     |     |
+| Simplifique.                                   |     |     |
+| Divida ambos os lados por 52.                    |     |     |
+| Simplifique.                                   |     |     |
+| Verifique:                                      |     |     |
 |                                             |     |     |
 |                                             |     |     |
-| Show common factors.                        |     |     |
-| Simplify.                                   |     |     |
+| Mostre os fatores comuns.                        |     |     |
+| Simplifique.                                   |     |     |
 
-### Try It 6.87
+### Tente 6.87
 
-Solve the proportion: $\frac{84}{98} = \frac{-6}{x}.$
+Resolva a proporção: $\frac{84}{98} = \frac{-6}{x}.$
 
-### Try It 6.88
+### Tente 6.88
 
-Solve the proportion: $\frac{-7}{y} = \frac{105}{135}.$
+Resolva a proporção: $\frac{-7}{y} = \frac{105}{135}.$
 
-### Solve Applications Using Proportions
+### Resolver aplicações usando proporções
 
-The strategy for solving applications that we have used earlier in this chapter, also works for proportions, since proportions are equations. When we set up the proportion, we must make sure the units are correct, the units in the numerators match and the units in the denominators match.
+A estratégia para resolver aplicações que usamos anteriormente neste capítulo também funciona para proporções, já que proporções são equações. Quando montamos a proporção, devemos garantir que as unidades estejam corretas, que as unidades nos numeradores coincidam e que as unidades nos denominadores coincidam.
 
-### Example 6.45
+### Exemplo 6.45
 
-When pediatricians prescribe acetaminophen to children, they prescribe 5 milliliters (ml) of acetaminophen for every 25 pounds of the child’s weight. If Zoe weighs 80 pounds, how many milliliters of acetaminophen will her doctor prescribe?
+Quando os pediatras prescrevem acetaminofeno para crianças, eles prescrevem 5 mililitros (ml) de acetaminofeno para cada 25 libras do peso da criança. Se Zoe pesa 80 libras, quantos mililitros de acetaminofeno o médico dela vai prescrever?
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| Identify what you are asked to find. | How many ml of acetaminophen the doctor will prescribe |
-| Choose a variable to represent it. | Let $a =$ ml of acetaminophen. |
-| Write a sentence that gives the information to find it. | If 5 ml is prescribed for every 25 pounds, how much will be prescribed for 80 pounds? |
-| Translate into a proportion. |  |
-| Substitute given values, be careful of the units. |  |
-| Multiply both sides by 80. |  |
-| Multiply and show common factors. |  |
-| Simplify. |  |
-| Check if the answer is reasonable. |  |
-| Yes. Since 80 is about 3 times 25, the medicine should be about 3 times 5. |  |
-| Write a complete sentence. | The pediatrician would prescribe 16 ml of acetaminophen to Zoe. |
+| Identifique o que é pedido para encontrar. | Quantos ml de acetaminofeno o médico vai prescrever |
+| Escolha uma variável para representar isso. | Seja $a =$ ml de acetaminofeno. |
+| Escreva uma frase que forneça a informação para encontrá-lo. | Se 5 ml são prescritos para cada 25 libras, quanto será prescrito para 80 libras? |
+| Traduza para uma proporção. |  |
+| Substitua os valores dados, cuidado com as unidades. |  |
+| Multiplique ambos os lados por 80. |  |
+| Multiplique e mostre os fatores comuns. |  |
+| Simplifique. |  |
+| Verifique se a resposta é razoável. |  |
+| Sim. Como 80 é cerca de 3 vezes 25, o medicamento deve ser cerca de 3 vezes 5. |  |
+| Escreva uma frase completa. | O pediatra prescreveria 16 ml de acetaminofeno para Zoe. |
 
-You could also solve this proportion by setting the cross products equal.
+Você também poderia resolver essa proporção igualando os produtos cruzados.
 
-### Try It 6.89
+### Tente 6.89
 
-Pediatricians prescribe 5 milliliters (ml) of acetaminophen for every 25 pounds of a child’s weight. How many milliliters of acetaminophen will the doctor prescribe for Emilia, who weighs 60 pounds?
+Pediatras prescrevem 5 mililitros (ml) de acetaminofeno para cada 25 libras do peso de uma criança. Quantos mililitros de acetaminofeno o médico vai prescrever para Emilia, que pesa 60 libras?
 
-### Try It 6.90
+### Tente 6.90
 
-For every 1 kilogram (kg) of a child’s weight, pediatricians prescribe 15 milligrams (mg) of a fever reducer. If Isabella weighs 12 kg, how many milligrams of the fever reducer will the pediatrician prescribe?
+Para cada 1 quilograma (kg) do peso de uma criança, os pediatras prescrevem 15 miligramas (mg) de um redutor de febre. Se Isabella pesa 12 kg, quantos miligramas do redutor de febre o pediatra vai prescrever?
 
-### Example 6.46
+### Exemplo 6.46
 
-One brand of microwave popcorn has 120 calories per serving. A whole bag of this popcorn has 3.5 servings. How many calories are in a whole bag of this microwave popcorn?
+Uma marca de pipoca de micro-ondas tem 120 calorias por porção. Um pacote inteiro dessa pipoca tem 3,5 porções. Quantas calorias há em um pacote inteiro dessa pipoca de micro-ondas?
 
-#### Solution
-
-|  |  |
-|----|----|
-| Identify what you are asked to find. | How many calories are in a whole bag of microwave popcorn? |
-| Choose a variable to represent it. | Let $c =$ number of calories. |
-| Write a sentence that gives the information to find it. | If there are 120 calories per serving, how many calories are in a whole bag with 3.5 servings? |
-| Translate into a proportion. |  |
-| Substitute given values. |  |
-| Multiply both sides by 3.5. |  |
-| Multiply. |  |
-| Check if the answer is reasonable. |  |
-| Yes. Since 3.5 is between 3 and 4, the total calories should be between 360 (3⋅120) and 480 (4⋅120). |  |
-| Write a complete sentence. | The whole bag of microwave popcorn has 420 calories. |
-
-### Try It 6.91
-
-Marissa loves the Caramel Macchiato at the coffee shop. The 16 oz. medium size has 240 calories. How many calories will she get if she drinks the large 20 oz. size?
-
-### Try It 6.92
-
-Yaneli loves Starburst candies, but wants to keep her snacks to 100 calories. If the candies have 160 calories for 8 pieces, how many pieces can she have in her snack?
-
-### Example 6.47
-
-Josiah went to Mexico for spring break and changed $\text{\$325}$ dollars into Mexican pesos. At that time, the exchange rate had $\text{\$1}$ U.S. is equal to 12.54 Mexican pesos. How many Mexican pesos did he get for his trip?
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| Identify what you are asked to find. | How many Mexican pesos did Josiah get? |
-| Choose a variable to represent it. | Let $p =$ number of pesos. |
-| Write a sentence that gives the information to find it. | If \$1 U.S. is equal to 12.54 Mexican pesos, then \$325 is how many pesos? |
-| Translate into a proportion. |  |
-| Substitute given values. |  |
-| The variable is in the denominator, so find the cross products and set them equal. |  |
-| Simplify. |  |
-| Check if the answer is reasonable. |  |
-| Yes, \$100 would be \$1,254 pesos. \$325 is a little more than 3 times this amount. |  |
-| Write a complete sentence. | Josiah has 4075.5 pesos for his spring break trip. |
+| Identifique o que é pedido para encontrar. | Quantas calorias há em um pacote inteiro de pipoca de micro-ondas? |
+| Escolha uma variável para representar isso. | Seja $c =$ número de calorias. |
+| Escreva uma frase que forneça a informação para encontrá-lo. | Se há 120 calorias por porção, quantas calorias há em um pacote inteiro com 3,5 porções? |
+| Traduza para uma proporção. |  |
+| Substitua os valores dados. |  |
+| Multiplique ambos os lados por 3,5. |  |
+| Multiplique. |  |
+| Verifique se a resposta é razoável. |  |
+| Sim. Como 3,5 está entre 3 e 4, o total de calorias deve estar entre 360 (3⋅120) e 480 (4⋅120). |  |
+| Escreva uma frase completa. | O pacote inteiro de pipoca de micro-ondas tem 420 calorias. |
 
-### Try It 6.93
+### Tente 6.91
 
-Yurianna is going to Europe and wants to change $\text{\$800}$ dollars into Euros. At the current exchange rate, $\text{\$1}$ US is equal to 0.738 Euro. How many Euros will she have for her trip?
+Marissa adora o Caramel Macchiato da cafeteria. O tamanho médio de 16 oz tem 240 calorias. Quantas calorias ela vai ingerir se beber o tamanho grande de 20 oz?
 
-### Try It 6.94
+### Tente 6.92
 
-Corey and Nicole are traveling to Japan and need to exchange $\text{\$600}$ into Japanese yen. If each dollar is 94.1 yen, how many yen will they get?
+Yaneli adora os doces Starburst, mas quer manter seus lanches em 100 calorias. Se os doces têm 160 calorias para 8 unidades, quantas unidades ela pode comer em seu lanche?
 
-### Write Percent Equations As Proportions
+### Exemplo 6.47
 
-Previously, we solved percent equations by applying the properties of equality we have used to solve equations throughout this text. Some people prefer to solve percent equations by using the proportion method. The proportion method for solving percent problems involves a percent proportion. A **percent proportion** is an equation where a percent is equal to an equivalent ratio.
+Josiah foi ao México nas férias de primavera e trocou $\text{\$325}$ dólares por pesos mexicanos. Naquela época, a taxa de câmbio era de $\text{\$1}$ dólar americano igual a 12,54 pesos mexicanos. Quantos pesos mexicanos ele obteve para sua viagem?
 
-For example, $\text{60\%} = \frac{60}{100}$ and we can simplify $\frac{60}{100} = \frac{3}{5}.$ Since the equation $\frac{60}{100} = \frac{3}{5}$ shows a percent equal to an equivalent ratio, we call it a percent proportion. Using the vocabulary we used earlier:
+#### Solução
+
+|  |  |
+|----|----|
+| Identifique o que é pedido para encontrar. | Quantos pesos mexicanos Josiah obteve? |
+| Escolha uma variável para representar isso. | Seja $p =$ número de pesos. |
+| Escreva uma frase que forneça a informação para encontrá-lo. | Se \$1 dólar americano é igual a 12,54 pesos mexicanos, então \$325 são quantos pesos? |
+| Traduza para uma proporção. |  |
+| Substitua os valores dados. |  |
+| A variável está no denominador, então encontre os produtos cruzados e iguale-os. |  |
+| Simplifique. |  |
+| Verifique se a resposta é razoável. |  |
+| Sim, \$100 seriam \$1.254 pesos. \$325 é um pouco mais que 3 vezes esse valor. |  |
+| Escreva uma frase completa. | Josiah tem 4075,5 pesos para sua viagem de férias de primavera. |
+
+### Tente 6.93
+
+Yurianna vai à Europa e quer trocar $\text{\$800}$ dólares por euros. Na taxa de câmbio atual, $\text{\$1}$ dólar americano é igual a 0,738 euro. Quantos euros ela terá para sua viagem?
+
+### Tente 6.94
+
+Corey e Nicole vão viajar para o Japão e precisam trocar $\text{\$600}$ por ienes japoneses. Se cada dólar vale 94,1 ienes, quantos ienes eles obterão?
+
+### Escrever equações de porcentagem como proporções
+
+Anteriormente, resolvemos equações de porcentagem aplicando as propriedades da igualdade que usamos para resolver equações ao longo deste texto. Algumas pessoas preferem resolver equações de porcentagem usando o método da proporção. O método da proporção para resolver problemas de porcentagem envolve uma proporção de porcentagem. Uma **proporção de porcentagem** é uma equação em que uma porcentagem é igual a uma razão equivalente.
+
+Por exemplo, $\text{60\%} = \frac{60}{100}$ e podemos simplificar $\frac{60}{100} = \frac{3}{5}.$ Como a equação $\frac{60}{100} = \frac{3}{5}$ mostra uma porcentagem igual a uma razão equivalente, chamamos isso de proporção de porcentagem. Usando o vocabulário que usamos anteriormente:
 
 $$
-\frac{\text{amount}}{\text{base}} = \frac{\text{percent}}{100}
+\frac{\text{quantidade}}{\text{base}} = \frac{\text{porcentagem}}{100}
 $$
 
 $$
 \frac{3}{5} = \frac{60}{100}
 $$
 
-### Percent Proportion
+### Proporção de porcentagem
 
-The amount is to the base as the percent is to 100.
-
-$$
-\frac{\text{amount}}{\text{base}} = \frac{\text{percent}}{100}
-$$
-
-If we restate the problem in the words of a proportion, it may be easier to set up the proportion:
+A quantidade está para a base assim como a porcentagem está para 100.
 
 $$
-\textit{The amount is to the base as the percent is to one hundred.}
+\frac{\text{quantidade}}{\text{base}} = \frac{\text{porcentagem}}{100}
 $$
 
-We could also say:
+Se reescrevermos o problema nas palavras de uma proporção, pode ser mais fácil montar a proporção:
 
 $$
-\textit{The amount out of the base is the same as the percent out of one hundred.}
+\textit{A quantidade está para a base assim como a porcentagem está para cem.}
 $$
 
-First we will practice translating into a percent proportion. Later, we’ll solve the proportion.
+Também poderíamos dizer:
 
-### Example 6.48
+$$
+\textit{A quantidade em relação à base é o mesmo que a porcentagem em relação a cem.}
+$$
 
-Translate to a proportion. What number is $\text{75\%}$ of $90?$
+Primeiro vamos praticar a tradução para uma proporção de porcentagem. Depois, resolveremos a proporção.
 
-#### Solution
+### Exemplo 6.48
 
-If you look for the word "of", it may help you identify the base.  
+Traduza para uma proporção. Que número é $\text{75\%}$ de $90?$
+
+#### Solução
+
+Se você procurar a palavra "de", isso pode ajudar a identificar a base.  
 
 |  |  |
 |----|----|
-| Identify the parts of the percent proportion. |  |
-| Restate as a proportion. |  |
-| Set up the proportion. Let $n = \text{number}$. | $\frac{n}{90} = \frac{75}{100}$ |
+| Identifique as partes da proporção de porcentagem. |  |
+| Reescreva como uma proporção. |  |
+| Monte a proporção. Seja $n = \text{número}$. | $\frac{n}{90} = \frac{75}{100}$ |
 
-### Try It 6.95
+### Tente 6.95
 
-Translate to a proportion: What number is $\text{60\%}$ of $105?$
+Traduza para uma proporção: Que número é $\text{60\%}$ de $105?$
 
-### Try It 6.96
+### Tente 6.96
 
-Translate to a proportion: What number is $\text{40\%}$ of $85?$
+Traduza para uma proporção: Que número é $\text{40\%}$ de $85?$
 
-### Example 6.49
+### Exemplo 6.49
 
-Translate to a proportion. 19 is $\text{25\%}$ of what number?
+Traduza para uma proporção. 19 é $\text{25\%}$ de que número?
 
-#### Solution
-
-|  |  |
-|----|----|
-| Identify the parts of the percent proportion. |  |
-| Restate as a proportion. |  |
-| Set up the proportion. Let $n = \text{number}$. | $\frac{19}{n} = \frac{25}{100}$ |
-
-### Try It 6.97
-
-Translate to a proportion: 36 is $\text{25\%}$ of what number?
-
-### Try It 6.98
-
-Translate to a proportion: 27 is $\text{36\%}$ of what number?
-
-### Example 6.50
-
-Translate to a proportion. What percent of 27 is $9?$
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| Identify the parts of the percent proportion. |  |
-| Restate as a proportion. |  |
-| Set up the proportion. Let $p = \text{percent}$. | $\frac{9}{27} = \frac{p}{100}$ |
+| Identifique as partes da proporção de porcentagem. |  |
+| Reescreva como uma proporção. |  |
+| Monte a proporção. Seja $n = \text{número}$. | $\frac{19}{n} = \frac{25}{100}$ |
 
-### Try It 6.99
+### Tente 6.97
 
-Translate to a proportion: What percent of 52 is $39?$
+Traduza para uma proporção: 36 é $\text{25\%}$ de que número?
 
-### Try It 6.100
+### Tente 6.98
 
-Translate to a proportion: What percent of 92 is $23?$
+Traduza para uma proporção: 27 é $\text{36\%}$ de que número?
 
-### Translate and Solve Percent Proportions
+### Exemplo 6.50
 
-Now that we have written percent equations as proportions, we are ready to solve the equations.
+Traduza para uma proporção. Que porcentagem de 27 é $9?$
 
-### Example 6.51
-
-Translate and solve using proportions: What number is $\text{45\%}$ of $80?$
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| Identify the parts of the percent proportion. |  |
-| Restate as a proportion. |  |
-| Set up the proportion. Let $n =$ number. |  |
-| Find the cross products and set them equal. |  |
-| Simplify. |  |
-| Divide both sides by 100. |  |
-| Simplify. |  |
-| Check if the answer is reasonable. |  |
-| Yes. 45 is a little less than half of 100 and 36 is a little less than half 80. |  |
-| Write a complete sentence that answers the question. | 36 is 45% of 80. |
+| Identifique as partes da proporção de porcentagem. |  |
+| Reescreva como uma proporção. |  |
+| Monte a proporção. Seja $p = \text{porcentagem}$. | $\frac{9}{27} = \frac{p}{100}$ |
 
-### Try It 6.101
+### Tente 6.99
 
-Translate and solve using proportions: What number is $\text{65\%}$ of $40?$
+Traduza para uma proporção: Que porcentagem de 52 é $39?$
 
-### Try It 6.102
+### Tente 6.100
 
-Translate and solve using proportions: What number is $\text{85\%}$ of $40?$
+Traduza para uma proporção: Que porcentagem de 92 é $23?$
 
-In the next example, the percent is more than 100, which is more than one whole. So the unknown number will be more than the base.
+### Traduzir e resolver proporções de porcentagem
 
-### Example 6.52
+Agora que escrevemos equações de porcentagem como proporções, estamos prontos para resolver as equações.
 
-Translate and solve using proportions: $\text{125\%}$ of 25 is what number?
+### Exemplo 6.51
 
-#### Solution
+Traduza e resolva usando proporções: Que número é $\text{45\%}$ de $80?$
+
+#### Solução
+
+|  |  |
+|----|----|
+| Identifique as partes da proporção de porcentagem. |  |
+| Reescreva como uma proporção. |  |
+| Monte a proporção. Seja $n =$ número. |  |
+| Encontre os produtos cruzados e iguale-os. |  |
+| Simplifique. |  |
+| Divida ambos os lados por 100. |  |
+| Simplifique. |  |
+| Verifique se a resposta é razoável. |  |
+| Sim. 45 é um pouco menos que a metade de 100 e 36 é um pouco menos que a metade de 80. |  |
+| Escreva uma frase completa que responda à pergunta. | 36 é 45% de 80. |
+
+### Tente 6.101
+
+Traduza e resolva usando proporções: Que número é $\text{65\%}$ de $40?$
+
+### Tente 6.102
+
+Traduza e resolva usando proporções: Que número é $\text{85\%}$ de $40?$
+
+No próximo exemplo, a porcentagem é maior que 100, o que é mais que um inteiro. Então o número desconhecido será maior que a base.
+
+### Exemplo 6.52
+
+Traduza e resolva usando proporções: $\text{125\%}$ de 25 é que número?
+
+#### Solução
 
 |                                                      |                      |
 |------------------------------------------------------|----------------------|
-| Identify the parts of the percent proportion.        |                      |
-| Restate as a proportion.                             |                      |
-| Set up the proportion. Let $n =$ number.           |                      |
-| Find the cross products and set them equal.          |                      |
-| Simplify.                                            |                      |
-| Divide both sides by 100.                            |                      |
-| Simplify.                                            |                      |
-| Check if the answer is reasonable.                   |                      |
-| Yes. 125 is more than 100 and 31.25 is more than 25. |                      |
-| Write a complete sentence that answers the question. | 125% of 25 is 31.25. |
+| Identifique as partes da proporção de porcentagem.        |                      |
+| Reescreva como uma proporção.                             |                      |
+| Monte a proporção. Seja $n =$ número.           |                      |
+| Encontre os produtos cruzados e iguale-os.          |                      |
+| Simplifique.                                            |                      |
+| Divida ambos os lados por 100.                            |                      |
+| Simplifique.                                            |                      |
+| Verifique se a resposta é razoável.                   |                      |
+| Sim. 125 é mais que 100 e 31,25 é mais que 25. |                      |
+| Escreva uma frase completa que responda à pergunta. | 125% de 25 é 31,25. |
 
-### Try It 6.103
+### Tente 6.103
 
-Translate and solve using proportions: $\text{125\%}$ of 64 is what number?
+Traduza e resolva usando proporções: $\text{125\%}$ de 64 é que número?
 
-### Try It 6.104
+### Tente 6.104
 
-Translate and solve using proportions: $\text{175\%}$ of 84 is what number?
+Traduza e resolva usando proporções: $\text{175\%}$ de 84 é que número?
 
-Percents with decimals and money are also used in proportions.
+Porcentagens com decimais e dinheiro também são usadas em proporções.
 
-### Example 6.53
+### Exemplo 6.53
 
-Translate and solve: $\text{6.5\%}$ of what number is $\text{\$1.56}?$
+Traduza e resolva: $\text{6,5\%}$ de que número é $\text{\$1,56}?$
 
-#### Solution
-
-|  |  |
-|----|----|
-| Identify the parts of the percent proportion. |  |
-| Restate as a proportion. |  |
-| Set up the proportion. Let$n =$ number. |  |
-| Find the cross products and set them equal. |  |
-| Simplify. |  |
-| Divide both sides by 6.5 to isolate the variable. |  |
-| Simplify. |  |
-| Check if the answer is reasonable. |  |
-| Yes. 6.5% is a small amount and \$1.56 is much less than \$24. |  |
-| Write a complete sentence that answers the question. | 6.5% of \$24 is \$1.56. |
-
-### Try It 6.105
-
-Translate and solve using proportions: $\text{8.5\%}$ of what number is $\text{\$3.23}?$
-
-### Try It 6.106
-
-Translate and solve using proportions: $\text{7.25\%}$ of what number is $\text{\$4.64}?$
-
-### Example 6.54
-
-Translate and solve using proportions: What percent of 72 is $9?$
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| Identify the parts of the percent proportion. |  |
-| Restate as a proportion. |  |
-| Set up the proportion. Let $n =$ number. |  |
-| Find the cross products and set them equal. |  |
-| Simplify. |  |
-| Divide both sides by 72. |  |
-| Simplify. |  |
-| Check if the answer is reasonable. |  |
-| Yes. 9 is $\frac{1}{8}$ of 72 and $\frac{1}{8}$ is 12.5%. |  |
-| Write a complete sentence that answers the question. | 12.5% of 72 is 9. |
+| Identifique as partes da proporção de porcentagem. |  |
+| Reescreva como uma proporção. |  |
+| Monte a proporção. Seja$n =$ número. |  |
+| Encontre os produtos cruzados e iguale-os. |  |
+| Simplifique. |  |
+| Divida ambos os lados por 6,5 para isolar a variável. |  |
+| Simplifique. |  |
+| Verifique se a resposta é razoável. |  |
+| Sim. 6,5% é uma quantidade pequena e \$1,56 é muito menos que \$24. |  |
+| Escreva uma frase completa que responda à pergunta. | 6,5% de \$24 é \$1,56. |
 
-### Try It 6.107
+### Tente 6.105
 
-Translate and solve using proportions: What percent of 72 is $27?$
+Traduza e resolva usando proporções: $\text{8,5\%}$ de que número é $\text{\$3,23}?$
 
-### Try It 6.108
+### Tente 6.106
 
-Translate and solve using proportions: What percent of 92 is $23?$
+Traduza e resolva usando proporções: $\text{7,25\%}$ de que número é $\text{\$4,64}?$
+
+### Exemplo 6.54
+
+Traduza e resolva usando proporções: Que porcentagem de 72 é $9?$
+
+#### Solução
+
+|  |  |
+|----|----|
+| Identifique as partes da proporção de porcentagem. |  |
+| Reescreva como uma proporção. |  |
+| Monte a proporção. Seja $n =$ número. |  |
+| Encontre os produtos cruzados e iguale-os. |  |
+| Simplifique. |  |
+| Divida ambos os lados por 72. |  |
+| Simplifique. |  |
+| Verifique se a resposta é razoável. |  |
+| Sim. 9 é $\frac{1}{8}$ de 72 e $\frac{1}{8}$ é 12,5%. |  |
+| Escreva uma frase completa que responda à pergunta. | 12,5% de 72 é 9. |
+
+### Tente 6.107
+
+Traduza e resolva usando proporções: Que porcentagem de 72 é $27?$
+
+### Tente 6.108
+
+Traduza e resolva usando proporções: Que porcentagem de 92 é $23?$

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expand a power",
-    "section": "Expanded Form of a Power",
+    "label": "Expandir uma potência",
+    "section": "Forma expandida de uma potência",
     "subgoals": [
-      "Name the base and the exponent",
-      "Write the repeated product",
-      "Multiply to the value"
+      "Nomear a base e o expoente",
+      "Escrever o produto repetido",
+      "Multiplicar até obter o valor"
     ]
   },
   {
-    "label": "Compress a product",
-    "section": "From Product to Power",
+    "label": "Comprimir um produto",
+    "section": "Do produto à potência",
     "subgoals": [
-      "Count the repeated factors",
-      "Check the base is the same",
-      "Write the power and evaluate it"
+      "Contar os fatores repetidos",
+      "Verificar se a base é a mesma",
+      "Escrever a potência e calculá-la"
     ]
   },
   {
-    "label": "Evaluate a small power",
-    "section": "Evaluating Small Powers",
+    "label": "Calcular uma potência pequena",
+    "section": "Calculando potências pequenas",
     "subgoals": [
-      "Expand the factors",
-      "Multiply in pairs or stages",
-      "Estimate the size first"
+      "Expandir os fatores",
+      "Multiplicar em pares ou por etapas",
+      "Estimar primeiro a ordem de grandeza"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Divide the decimals",
-    "section": "Divide Decimals",
+    "label": "Divida os decimais",
+    "section": "Dividir decimais",
     "subgoals": [
-      "Move the decimal point in the divisor",
-      "Divide as with whole numbers",
-      "Place the decimal point in the quotient"
+      "Mova a vírgula decimal no divisor",
+      "Divida como com números inteiros",
+      "Coloque a vírgula decimal no quociente"
     ]
   },
   {
-    "label": "Split the total",
-    "section": "Use Decimals in Money Applications",
+    "label": "Divida o total",
+    "section": "Usar decimais em aplicações com dinheiro",
     "subgoals": [
-      "Read the total cost",
-      "Read how many items it covers",
-      "Divide the total by the count"
+      "Leia o custo total",
+      "Leia quantos itens ele cobre",
+      "Divida o total pela quantidade"
     ]
   },
   {
-    "label": "Answer in dollars",
-    "section": "Strategy for Applications",
+    "label": "Responda em reais",
+    "section": "Estratégia para aplicações",
     "subgoals": [
-      "Divide in cents",
-      "Give the answer to two decimal places",
-      "Label the answer in dollars"
+      "Divida em centavos",
+      "Dê a resposta com duas casas decimais",
+      "Indique a resposta em reais"
     ]
   }
 ]

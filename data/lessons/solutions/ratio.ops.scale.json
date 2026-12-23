@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.scale",
-  "setup": "The scale is 1:[[factor]] and the model is [[length]] cm.",
+  "setup": "A escala é 1:[[factor]] e o modelo tem [[length]] cm.",
   "steps": [
     {
       "fact": "factor",
-      "say": "A scale of 1:[[factor]] means the real thing is [[factor]] times as large as the model."
+      "say": "Uma escala de 1:[[factor]] significa que o objeto real é [[factor]] vezes maior que o modelo."
     },
     {
       "fact": "actual",
-      "say": "So [[length]] × [[factor]] = [[actual]]."
+      "say": "Então [[length]] × [[factor]] = [[actual]]."
     }
   ],
-  "answer": "The actual length is [[actual]] cm."
+  "answer": "O comprimento real é [[actual]] cm."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Add and subtract decimals",
-    "section": "Add and Subtract Decimals",
+    "label": "Somar e subtrair decimais",
+    "section": "Adicionar e subtrair decimais",
     "subgoals": [
-      "Align the decimal points",
-      "Fill missing places with zeros",
-      "Subtract the columns"
+      "Alinhar as vírgulas decimais",
+      "Preencher as casas que faltam com zeros",
+      "Subtrair as colunas"
     ]
   },
   {
-    "label": "Add or subtract decimals",
-    "section": "Add or subtract decimals.",
+    "label": "Somar ou subtrair decimais",
+    "section": "Adicionar ou subtrair decimais.",
     "subgoals": [
-      "Write the numbers vertically",
-      "Borrow across columns",
-      "Keep the decimal point aligned"
+      "Escrever os números na vertical",
+      "Fazer empréstimo entre as colunas",
+      "Manter a vírgula decimal alinhada"
     ]
   },
   {
-    "label": "Multiply decimals",
-    "section": "Multiply Decimals",
+    "label": "Multiplicar decimais",
+    "section": "Multiplicar decimais",
     "subgoals": [
-      "Multiply as whole numbers",
-      "Count the decimal places",
-      "Place the decimal point"
+      "Multiplicar como números inteiros",
+      "Contar as casas decimais",
+      "Posicionar a vírgula decimal"
     ]
   }
 ]

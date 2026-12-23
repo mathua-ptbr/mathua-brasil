@@ -1,19 +1,19 @@
-# Decimals on a number line
+# Decimais na reta numérica
 
-## Reading Tenths on a Number Line
+## Leitura de décimos na reta numérica
 
-A decimal on the number line marks a position, not a size. Between 0 and 1 the segment is cut into ten equal parts. Each part is one tenth, written 0.1. The number 0.4 sits four parts to the right of 0, so it is a little less than halfway to 1.
+Um decimal na reta numérica marca uma posição, não um tamanho. Entre 0 e 1, o segmento é dividido em dez partes iguais. Cada parte é um décimo, escrito 0,1. O número 0,4 fica quatro partes à direita de 0, então é um pouco menos que a metade do caminho até 1.
 
-Hundredths need a finer division. The number 0.45 lies halfway between 0.4 and 0.5, because it is four tenths and five hundredths. Reading a label means counting small steps from the nearest whole number, then naming the position those steps reach.
+Os centésimos exigem uma divisão mais fina. O número 0,45 fica na metade do caminho entre 0,4 e 0,5, porque é quatro décimos e cinco centésimos. Ler um rótulo significa contar pequenos passos a partir do número inteiro mais próximo e, em seguida, nomear a posição que esses passos alcançam.
 
-## Locating a Decimal Between Two Integers
+## Localização de um decimal entre dois números inteiros
 
-Every decimal lies between two consecutive integers. To place 3.7, start at 3 and move seven tenths to the right. The point passes 3.1 and 3.2 and keeps going until it stops short of 4.
+Todo decimal fica entre dois números inteiros consecutivos. Para posicionar 3,7, comece em 3 e mova sete décimos para a direita. O ponto passa por 3,1 e 3,2 e continua até parar antes de 4.
 
-The integer part names the interval. The digits after the point name the position inside it. A value of 3.0 is the integer 3 itself, so it lands exactly on a tick mark rather than between two of them.
+A parte inteira nomeia o intervalo. Os algarismos após a vírgula nomeiam a posição dentro dele. Um valor de 3,0 é o próprio número inteiro 3, então ele cai exatamente sobre uma marca da reta, e não entre duas delas.
 
-## Distance Between Decimal Points
+## Distância entre pontos decimais
 
-Distance on the line is the difference of two positions. From 1.9 to 4.6 the distance is 2.7, found by subtracting 1.9 from 4.6. Counting steps agrees: 0.1 reaches 2.0, then 2.6 more reaches 4.6.
+A distância na reta é a diferença entre duas posições. De 1,9 a 4,6, a distância é 2,7, obtida subtraindo 1,9 de 4,6. Contar os passos confirma: 0,1 chega a 2,0, depois mais 2,6 chega a 4,6.
 
-Direction matters when you travel left, but a distance itself is never negative. Subtract the smaller position from the larger one and attach the unit named on the axis.
+A direção importa quando você se desloca para a esquerda, mas uma distância em si nunca é negativa. Subtraia a posição menor da maior e acrescente a unidade indicada no eixo.

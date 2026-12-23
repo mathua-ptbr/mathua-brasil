@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coefficients",
-    "section": "Coefficients",
+    "label": "Coeficientes",
+    "section": "Coeficientes",
     "subgoals": [
-      "Identify the given information for coefficients.",
-      "Apply the relationship in coefficients.",
-      "Check the result against the original coefficient and constant problem."
+      "Identificar as informações dadas para coeficientes.",
+      "Aplicar a relação em coeficientes.",
+      "Conferir o resultado com o problema original de coeficiente e termo constante."
     ]
   },
   {
-    "label": "Constant terms",
-    "section": "Constant terms",
+    "label": "Termos constantes",
+    "section": "Termos constantes",
     "subgoals": [
-      "Identify the given information for constant terms.",
-      "Apply the relationship in constant terms.",
-      "Check the result against the original coefficient and constant problem."
+      "Identificar as informações dadas para termos constantes.",
+      "Aplicar a relação em termos constantes.",
+      "Conferir o resultado com o problema original de coeficiente e termo constante."
     ]
   },
   {
-    "label": "Counting terms",
-    "section": "Counting terms",
+    "label": "Contagem de termos",
+    "section": "Contando termos",
     "subgoals": [
-      "Identify the given information for counting terms.",
-      "Apply the relationship in counting terms.",
-      "Check the result against the original coefficient and constant problem."
+      "Identificar as informações dadas para contagem de termos.",
+      "Aplicar a relação em contagem de termos.",
+      "Conferir o resultado com o problema original de coeficiente e termo constante."
     ]
   }
 ]

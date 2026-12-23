@@ -1,29 +1,29 @@
 [
   {
-    "label": "Locate decimals on the number line",
-    "section": "Locate Decimals on the Number Line",
+    "label": "Localizar decimais na reta numérica",
+    "section": "Localizar decimais na reta numérica",
     "subgoals": [
-      "Place the decimal between two marks",
-      "Identify the nearest place",
-      "Decide up or down"
+      "Posicionar o decimal entre duas marcas",
+      "Identificar a casa mais próxima",
+      "Decidir para cima ou para baixo"
     ]
   },
   {
-    "label": "Order decimals",
-    "section": "Order Decimals",
+    "label": "Ordenar decimais",
+    "section": "Ordenar decimais",
     "subgoals": [
-      "Compare the digits in order",
-      "Find the rounding place",
-      "Look at the digit to the right"
+      "Comparar os algarismos em ordem",
+      "Encontrar a casa de arredondamento",
+      "Observar o algarismo à direita"
     ]
   },
   {
-    "label": "Round decimals",
-    "section": "Round Decimals",
+    "label": "Arredondar decimais",
+    "section": "Arredondar decimais",
     "subgoals": [
-      "Apply the rounding rule",
-      "Drop the trailing digits",
-      "Write the rounded value"
+      "Aplicar a regra de arredondamento",
+      "Descartar os algarismos finais",
+      "Escrever o valor arredondado"
     ]
   }
 ]

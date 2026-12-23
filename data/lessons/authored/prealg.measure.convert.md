@@ -1,27 +1,27 @@
-# Customary unit conversion
+# Conversão de unidades usuais
 
-A measurement can be written in different units without changing its size. Converting between units multiplies by a conversion factor, which is a ratio equal to 1.
+Uma medida pode ser escrita em unidades diferentes sem alterar seu tamanho. Converter entre unidades significa multiplicar por um fator de conversão, que é uma razão igual a 1.
 
-## Use a conversion factor
+## Use um fator de conversão
 
-The factor relates two units, such as 12 inches to 1 foot. Write it as a fraction:
-
-\[
-\frac{12 \text{ inches}}{1 \text{ foot}} = 1.
-\]
-
-Multiplying by 1 does not change the amount, only the unit. Choose the form that cancels the unit you have and leaves the unit you want.
-
-## Multiply or divide
-
-To convert a larger unit to a smaller unit, multiply. For 2.5 feet,
+O fator relaciona duas unidades, como 12 polegadas para 1 pé. Escreva-o como uma fração:
 
 \[
-2.5 \times 12 = 30,
+\frac{12 \text{ polegadas}}{1 \text{ pé}} = 1.
 \]
 
-so 2.5 feet is 30 inches. To convert a smaller unit to a larger unit, divide by the same factor. The factor tells you which operation, and the unit tells you which direction.
+Multiplicar por 1 não altera a quantidade, apenas a unidade. Escolha a forma que cancela a unidade que você tem e deixa a unidade que você quer.
 
-## Check the size
+## Multiplique ou divida
 
-A length in inches should be a larger number than the same length in feet, because an inch is smaller than a foot. For 2.5 feet and 30 inches, the number grew as the unit shrank. If the answer moves the wrong way, the conversion factor was used upside down.
+Para converter uma unidade maior em uma unidade menor, multiplique. Para 2,5 pés,
+
+\[
+2,5 \times 12 = 30,
+\]
+
+então 2,5 pés são 30 polegadas. Para converter uma unidade menor em uma unidade maior, divida pelo mesmo fator. O fator indica qual operação usar, e a unidade indica qual direção seguir.
+
+## Verifique o tamanho
+
+Um comprimento em polegadas deve ser um número maior do que o mesmo comprimento em pés, porque uma polegada é menor que um pé. Para 2,5 pés e 30 polegadas, o número aumentou à medida que a unidade diminuiu. Se a resposta se mover na direção errada, o fator de conversão foi usado invertido.

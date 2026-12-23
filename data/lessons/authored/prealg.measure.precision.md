@@ -1,19 +1,19 @@
-# Precision and significant digits
+# Precisão e algarismos significativos
 
-## Significant digits
+## Algarismos significativos
 
-Significant digits are the digits that carry measured information. Start at the first nonzero digit and count through the last stated digit. Zeros between nonzero digits are significant, and trailing zeros after a decimal point are significant.
+Algarismos significativos são os algarismos que carregam informação medida. Comece no primeiro algarismo diferente de zero e conte até o último algarismo declarado. Zeros entre algarismos diferentes de zero são significativos, e zeros à direita após uma vírgula decimal são significativos.
 
-Leading zeros before the first nonzero digit are placeholders, not significant digits. The measurement 0.00450 has three significant digits: 4, 5 and the final 0.
+Zeros à esquerda antes do primeiro algarismo diferente de zero são marcadores de posição, não algarismos significativos. A medida 0,00450 tem três algarismos significativos: 4, 5 e o 0 final.
 
-## Rounding to a precision
+## Arredondamento para uma precisão
 
-Rounding to a stated precision keeps a fixed number of digits or a fixed decimal place. Look at the next digit to decide whether to round up. The rounded value should not claim more precision than the original measurement.
+Arredondar para uma precisão declarada mantém um número fixo de algarismos ou uma casa decimal fixa. Observe o próximo algarismo para decidir se arredonda para cima. O valor arredondado não deve alegar mais precisão do que a medida original.
 
-Write trailing zeros when they are significant. A measurement of 2.0 has two significant digits, while 2 has one. The zero is part of the precision claim.
+Escreva os zeros à direita quando eles forem significativos. Uma medida de 2,0 tem dois algarismos significativos, enquanto 2 tem um. O zero faz parte da alegação de precisão.
 
-## Comparing measurements
+## Comparando medidas
 
-Measurements can be compared by subtracting them after they are expressed in the same unit. The result should be reported with a precision that matches the least precise input.
+Medidas podem ser comparadas subtraindo-as depois de serem expressas na mesma unidade. O resultado deve ser reportado com uma precisão que corresponda à entrada menos precisa.
 
-Do not add digits that the measurement does not support. A difference cannot be more precise than the measurements used to compute it.
+Não acrescente algarismos que a medida não sustenta. Uma diferença não pode ser mais precisa do que as medidas usadas para calculá-la.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Place values",
-    "section": "Place values",
+    "label": "Valores posicionais",
+    "section": "Valores posicionais",
     "subgoals": [
-      "Identify the given information for place values.",
-      "Apply the relationship in place values.",
-      "Check the result against the original expanded decimal problem."
+      "Identificar as informações dadas para valores posicionais.",
+      "Aplicar a relação em valores posicionais.",
+      "Conferir o resultado com o problema original de decimal expandido."
     ]
   },
   {
-    "label": "Expanded sums",
-    "section": "Expanded sums",
+    "label": "Somas expandidas",
+    "section": "Somas expandidas",
     "subgoals": [
-      "Identify the given information for expanded sums.",
-      "Apply the relationship in expanded sums.",
-      "Check the result against the original expanded decimal problem."
+      "Identificar as informações dadas para somas expandidas.",
+      "Aplicar a relação em somas expandidas.",
+      "Conferir o resultado com o problema original de decimal expandido."
     ]
   },
   {
-    "label": "Returning to standard form",
-    "section": "Returning to standard form",
+    "label": "Retornando à forma padrão",
+    "section": "Retornando à forma padrão",
     "subgoals": [
-      "Identify the given information for returning to standard form.",
-      "Apply the relationship in returning to standard form.",
-      "Check the result against the original expanded decimal problem."
+      "Identificar as informações dadas para retornar à forma padrão.",
+      "Aplicar a relação ao retornar à forma padrão.",
+      "Conferir o resultado com o problema original de decimal expandido."
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Scaling the divisor",
-    "section": "Scaling the divisor",
+    "label": "Ajustar o divisor por escala",
+    "section": "Ajustando o divisor",
     "subgoals": [
-      "Identify the given information for scaling the divisor.",
-      "Apply the relationship in scaling the divisor.",
-      "Check the result against the original decimal division problem."
+      "Identificar as informações dadas para ajustar o divisor por escala.",
+      "Aplicar a relação ao ajustar o divisor por escala.",
+      "Conferir o resultado com o problema original de divisão com decimais."
     ]
   },
   {
-    "label": "Performing the division",
-    "section": "Performing the division",
+    "label": "Realizar a divisão",
+    "section": "Realizando a divisão",
     "subgoals": [
-      "Identify the given information for performing the division.",
-      "Apply the relationship in performing the division.",
-      "Check the result against the original decimal division problem."
+      "Identificar as informações dadas para realizar a divisão.",
+      "Aplicar a relação ao realizar a divisão.",
+      "Conferir o resultado com o problema original de divisão com decimais."
     ]
   },
   {
-    "label": "Checking the quotient",
-    "section": "Checking the quotient",
+    "label": "Conferir o quociente",
+    "section": "Conferindo o quociente",
     "subgoals": [
-      "Identify the given information for checking the quotient.",
-      "Apply the relationship in checking the quotient.",
-      "Check the result against the original decimal division problem."
+      "Identificar as informações dadas para conferir o quociente.",
+      "Aplicar a relação ao conferir o quociente.",
+      "Conferir o resultado com o problema original de divisão com decimais."
     ]
   }
 ]

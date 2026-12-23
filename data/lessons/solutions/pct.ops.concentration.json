@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.concentration",
-  "setup": "A mixture contains solute [[solute]] in a solution of [[solution]], and its stated concentration is [[percent]] percent.",
+  "setup": "Uma mistura contém soluto [[solute]] em uma solução de [[solution]], e sua concentração indicada é [[percent]] por cento.",
   "steps": [
     {
       "fact": "solute",
-      "say": "Compare the solute with the whole solution, not with the solvent alone."
+      "say": "Compare o soluto com a solução inteira, não apenas com o solvente."
     },
     {
       "fact": "percent",
-      "say": "The concentration says how many parts of solute sit in every hundred parts of solution."
+      "say": "A concentração indica quantas partes de soluto existem em cada cem partes de solução."
     }
   ],
-  "answer": "The quantity the question asks for is [[answer]]."
+  "answer": "A quantidade que a questão pede é [[answer]]."
 }

@@ -1,11 +1,11 @@
 {
   "concept": "pct.basics.concept",
-  "setup": "You are writing [[p]] percent as a fraction.",
+  "setup": "Você está escrevendo [[p]] por cento como uma fração.",
   "steps": [
     {
       "fact": "p",
-      "say": "\"Percent\" means \"per hundred\", so [[p]] percent is [[p]] in every hundred — which is the fraction [[p]]/100."
+      "say": "\"Por cento\" significa \"por cem\", então [[p]] por cento é [[p]] em cada cem — o que corresponde à fração [[p]]/100."
     }
   ],
-  "answer": "It is [[p]]/100."
+  "answer": "É [[p]]/100."
 }

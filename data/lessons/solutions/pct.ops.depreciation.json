@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.depreciation",
-  "setup": "An item worth [[value]] loses [[rate]] percent.",
+  "setup": "Um item que vale [[value]] perde [[rate]] por cento.",
   "steps": [
     {
       "fact": "value",
-      "say": "Apply the rate to the starting value [[value]] to get the loss."
+      "say": "Aplique a taxa ao valor inicial [[value]] para obter a perda."
     },
     {
       "fact": "rate",
-      "say": "Subtract the loss from the value, and repeat the same step for each further year."
+      "say": "Subtraia a perda do valor e repita o mesmo passo para cada ano seguinte."
     }
   ],
-  "answer": "The amount the question asks for is [[answer]]."
+  "answer": "O valor que a questão pede é [[answer]]."
 }

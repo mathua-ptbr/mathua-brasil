@@ -1,15 +1,15 @@
 {
   "concept": "pct.convert.from_dec",
-  "setup": "You are converting the decimal [[dec]] to a percent.",
+  "setup": "Você está convertendo o decimal [[dec]] para porcentagem.",
   "steps": [
     {
       "fact": "dec",
-      "say": "A percent is a number out of a hundred, so the conversion runs the other way — multiply by 100 rather than divide."
+      "say": "Uma porcentagem é um número em cada cem, então a conversão funciona no sentido inverso — multiplique por 100 em vez de dividir."
     },
     {
       "fact": "pct",
       "say": "[[dec]] × 100 = [[pct]]."
     }
   ],
-  "answer": "So [[dec]] is [[pct]]%."
+  "answer": "Portanto, [[dec]] é [[pct]]%."
 }

@@ -1,19 +1,19 @@
-# Mixing paint in a given ratio
+# Misturando tinta em uma razão dada
 
-## Parts of a Mixture
+## Partes de uma mistura
 
-A paint ratio such as 3 parts blue to 2 parts yellow describes shares of the total, not fixed volumes. The total is 5 parts, so blue is three fifths of the mixture and yellow is two fifths.
+Uma razão de tinta como 3 partes de azul para 2 partes de amarelo descreve frações do total, não volumes fixos. O total é 5 partes, então o azul é três quintos da mistura e o amarelo é dois quintos.
 
-With 20 litres of mixed paint, one part is \\(20 \\div 5 = 4\\) litres. Blue is \\(3 \\times 4 = 12\\) litres and yellow is \\(2 \\times 4 = 8\\) litres. The two amounts add back to the total, which is the first check to make.
+Com 20 litros de tinta misturada, uma parte é \\(20 \\div 5 = 4\\) litros. O azul é \\(3 \\times 4 = 12\\) litros e o amarelo é \\(2 \\times 4 = 8\\) litros. As duas quantidades somam de volta o total, que é a primeira verificação a fazer.
 
-## One Part at a Time
+## Uma parte de cada vez
 
-Thinking in parts keeps the arithmetic simple. Find the size of one part once, then multiply by the number of parts of each colour. A part of 4 litres gives 12 litres of blue for three parts and 8 litres of yellow for two.
+Pensar em partes mantém a aritmética simples. Encontre o tamanho de uma parte uma vez e depois multiplique pelo número de partes de cada cor. Uma parte de 4 litros dá 12 litros de azul para três partes e 8 litros de amarelo para duas.
 
-The part size is a rate: litres per part. Naming it that way explains why the same multiplication works for every colour and why the units cancel cleanly when the parts are added.
+O tamanho da parte é uma taxa: litros por parte. Nomeá-la assim explica por que a mesma multiplicação funciona para todas as cores e por que as unidades se cancelam de forma limpa quando as partes são somadas.
 
-## Total From a Part
+## Total a partir de uma parte
 
-A part can also be recovered from one ingredient. If a batch uses 15 litres of blue and blue is 3 parts, then one part is \\(15 \\div 3 = 5\\) litres. The whole mixture is 5 parts, so the total is \\(5 \\times 5 = 25\\) litres.
+Uma parte também pode ser recuperada a partir de um ingrediente. Se um lote usa 15 litros de azul e o azul é 3 partes, então uma parte é \\(15 \\div 3 = 5\\) litros. A mistura inteira é 5 partes, então o total é \\(5 \\times 5 = 25\\) litros.
 
-Then yellow is 10 litres, since it holds two parts. Adding the ingredients recovers 25 litres, which confirms that the part size and the total agree.
+Então o amarelo é 10 litros, já que ocupa duas partes. Somar os ingredientes recupera 25 litros, o que confirma que o tamanho da parte e o total estão de acordo.

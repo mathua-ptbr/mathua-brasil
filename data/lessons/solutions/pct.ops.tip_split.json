@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.tip_split",
-  "setup": "A bill of [[bill]] carries a tip of [[tip_percent]] percent and is shared by [[people]] people.",
+  "setup": "Uma conta de [[bill]] tem uma gorjeta de [[tip_percent]] por cento e é dividida entre [[people]] pessoas.",
   "steps": [
     {
       "fact": "bill",
-      "say": "Find the tip by applying [[tip_percent]] to [[bill]]."
+      "say": "Encontre a gorjeta aplicando [[tip_percent]] a [[bill]]."
     },
     {
       "fact": "people",
-      "say": "Divide by [[people]] when the question asks for one person's share."
+      "say": "Divida por [[people]] quando a pergunta pedir a parte de uma pessoa."
     }
   ],
-  "answer": "The amount asked for is [[answer]]."
+  "answer": "O valor pedido é [[answer]]."
 }

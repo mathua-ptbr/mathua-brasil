@@ -1,218 +1,218 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Variables and Evaluating Expressions
+# Variáveis e Cálculo do Valor de Expressões
 
-Variables and expressions are the basic building blocks for writing algebra. In this section, we explore how to use them.
+Variáveis e expressões são os blocos de construção básicos para escrever álgebra. Nesta seção, exploramos como usá-las.
 
-## Introduction to Variables
+## Introdução às Variáveis
 
-When we want to represent an unknown quantity or a quantity whose value can change, we use a *variable*. For example, if you'd like to write about automobile gas mileage, you  could use the symbol "$g$" as a variable to represent a car's gas mileage. The gas mileage $g$ might be $25\,\text{milepergallon}$ (miles per gallon) for one car, $30\,\text{milepergallon}$ for some other car, or other values for other cars. It might be one thing for your car when it was new, and something else ten years later.
+Quando queremos representar uma quantidade desconhecida ou uma quantidade cujo valor pode mudar, usamos uma *variável*. Por exemplo, se você quiser escrever sobre o consumo de combustível de automóveis, você poderia usar o símbolo "$g$" como uma variável para representar o consumo de combustível de um carro. O consumo de combustível $g$ pode ser $25\,\text{milhasporgalão}$ (milhas por galão) para um carro, $30\,\text{milhasporgalão}$ para outro carro, ou outros valores para outros carros. Pode ser uma coisa para o seu carro quando era novo, e outra coisa dez anos depois.
 
-Since we are using a variable, we can discuss gas mileage for Honda Civics, Ford Explorers, and all other makes and models at the same time, even though these makes and models each have their own gas mileage.
+Como estamos usando uma variável, podemos discutir o consumo de combustível de Honda Civics, Ford Explorers e todos os outros modelos ao mesmo tempo, mesmo que esses modelos tenham cada um o seu próprio consumo de combustível.
 
-When variables stand for physical quantities, it's good to use letters that clearly represent those quantities. For example, it is wise to use $g$ for **g**as mileage. This helps people who read your mathematical writing understand it better. It is common to use $x$, $y$, and $z$ for variables when there is no context to suggest something more meaningful like $g$. You may see the variable $x$ a lot.
+Quando as variáveis representam grandezas físicas, é bom usar letras que representem claramente essas grandezas. Por exemplo, é sensato usar $g$ para o consumo de **g**asolina. Isso ajuda as pessoas que leem sua escrita matemática a entendê-la melhor. É comum usar $x$, $y$ e $z$ para variáveis quando não há contexto que sugira algo mais significativo como $g$. Você pode ver a variável $x$ com bastante frequência.
 
-It is important to be clear about what unit of measure goes with a variable. With gas mileage $g$, if we all agree to use $\text{milepergallon}$ for its units, then $g$ might be a placeholder for 25, 30, etc. On the other hand if we decide to use $\text{kilometerpergallon}$ (kilometers per gallon) for units, those quantities would be 40, 48, etc. So it's important to tell readers that $g$ represents gas mileage in *miles per gallon* or *kilometers per gallon* or whatever the case may be.
+É importante deixar claro qual unidade de medida acompanha uma variável. Com o consumo de combustível $g$, se todos concordarmos em usar $\text{milhasporgalão}$ como suas unidades, então $g$ pode ser um espaço reservado para 25, 30, etc. Por outro lado, se decidirmos usar $\text{quilômetrosporlitro}$ (quilômetros por litro) como unidades, essas quantidades seriam 10,6, 12,7, etc. Portanto, é importante informar aos leitores que $g$ representa o consumo de combustível em *milhas por galão* ou *quilômetros por litro* ou o que for o caso.
 
-Sometimes the units we should use for a variable are suggested indirectly. For example if we're told that a car has used so many *gallons* of gas after traveling so many *miles*, then we should measure gas mileage in $\text{milepergallon}$, not $\text{kilometerpergallon}$.
+Às vezes, as unidades que devemos usar para uma variável são sugeridas indiretamente. Por exemplo, se nos dizem que um carro usou tantos *litros* de combustível depois de percorrer tantos *quilômetros*, então devemos medir o consumo de combustível em $\text{quilômetrosporlitro}$, não em $\text{milhasporgalão}$.
 
-**Exercise**
+**Exercício**
 
-Naming Variables
+Nomeando Variáveis
 
-Remi is studying college student demographics, including their ages. Let  be the age of a student, measured in .
+Remi está estudando o perfil demográfico de estudantes universitários, incluindo suas idades. Seja  a idade de um estudante, medida em .
 
-Solution
+Solução
 
-The unknown quantity is age, which we generally measure in years. So we could say "Let $a$ be the age of a student, measured in years."
+A quantidade desconhecida é a idade, que geralmente medimos em anos. Então poderíamos dizer "Seja $a$ a idade de um estudante, medida em anos."
 
-Luka needs to drive from Portland, OR to Boise, ID. Let  be the amount of time passed since Luka left Portland, measured in .
+Luka precisa dirigir de Portland, OR até Boise, ID. Seja  a quantidade de tempo decorrido desde que Luka saiu de Portland, medida em .
 
-Solution
+Solução
 
-The amount of time passed is the unknown quantity. Since this is a drive from Portland to Boise, it makes sense to measure this in hours, not minutes or weeks. So we could say "Let $t$ be the amount of time passed since Luka left Portland, measured in hours."
+A quantidade de tempo decorrido é a quantidade desconhecida. Como esta é uma viagem de carro de Portland a Boise, faz sentido medi-la em horas, não em minutos ou semanas. Então poderíamos dizer "Seja $t$ a quantidade de tempo decorrido desde que Luka saiu de Portland, medida em horas."
 
-There is a number that you will triple, then add five to, and then take the square root. Let  be this number.
+Há um número que você vai triplicar, depois adicionar cinco, e então tirar a raiz quadrada. Seja  esse número.
 
-Solution
+Solução
 
-The number we are discussing doesn't have any physical context, so we choose to use the generic variable $x$ to represent it.
+O número que estamos discutindo não tem nenhum contexto físico, então escolhemos usar a variável genérica $x$ para representá-lo.
 
-## Algebraic Expressions
+## Expressões Algébricas
 
-Any combination of variables and numbers using arithmetic operations (like addition,  multiplication, etc.) is an *algebraic expression*. The following are examples of  algebraic expressions:
+Qualquer combinação de variáveis e números usando operações aritméticas (como adição, multiplicação, etc.) é uma *expressão algébrica*. Os seguintes são exemplos de expressões algébricas:
 
 $$
  x+1\qquad 2\ell+2w\qquad\frac{\sqrt{x}}{y+1}\qquad nRT 
 $$
 
-Note that this definition of "algebraic expression" does *not* include anything with an equal sign ($=$) in it. The idea of an *equation* (which has an equals sign) is discussed in  the section .
+Observe que esta definição de "expressão algébrica" *não* inclui nada com um sinal de igual ($=$). A ideia de uma *equação* (que tem um sinal de igual) é discutida na seção .
 
-**Example**
+**Exemplo**
 
-The expression:
+A expressão:
 
 $$
  \frac{5}{9}(F - 32) 
 $$
 
-converts a temperature in degrees Fahrenheit to degrees Celsius. To do this, we need a Fahrenheit temperature, $F$. Then we can *evaluate* the expression. This  means replacing its variable(s) with specific numbers and finding the result as a single,  simplified number.
+converte uma temperatura em graus Fahrenheit para graus Celsius. Para fazer isso, precisamos de uma temperatura em Fahrenheit, $F$. Então podemos *calcular o valor* da expressão. Isso significa substituir sua(s) variável(is) por números específicos e encontrar o resultado como um único número simplificado.
 
-Let's convert the temperature $89^{\circ}F$ to the Celsius scale by evaluating the expression. To do this, we *substitute* the number 89 in place of the  variable $F$.
+Vamos converter a temperatura $89^{\circ}F$ para a escala Celsius calculando o valor da expressão. Para fazer isso, *substituímos* o número 89 no lugar da variável $F$.
 
 $$
-\begin{aligned}\frac{5}{9}(\substitute{89} - 32)&=\frac{5}{9}(57) &&\text{Review order of operations in }\text{.} \\ &=\frac{285}{9} &&\text{Review fraction multiplication in }\text{.} \\ &\approx 31.67\end{aligned}
+\begin{aligned}\frac{5}{9}(\substitute{89} - 32)&=\frac{5}{9}(57) &&\text{Revise a ordem das operações em }\text{.} \\ &=\frac{285}{9} &&\text{Revise a multiplicação de frações em }\text{.} \\ &\approx 31,67\end{aligned}
 $$
 
-This shows us that $89^{\circ}F$ is approximately the same as $31.67^{\circ}C$.
+Isso nos mostra que $89^{\circ}F$ é aproximadamente o mesmo que $31,67^{\circ}C$.
 
-**Warning**
+**Atenção**
 
-Vocabulary
+Vocabulário
 
-The steps in  the example  are not "solving", as far as algebra vocabulary is concerned. "Solving" is a word you might want to use because in everyday English you are "finding an answer". However in algebra, there is a special meaning for the term "solving" that is discussed in  the section . Here, when we substitute in values for variables and then compute the result, we are "evaluating an expression", not solving anything.
+Os passos no exemplo  não são "resolver", no que diz respeito ao vocabulário da álgebra. "Resolver" é uma palavra que você pode querer usar porque no inglês cotidiano você está "encontrando uma resposta". No entanto, em álgebra, há um significado especial para o termo "resolver" que é discutido na seção . Aqui, quando substituímos valores nas variáveis e então calculamos o resultado, estamos "calculando o valor de uma expressão", não resolvendo nada.
 
-**Exercise**
+**Exercício**
 
-Convert Temperature
+Converter Temperatura
 
-Try evaluating the temperature expression for yourself.
+Tente calcular o valor da expressão de temperatura por conta própria.
 
-If a temperature is $50^{\circ}F$, what is that temperature in Celsius?
+Se uma temperatura é $50^{\circ}F$, qual é essa temperatura em Celsius?
 
-Solution
+Solução
 
 $$
 \begin{aligned}[t] \frac{5}{9}(\substitute{50} - 32)&=\frac{5}{9}(18)\\ &=\frac{5}{1}(2)=10 \end{aligned}
 $$
 
-So $50^{\circ}F$ is equivalent to $10^{\circ}C$.
+Então $50^{\circ}F$ é equivalente a $10^{\circ}C$.
 
-If a temperature is $-20^{\circ}F$, what is that temperature in Celsius?
+Se uma temperatura é $-20^{\circ}F$, qual é essa temperatura em Celsius?
 
-Solution
-
-$$
-\begin{aligned}[t] \frac{5}{9}(\substitute{-20} - 32)&=\frac{5}{9}(-52)\\ &=-\frac{260}{9}\approx-28.89 \end{aligned}
-$$
-
-So $-20^{\circ}F$ is equivalent to about $-28.89^{\circ}C$.
-
-**Example**
-
-Stair Rise and Run
-
-When building a staircase, you want the rise and run to be consistent from one step to the next.
-
-A convention among contractors is that a staircase run, in inches, is given by $17.5-h$ where $h$ is the rise in inches.
-
-Determine the run for each step of a staircase where the rise is $7\,\text{in}$.
-
-We substitute 7 for $h$:
+Solução
 
 $$
-\begin{aligned}17.5-\substitute{7}&=10.5\end{aligned}
+\begin{aligned}[t] \frac{5}{9}(\substitute{-20} - 32)&=\frac{5}{9}(-52)\\ &=-\frac{260}{9}\approx-28,89 \end{aligned}
 $$
 
-. So the run is $10.5\,\text{in}$.
+Então $-20^{\circ}F$ é equivalente a aproximadamente $-28,89^{\circ}C$.
 
-A staircase needs to span a total height of $108\,\text{in}$. What is a reasonable number of steps for it to have? What will that mean for the rise of each step? What will the run be for each step?
+**Exemplo**
 
-There is more than one good answer, but if there are 12 steps then the height of each step will be $\frac{108}{12}$ inches, or $9\,\text{in}$. And that mean the run of each step is found by substituting 9 for $h$:
+Altura e Profundidade de Degraus
 
-$$
-\begin{aligned}17.5-\substitute{9}&=8.5\end{aligned}
-$$
+Ao construir uma escada, você quer que a altura e a profundidade sejam consistentes de um degrau para o próximo.
 
-. So each step would have a run of $8.5\,\text{in}$.
+Uma convenção entre empreiteiros é que a profundidade de um degrau de escada, em centímetros, é dada por $44,45-h$ onde $h$ é a altura em centímetros.
 
-**Exercise**
+Determine a profundidade de cada degrau de uma escada onde a altura é $17,78\,\text{cm}$.
 
-Stair Rise and Run
-
-**Exercise**
-
-Rising Rents
-
-According to this model, what was the median rent for a living unit in Oregon in 2010?
-
-Solution
-
-According to this model, what was the median rent for a living unit in Oregon in 2020?
-
-Solution
-
-According to this model, what will be the median rent for a living unit in Oregon in 2030?
-
-Solution
-
-## Evaluating Expressions with Exponents, Absolute Value, and Radicals
-
-Algebraic expressions might have exponents, absolute value bars, and radicals. This does not change the basic approach to evaluating them.
-
-**Example**
-
-Tsunami Speed
-
-The speed of a tsunami (in meters per second) can be modeled by $\sqrt{9.8d}$, where $d$ is the depth of the tsunami (in meters). Determine the speed of a tsunami that has a depth of $30\,\text{m}$ to four significant digits.
-
-Using $d=30$, we find:
+Substituímos 17,78 por $h$:
 
 $$
-\begin{aligned}\sqrt{9.8(\substitute{30})}&=\sqrt{294}&&\text{Review order of operations in }\text{.} \\ &\approx \overbrace{17.14}^{\text{four}}6428\ldots&&\text{Review square root in }\text{.}\end{aligned}
+\begin{aligned}44,45-\substitute{17,78}&=26,67\end{aligned}
 $$
 
-The speed of tsunami with a depth of $30\,\text{m}$ is about $17.15\,\text{m}/$.
+. Então a profundidade é $26,67\,\text{cm}$.
 
-We have been evaluating expressions, but we can evaluate formulas in the same way. A *formula* has an equal sign with an expression to the right. On the left of the  equal sign, there is a variable that represents the result. For example, we could write the formula $s=\sqrt{9.8d}$ for the speed of a tsunami from  the example .
+Uma escada precisa cobrir uma altura total de $274,32\,\text{cm}$. Qual é um número razoável de degraus que ela deve ter? O que isso significará para a altura de cada degrau? Qual será a profundidade de cada degrau?
 
-**Exercise**
-
-Tent Height
-
-When you are 5 $\text{ft}$ from the west side, the height is .
-
-Solution
-
-When you are 2.5 $\text{ft}$ from the west side, the height is .
-
-Solution
-
-**Exercise**
-
-Mortgage Payments
-
-**Warning**
-
-Rounding Too Much
-
-You might have noticed in the explanation to  the exercise  that during the computations, many decimal places were recorded at each step. Tracking lots of decimal places might be important, depending on what you are working toward. If you round in the middle of your work, you have changed the numbers a little bit from what they *really* should be. As computation continues, this little error can become larger and larger, leaving you with a final result that is too far off from correct. So the best practice is to keep lots of decimal places in all your computations, and then at the very end you may round more if that is appropriate.
-
-## Evaluating Expressions with Negative Numbers
-
-When we substitute negative numbers into an expression, it's important to use parentheses  around them or else it's easy to forget that a *negative* number is being raised to a power.
-
-**Example**
-
-Evaluate $x^2$ for $x=-2$.
-
-We substitute:
+Há mais de uma boa resposta, mas se houver 12 degraus, então a altura de cada degrau será $\frac{274,32}{12}$ centímetros, ou $22,86\,\text{cm}$. E isso significa que a profundidade de cada degrau é encontrada substituindo 22,86 por $h$:
 
 $$
-\begin{aligned}x^2&=(\substitute{-2})^2 \\ &=4 \\ x^2&=-2^2\qquad\text{incorrect!} \\ &=-4\end{aligned}
+\begin{aligned}44,45-\substitute{22,86}&=21,59\end{aligned}
 $$
 
-The original expression $x^2$ takes $x$ and squares it, so we want to do the same thing to the number $-2$. But with the incorrect expression $-2^2$, the number $-2$ is not being squared. An exponent has higher priority than negation in the order of operations, so $-2^2$ is the same as $-\left(2^2\right)$, and the wrong number is being squared. With $(-2)^2$ the number $-2$ is being squared, which is what we want.
+. Então cada degrau teria uma profundidade de $21,59\,\text{cm}$.
 
-So it's wise to always use parentheses when substituting in a negative number.
+**Exercício**
 
-**Exercise**
+Altura e Profundidade de Degraus
 
-Multivariable Expressions
+**Exercício**
+
+Aluguéis Crescentes
+
+De acordo com este modelo, qual era o aluguel mediano de uma unidade residencial no Oregon em 2010?
+
+Solução
+
+De acordo com este modelo, qual era o aluguel mediano de uma unidade residencial no Oregon em 2020?
+
+Solução
+
+De acordo com este modelo, qual será o aluguel mediano de uma unidade residencial no Oregon em 2030?
+
+Solução
+
+## Calculando o Valor de Expressões com Expoentes, Valor Absoluto e Radicais
+
+Expressões algébricas podem ter expoentes, barras de valor absoluto e radicais. Isso não muda a abordagem básica para calculá-las.
+
+**Exemplo**
+
+Velocidade de um Tsunami
+
+A velocidade de um tsunami (em metros por segundo) pode ser modelada por $\sqrt{9,8d}$, onde $d$ é a profundidade do tsunami (em metros). Determine a velocidade de um tsunami que tem uma profundidade de $30\,\text{m}$ com quatro algarismos significativos.
+
+Usando $d=30$, encontramos:
+
+$$
+\begin{aligned}\sqrt{9,8(\substitute{30})}&=\sqrt{294}&&\text{Revise a ordem das operações em }\text{.} \\ &\approx \overbrace{17,14}^{\text{quatro}}6428\ldots&&\text{Revise a raiz quadrada em }\text{.}\end{aligned}
+$$
+
+A velocidade do tsunami com uma profundidade de $30\,\text{m}$ é cerca de $17,15\,\text{m}/\text{s}$.
+
+Temos calculado o valor de expressões, mas podemos calcular o valor de fórmulas da mesma maneira. Uma *fórmula* tem um sinal de igual com uma expressão à direita. À esquerda do sinal de igual, há uma variável que representa o resultado. Por exemplo, poderíamos escrever a fórmula $s=\sqrt{9,8d}$ para a velocidade de um tsunami do exemplo .
+
+**Exercício**
+
+Altura da Tenda
+
+Quando você está a 1,5 $\text{m}$ do lado oeste, a altura é .
+
+Solução
+
+Quando você está a 0,76 $\text{m}$ do lado oeste, a altura é .
+
+Solução
+
+**Exercício**
+
+Pagamentos de Hipoteca
+
+**Atenção**
+
+Arredondar Demais
+
+Você pode ter notado na explicação do exercício  que durante os cálculos, muitas casas decimais foram registradas em cada passo. Acompanhar muitas casas decimais pode ser importante, dependendo do que você está buscando. Se você arredondar no meio do seu trabalho, você terá alterado os números um pouco do que eles *realmente* deveriam ser. À medida que o cálculo continua, esse pequeno erro pode se tornar cada vez maior, deixando você com um resultado final que está muito longe do correto. Então a melhor prática é manter muitas casas decimais em todos os seus cálculos, e então no final você pode arredondar mais se for apropriado.
+
+## Calculando o Valor de Expressões com Números Negativos
+
+Quando substituímos números negativos em uma expressão, é importante usar parênteses ao redor deles, senão é fácil esquecer que um número *negativo* está sendo elevado a uma potência.
+
+**Exemplo**
+
+Calcule o valor de $x^2$ para $x=-2$.
+
+Substituímos:
+
+$$
+\begin{aligned}x^2&=(\substitute{-2})^2 \\ &=4 \\ x^2&=-2^2\qquad\text{incorreto!} \\ &=-4\end{aligned}
+$$
+
+A expressão original $x^2$ pega $x$ e o eleva ao quadrado, então queremos fazer a mesma coisa com o número $-2$. Mas com a expressão incorreta $-2^2$, o número $-2$ não está sendo elevado ao quadrado. Um expoente tem prioridade maior que a negação na ordem das operações, então $-2^2$ é o mesmo que $-\left(2^2\right)$, e o número errado está sendo elevado ao quadrado. Com $(-2)^2$ o número $-2$ está sendo elevado ao quadrado, que é o que queremos.
+
+Então é sensato sempre usar parênteses ao substituir um número negativo.
+
+**Exercício**
+
+Expressões com Múltiplas Variáveis
 
 $x^3y^2$
 
-Solution
+Solução
 
 $$
 \begin{aligned}[t] (\substitute{-2})^3(\substitute{-5})^2&=(-8)(25)\\ &=-200 \end{aligned}
@@ -220,7 +220,7 @@ $$
 
 $(-2x)^3$
 
-Solution
+Solução
 
 $$
 \begin{aligned}[t] (-2(\substitute{-2}))^3&=(4)^3\\ &=64 \end{aligned}
@@ -228,7 +228,7 @@ $$
 
 $-3x^2y$
 
-Solution
+Solução
 
 $$
 \begin{aligned}[t] -3(\substitute{-2})^2(\substitute{-5})&=-3(4)(-5)\\ &=60 \end{aligned}
@@ -236,17 +236,16 @@ $$
 
 ##
 
-**Exercise**
+**Exercício**
 
-What is a reason for wanting to use a letter other than $x$, $y$, or $z$ as a variable?
+Qual é uma razão para querer usar uma letra diferente de $x$, $y$ ou $z$ como uma variável?
 
-**Exercise**
+**Exercício**
 
-What is the difference between an "algebraic expression" and a "formula", as these things were described in this section? (Other math resources may define these terms differently.)
+Qual é a diferença entre uma "expressão algébrica" e uma "fórmula", conforme essas coisas foram descritas nesta seção? (Outros recursos matemáticos podem definir esses termos de maneira diferente.)
 
-**Exercise**
+**Exercício**
 
-What should you watch out for when substituting in a negative number for a variable?
+Com o que você deve tomar cuidado ao substituir um número negativo em uma variável?
 
 ##
-

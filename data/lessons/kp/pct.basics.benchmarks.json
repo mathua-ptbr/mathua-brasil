@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use ten percent as a base",
-    "section": "Ten Percent as a Benchmark",
+    "label": "Usar dez por cento como base",
+    "section": "Dez por cento como referência",
     "subgoals": [
-      "Move the decimal point one place left",
-      "Multiply or halve to reach the wanted rate",
-      "Check the result against the whole"
+      "Deslocar a vírgula decimal uma casa para a esquerda",
+      "Multiplicar ou dividir pela metade para chegar à taxa desejada",
+      "Conferir o resultado em relação ao todo"
     ]
   },
   {
-    "label": "Use half and a quarter",
-    "section": "Fifty Percent and One Quarter",
+    "label": "Usar metade e um quarto",
+    "section": "Cinquenta por cento e um quarto",
     "subgoals": [
-      "Halve the number for fifty percent",
-      "Halve again for twenty-five percent",
-      "Use the complement for large discounts"
+      "Dividir o número pela metade para cinquenta por cento",
+      "Dividir novamente pela metade para vinte e cinco por cento",
+      "Usar o complemento para descontos grandes"
     ]
   },
   {
-    "label": "Find one percent",
-    "section": "One Percent of a Number",
+    "label": "Encontrar um por cento",
+    "section": "Um por cento de um número",
     "subgoals": [
-      "Move the decimal point two places left",
-      "Multiply by the number of percent",
-      "Add benchmarks for awkward rates"
+      "Deslocar a vírgula decimal duas casas para a esquerda",
+      "Multiplicar pelo número de por cento",
+      "Somar referências para taxas não usuais"
     ]
   }
 ]

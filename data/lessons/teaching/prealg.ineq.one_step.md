@@ -1,108 +1,107 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Solving One-Step Inequalities
+# Resolvendo Inequações de Um Passo
 
-In this section, we learn that solving small inequalities is not all that different from solving small equations.
+Nesta seção, aprendemos que resolver inequações simples não é tão diferente de resolver equações simples.
 
-## Solving Linear Inequalities
+## Resolvendo Inequações Lineares
 
-To "solve an inequality" in algebra context means to identify all the solutions for that  inequality.For the most part, the properties from    apply to inequalities too, not just  equations. Here are some numerical examples to consider.
+"Resolver uma inequação" no contexto da álgebra significa identificar todas as soluções dessa inequação. Na maior parte dos casos, as propriedades de    também se aplicam às inequações, não apenas às equações. Aqui estão alguns exemplos numéricos para considerar.
 
-Add to both sides: if $2\lt4$, then $2\addright{1}\confirm{\lt}4\addright{1}$.
+Adicionar a ambos os lados: se $2\lt4$, então $2\addright{1}\confirm{\lt}4\addright{1}$.
 
-Subtract from both sides: if $2\lt4$, then $2\subtractright{1}\confirm{\lt}4\subtractright{1}$.
+Subtrair de ambos os lados: se $2\lt4$, então $2\subtractright{1}\confirm{\lt}4\subtractright{1}$.
 
-Multiply on both sides by a *positive* number: if $2\lt4$, then $\multiplyleft{3}2\confirm{\lt}\multiplyleft{3}4$.
+Multiplicar ambos os lados por um número *positivo*: se $2\lt4$, então $\multiplyleft{3}2\confirm{\lt}\multiplyleft{3}4$.
 
-Divide on both sides by a *positive* number: if $2\lt4$, then $\divideunder{2}{2}\confirm{\lt}\divideunder{4}{2}$.
+Dividir ambos os lados por um número *positivo*: se $2\lt4$, então $\divideunder{2}{2}\confirm{\lt}\divideunder{4}{2}$.
 
-**Example**
+**Exemplo**
 
-Solve the inequality $t+7\lt5$.
+Resolva a inequação $t+7\lt5$.
 
-There is not much difference between the steps to solve this inequality and the steps to solve the *equation*$t+7=5$. We can subtract 7 from each side.
+Não há muita diferença entre os passos para resolver esta inequação e os passos para resolver a *equação* $t+7=5$. Podemos subtrair 7 de cada lado.
 
 $$
 \begin{aligned}t+7&\lt5 \\ t+7\subtractright{7}&\lt5\subtractright{7} \\ t&\lt-2\end{aligned}
 $$
 
-When we solve a linear inequality, there are usually infinitely many solutions.  The solution set has infinitely many numbers in it.  This is unlike when we solve a linear equation, where there is usually only one solution and one number in the solution set. For this example, any number less than $-2$ is a solution.
+Quando resolvemos uma inequação linear, geralmente há infinitas soluções. O conjunto solução tem infinitos números. Isso é diferente de quando resolvemos uma equação linear, em que geralmente há apenas uma solução e um número no conjunto solução. Neste exemplo, qualquer número menor que $-2$ é uma solução.
 
-There are at least three ways to represent an inequality's solution set:  graphically, with set-builder notation, and with interval notation.  (Interval notation and set-builder notation are discussed in  the section .) Graphically, the solution set is part of a number line:
+Há pelo menos três maneiras de representar o conjunto solução de uma inequação: graficamente, com notação de conjunto e com notação de intervalo. (Notação de intervalo e notação de conjunto são discutidas na seção .) Graficamente, o conjunto solução é parte de uma reta numérica:
 
-Using interval notation, we write the solution set by reading the number line from left to right. The solution set is $(-\infty,-2)$.
+Usando notação de intervalo, escrevemos o conjunto solução lendo a reta numérica da esquerda para a direita. O conjunto solução é $(-\infty,-2)$.
 
-Using set-builder notation, we write the solution with generic set braces, declaring $t$ to be the variable, and writing the condition that $t$ needs to meet: $\{t\mid t\lt-2\}$.
+Usando notação de conjunto, escrevemos a solução com chaves genéricas de conjunto, declarando $t$ como a variável e escrevendo a condição que $t$ precisa satisfazer: $\{t\mid t\lt-2\}$.
 
-As with equations, we should check solutions to catch human mistakes. Since there are infinitely many solutions, it's impossible to literally check them all. So we settle for something that gives us confidence our solution set is correct, but does not take forever to do.
+Assim como nas equações, devemos verificar as soluções para detectar erros humanos. Como há infinitas soluções, é impossível verificá-las todas literalmente. Então nos contentamos com algo que nos dê confiança de que nosso conjunto solução está correto, mas que não leve uma eternidade para fazer.
 
-According to our solution, all values of $t$ for which $t\lt-2$ are solutions and all values of $t$ for which $t\geq2$ are not solutions. So an approach we can use is to check if one number less than $-2$ (any number, your choice) satisfies the inequality. And *also* that $-2$ itself does *not* satisfy the inequality. And *also* that one number greater than $-2$ (any number, your choice) does *not* satisfy the inequality.
+De acordo com nossa solução, todos os valores de $t$ para os quais $t\lt-2$ são soluções e todos os valores de $t$ para os quais $t\geq2$ não são soluções. Então uma abordagem que podemos usar é verificar se um número menor que $-2$ (qualquer número, à sua escolha) satisfaz a inequação. E *também* que $-2$ em si *não* satisfaz a inequação. E *também* que um número maior que $-2$ (qualquer número, à sua escolha) *não* satisfaz a inequação.
 
-Here we will test $-3$, $-2$, and 0 in the original inequality.
+Aqui vamos testar $-3$, $-2$ e 0 na inequação original.
 
 $$
 \begin{aligned}&& t+7&\lt5&& \\ \substitute{-3}+7&\wonder{\lt}5& \substitute{-2}+7&\wonder{\lt}5& \substitute{0}+7&\wonder{\lt}5 \\ 4&\confirm{\lt}5& 5&\reject{\lt}5& 7&\reject{\lt}5\end{aligned}
 $$
 
-It worked! The number $-3$ is a solution, and both $-2$ and 0 are *not*. This is what we expected. This is evidence that our solution set is correct, and we can feel more secure that we did not make a human mistake when we were solving. While it takes time and space to make three checks, it's worth it.
+Funcionou! O número $-3$ é uma solução, e tanto $-2$ quanto 0 *não* são. Era o que esperávamos. Isso é evidência de que nosso conjunto solução está correto, e podemos ficar mais seguros de que não cometemos um erro humano ao resolver. Embora leve tempo e espaço para fazer três verificações, vale a pena.
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-## Negation
+## Negação
 
-Something interesting happens when we multiply or divide by a *negative* number on each side of an inequality: the direction reverses! To understand why, consider  the figure , where the numbers 2 and 4 are each multiplied by $-1$.
+Algo interessante acontece quando multiplicamos ou dividimos por um número *negativo* em cada lado de uma inequação: o sentido se inverte! Para entender por quê, considere a figura , em que os números 2 e 4 são multiplicados por $-1$.
 
-*When two numbers are multiplied by a negative number, their relationship changes*
+*Quando dois números são multiplicados por um número negativo, a relação entre eles muda*
 
-Starting with $2\lt4$, if we multipled each sides by $-1$ and left the inequality sign alone, we would get the *false* inequality $-2\reject{\lt}-4$. We should change the direction so we have the *true* inequality $-2\gt-4$.
+Começando com $2\lt4$, se multiplicássemos cada lado por $-1$ e deixássemos o sinal da inequação como estava, obteríamos a inequação *falsa* $-2\reject{\lt}-4$. Devemos mudar o sentido para obter a inequação *verdadeira* $-2\gt-4$.
 
-**Fact**
+**Fato**
 
-Changing the Direction of the Inequality Sign
+Mudando o Sentido do Sinal da Inequação
 
-When multiplying or dividing each side of an inequality by a *negative* number,  the inequality sign must change direction.
+Ao multiplicar ou dividir cada lado de uma inequação por um número *negativo*, o sinal da inequação deve mudar de sentido.
 
-Do not change the inequality direction when multiplying/dividing by a *positive* number, or when *adding/subtracting* by any number.
+Não mude o sentido da inequação ao multiplicar/dividir por um número *positivo*, nem ao *adicionar/subtrair* qualquer número.
 
-**Example**
+**Exemplo**
 
-Solve the inequality $-2x\geq12$. State the solution set graphically, using interval notation, and using set-builder notation.
+Resolva a inequação $-2x\geq12$. Indique o conjunto solução graficamente, usando notação de intervalo e usando notação de conjunto.
 
-To solve this inequality, we will divide each side by $-2$:
+Para resolver esta inequação, vamos dividir cada lado por $-2$:
 
 $$
-\begin{aligned}-2x&\geq12 \\ \divideunder{-2x}{-2}&\secondhighlight{\leq}\divideunder{12}{-2}&&\text{Note the change in direction.} \\ x&\leq-6\end{aligned}
+\begin{aligned}-2x&\geq12 \\ \divideunder{-2x}{-2}&\secondhighlight{\leq}\divideunder{12}{-2}&&\text{Observe a mudança de sentido.} \\ x&\leq-6\end{aligned}
 $$
 
-The inequality sign changed direction in the same step where we divided by a negative number. Graphically, the solution set is part of a number line:
+O sinal da inequação mudou de sentido no mesmo passo em que dividimos por um número negativo. Graficamente, o conjunto solução é parte de uma reta numérica:
 
-Using interval notation, we write the solution set as $(-\infty,-6]$. Using set-builder notation, we write the solution set as $\{x\mid x\leq-6\}$.
+Usando notação de intervalo, escrevemos o conjunto solução como $(-\infty,-6]$. Usando notação de conjunto, escrevemos o conjunto solução como $\{x\mid x\leq-6\}$.
 
-We should check that some number less than $-6$ is a solution, that $-6$ itself is also a solution, and that some number greater than $-6$ is not a solution.
+Devemos verificar que algum número menor que $-6$ é uma solução, que $-6$ em si também é uma solução e que algum número maior que $-6$ não é uma solução.
 
 $$
 \begin{aligned}&& -2x&\ge12&& \\ -2(\substitute{-7})&\wonder{\geq}12& -2(\substitute{-6})&\wonder{\ge}12& -2(\substitute{-5})&\wonder{\ge}12 \\ 14&\confirm{\geq}12& 12&\confirm{\ge}12& 10&\reject{\ge}12\end{aligned}
 $$
 
-Everything came out as expected, so our solution is reasonably checked.
+Tudo saiu como esperado, então nossa solução está razoavelmente verificada.
 
-**Exercise**
-
-##
-
-**Exercise**
-
-What are three ways to express the solution set to a linear inequality?
-
-**Exercise**
-
-When you go through the motions of solving a simple linear inequality, what step(s) might make the process different from when you solve a similar simple linear equation?
-
-**Exercise**
-
-Why does checking the solution set to an inequality take more effort than checking the solution set to an equation?
+**Exercício**
 
 ##
 
+**Exercício**
+
+Quais são três maneiras de expressar o conjunto solução de uma inequação linear?
+
+**Exercício**
+
+Quando você executa os passos para resolver uma inequação linear simples, qual(is) passo(s) pode(m) tornar o processo diferente de quando você resolve uma equação linear simples semelhante?
+
+**Exercício**
+
+Por que verificar o conjunto solução de uma inequação exige mais esforço do que verificar o conjunto solução de uma equação?
+
+##

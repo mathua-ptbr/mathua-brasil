@@ -1,26 +1,25 @@
-# Simplifying Algebraic Expressions
+# Simplificando Expressões Algébricas
 
-## Like Terms
+## Termos Semelhantes
 
-Like terms have the same variable part. Their coefficients can be added or subtracted; the variable part stays unchanged.
+Termos semelhantes têm a mesma parte variável. Seus coeficientes podem ser somados ou subtraídos; a parte variável permanece inalterada.
 
-3x and 5x combine to 8x. 3x and 5x squared do not combine because the powers differ.
+3x e 5x se combinam para 8x. 3x e 5x ao quadrado não se combinam porque as potências são diferentes.
 
-Constants are like terms with no variable, so they combine with each other.
+Constantes são termos semelhantes sem variável, então se combinam entre si.
 
-## The Distributive Property
+## A Propriedade Distributiva
 
-A factor outside parentheses multiplies every term inside. This removes the parentheses before like terms are collected.
+Um fator fora dos parênteses multiplica cada termo interno. Isso remove os parênteses antes que os termos semelhantes sejam reunidos.
 
-2(3x + 4) becomes 6x + 8. The factor must reach both terms, not only the first.
+2(3x + 4) se torna 6x + 8. O fator deve alcançar ambos os termos, não apenas o primeiro.
 
-When the factor is negative, watch the signs of every term inside the parentheses.
+Quando o fator é negativo, observe os sinais de cada termo dentro dos parênteses.
 
-## A Simplified Expression
+## Uma Expressão Simplificada
 
-An expression is simplified when no parentheses remain and no like terms can be combined. Order of terms does not matter.
+Uma expressão está simplificada quando não restam parênteses e nenhum termo semelhante pode ser combinado. A ordem dos termos não importa.
 
-Simplification does not change the value of the expression for any input. Test one value before and after to confirm.
+A simplificação não altera o valor da expressão para nenhuma entrada. Teste um valor antes e depois para confirmar.
 
-Write the result with the variable terms first and the constant last, following the usual convention.
-
+Escreva o resultado com os termos com variável primeiro e a constante por último, seguindo a convenção usual.

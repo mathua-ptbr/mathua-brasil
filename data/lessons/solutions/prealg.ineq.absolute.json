@@ -1,15 +1,15 @@
 {
   "concept": "prealg.ineq.absolute",
-  "setup": "The inequality uses |x| < [[a]].",
+  "setup": "A inequação usa |x| < [[a]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The solutions run from the negative of the bound to the positive bound, so the interval is built around [[a]]."
+      "say": "As soluções vão do oposto do limite até o limite positivo, então o intervalo é construído em torno de [[a]]."
     },
     {
       "fact": "answer",
-      "say": "Count the integers strictly between the two ends."
+      "say": "Conte os números inteiros estritamente entre os dois extremos."
     }
   ],
-  "answer": "There are [[answer]] integer solutions."
+  "answer": "Há [[answer]] soluções inteiras."
 }

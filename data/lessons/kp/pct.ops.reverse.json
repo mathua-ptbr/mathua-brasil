@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finding the whole",
-    "section": "Finding the whole",
+    "label": "Encontrar o todo",
+    "section": "Encontrando o todo",
     "subgoals": [
-      "Identify the given information for finding the whole.",
-      "Apply the relationship in finding the whole.",
-      "Check the result against the original reverse percentage problem."
+      "Identificar as informações dadas para encontrar o todo.",
+      "Aplicar a relação para encontrar o todo.",
+      "Conferir o resultado com o problema original de porcentagem inversa."
     ]
   },
   {
-    "label": "Finding the part",
-    "section": "Finding the part",
+    "label": "Encontrar a parte",
+    "section": "Encontrando a parte",
     "subgoals": [
-      "Identify the given information for finding the part.",
-      "Apply the relationship in finding the part.",
-      "Check the result against the original reverse percentage problem."
+      "Identificar as informações dadas para encontrar a parte.",
+      "Aplicar a relação para encontrar a parte.",
+      "Conferir o resultado com o problema original de porcentagem inversa."
     ]
   },
   {
-    "label": "Finding the percent",
-    "section": "Finding the percent",
+    "label": "Encontrar a porcentagem",
+    "section": "Encontrando a porcentagem",
     "subgoals": [
-      "Identify the given information for finding the percent.",
-      "Apply the relationship in finding the percent.",
-      "Check the result against the original reverse percentage problem."
+      "Identificar as informações dadas para encontrar a porcentagem.",
+      "Aplicar a relação para encontrar a porcentagem.",
+      "Conferir o resultado com o problema original de porcentagem inversa."
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "dec.convert.repeating",
-  "setup": "The repeating block is [[digit]] and the matching denominator is [[denominator]].",
+  "setup": "O bloco que se repete é [[digit]] e o denominador correspondente é [[denominator]].",
   "steps": [
     {
       "fact": "digit",
-      "say": "Put the repeating block in the numerator, so the numerator starts as [[digit]]."
+      "say": "Coloque o bloco que se repete no numerador, então o numerador começa como [[digit]]."
     },
     {
       "fact": "denominator",
-      "say": "A repeating decimal needs one 9 in the denominator for each digit in its block, which gives [[denominator]]."
+      "say": "Uma dízima periódica precisa de um 9 no denominador para cada algarismo do seu bloco, o que dá [[denominator]]."
     }
   ],
-  "answer": "The numerator is [[answer]]."
+  "answer": "O numerador é [[answer]]."
 }

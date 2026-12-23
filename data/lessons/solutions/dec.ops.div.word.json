@@ -1,19 +1,19 @@
 {
   "concept": "dec.ops.div.word",
-  "setup": "You pay $[[total]] for [[qty]] [[item]]s, all at the same price.",
+  "setup": "Você paga [[total]] reais por [[qty]] [[item]], todos pelo mesmo preço.",
   "steps": [
     {
       "fact": "total",
-      "say": "The total cost is $[[total]]."
+      "say": "O custo total é [[total]] reais."
     },
     {
       "fact": "qty",
-      "say": "That total covers [[qty]] items, so divide by [[qty]]."
+      "say": "Esse total cobre [[qty]] itens, então divida por [[qty]]."
     },
     {
       "fact": "unit",
-      "say": "$[[total]] / [[qty]] = $[[unit]]."
+      "say": "[[total]] / [[qty]] = [[unit]]."
     }
   ],
-  "answer": "One [[item]] costs $[[unit]]."
+  "answer": "Um [[item]] custa [[unit]] reais."
 }

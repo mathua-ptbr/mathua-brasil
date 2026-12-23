@@ -1,26 +1,25 @@
-# Reading Graphs of Relationships
+# Leitura de Gráficos de Relações
 
-## Axes and Units
+## Eixos e Unidades
 
-The horizontal axis usually holds the input and the vertical axis the output. Read the labels and units before reading any point.
+O eixo horizontal geralmente contém a entrada e o eixo vertical, a saída. Leia os rótulos e as unidades antes de ler qualquer ponto.
 
-A point is read as an ordered pair. Locate the input on the horizontal axis, move vertically to the graph, then read across.
+Um ponto é lido como um par ordenado. Localize a entrada no eixo horizontal, suba verticalmente até o gráfico e, em seguida, leia na horizontal.
 
-Graphs can show distance against time, cost against quantity, or any other pair of related quantities.
+Os gráficos podem mostrar distância em função do tempo, custo em função da quantidade ou qualquer outro par de grandezas relacionadas.
 
-## Slope and Intercept
+## Inclinação e Intercepto
 
-The slope describes how fast the output changes per unit of input. The intercept describes the starting value.
+A inclinação descreve a rapidez com que a saída varia por unidade de entrada. O intercepto descreve o valor inicial.
 
-A horizontal segment means the output is not changing. A vertical segment is not a function of the horizontal variable.
+Um segmento horizontal significa que a saída não está variando. Um segmento vertical não é uma função da variável horizontal.
 
-On a distance-time graph, a steeper line means a faster speed and a flat line means the object is stationary.
+Em um gráfico de distância em função do tempo, uma reta mais inclinada significa uma velocidade maior, e uma reta horizontal significa que o objeto está parado.
 
-## Interpreting Features
+## Interpretação de Características
 
-Turning points, plateaus and intercepts each have a meaning in context. Name the feature before computing anything.
+Pontos de virada, patamares e interceptos têm cada um um significado no contexto. Nomeie a característica antes de calcular qualquer coisa.
 
-The x-intercept is where the output is zero; the y-intercept is the output when the input is zero.
+O intercepto x é onde a saída é zero; o intercepto y é a saída quando a entrada é zero.
 
-Interpretations must stay within the domain of the graph. A model may not apply before the start or after the end of the data.
-
+As interpretações devem permanecer dentro do domínio do gráfico. Um modelo pode não se aplicar antes do início ou depois do fim dos dados.

@@ -1,33 +1,33 @@
-# Percent problems with a proportion
+# Problemas de porcentagem com uma proporção
 
-A percent is a ratio out of 100. Writing a percent problem as a proportion keeps the part, the whole, and the percent in a consistent order and turns the question into an equation.
+Uma porcentagem é uma razão sobre 100. Escrever um problema de porcentagem como uma proporção mantém a parte, o todo e a porcentagem em uma ordem consistente e transforma a pergunta em uma equação.
 
-## Write the proportion
+## Escreva a proporção
 
-The basic proportion is
+A proporção básica é
 
 \[
-\frac{\text{part}}{\text{whole}} = \frac{\text{percent}}{100}.
+\frac{\text{parte}}{\text{todo}} = \frac{\text{porcentagem}}{100}.
 \]
 
-The part and the whole must be in the same order on both sides. If the part is 12 and the percent is \(15\%\), write \(\frac{12}{w} = \frac{15}{100}\), where \(w\) is the unknown whole.
+A parte e o todo devem estar na mesma ordem em ambos os lados. Se a parte é 12 e a porcentagem é \(15\%\), escreva \(\frac{12}{w} = \frac{15}{100}\), em que \(w\) é o todo desconhecido.
 
-## Cross-multiply
+## Multiplique em cruz
 
-Multiply the numerator of one side by the denominator of the other:
+Multiplique o numerador de um lado pelo denominador do outro:
 
 \[
 12 \times 100 = 15 \times w.
 \]
 
-So \(1200 = 15w\). Cross-multiplying removes the fractions and leaves a one-step equation.
+Assim, \(1200 = 15w\). A multiplicação cruzada elimina as frações e deixa uma equação de um passo.
 
-## Solve for the missing value
+## Resolva o valor que falta
 
-Divide both sides by 15:
+Divida ambos os lados por 15:
 
 \[
 w = \frac{1200}{15} = 80.
 \]
 
-The whole is 80. Check the result by finding \(15\%\) of 80: \(0.15 \times 80 = 12\), which is the original part. The same proportion works when the part or the percent is missing, as long as the unknown is placed in the correct position.
+O todo é 80. Confira o resultado calculando \(15\%\) de 80: \(0,15 \times 80 = 12\), que é a parte original. A mesma proporção funciona quando falta a parte ou a porcentagem, desde que a incógnita seja colocada na posição correta.

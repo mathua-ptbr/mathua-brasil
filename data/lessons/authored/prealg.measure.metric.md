@@ -1,27 +1,27 @@
-# Metric unit conversion
+# Conversão de unidades métricas
 
-Metric units are built from prefixes that are powers of ten. Converting between them moves the decimal point instead of changing the digits.
+As unidades métricas são construídas a partir de prefixos que são potências de dez. Converter entre elas desloca a vírgula decimal em vez de mudar os algarismos.
 
-## Read the prefix
+## Leia o prefixo
 
-The prefix tells you the size of the unit relative to the base unit:
+O prefixo indica o tamanho da unidade em relação à unidade base:
 
-- kilo- means 1000;
-- centi- means \(\frac{1}{100}\);
-- milli- means \(\frac{1}{1000}\).
+- quilo- significa 1000;
+- centi- significa \(\frac{1}{100}\);
+- mili- significa \(\frac{1}{1000}\).
 
-So 1 kilometre is 1000 metres, 1 metre is 100 centimetres, and 1 centimetre is 10 millimetres.
+Assim, 1 quilômetro é 1000 metros, 1 metro é 100 centímetros e 1 centímetro é 10 milímetros.
 
-## Move the decimal point
+## Desloque a vírgula decimal
 
-Converting between metric units moves the decimal point by the number of places in the power of ten. Kilometres to metres moves it 3 places to the right, because the unit is getting smaller. For 2.5 kilometres,
+Converter entre unidades métricas desloca a vírgula decimal pelo número de casas da potência de dez. De quilômetros para metros, ela se desloca 3 casas para a direita, porque a unidade está ficando menor. Para 2,5 quilômetros,
 
 \[
-2.5 \text{ km} = 2500 \text{ m}.
+2,5 \text{ km} = 2500 \text{ m}.
 \]
 
-Metres to centimetres moves it 2 places to the right; centimetres to millimetres moves it 1 place.
+De metros para centímetros, ela se desloca 2 casas para a direita; de centímetros para milímetros, desloca-se 1 casa.
 
-## Check the direction
+## Verifique a direção
 
-A larger unit gives a smaller number, and a smaller unit gives a larger number. 2500 metres is the same length as 2.5 kilometres. The number grew because the unit shrank; the measurement itself did not change.
+Uma unidade maior dá um número menor, e uma unidade menor dá um número maior. 2500 metros é o mesmo comprimento que 2,5 quilômetros. O número aumentou porque a unidade diminuiu; a medida em si não mudou.

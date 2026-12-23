@@ -1,23 +1,23 @@
-# Percent error
+# Erro percentual
 
-Percent error measures how far a measurement is from an accepted value, as a percentage of that accepted value. It is a size, so a measurement that is too high and one that is too low can have the same percent error.
+O erro percentual mede o quão distante uma medição está de um valor aceito, como uma porcentagem desse valor aceito. É uma magnitude, então uma medição muito alta e uma muito baixa podem ter o mesmo erro percentual.
 
-## Find the absolute difference
+## Encontre a diferença absoluta
 
-Subtract the measured value and the accepted value, then take the absolute value. The absolute value removes the sign, because the question asks how far apart the values are, not which one is larger.
+Subtraia o valor medido e o valor aceito e, em seguida, tome o valor absoluto. O valor absoluto remove o sinal, porque a questão pergunta o quão distantes os valores estão, não qual deles é maior.
 
-If the measurement is 55 and the accepted value is 50, the difference is \(|55 - 50| = 5\). A measurement of 45 has the same difference, because \(|45 - 50| = 5\).
+Se a medição é 55 e o valor aceito é 50, a diferença é \(|55 - 50| = 5\). Uma medição de 45 tem a mesma diferença, porque \(|45 - 50| = 5\).
 
-## Divide by the accepted value
+## Divida pelo valor aceito
 
-The accepted value is the reference, so it is the denominator:
+O valor aceito é a referência, então ele é o denominador:
 
 \[
-\text{percent error} = \frac{|\text{measured} - \text{accepted}|}{\text{accepted}} \times 100.
+\text{erro percentual} = \frac{|\text{medido} - \text{aceito}|}{\text{aceito}} \times 100.
 \]
 
-For the measurement 55 and the accepted value 50, \(\frac{5}{50} \times 100 = 10\%\). The accepted value, not the measured value, sets the scale.
+Para a medição 55 e o valor aceito 50, \(\frac{5}{50} \times 100 = 10\%\). O valor aceito, e não o valor medido, define a escala.
 
-## Interpret the result
+## Interprete o resultado
 
-A percent error of \(10\%\) means the measurement misses the accepted value by one tenth of that value. Percent error is not percent change. Percent change compares two values without choosing a reference, while percent error always measures against the accepted value and uses an absolute difference.
+Um erro percentual de \(10\%\) significa que a medição erra o valor aceito em um décimo desse valor. O erro percentual não é a variação percentual. A variação percentual compara dois valores sem escolher uma referência, enquanto o erro percentual sempre mede em relação ao valor aceito e usa uma diferença absoluta.

@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.recipe",
-  "setup": "A recipe for [[servings]] servings uses [[cups]] cups of the main ingredient.",
+  "setup": "Uma receita para [[servings]] porções usa [[cups]] xícaras do ingrediente principal.",
   "steps": [
     {
       "fact": "servings",
-      "say": "Divide to find the amount used by one serving."
+      "say": "Divida para encontrar a quantidade usada por uma porção."
     },
     {
       "fact": "other_servings",
-      "say": "Multiply that amount by [[other_servings]] to reach the new batch size."
+      "say": "Multiplique essa quantidade por [[other_servings]] para chegar ao novo tamanho do lote."
     }
   ],
-  "answer": "The scaled quantity is [[answer]]."
+  "answer": "A quantidade reescalada é [[answer]]."
 }

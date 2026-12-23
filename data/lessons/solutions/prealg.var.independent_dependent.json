@@ -1,15 +1,15 @@
 {
   "concept": "prealg.var.independent_dependent",
-  "setup": "The rule is output = [[rate]] times input + [[start]].",
+  "setup": "A lei de formação é saída = [[rate]] vezes entrada + [[start]].",
   "steps": [
     {
       "fact": "rate",
-      "say": "Multiply the input by the rate [[rate]]."
+      "say": "Multiplique a entrada pela taxa [[rate]]."
     },
     {
       "fact": "input",
-      "say": "Use the input value [[input]] that the question supplies."
+      "say": "Use o valor de entrada [[input]] fornecido pela questão."
     }
   ],
-  "answer": "The output is [[answer]]."
+  "answer": "A saída é [[answer]]."
 }

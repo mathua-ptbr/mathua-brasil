@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the pattern in a table",
-    "section": "Rules From a Table",
+    "label": "Encontrar o padrão em uma tabela",
+    "section": "Regras a partir de uma tabela",
     "subgoals": [
-      "Compare outputs as inputs rise by one",
-      "Check the difference is constant",
-      "Reject tables that are not linear"
+      "Comparar as saídas quando as entradas aumentam de um em um",
+      "Verificar se a diferença é constante",
+      "Rejeitar tabelas que não são lineares"
     ]
   },
   {
-    "label": "Find the multiplier",
-    "section": "The Multiplier",
+    "label": "Encontrar o multiplicador",
+    "section": "O multiplicador",
     "subgoals": [
-      "Read the change per step",
-      "Test the multiplier on a row",
-      "Measure the gap to the table value"
+      "Ler a variação por passo",
+      "Testar o multiplicador em uma linha",
+      "Medir a diferença até o valor da tabela"
     ]
   },
   {
-    "label": "Find the starting value",
-    "section": "The Starting Value",
+    "label": "Encontrar o valor inicial",
+    "section": "O valor inicial",
     "subgoals": [
-      "Read the output at input zero",
-      "Add the starting value to the rule",
-      "Check a row not used to build it"
+      "Ler a saída quando a entrada é zero",
+      "Adicionar o valor inicial à lei de formação",
+      "Verificar uma linha que não foi usada para montá-la"
     ]
   }
 ]

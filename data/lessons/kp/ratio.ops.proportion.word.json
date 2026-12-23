@@ -1,29 +1,29 @@
 [
   {
-    "label": "Write the two ratios",
-    "section": "Use the Definition of Proportion",
+    "label": "Escreva as duas razões",
+    "section": "Usar a definição de proporção",
     "subgoals": [
-      "Match like quantities in the two ratios",
-      "Keep the units in the same order in both",
-      "Write the two ratios as an equality"
+      "Relacione grandezas semelhantes nas duas razões",
+      "Mantenha as unidades na mesma ordem em ambas",
+      "Escreva as duas razões como uma igualdade"
     ]
   },
   {
-    "label": "Solve for the unknown",
-    "section": "Solve Proportions",
+    "label": "Resolva para a incógnita",
+    "section": "Resolver proporções",
     "subgoals": [
-      "Cross-multiply",
-      "Divide by the coefficient of the unknown",
-      "Keep the unknown's unit"
+      "Faça a multiplicação cruzada",
+      "Divida pelo coeficiente da incógnita",
+      "Mantenha a unidade da incógnita"
     ]
   },
   {
-    "label": "Answer the question",
-    "section": "Solve Applications Using Proportions",
+    "label": "Responda à pergunta",
+    "section": "Resolver aplicações usando proporções",
     "subgoals": [
-      "Return to the words of the problem",
-      "Give the answer with its unit",
-      "Check the answer is the right size next to the known bundle"
+      "Volte às palavras do problema",
+      "Dê a resposta com sua unidade",
+      "Verifique se a resposta tem o tamanho certo em relação ao conjunto conhecido"
     ]
   }
 ]

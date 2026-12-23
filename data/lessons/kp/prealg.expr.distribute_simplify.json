@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distributing",
-    "section": "Distributing",
+    "label": "Aplicar a propriedade distributiva",
+    "section": "Distribuindo",
     "subgoals": [
-      "Identify the given information for distributing.",
-      "Apply the relationship in distributing.",
-      "Check the result against the original distribute and simplify problem."
+      "Identificar as informações dadas para aplicar a propriedade distributiva.",
+      "Aplicar a relação ao aplicar a propriedade distributiva.",
+      "Conferir o resultado com o problema original de distribuir e simplificar."
     ]
   },
   {
-    "label": "Combining terms",
-    "section": "Combining terms",
+    "label": "Reduzir termos semelhantes",
+    "section": "Reduzindo termos semelhantes",
     "subgoals": [
-      "Identify the given information for combining terms.",
-      "Apply the relationship in combining terms.",
-      "Check the result against the original distribute and simplify problem."
+      "Identificar as informações dadas para reduzir termos semelhantes.",
+      "Aplicar a relação ao reduzir termos semelhantes.",
+      "Conferir o resultado com o problema original de distribuir e simplificar."
     ]
   },
   {
-    "label": "Evaluating the result",
-    "section": "Evaluating the result",
+    "label": "Calcular o valor do resultado",
+    "section": "Calculando o valor do resultado",
     "subgoals": [
-      "Identify the given information for evaluating the result.",
-      "Apply the relationship in evaluating the result.",
-      "Check the result against the original distribute and simplify problem."
+      "Identificar as informações dadas para calcular o valor do resultado.",
+      "Aplicar a relação ao calcular o valor do resultado.",
+      "Conferir o resultado com o problema original de distribuir e simplificar."
     ]
   }
 ]

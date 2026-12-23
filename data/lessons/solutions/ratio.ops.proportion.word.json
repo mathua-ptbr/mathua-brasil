@@ -1,19 +1,19 @@
 {
   "concept": "ratio.ops.proportion.word",
-  "setup": "[[qty1]] [[item]] cost $[[cost1]]. The question asks for the price of [[qty2]] [[item]] at the same rate.",
+  "setup": "[[qty1]] [[item]] custam $[[cost1]]. A questão pede o preço de [[qty2]] [[item]] à mesma taxa.",
   "steps": [
     {
       "fact": "cost1",
-      "say": "Write the first ratio as $[[cost1]] to [[qty1]] [[item]]."
+      "say": "Escreva a primeira razão como $[[cost1]] para [[qty1]] [[item]]."
     },
     {
       "fact": "qty2",
-      "say": "Write the second ratio the same way round, with [[qty2]] [[item]] underneath its unknown price."
+      "say": "Escreva a segunda razão na mesma ordem, com [[qty2]] [[item]] abaixo de seu preço desconhecido."
     },
     {
       "fact": "unit",
-      "say": "$[[cost1]] for [[qty1]] [[item]] is $[[unit]] each, so [[qty2]] [[item]] cost $[[cost2]]."
+      "say": "$[[cost1]] para [[qty1]] [[item]] é $[[unit]] cada, então [[qty2]] [[item]] custam $[[cost2]]."
     }
   ],
-  "answer": "[[qty2]] [[item]] cost $[[cost2]]."
+  "answer": "[[qty2]] [[item]] custam $[[cost2]]."
 }

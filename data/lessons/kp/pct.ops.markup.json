@@ -1,29 +1,29 @@
 [
   {
-    "label": "Markup is added to cost",
-    "section": "Markup is added to cost",
+    "label": "O markup é acrescentado ao custo",
+    "section": "O markup é acrescentado ao custo",
     "subgoals": [
-      "Identify the cost as the whole",
-      "Identify the markup rate",
-      "State that selling price equals cost plus markup"
+      "Identificar o custo como o todo",
+      "Identificar a taxa de markup",
+      "Afirmar que o preço de venda é igual ao custo mais o markup"
     ]
   },
   {
-    "label": "Find the markup",
-    "section": "Find the markup",
+    "label": "Encontrar o markup",
+    "section": "Encontre o markup",
     "subgoals": [
-      "Multiply the rate by the cost",
-      "Keep the markup in the same money units",
-      "Do not apply the rate to the selling price"
+      "Multiplicar a taxa pelo custo",
+      "Manter o markup nas mesmas unidades monetárias",
+      "Não aplicar a taxa ao preço de venda"
     ]
   },
   {
-    "label": "Add to get the selling price",
-    "section": "Add to get the selling price",
+    "label": "Somar para obter o preço de venda",
+    "section": "Some para obter o preço de venda",
     "subgoals": [
-      "Add the markup to the cost",
-      "Check that the price exceeds the cost",
-      "Recover the markup by subtracting the cost"
+      "Somar o markup ao custo",
+      "Verificar que o preço é maior que o custo",
+      "Recuperar o markup subtraindo o custo"
     ]
   }
 ]

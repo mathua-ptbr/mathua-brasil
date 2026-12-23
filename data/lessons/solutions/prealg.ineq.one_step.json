@@ -1,15 +1,15 @@
 {
   "concept": "prealg.ineq.one_step",
-  "setup": "The inequality is x + [[b]] > [[c]].",
+  "setup": "A inequação é x + [[b]] > [[c]].",
   "steps": [
     {
       "fact": "b",
-      "say": "Subtract [[b]] from both sides to undo the addition — the same move as for an equation, and the greater-than sign keeps its direction because both sides moved by the same amount."
+      "say": "Subtraia [[b]] de ambos os lados para desfazer a adição — o mesmo procedimento usado em uma equação, e o sinal de maior que mantém sua direção porque ambos os lados variaram na mesma quantidade."
     },
     {
       "fact": "c",
-      "say": "That leaves x > [[x]]."
+      "say": "Isso deixa x > [[x]]."
     }
   ],
-  "answer": "So x > [[x]]."
+  "answer": "Portanto, x > [[x]]."
 }

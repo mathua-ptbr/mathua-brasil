@@ -1,29 +1,29 @@
 [
   {
-    "label": "Read absolute value as distance",
-    "section": "Distance From Zero",
+    "label": "Ler o valor absoluto como distância",
+    "section": "Distância até zero",
     "subgoals": [
-      "Interpret the absolute value as a distance",
-      "Split the statement in both directions",
-      "Write the compound interval"
+      "Interpretar o valor absoluto como uma distância",
+      "Dividir a sentença nos dois sentidos",
+      "Escrever o intervalo composto"
     ]
   },
   {
-    "label": "Split a shifted inequality",
-    "section": "Strict Absolute Value Inequalities",
+    "label": "Dividir uma inequação deslocada",
+    "section": "Inequações estritas com valor absoluto",
     "subgoals": [
-      "Identify the centre of the distance",
-      "Choose an interval or two rays",
-      "Keep strict signs on both bounds"
+      "Identificar o centro da distância",
+      "Escolher um intervalo ou duas semirretas",
+      "Manter os sinais estritos em ambos os extremos"
     ]
   },
   {
-    "label": "Count integer solutions",
-    "section": "Counting Integer Solutions",
+    "label": "Contar soluções inteiras",
+    "section": "Contando soluções inteiras",
     "subgoals": [
-      "Solve the inequality first",
-      "List integers inside the interval",
-      "Exclude strict endpoints"
+      "Resolver a inequação primeiro",
+      "Listar os inteiros dentro do intervalo",
+      "Excluir os extremos estritos"
     ]
   }
 ]

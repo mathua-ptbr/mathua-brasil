@@ -1,26 +1,25 @@
-# Decimal Place Value
+# Valor Posicional dos Decimais
 
-## Places to the Right
+## Casas à Direita
 
-Each place to the right of the decimal point is one tenth of the place before it. The names are tenths, hundredths, thousandths and so on.
+Cada casa à direita da vírgula decimal vale um décimo da casa anterior. Os nomes são décimos, centésimos, milésimos e assim por diante.
 
-In 4.276, the 2 is in the tenths place, the 7 in the hundredths place and the 6 in the thousandths place.
+Em 4,276, o 2 está na casa dos décimos, o 7 na casa dos centésimos e o 6 na casa dos milésimos.
 
-A zero in a place still matters for the value of the digits around it, even though it adds nothing to the digit sum.
+Um zero em uma casa ainda importa para o valor dos algarismos ao seu redor, mesmo que não acrescente nada à soma dos algarismos.
 
-## Value of a Digit
+## Valor de um Algarismo
 
-The value of a digit is the digit multiplied by the value of its place. In 4.276 the 7 is worth 7 hundredths, or 0.07.
+O valor de um algarismo é o algarismo multiplicado pelo valor de sua casa. Em 4,276 o 7 vale 7 centésimos, ou 0,07.
 
-The same digit has different values in different positions. A 3 in the tenths place is ten times a 3 in the hundredths place.
+O mesmo algarismo tem valores diferentes em posições diferentes. Um 3 na casa dos décimos vale dez vezes um 3 na casa dos centésimos.
 
-Expanded form writes a number as the sum of these place values.
+A forma expandida escreve um número como a soma desses valores posicionais.
 
-## Reading and Writing
+## Leitura e Escrita
 
-Read the whole part, then the decimal part as a single number named by its last place. 4.276 is four and two hundred seventy-six thousandths.
+Leia a parte inteira, depois a parte decimal como um único número nomeado por sua última casa. 4,276 é quatro inteiros e duzentos e setenta e seis milésimos.
 
-When writing from words, count the places named by the final word and fill any gaps with zeros.
+Ao escrever a partir das palavras, conte as casas nomeadas pela palavra final e preencha quaisquer lacunas com zeros.
 
-Aligning decimal points makes addition, subtraction and comparison reliable.
-
+Alinhar as vírgulas decimais torna a adição, a subtração e a comparação confiáveis.

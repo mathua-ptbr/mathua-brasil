@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find one year of value",
-    "section": "Value After One Year",
+    "label": "Encontrar o valor após um ano",
+    "section": "Valor após um ano",
     "subgoals": [
-      "Multiply the starting value by the rate",
-      "Subtract the loss",
-      "Confirm with the remaining percent"
+      "Multiplicar o valor inicial pela taxa",
+      "Subtrair a perda",
+      "Confirmar com a porcentagem restante"
     ]
   },
   {
-    "label": "Report the loss",
-    "section": "Finding the Loss",
+    "label": "Relatar a perda",
+    "section": "Encontrando a perda",
     "subgoals": [
-      "Subtract the new value from the old",
-      "Divide the loss by the starting value",
-      "Avoid dividing by the new value"
+      "Subtrair o novo valor do antigo",
+      "Dividir a perda pelo valor inicial",
+      "Evitar dividir pelo novo valor"
     ]
   },
   {
-    "label": "Repeat the annual loss",
-    "section": "Repeated Annual Loss",
+    "label": "Repetir a perda anual",
+    "section": "Perda anual repetida",
     "subgoals": [
-      "Apply the rate to the latest value",
-      "Track the shrinking base",
-      "Compare with the simple percent total"
+      "Aplicar a taxa ao valor mais recente",
+      "Acompanhar a base que diminui",
+      "Comparar com o total percentual simples"
     ]
   }
 ]

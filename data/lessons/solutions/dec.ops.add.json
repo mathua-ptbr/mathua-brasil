@@ -1,15 +1,15 @@
 {
   "concept": "dec.ops.add",
-  "setup": "You are adding [[a]] and [[b]].",
+  "setup": "Você está somando [[a]] e [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Keep the decimal points aligned — that is what makes the place values line up, and it is the whole trick to adding decimals."
+      "say": "Mantenha as vírgulas decimais alinhadas — é isso que faz os valores posicionais se alinharem, e é todo o segredo para somar decimais."
     },
     {
       "fact": "result",
-      "say": "Add the hundredths, carry if the column reaches 10, then the tenths, then the ones: [[a]] + [[b]] = [[result]]."
+      "say": "Some os centésimos, faça o reagrupamento se a coluna atingir 10, depois os décimos e, em seguida, as unidades: [[a]] + [[b]] = [[result]]."
     }
   ],
-  "answer": "The total is [[result]]."
+  "answer": "O total é [[result]]."
 }

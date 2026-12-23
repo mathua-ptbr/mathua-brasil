@@ -29,6 +29,8 @@ DONE_KP_TRACK3B = {
 }
 HEADING_RE = re.compile(r"^##\s+(.+?)\s*$", re.M)
 HEADING_LEVEL_RE = re.compile(r"^(#{1,4})\s+(.+?)\s*$", re.M)
+SECTION_DELIM_RE = re.compile(r"\\\\[()\[\]]|\\[()\[\]]|\$\$?")
+_LESSONS_BY_CID = None
 FENCE_RE = re.compile(r"^```[a-zA-Z0-9_-]*\n(.*?)\n```$", re.S)
 THINK_RE = re.compile(r"<think>.*?</think>\s*", re.S)
 LOCK = threading.Lock()
@@ -253,8 +255,10 @@ def apply_kp_payload(orig_data, payload_items, heading_map):
     for item, tr in zip(out, payload_items):
         item["label"] = tr["label"]
         item["subgoals"] = tr["subgoals"]
-        if heading_map and item.get("section") in heading_map:
-            item["section"] = heading_map[item["section"]]
+        if heading_map and item.get("section"):
+            mapped = resolve_heading(heading_map, item["section"])
+            if mapped is not None:
+                item["section"] = mapped
         if "visual" in tr and isinstance(item.get("visual"), dict):
             tv = tr["visual"]
             for k in ("title", "caption"):
@@ -422,10 +426,38 @@ def append_cache(cache_path, row):
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
+def norm_section_key(s):
+    return " ".join(SECTION_DELIM_RE.sub("", s).split())
+
+
+def resolve_lesson_sources(cid):
+    global _LESSONS_BY_CID
+    if _LESSONS_BY_CID is None:
+        m = {}
+        lp = ROOT / "data/lessons/lessons.json"
+        if lp.exists():
+            for row in json.loads(lp.read_text(encoding="utf-8")):
+                m.setdefault(row["concept_id"], []).append(row["source"])
+        _LESSONS_BY_CID = m
+    cands = []
+    for src in sorted(_LESSONS_BY_CID.get(cid, []), reverse=True):
+        cands.append((f"data/lessons/{src}", not src.startswith("authored/")))
+    cands.extend([
+        (f"data/lessons/authored/{cid}.md", False),
+        (f"data/lessons/teaching/{cid}.md", True),
+    ])
+    return cands
+
+
+def resolve_heading(heading_map, sec):
+    if sec in heading_map:
+        return heading_map[sec]
+    return heading_map.get(norm_section_key(sec))
+
+
 def get_heading_map(rel_kp, out_dir=None, ref="upstream-snapshot"):
     stem = pathlib.Path(rel_kp).stem
-    for subdir, is_teaching in (("authored", False), ("teaching", True)):
-        rel_md = f"data/lessons/{subdir}/{stem}.md"
+    for rel_md, is_multi_level in resolve_lesson_sources(stem):
         orig_md = qa.git_show(ref, rel_md)
         if orig_md is None:
             continue
@@ -435,17 +467,21 @@ def get_heading_map(rel_kp, out_dir=None, ref="upstream-snapshot"):
         if not tr_path.exists():
             continue
         pt_md = tr_path.read_text(encoding="utf-8")
-        if is_teaching:
+        if is_multi_level:
             oa, pa = extract_all_headings(orig_md), extract_all_headings(pt_md)
             if [lvl for lvl, _ in oa] != [lvl for lvl, _ in pa]:
                 raise RuntimeError(
                     f"Heading structure mismatch for {rel_md}: orig={heading_level_counts(orig_md)} vs pt={heading_level_counts(pt_md)}"
                 )
-            return {ot: pt for (_, ot), (_, pt) in zip(oa, pa)}
-        oh, ph = extract_headings(orig_md), extract_headings(pt_md)
-        if len(oh) != len(ph):
-            raise RuntimeError(f"Heading count mismatch for {rel_md}: orig={len(oh)} vs pt={len(ph)}")
-        return dict(zip(oh, ph))
+            pairs = [(ot, pt) for (_, ot), (_, pt) in zip(oa, pa)]
+        else:
+            oh, ph = extract_headings(orig_md), extract_headings(pt_md)
+            if len(oh) != len(ph):
+                raise RuntimeError(f"Heading count mismatch for {rel_md}: orig={len(oh)} vs pt={len(ph)}")
+            pairs = list(zip(oh, ph))
+        hmap = {norm_section_key(ot): pt for ot, pt in pairs}
+        hmap.update({ot: pt for ot, pt in pairs})
+        return hmap
     return {}
 
 
@@ -538,9 +574,10 @@ def sync_kp_sections(prefix, ref="upstream-snapshot", out_dir="", dry_run=False)
             sec = oi.get("section")
             if not sec:
                 continue
-            if sec in hmap:
-                if ci.get("section") != hmap[sec]:
-                    ci["section"] = hmap[sec]
+            mapped = resolve_heading(hmap, sec)
+            if mapped is not None:
+                if ci.get("section") != mapped:
+                    ci["section"] = mapped
                     updated_items += 1
                     changed = True
             else:

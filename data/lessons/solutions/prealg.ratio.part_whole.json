@@ -1,19 +1,19 @@
 {
   "concept": "prealg.ratio.part_whole",
-  "setup": "The part-to-whole ratio is [[ratio_part]]:[[ratio_whole]], with scale factor [[scale]].",
+  "setup": "A razão parte-todo é [[ratio_part]]:[[ratio_whole]], com fator de escala [[scale]].",
   "steps": [
     {
       "fact": "ratio_part",
-      "say": "The part is [[ratio_part]] ratio parts."
+      "say": "A parte corresponde a [[ratio_part]] partes da razão."
     },
     {
       "fact": "ratio_whole",
-      "say": "The whole is [[ratio_whole]] ratio parts."
+      "say": "O todo corresponde a [[ratio_whole]] partes da razão."
     },
     {
       "fact": "scale",
-      "say": "The scale factor is [[scale]], so the part is [[part]] and the whole is [[whole]]."
+      "say": "O fator de escala é [[scale]], então a parte é [[part]] e o todo é [[whole]]."
     }
   ],
-  "answer": "The requested value is [[answer]]."
+  "answer": "O valor solicitado é [[answer]]."
 }

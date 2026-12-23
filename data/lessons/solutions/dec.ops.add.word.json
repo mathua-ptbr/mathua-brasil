@@ -1,15 +1,15 @@
 {
   "concept": "dec.ops.add.word",
-  "setup": "You are buying [[n]] things: [[items]].",
+  "setup": "Você está comprando [[n]] itens: [[items]].",
   "steps": [
     {
       "fact": "list",
-      "say": "Add the prices, lining up the decimal points first: [[list]]."
+      "say": "Some os preços, alinhando primeiro as vírgulas decimais: [[list]]."
     },
     {
       "fact": "total",
-      "say": "Adding them gives $[[total]], which is the total cost to two decimal places."
+      "say": "Somando-os, obtém-se $[[total]], que é o custo total com duas casas decimais."
     }
   ],
-  "answer": "The total cost is $[[total]]."
+  "answer": "O custo total é $[[total]]."
 }

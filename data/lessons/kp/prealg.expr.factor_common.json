@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the greatest common factor",
-    "section": "Finding the Greatest Common Factor",
+    "label": "Encontrar o máximo divisor comum",
+    "section": "Encontrando o máximo divisor comum",
     "subgoals": [
-      "List shared divisors of the coefficients",
-      "Take the smallest shared power of each variable",
-      "Confirm the factor divides every term"
+      "Listar os divisores comuns dos coeficientes",
+      "Tomar a menor potência comum de cada variável",
+      "Confirmar que o fator divide todos os termos"
     ]
   },
   {
-    "label": "Factor two terms",
-    "section": "Factoring Two Terms",
+    "label": "Fatorar dois termos",
+    "section": "Colocando em evidência dois termos",
     "subgoals": [
-      "Divide each term by the factor",
-      "Write the factor outside the bracket",
-      "Keep a 1 where a term equals the factor"
+      "Dividir cada termo pelo fator",
+      "Escrever o fator fora dos parênteses",
+      "Manter um 1 onde um termo é igual ao fator"
     ]
   },
   {
-    "label": "Check by distributing",
-    "section": "Checking by Distributing",
+    "label": "Verificar pela propriedade distributiva",
+    "section": "Conferindo pela distribuição",
     "subgoals": [
-      "Multiply the factor by each term",
-      "Compare with the starting expression",
-      "Hunt for a sign error"
+      "Multiplicar o fator por cada termo",
+      "Comparar com a expressão inicial",
+      "Procurar um erro de sinal"
     ]
   }
 ]

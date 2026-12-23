@@ -1,26 +1,25 @@
-# Dimensional Analysis
+# Análise Dimensional
 
-## Conversion Factors
+## Fatores de Conversão
 
-A conversion factor is a ratio equal to one, such as 12 inches over 1 foot. Multiplying by it changes units without changing the amount.
+Um fator de conversão é uma razão igual a um, como 12 polegadas sobre 1 pé. Multiplicar por ele muda as unidades sem mudar a quantidade.
 
-Write the factor so the unwanted unit cancels. The unit that remains is the unit of the answer.
+Escreva o fator de modo que a unidade indesejada se cancele. A unidade que permanece é a unidade da resposta.
 
-Conversion factors can be chained when no single factor connects the starting and ending units.
+Os fatores de conversão podem ser encadeados quando nenhum fator isolado conecta as unidades de partida e de chegada.
 
-## Chaining Factors
+## Encadeando Fatores
 
-Multiply the given quantity by each factor in turn, cancelling units as you go. Only the final unit should remain.
+Multiplique a quantidade dada por cada fator, um após o outro, cancelando as unidades à medida que avança. Apenas a unidade final deve permanecer.
 
-For minutes to seconds through hours, use 60 minutes per hour and 60 seconds per minute, arranging each so the previous unit cancels.
+Para converter minutos em segundos passando por horas, use 60 minutos por hora e 60 segundos por minuto, organizando cada um de modo que a unidade anterior se cancele.
 
-Keep the numbers in exact form until the final step, then compute and round only if the problem asks.
+Mantenha os números na forma exata até a etapa final; depois, calcule e arredonde apenas se o problema pedir.
 
-## Checking a Conversion
+## Verificando uma Conversão
 
-Estimate the size of the answer before computing. Converting to a smaller unit should give a larger number.
+Estime o tamanho da resposta antes de calcular. Converter para uma unidade menor deve resultar em um número maior.
 
-A conversion that makes a large quantity smaller when the unit also became smaller is a sign that a factor was inverted.
+Uma conversão que torna uma quantidade grande menor quando a unidade também ficou menor é sinal de que um fator foi invertido.
 
-Label every step with units; the cancellation pattern is the proof that the setup is correct.
-
+Rotule cada etapa com as unidades; o padrão de cancelamento é a prova de que a montagem está correta.

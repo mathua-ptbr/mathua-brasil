@@ -1,15 +1,15 @@
 {
   "concept": "prealg.measure.area_units",
-  "setup": "Convert [[quantity]] square units using the factor [[factor]].",
+  "setup": "Converta [[quantity]] unidades quadradas usando o fator [[factor]].",
   "steps": [
     {
       "fact": "quantity",
-      "say": "Multiply the quantity [[quantity]] by the factor for square units."
+      "say": "Multiplique a quantidade [[quantity]] pelo fator para unidades quadradas."
     },
     {
       "fact": "factor",
-      "say": "A square unit conversion squares the linear factor, which gives [[factor]]."
+      "say": "Uma conversão de unidades quadradas eleva o fator linear ao quadrado, o que dá [[factor]]."
     }
   ],
-  "answer": "The converted area is [[answer]]."
+  "answer": "A área convertida é [[answer]]."
 }

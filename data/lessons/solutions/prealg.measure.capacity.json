@@ -1,15 +1,15 @@
 {
   "concept": "prealg.measure.capacity",
-  "setup": "Convert [[quantity]] units using the factor [[factor]].",
+  "setup": "Converta [[quantity]] unidades usando o fator [[factor]].",
   "steps": [
     {
       "fact": "quantity",
-      "say": "Multiply the quantity [[quantity]] by the conversion factor."
+      "say": "Multiplique a quantidade [[quantity]] pelo fator de conversão."
     },
     {
       "fact": "factor",
-      "say": "The factor from the smaller unit to the larger unit, or the reverse, is [[factor]]."
+      "say": "O fator da unidade menor para a unidade maior, ou o inverso, é [[factor]]."
     }
   ],
-  "answer": "The converted quantity is [[answer]]."
+  "answer": "A quantidade convertida é [[answer]]."
 }

@@ -1,15 +1,15 @@
 {
   "concept": "prealg.exp.expanded_form",
-  "setup": "Evaluate the power with base [[base]] and exponent [[exponent]].",
+  "setup": "Calcule a potência com base [[base]] e expoente [[exponent]].",
   "steps": [
     {
       "fact": "base",
-      "say": "The base [[base]] is written as a repeated factor."
+      "say": "A base [[base]] é escrita como um fator repetido."
     },
     {
       "fact": "exponent",
-      "say": "It appears [[exponent]] times, then the factors are multiplied."
+      "say": "Ela aparece [[exponent]] vezes, e então os fatores são multiplicados."
     }
   ],
-  "answer": "The value is [[answer]]."
+  "answer": "O valor é [[answer]]."
 }

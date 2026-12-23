@@ -1,29 +1,29 @@
 [
   {
-    "label": "A Common Form",
-    "section": "A Common Form",
+    "label": "Uma Forma Comum",
+    "section": "Uma Forma Comum",
     "subgoals": [
-      "Rational numbers can be written as fractions, decimals or integers.",
-      "Decimals compare place by place.",
-      "Negative numbers are ordered in reverse: -5 is less than -2 even though 5 is greater than 2."
+      "Números racionais podem ser escritos como frações, decimais ou inteiros.",
+      "Decimais se comparam casa por casa.",
+      "Números negativos são ordenados de forma inversa: -5 é menor que -2, embora 5 seja maior que 2."
     ]
   },
   {
-    "label": "Comparing Pairs",
-    "section": "Comparing Pairs",
+    "label": "Comparando Pares",
+    "section": "Comparando Pares",
     "subgoals": [
-      "On a number line, the number farther left is smaller.",
-      "For -3/4 and -0.",
-      "A quick benchmark such as zero, one half or one can often settle a comparison without exact conversion."
+      "Na reta numérica, o número mais à esquerda é menor.",
+      "Para -3/4 e -0.",
+      "Uma referência rápida, como zero, um meio ou um, muitas vezes resolve uma comparação sem conversão exata."
     ]
   },
   {
-    "label": "Ordering Lists",
-    "section": "Ordering Lists",
+    "label": "Ordenando Listas",
+    "section": "Ordenando Listas",
     "subgoals": [
-      "Sort a list by repeatedly comparing neighbours, or place every number on a sketch of the number line.",
-      "Check the final order by reading from left to right.",
-      "Ordering is the first step in finding a median, a range or a solution interval."
+      "Ordene uma lista comparando vizinhos repetidamente, ou coloque cada número em um esboço da reta numérica.",
+      "Confira a ordem final lendo da esquerda para a direita.",
+      "A ordenação é o primeiro passo para encontrar uma mediana, uma amplitude ou um intervalo de solução."
     ]
   }
 ]

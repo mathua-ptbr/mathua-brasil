@@ -1,11 +1,11 @@
 {
   "concept": "pct.convert.to_dec",
-  "setup": "You are converting [[p]]% to a decimal.",
+  "setup": "Você está convertendo [[p]]% para um decimal.",
   "steps": [
     {
       "fact": "p",
-      "say": "Percent means out of a hundred, so dividing by 100 is the conversion: [[p]]/100 = [[dec]]."
+      "say": "Por cento significa em cada cem, então dividir por 100 é a conversão: [[p]]/100 = [[dec]]."
     }
   ],
-  "answer": "So [[p]]% is the decimal [[dec]]."
+  "answer": "Portanto, [[p]]% é o decimal [[dec]]."
 }

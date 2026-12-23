@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition of proportion",
-    "section": "Use the Definition of Proportion",
+    "label": "Definição de proporção",
+    "section": "Usar a definição de proporção",
     "subgoals": [
-      "Set two ratios equal",
-      "Identify the four terms",
-      "State the proportion"
+      "Igualar duas razões",
+      "Identificar os quatro termos",
+      "Enunciar a proporção"
     ]
   },
   {
-    "label": "Proportion",
-    "section": "Proportion",
+    "label": "Proporção",
+    "section": "Proporção",
     "subgoals": [
-      "Recognize a proportion in a problem",
-      "Write the two equal ratios",
-      "Prepare to solve"
+      "Reconhecer uma proporção em um problema",
+      "Escrever as duas razões iguais",
+      "Preparar para resolver"
     ]
   },
   {
-    "label": "Cross products",
-    "section": "Cross Products of a Proportion",
+    "label": "Produtos cruzados",
+    "section": "Produtos cruzados de uma proporção",
     "subgoals": [
-      "Multiply across the equals sign",
-      "Set the products equal",
-      "Solve for the unknown"
+      "Multiplicar em cruz no sinal de igual",
+      "Igualar os produtos",
+      "Resolver para o valor desconhecido"
     ]
   }
 ]

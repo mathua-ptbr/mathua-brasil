@@ -1,29 +1,29 @@
 [
   {
-    "label": "Divide decimals",
-    "section": "Divide Decimals",
+    "label": "Dividir decimais",
+    "section": "Dividir decimais",
     "subgoals": [
-      "Make the divisor a whole number",
-      "Move the decimal point in both",
-      "Divide as with whole numbers"
+      "Transformar o divisor em um número inteiro",
+      "Deslocar a vírgula decimal em ambos",
+      "Dividir como com números inteiros"
     ]
   },
   {
-    "label": "Divide by a whole number",
-    "section": "Divide a decimal by a whole number.",
+    "label": "Dividir por um número inteiro",
+    "section": "Dividir um decimal por um número inteiro.",
     "subgoals": [
-      "Place the decimal point in the quotient",
-      "Divide digit by digit",
-      "Bring down digits"
+      "Colocar a vírgula decimal no quociente",
+      "Dividir dígito por dígito",
+      "Baixar os dígitos"
     ]
   },
   {
-    "label": "Divide by another decimal",
-    "section": "Divide a Decimal by Another Decimal",
+    "label": "Dividir por outro decimal",
+    "section": "Dividir um decimal por outro decimal",
     "subgoals": [
-      "Shift both decimal points",
-      "Divide normally",
-      "Check by multiplying back"
+      "Deslocar as duas vírgulas decimais",
+      "Dividir normalmente",
+      "Conferir multiplicando de volta"
     ]
   }
 ]

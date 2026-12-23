@@ -1,19 +1,19 @@
-# Depreciation as a percent decrease
+# Depreciação como redução percentual
 
-## Value After One Year
+## Valor após um ano
 
-Depreciation is a percent decrease applied to the value of an object. The loss is the rate multiplied by the starting value. A car worth 18,000 dollars that loses 15 percent in a year loses \\(0.15 \\times 18000 = 2700\\) dollars.
+A depreciação é uma redução percentual aplicada ao valor de um objeto. A perda é a taxa multiplicada pelo valor inicial. Um carro que vale 18.000 dólares e perde 15 por cento em um ano perde \\(0,15 \\times 18000 = 2700\\) dólares.
 
-Subtract the loss from the starting value to find the new value, which is 15,300 dollars. Equivalently, multiply by 0.85, since the car keeps 85 percent of its value. Both routes give the same answer when the arithmetic is correct.
+Subtraia a perda do valor inicial para encontrar o novo valor, que é 15.300 dólares. De forma equivalente, multiplique por 0,85, pois o carro mantém 85 por cento do seu valor. Os dois caminhos dão a mesma resposta quando a aritmética está correta.
 
-## Finding the Loss
+## Encontrando a perda
 
-The loss is the difference between the two values. From 18,000 down to 15,300 the loss is 2,700 dollars. Reporting a loss as a percent means dividing it by the starting value, not by the new value: \\(2700 \\div 18000 = 0.15\\).
+A perda é a diferença entre os dois valores. De 18.000 para 15.300, a perda é de 2.700 dólares. Expressar uma perda como porcentagem significa dividi-la pelo valor inicial, e não pelo novo valor: \\(2700 \\div 18000 = 0,15\\).
 
-Divide by the new value and the result is about 17.6 percent, which overstates the decline. The starting value is always the base of a percent decrease.
+Divida pelo novo valor e o resultado é cerca de 17,6 por cento, o que superestima a queda. O valor inicial é sempre a base de uma redução percentual.
 
-## Repeated Annual Loss
+## Perda anual repetida
 
-A second year of 15 percent applies to the value at the start of that year, not to the original price. The second loss is \\(0.15 \\times 15300 = 2295\\) dollars, leaving 13,005 dollars.
+Um segundo ano de 15 por cento aplica-se ao valor no início daquele ano, e não ao preço original. A segunda perda é \\(0,15 \\times 15300 = 2295\\) dólares, restando 13.005 dólares.
 
-Two annual losses of 15 percent do not total 30 percent. Thirty percent of 18,000 would be 5,400, while the actual two year loss is 4,995. The shrinking base makes each later loss smaller than the one before it.
+Duas perdas anuais de 15 por cento não totalizam 30 por cento. Trinta por cento de 18.000 seria 5.400, enquanto a perda real em dois anos é 4.995. A base que encolhe faz com que cada perda posterior seja menor que a anterior.

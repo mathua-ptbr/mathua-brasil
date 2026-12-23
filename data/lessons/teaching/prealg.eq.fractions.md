@@ -1,26 +1,25 @@
-# Equations with Fractional Coefficients
+# Equações com Coeficientes Fracionários
 
-## The Fractional Coefficient
+## O Coeficiente Fracionário
 
-A coefficient such as one third means the variable is divided by three. Multiplying both sides by three undoes it.
+Um coeficiente como um terço significa que a variável está dividida por três. Multiplicar ambos os lados por três desfaz essa divisão.
 
-The reciprocal of a fraction is its flip. Multiplying a fraction by its reciprocal gives one, which isolates the variable.
+O inverso de uma fração é a fração de cabeça para baixo. Multiplicar uma fração pelo seu inverso resulta em um, o que isola a variável.
 
-Keep the equation balanced: whatever operation clears the fraction on one side must be applied to the other side.
+Mantenha a equação equilibrada: qualquer operação que elimine a fração de um lado deve ser aplicada ao outro lado.
 
-## Clearing Denominators
+## Eliminando os Denominadores
 
-When several fractions appear, multiply every term by the least common denominator. This turns the equation into one with whole-number coefficients.
+Quando várias frações aparecem, multiplique cada termo pelo menor denominador comum. Isso transforma a equação em uma com coeficientes inteiros.
 
-For x/2 + x/3 = 5, multiply by 6 to get 3x + 2x = 30, so x = 6. The result can be checked in the original equation.
+Para x/2 + x/3 = 5, multiplique por 6 para obter 3x + 2x = 30, logo x = 6. O resultado pode ser verificado na equação original.
 
-Clearing denominators is a convenience, not a requirement. The same solution comes from working with the fractions directly.
+Eliminar os denominadores é uma conveniência, não uma obrigação. A mesma solução é obtida trabalhando diretamente com as frações.
 
-## Checking the Solution
+## Verificando a Solução
 
-Substitute the answer into the original equation and simplify both sides independently. The two sides must agree exactly.
+Substitua a resposta na equação original e simplifique os dois lados independentemente. Os dois lados devem coincidir exatamente.
 
-A fractional answer is acceptable. Reduce it and, when a decimal is requested, give enough places to show the value.
+Uma resposta fracionária é aceitável. Reduza-a à forma irredutível e, quando um decimal for solicitado, apresente casas suficientes para mostrar o valor.
 
-If the check fails, look for a sign error or a term that was not multiplied by the common denominator.
-
+Se a verificação falhar, procure um erro de sinal ou um termo que não foi multiplicado pelo denominador comum.

@@ -1,19 +1,19 @@
-# Dividing by a decimal
+# Divisão por um decimal
 
-## Scaling the divisor
+## Ajustando o divisor
 
-A decimal divisor can be removed by multiplying both the divisor and the dividend by the same power of ten. The quotient does not change because the division is equivalent to multiplying the fraction by 10/10.
+Um divisor decimal pode ser eliminado multiplicando tanto o divisor quanto o dividendo pela mesma potência de dez. O quociente não muda, pois a divisão é equivalente a multiplicar a fração por 10/10.
 
-Choose the power of ten that makes the divisor a whole number. For a divisor with one decimal place, multiply both numbers by 10. For two places, multiply by 100.
+Escolha a potência de dez que transforma o divisor em um número inteiro. Para um divisor com uma casa decimal, multiplique ambos os números por 10. Para duas casas, multiplique por 100.
 
-## Performing the division
+## Realizando a divisão
 
-After scaling, divide the whole-number dividend by the whole-number divisor. Keep track of the decimal point in the dividend if it has one. The quotient is the same as the original problem.
+Após o ajuste, divida o dividendo inteiro pelo divisor inteiro. Acompanhe a vírgula decimal no dividendo, caso ele tenha uma. O quociente é o mesmo do problema original.
 
-Estimate before dividing. If the divisor is about 2 and the dividend is about 40, the quotient should be about 20. An answer far from the estimate signals a place-value error.
+Estime antes de dividir. Se o divisor é aproximadamente 2 e o dividendo é aproximadamente 40, o quociente deve ser aproximadamente 20. Uma resposta muito distante da estimativa indica um erro de valor posicional.
 
-## Checking the quotient
+## Conferindo o quociente
 
-Multiply the quotient by the original divisor to recover the dividend. This check uses the inverse operation and catches most arithmetic mistakes.
+Multiplique o quociente pelo divisor original para recuperar o dividendo. Essa conferência usa a operação inversa e detecta a maioria dos erros aritméticos.
 
-A second check is to compare the size of the quotient with the size of the dividend. Dividing by a number below 1 makes the quotient larger than the dividend.
+Uma segunda conferência é comparar o tamanho do quociente com o tamanho do dividendo. Dividir por um número menor que 1 torna o quociente maior que o dividendo.

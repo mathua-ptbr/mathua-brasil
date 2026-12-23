@@ -1,19 +1,19 @@
 {
   "concept": "prealg.ineq.word",
-  "setup": "This is a [[context]] problem. The fixed amount is [[fixed]] and the repeated amount is [[rate]].",
+  "setup": "Este é um problema de [[context]]. O valor fixo é [[fixed]] e o valor repetido é [[rate]].",
   "steps": [
     {
       "fact": "inequality",
-      "say": "Let x be the unknown. The inequality is \\([[inequality]]\\)."
+      "say": "Seja x o valor desconhecido. A inequação é \\([[inequality]]\\)."
     },
     {
       "fact": "solve_step",
-      "say": "Subtract [[fixed]] from both sides: \\([[solve_step]]\\)."
+      "say": "Subtraia [[fixed]] de ambos os lados: \\([[solve_step]]\\)."
     },
     {
       "fact": "division",
-      "say": "Divide by [[rate]]: \\([[division]]\\)."
+      "say": "Divida por [[rate]]: \\([[division]]\\)."
     }
   ],
-  "answer": "The [[ask]] whole number is [[answer]]."
+  "answer": "O número inteiro [[ask]] é [[answer]]."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the absolute difference",
-    "section": "Find the absolute difference",
+    "label": "Encontre a diferença absoluta",
+    "section": "Encontre a diferença absoluta",
     "subgoals": [
-      "Subtract the measured and accepted values",
-      "Take the absolute value",
-      "Treat an overestimate and an underestimate alike"
+      "Subtraia o valor medido do valor aceito",
+      "Tome o valor absoluto",
+      "Trate uma superestimação e uma subestimação da mesma forma"
     ]
   },
   {
-    "label": "Divide by the accepted value",
-    "section": "Divide by the accepted value",
+    "label": "Divida pelo valor aceito",
+    "section": "Divida pelo valor aceito",
     "subgoals": [
-      "Use the accepted value as the reference",
-      "Multiply by 100",
-      "Write the rate as a percent"
+      "Use o valor aceito como referência",
+      "Multiplique por 100",
+      "Escreva a taxa como porcentagem"
     ]
   },
   {
-    "label": "Interpret the result",
-    "section": "Interpret the result",
+    "label": "Interprete o resultado",
+    "section": "Interprete o resultado",
     "subgoals": [
-      "Read the percent as a miss of the accepted value",
-      "Keep the answer positive",
-      "Distinguish percent error from percent change"
+      "Leia a porcentagem como um desvio em relação ao valor aceito",
+      "Mantenha a resposta positiva",
+      "Distinga erro percentual de variação percentual"
     ]
   }
 ]

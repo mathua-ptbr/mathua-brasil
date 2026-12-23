@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to variables",
-    "section": "Introduction to Variables",
+    "label": "Introdução às variáveis",
+    "section": "Introdução às Variáveis",
     "subgoals": [
-      "Recognize a variable as a placeholder",
-      "Read expressions with variables",
-      "Choose a letter for an unknown"
+      "Reconhecer uma variável como um espaço reservado",
+      "Ler expressões com variáveis",
+      "Escolher uma letra para um valor desconhecido"
     ]
   },
   {
-    "label": "Algebraic expressions",
-    "section": "Algebraic Expressions",
+    "label": "Expressões algébricas",
+    "section": "Expressões Algébricas",
     "subgoals": [
-      "Build an expression from a phrase",
-      "Identify terms and coefficients",
-      "Evaluate when values are given"
+      "Construir uma expressão a partir de uma frase",
+      "Identificar termos e coeficientes",
+      "Calcular o valor quando os valores são dados"
     ]
   },
   {
-    "label": "Evaluating with exponents and radicals",
-    "section": "Evaluating Expressions with Exponents, Absolute Value, and Radicals",
+    "label": "Cálculo com expoentes e radicais",
+    "section": "Calculando o Valor de Expressões com Expoentes, Valor Absoluto e Radicais",
     "subgoals": [
-      "Apply exponents to the variable",
-      "Handle absolute values",
-      "Evaluate radicals"
+      "Aplicar expoentes à variável",
+      "Trabalhar com valores absolutos",
+      "Calcular radicais"
     ]
   }
 ]

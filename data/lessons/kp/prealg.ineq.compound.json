@@ -1,29 +1,29 @@
 [
   {
-    "label": "Trap a variable between bounds",
-    "section": "Between Two Bounds",
+    "label": "Prender uma variável entre limites",
+    "section": "Entre dois limites",
     "subgoals": [
-      "Apply each operation to all three parts",
-      "Keep the inequality directions",
-      "Write the result as one interval"
+      "Aplicar cada operação às três partes",
+      "Manter os sentidos das desigualdades",
+      "Escrever o resultado como um único intervalo"
     ]
   },
   {
-    "label": "Read endpoint symbols",
-    "section": "Including the Endpoints",
+    "label": "Ler os símbolos dos extremos",
+    "section": "Incluindo os extremos",
     "subgoals": [
-      "Distinguish strict from inclusive signs",
-      "Decide whether each endpoint counts",
-      "Measure the interval length"
+      "Distinguir os sinais estritos dos inclusivos",
+      "Decidir se cada extremo conta",
+      "Medir o comprimento do intervalo"
     ]
   },
   {
-    "label": "Count integers in an interval",
-    "section": "Counting Integers in an Interval",
+    "label": "Contar inteiros em um intervalo",
+    "section": "Contando inteiros em um intervalo",
     "subgoals": [
-      "List the integers from the bounds",
-      "Add one for the inclusive endpoint",
-      "Adjust the count for strict signs"
+      "Listar os inteiros a partir dos limites",
+      "Somar um para o extremo inclusivo",
+      "Ajustar a contagem para os sinais estritos"
     ]
   }
 ]

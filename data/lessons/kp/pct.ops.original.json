@@ -1,29 +1,29 @@
 [
   {
-    "label": "Recovering after an increase",
-    "section": "Recovering after an increase",
+    "label": "Recuperando após um aumento",
+    "section": "Recuperando após um aumento",
     "subgoals": [
-      "Write an increase of p percent as the multiplier 1 + p/100.",
-      "Divide the new amount by the multiplier.",
-      "Check that the recovered amount is smaller than the new amount."
+      "Escrever um aumento de p por cento como o fator multiplicativo 1 + p/100.",
+      "Dividir o novo valor pelo fator multiplicativo.",
+      "Verificar que o valor recuperado é menor que o novo valor."
     ]
   },
   {
-    "label": "Recovering after a decrease",
-    "section": "Recovering after a decrease",
+    "label": "Recuperando após uma redução",
+    "section": "Recuperando após uma redução",
     "subgoals": [
-      "Write a decrease of p percent as the multiplier 1 - p/100.",
-      "Divide the new amount by the multiplier.",
-      "Check that the recovered amount is larger than the new amount."
+      "Escrever uma redução de p por cento como o fator multiplicativo 1 - p/100.",
+      "Dividir o novo valor pelo fator multiplicativo.",
+      "Verificar que o valor recuperado é maior que o novo valor."
     ]
   },
   {
-    "label": "Checking the result",
-    "section": "Checking the result",
+    "label": "Conferindo o resultado",
+    "section": "Conferindo o resultado",
     "subgoals": [
-      "Apply the original percent change to the recovered amount.",
-      "Compare the result with the stated new amount.",
-      "Identify the error when the percentage was applied to the new amount."
+      "Aplicar a variação percentual original ao valor recuperado.",
+      "Comparar o resultado com o novo valor informado.",
+      "Identificar o erro quando a porcentagem foi aplicada ao novo valor."
     ]
   }
 ]

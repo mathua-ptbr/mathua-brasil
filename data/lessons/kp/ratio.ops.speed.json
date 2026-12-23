@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find distance from rate",
-    "section": "Distance From Rate and Time",
+    "label": "Encontrar a distância a partir da taxa",
+    "section": "Distância a partir da taxa e do tempo",
     "subgoals": [
-      "Convert time to hours",
-      "Multiply rate by time",
-      "Keep the units consistent"
+      "Converter o tempo para horas",
+      "Multiplicar a taxa pelo tempo",
+      "Manter as unidades consistentes"
     ]
   },
   {
-    "label": "Find time from distance",
-    "section": "Time From Distance and Speed",
+    "label": "Encontrar o tempo a partir da distância",
+    "section": "Tempo a partir da distância e da velocidade",
     "subgoals": [
-      "Divide distance by speed",
-      "Rearrange the rate relationship",
-      "Check the time looks reasonable"
+      "Dividir a distância pela velocidade",
+      "Reorganizar a relação da taxa",
+      "Verificar se o tempo parece razoável"
     ]
   },
   {
-    "label": "Find speed from a trip",
-    "section": "Speed From Distance and Time",
+    "label": "Encontrar a velocidade a partir de um percurso",
+    "section": "Velocidade a partir da distância e do tempo",
     "subgoals": [
-      "Divide total distance by total time",
-      "Avoid averaging the speeds",
-      "Attach the correct units"
+      "Dividir a distância total pelo tempo total",
+      "Evitar tirar a média das velocidades",
+      "Anexar as unidades corretas"
     ]
   }
 ]

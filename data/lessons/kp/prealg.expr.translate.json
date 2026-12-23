@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the operations",
-    "section": "Identify the operations",
+    "label": "Identifique as operações",
+    "section": "Identifique as operações",
     "subgoals": [
-      "Match words to operations",
-      "Use a variable for the unknown",
-      "Keep the numbers with their operations"
+      "Relacione as palavras às operações",
+      "Use uma variável para o valor desconhecido",
+      "Mantenha os números com suas operações"
     ]
   },
   {
-    "label": "Keep the order of subtraction and division",
-    "section": "Keep the order of subtraction and division",
+    "label": "Mantenha a ordem da subtração e da divisão",
+    "section": "Mantenha a ordem da subtração e da divisão",
     "subgoals": [
-      "Read 'less than' as a reversal",
-      "Put the first-named number first in a quotient",
-      "Do not swap the terms"
+      "Leia 'menos que' como uma inversão",
+      "Coloque o primeiro número citado em primeiro lugar no quociente",
+      "Não troque os termos de lugar"
     ]
   },
   {
-    "label": "Use grouping for a difference or sum",
-    "section": "Use grouping for a difference or sum",
+    "label": "Use agrupamento para uma diferença ou soma",
+    "section": "Use agrupamento para uma diferença ou soma",
     "subgoals": [
-      "Parenthesize the difference or sum",
-      "Apply the multiplier to the whole group",
-      "Test the expression with a value"
+      "Coloque a diferença ou a soma entre parênteses",
+      "Aplique o multiplicador ao grupo inteiro",
+      "Teste a expressão com um valor"
     ]
   }
 ]

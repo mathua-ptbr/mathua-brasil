@@ -1,15 +1,15 @@
 {
   "concept": "ratio.ops.similar_figures",
-  "setup": "Two similar figures have corresponding sides [[a]] and [[b]], and another side measures [[c]].",
+  "setup": "Duas figuras semelhantes têm lados correspondentes [[a]] e [[b]], e outro lado mede [[c]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Match each side with its corresponding side and write the proportion."
+      "say": "Relacione cada lado com seu lado correspondente e escreva a proporção."
     },
     {
       "fact": "b",
-      "say": "Scale from the figure with side [[a]] to the figure with side [[b]]."
+      "say": "Faça a escala da figura com lado [[a]] para a figura com lado [[b]]."
     }
   ],
-  "answer": "The missing measurement is [[answer]]."
+  "answer": "A medida que falta é [[answer]]."
 }

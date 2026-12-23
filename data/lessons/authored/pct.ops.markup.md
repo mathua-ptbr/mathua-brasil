@@ -1,33 +1,33 @@
-# Markup and selling price
+# Markup e preço de venda
 
-A markup is an amount a store adds to its cost before selling an item. The selling price is the cost plus the markup. Markup is calculated from the cost, so the cost is the whole.
+Um markup é um valor que uma loja acrescenta ao seu custo antes de vender um item. O preço de venda é o custo mais o markup. O markup é calculado a partir do custo, então o custo é o todo.
 
-## Markup is added to cost
+## O markup é acrescentado ao custo
 
-The selling price has two parts:
-
-\[
-\text{selling price} = \text{cost} + \text{markup}.
-\]
-
-A store that buys an item for \(\$80\) and marks it up by \(25\%\) adds a markup to that \(\$80\).
-
-## Find the markup
-
-The markup is the markup rate multiplied by the cost:
+O preço de venda tem duas partes:
 
 \[
-\text{markup} = 0.25 \times 80 = 20.
+\text{preço de venda} = \text{custo} + \text{markup}.
 \]
 
-The markup is \(\$20\). The rate is applied to the cost, not to the selling price. Applying it to the selling price would be a margin calculation, which is a different question.
+Uma loja que compra um item por \(\$80\) e aplica um markup de \(25\%\) acrescenta um markup a esses \(\$80\).
 
-## Add to get the selling price
+## Encontre o markup
 
-Add the markup to the cost:
+O markup é a taxa de markup multiplicada pelo custo:
+
+\[
+\text{markup} = 0{,}25 \times 80 = 20.
+\]
+
+O markup é \(\$20\). A taxa é aplicada ao custo, não ao preço de venda. Aplicá-la ao preço de venda seria um cálculo de margem, que é uma questão diferente.
+
+## Some para obter o preço de venda
+
+Some o markup ao custo:
 
 \[
 80 + 20 = 100.
 \]
 
-The selling price is \(\$100\). A positive markup rate always makes the selling price greater than the cost. Check the answer by subtracting the cost from the selling price: \(100 - 80 = 20\), which is \(25\%\) of the cost.
+O preço de venda é \(\$100\). Uma taxa de markup positiva sempre faz o preço de venda ser maior que o custo. Confira a resposta subtraindo o custo do preço de venda: \(100 - 80 = 20\), que é \(25\%\) do custo.

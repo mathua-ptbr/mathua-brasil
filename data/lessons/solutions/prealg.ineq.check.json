@@ -1,15 +1,15 @@
 {
   "concept": "prealg.ineq.check",
-  "setup": "Test x = [[x]] in the inequality built from [[a]], [[b]] and [[c]].",
+  "setup": "Teste x = [[x]] na inequação construída a partir de [[a]], [[b]] e [[c]].",
   "steps": [
     {
       "fact": "x",
-      "say": "Substitute [[x]] for x."
+      "say": "Substitua [[x]] no lugar de x."
     },
     {
       "fact": "a",
-      "say": "Evaluate the left side and compare it with the right side."
+      "say": "Calcule o valor do lado esquerdo e compare-o com o lado direito."
     }
   ],
-  "answer": "The answer is [[answer]], where 1 means yes and 0 means no."
+  "answer": "A resposta é [[answer]], em que 1 significa sim e 0 significa não."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Writing and reducing",
-    "section": "Writing and reducing",
+    "label": "Escrever e reduzir",
+    "section": "Escrita e redução",
     "subgoals": [
-      "Write three quantities in the stated order.",
-      "Divide all three terms by their greatest common factor.",
-      "Recognize when a three-term ratio is fully reduced."
+      "Escrever três quantidades na ordem indicada.",
+      "Dividir os três termos pelo máximo divisor comum.",
+      "Reconhecer quando uma razão de três termos está totalmente reduzida."
     ]
   },
   {
-    "label": "Scaling to a total",
-    "section": "Scaling to a total",
+    "label": "Escalar para um total",
+    "section": "Escalonamento para um total",
     "subgoals": [
-      "Add the ratio parts to find the number of parts.",
-      "Divide the total by the number of parts to find one part.",
-      "Multiply each ratio term by the value of one part."
+      "Somar as partes da razão para encontrar o número de partes.",
+      "Dividir o total pelo número de partes para encontrar o valor de uma parte.",
+      "Multiplicar cada termo da razão pelo valor de uma parte."
     ]
   },
   {
-    "label": "Checking the parts",
-    "section": "Checking the parts",
+    "label": "Conferir as partes",
+    "section": "Conferindo as partes",
     "subgoals": [
-      "Add the scaled parts and compare with the total.",
-      "Check that the reduced ratio matches the original.",
-      "Confirm that the largest share matches the largest ratio term."
+      "Somar as partes escaladas e comparar com o total.",
+      "Verificar se a razão reduzida corresponde à original.",
+      "Confirmar que a maior parte corresponde ao maior termo da razão."
     ]
   }
 ]

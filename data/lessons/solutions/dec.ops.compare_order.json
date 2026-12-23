@@ -1,15 +1,15 @@
 {
   "concept": "dec.ops.compare_order",
-  "setup": "Compare every decimal in the list with [[threshold]].",
+  "setup": "Compare cada decimal da lista com [[threshold]].",
   "steps": [
     {
       "fact": "threshold",
-      "say": "A decimal counts only when it sits on the side of [[threshold]] that the question names."
+      "say": "Um decimal conta apenas quando está do lado de [[threshold]] indicado pela pergunta."
     },
     {
       "fact": "count",
-      "say": "Work through the list and keep a running count, which reaches [[count]]."
+      "say": "Percorra a lista e mantenha uma contagem acumulada, que chega a [[count]]."
     }
   ],
-  "answer": "So [[answer]] decimals satisfy the comparison."
+  "answer": "Portanto, [[answer]] decimais satisfazem a comparação."
 }

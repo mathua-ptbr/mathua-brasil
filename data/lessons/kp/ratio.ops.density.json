@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find mass from density",
-    "section": "Mass From Density and Volume",
+    "label": "Encontrar a massa a partir da densidade",
+    "section": "Massa a partir da densidade e do volume",
     "subgoals": [
-      "Multiply density by volume",
-      "Carry the units through the product",
-      "Report the mass in grams"
+      "Multiplicar a densidade pelo volume",
+      "Carregar as unidades ao longo do produto",
+      "Indicar a massa em gramas"
     ]
   },
   {
-    "label": "Find volume from mass",
-    "section": "Volume From Mass and Density",
+    "label": "Encontrar o volume a partir da massa",
+    "section": "Volume a partir da massa e da densidade",
     "subgoals": [
-      "Divide mass by density",
-      "Check the inverted units",
-      "Write each unit beside its number"
+      "Dividir a massa pela densidade",
+      "Verificar as unidades invertidas",
+      "Escrever cada unidade ao lado do seu número"
     ]
   },
   {
-    "label": "Find density from mass and volume",
-    "section": "Density From Mass and Volume",
+    "label": "Encontrar a densidade a partir da massa e do volume",
+    "section": "Densidade a partir da massa e do volume",
     "subgoals": [
-      "Divide mass by volume",
-      "Attach grams per cubic centimetre",
-      "Compare with known densities"
+      "Dividir a massa pelo volume",
+      "Anexar gramas por centímetro cúbico",
+      "Comparar com densidades conhecidas"
     ]
   }
 ]

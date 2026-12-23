@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finding the constant",
-    "section": "Finding the constant",
+    "label": "Determinar a constante",
+    "section": "Encontrando a constante",
     "subgoals": [
-      "Identify the given information for finding the constant.",
-      "Apply the relationship in finding the constant.",
-      "Check the result against the original constant of proportionality problem."
+      "Identificar as informações dadas para determinar a constante.",
+      "Aplicar a relação para determinar a constante.",
+      "Conferir o resultado com o problema original de constante de proporcionalidade."
     ]
   },
   {
-    "label": "Using the constant",
-    "section": "Using the constant",
+    "label": "Usar a constante",
+    "section": "Usando a constante",
     "subgoals": [
-      "Identify the given information for using the constant.",
-      "Apply the relationship in using the constant.",
-      "Check the result against the original constant of proportionality problem."
+      "Identificar as informações dadas para usar a constante.",
+      "Aplicar a relação para usar a constante.",
+      "Conferir o resultado com o problema original de constante de proporcionalidade."
     ]
   },
   {
-    "label": "Checking proportionality",
-    "section": "Checking proportionality",
+    "label": "Verificar a proporcionalidade",
+    "section": "Verificando a proporcionalidade",
     "subgoals": [
-      "Identify the given information for checking proportionality.",
-      "Apply the relationship in checking proportionality.",
-      "Check the result against the original constant of proportionality problem."
+      "Identificar as informações dadas para verificar a proporcionalidade.",
+      "Aplicar a relação para verificar a proporcionalidade.",
+      "Conferir o resultado com o problema original de constante de proporcionalidade."
     ]
   }
 ]

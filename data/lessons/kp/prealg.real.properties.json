@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closure property",
+    "label": "Propriedade de fechamento",
     "section": "Closure property",
     "subgoals": [
-      "Add two reals and stay in the reals",
-      "Multiply two reals and stay in the reals",
-      "Test closure on examples"
+      "Somar dois números reais e permanecer nos reais",
+      "Multiplicar dois números reais e permanecer nos reais",
+      "Testar o fechamento em exemplos"
     ]
   },
   {
-    "label": "Commutative property",
+    "label": "Propriedade comutativa",
     "section": "Commutative property",
     "subgoals": [
-      "Swap the order of addition",
-      "Swap the order of multiplication",
-      "Verify the results match"
+      "Trocar a ordem da adição",
+      "Trocar a ordem da multiplicação",
+      "Verificar se os resultados coincidem"
     ]
   },
   {
-    "label": "Distributive property",
+    "label": "Propriedade distributiva",
     "section": "Distributive property",
     "subgoals": [
-      "Expand a(b + c)",
-      "Factor the expanded form",
-      "Use it to simplify"
+      "Expandir a(b + c)",
+      "Fatorar a forma expandida",
+      "Usá-la para simplificar"
     ]
   }
 ]

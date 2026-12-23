@@ -1,19 +1,19 @@
-# Equations that need distributing first
+# Equações que precisam distribuir primeiro
 
-## Distributing Before Solving
+## Distribuir antes de resolver
 
-A bracket with a multiplier outside it blocks the usual steps, so distribute first. In \\(3(x + 4) = 27\\), multiply both terms inside by 3 to get \\(3x + 12 = 27\\).
+Um parêntese com um multiplicador do lado de fora bloqueia os passos usuais, então distribua primeiro. Em \(3(x + 4) = 27\), multiplique ambos os termos internos por 3 para obter \(3x + 12 = 27\).
 
-Subtract 12 to reach \\(3x = 15\\), then divide by 3 for \\(x = 5\\). Dividing both sides by 3 before distributing also works here, but the bracket form is safer once the right side is not a multiple of the multiplier.
+Subtraia 12 para chegar a \(3x = 15\), depois divida por 3 para obter \(x = 5\). Dividir ambos os lados por 3 antes de distribuir também funciona aqui, mas a forma com parênteses é mais segura quando o lado direito não é um múltiplo do multiplicador.
 
-## A Negative Multiplier
+## Um multiplicador negativo
 
-A negative multiplier changes the sign of every term inside the bracket. For \\(-2(x - 5) = 14\\), distribute to get \\(-2x + 10 = 14\\), because a negative times a negative is positive.
+Um multiplicador negativo muda o sinal de cada termo dentro do parêntese. Para \(-2(x - 5) = 14\), distribua para obter \(-2x + 10 = 14\), porque negativo vezes negativo dá positivo.
 
-Subtract 10 for \\(-2x = 4\\), then divide by -2 to get \\(x = -2\\). Check it: \\(x - 5 = -7\\) and \\(-2 \\times (-7) = 14\\). Forgetting the sign change is the usual error here.
+Subtraia 10 para obter \(-2x = 4\), depois divida por -2 para obter \(x = -2\). Confira: \(x - 5 = -7\) e \(-2 \times (-7) = 14\). Esquecer a mudança de sinal é o erro mais comum aqui.
 
-## Two Steps After Distributing
+## Dois passos após distribuir
 
-Distribution can produce a coefficient that still needs two operations. Take \\(4(2x - 1) = 20\\). Distributing gives \\(8x - 4 = 20\\), then \\(8x = 24\\), so \\(x = 3\\).
+A distribuição pode produzir um coeficiente que ainda exige duas operações. Considere \(4(2x - 1) = 20\). Distribuir dá \(8x - 4 = 20\), depois \(8x = 24\), logo \(x = 3\).
 
-Both steps are needed. The order follows the usual rule: undo the subtraction, then undo the multiplication. Verify by substituting 3 back into the bracket, which gives \\(4 \\times 5 = 20\\).
+Os dois passos são necessários. A ordem segue a regra usual: desfaça a subtração, depois desfaça a multiplicação. Verifique substituindo 3 de volta no parêntese, o que dá \(4 \times 5 = 20\).

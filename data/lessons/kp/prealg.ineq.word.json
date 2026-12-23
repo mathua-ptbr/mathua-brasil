@@ -1,29 +1,29 @@
 [
   {
-    "label": "Choose the inequality symbol",
-    "section": "Choose the inequality symbol",
+    "label": "Escolher o símbolo da inequação",
+    "section": "Escolha o símbolo da inequação",
     "subgoals": [
-      "Read 'at most' as less than or equal",
-      "Read 'at least' as greater than or equal",
-      "Keep the direction of the comparison"
+      "Ler 'no máximo' como menor ou igual",
+      "Ler 'no mínimo' como maior ou igual",
+      "Manter a direção da comparação"
     ]
   },
   {
-    "label": "Write the inequality",
-    "section": "Write the inequality",
+    "label": "Escrever a inequação",
+    "section": "Escreva a inequação",
     "subgoals": [
-      "Let the unknown be x",
-      "Write the fixed plus repeated amount",
-      "Compare the expression with the limit"
+      "Representar o valor desconhecido por x",
+      "Escrever o valor fixo mais o valor repetido",
+      "Comparar a expressão com o limite"
     ]
   },
   {
-    "label": "Solve and interpret the whole-number answer",
-    "section": "Solve and interpret the whole-number answer",
+    "label": "Resolver e interpretar a resposta como número inteiro",
+    "section": "Resolva e interprete a resposta em números inteiros",
     "subgoals": [
-      "Subtract the fixed amount",
-      "Divide by the rate",
-      "Choose the greatest or least whole number"
+      "Subtrair o valor fixo",
+      "Dividir pela taxa",
+      "Escolher o maior ou o menor número inteiro"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inputs and Outputs",
-    "section": "Inputs and Outputs",
+    "label": "Entradas e Saídas",
+    "section": "Entradas e Saídas",
     "subgoals": [
-      "A function table lists inputs beside their outputs.",
-      "To fill a missing output, substitute the input into the rule and compute.",
-      "The same rule can be written as an equation, a table or a graph."
+      "Uma tabela de função lista as entradas ao lado de suas saídas.",
+      "Para preencher uma saída que falta, substitua a entrada na lei de formação e calcule.",
+      "A mesma lei de formação pode ser escrita como uma equação, uma tabela ou um gráfico."
     ]
   },
   {
-    "label": "Finding the Rule",
-    "section": "Finding the Rule",
+    "label": "Encontrando a Lei de Formação",
+    "section": "Encontrando a Regra",
     "subgoals": [
-      "Look for a constant difference or a constant multiplier between consecutive outputs.",
-      "A linear rule has equal steps in the output for equal steps in the input.",
-      "Test a candidate rule on at least two rows before trusting it."
+      "Procure uma diferença constante ou um multiplicador constante entre saídas consecutivas.",
+      "Uma lei de formação linear tem passos iguais na saída para passos iguais na entrada.",
+      "Teste uma lei de formação candidata em pelo menos duas linhas antes de confiar nela."
     ]
   },
   {
-    "label": "Using a Table",
-    "section": "Using a Table",
+    "label": "Usando uma Tabela",
+    "section": "Usando uma Tabela",
     "subgoals": [
-      "Tables are useful when the rule is unknown or when only selected values are needed.",
-      "Extrapolation continues the pattern beyond the table, but it is only reliable when the rule is known to continue.",
-      "Always state the units of the output and check that the table is consistent at both ends."
+      "Tabelas são úteis quando a lei de formação é desconhecida ou quando apenas alguns valores são necessários.",
+      "A extrapolação continua o padrão além da tabela, mas só é confiável quando se sabe que a lei de formação continua.",
+      "Sempre indique as unidades da saída e verifique se a tabela é consistente nas duas extremidades."
     ]
   }
 ]

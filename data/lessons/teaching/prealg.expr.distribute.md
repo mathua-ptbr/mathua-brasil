@@ -1,108 +1,108 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Algebraic Properties and Simplifying Expressions
+# Propriedades algébricas e simplificação de expressões
 
-If we have two apples and *then* add three more, we have five apples. That result is the same as if we'd started with three apples and *then* added two more. This is a feature of numbers and arithmetic that we will formalize in this section, along with a few other features. Understanding these well will help us solve more equations later.
+Se temos duas maçãs e *depois* acrescentamos mais três, ficamos com cinco maçãs. Esse resultado é o mesmo que se tivéssemos começado com três maçãs e *depois* acrescentado mais duas. Essa é uma característica dos números e da aritmética que vamos formalizar nesta seção, junto com algumas outras características. Entendê-las bem nos ajudará a resolver mais equações adiante.
 
-## Identities and Inverses
+## Identidades e inversos
 
-We start with some definitions. The number 0 is called the *additive identity*. It has this name because  adding 0 to a number does not change that number's "identity".  If you were playing a "game" where you needed to add something to $x$, but you  didn't want to change the value, then you would add 0:
+Começamos com algumas definições. O número 0 é chamado de *elemento neutro da adição*. Ele tem esse nome porque somar 0 a um número não muda a "identidade" desse número. Se você estivesse jogando um "jogo" em que precisasse somar algo a $x$, mas não quisesse mudar o valor, então você somaria 0:
 
 $$
  x+0=x 
 $$
 
-Adding the additive identity to a number does not change that number.
+Somar o elemento neutro da adição a um número não muda esse número.
 
-If the sum of two numbers is the additive identity (0) then those two numbers  are called *additive inverses* of each other.  Imagine playing a game where you have a number like 2, and you need to add something  to it to get 0. You would add $-2$:
+Se a soma de dois números é o elemento neutro da adição (0), então esses dois números são chamados de *inversos aditivos* um do outro. Imagine jogar um jogo em que você tem um número como 2 e precisa somar algo a ele para obter 0. Você somaria $-2$:
 
 $$
  2+(-2)=0 
 $$
 
-It works the other way too when starting with a negative number. Now imagine starting with $-3$ and you need to add something to that to get 0. You would add 3:
+Também funciona ao contrário quando se começa com um número negativo. Agora imagine começar com $-3$ e precisar somar algo a ele para obter 0. Você somaria 3:
 
 $$
  -3+3=0 
 $$
 
-The additive inverse of a number is that same number with the opposite sign. And what makes that pair of numbers special is that they add to 0.
+O inverso aditivo de um número é esse mesmo número com o sinal oposto. E o que torna esse par de números especial é que eles somam 0.
 
-We also have the special number 1, which is the *multiplicative identity*.  The special feature being highlighted is that when you multiply a number by 1,  it does not change that number's "identity". Once again, imagine you are playing a game  where your job is to multiply $x$ by something, but you actually do not want to change the number's value. Then you would multiply by 1:
+Temos também o número especial 1, que é o *elemento neutro da multiplicação*. A característica especial destacada é que, quando você multiplica um número por 1, isso não muda a "identidade" desse número. Mais uma vez, imagine que você está jogando um jogo em que sua tarefa é multiplicar $x$ por algo, mas você na verdade não quer mudar o valor do número. Então você multiplicaria por 1:
 
 $$
  x\cdot1=x 
 $$
 
-If the product of two numbers is the multiplicative identity (1) then those two numbers  are called *multiplicative inverses* of each other.  Strategically, what would you multiply 2 by to get 1?  You could use the fraction $\frac12$:
+Se o produto de dois números é o elemento neutro da multiplicação (1), então esses dois números são chamados de *inversos multiplicativos* um do outro. Estrategicamente, por quanto você multiplicaria 2 para obter 1? Você poderia usar a fração $\frac12$:
 
 $$
  2\cdot\frac12=1 
 $$
 
-Or what if you started with a more "complicated" number like $-\frac{2}{3}$? What could you multiply that by to get 1? We would use $-\frac{3}{2}$ so that the negative signs cancel, and the product would be $\frac{6}{6}$ which reduces to 1:
+Ou, e se você começasse com um número mais "complicado", como $-\frac{2}{3}$? Por quanto você poderia multiplicá-lo para obter 1? Usaríamos $-\frac{3}{2}$ para que os sinais negativos se cancelem, e o produto seria $\frac{6}{6}$, que se reduz a 1:
 
 $$
  -\frac{2}{3}\cdot\left(-\frac{3}{2}\right)=1 
 $$
 
-Notice what happens with the numerator and denominator swapping places. The multiplicative inverse of a number is also called its *reciprocal*.
+Observe o que acontece com o numerador e o denominador trocando de lugar. O inverso multiplicativo de um número também é chamado de seu *inverso (recíproco)*.
 
-**Exercise**
+**Exercício**
 
-Matching Vocabulary
+Associação de vocabulário
 
-Match each concept with the corresponding vocabulary term.
+Associe cada conceito ao termo de vocabulário correspondente.
 
-**Exercise**
+**Exercício**
 
-Matching Identities and Inverses
+Associação de identidades e inversos
 
-Match each description of a number on the left with a number on the right.
+Associe cada descrição de um número à esquerda com um número à direita.
 
-## Algebraic Properties
+## Propriedades algébricas
 
-### Commutative Property
+### Propriedade comutativa
 
-To find the area of a rectangle, multiply the length by the width. Does the result change if we multiply the width by the length?
+Para encontrar a área de um retângulo, multiplique o comprimento pela largura. O resultado muda se multiplicarmos a largura pelo comprimento?
 
-*Horizontal and Vertical Rectangles*
+*Retângulos horizontais e verticais*
 
-We can see that $3\cdot4=4\cdot3$. If we write the length of a rectangle as $\ell$ and the width as $w$, we can write $\ell w=w\ell$. The fact that we can reverse the order of multiplication is known as the *commutative property of multiplication*. There is a similar property for addition, which you can see in the equation $1+2=2+1$. It's called the *commutative property of addition*.  However, subtraction and division do not have the commutative property, because for example $2-1\ne1-2$ and $\frac{4}{2}\ne\frac{2}{4}$.
+Podemos ver que $3\cdot4=4\cdot3$. Se escrevermos o comprimento de um retângulo como $\ell$ e a largura como $w$, podemos escrever $\ell w=w\ell$. O fato de podermos inverter a ordem da multiplicação é conhecido como *propriedade comutativa da multiplicação*. Há uma propriedade semelhante para a adição, que você pode ver na equação $1+2=2+1$. Ela é chamada de *propriedade comutativa da adição*. No entanto, a subtração e a divisão não têm a propriedade comutativa, porque, por exemplo, $2-1\ne1-2$ e $\frac{4}{2}\ne\frac{2}{4}$.
 
-### Associative Property
+### Propriedade associativa
 
-Instead of a rectangle, consider a 3D rectangular prism with depth $d=3\,\text{cm}$, width $w=4\,\text{cm}$, and height $h=2\,\text{cm}$. To compute the volume of this prism, we multiply the depth, width, and height together. In the following figure, on the left side, we multiply the width and depth first, and then multiply the height. On the right side, we multiply the width and height first, and then multiply the depth. Either way, the final result is the same.
+Em vez de um retângulo, considere um prisma retangular 3D com profundidade $d=3\,\text{cm}$, largura $w=4\,\text{cm}$ e altura $h=2\,\text{cm}$. Para calcular o volume desse prisma, multiplicamos a profundidade, a largura e a altura entre si. Na figura a seguir, no lado esquerdo, multiplicamos primeiro a largura e a profundidade e, em seguida, multiplicamos pela altura. No lado direito, multiplicamos primeiro a largura e a altura e, em seguida, multiplicamos pela profundidade. De qualquer forma, o resultado final é o mesmo.
 
-What this shows us is $(dw)h=d(wh)$. We haven't changed the order that the three variables are *written* left to right, but we are doing the actual multiplication in a different order. The order of operations requires multiplication inside the parentheses to happen first. This feature of numbers is known as the *associative property of multiplication*. There is a similar property for addition, which you can see in the equation $(1+2)+3=1+(2+3)$. Note again that the left-to-right order that the numbers are written is the same on either side. But the grouping symbols get us to actually do the addition in a different order. This property is called the *associative property of addition*.  Subtraction and division do not have an associative property, because for example $(3-2)-1\ne3-(2-1)$ and $(2\div2)\div2\neq2\div(2\div2)$.
+O que isso nos mostra é que $(dw)h=d(wh)$. Não mudamos a ordem em que as três variáveis são *escritas* da esquerda para a direita, mas estamos fazendo a multiplicação propriamente dita em uma ordem diferente. A ordem das operações exige que a multiplicação dentro dos parênteses aconteça primeiro. Essa característica dos números é conhecida como *propriedade associativa da multiplicação*. Há uma propriedade semelhante para a adição, que você pode ver na equação $(1+2)+3=1+(2+3)$. Observe novamente que a ordem da esquerda para a direita em que os números são escritos é a mesma dos dois lados. Mas os símbolos de agrupamento fazem com que a adição seja feita, na prática, em uma ordem diferente. Essa propriedade é chamada de *propriedade associativa da adição*. A subtração e a divisão não têm propriedade associativa, porque, por exemplo, $(3-2)-1\ne3-(2-1)$ e $(2\div2)\div2\neq2\div(2\div2)$.
 
-### Distributive Property
+### Propriedade distributiva
 
-The final property we'll explore is called the *distributive property*, which involves both multiplication and addition (or subtraction). To understand this property, consider what happens if we take 3 bags, and each bag contains one apple and one pear. We have the same total amount of fruit as if we'd taken a bag with 3 apples and another bag with 3 pears. Algebraically:
+A última propriedade que vamos explorar é chamada de *propriedade distributiva*, que envolve tanto a multiplicação quanto a adição (ou a subtração). Para entender essa propriedade, considere o que acontece se pegarmos 3 sacolas, e cada sacola contiver uma maçã e uma pera. Temos a mesma quantidade total de frutas que se tivéssemos pegado uma sacola com 3 maçãs e outra sacola com 3 peras. Algebricamente:
 
 $$
-\begin{aligned}&\text{3 bags, each with 1 apple and 1 pear}&&3(a+p) \\ &=(\text{bag with 3 apples})+(\text{bag with 3 pears})&&=3a+3p\end{aligned}
+\begin{aligned}&\text{3 sacolas, cada uma com 1 maçã e 1 pera}&&3(a+p) \\ &=(\text{sacola com 3 maçãs})+(\text{sacola com 3 peras})&&=3a+3p\end{aligned}
 $$
 
-It helps to think of this as "distributing" the 3 to the $a$ and the $p$.
+Ajuda pensar nisso como "distribuir" o 3 para o $a$ e o $p$.
 
-The distributive property also works with multiplication on the other side, and with subtraction:
+A propriedade distributiva também funciona com a multiplicação do outro lado e com a subtração:
 
 $$
  (a+p)\cdot3 =a\cdot3+p\cdot3\qquad 3(a-p)=3a-3p\qquad (a-p)\cdot3 =a\cdot3-p\cdot3 
 $$
 
-although the apples and pears metaphor may be harder to make sense of.
+embora a metáfora das maçãs e peras possa ser mais difícil de entender.
 
-And the distributive property works with division too, when there is only one term in the denominator:
+E a propriedade distributiva também funciona com a divisão, quando há apenas um termo no denominador:
 
 $$
  \frac{a+p}{3}=\frac{a}{3}+\frac{p}{3} 
 $$
 
-### Summary of Algebraic Properties
+### Resumo das propriedades algébricas
 
-Algebraic Properties
+Propriedades algébricas
 
 - $a\cdot b=b\cdot a$
 - $a\cdot(b\cdot c)=(a\cdot b)\cdot c$
@@ -112,157 +112,156 @@ Algebraic Properties
 \begin{aligned} a(b+c) &=ab+ac&\qquad a(b-c) &= ab-ac\\ (b+c)a &=ba+ca&\qquad (b-c)a &=ba-ca\\ \frac{b+c}{a} &=\frac{b}{a}+\frac{c}{a}&\qquad\frac{b-c}{a} &=\frac{b}{a}-\frac{c}{a}\\ \end{aligned}
 $$
 
-  (The last two versions require $a\neq0$.)
+  (As duas últimas versões exigem $a\neq0$.)
 
-Practice these properties in the following exercises.
+Pratique essas propriedades nos exercícios a seguir.
 
-**Exercise**
+**Exercício**
 
-Matching Vocabulary
+Associação de vocabulário
 
-Match each concept with the corresponding vocabulary term.
+Associe cada conceito ao termo de vocabulário correspondente.
 
-**Exercise**
+**Exercício**
 
-Matching Properties to Examples
+Associação de propriedades a exemplos
 
-Match each algebra property with an example.
+Associe cada propriedade algébrica a um exemplo.
 
-**Exercise**
+**Exercício**
 
-Use the commutative property of multiplication to write an equivalent expression to .
+Use a propriedade comutativa da multiplicação para escrever uma expressão equivalente a .
 
-Solution
+Solução
 
-Use the associative property of multiplication to write an equivalent expression to .
+Use a propriedade associativa da multiplicação para escrever uma expressão equivalente a .
 
-Solution
+Solução
 
-Use the commutative property of addition to write an equivalent expression to .
+Use a propriedade comutativa da adição para escrever uma expressão equivalente a .
 
-Solution
+Solução
 
-Use the associative property of addition to write an equivalent expression to .
+Use a propriedade associativa da adição para escrever uma expressão equivalente a .
 
-Solution
+Solução
 
-Use the distributive property to write an equivalent expression to  that has no grouping symbols.
+Use a propriedade distributiva para escrever uma expressão equivalente a  que não tenha símbolos de agrupamento.
 
-Solution
+Solução
 
-## Applying the Commutative, Associative, and Distributive Properties
+## Aplicando as propriedades comutativa, associativa e distributiva
 
-One way we use the commutative, associative, and distributive properties is to simplify  algebra expressions.
+Uma das formas como usamos as propriedades comutativa, associativa e distributiva é para simplificar expressões algébricas.
 
-### Like Terms
+### Termos semelhantes
 
-For example, how we treat like terms (see  the section ) is actually putting these algebra properties into practice. We combine like terms when we take an expression like $2a+3a$ and write the result as $5a$. The drawn-out formal process actually looks like this:
+Por exemplo, a maneira como tratamos os termos semelhantes (veja a seção ) é, na verdade, colocar essas propriedades algébricas em prática. Reduzimos termos semelhantes quando pegamos uma expressão como $2a+3a$ e escrevemos o resultado como $5a$. O processo formal detalhado na verdade é assim:
 
 $$
-\begin{aligned}2a+3a &= (2+3)a &&\text{distributive property} \\ &=5a&&\text{do the addition}\end{aligned}
+\begin{aligned}2a+3a &= (2+3)a &&\text{propriedade distributiva} \\ &=5a&&\text{faça a adição}\end{aligned}
 $$
 
-So combining like terms is actually making use of the distributive property. In practice, it's better for you to do this the fast way. But you can grow you understanding and appreciation for algebra if you see how the above steps break things down with one official algebra property at a time.
+Portanto, reduzir termos semelhantes é, na verdade, usar a propriedade distributiva. Na prática, é melhor para você fazer isso pelo caminho rápido. Mas você pode ampliar sua compreensão e apreciação da álgebra se perceber como os passos acima decompõem as coisas com uma propriedade algébrica oficial de cada vez.
 
-**Exercise**
+**Exercício**
 
 $6c+12c-5c$
 
-Solution
+Solução
 
 $-5q^2-3q^2$
 
-Solution
+Solução
 
 $x-5y+4x$
 
-Solution
+Solução
 
 $2x-3y+4z$
 
-Solution
+Solução
 
-The expression $2x-3y+4z$ cannot be simplified as there are no like terms.
+A expressão $2x-3y+4z$ não pode ser simplificada, pois não há termos semelhantes.
 
-### Adding Expressions
+### Somando expressões
 
-Consider adding an expression like $4x+5$ to an expression like $3x+7$:
+Considere somar uma expressão como $4x+5$ a uma expressão como $3x+7$:
 
 $$
  (4x+5)+(3x+7) 
 $$
 
-Can we simplify this? It's great if you already see that the parentheses in this case can be removed and it would not change the outcome:
+Podemos simplificar isso? É ótimo se você já percebe que os parênteses, nesse caso, podem ser removidos sem que isso mude o resultado:
 
 $$
  4x+5+3x+7 
 $$
 
-And then using what you know about like terms, you could conclude that this is $7x+12$.
+E então, usando o que você sabe sobre termos semelhantes, você poderia concluir que isso é $7x+12$.
 
-Several steps that are described above are sweeping things under the rug, taking multiple steps at once without really justifying why that is legal. Why exactly is it OK to just ignore those parentheses? Why is it ok to add $4x$ and $3x$ when they are separated with the 5 in between? With the algebra properties, we can cleanly justify why $(4x+5)+(3x+7)$ simplifies to $7x+12$, explaining one step at a time.
+Vários passos descritos acima estão "varrendo a sujeira para debaixo do tapete", fazendo vários passos de uma vez sem realmente justificar por que isso é válido. Por que exatamente é aceitável simplesmente ignorar aqueles parênteses? Por que é aceitável somar $4x$ e $3x$ quando eles estão separados pelo 5 no meio? Com as propriedades algébricas, podemos justificar de forma clara por que $(4x+5)+(3x+7)$ se simplifica para $7x+12$, explicando um passo de cada vez.
 
 $$
 \begin{aligned}&\highlight{(4x+5)}+\Big(\highlight{3x}+\highlight{7}\Big) \\ &=\Big((4x+5)+3x\Big)+7 \\ &=(\highlight{(}4x+5\highlight{)}+3x)+7 \\ &=(4x+(5+3x))+7 \\ &=(4x+(\highlight{5}+\highlight{3x}))+7 \\ &=(4x+(3x+5))+7 \\ &=(4x+\highlight{(}3x+5\highlight{)})+7 \\ &=((4x+3x)+5)+7 \\ &=(\highlight{(4x+3x)}+\highlight{5})+\highlight{7} \\ &=(4x+3x)+(5+7) \\ &=\highlight{(4x+3x)}+(5+7) \\ &=(4+3)x+(5+7) \\ &=7x+12\end{aligned}
 $$
 
-That was a lot to do! So it's worth repeating that it is good if you can more quickly simplify $(4x+5)+(3x+7)$ to $7x+12$. The above demonstrates how the algebra properties, one at a time, truly justify and validate that simplification.
+Foi bastante coisa! Por isso vale repetir que é bom se você conseguir simplificar mais rapidamente $(4x+5)+(3x+7)$ para $7x+12$. O que foi mostrado acima demonstra como as propriedades algébricas, uma de cada vez, realmente justificam e validam essa simplificação.
 
-**Exercise**
+**Exercício**
 
 $(2x+3)+(4x+5)$
 
-Solution
+Solução
 
 $(-5x+3)+(4x-7)$
 
-Solution
+Solução
 
-## The Role of the Order of Operations
+## O papel da ordem das operações
 
-When simplifying an expression such as $3+4(5x+7)$, we need to respect the order of operations. Since the terms inside the parentheses are not like terms, there is nothing to simplify inside the parentheses. The next highest priority operation is multiplying the 4 by the $(5x+7)$. This must be done *before* anything happens with that 3 at the far left. It is wrong to write $3+4(5x+7)=\highlight{7}(5x+7)$, because that would mean we treated the addition as having higher priority than the multiplication. And that just plain violates the standard order of operations.
+Ao simplificar uma expressão como $3+4(5x+7)$, precisamos respeitar a ordem das operações. Como os termos dentro dos parênteses não são semelhantes, não há nada a simplificar dentro dos parênteses. A próxima operação de maior prioridade é multiplicar o 4 por $(5x+7)$. Isso deve ser feito *antes* de qualquer coisa acontecer com aquele 3 lá na extremidade esquerda. É errado escrever $3+4(5x+7)=\highlight{7}(5x+7)$, porque isso significaria que tratamos a adição como tendo prioridade maior que a multiplicação. E isso simplesmente viola a ordem das operações padrão.
 
-So the order of operations *alone* is not enough to simplify this expression. But the algebra properties let us rearrange things so that we can be productive. To simplify $3+4(5x+7)$, note that there is a place where we can apply the distributive property:
+Portanto, a ordem das operações *sozinha* não é suficiente para simplificar essa expressão. Mas as propriedades algébricas nos permitem reorganizar as coisas para que possamos ser produtivos. Para simplificar $3+4(5x+7)$, observe que há um ponto em que podemos aplicar a propriedade distributiva:
 
 $$
 \begin{aligned}3+4(5x+7)&=3+\Big(4(5x)+4(7)\Big) \\ &=3+(20x+28) \\ &=3+(28+20x) \\ &=(3+28)+20x \\ &=31+20x\end{aligned}
 $$
 
-**Exercise**
+**Exercício**
 
-Algebra Steps to Simplify an Expression
+Passos algébricos para simplificar uma expressão
 
-Put the steps to simplify $5+9(2-3x)$ in the correct order. Use only one algebra property or arithmetic operation in each step. It's possible you should not use all of the steps provided here as options.
+Coloque os passos para simplificar $5+9(2-3x)$ na ordem correta. Use apenas uma propriedade algébrica ou operação aritmética em cada passo. É possível que você não deva usar todos os passos fornecidos aqui como opções.
 
-**Exercise**
+**Exercício**
 
 $4-(3x-9)$
 
-Solution
+Solução
 
 $9x+2(-2x+3)$
 
-Solution
+Solução
 
 $5(x-9)+4(x+4)$
 
-Solution
+Solução
 
 ##
 
-**Exercise**
+**Exercício**
 
-Why is the number 1 called the "multiplicative identity"?
+Por que o número 1 é chamado de "elemento neutro da multiplicação"?
 
-**Exercise**
+**Exercício**
 
-Consider the expression $138+25+5$. According to the order of operations, you should add this from left to right, and start out by adding $(138+25)+5$.
+Considere a expressão $138+25+5$. De acordo com a ordem das operações, você deve somar da esquerda para a direita e começar somando $(138+25)+5$.
 
-Which property of algebra allows you to view this as equal to $138+(25+5)$? (Adding them that way is probably easier to do in your head.)
+Qual propriedade da álgebra permite que você veja isso como igual a $138+(25+5)$? (Somar dessa forma provavelmente é mais fácil de fazer de cabeça.)
 
-**Exercise**
+**Exercício**
 
-Whenever you combine like terms, which algebraic property of numbers are you using?
+Sempre que você reduz termos semelhantes, qual propriedade algébrica dos números você está usando?
 
 ##
-

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Read the parts of a mix",
-    "section": "Parts of a Mixture",
+    "label": "Ler as partes de uma mistura",
+    "section": "Partes de uma mistura",
     "subgoals": [
-      "Add the parts to get the whole",
-      "Divide the total by the parts",
-      "Add the color amounts back"
+      "Somar as partes para obter o todo",
+      "Dividir o total pelas partes",
+      "Somar de volta as quantidades de cada cor"
     ]
   },
   {
-    "label": "Work one part at a time",
-    "section": "One Part at a Time",
+    "label": "Trabalhar uma parte de cada vez",
+    "section": "Uma parte de cada vez",
     "subgoals": [
-      "Find the size of one part",
-      "Multiply by each color's parts",
-      "Name the part size as a rate"
+      "Encontrar o tamanho de uma parte",
+      "Multiplicar pelas partes de cada cor",
+      "Nomear o tamanho da parte como uma taxa"
     ]
   },
   {
-    "label": "Recover the total from a part",
-    "section": "Total From a Part",
+    "label": "Recuperar o total a partir de uma parte",
+    "section": "Total a partir de uma parte",
     "subgoals": [
-      "Divide the given amount by its parts",
-      "Multiply the part size by total parts",
-      "Add the ingredients to confirm"
+      "Dividir a quantidade dada pelas suas partes",
+      "Multiplicar o tamanho da parte pelo total de partes",
+      "Somar os ingredientes para confirmar"
     ]
   }
 ]

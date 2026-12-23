@@ -1,29 +1,29 @@
 [
   {
-    "label": "Add the prices",
-    "section": "Add and Subtract Decimals",
+    "label": "Some os preços",
+    "section": "Adicionar e subtrair decimais",
     "subgoals": [
-      "Line up the decimal points",
-      "Add the digits column by column",
-      "Place the decimal point in the sum"
+      "Alinhe as vírgulas decimais",
+      "Some os algarismos coluna por coluna",
+      "Coloque a vírgula decimal na soma"
     ]
   },
   {
-    "label": "Read the money problem",
-    "section": "Use Decimals in Money Applications",
+    "label": "Leia o problema de dinheiro",
+    "section": "Usar decimais em aplicações com dinheiro",
     "subgoals": [
-      "Find what the question asks you to total",
-      "List the prices to combine",
-      "Write the addition"
+      "Identifique o que a questão pede para totalizar",
+      "Liste os preços a combinar",
+      "Escreva a adição"
     ]
   },
   {
-    "label": "Answer in dollars",
-    "section": "Strategy for Applications",
+    "label": "Responda em reais",
+    "section": "Estratégia para aplicações",
     "subgoals": [
-      "Add the prices in cents",
-      "Give the answer to two decimal places",
-      "Label the answer in dollars"
+      "Some os preços em centavos",
+      "Dê a resposta com duas casas decimais",
+      "Indique a resposta em reais"
     ]
   }
 ]

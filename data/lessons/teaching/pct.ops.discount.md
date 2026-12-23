@@ -1,451 +1,451 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 6.3 Solve Sales Tax, Commission, and Discount Applications
+## 6.3 Resolver aplicações de imposto sobre vendas, comissão e desconto
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Solve sales tax applications
-- Solve commission applications
-- Solve discount applications
-- Solve mark-up applications
+- Resolver aplicações de imposto sobre vendas
+- Resolver aplicações de comissão
+- Resolver aplicações de desconto
+- Resolver aplicações de markup (acréscimo)
 
-### Solve Sales Tax Applications
+### Resolver aplicações de imposto sobre vendas
 
-Sales tax and commissions are applications of percent in our everyday lives. To solve these applications, we will follow the same strategy we used in the section on decimal operations. We show it again here for easy reference.
+O imposto sobre vendas e as comissões são aplicações de porcentagem em nosso dia a dia. Para resolver essas aplicações, seguiremos a mesma estratégia que usamos na seção sobre operações com decimais. Vamos mostrá-la novamente aqui para facilitar a consulta.
 
-### How To
+### Como fazer
 
-**Solve an application**
+**Resolver uma aplicação**
 
-1.  Step 1. Identify what you are asked to find and choose a variable to represent it.
-2.  Step 2. Write a sentence that gives the information to find it.
-3.  Step 3. Translate the sentence into an equation.
-4.  Step 4. Solve the equation using good algebra techniques.
-5.  Step 5. Check the answer in the problem and make sure it makes sense.
-6.  Step 6. Write a complete sentence that answers the question.
+1.  Passo 1. Identifique o que se pede para encontrar e escolha uma variável para representá-lo.
+2.  Passo 2. Escreva uma frase que forneça as informações para encontrá-lo.
+3.  Passo 3. Traduza a frase para uma equação.
+4.  Passo 4. Resolva a equação usando boas técnicas de álgebra.
+5.  Passo 5. Verifique a resposta no problema e certifique-se de que faz sentido.
+6.  Passo 6. Escreva uma frase completa que responda à pergunta.
 
-Remember that whatever the application, once we write the sentence with the given information (Step 2), we can translate it to a percent equation and then solve it.
+Lembre-se de que, qualquer que seja a aplicação, depois de escrever a frase com as informações dadas (Passo 2), podemos traduzi-la para uma equação de porcentagem e então resolvê-la.
 
-Do you pay a tax when you shop in your city or state? In many parts of the United States, sales tax is added to the purchase price of an item. See Figure 6.7. The sales tax is determined by computing a percent of the purchase price.
+Você paga imposto quando faz compras na sua cidade ou estado? Em muitas partes dos Estados Unidos, o imposto sobre vendas é adicionado ao preço de compra de um item. Veja a Figura 6.7. O imposto sobre vendas é determinado calculando-se uma porcentagem do preço de compra.
 
-To find the sales tax multiply the purchase price by the sales tax rate. Remember to convert the sales tax rate from a percent to a decimal number. Once the sales tax is calculated, it is added to the purchase price. The result is the total cost, this is what the customer pays.
+Para encontrar o imposto sobre vendas, multiplique o preço de compra pela alíquota do imposto sobre vendas. Lembre-se de converter a alíquota do imposto sobre vendas de porcentagem para número decimal. Depois de calculado o imposto sobre vendas, ele é adicionado ao preço de compra. O resultado é o custo total, que é o que o cliente paga.
 
-![The sales tax is calculated as a percent of the purchase price.](/diagrams/prealgebra/6.7.png)
+![O imposto sobre vendas é calculado como uma porcentagem do preço de compra.](/diagrams/prealgebra/6.7.png)
 
-*Figure 6.7 The sales tax is calculated as a percent of the purchase price.*
+*Figura 6.7 O imposto sobre vendas é calculado como uma porcentagem do preço de compra.*
 
-### Sales Tax
+### Imposto sobre vendas
 
-The sales tax is a percent of the purchase price.
+O imposto sobre vendas é uma porcentagem do preço de compra.
 
 $$
 \begin{array}{rcl}
-\text{Sales Tax} & = & {\text{Tax Rate} \cdot \text{Purchase Price}} \\
-\text{Total Cost} & = & {\text{Purchase Price} + \text{Sales Tax}}
+\text{Imposto sobre vendas} & = & {\text{Alíquota do imposto} \cdot \text{Preço de compra}} \\
+\text{Custo total} & = & {\text{Preço de compra} + \text{Imposto sobre vendas}}
 \end{array}
 $$
 
-### Example 6.25
+### Exemplo 6.25
 
-Cathy bought a bicycle in Washington, where the sales tax rate was $\text{6.5\%}$ of the purchase price. What was
+Cathy comprou uma bicicleta em Washington, onde a alíquota do imposto sobre vendas era de $\text{6,5\%}$ do preço de compra. Quais foram
 
-1.  (a) the sales tax and
-2.  (b) the total cost of a bicycle if the purchase price of the bicycle was $\text{\$392}?$
+1.  (a) o imposto sobre vendas e
+2.  (b) o custo total da bicicleta se o preço de compra da bicicleta era $\text{\$392}?$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 | (a) |  |
-| Identify what you are asked to find. | What is the sales tax? |
-| Choose a variable to represent it. | Let $t =$ sales tax. |
-| Write a sentence that gives the information to find it. | The sales tax is 6.5% of the purchase price. |
-| Translate into an equation. (Remember to change the percent to a decimal). |  |
-| Simplify. |  |
-| Check: Is this answer reasonable? |  |
-| Yes, because the sales tax amount is less than 10% of the purchase price. |  |
-| Write a complete sentence that answers the question. | The sales tax is \$25.48. |
+| Identifique o que se pede para encontrar. | Qual é o imposto sobre vendas? |
+| Escolha uma variável para representá-lo. | Seja $t =$ imposto sobre vendas. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | O imposto sobre vendas é 6,5% do preço de compra. |
+| Traduza para uma equação. (Lembre-se de mudar a porcentagem para decimal). |  |
+| Simplifique. |  |
+| Verifique: Esta resposta é razoável? |  |
+| Sim, porque o valor do imposto sobre vendas é menor que 10% do preço de compra. |  |
+| Escreva uma frase completa que responda à pergunta. | O imposto sobre vendas é \$25,48. |
 
 |  |  |
 |----|----|
 | (b) |  |
-| Identify what you are asked to find. | What is the total cost of the bicycle? |
-| Choose a variable to represent it. | Let $c =$ total cost of bicycle. |
-| Write a sentence that gives the information to find it. | The total cost is the purchase price plus the sales tax. |
-| Translate into an equation. |  |
-| Simplify. |  |
-| Check: Is this answer reasonable? |  |
-| Yes, because the total cost is a little more than the purchase price. |  |
-| Write a complete sentence that answers the question. | The total cost of the bicycle is \$417.48. |
+| Identifique o que se pede para encontrar. | Qual é o custo total da bicicleta? |
+| Escolha uma variável para representá-lo. | Seja $c =$ custo total da bicicleta. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | O custo total é o preço de compra mais o imposto sobre vendas. |
+| Traduza para uma equação. |  |
+| Simplifique. |  |
+| Verifique: Esta resposta é razoável? |  |
+| Sim, porque o custo total é um pouco maior que o preço de compra. |  |
+| Escreva uma frase completa que responda à pergunta. | O custo total da bicicleta é \$417,48. |
 
-### Try It 6.49
+### Tente 6.49
 
-Find (a) the sales tax and (b) the total cost: Alexandra bought a television set for $\text{\$724}$ in Boston, where the sales tax rate was $\text{6.25\%}$ of the purchase price.
+Encontre (a) o imposto sobre vendas e (b) o custo total: Alexandra comprou uma televisão por $\text{\$724}$ em Boston, onde a alíquota do imposto sobre vendas era de $\text{6,25\%}$ do preço de compra.
 
-### Try It 6.50
+### Tente 6.50
 
-Find (a) the sales tax and (b) the total cost: Kim bought a winter coat for $\text{\$250}$ in St. Louis, where the sales tax rate was $\text{8.2\%}$ of the purchase price.
+Encontre (a) o imposto sobre vendas e (b) o custo total: Kim comprou um casaco de inverno por $\text{\$250}$ em St. Louis, onde a alíquota do imposto sobre vendas era de $\text{8,2\%}$ do preço de compra.
 
-### Example 6.26
+### Exemplo 6.26
 
-Evelyn bought a new smartphone for $\text{\$499}$ plus tax. She was surprised when she got the receipt and saw that the tax was $\text{\$42.42}.$ What was the sales tax rate for this purchase?
+Evelyn comprou um smartphone novo por $\text{\$499}$ mais imposto. Ela ficou surpresa quando recebeu o recibo e viu que o imposto era $\text{\$42,42}.$ Qual era a alíquota do imposto sobre vendas dessa compra?
 
-#### Solution
+#### Solução
 
-<table class="unnumbered unstyled" data-id="eip-id1168466580474" data-label="" data-summary="The figure shows the steps to solving the problem. It shows nine steps. Identify what you are asked to find: What is the sales tax rate? Choose a variable you represent it: Let the variable r be equal to the sales tax rate. Write a sentence that gives the information to find it: The sales tax rate is the percent of $499 that is $42.42 tax. Translate into an equation: The percent is represented with the variable r. The word &#39;of&#39; is represented with a multiplication dot. The price, $499, is written as 499. The word 'is' is represented with an equals sign. The tax, $42.42. is written as 42.42. The equation is r · 499 = 42.42. Divide: 499 · r divided by 499 = 42.42 divided by 499. Simplify: r = 0.085. Change or percent form: r = 8.5%. Write a complete sentence that answers the question: The sales tax rate is 8.5%. Check if this answer is reasonable: Yes, because 8.5% is close to 10%. 10% of $500 is $50, which is close to \$42.42." role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168466580474" data-label="" data-summary="A figura mostra os passos para resolver o problema. Mostra nove passos. Identifique o que se pede para encontrar: Qual é a alíquota do imposto sobre vendas? Escolha uma variável para representá-lo: Seja a variável r igual à alíquota do imposto sobre vendas. Escreva uma frase que forneça as informações para encontrá-lo: A alíquota do imposto sobre vendas é a porcentagem de 499 que corresponde a 42,42 de imposto. Traduza para uma equação: A porcentagem é representada pela variável r. A palavra 'de' é representada por um ponto de multiplicação. O preço, 499, é escrito como 499. A palavra 'é' é representada por um sinal de igual. O imposto, 42,42, é escrito como 42,42. A equação é r · 499 = 42,42. Divida: 499 · r dividido por 499 = 42,42 dividido por 499. Simplifique: r = 0,085. Mude para a forma de porcentagem: r = 8,5%. Escreva uma frase completa que responda à pergunta: A alíquota do imposto sobre vendas é 8,5%. Verifique se esta resposta é razoável: Sim, porque 8,5% é próximo de 10%. 10% de 500 é 50, que é próximo de 42,42." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
 <tbody>
 <tr>
-<td>Identify what you are asked to find.</td>
-<td>What is the sales tax rate?</td>
+<td>Identifique o que se pede para encontrar.</td>
+<td>Qual é a alíquota do imposto sobre vendas?</td>
 </tr>
 <tr>
-<td>Choose a variable to represent it.</td>
-<td>Let $r=$ sales tax.</td>
+<td>Escolha uma variável para representá-lo.</td>
+<td>Seja $r=$ imposto sobre vendas.</td>
 </tr>
 <tr>
-<td>Write a sentence that gives the information to find it.</td>
-<td>What percent of the price is the sales tax?</td>
+<td>Escreva uma frase que forneça as informações para encontrá-lo.</td>
+<td>Qual porcentagem do preço é o imposto sobre vendas?</td>
 </tr>
 <tr>
-<td>Translate into an equation.</td>
+<td>Traduza para uma equação.</td>
 <td></td>
 </tr>
 <tr>
-<td>Divide.</td>
+<td>Divida.</td>
 <td></td>
 </tr>
 <tr>
-<td>Simplify.</td>
+<td>Simplifique.</td>
 <td></td>
 </tr>
 <tr>
-<td>Check. Is this answer reasonable?</td>
+<td>Verifique. Esta resposta é razoável?</td>
 <td></td>
 </tr>
 <tr>
-<td>Yes, because 8.5% is close to 10%.<br />
-10% of $500 is $50, which is close to \$42.42.</td>
+<td>Sim, porque 8,5% é próximo de 10%.<br />
+10% de 500 é 50, que é próximo de 42,42.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write a complete sentence that answers the question.</td>
-<td>The sales tax rate is 8.5%.</td>
+<td>Escreva uma frase completa que responda à pergunta.</td>
+<td>A alíquota do imposto sobre vendas é 8,5%.</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 6.51
+### Tente 6.51
 
-Diego bought a new car for $\text{\$26,525}.$ He was surprised that the dealer then added $\text{\$2,387.25}.$ What was the sales tax rate for this purchase?
+Diego comprou um carro novo por $\text{\$26.525}.$ Ele ficou surpreso quando o vendedor acrescentou $\text{\$2.387,25}.$ Qual era a alíquota do imposto sobre vendas dessa compra?
 
-### Try It 6.52
+### Tente 6.52
 
-What is the sales tax rate if a $\text{\$7,594}$ purchase will have $\text{\$569.55}$ of sales tax added to it?
+Qual é a alíquota do imposto sobre vendas se uma compra de $\text{\$7.594}$ tiver $\text{\$569,55}$ de imposto sobre vendas adicionado a ela?
 
-### Solve Commission Applications
+### Resolver aplicações de comissão
 
-Sales people often receive a commission, or percent of total sales, for their sales. Their income may be just the commission they earn, or it may be their commission added to their hourly wages or salary. The commission they earn is calculated as a certain percent of the price of each item they sell. That percent is called the **rate of commission**.
+Vendedores frequentemente recebem uma comissão, ou porcentagem do total de vendas, por suas vendas. Sua renda pode ser apenas a comissão que ganham, ou pode ser a comissão adicionada ao seu salário por hora ou vencimento. A comissão que ganham é calculada como uma certa porcentagem do preço de cada item que vendem. Essa porcentagem é chamada de **taxa de comissão**.
 
-### Commission
+### Comissão
 
-A commission is a percentage of total sales as determined by the rate of commission.
+Uma comissão é uma porcentagem do total de vendas determinada pela taxa de comissão.
 
 $$
-\text{commission} = \text{rate of commission} \cdot \text{total sales}
+\text{comissão} = \text{taxa de comissão} \cdot \text{total de vendas}
 $$
 
-To find the commission on a sale, multiply the rate of commission by the total sales. Just as we did for computing sales tax, remember to first convert the rate of commission from a percent to a decimal.
+Para encontrar a comissão sobre uma venda, multiplique a taxa de comissão pelo total de vendas. Assim como fizemos para calcular o imposto sobre vendas, lembre-se de primeiro converter a taxa de comissão de porcentagem para número decimal.
 
-### Example 6.27
+### Exemplo 6.27
 
-Helene is a realtor. She receives $\text{3\%}$ commission when she sells a house. How much commission will she receive for selling a house that costs $\text{\$260,000}?$
+Helene é corretora de imóveis. Ela recebe $\text{3\%}$ de comissão quando vende uma casa. Quanto de comissão ela receberá por vender uma casa que custa $\text{\$260.000}?$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| Identify what you are asked to find. | What is the commission? |
-| Choose a variable to represent it. | Let $c =$ the commission. |
-| Write a sentence that gives the information to find it. | The commission is 3% of the price. |
-| Translate into an equation. |  |
-| Simplify. |  |
-| Change to percent form. |  |
-| Check. Is this answer reasonable? |  |
-| Yes. 1% of \$260,000 is \$2,600, and \$7,800 is three times \$2,600. |  |
-| Write a complete sentence that answers the question. | Helene will receive a commission of \$7,800. |
+| Identifique o que se pede para encontrar. | Qual é a comissão? |
+| Escolha uma variável para representá-lo. | Seja $c =$ a comissão. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | A comissão é 3% do preço. |
+| Traduza para uma equação. |  |
+| Simplifique. |  |
+| Mude para a forma de porcentagem. |  |
+| Verifique. Esta resposta é razoável? |  |
+| Sim. 1% de \$260.000 é \$2.600, e \$7.800 é três vezes \$2.600. |  |
+| Escreva uma frase completa que responda à pergunta. | Helene receberá uma comissão de \$7.800. |
 
-### Try It 6.53
+### Tente 6.53
 
-Bob is a travel agent. He receives $\text{7\%}$ commission when he books a cruise for a customer. How much commission will he receive for booking a $\text{\$3,900}$ cruise?
+Bob é agente de viagens. Ele recebe $\text{7\%}$ de comissão quando reserva um cruzeiro para um cliente. Quanto de comissão ele receberá por reservar um cruzeiro de $\text{\$3.900}$?
 
-### Try It 6.54
+### Tente 6.54
 
-Fernando receives $\text{18\%}$ commission when he makes a computer sale. How much commission will he receive for selling a computer for $\text{\$2,190}?$
+Fernando recebe $\text{18\%}$ de comissão quando faz uma venda de computador. Quanto de comissão ele receberá por vender um computador por $\text{\$2.190}?$
 
-### Example 6.28
+### Exemplo 6.28
 
-Rikki earned $\text{\$87}$ commission when she sold a $\text{\$1,450}$ stove. What rate of commission did she get?
+Rikki ganhou $\text{\$87}$ de comissão quando vendeu um fogão de $\text{\$1.450}$. Qual taxa de comissão ela recebeu?
 
-#### Solution
+#### Solução
 
-<table class="unnumbered unstyled" data-id="eip-id1168468542255" data-label="" data-summary="The figure shows the steps to solving the problem. It shows nine steps. Identify what are asked to find: What is the rate of commission? Choose a variable to represent it: Let the variable r be equal to the rate of commission. Write a sentence that gives the information to find it: The commission is what percent of the sale? Translate into an equation: The commission, $87, is written as 87. The word 'is' is represented with an equals sign. The percent is represented by r. The word 'of' is represented with a multiplication dot. The amount of the sale, ,450, is written as 1,450. The equation is 87 is equal to r times 1,450. Divide: 87 divided by 1,450 = 1,450 times r divided by 1,450. Simplify: 0.06 is equal to r. Change to percent form: r is equal to 6%. Write a complete sentence that answers the question: The commission was 6% of the price of the stove. Check if this answer is reasonable: Yes. A 10% commission would have been 45. the $6 commission, \$87, is a little more than half of that." role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168468542255" data-label="" data-summary="A figura mostra os passos para resolver o problema. Mostra nove passos. Identifique o que se pede para encontrar: Qual é a taxa de comissão? Escolha uma variável para representá-lo: Seja a variável r igual à taxa de comissão. Escreva uma frase que forneça as informações para encontrá-lo: A comissão é qual porcentagem da venda? Traduza para uma equação: A comissão, 87, é escrita como 87. A palavra 'é' é representada por um sinal de igual. A porcentagem é representada por r. A palavra 'de' é representada por um ponto de multiplicação. O valor da venda, 1.450, é escrito como 1.450. A equação é 87 é igual a r vezes 1.450. Divida: 87 dividido por 1.450 = 1.450 vezes r dividido por 1.450. Simplifique: 0,06 é igual a r. Mude para a forma de porcentagem: r é igual a 6%. Escreva uma frase completa que responda à pergunta: A comissão foi 6% do preço do fogão. Verifique se esta resposta é razoável: Sim. Uma comissão de 10% teria sido 145. A comissão de 6%, 87, é um pouco mais da metade disso." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
 <tbody>
 <tr>
-<td>Identify what you are asked to find.</td>
-<td>What is the rate of commission?</td>
+<td>Identifique o que se pede para encontrar.</td>
+<td>Qual é a taxa de comissão?</td>
 </tr>
 <tr>
-<td>Choose a variable to represent it.</td>
-<td>Let $r=$ the rate of commission.</td>
+<td>Escolha uma variável para representá-lo.</td>
+<td>Seja $r=$ a taxa de comissão.</td>
 </tr>
 <tr>
-<td>Write a sentence that gives the information to find it.</td>
-<td>The commission is what percent of the sale?</td>
+<td>Escreva uma frase que forneça as informações para encontrá-lo.</td>
+<td>A comissão é qual porcentagem da venda?</td>
 </tr>
 <tr>
-<td>Translate into an equation.</td>
+<td>Traduza para uma equação.</td>
 <td></td>
 </tr>
 <tr>
-<td>Divide.</td>
+<td>Divida.</td>
 <td></td>
 </tr>
 <tr>
-<td>Simplify.</td>
+<td>Simplifique.</td>
 <td></td>
 </tr>
 <tr>
-<td>Change to percent form.</td>
+<td>Mude para a forma de porcentagem.</td>
 <td></td>
 </tr>
 <tr>
-<td>Check if this answer is reasonable.</td>
+<td>Verifique se esta resposta é razoável.</td>
 <td></td>
 </tr>
 <tr>
-<td>Yes. A 10% commission would have been \$145.<br />
-The 6% commission, \$87, is a little more than half of that.</td>
+<td>Sim. Uma comissão de 10% teria sido \$145.<br />
+A comissão de 6%, \$87, é um pouco mais da metade disso.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write a complete sentence that answers the question.</td>
-<td>The commission was 6% of the price of the stove.</td>
+<td>Escreva uma frase completa que responda à pergunta.</td>
+<td>A comissão foi 6% do preço do fogão.</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 6.55
+### Tente 6.55
 
-Homer received $\text{\$1,140}$ commission when he sold a car for $\text{\$28,500}.$ What rate of commission did he get?
+Homer recebeu $\text{\$1.140}$ de comissão quando vendeu um carro por $\text{\$28.500}.$ Qual taxa de comissão ele recebeu?
 
-### Try It 6.56
+### Tente 6.56
 
-Bernice earned $\text{\$451}$ commission when she sold an $\text{\$8,200}$ living room set. What rate of commission did she get?
+Bernice ganhou $\text{\$451}$ de comissão quando vendeu um conjunto de sala de estar de $\text{\$8.200}$. Qual taxa de comissão ela recebeu?
 
-### Solve Discount Applications
+### Resolver aplicações de desconto
 
-Applications of discount are very common in retail settings Figure 6.8. When you buy an item on sale, the **original price** of the item has been reduced by some dollar amount. The **discount rate**, usually given as a percent, is used to determine the amount of the discount. To determine the **amount of discount**, we multiply the discount rate by the original price. We summarize the discount model in the box below.
+As aplicações de desconto são muito comuns em ambientes de varejo, Figura 6.8. Quando você compra um item em promoção, o **preço original** do item foi reduzido em algum valor em dinheiro. A **taxa de desconto**, geralmente dada como uma porcentagem, é usada para determinar o valor do desconto. Para determinar o **valor do desconto**, multiplicamos a taxa de desconto pelo preço original. Resumimos o modelo de desconto no quadro abaixo.
 
-![Applications of discounts are common in everyday life. (credit: Charleston's TheDigitel, Flickr)](/diagrams/prealgebra/6.8.png)
+![Aplicações de descontos são comuns no dia a dia. (crédito: Charleston's TheDigitel, Flickr)](/diagrams/prealgebra/6.8.png)
 
-*Figure 6.8 Applications of discounts are common in everyday life. (credit: Charleston's TheDigitel, Flickr)*
+*Figura 6.8 Aplicações de descontos são comuns no dia a dia. (crédito: Charleston's TheDigitel, Flickr)*
 
-### Discount
+### Desconto
 
-An amount of discount is a percent off the original price.
+Um valor de desconto é uma porcentagem a menos sobre o preço original.
 
 $$
 \begin{array}{rcl}
-\text{amount of discount} & = & {\text{discount rate} \cdot \text{original price}} \\
-\text{sale price} & = & {\text{original price} - \text{discount}}
+\text{valor do desconto} & = & {\text{taxa de desconto} \cdot \text{preço original}} \\
+\text{preço promocional} & = & {\text{preço original} - \text{desconto}}
 \end{array}
 $$
 
-The sale price should always be less than the original price. In some cases, the amount of discount is a fixed dollar amount. Then we just find the sale price by subtracting the amount of discount from the original price.
+O preço promocional deve ser sempre menor que o preço original. Em alguns casos, o valor do desconto é um valor fixo em dinheiro. Então, basta encontrar o preço promocional subtraindo o valor do desconto do preço original.
 
-### Example 6.29
+### Exemplo 6.29
 
-Jason bought a pair of sunglasses that were on sale for $\text{\$10}$ off. The original price of the sunglasses was $\text{\$39}.$ What was the sale price of the sunglasses?
+Jason comprou um par de óculos de sol que estava em promoção com $\text{\$10}$ de desconto. O preço original dos óculos de sol era $\text{\$39}.$ Qual era o preço promocional dos óculos de sol?
 
-#### Solution
-
-|  |  |
-|----|----|
-| Identify what you are asked to find. | What is the sale price? |
-| Choose a variable to represent it. | Let $s =$ the sale price. |
-| Write a sentence that gives the information to find it. | The sale price is the original price minus the discount. |
-| Translate into an equation. |  |
-| Simplify. |  |
-| Check if this answer is reasonable. |  |
-| Yes. The sale price, \$29, is less than the original price, \$39. |  |
-| Write a complete sentence that answers the question. | The sale price of the sunglasses was \$29. |
-
-### Try It 6.57
-
-Marta bought a dishwasher that was on sale for $\text{\$75}$ off. The original price of the dishwasher was $\text{\$525}.$ What was the sale price of the dishwasher?
-
-### Try It 6.58
-
-Orlando bought a pair of shoes that was on sale for $\text{\$30}$ off. The original price of the shoes was $\text{\$112}.$ What was the sale price of the shoes?
-
-In Example 6.29, the amount of discount was a set amount, $\text{\$10}.$ In Example 6.30 the discount is given as a percent of the original price.
-
-### Example 6.30
-
-Elise bought a dress that was discounted $\text{35\%}$ off of the original price of $\text{\$140}.$ What was (a) the amount of discount and (b) the sale price of the dress?
-
-#### Solution
-
-(a) Before beginning, you may find it helpful to organize the information in a list.  
-Original price = \$140  
-Discount rate = 35%  
-Amount of discount = ?  
+#### Solução
 
 |  |  |
 |----|----|
-| Identify what you are asked to find. | What is the amount of discount? |
-| Choose a variable to represent it. | Let $d =$ the amount of discount. |
-| Write a sentence that gives the information to find it. | The discount is 35% of the original price. |
-| Translate into an equation. |  |
-| Simplify. |  |
-| Check if this answer is reasonable. |  |
-| Yes. A \$49 discount is reasonable for a \$140 dress. |  |
-| Write a complete sentence that answers the question. | The amount of discount was \$49. |
+| Identifique o que se pede para encontrar. | Qual é o preço promocional? |
+| Escolha uma variável para representá-lo. | Seja $s =$ o preço promocional. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | O preço promocional é o preço original menos o desconto. |
+| Traduza para uma equação. |  |
+| Simplifique. |  |
+| Verifique se esta resposta é razoável. |  |
+| Sim. O preço promocional, \$29, é menor que o preço original, \$39. |  |
+| Escreva uma frase completa que responda à pergunta. | O preço promocional dos óculos de sol era \$29. |
+
+### Tente 6.57
+
+Marta comprou uma lava-louças que estava em promoção com $\text{\$75}$ de desconto. O preço original da lava-louças era $\text{\$525}.$ Qual era o preço promocional da lava-louças?
+
+### Tente 6.58
+
+Orlando comprou um par de sapatos que estava em promoção com $\text{\$30}$ de desconto. O preço original dos sapatos era $\text{\$112}.$ Qual era o preço promocional dos sapatos?
+
+No Exemplo 6.29, o valor do desconto era um valor fixo, $\text{\$10}.$ No Exemplo 6.30, o desconto é dado como uma porcentagem do preço original.
+
+### Exemplo 6.30
+
+Elise comprou um vestido que estava com desconto de $\text{35\%}$ sobre o preço original de $\text{\$140}.$ Quais foram (a) o valor do desconto e (b) o preço promocional do vestido?
+
+#### Solução
+
+(a) Antes de começar, pode ser útil organizar as informações em uma lista.  
+Preço original = \$140  
+Taxa de desconto = 35%  
+Valor do desconto = ?  
+
+|  |  |
+|----|----|
+| Identifique o que se pede para encontrar. | Qual é o valor do desconto? |
+| Escolha uma variável para representá-lo. | Seja $d =$ o valor do desconto. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | O desconto é 35% do preço original. |
+| Traduza para uma equação. |  |
+| Simplifique. |  |
+| Verifique se esta resposta é razoável. |  |
+| Sim. Um desconto de \$49 é razoável para um vestido de \$140. |  |
+| Escreva uma frase completa que responda à pergunta. | O valor do desconto era \$49. |
 
 (b)  
-Original price = \$140  
-Amount of discount = \$49  
-Sale price = ?  
+Preço original = \$140  
+Valor do desconto = \$49  
+Preço promocional = ?  
 
 |  |  |
 |----|----|
-| Identify what you are asked to find. | What is the sale price of the dress? |
-| Choose a variable to represent it. | Let $s =$ the sale price. |
-| Write a sentence that gives the information to find it. | The sale price is the original price minus the discount. |
-| Translate into an equation. |  |
-| Simplify. |  |
-| Check if this answer is reasonable. |  |
-| Yes. The sale price, \$91, is less than the original price, \$140. |  |
-| Write a complete sentence that answers the question. | The sale price of the dress was \$91. |
+| Identifique o que se pede para encontrar. | Qual é o preço promocional do vestido? |
+| Escolha uma variável para representá-lo. | Seja $s =$ o preço promocional. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | O preço promocional é o preço original menos o desconto. |
+| Traduza para uma equação. |  |
+| Simplifique. |  |
+| Verifique se esta resposta é razoável. |  |
+| Sim. O preço promocional, \$91, é menor que o preço original, \$140. |  |
+| Escreva uma frase completa que responda à pergunta. | O preço promocional do vestido era \$91. |
 
-### Try It 6.59
+### Tente 6.59
 
-Find (a) the amount of discount and (b) the sale price: Sergio bought a belt that was discounted $\text{40\%}$ from an original price of $\text{\$29}.$
+Encontre (a) o valor do desconto e (b) o preço promocional: Sergio comprou um cinto que estava com desconto de $\text{40\%}$ sobre um preço original de $\text{\$29}.$
 
-### Try It 6.60
+### Tente 6.60
 
-Find (a) the amount of discount and (b) the sale price: Oscar bought a barbecue grill that was discounted $\text{65\%}$ from an original price of $\text{\$395}.$
+Encontre (a) o valor do desconto e (b) o preço promocional: Oscar comprou uma churrasqueira que estava com desconto de $\text{65\%}$ sobre um preço original de $\text{\$395}.$
 
-There may be times when you buy something on sale and want to know the discount rate. The next example will show this case.
+Pode haver momentos em que você compre algo em promoção e queira saber a taxa de desconto. O próximo exemplo mostrará esse caso.
 
-### Example 6.31
+### Exemplo 6.31
 
-Jeannette bought a swimsuit at a sale price of $\text{\$13.95}.$ The original price of the swimsuit was $\text{\$31}.$ Find the (a) amount of discount and (b) discount rate.
+Jeannette comprou um maiô por um preço promocional de $\text{\$13,95}.$ O preço original do maiô era $\text{\$31}.$ Encontre (a) o valor do desconto e (b) a taxa de desconto.
 
-#### Solution
+#### Solução
 
-(a) Before beginning, you may find it helpful to organize the information in a list.  
-Original price = \$31  
-Amount of discount = ?  
-Sale price = \$13.95
-
-|  |  |
-|----|----|
-| Identify what you are asked to find. | What is the amount of discount? |
-| Choose a variable to represent it. | Let $d =$ the amount of discount. |
-| Write a sentence that gives the information to find it. | The discount is the original price minus the sale price. |
-| Translate into an equation. |  |
-| Simplify. |  |
-| Check if this answer is reasonable. |  |
-| Yes. The \$17.05 discount is less than the original price. |  |
-| Write a complete sentence that answers the question. | The amount of discount was \$17.05. |
-
-(b) Before beginning, you may find it helpful to organize the information in a list.  
-Original price = \$31  
-Amount of discount = \$17.05  
-Discount rate = ?
+(a) Antes de começar, pode ser útil organizar as informações em uma lista.  
+Preço original = \$31  
+Valor do desconto = ?  
+Preço promocional = \$13,95
 
 |  |  |
 |----|----|
-| Identify what you are asked to find. | What is the discount rate? |
-| Choose a variable to represent it. | Let $r =$ the discount rate. |
-| Write a sentence that gives the information to find it. | The discount is what percent of the original price? |
-| Translate into an equation. |  |
-| Divide. |  |
-| Simplify. |  |
-| Check if this answer is reasonable. |  |
-| The rate of discount was a little more than 50% and the amount of discount is a little more than half of \$31. |  |
-| Write a complete sentence that answers the question. | The rate of discount was 55%. |
+| Identifique o que se pede para encontrar. | Qual é o valor do desconto? |
+| Escolha uma variável para representá-lo. | Seja $d =$ o valor do desconto. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | O desconto é o preço original menos o preço promocional. |
+| Traduza para uma equação. |  |
+| Simplifique. |  |
+| Verifique se esta resposta é razoável. |  |
+| Sim. O desconto de \$17,05 é menor que o preço original. |  |
+| Escreva uma frase completa que responda à pergunta. | O valor do desconto era \$17,05. |
 
-### Try It 6.61
+(b) Antes de começar, pode ser útil organizar as informações em uma lista.  
+Preço original = \$31  
+Valor do desconto = \$17,05  
+Taxa de desconto = ?
 
-Find (a) the amount of discount and (b) the discount rate: Lena bought a kitchen table at the sale price of $\text{\$375.20}.$ The original price of the table was $\text{\$560}.$
+|  |  |
+|----|----|
+| Identifique o que se pede para encontrar. | Qual é a taxa de desconto? |
+| Escolha uma variável para representá-lo. | Seja $r =$ a taxa de desconto. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | O desconto é qual porcentagem do preço original? |
+| Traduza para uma equação. |  |
+| Divida. |  |
+| Simplifique. |  |
+| Verifique se esta resposta é razoável. |  |
+| A taxa de desconto foi um pouco mais de 50% e o valor do desconto é um pouco mais da metade de \$31. |  |
+| Escreva uma frase completa que responda à pergunta. | A taxa de desconto era 55%. |
 
-### Try It 6.62
+### Tente 6.61
 
-Find (a) the amount of discount and (b) the discount rate: Nick bought a multi-room air conditioner at a sale price of $\text{\$340}.$ The original price of the air conditioner was $\text{\$400}.$
+Encontre (a) o valor do desconto e (b) a taxa de desconto: Lena comprou uma mesa de cozinha pelo preço promocional de $\text{\$375,20}.$ O preço original da mesa era $\text{\$560}.$
 
-### Solve Mark-up Applications
+### Tente 6.62
 
-Applications of mark-up are very common in retail settings. The price a retailer pays for an item is called the **wholesale price**. The retailer then adds a **mark-up** to the wholesale price to get the **list price**, the price he sells the item for. The mark-up is usually calculated as a percent of the wholesale price. The percent is called the **mark-up rate**. To determine the amount of mark-up, multiply the mark-up rate by the wholesale price. We summarize the mark-up model in the box below.
+Encontre (a) o valor do desconto e (b) a taxa de desconto: Nick comprou um ar-condicionado multiambiente por um preço promocional de $\text{\$340}.$ O preço original do ar-condicionado era $\text{\$400}.$
 
-### Mark-up
+### Resolver aplicações de markup (acréscimo)
 
-The mark-up is the amount added to the wholesale price.
+As aplicações de markup (acréscimo) são muito comuns em ambientes de varejo. O preço que um varejista paga por um item é chamado de **preço de atacado**. O varejista então adiciona um **markup (acréscimo)** ao preço de atacado para obter o **preço de venda**, o preço pelo qual ele vende o item. O markup geralmente é calculado como uma porcentagem do preço de atacado. Essa porcentagem é chamada de **taxa de markup (acréscimo)**. Para determinar o valor do markup, multiplique a taxa de markup pelo preço de atacado. Resumimos o modelo de markup no quadro abaixo.
+
+### Markup (acréscimo)
+
+O markup é o valor adicionado ao preço de atacado.
 
 $$
 \begin{array}{rcl}
-\text{amount of mark-up} & = & {\text{mark-up rate} \cdot \text{wholesale price}} \\
-\text{list price} & = & {\text{wholesale price} + \text{mark up}}
+\text{valor do markup} & = & {\text{taxa de markup} \cdot \text{preço de atacado}} \\
+\text{preço de venda} & = & {\text{preço de atacado} + \text{markup}}
 \end{array}
 $$
 
-The list price should always be more than the wholesale price.
+O preço de venda deve ser sempre maior que o preço de atacado.
 
-### Example 6.32
+### Exemplo 6.32
 
-Adam's art gallery bought a photograph at the wholesale price of $\text{\$250}.$ Adam marked the price up $\text{40\%}.$ Find the (a) amount of mark-up and (b) the list price of the photograph.
+A galeria de arte de Adam comprou uma fotografia pelo preço de atacado de $\text{\$250}.$ Adam aumentou o preço em $\text{40\%}.$ Encontre (a) o valor do markup e (b) o preço de venda da fotografia.
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 | (a) |  |
-| Identify what you are asked to find. | What is the amount of mark-up? |
-| Choose a variable to represent it. | Let $m =$ the amount of each mark-up. |
-| Write a sentence that gives the information to find it. | The mark-up is 40% of the wholesale price. |
-| Translate into an equation. |  |
-| Simplify. |  |
-| Check if this answer is reasonable. |  |
-| Yes. The markup rate is less than 50% and \$100 is less than half of \$250. |  |
-| Write a complete sentence that answers the question. | The mark-up on the photograph was \$100. |
+| Identifique o que se pede para encontrar. | Qual é o valor do markup? |
+| Escolha uma variável para representá-lo. | Seja $m =$ o valor de cada markup. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | O markup é 40% do preço de atacado. |
+| Traduza para uma equação. |  |
+| Simplifique. |  |
+| Verifique se esta resposta é razoável. |  |
+| Sim. A taxa de markup é menor que 50% e \$100 é menos da metade de \$250. |  |
+| Escreva uma frase completa que responda à pergunta. | O markup sobre a fotografia era \$100. |
 
 |  |  |
 |----|----|
 | (b) |  |
-| Identify what you are asked to find. | What is the list price? |
-| Choose a variable to represent it. | Let $p =$ the list price. |
-| Write a sentence that gives the information to find it. | The list price is the wholesale price plus the mark-up. |
-| Translate into an equation. |  |
-| Simplify. |  |
-| Check if this answer is reasonable. |  |
-| Yes. The list price, \$350, is more than the wholesale price, \$250. |  |
-| Write a complete sentence that answers the question. | The list price of the photograph was \$350. |
+| Identifique o que se pede para encontrar. | Qual é o preço de venda? |
+| Escolha uma variável para representá-lo. | Seja $p =$ o preço de venda. |
+| Escreva uma frase que forneça as informações para encontrá-lo. | O preço de venda é o preço de atacado mais o markup. |
+| Traduza para uma equação. |  |
+| Simplifique. |  |
+| Verifique se esta resposta é razoável. |  |
+| Sim. O preço de venda, \$350, é maior que o preço de atacado, \$250. |  |
+| Escreva uma frase completa que responda à pergunta. | O preço de venda da fotografia era \$350. |
 
-### Try It 6.63
+### Tente 6.63
 
-Jim's music store bought a guitar at wholesale price $\text{\$1,200}.$ Jim marked the price up $\text{50\%}.$ Find the (a) amount of mark-up and (b) the list price.
+A loja de música de Jim comprou uma guitarra pelo preço de atacado de $\text{\$1.200}.$ Jim aumentou o preço em $\text{50\%}.$ Encontre (a) o valor do markup e (b) o preço de venda.
 
-### Try It 6.64
+### Tente 6.64
 
-The Auto Resale Store bought Pablo's Toyota for $\text{\$8,500}.$ They marked the price up $\text{35\%}.$ Find the (a) amount of mark-up and (b) the list price.
+A Auto Resale Store comprou o Toyota de Pablo por $\text{\$8.500}.$ Eles aumentaram o preço em $\text{35\%}.$ Encontre (a) o valor do markup e (b) o preço de venda.

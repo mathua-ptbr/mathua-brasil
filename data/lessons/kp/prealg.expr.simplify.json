@@ -1,29 +1,29 @@
 [
   {
-    "label": "Like Terms",
-    "section": "Like Terms",
+    "label": "Termos Semelhantes",
+    "section": "Termos Semelhantes",
     "subgoals": [
-      "Like terms have the same variable part.",
-      "3x and 5x combine to 8x.",
-      "Constants are like terms with no variable, so they combine with each other."
+      "Termos semelhantes têm a mesma parte variável.",
+      "3x e 5x se combinam para formar 8x.",
+      "Constantes são termos semelhantes sem variável, então se combinam entre si."
     ]
   },
   {
-    "label": "The Distributive Property",
-    "section": "The Distributive Property",
+    "label": "A Propriedade Distributiva",
+    "section": "A Propriedade Distributiva",
     "subgoals": [
-      "A factor outside parentheses multiplies every term inside.",
-      "2(3x + 4) becomes 6x + 8.",
-      "When the factor is negative, watch the signs of every term inside the parentheses."
+      "Um fator fora dos parênteses multiplica cada termo de dentro.",
+      "2(3x + 4) se torna 6x + 8.",
+      "Quando o fator é negativo, observe os sinais de cada termo dentro dos parênteses."
     ]
   },
   {
-    "label": "A Simplified Expression",
-    "section": "A Simplified Expression",
+    "label": "Uma Expressão Simplificada",
+    "section": "Uma Expressão Simplificada",
     "subgoals": [
-      "An expression is simplified when no parentheses remain and no like terms can be combined.",
-      "Simplification does not change the value of the expression for any input.",
-      "Write the result with the variable terms first and the constant last, following the usual convention."
+      "Uma expressão está simplificada quando não restam parênteses e nenhum termo semelhante pode ser reduzido.",
+      "A simplificação não altera o valor da expressão para nenhum valor de entrada.",
+      "Escreva o resultado com os termos com variável primeiro e a constante por último, seguindo a convenção usual."
     ]
   }
 ]

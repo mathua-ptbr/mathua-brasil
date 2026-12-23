@@ -1,19 +1,19 @@
-# Density as a rate
+# Densidade como taxa
 
-## Mass From Density and Volume
+## Massa a partir da densidade e do volume
 
-Density is a rate that compares mass with volume, usually in grams per cubic centimetre. Multiply density by volume to get mass. Aluminium has a density of 2.7 grams per cubic centimetre, so 40 cubic centimetres weigh \\(2.7 \\times 40 = 108\\) grams.
+A densidade é uma taxa que compara massa com volume, geralmente em gramas por centímetro cúbico. Multiplique a densidade pelo volume para obter a massa. O alumínio tem densidade de 2,7 gramas por centímetro cúbico, então 40 centímetros cúbicos pesam \\(2,7 \\times 40 = 108\\) gramas.
 
-Carry the units through the multiplication. Grams per cubic centimetre times cubic centimetres leaves grams. A result in grams is the expected kind of answer for a mass question.
+Carregue as unidades ao longo da multiplicação. Gramas por centímetro cúbico vezes centímetros cúbicos resulta em gramas. Um resultado em gramas é o tipo de resposta esperado para uma questão sobre massa.
 
-## Volume From Mass and Density
+## Volume a partir da massa e da densidade
 
-Volume is mass divided by density. A piece of the same aluminium with a mass of 540 grams occupies \\(540 \\div 2.7 = 200\\) cubic centimetres.
+O volume é a massa dividida pela densidade. Um pedaço do mesmo alumínio com massa de 540 gramas ocupa \\(540 \\div 2,7 = 200\\) centímetros cúbicos.
 
-The divisor must be the density, not the mass. Dividing density by mass gives a tiny number whose units are inverted. Only a unit check exposes that mistake. Write the units beside each number before dividing.
+O divisor deve ser a densidade, não a massa. Dividir a densidade pela massa dá um número muito pequeno cujas unidades estão invertidas. Somente uma verificação das unidades revela esse erro. Escreva as unidades ao lado de cada número antes de dividir.
 
-## Density From Mass and Volume
+## Densidade a partir da massa e do volume
 
-Density comes from dividing mass by volume. A block of mass 810 grams and volume 300 cubic centimetres has density \\(810 \\div 300 = 2.7\\) grams per cubic centimetre, which identifies the material as aluminium.
+A densidade vem da divisão da massa pelo volume. Um bloco de massa 810 gramas e volume 300 centímetros cúbicos tem densidade \\(810 \\div 300 = 2,7\\) gramas por centímetro cúbico, o que identifica o material como alumínio.
 
-Compare the result with a table of known densities to judge plausibility. A density near 1 belongs to water. A metal near 2.7 is light, so an answer of 27 suggests the decimal point has shifted.
+Compare o resultado com uma tabela de densidades conhecidas para julgar a plausibilidade. Uma densidade próxima de 1 pertence à água. Um metal próximo de 2,7 é leve, então uma resposta de 27 sugere que a vírgula decimal se deslocou.

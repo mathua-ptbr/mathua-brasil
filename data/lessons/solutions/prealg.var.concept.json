@@ -1,15 +1,15 @@
 {
   "concept": "prealg.var.concept",
-  "setup": "x = [[n]], and the expression is 3x.",
+  "setup": "x = [[n]], e a expressão é 3x.",
   "steps": [
     {
       "fact": "coef",
-      "say": "Writing a number next to a letter means multiplication, so 3x is 3 multiplied by x, not the two-digit number 3 and x together."
+      "say": "Escrever um número ao lado de uma letra significa multiplicação, então 3x é 3 multiplicado por x, e não o número de dois dígitos formado por 3 e x juntos."
     },
     {
       "fact": "n",
-      "say": "Substituting x = [[n]]: 3 × [[n]] = [[result]]."
+      "say": "Substituindo x = [[n]]: 3 × [[n]] = [[result]]."
     }
   ],
-  "answer": "So 3x = [[result]]."
+  "answer": "Portanto, 3x = [[result]]."
 }

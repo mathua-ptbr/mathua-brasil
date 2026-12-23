@@ -1,15 +1,15 @@
 {
   "concept": "pct.ops.increase",
-  "setup": "You are finding a [[p]]% increase on [[orig]].",
+  "setup": "Você está calculando um aumento de [[p]]% sobre [[orig]].",
   "steps": [
     {
       "fact": "orig",
-      "say": "A [[p]]% increase is the original plus that percent *of the original* — not a percent of some other amount."
+      "say": "Um aumento de [[p]]% é o valor original mais essa porcentagem *do valor original* — não uma porcentagem de algum outro valor."
     },
     {
       "fact": "inc",
-      "say": "[[p]]% of [[orig]] is [[inc]], so the new amount is [[orig]] + [[inc]]."
+      "say": "[[p]]% de [[orig]] é [[inc]], então o novo valor é [[orig]] + [[inc]]."
     }
   ],
-  "answer": "The increased amount is [[result]]."
+  "answer": "O valor aumentado é [[result]]."
 }
