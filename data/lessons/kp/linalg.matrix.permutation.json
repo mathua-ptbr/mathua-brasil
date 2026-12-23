@@ -1,29 +1,29 @@
 [
   {
-    "label": "The permutation-matrix shape",
-    "section": "The permutation-matrix shape",
+    "label": "A forma da matriz de permutação",
+    "section": "A forma da matriz de permutação",
     "subgoals": [
-      "State the governing relation for permutation matrices",
-      "Identify the quantities in the permutation matrices step",
-      "Carry out the permutation matrices computation"
+      "Enunciar a relação que rege as matrizes de permutação",
+      "Identificar as grandezas na etapa de matrizes de permutação",
+      "Executar o cálculo de matrizes de permutação"
     ]
   },
   {
-    "label": "Sign and inversions",
-    "section": "Sign and inversions",
+    "label": "Sinal e inversões",
+    "section": "Sinal e inversões",
     "subgoals": [
-      "State the governing relation for permutation matrices",
-      "Identify the quantities in the sign and inversions step",
-      "Carry out the sign and inversions computation"
+      "Enunciar a relação que rege as matrizes de permutação",
+      "Identificar as grandezas na etapa de sinal e inversões",
+      "Executar o cálculo de sinal e inversões"
     ]
   },
   {
-    "label": "Acting on a vector",
-    "section": "Acting on a vector",
+    "label": "Agindo sobre um vetor",
+    "section": "Agindo sobre um vetor",
     "subgoals": [
-      "State the governing relation for permutation matrices",
-      "Identify the quantities in the acting on a vector step",
-      "Carry out the acting on a vector computation"
+      "Enunciar a relação que rege as matrizes de permutação",
+      "Identificar as grandezas na etapa de agir sobre um vetor",
+      "Executar o cálculo de agir sobre um vetor"
     ]
   }
 ]

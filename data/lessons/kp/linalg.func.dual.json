@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Match the dimension",
-      "Build the dual basis",
-      "Pair basis elements"
+      "Igualar a dimensão",
+      "Construir a base dual",
+      "Emparelhar elementos da base"
     ]
   },
   {
-    "label": "Pairing",
-    "section": "Pairing",
+    "label": "Emparelhamento",
+    "section": "Pareamento",
     "subgoals": [
-      "Evaluate a functional",
-      "Write the coordinate product",
-      "Distinguish row from column"
+      "Calcular o valor de um funcional",
+      "Escrever o produto das coordenadas",
+      "Distinguir linha de coluna"
     ]
   },
   {
-    "label": "Double dual",
-    "section": "Double dual",
+    "label": "Duplo dual",
+    "section": "Duplo dual",
     "subgoals": [
-      "Map into the double dual",
-      "Check injectivity",
-      "Use finite dimension"
+      "Mapear no duplo dual",
+      "Verificar a injetividade",
+      "Usar a dimensão finita"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The trace",
-    "section": "The trace",
+    "label": "O traço",
+    "section": "O traço",
     "subgoals": [
-      "Define the trace",
-      "Compute it",
-      "Note it is not visible on the diagonal"
+      "Definir o traço",
+      "Calculá-lo",
+      "Observar que ele não é visível na diagonal"
     ]
   },
   {
-    "label": "Why it is the sum",
-    "section": "Why it is the sum",
+    "label": "Por que é a soma",
+    "section": "Por que é a soma",
     "subgoals": [
-      "Use the characteristic polynomial",
-      "Invoke the factor theorem",
-      "Conclude the identity"
+      "Usar o polinômio característico",
+      "Invocar o teorema do fator",
+      "Concluir a identidade"
     ]
   },
   {
-    "label": "Using it",
-    "section": "Using it",
+    "label": "Usando-o",
+    "section": "Como usá-lo",
     "subgoals": [
-      "Recover one eigenvalue from the trace",
-      "Note the pair of invariants",
-      "Say when the pair is enough"
+      "Recuperar um autovalor a partir do traço",
+      "Observar o par de invariantes",
+      "Dizer quando o par é suficiente"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Numerical rank",
-    "section": "Numerical rank",
+    "label": "Posto numérico",
+    "section": "Posto numérico",
     "subgoals": [
-      "Choose a tolerance",
-      "Count large singular values",
-      "Scale by the largest"
+      "Escolher uma tolerância",
+      "Contar os valores singulares grandes",
+      "Escalar pelo maior"
     ]
   },
   {
-    "label": "Factorisations",
-    "section": "Factorisations",
+    "label": "Fatorações",
+    "section": "Fatorações",
     "subgoals": [
-      "Pivot the columns",
-      "Compare with the SVD",
-      "Read the separation"
+      "Pivotear as colunas",
+      "Comparar com a SVD",
+      "Ler a separação"
     ]
   },
   {
-    "label": "Truncation",
-    "section": "Truncation",
+    "label": "Truncamento",
+    "section": "Truncamento",
     "subgoals": [
-      "Drop small values",
-      "Bound the error",
-      "Choose the rank"
+      "Descartar valores pequenos",
+      "Limitar o erro",
+      "Escolher o posto"
     ]
   }
 ]

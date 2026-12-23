@@ -1,29 +1,29 @@
 [
   {
-    "label": "Independent or dependent",
-    "section": "Independent or dependent",
+    "label": "Independentes ou dependentes",
+    "section": "Independente ou dependente",
     "subgoals": [
-      "Define independence",
-      "Recognise dependence as redundancy",
-      "Test two vectors"
+      "Definir independência",
+      "Reconhecer a dependência como redundância",
+      "Testar dois vetores"
     ]
   },
   {
-    "label": "Counting the independent ones",
-    "section": "Counting the independent ones",
+    "label": "Contando os independentes",
+    "section": "Contando os independentes",
     "subgoals": [
-      "Count via the rank",
-      "Say the count is what matters",
-      "Find a maximal independent subset"
+      "Contar por meio do posto",
+      "Dizer que a contagem é o que importa",
+      "Encontrar um subconjunto independente maximal"
     ]
   },
   {
-    "label": "Why the count is the dimension",
-    "section": "Why the count is the dimension",
+    "label": "Por que a contagem é a dimensão",
+    "section": "Por que a contagem é a dimensão",
     "subgoals": [
-      "Define dimension",
-      "Relate independent and spanning sets",
-      "See a basis as a choice"
+      "Definir dimensão",
+      "Relacionar conjuntos independentes e geradores",
+      "Ver uma base como uma escolha"
     ]
   }
 ]

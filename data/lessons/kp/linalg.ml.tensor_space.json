@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Multiply the dimensions",
-      "Count basis pairs",
-      "Separate tensor from matrix"
+      "Multiplicar as dimensões",
+      "Contar pares de bases",
+      "Separar tensor de matriz"
     ]
   },
   {
-    "label": "Universality",
-    "section": "Universality",
+    "label": "Universalidade",
+    "section": "Universalidade",
     "subgoals": [
-      "Factor a bilinear map",
-      "State uniqueness",
-      "Recognise the universal property"
+      "Fatorar uma aplicação bilinear",
+      "Enunciar a unicidade",
+      "Reconhecer a propriedade universal"
     ]
   },
   {
-    "label": "Indexing",
-    "section": "Indexing",
+    "label": "Indexação",
+    "section": "Indexação",
     "subgoals": [
-      "Expand a pure tensor",
-      "Read the array shape",
-      "Avoid confusing the two spaces"
+      "Expandir um tensor puro",
+      "Ler o formato do arranjo",
+      "Evitar confundir os dois espaços"
     ]
   }
 ]

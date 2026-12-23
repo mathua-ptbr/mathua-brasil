@@ -1,21 +1,21 @@
-# The Matrix of a Linear Transformation
+# A Matriz de uma Transformação Linear
 
-A linear transformation is determined by what it does to a basis. Once the images of the basis vectors are known, every other input is fixed by linearity. A matrix is simply the record of those images in a chosen pair of bases.
+Uma transformação linear é determinada pelo que ela faz com uma base. Uma vez conhecidas as imagens dos vetores da base, qualquer outra entrada fica determinada pela linearidade. Uma matriz é simplesmente o registro dessas imagens em um par de bases escolhido.
 
-## Images of Basis Vectors
+## Imagens dos Vetores da Base
 
-Let $T$ be linear and let $e_1, \ldots, e_n$ be the standard basis of $\mathbb{R}^n$. Every vector is a combination $x = x_1 e_1 + \cdots + x_n e_n$. Linearity gives
+Seja $T$ linear e sejam $e_1, \ldots, e_n$ a base canônica de $\mathbb{R}^n$. Todo vetor é uma combinação $x = x_1 e_1 + \cdots + x_n e_n$. A linearidade fornece
 
 $$T(x) = x_1 T(e_1) + \cdots + x_n T(e_n).$$
 
-So the whole transformation is known from the $n$ output vectors $T(e_j)$.
+Assim, toda a transformação é conhecida a partir dos $n$ vetores de saída $T(e_j)$.
 
-## Building the Standard Matrix
+## Construindo a Matriz Canônica
 
-Place $T(e_j)$ in column $j$ of a matrix $A$. Then $T(x) = Ax$ for every $x$. For example, a rotation through angle $\theta$ sends $e_1$ to $(\cos\theta, \sin\theta)$ and $e_2$ to $(-\sin\theta, \cos\theta)$, so those two vectors are the columns of its matrix.
+Coloque $T(e_j)$ na coluna $j$ de uma matriz $A$. Então $T(x) = Ax$ para todo $x$. Por exemplo, uma rotação de ângulo $\theta$ leva $e_1$ em $(\cos\theta, \sin\theta)$ e $e_2$ em $(-\sin\theta, \cos\theta)$, de modo que esses dois vetores são as colunas de sua matriz.
 
-The same rule works for any basis. If $\mathcal{B}$ is a basis, the matrix of $T$ relative to $\mathcal{B}$ has the coordinate vectors of $T(b_j)$ as its columns.
+A mesma regra vale para qualquer base. Se $\mathcal{B}$ é uma base, a matriz de $T$ em relação a $\mathcal{B}$ tem como colunas os vetores de coordenadas de $T(b_j)$.
 
-## Matrices under a Change of Basis
+## Matrizes sob uma Mudança de Base
 
-Changing the basis changes the matrix but not the transformation. If $P$ converts $\mathcal{B}$-coordinates to standard coordinates, the matrix in the new basis is $P^{-1} A P$. Similar matrices represent the same linear map in different bases, so trace, determinant and eigenvalues are unchanged.
+Mudar a base muda a matriz, mas não a transformação. Se $P$ converte coordenadas em $\mathcal{B}$ para coordenadas canônicas, a matriz na nova base é $P^{-1} A P$. Matrizes semelhantes representam a mesma transformação linear em bases diferentes, portanto traço, determinante e autovalores não se alteram.

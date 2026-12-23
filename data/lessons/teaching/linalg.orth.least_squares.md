@@ -1,31 +1,31 @@
-# Least-Squares Solutions
+# Soluções de Mínimos Quadrados
 
-## When a system has no solution
+## Quando um sistema não tem solução
 
-An overdetermined system usually has no exact solution, because the right-hand side does not lie in the column space of the coefficient matrix. Least squares replaces the impossible exact solution with the vector in the column space that is closest to the data.
+Um sistema sobredeterminado geralmente não tem solução exata, porque o lado direito não pertence ao espaço coluna da matriz de coeficientes. Os mínimos quadrados substituem a solução exata impossível pelo vetor do espaço coluna que está mais próximo dos dados.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta com a álgebra linear ao redor.
 
-- Recognise an inconsistent overdetermined system
-- Describe the least-squares goal
-- Distinguish exact and approximate solutions
+- Reconhecer um sistema sobredeterminado inconsistente
+- Descrever o objetivo dos mínimos quadrados
+- Distinguir soluções exatas e aproximadas
 
-## The normal equations
+## As equações normais
 
-The normal equations express the optimality condition that the residual is orthogonal to the column space. Solving them gives the projection of the data onto the column space and the coefficient vector of the best-fitting model.
+As equações normais expressam a condição de otimalidade de que o resíduo é ortogonal ao espaço coluna. Resolvê-las fornece a projeção dos dados sobre o espaço coluna e o vetor de coeficientes do modelo que melhor se ajusta.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta com a álgebra linear ao redor.
 
-- Write the normal equations
-- Solve a small normal system
-- Interpret the projection onto the column space
+- Escrever as equações normais
+- Resolver um pequeno sistema normal
+- Interpretar a projeção sobre o espaço coluna
 
-## Residuals and fit
+## Resíduos e ajuste
 
-Residuals measure the vertical distance between observed and predicted values. The sum of squared residuals is minimised by the least-squares solution, and comparing this sum across candidate models shows which one fits the data better.
+Os resíduos medem a distância vertical entre os valores observados e os valores previstos. A soma dos quadrados dos resíduos é minimizada pela solução de mínimos quadrados, e comparar essa soma entre modelos candidatos mostra qual deles se ajusta melhor aos dados.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta com a álgebra linear ao redor.
 
-- Compute a residual
-- Sum squared residuals
-- Compare candidate lines by residual size
+- Calcular um resíduo
+- Somar os quadrados dos resíduos
+- Comparar retas candidatas pelo tamanho do resíduo

@@ -1,21 +1,21 @@
-# Rank of a bilinear form
+# Posto de uma forma bilinear
 
-A bilinear form has a rank, the rank of any matrix that represents it. The rank measures how much of the form survives after a change of basis.
+Uma forma bilinear tem um posto, o posto de qualquer matriz que a represente. O posto mede quanto da forma sobrevive após uma mudança de base.
 
-## Matrix
+## Matriz
 
-Fixing bases turns a bilinear form into a matrix B. A change of basis sends B to P transpose times B times P, which preserves rank.
+Fixar bases transforma uma forma bilinear em uma matriz B. Uma mudança de base envia B para P transposta vezes B vezes P, o que preserva o posto.
 
-## Nullity
+## Nulidade
 
-The rank plus the nullity equals the dimension. The nullity counts directions that pair to zero with every vector.
+O posto mais a nulidade é igual à dimensão. A nulidade conta as direções que se emparelham com zero com todo vetor.
 
-## Degeneracy
+## Degenerescência
 
-A form is non-degenerate exactly when its matrix is invertible. Degeneracy is a basis-independent property, not an artefact of coordinates.
+Uma forma é não degenerada exatamente quando sua matriz é invertível. A degenerescência é uma propriedade independente da base, não um artefato das coordenadas.
 
-To check your understanding, represent the form, apply rank-nullity and test invertibility.
+Para verificar seu entendimento, represente a forma, aplique o teorema do posto e da nulidade e teste a invertibilidade.
 
-Rank is the first invariant of a bilinear form, and non-degeneracy is its first qualitative distinction.
+O posto é o primeiro invariante de uma forma bilinear, e a não degenerescência é sua primeira distinção qualitativa.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

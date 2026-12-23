@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reflection formula",
-    "section": "Reflection formula",
+    "label": "Fórmula da reflexão",
+    "section": "Fórmula da reflexão",
     "subgoals": [
-      "State the governing relation for householder reflections",
-      "Identify the quantities in the reflection formula step",
-      "Carry out the reflection formula computation"
+      "Enunciar a relação que rege as reflexões de Householder",
+      "Identificar as grandezas na etapa da fórmula da reflexão",
+      "Realizar o cálculo da fórmula da reflexão"
     ]
   },
   {
-    "label": "Determinant",
-    "section": "Determinant",
+    "label": "Determinante",
+    "section": "Determinante",
     "subgoals": [
-      "State the governing relation for householder reflections",
-      "Identify the quantities in the determinant step",
-      "Carry out the determinant computation"
+      "Enunciar a relação que rege as reflexões de Householder",
+      "Identificar as grandezas na etapa do determinante",
+      "Realizar o cálculo do determinante"
     ]
   },
   {
-    "label": "Symmetry",
-    "section": "Symmetry",
+    "label": "Simetria",
+    "section": "Simetria",
     "subgoals": [
-      "State the governing relation for householder reflections",
-      "Identify the quantities in the symmetry step",
-      "Carry out the symmetry computation"
+      "Enunciar a relação que rege as reflexões de Householder",
+      "Identificar as grandezas na etapa da simetria",
+      "Realizar o cálculo da simetria"
     ]
   }
 ]

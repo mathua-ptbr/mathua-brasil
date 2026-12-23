@@ -1,29 +1,29 @@
 [
   {
-    "label": "Matrix",
-    "section": "Matrix",
+    "label": "Matriz",
+    "section": "Matriz",
     "subgoals": [
-      "Represent the form",
-      "Change both bases",
-      "Check rank invariance"
+      "Representar a forma",
+      "Mudar ambas as bases",
+      "Verificar a invariância do posto"
     ]
   },
   {
-    "label": "Nullity",
-    "section": "Nullity",
+    "label": "Nulidade",
+    "section": "Nulidade",
     "subgoals": [
-      "Apply rank-nullity",
-      "Identify the radical",
-      "Compute the deficiency"
+      "Aplicar o teorema do posto e da nulidade",
+      "Identificar o radical",
+      "Calcular a deficiência"
     ]
   },
   {
-    "label": "Degeneracy",
-    "section": "Degeneracy",
+    "label": "Degeneração",
+    "section": "Degenerescência",
     "subgoals": [
-      "Test invertibility",
-      "Relate to the radical",
-      "Separate form from matrix"
+      "Testar a invertibilidade",
+      "Relacionar ao radical",
+      "Separar a forma da matriz"
     ]
   }
 ]

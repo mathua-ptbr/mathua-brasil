@@ -1,21 +1,21 @@
-# Backward error
+# Erro reverso
 
-Backward error asks which nearby problem the computed answer solves exactly. A small backward error means the algorithm is stable, whatever the forward error.
+O erro reverso pergunta qual problema próximo a resposta calculada resolve exatamente. Um erro reverso pequeno significa que o algoritmo é estável, qualquer que seja o erro direto.
 
-## Definition
+## Definição
 
-The backward error is the smallest perturbation of the data for which the computed answer is exact. It is measured relative to the data scale.
+O erro reverso é a menor perturbação dos dados para a qual a resposta calculada é exata. Ele é medido em relação à escala dos dados.
 
-## Stability
+## Estabilidade
 
-An algorithm is backward stable when its backward error is of the order of machine epsilon. Gaussian elimination with partial pivoting has this property in practice.
+Um algoritmo é reversamente estável quando seu erro reverso é da ordem do épsilon de máquina. A eliminação de Gauss com pivoteamento parcial tem essa propriedade na prática.
 
-## Transfer
+## Transferência
 
-Forward error is bounded by the condition number times backward error. A stable algorithm on an ill-conditioned problem can still return a poor answer.
+O erro direto é limitado pelo número de condição multiplicado pelo erro reverso. Um algoritmo estável em um problema mal-condicionado ainda pode retornar uma resposta ruim.
 
-To check your understanding, perturb the data, compare with epsilon and multiply by the condition.
+Para verificar seu entendimento, perturbe os dados, compare com o épsilon e multiplique pelo número de condição.
 
-Backward error attributes rounding to the problem, and condition attributes the rest to the problem's sensitivity.
+O erro reverso atribui o arredondamento ao problema, e o número de condição atribui o restante à sensibilidade do problema.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

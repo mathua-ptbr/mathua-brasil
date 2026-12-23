@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Set Av equal to lambda v with v nonzero",
-      "Rearrange into (A - lambda I)v = 0",
-      "Require det(A - lambda I) = 0 for a nontrivial v"
+      "Iguale Av a lambda v com v não nulo",
+      "Reorganize em (A - lambda I)v = 0",
+      "Exija det(A - lambda I) = 0 para um v não trivial"
     ]
   },
   {
-    "label": "The characteristic equation",
-    "section": "The characteristic equation",
+    "label": "A equação característica",
+    "section": "A equação característica",
     "subgoals": [
-      "Subtract lambda down the diagonal of A",
-      "Expand det(A - lambda I) into a polynomial",
-      "Solve the polynomial roots for lambda"
+      "Subtraia lambda ao longo da diagonal de A",
+      "Expanda det(A - lambda I) em um polinômio",
+      "Resolva as raízes do polinômio para lambda"
     ]
   },
   {
-    "label": "Eigenspaces",
-    "section": "Eigenspaces",
+    "label": "Autoespaços",
+    "section": "Autoespaços",
     "subgoals": [
-      "Plug each lambda back into (A - lambda I)v = 0",
-      "Row-reduce to read the free variables",
-      "Write the basis vectors spanning the null space"
+      "Substitua cada lambda de volta em (A - lambda I)v = 0",
+      "Escalone para ler as variáveis livres",
+      "Escreva os vetores da base que geram o núcleo"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Column space and null space",
-    "section": "Column Space and Null Space",
+    "label": "Espaço coluna e espaço nulo",
+    "section": "Espaço Coluna e Núcleo",
     "subgoals": [
-      "Define the column space as the span of the columns.",
-      "Define the null space as the kernel of the matrix.",
-      "Relate their dimensions to the rank and nullity."
+      "Definir o espaço coluna como o subespaço gerado pelas colunas.",
+      "Definir o espaço nulo como o núcleo da matriz.",
+      "Relacionar suas dimensões ao posto e à nulidade."
     ]
   },
   {
-    "label": "Row space and left null space",
-    "section": "Row Space and Left Null Space",
+    "label": "Espaço linha e espaço nulo à esquerda",
+    "section": "Espaço Linha e Núcleo à Esquerda",
     "subgoals": [
-      "Describe the row space and its basis from an echelon form.",
-      "Define the left null space through the transpose.",
-      "Relate the left null space to dependencies among rows."
+      "Descrever o espaço linha e sua base a partir de uma forma escalonada.",
+      "Definir o espaço nulo à esquerda por meio da transposta.",
+      "Relacionar o espaço nulo à esquerda às dependências entre as linhas."
     ]
   },
   {
-    "label": "Dimensions of the four subspaces",
-    "section": "Dimensions of the Four Subspaces",
+    "label": "Dimensões dos quatro subespaços",
+    "section": "Dimensões dos Quatro Subespaços",
     "subgoals": [
-      "State the four dimensions in terms of rank.",
-      "Check that paired dimensions add to the ambient dimension.",
-      "Use the dimensions to describe existence and uniqueness."
+      "Enunciar as quatro dimensões em termos do posto.",
+      "Verificar que as dimensões emparelhadas somam a dimensão do espaço ambiente.",
+      "Usar as dimensões para descrever existência e unicidade."
     ]
   }
 ]

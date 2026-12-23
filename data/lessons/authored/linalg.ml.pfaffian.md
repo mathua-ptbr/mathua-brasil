@@ -1,21 +1,21 @@
-# The Pfaffian
+# O Pfaffiano
 
-The Pfaffian is the square root of the determinant of an alternating matrix. It is defined only in even dimension and is a polynomial in the entries.
+O pfaffiano é a raiz quadrada do determinante de uma matriz antissimétrica. Ele é definido apenas em dimensão par e é um polinômio nas entradas.
 
-## Definition
+## Definição
 
-For an alternating matrix of order 2m, the Pfaffian is a sum over perfect matchings of the indices. Each matching contributes the product of its entries with a sign.
+Para uma matriz antissimétrica de ordem 2m, o pfaffiano é uma soma sobre os emparelhamentos perfeitos dos índices. Cada emparelhamento contribui com o produto de suas entradas acompanhado de um sinal.
 
-## Terms
+## Termos
 
-The number of perfect matchings of 2m indices is (2m-1)!!. For order four that is three terms, and for order six it is fifteen.
+O número de emparelhamentos perfeitos de 2m índices é (2m-1)!!. Para ordem quatro, isso dá três termos, e para ordem seis, quinze.
 
-## Square
+## Quadrado
 
-The square of the Pfaffian equals the determinant. This identity is why Pfaffians appear in fermionic integrals and in the theory of alternating forms.
+O quadrado do pfaffiano é igual ao determinante. Essa identidade é a razão pela qual os pfaffianos aparecem em integrais fermiônicas e na teoria das formas alternadas.
 
-To check your understanding, sum over matchings, count matchings and relate to the determinant.
+Para verificar sua compreensão, some sobre os emparelhamentos, conte os emparelhamentos e relacione com o determinante.
 
-The Pfaffian is the alternating analogue of the determinant, defined by pairings rather than permutations.
+O pfaffiano é o análogo antissimétrico do determinante, definido por pareamentos em vez de permutações.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,280 +1,280 @@
-# Matrices
+# Matrizes
 
 
-## Introduction
+## Introdução
 
-A matrix is a rectangular array of real numbers arranged in rows and columns. A matrix with \( m \) rows and \( n \) columns is said to have dimensions \( m \\times n \), and is called an \( m \\times n \) matrix. For example, a \( 3 \\times 2 \) matrix has 3 rows and 2 columns. Each number appearing in a matrix is called an element. Elements are identified by two subscript indices: the first indicates the row and the second the column. Thus \( a_{2,3} \) denotes the element in the second row and third column. A matrix \( A \) of dimensions \( m \\times n \) is written as follows:
+Uma matriz é um arranjo retangular de números reais dispostos em linhas e colunas. Uma matriz com \( m \) linhas e \( n \) colunas tem dimensões \( m \times n \) e é chamada de matriz \( m \times n \). Por exemplo, uma matriz \( 3 \times 2 \) tem 3 linhas e 2 colunas. Cada número que aparece em uma matriz é chamado de elemento. Os elementos são identificados por dois índices subscritos: o primeiro indica a linha e o segundo, a coluna. Assim, \( a_{2,3} \) denota o elemento da segunda linha e terceira coluna. Uma matriz \( A \) de dimensões \( m \times n \) é escrita da seguinte forma:
 
 \[
-A = \\begin{pmatrix}
-a_{11} & a_{12} & \\cdots & a_{1n} \\\\[6pt]
-a_{21} & a_{22} & \\cdots & a_{2n} \\\\[6pt]
-\\vdots & \\vdots & \\ddots & \\vdots \\\\[6pt]
-a_{m1} & a_{m2} & \\cdots & a_{mn}
-\\end{pmatrix}
+A = \begin{pmatrix}
+a_{11} & a_{12} & \cdots & a_{1n} \\[6pt]
+a_{21} & a_{22} & \cdots & a_{2n} \\[6pt]
+\vdots & \vdots & \ddots & \vdots \\[6pt]
+a_{m1} & a_{m2} & \cdots & a_{mn}
+\end{pmatrix}
 \]
 
-This is also written in compact form as \( A = (a_{ij}) \), where \( a_{ij} \) denotes the element in the \( i \)-th row and \( j \)-th column, with \( 1 \\leq i \\leq m \) and \( 1 \\leq j \\leq n \).
+Isso também é escrito na forma compacta como \( A = (a_{ij}) \), em que \( a_{ij} \) denota o elemento da \( i \)-ésima linha e \( j \)-ésima coluna, com \( 1 \leq i \leq m \) e \( 1 \leq j \leq n \).
 
-> The set of all \( m \\times n \) matrices with real entries forms an abelian group under addition. When restricted to square matrices of order \( n \), the additional structure of matrix multiplication makes \( M_{n\\times n}(\\mathbb{R}) \) a ring. The subset of invertible matrices of order \( n \) forms a group under multiplication, known as the general linear group \( GL(n, \\mathbb{R}) \).
+> O conjunto de todas as matrizes \( m \times n \) com entradas reais forma um grupo abeliano em relação à adição. Quando restrito a matrizes quadradas de ordem \( n \), a estrutura adicional da multiplicação de matrizes faz de \( M_{n\times n}(\mathbb{R}) \) um anel. O subconjunto das matrizes invertíveis de ordem \( n \) forma um grupo em relação à multiplicação, conhecido como grupo linear geral \( GL(n, \mathbb{R}) \).
 
-## Vectors and the zero matrix
+## Vetores e a matriz nula
 
-A matrix consisting of a single row is called a row vector, and a matrix consisting of a single column is called a column vector. The following are a row vector \( A \) with 3 columns and a column vector \( B \) with 3 rows:
+Uma matriz formada por uma única linha é chamada de vetor linha, e uma matriz formada por uma única coluna é chamada de vetor coluna. A seguir, temos um vetor linha \( A \) com 3 colunas e um vetor coluna \( B \) com 3 linhas:
 
 \[
-A = \\begin{pmatrix} a\_1 & a\_2 & a_3 \\end{pmatrix}
-\\qquad
-B = \\begin{pmatrix} b\_1 \\\\[6pt] b\_2 \\\\[6pt] b\_3 \\end{pmatrix}
+A = \begin{pmatrix} a_1 & a_2 & a_3 \end{pmatrix}
+\qquad
+B = \begin{pmatrix} b_1 \\[6pt] b_2 \\[6pt] b_3 \end{pmatrix}
 \]
 
-A matrix in which every element is equal to zero is called the zero matrix, denoted \( O \). The zero matrix plays the role of the additive identity in matrix addition, as discussed below.
+Uma matriz em que todos os elementos são iguais a zero é chamada de matriz nula, denotada por \( O \). A matriz nula desempenha o papel de elemento neutro da adição de matrizes, como discutido a seguir.
 
-> Row and column vectors are matrices in the usual sense and obey all the same algebraic rules. They are treated as special cases here for clarity, but are studied more extensively in the context of linear combinations and vector spaces.
+> Vetores linha e vetores coluna são matrizes no sentido usual e obedecem a todas as mesmas regras algébricas. Eles são tratados aqui como casos especiais por clareza, mas são estudados mais amplamente no contexto de combinações lineares e espaços vetoriais.
 
-## Square matrices and special types
+## Matrizes quadradas e tipos especiais
 
-A matrix is called square when its number of rows equals its number of columns, that is, when it has dimensions \( n \\times n \). The integer \( n \) is called the order of the matrix. In a square matrix, the elements \( a_{ij} \) for which \( i = j \) form the main diagonal. The elements for which \( i + j = n+1 \) form the secondary diagonal:
+Uma matriz é chamada de quadrada quando seu número de linhas é igual ao seu número de colunas, ou seja, quando tem dimensões \( n \times n \). O número inteiro \( n \) é chamado de ordem da matriz. Em uma matriz quadrada, os elementos \( a_{ij} \) para os quais \( i = j \) formam a diagonal principal. Os elementos para os quais \( i + j = n+1 \) formam a diagonal secundária:
 
 \[
-A = \\begin{pmatrix}
-\\boldsymbol{a_{11}} & a_{12} & a_{13} \\\\[6pt]
-a_{21} & \\boldsymbol{a_{22}} & a_{23} \\\\[6pt]
-a_{31} & a_{32} & \\boldsymbol{a_{33}}
-\\end{pmatrix}
+A = \begin{pmatrix}
+\boldsymbol{a_{11}} & a_{12} & a_{13} \\[6pt]
+a_{21} & \boldsymbol{a_{22}} & a_{23} \\[6pt]
+a_{31} & a_{32} & \boldsymbol{a_{33}}
+\end{pmatrix}
 \]
 
-A square matrix in which all elements outside the main diagonal are zero is called a diagonal matrix. The following is an example of a \( 3 \\times 3 \) diagonal matrix:
+Uma matriz quadrada em que todos os elementos fora da diagonal principal são zero é chamada de matriz diagonal. A seguir, temos um exemplo de matriz diagonal \( 3 \times 3 \):
 
 \[
-D = \\begin{pmatrix}
-4 & 0 & 0 \\\\[6pt]
-0 & 5 & 0 \\\\[6pt]
+D = \begin{pmatrix}
+4 & 0 & 0 \\[6pt]
+0 & 5 & 0 \\[6pt]
 0 & 0 & 6
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-A square matrix is called upper triangular if all elements below the main diagonal are zero, and lower triangular if all elements above the main diagonal are zero:
+Uma matriz quadrada é chamada de triangular superior se todos os elementos abaixo da diagonal principal forem zero, e de triangular inferior se todos os elementos acima da diagonal principal forem zero:
 
 \[
-U = \\begin{pmatrix}
-2 & -1 & 3 \\\\[6pt]
-0 & 5 & 4 \\\\[6pt]
+U = \begin{pmatrix}
+2 & -1 & 3 \\[6pt]
+0 & 5 & 4 \\[6pt]
 0 & 0 & 7
-\\end{pmatrix}
-\\qquad
-L = \\begin{pmatrix}
-3 & 0 & 0 \\\\[6pt]
--2 & 6 & 0 \\\\[6pt]
+\end{pmatrix}
+\qquad
+L = \begin{pmatrix}
+3 & 0 & 0 \\[6pt]
+-2 & 6 & 0 \\[6pt]
 5 & 1 & 4
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-A square matrix \( A \) is called symmetric if it equals its own transpose, that is, if \( A = A^{\\mathrm{T}} \). This means that \( a_{ij} = a_{ji} \) for all \( i \) and \( j \): the element in row \( i \) and column \( j \) equals the element in row \( j \) and column \( i \). The following is a \( 3 \\times 3 \) symmetric matrix:
+Uma matriz quadrada \( A \) é chamada de simétrica se for igual à sua própria transposta, ou seja, se \( A = A^{\mathrm{T}} \). Isso significa que \( a_{ij} = a_{ji} \) para todos os \( i \) e \( j \): o elemento da linha \( i \) e coluna \( j \) é igual ao elemento da linha \( j \) e coluna \( i \). A seguir, temos uma matriz simétrica \( 3 \times 3 \):
 
 \[
-S = \\begin{pmatrix}
-1 & 3 & -2 \\\\[6pt]
-3 & 0 & 5 \\\\[6pt]
+S = \begin{pmatrix}
+1 & 3 & -2 \\[6pt]
+3 & 0 & 5 \\[6pt]
 -2 & 5 & 4
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-> Symmetric matrices arise naturally in many areas of mathematics, including quadratic forms, inner product spaces, and spectral theory. Every real symmetric matrix has real eigenvalues and an orthogonal basis of eigenvectors, a result known as the spectral theorem.
+> Matrizes simétricas surgem naturalmente em muitas áreas da matemática, incluindo formas quadráticas, espaços com produto interno e teoria espectral. Toda matriz simétrica real tem autovalores reais e uma base ortogonal de autovetores, resultado conhecido como teorema espectral.
 
-## Transpose
+## Transposta
 
-The transpose of a matrix \( A \) of dimensions \( m \\times n \), denoted \( A^{\\mathrm{T}} \), is the matrix of dimensions \( n \\times m \) obtained by interchanging the rows and columns of \( A \). Formally, the element in position \( (i,j) \) of \( A^{\\mathrm{T}} \) is the element in position \( (j,i) \) of \( A \). For example:
+A transposta de uma matriz \( A \) de dimensões \( m \times n \), denotada por \( A^{\mathrm{T}} \), é a matriz de dimensões \( n \times m \) obtida pela troca das linhas e colunas de \( A \). Formalmente, o elemento na posição \( (i,j) \) de \( A^{\mathrm{T}} \) é o elemento na posição \( (j,i) \) de \( A \). Por exemplo:
 
 \[
-A = \\begin{pmatrix}
-2 & -1 & 3 \\\\[6pt]
-7 & 5 & 4 \\\\[6pt]
+A = \begin{pmatrix}
+2 & -1 & 3 \\[6pt]
+7 & 5 & 4 \\[6pt]
 9 & 6 & 8
-\\end{pmatrix}
-\\qquad
-A^{\\mathrm{T}} = \\begin{pmatrix}
-2 & 7 & 9 \\\\[6pt]
--1 & 5 & 6 \\\\[6pt]
+\end{pmatrix}
+\qquad
+A^{\mathrm{T}} = \begin{pmatrix}
+2 & 7 & 9 \\[6pt]
+-1 & 5 & 6 \\[6pt]
 3 & 4 & 8
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-The transpose satisfies the following properties, for matrices \( A \) and \( B \) of compatible dimensions and any scalar \( k \):
+A transposta satisfaz as seguintes propriedades, para matrizes \( A \) e \( B \) de dimensões compatíveis e qualquer escalar \( k \):
 
-- \( (A^{\\mathrm{T}})^{\\mathrm{T}} = A \)
-- \( (A + B)^{\\mathrm{T}} = A^{\\mathrm{T}} + B^{\\mathrm{T}} \)
-- \( (kA)^{\\mathrm{T}} = k A^{\\mathrm{T}} \)
-- \( (AB)^{\\mathrm{T}} = B^{\\mathrm{T}} A^{\\mathrm{T}} \)
+- \( (A^{\mathrm{T}})^{\mathrm{T}} = A \)
+- \( (A + B)^{\mathrm{T}} = A^{\mathrm{T}} + B^{\mathrm{T}} \)
+- \( (kA)^{\mathrm{T}} = k A^{\mathrm{T}} \)
+- \( (AB)^{\mathrm{T}} = B^{\mathrm{T}} A^{\mathrm{T}} \)
 
-> The identity \( (AB)^{\\mathrm{T}} = B^{\\mathrm{T}} A^{\\mathrm{T}} \) reverses the order of the factors. This reversal is necessary because matrix multiplication is not commutative, and it recurs in several other contexts, including the inverse of a product.
+> A identidade \( (AB)^{\mathrm{T}} = B^{\mathrm{T}} A^{\mathrm{T}} \) inverte a ordem dos fatores. Essa inversão é necessária porque a multiplicação de matrizes não é comutativa, e ela reaparece em vários outros contextos, incluindo o da inversa de um produto.
 
-## Additive inverse matrix
+## Matriz oposta
 
-The additive inverse of a matrix \( A \), denoted \( -A \), is the matrix obtained by negating every element of \( A \): each entry \( a_{ij} \) becomes \( -a_{ij} \). The matrices \( A \) and \( -A \) have the same dimensions, and their sum is the zero matrix:
+A matriz oposta de uma matriz \( A \), denotada por \( -A \), é a matriz obtida ao trocar o sinal de cada elemento de \( A \): cada entrada \( a_{ij} \) torna-se \( -a_{ij} \). As matrizes \( A \) e \( -A \) têm as mesmas dimensões, e sua soma é a matriz nula:
 
 \[
 A + (-A) = O
 \]
 
-For example:
+Por exemplo:
 
 \[
-A = \\begin{pmatrix}
-2 & -1 & 3 \\\\[6pt]
-7 & 5 & 4 \\\\[6pt]
+A = \begin{pmatrix}
+2 & -1 & 3 \\[6pt]
+7 & 5 & 4 \\[6pt]
 9 & 6 & 8
-\\end{pmatrix}
-\\qquad
--A = \\begin{pmatrix}
--2 & 1 & -3 \\\\[6pt]
--7 & -5 & -4 \\\\[6pt]
+\end{pmatrix}
+\qquad
+-A = \begin{pmatrix}
+-2 & 1 & -3 \\[6pt]
+-7 & -5 & -4 \\[6pt]
 -9 & -6 & -8
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-## Matrix addition and subtraction
+## Adição e subtração de matrizes
 
-Two matrices can be added or subtracted only if they have the same dimensions. Given two \( m \\times n \) matrices \( A = (a_{ij}) \) and \( B = (b_{ij}) \), their sum \( C = A + B \) is the \( m \\times n \) matrix defined by:
+Duas matrizes só podem ser somadas ou subtraídas se tiverem as mesmas dimensões. Dadas duas matrizes \( m \times n \), \( A = (a_{ij}) \) e \( B = (b_{ij}) \), sua soma \( C = A + B \) é a matriz \( m \times n \) definida por:
 
 \[
 c_{ij} = a_{ij}+b_{ij}
 \]
 
-That is, each element of \( C \) is the sum of the corresponding elements of \( A \) and \( B \). The following example illustrates the computation for two \( 2 \\times 3 \) matrices:
+Ou seja, cada elemento de \( C \) é a soma dos elementos correspondentes de \( A \) e \( B \). O exemplo a seguir ilustra o cálculo para duas matrizes \( 2 \times 3 \):
 
 \[
-A = \\begin{pmatrix}
-2 & -1 & 3 \\\\[6pt]
+A = \begin{pmatrix}
+2 & -1 & 3 \\[6pt]
 7 & 5 & 4
-\\end{pmatrix}
-\\qquad
-B = \\begin{pmatrix}
-4 & 0 & -2 \\\\[6pt]
+\end{pmatrix}
+\qquad
+B = \begin{pmatrix}
+4 & 0 & -2 \\[6pt]
 1 & 3 & 6
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-The sum is:
+A soma é:
 
 \[
-\\begin{aligned}
-A+B &= \\begin{pmatrix}
-2+4 & -1+0 & 3+(-2) \\\\[6pt]
+\begin{aligned}
+A+B &= \begin{pmatrix}
+2+4 & -1+0 & 3+(-2) \\[6pt]
 7+1 & 5+3 & 4+6
-\\end{pmatrix} \\\\[12pt]
-&= \\begin{pmatrix}
-6 & -1 & 1 \\\\[6pt]
+\end{pmatrix} \\[12pt]
+&= \begin{pmatrix}
+6 & -1 & 1 \\[6pt]
 8 & 8 & 10
-\\end{pmatrix}
-\\end{aligned}\\\\[20pt]
+\end{pmatrix}
+\end{aligned}\\[20pt]
 \]
 
-The difference \( A-B \) is defined as \( A+(-B) \), that is, the sum of \( A \) and the additive inverse of \( B \). Matrix addition satisfies the following properties, for any matrices \( A \), \( B \), \( C \) of dimensions \( m \\times n \):
+A diferença \( A-B \) é definida como \( A+(-B) \), ou seja, a soma de \( A \) com a matriz oposta de \( B \). A adição de matrizes satisfaz as seguintes propriedades, para quaisquer matrizes \( A \), \( B \), \( C \) de dimensões \( m \times n \):
 
-- Commutativity: \( A+B = B+A \). The order in which two matrices are added does not affect the result.
-- Associativity: \( (A+B)+C = A+(B+C) \). Sums of three or more matrices can be computed in any grouping.
-- Additive identity: \( A+O = A \), where \( O \) is the zero matrix of the same dimensions. Adding the zero matrix leaves \( A \) unchanged.
-- Additive inverse: \( A+(-A) = O \). Every matrix has a unique additive inverse.
-## Scalar multiplication
+- Comutatividade: \( A+B = B+A \). A ordem em que duas matrizes são somadas não afeta o resultado.
+- Associatividade: \( (A+B)+C = A+(B+C) \). Somas de três ou mais matrizes podem ser calculadas em qualquer agrupamento.
+- Elemento neutro: \( A+O = A \), em que \( O \) é a matriz nula de mesmas dimensões. Somar a matriz nula deixa \( A \) inalterada.
+- Elemento oposto: \( A+(-A) = O \). Toda matriz tem uma única matriz oposta.
+## Multiplicação por escalar
 
-Given a matrix \( A = (a_{ij}) \) of dimensions \( m \\times n \) and a real number \( k \), the scalar multiple \( kA \) is the \( m \\times n \) matrix whose element in position \( (i,j) \) is \( k \\cdot a_{ij} \). Every entry of the matrix is multiplied by \( k \). For example, with \( k = 2 \):
+Dada uma matriz \( A = (a_{ij}) \) de dimensões \( m \times n \) e um número real \( k \), o múltiplo escalar \( kA \) é a matriz \( m \times n \) cujo elemento na posição \( (i,j) \) é \( k \cdot a_{ij} \). Cada entrada da matriz é multiplicada por \( k \). Por exemplo, com \( k = 2 \):
 
 \[
-A = \\begin{pmatrix}
-1 & -2 & 4 \\\\[6pt]
+A = \begin{pmatrix}
+1 & -2 & 4 \\[6pt]
 0 & 3 & -1
-\\end{pmatrix}
-\\qquad
-2A = \\begin{pmatrix}
-2 & -4 & 8 \\\\[6pt]
+\end{pmatrix}
+\qquad
+2A = \begin{pmatrix}
+2 & -4 & 8 \\[6pt]
 0 & 6 & -2
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-Scalar multiplication satisfies the following properties, for matrices \( A \) and \( B \) of the same dimensions and real numbers \( k \) and \( h :\)
+A multiplicação por escalar satisfaz as seguintes propriedades, para matrizes \( A \) e \( B \) de mesmas dimensões e números reais \( k \) e \( h :\)
 
-- Associativity: \( k(hA) = (kh)A \). Successive scalar multiplications can be combined into one.
-- Distributivity over matrix addition: \( k(A+B) = kA+kB \). A scalar distributes over a sum of matrices.
-- Distributivity over scalar addition: \( (k+h)A = kA+hA \). A sum of scalars distributes over a single matrix.
+- Associatividade: \( k(hA) = (kh)A \). Multiplicações sucessivas por escalares podem ser combinadas em uma só.
+- Distributividade em relação à adição de matrizes: \( k(A+B) = kA+kB \). Um escalar se distribui sobre uma soma de matrizes.
+- Distributividade em relação à adição de escalares: \( (k+h)A = kA+hA \). Uma soma de escalares se distribui sobre uma única matriz.
 
-## Matrix multiplication
+## Multiplicação de matrizes
 
-Matrix multiplication is defined under a compatibility condition: the product \( AB \) is defined only when the number of columns of \( A \) equals the number of rows of \( B \). If \( A \) has dimensions \( m \\times n \) and \( B \) has dimensions \( n \\times p \), the product \( C = AB \) is a matrix of dimensions \( m \\times p \), whose element in position \( (i,j) \) is defined by:
+A multiplicação de matrizes é definida sob uma condição de compatibilidade: o produto \( AB \) só é definido quando o número de colunas de \( A \) é igual ao número de linhas de \( B \). Se \( A \) tem dimensões \( m \times n \) e \( B \) tem dimensões \( n \times p \), o produto \( C = AB \) é uma matriz de dimensões \( m \times p \), cujo elemento na posição \( (i,j) \) é definido por:
 
 \[
-c_{ij} = \\sum_{k=1}^{n} a_{ik}\\,b_{kj}
+c_{ij} = \sum_{k=1}^{n} a_{ik}\,b_{kj}
 \]
 
-Each entry \( c_{ij} \) is computed by taking the dot product of the \( i \)-th row of \( A \) with the \( j \)-th column of \( B \): multiply corresponding entries pairwise and sum the results. The following example computes the product of a \( 2 \\times 3 \) matrix \( A \) and a \( 3 \\times 2 \) matrix \( B \):
+Cada entrada \( c_{ij} \) é calculada tomando o produto escalar da \( i \)-ésima linha de \( A \) com a \( j \)-ésima coluna de \( B \): multiplicam-se as entradas correspondentes duas a duas e somam-se os resultados. O exemplo a seguir calcula o produto de uma matriz \( 2 \times 3 \), \( A \), por uma matriz \( 3 \times 2 \), \( B \):
 
 \[
-A = \\begin{pmatrix}
-1 & -2 & 3 \\\\[6pt]
+A = \begin{pmatrix}
+1 & -2 & 3 \\[6pt]
 0 & 4 & -1
-\\end{pmatrix}
-\\qquad
-B = \\begin{pmatrix}
-2 & 0 \\\\[6pt]
--1 & 5 \\\\[6pt]
+\end{pmatrix}
+\qquad
+B = \begin{pmatrix}
+2 & 0 \\[6pt]
+-1 & 5 \\[6pt]
 4 & -3
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-The entries \( c_{ij} \) of the product matrix \( AB \) are obtained by multiplying each row of \( A \) by each column of \( B \):
+As entradas \( c_{ij} \) da matriz produto \( AB \) são obtidas multiplicando cada linha de \( A \) por cada coluna de \( B \):
 
 \[
-\\begin{aligned}
-c_{11} &= (1)(2)+(-2)(-1)+(3)(4) = 16 \\\\[6pt]
-c_{12} &= (1)(0)+(-2)(5)+(3)(-3) = -19 \\\\[6pt]
-c_{21} &= (0)(2)+(4)(-1)+(-1)(4) = -8 \\\\[6pt]
+\begin{aligned}
+c_{11} &= (1)(2)+(-2)(-1)+(3)(4) = 16 \\[6pt]
+c_{12} &= (1)(0)+(-2)(5)+(3)(-3) = -19 \\[6pt]
+c_{21} &= (0)(2)+(4)(-1)+(-1)(4) = -8 \\[6pt]
 c_{22} &= (0)(0)+(4)(5)+(-1)(-3) = 23
-\\end{aligned}
+\end{aligned}
 \]
 
-The result is a \( 2 \\times 2 \) matrix, consistent with the dimensions \( m \\times p = 2 \\times 2 \).
+O resultado é uma matriz \( 2 \times 2 \), consistente com as dimensões \( m \times p = 2 \times 2 \).
 
 \[
-C = AB = \\begin{pmatrix}
-16 & -19 \\\\[6pt]
+C = AB = \begin{pmatrix}
+16 & -19 \\[6pt]
 -8 & 23
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-> Matrix multiplication is not commutative in general: even when both \( AB \) and \( BA \) are defined, it is typically the case that \( AB \\neq BA \). This distinguishes matrix multiplication from multiplication of real numbers and is one of its most consequential properties.
+> A multiplicação de matrizes não é comutativa em geral: mesmo quando \( AB \) e \( BA \) estão ambos definidos, tipicamente ocorre que \( AB \neq BA \). Isso distingue a multiplicação de matrizes da multiplicação de números reais e é uma de suas propriedades mais consequentes.
 
 
-The identity matrix of order \( n \), denoted \( I_n \), is the \( n \\times n \) square matrix with ones on the main diagonal and zeros elsewhere. It acts as the multiplicative identity: for any matrix \( A \) of compatible dimensions,
+A matriz identidade de ordem \( n \), denotada por \( I_n \), é a matriz quadrada \( n \times n \) com uns na diagonal principal e zeros nas demais posições. Ela atua como elemento neutro multiplicativo: para qualquer matriz \( A \) de dimensões compatíveis,
 
 \[
-A \\cdot I = I \\cdot A = A
+A \cdot I = I \cdot A = A
 \]
 
-For example:
+Por exemplo:
 
 \[
-\\begin{pmatrix}
-3 & 5 \\\\[6pt]
+\begin{pmatrix}
+3 & 5 \\[6pt]
 1 & -2
-\\end{pmatrix}
-\\cdot
-\\begin{pmatrix}
-1 & 0 \\\\[6pt]
+\end{pmatrix}
+\cdot
+\begin{pmatrix}
+1 & 0 \\[6pt]
 0 & 1
-\\end{pmatrix}
+\end{pmatrix}
 =
-\\begin{pmatrix}
-3 & 5 \\\\[6pt]
+\begin{pmatrix}
+3 & 5 \\[6pt]
 1 & -2
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-Matrix multiplication satisfies the following properties, for matrices of compatible dimensions:
+A multiplicação de matrizes satisfaz as seguintes propriedades, para matrizes de dimensões compatíveis:
 
-- Associativity: \( (AB)C = A(BC) \). The order in which successive products are computed does not affect the result.
-- Left distributivity: \( A(B+C) = AB+AC \). Multiplication distributes over addition from the left.
-- Right distributivity: \( (B+C)A = BA+CA \). Multiplication distributes over addition from the right.
-- Non-commutativity: in general, \( AB \\neq BA \), even when both products are defined.
+- Associatividade: \( (AB)C = A(BC) \). A ordem em que produtos sucessivos são calculados não afeta o resultado.
+- Distributividade à esquerda: \( A(B+C) = AB+AC \). A multiplicação se distribui sobre a adição pela esquerda.
+- Distributividade à direita: \( (B+C)A = BA+CA \). A multiplicação se distribui sobre a adição pela direita.
+- Não comutatividade: em geral, \( AB \neq BA \), mesmo quando ambos os produtos estão definidos.
 
 
-To every square matrix of order \( n \) one associates a real number called the determinant of the matrix, denoted \( \\det(A) \). The determinant encodes fundamental information about the matrix, including whether it is invertible, as discussed in the entry on the inverse matrix.
+A toda matriz quadrada de ordem \( n \) associa-se um número real chamado de determinante da matriz, denotado por \( \det(A) \). O determinante codifica informações fundamentais sobre a matriz, incluindo se ela é invertível, como discutido no verbete sobre a matriz inversa.

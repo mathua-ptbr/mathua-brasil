@@ -1,29 +1,29 @@
 [
   {
-    "label": "Trace of a product",
-    "section": "Trace of a product",
+    "label": "Traço de um produto",
+    "section": "Traço de um produto",
     "subgoals": [
-      "State the governing relation for trace identities",
-      "Identify the quantities in the trace of a product step",
-      "Carry out the trace of a product computation"
+      "Enunciar a relação que rege as identidades do traço",
+      "Identificar as quantidades na etapa do traço de um produto",
+      "Realizar o cálculo do traço de um produto"
     ]
   },
   {
-    "label": "Trace of a square",
-    "section": "Trace of a square",
+    "label": "Traço de um quadrado",
+    "section": "Traço de um quadrado",
     "subgoals": [
-      "State the governing relation for trace identities",
-      "Identify the quantities in the trace of a square step",
-      "Carry out the trace of a square computation"
+      "Enunciar a relação que rege as identidades do traço",
+      "Identificar as quantidades na etapa do traço de um quadrado",
+      "Realizar o cálculo do traço de um quadrado"
     ]
   },
   {
-    "label": "Linearity",
-    "section": "Linearity",
+    "label": "Linearidade",
+    "section": "Linearidade",
     "subgoals": [
-      "State the governing relation for trace identities",
-      "Identify the quantities in the linearity step",
-      "Carry out the linearity computation"
+      "Enunciar a relação que rege as identidades do traço",
+      "Identificar as quantidades na etapa da linearidade",
+      "Realizar o cálculo da linearidade"
     ]
   }
 ]

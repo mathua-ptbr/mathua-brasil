@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identity",
-    "section": "Identity",
+    "label": "Identidade",
+    "section": "Identidade",
     "subgoals": [
-      "Write the four terms",
-      "Track the quarter",
-      "Handle the complex signs"
+      "Escrever os quatro termos",
+      "Acompanhar o quarto",
+      "Tratar os sinais complexos"
     ]
   },
   {
-    "label": "Real case",
-    "section": "Real case",
+    "label": "Caso real",
+    "section": "Caso real",
     "subgoals": [
-      "Use two norms",
-      "Subtract the squares",
-      "Divide by four"
+      "Usar duas normas",
+      "Subtrair os quadrados",
+      "Dividir por quatro"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Recover the pairing",
-      "Preserve norms",
-      "Extend to isometries"
+      "Recuperar o emparelhamento",
+      "Preservar as normas",
+      "Estender para isometrias"
     ]
   }
 ]

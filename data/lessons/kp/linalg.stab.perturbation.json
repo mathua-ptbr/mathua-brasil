@@ -1,29 +1,29 @@
 [
   {
-    "label": "Eigenvalues",
-    "section": "Eigenvalues",
+    "label": "Autovalores",
+    "section": "Autovalores",
     "subgoals": [
-      "Bound by delta",
-      "Use normality",
-      "Introduce eigenvector conditioning"
+      "Limitar por delta",
+      "Usar a normalidade",
+      "Introduzir o condicionamento do autovetor"
     ]
   },
   {
-    "label": "Eigenvectors",
-    "section": "Eigenvectors",
+    "label": "Autovetores",
+    "section": "Autovetores",
     "subgoals": [
-      "Measure the spectral gap",
-      "Bound the turn",
-      "Detect clustering"
+      "Medir a lacuna espectral",
+      "Limitar o giro",
+      "Detectar agrupamento"
     ]
   },
   {
-    "label": "Pseudospectra",
-    "section": "Pseudospectra",
+    "label": "Pseudoespectros",
+    "section": "Pseudospectros",
     "subgoals": [
-      "Compare with discs",
-      "Recognise non-normality",
-      "Explain transients"
+      "Comparar com discos",
+      "Reconhecer a não normalidade",
+      "Explicar transitórios"
     ]
   }
 ]

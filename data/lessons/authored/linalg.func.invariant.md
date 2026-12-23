@@ -1,21 +1,21 @@
-# Invariant subspaces
+# Subespaços invariantes
 
-A subspace is invariant under a linear map when the map sends it into itself. Invariant subspaces are the pieces from which a map is assembled.
+Um subespaço é invariante sob uma transformação linear quando a transformação o leva em si mesmo. Os subespaços invariantes são as peças a partir das quais uma transformação é montada.
 
-## Restriction
+## Restrição
 
-An invariant subspace lets the map be restricted to it. The restriction is again linear, and its matrix is a diagonal block of the full matrix.
+Um subespaço invariante permite restringir a transformação a ele. A restrição é novamente linear, e sua matriz é um bloco diagonal da matriz completa.
 
-## Eigenlines
+## Autovetores unidimensionais
 
-A one-dimensional invariant subspace is spanned by an eigenvector. Invariant subspaces generalise eigenspaces to higher dimension.
+Um subespaço invariante de dimensão um é gerado por um autovetor. Os subespaços invariantes generalizam os autoespaços para dimensões maiores.
 
-## Irreducibility
+## Irredutibilidade
 
-A map is irreducible on a subspace when no proper nonzero invariant subspace exists. Over the complex numbers every map has an eigenline, so irreducible pieces are one-dimensional.
+Uma transformação é irredutível em um subespaço quando não existe nenhum subespaço invariante próprio não nulo. Sobre os números complexos, toda transformação tem um autovetor unidimensional, então as peças irredutíveis são unidimensionais.
 
-To check your understanding, restrict the map, identify an eigenvector and rule out proper pieces.
+Para verificar sua compreensão, restrinja a transformação, identifique um autovetor e descarte peças próprias.
 
-Finding invariant subspaces is the first step toward block diagonalisation.
+Encontrar subespaços invariantes é o primeiro passo rumo à diagonalização em blocos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

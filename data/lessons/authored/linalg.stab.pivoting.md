@@ -1,21 +1,21 @@
-# Pivoting strategies
+# Estratégias de pivoteamento
 
-Pivoting reorders rows or columns during elimination to keep multipliers small. Partial pivoting is the default compromise between stability and cost.
+O pivoteamento reordena linhas ou colunas durante a eliminação para manter os multiplicadores pequenos. O pivoteamento parcial é o compromisso padrão entre estabilidade e custo.
 
-## Partial
+## Parcial
 
-At each column choose the largest available entry in that column as the pivot. This guarantees multipliers no larger than one in magnitude.
+Em cada coluna, escolha a maior entrada disponível naquela coluna como pivô. Isso garante multiplicadores com módulo não maior que um.
 
-## Complete
+## Completo
 
-Complete pivoting searches the whole remaining submatrix. It gives stronger stability at the cost of more comparisons.
+O pivoteamento completo busca em toda a submatriz restante. Ele proporciona estabilidade mais forte ao custo de mais comparações.
 
-## Permutations
+## Permutações
 
-Row interchanges are recorded as a permutation matrix. The factorisation becomes P A equals L U, and the permutation is applied when solving.
+As trocas de linhas são registradas como uma matriz de permutação. A fatoração se torna P A igual a L U, e a permutação é aplicada na resolução.
 
-To check your understanding, scan the column, scan the submatrix and record the swaps.
+Para verificar seu entendimento, percorra a coluna, percorra a submatriz e registre as trocas.
 
-Pivoting is a search for a small multiplier, and the search scope is the design choice.
+O pivoteamento é uma busca por um multiplicador pequeno, e o escopo da busca é a escolha de projeto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

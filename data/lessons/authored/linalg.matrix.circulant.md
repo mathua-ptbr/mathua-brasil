@@ -1,19 +1,19 @@
-# Circulant matrices
+# Matrizes circulantes
 
-A circulant matrix has each row equal to a cyclic shift of the first row. Its eigenvalues are discrete Fourier coefficients.
+Uma matriz circulante tem cada linha igual a um deslocamento cíclico da primeira linha. Seus autovalores são coeficientes de Fourier discretos.
 
-## Circulant determinant
+## Determinante de uma circulante
 
-For a 3x3 circulant with first row a, b and c, the determinant is a cubed plus b cubed plus c cubed minus 3abc. This is the product of the three Fourier eigenvalues. The formula is a compact test of the matrix.
+Para uma circulante 3x3 com primeira linha a, b e c, o determinante é a ao cubo mais b ao cubo mais c ao cubo menos 3abc. Esse é o produto dos três autovalores de Fourier. A fórmula é um teste compacto da matriz.
 
-## Trace
+## Traço
 
-Every diagonal entry of a circulant with first row a, b and c is a. The trace is therefore 3a. The other entries of the first row do not appear on the diagonal.
+Toda entrada da diagonal de uma circulante com primeira linha a, b e c é a. O traço é, portanto, 3a. As outras entradas da primeira linha não aparecem na diagonal.
 
-## Entries
+## Entradas
 
-The first row is a, b and c. The second row is c, a and b. The third row is b, c and a. The (1,2) entry is b by construction.
+A primeira linha é a, b e c. A segunda linha é c, a e b. A terceira linha é b, c e a. A entrada (1,2) é b por construção.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The similarity relation",
-    "section": "The similarity relation",
+    "label": "A relação de semelhança",
+    "section": "A relação de semelhança",
     "subgoals": [
-      "Write the similarity equation",
-      "Check that similarity uses an invertible change of basis",
-      "Recognise similarity as an equivalence relation"
+      "Escrever a equação de semelhança",
+      "Verificar que a semelhança usa uma mudança de base invertível",
+      "Reconhecer a semelhança como uma relação de equivalência"
     ]
   },
   {
-    "label": "Invariants under similarity",
-    "section": "Invariants under similarity",
+    "label": "Invariantes sob semelhança",
+    "section": "Invariantes sob semelhança",
     "subgoals": [
-      "Compare traces of similar matrices",
-      "Compare determinants of similar matrices",
-      "Compare characteristic polynomials"
+      "Comparar os traços de matrizes semelhantes",
+      "Comparar os determinantes de matrizes semelhantes",
+      "Comparar os polinômios característicos"
     ]
   },
   {
-    "label": "Diagonalisation as similarity",
-    "section": "Diagonalisation as similarity",
+    "label": "Diagonalização como semelhança",
+    "section": "Diagonalização como semelhança",
     "subgoals": [
-      "Express diagonalisation as similarity",
-      "Identify the diagonal entries as eigenvalues",
-      "Decide when a matrix is similar to a diagonal matrix"
+      "Expressar a diagonalização como semelhança",
+      "Identificar as entradas da diagonal como autovalores",
+      "Decidir quando uma matriz é semelhante a uma matriz diagonal"
     ]
   }
 ]

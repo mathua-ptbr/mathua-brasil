@@ -1,29 +1,29 @@
 [
   {
-    "label": "Row operations as matrices",
-    "section": "Row operations as matrices",
+    "label": "Operações elementares como matrizes",
+    "section": "Operações sobre linhas como matrizes",
     "subgoals": [
-      "State the governing relation for elementary matrices",
-      "Identify the quantities in the row operations as matrices step",
-      "Carry out the row operations as matrices computation"
+      "Enunciar a relação fundamental para matrizes elementares",
+      "Identificar as grandezas na etapa de operações elementares como matrizes",
+      "Executar o cálculo de operações elementares como matrizes"
     ]
   },
   {
-    "label": "Determinants",
-    "section": "Determinants",
+    "label": "Determinantes",
+    "section": "Determinantes",
     "subgoals": [
-      "State the governing relation for elementary matrices",
-      "Identify the quantities in the determinants step",
-      "Carry out the determinants computation"
+      "Enunciar a relação fundamental para matrizes elementares",
+      "Identificar as grandezas na etapa de determinantes",
+      "Executar o cálculo de determinantes"
     ]
   },
   {
-    "label": "Inverses and entries",
-    "section": "Inverses and entries",
+    "label": "Inversas e entradas",
+    "section": "Inversas e entradas",
     "subgoals": [
-      "State the governing relation for elementary matrices",
-      "Identify the quantities in the inverses and entries step",
-      "Carry out the inverses and entries computation"
+      "Enunciar a relação fundamental para matrizes elementares",
+      "Identificar as grandezas na etapa de inversas e entradas",
+      "Executar o cálculo de inversas e entradas"
     ]
   }
 ]

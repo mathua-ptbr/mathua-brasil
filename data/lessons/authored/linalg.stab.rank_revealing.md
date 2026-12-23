@@ -1,21 +1,21 @@
-# Rank-revealing factorisations
+# Fatorações que revelam o posto
 
-A rank-revealing factorisation exposes the numerical rank of a matrix. Small singular values are separated from large ones by a threshold.
+Uma fatoração que revela o posto expõe o posto numérico de uma matriz. Valores singulares pequenos são separados dos grandes por um limiar.
 
-## Numerical rank
+## Posto numérico
 
-The numerical rank counts singular values above a tolerance. The tolerance is usually a multiple of machine epsilon times the largest singular value.
+O posto numérico conta os valores singulares acima de uma tolerância. A tolerância é geralmente um múltiplo do épsilon de máquina vezes o maior valor singular.
 
-## Factorisations
+## Fatorações
 
-QR with column pivoting and the singular value decomposition both reveal rank. The SVD gives the most reliable separation.
+A decomposição QR com pivoteamento de colunas e a decomposição em valores singulares ambas revelam o posto. A SVD fornece a separação mais confiável.
 
-## Truncation
+## Truncamento
 
-Dropping small singular values gives a low-rank approximation. The error is the largest dropped singular value.
+Descartar valores singulares pequenos fornece uma aproximação de posto baixo. O erro é o maior valor singular descartado.
 
-To check your understanding, choose a tolerance, pivot the columns and drop small values.
+Para verificar seu entendimento, escolha uma tolerância, pivoteie as colunas e descarte valores pequenos.
 
-Rank is a discrete idea, but numerical rank depends on a threshold and therefore on the data scale.
+O posto é uma ideia discreta, mas o posto numérico depende de um limiar e, portanto, da escala dos dados.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

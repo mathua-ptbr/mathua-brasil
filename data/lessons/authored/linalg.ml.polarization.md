@@ -1,21 +1,21 @@
-# The polarization identity
+# A identidade de polarização
 
-The polarization identity recovers a symmetric bilinear form from its quadratic form. It expresses the pairing of two vectors as a combination of four squared norms.
+A identidade de polarização recupera uma forma bilinear simétrica a partir de sua forma quadrática. Ela expressa o emparelhamento de dois vetores como uma combinação de quatro normas ao quadrado.
 
-## Identity
+## Identidade
 
-The pairing of x and y is one quarter of the sum of four quadratic values with signs. The four terms are the norms of x plus y, x minus y, x plus iy and x minus iy in the complex case.
+O emparelhamento de x e y é um quarto da soma de quatro valores quadráticos com sinais. Os quatro termos são as normas de x mais y, x menos y, x mais iy e x menos iy no caso complexo.
 
-## Real case
+## Caso real
 
-Over the reals two terms suffice: one quarter of the difference of the squared norms of x plus y and x minus y.
+Sobre os reais, dois termos bastam: um quarto da diferença das normas ao quadrado de x mais y e x menos y.
 
-## Consequences
+## Consequências
 
-Polarisation shows that a norm coming from an inner product determines that inner product. It also proves that isometries preserving the norm preserve the pairing.
+A polarização mostra que uma norma proveniente de um produto interno determina esse produto interno. Ela também prova que isometrias que preservam a norma preservam o emparelhamento.
 
-To check your understanding, write the four terms, use two norms and recover the pairing.
+Para verificar seu entendimento, escreva os quatro termos, use duas normas e recupere o emparelhamento.
 
-Quadratic data and symmetric bilinear data are interchangeable away from characteristic two.
+Dados quadráticos e dados bilineares simétricos são intercambiáveis fora da característica dois.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

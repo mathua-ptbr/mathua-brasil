@@ -1,29 +1,29 @@
 [
   {
-    "label": "Restriction",
-    "section": "Restriction",
+    "label": "Restrição",
+    "section": "Restrição",
     "subgoals": [
-      "Restrict the map",
-      "Write the block",
-      "Check linearity"
+      "Restringir a transformação",
+      "Escrever o bloco",
+      "Verificar a linearidade"
     ]
   },
   {
-    "label": "Eigenlines",
-    "section": "Eigenlines",
+    "label": "Retas próprias",
+    "section": "Autovetores unidimensionais",
     "subgoals": [
-      "Identify an eigenvector",
-      "Span a line",
-      "Generalise to eigenspaces"
+      "Identificar um autovetor",
+      "Gerar uma reta",
+      "Generalizar para autoespaços"
     ]
   },
   {
-    "label": "Irreducibility",
-    "section": "Irreducibility",
+    "label": "Irredutibilidade",
+    "section": "Irredutibilidade",
     "subgoals": [
-      "Rule out proper pieces",
-      "Use the complex case",
-      "Relate to eigenvalues"
+      "Descartar partes próprias",
+      "Usar o caso complexo",
+      "Relacionar com autovalores"
     ]
   }
 ]

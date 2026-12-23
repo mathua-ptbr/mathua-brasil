@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Count the independent rows of A",
-      "Bound the rank by min(m,n)",
-      "Split rank from nullity via rank + nullity = n"
+      "Contar as linhas independentes de A",
+      "Limitar o posto por min(m,n)",
+      "Separar posto de nulidade via posto + nulidade = n"
     ]
   },
   {
-    "label": "Submatrices and minors",
-    "section": "Submatrices and minors",
+    "label": "Submatrizes e menores",
+    "section": "Submatrizes e menores",
     "subgoals": [
-      "Delete rows and columns to form a submatrix",
-      "Take the determinant of each square submatrix",
-      "Name each determinant a minor"
+      "Excluir linhas e colunas para formar uma submatriz",
+      "Calcular o determinante de cada submatriz quadrada",
+      "Chamar cada determinante de menor"
     ]
   },
   {
-    "label": "Definition via minors",
-    "section": "Definition via minors",
+    "label": "Definição via menores",
+    "section": "Definição por meio de menores",
     "subgoals": [
-      "Search for the largest nonzero minor",
-      "Read its order as the rank",
-      "Confirm all larger minors vanish"
+      "Procurar o maior menor não nulo",
+      "Ler sua ordem como o posto",
+      "Confirmar que todos os menores de ordem maior se anulam"
     ]
   }
 ]

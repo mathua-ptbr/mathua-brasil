@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
+    "label": "Definição",
     "section": "Definição",
     "subgoals": [
-      "Form all sums c1v1 + ... + ckvk",
-      "Vary the scalars across R",
-      "Collect the outputs as the span"
+      "Formar todas as somas c1v1 + ... + ckvk",
+      "Variar os escalares em R",
+      "Reunir os resultados como o subespaço gerado"
     ]
   },
   {
-    "label": "Coordinate representation",
+    "label": "Representação por coordenadas",
     "section": "Representação em coordenadas",
     "subgoals": [
-      "Fix the standard basis e1..en",
-      "Expand v in that coordinate frame",
-      "Test whether b lands in the column space"
+      "Fixar a base canônica e1..en",
+      "Expandir v nesse sistema de coordenadas",
+      "Testar se b pertence ao espaço coluna"
     ]
   },
   {
-    "label": "Matrix–Vector interpretation",
+    "label": "Interpretação matriz–vetor",
     "section": "Interpretação matriz–vetor",
     "subgoals": [
-      "Multiply A times x to sweep the column combinations",
-      "Vary x over all of R^n",
-      "Collect the image as the span of the columns"
+      "Multiplicar A por x para percorrer as combinações das colunas",
+      "Variar x em todo o R^n",
+      "Reunir a imagem como o subespaço gerado pelas colunas"
     ]
   }
 ]

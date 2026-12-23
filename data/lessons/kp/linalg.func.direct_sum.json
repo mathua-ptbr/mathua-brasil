@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Add the dimensions",
-      "Check the intersection",
-      "State uniqueness"
+      "Somar as dimensões",
+      "Verificar a interseção",
+      "Enunciar a unicidade"
     ]
   },
   {
-    "label": "Projections",
-    "section": "Projections",
+    "label": "Projeções",
+    "section": "Projeções",
     "subgoals": [
-      "Build a projection",
-      "Check idempotence",
-      "Sum to the identity"
+      "Construir uma projeção",
+      "Verificar a idempotência",
+      "Somar até a identidade"
     ]
   },
   {
-    "label": "Decomposition",
-    "section": "Decomposition",
+    "label": "Decomposição",
+    "section": "Decomposição",
     "subgoals": [
-      "Block diagonalise",
-      "Preserve summands",
-      "Combine invariant pieces"
+      "Diagonalizar em blocos",
+      "Preservar as parcelas",
+      "Combinar as partes invariantes"
     ]
   }
 ]

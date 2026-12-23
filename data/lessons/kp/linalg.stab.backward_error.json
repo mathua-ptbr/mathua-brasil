@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Perturb the data",
-      "Make the answer exact",
-      "Measure the perturbation"
+      "Perturbar os dados",
+      "Tornar a resposta exata",
+      "Medir a perturbação"
     ]
   },
   {
-    "label": "Stability",
-    "section": "Stability",
+    "label": "Estabilidade",
+    "section": "Estabilidade",
     "subgoals": [
-      "Compare with epsilon",
-      "Recognise backward stability",
-      "Name pivoting"
+      "Comparar com épsilon",
+      "Reconhecer a estabilidade reversa",
+      "Nomear o pivoteamento"
     ]
   },
   {
-    "label": "Transfer",
-    "section": "Transfer",
+    "label": "Transferência",
+    "section": "Transferência",
     "subgoals": [
-      "Multiply by the condition",
-      "Separate the two errors",
-      "Explain a poor answer"
+      "Multiplicar pelo número de condição",
+      "Separar os dois erros",
+      "Explicar uma resposta ruim"
     ]
   }
 ]

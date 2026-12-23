@@ -1,29 +1,29 @@
 [
   {
-    "label": "The diagonalization condition",
-    "section": "The diagonalization condition",
+    "label": "A condição de diagonalização",
+    "section": "A condição de diagonalização",
     "subgoals": [
-      "Stack candidate eigenvectors as columns of P",
-      "Check det(P) != 0 for independence",
-      "Form D = P^-1 A P"
+      "Empilhar autovetores candidatos como colunas de P",
+      "Verificar det(P) != 0 para a independência",
+      "Formar D = P^-1 A P"
     ]
   },
   {
-    "label": "Eigenvalues and eigenvectors",
-    "section": "Eigenvalues and eigenvectors",
+    "label": "Autovalores e autovetores",
+    "section": "Autovalores e autovetores",
     "subgoals": [
-      "Solve det(A - lambda I) = 0 for the spectrum",
-      "Solve (A - lambda I)v = 0 for each vector",
-      "Pair each eigenvalue with its eigenvector"
+      "Resolver det(A - lambda I) = 0 para o espectro",
+      "Resolver (A - lambda I)v = 0 para cada vetor",
+      "Associar cada autovalor ao seu autovetor"
     ]
   },
   {
-    "label": "Algebraic and geometric multiplicity",
-    "section": "Algebraic and geometric multiplicity",
+    "label": "Multiplicidade algébrica e geométrica",
+    "section": "Multiplicidade algébrica e geométrica",
     "subgoals": [
-      "Read algebraic multiplicity off the characteristic polynomial",
-      "Count free variables for the geometric multiplicity",
-      "Compare the two counts to test diagonalizability"
+      "Ler a multiplicidade algébrica no polinômio característico",
+      "Contar as variáveis livres para a multiplicidade geométrica",
+      "Comparar as duas contagens para testar a diagonalizabilidade"
     ]
   }
 ]

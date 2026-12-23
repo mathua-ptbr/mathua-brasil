@@ -1,37 +1,37 @@
-# Leontief Input-Output Models
+# Modelos de Insumo-Produto de Leontief
 
-An economy can be divided into sectors that consume one another's output. A Leontief model records those internal demands and asks how much each sector must produce to meet a final demand.
+Uma economia pode ser dividida em setores que consomem a produção uns dos outros. Um modelo de Leontief registra essas demandas internas e pergunta quanto cada setor deve produzir para atender a uma demanda final.
 
-## Consumption and Technology Matrices
+## Matrizes de Consumo e de Tecnologia
 
-Let \(A\) be the technology matrix. Its entry \(a_{ij}\) is the amount of sector \(i\)'s output needed to produce one unit of sector \(j\)'s output. Each column therefore describes the inputs consumed by one sector.
+Seja \(A\) a matriz de tecnologia. Sua entrada \(a_{ij}\) é a quantidade da produção do setor \(i\) necessária para produzir uma unidade da produção do setor \(j\). Cada coluna, portanto, descreve os insumos consumidos por um setor.
 
-For a two-sector economy the matrix has four entries: \(a_{11}\), \(a_{12}\), \(a_{21}\) and \(a_{22}\). The first column lists what sector 1 consumes, and the second column lists what sector 2 consumes.
+Para uma economia de dois setores, a matriz tem quatro entradas: \(a_{11}\), \(a_{12}\), \(a_{21}\) e \(a_{22}\). A primeira coluna lista o que o setor 1 consome, e a segunda coluna lista o que o setor 2 consome.
 
-The row sums of \(A\) measure how much of a sector's output is consumed by all sectors per unit of total production. A row sum below 1 leaves output for final demand.
+As somas das linhas de \(A\) medem quanto da produção de um setor é consumido por todos os setores por unidade de produção total. Uma soma de linha menor que 1 deixa produção para a demanda final.
 
-## Solving (I - A)x = d
+## Resolvendo (I - A)x = d
 
-Let \(x\) be total production and \(d\) the final demand. Internal consumption is \(Ax\), so the balance equation is
+Seja \(x\) a produção total e \(d\) a demanda final. O consumo interno é \(Ax\), então a equação de equilíbrio é
 
 \(x = Ax + d\).
 
-Rearranging gives
+Reorganizando, obtemos
 
 \((I-A)x = d\).
 
-When \(I-A\) is invertible, the production plan is
+Quando \(I-A\) é invertível, o plano de produção é
 
 \(x = (I-A)^{-1}d\).
 
-For a one-sector economy with technology coefficient \(a\), this reduces to \(x=d/(1-a)\). A sector that consumes half of its own output must produce twice the final demand.
+Para uma economia de um único setor com coeficiente de tecnologia \(a\), isso se reduz a \(x=d/(1-a)\). Um setor que consome metade de sua própria produção deve produzir o dobro da demanda final.
 
-## Productive Economies and the Inverse
+## Economias Produtivas e a Inversa
 
-The matrix \(I-A\) is invertible when its determinant is nonzero. For a two-sector model,
+A matriz \(I-A\) é invertível quando seu determinante é diferente de zero. Para um modelo de dois setores,
 
 \(\det(I-A)=(1-a_{11})(1-a_{22})-a_{12}a_{21}\).
 
-A positive determinant with nonnegative entries indicates that the economy can meet final demand without negative production. Such an economy is called productive.
+Um determinante positivo com entradas não negativas indica que a economia pode atender à demanda final sem produção negativa. Tal economia é chamada de produtiva.
 
-The inverse \((I-A)^{-1}\) is the total requirements matrix. Its entries show how much extra output each sector must generate, directly and indirectly, for one additional unit of final demand. Leontief models therefore turn a system of balance equations into a practical planning tool.
+A inversa \((I-A)^{-1}\) é a matriz de requisitos totais. Suas entradas mostram quanto de produção extra cada setor deve gerar, direta e indiretamente, para uma unidade adicional de demanda final. Os modelos de Leontief, portanto, transformam um sistema de equações de equilíbrio em uma ferramenta prática de planejamento.

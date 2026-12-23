@@ -1,21 +1,21 @@
-# Conditioning of errors
+# Condicionamento de erros
 
-The condition number amplifies data perturbations into solution perturbations. It is the factor that separates a stable algorithm from an accurate answer.
+O número de condição amplifica perturbações nos dados em perturbações na solução. É o fator que separa um algoritmo estável de uma resposta precisa.
 
-## Amplification
+## Amplificação
 
-A relative data perturbation of size delta can produce a relative solution perturbation of size kappa times delta. The condition number is the worst-case ratio.
+Uma perturbação relativa nos dados de tamanho delta pode produzir uma perturbação relativa na solução de tamanho kappa vezes delta. O número de condição é a razão no pior caso.
 
-## Digits
+## Dígitos
 
-If the condition number has d decimal digits, roughly d digits of the answer can be lost. This is the practical reading of the bound.
+Se o número de condição tem d dígitos decimais, aproximadamente d dígitos da resposta podem ser perdidos. Esta é a leitura prática do limitante.
 
-## Geometry
+## Geometria
 
-The condition number measures how close the matrix is to singular. A large value means some directions are nearly collapsed.
+O número de condição mede o quão próxima a matriz está de ser singular. Um valor grande significa que algumas direções estão quase colapsadas.
 
-To check your understanding, perturb the data, count digits of kappa and measure near-singularity.
+Para verificar seu entendimento, perturbe os dados, conte os dígitos de kappa e meça a quase-singularidade.
 
-Conditioning is a property of the problem, and no algorithm can remove it.
+O condicionamento é uma propriedade do problema, e nenhum algoritmo pode removê-lo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

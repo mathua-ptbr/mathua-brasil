@@ -1,19 +1,19 @@
-# The trace as a sum of eigenvalues
+# O traço como soma dos autovalores
 
-## The trace
+## O traço
 
-The trace of a square matrix is the sum of its diagonal entries. For a two-by-two matrix it is the sum of the two numbers on the main diagonal, and it takes one glance to compute.
+O traço de uma matriz quadrada é a soma das entradas de sua diagonal. Para uma matriz dois por dois, é a soma dos dois números da diagonal principal, e basta um olhar para calculá-lo.
 
-Despite being so easy to read off, it carries information about the eigenvalues that is not visible on the diagonal.
+Apesar de ser tão fácil de ler diretamente, ele carrega informações sobre os autovalores que não são visíveis na diagonal.
 
-## Why it is the sum
+## Por que é a soma
 
-The trace equals the sum of the eigenvalues, counting each with its algebraic multiplicity. The reason is that the characteristic polynomial's second-highest coefficient is the trace with a sign, and that coefficient is also the sum of the roots by the factor theorem.
+O traço é igual à soma dos autovalores, contando cada um com sua multiplicidade algébrica. A razão é que o segundo coeficiente de maior grau do polinômio característico é o traço com um sinal, e esse coeficiente também é a soma das raízes pelo teorema do fator.
 
-So the two descriptions of the same coefficient give the identity, which is why knowing one eigenvalue of a two-by-two matrix determines the other from the trace alone.
+Assim, as duas descrições do mesmo coeficiente fornecem a identidade, e é por isso que conhecer um autovalor de uma matriz dois por dois determina o outro apenas pelo traço.
 
-## Using it
+## Como usá-lo
 
-The trace and the determinant together determine the eigenvalues of a two-by-two matrix, since they give their sum and their product. That is often enough to answer a question without computing a characteristic polynomial at all.
+O traço e o determinante juntos determinam os autovalores de uma matriz dois por dois, pois fornecem sua soma e seu produto. Isso muitas vezes é suficiente para responder a uma questão sem calcular nenhum polinômio característico.
 
-For larger matrices the pair is no longer sufficient, and the whole polynomial is needed.
+Para matrizes maiores, o par já não é suficiente, e o polinômio completo é necessário.

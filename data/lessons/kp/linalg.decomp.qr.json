@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: normalize (1,1)",
-    "section": "Worked: normalize (1,1)",
+    "label": "Resolvido: normalizar (1,1)",
+    "section": "Resolvido: normalizar (1,1)",
     "subgoals": [
-      "Compute the norm sqrt(2)",
-      "Divide to unit length",
-      "Bank q_1"
+      "Calcular a norma sqrt(2)",
+      "Dividir para obter comprimento unitário",
+      "Guardar q_1"
     ]
   },
   {
-    "label": "Worked: count R's entries",
-    "section": "Worked: count R's entries",
+    "label": "Resolvido: contar as entradas de R",
+    "section": "Resolvido: contar as entradas de R",
     "subgoals": [
-      "Count 2 diagonal",
-      "Count 1 above",
-      "Trust the structural zeros"
+      "Contar 2 na diagonal",
+      "Contar 1 acima",
+      "Confiar nos zeros estruturais"
     ]
   },
   {
-    "label": "Back substitution",
-    "section": "Back substitution",
+    "label": "Substituição regressiva",
+    "section": "Substituição regressiva",
     "subgoals": [
-      "Form Rx = Q^Tb",
-      "Solve bottom-up",
-      "Prefer Householder for stability"
+      "Formar Rx = Q^Tb",
+      "Resolver de baixo para cima",
+      "Preferir Householder para estabilidade"
     ]
   }
 ]

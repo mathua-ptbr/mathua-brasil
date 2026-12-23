@@ -1,29 +1,29 @@
 [
   {
-    "label": "Orthogonalising two vectors",
-    "section": "Orthogonalising Two Vectors",
+    "label": "Ortogonalização de dois vetores",
+    "section": "Ortogonalizando Dois Vetores",
     "subgoals": [
-      "Compute the projection of one vector onto another.",
-      "Subtract the projection to obtain an orthogonal vector.",
-      "Verify that the new pair spans the same plane."
+      "Calcular a projeção de um vetor sobre outro.",
+      "Subtrair a projeção para obter um vetor ortogonal.",
+      "Verificar que o novo par gera o mesmo plano."
     ]
   },
   {
-    "label": "The Gram-Schmidt formula",
-    "section": "The Gram-Schmidt Formula",
+    "label": "A fórmula de Gram-Schmidt",
+    "section": "A Fórmula de Gram-Schmidt",
     "subgoals": [
-      "Apply the subtraction step to each new vector.",
-      "Explain why the denominators are nonzero.",
-      "Recognise that the span is preserved at every stage."
+      "Aplicar o passo de subtração a cada novo vetor.",
+      "Explicar por que os denominadores são não nulos.",
+      "Reconhecer que o subespaço gerado é preservado em cada etapa."
     ]
   },
   {
-    "label": "From orthogonal to orthonormal bases",
-    "section": "From Orthogonal to Orthonormal Bases",
+    "label": "De bases ortogonais a bases ortonormais",
+    "section": "De Bases Ortogonais para Bases Ortonormais",
     "subgoals": [
-      "Normalise each orthogonal vector.",
-      "Verify mutual orthogonality and unit length.",
-      "Connect the result to the QR decomposition."
+      "Normalizar cada vetor ortogonal.",
+      "Verificar a ortogonalidade mútua e o comprimento unitário.",
+      "Relacionar o resultado com a decomposição QR."
     ]
   }
 ]

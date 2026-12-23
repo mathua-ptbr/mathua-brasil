@@ -1,16 +1,16 @@
 [
   {
-    "label": "Geometric representation",
+    "label": "Representação geométrica",
     "section": "Representação geométrica",
     "subgoals": [
-      "Place vectors tail to tail",
-      "Complete the parallelogram diagonal",
-      "Read the diagonal as the sum"
+      "Coloque os vetores com a origem no mesmo ponto",
+      "Complete a diagonal do paralelogramo",
+      "Leia a diagonal como a soma"
     ],
     "visual": {
       "type": "linalg.vector",
-      "title": "Addition is the diagonal of a parallelogram",
-      "caption": "Drag either arrowhead and change k. The sum follows the parallelogram, and scaling b by k stretches the same direction or reverses it.",
+      "title": "A adição é a diagonal de um paralelogramo",
+      "caption": "Arraste qualquer uma das pontas das setas e altere k. A soma segue o paralelogramo, e multiplicar b por k estica na mesma direção ou inverte o sentido.",
       "params": {
         "a": [
           1,
@@ -24,33 +24,33 @@
         "showSum": true
       },
       "predict": {
-        "question": "With k = -1, how does k b compare with b?",
+        "question": "Com k = -1, como k b se compara com b?",
         "options": [
-          "The same length, pointing the opposite way",
-          "The same vector, unchanged",
-          "The zero vector"
+          "O mesmo comprimento, apontando no sentido oposto",
+          "O mesmo vetor, inalterado",
+          "O vetor nulo"
         ],
         "answer": 0,
-        "explain": "Multiplying by a negative scalar keeps the line and the length but reverses the direction, so k b = -b."
+        "explain": "Multiplicar por um escalar negativo mantém a reta e o comprimento, mas inverte o sentido, então k b = -b."
       }
     }
   },
   {
-    "label": "Components and coordinate representation",
+    "label": "Componentes e representação por coordenadas",
     "section": "Componentes e representação em coordenadas",
     "subgoals": [
-      "Split each vector into x/y/z components",
-      "Add matching components separately",
-      "Reassemble the sum vector"
+      "Separe cada vetor em componentes x/y/z",
+      "Some as componentes correspondentes separadamente",
+      "Recomponha o vetor soma"
     ]
   },
   {
-    "label": "Vector operations",
+    "label": "Operações com vetores",
     "section": "Operações com vetores",
     "subgoals": [
-      "Add component-wise for u + v",
-      "Scale each component by r for r v",
-      "Subtract by adding the opposite vector"
+      "Some componente a componente para u + v",
+      "Multiplique cada componente por r para r v",
+      "Subtraia somando o vetor oposto"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The square",
-    "section": "The square",
+    "label": "O quadrado",
+    "section": "O quadrado",
     "subgoals": [
-      "State the governing relation for nilpotent matrices",
-      "Identify the quantities in the the square step",
-      "Carry out the the square computation"
+      "Enunciar a relação que rege as matrizes nilpotentes",
+      "Identificar as grandezas na etapa do quadrado",
+      "Realizar o cálculo do quadrado"
     ]
   },
   {
-    "label": "Nilpotency index",
-    "section": "Nilpotency index",
+    "label": "Índice de nilpotência",
+    "section": "Índice de nilpotência",
     "subgoals": [
-      "State the governing relation for nilpotent matrices",
-      "Identify the quantities in the nilpotency index step",
-      "Carry out the nilpotency index computation"
+      "Enunciar a relação que rege as matrizes nilpotentes",
+      "Identificar as grandezas na etapa do índice de nilpotência",
+      "Realizar o cálculo do índice de nilpotência"
     ]
   },
   {
-    "label": "Recognising nilpotence",
-    "section": "Recognising nilpotence",
+    "label": "Reconhecer a nilpotência",
+    "section": "Reconhecendo a nilpotência",
     "subgoals": [
-      "State the governing relation for nilpotent matrices",
-      "Identify the quantities in the recognising nilpotence step",
-      "Carry out the recognising nilpotence computation"
+      "Enunciar a relação que rege as matrizes nilpotentes",
+      "Identificar as grandezas na etapa de reconhecer a nilpotência",
+      "Realizar o cálculo de reconhecer a nilpotência"
     ]
   }
 ]

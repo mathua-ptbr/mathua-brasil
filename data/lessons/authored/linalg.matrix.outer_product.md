@@ -1,19 +1,19 @@
-# Outer products
+# Produtos externos
 
-An outer product multiplies a column vector by a row vector. The result is a matrix whose entries are all pairwise products.
+Um produto externo multiplica um vetor coluna por um vetor linha. O resultado é uma matriz cujas entradas são todos os produtos dois a dois.
 
-## The outer-product formula
+## A fórmula do produto externo
 
-For vectors u and v, the outer product u v transpose has entry u sub i times v sub j at row i and column j. Every row is a multiple of v transpose. Every column is a multiple of u.
+Para os vetores u e v, o produto externo u v transposto tem entrada u sub i vezes v sub j na linha i e coluna j. Cada linha é um múltiplo de v transposto. Cada coluna é um múltiplo de u.
 
-## Trace
+## Traço
 
-The trace of an outer product is the dot product of u and v. Only the products u sub i v sub i lie on the diagonal. The trace can be positive, negative or zero.
+O traço de um produto externo é o produto escalar de u e v. Apenas os produtos u sub i v sub i ficam na diagonal. O traço pode ser positivo, negativo ou zero.
 
-## Rank
+## Posto
 
-A nonzero outer product has rank 1. Its column space is the line through u and its row space is the line through v transpose. The outer product is the building block of every rank-one matrix.
+Um produto externo não nulo tem posto 1. Seu espaço coluna é a reta que passa por u e seu espaço linha é a reta que passa por v transposto. O produto externo é o bloco de construção de toda matriz de posto um.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

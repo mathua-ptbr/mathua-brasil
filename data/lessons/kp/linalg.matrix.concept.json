@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Count m rows by n columns",
-      "Index each entry as aij",
-      "Read a23 as row 2 column 3"
+      "Contar m linhas por n colunas",
+      "Indexar cada entrada como aij",
+      "Ler a23 como linha 2, coluna 3"
     ]
   },
   {
-    "label": "Vectors and the zero matrix",
-    "section": "Vectors and the zero matrix",
+    "label": "Vetores e a matriz nula",
+    "section": "Vetores e a matriz nula",
     "subgoals": [
-      "Read a column vector as an m x 1 matrix",
-      "Add the zero matrix entry by entry",
-      "Confirm dimensions match before adding"
+      "Ler um vetor coluna como uma matriz m x 1",
+      "Somar a matriz nula entrada por entrada",
+      "Confirmar que as dimensões coincidem antes de somar"
     ]
   },
   {
-    "label": "Square matrices and special types",
-    "section": "Square matrices and special types",
+    "label": "Matrizes quadradas e tipos especiais",
+    "section": "Matrizes quadradas e tipos especiais",
     "subgoals": [
-      "Test squareness by comparing m against n",
-      "Flag symmetric entries across the diagonal",
-      "Name triangular types from the zero pattern"
+      "Testar se é quadrada comparando m com n",
+      "Identificar entradas simétricas em relação à diagonal",
+      "Nomear os tipos triangulares a partir do padrão de zeros"
     ]
   }
 ]

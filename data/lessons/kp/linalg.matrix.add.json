@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Match rows m and columns n of A and B",
-      "Add entries aij + bij position by position",
-      "Write the m x n sum matrix"
+      "Igualar as linhas m e as colunas n de A e B",
+      "Somar as entradas aij + bij posição por posição",
+      "Escrever a matriz soma m x n"
     ]
   },
   {
-    "label": "Vectors and the zero matrix",
-    "section": "Vectors and the zero matrix",
+    "label": "Vetores e a matriz nula",
+    "section": "Vetores e a matriz nula",
     "subgoals": [
-      "Add the zero matrix without changing entries",
-      "Add column vectors entry by entry",
-      "Confirm the shape stays m x n"
+      "Somar a matriz nula sem alterar as entradas",
+      "Somar vetores coluna entrada por entrada",
+      "Confirmar que a ordem permanece m x n"
     ]
   },
   {
-    "label": "Square matrices and special types",
-    "section": "Square matrices and special types",
+    "label": "Matrizes quadradas e tipos especiais",
+    "section": "Matrizes quadradas e tipos especiais",
     "subgoals": [
-      "Split diagonal entries from off-diagonal zeros",
-      "Flip entries across the main diagonal for the transpose",
-      "Negate every entry for the additive inverse"
+      "Separar as entradas da diagonal dos zeros fora da diagonal",
+      "Trocar as entradas em relação à diagonal principal para obter a transposta",
+      "Trocar o sinal de cada entrada para obter a inversa aditiva"
     ]
   }
 ]

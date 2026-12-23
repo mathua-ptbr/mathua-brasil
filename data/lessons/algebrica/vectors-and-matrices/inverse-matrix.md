@@ -1,64 +1,63 @@
+# Matriz inversa
 
-# Inverse Matrix
 
+## Definição
 
-## Definition
-
-Given a square matrix of order \( n \), the inverse of \( A \), denoted \( A^{-1} \), is the matrix such that:
+Dada uma matriz quadrada de ordem \( n \), a inversa de \( A \), denotada por \( A^{-1} \), é a matriz tal que:
 
 \[
 A \\cdot A^{-1} = A^{-1} \\cdot A = I
 \]
 
-where \( I \) is the identity matrix of order \( n \). When such a matrix exists, it is unique. A square matrix that admits an inverse is called invertible or nonsingular. A matrix that does not admit an inverse is called singular.
+em que \( I \) é a matriz identidade de ordem \( n \). Quando tal matriz existe, ela é única. Uma matriz quadrada que admite inversa é chamada de invertível ou não singular. Uma matriz que não admite inversa é chamada de singular.
 
-The inverse matrix represents the linear transformation that reverses the effect of the original transformation. If \( A \) maps a vector \( \\mathbf{x} \) to \( \\mathbf{b} \), that is \( A\\mathbf{x} = \\mathbf{b} \), then \( A^{-1} \) maps \( \\mathbf{b} \) back to \( \\mathbf{x} \):
+A matriz inversa representa a transformação linear que reverte o efeito da transformação original. Se \( A \) leva um vetor \( \\mathbf{x} \) em \( \\mathbf{b} \), isto é, \( A\\mathbf{x} = \\mathbf{b} \), então \( A^{-1} \) leva \( \\mathbf{b} \) de volta em \( \\mathbf{x} \):
 
 \[
 A\\mathbf{x} = \\mathbf{b} \\implies \\mathbf{x} = A^{-1}\\mathbf{b}
 \]
 
-This is precisely the principle underlying the solution of systems of linear equations via the inverse matrix.
+Esse é precisamente o princípio que fundamenta a resolução de sistemas de equações lineares por meio da matriz inversa.
 
-A square matrix \( A \) is invertible if and only if its determinant is nonzero:
+Uma matriz quadrada \( A \) é invertível se e somente se seu determinante é diferente de zero:
 
 \[
-A \\text{ is invertible} \\iff \\det(A) \\neq 0
+A \\text{ é invertível} \\iff \\det(A) \\neq 0
 \]
 
-> The condition \( \\det(A) \\neq 0 \) is both necessary and sufficient for invertibility. It is equivalent to requiring that the rows (or columns) of \( A \) are linearly independent, and that the rank of \( A \) equals \( n \). The set of all invertible matrices of order \( n \) forms a group under matrix multiplication, known as the general linear group \( GL(n, \\mathbb{R}) \), discussed in the entry on groups.
+> A condição \( \\det(A) \\neq 0 \) é necessária e suficiente para a invertibilidade. Ela equivale a exigir que as linhas (ou colunas) de \( A \) sejam linearmente independentes e que o posto de \( A \) seja igual a \( n \). O conjunto de todas as matrizes invertíveis de ordem \( n \) forma um grupo sob a multiplicação de matrizes, conhecido como grupo linear geral \( GL(n, \\mathbb{R}) \), discutido no verbete sobre grupos.
 
-## Properties of the inverse
+## Propriedades da inversa
 
-The inverse matrix satisfies the following properties, for square matrices \( A \) and \( B \) of order \( n \):
+A matriz inversa satisfaz as seguintes propriedades, para matrizes quadradas \( A \) e \( B \) de ordem \( n \):
 
-- \( (A^{-1})^{-1} = A \). The inverse of the inverse is the original matrix.
-- \( (AB)^{-1} = B^{-1} A^{-1} \). The inverse of a product reverses the order of the factors.
-- \( (A^{\\mathrm{T}})^{-1} = (A^{-1})^{\\mathrm{T}} \). The inverse of the transpose equals the transpose of the inverse.
-- \( \\det(A^{-1}) = \\dfrac{1}{\\det(A)} \). The determinant of the inverse is the reciprocal of the determinant of \( A \).
+- \( (A^{-1})^{-1} = A \). A inversa da inversa é a matriz original.
+- \( (AB)^{-1} = B^{-1} A^{-1} \). A inversa de um produto inverte a ordem dos fatores.
+- \( (A^{\\mathrm{T}})^{-1} = (A^{-1})^{\\mathrm{T}} \). A inversa da transposta é igual à transposta da inversa.
+- \( \\det(A^{-1}) = \\dfrac{1}{\\det(A)} \). O determinante da inversa é o inverso do determinante de \( A \).
 
-> The reversal of order in \( (AB)^{-1} = B^{-1}A^{-1} \) is necessary for the same reason as in the transpose: matrix multiplication is not commutative, so inverting a product requires inverting each factor and reversing their order.
+> A inversão da ordem em \( (AB)^{-1} = B^{-1}A^{-1} \) é necessária pela mesma razão que na transposta: a multiplicação de matrizes não é comutativa, de modo que inverter um produto exige inverter cada fator e inverter a ordem entre eles.
 
-## Computing the inverse: the cofactor method
+## Cálculo da inversa: o método dos cofatores
 
-The inverse of a square matrix \( A \) of order \( n \), when it exists, can be computed using the cofactor method. Given a square matrix \( A = (a_{ij}) \), the minor \( M_{ij} \) is the determinant of the \( (n-1) \\times (n-1) \) submatrix obtained by deleting the \( i \)-th row and \( j \)-th column of \( A \). The cofactor \( C_{ij} \) is defined as:
+A inversa de uma matriz quadrada \( A \) de ordem \( n \), quando existe, pode ser calculada pelo método dos cofatores. Dada uma matriz quadrada \( A = (a_{ij}) \), o menor \( M_{ij} \) é o determinante da submatriz \( (n-1) \\times (n-1) \) obtida ao se eliminar a \( i \)-ésima linha e a \( j \)-ésima coluna de \( A \). O cofator \( C_{ij} \) é definido por:
 
 \[
 C_{ij} = (-1)^{i+j} \\cdot M_{ij}
 \]
 
-The cofactor matrix \( C \) is the matrix whose entry in position \( (i,j) \) is the cofactor \( C_{ij} \). The transpose of the cofactor matrix, denoted \( C^{\\mathrm{T}} \), is called the adjugate of \( A \) and written \( \\mathrm{adj}(A) \). The inverse is then given by:
+A matriz dos cofatores \( C \) é a matriz cuja entrada na posição \( (i,j) \) é o cofator \( C_{ij} \). A transposta da matriz dos cofatores, denotada por \( C^{\\mathrm{T}} \), é chamada de adjunta de \( A \) e escrita como \( \\mathrm{adj}(A) \). A inversa é então dada por:
 
 \[
 A^{-1} = \\frac{1}{\\det(A)}\\, C^{\\mathrm{T}} = \\frac{1}{\\det(A)}\\, \\mathrm{adj}(A)
 \]
 
-The computation proceeds as follows: calculate the cofactor \( C_{ij} \) for every entry of \( A \), assemble the cofactor matrix \( C \), take its transpose to obtain \( \\mathrm{adj}(A) \), and divide every entry by \( \\det(A) \).
+O cálculo procede da seguinte forma: calcula-se o cofator \( C_{ij} \) para cada entrada de \( A \), monta-se a matriz dos cofatores \( C \), toma-se sua transposta para obter \( \\mathrm{adj}(A) \) e divide-se cada entrada por \( \\det(A) \).
 
 
-## Example
+## Exemplo
 
-Consider the following matrix:
+Considere a seguinte matriz:
 
 \[
 A = \\begin{pmatrix}
@@ -68,7 +67,7 @@ A = \\begin{pmatrix}
 \\end{pmatrix}
 \]
 
-This is a lower triangular matrix. Its determinant is the product of the diagonal entries:
+Esta é uma matriz triangular inferior. Seu determinante é o produto das entradas da diagonal:
 
 \[
 \\begin{aligned}
@@ -84,7 +83,7 @@ C_{33} &= (+1) \qquad \\det\\begin{pmatrix} 3 & 0 \\\\[6pt] 2 & 1 \\end{pmatrix}
 \\end{aligned}
 \]
 
-The cofactor matrix \( C \) is assembled from the nine cofactors computed above:
+A matriz dos cofatores \( C \) é montada a partir dos nove cofatores calculados acima:
 
 \[
 C = \\begin{pmatrix}
@@ -94,7 +93,7 @@ C = \\begin{pmatrix}
 \\end{pmatrix}
 \]
 
-Taking the transpose of \( C \) gives the adjugate of \( A \):
+Tomando a transposta de \( C \), obtém-se a adjunta de \( A \):
 
 \[
 \\mathrm{adj}(A) = C^{\\mathrm{T}} = \\begin{pmatrix}
@@ -104,7 +103,7 @@ Taking the transpose of \( C \) gives the adjugate of \( A \):
 \\end{pmatrix}
 \]
 
-Dividing by \( \\det(A) = 6 \):
+Dividindo por \( \\det(A) = 6 \):
 
 \[
 A^{-1} = \\frac{1}{6}
@@ -121,34 +120,34 @@ A^{-1} = \\frac{1}{6}
 \\end{pmatrix}
 \]
 
-> The cofactor method is exact but computationally expensive for large matrices, with complexity \( O(n!) \) due to the determinant evaluations involved. In numerical practice, the inverse is typically computed via Gaussian elimination or LU decomposition, which achieve \( O(n^3) \) complexity.
+> O método dos cofatores é exato, mas computacionalmente caro para matrizes grandes, com complexidade \( O(n!) \) devido às avaliações de determinantes envolvidas. Na prática numérica, a inversa é tipicamente calculada por meio da eliminação de Gauss ou da decomposição LU, que atingem complexidade \( O(n^3) \).
 
-## Inversion by Gauss-Jordan elimination
+## Inversão por eliminação de Gauss-Jordan
 
-The cofactor method is conceptually transparent, but its computational cost becomes prohibitive as the order of the matrix grows, since it inherits the factorial cost of evaluating determinants by Laplace expansion. In practice, the inverse of a matrix is more efficiently computed using Gauss-Jordan elimination, which reduces the cost to \( O(n^3) \).
+O método dos cofatores é conceitualmente transparente, mas seu custo computacional torna-se proibitivo à medida que a ordem da matriz cresce, pois herda o custo fatorial da avaliação de determinantes por expansão de Laplace. Na prática, a inversa de uma matriz é calculada de forma mais eficiente pela eliminação de Gauss-Jordan, que reduz o custo a \( O(n^3) \).
 
-The procedure begins by constructing the augmented matrix obtained by placing the identity matrix \( I \) of the same order to the right of \( A \):
+O procedimento começa pela construção da matriz aumentada obtida ao se colocar a matriz identidade \( I \) de mesma ordem à direita de \( A \):
 
 \[
 [\\, A \\mid I \\,]
 \]
 
-Elementary row operations are then applied to this augmented matrix, with the goal of transforming the left-hand block into the identity. The operations admitted are the same as those used in the solution of linear systems: swapping two rows, multiplying a row by a nonzero scalar, and adding to a row a scalar multiple of another row. Each operation is applied simultaneously to both blocks of the augmented matrix.
+Aplicam-se então operações elementares sobre as linhas dessa matriz aumentada, com o objetivo de transformar o bloco da esquerda na identidade. As operações admitidas são as mesmas usadas na resolução de sistemas lineares: trocar duas linhas entre si, multiplicar uma linha por um escalar não nulo e somar a uma linha um múltiplo escalar de outra linha. Cada operação é aplicada simultaneamente aos dois blocos da matriz aumentada.
 
-When the procedure terminates and the left-hand block has been reduced to \( I \), the right-hand block contains the inverse:
+Quando o procedimento termina e o bloco da esquerda foi reduzido a \( I \), o bloco da direita contém a inversa:
 
 \[
 [\\, A \\mid I \\,] \\;\\longrightarrow\\; [\\, I \\mid A^{-1} \\,]
 \]
 
-The same procedure provides an immediate test for invertibility. If during the reduction a row of the left-hand block becomes entirely zero, the matrix \( A \) is singular and the inverse does not exist.
+O mesmo procedimento fornece um teste imediato de invertibilidade. Se, durante a redução, uma linha do bloco da esquerda se tornar inteiramente nula, a matriz \( A \) é singular e a inversa não existe.
 
-> The Gauss-Jordan method is the method of choice whenever the order of the matrix exceeds three. The cofactor method retains its value as a definition and as a tool for theoretical reasoning, but for explicit computation Gauss-Jordan is consistently preferable.
+> O método de Gauss-Jordan é o método de escolha sempre que a ordem da matriz ultrapassa três. O método dos cofatores conserva seu valor como definição e como ferramenta de raciocínio teórico, mas, para o cálculo explícito, Gauss-Jordan é consistentemente preferível.
 
 
-### Example
+### Exemplo
 
-Consider for example the following matrix:
+Considere, por exemplo, a seguinte matriz:
 
 \[
 A = \\begin{pmatrix}
@@ -158,7 +157,7 @@ A = \\begin{pmatrix}
 \\end{pmatrix}
 \]
 
-We construct the augmented matrix by placing the identity to the right of \( A \):
+Construímos a matriz aumentada colocando a identidade à direita de \( A \):
 
 \[
 [\\, A \\mid I \\,] =
@@ -171,7 +170,7 @@ We construct the augmented matrix by placing the identity to the right of \( A \
 \\right)
 \]
 
-We begin by eliminating the entry in the third row of the first column. Replacing the third row with itself minus five times the first row gives:
+Começamos eliminando a entrada da terceira linha da primeira coluna. Substituindo a terceira linha por ela mesma menos cinco vezes a primeira linha, obtemos:
 
 \[
 \\left(
@@ -183,7 +182,7 @@ We begin by eliminating the entry in the third row of the first column. Replacin
 \\right)
 \]
 
-We now eliminate the entry in the third row of the second column. Replacing the third row with itself plus four times the second row gives:
+Eliminamos agora a entrada da terceira linha da segunda coluna. Substituindo a terceira linha por ela mesma mais quatro vezes a segunda linha, obtemos:
 
 \[
 \\left(
@@ -195,7 +194,7 @@ We now eliminate the entry in the third row of the second column. Replacing the 
 \\right)
 \]
 
-The left-hand block is now in upper triangular form with ones on the main diagonal. We continue the reduction upwards, eliminating the entries above the diagonal. Replacing the second row with itself minus four times the third row, and the first row with itself minus three times the third row, we obtain:
+O bloco da esquerda está agora na forma triangular superior, com uns na diagonal principal. Prosseguimos a redução para cima, eliminando as entradas acima da diagonal. Substituindo a segunda linha por ela mesma menos quatro vezes a terceira linha, e a primeira linha por ela mesma menos três vezes a terceira linha, obtemos:
 
 \[
 \\left(
@@ -207,7 +206,7 @@ The left-hand block is now in upper triangular form with ones on the main diagon
 \\right)
 \]
 
-Finally, replacing the first row with itself minus two times the second row gives the identity on the left and the inverse on the right:
+Por fim, substituindo a primeira linha por ela mesma menos duas vezes a segunda linha, obtemos a identidade à esquerda e a inversa à direita:
 
 \[
 \\left(
@@ -219,7 +218,7 @@ Finally, replacing the first row with itself minus two times the second row give
 \\right)
 \]
 
-The inverse of \( A \) is therefore:
+A inversa de \( A \) é, portanto:
 
 \[
 A^{-1} = \\begin{pmatrix}
@@ -229,4 +228,4 @@ A^{-1} = \\begin{pmatrix}
 \\end{pmatrix}
 \]
 
-A direct check confirms the result, since \( A \\cdot A^{-1} = I \).
+Uma verificação direta confirma o resultado, pois \( A \\cdot A^{-1} = I \).

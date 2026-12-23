@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: solve via Ly=b, Ux=y",
-    "section": "Worked: solve via Ly=b, Ux=y",
+    "label": "Resolvido: resolver via Ly=b, Ux=y",
+    "section": "Resolvido: resolver via Ly=b, Ux=y",
     "subgoals": [
-      "Solve forward for y",
-      "Solve backward for x",
-      "Skip elimination entirely"
+      "Resolver para frente para obter y",
+      "Resolver para trás para obter x",
+      "Dispensar completamente a eliminação"
     ]
   },
   {
-    "label": "Worked: det from U",
-    "section": "Worked: det from U",
+    "label": "Resolvido: det a partir de U",
+    "section": "Resolvido: det a partir de U",
     "subgoals": [
-      "Read det(L) as 1",
-      "Multiply the U diagonal",
-      "Report 6"
+      "Ler det(L) como 1",
+      "Multiplicar a diagonal de U",
+      "Indicar 6"
     ]
   },
   {
-    "label": "Pivoting",
-    "section": "Pivoting",
+    "label": "Pivoteamento",
+    "section": "Pivoteamento",
     "subgoals": [
-      "Spot the zero pivot",
-      "Swap rows via P",
-      "Default to partial pivoting"
+      "Identificar o pivô nulo",
+      "Trocar linhas via P",
+      "Usar pivoteamento parcial por padrão"
     ]
   }
 ]

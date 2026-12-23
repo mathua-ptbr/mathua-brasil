@@ -1,29 +1,29 @@
 [
   {
-    "label": "When a system has no solution",
-    "section": "When a system has no solution",
+    "label": "Quando um sistema não tem solução",
+    "section": "Quando um sistema não tem solução",
     "subgoals": [
-      "Recognise an inconsistent overdetermined system",
-      "Describe the least-squares goal",
-      "Distinguish exact and approximate solutions"
+      "Reconhecer um sistema sobredeterminado inconsistente",
+      "Descrever o objetivo dos mínimos quadrados",
+      "Distinguir soluções exatas e aproximadas"
     ]
   },
   {
-    "label": "The normal equations",
-    "section": "The normal equations",
+    "label": "As equações normais",
+    "section": "As equações normais",
     "subgoals": [
-      "Write the normal equations",
-      "Solve a small normal system",
-      "Interpret the projection onto the column space"
+      "Escrever as equações normais",
+      "Resolver um pequeno sistema normal",
+      "Interpretar a projeção sobre o espaço coluna"
     ]
   },
   {
-    "label": "Residuals and fit",
-    "section": "Residuals and fit",
+    "label": "Resíduos e ajuste",
+    "section": "Resíduos e ajuste",
     "subgoals": [
-      "Compute a residual",
-      "Sum squared residuals",
-      "Compare candidate lines by residual size"
+      "Calcular um resíduo",
+      "Somar os resíduos quadráticos",
+      "Comparar retas candidatas pelo tamanho do resíduo"
     ]
   }
 ]

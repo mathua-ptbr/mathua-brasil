@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Copy the first two columns beside the matrix for Sarrus",
-      "Sum the three down-right diagonal products",
-      "Subtract the three up-right diagonal products"
+      "Copie as duas primeiras colunas ao lado da matriz para usar Sarrus",
+      "Some os três produtos das diagonais descendentes",
+      "Subtraia os três produtos das diagonais ascendentes"
     ]
   },
   {
-    "label": "Diagonal and triangular matrices",
-    "section": "Diagonal and triangular matrices",
+    "label": "Matrizes diagonais e triangulares",
+    "section": "Matrizes diagonais e triangulares",
     "subgoals": [
-      "Spot zeros in every off-diagonal entry",
-      "Read the determinant as the product of diagonal entries",
-      "Multiply the three diagonal entries together"
+      "Identifique zeros em todas as entradas fora da diagonal",
+      "Leia o determinante como o produto das entradas da diagonal",
+      "Multiplique as três entradas da diagonal entre si"
     ]
   },
   {
-    "label": "Laplace expansion",
-    "section": "Laplace expansion",
+    "label": "Expansão de Laplace",
+    "section": "Expansão de Laplace",
     "subgoals": [
-      "Strike row i and column j to form each 2x2 minor",
-      "Attach (-1)^(i+j) to each minor",
-      "Sum the three signed 2x2 determinants"
+      "Elimine a linha i e a coluna j para formar cada menor 2x2",
+      "Aplique (-1)^(i+j) a cada menor",
+      "Some os três determinantes 2x2 com os sinais"
     ]
   }
 ]

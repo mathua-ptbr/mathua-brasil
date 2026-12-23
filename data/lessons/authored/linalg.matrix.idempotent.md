@@ -1,19 +1,19 @@
-# Idempotent matrices
+# Matrizes idempotentes
 
-An idempotent matrix satisfies A squared equal to A. It behaves like a projection, keeping one part of a vector and discarding the rest.
+Uma matriz idempotente satisfaz A ao quadrado igual a A. Ela se comporta como uma projeção, mantendo uma parte de um vetor e descartando o restante.
 
-## Projection matrices
+## Matrizes de projeção
 
-An idempotent matrix is a projection. Applying it twice gives the same result as applying it once. Its eigenvalues are 0 and 1, and its trace equals its rank.
+Uma matriz idempotente é uma projeção. Aplicá-la duas vezes dá o mesmo resultado que aplicá-la uma vez. Seus autovalores são 0 e 1, e seu traço é igual ao seu posto.
 
-## Trace and rank
+## Traço e posto
 
-The trace of an idempotent matrix is an integer between 0 and the dimension. It equals the number of eigenvalues equal to 1, which is the rank. The trace is therefore a quick check on a proposed projection.
+O traço de uma matriz idempotente é um número inteiro entre 0 e a dimensão. Ele é igual ao número de autovalores iguais a 1, que é o posto. O traço é, portanto, uma verificação rápida de uma possível projeção.
 
-## The idempotent test
+## O teste de idempotência
 
-Square the matrix and compare every entry with the original. Equality in all four positions means the matrix is idempotent. A single mismatch is enough to reject it.
+Eleve a matriz ao quadrado e compare cada entrada com a original. A igualdade em todas as quatro posições significa que a matriz é idempotente. Uma única divergência já basta para rejeitá-la.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

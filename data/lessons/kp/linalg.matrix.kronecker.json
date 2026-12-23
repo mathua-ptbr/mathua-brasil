@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimensions",
-    "section": "Dimensions",
+    "label": "Dimensões",
+    "section": "Dimensões",
     "subgoals": [
-      "State the governing relation for kronecker products",
-      "Identify the quantities in the dimensions step",
-      "Carry out the dimensions computation"
+      "Enunciar a relação que rege os produtos de Kronecker",
+      "Identificar as grandezas na etapa de dimensões",
+      "Realizar o cálculo das dimensões"
     ]
   },
   {
-    "label": "Entries",
-    "section": "Entries",
+    "label": "Entradas",
+    "section": "Entradas",
     "subgoals": [
-      "State the governing relation for kronecker products",
-      "Identify the quantities in the entries step",
-      "Carry out the entries computation"
+      "Enunciar a relação que rege os produtos de Kronecker",
+      "Identificar as grandezas na etapa das entradas",
+      "Realizar o cálculo das entradas"
     ]
   },
   {
-    "label": "Trace",
-    "section": "Trace",
+    "label": "Traço",
+    "section": "Traço",
     "subgoals": [
-      "State the governing relation for kronecker products",
-      "Identify the quantities in the trace step",
-      "Carry out the trace computation"
+      "Enunciar a relação que rege os produtos de Kronecker",
+      "Identificar as grandezas na etapa do traço",
+      "Realizar o cálculo do traço"
     ]
   }
 ]

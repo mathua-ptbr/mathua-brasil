@@ -1,29 +1,29 @@
 [
   {
-    "label": "How much a matrix can stretch",
-    "section": "How much a matrix can stretch",
+    "label": "Quanto uma matriz pode esticar",
+    "section": "O quanto uma matriz pode esticar",
     "subgoals": [
-      "Read the singular values",
-      "Divide the largest by the smallest",
-      "Compare the result with 1"
+      "Ler os valores singulares",
+      "Dividir o maior pelo menor",
+      "Comparar o resultado com 1"
     ]
   },
   {
-    "label": "Worked: condition numbers from singular values",
-    "section": "Worked: condition numbers from singular values",
+    "label": "Resolvido: números de condição a partir dos valores singulares",
+    "section": "Resolvido: números de condição a partir dos valores singulares",
     "subgoals": [
-      "Divide 10 by 2",
-      "Divide 5 by 0.5",
-      "Divide 9 by 9"
+      "Dividir 10 por 2",
+      "Dividir 5 por 0,5",
+      "Dividir 9 por 9"
     ]
   },
   {
-    "label": "Why conditioning matters",
-    "section": "Why conditioning matters",
+    "label": "Por que o condicionamento importa",
+    "section": "Por que o condicionamento importa",
     "subgoals": [
-      "Bound the relative error by kappa",
-      "See digits lost near singularity",
-      "Diagnose with the SVD"
+      "Limitar o erro relativo por kappa",
+      "Ver os dígitos perdidos perto da singularidade",
+      "Diagnosticar com a SVD"
     ]
   }
 ]

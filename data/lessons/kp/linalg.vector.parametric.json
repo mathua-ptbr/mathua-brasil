@@ -1,29 +1,29 @@
 [
   {
-    "label": "From Cartesian to vector form",
+    "label": "Da forma cartesiana para a forma vetorial",
     "section": "Da forma cartesiana à forma vetorial",
     "subgoals": [
-      "Fix point P0 on the line",
-      "Attach direction vector v at P0",
-      "Write P - P0 = t v"
+      "Fixar o ponto P0 sobre a reta",
+      "Aplicar o vetor diretor v em P0",
+      "Escrever P - P0 = t v"
     ]
   },
   {
-    "label": "Parametric form",
+    "label": "Forma paramétrica",
     "section": "Forma paramétrica",
     "subgoals": [
-      "Split P = P0 + t v into coordinates",
-      "Read x = x0 + t vx per axis",
-      "Vary t across R to trace the line"
+      "Separar P = P0 + t v em coordenadas",
+      "Ler x = x0 + t vx por eixo",
+      "Variar t em R para traçar a reta"
     ]
   },
   {
-    "label": "Example",
+    "label": "Exemplo",
     "section": "Exemplo",
     "subgoals": [
-      "Plug t = 0 to recover P0",
-      "Plug t = 1 to step one v forward",
-      "Check the traced point against y = mx + q"
+      "Substituir t = 0 para recuperar P0",
+      "Substituir t = 1 para avançar um v",
+      "Conferir o ponto traçado com y = mx + q"
     ]
   }
 ]

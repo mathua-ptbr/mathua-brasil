@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Move the map across",
-      "Use the inner product",
-      "Invoke Riesz"
+      "Transportar a aplicação",
+      "Usar o produto interno",
+      "Invocar Riesz"
     ]
   },
   {
-    "label": "Matrix",
-    "section": "Matrix",
+    "label": "Matriz",
+    "section": "Matriz",
     "subgoals": [
-      "Take the conjugate transpose",
-      "Restrict to the real case",
-      "Check orthonormal bases"
+      "Tomar a transposta conjugada",
+      "Restringir ao caso real",
+      "Verificar bases ortonormais"
     ]
   },
   {
-    "label": "Kernels",
-    "section": "Kernels",
+    "label": "Núcleos",
+    "section": "Núcleos",
     "subgoals": [
-      "Complement the image",
-      "Identify the kernel",
-      "List four subspaces"
+      "Complementar a imagem",
+      "Identificar o núcleo",
+      "Listar os quatro subespaços"
     ]
   }
 ]

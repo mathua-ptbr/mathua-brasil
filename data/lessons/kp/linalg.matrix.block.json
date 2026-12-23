@@ -1,29 +1,29 @@
 [
   {
-    "label": "Block-diagonal determinant",
-    "section": "Block-diagonal determinant",
+    "label": "Determinante de matriz em blocos",
+    "section": "Determinante de matriz em blocos diagonal",
     "subgoals": [
-      "State the governing relation for block matrices",
-      "Identify the quantities in the block-diagonal determinant step",
-      "Carry out the block-diagonal determinant computation"
+      "Enunciar a relação que rege as matrizes em blocos",
+      "Identificar as quantidades na etapa do determinante de matriz em blocos",
+      "Realizar o cálculo do determinante de matriz em blocos"
     ]
   },
   {
-    "label": "Trace",
-    "section": "Trace",
+    "label": "Traço",
+    "section": "Traço",
     "subgoals": [
-      "State the governing relation for block matrices",
-      "Identify the quantities in the trace step",
-      "Carry out the trace computation"
+      "Enunciar a relação que rege as matrizes em blocos",
+      "Identificar as quantidades na etapa do traço",
+      "Realizar o cálculo do traço"
     ]
   },
   {
-    "label": "Block multiplication",
-    "section": "Block multiplication",
+    "label": "Multiplicação em blocos",
+    "section": "Multiplicação em blocos",
     "subgoals": [
-      "State the governing relation for block matrices",
-      "Identify the quantities in the block multiplication step",
-      "Carry out the block multiplication computation"
+      "Enunciar a relação que rege as matrizes em blocos",
+      "Identificar as quantidades na etapa da multiplicação em blocos",
+      "Realizar o cálculo da multiplicação em blocos"
     ]
   }
 ]

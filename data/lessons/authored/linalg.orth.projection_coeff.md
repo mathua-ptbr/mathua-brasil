@@ -1,23 +1,23 @@
-# Projection onto a vector
+# Projeção sobre um vetor
 
-## Projecting a vector
+## Projetando um vetor
 
-The projection of a vector onto a direction is the part of it that lies along that direction, and the rest is perpendicular to it. Splitting a vector into those two parts is one of the most used operations in the subject.
+A projeção de um vetor sobre uma direção é a parte dele que está ao longo dessa direção, e o restante é perpendicular a ela. Dividir um vetor nessas duas partes é uma das operações mais usadas no assunto.
 
-The projection is a multiple of the direction vector, and the multiplier is the scalar the projection is described by.
+A projeção é um múltiplo do vetor direção, e o multiplicador é o escalar pelo qual a projeção é descrita.
 
-## The formula
+## A fórmula
 
-For a vector \(v\) and a direction \(u\), the scalar is
+Para um vetor \(v\) e uma direção \(u\), o escalar é
 
 \[
 c = \frac{v \cdot u}{u \cdot u},
 \]
 
-and the projection is \(cu\). The numerator measures how much of \(v\) points along \(u\) and the denominator corrects for the length of \(u\), which is why the direction only has to be non-zero rather than unit.
+e a projeção é \(cu\). O numerador mede quanto de \(v\) aponta ao longo de \(u\) e o denominador corrige o comprimento de \(u\), e é por isso que a direção só precisa ser não nula, e não unitária.
 
-## What the coefficient means
+## O que o coeficiente significa
 
-The coefficient is the projection's length measured in units of the direction vector, so it is not the length itself unless the direction is a unit vector. That distinction is the usual error in a computation: a coefficient of three says the projection is three copies of the direction.
+O coeficiente é o comprimento da projeção medido em unidades do vetor direção, então ele não é o próprio comprimento, a menos que a direção seja um vetor unitário. Essa distinção é o erro usual em um cálculo: um coeficiente igual a três diz que a projeção é três cópias da direção.
 
-Choosing a unit direction removes the denominator, which is why orthonormal bases make projection arithmetic trivial.
+Escolher uma direção unitária elimina o denominador, e é por isso que bases ortonormais tornam a aritmética da projeção trivial.

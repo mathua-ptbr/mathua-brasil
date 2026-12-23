@@ -1,17 +1,17 @@
-# The Cayley-Hamilton Theorem
+# O Teorema de Cayley-Hamilton
 
-**Cayley-Hamilton theorem:** Every square matrix satisfies its own characteristic polynomial. If $p(\lambda) = \det(A - \lambda I)$, then $p(A) = 0$, where the constant term is multiplied by the identity matrix.
+**Teorema de Cayley-Hamilton:** Toda matriz quadrada satisfaz seu próprio polinômio característico. Se $p(\lambda) = \det(A - \lambda I)$, então $p(A) = 0$, em que o termo constante é multiplicado pela matriz identidade.
 
-## Every matrix satisfies its characteristic polynomial
+## Toda matriz satisfaz seu polinômio característico
 
-The theorem holds even when the matrix is not diagonalizable, which is what makes it a structural result rather than a consequence of having enough eigenvectors. For a 2x2 matrix with characteristic polynomial $\lambda^2 - \operatorname{tr}(A)\lambda + \det(A)$, it gives $A^2 - \operatorname{tr}(A)A + \det(A)I = 0$.
+O teorema vale mesmo quando a matriz não é diagonalizável, e é isso que o torna um resultado estrutural, e não uma consequência de haver autovetores suficientes. Para uma matriz 2x2 com polinômio característico $\lambda^2 - \operatorname{tr}(A)\lambda + \det(A)$, ele fornece $A^2 - \operatorname{tr}(A)A + \det(A)I = 0$.
 
-## Worked: a 2x2 example
+## Resolvido: um exemplo 2x2
 
-1. Take $A = [[2,1],[1,2]]$.
-2. The characteristic polynomial is $\lambda^2 - 4\lambda + 3$, so Cayley-Hamilton gives $A^2 - 4A + 3I = 0$.
-3. Check: $A^2 = [[5,4],[4,5]]$, $-4A = [[-8,-4],[-4,-8]]$, and $+3I = [[3,0],[0,3]]$; the sum is the zero matrix.
+1. Tome $A = [[2,1],[1,2]]$.
+2. O polinômio característico é $\lambda^2 - 4\lambda + 3$, então Cayley-Hamilton fornece $A^2 - 4A + 3I = 0$.
+3. Verificação: $A^2 = [[5,4],[4,5]]$, $-4A = [[-8,-4],[-4,-8]]$ e $+3I = [[3,0],[0,3]]$; a soma é a matriz nula.
 
-## Powers and the minimal polynomial
+## Potências e o polinômio minimal
 
-The relation rewrites $A^2$ as $4A - 3I$, and multiplying by $A$ rewrites every higher power as a combination of $I$ and $A$. The minimal polynomial is the monic polynomial of least degree that annihilates $A$; it divides the characteristic polynomial, and equality holds when the eigenvalues are distinct. Cayley-Hamilton is therefore the reason a matrix's powers live in a finite-dimensional space spanned by its lower powers.
+A relação reescreve $A^2$ como $4A - 3I$, e multiplicar por $A$ reescreve toda potência superior como uma combinação de $I$ e $A$. O polinômio minimal é o polinômio mônico de menor grau que anula $A$; ele divide o polinômio característico, e a igualdade vale quando os autovalores são distintos. Cayley-Hamilton é, portanto, a razão pela qual as potências de uma matriz vivem em um espaço de dimensão finita gerado por suas potências menores.

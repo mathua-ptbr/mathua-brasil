@@ -1,25 +1,25 @@
-# Jordan Canonical Form
+# Forma Canônica de Jordan
 
-**Jordan form:** Every complex matrix is similar to block-diagonal Jordan form: eigenvalues on the diagonal, ones on the superdiagonal within each block. Block sizes encode the gap between algebraic and geometric multiplicity.
+**Forma de Jordan:** Toda matriz complexa é semelhante à forma de Jordan em blocos diagonais: autovalores na diagonal, uns na superdiagonal dentro de cada bloco. Os tamanhos dos blocos codificam a diferença entre a multiplicidade algébrica e a geométrica.
 
-## Worked: [[2,1],[0,2]] is one block
+## Resolvido: [[2,1],[0,2]] é um bloco
 
-Inspect directly:
-1. Eigenvalue 2 (double root of the characteristic polynomial).
-2. One eigenvector direction only (rank of $A - 2I$ is 1).
-3. So a single $2 \times 2$ block: one Jordan block, already in Jordan form.
+Inspecione diretamente:
+1. Autovalor 2 (raiz dupla do polinômio característico).
+2. Apenas uma direção de autovetor (o posto de $A - 2I$ é 1).
+3. Logo, um único bloco $2 \times 2$: um bloco de Jordan, já na forma de Jordan.
 
-So a defective matrix shows its block structure on its face: repeated eigenvalue, too few eigenvectors.
+Assim, uma matriz defectiva mostra sua estrutura de blocos à primeira vista: autovalor repetido, autovetores de menos.
 
-## Worked: counting blocks in a diagonalizable 3x3
+## Resolvido: contando blocos em uma 3x3 diagonalizável
 
-If diagonalizable:
-1. Every block is $1 \times 1$ (no nontrivial blocks possible).
-2. Three diagonal entries means three blocks.
-3. So block count equals geometric-multiplicity sum: full eigenvector supply.
+Se for diagonalizável:
+1. Todo bloco é $1 \times 1$ (nenhum bloco não trivial é possível).
+2. Três entradas na diagonal significam três blocos.
+3. Logo, a contagem de blocos é igual à soma das multiplicidades geométricas: fornecimento completo de autovetores.
 
-So diagonalizability is the all-trivial-blocks case; anything else signals defectiveness.
+Assim, a diagonalizabilidade é o caso em que todos os blocos são triviais; qualquer outra coisa sinaliza defectividade.
 
-## Minimal polynomial
+## Polinômio minimal
 
-The largest block size for $\lambda$ is its exponent in the minimal polynomial. Block sizes pin the polynomial exactly, no finer invariant exists.
+O maior tamanho de bloco para $\lambda$ é o seu expoente no polinômio minimal. Os tamanhos dos blocos determinam o polinômio exatamente; não existe invariante mais fino.

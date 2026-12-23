@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Compute b minus Ax",
-      "Take a norm",
-      "Relate to the error"
+      "Calcular b menos Ax",
+      "Tomar uma norma",
+      "Relacionar com o erro"
     ]
   },
   {
-    "label": "Recursion",
-    "section": "Recursion",
+    "label": "Recursão",
+    "section": "Recursão",
     "subgoals": [
-      "Update the residual",
-      "Count the work",
-      "Watch accumulation"
+      "Atualizar o resíduo",
+      "Contar o trabalho",
+      "Observar a acumulação"
     ]
   },
   {
-    "label": "Stopping",
-    "section": "Stopping",
+    "label": "Critério de parada",
+    "section": "Critério de parada",
     "subgoals": [
-      "Set a tolerance",
-      "Scale by b",
-      "Check the condition number"
+      "Definir uma tolerância",
+      "Escalar por b",
+      "Verificar o número de condição"
     ]
   }
 ]

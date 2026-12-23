@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: (1,2)·(3,4) = 11",
-    "section": "Worked: (1,2)·(3,4) = 11",
+    "label": "Resolvido: (1,2)·(3,4) = 11",
+    "section": "Resolvido: (1,2)·(3,4) = 11",
     "subgoals": [
-      "Multiply componentwise",
-      "Add to 11",
-      "Check the norm 5"
+      "Multiplicar componente a componente",
+      "Somar para obter 11",
+      "Verificar a norma 5"
     ]
   },
   {
-    "label": "Worked: weighted inner product on R^2",
-    "section": "Worked: weighted inner product on R^2",
+    "label": "Resolvido: produto interno ponderado em R^2",
+    "section": "Resolvido: produto interno ponderado em R^2",
     "subgoals": [
-      "Verify bilinearity and symmetry",
-      "Check positive definiteness",
-      "Keep weights positive"
+      "Verificar bilinearidade e simetria",
+      "Verificar a positividade definida",
+      "Manter os pesos positivos"
     ]
   },
   {
     "label": "Cauchy-Schwarz",
     "section": "Cauchy-Schwarz",
     "subgoals": [
-      "Bound the inner product",
-      "Read the cosine range",
-      "Apply universally"
+      "Limitar o produto interno",
+      "Ler o intervalo do cosseno",
+      "Aplicar universalmente"
     ]
   }
 ]

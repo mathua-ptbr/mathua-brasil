@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplying a matrix by itself",
-    "section": "Multiplying a matrix by itself",
+    "label": "Multiplicar uma matriz por ela mesma",
+    "section": "Multiplicando uma matriz por ela mesma",
     "subgoals": [
-      "State the governing relation for matrix powers",
-      "Identify the quantities in the multiplying a matrix by itself step",
-      "Carry out the multiplying a matrix by itself computation"
+      "Enunciar a relação que rege as potências de matrizes",
+      "Identificar as grandezas na etapa de multiplicar uma matriz por ela mesma",
+      "Executar o cálculo de multiplicar uma matriz por ela mesma"
     ]
   },
   {
-    "label": "The trace of a power",
-    "section": "The trace of a power",
+    "label": "O traço de uma potência",
+    "section": "O traço de uma potência",
     "subgoals": [
-      "State the governing relation for matrix powers",
-      "Identify the quantities in the the trace of a power step",
-      "Carry out the the trace of a power computation"
+      "Enunciar a relação que rege as potências de matrizes",
+      "Identificar as grandezas na etapa do traço de uma potência",
+      "Executar o cálculo do traço de uma potência"
     ]
   },
   {
-    "label": "Higher powers",
-    "section": "Higher powers",
+    "label": "Potências mais altas",
+    "section": "Potências maiores",
     "subgoals": [
-      "State the governing relation for matrix powers",
-      "Identify the quantities in the higher powers step",
-      "Carry out the higher powers computation"
+      "Enunciar a relação que rege as potências de matrizes",
+      "Identificar as grandezas na etapa de potências mais altas",
+      "Executar o cálculo de potências mais altas"
     ]
   }
 ]

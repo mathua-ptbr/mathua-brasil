@@ -1,19 +1,19 @@
-# Injective, Surjective and Invertible Maps
+# Aplicações Injetoras, Sobrejetoras e Invertíveis
 
-**Three properties:** A linear map $T: V \to W$ is injective when $T(u) = T(v)$ forces $u = v$, surjective when every vector of $W$ is hit, and invertible when a linear inverse map exists. For finite-dimensional spaces, the three are linked by dimension.
+**Três propriedades:** Uma aplicação linear $T: V \to W$ é injetora quando $T(u) = T(v)$ implica $u = v$, sobrejetora quando todo vetor de $W$ é atingido, e invertível quando existe uma aplicação inversa linear. Para espaços de dimensão finita, as três estão ligadas pela dimensão.
 
-## Three properties of a linear map
+## Três propriedades de uma aplicação linear
 
-Injectivity is a statement about the kernel: $T$ is injective exactly when $\ker T = \{0\}$. Surjectivity is a statement about the image: $T$ is surjective exactly when $\operatorname{im} T = W$. An invertible map must be both, and its inverse is automatically linear.
+A injetividade é uma afirmação sobre o núcleo: $T$ é injetora exatamente quando $\ker T = \{0\}$. A sobrejetividade é uma afirmação sobre a imagem: $T$ é sobrejetora exatamente quando $\operatorname{im} T = W$. Uma aplicação invertível deve ser ambas, e sua inversa é automaticamente linear.
 
-## Worked: a map that cannot be injective
+## Resolvido: uma aplicação que não pode ser injetora
 
-1. Take a linear map $T: \mathbb{R}^3 \to \mathbb{R}^2$.
-2. Its rank is at most the dimension of the codomain, so the rank is at most 2.
-3. Rank-nullity gives nullity at least $3 - 2 = 1$, so the kernel contains a nonzero vector and $T$ is not injective.
+1. Tome uma aplicação linear $T: \mathbb{R}^3 \to \mathbb{R}^2$.
+2. Seu posto é no máximo a dimensão do contradomínio, logo o posto é no máximo 2.
+3. O teorema do posto e da nulidade dá nulidade pelo menos $3 - 2 = 1$, então o núcleo contém um vetor não nulo e $T$ não é injetora.
 
-The same counting shows that a map $\mathbb{R}^2 \to \mathbb{R}^3$ cannot be surjective.
+A mesma contagem mostra que uma aplicação $\mathbb{R}^2 \to \mathbb{R}^3$ não pode ser sobrejetora.
 
-## The square-matrix shortcut
+## O atalho da matriz quadrada
 
-When the domain and codomain have the same finite dimension $n$, injective, surjective and invertible are equivalent. A trivial kernel gives rank $n$, and a map of rank $n$ from an $n$-dimensional space hits everything. For a square matrix this is also the statement that the determinant is nonzero, and the inverse is represented by the inverse matrix.
+Quando o domínio e o contradomínio têm a mesma dimensão finita $n$, injetora, sobrejetora e invertível são equivalentes. Um núcleo trivial dá posto $n$, e uma aplicação de posto $n$ partindo de um espaço de dimensão $n$ atinge tudo. Para uma matriz quadrada, isso também é a afirmação de que o determinante é não nulo, e a inversa é representada pela matriz inversa.

@@ -302,7 +302,7 @@ func TestPlacedFiguresAreInTheSectionTheirPlacementNamed(t *testing.T) {
 		{"sets.md", "sets-4.svg", "set operations"},
 		{"sets.md", "sets-5.svg", "set operations"},
 		{"sets.md", "sets-6.svg", "properties of set operations"},
-		{"eigenvalues-and-eigenvectors.md", "eigenvalues-and-eigenvectors-1.svg", "definition"},
+		{"eigenvalues-and-eigenvectors.md", "eigenvalues-and-eigenvectors-1.svg", "definição"},
 	}
 
 	byName := map[string]string{}

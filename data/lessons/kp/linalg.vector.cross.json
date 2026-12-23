@@ -1,29 +1,29 @@
 [
   {
-    "label": "A vector perpendicular to both factors",
-    "section": "A vector perpendicular to both factors",
+    "label": "Um vetor perpendicular a ambos os fatores",
+    "section": "Um vetor perpendicular a ambos os fatores",
     "subgoals": [
-      "Evaluate the determinant formula",
-      "Use anticommutativity",
-      "Note u cross u is zero"
+      "Calcular o determinante pela fórmula",
+      "Usar a anticomutatividade",
+      "Observar que u vetorial u é zero"
     ]
   },
   {
-    "label": "Worked: computing a cross product",
-    "section": "Worked: computing a cross product",
+    "label": "Resolvido: calculando um produto vetorial",
+    "section": "Resolvido: calculando um produto vetorial",
     "subgoals": [
-      "Compute (1,2,3) cross (0,1,0)",
-      "Check the dot products vanish",
-      "Compute (1,0,1) cross (0,1,1)"
+      "Calcular (1,2,3) vetorial (0,1,0)",
+      "Verificar que os produtos escalares se anulam",
+      "Calcular (1,0,1) vetorial (0,1,1)"
     ]
   },
   {
-    "label": "Length, area and orientation",
-    "section": "Length, area and orientation",
+    "label": "Módulo, área e orientação",
+    "section": "Comprimento, área e orientação",
     "subgoals": [
-      "Use the sine formula for the length",
-      "Read the parallelogram area",
-      "Apply the right-hand rule"
+      "Usar a fórmula do seno para o módulo",
+      "Ler a área do paralelogramo",
+      "Aplicar a regra da mão direita"
     ]
   }
 ]

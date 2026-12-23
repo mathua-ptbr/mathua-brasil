@@ -1,21 +1,21 @@
-# Over-relaxation parameters
+# Parâmetros de sobre-relaxação
 
-Successive over-relaxation extrapolates the Gauss-Seidel correction by a parameter omega. A good omega can cut the iteration count substantially.
+A sobre-relaxação sucessiva extrapola a correção de Gauss-Seidel por um parâmetro ômega. Um bom ômega pode reduzir substancialmente o número de iterações.
 
-## Parameter
+## Parâmetro
 
-The update is a convex combination of the old value and the Gauss-Seidel value when omega lies between zero and one. Values above one extrapolate beyond the correction.
+A atualização é uma combinação convexa do valor antigo com o valor de Gauss-Seidel quando ômega está entre zero e um. Valores acima de um extrapolam além da correção.
 
-## Optimal value
+## Valor ótimo
 
-For consistently ordered matrices the optimal omega is two divided by one plus the square root of one minus the Jacobi spectral radius squared.
+Para matrizes consistentemente ordenadas, o ômega ótimo é dois dividido por um mais a raiz quadrada de um menos o quadrado do raio espectral de Jacobi.
 
-## Range
+## Intervalo
 
-Convergence requires omega strictly between zero and two. Outside that interval the iteration diverges even for well-conditioned systems.
+A convergência exige ômega estritamente entre zero e dois. Fora desse intervalo, a iteração diverge mesmo para sistemas bem condicionados.
 
-To check your understanding, form the combination, use the spectral radius and bound omega.
+Para verificar sua compreensão, forme a combinação, use o raio espectral e limite o ômega.
 
-SOR is Gauss-Seidel with a tunable extrapolation, and the tuning is a one-dimensional optimisation.
+O SOR é o Gauss-Seidel com uma extrapolação ajustável, e o ajuste é uma otimização unidimensional.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

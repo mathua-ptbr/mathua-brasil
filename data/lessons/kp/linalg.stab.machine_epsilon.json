@@ -1,29 +1,29 @@
 [
   {
-    "label": "Value",
-    "section": "Value",
+    "label": "Valor",
+    "section": "Valor",
     "subgoals": [
-      "Count significand bits",
-      "Compute the gap",
-      "Distinguish unit roundoff"
+      "Contar os bits do significando",
+      "Calcular o espaçamento",
+      "Distinguir o erro de arredondamento unitário"
     ]
   },
   {
-    "label": "Digits",
-    "section": "Digits",
+    "label": "Dígitos",
+    "section": "Dígitos",
     "subgoals": [
-      "Convert to decimals",
-      "Count digits",
-      "Relate to cancellation"
+      "Converter para decimais",
+      "Contar os dígitos",
+      "Relacionar com o cancelamento"
     ]
   },
   {
-    "label": "Arithmetic",
-    "section": "Arithmetic",
+    "label": "Aritmética",
+    "section": "Aritmética",
     "subgoals": [
-      "Bound one operation",
-      "Accumulate bounds",
-      "Compare with exact arithmetic"
+      "Limitar uma operação",
+      "Acumular os limites",
+      "Comparar com a aritmética exata"
     ]
   }
 ]

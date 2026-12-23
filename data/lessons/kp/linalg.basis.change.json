@@ -1,16 +1,16 @@
 [
   {
-    "label": "Coordinates depend on the basis",
-    "section": "Coordinates depend on the basis",
+    "label": "As coordenadas dependem da base",
+    "section": "As coordenadas dependem da base",
     "subgoals": [
-      "Write v in the chosen basis",
-      "Keep the vector fixed while the coordinates change",
-      "Compare standard and nonstandard coordinates"
+      "Escrever v na base escolhida",
+      "Manter o vetor fixo enquanto as coordenadas mudam",
+      "Comparar coordenadas na base padrão e em bases não padrão"
     ],
     "visual": {
       "type": "linalg.basis",
-      "title": "The same point, different coordinates",
-      "caption": "The grid is the basis. The coordinates say how far to go along u and along v, so the pair changes when the arrows change even though the point does not.",
+      "title": "O mesmo ponto, coordenadas diferentes",
+      "caption": "A grade é a base. As coordenadas indicam quanto avançar ao longo de u e ao longo de v, então o par muda quando as setas mudam, mesmo que o ponto não mude.",
       "params": {
         "u": [
           1.5,
@@ -26,33 +26,33 @@
         ]
       },
       "predict": {
-        "question": "Keep the point where it is and double u. What happens to the coordinate along u?",
+        "question": "Mantenha o ponto onde está e dobre u. O que acontece com a coordenada ao longo de u?",
         "options": [
-          "It doubles",
-          "It halves",
-          "It stays the same"
+          "Ela dobra",
+          "Ela cai pela metade",
+          "Ela permanece a mesma"
         ],
         "answer": 1,
-        "explain": "The point is unchanged, so alpha u has to stay the same total. Doubling u halves the alpha that produces it."
+        "explain": "O ponto não muda, então alpha u precisa permanecer com o mesmo total. Dobrar u reduz à metade o alpha que o produz."
       }
     }
   },
   {
-    "label": "Worked: solving for coordinates",
-    "section": "Worked: solving for coordinates",
+    "label": "Resolvido: determinando as coordenadas",
+    "section": "Resolvido: encontrando as coordenadas",
     "subgoals": [
-      "Set up a(1,1) + b(1,-1) = (3,5)",
-      "Solve a + b = 3 and a - b = 5",
-      "Record (4,-1)"
+      "Montar a(1,1) + b(1,-1) = (3,5)",
+      "Resolver a + b = 3 e a - b = 5",
+      "Registrar (4,-1)"
     ]
   },
   {
-    "label": "The change-of-basis matrix",
-    "section": "The change-of-basis matrix",
+    "label": "A matriz de mudança de base",
+    "section": "A matriz de mudança de base",
     "subgoals": [
-      "Put the basis vectors in the columns of P",
-      "Invert P for the coordinate map",
-      "Compose two changes of basis"
+      "Colocar os vetores da base nas colunas de P",
+      "Inverter P para obter a aplicação de coordenadas",
+      "Compor duas mudanças de base"
     ]
   }
 ]

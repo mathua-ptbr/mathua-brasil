@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Count distinct pairs",
-      "Exclude repeats",
-      "Compute the dimension"
+      "Contar pares distintos",
+      "Excluir repetições",
+      "Calcular a dimensão"
     ]
   },
   {
-    "label": "Alternation",
-    "section": "Alternation",
+    "label": "Alternância",
+    "section": "Alternância",
     "subgoals": [
-      "Apply the sign rule",
-      "Show the square is zero",
-      "Contrast with the symmetric square"
+      "Aplicar a regra de sinal",
+      "Mostrar que o quadrado é zero",
+      "Contrastar com o quadrado simétrico"
     ]
   },
   {
-    "label": "Area",
-    "section": "Area",
+    "label": "Área",
+    "section": "Área",
     "subgoals": [
-      "Read the two-dimensional case",
-      "Identify signed area",
-      "Relate to the determinant"
+      "Interpretar o caso bidimensional",
+      "Identificar a área com sinal",
+      "Relacionar com o determinante"
     ]
   }
 ]

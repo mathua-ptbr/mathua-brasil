@@ -1,19 +1,19 @@
-# Block matrices
+# Matrizes em blocos
 
-A block matrix treats smaller matrices as entries. Block multiplication and block determinants follow the usual rules when the block sizes match.
+Uma matriz em blocos trata matrizes menores como entradas. A multiplicação em blocos e os determinantes em blocos seguem as regras usuais quando os tamanhos dos blocos são compatíveis.
 
-## Block-diagonal determinant
+## Determinante de matriz em blocos diagonal
 
-A block-diagonal matrix has square blocks on the diagonal and zeros elsewhere. Its determinant is the product of the block determinants. This rule turns a large determinant into smaller ones.
+Uma matriz em blocos diagonal tem blocos quadrados na diagonal e zeros nas demais posições. Seu determinante é o produto dos determinantes dos blocos. Essa regra transforma um determinante grande em determinantes menores.
 
-## Trace
+## Traço
 
-The trace of a block matrix is the sum of the traces of its diagonal blocks. Off-diagonal blocks do not contribute. The rule holds for any square block partition.
+O traço de uma matriz em blocos é a soma dos traços de seus blocos diagonais. Os blocos fora da diagonal não contribuem. A regra vale para qualquer partição em blocos quadrados.
 
-## Block multiplication
+## Multiplicação em blocos
 
-Multiply block matrices as if the blocks were scalars, provided the inner dimensions match. The (1,1) block of M squared is A squared when M is block diagonal. The off-diagonal zero blocks stay zero.
+Multiplique matrizes em blocos como se os blocos fossem escalares, desde que as dimensões internas sejam compatíveis. O bloco (1,1) de M ao quadrado é A ao quadrado quando M é em blocos diagonal. Os blocos nulos fora da diagonal permanecem nulos.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

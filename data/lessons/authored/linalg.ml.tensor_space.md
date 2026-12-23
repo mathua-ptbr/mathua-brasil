@@ -1,21 +1,21 @@
-# Tensor products of vector spaces
+# Produtos tensoriais de espaços vetoriais
 
-The tensor product of two vector spaces is the universal target for bilinear maps. Its dimension multiplies, which is why a tensor is indexed by a pair of indices.
+O produto tensorial de dois espaços vetoriais é o alvo universal para aplicações bilineares. Sua dimensão se multiplica, e é por isso que um tensor é indexado por um par de índices.
 
-## Dimension
+## Dimensão
 
-If U has dimension m and V has dimension n, then U tensor V has dimension mn. A basis is the set of all tensor products of basis vectors.
+Se U tem dimensão m e V tem dimensão n, então U tensor V tem dimensão mn. Uma base é o conjunto de todos os produtos tensoriais de vetores da base.
 
-## Universality
+## Universalidade
 
-Every bilinear map on U times V factors uniquely through the tensor product. This property defines the tensor product up to canonical isomorphism.
+Toda aplicação bilinear em U vezes V se fatora de modo único pelo produto tensorial. Essa propriedade define o produto tensorial a menos de isomorfismo canônico.
 
-## Indexing
+## Indexação
 
-An element of the tensor product is a formal sum of pure tensors. In coordinates it is an m by n array, not an m by n matrix of operators.
+Um elemento do produto tensorial é uma soma formal de tensores puros. Em coordenadas, é um arranjo m por n, não uma matriz m por n de operadores.
 
-To check your understanding, multiply the dimensions, factor a bilinear map and expand a pure tensor.
+Para verificar sua compreensão, multiplique as dimensões, fatore uma aplicação bilinear e expanda um tensor puro.
 
-The tensor product turns bilinear algebra into ordinary linear algebra on a larger space.
+O produto tensorial transforma a álgebra bilinear em álgebra linear comum em um espaço maior.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

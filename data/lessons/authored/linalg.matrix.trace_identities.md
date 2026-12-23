@@ -1,19 +1,19 @@
-# Trace identities
+# Identidades do traço
 
-The trace is the sum of the diagonal entries. It is linear and invariant under cyclic permutations of a product.
+O traço é a soma das entradas da diagonal. Ele é linear e invariante sob permutações cíclicas de um produto.
 
-## Trace of a product
+## Traço de um produto
 
-The trace of A B equals the sum over i and j of A sub i j times B sub j i. This is the sum of the diagonal entries of the product. It also equals the trace of B A.
+O traço de A B é igual à soma sobre i e j de A sub i j vezes B sub j i. Esta é a soma das entradas da diagonal do produto. Também é igual ao traço de B A.
 
-## Trace of a square
+## Traço de um quadrado
 
-The trace of A squared is the sum of the diagonal entries of A times A. It is not the square of the trace in general. The difference measures the failure of the entries to commute.
+O traço de A ao quadrado é a soma das entradas da diagonal de A vezes A. Em geral, não é o quadrado do traço. A diferença mede a falha das entradas em comutar.
 
-## Linearity
+## Linearidade
 
-The trace of a sum is the sum of the traces. The trace of a scalar multiple is the scalar times the trace. These two rules make the trace a linear functional on matrices.
+O traço de uma soma é a soma dos traços. O traço de um múltiplo escalar é o escalar vezes o traço. Essas duas regras fazem do traço um funcional linear sobre matrizes.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

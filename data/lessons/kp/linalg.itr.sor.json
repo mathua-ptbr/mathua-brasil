@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parameter",
-    "section": "Parameter",
+    "label": "Parâmetro",
+    "section": "Parâmetro",
     "subgoals": [
-      "Form the combination",
-      "Separate under and over relaxation",
-      "Read the update"
+      "Formar a combinação",
+      "Separar sub-relaxação e sobre-relaxação",
+      "Ler a atualização"
     ]
   },
   {
-    "label": "Optimal value",
-    "section": "Optimal value",
+    "label": "Valor ótimo",
+    "section": "Valor ótimo",
     "subgoals": [
-      "Use the spectral radius",
-      "Apply the formula",
-      "Check the denominator"
+      "Usar o raio espectral",
+      "Aplicar a fórmula",
+      "Verificar o denominador"
     ]
   },
   {
-    "label": "Range",
-    "section": "Range",
+    "label": "Intervalo",
+    "section": "Intervalo",
     "subgoals": [
-      "Bound omega",
-      "Test convergence",
-      "Recognise divergence"
+      "Limitar ômega",
+      "Testar a convergência",
+      "Reconhecer a divergência"
     ]
   }
 ]

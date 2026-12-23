@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Track the submatrix maximum",
-      "Compare with the original",
-      "Take the largest ratio"
+      "Acompanhar o máximo da submatriz",
+      "Comparar com a original",
+      "Tomar a maior razão"
     ]
   },
   {
-    "label": "Bound",
-    "section": "Bound",
+    "label": "Cota",
+    "section": "Limite",
     "subgoals": [
-      "Raise two to n minus one",
-      "Bound the multipliers",
-      "Separate bound from practice"
+      "Elevar dois a n menos um",
+      "Limitar os multiplicadores",
+      "Separar a cota da prática"
     ]
   },
   {
-    "label": "Practice",
-    "section": "Practice",
+    "label": "Prática",
+    "section": "Prática",
     "subgoals": [
-      "Sample random matrices",
-      "Construct a worst case",
-      "Interpret the bound"
+      "Amostrar matrizes aleatórias",
+      "Construir um pior caso",
+      "Interpretar a cota"
     ]
   }
 ]

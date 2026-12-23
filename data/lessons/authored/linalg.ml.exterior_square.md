@@ -1,21 +1,21 @@
-# Exterior squares
+# Quadrados exteriores
 
-The exterior square is the quotient of the tensor square by the relation that identifies a tensor with the negative of its swap. It records oriented area.
+O quadrado exterior é o quociente do quadrado tensorial pela relação que identifica um tensor com o negativo da sua troca. Ele registra área orientada.
 
-## Dimension
+## Dimensão
 
-A basis is indexed by unordered pairs of distinct basis vectors. For dimension n that gives n(n-1)/2 basis elements.
+Uma base é indexada por pares não ordenados de vetores de base distintos. Para dimensão n, isso dá n(n-1)/2 elementos de base.
 
-## Alternation
+## Alternância
 
-The exterior product of a vector with itself is zero, because swapping the two factors multiplies the tensor by minus one. This is the defining sign rule.
+O produto exterior de um vetor com ele mesmo é zero, porque trocar os dois fatores multiplica o tensor por menos um. Esta é a regra de sinal que o define.
 
-## Area
+## Área
 
-In two dimensions the exterior square is one-dimensional. Its coordinate is the signed area of the parallelogram spanned by the two vectors.
+Em duas dimensões, o quadrado exterior é unidimensional. Sua coordenada é a área com sinal do paralelogramo gerado pelos dois vetores.
 
-To check your understanding, count distinct pairs, apply the sign rule and read the two-dimensional case.
+Para verificar seu entendimento, conte pares distintos, aplique a regra de sinal e leia o caso bidimensional.
 
-Exterior algebra is the algebra of oriented volume, and its dimension counts subsets of a basis.
+A álgebra exterior é a álgebra do volume orientado, e sua dimensão conta subconjuntos de uma base.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

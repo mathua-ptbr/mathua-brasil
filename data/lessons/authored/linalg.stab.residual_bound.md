@@ -1,21 +1,21 @@
-# Residual bounds
+# Limites de resíduo
 
-A residual bound converts a computable residual into a bound on the error. The conversion uses the inverse of the matrix or its smallest singular value.
+Um limite de resíduo converte um resíduo computável em um limite para o erro. A conversão usa a inversa da matriz ou seu menor valor singular.
 
-## Basic bound
+## Limite básico
 
-The error norm is at most the norm of the inverse times the residual norm. This follows directly from multiplying the residual by the inverse.
+A norma do erro é, no máximo, a norma da inversa multiplicada pela norma do resíduo. Isso decorre diretamente da multiplicação do resíduo pela inversa.
 
-## Relative form
+## Forma relativa
 
-Dividing by the solution norm gives a relative error bound in terms of the relative residual and the condition number.
+Dividindo pela norma da solução, obtém-se um limite de erro relativo em termos do resíduo relativo e do número de condição.
 
-## Backward stability
+## Estabilidade reversa
 
-A backward stable solver makes the residual small relative to the data. The bound then explains the observed accuracy.
+Um solucionador reversamente estável torna o resíduo pequeno em relação aos dados. O limite, então, explica a precisão observada.
 
-To check your understanding, multiply by the inverse, divide by the solution and bound the residual.
+Para verificar seu entendimento, multiplique pela inversa, divida pela solução e limite o resíduo.
 
-The residual is computable; the error is not, and the bound is the bridge.
+O resíduo é computável; o erro não é, e o limite é a ponte.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

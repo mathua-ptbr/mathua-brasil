@@ -1,21 +1,21 @@
-# Jacobi splitting
+# Separação de Jacobi
 
-Jacobi splitting solves a linear system by updating every coordinate from the previous iterate. The diagonal part is inverted while the off-diagonal part is applied explicitly.
+A separação de Jacobi resolve um sistema linear atualizando cada coordenada a partir da iteração anterior. A parte diagonal é invertida enquanto a parte fora da diagonal é aplicada explicitamente.
 
-## Splitting
+## Separação
 
-Write the matrix as a diagonal part plus a remainder. The iteration applies the inverse diagonal to the right-hand side minus the remainder times the current vector.
+Escreva a matriz como uma parte diagonal mais um resto. A iteração aplica a inversa da diagonal ao lado direito menos o resto multiplicado pelo vetor atual.
 
-## Updates
+## Atualizações
 
-Every coordinate is updated simultaneously, so one sweep costs one matrix-vector product plus a diagonal solve. Old values are never overwritten during a sweep.
+Cada coordenada é atualizada simultaneamente, de modo que uma varredura custa um produto matriz-vetor mais uma resolução diagonal. Os valores antigos nunca são sobrescritos durante uma varredura.
 
-## Convergence
+## Convergência
 
-The iteration converges when the spectral radius of the iteration matrix is below one. Strict diagonal dominance is a sufficient condition.
+A iteração converge quando o raio espectral da matriz de iteração é menor que um. A dominância diagonal estrita é uma condição suficiente.
 
-To check your understanding, separate the diagonal, sweep the coordinates and compute the spectral radius.
+Para verificar seu entendimento, separe a diagonal, varra as coordenadas e calcule o raio espectral.
 
-Jacobi is the simplest splitting, and its convergence is governed entirely by a spectral radius.
+Jacobi é a separação mais simples, e sua convergência é governada inteiramente por um raio espectral.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,19 +1,19 @@
-# Elementary matrices
+# Matrizes elementares
 
-Elementary matrices encode a single row operation. Multiplying by one performs that operation on another matrix.
+As matrizes elementares codificam uma única operação sobre linhas. Multiplicar por uma delas realiza essa operação em outra matriz.
 
-## Row operations as matrices
+## Operações sobre linhas como matrizes
 
-An elementary matrix is the identity with one row operation applied. Adding a multiple of one row to another produces an entry below or above the diagonal. Swapping rows or scaling a row gives the other two types.
+Uma matriz elementar é a matriz identidade com uma operação sobre linhas aplicada. Somar um múltiplo de uma linha a outra produz uma entrada abaixo ou acima da diagonal. Trocar linhas ou multiplicar uma linha por um escalar dá os outros dois tipos.
 
-## Determinants
+## Determinantes
 
-A row-addition elementary matrix has determinant 1. A row swap has determinant minus 1. A row scaling by k has determinant k, which is why the determinant tracks the volume change.
+Uma matriz elementar de adição de linhas tem determinante 1. Uma troca de linhas tem determinante menos 1. Uma multiplicação de uma linha por k tem determinante k, e é por isso que o determinante acompanha a variação de volume.
 
-## Inverses and entries
+## Inversas e entradas
 
-The inverse of a row-addition matrix adds the opposite multiple. The inverse of a swap is the same swap. Entries of the elementary matrix record the operation directly.
+A inversa de uma matriz de adição de linhas soma o múltiplo oposto. A inversa de uma troca é a mesma troca. As entradas da matriz elementar registram a operação diretamente.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma única cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

@@ -1,31 +1,31 @@
-# Complex Eigenvalues
+# Autovalores complexos
 
-## A rotation has no real eigenvector
+## Uma rotação não tem autovetor real
 
-A rotation in the plane generally has no real eigenvector, because no nonzero vector is mapped to a scalar multiple of itself. Its characteristic equation has a negative discriminant and therefore a conjugate pair of complex eigenvalues.
+Uma rotação no plano geralmente não tem autovetor real, porque nenhum vetor não nulo é levado a um múltiplo escalar de si mesmo. Sua equação característica tem discriminante negativo e, portanto, um par conjugado de autovalores complexos.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear em torno dela.
 
-- Write the matrix of a quarter turn
-- Solve the characteristic equation
-- Interpret the missing real solution
+- Escrever a matriz de um quarto de volta
+- Resolver a equação característica
+- Interpretar a solução real ausente
 
-## Complex conjugate pairs
+## Pares conjugados complexos
 
-For a real matrix the nonreal eigenvalues occur in conjugate pairs. If p + qi is an eigenvalue then p - qi is also an eigenvalue, and the corresponding eigenvectors are conjugates as well.
+Para uma matriz real, os autovalores não reais ocorrem em pares conjugados. Se p + qi é um autovalor, então p - qi também é um autovalor, e os autovetores correspondentes também são conjugados.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear em torno dela.
 
-- Recognise conjugate eigenvalues of a real matrix
-- Add and multiply a conjugate pair
-- Read the trace and determinant from the pair
+- Reconhecer autovalores conjugados de uma matriz real
+- Somar e multiplicar um par conjugado
+- Ler o traço e o determinante a partir do par
 
-## Trace and determinant
+## Traço e determinante
 
-The trace and determinant remain real even when the eigenvalues are complex. The trace is the sum of the pair and equals twice the real part, while the determinant is the product and equals the squared modulus of the pair.
+O traço e o determinante permanecem reais mesmo quando os autovalores são complexos. O traço é a soma do par e é igual ao dobro da parte real, enquanto o determinante é o produto e é igual ao módulo do par ao quadrado.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear em torno dela.
 
-- Use trace as the sum of eigenvalues
-- Use determinant as the product of eigenvalues
-- Recover a complex pair from trace and determinant
+- Usar o traço como a soma dos autovalores
+- Usar o determinante como o produto dos autovalores
+- Recuperar um par complexo a partir do traço e do determinante

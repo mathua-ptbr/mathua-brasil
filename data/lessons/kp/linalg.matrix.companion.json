@@ -1,29 +1,29 @@
 [
   {
-    "label": "Companion matrix",
-    "section": "Companion matrix",
+    "label": "Matriz companheira",
+    "section": "Matriz companheira",
     "subgoals": [
-      "State the governing relation for companion matrices",
-      "Identify the quantities in the companion matrix step",
-      "Carry out the companion matrix computation"
+      "Enunciar a relação que rege as matrizes companheiras",
+      "Identificar as grandezas na etapa da matriz companheira",
+      "Executar o cálculo da matriz companheira"
     ]
   },
   {
-    "label": "Trace",
-    "section": "Trace",
+    "label": "Traço",
+    "section": "Traço",
     "subgoals": [
-      "State the governing relation for companion matrices",
-      "Identify the quantities in the trace step",
-      "Carry out the trace computation"
+      "Enunciar a relação que rege as matrizes companheiras",
+      "Identificar as grandezas na etapa do traço",
+      "Executar o cálculo do traço"
     ]
   },
   {
-    "label": "Characteristic polynomial",
-    "section": "Characteristic polynomial",
+    "label": "Polinômio característico",
+    "section": "Polinômio característico",
     "subgoals": [
-      "State the governing relation for companion matrices",
-      "Identify the quantities in the characteristic polynomial step",
-      "Carry out the characteristic polynomial computation"
+      "Enunciar a relação que rege as matrizes companheiras",
+      "Identificar as grandezas na etapa do polinômio característico",
+      "Executar o cálculo do polinômio característico"
     ]
   }
 ]

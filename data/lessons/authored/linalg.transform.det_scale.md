@@ -1,19 +1,19 @@
-# Rotation-scaling matrices
+# Matrizes de rotação e escala
 
-## Rotation and scaling
+## Rotação e escala
 
-A matrix of the form with equal diagonal entries and opposite off-diagonal entries is a rotation combined with a scaling: it turns every vector through the same angle and multiplies its length by the same factor.
+Uma matriz da forma com entradas diagonais iguais e entradas fora da diagonal opostas é uma rotação combinada com uma escala: ela gira todo vetor pelo mesmo ângulo e multiplica seu comprimento pelo mesmo fator.
 
-That single shape covers both operations at once, which is why it is the standard example of a transformation that is not a pure rotation or a pure scaling.
+Essa única forma cobre as duas operações ao mesmo tempo, e é por isso que ela é o exemplo padrão de uma transformação que não é uma rotação pura nem uma escala pura.
 
-## The determinant as a squared scale
+## O determinante como escala ao quadrado
 
-Its determinant is the sum of the two squared entries, which is the square of the scaling factor. A determinant of the sum of squares can never be negative, and that is a property of rotations: they never reverse orientation, so the signed area they scale cannot change sign.
+Seu determinante é a soma dos quadrados das duas entradas, que é o quadrado do fator de escala. Um determinante dado por uma soma de quadrados nunca pode ser negativo, e essa é uma propriedade das rotações: elas nunca invertem a orientação, então a área com sinal que elas escalam não pode mudar de sinal.
 
-A pure rotation has a determinant of one, which is the case where the scaling factor is one.
+Uma rotação pura tem determinante igual a um, que é o caso em que o fator de escala é um.
 
-## When the determinant is zero
+## Quando o determinante é zero
 
-Since the determinant is a sum of squares, it is zero only when both entries are zero, in which case the matrix sends everything to the origin. So a matrix of this shape is either invertible or the zero matrix, with nothing in between.
+Como o determinante é uma soma de quadrados, ele é zero apenas quando ambas as entradas são zero, e nesse caso a matriz envia tudo para a origem. Assim, uma matriz dessa forma ou é invertível ou é a matriz nula, sem nada entre esses dois casos.
 
-That is a useful thing to notice: for the shapes that represent a geometric operation, the algebra of the determinant says something about the geometry directly.
+Isso é algo útil de se observar: para as formas que representam uma operação geométrica, a álgebra do determinante diz algo diretamente sobre a geometria.

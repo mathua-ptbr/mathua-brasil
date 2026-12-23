@@ -1,29 +1,29 @@
 [
   {
-    "label": "A rotation has no real eigenvector",
-    "section": "A rotation has no real eigenvector",
+    "label": "Uma rotação não tem autovetor real",
+    "section": "Uma rotação não tem autovetor real",
     "subgoals": [
-      "Write the matrix of a quarter turn",
-      "Solve the characteristic equation",
-      "Interpret the missing real solution"
+      "Escrever a matriz de um quarto de volta",
+      "Resolver a equação característica",
+      "Interpretar a ausência de solução real"
     ]
   },
   {
-    "label": "Complex conjugate pairs",
-    "section": "Complex conjugate pairs",
+    "label": "Pares conjugados complexos",
+    "section": "Pares conjugados complexos",
     "subgoals": [
-      "Recognise conjugate eigenvalues of a real matrix",
-      "Add and multiply a conjugate pair",
-      "Read the trace and determinant from the pair"
+      "Reconhecer autovalores conjugados de uma matriz real",
+      "Somar e multiplicar um par conjugado",
+      "Ler o traço e o determinante a partir do par"
     ]
   },
   {
-    "label": "Trace and determinant",
-    "section": "Trace and determinant",
+    "label": "Traço e determinante",
+    "section": "Traço e determinante",
     "subgoals": [
-      "Use trace as the sum of eigenvalues",
-      "Use determinant as the product of eigenvalues",
-      "Recover a complex pair from trace and determinant"
+      "Usar o traço como a soma dos autovalores",
+      "Usar o determinante como o produto dos autovalores",
+      "Recuperar um par complexo a partir do traço e do determinante"
     ]
   }
 ]

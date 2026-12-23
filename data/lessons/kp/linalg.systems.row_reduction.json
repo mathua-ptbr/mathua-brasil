@@ -1,28 +1,28 @@
 [
   {
-    "label": "Elementary row operations",
-    "section": "Elementary Row Operations",
+    "label": "Operações elementares sobre linhas",
+    "section": "Operações Elementares sobre Linhas",
     "subgoals": [
-      "Swap rows, scale a row by a nonzero constant and add a multiple of one row to another.",
-      "Explain why each operation preserves the solution set."
+      "Trocar linhas, multiplicar uma linha por uma constante não nula e somar a uma linha um múltiplo de outra.",
+      "Explicar por que cada operação preserva o conjunto solução."
     ]
   },
   {
-    "label": "Row echelon form",
-    "section": "Row Echelon Form",
+    "label": "Forma escalonada",
+    "section": "Forma Escalonada",
     "subgoals": [
-      "Identify pivots and zero rows.",
-      "Count the pivots to find the rank.",
-      "Distinguish echelon form from reduced echelon form."
+      "Identificar pivôs e linhas nulas.",
+      "Contar os pivôs para encontrar o posto.",
+      "Distinguir a forma escalonada da forma escalonada reduzida por linhas."
     ]
   },
   {
-    "label": "Reading solutions from a reduced matrix",
-    "section": "Reading Solutions from a Reduced Matrix",
+    "label": "Leitura das soluções a partir de uma matriz reduzida",
+    "section": "Leitura das Soluções a partir de uma Matriz Reduzida",
     "subgoals": [
-      "Separate basic variables from free variables.",
-      "Recognise an inconsistent row.",
-      "Describe unique, infinite and empty solution sets."
+      "Separar as variáveis básicas das variáveis livres.",
+      "Reconhecer uma linha incompatível.",
+      "Descrever conjuntos solução único, infinito e vazio."
     ]
   }
 ]

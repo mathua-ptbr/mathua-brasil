@@ -1,17 +1,17 @@
-# Nilpotent matrices
+# Matrizes nilpotentes
 
-A nilpotent matrix becomes the zero matrix after finitely many powers. Its only eigenvalue is zero and its trace and determinant both vanish.
+Uma matriz nilpotente se torna a matriz nula após um número finito de potências. Seu único autovalor é zero e tanto seu traço quanto seu determinante se anulam.
 
-## The square
+## O quadrado
 
-A nilpotent matrix has a smallest positive power equal to zero. For a 2x2 matrix, a zero trace and a zero determinant are enough to make the square zero. The square is computed by the usual row-column product.
+Uma matriz nilpotente tem uma menor potência positiva igual a zero. Para uma matriz 2x2, traço zero e determinante zero são suficientes para que o quadrado seja nulo. O quadrado é calculado pelo produto linha-coluna usual.
 
-## Nilpotency index
+## Índice de nilpotência
 
-The nilpotency index is the least k with A to the k equal to zero. The zero matrix has index 1 and every nonzero 2x2 nilpotent matrix has index 2. The index measures how many multiplications are needed to annihilate the matrix.
+O índice de nilpotência é o menor k tal que A elevado a k é igual a zero. A matriz nula tem índice 1 e toda matriz nilpotente 2x2 não nula tem índice 2. O índice mede quantas multiplicações são necessárias para aniquilar a matriz.
 
-## Recognising nilpotence
+## Reconhecendo a nilpotência
 
-For 2x2 matrices, trace zero and determinant zero are equivalent to nilpotence. A direct check is to square the matrix and inspect all four entries. The answer is 1 when every entry of the square is zero.
+Para matrizes 2x2, traço zero e determinante zero são equivalentes à nilpotência. Uma verificação direta é elevar a matriz ao quadrado e inspecionar todas as quatro entradas. A resposta é 1 quando todas as entradas do quadrado são zero.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

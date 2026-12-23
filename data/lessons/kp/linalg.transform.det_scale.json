@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rotation and scaling",
-    "section": "Rotation and scaling",
+    "label": "Rotação e escala",
+    "section": "Rotação e escala",
     "subgoals": [
-      "Describe the shape",
-      "Name the two operations",
-      "Compute a transformed length"
+      "Descrever a forma",
+      "Nomear as duas operações",
+      "Calcular um comprimento transformado"
     ]
   },
   {
-    "label": "The determinant as a squared scale",
-    "section": "The determinant as a squared scale",
+    "label": "O determinante como escala ao quadrado",
+    "section": "O determinante como escala ao quadrado",
     "subgoals": [
-      "Compute the determinant",
-      "Explain why it is positive",
-      "Identify the pure rotation case"
+      "Calcular o determinante",
+      "Explicar por que ele é positivo",
+      "Identificar o caso de rotação pura"
     ]
   },
   {
-    "label": "When the determinant is zero",
-    "section": "When the determinant is zero",
+    "label": "Quando o determinante é zero",
+    "section": "Quando o determinante é zero",
     "subgoals": [
-      "Show the only zero case",
-      "Connect it to invertibility",
-      "Read the algebra geometrically"
+      "Mostrar o único caso de zero",
+      "Relacioná-lo à invertibilidade",
+      "Interpretar a álgebra geometricamente"
     ]
   }
 ]

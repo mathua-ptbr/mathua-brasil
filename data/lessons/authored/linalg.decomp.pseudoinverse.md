@@ -1,17 +1,17 @@
-# Moore-Penrose pseudoinverse
+# Pseudoinversa de Moore-Penrose
 
-The Moore-Penrose pseudoinverse extends the inverse to matrices that are not square or not invertible. On a diagonal matrix it simply inverts the nonzero diagonal entries.
+A pseudoinversa de Moore-Penrose estende a inversa a matrizes que não são quadradas ou não são invertíveis. Em uma matriz diagonal, ela simplesmente inverte as entradas diagonais não nulas.
 
-## Diagonal pseudoinverse
+## Pseudoinversa de uma matriz diagonal
 
-For a diagonal matrix D, the pseudoinverse D plus has the reciprocal of each nonzero diagonal entry and zero elsewhere. A zero diagonal entry stays zero. This is the simplest case of the singular-value construction.
+Para uma matriz diagonal D, a pseudoinversa D mais tem o inverso de cada entrada diagonal não nula e zero nas demais posições. Uma entrada diagonal nula permanece zero. Este é o caso mais simples da construção por valores singulares.
 
-## Rank
+## Posto
 
-The rank of a diagonal matrix is the number of nonzero diagonal entries. The pseudoinverse has the same rank. Zero rows and columns remain zero in both matrices.
+O posto de uma matriz diagonal é o número de entradas diagonais não nulas. A pseudoinversa tem o mesmo posto. Linhas e colunas nulas permanecem nulas em ambas as matrizes.
 
-## The product D D plus
+## O produto D D mais
 
-Multiplying a diagonal matrix by its pseudoinverse gives a diagonal matrix with 1 where the original entry was nonzero and 0 where it was zero. The trace therefore counts the nonzero diagonal entries. It equals the rank.
+Multiplicar uma matriz diagonal pela sua pseudoinversa dá uma matriz diagonal com 1 onde a entrada original era não nula e 0 onde ela era nula. O traço, portanto, conta as entradas diagonais não nulas. Ele é igual ao posto.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

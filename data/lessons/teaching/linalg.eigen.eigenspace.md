@@ -1,19 +1,19 @@
-# Eigenspaces and Algebraic Multiplicity
+# Autoespaços e Multiplicidade Algébrica
 
-An eigenvalue tells us that some nonzero vector is only stretched by a matrix. The set of all such vectors, together with zero, is a subspace. Its size measures how much of the space the eigenvalue actually controls.
+Um autovalor nos diz que algum vetor não nulo é apenas esticado por uma matriz. O conjunto de todos esses vetores, junto com o zero, é um subespaço. Seu tamanho mede quanto do espaço o autovalor realmente controla.
 
-## The Eigenspace of an Eigenvalue
+## O Autoespaço de um Autovalor
 
-For an eigenvalue $\lambda$ of $A$, the eigenspace is
+Para um autovalor $\lambda$ de $A$, o autoespaço é
 
 $$E_\lambda = \ker(A - \lambda I).$$
 
-It contains the zero vector and every eigenvector for $\lambda$. Because it is a null space, it is a subspace. Solving $(A - \lambda I)x = 0$ gives a basis, and the number of free variables is its dimension.
+Ele contém o vetor nulo e todo autovetor associado a $\lambda$. Como é um núcleo, é um subespaço. Resolver $(A - \lambda I)x = 0$ fornece uma base, e o número de variáveis livres é a sua dimensão.
 
-## Geometric Multiplicity
+## Multiplicidade Geométrica
 
-The geometric multiplicity of $\lambda$ is $\dim E_\lambda$, equivalently $n - \operatorname{rank}(A - \lambda I)$. It is the number of independent eigenvectors available for that eigenvalue. It is always at least one when $\lambda$ is an eigenvalue.
+A multiplicidade geométrica de $\lambda$ é $\dim E_\lambda$, equivalentemente $n - \operatorname{rank}(A - \lambda I)$. É o número de autovetores independentes disponíveis para esse autovalor. É sempre pelo menos um quando $\lambda$ é um autovalor.
 
-## Algebraic versus Geometric Multiplicity
+## Multiplicidade Algébrica versus Geométrica
 
-The algebraic multiplicity is the power of $(t - \lambda)$ in the characteristic polynomial. The geometric multiplicity can never exceed it. A matrix is diagonalisable exactly when the geometric multiplicities add up to $n$, which happens exactly when every eigenvalue has geometric multiplicity equal to its algebraic multiplicity.
+A multiplicidade algébrica é a potência de $(t - \lambda)$ no polinômio característico. A multiplicidade geométrica nunca pode excedê-la. Uma matriz é diagonalizável exatamente quando as multiplicidades geométricas somam $n$, o que acontece exatamente quando todo autovalor tem multiplicidade geométrica igual à sua multiplicidade algébrica.

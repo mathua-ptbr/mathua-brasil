@@ -1,29 +1,29 @@
 [
   {
-    "label": "Circulant determinant",
-    "section": "Circulant determinant",
+    "label": "Determinante de matriz circulante",
+    "section": "Determinante de uma circulante",
     "subgoals": [
-      "State the governing relation for circulant matrices",
-      "Identify the quantities in the circulant determinant step",
-      "Carry out the circulant determinant computation"
+      "Enunciar a relação que rege as matrizes circulantes",
+      "Identificar as quantidades na etapa do determinante da matriz circulante",
+      "Realizar o cálculo do determinante da matriz circulante"
     ]
   },
   {
-    "label": "Trace",
-    "section": "Trace",
+    "label": "Traço",
+    "section": "Traço",
     "subgoals": [
-      "State the governing relation for circulant matrices",
-      "Identify the quantities in the trace step",
-      "Carry out the trace computation"
+      "Enunciar a relação que rege as matrizes circulantes",
+      "Identificar as quantidades na etapa do traço",
+      "Realizar o cálculo do traço"
     ]
   },
   {
-    "label": "Entries",
-    "section": "Entries",
+    "label": "Entradas",
+    "section": "Entradas",
     "subgoals": [
-      "State the governing relation for circulant matrices",
-      "Identify the quantities in the entries step",
-      "Carry out the entries computation"
+      "Enunciar a relação que rege as matrizes circulantes",
+      "Identificar as quantidades na etapa das entradas",
+      "Realizar o cálculo das entradas"
     ]
   }
 ]

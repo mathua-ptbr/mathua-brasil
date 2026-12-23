@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: rank from singular values 5, 2, 0",
-    "section": "Worked: rank from singular values 5, 2, 0",
+    "label": "Resolvido: posto a partir dos valores singulares 5, 2, 0",
+    "section": "Resolvido: posto a partir dos valores singulares 5, 2, 0",
     "subgoals": [
-      "Count nonzero: 2",
-      "Truncate to top 1",
-      "Read compressibility"
+      "Contar os não nulos: 2",
+      "Truncar para os 1 maiores",
+      "Ler a compressibilidade"
     ]
   },
   {
-    "label": "Worked: largest singular value from A^TA",
-    "section": "Worked: largest singular value from A^TA",
+    "label": "Resolvido: maior valor singular a partir de A^TA",
+    "section": "Resolvido: maior valor singular a partir de A^TA",
     "subgoals": [
-      "Take root-eigenvalues",
-      "Pick sqrt(9) = 3",
-      "Name the top stretch"
+      "Tomar as raízes dos autovalores",
+      "Escolher sqrt(9) = 3",
+      "Nomear o maior estiramento"
     ]
   },
   {
-    "label": "Vectors",
-    "section": "Vectors",
+    "label": "Vetores",
+    "section": "Vetores",
     "subgoals": [
-      "Pair u_i with v_i",
-      "Check Av_i = s_i u_i",
-      "Align both bases"
+      "Emparelhar u_i com v_i",
+      "Verificar Av_i = s_i u_i",
+      "Alinhar as duas bases"
     ]
   }
 ]

@@ -1,16 +1,16 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Test whether A maps v onto its own line",
-      "Write the scaling relation Av = lambda v",
-      "Reject the zero vector as an eigenvector"
+      "Testar se A leva v sobre a sua própria reta",
+      "Escrever a relação de escala Av = lambda v",
+      "Rejeitar o vetor nulo como autovetor"
     ],
     "visual": {
       "type": "linalg.eigen",
-      "title": "An eigenvector is a direction that does not turn",
-      "caption": "Drag v around the circle. Where A v stays on the same line, the direction is an eigenvector and v·Av is its eigenvalue.",
+      "title": "Um autovetor é uma direção que não gira",
+      "caption": "Arraste v ao redor do círculo. Onde A v permanece na mesma reta, a direção é um autovetor e v·Av é o seu autovalor.",
       "params": {
         "matrix": [
           2,
@@ -25,33 +25,33 @@
         "showCircle": true
       },
       "predict": {
-        "question": "For A = [[2, 1], [1, 2]], the direction (1, 1) is special because A does what to it?",
+        "question": "Para A = [[2, 1], [1, 2]], a direção (1, 1) é especial porque A faz o quê com ela?",
         "options": [
-          "Turns it by 90 degrees",
-          "Keeps it on the same line",
-          "Sends it to zero"
+          "Gira-a em 90 graus",
+          "Mantém-na na mesma reta",
+          "Envia-a para zero"
         ],
         "answer": 1,
-        "explain": "A(1, 1) = (3, 3), which is 3 times (1, 1): same direction, scaled by the eigenvalue 3."
+        "explain": "A(1, 1) = (3, 3), que é 3 vezes (1, 1): mesma direção, escalada pelo autovalor 3."
       }
     }
   },
   {
-    "label": "The characteristic equation",
-    "section": "The characteristic equation",
+    "label": "A equação característica",
+    "section": "A equação característica",
     "subgoals": [
-      "Subtract lambda down the diagonal of A",
-      "Expand det(A - lambda I) into the characteristic polynomial",
-      "Solve for the lambdas scaling each direction"
+      "Subtrair lambda ao longo da diagonal de A",
+      "Expandir det(A - lambda I) no polinômio característico",
+      "Resolver para os lambdas que escalam cada direção"
     ]
   },
   {
-    "label": "Eigenspaces",
-    "section": "Eigenspaces",
+    "label": "Autoespaços",
+    "section": "Autoespaços",
     "subgoals": [
-      "Plug each lambda into (A - lambda I)v = 0",
-      "Parametrize the solution set for v",
-      "Collect the lines fixed by A"
+      "Substituir cada lambda em (A - lambda I)v = 0",
+      "Parametrizar o conjunto solução para v",
+      "Reunir as retas fixadas por A"
     ]
   }
 ]

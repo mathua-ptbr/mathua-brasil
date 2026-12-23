@@ -1,23 +1,23 @@
-# The norm of a vector
+# A norma de um vetor
 
-## The squared length
+## O comprimento ao quadrado
 
-The length of a vector is the square root of the sum of its squared components, and its square is that sum:
+O comprimento de um vetor é a raiz quadrada da soma dos quadrados de suas componentes, e o seu quadrado é essa soma:
 
 \[
 \|v\|^2 = v \cdot v.
 \]
 
-For the vector with components 3 and 4 the squared length is 25 and the length is 5. Working with the square avoids the root, and any comparison of lengths can be made with the squares because squaring is increasing for positive numbers.
+Para o vetor de componentes 3 e 4, o comprimento ao quadrado é 25 e o comprimento é 5. Trabalhar com o quadrado evita a raiz, e qualquer comparação de comprimentos pode ser feita com os quadrados, pois elevar ao quadrado é crescente para números positivos.
 
-## Why squared
+## Por que ao quadrado
 
-The squared length is a dot product, so it is bilinear: it can be expanded, differentiated and combined with the rest of the algebra. The norm itself is not, which is why computations are usually carried out squared and the root is taken only at the end.
+O comprimento ao quadrado é um produto escalar, portanto é bilinear: pode ser expandido, derivado e combinado com o restante da álgebra. A norma em si não é, e é por isso que os cálculos costumam ser feitos ao quadrado e a raiz é extraída apenas no final.
 
-That is the same reason a distance formula uses squared differences before the square root, and why a nearest-neighbour search compares squares.
+É a mesma razão pela qual uma fórmula de distância usa diferenças ao quadrado antes da raiz quadrada, e pela qual uma busca pelo vizinho mais próximo compara quadrados.
 
-## In any dimension
+## Em qualquer dimensão
 
-The same sum of squared components defines the length in any number of dimensions, so the concept does not need a separate formula per dimension. That is what makes the norm the first example of an inner product, whose axioms are exactly the properties this sum has.
+A mesma soma dos quadrados das componentes define o comprimento em qualquer número de dimensões, de modo que o conceito não precisa de uma fórmula separada por dimensão. É isso que faz da norma o primeiro exemplo de produto interno, cujos axiomas são exatamente as propriedades que essa soma possui.
 
-A norm of zero means every component is zero, and that only holds because the sum of squares cannot cancel.
+Uma norma igual a zero significa que todas as componentes são zero, e isso só vale porque a soma dos quadrados não pode se cancelar.

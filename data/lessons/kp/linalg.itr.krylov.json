@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "List the images",
-      "Take the span",
-      "Bound the dimension"
+      "Listar as imagens",
+      "Tomar o gerador (subespaço gerado)",
+      "Limitar a dimensão"
     ]
   },
   {
-    "label": "Nestedness",
-    "section": "Nestedness",
+    "label": "Encaixamento",
+    "section": "Encaixe",
     "subgoals": [
-      "Nest the subspaces",
-      "Detect dependence",
-      "Relate to the minimal polynomial"
+      "Encaixar os subespaços",
+      "Detectar dependência",
+      "Relacionar ao polinômio minimal"
     ]
   },
   {
-    "label": "Methods",
-    "section": "Methods",
+    "label": "Métodos",
+    "section": "Métodos",
     "subgoals": [
-      "Build a basis",
-      "Choose an optimality condition",
-      "Compare CG and GMRES"
+      "Construir uma base",
+      "Escolher uma condição de otimalidade",
+      "Comparar CG e GMRES"
     ]
   }
 ]

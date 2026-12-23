@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rate",
-    "section": "Rate",
+    "label": "Taxa",
+    "section": "Taxa",
     "subgoals": [
-      "Raise the radius to k",
-      "Bound the error",
-      "Read the asymptotic rate"
+      "Elevar o raio a k",
+      "Limitar o erro",
+      "Ler a taxa assintótica"
     ]
   },
   {
-    "label": "Digits",
-    "section": "Digits",
+    "label": "Dígitos",
+    "section": "Dígitos",
     "subgoals": [
-      "Take a base-ten logarithm",
-      "Count digits per step",
-      "Compare radii"
+      "Tomar um logaritmo na base dez",
+      "Contar dígitos por passo",
+      "Comparar os raios"
     ]
   },
   {
-    "label": "Acceleration",
-    "section": "Acceleration",
+    "label": "Aceleração",
+    "section": "Aceleração",
     "subgoals": [
-      "Use earlier iterates",
-      "Contrast with Krylov",
-      "Keep the spectrum fixed"
+      "Usar iteradas anteriores",
+      "Contrastar com Krylov",
+      "Manter o espectro fixo"
     ]
   }
 ]

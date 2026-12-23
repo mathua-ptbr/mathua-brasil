@@ -1,29 +1,29 @@
 [
   {
-    "label": "From a symmetric matrix to a quadratic form",
-    "section": "From a symmetric matrix to a quadratic form",
+    "label": "De uma matriz simétrica para uma forma quadrática",
+    "section": "De uma matriz simétrica para uma forma quadrática",
     "subgoals": [
-      "Build x^T A x",
-      "Drop the skew part",
-      "Read the eigenvalues in an orthonormal basis"
+      "Construir x^T A x",
+      "Descartar a parte antissimétrica",
+      "Ler os autovalores em uma base ortonormal"
     ]
   },
   {
-    "label": "Worked: classifying 2x2 forms",
-    "section": "Worked: classifying 2x2 forms",
+    "label": "Resolvido: classificando formas 2x2",
+    "section": "Resolvido: classificando formas 2x2",
     "subgoals": [
-      "Classify x^2 + y^2 as positive definite",
-      "Classify x^2 - y^2 as indefinite",
-      "Read eigenvalues 3 and 1"
+      "Classificar x^2 + y^2 como positiva definida",
+      "Classificar x^2 - y^2 como indefinida",
+      "Ler os autovalores 3 e 1"
     ]
   },
   {
-    "label": "Sylvester's criterion",
-    "section": "Sylvester's criterion",
+    "label": "Critério de Sylvester",
+    "section": "Critério de Sylvester",
     "subgoals": [
-      "Check the leading entry is positive",
-      "Check ac - b^2 is positive",
-      "Reject a positive determinant with a negative leading entry"
+      "Verificar que a entrada principal é positiva",
+      "Verificar que ac - b^2 é positivo",
+      "Rejeitar um determinante positivo com entrada principal negativa"
     ]
   }
 ]

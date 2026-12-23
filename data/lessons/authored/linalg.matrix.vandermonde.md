@@ -1,19 +1,19 @@
-# Vandermonde matrices
+# Matrizes de Vandermonde
 
-A Vandermonde matrix has powers of distinct nodes in each row. Its determinant is the product of all pairwise differences.
+Uma matriz de Vandermonde tem potências de nós distintos em cada linha. Seu determinante é o produto de todas as diferenças dois a dois.
 
-## Determinant
+## Determinante
 
-For nodes x, y and z, the Vandermonde determinant is (y minus x)(z minus x)(z minus y). The order of the factors follows the row order. A repeated node makes one factor zero and the determinant zero.
+Para os nós x, y e z, o determinante de Vandermonde é (y menos x)(z menos x)(z menos y). A ordem dos fatores segue a ordem das linhas. Um nó repetido faz um fator ser zero e o determinante ser zero.
 
-## Entries
+## Entradas
 
-Row i contains the powers of the i-th node from 0 to n minus 1. The (2,3) entry is the square of the second node. The first column is always all ones.
+A linha i contém as potências do i-ésimo nó de 0 até n menos 1. A entrada (2,3) é o quadrado do segundo nó. A primeira coluna é sempre toda de uns.
 
-## Rank
+## Posto
 
-Distinct nodes give a nonzero determinant, so the square Vandermonde matrix has full rank. Repeated nodes reduce the rank. The matrix is the coefficient matrix for polynomial interpolation.
+Nós distintos dão um determinante não nulo, então a matriz de Vandermonde quadrada tem posto completo. Nós repetidos reduzem o posto. A matriz é a matriz de coeficientes para a interpolação polinomial.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

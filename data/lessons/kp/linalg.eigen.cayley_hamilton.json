@@ -1,29 +1,29 @@
 [
   {
-    "label": "Every matrix satisfies its characteristic polynomial",
-    "section": "Every matrix satisfies its characteristic polynomial",
+    "label": "Toda matriz satisfaz seu polinômio característico",
+    "section": "Toda matriz satisfaz seu polinômio característico",
     "subgoals": [
-      "Write det(A - lambda I)",
-      "Replace lambda by A",
-      "Multiply the constant term by I"
+      "Escrever det(A - lambda I)",
+      "Substituir lambda por A",
+      "Multiplicar o termo constante por I"
     ]
   },
   {
-    "label": "Worked: a 2x2 example",
-    "section": "Worked: a 2x2 example",
+    "label": "Resolvido: um exemplo 2x2",
+    "section": "Resolvido: um exemplo 2x2",
     "subgoals": [
-      "Compute lambda^2 - 4 lambda + 3",
-      "Form A^2 - 4A + 3I",
-      "Check the sum is zero"
+      "Calcular lambda^2 - 4 lambda + 3",
+      "Formar A^2 - 4A + 3I",
+      "Verificar que a soma é zero"
     ]
   },
   {
-    "label": "Powers and the minimal polynomial",
-    "section": "Powers and the minimal polynomial",
+    "label": "Potências e o polinômio minimal",
+    "section": "Potências e o polinômio minimal",
     "subgoals": [
-      "Reduce A^2 to 4A - 3I",
-      "Express higher powers in I and A",
-      "Divide the characteristic polynomial by the minimal one"
+      "Reduzir A^2 a 4A - 3I",
+      "Expressar potências maiores em I e A",
+      "Dividir o polinômio característico pelo minimal"
     ]
   }
 ]

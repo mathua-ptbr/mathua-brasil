@@ -1,21 +1,21 @@
-# Growth factors
+# Fatores de crescimento
 
-The growth factor of Gaussian elimination is the largest multiplier ratio produced during the factorisation. It controls the size of the backward error.
+O fator de crescimento da eliminação de Gauss é a maior razão entre multiplicadores produzida durante a fatoração. Ele controla o tamanho do erro reverso.
 
-## Definition
+## Definição
 
-At each elimination step compare the largest entry of the remaining submatrix with the largest entry of the original matrix. The maximum ratio is the growth factor.
+Em cada etapa da eliminação, compare a maior entrada da submatriz restante com a maior entrada da matriz original. A razão máxima é o fator de crescimento.
 
-## Bound
+## Limite
 
-Without pivoting the growth factor can be as large as two to the n minus one. Partial pivoting keeps multipliers bounded but does not bound growth in theory.
+Sem pivoteamento, o fator de crescimento pode chegar a dois elevado a n menos um. O pivoteamento parcial mantém os multiplicadores limitados, mas não limita o crescimento em teoria.
 
-## Practice
+## Prática
 
-Large growth is rare for random matrices but can be constructed. The bound is worst case, not a typical estimate.
+Um crescimento grande é raro para matrizes aleatórias, mas pode ser construído. O limite é o pior caso, não uma estimativa típica.
 
-To check your understanding, track the submatrix maximum, raise two to n minus one and sample random matrices.
+Para verificar sua compreensão, acompanhe o máximo da submatriz, calcule dois elevado a n menos um e amostre matrizes aleatórias.
 
-Growth measures how much elimination amplifies the entries, and pivoting is the usual control.
+O crescimento mede o quanto a eliminação amplifica as entradas, e o pivoteamento é o controle usual.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

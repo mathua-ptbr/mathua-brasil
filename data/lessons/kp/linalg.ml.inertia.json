@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inertia",
-    "section": "Inertia",
+    "label": "Inércia",
+    "section": "Inércia",
     "subgoals": [
-      "Count positive squares",
-      "Count negative squares",
-      "State invariance"
+      "Contar quadrados positivos",
+      "Contar quadrados negativos",
+      "Enunciar a invariância"
     ]
   },
   {
-    "label": "Signature",
-    "section": "Signature",
+    "label": "Assinatura",
+    "section": "Assinatura",
     "subgoals": [
-      "Subtract the counts",
-      "Recover inertia from rank",
-      "Read the sign"
+      "Subtrair as contagens",
+      "Recuperar a inércia a partir do posto",
+      "Ler o sinal"
     ]
   },
   {
-    "label": "Definiteness",
-    "section": "Definiteness",
+    "label": "Definição de sinal",
+    "section": "Definitude",
     "subgoals": [
-      "Test positive definiteness",
-      "Recognise indefiniteness",
-      "Count zero directions"
+      "Testar a definição positiva",
+      "Reconhecer a indefinição",
+      "Contar direções nulas"
     ]
   }
 ]

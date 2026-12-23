@@ -1,29 +1,29 @@
 [
   {
-    "label": "Projecting a vector",
-    "section": "Projecting a vector",
+    "label": "Projetando um vetor",
+    "section": "Projetando um vetor",
     "subgoals": [
-      "Describe the split",
-      "Recognise the projection as a multiple",
-      "Name the orthogonal part"
+      "Descrever a decomposição",
+      "Reconhecer a projeção como um múltiplo",
+      "Nomear a parte ortogonal"
     ]
   },
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Write the coefficient",
-      "Explain the denominator",
-      "Work with a non-unit direction"
+      "Escrever o coeficiente",
+      "Explicar o denominador",
+      "Trabalhar com uma direção não unitária"
     ]
   },
   {
-    "label": "What the coefficient means",
-    "section": "What the coefficient means",
+    "label": "O que o coeficiente significa",
+    "section": "O que o coeficiente significa",
     "subgoals": [
-      "Read it as a length in units of the direction",
-      "Distinguish it from the length",
-      "Choose a unit direction"
+      "Lê-lo como um comprimento em unidades da direção",
+      "Distingui-lo do comprimento",
+      "Escolher uma direção unitária"
     ]
   }
 ]

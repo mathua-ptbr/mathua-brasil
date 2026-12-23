@@ -1,29 +1,29 @@
 [
   {
-    "label": "One set, two operations, eight rules",
-    "section": "One set, two operations, eight rules",
+    "label": "Um conjunto, duas operações, oito regras",
+    "section": "Um conjunto, duas operações, oito regras",
     "subgoals": [
-      "Check closure under addition",
-      "Check closure under scalar multiplication",
-      "Verify the zero and inverse axioms"
+      "Verificar o fechamento em relação à adição",
+      "Verificar o fechamento em relação à multiplicação por escalar",
+      "Verificar os axiomas do elemento neutro e do inverso"
     ]
   },
   {
-    "label": "Worked: checking a candidate space",
-    "section": "Worked: checking a candidate space",
+    "label": "Resolvido: verificando um espaço candidato",
+    "section": "Resolvido: verificando um espaço candidato",
     "subgoals": [
-      "Test polynomials of degree at most 2",
-      "Confirm closure and negatives",
-      "Refute the nonnegative quadrant by scaling"
+      "Testar polinômios de grau no máximo 2",
+      "Confirmar o fechamento e os opostos",
+      "Refutar o quadrante não negativo por meio da multiplicação por escalar"
     ]
   },
   {
-    "label": "Why the axioms matter",
-    "section": "Why the axioms matter",
+    "label": "Por que os axiomas importam",
+    "section": "Por que os axiomas importam",
     "subgoals": [
-      "Prove from the axioms alone",
-      "Transfer results to function spaces",
-      "Disqualify a set on one failed axiom"
+      "Demonstrar apenas a partir dos axiomas",
+      "Transferir resultados para espaços de funções",
+      "Desqualificar um conjunto por um único axioma que falha"
     ]
   }
 ]

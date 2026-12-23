@@ -1,17 +1,17 @@
-# Cholesky decomposition
+# Decomposição de Cholesky
 
-The Cholesky decomposition writes a positive-definite matrix as L times L transpose, with L lower triangular. It is the matrix square root used in least squares and simulation.
+A decomposição de Cholesky escreve uma matriz positiva definida como L vezes L transposta, com L triangular inferior. É a raiz quadrada matricial usada em mínimos quadrados e simulação.
 
-## The Cholesky factor
+## O fator de Cholesky
 
-For a 2x2 positive-definite matrix, the factor L has the form p, 0, q, r. The (1,1) entry of A is p squared. The (2,1) entry is p times q, and the (2,2) entry is q squared plus r squared.
+Para uma matriz positiva definida 2x2, o fator L tem a forma p, 0, q, r. A entrada (1,1) de A é p ao quadrado. A entrada (2,1) é p vezes q, e a entrada (2,2) é q ao quadrado mais r ao quadrado.
 
-## Reading the factor
+## Lendo o fator
 
-The diagonal entries of L are positive. The first diagonal entry is the square root of the (1,1) entry of A. The lower entry is the (2,1) entry divided by the first diagonal entry.
+As entradas da diagonal de L são positivas. A primeira entrada da diagonal é a raiz quadrada da entrada (1,1) de A. A entrada inferior é a entrada (2,1) dividida pela primeira entrada da diagonal.
 
-## Determinant
+## Determinante
 
-The determinant of A is the square of the determinant of L. For the 2x2 factor this is p squared times r squared. The determinant is positive because A is positive definite.
+O determinante de A é o quadrado do determinante de L. Para o fator 2x2, isso é p ao quadrado vezes r ao quadrado. O determinante é positivo porque A é positiva definida.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

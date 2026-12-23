@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symmetric matrices have real eigenvalues",
-    "section": "Symmetric matrices have real eigenvalues",
+    "label": "Matrizes simétricas têm autovalores reais",
+    "section": "Matrizes simétricas têm autovalores reais",
     "subgoals": [
-      "Compute x^T A x for an eigenvector",
-      "Use symmetry to force a real eigenvalue",
-      "Orthogonalise eigenvectors for distinct eigenvalues"
+      "Calcular x^T A x para um autovetor",
+      "Usar a simetria para forçar um autovalor real",
+      "Ortogonalizar autovetores para autovalores distintos"
     ]
   },
   {
-    "label": "Worked: orthogonally diagonalizing a symmetric matrix",
-    "section": "Worked: orthogonally diagonalizing a symmetric matrix",
+    "label": "Resolvido: diagonalização ortogonal de uma matriz simétrica",
+    "section": "Resolvido: diagonalização ortogonal de uma matriz simétrica",
     "subgoals": [
-      "Find eigenvalues 3 and 1",
-      "Find eigenvectors (1,1) and (1,-1)",
-      "Normalize into Q"
+      "Encontrar os autovalores 3 e 1",
+      "Encontrar os autovetores (1,1) e (1,-1)",
+      "Normalizar para obter Q"
     ]
   },
   {
-    "label": "Why orthogonality matters",
-    "section": "Why orthogonality matters",
+    "label": "Por que a ortogonalidade importa",
+    "section": "Por que a ortogonalidade importa",
     "subgoals": [
-      "Replace the inverse by the transpose",
-      "Expose a sum of weighted squares",
-      "Reduce powers to Q Lambda^k Q^T"
+      "Substituir a inversa pela transposta",
+      "Expor uma soma de quadrados ponderados",
+      "Reduzir potências a Q Lambda^k Q^T"
     ]
   }
 ]

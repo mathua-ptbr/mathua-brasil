@@ -1,17 +1,17 @@
-# Schur complements
+# Complementos de Schur
 
-A Schur complement eliminates one block of a matrix. For a 2x2 block matrix with a scalar first block, it is d minus c a inverse b.
+O complemento de Schur elimina um bloco de uma matriz. Para uma matriz em blocos 2x2 com o primeiro bloco escalar, ele é d menos c a inverso b.
 
-## The Schur complement
+## O complemento de Schur
 
-Partition a matrix into blocks A, B, C and D. The Schur complement of A is D minus C A inverse B. It is the block analogue of eliminating a variable. When A is the scalar a, the formula reduces to d minus c b over a.
+Particione uma matriz em blocos A, B, C e D. O complemento de Schur de A é D menos C A inverso B. Ele é o análogo em blocos de eliminar uma variável. Quando A é o escalar a, a fórmula se reduz a d menos c b sobre a.
 
-## Determinant
+## Determinante
 
-The determinant of the full block matrix is the determinant of A times the determinant of its Schur complement. For a 1x1 block this is a times d minus c b over a. The product simplifies to the usual 2x2 determinant.
+O determinante da matriz em blocos completa é o determinante de A vezes o determinante do seu complemento de Schur. Para um bloco 1x1, isso é a vezes d menos c b sobre a. O produto se simplifica para o determinante 2x2 usual.
 
-## Invertibility
+## Invertibilidade
 
-The block matrix is invertible exactly when A is invertible and the Schur complement is nonzero. A zero Schur complement signals a dependency between the blocks. This criterion is the block version of a zero determinant.
+A matriz em blocos é invertível exatamente quando A é invertível e o complemento de Schur é diferente de zero. Um complemento de Schur nulo sinaliza uma dependência entre os blocos. Esse critério é a versão em blocos de um determinante nulo.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

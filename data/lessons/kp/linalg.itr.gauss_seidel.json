@@ -1,29 +1,29 @@
 [
   {
-    "label": "Splitting",
-    "section": "Splitting",
+    "label": "Decomposição",
+    "section": "Decomposição",
     "subgoals": [
-      "Take the lower triangle",
-      "Solve forward",
-      "Form the iteration matrix"
+      "Tomar o triângulo inferior",
+      "Resolver para frente",
+      "Formar a matriz de iteração"
     ]
   },
   {
-    "label": "Ordering",
-    "section": "Ordering",
+    "label": "Ordenação",
+    "section": "Ordenação",
     "subgoals": [
-      "Choose a sweep direction",
-      "Use updated values",
-      "Compare with Jacobi"
+      "Escolher uma direção de varredura",
+      "Usar valores atualizados",
+      "Comparar com Jacobi"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Use positive definiteness",
-      "Compare rates",
-      "Check the spectral radius"
+      "Usar a definição positiva",
+      "Comparar as taxas",
+      "Verificar o raio espectral"
     ]
   }
 ]

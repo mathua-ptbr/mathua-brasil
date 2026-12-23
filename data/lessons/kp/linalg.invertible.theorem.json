@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equivalent conditions",
-    "section": "Equivalent conditions",
+    "label": "Condições equivalentes",
+    "section": "Condições equivalentes",
     "subgoals": [
-      "List conditions equivalent to invertibility",
-      "Translate between rank and nullity statements",
-      "Recognise the unique-solution condition"
+      "Listar condições equivalentes à invertibilidade",
+      "Traduzir entre afirmações de posto e nulidade",
+      "Reconhecer a condição de solução única"
     ]
   },
   {
-    "label": "Rank and pivots",
-    "section": "Rank and pivots",
+    "label": "Posto e pivôs",
+    "section": "Posto e pivôs",
     "subgoals": [
-      "Count pivots for an invertible matrix",
-      "Relate free variables to failure of invertibility",
-      "Use row reduction to decide invertibility"
+      "Contar pivôs de uma matriz invertível",
+      "Relacionar variáveis livres à falha de invertibilidade",
+      "Usar escalonamento para decidir a invertibilidade"
     ]
   },
   {
-    "label": "Determinants and invertibility",
-    "section": "Determinants and invertibility",
+    "label": "Determinantes e invertibilidade",
+    "section": "Determinantes e invertibilidade",
     "subgoals": [
-      "Connect a nonzero determinant to invertibility",
-      "Read the determinant of a singular matrix",
-      "Choose the fastest test for a small matrix"
+      "Conectar determinante não nulo à invertibilidade",
+      "Ler o determinante de uma matriz singular",
+      "Escolher o teste mais rápido para uma matriz pequena"
     ]
   }
 ]

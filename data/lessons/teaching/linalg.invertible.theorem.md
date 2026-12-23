@@ -1,31 +1,31 @@
-# The Invertible Matrix Theorem
+# O Teorema da Matriz Invertível
 
-## Equivalent conditions
+## Condições equivalentes
 
-The invertible matrix theorem collects many statements that are all true together for a square matrix. Invertibility, a nonzero determinant, full rank, a pivot in every row, and a trivial null space are different ways to describe the same property.
+O teorema da matriz invertível reúne muitas afirmações que são todas verdadeiras ao mesmo tempo para uma matriz quadrada. A invertibilidade, um determinante não nulo, posto completo, um pivô em cada linha e um espaço nulo trivial são maneiras diferentes de descrever a mesma propriedade.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta com a álgebra linear ao redor.
 
-- List conditions equivalent to invertibility
-- Translate between rank and nullity statements
-- Recognise the unique-solution condition
+- Listar condições equivalentes à invertibilidade
+- Traduzir entre afirmações de posto e de nulidade
+- Reconhecer a condição de solução única
 
-## Rank and pivots
+## Posto e pivôs
 
-Row reduction reveals whether a square matrix is invertible. An n by n matrix needs n pivots, one in every row and column. A missing pivot leaves a free variable, so the homogeneous system has a nontrivial solution and the matrix cannot be inverted.
+O escalonamento revela se uma matriz quadrada é invertível. Uma matriz n por n precisa de n pivôs, um em cada linha e coluna. Um pivô ausente deixa uma variável livre, então o sistema homogêneo tem solução não trivial e a matriz não pode ser invertida.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta com a álgebra linear ao redor.
 
-- Count pivots for an invertible matrix
-- Relate free variables to failure of invertibility
-- Use row reduction to decide invertibility
+- Contar pivôs para uma matriz invertível
+- Relacionar variáveis livres à falha da invertibilidade
+- Usar o escalonamento para decidir a invertibilidade
 
-## Determinants and invertibility
+## Determinantes e invertibilidade
 
-The determinant gives a quick test for small matrices. A nonzero determinant means the matrix is invertible, while a zero determinant means it is singular. The test agrees with the pivot count and with the rank condition, which is the point of the theorem.
+O determinante fornece um teste rápido para matrizes pequenas. Um determinante não nulo significa que a matriz é invertível, enquanto um determinante nulo significa que ela é singular. O teste concorda com a contagem de pivôs e com a condição de posto, que é o ponto do teorema.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta com a álgebra linear ao redor.
 
-- Connect a nonzero determinant to invertibility
-- Read the determinant of a singular matrix
-- Choose the fastest test for a small matrix
+- Conectar um determinante não nulo à invertibilidade
+- Ler o determinante de uma matriz singular
+- Escolher o teste mais rápido para uma matriz pequena

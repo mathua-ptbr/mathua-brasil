@@ -1,29 +1,29 @@
 [
   {
-    "label": "The 1-norm",
-    "section": "The 1-norm",
+    "label": "A norma 1",
+    "section": "A norma 1",
     "subgoals": [
-      "State the governing relation for matrix norms",
-      "Identify the quantities in the the 1-norm step",
-      "Carry out the the 1-norm computation"
+      "Enunciar a relação que rege as normas de matrizes",
+      "Identificar as grandezas na etapa da norma 1",
+      "Realizar o cálculo da norma 1"
     ]
   },
   {
-    "label": "The infinity norm",
-    "section": "The infinity norm",
+    "label": "A norma infinito",
+    "section": "A norma infinito",
     "subgoals": [
-      "State the governing relation for matrix norms",
-      "Identify the quantities in the the infinity norm step",
-      "Carry out the the infinity norm computation"
+      "Enunciar a relação que rege as normas de matrizes",
+      "Identificar as grandezas na etapa da norma infinito",
+      "Realizar o cálculo da norma infinito"
     ]
   },
   {
-    "label": "The Frobenius norm",
-    "section": "The Frobenius norm",
+    "label": "A norma de Frobenius",
+    "section": "A norma de Frobenius",
     "subgoals": [
-      "State the governing relation for matrix norms",
-      "Identify the quantities in the the frobenius norm step",
-      "Carry out the the frobenius norm computation"
+      "Enunciar a relação que rege as normas de matrizes",
+      "Identificar as grandezas na etapa da norma de Frobenius",
+      "Realizar o cálculo da norma de Frobenius"
     ]
   }
 ]

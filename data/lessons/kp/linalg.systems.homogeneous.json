@@ -1,29 +1,29 @@
 [
   {
-    "label": "Trivial and Nontrivial Solutions",
-    "section": "Trivial and Nontrivial Solutions",
+    "label": "Soluções trivial e não trivial",
+    "section": "Soluções Trivial e Não Trivial",
     "subgoals": [
-      "Identify the trivial solution of a homogeneous system",
-      "Use the determinant to test for nontrivial solutions",
-      "Relate linear dependence to nonzero solutions"
+      "Identificar a solução trivial de um sistema homogêneo",
+      "Usar o determinante para testar a existência de soluções não triviais",
+      "Relacionar dependência linear a soluções não nulas"
     ]
   },
   {
-    "label": "Free Variables and the Null Space",
-    "section": "Free Variables and the Null Space",
+    "label": "Variáveis livres e o espaço nulo",
+    "section": "Variáveis Livres e o Núcleo",
     "subgoals": [
-      "Define the null space of a matrix",
-      "Compute nullity as the number of columns minus rank",
-      "Describe a solution set using parameters"
+      "Definir o espaço nulo de uma matriz",
+      "Calcular a nulidade como o número de colunas menos o posto",
+      "Descrever o conjunto solução usando parâmetros"
     ]
   },
   {
-    "label": "Solving with Row Reduction",
-    "section": "Solving with Row Reduction",
+    "label": "Resolução por escalonamento",
+    "section": "Resolvendo com Escalonamento",
     "subgoals": [
-      "Reduce a coefficient matrix to echelon form",
-      "Identify pivot and nonpivot columns",
-      "Write the general solution as a linear combination"
+      "Reduzir uma matriz de coeficientes à forma escalonada",
+      "Identificar colunas pivô e colunas não pivô",
+      "Escrever a solução geral como uma combinação linear"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Rank of a quadratic form
+# Posto de uma forma quadrática
 
-A quadratic form is a homogeneous polynomial of degree two. Over fields away from characteristic two, its rank equals the rank of the associated symmetric bilinear form.
+Uma forma quadrática é um polinômio homogêneo de grau dois. Sobre corpos de característica diferente de dois, seu posto é igual ao posto da forma bilinear simétrica associada.
 
-## Polar form
+## Forma polar
 
-The polar form recovers a symmetric bilinear form from a quadratic form. The factor of one half appears, so characteristic two needs separate treatment.
+A forma polar recupera uma forma bilinear simétrica a partir de uma forma quadrática. O fator um meio aparece, então a característica dois exige tratamento separado.
 
-## Diagonalisation
+## Diagonalização
 
-A quadratic form can be diagonalised by completing squares. The number of nonzero diagonal entries is its rank.
+Uma forma quadrática pode ser diagonalizada completando quadrados. O número de entradas diagonais não nulas é o seu posto.
 
-## Zero set
+## Conjunto de zeros
 
-The rank controls the size of the zero set. A form of full rank has a nondegenerate quadric, while a low-rank form has a cone of zeros.
+O posto controla o tamanho do conjunto de zeros. Uma forma de posto completo tem uma quádrica não degenerada, enquanto uma forma de posto baixo tem um cone de zeros.
 
-To check your understanding, recover the bilinear form, complete squares and relate rank to the quadric.
+Para verificar sua compreensão, recupere a forma bilinear, complete quadrados e relacione o posto com a quádrica.
 
-Completing squares is the coordinate proof that every quadratic form has a diagonal normal form.
+Completar quadrados é a prova em coordenadas de que toda forma quadrática tem uma forma normal diagonal.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

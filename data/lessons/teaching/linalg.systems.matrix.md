@@ -1,112 +1,112 @@
-> Content sourced from [Linear Algebra](https://hefferon.net/linearalgebra/) by Jim Hefferon, CC BY-SA 2.5
+> Conteúdo obtido de [Linear Algebra](https://hefferon.net/linearalgebra/) de Jim Hefferon, CC BY-SA 2.5
 
-# Solving Linear Systems
+# Resolvendo Sistemas Lineares
 
 
-Chapter One. Linear Systems
-must equal the number present afterward. Applying that in turn to the elements
-C, H, N, and O gives this system.
+Capítulo Um. Sistemas Lineares
+deve ser igual ao número presente depois. Aplicando isso, por sua vez, aos elementos
+C, H, N e O, obtemos este sistema.
 7x = 7z
 8x + 1y = 5z + 2w
 1y = 3z
 3y = 6z + 1w
-Both examples come down to solving a system of equations. In each system,
-the equations involve only the ﬁrst power of each variable. This chapter shows
-how to solve any such system of equations.
+Ambos os exemplos se resumem a resolver um sistema de equações. Em cada sistema,
+as equações envolvem apenas a primeira potência de cada variável. Este capítulo mostra
+como resolver qualquer sistema de equações desse tipo.
 I.1
-Gauss’s Method
+Método de Gauss
 
-## 1.1 Deﬁnition A linear combination of x1, . . . , xn has the form
+## 1.1 Definição Uma combinação linear de x1, . . . , xn tem a forma
 a1x1 + a2x2 + a3x3 + · · · + anxn
-where the numbers a1, . . . , an ∈R are the combination’s coeﬃcients. A linear
-equation in the variables x1, . . . , xn has the form a1x1 + a2x2 + a3x3 + · · · +
-anxn = d where d ∈R is the constant.
-An n-tuple (s1, s2, . . . , sn) ∈Rn is a solution of, or satisﬁes, that equation
-if substituting the numbers s1, . . . , sn for the variables gives a true statement:
-a1s1 + a2s2 + · · · + ansn = d. A system of linear equations
+onde os números a1, . . . , an ∈R são os coeficientes da combinação. Uma equação
+linear nas variáveis x1, . . . , xn tem a forma a1x1 + a2x2 + a3x3 + · · · +
+anxn = d onde d ∈R é a constante.
+Uma n-upla (s1, s2, . . . , sn) ∈Rn é uma solução de, ou satisfaz, essa equação
+se substituir os números s1, . . . , sn pelas variáveis produz uma afirmação verdadeira:
+a1s1 + a2s2 + · · · + ansn = d. Um sistema de equações lineares
 a1,1x1 + a1,2x2 + · · · + a1,nxn =
 d1
 a2,1x1 + a2,2x2 + · · · + a2,nxn =
 d2
 ...
 am,1x1 + am,2x2 + · · · + am,nxn = dm
-has the solution (s1, s2, . . . , sn) if that n-tuple is a solution of all of the equations.
+tem a solução (s1, s2, . . . , sn) se essa n-upla for solução de todas as equações.
 
-## 1.2 Example The combination 3x1 + 2x2 of x1 and x2 is linear. The combination
+## 1.2 Exemplo A combinação 3x1 + 2x2 de x1 e x2 é linear. A combinação
 3x2
-1 + 2x2 is not a linear function of x1 and x2, nor is 3x1 + 2 sin(x2).
-We usually take x1, . . . , xn to be unequal to each other because in a
-sum with repeats we can rearrange to make the elements unique, as with
-2x + 3y + 4x = 6x + 3y. We sometimes include terms with a zero coeﬃcient, as
-in x −2y + 0z, and at other times omit them, depending on what is convenient.
+1 + 2x2 não é uma função linear de x1 e x2, nem 3x1 + 2 sin(x2).
+Normalmente tomamos x1, . . . , xn como diferentes entre si porque em uma
+soma com repetições podemos reorganizar para tornar os elementos únicos, como em
+2x + 3y + 4x = 6x + 3y. Às vezes incluímos termos com coeficiente zero, como
+em x −2y + 0z, e outras vezes os omitimos, dependendo do que for conveniente.
 
-Section I. Solving Linear Systems
+Seção I. Resolvendo Sistemas Lineares
 
-## 1.3 Example The ordered pair (−1, 5) is a solution of this system.
+## 1.3 Exemplo O par ordenado (−1, 5) é uma solução deste sistema.
 3x1 + 2x2 = 7
 −x1 + x2 = 6
-In contrast, (5, −1) is not a solution.
-Finding the set of all solutions is solving the system. We don’t need guesswork
-or good luck; there is an algorithm that always works. This algorithm is Gauss’s
-Method (or Gaussian elimination or linear elimination).
+Em contraste, (5, −1) não é uma solução.
+Encontrar o conjunto de todas as soluções é resolver o sistema. Não precisamos de adivinhação
+nem de sorte; existe um algoritmo que sempre funciona. Esse algoritmo é o Método de
+Gauss (ou eliminação gaussiana ou eliminação linear).
 
-## 1.4 Example To solve this system
+## 1.4 Exemplo Para resolver este sistema
 3x3 = 9
 x1 + 5x2 −2x3 = 2
 3x1 + 2x2
 = 3
-we transform it, step by step, until it is in a form that we can easily solve.
-The ﬁrst transformation rewrites the system by interchanging the ﬁrst and
-third row.
-swap row 1 with row 3
+transformamo-lo, passo a passo, até que esteja em uma forma que possamos resolver facilmente.
+A primeira transformação reescreve o sistema trocando a primeira e a
+terceira linha.
+trocar a linha 1 com a linha 3
 −→
 3x1 + 2x2
 = 3
 x1 + 5x2 −2x3 = 2
 3x3 = 9
-The second transformation rescales the ﬁrst row by a factor of 3.
-multiply row 1 by 3
+A segunda transformação reescala a primeira linha por um fator de 3.
+multiplicar a linha 1 por 3
 −→
 x1 + 6x2
 = 9
 x1 + 5x2 −2x3 = 2
 3x3 = 9
-The third transformation is the only nontrivial one in this example. We mentally
-multiply both sides of the ﬁrst row by −1, mentally add that to the second row,
-and write the result in as the new second row.
-add −1 times row 1 to row 2
+A terceira transformação é a única não trivial neste exemplo. Multiplicamos mentalmente
+ambos os lados da primeira linha por −1, somamos mentalmente isso à segunda linha
+e escrevemos o resultado como a nova segunda linha.
+somar −1 vez a linha 1 à linha 2
 −→
 x1 + 6x2
 =
 −x2 −2x3 = −7
 3x3 =
-These steps have brought the system to a form where we can easily ﬁnd the
-value of each variable. The bottom equation shows that x3 = 3. Substituting 3
-for x3 in the middle equation shows that x2 = 1. Substituting those two into
-the top equation gives that x1 = 3. Thus the system has a unique solution; the
-solution set is {(3, 1, 3)}.
-We will use Gauss’s Method throughout the book. It is fast and easy. We
-will now show that it is also safe: Gauss’s Method never loses solutions nor does
-it ever pick up extraneous solutions, so that a tuple is a solution to the system
-before we apply the method if and only if it is a solution after.
+Esses passos levaram o sistema a uma forma em que podemos facilmente encontrar o
+valor de cada variável. A equação de baixo mostra que x3 = 3. Substituindo 3
+por x3 na equação do meio, obtemos x2 = 1. Substituindo esses dois na
+equação de cima, obtemos x1 = 3. Assim, o sistema tem uma solução única; o
+conjunto solução é {(3, 1, 3)}.
+Usaremos o Método de Gauss ao longo de todo o livro. Ele é rápido e fácil. Vamos
+agora mostrar que ele também é seguro: o Método de Gauss nunca perde soluções nem
+introduz soluções estranhas, de modo que uma tupla é solução do sistema
+antes de aplicarmos o método se e somente se for solução depois.
 
-Chapter One. Linear Systems
+Capítulo Um. Sistemas Lineares
 
-## 1.5 Theorem (Gauss’s Method) If a linear system is changed to another by one of
-these operations
-(1) an equation is swapped with another
-(2) an equation has both sides multiplied by a nonzero constant
-(3) an equation is replaced by the sum of itself and a multiple of another
-then the two systems have the same set of solutions.
-Each of the three operations has a restriction. Multiplying a row by 0 is not
-allowed because obviously that can change the solution set. Similarly, adding a
-multiple of a row to itself is not allowed because adding −1 times the row to
-itself has the eﬀect of multiplying the row by 0. And we disallow swapping a
-row with itself, to make some results in the fourth chapter easier. Besides, it’s
-pointless.
-Proof We will cover the equation swap operation here. The other two cases
-are similar and are Exercise 33.
-Consider a linear system.
+## 1.5 Teorema (Método de Gauss) Se um sistema linear é transformado em outro por uma destas
+operações
+(1) uma equação é trocada com outra
+(2) ambos os lados de uma equação são multiplicados por uma constante não nula
+(3) uma equação é substituída pela soma dela mesma com um múltiplo de outra
+então os dois sistemas têm o mesmo conjunto de soluções.
+Cada uma das três operações tem uma restrição. Multiplicar uma linha por 0 não é
+permitido porque, obviamente, isso pode mudar o conjunto solução. Da mesma forma, somar
+um múltiplo de uma linha a ela mesma não é permitido porque somar −1 vez a linha a
+ela mesma tem o efeito de multiplicar a linha por 0. E não permitimos trocar uma
+linha com ela mesma, para facilitar alguns resultados no quarto capítulo. Além disso, é
+inútil.
+Prova Abordaremos aqui a operação de troca de equações. Os outros dois casos
+são semelhantes e constituem o Exercício 33.
+Considere um sistema linear.
 a1,1x1 + a1,2x2 + · · · + a1,nxn = d1
 ...
 ai,1x1 + ai,2x2 + · · · + ai,nxn = di
@@ -114,40 +114,39 @@ ai,1x1 + ai,2x2 + · · · + ai,nxn = di
 aj,1x1 + aj,2x2 + · · · + aj,nxn = dj
 ...
 am,1x1 + am,2x2 + · · · + am,nxn = dm
-The tuple (s1, . . . , sn) satisﬁes this system if and only if substituting the values
-for the variables, the s’s for the x’s, gives a conjunction of true statements:
-a1,1s1+a1,2s2+· · ·+a1,nsn = d1 and . . . ai,1s1+ai,2s2+· · ·+ai,nsn = di and
-. . . aj,1s1 +aj,2s2 +· · ·+aj,nsn = dj and . . . am,1s1 +am,2s2 +· · ·+am,nsn =
+A tupla (s1, . . . , sn) satisfaz este sistema se e somente se, substituindo os valores
+das variáveis, os s pelos x, obtemos uma conjunção de afirmações verdadeiras:
+a1,1s1+a1,2s2+· · ·+a1,nsn = d1 e . . . ai,1s1+ai,2s2+· · ·+ai,nsn = di e
+. . . aj,1s1 +aj,2s2 +· · ·+aj,nsn = dj e . . . am,1s1 +am,2s2 +· · ·+am,nsn =
 dm.
-In a list of statements joined with ‘and’ we can rearrange the order of the
-statements. Thus this requirement is met if and only if a1,1s1 + a1,2s2 + · · · +
-a1,nsn = d1 and . . . aj,1s1 +aj,2s2 +· · ·+aj,nsn = dj and . . . ai,1s1 +ai,2s2 +
-· · ·+ai,nsn = di and . . . am,1s1 +am,2s2 +· · ·+am,nsn = dm. This is exactly
-the requirement that (s1, . . . , sn) solves the system after the row swap.
-QED
+Em uma lista de afirmações unidas por ‘e’, podemos reorganizar a ordem das
+afirmações. Assim, esse requisito é satisfeito se e somente se a1,1s1 + a1,2s2 + · · · +
+a1,nsn = d1 e . . . aj,1s1 +aj,2s2 +· · ·+aj,nsn = dj e . . . ai,1s1 +ai,2s2 +
+· · ·+ai,nsn = di e . . . am,1s1 +am,2s2 +· · ·+am,nsn = dm. Isso é exatamente
+o requisito de que (s1, . . . , sn) resolva o sistema após a troca de linhas.
+CQD
 
-Section I. Solving Linear Systems
+Seção I. Resolvendo Sistemas Lineares
 
-## 1.6 Deﬁnition The three operations from Theorem 1.5 are the elementary re-
-duction operations, or row operations, or Gaussian operations. They are
-swapping, multiplying by a scalar (or rescaling), and row combination.
-When writing out the calculations, we will abbreviate ‘row i’ by ‘ρi’ (this is
-the Greek letter rho, pronounced aloud as “row”). For instance, we will denote
-a row combination operation by kρi + ρj, with the row that changes written
-second. To save writing we will often combine addition steps when they use the
-same ρi, as in the next example.
+## 1.6 Definição As três operações do Teorema 1.5 são as operações elementares de
+redução, ou operações sobre linhas, ou operações gaussianas. Elas são
+troca, multiplicação por um escalar (ou reescalonamento) e combinação de linhas.
+Ao escrever os cálculos, abreviaremos ‘linha i’ por ‘ρi’ (esta é a letra grega
+rô, pronunciada em voz alta como “linha”). Por exemplo, denotaremos
+uma operação de combinação de linhas por kρi + ρj, com a linha que muda escrita
+em segundo lugar. Para economizar escrita, muitas vezes combinaremos passos de adição quando eles usam o mesmo ρi, como no próximo exemplo.
 
-## 1.7 Example Gauss’s Method systematically applies the row operations to solve
-a system. Here is a typical case.
+## 1.7 Exemplo O Método de Gauss aplica sistematicamente as operações sobre linhas para resolver
+um sistema. Aqui está um caso típico.
 x + y
 = 0
 2x −y + 3z = 3
 x −2y −z = 3
-We begin by using the ﬁrst row to eliminate the 2x in the second row and the x
-in the third. To get rid of the 2x we mentally multiply the entire ﬁrst row by
-−2, add that to the second row, and write the result in as the new second row.
-To eliminate the x in the third row we multiply the ﬁrst row by −1, add that to
-the third row, and write the result in as the new third row.
+Começamos usando a primeira linha para eliminar o 2x na segunda linha e o x
+na terceira. Para nos livrarmos do 2x, multiplicamos mentalmente toda a primeira linha por
+−2, somamos isso à segunda linha e escrevemos o resultado como a nova segunda linha.
+Para eliminar o x na terceira linha, multiplicamos a primeira linha por −1, somamos isso à
+terceira linha e escrevemos o resultado como a nova terceira linha.
 −2ρ1+ρ2
 −→
 −ρ1+ρ3
@@ -156,9 +155,9 @@ y
 = 0
 −3y + 3z = 3
 −3y −z = 3
-We ﬁnish by transforming the second system into a third, where the bottom
-equation involves only one unknown. We do that by using the second row to
-eliminate the y term from the third row.
+Terminamos transformando o segundo sistema em um terceiro, onde a equação de baixo
+envolve apenas uma incógnita. Fazemos isso usando a segunda linha para
+eliminar o termo y da terceira linha.
 −ρ2+ρ3
 −→
 x +
@@ -167,12 +166,12 @@ y
 −3y +
 3z = 3
 −4z = 0
-Now ﬁnding the system’s solution is easy. The third row gives z = 0. Substitute
-that back into the second row to get y = −1. Then substitute back into the ﬁrst
-row to get x = 1.
+Agora encontrar a solução do sistema é fácil. A terceira linha dá z = 0. Substitua
+isso de volta na segunda linha para obter y = −1. Em seguida, substitua de volta na primeira
+linha para obter x = 1.
 
-## 1.8 Example For the Physics problem from the start of this chapter, Gauss’s
-Method gives this.
+## 1.8 Exemplo Para o problema de Física do início deste capítulo, o Método de
+Gauss dá isto.
 40h + 15c = 100
 −50h + 25c = 50
 5/4ρ1+ρ2
@@ -180,12 +179,12 @@ Method gives this.
 40h +
 15c = 100
 (175/4)c = 175
-So c = 4, and back-substitution gives that h = 1. (We will solve the Chemistry
-problem later.)
+Então c = 4, e a substituição de volta dá h = 1. (Resolveremos o problema de
+Química mais adiante.)
 
-Chapter One. Linear Systems
+Capítulo Um. Sistemas Lineares
 
-## 1.9 Example The reduction
+## 1.9 Exemplo A redução
 x + y + z = 9
 2x + 4y −3z = 1
 3x + 6y −5z = 0
@@ -203,19 +202,19 @@ z =
 5z =
 −17
 −(1/2)z = −(3/2)
-shows that z = 3, y = −1, and x = 7.
-As illustrated above, the point of Gauss’s Method is to use the elementary
-reduction operations to set up back-substitution.
+mostra que z = 3, y = −1 e x = 7.
+Como ilustrado acima, o objetivo do Método de Gauss é usar as operações elementares
+de redução para preparar a substituição de volta.
 
-## 1.10 Deﬁnition In each row of a system, the ﬁrst variable with a nonzero coeﬃcient
-is the row’s leading variable. A system is in echelon form if each leading
-variable is to the right of the leading variable in the row above it, except for the
-leading variable in the ﬁrst row, and any rows with all-zero coeﬃcients are at
-the bottom.
+## 1.10 Definição Em cada linha de um sistema, a primeira variável com coeficiente não nulo
+é a variável líder da linha. Um sistema está na forma escalonada se cada variável líder
+estiver à direita da variável líder na linha acima dela, exceto pela
+variável líder na primeira linha, e quaisquer linhas com todos os coeficientes nulos estiverem
+na parte inferior.
 
-## 1.11 Example The prior three examples only used the operation of row combina-
-tion. This linear system requires the swap operation to get it into echelon form
-because after the ﬁrst combination
+## 1.11 Exemplo Os três exemplos anteriores usaram apenas a operação de combinação
+de linhas. Este sistema linear exige a operação de troca para colocá-lo na forma
+escalonada porque, após a primeira combinação
 x −y
 = 0
 2x −2y + z + 2w = 4
@@ -230,8 +229,8 @@ z + 2w = 4
 y
 + w = 0
 2z + w = 5
-the second equation has no leading y. We exchange it for a lower-down row that
-has a leading y.
+a segunda equação não tem y líder. Trocamo-la por uma linha mais abaixo que
+tem y líder.
 ρ2↔ρ3
 −→
 x −y
@@ -240,8 +239,8 @@ y
 + w = 0
 z + 2w = 4
 2z + w = 5
-(Had there been more than one suitable row below the second then we could
-have used any one.) With that, Gauss’s Method proceeds as before.
+(Se houvesse mais de uma linha adequada abaixo da segunda, poderíamos
+ter usado qualquer uma.) Com isso, o Método de Gauss prossegue como antes.
 −2ρ3+ρ4
 −→
 x −y
@@ -252,22 +251,22 @@ w =
 z +
 2w =
 −3w = −3
-Back-substitution gives w = 1, z = 2 , y = −1, and x = −1.
+A substituição de volta dá w = 1, z = 2 , y = −1 e x = −1.
 
-Section I. Solving Linear Systems
-Strictly speaking, to solve linear systems we don’t need the row rescaling
-operation. We have introduced it here because it is convenient and because we
-will use it later in this chapter as part of a variation of Gauss’s Method, the
-Gauss-Jordan Method.
-All of the systems so far have the same number of equations as unknowns.
-All of them have a solution and for all of them there is only one solution. We
-ﬁnish this subsection by seeing other things that can happen.
+Seção I. Resolvendo Sistemas Lineares
+Estritamente falando, para resolver sistemas lineares não precisamos da operação
+de reescalonamento de linhas. Introduzimo-la aqui porque é conveniente e porque
+a usaremos mais adiante neste capítulo como parte de uma variação do Método de Gauss, o
+Método de Gauss-Jordan.
+Todos os sistemas até agora têm o mesmo número de equações e incógnitas.
+Todos eles têm uma solução e, para todos eles, há apenas uma solução. Terminamos
+esta subseção vendo outras coisas que podem acontecer.
 
-## 1.12 Example This system has more equations than variables.
+## 1.12 Exemplo Este sistema tem mais equações do que variáveis.
 x + 3y =
 2x + y = −3
 2x + 2y = −2
-Gauss’s Method helps us understand this system also, since this
+O Método de Gauss também nos ajuda a entender este sistema, pois isto
 −2ρ1+ρ2
 −→
 −2ρ1+ρ3
@@ -275,21 +274,21 @@ x +
 3y =
 −5y = −5
 −4y = −4
-shows that one of the equations is redundant. Echelon form
+mostra que uma das equações é redundante. A forma escalonada
 −(4/5)ρ2+ρ3
 −→
 x +
 3y =
 −5y = −5
 0 =
-gives that y = 1 and x = −2. The ‘0 = 0’ reﬂects the redundancy.
-Gauss’s Method is also useful on systems with more variables than equations.
-The next subsection has many examples.
-Another way that linear systems can diﬀer from the examples shown above
-is that some linear systems do not have a unique solution. This can happen in
-two ways. The ﬁrst is that a system can fail to have any solution at all.
+dá que y = 1 e x = −2. O ‘0 = 0’ reflete a redundância.
+O Método de Gauss também é útil em sistemas com mais variáveis do que equações.
+A próxima subseção tem muitos exemplos.
+Outra maneira pela qual os sistemas lineares podem diferir dos exemplos mostrados acima
+é que alguns sistemas lineares não têm solução única. Isso pode acontecer de
+duas maneiras. A primeira é que um sistema pode não ter nenhuma solução.
 
-## 1.13 Example Contrast the system in the last example with this one.
+## 1.13 Exemplo Compare o sistema do último exemplo com este.
 x + 3y =
 2x + y = −3
 2x + 2y =
@@ -300,63 +299,63 @@ x +
 3y =
 −5y = −5
 −4y = −2
-Here the system is inconsistent: no pair of numbers (s1, s2) satisﬁes all three
-equations simultaneously. Echelon form makes the inconsistency obvious.
+Aqui o sistema é inconsistente: nenhum par de números (s1, s2) satisfaz todas as três
+equações simultaneamente. A forma escalonada torna a inconsistência óbvia.
 −(4/5)ρ2+ρ3
 −→
 x +
 3y =
 −5y = −5
 0 =
-The solution set is empty.
+O conjunto solução é vazio.
 
-Chapter One. Linear Systems
+Capítulo Um. Sistemas Lineares
 
-## 1.14 Example The prior system has more equations than unknowns but that
-is not what causes the inconsistency, Example 1.12 has more equations than
-unknowns and yet is consistent. Nor is having more equations than unknowns
-necessary for inconsistency, as we see with this inconsistent system that has the
-same number of equations as unknowns.
+## 1.14 Exemplo O sistema anterior tem mais equações do que incógnitas, mas isso
+não é o que causa a inconsistência; o Exemplo 1.12 tem mais equações do que
+incógnitas e ainda assim é consistente. Nem ter mais equações do que incógnitas é
+necessário para a inconsistência, como vemos com este sistema inconsistente que tem o
+mesmo número de equações e incógnitas.
 x + 2y = 8
 2x + 4y = 8
 −2ρ1+ρ2
 −→
 x + 2y =
 0 = −8
-Instead, inconsistency has to do with the interaction of the left and right sides;
-in the ﬁrst system above the left side’s second equation is twice the ﬁrst but the
-right side’s second constant is not twice the ﬁrst. Later we will have more to
-say about dependencies between a system’s parts.
-The other way that a linear system can fail to have a unique solution, besides
-having no solutions, is to have many solutions.
+Em vez disso, a inconsistência tem a ver com a interação dos lados esquerdo e direito;
+no primeiro sistema acima, o lado esquerdo da segunda equação é o dobro do primeiro, mas o
+lado direito, a segunda constante, não é o dobro da primeira. Mais adiante teremos mais a
+dizer sobre dependências entre as partes de um sistema.
+A outra maneira pela qual um sistema linear pode não ter solução única, além
+de não ter soluções, é ter muitas soluções.
 
-## 1.15 Example In this system
+## 1.15 Exemplo Neste sistema
 x + y = 4
 2x + 2y = 8
-any pair of numbers satisfying the ﬁrst equation also satisﬁes the second. The
-solution set {(x, y) | x + y = 4} is inﬁnite; some example member pairs are (0, 4),
-(−1, 5), and (2.5, 1.5).
-The result of applying Gauss’s Method here contrasts with the prior example
-because we do not get a contradictory equation.
+qualquer par de números que satisfaça a primeira equação também satisfaz a segunda. O
+conjunto solução {(x, y) | x + y = 4} é infinito; alguns pares de exemplo são (0, 4),
+(−1, 5) e (2,5, 1,5).
+O resultado de aplicar o Método de Gauss aqui contrasta com o exemplo anterior
+porque não obtemos uma equação contraditória.
 −2ρ1+ρ2
 −→
 x + y = 4
 0 = 0
-Don’t be fooled by that example: a 0 = 0 equation is not the signal that a
-system has many solutions.
+Não se deixe enganar por esse exemplo: uma equação 0 = 0 não é o sinal de que um
+sistema tem muitas soluções.
 
-## 1.16 Example The absence of a 0 = 0 equation does not keep a system from having
-many diﬀerent solutions. This system is in echelon form, has no 0 = 0, but
-has inﬁnitely many solutions, including (0, 1, −1), (0, 1/2, −1/2), (0, 0, 0), and
-(0, −π, π) (any triple whose ﬁrst component is 0 and whose second component
-is the negative of the third is a solution).
+## 1.16 Exemplo A ausência de uma equação 0 = 0 não impede que um sistema tenha
+muitas soluções diferentes. Este sistema está na forma escalonada, não tem 0 = 0, mas
+tem infinitas soluções, incluindo (0, 1, −1), (0, 1/2, −1/2), (0, 0, 0) e
+(0, −π, π) (qualquer terna cuja primeira componente é 0 e cuja segunda componente
+é o negativo da terceira é uma solução).
 x + y + z = 0
 y + z = 0
-Nor does the presence of 0 = 0 mean that the system must have many
-solutions. Example 1.12 shows that. So does this system, which does not have
+Nem a presença de 0 = 0 significa que o sistema deve ter muitas
+soluções. O Exemplo 1.12 mostra isso. Este sistema também mostra, pois não tem
 
-Section I. Solving Linear Systems
-any solutions at all despite that in echelon form it has a 0 = 0 row.
+Seção I. Resolvendo Sistemas Lineares
+nenhuma solução, apesar de que na forma escalonada ele tem uma linha 0 = 0.
 2x
 −2z = 6
 y + z = 1
@@ -377,22 +376,22 @@ y + z = 1
 y + z =
 0 =
 0 = −3
-In summary, Gauss’s Method uses the row operations to set a system up for
-back substitution. If any step shows a contradictory equation then we can stop
-with the conclusion that the system has no solutions. If we reach echelon form
-without a contradictory equation, and each variable is a leading variable in its
-row, then the system has a unique solution and we ﬁnd it by back substitution.
-Finally, if we reach echelon form without a contradictory equation, and there is
-not a unique solution, that is, at least one variable is not a leading variable, 
-then the system has many solutions.
-The next subsection explores the third case. We will see that such a system
-must have inﬁnitely many solutions and we will describe the solution set.
-Note. In the exercises here, and in the rest of the book, you must justify all
-of your answers. For instance, if a question asks whether a system has a
-solution then you must justify a yes response by producing the solution and
-must justify a no response by showing that no solution exists.
-Exercises
-✓1.17 Use Gauss’s Method to ﬁnd the unique solution for each system.
+Em resumo, o Método de Gauss usa as operações sobre linhas para preparar um sistema para
+a substituição de volta. Se algum passo mostrar uma equação contraditória, então podemos parar
+com a conclusão de que o sistema não tem soluções. Se chegarmos à forma escalonada
+sem uma equação contraditória, e cada variável for uma variável líder em sua
+linha, então o sistema tem uma solução única e a encontramos por substituição de volta.
+Finalmente, se chegarmos à forma escalonada sem uma equação contraditória, e não houver
+uma solução única, isto é, pelo menos uma variável não for uma variável líder,
+então o sistema tem muitas soluções.
+A próxima subseção explora o terceiro caso. Veremos que tal sistema
+deve ter infinitas soluções e descreveremos o conjunto solução.
+Nota. Nos exercícios aqui, e no restante do livro, você deve justificar todas
+as suas respostas. Por exemplo, se uma questão perguntar se um sistema tem
+solução, então você deve justificar uma resposta sim produzindo a solução e
+deve justificar uma resposta não mostrando que nenhuma solução existe.
+Exercícios
+1.17 Use o Método de Gauss para encontrar a solução única de cada sistema.
 (a) 2x + 3y = 13
 x −y = −1
 (b)
@@ -402,8 +401,8 @@ x
 = 1
 −x + y + z = 4
 
-## 1.18 Each system is in echelon form. For each, say whether the system has a unique
-solution, no solution, or inﬁnitely many solutions.
+## 1.18 Cada sistema está na forma escalonada. Para cada um, diga se o sistema tem uma solução
+única, nenhuma solução ou infinitas soluções.
 (a) −3x +
 2y = 0
 −2y = 0
@@ -417,9 +416,9 @@ y −z = 0
 (d) x + y = 4
 0 = 4
 (e) 3x + 6y +
-z = −0.5
+z = −0,5
 −z =
-2.5
+2,5
 (f) x −3y = 2
 0 = 0
 (g) 2x + 2y = 4
@@ -434,9 +433,9 @@ y −z =
 z =
 0 =
 
-Chapter One. Linear Systems
-✓1.19 Use Gauss’s Method to solve each system or conclude ‘many solutions’ or ‘no
-solutions’.
+Capítulo Um. Sistemas Lineares
+1.19 Use o Método de Gauss para resolver cada sistema ou concluir ‘muitas soluções’ ou ‘nenhuma
+solução’.
 (a) 2x + 2y = 5
 x −4y = 0
 (b) −x + y = 1
@@ -460,8 +459,8 @@ y
 −z −w =
 4x + y + 2z + w =
 
-## 1.20 Solve each system or conclude ‘many solutions’ or ‘no solutions’. Use Gauss’s
-Method.
+## 1.20 Resolva cada sistema ou conclua ‘muitas soluções’ ou ‘nenhuma solução’. Use o Método de
+Gauss.
 (a) x + y + z = 5
 x −y
 = 0
@@ -475,41 +474,41 @@ x + 3y + z = 0
 −x −y
 = 2
 −x + y + 2z = 8
-✓1.21 We can solve linear systems by methods other than Gauss’s. One often taught
-in high school is to solve one of the equations for a variable, then substitute the
-resulting expression into other equations. Then we repeat that step until there
-is an equation with only one variable. From that we get the ﬁrst number in the
-solution and then we get the rest with back-substitution. This method takes longer
-than Gauss’s Method, since it involves more arithmetic operations, and is also
-more likely to lead to errors. To illustrate how it can lead to wrong conclusions,
-we will use the system
+1.21 Podemos resolver sistemas lineares por métodos diferentes do de Gauss. Um frequentemente ensinado
+no ensino médio é resolver uma das equações para uma variável e então substituir a
+expressão resultante nas outras equações. Em seguida, repetimos esse passo até que haja
+uma equação com apenas uma variável. A partir disso obtemos o primeiro número da
+solução e então obtemos o restante por substituição de volta. Esse método demora mais
+que o Método de Gauss, pois envolve mais operações aritméticas, e também é
+mais propenso a erros. Para ilustrar como ele pode levar a conclusões erradas,
+usaremos o sistema
 x + 3y =
 2x + y = −3
 2x + 2y =
-from Example 1.13.
-(a) Solve the ﬁrst equation for x and substitute that expression into the second
-equation. Find the resulting y.
-(b) Again solve the ﬁrst equation for x, but this time substitute that expression
-into the third equation. Find this y.
-What extra step must a user of this method take to avoid erroneously concluding a
-system has a solution?
-✓1.22 For which values of k are there no solutions, many solutions, or a unique
-solution to this system?
+do Exemplo 1.13.
+(a) Resolva a primeira equação para x e substitua essa expressão na segunda
+equação. Encontre o y resultante.
+(b) Novamente resolva a primeira equação para x, mas desta vez substitua essa expressão
+na terceira equação. Encontre este y.
+Que passo extra um usuário desse método deve tomar para evitar concluir erroneamente que um
+sistema tem solução?
+1.22 Para quais valores de k não há soluções, há muitas soluções ou há uma solução única
+para este sistema?
 x −y = 1
 3x −3y = k
 
-## 1.23 This system is not linear in that it says sin α instead of α
+## 1.23 Este sistema não é linear, pois diz sin α em vez de α
 2 sin α −
 cos β + 3 tan γ = 3
 4 sin α + 2 cos β −2 tan γ = 10
 6 sin α −3 cos β +
 tan γ = 9
-and yet we can apply Gauss’s Method. Do so. Does the system have a solution?
-✓1.24 What conditions must the constants, the b’s, satisfy so that each of these
-systems has a solution? Hint. Apply Gauss’s Method and see what happens to the
-right side.
+e ainda assim podemos aplicar o Método de Gauss. Faça isso. O sistema tem solução?
+1.24 Que condições as constantes, os b, devem satisfazer para que cada um destes
+sistemas tenha solução? Dica. Aplique o Método de Gauss e veja o que acontece com o
+lado direito.
 
-Section I. Solving Linear Systems
+Seção I. Resolvendo Sistemas Lineares
 (a)
 x −3y = b1
 3x + y = b2
@@ -521,109 +520,109 @@ x1 + 2x2 + 3x3 = b1
 x1
 + 8x3 = b3
 
-## 1.25 True or false: a system with more unknowns than equations has at least one
-solution. (As always, to say ‘true’ you must prove it, while to say ‘false’ you must
-produce a counterexample.)
+## 1.25 Verdadeiro ou falso: um sistema com mais incógnitas do que equações tem pelo menos uma
+solução. (Como sempre, para dizer ‘verdadeiro’ você deve provar, enquanto para dizer ‘falso’ você deve
+produzir um contraexemplo.)
 
-## 1.26 Must any Chemistry problem like the one that starts this subsection, a balance
-the reaction problem, have inﬁnitely many solutions?
-✓1.27 Find the coeﬃcients a, b, and c so that the graph of f(x) = ax2 + bx + c passes
-through the points (1, 2), (−1, 6), and (2, 3).
+## 1.26 Qualquer problema de Química como o que inicia esta subseção, um problema de balanceamento
+de reação, deve ter infinitas soluções?
+1.27 Encontre os coeficientes a, b e c de modo que o gráfico de f(x) = ax2 + bx + c passe
+pelos pontos (1, 2), (−1, 6) e (2, 3).
 
-## 1.28 After Theorem 1.5 we note that multiplying a row by 0 is not allowed because
-that could change a solution set. Give an example of a system with solution set S0
-where after multiplying a row by 0 the new system has a solution set S1 and S0 is
-a proper subset of S1, that is, S0 ̸= S1. Give an example where S0 = S1.
+## 1.28 Após o Teorema 1.5, observamos que multiplicar uma linha por 0 não é permitido porque
+isso poderia mudar um conjunto solução. Dê um exemplo de um sistema com conjunto solução S0
+onde, após multiplicar uma linha por 0, o novo sistema tem conjunto solução S1 e S0 é
+um subconjunto próprio de S1, isto é, S0 ̸= S1. Dê um exemplo onde S0 = S1.
 
-## 1.29 Gauss’s Method works by combining the equations in a system to make new
-equations.
-(a) Can we derive the equation 3x −2y = 5 by a sequence of Gaussian reduction
-steps from the equations in this system?
+## 1.29 O Método de Gauss funciona combinando as equações de um sistema para formar novas
+equações.
+(a) Podemos derivar a equação 3x −2y = 5 por uma sequência de passos de redução
+gaussiana a partir das equações deste sistema?
 x + y = 1
 4x −y = 6
-(b) Can we derive the equation 5x−3y = 2 with a sequence of Gaussian reduction
-steps from the equations in this system?
+(b) Podemos derivar a equação 5x−3y = 2 com uma sequência de passos de redução
+gaussiana a partir das equações deste sistema?
 2x + 2y = 5
 3x + y = 4
-(c) Can we derive 6x −9y + 5z = −2 by a sequence of Gaussian reduction steps
-from the equations in the system?
+(c) Podemos derivar 6x −9y + 5z = −2 por uma sequência de passos de redução gaussiana
+a partir das equações do sistema?
 2x + y −z = 4
 6x −3y + z = 5
 
-## 1.30 Prove that, where a, b, c, d, e are real numbers with a ̸= 0, if this linear equation
+## 1.30 Prove que, onde a, b, c, d, e são números reais com a ̸= 0, se esta equação linear
 ax + by = c
-has the same solution set as this one
+tem o mesmo conjunto solução que esta
 ax + dy = e
-then they are the same equation. What if a = 0?
+então elas são a mesma equação. E se a = 0?
 
-## 1.31 Show that if ad −bc ̸= 0 then
+## 1.31 Mostre que se ad −bc ̸= 0 então
 ax + by = j
 cx + dy = k
-has a unique solution.
-✓1.32 In the system
+tem uma solução única.
+1.32 No sistema
 ax + by = c
 dx + ey = f
-each of the equations describes a line in the xy-plane. By geometrical reasoning,
-show that there are three possibilities: there is a unique solution, there is no
-solution, and there are inﬁnitely many solutions.
+cada uma das equações descreve uma reta no plano xy. Por raciocínio geométrico,
+mostre que há três possibilidades: há uma solução única, não há
+solução e há infinitas soluções.
 
-Chapter One. Linear Systems
+Capítulo Um. Sistemas Lineares
 
-## 1.33 Finish the proof of Theorem 1.5.
+## 1.33 Termine a prova do Teorema 1.5.
 
-## 1.34 Is there a two-unknowns linear system whose solution set is all of R2?
-✓1.35 Are any of the operations used in Gauss’s Method redundant? That is, can we
-make any of the operations from a combination of the others?
+## 1.34 Existe um sistema linear de duas incógnitas cujo conjunto solução é todo o R2?
+1.35 Alguma das operações usadas no Método de Gauss é redundante? Isto é, podemos
+obter alguma das operações a partir de uma combinação das outras?
 
-## 1.36 Prove that each operation of Gauss’s Method is reversible. That is, show that
-if two systems are related by a row operation S1 →S2 then there is a row operation
-to go back S2 →S1.
-? 1.37 [Anton] A box holding pennies, nickels and dimes contains thirteen coins with
-a total value of 83 cents. How many coins of each type are in the box? (These are
-US coins; a penny is 1 cent, a nickel is 5 cents, and a dime is 10 cents.)
-? 1.38 [Con. Prob. 1955] Four positive integers are given. Select any three of the
-integers, ﬁnd their arithmetic average, and add this result to the fourth integer.
-Thus the numbers 29, 23, 21, and 17 are obtained. One of the original integers
-is:
+## 1.36 Prove que cada operação do Método de Gauss é reversível. Isto é, mostre que
+se dois sistemas estão relacionados por uma operação sobre linhas S1 →S2 então há uma operação sobre linhas
+para voltar S2 →S1.
+? 1.37 [Anton] Uma caixa contendo moedas de 1, 5 e 10 centavos contém treze moedas com
+um valor total de 83 centavos. Quantas moedas de cada tipo há na caixa? (Estas são
+moedas dos EUA; uma moeda de 1 centavo vale 1 centavo, uma de 5 centavos vale 5 centavos e uma de 10 centavos vale 10 centavos.)
+? 1.38 [Con. Prob. 1955] Quatro inteiros positivos são dados. Escolha quaisquer três dos
+inteiros, encontre sua média aritmética e some esse resultado ao quarto inteiro.
+Assim, obtêm-se os números 29, 23, 21 e 17. Um dos inteiros originais
+é:
 (a) 19
 (b) 21
 (c) 23
 (d) 29
 (e) 17
-? 1.39 [Am. Math. Mon., Jan. 1935] Laugh at this: AHAHA + TEHE = TEHAW. It
-resulted from substituting a code letter for each digit of a simple example in
-addition, and it is required to identify the letters and prove the solution unique.
-? 1.40 [Wohascum no. 2] The Wohascum County Board of Commissioners, which has
-20 members, recently had to elect a President. There were three candidates (A, B,
-and C); on each ballot the three candidates were to be listed in order of preference,
-with no abstentions. It was found that 11 members, a majority, preferred A over
-B (thus the other 9 preferred B over A). Similarly, it was found that 12 members
-preferred C over A. Given these results, it was suggested that B should withdraw,
-to enable a runoﬀelection between A and C. However, B protested, and it was
-then found that 14 members preferred B over C! The Board has not yet recovered
-from the resulting confusion. Given that every possible order of A, B, C appeared
-on at least one ballot, how many members voted for B as their ﬁrst choice?
-? 1.41 [Am. Math. Mon., Jan. 1963] “This system of n linear equations with n un-
-knowns,” said the Great Mathematician, “has a curious property.”
-“Good heavens!” said the Poor Nut, “What is it?”
-“Note,” said the Great Mathematician, “that the constants are in arithmetic
-progression.”
-“It’s all so clear when you explain it!” said the Poor Nut. “Do you mean like
-6x + 9y = 12 and 15x + 18y = 21?”
-“Quite so,” said the Great Mathematician, pulling out his bassoon. “Indeed,
-the system has a unique solution. Can you ﬁnd it?”
-“Good heavens!” cried the Poor Nut, “I am baﬄed.”
-Are you?
+? 1.39 [Am. Math. Mon., jan. 1935] Ria disto: AHAHA + TEHE = TEHAW. Isso
+resultou da substituição de uma letra-código para cada dígito de um exemplo simples de
+adição, e é necessário identificar as letras e provar que a solução é única.
+? 1.40 [Wohascum no. 2] O Conselho de Comissários do Condado de Wohascum, que tem
+20 membros, recentemente teve de eleger um Presidente. Havia três candidatos (A, B
+e C); em cada cédula os três candidatos deveriam ser listados em ordem de preferência,
+sem abstenções. Descobriu-se que 11 membros, uma maioria, preferiam A a
+B (assim, os outros 9 preferiam B a A). Da mesma forma, descobriu-se que 12 membros
+preferiam C a A. Dados esses resultados, sugeriu-se que B deveria se retirar,
+para possibilitar uma eleição de segundo turno entre A e C. No entanto, B protestou, e então
+se descobriu que 14 membros preferiam B a C! O Conselho ainda não se recuperou
+da confusão resultante. Dado que toda ordem possível de A, B, C apareceu
+em pelo menos uma cédula, quantos membros votaram em B como sua primeira escolha?
+? 1.41 [Am. Math. Mon., jan. 1963] “Este sistema de n equações lineares com n incógnitas”,
+disse o Grande Matemático, “tem uma propriedade curiosa.”
+“Céus!” disse o Pobre Tolo, “Qual é?”
+“Observe”, disse o Grande Matemático, “que as constantes estão em progressão
+aritmética.”
+“Tudo fica tão claro quando você explica!” disse o Pobre Tolo. “Você quer dizer como
+6x + 9y = 12 e 15x + 18y = 21?”
+“Exatamente”, disse o Grande Matemático, pegando seu fagote. “De fato,
+o sistema tem uma solução única. Você consegue encontrá-la?”
+“Céus!” exclamou o Pobre Tolo, “estou perplexo.”
+Você está?
 
-Section I. Solving Linear Systems
+Seção I. Resolvendo Sistemas Lineares
 I.2
-Describing the Solution Set
-A linear system with a unique solution has a solution set with one element. A
-linear system with no solution has a solution set that is empty. In these cases
-the solution set is easy to describe. Solution sets are a challenge to describe only
-when they contain many elements.
+Descrevendo o Conjunto Solução
+Um sistema linear com solução única tem um conjunto solução com um elemento. Um
+sistema linear sem solução tem um conjunto solução vazio. Nesses casos,
+o conjunto solução é fácil de descrever. Os conjuntos solução são um desafio de descrever apenas
+quando contêm muitos elementos.
 
-## 2.1 Example This system has many solutions because in echelon form
+## 2.1 Exemplo Este sistema tem muitas soluções porque, na forma escalonada,
 2x
 + z = 3
 x −y −z = 1
@@ -644,32 +643,32 @@ z =
 z =
 −y −(3/2)z = −1/2
 0 =
-not all of the variables are leading variables. Theorem 1.5 shows that an (x, y, z)
-satisﬁes the ﬁrst system if and only if it satisﬁes the third. So we can describe
-the solution set {(x, y, z) | 2x + z = 3 and x −y −z = 1 and 3x −y = 4} in this
-way.
-{(x, y, z) | 2x + z = 3 and −y −3z/2 = −1/2}
+nem todas as variáveis são variáveis líderes. O Teorema 1.5 mostra que um (x, y, z)
+satisfaz o primeiro sistema se e somente se satisfaz o terceiro. Assim, podemos descrever
+o conjunto solução {(x, y, z) | 2x + z = 3 e x −y −z = 1 e 3x −y = 4} desta
+maneira.
+{(x, y, z) | 2x + z = 3 e −y −3z/2 = −1/2}
 (∗)
-This description is better because it has two equations instead of three but it is
-not optimal because it still has some hard to understand interactions among the
-variables.
-To improve it, use the variable that does not lead any equation, z, to describe
-the variables that do lead, x and y. The second equation gives y = (1/2)−(3/2)z
-and the ﬁrst equation gives x = (3/2)−(1/2)z. Thus we can describe the solution
-set as this set of triples.
+Esta descrição é melhor porque tem duas equações em vez de três, mas não é
+ótima porque ainda tem algumas interações difíceis de entender entre as
+variáveis.
+Para melhorá-la, use a variável que não lidera nenhuma equação, z, para descrever
+as variáveis que lideram, x e y. A segunda equação dá y = (1/2)−(3/2)z
+e a primeira equação dá x = (3/2)−(1/2)z. Assim, podemos descrever o conjunto solução
+como este conjunto de ternas.
 {((3/2) −(1/2)z, (1/2) −(3/2)z, z) | z ∈R}
 (∗∗)
-Compared with (∗), the advantage of (∗∗) is that z can be any real number.
-This makes the job of deciding which tuples are in the solution set much easier.
-For instance, taking z = 2 shows that (1/2, −5/2, 2) is a solution.
+Comparado com (∗), a vantagem de (∗∗) é que z pode ser qualquer número real.
+Isso torna a tarefa de decidir quais tuplas estão no conjunto solução muito mais fácil.
+Por exemplo, tomando z = 2, mostra que (1/2, −5/2, 2) é uma solução.
 
-## 2.2 Deﬁnition In an echelon form linear system the variables that are not leading
-are free.
+## 2.2 Definição Em um sistema linear na forma escalonada, as variáveis que não são líderes
+são livres.
 
-## 2.3 Example Reduction of a linear system can end with more than one variable
+## 2.3 Exemplo A redução de um sistema linear pode terminar com mais de uma variável
 
-Chapter One. Linear Systems
-free. Gauss’s Method on this system
+Capítulo Um. Sistemas Lineares
+livre. O Método de Gauss neste sistema
 x +
 y + z −w =
 y −z + w = −1
@@ -690,17 +689,17 @@ x + y + z −w =
 y −z + w = −1
 0 =
 0 =
-leaves x and y leading and both z and w free. To get the description that we
-prefer, we work from the bottom. We ﬁrst express the leading variable y in terms
-of z and w, as y = −1 + z −w. Moving up to the top equation, substituting for
-y gives x + (−1 + z −w) + z −w = 1 and solving for x leaves x = 2 −2z + 2w.
-The solution set
+deixa x e y líderes e tanto z quanto w livres. Para obter a descrição que
+preferimos, trabalhamos de baixo para cima. Primeiro expressamos a variável líder y em termos
+de z e w, como y = −1 + z −w. Subindo até a equação de cima, substituindo
+y obtemos x + (−1 + z −w) + z −w = 1 e, resolvendo para x, resta x = 2 −2z + 2w.
+O conjunto solução
 {(2 −2z + 2w, −1 + z −w, z, w) | z, w ∈R}
 (∗∗)
-has the leading variables expressed in terms of the variables that are free.
+tem as variáveis líderes expressas em termos das variáveis que são livres.
 
-## 2.4 Example The list of leading variables may skip over some columns. After
-this reduction
+## 2.4 Exemplo A lista de variáveis líderes pode pular algumas colunas. Após
+esta redução
 2x −2y
 = 0
 z + 3w = 2
@@ -722,23 +721,23 @@ z + 3w = 2
 z + 3w = 2
 0 = 0
 0 = 0
-x and z are the leading variables, not x and y. The free variables are y and w
-and so we can describe the solution set as {(y, y, 2 −3w, w) | y, w ∈R}. For
-instance, (1, 1, 2, 0) satisﬁes the system, take y = 1 and w = 0. The four-tuple
-(1, 0, 5, 4) is not a solution since its ﬁrst coordinate does not equal its second.
-A variable that we use to describe a family of solutions is a parameter. We
-say that the solution set in the prior example is parametrized with y and w.
-The terms ‘parameter’ and ‘free variable’ do not mean the same thing. In the
-prior example y and w are free because in the echelon form system they do not
-lead. They are parameters because we used them to describe the set of solutions.
-Had we instead rewritten the second equation as w = 2/3 −(1/3)z then the free
-variables would still be y and w but the parameters would be y and z.
+x e z são as variáveis líderes, não x e y. As variáveis livres são y e w
+e, portanto, podemos descrever o conjunto solução como {(y, y, 2 −3w, w) | y, w ∈R}. Por
+exemplo, (1, 1, 2, 0) satisfaz o sistema, tome y = 1 e w = 0. A quádrupla
+(1, 0, 5, 4) não é uma solução, pois sua primeira coordenada não é igual à sua segunda.
+Uma variável que usamos para descrever uma família de soluções é um parâmetro. Dizemos
+que o conjunto solução do exemplo anterior é parametrizado por y e w.
+Os termos ‘parâmetro’ e ‘variável livre’ não significam a mesma coisa. No
+exemplo anterior, y e w são livres porque, no sistema na forma escalonada, elas não
+lideram. Elas são parâmetros porque as usamos para descrever o conjunto de soluções.
+Se, em vez disso, tivéssemos reescrito a segunda equação como w = 2/3 −(1/3)z, então as variáveis
+livres ainda seriam y e w, mas os parâmetros seriam y e z.
 
-Section I. Solving Linear Systems
-In the rest of this book we will solve linear systems by bringing them to
-echelon form and then parametrizing with the free variables.
+Seção I. Resolvendo Sistemas Lineares
+No restante deste livro, resolveremos sistemas lineares levando-os à
+forma escalonada e então parametrizando com as variáveis livres.
 
-## 2.5 Example This is another system with inﬁnitely many solutions.
+## 2.5 Exemplo Este é outro sistema com infinitas soluções.
 x + 2y
 = 1
 2x
@@ -762,48 +761,48 @@ x +
 −4y + z
 = 0
 −w = 1
-The leading variables are x, y, and w. The variable z is free. Notice that,
-although there are inﬁnitely many solutions, the value of w doesn’t vary but
-is constant w = −1. To parametrize, write w in terms of z with w = −1 + 0z.
-Then y = (1/4)z. Substitute for y in the ﬁrst equation to get x = 1 −(1/2)z.
-The solution set is {(1 −(1/2)z, (1/4)z, z, −1) | z ∈R}.
-Parametrizing solution sets shows that systems with free variables have
-inﬁnitely many solutions. For instance, above z takes on all of inﬁnitely many
-real number values, each associated with a diﬀerent solution.
-We ﬁnish this subsection by developing a streamlined notation for linear
-systems and their solution sets.
+As variáveis líderes são x, y e w. A variável z é livre. Observe que,
+embora haja infinitas soluções, o valor de w não varia, mas é constante w = −1. Para parametrizar, escreva
+w em termos de z com w = −1 + 0z.
+Então y = (1/4)z. Substitua y na primeira equação para obter x = 1 −(1/2)z.
+O conjunto solução é {(1 −(1/2)z, (1/4)z, z, −1) | z ∈R}.
+Parametrizar conjuntos solução mostra que sistemas com variáveis livres têm
+infinitas soluções. Por exemplo, acima z assume todos os infinitos valores
+reais, cada um associado a uma solução diferente.
+Terminamos esta subseção desenvolvendo uma notação simplificada para sistemas lineares
+e seus conjuntos solução.
 
-## 2.6 Deﬁnition An m×n matrix is a rectangular array of numbers with m rows
-and n columns. Each number in the matrix is an entry.
-We usually denote a matrix with an upper case roman letter. For instance,
+## 2.6 Definição Uma matriz m×n é um arranjo retangular de números com m linhas
+e n colunas. Cada número na matriz é uma entrada.
+Normalmente denotamos uma matriz com uma letra romana maiúscula. Por exemplo,
 A =
 
-2.2
+2,2
 −7
 !
-has 2 rows and 3 columns and so is a 2×3 matrix. Read that aloud as “two-by-
-three”; the number of rows is always stated ﬁrst. (The matrix has parentheses
-around it so that when two matrices are adjacent we can tell where one ends and
-the other begins.) We name matrix entries with the corresponding lower-case
-letter, so that the entry in the second row and ﬁrst column of the above array
-is a2,1 = 3. Note that the order of the subscripts matters: a1,2 ̸= a2,1 since
-a1,2 = 2.2. We denote the set of all m×n matrices by Mm×n.
-We do Gauss’s Method using matrices in essentially the same way that we
-did it for systems of equations: a matrix row’s leading entry is its ﬁrst nonzero
-entry (if it has one) and we perform row operations to arrive at matrix echelon
-form, where the leading entry in lower rows are to the right of those in the rows
+tem 2 linhas e 3 colunas e, portanto, é uma matriz 2×3. Leia isso em voz alta como “dois por
+três”; o número de linhas é sempre declarado primeiro. (A matriz tem parênteses
+em volta dela para que, quando duas matrizes estiverem adjacentes, possamos dizer onde uma termina e
+a outra começa.) Nomeamos as entradas da matriz com a letra minúscula correspondente,
+de modo que a entrada na segunda linha e primeira coluna do arranjo acima
+é a2,1 = 3. Observe que a ordem dos índices importa: a1,2 ̸= a2,1, pois
+a1,2 = 2,2. Denotamos o conjunto de todas as matrizes m×n por Mm×n.
+Fazemos o Método de Gauss usando matrizes essencialmente da mesma maneira que
+fizemos para sistemas de equações: a entrada líder de uma linha da matriz é sua primeira entrada não nula
+(se houver) e realizamos operações sobre linhas para chegar à forma escalonada
+de matriz, onde as entradas líderes nas linhas inferiores estão à direita daquelas nas linhas
 
-Chapter One. Linear Systems
-above. We like matrix notation because it lightens the clerical load, the copying
-of variables and the writing of +’s and =’s.
+Capítulo Um. Sistemas Lineares
+acima. Gostamos da notação matricial porque ela alivia a carga burocrática, a cópia
+das variáveis e a escrita dos + e =.
 
-## 2.7 Example We can abbreviate this linear system
+## 2.7 Exemplo Podemos abreviar este sistema linear
 x + 2y
 = 4
 y −z = 0
 x
 + 2z = 4
-with this matrix.
+com esta matriz.
 
 
 
@@ -811,9 +810,9 @@ with this matrix.
 
 
 
-The vertical bar reminds a reader of the diﬀerence between the coeﬃcients on
-the system’s left hand side and the constants on the right. With a bar, this is
-an augmented matrix.
+A barra vertical lembra ao leitor a diferença entre os coeficientes do
+lado esquerdo do sistema e as constantes do lado direito. Com uma barra, esta é
+uma matriz aumentada.
 
 
 
@@ -840,13 +839,12 @@ an augmented matrix.
 
 
 
-The second row stands for y −z = 0 and the ﬁrst row stands for x + 2y = 4 so
-the solution set is {(4 −2z, z, z) | z ∈R}.
-Matrix notation also clariﬁes the descriptions of solution sets. Example 2.3’s
-{(2 −2z + 2w, −1 + z −w, z, w) | z, w ∈R} is hard to read. We will rewrite it
-to group all of the constants together, all of the coeﬃcients of z together, and
-all of the coeﬃcients of w together. We write them vertically, in one-column
-matrices.
+A segunda linha representa y −z = 0 e a primeira linha representa x + 2y = 4, então
+o conjunto solução é {(4 −2z, z, z) | z ∈R}.
+A notação matricial também esclarece as descrições dos conjuntos solução. O
+{(2 −2z + 2w, −1 + z −w, z, w) | z, w ∈R} do Exemplo 2.3 é difícil de ler. Vamos reescrevê-lo
+para agrupar todas as constantes, todos os coeficientes de z e
+todos os coeficientes de w. Escrevemo-los verticalmente, em matrizes de uma coluna.
 {
 
 
@@ -881,20 +879,20 @@ matrices.
 
 
 · w | z, w ∈R}
-For instance, the top line says that x = 2 −2z + 2w and the second line says
-that y = −1 + z −w. (Our next section gives a geometric interpretation that
-will help us picture the solution sets.)
+Por exemplo, a linha de cima diz que x = 2 −2z + 2w e a segunda linha diz
+que y = −1 + z −w. (Nossa próxima seção dá uma interpretação geométrica que
+nos ajudará a visualizar os conjuntos solução.)
 
-## 2.8 Deﬁnition A column vector, often just called a vector, is a matrix with a
-single column. A matrix with a single row is a row vector. The entries of
-a vector are sometimes called components. A column or row vector whose
-components are all zeros is a zero vector.
-Vectors are an exception to the convention of representing matrices with
-capital roman letters. We use lower-case roman or greek letters overlined with an
+## 2.8 Definição Um vetor coluna, muitas vezes chamado apenas de vetor, é uma matriz com uma
+única coluna. Uma matriz com uma única linha é um vetor linha. As entradas de
+um vetor às vezes são chamadas de componentes. Um vetor coluna ou linha cujas
+componentes são todas zero é um vetor nulo.
+Os vetores são uma exceção à convenção de representar matrizes com
+letras romanas maiúsculas. Usamos letras romanas ou gregas minúsculas com uma
 
-Section I. Solving Linear Systems
-arrow: ⃗a, ⃗b, . . . or ⃗α, ⃗β, . . . (boldface is also common: a or α). For instance,
-this is a column vector with a third component of 7.
+Seção I. Resolvendo Sistemas Lineares
+seta sobrepostas: ⃗a, ⃗b, . . . ou ⃗α, ⃗β, . . . (negrito também é comum: a ou α). Por exemplo,
+este é um vetor coluna com uma terceira componente igual a 7.
 ⃗v =
 
 
@@ -902,12 +900,12 @@ this is a column vector with a third component of 7.
 
 
 
-A zero vector is denoted ⃗0. There are many diﬀerent zero vectors, the one-tall
-zero vector, the two-tall zero vector, etc., but nonetheless we will often say
-“the” zero vector, expecting that the size will be clear from the context.
+Um vetor nulo é denotado ⃗0. Há muitos vetores nulos diferentes, o vetor nulo de uma
+posição, o vetor nulo de duas posições etc., mas, ainda assim, muitas vezes diremos
+“o” vetor nulo, esperando que o tamanho fique claro pelo contexto.
 
-## 2.9 Deﬁnition The linear equation a1x1 +a2x2 + · · · +anxn = d with unknowns
-x1, . . . , xn is satisﬁed by
+## 2.9 Definição A equação linear a1x1 +a2x2 + · · · +anxn = d com incógnitas
+x1, . . . , xn é satisfeita por
 ⃗s =
 
 
@@ -918,13 +916,13 @@ sn
 
 
 
-if a1s1 + a2s2 + · · · + ansn = d. A vector satisﬁes a linear system if it satisﬁes
-each equation in the system.
-The style of description of solution sets that we use involves adding the
-vectors, and also multiplying them by real numbers. Before we give the examples
-showing the style we ﬁrst need to deﬁne these operations.
+se a1s1 + a2s2 + · · · + ansn = d. Um vetor satisfaz um sistema linear se satisfizer
+cada equação do sistema.
+O estilo de descrição dos conjuntos solução que usamos envolve somar os
+vetores e também multiplicá-los por números reais. Antes de darmos os exemplos
+mostrando o estilo, primeiro precisamos definir essas operações.
 
-## 2.10 Deﬁnition The vector sum of ⃗u and ⃗v is the vector of the sums.
+## 2.10 Definição A soma vetorial de ⃗u e ⃗v é o vetor das somas.
 ⃗u +⃗v =
 
 
@@ -953,12 +951,12 @@ un + vn
 
 
 
-Note that for the addition to be deﬁned the vectors must have the same
-number of entries. This entry-by-entry addition works for any pair of matrices,
-not just vectors, provided that they have the same number of rows and columns.
+Observe que, para a adição estar definida, os vetores devem ter o mesmo
+número de entradas. Essa adição entrada por entrada funciona para qualquer par de matrizes,
+não apenas vetores, desde que tenham o mesmo número de linhas e colunas.
 
-## 2.11 Deﬁnition The scalar multiplication of the real number r and the vector ⃗v
-is the vector of the multiples.
+## 2.11 Definição A multiplicação escalar do número real r pelo vetor ⃗v
+é o vetor dos múltiplos.
 r ·⃗v = r ·
 
 
@@ -978,15 +976,15 @@ rvn
 
 
 
-As with the addition operation, the entry-by-entry scalar multiplication
-operation extends beyond vectors to apply to any matrix.
+Assim como a operação de adição, a operação de multiplicação escalar
+entrada por entrada se estende além dos vetores para se aplicar a qualquer matriz.
 
-Chapter One. Linear Systems
-We write scalar multiplication either as r · ⃗v or ⃗v · r, and sometimes even
-omit the ‘·’ symbol: r⃗v. (Do not refer to scalar multiplication as ‘scalar product’
-because that name is for a diﬀerent operation.)
+Capítulo Um. Sistemas Lineares
+Escrevemos a multiplicação escalar como r · ⃗v ou ⃗v · r, e às vezes até
+omitimos o símbolo ‘·’: r⃗v. (Não se refira à multiplicação escalar como ‘produto escalar’
+porque esse nome é de uma operação diferente.)
 
-## 2.12 Example
+## 2.12 Exemplo
 
 
 
@@ -1040,12 +1038,12 @@ because that name is for a diﬀerent operation.)
 
 
 
-Observe that the deﬁnitions of addition and scalar multiplication agree where
-they overlap; for instance, ⃗v +⃗v = 2⃗v.
-With these deﬁnitions, we are set to use matrix and vector notation to both
-solve systems and express the solution.
+Observe que as definições de adição e multiplicação escalar concordam onde
+se sobrepõem; por exemplo, ⃗v +⃗v = 2⃗v.
+Com essas definições, estamos prontos para usar a notação matricial e vetorial tanto para
+resolver sistemas quanto para expressar a solução.
 
-## 2.13 Example This system
+## 2.13 Exemplo Este sistema
 2x + y
 −w
 = 4
@@ -1054,7 +1052,7 @@ y
 x
 −z + 2w
 = 0
-reduces in this way.
+reduz desta maneira.
 
 
 
@@ -1087,8 +1085,8 @@ reduces in this way.
 
 
 
-The solution set is {(w + (1/2)u, 4 −w −u, 3w + (1/2)u, w, u) | w, u ∈R}. We
-write that in vector form.
+O conjunto solução é {(w + (1/2)u, 4 −w −u, 3w + (1/2)u, w, u) | w, u ∈R}. Escrevemos
+isso na forma vetorial.
 {
 
 
@@ -1159,12 +1157,12 @@ w +
 
 
 u | w, u ∈R}
-Note how well vector notation sets oﬀthe coeﬃcients of each parameter. For
-instance, the third row of the vector form shows plainly that if u is ﬁxed then z
-increases three times as fast as w. Another thing shown plainly is that setting
+Observe como a notação vetorial destaca os coeficientes de cada parâmetro. Por
+exemplo, a terceira linha da forma vetorial mostra claramente que, se u é fixado, então z
+aumenta três vezes mais rápido que w. Outra coisa mostrada claramente é que definir
 
-Section I. Solving Linear Systems
-both w and u to zero gives that
+Seção I. Resolvendo Sistemas Lineares
+tanto w quanto u como zero dá que
 
 
 
@@ -1199,14 +1197,14 @@ u
 
 
 
-is a particular solution of the linear system.
+é uma solução particular do sistema linear.
 
-## 2.14 Example In the same way, the system
+## 2.14 Exemplo Da mesma forma, o sistema
 x −y + z = 1
 3x
 + z = 3
 5x −2y + 3z = 5
-reduces
+reduz
 
 
 
@@ -1237,7 +1235,7 @@ reduces
 
 
 
-to give a one-parameter solution set.
+para dar um conjunto solução com um parâmetro.
 {
 
 
@@ -1253,41 +1251,40 @@ to give a one-parameter solution set.
 
 
 z | z ∈R}
-As in the prior example, the vector not associated with the parameter
+Como no exemplo anterior, o vetor não associado ao parâmetro
 
 
 
 
 
 
-is a particular solution of the system.
-Before the exercises, we will consider what we have accomplished and what
-we will do in the remainder of the chapter. So far we have done the mechanics
-of Gauss’s Method. We have not stopped to consider any of the questions that
-arise, except for proving Theorem 1.5, which justiﬁes the method by showing
-that it gives the right answers.
-For example, can we always describe solution sets as above, with a particular
-solution vector added to an unrestricted linear combination of some other vectors?
+é uma solução particular do sistema.
+Antes dos exercícios, consideraremos o que realizamos e o que faremos no restante
+do capítulo. Até agora fizemos a mecânica do Método de Gauss. Não paramos para
+considerar nenhuma das questões que surgem, exceto pela prova do Teorema 1.5, que justifica
+o método mostrando que ele dá as respostas corretas.
+Por exemplo, podemos sempre descrever conjuntos solução como acima, com um vetor de solução
+particular somado a uma combinação linear irrestrita de alguns outros vetores?
 
-Chapter One. Linear Systems
-We’ve noted that the solution sets described in this way have inﬁnitely many
-members so answering this question would tell us about the size of solution sets.
-The following subsection shows that the answer is “yes.” This chapter’s second
-section then uses that answer to describe the geometry of solution sets.
-Other questions arise from the observation that we can do Gauss’s Method
-in more than one way (for instance, when swapping rows we may have a choice
-of rows to swap with). Theorem 1.5 says that we must get the same solution set
-no matter how we proceed but if we do Gauss’s Method in two ways must we
-get the same number of free variables in each echelon form system? Must those
-be the same variables, that is, is it impossible to solve a problem one way to get
-y and w free and solve it another way to get y and z free? The third section
-of this chapter answers “yes,” that from any starting linear system, all derived
-echelon form versions have the same free variables.
-Thus, by the end of the chapter we will not only have a solid grounding in
-the practice of Gauss’s Method but we will also have a solid grounding in the
-theory. We will know exactly what can and cannot happen in a reduction.
-Exercises
-✓2.15 Find the indicated entry of the matrix, if it is deﬁned.
+Capítulo Um. Sistemas Lineares
+Observamos que os conjuntos solução descritos dessa maneira têm infinitos
+membros, então responder a essa pergunta nos diria sobre o tamanho dos conjuntos solução.
+A subseção seguinte mostra que a resposta é “sim”. A segunda seção deste capítulo
+então usa essa resposta para descrever a geometria dos conjuntos solução.
+Outras questões surgem da observação de que podemos fazer o Método de Gauss
+de mais de uma maneira (por exemplo, ao trocar linhas, podemos ter uma escolha
+de linhas para trocar). O Teorema 1.5 diz que devemos obter o mesmo conjunto solução
+independentemente de como prosseguirmos, mas se fizermos o Método de Gauss de duas maneiras, devemos
+obter o mesmo número de variáveis livres em cada sistema na forma escalonada? Essas
+devem ser as mesmas variáveis, isto é, é impossível resolver um problema de uma maneira para obter
+y e w livres e resolvê-lo de outra maneira para obter y e z livres? A terceira seção
+deste capítulo responde “sim”, que, a partir de qualquer sistema linear inicial, todas as versões
+derivadas na forma escalonada têm as mesmas variáveis livres.
+Assim, ao final do capítulo, teremos não apenas uma base sólida na
+prática do Método de Gauss, mas também uma base sólida na
+teoria. Saberemos exatamente o que pode e o que não pode acontecer em uma redução.
+Exercícios
+2.15 Encontre a entrada indicada da matriz, se estiver definida.
 A =
 1
 −1
@@ -1296,7 +1293,7 @@ A =
 (b) a1,2
 (c) a2,2
 (d) a3,1
-✓2.16 Give the size of each matrix.
+2.16 Dê o tamanho de cada matriz.
 (a)
 1
 
@@ -1310,7 +1307,7 @@ A =
 (c)
  5
 
-✓2.17 Do the indicated vector operation, if it is deﬁned.
+2.17 Faça a operação vetorial indicada, se estiver definida.
 (a)
 
 
@@ -1360,9 +1357,8 @@ A =
 
 
 
-✓2.18 Solve each system using matrix notation.
-Express the solution using vec-
-tors.
+2.18 Resolva cada sistema usando notação matricial.
+Expresse a solução usando vetores.
 (a) 3x + 6y = 18
 x + 2y = 6
 (b) x + y =
@@ -1391,10 +1387,10 @@ x
 3x + y + z
 = 7
 
-## 2.19 Solve each system using matrix notation. Give each solution set in vector
-notation.
+## 2.19 Resolva cada sistema usando notação matricial. Dê cada conjunto solução em notação
+vetorial.
 
-Section I. Solving Linear Systems
+Seção I. Resolvendo Sistemas Lineares
 (a) 2x + y −z = 1
 4x −y
 = 3
@@ -1416,9 +1412,9 @@ y
 a + 2b + 3c + d −e = 1
 3a −b + c + d + e = 3
 
-## 2.20 Solve each system using matrix notation.
-Express the solution set using
-vectors.
+## 2.20 Resolva cada sistema usando notação matricial.
+Expresse o conjunto solução usando
+vetores.
 (a)
 3x + 2y + z = 1
 x −y + z = 2
@@ -1437,8 +1433,7 @@ x + y −2z =
 x −y
 = −3
 3x −y −2z =
-✓2.21 The vector is in the set. What value of the parameters produces that vec-
-tor?
+2.21 O vetor está no conjunto. Qual valor dos parâmetros produz esse vetor?
 (a)
  5
 −5
@@ -1478,7 +1473,7 @@ k | k ∈R}
 
 n | m, n ∈R}
 
-## 2.22 Decide if the vector is in the set.
+## 2.22 Decida se o vetor está no conjunto.
 (a)
  3
 −1
@@ -1527,25 +1522,24 @@ j | j ∈R}
 
 k | j, k ∈R}
 
-## 2.23 [Cleary] A farmer with 1200 acres is considering planting three diﬀerent crops,
-corn, soybeans, and oats. The farmer wants to use all 1200 acres. Seed corn costs
-$20 per acre, while soybean and oat seed cost $50 and $12 per acre respectively.
-The farmer has $40 000 available to buy seed and intends to spend it all.
-(a) Use the information above to formulate two linear equations with three
-unknowns and solve it.
-(b) Solutions to the system are choices that the farmer can make. Write down
-two reasonable solutions.
-(c) Suppose that in the fall when the crops mature, the farmer can bring in
+## 2.23 [Cleary] Um fazendeiro com 1200 hectares está considerando plantar três culturas diferentes,
+milho, soja e aveia. O fazendeiro quer usar todos os 1200 hectares. A semente de milho custa
+20 reais por hectare, enquanto as sementes de soja e aveia custam 50 reais e 12 reais por hectare, respectivamente.
+O fazendeiro tem 40.000 reais disponíveis para comprar sementes e pretende gastar tudo.
+(a) Use as informações acima para formular duas equações lineares com três
+incógnitas e resolva.
+(b) As soluções do sistema são escolhas que o fazendeiro pode fazer. Escreva duas soluções razoáveis.
+(c) Suponha que no outono, quando as culturas amadurecem, o fazendeiro possa obter
 
-Chapter One. Linear Systems
-revenue of $100 per acre for corn, $300 per acre for soybeans and $80 per acre
-for oats. Which of your two solutions in the prior part would have resulted in a
-larger revenue?
+Capítulo Um. Sistemas Lineares
+receita de 100 reais por hectare para milho, 300 reais por hectare para soja e 80 reais por hectare
+para aveia. Qual das suas duas soluções da parte anterior teria resultado em uma
+receita maior?
 
-## 2.24 Parametrize the solution set of this one-equation system.
+## 2.24 Parametrize o conjunto solução deste sistema de uma equação.
 x1 + x2 + · · · + xn = 0
-✓2.25
-(a) Apply Gauss’s Method to the left-hand side to solve
+2.25
+(a) Aplique o Método de Gauss ao lado esquerdo para resolver
 x + 2y
 −w = a
 2x
@@ -1553,8 +1547,8 @@ x + 2y
 = b
 x + y
 + 2w = c
-for x, y, z, and w, in terms of the constants a, b, and c.
-(b) Use your answer from the prior part to solve this.
+para x, y, z e w, em termos das constantes a, b e c.
+(b) Use sua resposta da parte anterior para resolver isto.
 x + 2y
 −w =
 2x
@@ -1563,13 +1557,13 @@ x + 2y
 x + y
 + 2w = −2
 
-## 2.26 Why is the comma needed in the notation ‘ai,j’ for matrix entries?
-✓2.27 Give the 4×4 matrix whose i, j-th entry is
+## 2.26 Por que a vírgula é necessária na notação ‘ai,j’ para entradas de matrizes?
+2.27 Dê a matriz 4×4 cuja entrada i, j-ésima é
 (a) i + j;
-(b) −1 to the i + j power.
+(b) −1 elevado à potência i + j.
 
-## 2.28 For any matrix A, the transpose of A, written AT, is the matrix whose columns
-are the rows of A. Find the transpose of each of these.
+## 2.28 Para qualquer matriz A, a transposta de A, escrita AT, é a matriz cujas colunas
+são as linhas de A. Encontre a transposta de cada uma destas.
 (a)
 1
 
@@ -1585,29 +1579,28 @@ are the rows of A. Find the transpose of each of these.
 
 
 
-✓2.29
-(a) Describe all functions f(x) = ax2 +bx+c such that f(1) = 2 and f(−1) = 6.
-(b) Describe all functions f(x) = ax2 + bx + c such that f(1) = 2.
+2.29
+(a) Descreva todas as funções f(x) = ax2 +bx+c tais que f(1) = 2 e f(−1) = 6.
+(b) Descreva todas as funções f(x) = ax2 + bx + c tais que f(1) = 2.
 
-## 2.30 Show that any set of ﬁve points from the plane R2 lie on a common conic section,
-that is, they all satisfy some equation of the form ax2 + by2 + cxy + dx + ey + f = 0
-where some of a, . . . , f are nonzero.
+## 2.30 Mostre que qualquer conjunto de cinco pontos do plano R2 está sobre uma seção cônica comum,
+isto é, todos satisfazem alguma equação da forma ax2 + by2 + cxy + dx + ey + f = 0
+onde alguns de a, . . . , f são não nulos.
 
-## 2.31 Make up a four equations/four unknowns system having
-(a) a one-parameter solution set;
-(b) a two-parameter solution set;
-(c) a three-parameter solution set.
-? 2.32 [Shepelev] This puzzle is from a Russian web-site http://www.arbuz.uz/ and
-there are many solutions to it, but mine uses linear algebra and is very naive.
-There’s a planet inhabited by arbuzoids (watermeloners, to translate from Russian).
-Those creatures are found in three colors: red, green and blue. There are 13 red
-arbuzoids, 15 blue ones, and 17 green. When two diﬀerently colored arbuzoids
-meet, they both change to the third color.
-The question is, can it ever happen that all of them assume the same color?
-? 2.33 [USSR Olympiad no. 174]
-(a) Solve the system of equations.
+## 2.31 Crie um sistema de quatro equações/quatro incógnitas tendo
+(a) um conjunto solução com um parâmetro;
+(b) um conjunto solução com dois parâmetros;
+(c) um conjunto solução com três parâmetros.
+? 2.32 [Shepelev] Este quebra-cabeça é de um site russo http://www.arbuz.uz/ e
+há muitas soluções para ele, mas a minha usa álgebra linear e é muito ingênua.
+Há um planeta habitado por arbuzoides (melancieiros, traduzindo do russo).
+Essas criaturas são encontradas em três cores: vermelho, verde e azul. Há 13 arbuzoides vermelhos, 15 azuis e 17 verdes. Quando dois arbuzoides de cores diferentes
+se encontram, ambos mudam para a terceira cor.
+A pergunta é: pode acontecer algum dia que todos eles assumam a mesma cor?
+? 2.33 [Olimpíada da URSS no. 174]
+(a) Resolva o sistema de equações.
 ax +
 y = a2
 x + ay =
-For what values of a does the system fail to have solutions, and for what values
-of a are there inﬁnitely many solutions?
+Para quais valores de a o sistema deixa de ter soluções, e para quais valores
+de a há infinitas soluções?

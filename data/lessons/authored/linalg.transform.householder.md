@@ -1,17 +1,17 @@
-# Householder reflections
+# Reflexões de Householder
 
-A Householder reflection mirrors a vector across the hyperplane perpendicular to a chosen direction. It is orthogonal, symmetric and has determinant minus 1.
+Uma reflexão de Householder espelha um vetor em relação ao hiperplano perpendicular a uma direção escolhida. Ela é ortogonal, simétrica e tem determinante menos 1.
 
-## Reflection formula
+## Fórmula da reflexão
 
-The Householder matrix is the identity minus 2 v v transpose divided by v transpose v. Applying it to x reflects x across the hyperplane perpendicular to v. The formula preserves lengths and angles.
+A matriz de Householder é a identidade menos 2 v v transposta dividido por v transposta v. Aplicá-la a x reflete x em relação ao hiperplano perpendicular a v. A fórmula preserva comprimentos e ângulos.
 
-## Determinant
+## Determinante
 
-A Householder reflection is an orthogonal reflection in a hyperplane. It reverses orientation, so its determinant is minus 1. The result is independent of the chosen vector v.
+Uma reflexão de Householder é uma reflexão ortogonal em um hiperplano. Ela inverte a orientação, então seu determinante é menos 1. O resultado é independente do vetor v escolhido.
 
-## Symmetry
+## Simetria
 
-The matrix is symmetric because v v transpose is symmetric. It is also its own inverse, so applying the reflection twice returns the original vector. Symmetry is the quickest check on a proposed Householder matrix.
+A matriz é simétrica porque v v transposta é simétrica. Ela também é sua própria inversa, então aplicar a reflexão duas vezes retorna o vetor original. A simetria é a verificação mais rápida de uma possível matriz de Householder.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

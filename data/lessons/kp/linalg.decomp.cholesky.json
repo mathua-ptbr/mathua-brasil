@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Cholesky factor",
-    "section": "The Cholesky factor",
+    "label": "O fator de Cholesky",
+    "section": "O fator de Cholesky",
     "subgoals": [
-      "State the governing relation for cholesky decomposition",
-      "Identify the quantities in the the cholesky factor step",
-      "Carry out the the cholesky factor computation"
+      "Enunciar a relação que rege a decomposição de Cholesky",
+      "Identificar as grandezas na etapa do fator de Cholesky",
+      "Executar o cálculo do fator de Cholesky"
     ]
   },
   {
-    "label": "Reading the factor",
-    "section": "Reading the factor",
+    "label": "Lendo o fator",
+    "section": "Lendo o fator",
     "subgoals": [
-      "State the governing relation for cholesky decomposition",
-      "Identify the quantities in the reading the factor step",
-      "Carry out the reading the factor computation"
+      "Enunciar a relação que rege a decomposição de Cholesky",
+      "Identificar as grandezas na etapa de leitura do fator",
+      "Executar o cálculo da leitura do fator"
     ]
   },
   {
-    "label": "Determinant",
-    "section": "Determinant",
+    "label": "Determinante",
+    "section": "Determinante",
     "subgoals": [
-      "State the governing relation for cholesky decomposition",
-      "Identify the quantities in the determinant step",
-      "Carry out the determinant computation"
+      "Enunciar a relação que rege a decomposição de Cholesky",
+      "Identificar as grandezas na etapa do determinante",
+      "Executar o cálculo do determinante"
     ]
   }
 ]

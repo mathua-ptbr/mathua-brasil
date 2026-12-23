@@ -1,21 +1,21 @@
-# Riesz representation for inner products
+# Representação de Riesz para produtos internos
 
-Every linear functional on a finite-dimensional inner product space is evaluation against a unique vector. This identifies the dual with the space itself.
+Todo funcional linear em um espaço vetorial com produto interno de dimensão finita é a avaliação contra um vetor único. Isso identifica o dual com o próprio espaço.
 
-## Existence
+## Existência
 
-Choose an orthonormal basis and read the coefficients of the functional. The vector built from those coefficients represents the functional.
+Escolha uma base ortonormal e leia os coeficientes do funcional. O vetor construído a partir desses coeficientes representa o funcional.
 
-## Uniqueness
+## Unicidade
 
-If two vectors represent the same functional, their difference pairs to zero with every vector. Pairing with itself then forces the difference to vanish.
+Se dois vetores representam o mesmo funcional, sua diferença tem produto interno nulo com todos os vetores. O produto interno dela consigo mesma então força a diferença a se anular.
 
-## Consequences
+## Consequências
 
-The identification is conjugate-linear in the complex case. It is the tool behind adjoints, least squares and the normal equations.
+A identificação é conjugado-linear no caso complexo. É a ferramenta por trás das adjuntas, dos mínimos quadrados e das equações normais.
 
-To check your understanding, read coefficients, assume two vectors and track conjugation.
+Para verificar sua compreensão, leia os coeficientes, suponha dois vetores e acompanhe a conjugação.
 
-Riesz representation is why a finite-dimensional inner product space can be treated as its own dual.
+A representação de Riesz é o motivo pelo qual um espaço vetorial com produto interno de dimensão finita pode ser tratado como seu próprio dual.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

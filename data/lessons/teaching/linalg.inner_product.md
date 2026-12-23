@@ -1,25 +1,25 @@
-# Inner Products
+# Produto Interno
 
-**Inner product:** A symmetric positive-definite bilinear form $\langle u, v\rangle$: linear in each argument, $\langle u, v\rangle = \langle v, u\rangle$, and $\langle u, u\rangle \ge 0$ with equality only for $u = 0$. It turns a vector space into a geometry with lengths and angles.
+**Produto interno:** Uma forma bilinear simétrica positiva definida $\langle u, v\rangle$: linear em cada argumento, $\langle u, v\rangle = \langle v, u\rangle$, e $\langle u, u\rangle \ge 0$ com igualdade apenas para $u = 0$. Ele transforma um espaço vetorial em uma geometria com comprimentos e ângulos.
 
-## Worked: (1,2)·(3,4) = 11
+## Resolvido: (1,2)·(3,4) = 11
 
-Compute the dot product:
-1. Multiply componentwise: $1 \cdot 3 = 3$ and $2 \cdot 4 = 8$.
-2. Add: $3 + 8 = 11$.
-3. So $(1,2)\cdot(3,4) = 11$ and $\|(3,4)\| = 5$ since $\sqrt{9+16} = 5$.
+Calcule o produto escalar:
+1. Multiplique componente a componente: $1 \cdot 3 = 3$ e $2 \cdot 4 = 8$.
+2. Some: $3 + 8 = 11$.
+3. Logo $(1,2)\cdot(3,4) = 11$ e $\|(3,4)\| = 5$, pois $\sqrt{9+16} = 5$.
 
-So the dot product is multiply-then-add; the norm is its square root at $u = v$.
+Assim, o produto escalar é multiplicar e depois somar; a norma é a sua raiz quadrada em $u = v$.
 
-## Worked: weighted inner product on R^2
+## Resolvido: produto interno ponderado em R^2
 
-Test $\langle u,v\rangle = 2u_1v_1 + u_2v_2$:
-1. Bilinear and symmetric: clear from the formula.
-2. Positive definite: $2u_1^2 + u_2^2 \ge 0$, zero only at $u = 0$.
-3. So it is an inner product, positive weights keep definiteness.
+Teste $\langle u,v\rangle = 2u_1v_1 + u_2v_2$:
+1. Bilinear e simétrico: evidente pela fórmula.
+2. Positivo definido: $2u_1^2 + u_2^2 \ge 0$, nulo apenas em $u = 0$.
+3. Portanto é um produto interno; pesos positivos preservam a definitude.
 
-So weights are allowed as long as every weight stays positive; a zero or negative weight breaks it.
+Assim, pesos são permitidos desde que todo peso permaneça positivo; um peso nulo ou negativo quebra a propriedade.
 
 ## Cauchy-Schwarz
 
-$|\langle u,v\rangle| \le \|u\|\cdot\|v\|$: the angle between vectors has a cosine in $[-1, 1]$. Every inner product space inherits this bound.
+$|\langle u,v\rangle| \le \|u\|\cdot\|v\|$: o ângulo entre vetores tem cosseno em $[-1, 1]$. Todo espaço com produto interno herda essa limitação.

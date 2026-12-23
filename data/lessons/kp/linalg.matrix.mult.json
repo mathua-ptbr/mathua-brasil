@@ -1,16 +1,16 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Match columns of A against rows of B",
-      "Multiply row i of A by column j of B",
-      "Sum the pairwise products for entry cij"
+      "Combine as colunas de A com as linhas de B",
+      "Multiplique a linha i de A pela coluna j de B",
+      "Some os produtos dois a dois para obter a entrada cij"
     ],
     "visual": {
       "type": "linalg.matrix2d",
-      "title": "Matrix multiplying a vector",
-      "caption": "The two columns are the arrows: drag a knob and you are editing A. The shaded parallelogram is the image of the unit square, so its area is |det A|, and the sign of det A says whether orientation is kept or flipped. A⁻¹ exists exactly when det A is not zero, even when the image is too thin to see.",
+      "title": "Matriz multiplicando um vetor",
+      "caption": "As duas colunas são as setas: arraste um controle e você estará editando A. O paralelogramo sombreado é a imagem do quadrado unitário, então sua área é |det A|, e o sinal de det A indica se a orientação é mantida ou invertida. A⁻¹ existe exatamente quando det A não é zero, mesmo quando a imagem é fina demais para ser vista.",
       "params": {
         "matrix": [
           1.2,
@@ -25,32 +25,32 @@
         "showGrid": true
       },
       "predict": {
-        "question": "det A is 1.44. What does that say about the image of the unit square?",
+        "question": "det A é 1,44. O que isso diz sobre a imagem do quadrado unitário?",
         "options": [
-          "Its area is unchanged",
-          "Its area is 1.44 times the original"
+          "Sua área não muda",
+          "Sua área é 1,44 vez a original"
         ],
         "answer": 1,
-        "explain": "The determinant is the area scale factor, so the unit square's image has area 1.44."
+        "explain": "O determinante é o fator de escala da área, então a imagem do quadrado unitário tem área 1,44."
       }
     }
   },
   {
-    "label": "Vectors and the zero matrix",
-    "section": "Vectors and the zero matrix",
+    "label": "Vetores e a matriz nula",
+    "section": "Vetores e a matriz nula",
     "subgoals": [
-      "Multiply A times a column vector",
-      "Read the result as a combination of A's columns",
-      "Add the zero matrix to leave the product unchanged"
+      "Multiplique A por um vetor coluna",
+      "Leia o resultado como uma combinação das colunas de A",
+      "Some a matriz nula para deixar o produto inalterado"
     ]
   },
   {
-    "label": "Square matrices and special types",
-    "section": "Square matrices and special types",
+    "label": "Matrizes quadradas e tipos especiais",
+    "section": "Matrizes quadradas e tipos especiais",
     "subgoals": [
-      "Multiply two diagonal matrices entry by entry",
-      "Track how the transpose reverses factor order",
-      "Spot the identity acting as the multiplicative unit"
+      "Multiplique duas matrizes diagonais entrada por entrada",
+      "Acompanhe como a transposta inverte a ordem dos fatores",
+      "Identifique a identidade atuando como unidade multiplicativa"
     ]
   }
 ]

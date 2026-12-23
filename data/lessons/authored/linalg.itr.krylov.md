@@ -1,21 +1,21 @@
-# Krylov subspaces
+# Subespaços de Krylov
 
-The Krylov subspace of order k is spanned by the first k images of a vector under a matrix. Krylov methods search for approximate solutions inside it.
+O subespaço de Krylov de ordem k é gerado pelas primeiras k imagens de um vetor sob uma matriz. Os métodos de Krylov buscam soluções aproximadas dentro dele.
 
-## Definition
+## Definição
 
-The subspace is spanned by v, Av, A squared v and so on up to A to the k minus one v. Its dimension is at most k and can be smaller when an invariant subspace appears.
+O subespaço é gerado por v, Av, A ao quadrado v e assim por diante até A elevado a k menos um v. Sua dimensão é no máximo k e pode ser menor quando aparece um subespaço invariante.
 
-## Nestedness
+## Encaixe
 
-Each Krylov subspace contains the previous one. The dimensions increase until the sequence becomes dependent, which happens at the degree of the minimal polynomial of v.
+Cada subespaço de Krylov contém o anterior. As dimensões aumentam até que a sequência se torne dependente, o que ocorre no grau do polinômio minimal de v.
 
-## Methods
+## Métodos
 
-Conjugate gradients, GMRES and Arnoldi all build bases of these subspaces. They differ in the inner product and the optimality condition they impose.
+Gradientes conjugados, GMRES e Arnoldi constroem bases desses subespaços. Eles diferem no produto interno e na condição de otimalidade que impõem.
 
-To check your understanding, list the images, nest the subspaces and build a basis.
+Para verificar sua compreensão, liste as imagens, encaixe os subespaços e construa uma base.
 
-Krylov subspaces are the natural search spaces for matrix-free iterative methods.
+Os subespaços de Krylov são os espaços de busca naturais para métodos iterativos sem matriz.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

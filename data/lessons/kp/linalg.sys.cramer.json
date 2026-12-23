@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is Cramer’s rule?",
-    "section": "What is Cramer’s rule?",
+    "label": "O que é a regra de Cramer?",
+    "section": "O que é a regra de Cramer?",
     "subgoals": [
-      "Write x_i as det(A_i)/det(A)",
-      "Check the denominator is nonzero",
-      "Apply to a 2x2 system"
+      "Escrever x_i como det(A_i)/det(A)",
+      "Verificar que o denominador é diferente de zero",
+      "Aplicar a um sistema 2x2"
     ]
   },
   {
-    "label": "Applying Cramer’s Rule",
-    "section": "Applying Cramer’s Rule",
+    "label": "Aplicando a regra de Cramer",
+    "section": "Aplicando a regra de Cramer",
     "subgoals": [
-      "Replace one column with b",
-      "Take the determinant ratio",
-      "Verify in the original equations"
+      "Substituir uma coluna por b",
+      "Calcular a razão entre os determinantes",
+      "Verificar nas equações originais"
     ]
   },
   {
-    "label": "Cramer's rule — practice 3",
+    "label": "Regra de Cramer — prática 3",
     "section": "",
     "subgoals": [
-      "Spot when det(A) is zero",
-      "Fall back to elimination",
-      "Confirm the solution"
+      "Identificar quando det(A) é zero",
+      "Recorrer à eliminação",
+      "Confirmar a solução"
     ]
   }
 ]

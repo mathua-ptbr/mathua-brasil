@@ -1,29 +1,29 @@
 [
   {
-    "label": "Three checks suffice",
-    "section": "The subspace criterion",
+    "label": "Três verificações bastam",
+    "section": "O critério de subespaço",
     "subgoals": [
-      "Test zero membership first",
-      "Test closure under addition",
-      "Test closure under scalar multiplication"
+      "Testar primeiro se o zero pertence",
+      "Testar o fechamento para a adição",
+      "Testar o fechamento para a multiplicação por escalar"
     ]
   },
   {
-    "label": "Homogeneous systems give subspaces",
-    "section": "Solutions of a homogeneous system",
+    "label": "Sistemas homogêneos dão subespaços",
+    "section": "Soluções de um sistema homogêneo",
     "subgoals": [
-      "Check the origin solves Ax = 0",
-      "Push linear combinations through A",
-      "Read dimension as n minus rank"
+      "Verificar que a origem resolve Ax = 0",
+      "Aplicar A a combinações lineares",
+      "Ler a dimensão como n menos o posto"
     ]
   },
   {
-    "label": "Dimensions add minus overlap",
-    "section": "Grassmann's formula",
+    "label": "As dimensões somam menos a interseção",
+    "section": "Fórmula de Grassmann",
     "subgoals": [
-      "Extend the intersection basis both ways",
-      "Union into a basis of the sum",
-      "Subtract the double-counted k"
+      "Estender a base da interseção nos dois sentidos",
+      "Unir em uma base da soma",
+      "Subtrair o k contado duas vezes"
     ]
   }
 ]

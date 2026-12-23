@@ -1,19 +1,19 @@
-# Linear independence
+# Independência linear
 
-## Independent or dependent
+## Independente ou dependente
 
-A set of vectors is linearly independent when no one of them can be written as a combination of the others. Two vectors in the plane are independent exactly when they do not lie along the same line, and three vectors in space are independent exactly when they do not lie in the same plane.
+Um conjunto de vetores é linearmente independente quando nenhum deles pode ser escrito como combinação dos outros. Dois vetores no plano são independentes exatamente quando não estão sobre a mesma reta, e três vetores no espaço são independentes exatamente quando não estão no mesmo plano.
 
-Dependence means the set contains a redundancy: one vector adds no direction that the others did not already provide.
+Dependência significa que o conjunto contém uma redundância: um vetor não acrescenta nenhuma direção que os outros já não forneciam.
 
-## Counting the independent ones
+## Contando os independentes
 
-The number of independent vectors in a set is the dimension of what they span, and it is the rank of the matrix formed by putting them as rows. Three vectors with a rank of two contain two independent directions and one that is a combination of them.
+O número de vetores independentes em um conjunto é a dimensão do que eles geram, e é o posto da matriz formada ao colocá-los como linhas. Três vetores com posto dois contêm duas direções independentes e um que é combinação delas.
 
-The count is what matters rather than which ones, since any maximal independent subset spans the same space.
+O que importa é a contagem, e não quais são, já que qualquer subconjunto independente maximal gera o mesmo espaço.
 
-## Why the count is the dimension
+## Por que a contagem é a dimensão
 
-A space has a dimension when every independent set inside it has at most the same size, and every spanning set has at least that size. The independent sets that reach the maximum are the bases, and they all have the same number of vectors.
+Um espaço tem uma dimensão quando todo conjunto independente dentro dele tem no máximo o mesmo tamanho, e todo conjunto gerador tem no mínimo esse tamanho. Os conjuntos independentes que atingem o máximo são as bases, e todos eles têm o mesmo número de vetores.
 
-That equality is what makes dimension well defined, and it is the reason a basis is a choice rather than a property of the space.
+Essa igualdade é o que faz a dimensão estar bem definida, e é a razão pela qual uma base é uma escolha, e não uma propriedade do espaço.

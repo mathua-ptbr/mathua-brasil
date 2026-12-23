@@ -1,29 +1,29 @@
 [
   {
-    "label": "Basic bound",
-    "section": "Basic bound",
+    "label": "Cota básica",
+    "section": "Limite básico",
     "subgoals": [
-      "Multiply by the inverse",
-      "Bound the error",
-      "Read the residual"
+      "Multiplicar pela inversa",
+      "Limitar o erro",
+      "Ler o resíduo"
     ]
   },
   {
-    "label": "Relative form",
-    "section": "Relative form",
+    "label": "Forma relativa",
+    "section": "Forma relativa",
     "subgoals": [
-      "Divide by the solution",
-      "Introduce the condition",
-      "Compare relative quantities"
+      "Dividir pela solução",
+      "Introduzir o condicionamento",
+      "Comparar grandezas relativas"
     ]
   },
   {
-    "label": "Backward stability",
-    "section": "Backward stability",
+    "label": "Estabilidade reversa",
+    "section": "Estabilidade reversa",
     "subgoals": [
-      "Bound the residual",
-      "Invoke stability",
-      "Explain the accuracy"
+      "Limitar o resíduo",
+      "Invocar a estabilidade",
+      "Explicar a precisão"
     ]
   }
 ]

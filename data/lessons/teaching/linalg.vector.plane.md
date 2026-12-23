@@ -1,31 +1,31 @@
-# Equations of a Plane
+# Equações de um Plano
 
-## A normal vector
+## Um vetor normal
 
-A plane in three-dimensional space is determined by a point on it and a nonzero normal vector perpendicular to it. Every direction vector inside the plane has zero dot product with the normal, which is the geometric source of the plane equation.
+Um plano no espaço tridimensional é determinado por um ponto pertencente a ele e um vetor normal não nulo perpendicular a ele. Todo vetor diretor contido no plano tem produto escalar zero com o vetor normal, o que é a origem geométrica da equação do plano.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear em torno do tema.
 
-- Identify a normal from a plane equation
-- Check that a direction lies in the plane
-- Use the dot product test
+- Identificar um vetor normal a partir da equação de um plano
+- Verificar que uma direção está contida no plano
+- Usar o teste do produto escalar
 
-## Point-normal form
+## Forma ponto-normal
 
-The point-normal form writes the equation as n dot (r - r0) = 0. Expanding the dot product gives an equation of the form ax + by + cz = d, where the coefficients a, b, c are the components of the normal and d is their dot product with the known point.
+A forma ponto-normal escreve a equação como n escalar (r - r0) = 0. Expandindo o produto escalar, obtém-se uma equação da forma ax + by + cz = d, em que os coeficientes a, b, c são as componentes do vetor normal e d é o produto escalar deles com o ponto conhecido.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear em torno do tema.
 
-- Build the equation from a point and normal
-- Evaluate the constant term
-- Test whether a point satisfies the equation
+- Construir a equação a partir de um ponto e um vetor normal
+- Calcular o termo constante
+- Testar se um ponto satisfaz a equação
 
-## Distance from a point
+## Distância de um ponto
 
-The constant term controls how far the plane sits from the origin. The distance from the origin to the plane is the absolute value of d divided by the length of the normal, and intercepts can be found by setting the other coordinates to zero.
+O termo constante controla a que distância o plano se encontra da origem. A distância da origem ao plano é o valor absoluto de d dividido pelo módulo do vetor normal, e as interseções com os eixos podem ser encontradas igualando as outras coordenadas a zero.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear em torno do tema.
 
-- Write the distance formula
-- Compute a distance from the origin
-- Interpret the constant term geometrically
+- Escrever a fórmula da distância
+- Calcular uma distância a partir da origem
+- Interpretar geometricamente o termo constante

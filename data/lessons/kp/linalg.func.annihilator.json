@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Subtract the dimension",
-      "Apply rank-nullity",
-      "Read the codimension"
+      "Subtrair a dimensão",
+      "Aplicar o teorema do posto e da nulidade",
+      "Ler a codimensão"
     ]
   },
   {
-    "label": "Duality",
-    "section": "Duality",
+    "label": "Dualidade",
+    "section": "Dualidade",
     "subgoals": [
-      "Reverse an inclusion",
-      "Take a double annihilator",
-      "Recover the subspace"
+      "Inverter uma inclusão",
+      "Tomar o anulador duplo",
+      "Recuperar o subespaço"
     ]
   },
   {
-    "label": "Orthogonality",
-    "section": "Orthogonality",
+    "label": "Ortogonalidade",
+    "section": "Ortogonalidade",
     "subgoals": [
-      "Identify the complement",
-      "Use the Riesz vector",
-      "Compare dimensions"
+      "Identificar o complemento",
+      "Usar o vetor de Riesz",
+      "Comparar as dimensões"
     ]
   }
 ]

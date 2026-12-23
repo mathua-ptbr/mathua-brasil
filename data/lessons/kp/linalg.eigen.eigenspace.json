@@ -1,29 +1,29 @@
 [
   {
-    "label": "The eigenspace of an eigenvalue",
-    "section": "The Eigenspace of an Eigenvalue",
+    "label": "O autoespaço de um autovalor",
+    "section": "O Autoespaço de um Autovalor",
     "subgoals": [
-      "Write the eigenspace as a null space.",
-      "Find a basis by solving a homogeneous system.",
-      "Explain why the eigenspace is a subspace."
+      "Escrever o autoespaço como um núcleo.",
+      "Encontrar uma base resolvendo um sistema homogêneo.",
+      "Explicar por que o autoespaço é um subespaço."
     ]
   },
   {
-    "label": "Geometric multiplicity",
-    "section": "Geometric Multiplicity",
+    "label": "Multiplicidade geométrica",
+    "section": "Multiplicidade Geométrica",
     "subgoals": [
-      "Compute the dimension of an eigenspace.",
-      "Relate it to the rank of the shifted matrix.",
-      "Show that it is at least one for a true eigenvalue."
+      "Calcular a dimensão de um autoespaço.",
+      "Relacioná-la ao posto da matriz deslocada.",
+      "Mostrar que ela é pelo menos um para um autovalor verdadeiro."
     ]
   },
   {
-    "label": "Algebraic versus geometric multiplicity",
-    "section": "Algebraic versus Geometric Multiplicity",
+    "label": "Multiplicidade algébrica versus geométrica",
+    "section": "Multiplicidade Algébrica versus Geométrica",
     "subgoals": [
-      "Read algebraic multiplicity from the characteristic polynomial.",
-      "Compare it with geometric multiplicity.",
-      "State the diagonalisability criterion."
+      "Ler a multiplicidade algébrica no polinômio característico.",
+      "Compará-la com a multiplicidade geométrica.",
+      "Enunciar o critério de diagonalização."
     ]
   }
 ]

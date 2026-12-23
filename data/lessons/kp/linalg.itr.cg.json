@@ -1,29 +1,29 @@
 [
   {
-    "label": "Directions",
-    "section": "Directions",
+    "label": "Direções",
+    "section": "Direções",
     "subgoals": [
-      "Choose conjugate directions",
-      "Minimise along each",
-      "Preserve earlier directions"
+      "Escolher direções conjugadas",
+      "Minimizar ao longo de cada uma",
+      "Preservar as direções anteriores"
     ]
   },
   {
-    "label": "Short recurrence",
-    "section": "Short recurrence",
+    "label": "Recorrência curta",
+    "section": "Recorrência curta",
     "subgoals": [
-      "Update the residual",
-      "Update the direction",
-      "Keep storage constant"
+      "Atualizar o resíduo",
+      "Atualizar a direção",
+      "Manter o armazenamento constante"
     ]
   },
   {
-    "label": "Finite termination",
-    "section": "Finite termination",
+    "label": "Terminação finita",
+    "section": "Terminação finita",
     "subgoals": [
-      "Bound by n steps",
-      "Handle rounding",
-      "Use a tolerance"
+      "Limitada por n passos",
+      "Tratar arredondamentos",
+      "Usar uma tolerância"
     ]
   }
 ]

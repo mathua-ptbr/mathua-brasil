@@ -1,29 +1,29 @@
 [
   {
-    "label": "The determinant",
-    "section": "The determinant",
+    "label": "O determinante",
+    "section": "O determinante",
     "subgoals": [
-      "Define the determinant",
-      "Read it off a triangular matrix",
-      "State it as a product of eigenvalues"
+      "Definir o determinante",
+      "Lê-lo diretamente de uma matriz triangular",
+      "Enunciá-lo como produto dos autovalores"
     ]
   },
   {
-    "label": "Why it is the product",
-    "section": "Why it is the product",
+    "label": "Por que é o produto",
+    "section": "Por que é o produto",
     "subgoals": [
-      "Use the constant term",
-      "Connect it to the roots",
-      "Check the triangular case"
+      "Usar o termo constante",
+      "Conectá-lo às raízes",
+      "Verificar o caso triangular"
     ]
   },
   {
-    "label": "Both invariants together",
-    "section": "Both invariants together",
+    "label": "Os dois invariantes juntos",
+    "section": "Os dois invariantes juntos",
     "subgoals": [
-      "Use the sum and the product",
-      "Recover an eigenvalue",
-      "Interpret a zero determinant"
+      "Usar a soma e o produto",
+      "Recuperar um autovalor",
+      "Interpretar um determinante nulo"
     ]
   }
 ]

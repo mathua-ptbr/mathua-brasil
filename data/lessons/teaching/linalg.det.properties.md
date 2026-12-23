@@ -1,31 +1,31 @@
-# Properties of Determinants
+# Propriedades dos Determinantes
 
-## Scaling and products
+## Escalonamento e produtos
 
-Determinants respond predictably to row operations. Adding a multiple of one row to another leaves the determinant unchanged, swapping two rows changes its sign, and scaling a single row by k multiplies the determinant by k. Scaling the whole n by n matrix by k multiplies the determinant by k raised to n.
+Os determinantes respondem de forma previsível às operações elementares sobre linhas. Somar um múltiplo de uma linha a outra deixa o determinante inalterado, trocar duas linhas muda o seu sinal, e multiplicar uma única linha por k multiplica o determinante por k. Multiplicar toda a matriz n por n por k multiplica o determinante por k elevado a n.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear em torno do tema.
 
-- Track the effect of scaling one row
-- Use the product rule for determinants
-- Count the dimension exponent when a whole matrix is scaled
+- Acompanhar o efeito de multiplicar uma linha
+- Usar a regra do produto para determinantes
+- Contar o expoente da dimensão quando toda a matriz é multiplicada
 
-## Determinants of inverses
+## Determinantes de inversas
 
-The determinant is multiplicative, so det(AB) = det(A)det(B) for square matrices of the same size. This rule extends to products of several matrices and explains why an inverse has determinant equal to the reciprocal of the original determinant.
+O determinante é multiplicativo, então det(AB) = det(A)det(B) para matrizes quadradas de mesma ordem. Essa regra se estende a produtos de várias matrizes e explica por que uma inversa tem determinante igual ao inverso do determinante original.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear em torno do tema.
 
-- Relate the determinant of an inverse to the original determinant
-- Recognise a nonzero determinant as invertibility
-- Compute a determinant from known factors
+- Relacionar o determinante de uma inversa ao determinante original
+- Reconhecer um determinante não nulo como invertibilidade
+- Calcular um determinante a partir de fatores conhecidos
 
-## Singular matrices
+## Matrizes singulares
 
-A square matrix has determinant zero exactly when its rows or columns are linearly dependent. In that case the matrix is singular and cannot be inverted. A repeated row, a zero row, or a column that is a multiple of another all force the determinant to vanish.
+Uma matriz quadrada tem determinante zero exatamente quando suas linhas ou colunas são linearmente dependentes. Nesse caso, a matriz é singular e não pode ser invertida. Uma linha repetida, uma linha nula ou uma coluna que é múltipla de outra forçam o determinante a se anular.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear em torno do tema.
 
-- Detect a zero determinant
-- Connect a repeated row to singularity
-- Use singularity in a solving argument
+- Detectar um determinante nulo
+- Conectar uma linha repetida à singularidade
+- Usar a singularidade em um argumento de resolução

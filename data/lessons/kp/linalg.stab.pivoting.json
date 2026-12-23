@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partial",
-    "section": "Partial",
+    "label": "Parcial",
+    "section": "Parcial",
     "subgoals": [
-      "Scan the column",
-      "Choose the largest",
-      "Bound the multipliers"
+      "Examinar a coluna",
+      "Escolher o maior",
+      "Limitar os multiplicadores"
     ]
   },
   {
-    "label": "Complete",
-    "section": "Complete",
+    "label": "Completo",
+    "section": "Completo",
     "subgoals": [
-      "Scan the submatrix",
-      "Compare the cost",
-      "Weigh the stability"
+      "Examinar a submatriz",
+      "Comparar o custo",
+      "Avaliar a estabilidade"
     ]
   },
   {
-    "label": "Permutations",
-    "section": "Permutations",
+    "label": "Permutações",
+    "section": "Permutações",
     "subgoals": [
-      "Record the swaps",
-      "Form the permutation",
-      "Solve with P A"
+      "Registrar as trocas",
+      "Formar a permutação",
+      "Resolver com P A"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Rank factorization
+# Fatoração de posto
 
-A rank factorization writes a rank-one matrix as an outer product of two vectors. It exposes the row space and the column space at once.
+Uma fatoração de posto escreve uma matriz de posto um como produto externo de dois vetores. Ela expõe ao mesmo tempo o espaço das linhas e o espaço das colunas.
 
-## Rank-one factorisation
+## Fatoração de posto um
 
-A matrix of the form u times v transpose has rank 1 when both vectors are nonzero. Every entry is the product of a component of u and a component of v. The row space is spanned by v transpose and the column space by u.
+Uma matriz da forma u vezes v transposta tem posto 1 quando ambos os vetores são não nulos. Cada entrada é o produto de uma componente de u e uma componente de v. O espaço das linhas é gerado por v transposta e o espaço das colunas por u.
 
-## Trace
+## Traço
 
-The trace of u v transpose is the dot product of u and v. Only the diagonal entries contribute. The trace is therefore a scalar summary of the two factors.
+O traço de u v transposta é o produto escalar de u e v. Apenas as entradas da diagonal contribuem. O traço é, portanto, um resumo escalar dos dois fatores.
 
-## Sum of entries
+## Soma das entradas
 
-The sum of all entries of u v transpose is the product of the sum of the components of u and the sum of the components of v. This follows by expanding the outer product. It is a quick check on a factorisation.
+A soma de todas as entradas de u v transposta é o produto da soma das componentes de u e da soma das componentes de v. Isso decorre da expansão do produto externo. É uma verificação rápida de uma fatoração.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

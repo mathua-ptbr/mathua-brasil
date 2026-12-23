@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rank-one factorisation",
-    "section": "Rank-one factorisation",
+    "label": "Fatoração de posto um",
+    "section": "Fatoração de posto um",
     "subgoals": [
-      "State the governing relation for rank factorization",
-      "Identify the quantities in the rank-one factorisation step",
-      "Carry out the rank-one factorisation computation"
+      "Enunciar a relação que rege a fatoração de posto",
+      "Identificar as quantidades na etapa de fatoração de posto um",
+      "Realizar o cálculo da fatoração de posto um"
     ]
   },
   {
-    "label": "Trace",
-    "section": "Trace",
+    "label": "Traço",
+    "section": "Traço",
     "subgoals": [
-      "State the governing relation for rank factorization",
-      "Identify the quantities in the trace step",
-      "Carry out the trace computation"
+      "Enunciar a relação que rege a fatoração de posto",
+      "Identificar as quantidades na etapa do traço",
+      "Realizar o cálculo do traço"
     ]
   },
   {
-    "label": "Sum of entries",
-    "section": "Sum of entries",
+    "label": "Soma das entradas",
+    "section": "Soma das entradas",
     "subgoals": [
-      "State the governing relation for rank factorization",
-      "Identify the quantities in the sum of entries step",
-      "Carry out the sum of entries computation"
+      "Enunciar a relação que rege a fatoração de posto",
+      "Identificar as quantidades na etapa da soma das entradas",
+      "Realizar o cálculo da soma das entradas"
     ]
   }
 ]

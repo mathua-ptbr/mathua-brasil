@@ -1,17 +1,17 @@
-# The Condition Number
+# O Número de Condição
 
-**Condition number:** For an invertible matrix, the condition number is $\kappa(A) = \sigma_{\max}/\sigma_{\min}$, the ratio of the largest singular value to the smallest. It measures how much the matrix can stretch one direction relative to another.
+**Número de condição:** Para uma matriz invertível, o número de condição é $\kappa(A) = \sigma_{\max}/\sigma_{\min}$, a razão entre o maior valor singular e o menor. Ele mede o quanto a matriz pode esticar uma direção em relação a outra.
 
-## How much a matrix can stretch
+## O quanto uma matriz pode esticar
 
-Singular values are the lengths of the semi-axes of the image of the unit ball. A condition number near 1 means the matrix distorts all directions about equally; a large condition number means some directions are stretched far more than others, so the matrix is close to singular.
+Os valores singulares são os comprimentos dos semieixos da imagem da bola unitária. Um número de condição próximo de 1 significa que a matriz distorce todas as direções de forma aproximadamente igual; um número de condição grande significa que algumas direções são esticadas muito mais do que outras, de modo que a matriz está próxima de ser singular.
 
-## Worked: condition numbers from singular values
+## Resolvido: números de condição a partir dos valores singulares
 
-1. Singular values 10 and 2 give $\kappa = 10/2 = 5$.
-2. Singular values 5 and 0.5 give $\kappa = 5/0.5 = 10$.
-3. Equal singular values 9 and 9 give $\kappa = 1$, the best possible conditioning.
+1. Valores singulares 10 e 2 dão $\kappa = 10/2 = 5$.
+2. Valores singulares 5 e 0,5 dão $\kappa = 5/0,5 = 10$.
+3. Valores singulares iguais 9 e 9 dão $\kappa = 1$, o melhor condicionamento possível.
 
-## Why conditioning matters
+## Por que o condicionamento importa
 
-Solving $Ax = b$ can amplify errors by roughly the condition number: a relative error in $b$ may produce a relative error up to $\kappa$ times as large in $x$. A large condition number means digits are lost, so the answer is sensitive to rounding and measurement noise. This is why the SVD is used to diagnose a nearly singular system before solving it.
+Resolver $Ax = b$ pode amplificar erros aproximadamente pelo número de condição: um erro relativo em $b$ pode produzir um erro relativo até $\kappa$ vezes maior em $x$. Um número de condição grande significa que dígitos são perdidos, de modo que a resposta é sensível a arredondamentos e ruído de medição. É por isso que a SVD é usada para diagnosticar um sistema quase singular antes de resolvê-lo.

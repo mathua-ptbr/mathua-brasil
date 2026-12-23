@@ -1,29 +1,29 @@
 [
   {
-    "label": "Existence",
-    "section": "Existence",
+    "label": "Existência",
+    "section": "Existência",
     "subgoals": [
-      "Read coefficients",
-      "Build the vector",
-      "Verify the pairing"
+      "Ler os coeficientes",
+      "Construir o vetor",
+      "Verificar o emparelhamento"
     ]
   },
   {
-    "label": "Uniqueness",
-    "section": "Uniqueness",
+    "label": "Unicidade",
+    "section": "Unicidade",
     "subgoals": [
-      "Assume two vectors",
-      "Pair with the difference",
-      "Conclude equality"
+      "Supor dois vetores",
+      "Emparelhar com a diferença",
+      "Concluir a igualdade"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Track conjugation",
-      "Derive the normal equations",
-      "Construct adjoints"
+      "Acompanhar a conjugação",
+      "Deduzir as equações normais",
+      "Construir as adjuntas"
     ]
   }
 ]

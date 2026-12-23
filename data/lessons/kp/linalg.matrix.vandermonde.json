@@ -1,29 +1,29 @@
 [
   {
-    "label": "Determinant",
-    "section": "Determinant",
+    "label": "Determinante",
+    "section": "Determinante",
     "subgoals": [
-      "State the governing relation for vandermonde matrices",
-      "Identify the quantities in the determinant step",
-      "Carry out the determinant computation"
+      "Enunciar a relação que rege as matrizes de Vandermonde",
+      "Identificar as quantidades na etapa do determinante",
+      "Realizar o cálculo do determinante"
     ]
   },
   {
-    "label": "Entries",
-    "section": "Entries",
+    "label": "Entradas",
+    "section": "Entradas",
     "subgoals": [
-      "State the governing relation for vandermonde matrices",
-      "Identify the quantities in the entries step",
-      "Carry out the entries computation"
+      "Enunciar a relação que rege as matrizes de Vandermonde",
+      "Identificar as quantidades na etapa das entradas",
+      "Realizar o cálculo das entradas"
     ]
   },
   {
-    "label": "Rank",
-    "section": "Rank",
+    "label": "Posto",
+    "section": "Posto",
     "subgoals": [
-      "State the governing relation for vandermonde matrices",
-      "Identify the quantities in the rank step",
-      "Carry out the rank computation"
+      "Enunciar a relação que rege as matrizes de Vandermonde",
+      "Identificar as quantidades na etapa do posto",
+      "Realizar o cálculo do posto"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Matrix norms
+# Normas de matrizes
 
-A matrix norm measures the size of a matrix. The 1-norm and infinity norm are maximum absolute column and row sums, and the Frobenius norm is the Euclidean length of all entries.
+Uma norma de matriz mede o tamanho de uma matriz. A norma 1 e a norma infinito são, respectivamente, a maior soma absoluta das colunas e das linhas, e a norma de Frobenius é o comprimento euclidiano de todas as entradas.
 
-## The 1-norm
+## A norma 1
 
-The induced 1-norm is the largest absolute column sum. Add the absolute values down each column and take the maximum. It measures how much the matrix can stretch a vector in the 1-norm.
+A norma 1 induzida é a maior soma absoluta das colunas. Some os valores absolutos de cada coluna e tome o máximo. Ela mede o quanto a matriz pode esticar um vetor na norma 1.
 
-## The infinity norm
+## A norma infinito
 
-The induced infinity norm is the largest absolute row sum. Add the absolute values across each row and take the maximum. It is the natural norm for bounded componentwise input.
+A norma infinito induzida é a maior soma absoluta das linhas. Some os valores absolutos de cada linha e tome o máximo. É a norma natural para entradas limitadas componente a componente.
 
-## The Frobenius norm
+## A norma de Frobenius
 
-The Frobenius norm squares every entry, adds the squares and takes the square root. Its square is the sum of the squared entries. It is the Euclidean norm on the matrix viewed as a long vector.
+A norma de Frobenius eleva ao quadrado cada entrada, soma os quadrados e extrai a raiz quadrada. Seu quadrado é a soma dos quadrados das entradas. É a norma euclidiana sobre a matriz vista como um vetor longo.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

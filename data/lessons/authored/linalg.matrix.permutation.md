@@ -1,17 +1,17 @@
-# Permutation matrices
+# Matrizes de permutação
 
-A permutation matrix has exactly one 1 in each row and column. Multiplying by it permutes coordinates, and its determinant is the sign of the permutation.
+Uma matriz de permutação tem exatamente um 1 em cada linha e em cada coluna. Multiplicar por ela permuta as coordenadas, e seu determinante é o sinal da permutação.
 
-## The permutation-matrix shape
+## A forma da matriz de permutação
 
-Start with the identity and permute its rows. The result has one 1 in each row and column and zeros elsewhere. It is an orthogonal matrix, so its inverse is its transpose.
+Comece com a matriz identidade e permute suas linhas. O resultado tem um 1 em cada linha e em cada coluna e zeros nas demais posições. É uma matriz ortogonal, então sua inversa é sua transposta.
 
-## Sign and inversions
+## Sinal e inversões
 
-The determinant of a permutation matrix is plus or minus 1. It is plus when the number of inversions is even and minus when the number is odd. An inversion is a pair of positions whose values are out of order.
+O determinante de uma matriz de permutação é mais ou menos 1. É mais quando o número de inversões é par e menos quando o número é ímpar. Uma inversão é um par de posições cujos valores estão fora de ordem.
 
-## Acting on a vector
+## Agindo sobre um vetor
 
-Multiplying a permutation matrix by a vector reorders the vector's entries. The new i-th entry is the entry at the position named by the permutation. The operation is a relabelling, not a linear combination.
+Multiplicar uma matriz de permutação por um vetor reordena as entradas do vetor. A nova i-ésima entrada é a entrada na posição indicada pela permutação. A operação é uma reetiquetagem, não uma combinação linear.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, para que os três movimentos permaneçam conectados.

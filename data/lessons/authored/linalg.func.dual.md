@@ -1,21 +1,21 @@
-# The dual space
+# O espaço dual
 
-The dual space consists of all linear functionals on a vector space. It has the same finite dimension, but its elements are covectors rather than vectors.
+O espaço dual é formado por todos os funcionais lineares sobre um espaço vetorial. Ele tem a mesma dimensão finita, mas seus elementos são covetores, e não vetores.
 
-## Dimension
+## Dimensão
 
-A finite-dimensional space and its dual have equal dimension. The dual basis pairs each functional with one basis vector and annihilates the others.
+Um espaço de dimensão finita e seu dual têm dimensão igual. A base dual associa cada funcional a um vetor da base e anula os demais.
 
-## Pairing
+## Pareamento
 
-Evaluation is a bilinear pairing between the space and its dual. In coordinates it is the dot product of a row vector with a column vector.
+A avaliação é um pareamento bilinear entre o espaço e seu dual. Em coordenadas, é o produto escalar de um vetor linha por um vetor coluna.
 
-## Double dual
+## Duplo dual
 
-The double dual has the same dimension again. The canonical map into it is injective, and in finite dimension it is an isomorphism.
+O duplo dual tem novamente a mesma dimensão. A aplicação canônica nele é injetora e, em dimensão finita, é um isomorfismo.
 
-To check your understanding, match the dimension, evaluate a functional and map into the double dual.
+Para verificar sua compreensão, relacione a dimensão, calcule o valor de um funcional e faça a aplicação no duplo dual.
 
-The dual space is where coordinates live, which is why row vectors and column vectors behave differently.
+O espaço dual é onde vivem as coordenadas, e é por isso que vetores linha e vetores coluna se comportam de maneira diferente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,19 +1,19 @@
-# Hadamard products
+# Produtos de Hadamard
 
-The Hadamard product multiplies matrices entry by entry. It is not the usual matrix product and it does not mix rows and columns.
+O produto de Hadamard multiplica matrizes entrada por entrada. Ele não é o produto usual de matrizes e não mistura linhas e colunas.
 
-## Entrywise product
+## Produto entrada por entrada
 
-The Hadamard product of A and B has entry A sub i j times B sub i j. The matrices must have the same shape. Each output entry depends only on the two entries in the same position.
+O produto de Hadamard de A e B tem entrada A sub i j vezes B sub i j. As matrizes devem ter a mesma forma. Cada entrada do resultado depende apenas das duas entradas na mesma posição.
 
-## Trace
+## Traço
 
-The trace of a Hadamard product adds the products of the diagonal entries. Off-diagonal entries do not contribute. The trace is therefore a sum of pairwise products along the diagonal.
+O traço de um produto de Hadamard soma os produtos das entradas da diagonal. As entradas fora da diagonal não contribuem. O traço é, portanto, uma soma de produtos dois a dois ao longo da diagonal.
 
-## Sum of entries
+## Soma das entradas
 
-The sum of all entries of a Hadamard product is the sum of the pairwise products. It can be computed directly from the two matrices. The operation is commutative and distributive over addition.
+A soma de todas as entradas de um produto de Hadamard é a soma dos produtos dois a dois. Ela pode ser calculada diretamente a partir das duas matrizes. A operação é comutativa e distributiva em relação à adição.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

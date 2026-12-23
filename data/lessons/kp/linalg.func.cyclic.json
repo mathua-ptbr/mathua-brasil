@@ -1,29 +1,29 @@
 [
   {
-    "label": "Generation",
-    "section": "Generation",
+    "label": "Geração",
+    "section": "Geração",
     "subgoals": [
-      "Iterate the map",
-      "Take the span",
-      "Stop at dependence"
+      "Iterar a aplicação",
+      "Tomar o subespaço gerado",
+      "Parar na dependência"
     ]
   },
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Find the first relation",
-      "Read its degree",
-      "Match the dimension"
+      "Encontrar a primeira relação",
+      "Ler seu grau",
+      "Igualar à dimensão"
     ]
   },
   {
-    "label": "Companion block",
-    "section": "Companion block",
+    "label": "Bloco companheiro",
+    "section": "Bloco companheiro",
     "subgoals": [
-      "Write the block",
-      "Recognise the companion form",
-      "Assemble the rational form"
+      "Escrever o bloco",
+      "Reconhecer a forma companheira",
+      "Montar a forma racional"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Matrix powers
+# Potências de matrizes
 
-A matrix power multiplies a matrix by itself repeatedly. Powers reveal nilpotence, idempotence and the long-run behaviour of a linear process.
+Uma potência de matriz multiplica uma matriz por ela mesma repetidamente. As potências revelam nilpotência, idempotência e o comportamento de longo prazo de um processo linear.
 
-## Multiplying a matrix by itself
+## Multiplicando uma matriz por ela mesma
 
-The square of a matrix is the product of the matrix with itself. The entry in row i and column j is the dot product of row i with column j. Matrix multiplication is not commutative, so the order of the factors matters.
+O quadrado de uma matriz é o produto da matriz por ela mesma. A entrada na linha i e coluna j é o produto escalar da linha i com a coluna j. A multiplicação de matrizes não é comutativa, então a ordem dos fatores importa.
 
-## The trace of a power
+## O traço de uma potência
 
-The trace of a matrix is the sum of its diagonal entries. For a power, compute the power first and then add the diagonal. The trace is invariant under cyclic permutations of a product.
+O traço de uma matriz é a soma de suas entradas diagonais. Para uma potência, calcule primeiro a potência e depois some a diagonal. O traço é invariante sob permutações cíclicas de um produto.
 
-## Higher powers
+## Potências maiores
 
-Repeated multiplication gives A cubed, A to the fourth and so on. A pattern often appears after the second or third power. The pattern is the fastest route for a large exponent.
+A multiplicação repetida dá A ao cubo, A à quarta potência e assim por diante. Um padrão frequentemente aparece após a segunda ou terceira potência. O padrão é o caminho mais rápido para um expoente grande.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, para que os três movimentos permaneçam conectados.

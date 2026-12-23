@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Sum over matchings",
-      "Apply the sign rule",
-      "Require even order"
+      "Somar sobre os emparelhamentos",
+      "Aplicar a regra de sinais",
+      "Exigir ordem par"
     ]
   },
   {
-    "label": "Terms",
-    "section": "Terms",
+    "label": "Termos",
+    "section": "Termos",
     "subgoals": [
-      "Count matchings",
-      "Compute (2m-1)!!",
-      "Check the order-four case"
+      "Contar os emparelhamentos",
+      "Calcular (2m-1)!!",
+      "Verificar o caso de ordem quatro"
     ]
   },
   {
-    "label": "Square",
-    "section": "Square",
+    "label": "Quadrado",
+    "section": "Quadrado",
     "subgoals": [
-      "Relate to the determinant",
-      "Square the value",
-      "Use alternating symmetry"
+      "Relacionar com o determinante",
+      "Elevar o valor ao quadrado",
+      "Usar a simetria alternada"
     ]
   }
 ]

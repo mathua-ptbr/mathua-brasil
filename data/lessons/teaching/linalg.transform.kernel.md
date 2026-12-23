@@ -1,19 +1,19 @@
-# Kernel and Image
+# Núcleo e imagem
 
-**Kernel and image:** For a linear map $T: V \to W$, the kernel is $\{v \in V : T(v) = 0\}$ and the image is $\{T(v) : v \in V\}$. The kernel is a subspace of the domain, the image is a subspace of the codomain, and rank-nullity ties their dimensions together.
+**Núcleo e imagem:** Para uma transformação linear $T: V \to W$, o núcleo é $\{v \in V : T(v) = 0\}$ e a imagem é $\{T(v) : v \in V\}$. O núcleo é um subespaço do domínio, a imagem é um subespaço do contradomínio, e o teorema do posto e da nulidade relaciona suas dimensões.
 
-## What maps to zero
+## O que é levado a zero
 
-The kernel collects the directions the map collapses. A nonzero kernel vector means two different inputs share an output, so the map is not injective. The image collects the outputs that are actually reached, so its dimension is the rank of the map.
+O núcleo reúne as direções que a transformação colapsa. Um vetor não nulo no núcleo significa que duas entradas diferentes compartilham a mesma saída, logo a transformação não é injetora. A imagem reúne as saídas que são efetivamente atingidas, então sua dimensão é o posto da transformação.
 
-## Worked: kernel dimension by rank
+## Resolvido: dimensão do núcleo pelo posto
 
-1. Take $A = [[1, 2], [2, 4]]$. The second row is twice the first, so the rank is 1.
-2. Rank-nullity gives nullity $2 - 1 = 1$: the vector $(2, -1)$ maps to zero.
-3. Take $A = [[1, 0, 0], [0, 1, 0]]$ from $\mathbb{R}^3$ to $\mathbb{R}^2$. The rank is 2, so the nullity is $3 - 2 = 1$: the third coordinate is free.
+1. Tome $A = [[1, 2], [2, 4]]$. A segunda linha é o dobro da primeira, então o posto é 1.
+2. O teorema do posto e da nulidade dá nulidade $2 - 1 = 1$: o vetor $(2, -1)$ é levado a zero.
+3. Tome $A = [[1, 0, 0], [0, 1, 0]]$ de $\mathbb{R}^3$ em $\mathbb{R}^2$. O posto é 2, então a nulidade é $3 - 2 = 1$: a terceira coordenada é livre.
 
-So the kernel dimension is the number of free variables after elimination, and the rank is the number of pivots.
+Assim, a dimensão do núcleo é o número de variáveis livres após o escalonamento, e o posto é o número de pivôs.
 
-## Image, rank and injectivity
+## Imagem, posto e injetividade
 
-The image of a matrix map is its column space, whose dimension is the rank. A linear map is injective exactly when its kernel is the zero subspace, because $T(u) = T(v)$ is the same as $T(u - v) = 0$. For a map from an $n$-dimensional space, rank-nullity says $\dim\ker T + \operatorname{rank} T = n$, so the kernel measures exactly how much of the domain is lost.
+A imagem de uma transformação matricial é o seu espaço coluna, cuja dimensão é o posto. Uma transformação linear é injetora exatamente quando seu núcleo é o subespaço nulo, pois $T(u) = T(v)$ é o mesmo que $T(u - v) = 0$. Para uma transformação de um espaço de dimensão $n$, o teorema do posto e da nulidade diz que $\dim\ker T + \operatorname{rank} T = n$, então o núcleo mede exatamente quanto do domínio é perdido.

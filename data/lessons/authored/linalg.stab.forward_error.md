@@ -1,21 +1,21 @@
-# Forward error
+# Erro direto
 
-Forward error measures the distance between a computed answer and the exact answer. It is the quantity a user cares about, but it is usually the hardest to bound.
+O erro direto mede a distância entre uma resposta calculada e a resposta exata. É a quantidade com que o usuário se importa, mas geralmente é a mais difícil de limitar.
 
-## Absolute
+## Absoluto
 
-The absolute forward error is the norm of the difference between the computed and exact vectors. It carries the units of the answer.
+O erro direto absoluto é a norma da diferença entre os vetores calculado e exato. Ele carrega as unidades da resposta.
 
-## Relative
+## Relativo
 
-The relative forward error divides by the norm of the exact answer. It is dimensionless and is the natural target when the scale is unknown.
+O erro direto relativo divide pela norma da resposta exata. Ele é adimensional e é o alvo natural quando a escala é desconhecida.
 
-## Bound
+## Limite
 
-The relative error is bounded by the condition number times the relative backward error. This factorisation separates the problem from the algorithm.
+O erro relativo é limitado pelo número de condição multiplicado pelo erro reverso relativo. Essa fatoração separa o problema do algoritmo.
 
-To check your understanding, subtract the vectors, divide by the answer and multiply by the condition number.
+Para verificar seu entendimento, subtraia os vetores, divida pela resposta e multiplique pelo número de condição.
 
-Forward error is what the user sees, and the condition number explains why it can be large.
+O erro direto é o que o usuário vê, e o número de condição explica por que ele pode ser grande.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

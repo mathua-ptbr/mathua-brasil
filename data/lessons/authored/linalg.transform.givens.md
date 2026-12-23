@@ -1,19 +1,19 @@
-# Givens rotations
+# Rotações de Givens
 
-A Givens rotation rotates a plane by an angle with a prescribed cosine and sine. It is used to introduce zeros one entry at a time.
+Uma rotação de Givens gira um plano por um ângulo com cosseno e seno prescritos. Ela é usada para introduzir zeros uma entrada por vez.
 
-## Rotation matrix
+## Matriz de rotação
 
-A 2x2 Givens rotation has cosine c and sine s on the diagonal and minus s and s off the diagonal. Its determinant is c squared plus s squared, which is 1. The matrix is orthogonal.
+Uma rotação de Givens 2x2 tem cosseno c e seno s na diagonal e menos s e s fora da diagonal. Seu determinante é c ao quadrado mais s ao quadrado, que é 1. A matriz é ortogonal.
 
-## Scaling the matrix
+## Escalando a matriz
 
-Multiplying the rotation by a common denominator clears the fractions. The (2,1) entry becomes the sine numerator. Scaling does not change the rotation, only the representation.
+Multiplicar a rotação por um denominador comum elimina as frações. A entrada (2,1) torna-se o numerador do seno. A escala não altera a rotação, apenas a representação.
 
-## Rotating a vector
+## Rotacionando um vetor
 
-The first component of G times (x,y) is c x minus s y. Multiplying by the common denominator clears the fraction. The result is an integer when the data are chosen from a Pythagorean triple.
+A primeira componente de G vezes (x,y) é c x menos s y. Multiplicar pelo denominador comum elimina a fração. O resultado é um número inteiro quando os dados são escolhidos a partir de um terno pitagórico.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

@@ -1,17 +1,17 @@
-# The matrix determinant lemma
+# O lema do determinante de matrizes
 
-The matrix determinant lemma updates a determinant after adding a rank-one term. It reduces a large determinant to a scalar correction.
+O lema do determinante de matrizes atualiza um determinante após adicionar um termo de posto um. Ele reduz um determinante grande a uma correção escalar.
 
-## The lemma
+## O lema
 
-For an invertible A, the determinant of A plus u v transpose is det A times 1 plus v transpose A inverse u. The scalar v transpose A inverse u is the only new quantity. The lemma is the rank-one case of the Weinstein-Aronszajn identity.
+Para uma matriz A invertível, o determinante de A mais u v transposta é det A vezes 1 mais v transposta A inversa u. O escalar v transposta A inversa u é a única quantidade nova. O lema é o caso de posto um da identidade de Weinstein-Aronszajn.
 
-## Determinant update
+## Atualização do determinante
 
-Compute the scalar first and then multiply by the original determinant. The result can be zero even when A is invertible. A zero result means the rank-one update destroyed invertibility.
+Calcule o escalar primeiro e depois multiplique pelo determinante original. O resultado pode ser zero mesmo quando A é invertível. Um resultado zero significa que a atualização de posto um destruiu a invertibilidade.
 
-## Change in determinant
+## Variação do determinante
 
-The change in the determinant is det A times the scalar. This is often easier to read than the new determinant itself. It separates the effect of the update from the size of the original matrix.
+A variação do determinante é det A vezes o escalar. Isso costuma ser mais fácil de ler do que o novo determinante em si. Separa o efeito da atualização do tamanho da matriz original.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

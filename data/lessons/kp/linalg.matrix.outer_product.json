@@ -1,29 +1,29 @@
 [
   {
-    "label": "The outer-product formula",
-    "section": "The outer-product formula",
+    "label": "A fórmula do produto externo",
+    "section": "A fórmula do produto externo",
     "subgoals": [
-      "State the governing relation for outer products",
-      "Identify the quantities in the outer products step",
-      "Carry out the outer products computation"
+      "Enunciar a relação que rege os produtos externos",
+      "Identificar as grandezas na etapa do produto externo",
+      "Realizar o cálculo do produto externo"
     ]
   },
   {
-    "label": "Trace",
-    "section": "Trace",
+    "label": "Traço",
+    "section": "Traço",
     "subgoals": [
-      "State the governing relation for outer products",
-      "Identify the quantities in the trace step",
-      "Carry out the trace computation"
+      "Enunciar a relação que rege os produtos externos",
+      "Identificar as grandezas na etapa do traço",
+      "Realizar o cálculo do traço"
     ]
   },
   {
-    "label": "Rank",
-    "section": "Rank",
+    "label": "Posto",
+    "section": "Posto",
     "subgoals": [
-      "State the governing relation for outer products",
-      "Identify the quantities in the rank step",
-      "Carry out the rank computation"
+      "Enunciar a relação que rege os produtos externos",
+      "Identificar as grandezas na etapa do posto",
+      "Realizar o cálculo do posto"
     ]
   }
 ]

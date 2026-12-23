@@ -1,29 +1,29 @@
 [
   {
-    "label": "The lemma",
-    "section": "The lemma",
+    "label": "O lema",
+    "section": "O lema",
     "subgoals": [
-      "State the governing relation for the matrix determinant lemma",
-      "Identify the quantities in the the lemma step",
-      "Carry out the the lemma computation"
+      "Enunciar a relação que rege o lema do determinante de matrizes",
+      "Identificar as grandezas na etapa do lema",
+      "Executar o cálculo da etapa do lema"
     ]
   },
   {
-    "label": "Determinant update",
-    "section": "Determinant update",
+    "label": "Atualização do determinante",
+    "section": "Atualização do determinante",
     "subgoals": [
-      "State the governing relation for the matrix determinant lemma",
-      "Identify the quantities in the determinant update step",
-      "Carry out the determinant update computation"
+      "Enunciar a relação que rege o lema do determinante de matrizes",
+      "Identificar as grandezas na etapa de atualização do determinante",
+      "Executar o cálculo da atualização do determinante"
     ]
   },
   {
-    "label": "Change in determinant",
-    "section": "Change in determinant",
+    "label": "Variação do determinante",
+    "section": "Variação do determinante",
     "subgoals": [
-      "State the governing relation for the matrix determinant lemma",
-      "Identify the quantities in the change in determinant step",
-      "Carry out the change in determinant computation"
+      "Enunciar a relação que rege o lema do determinante de matrizes",
+      "Identificar as grandezas na etapa de variação do determinante",
+      "Executar o cálculo da variação do determinante"
     ]
   }
 ]

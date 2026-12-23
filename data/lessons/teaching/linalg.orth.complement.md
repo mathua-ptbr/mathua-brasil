@@ -1,19 +1,19 @@
-# Orthogonal Complements
+# Complementos Ortogonais
 
-**Orthogonal complement:** For a subspace $U$ of an inner-product space $V$, the orthogonal complement $U^\perp$ is the set of vectors orthogonal to every vector of $U$. It is a subspace, it meets $U$ only at the zero vector, and together they span $V$.
+**Complemento ortogonal:** Para um subespaço $U$ de um espaço com produto interno $V$, o complemento ortogonal $U^\perp$ é o conjunto de vetores ortogonais a todo vetor de $U$. É um subespaço, intersecta $U$ apenas no vetor nulo e, juntos, geram $V$.
 
-## Vectors orthogonal to a whole subspace
+## Vetores ortogonais a todo um subespaço
 
-Checking orthogonality to a spanning set is enough: if $v$ is orthogonal to each basis vector of $U$, it is orthogonal to every linear combination. In $\mathbb{R}^n$ this turns into a homogeneous linear system whose solutions form $U^\perp$.
+Verificar a ortogonalidade em relação a um conjunto gerador é suficiente: se $v$ é ortogonal a cada vetor da base de $U$, então é ortogonal a toda combinação linear. Em $\mathbb{R}^n$, isso se transforma em um sistema linear homogêneo cujas soluções formam $U^\perp$.
 
-## Worked: complements in R^3
+## Resolvido: complementos em R^3
 
-1. Let $U$ be the line spanned by $(1,0,0)$.
-2. A vector $(x,y,z)$ is orthogonal to it exactly when $x = 0$.
-3. Those vectors form the $yz$-plane, of dimension 2.
+1. Seja $U$ a reta gerada por $(1,0,0)$.
+2. Um vetor $(x,y,z)$ é ortogonal a ela exatamente quando $x = 0$.
+3. Esses vetores formam o plano $yz$, de dimensão 2.
 
-For the plane $x + y + z = 0$, the orthogonal complement is the normal line spanned by $(1,1,1)$, of dimension 1.
+Para o plano $x + y + z = 0$, o complemento ortogonal é a reta normal gerada por $(1,1,1)$, de dimensão 1.
 
-## Dimension and direct sums
+## Dimensão e somas diretas
 
-Every vector splits uniquely as $u + u^\perp$ with $u \in U$ and $u^\perp \in U^\perp$, so $V = U \oplus U^\perp$. Taking dimensions gives $\dim U + \dim U^\perp = \dim V$, the identity behind projection and least squares. In $\mathbb{R}^n$ the double complement returns the original subspace: $(U^\perp)^\perp = U$.
+Todo vetor se decompõe de forma única como $u + u^\perp$, com $u \in U$ e $u^\perp \in U^\perp$, de modo que $V = U \oplus U^\perp$. Tomando dimensões, obtém-se $\dim U + \dim U^\perp = \dim V$, a identidade por trás da projeção e dos mínimos quadrados. Em $\mathbb{R}^n$, o complemento duplo retorna o subespaço original: $(U^\perp)^\perp = U$.

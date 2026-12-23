@@ -1,21 +1,21 @@
-# Machine epsilon
+# Épsilon de máquina
 
-Machine epsilon is the gap between one and the next representable floating-point number. It sets the scale of rounding errors in every operation.
+O épsilon de máquina é a diferença entre um e o próximo número de ponto flutuante representável. Ele define a escala dos erros de arredondamento em cada operação.
 
-## Value
+## Valor
 
-In double precision the significand has fifty-three bits, so the gap at one is two to the minus fifty-two. The unit roundoff is half that gap.
+Em precisão dupla, o significando tem cinquenta e três bits, então a diferença em um é dois elevado a menos cinquenta e dois. O erro de arredondamento unitário é metade dessa diferença.
 
-## Digits
+## Dígitos
 
-Machine epsilon corresponds to about sixteen decimal digits. Every subtraction can lose digits in proportion to cancellation.
+O épsilon de máquina corresponde a cerca de dezesseis dígitos decimais. Toda subtração pode perder dígitos em proporção ao cancelamento.
 
-## Arithmetic
+## Aritmética
 
-The relative error of a single rounded operation is bounded by the unit roundoff. Longer computations accumulate these bounds.
+O erro relativo de uma única operação arredondada é limitado pelo erro de arredondamento unitário. Cálculos mais longos acumulam esses limites.
 
-To check your understanding, count significand bits, convert to decimals and bound one operation.
+Para verificar seu entendimento, conte os bits do significando, converta para decimais e limite uma operação.
 
-Machine epsilon is the exchange rate between arithmetic operations and lost accuracy.
+O épsilon de máquina é a taxa de câmbio entre operações aritméticas e precisão perdida.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

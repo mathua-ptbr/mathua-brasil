@@ -1,29 +1,29 @@
 [
   {
-    "label": "Splitting",
-    "section": "Splitting",
+    "label": "Decomposição",
+    "section": "Separação",
     "subgoals": [
-      "Separate the diagonal",
-      "Apply the remainder",
-      "Write the iteration matrix"
+      "Separar a diagonal",
+      "Aplicar o resto",
+      "Escrever a matriz de iteração"
     ]
   },
   {
-    "label": "Updates",
-    "section": "Updates",
+    "label": "Atualizações",
+    "section": "Atualizações",
     "subgoals": [
-      "Sweep the coordinates",
-      "Keep old values",
-      "Count the work"
+      "Percorrer as coordenadas",
+      "Manter os valores antigos",
+      "Contar o trabalho"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Compute the spectral radius",
-      "Test diagonal dominance",
-      "Predict convergence"
+      "Calcular o raio espectral",
+      "Testar a dominância diagonal",
+      "Prever a convergência"
     ]
   }
 ]

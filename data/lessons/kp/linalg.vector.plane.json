@@ -1,29 +1,29 @@
 [
   {
-    "label": "A normal vector",
-    "section": "A normal vector",
+    "label": "Um vetor normal",
+    "section": "Um vetor normal",
     "subgoals": [
-      "Identify a normal from a plane equation",
-      "Check that a direction lies in the plane",
-      "Use the dot product test"
+      "Identificar uma normal a partir da equação de um plano",
+      "Verificar que uma direção está contida no plano",
+      "Usar o teste do produto escalar"
     ]
   },
   {
-    "label": "Point-normal form",
-    "section": "Point-normal form",
+    "label": "Forma ponto-normal",
+    "section": "Forma ponto-normal",
     "subgoals": [
-      "Build the equation from a point and normal",
-      "Evaluate the constant term",
-      "Test whether a point satisfies the equation"
+      "Construir a equação a partir de um ponto e uma normal",
+      "Calcular o termo constante",
+      "Testar se um ponto satisfaz a equação"
     ]
   },
   {
-    "label": "Distance from a point",
-    "section": "Distance from a point",
+    "label": "Distância de um ponto",
+    "section": "Distância de um ponto",
     "subgoals": [
-      "Write the distance formula",
-      "Compute a distance from the origin",
-      "Interpret the constant term geometrically"
+      "Escrever a fórmula da distância",
+      "Calcular a distância a partir da origem",
+      "Interpretar geometricamente o termo constante"
     ]
   }
 ]

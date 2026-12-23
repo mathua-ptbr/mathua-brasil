@@ -1,21 +1,21 @@
-# Wedge products of vectors
+# Produtos wedge de vetores
 
-The wedge product combines vectors into alternating multivectors. A wedge of k vectors is nonzero exactly when they are linearly independent.
+O produto wedge combina vetores em multivectores alternados. Um wedge de k vetores é não nulo exatamente quando eles são linearmente independentes.
 
-## Construction
+## Construção
 
-The wedge product is bilinear and alternating. In coordinates the components of a wedge are the minors of the matrix whose columns are the vectors.
+O produto wedge é bilinear e alternado. Em coordenadas, as componentes de um wedge são os menores da matriz cujas colunas são os vetores.
 
-## Independence
+## Independência
 
-A wedge of k vectors vanishes exactly when the vectors are dependent. The top wedge in dimension n therefore detects a basis.
+Um wedge de k vetores se anula exatamente quando os vetores são dependentes. O wedge de topo em dimensão n, portanto, detecta uma base.
 
-## Grading
+## Graduação
 
-The k-th exterior power has dimension C(n,k). Its basis is indexed by k-element subsets of a basis of the original space.
+A k-ésima potência exterior tem dimensão C(n,k). Sua base é indexada por subconjuntos de k elementos de uma base do espaço original.
 
-To check your understanding, expand a wedge, detect dependence and count k-subsets.
+Para verificar sua compreensão, expanda um wedge, detecte dependência e conte os subconjuntos de k elementos.
 
-The wedge product packages determinants into a graded algebra.
+O produto wedge empacota determinantes em uma álgebra graduada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

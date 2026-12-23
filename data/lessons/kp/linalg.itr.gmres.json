@@ -1,29 +1,29 @@
 [
   {
-    "label": "Minimisation",
-    "section": "Minimisation",
+    "label": "Minimização",
+    "section": "Minimização",
     "subgoals": [
-      "Minimise the residual",
-      "Solve the least-squares problem",
-      "Use the Arnoldi basis"
+      "Minimizar o resíduo",
+      "Resolver o problema de mínimos quadrados",
+      "Usar a base de Arnoldi"
     ]
   },
   {
-    "label": "Residual",
-    "section": "Residual",
+    "label": "Resíduo",
+    "section": "Resíduo",
     "subgoals": [
-      "Read the residual norm",
-      "Avoid forming the iterate",
-      "Test convergence"
+      "Ler a norma do resíduo",
+      "Evitar formar a iterada",
+      "Testar a convergência"
     ]
   },
   {
-    "label": "Restarting",
-    "section": "Restarting",
+    "label": "Reinicialização",
+    "section": "Reinicialização",
     "subgoals": [
-      "Bound the basis size",
-      "Restart after m steps",
-      "Compare with full GMRES"
+      "Limitar o tamanho da base",
+      "Reiniciar após m passos",
+      "Comparar com o GMRES completo"
     ]
   }
 ]

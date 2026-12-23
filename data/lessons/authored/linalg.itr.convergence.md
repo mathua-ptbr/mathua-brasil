@@ -1,21 +1,21 @@
-# Convergence rates
+# Taxas de convergência
 
-A stationary iteration converges linearly when its error shrinks by a fixed factor per step. The factor is the spectral radius of the iteration matrix.
+Uma iteração estacionária converge linearmente quando seu erro diminui por um fator fixo a cada passo. O fator é o raio espectral da matriz de iteração.
 
-## Rate
+## Taxa
 
-After k steps the error is bounded by the spectral radius to the power k times the initial error. The logarithm of the reciprocal gives the asymptotic rate.
+Após k passos, o erro é limitado pelo raio espectral elevado a k vezes o erro inicial. O logaritmo do inverso fornece a taxa assintótica.
 
-## Digits
+## Dígitos
 
-The number of correct decimal digits gained per step is the negative logarithm base ten of the spectral radius. A radius near one therefore means slow progress.
+O número de dígitos decimais corretos ganhos por passo é o logaritmo negativo na base dez do raio espectral. Um raio próximo de um, portanto, significa progresso lento.
 
-## Acceleration
+## Aceleração
 
-Chebyshev acceleration and Krylov methods improve on the plain rate by using information from earlier iterates. They do not change the underlying spectral radius.
+A aceleração de Chebyshev e os métodos de Krylov melhoram a taxa simples usando informações de iteradas anteriores. Eles não alteram o raio espectral subjacente.
 
-To check your understanding, raise the radius to k, take a base-ten logarithm and use earlier iterates.
+Para verificar seu entendimento, eleve o raio a k, calcule o logaritmo na base dez e use iteradas anteriores.
 
-Linear convergence is an exponential decay, and the spectral radius is its decay constant.
+A convergência linear é um decaimento exponencial, e o raio espectral é sua constante de decaimento.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um erro de sinal ou de ordem das operações, não uma aproximação.

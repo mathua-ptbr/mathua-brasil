@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exactness",
-    "section": "Exactness",
+    "label": "Exatidão",
+    "section": "Exatidão",
     "subgoals": [
-      "Check image equals kernel",
-      "Read injectivity at the left",
-      "Read surjectivity at the right"
+      "Verificar que a imagem é igual ao núcleo",
+      "Ler a injetividade à esquerda",
+      "Ler a sobrejetividade à direita"
     ]
   },
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Write the alternating sum",
-      "Apply rank-nullity",
-      "Compute the Euler characteristic"
+      "Escrever a soma alternada",
+      "Aplicar o teorema do posto e da nulidade",
+      "Calcular a característica de Euler"
     ]
   },
   {
-    "label": "Splitting",
-    "section": "Splitting",
+    "label": "Cisão",
+    "section": "Cisão",
     "subgoals": [
-      "Find a section",
-      "Split a short sequence",
-      "Identify a direct summand"
+      "Encontrar uma seção",
+      "Cindir uma sequência curta",
+      "Identificar uma parcela direta"
     ]
   }
 ]

@@ -1,23 +1,23 @@
-# The rank-nullity theorem
+# O teorema do posto e da nulidade
 
-## Rank and nullity
+## Posto e nulidade
 
-The rank of a matrix is the dimension of its column space, which is the number of independent columns. The nullity is the dimension of its null space, which is the set of vectors the matrix sends to zero.
+O posto de uma matriz é a dimensão do seu espaço coluna, que é o número de colunas independentes. A nulidade é a dimensão do seu espaço nulo, que é o conjunto de vetores que a matriz leva a zero.
 
-A matrix that collapses a dimension has a null space of dimension at least one, so the two numbers trade against each other.
+Uma matriz que colapsa uma dimensão tem espaço nulo de dimensão pelo menos um, então os dois números se compensam.
 
-## The theorem
+## O teorema
 
-Rank plus nullity equals the number of columns:
+Posto mais nulidade é igual ao número de colunas:
 
 \[
 \operatorname{rank}(A) + \operatorname{nullity}(A) = n.
 \]
 
-The number of rows does not appear, which is the part worth noticing. A matrix with five columns and rank two has a null space of dimension three, whatever its number of rows.
+O número de linhas não aparece, e é essa a parte que vale a pena notar. Uma matriz com cinco colunas e posto dois tem espaço nulo de dimensão três, qualquer que seja o seu número de linhas.
 
-## What it says about solutions
+## O que ele diz sobre as soluções
 
-The theorem is the counting behind the shape of a solution set. A system written as \(Ax = b\) has a solution only when \(b\) lies in the column space, and when it does, the solutions form a copy of the null space shifted by one particular solution.
+O teorema é a contagem por trás do formato de um conjunto solução. Um sistema escrito como \(Ax = b\) tem solução apenas quando \(b\) está no espaço coluna e, quando isso acontece, as soluções formam uma cópia do espaço nulo deslocada por uma solução particular.
 
-So the nullity is how much freedom the solutions have, and the rank is how much of the space the matrix can reach.
+Assim, a nulidade é o quanto de liberdade as soluções têm, e o posto é o quanto do espaço a matriz consegue alcançar.

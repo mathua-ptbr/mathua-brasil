@@ -1,29 +1,29 @@
 [
   {
-    "label": "Perturbation",
-    "section": "Perturbation",
+    "label": "Perturbação",
+    "section": "Perturbação",
     "subgoals": [
-      "Perturb entries",
-      "Measure relative size",
-      "Write the bound"
+      "Perturbar as entradas",
+      "Medir o tamanho relativo",
+      "Escrever a cota"
     ]
   },
   {
-    "label": "Condition",
-    "section": "Condition",
+    "label": "Condição",
+    "section": "Condição",
     "subgoals": [
-      "Divide sensitivities",
-      "Compare with the norm",
-      "Read entrywise"
+      "Dividir as sensibilidades",
+      "Comparar com a norma",
+      "Ler entrada por entrada"
     ]
   },
   {
-    "label": "Scaling",
-    "section": "Scaling",
+    "label": "Escalonamento",
+    "section": "Escalonamento",
     "subgoals": [
-      "Scale rows",
-      "Scale columns",
-      "Improve the condition"
+      "Escalonar as linhas",
+      "Escalonar as colunas",
+      "Melhorar a condição"
     ]
   }
 ]

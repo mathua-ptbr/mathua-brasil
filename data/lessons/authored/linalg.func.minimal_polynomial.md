@@ -1,21 +1,21 @@
-# The minimal polynomial
+# O polinômio minimal
 
-The minimal polynomial of a matrix is the monic polynomial of least degree that annihilates it. It divides the characteristic polynomial and shares its roots.
+O polinômio minimal de uma matriz é o polinômio mônico de menor grau que a anula. Ele divide o polinômio característico e tem as mesmas raízes que ele.
 
-## Degree
+## Grau
 
-The minimal polynomial has degree at most the size of the matrix. Equality holds exactly when the matrix is cyclic.
+O polinômio minimal tem grau no máximo igual ao tamanho da matriz. A igualdade vale exatamente quando a matriz é cíclica.
 
-## Roots
+## Raízes
 
-Its roots are precisely the eigenvalues. The exponent of a root is the size of the largest Jordan block for that eigenvalue.
+Suas raízes são precisamente os autovalores. O expoente de uma raiz é o tamanho do maior bloco de Jordan para aquele autovalor.
 
-## Divisibility
+## Divisibilidade
 
-The minimal polynomial divides the characteristic polynomial. The quotient records the repeated-block structure.
+O polinômio minimal divide o polinômio característico. O quociente registra a estrutura de blocos repetidos.
 
-To check your understanding, bound by the size, list the eigenvalues and divide the characteristic polynomial.
+Para verificar sua compreensão, limite pelo tamanho, liste os autovalores e divida o polinômio característico.
 
-The minimal polynomial is the smallest algebraic certificate that a matrix satisfies.
+O polinômio minimal é o menor certificado algébrico que uma matriz satisfaz.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

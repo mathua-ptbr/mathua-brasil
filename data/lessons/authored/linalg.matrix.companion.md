@@ -1,19 +1,19 @@
-# Companion matrices
+# Matrizes companheiras
 
-A companion matrix turns a monic polynomial into a matrix whose characteristic polynomial is that polynomial.
+Uma matriz companheira transforma um polinômio mônico em uma matriz cujo polinômio característico é esse polinômio.
 
-## Companion matrix
+## Matriz companheira
 
-For a monic quadratic with coefficients b and c, the companion matrix has first row 0 and 1 and second row minus c and minus b. Its characteristic polynomial is lambda squared plus b lambda plus c. The construction generalises to any degree.
+Para um polinômio mônico do 2º grau com coeficientes b e c, a matriz companheira tem primeira linha 0 e 1 e segunda linha menos c e menos b. Seu polinômio característico é lambda ao quadrado mais b lambda mais c. A construção se generaliza para qualquer grau.
 
-## Trace
+## Traço
 
-The trace of the 2x2 companion matrix is minus b. The sum of the eigenvalues is therefore minus b. The constant term c is the product of the eigenvalues.
+O traço da matriz companheira 2x2 é menos b. A soma dos autovalores é, portanto, menos b. O termo constante c é o produto dos autovalores.
 
-## Characteristic polynomial
+## Polinômio característico
 
-The characteristic polynomial is the determinant of lambda I minus C. For the 2x2 companion it is lambda squared plus b lambda plus c. The coefficients can be read directly from the matrix.
+O polinômio característico é o determinante de lambda I menos C. Para a companheira 2x2, é lambda ao quadrado mais b lambda mais c. Os coeficientes podem ser lidos diretamente da matriz.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

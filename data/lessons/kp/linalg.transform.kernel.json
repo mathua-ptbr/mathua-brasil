@@ -1,29 +1,29 @@
 [
   {
-    "label": "What maps to zero",
-    "section": "What maps to zero",
+    "label": "O que é levado a zero",
+    "section": "O que é levado a zero",
     "subgoals": [
-      "Solve Ax = 0",
-      "Read the kernel as collapsed directions",
-      "Relate a nonzero kernel to non-injectivity"
+      "Resolver Ax = 0",
+      "Interpretar o núcleo como direções colapsadas",
+      "Relacionar um núcleo não nulo à não injetividade"
     ]
   },
   {
-    "label": "Worked: kernel dimension by rank",
-    "section": "Worked: kernel dimension by rank",
+    "label": "Resolvido: dimensão do núcleo pelo posto",
+    "section": "Resolvido: dimensão do núcleo pelo posto",
     "subgoals": [
-      "Count the pivots for rank",
-      "Subtract the rank from the domain dimension",
-      "Name a free coordinate"
+      "Contar os pivôs para obter o posto",
+      "Subtrair o posto da dimensão do domínio",
+      "Nomear uma coordenada livre"
     ]
   },
   {
-    "label": "Image, rank and injectivity",
-    "section": "Image, rank and injectivity",
+    "label": "Imagem, posto e injetividade",
+    "section": "Imagem, posto e injetividade",
     "subgoals": [
-      "Identify the image with the column space",
-      "Set the kernel to zero for injectivity",
-      "Apply rank-nullity"
+      "Identificar a imagem com o espaço coluna",
+      "Igualar o núcleo a zero para injetividade",
+      "Aplicar o teorema do posto e da nulidade"
     ]
   }
 ]

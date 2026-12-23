@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
+    "label": "Definição",
     "section": "Definição",
     "subgoals": [
-      "Test independence via c1v1 + ... + ckvk = 0",
-      "Check the set spans the whole space",
-      "Count the vectors to read the dimension"
+      "Testar a independência via c1v1 + ... + ckvk = 0",
+      "Verificar se o conjunto gera todo o espaço",
+      "Contar os vetores para ler a dimensão"
     ]
   },
   {
-    "label": "Coordinate representation",
+    "label": "Representação por coordenadas",
     "section": "Representação em coordenadas",
     "subgoals": [
-      "Express v as a unique combination of basis vectors",
-      "Read the scalars as the coordinate tuple",
-      "Stack the coordinates into a column"
+      "Expressar v como combinação única dos vetores da base",
+      "Ler os escalares como a tupla de coordenadas",
+      "Empilhar as coordenadas em uma coluna"
     ]
   },
   {
-    "label": "Matrix–Vector interpretation",
+    "label": "Interpretação matriz–vetor",
     "section": "Interpretação matriz–vetor",
     "subgoals": [
-      "Pack basis vectors as columns of A",
-      "Solve Ax = b for the coordinates",
-      "Read solvability off the column space"
+      "Empacotar os vetores da base como colunas de A",
+      "Resolver Ax = b para obter as coordenadas",
+      "Ler a solubilidade a partir do espaço coluna"
     ]
   }
 ]

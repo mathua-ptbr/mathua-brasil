@@ -1,21 +1,21 @@
-# Exact sequences of maps
+# Sequências exatas de aplicações
 
-An exact sequence is a chain of linear maps in which the image of each map equals the kernel of the next. Exactness packages kernels, images and quotients into one diagram.
+Uma sequência exata é uma cadeia de transformações lineares na qual a imagem de cada aplicação é igual ao núcleo da seguinte. A exatidão reúne núcleos, imagens e quocientes em um único diagrama.
 
-## Exactness
+## Exatidão
 
-At each interior node the image equals the kernel. At the ends, exactness says a map is injective or surjective.
+Em cada nó interior, a imagem é igual ao núcleo. Nas extremidades, a exatidão diz que uma aplicação é injetora ou sobrejetora.
 
-## Dimension
+## Dimensão
 
-For a finite exact sequence the alternating sum of dimensions is zero. This generalises rank-nullity and computes Euler characteristics.
+Para uma sequência exata finita, a soma alternada das dimensões é zero. Isso generaliza o teorema do posto e da nulidade e calcula características de Euler.
 
-## Splitting
+## Cisão
 
-A short exact sequence splits when a section exists. Over vector spaces every short exact sequence splits, so every quotient is a direct summand.
+Uma sequência exata curta cinde quando existe uma seção. Sobre espaços vetoriais, toda sequência exata curta cinde, de modo que todo quociente é uma parcela direta.
 
-To check your understanding, check image equals kernel, write the alternating sum and find a section.
+Para verificar sua compreensão, confira se a imagem é igual ao núcleo, escreva a soma alternada e encontre uma seção.
 
-Exact sequences are the bookkeeping device that turns diagram chases into dimension counts.
+As sequências exatas são o instrumento de contabilidade que transforma perseguições de diagramas em contagens de dimensões.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

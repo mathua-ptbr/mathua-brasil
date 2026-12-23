@@ -1,21 +1,21 @@
-# Symmetric squares
+# Quadrados simétricos
 
-The symmetric square is the quotient of the tensor square by the relation that swaps the two factors. Its dimension counts unordered pairs of basis vectors.
+O quadrado simétrico é o quociente do quadrado tensorial pela relação que troca os dois fatores. Sua dimensão conta pares não ordenados de vetores da base.
 
-## Basis
+## Base
 
-A basis is indexed by unordered pairs of basis vectors, including repeated vectors. For dimension n that gives n(n+1)/2 basis elements.
+Uma base é indexada por pares não ordenados de vetores da base, incluindo vetores repetidos. Para dimensão n, isso dá n(n+1)/2 elementos de base.
 
-## Quadratic forms
+## Formas quadráticas
 
-Symmetric bilinear forms and quadratic forms on V correspond to linear functionals on the symmetric square. Polarisation recovers the form from its diagonal.
+Formas bilineares simétricas e formas quadráticas em V correspondem a funcionais lineares sobre o quadrado simétrico. A polarização recupera a forma a partir de sua diagonal.
 
-## Symmetry
+## Simetria
 
-The projection onto the symmetric square averages a tensor with its swap. A pure tensor maps to the symmetrised product of its two vectors.
+A projeção sobre o quadrado simétrico calcula a média de um tensor com sua troca. Um tensor puro é levado ao produto simetrizado de seus dois vetores.
 
-To check your understanding, count unordered pairs, identify the dual and average with the swap.
+Para verificar seu entendimento, conte pares não ordenados, identifique o dual e calcule a média com a troca.
 
-The symmetric square carries the polynomial degree-two data of a vector space.
+O quadrado simétrico carrega os dados polinomiais de grau dois de um espaço vetorial.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

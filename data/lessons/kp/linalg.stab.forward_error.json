@@ -1,29 +1,29 @@
 [
   {
-    "label": "Absolute",
-    "section": "Absolute",
+    "label": "Absoluto",
+    "section": "Absoluto",
     "subgoals": [
-      "Subtract the vectors",
-      "Take a norm",
-      "Read the units"
+      "Subtraia os vetores",
+      "Calcule uma norma",
+      "Leia as unidades"
     ]
   },
   {
-    "label": "Relative",
-    "section": "Relative",
+    "label": "Relativo",
+    "section": "Relativo",
     "subgoals": [
-      "Divide by the answer",
-      "Remove the scale",
-      "Compare problems"
+      "Divida pela resposta",
+      "Remova a escala",
+      "Compare problemas"
     ]
   },
   {
-    "label": "Bound",
-    "section": "Bound",
+    "label": "Limite",
+    "section": "Limite",
     "subgoals": [
-      "Multiply by the condition number",
-      "Use backward error",
-      "Interpret the product"
+      "Multiplique pelo número de condição",
+      "Use o erro reverso",
+      "Interprete o produto"
     ]
   }
 ]

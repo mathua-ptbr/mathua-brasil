@@ -1,17 +1,17 @@
-# The Spectral Theorem
+# O Teorema Espectral
 
-**Spectral theorem:** Every real symmetric matrix is orthogonally diagonalizable. There is an orthogonal matrix $Q$ and a diagonal matrix $\Lambda$ with real entries such that $A = Q\Lambda Q^T$, so the columns of $Q$ are an orthonormal basis of eigenvectors.
+**Teorema espectral:** Toda matriz simétrica real é ortogonalmente diagonalizável. Existem uma matriz ortogonal $Q$ e uma matriz diagonal $\Lambda$ com entradas reais tais que $A = Q\Lambda Q^T$, de modo que as colunas de $Q$ formam uma base ortonormal de autovetores.
 
-## Symmetric matrices have real eigenvalues
+## Matrizes simétricas têm autovalores reais
 
-If $Ax = \lambda x$ with $x$ nonzero, then $\lambda\|x\|^2 = x^T A x$. For a real symmetric $A$ the scalar $x^T A x$ is real, so $\lambda$ is real. Eigenvectors for distinct eigenvalues are orthogonal: symmetry turns $x^T A y$ into both $\mu x^T y$ and $\lambda x^T y$, forcing $(\lambda - \mu)x^T y = 0$.
+Se $Ax = \lambda x$ com $x$ não nulo, então $\lambda\|x\|^2 = x^T A x$. Para uma matriz $A$ simétrica real, o escalar $x^T A x$ é real, logo $\lambda$ é real. Autovetores associados a autovalores distintos são ortogonais: a simetria transforma $x^T A y$ tanto em $\mu x^T y$ quanto em $\lambda x^T y$, forçando $(\lambda - \mu)x^T y = 0$.
 
-## Worked: orthogonally diagonalizing a symmetric matrix
+## Resolvido: diagonalização ortogonal de uma matriz simétrica
 
-1. Take $A = [[2, 1], [1, 2]]$.
-2. The characteristic polynomial is $(2-\lambda)^2 - 1 = \lambda^2 - 4\lambda + 3$, so the eigenvalues are 3 and 1.
-3. Eigenvectors are $(1,1)$ for 3 and $(1,-1)$ for 1; they are orthogonal, and normalizing gives $Q = \frac{1}{\sqrt2}[[1,1],[1,-1]]$.
+1. Tome $A = [[2, 1], [1, 2]]$.
+2. O polinômio característico é $(2-\lambda)^2 - 1 = \lambda^2 - 4\lambda + 3$, então os autovalores são 3 e 1.
+3. Os autovetores são $(1,1)$ para 3 e $(1,-1)$ para 1; eles são ortogonais, e normalizando obtemos $Q = \frac{1}{\sqrt2}[[1,1],[1,-1]]$.
 
-## Why orthogonality matters
+## Por que a ortogonalidade importa
 
-An orthonormal eigenbasis means $Q^{-1} = Q^T$, so no matrix inverse is needed. The decomposition exposes a quadratic form as a weighted sum of squares, which is the basis for definiteness tests and for principal component analysis. It also makes powers easy: $A^k = Q\Lambda^k Q^T$, because the inner $Q^TQ$ factors collapse to the identity.
+Uma base ortonormal de autovetores significa que $Q^{-1} = Q^T$, então nenhuma matriz inversa é necessária. A decomposição expõe uma forma quadrática como uma soma ponderada de quadrados, o que é a base para testes de definição de sinal e para a análise de componentes principais. Ela também torna as potências fáceis: $A^k = Q\Lambda^k Q^T$, porque os fatores internos $Q^TQ$ se reduzem à identidade.

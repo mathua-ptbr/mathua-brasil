@@ -1,25 +1,25 @@
-# Singular Value Decomposition
+# Decomposição em Valores Singulares
 
-**SVD:** Any real $A = U\Sigma V^T$ with $U, V$ orthogonal and $\Sigma$ diagonal of singular values $\sigma_i \ge 0$. Rank equals the nonzero count; truncating gives the best low-rank approximation (Eckart-Young).
+**SVD:** Qualquer $A$ real $= U\Sigma V^T$ com $U, V$ ortogonais e $\Sigma$ diagonal de valores singulares $\sigma_i \ge 0$. O posto é igual à contagem de valores não nulos; truncar fornece a melhor aproximação de posto baixo (Eckart-Young).
 
-## Worked: rank from singular values 5, 2, 0
+## Resolvido: posto a partir dos valores singulares 5, 2, 0
 
-Count the nonzero ones:
-1. $\sigma = (5, 2, 0)$: two nonzero.
-2. So rank is 2: the zero singular value marks a dead direction.
-3. Best rank-1 approximation keeps just $\sigma_1 = 5$.
+Conte os não nulos:
+1. $\sigma = (5, 2, 0)$: dois não nulos.
+2. Logo o posto é 2: o valor singular nulo marca uma direção morta.
+3. A melhor aproximação de posto 1 mantém apenas $\sigma_1 = 5$.
 
-So the singular spectrum reads off rank and compressibility at a glance.
+Assim, o espectro de valores singulares revela o posto e a compressibilidade de imediato.
 
-## Worked: largest singular value from A^TA
+## Resolvido: maior valor singular a partir de A^TA
 
-Given $A^TA$ eigenvalues $9, 4, 0$:
-1. $\sigma_i = \sqrt{\lambda_i}$: singular values are root-eigenvalues.
-2. Largest: $\sqrt{9} = 3$.
-3. So $\sigma_{\max} = 3$: the top stretch factor of $A$.
+Dados os autovalores $9, 4, 0$ de $A^TA$:
+1. $\sigma_i = \sqrt{\lambda_i}$: os valores singulares são as raízes dos autovalores.
+2. Maior: $\sqrt{9} = 3$.
+3. Logo $\sigma_{\max} = 3$: o maior fator de alongamento de $A$.
 
-So $A^TA$ converts SVD questions into symmetric eigenvalue questions.
+Assim, $A^TA$ converte questões de SVD em questões de autovalores de matrizes simétricas.
 
-## Vectors
+## Vetores
 
-$U$'s columns are left singular vectors, $V$'s are right: $Av_i = \sigma_i u_i$. The decomposition aligns domain and codomain along matched orthonormal bases.
+As colunas de $U$ são os vetores singulares à esquerda, as de $V$ são os à direita: $Av_i = \sigma_i u_i$. A decomposição alinha domínio e contradomínio ao longo de bases ortonormais correspondentes.

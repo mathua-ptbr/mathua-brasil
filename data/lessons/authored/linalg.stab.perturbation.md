@@ -1,21 +1,21 @@
-# Perturbation theory
+# Teoria das perturbações
 
-Perturbation theory describes how eigenvalues and eigenvectors move when a matrix is perturbed. Eigenvalues are stable for normal matrices and can be far more sensitive otherwise.
+A teoria das perturbações descreve como os autovalores e autovetores se movem quando uma matriz é perturbada. Os autovalores são estáveis para matrizes normais e podem ser muito mais sensíveis caso contrário.
 
-## Eigenvalues
+## Autovalores
 
-A perturbation of norm delta moves each eigenvalue by at most delta when the matrix is normal. For non-normal matrices the bound involves the condition of the eigenvector basis.
+Uma perturbação de norma delta desloca cada autovalor em no máximo delta quando a matriz é normal. Para matrizes não normais, a cota envolve a condição da base de autovetores.
 
-## Eigenvectors
+## Autovetores
 
-Eigenvector sensitivity is governed by the gap between eigenvalues. A small gap makes the direction turn quickly.
+A sensibilidade dos autovetores é governada pela separação entre os autovalores. Uma separação pequena faz a direção girar rapidamente.
 
-## Pseudospectra
+## Pseudospectros
 
-For non-normal matrices the pseudospectrum can be much larger than the union of epsilon discs around eigenvalues. It is the right tool for transient behaviour.
+Para matrizes não normais, o pseudospectro pode ser muito maior que a união dos discos de raio épsilon em torno dos autovalores. É a ferramenta adequada para o comportamento transiente.
 
-To check your understanding, bound by delta, measure the spectral gap and compare with discs.
+Para verificar sua compreensão, faça a cota por delta, meça a separação espectral e compare com os discos.
 
-Eigenvalue perturbation is bounded by the perturbation for normal matrices and by eigenvector conditioning otherwise.
+A perturbação dos autovalores é limitada pela perturbação no caso de matrizes normais e pelo condicionamento dos autovetores caso contrário.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

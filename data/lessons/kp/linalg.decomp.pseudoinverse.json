@@ -1,29 +1,29 @@
 [
   {
-    "label": "Diagonal pseudoinverse",
-    "section": "Diagonal pseudoinverse",
+    "label": "Pseudoinversa de matriz diagonal",
+    "section": "Pseudoinversa de uma matriz diagonal",
     "subgoals": [
-      "State the governing relation for moore-penrose pseudoinverse",
-      "Identify the quantities in the diagonal pseudoinverse step",
-      "Carry out the diagonal pseudoinverse computation"
+      "Enunciar a relação que rege a pseudoinversa de Moore-Penrose",
+      "Identificar as grandezas na etapa da pseudoinversa de matriz diagonal",
+      "Realizar o cálculo da pseudoinversa de matriz diagonal"
     ]
   },
   {
-    "label": "Rank",
-    "section": "Rank",
+    "label": "Posto",
+    "section": "Posto",
     "subgoals": [
-      "State the governing relation for moore-penrose pseudoinverse",
-      "Identify the quantities in the rank step",
-      "Carry out the rank computation"
+      "Enunciar a relação que rege a pseudoinversa de Moore-Penrose",
+      "Identificar as grandezas na etapa do posto",
+      "Realizar o cálculo do posto"
     ]
   },
   {
-    "label": "The product D D plus",
-    "section": "The product D D plus",
+    "label": "O produto D D mais",
+    "section": "O produto D D mais",
     "subgoals": [
-      "State the governing relation for moore-penrose pseudoinverse",
-      "Identify the quantities in the the product d d plus step",
-      "Carry out the the product d d plus computation"
+      "Enunciar a relação que rege a pseudoinversa de Moore-Penrose",
+      "Identificar as grandezas na etapa do produto d d mais",
+      "Realizar o cálculo do produto d d mais"
     ]
   }
 ]

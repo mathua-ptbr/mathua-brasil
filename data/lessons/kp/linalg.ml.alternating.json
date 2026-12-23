@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Count k-subsets",
-      "Identify the dual basis",
-      "Compute C(n,k)"
+      "Contar subconjuntos de k elementos",
+      "Identificar a base dual",
+      "Calcular C(n,k)"
     ]
   },
   {
-    "label": "Sign",
-    "section": "Sign",
+    "label": "Sinal",
+    "section": "Sinal",
     "subgoals": [
-      "Swap two arguments",
-      "Handle repeated arguments",
-      "State the sign rule"
+      "Trocar dois argumentos",
+      "Tratar argumentos repetidos",
+      "Enunciar a regra de sinal"
     ]
   },
   {
-    "label": "Top form",
-    "section": "Top form",
+    "label": "Forma de topo",
+    "section": "Forma de topo",
     "subgoals": [
-      "Identify the determinant",
-      "Normalise the generator",
-      "Test dependence"
+      "Identificar o determinante",
+      "Normalizar o gerador",
+      "Testar dependência"
     ]
   }
 ]

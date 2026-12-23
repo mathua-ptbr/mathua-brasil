@@ -1,29 +1,29 @@
 [
   {
-    "label": "Geometric representation",
+    "label": "Representação geométrica",
     "section": "Representação geométrica",
     "subgoals": [
-      "Multiply |a||b|cos(theta)",
-      "Read theta as the angle between tails",
-      "Return zero exactly when orthogonal"
+      "Multiplicar |a||b|cos(theta)",
+      "Ler theta como o ângulo entre as origens",
+      "Retornar zero exatamente quando forem ortogonais"
     ]
   },
   {
-    "label": "Components and coordinate representation",
+    "label": "Componentes e representação por coordenadas",
     "section": "Componentes e representação em coordenadas",
     "subgoals": [
-      "Multiply matching components ai*bi",
-      "Sum the pairwise products",
-      "Divide by both norms to get cos(theta)"
+      "Multiplicar as componentes correspondentes ai*bi",
+      "Somar os produtos dois a dois",
+      "Dividir pelas duas normas para obter cos(theta)"
     ]
   },
   {
-    "label": "Vector operations",
+    "label": "Operações com vetores",
     "section": "Operações com vetores",
     "subgoals": [
-      "Add dot products term by term",
-      "Pull scalars out front",
-      "Test orthogonality by a zero dot product"
+      "Somar produtos escalares termo a termo",
+      "Colocar escalares em evidência",
+      "Testar a ortogonalidade por meio de um produto escalar nulo"
     ]
   }
 ]

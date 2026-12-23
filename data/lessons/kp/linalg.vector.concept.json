@@ -1,29 +1,29 @@
 [
   {
-    "label": "Geometric representation",
+    "label": "Representação geométrica",
     "section": "Representação geométrica",
     "subgoals": [
-      "Draw the directed segment from tail to head",
-      "Measure its length for magnitude",
-      "Read its arrowhead for direction"
+      "Desenhar o segmento orientado da origem à extremidade",
+      "Medir seu comprimento para obter o módulo",
+      "Observar a ponta da seta para determinar a direção"
     ]
   },
   {
-    "label": "Components and coordinate representation",
+    "label": "Componentes e representação em coordenadas",
     "section": "Componentes e representação em coordenadas",
     "subgoals": [
-      "Drop perpendiculars to read x/y/z components",
-      "Compute length via sqrt(x^2 + y^2 + z^2)",
-      "Normalize by length to get the unit direction"
+      "Traçar perpendiculares para ler as componentes x/y/z",
+      "Calcular o comprimento por meio de sqrt(x^2 + y^2 + z^2)",
+      "Normalizar pelo comprimento para obter a direção unitária"
     ]
   },
   {
-    "label": "Vector operations",
+    "label": "Operações com vetores",
     "section": "Operações com vetores",
     "subgoals": [
-      "Add vectors tip to tail",
-      "Scale by stretching along the same line",
-      "Distinguish free vectors from anchored segments"
+      "Somar vetores encadeando a extremidade de um na origem do outro",
+      "Multiplicar por escalar esticando ao longo da mesma reta",
+      "Distinguir vetores livres de segmentos ancorados"
     ]
   }
 ]

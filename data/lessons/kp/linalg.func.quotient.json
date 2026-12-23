@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cosets",
-    "section": "Cosets",
+    "label": "Classes laterais",
+    "section": "Classes laterais",
     "subgoals": [
-      "Form a coset",
-      "Test equivalence",
-      "Describe the quotient set"
+      "Formar uma classe lateral",
+      "Testar equivalência",
+      "Descrever o conjunto quociente"
     ]
   },
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Subtract dimensions",
-      "Identify the quotient map",
-      "Check surjectivity"
+      "Subtrair dimensões",
+      "Identificar a aplicação quociente",
+      "Verificar a sobrejetividade"
     ]
   },
   {
-    "label": "Isomorphism",
-    "section": "Isomorphism",
+    "label": "Isomorfismo",
+    "section": "Isomorfismo",
     "subgoals": [
-      "Apply the first isomorphism theorem",
-      "Identify kernel and image",
-      "Recover rank-nullity"
+      "Aplicar o primeiro teorema do isomorfismo",
+      "Identificar núcleo e imagem",
+      "Recuperar o teorema do posto e da nulidade"
     ]
   }
 ]

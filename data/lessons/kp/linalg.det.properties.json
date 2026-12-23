@@ -1,29 +1,29 @@
 [
   {
-    "label": "Scaling and products",
-    "section": "Scaling and products",
+    "label": "Escalonamento e produtos",
+    "section": "Escalonamento e produtos",
     "subgoals": [
-      "Track the effect of scaling one row",
-      "Use the product rule for determinants",
-      "Count the dimension exponent when a whole matrix is scaled"
+      "Acompanhar o efeito de escalonar uma linha",
+      "Usar a regra do produto para determinantes",
+      "Contar o expoente da dimensão quando uma matriz inteira é escalonada"
     ]
   },
   {
-    "label": "Determinants of inverses",
-    "section": "Determinants of inverses",
+    "label": "Determinantes de inversas",
+    "section": "Determinantes de inversas",
     "subgoals": [
-      "Relate the determinant of an inverse to the original determinant",
-      "Recognise a nonzero determinant as invertibility",
-      "Compute a determinant from known factors"
+      "Relacionar o determinante de uma inversa ao determinante original",
+      "Reconhecer um determinante não nulo como invertibilidade",
+      "Calcular um determinante a partir de fatores conhecidos"
     ]
   },
   {
-    "label": "Singular matrices",
-    "section": "Singular matrices",
+    "label": "Matrizes singulares",
+    "section": "Matrizes singulares",
     "subgoals": [
-      "Detect a zero determinant",
-      "Connect a repeated row to singularity",
-      "Use singularity in a solving argument"
+      "Detectar um determinante nulo",
+      "Conectar uma linha repetida à singularidade",
+      "Usar a singularidade em um argumento de resolução"
     ]
   }
 ]

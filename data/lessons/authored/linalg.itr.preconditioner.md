@@ -1,21 +1,21 @@
-# Preconditioned iterations
+# Iterações com pré-condicionamento
 
-A preconditioner is an approximate inverse applied to a system before iteration. A good one clusters the spectrum and reduces the iteration count.
+Um pré-condicionador é uma inversa aproximada aplicada a um sistema antes da iteração. Um bom pré-condicionador agrupa o espectro e reduz o número de iterações.
 
-## Construction
+## Construção
 
-The preconditioner should be cheap to apply and close to the inverse of the matrix. Diagonal scaling, incomplete factorisations and multigrid are common choices.
+O pré-condicionador deve ser barato de aplicar e próximo da inversa da matriz. Escalonamento diagonal, fatorações incompletas e multigrid são escolhas comuns.
 
-## Spectrum
+## Espectro
 
-Preconditioning changes the eigenvalue distribution of the iteration operator. Clustering eigenvalues near one is the goal.
+O pré-condicionamento altera a distribuição dos autovalores do operador de iteração. O objetivo é agrupar os autovalores próximos de um.
 
-## Trade-off
+## Compromisso
 
-A stronger preconditioner costs more per step but needs fewer steps. The best choice minimises total work, not either count alone.
+Um pré-condicionador mais forte custa mais por passo, mas precisa de menos passos. A melhor escolha minimiza o trabalho total, e não qualquer uma das contagens isoladamente.
 
-To check your understanding, approximate the inverse, cluster eigenvalues and count work per step.
+Para verificar sua compreensão, aproxime a inversa, agrupe os autovalores e conte o trabalho por passo.
 
-Preconditioning is the practical difference between a textbook Krylov method and a solver.
+O pré-condicionamento é a diferença prática entre um método de Krylov de livro-texto e um solucionador.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, e não uma aproximação.

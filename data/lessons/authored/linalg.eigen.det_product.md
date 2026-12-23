@@ -1,19 +1,19 @@
-# The determinant as a product of eigenvalues
+# O determinante como produto dos autovalores
 
-## The determinant
+## O determinante
 
-The determinant measures the factor by which a matrix scales signed area, and it is computed from the entries by the cofactor expansion or the row-reduction rules.
+O determinante mede o fator pelo qual uma matriz escala a área com sinal, e é calculado a partir das entradas pela expansão por cofatores ou pelas regras de escalonamento.
 
-It equals the product of the eigenvalues, counting multiplicity, which is the second of the two invariants a matrix carries.
+Ele é igual ao produto dos autovalores, contando a multiplicidade, que é o segundo dos dois invariantes que uma matriz carrega.
 
-## Why it is the product
+## Por que é o produto
 
-The characteristic polynomial has the determinant as its constant term, with a sign, and the constant term of a polynomial is the product of its roots up to the leading coefficient. Setting the two readings against each other gives the identity.
+O polinômio característico tem o determinante como seu termo constante, com um sinal, e o termo constante de um polinômio é o produto de suas raízes a menos do coeficiente líder. Colocar as duas leituras uma contra a outra dá a identidade.
 
-For a triangular matrix the entries on the diagonal are the eigenvalues, so the product is immediate: the determinant is the product of the diagonal entries.
+Para uma matriz triangular, as entradas na diagonal são os autovalores, então o produto é imediato: o determinante é o produto das entradas da diagonal.
 
-## Both invariants together
+## Os dois invariantes juntos
 
-The trace gives the sum of the eigenvalues and the determinant their product, so for a two-by-two matrix the pair determines them completely. Knowing one eigenvalue and either invariant gives the other, which is why questions about a single unknown eigenvalue are usually one subtraction or one division.
+O traço dá a soma dos autovalores e o determinante o seu produto, então para uma matriz dois por dois o par os determina completamente. Conhecer um autovalor e qualquer um dos invariantes dá o outro, e é por isso que perguntas sobre um único autovalor desconhecido geralmente são uma subtração ou uma divisão.
 
-A determinant of zero says one eigenvalue is zero, which means the matrix collapses a direction, which is the same fact as it having no inverse.
+Um determinante igual a zero diz que um autovalor é zero, o que significa que a matriz colapsa uma direção, o que é o mesmo fato que ela não ter inversa.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
+    "label": "Definição",
     "section": "Definição",
     "subgoals": [
-      "Scale each vector by its coefficient ci",
-      "Add the scaled vectors tip to tail",
-      "Read the result as c1 v1 + ... + ck vk"
+      "Multiplique cada vetor pelo seu coeficiente ci",
+      "Some os vetores escalonados ponta com cauda",
+      "Leia o resultado como c1 v1 + ... + ck vk"
     ]
   },
   {
-    "label": "Coordinate representation",
+    "label": "Representação por coordenadas",
     "section": "Representação em coordenadas",
     "subgoals": [
-      "Fix the standard basis e1..en",
-      "Read off the coordinates of v in that basis",
-      "Stack the coordinates into a column"
+      "Fixe a base padrão e1..en",
+      "Leia as coordenadas de v nessa base",
+      "Empilhe as coordenadas em uma coluna"
     ]
   },
   {
-    "label": "Matrix–Vector interpretation",
+    "label": "Interpretação matriz–vetor",
     "section": "Interpretação matriz–vetor",
     "subgoals": [
-      "Multiply A times x row by column",
-      "Read each output entry as a row-dot-column sum",
-      "Match Ax against the combination of A's columns"
+      "Multiplique A por x linha por coluna",
+      "Leia cada entrada do resultado como uma soma linha-por-coluna",
+      "Compare Ax com a combinação das colunas de A"
     ]
   }
 ]

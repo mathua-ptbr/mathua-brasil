@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two-by-two formula",
-    "section": "The two-by-two formula",
+    "label": "A fórmula para matrizes dois por dois",
+    "section": "A fórmula para matrizes dois por dois",
     "subgoals": [
-      "Write the formula",
-      "Swap and negate the entries",
-      "Compute an inverse"
+      "Escrever a fórmula",
+      "Trocar e negar as entradas",
+      "Calcular uma inversa"
     ]
   },
   {
-    "label": "Why the determinant divides",
-    "section": "Why the determinant divides",
+    "label": "Por que o determinante divide",
+    "section": "Por que o determinante divide",
     "subgoals": [
-      "Read the determinant as area scaling",
-      "See the reciprocal",
-      "Explain the zero case"
+      "Ler o determinante como fator de escala de área",
+      "Ver o inverso (recíproco)",
+      "Explicar o caso zero"
     ]
   },
   {
-    "label": "Inverses of larger matrices",
-    "section": "Inverses of larger matrices",
+    "label": "Inversas de matrizes maiores",
+    "section": "Inversas de matrizes maiores",
     "subgoals": [
-      "Use row reduction",
-      "Say why there is no formula to memorise",
-      "See the two-by-two as the visible case"
+      "Usar escalonamento",
+      "Dizer por que não há fórmula para memorizar",
+      "Ver o caso dois por dois como o caso visível"
     ]
   }
 ]

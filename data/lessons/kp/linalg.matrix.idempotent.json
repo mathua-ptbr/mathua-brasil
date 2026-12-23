@@ -1,29 +1,29 @@
 [
   {
-    "label": "Projection matrices",
-    "section": "Projection matrices",
+    "label": "Matrizes de projeção",
+    "section": "Matrizes de projeção",
     "subgoals": [
-      "State the governing relation for idempotent matrices",
-      "Identify the quantities in the projection matrices step",
-      "Carry out the projection matrices computation"
+      "Enunciar a relação que rege as matrizes idempotentes",
+      "Identificar as grandezas na etapa de matrizes de projeção",
+      "Executar o cálculo de matrizes de projeção"
     ]
   },
   {
-    "label": "Trace and rank",
-    "section": "Trace and rank",
+    "label": "Traço e posto",
+    "section": "Traço e posto",
     "subgoals": [
-      "State the governing relation for idempotent matrices",
-      "Identify the quantities in the trace and rank step",
-      "Carry out the trace and rank computation"
+      "Enunciar a relação que rege as matrizes idempotentes",
+      "Identificar as grandezas na etapa de traço e posto",
+      "Executar o cálculo de traço e posto"
     ]
   },
   {
-    "label": "The idempotent test",
-    "section": "The idempotent test",
+    "label": "O teste de idempotência",
+    "section": "O teste de idempotência",
     "subgoals": [
-      "State the governing relation for idempotent matrices",
-      "Identify the quantities in the the idempotent test step",
-      "Carry out the the idempotent test computation"
+      "Enunciar a relação que rege as matrizes idempotentes",
+      "Identificar as grandezas na etapa do teste de idempotência",
+      "Executar o cálculo do teste de idempotência"
     ]
   }
 ]

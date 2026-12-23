@@ -1,31 +1,31 @@
-# The Transpose of a Matrix
+# A transposta de uma matriz
 
-## Reading a transpose
+## Lendo uma transposta
 
-A transpose turns each row into a column while keeping the order of the entries. The entry in row i and column j of the original matrix becomes the entry in row j and column i of the transpose, and the shape swaps from m by n to n by m.
+A transposta transforma cada linha em uma coluna, mantendo a ordem das entradas. A entrada na linha i e coluna j da matriz original torna-se a entrada na linha j e coluna i da transposta, e a forma muda de m por n para n por m.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear ao redor.
 
-- Identify rows of the original matrix as columns of the transpose
-- Write the entry in a named position after transposing
-- Recognise that the shape swaps
+- Identificar as linhas da matriz original como colunas da transposta
+- Escrever a entrada em uma posição nomeada após transpor
+- Reconhecer que a forma muda
 
-## Transpose rules
+## Regras da transposta
 
-Transposing a sum distributes across the sum, but transposing a product reverses the order. The identity (AB)^T = B^T A^T matters because matrix multiplication is not commutative, and the double transpose returns the original matrix.
+Transpor uma soma distribui-se sobre a soma, mas transpor um produto inverte a ordem. A identidade (AB)^T = B^T A^T importa porque a multiplicação de matrizes não é comutativa, e a transposta dupla retorna a matriz original.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear ao redor.
 
-- Apply the transpose to a sum
-- Apply the transpose to a product in the correct order
-- Use the double transpose identity
+- Aplicar a transposta a uma soma
+- Aplicar a transposta a um produto na ordem correta
+- Usar a identidade da transposta dupla
 
-## Symmetric matrices
+## Matrizes simétricas
 
-A square matrix is symmetric when it equals its transpose. Symmetry forces entries mirrored across the main diagonal to match, so the condition can be checked by comparing one entry above the diagonal with its partner below it.
+Uma matriz quadrada é simétrica quando é igual à sua transposta. A simetria força as entradas espelhadas em relação à diagonal principal a coincidirem, de modo que a condição pode ser verificada comparando uma entrada acima da diagonal com sua parceira abaixo dela.
 
-This section develops the idea and connects it to the surrounding linear algebra.
+Esta seção desenvolve a ideia e a conecta à álgebra linear ao redor.
 
-- State the condition for symmetry
-- Test a small matrix for symmetry
-- Connect symmetry to the transpose
+- Enunciar a condição para simetria
+- Testar uma matriz pequena quanto à simetria
+- Conectar a simetria à transposta

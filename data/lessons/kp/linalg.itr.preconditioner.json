@@ -1,29 +1,29 @@
 [
   {
-    "label": "Construction",
-    "section": "Construction",
+    "label": "Construção",
+    "section": "Construção",
     "subgoals": [
-      "Approximate the inverse",
-      "Keep application cheap",
-      "Choose a family"
+      "Aproximar a inversa",
+      "Manter a aplicação barata",
+      "Escolher uma família"
     ]
   },
   {
-    "label": "Spectrum",
-    "section": "Spectrum",
+    "label": "Espectro",
+    "section": "Espectro",
     "subgoals": [
-      "Cluster eigenvalues",
-      "Compare distributions",
-      "Predict the rate"
+      "Agrupar autovalores",
+      "Comparar distribuições",
+      "Prever a taxa"
     ]
   },
   {
-    "label": "Trade-off",
-    "section": "Trade-off",
+    "label": "Compromisso",
+    "section": "Compromisso",
     "subgoals": [
-      "Count work per step",
-      "Count steps",
-      "Minimise the total"
+      "Contar o trabalho por passo",
+      "Contar os passos",
+      "Minimizar o total"
     ]
   }
 ]

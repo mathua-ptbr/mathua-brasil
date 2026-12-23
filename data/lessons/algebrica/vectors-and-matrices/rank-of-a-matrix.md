@@ -1,101 +1,101 @@
-# Rank of a Matrix
+# Posto de uma Matriz
 
 
-## Definition
+## Definição
 
-The rank of a matrix \( A \), denoted \( r(A) \) or \( \\mathrm{rank}(A) \), is the maximum number of linearly independent rows (or equivalently, columns) of \( A \). For an \( m \\times n \) matrix \( A \), the rank satisfies:
+O posto de uma matriz \( A \), denotado por \( r(A) \) ou \( \mathrm{rank}(A) \), é o número máximo de linhas (ou, equivalentemente, colunas) linearmente independentes de \( A \). Para uma matriz \( A \) de ordem \( m \times n \), o posto satisfaz:
 
 \[
-0 \\leq r(A) \\leq \\min(m,n)
+0 \leq r(A) \leq \min(m,n)
 \]
 
-The rank of a matrix \( A \) equals the dimension of the image of the associated linear transformation \( T_A : \\mathbb{R}^n \\to \\mathbb{R}^m \), defined by \( T_A(\\mathbf{x}) = A\\mathbf{x} \). The complementary quantity \( n - r(A) \) is the dimension of the kernel of \( T_A \), the subspace of vectors mapped to zero. These two quantities are related by the rank-nullity theorem: for any \( A \\in M_{m,n}(\\mathbb{R}) \) we have:
+O posto de uma matriz \( A \) é igual à dimensão da imagem da transformação linear associada \( T_A : \mathbb{R}^n \to \mathbb{R}^m \), definida por \( T_A(\mathbf{x}) = A\mathbf{x} \). A quantidade complementar \( n - r(A) \) é a dimensão do núcleo de \( T_A \), o subespaço dos vetores levados em zero. Essas duas quantidades estão relacionadas pelo teorema do posto e da nulidade: para qualquer \( A \in M_{m,n}(\mathbb{R}) \) temos:
 
 \[
-\\mathrm{rank}(A) + \\mathrm{nullity}(A) = n
+\mathrm{rank}(A) + \mathrm{nullity}(A) = n
 \]
 
-> The rank is one of the most fundamental invariants of a matrix. It determines the solvability of systems of linear equations via the Rouché-Capelli theorem, and it coincides with the condition \( r(A) = n \) for a square matrix to be invertible
+> O posto é um dos invariantes mais fundamentais de uma matriz. Ele determina a compatibilidade de sistemas de equações lineares por meio do teorema de Rouché-Capelli e coincide com a condição \( r(A) = n \) para que uma matriz quadrada seja invertível
 
-## Submatrices and minors
+## Submatrizes e menores
 
-A submatrix of a matrix \( A \\in M_{m,n}(\\mathbb{R}) \) is any matrix obtained by selecting \( k \) rows and \( h \) columns from \( A \), preserving the original order of elements, with \( k \\leq m \) and \( h \\leq n \). For example, selecting rows 1 and 3 and columns 1, 2, and 4 from a \( 3 \\times 4 \) matrix \( A \) yields the \( 2 \\times 3 \) submatrix:
+Uma submatriz de uma matriz \( A \in M_{m,n}(\mathbb{R}) \) é qualquer matriz obtida selecionando \( k \) linhas e \( h \) colunas de \( A \), preservando a ordem original dos elementos, com \( k \leq m \) e \( h \leq n \). Por exemplo, selecionando as linhas 1 e 3 e as colunas 1, 2 e 4 de uma matriz \( A \) de ordem \( 3 \times 4 \), obtém-se a submatriz \( 2 \times 3 \):
 
 \[
-B = \\begin{pmatrix}
-a_{11} & a_{12} & a_{14} \\\\[6pt]
+B = \begin{pmatrix}
+a_{11} & a_{12} & a_{14} \\[6pt]
 a_{31} & a_{32} & a_{34}
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-A minor of order \( p \) of a matrix \( A \) is the determinant of a square submatrix of size \( p \\times p \) extracted from \( A \). Since the determinant is defined only for square matrices, only square submatrices give rise to minors.
+Um menor de ordem \( p \) de uma matriz \( A \) é o determinante de uma submatriz quadrada de tamanho \( p \times p \) extraída de \( A \). Como o determinante é definido apenas para matrizes quadradas, somente submatrizes quadradas dão origem a menores.
 
-## Definition via minors
+## Definição por meio de menores
 
-The rank of a matrix \( A \) is the largest integer \( r \) such that at least one minor of order \( r \) is nonzero. Equivalently, all minors of order \( r+1 \) are zero.
+O posto de uma matriz \( A \) é o maior inteiro \( r \) tal que pelo menos um menor de ordem \( r \) seja não nulo. Equivalentemente, todos os menores de ordem \( r+1 \) são nulos.
 
-The following example computes the rank of a \( 3 \\times 4 \) matrix. Consider:
+O exemplo a seguir calcula o posto de uma matriz \( 3 \times 4 \). Considere:
 
 \[
-A = \\begin{pmatrix}
-1 & 2 & 3 & 4 \\\\[6pt]
-2 & 4 & 6 & 8 \\\\[6pt]
+A = \begin{pmatrix}
+1 & 2 & 3 & 4 \\[6pt]
+2 & 4 & 6 & 8 \\[6pt]
 1 & 0 & 1 & 2
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-The second row is exactly twice the first, so any \( 3 \\times 3 \) minor involving both rows will have two proportional rows and therefore vanish. One can verify that all minors of order 3 are zero. However, the \( 2 \\times 2 \) submatrix extracted from rows 1 and 3 and columns 1 and 2 gives:
+A segunda linha é exatamente o dobro da primeira, então qualquer menor de ordem \( 3 \times 3 \) que envolva ambas as linhas terá duas linhas proporcionais e, portanto, será nulo. Pode-se verificar que todos os menores de ordem 3 são nulos. No entanto, a submatriz \( 2 \times 2 \) extraída das linhas 1 e 3 e das colunas 1 e 2 fornece:
 
 \[
-\\det\\begin{pmatrix} 1 & 2 \\\\[6pt] 1 & 0 \\end{pmatrix} = 0-2 = -2 \\neq 0
+\det\begin{pmatrix} 1 & 2 \\[6pt] 1 & 0 \end{pmatrix} = 0-2 = -2 \neq 0
 \]
 
-Since there exists a nonzero minor of order 2 and all minors of order 3 are zero, the rank of \( A \) is:
+Como existe um menor não nulo de ordem 2 e todos os menores de ordem 3 são nulos, o posto de \( A \) é:
 
 \[
 r(A) = 2
 \]
 
-## Computing the rank via Gaussian elimination
+## Cálculo do posto por eliminação de Gauss
 
-For matrices of large order, computing all minors is impractical. The standard computational method is Gaussian elimination: reduce \( A \) to row echelon form by applying elementary row operations, which do not change the rank. The rank equals the number of nonzero rows in the reduced matrix. Consider the matrix from the previous example:
+Para matrizes de ordem elevada, calcular todos os menores é impraticável. O método computacional padrão é a eliminação de Gauss: reduzir \( A \) à forma escalonada aplicando operações elementares sobre as linhas, que não alteram o posto. O posto é igual ao número de linhas não nulas da matriz reduzida. Considere a matriz do exemplo anterior:
 
 \[
-A = \\begin{pmatrix}
-1 & 2 & 3 & 4 \\\\[6pt]
-2 & 4 & 6 & 8 \\\\[6pt]
+A = \begin{pmatrix}
+1 & 2 & 3 & 4 \\[6pt]
+2 & 4 & 6 & 8 \\[6pt]
 1 & 0 & 1 & 2
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-Subtracting twice the first row from the second, and the first row from the third:
+Subtraindo duas vezes a primeira linha da segunda, e a primeira linha da terceira:
 
 \[
-\\begin{pmatrix}
-1 & 2 & 3 & 4 \\\\[6pt]
-0 & 0 & 0 & 0 \\\\[6pt]
+\begin{pmatrix}
+1 & 2 & 3 & 4 \\[6pt]
+0 & 0 & 0 & 0 \\[6pt]
 0 & -2 & -2 & -2
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-Swapping the second and third rows:
+Trocando a segunda e a terceira linhas:
 
 \[
-\\begin{pmatrix}
-1 & 2 & 3 & 4 \\\\[6pt]
-0 & -2 & -2 & -2 \\\\[6pt]
+\begin{pmatrix}
+1 & 2 & 3 & 4 \\[6pt]
+0 & -2 & -2 & -2 \\[6pt]
 0 & 0 & 0 & 0
-\\end{pmatrix}
+\end{pmatrix}
 \]
 
-The row echelon form has 2 nonzero rows, confirming \( r(A) = 2 \).
+A forma escalonada tem 2 linhas não nulas, confirmando \( r(A) = 2 \).
 
-## Properties of the rank
+## Propriedades do posto
 
-- \( r(A) = 0 \) if and only if \( A \) is the zero matrix.
-- For a square matrix \( A \) of order \( n \), \( r(A) = n \) if and only if \( A \) is nonsingular, that is \( \\det(A) \\neq 0 \).
-- \( r(A) = r(A^{\\mathrm{T}}) \). The rank is unchanged by transposition.
-- \( r(A+B) \\leq r(A) + r(B) \).
-- \( r(AB) \\leq \\min(r(A),\\, r(B)) \).
+- \( r(A) = 0 \) se e somente se \( A \) é a matriz nula.
+- Para uma matriz quadrada \( A \) de ordem \( n \), \( r(A) = n \) se e somente se \( A \) é não singular, isto é, \( \det(A) \neq 0 \).
+- \( r(A) = r(A^{\mathrm{T}}) \). O posto não se altera por transposição.
+- \( r(A+B) \leq r(A) + r(B) \).
+- \( r(AB) \leq \min(r(A),\, r(B)) \).
 
-> The rank appears in the Rouché-Capelli theorem, which characterizes the compatibility of a system of linear equations \( A\\mathbf{x} = \\mathbf{b} \): the system is consistent if and only if \( r(A) = r(A|\\mathbf{b}) \), where \( A|\\mathbf{b} \) denotes the augmented matrix. When consistent, the solution space has dimension \( n - r(A) \).
+> O posto aparece no teorema de Rouché-Capelli, que caracteriza a compatibilidade de um sistema de equações lineares \( A\mathbf{x} = \mathbf{b} \): o sistema é compatível se e somente se \( r(A) = r(A|\mathbf{b}) \), em que \( A|\mathbf{b} \) denota a matriz ampliada. Quando compatível, o espaço solução tem dimensão \( n - r(A) \).

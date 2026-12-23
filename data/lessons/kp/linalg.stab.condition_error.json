@@ -1,29 +1,29 @@
 [
   {
-    "label": "Amplification",
-    "section": "Amplification",
+    "label": "Amplificação",
+    "section": "Amplificação",
     "subgoals": [
-      "Perturb the data",
-      "Multiply by kappa",
-      "Read the worst case"
+      "Perturbar os dados",
+      "Multiplicar por kappa",
+      "Ler o pior caso"
     ]
   },
   {
-    "label": "Digits",
-    "section": "Digits",
+    "label": "Dígitos",
+    "section": "Dígitos",
     "subgoals": [
-      "Count digits of kappa",
-      "Subtract from precision",
-      "Predict lost digits"
+      "Contar os dígitos de kappa",
+      "Subtrair da precisão",
+      "Prever os dígitos perdidos"
     ]
   },
   {
-    "label": "Geometry",
-    "section": "Geometry",
+    "label": "Geometria",
+    "section": "Geometria",
     "subgoals": [
-      "Measure near-singularity",
-      "Identify collapsed directions",
-      "Compare singular values"
+      "Medir a quase singularidade",
+      "Identificar as direções colapsadas",
+      "Comparar os valores singulares"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Vector Spaces and Their Axioms
+# Espaços Vetoriais e Seus Axiomas
 
-**Vector space:** A set $V$ over a field $F$ with an addition and a scalar multiplication, satisfying closure, associativity, commutativity, an additive identity, additive inverses, and the compatibility and distributivity laws. The axioms are what every proof in linear algebra is allowed to use.
+**Espaço vetorial:** Um conjunto $V$ sobre um corpo $F$ com uma adição e uma multiplicação por escalar, satisfazendo fechamento, associatividade, comutatividade, um elemento neutro da adição, inversos aditivos e as leis de compatibilidade e distributividade. Os axiomas são aquilo que toda demonstração em álgebra linear tem permissão de usar.
 
-## One set, two operations, eight rules
+## Um conjunto, duas operações, oito regras
 
-Addition makes $V$ an abelian group: it is closed, associative and commutative, has a zero vector, and every vector has a negative. Scalar multiplication adds the field action: $1v = v$, $(ab)v = a(bv)$, and the two distributive laws $a(u+v) = au + av$ and $(a+b)v = av + bv$. Nothing else is assumed, which is why the same theory covers arrows, polynomials, matrices and functions.
+A adição torna $V$ um grupo abeliano: é fechada, associativa e comutativa, possui um vetor nulo e todo vetor tem um oposto. A multiplicação por escalar acrescenta a ação do corpo: $1v = v$, $(ab)v = a(bv)$ e as duas leis distributivas $a(u+v) = au + av$ e $(a+b)v = av + bv$. Nada mais é suposto, e é por isso que a mesma teoria abrange setas, polinômios, matrizes e funções.
 
-## Worked: checking a candidate space
+## Resolvido: verificando um espaço candidato
 
-1. Take the set of polynomials of degree at most 2 with real coefficients.
-2. Adding two such polynomials and multiplying by a real scalar stay within degree at most 2, so the set is closed.
-3. The zero polynomial, negatives and the distributive laws are inherited from the usual algebra of polynomials, so the set is a vector space.
+1. Tome o conjunto dos polinômios de grau no máximo 2 com coeficientes reais.
+2. Somar dois desses polinômios e multiplicar por um escalar real permanece dentro do grau no máximo 2, logo o conjunto é fechado.
+3. O polinômio nulo, os opostos e as leis distributivas são herdados da álgebra usual dos polinômios, portanto o conjunto é um espaço vetorial.
 
-The set of vectors $(x,y)$ in the plane with $x \ge 0$ and $y \ge 0$ fails: it is not closed under multiplication by $-1$.
+O conjunto dos vetores $(x,y)$ no plano com $x \ge 0$ e $y \ge 0$ falha: não é fechado sob multiplicação por $-1$.
 
-## Why the axioms matter
+## Por que os axiomas importam
 
-Every theorem later in the subject is proved from the axioms alone, so a result about $\mathbb{R}^n$ automatically holds for polynomial spaces and function spaces. When a candidate set fails one axiom, that single failure is enough to disqualify it, and the failure usually shows up as a missing zero, a missing negative, or a failed closure.
+Todo teorema posterior da matéria é demonstrado apenas a partir dos axiomas, de modo que um resultado sobre $\mathbb{R}^n$ vale automaticamente para espaços de polinômios e espaços de funções. Quando um conjunto candidato falha em um axioma, essa única falha já basta para desqualificá-lo, e a falha costuma aparecer como um elemento nulo ausente, um oposto ausente ou um fechamento que não se verifica.

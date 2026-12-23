@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rank and nullity",
-    "section": "Rank and nullity",
+    "label": "Posto e nulidade",
+    "section": "Posto e nulidade",
     "subgoals": [
-      "Define the rank",
-      "Define the nullity",
-      "Connect collapse to nullity"
+      "Definir o posto",
+      "Definir a nulidade",
+      "Relacionar o colapso à nulidade"
     ]
   },
   {
-    "label": "The theorem",
-    "section": "The theorem",
+    "label": "O teorema",
+    "section": "O teorema",
     "subgoals": [
-      "State rank plus nullity",
-      "Note that rows do not appear",
-      "Compute a nullity"
+      "Enunciar posto mais nulidade",
+      "Observar que as linhas não aparecem",
+      "Calcular uma nulidade"
     ]
   },
   {
-    "label": "What it says about solutions",
-    "section": "What it says about solutions",
+    "label": "O que ele diz sobre as soluções",
+    "section": "O que ele diz sobre as soluções",
     "subgoals": [
-      "State the solvability condition",
-      "Describe the solution set",
-      "Read the two numbers geometrically"
+      "Enunciar a condição de solubilidade",
+      "Descrever o conjunto solução",
+      "Interpretar geometricamente os dois números"
     ]
   }
 ]

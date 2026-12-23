@@ -1,29 +1,29 @@
 [
   {
-    "label": "Step",
-    "section": "Step",
+    "label": "Passo",
+    "section": "Passo",
     "subgoals": [
-      "Multiply by the matrix",
-      "Orthogonalise",
-      "Normalise the remainder"
+      "Multiplicar pela matriz",
+      "Ortogonalizar",
+      "Normalizar o resto"
     ]
   },
   {
     "label": "Hessenberg",
     "section": "Hessenberg",
     "subgoals": [
-      "Collect the coefficients",
-      "Read the Hessenberg form",
-      "Approximate eigenvalues"
+      "Coletar os coeficientes",
+      "Ler a forma de Hessenberg",
+      "Aproximar os autovalores"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Count inner products",
-      "Count matrix products",
-      "Account for storage"
+      "Contar produtos internos",
+      "Contar produtos de matrizes",
+      "Considerar o armazenamento"
     ]
   }
 ]

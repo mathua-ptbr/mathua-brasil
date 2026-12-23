@@ -1,21 +1,21 @@
 # GMRES
 
-GMRES minimises the residual over a Krylov subspace. It is the standard Krylov method for nonsymmetric systems.
+O GMRES minimiza o resíduo sobre um subespaço de Krylov. É o método de Krylov padrão para sistemas não simétricos.
 
-## Minimisation
+## Minimização
 
-At step k GMRES chooses the Krylov vector whose residual has the smallest norm. The least-squares problem is solved in the Arnoldi basis.
+No passo k, o GMRES escolhe o vetor de Krylov cujo resíduo tem a menor norma. O problema de mínimos quadrados é resolvido na base de Arnoldi.
 
-## Residual
+## Resíduo
 
-The residual norm is available from the least-squares problem without forming the iterate. This makes the stopping test cheap.
+A norma do resíduo está disponível a partir do problema de mínimos quadrados sem formar o iterado. Isso torna o teste de parada barato.
 
-## Restarting
+## Reinicialização
 
-Full GMRES stores k basis vectors. A restarted version keeps only m vectors and loses the optimality of the longer recurrence.
+O GMRES completo armazena k vetores da base. Uma versão reinicializada mantém apenas m vetores e perde a otimalidade da recorrência mais longa.
 
-To check your understanding, minimise the residual, read the residual norm and bound the basis size.
+Para verificar seu entendimento, minimize o resíduo, leia a norma do resíduo e limite o tamanho da base.
 
-GMRES trades storage for optimality, and restarting trades optimality back for storage.
+O GMRES troca armazenamento por otimalidade, e a reinicialização troca a otimalidade de volta por armazenamento.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

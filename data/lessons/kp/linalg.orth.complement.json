@@ -1,29 +1,29 @@
 [
   {
-    "label": "Vectors orthogonal to a whole subspace",
-    "section": "Vectors orthogonal to a whole subspace",
+    "label": "Vetores ortogonais a todo um subespaço",
+    "section": "Vetores ortogonais a todo um subespaço",
     "subgoals": [
-      "Test orthogonality on a spanning set",
-      "Write the homogeneous system",
-      "Recognise the complement as a subspace"
+      "Testar a ortogonalidade em um conjunto gerador",
+      "Escrever o sistema homogêneo",
+      "Reconhecer o complemento como um subespaço"
     ]
   },
   {
-    "label": "Worked: complements in R^3",
-    "section": "Worked: complements in R^3",
+    "label": "Resolvido: complementos em R^3",
+    "section": "Resolvido: complementos em R^3",
     "subgoals": [
-      "Complement the x-axis with the yz-plane",
-      "Complement a plane with its normal line",
-      "Count dimensions in each case"
+      "Complementar o eixo x com o plano yz",
+      "Complementar um plano com sua reta normal",
+      "Contar as dimensões em cada caso"
     ]
   },
   {
-    "label": "Dimension and direct sums",
-    "section": "Dimension and direct sums",
+    "label": "Dimensão e somas diretas",
+    "section": "Dimensão e somas diretas",
     "subgoals": [
-      "Split v as u plus u-perp",
-      "Add dimensions to n",
-      "Apply the double complement"
+      "Decompor v como u mais u-perp",
+      "Somar as dimensões para obter n",
+      "Aplicar o complemento duplo"
     ]
   }
 ]

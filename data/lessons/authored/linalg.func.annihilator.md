@@ -1,21 +1,21 @@
-# Annihilators
+# Anuladores
 
-The annihilator of a subspace is the set of functionals that vanish on it. Its dimension is the codimension of the subspace.
+O anulador de um subespaço é o conjunto dos funcionais que se anulam sobre ele. Sua dimensão é a codimensão do subespaço.
 
-## Dimension
+## Dimensão
 
-If W has dimension k inside an n-dimensional space, its annihilator has dimension n minus k. This is the dual statement of rank-nullity.
+Se W tem dimensão k dentro de um espaço de dimensão n, seu anulador tem dimensão n menos k. Este é o enunciado dual do teorema do posto e da nulidade.
 
-## Duality
+## Dualidade
 
-Taking annihilators reverses inclusions. The annihilator of the annihilator recovers the original subspace in finite dimension.
+Tomar anuladores inverte as inclusões. O anulador do anulador recupera o subespaço original em dimensão finita.
 
-## Orthogonality
+## Ortogonalidade
 
-With an inner product, the annihilator corresponds to the orthogonal complement. The correspondence sends a functional to its Riesz vector.
+Com um produto interno, o anulador corresponde ao complemento ortogonal. A correspondência leva um funcional ao seu vetor de Riesz.
 
-To check your understanding, subtract the dimension, reverse an inclusion and identify the complement.
+Para verificar sua compreensão, subtraia a dimensão, inverta uma inclusão e identifique o complemento.
 
-Annihilators turn statements about subspaces into statements about functionals without changing dimensions.
+Os anuladores transformam afirmações sobre subespaços em afirmações sobre funcionais sem alterar as dimensões.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

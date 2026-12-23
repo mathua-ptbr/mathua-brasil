@@ -1,29 +1,29 @@
 [
   {
-    "label": "Construction",
-    "section": "Construction",
+    "label": "Construção",
+    "section": "Construção",
     "subgoals": [
-      "Expand a wedge",
-      "Use bilinearity",
-      "Read the minors"
+      "Expandir um produto wedge",
+      "Usar a bilinearidade",
+      "Ler os menores"
     ]
   },
   {
-    "label": "Independence",
-    "section": "Independence",
+    "label": "Independência",
+    "section": "Independência",
     "subgoals": [
-      "Detect dependence",
-      "Test with the top wedge",
-      "Relate to rank"
+      "Detectar dependência",
+      "Testar com o produto wedge de grau máximo",
+      "Relacionar com o posto"
     ]
   },
   {
-    "label": "Grading",
-    "section": "Grading",
+    "label": "Graduação",
+    "section": "Graduação",
     "subgoals": [
-      "Count k-subsets",
-      "Compute C(n,k)",
-      "Identify the top degree"
+      "Contar os subconjuntos de k elementos",
+      "Calcular C(n,k)",
+      "Identificar o grau máximo"
     ]
   }
 ]

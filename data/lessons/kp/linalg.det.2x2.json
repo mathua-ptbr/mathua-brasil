@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Multiply a11 by a22 down the main diagonal",
-      "Multiply a21 by a12 across the off diagonal",
-      "Subtract the off-diagonal product from the main product"
+      "Multiplicar a11 por a22 na diagonal principal",
+      "Multiplicar a21 por a12 na diagonal secundária",
+      "Subtrair o produto da diagonal secundária do produto da diagonal principal"
     ]
   },
   {
-    "label": "Diagonal and triangular matrices",
-    "section": "Diagonal and triangular matrices",
+    "label": "Matrizes diagonais e triangulares",
+    "section": "Matrizes diagonais e triangulares",
     "subgoals": [
-      "Spot zeros in every off-diagonal entry",
-      "Read the determinant as the product of diagonal entries",
-      "Multiply the diagonal entries together"
+      "Identificar zeros em todas as entradas fora da diagonal",
+      "Ler o determinante como o produto das entradas da diagonal",
+      "Multiplicar as entradas da diagonal entre si"
     ]
   },
   {
-    "label": "Laplace expansion",
-    "section": "Laplace expansion",
+    "label": "Expansão de Laplace",
+    "section": "Expansão de Laplace",
     "subgoals": [
-      "Pick the row or column with the most zeros",
-      "Expand along it with alternating signs",
-      "Sum the signed 1x1 cofactors"
+      "Escolher a linha ou coluna com mais zeros",
+      "Expandir por ela com sinais alternados",
+      "Somar os cofatores 1x1 com os respectivos sinais"
     ]
   }
 ]

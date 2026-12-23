@@ -1,21 +1,21 @@
-# Direct sums
+# Somas diretas
 
-A direct sum decomposes a space into subspaces that intersect only at zero. Every vector then has a unique decomposition into components.
+Uma soma direta decompõe um espaço em subespaços que se intersectam apenas no zero. Cada vetor tem, então, uma decomposição única em componentes.
 
-## Dimension
+## Dimensão
 
-The dimension of a direct sum is the sum of the dimensions. For two subspaces this holds exactly when their intersection is zero.
+A dimensão de uma soma direta é a soma das dimensões. Para dois subespaços, isso vale exatamente quando a interseção entre eles é zero.
 
-## Projections
+## Projeções
 
-A direct sum gives projection maps onto its summands. The projections are idempotent and sum to the identity.
+Uma soma direta fornece aplicações de projeção sobre suas parcelas. As projeções são idempotentes e somam a identidade.
 
-## Decomposition
+## Decomposição
 
-A map that preserves a direct sum acts block diagonally. Splitting a space into invariant summands is therefore the same as block diagonalising the map.
+Uma aplicação que preserva uma soma direta age em blocos na diagonal. Dividir um espaço em parcelas invariantes é, portanto, o mesmo que diagonalizar a aplicação em blocos.
 
-To check your understanding, add the dimensions, build a projection and block diagonalise.
+Para verificar sua compreensão, some as dimensões, construa uma projeção e diagonalize em blocos.
 
-Direct sums are the algebraic form of choosing independent coordinates.
+Somas diretas são a forma algébrica de escolher coordenadas independentes.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

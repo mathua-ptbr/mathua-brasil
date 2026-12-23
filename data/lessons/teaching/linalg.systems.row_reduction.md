@@ -1,19 +1,19 @@
-# Row Reduction and Echelon Forms
+# Redução de Linhas e Formas Escalonadas
 
-Row reduction is the standard algorithm for solving a linear system. It replaces the original equations with simpler equivalent equations, so the solution set does not change.
+A redução de linhas é o algoritmo padrão para resolver um sistema linear. Ela substitui as equações originais por equações equivalentes mais simples, de modo que o conjunto solução não muda.
 
-## Elementary Row Operations
+## Operações Elementares sobre Linhas
 
-Three operations preserve the solution set of a linear system. Swap two rows, multiply a row by a nonzero scalar, and add a multiple of one row to another row. Each operation can be undone, so every intermediate system is equivalent to the original one.
+Três operações preservam o conjunto solução de um sistema linear. Trocar duas linhas de posição, multiplicar uma linha por um escalar não nulo e somar a uma linha um múltiplo de outra linha. Cada operação pode ser desfeita, portanto todo sistema intermediário é equivalente ao original.
 
-On an augmented matrix these operations act on whole rows. The vertical bar separates the coefficient matrix from the constants, and it is only a visual reminder that the last column is not a coefficient.
+Em uma matriz aumentada, essas operações atuam sobre linhas inteiras. A barra vertical separa a matriz dos coeficientes das constantes, e é apenas um lembrete visual de que a última coluna não é um coeficiente.
 
-## Row Echelon Form
+## Forma Escalonada
 
-A matrix is in row echelon form when every nonzero row starts with a leading one, the leading one of a lower row is to the right of the leading one above it, and zero rows sit at the bottom. The leading entries are the pivots. The number of pivots is the rank of the coefficient matrix.
+Uma matriz está na forma escalonada quando toda linha não nula começa com um pivô igual a um, o pivô de uma linha inferior está à direita do pivô da linha acima dela, e as linhas nulas ficam na parte de baixo. As entradas líderes são os pivôs. O número de pivôs é o posto da matriz dos coeficientes.
 
-Gaussian elimination reaches row echelon form. Continuing to clear the entries above each pivot gives reduced row echelon form, where every pivot is the only nonzero entry in its column.
+A eliminação de Gauss chega à forma escalonada. Continuar a zerar as entradas acima de cada pivô leva à forma escalonada reduzida por linhas, na qual cada pivô é a única entrada não nula de sua coluna.
 
-## Reading Solutions from a Reduced Matrix
+## Leitura das Soluções a partir de uma Matriz Reduzida
 
-In reduced row echelon form, pivot columns name basic variables and the other columns name free variables. Move each free variable to the right side and read the basic variables from the rows. If a row reads `0 = 1`, the system is inconsistent. If there are no free variables, the solution is unique.
+Na forma escalonada reduzida por linhas, as colunas dos pivôs nomeiam as variáveis básicas e as demais colunas nomeiam as variáveis livres. Passe cada variável livre para o lado direito e leia as variáveis básicas a partir das linhas. Se uma linha apresentar `0 = 1`, o sistema é inconsistente. Se não houver variáveis livres, a solução é única.

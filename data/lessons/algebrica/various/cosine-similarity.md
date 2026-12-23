@@ -1,126 +1,126 @@
-> Content sourced from [Algebrica](https://algebrica.org/cosine-similarity/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/cosine-similarity/), CC BY-NC 4.0
 
-## What is cosine similarity
+## O que é similaridade de cossenos
 
-When working with large collections of text, it becomes necessary to have tools that allow a computer to evaluate how similar two documents are to each other. One of the most widely used approaches in this context is cosine similarity, a measure rooted in linear algebra that quantifies the relationship between two vectors in terms of the angle they form.
+Ao trabalhar com grandes coleções de texto, torna-se necessário dispor de ferramentas que permitam a um computador avaliar quão semelhantes dois documentos são entre si. Uma das abordagens mais amplamente utilizadas nesse contexto é a similaridade de cossenos, uma medida enraizada na álgebra linear que quantifica a relação entre dois vetores em termos do ângulo que eles formam.
 
-The central idea is that any document can be represented as a [vector](<../vectors/>) in a high-dimensional space, where each component corresponds to a feature of the text, such as the frequency of a given word or its contextual relevance. Once two documents have been encoded in this way, their degree of similarity can be assessed by examining the geometric relationship between the corresponding vectors. What distinguishes cosine similarity from simpler distance measures is that it focuses entirely on the orientation of the vectors, disregarding their magnitude: two documents will be considered similar if they point in roughly the same direction in the feature space, regardless of how long they are.
+A ideia central é que qualquer documento pode ser representado como um [vetor](<../vectors/>) em um espaço de alta dimensão, onde cada componente corresponde a uma característica do texto, como a frequência de uma determinada palavra ou sua relevância contextual. Uma vez que dois documentos tenham sido codificados dessa forma, seu grau de similaridade pode ser avaliado examinando a relação geométrica entre os vetores correspondentes. O que distingue a similaridade de cossenos de medidas de distância mais simples é que ela se concentra inteiramente na orientação dos vetores, desconsiderando sua magnitude: dois documentos serão considerados semelhantes se apontarem aproximadamente na mesma direção no espaço de características, independentemente de seu comprimento.
 
-The name of the measure comes directly from the [cosine function](<../cosine-function/>) : cosine similarity is defined as the cosine of the angle between the two vectors, and its value is expressed by the following formula, which is discussed in detail in the next section:
+O nome da medida vem diretamente da [função cosseno](<../cosine-function/>): a similaridade de cossenos é definida como o cosseno do ângulo entre os dois vetores, e seu valor é expresso pela seguinte fórmula, que é discutida em detalhes na próxima seção:
 
 \[C_s(V_x, V_y) = \frac{V_x \cdot V_y}{\|V_x\| \, \|V_y\|} \]
 
-Although more sophisticated methods exist for measuring semantic similarity, such as neural embeddings or transformer-based language models, cosine similarity offers a compelling balance between mathematical simplicity and practical effectiveness. It is widely used in recommendation systems, automatic text classification, and semantic search, where the ability to quickly assess the relationship between documents is essential. In what follows, we will see how to compute cosine similarity step by step, starting from a concrete example involving a small set of sentences.
+Embora existam métodos mais sofisticados para medir similaridade semântica, como embeddings neurais ou modelos de linguagem baseados em transformers, a similaridade de cossenos oferece um equilíbrio atraente entre simplicidade matemática e eficácia prática. Ela é amplamente utilizada em sistemas de recomendação, classificação automática de textos e busca semântica, onde a capacidade de avaliar rapidamente a relação entre documentos é essencial. A seguir, veremos como calcular a similaridade de cossenos passo a passo, começando por um exemplo concreto envolvendo um pequeno conjunto de frases.
 
-> It is worth keeping in mind that cosine similarity carries no semantic understanding of language whatsoever. The measure does not grasp the actual meaning of words or sentences but operates purely on a geometric notion of proximity between vectors. Two documents may be judged similar because their numerical representations point in the same direction even when their content is conceptually unrelated, and conversely, documents with closely related meanings may appear distant if their vector representations differ in orientation.
+> Vale a pena ter em mente que a similaridade de cossenos não carrega nenhuma compreensão semântica da linguagem. A medida não capta o significado real das palavras ou frases, mas opera puramente com uma noção geométrica de proximidade entre vetores. Dois documentos podem ser julgados semelhantes porque suas representações numéricas apontam na mesma direção, mesmo quando seu conteúdo é conceitualmente não relacionado e, inversamente, documentos com significados intimamente relacionados podem parecer distantes se suas representações vetoriais diferirem em orientação.
 
-## Distance between vectors and its limitations
+## Distância entre vetores e suas limitações
 
-Before introducing cosine similarity, it is worth examining a more elementary approach to measuring how close two vectors are, namely the Euclidean distance. Given two vectors \(\mathbf{u} = (u_1, u_2, \ldots, u_n)\) and \(\mathbf{v} = (v_1, v_2, \ldots, v_n)\), the Euclidean distance between them is defined as follows:
+Antes de introduzir a similaridade de cossenos, vale a pena examinar uma abordagem mais elementar para medir quão próximos dois vetores estão, a saber, a distância euclidiana. Dados dois vetores \(\mathbf{u} = (u_1, u_2, \ldots, u_n)\) e \(\mathbf{v} = (v_1, v_2, \ldots, v_n)\), a distância euclidiana entre eles é definida da seguinte forma:
 
 \[d(\mathbf{u}, \mathbf{v}) = \sqrt{\sum_{i=1}^{n} (u_i - v_i)^2} \]
 
-This formula measures the straight-line distance between the two points in \(n\)-dimensional space that the vectors identify.
+Essa fórmula mede a distância em linha reta entre os dois pontos no espaço \(n\)-dimensional que os vetores identificam.
 
 ![](/diagrams/algebrica/euclidean-distance.png)
 
-A small value of \(d(\mathbf{u}, \mathbf{v})\) indicates that the two vectors are geometrically close to each other, while a large value indicates that they are far apart. Since the Euclidean distance is an unbounded quantity, it is sometimes convenient to convert it into a similarity score that takes values in a bounded interval. One common way to do this is through the following transformation:
+Um valor pequeno de \(d(\mathbf{u}, \mathbf{v})\) indica que os dois vetores estão geometricamente próximos um do outro, enquanto um valor grande indica que estão distantes. Como a distância euclidiana é uma quantidade ilimitada, às vezes é conveniente convertê-la em uma pontuação de similaridade que assume valores em um intervalo limitado. Uma maneira comum de fazer isso é por meio da seguinte transformação:
 
 \[\text{sim}(\mathbf{u}, \mathbf{v}) = \frac{1}{1 + d(\mathbf{u}, \mathbf{v})} \]
 
-This expression maps the distance to a value in the interval \((0, 1]\). When the two vectors are identical, the distance is zero and the similarity equals 1. As the distance increases, the similarity decreases monotonically towards 0, without ever reaching it.
+Essa expressão mapeia a distância para um valor no intervalo \((0, 1]\). Quando os dois vetores são idênticos, a distância é zero e a similaridade é igual a 1. À medida que a distância aumenta, a similaridade diminui monotonicamente em direção a 0, sem nunca alcançá-lo.
 
 
-The Euclidean distance, however, has a significant limitation when applied to text analysis: it is sensitive to the magnitude of the vectors, not only to their direction. Two documents discussing exactly the same topics will produce vectors that point in the same direction, but one of them might have a much larger norm simply because it is longer. The Euclidean distance would then indicate that the two documents are far apart, even though their content is essentially identical. Cosine similarity addresses this limitation by normalizing the vectors before comparing them, so that only the angle between the two directions is taken into account.
+A distância euclidiana, no entanto, tem uma limitação significativa quando aplicada à análise de textos: ela é sensível à magnitude dos vetores, e não apenas à sua direção. Dois documentos que discutem exatamente os mesmos tópicos produzirão vetores que apontam na mesma direção, mas um deles pode ter uma norma muito maior simplesmente porque é mais longo. A distância euclidiana indicaria então que os dois documentos estão distantes, mesmo que seu conteúdo seja essencialmente idêntico. A similaridade de cossenos resolve essa limitação normalizando os vetores antes de compará-los, de modo que apenas o ângulo entre as duas direções seja levado em conta.
 
-## How to calculate cosine similarity between two vectors
+## Como calcular a similaridade de cossenos entre dois vetores
 
-Cosine similarity is defined as the cosine of the angle formed by two vectors in a given [vector space](<../vector-spaces/>). Given two vectors \(\mathbf{V_x}\) and \(\mathbf{V_y}\) in \(\mathbb{R}^n\), the cosine similarity between them is expressed by the following formula:
+A similaridade de cossenos é definida como o cosseno do ângulo formado por dois vetores em um dado [espaço vetorial](<../vector-spaces/>). Dados dois vetores \(\mathbf{V_x}\) e \(\mathbf{V_y}\) em \(\mathbb{R}^n\), a similaridade de cossenos entre eles é expressa pela seguinte fórmula:
 
 \[C_s(V_x, V_y) = \frac{\displaystyle\sum_{i=1}^{n} V_{x_i} \cdot V_{y_i}}{\sqrt{\displaystyle\sum_{i=1}^{n} (V_{x_i})^2} \cdot \sqrt{\displaystyle\sum_{i=1}^{n} (V_{y_i})^2}} \]
 
-In compact notation, using the dot product and the Euclidean norm, the same expression takes the following form:
+Em notação compacta, usando o produto escalar e a norma euclidiana, a mesma expressão assume a seguinte forma:
 
 \[C_s(V_x, V_y) = \frac{V_x \cdot V_y}{\|V_x\| \, \|V_y\|} \]
 
-In these expressions, \(V_x \cdot V_y\) denotes the dot product of the two vectors, while \(\|V_x\|\) and \(\|V_y\|\) are their respective Euclidean norms. Dividing by the product of the norms is precisely the normalization step that removes the effect of vector magnitude and retains only directional information.
+Nessas expressões, \(V_x \cdot V_y\) denota o produto escalar dos dois vetores, enquanto \(\|V_x\|\) e \(\|V_y\|\) são suas respectivas normas euclidianas. Dividir pelo produto das normas é precisamente o passo de normalização que remove o efeito da magnitude dos vetores e retém apenas a informação direcional.
 
 ![](/diagrams/algebrica/cosine-similarity.png)
 
-The value of cosine similarity ranges between \(-1\) and 1. In text analysis, where vector components are non-negative by construction, the range is restricted to \([0, 1]\). A value close to 1 indicates that the angle between the two vectors is small, meaning the vectors are nearly parallel and the corresponding documents are highly similar. A value close to 0 indicates that the vectors are nearly orthogonal, and therefore that the two documents share little to no common content.
+O valor da similaridade de cossenos varia entre \(-1\) e 1. Na análise de textos, onde as componentes dos vetores são não negativas por construção, o intervalo fica restrito a \([0, 1]\). Um valor próximo de 1 indica que o ângulo entre os dois vetores é pequeno, ou seja, os vetores são quase paralelos e os documentos correspondentes são altamente semelhantes. Um valor próximo de 0 indica que os vetores são quase ortogonais e, portanto, que os dois documentos compartilham pouco ou nenhum conteúdo em comum.
 
-> From a purely mathematical standpoint, a value of \(-1\) indicates that the two vectors point in exactly opposite directions, forming an angle of \(180°\). This case does not arise in text analysis, where all vector components are non-negative, but it remains part of the general mathematical definition.
+> Do ponto de vista puramente matemático, um valor de \(-1\) indica que os dois vetores apontam em direções exatamente opostas, formando um ângulo de \(180°\). Esse caso não ocorre na análise de textos, onde todas as componentes dos vetores são não negativas, mas permanece parte da definição matemática geral.
 
-## Example 1
+## Exemplo 1
 
-Consider three sentences for which we wish to determine the degree of mutual similarity:
+Considere três frases para as quais desejamos determinar o grau de similaridade mútua:
 
-  * \(x\) = I am fond of reading thriller novels.
-  * \(y\) = I prefer reading thriller novels.
-  * \(z\) = Yesterday, I arrived late.
+  * \(x\) = Gosto de ler romances de suspense.
+  * \(y\) = Prefiro ler romances de suspense.
+  * \(z\) = Ontem, cheguei tarde.
 
 
-A preliminary inspection suggests that sentences \(x\) and \(y\) share a common theme, while sentence \(z\) is clearly unrelated to the other two.
+Uma inspeção preliminar sugere que as frases \(x\) e \(y\) compartilham um tema comum, enquanto a frase \(z\) é claramente não relacionada às outras duas.
 
-The first step consists in transforming each sentence into a vector by extracting all distinct words and recording their frequency of occurrence. Before doing so, we remove words that carry little semantic content, such as the conjunction “of”, the pronoun “I”, and the verb “to be”. This filtering step, known as stop-word removal, is standard practice in text analysis, particularly when working with large corpora, as it ensures that the resulting vectors reflect only the most meaningful lexical elements.
+O primeiro passo consiste em transformar cada frase em um vetor, extraindo todas as palavras distintas e registrando sua frequência de ocorrência. Antes de fazer isso, removemos palavras que carregam pouco conteúdo semântico, como a conjunção "de", o pronome "eu" e o verbo "ser". Esse passo de filtragem, conhecido como remoção de stop words, é prática padrão na análise de textos, particularmente ao trabalhar com grandes corpora, pois garante que os vetores resultantes reflitam apenas os elementos lexicais mais significativos.
 
-| arrived| fond| late| novels| prefer| reading| thriller| yesterday  
+| cheguei| gosto| ontem| prefiro| ler| romances| suspense| tarde  
 ---|---|---|---|---|---|---|---|---  
-\(V_x\)| 0| 1| 0| 1| 0| 1| 1| 0  
+\(V_x\)| 0| 1| 0| 0| 1| 1| 1| 0  
 \(V_y\)| 0| 0| 0| 1| 1| 1| 1| 0  
 \(V_z\)| 1| 0| 1| 0| 0| 0| 0| 1  
   
-The result of this process is the previous term-document matrix, where each entry indicates whether a given word is present in the corresponding sentence. The values are binary in this case because each meaningful word appears at most once in each sentence; in general, the entries can also represent raw word frequencies or weighted values such as TF-IDF scores. The vector representation of the three sentences is therefore the following:
+O resultado desse processo é a matriz termo-documento anterior, onde cada entrada indica se uma determinada palavra está presente na frase correspondente. Os valores são binários nesse caso porque cada palavra significativa aparece no máximo uma vez em cada frase; em geral, as entradas também podem representar frequências brutas de palavras ou valores ponderados, como pontuações TF-IDF. A representação vetorial das três frases é, portanto, a seguinte:
 
-  * \(V_x = [0, 1, 0, 1, 0, 1, 1, 0]\)
+  * \(V_x = [0, 1, 0, 0, 1, 1, 1, 0]\)
   * \(V_y = [0, 0, 0, 1, 1, 1, 1, 0]\)
   * \(V_z = [1, 0, 1, 0, 0, 0, 0, 1]\)
 
 
-We now apply the cosine similarity formula to the pair \((V_x, V_y)\), which we expect to yield a high similarity value. The formula to be evaluated is the following:
+Aplicamos agora a fórmula da similaridade de cossenos ao par \((V_x, V_y)\), do qual esperamos obter um valor de similaridade alto. A fórmula a ser calculada é a seguinte:
 
 \[C_s(V_x, V_y) = \frac{V_x \cdot V_y}{\|V_x\| \, \|V_y\|} \]
 
-We begin by computing the dot product \(V_x \cdot V_y\). Multiplying the corresponding components of the two vectors and summing the results, we obtain:
+Começamos calculando o produto escalar \(V_x \cdot V_y\). Multiplicando as componentes correspondentes dos dois vetores e somando os resultados, obtemos:
 
-\[V_x \cdot V_y = (0 \cdot 0) + (1 \cdot 0) + (0 \cdot 0) + (1 \cdot 1) + (0 \cdot 1) + (1 \cdot 1) + (1 \cdot 1) + (0 \cdot 0) = 3 \]
+\[V_x \cdot V_y = (0 \cdot 0) + (1 \cdot 0) + (0 \cdot 0) + (0 \cdot 1) + (1 \cdot 1) + (1 \cdot 1) + (1 \cdot 1) + (0 \cdot 0) = 3 \]
 
-We then compute the Euclidean norm of each vector, which appears in the denominator of the formula. The norm of \(V_x\) is given by:
+Calculamos então a norma euclidiana de cada vetor, que aparece no denominador da fórmula. A norma de \(V_x\) é dada por:
 
-\[\|V_x\| = \sqrt{0^2 + 1^2 + 0^2 + 1^2 + 0^2 + 1^2 + 1^2 + 0^2} = \sqrt{4} = 2 \]
+\[\|V_x\| = \sqrt{0^2 + 1^2 + 0^2 + 0^2 + 1^2 + 1^2 + 1^2 + 0^2} = \sqrt{4} = 2 \]
 
-The norm of \(V_y\) is computed in the same way:
+A norma de \(V_y\) é calculada da mesma forma:
 
 \[\|V_y\| = \sqrt{0^2 + 0^2 + 0^2 + 1^2 + 1^2 + 1^2 + 1^2 + 0^2} = \sqrt{4} = 2 \]
 
-Substituting the computed values into the formula, we obtain a cosine similarity of:
+Substituindo os valores calculados na fórmula, obtemos uma similaridade de cossenos de:
 
-\[C_s(V_x, V_y) = \frac{3}{2 \times 2} = \frac{3}{4} = 0.75 \]
+\[C_s(V_x, V_y) = \frac{3}{2 \times 2} = \frac{3}{4} = 0,75 \]
 
-## The angle between vectors
+## O ângulo entre vetores
 
-To find the angle \(\theta\) between the two vectors \(V_x\) and \(V_y\) from the cosine similarity value, we apply the [arccosine](<../arcsine-and-arccosine>) function. Since cosine similarity is defined as the cosine of the angle between the two vectors, the angle can be recovered by inverting that relationship. In the present case we obtain:
+Para encontrar o ângulo \(\theta\) entre os dois vetores \(V_x\) e \(V_y\) a partir do valor da similaridade de cossenos, aplicamos a função [arco-cosseno](<../arcsine-and-arccosine>). Como a similaridade de cossenos é definida como o cosseno do ângulo entre os dois vetores, o ângulo pode ser recuperado invertendo essa relação. No presente caso, obtemos:
 
-\[\theta = \arccos(0.75) \approx 41.4^\circ \]
+\[\theta = \arccos(0,75) \approx 41,4^\circ \]
 
-This result is consistent with the high similarity value computed earlier: an angle of approximately \(41.4^\circ\) indicates that the two vectors are oriented in nearly the same direction in the feature space. In general, as the angle between two vectors decreases towards zero, their cosine similarity approaches 1, reflecting an increasing degree of similarity between the corresponding documents.
+Esse resultado é consistente com o alto valor de similaridade calculado anteriormente: um ângulo de aproximadamente \(41,4^\circ\) indica que os dois vetores estão orientados em direções quase iguais no espaço de características. Em geral, à medida que o ângulo entre dois vetores diminui em direção a zero, sua similaridade de cossenos se aproxima de 1, refletindo um grau crescente de similaridade entre os documentos correspondentes.
 
-## Cosine similarity and vector orthogonality
+## Similaridade de cossenos e ortogonalidade de vetores
 
-Let us now compute the cosine similarity between \(V_x\) and \(V_z\), which represent sentences with entirely different subject matter. The dot product \(V_x \cdot V_z\) is obtained by multiplying the corresponding components of the two vectors and summing the results:
+Calculemos agora a similaridade de cossenos entre \(V_x\) e \(V_z\), que representam frases com assuntos completamente diferentes. O produto escalar \(V_x \cdot V_z\) é obtido multiplicando as componentes correspondentes dos dois vetores e somando os resultados:
 
-\[V_x \cdot V_z = (0 \cdot 1) + (1 \cdot 0) + (0 \cdot 1) + (1 \cdot 0) + (0 \cdot 0) + (1 \cdot 0) + (1 \cdot 0) + (0 \cdot 1) = 0 \]
+\[V_x \cdot V_z = (0 \cdot 1) + (1 \cdot 0) + (0 \cdot 1) + (0 \cdot 0) + (1 \cdot 0) + (1 \cdot 0) + (1 \cdot 0) + (0 \cdot 1) = 0 \]
 
-Since the numerator of the cosine similarity formula is equal to zero, the cosine similarity between \(V_x\) and \(V_z\) is itself equal to zero. This result indicates that the two vectors are orthogonal, meaning they share no common features whatsoever. From a linguistic standpoint, this is entirely consistent with the observation that sentences \(x\) and \(z\) have no words in common once the stop words have been removed.
+Como o numerador da fórmula da similaridade de cossenos é igual a zero, a similaridade de cossenos entre \(V_x\) e \(V_z\) também é igual a zero. Esse resultado indica que os dois vetores são ortogonais, ou seja, não compartilham nenhuma característica em comum. Do ponto de vista linguístico, isso é totalmente consistente com a observação de que as frases \(x\) e \(z\) não têm palavras em comum depois que as stop words foram removidas.
 
-## Python implementation
+## Implementação em Python
 
-Below is an example of Python code for calculating the cosine similarity of vectors \(V_x\) and \(V_y\). It needs only NumPy, so it runs in any Python environment with `numpy` installed.
+Abaixo está um exemplo de código Python para calcular a similaridade de cossenos dos vetores \(V_x\) e \(V_y\). Ele precisa apenas do NumPy, portanto roda em qualquer ambiente Python com `numpy` instalado.
     
     
     import numpy as np
     # Define the vectors
-    Vx = np.array([0, 1, 0, 1, 0, 1, 1, 0])
+    Vx = np.array([0, 1, 0, 0, 1, 1, 1, 0])
     Vy = np.array([0, 0, 0, 1, 1, 1, 1, 0])
     # Function to calculate cosine similarity
     def cosine_similarity(vector1, vector2):
@@ -137,7 +137,7 @@ Below is an example of Python code for calculating the cosine similarity of vect
     print(f"Cosine similarity (Vx,Vy): {similarity}")
     
 
-> Having removed some words from the original example sentences to make the evaluation more precise, the sentences have been directly inserted as vectors in the code, returning a cosine similarity value of 0.75. For a complete example that starts from the raw sentences, the following code can be considered instead. In this case, the cosine similarity value between \(V_x\) and \(V_y\) will be approximately 0.48.
+> Tendo removido algumas palavras das frases originais do exemplo para tornar a avaliação mais precisa, as frases foram inseridas diretamente como vetores no código, retornando um valor de similaridade de cossenos de 0,75. Para um exemplo completo que parte das frases brutas, pode-se considerar, em vez disso, o código a seguir. Nesse caso, o valor da similaridade de cossenos entre \(V_x\) e \(V_y\) será aproximadamente 0,48.
 
     
     
@@ -157,24 +157,24 @@ Below is an example of Python code for calculating the cosine similarity of vect
     print("Cosine Similarity Matrix:\n", cosine_sim)
     
 
-## Conclusions
+## Conclusões
 
-Cosine similarity is a mathematically well-founded and computationally efficient measure for assessing the degree of similarity between documents of moderate length. Its main strength lies in the normalization it performs: by focusing on the direction of the vectors rather than their magnitude, it correctly identifies as similar those documents that share the same thematic content, regardless of how long they are.
+A similaridade de cossenos é uma medida matematicamente bem fundamentada e computacionalmente eficiente para avaliar o grau de similaridade entre documentos de comprimento moderado. Sua principal força está na normalização que realiza: ao focar na direção dos vetores em vez de sua magnitude, ela identifica corretamente como semelhantes aqueles documentos que compartilham o mesmo conteúdo temático, independentemente de seu comprimento.
 
-For longer documents, however, the situation is more nuanced. As the length of a text increases, so does the complexity of its semantic structure, and a single angle in a term-frequency vector space may no longer be sufficient to capture subtle differences in meaning. In such cases, more sophisticated approaches, such as dense vector representations produced by neural language models, are generally more appropriate.
+Para documentos mais longos, no entanto, a situação é mais nuançada. À medida que o comprimento de um texto aumenta, também aumenta a complexidade de sua estrutura semântica, e um único ângulo em um espaço vetorial de frequência de termos pode não ser mais suficiente para capturar diferenças sutis de significado. Nesses casos, abordagens mais sofisticadas, como representações vetoriais densas produzidas por modelos de linguagem neurais, são geralmente mais apropriadas.
 
-Technique
+Técnica
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, onde cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Advanced
+Avançado
 
 3
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Cosine Function](https://algebrica.org/cosine-function/), [Vector Spaces](https://algebrica.org/vector-spaces/), [Vectors](https://algebrica.org/vectors/), are required as prerequisites for this entry.
+Os seguintes conceitos, [Função cosseno](https://algebrica.org/cosine-function/), [Espaços vetoriais](https://algebrica.org/vector-spaces/), [Vetores](https://algebrica.org/vectors/), são exigidos como pré-requisitos para este verbete.

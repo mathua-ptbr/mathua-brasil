@@ -1,17 +1,17 @@
-# Quadratic Forms and Definiteness
+# Formas quadráticas e definição de sinal
 
-**Quadratic form:** For a symmetric matrix $A$, the quadratic form is $q(x) = x^T A x = \sum_i a_{ii} x_i^2 + 2\sum_{i<j} a_{ij} x_i x_j$. Definiteness describes its sign: positive definite if $q(x) > 0$ for every nonzero $x$, negative definite if $q(x) < 0$, indefinite if it takes both signs, and semidefinite if it can be zero away from the origin.
+**Forma quadrática:** Para uma matriz simétrica $A$, a forma quadrática é $q(x) = x^T A x = \sum_i a_{ii} x_i^2 + 2\sum_{i<j} a_{ij} x_i x_j$. A definição de sinal descreve o seu sinal: definida positiva se $q(x) > 0$ para todo $x$ não nulo, definida negativa se $q(x) < 0$, indefinida se assume ambos os sinais, e semidefinida se pode ser zero fora da origem.
 
-## From a symmetric matrix to a quadratic form
+## De uma matriz simétrica para uma forma quadrática
 
-The symmetric part of a matrix determines the quadratic form, because the skew part cancels in $x^T A x$. In an orthonormal eigenbasis the form becomes $\lambda_1 y_1^2 + \dots + \lambda_n y_n^2$, so the signs of the eigenvalues decide the definiteness.
+A parte simétrica de uma matriz determina a forma quadrática, porque a parte antissimétrica se cancela em $x^T A x$. Em uma base ortonormal de autovetores, a forma se torna $\lambda_1 y_1^2 + \dots + \lambda_n y_n^2$, de modo que os sinais dos autovalores decidem a definição de sinal.
 
-## Worked: classifying 2x2 forms
+## Resolvido: classificando formas 2x2
 
-1. $q(x,y) = x^2 + y^2$ is positive definite: it is a sum of squares and vanishes only at the origin.
-2. $q(x,y) = x^2 - y^2$ is indefinite: positive at $(1,0)$ and negative at $(0,1)$.
-3. The form with matrix $[[2,1],[1,2]]$ has eigenvalues 3 and 1, both positive, so it is positive definite.
+1. $q(x,y) = x^2 + y^2$ é definida positiva: é uma soma de quadrados e se anula apenas na origem.
+2. $q(x,y) = x^2 - y^2$ é indefinida: positiva em $(1,0)$ e negativa em $(0,1)$.
+3. A forma com matriz $[[2,1],[1,2]]$ tem autovalores 3 e 1, ambos positivos, logo é definida positiva.
 
-## Sylvester's criterion
+## Critério de Sylvester
 
-A symmetric matrix is positive definite exactly when all its leading principal minors are positive. For $[[a,b],[b,c]]$ that means $a > 0$ and $ac - b^2 > 0$. The determinant test is the 2x2 case of the same rule, and it is why a positive determinant alone is not enough: the leading entry must also be positive.
+Uma matriz simétrica é definida positiva exatamente quando todos os seus menores principais líderes são positivos. Para $[[a,b],[b,c]]$ isso significa $a > 0$ e $ac - b^2 > 0$. O teste do determinante é o caso 2x2 da mesma regra, e é por isso que um determinante positivo sozinho não basta: a entrada líder também deve ser positiva.

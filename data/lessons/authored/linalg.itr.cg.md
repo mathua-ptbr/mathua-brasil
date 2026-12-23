@@ -1,21 +1,21 @@
-# Conjugate gradients
+# Gradientes conjugados
 
-Conjugate gradients solves a symmetric positive definite system by minimising the quadratic form along mutually conjugate directions. It needs one matrix-vector product per step.
+O método dos gradientes conjugados resolve um sistema simétrico positivo definido minimizando a forma quadrática ao longo de direções mutuamente conjugadas. Ele precisa de um produto matriz-vetor por passo.
 
-## Directions
+## Direções
 
-Search directions are chosen to be conjugate with respect to the matrix. Each step is optimal along its direction and never spoils earlier directions.
+As direções de busca são escolhidas de modo a serem conjugadas em relação à matriz. Cada passo é ótimo ao longo de sua direção e nunca prejudica as direções anteriores.
 
-## Short recurrence
+## Recorrência curta
 
-The method needs only the current residual and direction, not the whole Krylov basis. This keeps storage constant.
+O método precisa apenas do resíduo e da direção atuais, e não de toda a base de Krylov. Isso mantém o armazenamento constante.
 
-## Finite termination
+## Terminação finita
 
-In exact arithmetic the method reaches the solution in at most n steps. Rounding usually delays termination, so a residual tolerance is used.
+Em aritmética exata, o método chega à solução em no máximo n passos. O arredondamento costuma atrasar a terminação, então se usa uma tolerância para o resíduo.
 
-To check your understanding, choose conjugate directions, update the residual and bound by n steps.
+Para verificar seu entendimento, escolha direções conjugadas, atualize o resíduo e limite por n passos.
 
-Conjugate gradients is the Krylov method that fits in a fixed amount of memory.
+Os gradientes conjugados são o método de Krylov que cabe em uma quantidade fixa de memória.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de seguir adiante. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a fechar, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

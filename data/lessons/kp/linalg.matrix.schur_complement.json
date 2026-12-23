@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Schur complement",
-    "section": "The Schur complement",
+    "label": "O complemento de Schur",
+    "section": "O complemento de Schur",
     "subgoals": [
-      "State the governing relation for schur complements",
-      "Identify the quantities in the the schur complement step",
-      "Carry out the the schur complement computation"
+      "Enunciar a relação que rege os complementos de Schur",
+      "Identificar as grandezas na etapa do complemento de Schur",
+      "Realizar o cálculo do complemento de Schur"
     ]
   },
   {
-    "label": "Determinant",
-    "section": "Determinant",
+    "label": "Determinante",
+    "section": "Determinante",
     "subgoals": [
-      "State the governing relation for schur complements",
-      "Identify the quantities in the determinant step",
-      "Carry out the determinant computation"
+      "Enunciar a relação que rege os complementos de Schur",
+      "Identificar as grandezas na etapa do determinante",
+      "Realizar o cálculo do determinante"
     ]
   },
   {
-    "label": "Invertibility",
-    "section": "Invertibility",
+    "label": "Invertibilidade",
+    "section": "Invertibilidade",
     "subgoals": [
-      "State the governing relation for schur complements",
-      "Identify the quantities in the invertibility step",
-      "Carry out the invertibility computation"
+      "Enunciar a relação que rege os complementos de Schur",
+      "Identificar as grandezas na etapa da invertibilidade",
+      "Realizar o cálculo da invertibilidade"
     ]
   }
 ]

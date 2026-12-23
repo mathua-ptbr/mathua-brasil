@@ -1,29 +1,29 @@
 [
   {
-    "label": "Entrywise product",
-    "section": "Entrywise product",
+    "label": "Produto entrada a entrada",
+    "section": "Produto entrada por entrada",
     "subgoals": [
-      "State the governing relation for hadamard products",
-      "Identify the quantities in the entrywise product step",
-      "Carry out the entrywise product computation"
+      "Enunciar a relação que rege os produtos de Hadamard",
+      "Identificar as grandezas na etapa do produto entrada a entrada",
+      "Realizar o cálculo do produto entrada a entrada"
     ]
   },
   {
-    "label": "Trace",
-    "section": "Trace",
+    "label": "Traço",
+    "section": "Traço",
     "subgoals": [
-      "State the governing relation for hadamard products",
-      "Identify the quantities in the trace step",
-      "Carry out the trace computation"
+      "Enunciar a relação que rege os produtos de Hadamard",
+      "Identificar as grandezas na etapa do traço",
+      "Realizar o cálculo do traço"
     ]
   },
   {
-    "label": "Sum of entries",
-    "section": "Sum of entries",
+    "label": "Soma das entradas",
+    "section": "Soma das entradas",
     "subgoals": [
-      "State the governing relation for hadamard products",
-      "Identify the quantities in the sum of entries step",
-      "Carry out the sum of entries computation"
+      "Enunciar a relação que rege os produtos de Hadamard",
+      "Identificar as grandezas na etapa da soma das entradas",
+      "Realizar o cálculo da soma das entradas"
     ]
   }
 ]

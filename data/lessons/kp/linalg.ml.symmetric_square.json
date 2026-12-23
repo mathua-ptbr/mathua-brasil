@@ -1,29 +1,29 @@
 [
   {
-    "label": "Basis",
-    "section": "Basis",
+    "label": "Base",
+    "section": "Base",
     "subgoals": [
-      "Count unordered pairs",
-      "Include repeated vectors",
-      "Compute the dimension"
+      "Contar pares não ordenados",
+      "Incluir vetores repetidos",
+      "Calcular a dimensão"
     ]
   },
   {
-    "label": "Quadratic forms",
-    "section": "Quadratic forms",
+    "label": "Formas quadráticas",
+    "section": "Formas quadráticas",
     "subgoals": [
-      "Identify the dual",
-      "Polarise a quadratic form",
-      "Read the diagonal"
+      "Identificar o dual",
+      "Polarizar uma forma quadrática",
+      "Ler a diagonal"
     ]
   },
   {
-    "label": "Symmetry",
-    "section": "Symmetry",
+    "label": "Simetria",
+    "section": "Simetria",
     "subgoals": [
-      "Average with the swap",
-      "Symmetrise a pure tensor",
-      "Check the fixed points"
+      "Fazer a média com a troca",
+      "Simetrizar um tensor puro",
+      "Verificar os pontos fixos"
     ]
   }
 ]

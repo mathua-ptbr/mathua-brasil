@@ -1,21 +1,21 @@
-# Arnoldi basis construction
+# Construção da base de Arnoldi
 
-The Arnoldi process builds an orthonormal basis of a Krylov subspace. Each new vector is orthogonalised against all previous ones.
+O processo de Arnoldi constrói uma base ortonormal de um subespaço de Krylov. Cada novo vetor é ortogonalizado em relação a todos os anteriores.
 
-## Step
+## Passo
 
-Multiply the last basis vector by the matrix, then orthogonalise against the existing basis. The norm of the remainder gives the next basis vector.
+Multiplique o último vetor da base pela matriz e, em seguida, ortogonalize-o em relação à base existente. A norma do resto fornece o próximo vetor da base.
 
 ## Hessenberg
 
-The coefficients of the orthogonalisation form an upper Hessenberg matrix. Its eigenvalues approximate those of the original matrix, which is the basis of iterative eigensolvers.
+Os coeficientes da ortogonalização formam uma matriz de Hessenberg superior. Seus autovalores aproximam os da matriz original, o que é a base dos métodos iterativos para autovalores.
 
-## Cost
+## Custo
 
-Step k costs k inner products and one matrix-vector product. Storage grows linearly with k unless the process is restarted.
+O passo k custa k produtos internos e um produto matriz-vetor. O armazenamento cresce linearmente com k, a menos que o processo seja reiniciado.
 
-To check your understanding, multiply by the matrix, collect the coefficients and count inner products.
+Para verificar sua compreensão, multiplique pela matriz, colete os coeficientes e conte os produtos internos.
 
-Arnoldi is Gram-Schmidt applied to a Krylov sequence, and its Hessenberg matrix is the reward.
+Arnoldi é o processo de Gram-Schmidt aplicado a uma sequência de Krylov, e sua matriz de Hessenberg é a recompensa.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

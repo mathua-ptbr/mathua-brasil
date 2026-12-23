@@ -225,3 +225,31 @@
 - **Análise complexa e integração:** `analytic / holomorphic` → `analítica / holomorfa`; `Cauchy-Riemann equations` → `equações de Cauchy-Riemann`; `branch / branch cut` → `ramo / corte de ramificação`; `contour integration` → `integração de contorno`; `Cauchy-Goursat theorem` → `Teorema de Cauchy-Goursat`; `Cauchy integral formula` → `fórmula integral de Cauchy`; `residue / Residue Theorem` → `resíduo / Teorema dos resíduos`; `simple / higher-order pole` → `polo simples / de ordem superior`; `winding number` → `número de enrolamento`; `Jordan's lemma` → `lema de Jordan`; `Laurent series` → `série de Laurent`; `power series / radius of convergence` → `série de potências / raio de convergência`.
 - **Inteiros gaussianos, geometria e polinômios:** `Gaussian integers / primes` → `inteiros gaussianos / primos gaussianos`; `norm` → `norma`; `unit / associate` → `unidade / associado`; `two-squares theorem` → `teorema dos dois quadrados`; `Pythagorean triples` → `ternos pitagóricos`; `Eisenstein integers` → `inteiros de Eisenstein`; `square lattice` → `rede quadrada`; `spiral similarity` → `semelhança espiral`; `Ptolemy's / triangle inequality` → `desigualdade de Ptolomeu / desigualdade triangular`; `centroid` → `baricentro`; `Fundamental Theorem of Algebra` → `Teorema Fundamental da Álgebra`; `discriminant / resultant` → `discriminante / resultante`; `split polynomial` → `polinômio cindido`; `Chebyshev polynomials` → `polinômios de Chebyshev`.
 - **Funções especiais e topologia:** `gamma / beta function` → `função gama / beta`; `half-integers` → `semi-inteiros`; `Riemann zeta / theta function` → `função zeta / teta`; `Bessel / Airy / hypergeometric / polygamma / error function` → `função de Bessel / de Airy / hipergeométrica / poligama / erro`; `polylogarithm` → `polilogaritmo`; `Riemann sphere` → `esfera de Riemann`; `stereographic projection` → `projeção estereográfica`; `open / closed set` → `conjunto aberto / fechado`; `domain` → `domínio`.
+
+## 15. Álgebra Linear (`linalg.*`)
+
+| Inglês | Português (pt-BR) |
+| --- | --- |
+| matrix / row / column / entry | matriz / linha / coluna / entrada |
+| row reduction / Gaussian elimination | escalonamento / eliminação de Gauss |
+| row echelon form / RREF | forma escalonada / forma escalonada reduzida por linhas |
+| identity matrix / inverse / transpose | matriz identidade / inversa / transposta |
+| determinant / trace / rank / nullity | determinante / traço / posto / nulidade |
+| Rank-Nullity Theorem | teorema do posto e da nulidade |
+| vector space / subspace | espaço vetorial / subespaço |
+| span / linear independence | gerador (subespaço gerado) / independência linear |
+| basis / dimension / change of basis | base / dimensão / mudança de base |
+| linear transformation / kernel / image | transformação linear / núcleo / imagem |
+| eigenvalue / eigenvector / eigenspace | autovalor / autovetor / autoespaço |
+| diagonalization / similar matrices | diagonalização / matrizes semelhantes |
+| minimal polynomial / Cayley-Hamilton | polinômio minimal / Cayley-Hamilton |
+| dot product / inner product / cross product | produto escalar / produto interno / produto vetorial |
+| orthogonal / orthonormal / projection | ortogonal / ortonormal / projeção |
+| orthogonal complement / least squares | complemento ortogonal / mínimos quadrados |
+| singular value decomposition (SVD) | decomposição em valores singulares (SVD) |
+| quadratic form / Sylvester's law | forma quadrática / lei de inércia de Sylvester |
+| dual space / annihilator / quotient space | espaço dual / anulador / espaço quociente |
+| adjoint / invariant subspace / direct sum | adjunta / subespaço invariante / soma direta |
+| tensor product / exterior square / wedge product | produto tensorial / quadrado exterior / produto wedge |
+| condition number / pivoting | número de condição / pivoteamento |
+| forward error / backward error / machine epsilon | erro direto / erro reverso / épsilon de máquina |

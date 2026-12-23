@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is cosine similarity",
-    "section": "What is cosine similarity",
+    "label": "O que é similaridade de cossenos",
+    "section": "O que é similaridade de cossenos",
     "subgoals": [
-      "Encode each document as a feature vector",
-      "Divide the dot product by both norms",
-      "Read 1 as same direction and 0 as orthogonal"
+      "Codificar cada documento como um vetor de características",
+      "Dividir o produto escalar pelas duas normas",
+      "Interpretar 1 como mesma direção e 0 como ortogonal"
     ]
   },
   {
-    "label": "Distance between vectors and its limitations",
-    "section": "Distance between vectors and its limitations",
+    "label": "Distância entre vetores e suas limitações",
+    "section": "Distância entre vetores e suas limitações",
     "subgoals": [
-      "Compute Euclidean distance between endpoints",
-      "Spot long documents dominating the distance",
-      "Switch to the angle to ignore length"
+      "Calcular a distância euclidiana entre os pontos extremos",
+      "Perceber que documentos longos dominam a distância",
+      "Passar a usar o ângulo para ignorar o comprimento"
     ]
   },
   {
-    "label": "The angle between vectors",
-    "section": "The angle between vectors",
+    "label": "O ângulo entre vetores",
+    "section": "O ângulo entre vetores",
     "subgoals": [
-      "Solve cos(theta) = (A.B)/(|A||B|)",
-      "Take arccos to recover theta",
-      "Flag orthogonal pairs at cos = 0"
+      "Resolver cos(theta) = (A.B)/(|A||B|)",
+      "Aplicar arccos para recuperar theta",
+      "Identificar pares ortogonais quando cos = 0"
     ]
   }
 ]

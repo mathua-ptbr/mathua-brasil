@@ -1,29 +1,29 @@
 [
   {
-    "label": "Consumption and Technology Matrices",
-    "section": "Consumption and Technology Matrices",
+    "label": "Matrizes de consumo e de tecnologia",
+    "section": "Matrizes de Consumo e de Tecnologia",
     "subgoals": [
-      "Read a technology matrix by columns",
-      "Interpret row sums as internal consumption",
-      "Distinguish intermediate demand from final demand"
+      "Ler uma matriz de tecnologia por colunas",
+      "Interpretar as somas das linhas como consumo interno",
+      "Distinguir demanda intermediária de demanda final"
     ]
   },
   {
-    "label": "Solving (I - A)x = d",
-    "section": "Solving (I - A)x = d",
+    "label": "Resolver (I - A)x = d",
+    "section": "Resolvendo (I - A)x = d",
     "subgoals": [
-      "Derive the balance equation x = Ax + d",
-      "Form the matrix I - A",
-      "Solve for total production from final demand"
+      "Deduzir a equação de equilíbrio x = Ax + d",
+      "Formar a matriz I - A",
+      "Resolver para a produção total a partir da demanda final"
     ]
   },
   {
-    "label": "Productive Economies and the Inverse",
-    "section": "Productive Economies and the Inverse",
+    "label": "Economias produtivas e a inversa",
+    "section": "Economias Produtivas e a Inversa",
     "subgoals": [
-      "Compute the determinant of I - A",
-      "Interpret the total requirements matrix",
-      "Recognize when production stays nonnegative"
+      "Calcular o determinante de I - A",
+      "Interpretar a matriz de requisitos totais",
+      "Reconhecer quando a produção permanece não negativa"
     ]
   }
 ]

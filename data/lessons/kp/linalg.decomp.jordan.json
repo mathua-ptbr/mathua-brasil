@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: [[2,1],[0,2]] is one block",
-    "section": "Worked: [[2,1],[0,2]] is one block",
+    "label": "Resolvido: [[2,1],[0,2]] é um bloco",
+    "section": "Resolvido: [[2,1],[0,2]] é um bloco",
     "subgoals": [
-      "Read eigenvalue 2 doubled",
-      "Count one eigenvector direction",
-      "Conclude a single block"
+      "Ler o autovalor 2 com multiplicidade dupla",
+      "Contar uma direção de autovetor",
+      "Concluir que há um único bloco"
     ]
   },
   {
-    "label": "Worked: counting blocks in a diagonalizable 3x3",
-    "section": "Worked: counting blocks in a diagonalizable 3x3",
+    "label": "Resolvido: contando blocos em uma matriz 3x3 diagonalizável",
+    "section": "Resolvido: contando blocos em uma 3x3 diagonalizável",
     "subgoals": [
-      "Force all blocks 1x1",
-      "Count three",
-      "Confirm full supply"
+      "Forçar todos os blocos 1x1",
+      "Contar três",
+      "Confirmar o suprimento completo"
     ]
   },
   {
-    "label": "Minimal polynomial",
-    "section": "Minimal polynomial",
+    "label": "Polinômio minimal",
+    "section": "Polinômio minimal",
     "subgoals": [
-      "Take the largest block per eigenvalue",
-      "Read exponents off sizes",
-      "Pin the polynomial"
+      "Tomar o maior bloco por autovalor",
+      "Ler os expoentes a partir dos tamanhos",
+      "Fixar o polinômio"
     ]
   }
 ]

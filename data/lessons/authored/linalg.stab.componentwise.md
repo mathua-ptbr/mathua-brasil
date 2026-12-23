@@ -1,21 +1,21 @@
-# Componentwise stability
+# Estabilidade entrada por entrada
 
-Componentwise analysis bounds each entry of the error separately. It is sharper than a norm bound when the data have widely different scales.
+A análise entrada por entrada limita cada elemento do erro separadamente. Ela é mais precisa do que uma limitação por norma quando os dados têm escalas muito diferentes.
 
-## Perturbation
+## Perturbação
 
-Componentwise backward error perturbs each data entry by a relative amount. The bound is expressed with absolute values entry by entry.
+O erro reverso entrada por entrada perturba cada elemento dos dados por uma quantidade relativa. A limitação é expressa com valores absolutos, elemento por elemento.
 
-## Condition
+## Condição
 
-The componentwise condition number divides the solution sensitivity by the data perturbation, again entry by entry. It can differ greatly from the norm condition number.
+O número de condição entrada por entrada divide a sensibilidade da solução pela perturbação dos dados, novamente elemento por elemento. Ele pode diferir bastante do número de condição por norma.
 
-## Scaling
+## Escalonamento
 
-Row and column scaling change the componentwise condition number. Choosing a good scaling is part of formulating a stable problem.
+O escalonamento de linhas e colunas altera o número de condição entrada por entrada. Escolher um bom escalonamento faz parte da formulação de um problema estável.
 
-To check your understanding, perturb entries, divide sensitivities and scale rows.
+Para verificar sua compreensão, perturbe elementos, divida sensibilidades e escale linhas.
 
-Componentwise analysis respects the units of each entry, which a single norm discards.
+A análise entrada por entrada respeita as unidades de cada elemento, o que uma única norma descarta.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.
