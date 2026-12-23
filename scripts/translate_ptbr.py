@@ -28,6 +28,7 @@ DONE_KP_TRACK3B = {
     "data/lessons/kp/frac.sub.word.json",
 }
 HEADING_RE = re.compile(r"^##\s+(.+?)\s*$", re.M)
+HEADING_LEVEL_RE = re.compile(r"^(#{1,4})\s+(.+?)\s*$", re.M)
 FENCE_RE = re.compile(r"^```[a-zA-Z0-9_-]*\n(.*?)\n```$", re.S)
 THINK_RE = re.compile(r"<think>.*?</think>\s*", re.S)
 LOCK = threading.Lock()
@@ -66,11 +67,22 @@ def extract_headings(md):
     return HEADING_RE.findall(md.replace("\r\n", "\n"))
 
 
+def extract_all_headings(md):
+    return [(len(lvl), txt) for lvl, txt in HEADING_LEVEL_RE.findall(md.replace("\r\n", "\n"))]
+
+
+def heading_level_counts(md):
+    counts = {1: 0, 2: 0, 3: 0, 4: 0}
+    for lvl, _ in extract_all_headings(md):
+        counts[lvl] += 1
+    return counts
+
+
 def sha256_text(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
-def call_deepinfra(api_key, model, messages, json_mode=False, temperature=0.0, timeout=90, retries=3):
+def call_deepinfra(api_key, model, messages, json_mode=False, temperature=0.0, timeout=240, retries=3):
     payload = {
         "model": model,
         "messages": messages,
@@ -157,25 +169,45 @@ def translate_with_qa(api_key, model, sys_prompt, user_prompt, validator, json_m
     raise RuntimeError(f"QA failed after {qa_retries + 1} attempts: {'; '.join(last_errs)}")
 
 
-def translate_authored_text(api_key, model, sys_prompt, orig_md, rel_path):
-    orig_h = extract_headings(orig_md)
+def translate_markdown_text(api_key, model, sys_prompt, orig_md, rel_path, is_teaching=False):
+    orig_h2 = extract_headings(orig_md)
+    orig_counts = heading_level_counts(orig_md) if is_teaching else None
 
     def validate(raw):
         out = strip_fences(raw).rstrip() + "\n"
         errs, warns = [], []
         qa.check_katex(out, rel_path, errs)
         qa.check_text_hygiene(out, rel_path, errs, warns)
-        got_h = extract_headings(out)
-        if len(got_h) != len(orig_h):
-            errs.append(f"## heading count {len(got_h)} != {len(orig_h)} (expected {orig_h})")
+        if is_teaching:
+            got_counts = heading_level_counts(out)
+            if got_counts != orig_counts:
+                errs.append(f"heading counts mismatch: got={got_counts} expected={orig_counts}")
+            if len(orig_md) > 2000 and len(out) < int(len(orig_md) * 0.65):
+                errs.append(f"output looks truncated ({len(out)} chars vs orig {len(orig_md)} chars)")
+        else:
+            got_h = extract_headings(out)
+            if len(got_h) != len(orig_h2):
+                errs.append(f"## heading count {len(got_h)} != {len(orig_h2)} (expected {orig_h2})")
         return out, errs, warns
 
-    user_prompt = (
-        f"Traduza o arquivo Markdown abaixo ({rel_path}) para pt-BR. "
-        f"Mantenha exatamente {len(orig_h)} título(s) de nível ## na mesma ordem.\n\n"
-        + orig_md
-    )
+    if is_teaching:
+        lvl_desc = ", ".join(f"{'#' * k}={v}" for k, v in orig_counts.items() if v)
+        user_prompt = (
+            f"Traduza integralmente o arquivo Markdown de aula abaixo ({rel_path}) para pt-BR, sem resumir ou omitir seções, exemplos ou exercícios. "
+            f"Mantenha exatamente a mesma contagem e ordem de títulos ({lvl_desc}).\n\n"
+            + orig_md
+        )
+    else:
+        user_prompt = (
+            f"Traduza o arquivo Markdown abaixo ({rel_path}) para pt-BR. "
+            f"Mantenha exatamente {len(orig_h2)} título(s) de nível ## na mesma ordem.\n\n"
+            + orig_md
+        )
     return translate_with_qa(api_key, model, sys_prompt, user_prompt, validate, json_mode=False)
+
+
+def translate_authored_text(api_key, model, sys_prompt, orig_md, rel_path):
+    return translate_markdown_text(api_key, model, sys_prompt, orig_md, rel_path, is_teaching=False)
 
 
 def extract_kp_payload(orig_data):
@@ -198,6 +230,20 @@ def extract_kp_payload(orig_data):
                     vp["predict"] = pp
             if vp:
                 entry["visual"] = vp
+        sl = item.get("slice")
+        if isinstance(sl, dict):
+            sp = {}
+            for k in ("rule", "note"):
+                if isinstance(sl.get(k), str):
+                    sp[k] = sl[k]
+            if isinstance(sl.get("examples"), list):
+                sp["examples"] = [
+                    {ek: ex[ek] for ek in ("item", "says") if isinstance(ex.get(ek), str)}
+                    for ex in sl["examples"]
+                    if isinstance(ex, dict)
+                ]
+            if sp:
+                entry["slice"] = sp
         items.append(entry)
     return {"items": items}
 
@@ -219,6 +265,16 @@ def apply_kp_payload(orig_data, payload_items, heading_map):
                 for k in ("question", "options", "explain"):
                     if k in tp:
                         item["visual"]["predict"][k] = tp[k]
+        if "slice" in tr and isinstance(item.get("slice"), dict):
+            ts = tr["slice"]
+            for k in ("rule", "note"):
+                if k in ts:
+                    item["slice"][k] = ts[k]
+            if "examples" in ts and isinstance(item["slice"].get("examples"), list):
+                for orig_ex, tr_ex in zip(item["slice"]["examples"], ts["examples"]):
+                    for ek in ("item", "says"):
+                        if ek in tr_ex:
+                            orig_ex[ek] = tr_ex[ek]
     return out
 
 
@@ -265,6 +321,25 @@ def translate_kp_data(api_key, model, sys_prompt, orig_data, rel_path, heading_m
                                 not isinstance(gp.get("options"), list) or len(gp["options"]) != len(op["options"])
                             ):
                                 errs.append(f"items[{idx}].visual.predict.options len != {len(op['options'])}")
+            if "slice" in o:
+                os_, gs_ = o["slice"], g.get("slice")
+                if not isinstance(gs_, dict):
+                    errs.append(f"items[{idx}].slice missing")
+                else:
+                    for k in ("rule", "note"):
+                        if k in os_ and (not isinstance(gs_.get(k), str) or not gs_[k].strip()):
+                            errs.append(f"items[{idx}].slice.{k} missing/empty")
+                    if "examples" in os_:
+                        if not isinstance(gs_.get("examples"), list) or len(gs_["examples"]) != len(os_["examples"]):
+                            errs.append(f"items[{idx}].slice.examples len != {len(os_['examples'])}")
+                        else:
+                            for ei, (oe, ge) in enumerate(zip(os_["examples"], gs_["examples"])):
+                                if not isinstance(ge, dict):
+                                    errs.append(f"items[{idx}].slice.examples[{ei}] must be object")
+                                else:
+                                    for ek in oe:
+                                        if not isinstance(ge.get(ek), str) or not ge[ek].strip():
+                                            errs.append(f"items[{idx}].slice.examples[{ei}].{ek} missing/empty")
         if errs:
             return None, errs, warns
         merged = apply_kp_payload(orig_data, got, heading_map)
@@ -349,20 +424,29 @@ def append_cache(cache_path, row):
 
 def get_heading_map(rel_kp, out_dir=None, ref="upstream-snapshot"):
     stem = pathlib.Path(rel_kp).stem
-    rel_md = f"data/lessons/authored/{stem}.md"
-    orig_md = qa.git_show(ref, rel_md)
-    if orig_md is None:
-        return {}
-    tr_path = (pathlib.Path(out_dir) / rel_md) if out_dir else (ROOT / rel_md)
-    if not tr_path.exists() and out_dir:
-        tr_path = ROOT / rel_md
-    if not tr_path.exists():
-        return {}
-    pt_md = tr_path.read_text(encoding="utf-8")
-    oh, ph = extract_headings(orig_md), extract_headings(pt_md)
-    if len(oh) != len(ph):
-        raise RuntimeError(f"Heading count mismatch for {rel_md}: orig={len(oh)} vs pt={len(ph)}")
-    return dict(zip(oh, ph))
+    for subdir, is_teaching in (("authored", False), ("teaching", True)):
+        rel_md = f"data/lessons/{subdir}/{stem}.md"
+        orig_md = qa.git_show(ref, rel_md)
+        if orig_md is None:
+            continue
+        tr_path = (pathlib.Path(out_dir) / rel_md) if out_dir else (ROOT / rel_md)
+        if not tr_path.exists() and out_dir:
+            tr_path = ROOT / rel_md
+        if not tr_path.exists():
+            continue
+        pt_md = tr_path.read_text(encoding="utf-8")
+        if is_teaching:
+            oa, pa = extract_all_headings(orig_md), extract_all_headings(pt_md)
+            if [lvl for lvl, _ in oa] != [lvl for lvl, _ in pa]:
+                raise RuntimeError(
+                    f"Heading structure mismatch for {rel_md}: orig={heading_level_counts(orig_md)} vs pt={heading_level_counts(pt_md)}"
+                )
+            return {ot: pt for (_, ot), (_, pt) in zip(oa, pa)}
+        oh, ph = extract_headings(orig_md), extract_headings(pt_md)
+        if len(oh) != len(ph):
+            raise RuntimeError(f"Heading count mismatch for {rel_md}: orig={len(oh)} vs pt={len(ph)}")
+        return dict(zip(oh, ph))
+    return {}
 
 
 def list_targets(prefix, types):
@@ -370,6 +454,10 @@ def list_targets(prefix, types):
     if "authored" in types:
         res["authored"] = sorted(
             p for p in glob.glob(f"data/lessons/authored/{prefix}*.md")
+        )
+    if "teaching" in types:
+        res["teaching"] = sorted(
+            p for p in glob.glob(f"data/lessons/teaching/{prefix}*.md")
         )
     if "kp" in types:
         res["kp"] = sorted(
@@ -426,13 +514,62 @@ def run_compare(args, api_key, sys_prompt):
     print(f"\nOutputs saved under: {out_root}")
 
 
+def sync_kp_sections(prefix, ref="upstream-snapshot", out_dir="", dry_run=False):
+    kp_files = sorted(glob.glob(f"data/lessons/kp/{prefix}*.json"))
+    out_root = pathlib.Path(out_dir) if out_dir else ROOT
+    updated_files = 0
+    updated_items = 0
+    unmatched = []
+    for rel in kp_files:
+        orig_raw = qa.git_show(ref, rel)
+        if orig_raw is None:
+            continue
+        cur_path = (out_root / rel) if (out_root / rel).exists() else (ROOT / rel)
+        orig_data = json.loads(orig_raw)
+        cur_data = json.loads(cur_path.read_text(encoding="utf-8"))
+        if len(orig_data) != len(cur_data):
+            unmatched.append((rel, "len_mismatch", len(orig_data), len(cur_data)))
+            continue
+        hmap = get_heading_map(rel, out_dir=out_dir, ref=ref)
+        if not hmap:
+            continue
+        changed = False
+        for idx, (oi, ci) in enumerate(zip(orig_data, cur_data)):
+            sec = oi.get("section")
+            if not sec:
+                continue
+            if sec in hmap:
+                if ci.get("section") != hmap[sec]:
+                    ci["section"] = hmap[sec]
+                    updated_items += 1
+                    changed = True
+            else:
+                unmatched.append((rel, idx, sec))
+        if changed:
+            updated_files += 1
+            if not dry_run:
+                dest = out_root / rel
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_text(json.dumps(cur_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"sync-kp-sections ({prefix}*): files={len(kp_files)} updated_files={updated_files} updated_items={updated_items} unmatched={len(unmatched)}")
+    for row in unmatched[:20]:
+        print("  UNMATCHED:", row)
+
+
 def run_batch(args, api_key, sys_prompt):
     types = [t.strip() for t in args.types.split(",") if t.strip()]
     targets = list_targets(args.prefix, types)
     cache = load_cache(args.cache) if not args.force else {}
 
+    # Cross-run content SHA-256 index for teaching markdown deduplication
+    sha_to_cached = {}
+    if not args.force:
+        for cpath, crow in cache.items():
+            if cpath.startswith("data/lessons/teaching/") and crow.get("src_sha256"):
+                sha_to_cached.setdefault(crow["src_sha256"], cpath)
+
     pending_by_type = {}
-    for kind in ("authored", "kp", "solutions"):
+    for kind in ("authored", "teaching", "kp", "solutions"):
         if kind not in targets:
             continue
         pend = []
@@ -454,10 +591,12 @@ def run_batch(args, api_key, sys_prompt):
 
     total_files = sum(len(v) for v in pending_by_type.values())
     total_bytes = sum(len(s.encode("utf-8")) for v in pending_by_type.values() for _, s, _ in v)
+    uniq_teaching = len({h for _, _, h in pending_by_type.get("teaching", [])})
+    t_info = f" (teaching unique={uniq_teaching})" if "teaching" in pending_by_type else ""
     print(
         f"Targets ({args.prefix}*): "
         + ", ".join(f"{k}={len(v)}/{len(targets[k])}" for k, v in pending_by_type.items())
-        + f" | pending={total_files}, bytes={total_bytes:,}"
+        + f" | pending={total_files}{t_info}, bytes={total_bytes:,}"
     )
     if args.dry_run or total_files == 0:
         return
@@ -469,52 +608,87 @@ def run_batch(args, api_key, sys_prompt):
     grand_in, grand_out, grand_think, grand_err, grand_warn = 0, 0, 0, 0, 0
     t_start = time.monotonic()
 
-    def process_one(kind, rel, src, h):
+    def write_and_cache(rel, h, out, warns, st, copied_from=None):
+        dest = out_root / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(out, encoding="utf-8")
+        if not args.out_dir:
+            row = {
+                "path": rel,
+                "src_sha256": h,
+                "model": args.model,
+                "prompt_tokens": 0 if copied_from else st["prompt_tokens"],
+                "completion_tokens": 0 if copied_from else st["completion_tokens"],
+                "reasoning_tokens": 0 if copied_from else st["reasoning_tokens"],
+                "warns": warns,
+                "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            }
+            if copied_from:
+                row["dedup_from"] = copied_from
+            append_cache(args.cache, row)
+
+    def process_group(kind, rels_and_src):
+        rel, src, h = rels_and_src[0]
+        if kind == "teaching" and not args.force and not args.out_dir and h in sha_to_cached:
+            cp = ROOT / sha_to_cached[h]
+            if cp.exists():
+                cached_out = cp.read_text(encoding="utf-8")
+                if cached_out != src:
+                    for d_rel, _, d_h in rels_and_src:
+                        write_and_cache(d_rel, d_h, cached_out, [], {"prompt_tokens": 0, "completion_tokens": 0, "reasoning_tokens": 0, "elapsed_s": 0.0}, copied_from=sha_to_cached[h])
+                    return [r for r, _, _ in rels_and_src], [], {"prompt_tokens": 0, "completion_tokens": 0, "reasoning_tokens": 0, "elapsed_s": 0.0}, sha_to_cached[h]
+
         if kind == "authored":
-            out, warns, st = translate_authored_text(api_key, args.model, sys_prompt, src, rel)
+            out, warns, st = translate_markdown_text(api_key, args.model, sys_prompt, src, rel, is_teaching=False)
+        elif kind == "teaching":
+            out, warns, st = translate_markdown_text(api_key, args.model, sys_prompt, src, rel, is_teaching=True)
         elif kind == "kp":
             hmap = get_heading_map(rel, out_dir=args.out_dir, ref=args.ref)
             out, warns, st = translate_kp_data(api_key, args.model, sys_prompt, json.loads(src), rel, hmap)
         else:
             out, warns, st = translate_solution_data(api_key, args.model, sys_prompt, json.loads(src), rel)
-        dest = out_root / rel
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(out, encoding="utf-8")
-        if not args.out_dir:
-            append_cache(args.cache, {
-                "path": rel,
-                "src_sha256": h,
-                "model": args.model,
-                "prompt_tokens": st["prompt_tokens"],
-                "completion_tokens": st["completion_tokens"],
-                "reasoning_tokens": st["reasoning_tokens"],
-                "warns": warns,
-                "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-            })
-        return rel, warns, st
 
-    for kind in ("authored", "kp", "solutions"):
+        write_and_cache(rel, h, out, warns, st)
+        for d_rel, _, d_h in rels_and_src[1:]:
+            write_and_cache(d_rel, d_h, out, warns, st, copied_from=rel)
+        if kind == "teaching" and not args.out_dir:
+            with LOCK:
+                sha_to_cached.setdefault(h, rel)
+        return [r for r, _, _ in rels_and_src], warns, st, None
+
+    for kind in ("authored", "teaching", "kp", "solutions"):
         items = pending_by_type.get(kind, [])
         if not items:
             continue
-        print(f"\n--- Running {kind} ({len(items)} files, workers={args.workers}) ---")
+        if kind == "teaching":
+            groups_map = {}
+            for entry in items:
+                groups_map.setdefault(entry[2], []).append(entry)
+            groups = list(groups_map.values())
+        else:
+            groups = [[entry] for entry in items]
+        print(f"\n--- Running {kind} ({len(items)} files, {len(groups)} unique, workers={args.workers}) ---")
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
-            futs = {ex.submit(process_one, kind, rel, src, h): rel for rel, src, h in items}
+            futs = {ex.submit(process_group, kind, grp): grp[0][0] for grp in groups}
             done_n = 0
             for fut in concurrent.futures.as_completed(futs):
                 rel = futs[fut]
                 done_n += 1
                 try:
-                    _, warns, st = fut.result()
+                    rels, warns, st, dedup_src = fut.result()
                     grand_in += st["prompt_tokens"]
                     grand_out += st["completion_tokens"]
                     grand_think += st["reasoning_tokens"]
                     grand_warn += len(warns)
-                    wmsg = f" WARN:{warns}" if warns else ""
-                    print(f"  [{done_n}/{len(items)}] OK {rel} ({st['elapsed_s']}s, in={st['prompt_tokens']}, out={st['completion_tokens']}){wmsg}")
+                    dup_tag = f" [x{len(rels)}]" if len(rels) > 1 else ""
+                    if dedup_src:
+                        print(f"  [{done_n}/{len(groups)}] DEDUP {rel}{dup_tag} <- {dedup_src}")
+                    else:
+                        wmsg = f" WARN:{warns}" if warns else ""
+                        print(f"  [{done_n}/{len(groups)}] OK {rel}{dup_tag} ({st['elapsed_s']}s, in={st['prompt_tokens']}, out={st['completion_tokens']}){wmsg}")
                 except Exception as e:
                     grand_err += 1
-                    print(f"  [{done_n}/{len(items)}] ERR {rel}: {e}")
+                    print(f"  [{done_n}/{len(groups)}] ERR {rel}: {e}")
 
     elapsed = time.monotonic() - t_start
     print(f"\nDone in {elapsed:.1f}s | in={grand_in:,} out={grand_out:,} think={grand_think:,} | errs={grand_err} warns={grand_warn}")
@@ -530,6 +704,7 @@ def main():
     ap.add_argument("--sample", default="frac.add.associative")
     ap.add_argument("--out-dir", default="")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--sync-kp-sections", action="store_true")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--force", action="store_true")
@@ -537,6 +712,9 @@ def main():
     ap.add_argument("--cache", default=os.path.expanduser("~/.config/mathua/ptbr_cache.jsonl"))
     args = ap.parse_args()
 
+    if args.sync_kp_sections:
+        sync_kp_sections(args.prefix, ref=args.ref, out_dir=args.out_dir, dry_run=args.dry_run)
+        return
     if args.dry_run and not args.compare:
         run_batch(args, "", "")
         return

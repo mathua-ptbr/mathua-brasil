@@ -1,7 +1,7 @@
 [
   {
     "label": "Modelar a adição de números mistos",
-    "section": "Model Addition of Mixed Numbers with a Common Denominator",
+    "section": "Modelar a adição de números mistos com um denominador comum",
     "subgoals": [
       "Modelar as partes inteiras",
       "Modelar as partes fracionárias",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Adicionar números mistos",
-    "section": "Add Mixed Numbers",
+    "section": "Adicionar números mistos",
     "subgoals": [
       "Adicionar as partes inteiras",
       "Adicionar as partes fracionárias",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Adicionar números mistos com um denominador comum",
-    "section": "Add mixed numbers with a common denominator.",
+    "section": "Adicionar números mistos com um denominador comum.",
     "subgoals": [
       "Adicionar as frações primeiro",
       "Adicionar os números inteiros",

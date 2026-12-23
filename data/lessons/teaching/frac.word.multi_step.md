@@ -1,19 +1,19 @@
-# Multi-Step Fraction Problems
+# Problemas com Frações em Várias Etapas
 
-## Reading the Steps
+## Lendo as Etapas
 
-A multi-step problem describes more than one change. Read once for the situation and a second time for the quantities. Name what is used, what remains and what is asked before computing.
+Um problema de várias etapas descreve mais de uma mudança. Leia uma vez para entender a situação e uma segunda vez para identificar as quantidades. Nomeie o que é usado, o que resta e o que é pedido antes de calcular.
 
-The order of the steps follows the story. A tank filled and then drained uses addition followed by subtraction. A share of a remaining amount uses subtraction followed by multiplication.
+A ordem das etapas acompanha a história. Um tanque que é enchido e depois esvaziado usa adição seguida de subtração. Uma parte de uma quantidade restante usa subtração seguida de multiplicação.
 
-## Working With the Remainder
+## Trabalhando com o Resto
 
-When a problem gives a fraction of what is left, compute the remaining fraction first. Two fifths used leaves three fifths. A later share applies to that three fifths, not to the original whole.
+Quando um problema fornece uma fração do que sobrou, calcule primeiro a fração restante. Dois quintos usados deixam três quintos. Uma parte posterior se aplica a esses três quintos, e não ao todo original.
 
-This distinction is the most common source of error. Multiplying the second share by the original amount instead of the remainder overstates the result and breaks the check that all parts add to the whole.
+Essa distinção é a fonte de erro mais comum. Multiplicar a segunda parte pela quantidade original em vez do resto superestima o resultado e quebra a verificação de que todas as partes somam o todo.
 
-## Checking the Story
+## Conferindo a História
 
-Add the parts and compare with the whole. If one half is used, one third of the remainder is used and the rest remains, the three amounts must account for the whole with no gap.
+Some as partes e compare com o todo. Se metade é usada, um terço do resto é usado e o restante permanece, as três quantidades devem contabilizar o todo sem lacuna.
 
-A useful check converts the answer back into the story. If the answer says three eighths remain, then five eighths were used across the steps. Both statements must be consistent.
+Uma verificação útil converte a resposta de volta para a história. Se a resposta diz que restam três oitavos, então cinco oitavos foram usados ao longo das etapas. Ambas as afirmações devem ser consistentes.

@@ -1,7 +1,7 @@
 [
   {
     "label": "Multiplicar frações",
-    "section": "Multiply Fractions",
+    "section": "Multiplicar Frações",
     "subgoals": [
       "Reescrever o número inteiro como fração",
       "Multiplicar os numeradores",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Regra da multiplicação de frações",
-    "section": "Fraction Multiplication",
+    "section": "Multiplicação de Frações",
     "subgoals": [
       "Aplicar a regra do produto",
       "Simplificar o resultado",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Simplificar uma fração",
-    "section": "Simplify a fraction.",
+    "section": "Simplificar uma fração.",
     "subgoals": [
       "Dividir por um fator comum",
       "Reduzir à forma irredutível",

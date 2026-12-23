@@ -1,7 +1,7 @@
 [
   {
     "label": "Decimais exatos e dízimas periódicas",
-    "section": "Terminating and Repeating",
+    "section": "Decimais Exatos e Dízimas Periódicas",
     "subgoals": [
       "Explicar decimais exatos e dízimas periódicas",
       "Resolver um exemplo de decimais exatos e dízimas periódicas",
@@ -10,7 +10,7 @@
   },
   {
     "label": "O comprimento do bloco",
-    "section": "The Length of the Block",
+    "section": "O Comprimento do Bloco",
     "subgoals": [
       "Explicar o comprimento do bloco",
       "Resolver um exemplo do comprimento do bloco",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Escrevendo o decimal",
-    "section": "Writing the Decimal",
+    "section": "Escrevendo o Decimal",
     "subgoals": [
       "Explicar como escrever o decimal",
       "Resolver um exemplo de como escrever o decimal",

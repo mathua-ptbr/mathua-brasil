@@ -1,7 +1,7 @@
 [
   {
     "label": "Modelar a subtração de números mistos",
-    "section": "Model Subtraction of Mixed Numbers",
+    "section": "Modelar a subtração de números mistos",
     "subgoals": [
       "Modelar o primeiro número misto",
       "Remover a segunda quantidade",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Subtrair números mistos com um denominador comum",
-    "section": "Subtract Mixed Numbers with a Common Denominator",
+    "section": "Subtrair números mistos com um denominador comum",
     "subgoals": [
       "Subtrair as frações",
       "Fazer empréstimo da parte inteira quando necessário",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Subtrair como frações impróprias",
-    "section": "Subtract mixed numbers with common denominators as improper fractions.",
+    "section": "Subtrair números mistos com denominadores comuns como frações impróprias.",
     "subgoals": [
       "Converter em frações impróprias",
       "Subtrair os numeradores",

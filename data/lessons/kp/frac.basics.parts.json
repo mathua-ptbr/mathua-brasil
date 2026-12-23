@@ -1,7 +1,7 @@
 [
   {
     "label": "Significado das frações",
-    "section": "Understand the Meaning of Fractions",
+    "section": "Compreender o significado das frações",
     "subgoals": [
       "Identificar o numerador e o denominador",
       "Descrever o que cada parte nomeia",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Frações impróprias e números mistos",
-    "section": "Model Improper Fractions and Mixed Numbers",
+    "section": "Modelar frações impróprias e números mistos",
     "subgoals": [
       "Reconhecer uma fração imprópria",
       "Representar partes além de um inteiro",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Propriedade do um",
-    "section": "Property of One",
+    "section": "Propriedade do Um",
     "subgoals": [
       "Reconhecer uma fração igual a um",
       "Explicar por que as partes equivalem ao inteiro",

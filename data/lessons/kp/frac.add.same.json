@@ -1,7 +1,7 @@
 [
   {
     "label": "Modelar a adição de frações",
-    "section": "Model Fraction Addition",
+    "section": "Modelar a Adição de Frações",
     "subgoals": [
       "Modelar a primeira parcela",
       "Modelar a segunda parcela",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Somar frações com denominador comum",
-    "section": "Add Fractions with a Common Denominator",
+    "section": "Adicionar Frações com um Denominador Comum",
     "subgoals": [
       "Manter o denominador",
       "Somar os numeradores",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Regra da adição de frações",
-    "section": "Fraction Addition",
+    "section": "Adição de Frações",
     "subgoals": [
       "Enunciar a regra para denominadores iguais",
       "Aplicá-la passo a passo",

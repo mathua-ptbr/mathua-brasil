@@ -1,7 +1,7 @@
 [
   {
     "label": "Localizar frações na reta numérica",
-    "section": "Locate Fractions and Mixed Numbers on the Number Line",
+    "section": "Localizar frações e números mistos na reta numérica",
     "subgoals": [
       "Dividir o intervalo em partes iguais",
       "Contar as partes a partir do zero",
@@ -31,7 +31,7 @@
   },
   {
     "label": "Ordenar frações",
-    "section": "Order Fractions and Mixed Numbers",
+    "section": "Ordenar frações e números mistos",
     "subgoals": [
       "Comparar posições na reta numérica",
       "Ordenar um conjunto de frações",
@@ -40,7 +40,7 @@
   },
   {
     "label": "Frações equivalentes",
-    "section": "Model Equivalent Fractions",
+    "section": "Modelar frações equivalentes",
     "subgoals": [
       "Modelar dois nomes para o mesmo ponto",
       "Reconhecer espaçamentos iguais",

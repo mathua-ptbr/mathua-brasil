@@ -1,7 +1,7 @@
 [
   {
     "label": "Multiplicar e dividir números mistos",
-    "section": "Multiply and Divide Mixed Numbers",
+    "section": "Multiplicar e Dividir Números Mistos",
     "subgoals": [
       "Converter números mistos em frações impróprias",
       "Multiplicar as frações",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Operações com números mistos",
-    "section": "Multiply or divide mixed numbers.",
+    "section": "Multiplicar ou dividir números mistos.",
     "subgoals": [
       "Converter ambos os fatores",
       "Aplicar a regra das frações",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Traduzir frases para expressões",
-    "section": "Translate Phrases to Expressions with Fractions",
+    "section": "Traduzir Frases para Expressões com Frações",
     "subgoals": [
       "Ler a frase com número misto",
       "Escrever a multiplicação",

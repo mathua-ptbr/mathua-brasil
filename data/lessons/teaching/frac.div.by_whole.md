@@ -1,19 +1,19 @@
-# Dividing a Fraction by a Whole Number
+# Dividindo uma Fração por um Número Inteiro
 
-## Sharing a Fraction
+## Repartindo uma Fração
 
-Dividing a fraction by a whole number asks how large each share is when the fraction is split into that many equal parts. The numerator stays the same and the denominator is multiplied by the whole number.
+Dividir uma fração por um número inteiro pergunta qual é o tamanho de cada parte quando a fração é repartida nessa quantidade de partes iguais. O numerador permanece o mesmo e o denominador é multiplicado pelo número inteiro.
 
-Two thirds divided by four becomes two twelfths, which reduces to one sixth. The fraction is split into four pieces, so each piece is one quarter of the original fraction.
+Dois terços divididos por quatro resultam em dois doze avos, que se reduz a um sexto. A fração é repartida em quatro pedaços, então cada pedaço é um quarto da fração original.
 
-## Using the Reciprocal
+## Usando o Inverso
 
-The division rule also works here. Dividing by four is multiplying by one quarter. Two thirds times one quarter is two twelfths, which is one sixth.
+A regra da divisão também funciona aqui. Dividir por quatro é multiplicar por um quarto. Dois terços vezes um quarto é dois doze avos, que é um sexto.
 
-The reciprocal method is safer when the divisor is itself a fraction or a mixed number. Convert the whole number to a fraction over one, invert it and multiply.
+O método do inverso é mais seguro quando o divisor é ele próprio uma fração ou um número misto. Converta o número inteiro em uma fração sobre um, inverta-a e multiplique.
 
-## Checking the Size
+## Conferindo o Tamanho
 
-The quotient must be smaller than the original fraction because the divisor is greater than one. One sixth is smaller than two thirds, as expected.
+O quociente deve ser menor que a fração original porque o divisor é maior que um. Um sexto é menor que dois terços, como esperado.
 
-If the answer is larger, the reciprocal was probably not taken. If the answer is the same, the whole number was probably treated as one.
+Se a resposta for maior, provavelmente o inverso não foi tomado. Se a resposta for a mesma, provavelmente o número inteiro foi tratado como um.

@@ -1,26 +1,26 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo extraído de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) de Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 4.6 Add and Subtract Mixed Numbers
+## 4.6 Adição e subtração de números mistos
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Model addition of mixed numbers with a common denominator
-- Add mixed numbers with a common denominator
-- Model subtraction of mixed numbers
-- Subtract mixed numbers with a common denominator
-- Add and subtract mixed numbers with different denominators
+- Modelar a adição de números mistos com um denominador comum
+- Adicionar números mistos com um denominador comum
+- Modelar a subtração de números mistos
+- Subtrair números mistos com um denominador comum
+- Adicionar e subtrair números mistos com denominadores diferentes
 
-### Model Addition of Mixed Numbers with a Common Denominator
+### Modelar a adição de números mistos com um denominador comum
 
-So far, we’ve added and subtracted proper and improper fractions, but not mixed numbers. Let’s begin by thinking about addition of mixed numbers using money.
+Até agora, adicionamos e subtraímos frações próprias e impróprias, mas não números mistos. Vamos começar pensando na adição de números mistos usando dinheiro.
 
-If Ron has 1 dollar and 1 quarter, he has $1\frac{1}{4}$ dollars.
+Se Ron tem 1 real e 1 moeda de 25 centavos, ele tem $1\frac{1}{4}$ reais.
 
-If Don has 2 dollars and 1 quarter, he has $2\frac{1}{4}$ dollars.
+Se Don tem 2 reais e 1 moeda de 25 centavos, ele tem $2\frac{1}{4}$ reais.
 
-What if Ron and Don put their money together? They would have 3 dollars and 2 quarters. They add the dollars and add the quarters. This makes $3\frac{2}{4}$ dollars. Because two quarters is half a dollar, they would have 3 and a half dollars, or $3\frac{1}{2}$ dollars.
+E se Ron e Don juntarem seu dinheiro? Eles teriam 3 reais e 2 moedas de 25 centavos. Eles somam os reais e somam as moedas de 25 centavos. Isso dá $3\frac{2}{4}$ reais. Como duas moedas de 25 centavos equivalem a meio real, eles teriam 3 reais e meio, ou $3\frac{1}{2}$ reais.
 
 $$
 \begin{array}{l}
@@ -36,123 +36,123 @@ $$
 \end{array}
 $$
 
-When you added the dollars and then added the quarters, you were adding the whole numbers and then adding the fractions.
+Quando você somou os reais e depois somou as moedas de 25 centavos, você estava somando os números inteiros e depois somando as frações.
 
 $$
 1\frac{1}{4} + 2\frac{1}{4}
 $$
 
-We can use fraction circles to model this same example:
+Podemos usar círculos de frações para modelar esse mesmo exemplo:
 
 |  |  |  |  |
 |----|----|----|----|
 |  |  | $1\frac{1}{4} + 2\frac{1}{4}$ |  |
-| Start with $1\frac{1}{4}$. | one whole and one $\frac{1}{4}$ pieces |  |  |
-| Add $2\frac{1}{4}$ more. | two wholes and one $\frac{1}{4}$ pieces |  |  |
-| The sum is: | three wholes and two $\frac{1}{4}$'s |  |  |
+| Comece com $1\frac{1}{4}$. | um inteiro e uma peça de $\frac{1}{4}$ |  |  |
+| Adicione mais $2\frac{1}{4}$. | dois inteiros e uma peça de $\frac{1}{4}$ |  |  |
+| A soma é: | três inteiros e duas peças de $\frac{1}{4}$ |  |  |
 
-### Manipulative Mathematics
+### Matemática com materiais manipuláveis
 
-Doing the Manipulative Mathematics activity "Model Mixed Number Addition/Subtraction" will help you develop a better understanding of adding and subtracting mixed numbers.
+Fazer a atividade de materiais manipuláveis "Modelar adição/subtração de números mistos" ajudará você a desenvolver uma melhor compreensão da adição e subtração de números mistos.
 
-### Example 4.81
+### Exemplo 4.81
 
-Model $2\frac{1}{3} + 1\frac{2}{3}$ and give the sum.
+Modele $2\frac{1}{3} + 1\frac{2}{3}$ e dê a soma.
 
-#### Solution
+#### Solução
 
-We will use fraction circles, whole circles for the whole numbers and $\frac{1}{3}$ pieces for the fractions.
+Usaremos círculos de frações, círculos inteiros para os números inteiros e peças de $\frac{1}{3}$ para as frações.
 
 |                                                |     |     |
 |------------------------------------------------|-----|-----|
-| two wholes and one $\frac{1}{3}$             |     |     |
-| plus one whole and two $\frac{1}{3}$s        |     |     |
-| sum is three wholes and three $\frac{1}{3}$s |     |     |
+| dois inteiros e um $\frac{1}{3}$             |     |     |
+| mais um inteiro e dois $\frac{1}{3}$        |     |     |
+| a soma é três inteiros e três $\frac{1}{3}$ |     |     |
 
-This is the same as 4 wholes. So, $2\frac{1}{3} + 1\frac{2}{3} = 4.$
+Isso é o mesmo que 4 inteiros. Então, $2\frac{1}{3} + 1\frac{2}{3} = 4.$
 
-### Try It 4.161
+### Tente 4.161
 
-Use a model to add the following. Draw a picture to illustrate your model.
+Use um modelo para adicionar o seguinte. Desenhe uma figura para ilustrar seu modelo.
 
 $1\frac{2}{5} + 3\frac{3}{5}$
 
-### Try It 4.162
+### Tente 4.162
 
-Use a model to add the following. Draw a picture to illustrate your model.
+Use um modelo para adicionar o seguinte. Desenhe uma figura para ilustrar seu modelo.
 
 $2\frac{1}{6} + 2\frac{5}{6}$
 
-### Example 4.82
+### Exemplo 4.82
 
-Model $1\frac{3}{5} + 2\frac{3}{5}$ and give the sum as a mixed number.
+Modele $1\frac{3}{5} + 2\frac{3}{5}$ e dê a soma como um número misto.
 
-#### Solution
+#### Solução
 
-We will use fraction circles, whole circles for the whole numbers and $\frac{1}{5}$ pieces for the fractions.
+Usaremos círculos de frações, círculos inteiros para os números inteiros e peças de $\frac{1}{5}$ para as frações.
 
 |                                                     |     |     |
 |-----------------------------------------------------|-----|-----|
-| one whole and three $\frac{1}{5}\text{s}$         |     |     |
-| plus two wholes and three $\frac{1}{5}\text{s}$.  |     |     |
-| sum is three wholes and six $\frac{1}{5}\text{s}$ |     |     |
+| um inteiro e três $\frac{1}{5}$         |     |     |
+| mais dois inteiros e três $\frac{1}{5}$.  |     |     |
+| a soma é três inteiros e seis $\frac{1}{5}$ |     |     |
 
-Adding the whole circles and fifth pieces, we got a sum of $3\frac{6}{5}.$ We can see that $\frac{6}{5}$ is equivalent to $1\frac{1}{5},$ so we add that to the 3 to get $4\frac{1}{5}.$
+Somando os círculos inteiros e as peças de um quinto, obtivemos uma soma de $3\frac{6}{5}.$ Podemos ver que $\frac{6}{5}$ é equivalente a $1\frac{1}{5},$ então adicionamos isso ao 3 para obter $4\frac{1}{5}.$
 
-### Try It 4.163
+### Tente 4.163
 
-Model, and give the sum as a mixed number. Draw a picture to illustrate your model.
+Modele e dê a soma como um número misto. Desenhe uma figura para ilustrar seu modelo.
 
 $2\frac{5}{6} + 1\frac{5}{6}$
 
-### Try It 4.164
+### Tente 4.164
 
-Model, and give the sum as a mixed number. Draw a picture to illustrate your model.
+Modele e dê a soma como um número misto. Desenhe uma figura para ilustrar seu modelo.
 
 $1\frac{5}{8} + 1\frac{7}{8}$
 
-### Add Mixed Numbers
+### Adicionar números mistos
 
-Modeling with fraction circles helps illustrate the process for adding mixed numbers: We add the whole numbers and add the fractions, and then we simplify the result, if possible.
+Modelar com círculos de frações ajuda a ilustrar o processo de adição de números mistos: somamos os números inteiros e somamos as frações, e então simplificamos o resultado, se possível.
 
-### How To
+### Como fazer
 
-#### Add mixed numbers with a common denominator.
+#### Adicionar números mistos com um denominador comum.
 
-Step 1. Add the whole numbers.
+Passo 1. Some os números inteiros.
 
-Step 2. Add the fractions.
+Passo 2. Some as frações.
 
-Step 3. Simplify, if possible.
+Passo 3. Simplifique, se possível.
 
-### Example 4.83
+### Exemplo 4.83
 
-Add: $3\frac{4}{9} + 2\frac{2}{9}.$
+Adicione: $3\frac{4}{9} + 2\frac{2}{9}.$
 
-#### Solution
+#### Solução
 
 |                        |                                 |
 |------------------------|---------------------------------|
 |                        | $3\frac{4}{9} + 2\frac{2}{9}$ |
-| Add the whole numbers. |                                 |
-| Add the fractions.     |                                 |
-| Simplify the fraction. |                                 |
+| Some os números inteiros. |                                 |
+| Some as frações.     |                                 |
+| Simplifique a fração. |                                 |
 
-### Try It 4.165
+### Tente 4.165
 
-Find the sum: $4\frac{4}{7} + 1\frac{2}{7}.$
+Encontre a soma: $4\frac{4}{7} + 1\frac{2}{7}.$
 
-### Try It 4.166
+### Tente 4.166
 
-Find the sum: $2\frac{3}{11} + 5\frac{6}{11}.$
+Encontre a soma: $2\frac{3}{11} + 5\frac{6}{11}.$
 
-In Example 4.83, the sum of the fractions was a proper fraction. Now we will work through an example where the sum is an improper fraction.
+No Exemplo 4.83, a soma das frações era uma fração própria. Agora vamos trabalhar um exemplo em que a soma é uma fração imprópria.
 
-### Example 4.84
+### Exemplo 4.84
 
-Find the sum: $9\frac{5}{9} + 5\frac{7}{9}.$
+Encontre a soma: $9\frac{5}{9} + 5\frac{7}{9}.$
 
-#### Solution
+#### Solução
 
 <table class="unnumbered unstyled" data-id="eip-id1168467368769" data-label="" data-summary="." role="presentation">
 <colgroup>
@@ -165,7 +165,7 @@ Find the sum: $9\frac{5}{9} + 5\frac{7}{9}.$
 <td>$$9\frac{5}{9} + 5\frac{7}{9}$$</td>
 </tr>
 <tr>
-<td>Add the whole numbers and then add the fractions.</td>
+<td>Some os números inteiros e depois some as frações.</td>
 <td><br />
 $$\begin{array}{r}
  \\
@@ -175,62 +175,62 @@ $$\begin{array}{r}
 \end{array}$$</td>
 </tr>
 <tr>
-<td>Rewrite $$\frac{12}{9}$$ as an improper fraction.</td>
+<td>Reescreva $$\frac{12}{9}$$ como uma fração imprópria.</td>
 <td>$$14 + 1\frac{3}{9}$$</td>
 </tr>
 <tr>
-<td>Add.</td>
+<td>Some.</td>
 <td>$$15\frac{3}{9}$$</td>
 </tr>
 <tr>
-<td>Simplify.</td>
+<td>Simplifique.</td>
 <td>$$15\frac{1}{3}$$</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 4.167
+### Tente 4.167
 
-Find the sum: $8\frac{7}{8} + 7\frac{5}{8}.$
+Encontre a soma: $8\frac{7}{8} + 7\frac{5}{8}.$
 
-### Try It 4.168
+### Tente 4.168
 
-Find the sum: $6\frac{7}{9} + 8\frac{5}{9}.$
+Encontre a soma: $6\frac{7}{9} + 8\frac{5}{9}.$
 
-An alternate method for adding mixed numbers is to convert the mixed numbers to improper fractions and then add the improper fractions. This method is usually written horizontally.
+Um método alternativo para adicionar números mistos é converter os números mistos em frações impróprias e depois adicionar as frações impróprias. Esse método geralmente é escrito na horizontal.
 
-### Example 4.85
+### Exemplo 4.85
 
-Add by converting the mixed numbers to improper fractions: $3\frac{7}{8} + 4\frac{3}{8}.$
+Adicione convertendo os números mistos em frações impróprias: $3\frac{7}{8} + 4\frac{3}{8}.$
 
-#### Solution
+#### Solução
 
 |                                |                                 |
 |--------------------------------|---------------------------------|
 |                                | $3\frac{7}{8} + 4\frac{3}{8}$ |
-| Convert to improper fractions. | $\frac{31}{8} + \frac{35}{8}$ |
-| Add the fractions.             | $\frac{31 + 35}{8}$           |
-| Simplify the numerator.        | $\frac{66}{8}$                |
-| Rewrite as a mixed number.     | $8\frac{2}{8}$                |
-| Simplify the fraction.         | $8\frac{1}{4}$                |
+| Converta em frações impróprias. | $\frac{31}{8} + \frac{35}{8}$ |
+| Some as frações.             | $\frac{31 + 35}{8}$           |
+| Simplifique o numerador.        | $\frac{66}{8}$                |
+| Reescreva como um número misto.     | $8\frac{2}{8}$                |
+| Simplifique a fração.         | $8\frac{1}{4}$                |
 
-Since the problem was given in mixed number form, we will write the sum as a mixed number.
+Como o problema foi dado na forma de número misto, escreveremos a soma como um número misto.
 
-### Try It 4.169
+### Tente 4.169
 
-Find the sum by converting the mixed numbers to improper fractions:
+Encontre a soma convertendo os números mistos em frações impróprias:
 
 $5\frac{5}{9} + 3\frac{7}{9}.$
 
-### Try It 4.170
+### Tente 4.170
 
-Find the sum by converting the mixed numbers to improper fractions:
+Encontre a soma convertendo os números mistos em frações impróprias:
 
 $3\frac{7}{10} + 2\frac{9}{10}.$
 
-Table 4.2 compares the two methods of addition, using the expression $3\frac{2}{5} + 6\frac{4}{5}$ as an example. Which way do you prefer?
+A Tabela 4.2 compara os dois métodos de adição, usando a expressão $3\frac{2}{5} + 6\frac{4}{5}$ como exemplo. Qual você prefere?
 
-| Mixed Numbers | Improper Fractions |
+| Números mistos | Frações impróprias |
 |----|----|
 | \$\begin{matrix}
  \\
@@ -248,77 +248,77 @@ Table 4.2 compares the two methods of addition, using the expression $3\frac{2}{
 {10\frac{1}{5}}
 \end{matrix}\$ |
 
-Table 4.2
+Tabela 4.2
 
-### Model Subtraction of Mixed Numbers
+### Modelar a subtração de números mistos
 
-Let’s think of pizzas again to model subtraction of mixed numbers with a common denominator. Suppose you just baked a whole pizza and want to give your brother half of the pizza. What do you have to do to the pizza to give him half? You have to cut it into at least two pieces. Then you can give him half.
+Vamos pensar em pizzas novamente para modelar a subtração de números mistos com um denominador comum. Suponha que você acabou de assar uma pizza inteira e quer dar metade da pizza ao seu irmão. O que você precisa fazer com a pizza para dar metade a ele? Você precisa cortá-la em pelo menos dois pedaços. Então você pode dar metade a ele.
 
-We will use fraction circles (pizzas!) to help us visualize the process.
+Usaremos círculos de frações (pizzas!) para nos ajudar a visualizar o processo.
 
-Start with one whole.
+Comece com um inteiro.
 
-Algebraically, you would write:
+Algebricamente, você escreveria:
 
-### Example 4.86
+### Exemplo 4.86
 
-Use a model to subtract: $1 - \frac{1}{3}.$
+Use um modelo para subtrair: $1 - \frac{1}{3}.$
 
-#### Solution
+#### Solução
 
-### Try It 4.171
+### Tente 4.171
 
-Use a model to subtract: $1 - \frac{1}{4}.$
+Use um modelo para subtrair: $1 - \frac{1}{4}.$
 
-### Try It 4.172
+### Tente 4.172
 
-Use a model to subtract: $1 - \frac{1}{5}.$
+Use um modelo para subtrair: $1 - \frac{1}{5}.$
 
-What if we start with more than one whole? Let’s find out.
+E se começarmos com mais de um inteiro? Vamos descobrir.
 
-### Example 4.87
+### Exemplo 4.87
 
-Use a model to subtract: $2 - \frac{3}{4}.$
+Use um modelo para subtrair: $2 - \frac{3}{4}.$
 
-#### Solution
+#### Solução
 
-### Try It 4.173
+### Tente 4.173
 
-Use a model to subtract: $2 - \frac{1}{5}.$
+Use um modelo para subtrair: $2 - \frac{1}{5}.$
 
-### Try It 4.174
+### Tente 4.174
 
-Use a model to subtract: $2 - \frac{1}{3}.$
+Use um modelo para subtrair: $2 - \frac{1}{3}.$
 
-In the next example, we’ll subtract more than one whole.
+No próximo exemplo, subtrairemos mais de um inteiro.
 
-### Example 4.88
+### Exemplo 4.88
 
-Use a model to subtract: $2 - 1\frac{2}{5}.$
+Use um modelo para subtrair: $2 - 1\frac{2}{5}.$
 
-#### Solution
+#### Solução
 
-### Try It 4.175
+### Tente 4.175
 
-Use a model to subtract: $2 - 1\frac{1}{3}.$
+Use um modelo para subtrair: $2 - 1\frac{1}{3}.$
 
-### Try It 4.176
+### Tente 4.176
 
-Use a model to subtract: $2 - 1\frac{1}{4}.$
+Use um modelo para subtrair: $2 - 1\frac{1}{4}.$
 
-What if you start with a mixed number and need to subtract a fraction? Think about this situation: You need to put three quarters in a parking meter, but you have only a $\text{\$1}$ bill and one quarter. What could you do? You could change the dollar bill into 4 quarters. The value of 4 quarters is the same as one dollar bill, but the 4 quarters are more useful for the parking meter. Now, instead of having a $\text{\$1}$ bill and one quarter, you have 5 quarters and can put 3 quarters in the meter.
+E se você começar com um número misto e precisar subtrair uma fração? Pense nesta situação: você precisa colocar três moedas de 25 centavos em um parquímetro, mas tem apenas uma nota de $\text{\$1}$ e uma moeda de 25 centavos. O que você poderia fazer? Você poderia trocar a nota de 1 real por 4 moedas de 25 centavos. O valor de 4 moedas de 25 centavos é o mesmo de uma nota de 1 real, mas as 4 moedas de 25 centavos são mais úteis para o parquímetro. Agora, em vez de ter uma nota de $\text{\$1}$ e uma moeda de 25 centavos, você tem 5 moedas de 25 centavos e pode colocar 3 moedas de 25 centavos no parquímetro.
 
-This models what happens when we subtract a fraction from a mixed number. We subtracted three quarters from one dollar and one quarter.
+Isso modela o que acontece quando subtraímos uma fração de um número misto. Subtraímos três moedas de 25 centavos de um real e uma moeda de 25 centavos.
 
-We can also model this using fraction circles, much like we did for addition of mixed numbers.
+Também podemos modelar isso usando círculos de frações, de modo semelhante ao que fizemos para a adição de números mistos.
 
-### Example 4.89
+### Exemplo 4.89
 
-Use a model to subtract: $1\frac{1}{4} - \frac{3}{4}$
+Use um modelo para subtrair: $1\frac{1}{4} - \frac{3}{4}$
 
-#### Solution
+#### Solução
 
-<table class="unnumbered unstyled" data-id="eip-id1168468516648" data-label="" data-summary="The top row says, “Rewrite vertically. Start with one whole and one fourth.” Beside that is a picture of one full shaded circle and one shaded fourth of a circle. Beside that is a red 1 and 1 fourth minus 3 fourths. The next row says, “Since the fractions have denominator 4, cut the whole into 4 pieces. You now have 4 fourths and 1 fourth which is 5 fourths.” Beside that is a picture of one full shaded circle divided into 4 equal pieces and one shaded fourth of a circle. Beside that is a red 5 fourths minus 3 fourths. The next line says, “Take away 3 fourths.” Beside that is a picture of a circle divided into 4 equal pieces with 2 pieces shaded and an unshaded fourth of a circle. Beside that is 5 fourths minus a red 3 fourths equals 2 fourths which equals 1 half. The last line reads, “There is 1 half left.”" role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168468516648" data-label="" data-summary="A linha superior diz: “Reescreva na vertical. Comece com um inteiro e um quarto.” Ao lado, há a imagem de um círculo inteiro sombreado e um quarto de círculo sombreado. Ao lado disso, há 1 e um quarto menos 3 quartos em vermelho. A linha seguinte diz: “Como as frações têm denominador 4, corte o inteiro em 4 pedaços. Agora você tem 4 quartos e 1 quarto, o que dá 5 quartos.” Ao lado, há a imagem de um círculo inteiro sombreado dividido em 4 partes iguais e um quarto de círculo sombreado. Ao lado disso, há 5 quartos menos 3 quartos em vermelho. A linha seguinte diz: “Retire 3 quartos.” Ao lado, há a imagem de um círculo dividido em 4 partes iguais com 2 partes sombreadas e um quarto de círculo não sombreado. Ao lado disso, há 5 quartos menos 3 quartos em vermelho, igual a 2 quartos, que é igual a 1 meio. A última linha diz: “Restou 1 meio.”" role="presentation">
 <colgroup>
 <col style="width: 33%" />
 <col style="width: 33%" />
@@ -326,60 +326,60 @@ Use a model to subtract: $1\frac{1}{4} - \frac{3}{4}$
 </colgroup>
 <tbody>
 <tr>
-<td>Rewrite vertically. Start with one whole and one fourth.</td>
+<td>Reescreva na vertical. Comece com um inteiro e um quarto.</td>
 <td></td>
 <td></td>
 </tr>
 <tr>
-<td>Since the fractions have denominator 4, cut the whole into 4 pieces.<br />
-You now have $$\frac{4}{4}$$ and $$\frac{1}{4}$$ which is $$\frac{5}{4}$$.</td>
+<td>Como as frações têm denominador 4, corte o inteiro em 4 pedaços.<br />
+Agora você tem $$\frac{4}{4}$$ e $$\frac{1}{4}$$, o que dá $$\frac{5}{4}$$.</td>
 <td></td>
 <td></td>
 </tr>
 <tr>
-<td>Take away $$\frac{3}{4}$$.<br />
-There is $$\frac{1}{2}$$ left.</td>
+<td>Retire $$\frac{3}{4}$$.<br />
+Restou $$\frac{1}{2}$$.</td>
 <td></td>
 <td></td>
 </tr>
 </tbody>
 </table>
 
-### Try It 4.177
+### Tente 4.177
 
-Use a model to subtract. Draw a picture to illustrate your model.
+Use um modelo para subtrair. Desenhe uma figura para ilustrar seu modelo.
 
 $1\frac{1}{3} - \frac{2}{3}$
 
-### Try It 4.178
+### Tente 4.178
 
-Use a model to subtract. Draw a picture to illustrate your model.
+Use um modelo para subtrair. Desenhe uma figura para ilustrar seu modelo.
 
 $1\frac{1}{5} - \frac{4}{5}$
 
-### Subtract Mixed Numbers with a Common Denominator
+### Subtrair números mistos com um denominador comum
 
-Now we will subtract mixed numbers without using a model. But it may help to picture the model in your mind as you read the steps.
+Agora vamos subtrair números mistos sem usar um modelo. Mas pode ajudar imaginar o modelo em sua mente enquanto você lê os passos.
 
-### How To
+### Como fazer
 
-Subtract mixed numbers with common denominators.
+Subtrair números mistos com denominadores comuns.
 
-1.  Step 1. Rewrite the problem in vertical form.
-2.  Step 2. Compare the two fractions.
-    - If the top fraction is larger than the bottom fraction, go to Step 3.
-    - If not, in the top mixed number, take one whole and add it to the fraction part, making a mixed number with an improper fraction.
-3.  Step 3. Subtract the fractions.
-4.  Step 4. Subtract the whole numbers.
-5.  Step 5. Simplify, if possible.
+1.  Passo 1. Reescreva o problema na forma vertical.
+2.  Passo 2. Compare as duas frações.
+    - Se a fração de cima for maior que a fração de baixo, vá para o Passo 3.
+    - Se não for, no número misto de cima, pegue um inteiro e adicione-o à parte fracionária, formando um número misto com uma fração imprópria.
+3.  Passo 3. Subtraia as frações.
+4.  Passo 4. Subtraia os números inteiros.
+5.  Passo 5. Simplifique, se possível.
 
-### Example 4.90
+### Exemplo 4.90
 
-Find the difference: $5\frac{3}{5} - 2\frac{4}{5}.$
+Encontre a diferença: $5\frac{3}{5} - 2\frac{4}{5}.$
 
-#### Solution
+#### Solução
 
-<table class="unnumbered unstyled" data-id="eip-id1168468520831" data-label="" data-summary="The top line says 5 and 3 fifths minus 2 and 4 fifths. The next line says to rewrite the problem in vertical form and shows 5 and 3 fifths above 2 and 4 fifths. The next line says, “Since 3 fifths is less than 4 fifths, take 1 from the 5 and add it to the 3 fifths: 5 fifths plus 3 fifths equals 8 fifths.” Beside this, in red, it shows 5 and 3 fifths with an arrow to the right to 4 and 8 fifths. Both are vertical subtraction problems with minus 2 and 4 fifths. The next line says to subtract the fractions. 4 and a red 8 fifths minus 2 and a red 4 fifths is shown with a red 4 fifths below. The next line says to subtract the whole parts. A red 4 and 8 fifths minus a red 2 and 4 fifths equals 2 and 4 fifths. The last line indicates that the result is in simplest form." role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168468520831" data-label="" data-summary="A linha superior diz 5 e 3 quintos menos 2 e 4 quintos. A linha seguinte diz para reescrever o problema na forma vertical e mostra 5 e 3 quintos acima de 2 e 4 quintos. A linha seguinte diz: “Como 3 quintos é menor que 4 quintos, tire 1 do 5 e adicione ao 3 quintos: 5 quintos mais 3 quintos é igual a 8 quintos.” Ao lado, em vermelho, mostra 5 e 3 quintos com uma seta para a direita até 4 e 8 quintos. Ambos são problemas de subtração vertical com menos 2 e 4 quintos. A linha seguinte diz para subtrair as frações. 4 e um 8 quintos em vermelho menos 2 e um 4 quintos em vermelho é mostrado com um 4 quintos em vermelho abaixo. A linha seguinte diz para subtrair as partes inteiras. 4 em vermelho e 8 quintos menos 2 em vermelho e 4 quintos é igual a 2 e 4 quintos. A última linha indica que o resultado está na forma irredutível." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -390,121 +390,121 @@ Find the difference: $5\frac{3}{5} - 2\frac{4}{5}.$
 <td></td>
 </tr>
 <tr>
-<td>Rewrite the problem in vertical form.</td>
+<td>Reescreva o problema na forma vertical.</td>
 <td></td>
 </tr>
 <tr>
-<td>Since $$\frac{3}{5}$$ is less than $$\frac{4}{5}$$, take 1 from the 5 and add it to the $$\frac{3}{5}:\left( \frac{5}{5} + \frac{3}{5} = \frac{8}{5} \right)$$</td>
+<td>Como $$\frac{3}{5}$$ é menor que $$\frac{4}{5}$$, tire 1 do 5 e adicione ao $$\frac{3}{5}:\left( \frac{5}{5} + \frac{3}{5} = \frac{8}{5} \right)$$</td>
 <td></td>
 </tr>
 <tr>
-<td>Subtract the fractions.</td>
+<td>Subtraia as frações.</td>
 <td></td>
 </tr>
 <tr>
-<td>Subtract the whole parts.<br />
-The result is in simplest form.</td>
+<td>Subtraia as partes inteiras.<br />
+O resultado está na forma irredutível.</td>
 <td></td>
 </tr>
 </tbody>
 </table>
 
-Since the problem was given with mixed numbers, we leave the result as mixed numbers.
+Como o problema foi dado com números mistos, deixamos o resultado como números mistos.
 
-### Try It 4.179
+### Tente 4.179
 
-Find the difference: $6\frac{4}{9} - 3\frac{7}{9}.$
+Encontre a diferença: $6\frac{4}{9} - 3\frac{7}{9}.$
 
-### Try It 4.180
+### Tente 4.180
 
-Find the difference: $4\frac{4}{7} - 2\frac{6}{7}.$
+Encontre a diferença: $4\frac{4}{7} - 2\frac{6}{7}.$
 
-Just as we did with addition, we could subtract mixed numbers by converting them first to improper fractions. We should write the answer in the form it was given, so if we are given mixed numbers to subtract we will write the answer as a mixed number.
+Assim como fizemos com a adição, poderíamos subtrair números mistos convertendo-os primeiro em frações impróprias. Devemos escrever a resposta na forma em que foi dada, então, se recebermos números mistos para subtrair, escreveremos a resposta como um número misto.
 
-### How To
+### Como fazer
 
-#### Subtract mixed numbers with common denominators as improper fractions.
+#### Subtrair números mistos com denominadores comuns como frações impróprias.
 
-Step 1. Rewrite the mixed numbers as improper fractions.
+Passo 1. Reescreva os números mistos como frações impróprias.
 
-Step 2. Subtract the numerators.
+Passo 2. Subtraia os numeradores.
 
-Step 3. Write the answer as a mixed number, simplifying the fraction part, if possible.
+Passo 3. Escreva a resposta como um número misto, simplificando a parte fracionária, se possível.
 
-### Example 4.91
+### Exemplo 4.91
 
-Find the difference by converting to improper fractions:
+Encontre a diferença convertendo em frações impróprias:
 
 $9\frac{6}{11} - 7\frac{10}{11}.$
 
-#### Solution
+#### Solução
 
 |                                |                                    |
 |--------------------------------|------------------------------------|
 |                                | $9\frac{6}{11} - 7\frac{10}{11}$ |
-| Rewrite as improper fractions. | $\frac{105}{11} - \frac{87}{11}$ |
-| Subtract the numerators.       | $\frac{18}{11}$                  |
-| Rewrite as a mixed number.     | $1\frac{7}{11}$                  |
+| Reescreva como frações impróprias. | $\frac{105}{11} - \frac{87}{11}$ |
+| Subtraia os numeradores.       | $\frac{18}{11}$                  |
+| Reescreva como um número misto.     | $1\frac{7}{11}$                  |
 
-### Try It 4.181
+### Tente 4.181
 
-Find the difference by converting the mixed numbers to improper fractions:
+Encontre a diferença convertendo os números mistos em frações impróprias:
 
 $6\frac{4}{9} - 3\frac{7}{9}.$
 
-### Try It 4.182
+### Tente 4.182
 
-Find the difference by converting the mixed numbers to improper fractions:
+Encontre a diferença convertendo os números mistos em frações impróprias:
 
 $4\frac{4}{7} - 2\frac{6}{7}.$
 
-### Add and Subtract Mixed Numbers with Different Denominators
+### Adicionar e subtrair números mistos com denominadores diferentes
 
-To add or subtract mixed numbers with different denominators, we first convert the fractions to equivalent fractions with the LCD. Then we can follow all the steps we used above for adding or subtracting fractions with like denominators.
+Para adicionar ou subtrair números mistos com denominadores diferentes, primeiro convertemos as frações em frações equivalentes com o menor denominador comum (MDC). Depois podemos seguir todos os passos que usamos acima para adicionar ou subtrair frações com denominadores iguais.
 
-### Example 4.92
+### Exemplo 4.92
 
-Add: $2\frac{1}{2} + 5\frac{2}{3}.$
+Adicione: $2\frac{1}{2} + 5\frac{2}{3}.$
 
-#### Solution
+#### Solução
 
-Since the denominators are different, we rewrite the fractions as equivalent fractions with the LCD, 6. Then we will add and simplify.
+Como os denominadores são diferentes, reescrevemos as frações como frações equivalentes com o MDC, 6. Depois adicionamos e simplificamos.
 
-We write the answer as a mixed number because we were given mixed numbers in the problem.
+Escrevemos a resposta como um número misto porque recebemos números mistos no problema.
 
-### Try It 4.183
+### Tente 4.183
 
-Add: $1\frac{5}{6} + 4\frac{3}{4}.$
+Adicione: $1\frac{5}{6} + 4\frac{3}{4}.$
 
-### Try It 4.184
+### Tente 4.184
 
-Add: $3\frac{4}{5} + 8\frac{1}{2}.$
+Adicione: $3\frac{4}{5} + 8\frac{1}{2}.$
 
-### Example 4.93
+### Exemplo 4.93
 
-Subtract: $4\frac{3}{4} - 2\frac{7}{8}.$
+Subtraia: $4\frac{3}{4} - 2\frac{7}{8}.$
 
-#### Solution
+#### Solução
 
-Since the denominators of the fractions are different, we will rewrite them as equivalent fractions with the LCD 8. Once in that form, we will subtract. But we will need to borrow 1 first.
+Como os denominadores das frações são diferentes, vamos reescrevê-las como frações equivalentes com o MDC 8. Uma vez nessa forma, vamos subtrair. Mas precisaremos fazer um empréstimo de 1 primeiro.
 
-We were given mixed numbers, so we leave the answer as a mixed number.
+Recebemos números mistos, então deixamos a resposta como um número misto.
 
-### Try It 4.185
+### Tente 4.185
 
-Find the difference: $8\frac{1}{2} - 3\frac{4}{5}.$
+Encontre a diferença: $8\frac{1}{2} - 3\frac{4}{5}.$
 
-### Try It 4.186
+### Tente 4.186
 
-Find the difference: $4\frac{3}{4} - 1\frac{5}{6}.$
+Encontre a diferença: $4\frac{3}{4} - 1\frac{5}{6}.$
 
-### Example 4.94
+### Exemplo 4.94
 
-Subtract: $3\frac{5}{11} - 4\frac{3}{4}.$
+Subtraia: $3\frac{5}{11} - 4\frac{3}{4}.$
 
-#### Solution
+#### Solução
 
-We can see the answer will be negative since we are subtracting 4 from 3. Generally, when we know the answer will be negative it is easier to subtract with improper fractions rather than mixed numbers.
+Podemos ver que a resposta será negativa, pois estamos subtraindo 4 de 3. Em geral, quando sabemos que a resposta será negativa, é mais fácil subtrair com frações impróprias do que com números mistos.
 
 <table class="unnumbered unstyled" data-id="eip-id1168466307254" data-label="" data-summary="." role="presentation">
 <colgroup>
@@ -517,30 +517,30 @@ We can see the answer will be negative since we are subtracting 4 from 3. Genera
 <td>$$3\frac{5}{11} - 4\frac{3}{4}$$</td>
 </tr>
 <tr>
-<td>Change to equivalent fractions with the LCD.</td>
+<td>Mude para frações equivalentes com o MDC.</td>
 <td>$$3\frac{5 \cdot 4}{11 \cdot 4} - 4\frac{3 \cdot 11}{4 \cdot 11}$$<br />
 <br />
 $$3\frac{20}{44} - 4\frac{33}{44}$$</td>
 </tr>
 <tr>
-<td>Rewrite as improper fractions.</td>
+<td>Reescreva como frações impróprias.</td>
 <td>$$\frac{152}{44} - \frac{209}{44}$$</td>
 </tr>
 <tr>
-<td>Subtract.</td>
+<td>Subtraia.</td>
 <td>$$- \frac{57}{44}$$</td>
 </tr>
 <tr>
-<td>Rewrite as a mixed number.</td>
+<td>Reescreva como um número misto.</td>
 <td>$$-1\frac{13}{44}$$</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 4.187
+### Tente 4.187
 
-Subtract: $1\frac{3}{4} - 6\frac{7}{8}.$
+Subtraia: $1\frac{3}{4} - 6\frac{7}{8}.$
 
-### Try It 4.188
+### Tente 4.188
 
-Subtract: $10\frac{3}{7} - 22\frac{4}{9}.$
+Subtraia: $10\frac{3}{7} - 22\frac{4}{9}.$

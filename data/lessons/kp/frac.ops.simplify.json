@@ -1,7 +1,7 @@
 [
   {
     "label": "Modelar frações equivalentes",
-    "section": "Model Equivalent Fractions",
+    "section": "Modelar frações equivalentes",
     "subgoals": [
       "Reconhecer uma fração em termos maiores",
       "Encontrar o fator comum",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Encontrar frações equivalentes",
-    "section": "Find Equivalent Fractions",
+    "section": "Encontrar frações equivalentes",
     "subgoals": [
       "Dividir numerador e denominador por um fator comum",
       "Manter o valor inalterado",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Propriedade das frações equivalentes",
-    "section": "Equivalent Fractions Property",
+    "section": "Propriedade das frações equivalentes",
     "subgoals": [
       "Enunciar a propriedade em palavras",
       "Aplicá-la inversamente para simplificar",

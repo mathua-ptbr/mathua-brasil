@@ -1,19 +1,19 @@
-# Negative Fractions
+# Frações Negativas
 
-## Where the Sign Lives
+## Onde o Sinal Fica
 
-A negative fraction carries its sign in the numerator, in the denominator or in front of the whole fraction. The three forms describe the same value. Writing the sign in front is usually clearest.
+Uma fração negativa carrega seu sinal no numerador, no denominador ou à frente da fração inteira. As três formas descrevem o mesmo valor. Escrever o sinal à frente costuma ser mais claro.
 
-The rules for negative numbers apply unchanged. Adding a negative fraction is subtraction, and multiplying two negative fractions gives a positive result. Only the sign changes, not the arithmetic on the magnitudes.
+As regras para números negativos se aplicam sem alteração. Somar uma fração negativa é subtração, e multiplicar duas frações negativas dá um resultado positivo. Apenas o sinal muda, não a aritmética sobre os módulos.
 
-## Adding and Subtracting
+## Adição e Subtração
 
-To add fractions with opposite signs, find a common denominator and combine the numerators with their signs. The result takes the sign of the larger magnitude.
+Para somar frações com sinais opostos, encontre um denominador comum e combine os numeradores com seus sinais. O resultado assume o sinal do maior módulo.
 
-For minus three quarters plus five sixths, use twelfths. The terms become minus nine twelfths and ten twelfths, whose sum is one twelfth. The positive term is larger, so the answer is positive.
+Para menos três quartos mais cinco sextos, use doze avos. Os termos se tornam menos nove doze avos e dez doze avos, cuja soma é um doze avos. O termo positivo é maior, então a resposta é positiva.
 
-## Multiplying and Dividing
+## Multiplicação e Divisão
 
-Multiply the numerators and denominators as usual, then decide the sign. An odd number of negative factors gives a negative product. An even number gives a positive product.
+Multiplique os numeradores e denominadores como de costume, depois decida o sinal. Um número ímpar de fatores negativos dá um produto negativo. Um número par dá um produto positivo.
 
-Division follows the same rule after replacing the divisor by its reciprocal. The reciprocal of a negative fraction is negative, so the sign count includes it.
+A divisão segue a mesma regra após substituir o divisor pelo seu inverso. O inverso de uma fração negativa é negativo, então a contagem de sinais o inclui.

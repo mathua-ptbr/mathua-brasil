@@ -1,7 +1,7 @@
 [
   {
     "label": "Converter frações em decimais",
-    "section": "Convert Fractions to Decimals",
+    "section": "Converter Frações em Decimais",
     "subgoals": [
       "Dividir o numerador pelo denominador",
       "Escrever o quociente como decimal",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Converter uma fração em decimal",
-    "section": "Convert a Fraction to a Decimal",
+    "section": "Converter uma Fração em um Decimal",
     "subgoals": [
       "Montar a divisão longa",
       "Posicionar a vírgula decimal",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Dízimas periódicas",
-    "section": "Repeating Decimals",
+    "section": "Dízimas Periódicas",
     "subgoals": [
       "Reconhecer um quociente periódico",
       "Usar a notação de barra",

@@ -1,7 +1,7 @@
 [
   {
     "label": "Modelar frações equivalentes",
-    "section": "Model Equivalent Fractions",
+    "section": "Modelar frações equivalentes",
     "subgoals": [
       "Modelar as duas frações",
       "Comparar as quantidades sombreadas",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Encontrar frações equivalentes",
-    "section": "Find Equivalent Fractions",
+    "section": "Encontrar frações equivalentes",
     "subgoals": [
       "Reescrever com um denominador comum",
       "Comparar os numeradores",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Ordenar frações",
-    "section": "Order Fractions and Mixed Numbers",
+    "section": "Ordenar frações e números mistos",
     "subgoals": [
       "Alinhar as frações em uma reta numérica",
       "Ordenar da menor para a maior",

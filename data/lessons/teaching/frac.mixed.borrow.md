@@ -1,19 +1,19 @@
-# Borrowing with Mixed Numbers
+# Empréstimo com Números Mistos
 
-## When the Fraction Is Too Small
+## Quando a Fração É Pequena Demais
 
-Subtracting mixed numbers can fail in the fractional part. If the fraction being subtracted is larger than the fraction above it, one whole must be borrowed and converted into a fraction.
+A subtração de números mistos pode falhar na parte fracionária. Se a fração que está sendo subtraída for maior que a fração acima dela, um inteiro deve ser emprestado e convertido em uma fração.
 
-Borrowing one whole from the whole-number part adds a fraction equal to one. For five and one quarter, borrowing gives four and five quarters. The total value is unchanged, but the fractional part is now large enough.
+Emprestar um inteiro da parte inteira adiciona uma fração igual a um. Para cinco e um quarto, o empréstimo resulta em quatro e cinco quartos. O valor total não muda, mas a parte fracionária agora é grande o suficiente.
 
-## Borrowing Across a Whole Number
+## Empréstimo Através de um Número Inteiro
 
-The borrowed whole is written with the same denominator as the fraction beside it. Borrowing from seven and two thirds gives six and five thirds, because one whole is three thirds and two plus three is five.
+O inteiro emprestado é escrito com o mesmo denominador da fração ao lado dele. Emprestar de sete e dois terços resulta em seis e cinco terços, porque um inteiro é três terços e dois mais três é cinco.
 
-After the borrow, subtract the fractions and then the whole numbers. Reduce the result if the fractional parts share a factor. The answer should be checked by adding it to the subtrahend.
+Após o empréstimo, subtraia as frações e depois os números inteiros. Reduza o resultado se as partes fracionárias compartilharem um fator. A resposta deve ser verificada somando-a ao subtraendo.
 
-## Borrowing From an Integer
+## Empréstimo a Partir de um Número Inteiro
 
-Subtracting a mixed number from a whole number borrows from the integer first. Six minus two and three quarters becomes five and four quarters minus two and three quarters.
+Subtrair um número misto de um número inteiro faz o empréstimo a partir do inteiro primeiro. Seis menos dois e três quartos torna-se cinco e quatro quartos menos dois e três quartos.
 
-The difference is three and one quarter. Converting both mixed numbers to improper fractions is an alternative that avoids borrowing, and it gives the same result.
+A diferença é três e um quarto. Converter ambos os números mistos em frações impróprias é uma alternativa que evita o empréstimo, e dá o mesmo resultado.

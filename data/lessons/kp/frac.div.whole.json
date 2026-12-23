@@ -1,7 +1,7 @@
 [
   {
     "label": "Dividir frações",
-    "section": "Divide Fractions",
+    "section": "Dividir Frações",
     "subgoals": [
       "Reescrever o número inteiro como fração",
       "Multiplicar pelo seu inverso",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Regra da divisão de frações",
-    "section": "Fraction Division",
+    "section": "Divisão de Frações",
     "subgoals": [
       "Enunciar a regra da divisão",
       "Aplicá-la com divisores inteiros",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Encontrar inversos",
-    "section": "Find Reciprocals",
+    "section": "Encontrar Inversos",
     "subgoals": [
       "Encontrar o inverso do número inteiro",
       "Verificar que o produto é 1",

@@ -1,7 +1,7 @@
 [
   {
     "label": "Um Valor, Três Formas",
-    "section": "One Value, Three Forms",
+    "section": "Um Valor, Três Formas",
     "subgoals": [
       "Explicar um valor, três formas",
       "Resolver um exemplo de um valor, três formas",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Convertendo Entre Formas",
-    "section": "Converting Between Forms",
+    "section": "Convertendo Entre Formas",
     "subgoals": [
       "Explicar a conversão entre formas",
       "Resolver um exemplo de conversão entre formas",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Comparando Listas Mistas",
-    "section": "Comparing Mixed Lists",
+    "section": "Comparando Listas Mistas",
     "subgoals": [
       "Explicar a comparação de listas mistas",
       "Resolver um exemplo de comparação de listas mistas",

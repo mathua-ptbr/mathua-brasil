@@ -1,626 +1,626 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) de Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 4.1 Visualize Fractions
+## 4.1 Visualizar frações
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Understand the meaning of fractions
-- Model improper fractions and mixed numbers
-- Convert between improper fractions and mixed numbers
-- Model equivalent fractions
-- Find equivalent fractions
-- Locate fractions and mixed numbers on the number line
-- Order fractions and mixed numbers
+- Compreender o significado das frações
+- Modelar frações impróprias e números mistos
+- Converter entre frações impróprias e números mistos
+- Modelar frações equivalentes
+- Encontrar frações equivalentes
+- Localizar frações e números mistos na reta numérica
+- Ordenar frações e números mistos
 
-### Understand the Meaning of Fractions
+### Compreender o significado das frações
 
-Andy and Bobby love pizza. On Monday night, they share a pizza equally. How much of the pizza does each one get? Are you thinking that each boy gets half of the pizza? That’s right. There is one whole pizza, evenly divided into two parts, so each boy gets one of the two equal parts.
+Andy e Bobby adoram pizza. Na noite de segunda-feira, eles dividem uma pizza igualmente. Quanto da pizza cada um recebe? Você está pensando que cada menino recebe metade da pizza? Isso mesmo. Há uma pizza inteira, dividida igualmente em duas partes, então cada menino recebe uma das duas partes iguais.
 
-In math, we write $\frac{1}{2}$ to mean one out of two parts.
+Em matemática, escrevemos $\frac{1}{2}$ para significar uma de duas partes.
 
-On Tuesday, Andy and Bobby share a pizza with their parents, Fred and Christy, with each person getting an equal amount of the whole pizza. How much of the pizza does each person get? There is one whole pizza, divided evenly into four equal parts. Each person has one of the four equal parts, so each has $\frac{1}{4}$ of the pizza.
+Na terça-feira, Andy e Bobby dividem uma pizza com seus pais, Fred e Christy, e cada pessoa recebe uma quantidade igual da pizza inteira. Quanto da pizza cada pessoa recebe? Há uma pizza inteira, dividida igualmente em quatro partes iguais. Cada pessoa tem uma das quatro partes iguais, então cada uma tem $\frac{1}{4}$ da pizza.
 
-On Wednesday, the family invites some friends over for a pizza dinner. There are a total of 12 people. If they share the pizza equally, each person would get $\frac{1}{12}$ of the pizza.
+Na quarta-feira, a família convida alguns amigos para um jantar de pizza. Há um total de 12 pessoas. Se dividirem a pizza igualmente, cada pessoa receberia $\frac{1}{12}$ da pizza.
 
-### Fractions
+### Frações
 
-A fraction is written $\frac{a}{b},$ where $a$ and $b$ are integers and $b \neq 0.$ In a fraction, $a$ is called the numerator and $b$ is called the denominator.
+Uma fração é escrita como $\frac{a}{b},$ em que $a$ e $b$ são números inteiros e $b \neq 0.$ Em uma fração, $a$ é chamado de numerador e $b$ é chamado de denominador.
 
-A fraction is a way to represent parts of a whole. The denominator $b$ represents the number of equal parts the whole has been divided into, and the numerator $a$ represents how many parts are included. The denominator, $b,$ cannot equal zero because division by zero is undefined.
+Uma fração é uma forma de representar partes de um todo. O denominador $b$ representa o número de partes iguais em que o todo foi dividido, e o numerador $a$ representa quantas partes estão incluídas. O denominador, $b,$ não pode ser igual a zero porque a divisão por zero é indefinida.
 
-In Figure 4.2, the circle has been divided into three parts of equal size. Each part represents $\frac{1}{3}$ of the circle. This type of model is called a fraction circle. Other shapes, such as rectangles, can also be used to model fractions.
+Na Figura 4.2, o círculo foi dividido em três partes de tamanho igual. Cada parte representa $\frac{1}{3}$ do círculo. Esse tipo de modelo é chamado de círculo de fração. Outras formas, como retângulos, também podem ser usadas para modelar frações.
 
-![A circle is divided into three equal wedges. Each piece is labeled as one third.](/diagrams/arithmetic/fraction-circle.svg)
+![Um círculo é dividido em três setores iguais. Cada pedaço é rotulado como um terço.](/diagrams/arithmetic/fraction-circle.svg)
 
-*Figure 4.2*
+*Figura 4.2*
 
-### Manipulative Mathematics
+### Matemática manipulativa
 
-Doing the Manipulative Mathematics activity Model Fractions will help you develop a better understanding of fractions, their numerators and denominators.
+Fazer a atividade de Matemática Manipulativa Modelar Frações ajudará você a desenvolver uma melhor compreensão das frações, de seus numeradores e denominadores.
 
-What does the fraction $\frac{2}{3}$ represent? The fraction $\frac{2}{3}$ means two of three equal parts.
+O que a fração $\frac{2}{3}$ representa? A fração $\frac{2}{3}$ significa duas de três partes iguais.
 
-### Example 4.1
+### Exemplo 4.1
 
-Name the fraction of the shape that is shaded in each of the figures.
+Nomeie a fração da forma que está sombreada em cada uma das figuras.
 
-#### Solution
+#### Solução
 
-We need to ask two questions. First, how many equal parts are there? This will be the denominator. Second, of these equal parts, how many are shaded? This will be the numerator.
+Precisamos fazer duas perguntas. Primeiro, quantas partes iguais existem? Esse será o denominador. Segundo, dessas partes iguais, quantas estão sombreadas? Esse será o numerador.
 
 (a)  
 \$\begin{array}{lccl}
-\text{How many equal parts are there?} & & & {\text{There are eight equal parts}\text{.}} \\
-\text{How many are shaded?} & & & {\text{Five parts are shaded}\text{.}}
+\text{Quantas partes iguais existem?} & & & {\text{Há oito partes iguais}\text{.}} \\
+\text{Quantas estão sombreadas?} & & & {\text{Cinco partes estão sombreadas}\text{.}}
 \end{array}\$
 
-Five out of eight parts are shaded. Therefore, the fraction of the circle that is shaded is $\frac{5}{8}.$
+Cinco de oito partes estão sombreadas. Portanto, a fração do círculo que está sombreada é $\frac{5}{8}.$
 
 (b)  
 \$\begin{array}{lccl}
-\text{How many equal parts are there?} & & & {\text{There are nine equal parts}\text{.}} \\
-\text{How many are shaded?} & & & {\text{Two parts are shaded}\text{.}}
+\text{Quantas partes iguais existem?} & & & {\text{Há nove partes iguais}\text{.}} \\
+\text{Quantas estão sombreadas?} & & & {\text{Duas partes estão sombreadas}\text{.}}
 \end{array}\$
 
-Two out of nine parts are shaded. Therefore, the fraction of the square that is shaded is $\frac{2}{9}.$
+Duas de nove partes estão sombreadas. Portanto, a fração do quadrado que está sombreada é $\frac{2}{9}.$
 
-### Try It 4.1
+### Tente 4.1
 
-Name the fraction of the shape that is shaded in each figure:
+Nomeie a fração da forma que está sombreada em cada figura:
 
-### Try It 4.2
+### Tente 4.2
 
-Name the fraction of the shape that is shaded in each figure:
+Nomeie a fração da forma que está sombreada em cada figura:
 
-### Example 4.2
+### Exemplo 4.2
 
-Shade $\frac{3}{4}$ of the circle.
+Sombreie $\frac{3}{4}$ do círculo.
 
-#### Solution
+#### Solução
 
-The denominator is 4, so we divide the circle into four equal parts (a).
+O denominador é 4, então dividimos o círculo em quatro partes iguais (a).
 
-The numerator is 3, so we shade three of the four parts (b).
+O numerador é 3, então sombreamos três das quatro partes (b).
 
-$\frac{3}{4}$ of the circle is shaded.
+$\frac{3}{4}$ do círculo está sombreado.
 
-### Try It 4.3
+### Tente 4.3
 
-Shade $\frac{6}{8}$ of the circle.
+Sombreie $\frac{6}{8}$ do círculo.
 
-### Try It 4.4
+### Tente 4.4
 
-Shade $\frac{2}{5}$ of the rectangle.
+Sombreie $\frac{2}{5}$ do retângulo.
 
-In Example 4.1 and Example 4.2, we used circles and rectangles to model fractions. Fractions can also be modeled as manipulatives called fraction tiles, as shown in Figure 4.3. Here, the whole is modeled as one long, undivided rectangular tile. Beneath it are tiles of equal length divided into different numbers of equally sized parts.
+No Exemplo 4.1 e no Exemplo 4.2, usamos círculos e retângulos para modelar frações. As frações também podem ser modeladas como manipuláveis chamados de barras de fração, como mostrado na Figura 4.3. Aqui, o todo é modelado como uma barra retangular longa e não dividida. Abaixo dela estão barras de comprimento igual divididas em diferentes números de partes de tamanhos iguais.
 
-![One long, undivided rectangular tile is shown, labeled “1”. Below it is a rectangular tile of the same size and shape that has been divided vertically into two equal pieces, each labeled as one half. Below that is another rectangular tile that has been divided into three equal pieces, each labeled as one third. Below that is another rectangular tile that has been divided into four equal pieces, each labeled as one fourth. Below that is another rectangular tile that has been divided into six pieces, each labeled as one sixth.](/diagrams/arithmetic/fraction-tiles.svg)
+![Uma barra retangular longa e não dividida é mostrada, rotulada como “1”. Abaixo dela há uma barra retangular do mesmo tamanho e forma que foi dividida verticalmente em duas peças iguais, cada uma rotulada como um meio. Abaixo dessa há outra barra retangular que foi dividida em três peças iguais, cada uma rotulada como um terço. Abaixo dessa há outra barra retangular que foi dividida em quatro peças iguais, cada uma rotulada como um quarto. Abaixo dessa há outra barra retangular que foi dividida em seis peças, cada uma rotulada como um sexto.](/diagrams/arithmetic/fraction-tiles.svg)
 
-*Figure 4.3*
+*Figura 4.3*
 
-We’ll be using fraction tiles to discover some basic facts about fractions. Refer to Figure 4.3 to answer the following questions:
+Usaremos barras de fração para descobrir alguns fatos básicos sobre frações. Consulte a Figura 4.3 para responder às seguintes perguntas:
 
 |  |  |
 |----|----|
-| How many $\frac{1}{2}$ tiles does it take to make one whole tile? | It takes two halves to make a whole, so two out of two is $\frac{2}{2} = 1.$ |
-| How many $\frac{1}{3}$ tiles does it take to make one whole tile? | It takes three thirds, so three out of three is $\frac{3}{3} = 1.$ |
-| How many $\frac{1}{4}$ tiles does it take to make one whole tile? | It takes four fourths, so four out of four is $\frac{4}{4} = 1.$ |
-| How many $\frac{1}{6}$ tiles does it take to make one whole tile? | It takes six sixths, so six out of six is $\frac{6}{6} = 1.$ |
-| What if the whole were divided into 24 equal parts? (We have not shown fraction tiles to represent this, but try to visualize it in your mind.) How many $\frac{1}{24}$ tiles does it take to make one whole tile? | It takes 24 twenty-fourths, so $\frac{24}{24} = 1.$ |
+| Quantas barras $\frac{1}{2}$ são necessárias para formar uma barra inteira? | São necessários dois meios para formar um inteiro, então dois de dois é $\frac{2}{2} = 1.$ |
+| Quantas barras $\frac{1}{3}$ são necessárias para formar uma barra inteira? | São necessários três terços, então três de três é $\frac{3}{3} = 1.$ |
+| Quantas barras $\frac{1}{4}$ são necessárias para formar uma barra inteira? | São necessários quatro quartos, então quatro de quatro é $\frac{4}{4} = 1.$ |
+| Quantas barras $\frac{1}{6}$ são necessárias para formar uma barra inteira? | São necessários seis sextos, então seis de seis é $\frac{6}{6} = 1.$ |
+| E se o todo fosse dividido em 24 partes iguais? (Não mostramos barras de fração para representar isso, mas tente visualizar em sua mente.) Quantas barras $\frac{1}{24}$ são necessárias para formar uma barra inteira? | São necessários 24 vinte e quatro avos, então $\frac{24}{24} = 1.$ |
 
-It takes 24 twenty-fourths, so $\frac{24}{24} = 1.$
+São necessários 24 vinte e quatro avos, então $\frac{24}{24} = 1.$
 
-This leads us to the *Property of One*.
+Isso nos leva à *Propriedade do Um*.
 
-### Property of One
+### Propriedade do Um
 
-Any number, except zero, divided by itself is one.
+Qualquer número, exceto zero, dividido por si mesmo é um.
 
 $$
 \frac{a}{a} = 1\left( {a \neq 0} \right)
 $$
 
-### Manipulative Mathematics
+### Matemática manipulativa
 
-Doing the Manipulative Mathematics activity "Fractions Equivalent to One" will help you develop a better understanding of fractions that are equivalent to one
+Fazer a atividade de Matemática Manipulativa "Frações Equivalentes a Um" ajudará você a desenvolver uma melhor compreensão das frações que são equivalentes a um
 
-### Example 4.3
+### Exemplo 4.3
 
-Use fraction circles to make wholes using the following pieces:
+Use círculos de fração para formar inteiros usando as seguintes peças:
 
-1.  (a) 4 fourths
-2.  (b) 5 fifths
-3.  (c) 6 sixths
+1.  (a) 4 quartos
+2.  (b) 5 quintos
+3.  (c) 6 sextos
 
-#### Solution
+#### Solução
 
-### Try It 4.5
+### Tente 4.5
 
-Use fraction circles to make wholes with the following pieces: 3 thirds.
+Use círculos de fração para formar inteiros com as seguintes peças: 3 terços.
 
-### Try It 4.6
+### Tente 4.6
 
-Use fraction circles to make wholes with the following pieces: 8 eighths.
+Use círculos de fração para formar inteiros com as seguintes peças: 8 oitavos.
 
-What if we have more fraction pieces than we need for 1 whole? We’ll look at this in the next example.
+E se tivermos mais peças de fração do que o necessário para 1 inteiro? Veremos isso no próximo exemplo.
 
-### Example 4.4
+### Exemplo 4.4
 
-Use fraction circles to make wholes using the following pieces:
+Use círculos de fração para formar inteiros usando as seguintes peças:
 
-1.  (a) 3 halves
-2.  (b) 8 fifths
-3.  (c) 7 thirds
+1.  (a) 3 meios
+2.  (b) 8 quintos
+3.  (c) 7 terços
 
-#### Solution
+#### Solução
 
-(a) 3 halves make 1 whole with 1 half left over.
+(a) 3 meios formam 1 inteiro com 1 meio sobrando.
 
-(b) 8 fifths make 1 whole with 3 fifths left over.
+(b) 8 quintos formam 1 inteiro com 3 quintos sobrando.
 
-(c)7 thirds make 2 wholes with 1 third left over.
+(c) 7 terços formam 2 inteiros com 1 terço sobrando.
 
-### Try It 4.7
+### Tente 4.7
 
-Use fraction circles to make wholes with the following pieces: 5 thirds.
+Use círculos de fração para formar inteiros com as seguintes peças: 5 terços.
 
-### Try It 4.8
+### Tente 4.8
 
-Use fraction circles to make wholes with the following pieces: 5 halves.
+Use círculos de fração para formar inteiros com as seguintes peças: 5 meios.
 
-### Model Improper Fractions and Mixed Numbers
+### Modelar frações impróprias e números mistos
 
-In Example 4.4 (b), you had eight equal fifth pieces. You used five of them to make one whole, and you had three fifths left over. Let us use fraction notation to show what happened. You had eight pieces, each of them one fifth, $\frac{1}{5},$ so altogether you had eight fifths, which we can write as $\frac{8}{5}.$ The fraction $\frac{8}{5}$ is one whole, 1, plus three fifths, $\frac{3}{5},$ or $1\frac{3}{5},$ which is read as *one and three-fifths*.
+No Exemplo 4.4 (b), você tinha oito peças iguais de um quinto. Você usou cinco delas para formar um inteiro e ficou com três quintos sobrando. Vamos usar a notação de fração para mostrar o que aconteceu. Você tinha oito peças, cada uma delas um quinto, $\frac{1}{5},$ então no total você tinha oito quintos, o que podemos escrever como $\frac{8}{5}.$ A fração $\frac{8}{5}$ é um inteiro, 1, mais três quintos, $\frac{3}{5},$ ou $1\frac{3}{5},$ que se lê como *um e três quintos*.
 
-The number $1\frac{3}{5}$ is called a mixed number. A mixed number consists of a whole number and a fraction.
+O número $1\frac{3}{5}$ é chamado de número misto. Um número misto consiste em um número inteiro e uma fração.
 
-### Mixed Numbers
+### Números mistos
 
-A mixed number consists of a whole number $a$ and a fraction $\frac{b}{c}$ where $c \neq 0.$ It is written as follows.
+Um número misto consiste em um número inteiro $a$ e uma fração $\frac{b}{c}$ em que $c \neq 0.$ Ele é escrito da seguinte forma.
 
 $$
 a\frac{b}{c}\qquad c \neq 0
 $$
 
-Fractions such as $\frac{5}{4},\frac{3}{2},\frac{5}{5},$ and $\frac{7}{3}$ are called improper fractions. In an improper fraction, the numerator is greater than or equal to the denominator, so its value is greater than or equal to one. When a fraction has a numerator that is smaller than the denominator, it is called a proper fraction, and its value is less than one. Fractions such as $\frac{1}{2},\frac{3}{7},$ and $\frac{11}{18}$ are proper fractions.
+Frações como $\frac{5}{4},\frac{3}{2},\frac{5}{5},$ e $\frac{7}{3}$ são chamadas de frações impróprias. Em uma fração imprópria, o numerador é maior ou igual ao denominador, então seu valor é maior ou igual a um. Quando uma fração tem um numerador menor que o denominador, ela é chamada de fração própria, e seu valor é menor que um. Frações como $\frac{1}{2},\frac{3}{7},$ e $\frac{11}{18}$ são frações próprias.
 
-### Proper and Improper Fractions
+### Frações próprias e impróprias
 
-The fraction $\frac{a}{b}$ is a proper fraction if $a < b$ and an improper fraction if $a \geq b.$
+A fração $\frac{a}{b}$ é uma fração própria se $a < b$ e uma fração imprópria se $a \geq b.$
 
-### Manipulative Mathematics
+### Matemática manipulativa
 
-Doing the Manipulative Mathematics activity "Model Improper Fractions" and "Mixed Numbers" will help you develop a better understanding of how to convert between improper fractions and mixed numbers.
+Fazer a atividade de Matemática Manipulativa "Modelar Frações Impróprias" e "Números Mistos" ajudará você a desenvolver uma melhor compreensão de como converter entre frações impróprias e números mistos.
 
-### Example 4.5
+### Exemplo 4.5
 
-Name the improper fraction modeled. Then write the improper fraction as a mixed number.
+Nomeie a fração imprópria modelada. Em seguida, escreva a fração imprópria como um número misto.
 
-#### Solution
+#### Solução
 
-Each circle is divided into three pieces, so each piece is $\frac{1}{3}$ of the circle. There are four pieces shaded, so there are four thirds or $\frac{4}{3}.$ The figure shows that we also have one whole circle and one third, which is $1\frac{1}{3}.$ So, $\frac{4}{3} = 1\frac{1}{3}.$
+Cada círculo é dividido em três peças, então cada peça é $\frac{1}{3}$ do círculo. Há quatro peças sombreadas, então há quatro terços ou $\frac{4}{3}.$ A figura mostra que também temos um círculo inteiro e um terço, que é $1\frac{1}{3}.$ Então, $\frac{4}{3} = 1\frac{1}{3}.$
 
-### Try It 4.9
+### Tente 4.9
 
-Name the improper fraction. Then write it as a mixed number.
+Nomeie a fração imprópria. Em seguida, escreva-a como um número misto.
 
-### Try It 4.10
+### Tente 4.10
 
-Name the improper fraction. Then write it as a mixed number.
+Nomeie a fração imprópria. Em seguida, escreva-a como um número misto.
 
-### Example 4.6
+### Exemplo 4.6
 
-Draw a figure to model $\frac{11}{8}.$
+Desenhe uma figura para modelar $\frac{11}{8}.$
 
-#### Solution
+#### Solução
 
-The denominator of the improper fraction is 8. Draw a circle divided into eight pieces and shade all of them. This takes care of eight eighths, but we have 11 eighths. We must shade three of the eight parts of another circle.
+O denominador da fração imprópria é 8. Desenhe um círculo dividido em oito peças e sombreie todas elas. Isso cuida de oito oitavos, mas temos 11 oitavos. Devemos sombrear três das oito partes de outro círculo.
 
-So, $\frac{11}{8} = 1\frac{3}{8}.$
+Então, $\frac{11}{8} = 1\frac{3}{8}.$
 
-### Try It 4.11
+### Tente 4.11
 
-Draw a figure to model $\frac{7}{6}.$
+Desenhe uma figura para modelar $\frac{7}{6}.$
 
-### Try It 4.12
+### Tente 4.12
 
-Draw a figure to model $\frac{6}{5}.$
+Desenhe uma figura para modelar $\frac{6}{5}.$
 
-### Example 4.7
+### Exemplo 4.7
 
-Use a model to rewrite the improper fraction $\frac{11}{6}$ as a mixed number.
+Use um modelo para reescrever a fração imprópria $\frac{11}{6}$ como um número misto.
 
-#### Solution
+#### Solução
 
-We start with 11 sixths $\left( \frac{11}{6} \right).$ We know that six sixths makes one whole.
+Começamos com 11 sextos $\left( \frac{11}{6} \right).$ Sabemos que seis sextos formam um inteiro.
 
 $$
 \frac{6}{6} = 1
 $$
 
-That leaves us with five more sixths, which is $\frac{5}{6}\ \left( 11\ \text{sixths minus}\ 6\ \text{sixths is}\ 5\ \text{sixths} \right).$
+Isso nos deixa com mais cinco sextos, que é $\frac{5}{6}\ \left( 11\ \text{sextos menos}\ 6\ \text{sextos é}\ 5\ \text{sextos} \right).$
 
-So, $\frac{11}{6} = 1\frac{5}{6}.$
+Então, $\frac{11}{6} = 1\frac{5}{6}.$
 
-### Try It 4.13
+### Tente 4.13
 
-Use a model to rewrite the improper fraction as a mixed number: $\frac{9}{7}.$
+Use um modelo para reescrever a fração imprópria como um número misto: $\frac{9}{7}.$
 
-### Try It 4.14
+### Tente 4.14
 
-Use a model to rewrite the improper fraction as a mixed number: $\frac{7}{4}.$
+Use um modelo para reescrever a fração imprópria como um número misto: $\frac{7}{4}.$
 
-### Example 4.8
+### Exemplo 4.8
 
-Use a model to rewrite the mixed number $1\frac{4}{5}$ as an improper fraction.
+Use um modelo para reescrever o número misto $1\frac{4}{5}$ como uma fração imprópria.
 
-#### Solution
+#### Solução
 
-The mixed number $1\frac{4}{5}$ means one whole plus four fifths. The denominator is 5, so the whole is $\frac{5}{5}.$ Together five fifths and four fifths equals nine fifths.
+O número misto $1\frac{4}{5}$ significa um inteiro mais quatro quintos. O denominador é 5, então o inteiro é $\frac{5}{5}.$ Juntos, cinco quintos e quatro quintos é igual a nove quintos.
 
-So, $1\frac{4}{5} = \frac{9}{5}.$
+Então, $1\frac{4}{5} = \frac{9}{5}.$
 
-### Try It 4.15
+### Tente 4.15
 
-Use a model to rewrite the mixed number as an improper fraction: $1\frac{3}{8}.$
+Use um modelo para reescrever o número misto como uma fração imprópria: $1\frac{3}{8}.$
 
-### Try It 4.16
+### Tente 4.16
 
-Use a model to rewrite the mixed number as an improper fraction: $1\frac{5}{6}.$
+Use um modelo para reescrever o número misto como uma fração imprópria: $1\frac{5}{6}.$
 
-### Convert between Improper Fractions and Mixed Numbers
+### Converter entre frações impróprias e números mistos
 
-In Example 4.7, we converted the improper fraction $\frac{11}{6}$ to the mixed number $1\frac{5}{6}$ using fraction circles. We did this by grouping six sixths together to make a whole; then we looked to see how many of the 11 pieces were left. We saw that $\frac{11}{6}$ made one whole group of six sixths plus five more sixths, showing that $\frac{11}{6} = 1\frac{5}{6}.$
+No Exemplo 4.7, convertemos a fração imprópria $\frac{11}{6}$ no número misto $1\frac{5}{6}$ usando círculos de fração. Fizemos isso agrupando seis sextos para formar um inteiro; depois olhamos para ver quantas das 11 peças sobraram. Vimos que $\frac{11}{6}$ formou um grupo inteiro de seis sextos mais cinco sextos, mostrando que $\frac{11}{6} = 1\frac{5}{6}.$
 
-The division expression $\frac{11}{6}$ (which can also be written as 611) tells us to find how many groups of 6 are in 11. To convert an improper fraction to a mixed number without fraction circles, we divide.
+A expressão de divisão $\frac{11}{6}$ (que também pode ser escrita como 6 11) nos diz para encontrar quantos grupos de 6 existem em 11. Para converter uma fração imprópria em um número misto sem círculos de fração, dividimos.
 
-### Example 4.9
+### Exemplo 4.9
 
-Convert $\frac{11}{6}$ to a mixed number.
+Converta $\frac{11}{6}$ em um número misto.
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{11}{6}$ |
-| Divide the denominator into the numerator. | Remember $\frac{11}{6}$ means $11 \div 6$. |
+| Divida o denominador pelo numerador. | Lembre-se de que $\frac{11}{6}$ significa $11 \div 6$. |
 |  |  |
-| Identify the quotient, remainder and divisor. |  |
-| Write the mixed number as $\text{quotient}\frac{\text{remainder}}{\text{divisor}}$. | $1\frac{5}{6}$ |
-| So, $\frac{11}{6} = 1\frac{5}{6}$ |  |
+| Identifique o quociente, o resto e o divisor. |  |
+| Escreva o número misto como $\text{quociente}\frac{\text{resto}}{\text{divisor}}$. | $1\frac{5}{6}$ |
+| Então, $\frac{11}{6} = 1\frac{5}{6}$ |  |
 
-### Try It 4.17
+### Tente 4.17
 
-Convert the improper fraction to a mixed number: $\frac{13}{7}.$
+Converta a fração imprópria em um número misto: $\frac{13}{7}.$
 
-### Try It 4.18
+### Tente 4.18
 
-Convert the improper fraction to a mixed number: $\frac{14}{9}.$
+Converta a fração imprópria em um número misto: $\frac{14}{9}.$
 
-### How To
+### Como fazer
 
-#### Convert an improper fraction to a mixed number.
+#### Converter uma fração imprópria em um número misto.
 
-1.  Step 1. Divide the denominator into the numerator.
-2.  Step 2. Identify the quotient, remainder, and divisor.
-3.  Step 3. Write the mixed number as quotient $\frac{\text{remainder}}{\text{divisor}}$.
+1.  Passo 1. Divida o denominador pelo numerador.
+2.  Passo 2. Identifique o quociente, o resto e o divisor.
+3.  Passo 3. Escreva o número misto como quociente $\frac{\text{resto}}{\text{divisor}}$.
 
-### Example 4.10
+### Exemplo 4.10
 
-Convert the improper fraction $\frac{33}{8}$ to a mixed number.
+Converta a fração imprópria $\frac{33}{8}$ em um número misto.
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{33}{8}$ |
-| Divide the denominator into the numerator. | Remember, $\frac{33}{8}$ means 833. |
-| Identify the quotient, remainder, and divisor. |  |
-| Write the mixed number as quotient $\frac{\text{remainder}}{\text{divisor}}$. | $4\frac{1}{8}$ |
-|  | So, $\frac{33}{8} = 4\frac{1}{8}$ |
+| Divida o denominador pelo numerador. | Lembre-se, $\frac{33}{8}$ significa 8 33. |
+| Identifique o quociente, o resto e o divisor. |  |
+| Escreva o número misto como quociente $\frac{\text{resto}}{\text{divisor}}$. | $4\frac{1}{8}$ |
+|  | Então, $\frac{33}{8} = 4\frac{1}{8}$ |
 
-### Try It 4.19
+### Tente 4.19
 
-Convert the improper fraction to a mixed number: $\frac{23}{7}.$
+Converta a fração imprópria em um número misto: $\frac{23}{7}.$
 
-### Try It 4.20
+### Tente 4.20
 
-Convert the improper fraction to a mixed number: $\frac{48}{11}.$
+Converta a fração imprópria em um número misto: $\frac{48}{11}.$
 
-In Example 4.8, we changed $1\frac{4}{5}$ to an improper fraction by first seeing that the whole is a set of five fifths. So we had five fifths and four more fifths.
+No Exemplo 4.8, mudamos $1\frac{4}{5}$ para uma fração imprópria vendo primeiro que o inteiro é um conjunto de cinco quintos. Então tínhamos cinco quintos e mais quatro quintos.
 
 $$
 \frac{5}{5} + \frac{4}{5} = \frac{9}{5}
 $$
 
-Where did the nine come from? There are nine fifths, one whole (five fifths) plus four fifths. Let us use this idea to see how to convert a mixed number to an improper fraction.
+De onde veio o nove? Há nove quintos, um inteiro (cinco quintos) mais quatro quintos. Vamos usar essa ideia para ver como converter um número misto em uma fração imprópria.
 
-### Example 4.11
+### Exemplo 4.11
 
-Convert the mixed number $4\frac{2}{3}$ to an improper fraction.
+Converta o número misto $4\frac{2}{3}$ em uma fração imprópria.
 
-#### Solution
+#### Solução
 
 |                                                    |                  |
 |----------------------------------------------------|------------------|
 |                                                    | $4\frac{2}{3}$ |
-| Multiply the whole number by the denominator.      |                  |
-| The whole number is 4 and the denominator is 3.    |                  |
-| Simplify.                                          |                  |
-| Add the numerator to the product.                  |                  |
-| The numerator of the mixed number is 2.            |                  |
-| Simplify.                                          |                  |
-| Write the final sum over the original denominator. |                  |
-| The denominator is 3.                              | $\frac{14}{3}$ |
+| Multiplique o número inteiro pelo denominador.      |                  |
+| O número inteiro é 4 e o denominador é 3.    |                  |
+| Simplifique.                                          |                  |
+| Some o numerador ao produto.                  |                  |
+| O numerador do número misto é 2.            |                  |
+| Simplifique.                                          |                  |
+| Escreva a soma final sobre o denominador original. |                  |
+| O denominador é 3.                              | $\frac{14}{3}$ |
 
-### Try It 4.21
+### Tente 4.21
 
-Convert the mixed number to an improper fraction: $3\frac{5}{7}.$
+Converta o número misto em uma fração imprópria: $3\frac{5}{7}.$
 
-### Try It 4.22
+### Tente 4.22
 
-Convert the mixed number to an improper fraction: $2\frac{7}{8}.$
+Converta o número misto em uma fração imprópria: $2\frac{7}{8}.$
 
-### How To
+### Como fazer
 
-#### Convert a mixed number to an improper fraction.
+#### Converter um número misto em uma fração imprópria.
 
-1.  Step 1. Multiply the whole number by the denominator.
-2.  Step 2. Add the numerator to the product found in Step 1.
-3.  Step 3. Write the final sum over the original denominator.
+1.  Passo 1. Multiplique o número inteiro pelo denominador.
+2.  Passo 2. Some o numerador ao produto encontrado no Passo 1.
+3.  Passo 3. Escreva a soma final sobre o denominador original.
 
-### Example 4.12
+### Exemplo 4.12
 
-Convert the mixed number $10\frac{2}{7}$ to an improper fraction.
+Converta o número misto $10\frac{2}{7}$ em uma fração imprópria.
 
-#### Solution
+#### Solução
 
 |                                                    |                   |
 |----------------------------------------------------|-------------------|
 |                                                    | $10\frac{2}{7}$ |
-| Multiply the whole number by the denominator.      |                   |
-| The whole number is 10 and the denominator is 7.   |                   |
-| Simplify.                                          |                   |
-| Add the numerator to the product.                  |                   |
-| The numerator of the mixed number is 2.            |                   |
-| Simplify.                                          |                   |
-| Write the final sum over the original denominator. |                   |
-| The denominator is 7.                              | $\frac{72}{7}$  |
+| Multiplique o número inteiro pelo denominador.      |                   |
+| O número inteiro é 10 e o denominador é 7.   |                   |
+| Simplifique.                                          |                   |
+| Some o numerador ao produto.                  |                   |
+| O numerador do número misto é 2.            |                   |
+| Simplifique.                                          |                   |
+| Escreva a soma final sobre o denominador original. |                   |
+| O denominador é 7.                              | $\frac{72}{7}$  |
 
-### Try It 4.23
+### Tente 4.23
 
-Convert the mixed number to an improper fraction: $4\frac{6}{11}.$
+Converta o número misto em uma fração imprópria: $4\frac{6}{11}.$
 
-### Try It 4.24
+### Tente 4.24
 
-Convert the mixed number to an improper fraction: $11\frac{1}{3}.$
+Converta o número misto em uma fração imprópria: $11\frac{1}{3}.$
 
-### Model Equivalent Fractions
+### Modelar frações equivalentes
 
-Let’s think about Andy and Bobby and their favorite food again. If Andy eats $\frac{1}{2}$ of a pizza and Bobby eats $\frac{2}{4}$ of the pizza, have they eaten the same amount of pizza? In other words, does $\frac{1}{2} = \frac{2}{4}?$ We can use fraction tiles to find out whether Andy and Bobby have eaten *equivalent* parts of the pizza.
+Vamos pensar em Andy e Bobby e sua comida favorita novamente. Se Andy come $\frac{1}{2}$ de uma pizza e Bobby come $\frac{2}{4}$ da pizza, eles comeram a mesma quantidade de pizza? Em outras palavras, $\frac{1}{2} = \frac{2}{4}?$ Podemos usar barras de fração para descobrir se Andy e Bobby comeram partes *equivalentes* da pizza.
 
-### Equivalent Fractions
+### Frações equivalentes
 
-Equivalent fractions are fractions that have the same value.
+Frações equivalentes são frações que têm o mesmo valor.
 
-Fraction tiles serve as a useful model of equivalent fractions. You may want to use fraction tiles to do the following activity. Or you might make a copy of Figure 4.3 and extend it to include eighths, tenths, and twelfths.
+As barras de fração servem como um modelo útil de frações equivalentes. Você pode querer usar barras de fração para fazer a atividade a seguir. Ou você pode fazer uma cópia da Figura 4.3 e ampliá-la para incluir oitavos, décimos e doze avos.
 
-Start with a $\frac{1}{2}$ tile. How many fourths equal one-half? How many of the $\frac{1}{4}$ tiles exactly cover the $\frac{1}{2}$ tile?
+Comece com uma barra $\frac{1}{2}$. Quantos quartos equivalem a um meio? Quantas das barras $\frac{1}{4}$ cobrem exatamente a barra $\frac{1}{2}$?
 
-Since two $\frac{1}{4}$ tiles cover the $\frac{1}{2}$ tile, we see that $\frac{2}{4}$ is the same as $\frac{1}{2},$ or $\frac{2}{4} = \frac{1}{2}.$
+Como duas barras $\frac{1}{4}$ cobrem a barra $\frac{1}{2}$, vemos que $\frac{2}{4}$ é o mesmo que $\frac{1}{2},$ ou $\frac{2}{4} = \frac{1}{2}.$
 
-How many of the $\frac{1}{6}$ tiles cover the $\frac{1}{2}$ tile?
+Quantas das barras $\frac{1}{6}$ cobrem a barra $\frac{1}{2}$?
 
-Since three $\frac{1}{6}$ tiles cover the $\frac{1}{2}$ tile, we see that $\frac{3}{6}$ is the same as $\frac{1}{2}.$
+Como três barras $\frac{1}{6}$ cobrem a barra $\frac{1}{2}$, vemos que $\frac{3}{6}$ é o mesmo que $\frac{1}{2}.$
 
-So, $\frac{3}{6} = \frac{1}{2}.$ The fractions are equivalent fractions.
+Então, $\frac{3}{6} = \frac{1}{2}.$ As frações são frações equivalentes.
 
-### Manipulative Mathematics
+### Matemática manipulativa
 
-Doing the activity "Equivalent Fractions" will help you develop a better understanding of what it means when two fractions are equivalent.
+Fazer a atividade "Frações Equivalentes" ajudará você a desenvolver uma melhor compreensão do que significa quando duas frações são equivalentes.
 
-### Example 4.13
+### Exemplo 4.13
 
-Use fraction tiles to find equivalent fractions. Show your result with a figure.
+Use barras de fração para encontrar frações equivalentes. Mostre seu resultado com uma figura.
 
-1.  (a) How many eighths equal one-half?
-2.  (b) How many tenths equal one-half?
-3.  (c) How many twelfths equal one-half?
+1.  (a) Quantos oitavos equivalem a um meio?
+2.  (b) Quantos décimos equivalem a um meio?
+3.  (c) Quantos doze avos equivalem a um meio?
 
-#### Solution
+#### Solução
 
-(a) It takes four $\frac{1}{8}$ tiles to exactly cover the $\frac{1}{2}$ tile, so $\frac{4}{8} = \frac{1}{2}.$
+(a) São necessárias quatro barras $\frac{1}{8}$ para cobrir exatamente a barra $\frac{1}{2}$, então $\frac{4}{8} = \frac{1}{2}.$
 
-(b) It takes five $\frac{1}{10}$ tiles to exactly cover the $\frac{1}{2}$ tile, so $\frac{5}{10} = \frac{1}{2}.$
+(b) São necessárias cinco barras $\frac{1}{10}$ para cobrir exatamente a barra $\frac{1}{2}$, então $\frac{5}{10} = \frac{1}{2}.$
 
-(c) It takes six $\frac{1}{12}$ tiles to exactly cover the $\frac{1}{2}$ tile, so $\frac{6}{12} = \frac{1}{2}.$
+(c) São necessárias seis barras $\frac{1}{12}$ para cobrir exatamente a barra $\frac{1}{2}$, então $\frac{6}{12} = \frac{1}{2}.$
 
-Suppose you had tiles marked $\frac{1}{20}.$ How many of them would it take to equal $\frac{1}{2}?$ Are you thinking ten tiles? If you are, you’re right, because $\frac{10}{20} = \frac{1}{2}.$
+Suponha que você tivesse barras marcadas $\frac{1}{20}.$ Quantas delas seriam necessárias para equivaler a $\frac{1}{2}?$ Você está pensando em dez barras? Se sim, você está certo, porque $\frac{10}{20} = \frac{1}{2}.$
 
-We have shown that $\frac{1}{2},\frac{2}{4},\frac{3}{6},\frac{4}{8},\frac{5}{10},\frac{6}{12},$ and $\frac{10}{20}$ are all equivalent fractions.
+Mostramos que $\frac{1}{2},\frac{2}{4},\frac{3}{6},\frac{4}{8},\frac{5}{10},\frac{6}{12},$ e $\frac{10}{20}$ são todas frações equivalentes.
 
-### Try It 4.25
+### Tente 4.25
 
-Use fraction tiles to find equivalent fractions: How many eighths equal one-fourth?
+Use barras de fração para encontrar frações equivalentes: Quantos oitavos equivalem a um quarto?
 
-### Try It 4.26
+### Tente 4.26
 
-Use fraction tiles to find equivalent fractions: How many twelfths equal one-fourth?
+Use barras de fração para encontrar frações equivalentes: Quantos doze avos equivalem a um quarto?
 
-### Find Equivalent Fractions
+### Encontrar frações equivalentes
 
-We used fraction tiles to show that there are many fractions equivalent to $\frac{1}{2}.$ For example, $\frac{2}{4},\frac{3}{6},$ and $\frac{4}{8}$ are all equivalent to $\frac{1}{2}.$ When we lined up the fraction tiles, it took four of the $\frac{1}{8}$ tiles to make the same length as a $\frac{1}{2}$ tile. This showed that $\frac{4}{8} = \frac{1}{2}.$ See Example 4.13.
+Usamos barras de fração para mostrar que há muitas frações equivalentes a $\frac{1}{2}.$ Por exemplo, $\frac{2}{4},\frac{3}{6},$ e $\frac{4}{8}$ são todas equivalentes a $\frac{1}{2}.$ Quando alinhamos as barras de fração, foram necessárias quatro barras $\frac{1}{8}$ para formar o mesmo comprimento que uma barra $\frac{1}{2}$. Isso mostrou que $\frac{4}{8} = \frac{1}{2}.$ Veja o Exemplo 4.13.
 
-We can show this with pizzas, too. Figure 4.4(a) shows a single pizza, cut into two equal pieces with $\frac{1}{2}$ shaded. Figure 4.4(b) shows a second pizza of the same size, cut into eight pieces with $\frac{4}{8}$ shaded.
+Podemos mostrar isso com pizzas também. A Figura 4.4(a) mostra uma única pizza, cortada em duas peças iguais com $\frac{1}{2}$ sombreado. A Figura 4.4(b) mostra uma segunda pizza do mesmo tamanho, cortada em oito peças com $\frac{4}{8}$ sombreado.
 
-![Two pizzas are shown. The pizza on the left is divided into 2 equal pieces. 1 piece is shaded. The pizza on the right is divided into 8 equal pieces. 4 pieces are shaded.](/diagrams/prealgebra/4.4.png)
+![Duas pizzas são mostradas. A pizza à esquerda está dividida em 2 peças iguais. 1 peça está sombreada. A pizza à direita está dividida em 8 peças iguais. 4 peças estão sombreadas.](/diagrams/prealgebra/4.4.png)
 
-*Figure 4.4*
+*Figura 4.4*
 
-This is another way to show that $\frac{1}{2}$ is equivalent to $\frac{4}{8}.$
+Esta é outra forma de mostrar que $\frac{1}{2}$ é equivalente a $\frac{4}{8}.$
 
-How can we use mathematics to change $\frac{1}{2}$ into $\frac{4}{8}?$ How could you take a pizza that is cut into two pieces and cut it into eight pieces? You could cut each of the two larger pieces into four smaller pieces! The whole pizza would then be cut into eight pieces instead of just two. Mathematically, what we’ve described could be written as:
+Como podemos usar a matemática para transformar $\frac{1}{2}$ em $\frac{4}{8}?$ Como você poderia pegar uma pizza cortada em duas peças e cortá-la em oito peças? Você poderia cortar cada uma das duas peças maiores em quatro peças menores! A pizza inteira seria então cortada em oito peças em vez de apenas duas. Matematicamente, o que descrevemos poderia ser escrito como:
 
-These models lead to the Equivalent Fractions Property, which states that if we multiply the numerator and denominator of a fraction by the same number, the value of the fraction does not change.
+Esses modelos levam à Propriedade das Frações Equivalentes, que afirma que se multiplicarmos o numerador e o denominador de uma fração pelo mesmo número, o valor da fração não muda.
 
-### Equivalent Fractions Property
+### Propriedade das frações equivalentes
 
-If $a,b,$ and $c$ are numbers where $b \neq 0$ and $c \neq 0,$ then
+Se $a,b,$ e $c$ são números em que $b \neq 0$ e $c \neq 0,$ então
 
 $$
 \frac{a}{b} = \frac{a \cdot c}{b \cdot c}
 $$
 
-When working with fractions, it is often necessary to express the same fraction in different forms. To find equivalent forms of a fraction, we can use the Equivalent Fractions Property. For example, consider the fraction one-half.
+Ao trabalhar com frações, muitas vezes é necessário expressar a mesma fração em formas diferentes. Para encontrar formas equivalentes de uma fração, podemos usar a Propriedade das Frações Equivalentes. Por exemplo, considere a fração um meio.
 
-So, we say that $\frac{1}{2},\frac{2}{4},\frac{3}{6},$ and $\frac{10}{20}$ are equivalent fractions.
+Então, dizemos que $\frac{1}{2},\frac{2}{4},\frac{3}{6},$ e $\frac{10}{20}$ são frações equivalentes.
 
-### Example 4.14
+### Exemplo 4.14
 
-Find three fractions equivalent to $\frac{2}{5}.$
+Encontre três frações equivalentes a $\frac{2}{5}.$
 
-#### Solution
+#### Solução
 
-To find a fraction equivalent to $\frac{2}{5},$ we multiply the numerator and denominator by the same number (but not zero). Let us multiply them by 2,3, and 5.
+Para encontrar uma fração equivalente a $\frac{2}{5},$ multiplicamos o numerador e o denominador pelo mesmo número (mas não zero). Vamos multiplicá-los por 2, 3 e 5.
 
-So, $\frac{4}{10},\frac{6}{15},$ and $\frac{10}{25}$ are equivalent to $\frac{2}{5}.$
+Então, $\frac{4}{10},\frac{6}{15},$ e $\frac{10}{25}$ são equivalentes a $\frac{2}{5}.$
 
-### Try It 4.27
+### Tente 4.27
 
-Find three fractions equivalent to $\frac{3}{5}.$
+Encontre três frações equivalentes a $\frac{3}{5}.$
 
-### Try It 4.28
+### Tente 4.28
 
-Find three fractions equivalent to $\frac{4}{5}.$
+Encontre três frações equivalentes a $\frac{4}{5}.$
 
-### Example 4.15
+### Exemplo 4.15
 
-Find a fraction with a denominator of 21 that is equivalent to $\frac{2}{7}.$
+Encontre uma fração com denominador 21 que seja equivalente a $\frac{2}{7}.$
 
-#### Solution
+#### Solução
 
-To find equivalent fractions, we multiply the numerator and denominator by the same number. In this case, we need to multiply the denominator by a number that will result in 21.
+Para encontrar frações equivalentes, multiplicamos o numerador e o denominador pelo mesmo número. Neste caso, precisamos multiplicar o denominador por um número que resulte em 21.
 
-Since we can multiply 7 by 3 to get 21, we can find the equivalent fraction by multiplying both the numerator and denominator by 3.
+Como podemos multiplicar 7 por 3 para obter 21, podemos encontrar a fração equivalente multiplicando tanto o numerador quanto o denominador por 3.
 
-### Try It 4.29
+### Tente 4.29
 
-Find a fraction with a denominator of 21 that is equivalent to $\frac{6}{7}.$
+Encontre uma fração com denominador 21 que seja equivalente a $\frac{6}{7}.$
 
-### Try It 4.30
+### Tente 4.30
 
-Find a fraction with a denominator of 100 that is equivalent to $\frac{3}{10}.$
+Encontre uma fração com denominador 100 que seja equivalente a $\frac{3}{10}.$
 
-### Locate Fractions and Mixed Numbers on the Number Line
+### Localizar frações e números mistos na reta numérica
 
-Now we are ready to plot fractions on a number line. This will help us visualize fractions and understand their values.
+Agora estamos prontos para representar frações em uma reta numérica. Isso nos ajudará a visualizar frações e compreender seus valores.
 
-### Manipulative Mathematics
+### Matemática manipulativa
 
-Doing the Manipulative Mathematics activity "Number Line Part 3" will help you develop a better understanding of the location of fractions on the number line.
+Fazer a atividade de Matemática Manipulativa "Reta Numérica Parte 3" ajudará você a desenvolver uma melhor compreensão da localização de frações na reta numérica.
 
-Let us locate $\frac{1}{5},\frac{4}{5},3,3\frac{1}{3},\frac{7}{4},\frac{9}{2},5,$ and $\frac{8}{3}$ on the number line.
+Vamos localizar $\frac{1}{5},\frac{4}{5},3,3\frac{1}{3},\frac{7}{4},\frac{9}{2},5,$ e $\frac{8}{3}$ na reta numérica.
 
-We will start with the whole numbers 3 and 5 because they are the easiest to plot.
+Começaremos com os números inteiros 3 e 5 porque são os mais fáceis de representar.
 
-The proper fractions listed are $\frac{1}{5}$ and $\frac{4}{5}.$ We know proper fractions have values less than one, so $\frac{1}{5}$ and $\frac{4}{5}$ are located between the whole numbers 0 and 1. The denominators are both 5, so we need to divide the segment of the number line between 0 and 1 into five equal parts. We can do this by drawing four equally spaced marks on the number line, which we can then label as $\frac{1}{5},\frac{2}{5},\frac{3}{5},$ and $\frac{4}{5}.$
+As frações próprias listadas são $\frac{1}{5}$ e $\frac{4}{5}.$ Sabemos que frações próprias têm valores menores que um, então $\frac{1}{5}$ e $\frac{4}{5}$ estão localizadas entre os números inteiros 0 e 1. Os denominadores são ambos 5, então precisamos dividir o segmento da reta numérica entre 0 e 1 em cinco partes iguais. Podemos fazer isso desenhando quatro marcas igualmente espaçadas na reta numérica, que podemos então rotular como $\frac{1}{5},\frac{2}{5},\frac{3}{5},$ e $\frac{4}{5}.$
 
-Now plot points at $\frac{1}{5}$ and $\frac{4}{5}.$
+Agora marque pontos em $\frac{1}{5}$ e $\frac{4}{5}.$
 
-The only mixed number to plot is $3\frac{1}{3}.$ Between what two whole numbers is $3\frac{1}{3}?$ Remember that a mixed number is a whole number plus a proper fraction, so $3\frac{1}{3} > 3.$ Since it is greater than 3, but not a whole unit greater, $3\frac{1}{3}$ is between 3 and 4. We need to divide the portion of the number line between 3 and 4 into three equal pieces (thirds) and plot $3\frac{1}{3}$ at the first mark.
+O único número misto a representar é $3\frac{1}{3}.$ Entre quais dois números inteiros está $3\frac{1}{3}?$ Lembre-se de que um número misto é um número inteiro mais uma fração própria, então $3\frac{1}{3} > 3.$ Como é maior que 3, mas não uma unidade inteira maior, $3\frac{1}{3}$ está entre 3 e 4. Precisamos dividir a porção da reta numérica entre 3 e 4 em três peças iguais (terços) e representar $3\frac{1}{3}$ na primeira marca.
 
-Finally, look at the improper fractions $\frac{7}{4},\frac{9}{2},$ and $\frac{8}{3}.$ Locating these points will be easier if you change each of them to a mixed number.
+Finalmente, observe as frações impróprias $\frac{7}{4},\frac{9}{2},$ e $\frac{8}{3}.$ Localizar esses pontos será mais fácil se você converter cada uma delas em um número misto.
 
 $$
 \frac{7}{4} = 1\frac{3}{4},\quad\frac{9}{2} = 4\frac{1}{2},\quad\frac{8}{3} = 2\frac{2}{3}
 $$
 
-Here is the number line with all the points plotted.
+Aqui está a reta numérica com todos os pontos representados.
 
-### Example 4.16
+### Exemplo 4.16
 
-Locate and label the following on a number line: $\frac{3}{4},\frac{4}{3},\frac{5}{3},4\frac{1}{5},$ and $\frac{7}{2}.$
+Localize e rotule o seguinte em uma reta numérica: $\frac{3}{4},\frac{4}{3},\frac{5}{3},4\frac{1}{5},$ e $\frac{7}{2}.$
 
-#### Solution
+#### Solução
 
-Start by locating the proper fraction $\frac{3}{4}.$ It is between 0 and 1. To do this, divide the distance between 0 and 1 into four equal parts. Then plot $\frac{3}{4}.$
+Comece localizando a fração própria $\frac{3}{4}.$ Ela está entre 0 e 1. Para isso, divida a distância entre 0 e 1 em quatro partes iguais. Em seguida, represente $\frac{3}{4}.$
 
-Next, locate the mixed number $4\frac{1}{5}.$ It is between 4 and 5 on the number line. Divide the number line between 4 and 5 into five equal parts, and then plot $4\frac{1}{5}$ one-fifth of the way between 4 and 5.
+Depois, localize o número misto $4\frac{1}{5}.$ Ele está entre 4 e 5 na reta numérica. Divida a reta numérica entre 4 e 5 em cinco partes iguais e, em seguida, represente $4\frac{1}{5}$ a um quinto do caminho entre 4 e 5.
 
-Now locate the improper fractions $\frac{4}{3}$ and $\frac{5}{3}$.
+Agora localize as frações impróprias $\frac{4}{3}$ e $\frac{5}{3}$.
 
-It is easier to plot them if we convert them to mixed numbers first.
+É mais fácil representá-las se as convertermos primeiro em números mistos.
 
 $$
 \frac{4}{3} = 1\frac{1}{3},\quad\frac{5}{3} = 1\frac{2}{3}
 $$
 
-Divide the distance between 1 and 2 into thirds.
+Divida a distância entre 1 e 2 em terços.
 
-Next let us plot $\frac{7}{2}.$ We write it as a mixed number, $\frac{7}{2} = 3\frac{1}{2}$. Plot it between 3 and 4.
+Em seguida, vamos representar $\frac{7}{2}.$ Escrevemos como um número misto, $\frac{7}{2} = 3\frac{1}{2}$. Represente-o entre 3 e 4.
 
-The number line shows all the numbers located on the number line.
+A reta numérica mostra todos os números localizados na reta numérica.
 
-### Try It 4.31
+### Tente 4.31
 
-Locate and label the following on a number line: $\frac{1}{3},\frac{5}{4},\frac{7}{4},2\frac{3}{5},\frac{9}{2}.$
+Localize e rotule o seguinte em uma reta numérica: $\frac{1}{3},\frac{5}{4},\frac{7}{4},2\frac{3}{5},\frac{9}{2}.$
 
-### Try It 4.32
+### Tente 4.32
 
-Locate and label the following on a number line: $\frac{2}{3},\frac{5}{2},\frac{9}{4},\frac{11}{4},3\frac{2}{5}.$
+Localize e rotule o seguinte em uma reta numérica: $\frac{2}{3},\frac{5}{2},\frac{9}{4},\frac{11}{4},3\frac{2}{5}.$
 
-In Introduction to Integers, we defined the opposite of a number. It is the number that is the same distance from zero on the number line but on the opposite side of zero. We saw, for example, that the opposite of 7 is $-7$ and the opposite of $-7$ is 7.
+Na Introdução aos Números Inteiros, definimos o oposto de um número. É o número que está à mesma distância de zero na reta numérica, mas no lado oposto de zero. Vimos, por exemplo, que o oposto de 7 é $-7$ e o oposto de $-7$ é 7.
 
-Fractions have opposites, too. The opposite of $\frac{3}{4}$ is $- \frac{3}{4}.$ It is the same distance from 0 on the number line, but on the opposite side of 0.
+As frações também têm opostos. O oposto de $\frac{3}{4}$ é $- \frac{3}{4}.$ Ele está à mesma distância de 0 na reta numérica, mas no lado oposto de 0.
 
-Thinking of negative fractions as the opposite of positive fractions will help us locate them on the number line. To locate $- \frac{15}{8}$ on the number line, first think of where $\frac{15}{8}$ is located. It is an improper fraction, so we first convert it to the mixed number $1\frac{7}{8}$ and see that it will be between 1 and 2 on the number line. So its opposite, $- \frac{15}{8},$ will be between $-1$ and $-2$ on the number line.
+Pensar em frações negativas como o oposto de frações positivas nos ajudará a localizá-las na reta numérica. Para localizar $- \frac{15}{8}$ na reta numérica, primeiro pense em onde $\frac{15}{8}$ está localizada. É uma fração imprópria, então primeiro a convertemos no número misto $1\frac{7}{8}$ e vemos que ela estará entre 1 e 2 na reta numérica. Então seu oposto, $- \frac{15}{8},$ estará entre $-1$ e $-2$ na reta numérica.
 
-### Example 4.17
+### Exemplo 4.17
 
-Locate and label the following on the number line: $\frac{1}{4}, - \frac{1}{4},1\frac{1}{3},-1\frac{1}{3},\frac{5}{2},$ and $- \frac{5}{2}.$
+Localize e rotule o seguinte na reta numérica: $\frac{1}{4}, - \frac{1}{4},1\frac{1}{3},-1\frac{1}{3},\frac{5}{2},$ e $- \frac{5}{2}.$
 
-#### Solution
+#### Solução
 
-Draw a number line. Mark 0 in the middle and then mark several units to the left and right.
+Desenhe uma reta numérica. Marque 0 no meio e depois marque várias unidades à esquerda e à direita.
 
-To locate $\frac{1}{4},$ divide the interval between 0 and 1 into four equal parts. Each part represents one-quarter of the distance. So plot $\frac{1}{4}$ at the first mark.
+Para localizar $\frac{1}{4},$ divida o intervalo entre 0 e 1 em quatro partes iguais. Cada parte representa um quarto da distância. Então represente $\frac{1}{4}$ na primeira marca.
 
-To locate $- \frac{1}{4},$ divide the interval between 0 and $-1$ into four equal parts. Plot $- \frac{1}{4}$ at the first mark to the left of 0.
+Para localizar $- \frac{1}{4},$ divida o intervalo entre 0 e $-1$ em quatro partes iguais. Represente $- \frac{1}{4}$ na primeira marca à esquerda de 0.
 
-Since $1\frac{1}{3}$ is between 1 and 2, divide the interval between 1 and 2 into three equal parts. Plot $1\frac{1}{3}$ at the first mark to the right of 1. Then since $-1\frac{1}{3}$ is the opposite of $1\frac{1}{3}$ it is between $-1$ and $-2.$ Divide the interval between $-1$ and $-2$ into three equal parts. Plot $-1\frac{1}{3}$ at the first mark to the left of $-1.$
+Como $1\frac{1}{3}$ está entre 1 e 2, divida o intervalo entre 1 e 2 em três partes iguais. Represente $1\frac{1}{3}$ na primeira marca à direita de 1. Então, como $-1\frac{1}{3}$ é o oposto de $1\frac{1}{3}$, ele está entre $-1$ e $-2.$ Divida o intervalo entre $-1$ e $-2$ em três partes iguais. Represente $-1\frac{1}{3}$ na primeira marca à esquerda de $-1.$
 
-To locate $\frac{5}{2}$ and $- \frac{5}{2},$ it may be helpful to rewrite them as the mixed numbers $2\frac{1}{2}$ and $-2\frac{1}{2}.$
+Para localizar $\frac{5}{2}$ e $- \frac{5}{2},$ pode ser útil reescrevê-los como os números mistos $2\frac{1}{2}$ e $-2\frac{1}{2}.$
 
-Since $2\frac{1}{2}$ is between 2 and 3, divide the interval between 2 and 3 into two equal parts. Plot $\frac{5}{2}$ at the mark. Then since $-2\frac{1}{2}$ is between $-2$ and $-3,$ divide the interval between $-2$ and $-3$ into two equal parts. Plot $- \frac{5}{2}$ at the mark.
+Como $2\frac{1}{2}$ está entre 2 e 3, divida o intervalo entre 2 e 3 em duas partes iguais. Represente $\frac{5}{2}$ na marca. Então, como $-2\frac{1}{2}$ está entre $-2$ e $-3,$ divida o intervalo entre $-2$ e $-3$ em duas partes iguais. Represente $- \frac{5}{2}$ na marca.
 
-### Try It 4.33
+### Tente 4.33
 
-Locate and label each of the given fractions on a number line:
+Localize e rotule cada uma das frações dadas em uma reta numérica:
 
 $\frac{2}{3}, - \frac{2}{3},2\frac{1}{4},-2\frac{1}{4},\frac{3}{2}, - \frac{3}{2}$
 
-### Try It 4.34
+### Tente 4.34
 
-Locate and label each of the given fractions on a number line:
+Localize e rotule cada uma das frações dadas em uma reta numérica:
 
 $\frac{3}{4}, - \frac{3}{4},1\frac{1}{2},-1\frac{1}{2},\frac{7}{3}, - \frac{7}{3}$
 
-### Order Fractions and Mixed Numbers
+### Ordenar frações e números mistos
 
-We can use the inequality symbols to order fractions. Remember that $a > b$ means that $a$ is to the right of $b$ on the number line. As we move from left to right on a number line, the values increase.
+Podemos usar os símbolos de desigualdade para ordenar frações. Lembre-se de que $a > b$ significa que $a$ está à direita de $b$ na reta numérica. À medida que nos movemos da esquerda para a direita em uma reta numérica, os valores aumentam.
 
-### Example 4.18
+### Exemplo 4.18
 
-Order each of the following pairs of numbers, using $<$ or $\text{>:}$
+Ordene cada um dos seguintes pares de números, usando $<$ ou $\text{>:}$
 
 1.  (a)$- \frac{2}{3}\;\;\;\;-1$
 2.  (b)$-3\frac{1}{2}\;\;\;\;-3$
 3.  (c)$- \frac{3}{7}\;\;\;\; - \frac{3}{8}$
 4.  (d)$-2\;\;\;\;\frac{-16}{9}$
 
-#### Solution
+#### Solução
 
 (a) $- \frac{2}{3} > -1$
 
@@ -630,18 +630,18 @@ Order each of the following pairs of numbers, using $<$ or $\text{>:}$
 
 (d) $-2 < \frac{-16}{9}$
 
-### Try It 4.35
+### Tente 4.35
 
-Order each of the following pairs of numbers, using $<$ or $\text{>:}$
+Ordene cada um dos seguintes pares de números, usando $<$ ou $\text{>:}$
 
 1.  (a)$- \frac{1}{3}\underset{\;\;}{\quad} - 1$
 2.  (b)$-1\frac{1}{2}\underset{\;\;}{\quad} - 2$
 3.  (c)$- \frac{2}{3}\underset{\;\;}{\quad} - \frac{1}{3}$
 4.  (d)$-3\underset{\;\;}{\quad} - \frac{7}{3}$
 
-### Try It 4.36
+### Tente 4.36
 
-Order each of the following pairs of numbers, using $<$ or $\text{>:}$
+Ordene cada um dos seguintes pares de números, usando $<$ ou $\text{>:}$
 
 1.  (a)$-3\text{\;\;} - \frac{17}{5}$
 2.  (b)$-2\frac{1}{4}\text{\;\;}-2$

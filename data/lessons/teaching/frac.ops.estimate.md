@@ -1,19 +1,19 @@
-# Estimating with Fractions
+# Estimando com Frações
 
-## Benchmark Values
+## Valores de Referência
 
-An estimate replaces each fraction with the nearest benchmark: zero, one half or one. A fraction with a small numerator is near zero, one close to half is near one half, and one close to the denominator is near one.
+Uma estimativa substitui cada fração pela referência mais próxima: zero, um meio ou um. Uma fração com numerador pequeno está próxima de zero, uma próxima de um meio está próxima de um meio, e uma próxima do denominador está próxima de um.
 
-Three eighths is near one half because it is slightly below four eighths. Seven eighths is near one. One ninth is near zero. Choosing the nearest benchmark keeps the error small.
+Três oitavos está próxima de um meio porque está um pouco abaixo de quatro oitavos. Sete oitavos está próxima de um. Um nono está próxima de zero. Escolher a referência mais próxima mantém o erro pequeno.
 
-## Estimating a Sum
+## Estimando uma Soma
 
-Replace each fraction by its benchmark, then add the benchmarks. The estimate is usually a whole number or a half. It tells whether the exact sum is near zero, near one or near two.
+Substitua cada fração pela sua referência e, em seguida, some as referências. A estimativa geralmente é um número inteiro ou um meio. Ela indica se a soma exata está próxima de zero, próxima de um ou próxima de dois.
 
-For five sixths plus seven eighths, both fractions are near one, so the sum is near two. The exact sum is one and seventeen twenty-fourths, which is indeed close to two.
+Para cinco sextos mais sete oitavos, ambas as frações estão próximas de um, então a soma está próxima de dois. A soma exata é um e dezessete vinte e quatro avos, que de fato está próxima de dois.
 
-## Using the Estimate
+## Usando a Estimativa
 
-An estimate catches unreasonable answers. A sum of two positive fractions near one cannot be less than one. A difference of two fractions near one half should be small.
+Uma estimativa detecta respostas absurdas. A soma de duas frações positivas próximas de um não pode ser menor que um. A diferença de duas frações próximas de um meio deve ser pequena.
 
-Estimates also guide decisions in context. If a recipe needs about two cups and the bowl holds three, the cook knows the bowl is large enough without computing exact amounts first.
+As estimativas também orientam decisões no contexto. Se uma receita precisa de cerca de dois copos e a tigela comporta três, o cozinheiro sabe que a tigela é grande o suficiente sem calcular as quantidades exatas primeiro.

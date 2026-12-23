@@ -1,422 +1,422 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 4.3 Multiply and Divide Mixed Numbers and Complex Fractions
+## 4.3 Multiplicar e Dividir Números Mistos e Frações Complexas
 
-### Learning Objectives
+### Objetivos de Aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Multiply and divide mixed numbers
-- Translate phrases to expressions with fractions
-- Simplify complex fractions
-- Simplify expressions written with a fraction bar
+- Multiplicar e dividir números mistos
+- Traduzir frases para expressões com frações
+- Simplificar frações complexas
+- Simplificar expressões escritas com uma barra de fração
 
-### Multiply and Divide Mixed Numbers
+### Multiplicar e Dividir Números Mistos
 
-In the previous section, you learned how to multiply and divide fractions. All of the examples there used either proper or improper fractions. What happens when you are asked to multiply or divide mixed numbers? Remember that we can convert a mixed number to an improper fraction. And you learned how to do that in Visualize Fractions.
+Na seção anterior, você aprendeu a multiplicar e dividir frações. Todos os exemplos ali usavam frações próprias ou impróprias. O que acontece quando pedem para você multiplicar ou dividir números mistos? Lembre-se de que podemos converter um número misto em uma fração imprópria. E você aprendeu a fazer isso em Visualizar Frações.
 
-### Example 4.37
+### Exemplo 4.37
 
-Multiply: $3\frac{1}{3} \cdot \frac{5}{8}$
+Multiplique: $3\frac{1}{3} \cdot \frac{5}{8}$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $3\frac{1}{3} \cdot \frac{5}{8}$ |
-| Convert $3\frac{1}{3}$ to an improper fraction. | $\frac{10}{3} \cdot \frac{5}{8}$ |
-| Multiply. | $\frac{10 \cdot 5}{3 \cdot 8}$ |
-| Look for common factors. | $\frac{2\not{} \cdot 5 \cdot 5}{3 \cdot 2\not{} \cdot 4}$ |
-| Remove common factors. | $\frac{5 \cdot 5}{3 \cdot 4}$ |
-| Simplify. | $\frac{25}{12}$ |
+| Converta $3\frac{1}{3}$ em uma fração imprópria. | $\frac{10}{3} \cdot \frac{5}{8}$ |
+| Multiplique. | $\frac{10 \cdot 5}{3 \cdot 8}$ |
+| Procure fatores comuns. | $\frac{2\not{} \cdot 5 \cdot 5}{3 \cdot 2\not{} \cdot 4}$ |
+| Remova os fatores comuns. | $\frac{5 \cdot 5}{3 \cdot 4}$ |
+| Simplifique. | $\frac{25}{12}$ |
 
-Notice that we left the answer as an improper fraction, $\frac{25}{12},$ and did not convert it to a mixed number. In algebra, it is preferable to write answers as improper fractions instead of mixed numbers. This avoids any possible confusion between $2\frac{1}{12}$ and $2 \cdot \frac{1}{12}.$
+Observe que deixamos a resposta como uma fração imprópria, $\frac{25}{12},$ e não a convertemos em número misto. Em álgebra, é preferível escrever as respostas como frações impróprias em vez de números mistos. Isso evita qualquer confusão possível entre $2\frac{1}{12}$ e $2 \cdot \frac{1}{12}.$
 
-### Try It 4.73
+### Tente 4.73
 
-Multiply, and write your answer in simplified form: $5\frac{2}{3} \cdot \frac{6}{17}.$
+Multiplique e escreva sua resposta na forma simplificada: $5\frac{2}{3} \cdot \frac{6}{17}.$
 
-### Try It 4.74
+### Tente 4.74
 
-Multiply, and write your answer in simplified form: $\frac{3}{7} \cdot 5\frac{1}{4}.$
+Multiplique e escreva sua resposta na forma simplificada: $\frac{3}{7} \cdot 5\frac{1}{4}.$
 
-### How To
+### Como Fazer
 
-#### Multiply or divide mixed numbers.
+#### Multiplicar ou dividir números mistos.
 
-1.  Step 1. Convert the mixed numbers to improper fractions.
-2.  Step 2. Follow the rules for fraction multiplication or division.
-3.  Step 3. Simplify if possible.
+1.  Passo 1. Converta os números mistos em frações impróprias.
+2.  Passo 2. Siga as regras para multiplicação ou divisão de frações.
+3.  Passo 3. Simplifique, se possível.
 
-### Example 4.38
+### Exemplo 4.38
 
-Multiply, and write your answer in simplified form: $2\frac{4}{5}\ \left( - 1\frac{7}{8} \right).$
+Multiplique e escreva sua resposta na forma simplificada: $2\frac{4}{5}\ \left( - 1\frac{7}{8} \right).$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $2\frac{4}{5}\ \left( - 1\frac{7}{8} \right)$ |
-| Convert mixed numbers to improper fractions. | $\frac{14}{5}\ \left( - \frac{15}{8} \right)$ |
-| Multiply. | $- \ \frac{14 \cdot 15}{5 \cdot 8}$ |
-| Look for common factors. | $- \ \frac{2\not{} \cdot 7 \cdot 5\not{} \cdot 3}{5\not{} \cdot 2\not{} \cdot 4}$ |
-| Remove common factors. | $- \ \frac{\ 7 \cdot 3}{4}$ |
-| Simplify. | $- \ \frac{\ 21}{4}$ |
+| Converta os números mistos em frações impróprias. | $\frac{14}{5}\ \left( - \frac{15}{8} \right)$ |
+| Multiplique. | $- \ \frac{14 \cdot 15}{5 \cdot 8}$ |
+| Procure fatores comuns. | $- \ \frac{2\not{} \cdot 7 \cdot 5\not{} \cdot 3}{5\not{} \cdot 2\not{} \cdot 4}$ |
+| Remova os fatores comuns. | $- \ \frac{\ 7 \cdot 3}{4}$ |
+| Simplifique. | $- \ \frac{\ 21}{4}$ |
 
-### Try It 4.75
+### Tente 4.75
 
-Multiply, and write your answer in simplified form. $5\frac{5}{7}\ \left( - 2\frac{5}{8} \right).$
+Multiplique e escreva sua resposta na forma simplificada. $5\frac{5}{7}\ \left( - 2\frac{5}{8} \right).$
 
-### Try It 4.76
+### Tente 4.76
 
-Multiply, and write your answer in simplified form. $-3\frac{2}{5} \cdot 4\frac{1}{6}.$
+Multiplique e escreva sua resposta na forma simplificada. $-3\frac{2}{5} \cdot 4\frac{1}{6}.$
 
-### Example 4.39
+### Exemplo 4.39
 
-Divide, and write your answer in simplified form: $3\frac{4}{7}\  \div \ 5.$
+Divida e escreva sua resposta na forma simplificada: $3\frac{4}{7}\  \div \ 5.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $3\frac{4}{7}\  \div \ 5$ |
-| Convert mixed numbers to improper fractions. | $\frac{25}{7}\  \div \ \frac{5}{1}$ |
-| Multiply the first fraction by the reciprocal of the second. | $\frac{25}{7} \cdot \frac{1}{5}$ |
-| Multiply. | $\frac{25 \cdot 1}{7 \cdot 5}$ |
-| Look for common factors. | $\frac{5\not{} \cdot 5 \cdot 1}{7 \cdot 5\not{}}$ |
-| Remove common factors. | $\frac{5 \cdot 1}{7}$ |
-| Simplify. | $\frac{5}{7}$ |
+| Converta os números mistos em frações impróprias. | $\frac{25}{7}\  \div \ \frac{5}{1}$ |
+| Multiplique a primeira fração pelo inverso da segunda. | $\frac{25}{7} \cdot \frac{1}{5}$ |
+| Multiplique. | $\frac{25 \cdot 1}{7 \cdot 5}$ |
+| Procure fatores comuns. | $\frac{5\not{} \cdot 5 \cdot 1}{7 \cdot 5\not{}}$ |
+| Remova os fatores comuns. | $\frac{5 \cdot 1}{7}$ |
+| Simplifique. | $\frac{5}{7}$ |
 
-### Try It 4.77
+### Tente 4.77
 
-Divide, and write your answer in simplified form: $4\frac{3}{8} \div 7.$
+Divida e escreva sua resposta na forma simplificada: $4\frac{3}{8} \div 7.$
 
-### Try It 4.78
+### Tente 4.78
 
-Divide, and write your answer in simplified form: $2\frac{5}{8} \div 3.$
+Divida e escreva sua resposta na forma simplificada: $2\frac{5}{8} \div 3.$
 
-### Example 4.40
+### Exemplo 4.40
 
-Divide: $2\frac{1}{2} \div 1\frac{1}{4}.$
+Divida: $2\frac{1}{2} \div 1\frac{1}{4}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $2\frac{1}{2} \div 1\frac{1}{4}$ |
-| Convert mixed numbers to improper fractions. | $\frac{5}{2} \div \frac{5}{4}$ |
-| Multiply the first fraction by the reciprocal of the second. | $\frac{5}{2} \cdot \frac{4}{5}$ |
-| Multiply. | $\frac{5 \cdot 4}{2 \cdot 5}$ |
-| Look for common factors. | $\frac{5\not{} \cdot 2\not{} \cdot 2}{2\not{} \cdot 1 \cdot 5\not{}}$ |
-| Remove common factors. | $\frac{2}{1}$ |
-| Simplify. | 2 |
+| Converta os números mistos em frações impróprias. | $\frac{5}{2} \div \frac{5}{4}$ |
+| Multiplique a primeira fração pelo inverso da segunda. | $\frac{5}{2} \cdot \frac{4}{5}$ |
+| Multiplique. | $\frac{5 \cdot 4}{2 \cdot 5}$ |
+| Procure fatores comuns. | $\frac{5\not{} \cdot 2\not{} \cdot 2}{2\not{} \cdot 1 \cdot 5\not{}}$ |
+| Remova os fatores comuns. | $\frac{2}{1}$ |
+| Simplifique. | 2 |
 
-### Try It 4.79
+### Tente 4.79
 
-Divide, and write your answer in simplified form: $2\frac{2}{3} \div 1\frac{1}{3}.$
+Divida e escreva sua resposta na forma simplificada: $2\frac{2}{3} \div 1\frac{1}{3}.$
 
-### Try It 4.80
+### Tente 4.80
 
-Divide, and write your answer in simplified form: $3\frac{3}{4} \div 1\frac{1}{2}.$
+Divida e escreva sua resposta na forma simplificada: $3\frac{3}{4} \div 1\frac{1}{2}.$
 
-### Translate Phrases to Expressions with Fractions
+### Traduzir Frases para Expressões com Frações
 
-The words *quotient* and *ratio* are often used to describe fractions. In Subtract Whole Numbers, we defined quotient as the result of division. The quotient of $a\ \text{and}\ b$ is the result you get from dividing $a\ \text{by}\ b\ ,$ or $\frac{a}{b}.$ Let’s practice translating some phrases into algebraic expressions using these terms.
+As palavras *quociente* e *razão* são frequentemente usadas para descrever frações. Em Subtrair Números Inteiros, definimos quociente como o resultado da divisão. O quociente de $a\ \text{e}\ b$ é o resultado que você obtém ao dividir $a\ \text{por}\ b\ ,$ ou $\frac{a}{b}.$ Vamos praticar a tradução de algumas frases para expressões algébricas usando esses termos.
 
-### Example 4.41
+### Exemplo 4.41
 
-Translate the phrase into an algebraic expression: “the quotient of $3x$ and $8\text{."}$
+Traduza a frase para uma expressão algébrica: "o quociente de $3x$ e $8\text{."}$
 
-#### Solution
+#### Solução
 
-The keyword is *quotient*; it tells us that the operation is division. Look for the words *of* and *and* to find the numbers to divide.
+A palavra-chave é *quociente*; ela nos diz que a operação é a divisão. Procure as palavras *de* e *e* para encontrar os números a dividir.
 
 $$
-\text{The quotient}\ \text{of}\ 3x\ \text{and}\ 8\text{.}
+\text{O quociente}\ \text{de}\ 3x\ \text{e}\ 8\text{.}
 $$
 
-This tells us that we need to divide $3x$ by 8. $\frac{3x}{8}$
+Isso nos diz que precisamos dividir $3x$ por 8. $\frac{3x}{8}$
 
-### Try It 4.81
+### Tente 4.81
 
-Translate the phrase into an algebraic expression: the quotient of $9s$ and 14.
+Traduza a frase para uma expressão algébrica: o quociente de $9s$ e 14.
 
-### Try It 4.82
+### Tente 4.82
 
-Translate the phrase into an algebraic expression: the quotient of $5y$ and 6.
+Traduza a frase para uma expressão algébrica: o quociente de $5y$ e 6.
 
-### Example 4.42
+### Exemplo 4.42
 
-Translate the phrase into an algebraic expression: the quotient of the difference of $m$ and $n,$ and $p.$
+Traduza a frase para uma expressão algébrica: o quociente da diferença de $m$ e $n,$ e $p.$
 
-#### Solution
+#### Solução
 
-We are looking for the *quotient* of the *difference* of $m$ and , and $p.$ This means we want to divide the difference of *$m$* and $n$ by $p.$
+Estamos procurando o *quociente* da *diferença* de $m$ e , e $p.$ Isso significa que queremos dividir a diferença de *$m$* e $n$ por $p.$
 
 $$
 \frac{m - n}{p}
 $$
 
-### Try It 4.83
+### Tente 4.83
 
-Translate the phrase into an algebraic expression: the quotient of the difference of $a$ and $b,$ and $cd.$
+Traduza a frase para uma expressão algébrica: o quociente da diferença de $a$ e $b,$ e $cd.$
 
-### Try It 4.84
+### Tente 4.84
 
-Translate the phrase into an algebraic expression: the quotient of the sum of $p$ and $q,$ and $r.$
+Traduza a frase para uma expressão algébrica: o quociente da soma de $p$ e $q,$ e $r.$
 
-### Simplify Complex Fractions
+### Simplificar Frações Complexas
 
-Our work with fractions so far has included proper fractions, improper fractions, and mixed numbers. Another kind of fraction is called complex fraction, which is a fraction in which the numerator or the denominator contains a fraction.
+Nosso trabalho com frações até agora incluiu frações próprias, frações impróprias e números mistos. Outro tipo de fração é chamado de fração complexa, que é uma fração na qual o numerador ou o denominador contém uma fração.
 
-Some examples of complex fractions are:
+Alguns exemplos de frações complexas são:
 
 $$
 \frac{\ \frac{6}{7}\ }{\ 3\ }\frac{\ \frac{3}{4}\ }{\ \frac{5}{8}\ }\frac{\ \frac{x}{2}\ }{\ \frac{5}{6}\ }
 $$
 
-To simplify a complex fraction, remember that the fraction bar means division. So the complex fraction $\frac{\ \frac{3}{4}\ }{\ \frac{5}{8}\ }$ can be written as $\frac{3}{4} \div \frac{5}{8}.$
+Para simplificar uma fração complexa, lembre-se de que a barra de fração significa divisão. Assim, a fração complexa $\frac{\ \frac{3}{4}\ }{\ \frac{5}{8}\ }$ pode ser escrita como $\frac{3}{4} \div \frac{5}{8}.$
 
-### Example 4.43
+### Exemplo 4.43
 
-Simplify: $\frac{\ \frac{3}{4}\ }{\ \frac{5}{8}\ }.$
+Simplifique: $\frac{\ \frac{3}{4}\ }{\ \frac{5}{8}\ }.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{\ \frac{3}{4}\ }{\ \frac{5}{8}\ }$ |
-| Rewrite as division. | $\frac{3}{4} \div \frac{5}{8}$ |
-| Multiply the first fraction by the reciprocal of the second. | $\frac{3}{4} \cdot \frac{8}{5}$ |
-| Multiply. | $\frac{3 \cdot 8}{4 \cdot 5}$ |
-| Look for common factors. | $\frac{3 \cdot 4\not{} \cdot 2}{4\not{} \cdot 5}$ |
-| Remove common factors and simplify. | $\frac{6}{5}$ |
+| Reescreva como divisão. | $\frac{3}{4} \div \frac{5}{8}$ |
+| Multiplique a primeira fração pelo inverso da segunda. | $\frac{3}{4} \cdot \frac{8}{5}$ |
+| Multiplique. | $\frac{3 \cdot 8}{4 \cdot 5}$ |
+| Procure fatores comuns. | $\frac{3 \cdot 4\not{} \cdot 2}{4\not{} \cdot 5}$ |
+| Remova os fatores comuns e simplifique. | $\frac{6}{5}$ |
 
-### Try It 4.85
+### Tente 4.85
 
-Simplify: $\frac{\ \frac{2}{3}\ }{\ \frac{5}{6}\ }.$
+Simplifique: $\frac{\ \frac{2}{3}\ }{\ \frac{5}{6}\ }.$
 
-### Try It 4.86
+### Tente 4.86
 
-Simplify: $\frac{\ \frac{3}{7}\ }{\ \frac{6}{11}\ }.$
+Simplifique: $\frac{\ \frac{3}{7}\ }{\ \frac{6}{11}\ }.$
 
-### How To
+### Como Fazer
 
-#### Simplify a complex fraction.
+#### Simplificar uma fração complexa.
 
-1.  Step 1. Rewrite the complex fraction as a division problem.
-2.  Step 2. Follow the rules for dividing fractions.
-3.  Step 3. Simplify if possible.
+1.  Passo 1. Reescreva a fração complexa como um problema de divisão.
+2.  Passo 2. Siga as regras para dividir frações.
+3.  Passo 3. Simplifique, se possível.
 
-### Example 4.44
+### Exemplo 4.44
 
-Simplify: $\frac{- \frac{6}{7}}{3}.$
+Simplifique: $\frac{- \frac{6}{7}}{3}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{- \frac{6}{7}}{3}$ |
-| Rewrite as division. | $- \frac{6}{7} \div 3$ |
-| Multiply the first fraction by the reciprocal of the second. | $- \frac{6}{7} \cdot \frac{1}{3}$ |
-| Multiply; the product will be negative. | $- \frac{6 \cdot 1}{7 \cdot 3}$ |
-| Look for common factors. | $- \frac{3\not{} \cdot 2 \cdot 1}{7 \cdot 3\not{}}$ |
-| Remove common factors and simplify. | $- \frac{2}{7}$ |
+| Reescreva como divisão. | $- \frac{6}{7} \div 3$ |
+| Multiplique a primeira fração pelo inverso da segunda. | $- \frac{6}{7} \cdot \frac{1}{3}$ |
+| Multiplique; o produto será negativo. | $- \frac{6 \cdot 1}{7 \cdot 3}$ |
+| Procure fatores comuns. | $- \frac{3\not{} \cdot 2 \cdot 1}{7 \cdot 3\not{}}$ |
+| Remova os fatores comuns e simplifique. | $- \frac{2}{7}$ |
 
-### Try It 4.87
+### Tente 4.87
 
-Simplify: $\frac{- \frac{8}{7}}{4}.$
+Simplifique: $\frac{- \frac{8}{7}}{4}.$
 
-### Try It 4.88
+### Tente 4.88
 
-Simplify: $- \frac{\ 3\ }{\ \frac{9}{10}\ }.$
+Simplifique: $- \frac{\ 3\ }{\ \frac{9}{10}\ }.$
 
-### Example 4.45
+### Exemplo 4.45
 
-Simplify: $\frac{\ \frac{x}{2}\ }{\ \frac{xy}{6}\ }.$
+Simplifique: $\frac{\ \frac{x}{2}\ }{\ \frac{xy}{6}\ }.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{\ \frac{x}{2}\ }{\ \frac{xy}{6}\ }$ |
-| Rewrite as division. | $\frac{x}{2} \div \frac{xy}{6}$ |
-| Multiply the first fraction by the reciprocal of the second. | $\frac{x}{2} \cdot \frac{6}{xy}$ |
-| Multiply. | $\frac{x \cdot 6}{2 \cdot xy}$ |
-| Look for common factors. | $\frac{{x\not{}} \cdot 3 \cdot 2\not{}}{2\not{} \cdot {x\not{}} \cdot y}$ |
-| Remove common factors and simplify. | $\frac{3}{y}$ |
+| Reescreva como divisão. | $\frac{x}{2} \div \frac{xy}{6}$ |
+| Multiplique a primeira fração pelo inverso da segunda. | $\frac{x}{2} \cdot \frac{6}{xy}$ |
+| Multiplique. | $\frac{x \cdot 6}{2 \cdot xy}$ |
+| Procure fatores comuns. | $\frac{{x\not{}} \cdot 3 \cdot 2\not{}}{2\not{} \cdot {x\not{}} \cdot y}$ |
+| Remova os fatores comuns e simplifique. | $\frac{3}{y}$ |
 
-### Try It 4.89
+### Tente 4.89
 
-Simplify: $\frac{\ \frac{a}{8}\ }{\ \frac{ab}{6}\ }.$
+Simplifique: $\frac{\ \frac{a}{8}\ }{\ \frac{ab}{6}\ }.$
 
-### Try It 4.90
+### Tente 4.90
 
-Simplify: $\frac{\ \frac{p}{2}\ }{\ \frac{pq}{8}\ }.$
+Simplifique: $\frac{\ \frac{p}{2}\ }{\ \frac{pq}{8}\ }.$
 
-### Example 4.46
+### Exemplo 4.46
 
-Simplify: $\frac{2\frac{3}{4}}{\frac{1}{8}}.$
+Simplifique: $\frac{2\frac{3}{4}}{\frac{1}{8}}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{2\frac{3}{4}}{\frac{1}{8}}$ |
-| Rewrite as division. | $2\frac{3}{4} \div \frac{1}{8}$ |
-| Change the mixed number to an improper fraction. | $\frac{11}{4} \div \frac{1}{8}$ |
-| Multiply the first fraction by the reciprocal of the second. | $\frac{11}{4} \cdot \frac{8}{1}$ |
-| Multiply. | $\frac{11 \cdot 8}{4 \cdot 1}$ |
-| Look for common factors. | $\frac{11 \cdot 4\not{} \cdot 2}{4\not{} \cdot 1}$ |
-| Remove common factors and simplify. | 22 |
+| Reescreva como divisão. | $2\frac{3}{4} \div \frac{1}{8}$ |
+| Transforme o número misto em uma fração imprópria. | $\frac{11}{4} \div \frac{1}{8}$ |
+| Multiplique a primeira fração pelo inverso da segunda. | $\frac{11}{4} \cdot \frac{8}{1}$ |
+| Multiplique. | $\frac{11 \cdot 8}{4 \cdot 1}$ |
+| Procure fatores comuns. | $\frac{11 \cdot 4\not{} \cdot 2}{4\not{} \cdot 1}$ |
+| Remova os fatores comuns e simplifique. | 22 |
 
-### Try It 4.91
+### Tente 4.91
 
-Simplify: $\frac{\frac{5}{7}}{1\frac{2}{5}}.$
+Simplifique: $\frac{\frac{5}{7}}{1\frac{2}{5}}.$
 
-### Try It 4.92
+### Tente 4.92
 
-Simplify: $\frac{\frac{8}{5}}{3\frac{1}{5}}.$
+Simplifique: $\frac{\frac{8}{5}}{3\frac{1}{5}}.$
 
-### Simplify Expressions with a Fraction Bar
+### Simplificar Expressões com uma Barra de Fração
 
-Where does the negative sign go in a fraction? Usually, the negative sign is placed in front of the fraction, but you will sometimes see a fraction with a negative numerator or denominator. Remember that fractions represent division. The fraction $- \frac{1}{3}$ could be the result of dividing $\frac{-1}{3},$ a negative by a positive, or of dividing $\frac{1}{-3},$ a positive by a negative. When the numerator and denominator have different signs, the quotient is negative.
+Onde vai o sinal negativo em uma fração? Normalmente, o sinal negativo é colocado na frente da fração, mas às vezes você verá uma fração com um numerador ou denominador negativo. Lembre-se de que as frações representam divisão. A fração $- \frac{1}{3}$ poderia ser o resultado da divisão de $\frac{-1}{3},$ um negativo por um positivo, ou da divisão de $\frac{1}{-3},$ um positivo por um negativo. Quando o numerador e o denominador têm sinais diferentes, o quociente é negativo.
 
-If *both* the numerator and denominator are negative, then the fraction itself is positive because we are dividing a negative by a negative.
+Se *ambos* o numerador e o denominador forem negativos, então a fração em si é positiva, porque estamos dividindo um negativo por um negativo.
 
 $$
-\frac{-1}{-3} = \frac{1}{3}\frac{\text{negative}}{\text{negative}} = \text{positive}
+\frac{-1}{-3} = \frac{1}{3}\frac{\text{negativo}}{\text{negativo}} = \text{positivo}
 $$
 
-### Placement of Negative Sign in a Fraction
+### Posição do Sinal Negativo em uma Fração
 
-For any positive numbers $a\ \text{and}\ b,$
+Para quaisquer números positivos $a\ \text{e}\ b,$
 
 $$
 \frac{- a}{b} = \frac{a}{- b} = - \frac{a}{b}
 $$
 
-### Example 4.47
+### Exemplo 4.47
 
-Which of the following fractions are equivalent to $\frac{7}{-8}?$
+Quais das seguintes frações são equivalentes a $\frac{7}{-8}?$
 
 $$
 \ \frac{-7}{-8},\frac{-7}{8},\frac{7}{8}, - \frac{7}{8}
 $$
 
-#### Solution
+#### Solução
 
-The quotient of a positive and a negative is a negative, so $\frac{7}{-8}$ is negative. Of the fractions listed, $\frac{-7}{8}\ \text{and}\  - \frac{7}{8}$ are also negative.
+O quociente de um positivo e um negativo é negativo, então $\frac{7}{-8}$ é negativo. Das frações listadas, $\frac{-7}{8}\ \text{e}\  - \frac{7}{8}$ também são negativas.
 
-### Try It 4.93
+### Tente 4.93
 
-Which of the following fractions are equivalent to $\frac{-3}{\ 5}?$
+Quais das seguintes frações são equivalentes a $\frac{-3}{\ 5}?$
 
 $\frac{-3}{-5},\ \frac{3}{5}, - \frac{3}{5},\frac{\ 3}{-5}$
 
-### Try It 4.94
+### Tente 4.94
 
-Which of the following fractions are equivalent to $- \frac{2}{7}?$
+Quais das seguintes frações são equivalentes a $- \frac{2}{7}?$
 
 $\frac{-2}{-7},\frac{-2}{7},\frac{2}{7},\frac{2}{-7}$
 
-Fraction bars act as grouping symbols. The expressions above and below the fraction bar should be treated as if they were in parentheses. For example, $\frac{4 + 8}{5 - 3}$ means $(4 + 8) \div (5 - 3).$ The order of operations tells us to simplify the numerator and the denominator first, as if there were parentheses, before we divide.
+As barras de fração funcionam como símbolos de agrupamento. As expressões acima e abaixo da barra de fração devem ser tratadas como se estivessem entre parênteses. Por exemplo, $\frac{4 + 8}{5 - 3}$ significa $(4 + 8) \div (5 - 3).$ A ordem das operações nos diz para simplificar primeiro o numerador e o denominador, como se houvesse parênteses, antes de dividir.
 
-We’ll add fraction bars to our set of grouping symbols from Use the Language of Algebra to have a more complete set here.
+Vamos adicionar as barras de fração ao nosso conjunto de símbolos de agrupamento de Usar a Linguagem da Álgebra para ter um conjunto mais completo aqui.
 
-### Grouping Symbols
+### Símbolos de Agrupamento
 
   
   
 
-### How To
+### Como Fazer
 
-#### Simplify an expression with a fraction bar.
+#### Simplificar uma expressão com uma barra de fração.
 
-1.  Step 1. Simplify the numerator.
-2.  Step 2. Simplify the denominator.
-3.  Step 3. Simplify the fraction.
+1.  Passo 1. Simplifique o numerador.
+2.  Passo 2. Simplifique o denominador.
+3.  Passo 3. Simplifique a fração.
 
-### Example 4.48
+### Exemplo 4.48
 
-Simplify: $\frac{4 + 8}{5 - 3}.$
+Simplifique: $\frac{4 + 8}{5 - 3}.$
 
-#### Solution
+#### Solução
 
 |                                             |                         |
 |---------------------------------------------|-------------------------|
 |                                             | $\frac{4 + 8}{5 - 3}$ |
-| Simplify the expression in the numerator.   | $\frac{12}{5 - 3}$    |
-| Simplify the expression in the denominator. | $\frac{12}{2}$        |
-| Simplify the fraction.                      | 6                       |
+| Simplifique a expressão no numerador.   | $\frac{12}{5 - 3}$    |
+| Simplifique a expressão no denominador. | $\frac{12}{2}$        |
+| Simplifique a fração.                      | 6                       |
 
-### Try It 4.95
+### Tente 4.95
 
-Simplify: $\frac{4 + 6}{11 - 2}.$
+Simplifique: $\frac{4 + 6}{11 - 2}.$
 
-### Try It 4.96
+### Tente 4.96
 
-Simplify: $\frac{3 + 5}{18 - 2}.$
+Simplifique: $\frac{3 + 5}{18 - 2}.$
 
-### Example 4.49
+### Exemplo 4.49
 
-Simplify: $\frac{4 - 2(3)}{2^{2} + 2}.$
+Simplifique: $\frac{4 - 2(3)}{2^{2} + 2}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{4 - 2(3)}{2^{2} + 2}$ |
-| Use the order of operations. Multiply in the numerator and use the exponent in the denominator. | $\frac{4 - 6}{4 + 2}$ |
-| Simplify the numerator and the denominator. | $\frac{-2}{6}$ |
-| Simplify the fraction. | $- \frac{1}{3}$ |
+| Use a ordem das operações. Multiplique no numerador e use o expoente no denominador. | $\frac{4 - 6}{4 + 2}$ |
+| Simplifique o numerador e o denominador. | $\frac{-2}{6}$ |
+| Simplifique a fração. | $- \frac{1}{3}$ |
 
-### Try It 4.97
+### Tente 4.97
 
-Simplify: $\frac{6 - 3(5)}{3^{2} + 3}.$
+Simplifique: $\frac{6 - 3(5)}{3^{2} + 3}.$
 
-### Try It 4.98
+### Tente 4.98
 
-Simplify: $\frac{4 - 4(6)}{3^{3} + 3}.$
+Simplifique: $\frac{4 - 4(6)}{3^{3} + 3}.$
 
-### Example 4.50
+### Exemplo 4.50
 
-Simplify: $\frac{{(8 - 4)}^{2}}{8^{2} - 4^{2}}.$
+Simplifique: $\frac{{(8 - 4)}^{2}}{8^{2} - 4^{2}}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{{(8 - 4)}^{2}}{8^{2} - 4^{2}}$ |
-| Use the order of operations (parentheses first, then exponents). | $\frac{{(4)}^{2}}{64 - 16}$ |
-| Simplify the numerator and denominator. | $\frac{16}{48}$ |
-| Simplify the fraction. | $\frac{1}{3}$ |
+| Use a ordem das operações (parênteses primeiro, depois expoentes). | $\frac{{(4)}^{2}}{64 - 16}$ |
+| Simplifique o numerador e o denominador. | $\frac{16}{48}$ |
+| Simplifique a fração. | $\frac{1}{3}$ |
 
-### Try It 4.99
+### Tente 4.99
 
-Simplify: $\frac{{(11 - 7)}^{2}}{11^{2} - 7^{2}}.$
+Simplifique: $\frac{{(11 - 7)}^{2}}{11^{2} - 7^{2}}.$
 
-### Try It 4.100
+### Tente 4.100
 
-Simplify: $\frac{{(6 + 2)}^{2}}{6^{2} + 2^{2}}.$
+Simplifique: $\frac{{(6 + 2)}^{2}}{6^{2} + 2^{2}}.$
 
-### Example 4.51
+### Exemplo 4.51
 
-Simplify: $\frac{4(-3) + 6(-2)}{-3(2)-2}.$
+Simplifique: $\frac{4(-3) + 6(-2)}{-3(2)-2}.$
 
-#### Solution
+#### Solução
 
 |           |                                   |
 |-----------|-----------------------------------|
 |           | $\frac{4(-3) + 6(-2)}{-3(2)-2}$ |
-| Multiply. | $\frac{-12 + (-12)}{-6 - 2}$    |
-| Simplify. | $\frac{-24}{-8}$                |
-| Divide.   | 3                             |
+| Multiplique. | $\frac{-12 + (-12)}{-6 - 2}$    |
+| Simplifique. | $\frac{-24}{-8}$                |
+| Divida.   | 3                             |
 
-### Try It 4.101
+### Tente 4.101
 
-Simplify: $\frac{8(-2) + 4(-3)}{-5(2) + 3}.$
+Simplifique: $\frac{8(-2) + 4(-3)}{-5(2) + 3}.$
 
-### Try It 4.102
+### Tente 4.102
 
-Simplify: $\frac{7(-1) + 9(-3)}{-5(3)-2}.$
+Simplifique: $\frac{7(-1) + 9(-3)}{-5(3)-2}.$

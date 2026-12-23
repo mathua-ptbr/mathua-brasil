@@ -1,7 +1,7 @@
 [
   {
     "label": "Modelar a subtração de frações",
-    "section": "Model Fraction Subtraction",
+    "section": "Modelar a Subtração de Frações",
     "subgoals": [
       "Modelar a primeira fração",
       "Remover a segunda quantidade",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Subtrair frações com denominador comum",
-    "section": "Subtract Fractions with a Common Denominator",
+    "section": "Subtrair Frações com um Denominador Comum",
     "subgoals": [
       "Manter o denominador",
       "Subtrair os numeradores",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Regra da subtração de frações",
-    "section": "Fraction Subtraction",
+    "section": "Subtração de Frações",
     "subgoals": [
       "Enunciar a regra para denominadores iguais",
       "Aplicá-la passo a passo",

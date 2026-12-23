@@ -1,7 +1,7 @@
 [
   {
     "label": "Valores de referência",
-    "section": "Benchmark Values",
+    "section": "Valores de Referência",
     "subgoals": [
       "Explicar os valores de referência",
       "Resolver um exemplo com valores de referência",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Estimando uma soma",
-    "section": "Estimating a Sum",
+    "section": "Estimando uma Soma",
     "subgoals": [
       "Explicar como estimar uma soma",
       "Resolver um exemplo de estimativa de uma soma",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Usando a estimativa",
-    "section": "Using the Estimate",
+    "section": "Usando a Estimativa",
     "subgoals": [
       "Explicar como usar a estimativa",
       "Resolver um exemplo de uso da estimativa",

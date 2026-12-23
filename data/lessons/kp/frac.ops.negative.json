@@ -1,7 +1,7 @@
 [
   {
     "label": "Onde o sinal fica",
-    "section": "Where the Sign Lives",
+    "section": "Onde o Sinal Fica",
     "subgoals": [
       "Explicar onde o sinal fica",
       "Resolver um exemplo de onde o sinal fica",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Adição e subtração",
-    "section": "Adding and Subtracting",
+    "section": "Adição e Subtração",
     "subgoals": [
       "Explicar adição e subtração",
       "Resolver um exemplo de adição e subtração",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Multiplicação e divisão",
-    "section": "Multiplying and Dividing",
+    "section": "Multiplicação e Divisão",
     "subgoals": [
       "Explicar multiplicação e divisão",
       "Resolver um exemplo de multiplicação e divisão",

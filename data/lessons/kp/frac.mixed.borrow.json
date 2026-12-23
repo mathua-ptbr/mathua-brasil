@@ -1,7 +1,7 @@
 [
   {
     "label": "Quando a Fração É Pequena Demais",
-    "section": "When the Fraction Is Too Small",
+    "section": "Quando a Fração É Pequena Demais",
     "subgoals": [
       "Explicar quando a fração é pequena demais",
       "Resolver um exemplo de quando a fração é pequena demais",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Empréstimo Através de um Número Inteiro",
-    "section": "Borrowing Across a Whole Number",
+    "section": "Empréstimo Através de um Número Inteiro",
     "subgoals": [
       "Explicar o empréstimo através de um número inteiro",
       "Resolver um exemplo de empréstimo através de um número inteiro",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Empréstimo a Partir de um Número Inteiro",
-    "section": "Borrowing From an Integer",
+    "section": "Empréstimo a Partir de um Número Inteiro",
     "subgoals": [
       "Explicar o empréstimo a partir de um número inteiro",
       "Resolver um exemplo de empréstimo a partir de um número inteiro",

@@ -1,19 +1,19 @@
-# Repeating Decimals
+# Dízimas Periódicas
 
-## Terminating and Repeating
+## Decimais Exatos e Dízimas Periódicas
 
-A fraction in lowest terms produces a terminating decimal exactly when its denominator has no prime factors other than 2 and 5. Any other prime factor produces a repeating block.
+Uma fração na forma irredutível produz um decimal exato exatamente quando seu denominador não tem fatores primos além de 2 e 5. Qualquer outro fator primo produz um bloco que se repete.
 
-One eighth terminates because 8 is 2 cubed. One sixth repeats because 6 contains a factor of 3. Simplifying first matters, since a denominator of 6 may reduce to 3 or 2.
+Um oitavo é um decimal exato porque 8 é 2 elevado ao cubo. Um sexto é uma dízima periódica porque 6 contém um fator 3. Simplificar primeiro é importante, pois um denominador 6 pode se reduzir a 3 ou 2.
 
-## The Length of the Block
+## O Comprimento do Bloco
 
-The repeating block length is the smallest positive k for which ten to the k leaves remainder one when divided by the denominator, once the factors 2 and 5 are removed.
+O comprimento do bloco que se repete é o menor k positivo para o qual dez elevado a k deixa resto um quando dividido pelo denominador, depois de removidos os fatores 2 e 5.
 
-For one seventh the remainders cycle through six values, so the block has six digits. For one eleventh the block has two digits. A longer block is not a different kind of decimal, only a longer cycle.
+Para um sétimo, os restos percorrem seis valores, então o bloco tem seis dígitos. Para um onze avos, o bloco tem dois dígitos. Um bloco mais longo não é um tipo diferente de decimal, apenas um ciclo mais longo.
 
-## Writing the Decimal
+## Escrevendo o Decimal
 
-Long division reveals the block. Continue dividing, record each remainder and stop when a remainder repeats. The digits produced between the two appearances of that remainder form the repeating block.
+A divisão longa revela o bloco. Continue dividindo, registre cada resto e pare quando um resto se repetir. Os dígitos produzidos entre as duas aparições desse resto formam o bloco que se repete.
 
-A repeating decimal is written with a bar over the block. Zero point three repeating equals one third, and zero point one six repeating equals one sixth. The bar is shorthand for the infinite repetition.
+Uma dízima periódica é escrita com uma barra sobre o bloco. Zero vírgula três repetindo é igual a um terço, e zero vírgula um seis repetindo é igual a um sexto. A barra é uma forma abreviada para a repetição infinita.

@@ -1,7 +1,7 @@
 [
   {
     "label": "Encontrar inversos",
-    "section": "Find Reciprocals",
+    "section": "Encontrar Inversos",
     "subgoals": [
       "Inverter o numerador e o denominador",
       "Identificar o inverso",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Definição de inverso",
-    "section": "Reciprocal",
+    "section": "Inverso",
     "subgoals": [
       "Enunciar a definição",
       "Encontrar inversos de frações e de números inteiros",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Dividir frações",
-    "section": "Divide Fractions",
+    "section": "Dividir Frações",
     "subgoals": [
       "Manter a primeira fração",
       "Multiplicar pelo inverso",

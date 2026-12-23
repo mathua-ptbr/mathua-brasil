@@ -1,7 +1,7 @@
 [
   {
     "label": "Lendo as Etapas",
-    "section": "Reading the Steps",
+    "section": "Lendo as Etapas",
     "subgoals": [
       "Explicar a leitura das etapas",
       "Resolver um exemplo de leitura das etapas",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Trabalhando com o Resto",
-    "section": "Working With the Remainder",
+    "section": "Trabalhando com o Resto",
     "subgoals": [
       "Explicar o trabalho com o resto",
       "Resolver um exemplo de trabalho com o resto",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Conferindo a História",
-    "section": "Checking the Story",
+    "section": "Conferindo a História",
     "subgoals": [
       "Explicar a conferência da história",
       "Resolver um exemplo de conferência da história",

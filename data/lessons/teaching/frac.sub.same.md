@@ -1,332 +1,332 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 4.4 Add and Subtract Fractions with Common Denominators
+## 4.4 Adição e Subtração de Frações com Denominadores Comuns
 
-### Learning Objectives
+### Objetivos de Aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Model fraction addition
-- Add fractions with a common denominator
-- Model fraction subtraction
-- Subtract fractions with a common denominator
+- Modelar a adição de frações
+- Adicionar frações com um denominador comum
+- Modelar a subtração de frações
+- Subtrair frações com um denominador comum
 
-### Model Fraction Addition
+### Modelar a Adição de Frações
 
-How many quarters are pictured? One quarter plus 2 quarters equals 3 quarters.
+Quantos quartos de dólar estão representados na figura? Um quarto de dólar mais 2 quartos de dólar é igual a 3 quartos de dólar.
 
-Remember, quarters are really fractions of a dollar. Quarters are another way to say fourths. So the picture of the coins shows that
+Lembre-se: quartos de dólar são, na verdade, frações de um dólar. "Quarters" (quartos de dólar) é outra forma de dizer "fourths" (quartos). Assim, a figura das moedas mostra que
 
 $$
 \begin{matrix}
 \frac{1}{4} & & \frac{2}{4} & & \frac{3}{4} \\
-\text{one quarter} & + & \text{two quarters} & = & \text{three quarters}
+\text{um quarto} & + & \text{dois quartos} & = & \text{três quartos}
 \end{matrix}
 $$
 
-Let’s use fraction circles to model the same example, $\frac{1}{4} + \frac{2}{4}.$
+Vamos usar círculos de frações para modelar o mesmo exemplo, $\frac{1}{4} + \frac{2}{4}.$
 
 |                                       |     |     |
 |---------------------------------------|-----|-----|
-| Start with one $\frac{1}{4}$ piece. |     |     |
-| Add two more $\frac{1}{4}$pieces.   |     |     |
-| The result is $\frac{3}{4}$.        |     |     |
+| Comece com uma peça de $\frac{1}{4}$. |     |     |
+| Adicione mais duas peças de $\frac{1}{4}$.   |     |     |
+| O resultado é $\frac{3}{4}$.        |     |     |
 
-So again, we see that
+Então, novamente, vemos que
 
 $$
 \frac{1}{4} + \frac{2}{4} = \frac{3}{4}
 $$
 
-### Manipulative Mathematics
+### Matemática com Manipuláveis
 
-Doing the Manipulative Mathematics activity "Model Fraction Addition" will help you develop a better understanding of adding fractions
+Fazer a atividade de Matemática com Manipuláveis "Modelar a Adição de Frações" ajudará você a desenvolver uma melhor compreensão da adição de frações.
 
-### Example 4.52
+### Exemplo 4.52
 
-Use a model to find the sum $\frac{3}{8} + \frac{2}{8}.$
+Use um modelo para encontrar a soma $\frac{3}{8} + \frac{2}{8}.$
 
-#### Solution
+#### Solução
 
 |                                           |     |     |
 |-------------------------------------------|-----|-----|
-| Start with three $\frac{1}{8}$ pieces.  |     |     |
-| Add two $\frac{1}{8}$pieces.            |     |     |
-| How many $\frac{1}{8}$pieces are there? |     |     |
+| Comece com três peças de $\frac{1}{8}$.  |     |     |
+| Adicione duas peças de $\frac{1}{8}$.            |     |     |
+| Quantas peças de $\frac{1}{8}$ há? |     |     |
 
-There are five $\frac{1}{8}$ pieces, or five-eighths. The model shows that $\frac{3}{8} + \frac{2}{8} = \frac{5}{8}.$
+Há cinco peças de $\frac{1}{8}$, ou cinco oitavos. O modelo mostra que $\frac{3}{8} + \frac{2}{8} = \frac{5}{8}.$
 
-### Try It 4.103
+### Tente 4.103
 
-Use a model to find each sum. Show a diagram to illustrate your model.
+Use um modelo para encontrar cada soma. Mostre um diagrama para ilustrar seu modelo.
 
 $\frac{1}{8} + \frac{4}{8}$
 
-### Try It 4.104
+### Tente 4.104
 
-Use a model to find each sum. Show a diagram to illustrate your model.
+Use um modelo para encontrar cada soma. Mostre um diagrama para ilustrar seu modelo.
 
 $\frac{1}{6} + \frac{4}{6}$
 
-### Add Fractions with a Common Denominator
+### Adicionar Frações com um Denominador Comum
 
-Example 4.52 shows that to add the same-size pieces, meaning that the fractions have the same denominator, we just add the number of pieces.
+O Exemplo 4.52 mostra que, para adicionar peças do mesmo tamanho, ou seja, quando as frações têm o mesmo denominador, basta adicionar o número de peças.
 
-### Fraction Addition
+### Adição de Frações
 
-If $a,b,\text{and}\ c$ are numbers where $c \neq 0,$ then
+Se $a,b,\text{e}\ c$ são números em que $c \neq 0,$ então
 
 $$
 \frac{a}{c} + \frac{b}{c} = \frac{a + b}{c}
 $$
 
-To add fractions with a common denominators, add the numerators and place the sum over the common denominator.
+Para adicionar frações com denominadores comuns, adicione os numeradores e coloque a soma sobre o denominador comum.
 
-### Example 4.53
+### Exemplo 4.53
 
-Find the sum: $\frac{3}{5} + \frac{1}{5}.$
+Encontre a soma: $\frac{3}{5} + \frac{1}{5}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{3}{5} + \frac{1}{5}$ |
-| Add the numerators and place the sum over the common denominator. | $\frac{3 + 1}{5}$ |
-| Simplify. | $\frac{4}{5}$ |
+| Adicione os numeradores e coloque a soma sobre o denominador comum. | $\frac{3 + 1}{5}$ |
+| Simplifique. | $\frac{4}{5}$ |
 
-### Try It 4.105
+### Tente 4.105
 
-Find each sum: $\frac{3}{6} + \frac{2}{6}.$
+Encontre cada soma: $\frac{3}{6} + \frac{2}{6}.$
 
-### Try It 4.106
+### Tente 4.106
 
-Find each sum: $\frac{3}{10} + \frac{7}{10}.$
+Encontre cada soma: $\frac{3}{10} + \frac{7}{10}.$
 
-### Example 4.54
+### Exemplo 4.54
 
-Find the sum: $\frac{x}{3} + \frac{2}{3}.$
+Encontre a soma: $\frac{x}{3} + \frac{2}{3}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{x}{3} + \frac{2}{3}$ |
-| Add the numerators and place the sum over the common denominator. | $\frac{x + 2}{3}$ |
+| Adicione os numeradores e coloque a soma sobre o denominador comum. | $\frac{x + 2}{3}$ |
 
-Note that we cannot simplify this fraction any more. Since $x\ \text{and}\ 2$ are not like terms, we cannot combine them.
+Observe que não podemos simplificar mais essa fração. Como $x\ \text{e}\ 2$ não são termos semelhantes, não podemos combiná-los.
 
-### Try It 4.107
+### Tente 4.107
 
-Find the sum: $\frac{x}{4} + \frac{3}{4}.$
+Encontre a soma: $\frac{x}{4} + \frac{3}{4}.$
 
-### Try It 4.108
+### Tente 4.108
 
-Find the sum: $\frac{y}{8} + \frac{5}{8}.$
+Encontre a soma: $\frac{y}{8} + \frac{5}{8}.$
 
-### Example 4.55
+### Exemplo 4.55
 
-Find the sum: $- \frac{9}{d} + \frac{3}{d}.$
+Encontre a soma: $- \frac{9}{d} + \frac{3}{d}.$
 
-#### Solution
+#### Solução
 
-We will begin by rewriting the first fraction with the negative sign in the numerator.
+Vamos começar reescrevendo a primeira fração com o sinal negativo no numerador.
 
 $- \frac{a}{b} = \frac{- a}{b}$
 
 |  |  |
 |----|----|
 |  | $- \frac{9}{d} + \frac{3}{d}$ |
-| Rewrite the first fraction with the negative in the numerator. | $\frac{-9}{d} + \frac{3}{d}$ |
-| Add the numerators and place the sum over the common denominator. | $\frac{-9 + 3}{d}$ |
-| Simplify the numerator. | $\frac{-6}{d}$ |
-| Rewrite with negative sign in front of the fraction. | $- \frac{6}{d}$ |
+| Reescreva a primeira fração com o negativo no numerador. | $\frac{-9}{d} + \frac{3}{d}$ |
+| Adicione os numeradores e coloque a soma sobre o denominador comum. | $\frac{-9 + 3}{d}$ |
+| Simplifique o numerador. | $\frac{-6}{d}$ |
+| Reescreva com o sinal negativo na frente da fração. | $- \frac{6}{d}$ |
 
-### Try It 4.109
+### Tente 4.109
 
-Find the sum: $- \frac{7}{d} + \frac{8}{d}.$
+Encontre a soma: $- \frac{7}{d} + \frac{8}{d}.$
 
-### Try It 4.110
+### Tente 4.110
 
-Find the sum: $- \frac{6}{m} + \frac{9}{m}.$
+Encontre a soma: $- \frac{6}{m} + \frac{9}{m}.$
 
-### Example 4.56
+### Exemplo 4.56
 
-Find the sum: $\frac{2n}{11} + \frac{5n}{11}.$
+Encontre a soma: $\frac{2n}{11} + \frac{5n}{11}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{2n}{11} + \frac{5n}{11}$ |
-| Add the numerators and place the sum over the common denominator. | $\frac{2n + 5n}{11}$ |
-| Combine like terms. | $\frac{7n}{11}$ |
+| Adicione os numeradores e coloque a soma sobre o denominador comum. | $\frac{2n + 5n}{11}$ |
+| Combine os termos semelhantes. | $\frac{7n}{11}$ |
 
-### Try It 4.111
+### Tente 4.111
 
-Find the sum: $\frac{3p}{8} + \frac{6p}{8}.$
+Encontre a soma: $\frac{3p}{8} + \frac{6p}{8}.$
 
-### Try It 4.112
+### Tente 4.112
 
-Find the sum: $\frac{2q}{5} + \frac{7q}{5}.$
+Encontre a soma: $\frac{2q}{5} + \frac{7q}{5}.$
 
-### Example 4.57
+### Exemplo 4.57
 
-Find the sum: $- \frac{3}{12} + \left( {- \frac{5}{12}} \right).$
+Encontre a soma: $- \frac{3}{12} + \left( {- \frac{5}{12}} \right).$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $- \frac{3}{12} + \left( {- \frac{5}{12}} \right)$ |
-| Add the numerators and place the sum over the common denominator. | $\frac{-3 + (-5)}{12}$ |
-| Add. | $\frac{-8}{12}$ |
-| Simplify the fraction. | $- \frac{2}{3}$ |
+| Adicione os numeradores e coloque a soma sobre o denominador comum. | $\frac{-3 + (-5)}{12}$ |
+| Adicione. | $\frac{-8}{12}$ |
+| Simplifique a fração. | $- \frac{2}{3}$ |
 
-### Try It 4.113
+### Tente 4.113
 
-Find each sum: $- \frac{4}{15} + \left( {- \frac{6}{15}} \right).$
+Encontre cada soma: $- \frac{4}{15} + \left( {- \frac{6}{15}} \right).$
 
-### Try It 4.114
+### Tente 4.114
 
-Find each sum: $- \frac{5}{21} + \left( {- \frac{9}{21}} \right).$
+Encontre cada soma: $- \frac{5}{21} + \left( {- \frac{9}{21}} \right).$
 
-### Model Fraction Subtraction
+### Modelar a Subtração de Frações
 
-Subtracting two fractions with common denominators is much like adding fractions. Think of a pizza that was cut into 12 slices. Suppose five pieces are eaten for dinner. This means that, after dinner, there are seven pieces (or $\frac{7}{12}$ of the pizza) left in the box. If Leonardo eats 2 of these remaining pieces (or $\frac{2}{12}$ of the pizza), how much is left? There would be 5 pieces left (or $\frac{5}{12}$ of the pizza).
+Subtrair duas frações com denominadores comuns é muito parecido com adicionar frações. Pense em uma pizza que foi cortada em 12 fatias. Suponha que cinco pedaços sejam comidos no jantar. Isso significa que, após o jantar, restam sete pedaços (ou $\frac{7}{12}$ da pizza) na caixa. Se Leonardo comer 2 desses pedaços restantes (ou $\frac{2}{12}$ da pizza), quanto sobra? Restariam 5 pedaços (ou $\frac{5}{12}$ da pizza).
 
 $$
 \frac{7}{12} - \frac{2}{12} = \frac{5}{12}
 $$
 
-Let’s use fraction circles to model the same example, $\frac{7}{12} - \frac{2}{12}.$
+Vamos usar círculos de frações para modelar o mesmo exemplo, $\frac{7}{12} - \frac{2}{12}.$
 
-Start with seven $\frac{1}{12}$ pieces. Take away two $\frac{1}{12}$ pieces. How many twelfths are left?
+Comece com sete peças de $\frac{1}{12}$. Retire duas peças de $\frac{1}{12}$. Quantos doze avos restam?
 
-Again, we have five twelfths, $\frac{5}{12}.$
+Novamente, temos cinco doze avos, $\frac{5}{12}.$
 
-### Manipulative Mathematics
+### Matemática com Manipuláveis
 
-Doing the Manipulative Mathematics activity "Model Fraction Subtraction" will help you develop a better understanding of subtracting fractions.
+Fazer a atividade de Matemática com Manipuláveis "Modelar a Subtração de Frações" ajudará você a desenvolver uma melhor compreensão da subtração de frações.
 
-### Example 4.58
+### Exemplo 4.58
 
-Use fraction circles to find the difference: $\frac{4}{5} - \frac{1}{5}.$
+Use círculos de frações para encontrar a diferença: $\frac{4}{5} - \frac{1}{5}.$
 
-#### Solution
+#### Solução
 
-Start with four $\frac{1}{5}$ pieces. Take away one $\frac{1}{5}$ piece. Count how many fifths are left. There are three $\frac{1}{5}$ pieces left.
+Comece com quatro peças de $\frac{1}{5}$. Retire uma peça de $\frac{1}{5}$. Conte quantos quintos restam. Restam três peças de $\frac{1}{5}$.
 
-### Try It 4.115
+### Tente 4.115
 
-Use a model to find each difference. Show a diagram to illustrate your model.
+Use um modelo para encontrar cada diferença. Mostre um diagrama para ilustrar seu modelo.
 
 $\frac{7}{8} - \frac{4}{8}$
 
-### Try It 4.116
+### Tente 4.116
 
-Use a model to find each difference. Show a diagram to illustrate your model.
+Use um modelo para encontrar cada diferença. Mostre um diagrama para ilustrar seu modelo.
 
 $\frac{5}{6} - \frac{4}{6}$
 
-### Subtract Fractions with a Common Denominator
+### Subtrair Frações com um Denominador Comum
 
-We subtract fractions with a common denominator in much the same way as we add fractions with a common denominator.
+Subtraímos frações com um denominador comum praticamente da mesma forma como adicionamos frações com um denominador comum.
 
-### Fraction Subtraction
+### Subtração de Frações
 
-If $a,b,\text{and}\ c$ are numbers where $c \neq 0,$ then
+Se $a,b,\text{e}\ c$ são números em que $c \neq 0,$ então
 
 $$
 \frac{a}{c} - \frac{b}{c} = \frac{a - b}{c}
 $$
 
-To subtract fractions with a common denominators, we subtract the numerators and place the difference over the common denominator.
+Para subtrair frações com denominadores comuns, subtraímos os numeradores e colocamos a diferença sobre o denominador comum.
 
-### Example 4.59
+### Exemplo 4.59
 
-Find the difference: $\frac{23}{24} - \frac{14}{24}.$
+Encontre a diferença: $\frac{23}{24} - \frac{14}{24}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{23}{24} - \frac{14}{24}$ |
-| Subtract the numerators and place the difference over the common denominator. | $\frac{23 - 14}{24}$ |
-| Simplify the numerator. | $\frac{9}{24}$ |
-| Simplify the fraction by removing common factors. | $\frac{3}{8}$ |
+| Subtraia os numeradores e coloque a diferença sobre o denominador comum. | $\frac{23 - 14}{24}$ |
+| Simplifique o numerador. | $\frac{9}{24}$ |
+| Simplifique a fração removendo os fatores comuns. | $\frac{3}{8}$ |
 
-### Try It 4.117
+### Tente 4.117
 
-Find the difference: $\frac{19}{28} - \frac{7}{28}.$
+Encontre a diferença: $\frac{19}{28} - \frac{7}{28}.$
 
-### Try It 4.118
+### Tente 4.118
 
-Find the difference: $\frac{27}{32} - \frac{11}{32}.$
+Encontre a diferença: $\frac{27}{32} - \frac{11}{32}.$
 
-### Example 4.60
+### Exemplo 4.60
 
-Find the difference: $\frac{y}{6} - \frac{1}{6}.$
+Encontre a diferença: $\frac{y}{6} - \frac{1}{6}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{y}{6} - \frac{1}{6}$ |
-| Subtract the numerators and place the difference over the common denominator. | $\frac{y - 1}{6}$ |
+| Subtraia os numeradores e coloque a diferença sobre o denominador comum. | $\frac{y - 1}{6}$ |
 
-The fraction is simplified because we cannot combine the terms in the numerator.
+A fração está simplificada porque não podemos combinar os termos no numerador.
 
-### Try It 4.119
+### Tente 4.119
 
-Find the difference: $\frac{x}{7} - \frac{2}{7}.$
+Encontre a diferença: $\frac{x}{7} - \frac{2}{7}.$
 
-### Try It 4.120
+### Tente 4.120
 
-Find the difference: $\frac{y}{14} - \frac{13}{14}.$
+Encontre a diferença: $\frac{y}{14} - \frac{13}{14}.$
 
-### Example 4.61
+### Exemplo 4.61
 
-Find the difference: $- \frac{10}{x} - \frac{4}{x}.$
+Encontre a diferença: $- \frac{10}{x} - \frac{4}{x}.$
 
-#### Solution
+#### Solução
 
-Remember, the fraction $- \frac{10}{x}$ can be written as $\frac{-10}{x}.$
+Lembre-se: a fração $- \frac{10}{x}$ pode ser escrita como $\frac{-10}{x}.$
 
 |  |  |
 |----|----|
 |  | $- \frac{10}{x} - \frac{4}{x}$ |
-| Subtract the numerators. | $\frac{-10 - 4}{x}$ |
-| Simplify. | $\frac{-14}{x}$ |
-| Rewrite with the negative sign in front of the fraction. | $- \frac{14}{x}$ |
+| Subtraia os numeradores. | $\frac{-10 - 4}{x}$ |
+| Simplifique. | $\frac{-14}{x}$ |
+| Reescreva com o sinal negativo na frente da fração. | $- \frac{14}{x}$ |
 
-### Try It 4.121
+### Tente 4.121
 
-Find the difference: $- \frac{9}{x} - \frac{7}{x}.$
+Encontre a diferença: $- \frac{9}{x} - \frac{7}{x}.$
 
-### Try It 4.122
+### Tente 4.122
 
-Find the difference: $- \frac{17}{a} - \frac{5}{a}.$
+Encontre a diferença: $- \frac{17}{a} - \frac{5}{a}.$
 
-Now lets do an example that involves both addition and subtraction.
+Agora vamos fazer um exemplo que envolve tanto adição quanto subtração.
 
-### Example 4.62
+### Exemplo 4.62
 
-Simplify: $\frac{3}{8} + \left( {- \frac{5}{8}} \right) - \frac{1}{8}.$
+Simplifique: $\frac{3}{8} + \left( {- \frac{5}{8}} \right) - \frac{1}{8}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 |  | $\frac{3}{8} + \left( {- \frac{5}{8}} \right) - \frac{1}{8}$ |
-| Combine the numerators over the common denominator. | $\frac{3 + (-5) - 1}{8}$ |
-| Simplify the numerator, working left to right. | $\frac{-2 - 1}{8}$ |
-| Subtract the terms in the numerator. | $\frac{-3}{8}$ |
-| Rewrite with the negative sign in front of the fraction. | $- \frac{3}{8}$ |
+| Combine os numeradores sobre o denominador comum. | $\frac{3 + (-5) - 1}{8}$ |
+| Simplifique o numerador, trabalhando da esquerda para a direita. | $\frac{-2 - 1}{8}$ |
+| Subtraia os termos no numerador. | $\frac{-3}{8}$ |
+| Reescreva com o sinal negativo na frente da fração. | $- \frac{3}{8}$ |
 
-### Try It 4.123
+### Tente 4.123
 
-Simplify: $\frac{2}{5} + \left( {- \frac{4}{5}} \right) - \frac{3}{5}.$
+Simplifique: $\frac{2}{5} + \left( {- \frac{4}{5}} \right) - \frac{3}{5}.$
 
-### Try It 4.124
+### Tente 4.124
 
-Simplify: $\frac{5}{9} + \left( {- \frac{4}{9}} \right) - \frac{7}{9}.$
+Simplifique: $\frac{5}{9} + \left( {- \frac{4}{9}} \right) - \frac{7}{9}.$

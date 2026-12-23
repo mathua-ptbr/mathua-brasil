@@ -1,7 +1,7 @@
 [
   {
     "label": "Dividindo uma fração",
-    "section": "Sharing a Fraction",
+    "section": "Repartindo uma Fração",
     "subgoals": [
       "Explicar a divisão de uma fração",
       "Resolver um exemplo de divisão de uma fração",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Usando o inverso",
-    "section": "Using the Reciprocal",
+    "section": "Usando o Inverso",
     "subgoals": [
       "Explicar o uso do inverso",
       "Resolver um exemplo de uso do inverso",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Verificando o tamanho",
-    "section": "Checking the Size",
+    "section": "Conferindo o Tamanho",
     "subgoals": [
       "Explicar a verificação do tamanho",
       "Resolver um exemplo de verificação do tamanho",

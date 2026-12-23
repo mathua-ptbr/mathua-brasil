@@ -1,19 +1,19 @@
-# Fractions, Decimals and Percents
+# Frações, Decimais e Porcentagens
 
-## One Value, Three Forms
+## Um Valor, Três Formas
 
-A fraction, a decimal and a percent can name the same number. Three quarters, zero point seven five and seventy-five percent are equal. Converting to one form makes a comparison straightforward.
+Uma fração, um decimal e uma porcentagem podem nomear o mesmo número. Três quartos, zero vírgula setenta e cinco e setenta e cinco por cento são iguais. Converter para uma única forma torna a comparação direta.
 
-Converting to a decimal is usually easiest. Divide the numerator by the denominator, and divide a percent by one hundred. The decimal forms can then be ordered by place value.
+Converter para um decimal costuma ser mais fácil. Divida o numerador pelo denominador, e divida uma porcentagem por cem. As formas decimais podem então ser ordenadas pelo valor posicional.
 
-## Converting Between Forms
+## Convertendo Entre Formas
 
-A fraction becomes a decimal by division and a percent by multiplying the decimal by one hundred. A percent becomes a fraction by writing it over one hundred and simplifying.
+Uma fração se torna um decimal por divisão e uma porcentagem multiplicando o decimal por cem. Uma porcentagem se torna uma fração escrevendo-a sobre cem e simplificando.
 
-Seventy-five percent becomes seventy-five hundredths, which reduces to three quarters. Zero point six becomes six tenths, which reduces to three fifths. The reduced fraction is the simplest exact form.
+Setenta e cinco por cento se torna setenta e cinco centésimos, que se reduz a três quartos. Zero vírgula seis se torna seis décimos, que se reduz a três quintos. A fração reduzida é a forma exata mais simples.
 
-## Comparing Mixed Lists
+## Comparando Listas Mistas
 
-To compare a mixed list, convert every entry to a decimal or every entry to a fraction with a common denominator. Decimals are faster for a quick ordering while fractions preserve exactness.
+Para comparar uma lista mista, converta cada entrada para um decimal ou cada entrada para uma fração com um denominador comum. Os decimais são mais rápidos para uma ordenação rápida, enquanto as frações preservam a exatidão.
 
-Watch for percents that look large because of the number rather than the value. Eight percent is zero point zero eight, which is smaller than one fifth even though eight is larger than one.
+Fique atento a porcentagens que parecem grandes por causa do número e não do valor. Oito por cento é zero vírgula zero oito, que é menor que um quinto, embora oito seja maior que um.

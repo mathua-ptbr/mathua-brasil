@@ -1,7 +1,7 @@
 [
   {
     "label": "Encontre o menor denominador comum",
-    "section": "Find the Least Common Denominator",
+    "section": "Encontrar o Menor Denominador Comum",
     "subgoals": [
       "Identifique os denominadores diferentes no problema",
       "Encontre o múltiplo comum entre eles",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Converta para frações equivalentes com o menor denominador comum",
-    "section": "Convert Fractions to Equivalent Fractions with the LCD",
+    "section": "Converter Frações em Frações Equivalentes com o MDC",
     "subgoals": [
       "Reescreva cada quantidade com o menor denominador comum",
       "Some as frações",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Propriedade das frações equivalentes",
-    "section": "Equivalent Fractions Property",
+    "section": "Propriedade das Frações Equivalentes",
     "subgoals": [
       "Escale frações sem alterar o valor",
       "Combine as quantidades do problema",
