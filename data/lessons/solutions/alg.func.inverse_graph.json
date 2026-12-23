@@ -1,19 +1,19 @@
 {
   "concept": "alg.func.inverse_graph",
-  "setup": "The graph of \\(f\\) contains the point \\(([[point_x]], [[point_y]])\\), so the graph of \\(f^{-1}\\) contains \\(([[point_y]], [[point_x]])\\).",
+  "setup": "O gráfico de \\(f\\) contém o ponto \\(([[point_x]], [[point_y]])\\), então o gráfico de \\(f^{-1}\\) contém \\(([[point_y]], [[point_x]])\\).",
   "steps": [
     {
       "fact": "inverse_value",
-      "say": "Swapping the coordinates gives \\(f^{-1}([[point_y]]) = [[inverse_value]]\\)."
+      "say": "Trocando as coordenadas, obtemos \\(f^{-1}([[point_y]]) = [[inverse_value]]\\)."
     },
     {
       "fact": "original_value",
-      "say": "Reading the pair back gives \\(f([[point_x]]) = [[original_value]]\\)."
+      "say": "Lendo o par de volta, obtemos \\(f([[point_x]]) = [[original_value]]\\)."
     },
     {
       "fact": "inverse_intercept",
-      "say": "For the line of slope one through the point, the reflected line has y-intercept [[inverse_intercept]]."
+      "say": "Para a reta de coeficiente angular um que passa pelo ponto, a reta refletida tem coeficiente linear [[inverse_intercept]]."
     }
   ],
-  "answer": "The inverse swaps the coordinates, so the asked value is one of [[inverse_value]], [[original_value]] and [[inverse_intercept]]."
+  "answer": "A inversa troca as coordenadas, então o valor pedido é um entre [[inverse_value]], [[original_value]] e [[inverse_intercept]]."
 }

@@ -1,75 +1,75 @@
-# Trinomials
+# Trinômios
 
 
-## Definition
+## Definição
 
-A trinomial is defined as a polynomial consisting of exactly three non-zero, pairwise distinct terms. More generally, within a commutative ring with unity, a trinomial in the indeterminate \(x\) is any expression of the form:
+Um trinômio é definido como um polinômio constituído por exatamente três termos não nulos e dois a dois distintos. De modo mais geral, em um anel comutativo com unidade, um trinômio na indeterminada \(x\) é qualquer expressão da forma:
 
 \[ a_n x^n + a_m x^m + a_k x^k\]
 \[n > m > k \geq 0\]
 
-The coefficients \(a_n, a_m, a_k\) are non-zero elements of the ring. When the underlying ring is \(\mathbb{R}\), the coefficients are real numbers and the degree of the trinomial is \(n\).
+Os coeficientes \(a_n, a_m, a_k\) são elementos não nulos do anel. Quando o anel subjacente é \(\mathbb{R}\), os coeficientes são números reais e o grau do trinômio é \(n\).
 
-> A ring is a set equipped with addition and multiplication satisfying the standard algebraic axioms: associativity, distributivity, and the existence of an additive identity and inverses. A commutative ring with unity additionally requires commutativity of multiplication and a multiplicative identity. Typical examples are \(\mathbb{Z}\), \(\mathbb{R}\), and \(\mathbb{C}.\)
+> Um anel é um conjunto munido de adição e multiplicação que satisfazem os axiomas algébricos usuais: associatividade, distributividade e existência de elemento neutro e inversos aditivos. Um anel comutativo com unidade exige adicionalmente a comutatividade da multiplicação e um elemento neutro multiplicativo. Exemplos típicos são \(\mathbb{Z}\), \(\mathbb{R}\) e \(\mathbb{C}.\)
 
 
-The quadratic trinomial in one variable, which has degree two, is the most frequently studied case and takes the following canonical form where \(a, b, c \in \mathbb{R}\) and \(a \neq 0\):
+O trinômio quadrático em uma variável, que tem grau dois, é o caso mais frequentemente estudado e assume a seguinte forma canônica, em que \(a, b, c \in \mathbb{R}\) e \(a \neq 0\):
 
 \[ ax^2 + bx + c \tag{1}\]
 
-The requirement \(a \neq 0\) is essential because, if omitted, the leading term vanishes and the expression ceases to be quadratic. The coefficient \(a\) is referred to as the leading coefficient, \(b\) as the linear coefficient, and \(c\) as the constant term.
+A exigência \(a \neq 0\) é essencial porque, se omitida, o termo dominante se anula e a expressão deixa de ser quadrática. O coeficiente \(a\) é chamado de coeficiente dominante, \(b\) de coeficiente linear e \(c\) de termo constante.
 
-Not every polynomial with three terms is of the form (1). For example, expressions such as \(x^3 + 2x + 1\), \(x^4 - x^2 + 3\), and \(x^2 y + xy^2 - 1\) are all trinomials, each representing a distinct class. The subsequent discussion primarily addresses the quadratic case, with a dedicated section for higher-degree trinomials that can be reduced to this form through substitution.
+Nem todo polinômio com três termos é da forma (1). Por exemplo, expressões como \(x^3 + 2x + 1\), \(x^4 - x^2 + 3\) e \(x^2 y + xy^2 - 1\) são todas trinômios, cada uma representando uma classe distinta. A discussão a seguir aborda principalmente o caso quadrático, com uma seção dedicada a trinômios de grau superior que podem ser reduzidos a essa forma por meio de substituição.
 
 
-The quadratic trinomial (1) defines the quadratic function \(f(x) = ax^2 + bx + c\), whose graph is a parabola. The vertex form indicates that the vertex of the parabola is located at
+O trinômio quadrático (1) define a função quadrática \(f(x) = ax^2 + bx + c\), cujo gráfico é uma parábola. A forma canônica indica que o vértice da parábola está localizado em
 
 \[ \left( -\frac{b}{2a}, \\, -\frac{\Delta}{4a} \right) \]
 
-The parabola opens upward if \(a > 0\) and downward if \(a < 0\).
+A parábola tem concavidade voltada para cima se \(a > 0\) e para baixo se \(a < 0\).
 
-The number of intersections with the \(x\)-axis corresponds to the number of distinct real roots. The sign of \(\Delta\) provides a geometric interpretation: \(\Delta > 0\) indicates two \(x\)-intercepts, \(\Delta = 0\) indicates tangency to the \(x\)-axis, and \(\Delta < 0\) indicates no real intersection.
-
-
-## Classification of trinomials
-
-Trinomials are classified according to two primary criteria: degree and number of variables. With respect to degree, the simplest non-trivial trinomials in one variable are quadratic trinomials (degree 2). Cubic trinomials, such as \(x^3 + px + q\), are significant in the theory of cubic equations, while degree-four trinomials arise in the study of biquadratic equations.
-
-In the case of two variables, trinomials of the form \(ax^2 + bxy + cy^2\) represent homogeneous quadratic forms. Homogeneous trinomials deserve a brief mention: a trinomial \(ax^n + bx^{n-1}y + cy^{n-2}\) is not homogeneous unless all three terms share the same total degree. The trinomial \(x^2 + xy + y^2\), for instance, is homogeneous of degree 2, while \(x^2 + xy + y\) is not.
+O número de interseções com o eixo \(x\) corresponde ao número de raízes reais distintas. O sinal de \(\Delta\) fornece uma interpretação geométrica: \(\Delta > 0\) indica duas interseções com o eixo \(x\), \(\Delta = 0\) indica tangência ao eixo \(x\) e \(\Delta < 0\) indica ausência de interseção real.
 
 
-![The same parabola drawn twice: since the coefficient $a > 0$ the concavity faces upward, and since $a < 0$ it faces downward.](/diagrams/algebrica/trinomials-1.svg)
+## Classificação dos trinômios
 
-## The discriminant
+Os trinômios são classificados segundo dois critérios principais: grau e número de variáveis. Em relação ao grau, os trinômios mais simples não triviais em uma variável são os trinômios quadráticos (grau 2). Trinômios cúbicos, como \(x^3 + px + q\), são importantes na teoria das equações cúbicas, enquanto trinômios de grau quatro surgem no estudo das equações biquadradas.
 
-The algebraic properties of the quadratic trinomial \(ax^2 + bx + c\) are determined by a single quantity known as the discriminant, defined as follows:
+No caso de duas variáveis, trinômios da forma \(ax^2 + bxy + cy^2\) representam formas quadráticas homogêneas. Os trinômios homogêneos merecem uma breve menção: um trinômio \(ax^n + bx^{n-1}y + cy^{n-2}\) não é homogêneo a menos que os três termos tenham o mesmo grau total. O trinômio \(x^2 + xy + y^2\), por exemplo, é homogêneo de grau 2, enquanto \(x^2 + xy + y\) não é.
+
+
+![A mesma parábola desenhada duas vezes: como o coeficiente $a > 0$ a concavidade é voltada para cima, e como $a < 0$ ela é voltada para baixo.](/diagrams/algebrica/trinomials-1.svg)
+
+## O discriminante
+
+As propriedades algébricas do trinômio quadrático \(ax^2 + bx + c\) são determinadas por uma única quantidade conhecida como discriminante, definida a seguir:
 
 \[ \Delta = b^2 - 4ac \tag{2} \]
 
-The discriminant determines the nature of the roots of the quadratic equation \(ax^2 + bx + c = 0\) and, consequently, the factorisation structure of the trinomial over the real numbers \(\mathbb{R}\) and the complex numbers \(\mathbb{C}\). Three distinct cases arise based on the value of the discriminant.
+O discriminante determina a natureza das raízes da equação do 2º grau \(ax^2 + bx + c = 0\) e, consequentemente, a estrutura de fatoração do trinômio sobre os números reais \(\mathbb{R}\) e os números complexos \(\mathbb{C}\). Três casos distintos surgem conforme o valor do discriminante.
 
-If \(\Delta > 0\), the trinomial possesses two distinct real roots, \(x_1\) and \(x_2\), which are given by the quadratic formula:
+Se \(\Delta > 0\), o trinômio possui duas raízes reais distintas, \(x_1\) e \(x_2\), dadas pela fórmula de Bhaskara:
 
 \[ x_{1,2} = \frac{-b \pm \sqrt{\Delta}}{2a} \tag{3} \]
 
-If \(\Delta = 0\), the two roots coincide, resulting in a single value \(x_0 = -b/(2a)\), referred to as a repeated root or a root of multiplicity two.
+Se \(\Delta = 0\), as duas raízes coincidem, resultando em um único valor \(x_0 = -b/(2a)\), chamado de raiz dupla ou raiz de multiplicidade dois.
 
-If \(\Delta < 0\), the trinomial has no real roots and is irreducible over \(\mathbb{R}\), as it cannot be expressed as a product of two linear factors with real coefficients. However, over the complex numbers \(\mathbb{C}\), formula (3) remains valid, with \(\sqrt{\Delta}\) interpreted as \(i\sqrt{|\Delta|}\), resulting in a conjugate pair of complex roots.
+Se \(\Delta < 0\), o trinômio não tem raízes reais e é irredutível sobre \(\mathbb{R}\), pois não pode ser expresso como produto de dois fatores lineares com coeficientes reais. No entanto, sobre os números complexos \(\mathbb{C}\), a fórmula (3) permanece válida, com \(\sqrt{\Delta}\) interpretado como \(i\sqrt{|\Delta|}\), resultando em um par conjugado de raízes complexas.
 
 
-If \(\Delta \geq 0\), the trinomial in equation (1) can be completely factorised over the real numbers:
+Se \(\Delta \geq 0\), o trinômio da equação (1) pode ser completamente fatorado sobre os números reais:
 
 \[ ax^2 + bx + c = a(x - x_1)(x - x_2) \tag{4} \]
 
-\(x_1\) and \(x_2\) denote the roots specified in equation (3). In the case of a repeated root, this factorisation simplifies to
+\(x_1\) e \(x_2\) denotam as raízes especificadas na equação (3). No caso de raiz dupla, essa fatoração se simplifica para
 
 \[ ax^2 + bx + c = a(x - x_0)^2 \]
 
-The factorisation in equation (4) represents the product form of the trinomial. This form is fundamental for simplifying rational expressions, solving inequalities, and evaluating limits and integrals that involve quadratic denominators.
+A fatoração da equação (4) representa a forma fatorada do trinômio. Essa forma é fundamental para simplificar expressões racionais, resolver inequações e calcular limites e integrais que envolvem denominadores quadráticos.
 
-## Vieta's formulas
+## Relações de Girard
 
-An immediate consequence of equation (4) is that the roots satisfy the following relations, known as Vieta's formulas:
+Uma consequência imediata da equação (4) é que as raízes satisfazem as seguintes relações, conhecidas como relações de Girard:
 
 \[
 \begin{align}
@@ -79,7 +79,7 @@ x_1 x_2 &= \frac{c}{a}
 \tag{5}
 \]
 
-These identities are derived by expanding \(a(x-x_1)(x-x_2)\) and equating coefficients with \(ax^2 + bx + c\). Vieta's formulas are particularly useful because they enable verification of a factorisation without explicitly computing the roots and underpin several factorisation techniques. For example, to factor \(x^2 - 5x + 6\), it is necessary to identify two numbers whose sum is 5 and whose product is 6. We can use this simple scheme to find the numbers that satisfy our constraints.
+Essas identidades são obtidas expandindo \(a(x-x_1)(x-x_2)\) e igualando os coeficientes com \(ax^2 + bx + c\). As relações de Girard são particularmente úteis porque permitem verificar uma fatoração sem calcular explicitamente as raízes e fundamentam várias técnicas de fatoração. Por exemplo, para fatorar \(x^2 - 5x + 6\), é necessário identificar dois números cuja soma seja 5 e cujo produto seja 6. Podemos usar este esquema simples para encontrar os números que satisfazem nossas restrições.
 
 \[
 \begin{array}{rrrr}
@@ -91,19 +91,19 @@ m & n & P & S \\\\ \hline
 \end{array}
 \]
 
-The pair \((2, 3)\) in row 3 satisfies both conditions, thus:
+O par \((2, 3)\) na linha 3 satisfaz ambas as condições, portanto:
 
 \[ x^2 - 5x + 6 = (x - 2)(x - 3) \]
 
-> This mental arithmetic approach is effective whenever the roots are rational.
+> Essa abordagem de cálculo mental é eficaz sempre que as raízes são racionais.
 
-## Example 1
+## Exemplo 1
 
-Factor the trinomial \(3x^2 - 7x + 2\). The first step is to compute the discriminant: \(\Delta = (-7)^2 - 4 \cdot 3 \cdot 2 = 49 - 24 = 25 > 0\). Since \(\Delta > 0\), the trinomial has two distinct real roots, which can be determined using the quadratic formula:
+Fatore o trinômio \(3x^2 - 7x + 2\). O primeiro passo é calcular o discriminante: \(\Delta = (-7)^2 - 4 \cdot 3 \cdot 2 = 49 - 24 = 25 > 0\). Como \(\Delta > 0\), o trinômio tem duas raízes reais distintas, que podem ser determinadas usando a fórmula de Bhaskara:
 
 \[ x_{1,2} = \frac{7 \pm \sqrt{25}}{6} = \frac{7 \pm 5}{6} \]
 
-This calculation yields \(x_1 = 12/6 = 2\) and \(x_2 = 2/6 = 1/3\). The factorisation over \(\mathbb{R}\) is therefore
+Esse cálculo resulta em \(x_1 = 12/6 = 2\) e \(x_2 = 2/6 = 1/3\). A fatoração sobre \(\mathbb{R}\) é, portanto,
 
 \[
 \begin{align}
@@ -112,85 +112,85 @@ This calculation yields \(x_1 = 12/6 = 2\) and \(x_2 = 2/6 = 1/3\). The factoris
 \end{align}
 \]
 
-As a consistency check, Vieta's formulas (5) require that \(x_1 + x_2 = -b/a\) and \(x_1 x_2 = c/a\). Indeed, \(x_1 + x_2 = 2 + 1/3 = 7/3\) and \(x_1 x_2 = 2 \cdot 1/3 = 2/3\), both in agreement with \(-b/a = 7/3\) and \(c/a = 2/3\).
+Como verificação de consistência, as relações de Girard (5) exigem que \(x_1 + x_2 = -b/a\) e \(x_1 x_2 = c/a\). De fato, \(x_1 + x_2 = 2 + 1/3 = 7/3\) e \(x_1 x_2 = 2 \cdot 1/3 = 2/3\), ambos em concordância com \(-b/a = 7/3\) e \(c/a = 2/3\).
 
-The factorisation therefore yields:
+A fatoração resulta, portanto, em:
 \[(x-2)(3x-1)\]
 
-## Perfect square trinomials
+## Trinômios quadrados perfeitos
 
-A trinomial is defined as a perfect square if it can be expressed as the square of a binomial. The two fundamental identities are as follows:
+Um trinômio é definido como quadrado perfeito se puder ser expresso como o quadrado de um binômio. As duas identidades fundamentais são as seguintes:
 
 \[ (a + b)^2 = a^2 + 2ab + b^2 \]
 \[ (a - b)^2 = a^2 - 2ab + b^2 \]
 
-To identify a perfect square trinomial, three conditions must be verified simultaneously: the first and last terms must be perfect squares (such as \(a^2\) and \(b^2\)), and the middle term must be exactly \(\pm 2ab\). If any of these conditions is not satisfied, the trinomial is not a perfect square.
+Para identificar um trinômio quadrado perfeito, três condições devem ser verificadas simultaneamente: o primeiro e o último termos devem ser quadrados perfeitos (como \(a^2\) e \(b^2\)), e o termo do meio deve ser exatamente \(\pm 2ab\). Se qualquer uma dessas condições não for satisfeita, o trinômio não é um quadrado perfeito.
 
-For instance, \(9x^2 - 12x + 4\) satisfies all conditions: \(9x^2 = (3x)^2\), \(4 = 2^2\), and \(12x = 2 \cdot 3x \cdot 2\). Therefore
+Por exemplo, \(9x^2 - 12x + 4\) satisfaz todas as condições: \(9x^2 = (3x)^2\), \(4 = 2^2\) e \(12x = 2 \cdot 3x \cdot 2\). Portanto
 
 \[ 9x^2 - 12x + 4 = (3x - 2)^2 \]
 
-A frequent mistake is to assume that \(x^2 + 4x + 8\) is a perfect square solely because the first term is a perfect square. This is incorrect, as \(8 \neq (2)^2 = 4\). Calculating the discriminant confirms this: \(\Delta = 16 - 32 = -16 < 0\) indicating that the trinomial is irreducible over \(\mathbb{R}\).
+Um erro frequente é supor que \(x^2 + 4x + 8\) é um quadrado perfeito apenas porque o primeiro termo é um quadrado perfeito. Isso está incorreto, pois \(8 \neq (2)^2 = 4\). O cálculo do discriminante confirma isso: \(\Delta = 16 - 32 = -16 < 0\), indicando que o trinômio é irredutível sobre \(\mathbb{R}\).
 
-A perfect square trinomial always has a discriminant \(\Delta = 0\), as its two roots are identical. Conversely, any quadratic trinomial with \(\Delta = 0\) is a perfect square.
+Um trinômio quadrado perfeito sempre tem discriminante \(\Delta = 0\), pois suas duas raízes são idênticas. Reciprocamente, qualquer trinômio quadrático com \(\Delta = 0\) é um quadrado perfeito.
 
 
-For example, determine whether \(4x^2 - 12x + 9\) is a perfect square and factor it. To verify, note that \(4x^2 = (2x)^2\), \(9 = 3^2\), and \(12x = 2 \cdot 2x \cdot 3\). Since all three conditions are satisfied we have:
+Por exemplo, determine se \(4x^2 - 12x + 9\) é um quadrado perfeito e fatore-o. Para verificar, observe que \(4x^2 = (2x)^2\), \(9 = 3^2\) e \(12x = 2 \cdot 2x \cdot 3\). Como as três condições são satisfeitas, temos:
 
 \[ 4x^2 - 12x + 9 = (2x - 3)^2 \]
 
-The discriminant \(\Delta = 144 - 144 = 0\) confirms the presence of a repeated root at \(x_0 = 3/2\).
+O discriminante \(\Delta = 144 - 144 = 0\) confirma a presença de uma raiz dupla em \(x_0 = 3/2\).
 
-## Example 2
+## Exemplo 2
 
-Determine whether the polynomial \(x^2 + x + 1\) is reducible over \(\mathbb{R}\), and identify its complex roots. The discriminant is \(\Delta = 1 - 4 = -3 < 0\). Because \(\Delta < 0\), the polynomial has no real roots and is irreducible over \(\mathbb{R}\). It cannot be expressed as a product of two linear factors with real coefficients.
+Determine se o polinômio \(x^2 + x + 1\) é redutível sobre \(\mathbb{R}\) e identifique suas raízes complexas. O discriminante é \(\Delta = 1 - 4 = -3 < 0\). Como \(\Delta < 0\), o polinômio não tem raízes reais e é irredutível sobre \(\mathbb{R}\). Ele não pode ser expresso como produto de dois fatores lineares com coeficientes reais.
 
-Over \(\mathbb{C}\), the quadratic formula applies with \(\sqrt{\Delta} = i\sqrt{3}\), resulting in a pair of complex conjugate roots:
+Sobre \(\mathbb{C}\), a fórmula de Bhaskara se aplica com \(\sqrt{\Delta} = i\sqrt{3}\), resultando em um par de raízes complexas conjugadas:
 
 \[ x_{1,2} = \frac{-1 \pm i\sqrt{3}}{2} \]
 
-These roots are primitive sixth roots of unity, as they satisfy \(x^6 = 1\) but \(x^k \neq 1\) for \(k = 1, 2, 3, 4, 5\). The factorisation over \(\mathbb{C}[x]\) is therefore given by
+Essas raízes são raízes sextas primitivas da unidade, pois satisfazem \(x^6 = 1\), mas \(x^k \neq 1\) para \(k = 1, 2, 3, 4, 5\). A fatoração sobre \(\mathbb{C}[x]\) é, portanto, dada por
 
 \[ x^2 + x + 1 = \left(x - \frac{-1 + i\sqrt{3}}{2}\right)\left(x - \frac{-1 - i\sqrt{3}}{2}\right) \]
 
-Thus, the trinomial is irreducible over \(\mathbb{R}\), and its two complex roots are:
+Assim, o trinômio é irredutível sobre \(\mathbb{R}\), e suas duas raízes complexas são:
 \[x_1 = \dfrac{-1 + i\sqrt{3}}{2} \quad x_2 = \dfrac{-1 - i\sqrt{3}}{2}\]
 
-## The method of completing the square
+## O método de completar o quadrado
 
-Completing the square is a technique used to rewrite any quadratic trinomial of the form \(ax^2 + bx + c\) as an equivalent expression:
+Completar o quadrado é uma técnica usada para reescrever qualquer trinômio quadrático da forma \(ax^2 + bx + c\) como uma expressão equivalente:
 
  \[a(x - h)^2 + k\]
 
-\(h\) and \(k\) are constants determined by the original coefficients. This form allows for direct identification of the vertex of the corresponding parabola and serves as a fundamental step in deriving the quadratic formula. For a comprehensive discussion, refer to the dedicated page on completing the square.
+\(h\) e \(k\) são constantes determinadas pelos coeficientes originais. Essa forma permite identificar diretamente o vértice da parábola correspondente e serve como passo fundamental na dedução da fórmula de Bhaskara. Para uma discussão abrangente, consulte a página dedicada a completar o quadrado.
 
-## Trinomials reducible to quadratic form
+## Trinômios redutíveis à forma quadrática
 
-Certain higher-degree trinomials may be reduced to quadratic form through an appropriate change of variable. Specifically, a trinomial of the form:
+Certos trinômios de grau superior podem ser reduzidos à forma quadrática por meio de uma mudança de variável apropriada. Especificamente, um trinômio da forma:
 
 \[ ax^{2n} + bx^n + c \]
 
-\(n \geq 2\) is a positive integer, becomes quadratic when the substitution \(t = x^n\) is applied:
+\(n \geq 2\) é um inteiro positivo, torna-se quadrático quando a substituição \(t = x^n\) é aplicada:
 
 \[ at^2 + bt + c \]
 
-The roots \(t_1, t_2\) of the resulting quadratic equation correspond to the roots of the original trinomial, which are obtained by solving \(x^n = t_i\) for each \(i\). The number and type of solutions depend on the value of \(n\) and the sign of each \(t_i\). When \(n = 2\), the trinomial is referred to as a biquadratic trinomial. For example, consider
+As raízes \(t_1, t_2\) da equação do 2º grau resultante correspondem às raízes do trinômio original, que são obtidas resolvendo \(x^n = t_i\) para cada \(i\). O número e o tipo de soluções dependem do valor de \(n\) e do sinal de cada \(t_i\). Quando \(n = 2\), o trinômio é chamado de trinômio biquadrado. Por exemplo, considere
 
 \[ x^4 - 5x^2 + 4 \]
 
-Applying the substitution \(t = x^2\) results in:
+Aplicando a substituição \(t = x^2\), obtém-se:
 
 \[t^2 - 5t + 4 = (t-1)(t-4)\]
 
-So \(t = 1\) or \(t = 4.\)
+Logo, \(t = 1\) ou \(t = 4.\)
 
-Reverting to the original variable, \(x^2 = 1\) yields \(x = \pm 1\), and \(x^2 = 4\) yields \(x = \pm 2\). Thus, the complete factorisation over \(\mathbb{R}\) is:
+Voltando à variável original, \(x^2 = 1\) resulta em \(x = \pm 1\), e \(x^2 = 4\) resulta em \(x = \pm 2\). Assim, a fatoração completa sobre \(\mathbb{R}\) é:
 
 \[ x^4 - 5x^2 + 4 = (x-1)(x+1)(x-2)(x+2) \]
 
-If any value \(t_i\) is negative and \(n\) is even, the equation \(x^n = t_i\) admits no real solutions. In this case, the corresponding factor is irreducible over \(\mathbb{R}\) but splits over \(\mathbb{C}\).
+Se algum valor \(t_i\) for negativo e \(n\) for par, a equação \(x^n = t_i\) não admite soluções reais. Nesse caso, o fator correspondente é irredutível sobre \(\mathbb{R}\), mas se decompõe sobre \(\mathbb{C}\).
 
-The trinomial \(x^4 + x^2 + 1\) serves as a less straightforward example. Substituting \(t = x^2\) yields \(t^2 + t + 1\), which has discriminant \(\Delta = 1 - 4 = -3 < 0\) and is therefore irreducible over \(\mathbb{R}\). However, the original trinomial can be factored over \(\mathbb{R}\) by alternative methods, as shown below:
+O trinômio \(x^4 + x^2 + 1\) serve como um exemplo menos direto. Substituindo \(t = x^2\), obtém-se \(t^2 + t + 1\), que tem discriminante \(\Delta = 1 - 4 = -3 < 0\) e é, portanto, irredutível sobre \(\mathbb{R}\). No entanto, o trinômio original pode ser fatorado sobre \(\mathbb{R}\) por métodos alternativos, como mostrado a seguir:
 
 \[
 \begin{align}
@@ -200,14 +200,14 @@ x^4 + x^2 + 1 &= (x^4 + 2x^2 + 1) - x^2 \\\\[6pt]
 \end{align}
 \]
 
-Each factor is a quadratic trinomial with a negative discriminant, so the factorisation cannot be further refined over \(\mathbb{R}\).
+Cada fator é um trinômio quadrático com discriminante negativo, de modo que a fatoração não pode ser refinada ainda mais sobre \(\mathbb{R}\).
 
-## Irreducibility and complex roots
+## Irredutibilidade e raízes complexas
 
-A quadratic trinomial \(ax^2 + bx + c\) with \(\Delta < 0\) cannot be decomposed into linear factors over \(\mathbb{R}\). Over \(\mathbb{C}\), every quadratic polynomial can be factored completely. The roots form a conjugate pair:
+Um trinômio quadrático \(ax^2 + bx + c\) com \(\Delta < 0\) não pode ser decomposto em fatores lineares sobre \(\mathbb{R}\). Sobre \(\mathbb{C}\), todo polinômio quadrático pode ser fatorado completamente. As raízes formam um par conjugado:
 
 \[ x_{1,2} = \frac{-b \pm i\sqrt{|\Delta|}}{2a} \]
 
-The corresponding factorisation is \(a(x - x_1)(x - x_2)\), which holds in \(\mathbb{C}[x]\). This result follows from the Fundamental Theorem of Algebra, which states that every non-constant polynomial over \(\mathbb{C}\) can be factored completely into linear factors.
+A fatoração correspondente é \(a(x - x_1)(x - x_2)\), que vale em \(\mathbb{C}[x]\). Esse resultado decorre do Teorema Fundamental da Álgebra, que afirma que todo polinômio não constante sobre \(\mathbb{C}\) pode ser fatorado completamente em fatores lineares.
 
-> This irreducibility constitutes a property with significant implications in real analysis and integration theory. Specifically, integrals involving an irreducible quadratic in the denominator necessitate completing the square and substitution, rather than employing partial fractions with real linear factors.
+> Essa irredutibilidade constitui uma propriedade com implicações significativas na análise real e na teoria da integração. Especificamente, integrais que envolvem um quadrático irredutível no denominador exigem completar o quadrado e substituição, em vez de empregar frações parciais com fatores lineares reais.

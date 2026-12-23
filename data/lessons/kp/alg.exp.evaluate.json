@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exponent basics",
-    "section": "Exponent Basics",
+    "label": "Noções básicas de expoentes",
+    "section": "Noções Básicas de Expoentes",
     "subgoals": [
-      "Identify the base and the exponent",
-      "Expand the power",
-      "Simplify the product"
+      "Identificar a base e o expoente",
+      "Expandir a potência",
+      "Simplificar o produto"
     ]
   },
   {
-    "label": "Exponent rules",
-    "section": "Exponent Rules",
+    "label": "Propriedades das potências",
+    "section": "Regras de Expoentes",
     "subgoals": [
-      "Apply the product rule",
-      "Apply the quotient rule",
-      "Apply the power rule"
+      "Aplicar a propriedade do produto",
+      "Aplicar a propriedade do quociente",
+      "Aplicar a propriedade da potência de potência"
     ]
   },
   {
-    "label": "Evaluate powers",
+    "label": "Calcular potências",
     "section": "",
     "subgoals": [
-      "Rewrite with a positive exponent",
-      "Compute the value",
-      "Handle negative bases"
+      "Reescrever com expoente positivo",
+      "Calcular o valor",
+      "Trabalhar com bases negativas"
     ]
   }
 ]

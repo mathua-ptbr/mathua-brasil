@@ -1,29 +1,29 @@
 [
   {
-    "label": "Split into two pairs",
-    "section": "Split into two pairs",
+    "label": "Dividir em dois pares",
+    "section": "Dividir em dois pares",
     "subgoals": [
-      "Group the first two terms and the last two",
-      "Look for a common monomial in each pair",
-      "Reorder terms if the pairs do not match"
+      "Agrupe os dois primeiros termos e os dois últimos",
+      "Procure um monômio comum em cada par",
+      "Reordene os termos se os pares não coincidirem"
     ]
   },
   {
-    "label": "Factor each pair",
-    "section": "Factor each pair",
+    "label": "Fatorar cada par",
+    "section": "Fatorar cada par",
     "subgoals": [
-      "Pull out the greatest common factor of each pair",
-      "Check that both parentheses are identical",
-      "Repair the pairing if they differ"
+      "Coloque em evidência o máximo divisor comum de cada par",
+      "Verifique se os dois parênteses são idênticos",
+      "Corrija o agrupamento se eles forem diferentes"
     ]
   },
   {
-    "label": "Take out the shared binomial",
-    "section": "Take out the shared binomial",
+    "label": "Colocar o binômio comum em evidência",
+    "section": "Colocar o binômio compartilhado em evidência",
     "subgoals": [
-      "Write the shared binomial once",
-      "Combine the two outside factors",
-      "Answer with the factor the question names"
+      "Escreva o binômio comum uma vez",
+      "Combine os dois fatores externos",
+      "Responda com o fator que a questão pede"
     ]
   }
 ]

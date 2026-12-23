@@ -1,94 +1,94 @@
-## Definition
+## Definição
 
-A power function is a function of the form:
+Uma função potência é uma função da forma:
 
 $$f(x) = x^a \qquad a \in \mathbb{R}$$
 
-The exponent $a$ is a fixed real number and the variable is the base. In an exponential function $g(x) = b^x,$ the base $b > 0$ is fixed and the variable $x$ is the exponent. The condition $b \neq 1$ excludes the constant case. For an arbitrary real exponent the power is defined through the natural logarithm and the exponential function:
+O expoente $a$ é um número real fixo e a variável é a base. Em uma função exponencial $g(x) = b^x,$ a base $b > 0$ é fixa e a variável $x$ é o expoente. A condição $b \neq 1$ exclui o caso constante. Para um expoente real arbitrário, a potência é definida por meio do logaritmo natural e da função exponencial:
 
 $$x^a := e^{a\ln x} \qquad x > 0$$
 
-Every power function is defined on the half-line $(0, +\infty),$ regardless of the real exponent. Whether the definition extends to $x \leq 0$ depends on the value of $a.$
+Toda função potência está definida na semirreta $(0, +\infty),$ independentemente do expoente real. Se a definição se estende a $x \leq 0$ depende do valor de $a.$
 
-A constant factor gives the more general form $f(x) = kx^a$ with $k \neq 0.$ Its absolute value $|k|$ rescales the vertical coordinates, and a negative value of $k$ also reflects the graph across the $x$-axis. The domain remains unchanged.
+Um fator constante dá a forma mais geral $f(x) = kx^a$ com $k \neq 0.$ Seu valor absoluto $|k|$ reescala as coordenadas verticais, e um valor negativo de $k$ também reflete o gráfico em relação ao eixo $x.$ O domínio permanece inalterado.
 
-## Domain
+## Domínio
 
-The domain depends on the type of exponent. A rational exponent must first be written in lowest terms as $p/q,$ because the reduced denominator determines whether negative bases are admissible.
+O domínio depende do tipo de expoente. Um expoente racional deve primeiro ser escrito na forma irredutível como $p/q,$ porque o denominador reduzido determina se bases negativas são admissíveis.
 
 [class="table-1 -right"]
 
-| Exponent $a$                                  | Domain                       |
+| Expoente $a$                                  | Domínio                       |
 | :-------------------------------------------- | :--------------------------- |
-| positive integer                              | $\mathbb{R}$                 |
-| negative integer                              | $\mathbb{R} \setminus \{0\}$ |
-| $p/q$ in lowest terms, $q$ odd, $p > 0$       | $\mathbb{R}$                 |
-| $p/q$ in lowest terms, $q$ odd, $p < 0$       | $\mathbb{R} \setminus \{0\}$ |
-| $p/q$ in lowest terms, $q$ even, $p > 0$      | $0, +\infty)$               |
-| $p/q$ in lowest terms, $q$ even, $p < 0$      | $(0, +\infty)$               |
-| [irrational, $a > 0$ | $[0, +\infty)$               |
-| irrational, $a < 0$                           | $(0, +\infty)$               |
+| inteiro positivo                              | $\mathbb{R}$                 |
+| inteiro negativo                              | $\mathbb{R} \setminus \{0\}$ |
+| $p/q$ na forma irredutível, $q$ ímpar, $p > 0$       | $\mathbb{R}$                 |
+| $p/q$ na forma irredutível, $q$ ímpar, $p < 0$       | $\mathbb{R} \setminus \{0\}$ |
+| $p/q$ na forma irredutível, $q$ par, $p > 0$      | $0, +\infty)$               |
+| $p/q$ na forma irredutível, $q$ par, $p < 0$      | $(0, +\infty)$               |
+| [irracional, $a > 0$ | $[0, +\infty)$               |
+| irracional, $a < 0$                           | $(0, +\infty)$               |
 [/class]
 
-The reduction to lowest terms cannot be skipped. The exponents $2/6$ and $1/3$ denote the same rational number, and only the reduced form gives the power at a negative base. Reading the reduced exponent as a cube root gives $(-8)^{1/3} = \sqrt[3]{-8} = -2,$ while reading the unreduced one as $\sqrt[6]{(-8)^2}$ would give 2. The two readings agree for $x \geq 0,$ and the definition of a real power at a negative base uses the reduced fraction. The same caution applies to the radicals treated in irrational functions.
+A redução à forma irredutível não pode ser omitida. Os expoentes $2/6$ e $1/3$ denotam o mesmo número racional, e apenas a forma reduzida dá a potência em uma base negativa. Ler o expoente reduzido como uma raiz cúbica dá $(-8)^{1/3} = \sqrt[3]{-8} = -2,$ enquanto ler o não reduzido como $\sqrt[6]{(-8)^2}$ daria 2. As duas leituras coincidem para $x \geq 0,$ e a definição de uma potência real em uma base negativa usa a fração reduzida. A mesma cautela se aplica aos radicais tratados nas funções irracionais.
 
-The exponent $a = 0$ is a separate case. The identity $x^0 = 1$ holds for every $x \neq 0,$ so the power function reduces to the constant 1 on $\mathbb{R} \setminus \{0\},$ and the value at the origin depends on the convention adopted for $0^0.$
+O expoente $a = 0$ é um caso separado. A identidade $x^0 = 1$ vale para todo $x \neq 0,$ então a função potência se reduz à constante 1 em $\mathbb{R} \setminus \{0\},$ e o valor na origem depende da convenção adotada para $0^0.$
 
-## Even natural exponents
+## Expoentes naturais pares
 
-Let $f(x) = x^n$ with $n$ an even positive integer. The domain is $\mathbb{R}$ and the range is $0, +\infty),$ since an even power of a real number is never negative.
+Seja $f(x) = x^n$ com $n$ um inteiro positivo par. O domínio é $\mathbb{R}$ e a imagem é $0, +\infty),$ pois uma potência par de um número real nunca é negativa.
 
-![An even exponent gives a graph symmetric about the $y$-axis, with minimum at the origin.](/diagrams/algebrica/power-function-1.svg)
+![Um expoente par dá um gráfico simétrico em relação ao eixo $y$, com mínimo na origem.](/diagrams/algebrica/power-function-1.svg)
 
-+ Domain: $\mathbb{R}$
-+ Range: $0, +\infty)$
-+ The function is [even, so its graph is symmetric about the $y$-axis.
-+ Monotonicity: strictly decreasing on $(-\infty, 0]$ and strictly increasing on $0, +\infty)$
-+ The origin is the [minimum point, with $f(0) = 0.$
-+ The graph is convex over $\mathbb{R}.$
-+ The function is continuous and differentiable over $\mathbb{R}.$
++ Domínio: $\mathbb{R}$
++ Imagem: $0, +\infty)$
++ A função é [par, então seu gráfico é simétrico em relação ao eixo $y$.
++ Monotonicidade: estritamente decrescente em $(-\infty, 0]$ e estritamente crescente em $0, +\infty)$
++ A origem é o [ponto de mínimo, com $f(0) = 0.$
++ O gráfico é convexo em $\mathbb{R}.$
++ A função é contínua e diferenciável em $\mathbb{R}.$
 
-The limits at the two ends of the domain coincide:
+Os limites nas duas extremidades do domínio coincidem:
 
 $$\lim_{x \to -\infty} x^n = \lim_{x \to +\infty} x^n = +\infty$$
 
-Every graph of this family passes through $(-1, 1),$ $(0, 0)$ and $(1, 1).$ If $m > n$ are even positive integers, then $x^m < x^n$ for $0 < |x| < 1,$ while $x^m > x^n$ for $|x| > 1.$ The case $n = 2$ is the parabola $y = x^2.$
+Todo gráfico dessa família passa por $(-1, 1),$ $(0, 0)$ e $(1, 1).$ Se $m > n$ são inteiros positivos pares, então $x^m < x^n$ para $0 < |x| < 1,$ enquanto $x^m > x^n$ para $|x| > 1.$ O caso $n = 2$ é a parábola $y = x^2.$
 
-An even power is not injective on $\mathbb{R},$ because $f(-x) = f(x).$ Restricted to $0, +\infty)$ it becomes a bijection onto $[0, +\infty),$ and its [inverse there is the root $y = \sqrt[n]{x}.$
+Uma potência par não é injetora em $\mathbb{R},$ porque $f(-x) = f(x).$ Restrita a $0, +\infty)$ ela se torna uma bijeção sobre $[0, +\infty),$ e sua [inversa ali é a raiz $y = \sqrt[n]{x}.$
 
-## Odd natural exponents
+## Expoentes naturais ímpares
 
-Let $f(x) = x^n$ with $n$ an odd integer greater than one. The exponent $n = 1$ gives the identity function $y = x,$ whose graph is the bisector of the first and third quadrants.
+Seja $f(x) = x^n$ com $n$ um inteiro ímpar maior que um. O expoente $n = 1$ dá a função identidade $y = x,$ cujo gráfico é a bissetriz do primeiro e do terceiro quadrantes.
 
 ![](/diagrams/algebrica/power-function-2.svg)
 
-+ Domain: $\mathbb{R}$
-+ Range: $\mathbb{R}$
-+ The function is odd, so its graph is symmetric about the origin.
-+ Monotonicity: strictly increasing over $\mathbb{R}$
-+ The function is bijective from $\mathbb{R}$ to $\mathbb{R}.$
-+ The graph is concave on $(-\infty, 0]$ and convex on $0, +\infty).$
-+ The origin is an inflection point with horizontal tangent.
++ Domínio: $\mathbb{R}$
++ Imagem: $\mathbb{R}$
++ A função é ímpar, então seu gráfico é simétrico em relação à origem.
++ Monotonicidade: estritamente crescente em $\mathbb{R}$
++ A função é bijetora de $\mathbb{R}$ em $\mathbb{R}.$
++ O gráfico é côncavo em $(-\infty, 0]$ e convexo em $0, +\infty).$
++ A origem é um ponto de inflexão com tangente horizontal.
 
-The limits at the two ends of the domain have opposite signs:
+Os limites nas duas extremidades do domínio têm sinais opostos:
 
 $$\lim_{x \to -\infty} x^n = -\infty \qquad \lim_{x \to +\infty} x^n = +\infty$$
 
-Since $n - 1$ is even and positive, the derivative $nx^{n-1}$ is positive on both sides of the origin and vanishes at the origin. Thus the origin is a [stationary point but not an extremum. Since the function is a bijection from $\mathbb{R}$ onto $\mathbb{R},$ its inverse $y = \sqrt[n]{x}$ is defined on the whole line, unlike the even case.
+Como $n - 1$ é par e positivo, a derivada $nx^{n-1}$ é positiva em ambos os lados da origem e se anula na origem. Assim, a origem é um [ponto estacionário, mas não um extremo. Como a função é uma bijeção de $\mathbb{R}$ sobre $\mathbb{R},$ sua inversa $y = \sqrt[n]{x}$ está definida em toda a reta, ao contrário do caso par.
 
-## Negative integer exponents
+## Expoentes inteiros negativos
 
-Let $f(x) = x^{-n} = 1/x^n$ with $n$ a positive integer. Since the denominator vanishes at the origin, the domain is $\mathbb{R} \setminus \{0\}.$ The function has no zeros because its numerator is 1.
+Seja $f(x) = x^{-n} = 1/x^n$ com $n$ um inteiro positivo. Como o denominador se anula na origem, o domínio é $\mathbb{R} \setminus \{0\}.$ A função não tem zeros porque seu numerador é 1.
 
 ![](/diagrams/algebrica/power-function-3.svg)
 
-The function $x^{-n}$ has the same parity as $x^n,$ because $(-x)^{-n} = (-1)^n x^{-n}.$ When $n$ is even the function is even, its range is $(0, +\infty),$ and the two branches both lie above the $x$-axis. The function increases on $(-\infty, 0)$ and decreases on $(0, +\infty),$ and both branches are convex. When $n$ is odd the function is odd, its range is $\mathbb{R} \setminus \{0\},$ and the branches occupy opposite quadrants. The function decreases on each branch, and it is concave on $(-\infty, 0)$ and convex on $(0, +\infty).$
+A função $x^{-n}$ tem a mesma paridade que $x^n,$ porque $(-x)^{-n} = (-1)^n x^{-n}.$ Quando $n$ é par, a função é par, sua imagem é $(0, +\infty),$ e os dois ramos ficam ambos acima do eixo $x.$ A função é crescente em $(-\infty, 0)$ e decrescente em $(0, +\infty),$ e ambos os ramos são convexos. Quando $n$ é ímpar, a função é ímpar, sua imagem é $\mathbb{R} \setminus \{0\},$ e os ramos ocupam quadrantes opostos. A função é decrescente em cada ramo, e é côncava em $(-\infty, 0)$ e convexa em $(0, +\infty).$
 
-> A function that decreases on each branch need not be decreasing on its disconnected domain. The function $f(x) = 1/x$ decreases on $(-\infty, 0)$ and on $(0, +\infty),$ yet $-1 < 1$ while $f(-1) = -1 < 1 = f(1).$ A decreasing function must reverse every inequality between points of its domain, but $1/x$ does not reverse this inequality for points on different branches.
+> Uma função que é decrescente em cada ramo não precisa ser decrescente em seu domínio desconexo. A função $f(x) = 1/x$ é decrescente em $(-\infty, 0)$ e em $(0, +\infty),$ mas $-1 < 1$ enquanto $f(-1) = -1 < 1 = f(1).$ Uma função decrescente deve inverter toda desigualdade entre pontos de seu domínio, mas $1/x$ não inverte essa desigualdade para pontos em ramos diferentes.
 
-The case $n = 1$ gives $y = 1/x,$ the rectangular hyperbola of equation $xy = 1.$ It is the basic model of a simple pole in the study of rational functions.
+O caso $n = 1$ dá $y = 1/x,$ a hipérbole retangular de equação $xy = 1.$ Ela é o modelo básico de um polo simples no estudo das funções racionais.
 
-The limits that determine the asymptotes are:
+Os limites que determinam as assíntotas são:
 
 $$
 \begin{align}
@@ -97,53 +97,53 @@ $$
 \end{align}
 $$
 
-The line $x = 0$ is a vertical asymptote and the line $y = 0$ is a horizontal asymptote. The one-sided limit at the origin from the left equals $+\infty$ when $n$ is even and $-\infty$ when $n$ is odd.
+A reta $x = 0$ é uma assíntota vertical e a reta $y = 0$ é uma assíntota horizontal. O limite lateral na origem pela esquerda é igual a $+\infty$ quando $n$ é par e a $-\infty$ quando $n$ é ímpar.
 
-## Rational and real exponents
+## Expoentes racionais e reais
 
-On the half-line $(0, +\infty)$ the power $x^a$ is defined for every real exponent. All the graphs pass through $(1, 1),$ since $1^a = 1$ for every $a.$
+Na semirreta $(0, +\infty)$ a potência $x^a$ está definida para todo expoente real. Todos os gráficos passam por $(1, 1),$ pois $1^a = 1$ para todo $a.$
 
 ![](/diagrams/algebrica/power-function-4.svg)
 
-The sign of the exponent controls the monotonicity, and the limits at the two ends of the half-line follow from $x^a = e^{a\ln x}$:
+O sinal do expoente controla a monotonicidade, e os limites nas duas extremidades da semirreta decorrem de $x^a = e^{a\ln x}$:
 
 $$
 \lim_{x \to 0^{+}} x^{a} =
 \begin{cases}
-0 & \text{if } a > 0 \\[6pt]
-+\infty & \text{if } a < 0
+0 & \text{se } a > 0 \\[6pt]
++\infty & \text{se } a < 0
 \end{cases}
 \qquad
 \lim_{x \to +\infty} x^{a} =
 \begin{cases}
-+\infty & \text{if } a > 0 \\[6pt]
-0 & \text{if } a < 0
++\infty & \text{se } a > 0 \\[6pt]
+0 & \text{se } a < 0
 \end{cases}
 $$
 
-For $a > 0$ the function increases from 0 to $+\infty$ and extends continuously to $x = 0$ by setting $0^a = 0.$ For $a < 0$ it decreases from $+\infty$ to 0. For $a = 0$ it is constant.
+Para $a > 0$ a função cresce de 0 a $+\infty$ e se estende continuamente a $x = 0$ definindo $0^a = 0.$ Para $a < 0$ ela decresce de $+\infty$ a 0. Para $a = 0$ ela é constante.
 
-Two exponents can be compared at a fixed base. If $a < b,$ then
+Dois expoentes podem ser comparados em uma base fixa. Se $a < b,$ então
 
-$$x^{a} > x^{b} \quad \text{for } 0 < x < 1, \qquad x^{a} < x^{b} \quad \text{for } x > 1$$
+$$x^{a} > x^{b} \quad \text{para } 0 < x < 1, \qquad x^{a} < x^{b} \quad \text{para } x > 1$$
 
-The order reverses as $x$ passes through 1 because $x^{b}/x^{a} = x^{b-a}$ with $b - a > 0,$ and a positive power of $x$ is smaller than 1 when $0 < x < 1$ and larger than 1 when $x > 1.$
+A ordem se inverte quando $x$ passa por 1 porque $x^{b}/x^{a} = x^{b-a}$ com $b - a > 0,$ e uma potência positiva de $x$ é menor que 1 quando $0 < x < 1$ e maior que 1 quando $x > 1.$
 
-For $0 < a < 1,$ the graph is concave, while for $a > 1$ it is convex. The square root $y = x^{1/2}$ belongs to the first group and $y = x^{2}$ to the second. The two curves are reflections of each other across the bisector $y = x,$ since they are mutually inverse on $0, +\infty).$
+Para $0 < a < 1,$ o gráfico é côncavo, enquanto para $a > 1$ ele é convexo. A raiz quadrada $y = x^{1/2}$ pertence ao primeiro grupo e $y = x^{2}$ ao segundo. As duas curvas são reflexões uma da outra em relação à bissetriz $y = x,$ pois são mutuamente inversas em $0, +\infty).$
 
-## Symmetry
+## Simetria
 
-For an integer exponent $n,$ we have
+Para um expoente inteiro $n,$ temos
 
 $$(-x)^{n} = (-1)^{n}x^{n}$$
 
-The factor $(-1)^n$ equals 1 for even $n$ and $-1$ for odd $n,$ so $x^n$ is an [even function exactly when $n$ is even and an odd function exactly when $n$ is odd.
+O fator $(-1)^n$ é igual a 1 para $n$ par e a $-1$ para $n$ ímpar, então $x^n$ é uma [função par exatamente quando $n$ é par e uma função ímpar exatamente quando $n$ é ímpar.
 
-A rational exponent $p/q$ in lowest terms with $q$ odd admits negative bases, and the same computation applies with $(-1)^{p/q} = (-1)^{p}.$ The function is even when $p$ is even and odd when $p$ is odd. When $q$ is even, or when the exponent is irrational, the domain contains no negative number and the question of symmetry does not arise.
+Um expoente racional $p/q$ na forma irredutível com $q$ ímpar admite bases negativas, e o mesmo cálculo se aplica com $(-1)^{p/q} = (-1)^{p}.$ A função é par quando $p$ é par e ímpar quando $p$ é ímpar. Quando $q$ é par, ou quando o expoente é irracional, o domínio não contém nenhum número negativo e a questão da simetria não se coloca.
 
-## Derivative
+## Derivada
 
-On $(0, +\infty)$ the derivative formula holds for every real exponent. Writing $x^a = e^{a\ln x}$ and applying the chain rule gives
+Em $(0, +\infty)$ a fórmula da derivada vale para todo expoente real. Escrevendo $x^a = e^{a\ln x}$ e aplicando a regra da cadeia, obtemos
 
 $$
 \begin{align}
@@ -153,61 +153,61 @@ $$
 \end{align}
 $$
 
-For positive integer exponents the formula holds on $\mathbb{R},$ while for negative integer exponents it holds on $\mathbb{R} \setminus \{0\}.$ For $a = 0,$ the derivative is zero wherever the function is defined. For $a \neq 0,$ the derivative is a constant multiple of the power function with exponent $a - 1.$
+Para expoentes inteiros positivos a fórmula vale em $\mathbb{R},$ enquanto para expoentes inteiros negativos ela vale em $\mathbb{R} \setminus \{0\}.$ Para $a = 0,$ a derivada é zero onde quer que a função esteja definida. Para $a \neq 0,$ a derivada é um múltiplo constante da função potência com expoente $a - 1.$
 
-The second derivative determines the concavity on the half-line:
+A segunda derivada determina a concavidade na semirreta:
 
 $$\frac{d^{2}}{dx^{2}}x^{a} = a(a-1)x^{a-2}$$
 
-Since $x^{a-2} > 0$ for $x > 0,$ the sign of the second derivative is the sign of $a(a-1).$ The product is positive for $a < 0$ and for $a > 1,$ where the graph is convex, and negative for $0 < a < 1,$ where the graph is concave. The exponents $a = 0$ and $a = 1$ give straight lines, whose second derivative vanishes.
+Como $x^{a-2} > 0$ para $x > 0,$ o sinal da segunda derivada é o sinal de $a(a-1).$ O produto é positivo para $a < 0$ e para $a > 1,$ onde o gráfico é convexo, e negativo para $0 < a < 1,$ onde o gráfico é côncavo. Os expoentes $a = 0$ e $a = 1$ dão retas, cuja segunda derivada se anula.
 
-The first derivative also describes the graph near the origin when $a > 0.$ As $x \to 0^{+},$ the quantity $ax^{a-1}$ tends to 0 for $a > 1$ and to $+\infty$ for $0 < a < 1.$ The graph therefore meets the origin with a horizontal tangent in the first case and with a vertical half-tangent in the second. In the second case the right difference quotient diverges, so the continuous extension has a point of non-differentiability at the origin.
+A primeira derivada também descreve o gráfico próximo da origem quando $a > 0.$ Quando $x \to 0^{+},$ a quantidade $ax^{a-1}$ tende a 0 para $a > 1$ e a $+\infty$ para $0 < a < 1.$ O gráfico, portanto, encontra a origem com tangente horizontal no primeiro caso e com semirreta tangente vertical no segundo. No segundo caso, o quociente de diferenças à direita diverge, então a extensão contínua tem um ponto de não diferenciabilidade na origem.
 
 ## Integral
 
-For $a \neq -1,$ differentiating $x^{a+1}/(a+1)$ gives $x^a.$ Hence the indefinite integral on $(0, +\infty)$ is:
+Para $a \neq -1,$ derivar $x^{a+1}/(a+1)$ dá $x^a.$ Logo, a integral indefinida em $(0, +\infty)$ é:
 
 $$\int x^{a} \ dx = \frac{x^{a+1}}{a+1} + c \qquad a \neq -1$$
 
-When $a = -1,$ the denominator in the preceding expression vanishes. The primitive in that case is the logarithm:
+Quando $a = -1,$ o denominador na expressão anterior se anula. A primitiva nesse caso é o logaritmo:
 
 $$\int \frac{1}{x} \ dx = \ln|x| + c$$
 
-## Comparison of growth rates
+## Comparação de taxas de crescimento
 
-Two power functions with positive exponents both diverge at infinity, and the function with the larger exponent grows faster. For $0 < a < b$:
+Duas funções potência com expoentes positivos divergem ambas no infinito, e a função com o maior expoente cresce mais rápido. Para $0 < a < b$:
 
 $$\lim_{x \to +\infty}\frac{x^{a}}{x^{b}} = \lim_{x \to +\infty}x^{a-b} = 0$$
 
-The quotient is a power with negative exponent, so it tends to zero, which means $x^a$ is negligible with respect to $x^b.$ Positive powers can also be compared with logarithmic and exponential functions. For every $a > 0$ and every $c > 1$:
+O quociente é uma potência com expoente negativo, então tende a zero, o que significa que $x^a$ é desprezível em relação a $x^b.$ Potências positivas também podem ser comparadas com funções logarítmicas e exponenciais. Para todo $a > 0$ e todo $c > 1$:
 
 $$\ln x = o(x^{a}) \qquad x^{a} = o(c^{x}) \qquad x \to +\infty$$
 
-A logarithm grows more slowly than every positive power, and every positive power grows more slowly than every exponential with base greater than one.
+Um logaritmo cresce mais lentamente que toda potência positiva, e toda potência positiva cresce mais lentamente que toda exponencial com base maior que um.
 
-## Power function and exponential function
+## Função potência e função exponencial
 
-Power and exponential functions have different scaling laws. For a power function on $(0, +\infty),$ multiplying the input by a factor $\lambda > 0$ multiplies the output by a factor that depends on $\lambda$ alone:
+Funções potência e funções exponenciais têm leis de escala diferentes. Para uma função potência em $(0, +\infty),$ multiplicar a entrada por um fator $\lambda > 0$ multiplica a saída por um fator que depende apenas de $\lambda$:
 
 $$f(\lambda x) = (\lambda x)^{a} = \lambda^{a}f(x)$$
 
-For an exponential function $g(x) = c^x$ with $c > 0$ and $c \neq 1,$ adding $h$ to the input multiplies the output by $c^h$:
+Para uma função exponencial $g(x) = c^x$ com $c > 0$ e $c \neq 1,$ somar $h$ à entrada multiplica a saída por $c^h$:
 
 $$g(x + h) = c^{x+h} = c^{h}g(x)$$
 
-A power function turns a fixed ratio of inputs into a fixed ratio of outputs, while an exponential function turns a fixed difference of inputs into a fixed ratio of outputs. The area of a square as a function of the length of its side is a power law, while a population that multiplies by a fixed factor over equal intervals obeys an exponential law.
+Uma função potência transforma uma razão fixa de entradas em uma razão fixa de saídas, enquanto uma função exponencial transforma uma diferença fixa de entradas em uma razão fixa de saídas. A área de um quadrado em função do comprimento de seu lado é uma lei de potência, enquanto uma população que se multiplica por um fator fixo em intervalos iguais obedece a uma lei exponencial.
 
-## Example
+## Exemplo
 
-We study the function
+Estudamos a função
 
 $$f(x) = x^{5/3} = \sqrt[3]{x^{5}}$$
 
-The exponent $5/3$ is in lowest terms with odd denominator and positive numerator, so the domain is $\mathbb{R}.$ The numerator is odd, hence $f$ is an odd function and its graph is symmetric about the origin. The only zero is $x = 0.$
+O expoente $5/3$ está na forma irredutível com denominador ímpar e numerador positivo, então o domínio é $\mathbb{R}.$ O numerador é ímpar, logo $f$ é uma função ímpar e seu gráfico é simétrico em relação à origem. O único zero é $x = 0.$
 
 - - -
 
-For $x \neq 0,$ we have $f(x) = x\sqrt[3]{x^2},$ and the product rule and chain rule give
+Para $x \neq 0,$ temos $f(x) = x\sqrt[3]{x^2},$ e a regra do produto e a regra da cadeia dão
 
 $$
 \begin{align}
@@ -217,28 +217,28 @@ f'(x) &= \sqrt[3]{x^2} + \frac{2x^2}{3(x^2)^{2/3}} \\[6pt]
 \end{align}
 $$
 
-The cube root of a square is positive for every $x \neq 0,$ so $f'$ is positive on both half-lines. At the origin the difference quotient is
+A raiz cúbica de um quadrado é positiva para todo $x \neq 0,$ então $f'$ é positiva em ambas as semirretas. Na origem, o quociente de diferenças é
 
 $$f'(0) = \lim_{h \to 0}\frac{h^{5/3}}{h} = \lim_{h \to 0}h^{2/3} = 0$$
 
-The graph therefore has a horizontal tangent at the origin. The function is strictly increasing on each half-line, and $f(x) < 0$ for $x < 0,$ while $f(0) = 0$ and $f(x) > 0$ for $x > 0.$ These facts show that $f$ is strictly increasing over $\mathbb{R}.$ Since the derivative does not change sign, the origin is a stationary point but not an extremum.
+O gráfico, portanto, tem tangente horizontal na origem. A função é estritamente crescente em cada semirreta, e $f(x) < 0$ para $x < 0,$ enquanto $f(0) = 0$ e $f(x) > 0$ para $x > 0.$ Esses fatos mostram que $f$ é estritamente crescente em $\mathbb{R}.$ Como a derivada não muda de sinal, a origem é um ponto estacionário, mas não um extremo.
 
 - - -
 
-For $x \neq 0,$ the second derivative is
+Para $x \neq 0,$ a segunda derivada é
 
 $$f''(x) = \frac{10}{9}x^{-1/3} = \frac{10}{9\sqrt[3]{x}}$$
 
-It is negative for $x < 0$ and positive for $x > 0,$ so the graph is concave on $(-\infty, 0)$ and convex on $(0, +\infty).$ The second derivative is undefined at $x = 0,$ but its sign changes there, so the origin is an inflection point with horizontal tangent.
+Ela é negativa para $x < 0$ e positiva para $x > 0,$ então o gráfico é côncavo em $(-\infty, 0)$ e convexo em $(0, +\infty).$ A segunda derivada não está definida em $x = 0,$ mas seu sinal muda ali, então a origem é um ponto de inflexão com tangente horizontal.
 
 - - -
 
-The limits at the ends of the domain are
+Os limites nas extremidades do domínio são
 
 $$\lim_{x \to -\infty}f(x) = -\infty \qquad \lim_{x \to +\infty}f(x) = +\infty$$
 
-Since $f$ is continuous, these limits and the intermediate value theorem show that its range is $\mathbb{R}.$ The function is strictly increasing, so it is a bijection from $\mathbb{R}$ onto $\mathbb{R}.$ Its inverse is the power function with reciprocal exponent:
+Como $f$ é contínua, esses limites e o teorema do valor intermediário mostram que sua imagem é $\mathbb{R}.$ A função é estritamente crescente, então é uma bijeção de $\mathbb{R}$ sobre $\mathbb{R}.$ Sua inversa é a função potência com expoente recíproco:
 
 $$f^{-1}(x) = x^{3/5}$$
 
-Since $x^{5/3}/x = x^{2/3}$ tends to $+\infty$ as $x \to \pm\infty,$ the graph has no oblique asymptote. The endpoint limits above also rule out horizontal asymptotes.
+Como $x^{5/3}/x = x^{2/3}$ tende a $+\infty$ quando $x \to \pm\infty,$ o gráfico não tem assíntota oblíqua. Os limites nas extremidades acima também descartam assíntotas horizontais.

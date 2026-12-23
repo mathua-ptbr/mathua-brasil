@@ -1,16 +1,16 @@
 [
   {
-    "label": "Row operations",
-    "section": "What is Gaussian elimination",
+    "label": "Operações com linhas",
+    "section": "O que é a eliminação de Gauss",
     "subgoals": [
-      "Write the augmented matrix",
-      "Swap, scale, and add rows",
-      "Aim for one variable fewer per step"
+      "Escrever a matriz aumentada",
+      "Trocar, multiplicar e somar linhas",
+      "Buscar uma variável a menos a cada passo"
     ],
     "visual": {
       "type": "linalg.elimination",
-      "title": "Each operation keeps every solution",
-      "caption": "Step through the elimination. Every row operation replaces one equation by a combination of both, which is why the pair of values that solves the system survives a change that rewrites the equations.",
+      "title": "Cada operação preserva todas as soluções",
+      "caption": "Percorra a eliminação passo a passo. Cada operação com linhas substitui uma equação por uma combinação das duas, e é por isso que o par de valores que resolve o sistema sobrevive a uma mudança que reescreve as equações.",
       "params": {
         "rows": [
           [
@@ -26,33 +26,33 @@
         ]
       },
       "predict": {
-        "question": "After replacing R2 by R2 + R1, how many solutions does the new system have?",
+        "question": "Depois de substituir R2 por R2 + R1, quantas soluções tem o novo sistema?",
         "options": [
-          "One, the same solution as before",
-          "Two",
-          "None: the equations changed"
+          "Uma, a mesma solução de antes",
+          "Duas",
+          "Nenhuma: as equações mudaram"
         ],
         "answer": 0,
-        "explain": "Adding a multiple of one equation to another is reversible, so it cannot create or destroy a solution."
+        "explain": "Somar um múltiplo de uma equação a outra é reversível, então não pode criar nem destruir uma solução."
       }
     }
   },
   {
-    "label": "Eliminate in order",
-    "section": "The process involves the following steps:",
+    "label": "Eliminar em ordem",
+    "section": "O processo envolve as seguintes etapas:",
     "subgoals": [
-      "Clear x_1 below the first row",
-      "Clear x_2 below the second row",
-      "Back-substitute from the last row"
+      "Zerar x_1 abaixo da primeira linha",
+      "Zerar x_2 abaixo da segunda linha",
+      "Fazer substituição regressiva a partir da última linha"
     ]
   },
   {
-    "label": "Worked 3x3 system",
-    "section": "Example",
+    "label": "Sistema 3x3 resolvido",
+    "section": "Exemplo",
     "subgoals": [
-      "Read the triangular form",
-      "Solve for the last variable first",
-      "Substitute back up the rows"
+      "Ler a forma triangular",
+      "Resolver primeiro a última variável",
+      "Substituir de volta para cima nas linhas"
     ]
   }
 ]

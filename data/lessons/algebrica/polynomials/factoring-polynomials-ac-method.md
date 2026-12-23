@@ -1,148 +1,148 @@
-# Factoring Polynomials: AC Method
+# Fatoração de Polinômios: Método AC
 
 
-## Introduction
+## Introdução
 
-A trinomial of the form \( ax^2 + bx + c \), where \( a, b, c \in \mathbb{Z} \) and \( a \neq 0 \), is considered factorable over \( \mathbb{Z} \) if it can be written as the product of two linear polynomials with integer coefficients. Specifically, this occurs if there exist integers \( p, q, r, s \) such that:
+Um trinômio da forma \( ax^2 + bx + c \), em que \( a, b, c \in \mathbb{Z} \) e \( a \neq 0 \), é considerado fatorável sobre \( \mathbb{Z} \) se puder ser escrito como o produto de dois polinômios lineares com coeficientes inteiros. Especificamente, isso ocorre se existirem inteiros \( p, q, r, s \) tais que:
 
 \[ ax^2 + bx + c = (px + q)(rx + s) \]
 
-Expanding the right-hand side results in \( pr \cdot x^2 + (ps + qr)x + qs \), which leads to the identities:
+Expandindo o lado direito, obtém-se \( pr \cdot x^2 + (ps + qr)x + qs \), o que leva às identidades:
 
 \[\begin{align}
-a &= pr \\\\[6pt]
-b &= ps + qr \\\\[6pt]
+a &= pr \\[6pt]
+b &= ps + qr \\[6pt]
 c &= qs
 \end{align}\]
 
-The AC method exploits the multiplicative relationships among these constraints. Notably:
+O método AC explora as relações multiplicativas entre essas restrições. Notavelmente:
 
 \[ ac = pr \cdot qs = (ps)(qr) \]
 
-while simultaneously \( b = ps + qr \). Defining \( m = ps \) and \( n = qr \), the problem reduces to finding two integers satisfying:
+ao mesmo tempo que \( b = ps + qr \). Definindo \( m = ps \) e \( n = qr \), o problema se reduz a encontrar dois inteiros que satisfaçam:
 
 \[\begin{align}
-mn &= ac \\\\[6pt]
+mn &= ac \\[6pt]
 m + n &= b
 \end{align}\]
 
-The existence of such a pair \( (m, n) \) is both necessary and sufficient for the trinomial to be factorable over \( \mathbb{Z} \). If no such integer pair exists, the trinomial is irreducible over \( \mathbb{Z} \), though it may still admit a factorization over \( \mathbb{Q} \) or \( \mathbb{R} \), depending on the sign of the discriminant \( b^2 - 4ac \).
+A existência de tal par \( (m, n) \) é condição necessária e suficiente para que o trinômio seja fatorável sobre \( \mathbb{Z} \). Se tal par de inteiros não existir, o trinômio é irredutível sobre \( \mathbb{Z} \), embora ainda possa admitir uma fatoração sobre \( \mathbb{Q} \) ou \( \mathbb{R} \), dependendo do sinal do discriminante \( b^2 - 4ac \).
 
-## The method
+## O método
 
-Consider a trinomial with integer coefficients in the standard form:
+Considere um trinômio com coeficientes inteiros na forma padrão:
 \[ ax^2 + bx + c \]
 
-The procedure is as follows. Compute the product \( ac \). Then identify integers \( m \) and \( n \), if they exist, such that \( mn = ac \) and \( m + n = b \). This amounts to enumerating the integer divisor pairs of \( ac \) and verifying which pair satisfies the sum condition. Once suitable values have been found, rewrite the middle term by splitting \( bx \) into \( mx + nx \):
+O procedimento é o seguinte. Calcule o produto \( ac \). Em seguida, identifique os inteiros \( m \) e \( n \), se existirem, tais que \( mn = ac \) e \( m + n = b \). Isso equivale a enumerar os pares de divisores inteiros de \( ac \) e verificar qual par satisfaz a condição de soma. Uma vez encontrados valores adequados, reescreva o termo do meio, dividindo \( bx \) em \( mx + nx \):
 
 \[ ax^2 + bx + c = ax^2 + mx + nx + c \]
 
-Group the terms into pairs and factor out the greatest common divisor from each group:
+Agrupe os termos em pares e coloque em evidência o máximo divisor comum de cada grupo:
 
 \[ ax^2 + mx + nx + c = (ax^2 + mx) + (nx + c) \]
 
-Each group yields a monomial factor, and the two resulting expressions share a common linear binomial. Extracting that common factor gives the complete factorisation of the trinomial as a product of two linear polynomials.
+Cada grupo produz um fator monomial, e as duas expressões resultantes compartilham um binômio linear comum. Colocando esse fator comum em evidência, obtém-se a fatoração completa do trinômio como produto de dois polinômios lineares.
 
-The two possible orderings of the pair, \( (m, n) \) and \( (n, m) \), result in different intermediate groupings but necessarily produce the same factorisation, since the product \( (px + q)(rx + s) \) is invariant under exchange of its factors.
+As duas ordenações possíveis do par, \( (m, n) \) e \( (n, m) \), resultam em agrupamentos intermediários diferentes, mas necessariamente produzem a mesma fatoração, pois o produto \( (px + q)(rx + s) \) é invariante sob a troca de seus fatores.
 
 
-In summary, the procedure reduces to the following steps:
+Em resumo, o procedimento se reduz aos seguintes passos:
 
-- Compute \( ac \).
-- List the integer divisor pairs of \( ac \).
-- Identify the pair \( (m, n) \) whose sum equals \( b \).
-- Rewrite the middle term as \( mx + nx \).
-- Factor by grouping to extract the common linear binomial.
-## Example 1
+- Calcule \( ac \).
+- Liste os pares de divisores inteiros de \( ac \).
+- Identifique o par \( (m, n) \) cuja soma é igual a \( b \).
+- Reescreva o termo do meio como \( mx + nx \).
+- Fatore por agrupamento para extrair o binômio linear comum.
+## Exemplo 1
 
-Consider the trinomial \( 2x^2 + 7x + 3 \). In this case, \( a = 2 \), \( b = 7 \), and \( c = 3 \), so \( ac = 6 \). The task is to find integers \( m \) and \( n \) such that \( mn = 6 \) and \( m + n = 7 \). The integer pairs \( (m, n) \) with \( mn = 6 \), listed by absolute value, are:
+Considere o trinômio \( 2x^2 + 7x + 3 \). Nesse caso, \( a = 2 \), \( b = 7 \) e \( c = 3 \), logo \( ac = 6 \). A tarefa é encontrar inteiros \( m \) e \( n \) tais que \( mn = 6 \) e \( m + n = 7 \). Os pares de inteiros \( (m, n) \) com \( mn = 6 \), listados em valor absoluto, são:
 
-\[ \begin{array}{rrrr} m & n & mn & m+n \\\\ \hline 1 & 6 & 6 & 7 \\\\ 2 & 3 & 6 & 5 \\\\ -1 & -6 & 6 & -7 \\\\ -2 & -3 & 6 & -5 \end{array} \]
+\[ \begin{array}{rrrr} m & n & mn & m+n \\ \hline 1 & 6 & 6 & 7 \\ 2 & 3 & 6 & 5 \\ -1 & -6 & 6 & -7 \\ -2 & -3 & 6 & -5 \end{array} \]
 
-The pair \( (m, n) = (1, 6) \) satisfies both conditions. The trinomial can therefore be rewritten as
+O par \( (m, n) = (1, 6) \) satisfaz ambas as condições. O trinômio pode, portanto, ser reescrito como
 
 \[ 2x^2 + 7x + 3 = 2x^2 + x + 6x + 3 \]
 
-Group the first two terms and the last two terms as follows:
+Agrupe os dois primeiros termos e os dois últimos termos da seguinte forma:
 
 \[ 2x^2 + x + 6x + 3 = x(2x + 1) + 3(2x + 1) \]
 
-The binomial \( (2x + 1) \) is a common factor in both groups, thus we obtain:
+O binômio \( (2x + 1) \) é um fator comum em ambos os grupos, assim obtemos:
 
 \[ x(2x + 1) + 3(2x + 1) = (x + 3)(2x + 1) \]
 
-Therefore, the trinomial factors as:
+Portanto, o trinômio se fatora como:
 
 \[ 2x^2 + 7x + 3 = (x + 3)(2x + 1) \]
 
-Consequently, the roots of the associated equation \( 2x^2 + 7x + 3 = 0 \) follow from the zero-product property, which states that a product of real numbers is zero if and only if at least one factor is zero.
+Consequentemente, as raízes da equação associada \( 2x^2 + 7x + 3 = 0 \) decorrem da propriedade do produto nulo, que afirma que um produto de números reais é zero se e somente se pelo menos um dos fatores for zero.
 
-This yields:
+Isso resulta em:
 
 \[x_1 = -3 \quad x_2 = -\frac{1}{2}\]
 
-> These results can be verified using the quadratic formula which returns the same values, confirming that the factorisation \( (x + 3)(2x + 1) \) is correct.
+> Esses resultados podem ser verificados usando a fórmula de Bhaskara, que retorna os mesmos valores, confirmando que a fatoração \( (x + 3)(2x + 1) \) está correta.
 
-## Relation to Vieta's formulas
+## Relação com as relações de Girard
 
-The conditions \( mn = ac \) and \( m + n = b \), which are central to the AC method, are closely related to a classical result in polynomial theory. Vieta's formulas state that, for a monic quadratic \( x^2 + px + q \) with roots \( x_1 \) and \( x_2 \), the following relationships hold:
+As condições \( mn = ac \) e \( m + n = b \), que são centrais no método AC, estão intimamente relacionadas a um resultado clássico da teoria dos polinômios. As relações de Girard afirmam que, para uma equação quadrática mônica \( x^2 + px + q \) com raízes \( x_1 \) e \( x_2 \), valem as seguintes relações:
 
 \[\begin{align}
-x_1 + x_2 &= -p \\\\
+x_1 + x_2 &= -p \\
 x_1 \cdot x_2 &= q
 \end{align}\]
 
-In the special case where \( a = 1 \), the trinomial simplifies to \( x^2 + bx + c \), and the AC conditions become \( mn = c \) and \( m + n = b \). Vieta's formulas for this polynomial give \( x_1 + x_2 = -b \) and \( x_1 x_2 = c \), so one has \( m = -x_1 \) and \( n = -x_2 \): the integers sought by the AC method are the negatives of the roots, and the search for the pair is equivalent to a direct application of Vieta's formulas.
+No caso especial em que \( a = 1 \), o trinômio se simplifica para \( x^2 + bx + c \), e as condições do método AC tornam-se \( mn = c \) e \( m + n = b \). As relações de Girard para esse polinômio dão \( x_1 + x_2 = -b \) e \( x_1 x_2 = c \), de modo que se tem \( m = -x_1 \) e \( n = -x_2 \): os inteiros procurados pelo método AC são os opostos das raízes, e a busca pelo par equivale a uma aplicação direta das relações de Girard.
 
 
-When \( a \neq 1 \), the correspondence is less direct but remains present. Multiplying the trinomial by \( a \) yields
+Quando \( a \neq 1 \), a correspondência é menos direta, mas ainda está presente. Multiplicando o trinômio por \( a \), obtém-se
 
 \[ a(ax^2 + bx + c) = (ax)^2 + b(ax) + ac \]
 
-which is a monic quadratic in the auxiliary variable \( u = ax \). Applying Vieta's formulas to this scaled polynomial requires identifying two numbers whose sum is \( b \) and whose product is \( ac \), which aligns precisely with the conditions imposed on \( m \) and \( n \) by the AC method.
+que é uma equação quadrática mônica na variável auxiliar \( u = ax \). Aplicar as relações de Girard a esse polinômio reescalado exige identificar dois números cuja soma é \( b \) e cujo produto é \( ac \), o que se alinha precisamente com as condições impostas a \( m \) e \( n \) pelo método AC.
 
-> The AC method can therefore be interpreted as an application of Vieta's formulas to a rescaled polynomial, with the splitting of the middle term serving as the mechanism that transfers the factorisation of the auxiliary polynomial back to the original trinomial.
+> O método AC pode, portanto, ser interpretado como uma aplicação das relações de Girard a um polinômio reescalado, com a divisão do termo do meio servindo como o mecanismo que transfere a fatoração do polinômio auxiliar de volta ao trinômio original.
 
-## On the irreducibility of quadratic trinomials
+## Sobre a irredutibilidade de trinômios quadráticos
 
-When no integer pair \( (m, n) \) satisfies \( mn = ac \) and \( m + n = b \), the trinomial is irreducible over \( \mathbb{Z} \). This occurs precisely when the discriminant \( \Delta = b^2 - 4ac \) is not a perfect square integer.
+Quando nenhum par de inteiros \( (m, n) \) satisfaz \( mn = ac \) e \( m + n = b \), o trinômio é irredutível sobre \( \mathbb{Z} \). Isso ocorre precisamente quando o discriminante \( \Delta = b^2 - 4ac \) não é um quadrado perfeito inteiro.
 
-When \( \Delta > 0 \) but not a perfect square integer, the trinomial has two distinct irrational real roots and is irreducible over both \( \mathbb{Z} \) and \( \mathbb{Q} \); when \( \Delta < 0 \), it has two complex conjugate roots and is likewise irreducible over \( \mathbb{R} \).
+Quando \( \Delta > 0 \) mas não é um quadrado perfeito inteiro, o trinômio tem duas raízes reais irracionais distintas e é irredutível tanto sobre \( \mathbb{Z} \) quanto sobre \( \mathbb{Q} \); quando \( \Delta < 0 \), ele tem duas raízes complexas conjugadas e é igualmente irredutível sobre \( \mathbb{R} \).
 
-When \( \Delta = 0 \), the trinomial has a repeated root \( x = -b/(2a) \), which is rational but not necessarily an integer, so irreducibility over \( \mathbb{Z} \) depends on whether \( 2a \mid b \). The AC method, being combinatorial in nature, terminates without output once all integer divisor pairs of \( ac \) have been checked without success, and this exhaustion of cases constitutes a constructive proof of irreducibility over \( \mathbb{Z} \).
+Quando \( \Delta = 0 \), o trinômio tem uma raiz dupla \( x = -b/(2a) \), que é racional mas não necessariamente inteira, de modo que a irredutibilidade sobre \( \mathbb{Z} \) depende de se \( 2a \mid b \). O método AC, sendo de natureza combinatória, termina sem resultado assim que todos os pares de divisores inteiros de \( ac \) forem verificados sem sucesso, e essa exaustão de casos constitui uma prova construtiva da irredutibilidade sobre \( \mathbb{Z} \).
 
 
-For illustration, consider the trinomial \( 3x^2 + 5x + 4 \). In this case, \( a = 3 \), \( b = 5 \), and \( c = 4 \), yielding \( ac = 12 \). The integer divisor pairs of 12 are as follows:
+Para ilustrar, considere o trinômio \( 3x^2 + 5x + 4 \). Nesse caso, \( a = 3 \), \( b = 5 \) e \( c = 4 \), resultando em \( ac = 12 \). Os pares de divisores inteiros de 12 são os seguintes:
 
-\[ \begin{array}{rrrr} m & n & mn & m+n \\\\ \hline 1 & 12 & 12 & 13 \\\\ 2 & 6 & 12 & 8 \\\\ 3 & 4 & 12 & 7 \\\\ -1 & -12 & 12 & -13 \\\\ -2 & -6 & 12 & -8 \\\\ -3 & -4 & 12 & -7 \end{array} \]
+\[ \begin{array}{rrrr} m & n & mn & m+n \\ \hline 1 & 12 & 12 & 13 \\ 2 & 6 & 12 & 8 \\ 3 & 4 & 12 & 7 \\ -1 & -12 & 12 & -13 \\ -2 & -6 & 12 & -8 \\ -3 & -4 & 12 & -7 \end{array} \]
 
-None of these pairs satisfies the condition \( m + n = 5 \). The discriminant confirms this: \( \Delta = b^2 - 4ac = 25 - 48 = -23 < 0 \). Because \( \Delta < 0 \), the trinomial has two complex conjugate roots:
+Nenhum desses pares satisfaz a condição \( m + n = 5 \). O discriminante confirma isso: \( \Delta = b^2 - 4ac = 25 - 48 = -23 < 0 \). Como \( \Delta < 0 \), o trinômio tem duas raízes complexas conjugadas:
 
 \[\begin{align}
 x_{1,2} &= \frac{-5 \pm i\sqrt{23}}{6}
 \end{align}\]
 
-So, the trinomial admits no factorisation over \( \mathbb{R} \), nor over \( \mathbb{Z} \).
+Assim, o trinômio não admite fatoração sobre \( \mathbb{R} \), nem sobre \( \mathbb{Z} \).
 
-## Limitations of the AC method
+## Limitações do método AC
 
-The AC method is effective when the coefficients are small integers and the divisor search concludes rapidly. Its computational cost grows with the number of integer divisor pairs of \( ac \).
+O método AC é eficaz quando os coeficientes são inteiros pequenos e a busca por divisores termina rapidamente. Seu custo computacional cresce com o número de pares de divisores inteiros de \( ac \).
 
-When \( |ac| \) is large, the enumeration becomes laborious and the method loses its practical advantage over direct application of the quadratic formula. More fundamentally, the method is inherently tied to factorisation over \( \mathbb{Z} \).
+Quando \( |ac| \) é grande, a enumeração se torna trabalhosa e o método perde sua vantagem prática em relação à aplicação direta da fórmula de Bhaskara. Mais fundamentalmente, o método está intrinsecamente ligado à fatoração sobre \( \mathbb{Z} \).
 
-When the trinomial is irreducible over \( \mathbb{Z} \) but possesses real roots, one must resort to the quadratic formula, which returns the exact roots regardless of whether the discriminant is a perfect square.
+Quando o trinômio é irredutível sobre \( \mathbb{Z} \) mas possui raízes reais, é preciso recorrer à fórmula de Bhaskara, que retorna as raízes exatas independentemente de o discriminante ser um quadrado perfeito.
 
-## An additional connection
+## Uma conexão adicional
 
-Multiplying the trinomial \( ax^2 + bx + c \) by \( a \) produces a monic quadratic in the auxiliary variable \( u = ax \):
+Multiplicar o trinômio \( ax^2 + bx + c \) por \( a \) produz uma equação quadrática mônica na variável auxiliar \( u = ax \):
 
 \[\begin{align}
-a(ax^2 + bx + c) &= (ax)^2 + b(ax) + ac \\\\[6pt]
+a(ax^2 + bx + c) &= (ax)^2 + b(ax) + ac \\[6pt]
 &= u^2 + bu + ac
 \end{align}\]
 
-This polynomial factors over \( \mathbb{Z} \) as \( (u + m)(u + n) \), where \( mn = ac \) and \( m + n = b \).
+Esse polinômio se fatora sobre \( \mathbb{Z} \) como \( (u + m)(u + n) \), em que \( mn = ac \) e \( m + n = b \).
 
-Substituting back \( u = ax \) gives \( (ax + m)(ax + n) = a^2x^2 + b(ax) + ac \), which equals \( a(ax^2 + bx + c) \), confirming the identity without leaving \( \mathbb{Z}[x] \).
+Substituindo de volta \( u = ax \), obtém-se \( (ax + m)(ax + n) = a^2x^2 + b(ax) + ac \), que é igual a \( a(ax^2 + bx + c) \), confirmando a identidade sem sair de \( \mathbb{Z}[x] \).
 
-This scaling argument demonstrates that the AC method is equivalent to factoring a monic quadratic in a rescaled variable, and connects to the notion of reducibility in the polynomial ring \( \mathbb{Z}[x] \). The trinomial \( ax^2 + bx + c \) is reducible in \( \mathbb{Z}[x] \) if and only if the integer pair \( (m, n) \) exists.
+Esse argumento de reescalonamento demonstra que o método AC é equivalente a fatorar uma equação quadrática mônica em uma variável reescalada, e se conecta à noção de redutibilidade no anel de polinômios \( \mathbb{Z}[x] \). O trinômio \( ax^2 + bx + c \) é redutível em \( \mathbb{Z}[x] \) se e somente se o par de inteiros \( (m, n) \) existir.

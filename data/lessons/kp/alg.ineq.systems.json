@@ -1,29 +1,29 @@
 [
   {
-    "label": "Linear systems in one variable",
-    "section": "Linear systems of inequalities in one variable",
+    "label": "Sistemas lineares em uma variável",
+    "section": "Sistemas lineares de inequações em uma variável",
     "subgoals": [
-      "Solve each inequality",
-      "Intersect the solutions",
-      "Write the interval"
+      "Resolver cada inequação",
+      "Interseccionar as soluções",
+      "Escrever o intervalo"
     ]
   },
   {
-    "label": "General strategy",
-    "section": "General strategy for solving systems of inequalities",
+    "label": "Estratégia geral",
+    "section": "Estratégia geral para resolver sistemas de inequações",
     "subgoals": [
-      "Solve each part separately",
-      "Combine with and or or",
-      "Graph the result"
+      "Resolver cada parte separadamente",
+      "Combinar com e ou ou",
+      "Representar graficamente o resultado"
     ]
   },
   {
-    "label": "Multivariable systems",
-    "section": "Multivariable systems of inequalities",
+    "label": "Sistemas com várias variáveis",
+    "section": "Sistemas de inequações com várias variáveis",
     "subgoals": [
-      "Graph each boundary",
-      "Shade each half-plane",
-      "Find the overlap"
+      "Representar graficamente cada fronteira",
+      "Hachurar cada semiplano",
+      "Encontrar a sobreposição"
     ]
   }
 ]

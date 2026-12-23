@@ -1,13 +1,13 @@
-# Zeros and the Graph of a Polynomial
+# Zeros e o Gráfico de um Polinômio
 
-## What a Zero Is
+## O que é um Zero
 
-A zero of a polynomial P is a number r with P(r) = 0. On the graph, zeros are exactly the x-intercepts, the points where the curve meets the horizontal axis. Factoring is the usual way to find them: a product is zero exactly when one of its factors is zero, so each linear factor x - r contributes the zero r. A polynomial of degree n has at most n real zeros, and counting complex zeros with multiplicity it has exactly n.
+Um zero de um polinômio P é um número r tal que P(r) = 0. No gráfico, os zeros são exatamente as interseções com o eixo x, os pontos em que a curva encontra o eixo horizontal. A fatoração é a maneira usual de encontrá-los: um produto é zero exatamente quando um de seus fatores é zero, então cada fator linear x - r contribui com o zero r. Um polinômio de grau n tem no máximo n zeros reais e, contando os zeros complexos com multiplicidade, tem exatamente n.
 
-## Multiplicity and Crossing
+## Multiplicidade e Cruzamento
 
-The exponent on a factor controls how the graph behaves at that zero. A factor with exponent one gives a simple zero and the graph crosses the axis. An even exponent makes the graph touch the axis and turn back, because the sign of the factor does not change across the zero. An odd exponent greater than one gives a flattened crossing. Reading these multiplicities turns a factored expression into a reliable sketch without plotting many points.
+O expoente de um fator controla como o gráfico se comporta nesse zero. Um fator com expoente um dá um zero simples e o gráfico cruza o eixo. Um expoente par faz o gráfico tocar o eixo e voltar, porque o sinal do fator não muda ao passar pelo zero. Um expoente ímpar maior que um dá um cruzamento achatado. Ler essas multiplicidades transforma uma expressão fatorada em um esboço confiável sem precisar marcar muitos pontos.
 
-## Sketching from Factors
+## Esboçando a partir dos Fatores
 
-The leading term determines what happens far to the left and far to the right. An even degree sends both ends the same way, up for a positive leading coefficient and down for a negative one. An odd degree sends the ends opposite ways. Combining end behaviour with the zeros and their multiplicities gives the shape of the graph, and checking one test point fixes whether the curve lies above or below the axis between consecutive zeros.
+O termo líder determina o que acontece bem à esquerda e bem à direita. Um grau par leva as duas extremidades para o mesmo lado, para cima se o coeficiente líder for positivo e para baixo se for negativo. Um grau ímpar leva as extremidades para lados opostos. Combinar o comportamento no infinito com os zeros e suas multiplicidades dá a forma do gráfico, e verificar um ponto de teste fixa se a curva fica acima ou abaixo do eixo entre zeros consecutivos.

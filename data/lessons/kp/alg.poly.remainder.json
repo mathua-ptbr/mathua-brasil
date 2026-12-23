@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate instead of divide",
-    "section": "Evaluate instead of divide",
+    "label": "Calcular o valor em vez de dividir",
+    "section": "Calcular o valor em vez de dividir",
     "subgoals": [
-      "Find the number that zeroes the divisor",
-      "Substitute that number into f",
-      "Treat the result as the remainder"
+      "Encontrar o número que anula o divisor",
+      "Substituir esse número em f",
+      "Tratar o resultado como o resto"
     ]
   },
   {
-    "label": "Why the theorem works",
-    "section": "Why the theorem works",
+    "label": "Por que o teorema funciona",
+    "section": "Por que o teorema funciona",
     "subgoals": [
-      "Write f as quotient times divisor plus remainder",
-      "Set x equal to a",
-      "See the quotient term vanish"
+      "Escrever f como quociente vezes divisor mais resto",
+      "Igualar x a a",
+      "Ver o termo do quociente se anular"
     ]
   },
   {
-    "label": "Remainders and roots",
-    "section": "Remainders and roots",
+    "label": "Restos e raízes",
+    "section": "Restos e raízes",
     "subgoals": [
-      "Connect a zero remainder to a factor",
-      "Connect a zero remainder to a root",
-      "Test a suspected factor by evaluation"
+      "Relacionar resto zero a um fator",
+      "Relacionar resto zero a uma raiz",
+      "Testar um possível fator por substituição"
     ]
   }
 ]

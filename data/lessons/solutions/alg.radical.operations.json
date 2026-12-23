@@ -1,15 +1,15 @@
 {
   "concept": "alg.radical.operations",
-  "setup": "The two terms are [[a]]√[[c]] and [[b]]√[[c]].",
+  "setup": "Os dois termos são [[a]]√[[c]] e [[b]]√[[c]].",
   "steps": [
     {
       "fact": "c",
-      "say": "Both terms carry the same radical √[[c]], so they are like terms."
+      "say": "Ambos os termos têm o mesmo radical √[[c]], então são termos semelhantes."
     },
     {
       "fact": "a",
-      "say": "Adding the coefficients [[a]] and [[b]] keeps the radical unchanged."
+      "say": "Somando os coeficientes [[a]] e [[b]], o radical permanece inalterado."
     }
   ],
-  "answer": "So the sum is [[answer]]√[[c]]."
+  "answer": "Portanto, a soma é [[answer]]√[[c]]."
 }

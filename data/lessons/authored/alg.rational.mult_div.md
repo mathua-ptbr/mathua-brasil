@@ -1,31 +1,31 @@
-# Multiplying and dividing rational expressions
+# Multiplicação e divisão de expressões racionais
 
-Multiplication of rational expressions is direct: multiply numerators and multiply denominators, then cancel. Division adds one step, because dividing by a fraction is multiplying by its reciprocal.
+A multiplicação de expressões racionais é direta: multiplique os numeradores e multiplique os denominadores, depois cancele. A divisão acrescenta uma etapa, porque dividir por uma fração é multiplicar pelo seu inverso.
 
-## Multiply across
+## Multiplicar em cruz
 
-For two fractions,
+Para duas frações,
 
 \[
 \frac{A}{B}\cdot\frac{C}{D}=\frac{AC}{BD}.
 \]
 
-Factor before multiplying. Multiplying out first produces a larger polynomial and hides the common factors, while a factored product shows what can be cancelled immediately.
+Fatore antes de multiplicar. Multiplicar primeiro produz um polinômio maior e esconde os fatores comuns, enquanto um produto fatorado mostra o que pode ser cancelado imediatamente.
 
-## Invert for division
+## Inverter para dividir
 
-Division by a fraction is multiplication by its reciprocal:
+Dividir por uma fração é multiplicar pelo seu inverso:
 
 \[
 \frac{A}{B}\div\frac{C}{D}=\frac{A}{B}\cdot\frac{D}{C}.
 \]
 
-Invert the second fraction only. Inverting the first as well is the commonest error, and it changes the answer even when the factors look symmetric.
+Inverta apenas a segunda fração. Inverter também a primeira é o erro mais comum, e isso altera a resposta mesmo quando os fatores parecem simétricos.
 
-## Cancel and state the restrictions
+## Cancelar e indicar as restrições
 
-Every denominator in the original problem must be nonzero, and so must the numerator of the divisor. A factor that was cancelled still contributes its excluded value.
+Todo denominador no problema original deve ser diferente de zero, e o numerador do divisor também. Um fator que foi cancelado ainda contribui com seu valor excluído.
 
-Collect the excluded values before writing the simplified answer. If the original expression required \(x\ne -3\) and \(x\ne 2\), the answer requires both, even when neither factor appears in the final expression.
+Reúna os valores excluídos antes de escrever a resposta simplificada. Se a expressão original exigia \(x\ne -3\) e \(x\ne 2\), a resposta exige ambos, mesmo quando nenhum dos fatores aparece na expressão final.
 
-The simplified result is checked by evaluating the original and the answer at a few allowed values. They must agree wherever both are defined.
+O resultado simplificado é verificado calculando a expressão original e a resposta em alguns valores permitidos. Elas devem coincidir onde ambas estão definidas.

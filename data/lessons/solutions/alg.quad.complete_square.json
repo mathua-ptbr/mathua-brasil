@@ -1,15 +1,15 @@
 {
   "concept": "alg.quad.complete_square",
-  "setup": "The expression is x² + [[b]]x + __ and you need a perfect square.",
+  "setup": "A expressão é x² + [[b]]x + __ e você precisa de um quadrado perfeito.",
   "steps": [
     {
       "fact": "b",
-      "say": "(x + k)² expands to x² + 2kx + k², so the middle coefficient [[b]] is twice the number you need, which is [[b]]/2 = [[r]]."
+      "say": "(x + k)² se expande para x² + 2kx + k², então o coeficiente do meio [[b]] é o dobro do número que você precisa, que é [[b]]/2 = [[r]]."
     },
     {
       "fact": "r2",
-      "say": "The missing constant is that number squared: [[r]]² = [[r2]]."
+      "say": "A constante que falta é esse número ao quadrado: [[r]]² = [[r2]]."
     }
   ],
-  "answer": "So the number to put in the blank is [[r2]]."
+  "answer": "Então o número que deve ser colocado no espaço em branco é [[r2]]."
 }

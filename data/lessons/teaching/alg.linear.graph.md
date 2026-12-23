@@ -1,180 +1,179 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Slope-Intercept Form
+# Forma Reduzida
 
-In this section, we will explore the most common way to write the equation of a line. It's known as "slope-intercept form".
+Nesta seção, vamos explorar a maneira mais comum de escrever a equação de uma reta. Ela é conhecida como "forma reduzida".
 
-## Slope-Intercept Definition
+## Definição de Forma Reduzida
 
-Recall  the example , where Yara started with $$\$50$$ in her savings account, and from then on deposited $$\$20$$ each week. In that example, we used $x$ to represent how many weeks have passed. After $x$ weeks, Yara has added $20x$ dollars. Since she started with $$\$50$$, she now has
-
-$$
- y=20x+50 
-$$
-
-. In this example, there is a constant rate of change of 20 dollars per week, so we call that the slope. We also saw in  the figure  that plotting Yara's balance over time makes a straight-line graph.
-
-The graph of Yara's savings has some things in common with almost every straight-line graph. There is a slope, and there is a place where the line crosses the $y$-axis.  the figure  illustrates this in the abstract.
-
-*Yara's savings*
-
-*Generic line*
-
-We already have a symbol, $m$, for the slope of a line. That other feature, where the line crosses the $y$-intercept is of interest to us now. The *$y$-intercept* of a line is a *point* where the line crosses the $y$-axis. Since it's on the $y$-axis, the $x$-coordinate of this point is 0. It is standard to call the point $(0,b)$ the $y$-intercept, and call the number $b$ the "$y$-coordinate of the $y$-intercept". It is almost inevitable that people will find this too wordy, and will call $b$ the $y$-intercept. But technically, the $y$-intercept is $(0,b)$.
-
-**Exercise**
-
-Use  the figure  to answer this question.
-
-One way to write the equation for Yara's savings was
+Lembre-se do exemplo, em que Yara começou com $$\$50$$ em sua conta poupança e, a partir de então, depositou $$\$20$$ a cada semana. Naquele exemplo, usamos $x$ para representar quantas semanas se passaram. Depois de $x$ semanas, Yara adicionou $20x$ dólares. Como ela começou com $$\$50$$, agora ela tem
 
 $$
  y=20x+50 
 $$
 
-where $m=20$ and $b=50$ are immediately visible in the equation. Now we generalize this.
+. Neste exemplo, há uma taxa de variação constante de 20 dólares por semana, então chamamos isso de coeficiente angular. Também vimos na figura que representar o saldo de Yara ao longo do tempo produz um gráfico em linha reta.
 
-**Definition**
+O gráfico da poupança de Yara tem algumas coisas em comum com quase todo gráfico de linha reta. Há um coeficiente angular e há um lugar onde a reta cruza o eixo $y$. A figura ilustra isso de forma abstrata.
 
-Slope-Intercept Form
+*Poupança de Yara*
 
-When $x$ and $y$ have a linear relationship where $m$ is the slope and $(0,b)$ is the $y$-intercept, one equation for this relationship is
+*Reta genérica*
+
+Já temos um símbolo, $m$, para o coeficiente angular de uma reta. Essa outra característica, onde a reta cruza a interseção com o eixo $y$, nos interessa agora. A *interseção com o eixo $y$* de uma reta é um *ponto* onde a reta cruza o eixo $y$. Como ele está no eixo $y$, a coordenada $x$ desse ponto é 0. É padrão chamar o ponto $(0,b)$ de interseção com o eixo $y$, e chamar o número $b$ de "coordenada $y$ da interseção com o eixo $y$". É quase inevitável que as pessoas achem isso muito prolixo e chamem $b$ de interseção com o eixo $y$. Mas, tecnicamente, a interseção com o eixo $y$ é $(0,b)$.
+
+**Exercício**
+
+Use a figura para responder a esta pergunta.
+
+Uma maneira de escrever a equação da poupança de Yara era
+
+$$
+ y=20x+50 
+$$
+
+onde $m=20$ e $b=50$ são imediatamente visíveis na equação. Agora vamos generalizar isso.
+
+**Definição**
+
+Forma Reduzida
+
+Quando $x$ e $y$ têm uma relação linear em que $m$ é o coeficiente angular e $(0,b)$ é a interseção com o eixo $y$, uma equação para essa relação é
 
 $$
  y=mx+b 
 $$
 
-and this equation is called the *slope-intercept form* of the line. It is called this because the slope and $y$-intercept are immediately discernible from the numbers in the equation.
+e essa equação é chamada de *forma reduzida* da reta. Ela recebe esse nome porque o coeficiente angular e a interseção com o eixo $y$ são imediatamente discerníveis a partir dos números na equação.
 
-**Exercise**
+**Exercício**
 
-**Remark**
+**Observação**
 
-The number $b$ is the $y$-value when $x=0$. Therefore it is common to refer to $b$ as the *initial value* or *starting value* of a linear relationship.
+O número $b$ é o valor de $y$ quando $x=0$. Portanto, é comum nos referirmos a $b$ como o *valor inicial* ou *valor de partida* de uma relação linear.
 
-## Graphing Slope-Intercept Equations
+## Gráfico de Equações na Forma Reduzida
 
-**Example**
+**Exemplo**
 
-With a simple equation like $y=2x+3$, we can see that this is a line whose slope is 2 and which has initial value 3. So starting at $y=3$ on the $y$-axis, each time we increase the $x$-value by 1, the $y$-value increases by 2. With these basic observations, we can quickly produce a table and/or a graph.
+Com uma equação simples como $y=2x+3$, podemos ver que esta é uma reta cujo coeficiente angular é 2 e que tem valor inicial 3. Então, começando em $y=3$ no eixo $y$, cada vez que aumentamos o valor de $x$ em 1, o valor de $y$ aumenta em 2. Com essas observações básicas, podemos rapidamente produzir uma tabela e/ou um gráfico.
 
-**Example**
+**Exemplo**
 
-The conversion formula for a Celsius temperature into Fahrenheit is $F=\frac{9}{5}C+32$. This appears to be in slope-intercept form, except that $x$ and $y$ are replaced with $C$ and $F$. Suppose you are asked to graph this equation. How will you proceed? You *could* make a table of values as we did in  the example  but that takes time and effort. Since the equation is in slope-intercept form, there is a *better* way.
+A fórmula de conversão de uma temperatura em Celsius para Fahrenheit é $F=\frac{9}{5}C+32$. Isso parece estar na forma reduzida, exceto que $x$ e $y$ são substituídos por $C$ e $F$. Suponha que lhe peçam para traçar o gráfico dessa equação. Como você procederia? Você *poderia* fazer uma tabela de valores como fizemos no exemplo, mas isso leva tempo e esforço. Como a equação está na forma reduzida, há uma maneira *melhor*.
 
-Since this equation is for converting a Celsius temperature to a Fahrenheit temperature, it makes sense to let $C$ be the horizontal axis variable and $F$ be the vertical axis variable. Note the slope is $\frac{9}{5}$ and the vertical intercept (here, the $F$-intercept) is $(0,32)$.
+Como esta equação serve para converter uma temperatura em Celsius para uma temperatura em Fahrenheit, faz sentido deixar $C$ ser a variável do eixo horizontal e $F$ ser a variável do eixo vertical. Observe que o coeficiente angular é $\frac{9}{5}$ e a interseção vertical (aqui, a interseção com o eixo $F$) é $(0,32)$.
 
-1. Set up the axes using an appropriate window and labels. Considering the freezing temperature of water ($0^{\circ}$ Celsius or $32^{\circ}$ Fahrenheit), and the boiling temperature of water ($100^{\circ}$ Celsius or $212^{\circ}$ Fahrenheit), it's reasonable to let $C$ run through at least 0 to 100 and $F$ run through at least 32 to 212.
-2. Plot the $F$-intercept, which is at $(0,32)$.
-3. Starting at the $F$-intercept, use slope triangles to reach the next point. Since our slope is $\frac{9}{5}$, that suggests a "run" of 5 and a "rise" of 9 might work. But as  the figure  indicates, such slope triangles are too tiny. You can actually use any fraction equivalent to $\frac{9}{5}$ to plot using the slope, as in $\frac{18}{10}$, $\frac{90}{50}$, $\frac{900}{50}$, or $\frac{45}{25}$ which all reduce to $\frac{9}{5}$. Given the size of our graph, we will use $\frac{90}{50}$ to plot points, where we will try a "run" of 50 and a "rise" of 90.
-4. Connect your points with a straight line, use arrowheads, and label the equation.
+1. Configure os eixos usando uma janela e rótulos apropriados. Considerando a temperatura de congelamento da água ($0^{\circ}$ Celsius ou $32^{\circ}$ Fahrenheit) e a temperatura de ebulição da água ($100^{\circ}$ Celsius ou $212^{\circ}$ Fahrenheit), é razoável deixar $C$ percorrer pelo menos de 0 a 100 e $F$ percorrer pelo menos de 32 a 212.
+2. Marque a interseção com o eixo $F$, que está em $(0,32)$.
+3. Partindo da interseção com o eixo $F$, use triângulos de inclinação para alcançar o próximo ponto. Como nosso coeficiente angular é $\frac{9}{5}$, isso sugere que um "avanço" de 5 e uma "elevação" de 9 podem funcionar. Mas, como a figura indica, tais triângulos de inclinação são pequenos demais. Você pode, na verdade, usar qualquer fração equivalente a $\frac{9}{5}$ para marcar usando o coeficiente angular, como $\frac{18}{10}$, $\frac{90}{50}$, $\frac{900}{50}$ ou $\frac{45}{25}$, que todas se reduzem a $\frac{9}{5}$. Dado o tamanho do nosso gráfico, usaremos $\frac{90}{50}$ para marcar pontos, onde tentaremos um "avanço" de 50 e uma "elevação" de 90.
+4. Conecte seus pontos com uma linha reta, use setas e rotule a equação.
 
-*Graphing $F=\frac{9}{5}C+32$*
+*Gráfico de $F=\frac{9}{5}C+32$*
 
-**Example**
+**Exemplo**
 
-Graph $y=-\frac{2}{3}x+10$.
+Trace o gráfico de $y=-\frac{2}{3}x+10$.
 
-*Graphing $y=-\frac{2}{3}x+10$*
+*Gráfico de $y=-\frac{2}{3}x+10$*
 
-**Exercise**
+**Exercício**
 
-## Writing a Slope-Intercept Equation Given a Graph
+## Escrevendo uma Equação na Forma Reduzida a Partir de um Gráfico
 
-We can write a linear equation in slope-intercept form based on its graph. We need to be able to calculate the line's slope and see its $y$-intercept.
+Podemos escrever uma equação linear na forma reduzida com base em seu gráfico. Precisamos ser capazes de calcular o coeficiente angular da reta e ver sua interseção com o eixo $y$.
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-## Writing a Slope-Intercept Equation Given Two Points
+## Escrevendo uma Equação na Forma Reduzida a Partir de Dois Pontos
 
-Any two points uniquely determine a line. Once you identify two points, there is a process to find the slope-intercept form of the equation of the line that connects them.
+Quaisquer dois pontos determinam unicamente uma reta. Depois de identificar dois pontos, há um processo para encontrar a forma reduzida da equação da reta que os conecta.
 
-**Example**
+**Exemplo**
 
-Find the slope-intercept form of an equation for the line that passes through the points $(0,5)$ and $(8,-5)$.
+Encontre a forma reduzida de uma equação para a reta que passa pelos pontos $(0,5)$ e $(8,-5)$.
 
-Our goal is to write $y=mx+b$, with specific numbers for $m$ and $b$. The first step is to find the slope, $m$. To do this, recall the  slope formula  from  the section . It says that if a line passes through the points $(x_1,y_1)$ and $(x_2,y_2)$, then the slope is found by the formula $m=\frac{y_2-y_1}{x_2-x_1}$. Applying this to our two points $(\overset{x_1}{0},\overset{y_1}{5})$ and $(\overset{x_2}{8},\overset{y_2}{-5})$, we see that the slope is:
+Nosso objetivo é escrever $y=mx+b$, com números específicos para $m$ e $b$. O primeiro passo é encontrar o coeficiente angular, $m$. Para fazer isso, lembre-se da fórmula do coeficiente angular da seção. Ela diz que, se uma reta passa pelos pontos $(x_1,y_1)$ e $(x_2,y_2)$, então o coeficiente angular é encontrado pela fórmula $m=\frac{y_2-y_1}{x_2-x_1}$. Aplicando isso aos nossos dois pontos $(\overset{x_1}{0},\overset{y_1}{5})$ e $(\overset{x_2}{8},\overset{y_2}{-5})$, vemos que o coeficiente angular é:
 
 $$
 \begin{aligned}m&=\frac{y_2-y_1}{x_2-x_1} \\ &=\frac{\substitute{-5}-\substitute{5}}{\substitute{8}-\substitute{0}} \\ &=\frac{-10}{8}=-\frac{5}{4}\end{aligned}
 $$
 
-We are trying to write $y=mx+b$. Since we already found the slope, we know that we want to write $y=-\frac{5}{4}x+b$ but we need a specific number for $b$. We *happen* to know that one point on this line is $(0,5)$, which is on the $y$-axis because its $x$-value is 0. So $(0,5)$ is this line's $y$-intercept, and therefore $b=5$. So our equation is $y=-\frac{5}{4}x+5$.
+Estamos tentando escrever $y=mx+b$. Como já encontramos o coeficiente angular, sabemos que queremos escrever $y=-\frac{5}{4}x+b$, mas precisamos de um número específico para $b$. *Por acaso* sabemos que um ponto nesta reta é $(0,5)$, que está no eixo $y$ porque seu valor de $x$ é 0. Então $(0,5)$ é a interseção com o eixo $y$ desta reta e, portanto, $b=5$. Assim, nossa equação é $y=-\frac{5}{4}x+5$.
 
-**Example**
+**Exemplo**
 
-Find the slope-intercept form of an equation for the line that passes through the points $(3,-8)$ and $(-6,1)$.
+Encontre a forma reduzida de uma equação para a reta que passa pelos pontos $(3,-8)$ e $(-6,1)$.
 
-We first find the slope between our two points: $(\overset{x_1}{3},\overset{y_1}{-8})$ and $(\overset{x_2}{-6},\overset{y_2}{1})$. Using the  slope formula  again, we have:
+Primeiro encontramos o coeficiente angular entre nossos dois pontos: $(\overset{x_1}{3},\overset{y_1}{-8})$ e $(\overset{x_2}{-6},\overset{y_2}{1})$. Usando a fórmula do coeficiente angular novamente, temos:
 
 $$
 \begin{aligned}m&=\frac{y_2-y_1}{x_2-x_1} \\ &=\frac{\substitute{1}-\substitute{(-8)}}{\substitute{{-}6}-\substitute{3}} \\ &=\frac{9}{-9} \\ &=-1\end{aligned}
 $$
 
-Now that we have the slope, we can write $y=-1x+b$, or more simply: $y=-x+b$. Unlike in  the example , we are not given the value of $b$ because neither of our two given points have an $x$-value of 0. To find $b$, remember that we have two points that we already know should make the equation true! This means we can substitute *either* point into the equation (for the $x$ and the $y$) and solve for $b$. Let's arbitrarily choose $(3,-8)$ to substitute in.
+Agora que temos o coeficiente angular, podemos escrever $y=-1x+b$, ou mais simplesmente: $y=-x+b$. Diferentemente do exemplo, não nos é dado o valor de $b$ porque nenhum dos nossos dois pontos dados tem valor de $x$ igual a 0. Para encontrar $b$, lembre-se de que temos dois pontos que já sabemos que devem tornar a equação verdadeira! Isso significa que podemos substituir *qualquer um* dos pontos na equação (para o $x$ e o $y$) e resolver para $b$. Vamos escolher arbitrariamente $(3,-8)$ para substituir.
 
 $$
-\begin{aligned}y&=-x+b \\ \substitute{-8}&=-(\substitute{3})+b&\text{(Now solve for }b\text{.)} \\ -8&=-3+b \\ -8\addright{3}&=-3+b\addright{3} \\ -5&=b\end{aligned}
+\begin{aligned}y&=-x+b \\ \substitute{-8}&=-(\substitute{3})+b&\text{(Agora resolva para }b\text{.)} \\ -8&=-3+b \\ -8\addright{3}&=-3+b\addright{3} \\ -5&=b\end{aligned}
 $$
 
-We conclude that the slope-intercept line equation is $y=-x-5$.
+Concluímos que a equação da reta na forma reduzida é $y=-x-5$.
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-## Modeling with Slope-Intercept Form
+## Modelagem com a Forma Reduzida
 
-We can model many relationships using slope-intercept form, and then solve related questions using algebra. Here are a few examples.
+Podemos modelar muitas relações usando a forma reduzida e, em seguida, resolver questões relacionadas usando álgebra. Aqui estão alguns exemplos.
 
-**Example**
+**Exemplo**
 
-Uber is a ride-sharing company. Its pricing in Portland factors in how much time and how many miles a trip takes. But if you assume that rides average out at a speed of $30\,\text{mileperhour}$, then their pricing scheme boils down to a base of $$\$7.35$$ for the trip, plus $$\$3.85$$ per mile. Use a slope-intercept equation and algebra to answer these questions.
+A Uber é uma empresa de transporte por aplicativo. Seu preço em Portland leva em conta quanto tempo e quantas milhas uma viagem leva. Mas se você assumir que as viagens têm, em média, uma velocidade de $30\,\text{milhas por hora}$, então o esquema de preços se resume a uma base de $$\$7{,}35$$ pela viagem, mais $$\$3{,}85$$ por milha. Use uma equação na forma reduzida e álgebra para responder a estas perguntas.
 
-1. How much is the fare if a trip is 5.3 miles long?
-2. With $$\$100$$ available to you, how long of a trip can you afford?
+1. Quanto custa a tarifa se uma viagem tem 5,3 milhas de comprimento?
+2. Com $$\$100$$ disponíveis, qual é o comprimento máximo de viagem que você pode pagar?
 
-The rate of change (slope) is $$\$3.85$$ per mile, and the starting value is $$\$7.35$$. So the slope-intercept equation is
-
-$$
- y=3.85x+7.35 
-$$
-
-. In this equation, $x$ stands for the number of miles in a trip, and $y$ stands for the amount of money to be charged.
-
-If a trip is 5.3 miles long, we substitute $x=5.3$ into the equation and we have:
+A taxa de variação (coeficiente angular) é $$\$3{,}85$$ por milha, e o valor inicial é $$\$7{,}35$$. Então a equação na forma reduzida é
 
 $$
-\begin{aligned}y&=3.85x+7.35 \\ &=3.85(\substitute{5.3})+7.35 \\ &=20.405+7.35 \\ &=27.755\end{aligned}
+ y=3{,}85x+7{,}35 
 $$
 
-And the 5.3-mile ride will cost you about $$\$27.76$$. (We say "about", because this was all assuming you average $30\,\text{mileperhour}$.)
+. Nesta equação, $x$ representa o número de milhas de uma viagem, e $y$ representa a quantia de dinheiro a ser cobrada.
 
-Next, to find how long of a trip would cost $$\$100$$, we substitute $y=100$ into the equation and solve for $x$:
+Se uma viagem tem 5,3 milhas de comprimento, substituímos $x=5{,}3$ na equação e temos:
 
 $$
-\begin{aligned}y&=3.85x+7.35 \\ \substitute{100}&=3.85x+7.35 \\ 100\subtractright{7.35}&=3.85x \\ 92.65&=3.85x \\ \divideunder{92.65}{3.85}&=x \\ 24.06&\approx x\end{aligned}
+\begin{aligned}y&=3{,}85x+7{,}35 \\ &=3{,}85(\substitute{5{,}3})+7{,}35 \\ &=20{,}405+7{,}35 \\ &=27{,}755\end{aligned}
 $$
 
-So with $$\$100$$ you could afford a little more than a 24-mile trip.
+E a viagem de 5,3 milhas custará cerca de $$\$27{,}76$$. (Dizemos "cerca de", porque tudo isso pressupunha que você tem uma média de $30\,\text{milhas por hora}$.)
 
-**Exercise**
+Em seguida, para encontrar qual comprimento de viagem custaria $$\$100$$, substituímos $y=100$ na equação e resolvemos para $x$:
+
+$$
+\begin{aligned}y&=3{,}85x+7{,}35 \\ \substitute{100}&=3{,}85x+7{,}35 \\ 100\subtractright{7{,}35}&=3{,}85x \\ 92{,}65&=3{,}85x \\ \divideunder{92{,}65}{3{,}85}&=x \\ 24{,}06&\approx x\end{aligned}
+$$
+
+Então, com $$\$100$$, você poderia pagar um pouco mais de uma viagem de 24 milhas.
+
+**Exercício**
 
 ##
 
-**Exercise**
+**Exercício**
 
-How does "slope-intercept form" get its name?
+Como a "forma reduzida" recebe esse nome?
 
-**Exercise**
+**Exercício**
 
-What are two phrases you can use for "$b$" in a slope-intercept form line equation?
+Quais são duas expressões que você pode usar para "$b$" em uma equação de reta na forma reduzida?
 
-**Exercise**
+**Exercício**
 
-Explain the two basic steps to graphing a line when you have the equation in slope-intercept form. (Not counting the step where you draw and label the axes and ticks.)
+Explique os dois passos básicos para traçar o gráfico de uma reta quando você tem a equação na forma reduzida. (Não contando o passo em que você desenha e rotula os eixos e as marcações.)
 
 ##
-

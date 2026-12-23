@@ -1,15 +1,15 @@
 {
   "concept": "alg.poly.turning_points",
-  "setup": "A polynomial \\(f(x)\\) has degree \\([[degree]]\\).",
+  "setup": "Um polinômio \\(f(x)\\) tem grau \\([[degree]]\\).",
   "steps": [
     {
       "fact": "derivative_degree",
-      "say": "Differentiating lowers the degree by one, so \\(f'(x)\\) has degree \\([[derivative_degree]]\\)."
+      "say": "Derivar diminui o grau em uma unidade, então \\(f'(x)\\) tem grau \\([[derivative_degree]]\\)."
     },
     {
       "fact": "turning_points",
-      "say": "A degree \\([[derivative_degree]]\\) derivative has at most \\([[turning_points]]\\) real zeros, and each simple zero is a turning point."
+      "say": "Uma derivada de grau \\([[derivative_degree]]\\) tem no máximo \\([[turning_points]]\\) raízes reais, e cada raiz simples é um ponto de extremo."
     }
   ],
-  "answer": "So the polynomial has at most \\([[turning_points]]\\) turning points."
+  "answer": "Portanto, o polinômio tem no máximo \\([[turning_points]]\\) pontos de extremo."
 }

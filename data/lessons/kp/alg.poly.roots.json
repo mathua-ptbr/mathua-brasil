@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Define a root of a polynomial",
-      "Check a candidate",
-      "Read roots from factors"
+      "Definir uma raiz de um polinômio",
+      "Verificar um candidato",
+      "Ler as raízes a partir dos fatores"
     ]
   },
   {
-    "label": "Multiplicity",
-    "section": "Multiplicity of a root",
+    "label": "Multiplicidade",
+    "section": "Multiplicidade de uma raiz",
     "subgoals": [
-      "Count repeated factors",
-      "State the multiplicity",
-      "Connect to graph touch"
+      "Contar fatores repetidos",
+      "Indicar a multiplicidade",
+      "Relacionar com o toque no gráfico"
     ]
   },
   {
-    "label": "Rational root theorem",
-    "section": "Rational root theorem",
+    "label": "Teorema das raízes racionais",
+    "section": "Teorema das raízes racionais",
     "subgoals": [
-      "List the candidates",
-      "Test each factor",
-      "Find the rational roots"
+      "Listar os candidatos",
+      "Testar cada fator",
+      "Encontrar as raízes racionais"
     ]
   }
 ]

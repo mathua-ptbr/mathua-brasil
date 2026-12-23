@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Identify the linear form",
-      "Read slope and intercept",
-      "Prepare to analyze"
+      "Identificar a forma linear",
+      "Ler o coeficiente angular e o coeficiente linear",
+      "Preparar para analisar"
     ]
   },
   {
-    "label": "One-variable linear equations",
-    "section": "Linear equations in one variable",
+    "label": "Equações lineares de uma variável",
+    "section": "Equações lineares em uma variável",
     "subgoals": [
-      "Isolate the variable",
-      "Apply inverse operations",
-      "State the solution"
+      "Isolar a variável",
+      "Aplicar operações inversas",
+      "Enunciar a solução"
     ]
   },
   {
-    "label": "Two-variable linear equations",
-    "section": "Linear equations in two variables",
+    "label": "Equações lineares de duas variáveis",
+    "section": "Equações lineares em duas variáveis",
     "subgoals": [
-      "Identify solutions as points",
-      "Graph the line",
-      "Find intercepts"
+      "Identificar soluções como pontos",
+      "Traçar o gráfico da reta",
+      "Encontrar as interseções com os eixos"
     ]
   }
 ]

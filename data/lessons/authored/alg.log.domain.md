@@ -1,27 +1,27 @@
-# Domain of logarithmic functions
+# Domínio de funções logarítmicas
 
-A logarithm is defined only for positive arguments. The domain of a logarithmic function is therefore the set of inputs that make its argument positive, and finding that set is an inequality problem before it is a logarithm problem.
+Um logaritmo é definido apenas para argumentos positivos. O domínio de uma função logarítmica é, portanto, o conjunto de entradas que tornam seu argumento positivo, e encontrar esse conjunto é um problema de inequação antes de ser um problema de logaritmo.
 
-## A shifted argument
+## Um argumento deslocado
 
-For \(f(x) = \log_b(x - k)\), the argument is \(x - k\). The condition is \(x - k > 0\), which rearranges to \(x > k\). The domain is the open interval \((k, \infty)\).
+Para \(f(x) = \log_b(x - k)\), o argumento é \(x - k\). A condição é \(x - k > 0\), que se rearranja para \(x > k\). O domínio é o intervalo aberto \((k, \infty)\).
 
-The endpoint is excluded because the argument would be zero at \(x = k\), and the logarithm of zero is not defined. The smallest integer in the domain is the first integer strictly greater than \(k\), which is \(k + 1\).
+O extremo é excluído porque o argumento seria zero em \(x = k\), e o logaritmo de zero não é definido. O menor número inteiro no domínio é o primeiro inteiro estritamente maior que \(k\), que é \(k + 1\).
 
-A graph makes the shift visible. The vertical asymptote of \(y = \log_b x\) at \(x = 0\) moves to \(x = k\), and the curve lives to the right of that line.
+Um gráfico torna o deslocamento visível. A assíntota vertical de \(y = \log_b x\) em \(x = 0\) se desloca para \(x = k\), e a curva existe à direita dessa reta.
 
-## A reversed argument
+## Um argumento invertido
 
-For \(f(x) = \log_b(k - x)\), the argument is \(k - x\). The condition is \(k - x > 0\), which rearranges to \(x < k\). The domain is \((-\infty, k)\), and the largest integer in it is \(k - 1\).
+Para \(f(x) = \log_b(k - x)\), o argumento é \(k - x\). A condição é \(k - x > 0\), que se rearranja para \(x < k\). O domínio é \((-\infty, k)\), e o maior número inteiro nele é \(k - 1\).
 
-The direction of the inequality flips because the coefficient of \(x\) is negative. Dividing or multiplying an inequality by a negative number reverses its sign, and forgetting that step produces the complement of the correct domain.
+O sentido da inequação se inverte porque o coeficiente de \(x\) é negativo. Dividir ou multiplicar uma inequação por um número negativo inverte seu sinal, e esquecer esse passo produz o complemento do domínio correto.
 
-Here the graph approaches the asymptote from the left. The curve exists only on the side where the argument is positive.
+Aqui o gráfico se aproxima da assíntota pela esquerda. A curva existe apenas no lado em que o argumento é positivo.
 
-## A quadratic argument
+## Um argumento quadrático
 
-When the argument is quadratic, the logarithm is defined wherever the quadratic is positive. For \(f(x) = \log_b(x^2 - k)\), the condition is \(x^2 > k\).
+Quando o argumento é quadrático, o logaritmo é definido onde quer que o quadrático seja positivo. Para \(f(x) = \log_b(x^2 - k)\), a condição é \(x^2 > k\).
 
-If \(k\) is positive, the solution is \(x < -\sqrt{k}\) or \(x > \sqrt{k}\). The interval between the two square roots is excluded because the quadratic is negative there.
+Se \(k\) é positivo, a solução é \(x < -\sqrt{k}\) ou \(x > \sqrt{k}\). O intervalo entre as duas raízes quadradas é excluído porque o quadrático é negativo ali.
 
-The smallest positive integer in the domain is the first integer greater than \(\sqrt{k}\). Since the inequality is strict, that value is \(\lfloor \sqrt{k} \rfloor + 1\). The same reasoning applies to the negative branch, where the largest negative integer is one less than \(-\sqrt{k}\).
+O menor número inteiro positivo no domínio é o primeiro inteiro maior que \(\sqrt{k}\). Como a inequação é estrita, esse valor é \(\lfloor \sqrt{k} \rfloor + 1\). O mesmo raciocínio se aplica ao ramo negativo, em que o maior inteiro negativo é um a menos que \(-\sqrt{k}\).

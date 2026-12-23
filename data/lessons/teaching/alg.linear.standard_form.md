@@ -1,135 +1,135 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Standard Form
+# Forma geral
 
-We've seen that a linear relationship can be expressed with an equation in  slope-intercept form  or with an equation in  point-slope form . There is a third form that you can use to write line equations. It's known as "standard form".
+Vimos que uma relação linear pode ser expressa por uma equação na forma reduzida ou na forma ponto-inclinação. Há uma terceira forma que você pode usar para escrever equações de retas. Ela é conhecida como "forma geral".
 
-## Standard Form Definition
+## Definição de forma geral
 
-Imagine gathering donations to pay for a $$\$10{,}000$$ medical procedure you cannot afford. Oversimplifying the mathematics a bit, suppose that there were only two types of donors in the world: those who will donate $$\$20$$ and those who will donate $$\$100$$. How many of each, or what combination, do you need to reach the funding goal? That is, if $x$ people donate $$\$20$$ and $y$ people donate $$\$100$$, what numbers could $x$ and $y$ be to meet your goal? The donors of the first type have collectively donated $20x$ dollars, and the donors of the second type have collectively donated $100y$.
+Imagine que você está arrecadando doações para pagar um procedimento médico de $$\$10.000$$ que você não pode pagar. Simplificando um pouco a matemática, suponha que existam apenas dois tipos de doadores no mundo: os que doarão $$\$20$$ e os que doarão $$\$100$$. Quantos de cada tipo, ou que combinação, você precisa para atingir a meta de arrecadação? Isto é, se $x$ pessoas doarem $$\$20$$ e $y$ pessoas doarem $$\$100$$, quais números $x$ e $y$ poderiam ser para atingir sua meta? Os doadores do primeiro tipo doaram, coletivamente, $20x$ dólares, e os doadores do segundo tipo doaram, coletivamente, $100y$.
 
-To reach $$\$10{,}000$$, altogether you'd need to have
+Para atingir $$\$10.000$$, no total você precisaria ter
 
 $$
  20x+100y=10000 
 $$
 
-This is an example of a line equation in *standard form*.
+Este é um exemplo de equação de reta na *forma geral*.
 
-**Definition**
+**Definição**
 
-Standard Form
+Forma geral
 
-It is always possible to write an equation for a line in the form
+É sempre possível escrever uma equação de uma reta na forma
 
 $$
  Ax+By=C 
 $$
 
-where $A$, $B$, and $C$ are three numbers (each of which might be 0, although at least one of $A$ and $B$ must be nonzero). This form of a line equation is called *standard form*. In the context of an application, the meaning of $A$, $B$, and $C$ depends on that context. This equation is called "standard" form perhaps because *any* line can be written this way, even vertical lines, which do not have slope and therefore cannot be written using slope-intercept or point-slope form.
+em que $A$, $B$ e $C$ são três números (cada um deles pode ser 0, embora pelo menos um entre $A$ e $B$ deva ser diferente de zero). Essa forma de equação de reta é chamada de *forma geral*. No contexto de uma aplicação, o significado de $A$, $B$ e $C$ depende desse contexto. Essa equação é chamada de forma "geral" talvez porque *qualquer* reta pode ser escrita assim, até mesmo retas verticais, que não têm coeficiente angular e, portanto, não podem ser escritas usando a forma reduzida ou a forma ponto-inclinação.
 
-**Exercise**
+**Exercício**
 
-Returning to the example with donations for the medical procedure, let's examine the equation
+Voltando ao exemplo das doações para o procedimento médico, vamos examinar a equação
 
 $$
  20x+100y=10000 
 $$
 
-. What units are attached to each part of this equation? The 10000 is in dollars. Both $x$ and $y$ are numbers of people. Both the 20 and the 100 are in dollars per person. So the terms $20x$ and $100y$ are ultimately in dollars. Note how both sides of the equation are in dollars.
+. Que unidades estão associadas a cada parte dessa equação? O 10000 está em dólares. Tanto $x$ quanto $y$ são números de pessoas. Tanto o 20 quanto o 100 estão em dólares por pessoa. Assim, os termos $20x$ e $100y$ estão, em última análise, em dólares. Observe como ambos os lados da equação estão em dólares.
 
-What is the slope of the linear relationship? It's not immediately visible since $m$ is not part of the standard form equation. But we can use algebra to isolate $y$:
+Qual é o coeficiente angular da relação linear? Ele não é imediatamente visível, pois $m$ não faz parte da equação na forma geral. Mas podemos usar álgebra para isolar $y$:
 
 $$
 \begin{aligned}20x+100y&=10000 \\ 100y&=\highlight{-20x}+10000 \\ y&=\divideunder{-20x+10000}{100} \\ y&=\frac{-20x}{100}+\frac{10000}{100} \\ y&=-\frac{1}{5}x+100\end{aligned}
 $$
 
-. And we see that the slope is $-\frac{1}{5}$.
+. E vemos que o coeficiente angular é $-\frac{1}{5}$.
 
-What units are on that slope? As always, the units on slope are $\frac{y\text{-unit}}{x\text{-unit}}$. In this case that's $\frac{\text{person}}{\text{person}}$, which sounds a little weird, but this slope of $-\frac{1}{5}\frac{\text{person}}{\text{person}}$ is saying that for every 5 extra *people* who donate $$\$20$$, you need 1 fewer *person* donating $$\$100$$ to still reach your goal.
+Quais unidades estão nesse coeficiente angular? Como sempre, as unidades do coeficiente angular são $\frac{\text{unidade de }y}{\text{unidade de }x}$. Neste caso, isso é $\frac{\text{pessoa}}{\text{pessoa}}$, o que soa um pouco estranho, mas esse coeficiente angular de $-\frac{1}{5}\frac{\text{pessoa}}{\text{pessoa}}$ está dizendo que, para cada 5 *pessoas* a mais que doarem $$\$20$$, você precisa de 1 *pessoa* a menos doando $$\$100$$ para ainda atingir sua meta.
 
-What is the $y$-intercept? Since we've already converted the equation into slope-intercept form, we can see that it is at $(0,100)$. This tells us that if 0 people donate $$\$20$$, then you will need 100 people donating $$\$100$$ to meet the goal.
+Qual é a interseção com o eixo $y$? Como já convertemos a equação para a forma reduzida, podemos ver que ela está em $(0,100)$. Isso nos diz que, se 0 pessoas doarem $$\$20$$, então você precisará de 100 pessoas doando $$\$100$$ para atingir a meta.
 
-What does a graph for this line look like? We've already converted into slope-intercept form, and we could use that to make the graph. But when given a line in standard form, there is another approach that may be preferable. Returning to
+Como é o gráfico dessa reta? Já convertemos para a forma reduzida, e poderíamos usar isso para fazer o gráfico. Mas, quando recebemos uma reta na forma geral, há outra abordagem que pode ser preferível. Voltando a
 
 $$
  20x+100y=10000 
 $$
 
-, let's calculate the $y$-intercept and the $x$-intercept from scratch. Recall that these are *points* where the line crosses the $y$-axis and $x$-axis. To be on the $y$-axis means that $x=0$, and to be on the $x$-axis means that $y=0$. All these "0"s make the resulting algebra easy to finish:
+, vamos calcular a interseção com o eixo $y$ e a interseção com o eixo $x$ do zero. Lembre-se de que esses são *pontos* em que a reta cruza o eixo $y$ e o eixo $x$. Estar no eixo $y$ significa que $x=0$, e estar no eixo $x$ significa que $y=0$. Todos esses "0"s tornam a álgebra resultante fácil de terminar:
 
 $$
 \begin{aligned}20x+100y&=10000&20x+100y&=10000 \\ 20(\substitute{0})+100y&=10000&20x+100(\substitute{0})&=10000 \\ 100y&=10000&20x&=10000 \\ y&=\divideunder{10000}{100}& x&=\divideunder{10000}{20} \\ y&=100& x&=500\end{aligned}
 $$
 
-So we have a $y$-intercept at $(0,100)$ and an $x$-intercept at $(500,0)$. If we plot these, we get to mark especially relevant points given the context, and then drawing a straight line between them gives us  the figure .
+Assim, temos uma interseção com o eixo $y$ em $(0,100)$ e uma interseção com o eixo $x$ em $(500,0)$. Se marcarmos esses pontos, conseguimos destacar pontos especialmente relevantes dado o contexto, e então traçar uma reta entre eles nos dá a figura.
 
-## The Importance of $x$- and $y$-Intercepts
+## A importância das interseções com os eixos $x$ e $y$
 
-With a linear relationship (and other types of equations too), we are often interested in the $x$-intercept and $y$-intercept because they have special meaning in context. For example, in  the figure , the $x$-intercept implies that if *no one* donates $$\$100$$, you need 500 people to donate $$\$20$$ to get us to $$\$10{,}000$$. And the $y$-intercept implies if *no one* donates $$\$20$$, you need 100 people to donate $$\$100$$. Let's look at another example.
+Com uma relação linear (e também com outros tipos de equações), frequentemente nos interessamos pela interseção com o eixo $x$ e pela interseção com o eixo $y$ porque elas têm significado especial no contexto. Por exemplo, na figura, a interseção com o eixo $x$ implica que, se *ninguém* doar $$\$100$$, você precisa de 500 pessoas doando $$\$20$$ para chegar a $$\$10.000$$. E a interseção com o eixo $y$ implica que, se *ninguém* doar $$\$20$$, você precisa de 100 pessoas doando $$\$100$$. Vejamos outro exemplo.
 
-**Example**
+**Exemplo**
 
-James owns a restaurant that uses about 32 lb of flour every day. He just purchased 1200 lb of flour. Model the amount of flour that remains $x$ days later with a linear equation, and interpret the meaning of its $x$-intercept and $y$-intercept.
+James é dono de um restaurante que usa cerca de 14,5 kg de farinha todos os dias. Ele acabou de comprar 544 kg de farinha. Modele a quantidade de farinha que resta $x$ dias depois com uma equação linear e interprete o significado de sua interseção com o eixo $x$ e de sua interseção com o eixo $y$.
 
-Since the rate of change is constant ($-32$ lb every day), and we know the initial value, we can model the amount of flour at the restaurant with a  slope-intercept form  equation:
-
-$$
- y=-32x+1200 
-$$
-
-where $x$ represents the number of days passed since the initial purchase, and $y$ represents the amount of flour left (in lb).
-
-A line's $x$-intercept is on the $x$-axis, so its $y$-value must be 0.  To find this line's $x$-intercept, we substitute $y$ with 0, and solve for $x$:
+Como a taxa de variação é constante ($-14,5$ kg por dia), e conhecemos o valor inicial, podemos modelar a quantidade de farinha no restaurante com uma equação na forma reduzida:
 
 $$
-\begin{aligned}y&=-32x+1200 \\ \substitute{0}&=-32x+1200 \\ \highlight{-1200}&=-32x \\ \divideunder{-1200}{-32}&=x \\ 37.5&=x\end{aligned}
+ y=-14,5x+544 
 $$
 
-So the line's $x$-intercept is at $(37.5,0)$. In context this means the flour would last for 37.5 days.
+em que $x$ representa o número de dias passados desde a compra inicial, e $y$ representa a quantidade de farinha restante (em kg).
 
-A line's $y$-intercept is on the $y$-axis, so its $x$-value must be 0. This line equation is already in slope-intercept form, so we simply recognize that its $y$-intercept is at $(0,1200)$. In general though, we would substitute $x$ with 0, and we have:
+A interseção de uma reta com o eixo $x$ está sobre o eixo $x$, então seu valor de $y$ deve ser 0. Para encontrar a interseção dessa reta com o eixo $x$, substituímos $y$ por 0 e resolvemos para $x$:
 
 $$
-\begin{aligned}y&=-32x+1200 \\ y&=-32(\substitute{0})+1200 \\ y&=1200\end{aligned}
+\begin{aligned}y&=-14,5x+544 \\ \substitute{0}&=-14,5x+544 \\ \highlight{-544}&=-14,5x \\ \divideunder{-544}{-14,5}&=x \\ 37,5&=x\end{aligned}
 $$
 
-So yes, the line's $y$-intercept is at $(0,1200)$. This means that when the flour was purchased, there was 1200 lb of it. In other words, the $y$-intercept tells us one of the original pieces of information: in the beginning, James purchased 1200 of flour.
+Assim, a interseção da reta com o eixo $x$ está em $(37,5;0)$. No contexto, isso significa que a farinha duraria 37,5 dias.
 
-The important thing is that both intercepts have relevant meaning in the context of the example. One was the initial amount of flour, and the other was how long until we would run out of flour.
+A interseção de uma reta com o eixo $y$ está sobre o eixo $y$, então seu valor de $x$ deve ser 0. Essa equação de reta já está na forma reduzida, então simplesmente reconhecemos que sua interseção com o eixo $y$ está em $(0,544)$. Em geral, porém, substituiríamos $x$ por 0, e teríamos:
 
-If a line is in standard form, it may be easiest to graph it using its two intercepts.
+$$
+\begin{aligned}y&=-14,5x+544 \\ y&=-14,5(\substitute{0})+544 \\ y&=544\end{aligned}
+$$
 
-**Example**
+Então sim, a interseção da reta com o eixo $y$ está em $(0,544)$. Isso significa que, quando a farinha foi comprada, havia 544 kg dela. Em outras palavras, a interseção com o eixo $y$ nos diz uma das informações originais: no início, James comprou 544 kg de farinha.
 
-Graph $2x-3y=-6$ using its intercepts. And then use the intercepts to calculate the line's slope.
+O importante é que ambas as interseções têm significado relevante no contexto do exemplo. Uma era a quantidade inicial de farinha, e a outra era quanto tempo levaria até que a farinha acabasse.
 
-To graph a line by its $x$-intercept and $y$-intercept, it might help to first set up a table like in  the figure :
+Se uma reta está na forma geral, pode ser mais fácil fazer seu gráfico usando suas duas interseções.
 
-*Intercepts of $2x-3y=-6$*
+**Exemplo**
 
-A table like this might help you stay focused on searching for *two* points. As To find an $x$-intercept, $y$ must be 0. This is why we put 0 in the $y$-value cell of the $x$-intercept row. Similarly, a line's $y$-intercept has $x=0$, and we put 0 into the $x$-value cell of the $y$-intercept row.
+Faça o gráfico de $2x-3y=-6$ usando suas interseções. E depois use as interseções para calcular o coeficiente angular da reta.
 
-Next, we calculate the line's $x$-intercept by substituting $y=0$ into the equation
+Para fazer o gráfico de uma reta por sua interseção com o eixo $x$ e sua interseção com o eixo $y$, pode ajudar primeiro montar uma tabela como na figura:
+
+*Interseções de $2x-3y=-6$*
+
+Uma tabela como essa pode ajudar você a se manter focado na busca por *dois* pontos. Para encontrar uma interseção com o eixo $x$, $y$ deve ser 0. É por isso que colocamos 0 na célula do valor de $y$ da linha da interseção com o eixo $x$. De modo semelhante, a interseção de uma reta com o eixo $y$ tem $x=0$, e colocamos 0 na célula do valor de $x$ da linha da interseção com o eixo $y$.
+
+Em seguida, calculamos a interseção da reta com o eixo $x$ substituindo $y=0$ na equação
 
 $$
 \begin{aligned}2x-3y&=-6 \\ 2x-3(\substitute{0})&=-6 \\ 2x&=-6 \\ x&=-3\end{aligned}
 $$
 
-So the line's $x$-intercept is $(-3,0)$.
+Assim, a interseção da reta com o eixo $x$ é $(-3,0)$.
 
-Similarly, we substitute $x=0$ into the equation to calculate the $y$-intercept:
+De modo semelhante, substituímos $x=0$ na equação para calcular a interseção com o eixo $y$:
 
 $$
 \begin{aligned}2x-3y&=-6 \\ 2(\substitute{0})-3y&=-6 \\ -3y&=-6 \\ y&=2\end{aligned}
 $$
 
-So the line's $y$-intercept is $(0,2)$.
+Assim, a interseção da reta com o eixo $y$ é $(0,2)$.
 
-*Intercepts of $2x-3y=-6$*
+*Interseções de $2x-3y=-6$*
 
-With both intercepts' coordinates, we can graph the line:
-There is a slope triangle from the $x$-intercept to the origin up to the $y$-intercept. It tells us that the slope is
+Com as coordenadas das duas interseções, podemos fazer o gráfico da reta:
+Há um triângulo de inclinação da interseção com o eixo $x$ até a origem e até a interseção com o eixo $y$. Ele nos diz que o coeficiente angular é
 
 $$
  m=\frac{\Delta y}{\Delta x}=\frac{2}{3} 
@@ -137,89 +137,89 @@ $$
 
 .
 
-This last example generalizes to a fact worth noting.
+Esse último exemplo se generaliza em um fato que vale a pena observar.
 
-**Fact**
+**Fato**
 
-If a line's $x$-intercept is at $(r,0)$ and its $y$-intercept is at $(0,b)$, then the slope of the line is $-\frac{b}{r}$. (Unless the line passes through the origin, in which case both $r$ and $b$ equal 0, and then this fraction is undefined. And the slope of the line could be anything.)
+Se a interseção de uma reta com o eixo $x$ está em $(r,0)$ e sua interseção com o eixo $y$ está em $(0,b)$, então o coeficiente angular da reta é $-\frac{b}{r}$. (A menos que a reta passe pela origem, caso em que tanto $r$ quanto $b$ são iguais a 0, e então essa fração é indefinida. E o coeficiente angular da reta poderia ser qualquer valor.)
 
-**Exercise**
+**Exercício**
 
-What is its $x$-intercept?
+Qual é sua interseção com o eixo $x$?
 
-Solution
+Solução
 
-What is its $y$-intercept?
+Qual é sua interseção com o eixo $y$?
 
-Solution
+Solução
 
-What is its slope?
+Qual é seu coeficiente angular?
 
-Solution
+Solução
 
-**Exercise**
+**Exercício**
 
-## Transforming between Standard Form and Slope-Intercept Form
+## Transformando entre a forma geral e a forma reduzida
 
-Sometimes a linear equation arises in  standard form , but it would be useful to see that equation in  slope-intercept form . Or perhaps, vice versa.
+Às vezes uma equação linear aparece na forma geral, mas seria útil ver essa equação na forma reduzida. Ou talvez o contrário.
 
-**Example**
+**Exemplo**
 
-Change $2x-3y=-6$ to slope-intercept form, and then graph it. (This is the same equation from  the example ).
+Mude $2x-3y=-6$ para a forma reduzida e depois faça seu gráfico. (Esta é a mesma equação do exemplo).
 
-Since a line in slope-intercept form looks like $y=\ldots$, we will isolate $y$:
+Como uma reta na forma reduzida se parece com $y=\ldots$, vamos isolar $y$:
 
 $$
 \begin{aligned}2x-3y&=-6 \\ -3y&=-6\subtractright{2x} \\ -3y&=-2x-6 \\ y&=\divideunder{-2x-6}{-3} \\ y&=\frac{-2x}{-3}-\frac{6}{-3} \\ y&=\frac{2}{3}x+2\end{aligned}
 $$
 
-In the third line, we wrote $-2x-6$ on the right side, instead of $-6-2x$. The only reason we did this is because we are headed to slope-intercept form, where the $x$-term is traditionally written first.
+Na terceira linha, escrevemos $-2x-6$ no lado direito, em vez de $-6-2x$. A única razão para fazermos isso é que estamos indo em direção à forma reduzida, em que o termo com $x$ é tradicionalmente escrito primeiro.
 
-Now we can see that the slope is $\frac{2}{3}$ and the $y$-intercept is at $(0,2)$. With these things found, we can graph the line using slope triangles.
+Agora podemos ver que o coeficiente angular é $\frac{2}{3}$ e a interseção com o eixo $y$ está em $(0,2)$. Com esses elementos encontrados, podemos fazer o gráfico da reta usando triângulos de inclinação.
 
-Compare this graphing method with the Graphing by Intercepts method in  the example . We have more points in this graph, thus we can graph the line more accurately.
+Compare este método de gráfico com o método de gráfico por interseções do exemplo. Temos mais pontos neste gráfico, assim podemos fazer o gráfico da reta com mais precisão.
 
-*Graphing $2x-3y=-6 $ with Slope Triangles*
+*Gráfico de $2x-3y=-6 $ com triângulos de inclinação*
 
-**Example**
+**Exemplo**
 
-Graph $2x-3y=0$.
+Faça o gráfico de $2x-3y=0$.
 
-First, we will try (and fail) to graph this line using its $x$- and $y$-intercepts.
+Primeiro, tentaremos (e falharemos) fazer o gráfico dessa reta usando suas interseções com os eixos $x$ e $y$.
 
-Trying to find the $x$-intercept:
+Tentando encontrar a interseção com o eixo $x$:
 
 $$
 \begin{aligned}2x-3y&=0 \\ 2x-3(\substitute{0})&=0 \\ 2x&=0 \\ x&=0\end{aligned}
 $$
 
-So the line's $x$-intercept is at $(0,0)$, at the origin. Hmm, the origin is *also* on the $y$-axis So we've also found the $y$-intercept even though that was not the immediate goal.
+Assim, a interseção da reta com o eixo $x$ está em $(0,0)$, na origem. Hmm, a origem *também* está no eixo $y$. Então também encontramos a interseção com o eixo $y$, mesmo que esse não fosse o objetivo imediato.
 
-Since both intercepts are the same point, there is no way to use the intercepts alone to graph this line. So what can be done?
+Como as duas interseções são o mesmo ponto, não há como usar apenas as interseções para fazer o gráfico dessa reta. Então o que pode ser feito?
 
-One is to convert the line equation into slope-intercept form:
+Uma opção é converter a equação da reta para a forma reduzida:
 
 $$
 \begin{aligned}2x-3y&=0 \\ -3y&=0\subtractright{2x} \\ -3y&=-2x \\ y&=\divideunder{-2x}{-3} \\ y&=\frac{2}{3}x\end{aligned}
 $$
 
-So the line's slope is $\frac{2}{3}$, and we can graph the line using slope triangles and the intercept at $(0,0)$, as in  the figure .
+Assim, o coeficiente angular da reta é $\frac{2}{3}$, e podemos fazer o gráfico da reta usando triângulos de inclinação e a interseção em $(0,0)$, como na figura.
 
-*Graphing $2x-3y=0 $ with Slope Triangles*
+*Gráfico de $2x-3y=0 $ com triângulos de inclinação*
 
-If $C=0$ in a  standard form equation , it's convenient to graph it by first converting the equation to  slope-intercept form .
+Se $C=0$ em uma equação na forma geral, é conveniente fazer seu gráfico convertendo primeiro a equação para a forma reduzida.
 
-**Example**
+**Exemplo**
 
-Write the equation $y=\frac{2}{3}x+2$ in standard form.
+Escreva a equação $y=\frac{2}{3}x+2$ na forma geral.
 
-Once we subtract $\frac{2}{3}x$ on both sides of the equation, we have
+Depois de subtrair $\frac{2}{3}x$ em ambos os lados da equação, temos
 
 $$
  -\frac{2}{3}x+y=2 
 $$
 
-Technically, this equation is already in standard form $Ax+By=C$. However, you might like to end up with an equation that has no fractions, so you could multiply each side by 3:
+Tecnicamente, essa equação já está na forma geral $Ax+By=C$. No entanto, você pode preferir terminar com uma equação que não tenha frações, então poderia multiplicar cada lado por 3:
 
 $$
 \begin{aligned}\multiplyleft{3}\left(-\frac{2}{3}x+y\right)&=\multiplyleft{3}2 \\ -2x+3y&=6\end{aligned}
@@ -227,17 +227,16 @@ $$
 
 ##
 
-**Exercise**
+**Exercício**
 
-What kind of line has an equation in standard form, but cannot be written in slope-intercept form or point-slope form?
+Que tipo de reta tem uma equação na forma geral, mas não pode ser escrita na forma reduzida ou na forma ponto-inclinação?
 
-**Exercise**
+**Exercício**
 
-What are some reasons why you might want to find the $x$- and $y$-intercepts of a line?
+Quais são algumas razões pelas quais você poderia querer encontrar as interseções de uma reta com os eixos $x$ e $y$?
 
-**Exercise**
+**Exercício**
 
-What is not immediately apparent from standard form, that *is* immediately apparent from slope-intercept form and point-slope form?
+O que não é imediatamente aparente na forma geral, mas *é* imediatamente aparente na forma reduzida e na forma ponto-inclinação?
 
 ##
-

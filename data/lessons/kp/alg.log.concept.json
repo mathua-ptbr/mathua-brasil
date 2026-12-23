@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Relate logarithms to exponents",
-      "Identify base and argument",
-      "Read log notation"
+      "Relacionar logaritmos a expoentes",
+      "Identificar base e logaritmando",
+      "Ler a notação de logaritmo"
     ]
   },
   {
-    "label": "Basic identities",
-    "section": "Basic identities",
+    "label": "Identidades básicas",
+    "section": "Identidades básicas",
     "subgoals": [
-      "Apply log_b(1) = 0",
-      "Apply log_b(b) = 1",
-      "Use the inverse property"
+      "Aplicar log_b(1) = 0",
+      "Aplicar log_b(b) = 1",
+      "Usar a propriedade inversa"
     ]
   },
   {
-    "label": "Logarithmic function",
-    "section": "Logarithmic function",
+    "label": "Função logarítmica",
+    "section": "Função logarítmica",
     "subgoals": [
-      "Recognize the log function",
-      "State its domain",
-      "Sketch its shape"
+      "Reconhecer a função logarítmica",
+      "Determinar seu domínio",
+      "Esboçar seu gráfico"
     ]
   }
 ]

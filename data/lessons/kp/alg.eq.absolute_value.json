@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Recognize an absolute value equation",
-      "Set up the two cases",
-      "Solve each case"
+      "Reconhecer uma equação modular",
+      "Montar os dois casos",
+      "Resolver cada caso"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Apply the nonnegativity property",
-      "Handle equal absolute values",
-      "Check for extraneous solutions"
+      "Aplicar a propriedade da não negatividade",
+      "Trabalhar com valores absolutos iguais",
+      "Verificar soluções estranhas"
     ]
   },
   {
-    "label": "Solving absolute value equations",
-    "section": "Solving absolute value equations",
+    "label": "Resolução de equações modulares",
+    "section": "Resolução de equações com valor absoluto",
     "subgoals": [
-      "Isolate the absolute value",
-      "Write both sign cases",
-      "Verify each solution"
+      "Isolar o valor absoluto",
+      "Escrever os dois casos de sinal",
+      "Verificar cada solução"
     ]
   }
 ]

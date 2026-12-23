@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rewriting the equation",
-    "section": "Rewriting the equation",
+    "label": "Reescrevendo a equação",
+    "section": "Reescrevendo a equação",
     "subgoals": [
-      "Read the equation as a logarithm statement",
-      "Rewrite it as the base raised to the value",
-      "Isolate the unknown as a power"
+      "Ler a equação como uma sentença logarítmica",
+      "Reescrevê-la como a base elevada ao valor",
+      "Isolar a incógnita como uma potência"
     ]
   },
   {
-    "label": "Checking the domain",
-    "section": "Checking the domain",
+    "label": "Verificando o domínio",
+    "section": "Verificando o domínio",
     "subgoals": [
-      "Require the unknown to be positive",
-      "Combine logarithms only within the domain",
-      "Test each candidate in the original equation"
+      "Exigir que a incógnita seja positiva",
+      "Combinar logaritmos apenas dentro do domínio",
+      "Testar cada candidato na equação original"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Reduce the model to a rewritten logarithm",
-      "Divide by the rate or coefficient",
-      "Attach the units the model supplies"
+      "Reduzir o modelo a um logaritmo reescrito",
+      "Dividir pela taxa ou pelo coeficiente",
+      "Anexar as unidades fornecidas pelo modelo"
     ]
   }
 ]

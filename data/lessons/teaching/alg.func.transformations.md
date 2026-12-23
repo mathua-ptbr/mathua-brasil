@@ -1,15 +1,15 @@
-# Transformations of Graphs
+# Transformações de Gráficos
 
-**Transformation:** a shift, stretch or reflection that turns the graph of one function into the graph of a related function; additions outside the function move it vertically, additions inside move it horizontally.
+**Transformação:** um deslocamento, alongamento ou reflexão que transforma o gráfico de uma função no gráfico de uma função relacionada; adições fora da função a movem verticalmente, adições dentro a movem horizontalmente.
 
-## Shifts and reflections
+## Deslocamentos e reflexões
 
-Adding a constant to the output moves the whole graph up by that amount, and subtracting moves it down. Negating the output reflects the graph across the horizontal axis, turning every height into its opposite. These changes act on the values the function returns, so they are the easy ones to read: what the graph produces is changed directly, and the shape is otherwise untouched.
+Adicionar uma constante à saída move todo o gráfico para cima nessa quantidade, e subtrair o move para baixo. Negar a saída reflete o gráfico em relação ao eixo horizontal, transformando cada altura em seu oposto. Essas mudanças atuam sobre os valores que a função retorna, então são as mais fáceis de ler: o que o gráfico produz é alterado diretamente, e a forma permanece inalterada no restante.
 
-## Stretches and compressions
+## Alongamentos e compressões
 
-Multiplying the output by a constant stretches the graph vertically when the constant exceeds one and compresses it when the constant is between zero and one. Inside the function the effect on the graph is inverted: doubling the input compresses the graph horizontally by a factor of two, because each output now arrives twice as soon. Students predict inside changes wrongly for exactly this reason, so it is worth stating plainly: inside transformations do the opposite of what they appear to do.
+Multiplicar a saída por uma constante alonga o gráfico verticalmente quando a constante é maior que um e o comprime quando a constante está entre zero e um. Dentro da função, o efeito sobre o gráfico é invertido: dobrar a entrada comprime o gráfico horizontalmente por um fator de dois, porque cada saída agora chega duas vezes mais cedo. Os estudantes preveem erradamente as mudanças internas exatamente por esse motivo, então vale afirmar com clareza: as transformações internas fazem o oposto do que parecem fazer.
 
-## Order matters
+## A ordem importa
 
-When several transformations are applied at once, the order in which they are read changes the result. A horizontal shift followed by a horizontal stretch is not the same as the stretch followed by the shift, because the shift is itself scaled by the stretch. The reliable method is to identify the parent function, list the transformations from the outside in, and apply them to the coordinates of a few known points rather than to the formula alone.
+Quando várias transformações são aplicadas ao mesmo tempo, a ordem em que são lidas altera o resultado. Um deslocamento horizontal seguido de um alongamento horizontal não é o mesmo que o alongamento seguido do deslocamento, porque o deslocamento é ele próprio escalado pelo alongamento. O método confiável é identificar a função original, listar as transformações de fora para dentro e aplicá-las às coordenadas de alguns pontos conhecidos, em vez de aplicá-las apenas à fórmula.

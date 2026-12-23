@@ -1,29 +1,29 @@
 [
   {
-    "label": "Where two lines meet",
-    "section": "Where two lines meet",
+    "label": "Onde duas retas se encontram",
+    "section": "Onde duas retas se encontram",
     "subgoals": [
-      "Locate the crossing point",
-      "Read x before y",
-      "Confirm the point in both equations"
+      "Localizar o ponto de interseção",
+      "Ler x antes de y",
+      "Confirmar o ponto nas duas equações"
     ]
   },
   {
-    "label": "Reading a graph accurately",
-    "section": "Reading a graph accurately",
+    "label": "Ler um gráfico com precisão",
+    "section": "Lendo um gráfico com precisão",
     "subgoals": [
-      "Draw each line from two points",
-      "Estimate coordinates between grid lines",
-      "Replace guessing with algebra"
+      "Traçar cada reta a partir de dois pontos",
+      "Estimar coordenadas entre as linhas da malha",
+      "Substituir o chute pela álgebra"
     ]
   },
   {
-    "label": "When the picture disagrees",
-    "section": "When the picture disagrees",
+    "label": "Quando a figura não bate",
+    "section": "Quando a figura discorda",
     "subgoals": [
-      "Recognise parallel lines",
-      "Recognise one line drawn twice",
-      "Use substitution to settle the case"
+      "Reconhecer retas paralelas",
+      "Reconhecer uma reta traçada duas vezes",
+      "Usar a substituição para resolver o caso"
     ]
   }
 ]

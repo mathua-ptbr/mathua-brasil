@@ -1,19 +1,19 @@
 {
   "concept": "alg.quad.formula",
-  "setup": "You are solving [[q]] = 0 with the quadratic formula.",
+  "setup": "Você está resolvendo [[q]] = 0 com a fórmula de Bhaskara.",
   "steps": [
     {
       "fact": "b",
-      "say": "The formula works on ax² + bx + c = 0; here a = 1, b = [[b]] and c = [[c]]."
+      "say": "A fórmula se aplica a ax² + bx + c = 0; aqui a = 1, b = [[b]] e c = [[c]]."
     },
     {
       "fact": "disc",
-      "say": "Under the square root goes b² − 4ac, which is [[b2]] − [[four_c]] = [[disc]]."
+      "say": "Sob a raiz quadrada vai b² − 4ac, que é [[b2]] − [[four_c]] = [[disc]]."
     },
     {
       "fact": "r1",
-      "say": "With ± that gives the two roots [[r1]] and [[r2]]."
+      "say": "Com o ±, isso dá as duas raízes [[r1]] e [[r2]]."
     }
   ],
-  "answer": "So the solutions are [[r1]] and [[r2]]."
+  "answer": "Portanto, as soluções são [[r1]] e [[r2]]."
 }

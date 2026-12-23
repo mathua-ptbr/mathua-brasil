@@ -1,127 +1,127 @@
-> Content sourced from [Algebrica](https://algebrica.org/geometric-series/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/geometric-series/), CC BY-NC 4.0
 
-## What is a geometric series
+## O que é uma série geométrica
 
-The **geometric series** is defined as the infinite sum:
+A **série geométrica** é definida como a soma infinita:
 
 \[\sum_{n=0}^{\infty} r^n \]
 
-\( r \) is the common ratio, which defines how each term is obtained by multiplying the previous one by \( r \). If \( r = 0 \), the geometric series converges and its sum is 1, since all terms after the first are zero: \[\sum_{n=0}^{\infty} 0^n = 1 + 0 + 0 + \dots = 1 \]
+\( r \) é a razão comum, que define como cada termo é obtido multiplicando o anterior por \( r \). Se \( r = 0 \), a série geométrica converge e sua soma é 1, pois todos os termos após o primeiro são zero: \[\sum_{n=0}^{\infty} 0^n = 1 + 0 + 0 + \dots = 1 \]
 
-If \( r = 1 \), the series diverges, because the sequence of partial sums grows without bound: \[s_n = 1 + 1 + \dots + 1 = n + 1 \quad \rightarrow \quad \lim_{n \to \infty} s_n = \infty \]
+Se \( r = 1 \), a série diverge, porque a sequência das somas parciais cresce sem limite: \[s_n = 1 + 1 + \dots + 1 = n + 1 \quad \rightarrow \quad \lim_{n \to \infty} s_n = \infty \]
 
-##### While a geometric series focuses on the sum of terms, it is built upon the underlying structure of a [geometric sequence](<../geometric-sequance>), an ordered list where each term is obtained by multiplying the previous one by a constant ratio.
+##### Enquanto uma série geométrica se concentra na soma dos termos, ela é construída sobre a estrutura subjacente de uma [progressão geométrica](<../geometric-sequance>), uma lista ordenada em que cada termo é obtido multiplicando o anterior por uma razão constante.
 
-The geometric series is fundamental because its behavior is well understood and precisely characterized. As a result, it serves as a reference model for analyzing more complex series. In particular, for [series with positive terms](<../series-with-positive-terms/>), the geometric series can be used in comparison tests to determine convergence or divergence.
+A série geométrica é fundamental porque seu comportamento é bem compreendido e precisamente caracterizado. Como resultado, ela serve como modelo de referência para analisar séries mais complexas. Em particular, para [séries de termos positivos](<../series-with-positive-terms/>), a série geométrica pode ser usada em testes de comparação para determinar convergência ou divergência.
 
-##### If a given series can be bounded above or below by a geometric series, we can often deduce the nature of the series by analogy.
+##### Se uma dada série puder ser limitada superior ou inferiormente por uma série geométrica, muitas vezes podemos deduzir a natureza da série por analogia.
 
 
-The \( n \)-th partial sum of a geometric [series](<../series>) with \( r \ne 0 \) and \( r \ne 1 \) is given by:
+A \( n \)-ésima soma parcial de uma [série](<../series>) geométrica com \( r \ne 0 \) e \( r \ne 1 \) é dada por:
 
 \[S_n = \sum_{k=0}^{n} r^k = \frac{1 - r^{n+1}}{1 - r} \]
 
-This result is obtained starting from:
+Esse resultado é obtido a partir de:
 
 \[s_n = 1 + r + r^2 + r^3 + \dots + r^n \]
 
-Multiplying both sides by \( r \), we get:
+Multiplicando ambos os lados por \( r \), obtemos:
 
 \[\begin{align} r \cdot s_n &= r(1 + r + r^2 + \dots + r^n) \\\\[0.5em] &= r + r^2 + r^3 + \dots + r^n + r^{n+1} \\\ &= 1+ r + r^2 + r^3 + \dots + r^n + r^{n+1} -1 \\\ \end{align} \]
 
-In the last term of the equation, we added and subtracted \( +1 \). This way, the expression from \( 1 + \dots + r^n \) becomes \( s_n \). By substituting the values, we obtain:
+No último termo da equação, somamos e subtraímos \( +1 \). Dessa forma, a expressão de \( 1 + \dots + r^n \) se torna \( s_n \). Substituindo os valores, obtemos:
 
 \[\begin{align} r \cdot s_n &= s_n + r^{n+1} - 1 \\\\[0.5em] s_n (1 - r) &= 1 - r^{n+1} \end{align} \]
 
-and finally:
+e, finalmente:
 
-\[s_n = \frac{1 - r^{n+1}}{1 - r} \quad \text{for } r \ne 1 \]
+\[s_n = \frac{1 - r^{n+1}}{1 - r} \quad \text{para } r \ne 1 \]
 
-##### The condition \( r \ne 1 \) is essential; otherwise, the denominator becomes zero and the formula is undefined.
+##### A condição \( r \ne 1 \) é essencial; caso contrário, o denominador se anula e a fórmula fica indefinida.
 
 
-Let us now consider the case where \( |r| < 1 \). In this case, the geometric series converges, because the terms get smaller and smaller in absolute value. The infinite sum can be computed using the formula:
+Consideremos agora o caso em que \( |r| < 1 \). Nesse caso, a série geométrica converge, porque os termos ficam cada vez menores em valor absoluto. A soma infinita pode ser calculada usando a fórmula:
 
 \[\sum_{n=0}^{\infty} r^n = \frac{1}{1 - r} \]
 
-This result holds because \( \lim_{n \to \infty} r^{n+1} = 0 \) when \( |r| < 1 \), which simplifies the formula for the partial sum:
+Esse resultado vale porque \( \lim_{n \to \infty} r^{n+1} = 0 \) quando \( |r| < 1 \), o que simplifica a fórmula da soma parcial:
 
 \[s_n = \frac{1 - r^{n+1}}{1 - r} \quad \rightarrow \quad \lim_{n \to \infty} s_n = \frac{1}{1 - r} \]
 
-In general, when the index starts at a value \( n > 0 \), for example \( \alpha \), the formula for the sum of the geometric series becomes:
+Em geral, quando o índice começa em um valor \( n > 0 \), por exemplo \( \alpha \), a fórmula da soma da série geométrica se torna:
 
 \[\sum_{n=\alpha}^{\infty} r^n = \frac{r^{\alpha}}{1 - r} \]
 
 
-In the case where \( r > 1 \), the geometric series diverges. This happens because the terms \( r^n \) grow larger and larger as \( n \to \infty \), and so does the sequence of partial sums:
+No caso em que \( r > 1 \), a série geométrica diverge. Isso acontece porque os termos \( r^n \) crescem cada vez mais à medida que \( n \to \infty \), e o mesmo ocorre com a sequência das somas parciais:
 
 \[\lim_{n \to \infty} s_n = \lim_{n \to \infty} \sum_{k=0}^{n} r^k = \infty \]
 
-Since the terms do not tend to zero and their sum grows without bound, the series does not have a finite limit and therefore diverges.
+Como os termos não tendem a zero e sua soma cresce sem limite, a série não tem limite finito e, portanto, diverge.
 
 
-Finally, in the case where \( r \leq -1 \), the limit of \( s_n \) does not exist, and the series is indeterminate. This happens because the terms \( r^n \) alternate in sign and grow in magnitude, causing the partial sums \( s_n \) to oscillate without approaching any finite value. As a result, the series does not converge nor diverge to infinity, but instead has no limit at all. For example, if \( r = -2 \), the terms become:
+Finalmente, no caso em que \( r \leq -1 \), o limite de \( s_n \) não existe, e a série é indeterminada. Isso acontece porque os termos \( r^n \) alternam de sinal e crescem em magnitude, fazendo com que as somas parciais \( s_n \) oscilem sem se aproximar de nenhum valor finito. Como resultado, a série não converge nem diverge para o infinito, mas simplesmente não tem limite algum. Por exemplo, se \( r = -2 \), os termos se tornam:
 
 \[1 - 2 + 4 - 8 + 16 - \dots \]
 
-and the sequence of partial sums fluctuates increasingly without stabilizing, making the series divergent in an oscillatory and unbounded way.
+e a sequência das somas parciais flutua cada vez mais sem se estabilizar, tornando a série divergente de forma oscilatória e ilimitada.
 
 
-Therefore, we can conclude that the series:
+Portanto, podemos concluir que a série:
 
-  * converges if \( |r| < 1 \) and its sum is \( \dfrac{1}{1 - r} \) when the index starts at a value \(n = 0\), or \( \dfrac{r^\alpha}{1 - r}\) when the index starts at a value \(n > 0\);
-  * diverges to \( +\infty \) if \( r \geq 1 \);
-  * is indeterminate if \( r \leq -1 \).
+  * converge se \( |r| < 1 \) e sua soma é \( \dfrac{1}{1 - r} \) quando o índice começa em um valor \(n = 0\), ou \( \dfrac{r^\alpha}{1 - r}\) quando o índice começa em um valor \(n > 0\);
+  * diverge para \( +\infty \) se \( r \geq 1 \);
+  * é indeterminada se \( r \leq -1 \).
 
 
-## Example
+## Exemplo
 
-Let’s study the behavior of the following geometric series and compute its sum.
+Vamos estudar o comportamento da seguinte série geométrica e calcular sua soma.
 
 \[\sum_{n=0}^{\infty} \frac{3^n + 4^n}{5^n}\]
 
 
-By the linearity of summation, we can rewrite the series as the sum of two geometric series:
+Pela linearidade do somatório, podemos reescrever a série como a soma de duas séries geométricas:
 
 \[\sum_{n=0}^{\infty} \left( \frac{3}{5} \right)^n + \sum_{n=0}^{\infty} \left( \frac{4}{5} \right)^n\]
 
-We observe that the common ratio of both series is \(< 1\), therefore, by the properties of geometric series, both series converge. Let us now compute the sum. Let us recall that the sum of a geometric series is given by:
+Observamos que a razão comum de ambas as séries é \(< 1\), portanto, pelas propriedades das séries geométricas, ambas as séries convergem. Vamos agora calcular a soma. Lembremos que a soma de uma série geométrica é dada por:
 
 \[\sum_{n=0}^{\infty} r^n = \frac{1}{1 - r} \]
 
-We have:
+Temos:
 
 \[\sum_{n=0}^{\infty} \left( \frac{3}{5} \right)^n = \frac{1}{1 - \frac{3}{5}} = \frac{1}{\frac{2}{5}} = \frac{5}{2}\]
 
 \[\sum_{n=0}^{\infty} \left( \frac{4}{5} \right)^n = \frac{1}{1 - \frac{4}{5}} = \frac{1}{\frac{1}{5}} = 5\]
 
-By adding the two values, we obtain:
+Somando os dois valores, obtemos:
 
 \[\frac{5}{2} + 5 = \frac{15}{2}\]
 
-Therefore, the series converges and its sum is: \[\frac{15}{2} \]
+Portanto, a série converge e sua soma é: \[\frac{15}{2} \]
 
-##### Geometric series are among the easiest to work with, since their convergence is straightforward to determine, and their sum can be computed when they converge.
+##### As séries geométricas estão entre as mais fáceis de trabalhar, pois sua convergência é simples de determinar e sua soma pode ser calculada quando elas convergem.
 
-## Determine the nature of the following series and compute their sum.
+## Determine a natureza das seguintes séries e calcule sua soma.
 
-  * \[\text{1. } \quad \sum_{n=1}^{\infty} \left( \sqrt{3} \right)^n\] [solution](<../tests/geometric-series/#s1>)
+  * \[\text{1. } \quad \sum_{n=1}^{\infty} \left( \sqrt{3} \right)^n\] [solução](<../tests/geometric-series/#s1>)
 
-  * \[\text{2. } \quad \sum_{n=1}^{\infty} \left( 3k + 2 \right)^n \] [solution](<../tests/geometric-series/#s2>)
+  * \[\text{2. } \quad \sum_{n=1}^{\infty} \left( 3k + 2 \right)^n \] [solução](<../tests/geometric-series/#s2>)
 
-  * \[\text{3. } \quad \sum_{n=1}^{\infty} \left( 1 - 2 \cos x \right)^n \] [solution](<../tests/geometric-series/#s3>)
+  * \[\text{3. } \quad \sum_{n=1}^{\infty} \left( 1 - 2 \cos x \right)^n \] [solução](<../tests/geometric-series/#s3>)
 
 
-##### The proposed series are carefully designed to help you consolidate your understanding of infinite series. Try analyzing their behavior and computing their sums on your own before checking the provided solutions.
+##### As séries propostas foram cuidadosamente elaboradas para ajudá-lo a consolidar sua compreensão das séries infinitas. Tente analisar seu comportamento e calcular suas somas por conta própria antes de verificar as soluções fornecidas.
 
-## Glossary
+## Glossário
 
-  * Geometric series: a sum of terms where each term is obtained by multiplying the previous one by a constant ratio.
+  * Série geométrica: uma soma de termos em que cada termo é obtido multiplicando o anterior por uma razão constante.
 
-  * Geometric sequence: an ordered list of numbers where each term after the first is found by multiplying the previous one by a fixed, non-zero number called the common ratio.
+  * Progressão geométrica: uma lista ordenada de números em que cada termo após o primeiro é encontrado multiplicando o anterior por um número fixo e não nulo chamado de razão comum.
 
-  * Common ratio \( r \): the constant value by which each term in a geometric series or sequence is multiplied to obtain the next term.
+  * Razão comum \( r \): o valor constante pelo qual cada termo de uma série ou progressão geométrica é multiplicado para obter o próximo termo.
 
-  * Comparison tests: methods used to determine the convergence or divergence of a series by comparing it to a known convergent or divergent series, such as a geometric series.
+  * Testes de comparação: métodos usados para determinar a convergência ou divergência de uma série comparando-a com uma série conhecida como convergente ou divergente, como uma série geométrica.
 
-  * Oscillation: the behavior of a sequence of partial sums that fluctuates without settling on a specific value.
+  * Oscilação: o comportamento de uma sequência de somas parciais que flutua sem se estabilizar em um valor específico.

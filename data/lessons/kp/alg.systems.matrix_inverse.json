@@ -1,29 +1,29 @@
 [
   {
-    "label": "The determinant",
-    "section": "The determinant",
+    "label": "O determinante",
+    "section": "O determinante",
     "subgoals": [
-      "Compute a d minus b c",
-      "Reject a singular coefficient matrix",
-      "Read the determinant before inverting"
+      "Calcular a d menos b c",
+      "Rejeitar uma matriz de coeficientes singular",
+      "Ler o determinante antes de inverter"
     ]
   },
   {
-    "label": "The x-coordinate",
-    "section": "The x-coordinate",
+    "label": "A coordenada x",
+    "section": "A coordenada x",
     "subgoals": [
-      "Write the inverse of a two by two matrix",
-      "Multiply the inverse by the constant vector",
-      "Divide the first numerator by the determinant"
+      "Escrever a inversa de uma matriz dois por dois",
+      "Multiplicar a inversa pelo vetor de constantes",
+      "Dividir o primeiro numerador pelo determinante"
     ]
   },
   {
-    "label": "The y-coordinate",
-    "section": "The y-coordinate",
+    "label": "A coordenada y",
+    "section": "A coordenada y",
     "subgoals": [
-      "Use the second row of the inverse",
-      "Subtract the second cross product",
-      "Check both coordinates in the original system"
+      "Usar a segunda linha da inversa",
+      "Subtrair o segundo produto cruzado",
+      "Conferir as duas coordenadas no sistema original"
     ]
   }
 ]

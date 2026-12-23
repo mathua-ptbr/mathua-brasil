@@ -1,29 +1,29 @@
 [
   {
-    "label": "Forming the reciprocal polynomial",
-    "section": "Forming the reciprocal polynomial",
+    "label": "Formação do polinômio recíproco",
+    "section": "Formando o polinômio recíproco",
     "subgoals": [
-      "Reverse the coefficient order",
-      "Identify the new leading coefficient",
-      "Keep every sign unchanged"
+      "Inverter a ordem dos coeficientes",
+      "Identificar o novo coeficiente líder",
+      "Manter todos os sinais inalterados"
     ]
   },
   {
-    "label": "Roots and reciprocals",
-    "section": "Roots and reciprocals",
+    "label": "Raízes e inversos",
+    "section": "Raízes e inversos",
     "subgoals": [
-      "Map a root to its reciprocal",
-      "Check that no root is zero",
-      "Connect the two root sets"
+      "Associar cada raiz ao seu inverso",
+      "Verificar que nenhuma raiz é zero",
+      "Relacionar os dois conjuntos de raízes"
     ]
   },
   {
-    "label": "Coefficients and Vieta",
-    "section": "Coefficients and Vieta",
+    "label": "Coeficientes e Girard",
+    "section": "Coeficientes e Girard",
     "subgoals": [
-      "Compute the reciprocal sum",
-      "Compute the reciprocal product",
-      "Use the even degree for the sign"
+      "Calcular a soma dos inversos",
+      "Calcular o produto dos inversos",
+      "Usar o grau par para determinar o sinal"
     ]
   }
 ]

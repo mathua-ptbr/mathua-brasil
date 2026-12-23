@@ -1,26 +1,26 @@
 [
   {
-    "label": "The Point-Slope Form",
-    "section": "The Point-Slope Form",
+    "label": "A Forma Ponto-Inclinação",
+    "section": "A Forma Ponto-Inclinação",
     "subgoals": [
-      "Write y - y1 = m(x - x1)",
-      "Identify the point and the slope"
+      "Escrever y - y1 = m(x - x1)",
+      "Identificar o ponto e o coeficiente angular"
     ]
   },
   {
-    "label": "Building an Equation",
-    "section": "Building an Equation",
+    "label": "Construindo uma Equação",
+    "section": "Construindo uma Equação",
     "subgoals": [
-      "Find the slope from two points",
-      "Substitute a known point"
+      "Encontrar o coeficiente angular a partir de dois pontos",
+      "Substituir um ponto conhecido"
     ]
   },
   {
-    "label": "Converting Forms",
-    "section": "Converting Forms",
+    "label": "Convertendo Formas",
+    "section": "Convertendo Formas",
     "subgoals": [
-      "Rewrite point-slope as slope-intercept",
-      "Rewrite as standard form"
+      "Reescrever a forma ponto-inclinação como forma reduzida",
+      "Reescrever como forma geral"
     ]
   }
 ]

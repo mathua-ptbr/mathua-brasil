@@ -1,15 +1,15 @@
 {
   "concept": "alg.log.model",
-  "setup": "The equation says log base [[b]] of x equals [[k]].",
+  "setup": "A equação diz que o log de x na base [[b]] é igual a [[k]].",
   "steps": [
     {
       "fact": "k",
-      "say": "A logarithm reports the exponent, so the equation means the base [[b]] raised to the power [[k]] equals x."
+      "say": "Um logaritmo informa o expoente, então a equação significa que a base [[b]] elevada à potência [[k]] é igual a x."
     },
     {
       "fact": "answer",
-      "say": "Evaluating that power gives [[answer]]."
+      "say": "Calcular essa potência dá [[answer]]."
     }
   ],
-  "answer": "So x = [[answer]]."
+  "answer": "Portanto, x = [[answer]]."
 }

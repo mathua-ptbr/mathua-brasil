@@ -1,27 +1,27 @@
 {
   "concept": "alg.func.linear",
-  "setup": "This is about the line y = mx + b, or whether a relation is a function at all.",
+  "setup": "Trata-se da reta y = mx + b, ou de verificar se uma relação é ou não uma função.",
   "steps": [
     {
       "fact": "is_slope",
-      "say": "In y = mx + b the m is the slope, so it can be read straight off the coefficient of x.",
+      "say": "Em y = mx + b, o m é o coeficiente angular, então pode ser lido diretamente no coeficiente de x.",
       "optional": true
     },
     {
       "fact": "is_intercept",
-      "say": "The b is the y-intercept: the value of y when x is 0, which is the point where the line crosses the y-axis.",
+      "say": "O b é a interseção com o eixo y: o valor de y quando x é 0, que é o ponto em que a reta cruza o eixo y.",
       "optional": true
     },
     {
       "fact": "is_linear_yes",
-      "say": "A non-vertical straight line hits any vertical line at exactly one point, so it passes the vertical line test and defines a function.",
+      "say": "Uma reta não vertical encontra qualquer reta vertical em exatamente um ponto, então passa no teste da reta vertical e define uma função.",
       "optional": true
     },
     {
       "fact": "is_vertical",
-      "say": "Here x is pinned to a single value, which makes the relation a vertical line. A vertical line meets most vertical lines at a whole point rather than one, so it fails the vertical line test and is not a function.",
+      "say": "Aqui x está fixado em um único valor, o que torna a relação uma reta vertical. Uma reta vertical encontra a maioria das retas verticais em um segmento inteiro, e não em um único ponto, então falha no teste da reta vertical e não é uma função.",
       "optional": true
     }
   ],
-  "answer": "So the answer is [[answer]]."
+  "answer": "Portanto, a resposta é [[answer]]."
 }

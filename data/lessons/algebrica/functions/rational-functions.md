@@ -1,94 +1,94 @@
-> Content sourced from [Algebrica](https://algebrica.org/rational-functions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/rational-functions/), CC BY-NC 4.0
 
-## What are rational functions
+## O que são funções racionais
 
-Rational functions are [functions](<../functions>) in which both the numerator and the denominator are [polynomials](<../polynomials>), typically of degrees \(n\) and \(m\). They are usually written in the form
+Funções racionais são [funções](<../functions>) em que tanto o numerador quanto o denominador são [polinômios](<../polynomials>), tipicamente de graus \(n\) e \(m\). Costumam ser escritas na forma
 
 \[y = \frac{P(x)}{Q(x)} \]
 
-where \(P(x)\) and \(Q(x)\) are polynomials and \(Q(x) \neq 0\). In their most explicit form, a rational function can be expressed as
+em que \(P(x)\) e \(Q(x)\) são polinômios e \(Q(x) \neq 0\). Em sua forma mais explícita, uma função racional pode ser expressa como
 
 \[y = \frac{a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0}{b_m x^m + b_{m-1} x^{m-1} + \dots + b_1 x + b_0} \]
 
-To make this structure more concrete, consider the simple function:
+Para tornar essa estrutura mais concreta, considere a função simples:
 
 \[R(x) = \frac{2x + 3}{x - 1} \]
 
-In this example both the numerator and the denominator are first–degree polynomials. The expression is well defined for every real number except the value that makes the denominator vanish. Here this happens at \(x = 1\), which must therefore be excluded. The [domain](<../determining-the-domain-of-a-function/>) of the function is:
+Nesse exemplo, tanto o numerador quanto o denominador são polinômios do primeiro grau. A expressão está bem definida para todo número real, exceto o valor que anula o denominador. Aqui isso ocorre em \(x = 1\), que, portanto, deve ser excluído. O [domínio](<../determining-the-domain-of-a-function/>) da função é:
 
 \[{\, x \in \mathbb{R} : x \neq 1 \,} \]
 
-Even in such an elementary case, we see the typical features of a rational function: a clearly recognisable algebraic form, a domain determined by the points where the denominator becomes zero, and a behaviour that can be further explored through limits, asymptotes, and algebraic simplification.
+Mesmo em um caso tão elementar, vemos as características típicas de uma função racional: uma forma algébrica claramente reconhecível, um domínio determinado pelos pontos em que o denominador se anula e um comportamento que pode ser explorado mais a fundo por meio de limites, assíntotas e simplificação algébrica.
 
-## Properties
+## Propriedades
 
-  * [Domain](<../determining-the-domain-of-a-function/>): it consists of all real numbers except those that make the denominator \( Q(x) \) equal to zero. \(D = \mathbb{R} \setminus { x \in \mathbb{R} \mid Q(x) = 0 .}\)
-  * Range: it represents the set of all [real values](<types-of-numbers>) that the function is capable of attaining, except for those that are inherently unreachable based on the function’s algebraic structure. In essence, it depends on the specific form and behavior of the function.
+  * [Domínio](<../determining-the-domain-of-a-function/>): é formado por todos os números reais, exceto aqueles que anulam o denominador \( Q(x) \). \(D = \mathbb{R} \setminus { x \in \mathbb{R} \mid Q(x) = 0 .}\)
+  * Imagem: representa o conjunto de todos os [valores reais](<types-of-numbers>) que a função é capaz de assumir, exceto aqueles que são inerentemente inalcançáveis com base na estrutura algébrica da função. Em essência, depende da forma específica e do comportamento da função.
 
 
-##### As for the [evenness or oddness](<../even-and-odd-functions/>) of the function, as well as its boundedness, [monotonicity](<../increasing-and-decreasing-functions/>), concavity, and convexity, these properties cannot be determined in advance. They depend entirely on the specific form of the rational function under consideration.
+##### Quanto à [paridade ou imparidade](<../even-and-odd-functions/>) da função, bem como à sua limitação, [monotonicidade](<../increasing-and-decreasing-functions/>), concavidade e convexidade, essas propriedades não podem ser determinadas de antemão. Dependem inteiramente da forma específica da função racional em questão.
 
-## Continuity of rational functions
+## Continuidade das funções racionais
 
-Rational functions are among the most well-behaved objects in real analysis when it comes to continuity. Since they are defined as ratios of polynomials and polynomials are continuous for all real numbers, a rational function is automatically continuous at any point \(x_0\) where \(Q(x_0) \neq 0\). Possible discontinuities occur only at the solutions of:
+As funções racionais estão entre os objetos mais bem comportados da análise real no que diz respeito à continuidade. Como são definidas como razões de polinômios e os polinômios são contínuos para todos os números reais, uma função racional é automaticamente contínua em qualquer ponto \(x_0\) em que \(Q(x_0) \neq 0\). Possíveis descontinuidades ocorrem apenas nas soluções de:
 
 \[Q(x) = 0 \]
 
-where the expression is not defined. Even in these cases, the type of discontinuity is highly structured. If numerator and denominator both vanish:
+em que a expressão não está definida. Mesmo nesses casos, o tipo de descontinuidade é altamente estruturado. Se o numerador e o denominador se anulam simultaneamente:
 
 \[P(x_0) = 0 \quad Q(x_0) = 0 \]
 
-the discontinuity may be removable, since a common factor can often be cancelled. If instead
+a descontinuidade pode ser removível, pois muitas vezes é possível cancelar um fator comum. Se, em vez disso,
 
 \[P(x_0) \neq 0 \quad Q(x_0) = 0 \]
 
-the function diverges and a vertical asymptote appears.
+a função diverge e surge uma assíntota vertical.
 
-###### Because their behaviour is dictated by algebraic properties, rational functions are continuous everywhere on their domain and exhibit only a small, predictable set of discontinuities.
+###### Como seu comportamento é ditado por propriedades algébricas, as funções racionais são contínuas em todo o seu domínio e exibem apenas um conjunto pequeno e previsível de descontinuidades.
 
-## Limits at infinity for rational functions
+## Limites no infinito para funções racionais
 
-To understand how a rational function behaves for very large values of \(x\), it is enough to examine how fast the numerator and the denominator grow. Far from the origin, the lower–degree terms become negligible, and the function is essentially governed by the degrees and leading coefficients of the two polynomials. Consider: \[R(x) = \frac{P(x)}{Q(x)} \] where \(P(x)\) and \(Q(x)\) have degrees \(n\) and \(m\). The comparison between \(n\) and \(m\) determines the behaviour of the function as \(x \to \pm\infty\):
+Para entender como uma função racional se comporta para valores muito grandes de \(x\), basta examinar a rapidez com que o numerador e o denominador crescem. Longe da origem, os termos de menor grau tornam-se desprezíveis, e a função é essencialmente governada pelos graus e pelos coeficientes principais dos dois polinômios. Considere: \[R(x) = \frac{P(x)}{Q(x)} \] em que \(P(x)\) e \(Q(x)\) têm graus \(n\) e \(m\). A comparação entre \(n\) e \(m\) determina o comportamento da função quando \(x \to \pm\infty\):
 
-If \(n < m\), the denominator dominates and the limit is: \[\lim_{x \to \pm\infty} R(x) = 0 \]
+Se \(n < m\), o denominador domina e o limite é: \[\lim_{x \to \pm\infty} R(x) = 0 \]
 
-If \(n = m\), the highest–degree terms balance. The limit becomes the ratio of the leading coefficients:  
+Se \(n = m\), os termos de maior grau se equilibram. O limite passa a ser a razão dos coeficientes principais:  
 \[\lim_{x \to \pm\infty} R(x) = \frac{a_n}{b_m} \]
 
-If \(n = m + 1\), the function behaves like a line for large \(|x|\), giving rise to an oblique asymptote. Although the limit does not exist as a finite number, the difference: \[R(x) - (ax + b) \] tends to zero for a suitable line \(ax + b\).
+Se \(n = m + 1\), a função se comporta como uma reta para \(|x|\) grande, dando origem a uma assíntota oblíqua. Embora o limite não exista como número finito, a diferença: \[R(x) - (ax + b) \] tende a zero para uma reta adequada \(ax + b\).
 
-If \(n > m + 1\), the numerator grows too fast, and the function diverges, depending on the signs of the leading terms:  
+Se \(n > m + 1\), o numerador cresce rápido demais, e a função diverge, dependendo dos sinais dos termos principais:  
 \[\lim_{x \to \pm\infty} R(x) = \pm\infty \]
 
-##### These cases offer a structured way to predict the long-range behaviour of any rational function simply by looking at the degrees of the polynomials involved, without the need for detailed algebraic manipulation.
+##### Esses casos oferecem uma maneira estruturada de prever o comportamento de longo alcance de qualquer função racional simplesmente observando os graus dos polinômios envolvidos, sem a necessidade de manipulação algébrica detalhada.
 
-## Limits at points where the denominator becomes zero
+## Limites em pontos em que o denominador se anula
 
-When analysing a rational function the most delicate situations arise at the values of \(x\) for which the denominator vanishes. Around these points the behaviour of the function can change drastically, and understanding what happens requires distinguishing two fundamentally different cases. In the first case, the denominator becomes zero at a point \(x_0\) while the numerator remains nonzero. This corresponds to the situation: \[Q(x_0) = 0 \qquad P(x_0) \neq 0 \] Near \(x_0\), the expression looks like: \[\frac{P(x_0)}{0} \] which indicates that the function grows without bound as \(x\) approaches that value. What emerges is a true vertical asymptote, and the limit takes the form: \[\lim_{x \to x_0^\pm} R(x) = \pm\infty \] with the sign determined by how the denominator changes on either side of \(x_0\).
-
-
-A different situation occurs when both numerator and denominator become zero at the same point which produces the indeterminate form  
-\[\frac{0}{0} \] In this scenario, the value of the limit cannot be inferred directly from the polynomials evaluated at \(x_0\). The function might simplify to something well-behaved, it might diverge, or it might lead to a finite limit after suitable manipulation. To uncover what truly happens, one usually proceeds by factoring both numerator and denominator to cancel any common factors, or by applying [L’Hôpital’s rule](<../hopital-rule/>) when its conditions are satisfied.
-
-## Asymptotes
-
-Rational functions always exhibit at least one type of [asymptote](<../asymptotes/>), the nature of which depends on the specific structure of the function. In general, the following cases can be identified:
-
-  * If \( Q(x_0) = 0 \) and \( P(x_0) \neq 0 \), then \( x = x_0 \), that is the point where the denominator becomes zero, is a vertical asymptote.
-  * If the degree of \( P(x) \) is equal to the degree of \( Q(x) \), that is, \( n = m \), the function has a horizontal asymptote at the ratio of the leading coefficients \(a_n/b_m\). If \( n < m \), the horizontal asymptote is the x-axis, represented by the line \( y = 0 \).
-  * Finally, an oblique asymptote may occur when the degree of the polynomial \( P(x) \) is greater than the degree of \( Q(x) \), specifically when \( n = m + 1 \).
+Ao analisar uma função racional, as situações mais delicadas surgem nos valores de \(x\) para os quais o denominador se anula. Em torno desses pontos, o comportamento da função pode mudar drasticamente, e entender o que acontece exige distinguir dois casos fundamentalmente diferentes. No primeiro caso, o denominador se anula em um ponto \(x_0\) enquanto o numerador permanece não nulo. Isso corresponde à situação: \[Q(x_0) = 0 \qquad P(x_0) \neq 0 \] Perto de \(x_0\), a expressão se parece com: \[\frac{P(x_0)}{0} \] o que indica que a função cresce sem limite à medida que \(x\) se aproxima desse valor. O que surge é uma verdadeira assíntota vertical, e o limite assume a forma: \[\lim_{x \to x_0^\pm} R(x) = \pm\infty \] com o sinal determinado por como o denominador varia em cada lado de \(x_0\).
 
 
-## Derivatives and integrals
+Uma situação diferente ocorre quando tanto o numerador quanto o denominador se anulam no mesmo ponto, o que produz a forma indeterminada  
+\[\frac{0}{0} \] Nesse cenário, o valor do limite não pode ser inferido diretamente dos polinômios calculados em \(x_0\). A função pode se simplificar para algo bem comportado, pode divergir ou pode levar a um limite finito após uma manipulação adequada. Para descobrir o que realmente acontece, costuma-se fatorar tanto o numerador quanto o denominador para cancelar eventuais fatores comuns, ou aplicar a [regra de L’Hôpital](<../hopital-rule/>) quando suas condições são satisfeitas.
 
-Rational functions are [continuous](<../continuous-functions/>) and differentiable throughout their entire domain. It is not possible to provide a single general form for the [derivative](<../derivatives>), but the expression used to compute it is given by the following formula:
+## Assíntotas
+
+As funções racionais sempre exibem pelo menos um tipo de [assíntota](<../asymptotes/>), cuja natureza depende da estrutura específica da função. Em geral, podem ser identificados os seguintes casos:
+
+  * Se \( Q(x_0) = 0 \) e \( P(x_0) \neq 0 \), então \( x = x_0 \), isto é, o ponto em que o denominador se anula, é uma assíntota vertical.
+  * Se o grau de \( P(x) \) é igual ao grau de \( Q(x) \), ou seja, \( n = m \), a função tem uma assíntota horizontal na razão dos coeficientes principais \(a_n/b_m\). Se \( n < m \), a assíntota horizontal é o eixo x, representado pela reta \( y = 0 \).
+  * Por fim, uma assíntota oblíqua pode ocorrer quando o grau do polinômio \( P(x) \) é maior que o grau de \( Q(x) \), especificamente quando \( n = m + 1 \).
+
+
+## Derivadas e integrais
+
+As funções racionais são [contínuas](<../continuous-functions/>) e diferenciáveis em todo o seu domínio. Não é possível fornecer uma única forma geral para a [derivada](<../derivatives>), mas a expressão usada para calculá-la é dada pela seguinte fórmula:
 
 \[\frac{d}{dx} \left[ \frac{N(x)}{D(x)} \right] = \frac{N'(x)D(x) - N(x)D'(x)}{[D(x)]^2} \]
 
 
-Similarly, there is no single standard method for integrating rational functions; the integration process depends entirely on the specific form of the function. However, in general, the [integral of a rational function](<../integral-of-rational-functions/>) can be computed by applying the following formula:
+Da mesma forma, não existe um único método padrão para integrar funções racionais; o processo de integração depende inteiramente da forma específica da função. No entanto, em geral, a [integral de uma função racional](<../integral-of-rational-functions/>) pode ser calculada aplicando a seguinte fórmula:
 
 \[\int \frac{N(x)}{D(x)} \, dx = \int Q(x) \, dx + \int \frac{R(x)}{D(x)} \, dx \]
 
-  * \( Q(x) \) is the quotient obtained from the division of \( N(x) \) by \( D(x) \).
-  * \( R(x) \) is the remainder of the division.
+  * \( Q(x) \) é o quociente obtido da divisão de \( N(x) \) por \( D(x) \).
+  * \( R(x) \) é o resto da divisão.

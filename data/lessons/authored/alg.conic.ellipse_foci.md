@@ -1,23 +1,23 @@
-# Foci of an ellipse
+# Focos de uma elipse
 
-An ellipse is the set of points whose distances to two fixed foci add to a constant. The major and minor axes determine where the foci lie.
+Uma elipse é o conjunto de pontos cujas distâncias a dois focos fixos somam uma constante. Os eixos maior e menor determinam onde os focos se localizam.
 
-## The defining sum
+## A soma que define
 
-For an ellipse with semi-major axis \(a\), the sum of distances from any point to the two foci is \(2a\). This is independent of the point.
+Para uma elipse com semieixo maior \(a\), a soma das distâncias de qualquer ponto aos dois focos é \(2a\). Isso é independente do ponto.
 
-The major axis is the longer axis. Its half-length is \(a\), and the minor half-length is \(b\).
+O eixo maior é o eixo mais longo. Sua metade do comprimento é \(a\), e a metade do eixo menor é \(b\).
 
-## Finding c
+## Encontrando c
 
-The foci are at distance \(c\) from the center, where \(c^2=a^2-b^2\). For an ellipse, \(c<a\).
+Os focos estão à distância \(c\) do centro, onde \(c^2=a^2-b^2\). Para uma elipse, \(c<a\).
 
-If the larger denominator is under \(y^2\), the major axis is vertical and the foci lie on the \(y\)-axis.
+Se o denominador maior estiver sob \(y^2\), o eixo maior é vertical e os focos ficam sobre o eixo \(y\).
 
-## Checking the numbers
+## Conferindo os números
 
-A Pythagorean triple such as \((a,b,c)=(5,3,4)\) makes the arithmetic exact. Then \(c^2=25-9=16\) and \(c=4\).
+Um terno pitagórico como \((a,b,c)=(5,3,4)\) torna a aritmética exata. Então \(c^2=25-9=16\) e \(c=4\).
 
-The foci always lie inside the ellipse because \(c<a\). A value of \(c\) larger than \(a\) signals an arithmetic or axis error.
+Os focos sempre ficam dentro da elipse porque \(c<a\). Um valor de \(c\) maior que \(a\) indica um erro de aritmética ou de eixo.
 
-The focal distance is always smaller than the semi-major axis. Equality would collapse the ellipse onto a line segment.
+A distância focal é sempre menor que o semieixo maior. A igualdade colapsaria a elipse em um segmento de reta.

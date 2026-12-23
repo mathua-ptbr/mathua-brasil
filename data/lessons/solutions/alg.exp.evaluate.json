@@ -1,15 +1,15 @@
 {
   "concept": "alg.exp.evaluate",
-  "setup": "You are evaluating [[base]]^[[x]].",
+  "setup": "Você está calculando o valor de [[base]]^[[x]].",
   "steps": [
     {
       "fact": "x",
-      "say": "A power is repeated multiplication, so count [[x]] copies of [[base]]."
+      "say": "Uma potência é uma multiplicação repetida, então conte [[x]] cópias de [[base]]."
     },
     {
       "fact": "val",
-      "say": "The product is [[val]]."
+      "say": "O produto é [[val]]."
     }
   ],
-  "answer": "So [[base]]^[[x]] = [[val]]."
+  "answer": "Portanto, [[base]]^[[x]] = [[val]]."
 }

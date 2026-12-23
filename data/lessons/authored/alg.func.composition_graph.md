@@ -1,27 +1,27 @@
-# Composition from graphs
+# Composição a partir de gráficos
 
-Composition chains two functions. The output of the inner function becomes the input of the outer one. When both functions are shown as graphs or tables, the work is a sequence of two readings rather than one formula.
+A composição encadeia duas funções. A saída da função interna torna-se a entrada da função externa. Quando ambas as funções são apresentadas como gráficos ou tabelas, o trabalho é uma sequência de duas leituras em vez de uma única fórmula.
 
-## Reading the inner function first
+## Lendo primeiro a função interna
 
-For \((f \circ g)(x)\), the inner function is \(g\). Read \(g(x)\) first, then use that number as the input to \(f\). The notation is read from the inside out, even though the symbol \(f\) appears first.
+Para \((f \circ g)(x)\), a função interna é \(g\). Leia \(g(x)\) primeiro e, em seguida, use esse número como entrada de \(f\). A notação é lida de dentro para fora, ainda que o símbolo \(f\) apareça primeiro.
 
-Suppose a graph of \(g\) gives \(g(2) = 3\), and a graph of \(f\) gives \(f(3) = 7\). Then \((f \circ g)(2) = 7\). The intermediate value 3 is the bridge between the two graphs.
+Suponha que um gráfico de \(g\) forneça \(g(2) = 3\), e um gráfico de \(f\) forneça \(f(3) = 7\). Então \((f \circ g)(2) = 7\). O valor intermediário 3 é a ponte entre os dois gráficos.
 
-The order is not optional. Using \(f(2)\) and then \(g\) of that value computes a different composition, and the two results usually disagree.
+A ordem não é opcional. Usar \(f(2)\) e depois \(g\) desse valor calcula uma composição diferente, e os dois resultados geralmente não coincidem.
 
-## Composing in the other order
+## Compondo na outra ordem
 
-The composition \((g \circ f)(x)\) reverses the roles. Now \(f\) is inner and \(g\) is outer. Read \(f(x)\) first and feed the result to \(g\).
+A composição \((g \circ f)(x)\) inverte os papéis. Agora \(f\) é interna e \(g\) é externa. Leia \(f(x)\) primeiro e use o resultado como entrada de \(g\).
 
-With the same values, \(f(2) = 3\) and \(g(3) = 7\) would make \((g \circ f)(2) = 7\) as well, but that is a coincidence of the chosen numbers. In general \((f \circ g)(x)\) and \((g \circ f)(x)\) are different functions.
+Com os mesmos valores, \(f(2) = 3\) e \(g(3) = 7\) fariam \((g \circ f)(2) = 7\) também, mas isso é uma coincidência dos números escolhidos. Em geral, \((f \circ g)(x)\) e \((g \circ f)(x)\) são funções diferentes.
 
-Composition is not commutative. It is associative, so three functions can be grouped either way, but swapping the order of two changes the result.
+A composição não é comutativa. Ela é associativa, então três funções podem ser agrupadas de qualquer maneira, mas trocar a ordem de duas altera o resultado.
 
-## Composing a function with itself
+## Compondo uma função com ela mesma
 
-The composition \((f \circ f)(x)\) applies the same rule twice. First compute \(f(x)\), then substitute that output back into \(f\).
+A composição \((f \circ f)(x)\) aplica a mesma regra duas vezes. Primeiro calcule \(f(x)\) e, em seguida, substitua essa saída novamente em \(f\).
 
-For \(f(x) = 2x + 1\), \(f(3) = 7\) and \(f(7) = 15\), so \((f \circ f)(3) = 15\). The general rule is \((f \circ f)(x) = 2(2x+1)+1 = 4x+3\), which gives 15 at \(x = 3\).
+Para \(f(x) = 2x + 1\), \(f(3) = 7\) e \(f(7) = 15\), logo \((f \circ f)(3) = 15\). A regra geral é \((f \circ f)(x) = 2(2x+1)+1 = 4x+3\), que fornece 15 em \(x = 3\).
 
-Graph reading makes the repeated step visible. Start at the input on the horizontal axis, move to the graph of \(f\), and use the height as the next input. Repeating the move is composition with itself.
+A leitura do gráfico torna o passo repetido visível. Comece na entrada sobre o eixo horizontal, vá até o gráfico de \(f\) e use a altura como a próxima entrada. Repetir o movimento é compor a função com ela mesma.

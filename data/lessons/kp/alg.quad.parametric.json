@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Identify the parameter",
-      "Express the family",
-      "Prepare to analyze"
+      "Identificar o parâmetro",
+      "Expressar a família",
+      "Preparar para analisar"
     ]
   },
   {
-    "label": "Role of the discriminant",
-    "section": "The role of the discriminant",
+    "label": "Papel do discriminante",
+    "section": "O papel do discriminante",
     "subgoals": [
-      "Compute the discriminant in terms of the parameter",
-      "Classify by parameter values",
-      "Find the boundary cases"
+      "Calcular o discriminante em função do parâmetro",
+      "Classificar pelos valores do parâmetro",
+      "Encontrar os casos limite"
     ]
   },
   {
-    "label": "Geometric interpretation",
-    "section": "Geometric interpretation of parameter changes",
+    "label": "Interpretação geométrica",
+    "section": "Interpretação geométrica das mudanças no parâmetro",
     "subgoals": [
-      "Shift the graph with the parameter",
-      "Stretch or flip",
-      "Describe the family"
+      "Deslocar o gráfico com o parâmetro",
+      "Esticar ou inverter",
+      "Descrever a família"
     ]
   }
 ]

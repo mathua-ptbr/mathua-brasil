@@ -1,15 +1,15 @@
 {
   "concept": "alg.log.base_equation",
-  "setup": "The equation is \\(\\log_b([[argument]]) = [[exponent]]\\).",
+  "setup": "A equação é \\(\\log_b([[argument]]) = [[exponent]]\\).",
   "steps": [
     {
       "fact": "argument",
-      "say": "Rewrite the logarithm as a power, so \\(b^{[[exponent]]} = [[argument]]\\)."
+      "say": "Reescreva o logaritmo como uma potência, de modo que \\(b^{[[exponent]]} = [[argument]]\\)."
     },
     {
       "fact": "base",
-      "say": "Solving that power equation gives \\(b = [[base]]\\)."
+      "say": "Resolvendo essa equação de potência, obtemos \\(b = [[base]]\\)."
     }
   ],
-  "answer": "The base is [[base]]."
+  "answer": "A base é [[base]]."
 }

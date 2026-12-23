@@ -1,122 +1,122 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Geometry of Lines
+# Geometria das Retas
 
-The equations of horizontal and vertical lines are special and distinguished from the equations other lines. Also, pairs of lines that are parallel or perpendicular to each other have interesting features and properties. This section examines all these geometric features of lines.
+As equações das retas horizontais e verticais são especiais e se distinguem das equações das outras retas. Além disso, pares de retas paralelas ou perpendiculares entre si têm características e propriedades interessantes. Esta seção examina todas essas características geométricas das retas.
 
-*Horizontal Line*
+*Reta Horizontal*
 
-*Vertical Line*
+*Reta Vertical*
 
-*Two Parallel Lines*
+*Duas Retas Paralelas*
 
-*Two Perpendicular Lines*
+*Duas Retas Perpendiculares*
 
-## Horizontal Lines and Vertical Lines
+## Retas Horizontais e Retas Verticais
 
-We learned in  the section  that all lines can be written in  standard form . When either $A$ or $B$ equal 0, we end up with a horizontal or vertical line. Let's take the standard form line equation, $Ax+By=C$, and one at a time let $A=0$ and $B=0$ and simplify each equation.
+Aprendemos na seção que todas as retas podem ser escritas na forma geral. Quando $A$ ou $B$ é igual a 0, obtemos uma reta horizontal ou vertical. Vamos tomar a equação da reta na forma geral, $Ax+By=C$, e, uma de cada vez, fazer $A=0$ e $B=0$ e simplificar cada equação.
 
 $$
 \begin{aligned}Ax+By&=C& Ax+By&=C \\ \substitute{0}x+By&=C& Ax+\substitute{0}y&=C \\ By&=C& Ax&=C \\ y&=\divideunder{C}{B}& x&=\divideunder{C}{A} \\ y&=k& x&=h\end{aligned}
 $$
 
-At the end we just renamed the constant numbers $\frac{C}{B}$ and $\frac{C}{A}$ to $k$ and $h$ because of tradition. What is important, is that you view $h$ and $k$ (as well as $A$, $B$, and $C$) as constants: numbers that have some specific value and don't change.
+No final, apenas renomeamos os números constantes $\frac{C}{B}$ e $\frac{C}{A}$ para $k$ e $h$ por tradição. O importante é que você veja $h$ e $k$ (assim como $A$, $B$ e $C$) como constantes: números que têm algum valor específico e não mudam.
 
-Think about one of these equations: $y=k$. It says that the $y$-value is the same no matter where you are on the line. If you wanted to plot points on this line, you are free to move to the left or to the right on the $x$-axis, but then you always move up (or down) by the same amount to make the $y$-value reach $k$. What does such a line look like?
+Pense em uma dessas equações: $y=k$. Ela diz que o valor de $y$ é o mesmo, não importa em que ponto da reta você esteja. Se você quisesse marcar pontos nessa reta, poderia se mover livremente para a esquerda ou para a direita no eixo $x$, mas depois sempre se moveria para cima (ou para baixo) pela mesma quantidade para que o valor de $y$ chegue a $k$. Como é essa reta?
 
-**Example**
+**Exemplo**
 
-Let's plot the line with equation $y=3$. To plot some points, it doesn't matter what $x$-values we use. All that matters is that $y$ is always 3.
+Vamos traçar a reta de equação $y=3$. Para marcar alguns pontos, não importa quais valores de $x$ usamos. O que importa é que $y$ é sempre 3.
 
-A line like the one in  the figure  is *horizontal*. It is  parallel to the horizontal axis. All the $y$-values of points on a horizontal line are the same. All lines with an equation in the form $y=k$ are horizontal lines.
+Uma reta como a da figura é *horizontal*. Ela é paralela ao eixo horizontal. Todos os valores de $y$ dos pontos de uma reta horizontal são iguais. Todas as retas com equação na forma $y=k$ são retas horizontais.
 
-**Example**
+**Exemplo**
 
-Let's plot the line with equation $x=5$. Points on the line always have $x=5$, so to make a graph, we must move right to 5 on the $x$-axis. From there, it does not matter if we move up or down, we would still be at a place where $x=5$.
+Vamos traçar a reta de equação $x=5$. Os pontos da reta sempre têm $x=5$, então, para fazer o gráfico, devemos nos mover para a direita até 5 no eixo $x$. A partir daí, não importa se nos movemos para cima ou para baixo, ainda estaremos em um lugar onde $x=5$.
 
-A line like this is *vertical*, parallel to the vertical axis. All lines with an  equation in the form $x=h$ (or, in standard form, $Ax+0y=C$) are vertical.
+Uma reta como essa é *vertical*, paralela ao eixo vertical. Todas as retas com equação na forma $x=h$ (ou, na forma geral, $Ax+0y=C$) são verticais.
 
-A line like the one in  the figure  is *vertical*. It is parallel to the vertical axis. All the $y$-values of points on a vertical line are the same. All lines with an equation in the form $x=h$ are vertical lines.
+Uma reta como a da figura é *vertical*. Ela é paralela ao eixo vertical. Todos os valores de $y$ dos pontos de uma reta vertical são iguais. Todas as retas com equação na forma $x=h$ são retas verticais.
 
-**Example**
+**Exemplo**
 
-Zero Slope
+Coeficiente Angular Zero
 
-In  the exercise , we learned that a horizontal line's slope is 0, because the $y$-values don't change as time moves on. So the numerator in the  slope formula  is 0. Now, if we know a line's slope and its $y$-intercept, we can use  slope-intercept form  to write its equation:
+No exercício, aprendemos que o coeficiente angular de uma reta horizontal é 0, porque os valores de $y$ não mudam conforme o tempo passa. Então o numerador na fórmula do coeficiente angular é 0. Agora, se conhecemos o coeficiente angular de uma reta e seu coeficiente linear, podemos usar a forma reduzida para escrever sua equação:
 
 $$
 \begin{aligned}y&=mx+b \\ y&=0x+b \\ y&=b\end{aligned}
 $$
 
-This gives us an alternative way to think about equations of horizontal lines. They have a certain $y$-intercept $b$, and they have slope 0.
+Isso nos dá uma maneira alternativa de pensar nas equações das retas horizontais. Elas têm um certo coeficiente linear $b$ e têm coeficiente angular 0.
 
-We use horizontal lines to model scenarios where there is no change in $y$-values, like when Kato stopped for 12 hours (he deserved a rest)!
+Usamos retas horizontais para modelar situações em que não há mudança nos valores de $y$, como quando Kato parou por 12 horas (ele merecia um descanso)!
 
-**Exercise**
+**Exercício**
 
-Plotting Points
+Marcando Pontos
 
-**Example**
+**Exemplo**
 
-Slope of a Vertical Line
+Coeficiente Angular de uma Reta Vertical
 
-What is the slope of a vertical line?  the figure  shows three lines passing through the origin, each steeper than the last. In each graph, you can see a slope triangle that uses a "run" of 1 unit.
+Qual é o coeficiente angular de uma reta vertical? A figura mostra três retas passando pela origem, cada uma mais inclinada que a anterior. Em cada gráfico, você pode ver um triângulo de coeficiente angular que usa um "avanço" de 1 unidade.
 
-If we continued making the line steeper and steeper until it was vertical, the slope triangle would still have a "run" of 1, but the "rise" would become larger and larger with no upper limit. The slope would be $m=\frac{\text{very large}}{1}$. Actually if the line is vertical, the "rise" segment we've drawn will never make contact with the line. So there won't be any "rise" to correspond with that "run". We usually say that the slope of a vertical line is *undefined*. You can also say that a vertical line "has no slope".
+Se continuássemos tornando a reta cada vez mais inclinada até que ela fosse vertical, o triângulo de coeficiente angular ainda teria um "avanço" de 1, mas a "elevação" se tornaria cada vez maior, sem limite superior. O coeficiente angular seria $m=\frac{\text{muito grande}}{1}$. Na verdade, se a reta é vertical, o segmento de "elevação" que desenhamos nunca fará contato com a reta. Então não haverá nenhuma "elevação" para corresponder àquele "avanço". Costumamos dizer que o coeficiente angular de uma reta vertical é *indefinido*. Você também pode dizer que uma reta vertical "não tem coeficiente angular".
 
-**Fact**
+**Fato**
 
-The slope of a vertical line is undefined.
+O coeficiente angular de uma reta vertical é indefinido.
 
-**Remark**
+**Observação**
 
-Be careful not to mix up "no slope" (which means "its slope is undefined") with "has slope 0". If a line has slope 0, it *does* have a slope.
+Cuidado para não confundir "sem coeficiente angular" (que significa "seu coeficiente angular é indefinido") com "tem coeficiente angular 0". Se uma reta tem coeficiente angular 0, ela *tem* coeficiente angular.
 
-In sports, some players wear number 0. That's not the same thing as not having a number. This is similar to the situation where having slope 0 means you do have a slope, and is different from not having a slope.
+Nos esportes, alguns jogadores usam o número 0. Isso não é a mesma coisa que não ter número. Isso é semelhante à situação em que ter coeficiente angular 0 significa que você tem coeficiente angular, e é diferente de não ter coeficiente angular.
 
-**Exercise**
+**Exercício**
 
-Plotting Points
+Marcando Pontos
 
-**Example**
+**Exemplo**
 
-Let $x$ represent the price of a new 60-inch television at Target on Black Friday (which was $$\$650$$), and let $y$ be the number of hours you will watch something on this TV over its lifetime. What is the relationship between $x$ and $y$?
+Seja $x$ o preço de uma televisão nova de 60 polegadas (152,4 cm) na Target na Black Friday (que era $$\$650$$), e seja $y$ o número de horas que você vai assistir a algo nessa TV ao longo de sua vida útil. Qual é a relação entre $x$ e $y$?
 
-Well, there is no getting around the fact that $x=650$. As for $y$, without any extra information about your viewing habits, it could theoretically be as low as 0 or it could be anything larger than that. If we graph this scenario, we have to graph the equation $x=650$ which we now know to give a vertical line, and we get  the figure .
+Bem, não há como fugir do fato de que $x=650$. Quanto a $y$, sem nenhuma informação extra sobre seus hábitos de assistir TV, teoricamente poderia ser tão baixo quanto 0 ou qualquer valor maior que isso. Se fizermos o gráfico dessa situação, temos que traçar a equação $x=650$, que agora sabemos que dá uma reta vertical, e obtemos a figura.
 
-*&#xA;&#x20;         New TV: hours watched versus purchase price; negative $y$-values omitted since they
-&#x20;         make no sense in context
+*&#xA;&#x20;         TV nova: horas assistidas versus preço de compra; valores negativos de $y$ omitidos, pois
+&#x20;         não fazem sentido no contexto
 &#x20;      &#x20;*
 
-*Summary of Horizontal and Vertical Line Equations*
+*Resumo das Equações de Retas Horizontais e Verticais*
 
-## Parallel Lines
+## Retas Paralelas
 
-What makes two lines parallel?
+O que faz duas retas serem paralelas?
 
-**Example**
+**Exemplo**
 
-Two trees were planted in the same year, and their growth over time is modeled by the two lines in  the figure . Use linear equations to model each tree's growth, and interpret their meanings in this context.
+Duas árvores foram plantadas no mesmo ano, e seu crescimento ao longo do tempo é modelado pelas duas retas da figura. Use equações lineares para modelar o crescimento de cada árvore e interprete seus significados nesse contexto.
 
-*Two Trees' Growth Chart*
+*Gráfico do Crescimento de Duas Árvores*
 
-We can see Tree 1's equation is $y=\frac{2}{3}x+2$, and Tree 2's equation is $y=\frac{2}{3}x+5$. Both trees have been growing at the same rate, $\frac{2}{3}$ feet per year, or 2 feet every 3 years. The two lines have the same slope $\frac{2}{3}$. No matter which line we look at, moving rightward 3 units causes us to move upward 2 units, and so the two lines will never meet. They are parallel.
+Podemos ver que a equação da Árvore 1 é $y=\frac{2}{3}x+2$, e a equação da Árvore 2 é $y=\frac{2}{3}x+5$. Ambas as árvores cresceram à mesma taxa, $\frac{2}{3}$ de pé (cerca de 20,3 cm) por ano, ou 2 pés (cerca de 61 cm) a cada 3 anos. As duas retas têm o mesmo coeficiente angular $\frac{2}{3}$. Não importa qual reta observemos, avançar 3 unidades para a direita nos faz subir 2 unidades, e assim as duas retas nunca se encontram. Elas são paralelas.
 
-**Fact**
+**Fato**
 
-For any two non-vertical lines, they are parallel if and only if they have the same slope. (And any two vertical lines are parallel to each other.)
+Para quaisquer duas retas não verticais, elas são paralelas se e somente se têm o mesmo coeficiente angular. (E quaisquer duas retas verticais são paralelas entre si.)
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-## Perpendicular Lines
+## Retas Perpendiculares
 
-The slopes of two perpendicular lines have a special relationship too.  the figure  walks you through an explanation of this relationship.
+Os coeficientes angulares de duas retas perpendiculares também têm uma relação especial. A figura apresenta uma explicação dessa relação.
 
-*The relationship between slopes of perpendicular lines*
+*A relação entre os coeficientes angulares de retas perpendiculares*
 
-When the first line in  the figure  has slope $m$, the second has slope
+Quando a primeira reta da figura tem coeficiente angular $m$, a segunda tem coeficiente angular
 
 $$
  \frac{\Delta y}{\Delta x}=\frac{-1}{m}=-\frac{1}{m} 
@@ -124,54 +124,54 @@ $$
 
 .
 
-**Fact**
+**Fato**
 
-For two lines that are neither vertical nor horizontal, they are perpendicular to each  other if and only if the slope of one is the *negative reciprocal* of the slope of  the other. That is, if one has slope $m$, the other has slope $-\frac{1}{m}$.  (And a vertical line and a horizontal line are always perpendicular to each other.)
+Para duas retas que não são verticais nem horizontais, elas são perpendiculares entre si se e somente se o coeficiente angular de uma é o *inverso negativo* do coeficiente angular da outra. Ou seja, se uma tem coeficiente angular $m$, a outra tem coeficiente angular $-\frac{1}{m}$. (E uma reta vertical e uma reta horizontal são sempre perpendiculares entre si.)
 
-Another way to say this is that the product of the slopes of two perpendicular lines is $-1$ (assuming both of the lines have a slope in the first place). That is, if there are two perpendicular lines and we let $m_1$ and $m_2$ represent their slopes, then $m_1\cdot m_2=-1$.
+Outra maneira de dizer isso é que o produto dos coeficientes angulares de duas retas perpendiculares é $-1$ (supondo que ambas as retas tenham coeficiente angular, em primeiro lugar). Isto é, se há duas retas perpendiculares e representamos seus coeficientes angulares por $m_1$ e $m_2$, então $m_1\cdot m_2=-1$.
 
-Here are three pairs of perpendicular lines where we can see if the pattern holds.
+Aqui estão três pares de retas perpendiculares nos quais podemos ver se o padrão se mantém.
 
-*&#xA;&#x20;         $y=2x-2$ and $y=-\frac{1}{2}x+2$. Note the relationship between their
-&#x20;         slopes: $2\cdot-\frac{1}{2}=-1$
+*&#xA;&#x20;         $y=2x-2$ e $y=-\frac{1}{2}x+2$. Observe a relação entre seus
+&#x20;         coeficientes angulares: $2\cdot-\frac{1}{2}=-1$
 &#x20;      &#x20;*
 
-*&#xA;&#x20;         $y=-3x+4$ and $y=\frac{1}{3}x-3$. Note the relationship between their
-&#x20;         slopes: $-3\cdot\frac{1}{3}=-1$
+*&#xA;&#x20;         $y=-3x+4$ e $y=\frac{1}{3}x-3$. Observe a relação entre seus
+&#x20;         coeficientes angulares: $-3\cdot\frac{1}{3}=-1$
 &#x20;      &#x20;*
 
-*&#xA;&#x20;         $y=x$ and $y=-x$. Note the relationship between their slopes:
+*&#xA;&#x20;         $y=x$ e $y=-x$. Observe a relação entre seus coeficientes angulares:
 &#x20;         $1\cdot-1=-1$
 &#x20;      &#x20;*
 
-**Example**
+**Exemplo**
 
-Line $A$ passes through $(-2,10)$ and $(3,-10)$. Line $B$ passes through $(-4,-4)$ and $(8,-1)$. Determine whether these two lines are parallel, perpendicular or neither.
+A reta $A$ passa por $(-2,10)$ e $(3,-10)$. A reta $B$ passa por $(-4,-4)$ e $(8,-1)$. Determine se essas duas retas são paralelas, perpendiculares ou nenhuma das duas coisas.
 
-We will use the slope formula to find both lines' slopes:
+Usaremos a fórmula do coeficiente angular para encontrar os coeficientes angulares das duas retas:
 
 $$
-\begin{aligned}\text{Line }A\text{'s slope}&=\frac{y_2-y_1}{x_2-x_1}&\text{Line }B\text{'s slope}&=\frac{y_2-y_1}{x_2-x_1} \\ &=\frac{-10-10}{3-(-2)}&&=\frac{-1-(-4)}{8-(-4)} \\ &=\frac{-20}{5}&&=\frac{3}{12} \\ &=-4&&=\frac{1}{4}\end{aligned}
+\begin{aligned}\text{Coeficiente angular da reta }A&=\frac{y_2-y_1}{x_2-x_1}&\text{Coeficiente angular da reta }B&=\frac{y_2-y_1}{x_2-x_1} \\ &=\frac{-10-10}{3-(-2)}&&=\frac{-1-(-4)}{8-(-4)} \\ &=\frac{-20}{5}&&=\frac{3}{12} \\ &=-4&&=\frac{1}{4}\end{aligned}
 $$
 
-Their slopes are not the same, so those two lines are not parallel.
+Seus coeficientes angulares não são iguais, então essas duas retas não são paralelas.
 
-The product of their slopes is $(-4)\cdot\frac{1}{4}=-1$, which means the two lines are perpendicular.
+O produto de seus coeficientes angulares é $(-4)\cdot\frac{1}{4}=-1$, o que significa que as duas retas são perpendiculares.
 
-**Exercise**
+**Exercício**
 
 ##
 
-**Exercise**
+**Exercício**
 
-Explain the difference between a line that has no slope and a line that has slope 0.
+Explique a diferença entre uma reta que não tem coeficiente angular e uma reta que tem coeficiente angular 0.
 
-**Exercise**
+**Exercício**
 
-If you make a table of $x$- and $y$-values for a horizontal line what special thing will happen in one of the two columns?
+Se você fizer uma tabela de valores de $x$ e $y$ para uma reta horizontal, que coisa especial acontecerá em uma das duas colunas?
 
-**Exercise**
+**Exercício**
 
-If you know two points on one line, and you know two points on a second line, what could you do to determine whether or not the two lines are perpendicular?
+Se você conhece dois pontos em uma reta e conhece dois pontos em uma segunda reta, o que você poderia fazer para determinar se as duas retas são perpendiculares ou não?
 
 ##

@@ -1,29 +1,29 @@
 [
   {
-    "label": "What are composite functions",
-    "section": "What are composite functions",
+    "label": "O que são funções compostas",
+    "section": "O que são funções compostas",
     "subgoals": [
-      "Order inner f first, outer g second",
-      "Check f(A) subset B before composing",
-      "Write g o f: x -> g(f(x)) with domain A"
+      "Aplicar primeiro a função interna f e depois a externa g",
+      "Verificar se f(A) está contido em B antes de compor",
+      "Escrever g o f: x -> g(f(x)) com domínio A"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Plug 2x + 3 into x^2 for (2x + 3)^2",
-      "Evaluate at x = 1 to get 25 as a check",
-      "Note g o f differs from f o g in general"
+      "Substituir 2x + 3 em x^2 para obter (2x + 3)^2",
+      "Calcular o valor em x = 1 para obter 25 como verificação",
+      "Observar que g o f difere de f o g em geral"
     ]
   },
   {
-    "label": "Composition with the inverse",
-    "section": "Composition with the inverse function",
+    "label": "Composição com a inversa",
+    "section": "Composição com a função inversa",
     "subgoals": [
-      "Compose f(f^-1(x)) to recover x",
-      "Require injective plus surjective for invertibility",
-      "Use the identity round-trip to confirm inverses"
+      "Compor f(f^-1(x)) para recuperar x",
+      "Exigir injetora e sobrejetora para a invertibilidade",
+      "Usar a ida e volta da identidade para confirmar inversas"
     ]
   }
 ]

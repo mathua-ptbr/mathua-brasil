@@ -1,15 +1,15 @@
 {
   "concept": "alg.poly.synthetic_division",
-  "setup": "You are dividing by (x − [[r]]).",
+  "setup": "Você está dividindo por (x − [[r]]).",
   "steps": [
     {
       "fact": "r",
-      "say": "Synthetic division evaluates the coefficients at the number being divided by, [[r]], and carries the running values down the column — it is long division without the brackets."
+      "say": "O método de Briot-Ruffini avalia os coeficientes no número pelo qual se está dividindo, [[r]], e transporta os valores acumulados coluna abaixo — é a divisão longa sem os colchetes."
     },
     {
       "fact": "out_b",
-      "say": "The two coefficients that come out are [[out_a]] and [[out_b]]."
+      "say": "Os dois coeficientes que resultam são [[out_a]] e [[out_b]]."
     }
   ],
-  "answer": "So the quotient is [[out_a]]x + [[out_b]]."
+  "answer": "Portanto, o quociente é [[out_a]]x + [[out_b]]."
 }

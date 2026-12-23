@@ -1,29 +1,29 @@
 [
   {
-    "label": "Unions of intervals",
-    "section": "Unions of Intervals",
+    "label": "Uniões de intervalos",
+    "section": "Uniões de Intervalos",
     "subgoals": [
-      "Recognize an or-inequality",
-      "Solve each part",
-      "Union the solutions"
+      "Reconhecer uma inequação com ou",
+      "Resolver cada parte",
+      "Unir as soluções"
     ]
   },
   {
-    "label": "Three-part inequalities",
-    "section": "Three-Part Inequalities",
+    "label": "Inequações de três partes",
+    "section": "Inequações de Três Partes",
     "subgoals": [
-      "Isolate the middle variable",
-      "Apply operations to all three sides",
-      "Write the interval"
+      "Isolar a variável do meio",
+      "Aplicar operações aos três lados",
+      "Escrever o intervalo"
     ]
   },
   {
-    "label": "And inequalities",
-    "section": "Solving \"And\" Inequalities",
+    "label": "Inequações com e",
+    "section": "Resolvendo Inequações com \"E\"",
     "subgoals": [
-      "Solve each part",
-      "Intersect the solutions",
-      "Write the interval"
+      "Resolver cada parte",
+      "Interseccionar as soluções",
+      "Escrever o intervalo"
     ]
   }
 ]

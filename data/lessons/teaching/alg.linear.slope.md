@@ -1,222 +1,221 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Slope
+# Coeficiente angular
 
-In  Section , we saw that a steady, constant rate of change between points means there is a linear relationship between $x$ and $y$. A steady, constant rate of change has a special name, *slope*, and we'll explore slope more in this section.
+Na Seção , vimos que uma taxa de variação constante e uniforme entre pontos significa que existe uma relação linear entre $x$ e $y$. Uma taxa de variação constante e uniforme tem um nome especial, *coeficiente angular*, e vamos explorar o coeficiente angular com mais detalhes nesta seção.
 
-## What is slope?
+## O que é coeficiente angular?
 
-*Between successive points, the rate of change is always $1/2$.*
+*Entre pontos sucessivos, a taxa de variação é sempre $1/2$.*
 
-**Definition**
+**Definição**
 
-Slope
+Coeficiente angular
 
-When $x$ and $y$ are two variables where the rate of change between any two  points is the same no matter which two points are used, we call this common rate of change the *slope*. Since having a constant rate of change means the graph will be a  straight line, it's also called the *slope of the line*.
+Quando $x$ e $y$ são duas variáveis em que a taxa de variação entre quaisquer dois pontos é a mesma, não importando quais dois pontos sejam usados, chamamos essa taxa de variação comum de *coeficiente angular*. Como ter uma taxa de variação constante significa que o gráfico será uma reta, ele também é chamado de *coeficiente angular da reta*.
 
-Considering the definition for  rate of change , this means that when $x$ and $y$ are two variables where the rate of change between two points is always the same, then you can calculate slope, $m$, by finding two distinct data points $(x_1,y_1)$ and $(x_2,y_2)$, and calculating
+Considerando a definição de taxa de variação , isso significa que quando $x$ e $y$ são duas variáveis em que a taxa de variação entre dois pontos é sempre a mesma, então você pode calcular o coeficiente angular, $m$, encontrando dois pontos distintos $(x_1,y_1)$ e $(x_2,y_2)$ e calculando
 
 $$
- m=\frac{\text{change in y}}{\text{change in x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
+ m=\frac{\text{variação em y}}{\text{variação em x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
 $$
 
 .
 
-A slope is a rate of change. So if there are units for the horizontal and vertical variables, then there will be units for the slope. The slope will be measured in $\frac{\text{vertical units}}{\text{horizontal units}}$. If the slope is nonzero, we say  that there is a *linear relationship* between $x$ and $y$. When the slope  is 0, we say that $y$ is *constant* with respect to $x$.
+Um coeficiente angular é uma taxa de variação. Então, se houver unidades para as variáveis horizontal e vertical, haverá unidades para o coeficiente angular. O coeficiente angular será medido em $\frac{\text{unidades verticais}}{\text{unidades horizontais}}$. Se o coeficiente angular for diferente de zero, dizemos que existe uma *relação linear* entre $x$ e $y$. Quando o coeficiente angular é 0, dizemos que $y$ é *constante* em relação a $x$.
 
-Here are some scenarios with different slopes. As you read each scenario, note how a slope is more meaningful with units.
+Aqui estão alguns cenários com coeficientes angulares diferentes. Ao ler cada cenário, observe como o coeficiente angular é mais significativo com unidades.
 
-- If a tree grows 2.5 feet every year, its rate of change in height is the same from year to year. So the height and time have a linear relationship where the slope is $2.5\,\text{ft}/$.
-- If a company loses 2 million dollars every year, its rate of change in reserve funds is the same from year to year. So the company's reserve funds and time have a linear relationship where the slope is $-2$ million dollars per year.
-- If Sakura is an adult who has stopped growing, her rate of change in height is the same from year to year---it's zero. So the slope is $0\,\text{in}/$. Sakura's height is constant with respect to time. Since the slope is zero, we don't say that Sakura's height and time have a linear relationship.
+- Se uma árvore cresce 0,75 metro por ano, sua taxa de variação em altura é a mesma de ano para ano. Então a altura e o tempo têm uma relação linear em que o coeficiente angular é $0{,}75\,\text{m}/$.
+- Se uma empresa perde 2 milhões de reais por ano, sua taxa de variação nos fundos de reserva é a mesma de ano para ano. Então os fundos de reserva da empresa e o tempo têm uma relação linear em que o coeficiente angular é $-2$ milhões de reais por ano.
+- Se Sakura é uma adulta que parou de crescer, sua taxa de variação em altura é a mesma de ano para ano---é zero. Então o coeficiente angular é $0\,\text{cm}/$. A altura de Sakura é constante em relação ao tempo. Como o coeficiente angular é zero, não dizemos que a altura de Sakura e o tempo têm uma relação linear.
 
-**Remark**
+**Observação**
 
-A useful phrase for remembering the definition of slope is "rise over run". Here, "rise" refers to "change in $y$", and "run" refers to "change in $x$". Be careful. As mentioned earlier, in mathematics the horizontal direction comes *first*. The phrase "rise over run" might make it sound like the vertical direction comes first, but that is misleading. (It's a bit awkward to say, but the phrase "run under rise" puts the horizontal change first.)
+Uma frase útil para lembrar a definição de coeficiente angular é "elevação sobre deslocamento". Aqui, "elevação" se refere à "variação em $y$", e "deslocamento" se refere à "variação em $x$". Cuidado. Como mencionado anteriormente, em matemática a direção horizontal vem *primeiro*. A frase "elevação sobre deslocamento" pode dar a impressão de que a direção vertical vem primeiro, mas isso é enganoso. (É um pouco estranho de dizer, mas a frase "deslocamento sob elevação" coloca a variação horizontal primeiro.)
 
-**Example**
+**Exemplo**
 
-Yara's Savings
+A poupança de Yara
 
-On Dec. 31, Yara had only $$\$50$$ in her savings account. For the the new year, she resolved to deposit $$\$20$$ into her savings account each week, without withdrawing any money from the account. Yara keeps her resolution, and her account balance increases steadily by $$\$20$$ each week. That's a constant rate of change, so her account balance has a linear relationship with time, and the slope is $20\, \frac{\text{dollars}}{\text{wk}}$.
+Em 31 de dezembro, Yara tinha apenas $$\$50$$ em sua conta poupança. Para o ano novo, ela decidiu depositar $$\$20$$ em sua conta poupança a cada semana, sem retirar nenhum dinheiro da conta. Yara mantém sua decisão, e o saldo de sua conta aumenta de forma constante em $$\$20$$ a cada semana. Essa é uma taxa de variação constante, então o saldo de sua conta tem uma relação linear com o tempo, e o coeficiente angular é $20\, \frac{\text{reais}}{\text{sem}}$.
 
-We can model the balance, $y$ (measured in dollars) in Yara's savings account $x$ weeks after she started making deposits with an equation. Since Yara started with $$\$50$$ and adds $$\$20$$ each week, then $x$ weeks after she started making deposits,
+Podemos modelar o saldo, $y$ (medido em reais), na conta poupança de Yara $x$ semanas depois que ela começou a fazer depósitos, com uma equação. Como Yara começou com $$\$50$$ e adiciona $$\$20$$ a cada semana, então $x$ semanas depois que ela começou a fazer depósitos,
 
 $$
  y = 50 + 20x 
 $$
 
-where $y$ is a dollar amount. Notice that the slope, $20\,\frac{\text{dollars}}{\text{wk}}$, is used as the multiplier for $x$, the number of weeks that have passed.
+onde $y$ é um valor em reais. Observe que o coeficiente angular, $20\,\frac{\text{reais}}{\text{sem}}$, é usado como o multiplicador de $x$, o número de semanas que se passaram.
 
-We can also examine Yara's savings using a table as in  the figure .
+Também podemos examinar a poupança de Yara usando uma tabela como na figura .
 
-*Yara's savings*
+*A poupança de Yara*
 
-In first rows of the table, we see that when $x$ increases by 1 (week), then $y$ increases by 20 (dollars). The row-to-row rate of change is $\frac{20\,\text{dollars}}{1\,\text{wk}} = 20\,\frac{\text{dollars}}{\text{wk}}$, which we already know is the slope. In any table showing a linear relationship, whenever $x$ increases by 1 unit, $y$ will increase by the slope.
+Nas primeiras linhas da tabela, vemos que quando $x$ aumenta em 1 (semana), então $y$ aumenta em 20 (reais). A taxa de variação de linha para linha é $\frac{20\,\text{reais}}{1\,\text{sem}} = 20\,\frac{\text{reais}}{\text{sem}}$, que já sabemos ser o coeficiente angular. Em qualquer tabela que mostre uma relação linear, sempre que $x$ aumenta em 1 unidade, $y$ aumentará pelo coeficiente angular.
 
-In later rows, notice that the change in $x$ is larger than 1, but the change in $y$ is also larger than 20. The changes in $y$ have grown proportionally with the changes in $x$ and this keeps the *rate* of change steady. Looking in particular at the last two rows of the table, we see $x$ increases by 5 and $y$ increases by 100, which gives a rate of change $\frac{100\,\text{dollars}}{5\,\text{wk}} = 20\,\frac{\text{dollars}}{\text{wk}}$, which is once again the value of the slope.
+Nas linhas seguintes, observe que a variação em $x$ é maior que 1, mas a variação em $y$ também é maior que 20. As variações em $y$ cresceram proporcionalmente às variações em $x$, e isso mantém a *taxa* de variação constante. Olhando em particular para as duas últimas linhas da tabela, vemos que $x$ aumenta em 5 e $y$ aumenta em 100, o que dá uma taxa de variação $\frac{100\,\text{reais}}{5\,\text{sem}} = 20\,\frac{\text{reais}}{\text{sem}}$, que é mais uma vez o valor do coeficiente angular.
 
-On a graph of Yara's savings, we can "see" the rates of change between consecutive rows of the table by using *slope triangles*. These are right triangles showing how to  move horizontally, then vertically, to get from one point to another.
+Em um gráfico da poupança de Yara, podemos "ver" as taxas de variação entre linhas consecutivas da tabela usando *triângulos de coeficiente angular*. Esses são triângulos retângulos que mostram como se mover horizontalmente e depois verticalmente para ir de um ponto a outro.
 
-*Yara's savings*
+*A poupança de Yara*
 
-Every slope triangle on the graph of Yara's savings has the same angles even though some are larger than others. Since the ratio of vertical change to horizontal change is always $20\, \frac{\text{dollars}}{\text{wk}}$. On any graph of any sloped line, we can draw a slope triangle and compute slope as "rise over run".
+Todo triângulo de coeficiente angular no gráfico da poupança de Yara tem os mesmos ângulos, mesmo que alguns sejam maiores que outros. Isso porque a razão entre a variação vertical e a variação horizontal é sempre $20\, \frac{\text{reais}}{\text{sem}}$. Em qualquer gráfico de qualquer reta inclinada, podemos desenhar um triângulo de coeficiente angular e calcular o coeficiente angular como "elevação sobre deslocamento".
 
-**Note**
+**Nota**
 
-Slope Triangles Above
+Triângulos de coeficiente angular acima
 
-Of course, we could draw a slope triangle on the top side of a line. This slope triangle works just as well for identifying "rise" and "run", but it emphasizes vertical change before horizontal change. For consistency with mathematical conventions, we will usually draw slope triangles that show the horizontal change first, followed by the vertical change, as in  the figure .
+É claro que poderíamos desenhar um triângulo de coeficiente angular no lado superior de uma reta. Esse triângulo de coeficiente angular funciona igualmente bem para identificar "elevação" e "deslocamento", mas enfatiza a variação vertical antes da horizontal. Para consistência com as convenções matemáticas, geralmente desenharemos triângulos de coeficiente angular que mostram a variação horizontal primeiro, seguida da variação vertical, como na figura .
 
-*Yara's savings*
+*A poupança de Yara*
 
-**Example**
+**Exemplo**
 
-The following graph of a line models the amount of gas, in gallons, in Kiran's gas tank as they drive their car. Find the line's slope, and interpret its meaning in this context.
+O gráfico a seguir de uma reta modela a quantidade de combustível, em litros, no tanque de combustível de Kiran enquanto ele dirige seu carro. Encontre o coeficiente angular da reta e interprete seu significado nesse contexto.
 
-*Amount of gas in Kiran's gas tank*
+*Quantidade de combustível no tanque de Kiran*
 
-To find a line's slope using its graph, we first identify two points on it and then draw a slope triangle. Naturally, we would want to choose two points whose $x$- and $y$-coordinates are easy to identify exactly based on the graph. We choose the two points where $x=3$ and $x=6$, because they are right on grid line crossings:
+Para encontrar o coeficiente angular de uma reta usando seu gráfico, primeiro identificamos dois pontos nela e depois desenhamos um triângulo de coeficiente angular. Naturalmente, queremos escolher dois pontos cujas coordenadas $x$ e $y$ sejam fáceis de identificar exatamente com base no gráfico. Escolhemos os dois pontos onde $x=3$ e $x=6$, porque estão exatamente sobre cruzamentos de linhas da grade:
 
-*A Good Slope Triangle*
+*Um bom triângulo de coeficiente angular*
 
-Notice that the *change* in $y$ is negative, because the amount of gas is decreasing. Since we chose points with integer coordinates, we can easily calculate the slope:
+Observe que a *variação* em $y$ é negativa, porque a quantidade de combustível está diminuindo. Como escolhemos pontos com coordenadas inteiras, podemos calcular facilmente o coeficiente angular:
 
 $$
- \text{slope}=\frac{-2\,\text{gallons}}{3\,\text{hours}}=-\frac{2}{3}\,\frac{\text{gal}}{\text{h}} 
+ \text{coeficiente angular}=\frac{-2\,\text{litros}}{3\,\text{horas}}=-\frac{2}{3}\,\frac{\text{L}}{\text{h}} 
 $$
 
-. In the given context, this slope implies gas in the tank is *decreasing* at the rate of $\frac{2}{3}$$\text{gallon}/$. Since this slope is written as a fraction, another way to understand it is that Kiran is using 2 gallons of gas every 3 hours.
+. No contexto dado, esse coeficiente angular implica que o combustível no tanque está *diminuindo* à taxa de $\frac{2}{3}\,\text{L/h}$. Como esse coeficiente angular está escrito como uma fração, outra forma de entendê-lo é que Kiran está usando 2 litros de combustível a cada 3 horas.
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-## Comparing Slopes
+## Comparando coeficientes angulares
 
-It's useful to understand when more than one line having different slopes appear on the same coordinate system.
+É útil entender quando mais de uma reta com coeficientes angulares diferentes aparece no mesmo sistema de coordenadas.
 
-**Example**
+**Exemplo**
 
-Effie, Ivan and Cleo are in a foot race.  the figure  models the distance each has traveled in the first few seconds. Each runner takes a second to accelerate up to their running speed, but then runs at a constant speed. So they are then traveling with a constant rate of change, and the straight line portions of their graphs have a slope. Find each line's slope, and interpret its meaning in this context. What comparisons can you make with these runners?
+Effie, Ivan e Cleo estão em uma corrida a pé. A figura modela a distância que cada um percorreu nos primeiros segundos. Cada corredor leva um segundo para acelerar até sua velocidade de corrida, mas depois corre a uma velocidade constante. Então eles estão viajando com uma taxa de variação constante, e as partes retas de seus gráficos têm um coeficiente angular. Encontre o coeficiente angular de cada reta e interprete seu significado nesse contexto. Que comparações você pode fazer com esses corredores?
 
-*A three-way foot race*
+*Uma corrida a pé de três participantes*
 
-We will draw slope triangles to find each line's slope.
+Vamos desenhar triângulos de coeficiente angular para encontrar o coeficiente angular de cada reta.
 
-*Find the Slope of Each Line*
+*Encontre o coeficiente angular de cada reta*
 
-Using  the slope equation , we have:
+Usando a equação do coeficiente angular , temos:
 
-- Effie's slope is $\frac{8\,\text{m}}{3\,\text{s}}\approx2.666\,\frac{\text{m}}{\text{s}}$.
-- Ivan's slope is $\frac{7\,\text{m}}{2\,\text{s}}=3.5\,\frac{\text{m}}{\text{s}}$.
-- Cleo's slope is $\frac{8\,\text{m}}{2\,\text{s}}=4\,\frac{\text{m}}{\text{s}}$.
+- O coeficiente angular de Effie é $\frac{8\,\text{m}}{3\,\text{s}}\approx2{,}666\,\frac{\text{m}}{\text{s}}$.
+- O coeficiente angular de Ivan é $\frac{7\,\text{m}}{2\,\text{s}}=3{,}5\,\frac{\text{m}}{\text{s}}$.
+- O coeficiente angular de Cleo é $\frac{8\,\text{m}}{2\,\text{s}}=4\,\frac{\text{m}}{\text{s}}$.
 
-In a distance-over-time graph, the slope of a line represents speed. The slopes in these examples and the running speeds of these runners are measured in $\text{m}/$. A relationship we can see is that the more steeply a line is slanted, the larger the slope is. This should make sense because for each passing second, the faster runner travels farther, making a slope triangle's height taller. This means that we can tell that Cleo is the fastest runner (and Effie is the slowest) just by comparing the slopes $4>3.5>2.666$.
+Em um gráfico de distância por tempo, o coeficiente angular de uma reta representa a velocidade. Os coeficientes angulares nesses exemplos e as velocidades de corrida desses corredores são medidos em $\text{m}/$. Uma relação que podemos ver é que quanto mais inclinada for uma reta, maior será o coeficiente angular. Isso faz sentido porque, a cada segundo que passa, o corredor mais rápido percorre uma distância maior, tornando a altura do triângulo de coeficiente angular maior. Isso significa que podemos dizer que Cleo é o corredor mais rápido (e Effie é o mais lento) apenas comparando os coeficientes angulares $4>3{,}5>2{,}666$.
 
-**Exercise**
+**Exercício**
 
-Jogging on Mt. Hood
+Corrida leve no Monte Hood
 
-What is the slope of the first segment?
+Qual é o coeficiente angular do primeiro segmento?
 
-Solution
+Solução
 
-What is the slope of the second segment?
+Qual é o coeficiente angular do segundo segmento?
 
-Solution
+Solução
 
-What is the slope of the third segment?
+Qual é o coeficiente angular do terceiro segmento?
 
-Solution
+Solução
 
-Some important properties are demonstrated in  the exercise .
+Algumas propriedades importantes são demonstradas no exercício .
 
-**Fact**
+**Fato**
 
-The Relationship Between Slope and Increase/Decrease
+A relação entre o coeficiente angular e o aumento/diminuição
 
-In a linear relationship, as the $x$-value increases (in other words as you read its graph from left to right):
+Em uma relação linear, à medida que o valor de $x$ aumenta (em outras palavras, à medida que você lê seu gráfico da esquerda para a direita):
 
 -
 -
 -
 
-These properties are summarized graphically in   .
+Essas propriedades estão resumidas graficamente em .
 
-## Finding Slope by Two Given Points
+## Encontrando o coeficiente angular por dois pontos dados
 
-Several times in this section we computed a slope by drawing a slope triangle. That's not necessary if you already have coordinates for two points on a line. In fact, sometimes it's not practical to draw a slope triangle. (For instance if you only have specific information about two points that are too close together to draw a triangle, or if you cannot clearly see precise coordinates where you might start and stop your slope triangle.) Here we will show how to find a line's slope without drawing a slope triangle.
+Várias vezes nesta seção calculamos um coeficiente angular desenhando um triângulo de coeficiente angular. Isso não é necessário se você já tem as coordenadas de dois pontos de uma reta. Na verdade, às vezes não é prático desenhar um triângulo de coeficiente angular. (Por exemplo, se você tem apenas informações específicas sobre dois pontos que estão próximos demais para desenhar um triângulo, ou se não consegue ver claramente coordenadas precisas onde poderia começar e terminar seu triângulo de coeficiente angular.) Aqui mostraremos como encontrar o coeficiente angular de uma reta sem desenhar um triângulo de coeficiente angular.
 
-**Example**
+**Exemplo**
 
-Your neighbor planted a sapling from a local nursery in his front yard several years ago. Ever since then, it has been growing at a constant rate. By the end of the third year, the tree was $15\,\text{ft}$ tall. By the end of the sixth year, the tree was $27\,\text{ft}$ tall. What's the tree's rate of growth ( the slope)?
+Seu vizinho plantou uma muda de um viveiro local no jardim da frente há vários anos. Desde então, ela vem crescendo a uma taxa constante. Ao final do terceiro ano, a árvore tinha $4{,}5\,\text{m}$ de altura. Ao final do sexto ano, a árvore tinha $8{,}1\,\text{m}$ de altura. Qual é a taxa de crescimento da árvore (o coeficiente angular)?
 
-We *could* sketch a graph for this scenario, and include a slope triangle. If we did that, it would look like:
+*Poderíamos* esboçar um gráfico para esse cenário e incluir um triângulo de coeficiente angular. Se fizéssemos isso, ficaria assim:
 
-*Height of a Tree*
+*Altura de uma árvore*
 
-By the slope triangle and    we have:
-
-$$
-\begin{aligned}\text{slope}=m& =\frac{\Delta y}{\Delta x} \\ & =\frac{12\,\text{ft}}{3\,\text{yr}} \\ & =4\frac{\text{ft}}{\text{yr}}\end{aligned}
-$$
-
-So the tree is growing at a rate of $4\,\text{ft}/$
-
-But hold on. Did we really *need* this picture? The "rise" of 12 came from a subtraction of two $y$-values: $27-15$. And the "run" of 3 came from a subtraction of two $x$-values: $6-3$.
-
-Here is a picture-free approach. We know that after $3\,\text{year}$, the height is $15\,\text{ft}$. As an ordered pair, that information gives us the point $(3,15)$ which we can label as $(\overset{x_1}{3},\overset{y_1}{15})$. Similarly, the background information tells us to consider $(6,27)$, which we label as $(\overset{x_2}{6},\overset{y_2}{27})$. Here, $x_1$ and $y_1$ represent the first point's $x$- and $y$-values, and $x_2$ and $y_2$ represent the second point's $x$- and $y$-values.
-
-Now we can write an alternative to   :
+Pelo triângulo de coeficiente angular e temos:
 
 $$
- \text{slope}=m=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
+\begin{aligned}\text{coeficiente angular}=m& =\frac{\Delta y}{\Delta x} \\ & =\frac{3{,}6\,\text{m}}{3\,\text{anos}} \\ & =1{,}2\frac{\text{m}}{\text{ano}}\end{aligned}
 $$
 
-This is known as the *slope formula*. The following graphs help to understand why  this formula works. Basically, we are still using a slope triangle to calculate the slope.
+Então a árvore está crescendo a uma taxa de $1{,}2\,\text{m}/$
 
-*Understanding the slope formula*
+Mas espere. Nós realmente *precisávamos* dessa figura? A "elevação" de 3,6 veio de uma subtração de dois valores de $y$: $8{,}1-4{,}5$. E o "deslocamento" de 3 veio de uma subtração de dois valores de $x$: $6-3$.
 
-**Warning**
+Aqui está uma abordagem sem figura. Sabemos que depois de $3\,\text{anos}$, a altura é $4{,}5\,\text{m}$. Como par ordenado, essa informação nos dá o ponto $(3,4{,}5)$, que podemos rotular como $(\overset{x_1}{3},\overset{y_1}{4{,}5})$. Da mesma forma, as informações de contexto nos dizem para considerar $(6,8{,}1)$, que rotulamos como $(\overset{x_2}{6},\overset{y_2}{8{,}1})$. Aqui, $x_1$ e $y_1$ representam os valores de $x$ e $y$ do primeiro ponto, e $x_2$ e $y_2$ representam os valores de $x$ e $y$ do segundo ponto.
 
-It's important to use subscript instead of superscript in the slope equation, because $y^2$ means to take the number $y$ and square it. When we use $y_2$, we are saying there are at least two $y$-values in the conversation, and $y_2$ is the second of them.
+Agora podemos escrever uma alternativa para :
 
-The beauty of the  slope formula  is that to find a line's slope, we don't need to draw a slope triangle. Let's look at an example.
+$$
+ \text{coeficiente angular}=m=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
+$$
 
-**Example**
+Isso é conhecido como *fórmula do coeficiente angular*. Os gráficos a seguir ajudam a entender por que essa fórmula funciona. Basicamente, ainda estamos usando um triângulo de coeficiente angular para calcular o coeficiente angular.
 
-A line passes the points $(-5,25)$ and $(4,-2)$. Find this line's slope.
+*Entendendo a fórmula do coeficiente angular*
 
-If you are new to this formula, it may help to label each number before using the formula. The two given points are:
+**Aviso**
+
+É importante usar subscrito em vez de sobrescrito na equação do coeficiente angular, porque $y^2$ significa pegar o número $y$ e elevá-lo ao quadrado. Quando usamos $y_2$, estamos dizendo que há pelo menos dois valores de $y$ na conversa, e $y_2$ é o segundo deles.
+
+A beleza da fórmula do coeficiente angular é que, para encontrar o coeficiente angular de uma reta, não precisamos desenhar um triângulo de coeficiente angular. Vejamos um exemplo.
+
+**Exemplo**
+
+Uma reta passa pelos pontos $(-5,25)$ e $(4,-2)$. Encontre o coeficiente angular dessa reta.
+
+Se você é novo nessa fórmula, pode ajudar rotular cada número antes de usar a fórmula. Os dois pontos dados são:
 
 $$
  (\overset{x_1}{-5},\overset{y_1}{25}) \qquad (\overset{x_2}{4},\overset{y_2}{-2}) 
 $$
 
-Now apply the  slope formula :
+Agora aplique a fórmula do coeficiente angular :
 
 $$
-\begin{aligned}\text{slope}&=\frac{y_2-y_1}{x_2-x_1} \\ &=\frac{-2-25}{4-(-5)} \\ &=\frac{-27}{9} \\ &=-3\end{aligned}
+\begin{aligned}\text{coeficiente angular}&=\frac{y_2-y_1}{x_2-x_1} \\ &=\frac{-2-25}{4-(-5)} \\ &=\frac{-27}{9} \\ &=-3\end{aligned}
 $$
 
-Note that we used parentheses when substituting negative numbers in $x_1$ and $y_1$. This is a good habit to protect yourself from making errors with subtraction and double negatives.
+Observe que usamos parênteses ao substituir números negativos em $x_1$ e $y_1$. Esse é um bom hábito para se proteger de erros com subtração e sinais negativos duplos.
 
-**Exercise**
+**Exercício**
 
 ##
 
-**Exercise**
+**Exercício**
 
-Have you memorized a formula for finding the slope between two points using their coordinates?
+Você memorizou uma fórmula para encontrar o coeficiente angular entre dois pontos usando suas coordenadas?
 
-**Exercise**
+**Exercício**
 
-What is an important thing to do with slope to make it more meaningful in an application problem?
+O que é uma coisa importante a fazer com o coeficiente angular para torná-lo mais significativo em um problema de aplicação?
 
-**Exercise**
+**Exercício**
 
-Drawing a slope triangle can be helpful to think about slope. But what might happen that could make it impractical to draw a slope triangle?
+Desenhar um triângulo de coeficiente angular pode ajudar a pensar sobre o coeficiente angular. Mas o que pode acontecer que tornaria impraticável desenhar um triângulo de coeficiente angular?
 
 ##
-

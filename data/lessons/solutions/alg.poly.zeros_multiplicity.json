@@ -1,19 +1,19 @@
 {
   "concept": "alg.poly.zeros_multiplicity",
-  "setup": "The polynomial is factored into zeros whose multiplicities are \\([[multiplicities]]\\).",
+  "setup": "O polinômio está fatorado em zeros cujas multiplicidades são \\([[multiplicities]]\\).",
   "steps": [
     {
       "fact": "degree",
-      "say": "The degree is the sum of the multiplicities: \\([[degree]]\\)."
+      "say": "O grau é a soma das multiplicidades: \\([[degree]]\\)."
     },
     {
       "fact": "distinct",
-      "say": "The distinct zeros are the roots \\([[roots]]\\), so there are \\([[distinct]]\\) of them."
+      "say": "Os zeros distintos são as raízes \\([[roots]]\\), portanto há \\([[distinct]]\\) deles."
     },
     {
       "fact": "multiplicities",
-      "say": "The multiplicity of each zero is given by the exponent in its factor."
+      "say": "A multiplicidade de cada zero é dada pelo expoente em seu fator."
     }
   ],
-  "answer": "The degree is [[degree]], there are [[distinct]] distinct zeros, and their multiplicities are [[multiplicities]]."
+  "answer": "O grau é [[degree]], há [[distinct]] zeros distintos e suas multiplicidades são [[multiplicities]]."
 }

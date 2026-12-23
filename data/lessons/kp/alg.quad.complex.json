@@ -1,29 +1,29 @@
 [
   {
-    "label": "Real and complex solutions",
-    "section": "Real and complex solutions",
+    "label": "Soluções reais e complexas",
+    "section": "Soluções reais e complexas",
     "subgoals": [
-      "Detect a negative discriminant",
-      "Introduce the imaginary unit",
-      "Write complex solutions"
+      "Detectar um discriminante negativo",
+      "Introduzir a unidade imaginária",
+      "Escrever soluções complexas"
     ]
   },
   {
-    "label": "Complex conjugate roots",
-    "section": "Complex conjugate roots",
+    "label": "Raízes complexas conjugadas",
+    "section": "Raízes conjugadas complexas",
     "subgoals": [
-      "Pair the conjugate roots",
-      "Verify by substitution",
-      "Factor over the complex numbers"
+      "Emparelhar as raízes conjugadas",
+      "Verificar por substituição",
+      "Fatorar sobre os números complexos"
     ]
   },
   {
-    "label": "Verify the pair",
+    "label": "Verificar o par",
     "section": "",
     "subgoals": [
-      "Substitute each root",
-      "Check the sum and product",
-      "Confirm both satisfy"
+      "Substituir cada raiz",
+      "Conferir a soma e o produto",
+      "Confirmar que ambas satisfazem"
     ]
   }
 ]

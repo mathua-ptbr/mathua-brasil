@@ -1,55 +1,55 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Compound Inequalities
+# Inequações Compostas
 
-On the newest version of the SAT (an exam that often qualifies students for colleges) the minimum score that you can earn is 400 and the maximum score that you can earn is 1600. This means that only numbers between 400 and 1600, including these endpoints, are possible scores. To plot all of these values on a number line would look something like:
+Na versão mais recente do SAT (um exame que frequentemente qualifica estudantes para faculdades), a pontuação mínima que você pode obter é 400 e a pontuação máxima que você pode obter é 1600. Isso significa que apenas números entre 400 e 1600, incluindo esses extremos, são pontuações possíveis. Representar todos esses valores em uma reta numérica seria algo como:
 
-*Possible SAT Scores*
+*Pontuações possíveis no SAT*
 
-Going back to the original statement, "the minimum score that you can earn is 400 and the maximum score that you can earn is 1600," this really says two things. First, it says that $(\text{a SAT score})\geq400$, and second, that $(\text{a SAT score})\le1600$. When we combine two inequalities like this into a single problem, it becomes a *compound inequality*.
+Voltando à afirmação original, "a pontuação mínima que você pode obter é 400 e a pontuação máxima que você pode obter é 1600", isso na verdade diz duas coisas. Primeiro, diz que $(\text{uma pontuação no SAT})\geq400$ e, segundo, que $(\text{uma pontuação no SAT})\le1600$. Quando combinamos duas inequações como essas em um único problema, isso se torna uma *inequação composta*.
 
-Our lives are often constrained by the compound inequalities of reality: you need to buy enough materials to complete your project, but you can only fit so much into your vehicle; you would like to finish your degree early, but only have so much money and time to put toward your courses; you would like a vegetable garden big enough to supply you with veggies all summer long, but your yard or balcony only gets so much sun. In the rest of the section we hope to illuminate how to think mathematically about problems like these.
+Nossas vidas são frequentemente limitadas pelas inequações compostas da realidade: você precisa comprar materiais suficientes para completar seu projeto, mas só cabe tanta coisa no seu veículo; você gostaria de terminar sua faculdade mais cedo, mas tem apenas uma certa quantia de dinheiro e tempo para dedicar aos seus cursos; você gostaria de uma horta grande o suficiente para lhe fornecer legumes durante todo o verão, mas seu quintal ou varanda só recebe uma certa quantidade de sol. No restante desta seção, esperamos esclarecer como pensar matematicamente sobre problemas como esses.
 
-Before continuing, a review on how notation for intervals works may be useful, and you may benefit from revisiting  Section . Then a refresher on solving linear inequalities may also benefit you, which you can revisit in  Section  and  Section .
+Antes de continuar, uma revisão sobre como funciona a notação de intervalos pode ser útil, e você pode se beneficiar ao revisitar a Seção . Depois, uma revisão sobre como resolver inequações lineares também pode lhe beneficiar, que você pode revisitar na Seção  e na Seção .
 
-## Unions of Intervals
+## Uniões de Intervalos
 
-**Definition**
+**Definição**
 
-The *union* of two sets, $A$ and $B$, is the set of all elements contained in either $A$ or $B$ (or both). We write $A\cup B$ to indicate the union of the two sets.
+A *união* de dois conjuntos, $A$ e $B$, é o conjunto de todos os elementos contidos em $A$ ou em $B$ (ou em ambos). Escrevemos $A\cup B$ para indicar a união dos dois conjuntos.
 
-In other words, the union of two sets is what you get if you toss every number in both sets into a bigger set.
+Em outras palavras, a união de dois conjuntos é o que você obtém se jogar todos os números de ambos os conjuntos em um conjunto maior.
 
-**Example**
+**Exemplo**
 
-The union of sets $\{1,2,3,4\}$ and $\{3,4,5,6\}$ is the set of all elements from either set. So $\{\highlight{1,2,3,4}\}\cup\{3,4,\highlight{5,6}\}=\{\highlight{1,2,3,4,5,6}\}$. Note that we don't write duplicates.
+A união dos conjuntos $\{1,2,3,4\}$ e $\{3,4,5,6\}$ é o conjunto de todos os elementos de qualquer um dos conjuntos. Então $\{\highlight{1,2,3,4}\}\cup\{3,4,\highlight{5,6}\}=\{\highlight{1,2,3,4,5,6}\}$. Observe que não escrevemos duplicatas.
 
-**Example**
+**Exemplo**
 
-Visualize the union of the sets $(-\infty,4)$ and $[7,\infty)$.
+Visualize a união dos conjuntos $(-\infty,4)$ e $[7,\infty)$.
 
-First we make a number line with both intervals drawn to understand what both sets mean.
-The two intervals should be viewed as a single object when stating the union, so here is the picture of the union. It looks the same, but now it is a graph of a single set.
+Primeiro, fazemos uma reta numérica com ambos os intervalos desenhados para entender o que ambos os conjuntos significam.
+Os dois intervalos devem ser vistos como um único objeto ao declarar a união, então aqui está a representação da união. Parece a mesma, mas agora é o gráfico de um único conjunto.
 
-*A number line sketch of $(-\infty,4)\cup[7,\infty)$*
+*Um esboço em reta numérica de $(-\infty,4)\cup[7,\infty)$*
 
-**Definition**
+**Definição**
 
-The *intersection* of two sets, $A$ and $B$, is the set of all elements that are in $A$*and*$B$. We write $A\cap B$ to indicate the intersection of the two sets.
+A *interseção* de dois conjuntos, $A$ e $B$, é o conjunto de todos os elementos que estão em $A$*e*$B$. Escrevemos $A\cap B$ para indicar a interseção dos dois conjuntos.
 
-In other words, the intersection of two sets is where the two sets overlap.
+Em outras palavras, a interseção de dois conjuntos é onde os dois conjuntos se sobrepõem.
 
-**Example**
+**Exemplo**
 
-The intersection of sets $\{1,2,3,4\}$ and $\{3,4,5,6\}$ is the set of all elements that are in common to both sets. So $\{1,2,\highlight{3,4}\}\cap\{\highlight{3,4},5,6\}=\{\highlight{3,4}\}$.
+A interseção dos conjuntos $\{1,2,3,4\}$ e $\{3,4,5,6\}$ é o conjunto de todos os elementos que são comuns a ambos os conjuntos. Então $\{1,2,\highlight{3,4}\}\cap\{\highlight{3,4},5,6\}=\{\highlight{3,4}\}$.
 
-**Example**
+**Exemplo**
 
-Find the intersection of the sets $(-\infty,5)$ and $[3,\infty)$.
+Encontre a interseção dos conjuntos $(-\infty,5)$ e $[3,\infty)$.
 
-To find the intersection of the sets $(-\infty,5)$ and $[3,\infty)$, first we draw a number line with both intervals drawn to visualize where the sets overlap.
-Recall that the intersection of two sets is the set of the numbers in common to both sets. In English, we might say that the lines overlap at every number between $-3$ and 5. This description is the same as the interval $[-3,5)$.
-In conclusion,
+Para encontrar a interseção dos conjuntos $(-\infty,5)$ e $[3,\infty)$, primeiro desenhamos uma reta numérica com ambos os intervalos para visualizar onde os conjuntos se sobrepõem.
+Lembre-se de que a interseção de dois conjuntos é o conjunto dos números comuns a ambos os conjuntos. Em português, poderíamos dizer que as linhas se sobrepõem em todos os números entre $-3$ e 5. Essa descrição é a mesma que o intervalo $[-3,5)$.
+Em conclusão,
 
 $$
 [-3,\infty)\cap(-\infty,5)=[-3,5)
@@ -57,13 +57,13 @@ $$
 
 .
 
-**Remark**
+**Observação**
 
-Note that every intersection of two intervals can and should be simplified in some way.  On the other hand, there *are* unions which cannot be algebraically simplified. For example, if the two sets have nothing in common, as in $(-\infty,4)$ and $[7,\infty)$ again, then the union is simply $(-\infty,4)\cup[7,\infty)$ which is our final simplification.
+Observe que toda interseção de dois intervalos pode e deve ser simplificada de alguma forma. Por outro lado, *existem* uniões que não podem ser simplificadas algebricamente. Por exemplo, se os dois conjuntos não têm nada em comum, como em $(-\infty,4)$ e $[7,\infty)$ novamente, então a união é simplesmente $(-\infty,4)\cup[7,\infty)$, que é a nossa simplificação final.
 
-**Example**
+**Exemplo**
 
-Simplify the intersections and unions.
+Simplifique as interseções e uniões.
 
 1. $(-\infty,12)\cup[-3,\infty)$
 2. $(-\infty,12)\cap[-3,\infty)$
@@ -74,39 +74,39 @@ Simplify the intersections and unions.
 2) $(-\infty,12)\cap[-3,\infty)=[-3,12)$
 3) $(-\infty,-2]\cup[4,\infty)=(-\infty,-2]\cup[4,\infty)$
 
-   This union cannot be simplified because the two sets have nothing in common.
+   Essa união não pode ser simplificada porque os dois conjuntos não têm nada em comum.
 4) $(-\infty,-2]\cap[4,\infty)=\emptyset$
 
-   Since the two sets have nothing in common, their intersection is empty.
+   Como os dois conjuntos não têm nada em comum, sua interseção é vazia.
 
-**Remark**
+**Observação**
 
-In this section, we mostly use  interval notation  to answer questions. Recall that we can also use  set builder notation . For example, the set $[3,\infty)$ can also be written as $\{x\mid x\ge 3\}$.
+Nesta seção, usamos principalmente a notação de intervalos para responder às perguntas. Lembre-se de que também podemos usar a notação de construção de conjuntos. Por exemplo, o conjunto $[3,\infty)$ também pode ser escrito como $\{x\mid x\ge 3\}$.
 
-## "Or" Compound Inequalities
+## Inequações Compostas com "Ou"
 
-**Definition**
+**Definição**
 
-A *compound inequality* is a grouping of two or more inequalities into a larger inequality statement. These usually come in two flavors: "or" and "and" inequalities. For an example of an "or" compound inequality, you might get a discount at the movie theater if your age is less than 13*or* greater than 64. For an example of an "and" compound inequality, to purchase a drink at a bar in Oregon, you need to be over 21 years old *and* be have money for your drink. You need to fulfill *both* requirements.
+Uma *inequação composta* é um agrupamento de duas ou mais inequações em uma declaração de inequação maior. Elas geralmente vêm em dois tipos: inequações com "ou" e com "e". Para um exemplo de inequação composta com "ou", você pode ganhar um desconto no cinema se sua idade for menor que 13*ou* maior que 64. Para um exemplo de inequação composta com "e", para comprar uma bebida em um bar no Oregon, você precisa ter mais de 21 anos *e* ter dinheiro para a bebida. Você precisa cumprir *ambos* os requisitos.
 
-In math, the technical term *or* means "either or both." So, mathematically, if we asked if you would like "chocolate cake *or* apple pie" for dessert, your choices are either "chocolate cake,""apple pie," or "both chocolate cake and apple pie." This is slightly different than the English "or" which usually means "one or the other but not both."
+Em matemática, o termo técnico *ou* significa "um ou ambos". Então, matematicamente, se perguntássemos se você gostaria de "bolo de chocolate *ou* torta de maçã" de sobremesa, suas escolhas seriam "bolo de chocolate", "torta de maçã" ou "ambos bolo de chocolate e torta de maçã". Isso é ligeiramente diferente do "ou" em português, que geralmente significa "um ou o outro, mas não ambos".
 
-"Or" shows up in math between equations (as in when solving a quadratic equation, you might end up with "$x=2$ or $x=-3$") or between inequalities (which is what we're about to discuss).
+"Ou" aparece em matemática entre equações (como ao resolver uma equação do 2º grau, você pode acabar com "$x=2$ ou $x=-3$") ou entre inequações (que é o que vamos discutir agora).
 
-**Remark**
+**Observação**
 
-The definition of "or" is very close to the definition of a union where you combine elements from either or both sets together. In fact, when you have an "or" between inequalities in a compound inequality, to find the solution set of the compound inequality, you find the union of the the solutions sets of each of the pieces.
+A definição de "ou" é muito próxima da definição de uma união, em que você combina elementos de um ou de ambos os conjuntos. De fato, quando você tem um "ou" entre inequações em uma inequação composta, para encontrar o conjunto solução da inequação composta, você encontra a união dos conjuntos solução de cada uma das partes.
 
-**Example**
+**Exemplo**
 
-Solve the compound inequality.
+Resolva a inequação composta.
 
 $$
- x\le 1\quad\text{or}\quad x\gt 4 
+ x\le 1\quad\text{ou}\quad x\gt 4 
 $$
 
-Writing the solution set to this compound inequality doesn't require any algebra beforehand because each of the inequalities is already solved for $x$. The first thing we should do is understand what each inequality is saying using a graph.
-An "or" statement becomes a union of solution sets, so the solution set to the compound inequality must be:
+Escrever o conjunto solução dessa inequação composta não requer nenhuma álgebra prévia, porque cada uma das inequações já está resolvida para $x$. A primeira coisa que devemos fazer é entender o que cada inequação está dizendo usando um gráfico.
+Uma declaração com "ou" se torna uma união de conjuntos solução, então o conjunto solução da inequação composta deve ser:
 
 $$
  (-\infty,1]\cup(4,\infty) 
@@ -114,146 +114,146 @@ $$
 
 .
 
-**Example**
+**Exemplo**
 
-Solve the compound inequality.
-
-$$
- 3-5x\gt-7\quad\text{or}\quad2-x\le-3 
-$$
-
-First we need to do some algebra to isolate $x$ in each piece. Note that we are going to do algebra on both pieces simultaneously. Also note that the mathematical symbol "or" should be written on each line.
+Resolva a inequação composta.
 
 $$
-\begin{aligned}3-5x&\gt-7&\text{or}&& 2-x&\le-3 \\ -5x&\gt-10&\text{or}&& -x&\le-5 \\ \divideunder{-5x}{-5}&\mathbin{\highlight{\lt}}\divideunder{-10}{-5}&\text{or}&& \divideunder{-x}{-1}&\mathbin{\highlight{\geq}}\divideunder{-5}{-1} \\ x&\lt2&\text{or}&& x&\geq5\end{aligned}
+ 3-5x\gt-7\quad\text{ou}\quad2-x\le-3 
 $$
 
-The solution set for the compound inequality $x\lt2$ is $(-\infty,2)$ and the solution set to $x\ge5$ is $[5,\infty)$. To do the "or" portion of the problem, we need to take the union of these two sets. Let's first make a graph of the solution sets to visualize the problem.
-The union combines both solution sets into one, and so
+Primeiro, precisamos fazer alguma álgebra para isolar $x$ em cada parte. Observe que vamos fazer álgebra nas duas partes simultaneamente. Observe também que o símbolo matemático "ou" deve ser escrito em cada linha.
+
+$$
+\begin{aligned}3-5x&\gt-7&\text{ou}&& 2-x&\le-3 \\ -5x&\gt-10&\text{ou}&& -x&\le-5 \\ \divideunder{-5x}{-5}&\mathbin{\highlight{\lt}}\divideunder{-10}{-5}&\text{ou}&& \divideunder{-x}{-1}&\mathbin{\highlight{\geq}}\divideunder{-5}{-1} \\ x&\lt2&\text{ou}&& x&\geq5\end{aligned}
+$$
+
+O conjunto solução da inequação composta $x\lt2$ é $(-\infty,2)$ e o conjunto solução de $x\ge5$ é $[5,\infty)$. Para fazer a parte do "ou" do problema, precisamos tomar a união desses dois conjuntos. Vamos primeiro fazer um gráfico dos conjuntos solução para visualizar o problema.
+A união combina ambos os conjuntos solução em um só, e então
 
 $$
  (-\infty,2)\cup[5,\infty) 
 $$
 
-We have finished the problem, but for the sake of completeness, let's try to verify that our answer is reasonable.
+Terminamos o problema, mas, para fins de completude, vamos tentar verificar se nossa resposta é razoável.
 
-- First, let's choose a number that is *not* in our proposed solution set. We will arbitrarily choose $\highlight{3}$.
+- Primeiro, vamos escolher um número que *não* está no nosso conjunto solução proposto. Vamos escolher arbitrariamente $\highlight{3}$.
   $$
-  \begin{aligned}3-5x&\gt-7&\text{or}&& 2-x&\le-3 \\ 3-5(\highlight{3})&\wonder{\gt}-7&\text{or}&& 2-(\highlight{3})&\wonder{\le}-3 \\ -9&\reject{\gt}-7&\text{or}&& -1&\reject{\le}-3\end{aligned}
+  \begin{aligned}3-5x&\gt-7&\text{ou}&& 2-x&\le-3 \\ 3-5(\highlight{3})&\wonder{\gt}-7&\text{ou}&& 2-(\highlight{3})&\wonder{\le}-3 \\ -9&\reject{\gt}-7&\text{ou}&& -1&\reject{\le}-3\end{aligned}
   $$
-  This value made *both* inequalities false which is why 3 isn't in our solution set.
-- Next, let's choose a number that *is* in our solution region. We will arbitrarily choose $\highlight{1}$.
+  Esse valor tornou *ambas* as inequações falsas, e é por isso que 3 não está no nosso conjunto solução.
+- Em seguida, vamos escolher um número que *está* na nossa região solução. Vamos escolher arbitrariamente $\highlight{1}$.
   $$
-  \begin{aligned}3-5x&\gt-7&\text{or}&& 2-x&\le-3 \\ 3-5(\highlight{1})&\wonder{\gt}-7&\text{or}&& 2-(\highlight{1})&\wonder{\le}-3 \\ -12&\confirm{\lt}-7&\text{or}&& -1&\reject{\leq}-3\end{aligned}
+  \begin{aligned}3-5x&\gt-7&\text{ou}&& 2-x&\le-3 \\ 3-5(\highlight{1})&\wonder{\gt}-7&\text{ou}&& 2-(\highlight{1})&\wonder{\le}-3 \\ -12&\confirm{\lt}-7&\text{ou}&& -1&\reject{\leq}-3\end{aligned}
   $$
-  This value made *one* of the inequalities true. Since this is an "or" statement, only one *or* the other piece has to be true to make the compound inequality true.
-- Last, what will happen if we choose a value that was in the other solution region in  Figure , like the number $\highlight{6}$?
+  Esse valor tornou *uma* das inequações verdadeira. Como esta é uma declaração com "ou", apenas uma *ou* a outra parte precisa ser verdadeira para tornar a inequação composta verdadeira.
+- Por último, o que acontecerá se escolhermos um valor que estava na outra região solução na  Figura , como o número $\highlight{6}$?
   $$
-  \begin{aligned}3-5x&\gt-7&\text{or}&& 2-x&\le-3 \\ 3-5(\highlight{6})&\wonder{\gt}-7&\text{or}&& 2-(\highlight{6})&\wonder{\le}-3 \\ -27&\reject{\gt}-7&\text{or}&& -4&\confirm{\le}-3\end{aligned}
+  \begin{aligned}3-5x&\gt-7&\text{ou}&& 2-x&\le-3 \\ 3-5(\highlight{6})&\wonder{\gt}-7&\text{ou}&& 2-(\highlight{6})&\wonder{\le}-3 \\ -27&\reject{\gt}-7&\text{ou}&& -4&\confirm{\le}-3\end{aligned}
   $$
-  This solution made the *other* inequality piece true.
+  Essa solução tornou a *outra* parte da inequação verdadeira.
 
-This completes the check. Numbers from within the solution region make the compound inequality true and numbers outside the solution region make the compound inequality false.
+Isso completa a verificação. Números dentro da região solução tornam a inequação composta verdadeira e números fora da região solução tornam a inequação composta falsa.
 
-**Example**
+**Exemplo**
 
-Solve the compound inequality.
+Resolva a inequação composta.
 
 $$
- \frac{3}{4}t+2\le \frac{5}{2}\quad\text{or}\quad -\frac{1}{2}(t-3)\lt -2 
+ \frac{3}{4}t+2\le \frac{5}{2}\quad\text{ou}\quad -\frac{1}{2}(t-3)\lt -2 
 $$
 
-First we will solve each inequality for $t$. Recall that we usually try to clear denominators by multiplying both sides by the least common denominator.
+Primeiro, vamos resolver cada inequação para $t$. Lembre-se de que geralmente tentamos eliminar os denominadores multiplicando ambos os lados pelo menor denominador comum.
 
 $$
-\begin{aligned}\frac{3}{4}t+2&\le \frac{5}{2}&\text{or}&& -\frac{1}{2}(t-3)&\lt -2 \\ \multiplyleft{4}\left(\frac{3}{4}t+2\right)&\le \multiplyleft{4}\frac{5}{2}&\text{or}&& \multiplyleft{2}\left(-\frac{1}{2}(t-3)\right)&\lt \multiplyleft{2}(-2) \\ 3t+8&\le 10&\text{or}&& -t+3&\lt -4 \\ 3t&\le 2&\text{or}&& -t&\lt -7 \\ \divideunder{3t}{3}&\le \divideunder{2}{3}&\text{or}&& \divideunder{-t}{-1}&\mathbin{\highlight{\gt}} \divideunder{-7}{-1} \\ t&\le\frac{2}{3}&\text{or}&& t&\gt 7\end{aligned}
+\begin{aligned}\frac{3}{4}t+2&\le \frac{5}{2}&\text{ou}&& -\frac{1}{2}(t-3)&\lt -2 \\ \multiplyleft{4}\left(\frac{3}{4}t+2\right)&\le \multiplyleft{4}\frac{5}{2}&\text{ou}&& \multiplyleft{2}\left(-\frac{1}{2}(t-3)\right)&\lt \multiplyleft{2}(-2) \\ 3t+8&\le 10&\text{ou}&& -t+3&\lt -4 \\ 3t&\le 2&\text{ou}&& -t&\lt -7 \\ \divideunder{3t}{3}&\le \divideunder{2}{3}&\text{ou}&& \divideunder{-t}{-1}&\mathbin{\highlight{\gt}} \divideunder{-7}{-1} \\ t&\le\frac{2}{3}&\text{ou}&& t&\gt 7\end{aligned}
 $$
 
-The solution set to $t\le \frac{2}{3}$ is $\left(-\infty,\frac{2}{3}\right]$ and the solution set to $t\gt 7$ is $(7,\infty)$.  Figure  shows these two sets.
-Note that the two sets do not overlap so there will be no way to simplify the union. Thus the solution set to the compound inequality is:
+O conjunto solução de $t\le \frac{2}{3}$ é $\left(-\infty,\frac{2}{3}\right]$ e o conjunto solução de $t\gt 7$ é $(7,\infty)$. A  Figura  mostra esses dois conjuntos.
+Observe que os dois conjuntos não se sobrepõem, então não haverá como simplificar a união. Assim, o conjunto solução da inequação composta é:
 
 $$
  \left(-\infty,\frac{2}{3}\right]\cup(7,\infty) 
 $$
 
-**Example**
+**Exemplo**
 
-Solve the compound inequality.
-
-$$
- 3y-15\gt 6\quad\text{or}\quad7-4y\ge y-3 
-$$
-
-First we solve each inequality for $y$.
+Resolva a inequação composta.
 
 $$
-\begin{aligned}3y-15&\gt 6&\text{or}&& 7-4y&\ge y-3 \\ 3y&\gt 21&\text{or}&& -5y&\ge -10 \\ \divideunder{3y}{3}&\gt \divideunder{21}{3}&\text{or}&& \divideunder{-5y}{-5}&\mathbin{\highlight{\le}} \divideunder{-10}{-5} \\ y&\gt 7&\text{or}&& y&\le 2\end{aligned}
+ 3y-15\gt 6\quad\text{ou}\quad7-4y\ge y-3 
 $$
 
-The solution set to $y\gt 7$ is $(7,\infty)$ and the solution set to $y\le 2$ is $(-\infty,2]$.  Figure  shows these two sets.
-So the solution set to the compound inequality is:
+Primeiro, resolvemos cada inequação para $y$.
+
+$$
+\begin{aligned}3y-15&\gt 6&\text{ou}&& 7-4y&\ge y-3 \\ 3y&\gt 21&\text{ou}&& -5y&\ge -10 \\ \divideunder{3y}{3}&\gt \divideunder{21}{3}&\text{ou}&& \divideunder{-5y}{-5}&\mathbin{\highlight{\le}} \divideunder{-10}{-5} \\ y&\gt 7&\text{ou}&& y&\le 2\end{aligned}
+$$
+
+O conjunto solução de $y\gt 7$ é $(7,\infty)$ e o conjunto solução de $y\le 2$ é $(-\infty,2]$. A  Figura  mostra esses dois conjuntos.
+Então o conjunto solução da inequação composta é:
 
 $$
  (-\infty,2]\cup(7,\infty) 
 $$
 
-## Three-Part Inequalities
+## Inequações de Três Partes
 
-There are two different kinds of "and" compound inequalities. One type has an expression that is "between" two values,  like $A \lt B \le C$, that we will call "three-part inequalities". The other type has two inequalities joined by the word "and," as in $A \lt B \text{ and } C\geq D$. We will start with the three-part inequalities.
+Existem dois tipos diferentes de inequações compostas com "e". Um tipo tem uma expressão que está "entre" dois valores, como $A \lt B \le C$, que chamaremos de "inequações de três partes". O outro tipo tem duas inequações unidas pela palavra "e", como em $A \lt B \text{ e } C\geq D$. Vamos começar com as inequações de três partes.
 
-The inequality $1\leq 2\lt 3$ says a lot more than you might think. It actually says four different single inequalities which are highlighted for you to see.
+A inequação $1\leq 2\lt 3$ diz muito mais do que você imagina. Ela na verdade diz quatro inequações simples diferentes, que estão destacadas para você ver.
 
 $$
  \highlight{1}\mathbin{\highlight{\leq}}\highlight{2}\mathbin{\lowlight{\lt}}\lowlight{3}\quad \highlight{1}\mathbin{\highlight{\leq}}\lowlight{2}\mathbin{\lowlight{\lt}}\highlight{3}\quad \highlight{1}\mathbin{\lowlight{\leq}}\lowlight{2}\mathbin{\highlight{\lt}}\highlight{3}\quad \lowlight{1}\mathbin{\lowlight{\leq}}\highlight{2}\mathbin{\highlight{\lt}}\highlight{3} 
 $$
 
-This might seem trivial at first, but if you are presented with an inequality like $-1\lt3\geq2$, at first it might look sensible; however, in reality, you need to check that *all four* linear inequalities make sense. Those are highlighted here.
+Isso pode parecer trivial à primeira vista, mas se você se deparar com uma inequação como $-1\lt3\geq2$, à primeira vista pode parecer razoável; no entanto, na realidade, você precisa verificar se *todas as quatro* inequações lineares fazem sentido. Elas estão destacadas aqui.
 
 $$
  \highlight{-1}\mathbin{\highlight{\lt}}\highlight{3}\mathbin{\lowlight{\geq}}\lowlight{2}\quad \highlight{-1}\mathbin{\highlight{\lt}}\lowlight{3}\mathbin{\lowlight{\geq}}\highlight{2}\quad \highlight{-1}\mathbin{\lowlight{\lt}}\lowlight{3}\mathbin{\highlight{\geq}}\highlight{2}\quad \lowlight{-1}\mathbin{\lowlight{\lt}}\highlight{3}\mathbin{\highlight{\geq}}\highlight{2} 
 $$
 
-One of these inequalities is false: $-1\ngeq2$. This implies that the entire original inequality, $-1\lt3\geq2$, is nonsense.
+Uma dessas inequações é falsa: $-1\ngeq2$. Isso implica que toda a inequação original, $-1\lt3\geq2$, é um absurdo.
 
-**Example**
+**Exemplo**
 
-Decide whether or not the following inequalities are true or false.
+Decida se as seguintes inequações são verdadeiras ou falsas.
 
-1. True or False: $-5\lt7\le12$?
-2. True or False: $-7\le-10\lt4$?
-3. True or False: $-2\le0\geq1$?
-4. True or False: $5\gt-3\geq-9$?
-5. True or False: $3\lt3\le5$?
-6. True or False: $9\gt1\lt5$?
-7. True or False: $3\lt8\le-2$?
-8. True or False: $-9\lt-4\le-2$?
+1. Verdadeiro ou Falso: $-5\lt7\le12$?
+2. Verdadeiro ou Falso: $-7\le-10\lt4$?
+3. Verdadeiro ou Falso: $-2\le0\geq1$?
+4. Verdadeiro ou Falso: $5\gt-3\geq-9$?
+5. Verdadeiro ou Falso: $3\lt3\le5$?
+6. Verdadeiro ou Falso: $9\gt1\lt5$?
+7. Verdadeiro ou Falso: $3\lt8\le-2$?
+8. Verdadeiro ou Falso: $-9\lt-4\le-2$?
 
-We need to go through all four single inequalities for each. If the inequality is false, for simplicity's sake, we will only highlight the one single inequality that makes the inequality false.
+Precisamos percorrer todas as quatro inequações simples para cada uma. Se a inequação for falsa, para simplificar, destacaremos apenas a única inequação que torna a inequação falsa.
 
-1. True: $-5\lt7\le12$.
-2. False: $-7\reject{\le}-10$.
-3. False: $-2\reject{\ge}1$.
-4. True: $5\gt-3\geq-9$.
-5. False: $3\reject{\lt}3$.
-6. False: $9\reject{\lt}5$.
-7. False: $8\reject{\le}-2$.
-8. True: $-9\lt-4\le-2$.
+1. Verdadeiro: $-5\lt7\le12$.
+2. Falso: $-7\reject{\le}-10$.
+3. Falso: $-2\reject{\ge}1$.
+4. Verdadeiro: $5\gt-3\geq-9$.
+5. Falso: $3\reject{\lt}3$.
+6. Falso: $9\reject{\lt}5$.
+7. Falso: $8\reject{\le}-2$.
+8. Verdadeiro: $-9\lt-4\le-2$.
 
-As a general hint, no (nontrivial) three-part inequality can ever be true if the inequality signs are not pointing in the same direction. So no matter what numbers $a$, $b$, and $c$ are, both $a\lt b\geq c$ and $a\geq b \lt c$ cannot be true! Soon you will be writing inequalities like $2\lt x \le 4$ and you need to be sure to check that your answer is feasible. You will know that if you get $2\gt x \le 4$ or $2\lt x \geq 4$ that something went wrong in the solving process. The only exception is that something like $1\le1\geq1$ is true because $1=1=1$, although this shouldn't come up very often!
+Como dica geral, nenhuma inequação de três partes (não trivial) pode ser verdadeira se os sinais de desigualdade não apontarem na mesma direção. Então, não importa quais sejam os números $a$, $b$ e $c$, tanto $a\lt b\geq c$ quanto $a\geq b \lt c$ não podem ser verdadeiros! Em breve você estará escrevendo inequações como $2\lt x \le 4$ e precisa ter certeza de verificar se sua resposta é viável. Você saberá que, se obtiver $2\gt x \le 4$ ou $2\lt x \geq 4$, algo deu errado no processo de resolução. A única exceção é que algo como $1\le1\geq1$ é verdadeiro porque $1=1=1$, embora isso não deva aparecer com muita frequência!
 
-**Example**
+**Exemplo**
 
-Write the solution set to the compound inequality.
+Escreva o conjunto solução da inequação composta.
 
 $$
  -7\lt x\le 5 
 $$
 
-The solutions to the three-part inequality $-7\lt x\le 5$ are those numbers that are trapped between $-7$ and 5, including 5 but not $-7$. Keep in mind that there are infinitely many decimal numbers and irrational numbers that satisfy this inequality like $-2.781828$ and $\pi$. We will write these numbers in interval notation as $(-7,5]$ or in set builder notation as $\{x\mid -7\lt x\le 5\}$.
+As soluções da inequação de três partes $-7\lt x\le 5$ são os números que estão presos entre $-7$ e 5, incluindo 5, mas não $-7$. Tenha em mente que existem infinitos números decimais e números irracionais que satisfazem essa inequação, como $-2,781828$ e $\pi$. Escreveremos esses números em notação de intervalos como $(-7,5]$ ou em notação de construção de conjuntos como $\{x\mid -7\lt x\le 5\}$.
 
-**Example**
+**Exemplo**
 
-Solve the compound inequality.
+Resolva a inequação composta.
 
 $$
  4\le 9x+13\lt 20 
@@ -263,9 +263,9 @@ $$
 \begin{aligned}4&\le 9x+13\lt 20 \\ 4\subtractright{13}&\le 9x+13\subtractright{13}\lt 20\subtractright{13} \\ -9&\le 9x\lt 7 \\ \divideunder{-9}{9}&\le \divideunder{9x}{9}\lt \divideunder{7}{9} \\ -1&\le x\lt \frac{7}{9}\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Solve the compound inequality.
+Resolva a inequação composta.
 
 $$
  -13\lt 7-\frac{4}{3}x\le 15 
@@ -275,28 +275,28 @@ $$
 \begin{aligned}-13&\lt 7-\frac{4}{3}x\le15 \\ -13\multiplyright{3}&\lt \left(7-\frac{4}{3}x\right)\multiplyright{3}\le15\multiplyright{3} \\ -39&\lt 21-4x\le45 \\ -60&\lt -4x\le24 \\ \divideunder{-60}{-4}&\mathbin{\highlight{\gt}} \divideunder{-4x}{-4}\mathbin{\highlight{\ge}}\divideunder{24}{-4} \\ 15&\gt x\ge-6 \\ -6&\le x\lt 15\end{aligned}
 $$
 
-## Solving "And" Inequalities
+## Resolvendo Inequações com "E"
 
-Here we will deal with the other kind of compound inequality: the "and" variety.
+Aqui vamos lidar com o outro tipo de inequação composta: a variedade com "e".
 
-**Remark**
+**Observação**
 
-An "and" statement means that you need both inequalities to be true simultaneously. In English, if you say, "I need Khaleem *and* Freja to paint the fence," then the only way you will be happy is if *both* people are working simultaneously on the fence. This statement that both things happen at the same time should be very reminiscent of our discussion of intersections earlier in this section. In fact, every "and" statement will result in the intersection of the solution sets of the pieces.
+Uma declaração com "e" significa que você precisa que ambas as inequações sejam verdadeiras simultaneamente. Em português, se você diz: "Eu preciso que Khaleem *e* Freja pintem a cerca", então a única maneira de você ficar satisfeito é se *ambas* as pessoas estiverem trabalhando simultaneamente na cerca. Essa afirmação de que ambas as coisas acontecem ao mesmo tempo deve lembrar muito nossa discussão sobre interseções no início desta seção. De fato, toda declaração com "e" resultará na interseção dos conjuntos solução das partes.
 
-**Example**
+**Exemplo**
 
-Solve the compound inequality.
-
-$$
-4-2t\gt-2\quad\text{and}\quad3t+1\geq-2
-$$
+Resolva a inequação composta.
 
 $$
-\begin{aligned}4-2t&\gt -2&\text{and}&& 3t+1&\geq -2 \\ 4-2t\subtractright{4}&\gt -2\subtractright{4} &\text{and}&& 3t+1\subtractright{1}&\geq -2\subtractright{1} \\ -2t&\gt -6&\text{and}&& 3t&\geq -3 \\ \divideunder{-2t}{-2}& \mathbin{\highlight{\lt}} \divideunder{-6}{-2} &\text{and}&& \divideunder{3t}{3}&\geq \divideunder{-3}{3} \\ t&\lt 3&\text{and}&& t&\geq -1\end{aligned}
+4-2t\gt-2\quad\text{e}\quad3t+1\geq-2
 $$
 
-The solution set to $t\lt3$ is $(-\infty,3)$ and the solution set to $t\geq-1$ is $[-1,\infty)$. Shown is a graph of these solution sets.
-Recall that an "and" problem finds the intersection of the solution sets. Intersection finds the $t$-values where the two lines overlap, so the solution to the compound inequality must be
+$$
+\begin{aligned}4-2t&\gt -2&\text{e}&& 3t+1&\geq -2 \\ 4-2t\subtractright{4}&\gt -2\subtractright{4} &\text{e}&& 3t+1\subtractright{1}&\geq -2\subtractright{1} \\ -2t&\gt -6&\text{e}&& 3t&\geq -3 \\ \divideunder{-2t}{-2}& \mathbin{\highlight{\lt}} \divideunder{-6}{-2} &\text{e}&& \divideunder{3t}{3}&\geq \divideunder{-3}{3} \\ t&\lt 3&\text{e}&& t&\geq -1\end{aligned}
+$$
+
+O conjunto solução de $t\lt3$ é $(-\infty,3)$ e o conjunto solução de $t\geq-1$ é $[-1,\infty)$. Mostrado está um gráfico desses conjuntos solução.
+Lembre-se de que um problema com "e" encontra a interseção dos conjuntos solução. A interseção encontra os valores de $t$ onde as duas linhas se sobrepõem, então a solução da inequação composta deve ser
 
 $$
 (-\infty,3)\cap[-1,\infty)=[-1,3)
@@ -304,39 +304,39 @@ $$
 
 .
 
-We have finished the problem, but for the sake of completeness, let's try to "verify" that our answer is reasonable.
+Terminamos o problema, mas, para fins de completude, vamos tentar "verificar" se nossa resposta é razoável.
 
-- First, choose a number within our solution region and test that it makes both original inequalities true. We will arbitrarily choose $\highlight{1}$.
+- Primeiro, escolha um número dentro da nossa região solução e teste se ele torna ambas as inequações originais verdadeiras. Vamos escolher arbitrariamente $\highlight{1}$.
   $$
-  \begin{aligned}4-2t&\gt -2&\text{and}&& 3t+1&\geq -2 \\ 4-2(\highlight{1})&\wonder{\gt} -2&\text{and}&& 3(\highlight{1})+1&\wonder{\geq} -2 \\ 2&\confirm{\gt} -2&\text{and}&& 4&\confirm{\geq} -2\end{aligned}
+  \begin{aligned}4-2t&\gt -2&\text{e}&& 3t+1&\geq -2 \\ 4-2(\highlight{1})&\wonder{\gt} -2&\text{e}&& 3(\highlight{1})+1&\wonder{\geq} -2 \\ 2&\confirm{\gt} -2&\text{e}&& 4&\confirm{\geq} -2\end{aligned}
   $$
-- Next, choose a value outside the solution set and test that it makes *at least* one of the inequalities false. We will arbitrarily choose $\highlight{4}$.
+- Em seguida, escolha um valor fora do conjunto solução e teste se ele torna *pelo menos* uma das inequações falsa. Vamos escolher arbitrariamente $\highlight{4}$.
   $$
-  \begin{aligned}4-2t&\gt -2&\text{and}&& 3t+1&\geq -2 \\ 4-2(\highlight{4})&\wonder{\gt} -2&\text{and}&& 3(\highlight{4})+1&\wonder{\geq} -2 \\ -4&\reject{\gt} -2&\text{and}&& 13&\confirm{\geq} -2\end{aligned}
+  \begin{aligned}4-2t&\gt -2&\text{e}&& 3t+1&\geq -2 \\ 4-2(\highlight{4})&\wonder{\gt} -2&\text{e}&& 3(\highlight{4})+1&\wonder{\geq} -2 \\ -4&\reject{\gt} -2&\text{e}&& 13&\confirm{\geq} -2\end{aligned}
   $$
-  Since one of the inequalities is false and this is an "and" question, the compound inequality is false for this value which is what expected by picking a number outside the solution set.
-- Last, we should choose a number that is not a solution that is on the "other side" of the solution set. We will arbitrarily choose $\highlight{-2}$.
+  Como uma das inequações é falsa e esta é uma questão com "e", a inequação composta é falsa para esse valor, o que era esperado ao escolher um número fora do conjunto solução.
+- Por último, devemos escolher um número que não é solução e que está no "outro lado" do conjunto solução. Vamos escolher arbitrariamente $\highlight{-2}$.
   $$
-  \begin{aligned}4-2t&\gt -2&\text{and}&& 3t+1&\geq -2 \\ 4-2(\highlight{-2})&\wonder{\gt} -2&\text{and}&& 3(\highlight{-2})+1&\wonder{\geq} -2 \\ 8&\confirm{\gt} -2&\text{and}&& -5&\reject{\geq} -2\end{aligned}
+  \begin{aligned}4-2t&\gt -2&\text{e}&& 3t+1&\geq -2 \\ 4-2(\highlight{-2})&\wonder{\gt} -2&\text{e}&& 3(\highlight{-2})+1&\wonder{\geq} -2 \\ 8&\confirm{\gt} -2&\text{e}&& -5&\reject{\geq} -2\end{aligned}
   $$
-  Again, since one of the inequalities is false and this is an "and" question, the compound inequality is false for $-2$.
+  Novamente, como uma das inequações é falsa e esta é uma questão com "e", a inequação composta é falsa para $-2$.
 
-So, numbers outside the proposed solution region make the compound inequality false, and numbers inside the region make the compound inequality true. We have verified our solution set.
+Assim, números fora da região solução proposta tornam a inequação composta falsa, e números dentro da região tornam a inequação composta verdadeira. Verificamos nosso conjunto solução.
 
-**Exercise**
+**Exercício**
 
-Solve the compound inequality.
+Resolva a inequação composta.
 
 $$
--6\ge 3x+3\quad\text{and}\quad3x+9\gt-6
+-6\ge 3x+3\quad\text{e}\quad3x+9\gt-6
 $$
 
 $$
-\begin{aligned}-6&\ge 3x+3&\text{and}&& 3x+9&\gt -6 \\ -9&\ge 3x&\text{and}&& 3x&\gt -15 \\ -3&\ge x&\text{and}&& x&\gt -5 \\ \highlight{x}&\mathbin{\highlight{\le}}\highlight{-3}&\text{and}&& x&\gt -5\end{aligned}
+\begin{aligned}-6&\ge 3x+3&\text{e}&& 3x+9&\gt -6 \\ -9&\ge 3x&\text{e}&& 3x&\gt -15 \\ -3&\ge x&\text{e}&& x&\gt -5 \\ \highlight{x}&\mathbin{\highlight{\le}}\highlight{-3}&\text{e}&& x&\gt -5\end{aligned}
 $$
 
-The solution set to $x\le -3$ is $(-\infty,-3]$ and the solution set to $x\gt-5$ is $(-5,\infty)$. Shown is a graph of these solution sets on a number line.
-Recall that "and" statements of inequalities become intersections of the solution sets. Since intersections refer to where the sets overlap, and these sets overlap between $-5$ (exclusive) and $-3$ (inclusive), we would say
+O conjunto solução de $x\le -3$ é $(-\infty,-3]$ e o conjunto solução de $x\gt-5$ é $(-5,\infty)$. Mostrado está um gráfico desses conjuntos solução em uma reta numérica.
+Lembre-se de que declarações com "e" de inequações se tornam interseções dos conjuntos solução. Como as interseções se referem a onde os conjuntos se sobrepõem, e esses conjuntos se sobrepõem entre $-5$ (exclusive) e $-3$ (inclusive), diríamos
 
 $$
 (-\infty,-3]\cap(-5,\infty)=(-5,-3]
@@ -344,64 +344,63 @@ $$
 
 .
 
-## Applications of Compound inequalities
+## Aplicações de Inequações Compostas
 
-**Example**
+**Exemplo**
 
-Raphael's friend is getting married and he's decided to give them some dishes from their registry. Raphael doesn't want to seem cheap but isn't a wealthy man either, so he wants to buy "enough" but not "too many." He's decided that he definitely wants to spend at least $$\$150$$ on his friend, but less than $$\$250$$. Each dish is $$\$21.70$$ and shipping on an order of any size is going to be $$\$19.99$$. Given his budget, set up and algebraically solve a compound inequality to find out what his different options are for the number of dishes that he can buy.
+O amigo de Raphael vai se casar e ele decidiu dar a eles alguns pratos da lista de presentes. Raphael não quer parecer mão-fechada, mas também não é um homem rico, então ele quer comprar "o suficiente", mas não "demais". Ele decidiu que definitivamente quer gastar pelo menos $$\$150$$ com seu amigo, mas menos de $$\$250$$. Cada prato custa $$\$21,70$$ e o frete em um pedido de qualquer tamanho será $$\$19,99$$. Dado seu orçamento, monte e resolva algebricamente uma inequação composta para descobrir quais são suas diferentes opções para o número de pratos que ele pode comprar.
 
-First, we should define our variable. Let $x$ represent the number of dishes that Raphael can afford. Next we should write a compound inequality that describes this situation. In this case, Raphael wants to spend between $$\$150$$ and $$\$250$$ and, since he's buying $x$ dishes, the price that he will pay is $21.70x+19.99$. All of this translates to a triple inequality
-
-$$
- 150 \lt 21.70x+19.99 \lt 250 
-$$
-
-Now we have to solve this inequality in the usual way.
+Primeiro, devemos definir nossa variável. Seja $x$ o número de pratos que Raphael pode pagar. Em seguida, devemos escrever uma inequação composta que descreva essa situação. Neste caso, Raphael quer gastar entre $$\$150$$ e $$\$250$$ e, como ele está comprando $x$ pratos, o preço que ele pagará é $21,70x+19,99$. Tudo isso se traduz em uma inequação tripla
 
 $$
-\begin{aligned}150 &\lt 21.70x+19.99 \lt 250 \\ 150\subtractright{19.99} &\lt 21.70x+19.99\subtractright{19.99} \lt 250\subtractright{19.99} \\ 130.01 &\lt 21.70x \lt 230.01 \\ \divideunder{130.01}{21.70} &\lt \divideunder{21.70x}{21.70} \lt \divideunder{230.01}{21.70} \\ 5.991 &\lt x \lt 10.6&\text{(note: these values are approximate)}\end{aligned}
+ 150 \lt 21,70x+19,99 \lt 250 
 $$
 
-The interpretation of this inequality is a little tricky. Remember that $x$ represents the number of dishes Raphael can afford. Since you cannot buy 5.991 dishes (manufacturers will typically only ship whole number amounts of tableware) his minimum purchase must be 6 dishes. We have a similar problem with his maximum purchase: clearly he cannot buy 10.6 dishes. So, should we round up or down? If we rounded up, that would be 11 dishes and that would cost $$\$21.70\cdot\highlight{11}+\$19.99=\$258.69$$, which is outside his price range. Therefore, we should actually round *down* in this case.
+Agora temos que resolver essa inequação da maneira usual.
 
-In conclusion, Raphael should buy somewhere between 6 and 10 dishes for his friend to stay within his budget.
+$$
+\begin{aligned}150 &\lt 21,70x+19,99 \lt 250 \\ 150\subtractright{19,99} &\lt 21,70x+19,99\subtractright{19,99} \lt 250\subtractright{19,99} \\ 130,01 &\lt 21,70x \lt 230,01 \\ \divideunder{130,01}{21,70} &\lt \divideunder{21,70x}{21,70} \lt \divideunder{230,01}{21,70} \\ 5,991 &\lt x \lt 10,6&\text{(observação: esses valores são aproximados)}\end{aligned}
+$$
 
-**Example**
+A interpretação dessa inequação é um pouco complicada. Lembre-se de que $x$ representa o número de pratos que Raphael pode pagar. Como você não pode comprar 5,991 pratos (os fabricantes geralmente só enviam quantidades inteiras de louças de mesa), sua compra mínima deve ser 6 pratos. Temos um problema semelhante com sua compra máxima: claramente ele não pode comprar 10,6 pratos. Então, devemos arredondar para cima ou para baixo? Se arredondássemos para cima, seriam 11 pratos e isso custaria $$\$21,70\cdot\highlight{11}+\$19,99=\$258,69$$, o que está fora do seu limite de preço. Portanto, devemos na verdade arredondar para *baixo* neste caso.
 
-Oak Ridge National Laboratory, a renowned scientific research facility, compiled some  on fuel efficiency of a mid-size hybrid car versus the speed that the car was driven. A model for the fuel efficiency $e(x)$ (in miles per gallon, $\text{milepergallon}$) at a speed $x$ (in miles per hour, $\text{mileperhour}$) is $e(x)=88-0.7x$.
+Em conclusão, Raphael deve comprar entre 6 e 10 pratos para seu amigo para permanecer dentro do seu orçamento.
 
-1. Evaluate and interpret $e(60)$ in the context of the problem.
-2. Note that this model only applies between certain speeds. The maximum fuel efficiency for which this formula applies is $55\,\text{milepergallon}$ and the minimum fuel efficiency for which it applies is $33\,\text{milepergallon}$. Set up and algebraically solve a compound inequality to find the range of speeds for which this model applies.
+**Exemplo**
 
-1) Let's evaluate $e(60)$ first.
+O Laboratório Nacional de Oak Ridge, uma renomada instalação de pesquisa científica, compilou alguns dados sobre a eficiência de combustível de um carro híbrido de porte médio em relação à velocidade com que o carro foi dirigido. Um modelo para a eficiência de combustível $e(x)$ (em milhas por galão, $\text{milepergallon}$) a uma velocidade $x$ (em milhas por hora, $\text{mileperhour}$) é $e(x)=88-0,7x$.
+
+1. Calcule e interprete $e(60)$ no contexto do problema.
+2. Observe que este modelo só se aplica entre certas velocidades. A eficiência máxima de combustível para a qual esta fórmula se aplica é $55\,\text{milepergallon}$ e a eficiência mínima de combustível para a qual ela se aplica é $33\,\text{milepergallon}$. Monte e resolva algebricamente uma inequação composta para encontrar a faixa de velocidades para as quais este modelo se aplica.
+
+1) Vamos calcular $e(60)$ primeiro.
    $$
-   \begin{aligned}e(x)&=88-0.7x \\ e(\highlight{60})&=88-0.7(\highlight{60}) \\ &=46\end{aligned}
+   \begin{aligned}e(x)&=88-0,7x \\ e(\highlight{60})&=88-0,7(\highlight{60}) \\ &=46\end{aligned}
    $$
-   So, when the hybrid car travels at a speed of $60\,\text{mileperhour}$, it has a fuel efficiency of $46\,\text{milepergallon}$.
-2) In this case, the minimum efficiency is $33\,\text{milepergallon}$ and the maximum efficiency is $55\,\text{milepergallon}$. We need to trap our formula between these two values to solve for the respective speeds.
+   Então, quando o carro híbrido viaja a uma velocidade de $60\,\text{mileperhour}$, ele tem uma eficiência de combustível de $46\,\text{milepergallon}$.
+2) Neste caso, a eficiência mínima é $33\,\text{milepergallon}$ e a eficiência máxima é $55\,\text{milepergallon}$. Precisamos prender nossa fórmula entre esses dois valores para resolver as respectivas velocidades.
    $$
-   \begin{aligned}33 &\lt 88-0.7x \lt 55 \\ 33\subtractright{88} &\lt 88-0.7x\subtractright{88} \lt 55\subtractright{88} \\ -55 &\lt -0.7x \lt -33 \\ \divideunder{-55}{-0.7} &\mathbin{\highlight{\gt}} \divideunder{-0.7x}{-0.7} \mathbin{\highlight{\gt}} \divideunder{-33}{-0.7} \\ 78.57 &\gt x \gt 47.14&\text{(note: these values are approximate)}\end{aligned}
+   \begin{aligned}33 &\lt 88-0,7x \lt 55 \\ 33\subtractright{88} &\lt 88-0,7x\subtractright{88} \lt 55\subtractright{88} \\ -55 &\lt -0,7x \lt -33 \\ \divideunder{-55}{-0,7} &\mathbin{\highlight{\gt}} \divideunder{-0,7x}{-0,7} \mathbin{\highlight{\gt}} \divideunder{-33}{-0,7} \\ 78,57 &\gt x \gt 47,14&\text{(observação: esses valores são aproximados)}\end{aligned}
    $$
 
-This inequality says that our model is applicable when the car's speed is between about $47\,\text{mileperhour}$ and about $79\,\text{mileperhour}$.
+Essa inequação diz que nosso modelo é aplicável quando a velocidade do carro está entre cerca de $47\,\text{mileperhour}$ e cerca de $79\,\text{mileperhour}$.
 
 ##
 
-**Exercise**
+**Exercício**
 
-What is the difference between an "inequality" and a "compound inequality"?
+Qual é a diferença entre uma "inequação" e uma "inequação composta"?
 
-**Exercise**
+**Exercício**
 
-What is the difference between a union and an intersection?
+Qual é a diferença entre uma união e uma interseção?
 
-**Exercise**
+**Exercício**
 
-Explain why $-3\lt5\ge2$ doesn't make mathematical sense.
+Explique por que $-3\lt5\ge2$ não faz sentido matemático.
 
-**Exercise**
+**Exercício**
 
-If you solve a compound inequality and your final simplification is "$x\gt7\text{ and }x\lt12$", how many solutions are in your solution set? How would you write those solutions?
+Se você resolver uma inequação composta e sua simplificação final for "$x\gt7\text{ e }x\lt12$", quantas soluções há no seu conjunto solução? Como você escreveria essas soluções?
 
 ##
-

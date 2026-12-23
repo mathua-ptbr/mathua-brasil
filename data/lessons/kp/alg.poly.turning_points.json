@@ -1,29 +1,29 @@
 [
   {
-    "label": "Degree sets the ceiling",
-    "section": "Degree sets the ceiling",
+    "label": "O grau define o teto",
+    "section": "O grau define o teto",
     "subgoals": [
-      "State that a degree n polynomial has at most n-1 turns",
-      "Read the degree from the leading term",
-      "Separate the maximum from the actual count"
+      "Afirmar que um polinômio de grau n tem no máximo n-1 inflexões",
+      "Ler o grau a partir do termo líder",
+      "Separar o máximo da contagem efetiva"
     ]
   },
   {
-    "label": "The derivative counts turns",
-    "section": "The derivative counts turns",
+    "label": "A derivada conta as inflexões",
+    "section": "A derivada conta as curvaturas",
     "subgoals": [
-      "Set the derivative equal to zero",
-      "Recognise that a flat spot may not be a turn",
-      "Reach the ceiling when every derivative zero is simple"
+      "Igualar a derivada a zero",
+      "Reconhecer que um ponto plano pode não ser uma inflexão",
+      "Atingir o teto quando todo zero da derivada é simples"
     ]
   },
   {
-    "label": "From turns back to degree",
-    "section": "From turns back to degree",
+    "label": "Das inflexões de volta ao grau",
+    "section": "Das curvaturas de volta ao grau",
     "subgoals": [
-      "Add one to the number of turns",
-      "Explain why the degree must be at least t+1",
-      "Ignore shifts such as the y-intercept"
+      "Somar um ao número de inflexões",
+      "Explicar por que o grau deve ser pelo menos t+1",
+      "Ignorar deslocamentos como a interseção com o eixo y"
     ]
   }
 ]

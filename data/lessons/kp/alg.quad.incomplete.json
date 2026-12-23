@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Identify a missing term",
-      "Classify the incomplete form",
-      "Prepare the shortcut"
+      "Identificar o termo ausente",
+      "Classificar a forma incompleta",
+      "Preparar o atalho"
     ]
   },
   {
-    "label": "Case b = 0",
-    "section": "The case b = 0",
+    "label": "Caso b = 0",
+    "section": "O caso b = 0",
     "subgoals": [
-      "Isolate x^2",
-      "Take the square root",
-      "Include both signs"
+      "Isolar x^2",
+      "Extrair a raiz quadrada",
+      "Incluir os dois sinais"
     ]
   },
   {
-    "label": "Case c = 0",
-    "section": "The case c = 0",
+    "label": "Caso c = 0",
+    "section": "O caso c = 0",
     "subgoals": [
-      "Factor out x",
-      "Set each factor to zero",
-      "State both solutions"
+      "Colocar x em evidência",
+      "Igualar cada fator a zero",
+      "Apresentar as duas soluções"
     ]
   }
 ]

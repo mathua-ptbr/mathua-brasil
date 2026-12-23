@@ -1,19 +1,19 @@
 {
   "concept": "alg.rational.simplify",
-  "setup": "You are simplifying \\(\\frac{[[numerator]]}{[[denominator]]}\\).",
+  "setup": "Você está simplificando \\(\\frac{[[numerator]]}{[[denominator]]}\\).",
   "steps": [
     {
       "fact": "factored",
-      "say": "Factor the numerator as \\([[factored]]\\)."
+      "say": "Fatore o numerador como \\([[factored]]\\)."
     },
     {
       "fact": "cancelled",
-      "say": "Cancel the common factor \\([[cancelled]]\\)."
+      "say": "Cancele o fator comum \\([[cancelled]]\\)."
     },
     {
       "fact": "valid_for",
-      "say": "The cancellation requires \\([[valid_for]]\\), so that restriction stays with the answer."
+      "say": "O cancelamento exige \\([[valid_for]]\\), então essa restrição permanece na resposta."
     }
   ],
-  "answer": "The simplified expression is \\([[remaining]]\\), valid for \\([[valid_for]]\\)."
+  "answer": "A expressão simplificada é \\([[remaining]]\\), válida para \\([[valid_for]]\\)."
 }

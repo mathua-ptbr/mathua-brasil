@@ -1,29 +1,29 @@
-# Solving systems with inverse matrices
+# Resolvendo sistemas com matrizes inversas
 
-A linear system can be written as \(A\mathbf{x} = \mathbf{b}\). When the coefficient matrix \(A\) is invertible, multiplying both sides by \(A^{-1}\) gives \(\mathbf{x} = A^{-1}\mathbf{b}\). The inverse method solves the system in one matrix product.
+Um sistema linear pode ser escrito como \(A\mathbf{x} = \mathbf{b}\). Quando a matriz de coeficientes \(A\) é invertível, multiplicar ambos os lados por \(A^{-1}\) dá \(\mathbf{x} = A^{-1}\mathbf{b}\). O método da inversa resolve o sistema em um único produto de matrizes.
 
-## The determinant
+## O determinante
 
-For a \(2 \times 2\) matrix with entries \(a, b, c, d\), the determinant is \(ad - bc\). The matrix has an inverse only when the determinant is nonzero.
+Para uma matriz \(2 \times 2\) com entradas \(a, b, c, d\), o determinante é \(ad - bc\). A matriz tem inversa somente quando o determinante é diferente de zero.
 
-The determinant also measures how the matrix scales area. A zero determinant collapses the plane onto a line or a point, and that collapse is why the system loses a unique solution.
+O determinante também mede como a matriz escala a área. Um determinante nulo colapsa o plano sobre uma reta ou um ponto, e esse colapso é a razão pela qual o sistema perde uma solução única.
 
-For \(A = \begin{pmatrix}2 & 1\\ 3 & 4\end{pmatrix}\), the determinant is \(2 \times 4 - 1 \times 3 = 5\). The matrix is invertible, so the system has one solution.
+Para \(A = \begin{pmatrix}2 & 1\\ 3 & 4\end{pmatrix}\), o determinante é \(2 \times 4 - 1 \times 3 = 5\). A matriz é invertível, então o sistema tem uma solução.
 
-## The x-coordinate
+## A coordenada x
 
-The inverse of a \(2 \times 2\) matrix is \(\frac{1}{ad-bc}\begin{pmatrix}d & -b\\ -c & a\end{pmatrix}\). Applying it to \(\mathbf{b} = (e, f)\) gives \(x = (de - bf)/(ad-bc)\).
+A inversa de uma matriz \(2 \times 2\) é \(\frac{1}{ad-bc}\begin{pmatrix}d & -b\\ -c & a\end{pmatrix}\). Aplicando-a a \(\mathbf{b} = (e, f)\), obtemos \(x = (de - bf)/(ad-bc)\).
 
-The numerator is a determinant of its own. Replacing the first column of \(A\) by \(\mathbf{b}\) and taking the determinant produces \(de - bf\), which is Cramer's rule in disguise.
+O numerador é um determinante por si só. Substituir a primeira coluna de \(A\) por \(\mathbf{b}\) e calcular o determinante produz \(de - bf\), que é a regra de Cramer disfarçada.
 
-For the system \(2x + y = 8\) and \(3x + 4y = 20\), the determinant is 5 and \(x = (4 \times 8 - 1 \times 20)/5 = 12/5\). The inverse method and substitution agree.
+Para o sistema \(2x + y = 8\) e \(3x + 4y = 20\), o determinante é 5 e \(x = (4 \times 8 - 1 \times 20)/5 = 12/5\). O método da inversa e a substituição concordam.
 
-## The y-coordinate
+## A coordenada y
 
-The second coordinate is \(y = (af - ce)/(ad-bc)\). It is the determinant with the second column replaced by \(\mathbf{b}\), divided by the determinant of \(A\).
+A segunda coordenada é \(y = (af - ce)/(ad-bc)\). É o determinante com a segunda coluna substituída por \(\mathbf{b}\), dividido pelo determinante de \(A\).
 
-The two coordinates are obtained from the same inverse matrix. Once the determinant and the four inverse entries are known, each coordinate is one numerator and one division.
+As duas coordenadas são obtidas da mesma matriz inversa. Uma vez conhecidos o determinante e as quatro entradas da inversa, cada coordenada é um numerador e uma divisão.
 
-For the same system, \(y = (2 \times 20 - 3 \times 8)/5 = 16/5\). Substituting both values into either original equation confirms the pair.
+Para o mesmo sistema, \(y = (2 \times 20 - 3 \times 8)/5 = 16/5\). Substituir ambos os valores em qualquer uma das equações originais confirma o par.
 
-The inverse method is most useful when several systems share the same coefficient matrix. The inverse is computed once, and each new right-hand side costs only a matrix product.
+O método da inversa é mais útil quando vários sistemas compartilham a mesma matriz de coeficientes. A inversa é calculada uma vez, e cada novo lado direito custa apenas um produto de matrizes.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Translate phrases",
-    "section": "Translating Phrases into Algebraic Expressions and Equations/Inequalities",
+    "label": "Traduzir frases",
+    "section": "Traduzindo Frases em Expressões Algébricas e Equações/Inequações",
     "subgoals": [
-      "Define the variables",
-      "Map words to equations",
-      "Write the system"
+      "Definir as variáveis",
+      "Relacionar palavras a equações",
+      "Escrever o sistema"
     ]
   },
   {
-    "label": "Rate models",
-    "section": "Rate Models",
+    "label": "Modelos de taxa",
+    "section": "Modelos de Taxa",
     "subgoals": [
-      "Identify the rates",
-      "Set up rate equations",
-      "Solve the system"
+      "Identificar as taxas",
+      "Montar as equações de taxa",
+      "Resolver o sistema"
     ]
   },
   {
-    "label": "Percent applications",
-    "section": "Percent Applications",
+    "label": "Aplicações com porcentagem",
+    "section": "Aplicações com Porcentagem",
     "subgoals": [
-      "Convert the percents",
-      "Write the mixture equations",
-      "Solve and interpret"
+      "Converter as porcentagens",
+      "Escrever as equações de mistura",
+      "Resolver e interpretar"
     ]
   }
 ]

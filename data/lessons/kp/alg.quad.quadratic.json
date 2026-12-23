@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Identify a quadratic equation",
-      "Recognize the standard form",
-      "Choose a solving method"
+      "Identificar uma equação do 2º grau",
+      "Reconhecer a forma geral",
+      "Escolher um método de resolução"
     ]
   },
   {
-    "label": "Resolution methods",
-    "section": "Resolution methods",
+    "label": "Métodos de resolução",
+    "section": "Métodos de resolução",
     "subgoals": [
-      "Factor when possible",
-      "Complete the square",
-      "Apply the quadratic formula"
+      "Fatorar quando possível",
+      "Completar o quadrado",
+      "Aplicar a fórmula de Bhaskara"
     ]
   },
   {
-    "label": "Quadratic formula",
-    "section": "Quadratic formula",
+    "label": "Fórmula de Bhaskara",
+    "section": "Fórmula de Bhaskara",
     "subgoals": [
-      "Substitute into the formula",
-      "Simplify the radical",
-      "State both solutions"
+      "Substituir na fórmula",
+      "Simplificar o radical",
+      "Apresentar as duas soluções"
     ]
   }
 ]

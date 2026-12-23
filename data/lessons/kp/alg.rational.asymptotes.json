@@ -1,29 +1,29 @@
 [
   {
-    "label": "Vertical asymptotes",
-    "section": "Vertical asymptotes",
+    "label": "Assíntotas verticais",
+    "section": "Assíntotas verticais",
     "subgoals": [
-      "Factor the denominator",
-      "Find its zeros",
-      "Discard any zero that cancels with the numerator"
+      "Fatorar o denominador",
+      "Encontrar suas raízes",
+      "Descartar qualquer raiz que se cancele com o numerador"
     ]
   },
   {
-    "label": "Horizontal asymptotes",
-    "section": "Horizontal asymptotes",
+    "label": "Assíntotas horizontais",
+    "section": "Assíntotas horizontais",
     "subgoals": [
-      "Compare the two degrees",
-      "For equal degrees take the ratio of leading coefficients",
-      "For a larger denominator the axis is the asymptote"
+      "Comparar os dois graus",
+      "Para graus iguais, tomar a razão dos coeficientes principais",
+      "Para um denominador de grau maior, o eixo é a assíntota"
     ]
   },
   {
-    "label": "Sketching the graph",
-    "section": "Sketching the graph",
+    "label": "Esboçar o gráfico",
+    "section": "Esboçando o gráfico",
     "subgoals": [
-      "Draw the asymptotes as guides",
-      "Place points and intercepts in each region",
-      "Follow the sign near each vertical asymptote"
+      "Desenhar as assíntotas como guias",
+      "Marcar pontos e interseções em cada região",
+      "Seguir o sinal perto de cada assíntota vertical"
     ]
   }
 ]

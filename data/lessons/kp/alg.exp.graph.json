@@ -1,29 +1,29 @@
 [
   {
-    "label": "Shape of the curve",
-    "section": "Shape of the curve",
+    "label": "Forma da curva",
+    "section": "Forma da curva",
     "subgoals": [
-      "Rise steeply to the right for a base above one",
-      "Flatten toward zero to the left",
-      "Mark the height at input zero as the coefficient"
+      "Subir acentuadamente para a direita para uma base maior que um",
+      "Achatar-se em direção a zero para a esquerda",
+      "Marcar a altura na entrada zero como o coeficiente"
     ]
   },
   {
-    "label": "The constant factor",
-    "section": "The constant factor",
+    "label": "O fator constante",
+    "section": "O fator constante",
     "subgoals": [
-      "Multiply by the base over each unit step",
-      "Read a base above one as growth",
-      "Read a base below one as decay"
+      "Multiplicar pela base a cada passo unitário",
+      "Ler uma base maior que um como crescimento",
+      "Ler uma base menor que um como decaimento"
     ]
   },
   {
-    "label": "Why it grows faster than any power",
-    "section": "Why it grows faster than any power",
+    "label": "Por que cresce mais rápido que qualquer potência",
+    "section": "Por que ela cresce mais rápido que qualquer potência",
     "subgoals": [
-      "Compare compounding with a fixed number of factors",
-      "Connect the model to a rate proportional to the amount",
-      "Recognise the exponential in growth and decay data"
+      "Comparar a capitalização com um número fixo de fatores",
+      "Conectar o modelo a uma taxa proporcional à quantidade",
+      "Reconhecer a exponencial em dados de crescimento e decaimento"
     ]
   }
 ]

@@ -1,29 +1,29 @@
-> Content sourced from [Algebrica](https://algebrica.org/sign-analysis-in-inequalities/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/sign-analysis-in-inequalities/), CC BY-NC 4.0
 
-## What is sign analysis
+## O que é análise de sinais
 
-Sign analysis of inequalities is a method for determining the intervals in which a given expression is positive, negative, or zero. This approach is especially valuable for solving [polynomial](<../polynomials>) and [rational inequalities](https://algebrica.org/rational-inequalities/) and for analysing the behaviour of functions within specified[domains](<../determining-the-domain-of-a-function/>).
+A análise de sinais de inequações é um método para determinar os intervalos em que uma dada expressão é positiva, negativa ou nula. Essa abordagem é especialmente valiosa para resolver [inequações polinomiais](<../polynomials>) e [inequações racionais](https://algebrica.org/rational-inequalities/) e para analisar o comportamento de funções em [domínios](<../determining-the-domain-of-a-function/>) especificados.
 
 
-The sign of a product is determined by whether the number of negative factors is even or odd. A product is positive if the number of negative factors is even, and negative if the number of negative factors is odd. We have:
+O sinal de um produto é determinado por se o número de fatores negativos é par ou ímpar. Um produto é positivo se o número de fatores negativos for par, e negativo se o número de fatores negativos for ímpar. Temos:
 
 \[\begin{align} +\times + &\quad = + \\\ +\times - &\quad = - \\\ -\times - &\quad = + \\\ -\times + &\quad = - \end{align} \]
 
-## Example 1
+## Exemplo 1
 
-Let’s consider a simple [quadratic inequality](<../quadratic-inequalities/>):
+Vamos considerar uma [inequação quadrática](<../quadratic-inequalities/>) simples:
 
 \[x^2 + x - 2 > 0 \]
 
-We need to determine the range of x values that satisfy the inequality. First, we can [factor the polynomial](<../factoring-ac-method/>) in the form:
+Precisamos determinar o conjunto de valores de x que satisfazem a inequação. Primeiro, podemos [fatorar o polinômio](<../factoring-ac-method/>) na forma:
 
 \[(x - 1)(x + 2) > 0 \]
 
-According to the sign product rule, this polynomial factored into the product of two factors is positive when the following condition is met:
+De acordo com a regra do sinal do produto, esse polinômio fatorado no produto de dois fatores é positivo quando a seguinte condição é satisfeita:
 
 \[\begin{align} &x - 1 > 0 \to x > 1 \\\\[6pt] &x + 2 > 0 \to x > -2 \end{align} \]
 
-The values \(x = 1\) and \(x = -2\) divide the real line into disjoint intervals. Since the expression is [continuous](<../continuous-functions/>) and can change sign only at its zeros, its sign remains constant within each interval. These values are then marked on a number line, with \(+\) and \(-\) indicating the sign on each interval.
+Os valores \(x = 1\) e \(x = -2\) dividem a reta real em intervalos disjuntos. Como a expressão é [contínua](<../continuous-functions/>) e só pode mudar de sinal em seus zeros, seu sinal permanece constante em cada intervalo. Esses valores são então marcados em uma reta numérica, com \(+\) e \(-\) indicando o sinal em cada intervalo.
 
 | | \[-2 \]| \[1 \]  
 ---|---|---|---  
@@ -32,39 +32,39 @@ The values \(x = 1\) and \(x = -2\) divide the real line into disjoint intervals
 \( (x - 1)(x+2) > 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
   
 
-In the last row, we insert the result of the product of the signs between the sign from row 1 and that from row 2, for each interval. The intervals that satisfy our initial inequality \( (x - 1)(x + 2) > 0 \) are:
+Na última linha, inserimos o resultado do produto dos sinais entre o sinal da linha 1 e o da linha 2, para cada intervalo. Os intervalos que satisfazem nossa inequação inicial \( (x - 1)(x + 2) > 0 \) são:
 
-\[x < -2 \quad \text{and} \quad x > 1 \]
+\[x < -2 \quad \text{e} \quad x > 1 \]
 
-In interval notation, the solution set is:
+Em notação de intervalos, o conjunto solução é:
 
 \((-\infty, -2) \cup (1, +\infty) \)
 
-###### If the inequality is non-strict, the zeros of the expression belong to the solution. For the inequality: \(x^2 + x - 2 \geq 0\) the procedure is identical, but since the inequality is satisfied also when \(f(x) = 0\), the zeros \(x = -2\) and \(x = 1\) are included in the solution set \((-\infty, -2] \cup [1, +\infty)\).
+###### Se a inequação for não estrita, os zeros da expressão pertencem à solução. Para a inequação: \(x^2 + x - 2 \geq 0\) o procedimento é idêntico, mas como a inequação também é satisfeita quando \(f(x) = 0\), os zeros \(x = -2\) e \(x = 1\) estão incluídos no conjunto solução \((-\infty, -2] \cup [1, +\infty)\).
 
-## Systematic procedure for sign analysis
+## Procedimento sistemático para análise de sinais
 
-In general, sign analysis of inequalities follows a systematic procedure that applies consistently to any polynomial or rational expression.
+Em geral, a análise de sinais de inequações segue um procedimento sistemático que se aplica de forma consistente a qualquer expressão polinomial ou racional.
 
-  * Rewrite the inequality in the form \(f(x) > 0\) (or \(< 0\), \(\geq 0\), \(\leq 0\)), with zero on the right-hand side.
-  * Factor \(f(x)\) into a product or quotient of linear or irreducible factors. For rational inequalities, analyse the numerator and denominator independently.
-  * Find the zeros of each factor. Zeros of the denominator never belong to the solution and must be marked on the number line with an open circle.
-  * Arrange the zeros in ascending order along the real line, thereby partitioning \(\mathbb{R}\) into disjoint intervals. For each interval, determine the sign of each factor.
-  * Combine the signs for each interval using the product rule: the overall sign is positive if the number of negative factors is even and negative if it is odd. Factors with even multiplicity do not produce a sign change at their corresponding zero.
-  * Identify the intervals where the overall sign fulfils the original inequality. For strict inequalities, exclude zeros from the solution; for non-strict inequalities, include them. Always exclude zeros of the denominator.
-  * Present the solution using set notation, combining disjoint intervals with \(\cup\).
+  * Reescreva a inequação na forma \(f(x) > 0\) (ou \(< 0\), \(\geq 0\), \(\leq 0\)), com zero no lado direito.
+  * Fatore \(f(x)\) em um produto ou quociente de fatores lineares ou irredutíveis. Para inequações racionais, analise o numerador e o denominador independentemente.
+  * Encontre os zeros de cada fator. Zeros do denominador nunca pertencem à solução e devem ser marcados na reta numérica com um círculo aberto.
+  * Organize os zeros em ordem crescente ao longo da reta real, particionando assim \(\mathbb{R}\) em intervalos disjuntos. Para cada intervalo, determine o sinal de cada fator.
+  * Combine os sinais para cada intervalo usando a regra do produto: o sinal geral é positivo se o número de fatores negativos for par e negativo se for ímpar. Fatores com multiplicidade par não produzem mudança de sinal em seu zero correspondente.
+  * Identifique os intervalos em que o sinal geral satisfaz a inequação original. Para inequações estritas, exclua os zeros da solução; para inequações não estritas, inclua-os. Sempre exclua os zeros do denominador.
+  * Apresente a solução usando notação de conjuntos, combinando intervalos disjuntos com \(\cup\).
 
 
-## Geometric representation
+## Representação geométrica
 
-Plotting the curve on the axes, we obtain:
+Traçando a curva nos eixos, obtemos:
 
 ![](/diagrams/algebrica/sign-analysis-1.png)
 
-In this way, we have solved the inequality using the sign table without resorting to solving the associated quadratic equation using the [quadratic formula](<../quadratic-formula>), which would have led to the same result.
+Dessa forma, resolvemos a inequação usando a tabela de sinais sem recorrer à resolução da equação quadrática associada por meio da [fórmula de Bhaskara](<../quadratic-formula>), o que teria levado ao mesmo resultado.
 
-In fact, when the inequality is of the form \( ax^2 + bx + c \ge 0 \) or \( ax^2 + bx + c > 0 \), and the corresponding [quadratic equation](<../quadratic-equations/>) \( ax^2 + bx + c = 0 \) has two distinct real solutions \( x_1 < x_2 \), we have:
+De fato, quando a inequação é da forma \( ax^2 + bx + c \ge 0 \) ou \( ax^2 + bx + c > 0 \), e a [equação quadrática](<../quadratic-equations/>) correspondente \( ax^2 + bx + c = 0 \) tem duas soluções reais distintas \( x_1 < x_2 \), temos:
 
-\[\begin{align} &x \leq x_1 \lor x \geq x_2 &&\text{for} \quad ax^2+bx+c \geq 0 \\\ &x < x_1 \lor x > x_2 &&\text{for} \quad ax^2+bx+c > 0 \end{align} \]
+\[\begin{align} &x \leq x_1 \lor x \geq x_2 &&\text{para} \quad ax^2+bx+c \geq 0 \\\ &x < x_1 \lor x > x_2 &&\text{para} \quad ax^2+bx+c > 0 \end{align} \]
 
-If a function \( f(x) \) is [continuous](<../continuous-functions/>) on an interval \([a,b]\) and \( f(a) \) and \( f(b) \) have opposite signs, then by the
+Se uma função \( f(x) \) é [contínua](<../continuous-functions/>) em um intervalo \([a,b]\) e \( f(a) \) e \( f(b) \) têm sinais opostos, então pelo

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Identify the parameters",
-      "Choose the variable to solve for",
-      "Treat others as constants"
+      "Identificar os parâmetros",
+      "Escolher a variável a ser isolada",
+      "Tratar as demais como constantes"
     ]
   },
   {
-    "label": "Classification of cases",
-    "section": "Classification of cases",
+    "label": "Classificação dos casos",
+    "section": "Classificação dos casos",
     "subgoals": [
-      "Classify by parameter values",
-      "Handle special cases",
-      "State the solution family"
+      "Classificar pelos valores dos parâmetros",
+      "Tratar os casos especiais",
+      "Enunciar a família de soluções"
     ]
   },
   {
-    "label": "Verify against a numeric case",
+    "label": "Verificação com um caso numérico",
     "section": "",
     "subgoals": [
-      "Substitute parameter values",
-      "Compare with direct solving",
-      "Confirm the formula"
+      "Substituir os valores dos parâmetros",
+      "Comparar com a resolução direta",
+      "Confirmar a fórmula"
     ]
   }
 ]

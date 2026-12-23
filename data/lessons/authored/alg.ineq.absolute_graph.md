@@ -1,23 +1,23 @@
-# Absolute-value inequalities on a number line
+# Inequações com valor absoluto na reta numérica
 
-An absolute value measures distance. An inequality such as \(|x-h|\le r\) describes all points within a fixed distance of \(h\).
+O valor absoluto mede distância. Uma inequação como \(|x-h|\le r\) descreve todos os pontos que estão a uma distância fixa de \(h\).
 
-## Distance on a number line
+## Distância na reta numérica
 
-The expression \(|x-h|\) is the distance from \(x\) to \(h\). The inequality \(|x-h|\le r\) keeps points at most \(r\) away.
+A expressão \(|x-h|\) é a distância de \(x\) a \(h\). A inequação \(|x-h|\le r\) mantém os pontos a no máximo \(r\) de distância.
 
-The inequality \(|x-h|<r\) is the same interval without its endpoints. The strict and non-strict versions differ only at the boundary.
+A inequação \(|x-h|<r\) é o mesmo intervalo sem os extremos. As versões estrita e não estrita diferem apenas na fronteira.
 
-## The interval
+## O intervalo
 
-The solution set of \(|x-h|\le r\) is \([h-r,h+r]\). Its center is \(h\) and its radius is \(r\).
+O conjunto solução de \(|x-h|\le r\) é \([h-r,h+r]\). Seu centro é \(h\) e seu raio é \(r\).
 
-The endpoints satisfy the inequality with equality. Values outside the interval are farther than \(r\) from the center.
+Os extremos satisfazem a inequação com igualdade. Valores fora do intervalo estão a mais de \(r\) do centro.
 
-## Counting integers
+## Contando números inteiros
 
-An interval \([h-r,h+r]\) with integer endpoints contains \(2r+1\) integers when \(h\) and \(r\) are integers.
+Um intervalo \([h-r,h+r]\) com extremos inteiros contém \(2r+1\) números inteiros quando \(h\) e \(r\) são inteiros.
 
-Count both endpoints. For example, \([1,5]\) contains 1, 2, 3, 4 and 5, which is five values.
+Conte os dois extremos. Por exemplo, \([1,5]\) contém 1, 2, 3, 4 e 5, que são cinco valores.
 
-A greater-than inequality such as \(|x-h|>r\) describes the two rays outside the interval. Its solution is not a single interval.
+Uma inequação com sinal de maior, como \(|x-h|>r\), descreve as duas semirretas fora do intervalo. Sua solução não é um único intervalo.

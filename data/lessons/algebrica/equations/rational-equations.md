@@ -1,107 +1,107 @@
-> Content sourced from [Algebrica](https://algebrica.org/rational-equations/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/rational-equations/), CC BY-NC 4.0
 
-## What are rational equations
+## O que são equações racionais
 
-Rational equations feature at least one fraction in which the numerator and denominator are [polynomials](<../polynomials>). Such equations are categorized as rational because they can be expressed as the ratio of two [polynomials](<../polynomials>). Specifically, rational [equations](<../equations>) have the following form:
+As equações racionais apresentam pelo menos uma fração em que o numerador e o denominador são [polinômios](<../polynomials>). Tais equações são classificadas como racionais porque podem ser expressas como a razão de dois [polinômios](<../polynomials>). Especificamente, as [equações](<../equations>) racionais têm a seguinte forma:
 
 \[\frac{P(x)}{Q(x)}=0 \]
 
-where \(P(x)\) and \(Q(x)\) are polynomials and \(Q(x) \neq 0\). Recall that a polynomial expression is made up of a combination of [monomials](<../monomials>) that are added or subtracted to form the full expression. A polynomial therefore has the general form:
+em que \(P(x)\) e \(Q(x)\) são polinômios e \(Q(x) \neq 0\). Lembre-se de que uma expressão polinomial é formada por uma combinação de [monômios](<../monomials>) que são somados ou subtraídos para formar a expressão completa. Um polinômio tem, portanto, a forma geral:
 
 \[a_nx^n + a_{n-1}x^{n-1} + \dotsb + a_2x^2 + a_1x + a_0 \]
 
-Where:
+Onde:
 
-  * \(ax^n\) is a monomial;
-  * \(a\) is a real number, known as the coefficient of the term;
-  * \(n\) is a non-negative [integer](<../integers/>), representing the exponent of the variable.
-
-
-## Distinction between irrational and rational equations
-
-The key distinction between rational and [irrational equations](<../irrational-equations>) lies in their structure. Rational equations consist of fractions with polynomials in both numerator and denominator and can always be expressed as a ratio of two polynomials. Irrational equations feature roots of various orders and solutions that cannot be described as rational numbers. These roots are represented using [radical](<../radicals>) notation and an index that indicates their order.
+  * \(ax^n\) é um monômio;
+  * \(a\) é um número real, conhecido como coeficiente do termo;
+  * \(n\) é um [inteiro](<../integers/>) não negativo, que representa o expoente da variável.
 
 
-This fundamental difference is crucial to understanding the nature of these equations. For example:
+## Distinção entre equações irracionais e racionais
 
-  * \(\dfrac{2s}{2x-1}\) is a rational equation since the expression contains only ratios of polynomial terms
-
-  * \(\dfrac{1}{\sqrt{2x-1}}\) is an [irrational](<../irrational-equations>) since the variable is inside a root.
+A principal distinção entre equações racionais e [equações irracionais](<../irrational-equations>) está em sua estrutura. As equações racionais consistem em frações com polinômios tanto no numerador quanto no denominador e podem sempre ser expressas como a razão de dois polinômios. As equações irracionais apresentam raízes de diversas ordens e soluções que não podem ser descritas como números racionais. Essas raízes são representadas usando notação de [radical](<../radicals>) e um índice que indica sua ordem.
 
 
-## How to Solve Rational Equations
+Essa diferença fundamental é crucial para entender a natureza dessas equações. Por exemplo:
 
-  * The first step to solving rational equations is determining the values that make the denominators zero. These values are not allowable solutions because they lead to an indeterminate form.
+  * \(\dfrac{2s}{2x-1}\) é uma equação racional, pois a expressão contém apenas razões de termos polinomiais
 
-  * The sequent step entails determining the least common multiple (LCM) of the [polynomials](<../polynomials>) in all the denominators and finding the solutions for the polynomials in the numerator.
-
-  * In the final stage of the process, removing the values that nullify the denominators and, subsequently, validating the acceptability of the remaining solutions to evaluate their admissibility in light of the given conditions is necessary.
+  * \(\dfrac{1}{\sqrt{2x-1}}\) é uma [irracional](<../irrational-equations>), pois a variável está dentro de uma raiz.
 
 
-## Example
+## Como resolver equações racionais
 
-Solve the rational equation: \[\frac{1}{x+1} + \frac{1}{x+2} = 0\]
+  * O primeiro passo para resolver equações racionais é determinar os valores que anulam os denominadores. Esses valores não são soluções admissíveis porque levam a uma forma indeterminada.
+
+  * O passo seguinte consiste em determinar o mínimo múltiplo comum (MMC) dos [polinômios](<../polynomials>) em todos os denominadores e encontrar as soluções para os polinômios no numerador.
+
+  * Na etapa final do processo, é necessário remover os valores que anulam os denominadores e, em seguida, validar a aceitabilidade das soluções restantes para avaliar sua admissibilidade diante das condições dadas.
 
 
-The first step to solving these equations is determining the values that make the denominators zero. These values are not allowable solutions because they lead to an indeterminate form:
+## Exemplo
+
+Resolva a equação racional: \[\frac{1}{x+1} + \frac{1}{x+2} = 0\]
+
+
+O primeiro passo para resolver essas equações é determinar os valores que anulam os denominadores. Esses valores não são soluções admissíveis porque levam a uma forma indeterminada:
 
 \begin{align} x+1 = 0 \quad\quad x = -1\\\\[0.5em] x+2 = 0 \quad\quad x = -2\\\\[0.5em] \end{align}
 
-Values for which \(x = -1\) and \(x = -2\) must be excluded from the solutions because they would make the denominators zero.
+Os valores para os quais \(x = -1\) e \(x = -2\) devem ser excluídos das soluções, pois tornariam os denominadores nulos.
 
 
-Now let’s proceed with the calculations and obtain:
+Agora vamos prosseguir com os cálculos e obter:
 
 \begin{align} &\frac{x+2}{(x+1)(x+2)} + \frac{x+1}{(x+1)(x+2)} = 0\\\\[1em] & \frac{x+2+x+1}{(x+1)(x+2)} = 0\\\\[1em] &\frac{2x+3}{(x+1)(x+2)} = 0 \end{align}
 
 
-Let’s find solutions that set the numerator \(2x+3 = 0\) and then check their validity. The equation is reduced to a first-degree [linear equation](<../linear-equations>), which admits a unique solution \(\large{x = -\frac{3}{2}}\). The solution is not among the values that nullify \(x\) in the denominator; therefore, it is an admissible solution. Finally, we substitute the solution into the initial equation and verify whether equality holds.
+Vamos encontrar as soluções que anulam o numerador \(2x+3 = 0\) e depois verificar sua validade. A equação se reduz a uma [equação linear](<../linear-equations>) do primeiro grau, que admite uma única solução \(\large{x = -\frac{3}{2}}\). A solução não está entre os valores que anulam \(x\) no denominador; portanto, é uma solução admissível. Por fim, substituímos a solução na equação inicial e verificamos se a igualdade se mantém.
 
 \begin{align*} \frac{1}{{-\frac{3}{2}+1}} + \frac{1}{{-\frac{3}{2}+2}} &= 0\\\\[1em] \frac{1}{{-\frac{1}{2}}} + \frac{1}{{\frac{1}{2}}} &= 0\\\\[1em] +2-2 &=0 \end{align*}
 
-The equality is verified, therefore \(x = \large(-\frac{3}{2})\) is the solution of the equation.
+A igualdade é verificada, portanto \(x = \large(-\frac{3}{2})\) é a solução da equação.
 
-The solution to the equation is: \[x= - \frac{3}{2}\]
+A solução da equação é: \[x= - \frac{3}{2}\]
 
-## Solve the following rational equations
+## Resolva as seguintes equações racionais
 
-  * \[\text{1. } \quad \frac{3x-2}{5-2x} = 0\] [solution](<../rational-equation-a-1>)
+  * \[\text{1. } \quad \frac{3x-2}{5-2x} = 0\] [solução](<../rational-equation-a-1>)
 
-  * \[\text{2. } \quad 1-\frac{6}{x} = -\frac{8}{x^2}\] [solution](<../rational-equation-a-2>)
+  * \[\text{2. } \quad 1-\frac{6}{x} = -\frac{8}{x^2}\] [solução](<../rational-equation-a-2>)
 
-  * \[\text{3. } \quad \frac{2x+1}{6} = \frac{1}{x}\] [solution](<../rational-equation-a-3>)
+  * \[\text{3. } \quad \frac{2x+1}{6} = \frac{1}{x}\] [solução](<../rational-equation-a-3>)
 
-  * \[\text{4. } \quad \frac{1}{x+2}-\frac{1}{x-1} = \frac{2}{x^2-1}\] [solution](<../rational-equation-a-4>)
+  * \[\text{4. } \quad \frac{1}{x+2}-\frac{1}{x-1} = \frac{2}{x^2-1}\] [solução](<../rational-equation-a-4>)
 
-  * \[\text{5. } \quad \frac{2x}{x+1}-\frac{3}{x+5} = \frac{-8x^2}{x^2+6x+5}\] [solution](<../rational-equation-a-5>)
+  * \[\text{5. } \quad \frac{2x}{x+1}-\frac{3}{x+5} = \frac{-8x^2}{x^2+6x+5}\] [solução](<../rational-equation-a-5>)
 
-  * \[\text{6. } \quad \frac{4x-x}{3x+2}-\frac{1}{9x^2-4} = 0\] [solution](<../rational-equation-a-6>)
+  * \[\text{6. } \quad \frac{4x-x}{3x+2}-\frac{1}{9x^2-4} = 0\] [solução](<../rational-equation-a-6>)
 
-  * \[\text{7. } \quad \frac{1}{x-4} = \frac{7}{x^2+x-20} \] [solution](<../rational-equation-a-7>)
+  * \[\text{7. } \quad \frac{1}{x-4} = \frac{7}{x^2+x-20} \] [solução](<../rational-equation-a-7>)
 
-  * \[\text{8. } \quad \frac{x-5}{x^3+9x+27x+27} =0\] [solution](<../rational-equation-a-8>)
+  * \[\text{8. } \quad \frac{x-5}{x^3+9x+27x+27} =0\] [solução](<../rational-equation-a-8>)
 
-  * \[\text{9. } \quad \frac{x^2-9}{x-3} = 4\] [solution](<../rational-equation-a-9>)
+  * \[\text{9. } \quad \frac{x^2-9}{x-3} = 4\] [solução](<../rational-equation-a-9>)
 
-  * \[\text{10. } \quad \frac{x^2+4x-5}{x-1} = \frac{x-2}{2}\] [solution](<../rational-equation-a-10>)
+  * \[\text{10. } \quad \frac{x^2+4x-5}{x-1} = \frac{x-2}{2}\] [solução](<../rational-equation-a-10>)
 
 
-##### The proposed equations are carefully designed to help you consolidate your understanding of irrational equations. Try solving them independently before checking the solutions provided.
+##### As equações propostas foram cuidadosamente elaboradas para ajudar você a consolidar sua compreensão das equações irracionais. Tente resolvê-las de forma independente antes de conferir as soluções fornecidas.
 
-## GLossary
+## Glossário
 
-  * Rational equation: an equation featuring at least one fraction in which the numerator and denominator are polynomials.
+  * Equação racional: uma equação que apresenta pelo menos uma fração em que o numerador e o denominador são polinômios.
 
-  * Polynomial: an expression made up of a combination of monomials that are added or subtracted.
+  * Polinômio: uma expressão formada por uma combinação de monômios que são somados ou subtraídos.
 
-  * Monomial: a term within a polynomial, typically of the form \( ax^n \), where \( a \) is a real number coefficient and \( n \) is a non-negative integer exponent.
+  * Monômio: um termo dentro de um polinômio, tipicamente da forma \( ax^n \), em que \( a \) é um coeficiente real e \( n \) é um expoente inteiro não negativo.
 
-  * Numerator: The top part of a fraction.
+  * Numerador: a parte de cima de uma fração.
 
-  * Denominator: The bottom part of a fraction.
+  * Denominador: a parte de baixo de uma fração.
 
-  * Excluded values: values of the variable that make the denominator of a rational expression zero and are therefore not allowed as solutions.
+  * Valores excluídos: valores da variável que anulam o denominador de uma expressão racional e, portanto, não são permitidos como soluções.
 
-  * Least Common Multiple (LCM): the smallest positive integer that is a multiple of two or more given integers or polynomials. Used to combine fractions in rational equations.
+  * Mínimo Múltiplo Comum (MMC): o menor inteiro positivo que é múltiplo de dois ou mais inteiros ou polinômios dados. Usado para combinar frações em equações racionais.
 
-  * Irrational equation: an equation that features roots of variables, often represented using radical notation.
+  * Equação irracional: uma equação que apresenta raízes de variáveis, frequentemente representadas usando notação de radical.

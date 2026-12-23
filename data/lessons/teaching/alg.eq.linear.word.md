@@ -1,13 +1,13 @@
-# Linear Equation Word Problems
+# Problemas com Equações Lineares
 
-## Translating Words
+## Traduzindo as Palavras
 
-A linear equation word problem starts with a relationship that stays the same while quantities change. Common examples are two plans with a fixed fee and a per-unit charge, a total cost made of a base price plus a rate, or two quantities that add to a fixed total. The work is to translate the words into expressions and then into one equation that sets two descriptions of the same quantity equal.
+Um problema com equação linear começa com uma relação que permanece a mesma enquanto as quantidades mudam. Exemplos comuns são dois planos com uma taxa fixa e um valor por unidade, um custo total formado por um preço base mais uma taxa, ou duas quantidades que somam um total fixo. O trabalho é traduzir as palavras em expressões e depois em uma única equação que iguala duas descrições da mesma quantidade.
 
-## Building the Equation
+## Montando a Equação
 
-Name the unknown explicitly, for example let x be the number of months. Write every other quantity in terms of x, including the ones that only appear in the question. A table with a row for each plan or each quantity often makes the relationship visible. The equation should have a clear meaning on both sides: cost equals cost, distance equals distance, or total equals total. If the units on the two sides differ, the setup is wrong.
+Nomeie a incógnita explicitamente, por exemplo, seja x o número de meses. Escreva todas as outras quantidades em termos de x, incluindo as que aparecem apenas na pergunta. Uma tabela com uma linha para cada plano ou cada quantidade costuma tornar a relação visível. A equação deve ter um significado claro nos dois lados: custo igual a custo, distância igual a distância, ou total igual a total. Se as unidades nos dois lados forem diferentes, a montagem está errada.
 
-## Solving and Checking
+## Resolvendo e Verificando
 
-Solve the equation with the usual steps, then answer the question that was asked rather than the equation that was written. A problem may ask for a total cost, a break-even time or a number of items, and those are different substitutions. Check the answer in the original story, not only in the equation, and include units. If the answer is a fraction of an item or a negative time, reconsider whether the model applies to that range.
+Resolva a equação com os passos usuais e depois responda à pergunta que foi feita, e não à equação que foi escrita. Um problema pode pedir um custo total, um tempo de equilíbrio ou um número de itens, e essas são substituições diferentes. Verifique a resposta na história original, não apenas na equação, e inclua as unidades. Se a resposta for uma fração de um item ou um tempo negativo, reconsidere se o modelo se aplica a esse intervalo.

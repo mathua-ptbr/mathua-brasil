@@ -1,21 +1,21 @@
-# Cramer's rule for two equations
+# Regra de Cramer para duas equações
 
-Cramer's rule solves a square linear system with determinants. For two equations in two unknowns, each unknown is a ratio of two determinants: the denominator is the determinant of the coefficient matrix, and each numerator replaces one column with the constants.
+A regra de Cramer resolve um sistema linear quadrado com determinantes. Para duas equações em duas incógnitas, cada incógnita é uma razão entre dois determinantes: o denominador é o determinante da matriz dos coeficientes, e cada numerador substitui uma coluna pelos termos constantes.
 
-## Determinants as denominators
+## Determinantes como denominadores
 
-For the system \(ax+by=e\) and \(cx+dy=f\), the coefficient determinant is \(D=ad-bc\). It measures how much the two equations disagree about direction. If \(D\ne0\), the lines cross once and the system has a unique solution.
+Para o sistema \(ax+by=e\) e \(cx+dy=f\), o determinante dos coeficientes é \(D=ad-bc\). Ele mede o quanto as duas equações discordam quanto à direção. Se \(D\ne0\), as retas se cruzam uma vez e o sistema tem solução única.
 
-The same \(D\) sits under every unknown. Compute it once, carefully, and check its sign. A sign error in \(D\) changes both answers, which is why the determinant deserves its own line of work.
+O mesmo \(D\) fica no denominador de todas as incógnitas. Calcule-o uma vez, com cuidado, e confira seu sinal. Um erro de sinal em \(D\) altera as duas respostas, e é por isso que o determinante merece uma linha de trabalho só para ele.
 
-## Building the two numerators
+## Construindo os dois numeradores
 
-Replace the \(x\)-column with the constants and keep the \(y\)-column: \(D_x=ed-bf\). Replace the \(y\)-column and keep the \(x\)-column: \(D_y=af-ec\). Then \(x=D_x/D\) and \(y=D_y/D\).
+Substitua a coluna do \(x\) pelos termos constantes e mantenha a coluna do \(y\): \(D_x=ed-bf\). Substitua a coluna do \(y\) e mantenha a coluna do \(x\): \(D_y=af-ec\). Então \(x=D_x/D\) e \(y=D_y/D\).
 
-The pattern is column replacement, not row replacement. Mixing the two produces a plausible number that fails substitution. After computing, substitute both values into the original equations. One quick check catches most arithmetic slips.
+O padrão é a substituição de coluna, não de linha. Misturar as duas produz um número plausível que falha na substituição. Depois de calcular, substitua os dois valores nas equações originais. Uma verificação rápida detecta a maioria dos deslizes aritméticos.
 
-## Singular systems
+## Sistemas singulares
 
-If \(D=0\), the denominator vanishes and Cramer's rule cannot produce a unique answer. The lines are parallel or identical. A zero determinant therefore does not always mean no solution; it means the system needs a different test.
+Se \(D=0\), o denominador se anula e a regra de Cramer não consegue produzir uma resposta única. As retas são paralelas ou coincidentes. Um determinante nulo, portanto, nem sempre significa que não há solução; significa que o sistema precisa de um teste diferente.
 
-Substitute to distinguish the two cases. A contradiction such as \(0=5\) means no solution. An identity such as \(0=0\) means infinitely many solutions. Cramer's rule is a tool for the unique case, and recognising when it does not apply is part of using it well.
+Substitua para distinguir os dois casos. Uma contradição como \(0=5\) significa que não há solução. Uma identidade como \(0=0\) significa infinitas soluções. A regra de Cramer é uma ferramenta para o caso de solução única, e reconhecer quando ela não se aplica faz parte de usá-la bem.

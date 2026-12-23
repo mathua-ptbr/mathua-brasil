@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Identify the a, b, c coefficients",
-      "Compute the product ac",
-      "Prepare the split"
+      "Identificar os coeficientes a, b, c",
+      "Calcular o produto ac",
+      "Preparar a separação"
     ]
   },
   {
-    "label": "The method",
-    "section": "The method",
+    "label": "O método",
+    "section": "O método",
     "subgoals": [
-      "Find factors of ac summing to b",
-      "Split the middle term",
-      "Factor by grouping"
+      "Encontrar fatores de ac cuja soma seja b",
+      "Separar o termo do meio",
+      "Fatorar por agrupamento"
     ]
   },
   {
-    "label": "Relation to Vieta",
-    "section": "Relation to Vieta's formulas",
+    "label": "Relação com Girard",
+    "section": "Relação com as relações de Girard",
     "subgoals": [
-      "Connect the factors to the roots",
-      "Verify with Vieta",
-      "Check the factorization"
+      "Conectar os fatores às raízes",
+      "Verificar com as relações de Girard",
+      "Conferir a fatoração"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "alg.eq.irrational",
-  "setup": "You are solving √x = [[x]].",
+  "setup": "Você está resolvendo √x = [[x]].",
   "steps": [
     {
       "fact": "x",
-      "say": "An equation with a square root on it is cleared by squaring both sides, which is the move that removes the root."
+      "say": "Uma equação com uma raiz quadrada é resolvida elevando ambos os lados ao quadrado, que é a operação que elimina a raiz."
     },
     {
       "fact": "k",
-      "say": "Squaring gives x = [[k]]."
+      "say": "Elevando ao quadrado, obtemos x = [[k]]."
     }
   ],
-  "answer": "So the solution is x = [[k]]."
+  "answer": "Portanto, a solução é x = [[k]]."
 }

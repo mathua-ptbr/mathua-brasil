@@ -1,27 +1,27 @@
-# Solving for a logarithm's base
+# Resolvendo a base de um logaritmo
 
-A logarithm records an exponent, and that definition turns a logarithmic equation into a power equation. When the argument and the logarithm's value are known, the base is the only unknown, and solving for it is a root problem.
+Um logaritmo registra um expoente, e essa definição transforma uma equação logarítmica em uma equação de potência. Quando o logaritmando e o valor do logaritmo são conhecidos, a base é a única incógnita, e resolvê-la é um problema de raiz.
 
-## Base from a power
+## Base a partir de uma potência
 
-The equation \(\log_b(N) = y\) means \(b^{y} = N\). If \(N = 64\) and \(y = 3\), then \(b^{3} = 64\), so \(b = 4\). The base is the cube root of the argument in that example.
+A equação \(\log_b(N) = y\) significa \(b^{y} = N\). Se \(N = 64\) e \(y = 3\), então \(b^{3} = 64\), logo \(b = 4\). A base é a raiz cúbica do logaritmando nesse exemplo.
 
-The base must be positive and not equal to one. Those conditions come from the definition of a logarithm, and they should be checked after the arithmetic. A negative candidate is discarded even if its power matches.
+A base deve ser positiva e diferente de um. Essas condições vêm da definição de logaritmo e devem ser verificadas após a aritmética. Um candidato negativo é descartado mesmo que sua potência coincida.
 
-Taking the \(y\)-th root is the same as raising both sides to the power \(1/y\). For \(y = 2\) the operation is a square root, and for \(y = 3\) it is a cube root.
+Extrair a raiz de índice \(y\) é o mesmo que elevar ambos os lados à potência \(1/y\). Para \(y = 2\) a operação é uma raiz quadrada, e para \(y = 3\) é uma raiz cúbica.
 
-## Base from a negative exponent
+## Base a partir de um expoente negativo
 
-A negative logarithm value means the argument is a reciprocal. The equation \(\log_b(1/8) = -3\) becomes \(b^{-3} = 1/8\). Taking reciprocals gives \(b^{3} = 8\), so \(b = 2\).
+Um valor de logaritmo negativo significa que o logaritmando é um inverso. A equação \(\log_b(1/8) = -3\) torna-se \(b^{-3} = 1/8\). Tomando os inversos, obtemos \(b^{3} = 8\), logo \(b = 2\).
 
-The sign of the exponent and the size of the argument move in opposite directions. A base larger than one with a negative exponent produces a number below one, which is why the argument is a fraction.
+O sinal do expoente e o tamanho do logaritmando variam em direções opostas. Uma base maior que um com expoente negativo produz um número menor que um, e é por isso que o logaritmando é uma fração.
 
-Rewriting the fraction as a positive power is the cleanest route. It turns the problem back into the previous case and keeps the arithmetic in whole numbers.
+Reescrever a fração como uma potência positiva é o caminho mais limpo. Isso transforma o problema de volta no caso anterior e mantém a aritmética em números inteiros.
 
-## Base from a fractional exponent
+## Base a partir de um expoente fracionário
 
-A fractional logarithm value produces a power equation with a fractional exponent. The equation \(\log_b(3) = 1/2\) means \(b^{1/2} = 3\), and squaring both sides gives \(b = 9\).
+Um valor de logaritmo fracionário produz uma equação de potência com expoente fracionário. A equação \(\log_b(3) = 1/2\) significa \(b^{1/2} = 3\), e elevar ambos os lados ao quadrado dá \(b = 9\).
 
-The operation that undoes the exponent \(1/2\) is squaring. In general, the operation that undoes \(1/n\) is the \(n\)-th power. Applying the inverse to both sides is valid because both sides are positive.
+A operação que desfaz o expoente \(1/2\) é elevar ao quadrado. Em geral, a operação que desfaz \(1/n\) é a potência de expoente \(n\). Aplicar a operação inversa a ambos os lados é válido porque ambos os lados são positivos.
 
-After solving, substitute the candidate back into the original logarithm. For \(b = 9\), \(\log_9(3) = 1/2\) because \(9^{1/2} = 3\). The check confirms both the value and the direction of the exponent.
+Após resolver, substitua o candidato no logaritmo original. Para \(b = 9\), \(\log_9(3) = 1/2\) porque \(9^{1/2} = 3\). A verificação confirma tanto o valor quanto a direção do expoente.

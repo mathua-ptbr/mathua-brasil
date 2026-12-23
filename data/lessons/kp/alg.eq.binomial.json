@@ -1,29 +1,29 @@
 [
   {
-    "label": "What are binomial equations",
-    "section": "What are binomial equations",
+    "label": "O que são equações binomiais",
+    "section": "O que são equações binomiais",
     "subgoals": [
-      "Identify a binomial equation",
-      "Recognize the two-term form",
-      "Choose the degree-based strategy"
+      "Identificar uma equação binomial",
+      "Reconhecer a forma de dois termos",
+      "Escolher a estratégia com base no grau"
     ]
   },
   {
-    "label": "Degree less than two",
-    "section": "Equations with a degree less than two",
+    "label": "Grau menor que dois",
+    "section": "Equações com grau menor que dois",
     "subgoals": [
-      "Solve the linear case",
-      "Solve the quadratic case",
-      "State the solutions"
+      "Resolver o caso linear",
+      "Resolver o caso quadrático",
+      "Enunciar as soluções"
     ]
   },
   {
-    "label": "Degree greater than two",
-    "section": "Equations with a degree greater the than two",
+    "label": "Grau maior que dois",
+    "section": "Equações com grau maior que dois",
     "subgoals": [
-      "Factor the binomial",
-      "Use roots of unity",
-      "Collect all solutions"
+      "Fatorar o binômio",
+      "Usar raízes da unidade",
+      "Reunir todas as soluções"
     ]
   }
 ]

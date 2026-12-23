@@ -1,15 +1,15 @@
 {
   "concept": "alg.ineq.absolute_value",
-  "setup": "You want the largest integer x with |x| < [[a]].",
+  "setup": "Você quer o maior número inteiro x com |x| < [[a]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The absolute value is the distance from zero, so less than [[a]] means the number lies strictly between −[[a]] and [[a]]."
+      "say": "O valor absoluto é a distância até o zero, então ser menor que [[a]] significa que o número está estritamente entre −[[a]] e [[a]]."
     },
     {
       "fact": "x",
-      "say": "The largest whole number short of that bound is [[x]]."
+      "say": "O maior número inteiro abaixo desse limite é [[x]]."
     }
   ],
-  "answer": "So the answer is [[x]]."
+  "answer": "Portanto, a resposta é [[x]]."
 }

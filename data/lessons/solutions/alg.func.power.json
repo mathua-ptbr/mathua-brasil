@@ -1,19 +1,19 @@
 {
   "concept": "alg.func.power",
-  "setup": "The expression is \\([[base]]^{[[exponent]]}\\).",
+  "setup": "A expressão é \\([[base]]^{[[exponent]]}\\).",
   "steps": [
     {
       "fact": "base",
-      "say": "The base is \\([[base]]\\)."
+      "say": "A base é \\([[base]]\\)."
     },
     {
       "fact": "exponent",
-      "say": "The exponent \\([[exponent]]\\) says how many copies of the base are multiplied together."
+      "say": "O expoente \\([[exponent]]\\) indica quantas cópias da base são multiplicadas entre si."
     },
     {
       "fact": "answer",
-      "say": "Multiplying \\([[exponent]]\\) copies of \\([[base]]\\) gives \\([[answer]]\\)."
+      "say": "Multiplicando \\([[exponent]]\\) cópias de \\([[base]]\\), obtemos \\([[answer]]\\)."
     }
   ],
-  "answer": "So \\([[base]]^{[[exponent]]} = [[answer]]\\)."
+  "answer": "Portanto, \\([[base]]^{[[exponent]]} = [[answer]]\\)."
 }

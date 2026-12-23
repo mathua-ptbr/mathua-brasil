@@ -1,101 +1,101 @@
-# Binomials
+# Binômios
 
 
-## Definition
+## Definição
 
-A binomial refers to a polynomial that contains exactly two non-zero terms. Its general form is expressed as \( (a + b)\) or \( (a - b) \).
+Um binômio é um polinômio que contém exatamente dois termos não nulos. Sua forma geral é expressa como \( (a + b)\) ou \( (a - b) \).
 
-In this context, \(a\) and \(b\) represent non-zero, unlike terms, meaning they cannot be combined into a single term. The degree of a binomial corresponds to the highest degree among its terms. For example, \(x^3 + 2\) is a binomial of degree 3, whereas \(3x - 5\) is a binomial of degree 1.
+Nesse contexto, \(a\) e \(b\) representam termos não nulos e não semelhantes, ou seja, não podem ser combinados em um único termo. O grau de um binômio corresponde ao maior grau entre seus termos. Por exemplo, \(x^3 + 2\) é um binômio de grau 3, enquanto \(3x - 5\) é um binômio de grau 1.
 
-Binomials exhibit properties that facilitate algebraic manipulation. Among these properties are notable products, which are specific products involving powers, binomials, and trinomials. These products are fundamental for solving equations and for identifying common mathematical patterns.
+Os binômios apresentam propriedades que facilitam a manipulação algébrica. Entre essas propriedades estão os produtos notáveis, que são produtos específicos envolvendo potências, binômios e trinômios. Esses produtos são fundamentais para resolver equações e para identificar padrões matemáticos comuns.
 
-## Multiplying two binomials: The FOIL Method
+## Multiplicação de dois binômios: o método FOIL
 
-When multiplying two binomials, such as \((a + b)(c + d)\) we use the FOIL method to expand the expression. FOIL is an acronym that helps remember the four steps:
+Ao multiplicar dois binômios, como \((a + b)(c + d)\), usamos o método FOIL para expandir a expressão. FOIL é um acrônimo que ajuda a memorizar as quatro etapas:
 
-- F (First): multiply the first terms: \( a \cdot c \)
-- O (Outer): multiply the outer terms: \( a \cdot d \)
-- I (Inner): multiply the inner terms: \( b \cdot c \)
-- L (Last): multiply the last terms: \( b \cdot d \)
+- F (First, primeiros): multiplique os primeiros termos: \( a \cdot c \)
+- O (Outer, externos): multiplique os termos externos: \( a \cdot d \)
+- I (Inner, internos): multiplique os termos internos: \( b \cdot c \)
+- L (Last, últimos): multiplique os últimos termos: \( b \cdot d \)
 
-Putting it all together we have:
+Reunindo tudo, temos:
 
 \[
 (a + b)(c + d) = ac + ad + bc + bd
 \]
 
-The FOIL method applies exclusively to the multiplication of two binomials. For products involving polynomials with more than two terms, the general distributive property should be used.
+O método FOIL aplica-se exclusivamente à multiplicação de dois binômios. Para produtos envolvendo polinômios com mais de dois termos, deve-se usar a propriedade distributiva geral.
 
-> This method provides an efficient and systematic approach to expanding binomials, particularly when each binomial contains two terms. It ensures comprehensive multiplication and maintains organisational clarity throughout the process.
+> Esse método oferece uma abordagem eficiente e sistemática para expandir binômios, especialmente quando cada binômio contém dois termos. Ele garante uma multiplicação completa e mantém a clareza organizacional ao longo do processo.
 
-## Example 1
+## Exemplo 1
 
-To see a practical example of multiplying two binomials, let’s consider the expression:
+Para ver um exemplo prático de multiplicação de dois binômios, consideremos a expressão:
 \[(x + 3)(x + 5)\]
 
-We can apply the FOIL method, which helps recall the correct order of steps when multiplying the terms of each binomial.  
+Podemos aplicar o método FOIL, que ajuda a recordar a ordem correta das etapas ao multiplicar os termos de cada binômio.  
 
-+ First, multiply the first terms: \(x \cdot x = x^2\).  
-+ Then, multiply the outer terms: \(x \cdot 5 = 5x\).  
-+ Next, multiply the inner terms: \(3 \cdot x = 3x\).  
-+ Finally, multiply the last terms: \(3 \cdot 5 = 15\).  
++ Primeiro, multiplique os primeiros termos: \(x \cdot x = x^2\).  
++ Em seguida, multiplique os termos externos: \(x \cdot 5 = 5x\).  
++ Depois, multiplique os termos internos: \(3 \cdot x = 3x\).  
++ Por fim, multiplique os últimos termos: \(3 \cdot 5 = 15\).  
 
-Combining all the results, we get:  
+Combinando todos os resultados, obtemos:  
 \[
 x^2 + 5x + 3x + 15 = x^2 + 8x + 15
 \]
 
-The final result shows that:  
+O resultado final mostra que:  
 \[
 (x + 3)(x + 5) = x^2 + 8x + 15
 \]
 
-## Example 2
+## Exemplo 2
 
-Let’s now look at another example that involves the product of two binomials containing complex numbers. Consider the following expression:  
+Vejamos agora outro exemplo que envolve o produto de dois binômios contendo números complexos. Considere a seguinte expressão:  
 
 \[
 (2x - i)(x + 4i)
 \]  
 
-We can apply the FOIL method, following the same order of multiplication.  
+Podemos aplicar o método FOIL, seguindo a mesma ordem de multiplicação.  
 
-+ First, multiply the first terms: \(2x \cdot x = 2x^2\).  
-+ Then, multiply the outer terms: \(2x \cdot 4i = 8xi\).  
-+ Next, multiply the inner terms: \(-i \cdot x = -xi\).  
-+ Finally, multiply the last terms: \(-i \cdot 4i = -4i^2\).  
++ Primeiro, multiplique os primeiros termos: \(2x \cdot x = 2x^2\).  
++ Em seguida, multiplique os termos externos: \(2x \cdot 4i = 8xi\).  
++ Depois, multiplique os termos internos: \(-i \cdot x = -xi\).  
++ Por fim, multiplique os últimos termos: \(-i \cdot 4i = -4i^2\).  
 
-Combining all results, we get:  
+Combinando todos os resultados, obtemos:  
 \[
 2x^2 + 8xi - xi - 4i^2
 \]  
 
-Now simplify by combining like terms and recalling that \(i^2 = -1\):  
+Agora simplifique reduzindo os termos semelhantes e lembrando que \(i^2 = -1\):  
 \[
 2x^2 + 7xi - 4(-1) = 2x^2 + 7xi + 4
 \]
 
-The final result shows that:  
+O resultado final mostra que:  
 \[
 (2x - i)(x + 4i) = 2x^2 + 7xi + 4
 \]
 
 
-## Associative, distributive and commutative properties
+## Propriedades associativa, distributiva e comutativa
 
-The associative property states that when adding or multiplying three or more binomials, the grouping does not affect the final result. For addition, given three binomials \((a + b)\), \((c + d)\), and \((e + f)\), the following holds:
+A propriedade associativa afirma que, ao somar ou multiplicar três ou mais binômios, o agrupamento não afeta o resultado final. Para a adição, dados três binômios \((a + b)\), \((c + d)\) e \((e + f)\), vale o seguinte:
 
 \[((a + b) + (c + d)) + (e + f) = (a + b) + ((c + d) + (e + f))\]
 
-For multiplication:
+Para a multiplicação:
 
 \[((a + b) \cdot (c + d)) \cdot (e + f) = (a + b) \cdot ((c + d) \cdot (e + f))\]
 
-In both cases, the grouping of the binomials can be changed freely without
-altering the overall result.
+Em ambos os casos, o agrupamento dos binômios pode ser alterado livremente sem
+modificar o resultado final.
 
 
-The distributive property is a principle that establishes the connection between multiplication and addition or subtraction. Specifically, it states that multiplying a term by the sum or difference of two other terms is equivalent to distributing the multiplication over each term. Formally:
+A propriedade distributiva é um princípio que estabelece a conexão entre a multiplicação e a adição ou a subtração. Especificamente, ela afirma que multiplicar um termo pela soma ou pela diferença de dois outros termos é equivalente a distribuir a multiplicação sobre cada termo. Formalmente:
 
 \[
 \begin{align}
@@ -104,66 +104,66 @@ a(b - c) &= ab - ac
 \end{align}
 \]
 
-In these expressions, \(a\), \(b\), and \(c\) may represent real numbers, variables, or more complex algebraic expressions. For example, when applied to a binomial:
+Nessas expressões, \(a\), \(b\) e \(c\) podem representar números reais, variáveis ou expressões algébricas mais complexas. Por exemplo, quando aplicada a um binômio:
 
 \[x(x + 3) = x^2 + 3x\]
 
-The distributive property serves as a foundational tool for expanding and factoring expressions, solving equations, and simplifying algebraic expressions.
+A propriedade distributiva serve como ferramenta fundamental para expandir e fatorar expressões, resolver equações e simplificar expressões algébricas.
 
  - - -
 
-The commutative property states that the order of terms in the addition or multiplication of binomials does not influence the final outcome. For example, given two binomials \((a + b)\) and \((c + d)\), exchanging their order does not change the overall value.
+A propriedade comutativa afirma que a ordem dos termos na adição ou na multiplicação de binômios não influencia o resultado final. Por exemplo, dados dois binômios \((a + b)\) e \((c + d)\), trocar sua ordem não altera o valor final.
 
-In the case of addition:
+No caso da adição:
 \[(a + b) + (c + d) = (c + d) + (a + b)\]
 
-In the case of multiplication:
+No caso da multiplicação:
 \[(a + b) \cdot (c + d) = (c + d) \cdot (a + b)\]
 
-In both operations, interchanging the order of the two binomials does not alter the result.
+Em ambas as operações, trocar a ordem dos dois binômios não altera o resultado.
 
-> These structural principles extend beyond binomials and originate from the foundational algebraic structure of the real number system. A detailed formal development is available in the section on properties of real numbers.
+> Esses princípios estruturais estendem-se além dos binômios e originam-se da estrutura algébrica fundamental do sistema dos números reais. Um desenvolvimento formal detalhado está disponível na seção sobre propriedades dos números reais.
 
-## Special cases: notable products
+## Casos especiais: produtos notáveis
 
-Two fundamental examples of notable products resulting from binomial multiplication include the following:
+Dois exemplos fundamentais de produtos notáveis resultantes da multiplicação de binômios incluem os seguintes:
 
 \[(a+b)^2 = a^2 + 2ab + b^2\]
 \[(a-b)(a+b) = a^2 - b^2\]
 
-These identities result from repeated application of the distributive property and illustrate recurring algebraic patterns. They are essential for algebraic expansion, simplification, and factorisation. A comprehensive and systematic discussion is provided on the related page.
+Essas identidades resultam da aplicação repetida da propriedade distributiva e ilustram padrões algébricos recorrentes. Elas são essenciais para a expansão, a simplificação e a fatoração algébricas. Uma discussão abrangente e sistemática é apresentada na página relacionada.
 
-## Expansion of a binomial expression
+## Expansão de uma expressão binomial
 
-For any natural number \( n \), the expansion of a binomial \( (a + b)^n \) is given by the binomial theorem:
+Para qualquer número natural \( n \), a expansão de um binômio \( (a + b)^n \) é dada pelo teorema binomial:
 
 \[
 (a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n - k}b^k
 \]
 
-Where \( \dbinom{n}{k} \) represents the binomial coefficient calculated as:  
+Onde \( \dbinom{n}{k} \) representa o coeficiente binomial calculado como:  
   \[
   \binom{n}{k} = \frac{n!}{k!(n - k)!}
   \]
 
-![Pascal's triangle](svg/pascals-triangle.svg)
+![Triângulo de Pascal](svg/pascals-triangle.svg)
 
-The sum indicates that all terms are summed for \( k \) ranging from 0 to \( n \) and \( a^{n - k}b^k \) represents the partial terms of the expansion.
+O somatório indica que todos os termos são somados para \( k \) variando de 0 a \( n \), e \( a^{n - k}b^k \) representa os termos parciais da expansão.
 
 
-To better understand how the expansion of a binomial works through the binomial theorem, let’s expand the following expression using the formula:  
+Para entender melhor como funciona a expansão de um binômio por meio do teorema binomial, vamos expandir a seguinte expressão usando a fórmula:  
 
 \[
 (a + b)^5
 \]  
 
-According to the binomial theorem, we can write:  
+De acordo com o teorema binomial, podemos escrever:  
 
 \[
 (a + b)^5 = \sum_{k=0}^{5} \binom{5}{k} a^{5-k} b^k
 \]  
 
-Expanding each term step by step:  
+Expandindo cada termo passo a passo:  
 
 \[
 \begin{aligned}
@@ -172,10 +172,10 @@ Expanding each term step by step:
 \end{aligned}
 \]  
 
-Combining all the terms, we get the expanded form:  
+Combinando todos os termos, obtemos a forma expandida:  
 
 \[
 (a + b)^5 = a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5
 \]  
 
-This example shows how the binomial theorem provides a systematic way to expand powers of a binomial expression, where each coefficient corresponds to a term in the fifth row of Pascal’s triangle.
+Esse exemplo mostra como o teorema binomial fornece uma maneira sistemática de expandir potências de uma expressão binomial, em que cada coeficiente corresponde a um termo da quinta linha do triângulo de Pascal.

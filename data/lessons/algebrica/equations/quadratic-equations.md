@@ -1,168 +1,168 @@
-# Quadratic Equations
+# Equações do 2º grau
 
-![Graph of a quadratic equation](svg/quadratic-equations.svg)
+![Gráfico de uma equação do 2º grau](svg/quadratic-equations.svg)
 
-## Introduction
+## Introdução
 
-A quadratic equation is a second-degree polynomial equation
-in one variable. Its standard form is the following:
+Uma equação do 2º grau é uma equação polinomial de segundo grau
+em uma variável. Sua forma geral é a seguinte:
 
 \[ ax^2 + bx + c = 0 \]
 
-where \(a\), \(b\), and \(c\) are real coefficients, \(x\) is the unknown, and \(a \neq 0\).
+em que \(a\), \(b\) e \(c\) são coeficientes reais, \(x\) é a incógnita e \(a \neq 0\).
 
-- The coefficients \(a\), \(b\), and \(c\) are constants.
-- \(x\) represents the variable.
-- \(a\) is the coefficient of the quadratic term \(x^2\), \(b\) the coefficient of the linear term \(x\) and \(c\) the constant term.
-- When \(a = 0\), the equation reduces to the linear equation \(bx + c = 0\). If \(b = 0\) as well, the equation becomes constant and may have no solution or infinitely many solutions, depending on whether \(c \neq 0\) or \(c = 0\).
+- Os coeficientes \(a\), \(b\) e \(c\) são constantes.
+- \(x\) representa a variável.
+- \(a\) é o coeficiente do termo quadrático \(x^2\), \(b\) o coeficiente do termo linear \(x\) e \(c\) o termo constante.
+- Quando \(a = 0\), a equação se reduz à equação do 1º grau \(bx + c = 0\). Se \(b = 0\) também, a equação se torna constante e pode não ter solução ou ter infinitas soluções, dependendo de \(c \neq 0\) ou \(c = 0\).
 
-Quadratic equations are the simplest case of trinomial equation, which has the general form:
+As equações do 2º grau são o caso mais simples das equações trinomiais, que têm a forma geral:
 
 \[ ax^{2n} + bx^{n} + c = 0 \]
 
-Setting \(n = 1\) recovers the standard quadratic form \(ax^2 + bx + c = 0.\) For \(n \geq 2\) the equation can be reduced to a quadratic in the auxiliary variable \(y = x^n\) and solved with the same techniques.
+Fazendo \(n = 1\), recupera-se a forma geral do 2º grau \(ax^2 + bx + c = 0.\) Para \(n \geq 2\), a equação pode ser reduzida a uma equação do 2º grau na variável auxiliar \(y = x^n\) e resolvida com as mesmas técnicas.
 
-## Geometrical interpretation
+## Interpretação geométrica
 
-The equation \(y = ax^2 + bx + c\), with \(a \neq 0\), represents a parabola in the plane defined by the variables \(x\) and \(y\).
+A equação \(y = ax^2 + bx + c\), com \(a \neq 0\), representa uma parábola no plano definido pelas variáveis \(x\) e \(y\).
 
 ![Img. 1](quadratic-equations.svg)
 
-When the coefficient \(a > 0\) the parabola opens upward and the vertex is a minimum of the function. When \(a < 0\) it opens downward and the vertex is a maximum.
+Quando o coeficiente \(a > 0\), a parábola tem concavidade para cima e o vértice é um ponto de mínimo da função. Quando \(a < 0\), ela tem concavidade para baixo e o vértice é um ponto de máximo.
 
-The real solutions of the equation \(ax^2 + bx + c = 0\) correspond to the points at which the parabola intersects the \(x\)-axis. The sign of the discriminant \(\Delta = b^2 - 4ac\) controls this configuration:
+As soluções reais da equação \(ax^2 + bx + c = 0\) correspondem aos pontos em que a parábola intersecta o eixo \(x\). O sinal do discriminante \(\Delta = b^2 - 4ac\) controla essa configuração:
 
-+ For \(\Delta > 0\) the parabola crosses the axis at two distinct points.
-+ For \(\Delta = 0\) it is tangent to the axis.
-+ For \(\Delta < 0\) it does not intersect the axis and the equation has no real solutions.
++ Para \(\Delta > 0\), a parábola cruza o eixo em dois pontos distintos.
++ Para \(\Delta = 0\), ela é tangente ao eixo.
++ Para \(\Delta < 0\), ela não intersecta o eixo e a equação não tem soluções reais.
 
-> The condition \(a \neq 0\) ensures that the equation describes a parabolic curve rather than a linear equation.
+> A condição \(a \neq 0\) garante que a equação descreve uma curva parabólica, e não uma equação do 1º grau.
 
-## Resolution methods
+## Métodos de resolução
 
-A quadratic equation is incomplete when either the
-coefficient \(b\) or \(c\) is equal to zero. In this case the equation takes a simpler form and can be solved directly, without applying the general formula. The first step in solving a quadratic equation is to rewrite it in standard form:
+Uma equação do 2º grau é incompleta quando o
+coeficiente \(b\) ou \(c\) é igual a zero. Nesse caso, a equação assume uma forma mais simples e pode ser resolvida diretamente, sem aplicar a fórmula geral. O primeiro passo para resolver uma equação do 2º grau é reescrevê-la na forma geral:
 
 \[ax^2 + bx + c = 0\]
 
-This form allows the coefficients to be identified and the discriminant \(\Delta = b^2 - 4ac\) to be computed. The discriminant determines the nature of the solutions:
+Essa forma permite identificar os coeficientes e calcular o discriminante \(\Delta = b^2 - 4ac\). O discriminante determina a natureza das soluções:
 
-+ Two distinct real roots when \(\Delta > 0\).
-+ One real root of multiplicity two when \(\Delta = 0\).
-+ A pair of complex conjugate roots when \(\Delta < 0\).
++ Duas raízes reais distintas quando \(\Delta > 0\).
++ Uma raiz real de multiplicidade dois quando \(\Delta = 0\).
++ Um par de raízes complexas conjugadas quando \(\Delta < 0\).
 
-The most general method of resolution is the quadratic formula.
-In some cases, however, factoring or completing the square can offer a more direct route to the solution.
+O método mais geral de resolução é a fórmula de Bhaskara.
+Em alguns casos, porém, a fatoração ou o completamento de quadrados podem oferecer um caminho mais direto para a solução.
 
-The fundamental theorem of algebra guarantees that a quadratic equation has exactly two roots in \(\mathbb{C}\), counted with multiplicity. The roots are both real when \(\Delta \geq 0\), and form a pair of complex conjugateswhen \(\Delta < 0\).
+O teorema fundamental da álgebra garante que uma equação do 2º grau tem exatamente duas raízes em \(\mathbb{C}\), contadas com multiplicidade. As raízes são ambas reais quando \(\Delta \geq 0\), e formam um par de complexos conjugados quando \(\Delta < 0\).
 
-## Quadratic formula
+## Fórmula de Bhaskara
 
- Given a quadratic equation in the standard form \(ax^2+bx+c = 0\), the quadratic formula is:
+ Dada uma equação do 2º grau na forma geral \(ax^2+bx+c = 0\), a fórmula de Bhaskara é:
 
 \[ x_{1,2} = \frac{{-b \pm \sqrt{{b^2 - 4ac}}}}{{2a}} \]
 
-+ \(a\), \(b\), \(c\) are real coefficients and \(a \neq 0\).
-+ The \(\pm\) symbol reflects the existence of two solutions, corresponding to the two signs.
-+ A quadratic equation has exactly two roots in \(\mathbb{C}\), counted with multiplicity.
-+ By Vieta's formulas, the roots satisfy \(x_1 + x_2 = -b/a\) and \(x_1 \cdot x_2 = c/a\).
++ \(a\), \(b\), \(c\) são coeficientes reais e \(a \neq 0\).
++ O símbolo \(\pm\) reflete a existência de duas soluções, correspondentes aos dois sinais.
++ Uma equação do 2º grau tem exatamente duas raízes em \(\mathbb{C}\), contadas com multiplicidade.
++ Pelas relações de Girard, as raízes satisfazem \(x_1 + x_2 = -b/a\) e \(x_1 \cdot x_2 = c/a\).
 
-A further property of the discriminant is the following:
+Uma outra propriedade do discriminante é a seguinte:
 
 \[ \Delta = a^2(x_1 - x_2)^2 \]
 
-This identity shows directly that \(\Delta \geq 0\) when the roots are real, and that
-\(\Delta = 0\) if and only if the two roots coincide.
+Essa identidade mostra diretamente que \(\Delta \geq 0\) quando as raízes são reais, e que
+\(\Delta = 0\) se e somente se as duas raízes coincidem.
 
->When the discriminant is negative, the solutions are complex. The dedicated entry on quadratic equations with complex solutions covers this case in full.
+>Quando o discriminante é negativo, as soluções são complexas. O verbete dedicado às equações do 2º grau com soluções complexas cobre esse caso por completo.
 
-## Factoring
+## Fatoração
 
-A quadratic equation can be factored into the following form:
+Uma equação do 2º grau pode ser fatorada na seguinte forma:
 
 \[ ax^2 + bx + c = 0 \quad \Longleftrightarrow \quad a(x - x_1)(x - x_2) = 0 \]
 
-where \(x_1\) and \(x_2\) are the roots of the equation. By Vieta's formulas, the roots satisfy the following relations:
+em que \(x_1\) e \(x_2\) são as raízes da equação. Pelas relações de Girard, as raízes satisfazem as seguintes relações:
 
 \[ x_1 + x_2 = -\frac{b}{a}\]
 \[ x_1 \cdot x_2 = \frac{c}{a} \]
 
-This method is effective when the roots can be identified by inspection or by simple
-trial, but becomes impractical for equations with irrational or complex roots, where the
-quadratic formula is preferable.
+Esse método é eficaz quando as raízes podem ser identificadas por inspeção ou por simples
+tentativa, mas se torna impraticável para equações com raízes irracionais ou complexas, nas quais a
+fórmula de Bhaskara é preferível.
 
-## How to solve a quadratic equation
+## Como resolver uma equação do 2º grau
 
-+ Rewrite the equation in standard form: \( ax^2 + bx + c = 0 \).  
-+ Calculate the discriminant: \( \Delta = b^2 - 4ac \).  
-+ Use the quadratic formula:  
++ Reescreva a equação na forma geral: \( ax^2 + bx + c = 0 \).  
++ Calcule o discriminante: \( \Delta = b^2 - 4ac \).  
++ Use a fórmula de Bhaskara:  
    \[
    x = \frac{-b \pm \sqrt{\Delta}}{2a}
    \]  
-+ Simplify the result.  
-+ If \( \Delta \geq 0 \), the solutions are real; if \( \Delta < 0 \), the solutions are complex conjugates.
++ Simplifique o resultado.  
++ Se \( \Delta \geq 0 \), as soluções são reais; se \( \Delta < 0 \), as soluções são complexas conjugadas.
 
-> The quadratic formula is the universal method, but not always the most efficient. When the equation is incomplete or admits an obvious factorization, the roots can often be obtained more quickly by direct inspection.
+> A fórmula de Bhaskara é o método universal, mas nem sempre o mais eficiente. Quando a equação é incompleta ou admite uma fatoração óbvia, as raízes podem muitas vezes ser obtidas mais rapidamente por inspeção direta.
 
-## Quadratic equations with parameters
+## Equações do 2º grau com parâmetros
 
-A natural extension of the study of quadratic equations is to consider the case in which the coefficients are not fixed numbers but depend on an external parameter. In this setting we speak of quadratic equations with a parameter,
-also called literal quadratic equations, which take the form:
+Uma extensão natural do estudo das equações do 2º grau é considerar o caso em que os coeficientes não são números fixos, mas dependem de um parâmetro externo. Nesse contexto, falamos de equações do 2º grau com um parâmetro,
+também chamadas de equações literais do 2º grau, que assumem a forma:
 
 \[ a(k)\\,x^2 + b(k)\\,x + c(k) = 0, \quad a(k) \neq 0 \]
 
-Varying the parameter \(k\) alters the equation and, consequently, the nature of its solutions. The analysis relies on the discriminant:
+Variar o parâmetro \(k\) altera a equação e, consequentemente, a natureza de suas soluções. A análise se apoia no discriminante:
 
 \[ \Delta(k) = b(k)^2 - 4\\,a(k)\\,c(k) \]
 
-which, exactly as in the classical case, determines whether the equation admits two
-distinct real solutions, a repeated solution, or a pair of complex conjugate solutions.
+que, exatamente como no caso clássico, determina se a equação admite duas
+soluções reais distintas, uma solução repetida ou um par de soluções complexas conjugadas.
 
-## Flowchart
+## Fluxograma
 
-- `Quadratic equation to solve`
-  - **IF** \( a = 0 \)
-    - _reduce to a linear equation_
-      the leading coefficient vanishes, so the equation is no longer quadratic: \( bx + c = 0 \)
-    - _solve directly_
+- `Equação do 2º grau a resolver`
+  - **SE** \( a = 0 \)
+    - _reduzir a uma equação do 1º grau_
+      o coeficiente principal se anula, então a equação deixa de ser do 2º grau: \( bx + c = 0 \)
+    - _resolver diretamente_
       \[x = -\frac{c}{b}\]
-  - `ELSE IF` \( b = 0 \) and \( c = 0 \)
-    - _the equation reduces to \( ax^2 = 0 \)_
-      both the linear and constant terms vanish, leaving a perfect square
-    - _conclude_ \( x = 0 \) is a double root
-  - `ELSE IF` \( b = 0 \) and \( c \neq 0 \)
-    - _the equation reduces to \( ax^2 + c = 0 \)_
-      the linear term vanishes; the equation is a pure quadratic in \( x^2 \)
-    - _solve for \( x^2 \)_
+  - `SENÃO SE` \( b = 0 \) e \( c = 0 \)
+    - _a equação se reduz a \( ax^2 = 0 \)_, 
+      tanto o termo linear quanto o termo constante se anulam, restando um quadrado perfeito
+    - _concluir_ que \( x = 0 \) é uma raiz dupla
+  - `SENÃO SE` \( b = 0 \) e \( c \neq 0 \)
+    - _a equação se reduz a \( ax^2 + c = 0 \)_, 
+      o termo linear se anula; a equação é uma equação pura do 2º grau em \( x^2 \)
+    - _resolver para \( x^2 \)_, 
       \[x^2 = -\frac{c}{a}\]
-    - **IF** \( -c/a < 0 \)
-      - _no real solutions_
-        the right-hand side is negative, so no real number satisfies the equation
-    - `ELSE`
-      - _two real solutions_
+    - **SE** \( -c/a < 0 \)
+      - _sem soluções reais_, 
+        o lado direito é negativo, então nenhum número real satisfaz a equação
+    - `SENÃO`
+      - _duas soluções reais_, 
         \[x = \pm\sqrt{-\frac{c}{a}}\]
-  - `ELSE IF` \( c = 0 \)
-    - _factor out \( x \)_
-      the constant term vanishes, so \( x \) is an immediate common factor: \( x(ax + b) = 0 \)
-    - _two solutions_
+  - `SENÃO SE` \( c = 0 \)
+    - _colocar \( x \) em evidência_, 
+      o termo constante se anula, então \( x \) é um fator comum imediato: \( x(ax + b) = 0 \)
+    - _duas soluções_, 
       \[x = 0 \qquad x = -\frac{b}{a}\]
-  - `ELSE IF` the equation is easily factorable
-    - _look for two numbers \( p \) and \( q \) such that_
+  - `SENÃO SE` a equação é facilmente fatorável
+    - _procurar dois números \( p \) e \( q \) tais que_, 
       \[p + q = b \qquad p \cdot q = ac\]
-    - _rewrite and factor_
-      if such numbers exist, the trinomial splits cleanly: \( ax^2 + bx + c = a(x - r_1)(x - r_2) \)
-    - _read off the roots_ \( x = r_1 \) and \( x = r_2 \)
-  - `ELSE`
-    - _compute the discriminant_
-      when no shortcut applies, the quadratic formula is the general method: \( \Delta = b^2 - 4ac \)
-    - **IF** \( \Delta < 0 \)
-      - _no real solutions_
-        the square root of a negative number is not real; the equation has two complex conjugate roots
-    - **IF** \( \Delta = 0 \)
-      - _one real solution_ (double root)
-        the two roots coincide; the parabola is tangent to the \( x \)-axis
+    - _reescrever e fatorar_, 
+      se tais números existirem, o trinômio se decompõe de forma limpa: \( ax^2 + bx + c = a(x - r_1)(x - r_2) \)
+    - _ler as raízes_ \( x = r_1 \) e \( x = r_2 \)
+  - `SENÃO`
+    - _calcular o discriminante_, 
+      quando nenhum atalho se aplica, a fórmula de Bhaskara é o método geral: \( \Delta = b^2 - 4ac \)
+    - **SE** \( \Delta < 0 \)
+      - _sem soluções reais_, 
+        a raiz quadrada de um número negativo não é real; a equação tem duas raízes complexas conjugadas
+    - **SE** \( \Delta = 0 \)
+      - _uma solução real_ (raiz dupla), 
+        as duas raízes coincidem; a parábola é tangente ao eixo \( x \)
         \[x = -\frac{b}{2a}\]
-    - **IF** \( \Delta > 0 \)
-      - _two distinct real solutions_
-        the parabola crosses the \( x \)-axis at two separate points
+    - **SE** \( \Delta > 0 \)
+      - _duas soluções reais distintas_, 
+        a parábola cruza o eixo \( x \) em dois pontos separados
         \[x = \frac{-b \pm \sqrt{\Delta}}{2a}\]

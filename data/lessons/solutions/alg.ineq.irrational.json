@@ -1,15 +1,15 @@
 {
   "concept": "alg.ineq.irrational",
-  "setup": "You want the smallest integer x with √x > [[x]].",
+  "setup": "Você quer o menor número inteiro x tal que √x > [[x]].",
   "steps": [
     {
       "fact": "x",
-      "say": "With x at least 0 — which the square root already implies — squaring both sides preserves the inequality, giving x > [[x]]² = [[x2]]."
+      "say": "Com x pelo menos 0 — o que a raiz quadrada já implica —, elevar ambos os lados ao quadrado preserva a inequação, resultando em x > [[x]]² = [[x2]]."
     },
     {
       "fact": "ans",
-      "say": "The smallest whole number above that is [[ans]]."
+      "say": "O menor número inteiro acima disso é [[ans]]."
     }
   ],
-  "answer": "So the answer is [[ans]]."
+  "answer": "Portanto, a resposta é [[ans]]."
 }

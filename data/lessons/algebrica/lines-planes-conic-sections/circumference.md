@@ -1,231 +1,231 @@
-> Content sourced from [Algebrica](https://algebrica.org/circumference/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/circumference/), CC BY-NC 4.0
 
-## Introduction to conic sections
+## Introdução às cônicas
 
-When introducing the [parabola](<../parabola>), we observed that the intersection of a plane with a cone produces, once projected onto the plane, one of four possible curves: a circumference, a parabola, an [ellipse](<../ellipse>), or a [hyperbola](<../hyperbola>). These four curves are collectively known as conics, and they share a common algebraic nature that allows us to treat them within a single unified framework. From a more formal standpoint, a conic is a second-degree algebraic curve in the plane, defined as the set of points \((x, y) \in \mathbb{R}^2\) whose coordinates satisfy a general quadratic equation in the variables \(x\) and \(y\). This [equation](<../equations/>) takes the following form:
+Ao introduzir a [parábola](<../parabola>), observamos que a interseção de um plano com um cone produz, uma vez projetada sobre o plano, uma entre quatro curvas possíveis: uma circunferência, uma parábola, uma [elipse](<../ellipse>) ou uma [hipérbole](<../hyperbola>). Essas quatro curvas são coletivamente conhecidas como cônicas e compartilham uma natureza algébrica comum que nos permite tratá-las dentro de um único quadro unificado. De um ponto de vista mais formal, uma cônica é uma curva algébrica de segundo grau no plano, definida como o conjunto de pontos \((x, y) \in \mathbb{R}^2\) cujas coordenadas satisfazem uma equação quadrática geral nas variáveis \(x\) e \(y\). Essa [equação](<../equations/>) assume a seguinte forma:
 
 \[f(x, y) = a_{11}x^2 + 2a_{12}xy + a_{22}y^2 + 2a_{13}x + 2a_{23}y + a_{33} = 0 \]
 
-  * The coefficients \(a_{ij}\) are real numbers.
-  * The factor 2 appearing in front of the mixed and linear terms is a conventional choice that simplifies the matrix representation of the conic.
+  * Os coeficientes \(a_{ij}\) são números reais.
+  * O fator 2 que aparece na frente dos termos mistos e lineares é uma escolha convencional que simplifica a representação matricial da cônica.
 
 
-In order for the equation to describe a quadratic curve, at least one among \(a_{11}\), \(a_{12}\), and \(a_{22}\) must be different from zero otherwise the expression reduces to a [linear equation](<../linear-equations/>) and the locus degenerates into a line.
+Para que a equação descreva uma curva quadrática, pelo menos um entre \(a_{11}\), \(a_{12}\) e \(a_{22}\) deve ser diferente de zero; caso contrário, a expressão se reduz a uma [equação linear](<../linear-equations/>) e o lugar geométrico degenera em uma reta.
 
 
-The specific type of conic obtained depends on the relative values of these coefficients, and in particular on the sign of the [discriminant](<../quadratic-formula/>) associated with the quadratic part. The circumference corresponds to the simplest and most symmetric case, in which the coefficients of \(x^2\) and \(y^2\) are equal and the mixed term \(a_{12}xy\) vanishes.
+O tipo específico de cônica obtido depende dos valores relativos desses coeficientes e, em particular, do sinal do [discriminante](<../quadratic-formula/>) associado à parte quadrática. A circunferência corresponde ao caso mais simples e mais simétrico, no qual os coeficientes de \(x^2\) e \(y^2\) são iguais e o termo misto \(a_{12}xy\) se anula.
 
 ![](/diagrams/algebrica/conic-circle-1.png)
 
-From a geometric standpoint, this algebraic symmetry reflects the way the plane intersects the cone. When the cutting plane is perpendicular to the axis of the cone, the resulting section is a circumference, whose points are all equidistant from the axis itself. Any deviation from this perpendicularity breaks the symmetry between the two quadratic coefficients and produces one of the other conic sections.
+De um ponto de vista geométrico, essa simetria algébrica reflete a maneira como o plano intersecta o cone. Quando o plano de corte é perpendicular ao eixo do cone, a seção resultante é uma circunferência, cujos pontos são todos equidistantes do próprio eixo. Qualquer desvio dessa perpendicularidade quebra a simetria entre os dois coeficientes quadráticos e produz uma das outras seções cônicas.
 
-## What is a circumference
+## O que é uma circunferência
 
-Given a point \(C\) in the plane, called the center, the circumference is defined as the set of all points in the plane that are equidistant from \(C\). Consider a circumference \(\Gamma\) with center \(C\) and radius \(r\). For every point \(P\) belonging to \(\Gamma\) the following relation holds:
+Dado um ponto \(C\) no plano, chamado de centro, a circunferência é definida como o conjunto de todos os pontos do plano que são equidistantes de \(C\). Considere uma circunferência \(\Gamma\) com centro \(C\) e raio \(r\). Para todo ponto \(P\) pertencente a \(\Gamma\), vale a seguinte relação:
 
 \[d(P, C) = r \qquad r \in \mathbb{R} \quad \ r > 0 \]
 
 ![](/diagrams/algebrica/circumference-5.png)
 
-Let \(C = (x_0, y_0)\) be the coordinates of the center and \(P = (x, y)\) a generic point of the circumference. Using the formula for the distance between two points in the plane, the condition \(d(P,C) = r\) becomes:
+Seja \(C = (x_0, y_0)\) as coordenadas do centro e \(P = (x, y)\) um ponto genérico da circunferência. Usando a fórmula da distância entre dois pontos no plano, a condição \(d(P,C) = r\) torna-se:
 
 \[\sqrt{(x - x_0)^2 + (y - y_0)^2} = r \]
 
-Since both sides are non-negative, squaring does not introduce spurious solutions and we obtain the standard form of the equation of a circumference:
+Como ambos os lados são não negativos, elevar ao quadrado não introduz soluções espúrias e obtemos a forma padrão da equação de uma circunferência:
 
 \[(x - x_0)^2 + (y - y_0)^2 = r^2 \]
 
-Expanding the squares of the two binomials, we obtain:
+Expandindo os quadrados dos dois binômios, obtemos:
 
 \[x^2 - 2x\,x_0 + x_0^2 + y^2 - 2y\,y_0 + y_0^2 = r^2 \]
 
-We now move all terms to the left-hand side and introduce the following substitutions:
+Agora movemos todos os termos para o lado esquerdo e introduzimos as seguintes substituições:
 
 \[\begin{aligned} a &= -2x_0 \\\\[6pt] b &= -2y_0 \\\\[6pt] c &= x_0^2 + y_0^2 - r^2 \end{aligned} \]
 
-With this choice of coefficients, the equation takes the compact form known as the general form of the equation of a circumference:
+Com essa escolha de coeficientes, a equação assume a forma compacta conhecida como forma geral da equação de uma circunferência:
 
 \[x^2 + y^2 + ax + by + c = 0 \]
 
-## Center and radius from the general form
+## Centro e raio a partir da forma geral
 
-The general form \(x^2 + y^2 + ax + by + c = 0\) is algebraically compact, but it does not expose the geometric quantities of the circumference as transparently as the standard form does. Given the coefficients \(a\), \(b\), and \(c\), it is natural to ask whether the center and the radius can be recovered directly from them, and under which conditions the equation actually describes a circumference. Comparing the general form with the expressions of the coefficients obtained earlier:
+A forma geral \(x^2 + y^2 + ax + by + c = 0\) é algebricamente compacta, mas não expõe as grandezas geométricas da circunferência de maneira tão transparente quanto a forma padrão. Dados os coeficientes \(a\), \(b\) e \(c\), é natural perguntar se o centro e o raio podem ser recuperados diretamente a partir deles e sob quais condições a equação realmente descreve uma circunferência. Comparando a forma geral com as expressões dos coeficientes obtidas anteriormente:
 
 \[\begin{aligned} a &= -2x_0 \\\\[6pt] b &= -2y_0 \\\\[6pt] c &= x_0^2 + y_0^2 - r^2 \end{aligned} \]
 
-The first two relations give immediately the coordinates of the center:
+As duas primeiras relações fornecem imediatamente as coordenadas do centro:
 
 \[x_0 = -\frac{a}{2} \qquad y_0 = -\frac{b}{2} \]
 
-Substituting these values into the third relation and solving for \(r^2\), we find:
+Substituindo esses valores na terceira relação e resolvendo para \(r^2\), encontramos:
 
 \[r^2 = \frac{a^2}{4} + \frac{b^2}{4} - c \]
 
-Since \(r\) is a length, it must be a non-negative real number, and therefore the right-hand side of the previous equation cannot be negative. To make the discussion more compact, let us denote the quantity on the right-hand side by \(\rho\):
+Como \(r\) é um comprimento, deve ser um número real não negativo e, portanto, o lado direito da equação anterior não pode ser negativo. Para tornar a discussão mais compacta, denotemos por \(\rho\) a quantidade do lado direito:
 
 \[\rho = \frac{a^2}{4} + \frac{b^2}{4} - c \]
 
-The nature of the locus described by the equation \(x^2 + y^2 + ax + by + c = 0\) depends entirely on the sign of \(\rho\), and three distinct situations arise.
+A natureza do lugar geométrico descrito pela equação \(x^2 + y^2 + ax + by + c = 0\) depende inteiramente do sinal de \(\rho\), e surgem três situações distintas.
 
-  * When \(\rho > 0\), the equation represents a proper circumference. Its center has coordinates \(\left(-a/2,\, -b/2\right)\) and its radius is \(r = \sqrt{\rho}\). This is the only case in which the equation describes an actual curve in the plane.
+  * Quando \(\rho > 0\), a equação representa uma circunferência propriamente dita. Seu centro tem coordenadas \(\left(-a/2,\, -b/2\right)\) e seu raio é \(r = \sqrt{\rho}\). Este é o único caso em que a equação descreve uma curva real no plano.
 
-  * When \(\rho = 0\), the radius collapses to zero and the equation is satisfied only by the point \(\left(-a/2,\, -b/2\right)\). The locus degenerates into a single point, which is sometimes referred to as a degenerate circumference of zero radius.
+  * Quando \(\rho = 0\), o raio se reduz a zero e a equação é satisfeita apenas pelo ponto \(\left(-a/2,\, -b/2\right)\). O lugar geométrico degenera em um único ponto, às vezes chamado de circunferência degenerada de raio zero.
 
-  * When \(\rho < 0\), no real pair \((x, y)\) can satisfy the equation, because the sum of two squares can never equal a negative quantity. The locus is therefore empty: the equation still has a second-degree algebraic form, but it does not represent any real curve in the plane.
-
-
-The condition \(\rho > 0\) is thus the condition of existence of a real circumference expressed in general form. Whenever it is satisfied, the equation \(x^2 + y^2 + ax + by + c = 0\) can be converted back into the standard form by completing the square, and the center and radius can be read off directly from the formulas above.
-
-## Circle and circumference
-
-The terms circle and circumference are often used interchangeably but they refer to two distinct objects. The following points summarize the terminology and the formulas associated with each of them.
-
-  * The circumference is the curve formed by all points of the plane equidistant from a fixed point called the center. It is a one-dimensional object, a closed curve with no interior.
-  * The circle is the region of the plane bounded by a circumference, including all the points in its interior. It is a two-dimensional object, a surface.
-  * The length of a circumference of radius \(r\) is given by the formula \(L = 2\pi r\). The constant \(\pi\) expresses the fixed ratio between the length of any circumference and its diameter, a ratio that does not depend on the size of the circumference itself.
-  * The area of a circle of radius \(r\) is given by the formula \(A = \pi r^2\). It would be incorrect to refer to the area of a circumference, since the circumference is a curve and, as such, has no area.
+  * Quando \(\rho < 0\), nenhum par real \((x, y)\) pode satisfazer a equação, pois a soma de dois quadrados nunca pode ser igual a uma quantidade negativa. O lugar geométrico é, portanto, vazio: a equação ainda tem forma algébrica de segundo grau, mas não representa nenhuma curva real no plano.
 
 
-## Radius, chord, diameter, and circle
+A condição \(\rho > 0\) é, assim, a condição de existência de uma circunferência real expressa na forma geral. Sempre que ela é satisfeita, a equação \(x^2 + y^2 + ax + by + c = 0\) pode ser convertida de volta à forma padrão completando o quadrado, e o centro e o raio podem ser lidos diretamente das fórmulas acima.
 
-Once the circumference has been defined, it is useful to introduce the basic geometric elements associated with it: the radius, the chord, the diameter, and the circle itself. These elements appear in the study of conics and in trigonometric applications and each of them identifies a specific relationship between points, segments, and regions of the plane.
+## Círculo e circunferência
+
+Os termos círculo e circunferência são frequentemente usados de forma intercambiável, mas se referem a dois objetos distintos. Os pontos a seguir resumem a terminologia e as fórmulas associadas a cada um deles.
+
+  * A circunferência é a curva formada por todos os pontos do plano equidistantes de um ponto fixo chamado centro. É um objeto unidimensional, uma curva fechada sem interior.
+  * O círculo é a região do plano delimitada por uma circunferência, incluindo todos os pontos em seu interior. É um objeto bidimensional, uma superfície.
+  * O comprimento de uma circunferência de raio \(r\) é dado pela fórmula \(L = 2\pi r\). A constante \(\pi\) expressa a razão fixa entre o comprimento de qualquer circunferência e seu diâmetro, uma razão que não depende do tamanho da própria circunferência.
+  * A área de um círculo de raio \(r\) é dada pela fórmula \(A = \pi r^2\). Seria incorreto referir-se à área de uma circunferência, pois a circunferência é uma curva e, como tal, não tem área.
+
+
+## Raio, corda, diâmetro e círculo
+
+Uma vez definida a circunferência, é útil introduzir os elementos geométricos básicos associados a ela: o raio, a corda, o diâmetro e o próprio círculo. Esses elementos aparecem no estudo das cônicas e em aplicações trigonométricas, e cada um deles identifica uma relação específica entre pontos, segmentos e regiões do plano.
 
 ![](/diagrams/algebrica/circumference-2.png)
 
-  * A radius is any [line](<../lines>) segment that connects the center of the circumference to a point on the circumference itself.
-  * A chord is any segment whose endpoints both lie on the circumference.
-  * A diameter is any chord that passes through the center of the circumference; it is therefore the longest possible chord, and its length is exactly twice the radius.
-  * A circle is the set containing all the points on the circumference together with all the points in its interior.
+  * Um raio é qualquer segmento de [reta](<../lines>) que conecta o centro da circunferência a um ponto da própria circunferência.
+  * Uma corda é qualquer segmento cujas extremidades estão ambas sobre a circunferência.
+  * Um diâmetro é qualquer corda que passa pelo centro da circunferência; é, portanto, a corda mais longa possível, e seu comprimento é exatamente o dobro do raio.
+  * Um círculo é o conjunto que contém todos os pontos da circunferência juntamente com todos os pontos em seu interior.
 
 
-Among these elements, the chord plays a particularly important role, because its length can be expressed directly in terms of the radius and of the angle it subtends at the center. If \(\theta\) denotes the central angle subtended by the chord, measured in radians, the length \(c\) of the chord is given by the following formula, which involves the [sine function](<../sine-function/>):
+Entre esses elementos, a corda desempenha um papel particularmente importante, pois seu comprimento pode ser expresso diretamente em termos do raio e do ângulo que ela subtende no centro. Se \(\theta\) denota o ângulo central subtendido pela corda, medido em radianos, o comprimento \(c\) da corda é dado pela seguinte fórmula, que envolve a [função seno](<../sine-function/>):
 
 \[c = 2r \cdot \sin\\!\left(\frac{\theta}{2}\right) \]
 
 ![](/diagrams/algebrica/circumference-10.png)
 
-The formula has a geometric interpretation: the chord, together with the two radii joining its endpoints to the center, forms an isosceles triangle whose apex angle is \(\theta\), and the expression \(2r\sin(\theta/2)\) is precisely the length of the base of that triangle.
+A fórmula tem uma interpretação geométrica: a corda, juntamente com os dois raios que unem suas extremidades ao centro, forma um triângulo isósceles cujo ângulo do vértice é \(\theta\), e a expressão \(2r\sin(\theta/2)\) é precisamente o comprimento da base desse triângulo.
 
-## Arcs and circular sectors
+## Arcos e setores circulares
 
-An arc is a portion of a circumference bounded by two of its points. The endpoints of a chord divide the circumference into two arcs, and we say that the chord subtends the two arcs, or equivalently that each arc is subtended by the chord.
+Um arco é uma porção de uma circunferência delimitada por dois de seus pontos. As extremidades de uma corda dividem a circunferência em dois arcos, e dizemos que a corda subtende os dois arcos, ou equivalentemente que cada arco é subtendido pela corda.
 
 ![](/diagrams/algebrica/circumference-3-1.png)
 
-If \(\theta\) denotes the central angle corresponding to the arc, measured in radians, and \(r\) the radius of the circumference, the length of the arc is given by the formula:
+Se \(\theta\) denota o ângulo central correspondente ao arco, medido em radianos, e \(r\) o raio da circunferência, o comprimento do arco é dado pela fórmula:
 
-\[\text{Arc length} = r \cdot \theta \]
+\[\text{Comprimento do arco} = r \cdot \theta \]
 
 
-A circular sector is the portion of a circle enclosed between an arc and the two radii connecting the center to the endpoints of the arc. Using the same notation as above, the area \(A\) of a circular sector is given by the formula:
+Um setor circular é a porção de um círculo compreendida entre um arco e os dois raios que conectam o centro às extremidades do arco. Usando a mesma notação acima, a área \(A\) de um setor circular é dada pela fórmula:
 
 \[A = \frac{1}{2} r^2 \theta \]
 
 ![](/diagrams/algebrica/circumference-6.png)
 
-Arcs represent measurable portions of a circumference, and are directly linked to central angles. Sectors, defined by an arc and two radii, allow us to compute areas and relate angular measures to linear distances. These concepts are essential for deriving arc length formulas and solving problems in trigonometry.
+Os arcos representam porções mensuráveis de uma circunferência e estão diretamente ligados aos ângulos centrais. Os setores, definidos por um arco e dois raios, permitem calcular áreas e relacionar medidas angulares a distâncias lineares. Esses conceitos são essenciais para deduzir fórmulas de comprimento de arco e resolver problemas de trigonometria.
 
-## Example 1
+## Exemplo 1
 
-Consider the circumference centered at the origin with radius \(r = 1\). Substituting \(x_0 = 0\), \(y_0 = 0\), and \(r = 1\) into the standard form \((x - x_0)^2 + (y - y_0)^2 = r^2\), we obtain:
+Considere a circunferência centrada na origem com raio \(r = 1\). Substituindo \(x_0 = 0\), \(y_0 = 0\) e \(r = 1\) na forma padrão \((x - x_0)^2 + (y - y_0)^2 = r^2\), obtemos:
 
 \[x^2 + y^2 = 1 \]
 
-To express the same circumference in general form, we compare this equation with:
+Para expressar a mesma circunferência na forma geral, comparamos essa equação com:
 
 \[x^2 + y^2 + ax + by + c = 0 \]
 
-By direct inspection, the coefficients are:
+Por inspeção direta, os coeficientes são:
 
 \[a = 0 \qquad b = 0 \qquad c = -1 \]
 
-The equation of the unit circumference in general form is therefore:
+A equação da circunferência unitária na forma geral é, portanto:
 
 \[x^2 + y^2 - 1 = 0 \]
 
-This is the simplest non-trivial instance of the general form, and it coincides with the equation of the [unit circle](<../unit-circle>), a reference configuration widely used in trigonometry to define the sine and cosine of an angle.
+Este é o exemplo não trivial mais simples da forma geral, e coincide com a equação do [círculo unitário](<../unit-circle>), uma configuração de referência amplamente usada em trigonometria para definir o seno e o cosseno de um ângulo.
 
-## Circumferences and lines
+## Circunferências e retas
 
-The position of a line with respect to a circumference depends on the distance between the line and the center. A [line](<../lines/>) can be classified as secant, tangent, or external to the circumference, and denoting by \(D\) the distance from the center to the line and by \(r\) the radius, the three cases are mutually exclusive and cover all possibilities.
+A posição de uma reta em relação a uma circunferência depende da distância entre a reta e o centro. Uma [reta](<../lines/>) pode ser classificada como secante, tangente ou externa à circunferência e, denotando por \(D\) a distância do centro à reta e por \(r\) o raio, os três casos são mutuamente exclusivos e cobrem todas as possibilidades.
 
 ![](/diagrams/algebrica/circumference-4.png)
 
-  * A line is secant when it intersects the circumference at two distinct points, and this happens when \(D < r\).
-  * A line is tangent when it touches the circumference at exactly one point, and this happens when \(D = r\).
-  * A line is external when it does not meet the circumference at all, and this happens when \(D > r\).
+  * Uma reta é secante quando intersecta a circunferência em dois pontos distintos, e isso acontece quando \(D < r\).
+  * Uma reta é tangente quando toca a circunferência em exatamente um ponto, e isso acontece quando \(D = r\).
+  * Uma reta é externa quando não encontra a circunferência em nenhum ponto, e isso acontece quando \(D > r\).
 
 
-This geometric classification admits a purely algebraic counterpart. The intersection points between a line and a circumference are the solutions of the system formed by their equations:
+Essa classificação geométrica admite uma contrapartida puramente algébrica. Os pontos de interseção entre uma reta e uma circunferência são as soluções do sistema formado por suas equações:
 
 \[\begin{cases} x^2 + y^2 + ax + by + c = 0 \\\\[6pt] y = mx + q \end{cases} \]
 
-Substituting the expression for \(y\) from the second equation into the first leads to a quadratic equation in the unknown \(x\), whose number of real solutions coincides with the number of intersection points. Denoting by \(\Delta\) the discriminant of this quadratic equation, the three cases discussed above correspond respectively to \(\Delta > 0\), \(\Delta = 0\), and \(\Delta < 0\).
+Substituindo a expressão de \(y\) da segunda equação na primeira, chega-se a uma equação do 2º grau na incógnita \(x\), cujo número de soluções reais coincide com o número de pontos de interseção. Denotando por \(\Delta\) o discriminante dessa equação do 2º grau, os três casos discutidos acima correspondem, respectivamente, a \(\Delta > 0\), \(\Delta = 0\) e \(\Delta < 0\).
 
-  * When \(\Delta > 0\), the quadratic equation admits two real and distinct solutions, and the line is secant to the circumference.
-  * When \(\Delta = 0\), the quadratic equation admits a single real solution, counted with multiplicity two, and the line is tangent to the circumference.
-  * When \(\Delta < 0\), the quadratic equation has no real solutions, and the line is external to the circumference.
+  * Quando \(\Delta > 0\), a equação do 2º grau admite duas soluções reais e distintas, e a reta é secante à circunferência.
+  * Quando \(\Delta = 0\), a equação do 2º grau admite uma única solução real, contada com multiplicidade dois, e a reta é tangente à circunferência.
+  * Quando \(\Delta < 0\), a equação do 2º grau não tem soluções reais, e a reta é externa à circunferência.
 
 
-## Example 2
+## Exemplo 2
 
-Consider the circumference of equation \(x^2 + y^2 - 2x - 2y - 3 = 0\) and the line of equation \(y = -x + 3\). We want to determine whether the line is secant, tangent, or external to the circumference, and in the first two cases find the coordinates of the intersection points.
+Considere a circunferência de equação \(x^2 + y^2 - 2x - 2y - 3 = 0\) e a reta de equação \(y = -x + 3\). Queremos determinar se a reta é secante, tangente ou externa à circunferência e, nos dois primeiros casos, encontrar as coordenadas dos pontos de interseção.
 
-The intersection points are the solutions of the system formed by the two equations:
+Os pontos de interseção são as soluções do sistema formado pelas duas equações:
 
 \[\begin{cases} x^2 + y^2 - 2x - 2y - 3 = 0 \\\\[6pt] y = -x + 3 \end{cases} \]
 
-To simplify the calculations and to reveal the geometric content of the first equation, we rewrite it using the method of [completing the square](<completing-the-square/>), which transforms each quadratic expression in \(x\) and \(y\) into a perfect square plus a constant:
+Para simplificar os cálculos e revelar o conteúdo geométrico da primeira equação, reescrevemo-la usando o método de [completar o quadrado](<completing-the-square/>), que transforma cada expressão quadrática em \(x\) e \(y\) em um quadrado perfeito mais uma constante:
 
 \[(x - 1)^2 - 1 + (y - 1)^2 - 1 - 3 = 0 \]
 
-> The method of completing the square rewrites a quadratic expression in a more structured and manageable form, making it easier to analyze and solve. The goal is to transform a quadratic [polynomial](<../polynomials>) or equation into an equivalent form in which a perfect square [trinomial](<../trinomials>) appears isolated on one side of the equation.
+> O método de completar o quadrado reescreve uma expressão quadrática em uma forma mais estruturada e manejável, facilitando sua análise e resolução. O objetivo é transformar um [polinômio](<../polynomials>) ou equação quadrática em uma forma equivalente na qual um [trinômio](<../trinomials>) quadrado perfeito apareça isolado em um dos lados da equação.
 
 
-Moving the constants to the right-hand side, the system becomes:
+Movendo as constantes para o lado direito, o sistema torna-se:
 
 \[\begin{cases} (x - 1)^2 + (y - 1)^2 = 5 \\\\[6pt] y = -x + 3 \end{cases} \]
 
-The first equation now reveals that the given curve is a circumference with center \((1, 1)\) and radius \(r = \sqrt{5}\). Substituting the expression for \(y\) from the second equation into the first, we obtain:
+A primeira equação agora revela que a curva dada é uma circunferência com centro \((1, 1)\) e raio \(r = \sqrt{5}\). Substituindo a expressão de \(y\) da segunda equação na primeira, obtemos:
 
 \[(x - 1)^2 + (-x + 2)^2 = 5 \]
 
-Expanding both squares:
+Expandindo ambos os quadrados:
 
 \[x^2 - 2x + 1 + x^2 - 4x + 4 = 5 \]
 
-Combining like terms and moving all terms to the left-hand side, the equation reduces to:
+Combinando termos semelhantes e movendo todos os termos para o lado esquerdo, a equação se reduz a:
 
 \[2x^2 - 6x = 0 \]
 
-Factoring out \(2x\), we obtain the equivalent [quadratic equation](<../quadratic-equation>):
+Colocando \(2x\) em evidência, obtemos a [equação do 2º grau](<../quadratic-equation>) equivalente:
 
 \[2x(x - 3) = 0 \]
 
-This equation admits two distinct real solutions:
+Essa equação admite duas soluções reais distintas:
 
-\[x = 0 \qquad \text{or} \qquad x = 3 \]
+\[x = 0 \qquad \text{ou} \qquad x = 3 \]
 
-The corresponding values of \(y\) are obtained by substituting into the equation of the line \(y = -x + 3\). For \(x = 0\) we get \(y = 3\), and for \(x = 3\) we get \(y = 0\).
+Os valores correspondentes de \(y\) são obtidos substituindo na equação da reta \(y = -x + 3\). Para \(x = 0\) obtemos \(y = 3\), e para \(x = 3\) obtemos \(y = 0\).
 
-Therefore, the points of intersection are:
+Portanto, os pontos de interseção são:
 
-\[P_1 = (0,\ 3) \quad \text{and} \quad P_2 = (3,\ 0) \]
+\[P_1 = (0,\ 3) \quad \text{e} \quad P_2 = (3,\ 0) \]
 
-Since there are two distinct solutions, the line is a secant to the circle.
+Como há duas soluções distintas, a reta é secante ao círculo.
 
-Concept
+Conceito
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, em que cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Easy
-
-1
-
-Requires
+Fácil
 
 1
 
-Enables
+Requer
 
-The following concepts, [Quadratic Equations](https://algebrica.org/quadratic-equations/), are required as prerequisites for this entry.
+1
+
+Habilita
+
+Os seguintes conceitos, [Equações do 2º Grau](https://algebrica.org/quadratic-equations/), são exigidos como pré-requisitos para este verbete.

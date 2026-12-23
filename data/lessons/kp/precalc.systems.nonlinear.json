@@ -1,7 +1,7 @@
 [
   {
     "label": "What is a linear system?",
-    "section": "What is a linear system?",
+    "section": "O que é um sistema linear?",
     "subgoals": [
       "Write the m-by-n system in standard coefficient form",
       "Read a_ij as the x_j multiplier in row i",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Omogeneous systems",
-    "section": "Omogeneous systems",
+    "section": "Sistemas homogêneos",
     "subgoals": [
       "Set every b_i = 0 for the homogeneous form",
       "Plug the all-zero vector into every row",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Why is the matrix form important?",
-    "section": "Why is the matrix form important?",
+    "section": "Por que a forma matricial é importante?",
     "subgoals": [
       "Compress the system into matrix-times-vector form",
       "Shrink m equations into one row stack",

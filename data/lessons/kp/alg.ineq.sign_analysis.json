@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is sign analysis",
-    "section": "What is sign analysis",
+    "label": "O que é análise de sinais",
+    "section": "O que é análise de sinais",
     "subgoals": [
-      "Define the method",
-      "Identify factors",
-      "Prepare the number line"
+      "Definir o método",
+      "Identificar os fatores",
+      "Preparar a reta numérica"
     ]
   },
   {
-    "label": "Systematic procedure",
-    "section": "Systematic procedure for sign analysis",
+    "label": "Procedimento sistemático",
+    "section": "Procedimento sistemático para análise de sinais",
     "subgoals": [
-      "Find the critical points",
-      "Test each interval",
-      "Record the signs"
+      "Encontrar os pontos críticos",
+      "Testar cada intervalo",
+      "Registrar os sinais"
     ]
   },
   {
-    "label": "Geometric representation",
-    "section": "Geometric representation",
+    "label": "Representação geométrica",
+    "section": "Representação geométrica",
     "subgoals": [
-      "Draw the sign chart",
-      "Read off valid intervals",
-      "State the solution"
+      "Desenhar o quadro de sinais",
+      "Ler os intervalos válidos",
+      "Enunciar a solução"
     ]
   }
 ]

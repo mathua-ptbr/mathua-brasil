@@ -1,29 +1,29 @@
 [
   {
-    "label": "The coefficient of the logarithm",
-    "section": "The coefficient of the logarithm",
+    "label": "O coeficiente do logaritmo",
+    "section": "O coeficiente do logaritmo",
     "subgoals": [
-      "Read the change in y per unit of ln x",
-      "Use the identity ln e equals one",
-      "Compare two points one e-step apart"
+      "Ler a variação de y por unidade de ln x",
+      "Usar a identidade ln e igual a um",
+      "Comparar dois pontos separados por um passo de e"
     ]
   },
   {
-    "label": "The intercept",
-    "section": "The intercept",
+    "label": "O intercepto",
+    "section": "O intercepto",
     "subgoals": [
-      "Evaluate the model at x equals one",
-      "Distinguish the intercept from the value at zero",
-      "Shift the whole fitted line by the intercept"
+      "Calcular o valor do modelo em x igual a um",
+      "Distinguir o intercepto do valor em zero",
+      "Deslocar toda a reta ajustada pelo intercepto"
     ]
   },
   {
-    "label": "A predicted value",
-    "section": "A predicted value",
+    "label": "Um valor previsto",
+    "section": "Um valor previsto",
     "subgoals": [
-      "Rewrite the input as a power of e",
-      "Read the logarithm from the exponent",
-      "Apply the linear rule to the logarithm"
+      "Reescrever a entrada como uma potência de e",
+      "Ler o logaritmo a partir do expoente",
+      "Aplicar a regra linear ao logaritmo"
     ]
   }
 ]

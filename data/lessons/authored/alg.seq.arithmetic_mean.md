@@ -1,27 +1,27 @@
-# Arithmetic means between terms
+# Médias aritméticas entre termos
 
-An arithmetic mean sits between two terms of an arithmetic sequence, keeping the same common difference. Inserting means is therefore a question about equal gaps: the distance between the endpoints is divided into equal steps.
+Uma média aritmética fica entre dois termos de uma progressão aritmética, mantendo a mesma razão. Inserir médias é, portanto, uma questão sobre intervalos iguais: a distância entre os extremos é dividida em passos iguais.
 
-## One mean between two terms
+## Uma média entre dois termos
 
-A single arithmetic mean between \(a\) and \(c\) splits the interval into two equal gaps. The common difference is \((c - a)/2\), and the mean is \(a\) plus that difference.
+Uma única média aritmética entre \(a\) e \(c\) divide o intervalo em dois intervalos iguais. A razão é \((c - a)/2\), e a média é \(a\) mais essa razão.
 
-For the endpoints 3 and 11, the difference is \(11 - 3 = 8\), and half of it is 4. The mean is \(3 + 4 = 7\). The sequence 3, 7, 11 has the same step from term to term.
+Para os extremos 3 e 11, a diferença é \(11 - 3 = 8\), e a metade dela é 4. A média é \(3 + 4 = 7\). A progressão 3, 7, 11 tem o mesmo passo de um termo para o outro.
 
-The mean is also the average of the endpoints. That shortcut works only when exactly one mean is inserted, because two gaps then make the average the midpoint.
+A média também é a média dos extremos. Esse atalho funciona apenas quando exatamente uma média é inserida, porque dois intervalos fazem com que a média seja o ponto médio.
 
-## The common difference
+## A razão
 
-When \(k\) means are inserted between two endpoints, the interval is divided into \(k + 1\) equal gaps. The common difference is \((b - a)/(k + 1)\), where \(a\) and \(b\) are the first and last terms.
+Quando \(k\) médias são inseridas entre dois extremos, o intervalo é dividido em \(k + 1\) intervalos iguais. A razão é \((b - a)/(k + 1)\), em que \(a\) e \(b\) são o primeiro e o último termos.
 
-For 5 means between 2 and 32, there are 6 gaps. The difference is \((32-2)/6 = 5\). The sequence runs 2, 7, 12, 17, 22, 27, 32.
+Para 5 médias entre 2 e 32, há 6 intervalos. A razão é \((32-2)/6 = 5\). A progressão é 2, 7, 12, 17, 22, 27, 32.
 
-The count of gaps is one more than the count of means. Confusing the two is the most common error, and it shifts every inserted term.
+A contagem de intervalos é uma a mais que a contagem de médias. Confundir as duas é o erro mais comum, e isso desloca todos os termos inseridos.
 
-## The later means
+## As médias seguintes
 
-Once the common difference is known, each mean is a step from the previous term. The \(j\)-th mean is \(a + jd\), where \(d\) is the common difference.
+Uma vez conhecida a razão, cada média é um passo a partir do termo anterior. A \(j\)-ésima média é \(a + jd\), em que \(d\) é a razão.
 
-With first term 2 and difference 5, the third mean is \(2 + 3 \times 5 = 17\). Counting from the first mean, not from the first term, is what makes the index \(j\) correct.
+Com primeiro termo 2 e razão 5, a terceira média é \(2 + 3 \times 5 = 17\). Contar a partir da primeira média, e não do primeiro termo, é o que torna o índice \(j\) correto.
 
-A useful check is symmetry. The means are equally spaced, so the first and last means are the same distance from the midpoint. If the computed list is not symmetric about the average of the endpoints, an index or a gap was miscounted.
+Uma verificação útil é a simetria. As médias estão igualmente espaçadas, então a primeira e a última médias estão à mesma distância do ponto médio. Se a lista calculada não for simétrica em relação à média dos extremos, um índice ou um intervalo foi contado errado.

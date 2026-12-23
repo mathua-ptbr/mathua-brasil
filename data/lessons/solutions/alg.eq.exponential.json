@@ -1,15 +1,15 @@
 {
   "concept": "alg.eq.exponential",
-  "setup": "You are solving [[base]]^(x − [[p]]) = [[rhs]].",
+  "setup": "Você está resolvendo [[base]]^(x − [[p]]) = [[rhs]].",
   "steps": [
     {
       "fact": "rhs",
-      "say": "The right side is a power of the same base — [[base]]^[[x]] — and that is what lets the exponents be equated directly."
+      "say": "O lado direito é uma potência da mesma base — [[base]]^[[x]] — e é isso que permite igualar os expoentes diretamente."
     },
     {
       "fact": "x",
-      "say": "So x − [[p]] = [[x]], which gives x = [[x]]."
+      "say": "Assim, x − [[p]] = [[x]], o que dá x = [[x]]."
     }
   ],
-  "answer": "So x = [[x]]."
+  "answer": "Portanto, x = [[x]]."
 }

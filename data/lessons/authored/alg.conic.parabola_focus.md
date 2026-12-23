@@ -1,23 +1,23 @@
-# Focus and directrix of a parabola
+# Foco e diretriz de uma parábola
 
-A parabola is the set of points equidistant from a focus and a directrix. Its standard form makes both easy to read.
+Uma parábola é o conjunto de pontos equidistantes de um foco e de uma diretriz. Sua forma padrão torna ambos fáceis de identificar.
 
-## The standard form
+## A forma padrão
 
-The upward parabola \(y=x^2/(4p)\) has vertex at the origin. The number \(p\) is the distance from the vertex to the focus.
+A parábola voltada para cima \(y=x^2/(4p)\) tem vértice na origem. O número \(p\) é a distância do vértice ao foco.
 
-A negative \(p\) opens the parabola downward. The absolute value of \(p\) is still the focal distance.
+Um \(p\) negativo abre a parábola para baixo. O valor absoluto de \(p\) continua sendo a distância focal.
 
-## Focus and directrix
+## Foco e diretriz
 
-The focus is \((0,p)\) and the directrix is the line \(y=-p\). The vertex is halfway between them.
+O foco é \((0,p)\) e a diretriz é a reta \(y=-p\). O vértice fica a meio caminho entre eles.
 
-Every point on the parabola is the same distance from the focus and the directrix. That equality is the definition, not a coincidence.
+Todo ponto da parábola está à mesma distância do foco e da diretriz. Essa igualdade é a definição, não uma coincidência.
 
-## The latus rectum
+## O latus rectum
 
-The latus rectum is the chord through the focus perpendicular to the axis of symmetry. Its length is \(4p\).
+O latus rectum é a corda que passa pelo foco e é perpendicular ao eixo de simetria. Seu comprimento é \(4p\).
 
-For \(p=2\), the latus rectum has length 8. It passes through \((0,2)\) and spans \(x=-4\) to \(x=4\).
+Para \(p=2\), o latus rectum tem comprimento 8. Ele passa por \((0,2)\) e vai de \(x=-4\) a \(x=4\).
 
-A parabola with a small \(p\) is tightly curved near the vertex, while a large \(p\) is flatter. The focus moves with that curvature.
+Uma parábola com \(p\) pequeno é muito curvada perto do vértice, enquanto um \(p\) grande é mais achatada. O foco se desloca junto com essa curvatura.

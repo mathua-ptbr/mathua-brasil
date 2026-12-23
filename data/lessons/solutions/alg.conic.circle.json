@@ -1,15 +1,15 @@
 {
   "concept": "alg.conic.circle",
-  "setup": "The circle is written with a squared term on the right.",
+  "setup": "A equação da circunferência está escrita com um termo ao quadrado no lado direito.",
   "steps": [
     {
       "fact": "r2",
-      "say": "In standard form the right-hand side is the radius squared, so the radius is its square root: √[[r2]]."
+      "say": "Na forma geral, o lado direito é o raio ao quadrado, então o raio é a sua raiz quadrada: √[[r2]]."
     },
     {
       "fact": "r",
-      "say": "That gives [[r]]."
+      "say": "Isso dá [[r]]."
     }
   ],
-  "answer": "So the radius is [[r]]."
+  "answer": "Portanto, o raio é [[r]]."
 }

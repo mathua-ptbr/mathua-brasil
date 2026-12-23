@@ -1,144 +1,143 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Solving Inequalities Graphically
+# Resolvendo Inequações Graficamente
 
-In this text, we have mostly focused on  solving inequalities algebraically . While we have had some practice solving  inequalities graphically  with technology, we want to solidify those skills. Solving using graphing is special because the graphing utility we use can do much of the heavy lifting and all that is left is to analyze the graph that is shown to us. So let's let our favorite graphing program make some graphs for us and then we can interpret the results.
+Neste texto, focamos principalmente em resolver inequações algebricamente. Embora tenhamos tido alguma prática em resolver inequações graficamente com tecnologia, queremos solidificar essas habilidades. Resolver usando gráficos é especial porque o recurso de gráficos que usamos pode fazer grande parte do trabalho pesado e tudo o que resta é analisar o gráfico que nos é mostrado. Então, vamos deixar nosso programa de gráficos favorito fazer alguns gráficos para nós e então podemos interpretar os resultados.
 
-## Solving Inequalities Graphically
+## Resolvendo Inequações Graficamente
 
-**Example**
+**Exemplo**
 
-Business leaders and professionals around the world concern themselves with money and how to grow their wealth. While a vast majority of people who live in the United States own few or no stocks, the stock market is important to learn about for anyone interested in earning a retirement. Stock owners need to know when to buy or sell their stocks to make a profit and the most essential tool to do so is the ability to read a graph. Let's examine a graph of the actual closing value of Apple (AAPL) stock from June 3, 2019 to August 6, 2019.
-If a person bought the stock on June 6, when the stock was valued at $$\$185$$ per share, and they wanted at least a $$\$20$$ per share profit, during what days could they have sold that stock?
+Líderes empresariais e profissionais ao redor do mundo se preocupam com dinheiro e como aumentar sua riqueza. Embora a grande maioria das pessoas que vivem nos Estados Unidos possua poucas ou nenhuma ação, o mercado de ações é importante para qualquer pessoa interessada em garantir uma aposentadoria. Os proprietários de ações precisam saber quando comprar ou vender suas ações para obter lucro, e a ferramenta mais essencial para isso é a capacidade de ler um gráfico. Vamos examinar um gráfico do valor de fechamento real das ações da Apple (AAPL) de 3 de junho de 2019 a 6 de agosto de 2019.
+Se uma pessoa comprou a ação em 6 de junho, quando a ação estava avaliada em $$\$185$$ por ação, e queria pelo menos um lucro de $$\$20$$ por ação, durante quais dias ela poderia ter vendido essa ação?
 
-If we want a $$\$20$$ per share profit, then we should be interested in stock prices of $$\$205$$ or more. Let's draw a line at $y=205$, representing the price of $$\$205$$, and find any days when the stock was on or above that line. According to the graph, there are several dates in question in starting in late July. Let's zoom in on those dates to read our solutions better.
-With a zoomed-in and rescaled graph, we can clearly see the dates that would have resulted in a $$\$20$$ per share profit. Those dates were July 15, 16, 18, 22, 23, 24, 25, 26, 29, 30, 31, and August 1. Keep in mind that the stock market is closed on weekends and holidays, so we are only counting the solid dots as our solutions.
-Let's turn to an example involving a linear equation.
+Se queremos um lucro de $$\$20$$ por ação, então devemos nos interessar por preços de ações de $$\$205$$ ou mais. Vamos traçar uma linha em $y=205$, representando o preço de $$\$205$$, e encontrar quaisquer dias em que a ação estava nessa linha ou acima dela. De acordo com o gráfico, há várias datas em questão a partir do final de julho. Vamos ampliar essas datas para ler melhor nossas soluções.
+Com um gráfico ampliado e redimensionado, podemos ver claramente as datas que teriam resultado em um lucro de $$\$20$$ por ação. Essas datas foram 15, 16, 18, 22, 23, 24, 25, 26, 29, 30, 31 de julho e 1º de agosto. Lembre-se de que o mercado de ações está fechado nos fins de semana e feriados, então estamos contando apenas os pontos sólidos como nossas soluções.
+Vamos passar para um exemplo envolvendo uma equação linear.
 
-**Example**
+**Exemplo**
 
-Solve the inequality $3x-2\lt7$ graphically.
+Resolva a inequação $3x-2\lt7$ graficamente.
 
-To solve any inequality (or equation) graphically, we first take each side of the equation and graph $y=\text{"left hand side"}$ and $y=\text{"right hand side"}$. In this case, that would be $y=3x-2$ and $y=7$. Now we can see that the graphs of $y=3x-2$ and $y=7$ intersect at the point $(3,7)$.
-Since we are trying to solve the inequality $3x-2\lt7$, we need to examine the graph for where (what $x$-values) the graph of $y=3x-2$ is below the graph of $y=7$. This happens for $x$-values less than 3. So we would say that the solution set to $3x-2\lt7$ is $(-\infty,3)$. It is review to solve the inequality algebraically to verify our result.
-## Solving Absolute Value and Quadratic Inequalities Graphically
+Para resolver qualquer inequação (ou equação) graficamente, primeiro tomamos cada lado da equação e traçamos $y=\text{"lado esquerdo"}$ e $y=\text{"lado direito"}$. Neste caso, isso seria $y=3x-2$ e $y=7$. Agora podemos ver que os gráficos de $y=3x-2$ e $y=7$ se intersectam no ponto $(3,7)$.
+Como estamos tentando resolver a inequação $3x-2\lt7$, precisamos examinar o gráfico para onde (quais valores de $x$) o gráfico de $y=3x-2$ está abaixo do gráfico de $y=7$. Isso acontece para valores de $x$ menores que 3. Então diríamos que o conjunto solução de $3x-2\lt7$ é $(-\infty,3)$. É uma revisão resolver a inequação algebricamente para verificar nosso resultado.
+## Resolvendo Inequações com Valor Absoluto e Quadráticas Graficamente
 
-Recall in  Section  that we learned that graphs of absolute value function are in general shaped like "V"s. We can now solve some absolute value inequalities graphically.
+Lembre-se de que na Seção  aprendemos que os gráficos da função valor absoluto têm, em geral, a forma de "V"s. Agora podemos resolver algumas inequações com valor absoluto graficamente.
 
-**Example**
+**Exemplo**
 
-Graphically solving the inequality $\abs{2x-1} \le 5$ means looking for the $x$-values where the graph of $y=\abs{2x-1}$ is below (or touching) the line $y=5$. On the graph the highlighted region of $y=\abs{2x-1}$ is the portion that is below the line $y=5$, and the $x$-values in that region are $[-2,3]$.
+Resolver graficamente a inequação $\abs{2x-1} \le 5$ significa procurar os valores de $x$ onde o gráfico de $y=\abs{2x-1}$ está abaixo (ou tocando) a linha $y=5$. No gráfico, a região destacada de $y=\abs{2x-1}$ é a porção que está abaixo da linha $y=5$, e os valores de $x$ nessa região são $[-2,3]$.
 
-*$y=\abs{2x-1}$ and $y=5$*
+*$y=\abs{2x-1}$ e $y=5$*
 
-**Example**
+**Exemplo**
 
-Solve the inequality $\abs{\frac{2}{3}x+1} \lt 3$ graphically.
+Resolva a inequação $\abs{\frac{2}{3}x+1} \lt 3$ graficamente.
 
-To solve the inequality $\abs{\frac{2}{3}x+1} \lt 3$, we will start by making a graph with both $y=\abs{\frac{2}{3}x+1}$ and $y=3$.
+Para resolver a inequação $\abs{\frac{2}{3}x+1} \lt 3$, começaremos fazendo um gráfico com $y=\abs{\frac{2}{3}x+1}$ e $y=3$.
 
-The portion of the graph of $y=\abs{\frac{2}{3}x+1}$ that is below $y=3$ is highlighted and the $x$-values of that highlighted region are trapped between $-6$ and 3: $-6 \lt x \lt 3$. That means that the solution set is $(-6,3)$. Note that we shouldn't include the endpoints of the interval because at those values, the two graphs are *equal* whereas the original inequality was only *less than* and not equal.
+A porção do gráfico de $y=\abs{\frac{2}{3}x+1}$ que está abaixo de $y=3$ está destacada e os valores de $x$ dessa região destacada estão entre $-6$ e 3: $-6 \lt x \lt 3$. Isso significa que o conjunto solução é $(-6,3)$. Observe que não devemos incluir os extremos do intervalo porque nesses valores os dois gráficos são *iguais*, enquanto a inequação original era apenas *menor que* e não igual.
 
-*$y=\abs{\frac{2}{3}x+1}$ and $y=3$*
+*$y=\abs{\frac{2}{3}x+1}$ e $y=3$*
 
-The last examples had absolute value expressions being *less than* some value. We now need to investigate what happens when we have an absolute value expression that is *greater than* a value.
+Os últimos exemplos tinham expressões com valor absoluto sendo *menores que* algum valor. Agora precisamos investigar o que acontece quando temos uma expressão com valor absoluto que é *maior que* um valor.
 
-**Example**
+**Exemplo**
 
-To graphically solve the inequality $\abs{x-1} \gt 3$ would mean looking for the $x$-values where the graph of $y=\abs{x-1}$ is *above* the line $y=3$.
+Resolver graficamente a inequação $\abs{x-1} \gt 3$ significaria procurar os valores de $x$ onde o gráfico de $y=\abs{x-1}$ está *acima* da linha $y=3$.
 
-On the graph the highlighted region of $y=\abs{x-1}$ is the portion that is above the line $y=3$ and the $x$-values in that region can be represented by $(-\infty,-2)\cup(4,\infty)$.
+No gráfico, a região destacada de $y=\abs{x-1}$ é a porção que está acima da linha $y=3$ e os valores de $x$ nessa região podem ser representados por $(-\infty,-2)\cup(4,\infty)$.
 
-*$y=\abs{x-1}$ and $y=3$*
+*$y=\abs{x-1}$ e $y=3$*
 
-**Example**
+**Exemplo**
 
-Solve the inequality $\abs{\frac{1}{3}x+2} \ge 6$ graphically.
+Resolva a inequação $\abs{\frac{1}{3}x+2} \ge 6$ graficamente.
 
-To solve the inequality $\abs{\frac{1}{3}x+2} \ge 6$, we will start by making a graph with both $y=\abs{\frac{1}{3}x+2}$ and $y=6$.
+Para resolver a inequação $\abs{\frac{1}{3}x+2} \ge 6$, começaremos fazendo um gráfico com $y=\abs{\frac{1}{3}x+2}$ e $y=6$.
 
-The portion of the graph of $y=\abs{\frac{1}{3}x+2}$ that is above $y=6$ is highlighted and the $x$-values of that highlighted region are those below (or equal to) $-24$ and those above (or equal to) 12: $x \le -24 \text{ or } x \ge 12$. That means that the solution set is $(-\infty,-24]\cup[12,\infty)$.
+A porção do gráfico de $y=\abs{\frac{1}{3}x+2}$ que está acima de $y=6$ está destacada e os valores de $x$ dessa região destacada são aqueles abaixo (ou iguais a) $-24$ e aqueles acima (ou iguais a) 12: $x \le -24 \text{ ou } x \ge 12$. Isso significa que o conjunto solução é $(-\infty,-24]\cup[12,\infty)$.
 
-*$y=\abs{\frac{1}{3}x+2}$ and $y=3$*
+*$y=\abs{\frac{1}{3}x+2}$ e $y=3$*
 
-Solving inequalities with quadratic expressions graphically is very similar to solving absolute value inequalities graphically.
+Resolver inequações com expressões quadráticas graficamente é muito semelhante a resolver inequações com valor absoluto graficamente.
 
-**Example**
+**Exemplo**
 
-Graphically solve the following quadratic inequalities.
+Resolva graficamente as seguintes inequações quadráticas.
 
 1. $42(x-2)^2-60 \geq 21x-39$
 2. $42(x-2)^2-60 \lt 21x-39$
 
-For both parts of this example, we start by graphing the equations $y=42(x-2)^2-60$ and $y=21x-39$ using graphing technology, and determining the points of intersection.
+Para ambas as partes deste exemplo, começamos traçando as equações $y=42(x-2)^2-60$ e $y=21x-39$ usando tecnologia de gráficos, e determinando os pontos de interseção.
 
-*Points of intersection for $y=42(x-2)^2-60$ and $y=21x-39$*
+*Pontos de interseção para $y=42(x-2)^2-60$ e $y=21x-39$*
 
-1. To solve $42(x-2)^2-60 \ge 21x-39$, we need to determine where the $y$-values of the parabola are higher than (or equal to) those of the line. This region is highlighted in  Figure .
+1. Para resolver $42(x-2)^2-60 \ge 21x-39$, precisamos determinar onde os valores de $y$ da parábola são maiores que (ou iguais a) os da reta. Essa região está destacada na  Figura .
 
-   We can see that $42(x-2)^2-60 \ge 21x-39$ for all values of $x$ where $x\le 1$ or $x\ge 3.5$. We can write this solution set in  interval notation  as $(-\infty,1]\cup[3.5,\infty)$ or in  set-builder notation  as $\{x\mid x\le 1 \text{ or } x\ge 3.5\}$.
+   Podemos ver que $42(x-2)^2-60 \ge 21x-39$ para todos os valores de $x$ onde $x\le 1$ ou $x\ge 3{,}5$. Podemos escrever esse conjunto solução em  notação de intervalo  como $(-\infty,1]\cup[3{,}5,\infty)$ ou em  notação de conjunto  como $\{x\mid x\le 1 \text{ ou } x\ge 3{,}5\}$.
 
-   *Where $42(x-2)^2-60\ge21x-39$*
-2. To now solve $42(x-2)^2-60 \lt 21x-39$, we will need to determine where the $y$-values of the parabola are *less* than those of the line. This region is highlighted in  Figure .
+   *Onde $42(x-2)^2-60\ge21x-39$*
+2. Para agora resolver $42(x-2)^2-60 \lt 21x-39$, precisaremos determinar onde os valores de $y$ da parábola são *menores* que os da reta. Essa região está destacada na  Figura .
 
-   So the solutions to this inequality include all values of $x$ for which $1\lt x \lt 3.5$. We can write this solution set in  interval notation  as $(1,3.5)$ or in  set-builder notation  as $\{x \mid 1 \lt x \lt 3.5\}$.
+   Então as soluções desta inequação incluem todos os valores de $x$ para os quais $1\lt x \lt 3{,}5$. Podemos escrever esse conjunto solução em  notação de intervalo  como $(1,3{,}5)$ ou em  notação de conjunto  como $\{x \mid 1 \lt x \lt 3{,}5\}$.
 
-   *Where $42(x-2)^2-60\lt21x-39$*
+   *Onde $42(x-2)^2-60\lt21x-39$*
 
-## Solving Compound Inequalities Graphically
+## Resolvendo Inequações Compostas Graficamente
 
-**Example**
+**Exemplo**
 
-Figure  shows a graph of $y=f(x)$. Use the graph to solve the inequality $2\le f(x) \lt 6$.
-To solve the inequality $2\le f(x) \lt 6$ means to find the $x$-values that give function values between 2 and 6, not including 6. We draw the horizontal lines $y=2$ and $y=6$. Then we look for the points of intersection and find their $x$-values. We see that when $x$ is between $-4$ and 4, not including $-4$, the inequality will be true. We have drawn the interval $(-4,4]$ along the $x$-axis, which is the solution set.
+A Figura  mostra um gráfico de $y=f(x)$. Use o gráfico para resolver a inequação $2\le f(x) \lt 6$.
+Resolver a inequação $2\le f(x) \lt 6$ significa encontrar os valores de $x$ que fornecem valores de função entre 2 e 6, não incluindo 6. Traçamos as linhas horizontais $y=2$ e $y=6$. Em seguida, procuramos os pontos de interseção e encontramos seus valores de $x$. Vemos que quando $x$ está entre $-4$ e 4, não incluindo $-4$, a inequação será verdadeira. Traçamos o intervalo $(-4,4]$ ao longo do eixo $x$, que é o conjunto solução.
 
-*Graph of $y=f(x)$ and the solution set to $2\le f(x) \lt 6$*
+*Gráfico de $y=f(x)$ e o conjunto solução de $2\le f(x) \lt 6$*
 
-**Example**
+**Exemplo**
 
-Figure  shows a graph of $y=g(x)$. Use the graph to solve the inequality $-4\lt g(x) \le 3$.
-To solve $-4\lt g(x) \le 3$, we first draw the horizontal lines $y=-4$ and $y=3$. To solve this inequality we notice that there are two pieces of the function $g$ that are trapped between the $y$-values $-4$ and 3.
+A Figura  mostra um gráfico de $y=g(x)$. Use o gráfico para resolver a inequação $-4\lt g(x) \le 3$.
+Para resolver $-4\lt g(x) \le 3$, primeiro traçamos as linhas horizontais $y=-4$ e $y=3$. Para resolver esta inequação, notamos que há duas partes da função $g$ que estão entre os valores de $y$ $-4$ e 3.
 
-The solution set is the compound inequality $(-2.1,0.7)\cup(2.4,3.2]$.
+O conjunto solução é a inequação composta $(-2{,}1,0{,}7)\cup(2{,}4,3{,}2]$.
 
-*Graph of $y=g(x)$ and solution set to $-4\lt g(x) \le 3$*
+*Gráfico de $y=g(x)$ e conjunto solução de $-4\lt g(x) \le 3$*
 
-**Example**
+**Exemplo**
 
-Phuong is taking the standard climbing route on Mount Hood from Timberline Lodge up the Southside Hogsback to the summit and back down the same way. Her altitude can be very closely modeled by an absolute value function since the angle of ascent is nearly constant. Let $x$ represent the number of miles walked from Timberline Lodge, and let $f(x)$ represent the altitude, in miles, after walking for a distance $x$. The altitude can be modeled by $f\left(x\right)=2.1-0.3077\cdot\abs{x-3.25}$. Note that below Timberline Lodge this model fails to be accurate.
+Phuong está fazendo a rota de escalada padrão no Monte Hood, do Timberline Lodge subindo pelo Southside Hogsback até o cume e descendo pelo mesmo caminho. Sua altitude pode ser modelada com muita precisão por uma função valor absoluto, já que o ângulo de subida é quase constante. Seja $x$ o número de milhas caminhadas a partir do Timberline Lodge, e seja $f(x)$ a altitude, em milhas, após caminhar uma distância $x$. A altitude pode ser modelada por $f\left(x\right)=2{,}1-0{,}3077\cdot\abs{x-3{,}25}$. Observe que abaixo do Timberline Lodge este modelo deixa de ser preciso.
 
-1. Solve the equation $f(x)=1.1$ graphically and interpret the results in the context of the problem.
-2. Altitude sickness can occur at or above altitudes 1.5 miles. Set up and solve an inequality graphically to find out how far Phuong can walk the trail and still be under 1.5 miles of elevation.
+1. Resolva a equação $f(x)=1{,}1$ graficamente e interprete os resultados no contexto do problema.
+2. O mal de altitude pode ocorrer em altitudes de 1,5 milhas ou mais. Monte e resolva uma inequação graficamente para descobrir até onde Phuong pode caminhar na trilha e ainda estar abaixo de 1,5 milhas de elevação.
 
-1) First, we substitute the formula for $f(x)$ and simplify the equation.
+1) Primeiro, substituímos a fórmula de $f(x)$ e simplificamos a equação.
    $$
-   \begin{aligned}f(x)&=1.1 \\ 2.1-0.3077\cdot\abs{x-3.25} &=1.1\end{aligned}
+   \begin{aligned}f(x)&=1{,}1 \\ 2{,}1-0{,}3077\cdot\abs{x-3{,}25} &=1{,}1\end{aligned}
    $$
-   At this point, we should make a graph of both $y=2.1-0.3077\cdot\abs{x-3.25}$ and $y=1.1$ and find their intersections.
+   Neste ponto, devemos fazer um gráfico de $y=2{,}1-0{,}3077\cdot\abs{x-3{,}25}$ e $y=1{,}1$ e encontrar suas interseções.
 
-   Next, we should note that we are looking for the $x$-values of the intersections. These solutions are 0 and 6.5. According to the model, Phuong will be at 1.1 miles of elevation after walking about 0 miles as well as about 6.5 miles along the trail. This implies that Timberline Lodge is at 1.1 miles of elevation. In addition, it implies that the entire hike is 6.5 miles round trip, ending at Timberline Lodge again.
+   Em seguida, devemos observar que estamos procurando os valores de $x$ das interseções. Essas soluções são 0 e 6,5. De acordo com o modelo, Phuong estará a 1,1 milhas de elevação após caminhar cerca de 0 milhas, bem como cerca de 6.5 milhas ao longo da trilha. Isso implica que o Timberline Lodge está a 1,1 milhas de elevação. Além disso, implica que toda a caminhada é de 6.5 milhas ida e volta, terminando novamente no Timberline Lodge.
 
-   *$y=f(x)$ and $y=1.1$*
-2) The inequality we are looking for will describe when the altitude is below 1.5 miles, but also above 1.1 miles based on the reality of the situation (since the model only works above Timberline lodge at 1.1 miles of altitude). Since $f(x)$ is the altitude, the inequality we need is $1.1\le f(x)\lt 1.5$, which becomes $1.1\le2.1-0.3077\cdot\abs{x-3.25}\lt 1.5$.
+   *$y=f(x)$ e $y=1{,}1$*
+2) A inequação que procuramos descreverá quando a altitude está abaixo de 1,5 milhas, mas também acima de 1,1 milhas com base na realidade da situação (já que o modelo só funciona acima do Timberline Lodge, a 1,1 milhas de altitude). Como $f(x)$ é a altitude, a inequação que precisamos é $1{,}1\le f(x)\lt 1{,}5$, que se torna $1{,}1\le2{,}1-0{,}3077\cdot\abs{x-3{,}25}\lt 1{,}5$.
 
-   Let's examine the graph again to solve this inequality: We are looking for places on the graph where the $y$-value is above 1.1, but also where the graph is below 1.5. To find this, we will draw in lines at both of those $y$-values and find intersections with $f$.
-   The highlighted portions of the graph have $x$-values that satisfy the inequalities $0\le x\lt1.3 \text{ or } 5.2\lt x\le 6.5$.
+   Vamos examinar o gráfico novamente para resolver esta inequação: Estamos procurando lugares no gráfico onde o valor de $y$ está acima de 1.1, mas também onde o gráfico está abaixo de 1.5. Para encontrar isso, traçaremos linhas em ambos esses valores de $y$ e encontraremos as interseções com $f$.
+   As porções destacadas do gráfico têm valores de $x$ que satisfazem as inequações $0\le x\lt1{,}3 \text{ ou } 5{,}2\lt x\le 6{,}5$.
 
-   In conclusion, based both on our math and the reality of the situation, regions of the trail that are below 1.5 miles are those that are from Timberline Lodge (at 0 miles on the trail), to 1.3 miles along the trail and then also from 5.2 miles along the trail (and by now we are on our way back down) to 6.5 miles along the trail (back at Timberline Lodge). If we wanted to write this in interval notation, we might write $[0,1.3)\cup(5.2,6.5]$. There is a big portion along the trail (from 1.3 miles to 5.2 miles) that Phuong will be above the 1.5 mile altitude and should watch for signs of altitude sickness.
+   Em conclusão, com base tanto em nossa matemática quanto na realidade da situação, as regiões da trilha que estão abaixo de 1,5 milhas são aquelas que vão do Timberline Lodge (a 0 milhas na trilha) até 1.3 milhas ao longo da trilha e também de 5.2 milhas ao longo da trilha (e a essa altura já estamos descendo) até 6.5 milhas ao longo da trilha (de volta ao Timberline Lodge). Se quiséssemos escrever isso em notação de intervalo, poderíamos escrever $[0,1{,}3)\cup(5{,}2,6{,}5]$. Há uma grande porção ao longo da trilha (de 1.3 milhas a 5.2 milhas) em que Phuong estará acima da altitude de 1,5 milhas e deve ficar atenta aos sinais de mal de altitude.
 
 ##
 
-**Exercise**
+**Exercício**
 
-The graph of the function $f$ is above the graph of the function $g$ between $x=6$ and $x=9$. How many solutions does the inequality $f(x)\gt g(x)$ have?
+O gráfico da função $f$ está acima do gráfico da função $g$ entre $x=6$ e $x=9$. Quantas soluções tem a inequação $f(x)\gt g(x)$?
 
-**Exercise**
+**Exercício**
 
-Can the solution set to the inequality $h(x)\gt k(x)$ be the set of all real numbers? Why or why not?
+O conjunto solução da inequação $h(x)\gt k(x)$ pode ser o conjunto de todos os números reais? Por que sim ou por que não?
 
-**Exercise**
+**Exercício**
 
-Can the solution set to the inequality $h(x)\gt k(x)$ be the empty set (, the inequality has no solutions)? Why or why not?
+O conjunto solução da inequação $h(x)\gt k(x)$ pode ser o conjunto vazio (, a inequação não tem soluções)? Por que sim ou por que não?
 
 ##
-

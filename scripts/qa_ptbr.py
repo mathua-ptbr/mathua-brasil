@@ -17,9 +17,10 @@ def git_show(ref, path):
     return res.stdout if res.returncode == 0 else None
 
 def check_katex(text, path, errs):
-    if text.count("\\(") != text.count("\\)"):
+    no_nl = text.replace("\\\\", "")
+    if no_nl.count("\\(") != no_nl.count("\\)"):
         errs.append(f"{path}: unbalanced \\( \\)")
-    if text.count("\\[") != text.count("\\]"):
+    if no_nl.count("\\[") != no_nl.count("\\]"):
         errs.append(f"{path}: unbalanced \\[ \\]")
     # Strip escaped \$ before counting $
     stripped = text.replace("\\$", "")

@@ -1,29 +1,29 @@
 [
   {
-    "label": "A root and a power",
-    "section": "A root and a power",
+    "label": "Uma raiz e uma potência",
+    "section": "Uma raiz e uma potência",
     "subgoals": [
-      "Read the denominator as the root",
-      "Read the numerator as the power",
-      "Take the root before the power"
+      "Ler o denominador como a raiz",
+      "Ler o numerador como a potência",
+      "Calcular a raiz antes da potência"
     ]
   },
   {
-    "label": "Evaluate the root first",
-    "section": "Evaluate the root first",
+    "label": "Calcular a raiz primeiro",
+    "section": "Calcule a raiz primeiro",
     "subgoals": [
-      "Write the base as a perfect power",
-      "Apply the exponent rule",
-      "Reduce to an integer"
+      "Escrever a base como uma potência perfeita",
+      "Aplicar a regra dos expoentes",
+      "Reduzir a um número inteiro"
     ]
   },
   {
-    "label": "Negative exponents take a reciprocal",
-    "section": "Negative exponents take a reciprocal",
+    "label": "Expoentes negativos geram um inverso",
+    "section": "Expoentes negativos geram um inverso",
     "subgoals": [
-      "Evaluate the positive power",
-      "Take the reciprocal",
-      "Enter an exact fraction, not a decimal"
+      "Calcular a potência positiva",
+      "Tomar o inverso",
+      "Inserir uma fração exata, não um decimal"
     ]
   }
 ]

@@ -1,13 +1,13 @@
-# The Fundamental Theorem of Algebra
+# O Teorema Fundamental da Álgebra
 
-## The Statement
+## O Enunciado
 
-The fundamental theorem of algebra says that every nonconstant polynomial with complex coefficients has at least one complex root. Applying the theorem repeatedly shows that a polynomial of degree n has exactly n roots when they are counted with multiplicity, and it factors completely into n linear factors over the complex numbers. The result is existence, not a method: it guarantees a root without saying how to find it.
+O teorema fundamental da álgebra diz que todo polinômio não constante com coeficientes complexos tem pelo menos uma raiz complexa. Aplicando o teorema repetidamente, mostra-se que um polinômio de grau n tem exatamente n raízes quando elas são contadas com multiplicidade, e ele se fatora completamente em n fatores lineares sobre os números complexos. O resultado é de existência, não é um método: ele garante uma raiz sem dizer como encontrá-la.
 
-## Real and Complex Roots
+## Raízes Reais e Complexas
 
-Real polynomials have coefficients that are real numbers, and their nonreal roots occur in conjugate pairs. If a + bi is a root, then a - bi is also a root. This pairing means the nonreal roots contribute an even count, so a real polynomial of odd degree must have at least one real root. It also means a cubic with one real root has a conjugate pair of complex roots, and its real factorisation is linear times an irreducible quadratic.
+Polinômios reais têm coeficientes que são números reais, e suas raízes não reais ocorrem em pares conjugados. Se a + bi é uma raiz, então a - bi também é uma raiz. Esse emparelhamento significa que as raízes não reais contribuem com uma contagem par, então um polinômio real de grau ímpar deve ter pelo menos uma raiz real. Isso também significa que um polinômio cúbico com uma raiz real tem um par conjugado de raízes complexas, e sua fatoração real é um fator linear vezes um fator quadrático irredutível.
 
-## Consequences
+## Consequências
 
-Multiplicity is the number of times a linear factor repeats. A root of multiplicity two counts twice in the degree count and produces a double factor. The theorem therefore explains why a degree-three polynomial cannot have four roots and why a degree-two polynomial with no real roots still has two complex roots. Finding the roots is a separate problem that uses factoring, the quadratic formula, the rational root theorem or numerical methods, but the count is settled in advance.
+Multiplicidade é o número de vezes que um fator linear se repete. Uma raiz de multiplicidade dois conta duas vezes na contagem do grau e produz um fator duplo. O teorema, portanto, explica por que um polinômio de grau três não pode ter quatro raízes e por que um polinômio de grau dois sem raízes reais ainda tem duas raízes complexas. Encontrar as raízes é um problema separado que usa fatoração, a fórmula de Bhaskara, o teorema das raízes racionais ou métodos numéricos, mas a contagem já está estabelecida de antemão.

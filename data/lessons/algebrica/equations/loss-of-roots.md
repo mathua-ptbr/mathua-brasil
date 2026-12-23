@@ -1,77 +1,77 @@
-> Content sourced from [Algebrica](https://algebrica.org/loss-of-roots/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/loss-of-roots/), CC BY-NC 4.0
 
-## Loss of Roots
+## Perda de raízes
 
-Loss of roots occurs when an algebraic manipulation eliminates one or more [roots](<../roots-of-a-polynomial/>) of an [equation](<../equations/>), yielding a result that is only a partial solution set. The most frequent cause is dividing both sides of the equation by an expression containing the unknown, an operation that is valid only when that expression is guaranteed to be nonzero. Consider, for example, the equation:
+A perda de raízes ocorre quando uma manipulação algébrica elimina uma ou mais [raízes](<../roots-of-a-polynomial/>) de uma [equação](<../equations/>), produzindo um resultado que é apenas um conjunto parcial de soluções. A causa mais frequente é dividir ambos os lados da equação por uma expressão que contém a incógnita, uma operação que só é válida quando se garante que essa expressão é diferente de zero. Considere, por exemplo, a equação:
 
 \[x(2x-5) = x\]
 
-A common mistake is to cancel the factor \(x\) appearing on both sides:
+Um erro comum é cancelar o fator \(x\) que aparece em ambos os lados:
 
 \[\cancel{x}(2x-5) = \cancel{x}\]
 
-This reduces the equation to a linear equation in \(x\):
+Isso reduz a equação a uma equação do 1º grau em \(x\):
 
 \[2x - 5 = 1\] \[x = \frac{6}{2} = 3\]
 
-The cancellation is equivalent to dividing both sides by \(x\), an operation that presupposes \(x \neq 0\). The case \(x = 0\) is silently discarded, and one solution is lost.
+O cancelamento equivale a dividir ambos os lados por \(x\), uma operação que pressupõe \(x \neq 0\). O caso \(x = 0\) é descartado silenciosamente, e uma solução é perdida.
 
-More generally, any factor containing the unknown may be cancelled from both sides only after verifying that it cannot equal zero. When that condition cannot be established, the equation must be factored rather than simplified by division.
+De modo mais geral, qualquer fator que contenha a incógnita só pode ser cancelado em ambos os lados depois de verificar que ele não pode ser igual a zero. Quando essa condição não pode ser estabelecida, a equação deve ser fatorada em vez de simplificada por divisão.
 
-## Correct method
+## Método correto
 
-The correct approach consists in bringing the equation to standard form before any further manipulation. Rather than attempting to simplify factors, all terms are moved to one side so that the equation takes the form \(ax^2 + bx + c = 0\). Starting from the equation:
+A abordagem correta consiste em levar a equação à forma padrão antes de qualquer outra manipulação. Em vez de tentar simplificar fatores, todos os termos são passados para um dos lados, de modo que a equação assuma a forma \(ax^2 + bx + c = 0\). Partindo da equação:
 
 \[x(2x-5) = x\]
 
-Expanding the left-hand side and subtracting \(x\) from both members yields the following.
+Desenvolvendo o lado esquerdo e subtraindo \(x\) de ambos os membros, obtém-se o seguinte.
 
 \begin{align} 2x^2 - 5x - x &= 0 \\\\[6pt] 2x^2 - 6x &= 0 \\\\[6pt] 2x(x - 3) &= 0 \end{align}
 
-The result is an [incomplete quadratic equation](<../incomplete-quadratic-equations/>) in which the constant term \(c\) is zero. Applying the zero-product property, the product \(2x(x-3)\) vanishes if and only if at least one of the two factors is zero.
+O resultado é uma [equação do 2º grau incompleta](<../incomplete-quadratic-equations/>) em que o termo constante \(c\) é zero. Aplicando a propriedade do produto nulo, o produto \(2x(x-3)\) se anula se e somente se pelo menos um dos dois fatores for zero.
 
-Setting each factor equal to zero separately gives the two solutions of the equation.
+Igualando cada fator a zero separadamente, obtêm-se as duas soluções da equação.
 
 \[x_1 = 0 \qquad x_2 = 3\]
 
-##### The solution \(x_1 = 0\), discarded by the incorrect cancellation, is recovered as a direct consequence of the factored form. The equation admits two distinct real solutions, neither of which coincides with the value obtained by the flawed procedure.
+##### A solução \(x_1 = 0\), descartada pelo cancelamento incorreto, é recuperada como consequência direta da forma fatorada. A equação admite duas soluções reais distintas, nenhuma das quais coincide com o valor obtido pelo procedimento falho.
 
-## General principles
+## Princípios gerais
 
-Several principles help prevent the unintentional loss of solutions when solving equations.
+Vários princípios ajudam a evitar a perda involuntária de soluções ao resolver equações.
 
-The most reliable strategy is to move all terms to one side and reduce the equation to zero, then factor the resulting expression. Once the equation is written as a product of factors equal to zero, the zero-product property guarantees that every solution corresponds to the vanishing of at least one factor, and none can be overlooked.
+A estratégia mais confiável é passar todos os termos para um dos lados e reduzir a equação a zero, fatorando em seguida a expressão resultante. Uma vez que a equação esteja escrita como um produto de fatores igual a zero, a propriedade do produto nulo garante que toda solução corresponde à anulação de pelo menos um fator, e nenhuma pode ser esquecida.
 
-Division of both sides by an expression involving the unknown should be avoided unless that expression is known to be nonzero throughout the domain. When such a division appears necessary, the case in which the divisor equals zero must be analysed separately, as it may itself yield a valid solution.
+A divisão de ambos os lados por uma expressão que envolve a incógnita deve ser evitada, a menos que se saiba que essa expressão é diferente de zero em todo o domínio. Quando tal divisão parecer necessária, o caso em que o divisor é igual a zero deve ser analisado separadamente, pois ele próprio pode fornecer uma solução válida.
 
-When an equation involves even-index radicals, both the positive and the negative square root must be retained as candidates. Restricting attention to the principal root without verifying the other sign is a common source of incomplete solution sets.
+Quando uma equação envolve radicais de índice par, tanto a raiz quadrada positiva quanto a negativa devem ser mantidas como candidatas. Restringir a atenção à raiz principal sem verificar o outro sinal é uma fonte comum de conjuntos de soluções incompletos.
 
-Finally, substituting each candidate solution back into the original equation remains an essential step, in particular after squaring both sides or performing any transformation that is not strictly reversible. This verification detects both extraneous solutions introduced by the manipulation and any valid solutions that may have been dropped.
+Por fim, substituir cada solução candidata de volta na equação original continua sendo um passo essencial, em particular depois de elevar ambos os lados ao quadrado ou de realizar qualquer transformação que não seja estritamente reversível. Essa verificação detecta tanto as soluções estranhas introduzidas pela manipulação quanto as soluções válidas que possam ter sido descartadas.
 
-## Loss of roots by squaring
+## Perda de raízes ao elevar ao quadrado
 
-A second common source of root loss arises when solving [irrational equations](<../irrational-equations/>). Squaring both sides of an equation is a standard technique for eliminating radicals, but it is not an equivalence transformation: the squared equation may admit solutions that the original does not, and conversely, an incorrect application of the method can suppress valid ones. Consider the equation:
+Uma segunda fonte comum de perda de raízes surge ao resolver [equações irracionais](<../irrational-equations/>). Elevar ambos os lados de uma equação ao quadrado é uma técnica padrão para eliminar radicais, mas não é uma transformação de equivalência: a equação elevada ao quadrado pode admitir soluções que a original não admite e, inversamente, uma aplicação incorreta do método pode suprimir soluções válidas. Considere a equação:
 
 \[\sqrt{2x + 1} = x - 1\]
 
-Squaring both sides yields the following:
+Elevando ambos os lados ao quadrado, obtém-se o seguinte:
 
 \begin{align} 2x + 1 &= (x-1)^2 \\\\[6pt] 2x + 1 &= x^2 - 2x + 1 \\\\[6pt] x^2 - 4x &= 0 \\\\[6pt] x(x - 4) &= 0 \end{align}
 
-The two candidates are \(x_1 = 0\) and \(x_2 = 4\). Substituting back into the original equation, \(x_1 = 0\) gives \(\sqrt{1} = -1\), which is false, so \(x_1 = 0\) is an extraneous solution introduced by squaring. The only valid solution is \(x_2 = 4\).
+As duas candidatas são \(x_1 = 0\) e \(x_2 = 4\). Substituindo de volta na equação original, \(x_1 = 0\) fornece \(\sqrt{1} = -1\), o que é falso, logo \(x_1 = 0\) é uma solução estranha introduzida pela elevação ao quadrado. A única solução válida é \(x_2 = 4\).
 
-###### In this case no root is lost, but the example illustrates why verification is indispensable: squaring can both introduce spurious solutions and, if applied selectively or incorrectly, discard valid ones.
+###### Nesse caso, nenhuma raiz é perdida, mas o exemplo ilustra por que a verificação é indispensável: elevar ao quadrado pode tanto introduzir soluções espúrias quanto, se aplicado de forma seletiva ou incorreta, descartar soluções válidas.
 
-## Loss of roots in rational equations
+## Perda de raízes em equações racionais
 
-A common mistake when solving [rational equations](<../rational-equations/>) is multiplying both sides by the denominator to eliminate fractions. If the denominator contains the variable, this step only works when the denominator is not zero. Just leaving out values that make the denominator zero does not mean you lose any solutions. But, if you don’t check whether a solution makes the denominator zero, you might include answers that don’t actually work.
+Um erro comum ao resolver [equações racionais](<../rational-equations/>) é multiplicar ambos os lados pelo denominador para eliminar as frações. Se o denominador contém a variável, esse passo só funciona quando o denominador não é zero. Apenas deixar de fora os valores que anulam o denominador não significa que você perde soluções. Mas, se você não verificar se uma solução anula o denominador, poderá incluir respostas que de fato não funcionam.
 
-On the other hand, if you simplify the equation by cancelling part of the denominator before solving, you might lose a solution. This happens because you remove any value that makes the cancelled part equal to zero from your list of possible answers. For example, consider the equation:
+Por outro lado, se você simplificar a equação cancelando parte do denominador antes de resolver, poderá perder uma solução. Isso acontece porque você remove da sua lista de respostas possíveis qualquer valor que anule a parte cancelada. Por exemplo, considere a equação:
 
 \[\frac{x^2 - 4}{x - 2} = 0\]
 
-Cancelling the factor \((x-2)\) from both the numerator and denominator yields \(x + 2 = 0\), so \(x = -2\). The value \(x = 2\) is excluded from the domain since it causes the denominator to be zero. Therefore, the equation has exactly one solution, \(x = -2\). In this case, no root is lost, and the cancellation is valid because \(x = 2\) is not in the domain. However, the situation differs when the cancelled factor does not correspond to a domain restriction. For instance, consider:
+Cancelando o fator \((x-2)\) tanto no numerador quanto no denominador, obtém-se \(x + 2 = 0\), logo \(x = -2\). O valor \(x = 2\) é excluído do domínio, pois anula o denominador. Portanto, a equação tem exatamente uma solução, \(x = -2\). Nesse caso, nenhuma raiz é perdida, e o cancelamento é válido porque \(x = 2\) não pertence ao domínio. No entanto, a situação é diferente quando o fator cancelado não corresponde a uma restrição do domínio. Por exemplo, considere:
 
 \[x(x - 3) = 2(x - 3)\]
 
-Cancelling \((x - 3)\) from both sides results in \(x = 2\). However, \(x = 3\) also satisfies the original equation, as both sides equal zero when \(x = 3\), but this solution is lost through cancellation. Thus, the equation has two solutions, \(x_1 = 2\) and \(x_2 = 3\), while the incorrect simplification retains only one.
+Cancelando \((x - 3)\) de ambos os lados, obtém-se \(x = 2\). No entanto, \(x = 3\) também satisfaz a equação original, pois ambos os lados são iguais a zero quando \(x = 3\), mas essa solução é perdida com o cancelamento. Assim, a equação tem duas soluções, \(x_1 = 2\) e \(x_2 = 3\), enquanto a simplificação incorreta mantém apenas uma.

@@ -1,19 +1,19 @@
 {
   "concept": "alg.func.operations",
-  "setup": "The functions are \\(f(x) = [[f]]\\) and \\(g(x) = [[g]]\\), evaluated at \\(x = [[x]]\\).",
+  "setup": "As funções são \\(f(x) = [[f]]\\) e \\(g(x) = [[g]]\\), calculadas em \\(x = [[x]]\\).",
   "steps": [
     {
       "fact": "f_value",
-      "say": "Substituting the input gives \\(f([[x]]) = [[f_value]]\\)."
+      "say": "Substituindo o valor de entrada, obtemos \\(f([[x]]) = [[f_value]]\\)."
     },
     {
       "fact": "g_value",
-      "say": "The second function gives \\(g([[x]]) = [[g_value]]\\)."
+      "say": "A segunda função fornece \\(g([[x]]) = [[g_value]]\\)."
     },
     {
       "fact": "sum",
-      "say": "Combining the two values gives a sum of [[sum]], a difference of [[difference]] and a product of [[product]]."
+      "say": "Combinando os dois valores, obtemos uma soma de [[sum]], uma diferença de [[difference]] e um produto de [[product]]."
     }
   ],
-  "answer": "At \\(x = [[x]]\\), the sum is [[sum]], the difference is [[difference]] and the product is [[product]]."
+  "answer": "Em \\(x = [[x]]\\), a soma é [[sum]], a diferença é [[difference]] e o produto é [[product]]."
 }

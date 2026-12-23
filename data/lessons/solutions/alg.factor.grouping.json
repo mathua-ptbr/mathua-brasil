@@ -1,19 +1,19 @@
 {
   "concept": "alg.factor.grouping",
-  "setup": "You are factoring \\([[poly]]\\) by grouping.",
+  "setup": "Você está fatorando \\([[poly]]\\) por agrupamento.",
   "steps": [
     {
       "fact": "first_group",
-      "say": "The first two terms give \\([[first_group]]\\)."
+      "say": "Os dois primeiros termos dão \\([[first_group]]\\)."
     },
     {
       "fact": "second_group",
-      "say": "The last two terms give \\([[second_group]]\\)."
+      "say": "Os dois últimos termos dão \\([[second_group]]\\)."
     },
     {
       "fact": "binomial",
-      "say": "Both groups contain \\([[binomial]]\\), so the factorization is \\(([[binomial]])([[quadratic]])\\)."
+      "say": "Ambos os grupos contêm \\([[binomial]]\\), então a fatoração é \\(([[binomial]])([[quadratic]])\\)."
     }
   ],
-  "answer": "The shared binomial is \\([[binomial]]\\)."
+  "answer": "O binômio comum é \\([[binomial]]\\)."
 }

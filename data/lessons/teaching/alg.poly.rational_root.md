@@ -1,15 +1,15 @@
-# The Rational Root Theorem
+# O Teorema das Raízes Racionais
 
-**Rational root theorem:** every rational root of a polynomial with integer coefficients is a fraction whose numerator divides the constant term and whose denominator divides the leading coefficient.
+**Teorema das raízes racionais:** toda raiz racional de um polinômio com coeficientes inteiros é uma fração cujo numerador divide o termo constante e cujo denominador divide o coeficiente líder.
 
-## The candidates
+## Os candidatos
 
-The theorem narrows the search for rational roots to a finite list. Each candidate is a fraction formed from a divisor of the constant term over a divisor of the leading coefficient, in every combination and both signs. For a monic polynomial the denominator is always one, so the only rational roots possible are integer divisors of the constant term, which makes the list very short.
+O teorema restringe a busca por raízes racionais a uma lista finita. Cada candidato é uma fração formada por um divisor do termo constante sobre um divisor do coeficiente líder, em todas as combinações e com ambos os sinais. Para um polinômio mônico, o denominador é sempre um, de modo que as únicas raízes racionais possíveis são os divisores inteiros do termo constante, o que torna a lista bem curta.
 
-## Testing and reducing
+## Testar e reduzir
 
-Once the candidates are listed, each is tested by substitution or by synthetic division until one gives zero. Finding one root reduces the polynomial by that factor and lowers the degree, and the process repeats on the quotient. The theorem does not guarantee that a rational root exists; it only says that any rational root must come from the list, so a list with no successes means the roots are irrational or complex.
+Uma vez listados os candidatos, cada um é testado por substituição ou por divisão sintética até que um deles dê zero. Encontrar uma raiz reduz o polinômio por esse fator e diminui o grau, e o processo se repete no quociente. O teorema não garante que exista uma raiz racional; ele apenas afirma que qualquer raiz racional deve vir da lista, de modo que uma lista sem sucessos significa que as raízes são irracionais ou complexas.
 
-## Why the theorem works
+## Por que o teorema funciona
 
-Writing a rational root in lowest terms and substituting it into the polynomial, then multiplying through by the denominator's highest power, shows that the numerator must divide the constant term and the denominator must divide the leading coefficient. The argument is a divisibility count, not a computation, and it is why the theorem is a search tool rather than a solution method. For a monic polynomial the divisibility condition collapses to the integer divisors of the constant.
+Escrevendo uma raiz racional na forma irredutível e substituindo-a no polinômio, e em seguida multiplicando tudo pela maior potência do denominador, mostra-se que o numerador deve dividir o termo constante e o denominador deve dividir o coeficiente líder. O argumento é uma contagem de divisibilidade, não um cálculo, e é por isso que o teorema é uma ferramenta de busca e não um método de resolução. Para um polinômio mônico, a condição de divisibilidade se reduz aos divisores inteiros do termo constante.

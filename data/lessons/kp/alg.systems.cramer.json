@@ -1,29 +1,29 @@
 [
   {
-    "label": "Determinants as denominators",
-    "section": "Determinants as denominators",
+    "label": "Determinantes como denominadores",
+    "section": "Determinantes como denominadores",
     "subgoals": [
-      "Compute D as ad minus bc",
-      "Check the sign of D",
-      "State that D nonzero gives a unique solution"
+      "Calcular D como ad menos bc",
+      "Verificar o sinal de D",
+      "Afirmar que D diferente de zero fornece uma solução única"
     ]
   },
   {
-    "label": "Building the two numerators",
-    "section": "Building the two numerators",
+    "label": "Construindo os dois numeradores",
+    "section": "Construindo os dois numeradores",
     "subgoals": [
-      "Replace the x column for Dx",
-      "Replace the y column for Dy",
-      "Divide each numerator by D"
+      "Substituir a coluna de x para obter Dx",
+      "Substituir a coluna de y para obter Dy",
+      "Dividir cada numerador por D"
     ]
   },
   {
-    "label": "Singular systems",
-    "section": "Singular systems",
+    "label": "Sistemas singulares",
+    "section": "Sistemas singulares",
     "subgoals": [
-      "Read D equals zero as no unique solution",
-      "Substitute to detect a contradiction",
-      "Substitute to detect an identity"
+      "Interpretar D igual a zero como ausência de solução única",
+      "Substituir para detectar uma contradição",
+      "Substituir para detectar uma identidade"
     ]
   }
 ]

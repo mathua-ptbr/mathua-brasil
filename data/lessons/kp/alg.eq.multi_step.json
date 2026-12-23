@@ -1,29 +1,29 @@
 [
   {
-    "label": "What are equations",
-    "section": "What are equations",
+    "label": "O que são equações",
+    "section": "O que são equações",
     "subgoals": [
-      "Identify an equation",
-      "Recognize the unknown",
-      "Prepare to solve"
+      "Identificar uma equação",
+      "Reconhecer a incógnita",
+      "Preparar-se para resolver"
     ]
   },
   {
-    "label": "Solution to an equation",
-    "section": "The solution to an equation",
+    "label": "Solução de uma equação",
+    "section": "A solução de uma equação",
     "subgoals": [
-      "Apply equivalent operations",
-      "Isolate the variable",
-      "State the solution"
+      "Aplicar operações equivalentes",
+      "Isolar a variável",
+      "Enunciar a solução"
     ]
   },
   {
-    "label": "Equivalent equations",
-    "section": "Equivalent equations and admissible operations",
+    "label": "Equações equivalentes",
+    "section": "Equações equivalentes e operações admissíveis",
     "subgoals": [
-      "Add or subtract both sides",
-      "Multiply or divide both sides",
-      "Preserve equivalence"
+      "Somar ou subtrair em ambos os lados",
+      "Multiplicar ou dividir ambos os lados",
+      "Preservar a equivalência"
     ]
   }
 ]

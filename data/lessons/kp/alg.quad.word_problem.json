@@ -1,29 +1,29 @@
 [
   {
-    "label": "Name the width",
-    "section": "Name the width",
+    "label": "Nomeie a largura",
+    "section": "Nomeie a largura",
     "subgoals": [
-      "Let w be the width",
-      "Translate the length into an expression",
-      "Multiply the two sides for the area"
+      "Seja w a largura",
+      "Traduza o comprimento para uma expressão",
+      "Multiplique os dois lados para obter a área"
     ]
   },
   {
-    "label": "Build the equation",
-    "section": "Build the equation",
+    "label": "Monte a equação",
+    "section": "Monte a equação",
     "subgoals": [
-      "Expand the product",
-      "Move the area to the left",
-      "Solve by factoring or the formula"
+      "Desenvolva o produto",
+      "Passe a área para o lado esquerdo",
+      "Resolva por fatoração ou pela fórmula"
     ]
   },
   {
-    "label": "Reject the negative root",
-    "section": "Reject the negative root",
+    "label": "Rejeite a raiz negativa",
+    "section": "Rejeite a raiz negativa",
     "subgoals": [
-      "Notice the roots have opposite signs",
-      "Keep the positive width",
-      "Check the area from the answer"
+      "Observe que as raízes têm sinais opostos",
+      "Mantenha a largura positiva",
+      "Confira a área a partir da resposta"
     ]
   }
 ]

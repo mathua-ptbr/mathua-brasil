@@ -1,41 +1,41 @@
-> Content sourced from [Algebrica](https://algebrica.org/rational-inequalities/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/rational-inequalities/), CC BY-NC 4.0
 
-# Rational Inequalities
+# Inequações racionais
 
-## Introduction
+## Introdução
 
-A rational inequality is an inequality that involves at least one rational expression, that is, a ratio in which both the numerator and the denominator are [polynomials](<../polynomials>). The natural domain of such an expression is the set of all real numbers for which the denominator does not vanish; any value of \(x\) that makes the denominator equal to zero is excluded from the domain and cannot belong to the solution set. Every rational inequality can be reduced to one of the following canonical forms.
+Uma inequação racional é uma inequação que envolve pelo menos uma expressão racional, isto é, uma razão em que tanto o numerador quanto o denominador são [polinômios](<../polynomials>). O domínio natural de tal expressão é o conjunto de todos os números reais para os quais o denominador não se anula; qualquer valor de \(x\) que torne o denominador igual a zero é excluído do domínio e não pode pertencer ao conjunto solução. Toda inequação racional pode ser reduzida a uma das seguintes formas canônicas.
 
 \[\frac{P(x)}{Q(x)} > 0 \qquad \frac{P(x)}{Q(x)} \geq 0\] \[\frac{P(x)}{Q(x)} < 0 \qquad \frac{P(x)}{Q(x)} \leq 0\]
 
-In each case, \(P(x)\) and \(Q(x)\) are polynomials with real coefficients, and the expression on the left-hand side is defined only where \(Q(x) \neq 0\). These inequalities take their name from the notion of a rational function, in the same way that [rational equations](<../rational-equations>) do. All four forms are handled by the same method, as illustrated in the examples below.
+Em cada caso, \(P(x)\) e \(Q(x)\) são polinômios com coeficientes reais, e a expressão do lado esquerdo está definida apenas onde \(Q(x) \neq 0\). Essas inequações recebem esse nome a partir da noção de função racional, da mesma forma que as [equações racionais](<../rational-equations>). Todas as quatro formas são resolvidas pelo mesmo método, como ilustrado nos exemplos a seguir.
 
 
-Solving a rational inequality means finding all values of \(x\) in the natural domain of the expression for which the inequality holds. The standard approach proceeds through the following steps.
+Resolver uma inequação racional significa encontrar todos os valores de \(x\) no domínio natural da expressão para os quais a inequação é verdadeira. A abordagem padrão segue os passos a seguir.
 
-  * The first step is to rewrite the inequality so that all terms appear on the left-hand side and the right-hand side is zero, thereby reducing the problem to one of the canonical forms above. This allows one to study the sign of a single rational expression rather than comparing two separate expressions.
-  * The second step is to determine the natural [domain](<../determining-the-domain-of-a-function/>) of the rational expression by identifying all values of \(x\) for which the denominator vanishes. These values must be excluded from the solution set regardless of the inequality symbol.
-  * The third step is to find the zeros of the numerator and the zeros of the denominator separately. These critical points, taken together, partition the real line into open intervals on which the rational expression maintains a constant sign, since the sign of a ratio can change only where the numerator or the denominator equals zero.
-  * The fourth step is to construct a [sign chart](<../sign-analysis-in-inequalities/>), recording the sign of the numerator and the sign of the denominator in each interval, and then determining the sign of the ratio by the standard rule: the ratio is positive when numerator and denominator share the same sign, and negative when they have opposite signs.
-  * The fifth step is to collect the intervals where the sign of the expression is consistent with the original inequality, taking care to include the zeros of the numerator if and only if the inequality is non-strict, and to exclude in every case the zeros of the denominator.
-
-
-##### The key observation underlying this method is that a rational expression \(P(x)/Q(x)\) can change sign only at a zero of \(P(x)\) or at a zero of \(Q(x)\). Between any two consecutive critical points, the expression is either strictly positive or strictly negative throughout, which makes it sufficient to test a single representative value in each interval.
-
-## Multiplicity and sign changes
-
-The multiplicity of each zero is crucial in determining how the sign of a rational expression changes across its critical points. A zero of odd multiplicity, whether located in the numerator or denominator, causes the expression to change sign as \(x\) crosses that point. The expression is positive on one side and negative on the other.
-
-In contrast, a zero of even multiplicity does not produce a sign change. The expression maintains the same sign on both sides of that point because the corresponding factor contributes an even power, which does not change sign in a neighbourhood of the zero.
-
-This behaviour must be explicitly considered when constructing the sign chart. Treating all critical points as sign-change points, regardless of multiplicity, is a common error that yields incorrect solution sets when repeated factors appear in the numerator or denominator.
+  * O primeiro passo é reescrever a inequação de modo que todos os termos apareçam no lado esquerdo e o lado direito seja zero, reduzindo assim o problema a uma das formas canônicas acima. Isso permite estudar o sinal de uma única expressão racional em vez de comparar duas expressões separadas.
+  * O segundo passo é determinar o [domínio](<../determining-the-domain-of-a-function/>) natural da expressão racional, identificando todos os valores de \(x\) para os quais o denominador se anula. Esses valores devem ser excluídos do conjunto solução, independentemente do símbolo da inequação.
+  * O terceiro passo é encontrar os zeros do numerador e os zeros do denominador separadamente. Esses pontos críticos, tomados em conjunto, dividem a reta real em intervalos abertos nos quais a expressão racional mantém sinal constante, pois o sinal de uma razão só pode mudar onde o numerador ou o denominador se anula.
+  * O quarto passo é construir um [quadro de sinais](<../sign-analysis-in-inequalities/>), registrando o sinal do numerador e o sinal do denominador em cada intervalo, e então determinar o sinal da razão pela regra padrão: a razão é positiva quando numerador e denominador têm o mesmo sinal, e negativa quando têm sinais opostos.
+  * O quinto passo é reunir os intervalos em que o sinal da expressão é compatível com a inequação original, tomando o cuidado de incluir os zeros do numerador se e somente se a inequação for não estrita, e de excluir em todos os casos os zeros do denominador.
 
 
-Consider the following inequality, which demonstrates the effect of even multiplicity on the sign chart.
+##### A observação fundamental que sustenta esse método é que uma expressão racional \(P(x)/Q(x)\) só pode mudar de sinal em um zero de \(P(x)\) ou em um zero de \(Q(x)\). Entre dois pontos críticos consecutivos quaisquer, a expressão é estritamente positiva ou estritamente negativa em todo o intervalo, o que torna suficiente testar um único valor representativo em cada intervalo.
+
+## Multiplicidade e mudanças de sinal
+
+A multiplicidade de cada zero é crucial para determinar como o sinal de uma expressão racional muda ao atravessar seus pontos críticos. Um zero de multiplicidade ímpar, esteja ele no numerador ou no denominador, faz a expressão mudar de sinal quando \(x\) atravessa esse ponto. A expressão é positiva de um lado e negativa do outro.
+
+Em contrapartida, um zero de multiplicidade par não produz mudança de sinal. A expressão mantém o mesmo sinal em ambos os lados desse ponto, porque o fator correspondente contribui com uma potência par, que não muda de sinal em uma vizinhança do zero.
+
+Esse comportamento deve ser considerado explicitamente ao construir o quadro de sinais. Tratar todos os pontos críticos como pontos de mudança de sinal, independentemente da multiplicidade, é um erro comum que produz conjuntos solução incorretos quando fatores repetidos aparecem no numerador ou no denominador.
+
+
+Considere a seguinte inequação, que demonstra o efeito da multiplicidade par no quadro de sinais.
 
 \[\frac{(x-1)^2}{x-3} \geq 0\]
 
-The denominator vanishes at \(x = 3\), which must therefore be excluded from the solution set regardless of the inequality symbol, since the expression is undefined at that point. The natural domain is thus the set of all real numbers with \(x \neq 3\). The numerator vanishes at \(x = 1\), which is a zero of multiplicity two. The critical points are \(x = 1\) and \(x = 3\), and they partition the real line into three intervals.
+O denominador se anula em \(x = 3\), que deve, portanto, ser excluído do conjunto solução independentemente do símbolo da inequação, pois a expressão é indefinida nesse ponto. O domínio natural é, assim, o conjunto de todos os números reais com \(x \neq 3\). O numerador se anula em \(x = 1\), que é um zero de multiplicidade dois. Os pontos críticos são \(x = 1\) e \(x = 3\), e eles dividem a reta real em três intervalos.
 
 | | \[1\]| \[3\]  
 ---|---|---|---  
@@ -43,35 +43,35 @@ The denominator vanishes at \(x = 3\), which must therefore be excluded from the
 \[x - 3 \geq 0\]| \(\boldsymbol{-}\)| \(\boldsymbol{-}\)| \(\boldsymbol{+}\)  
 \[\frac{(x-1)^2}{x-3} \geq 0\]| \(\boldsymbol{-}\)| \(\boldsymbol{-}\)| \(\boldsymbol{+}\)  
   
-Since \((x-1)^2\) is non-negative for all real \(x\) and equals zero only at \(x = 1\), it does not change sign as \(x\) crosses \(x = 1\). The sign of the entire expression is therefore determined solely by the sign of the denominator \(x - 3\).
+Como \((x-1)^2\) é não negativo para todo \(x\) real e é igual a zero apenas em \(x = 1\), ele não muda de sinal quando \(x\) atravessa \(x = 1\). O sinal de toda a expressão é, portanto, determinado unicamente pelo sinal do denominador \(x - 3\).
 
-The expression is non-negative when \(x > 3\), and it equals zero at \(x = 1\). The point \(x = 3\) is excluded from the solution set because it does not belong to the natural domain of the expression. The solution set is as follows.
+A expressão é não negativa quando \(x > 3\), e é igual a zero em \(x = 1\). O ponto \(x = 3\) é excluído do conjunto solução porque não pertence ao domínio natural da expressão. O conjunto solução é o seguinte.
 
 \[\\{1\\} \cup (3, +\infty)\]
 
-The point \(x = 1\) appears as an isolated point in the solution set, a consequence of the even multiplicity of the corresponding zero.
+O ponto \(x = 1\) aparece como um ponto isolado no conjunto solução, uma consequência da multiplicidade par do zero correspondente.
 
-## Structure of the solution set
+## Estrutura do conjunto solução
 
-The solution set of a rational inequality is always a union of intervals of the real line, possibly supplemented by isolated points. Each interval in the solution set is bounded by critical points, and its endpoints are either zeros of the numerator, which may be included if the inequality is non-strict, or zeros of the denominator, which are always excluded. When a zero of even multiplicity appears in the numerator, it contributes an isolated point to the solution set rather than an interval, as discussed in the preceding section on multiplicity and sign changes.
+O conjunto solução de uma inequação racional é sempre uma união de intervalos da reta real, possivelmente complementada por pontos isolados. Cada intervalo do conjunto solução é limitado por pontos críticos, e suas extremidades são zeros do numerador, que podem ser incluídos se a inequação for não estrita, ou zeros do denominador, que são sempre excluídos. Quando um zero de multiplicidade par aparece no numerador, ele contribui com um ponto isolado para o conjunto solução, em vez de um intervalo, como discutido na seção anterior sobre multiplicidade e mudanças de sinal.
 
-To make this concrete, consider a rational expression with critical points at \(x = 1\), \(x = 2\), and \(x = 4\), where \(x = 2\) is a zero of the denominator. If the sign chart shows that the expression is non-negative on \([1, 2)\) and on \((2, 4]\), the solution set is the following.
+Para tornar isso concreto, considere uma expressão racional com pontos críticos em \(x = 1\), \(x = 2\) e \(x = 4\), em que \(x = 2\) é um zero do denominador. Se o quadro de sinais mostra que a expressão é não negativa em \([1, 2)\) e em \((2, 4]\), o conjunto solução é o seguinte.
 
 \[[1, 2) \;\cup\; (2, 4]\]
 
-The point \(x = 2\) is absent from both intervals because it does not belong to the natural domain of the expression, even though the adjacent intervals extend up to it from both sides.
+O ponto \(x = 2\) está ausente de ambos os intervalos porque não pertence ao domínio natural da expressão, ainda que os intervalos adjacentes se estendam até ele por ambos os lados.
 
-## Example 1
+## Exemplo 1
 
-Determine the values of \(x\) that satisfy the following inequality.
+Determine os valores de \(x\) que satisfazem a seguinte inequação.
 
 \[\frac{x - 1}{2 - x} < 0 \]
 
-The inequality is already in canonical form. The denominator \(2 - x\) vanishes at \(x = 2\), so this value must be excluded from the solution set. The natural domain of the expression is the following.
+A inequação já está na forma canônica. O denominador \(2 - x\) se anula em \(x = 2\), então esse valor deve ser excluído do conjunto solução. O domínio natural da expressão é o seguinte.
 
 \[D = \lbrace x \in \mathbb{R} : x \neq 2 \rbrace \]
 
-To determine the intervals where the inequality is satisfied, we use the fact that a rational expression is negative exactly when the numerator and the denominator have opposite signs. The numerator \(x - 1\) is negative when \(x < 1\), while the denominator \(2 - x\) is negative when \(x > 2\). By constructing the [sign chart](<../sign-analysis-in-inequalities/>), we obtain:
+Para determinar os intervalos em que a inequação é satisfeita, usamos o fato de que uma expressão racional é negativa exatamente quando o numerador e o denominador têm sinais opostos. O numerador \(x - 1\) é negativo quando \(x < 1\), enquanto o denominador \(2 - x\) é negativo quando \(x > 2\). Construindo o [quadro de sinais](<../sign-analysis-in-inequalities/>), obtemos:
 
 | | \[1\]| \[2\]  
 ---|---|---|---  
@@ -79,25 +79,25 @@ To determine the intervals where the inequality is satisfied, we use the fact th
 \[2 - x \lt 0 \]| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)  
 \[\frac{x-1}{2-x} \lt 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)  
   
-From the sign chart, the expression is negative on the intervals \(x < 1\) and \(x > 2\). Since the inequality is strict, the endpoints are excluded, and the solution set is the following:
+Pelo quadro de sinais, a expressão é negativa nos intervalos \(x < 1\) e \(x > 2\). Como a inequação é estrita, as extremidades são excluídas, e o conjunto solução é o seguinte:
 
 \[(-\infty,\, 1) \;\cup\; (2,\, +\infty) \]
 
-## Example 2
+## Exemplo 2
 
-Determine the values of \(x\) that satisfy the following inequality.
+Determine os valores de \(x\) que satisfazem a seguinte inequação.
 
 \[\frac{x - 1}{x^2 - 5x + 6} \geq 0 \]
 
-The denominator is a quadratic polynomial whose zeros are found by solving the associated [quadratic equation](<../quadratic-equations/>). The polynomial [factors](<../factoring-quadratic-equations/>) as follows.
+O denominador é um polinômio do 2º grau cujos zeros são encontrados resolvendo a [equação do 2º grau](<../quadratic-equations/>) associada. O polinômio [se fatora](<../factoring-quadratic-equations/>) da seguinte forma.
 
 \[(x-3)(x-2) = 0\]
 
-This gives \(x = 2\) and \(x = 3\), which are the values that make the denominator zero and must therefore be excluded from the solution set. The natural domain is the following.
+Isso dá \(x = 2\) e \(x = 3\), que são os valores que anulam o denominador e devem, portanto, ser excluídos do conjunto solução. O domínio natural é o seguinte.
 
 \[D = \lbrace \, x \in \mathbb{R} : x \neq 2, \, x \neq 3 \,\rbrace \]
 
-The numerator vanishes at \(x = 1\), which together with \(x = 2\) and \(x = 3\) gives three critical points partitioning the real line into four open intervals. We now represent their signs on a [sign chart](<../sign-analysis-in-inequalities/>):
+O numerador se anula em \(x = 1\), o que, junto com \(x = 2\) e \(x = 3\), dá três pontos críticos que dividem a reta real em quatro intervalos abertos. Representamos agora seus sinais em um [quadro de sinais](<../sign-analysis-in-inequalities/>):
 
 | | \[1 \]| \[2 \]| \[3 \]  
 ---|---|---|---|---  
@@ -105,41 +105,41 @@ The numerator vanishes at \(x = 1\), which together with \(x = 2\) and \(x = 3\)
 \[x^2 - 5x + 6 \geq 0 \]| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
 \[\frac{x - 1}{x^2 - 5x + 6} \geq 0\]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
   
-From the sign chart, the expression is non-negative on the interval \(1 \leq x < 2\) and on the interval \(x > 3\). The endpoints \(x = 2\) and \(x = 3\) are excluded because they do not belong to the natural domain, while \(x = 1\) is included because the inequality is non-strict and the numerator vanishes there.
+Pelo quadro de sinais, a expressão é não negativa no intervalo \(1 \leq x < 2\) e no intervalo \(x > 3\). As extremidades \(x = 2\) e \(x = 3\) são excluídas porque não pertencem ao domínio natural, enquanto \(x = 1\) é incluído porque a inequação é não estrita e o numerador se anula nesse ponto.
 
-The solution set is the following:
+O conjunto solução é o seguinte:
 
 \[[1, 2) \;\cup\; (3, +\infty) \]
 
-## Reduction to canonical form
+## Redução à forma canônica
 
-The method described above assumes that the inequality is already in canonical form, with a single rational expression on the left-hand side and zero on the right. In practice, inequalities do not always appear in this form. A common case is one in which a rational expression appears on both sides, such as the following.
+O método descrito acima pressupõe que a inequação já está na forma canônica, com uma única expressão racional no lado esquerdo e zero no lado direito. Na prática, as inequações nem sempre aparecem nessa forma. Um caso comum é aquele em que uma expressão racional aparece em ambos os lados, como a seguinte.
 
 \[\frac{2x + 1}{x - 3} \geq \frac{1}{x + 1}\]
 
-The correct approach is to move all terms to the left-hand side and combine them into a single rational expression. Subtracting the right-hand side from both sides gives the following.
+A abordagem correta é mover todos os termos para o lado esquerdo e combiná-los em uma única expressão racional. Subtraindo o lado direito de ambos os lados, obtemos o seguinte.
 
 \[\frac{2x + 1}{x - 3} - \frac{1}{x + 1} \geq 0\]
 
-The two fractions are then combined over a common denominator.
+As duas frações são então combinadas sobre um denominador comum.
 
 \[\frac{(2x + 1)(x + 1) - (x - 3)}{(x - 3)(x + 1)} \geq 0\]
 
-Expanding the numerator yields the following.
+Expandindo o numerador, obtemos o seguinte.
 
 \[\frac{2x^2 + 3x + 1 - x + 3}{(x - 3)(x + 1)} \geq 0\]
 
-which simplifies to the following.
+que se simplifica para o seguinte.
 
 \[\frac{2x^2 + 2x + 4}{(x - 3)(x + 1)} \geq 0\]
 
-The numerator \(2x^2 + 2x + 4\) can be written as \(2(x^2 + x + 2)\). The discriminant of \(x^2 + x + 2\) is \(\Delta = 1 - 8 = -7 < 0\), so the quadratic has [no real roots](<../quadratic-equations-with-complex-solutions/>) and is strictly positive for all real \(x\). The sign of the entire expression is therefore determined solely by the sign of the denominator \((x-3)(x+1)\), which is positive when \(x < -1\) or \(x > 3\). Since the numerator is never zero, neither endpoint can be included, and the solution set is the following.
+O numerador \(2x^2 + 2x + 4\) pode ser escrito como \(2(x^2 + x + 2)\). O discriminante de \(x^2 + x + 2\) é \(\Delta = 1 - 8 = -7 < 0\), então o polinômio do 2º grau [não tem raízes reais](<../quadratic-equations-with-complex-solutions/>) e é estritamente positivo para todo \(x\) real. O sinal de toda a expressão é, portanto, determinado unicamente pelo sinal do denominador \((x-3)(x+1)\), que é positivo quando \(x < -1\) ou \(x > 3\). Como o numerador nunca é zero, nenhuma das extremidades pode ser incluída, e o conjunto solução é o seguinte.
 
 \[(-\infty, -1) \;\cup\; (3, +\infty) \]
 
-A common error in this type of problem is to multiply both sides of the original inequality by \(x - 3\) or \(x + 1\) without accounting for the sign of those factors. Since the sign of a linear expression depends on \(x\), such a multiplication would require a case analysis and is more error-prone than the reduction to canonical form illustrated above.
+Um erro comum nesse tipo de problema é multiplicar ambos os lados da inequação original por \(x - 3\) ou \(x + 1\) sem levar em conta o sinal desses fatores. Como o sinal de uma expressão linear depende de \(x\), tal multiplicação exigiria uma análise de casos e é mais sujeita a erros do que a redução à forma canônica ilustrada acima.
 
-## Selected references
+## Referências selecionadas
 
   * **University of Rhode Island, L. Barnes**. [Solving Polynomial and Rational Inequalities](https://www.math.uri.edu/~lbarnes/classes/2019-2020/spring/Inequality%20Lecture%20Notes.pdf)
   * **Florida State University, P. Kirby**. [Solving Polynomial and Rational Inequalities](https://www.math.fsu.edu/~pkirby/mac1140/5_4Inequalities.pdf)

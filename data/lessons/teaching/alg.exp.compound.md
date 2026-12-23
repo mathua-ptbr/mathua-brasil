@@ -1,15 +1,15 @@
-# Compound Interest
+# Juros compostos
 
-**Compound interest:** interest calculated on the principal and on the interest already earned, so the balance is multiplied by the same factor once per period.
+**Juros compostos:** juros calculados sobre o capital inicial e sobre os juros já acumulados, de modo que o saldo é multiplicado pelo mesmo fator uma vez por período.
 
-## The formula and its parts
+## A fórmula e suas partes
 
-The balance after a number of periods is the principal multiplied by one plus the interest rate per period raised to the number of periods. The principal is the starting amount, the rate is the fraction earned each period, and the exponent counts the periods, so the formula is a single multiplication repeated as many times as interest is applied. Reading the rate as a fraction, not a percentage, is the step that most often trips up a first attempt.
+O saldo após um número de períodos é o capital inicial multiplicado por um mais a taxa de juros por período elevado ao número de períodos. O capital inicial é o valor de partida, a taxa é a fração acumulada em cada período, e o expoente conta os períodos, de modo que a fórmula é uma única multiplicação repetida tantas vezes quantas forem as aplicações de juros. Ler a taxa como fração, e não como porcentagem, é o passo que mais costuma atrapalhar uma primeira tentativa.
 
-## Compounding more often
+## Capitalização mais frequente
 
-When interest is compounded more than once a year, the annual rate is divided by the number of periods and the exponent is multiplied by the same number. More frequent compounding yields slightly more because each sub-period earns interest on interest sooner. The limit of ever more frequent compounding is continuous growth, which replaces the repeated factor by an exponential with the rate in the exponent.
+Quando os juros são capitalizados mais de uma vez ao ano, a taxa anual é dividida pelo número de períodos e o expoente é multiplicado pelo mesmo número. Uma capitalização mais frequente rende um pouco mais porque cada subperíodo rende juros sobre juros mais cedo. O limite de uma capitalização cada vez mais frequente é o crescimento contínuo, que substitui o fator repetido por uma exponencial com a taxa no expoente.
 
-## Working an example
+## Resolvendo um exemplo
 
-A principal of one thousand at five percent compounded yearly for three years multiplies by the growth factor three times, giving a balance slightly above one thousand one hundred and fifty-seven. The arithmetic is one power and one multiplication, and the result is rounded to the nearer cent because money is counted in cents. Comparing the balance with the simple-interest value shows the amount the interest on interest has added.
+Um capital inicial de mil a cinco por cento capitalizado anualmente por três anos é multiplicado pelo fator de crescimento três vezes, resultando em um saldo um pouco acima de mil cento e cinquenta e sete. A aritmética é uma potência e uma multiplicação, e o resultado é arredondado para o centavo mais próximo porque o dinheiro é contado em centavos. Comparar o saldo com o valor dos juros simples mostra quanto os juros sobre juros acrescentaram.

@@ -1,15 +1,15 @@
-# Sigma Notation
+# Notação sigma
 
-**Sigma notation:** a compact way to write a sum, with an index that runs from a lower limit to an upper limit and a term that depends on the index.
+**Notação sigma:** uma forma compacta de escrever uma soma, com um índice que varia de um limite inferior a um limite superior e um termo que depende do índice.
 
-## Reading the notation
+## Lendo a notação
 
-The capital sigma stands for a sum. Below it sits the index and its starting value, above it the final value, and to the right the term to be added as the index runs through the integers in between. Expanding the notation is a matter of substituting each integer in turn and adding the results. The index is a dummy: it disappears from the final value, and renaming it changes nothing.
+O sigma maiúsculo representa uma soma. Abaixo dele fica o índice e seu valor inicial, acima dele o valor final, e à direita o termo a ser somado conforme o índice percorre os números inteiros intermediários. Expandir a notação é uma questão de substituir cada número inteiro, um a um, e somar os resultados. O índice é um símbolo auxiliar: ele desaparece do valor final, e renomeá-lo não muda nada.
 
-## Sums of simple terms
+## Somas de termos simples
 
-Two sums recur often enough to be worth memorising: the sum of the first n integers is n times n plus one over two, and the sum of a constant n times is just the constant times n. A sum of a linear term splits into a constant multiple of the first sum plus a constant multiple of the second, using the distributive law across the sum. This turns most textbook sums into a short arithmetic exercise.
+Duas somas se repetem com frequência suficiente para valer a pena memorizá-las: a soma dos primeiros n números inteiros é n vezes n mais um sobre dois, e a soma de uma constante n vezes é apenas a constante vezes n. Uma soma de um termo linear se decompõe em um múltiplo constante da primeira soma mais um múltiplo constante da segunda, usando a propriedade distributiva ao longo da soma. Isso transforma a maioria das somas de livros didáticos em um curto exercício de aritmética.
 
-## Changing the index
+## Mudando o índice
 
-Reindexing shifts where the sum starts and adjusts the term so the total is unchanged, which is useful when a formula assumes the index starts at one. Pulling a constant factor out of the sigma and splitting a sum into two are the other two manipulations worth knowing. Each is justified by the commutativity of addition and leaves the value untouched.
+Reindexar desloca o ponto onde a soma começa e ajusta o termo para que o total permaneça inalterado, o que é útil quando uma fórmula supõe que o índice começa em um. Colocar um fator constante em evidência fora do sigma e dividir uma soma em duas são as outras duas manipulações que vale a pena conhecer. Cada uma é justificada pela comutatividade da adição e deixa o valor inalterado.

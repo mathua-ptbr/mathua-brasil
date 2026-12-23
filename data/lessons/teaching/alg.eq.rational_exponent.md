@@ -1,13 +1,13 @@
-# Equations with Rational Exponents
+# Equações com Expoentes Racionais
 
-## Rational Powers
+## Potências Racionais
 
-An equation with a rational exponent has the unknown inside a power such as x^(m/n). The exponent means the nth root of the mth power, so the equation can be rewritten with a radical. Solving usually means isolating the power and then raising both sides to the reciprocal n/m. For example, x^(2/3) = 4 is solved by raising both sides to the 3/2 power, giving x = 4^(3/2) = 8.
+Uma equação com expoente racional tem a incógnita dentro de uma potência como x^(m/n). O expoente significa a raiz enésima da m-ésima potência, então a equação pode ser reescrita com um radical. Resolver geralmente significa isolar a potência e depois elevar ambos os lados ao inverso n/m. Por exemplo, x^(2/3) = 4 é resolvida elevando ambos os lados à potência 3/2, o que dá x = 4^(3/2) = 8.
 
-## Solving by Raising
+## Resolução por Elevação
 
-The parity of the denominator controls the domain. An even denominator means an even root, which is only defined for nonnegative radicands when the result is real. An odd denominator allows negative radicands. Raising both sides to an even power can introduce solutions that do not satisfy the original equation, so every candidate must be checked. Raising to an odd power is reversible and does not create that particular problem.
+A paridade do denominador controla o domínio. Um denominador par significa uma raiz par, que só está definida para radicandos não negativos quando o resultado é real. Um denominador ímpar permite radicandos negativos. Elevar ambos os lados a uma potência par pode introduzir soluções que não satisfazem a equação original, então cada candidato deve ser verificado. Elevar a uma potência ímpar é reversível e não cria esse problema específico.
 
-## Checking Solutions
+## Verificação das Soluções
 
-When the exponent is negative, first rewrite the expression as a reciprocal, then solve the positive-exponent equation. When the equation has two terms with rational powers, substituting a new variable for the root can reduce it to a quadratic. The final answer should list only the values that survive the check and should state the solution set explicitly, because an equation with an even root may have no real solution at all.
+Quando o expoente é negativo, primeiro reescreva a expressão como um inverso e depois resolva a equação com expoente positivo. Quando a equação tem dois termos com potências racionais, substituir a raiz por uma nova variável pode reduzi-la a uma equação do 2º grau. A resposta final deve listar apenas os valores que passam na verificação e deve indicar o conjunto solução explicitamente, porque uma equação com raiz par pode não ter solução real alguma.

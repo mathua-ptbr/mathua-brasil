@@ -1,27 +1,27 @@
-# Graphs of inverse functions
+# Gráficos de funções inversas
 
-An inverse function undoes another function. On a graph the relationship is geometric: the graph of \(f^{-1}\) is the reflection of the graph of \(f\) across the line \(y = x\). Every point on one graph has a mirror point on the other.
+Uma função inversa desfaz outra função. Em um gráfico, a relação é geométrica: o gráfico de \(f^{-1}\) é a reflexão do gráfico de \(f\) em relação à reta \(y = x\). Cada ponto de um gráfico tem um ponto espelhado no outro.
 
-## Swapping the coordinates
+## Trocando as coordenadas
 
-If the graph of \(f\) contains the point \((a, b)\), then \(f(a) = b\). Applying the inverse reverses that step, so \(f^{-1}(b) = a\). The point \((b, a)\) therefore lies on the graph of \(f^{-1}\).
+Se o gráfico de \(f\) contém o ponto \((a, b)\), então \(f(a) = b\). Aplicar a inversa reverte esse passo, logo \(f^{-1}(b) = a\). Portanto, o ponto \((b, a)\) pertence ao gráfico de \(f^{-1}\).
 
-The rule is exactly a swap. The input and the output exchange roles, and nothing else changes. A point on the diagonal, where the two coordinates are equal, stays where it is under reflection.
+A regra é exatamente uma troca. A entrada e a saída trocam de papel, e nada mais muda. Um ponto sobre a diagonal, em que as duas coordenadas são iguais, permanece onde está sob a reflexão.
 
-This is why the inverse is read backwards. A question that gives \(f^{-1}(5) = 2\) is telling you that \(f(2) = 5\), even though the original function was never written down.
+É por isso que a inversa é lida ao contrário. Uma questão que fornece \(f^{-1}(5) = 2\) está dizendo que \(f(2) = 5\), mesmo que a função original nunca tenha sido escrita.
 
-## Reading the inverse backwards
+## Lendo a inversa ao contrário
 
-The same swap answers questions in the other direction. If the graph of \(f^{-1}\) contains \((a, b)\), then the graph of \(f\) contains \((b, a)\). So \(f(b) = a\) and \(f^{-1}(a) = b\).
+A mesma troca responde a perguntas na outra direção. Se o gráfico de \(f^{-1}\) contém \((a, b)\), então o gráfico de \(f\) contém \((b, a)\). Assim, \(f(b) = a\) e \(f^{-1}(a) = b\).
 
-A learner who confuses the two functions can check one pair of points. If the pair satisfies the original function, the inverse pair must satisfy the reflected version, and the coordinates have to be reversed.
+Um estudante que confunde as duas funções pode verificar um par de pontos. Se o par satisfaz a função original, o par da inversa deve satisfazer a versão refletida, e as coordenadas precisam estar invertidas.
 
-The domain and range exchange as well. The domain of \(f^{-1}\) is the range of \(f\), and the range of \(f^{-1}\) is the domain of \(f\). A value that never appears as an output of \(f\) cannot be an input to \(f^{-1}\).
+O domínio e a imagem também se trocam. O domínio de \(f^{-1}\) é a imagem de \(f\), e a imagem de \(f^{-1}\) é o domínio de \(f\). Um valor que nunca aparece como saída de \(f\) não pode ser entrada de \(f^{-1}\).
 
-## The inverse of a line
+## A inversa de uma reta
 
-A line of slope 1 has the form \(f(x) = x + c\). Its inverse is \(f^{-1}(x) = x - c\), because adding \(c\) and then subtracting \(c\) returns the original input.
+Uma reta de coeficiente angular 1 tem a forma \(f(x) = x + c\). Sua inversa é \(f^{-1}(x) = x - c\), porque somar \(c\) e depois subtrair \(c\) retorna a entrada original.
 
-If the line passes through \((a, b)\), then \(b = a + c\), so \(c = b - a\). The inverse is \(f^{-1}(x) = x - (b - a)\), and its y-intercept is \(a - b\).
+Se a reta passa por \((a, b)\), então \(b = a + c\), logo \(c = b - a\). A inversa é \(f^{-1}(x) = x - (b - a)\), e seu coeficiente linear é \(a - b\).
 
-The reflection picture confirms the result. The original line crosses the y-axis at \(b\), and the reflected line crosses the y-axis at the reflected intercept. For a line of slope 1 the two intercepts are opposites once the shift is taken into account.
+A figura da reflexão confirma o resultado. A reta original cruza o eixo y em \(b\), e a reta refletida cruza o eixo y na interseção refletida. Para uma reta de coeficiente angular 1, as duas interseções com o eixo y são opostas depois de considerada a translação.

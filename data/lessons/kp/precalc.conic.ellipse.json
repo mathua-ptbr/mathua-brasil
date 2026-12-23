@@ -1,7 +1,7 @@
 [
   {
     "label": "Introduction to conic sections",
-    "section": "Introduction to conic sections",
+    "section": "Introdução às cônicas",
     "subgoals": [
       "Collect the six terms into f(x,y) = 0",
       "Check the discriminant is negative and the curve is not a point or empty",
@@ -33,7 +33,7 @@
   },
   {
     "label": "What is an ellipse",
-    "section": "What is an ellipse",
+    "section": "O que é uma elipse",
     "subgoals": [
       "Add PF1 + PF2 and set the sum to 2a",
       "Place the foci at (-c, 0) and (c, 0)",
@@ -42,7 +42,7 @@
   },
   {
     "label": "Why is the sum of distances to the foci always constant in an ellipse?",
-    "section": "Why is the sum of distances to the foci always constant in an ellipse?",
+    "section": "Por que a soma das distâncias aos focos é sempre constante em uma elipse?",
     "subgoals": [
       "Test each point against PF1 + PF2 = 2a",
       "Push non-2a points inside or outside the curve",

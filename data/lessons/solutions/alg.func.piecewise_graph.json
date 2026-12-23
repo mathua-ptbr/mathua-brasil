@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.piecewise_graph",
-  "setup": "The function \\(f\\) is defined piecewise, and we need \\(f([[x]])\\).",
+  "setup": "A função \\(f\\) é definida por partes, e precisamos calcular \\(f([[x]])\\).",
   "steps": [
     {
       "fact": "branch",
-      "say": "The input \\([[x]]\\) satisfies the condition for the [[branch]] branch."
+      "say": "O valor de entrada \\([[x]]\\) satisfaz a condição para o ramo [[branch]]."
     },
     {
       "fact": "value",
-      "say": "Substituting into that branch gives \\(f([[x]]) = [[value]]\\)."
+      "say": "Substituindo nesse ramo, obtemos \\(f([[x]]) = [[value]]\\)."
     }
   ],
-  "answer": "So \\(f([[x]]) = [[value]]\\)."
+  "answer": "Portanto, \\(f([[x]]) = [[value]]\\)."
 }

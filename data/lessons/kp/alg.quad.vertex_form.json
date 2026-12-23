@@ -1,29 +1,29 @@
 [
   {
-    "label": "Complete the square",
-    "section": "Complete the square",
+    "label": "Completar o quadrado",
+    "section": "Completar o quadrado",
     "subgoals": [
-      "Halve the x-coefficient",
-      "Add and subtract the square",
-      "Keep the expression's value"
+      "Dividir o coeficiente de x pela metade",
+      "Somar e subtrair o quadrado",
+      "Manter o valor da expressão"
     ]
   },
   {
-    "label": "Read off the vertex",
-    "section": "Read off the vertex",
+    "label": "Identificar o vértice",
+    "section": "Ler o vértice",
     "subgoals": [
-      "Set h to minus half the coefficient",
-      "Adjust the constant to find k",
-      "Identify the vertex as (h,k)"
+      "Definir h como menos a metade do coeficiente",
+      "Ajustar a constante para encontrar k",
+      "Identificar o vértice como (h,k)"
     ]
   },
   {
-    "label": "Check by expanding",
-    "section": "Check by expanding",
+    "label": "Verificar expandindo",
+    "section": "Conferir expandindo",
     "subgoals": [
-      "Expand the square",
-      "Compare the x-coefficient with -2h",
-      "Compare the constant with h^2+k"
+      "Expandir o quadrado",
+      "Comparar o coeficiente de x com -2h",
+      "Comparar a constante com h^2+k"
     ]
   }
 ]

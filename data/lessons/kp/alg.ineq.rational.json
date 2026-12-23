@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Identify a rational inequality",
-      "Move terms to one side",
-      "Prepare the sign table"
+      "Identificar uma inequação racional",
+      "Passar os termos para um lado",
+      "Preparar o quadro de sinais"
     ]
   },
   {
-    "label": "Multiplicity and signs",
-    "section": "Multiplicity and sign changes",
+    "label": "Multiplicidade e sinais",
+    "section": "Multiplicidade e mudanças de sinal",
     "subgoals": [
-      "Account for factor multiplicity",
-      "Track sign changes",
-      "Handle repeated roots"
+      "Considerar a multiplicidade dos fatores",
+      "Acompanhar as mudanças de sinal",
+      "Tratar raízes repetidas"
     ]
   },
   {
-    "label": "Solution set",
-    "section": "Structure of the solution set",
+    "label": "Conjunto solução",
+    "section": "Estrutura do conjunto solução",
     "subgoals": [
-      "Mark excluded points",
-      "Test each interval",
-      "Write the final set"
+      "Marcar os pontos excluídos",
+      "Testar cada intervalo",
+      "Escrever o conjunto final"
     ]
   }
 ]

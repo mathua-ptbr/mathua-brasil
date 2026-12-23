@@ -1,15 +1,15 @@
-# Solving Proportions
+# Resolvendo Proporções
 
-**Proportion:** an equation stating that two ratios are equal; it is solved by cross-multiplying, which turns the proportion into a linear equation.
+**Proporção:** uma equação que afirma que duas razões são iguais; ela é resolvida por multiplicação cruzada, que transforma a proporção em uma equação linear.
 
-## Cross-multiplication
+## Multiplicação cruzada
 
-A proportion equates two fractions, and multiplying both sides by the product of the denominators clears them, giving the product of the first numerator and the second denominator equal to the product of the first denominator and the second numerator. The resulting equation is linear when each term is a simple expression, so the unknown is isolated by dividing. This single move replaces the fraction equation with ordinary algebra.
+Uma proporção iguala duas frações, e multiplicar ambos os lados pelo produto dos denominadores elimina os denominadores, resultando no produto do primeiro numerador pelo segundo denominador igual ao produto do primeiro denominador pelo segundo numerador. A equação resultante é linear quando cada termo é uma expressão simples, de modo que a incógnita é isolada por meio de uma divisão. Esse único passo substitui a equação com frações por álgebra comum.
 
-## Setting up the proportion
+## Montando a proporção
 
-The hardest part of a proportion is usually writing it, not solving it. The two ratios must compare the same two quantities in the same order, so the units line up diagonally when the proportion is written correctly. Checking that each ratio has the same units above and below is the standard safeguard against an inverted setup.
+A parte mais difícil de uma proporção geralmente é escrevê-la, não resolvê-la. As duas razões devem comparar as mesmas duas grandezas na mesma ordem, de modo que as unidades se alinhem na diagonal quando a proporção é escrita corretamente. Verificar que cada razão tem as mesmas unidades em cima e embaixo é a proteção padrão contra uma montagem invertida.
 
-## Direct and inverse variation
+## Variação direta e inversa
 
-A direct proportion says two quantities grow together, so their ratio is constant; an inverse proportion says one grows as the other shrinks, so their product is constant. Cross-multiplication solves both, but the setup differs: the direct case sets up equal fractions, and the inverse case sets the two products equal. Reading the physical situation tells you which form is right.
+Uma proporção direta diz que duas grandezas crescem juntas, de modo que sua razão é constante; uma proporção inversa diz que uma cresce enquanto a outra diminui, de modo que seu produto é constante. A multiplicação cruzada resolve ambas, mas a montagem é diferente: o caso direto estabelece frações iguais, e o caso inverso iguala os dois produtos. Interpretar a situação física indica qual forma é a correta.

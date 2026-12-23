@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "State the quadratic formula",
-      "Identify a, b, c",
-      "Substitute carefully"
+      "Enunciar a fórmula de Bhaskara",
+      "Identificar a, b, c",
+      "Substituir com atenção"
     ]
   },
   {
-    "label": "Discriminant",
-    "section": "Discriminant",
+    "label": "Discriminante",
+    "section": "Discriminante",
     "subgoals": [
-      "Compute b^2 - 4ac",
-      "Classify the roots",
-      "Predict real or complex"
+      "Calcular b^2 - 4ac",
+      "Classificar as raízes",
+      "Prever se são reais ou complexas"
     ]
   },
   {
-    "label": "Vieta's formulas",
-    "section": "Vieta's formulas",
+    "label": "Relações de Girard",
+    "section": "Relações de Girard",
     "subgoals": [
-      "Relate roots to coefficients",
-      "Check a solution pair",
-      "Use roots to factor"
+      "Relacionar as raízes aos coeficientes",
+      "Verificar um par de soluções",
+      "Usar as raízes para fatorar"
     ]
   }
 ]

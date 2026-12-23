@@ -1,7 +1,7 @@
 [
   {
     "label": "What is a function",
-    "section": "What is a function",
+    "section": "O que é uma função",
     "subgoals": [
       "Assign each x in A exactly one f(x) in B",
       "Tag A the domain and B the codomain",
@@ -10,7 +10,7 @@
   },
   {
     "label": "What is not a function",
-    "section": "What is not a function",
+    "section": "O que não é uma função",
     "subgoals": [
       "Flag x = -3 mapping to both 7 and 10",
       "Enforce one y per x via unique-existence",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Difference between codomain and range",
-    "section": "Difference between codomain and range",
+    "section": "Diferença entre contradomínio e imagem",
     "subgoals": [
       "Read the codomain B off the f: A -> B declaration",
       "Collect attained f(x) values into the range",

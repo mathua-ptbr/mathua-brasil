@@ -1,96 +1,96 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Multiplying Polynomials
+# Multiplicação de Polinômios
 
-Previously in  the section , we learned how to multiply two monomials together (such as $4xy\cdot3x^2$). And in  the section , we learned how to add and subtract polynomials even when there is more than one term (such as $(4x^2-3x)+(5x^2+x-2)$). In this section, we will learn how to *multiply* polynomials with *more than one* term.
+Anteriormente, na seção , aprendemos como multiplicar dois monômios entre si (como $4xy\cdot3x^2$). E na seção , aprendemos como adicionar e subtrair polinômios mesmo quando há mais de um termo (como $(4x^2-3x)+(5x^2+x-2)$). Nesta seção, aprenderemos como *multiplicar* polinômios com *mais de um* termo.
 
-**Example**
+**Exemplo**
 
-Revenue
+Receita
 
-Avery owns a local organic jam company that currently sells about 1500 jars a month at a price of $$\$13$$ per jar. Avery has found that for each time they would raise the price of a jar by 25 cents, they will sell 50 fewer jars of jam per month.
+Avery é dona de uma empresa local de geleias orgânicas que atualmente vende cerca de 1500 potes por mês a um preço de $$\$13$$ por pote. Avery descobriu que, a cada vez que aumentar o preço de um pote em 25 centavos, venderá 50 potes de geleia a menos por mês.
 
-In general, this company's revenue can be calculated by multiplying the cost per jar by the total number of jars of jam sold. If we let $x$ represent the number of times the price was raised by 25 cents, then the price will be $13+0.25x$.
+Em geral, a receita dessa empresa pode ser calculada multiplicando o preço por pote pelo número total de potes de geleia vendidos. Se deixarmos $x$ representar o número de vezes que o preço foi aumentado em 25 centavos, então o preço será $13+0{,}25x$.
 
-At the same time, the number of jars the company sells will be the 1500 that they currently sell each month, minus 50 times $x$. This gives us the expression $1500-50x$ to represent how many jars the company will sell after raising the price $x$ times.
+Ao mesmo tempo, o número de potes que a empresa vende será os 1500 que ela vende atualmente por mês, menos 50 vezes $x$. Isso nos dá a expressão $1500-50x$ para representar quantos potes a empresa venderá após aumentar o preço $x$ vezes.
 
-Combining these expressions, we can write a formula for the revenue model:
+Combinando essas expressões, podemos escrever uma fórmula para o modelo de receita:
 
 $$
-\begin{aligned}\text{revenue} &= \left(\text{price per item}\right)\times\left(\text{number of items sold}\right) \\ R &= \left(13+0.25x\right)\left(1500-50x\right)\end{aligned}
+\begin{aligned}\text{receita} &= \left(\text{preço por item}\right)\times\left(\text{número de itens vendidos}\right) \\ R &= \left(13+0{,}25x\right)\left(1500-50x\right)\end{aligned}
 $$
 
-To simplify the expression $\left(13+0.25x\right)\left(1500-50x\right)$, we'll need to multiply $13+0.25x$ by $1500-50x$. In this section, we learn how to do that.
+Para simplificar a expressão $\left(13+0{,}25x\right)\left(1500-50x\right)$, precisaremos multiplicar $13+0{,}25x$ por $1500-50x$. Nesta seção, aprenderemos como fazer isso.
 
-## Review of the Distributive Property
+## Revisão da Propriedade Distributiva
 
-Polynomial multiplication relies on the   , and may also rely on the  properties of exponents . When we multiply a monomial with a binomial, we can distribute the monomial to each term in the binomial. For example,
+A multiplicação de polinômios baseia-se na   , e também pode basear-se nas  propriedades dos expoentes . Quando multiplicamos um monômio por um binômio, podemos distribuir o monômio a cada termo do binômio. Por exemplo,
 
 $$
 \begin{aligned}\highlight{-4x}(3x^2+5) &= \multiplyleft{(-4x)}\left(3x^2\right)+\multiplyleft{(-4x)}(5) \\ &=-12x^3-20x\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-A rectangle's length is 4 meters longer than its width. Assume its width is $w$ meters. Use a simplified polynomial to model the rectangle's area in terms of $w$ as the only variable.
+O comprimento de um retângulo é 4 metros maior que sua largura. Suponha que sua largura seja $w$ metros. Use um polinômio simplificado para modelar a área do retângulo em termos de $w$ como a única variável.
 
-Since the rectangle's length is 4 meters longer than its width, we can model its length as $w+4$ meters.
+Como o comprimento do retângulo é 4 metros maior que sua largura, podemos modelar seu comprimento como $w+4$ metros.
 
-The rectangle's area would be:
+A área do retângulo seria:
 
 $$
 \begin{aligned}A&=\ell w \\ &=(w+4)w \\ &=w^2+4w\end{aligned}
 $$
 
-The rectangle's area can be modeled by $w^2+4w$ square meters.
+A área do retângulo pode ser modelada por $w^2+4w$ metros quadrados.
 
-In the second line of work above, we recognize that $(w+4)w$ is the same as $w(w+4)$. Whether the $w$ is written before or after the binomial, we are still able to distribute the $w$ to simplify the product.
+Na segunda linha do cálculo acima, reconhecemos que $(w+4)w$ é o mesmo que $w(w+4)$. Quer o $w$ seja escrito antes ou depois do binômio, ainda podemos distribuir o $w$ para simplificar o produto.
 
-**Exercise**
+**Exercício**
 
-The distributive property can be understood visually with a *generic rectangle*.
+A propriedade distributiva pode ser compreendida visualmente com um *retângulo genérico*.
 
-*A Generic Rectangle Modeling $2x(3x+4)$*
+*Um Retângulo Genérico Modelando $2x(3x+4)$*
 
-The big rectangle consists of two smaller rectangles. The big rectangle's area is $2x(3x+4)$, and the sum of those two smaller rectangles is $2x\cdot3x+2x\cdot4$. Since the sum of the areas of those two smaller rectangles is the same as the bigger rectangle's area, we have:
+O retângulo grande é composto por dois retângulos menores. A área do retângulo grande é $2x(3x+4)$, e a soma desses dois retângulos menores é $2x\cdot3x+2x\cdot4$. Como a soma das áreas desses dois retângulos menores é igual à área do retângulo maior, temos:
 
 $$
 \begin{aligned}2x(3x+4) &= 2x\cdot3x+2x\cdot4 \\ &= 6x^2+8x\end{aligned}
 $$
 
-Generic rectangles can be used to visualize multiplying polynomials.
+Retângulos genéricos podem ser usados para visualizar a multiplicação de polinômios.
 
-## Multiplying Binomials
+## Multiplicação de Binômios
 
-### Multiplying Binomials Using Distribution
+### Multiplicação de Binômios Usando Distribuição
 
-Whether we're multiplying a monomial with a polynomial or two larger polynomials together, the first step is still based on the   . We'll start with multiplying two binomials and then move on to examples with larger polynomials.
+Quer estejamos multiplicando um monômio por um polinômio ou dois polinômios maiores entre si, o primeiro passo ainda se baseia na   . Começaremos multiplicando dois binômios e depois passaremos a exemplos com polinômios maiores.
 
-We know we can distribute the 3 in $(x+2)3$ to obtain $(x+2)\multiplyright{3}=x\multiplyright{3}+2\multiplyright{3}$. We can actually distribute *anything* across $(x+2)$ if it is multiplied. For example:
+Sabemos que podemos distribuir o 3 em $(x+2)3$ para obter $(x+2)\multiplyright{3}=x\multiplyright{3}+2\multiplyright{3}$. Na verdade, podemos distribuir *qualquer coisa* por $(x+2)$ se ela estiver sendo multiplicada. Por exemplo:
 
 $$
  (x+2)\cat=x\cdot \cat + 2\cdot \cat 
 $$
 
-Keeping this in mind, we can multiply $(x+2)(x+3)$ by distributing the $(x+3)$ across $(x+2)$. Think of $(x+3)$ as the cat.
+Tendo isso em mente, podemos multiplicar $(x+2)(x+3)$ distribuindo o $(x+3)$ por $(x+2)$. Pense em $(x+3)$ como o gato.
 
 $$
  (x+2)\highlight{(x+3)} = x\highlight{(x+3)} + 2\highlight{(x+3)} 
 $$
 
-To continue, distribure more:
+Para continuar, distribua mais:
 
 $$
 \begin{aligned}(x+2)\highlight{(x+3)} &= x\highlight{(x+3)} + 2\highlight{(x+3)} \\ &= x \cdot \highlight{x} + x \cdot \highlight{3} + 2 \cdot \highlight{x} + 2 \cdot \highlight{3} \\ &=x^2+3x+2x+6 \\ &=x^2+5x+6\end{aligned}
 $$
 
-To multiply a binomial by another binomial, we simply used distribution twice and then simplified the resulting terms. (Multiplying any two polynomials can be done using these same steps. We will return to that idea later in the section.)
+Para multiplicar um binômio por outro binômio, simplesmente usamos a distribuição duas vezes e depois simplificamos os termos resultantes. (A multiplicação de quaisquer dois polinômios pode ser feita usando esses mesmos passos. Voltaremos a essa ideia mais adiante nesta seção.)
 
-### Multiplying Binomials Using
+### Multiplicação de Binômios Usando
 
-Instead of using two applications of the distributive property, people often memorize a shortcut using the acronym . The letters refer to the pairs of terms from  each binomial that end up multiplied together.
+Em vez de usar duas aplicações da propriedade distributiva, as pessoas costumam memorizar um atalho usando a sigla . As letras referem-se aos pares de termos de cada binômio que acabam sendo multiplicados entre si.
 
-If we take a closer look at the example we just completed, $(x+2)(x+3)$, we can highlight how the  process works.  is the acronym for "First, Outer, Inner, Last".
+Se observarmos mais de perto o exemplo que acabamos de completar, $(x+2)(x+3)$, podemos destacar como o processo  funciona.  é a sigla para "First, Outer, Inner, Last" (Primeiro, Externo, Interno, Último).
 
 $$
 \begin{aligned}(x+2)(x+3)&= (\overbrace{{x} \stackrel{}{\cdot} {x}}^{\text{F}}) + (\overbrace{{3} \stackrel{}{\cdot} {x}}^{\text{O}}) + (\overbrace{{2} \stackrel{}{\cdot} {x}}^{\text{I}}) + (\overbrace{{2} \stackrel{}{\cdot} {3}}^{\text{L}}) \\ &=x^2+3x+2x+6 \\ &=x^2+5x+6\end{aligned}
@@ -98,139 +98,138 @@ $$
 
 
 
-*Using  Method to multiply $(x+2)(x+3)$*
+*Usando o Método  para multiplicar $(x+2)(x+3)$*
 
-### Multiplying Binomials Using Generic Rectangles
+### Multiplicação de Binômios Usando Retângulos Genéricos
 
-We could approach this same example using the generic rectangle method. To use generic rectangles, we treat $x+2$ as the base of a rectangle, broken up into $x$ and 2. Similarly we treat $x+3$ as the height, broken up into $x$ and 3. Their product, $(x+2)(x+3)$, represents the large rectangle's area.
+Poderíamos abordar esse mesmo exemplo usando o método dos retângulos genéricos. Para usar retângulos genéricos, tratamos $x+2$ como a base de um retângulo, dividida em $x$ e 2. Da mesma forma, tratamos $x+3$ como a altura, dividida em $x$ e 3. Seu produto, $(x+2)(x+3)$, representa a área do retângulo grande.
 
-*Setting up Generic Rectangles to Multiply $(x+2)(x+3)$*
+*Montando Retângulos Genéricos para Multiplicar $(x+2)(x+3)$*
 
-The big rectangle consists of four smaller rectangles. We can find each small rectangle's area in the next diagram with the area formula for a rectangle: $\text{area}=\text{base}\cdot\text{height}$.
+O retângulo grande é composto por quatro retângulos menores. Podemos encontrar a área de cada retângulo pequeno no próximo diagrama com a fórmula da área de um retângulo: $\text{área}=\text{base}\cdot\text{altura}$.
 
-*Using Generic Rectangles to Multiply $(x+2)(x+3)$*
+*Usando Retângulos Genéricos para Multiplicar $(x+2)(x+3)$*
 
-To finish finding this product, we add together the areas of the four smaller rectangles:
+Para terminar de encontrar esse produto, somamos as áreas dos quatro retângulos menores:
 
 $$
 \begin{aligned}(x+2)(x+3)&=x^2+3x+2x+6 \\ &=x^2+5x+6\end{aligned}
 $$
 
-Notice that the areas of the four smaller rectangles are exactly the same as the four terms we obtained using distribution, which are also the same four terms that came from the  method. The  method and generic rectangles approach are just different ways to represent the distributing.
+Observe que as áreas dos quatro retângulos menores são exatamente iguais aos quatro termos que obtivemos usando a distribuição, que também são os mesmos quatro termos que vieram do método . O método  e a abordagem dos retângulos genéricos são apenas maneiras diferentes de representar a distribuição.
 
-**Example**
+**Exemplo**
 
-Multiply $(2x-3y)(4x-5y)$ using distribution.
+Multiplique $(2x-3y)(4x-5y)$ usando a distribuição.
 
-We first distribute the second binomial across $(2x-3y)$. Then we'll distribute again, and simplify the terms that are left.
+Primeiro distribuímos o segundo binômio por $(2x-3y)$. Depois distribuímos novamente e simplificamos os termos que restarem.
 
 $$
 \begin{aligned}(2x-3y)\highlight{(4x-5y)}&=2x\highlight{(4x-5y)}-3y\highlight{(4x-5y)} \\ &=8x^2-10xy-12xy+15y^2 \\ &=8x^2-22xy+15y^2\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Multiply $(2x-3y)(4x-5y)$ using .
+Multiplique $(2x-3y)(4x-5y)$ usando .
 
-First, Outer, Inner, Last: Either with arrows on paper or mentally in our heads, we'll pair up the terms from each factor and multiply those pairs together.
+Primeiro, Externo, Interno, Último: seja com setas no papel ou mentalmente em nossa cabeça, vamos parear os termos de cada fator e multiplicar esses pares entre si.
 
 $$
 \begin{aligned}(2x-3y)(4x-5y)&= (\overbrace{{\stackrel{}{2x}}\cdot{4x}}^{\large\text{F}})+ (\overbrace{{\stackrel{}{2x}}\cdot{(-5y)}}^{\large\text{O}})+ (\overbrace{{\stackrel{}{-3y}}\cdot{4x}}^{\large\text{I}})+ (\overbrace{{\stackrel{}{-3y}}\cdot{(-5y}}^{\large\text{L}}) \\ &=8x^2-10xy-12xy+15y^2 \\ &=8x^2-22xy+15y^2\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Multiply $(2x-3y)(4x-5y)$ using generic rectangles.
+Multiplique $(2x-3y)(4x-5y)$ usando retângulos genéricos.
 
-We begin by drawing four rectangles and marking their bases and heights with terms in the given binomials:
+Começamos desenhando quatro retângulos e marcando suas bases e alturas com os termos dos binômios dados:
 
-*Setting up Generic Rectangles to Multiply $(2x-3y)(4x-5y)$*
+*Montando Retângulos Genéricos para Multiplicar $(2x-3y)(4x-5y)$*
 
-Next, we calculate each inner rectangle's area by multiplying its base with its height:
+Em seguida, calculamos a área de cada retângulo interno multiplicando sua base pela sua altura:
 
-*Using Generic Rectangles to Multiply $(2x-3y)(4x-5y)$*
+*Usando Retângulos Genéricos para Multiplicar $(2x-3y)(4x-5y)$*
 
-Finally, we add up all the inner rectangle areas to find the product:
+Por fim, somamos todas as áreas dos retângulos internos para encontrar o produto:
 
 $$
 \begin{aligned}(2x-3y)(4x-5y)&=8x^2-10xy-12xy+15y^2 \\ &=8x^2-22xy+15y^2\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Multiply and simplify the formula for Avery's organic jam revenue, $R$ (in dollars), from  the example . In that example $R=(13+0.25x)(1500-50x)$ and $x$ represents the number of times they raised the price by 25 cents.
+Multiplique e simplifique a fórmula da receita da geleia orgânica de Avery, $R$ (em dólares), do  exemplo . Naquele exemplo, $R=(13+0{,}25x)(1500-50x)$ e $x$ representa o número de vezes que ela aumentou o preço em 25 centavos.
 
-To multiply this, we'll use :
-
-$$
-\begin{aligned}R &= \left(13+0.25x\right)\left(1500-50x\right) \\ &= \left(13\cdot1500\right) - \left(13 \cdot 50x \right) + \left( 0.25x \cdot 1500 \right) - \left( 0.25x \cdot 50x \right) \\ &= 19500 - 650x + 375x - 12.5x^2 \\ &= -12.5x^2 - 275x + 19500\end{aligned}
-$$
-
-Now we have a formula for Avery's revenue based on how many times they raise the price. If we wanted to, we could study this formula more to find ways to maximize that revenue.
-
-**Example**
-
-Tyrone is an artist and he sells each of his paintings for $$\$200$$. Currently, he can sell 100 paintings per year. So his annual revenue from selling paintings is $$\$200\cdot100=\$20000$$. He plans to raise the price. However, for each \$20 price increase, his customers will buy 5 fewer paintings each year.
-
-Assume Tyrone would raise the price of his paintings $x$ times, each time by \$20. Use an expanded polynomial to represent his new revenue per year.
-
-Currently, each painting costs \$200. After raising the price $x$ times, each time by \$20, each painting's new price would be $200+20x$ dollars.
-
-Currently, Tyrone sells 100 paintings per year. After raising the price $x$ times, each time selling 5 fewer paintings, he would end up selling $100-5x$ paintings per year.
-
-His annual revenue can be calculated by multiplying each painting's price by the number of paintings he would sell:
+Para multiplicar isso, usaremos :
 
 $$
-\begin{aligned}\text{annual revenue}&=(\text{price})(\text{number of sales}) \\ &=(200+20x)(100-5x) \\ &=200(100)+200(-5x)+20x(100)+20x(-5x) \\ &=20000-1000x+2000x-100x^2 \\ &=-100x^2+1000x+20000\end{aligned}
+\begin{aligned}R &= \left(13+0{,}25x\right)\left(1500-50x\right) \\ &= \left(13\cdot1500\right) - \left(13 \cdot 50x \right) + \left( 0{,}25x \cdot 1500 \right) - \left( 0{,}25x \cdot 50x \right) \\ &= 19500 - 650x + 375x - 12{,}5x^2 \\ &= -12{,}5x^2 - 275x + 19500\end{aligned}
 $$
 
-After raising the price $x$ times, each time by \$20, Tyrone's annual revenue from paintings would be $-100x^2+1000x+20000$ dollars.
+Agora temos uma fórmula para a receita de Avery com base em quantas vezes ela aumenta o preço. Se quiséssemos, poderíamos estudar mais essa fórmula para encontrar maneiras de maximizar essa receita.
 
-**Example**
+**Exemplo**
 
-What would happen if we needed to multiply two binomials, but also there is a monomial out front? What is the result for $3(x + 2)(2x + 5)$?
+Tyrone é um artista e vende cada uma de suas pinturas por $$\$200$$. Atualmente, ele consegue vender 100 pinturas por ano. Então sua receita anual com a venda de pinturas é $$\$200\cdot100=\$20000$$. Ele planeja aumentar o preço. No entanto, a cada aumento de \$20 no preço, seus clientes comprarão 5 pinturas a menos por ano.
 
-We recommend focusing first on the two binomials. We can multiply them using  even though they are written last in the product.
+Suponha que Tyrone aumente o preço de suas pinturas $x$ vezes, cada vez em \$20. Use um polinômio expandido para representar sua nova receita anual.
+
+Atualmente, cada pintura custa \$200. Após aumentar o preço $x$ vezes, cada vez em \$20, o novo preço de cada pintura seria $200+20x$ dólares.
+
+Atualmente, Tyrone vende 100 pinturas por ano. Após aumentar o preço $x$ vezes, vendendo 5 pinturas a menos a cada vez, ele acabaria vendendo $100-5x$ pinturas por ano.
+
+Sua receita anual pode ser calculada multiplicando o preço de cada pintura pelo número de pinturas que ele venderia:
+
+$$
+\begin{aligned}\text{receita anual}&=(\text{preço})(\text{número de vendas}) \\ &=(200+20x)(100-5x) \\ &=200(100)+200(-5x)+20x(100)+20x(-5x) \\ &=20000-1000x+2000x-100x^2 \\ &=-100x^2+1000x+20000\end{aligned}
+$$
+
+Após aumentar o preço $x$ vezes, cada vez em \$20, a receita anual de Tyrone com pinturas seria $-100x^2+1000x+20000$ dólares.
+
+**Exemplo**
+
+O que aconteceria se precisássemos multiplicar dois binômios, mas também houvesse um monômio na frente? Qual é o resultado de $3(x + 2)(2x + 5)$?
+
+Recomendamos focar primeiro nos dois binômios. Podemos multiplicá-los usando  mesmo que estejam escritos por último no produto.
 
 $$
 \begin{aligned}3(x + 2)(2x + 5) &= 3\left(2x^2 + 5x + 4x + 10\right) \\ &= 3\left(2x^2 + 9x + 10\right)\end{aligned}
 $$
 
-Now we can complete the multiplication just by distributing that 3.
+Agora podemos completar a multiplicação apenas distribuindo esse 3.
 
 $$
 \begin{aligned}3(x + 2)(2x + 5) &= 6x^2 + 27x + 30\end{aligned}
 $$
 
-## Multiplying Polynomials Larger Than Binomials
+## Multiplicação de Polinômios Maiores que Binômios
 
-To multiply polynomials that have more than two terms, we can use repeated distribution and monomial multiplication. Whether we are working with binomials, trinomials, or even larger polynomials, the process is fundamentally the same.
+Para multiplicar polinômios que têm mais de dois termos, podemos usar distribuição repetida e multiplicação de monômios. Quer estejamos trabalhando com binômios, trinômios ou até polinômios maiores, o processo é fundamentalmente o mesmo.
 
-**Example**
+**Exemplo**
 
-Multiply $\left( x+5 \right)\left( x^2-4x+6 \right)$.
+Multiplique $\left( x+5 \right)\left( x^2-4x+6 \right)$.
 
-We can approach this product using either distribution or generic rectangles. We can't use the  method because there will be more than four pieces. However it can still be helpful to draw arrows for the six pairs of products that will occur.
+Podemos abordar esse produto usando distribuição ou retângulos genéricos. Não podemos usar o método  porque haverá mais de quatro partes. No entanto, ainda pode ser útil desenhar setas para os seis pares de produtos que ocorrerão.
 
-*Multiply Each Term by Each Term*
+*Multiplique Cada Termo por Cada Termo*
 
-We begin by distributing over $\left(x^2-4x+6 \right)$, then perform a second step of distributing, and then combine like terms.
+Começamos distribuindo por $\left(x^2-4x+6 \right)$, depois realizamos uma segunda etapa de distribuição e, em seguida, combinamos os termos semelhantes.
 
 $$
 \begin{aligned}\left(x+5\right)\highlight{\left( x^2-4x+6 \right)}&= x\highlight{\left( x^2-4x+6 \right)}+5\highlight{\left( x^2-4x+6 \right)} \\ &= x\cdot \highlight{x^2} - x\cdot \highlight{4x} +x\cdot \highlight{6}+5\cdot \highlight{x^2} - 5\cdot \highlight{4x} +5\cdot \highlight{6} \\ &= x^3 -4x^2 +6x +5x^2 -20x +30 \\ &= x^3+x^2-14x+30\end{aligned}
 $$
 
-**Exercise**
+**Exercício**
 
 ##
 
-**Exercise**
+**Exercício**
 
-Describe three ways you could go about multiplying $(x+3)(2x+5)$.
+Descreva três maneiras pelas quais você poderia multiplicar $(x+3)(2x+5)$.
 
-**Exercise**
+**Exercício**
 
-If you multiplied out $(a+b+c)(d+e+f+g)$, how many terms would there be? (Try to answer without actually writing them all down.)
+Se você multiplicasse $(a+b+c)(d+e+f+g)$, quantos termos haveria? (Tente responder sem realmente escrever todos eles.)
 
 ##
-

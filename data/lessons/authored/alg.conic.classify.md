@@ -1,28 +1,28 @@
-# Classifying a conic
+# Classificando uma cônica
 
-A conic section is a circle, an ellipse, a parabola or a hyperbola. Its equation, before any rotation, can be classified by looking at which variables are squared and how their coefficients compare.
+Uma seção cônica é uma circunferência, uma elipse, uma parábola ou uma hipérbole. Sua equação, antes de qualquer rotação, pode ser classificada observando quais variáveis estão elevadas ao quadrado e como seus coeficientes se comparam.
 
-## Count the squared terms
+## Conte os termos elevados ao quadrado
 
-A parabola has exactly one squared variable. An equation such as \(y=ax^2+bx+c\) is a parabola because \(y\) is not squared.
+Uma parábola tem exatamente uma variável elevada ao quadrado. Uma equação como \(y=ax^2+bx+c\) é uma parábola porque \(y\) não está elevada ao quadrado.
 
-The other three conics have both \(x^2\) and \(y^2\). That single observation separates the parabola from the rest before any coefficient is read.
+As outras três cônicas têm tanto \(x^2\) quanto \(y^2\). Essa única observação separa a parábola das demais antes mesmo de se ler qualquer coeficiente.
 
-## Compare the coefficients
+## Compare os coeficientes
 
-When both variables are squared with the same sign, the coefficients decide between a circle and an ellipse. Equal coefficients give a circle; unequal coefficients give an ellipse.
+Quando ambas as variáveis estão elevadas ao quadrado com o mesmo sinal, os coeficientes decidem entre uma circunferência e uma elipse. Coeficientes iguais dão uma circunferência; coeficientes diferentes dão uma elipse.
 
-An equation such as \(x^2+y^2=25\) has equal coefficients of one, so it is a circle. Writing the same circle as \(\frac{x^2}{25}+\frac{y^2}{25}=1\) keeps the coefficients equal, and it is still a circle, not an ellipse.
+Uma equação como \(x^2+y^2=25\) tem coeficientes iguais a um, então é uma circunferência. Escrever a mesma circunferência como \(\frac{x^2}{25}+\frac{y^2}{25}=1\) mantém os coeficientes iguais, e ela continua sendo uma circunferência, não uma elipse.
 
-## Check the signs
+## Verifique os sinais
 
-Opposite signs between the squared terms give a hyperbola. The equation \(\frac{x^2}{9}-\frac{y^2}{4}=1\) has a plus for \(x^2\) and a minus for \(y^2\), so it is a hyperbola.
+Sinais opostos entre os termos elevados ao quadrado dão uma hipérbole. A equação \(\frac{x^2}{9}-\frac{y^2}{4}=1\) tem um mais para \(x^2\) e um menos para \(y^2\), então é uma hipérbole.
 
-The four cases are therefore:
+Os quatro casos são, portanto:
 
-- one squared variable: parabola;
-- two squared variables, equal coefficients: circle;
-- two squared variables, unequal coefficients, same sign: ellipse;
-- two squared variables, opposite signs: hyperbola.
+- uma variável elevada ao quadrado: parábola;
+- duas variáveis elevadas ao quadrado, coeficientes iguais: circunferência;
+- duas variáveis elevadas ao quadrado, coeficientes diferentes, mesmo sinal: elipse;
+- duas variáveis elevadas ao quadrado, sinais opostos: hipérbole.
 
-Read the equation in that order. The classification does not require completing the square or finding a center.
+Leia a equação nessa ordem. A classificação não exige completar o quadrado nem encontrar um centro.

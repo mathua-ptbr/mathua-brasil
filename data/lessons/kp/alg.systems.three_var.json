@@ -1,29 +1,29 @@
 [
   {
-    "label": "Elimination in three variables",
-    "section": "Elimination in three variables",
+    "label": "Eliminação com três variáveis",
+    "section": "Eliminação em três variáveis",
     "subgoals": [
-      "Choose a variable to eliminate",
-      "Combine two pairs to remove it",
-      "Solve the two-by-two system that remains"
+      "Escolher uma variável para eliminar",
+      "Combinar dois pares para removê-la",
+      "Resolver o sistema dois a dois que resta"
     ]
   },
   {
-    "label": "Back-substitution",
-    "section": "Back-substitution",
+    "label": "Substituição regressiva",
+    "section": "Substituição retroativa",
     "subgoals": [
-      "Substitute the first value into the smaller system",
-      "Find the second unknown",
-      "Use an original equation for the third"
+      "Substituir o primeiro valor no sistema menor",
+      "Encontrar a segunda incógnita",
+      "Usar uma equação original para a terceira"
     ]
   },
   {
-    "label": "What the solution means",
-    "section": "What the solution means",
+    "label": "O que a solução significa",
+    "section": "O que a solução significa",
     "subgoals": [
-      "Read a solution as a common point of three planes",
-      "Match one solution to a single intersection",
-      "Match no solution to planes that miss"
+      "Ler uma solução como ponto comum de três planos",
+      "Associar uma solução a uma única interseção",
+      "Associar nenhuma solução a planos que não se encontram"
     ]
   }
 ]

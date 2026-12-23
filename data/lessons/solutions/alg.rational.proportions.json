@@ -1,15 +1,15 @@
 {
   "concept": "alg.rational.proportions",
-  "setup": "The proportion is [[a]]/[[b]] = [[num]]/x.",
+  "setup": "A proporção é [[a]]/[[b]] = [[num]]/x.",
   "steps": [
     {
       "fact": "a",
-      "say": "Cross-multiplying gives [[a]]·x = [[b]]·[[num]]."
+      "say": "Multiplicando em cruz, obtemos [[a]]·x = [[b]]·[[num]]."
     },
     {
       "fact": "num",
-      "say": "Dividing both sides by [[a]] isolates x."
+      "say": "Dividindo ambos os lados por [[a]], isolamos x."
     }
   ],
-  "answer": "So x = [[answer]]."
+  "answer": "Portanto, x = [[answer]]."
 }

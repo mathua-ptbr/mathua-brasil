@@ -1,15 +1,15 @@
 {
   "concept": "alg.conic.ellipse",
-  "setup": "You are asked for the [[label]] axis length.",
+  "setup": "Pede-se o comprimento do eixo [[label]].",
   "steps": [
     {
       "fact": "val2",
-      "say": "In an ellipse each denominator is the *square* of its axis length, so the value wanted is the square root of that denominator."
+      "say": "Em uma elipse, cada denominador é o *quadrado* do comprimento do seu eixo, então o valor procurado é a raiz quadrada desse denominador."
     },
     {
       "fact": "val",
-      "say": "That is √[[val2]] = [[val]]."
+      "say": "Ou seja, √[[val2]] = [[val]]."
     }
   ],
-  "answer": "So the [[label]] axis length is [[val]]."
+  "answer": "Portanto, o comprimento do eixo [[label]] é [[val]]."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distance on a number line",
-    "section": "Distance on a number line",
+    "label": "Distância na reta numérica",
+    "section": "Distância na reta numérica",
     "subgoals": [
-      "Read an absolute value as distance",
-      "Translate a less-than inequality",
-      "Distinguish strict from non-strict"
+      "Ler um valor absoluto como distância",
+      "Traduzir uma inequação de menor que",
+      "Distinguir estrita de não estrita"
     ]
   },
   {
-    "label": "The interval",
-    "section": "The interval",
+    "label": "O intervalo",
+    "section": "O intervalo",
     "subgoals": [
-      "Write the interval",
-      "Identify the center",
-      "Identify the radius"
+      "Escrever o intervalo",
+      "Identificar o centro",
+      "Identificar o raio"
     ]
   },
   {
-    "label": "Counting integers",
-    "section": "Counting integers",
+    "label": "Contagem de inteiros",
+    "section": "Contando números inteiros",
     "subgoals": [
-      "Count integers in an interval",
-      "Include both endpoints",
-      "Check with a small example"
+      "Contar inteiros em um intervalo",
+      "Incluir ambos os extremos",
+      "Verificar com um exemplo pequeno"
     ]
   }
 ]

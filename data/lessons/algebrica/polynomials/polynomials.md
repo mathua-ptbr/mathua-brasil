@@ -1,125 +1,125 @@
-# Polynomials
+# Polinômios
 
 
-## Definition
+## Definição
 
-Let \(\mathbb{R}\) represent the field of real numbers. A polynomial in one variable \(x\) with coefficients in \(\mathbb{R}\) is defined as an expression of the following form:
+Seja \(\mathbb{R}\) o corpo dos números reais. Um polinômio em uma variável \(x\) com coeficientes em \(\mathbb{R}\) é definido como uma expressão da seguinte forma:
 
 \[a_{n}x^{n}+a_{n-1}x^{n-1}+\dotsb +a_{1}x+a_{0}\]
 
-\(n\) is a non-negative integer and \(a_0, a_1, \ldots, a_n \in \mathbb{R}\) are referred to as the coefficients, with \(a_n \neq 0\). Each term \(a_k x^k\) is known as a monomial of degree \(k\). Polynomials are typically denoted by \(P(x)\) or \(p(x)\). The set of all polynomials in \(x\) with real coefficients is denoted by \(\mathbb{R}[x]\). This set forms a ring under two standard operations. For two polynomials:
+\(n\) é um número inteiro não negativo e \(a_0, a_1, \ldots, a_n \in \mathbb{R}\) são chamados de coeficientes, com \(a_n \neq 0\). Cada termo \(a_k x^k\) é conhecido como monômio de grau \(k\). Os polinômios são geralmente denotados por \(P(x)\) ou \(p(x)\). O conjunto de todos os polinômios em \(x\) com coeficientes reais é denotado por \(\mathbb{R}[x]\). Esse conjunto forma um anel sob duas operações padrão. Para dois polinômios:
 
 \[P(x) = \sum_{k=0}^{n} a_k x^k\]
 \[Q(x) = \sum_{k=0}^{m} b_k x^k\]
 
-their sum is defined by adding the coefficients of corresponding degrees:
+a soma é definida somando-se os coeficientes de graus correspondentes:
 
 \[(P + Q)(x) = \sum_{k=0}^{\max(n,m)} (a_k + b_k) \\, x^k\]
 
-The product of two polynomials is defined by the Cauchy convolution of their coefficient sequences:
+O produto de dois polinômios é definido pela convolução de Cauchy de suas sequências de coeficientes:
 
 \[(P \cdot Q)(x) = \sum_{k=0}^{n+m} \left( \sum_{j=0}^{k} a_j b_{k-j} \right) x^k\]
 
-Coefficients with indices exceeding the degree of the respective polynomial are defined to be zero. Under these two operations, \(\mathbb{R}[x]\) forms a commutative ring with identity and is an integral domain, since the product of two nonzero polynomials is never the zero polynomial.
+Coeficientes com índices que excedem o grau do respectivo polinômio são definidos como zero. Sob essas duas operações, \(\mathbb{R}[x]\) forma um anel comutativo com identidade e é um domínio de integridade, pois o produto de dois polinômios não nulos nunca é o polinômio nulo.
 
-> The set \(\mathbb{R}[x]\) constitutes a ring under the standard operations of addition and multiplication, as the sum, difference, or product of any two polynomials in \(\mathbb{R}[x]\) yields another polynomial within the same set.
+> O conjunto \(\mathbb{R}[x]\) constitui um anel sob as operações usuais de adição e multiplicação, pois a soma, a diferença ou o produto de quaisquer dois polinômios em \(\mathbb{R}[x]\) resulta em outro polinômio dentro do mesmo conjunto.
 
-## Degree of a polynomial
+## Grau de um polinômio
 
-The degree of a polynomial \(P(x)\) is defined as the largest integer \(k\) such that the coefficient \(a_k\) is nonzero. This degree is denoted as \(\deg P\) or \(\deg P(x)\). For example, consider the polynomial:
+O grau de um polinômio \(P(x)\) é definido como o maior inteiro \(k\) tal que o coeficiente \(a_k\) é não nulo. Esse grau é denotado por \(\deg P\) ou \(\deg P(x)\). Por exemplo, considere o polinômio:
 
 \[P(x) = 2x^3 - 5x^2 + 3x - 7\]
 
-\(P(x)\) has degree 3, since the largest exponent appearing with a nonzero coefficient is 3. A polynomial may still be of degree 3 even if some intermediate terms are absent: the polynomial \(P(x) = 4x^3 + x - 2\) is also of degree 3, despite the absence of the quadratic term.
+\(P(x)\) tem grau 3, pois o maior expoente que aparece com coeficiente não nulo é 3. Um polinômio ainda pode ser de grau 3 mesmo que alguns termos intermediários estejam ausentes: o polinômio \(P(x) = 4x^3 + x - 2\) também é de grau 3, apesar da ausência do termo quadrático.
 
-The degree is well defined due to the requirement that \(a_n \neq 0\) in the definition. The leading coefficient uniquely determines the highest-degree term, known as the leading term.
+O grau está bem definido devido à exigência de que \(a_n \neq 0\) na definição. O coeficiente líder determina de forma única o termo de maior grau, conhecido como termo líder.
 
-The zero polynomial, where all coefficients are zero, is the only polynomial that is not assigned a degree in the usual sense. By convention, \(\deg 0 = -\infty\), a choice motivated by the requirement that the following identity remain valid even when one of the two factors is the zero polynomial:
+O polinômio nulo, em que todos os coeficientes são zero, é o único polinômio ao qual não se atribui grau no sentido usual. Por convenção, \(\deg 0 = -\infty\), uma escolha motivada pela exigência de que a identidade a seguir permaneça válida mesmo quando um dos dois fatores é o polinômio nulo:
 
 \[\deg(P \cdot Q) = \deg P + \deg Q\]
 
-## Interpolation and degree of a polynomial
+## Interpolação e grau de um polinômio
 
-An important implication of the concept of polynomial degree is its role in interpolation. Given \(n+1\) distinct points \(\alpha_0, \alpha_1, \dots, \alpha_n \in \mathbb{R}\) and corresponding values \(\beta_0, \beta_1, \dots, \beta_n \in \mathbb{R}\), there exists a unique polynomial \(p(x) \in \mathbb{R}[x]\) of degree at most \(n\) that satisfies the following conditions:
+Uma implicação importante do conceito de grau de um polinômio é seu papel na interpolação. Dados \(n+1\) pontos distintos \(\alpha_0, \alpha_1, \dots, \alpha_n \in \mathbb{R}\) e valores correspondentes \(\beta_0, \beta_1, \dots, \beta_n \in \mathbb{R}\), existe um único polinômio \(p(x) \in \mathbb{R}[x]\) de grau no máximo \(n\) que satisfaz as seguintes condições:
 
 \[p(\alpha_i) = \beta_i \quad \forall \, i = 0, 1, \dots, n\]
 
-This result demonstrates a direct relationship between the degree of a polynomial and the number of data points necessary for its unique determination. Specifically, a polynomial of degree at most \(n\) is uniquely specified by \(n+1\) distinct interpolation nodes. The process of constructing such a polynomial is known as polynomial interpolation. Several explicit methods are available for this purpose, with the Lagrange interpolation formula being the most classical approach.
+Esse resultado demonstra uma relação direta entre o grau de um polinômio e o número de pontos necessários para determiná-lo de forma única. Especificamente, um polinômio de grau no máximo \(n\) é determinado de forma única por \(n+1\) nós de interpolação distintos. O processo de construir tal polinômio é conhecido como interpolação polinomial. Vários métodos explícitos estão disponíveis para esse propósito, sendo a fórmula de interpolação de Lagrange a abordagem mais clássica.
 
-## Degree of a polynomial and its geometric interpretation
+## Grau de um polinômio e sua interpretação geométrica
 
-The degree of a polynomial directly influences the shape of its graph in the Cartesian plane, determining the overall behaviour and geometry of the curve. A first-degree polynomial, also referred to as a linear polynomial, produces a graph that is a straight line of the form:
+O grau de um polinômio influencia diretamente a forma de seu gráfico no plano cartesiano, determinando o comportamento geral e a geometria da curva. Um polinômio de primeiro grau, também chamado de polinômio linear, produz um gráfico que é uma reta da forma:
 
 \[y = mx + q\]
 
-In this equation, \(m\) represents the slope (also known as the angular coefficient), and \(q\) denotes the y-intercept. For example, the equation \(y = 2x + 1\) defines a specific straight line. The graph shows the equation of the line \( y = 2x + 1 \).
+Nessa equação, \(m\) representa o coeficiente angular (também conhecido como inclinação), e \(q\) denota a interseção com o eixo y. Por exemplo, a equação \(y = 2x + 1\) define uma reta específica. O gráfico mostra a equação da reta \( y = 2x + 1 \).
 
-> In the equation of a straight line, the slope \( m \) corresponds to the derivative when the line is tangent to the graph of a function at a given point. In general, the derivative of a function at a point gives the slope of the tangent line at that point.
+> Na equação de uma reta, o coeficiente angular \( m \) corresponde à derivada quando a reta é tangente ao gráfico de uma função em um dado ponto. Em geral, a derivada de uma função em um ponto fornece o coeficiente angular da reta tangente nesse ponto.
 
 
-Second-degree polynomials, also known as quadratic polynomials, have a graph that corresponds to a parabola of the form:
+Polinômios de segundo grau, também conhecidos como polinômios quadráticos, têm um gráfico que corresponde a uma parábola da forma:
 
 \[y = ax^2 + bx + c \]
 
-\(a\) determines the concavity of the parabola, \(b\) and \(c\) jointly determine
-the position of the vertex, and \(c\) represents the y-intercept. The graph shows the equation of the parabola \( y = x^2 + 4x - 4.\) In this case, the parabola opens upward since the coefficient of \( x^2 \) is positive.
+\(a\) determina a concavidade da parábola, \(b\) e \(c\) determinam conjuntamente
+a posição do vértice, e \(c\) representa a interseção com o eixo y. O gráfico mostra a equação da parábola \( y = x^2 + 4x - 4.\) Nesse caso, a parábola abre para cima, pois o coeficiente de \( x^2 \) é positivo.
 
 
-Third-degree polynomials, also known as cubic polynomials, have a graph that corresponds to a cubic curve of the form:  
+Polinômios de terceiro grau, também conhecidos como polinômios cúbicos, têm um gráfico que corresponde a uma curva cúbica da forma:  
 \[y = ax^3 + bx^2 + cx + d \]
-where \( a \) determines the overall shape and orientation of the curve, \( b \) and \( c \) influence the curvature and inflection points, and \( d \) represents the y-intercept.
+em que \( a \) determina a forma geral e a orientação da curva, \( b \) e \( c \) influenciam a curvatura e os pontos de inflexão, e \( d \) representa a interseção com o eixo y.
 
-![A first-degree polynomial represents a straight line with equation y = mx + q](/diagrams/algebrica/polynomials-1.svg)
+![Um polinômio de primeiro grau representa uma reta com equação y = mx + q](/diagrams/algebrica/polynomials-1.svg)
 
 
-## End behavior of polynomial
+## Comportamento no infinito de um polinômio
 
-The end behavior of a polynomial is determined exclusively by its leading term, that is, the term of highest degree \(a_n x^n\). As \(|x|\) approaches infinity, all lower-degree terms become asymptotically negligible compared to the growth imposed by the power \(x^n\).
+O comportamento no infinito de um polinômio é determinado exclusivamente por seu termo líder, isto é, o termo de maior grau \(a_n x^n\). À medida que \(|x|\) tende ao infinito, todos os termos de grau inferior tornam-se assintoticamente desprezíveis em comparação com o crescimento imposto pela potência \(x^n\).
 
-Consequently, the description of the polynomial’s behavior for \(x \to -\infty\) and \(x \to +\infty\) reduces to analyzing the interplay between the parity of the degree \(n\) and the sign of the leading coefficient \(a_n\).
+Consequentemente, a descrição do comportamento do polinômio para \(x \to -\infty\) e \(x \to +\infty\) reduz-se a analisar a interação entre a paridade do grau \(n\) e o sinal do coeficiente líder \(a_n\).
 
-+ When the degree is even, the function \(x^n\) is non-negative for all real values of \(x\), and the end behavior is therefore symmetric: the polynomial diverges to \(+\infty\) if \(a_n > 0\) and to \(-\infty\) if \(a_n < 0\).
++ Quando o grau é par, a função \(x^n\) é não negativa para todos os valores reais de \(x\), e o comportamento no infinito é, portanto, simétrico: o polinômio diverge para \(+\infty\) se \(a_n > 0\) e para \(-\infty\) se \(a_n < 0\).
 
-+ When the degree is odd, the power \(x^n\) changes sign with \(x\), yielding a non-symmetric configuration in which the two ends of the graph point in opposite directions.
++ Quando o grau é ímpar, a potência \(x^n\) muda de sinal com \(x\), produzindo uma configuração não simétrica em que as duas extremidades do gráfico apontam em direções opostas.
 
-| Degree \(n\) | \(a_n\) | \(x \to -\infty\) | \(x \to +\infty\) | Direction              | End orientation    |
+| Grau \(n\) | \(a_n\) | \(x \to -\infty\) | \(x \to +\infty\) | Direção              | Orientação das extremidades    |
 |----------------|-----------|----------------------|----------------------|------------------------|---------------|
-| even           | \(>0\)  | \(+\infty\)        | \(+\infty\)        | same         | \( \nwarrow \) \( \nearrow \)       |
-| even           | \(<0\)  | \(-\infty\)        | \(-\infty\)        | same         | \( \swarrow \) \( \searrow \)   |
-| odd            | \(>0\)  | \(-\infty\)        | \(+\infty\)        | opposite    | \( \swarrow \) \( \nearrow \)     |
-| odd            | \(<0\)  | \(+\infty\)        | \(-\infty\)        | opposite    | \( \nwarrow \)  \( \searrow \)  |
+| par           | \(>0\)  | \(+\infty\)        | \(+\infty\)        | mesma         | \( \nwarrow \) \( \nearrow \)       |
+| par           | \(<0\)  | \(-\infty\)        | \(-\infty\)        | mesma         | \( \swarrow \) \( \searrow \)   |
+| ímpar            | \(>0\)  | \(-\infty\)        | \(+\infty\)        | oposta    | \( \swarrow \) \( \nearrow \)     |
+| ímpar            | \(<0\)  | \(+\infty\)        | \(-\infty\)        | oposta    | \( \nwarrow \)  \( \searrow \)  |
 
-> In all cases, the leading term fully determines the polynomial’s asymptotic behavior, while the contribution of the remaining terms diminishes progressively as \(|x|\) increases.
+> Em todos os casos, o termo líder determina completamente o comportamento assintótico do polinômio, enquanto a contribuição dos demais termos diminui progressivamente à medida que \(|x|\) aumenta.
 
 
-To clarify the concept further, let us consider the case in the third row with the following polynomial:
+Para esclarecer melhor o conceito, consideremos o caso da terceira linha com o seguinte polinômio:
 \[ x^3 + 5x^2 + 5x + 1 \]
 
-In this case the polynomial exhibits the characteristic end behavior of a cubic function with a positive leading coefficient. As \(x\) moves toward \(-\infty\), the term of highest degree dominates and forces the graph to decrease without bound, causing the curve to descend on the left side. Conversely, as \(x\) approaches \(+\infty\), the leading term becomes increasingly positive and drives the entire expression upward, making the graph rise indefinitely on the right side.
+Nesse caso, o polinômio exibe o comportamento no infinito característico de uma função cúbica com coeficiente líder positivo. À medida que \(x\) tende a \(-\infty\), o termo de maior grau domina e força o gráfico a decrescer sem limite, fazendo a curva descer no lado esquerdo. Por outro lado, à medida que \(x\) tende a \(+\infty\), o termo líder torna-se cada vez mais positivo e impulsiona toda a expressão para cima, fazendo o gráfico subir indefinidamente no lado direito.
 
-| Degree \(n\) | \(a_n\) | \(x \to -\infty\) | \(x \to +\infty\) | Direction              | End orientation    |
+| Grau \(n\) | \(a_n\) | \(x \to -\infty\) | \(x \to +\infty\) | Direção              | Orientação das extremidades    |
 |----------------|-----------|----------------------|----------------------|------------------------|---------------|
-| odd            | \(>0\)  | \(-\infty\)        | \(+\infty\)        | opposite    | \( \swarrow \) \( \nearrow \)     |
+| ímpar            | \(>0\)  | \(-\infty\)        | \(+\infty\)        | oposta    | \( \swarrow \) \( \nearrow \)     |
 
 
-This behavior produces the familiar down–to–up orientation characteristic of all odd-degree polynomials with a positive leading coefficient. Understanding a polynomial’s end behavior directly from its algebraic structure is especially valuable when studying the overall behavior of functions. By focusing on the leading term \(a_n x^n\), one can predict how the graph evolves as \(x \to +\infty\) or \(x \to -\infty\), since the rapid growth of \(x^n\) dominates and makes all lower-degree contributions negligible. In many cases, identifying the degree of the polynomial and the sign of its leading coefficient already provides a clear, immediate indication of the global shape of the function.
+Esse comportamento produz a conhecida orientação de baixo para cima característica de todos os polinômios de grau ímpar com coeficiente líder positivo. Compreender o comportamento no infinito de um polinômio diretamente a partir de sua estrutura algébrica é especialmente valioso ao estudar o comportamento geral de funções. Ao focar no termo líder \(a_n x^n\), pode-se prever como o gráfico evolui quando \(x \to +\infty\) ou \(x \to -\infty\), pois o rápido crescimento de \(x^n\) domina e torna todas as contribuições de grau inferior desprezíveis. Em muitos casos, identificar o grau do polinômio e o sinal de seu coeficiente líder já fornece uma indicação clara e imediata da forma global da função.
 
 
-![The graph illustrates the typical end behavior of an odd–degree polynomial with a positive leading coefficient: the curve approaches −∞ as x→−∞ and rises toward +∞ as x→+∞.](/diagrams/algebrica/polynomials-3.svg)
+![O gráfico ilustra o comportamento no infinito típico de um polinômio de grau ímpar com coeficiente líder positivo: a curva tende a −∞ quando x→−∞ e sobe em direção a +∞ quando x→+∞.](/diagrams/algebrica/polynomials-3.svg)
 
-## Monomials, binomials, trinomials
+## Monômios, binômios, trinômios
 
-A monomial is a polynomial expression comprising only one term, a constant, a single variable, or a combination of constants and variables raised to non-negative integer powers. For instance, \(3x^2\) and \(-5y\) are both monomials.
+Um monômio é uma expressão polinomial composta por apenas um termo, uma constante, uma única variável ou uma combinação de constantes e variáveis elevadas a potências inteiras não negativas. Por exemplo, \(3x^2\) e \(-5y\) são ambos monômios.
 
-A binomial is a polynomial expression consisting of two terms: constants, variables, or the product of constants and variables raised to non-negative integer powers. For example, \(3x + 7\) and \(-2y^2 + 5y\) are both binomials.
+Um binômio é uma expressão polinomial composta por dois termos: constantes, variáveis ou o produto de constantes e variáveis elevadas a potências inteiras não negativas. Por exemplo, \(3x + 7\) e \(-2y^2 + 5y\) são ambos binômios.
 
-A trinomial is a polynomial expression consisting of three terms, which can also be constants, variables, or the product of constants and variables raised to non-negative integer powers. For instance, \(x^2-2x + 4\) and \(3y^3 + 2y^2- y\) are both trinomials.
+Um trinômio é uma expressão polinomial composta por três termos, que também podem ser constantes, variáveis ou o produto de constantes e variáveis elevadas a potências inteiras não negativas. Por exemplo, \(x^2-2x + 4\) e \(3y^3 + 2y^2- y\) são ambos trinômios.
 
-## Sum or difference of two polynomials
+## Soma ou diferença de dois polinômios
 
-The sum or difference of two polynomials of the same degree results in a polynomial of the same degree, or of lower degree if the terms of highest degree cancel out. For example, if we have two polynomials of degree \(n\), say \(P(x)\) and \(Q(x)\), then their sum or difference, denoted by \(P(x) ± Q(x)\), is also a polynomial of degree \(\leq n\).
+A soma ou diferença de dois polinômios de mesmo grau resulta em um polinômio de mesmo grau, ou de grau inferior se os termos de maior grau se cancelarem. Por exemplo, se tivermos dois polinômios de grau \(n\), digamos \(P(x)\) e \(Q(x)\), então sua soma ou diferença, denotada por \(P(x) ± Q(x)\), também é um polinômio de grau \(\leq n\).
 
-The sum or difference of the two polynomials is obtained by adding or subtracting the corresponding coefficients of the like terms.
+A soma ou diferença dos dois polinômios é obtida somando ou subtraindo os coeficientes correspondentes dos termos semelhantes.
 
 \[
 \begin{align*}
@@ -130,19 +130,19 @@ P(x)-Q(x) &= (ax^n + bx^{n-1} + \ldots + z) - (px^n + qx^{n-1} + \ldots + w) \\\
 \end{align*}
 \]
 
-## Example 1
+## Exemplo 1
 
-Given two polynomial \(P(x)\) and \(Q(x)\), calculate the sum \(P(x)\) + \(Q(x)\):
+Dados dois polinômios \(P(x)\) e \(Q(x)\), calcule a soma \(P(x)\) + \(Q(x)\):
 
 \[ P(x) = x^2 + 3x-1  \]
 \[ Q(x) = 2x^2-x + 5 \]
 
-Their sum is given by:
+A soma é dada por:
 
-\\[ P(x) + Q(x) = \left( x^2 + 3x-1 \right) + (2x^2-x + 5) \]
+\[ P(x) + Q(x) = \left( x^2 + 3x-1 \right) + (2x^2-x + 5) \]
 
 
-Removing the parentheses and collecting terms of equal degree we obtain:
+Removendo os parênteses e agrupando os termos de mesmo grau, obtemos:
 
 \[
 \\begin{align}
@@ -152,22 +152,22 @@ P(x) + Q(x) &= x^2 + 3x - 1 + 2x^2 - x + 5 \\\\[0.5em]
 \\end{align}
 \]
 
-The result of the two polynomials \(P(x) + Q(x)\) is expressed as:
+O resultado dos dois polinômios \(P(x) + Q(x)\) é expresso como:
 
 \[3x^2 + 2x + 4 \]
 
-## Example 2
+## Exemplo 2
 
-Consider two polynomials \(P(x)\) and \(Q(x)\) of degree \(n\). As established above, their sum or difference is a polynomial of degree at most \(n\). The following example illustrates the case in which the degree strictly decreases.
+Considere dois polinômios \(P(x)\) e \(Q(x)\) de grau \(n\). Como estabelecido acima, sua soma ou diferença é um polinômio de grau no máximo \(n\). O exemplo a seguir ilustra o caso em que o grau diminui estritamente.
 
 \[ P(x) = 2x^2+3x-1 \]
 \[ Q(x) = 2x^2-x+5 \]
 
-The difference \(P(x)-Q(x)\) is:
+A diferença \(P(x)-Q(x)\) é:
 
 \[ P(x)-Q(x) = \left( 2x^2+3x-1 \right)-\left( 2x^2-x+5 \right) \]
 
-Expanding and collecting terms of equal degree:
+Expandindo e agrupando os termos de mesmo grau:
 
 \[
 \begin{align*}
@@ -177,81 +177,81 @@ P(x)-Q(x) &= 2x^2+3x-1-2x^2+x-5 \\\\[0.5em]
 \end{align*}
 \]
 
-> The leading terms of degree \(n=2\) cancel exactly, reducing the result to a polynomial of degree \(n-1=1\). This confirms that the degree of a sum or difference can be strictly less than the degree of the summands.
+> Os termos líderes de grau \(n=2\) se cancelam exatamente, reduzindo o resultado a um polinômio de grau \(n-1=1\). Isso confirma que o grau de uma soma ou diferença pode ser estritamente menor que o grau das parcelas.
 
-## How to divide two polynomials
+## Como dividir dois polinômios
 
-Dividing two polynomials is a more complex process compared to their addition or subtraction. Given two polynomials \( P(x) \) and \( D(x) \), it is always possible to determine two polynomials \( Q(x) \) and \( R(x) \) such that:
+Dividir dois polinômios é um processo mais complexo em comparação com sua adição ou subtração. Dados dois polinômios \( P(x) \) e \( D(x) \), é sempre possível determinar dois polinômios \( Q(x) \) e \( R(x) \) tais que:
 
 \[P(x) = Q(x) D(x) + R(x) \]
 
-- \( Q(x) \) is the quotient of the division.  
-- \( R(x) \) is the remainder.  
-- The degree of \( R(x) \) is strictly less than the degree of \( D(x) \)
+- \( Q(x) \) é o quociente da divisão.  
+- \( R(x) \) é o resto.  
+- O grau de \( R(x) \) é estritamente menor que o grau de \( D(x) \)
 
-> This result is known as the polynomial division algorithm, or polynomial long division. It provides a systematic procedure for dividing any polynomial by a nonzero polynomial of lower or equal degree, guaranteeing that the remainder is either zero or of strictly lower degree than the divisor.
+> Esse resultado é conhecido como algoritmo da divisão de polinômios, ou divisão longa de polinômios. Ele fornece um procedimento sistemático para dividir qualquer polinômio por um polinômio não nulo de grau menor ou igual, garantindo que o resto seja zero ou de grau estritamente menor que o do divisor.
 
 
-When the division between two polynomials is expressed as a reduced quotient (without explicitly showing the remainder), we obtain a rational function defined as:
+Quando a divisão entre dois polinômios é expressa como um quociente reduzido (sem mostrar explicitamente o resto), obtemos uma função racional definida como:
 
 \[
 R(x) = \frac{P(x)}{Q(x)}
 \]
 
-where \( P(x) \) and \( Q(x) \) are polynomials and \( Q(x) \ne 0 \).
+em que \( P(x) \) e \( Q(x) \) são polinômios e \( Q(x) \ne 0 \).
 
-> In this context, it is worth exploring rational equations and rational inequalities, which involve expressions where both the numerator and the denominator are polynomials.
+> Nesse contexto, vale a pena explorar equações racionais e inequações racionais, que envolvem expressões em que tanto o numerador quanto o denominador são polinômios.
 
-## Factoring polynomials
+## Fatoração de polinômios
 
-A number \( \alpha \) is said to be a root of the polynomial \( P(x) \) if \( P(\alpha) = 0 \). The root \( \alpha \) is called integer, rational, real, or complex depending on whether \( \alpha \) is an integer, a rational number, a real number, or a complex number.
+Um número \( \alpha \) é dito raiz do polinômio \( P(x) \) se \( P(\alpha) = 0 \). A raiz \( \alpha \) é chamada de inteira, racional, real ou complexa dependendo de \( \alpha \) ser um número inteiro, um número racional, um número real ou um número complexo.
 
 
-The existence of roots over \( \mathbb{C} \) is guaranteed by the Fundamental Theorem of Algebra, which states that every non-constant polynomial with complex coefficients has at least one complex root. As a consequence, any polynomial of degree \( n \) over \( \mathbb{C} \) factors into exactly \( n \) linear factors, counted with multiplicity. Over \( \mathbb{R} \), the situation is more nuanced: real roots may not always exist, and irreducible quadratic factors with no real roots may appear in the factorization.
+A existência de raízes em \( \mathbb{C} \) é garantida pelo Teorema Fundamental da Álgebra, que afirma que todo polinômio não constante com coeficientes complexos tem pelo menos uma raiz complexa. Como consequência, qualquer polinômio de grau \( n \) sobre \( \mathbb{C} \) se fatora em exatamente \( n \) fatores lineares, contados com multiplicidade. Sobre \( \mathbb{R} \), a situação é mais sutil: raízes reais podem não existir sempre, e fatores quadráticos irredutíveis sem raízes reais podem aparecer na fatoração.
 
-Under the assumption that all roots are known, any polynomial \( P(x) \) with \( P(0) \ne 0 \) admits a factored representation in terms of its roots:
+Sob a hipótese de que todas as raízes são conhecidas, qualquer polinômio \( P(x) \) com \( P(0) \ne 0 \) admite uma representação fatorada em termos de suas raízes:
 
 \[
 P(x) = P(0) \prod_{\rho} \left(1 - \frac{x}{\rho} \right)
 \]
 
-where the product runs over all roots \( \rho \) of the polynomial, real or complex, counted with multiplicity. This representation expresses the polynomial entirely in terms of the values at which it vanishes, and makes the role of each root explicit in the structure of the expression.
+em que o produto percorre todas as raízes \( \rho \) do polinômio, reais ou complexas, contadas com multiplicidade. Essa representação expressa o polinômio inteiramente em termos dos valores em que ele se anula e torna explícito o papel de cada raiz na estrutura da expressão.
 
 
-The manipulation of polynomials, together with a thorough understanding of their structural properties, underlies a wide range of techniques in algebra and analysis. The following topics extend the material covered in this page and are recommended as natural continuations.
+A manipulação de polinômios, juntamente com uma compreensão aprofundada de suas propriedades estruturais, fundamenta uma ampla gama de técnicas em álgebra e análise. Os tópicos a seguir ampliam o material abordado nesta página e são recomendados como continuações naturais.
 
-+ Notable products
-+ AC method
-+ Completing the square
-+ The Synthetic Division Method
++ Produtos notáveis
++ Método AC
++ Completar o quadrado
++ O método de Briot-Ruffini
 
-## Polynomial Equations
+## Equações polinomiais
 
-A polynomial equation is an equation of the form:
+Uma equação polinomial é uma equação da forma:
 
 \[a_{n}x^{n}+a_{n-1}x^{n-1}+\dotsb +a_{2}x^{2}+a_{1}x+a_{0} = 0\]
 
-Polynomial equations are classified according to the degree of the leading term. Depending on their degree, they are referred to as linear (degree 1), quadratic (degree 2), cubic (degree 3), or of higher degree when \(n > 3\).
+As equações polinomiais são classificadas de acordo com o grau do termo líder. Dependendo de seu grau, são chamadas de lineares (grau 1), quadráticas (grau 2), cúbicas (grau 3) ou de grau superior quando \(n > 3\).
 
 
-![The parabola intersects the x-axis at two points corresponding to the two real solutions of the equation. In this case, we have Δ > 0.](/diagrams/algebrica/polynomials-2.svg)
+![A parábola intersecta o eixo x em dois pontos correspondentes às duas soluções reais da equação. Nesse caso, temos Δ > 0.](/diagrams/algebrica/polynomials-2.svg)
 
-## Polynomial functions
+## Funções polinomiais
 
-A polynomial function is a function of the form:
+Uma função polinomial é uma função da forma:
 
 \[y = a_{n}x^{n}+a_{n-1}x^{n-1}+\dotsb +a_{2}x^{2}+a_{1}x+a_{0} \]
 
 
-Let \( p(x) \) and \( q(x) \) be two polynomials. If the two polynomial functions are equal for every value of \( x \), that is:
+Sejam \( p(x) \) e \( q(x) \) dois polinômios. Se as duas funções polinomiais são iguais para todo valor de \( x \), isto é:
 
-\[ p(x) = q(x) \quad \text{for all } x \]
+\[ p(x) = q(x) \quad \text{para todo } x \]
 
-then the two polynomials are exactly the same, meaning they have the same coefficients. This is known as the identity principle of polynomials.
+então os dois polinômios são exatamente os mesmos, ou seja, têm os mesmos coeficientes. Isso é conhecido como princípio de identidade dos polinômios.
 
 
-Polynomial functions possess several notable analytical properties.
+As funções polinomiais possuem várias propriedades analíticas notáveis.
 
-+ Their domain is the entire real line \(\mathbb{R}\), and they are continuous and smooth at every point, with no discontinuities, singularities, cusps, or corners.
-+ As a consequence of their global regularity, polynomial functions do not admit asymptotes of any kind.
-+ Regarding symmetry, an odd polynomial function has an inflection point at the origin \((0,0)\), while an even polynomial function attains a local maximum or minimum at \(x = 0\).
++ Seu domínio é toda a reta real \(\mathbb{R}\), e elas são contínuas e suaves em todos os pontos, sem descontinuidades, singularidades, cúspides ou cantos.
++ Como consequência de sua regularidade global, as funções polinomiais não admitem assíntotas de nenhum tipo.
++ Quanto à simetria, uma função polinomial ímpar tem um ponto de inflexão na origem \((0,0)\), enquanto uma função polinomial par atinge um máximo ou mínimo local em \(x = 0\).

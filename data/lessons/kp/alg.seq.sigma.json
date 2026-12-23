@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reading the notation",
-    "section": "Reading the notation",
+    "label": "Lendo a notação",
+    "section": "Lendo a notação",
     "subgoals": [
-      "Identify the index and its limits",
-      "Substitute each integer in turn",
-      "Add the resulting terms"
+      "Identificar o índice e seus limites",
+      "Substituir cada número inteiro, um a um",
+      "Somar os termos resultantes"
     ]
   },
   {
-    "label": "Sums of simple terms",
-    "section": "Sums of simple terms",
+    "label": "Somas de termos simples",
+    "section": "Somas de termos simples",
     "subgoals": [
-      "Use the triangular sum for the integers",
-      "Multiply a constant by the number of terms",
-      "Split a linear term into two known sums"
+      "Usar a soma triangular para os números inteiros",
+      "Multiplicar uma constante pelo número de termos",
+      "Dividir um termo linear em duas somas conhecidas"
     ]
   },
   {
-    "label": "Changing the index",
-    "section": "Changing the index",
+    "label": "Mudando o índice",
+    "section": "Mudando o índice",
     "subgoals": [
-      "Shift the start and adjust the term",
-      "Pull constant factors outside the sigma",
-      "Split a sum into simpler pieces"
+      "Deslocar o início e ajustar o termo",
+      "Colocar fatores constantes em evidência fora do sigma",
+      "Dividir uma soma em partes mais simples"
     ]
   }
 ]

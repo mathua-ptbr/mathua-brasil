@@ -1,15 +1,15 @@
 {
   "concept": "alg.log.concept",
-  "setup": "[[base]]^[[exp]] = [[val]], and you are asked to write it as a logarithm.",
+  "setup": "[[base]]^[[exp]] = [[val]], e você deve escrever isso como um logaritmo.",
   "steps": [
     {
       "fact": "val",
-      "say": "A logarithm asks the question a power statement answers: \"to what exponent does the base have to be raised?\" Here the base is [[base]] and the result is [[val]]."
+      "say": "Um logaritmo faz a pergunta que uma potência responde: \"a que expoente a base deve ser elevada?\" Aqui a base é [[base]] e o resultado é [[val]]."
     },
     {
       "fact": "exp",
-      "say": "The exponent that does it is [[exp]]."
+      "say": "O expoente que faz isso é [[exp]]."
     }
   ],
-  "answer": "So log base [[base]] of [[val]] is [[exp]]."
+  "answer": "Então, o log de base [[base]] de [[val]] é [[exp]]."
 }

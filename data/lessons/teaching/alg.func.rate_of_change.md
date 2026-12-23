@@ -1,13 +1,13 @@
-# Average Rate of Change on an Interval
+# Taxa de Variação Média em um Intervalo
 
-## Secants and Average Rate
+## Secantes e Taxa Média
 
-The average rate of change of a function on an interval measures how much the output changes per unit of input. It is the slope of the secant line through the two endpoints of the interval. If f is a function and the interval runs from x = a to x = b, the average rate is (f(b) - f(a)) / (b - a). The numerator is a change in the output and the denominator is a change in the input, so the quotient answers a question about a rate rather than about a single value.
+A taxa de variação média de uma função em um intervalo mede quanto a saída varia por unidade de entrada. Ela é o coeficiente angular da reta secante que passa pelos dois extremos do intervalo. Se f é uma função e o intervalo vai de x = a até x = b, a taxa média é (f(b) - f(a)) / (b - a). O numerador é uma variação na saída e o denominador é uma variação na entrada, então o quociente responde a uma pergunta sobre uma taxa, e não sobre um único valor.
 
-## Computing from a Table
+## Cálculo a partir de uma Tabela
 
-When the function is given by a table, the same formula applies. Locate the rows for the two input values, subtract their outputs in the same order, and divide by the difference of the inputs. Keeping the order consistent matters: reversing both differences leaves the answer unchanged, but reversing only one changes the sign. A positive rate means the output rises across the interval, a negative rate means it falls, and a rate of zero means the endpoints have equal outputs even if the graph moves in between.
+Quando a função é dada por uma tabela, aplica-se a mesma fórmula. Localize as linhas correspondentes aos dois valores de entrada, subtraia suas saídas na mesma ordem e divida pela diferença das entradas. Manter a ordem consistente é importante: inverter ambas as diferenças deixa a resposta inalterada, mas inverter apenas uma muda o sinal. Uma taxa positiva significa que a saída aumenta ao longo do intervalo, uma taxa negativa significa que ela diminui, e uma taxa igual a zero significa que os extremos têm saídas iguais, mesmo que o gráfico se mova entre eles.
 
-## Units and Interpretation
+## Unidades e Interpretação
 
-The units of an average rate come from dividing the output unit by the input unit. A distance in metres over a time in seconds gives metres per second; a cost in dollars over a quantity in items gives dollars per item. Naming the units is part of the answer because a bare number does not say what is changing. Average rate is also the bridge to calculus: shrinking the interval makes the secant slope approach the tangent slope, which is the derivative.
+As unidades de uma taxa média vêm da divisão da unidade de saída pela unidade de entrada. Uma distância em metros sobre um tempo em segundos dá metros por segundo; um custo em reais sobre uma quantidade em itens dá reais por item. Nomear as unidades faz parte da resposta, porque um número isolado não diz o que está variando. A taxa média também é a ponte para o cálculo: encolher o intervalo faz o coeficiente angular da secante se aproximar do coeficiente angular da tangente, que é a derivada.

@@ -1,15 +1,15 @@
 {
   "concept": "alg.ineq.quadratic",
-  "setup": "You are solving x² − [[r2]] < 0.",
+  "setup": "Você está resolvendo x² − [[r2]] < 0.",
   "steps": [
     {
       "fact": "r2",
-      "say": "Factor the left side: (x − [[r]])(x + [[r]]). A product is negative exactly when its two factors have opposite signs, which is between the roots."
+      "say": "Fatore o lado esquerdo: (x − [[r]])(x + [[r]]). Um produto é negativo exatamente quando seus dois fatores têm sinais opostos, o que ocorre entre as raízes."
     },
     {
       "fact": "r",
-      "say": "So the inequality holds for −[[r]] < x < [[r]]."
+      "say": "Portanto, a inequação é válida para −[[r]] < x < [[r]]."
     }
   ],
-  "answer": "The largest integer that works is [[x]]."
+  "answer": "O maior número inteiro que satisfaz é [[x]]."
 }

@@ -1,60 +1,60 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Technical Definition of a Function
+# Definição Técnica de Função
 
-In  Section , we discussed a conceptual understanding of functions and  Definition . In this section we'll start with a more technical definition of what is a function, consistent with the ideas from  Section .
+Na Seção , discutimos uma compreensão conceitual de funções e a Definição . Nesta seção, começaremos com uma definição mais técnica do que é uma função, consistente com as ideias da Seção .
 
-## Formally Defining a Function
+## Definindo Formalmente uma Função
 
-**Definition**
+**Definição**
 
-Function (Technical Definition)
+Função (Definição Técnica)
 
-A *function* is a collection of ordered pairs $(x,y)$ such that any particular value of $x$ is paired with at most one value for $y$.
+Uma *função* é uma coleção de pares ordenados $(x,y)$ tal que qualquer valor particular de $x$ está associado a no máximo um valor de $y$.
 
-How is this definition consistent with the informal  Definition , which describes a function as a *process*? Well, if you have a collection of ordered pairs $(x,y)$, you can choose to view the left number as an input, and the right value as the output. If the function's name is $f$ and you want to find $f(x)$ for a particular number $x$, look in the collection of ordered pairs to see if $x$ appears among the first coordinates. If it does, then $f(x)$ is the (unique) $y$-value it was paired with. If it does not, then that $x$ is just not in the domain of $f$, because you have no way to determine what $f(x)$ would be.
+Como essa definição é consistente com a Definição informal , que descreve uma função como um *processo*? Bem, se você tem uma coleção de pares ordenados $(x,y)$, pode optar por ver o número da esquerda como uma entrada e o valor da direita como a saída. Se o nome da função é $f$ e você quer encontrar $f(x)$ para um número particular $x$, procure na coleção de pares ordenados para ver se $x$ aparece entre as primeiras coordenadas. Se aparecer, então $f(x)$ é o valor (único) de $y$ com o qual ele foi associado. Se não aparecer, então esse $x$ simplesmente não está no domínio de $f$, porque você não tem como determinar qual seria $f(x)$.
 
-**Example**
+**Exemplo**
 
-Using  Definition , a function $f$ could be given by $\{(1,4), (2,3), (5,3), (6,1)\}$.
+Usando a Definição , uma função $f$ poderia ser dada por $\{(1,4), (2,3), (5,3), (6,1)\}$.
 
-1. What is $f(1)?$ Since the ordered pair $(1,4)$ appears in the collection of ordered pairs, $f(1)=4$.
-2. What is $f(2)?$ Since the ordered pair $(2,3)$ appears in the collection of ordered pairs, $f(2)=3$.
-3. What is $f(3)?$ None of the ordered pairs in the collection start with 3, so $f(3)$ is undefined, and we would say that 3 is not in the domain of $f$.
+1. Qual é o valor de $f(1)?$ Como o par ordenado $(1,4)$ aparece na coleção de pares ordenados, $f(1)=4$.
+2. Qual é o valor de $f(2)?$ Como o par ordenado $(2,3)$ aparece na coleção de pares ordenados, $f(2)=3$.
+3. Qual é o valor de $f(3)?$ Nenhum dos pares ordenados da coleção começa com 3, então $f(3)$ é indefinido, e diríamos que 3 não está no domínio de $f$.
 
-**Example**
+**Exemplo**
 
-A Function Given as a Table
+Uma Função Dada como uma Tabela
 
-Consider the function $g$ expressed by  Figure . How is this "a collection of ordered pairs?" With tables the connection is most easily apparent. Pair off each $x$-value with its $y$-value.
+Considere a função $g$ expressa pela Figura . Como isso é "uma coleção de pares ordenados?" Com tabelas, a conexão é mais facilmente perceptível. Associe cada valor de $x$ com seu valor de $y$.
 
-In this case, we can view this function as:
+Neste caso, podemos ver esta função como:
 
 $$
- \left\{(12,0.16), (15,3.2), (18,3.2), (21,1.4), (24,0.98)\right\} 
+ \left\{(12,0{,}16), (15,3{,}2), (18,3{,}2), (21,1{,}4), (24,0{,}98)\right\} 
 $$
 
 .
 
-**Example**
+**Exemplo**
 
-A Function Given as a Formula
+Uma Função Dada como uma Fórmula
 
-Consider the function $h$ expressed by the formula $h(x)=x^2$. How is this "a collection of ordered pairs?"
+Considere a função $h$ expressa pela fórmula $h(x)=x^2$. Como isso é "uma coleção de pares ordenados?"
 
-This time, the collection is *really big*. Imagine an $x$-value, like $x=2$. We can calculate that $f(2)=2^2=4$. So the input 2 pairs with the output 4 and the ordered pair $(2,4)$ is part of the collection.
+Desta vez, a coleção é *muito grande*. Imagine um valor de $x$, como $x=2$. Podemos calcular que $f(2)=2^2=4$. Então a entrada 2 se associa à saída 4 e o par ordenado $(2,4)$ faz parte da coleção.
 
-You could move on to *any*$x$-value, like say $x=2.1$. We can calculate that $f(2.1)=2.1^2=4.41$. So the input 2.1 pairs with the output 4.41 and the ordered pair $(2.1,4.41)$ is part of the collection.
+Você poderia passar para *qualquer* valor de $x$, como, digamos, $x=2{,}1$. Podemos calcular que $f(2{,}1)=2{,}1^2=4{,}41$. Então a entrada 2.1 se associa à saída 4.41 e o par ordenado $(2{,}1,4{,}41)$ faz parte da coleção.
 
-The collection is so large that we cannot literally list all the ordered pairs as was done in  Example  and  Example . We just have to imagine this giant collection of ordered pairs. And if it helps to conceptualize it, we know that the ordered pairs $(2,4)$ and $(2.1,4.41)$ are included.
+A coleção é tão grande que não podemos literalmente listar todos os pares ordenados como foi feito no Exemplo e no Exemplo . Temos apenas que imaginar essa coleção gigante de pares ordenados. E, se ajudar a conceituar, sabemos que os pares ordenados $(2,4)$ e $(2{,}1,4{,}41)$ estão incluídos.
 
-**Example**
+**Exemplo**
 
-A Function Given as a Graph
+Uma Função Dada como um Gráfico
 
-Consider the functions $p$ and $q$ expressed in  Figure  and  Figure . How is each of these "a collection of ordered pairs?"
+Considere as funções $p$ e $q$ expressas na Figura e na Figura . Como cada uma delas é "uma coleção de pares ordenados?"
 
-In  Figure , we see that $p(1)=4$, $p(2)=3$, $p(5)=3$, and $p(6)=1$. The graph *literally is* the collection
+Na Figura , vemos que $p(1)=4$, $p(2)=3$, $p(5)=3$ e $p(6)=1$. O gráfico *é literalmente* a coleção
 
 $$
  \left\{(1,4), (2,3), (5,3), (6,1)\right\} 
@@ -62,109 +62,108 @@ $$
 
 .
 
-In  Figure , we can see a few whole number function values, like $q(0)=0$ and $q(1)=2$. But the entire curve has infinitely many points on it and we'd never be able to list them all. We just have to imagine the giant collection of ordered pairs. And if it helps to conceptualize it, we know that the ordered pairs $(0,0)$ and $(1,2)$ are included.
+Na Figura , podemos ver alguns valores de função que são números inteiros, como $q(0)=0$ e $q(1)=2$. Mas a curva inteira tem infinitos pontos e nunca conseguiríamos listá-los todos. Temos apenas que imaginar a coleção gigante de pares ordenados. E, se ajudar a conceituar, sabemos que os pares ordenados $(0,0)$ e $(1,2)$ estão incluídos.
 
-**Exercise**
+**Exercício**
 
-## Identifying What is *Not* a Function
+## Identificando o que *Não* é uma Função
 
-Just because you have a set of order pairs, a table, a graph, or an equation, it does not necessarily mean that you have a function. Conceptually, whatever you have needs to give consistent outputs if you feed it the same input. More technically, the set of ordered pairs is not allowed to have two ordered pairs that have the same $x$-value but different $y$-values.
+Só porque você tem um conjunto de pares ordenados, uma tabela, um gráfico ou uma equação, isso não significa necessariamente que você tem uma função. Conceitualmente, o que você tiver precisa fornecer saídas consistentes se você fornecer a mesma entrada. Mais tecnicamente, o conjunto de pares ordenados não pode ter dois pares ordenados que tenham o mesmo valor de $x$, mas valores de $y$ diferentes.
 
-**Example**
+**Exemplo**
 
-Consider each set of ordered pairs. Does it make a function?
+Considere cada conjunto de pares ordenados. Ele define uma função?
 
-1. $\left\{\left(5,9\right),\left(3,2\right),\left(\frac{1}{2},0.6\right),\left(5,1\right)\right\}$
-2. $\left\{\left(-5,12\right),\left(3,7\right),\left(\sqrt{2},1\right),\left(-0.9,4\right)\right\}$
-3. $\left\{\left(5,9\right),\left(3,9\right),\left(4.2,\sqrt{2}\right),\left(\frac{4}{3},\frac{1}{2}\right)\right\}$
-4. $\left\{\left(5,9\right),\left(0.7,2\right),\left(\sqrt{25},3\right),\left(\frac{2}{3},\frac{3}{2}\right)\right\}$
+1. $\left\{\left(5,9\right),\left(3,2\right),\left(\frac{1}{2},0{,}6\right),\left(5,1\right)\right\}$
+2. $\left\{\left(-5,12\right),\left(3,7\right),\left(\sqrt{2},1\right),\left(-0{,}9,4\right)\right\}$
+3. $\left\{\left(5,9\right),\left(3,9\right),\left(4{,}2,\sqrt{2}\right),\left(\frac{4}{3},\frac{1}{2}\right)\right\}$
+4. $\left\{\left(5,9\right),\left(0{,}7,2\right),\left(\sqrt{25},3\right),\left(\frac{2}{3},\frac{3}{2}\right)\right\}$
 
-1) This set of ordered pairs is *not* a function. The problem is that it has both $(5,9)$ and $(5,1)$. It uses the same $x$-value paired with two different $y$-values. We have no clear way to turn the input 5 into an output.
-2) This set of ordered pairs *is* a function. It is a collection of ordered pairs, and the $x$-values are never reused.
-3) This set of ordered pairs *is* a function. It is a collection of ordered pairs, and the $x$-values are never reused. You might note that the *output* value 9 appears twice, but that doesn't matter. That just tells us that the function turns 5 into 9 and it also turns 3 into 9.
-4) This set of ordered pairs is *not* a function, but it's a little tricky. One of the ordered pairs uses $\sqrt{25}$ as an input value. But that is the same as 5, which is also used as an input value.
+1) Este conjunto de pares ordenados *não* é uma função. O problema é que ele tem tanto $(5,9)$ quanto $(5,1)$. Ele usa o mesmo valor de $x$ associado a dois valores de $y$ diferentes. Não temos uma maneira clara de transformar a entrada 5 em uma saída.
+2) Este conjunto de pares ordenados *é* uma função. É uma coleção de pares ordenados, e os valores de $x$ nunca se repetem.
+3) Este conjunto de pares ordenados *é* uma função. É uma coleção de pares ordenados, e os valores de $x$ nunca se repetem. Você pode notar que o valor de *saída* 9 aparece duas vezes, mas isso não importa. Isso apenas nos diz que a função transforma 5 em 9 e também transforma 3 em 9.
+4) Este conjunto de pares ordenados *não* é uma função, mas é um pouco complicado. Um dos pares ordenados usa $\sqrt{25}$ como valor de entrada. Mas isso é o mesmo que 5, que também é usado como valor de entrada.
 
-Now that we understand how some sets of ordered pairs might not be functions, what about tables, graphs, and equations? If we are handed one of these things, can we tell whether or not it is giving us a function?
+Agora que entendemos como alguns conjuntos de pares ordenados podem não ser funções, e quanto a tabelas, gráficos e equações? Se recebermos uma dessas coisas, podemos dizer se ela nos dá ou não uma função?
 
-**Exercise**
+**Exercício**
 
-Does This Table Make a Function?
+Esta Tabela Define uma Função?
 
-**Example**
+**Exemplo**
 
-Does This Graph Make a Function?
+Este Gráfico Define uma Função?
 
-Which of these graphs make $y$ a function of $x$?
+Qual destes gráficos faz de $y$ uma função de $x$?
 
-The graph in  Figure  does *not* make $y$ a function of $x$. Two ordered pairs on that graph are $(-3,1)$ and $(-3,-2)$, so an input value is used twice with different output values.
+O gráfico da Figura *não* faz de $y$ uma função de $x$. Dois pares ordenados nesse gráfico são $(-3,1)$ e $(-3,-2)$, então um valor de entrada é usado duas vezes com valores de saída diferentes.
 
-The graph in  Figure  does *not* make $y$ a function of $x$. There are many ordered pairs with the same input value but different output values. For example, $(2,-2)$ and $(2,4)$.
+O gráfico da Figura *não* faz de $y$ uma função de $x$. Há muitos pares ordenados com o mesmo valor de entrada, mas valores de saída diferentes. Por exemplo, $(2,-2)$ e $(2,4)$.
 
-The graph in  Figure *does* make $y$ a function of $x$. It appears that no matter what $x$-value you choose on the $x$-axis, there is exactly one $y$-value paired up with it on the graph.
+O gráfico da Figura *faz* de $y$ uma função de $x$. Parece que, não importa qual valor de $x$ você escolha no eixo $x$, há exatamente um valor de $y$ associado a ele no gráfico.
 
-The graph in  Figure *does* make $y$ a function of $x$, but we should discuss. The hollow dots on the line indicate that the line goes right up to that point, but never reaches it. We say there is a "hole" in the graph at these places. For two of these holes, there is a separate ordered pair immediately above or below the hole. The graph has the ordered pair $(-4,4)$. It *also* has ordered pairs like $(\text{very close to }{-4},\text{very close to }0)$, but it does not have $(-4,0)$. Overall, there is no $x$-value that is used twice with different $y$-values, so this graph does make $y$ a function of $x$
+O gráfico da Figura *faz* de $y$ uma função de $x$, mas devemos discutir. Os pontos vazados na reta indicam que a reta vai até esse ponto, mas nunca o alcança. Dizemos que há um "buraco" no gráfico nesses lugares. Para dois desses buracos, há um par ordenado separado imediatamente acima ou abaixo do buraco. O gráfico tem o par ordenado $(-4,4)$. Ele *também* tem pares ordenados como $(\text{muito próximo de }{-4},\text{muito próximo de }0)$, mas não tem $(-4,0)$. No geral, não há valor de $x$ que seja usado duas vezes com valores de $y$ diferentes, então este gráfico faz de $y$ uma função de $x$
 
-The graph in  Figure  does *not* make $y$ a function of $x$. There are many ordered pairs with the same input value but different output values. For example, $(0,1)$, $(0,3)$, $(0,-1)$, $(0,5)$, and $(0,-6)$ all use $x=0$.
+O gráfico da Figura *não* faz de $y$ uma função de $x$. Há muitos pares ordenados com o mesmo valor de entrada, mas valores de saída diferentes. Por exemplo, $(0,1)$, $(0,3)$, $(0,-1)$, $(0,5)$ e $(0,-6)$ todos usam $x=0$.
 
-The graph in  Figure  does *not* make $y$ a function of $x$. There are many ordered pairs with the same input value but different output values. For example at $x=2$, there is both a positive and a negative associated $y$-value. It's hard to say exactly what these $y$-values are, but we don't have to.
+O gráfico da Figura *não* faz de $y$ uma função de $x$. Há muitos pares ordenados com o mesmo valor de entrada, mas valores de saída diferentes. Por exemplo, em $x=2$, há tanto um valor de $y$ positivo quanto um negativo associados. É difícil dizer exatamente quais são esses valores de $y$, mas não precisamos.
 
-This last set of examples might reveal something to you. For instance in  Figure , the issue is that there are places on the graph with the same $x$-value, but different $y$-values. Visually, what that means is there are places on the graph that are directly above/below each other. Thinking about this leads to a quick visual "test" to determine if a graph gives $y$ as a function of $x$.
+Este último conjunto de exemplos pode revelar algo para você. Por exemplo, na Figura , o problema é que há lugares no gráfico com o mesmo valor de $x$, mas valores de $y$ diferentes. Visualmente, o que isso significa é que há lugares no gráfico que estão diretamente acima/abaixo um do outro. Pensar sobre isso leva a um rápido "teste" visual para determinar se um gráfico dá $y$ como uma função de $x$.
 
-**Fact**
+**Fato**
 
-Vertical Line Test
+Teste da Reta Vertical
 
-Given a graph in the $xy$-plane, if a vertical line ever touches it in more than one place, the graph does *not* give $y$ as a function of $x$. If vertical lines only ever touch the graph once or never at all, then the graph *does* give $y$ as a function of $x$.
+Dado um gráfico no plano $xy$, se uma reta vertical o tocar em mais de um lugar, o gráfico *não* dá $y$ como uma função de $x$. Se as retas verticais tocarem o gráfico apenas uma vez ou nunca, então o gráfico *dá* $y$ como uma função de $x$.
 
-**Example**
+**Exemplo**
 
-In each graph from  Example , we can apply the   .
+Em cada gráfico do Exemplo , podemos aplicar o   .
 
-*A vertical line touching the graph twice makes this graph not give $y$ as a function of $x$.*
+*Uma reta vertical tocando o gráfico duas vezes faz com que este gráfico não dê $y$ como uma função de $x$.*
 
-*A vertical line touching the graph twice makes this graph not give $y$ as a function of $x$.*
+*Uma reta vertical tocando o gráfico duas vezes faz com que este gráfico não dê $y$ como uma função de $x$.*
 
-*All vertical lines only touch the graph once, so this graph does give $y$ as a function of $x$.*
+*Todas as retas verticais tocam o gráfico apenas uma vez, então este gráfico dá $y$ como uma função de $x$.*
 
-*All vertical lines only touch the graph once, or not at all, so this graph does give $y$ as a function of $x$.*
+*Todas as retas verticais tocam o gráfico apenas uma vez, ou não o tocam, então este gráfico dá $y$ como uma função de $x$.*
 
-*A vertical line touching the graph more than once makes this graph not give $y$ as a function of $x$.*
+*Uma reta vertical tocando o gráfico mais de uma vez faz com que este gráfico não dê $y$ como uma função de $x$.*
 
-*A vertical line touching the graph more than once makes this graph not give $y$ as a function of $x$.*
+*Uma reta vertical tocando o gráfico mais de uma vez faz com que este gráfico não dê $y$ como uma função de $x$.*
 
-Lastly, we come to equations. Certain equations with variables $x$ and $y$ clearly make $y$ a function of $x$. For example, $y=x^2+1$ says that if you have an $x$-value, all you have to do is substitute it into that equation and you will have determined an output $y$-value. You could then name the function $f$ and give a formula for it: $f(x)=x^2+1$.
+Por fim, chegamos às equações. Certas equações com variáveis $x$ e $y$ claramente fazem de $y$ uma função de $x$. Por exemplo, $y=x^2+1$ diz que, se você tem um valor de $x$, tudo o que você precisa fazer é substituí-lo nessa equação e você terá determinado um valor de saída $y$. Você poderia então nomear a função $f$ e dar uma fórmula para ela: $f(x)=x^2+1$.
 
-With other equations, it may not be immediately clear whether or not they make $y$ a function of $x$.
+Com outras equações, pode não estar imediatamente claro se elas fazem ou não de $y$ uma função de $x$.
 
-**Example**
+**Exemplo**
 
-Do each of these equations make $y$ a function of $x$?
+Cada uma destas equações faz de $y$ uma função de $x$?
 
 1. $2x+3y=5$
 2. $y=\pm\sqrt{x+4}$
 3. $x^2+y^2=9$
 
-1) The equation $2x+3y=5$*does* make $y$ a function of $x$. Here are three possible explanations.
-   1. You recognize that the graph of this equation would be a non-vertical line, and so it would pass the   .
-   2. Imagine that you have a specific value for $x$ and you substitute it in to $2x+3y=5$. Will you be able to use algebra to solve for $y$? All you will need is to simplify, subtract from both sides, and divide on both sides, so you will be able to determine $y$.
-   3. Can you just isolate $y$ in terms of $x$? Yes, a few steps of algebra can turn $2x+3y=5$ into $y=\frac{5-2x}{3}$. Now you have an explicit formula for $y$ in terms of $x$, so $y$ is a function of $x$.
-2) The equation $y=\pm\sqrt{x+4}$ does *not* make $y$ a function of $x$. Just having the $\pm$ (plus *or* minus) in the equation immediately tells you that for almost any valid $x$-value, there would be *two* associated $y$-values.
-3) The equation $x^2+y^2=9$ does *not* make $y$ a function of $x$. Here are three possible explanations.
-   1. Imagine that you have a specific value for $x$ and you substitute it in to $x^2+y^2=9$. Will you be able to use algebra to solve for $y$? For example, if you substitute in $x=1$, then you have $1+y^2=9$, which simplifies to $y^2=8$. Can you really determine what $y$ is? No, because it could be $\sqrt{8}$ or it could be $-\sqrt{8}$. So this equation does not provide you with a way to turn $x$-values into $y$-values.
-   2. Can you just isolate $y$ in terms of $x$? You might get started and use algebra to convert $x^2+y^2=9$ into $y^2=9-x^2$. But what now? The best you can do is acknowledge that $y$ is either the positive or the negative square root of $9 - x^2$. You might write $y=\pm\sqrt{9-x^2}$. But now for almost any valid $x$-value, there are *two* associated $y$-values.
-   3. You recognize that the graph of this equation would be a circle with radius 3, and so it would not pass the   .
+1) A equação $2x+3y=5$*faz* de $y$ uma função de $x$. Aqui estão três explicações possíveis.
+   1. Você reconhece que o gráfico desta equação seria uma reta não vertical e, portanto, passaria no   .
+   2. Imagine que você tem um valor específico para $x$ e o substitui em $2x+3y=5$. Você conseguirá usar álgebra para resolver em relação a $y$? Tudo o que você precisará é simplificar, subtrair de ambos os lados e dividir em ambos os lados, então você conseguirá determinar $y$.
+   3. Você consegue simplesmente isolar $y$ em termos de $x$? Sim, alguns passos de álgebra podem transformar $2x+3y=5$ em $y=\frac{5-2x}{3}$. Agora você tem uma fórmula explícita para $y$ em termos de $x$, então $y$ é uma função de $x$.
+2) A equação $y=\pm\sqrt{x+4}$ *não* faz de $y$ uma função de $x$. Só o fato de haver o $\pm$ (mais *ou* menos) na equação já lhe diz que, para quase qualquer valor válido de $x$, haveria *dois* valores de $y$ associados.
+3) A equação $x^2+y^2=9$ *não* faz de $y$ uma função de $x$. Aqui estão três explicações possíveis.
+   1. Imagine que você tem um valor específico para $x$ e o substitui em $x^2+y^2=9$. Você conseguirá usar álgebra para resolver em relação a $y$? Por exemplo, se você substituir $x=1$, então você tem $1+y^2=9$, que simplifica para $y^2=8$. Você consegue realmente determinar o que é $y$? Não, porque poderia ser $\sqrt{8}$ ou poderia ser $-\sqrt{8}$. Então esta equação não lhe fornece uma maneira de transformar valores de $x$ em valores de $y$.
+   2. Você consegue simplesmente isolar $y$ em termos de $x$? Você pode começar e usar álgebra para converter $x^2+y^2=9$ em $y^2=9-x^2$. Mas e agora? O melhor que você pode fazer é reconhecer que $y$ é ou a raiz quadrada positiva ou a negativa de $9 - x^2$. Você poderia escrever $y=\pm\sqrt{9-x^2}$. Mas agora, para quase qualquer valor válido de $x$, há *dois* valores de $y$ associados.
+   3. Você reconhece que o gráfico desta equação seria um círculo de raio 3 e, portanto, não passaria no   .
 
-**Exercise**
-
-##
-
-**Exercise**
-
-Suppose you have a "relation". That is, a set of order pairs, a table of $x$- and $y$-values, a graph, or an equation in $x$ and $y$. What is the one thing that could happen that would make the relation *not* be a function?
-
-**Exercise**
-
-Explain how to use the vertical line test.
+**Exercício**
 
 ##
 
+**Exercício**
+
+Suponha que você tenha uma "relação". Ou seja, um conjunto de pares ordenados, uma tabela de valores de $x$ e $y$, um gráfico ou uma equação em $x$ e $y$. Qual é a única coisa que poderia acontecer que faria a relação *não* ser uma função?
+
+**Exercício**
+
+Explique como usar o teste da reta vertical.
+
+##

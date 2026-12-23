@@ -1,15 +1,15 @@
 {
   "concept": "alg.eq.absolute_value",
-  "setup": "You are solving |x + [[b]]| = [[a]].",
+  "setup": "Você está resolvendo |x + [[b]]| = [[a]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The absolute value of something equals [[a]] in exactly two cases: the thing is [[a]], or it is −[[a]]. Split the equation in two rather than guessing one."
+      "say": "O valor absoluto de algo é igual a [[a]] em exatamente dois casos: esse algo é [[a]], ou é −[[a]]. Separe a equação em duas em vez de adivinhar uma."
     },
     {
       "fact": "r1",
-      "say": "Solving each gives x = [[r1]] or x = [[r2]]."
+      "say": "Resolvendo cada uma, obtemos x = [[r1]] ou x = [[r2]]."
     }
   ],
-  "answer": "So the solutions are [[r1]] and [[r2]]."
+  "answer": "Portanto, as soluções são [[r1]] e [[r2]]."
 }

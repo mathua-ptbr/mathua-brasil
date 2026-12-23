@@ -1,15 +1,15 @@
 {
   "concept": "alg.quad.incomplete",
-  "setup": "You are solving x² − [[k2]] = 0.",
+  "setup": "Você está resolvendo x² − [[k2]] = 0.",
   "steps": [
     {
       "fact": "k2",
-      "say": "Move the constant across to get x² = [[k2]], and since [[k2]] is a perfect square the square root is exact: √[[k2]] = [[k]]."
+      "say": "Passe a constante para o outro lado para obter x² = [[k2]] e, como [[k2]] é um quadrado perfeito, a raiz quadrada é exata: √[[k2]] = [[k]]."
     },
     {
       "fact": "k",
-      "say": "A square root has two signs, which is where the ± comes from."
+      "say": "Uma raiz quadrada tem dois sinais, e é daí que vem o ±."
     }
   ],
-  "answer": "So the solutions are [[k]] and −[[k]]."
+  "answer": "Portanto, as soluções são [[k]] e −[[k]]."
 }

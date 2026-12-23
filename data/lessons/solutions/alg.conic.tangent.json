@@ -1,15 +1,15 @@
 {
   "concept": "alg.conic.tangent",
-  "setup": "The tangent touches the [[curve]] at \\(([[point_x]], [[point_y]])\\).",
+  "setup": "A reta tangente toca a [[curve]] no ponto \\(([[point_x]], [[point_y]])\\).",
   "steps": [
     {
       "fact": "slope",
-      "say": "The tangent slope at that point is [[slope]]."
+      "say": "O coeficiente angular da reta tangente nesse ponto é [[slope]]."
     },
     {
       "fact": "intercept",
-      "say": "The tangent meets the axis at [[intercept]]."
+      "say": "A reta tangente intersecta o eixo em [[intercept]]."
     }
   ],
-  "answer": "At \\(([[point_x]], [[point_y]])\\) the tangent has slope [[slope]] and intercept [[intercept]]."
+  "answer": "No ponto \\(([[point_x]], [[point_y]])\\), a reta tangente tem coeficiente angular [[slope]] e interseção [[intercept]]."
 }

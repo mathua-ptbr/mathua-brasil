@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Identify a radical inequality",
-      "Recognize the index",
-      "Prepare to isolate"
+      "Identificar uma inequação com radical",
+      "Reconhecer o índice",
+      "Preparar para isolar"
     ]
   },
   {
-    "label": "Even vs odd radicals",
-    "section": "Even-index radicals versus odd-index radicals",
+    "label": "Radicais de índice par vs ímpar",
+    "section": "Radicais de índice par versus radicais de índice ímpar",
     "subgoals": [
-      "Handle domain for even roots",
-      "Allow negatives for odd roots",
-      "Adjust the method"
+      "Tratar o domínio para raízes de índice par",
+      "Permitir valores negativos para raízes de índice ímpar",
+      "Ajustar o método"
     ]
   },
   {
-    "label": "Solution steps",
-    "section": "Typical solution steps",
+    "label": "Passos da resolução",
+    "section": "Passos típicos de resolução",
     "subgoals": [
-      "Isolate the radical",
-      "Raise both sides",
-      "Check the domain and solutions"
+      "Isolar o radical",
+      "Elevar ambos os lados",
+      "Verificar o domínio e as soluções"
     ]
   }
 ]

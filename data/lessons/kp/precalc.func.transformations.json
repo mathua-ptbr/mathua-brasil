@@ -1,7 +1,7 @@
 [
   {
     "label": "Introduction",
-    "section": "Introduction",
+    "section": "Introdução",
     "subgoals": [
       "Order the analysis: domain, symmetry, intercepts, sign, asymptotes",
       "Feed f' into increasing versus decreasing intervals",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Domain",
-    "section": "Domain",
+    "section": "Domínio",
     "subgoals": [
       "Scan x^3 - 2x for denominators, roots, and logs",
       "Admit all of R as the polynomial domain",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Symmetry",
-    "section": "Symmetry",
+    "section": "Simetria",
     "subgoals": [
       "Compute f(-x) = -x^3 + 2x for x^3 - 2x",
       "Match f(-x) against -f(x) = -x^3 + 2x",

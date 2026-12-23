@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to inequalities",
-    "section": "Introduction to inequalities",
+    "label": "Introdução às inequações",
+    "section": "Introdução às inequações",
     "subgoals": [
-      "Define inequalities",
-      "Read the symbols",
-      "Prepare to solve"
+      "Definir inequações",
+      "Ler os símbolos",
+      "Preparar-se para resolver"
     ]
   },
   {
-    "label": "Geometric interpretation",
-    "section": "Geometric interpretation",
+    "label": "Interpretação geométrica",
+    "section": "Interpretação geométrica",
     "subgoals": [
-      "Place solutions on the number line",
-      "Shade the valid region",
-      "Use open and closed dots"
+      "Colocar as soluções na reta numérica",
+      "Destacar a região válida",
+      "Usar pontos abertos e fechados"
     ]
   },
   {
-    "label": "Absolute value inequalities",
-    "section": "Absolute value inequalities",
+    "label": "Inequações com valor absoluto",
+    "section": "Inequações com valor absoluto",
     "subgoals": [
-      "Set up the two cases",
-      "Solve each interval",
-      "Combine the result"
+      "Montar os dois casos",
+      "Resolver cada intervalo",
+      "Combinar o resultado"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "alg.exp.compound",
-  "setup": "The principal is [[p]] dollars, the annual rate is [[r]] percent, and the money is left for [[t]] years.",
+  "setup": "O capital inicial é [[p]] reais, a taxa anual é [[r]] por cento, e o dinheiro fica aplicado por [[t]] anos.",
   "steps": [
     {
       "fact": "r",
-      "say": "The annual growth factor is 1 + [[r]]/100."
+      "say": "O fator de crescimento anual é 1 + [[r]]/100."
     },
     {
       "fact": "t",
-      "say": "Raise that factor to the power [[t]] and multiply by the principal [[p]]."
+      "say": "Eleve esse fator à potência [[t]] e multiplique pelo capital inicial [[p]]."
     }
   ],
-  "answer": "So the balance at the end is [[answer]] dollars."
+  "answer": "Portanto, o saldo ao final é [[answer]] reais."
 }

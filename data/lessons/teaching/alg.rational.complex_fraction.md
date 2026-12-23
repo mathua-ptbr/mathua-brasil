@@ -1,15 +1,15 @@
-# Simplifying Complex Fractions
+# Simplificando Frações Complexas
 
-**Complex fraction:** a fraction whose numerator or denominator is itself a fraction; it is simplified by rewriting the division as a multiplication by the reciprocal.
+**Fração complexa:** uma fração cujo numerador ou denominador é ele mesmo uma fração; ela é simplificada reescrevendo a divisão como uma multiplicação pelo inverso.
 
-## Dividing is multiplying by the reciprocal
+## Dividir é multiplicar pelo inverso
 
-A fraction divided by a fraction is the product of the first and the reciprocal of the second, so a complex fraction collapses to a single fraction in one step. The numerator goes on top of the result and the denominator's numerator and denominator swap below. Clearing the inner fractions this way is faster and less error-prone than multiplying every part by a common denominator.
+Uma fração dividida por uma fração é o produto da primeira pelo inverso da segunda, de modo que uma fração complexa se reduz a uma única fração em um só passo. O numerador vai para cima do resultado e o numerador e o denominador do denominador se invertem embaixo. Eliminar as frações internas dessa forma é mais rápido e menos sujeito a erros do que multiplicar cada parte por um denominador comum.
 
-## Combining the inner parts first
+## Combinando primeiro as partes internas
 
-When the numerator or denominator is a sum of fractions rather than a single fraction, it must first be written over a common denominator. Only after each part is a single fraction does the reciprocal rule apply. Doing the work in this order avoids the common mistake of inverting a sum term by term, which is not valid.
+Quando o numerador ou o denominador é uma soma de frações em vez de uma única fração, ele deve primeiro ser escrito sobre um denominador comum. Só depois que cada parte é uma única fração é que a regra do inverso se aplica. Fazer o trabalho nessa ordem evita o erro comum de inverter uma soma termo a termo, o que não é válido.
 
-## Keeping track of restrictions
+## Acompanhando as restrições
 
-Every simplification of a complex fraction carries hidden restrictions, because each denominator that appears forbids a value of the variable. These restrictions must be recorded even after the factor that caused them cancels, since the original expression was undefined there. The final simplified form is equal to the original on the common domain, and the domain is the intersection of all the denominators' admissible values.
+Toda simplificação de uma fração complexa carrega restrições ocultas, porque cada denominador que aparece proíbe um valor da variável. Essas restrições devem ser registradas mesmo depois que o fator que as causou se cancela, pois a expressão original era indefinida naquele ponto. A forma simplificada final é igual à original no domínio comum, e o domínio é a interseção dos valores admissíveis de todos os denominadores.

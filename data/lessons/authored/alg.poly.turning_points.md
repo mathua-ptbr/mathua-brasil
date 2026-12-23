@@ -1,27 +1,27 @@
-# Turning points of a polynomial
+# Pontos de inflexão de um polinômio
 
-A turning point is a place where a polynomial changes from increasing to decreasing, or the other way around. A smooth graph can bend only so many times, and its degree says how many bends are possible.
+Um ponto de inflexão é um lugar onde um polinômio passa de crescente para decrescente, ou o contrário. Um gráfico suave pode se curvar apenas um número limitado de vezes, e seu grau indica quantas curvaturas são possíveis.
 
-## Degree sets the ceiling
+## O grau define o teto
 
-The derivative of a degree \(n\) polynomial has degree \(n-1\). That single fact gives the ceiling: a polynomial of degree \(n\) has at most \(n-1\) turning points.
+A derivada de um polinômio de grau \(n\) tem grau \(n-1\). Esse único fato fornece o teto: um polinômio de grau \(n\) tem no máximo \(n-1\) pontos de inflexão.
 
-A line has degree one and no turns. A parabola has degree two and one turn. A cubic can turn twice. The pattern continues, and no choice of coefficients can beat it.
+Uma reta tem grau um e nenhuma curvatura. Uma parábola tem grau dois e uma curvatura. Uma cúbica pode se curvar duas vezes. O padrão continua, e nenhuma escolha de coeficientes pode superá-lo.
 
-The ceiling is a maximum, not a promise. A cubic may have two turns, one turn, or none, depending on whether its derivative has two real zeros, one repeated zero, or no real zeros. What the degree fixes is the largest number that is possible, not the number the graph must have.
+O teto é um máximo, não uma garantia. Uma cúbica pode ter duas curvaturas, uma curvatura ou nenhuma, dependendo de sua derivada ter dois zeros reais, um zero repetido ou nenhum zero real. O que o grau fixa é o maior número possível, não o número que o gráfico necessariamente tem.
 
-## The derivative counts turns
+## A derivada conta as curvaturas
 
-At a turning point the graph is momentarily flat, so the derivative is zero there. Turning points therefore live among the solutions of \(f'(x)=0\), which is why the degree of the derivative controls them.
+Em um ponto de inflexão, o gráfico fica momentaneamente plano, então a derivada é zero ali. Os pontos de inflexão, portanto, estão entre as soluções de \(f'(x)=0\), e é por isso que o grau da derivada os controla.
 
-A root of the derivative does not always produce a turn. If the derivative touches zero and stays on the same side, as with \(f(x)=x^3\) at the origin, the graph flattens but keeps moving in the same direction. Such a repeated root costs degree without adding a turn, so the count can be lower than the ceiling.
+Uma raiz da derivada nem sempre produz uma curvatura. Se a derivada toca o zero e permanece do mesmo lado, como em \(f(x)=x^3\) na origem, o gráfico se achata, mas continua se movendo na mesma direção. Essa raiz repetida consome grau sem acrescentar uma curvatura, então a contagem pode ser menor que o teto.
 
-For the greatest possible number, every zero of the derivative is a simple zero and each one changes the sign of the slope. Then the turns occur one after another, and the count reaches the degree of the derivative.
+Para o maior número possível, todo zero da derivada é um zero simples e cada um muda o sinal da inclinação. Então as curvaturas ocorrem uma após a outra, e a contagem atinge o grau da derivada.
 
-## From turns back to degree
+## Das curvaturas de volta ao grau
 
-The relationship also runs backward. If a polynomial has \(t\) turning points, its derivative must have at least \(t\) real zeros, so the derivative has degree at least \(t\). The polynomial itself then has degree at least \(t+1\).
+A relação também funciona ao contrário. Se um polinômio tem \(t\) pontos de inflexão, sua derivada deve ter pelo menos \(t\) zeros reais, então a derivada tem grau pelo menos \(t\). O próprio polinômio tem, então, grau pelo menos \(t+1\).
 
-This is the least possible degree, not the exact degree. A quartic can have three turning points only if its derivative is a cubic with three real zeros, but the same quartic might be written with extra terms that do not add turns. Extras such as a y-intercept shift the graph without changing how many times it bends.
+Esse é o menor grau possível, não o grau exato. Uma quártica pode ter três pontos de inflexão apenas se sua derivada for uma cúbica com três zeros reais, mas a mesma quártica pode ser escrita com termos extras que não acrescentam curvaturas. Extras como um deslocamento da interseção com o eixo y deslocam o gráfico sem mudar quantas vezes ele se curva.
 
-To use the rule, count the turns and add one. That is the smallest degree that can produce the picture. To go the other way, read the degree and subtract one. That is the largest number of turns the polynomial can have.
+Para usar a regra, conte as curvaturas e some um. Esse é o menor grau que pode produzir a figura. Para ir no sentido contrário, leia o grau e subtraia um. Esse é o maior número de curvaturas que o polinômio pode ter.

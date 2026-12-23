@@ -1,15 +1,15 @@
 {
   "concept": "alg.poly.special",
-  "setup": "You are squaring ([[a]]x + [[b]]).",
+  "setup": "Você está elevando ([[a]]x + [[b]]) ao quadrado.",
   "steps": [
     {
       "fact": "a2",
-      "say": "(A + B)² is A² + 2AB + B², and the middle term is doubled because every cross term appears twice in the full FOIL."
+      "say": "(A + B)² é A² + 2AB + B², e o termo do meio é dobrado porque cada termo cruzado aparece duas vezes no produto completo."
     },
     {
       "fact": "mid",
-      "say": "So ([[a]]x)² = [[a2]]x², twice gives 2 × [[a]] × [[b]] = [[mid]], and [[b]]² = [[b2]]."
+      "say": "Assim, ([[a]]x)² = [[a2]]x², o dobro dá 2 × [[a]] × [[b]] = [[mid]], e [[b]]² = [[b2]]."
     }
   ],
-  "answer": "So it expands to [[a2]]x² + [[mid]]x + [[b2]]."
+  "answer": "Portanto, a expansão é [[a2]]x² + [[mid]]x + [[b2]]."
 }

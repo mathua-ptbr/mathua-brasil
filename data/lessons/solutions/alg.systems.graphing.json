@@ -1,15 +1,15 @@
 {
   "concept": "alg.systems.graphing",
-  "setup": "The lines are \\(y = [[m1]]x + [[b1]]\\) and \\(y = [[m2]]x + [[b2]]\\).",
+  "setup": "As retas são \\(y = [[m1]]x + [[b1]]\\) e \\(y = [[m2]]x + [[b2]]\\).",
   "steps": [
     {
       "fact": "x",
-      "say": "Setting the expressions equal gives \\(x = [[x]]\\)."
+      "say": "Igualando as expressões, obtemos \\(x = [[x]]\\)."
     },
     {
       "fact": "y",
-      "say": "Substituting back gives \\(y = [[y]]\\)."
+      "say": "Substituindo de volta, obtemos \\(y = [[y]]\\)."
     }
   ],
-  "answer": "The lines intersect at \\(([[x]], [[y]])\\)."
+  "answer": "As retas se intersectam em \\(([[x]], [[y]])\\)."
 }

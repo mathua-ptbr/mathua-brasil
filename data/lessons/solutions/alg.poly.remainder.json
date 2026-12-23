@@ -1,15 +1,15 @@
 {
   "concept": "alg.poly.remainder",
-  "setup": "Divide \\(f(x) = [[poly]]\\) by \\(x - [[a]]\\).",
+  "setup": "Divida \\(f(x) = [[poly]]\\) por \\(x - [[a]]\\).",
   "steps": [
     {
       "fact": "a",
-      "say": "The divisor is zero when \\(x = [[a]]\\)."
+      "say": "O divisor é zero quando \\(x = [[a]]\\)."
     },
     {
       "fact": "remainder",
-      "say": "The remainder theorem gives \\(f([[a]]) = [[remainder]]\\)."
+      "say": "O teorema do resto dá \\(f([[a]]) = [[remainder]]\\)."
     }
   ],
-  "answer": "So the remainder is \\([[remainder]]\\)."
+  "answer": "Portanto, o resto é \\([[remainder]]\\)."
 }

@@ -1,55 +1,55 @@
-> Content sourced from [Algebrica](https://algebrica.org/logarithmic-equations/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/logarithmic-equations/), CC BY-NC 4.0
 
-# Logarithmic Equations
+# Equações logarítmicas
 
-## Introduction
+## Introdução
 
-Logarithmic equations are [equations](<../equations>) in which the unknown appears inside a [logarithm](<../logarithms>). To solve them, it is crucial to understand the properties of logarithms and how these can be applied to isolate and determine the value of the unknown. A logarithmic equation takes the form:
+As equações logarítmicas são [equações](<../equations>) nas quais a incógnita aparece dentro de um [logaritmo](<../logarithms>). Para resolvê-las, é fundamental compreender as propriedades dos logaritmos e como estas podem ser aplicadas para isolar e determinar o valor da incógnita. Uma equação logarítmica tem a forma:
 
 \[\log_af(x) = g(x) \]
 
-  * \( a \) is the base of the logarithm and it must meet the condition \( a \gt 0, a\neq 1 \)
+  * \( a \) é a base do logaritmo e deve satisfazer a condição \( a \gt 0, a\neq 1 \)
 
-  * \(f(x)\), the argument of the logarithm must be greater than zero. This is because the [logarithmic function](<../logarithmic-function/>) is only defined for positive [numbers](<../types-of-numbers>).
-
-
-##### Solving logarithmic equations relies on a solid understanding of logarithmic properties, such as the product, quotient, and power rules, which allow complex expressions to be simplified and the variable to be isolated more easily.
-
-## How to solve logarithmic equations
-
-The resolution process for logarithmic equations can be structured into four fundamental steps:
-
-  * Determine the [domain](<../determining-the-domain-of-a-function/>) of the equations by ensuring the arguments of all logarithmic expressions are greater than 0 and remembering that the base must be greater than 0 and different from 1. \[\log_af(x) = \begin{cases} a > 0 \\\\[0.6em] a \neq 1 \\\\[0.6em] f(x) > 0 \\\ \end{cases} \]
-
-  * Apply [logarithmic properties](<../logarithms>), such as the product, quotient, and power rules, to combine and simplify the logarithmic terms. This step aims to reduce the initial equation to a simpler form that allows for isolating the variable.
-
-  * Once the equation is simplified, solve for the variable by eliminating the logarithms. This often involves exponentiating both sides of the equation to remove the logarithmic functions.
-
-  * Substitute the solutions back into the original equation to ensure that they satisfy the equation. Check that all solutions are within the domain of the original logarithmic functions.
+  * \(f(x)\), o argumento do logaritmo, deve ser maior que zero. Isso porque a [função logarítmica](<../logarithmic-function/>) só está definida para [números](<../types-of-numbers>) positivos.
 
 
-##### As a final remark, note that the domain restrictions identified in the first step often lead naturally to additional conditions on the variable. A systematic treatment of these cases can be found in the dedicated section on [logarithmic inequalities](<../logarithmic-inequalities/>), which complements the solution of logarithmic equations.
+##### A resolução de equações logarítmicas depende de uma compreensão sólida das propriedades dos logaritmos, como as regras do produto, do quociente e da potência, que permitem simplificar expressões complexas e isolar a variável com mais facilidade.
 
-## Simplified forms of logarithmic equations
+## Como resolver equações logarítmicas
 
-Once a logarithmic equation is simplified to a form suitable for solving the variable, the following strategies may occur. The equation is reduced to the form: \[\log_a f(x) = \log_a g(x) \] In this case, we can use the fact that when two logarithms with the same base are equal, their arguments must also be equal. Therefore, it is sufficient to set the two arguments equal and solve the resulting equation for the variable \( x \): \[f(x) = g(x) \]
+O processo de resolução de equações logarítmicas pode ser estruturado em quatro etapas fundamentais:
 
-##### This equivalence is valid only when both logarithmic expressions are defined. Always check that \(f(x) > 0\), \(g(x) > 0\) and that the base satisfies \(a > 0\) and \(a ≠ 1\) before equating the arguments.
+  * Determine o [domínio](<../determining-the-domain-of-a-function/>) das equações, garantindo que os argumentos de todas as expressões logarítmicas sejam maiores que 0 e lembrando que a base deve ser maior que 0 e diferente de 1. \[\log_af(x) = \begin{cases} a > 0 \\\\[0.6em] a \neq 1 \\\\[0.6em] f(x) > 0 \\\ \end{cases} \]
+
+  * Aplique as [propriedades dos logaritmos](<../logarithms>), como as regras do produto, do quociente e da potência, para combinar e simplificar os termos logarítmicos. Esta etapa tem como objetivo reduzir a equação inicial a uma forma mais simples que permita isolar a variável.
+
+  * Uma vez simplificada a equação, resolva para a variável eliminando os logaritmos. Isso geralmente envolve exponenciar ambos os lados da equação para remover as funções logarítmicas.
+
+  * Substitua as soluções de volta na equação original para garantir que elas satisfaçam a equação. Verifique se todas as soluções estão dentro do domínio das funções logarítmicas originais.
 
 
-The equation is reduced to the form: \[\log_a f(x) = b \] In this case, since no further simplifications can be made, the solution requires using the definition of the logarithm and converting to the exponential form, resulting in: \[f(x) = a^b \]
+##### Como observação final, note que as restrições de domínio identificadas na primeira etapa frequentemente levam naturalmente a condições adicionais sobre a variável. Um tratamento sistemático desses casos pode ser encontrado na seção dedicada às [inequações logarítmicas](<../logarithmic-inequalities/>), que complementa a resolução de equações logarítmicas.
+
+## Formas simplificadas de equações logarítmicas
+
+Uma vez que uma equação logarítmica é simplificada para uma forma adequada à resolução da variável, as seguintes estratégias podem ocorrer. A equação é reduzida à forma: \[\log_a f(x) = \log_a g(x) \] Neste caso, podemos usar o fato de que, quando dois logaritmos de mesma base são iguais, seus argumentos também devem ser iguais. Portanto, basta igualar os dois argumentos e resolver a equação resultante para a variável \( x \): \[f(x) = g(x) \]
+
+##### Esta equivalência é válida apenas quando ambas as expressões logarítmicas estão definidas. Verifique sempre que \(f(x) > 0\), \(g(x) > 0\) e que a base satisfaz \(a > 0\) e \(a ≠ 1\) antes de igualar os argumentos.
 
 
-The equation is reduced to the form \[\log_a^2(x+c) + \log_a(x+c) + k = 0 \] where logarithms raised to a certain power \(n\) appear, with the same base and the same argument. In this case, we can use a substitution of the type \(z = \log_a(x+c)\), obtaining: \(z^2 + z + k\). The equation is thus transformed into a [quadratic equation](<../quadratic-equation>) or an equation of degree \(n\), which can be solved using the quadratic formula or [Ruffini’s rule](<../ruffinis-rule>) for [polynomials](<../polynomials>) of degree \(n > 2\).
+A equação é reduzida à forma: \[\log_a f(x) = b \] Neste caso, como não é possível fazer mais simplificações, a solução exige usar a definição do logaritmo e converter para a forma exponencial, resultando em: \[f(x) = a^b \]
 
-## Example 1
 
-Let’s solve the logarithmic equation:
+A equação é reduzida à forma \[\log_a^2(x+c) + \log_a(x+c) + k = 0 \] em que aparecem logaritmos elevados a uma certa potência \(n\), com a mesma base e o mesmo argumento. Neste caso, podemos usar uma substituição do tipo \(z = \log_a(x+c)\), obtendo: \(z^2 + z + k\). A equação é assim transformada em uma [equação do 2º grau](<../quadratic-equation>) ou em uma equação de grau \(n\), que pode ser resolvida usando a fórmula de Bhaskara ou o [método de Briot-Ruffini](<../ruffinis-rule>) para [polinômios](<../polynomials>) de grau \(n > 2\).
+
+## Exemplo 1
+
+Vamos resolver a equação logarítmica:
 
 \[\log_3(2x + 1) = \log_3(x^2) \]
 
 
-The first step is to determine the domain of valid solutions, ensuring that the arguments of the logarithms are positive. Therefore, we set the conditions:
+A primeira etapa é determinar o domínio das soluções válidas, garantindo que os argumentos dos logaritmos sejam positivos. Portanto, estabelecemos as condições:
 
 \[2x + 1 > 0 \rightarrow x > -\frac{1}{2} \] \[x^2 > 0 \rightarrow x \neq 0 \]
 
@@ -59,30 +59,30 @@ The first step is to determine the domain of valid solutions, ensuring that the 
 | | |   
 | | |   
   
-Therefore, the domain \(D\) is given by the following intervals:
+Portanto, o domínio \(D\) é dado pelos seguintes intervalos:
 
 \[\left(-\frac12, 0\right) \;\cup\; (0, +\infty) \]
 
 
-Since the logarithms have the same base and are in the form \( \log_a f(x) = \log_a g(x) \) we can equate the arguments directly. Rearranging the terms to one side to form a standard [quadratic equation](<../quadratic-equations>), we get:
+Como os logaritmos têm a mesma base e estão na forma \( \log_a f(x) = \log_a g(x) \), podemos igualar os argumentos diretamente. Reorganizando os termos para um lado a fim de formar uma [equação do 2º grau](<../quadratic-equations>) na forma padrão, obtemos:
 
 \[x^2-2x-1 = 0 \]
 
-We can solve this using the quadratic formula:
+Podemos resolver usando a fórmula de Bhaskara:
 
 \[x = \frac{-b \pm \sqrt{b^2-4ac}}{2a} \]
 
-where \( a = 1 \), \( b = -2 \), and \( c = -1 \). Substituting these values, we get:
+em que \( a = 1 \), \( b = -2 \) e \( c = -1 \). Substituindo esses valores, obtemos:
 
 \begin{align*} x &= \frac{-(-2) \pm \sqrt{(-2)^2-4 \cdot 1 \cdot (-1)}}{2 \cdot 1} \\\\[0.6em] &= \frac{2 \pm \sqrt{4 + 4}}{2} \\\\[0.6em] &= \frac{2 \pm \sqrt{8}}{2} \\\\[0.6em] &= \frac{2 \pm 2\sqrt{2}}{2} \\\\[0.6em] &= 1 \pm \sqrt{2} \end{align*}
 
 
-Now let’s verify that the solutions satisfy the domain:
+Agora vamos verificar se as soluções satisfazem o domínio:
 
-  * \( x = 1 + \sqrt{2} \approx2.414 \; \) satisfies \( x > -\dfrac{1}{2} \vee x \neq 0\)
-  * \( x = 1-\sqrt{2} \approx −0.414 \; \) satisfies \( x > -\dfrac{1}{2} \vee x \neq 0 \)
+  * \( x = 1 + \sqrt{2} \approx2{,}414 \; \) satisfaz \( x > -\dfrac{1}{2} \vee x \neq 0\)
+  * \( x = 1-\sqrt{2} \approx −0{,}414 \; \) satisfaz \( x > -\dfrac{1}{2} \vee x \neq 0 \)
 
 
-The solution to the equation is:
+A solução da equação é:
 
 \[x = 1 \pm \sqrt{2} \]

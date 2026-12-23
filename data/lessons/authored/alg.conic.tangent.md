@@ -1,27 +1,27 @@
-# Tangent lines to conics
+# Retas tangentes a cônicas
 
-A tangent line touches a conic at exactly one point, and its slope is the slope of the curve there. For circles and parabolas the tangent has a compact algebraic form that avoids a full derivative calculation.
+Uma reta tangente toca uma cônica em exatamente um ponto, e sua inclinação é a inclinação da curva nesse ponto. Para circunferências e parábolas, a tangente tem uma forma algébrica compacta que evita o cálculo completo da derivada.
 
-## A tangent to a circle
+## Uma tangente a uma circunferência
 
-For the circle \(x^2 + y^2 = r^2\), the tangent at a point \((x_0, y_0)\) on the circle is \(x_0 x + y_0 y = r^2\). Rearranging gives the slope \(-x_0/y_0\).
+Para a circunferência \(x^2 + y^2 = r^2\), a tangente em um ponto \((x_0, y_0)\) da circunferência é \(x_0 x + y_0 y = r^2\). Reorganizando, obtém-se a inclinação \(-x_0/y_0\).
 
-The formula follows from the radius being perpendicular to the tangent. The radius from the center to \((x_0, y_0)\) has slope \(y_0/x_0\), so the tangent slope is its negative reciprocal.
+A fórmula decorre do fato de o raio ser perpendicular à tangente. O raio que vai do centro até \((x_0, y_0)\) tem inclinação \(y_0/x_0\), então a inclinação da tangente é o seu inverso negativo.
 
-At \((3, 4)\) on the circle \(x^2 + y^2 = 25\), the tangent is \(3x + 4y = 25\). Its slope is \(-3/4\), and it meets the x-axis at \(25/3\).
+Em \((3, 4)\) na circunferência \(x^2 + y^2 = 25\), a tangente é \(3x + 4y = 25\). Sua inclinação é \(-3/4\), e ela intersecta o eixo x em \(25/3\).
 
-## A tangent to a parabola
+## Uma tangente a uma parábola
 
-For the parabola \(y = x^2\), the derivative is \(2x\). The tangent at \(x = a\) therefore has slope \(2a\), and its equation is \(y = 2ax - a^2\).
+Para a parábola \(y = x^2\), a derivada é \(2x\). A tangente em \(x = a\) tem, portanto, inclinação \(2a\), e sua equação é \(y = 2ax - a^2\).
 
-The point of tangency is \((a, a^2)\). The constant term is negative because the tangent meets the y-axis below the vertex.
+O ponto de tangência é \((a, a^2)\). O termo constante é negativo porque a tangente intersecta o eixo y abaixo do vértice.
 
-At \(a = 3\) the point is \((3, 9)\), the slope is 6, and the tangent is \(y = 6x - 9\). Substituting \(x = 3\) returns 9, which checks the point.
+Em \(a = 3\), o ponto é \((3, 9)\), a inclinação é 6, e a tangente é \(y = 6x - 9\). Substituindo \(x = 3\), obtém-se 9, o que confirma o ponto.
 
-## The intercept of a tangent
+## A interseção de uma tangente
 
-For the parabola \(y^2 = 4px\), a point with parameter \(t\) is \((pt^2, 2pt)\). The tangent there is \(ty = x + pt^2\), so its x-intercept is \(-pt^2\).
+Para a parábola \(y^2 = 4px\), um ponto com parâmetro \(t\) é \((pt^2, 2pt)\). A tangente nesse ponto é \(ty = x + pt^2\), então sua interseção com o eixo x é \(-pt^2\).
 
-The parameter form keeps the algebra short. The slope is \(1/t\), and the intercept records where the tangent crosses the axis of symmetry.
+A forma paramétrica mantém a álgebra curta. A inclinação é \(1/t\), e a interseção registra onde a tangente cruza o eixo de simetria.
 
-For \(p = 2\) and \(t = 3\), the point is \((18, 12)\). The tangent is \(3y = x + 18\), and its x-intercept is -18. The intercept is negative because the tangent meets the axis behind the vertex.
+Para \(p = 2\) e \(t = 3\), o ponto é \((18, 12)\). A tangente é \(3y = x + 18\), e sua interseção com o eixo x é -18. A interseção é negativa porque a tangente encontra o eixo atrás do vértice.

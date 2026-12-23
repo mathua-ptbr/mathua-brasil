@@ -1,15 +1,15 @@
-# Rationalizing with Conjugates
+# Racionalização com Conjugados
 
-**Conjugate:** the same expression with the sign between two terms reversed; multiplying an expression by its conjugate uses the difference of squares to clear square roots.
+**Conjugado:** a mesma expressão com o sinal entre dois termos invertido; multiplicar uma expressão pelo seu conjugado usa a diferença de quadrados para eliminar raízes quadradas.
 
-## The conjugate and the difference of squares
+## O conjugado e a diferença de quadrados
 
-The conjugate of a sum of two square roots is the same sum with the middle sign reversed, and the product of a conjugate pair is a difference of squares. Since each square root squares to a whole number, the product contains no radicals at all. This is exactly the trick needed when a denominator carries a sum of roots, because multiplying the numerator and denominator by the conjugate clears the denominator.
+O conjugado de uma soma de duas raízes quadradas é a mesma soma com o sinal do meio invertido, e o produto de um par conjugado é uma diferença de quadrados. Como cada raiz quadrada, ao ser elevada ao quadrado, resulta em um número inteiro, o produto não contém radicais. É exatamente esse o artifício necessário quando um denominador carrega uma soma de raízes, pois multiplicar o numerador e o denominador pelo conjugado elimina o radical do denominador.
 
-## Rationalizing a denominator
+## Racionalizando um denominador
 
-To rationalize a denominator that is a sum or difference of square roots, multiply the numerator and the denominator by the conjugate. The denominator becomes a whole number, and the expression is rewritten in a form without a root below the line. The value is unchanged because the multiplier is a form of one, exactly as it is when rationalizing a single root.
+Para racionalizar um denominador que é uma soma ou diferença de raízes quadradas, multiplique o numerador e o denominador pelo conjugado. O denominador se torna um número inteiro, e a expressão é reescrita em uma forma sem raiz abaixo da linha. O valor não se altera porque o multiplicador é uma forma do número um, exatamente como ocorre ao racionalizar uma única raiz.
 
-## Working an example
+## Resolvendo um exemplo
 
-For a denominator that is the square root of five plus the square root of two, the conjugate is the same difference, and the product of the pair is five minus two, or three. The whole expression is then the numerator times the conjugate, divided by three. Every step is an application of the difference of squares, and the arithmetic is entirely with whole numbers once the roots cancel.
+Para um denominador que é a raiz quadrada de cinco mais a raiz quadrada de dois, o conjugado é a mesma diferença, e o produto do par é cinco menos dois, ou três. A expressão inteira é, então, o numerador multiplicado pelo conjugado, dividido por três. Cada passo é uma aplicação da diferença de quadrados, e a aritmética é inteiramente com números inteiros assim que as raízes se cancelam.

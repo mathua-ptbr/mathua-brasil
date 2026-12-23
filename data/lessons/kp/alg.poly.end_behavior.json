@@ -1,29 +1,29 @@
 [
   {
-    "label": "Degree decides the ends",
-    "section": "Degree decides the ends",
+    "label": "O grau decide os extremos",
+    "section": "O grau decide as extremidades",
     "subgoals": [
-      "Classify the degree as even or odd",
-      "Even degree: both ends match",
-      "Odd degree: the ends oppose"
+      "Classificar o grau como par ou ímpar",
+      "Grau par: os dois extremos coincidem",
+      "Grau ímpar: os extremos se opõem"
     ]
   },
   {
-    "label": "The leading sign flips them",
-    "section": "The leading sign flips them",
+    "label": "O sinal do coeficiente líder os inverte",
+    "section": "O sinal do coeficiente líder as inverte",
     "subgoals": [
-      "Read the sign of the leading coefficient",
-      "The right end follows that sign",
-      "Flip both directions for a negative sign"
+      "Ler o sinal do coeficiente líder",
+      "O extremo direito segue esse sinal",
+      "Inverter as duas direções para um sinal negativo"
     ]
   },
   {
-    "label": "The four cases",
-    "section": "The four cases",
+    "label": "Os quatro casos",
+    "section": "Os quatro casos",
     "subgoals": [
-      "Combine parity with sign",
-      "Choose one of four descriptions",
-      "Ignore the lower-order terms"
+      "Combinar a paridade com o sinal",
+      "Escolher uma entre quatro descrições",
+      "Ignorar os termos de menor grau"
     ]
   }
 ]

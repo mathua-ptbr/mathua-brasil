@@ -1,16 +1,16 @@
 [
   {
-    "label": "The defining sum",
-    "section": "The defining sum",
+    "label": "A soma que define a elipse",
+    "section": "A soma que define",
     "subgoals": [
-      "State the constant sum",
-      "Identify the major axis",
-      "Use the definition of an ellipse"
+      "Enunciar a soma constante",
+      "Identificar o eixo maior",
+      "Usar a definição de elipse"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "The constant focal sum",
-      "caption": "An ellipse is the set of points whose distances to two fixed foci add to a constant. For x²/2 + y² = 1, a = √2, b = 1 and c = 1, so the foci are (0, ±1). Every point on the curve satisfies PF1 + PF2 = 2a = 2√2, even though the two distances change.",
+      "title": "A soma focal constante",
+      "caption": "Uma elipse é o conjunto de pontos cujas distâncias a dois focos fixos somam uma constante. Para x²/2 + y² = 1, a = √2, b = 1 e c = 1, então os focos são (0, ±1). Todo ponto da curva satisfaz PF1 + PF2 = 2a = 2√2, ainda que as duas distâncias variem.",
       "params": {
         "A": 1,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": -1
       },
       "predict": {
-        "question": "As the probe moves around this ellipse, what happens to PF1 + PF2?",
+        "question": "À medida que o ponto se move ao longo desta elipse, o que acontece com PF1 + PF2?",
         "options": [
-          "It changes with the point",
-          "It stays equal to 2a",
-          "It stays equal to 2b"
+          "Varia conforme o ponto",
+          "Permanece igual a 2a",
+          "Permanece igual a 2b"
         ],
         "answer": 1,
-        "explain": "The defining property of an ellipse is a constant focal sum, PF1 + PF2 = 2a. Here 2a = 2√2; only the separate distances change."
+        "explain": "A propriedade que define uma elipse é a soma focal constante, PF1 + PF2 = 2a. Aqui 2a = 2√2; apenas as distâncias separadas variam."
       }
     }
   },
   {
-    "label": "Finding c",
-    "section": "Finding c",
+    "label": "Determinando c",
+    "section": "Encontrando c",
     "subgoals": [
-      "Apply c squared equals a squared minus b squared",
-      "Locate the foci",
-      "Choose the correct axis"
+      "Aplicar c ao quadrado igual a a ao quadrado menos b ao quadrado",
+      "Localizar os focos",
+      "Escolher o eixo correto"
     ]
   },
   {
-    "label": "Checking the numbers",
-    "section": "Checking the numbers",
+    "label": "Conferindo os números",
+    "section": "Conferindo os números",
     "subgoals": [
-      "Use a Pythagorean triple",
-      "Check that c is less than a",
-      "Interpret the focus coordinates"
+      "Usar um terno pitagórico",
+      "Verificar que c é menor que a",
+      "Interpretar as coordenadas do foco"
     ]
   }
 ]

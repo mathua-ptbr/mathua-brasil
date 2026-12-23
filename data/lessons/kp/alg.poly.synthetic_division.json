@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Recognize when synthetic division applies",
-      "Identify the root c",
-      "Prepare the coefficients"
+      "Reconhecer quando o método de Briot-Ruffini se aplica",
+      "Identificar a raiz c",
+      "Preparar os coeficientes"
     ]
   },
   {
-    "label": "Rational root theorem",
-    "section": "Rational root theorem",
+    "label": "Teorema das raízes racionais",
+    "section": "Teorema das raízes racionais",
     "subgoals": [
-      "List candidate roots",
-      "Test them with synthetic division",
-      "Find the first root"
+      "Listar as raízes candidatas",
+      "Testá-las com o método de Briot-Ruffini",
+      "Encontrar a primeira raiz"
     ]
   },
   {
-    "label": "The method",
-    "section": "Statement of the method",
+    "label": "O método",
+    "section": "Enunciado do método",
     "subgoals": [
-      "Bring down the leading coefficient",
-      "Multiply and add across",
-      "Read the quotient and remainder"
+      "Abaixar o coeficiente líder",
+      "Multiplicar e somar ao longo",
+      "Ler o quociente e o resto"
     ]
   }
 ]

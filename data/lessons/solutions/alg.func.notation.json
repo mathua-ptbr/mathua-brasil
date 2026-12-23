@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.notation",
-  "setup": "f(x) = [[a]]x + [[b]], and you want the x that makes f(x) = [[y]].",
+  "setup": "f(x) = [[a]]x + [[b]], e você quer o x que faz f(x) = [[y]].",
   "steps": [
     {
       "fact": "y",
-      "say": "Working out a function goes forwards; finding which input gives an output goes backwards, so treat f(x) = [[y]] as the equation [[a]]x + [[b]] = [[y]] and solve it."
+      "say": "Calcular o valor de uma função segue o sentido direto; encontrar qual entrada produz uma saída segue o sentido inverso, então trate f(x) = [[y]] como a equação [[a]]x + [[b]] = [[y]] e resolva-a."
     },
     {
       "fact": "x",
-      "say": "Subtracting [[b]] gives [[a]]x = [[rhs]], and dividing by [[a]] isolates x."
+      "say": "Subtraindo [[b]], obtém-se [[a]]x = [[rhs]], e dividindo por [[a]] isola-se x."
     }
   ],
-  "answer": "So x = [[x]]."
+  "answer": "Portanto, x = [[x]]."
 }

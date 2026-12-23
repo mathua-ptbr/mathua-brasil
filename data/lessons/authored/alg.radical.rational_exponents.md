@@ -1,37 +1,37 @@
-# Rational exponents
+# Expoentes racionais
 
-A rational exponent combines a power and a root. The denominator of the exponent is the root, and the numerator is the power, so \(a^{m/n}\) means the \(n\)-th root of \(a\), raised to the \(m\)-th power.
+Um expoente racional combina uma potência e uma raiz. O denominador do expoente é a raiz, e o numerador é a potência, então \(a^{m/n}\) significa a raiz \(n\)-ésima de \(a\), elevada à \(m\)-ésima potência.
 
-## A root and a power
+## Uma raiz e uma potência
 
-The definition is
+A definição é
 
 \[
 a^{m/n}=\left(\sqrt[n]{a}\right)^m=\sqrt[n]{a^m}.
 \]
 
-Both orders give the same value when the root exists. Taking the root first usually keeps the numbers smaller, which is why it is the preferred order in arithmetic.
+As duas ordens dão o mesmo valor quando a raiz existe. Extrair a raiz primeiro costuma manter os números menores, e é por isso que essa é a ordem preferida na aritmética.
 
-The base must be non-negative when the root is even. A negative base with an even denominator has no real value, and that case is outside this concept.
+A base deve ser não negativa quando a raiz é par. Uma base negativa com denominador par não tem valor real, e esse caso está fora deste conceito.
 
-## Evaluate the root first
+## Calcule a raiz primeiro
 
-Write the base as a perfect power. If \(a=k^n\), then
+Escreva a base como uma potência perfeita. Se \(a=k^n\), então
 
 \[
 a^{m/n}=\left(k^n\right)^{m/n}=k^m.
 \]
 
-For example, \(8=2^3\), so \(8^{2/3}=(2^3)^{2/3}=2^2=4\). Recognizing the perfect power is the whole computation; the exponent rule only moves the factors.
+Por exemplo, \(8=2^3\), então \(8^{2/3}=(2^3)^{2/3}=2^2=4\). Reconhecer a potência perfeita é todo o cálculo; a regra dos expoentes apenas move os fatores.
 
-## Negative exponents take a reciprocal
+## Expoentes negativos geram um inverso
 
-A negative exponent means
+Um expoente negativo significa
 
 \[
 a^{-m/n}=\frac{1}{a^{m/n}}.
 \]
 
-Evaluate the positive power first, then take the reciprocal. The sign of the exponent does not affect the root or the power, only the final flip.
+Calcule primeiro a potência positiva e depois tome o inverso. O sinal do expoente não afeta a raiz nem a potência, apenas a inversão final.
 
-The result can be an integer or a fraction. A fraction is entered in the form \(1/4\), not as a decimal approximation, because the value is exact.
+O resultado pode ser um número inteiro ou uma fração. Uma fração é inserida na forma \(1/4\), e não como uma aproximação decimal, porque o valor é exato.

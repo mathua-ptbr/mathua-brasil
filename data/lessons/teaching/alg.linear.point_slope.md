@@ -1,13 +1,13 @@
-# Point-Slope Form of a Line
+# Forma Ponto-Inclinação de uma Reta
 
-## The Point-Slope Form
+## A Forma Ponto-Inclinação
 
-The point-slope form of a line is y - y1 = m(x - x1), where m is the slope and (x1, y1) is any point on the line. It follows directly from the slope formula: the slope between (x1, y1) and any other point (x, y) is (y - y1)/(x - x1), and setting that equal to m gives the form after multiplying both sides. Because any point on the line works, the same line has many correct point-slope equations.
+A forma ponto-inclinação de uma reta é y - y1 = m(x - x1), em que m é o coeficiente angular e (x1, y1) é um ponto qualquer da reta. Ela decorre diretamente da fórmula do coeficiente angular: o coeficiente angular entre (x1, y1) e qualquer outro ponto (x, y) é (y - y1)/(x - x1), e igualar essa expressão a m fornece a forma após multiplicar ambos os lados. Como qualquer ponto da reta serve, a mesma reta tem muitas equações ponto-inclinação corretas.
 
-## Building an Equation
+## Construindo uma Equação
 
-To build the equation from two points, first compute the slope as the change in y divided by the change in x, then substitute either point into the form. The arithmetic is usually easiest with the point that has smaller or positive coordinates, but the resulting equation is equivalent. A horizontal line has slope zero and equation y = y1; a vertical line has undefined slope and equation x = x1, which cannot be written in point-slope form.
+Para construir a equação a partir de dois pontos, primeiro calcule o coeficiente angular como a variação em y dividida pela variação em x, depois substitua um dos pontos na forma. A aritmética costuma ser mais fácil com o ponto que tem coordenadas menores ou positivas, mas a equação resultante é equivalente. Uma reta horizontal tem coeficiente angular zero e equação y = y1; uma reta vertical tem coeficiente angular indefinido e equação x = x1, que não pode ser escrita na forma ponto-inclinação.
 
-## Converting Forms
+## Convertendo Formas
 
-Converting to slope-intercept form means distributing m and adding y1 to both sides, which exposes the y-intercept. Converting to standard form means clearing fractions and moving both variables to one side. Each form displays different information: point-slope shows a point and a direction, slope-intercept shows the intercept and slope, and standard form is convenient for systems. Being able to move between them is more useful than memorising one as the only correct answer.
+Converter para a forma reduzida significa distribuir m e somar y1 a ambos os lados, o que evidencia o coeficiente linear. Converter para a forma geral significa eliminar as frações e mover ambas as variáveis para um mesmo lado. Cada forma exibe informações diferentes: a ponto-inclinação mostra um ponto e uma direção, a forma reduzida mostra a interseção com o eixo y e o coeficiente angular, e a forma geral é conveniente para sistemas. Saber transitar entre elas é mais útil do que memorizar uma delas como a única resposta correta.

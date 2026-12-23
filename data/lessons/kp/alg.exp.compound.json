@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula and its parts",
-    "section": "The formula and its parts",
+    "label": "A fórmula e suas partes",
+    "section": "A fórmula e suas partes",
     "subgoals": [
-      "Identify the principal', 'the rate and the period count",
-      "Write the rate as a fraction per period",
-      "Raise the growth factor to the number of periods"
+      "Identificar o capital inicial, a taxa e o número de períodos",
+      "Escrever a taxa como uma fração por período",
+      "Elevar o fator de crescimento ao número de períodos"
     ]
   },
   {
-    "label": "Compounding more often",
-    "section": "Compounding more often",
+    "label": "Capitalização mais frequente",
+    "section": "Capitalização mais frequente",
     "subgoals": [
-      "Divide the annual rate by the periods per year",
-      "Multiply the exponent by the periods per year",
-      "See the limit as continuous compounding"
+      "Dividir a taxa anual pelo número de períodos por ano",
+      "Multiplicar o expoente pelo número de períodos por ano",
+      "Ver o limite como capitalização contínua"
     ]
   },
   {
-    "label": "Working an example",
-    "section": "Working an example",
+    "label": "Resolvendo um exemplo",
+    "section": "Resolvendo um exemplo",
     "subgoals": [
-      "Apply the growth factor once per period",
-      "Round the money value to cents",
-      "Compare with simple interest to see the extra"
+      "Aplicar o fator de crescimento uma vez por período",
+      "Arredondar o valor em dinheiro para centavos",
+      "Comparar com juros simples para ver o acréscimo"
     ]
   }
 ]

@@ -1,31 +1,31 @@
-# Adding and subtracting rational expressions
+# Adição e subtração de expressões racionais
 
-Fractions add only when their denominators match. With polynomial denominators, the common denominator is built from the factors, and the numerators are rewritten over it before they are combined.
+Frações só podem ser somadas quando seus denominadores são iguais. Com denominadores polinomiais, o denominador comum é construído a partir dos fatores, e os numeradores são reescritos sobre ele antes de serem combinados.
 
-## Build the common denominator
+## Construir o denominador comum
 
-For denominators \(x-a\) and \(x+a\), the least common denominator is their product:
+Para os denominadores \(x-a\) e \(x+a\), o menor denominador comum é o produto deles:
 
 \[
 (x-a)(x+a)=x^2-a^2.
 \]
 
-Each fraction is multiplied by the factor its denominator is missing. The value of the fraction does not change, because the numerator and the denominator are multiplied by the same expression.
+Cada fração é multiplicada pelo fator que falta em seu denominador. O valor da fração não muda, pois o numerador e o denominador são multiplicados pela mesma expressão.
 
-## Combine the numerators
+## Combinar os numeradores
 
-Write each numerator over the common denominator, then add or subtract the numerators as wholes. Subtraction applies to every term of the second numerator, so brackets are essential:
+Escreva cada numerador sobre o denominador comum e, em seguida, some ou subtraia os numeradores como um todo. A subtração se aplica a cada termo do segundo numerador, por isso os parênteses são essenciais:
 
 \[
 m(x+a)-n(x-a).
 \]
 
-The numerator is expanded and collected only after the subtraction is written. Combining before distributing is where sign errors enter.
+O numerador é expandido e reduzido somente depois que a subtração é escrita. Combinar antes de distribuir é onde os erros de sinal aparecem.
 
-## State the restrictions
+## Enunciar as restrições
 
-The original denominators must be nonzero, so \(x\ne a\) and \(x\ne -a\). These restrictions stay with the answer even if the final numerator happens to contain a factor that cancels.
+Os denominadores originais devem ser diferentes de zero, portanto \(x\ne a\) e \(x\ne -a\). Essas restrições permanecem na resposta mesmo que o numerador final contenha um fator que se cancela.
 
-The result is a single rational expression over \(x^2-a^2\). It is acceptable to leave the numerator unfactored, and it is also acceptable to factor it; the grader compares values, not shapes.
+O resultado é uma única expressão racional sobre \(x^2-a^2\). É aceitável deixar o numerador sem fatoração, e também é aceitável fatorá-lo; o corretor compara valores, não formas.
 
-Check the answer at one allowed value of \(x\): evaluate the two original fractions and the result. They must agree.
+Verifique a resposta em um valor permitido de \(x\): calcule o valor das duas frações originais e do resultado. Eles devem coincidir.

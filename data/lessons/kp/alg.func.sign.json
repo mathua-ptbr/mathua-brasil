@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Define the sign function",
-      "Classify inputs by sign",
-      "Read the piecewise form"
+      "Definir a função sinal",
+      "Classificar entradas pelo sinal",
+      "Ler a forma definida por partes"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Apply the sign of a product",
-      "Apply the sign of a quotient",
-      "Simplify expressions"
+      "Aplicar o sinal de um produto",
+      "Aplicar o sinal de um quociente",
+      "Simplificar expressões"
     ]
   },
   {
-    "label": "Limits at infinity",
-    "section": "Limits at infinity",
+    "label": "Limites no infinito",
+    "section": "Limites no infinito",
     "subgoals": [
-      "Evaluate the sign at extremes",
-      "State the one-sided limits",
-      "Note the jump at zero"
+      "Calcular o sinal nos extremos",
+      "Enunciar os limites laterais",
+      "Observar o salto em zero"
     ]
   }
 ]

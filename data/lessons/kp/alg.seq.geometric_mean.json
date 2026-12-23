@@ -1,29 +1,29 @@
 [
   {
-    "label": "One mean between two terms",
-    "section": "One mean between two terms",
+    "label": "Uma média entre dois termos",
+    "section": "Uma média entre dois termos",
     "subgoals": [
-      "Multiply the two positive endpoints",
-      "Take the square root of the product",
-      "Confirm equal ratios on both sides"
+      "Multiplique os dois extremos positivos",
+      "Calcule a raiz quadrada do produto",
+      "Confirme que as razões são iguais nos dois lados"
     ]
   },
   {
-    "label": "The common ratio",
-    "section": "The common ratio",
+    "label": "A razão comum",
+    "section": "A razão comum",
     "subgoals": [
-      "Divide the last term by the first",
-      "Take the root one higher than the mean count",
-      "Check that the ratio reaches the final term"
+      "Divida o último termo pelo primeiro",
+      "Calcule a raiz com índice uma unidade maior que a quantidade de médias",
+      "Verifique que a razão chega ao termo final"
     ]
   },
   {
-    "label": "The later means",
-    "section": "The later means",
+    "label": "As médias seguintes",
+    "section": "Os meios seguintes",
     "subgoals": [
-      "Multiply the first term by a power of the ratio",
-      "Count multiplicative steps rather than means",
-      "Verify the last mean leads to the endpoint"
+      "Multiplique o primeiro termo por uma potência da razão",
+      "Conte os passos multiplicativos em vez das médias",
+      "Verifique que a última média leva ao extremo"
     ]
   }
 ]

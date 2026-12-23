@@ -1,29 +1,29 @@
 [
   {
-    "label": "The candidates",
-    "section": "The candidates",
+    "label": "Os candidatos",
+    "section": "Os candidatos",
     "subgoals": [
-      "List the divisors of the constant term",
-      "List the divisors of the leading coefficient",
-      "Form every fraction and both signs"
+      "Listar os divisores do termo constante",
+      "Listar os divisores do coeficiente líder",
+      "Formar todas as frações e ambos os sinais"
     ]
   },
   {
-    "label": "Testing and reducing",
-    "section": "Testing and reducing",
+    "label": "Testar e reduzir",
+    "section": "Testar e reduzir",
     "subgoals": [
-      "Substitute each candidate to test it",
-      "Divide out the first root found",
-      "Repeat on the quotient"
+      "Substituir cada candidato para testá-lo",
+      "Dividir pela primeira raiz encontrada",
+      "Repetir no quociente"
     ]
   },
   {
-    "label": "Why the theorem works",
-    "section": "Why the theorem works",
+    "label": "Por que o teorema funciona",
+    "section": "Por que o teorema funciona",
     "subgoals": [
-      "Put the root in lowest terms",
-      "Clear denominators to compare divisibility",
-      "Read the numerator and denominator constraints"
+      "Colocar a raiz na forma irredutível",
+      "Eliminar os denominadores para comparar a divisibilidade",
+      "Ler as restrições do numerador e do denominador"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Informal definition",
-    "section": "Informal Definition of a Function",
+    "label": "Definição informal",
+    "section": "Definição Informal de uma Função",
     "subgoals": [
-      "Recognize function notation f(x)",
-      "Identify the input",
-      "Prepare to substitute"
+      "Reconhecer a notação de função f(x)",
+      "Identificar a entrada",
+      "Preparar-se para substituir"
     ]
   },
   {
-    "label": "Tables and graphs",
-    "section": "Tables and Graphs",
+    "label": "Tabelas e gráficos",
+    "section": "Tabelas e Gráficos",
     "subgoals": [
-      "Read values from a table",
-      "Read values from a graph",
-      "Evaluate at given inputs"
+      "Ler valores de uma tabela",
+      "Ler valores de um gráfico",
+      "Calcular o valor da função para entradas dadas"
     ]
   },
   {
-    "label": "Four descriptions",
-    "section": "Translating Between Four Descriptions of the Same Function",
+    "label": "Quatro descrições",
+    "section": "Traduzindo Entre Quatro Descrições da Mesma Função",
     "subgoals": [
-      "Move between formula, table, graph, words",
-      "Keep the values consistent",
-      "Evaluate in any form"
+      "Transitar entre fórmula, tabela, gráfico e palavras",
+      "Manter os valores consistentes",
+      "Calcular o valor da função em qualquer forma"
     ]
   }
 ]

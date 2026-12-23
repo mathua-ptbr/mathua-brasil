@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Define increasing and decreasing",
-      "Read monotonicity from a graph",
-      "State intervals"
+      "Definir crescente e decrescente",
+      "Ler a monotonicidade em um gráfico",
+      "Indicar os intervalos"
     ]
   },
   {
-    "label": "Derivatives and monotonicity",
-    "section": "Derivatives and monotonic behavior",
+    "label": "Derivadas e monotonicidade",
+    "section": "Derivadas e comportamento monótono",
     "subgoals": [
-      "Relate the sign of the derivative",
-      "Find critical points",
-      "Determine the intervals"
+      "Relacionar o sinal da derivada",
+      "Encontrar os pontos críticos",
+      "Determinar os intervalos"
     ]
   },
   {
-    "label": "Verify with values",
+    "label": "Verificar com valores",
     "section": "",
     "subgoals": [
-      "Sample points in each interval",
-      "Compare function values",
-      "Confirm the classification"
+      "Amostrar pontos em cada intervalo",
+      "Comparar os valores da função",
+      "Confirmar a classificação"
     ]
   }
 ]

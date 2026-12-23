@@ -1,23 +1,23 @@
 {
   "concept": "alg.conic.parabola_focus",
-  "setup": "The parabola is \\(y = x^2/(4p)\\) with \\(p = [[p]]\\).",
+  "setup": "A parábola é \\(y = x^2/(4p)\\) com \\(p = [[p]]\\).",
   "steps": [
     {
       "fact": "p",
-      "say": "The focal distance is \\(p = [[p]]\\)."
+      "say": "A distância focal é \\(p = [[p]]\\)."
     },
     {
       "fact": "focus",
-      "say": "The focus is \\((0, [[focus]])\\)."
+      "say": "O foco é \\((0, [[focus]])\\)."
     },
     {
       "fact": "directrix",
-      "say": "The directrix is \\(y = [[directrix]]\\)."
+      "say": "A diretriz é \\(y = [[directrix]]\\)."
     },
     {
       "fact": "latus",
-      "say": "The latus rectum has length \\(4p = [[latus]]\\)."
+      "say": "O latus rectum tem comprimento \\(4p = [[latus]]\\)."
     }
   ],
-  "answer": "The focus is \\((0, [[focus]])\\), the directrix is \\(y = [[directrix]]\\) and the latus rectum is [[latus]] long."
+  "answer": "O foco é \\((0, [[focus]])\\), a diretriz é \\(y = [[directrix]]\\) e o latus rectum tem comprimento [[latus]]."
 }

@@ -1,72 +1,72 @@
-> Content sourced from [Algebrica](https://algebrica.org/inequalities-with-absolute-value/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/inequalities-with-absolute-value/), CC BY-NC 4.0
 
-# Inequalities with Absolute Value
+# Inequações com valor absoluto
 
-Technique
+Técnica
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é apresentada no mapa conceitual, em que cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Easy
+Fácil
 
 4
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Absolute Value](https://algebrica.org/absolute-value/), [Linear Inequalities](https://algebrica.org/linear-inequalities/), [Properties of Real Numbers](https://algebrica.org/properties-of-real-numbers/), [Systems of Inequalities](https://algebrica.org/systems-of-inequalities/), are required as prerequisites for this entry.
+Os conceitos a seguir, [Valor absoluto](https://algebrica.org/absolute-value/), [Inequações lineares](https://algebrica.org/linear-inequalities/), [Propriedades dos números reais](https://algebrica.org/properties-of-real-numbers/), [Sistemas de inequações](https://algebrica.org/systems-of-inequalities/), são exigidos como pré-requisitos para este verbete.
 
-## Introduction
+## Introdução
 
-The [absolute value](<../absolute-value/>) of a real number \(x\) is defined as follows:
+O [valor absoluto](<../absolute-value/>) de um número real \(x\) é definido da seguinte forma:
 
-\[|x| = \begin{cases} +x & \text{if } x \geq 0 \\\\[6pt] -x & \text{if } x < 0 \end{cases} \, \forall \, x \in \mathbb{R} \]
+\[|x| = \begin{cases} +x & \text{se } x \geq 0 \\\\[6pt] -x & \text{se } x < 0 \end{cases} \, \forall \, x \in \mathbb{R} \]
 
-Geometrically, \(|x|\) represents the distance of \(x\) from the origin on the real line, and more generally \(|x - a|\) represents the distance between \(x\) and the point \(a\). This geometric interpretation is often the most natural way to understand inequalities involving absolute value, and it will guide the intuition behind the solution methods discussed below.
-
-
-The properties that underlie the resolution of such inequalities are the following. For every [real number](<../properties-of-real-numbers/>) \(k > 0\) and every real expression \(f(x)\), the following equivalences hold:
-
-  * \( |f(x)| \leq k \quad \) if \( -k \leq f(x) \leq k.\)
-
-  * \(|f(x)| \geq k \quad \) if \(f(x) \leq -k \, \) or \( \, f(x) \geq k.\)
+Geometricamente, \(|x|\) representa a distância de \(x\) até a origem na reta real e, de modo mais geral, \(|x - a|\) representa a distância entre \(x\) e o ponto \(a\). Essa interpretação geométrica costuma ser a maneira mais natural de compreender inequações envolvendo valor absoluto, e ela orientará a intuição por trás dos métodos de resolução discutidos a seguir.
 
 
-The same equivalences extend naturally to the strict inequality cases, replacing \(\leq\) with \(<\) and \(\geq\) with \(>\). When \(k = 0\), the inequality \(|f(x)| \leq 0\) is satisfied only when \(f(x) = 0\), since the absolute value is always non-negative. For \(k < 0\), the inequality \(|f(x)| \leq k\) has no solution for any \(x\).
+As propriedades que fundamentam a resolução de tais inequações são as seguintes. Para todo [número real](<../properties-of-real-numbers/>) \(k > 0\) e toda expressão real \(f(x)\), valem as equivalências:
 
-An alternative method, applicable whenever the expression inside the absolute value is [linear](<../linear-inequalities/>), consists in analysing the sign of the argument by means of its piecewise definition. One identifies the point at which the argument vanishes, divides the real line into the two corresponding half-lines, and rewrites the inequality separately on each of them, removing the absolute value. The partial solutions are then collected by union.
+  * \( |f(x)| \leq k \quad \) se \( -k \leq f(x) \leq k.\)
 
-###### Solving an inequality involving absolute value follows the same principle as solving an [equation with absolute value](<../absolute-value-equations/>): one applies the defining properties of the absolute value function to remove it algebraically, reducing the problem to a set of ordinary inequalities to be solved and combined.
+  * \(|f(x)| \geq k \quad \) se \(f(x) \leq -k \, \) ou \( \, f(x) \geq k.\)
 
-## The triangle inequality
 
-A fundamental result closely related to inequalities with absolute value is the triangle inequality. For any two real numbers \(a\) and \(b\), the following relation holds:
+As mesmas equivalências se estendem naturalmente aos casos de desigualdade estrita, substituindo \(\leq\) por \(<\) e \(\geq\) por \(>\). Quando \(k = 0\), a inequação \(|f(x)| \leq 0\) é satisfeita apenas quando \(f(x) = 0\), pois o valor absoluto é sempre não negativo. Para \(k < 0\), a inequação \(|f(x)| \leq k\) não tem solução para nenhum \(x\).
+
+Um método alternativo, aplicável sempre que a expressão dentro do valor absoluto for [linear](<../linear-inequalities/>), consiste em analisar o sinal do argumento por meio de sua definição por partes. Identifica-se o ponto em que o argumento se anula, divide-se a reta real nas duas semirretas correspondentes e reescreve-se a inequação separadamente em cada uma delas, removendo o valor absoluto. As soluções parciais são então reunidas por união.
+
+###### Resolver uma inequação envolvendo valor absoluto segue o mesmo princípio de resolver uma [equação com valor absoluto](<../absolute-value-equations/>): aplicam-se as propriedades que definem a função valor absoluto para removê-lo algebricamente, reduzindo o problema a um conjunto de inequações comuns a serem resolvidas e combinadas.
+
+## A desigualdade triangular
+
+Um resultado fundamental intimamente relacionado às inequações com valor absoluto é a desigualdade triangular. Para quaisquer dois números reais \(a\) e \(b\), vale a seguinte relação:
 
 \[|a + b| \leq |a| + |b| \]
 
-This inequality states that the absolute value of a sum never exceeds the sum of the absolute values. Its proof and a detailed discussion of its consequences are presented in the entry on the [absolute value](<../absolute-value/>).
+Essa desigualdade afirma que o valor absoluto de uma soma nunca excede a soma dos valores absolutos. Sua demonstração e uma discussão detalhada de suas consequências são apresentadas no verbete sobre [valor absoluto](<../absolute-value/>).
 
-###### The result is worth keeping in mind when working with expressions involving sums of absolute values, as it provides an immediate upper bound that can simplify estimates without requiring a full case-by-case analysis.
+###### Vale a pena ter esse resultado em mente ao trabalhar com expressões envolvendo somas de valores absolutos, pois ele fornece uma cota superior imediata que pode simplificar estimativas sem exigir uma análise completa caso a caso.
 
-## Example 1
+## Exemplo 1
 
-Consider the following simple inequality:
+Considere a seguinte inequação simples:
 
 \[|x - 3| \leq 5 \]
 
-Applying the fundamental property for the case \(\leq\), one obtains a [system](<../systems-of-inequalities/>) of two simultaneous inequalities:
+Aplicando a propriedade fundamental para o caso \(\leq\), obtém-se um [sistema](<../systems-of-inequalities/>) de duas inequações simultâneas:
 
 \[-5 \leq x - 3 \leq 5 \]
 
-To isolate \(x\), one adds 3 to all three members of the compound inequality. This operation is admissible because adding the same quantity to both sides of an inequality does not alter its direction.
+Para isolar \(x\), soma-se 3 a todos os três membros da inequação composta. Essa operação é admissível porque somar a mesma quantidade a ambos os lados de uma inequação não altera seu sentido.
 
 \[-5 + 3 \leq x \leq 5 + 3 \]
 
 \[-2 \leq x \leq 8 \]
 
-Representing the values obtained on the real line gives the following picture:
+Representando os valores obtidos na reta real, obtém-se a seguinte figura:
 
 | \[-2\]| \[8\]|   
 ---|---|---|---  
@@ -75,25 +75,25 @@ Representing the values obtained on the real line gives the following picture:
 | | |   
 | | |   
   
-The highlighted row represents the intersection of the two conditions: the solution is the set of values of \(x\) for which both inequalities are simultaneously satisfied. The solution is therefore the closed interval \([-2,\, 8]\).
+A linha destacada representa a interseção das duas condições: a solução é o conjunto de valores de \(x\) para os quais ambas as inequações são satisfeitas simultaneamente. A solução é, portanto, o intervalo fechado \([-2,\, 8]\).
 
-The solution is therefore the closed interval \([-2,\, 8]\).
+A solução é, portanto, o intervalo fechado \([-2,\, 8]\).
 
-## Example 2
+## Exemplo 2
 
-Consider the following inequality:
+Considere a seguinte inequação:
 
 \[|2x + 1| > 3 \]
 
-Applying the fundamental property for the case \(>\), the inequality splits into two alternative conditions, each of which must be satisfied independently.
+Aplicando a propriedade fundamental para o caso \(>\), a inequação se divide em duas condições alternativas, cada uma das quais deve ser satisfeita independentemente.
 
 \[2x + 1 < -3 \] \[2x + 1 > 3\]
 
-Resolving the first condition, subtracting 1 from both sides gives \(2x < -4\), and dividing by 2 yields \(x < -2\). Since the divisor is positive, the direction of the inequality is preserved.
+Resolvendo a primeira condição, subtraindo 1 de ambos os lados, obtém-se \(2x < -4\), e dividindo por 2, obtém-se \(x < -2\). Como o divisor é positivo, o sentido da inequação é preservado.
 
-Resolving the second condition in the same way and subtracting 1 gives \(2x > 2\), and dividing by 2 yields \(x > 1\).
+Resolvendo a segunda condição da mesma forma e subtraindo 1, obtém-se \(2x > 2\), e dividindo por 2, obtém-se \(x > 1\).
 
-Representing the values obtained on the real line gives the following picture:
+Representando os valores obtidos na reta real, obtém-se a seguinte figura:
 
 | \[-2\]| \[1\]|   
 ---|---|---|---  
@@ -102,20 +102,20 @@ Representing the values obtained on the real line gives the following picture:
 | | |   
 | | |   
   
-As in the case seen previously, the highlighted row represents the union of the two conditions: the solution is the set of values of \(x\) for which at least one of the two inequalities is satisfied.
+Como no caso visto anteriormente, a linha destacada representa a união das duas condições: a solução é o conjunto de valores de \(x\) para os quais pelo menos uma das duas inequações é satisfeita.
 
-The solution is therefore the union of open intervals \((-\infty,\, -2) \cup (1,\, +\infty)\).
+A solução é, portanto, a união dos intervalos abertos \((-\infty,\, -2) \cup (1,\, +\infty)\).
 
-## Example 3
+## Exemplo 3
 
-Consider the following inequality, in which two distinct absolute values appear:
+Considere a seguinte inequação, na qual aparecem dois valores absolutos distintos:
 
 \[|x + 1| + |x - 2| > 4 \]
 
-When an inequality contains more than one absolute value, the most systematic approach is to partition the real line according to the zeros of the arguments. The expressions \(x + 1\) and \(x - 2\) vanish at \(x = -1\) and \(x = 2\) respectively, giving three regions to be analysed separately.
+Quando uma inequação contém mais de um valor absoluto, a abordagem mais sistemática é particionar a reta real de acordo com os zeros dos argumentos. As expressões \(x + 1\) e \(x - 2\) se anulam em \(x = -1\) e \(x = 2\), respectivamente, o que dá três regiões a serem analisadas separadamente.
 
 
-Case \(x < -1\). In this region \(x + 1 < 0\) and \(x - 2 < 0\), so both arguments are negative and the absolute value reverses their sign. The inequality becomes the following:
+Caso \(x < -1\). Nessa região, \(x + 1 < 0\) e \(x - 2 < 0\), logo ambos os argumentos são negativos e o valor absoluto inverte seus sinais. A inequação se torna a seguinte:
 
 \[-(x + 1) + (-(x - 2)) > 4 \]
 
@@ -123,14 +123,14 @@ Case \(x < -1\). In this region \(x + 1 < 0\) and \(x - 2 < 0\), so both argumen
 
 \[-2x + 1 > 4 \]
 
-Subtracting 1 from both sides gives \(-2x > 3\). Dividing by \(-2\) and reversing the direction of the inequality, since the divisor is negative, one obtains the following:
+Subtraindo 1 de ambos os lados, obtém-se \(-2x > 3\). Dividindo por \(-2\) e invertendo o sentido da inequação, já que o divisor é negativo, obtém-se o seguinte:
 
 \[x < -\frac{3}{2} \]
 
-This condition must hold within the region \(x < -1\). Since \(-\frac{3}{2} < -1\), the condition \(x < -\frac{3}{2}\) is the more restrictive of the two, and the intersection with \(x < -1\) reduces to \(x < -\frac{3}{2}\). The contribution of this case is therefore \(\left(-\infty,\, -\frac{3}{2}\right)\).
+Essa condição deve valer dentro da região \(x < -1\). Como \(-\frac{3}{2} < -1\), a condição \(x < -\frac{3}{2}\) é a mais restritiva das duas, e a interseção com \(x < -1\) se reduz a \(x < -\frac{3}{2}\). A contribuição desse caso é, portanto, \(\left(-\infty,\, -\frac{3}{2}\right)\).
 
 
-Case \(-1 \leq x < 2\). In this region \(x + 1 \geq 0\) and \(x - 2 < 0\). The inequality becomes the following:
+Caso \(-1 \leq x < 2\). Nessa região, \(x + 1 \geq 0\) e \(x - 2 < 0\). A inequação se torna a seguinte:
 
 \[(x + 1) + (-(x - 2)) > 4 \]
 
@@ -138,23 +138,23 @@ Case \(-1 \leq x < 2\). In this region \(x + 1 \geq 0\) and \(x - 2 < 0\). The i
 
 \[3 > 4 \]
 
-This is a contradiction, which holds for no value of \(x\). Case II therefore yields no solution.
+Trata-se de uma contradição, que não vale para nenhum valor de \(x\). O Caso II, portanto, não produz solução.
 
 
-Case \(x \geq 2\). In this region \(x + 1 > 0\) and \(x - 2 \geq 0\), so both arguments are non-negative and the absolute value leaves them unchanged. The inequality becomes the following:
+Caso \(x \geq 2\). Nessa região, \(x + 1 > 0\) e \(x - 2 \geq 0\), logo ambos os argumentos são não negativos e o valor absoluto os deixa inalterados. A inequação se torna a seguinte:
 
 \[(x + 1) + (x - 2) > 4 \]
 
 \[2x - 1 > 4 \]
 
-Adding 1 to both sides gives \(2x > 5\), and dividing by 2 yields the following:
+Somando 1 a ambos os lados, obtém-se \(2x > 5\), e dividindo por 2, obtém-se o seguinte:
 
 \[x > \frac{5}{2} \]
 
-Intersecting with \(x \geq 2\): since \(\frac{5}{2} > 2\), the effective condition is \(x > \frac{5}{2}\). The contribution of this case is therefore \(\left(\frac{5}{2},\, +\infty\right)\).
+Fazendo a interseção com \(x \geq 2\): como \(\frac{5}{2} > 2\), a condição efetiva é \(x > \frac{5}{2}\). A contribuição desse caso é, portanto, \(\left(\frac{5}{2},\, +\infty\right)\).
 
 
-Collecting the contributions from all three cases, the partial solutions obtained on each region of the real line are plotted below.
+Reunindo as contribuições dos três casos, as soluções parciais obtidas em cada região da reta real são representadas a seguir.
 
 | \[-\frac{3}{2}\]| \[\frac{5}{2}\]|   
 ---|---|---|---  
@@ -163,37 +163,37 @@ Collecting the contributions from all three cases, the partial solutions obtaine
 | | |   
 | | |   
   
-The union of the two open half-lines gives the complete solution set.
+A união das duas semirretas abertas dá o conjunto solução completo.
 
-The solution of the inequality is therefore:
+A solução da inequação é, portanto:
 
 \[\left(-\infty,\, -\frac{3}{2}\right) \cup \left(\frac{5}{2},\, +\infty\right) \]
 
-## Example 4
+## Exemplo 4
 
-We now consider a more involved case, in which the right-hand side of the inequality is not a fixed number but a [real parameter](<../equations-with-parameters/>) \(k\). The structure of the solution set depends on the value of \(k\), and a complete discussion requires treating several cases separately. Consider the following inequality:
+Consideramos agora um caso mais elaborado, no qual o lado direito da inequação não é um número fixo, mas um [parâmetro real](<../equations-with-parameters/>) \(k\). A estrutura do conjunto solução depende do valor de \(k\), e uma discussão completa exige tratar vários casos separadamente. Considere a seguinte inequação:
 
 \[|x - 1| > k \]
 
-The behaviour of the solution changes substantially depending on whether \(k\) is negative, zero, or positive, and this is what we set out to determine.
+O comportamento da solução muda substancialmente conforme \(k\) seja negativo, nulo ou positivo, e é isso que nos propomos a determinar.
 
 
-Case \(k < 0\). Since the absolute value is always non-negative, the left-hand side satisfies \(|x - 1| \geq 0 > k\) for every real \(x\). The inequality is therefore satisfied by all real numbers, and the solution is \(\mathbb{R}\).
+Caso \(k < 0\). Como o valor absoluto é sempre não negativo, o lado esquerdo satisfaz \(|x - 1| \geq 0 > k\) para todo \(x\) real. A inequação é, portanto, satisfeita por todos os números reais, e a solução é \(\mathbb{R}\).
 
 
-Case \(k = 0\). The inequality reduces to \(|x - 1| > 0\), which holds for every \(x\) except the point where the absolute value vanishes. Since \(|x - 1| = 0\) if and only if \(x = 1\), the solution is \(\mathbb{R} \setminus {1}\).
+Caso \(k = 0\). A inequação se reduz a \(|x - 1| > 0\), que vale para todo \(x\), exceto o ponto em que o valor absoluto se anula. Como \(|x - 1| = 0\) se e somente se \(x = 1\), a solução é \(\mathbb{R} \setminus {1}\).
 
 
-Case \(k > 0\). Applying the fundamental property for the case \(>\), the inequality splits into two alternative conditions:
+Caso \(k > 0\). Aplicando a propriedade fundamental para o caso \(>\), a inequação se divide em duas condições alternativas:
 
 \[x - 1 < -k \] \[x - 1 > k\]
 
-Adding 1 to both sides of each condition yields the following:
+Somando 1 a ambos os lados de cada condição, obtém-se o seguinte:
 
-\[x < 1 - k \qquad \text{or} \qquad x > 1 + k \]
+\[x < 1 - k \qquad \text{ou} \qquad x > 1 + k \]
 
 
-Representing the solution on the real line gives the following picture:
+Representando a solução na reta real, obtém-se a seguinte figura:
 
 | \[1-k\]| \[1+k\]|   
 ---|---|---|---  
@@ -202,29 +202,29 @@ Representing the solution on the real line gives the following picture:
 | | |   
 | | |   
   
-Note that as \(k \to 0^+\) the two boundary points \(1 - k\) and \(1 + k\) approach 1 from opposite sides, and the solution set approaches \(\mathbb{R} \setminus \\{1\\}\), consistently with case \(k = 0\).
+Observe que, quando \(k \to 0^+\), os dois pontos de fronteira \(1 - k\) e \(1 + k\) se aproximam de 1 por lados opostos, e o conjunto solução se aproxima de \(\mathbb{R} \setminus \\{1\\}\), de modo consistente com o caso \(k = 0\).
 
-The solution is therefore the union of two open intervals: \[\left(-\infty,\, 1-k\right) \cup \left(1+k,\, +\infty\right)\]
+A solução é, portanto, a união de dois intervalos abertos: \[\left(-\infty,\, 1-k\right) \cup \left(1+k,\, +\infty\right)\]
 
-## Inequalities with a non-constant right-hand side
+## Inequações com lado direito não constante
 
-The equivalences stated above assume that the right-hand side is a positive constant \(k\). When the right-hand side is itself a function of \(x\), say \(g(x)\), the situation requires additional care. Consider the following inequality.
+As equivalências enunciadas acima pressupõem que o lado direito seja uma constante positiva \(k\). Quando o lado direito é ele próprio uma função de \(x\), digamos \(g(x)\), a situação exige cuidado adicional. Considere a seguinte inequação.
 
 \[|f(x)| \leq g(x) \]
 
-Applying the same reasoning as before, this is equivalent to the following compound inequality.
+Aplicando o mesmo raciocínio de antes, isso é equivalente à seguinte inequação composta.
 
 \[-g(x) \leq f(x) \leq g(x) \]
 
-However, this reduction is valid only when \(g(x) > 0\). If \(g(x) \leq 0\) at some point, the inequality \(|f(x)| \leq g(x)\) cannot be satisfied there, since the left-hand side is always non-negative. The correct approach is therefore to impose \(g(x) > 0\) as a necessary condition and intersect it with the solution of the compound inequality. As a concrete instance, consider the following.
+No entanto, essa redução só é válida quando \(g(x) > 0\). Se \(g(x) \leq 0\) em algum ponto, a inequação \(|f(x)| \leq g(x)\) não pode ser satisfeita ali, pois o lado esquerdo é sempre não negativo. A abordagem correta é, portanto, impor \(g(x) > 0\) como condição necessária e fazer sua interseção com a solução da inequação composta. Como exemplo concreto, considere o seguinte.
 
 \[|x - 1| \leq 2x - 3 \]
 
-The right-hand side \(g(x) = 2x - 3\) is positive only when \(x > \frac{3}{2}\). Outside this region the inequality has no solution regardless of the value of \(|x - 1|\). Within the region \(x > \frac{3}{2}\), the inequality is equivalent to the following system.
+O lado direito \(g(x) = 2x - 3\) é positivo apenas quando \(x > \frac{3}{2}\). Fora dessa região, a inequação não tem solução, independentemente do valor de \(|x - 1|\). Dentro da região \(x > \frac{3}{2}\), a inequação é equivalente ao seguinte sistema.
 
 \[-(2x - 3) \leq x - 1 \leq 2x - 3 \]
 
-The left inequality \(-(2x - 3) \leq x - 1\) simplifies to \(-2x + 3 \leq x - 1\), that is \(4 \leq 3x\), yielding \(x \geq \frac{4}{3}\). The right inequality \(x - 1 \leq 2x - 3\) simplifies to \(2 \leq x\), yielding \(x \geq 2\). Since \(\frac{4}{3} < \frac{3}{2} < 2\), the condition \(x \geq \frac{4}{3}\) is already implied by the requirement \(x > \frac{3}{2}\), and the binding constraint among all three is \(x \geq 2\). Representing the solution on the real line gives the following picture.
+A inequação da esquerda \(-(2x - 3) \leq x - 1\) se simplifica para \(-2x + 3 \leq x - 1\), isto é, \(4 \leq 3x\), o que dá \(x \geq \frac{4}{3}\). A inequação da direita \(x - 1 \leq 2x - 3\) se simplifica para \(2 \leq x\), o que dá \(x \geq 2\). Como \(\frac{4}{3} < \frac{3}{2} < 2\), a condição \(x \geq \frac{4}{3}\) já está implicada pela exigência \(x > \frac{3}{2}\), e a restrição determinante entre as três é \(x \geq 2\). Representando a solução na reta real, obtém-se a seguinte figura.
 
 | \[\frac{4}{3}\]| \[\frac{3}{2}\]| \[2\]|   
 ---|---|---|---|---  
@@ -234,6 +234,6 @@ The left inequality \(-(2x - 3) \leq x - 1\) simplifies to \(-2x + 3 \leq x - 1\
 | | | |   
 | | | |   
   
-The three critical values appearing in the graph reflect the three independent conditions derived during the solution: the threshold \(\frac{4}{3}\) from the left inequality, the threshold \(\frac{3}{2}\) from the positivity requirement on \(g(x)\), and the threshold 2 from the right inequality. Since each condition is more restrictive than the previous one, the effective solution is determined entirely by the rightmost bound.
+Os três valores críticos que aparecem no gráfico refletem as três condições independentes obtidas durante a resolução: o limiar \(\frac{4}{3}\) proveniente da inequação da esquerda, o limiar \(\frac{3}{2}\) proveniente da exigência de positividade de \(g(x)\), e o limiar 2 proveniente da inequação da direita. Como cada condição é mais restritiva que a anterior, a solução efetiva é determinada inteiramente pelo limite mais à direita.
 
-The solution is therefore the interval \([2, +\infty)\).
+A solução é, portanto, o intervalo \([2, +\infty)\).

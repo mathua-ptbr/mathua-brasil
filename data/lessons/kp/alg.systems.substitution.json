@@ -1,29 +1,29 @@
 [
   {
-    "label": "Isolate a variable",
-    "section": "Isolate one variable",
+    "label": "Isolar uma variável",
+    "section": "Isolar uma variável",
     "subgoals": [
-      "Pick the equation with a lone variable",
-      "Solve for it keeping the expression exact",
-      "Prefer coefficient 1 or -1"
+      "Escolha a equação com uma variável isolada",
+      "Resolva para ela mantendo a expressão exata",
+      "Prefira coeficiente 1 ou -1"
     ]
   },
   {
-    "label": "Substitute and solve",
-    "section": "Substitute and solve",
+    "label": "Substituir e resolver",
+    "section": "Substituir e resolver",
     "subgoals": [
-      "Replace the variable in the other equation",
-      "Solve the one-variable equation",
-      "Back-substitute for the remaining variable"
+      "Substitua a variável na outra equação",
+      "Resolva a equação com uma variável",
+      "Faça a substituição inversa para a variável restante"
     ]
   },
   {
-    "label": "Check the pair",
-    "section": "Check in both equations",
+    "label": "Verificar o par",
+    "section": "Verificar nas duas equações",
     "subgoals": [
-      "Test the pair in the first equation",
-      "Test the pair in the second equation",
-      "Rework the same steps on a failed check"
+      "Teste o par na primeira equação",
+      "Teste o par na segunda equação",
+      "Refaça os mesmos passos se a verificação falhar"
     ]
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "label": "Introduction to conic sections",
-    "section": "Introduction to conic sections",
+    "section": "Introdução às cônicas",
     "subgoals": [
       "Expand the conic into the six-term quadratic f(x,y) = 0",
       "Check the discriminant is positive and the curve is not a pair of lines",
@@ -33,7 +33,7 @@
   },
   {
     "label": "What is a hyperbola",
-    "section": "What is a hyperbola",
+    "section": "O que é uma hipérbole",
     "subgoals": [
       "Subtract PF1 - PF2 and fix the absolute value at 2a",
       "Mark the vertices at (a, 0) and (-a, 0)",
@@ -42,7 +42,7 @@
   },
   {
     "label": "Why is the difference of distances to the foci always constant in a hyperbola?",
-    "section": "Why is the difference of distances to the foci always constant in a hyperbola?",
+    "section": "Por que a diferença das distâncias aos focos é sempre constante em uma hipérbole?",
     "subgoals": [
       "Test each point against |PF1 - PF2| = 2a",
       "Reject points whose difference misses 2a",

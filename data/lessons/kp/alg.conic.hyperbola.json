@@ -1,16 +1,16 @@
 [
   {
-    "label": "Conic sections intro",
-    "section": "Introduction to conic sections",
+    "label": "Introdução às cônicas",
+    "section": "Introdução às cônicas",
     "subgoals": [
-      "Recognize the hyperbola as a conic section",
-      "Identify its two branches",
-      "Locate the center"
+      "Reconhecer a hipérbole como uma cônica",
+      "Identificar seus dois ramos",
+      "Localizar o centro"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "A positive x² term opens left and right",
-      "caption": "For x²/a² − y²/b² = 1 the positive squared term names the transverse direction. Here x²/4 − y²/9 = 1 opens left and right, with vertices at (±2, 0) and asymptotes y = ±(3/2)x.",
+      "title": "Um termo x² positivo abre para a esquerda e para a direita",
+      "caption": "Para x²/a² − y²/b² = 1, o termo quadrado positivo indica a direção transversal. Aqui x²/4 − y²/9 = 1 abre para a esquerda e para a direita, com vértices em (±2, 0) e assíntotas y = ±(3/2)x.",
       "params": {
         "A": 0.25,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": -1
       },
       "predict": {
-        "question": "Which way does x²/4 − y²/9 = 1 open?",
+        "question": "Para que direção abre x²/4 − y²/9 = 1?",
         "options": [
-          "Up and down",
-          "Left and right",
-          "All four directions"
+          "Para cima e para baixo",
+          "Para a esquerda e para a direita",
+          "Para as quatro direções"
         ],
         "answer": 1,
-        "explain": "The x² term is positive, so the transverse axis is horizontal. The branches cross the x-axis at (±2, 0) and approach the two asymptotes, not all four directions."
+        "explain": "O termo x² é positivo, então o eixo transverso é horizontal. Os ramos cruzam o eixo x em (±2, 0) e se aproximam das duas assíntotas, não das quatro direções."
       }
     }
   },
   {
-    "label": "What is a hyperbola",
-    "section": "What is a hyperbola",
+    "label": "O que é uma hipérbole",
+    "section": "O que é uma hipérbole",
     "subgoals": [
-      "State the two-focus definition",
-      "Identify vertices and asymptotes",
-      "Use the standard equation"
+      "Enunciar a definição com dois focos",
+      "Identificar vértices e assíntotas",
+      "Usar a equação padrão"
     ]
   },
   {
-    "label": "Difference of distances",
-    "section": "Why is the difference of distances to the foci always constant in a hyperbola?",
+    "label": "Diferença de distâncias",
+    "section": "Por que a diferença das distâncias aos focos é sempre constante em uma hipérbole?",
     "subgoals": [
-      "Explain the constant-difference property",
-      "Verify it on the branches",
-      "Connect to the equation"
+      "Explicar a propriedade da diferença constante",
+      "Verificá-la nos ramos",
+      "Relacioná-la à equação"
     ]
   }
 ]

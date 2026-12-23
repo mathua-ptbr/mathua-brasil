@@ -1,48 +1,48 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Factoring Special Polynomials
+# Fatoração de Polinômios Especiais
 
-Certain polynomials have patterns that you can train yourself to recognize. And when they have these patterns, there are formulas you can use to factor them, much more quickly than using the techniques from  Section  and  Section .
+Certos polinômios têm padrões que você pode treinar para reconhecer. E quando eles apresentam esses padrões, existem fórmulas que você pode usar para fatorá-los, muito mais rapidamente do que usando as técnicas da Seção  e da Seção .
 
-## Difference of Squares
+## Diferença de Quadrados
 
-If $b$ is some positive integer, then when you multiply $(x-b)(x+b)$:
+Se $b$ é algum número inteiro positivo, então, ao multiplicar $(x-b)(x+b)$:
 
 $$
 \begin{aligned}(x-b)(x+b)&=x^2-bx+bx-b^2 \\ &=x^2-b^2\end{aligned}
 $$
 
-. The $-bx$ and the $+bx$ cancel each other out. So this is telling us that
+. O $-bx$ e o $+bx$ se cancelam. Então isso nos diz que
 
 $$
  x^2-b^2=(x-b)(x+b) 
 $$
 
-. And so if we ever encounter a polynomial of the form $x^2-b^2$ (a "difference of squares") then we have a quick formula for factoring it. Just identify what "$b$" is, and use that in $(x-b)(x+b)$.
+. E assim, se em algum momento encontrarmos um polinômio da forma $x^2-b^2$ (uma "diferença de quadrados"), temos uma fórmula rápida para fatorá-lo. Basta identificar quem é "$b$" e usá-lo em $(x-b)(x+b)$.
 
-To use this formula, it's important to recognize which numbers are perfect squares, as in  Figure .
+Para usar essa fórmula, é importante reconhecer quais números são quadrados perfeitos, como na  Figura .
 
-**Example**
+**Exemplo**
 
-Factor $x^2-16$.
+Fatore $x^2-16$.
 
-The "16" being subtracted here is a perfect square. It is the same as $4^2$. So we can take $b=4$ and write:
+O "16" que está sendo subtraído aqui é um quadrado perfeito. Ele é o mesmo que $4^2$. Então podemos tomar $b=4$ e escrever:
 
 $$
 \begin{aligned}x^2-16&=(x-b)(x+b) \\ &=(x-4)(x+4)\end{aligned}
 $$
 
-**Exercise**
+**Exercício**
 
-Try to factor one yourself:
+Tente fatorar um você mesmo:
 
-We can do a little better. There is nothing special about starting with "$x^2$" in these examples. In full generality:
+Podemos fazer um pouco melhor. Não há nada de especial em começar com "$x^2$" nesses exemplos. Com toda a generalidade:
 
-**Fact**
+**Fato**
 
-The Difference of Squares Formula
+A Fórmula da Diferença de Quadrados
 
-If $A$ and $B$ are any algebraic expressions, then:
+Se $A$ e $B$ são quaisquer expressões algébricas, então:
 
 $$
  A^2 - B^2 = (A-B)(A+B) 
@@ -50,150 +50,150 @@ $$
 
 .
 
-**Example**
+**Exemplo**
 
-Factor $1-p^2$.
+Fatore $1-p^2$.
 
-The "1" at the beginning of this expression is a perfect square; it's the same as $1^2$. The "$p^2$" being subtracted here is also perfect square. We can take $A=1$ and $B=p$, and use   :
+O "1" no início dessa expressão é um quadrado perfeito; ele é o mesmo que $1^2$. O "$p^2$" que está sendo subtraído aqui também é um quadrado perfeito. Podemos tomar $A=1$ e $B=p$, e usar   :
 
 $$
 \begin{aligned}1-p^2&=(A-B)(A+B) \\ &=(1-p)(1+p)\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Factor $m^2n^2-4$.
+Fatore $m^2n^2-4$.
 
-Is the "$m^2n^2$" at the beginning of this expression a perfect square? By the properties of exponents, it is the same as $(mn)^2$, so yes, it is a perfect square and we may take $A=mn$. The "4" being subtracted here is also perfect square. We can take $B=2$.    tells us:
+O "$m^2n^2$" no início dessa expressão é um quadrado perfeito? Pelas propriedades dos expoentes, ele é o mesmo que $(mn)^2$, então sim, é um quadrado perfeito e podemos tomar $A=mn$. O "4" que está sendo subtraído aqui também é um quadrado perfeito. Podemos tomar $B=2$.    nos diz:
 
 $$
 \begin{aligned}m^2n^2-4&=(A-B)(A+B) \\ &=(mn-2)(mn+2)\end{aligned}
 $$
 
-**Exercise**
+**Exercício**
 
-Try to factor one yourself:
+Tente fatorar um você mesmo:
 
-**Example**
+**Exemplo**
 
-Factor $x^6-9$.
+Fatore $x^6-9$.
 
-Is the "$x^6$" at the beginning of this expression is a perfect square? It may appear to be a *sixth* power, but it is *also* a perfect square because we can write $x^6=\left(x^3\right)^2$. So we may take $A=x^3$. The "9" being subtracted here is also perfect square. We can take $B=3$.    tells us:
+O "$x^6$" no início dessa expressão é um quadrado perfeito? Pode parecer uma *sexta* potência, mas também é um quadrado perfeito, porque podemos escrever $x^6=\left(x^3\right)^2$. Então podemos tomar $A=x^3$. O "9" que está sendo subtraído aqui também é um quadrado perfeito. Podemos tomar $B=3$.    nos diz:
 
 $$
 \begin{aligned}x^6-9&=(A-B)(A+B) \\ &=(x^3-3)(x^3+3)\end{aligned}
 $$
 
-**Warning**
+**Aviso**
 
-It's a common mistake to write something like $x^2+16=(x+4)(x-4)$. This is not what    allows you to do, and this is in fact incorrect. The issue is that $x^2+16$ is a *sum* of squares, not a *difference*. And it happens that $x^2+16$ is actually prime. In fact, any sum of squares without a common factor will always be prime.
+É um erro comum escrever algo como $x^2+16=(x+4)(x-4)$. Isso não é o que    permite fazer, e isso é, de fato, incorreto. O problema é que $x^2+16$ é uma *soma* de quadrados, não uma *diferença*. E acontece que $x^2+16$ é, na verdade, primo. De fato, qualquer soma de quadrados sem um fator comum será sempre prima.
 
-## Perfect Square Trinomials
+## Trinômios Quadrados Perfeitos
 
-If we expand $(A+B)^2$:
+Se expandirmos $(A+B)^2$:
 
 $$
 \begin{aligned}(A+B)^2&=(A+B)(A+B) \\ &=A^2+BA+AB+B^2 \\ &=A^2+2AB+B^2\end{aligned}
 $$
 
-. The $BA$ and the $AB$ equal each other and double up when added together. So this is telling us that
+. O $BA$ e o $AB$ são iguais entre si e se dobram quando somados. Então isso nos diz que
 
 $$
  A^2+2AB+B^2=(A+B)^2 
 $$
 
-. And so if we ever encounter a polynomial of the form $A^2+2AB+B^2$ (a "perfect square trinomial") then we have a quick formula for factoring it.
+. E assim, se em algum momento encontrarmos um polinômio da forma $A^2+2AB+B^2$ (um "trinômio quadrado perfeito"), temos uma fórmula rápida para fatorá-lo.
 
-The tricky part is recognizing when a trinomial you have encountered is in this special form. Ask yourself:
+A parte difícil é reconhecer quando um trinômio que você encontrou está nessa forma especial. Pergunte a si mesmo:
 
-1. Are the first and last terms perfect square? If so, jot down what $A$ and $B$ would be.
-2. When you multiply 2 with what you wrote down for $A$ and $B$, i.e. $2AB$, do you have the middle term? If you have this middle term exactly, then your polynomial factors as $(A+B)^2$. If the middle term is the negative of $2AB$, then the sign on your $B$ can be reversed, and your polynomial factors as $(A-B)^2$.
+1. O primeiro e o último termos são quadrados perfeitos? Se sim, anote quais seriam $A$ e $B$.
+2. Quando você multiplica 2 pelo que você anotou para $A$ e $B$, isto é, $2AB$, você obtém o termo do meio? Se você tiver esse termo do meio exatamente, então seu polinômio se fatora como $(A+B)^2$. Se o termo do meio for o negativo de $2AB$, então o sinal do seu $B$ pode ser invertido, e seu polinômio se fatora como $(A-B)^2$.
 
-**Fact**
+**Fato**
 
-The Perfect Square Trinomial Formula
+A Fórmula do Trinômio Quadrado Perfeito
 
-If $A$ and $B$ are any algebraic expressions, then:
+Se $A$ e $B$ são quaisquer expressões algébricas, então:
 
 $$
-\begin{aligned}A^2+2AB+B^2 &= (A+B)^2&&\text{and}& A^2-2AB+B^2 &= (A-B)^2\end{aligned}
+\begin{aligned}A^2+2AB+B^2 &= (A+B)^2&&\text{e}& A^2-2AB+B^2 &= (A-B)^2\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Factor $x^2+6x+9$.
+Fatore $x^2+6x+9$.
 
-The first term, $x^2$, is clearly a perfect square. So we could take $A=x$. The last term, 9, is also a perfect square since it is equal to $3^2$. So we could take $B=3$. Now we multiply $2AB=2\cdot x\cdot3$, and the result is $6x$. This is the middle term, which is what we hope to see.
+O primeiro termo, $x^2$, é claramente um quadrado perfeito. Então poderíamos tomar $A=x$. O último termo, 9, também é um quadrado perfeito, pois é igual a $3^2$. Então poderíamos tomar $B=3$. Agora multiplicamos $2AB=2\cdot x\cdot3$, e o resultado é $6x$. Esse é o termo do meio, que é o que esperamos ver.
 
-So we can use   :
+Então podemos usar   :
 
 $$
 \begin{aligned}x^2+6x+9&=(A+B)^2 \\ &=(x+3)^2\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Factor $4x^2-20xy+25y^2$.
+Fatore $4x^2-20xy+25y^2$.
 
-The first term, $4x^2$, is a perfect square because it equals $(2x)^2$. So we could take $A=2x$. The last term, $25y^2$, is also a perfect square since it is equal to $(5y)^2$. So we could take $B=5y$. Now we multiply $2AB=2\cdot (2x)\cdot(5y)$, and the result is $20xy$. This is the *negative* of the middle term, which we can work with. The factored form will be $(A-B)^2$ instead of $(A+B)^2$.
+O primeiro termo, $4x^2$, é um quadrado perfeito, pois é igual a $(2x)^2$. Então poderíamos tomar $A=2x$. O último termo, $25y^2$, também é um quadrado perfeito, pois é igual a $(5y)^2$. Então poderíamos tomar $B=5y$. Agora multiplicamos $2AB=2\cdot (2x)\cdot(5y)$, e o resultado é $20xy$. Esse é o *negativo* do termo do meio, com o que podemos trabalhar. A forma fatorada será $(A-B)^2$ em vez de $(A+B)^2$.
 
-So we can use   :
+Então podemos usar   :
 
 $$
 \begin{aligned}4x^2-20xy+25y^2&=(A-B)^2 \\ &=(2x-5y)^2\end{aligned}
 $$
 
-**Exercise**
+**Exercício**
 
-Try to factor one yourself:
+Tente fatorar um você mesmo:
 
-**Warning**
+**Aviso**
 
-It is not enough to just see that the first and last terms are perfect squares. For example, $9x^2+10x+25$ has its first term equal to $(3x)^2$ and its last term equal to $5^2$. But when you examine $2\cdot(3x)\cdot5$ the result is $30x$, *not* equal to the middle term. So    doesn't apply here. In fact, this polynomial doesn't factor at all.
+Não basta apenas ver que o primeiro e o último termos são quadrados perfeitos. Por exemplo, $9x^2+10x+25$ tem seu primeiro termo igual a $(3x)^2$ e seu último termo igual a $5^2$. Mas quando você examina $2\cdot(3x)\cdot5$, o resultado é $30x$, *não* é igual ao termo do meio. Então    não se aplica aqui. De fato, esse polinômio não se fatora de modo algum.
 
-**Remark**
+**Observação**
 
-To factor these perfect square trinomials, we *could* use methods from  Section  and  Section . As an exercise for yourself, try to factor each of the three previous examples using those methods. The advantage to using    is that it is much faster. With some practice, all of the work for using it can be done mentally.
+Para fatorar esses trinômios quadrados perfeitos, nós *poderíamos* usar métodos da Seção  e da Seção . Como exercício para você mesmo, tente fatorar cada um dos três exemplos anteriores usando esses métodos. A vantagem de usar    é que ela é muito mais rápida. Com um pouco de prática, todo o trabalho para usá-la pode ser feito mentalmente.
 
-## Factoring in Stages
+## Fatoração em Etapas
 
-Sometimes factoring a polynomial will take two or more "stages." You might use one of the special patters to factor something into two factors, and then those factors might factor even more. When the task is to *factor* a polynomial, the intention is that you *fully* factor it, breaking down the pieces into even smaller pieces when that is possible.
+Às vezes, fatorar um polinômio exigirá duas ou mais "etapas". Você pode usar um dos padrões especiais para fatorar algo em dois fatores, e então esses fatores podem se fatorar ainda mais. Quando a tarefa é *fatorar* um polinômio, a intenção é que você o fatore *completamente*, decompondo as partes em partes ainda menores quando isso for possível.
 
-**Example**
+**Exemplo**
 
-Factor out any greatest common factor
+Coloque em evidência qualquer fator comum
 
-Factor $12z^3-27z$.
+Fatore $12z^3-27z$.
 
-The two terms of this polynomial have greatest common factor $3z$, so the first step in factoring should be to factor this out:
+Os dois termos desse polinômio têm máximo divisor comum $3z$, então o primeiro passo na fatoração deve ser colocá-lo em evidência:
 
 $$
  3z\left(4z^2-9\right) 
 $$
 
-. Now we have two factors. There is nothing for us to do with $3z$, but we should ask if $\left(4z^2-9\right)$ can factor further. And in fact, that is a difference of squares. So we can apply   . The full process would be:
+. Agora temos dois fatores. Não há nada que possamos fazer com $3z$, mas devemos perguntar se $\left(4z^2-9\right)$ pode se fatorar mais. E, de fato, isso é uma diferença de quadrados. Então podemos aplicar   . O processo completo seria:
 
 $$
 \begin{aligned}12z^3-27z&=3z\left(4z^2-9\right) \\ &=3z(2z-3)(2z+3)\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Recognize a *second* special pattern
+Reconheça um *segundo* padrão especial
 
-Factor $p^4-1$.
+Fatore $p^4-1$.
 
-Since $p^4$ is the same as $\left(p^2\right)^2$, we have a difference of squares here. We can apply   :
+Como $p^4$ é o mesmo que $\left(p^2\right)^2$, temos aqui uma diferença de quadrados. Podemos aplicar   :
 
 $$
 \begin{aligned}p^4-1&=\left(p^2-1\right)\left(p^2+1\right) \\ \phantom{p^4-1}&=(p-1)(p+1)\left(p^2+1\right)\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Factor $32x^6y^2-48x^5y+18x^4$.
+Fatore $32x^6y^2-48x^5y+18x^4$.
 
-The first step of factoring any polynomial is to factor out the common factor if possible. For this trinomial, the common factor is $2x^4$, so we write
+O primeiro passo para fatorar qualquer polinômio é colocar o fator comum em evidência, se possível. Para esse trinômio, o fator comum é $2x^4$, então escrevemos
 
 $$
  32x^6y^2-48x^5y+18x^4=2x^4(16x^2y^2-24xy+9) 
@@ -201,7 +201,7 @@ $$
 
 .
 
-The square numbers 16 and 9 in $16x^2y^2-24xy+9$ hint that maybe we could use   . Taking $A=4xy$ and $B=3$, we multiply $2AB=2\cdot(4xy)\cdot 3$. The result is $24xy$, which is the negative of our middle term. So the whole process is:
+Os números quadrados 16 e 9 em $16x^2y^2-24xy+9$ sugerem que talvez possamos usar   . Tomando $A=4xy$ e $B=3$, multiplicamos $2AB=2\cdot(4xy)\cdot 3$. O resultado é $24xy$, que é o negativo do nosso termo do meio. Então o processo completo é:
 
 $$
 \begin{aligned}32x^6y^2-48x^5y+18x^4&=2x^4(16x^2y^2-24xy+9) \\ &=2x^4(4xy-3)^2\end{aligned}
@@ -209,9 +209,8 @@ $$
 
 ##
 
-**Exercise**
+**Exercício**
 
-Describe two special patterns where it is possible to memorize a quick factoring shortcut as discussed in this section.
+Descreva dois padrões especiais nos quais é possível memorizar um atalho rápido de fatoração, como discutido nesta seção.
 
 ##
-

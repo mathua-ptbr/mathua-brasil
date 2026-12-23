@@ -1,23 +1,23 @@
-# Exponential functions from two points
+# Funções exponenciais a partir de dois pontos
 
-An exponential function has the form \(y=ab^x\). Two points determine the initial value \(a\) and the growth factor \(b\).
+Uma função exponencial tem a forma \(y=ab^x\). Dois pontos determinam o valor inicial \(a\) e o fator de crescimento \(b\).
 
-## The growth factor
+## O fator de crescimento
 
-Divide the value at \(x=1\) by the value at \(x=0\) to get \(b\). More generally, divide values at consecutive integer inputs.
+Divida o valor em \(x=1\) pelo valor em \(x=0\) para obter \(b\). De modo mais geral, divida os valores em entradas inteiras consecutivas.
 
-A growth factor above 1 means growth. A factor between 0 and 1 means decay.
+Um fator de crescimento maior que 1 significa crescimento. Um fator entre 0 e 1 significa decaimento.
 
-## The initial value
+## O valor inicial
 
-Once \(b\) is known, substitute one point and solve for \(a\). The value at \(x=0\) is \(a\) itself when the point is available.
+Uma vez conhecido \(b\), substitua um ponto e resolva para \(a\). O valor em \(x=0\) é o próprio \(a\) quando o ponto está disponível.
 
-With points at \(x=1\) and \(x=2\), divide the later value by the earlier one to get \(b\), then divide again to get \(a\).
+Com pontos em \(x=1\) e \(x=2\), divida o valor posterior pelo anterior para obter \(b\) e, em seguida, divida novamente para obter \(a\).
 
-## Predicting a later value
+## Prevendo um valor posterior
 
-Substitute the input into \(y=ab^x\). Each step multiplies by \(b\), so a value three steps ahead is \(ab^3\).
+Substitua a entrada em \(y=ab^x\). Cada passo multiplica por \(b\), então um valor três passos à frente é \(ab^3\).
 
-Do not add the growth factor repeatedly. Exponential change multiplies, it does not add a constant.
+Não some o fator de crescimento repetidamente. A variação exponencial multiplica, não soma uma constante.
 
-Doubling populations and compound interest both follow this pattern. The growth factor is the multiplier per period, not the amount added.
+Populações que dobram e juros compostos seguem esse padrão. O fator de crescimento é o multiplicador por período, não a quantidade somada.

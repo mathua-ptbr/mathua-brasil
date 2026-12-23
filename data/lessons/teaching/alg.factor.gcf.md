@@ -1,126 +1,126 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Factoring Out the Common Factor
+# Fatoração em Evidência do Fator Comum
 
-In  Chapter , we learned how to multiply polynomials, such as when you start with $(x+2)(x+3)$ and obtain $x^2+5x+6$. This chapter, starting with this section, is about the *opposite* process---factoring. For example, starting with $x^2+5x+6$ and obtaining $(x+2)(x+3)$. We will start with the simplest kind of factoring: for example starting with $x^2+2x$ and obtaining $x(x+2)$.
+No Capítulo , aprendemos a multiplicar polinômios, como quando você começa com $(x+2)(x+3)$ e obtém $x^2+5x+6$. Este capítulo, começando por esta seção, trata do processo *oposto*---a fatoração. Por exemplo, começar com $x^2+5x+6$ e obter $(x+2)(x+3)$. Começaremos com o tipo mais simples de fatoração: por exemplo, começar com $x^2+2x$ e obter $x(x+2)$.
 
-## Motivation for Factoring
+## Motivação para a Fatoração
 
-When you write $x^2+2x$, you have an algebraic expression built with two terms---two parts that are *added* together. When you write $x(x+2)$, you have an algebraic expression built with two factors---two parts that are *multiplied* together. Factoring is useful, because sometimes (but not always) having your expression written as parts that are *multiplied* together makes it easy to simplify the expression.
+Quando você escreve $x^2+2x$, você tem uma expressão algébrica formada por dois termos---duas partes que são *somadas*. Quando você escreve $x(x+2)$, você tem uma expressão algébrica formada por dois fatores---duas partes que são *multiplicadas*. A fatoração é útil porque, às vezes (mas nem sempre), ter sua expressão escrita como partes que são *multiplicadas* torna mais fácil simplificar a expressão.
 
-You've seen this with fractions. To simplify $\frac{15}{35}$, breaking down the numerator and denominator into factors is useful: $\frac{3\cdot5}{7\cdot5}$. Now you can see that the factors of 5 cancel.
+Você já viu isso com frações. Para simplificar $\frac{15}{35}$, decompor o numerador e o denominador em fatores é útil: $\frac{3\cdot5}{7\cdot5}$. Agora você pode ver que os fatores 5 se cancelam.
 
-There are other reasons to appreciate the value in factoring. One reason is that there is a relationship between a factored polynomial and the horizontal intercepts of its graph. For example in the graph of $y=(x+2)(x-3)$, the horizontal intercepts are $(-2,0)$ and $(3,0)$. Note the $x$-values are $-2$ and 3, and think about what happens when you subsitutue those numbers in for $x$ in $y=(x+2)(x-3)$. We will explore this more fully in  Section .
-## Identifying the Greatest Common Factor
+Há outras razões para valorizar a fatoração. Uma delas é que existe uma relação entre um polinômio fatorado e os interceptos horizontais de seu gráfico. Por exemplo, no gráfico de $y=(x+2)(x-3)$, os interceptos horizontais são $(-2,0)$ e $(3,0)$. Observe que os valores de $x$ são $-2$ e 3, e pense no que acontece quando você substitui esses números no lugar de $x$ em $y=(x+2)(x-3)$. Exploraremos isso mais detalhadamente na Seção .
+## Identificando o Máximo Divisor Comum
 
-The most basic technique for factoring involves recognizing the *greatest common factor* between two expressions, which is the largest factor that goes in evenly to both expressions. For example, the greatest common factor between 6 and 8 is 2, since 2 divides nicely into both 6 and 8 and no larger number would divide nicely into both 6 and 8.
+A técnica mais básica de fatoração envolve reconhecer o *máximo divisor comum* entre duas expressões, que é o maior fator que divide ambas as expressões de forma exata. Por exemplo, o máximo divisor comum entre 6 e 8 é 2, pois 2 divide exatamente tanto 6 quanto 8, e nenhum número maior dividiria exatamente tanto 6 quanto 8.
 
-Similarly, the greatest common factor between $4x$ and $3x^2$ is $x$. If you write $4x$ as a product of its factors, you have $2\cdot 2 \cdot x$. And if you fully factor $3x^2$, you have $3\cdot x\cdot x$. The only factor they have in common is $x$, so that is the greatest common factor. No larger expression goes in nicely to both expressions.
+De forma semelhante, o máximo divisor comum entre $4x$ e $3x^2$ é $x$. Se você escrever $4x$ como um produto de seus fatores, você tem $2\cdot 2 \cdot x$. E se você fatorar completamente $3x^2$, você tem $3\cdot x\cdot x$. O único fator que eles têm em comum é $x$, então esse é o máximo divisor comum. Nenhuma expressão maior divide exatamente ambas as expressões.
 
-**Example**
+**Exemplo**
 
-Finding the Greatest Common Factor
+Encontrando o Máximo Divisor Comum
 
-What is the common factor between $6x^2$ and $70x$? Break down each of these into its factors:
+Qual é o fator comum entre $6x^2$ e $70x$? Decomponha cada um deles em seus fatores:
 
 $$
 \begin{aligned}6x^2 & =2\cdot3\cdot x\cdot x & 70x & =2\cdot5\cdot7\cdot x \\ 6x^2 & =\attention{2}\cdot3\cdot \attention{x}\cdot x & 70x & =\attention{2}\cdot5\cdot7\cdot \attention{x}\end{aligned}
 $$
 
-With 2 and $x$ in common, the greatest common factor is $2x$.
+Com 2 e $x$ em comum, o máximo divisor comum é $2x$.
 
-**Exercise**
+**Exercício**
 
-## Factoring Out the Greatest Common Factor
+## Fatorando em Evidência o Máximo Divisor Comum
 
-We have learned the distributive property: $a(b+c)=ab+ac$. Perhaps you have thought of this as a way to "distribute" the number $a$ to each of $b$ and $c$. In this section, we will use the distributive property in the opposite way. If you have an expression $ab+ac$, it is equal to $a(b+c)$. In that example, we factored out $a$, which is the common factor between $ab$ and $ac$.
+Aprendemos a propriedade distributiva: $a(b+c)=ab+ac$. Talvez você tenha pensado nisso como uma forma de "distribuir" o número $a$ para cada um de $b$ e $c$. Nesta seção, usaremos a propriedade distributiva no sentido oposto. Se você tem uma expressão $ab+ac$, ela é igual a $a(b+c)$. Nesse exemplo, colocamos $a$ em evidência, que é o fator comum entre $ab$ e $ac$.
 
-The following steps use the distributive property to factor out the greatest common factor between two or more terms.
+Os passos a seguir usam a propriedade distributiva para colocar em evidência o máximo divisor comum entre dois ou mais termos.
 
-Factoring Out the Greatest Common Factor
+Fatorando em Evidência o Máximo Divisor Comum
 
-1. Identify the greatest common factor in all terms.
-2. Write the greatest common factor outside a pair of parentheses with the appropriate addition or subtraction signs inside.
-3. For each term from the original expression, what would you multiply the greatest common factor by to result in that term? Write your answer in the parentheses.
+1. Identifique o máximo divisor comum em todos os termos.
+2. Escreva o máximo divisor comum fora de um par de parênteses com os sinais de adição ou subtração apropriados dentro.
+3. Para cada termo da expressão original, por quanto você multiplicaria o máximo divisor comum para resultar naquele termo? Escreva sua resposta dentro dos parênteses.
 
-**Example**
+**Exemplo**
 
-To factor $12x^2+15x$:
+Para fatorar $12x^2+15x$:
 
-1. The greatest common factor between $12x^2$ and $15x$ is $3x$.
+1. O máximo divisor comum entre $12x^2$ e $15x$ é $3x$.
 2. $3x(\phantom{4x}+\phantom{5})$
 3. $3x(4x+5)$
 
-**Example**
+**Exemplo**
 
-Factor the polynomial $3x^3+3x^2-9$.
+Fatore o polinômio $3x^3+3x^2-9$.
 
-1. We identify the greatest common factor as 3, because 3 is the only common factor between $3x^3$, $3x^2$ and 9.
-2. We write:
+1. Identificamos o máximo divisor comum como 3, pois 3 é o único fator comum entre $3x^3$, $3x^2$ e 9.
+2. Escrevemos:
    $$
     3x^3+3x^2-9=3(\phantom{x^2}+\phantom{x^2}-\phantom{3}) 
    $$
    .
-3. We ask the question "3 times what gives $3x^3$?" The answer is $x^3$. Now we have:
+3. Fazemos a pergunta "3 vezes o quê dá $3x^3$?" A resposta é $x^3$. Agora temos:
    $$
     3x^3+3x^2-9=3(x^3+\phantom{x^2}-\phantom{3}) 
    $$
    .
 
-   We ask the question "3 times what gives $3x^2$?" The answer is $x^2$. Now we have:
+   Fazemos a pergunta "3 vezes o quê dá $3x^2$?" A resposta é $x^2$. Agora temos:
    $$
     3x^3+3x^2-9=3(x^3+x^2-\phantom{3}) 
    $$
    .
 
-   We ask the question "3 times what gives 9?" The answer is 3. Now we have:
+   Fazemos a pergunta "3 vezes o quê dá 9?" A resposta é 3. Agora temos:
    $$
     3x^3+3x^2-9=3(x^3+x^2-3) 
    $$
    .
 
-To check that this is correct, multiplying through $3(x^3+x^2-3)$ should give the original expression $3x^3+3x^2-9$. We check this, and it does.
+Para verificar que isso está correto, multiplicar $3(x^3+x^2-3)$ pela distributiva deve dar a expressão original $3x^3+3x^2-9$. Verificamos isso, e dá certo.
 
-**Exercise**
+**Exercício**
 
-## Visualizing With Rectangles
+## Visualizando com Retângulos
 
-In  Section , we learned one way to multiply polynomials using rectangle diagrams. Similarly, we can factor a polynomial with a rectangle diagram.
+Na Seção , aprendemos uma forma de multiplicar polinômios usando diagramas de retângulos. De forma semelhante, podemos fatorar um polinômio com um diagrama de retângulos.
 
-Factoring Out the Greatest Common Factor Using Rectangles
+Fatorando em Evidência o Máximo Divisor Comum Usando Retângulos
 
-1. Put the terms into adjacent rectangles. Think of these as labeling the areas of each rectangle.
-2. Identify the greatest common factor, and mark the height of the overall rectangle with it.
-3. Mark the width of each rectangle based on each rectangle's area and height.
-4. Since the overall rectangle's area equals its width times its height, the height is one factor, and the sum of the widths is another factor.
+1. Coloque os termos em retângulos adjacentes. Pense nisso como rotular as áreas de cada retângulo.
+2. Identifique o máximo divisor comum e marque a altura do retângulo geral com ele.
+3. Marque a largura de cada retângulo com base na área e na altura de cada retângulo.
+4. Como a área do retângulo geral é igual à sua largura vezes sua altura, a altura é um fator, e a soma das larguras é outro fator.
 
-**Example**
+**Exemplo**
 
-We will factor $12x^2+15x$, the same polynomial from the example in  Algorithm , so that you may compare the two styles.
+Vamos fatorar $12x^2+15x$, o mesmo polinômio do exemplo em Algoritmo , para que você possa comparar os dois estilos.
 
-So $12x^2+15x$ factors as $3x(4x+5)$.
+Então $12x^2+15x$ se fatora como $3x(4x+5)$.
 
-## More Examples of Factoring out the Common Factor
+## Mais Exemplos de Fatoração em Evidência do Fator Comum
 
-Previous examples did not cover every nuance with factoring out the greatest common factor. Here are a few more factoring examples that attempt to do so.
+Os exemplos anteriores não cobriram todas as nuances da fatoração em evidência do máximo divisor comum. Aqui estão mais alguns exemplos de fatoração que tentam fazer isso.
 
-**Example**
+**Exemplo**
 
-Factor $-35m^5+5m^4-10m^3$.
+Fatore $-35m^5+5m^4-10m^3$.
 
-First, we identify the common factor. The number 5 is the greatest common factor of the three coefficients (which were $-35$, 5, and $-10$) and also $m^3$ is the largest expression that divides $m^5$, $m^4$, and $m^3$. Therefore the greatest common factor is $5m^3$.
+Primeiro, identificamos o fator comum. O número 5 é o máximo divisor comum dos três coeficientes (que eram $-35$, 5 e $-10$) e também $m^3$ é a maior expressão que divide $m^5$, $m^4$ e $m^3$. Portanto, o máximo divisor comum é $5m^3$.
 
-In this example, the leading term is a negative number. When this happens, we will make it common practice to take that negative as part of the greatest common factor. So we will proceed by factoring out $-5m^3$. Note the signs change inside the parentheses.
+Neste exemplo, o termo principal é um número negativo. Quando isso acontece, adotaremos como prática comum tomar esse negativo como parte do máximo divisor comum. Então prosseguiremos fatorando em evidência $-5m^3$. Observe que os sinais mudam dentro dos parênteses.
 
 $$
 \begin{aligned}-35m^5\highlight{{}+{}}5m^4\highlight{{}-{}}10m^3&=-5m^3(\phantom{7m^2}\highlight{{}-{}}\phantom{m}\highlight{{}+{}}\phantom{2}) \\ &=-5m^3(7m^2-\phantom{m}+\phantom{2}) \\ &=-5m^3(7m^2-m+\phantom{2}) \\ &=-5m^3(7m^2-m+2)\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Factor $14-7n^2+28n^4-21n$.
+Fatore $14-7n^2+28n^4-21n$.
 
-Notice that the terms are not in a standard order, with powers of $n$ decreasing as you read left to right. It is usually a best practice to rearrange the terms into the standard order first.
+Observe que os termos não estão em uma ordem padrão, com as potências de $n$ diminuindo conforme você lê da esquerda para a direita. Geralmente, é uma boa prática reorganizar os termos na ordem padrão primeiro.
 
 $$
  14-7n^2+28n^4-21n=28n^4-7n^2-21n+14 
@@ -128,43 +128,42 @@ $$
 
 .
 
-The number 7 divides all of the numerical coefficients. Separately, no power of $n$ is part of the greatest common factor because the 14 term has no $n$ factors. So the greatest common factor is just 7. We proceed by factoring that out:
+O número 7 divide todos os coeficientes numéricos. Separadamente, nenhuma potência de $n$ faz parte do máximo divisor comum porque o termo 14 não tem fatores $n$. Então o máximo divisor comum é apenas 7. Prosseguimos fatorando-o em evidência:
 
 $$
 \begin{aligned}14-7n^2+28n^4-21n&=28n^4-7n^2-21n+14 \\ &=7\mathopen{}\left(4n^4-n^2-3n+2\right)\mathclose{}\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Factor $24ab^2+16a^2b^3-12a^3b^2$.
+Fatore $24ab^2+16a^2b^3-12a^3b^2$.
 
-There are two variables in this polynomial, but that does not change the factoring strategy. The greatest numerical factor between the three terms is 4. The variable $a$ divides all three terms, and $b^2$ divides all three terms. So we have:
+Há duas variáveis neste polinômio, mas isso não muda a estratégia de fatoração. O maior fator numérico entre os três termos é 4. A variável $a$ divide todos os três termos, e $b^2$ divide todos os três termos. Então temos:
 
 $$
 \begin{aligned}24ab^2+16a^2b^3-12a^3b^2 &=4ab^2\mathopen{}\left(\phantom{6}+\phantom{4ab}-\phantom{3a^2}\right)\mathclose{}</mrow> <mrow>&=4ab^2\mathopen{}\left(6+\phantom{4ab}-\phantom{3a^2}\right)\mathclose{}</mrow> <mrow>&=4ab^2\mathopen{}\left(6+4ab-\phantom{3a^2}\right)\mathclose{}</mrow> <mrow> &=4ab^2\mathopen{}\left(6+4ab-3a^2\right)\mathclose{}\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Factor $4m^2n-3xy$.
+Fatore $4m^2n-3xy$.
 
-There are no common factors in those two terms (unless you want to count 1 or $-1$, but we do not count these for the purposes of identifying a greatest common factor). In this situation we can say the polynomial is *prime* or *irreducible*, and leave it as it is.
+Não há fatores comuns nesses dois termos (a menos que você queira contar 1 ou $-1$, mas não contamos esses para fins de identificação de um máximo divisor comum). Nessa situação, podemos dizer que o polinômio é *primo* ou *irredutível*, e deixá-lo como está.
 
-**Example**
+**Exemplo**
 
-Factor $-x^3+2x+18$.
+Fatore $-x^3+2x+18$.
 
-There are no common factors in those three terms, and it would be correct to state that this polynomial is prime or irreducible. However, since its leading coefficient is negative, it may be wise to factor out a negative sign. So, it could be factored as $-\mathopen{}\left(x^3-2x-18\right)\mathclose{}$. Note that *every* term is negated as the leading negative sign is extracted.
-
-##
-
-**Exercise**
-
-Given two terms, how would you describe their "greatest common factor?"
-
-**Exercise**
-
-If a simplified polynomial has four terms, and you factor out its greatest common factor, how many terms will remain inside a set of parentheses?
+Não há fatores comuns nesses três termos, e seria correto afirmar que este polinômio é primo ou irredutível. No entanto, como seu coeficiente principal é negativo, pode ser prudente fatorar em evidência um sinal negativo. Então, ele poderia ser fatorado como $-\mathopen{}\left(x^3-2x-18\right)\mathclose{}$. Observe que *todos* os termos são negados quando o sinal negativo principal é extraído.
 
 ##
 
+**Exercício**
+
+Dados dois termos, como você descreveria o "máximo divisor comum" entre eles?
+
+**Exercício**
+
+Se um polinômio simplificado tem quatro termos, e você fatora em evidência seu máximo divisor comum, quantos termos permanecerão dentro de um par de parênteses?
+
+##

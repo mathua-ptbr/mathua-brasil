@@ -1,29 +1,29 @@
 [
   {
-    "label": "Substitution",
-    "section": "Substitution",
+    "label": "Substituição",
+    "section": "Substituição",
     "subgoals": [
-      "Solve one equation for a variable",
-      "Substitute into the other equation",
-      "Solve the resulting single-variable equation"
+      "Resolver uma equação para uma variável",
+      "Substituir na outra equação",
+      "Resolver a equação resultante de uma única variável"
     ]
   },
   {
-    "label": "Several solutions",
-    "section": "Several solutions",
+    "label": "Várias soluções",
+    "section": "Várias soluções",
     "subgoals": [
-      "Expect as many solutions as the substituted equation has roots",
-      "Pair each root with the other variable",
-      "Check each pair in both original equations"
+      "Esperar tantas soluções quantas raízes tiver a equação substituída",
+      "Combinar cada raiz com a outra variável",
+      "Verificar cada par nas duas equações originais"
     ]
   },
   {
-    "label": "Choosing the easier variable",
-    "section": "Choosing the easier variable",
+    "label": "Escolher a variável mais fácil",
+    "section": "Escolher a variável mais fácil",
     "subgoals": [
-      "Use an already-solved equation first",
-      "Subtract equations to remove a shared square",
-      "Reduce to a single solvable equation"
+      "Usar primeiro uma equação já resolvida",
+      "Subtrair as equações para eliminar um quadrado comum",
+      "Reduzir a uma única equação solucionável"
     ]
   }
 ]

@@ -1,16 +1,16 @@
 [
   {
-    "label": "The least-squares line",
-    "section": "The least-squares line",
+    "label": "A reta dos mínimos quadrados",
+    "section": "A reta de mínimos quadrados",
     "subgoals": [
-      "Interpret the slope",
-      "Describe a residual",
-      "Distinguish the fitted line from a point-to-point line"
+      "Interpretar o coeficiente angular",
+      "Descrever um resíduo",
+      "Distinguir a reta ajustada de uma reta ponto a ponto"
     ],
     "visual": {
       "type": "stat.regression",
-      "title": "The line that minimizes the squared gaps",
-      "caption": "Drag a point and watch the sum of squares. The line always passes through the mean point, and one far point pulls it harder than a near one.",
+      "title": "A reta que minimiza a soma dos quadrados das diferenças",
+      "caption": "Arraste um ponto e observe a soma dos quadrados. A reta sempre passa pelo ponto médio, e um ponto distante a puxa com mais força do que um ponto próximo.",
       "params": {
         "points": [
           [
@@ -37,33 +37,33 @@
         "showResiduals": true
       },
       "predict": {
-        "question": "One point sits far above the rest. What does least squares do with it?",
+        "question": "Um ponto está bem acima dos demais. O que os mínimos quadrados fazem com ele?",
         "options": [
-          "Pulls the line toward it more than a near point would",
-          "Ignores it",
-          "Removes it from the fit"
+          "Puxam a reta em sua direção mais do que um ponto próximo faria",
+          "Ignoram esse ponto",
+          "Removem esse ponto do ajuste"
         ],
         "answer": 0,
-        "explain": "The residual is squared, so a point twice as far away contributes four times as much to the sum being minimized."
+        "explain": "O resíduo é elevado ao quadrado, então um ponto duas vezes mais distante contribui quatro vezes mais para a soma que está sendo minimizada."
       }
     }
   },
   {
-    "label": "The intercept and the mean point",
-    "section": "The intercept and the mean point",
+    "label": "O coeficiente linear e o ponto médio",
+    "section": "O coeficiente linear e o ponto médio",
     "subgoals": [
-      "Use the mean point",
-      "Find the intercept from the slope",
-      "Explain why the line passes through the means"
+      "Usar o ponto médio",
+      "Encontrar o coeficiente linear a partir do coeficiente angular",
+      "Explicar por que a reta passa pelas médias"
     ]
   },
   {
-    "label": "Using the line",
-    "section": "Using the line",
+    "label": "Usando a reta",
+    "section": "Usando a reta",
     "subgoals": [
-      "Predict a value from the line",
-      "Distinguish interpolation from extrapolation",
-      "State a limitation of a prediction"
+      "Prever um valor a partir da reta",
+      "Distinguir interpolação de extrapolação",
+      "Indicar uma limitação de uma previsão"
     ]
   }
 ]

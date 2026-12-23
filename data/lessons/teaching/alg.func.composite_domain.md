@@ -1,13 +1,13 @@
-# Domain of a Composite Function
+# Domínio de uma Função Composta
 
-## Composition Order
+## Ordem da Composição
 
-The composite function f(g(x)) applies g first and then f. Its domain is not simply the domain of g. A value x must be allowed by g, and the output g(x) must be allowed by f. Both conditions have to hold, so the domain of the composite is the set of x in the domain of g for which g(x) lies in the domain of f. Missing the second condition is the usual mistake.
+A função composta f(g(x)) aplica g primeiro e depois f. Seu domínio não é simplesmente o domínio de g. Um valor x deve ser permitido por g, e a saída g(x) deve ser permitida por f. As duas condições precisam valer, então o domínio da composta é o conjunto dos x no domínio de g para os quais g(x) está no domínio de f. Esquecer a segunda condição é o erro habitual.
 
-## Inner Domain
+## Domínio Interno
 
-A systematic method is to find the inner domain first, then solve the inequality or equation that keeps the inner output inside the outer domain. If g(x) = x - 4 and f(u) = sqrt(u), then g is defined everywhere but the composite requires x - 4 >= 0, so the domain is x >= 4. If the inner function already has a restriction, such as a denominator, intersect that restriction with the new one rather than replacing it.
+Um método sistemático é encontrar primeiro o domínio interno e, em seguida, resolver a inequação ou equação que mantém a saída interna dentro do domínio externo. Se g(x) = x - 4 e f(u) = sqrt(u), então g está definida em toda a parte, mas a composta exige x - 4 >= 0, logo o domínio é x >= 4. Se a função interna já tem uma restrição, como um denominador, faça a interseção dessa restrição com a nova, em vez de substituí-la.
 
-## Outer Restrictions
+## Restrições Externas
 
-Composition is not commutative in general, and the two orders can have different domains. The notation (f o g)(x) means f(g(x)), not g(f(x)). When simplifying a composite expression, keep the domain restriction even if the simplified formula appears to be defined more widely, because the simplification can cancel a restriction that was present in the original composition.
+A composição não é comutativa em geral, e as duas ordens podem ter domínios diferentes. A notação (f o g)(x) significa f(g(x)), e não g(f(x)). Ao simplificar uma expressão composta, mantenha a restrição de domínio mesmo que a fórmula simplificada pareça estar definida de forma mais ampla, porque a simplificação pode cancelar uma restrição que estava presente na composição original.

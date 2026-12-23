@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.domain",
-  "setup": "The function is \\(f(x) = \\sqrt{x - [[k]]}\\).",
+  "setup": "A função é \\(f(x) = \\sqrt{x - [[k]]}\\).",
   "steps": [
     {
       "fact": "k",
-      "say": "A square root is defined over the reals when its radicand is not negative, so the domain needs \\(x - [[k]] \\ge 0\\)."
+      "say": "Uma raiz quadrada está definida nos reais quando o radicando não é negativo, então o domínio exige \\(x - [[k]] \\ge 0\\)."
     },
     {
       "fact": "answer",
-      "say": "That is \\(x \\ge [[k]]\\), and the smallest integer that satisfies it is \\([[answer]]\\)."
+      "say": "Isso significa \\(x \\ge [[k]]\\), e o menor número inteiro que satisfaz essa condição é \\([[answer]]\\)."
     }
   ],
-  "answer": "So the domain begins at \\(x = [[answer]]\\)."
+  "answer": "Portanto, o domínio começa em \\(x = [[answer]]\\)."
 }

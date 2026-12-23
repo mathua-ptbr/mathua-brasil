@@ -1,29 +1,29 @@
 [
   {
-    "label": "A shifted argument",
-    "section": "A shifted argument",
+    "label": "Um argumento deslocado",
+    "section": "Um argumento deslocado",
     "subgoals": [
-      "Set the argument greater than zero",
-      "Solve the resulting linear inequality",
-      "Find the smallest integer in the domain"
+      "Estabelecer o argumento maior que zero",
+      "Resolver a inequação linear resultante",
+      "Encontrar o menor número inteiro do domínio"
     ]
   },
   {
-    "label": "A reversed argument",
-    "section": "A reversed argument",
+    "label": "Um argumento invertido",
+    "section": "Um argumento invertido",
     "subgoals": [
-      "Write the reversed argument inequality",
-      "Reverse the inequality when dividing by a negative",
-      "Find the largest integer in the domain"
+      "Escrever a inequação do argumento invertido",
+      "Inverter a desigualdade ao dividir por um número negativo",
+      "Encontrar o maior número inteiro do domínio"
     ]
   },
   {
-    "label": "A quadratic argument",
-    "section": "A quadratic argument",
+    "label": "Um argumento quadrático",
+    "section": "Um argumento quadrático",
     "subgoals": [
-      "Solve a quadratic greater than a constant",
-      "Exclude the interval between the roots",
-      "Round the square root up to the next integer"
+      "Resolver uma inequação quadrática maior que uma constante",
+      "Excluir o intervalo entre as raízes",
+      "Arredondar a raiz quadrada para o próximo número inteiro"
     ]
   }
 ]

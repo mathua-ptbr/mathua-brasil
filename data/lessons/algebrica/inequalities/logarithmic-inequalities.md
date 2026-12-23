@@ -1,59 +1,59 @@
-> Content sourced from [Algebrica](https://algebrica.org/logarithmic-inequalities/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/logarithmic-inequalities/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-Logarithmic inequalities are inequalities that involve one or more [logarithmic](<../logarithms>) expressions, in which the unknown \(x\) appears either in the argument of the logarithm or, in some cases, in the base itself. Before tackling logarithmic inequalities, it is essential to have a solid understanding of logarithms, their fundamental properties, and the standard methods used to solve [logarithmic equations](<../logarithmic-inequalities/>), as these tools are crucial for approaching and resolving such inequalities correctly.
+As inequações logarítmicas são inequações que envolvem uma ou mais expressões [logarítmicas](<../logarithms>), nas quais a incógnita \(x\) aparece no argumento do logaritmo ou, em alguns casos, na própria base. Antes de enfrentar as inequações logarítmicas, é essencial ter um domínio sólido dos logaritmos, de suas propriedades fundamentais e dos métodos usuais usados para resolver [equações logarítmicas](<../logarithmic-inequalities/>), pois essas ferramentas são cruciais para abordar e resolver corretamente tais inequações.
 
 
-Logarithmic inequalities may have the general form:
+As inequações logarítmicas podem ter a forma geral:
 
 \[\log_af(x) \lesseqgtr \log_ag(x) \]
 
-  * \(a\) is the base of the logarithm, with (a > 0) and \(a \neq 1.\)
-  * \(f(x)\) and \(g(x)\) are algebraic expressions depending on the variable \(x.\)
-  * The symbol \(\lesseqgtr\) denotes one of the relations \(\le\), \(=\), or \(\ge.\)
+  * \(a\) é a base do logaritmo, com (a > 0) e \(a \neq 1.\)
+  * \(f(x)\) e \(g(x)\) são expressões algébricas que dependem da variável \(x.\)
+  * O símbolo \(\lesseqgtr\) denota uma das relações \(\le\), \(=\), ou \(\ge.\)
 
 
-Moreover, for the inequality to be well defined, the following conditions must be satisfied:
+Além disso, para que a inequação esteja bem definida, as seguintes condições devem ser satisfeitas:
 
 \[\begin{cases} f(x) > 0\\\\[0.6em] g(x) > 0\\\\[0.6em] \end{cases} \]
 
 
-An inequality that contains a logarithmic expression in which the unknown variable does not appear in either the argument or the base of the logarithm is not a logarithmic inequality. In other words, an inequality such as: \[\log_3(9) - 3x > 0 \] is not a logarithmic inequality, since the logarithmic term is a constant. By contrast,  
-\[\log_3(9x) - 3x > 0 \] is a logarithmic inequality, because the variable \(x\) appears inside the argument of the logarithm and directly affects its domain and behavior.
+Uma inequação que contém uma expressão logarítmica na qual a variável incógnita não aparece nem no argumento nem na base do logaritmo não é uma inequação logarítmica. Em outras palavras, uma inequação como: \[\log_3(9) - 3x > 0 \] não é uma inequação logarítmica, pois o termo logarítmico é uma constante. Em contrapartida,  
+\[\log_3(9x) - 3x > 0 \] é uma inequação logarítmica, porque a variável \(x\) aparece dentro do argumento do logaritmo e afeta diretamente seu domínio e seu comportamento.
 
-## How to solve logarithmic inequalities
+## Como resolver inequações logarítmicas
 
-The solution process for logarithmic inequalities is general, however, for explanatory convenience, let us consider the following inequality: \[\log_a f(x) \ge \log_a g(x) \]
+O processo de resolução de inequações logarítmicas é geral, porém, para facilitar a explicação, consideremos a seguinte inequação: \[\log_a f(x) \ge \log_a g(x) \]
 
-The procedure can be structured into four fundamental steps:
+O procedimento pode ser estruturado em quatro passos fundamentais:
 
-  * Determine the [domain](<../determining-the-domain-of-a-function/>) of the inequality by imposing the admissibility conditions. The arguments of all logarithmic expressions must be strictly positive, and the base must satisfy: \[\begin{cases} f(x) > 0 \\\\[0.6em] g(x) > 0 \\\\[0.6em] \end{cases} \]
+  * Determine o [domínio](<../determining-the-domain-of-a-function/>) da inequação impondo as condições de admissibilidade. Os argumentos de todas as expressões logarítmicas devem ser estritamente positivos, e a base deve satisfazer: \[\begin{cases} f(x) > 0 \\\\[0.6em] g(x) > 0 \\\\[0.6em] \end{cases} \]
 
-  * The base must satisfy: \[\begin{cases} a > 0 \\\\[0.6em] a \neq 1 \\\\[0.6em] \end{cases} \]
+  * A base deve satisfazer: \[\begin{cases} a > 0 \\\\[0.6em] a \neq 1 \\\\[0.6em] \end{cases} \]
 
-  * If \(a > 1\), the logarithmic function is [increasing](<../increasing-and-decreasing-functions/>) and the inequality preserves its direction when the logarithms are removed.
+  * Se \(a > 1\), a função logarítmica é [crescente](<../increasing-and-decreasing-functions/>) e a inequação preserva seu sentido quando os logaritmos são removidos.
 
-  * If \(0 < a < 1\), the logarithmic function is decreasing and the direction of the inequality must be reversed when eliminating the logarithms.
+  * Se \(0 < a < 1\), a função logarítmica é decrescente e o sentido da inequação deve ser invertido ao eliminar os logaritmos.
 
-  * Use the monotonicity of the logarithmic function to remove the logarithms and reduce the problem to an equivalent algebraic inequality involving \(f(x)\) and \(g(x)\).
+  * Use a monotonicidade da função logarítmica para remover os logaritmos e reduzir o problema a uma inequação algébrica equivalente envolvendo \(f(x)\) e \(g(x)\).
 
-  * Solve the resulting algebraic inequality and intersect the solution set with the domain previously determined, discarding any values that do not satisfy the original logarithmic conditions.
+  * Resolva a inequação algébrica resultante e intersecte o conjunto solução com o domínio previamente determinado, descartando quaisquer valores que não satisfaçam as condições logarítmicas originais.
 
 
-To explain the role played by the base of the logarithm, let us recall the behavior of the [logarithmic function](<../logarithmic-function/>) when \(0 < a < 1\). From its graph, we observe that the function is strictly decreasing over its entire domain, with a vertical asymptote along the \(y\)-axis:
+Para explicar o papel desempenhado pela base do logaritmo, recordemos o comportamento da [função logarítmica](<../logarithmic-function/>) quando \(0 < a < 1\). A partir de seu gráfico, observamos que a função é estritamente decrescente em todo o seu domínio, com uma assíntota vertical ao longo do eixo \(y\):
 
-![Graph of the logarithmic function with base between zero and one.](/diagrams/algebrica/logharithm-5-1.png)
+![Gráfico da função logarítmica com base entre zero e um.](/diagrams/algebrica/logharithm-5-1.png)
 
-##### The dashed curve represents the logarithmic function with base \(a > 1\). In this case, the function is strictly increasing. In both cases, when \(x = 1\), the value of the logarithmic function is 0, and the graphs intersect at the point \((1,0)\).
+##### A curva tracejada representa a função logarítmica com base \(a > 1\). Nesse caso, a função é estritamente crescente. Em ambos os casos, quando \(x = 1\), o valor da função logarítmica é 0, e os gráficos se intersectam no ponto \((1,0)\).
 
-## Example 1
+## Exemplo 1
 
-Consider the logarithmic inequality: \[\log_{\frac{1}{2}}(x + 3) \ge \log_{\frac{1}{2}}(2x - 1) \]
+Considere a inequação logarítmica: \[\log_{\frac{1}{2}}(x + 3) \ge \log_{\frac{1}{2}}(2x - 1) \]
 
-We begin by determining the domain of the inequality. The arguments of the logarithms must be strictly positive: \[\begin{cases} x + 3 > 0 \\\\[0.6em] 2x - 1 > 0 \end{cases} \]
+Começamos determinando o domínio da inequação. Os argumentos dos logaritmos devem ser estritamente positivos: \[\begin{cases} x + 3 > 0 \\\\[0.6em] 2x - 1 > 0 \end{cases} \]
 
-Using a graphical representation and considering the solution intervals of the [linear inequalities](<../linear-inequalities/>) in the previous system, we find that their intersection, which determines the domain of the logarithmic inequality, is precisely given by \(x > 1/2\).
+Usando uma representação gráfica e considerando os intervalos solução das [inequações lineares](<../linear-inequalities/>) no sistema anterior, verificamos que sua interseção, que determina o domínio da inequação logarítmica, é dada precisamente por \(x > 1/2\).
 
 | \[-3\]| \[\frac{1}{2}\]|   
 ---|---|---|---  
@@ -62,29 +62,29 @@ Using a graphical representation and considering the solution intervals of the [
 | | |   
 | | |   
   
-Therefore, the domain \(D\) of the original inequality is given by the following interval: \[\left(-\frac{1}{2}, +\infty\right) \]
+Portanto, o domínio \(D\) da inequação original é dado pelo seguinte intervalo: \[\left(-\frac{1}{2}, +\infty\right) \]
 
 
-Next, we analyze the base of the logarithm. Since the base satisfies \[0 < \frac{1}{2} < 1 \] the logarithmic function is strictly decreasing. As a consequence, when the logarithms are removed, the direction of the inequality must be reversed. Therefore, the given inequality: \[\log_{\frac{1}{2}}(x + 3) \ge \log_{\frac{1}{2}}(2x - 1) \] is equivalent to: \[x + 3 \le 2x - 1 \]
+Em seguida, analisamos a base do logaritmo. Como a base satisfaz \[0 < \frac{1}{2} < 1 \] a função logarítmica é estritamente decrescente. Como consequência, ao remover os logaritmos, o sentido da inequação deve ser invertido. Portanto, a inequação dada: \[\log_{\frac{1}{2}}(x + 3) \ge \log_{\frac{1}{2}}(2x - 1) \] é equivalente a: \[x + 3 \le 2x - 1 \]
 
 
-We now solve the resulting algebraic inequality: \[x + 3 \le 2x - 1 \quad \rightarrow \quad x \ge 4 \]
+Agora resolvemos a inequação algébrica resultante: \[x + 3 \le 2x - 1 \quad \rightarrow \quad x \ge 4 \]
 
-Finally, we intersect this result with the domain previously determined. Since the domain requires \(x > \frac{1}{2}\), the condition \(x \ge 4\) is admissible.
+Por fim, intersectamos esse resultado com o domínio previamente determinado. Como o domínio exige \(x > \frac{1}{2}\), a condição \(x \ge 4\) é admissível.
 
-Hence, the solution set of the logarithmic inequality is: \[x \ge 4 \]
+Assim, o conjunto solução da inequação logarítmica é: \[x \ge 4 \]
 
-## Example 2
+## Exemplo 2
 
-Consider the logarithmic inequality:
+Considere a inequação logarítmica:
 
 \[\log_{\frac{1}{2}}(x+1) > \log_2(2-x) \]
 
-We begin by determining the [domain](<../determining-the-domain-of-a-function/>). The arguments of the logarithms must be strictly positive, hence:
+Começamos determinando o [domínio](<../determining-the-domain-of-a-function/>). Os argumentos dos logaritmos devem ser estritamente positivos, logo:
 
 \[\begin{cases} x+1 > 0 \\\\[0.6em] 2-x > 0 \\\\[0.6em] \end{cases} \]
 
-Using a graphical representation and considering the solution intervals of the linear inequalities in the previous system, we find that their intersection is given by \( -1 < x < 2\).
+Usando uma representação gráfica e considerando os intervalos solução das inequações lineares no sistema anterior, verificamos que sua interseção é dada por \( -1 < x < 2\).
 
 | \[-1\]| \[2\]|   
 ---|---|---|---  
@@ -93,29 +93,29 @@ Using a graphical representation and considering the solution intervals of the l
 | | |   
 | | |   
   
-Therefore, the domain \(D\) of the original inequality is given by the following interval: \[(-1, 2) \]
+Portanto, o domínio \(D\) da inequação original é dado pelo seguinte intervalo: \[(-1, 2) \]
 
 
-Next, we rewrite the logarithm with base \(\tfrac{1}{2}\) in terms of base 2. Since \(\tfrac{1}{2} = 2^{-1}\), we have \[\log_{\frac{1}{2}}(x+1) = \frac{\log_2(x+1)}{\log_2(\frac{1}{2})} = -\log_2(x+1) \]
+Em seguida, reescrevemos o logaritmo de base \(\tfrac{1}{2}\) em termos da base 2. Como \(\tfrac{1}{2} = 2^{-1}\), temos \[\log_{\frac{1}{2}}(x+1) = \frac{\log_2(x+1)}{\log_2(\frac{1}{2})} = -\log_2(x+1) \]
 
-Substituting into the original inequality, we obtain:
+Substituindo na inequação original, obtemos:
 
 \[\log_2(x+1) < -\log_2(2-x) \]
 
-Bringing all logarithmic terms to the same side and applying the properties of logarithms, we get: \[\log_2(x+1) + \log_2(2-x) < 0 \]
+Trazendo todos os termos logarítmicos para o mesmo lado e aplicando as propriedades dos logaritmos, obtemos: \[\log_2(x+1) + \log_2(2-x) < 0 \]
 
-which, by the sum property of logarithms, stating that the [sum of two logarithms](<../logarithms>) equals the logarithm of their product, allows us to rewrite the expression as follows:
+o que, pela propriedade da soma dos logaritmos, que afirma que a [soma de dois logaritmos](<../logarithms>) é igual ao logaritmo de seu produto, nos permite reescrever a expressão da seguinte forma:
 
 \[\log_2!\bigl((x+1)(2-x)\bigr) < 0 \]
 
-Since the logarithmic function with base \(2>1\) is strictly increasing, this inequality is equivalent to \[0 < (x+1)(2-x) < 1 \]
+Como a função logarítmica de base \(2>1\) é estritamente crescente, essa inequação é equivalente a \[0 < (x+1)(2-x) < 1 \]
 
-Within the domain \((-1,2)\), the product \((x+1)(2-x)\) is always positive, so it suffices to solve:
+Dentro do domínio \((-1,2)\), o produto \((x+1)(2-x)\) é sempre positivo, então basta resolver:
 
 \[(x+1)(2-x) < 1 \]
 
-Expanding and simplifying, we obtain \[x^2 - x - 1 > 0 \]
+Expandindo e simplificando, obtemos \[x^2 - x - 1 > 0 \]
 
-The associated [quadratic equation](<../quadratic-equations>) has roots: \[x = \frac{1 \pm \sqrt{5}}{2} \]
+A [equação do 2º grau](<../quadratic-equations>) associada tem raízes: \[x = \frac{1 \pm \sqrt{5}}{2} \]
 
-The inequality is satisfied outside the interval determined by these roots. Intersecting this result with the domain \((-1,2)\), we finally obtain the solution set: \[-1 < x < \frac{1-\sqrt{5}}{2}\]
+A inequação é satisfeita fora do intervalo determinado por essas raízes. Intersectando esse resultado com o domínio \((-1,2)\), obtemos finalmente o conjunto solução: \[-1 < x < \frac{1-\sqrt{5}}{2}\]

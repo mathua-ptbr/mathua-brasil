@@ -1,26 +1,26 @@
 [
   {
-    "label": "Horizontal Lines",
-    "section": "Horizontal Lines",
+    "label": "Retas horizontais",
+    "section": "Retas Horizontais",
     "subgoals": [
-      "Write the equation of a horizontal line",
-      "Recognise a slope of zero"
+      "Escrever a equação de uma reta horizontal",
+      "Reconhecer um coeficiente angular igual a zero"
     ]
   },
   {
-    "label": "Vertical Lines",
-    "section": "Vertical Lines",
+    "label": "Retas verticais",
+    "section": "Retas Verticais",
     "subgoals": [
-      "Write the equation of a vertical line",
-      "Recognise an undefined slope"
+      "Escrever a equação de uma reta vertical",
+      "Reconhecer um coeficiente angular indefinido"
     ]
   },
   {
-    "label": "Graphing and Testing",
-    "section": "Graphing and Testing",
+    "label": "Gráficos e verificação",
+    "section": "Representação Gráfica e Verificação",
     "subgoals": [
-      "Graph both types of line",
-      "Decide which form applies to a pair of points"
+      "Construir o gráfico dos dois tipos de reta",
+      "Decidir qual forma se aplica a um par de pontos"
     ]
   }
 ]

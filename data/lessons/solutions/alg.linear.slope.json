@@ -1,15 +1,15 @@
 {
   "concept": "alg.linear.slope",
-  "setup": "The two points are ([[x1]], [[y1]]) and ([[x2]], [[y2]]).",
+  "setup": "Os dois pontos são ([[x1]], [[y1]]) e ([[x2]], [[y2]]).",
   "steps": [
     {
       "fact": "dy",
-      "say": "Slope is rise over run — how far the line climbs for each step across. Rise is the change in y, [[y2]] − [[y1]] = [[dy]]; run is the change in x, [[x2]] − [[x1]] = [[dx]]."
+      "say": "O coeficiente angular é a variação vertical dividida pela variação horizontal — quanto a reta sobe a cada passo para a direita. A variação vertical é a mudança em y, [[y2]] − [[y1]] = [[dy]]; a variação horizontal é a mudança em x, [[x2]] − [[x1]] = [[dx]]."
     },
     {
       "fact": "slope",
-      "say": "Rise over run is therefore [[dy]]/[[dx]], which in lowest terms is [[slope]]."
+      "say": "Portanto, a variação vertical dividida pela variação horizontal é [[dy]]/[[dx]], que na forma irredutível é [[slope]]."
     }
   ],
-  "answer": "The slope is [[slope]]."
+  "answer": "O coeficiente angular é [[slope]]."
 }

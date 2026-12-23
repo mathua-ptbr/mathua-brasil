@@ -1,26 +1,26 @@
 [
   {
-    "label": "The Meaning of a Root",
-    "section": "The Meaning of a Root",
+    "label": "O Significado de uma Raiz",
+    "section": "O Significado de uma Raiz",
     "subgoals": [
-      "Read the index and radicand",
-      "Evaluate a perfect nth root"
+      "Ler o índice e o radicando",
+      "Calcular uma raiz enésima exata"
     ]
   },
   {
-    "label": "Roots and Exponents",
-    "section": "Roots and Exponents",
+    "label": "Raízes e Expoentes",
+    "section": "Raízes e Expoentes",
     "subgoals": [
-      "Convert a radical to a rational exponent",
-      "Convert a rational exponent to a radical"
+      "Converter um radical em expoente racional",
+      "Converter um expoente racional em radical"
     ]
   },
   {
-    "label": "Domain and Sign",
-    "section": "Domain and Sign",
+    "label": "Domínio e Sinal",
+    "section": "Domínio e Sinal",
     "subgoals": [
-      "State when an even root is defined",
-      "Handle an odd root of a negative number"
+      "Indicar quando uma raiz de índice par está definida",
+      "Lidar com uma raiz de índice ímpar de um número negativo"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is a geometric sequence",
-    "section": "What is a geometric sequence",
+    "label": "O que é uma progressão geométrica",
+    "section": "O que é uma progressão geométrica",
     "subgoals": [
-      "Identify the common ratio",
-      "Write the general term",
-      "Generate terms"
+      "Identificar a razão",
+      "Escrever o termo geral",
+      "Gerar termos"
     ]
   },
   {
-    "label": "Sum of n terms",
-    "section": "Sum of \\\\( n \\\\) terms of a geometric progression",
+    "label": "Soma dos n termos",
+    "section": "Soma dos \\( n \\) termos de uma progressão geométrica",
     "subgoals": [
-      "Apply the sum formula",
-      "Handle ratios not equal to one",
-      "Compute the total"
+      "Aplicar a fórmula da soma",
+      "Tratar razões diferentes de um",
+      "Calcular o total"
     ]
   },
   {
-    "label": "Limit behavior",
-    "section": "Limit behavior of a geometric sequence",
+    "label": "Comportamento no limite",
+    "section": "Comportamento no limite de uma progressão geométrica",
     "subgoals": [
-      "Classify by the ratio",
-      "Describe growth or decay",
-      "State convergence"
+      "Classificar pela razão",
+      "Descrever crescimento ou decaimento",
+      "Indicar a convergência"
     ]
   }
 ]

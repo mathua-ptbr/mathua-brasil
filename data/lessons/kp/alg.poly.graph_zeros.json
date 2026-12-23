@@ -1,26 +1,26 @@
 [
   {
-    "label": "What a Zero Is",
-    "section": "What a Zero Is",
+    "label": "O que é um zero",
+    "section": "O que é um Zero",
     "subgoals": [
-      "Define a zero of a polynomial",
-      "Connect zeros to x-intercepts"
+      "Definir um zero de um polinômio",
+      "Relacionar zeros às interseções com o eixo x"
     ]
   },
   {
-    "label": "Multiplicity and Crossing",
-    "section": "Multiplicity and Crossing",
+    "label": "Multiplicidade e cruzamento",
+    "section": "Multiplicidade e Cruzamento",
     "subgoals": [
-      "Distinguish crossing from touching",
-      "Read multiplicity from a factored form"
+      "Distinguir cruzamento de tangenciamento",
+      "Identificar a multiplicidade a partir da forma fatorada"
     ]
   },
   {
-    "label": "Sketching from Factors",
-    "section": "Sketching from Factors",
+    "label": "Esboço a partir dos fatores",
+    "section": "Esboçando a partir dos Fatores",
     "subgoals": [
-      "Find all zeros of a factored polynomial",
-      "Determine end behaviour from the leading term"
+      "Encontrar todos os zeros de um polinômio fatorado",
+      "Determinar o comportamento no infinito a partir do termo líder"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Write both numbers as powers",
-    "section": "Write both numbers as powers",
+    "label": "Escreva os dois números como potências",
+    "section": "Escreva os dois números como potências",
     "subgoals": [
-      "Choose a common base",
-      "Write the logarithm's base as a power",
-      "Write the argument as a power"
+      "Escolha uma base comum",
+      "Escreva a base do logaritmo como uma potência",
+      "Escreva o logaritmando como uma potência"
     ]
   },
   {
-    "label": "Division subtracts exponents",
-    "section": "Division subtracts exponents",
+    "label": "A divisão subtrai os expoentes",
+    "section": "A divisão subtrai expoentes",
     "subgoals": [
-      "Apply the change-of-base formula",
-      "Cancel the common logarithm",
-      "Form the ratio of exponents"
+      "Aplique a fórmula de mudança de base",
+      "Cancele o logaritmo comum",
+      "Forme a razão entre os expoentes"
     ]
   },
   {
-    "label": "The answer is a ratio",
-    "section": "The answer is a ratio",
+    "label": "A resposta é uma razão",
+    "section": "A resposta é uma razão",
     "subgoals": [
-      "Reduce the fraction",
-      "Check that base^(ratio) equals the argument",
-      "Keep an exact fraction"
+      "Reduza a fração",
+      "Verifique que base^(razão) é igual ao logaritmando",
+      "Mantenha uma fração exata"
     ]
   }
 ]

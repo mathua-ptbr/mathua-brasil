@@ -1,15 +1,15 @@
 {
   "concept": "alg.radical.simplify",
-  "setup": "The number under the square root is [[n]], and its largest square factor is [[a]]².",
+  "setup": "O número sob a raiz quadrada é [[n]], e seu maior fator quadrado é [[a]]².",
   "steps": [
     {
       "fact": "a",
-      "say": "Writing [[n]] as [[a]]² times [[b]] separates the perfect square."
+      "say": "Escrever [[n]] como [[a]]² vezes [[b]] separa o quadrado perfeito."
     },
     {
       "fact": "b",
-      "say": "The square root of [[a]]² is [[a]], and [[b]] stays under the root."
+      "say": "A raiz quadrada de [[a]]² é [[a]], e [[b]] permanece sob a raiz."
     }
   ],
-  "answer": "So the square root of [[n]] is [[a]] times the square root of [[b]]."
+  "answer": "Portanto, a raiz quadrada de [[n]] é [[a]] vezes a raiz quadrada de [[b]]."
 }

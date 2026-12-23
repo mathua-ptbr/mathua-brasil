@@ -1,22 +1,22 @@
 {
   "concept": "alg.conic.parabola",
-  "setup": "The parabola is in the form that opens along one axis.",
+  "setup": "A parábola está na forma que abre ao longo de um eixo.",
   "steps": [
     {
       "fact": "four_p",
-      "say": "The sign of 4p decides the direction: positive opens one way, negative the other. Here 4p = [[four_p]].",
+      "say": "O sinal de 4p decide a direção: positivo abre para um lado, negativo para o outro. Aqui 4p = [[four_p]].",
       "optional": true
     },
     {
       "fact": "is_vertical_axis",
-      "say": "In (x − h)² = 4p(y − k) the vertex sits at (h, k) and the curve opens vertically — up when p is positive, down when negative.",
+      "say": "Em (x − h)² = 4p(y − k), o vértice fica em (h, k) e a curva abre verticalmente — para cima quando p é positivo, para baixo quando é negativo.",
       "optional": true
     },
     {
       "fact": "is_horizontal_axis",
-      "say": "In (y − k)² = 4p(x − h) the vertex sits at (h, k) and the curve opens horizontally — right when p is positive, left when negative.",
+      "say": "Em (y − k)² = 4p(x − h), o vértice fica em (h, k) e a curva abre horizontalmente — para a direita quando p é positivo, para a esquerda quando é negativo.",
       "optional": true
     }
   ],
-  "answer": "So it opens [[answer]]."
+  "answer": "Portanto, ela abre [[answer]]."
 }

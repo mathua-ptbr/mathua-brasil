@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Identify a logarithmic inequality",
-      "Keep arguments positive",
-      "Compare to the base"
+      "Identificar uma inequação logarítmica",
+      "Manter os logaritmandos positivos",
+      "Comparar com a base"
     ]
   },
   {
-    "label": "Solve with the base in mind",
+    "label": "Resolver levando a base em conta",
     "section": "",
     "subgoals": [
-      "Handle base greater than one",
-      "Handle base between zero and one",
-      "Flip when needed"
+      "Trabalhar com base maior que um",
+      "Trabalhar com base entre zero e um",
+      "Inverter o sentido quando necessário"
     ]
   },
   {
-    "label": "Check the domain",
+    "label": "Verificar o domínio",
     "section": "",
     "subgoals": [
-      "Verify argument positivity",
-      "Intersect with the domain",
-      "State the interval"
+      "Verificar a positividade do logaritmando",
+      "Fazer a interseção com o domínio",
+      "Escrever o intervalo"
     ]
   }
 ]

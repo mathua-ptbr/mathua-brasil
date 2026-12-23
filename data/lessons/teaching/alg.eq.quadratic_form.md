@@ -1,13 +1,13 @@
-# The Quadratic Formula in Standard Form
+# A Fórmula Quadrática na Forma Geral
 
-## Standard Form
+## Forma Geral
 
-The quadratic formula solves any equation that can be written in standard form ax^2 + bx + c = 0 with a not zero. The solutions are x = (-b +/- sqrt(b^2 - 4ac)) / (2a). Standard form matters because the formula reads the coefficients directly, and a term moved to the wrong side or a missing sign changes the answer. Always write the equation with zero on one side and collect like terms before identifying a, b and c, including the signs.
+A fórmula quadrática resolve qualquer equação que possa ser escrita na forma geral ax^2 + bx + c = 0 com a diferente de zero. As soluções são x = (-b +/- sqrt(b^2 - 4ac)) / (2a). A forma geral importa porque a fórmula lê os coeficientes diretamente, e um termo movido para o lado errado ou um sinal faltando altera a resposta. Sempre escreva a equação com zero em um dos lados e reduza os termos semelhantes antes de identificar a, b e c, incluindo os sinais.
 
-## Applying the Formula
+## Aplicando a Fórmula
 
-The expression under the square root, b^2 - 4ac, is the discriminant. Computing it first makes the arithmetic shorter and predicts the result. A positive discriminant gives two distinct real solutions, zero gives one repeated solution, and a negative discriminant gives a conjugate pair of complex solutions. When the discriminant is a perfect square the roots are rational, which also means the quadratic factors over the integers.
+A expressão sob a raiz quadrada, b^2 - 4ac, é o discriminante. Calculá-lo primeiro torna a aritmética mais curta e prevê o resultado. Um discriminante positivo fornece duas soluções reais distintas, zero fornece uma solução repetida, e um discriminante negativo fornece um par conjugado de soluções complexas. Quando o discriminante é um quadrado perfeito, as raízes são racionais, o que também significa que a equação quadrática se fatora nos inteiros.
 
-## Reading the Solutions
+## Lendo as Soluções
 
-After substituting, simplify the square root and divide every term in the numerator by 2a. Leaving the answer as a single fraction avoids rounding errors and makes the structure visible. A double root means the parabola touches the axis at its vertex, and a negative discriminant means the parabola never meets the axis. Checking the solutions in the original equation catches sign slips that are easy to make in the substitution.
+Após substituir, simplifique a raiz quadrada e divida cada termo do numerador por 2a. Deixar a resposta como uma única fração evita erros de arredondamento e torna a estrutura visível. Uma raiz dupla significa que a parábola toca o eixo em seu vértice, e um discriminante negativo significa que a parábola nunca encontra o eixo. Verificar as soluções na equação original detecta deslizes de sinal que são fáceis de cometer na substituição.

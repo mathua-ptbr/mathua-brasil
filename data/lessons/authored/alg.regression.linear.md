@@ -1,21 +1,21 @@
-# Least-squares regression line
+# Reta de regressão por mínimos quadrados
 
-A least-squares line summarizes a set of points by minimizing the sum of squared vertical distances from the points to the line.
+Uma reta de mínimos quadrados resume um conjunto de pontos minimizando a soma dos quadrados das distâncias verticais dos pontos à reta.
 
-## The least-squares line
+## A reta de mínimos quadrados
 
-The line has the form \(\hat y=mx+b\). The slope measures the predicted change in \(y\) for a one-unit increase in \(x\).
+A reta tem a forma \(\hat y=mx+b\). O coeficiente angular mede a variação prevista em \(y\) para um aumento de uma unidade em \(x\).
 
-The least-squares slope is not simply the slope between the first and last points. Every point contributes through the residuals.
+O coeficiente angular de mínimos quadrados não é simplesmente o coeficiente angular entre o primeiro e o último ponto. Todos os pontos contribuem por meio dos resíduos.
 
-## The intercept and the mean point
+## O coeficiente linear e o ponto médio
 
-The least-squares line always passes through the mean point \((\bar x,\bar y)\). Once the slope is known, the intercept follows from \(b=\bar y-m\bar x\).
+A reta de mínimos quadrados sempre passa pelo ponto médio \((\bar x,\bar y)\). Uma vez conhecido o coeficiente angular, o coeficiente linear é obtido por \(b=\bar y-m\bar x\).
 
-With symmetric \(x\)-values and residuals that cancel, the slope and intercept are the underlying values used to build the data.
+Com valores de \(x\) simétricos e resíduos que se cancelam, o coeficiente angular e o coeficiente linear são os valores subjacentes usados para construir os dados.
 
-## Using the line
+## Usando a reta
 
-Substitute an \(x\)-value into \(\hat y=mx+b\) to predict \(y\). Extrapolation far outside the data is less reliable than interpolation.
+Substitua um valor de \(x\) em \(\hat y=mx+b\) para prever \(y\). A extrapolação muito além dos dados é menos confiável do que a interpolação.
 
-A prediction is a summary of the pattern, not a guarantee. Check whether the point lies inside the range of the observed data.
+Uma previsão é um resumo do padrão, não uma garantia. Verifique se o ponto está dentro do intervalo dos dados observados.

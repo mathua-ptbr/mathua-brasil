@@ -1,78 +1,78 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Function Basics
+# Noções Básicas de Funções
 
-In this section, we will introduce a topic that will be essential for continued mathematical learning: functions. Functions should be thought of as machines that turn one number into another number, much like a cash register can turn a number of pounds of fruit into a price.
+Nesta seção, apresentaremos um tópico que será essencial para o aprendizado matemático contínuo: as funções. As funções devem ser pensadas como máquinas que transformam um número em outro número, de modo muito semelhante a como uma caixa registradora pode transformar uma quantidade de quilogramas de frutas em um preço.
 
-## Informal Definition of a Function
+## Definição Informal de uma Função
 
-We are familiar with the $\sqrt{\phantom{x}}$ symbol. This symbol is used to turn numbers into their square roots. Sometimes it's simple to do this on paper or in our heads, and sometimes it helps to have a calculator. We can see some calculations in  Figure .
+Estamos familiarizados com o símbolo $\sqrt{\phantom{x}}$. Esse símbolo é usado para transformar números em suas raízes quadradas. Às vezes é simples fazer isso no papel ou de cabeça, e às vezes ajuda ter uma calculadora. Podemos ver alguns cálculos na Figura .
 
-*Values of $\sqrt{x}$*
+*Valores de $\sqrt{x}$*
 
-The $\sqrt{\phantom{x}}$ symbol represents a *process*; it's a way for us to turn numbers into other numbers. This idea of having a process for turning numbers into other numbers is the fundamental topic of this chapter.
+O símbolo $\sqrt{\phantom{x}}$ representa um *processo*; é uma forma de transformar números em outros números. Essa ideia de ter um processo para transformar números em outros números é o tópico fundamental deste capítulo.
 
-**Definition**
+**Definição**
 
-Function (Informal Definition)
+Função (Definição Informal)
 
-A *function* is a process for turning numbers into (potentially) different numbers. The process must be *consistent*, in that whenever you apply it to some particular number, you always get the same result.
+Uma *função* é um processo para transformar números em números (potencialmente) diferentes. O processo deve ser *consistente*, no sentido de que, sempre que você o aplica a um determinado número, você sempre obtém o mesmo resultado.
 
-Section  covers a more technical definition for functions, and covers topics that are more appropriate when using that definition.  Definition  is so broad that you probably use functions all the time.
+A Seção  aborda uma definição mais técnica para funções e cobre tópicos que são mais apropriados ao usar essa definição. A Definição  é tão ampla que você provavelmente usa funções o tempo todo.
 
-**Example**
+**Exemplo**
 
-In each of these examples, some process is used for turning one number into another.
+Em cada um destes exemplos, algum processo é usado para transformar um número em outro.
 
-- If you convert a person's birth year into their age, you are using a function.
-- If you look up the Kelly Blue Book value of a Honda Odyssey based on how old it is, you are using a function.
-- If you use the expected guest count for a party to determine how many pizzas you should order, you are using a function.
+- Se você converte o ano de nascimento de uma pessoa em sua idade, você está usando uma função.
+- Se você consulta o valor Kelly Blue Book de um Honda Odyssey com base em sua idade, você está usando uma função.
+- Se você usa a quantidade esperada de convidados de uma festa para determinar quantas pizzas deve encomendar, você está usando uma função.
 
-The $\sqrt{\phantom{x}}$ function is consistent; for example, every time you evaluate $\sqrt{9}$, you always get 3. One interesting fact is that $\sqrt{\phantom{x}}$ is not found on most keyboards, and yet computers can still find square roots. Computer technicians write $\operatorname{sqrt}(\phantom{x})$ when they want to compute a square root, as we see in  Figure .
+A função $\sqrt{\phantom{x}}$ é consistente; por exemplo, toda vez que você calcula $\sqrt{9}$, você sempre obtém 3. Um fato interessante é que $\sqrt{\phantom{x}}$ não é encontrado na maioria dos teclados e, ainda assim, os computadores conseguem calcular raízes quadradas. Os técnicos de informática escrevem $\operatorname{sqrt}(\phantom{x})$ quando querem calcular uma raiz quadrada, como vemos na Figura .
 
-*Values of $\operatorname{sqrt}(x)$*
+*Valores de $\operatorname{sqrt}(x)$*
 
-The parentheses in $\operatorname{sqrt}\highlight{(\phantom{x})}$ are very important. To see why, try to put yourself in the "mind" of a computer. The computer will recognize `sqrt` and know that it needs to compute a square root but without parentheses it will think that it needs to compute `sqrt4` and then put a `9` on the end, which would produce a final result of 29. This is probably not what was intended. And so the purpose of the parentheses in `sqrt(49)` is to  be deliberately clear.
+Os parênteses em $\operatorname{sqrt}\highlight{(\phantom{x})}$ são muito importantes. Para ver por quê, tente se colocar na "mente" de um computador. O computador reconhecerá `sqrt` e saberá que precisa calcular uma raiz quadrada, mas sem os parênteses ele pensará que precisa calcular `sqrt4` e depois colocar um `9` no final, o que produziria um resultado final de 29. Provavelmente não era isso que se pretendia. E assim o propósito dos parênteses em `sqrt(49)` é ser deliberadamente claro.
 
-Functions have their own names. We've seen a function named $\operatorname{sqrt}$, but any name you can imagine is allowable. In the sciences, it is common to name functions with whole words, like $\operatorname{weight}$ or $\operatorname{health\_index}$. In math, we often abbreviate such function names to $w$ or $h$. And of course, since the word "function" itself starts with "f," we will often name a function $f$.
+As funções têm seus próprios nomes. Vimos uma função chamada $\operatorname{sqrt}$, mas qualquer nome que você possa imaginar é permitido. Nas ciências, é comum nomear funções com palavras inteiras, como $\operatorname{weight}$ ou $\operatorname{health\_index}$. Em matemática, frequentemente abreviamos esses nomes de funções para $w$ ou $h$. E, é claro, como a própria palavra "função" começa com "f", muitas vezes nomearemos uma função como $f$.
 
-**Warning**
+**Aviso**
 
-Notation Ambiguity
+Ambiguidade de Notação
 
-In some contexts, the symbol $t$ might represent a variable (a number that is represented by a letter) and in other contexts, $t$ might represent a function (a process for changing numbers into other numbers). By staying conscious of the *context* of an investigation, we avoid confusion.
+Em alguns contextos, o símbolo $t$ pode representar uma variável (um número representado por uma letra) e, em outros contextos, $t$ pode representar uma função (um processo para transformar números em outros números). Mantendo-nos conscientes do *contexto* de uma investigação, evitamos confusão.
 
-Next we need to discuss how we go about using a function's name.
+Em seguida, precisamos discutir como usamos o nome de uma função.
 
-**Definition**
+**Definição**
 
-Function Notation
+Notação de Função
 
-The standard notation for referring to functions involves giving the function itself a name, and then writing:
+A notação padrão para se referir a funções envolve dar à própria função um nome e, em seguida, escrever:
 
 $$
- \begin{matrix} \text{name}\\ \text{of}\\ \text{function} \end{matrix} \left( \begin{matrix} \\ \text{input}\\ \\ \end{matrix} \right) 
+ \begin{matrix} \text{nome}\\ \text{da}\\ \text{função} \end{matrix} \left( \begin{matrix} \\ \text{entrada}\\ \\ \end{matrix} \right) 
 $$
 
-**Example**
+**Exemplo**
 
-$f(13)$ is pronounced "f of 13." The word "of" is very important, because it reminds us that $f$ is a process and we are about to apply that process to the input value 13. So $f$ is the function, 13 is the input, and $f(13)$ is the output we'd get from using 13 as input.
+$f(13)$ é pronunciado "f de 13". A palavra "de" é muito importante, porque nos lembra que $f$ é um processo e que estamos prestes a aplicar esse processo ao valor de entrada 13. Então $f$ é a função, 13 é a entrada, e $f(13)$ é a saída que obteríamos ao usar 13 como entrada.
 
-$f(x)$ is pronounced "f of x." This is just like the previous example, except that the input is not any specific number. The value of $x$ could be 13 or any other number. Whatever $x$'s value, $f(x)$ means the corresponding output from the function $f$.
+$f(x)$ é pronunciado "f de x". Isso é exatamente como o exemplo anterior, exceto que a entrada não é nenhum número específico. O valor de $x$ poderia ser 13 ou qualquer outro número. Qualquer que seja o valor de $x$, $f(x)$ significa a saída correspondente da função $f$.
 
-$\operatorname{BudgetDeficit}(2017)$ is pronounced "BudgetDeficit of 2017." This is probably about a function that takes a year as input, and gives that year's federal budget deficit as output. The process here of changing a year into a dollar amount might not involve any mathematical formula, but rather looking up information from the Congressional Budget Office's website.
+$\operatorname{BudgetDeficit}(2017)$ é pronunciado "BudgetDeficit de 2017". Isso provavelmente se refere a uma função que toma um ano como entrada e dá como saída o déficit orçamentário federal daquele ano. O processo aqui de transformar um ano em um valor em dólares pode não envolver nenhuma fórmula matemática, mas sim consultar informações no site do Congressional Budget Office.
 
-**Note**
+**Observação**
 
-While a function has a name like $f$, and the input to that function often has a variable name like $x$, the expression $f(x)$ represents the output of the function. To be clear, $f(x)$ is *not* a function. Rather, $f$ is a function, and $f(x)$ its output when the number $x$ was used as input.
+Embora uma função tenha um nome como $f$, e a entrada dessa função frequentemente tenha um nome de variável como $x$, a expressão $f(x)$ representa a saída da função. Para deixar claro, $f(x)$ *não* é uma função. Em vez disso, $f$ é uma função, e $f(x)$ é sua saída quando o número $x$ foi usado como entrada.
 
-**Exercise**
+**Exercício**
 
-In the following examples, a function is given using a formula, and we will evaluate the function at specific values. See  Section  for a review on evaluating expressions.
+Nos exemplos a seguir, uma função é dada por meio de uma fórmula, e vamos calcular o valor da função em valores específicos. Veja a Seção  para uma revisão sobre como calcular o valor de expressões.
 
-**Example**
+**Exemplo**
 
-Let $V$ be the function defined by $V(t)=-5t+1$.
+Seja $V$ a função definida por $V(t)=-5t+1$.
 
 1.
 2.
@@ -82,9 +82,9 @@ Let $V$ be the function defined by $V(t)=-5t+1$.
 2)
 3)
 
-**Example**
+**Exemplo**
 
-Let $L$ be the function defined by $L(z)=2z^2-z+3$.
+Seja $L$ a função definida por $L(z)=2z^2-z+3$.
 
 1.
 2.
@@ -94,152 +94,152 @@ Let $L$ be the function defined by $L(z)=2z^2-z+3$.
 2)
 3)
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-**Warning**
+**Aviso**
 
-More Notation Ambiguity
+Mais Ambiguidade de Notação
 
-As mentioned in  Warning , we need to remain conscious of the context of any symbol we are using.  Consider the expression $a(b)$. This could easily mean the output of a function $a$ with input $b$. It could also mean that two numbers $a$ and $b$ need to be multiplied. It all depends on the context in which these symbols are being used.
+Como mencionado no Aviso , precisamos permanecer conscientes do contexto de qualquer símbolo que estejamos usando. Considere a expressão $a(b)$. Isso poderia facilmente significar a saída de uma função $a$ com entrada $b$. Também poderia significar que dois números $a$ e $b$ precisam ser multiplicados. Tudo depende do contexto em que esses símbolos estão sendo usados.
 
-Sometimes it's helpful to think of a function as a machine, as in  Figure .  A *function* has the capacity to take in all kinds of different numbers into it's hopper (feeding tray) as inputs and transform them into their outputs.
-## Tables and Graphs
+Às vezes é útil pensar em uma função como uma máquina, como na Figura . Uma *função* tem a capacidade de receber todos os tipos de números diferentes em seu funil (bandeja de alimentação) como entradas e transformá-los em suas saídas.
+## Tabelas e Gráficos
 
-Since functions are potentially complicated, we want ways to understand them more easily. Two basic tools for understanding a function better are tables and graphs.
+Como as funções são potencialmente complicadas, queremos maneiras de entendê-las mais facilmente. Duas ferramentas básicas para entender melhor uma função são as tabelas e os gráficos.
 
-**Example**
+**Exemplo**
 
-A Table for the Budget Deficit Function
+Uma Tabela para a Função Déficit Orçamentário
 
-Consider the function $\operatorname{BudgetDeficit}$, that takes a year as its input and outputs the US federal budget deficit for that year. For example, the Congressional Budget Office's website tells us that $\operatorname{BudgetDeficit}(2009)$ is $$\$1.41$$ trillion. If we'd like to understand this function better, we might make a table of all the inputs and outputs we can find. Using the CBO's website (), we can put together  Table .
+Considere a função $\operatorname{BudgetDeficit}$, que toma um ano como entrada e dá como saída o déficit orçamentário federal dos EUA para aquele ano. Por exemplo, o site do Congressional Budget Office nos diz que $\operatorname{BudgetDeficit}(2009)$ é $$\$1,41$$ trilhão. Se quisermos entender melhor essa função, podemos fazer uma tabela de todas as entradas e saídas que conseguirmos encontrar. Usando o site do CBO (), podemos montar a Tabela .
 
-How is this table helpful? There are things about the function that we can see now by looking at the numbers in this table.
+Como essa tabela é útil? Há coisas sobre a função que agora podemos ver ao observar os números nessa tabela.
 
-- We can see that the budget deficit had a spike between 2008 and 2009.
-- And it fell again between 2012 and 2013.
-- It appears to stay roughly steady for several years at a time, with occasional big jumps or drops.
+- Podemos ver que o déficit orçamentário teve um pico entre 2008 e 2009.
+- E caiu novamente entre 2012 e 2013.
+- Parece permanecer aproximadamente estável por vários anos seguidos, com saltos ou quedas grandes ocasionais.
 
-These observations help us understand the function $\operatorname{BudgetDeficit}$ a little better.
+Essas observações nos ajudam a entender um pouco melhor a função $\operatorname{BudgetDeficit}$.
 
-**Exercise**
+**Exercício**
 
-**Example**
+**Exemplo**
 
-A Table for the Square Root Function
+Uma Tabela para a Função Raiz Quadrada
 
-Let's return to our example of the function $\operatorname{sqrt}$. Tabulating some inputs and outputs reveals  Figure .
+Voltemos ao nosso exemplo da função $\operatorname{sqrt}$. Tabulando algumas entradas e saídas, obtemos a Figura .
 
-How is this table helpful? Here are some observations that we can make now.
+Como essa tabela é útil? Aqui estão algumas observações que podemos fazer agora.
 
-- We can see that when input numbers increase, so do output numbers.
-- We can see even though outputs are increasing, they increase by less and less with each step forward in $x$.
+- Podemos ver que, quando os números de entrada aumentam, os números de saída também aumentam.
+- Podemos ver que, embora as saídas estejam aumentando, elas aumentam cada vez menos a cada passo à frente em $x$.
 
-These observations help us understand $\operatorname{sqrt}$ a little better. For instance, based on these observations which do you think is larger: the difference between $\operatorname{sqrt}(23)$ and $\operatorname{sqrt}(24)$, or the difference between $\operatorname{sqrt}(85)$ and $\operatorname{sqrt}(86)$?
+Essas observações nos ajudam a entender um pouco melhor $\operatorname{sqrt}$. Por exemplo, com base nessas observações, qual você acha que é maior: a diferença entre $\operatorname{sqrt}(23)$ e $\operatorname{sqrt}(24)$, ou a diferença entre $\operatorname{sqrt}(85)$ e $\operatorname{sqrt}(86)$?
 
-**Exercise**
+**Exercício**
 
-Another powerful tool for understanding a function better is a graph. Given a function $f$, one way to make its graph is to take a table of input and output values, and read each row as the coordinates of a point in the $xy$-plane.
+Outra ferramenta poderosa para entender melhor uma função é um gráfico. Dada uma função $f$, uma maneira de fazer seu gráfico é tomar uma tabela de valores de entrada e saída e ler cada linha como as coordenadas de um ponto no plano $xy$.
 
-**Example**
+**Exemplo**
 
-A Graph for the Budget Deficit Function
+Um Gráfico para a Função Déficit Orçamentário
 
-Returning to the function $\operatorname{BudgetDeficit}$ that we studied in  Example , in order to make a graph of this function we view  Table  as a list of points with $x$ and $y$ coordinates, as in  Figure . We then plot these points on a set of coordinate axes, as in  Figure . The points have been connected with a curve so that we can see the overall pattern given by the progression of points. Since there was not any actual data for inputs in between any two years, the curve is dashed. That is, this curve is dashed because it just represents someone's best guess as to how to connect the plotted points. Only the plotted points themselves are precise.
+Voltando à função $\operatorname{BudgetDeficit}$ que estudamos no Exemplo , para fazer um gráfico dessa função, vemos a Tabela  como uma lista de pontos com coordenadas $x$ e $y$, como na Figura . Em seguida, marcamos esses pontos em um conjunto de eixos coordenados, como na Figura . Os pontos foram conectados com uma curva para que possamos ver o padrão geral dado pela progressão dos pontos. Como não havia nenhum dado real para entradas entre dois anos quaisquer, a curva é tracejada. Ou seja, essa curva é tracejada porque representa apenas o melhor palpite de alguém sobre como conectar os pontos marcados. Apenas os pontos marcados em si são precisos.
 
-How has this graph helped us to understand the function better? All of the observations that we made in  Example  are perhaps even more clear now. For instance, the spike in the deficit between 2008 and 2009 is now visually apparent. Seeking an explanation for this spike, we recall that there was a financial crisis in late 2008. Revenue from income taxes dropped at the same time that federal money was spent to prevent further losses.
+Como esse gráfico nos ajudou a entender melhor a função? Todas as observações que fizemos no Exemplo  são talvez ainda mais claras agora. Por exemplo, o pico no déficit entre 2008 e 2009 agora é visualmente aparente. Buscando uma explicação para esse pico, lembramos que houve uma crise financeira no final de 2008. A receita proveniente dos impostos de renda caiu ao mesmo tempo em que dinheiro federal foi gasto para evitar perdas maiores.
 
-**Example**
+**Exemplo**
 
-A Graph for the Square Root Function
+Um Gráfico para a Função Raiz Quadrada
 
-Let's now construct a graph for $\operatorname{sqrt}$. Tabulating inputs and outputs gives the points in  Figure , which in turn gives us the graph in  Figure .
+Vamos agora construir um gráfico para $\operatorname{sqrt}$. Tabulando entradas e saídas, obtemos os pontos na Figura , que por sua vez nos dá o gráfico na Figura .
 
-Just as in the previous example, we've plotted points where we have concrete coordinates, and then we have made our best attempt to connect those points with a curve. Unlike the previous example, here we believe that points will continue to follow the same pattern indefinitely to the right, and so we have added an arrowhead to the graph.
+Assim como no exemplo anterior, marcamos pontos onde temos coordenadas concretas e, em seguida, fizemos nossa melhor tentativa de conectar esses pontos com uma curva. Diferentemente do exemplo anterior, aqui acreditamos que os pontos continuarão seguindo o mesmo padrão indefinidamente para a direita e, por isso, adicionamos uma seta ao gráfico.
 
-What has this graph done to improve our understanding of $\operatorname{sqrt}$? As inputs ($x$-values) increase, the outputs ($y$-values) increase too, although not at the same rate. In fact we can see that our graph is steep on its left, and less steep as we move to the right. This confirms our earlier observation in  Example  that outputs increase by smaller and smaller amounts as the input increases.
+O que esse gráfico fez para melhorar nossa compreensão de $\operatorname{sqrt}$? À medida que as entradas (valores de $x$) aumentam, as saídas (valores de $y$) também aumentam, embora não na mesma taxa. De fato, podemos ver que nosso gráfico é íngreme à esquerda e menos íngreme à medida que avançamos para a direita. Isso confirma nossa observação anterior no Exemplo  de que as saídas aumentam em quantidades cada vez menores à medida que a entrada aumenta.
 
-**Remark**
+**Observação**
 
-Graph of a Function
+Gráfico de uma Função
 
-Given a function $f$, when we refer to a *graph of $f$* we are *not* referring to an entire picture, like  Figure . A graph of $f$ is only *part* of that picture---the curve and the points that it connects. Everything else (axes, tick marks, the grid, labels, and the surrounding white space) is just useful decoration so that we can read the graph more easily.
+Dada uma função $f$, quando nos referimos a um *gráfico de $f$*, *não* estamos nos referindo a uma imagem inteira, como a Figura . Um gráfico de $f$ é apenas *parte* dessa imagem — a curva e os pontos que ela conecta. Todo o resto (eixos, marcas de escala, a grade, rótulos e o espaço em branco ao redor) é apenas decoração útil para que possamos ler o gráfico mais facilmente.
 
-**Remark**
+**Observação**
 
-A Common Wording Misunderstanding
+Um Mal-entendido Comum de Redação
 
-It is common to refer to the graph of $f$ as the *graph of the equation $y=f(x)$*. However, we should avoid saying "the graph of $f(x)$." That would indicate a  misunderstanding of our notation. Since$f(x)$ is the output for a certain input $x$. That means that $f(x)$ is just a number  and not worthy of a two-dimensional picture.
+É comum referir-se ao gráfico de $f$ como o *gráfico da equação $y=f(x)$*. No entanto, devemos evitar dizer "o gráfico de $f(x)$". Isso indicaria um mal-entendido da nossa notação. Pois $f(x)$ é a saída para uma certa entrada $x$. Isso significa que $f(x)$ é apenas um número e não merece uma imagem bidimensional.
 
-While it is important to be able to make a graph of a function $f$, we also need to be capable of looking at a graph and reading it well. A graph of $f$ provides us with helpful specific information about $f$; it tells us what $f$ does to its input values. When we were making graphs, we plotted points of the form
+Embora seja importante saber fazer o gráfico de uma função $f$, também precisamos ser capazes de olhar para um gráfico e lê-lo bem. Um gráfico de $f$ nos fornece informações específicas úteis sobre $f$; ele nos diz o que $f$ faz com seus valores de entrada. Quando estávamos fazendo gráficos, marcamos pontos da forma
 
 $$
- (\text{input},\text{output}) 
+ (\text{entrada},\text{saída}) 
 $$
 
-Now given a graph of $f$, we interpret coordinates in the same way.
+Agora, dado um gráfico de $f$, interpretamos as coordenadas da mesma maneira.
 
-**Example**
+**Exemplo**
 
-In  Figure  we have a graph of a function $f$. If we wish to find $f(1)$, we recognize that 1 is being used as an input. So we would want to find a point of the form $(1,\phantom{y})$. Seeking out $x$-coordinate 1 in  Figure , we find that the only such point is $(1,2)$. Therefore the output for 1 is 2; in other words $f(1)=2$.
+Na Figura  temos o gráfico de uma função $f$. Se quisermos encontrar $f(1)$, reconhecemos que 1 está sendo usado como entrada. Então queremos encontrar um ponto da forma $(1,\phantom{y})$. Procurando a coordenada $x$ igual a 1 na Figura , encontramos que o único ponto desse tipo é $(1,2)$. Portanto, a saída para 1 é 2; em outras palavras, $f(1)=2$.
 
-**Exercise**
+**Exercício**
 
-**Example**
+**Exemplo**
 
-Unemployment Rates
+Taxas de Desemprego
 
-Suppose that $u$ is the unemployment function of time. That is, $u(t)$ is the unemployment rate in the United States in year $t$. The graph of the equation $y=u(t)$ is given in  Figure  ().
+Suponha que $u$ seja a função desemprego do tempo. Ou seja, $u(t)$ é a taxa de desemprego nos Estados Unidos no ano $t$. O gráfico da equação $y=u(t)$ é dado na Figura  ().
 
-*Unemployment in the United States*
+*Desemprego nos Estados Unidos*
 
-What was the unemployment in 2008? It is a straightforward matter to use  Figure  to find that unemployment was almost $6\%$ in 2008. Asking this question is exactly the same thing as asking to find $u(2008)$. That is, we have one question that can either be asked in an everyday-English way or which can be asked in a terse, mathematical notation-heavy way:
+Qual era o desemprego em 2008? É uma questão simples usar a Figura  para descobrir que o desemprego era de quase $6\%$ em 2008. Fazer essa pergunta é exatamente a mesma coisa que pedir para encontrar $u(2008)$. Ou seja, temos uma pergunta que pode ser feita tanto de uma forma cotidiana em português quanto de uma forma mais concisa, carregada de notação matemática:
 
-"What was unemployment in 2008?"
+"Qual era o desemprego em 2008?"
 
-"Find $u(2008)$."
+"Encontre $u(2008)$."
 
-If we use the table to establish that $u(2009)\approx9.25$, then we should be prepared to translate that into everyday-English using the context of the function: In 2009, unemployment in the  was about $9.25\%$.
+Se usarmos a tabela para estabelecer que $u(2009)\approx9,25$, então devemos estar preparados para traduzir isso para o português cotidiano usando o contexto da função: Em 2009, o desemprego nos  era de cerca de $9,25\%$.
 
-If we ask the question "when was unemployment at $5\%$," we can read the graph and see that there were two such times: mid-2007 and about 2016. But there is again a more mathematical notation-heavy way to ask this question. Namely, since we are being told that the output of $u$ is 5, we are being asked to solve the equation $u(t)=5$. So the following communicate the same thing:
+Se fizermos a pergunta "quando o desemprego estava em $5\%$", podemos ler o gráfico e ver que houve dois momentos assim: meados de 2007 e cerca de 2016. Mas há novamente uma forma mais carregada de notação matemática de fazer essa pergunta. Ou seja, como nos é dito que a saída de $u$ é 5, estamos sendo solicitados a resolver a equação $u(t)=5$. Então o seguinte comunica a mesma coisa:
 
-"When was unemployment at $5\%$?"
+"Quando o desemprego estava em $5\%$?"
 
-"Solve the equation $u(t)=5$."
+"Resolva a equação $u(t)=5$."
 
-And our answer to this question is:
+E nossa resposta a essa pergunta é:
 
-"Unemployment was at $5\%$ in mid-2007 and about 2016."
+"O desemprego estava em $5\%$ em meados de 2007 e cerca de 2016."
 
-"$t\approx2007.5$ or $t\approx2016$."
+"$t\approx2007,5$ ou $t\approx2016$."
 
-**Exercise**
+**Exercício**
 
-## Translating Between Four Descriptions of the Same Function
+## Traduzindo Entre Quatro Descrições da Mesma Função
 
-We have noted that functions are complicated, and we want ways to make them easier to understand. It's common to find a problem involving a function and not know how to find a solution to that problem. Most functions have at least four standard ways to think about them, and if we learn how to translate between these four perspectives, we often find that one of them makes a given problem easier to solve.
+Observamos que as funções são complicadas e queremos maneiras de torná-las mais fáceis de entender. É comum encontrar um problema envolvendo uma função e não saber como encontrar uma solução para esse problema. A maioria das funções tem pelo menos quatro maneiras padrão de pensarmos sobre elas e, se aprendermos a traduzir entre essas quatro perspectivas, frequentemente descobrimos que uma delas torna um dado problema mais fácil de resolver.
 
-The four modes for working with a given function are
+Os quatro modos de trabalhar com uma dada função são
 
-- a verbal description
-- a table of inputs and outputs
-- a graph of the function
-- a formula for the function
+- uma descrição verbal
+- uma tabela de entradas e saídas
+- um gráfico da função
+- uma fórmula para a função
 
-This has been visualized in  Figure .
+Isso foi visualizado na Figura .
 
-*Function Perspectives*
+*Perspectivas de uma Função*
 
-**Example**
+**Exemplo**
 
-Consider a function $f$ that squares its input and then adds 1. Translate this verbal description of $f$ into a table, a graph, and a formula.
+Considere uma função $f$ que eleva sua entrada ao quadrado e depois adiciona 1. Traduza essa descrição verbal de $f$ em uma tabela, um gráfico e uma fórmula.
 
-To make a table for $f$, we'll have to select some input $x$-values. These choices are left entirely up to us, so we might as well choose small, easy-to-work-with values. However we shouldn't shy away from negative input values. Given the verbal description, we should be able to compute a column of output values.  Figure  is one possible table that we might end up with.
+Para fazer uma tabela para $f$, teremos que selecionar alguns valores de entrada $x$. Essas escolhas são inteiramente nossas, então podemos escolher valores pequenos e fáceis de trabalhar. No entanto, não devemos evitar valores de entrada negativos. Dada a descrição verbal, devemos ser capazes de calcular uma coluna de valores de saída. A Figura  é uma tabela possível que poderíamos obter.
 
-Once we have a table for $f$, we can make a graph for $f$ as in  Figure , using the table to plot points.
+Uma vez que temos uma tabela para $f$, podemos fazer um gráfico para $f$ como na Figura , usando a tabela para marcar pontos.
 
-Lastly, we must find a formula for $f$. This means we need to write an algebraic expression that says the same thing about $f$ as the verbal description, the table, and the graph. For this example, we can focus on the verbal description. Since $f$ takes its input, squares it, and adds 1, we have that
+Por fim, devemos encontrar uma fórmula para $f$. Isso significa que precisamos escrever uma expressão algébrica que diga a mesma coisa sobre $f$ que a descrição verbal, a tabela e o gráfico. Para este exemplo, podemos nos concentrar na descrição verbal. Como $f$ toma sua entrada, eleva ao quadrado e adiciona 1, temos que
 
 $$
  f(x)=x^2+1 
@@ -247,15 +247,15 @@ $$
 
 .
 
-**Example**
+**Exemplo**
 
-Let $F$ be the function that takes a Celsius temperature as input and outputs the corresponding Fahrenheit temperature. Translate this verbal description of $F$ into a table, a graph, and a formula.
+Seja $F$ a função que toma uma temperatura em Celsius como entrada e dá como saída a temperatura correspondente em Fahrenheit. Traduza essa descrição verbal de $F$ em uma tabela, um gráfico e uma fórmula.
 
-To make a table for $F$, we will need to rely on what we know about Celsius and Fahrenheit temperatures. It is a fact that the freezing temperature of water at sea level is $0\,\text{celsius}$, which equals $32\,\text{fahrenheit}$. Also, the boiling temperature of water at sea level is $100\,\text{celsius}$, which is the same as $212\,\text{fahrenheit}$. One more piece of information we might have is that standard human body temperature is $37\,\text{celsius}$, or $98.6\,\text{fahrenheit}$. All of this is compiled in  Figure . Note that we tabulated inputs and outputs by working with the context of the function, not with any computations.
+Para fazer uma tabela para $F$, precisaremos nos basear no que sabemos sobre temperaturas em Celsius e Fahrenheit. É um fato que a temperatura de congelamento da água ao nível do mar é $0\,\text{celsius}$, que equivale a $32\,\text{fahrenheit}$. Além disso, a temperatura de ebulição da água ao nível do mar é $100\,\text{celsius}$, que é o mesmo que $212\,\text{fahrenheit}$. Mais uma informação que podemos ter é que a temperatura corporal humana padrão é $37\,\text{celsius}$, ou $98,6\,\text{fahrenheit}$. Tudo isso está compilado na Figura . Observe que tabulamos entradas e saídas trabalhando com o contexto da função, não com qualquer cálculo.
 
-Once a table is established, making a graph by plotting points is a simple matter, as in  Figure . The three plotted points seem to be in a straight line, so we think it is reasonable to connect them in that way.
+Uma vez estabelecida uma tabela, fazer um gráfico marcando pontos é uma questão simples, como na Figura . Os três pontos marcados parecem estar em uma linha reta, então achamos razoável conectá-los dessa maneira.
 
-To find a formula for $F$, the verbal definition is not of much direct help. But $F$'s graph does seem to be a straight line. And linear equations are familiar to us. This line has a $y$-intercept at $(0,32)$ and a slope we can calculate: $\frac{212-32}{100-0}=\frac{180}{100}=\frac{9}{5}$. So the equation of this line is $y=\frac{9}{5}C+32$. On the other hand, the equation of this graph is $y=F(C)$, since it is a graph of the function $F$. So evidently,
+Para encontrar uma fórmula para $F$, a definição verbal não ajuda muito diretamente. Mas o gráfico de $F$ parece ser uma linha reta. E equações lineares nos são familiares. Essa reta tem uma interseção com o eixo $y$ em $(0,32)$ e um coeficiente angular que podemos calcular: $\frac{212-32}{100-0}=\frac{180}{100}=\frac{9}{5}$. Então a equação dessa reta é $y=\frac{9}{5}C+32$. Por outro lado, a equação desse gráfico é $y=F(C)$, já que é um gráfico da função $F$. Então, evidentemente,
 
 $$
  F(C)=\frac{9}{5}C+32 
@@ -265,25 +265,24 @@ $$
 
 ##
 
-**Exercise**
+**Exercício**
 
-When $g$ is a function, how should you say out loud "$g(x)$?"
+Quando $g$ é uma função, como você deve dizer em voz alta "$g(x)$?"
 
-**Exercise**
+**Exercício**
 
-There are four main ways to communicate how a function turns its inputs into its outputs. What are they?
+Há quatro maneiras principais de comunicar como uma função transforma suas entradas em suas saídas. Quais são elas?
 
-**Exercise**
+**Exercício**
 
-What is usually an acceptable way to type "the square root of $x$" if you have to type it using a regular keyboard?
+Qual é geralmente uma maneira aceitável de digitar "a raiz quadrada de $x$" se você tiver que digitá-la usando um teclado comum?
 
 ##
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-**Exercise**
-
+**Exercício**

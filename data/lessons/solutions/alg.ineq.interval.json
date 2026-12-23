@@ -1,31 +1,31 @@
 {
   "concept": "alg.ineq.interval",
-  "setup": "This is a question about interval notation.",
+  "setup": "Esta é uma questão sobre notação de intervalo.",
   "steps": [
     {
       "fact": "a",
-      "say": "Interval notation says two things at once: which numbers are included, and how far the set runs. A square bracket means the endpoint is included, a round one means it is left out, and infinity always takes round brackets because it is never actually reached."
+      "say": "A notação de intervalo diz duas coisas ao mesmo tempo: quais números estão incluídos e até onde o conjunto se estende. Um colchete significa que o extremo está incluído, um parêntese significa que ele está excluído, e o infinito sempre leva parênteses, porque nunca é de fato alcançado."
     },
     {
       "fact": "a_left_closed",
       "optional": true,
-      "say": "Here the lower endpoint is included and the upper one is not, so the left bracket is square and the right is round."
+      "say": "Aqui o extremo inferior está incluído e o superior não, então o colchete da esquerda é fechado e o da direita é aberto."
     },
     {
       "fact": "a_right_unbounded",
       "optional": true,
-      "say": "Here the set runs without limit to the right, so the right side is written as infinity, which always takes a round bracket."
+      "say": "Aqui o conjunto se estende sem limite para a direita, então o lado direito é escrito como infinito, que sempre leva parênteses."
     },
     {
       "fact": "a_left_unbounded",
       "optional": true,
-      "say": "Here the set runs without limit to the left, so the left side is written as minus infinity, again with a round bracket."
+      "say": "Aqui o conjunto se estende sem limite para a esquerda, então o lado esquerdo é escrito como menos infinito, novamente com parênteses."
     },
     {
       "fact": "a_both_open",
       "optional": true,
-      "say": "Neither endpoint is included, so both brackets are round."
+      "say": "Nenhum dos extremos está incluído, então os dois colchetes são abertos."
     }
   ],
-  "answer": "So the interval is [[answer]]."
+  "answer": "Portanto, o intervalo é [[answer]]."
 }

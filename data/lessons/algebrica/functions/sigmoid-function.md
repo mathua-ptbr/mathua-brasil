@@ -1,133 +1,133 @@
-> Content sourced from [Algebrica](https://algebrica.org/sigmoid-function/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/sigmoid-function/), CC BY-NC 4.0
 
-Concept
+Conceito
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, em que cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Advanced
+Avançado
 
 2
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Exponential Function](https://algebrica.org/exponential-function/), [Functions](https://algebrica.org/functions/), are required as prerequisites for this entry.
+Os conceitos a seguir, [Função Exponencial](https://algebrica.org/exponential-function/), [Funções](https://algebrica.org/functions/), são exigidos como pré-requisitos para este verbete.
 
-## Definition
+## Definição
 
-The sigmoid function is a real-valued [function](<../functions/>) of a real variable that takes values strictly between 0 and 1, approaching each of the two extremes [asymptotically](<../asymptotes/>). It provides a smooth mapping from the real line to the unit interval and is widely used in analysis and machine learning. Its definition is the following:
+A função sigmoide é uma [função](<../functions/>) de valor real de uma variável real que assume valores estritamente entre 0 e 1, aproximando-se de cada um dos dois extremos de forma [assintótica](<../asymptotes/>). Ela fornece uma aplicação suave da reta real para o intervalo unitário e é amplamente utilizada em análise e em aprendizado de máquina. Sua definição é a seguinte:
 
 \[\sigma(x) = \frac{1}{1 + e^{-x}} \]
 
-The sigmoid function can be written in equivalent forms that are sometimes more convenient for computation or for establishing certain properties. One such form is obtained by multiplying both numerator and denominator by \(e^x\):
+A função sigmoide pode ser escrita em formas equivalentes que às vezes são mais convenientes para o cálculo ou para estabelecer certas propriedades. Uma dessas formas é obtida multiplicando numerador e denominador por \(e^x\):
 
 \[\sigma(x) = \frac{e^x}{e^x + 1} \]
 
-This expression is entirely equivalent to the original definition and can simplify certain algebraic manipulations.
+Essa expressão é inteiramente equivalente à definição original e pode simplificar certas manipulações algébricas.
 
-![Sigmoid function.](/diagrams/algebrica/sigmoid-function.png)
+![Função sigmoide.](/diagrams/algebrica/sigmoid-function.png)
 
-  * The [domain](<../determining-the-domain-of-a-function/>) is \(\mathbb{R}\), while the range is the open interval \((0,1)\).
-  * The function is strictly increasing on \(\mathbb{R}\), since its [derivative](<../derivatives/>) is always positive, and is therefore bijective from \(\mathbb{R}\) onto \((0,1)\).
-  * The function has no local extrema and exactly one [inflection point](<../maximum-minimum-and-inflection-points/>) at \((0, \frac{1}{2})\).
-  * The [limits](<../limits/>) at infinity are the following: \[\lim_{x \to -\infty} \sigma(x) = 0\] \[\lim_{x \to +\infty} \sigma(x) = 1\]
+  * O [domínio](<../determining-the-domain-of-a-function/>) é \(\mathbb{R}\), enquanto a imagem é o intervalo aberto \((0,1)\).
+  * A função é estritamente crescente em \(\mathbb{R}\), pois sua [derivada](<../derivatives/>) é sempre positiva, e é, portanto, bijetora de \(\mathbb{R}\) sobre \((0,1)\).
+  * A função não tem extremos locais e tem exatamente um [ponto de inflexão](<../maximum-minimum-and-inflection-points/>) em \((0, \frac{1}{2})\).
+  * Os [limites](<../limits/>) no infinito são os seguintes: \[\lim_{x \to -\infty} \sigma(x) = 0\] \[\lim_{x \to +\infty} \sigma(x) = 1\]
 
 
-> The S-shaped curve reflects the behaviour of the function: slow growth for very negative values of \(x\), a rapid transition in a neighbourhood of the origin, and saturation for very positive values.
+> A curva em forma de S reflete o comportamento da função: crescimento lento para valores muito negativos de \(x\), uma transição rápida em uma vizinhança da origem e saturação para valores muito positivos.
 
-## Properties of the sigmoid function
+## Propriedades da função sigmoide
 
-The following properties characterise the sigmoid function analytically and justify its widespread use in both mathematical analysis and applications. The function satisfies the following symmetry relation with respect to the origin:
+As propriedades a seguir caracterizam a função sigmoide analiticamente e justificam seu uso generalizado tanto em análise matemática quanto em aplicações. A função satisfaz a seguinte relação de simetria em relação à origem:
 
 \[\sigma(-x) = 1 - \sigma(x) \]
 
-This identity, which can be verified by direct substitution, implies that the graph of \(\sigma\) is symmetric about the point:
+Essa identidade, que pode ser verificada por substituição direta, implica que o gráfico de \(\sigma\) é simétrico em relação ao ponto:
 
 \[\left(0,\, \frac{1}{2}\right)\]
 
-The value of the function at the origin is:
+O valor da função na origem é:
 
 \[\sigma(0) = \frac{1}{1 + e^{0}} = \frac{1}{2} \]
 
-The limits at the extremes of the real line are the following:
+Os limites nos extremos da reta real são os seguintes:
 
 \[\lim_{x \to -\infty} \sigma(x) = 0\] \[\lim_{x \to +\infty} \sigma(x) = 1\]
 
-The lines \(y = 0\) and \(y = 1\) are therefore [horizontal asymptotes](<../asymptotes/>) of the graph.
+As retas \(y = 0\) e \(y = 1\) são, portanto, [assíntotas horizontais](<../asymptotes/>) do gráfico.
 
-## Derivative of the sigmoid function
+## Derivada da função sigmoide
 
-One of the most notable properties of the sigmoid function is that its derivative can be expressed in a remarkably compact form in terms of the function itself. The first derivative is the following:
+Uma das propriedades mais notáveis da função sigmoide é que sua derivada pode ser expressa de forma notavelmente compacta em termos da própria função. A primeira derivada é a seguinte:
 
 \[\sigma'(x) = \sigma(x)\,\bigl(1 - \sigma(x)\bigr) \]
 
-To verify this identity one may proceed by direct computation. Writing \(\sigma(x) = (1 + e^{-x})^{-1}\) and applying the chain rule gives the following:
+Para verificar essa identidade, pode-se proceder por cálculo direto. Escrevendo \(\sigma(x) = (1 + e^{-x})^{-1}\) e aplicando a regra da cadeia, obtém-se o seguinte:
 
 \[\sigma'(x) = \frac{e^{-x}}{(1 + e^{-x})^2} \]
 
-Observing that the numerator can be written as \((1 + e^{-x}) - 1\), the expression separates into the product:
+Observando que o numerador pode ser escrito como \((1 + e^{-x}) - 1\), a expressão se separa no produto:
 
 \[\begin{align} \sigma'(x) &= \frac{1}{1 + e^{-x}} \cdot \frac{e^{-x}}{1 + e^{-x}} \\\\[6pt] &= \sigma(x)\,\bigl(1 - \sigma(x)\bigr) \end{align} \]
 
-Since \(\sigma(x) \in (0, 1)\) for every \(x \in \mathbb{R}\), the derivative is always strictly positive, confirming that the function is [strictly increasing](<../increasing-and-decreasing-functions/>). The maximum value of the derivative is attained at \(x = 0\), where \(\sigma'(0) = 1/4\).
+Como \(\sigma(x) \in (0, 1)\) para todo \(x \in \mathbb{R}\), a derivada é sempre estritamente positiva, confirmando que a função é [estritamente crescente](<../increasing-and-decreasing-functions/>). O valor máximo da derivada é atingido em \(x = 0\), onde \(\sigma'(0) = 1/4\).
 
-## Second derivative and concavity
+## Segunda derivada e concavidade
 
-The second derivative of the sigmoid function is obtained by differentiating the expression: \[\sigma'(x) = \sigma(x)\,(1 - \sigma(x))\]
+A segunda derivada da função sigmoide é obtida derivando a expressão: \[\sigma'(x) = \sigma(x)\,(1 - \sigma(x))\]
 
-Applying the product rule and substituting the expression for \(\sigma'(x)\) gives the following:
+Aplicando a regra do produto e substituindo a expressão de \(\sigma'(x)\), obtém-se o seguinte:
 
 \[\begin{align} \sigma'‘(x) &= \sigma'(x),(1 - \sigma(x)) - \sigma(x)\,\sigma'(x) \\\\[6pt] &= \sigma'(x)\,(1 - 2\sigma(x)) \\\\[6pt] &= \sigma(x)\,(1 - \sigma(x))\,(1 - 2\sigma(x)) \end{align} \]
 
-The sign of \(\sigma''(x)\) is determined entirely by the factor \(1 - 2\sigma(x)\), since \(\sigma(x)(1 - \sigma(x)) > 0\) for all \(x \in \mathbb{R}\). Since \(\sigma\) is strictly increasing and \(\sigma(0) = \tfrac{1}{2}\), the factor \(1 - 2\sigma(x)\) is positive for \(x < 0\) and negative for \(x > 0\).
+O sinal de \(\sigma''(x)\) é determinado inteiramente pelo fator \(1 - 2\sigma(x)\), pois \(\sigma(x)(1 - \sigma(x)) > 0\) para todo \(x \in \mathbb{R}\). Como \(\sigma\) é estritamente crescente e \(\sigma(0) = \tfrac{1}{2}\), o fator \(1 - 2\sigma(x)\) é positivo para \(x < 0\) e negativo para \(x > 0\).
 
 ![](/diagrams/algebrica/sigmoid-function-second-derivative-1-1024x558.png)
 
-It follows that the function is concave upward on \((-\infty, 0)\) and concave downward on \((0, +\infty)\). The point \(x = 0\) is therefore an inflection point, at which \(\sigma''(0) = 0\) and the concavity changes sign.
+Segue-se que a função é côncava para cima em \((-\infty, 0)\) e côncava para baixo em \((0, +\infty)\). O ponto \(x = 0\) é, portanto, um ponto de inflexão, no qual \(\sigma''(0) = 0\) e a concavidade muda de sinal.
 
-## Relation to the logistic function
+## Relação com a função logística
 
-The sigmoid function coincides with the special case of the logistic function in which the growth rate equals 1 and the inflection point is located at the origin. The general form of the logistic function is the following:
+A função sigmoide coincide com o caso especial da função logística em que a taxa de crescimento é igual a 1 e o ponto de inflexão está localizado na origem. A forma geral da função logística é a seguinte:
 
 \[f(x) = \frac{L}{1 + e^{-k(x - x_0)}} \]
 
-In this expression \(L\) denotes the upper asymptotic value, \(k\) the growth rate, and \(x_0\) the inflection point. The standard sigmoid function corresponds to the choice \(L = 1\), \(k = 1\), and \(x_0 = 0\).
+Nessa expressão, \(L\) denota o valor assintótico superior, \(k\) a taxa de crescimento e \(x_0\) o ponto de inflexão. A função sigmoide padrão corresponde à escolha \(L = 1\), \(k = 1\) e \(x_0 = 0\).
 
-## Relation to the hyperbolic tangent
+## Relação com a tangente hiperbólica
 
-The sigmoid function is closely related to the [hyperbolic tangent](<../hyperbolic-tangent-and-cotangent/>) \(\tanh.\) The following identity holds:
+A função sigmoide está intimamente relacionada à [tangente hiperbólica](<../hyperbolic-tangent-and-cotangent/>) \(\tanh.\) Vale a seguinte identidade:
 
 \[\sigma(x) = \frac{1 + \tanh\\!\left(\dfrac{x}{2}\right)}{2} \]
 
-An equivalent form is the following:
+Uma forma equivalente é a seguinte:
 
 \[\tanh(x) = 2\,\sigma(2x) - 1 \]
 
-This relation shows that the two functions differ essentially by a vertical translation and a rescaling. While the sigmoid maps \(\mathbb{R}\) into the interval \((0, 1)\), the hyperbolic tangent maps \(\mathbb{R}\) into the interval \((-1, 1)\). Both functions exhibit the same S-shaped curve and the same type of saturation at the extremes.
+Essa relação mostra que as duas funções diferem essencialmente por uma translação vertical e uma reescalagem. Enquanto a sigmoide aplica \(\mathbb{R}\) no intervalo \((0, 1)\), a tangente hiperbólica aplica \(\mathbb{R}\) no intervalo \((-1, 1)\). Ambas as funções exibem a mesma curva em forma de S e o mesmo tipo de saturação nos extremos.
 
-## Inverse of the sigmoid function
+## Inversa da função sigmoide
 
-Since the sigmoid function is strictly monotone, it admits an inverse function defined on \((0, 1)\). This inverse is known as the logit function, and its expression is the following:
+Como a função sigmoide é estritamente monótona, ela admite uma função inversa definida em \((0, 1)\). Essa inversa é conhecida como função logit, e sua expressão é a seguinte:
 
 \[\sigma^{-1}(p) = \ln\\!\left(\frac{p}{1-p}\right) \]
 
-The argument of the [logarithm](<../logarithms/>) is called the odds ratio. The logit function therefore maps a probability \(p \in (0,1)\) to the corresponding real value on the log-odds scale.
+O argumento do [logaritmo](<../logarithms/>) é chamado de razão de chances. A função logit, portanto, aplica uma probabilidade \(p \in (0,1)\) no valor real correspondente na escala log-odds.
 
-## Example
+## Exemplo
 
-Consider the problem of computing the value of the sigmoid function at \(x = 2\) and verifying that its derivative at that point is consistent with the formula \(\sigma'(x) = \sigma(x)(1 - \sigma(x))\). The value of the function is the following:
+Considere o problema de calcular o valor da função sigmoide em \(x = 2\) e verificar que sua derivada nesse ponto é consistente com a fórmula \(\sigma'(x) = \sigma(x)(1 - \sigma(x))\). O valor da função é o seguinte:
 
 \[\sigma(2) = \frac{1}{1 + e^{-2}} \]
 
-Since \(e^{-2} \approx 0.1353\), one obtains:
+Como \(e^{-2} \approx 0,1353\), obtém-se:
 
-\[\sigma(2) \approx \frac{1}{1.1353} \approx 0.8808 \]
+\[\sigma(2) \approx \frac{1}{1,1353} \approx 0,8808 \]
 
-Applying the derivative formula, the value of \(\sigma'(2)\) is the following:
+Aplicando a fórmula da derivada, o valor de \(\sigma'(2)\) é o seguinte:
 
-\[\sigma'(2) = \sigma(2),\bigl(1 - \sigma(2)\bigr) \approx 0.8808 \cdot 0.1192 \approx 0.1050 \]
+\[\sigma'(2) = \sigma(2),\bigl(1 - \sigma(2)\bigr) \approx 0,8808 \cdot 0,1192 \approx 0,1050 \]
 
-The value of the derivative of the sigmoid function at \(x = 2\) is therefore approximately 0.1050, confirming both the formula and the fact that the function grows very slowly in that region, having already approached saturation.
+O valor da derivada da função sigmoide em \(x = 2\) é, portanto, aproximadamente 0,1050, confirmando tanto a fórmula quanto o fato de que a função cresce muito lentamente nessa região, tendo já se aproximado da saturação.

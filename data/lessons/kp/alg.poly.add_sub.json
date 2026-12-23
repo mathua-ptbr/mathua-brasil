@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and properties",
-    "section": "Definition and basic properties",
+    "label": "Definição e propriedades",
+    "section": "Definição e propriedades básicas",
     "subgoals": [
-      "Identify like terms",
-      "Match degree and variables",
-      "Prepare to combine"
+      "Identificar termos semelhantes",
+      "Verificar grau e variáveis",
+      "Preparar para reduzir"
     ]
   },
   {
-    "label": "Term by term",
-    "section": "Addition and subtraction term by term",
+    "label": "Termo a termo",
+    "section": "Adição e subtração termo a termo",
     "subgoals": [
-      "Align like terms",
-      "Add or subtract coefficients",
-      "Keep the variables"
+      "Alinhar termos semelhantes",
+      "Somar ou subtrair coeficientes",
+      "Manter as variáveis"
     ]
   },
   {
-    "label": "Several indeterminates",
-    "section": "Polynomials in several indeterminates",
+    "label": "Várias indeterminadas",
+    "section": "Polinômios em várias indeterminadas",
     "subgoals": [
-      "Recognize multivariable terms",
-      "Combine matching terms",
-      "Simplify the result"
+      "Reconhecer termos com várias variáveis",
+      "Reduzir termos correspondentes",
+      "Simplificar o resultado"
     ]
   }
 ]

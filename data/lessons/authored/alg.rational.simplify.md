@@ -1,27 +1,27 @@
-# Simplifying rational expressions
+# Simplificando expressões racionais
 
-A rational expression is a quotient of polynomials. Cancelling is allowed only for a factor common to the whole numerator and the whole denominator, and the cancellation changes the domain.
+Uma expressão racional é um quociente de polinômios. O cancelamento só é permitido para um fator comum ao numerador inteiro e ao denominador inteiro, e o cancelamento altera o domínio.
 
-## Factor before cancelling
+## Fatorar antes de cancelar
 
-Factor the numerator and the denominator completely. A term that appears in a sum cannot be cancelled: in \(\frac{x^2+5x+6}{x+2}\), the \(x^2\) does not cancel the \(x\).
+Fatorem completamente o numerador e o denominador. Um termo que aparece em uma soma não pode ser cancelado: em \(\frac{x^2+5x+6}{x+2}\), o \(x^2\) não cancela o \(x\).
 
-Once both are products,
+Depois que ambos forem produtos,
 
 \[
 \frac{(x+2)(x+3)}{x+2},
 \]
 
-the common factor is visible. The factor must match exactly, including its sign; \(x+2\) and \(x-2\) are different factors.
+o fator comum fica visível. O fator deve coincidir exatamente, incluindo o seu sinal; \(x+2\) e \(x-2\) são fatores diferentes.
 
-## Cancel a common factor
+## Cancelar um fator comum
 
-Cancelling \((x+2)\) leaves \(x+3\). This is an identity wherever the original expression is defined, not an approximation. The cancelled factor is gone from the written answer, but its zero is still a hole in the original expression.
+Cancelar \((x+2)\) deixa \(x+3\). Isso é uma identidade onde quer que a expressão original esteja definida, não uma aproximação. O fator cancelado desaparece da resposta escrita, mas o seu zero ainda é um furo na expressão original.
 
-Simplification therefore does not enlarge the domain. The simplified expression is the same function on the original domain, not on all real numbers.
+A simplificação, portanto, não amplia o domínio. A expressão simplificada é a mesma função no domínio original, não em todos os números reais.
 
-## Keep the domain restriction
+## Manter a restrição do domínio
 
-The denominator of the original expression cannot be zero. If the cancelled factor was \(x+2\), the original expression required \(x\ne -2\), and the simplified answer still carries that restriction.
+O denominador da expressão original não pode ser zero. Se o fator cancelado era \(x+2\), a expressão original exigia \(x\ne -2\), e a resposta simplificada ainda carrega essa restrição.
 
-A complete explanation states it: the cancellation is valid for \(x\ne -2\). Dropping the restriction is the one error that makes a correct-looking simplification mathematically false at a single point.
+Uma explicação completa declara isso: o cancelamento é válido para \(x\ne -2\). Omitir a restrição é o único erro que torna uma simplificação aparentemente correta matematicamente falsa em um único ponto.

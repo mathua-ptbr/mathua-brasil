@@ -1,15 +1,15 @@
 {
   "concept": "alg.factor.gcf",
-  "setup": "You are factoring [[a]]x + [[b]].",
+  "setup": "Você está fatorando [[a]]x + [[b]].",
   "steps": [
     {
       "fact": "gcf",
-      "say": "Before anything else, look for a factor common to every term. Both coefficients share [[gcf]]."
+      "say": "Antes de qualquer coisa, procure um fator comum a todos os termos. Ambos os coeficientes têm [[gcf]] em comum."
     },
     {
       "fact": "out_a",
-      "say": "Dividing each term by it gives [[out_a]]x + [[out_b]], and [[a]]x + [[b]] = [[gcf]] times that."
+      "say": "Dividindo cada termo por ele, obtemos [[out_a]]x + [[out_b]], e [[a]]x + [[b]] = [[gcf]] vezes isso."
     }
   ],
-  "answer": "So it factors as [[gcf]]([[out_a]]x + [[out_b]])."
+  "answer": "Então a fatoração é [[gcf]]([[out_a]]x + [[out_b]])."
 }

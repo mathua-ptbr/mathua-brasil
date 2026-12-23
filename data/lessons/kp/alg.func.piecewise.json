@@ -1,29 +1,29 @@
 [
   {
-    "label": "Choosing the branch",
-    "section": "Choosing the branch",
+    "label": "Escolhendo o ramo",
+    "section": "Escolhendo o ramo",
     "subgoals": [
-      "Decide which part of the domain the input lies in",
-      "Use only the formula for that part",
-      "Watch whether the boundary is included"
+      "Decidir em qual parte do domínio a entrada se encontra",
+      "Usar apenas a fórmula daquela parte",
+      "Observar se a fronteira está incluída"
     ]
   },
   {
-    "label": "Evaluating a two-piece rule",
-    "section": "Evaluating a two-piece rule",
+    "label": "Calcular o valor de uma lei com dois ramos",
+    "section": "Calculando o valor de uma regra com duas partes",
     "subgoals": [
-      "Test the input against each condition in order",
-      "Substitute into the matching expression",
-      "Keep the value at the boundary on the correct side"
+      "Testar a entrada em cada condição, na ordem",
+      "Substituir na expressão correspondente",
+      "Manter o valor na fronteira do lado correto"
     ]
   },
   {
-    "label": "Where piecewise functions appear",
-    "section": "Where piecewise functions appear",
+    "label": "Onde aparecem funções definidas por partes",
+    "section": "Onde aparecem as funções definidas por partes",
     "subgoals": [
-      "Recognise a change of rule at a threshold",
-      "Translate a rate schedule into branches",
-      "Read the definition of absolute value as piecewise"
+      "Reconhecer uma mudança de lei em um limiar",
+      "Traduzir uma tabela de tarifas em ramos",
+      "Ler a definição de valor absoluto como função definida por partes"
     ]
   }
 ]

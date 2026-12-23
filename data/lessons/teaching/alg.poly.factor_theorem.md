@@ -1,15 +1,15 @@
-# The Factor Theorem
+# O Teorema do Fator
 
-**Factor theorem:** a polynomial has the linear factor x minus r exactly when its value at r is zero, so roots and factors are two views of the same fact.
+**Teorema do fator:** um polinômio tem o fator linear x menos r exatamente quando seu valor em r é zero, então raízes e fatores são duas visões do mesmo fato.
 
-## Roots and factors
+## Raízes e fatores
 
-Dividing a polynomial by a linear factor leaves a remainder equal to the polynomial evaluated at the corresponding number, a fact known as the remainder theorem. When that remainder is zero the division is exact and the linear expression is a factor. The factor theorem is this statement specialised to a zero remainder, and it lets a root be tested either by substitution or by division.
+Dividir um polinômio por um fator linear deixa um resto igual ao polinômio calculado no número correspondente, fato conhecido como teorema do resto. Quando esse resto é zero, a divisão é exata e a expressão linear é um fator. O teorema do fator é esse enunciado especializado para um resto zero, e ele permite testar uma raiz tanto por substituição quanto por divisão.
 
-## Finding factors
+## Encontrando fatores
 
-To test whether a given linear expression divides a polynomial, evaluate the polynomial at the corresponding number: a zero value confirms the factor, and any other value is the remainder. Once one factor is found, dividing it out lowers the degree and the search continues on a smaller polynomial. Repeatedly removing factors eventually leaves an expression that can be factored by the ordinary methods.
+Para testar se uma dada expressão linear divide um polinômio, calcule o valor do polinômio no número correspondente: um valor zero confirma o fator, e qualquer outro valor é o resto. Uma vez encontrado um fator, dividi-lo reduz o grau e a busca continua em um polinômio menor. Remover fatores repetidamente acaba deixando uma expressão que pode ser fatorada pelos métodos comuns.
 
-## Consequences for graphs
+## Consequências para os gráficos
 
-Because a factor corresponds to a zero value, the roots of a polynomial are exactly the places its graph crosses or touches the horizontal axis. A root from a repeated factor makes the graph touch the axis and turn back rather than cross it, which is why multiplicity shows up in the picture. Counting the roots with multiplicity gives the degree, which is the fundamental theorem of algebra read as a statement about factors.
+Como um fator corresponde a um valor zero, as raízes de um polinômio são exatamente os pontos em que seu gráfico cruza ou toca o eixo horizontal. Uma raiz proveniente de um fator repetido faz o gráfico tocar o eixo e voltar em vez de cruzá-lo, e é por isso que a multiplicidade aparece na figura. Contar as raízes com multiplicidade dá o grau, que é o teorema fundamental da álgebra lido como um enunciado sobre fatores.

@@ -1,19 +1,19 @@
 {
   "concept": "alg.linear.graph",
-  "setup": "The line is y = [[m]]x + [[b]], and a value of x is given.",
+  "setup": "A reta é y = [[m]]x + [[b]], e um valor de x é dado.",
   "steps": [
     {
       "fact": "x",
-      "say": "To find y at a given x, substitute: x = [[x]] goes wherever x appears in the equation."
+      "say": "Para encontrar y em um dado x, substitua: x = [[x]] vai onde x aparece na equação."
     },
     {
       "fact": "mx",
-      "say": "That makes [[m]] × [[x]] = [[mx]]."
+      "say": "Isso resulta em [[m]] × [[x]] = [[mx]]."
     },
     {
       "fact": "y",
-      "say": "Adding the intercept [[b]] gives y = [[y]]."
+      "say": "Somando o coeficiente linear [[b]], obtemos y = [[y]]."
     }
   ],
-  "answer": "So y = [[y]]."
+  "answer": "Portanto, y = [[y]]."
 }

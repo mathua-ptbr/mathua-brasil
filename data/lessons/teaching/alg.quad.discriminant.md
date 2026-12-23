@@ -1,200 +1,200 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# The Quadratic Formula
+# A Fórmula de Bhaskara
 
-In  the section , we solved certain quadratic equations using the square root property. This worked when the equations were in the right format where it was possible to use a square root radical. Now we learn another method to solve quadratic equations in general: the quadratic formula.
+Na seção , resolvemos certas equações do 2º grau usando a propriedade da raiz quadrada. Isso funcionava quando as equações estavam no formato adequado, em que era possível usar um radical de raiz quadrada. Agora aprendemos outro método para resolver equações do 2º grau em geral: a fórmula de Bhaskara.
 
-## Solving Quadratic Equations with the Quadratic Formula
+## Resolvendo Equações do 2º Grau com a Fórmula de Bhaskara
 
-The standard form for a quadratic equation is
+A forma geral de uma equação do 2º grau é
 
 $$
  ax^2+bx+c=0 
 $$
 
-where $a$ is some nonzero number.
+em que $a$ é um número não nulo.
 
-When $b=0$ and the equation's form is $ax^2+c=0$, then we can simply use the square root property to solve it as we did with equations like this in  the section . But can we solve equations where $b\neq0$? A general method for doing this is to use the *quadratic formula*.
+Quando $b=0$ e a forma da equação é $ax^2+c=0$, podemos simplesmente usar a propriedade da raiz quadrada para resolvê-la, como fizemos com equações desse tipo na seção . Mas será que podemos resolver equações em que $b\neq0$? Um método geral para fazer isso é usar a *fórmula de Bhaskara*.
 
-**Fact**
+**Fato**
 
-The Quadratic Formula
+A Fórmula de Bhaskara
 
-For any quadratic equation $ax^2+bx+c=0$ with $a\neq0$, the solutions are given by
+Para qualquer equação do 2º grau $ax^2+bx+c=0$ com $a\neq0$, as soluções são dadas por
 
 $$
  x=\frac{-b\pm\sqrt{b^2-4ac}}{2a} 
 $$
 
-As we have seen from solving quadratic equations in  the section , there can be two solutions to a quadratic equation. Both solutions are represented in the quadratic formula because of the $\pm$ symbol. We could write the two solutions separately:
+Como vimos ao resolver equações do 2º grau na seção , pode haver duas soluções para uma equação do 2º grau. Ambas as soluções estão representadas na fórmula de Bhaskara por causa do símbolo $\pm$. Poderíamos escrever as duas soluções separadamente:
 
 $$
-\begin{aligned}x=\frac{-b-\sqrt{b^2-4ac}}{2a}&&\text{ or }&& x=\frac{-b+\sqrt{b^2-4ac}}{2a}\end{aligned}
+\begin{aligned}x=\frac{-b-\sqrt{b^2-4ac}}{2a}&&\text{ ou }&& x=\frac{-b+\sqrt{b^2-4ac}}{2a}\end{aligned}
 $$
 
-This method for solving quadratic equations will work to solve *every* quadratic equation. It is most helpful when $b\ne0$.
+Esse método para resolver equações do 2º grau funcionará para resolver *toda* equação do 2º grau. Ele é mais útil quando $b\ne0$.
 
-**Example**
+**Exemplo**
 
-Linh is in a physics class that launches a tennis ball from a rooftop that is 90.2 feet above the ground. They fire it directly upward at a speed of 14.4 feet per second and measure the time it takes for the ball to hit the ground below. We can model the height of the tennis ball, $h$, in feet, with the quadratic equation $h=-16t^2+14.4t+90.2$, where $x$ represents the time in seconds after the launch. According to the model, when should the ball hit the ground?
+Linh está em uma aula de física que lança uma bola de tênis do alto de um telhado que está a 27,5 metros acima do solo. Eles a lançam diretamente para cima a uma velocidade de 4,4 metros por segundo e medem o tempo que a bola leva para atingir o solo abaixo. Podemos modelar a altura da bola de tênis, $h$, em metros, com a equação do 2º grau $h=-4{,}9t^2+4{,}4t+27{,}5$, em que $x$ representa o tempo em segundos após o lançamento. De acordo com o modelo, quando a bola deve atingir o solo?
 
-The ground has height 0 feet, so we should substitute 0 in for $h$. This gives us the quadratic equation:
-
-$$
- 0=-16t^2+14.4t+90.2 
-$$
-
-We cannot solve this equation with the square root property, so we will use the quadratic formula. First we will identify $\highlight{a=-16}$, $\highlight{b=14.4}$, and $\highlight{c=90.2}$, and substitute these into the quadratic formula:
+O solo tem altura 0 metros, então devemos substituir 0 no lugar de $h$. Isso nos dá a equação do 2º grau:
 
 $$
-\begin{aligned}t&=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \\ t&=\frac{-(\substitute{14.4})\pm\sqrt{(\substitute{14.4})^2-4(\substitute{-16})(\substitute{90.2})}}{2(\substitute{-16})} \\ t&=\frac{-14.4\pm\sqrt{5980.16}}{-32}\end{aligned}
+ 0=-4{,}9t^2+4{,}4t+27{,}5 
 $$
 
-These are the exact solutions, but because we have a physical context we want to approximate the solutions with decimals.
+Não podemos resolver essa equação com a propriedade da raiz quadrada, então usaremos a fórmula de Bhaskara. Primeiro identificamos $\highlight{a=-4{,}9}$, $\highlight{b=4{,}4}$ e $\highlight{c=27{,}5}$, e os substituímos na fórmula de Bhaskara:
 
 $$
-t\approx-1.966\qquad\text{or}\qquad t\approx2.866
+\begin{aligned}t&=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \\ t&=\frac{-(\substitute{4{,}4})\pm\sqrt{(\substitute{4{,}4})^2-4(\substitute{-4{,}9})(\substitute{27{,}5})}}{2(\substitute{-4{,}9})} \\ t&=\frac{-4{,}4\pm\sqrt{558{,}36}}{-9{,}8}\end{aligned}
 $$
 
-We don't use the negative solution because a negative time does not make sense in this context. The ball will hit the ground approximately 2.866 seconds after it is launched.
+Essas são as soluções exatas, mas, como temos um contexto físico, queremos aproximar as soluções com decimais.
 
-The quadratic formula can be used to solve any quadratic equation, but it requires that you remembering the formula correctly and that you correctly identify $a$, $b$, and $c$. Also, that you don't make any arithmetic mistakes when you simplify. We recommend that you always check if you could use the square root property before using the quadratic formula.
+$$
+t\approx-1{,}966\qquad\text{ou}\qquad t\approx2{,}866
+$$
 
-**Example**
+Não usamos a solução negativa porque um tempo negativo não faz sentido nesse contexto. A bola atingirá o solo aproximadamente 2,866 segundos após ser lançada.
 
-Solve for $x$ in $2x^2-9x+5=0$.
+A fórmula de Bhaskara pode ser usada para resolver qualquer equação do 2º grau, mas exige que você se lembre da fórmula corretamente e que identifique corretamente $a$, $b$ e $c$. Além disso, que você não cometa erros aritméticos ao simplificar. Recomendamos que você sempre verifique se poderia usar a propriedade da raiz quadrada antes de usar a fórmula de Bhaskara.
 
-First, we check and see that we cannot use the square root property (because $b\neq0$) so we will use the quadratic formula. We identify $a=2$, $b=-9$, and $c=5$. Substituting these into the quadratic formula:
+**Exemplo**
+
+Resolva para $x$ em $2x^2-9x+5=0$.
+
+Primeiro, verificamos e vemos que não podemos usar a propriedade da raiz quadrada (porque $b\neq0$), então usaremos a fórmula de Bhaskara. Identificamos $a=2$, $b=-9$ e $c=5$. Substituindo-os na fórmula de Bhaskara:
 
 $$
 \begin{aligned}x&=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \\ x&=\frac{-(\substitute{-9})\pm\sqrt{(\substitute{-9})^2-4(\substitute{2})(\substitute{5})}}{2(\substitute{2})} \\ x&=\frac{9\pm\sqrt{81-40}}{4} \\ x&=\frac{9\pm\sqrt{41}}{4}\end{aligned}
 $$
 
-This is fully simplified because we cannot simplify $\sqrt{41}$ or reduce the fraction. The solution set is $\left\{\frac{9-\sqrt{41}}{4},\frac{9+\sqrt{41}}{4}\right\}$. In this exercise, there is no reason to approximate these with decimals.
+Isso está totalmente simplificado porque não podemos simplificar $\sqrt{41}$ nem reduzir a fração. O conjunto solução é $\left\{\frac{9-\sqrt{41}}{4},\frac{9+\sqrt{41}}{4}\right\}$. Neste exercício, não há motivo para aproximar esses valores com decimais.
 
-When a quadratic equation does not start out in standard form we must convert it to standard form before we can clearly identify the values of $a$, $b$, and $c$.
+Quando uma equação do 2º grau não começa na forma geral, devemos convertê-la para a forma geral antes de podermos identificar claramente os valores de $a$, $b$ e $c$.
 
-**Example**
+**Exemplo**
 
-Solve for $x$ in $x^2=-10x-3$.
+Resolva para $x$ em $x^2=-10x-3$.
 
-First, we convert the equation into standard form by adding $10x$ and 3 to each side of the equation:
+Primeiro, convertemos a equação para a forma geral somando $10x$ e 3 a cada lado da equação:
 
 $$
  x^2+10x+3=0 
 $$
 
-Next, we check that we cannot use the square root property so we will use the quadratic formula. We identify $a=1$, $b=10$ and $c=3$. Substituting them into the quadratic formula:
+Em seguida, verificamos que não podemos usar a propriedade da raiz quadrada, então usaremos a fórmula de Bhaskara. Identificamos $a=1$, $b=10$ e $c=3$. Substituindo-os na fórmula de Bhaskara:
 
 $$
 \begin{aligned}x&=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \\ x&=\frac{-\substitute{10}\pm\sqrt{(\substitute{10})^2-4(\substitute{1})(\substitute{3})}}{2(\substitute{1})} \\ x&=\frac{-10\pm\sqrt{100-12}}{2} \\ x&=\frac{-10\pm\sqrt{88}}{2}\end{aligned}
 $$
 
-We notice that the radical can be simplified:
+Observamos que o radical pode ser simplificado:
 
 $$
 \begin{aligned}x&=\frac{-10\pm2\sqrt{22}}{2} \\ x&=\frac{-10}{2}\pm\frac{2\sqrt{22}}{2} \\ x&=-5\pm\sqrt{22}\end{aligned}
 $$
 
-The solution set is $\{-5-\sqrt{22}, -5+\sqrt{22}\}$.
+O conjunto solução é $\{-5-\sqrt{22}, -5+\sqrt{22}\}$.
 
-**Remark**
+**Observação**
 
-The irrational solutions to quadratic equations can be checked, but doing this sometimes takes a lot of simplification and is not shown throughout this section. As an example of how much effort goes into a direct check, we will check the solution of $-5+\sqrt{22}$ from  the example . We need to replace $x$ with $-5+\sqrt{22}$ and check that the two sides of the equation are equal. This check is shown here:
+As soluções irracionais de equações do 2º grau podem ser verificadas, mas fazer isso às vezes exige muita simplificação e não é mostrado ao longo desta seção. Como exemplo de quanto esforço é necessário para uma verificação direta, vamos verificar a solução $-5+\sqrt{22}$ do exemplo . Precisamos substituir $x$ por $-5+\sqrt{22}$ e verificar que os dois lados da equação são iguais. Essa verificação é mostrada aqui:
 
 $$
 \begin{aligned}x^2&=-10x-3 \\ (\substitute{-5+\sqrt{22}})^2&\wonder{=}-10(\substitute{-5+\sqrt{22}})-3 \\ (-5)^2+2(-5)(\sqrt{22})+(\sqrt{22})^2&\wonder{=}-10(-5+\sqrt{22})-3 \\ 25-10\sqrt{22}+22 &\wonder{=}50-10\sqrt{22}-3 \\ 47-10\sqrt{22}&\confirm{=}47-10\sqrt{22}\end{aligned}
 $$
 
-It worked, and it took a lot of effort. As an alternative, we could use a calculator to find $-5+\sqrt{22}\approx-0.3096$ and see if this decimal approximation appears to be close to working.
+Funcionou, e exigiu muito esforço. Como alternativa, poderíamos usar uma calculadora para encontrar $-5+\sqrt{22}\approx-0{,}3096$ e ver se essa aproximação decimal parece estar próxima de funcionar.
 
 $$
-\begin{aligned}x^2&=-10x-3 \\ (\substitute{-0.3096})^2&\wonder{=}-10(\substitute{-0.3096})-3 \\ 0.09585216&\wonder{=}0.096\end{aligned}
+\begin{aligned}x^2&=-10x-3 \\ (\substitute{-0{,}3096})^2&\wonder{=}-10(\substitute{-0{,}3096})-3 \\ 0{,}09585216&\wonder{=}0{,}096\end{aligned}
 $$
 
-These are close. So with the help of a calculator, checking like this can give reasonable confidence that the solution we found is valid.
+Esses valores são próximos. Assim, com a ajuda de uma calculadora, verificar desse modo pode dar uma confiança razoável de que a solução que encontramos é válida.
 
-The radicand from the quadratic formula, $b^2-4ac$, is called the *discriminant*. When it is a negative number, the quadratic equation has no real  solution.
+O radicando da fórmula de Bhaskara, $b^2-4ac$, é chamado de *discriminante*. Quando ele é um número negativo, a equação do 2º grau não tem solução real.
 
-**Example**
+**Exemplo**
 
-Solve for $y$ in $y^2-4y+8=0$.
+Resolva para $y$ em $y^2-4y+8=0$.
 
-Identify $a=1$, $b=-4$ and $c=8$. Substitute them into the quadratic formula:
+Identifique $a=1$, $b=-4$ e $c=8$. Substitua-os na fórmula de Bhaskara:
 
 $$
 \begin{aligned}y&=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \\ &=\frac{-(\substitute{-4})\pm\sqrt{(\substitute{-4})^2-4(\substitute{1})(\substitute{8})}}{2(\substitute{1})} \\ &=\frac{4\pm\sqrt{16-32}}{2} \\ &=\frac{4\pm\sqrt{-16}}{2}\end{aligned}
 $$
 
-The discriminant worked out to be $-16$, which is negative. The square root of a negative number is not a real number, so we will conclude that this equation has no real solutions.
+O discriminante resultou em $-16$, que é negativo. A raiz quadrada de um número negativo não é um número real, então concluiremos que essa equação não tem soluções reais.
 
-## Applications
+## Aplicações
 
-Certain "word problems" lead to a quadratic equation where the quadratic formula may be useful.
+Certos "problemas" levam a uma equação do 2º grau em que a fórmula de Bhaskara pode ser útil.
 
-**Example**
+**Exemplo**
 
-A rectangle is 5 inches longer than it is wide. The total area of the rectangle is 60 square inches. How wide is the rectangle? (This is asking for the shorter dimension.)
+Um retângulo tem 12,7 centímetros a mais de comprimento do que de largura. A área total do retângulo é 152,4 centímetros quadrados. Qual é a largura do retângulo? (Isso está pedindo a dimensão menor.)
 
-The area of a rectangle is given by multipying its two dimensions. If we let $w$ stand for the width of the rectangle (the shorter dimension), then $w+5$ is the length, and the total area is $w(w+5)$. A diagram can help make more clear what needs to be done.
+A área de um retângulo é dada multiplicando suas duas dimensões. Se deixarmos $w$ representar a largura do retângulo (a dimensão menor), então $w+12{,}7$ é o comprimento, e a área total é $w(w+12{,}7)$. Um diagrama pode ajudar a deixar mais claro o que precisa ser feito.
 
-So we must solve the equation $w(w+5)=60$. After multiplying and moving to standard form, we have $w^2+5w-60=0$. Using the quadratic formula:
+Então devemos resolver a equação $w(w+12{,}7)=152{,}4$. Após multiplicar e passar para a forma geral, temos $w^2+12{,}7w-152{,}4=0$. Usando a fórmula de Bhaskara:
 
 $$
-\begin{aligned}w&=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \\ &=\frac{-5\pm\sqrt{5^2-4(1)(-60)}}{2(1)} \\ &=\frac{-5\pm\sqrt{265}}{2} \\ w&\approx-10.64\quad\text{or}\quad w\approx5.64\end{aligned}
+\begin{aligned}w&=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \\ &=\frac{-12{,}7\pm\sqrt{12{,}7^2-4(1)(-152{,}4)}}{2(1)} \\ &=\frac{-12{,}7\pm\sqrt{770{,}89}}{2} \\ w&\approx-20{,}58\quad\text{ou}\quad w\approx7{,}88\end{aligned}
 $$
 
-Only the solution $w\approx5.64$ makes sense as the width of a rectangle. So the rectangle is about 5.64 inches wide.
+Apenas a solução $w\approx7{,}88$ faz sentido como largura de um retângulo. Portanto, o retângulo tem cerca de 7,88 centímetros de largura.
 
-**Exercise**
+**Exercício**
 
-**Example**
+**Exemplo**
 
-Amita has a food stand where she sells momo (Nepali dumplings). If she charges $p$ dollars for each momo, she estimates that she'd sell $80{,}000-20{,}000p$ over the course of a year. (This reflects how raising the price can lead to fewer people making purchases.) What is the largest price that Amita could set to end up with a revenue of $$\$70{,}000$$ for the year? (Note that revenue is not the same as profit, and we will not be accounting for Amita's expenses.)
+Amita tem uma barraca de comida onde vende momo (bolinhos nepaleses). Se ela cobrar $p$ reais por cada momo, ela estima que venderia $80{,}000-20{,}000p$ ao longo de um ano. (Isso reflete como aumentar o preço pode levar menos pessoas a fazer compras.) Qual é o maior preço que Amita poderia definir para terminar com uma receita de $$\$70{,}000$$ no ano? (Observe que receita não é o mesmo que lucro, e não vamos contabilizar as despesas de Amita.)
 
-If Amita sets the price at $p$ dollars per momo, her total revenue will be $(\text{number sold})\cdot\text{price}$, which is $(80000-20000p)p$, which simplifies to $80000p-20000p^2$. We have been asked to set that equal to 70000.
+Se Amita definir o preço em $p$ reais por momo, sua receita total será $(\text{quantidade vendida})\cdot\text{preço}$, que é $(80000-20000p)p$, o que simplifica para $80000p-20000p^2$. Foi pedido que igualássemos isso a 70000.
 
 $$
 \begin{aligned}80000p-20000p^2 & = 70000 \\ -20000p^2+80000p-70000 & = 0 \\ -2p^2+8p-7 & = 0\end{aligned}
 $$
 
 $$
-\begin{aligned}p&=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \\ &=\frac{-8\pm\sqrt{8^2-4(-2)(-7)}}{2(-2)} \\ &=\frac{-8\pm\sqrt{8}}{-4} \\ p\approx& 2.71 \quad\text{or}\quad x\approx1.29\end{aligned}
+\begin{aligned}p&=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \\ &=\frac{-8\pm\sqrt{8^2-4(-2)(-7)}}{2(-2)} \\ &=\frac{-8\pm\sqrt{8}}{-4} \\ p\approx& 2{,}71 \quad\text{ou}\quad x\approx1{,}29\end{aligned}
 $$
 
-The possible solutions are about 2.71 and 1.29. They are both valid solutions. Amita can reach the target revenue of $$\$70{,}000$$ by setting the price per momo to either $$\$1.29$$ or $$\$2.71$$.
+As possíveis soluções são aproximadamente 2,71 e 1,29. Ambas são soluções válidas. Amita pode atingir a receita desejada de $$\$70{,}000$$ definindo o preço por momo em $$\$1{,}29$$ ou $$\$2{,}71$$.
 
-## Radical Equations
+## Equações com Radicais
 
-Sometimes a radical equation gives rise to a quadratic equation, and the quadratic formula can then be useful.
+Às vezes, uma equação com radical dá origem a uma equação do 2º grau, e a fórmula de Bhaskara pode então ser útil.
 
-**Example**
+**Exemplo**
 
-Solve for $z$ in $\sqrt{z}+2=z$.
+Resolva para $z$ em $\sqrt{z}+2=z$.
 
-We will isolate the radical first, and then square both sides.
+Vamos isolar o radical primeiro e, em seguida, elevar ambos os lados ao quadrado.
 
 $$
 \begin{aligned}\sqrt{z}+2&=z \\ \sqrt{z}&=z-2 \\ \left(\sqrt{z}\right)^{\highlight{2}}&=(z-2)^{\highlight{2}} \\ z&=z^2-4z+4 \\ 0&=z^2-5z+4 \\ z&=\frac{5\pm\sqrt{(-5)^2-4(1)(4)}}{2} \\ &=\frac{5\pm\sqrt{25-16}}{2} \\ &=\frac{5\pm\sqrt{9}}{2} \\ &=\frac{5\pm3}{2}\end{aligned}
 $$
 
 $$
-\begin{aligned}z&=\frac{5-3}{2}&\text{ or }&& z&=\frac{5+3}{2} \\ z&=1&\text{ or }&& z&=4\end{aligned}
+\begin{aligned}z&=\frac{5-3}{2}&\text{ ou }&& z&=\frac{5+3}{2} \\ z&=1&\text{ ou }&& z&=4\end{aligned}
 $$
 
-There was a step in this process where we squared both sides of an equation. Squaring both sides of an equation can cause false equations to become true. For example $-2=2$ is false, but if you square both sides then $4=4$ is true. This means that when an equation solving process involves squaring both sides, and we end up with "solutions" like the two $z$-values above, they are only *potential* solutions. Logically we've whittled down the list of possible solutions to just these two numbers. But we need to actually check whether or not they actually work.
+Houve uma etapa nesse processo em que elevamos ambos os lados de uma equação ao quadrado. Elevar ambos os lados de uma equação ao quadrado pode fazer com que equações falsas se tornem verdadeiras. Por exemplo, $-2=2$ é falso, mas se você elevar ambos os lados ao quadrado, então $4=4$ é verdadeiro. Isso significa que, quando um processo de resolução de equações envolve elevar ambos os lados ao quadrado, e terminamos com "soluções" como os dois valores de $z$ acima, eles são apenas soluções *potenciais*. Logicamente, reduzimos a lista de possíveis soluções a apenas esses dois números. Mas precisamos de fato verificar se eles realmente funcionam.
 
 $$
 \begin{aligned}\sqrt{\substitute{1}}+2&\wonder{=}1&\sqrt{\substitute{4}}+2&\wonder{=}4 \\ 1+2&\reject{=}1&2+2&\confirm{=}4\end{aligned}
 $$
 
-It turned out that 1 is an *extraneous solution*, but 4 is a valid solution. So the equation has one solution, 4, and the solution set is $\{4\}$.
+Aconteceu que 1 é uma *solução estranha*, mas 4 é uma solução válida. Portanto, a equação tem uma solução, 4, e o conjunto solução é $\{4\}$.
 
-**Example**
+**Exemplo**
 
-Solve the equation $\sqrt{2n-6}=1+\sqrt{n-2}$ for $n$.
+Resolva a equação $\sqrt{2n-6}=1+\sqrt{n-2}$ para $n$.
 
-We cannot isolate two radicals at the same time. One of the radicals is already isolated, so we will simply square both sides and then try to clean up what remains.
+Não podemos isolar dois radicais ao mesmo tempo. Um dos radicais já está isolado, então simplesmente elevaremos ambos os lados ao quadrado e depois tentaremos organizar o que resta.
 
 $$
 \begin{aligned}\sqrt{2n-6}&=1+\sqrt{n-2} \\ \left(\sqrt{2n-6}\right)^{\highlight{2}}&=\left(1+\sqrt{n-2}\right)^{\highlight{2}} \\ 2n-6&=1^2+2\sqrt{n-2}+\left(\sqrt{n-2}\right)^2 \\ 2n-6&=1+2\sqrt{n-2}+n-2 \\ 2n-6&=2\sqrt{n-2}+n-1 \\ n-5&=2\sqrt{n-2} \\ (n-5)^{\highlight{2}}&=\left(2\sqrt{n-2}\right)^{\highlight{2}} \\ n^2-10n+25&=4(n-2) \\ n^2-10n+25&=4n-8 \\ n^2-14n+33&=0\end{aligned}
@@ -205,30 +205,29 @@ $$
 $$
 
 $$
-\begin{aligned}n&=\frac{14-8}{2}&\text{ or }&& n&=\frac{14+8}{2} \\ n&=3&\text{ or }&& n&=11\end{aligned}
+\begin{aligned}n&=\frac{14-8}{2}&\text{ ou }&& n&=\frac{14+8}{2} \\ n&=3&\text{ ou }&& n&=11\end{aligned}
 $$
 
-So our two potential solutions are 3 and 11. We should now verify that they truly are solutions.
+Então nossas duas soluções potenciais são 3 e 11. Devemos agora verificar que elas realmente são soluções.
 
 $$
 \begin{aligned}\sqrt{2(\substitute{3})-6}&\wonder{=}1+\sqrt{\substitute{3}-2}&\sqrt{2(\substitute{11})-6}&\wonder{=}1+\sqrt{\substitute{11}-2} \\ \sqrt{6-6}&\wonder{=}1+\sqrt{1}&\sqrt{22-6}&\wonder{=}1+\sqrt{9} \\ \sqrt{0}&\wonder{=}1+1&\sqrt{16}&\wonder{=}1+3 \\ 0&\reject{=}2&4&\confirm{=}4\end{aligned}
 $$
 
-So, 11 is the only solution. The solution set is $\{11\}$.
+Portanto, 11 é a única solução. O conjunto solução é $\{11\}$.
 
 ##
 
-**Exercise**
+**Exercício**
 
-What is the formula for the discriminant?
+Qual é a fórmula do discriminante?
 
-**Exercise**
+**Exercício**
 
-Are there any kinds of quadratic equations where the quadratic formula is not the best tool to use?
+Existe algum tipo de equação do 2º grau em que a fórmula de Bhaskara não é a melhor ferramenta a ser usada?
 
-**Exercise**
+**Exercício**
 
-Given a quadratic equation, will the quadratic formula always lead you to two solutions?
+Dada uma equação do 2º grau, a fórmula de Bhaskara sempre levará você a duas soluções?
 
 ##
-

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Identify a logarithmic equation",
-      "Combine logarithms",
-      "Exponentiate to solve"
+      "Identificar uma equação logarítmica",
+      "Combinar logaritmos",
+      "Exponenciar para resolver"
     ]
   },
   {
-    "label": "Simplified forms",
-    "section": "Simplified forms of logarithmic equations",
+    "label": "Formas simplificadas",
+    "section": "Formas simplificadas de equações logarítmicas",
     "subgoals": [
-      "Apply the product and quotient properties",
-      "Rewrite in exponential form",
-      "Solve the result"
+      "Aplicar as propriedades do produto e do quociente",
+      "Reescrever na forma exponencial",
+      "Resolver o resultado"
     ]
   },
   {
-    "label": "Check the domain",
+    "label": "Verificar o domínio",
     "section": "",
     "subgoals": [
-      "Verify arguments stay positive",
-      "Reject out-of-domain solutions",
-      "State the answer"
+      "Verificar se os argumentos permanecem positivos",
+      "Rejeitar soluções fora do domínio",
+      "Enunciar a resposta"
     ]
   }
 ]

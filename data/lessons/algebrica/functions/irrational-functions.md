@@ -1,120 +1,120 @@
-## Definition
+## Definição
 
-An irrational function is an algebraic function defined by an expression that, after simplification, contains the independent variable under a radical of index greater than one. A rational power with a non-integer exponent can denote a radical, but the equivalence depends on the domain conventions for negative bases. A basic form is a root applied to a rational expression:
+Uma função irracional é uma função algébrica definida por uma expressão que, após simplificação, contém a variável independente sob um radical de índice maior que um. Uma potência racional com expoente não inteiro pode denotar um radical, mas a equivalência depende das convenções de domínio para bases negativas. Uma forma básica é uma raiz aplicada a uma expressão racional:
 
 $$y = \sqrt[n]{f(x)} = f(x)^{1/n} \qquad n \in \mathbb{N}, \ n \geq 2$$
 
-The radicand $f$ is a rational function. More general irrational functions combine rational functions with finitely many root extractions and retain at least one radical containing the variable after simplification. The remaining sections focus on the basic form $\sqrt[n]{f(x)}.$ The following formulas define irrational functions:
+O radicando $f$ é uma função racional. Funções irracionais mais gerais combinam funções racionais com um número finito de extrações de raízes e mantêm pelo menos um radical contendo a variável após a simplificação. As seções seguintes focam na forma básica $\sqrt[n]{f(x)}.$ As fórmulas a seguir definem funções irracionais:
 
 $$y = \sqrt{x^2 - 4} \qquad y = \sqrt[3]{\frac{x + 1}{x}} \qquad y = \sqrt[5]{x^3}$$
 
-Whether a function is irrational depends on where the variable occurs after simplification, not on the numbers in the formula. The function $y = \sqrt{2}x + 1$ is a degree-one polynomial with an irrational coefficient, while $y = \sqrt{5}$ is constant. In both cases the variable remains outside every radical.
+Se uma função é irracional depende de onde a variável ocorre após a simplificação, não dos números na fórmula. A função $y = \sqrt{2}x + 1$ é um polinômio de grau um com coeficiente irracional, enquanto $y = \sqrt{5}$ é constante. Em ambos os casos, a variável permanece fora de todos os radicais.
 
-> A radical may disappear upon simplification. Since $\sqrt{x^2} = |x|$ for every real $x,$ the formula $y = \sqrt{x^2}$ defines the absolute value rather than an irrational function.
+> Um radical pode desaparecer após a simplificação. Como $\sqrt{x^2} = |x|$ para todo $x$ real, a fórmula $y = \sqrt{x^2}$ define o valor absoluto em vez de uma função irracional.
 
-## Irrational and algebraic functions
+## Funções irracionais e algébricas
 
-Every function of the form $\sqrt[n]{f(x)}$ with $f$ rational is algebraic, which means that it satisfies a polynomial equation in two variables. For $y = \sqrt{x},$ squaring both sides gives:
+Toda função da forma $\sqrt[n]{f(x)}$ com $f$ racional é algébrica, o que significa que satisfaz uma equação polinomial em duas variáveis. Para $y = \sqrt{x},$ elevar ambos os lados ao quadrado dá:
 
 $$y^2 - x = 0$$
 
-For $y = \sqrt[3]{(x + 1)/x},$ cubing both sides gives $xy^3 - x - 1 = 0.$ Rational functions are also algebraic because $y = P(x)/Q(x)$ satisfies $Q(x)y - P(x) = 0.$ Every irrational function is also algebraic, but its simplified expression is not a rational expression.
+Para $y = \sqrt[3]{(x + 1)/x},$ elevar ambos os lados ao cubo dá $xy^3 - x - 1 = 0.$ Funções racionais também são algébricas porque $y = P(x)/Q(x)$ satisfaz $Q(x)y - P(x) = 0.$ Toda função irracional também é algébrica, mas sua expressão simplificada não é uma expressão racional.
 
-Irrational functions do not exhaust the non-rational algebraic functions. Some non-rational algebraic functions cannot be obtained from rational functions through finitely many arithmetic operations and root extractions, even though they satisfy a polynomial equation $P(x, y) = 0.$ Irrational functions therefore form a proper subclass of the algebraic functions.
+As funções irracionais não esgotam as funções algébricas não racionais. Algumas funções algébricas não racionais não podem ser obtidas a partir de funções racionais por meio de um número finito de operações aritméticas e extrações de raízes, embora satisfaçam uma equação polinomial $P(x, y) = 0.$ As funções irracionais, portanto, formam uma subclasse própria das funções algébricas.
 
-## Domain
+## Domínio
 
-The domain depends on the parity of the index. When $n$ is odd, every real number has exactly one real $n$-th root, and the radical imposes no condition:
+O domínio depende da paridade do índice. Quando $n$ é ímpar, todo número real tem exatamente uma raiz $n$-ésima real, e o radical não impõe condição alguma:
 
-$$D = \mathrm{dom}(f) \qquad (n \ \text{odd})$$
+$$D = \mathrm{dom}(f) \qquad (n \ \text{ímpar})$$
 
-When $n$ is even, the root is defined only for non-negative radicands, which restricts the domain to the set where $f$ is non-negative:
+Quando $n$ é par, a raiz é definida apenas para radicandos não negativos, o que restringe o domínio ao conjunto onde $f$ é não negativa:
 
 $$D = \{\ x \in \mathrm{dom}(f) \mid f(x) \geq 0 \ \}$$
 
-Determining the domain of an even-index radical therefore amounts to solving $f(x) \geq 0,$ usually through a sign analysis of the radicand. Consider the function
+Determinar o domínio de um radical de índice par equivale, portanto, a resolver $f(x) \geq 0,$ geralmente por meio de uma análise de sinais do radicando. Considere a função
 
 $$y = \sqrt{\frac{x - 3}{x + 1}}$$
 
-The radicand is a ratio of two first-degree polynomials and is undefined at $x = -1.$ The quotient is positive when the numerator and denominator have the same sign, namely for $x < -1$ and $x > 3,$ and it vanishes at $x = 3.$ The function therefore has domain:
+O radicando é uma razão de dois polinômios do primeiro grau e é indefinido em $x = -1.$ O quociente é positivo quando o numerador e o denominador têm o mesmo sinal, ou seja, para $x < -1$ e $x > 3,$ e se anula em $x = 3.$ A função, portanto, tem domínio:
 
 $$(-\infty, -1) \cup 3, +\infty)$$
 
-If an even-index radical is in a denominator, its radicand must be strictly positive. If an odd-index radical is in a denominator, its radicand must be nonzero. If the radicand contains a fraction or another root, the [domain is the intersection of the conditions imposed by the inner expressions and the outer radical.
+Se um radical de índice par está em um denominador, seu radicando deve ser estritamente positivo. Se um radical de índice ímpar está em um denominador, seu radicando deve ser não nulo. Se o radicando contém uma fração ou outra raiz, o [domínio é a interseção das condições impostas pelas expressões internas e pelo radical externo.
 
-The parity of the index also determines the sign of the values. An even root is non-negative, so $\sqrt[n]{f(x)} \geq 0$ throughout the domain and its graph never crosses below the $x$-axis. An odd root has the same sign as the radicand, so the function is positive, negative, or zero exactly where $f$ is.
+A paridade do índice também determina o sinal dos valores. Uma raiz de índice par é não negativa, então $\sqrt[n]{f(x)} \geq 0$ em todo o domínio e seu gráfico nunca cruza abaixo do eixo $x$. Uma raiz de índice ímpar tem o mesmo sinal do radicando, então a função é positiva, negativa ou nula exatamente onde $f$ é.
 
-## The square root function
+## A função raiz quadrada
 
-The simplest irrational function is $y = \sqrt{x},$ with domain and range both equal to $0, +\infty).$ It is the [inverse of $x \mapsto x^2$ on $0, +\infty),$ where squaring is injective. Its graph is the reflection of the right half of the [parabola $y = x^2$ across the line $y = x.$
+A função irracional mais simples é $y = \sqrt{x},$ com domínio e imagem ambos iguais a $0, +\infty).$ Ela é a [inversa de $x \mapsto x^2$ em $0, +\infty),$ onde elevar ao quadrado é injetora. Seu gráfico é a reflexão da metade direita da [parábola $y = x^2$ em relação à reta $y = x.$
 
 ![](/diagrams/algebrica/irrational-functions-1.svg)
 
-The function is strictly increasing because $0 \leq x_1 < x_2$ implies $\sqrt{x_1} < \sqrt{x_2}.$ On $(0, +\infty),$ its first two derivatives are:
+A função é estritamente crescente porque $0 \leq x_1 < x_2$ implica $\sqrt{x_1} < \sqrt{x_2}.$ Em $(0, +\infty),$ suas duas primeiras derivadas são:
 
 $$y' = \frac{1}{2\sqrt{x}} \qquad y'' = -\frac{1}{4x^{3/2}}$$
 
-The negative second derivative shows that the graph is concave on $(0, +\infty),$ while the first derivative tends to zero as $x \to +\infty.$ As $x \to 0^+,$ $y' \to +\infty,$ so the graph has a vertical half-tangent at the origin. The function is continuous at 0 but not differentiable there, so the origin is a point of non-differentiability.
+A segunda derivada negativa mostra que o gráfico é côncavo em $(0, +\infty),$ enquanto a primeira derivada tende a zero quando $x \to +\infty.$ Quando $x \to 0^+,$ $y' \to +\infty,$ então o gráfico tem uma semirreta tangente vertical na origem. A função é contínua em 0, mas não é diferenciável ali, então a origem é um ponto de não diferenciabilidade.
 
-As $x \to +\infty,$ the square root tends to $+\infty,$ while $\sqrt{x}/x$ tends to zero. Hence the graph has neither a horizontal nor an oblique asymptote.
+Quando $x \to +\infty,$ a raiz quadrada tende a $+\infty,$ enquanto $\sqrt{x}/x$ tende a zero. Logo, o gráfico não tem assíntota horizontal nem oblíqua.
 
-## Roots of odd index
+## Raízes de índice ímpar
 
-The cube root $y = \sqrt[3]{x}$ is defined on all of $\mathbb{R}$ and takes every real value. It is the inverse of $x \mapsto x^3$ on the whole line. It is also an odd function and is strictly increasing. For $x \neq 0,$ its first two derivatives are:
+A raiz cúbica $y = \sqrt[3]{x}$ é definida em todo o $\mathbb{R}$ e assume todos os valores reais. Ela é a inversa de $x \mapsto x^3$ em toda a reta. Ela também é uma função ímpar e é estritamente crescente. Para $x \neq 0,$ suas duas primeiras derivadas são:
 
 $$y' = \frac{1}{3\sqrt[3]{x^2}} \qquad y'' = -\frac{2}{9\sqrt[3]{x^5}}$$
 
-The first derivative is positive for $x \neq 0$ and tends to $+\infty$ as $x \to 0,$ so the graph has a vertical tangent at the origin. The second derivative is positive for $x < 0$ and negative for $x > 0.$ Thus the curve is convex on the negative half-line and concave on the positive half-line, and the origin is an inflection point.
+A primeira derivada é positiva para $x \neq 0$ e tende a $+\infty$ quando $x \to 0,$ então o gráfico tem uma tangente vertical na origem. A segunda derivada é positiva para $x < 0$ e negativa para $x > 0.$ Assim, a curva é convexa na semirreta negativa e côncava na semirreta positiva, e a origem é um ponto de inflexão.
 
-The function $y = \sqrt[3]{x^2}$ has the same domain but behaves differently at the origin. It equals $|x|^{2/3}$ and is even. For $x \neq 0,$ its derivative is:
+A função $y = \sqrt[3]{x^2}$ tem o mesmo domínio, mas se comporta de maneira diferente na origem. Ela é igual a $|x|^{2/3}$ e é par. Para $x \neq 0,$ sua derivada é:
 
 $$y' = \frac{2}{3\sqrt[3]{x}}$$
 
-This derivative tends to $-\infty$ as $x \to 0^-$ and to $+\infty$ as $x \to 0^+.$ The graph has a cusp at the origin, with two oppositely directed vertical half-tangents. The function attains its minimum value 0 there.
+Essa derivada tende a $-\infty$ quando $x \to 0^-$ e a $+\infty$ quando $x \to 0^+.$ O gráfico tem uma cúspide na origem, com duas semirretas tangentes verticais em sentidos opostos. A função atinge seu valor mínimo 0 ali.
 
 ![](/diagrams/algebrica/irrational-functions-2.svg)
 
-## Fractional exponents and reduction of the index
+## Expoentes fracionários e redução do índice
 
-For positive integers $p$ and $q,$ with $q \geq 2,$ the notations $\sqrt[q]{x^p}$ and $x^{p/q}$ agree for $x \geq 0.$ For $x < 0,$ write $p/q = r/s$ in lowest terms. The power function with exponent $p/q$ takes the value $\sqrt[s]{x^r}$ when $s$ is odd; if $s$ is even, it is not defined at $x.$
+Para inteiros positivos $p$ e $q,$ com $q \geq 2,$ as notações $\sqrt[q]{x^p}$ e $x^{p/q}$ coincidem para $x \geq 0.$ Para $x < 0,$ escreva $p/q = r/s$ na forma irredutível. A função potência com expoente $p/q$ assume o valor $\sqrt[s]{x^r}$ quando $s$ é ímpar; se $s$ é par, ela não é definida em $x.$
 
-The reduction of a radical to a smaller index requires the same care. For positive integers $m,$ $n,$ and $k,$ with $n \geq 2,$ the rules for powers give the following identity when $x \geq 0:$
+A redução de um radical a um índice menor exige o mesmo cuidado. Para inteiros positivos $m,$ $n,$ e $k,$ com $n \geq 2,$ as regras para potências dão a seguinte identidade quando $x \geq 0:$
 
 $$\sqrt[nk]{x^{mk}} = \sqrt[n]{x^m}$$
 
-Canceling the common factor in the index and exponent for negative $x$ can change the domain or the values. The function $y = \sqrt[4]{x^2}$ is defined for every real $x$ and equals $\sqrt{|x|},$ whereas canceling the factor 2 gives $\sqrt{x},$ which is defined only for $x \geq 0.$ The expressions agree for $x \geq 0,$ while only the original expression is defined for $x < 0.$
+Cancelar o fator comum no índice e no expoente para $x$ negativo pode alterar o domínio ou os valores. A função $y = \sqrt[4]{x^2}$ é definida para todo $x$ real e é igual a $\sqrt{|x|},$ enquanto cancelar o fator 2 dá $\sqrt{x},$ que é definida apenas para $x \geq 0.$ As expressões coincidem para $x \geq 0,$ enquanto apenas a expressão original é definida para $x < 0.$
 
-> Simplifying a radical is legitimate only after determining the domain of the original expression. A reduced expression may have a different natural domain or different values at negative inputs. The original domain must be retained, and the reduced form may be used only where the two expressions agree.
+> Simplificar um radical só é legítimo após determinar o domínio da expressão original. Uma expressão reduzida pode ter um domínio natural diferente ou valores diferentes em entradas negativas. O domínio original deve ser mantido, e a forma reduzida pode ser usada apenas onde as duas expressões coincidem.
 
-## Continuity and differentiability
+## Continuidade e diferenciabilidade
 
-For every index $n$ the map $t \mapsto \sqrt[n]{t}$ is continuous on its domain. Since rational functions are continuous wherever they are defined, the composition $x \mapsto \sqrt[n]{f(x)}$ is continuous throughout its domain.
+Para todo índice $n$ a aplicação $t \mapsto \sqrt[n]{t}$ é contínua em seu domínio. Como funções racionais são contínuas onde quer que sejam definidas, a composição $x \mapsto \sqrt[n]{f(x)}$ é contínua em todo o seu domínio.
 
-The chain rule gives the general derivative formula:
+A regra da cadeia dá a fórmula geral da derivada:
 
 $$\frac{d}{dx}\sqrt[n]{f(x)} = \frac{f'(x)}{n\sqrt[n]{f(x)^{n-1}}}$$
 
-This formula is valid at the points where $f$ is differentiable and $f(x) \neq 0.$ At a zero of the radicand it is undefined, and differentiability requires a separate analysis. If $f(x_0) = 0$ and $f'(x_0) \neq 0,$ the difference quotient is unbounded. The graph has a vertical tangent when $n$ is odd. When $n$ is even, only one side of $x_0$ belongs to the domain and the graph has a vertical half-tangent.
+Essa fórmula é válida nos pontos onde $f$ é diferenciável e $f(x) \neq 0.$ Em um zero do radicando ela é indefinida, e a diferenciabilidade exige uma análise separada. Se $f(x_0) = 0$ e $f'(x_0) \neq 0,$ o quociente de diferenças é ilimitado. O gráfico tem uma tangente vertical quando $n$ é ímpar. Quando $n$ é par, apenas um lado de $x_0$ pertence ao domínio e o gráfico tem uma semirreta tangente vertical.
 
-## Monotonicity and extrema
+## Monotonicidade e extremos
 
-The map $t \mapsto \sqrt[n]{t}$ is strictly increasing on its domain. On each interval contained in the domain, $\sqrt[n]{f(x)}$ has the same monotonicity as $f$ and reaches its maximum and minimum at the same points. Its monotonicity can thus be determined from the radicand, which is a rational function and is often easier to analyze.
+A aplicação $t \mapsto \sqrt[n]{t}$ é estritamente crescente em seu domínio. Em cada intervalo contido no domínio, $\sqrt[n]{f(x)}$ tem a mesma monotonicidade que $f$ e atinge seu máximo e mínimo nos mesmos pontos. Sua monotonicidade pode, assim, ser determinada a partir do radicando, que é uma função racional e costuma ser mais fácil de analisar.
 
-Concavity is not inherited in the same way. The radicand $x$ is affine on $0, +\infty),$ so it is both convex and concave, while its square root is strictly concave. The radicand $x^2 + 1$ is convex, and $\sqrt{x^2 + 1}$ is convex as well, since its second derivative equals $(x^2 + 1)^{-3/2}.$ The sign of the second derivative must be computed case by case.
+A concavidade não é herdada da mesma forma. O radicando $x$ é afim em $0, +\infty),$ então é tanto convexo quanto côncavo, enquanto sua raiz quadrada é estritamente côncava. O radicando $x^2 + 1$ é convexo, e $\sqrt{x^2 + 1}$ também é convexo, já que sua segunda derivada é igual a $(x^2 + 1)^{-3/2}.$ O sinal da segunda derivada deve ser calculado caso a caso.
 
-## Asymptotes
+## Assíntotas
 
-Irrational functions can have vertical, horizontal, and oblique [asymptotes. For a function of the basic form, a vertical asymptote occurs at a finite boundary point where the radicand tends to an infinite value. When the index is even, the radicand must tend to $+\infty;$ when it is odd, the radicand may tend to either $+\infty$ or $-\infty.$ If the radicand tends to a finite limit $L$ as $x \to +\infty$ or $x \to -\infty,$ the function tends to $\sqrt[n]{L}$ and has the horizontal asymptote $y = \sqrt[n]{L}.$ For even $n,$ this requires $L \geq 0,$ while for odd $n,$ any real $L$ is admissible.
+Funções irracionais podem ter [assíntotas verticais, horizontais e oblíquas. Para uma função da forma básica, uma assíntota vertical ocorre em um ponto de fronteira finito onde o radicando tende a um valor infinito. Quando o índice é par, o radicando deve tender a $+\infty;$ quando é ímpar, o radicando pode tender a $+\infty$ ou a $-\infty.$ Se o radicando tende a um limite finito $L$ quando $x \to +\infty$ ou $x \to -\infty,$ a função tende a $\sqrt[n]{L}$ e tem a assíntota horizontal $y = \sqrt[n]{L}.$ Para $n$ par, isso exige $L \geq 0,$ enquanto para $n$ ímpar, qualquer $L$ real é admissível.
 
-Square roots of quadratic polynomials can have oblique asymptotes. For $a > 0,$ consider the function:
+Raízes quadradas de polinômios do segundo grau podem ter assíntotas oblíquas. Para $a > 0,$ considere a função:
 
 $$y = \sqrt{ax^2 + bx + c}$$
 
-Its two oblique asymptotes are:
+Suas duas assíntotas oblíquas são:
 
 $$y = \pm\sqrt{a}\left(x + \frac{b}{2a}\right)$$
 
-The line with the positive sign is approached as $x \to +\infty,$ and the line with the negative sign is approached as $x \to -\infty.$ The simplest example is $y = \sqrt{x^2 + 1},$ whose asymptotes are the bisectors $y = x$ and $y = -x.$ The first asymptote follows by rationalizing the difference with its conjugate.
+A reta com o sinal positivo é aproximada quando $x \to +\infty,$ e a reta com o sinal negativo é aproximada quando $x \to -\infty.$ O exemplo mais simples é $y = \sqrt{x^2 + 1},$ cujas assíntotas são as bissetrizes $y = x$ e $y = -x.$ A primeira assíntota segue racionalizando a diferença com seu conjugado.
 
 $$
 \begin{align}
@@ -123,69 +123,69 @@ $$
 \end{align}
 $$
 
-The denominator tends to $+\infty$ as $x \to +\infty,$ so the difference tends to 0 and the line $y = x$ is an asymptote. Replacing $x$ by $-x$ gives the asymptote $y = -x$ as $x \to -\infty.$
+O denominador tende a $+\infty$ quando $x \to +\infty,$ então a diferença tende a 0 e a reta $y = x$ é uma assíntota. Substituindo $x$ por $-x$ obtém-se a assíntota $y = -x$ quando $x \to -\infty.$
 
 ![](/diagrams/algebrica/irrational-functions-3.svg)
 
-## Example 1
+## Exemplo 1
 
-We study the function:
+Estudamos a função:
 
 $$f(x) = \sqrt{\frac{x - 1}{x + 2}}$$
 
-The index is even, so the radicand must be non-negative and the denominator must not vanish. The quotient $(x - 1)/(x + 2)$ is positive when the numerator and denominator have the same sign, and it is zero at $x = 1.$ The domain is:
+O índice é par, então o radicando deve ser não negativo e o denominador não pode se anular. O quociente $(x - 1)/(x + 2)$ é positivo quando o numerador e o denominador têm o mesmo sinal, e é zero em $x = 1.$ O domínio é:
 
 $$D = (-\infty, -2) \cup 1, +\infty)$$
 
-The point $x = -2$ is excluded because the radicand is undefined there, while $x = 1$ belongs to the domain and gives $f(1) = 0,$ the only zero of the function.
+O ponto $x = -2$ é excluído porque o radicando é indefinido ali, enquanto $x = 1$ pertence ao domínio e dá $f(1) = 0,$ o único zero da função.
 
 - - -
 
-As $x \to \pm\infty,$ the radicand tends to 1. Both limits are:
+Quando $x \to \pm\infty,$ o radicando tende a 1. Ambos os limites são:
 
 $$\lim_{x \to \pm\infty} f(x) = 1$$
 
-Hence the line $y = 1$ is a horizontal asymptote in both directions. As $x \to -2^-,$ the numerator tends to $-3$ and the denominator tends to 0 through negative values, so the radicand tends to $+\infty.$ The corresponding one-sided limit is
+Logo, a reta $y = 1$ é uma assíntota horizontal em ambas as direções. Quando $x \to -2^-,$ o numerador tende a $-3$ e o denominador tende a 0 por valores negativos, então o radicando tende a $+\infty.$ O limite lateral correspondente é
 
 $$\lim_{x \to -2^-} f(x) = +\infty$$
 
-Thus $x = -2$ is a vertical asymptote.
+Assim, $x = -2$ é uma assíntota vertical.
 
 - - -
 
-To determine monotonicity, we differentiate the radicand $g(x) = (x - 1)/(x + 2)$ with the [quotient rule.
+Para determinar a monotonicidade, derivamos o radicando $g(x) = (x - 1)/(x + 2)$ com a [regra do quociente.
 
 $$g'(x) = \frac{(x + 2) - (x - 1)}{(x + 2)^2} = \frac{3}{(x + 2)^2}$$
 
-The derivative of $g$ is positive at every point of the domain, so $g$ increases on each of the two intervals. Since the square-root function is strictly increasing, $f$ has the same monotonicity. The derivative of $f$ is:
+A derivada de $g$ é positiva em todo ponto do domínio, então $g$ cresce em cada um dos dois intervalos. Como a função raiz quadrada é estritamente crescente, $f$ tem a mesma monotonicidade. A derivada de $f$ é:
 
 $$f'(x) = \frac{g'(x)}{2\sqrt{g(x)}} = \frac{3}{2(x + 2)^2}\sqrt{\frac{x + 2}{x - 1}}$$
 
-This derivative is positive wherever it is defined. As $x \to 1^+,$ the radicand tends to zero and $f'(x) \to +\infty,$ so the graph has a vertical half-tangent at the endpoint $(1, 0).$
+Essa derivada é positiva onde quer que seja definida. Quando $x \to 1^+,$ o radicando tende a zero e $f'(x) \to +\infty,$ então o gráfico tem uma semirreta tangente vertical no ponto extremo $(1, 0).$
 
 - - -
 
-The function $f$ increases from 1 to $+\infty$ on $(-\infty, -2)$ and from 0 to 1 on $1, +\infty),$ without attaining the value 1 on either interval. Its range is:
+A função $f$ cresce de 1 a $+\infty$ em $(-\infty, -2)$ e de 0 a 1 em $1, +\infty),$ sem atingir o valor 1 em nenhum dos intervalos. Sua imagem é:
 
 $$[0, 1) \cup (1, +\infty)$$
 
-![The domain is $(-\infty, -2) \cup [1, +\infty)$. The function increases on each interval and approaches the horizontal asymptote $y = 1$ in both directions.](/diagrams/algebrica/irrational-functions-4.svg)
+![O domínio é $(-\infty, -2) \cup [1, +\infty)$. A função cresce em cada intervalo e se aproxima da assíntota horizontal $y = 1$ em ambas as direções.](/diagrams/algebrica/irrational-functions-4.svg)
 
-## Example 2
+## Exemplo 2
 
-We study the function:
+Estudamos a função:
 
 $$f(x) = \sqrt{x^2 - 4x}$$
 
-The radicand factors as $x(x - 4)$ and is non-negative for $x \leq 0$ or $x \geq 4.$ Thus the domain is:
+O radicando fatora como $x(x - 4)$ e é não negativo para $x \leq 0$ ou $x \geq 4.$ Assim, o domínio é:
 
 $$D = (-\infty, 0] \cup 4, +\infty)$$
 
-The function vanishes at $x = 0$ and $x = 4.$ On the excluded interval $(0, 4)$ the radicand is negative, so its square root is not a [real number.
+A função se anula em $x = 0$ e $x = 4.$ No intervalo excluído $(0, 4)$ o radicando é negativo, então sua raiz quadrada não é um [número real.
 
 - - -
 
-The radicand is a second-degree polynomial with $a = 1$ and $b = -4,$ so the asymptote formula gives the lines $y = x - 2$ and $y = -(x - 2).$ For the branch on the right, rationalizing the difference gives:
+O radicando é um polinômio do segundo grau com $a = 1$ e $b = -4,$ então a fórmula da assíntota dá as retas $y = x - 2$ e $y = -(x - 2).$ Para o ramo da direita, racionalizar a diferença dá:
 
 $$
 \begin{align}
@@ -194,18 +194,18 @@ $$
 \end{align}
 $$
 
-The last expression tends to 0 as $x \to +\infty.$ The corresponding computation on the left branch confirms the asymptote $y = -(x - 2).$
+A última expressão tende a 0 quando $x \to +\infty.$ O cálculo correspondente no ramo da esquerda confirma a assíntota $y = -(x - 2).$
 
 - - -
 
-The derivative is:
+A derivada é:
 
 $$f'(x) = \frac{2x - 4}{2\sqrt{x^2 - 4x}} = \frac{x - 2}{\sqrt{x^2 - 4x}}$$
 
-The numerator is negative on $(-\infty, 0),$ so the function decreases there. It is positive on $(4, +\infty),$ so the function increases there. The derivative tends to $-\infty$ as $x \to 0^-$ and to $+\infty$ as $x \to 4^+,$ so the graph meets the $x$-axis with a vertical half-tangent at each endpoint. The function attains its minimum value 0 at both endpoints, and its range is $0, +\infty).$
+O numerador é negativo em $(-\infty, 0),$ então a função decresce ali. Ele é positivo em $(4, +\infty),$ então a função cresce ali. A derivada tende a $-\infty$ quando $x \to 0^-$ e a $+\infty$ quando $x \to 4^+,$ então o gráfico encontra o eixo $x$ com uma semirreta tangente vertical em cada ponto extremo. A função atinge seu valor mínimo 0 em ambos os pontos extremos, e sua imagem é $0, +\infty).$
 
-## Irrational functions in equations and inequalities
+## Funções irracionais em equações e inequações
 
-Equations and inequalities containing irrational functions require care when a radical is removed by raising both sides to a power. For even $n,$ this operation is not reversible. Although $u = v$ implies $u^n = v^n,$ the converse holds only when $u$ and $v$ have the same sign. The transformed equation may therefore have solutions that do not satisfy the original equation.
+Equações e inequações contendo funções irracionais exigem cuidado quando um radical é eliminado elevando ambos os lados a uma potência. Para $n$ par, essa operação não é reversível. Embora $u = v$ implique $u^n = v^n,$ a recíproca vale apenas quando $u$ e $v$ têm o mesmo sinal. A equação transformada pode, portanto, ter soluções que não satisfazem a equação original.
 
-Before raising both sides to a power, one must record the domain and sign conditions. Each candidate must then be tested in the original equation. Detailed procedures are given in [irrational equations and irrational inequalities, while loss of roots describes the effects of non-equivalent transformations.
+Antes de elevar ambos os lados a uma potência, deve-se registrar o domínio e as condições de sinal. Cada candidato deve então ser testado na equação original. Procedimentos detalhados são dados em [equações irracionais e inequações irracionais, enquanto perda de raízes descreve os efeitos de transformações não equivalentes.

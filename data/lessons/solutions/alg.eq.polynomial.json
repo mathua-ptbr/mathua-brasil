@@ -1,15 +1,15 @@
 {
   "concept": "alg.eq.polynomial",
-  "setup": "You are solving [[q]] = 0.",
+  "setup": "Você está resolvendo [[q]] = 0.",
   "steps": [
     {
       "fact": "r1",
-      "say": "Factor into two brackets and set each to zero, since a product is zero only when a factor is."
+      "say": "Fatore em dois parênteses e iguale cada um a zero, pois um produto é zero somente quando um dos fatores é zero."
     },
     {
       "fact": "r2",
-      "say": "That gives x = [[r1]] or x = [[r2]]."
+      "say": "Isso dá x = [[r1]] ou x = [[r2]]."
     }
   ],
-  "answer": "So the solutions are [[r1]] and [[r2]]."
+  "answer": "Portanto, as soluções são [[r1]] e [[r2]]."
 }

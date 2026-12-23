@@ -1,23 +1,23 @@
 {
   "concept": "alg.poly.foil",
-  "setup": "You are multiplying ([[a]]x + [[b]]) by ([[c]]x + [[d]]).",
+  "setup": "Você está multiplicando ([[a]]x + [[b]]) por ([[c]]x + [[d]]).",
   "steps": [
     {
       "fact": "ac",
-      "say": "FOIL is just distributing four times, and the initials name the order: First (outer × outer) gives [[ac]]x²."
+      "say": "O FOIL é apenas distribuir quatro vezes, e as iniciais nomeiam a ordem: First (primeiro × primeiro) dá [[ac]]x²."
     },
     {
       "fact": "ad",
-      "say": "Outer × inner gives [[ad]]x; inner × outer gives [[bc]]x."
+      "say": "Outer × inner (externo × interno) dá [[ad]]x; inner × outer (interno × externo) dá [[bc]]x."
     },
     {
       "fact": "bd",
-      "say": "Last, inner × inner, gives the constant [[bd]]."
+      "say": "Last (último × último), interno × interno, dá a constante [[bd]]."
     },
     {
       "fact": "mid",
-      "say": "The two x terms share the same power, so they combine: [[ad]] + [[bc]] = [[mid]]."
+      "say": "Os dois termos com x têm a mesma potência, então eles se combinam: [[ad]] + [[bc]] = [[mid]]."
     }
   ],
-  "answer": "So the product is [[ac]]x² + [[mid]]x + [[bd]]."
+  "answer": "Então o produto é [[ac]]x² + [[mid]]x + [[bd]]."
 }

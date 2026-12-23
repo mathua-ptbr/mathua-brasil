@@ -1,15 +1,15 @@
 {
   "concept": "alg.eq.logarithmic",
-  "setup": "You are solving log base [[base]] of x = [[e]].",
+  "setup": "Você está resolvendo log de base [[base]] de x = [[e]].",
   "steps": [
     {
       "fact": "v",
-      "say": "A logarithm equation is an exponent equation in disguise: \"log base [[base]] of x = [[e]]\" says the same thing as \"[[base]] raised to [[e]] gives x\", so x = [[base]]^[[e]]."
+      "say": "Uma equação logarítmica é uma equação exponencial disfarçada: \"log de base [[base]] de x = [[e]]\" diz a mesma coisa que \"[[base]] elevado a [[e]] dá x\", então x = [[base]]^[[e]]."
     },
     {
       "fact": "v",
-      "say": "That evaluates to [[v]]."
+      "say": "Isso resulta em [[v]]."
     }
   ],
-  "answer": "So x = [[v]]."
+  "answer": "Portanto, x = [[v]]."
 }

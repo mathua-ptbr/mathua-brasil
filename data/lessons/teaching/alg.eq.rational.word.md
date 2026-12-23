@@ -1,13 +1,13 @@
-# Rational Equation Word Problems
+# Problemas com Equações Racionais
 
-## Setting Up the Equation
+## Montando a Equação
 
-Rational equation word problems describe situations with rates, shared work, or proportions. The first step is to name the unknown and write the quantities that depend on it. A work problem might say one machine finishes a job in x hours and another in x + 3 hours, so their rates are 1/x and 1/(x + 3) jobs per hour. The equation comes from adding rates or from equating a combined rate to a total time.
+Problemas com equações racionais descrevem situações com taxas, trabalho compartilhado ou proporções. O primeiro passo é nomear a incógnita e escrever as quantidades que dependem dela. Um problema de trabalho pode dizer que uma máquina termina uma tarefa em x horas e outra em x + 3 horas, então suas taxas são 1/x e 1/(x + 3) tarefas por hora. A equação vem da soma das taxas ou da igualdade entre uma taxa combinada e um tempo total.
 
-## Solving the Equation
+## Resolvendo a Equação
 
-After the equation is set, multiply every term by the least common denominator to clear the fractions. The result is usually a polynomial equation, often linear or quadratic. Solving it gives candidate values, but the original equation is undefined wherever a denominator is zero, so any candidate that makes a denominator zero must be rejected even if it satisfies the cleared equation.
+Depois que a equação é montada, multiplique cada termo pelo menor denominador comum para eliminar as frações. O resultado geralmente é uma equação polinomial, muitas vezes do 1º ou do 2º grau. Resolvê-la fornece valores candidatos, mas a equação original é indefinida onde quer que um denominador seja zero, então qualquer candidato que torne um denominador zero deve ser rejeitado, mesmo que satisfaça a equação sem os denominadores.
 
-## Checking the Answer
+## Verificando a Resposta
 
-Interpreting the answer is part of the work. A negative time or a negative rate usually means the setup has the wrong sign or that the situation is impossible. A rate answer should be stated with units, and a time answer should be checked against the story: if two people work together, the combined time must be less than either individual time. Writing the check as a sentence catches both algebraic and modelling errors.
+Interpretar a resposta faz parte do trabalho. Um tempo negativo ou uma taxa negativa geralmente significa que a montagem tem o sinal errado ou que a situação é impossível. Uma resposta de taxa deve ser apresentada com unidades, e uma resposta de tempo deve ser conferida com a história: se duas pessoas trabalham juntas, o tempo combinado deve ser menor que o tempo de cada uma individualmente. Escrever a verificação como uma frase captura tanto erros algébricos quanto erros de modelagem.

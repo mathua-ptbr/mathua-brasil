@@ -1,15 +1,15 @@
-# Solving Logarithmic Models
+# Resolvendo Modelos Logarítmicos
 
-**Logarithmic model:** an equation in which the unknown sits inside a logarithm; it is solved by rewriting the logarithm as the exponent that produces the given value.
+**Modelo logarítmico:** uma equação na qual a incógnita está dentro de um logaritmo; ela é resolvida reescrevendo o logaritmo como o expoente que produz o valor dado.
 
-## Rewriting the equation
+## Reescrevendo a equação
 
-An equation that says the logarithm of an unknown to a given base equals a given number can be rewritten in exponential form: the base raised to that number equals the unknown. This is the definition of the logarithm read backwards, and it turns an equation about a logarithm into a single power. The rewrite is valid for every positive base other than one, and the unknown comes out already isolated.
+Uma equação que diz que o logaritmo de uma incógnita em uma dada base é igual a um dado número pode ser reescrita na forma exponencial: a base elevada a esse número é igual à incógnita. Essa é a definição do logaritmo lida ao contrário, e transforma uma equação sobre um logaritmo em uma única potência. A reescrita é válida para toda base positiva diferente de um, e a incógnita já sai isolada.
 
-## Checking the domain
+## Verificando o domínio
 
-Only positive inputs have logarithms, so any solution of a logarithmic equation must be positive, and a candidate that is zero or negative is rejected even if the algebra produced it. When logarithms appear on both sides, combining them can introduce restrictions that the original equation did not show, so the domain is checked against the original form rather than the rewritten one. This is the same discipline that catches extraneous roots in radical equations.
+Apenas entradas positivas têm logaritmos, então qualquer solução de uma equação logarítmica deve ser positiva, e um candidato que seja zero ou negativo é rejeitado mesmo que a álgebra o tenha produzido. Quando logaritmos aparecem em ambos os lados, combiná-los pode introduzir restrições que a equação original não mostrava, então o domínio é verificado na forma original, e não na forma reescrita. Essa é a mesma disciplina que detecta raízes estranhas em equações com radicais.
 
-## Applications
+## Aplicações
 
-Logarithmic models describe the time for a decaying quantity to reach a target, the acidity measured on a scale of powers of ten, and the intensity of sound measured in ratios. Solving them always reduces to rewriting the logarithm as an exponent and dividing by the rate or the coefficient. The value found is a real quantity, so the units come from the model rather than from the logarithm, which is dimensionless.
+Modelos logarítmicos descrevem o tempo para uma quantidade em decaimento atingir um alvo, a acidez medida em uma escala de potências de dez e a intensidade do som medida em razões. Resolvê-los sempre se reduz a reescrever o logaritmo como um expoente e dividir pela taxa ou pelo coeficiente. O valor encontrado é uma quantidade real, então as unidades vêm do modelo, e não do logaritmo, que é adimensional.

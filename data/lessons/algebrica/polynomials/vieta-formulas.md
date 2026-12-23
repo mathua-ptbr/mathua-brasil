@@ -1,187 +1,187 @@
-# Vieta's Formulas
+# Fórmulas de Girard
 
 
-## Introduction
+## Introdução
 
-Given a polynomial equation with assigned roots, the coefficients are not free parameters and are determined, up to a multiplicative constant, by the roots themselves. The identities that explicitly relate the roots to the coefficients are known as Vieta’s formulas. They provide one of the simplest examples of how symmetric relationships between the roots are reflected in the coefficients of a polynomial.
+Dada uma equação polinomial com raízes atribuídas, os coeficientes não são parâmetros livres e ficam determinados, a menos de uma constante multiplicativa, pelas próprias raízes. As identidades que relacionam explicitamente as raízes aos coeficientes são conhecidas como fórmulas de Girard. Elas fornecem um dos exemplos mais simples de como relações simétricas entre as raízes se refletem nos coeficientes de um polinômio.
 
-The formulas can be stated in two equivalent ways. 
+As fórmulas podem ser enunciadas de duas maneiras equivalentes.
 
-+ From the perspective of solving an equation, they give the sum, the product, and a hierarchy of intermediate symmetric expressions of the roots, all in terms of the coefficients. 
-+ From the perspective of constructing a polynomial, they describe how to assemble the coefficients once the roots are fixed.
++ Do ponto de vista da resolução de uma equação, elas fornecem a soma, o produto e uma hierarquia de expressões simétricas intermediárias das raízes, todas em termos dos coeficientes.
++ Do ponto de vista da construção de um polinômio, elas descrevem como montar os coeficientes uma vez fixadas as raízes.
 
-## Quadratic case
+## Caso quadrático
 
-Consider the quadratic equation in standard form:
+Considere a equação do 2º grau na forma geral:
 
 \[
 ax^2 + bx + c = 0, \qquad a \neq 0
 \]
 
-If \(x_1\) and \(x_2\) denote its two roots in \(\mathbb{C}\), counted with multiplicity, the polynomial admits the factorisation \(a(x - x_1)(x - x_2)\). Expanding the product gives:
+Se \(x_1\) e \(x_2\) denotam suas duas raízes em \(\mathbb{C}\), contadas com multiplicidade, o polinômio admite a fatoração \(a(x - x_1)(x - x_2)\). Desenvolvendo o produto, obtemos:
 
 \[
-a(x - x_1)(x - x_2) = ax^2 - a(x_1 + x_2)\\,x + a\\,x_1 x_2
+a(x - x_1)(x - x_2) = ax^2 - a(x_1 + x_2)\,x + a\,x_1 x_2
 \]
 
-Equating the coefficients of \(x^2\), \(x\), and the constant term with those of \(ax^2 + bx + c\) yields Vieta's formulas in the quadratic case:
+Igualando os coeficientes de \(x^2\), de \(x\) e do termo constante aos de \(ax^2 + bx + c\), obtemos as fórmulas de Girard no caso quadrático:
 
 \[
 x_1 + x_2 = -\frac{b}{a}, \qquad x_1 x_2 = \frac{c}{a}
 \]
 
-These two identities encode all the information about the roots that can be read directly from the coefficients without solving the equation. They hold for every value of the discriminant, including the case in which the roots form a pair of complex conjugates.
+Essas duas identidades codificam toda a informação sobre as raízes que pode ser lida diretamente dos coeficientes sem resolver a equação. Elas valem para qualquer valor do discriminante, inclusive no caso em que as raízes formam um par de conjugados complexos.
 
-> The same identities can be derived from the quadratic formula by computing the sum and the product of the two expressions \(\frac{-b + \sqrt{\Delta}}{2a}\) and \(\frac{-b - \sqrt{\Delta}}{2a}\). The argument by factorisation is shorter and generalises to higher degrees with no modification.
+> As mesmas identidades podem ser obtidas a partir da fórmula de Bhaskara, calculando a soma e o produto das duas expressões \(\frac{-b + \sqrt{\Delta}}{2a}\) e \(\frac{-b - \sqrt{\Delta}}{2a}\). O argumento por fatoração é mais curto e se generaliza para graus mais altos sem nenhuma modificação.
 
-## General form
+## Forma geral
 
-The same reasoning applies, with no essential change, to a polynomial of arbitrary degree. Let \(p(x)\) be a polynomial of degree \(n\) with leading coefficient \(a_n \neq 0\):
+O mesmo raciocínio se aplica, sem mudança essencial, a um polinômio de grau arbitrário. Seja \(p(x)\) um polinômio de grau \(n\) com coeficiente líder \(a_n \neq 0\):
 
 \[
 p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_1 x + a_0
 \]
 
-By the fundamental theorem of algebra, \(p(x)\) admits exactly \(n\) roots in \(\mathbb{C}\), counted with multiplicity. Denoting them \(x_1, x_2, \ldots, x_n\), the polynomial factors as:
+Pelo teorema fundamental da álgebra, \(p(x)\) admite exatamente \(n\) raízes em \(\mathbb{C}\), contadas com multiplicidade. Denotando-as por \(x_1, x_2, \ldots, x_n\), o polinômio se fatora como:
 
 \[
 p(x) = a_n (x - x_1)(x - x_2) \cdots (x - x_n)
 \]
 
-Expanding the product and collecting like terms produces a polynomial whose coefficients are themselves polynomial expressions in the roots. These expressions share two structural features: they are symmetric, in the sense that any permutation of the roots leaves them unchanged, and elementary, in the sense that each consists of a sum of products of distinct roots. They are the elementary symmetric polynomials.
+Desenvolvendo o produto e reduzindo os termos semelhantes, obtemos um polinômio cujos coeficientes são eles próprios expressões polinomiais nas raízes. Essas expressões compartilham duas características estruturais: são simétricas, no sentido de que qualquer permutação das raízes as deixa inalteradas, e elementares, no sentido de que cada uma consiste em uma soma de produtos de raízes distintas. Elas são os polinômios simétricos elementares.
 
-For \(k = 1, 2, \ldots, n\), the \(k\)-th elementary symmetric polynomial in the roots is defined as follows.
+Para \(k = 1, 2, \ldots, n\), o \(k\)-ésimo polinômio simétrico elementar nas raízes é definido como segue.
 
 \[
 e_k(x_1, \ldots, x_n) = \sum_{1 \le i_1 < i_2 < \cdots < i_k \le n} x_{i_1} x_{i_2} \cdots x_{i_k}
 \]
 
-In other words, \(e_k\) is the sum of all distinct products of \(k\) roots. The first and last instances are the most familiar:
+Em outras palavras, \(e_k\) é a soma de todos os produtos distintos de \(k\) raízes. Os casos primeiro e último são os mais familiares:
 
 \[
 e_1 = x_1 + x_2 + \cdots + x_n, \qquad e_n = x_1 x_2 \cdots x_n
 \]
 
-With this notation, Vieta's formulas in their general form take the compact statement:
+Com essa notação, as fórmulas de Girard em sua forma geral assumem o enunciado compacto:
 
 \[
-\frac{a_{n-k}}{a_n} = (-1)^k\\, e_k(x_1, \ldots, x_n), \qquad k = 1, 2, \ldots, n
+\frac{a_{n-k}}{a_n} = (-1)^k\, e_k(x_1, \ldots, x_n), \qquad k = 1, 2, \ldots, n
 \]
 
-Two cases deserve to be singled out. The coefficient adjacent to the leading one corresponds to the negative of the sum of the roots:
+Dois casos merecem destaque. O coeficiente adjacente ao líder corresponde ao oposto da soma das raízes:
 
 \[
 \frac{a_{n-1}}{a_n} = -(x_1 + x_2 + \cdots + x_n)
 \]
 
-The constant term encodes the product of the roots, with a sign that depends on the parity of the degree:
+O termo constante codifica o produto das raízes, com um sinal que depende da paridade do grau:
 
 \[
-\frac{a_0}{a_n} = (-1)^n\\, x_1 x_2 \cdots x_n
+\frac{a_0}{a_n} = (-1)^n\, x_1 x_2 \cdots x_n
 \]
 
-> When the polynomial is monic, that is, when \(a_n = 1\), the formulas simplify accordingly. The factor at the denominator disappears, and each coefficient \(a_{n-k}\) coincides, up to the sign \((-1)^k\), with the corresponding elementary symmetric polynomial in the roots.
+> Quando o polinômio é mônico, isto é, quando \(a_n = 1\), as fórmulas se simplificam de acordo. O fator no denominador desaparece, e cada coeficiente \(a_{n-k}\) coincide, a menos do sinal \((-1)^k\), com o polinômio simétrico elementar correspondente nas raízes.
 
-## The cubic case
+## O caso cúbico
 
-Specialising the general statement to degree three produces a useful intermediate case between the quadratic identities and the formal expression in arbitrary degree. Consider the cubic equation in standard form:
+Particularizando o enunciado geral para o grau três, obtemos um caso intermediário útil entre as identidades quadráticas e a expressão formal em grau arbitrário. Considere a equação do 3º grau na forma geral:
 
 \[
 ax^3 + bx^2 + cx + d = 0, \qquad a \neq 0
 \]
 
-Calling the roots \(x_1\), \(x_2\), \(x_3\), Vieta's formulas read:
+Chamando as raízes de \(x_1\), \(x_2\), \(x_3\), as fórmulas de Girard ficam:
 
 \[
 \begin{align}
-x_1 + x_2 + x_3 &= -\frac{b}{a} \\\\[6pt]
-x_1 x_2 + x_1 x_3 + x_2 x_3 &= \frac{c}{a} \\\\[6pt]
+x_1 + x_2 + x_3 &= -\frac{b}{a} \\[6pt]
+x_1 x_2 + x_1 x_3 + x_2 x_3 &= \frac{c}{a} \\[6pt]
 x_1 x_2 x_3 &= -\frac{d}{a}
 \end{align}
 \]
 
-The three identities correspond to the elementary symmetric polynomials \(e_1\), \(e_2\), and \(e_3\). The middle one, often the least familiar, is the sum of all distinct pairwise products of the roots. The pattern of alternating signs, already visible in the quadratic case, is dictated by the formula \((-1)^k e_k = a_{n-k}/a_n\).
+As três identidades correspondem aos polinômios simétricos elementares \(e_1\), \(e_2\) e \(e_3\). A do meio, frequentemente a menos familiar, é a soma de todos os produtos dois a dois distintos das raízes. O padrão de sinais alternados, já visível no caso quadrático, é ditado pela fórmula \((-1)^k e_k = a_{n-k}/a_n\).
 
-## Example 1
+## Exemplo 1
 
-Consider the quadratic equation:
+Considere a equação do 2º grau:
 
 \[
 x^2 - 5x + 6 = 0
 \]
 
-Vieta's formulas demand that the two roots have sum equal to 5 and product equal to 6. Among the integer pairs whose product is 6, namely \((1, 6)\), \((-1, -6)\), \((2, 3)\), and \((-2, -3)\), only the pair \((2, 3)\) also has the required sum. The polynomial therefore admits the factorisation:
+As fórmulas de Girard exigem que as duas raízes tenham soma igual a 5 e produto igual a 6. Entre os pares de inteiros cujo produto é 6, a saber \((1, 6)\), \((-1, -6)\), \((2, 3)\) e \((-2, -3)\), apenas o par \((2, 3)\) também tem a soma exigida. O polinômio admite, portanto, a fatoração:
 
 \[
 x^2 - 5x + 6 = (x - 2)(x - 3)
 \]
 
-The roots are \(x_1 = 2\) and \(x_2 = 3\). The procedure works whenever the roots are rational and small enough to be located by inspection. When this fails, the quadratic formula remains the general-purpose method.
+As raízes são \(x_1 = 2\) e \(x_2 = 3\). O procedimento funciona sempre que as raízes são racionais e pequenas o bastante para serem localizadas por inspeção. Quando isso falha, a fórmula de Bhaskara continua sendo o método de propósito geral.
 
-## Example 2
+## Exemplo 2
 
-Consider the cubic equation:
+Considere a equação do 3º grau:
 
 \[
 x^3 - 6x^2 + 11x - 6 = 0
 \]
 
-Suppose, by inspection or by trial, that its roots are 1, 2, and 3. To confirm, we evaluate the elementary symmetric polynomials in these three values:
+Suponha, por inspeção ou por tentativa, que suas raízes sejam 1, 2 e 3. Para confirmar, calculamos os polinômios simétricos elementares nesses três valores:
 
 \[
 \begin{align}
-e_1 &= 1 + 2 + 3 = 6 \\\\[6pt]
-e_2 &= 1 \cdot 2 + 1 \cdot 3 + 2 \cdot 3 = 11 \\\\[6pt]
+e_1 &= 1 + 2 + 3 = 6 \\[6pt]
+e_2 &= 1 \cdot 2 + 1 \cdot 3 + 2 \cdot 3 = 11 \\[6pt]
 e_3 &= 1 \cdot 2 \cdot 3 = 6
 \end{align}
 \]
 
-The leading coefficient is \(a = 1\), so Vieta's formulas read \(-b = e_1\), \(c = e_2\), and \(-d = e_3\). Substituting the values from the equation gives \(-(-6) = 6\), \(11 = 11\), and \(-(-6) = 6\), all in agreement. The factorisation is therefore:
+O coeficiente líder é \(a = 1\), então as fórmulas de Girard ficam \(-b = e_1\), \(c = e_2\) e \(-d = e_3\). Substituindo os valores da equação, obtemos \(-(-6) = 6\), \(11 = 11\) e \(-(-6) = 6\), todos em concordância. A fatoração é, portanto:
 
 \[
 x^3 - 6x^2 + 11x - 6 = (x - 1)(x - 2)(x - 3)
 \]
 
-## Constructing a polynomial from its roots
+## Construindo um polinômio a partir de suas raízes
 
-Vieta's formulas can be read in the opposite direction: given a list of numbers, the monic polynomial having precisely those numbers as roots is determined by their elementary symmetric polynomials. If \(\alpha_1, \alpha_2, \ldots, \alpha_n\) are the assigned roots, the polynomial is:
+As fórmulas de Girard podem ser lidas na direção oposta: dada uma lista de números, o polinômio mônico que tem exatamente esses números como raízes fica determinado por seus polinômios simétricos elementares. Se \(\alpha_1, \alpha_2, \ldots, \alpha_n\) são as raízes atribuídas, o polinômio é:
 
 \[
-p(x) = x^n - e_1\\, x^{n-1} + e_2\\, x^{n-2} - \cdots + (-1)^n e_n
+p(x) = x^n - e_1\, x^{n-1} + e_2\, x^{n-2} - \cdots + (-1)^n e_n
 \]
 
-As an illustration, suppose we want the monic polynomial whose roots are 2, \(-1\), and 3. Computing the three elementary symmetric polynomials in these values:
+Como ilustração, suponha que queremos o polinômio mônico cujas raízes são 2, \(-1\) e 3. Calculando os três polinômios simétricos elementares nesses valores:
 
 \[
 \begin{align}
-e_1 &= 2 + (-1) + 3 = 4 \\\\[6pt]
-e_2 &= 2 \cdot (-1) + 2 \cdot 3 + (-1) \cdot 3 = 1 \\\\[6pt]
+e_1 &= 2 + (-1) + 3 = 4 \\[6pt]
+e_2 &= 2 \cdot (-1) + 2 \cdot 3 + (-1) \cdot 3 = 1 \\[6pt]
 e_3 &= 2 \cdot (-1) \cdot 3 = -6
 \end{align}
 \]
 
-Substituting into the general formula yields:
+Substituindo na fórmula geral, obtemos:
 
 \[
 p(x) = x^3 - 4x^2 + x + 6
 \]
 
-The polynomial has the prescribed roots, as can be verified by direct substitution of \(x = 2\), \(x = -1\), and \(x = 3\), each of which makes \(p(x)\) vanish.
+O polinômio tem as raízes prescritas, como se pode verificar por substituição direta de \(x = 2\), \(x = -1\) e \(x = 3\), cada um dos quais anula \(p(x)\).
 
-## Applications
+## Aplicações
 
-Vieta's formulas underpin a number of techniques that recur throughout elementary algebra and beyond. Three uses are worth recording.
+As fórmulas de Girard sustentam uma série de técnicas que reaparecem ao longo da álgebra elementar e além dela. Três usos merecem registro.
 
-The first is the verification of a candidate factorisation. Given a proposed pair of roots \(x_1\) and \(x_2\) for a quadratic with coefficients \(a\), \(b\), \(c\), the conditions \(x_1 + x_2 = -b/a\) and \(x_1 x_2 = c/a\) provide a fast consistency check that requires no recomputation of the discriminant.
+O primeiro é a verificação de uma fatoração candidata. Dado um par proposto de raízes \(x_1\) e \(x_2\) para uma equação do 2º grau com coeficientes \(a\), \(b\), \(c\), as condições \(x_1 + x_2 = -b/a\) e \(x_1 x_2 = c/a\) fornecem uma verificação rápida de consistência que não exige recalcular o discriminante.
 
-The second is the AC method for factoring quadratic trinomials. The conditions \(mn = ac\) and \(m + n = b\) imposed by that procedure are precisely Vieta's formulas applied to the rescaled polynomial \(u^2 + bu + ac\), with \(u = ax\). The dedicated entry develops the correspondence in detail.
+O segundo é o método AC para fatorar trinômios quadráticos. As condições \(mn = ac\) e \(m + n = b\) impostas por esse procedimento são precisamente as fórmulas de Girard aplicadas ao polinômio reescalado \(u^2 + bu + ac\), com \(u = ax\). O verbete dedicado desenvolve a correspondência em detalhe.
 
-The third arises in the study of the roots of unity, where the polynomial \(z^n - 1\) has all its non-leading coefficients equal to zero except for the constant term. Vieta's formulas then state that the sum of the \(n\)-th roots of unity vanishes whenever \(n \geq 2\), and that their product equals \((-1)^{n+1}\). Both results follow by inspection of the coefficients of \(z^n - 1\).
+O terceiro surge no estudo das raízes da unidade, em que o polinômio \(z^n - 1\) tem todos os seus coeficientes não líderes iguais a zero, exceto o termo constante. As fórmulas de Girard então afirmam que a soma das \(n\)-ésimas raízes da unidade se anula sempre que \(n \geq 2\), e que seu produto é igual a \((-1)^{n+1}\). Ambos os resultados decorrem da inspeção dos coeficientes de \(z^n - 1\).
 
-## Structural interpretation
+## Interpretação estrutural
 
-Behind Vieta's formulas lies a more general phenomenon. The elementary symmetric polynomials \(e_1, e_2, \ldots, e_n\) form a system of generators for the ring of symmetric polynomials in the variables \(x_1, \ldots, x_n\): every polynomial expression in the roots that is invariant under permutation can be written, in a unique way, as a polynomial in the \(e_k\). This statement is the fundamental theorem of symmetric polynomials.
+Por trás das fórmulas de Girard está um fenômeno mais geral. Os polinômios simétricos elementares \(e_1, e_2, \ldots, e_n\) formam um sistema de geradores para o anel dos polinômios simétricos nas variáveis \(x_1, \ldots, x_n\): toda expressão polinomial nas raízes que é invariante por permutação pode ser escrita, de modo único, como um polinômio nos \(e_k\). Esse enunciado é o teorema fundamental dos polinômios simétricos.
 
-Vieta's formulas record one half of this picture, expressing the coefficients of the polynomial in terms of the elementary symmetric polynomials. The other half consists of expressing other symmetric quantities of the roots, such as the power sums \(x_1^p + x_2^p + \cdots + x_n^p\), in terms of the same \(e_k\). These conversions are organised by Newton's identities. Together, the two results form the foundation on which more advanced developments rest, including the systematic study of how the roots of a polynomial transform under permutations, which eventually leads to the framework of Galois theory.
+As fórmulas de Girard registram uma metade desse quadro, expressando os coeficientes do polinômio em termos dos polinômios simétricos elementares. A outra metade consiste em expressar outras quantidades simétricas das raízes, como as somas de potências \(x_1^p + x_2^p + \cdots + x_n^p\), em termos dos mesmos \(e_k\). Essas conversões são organizadas pelas identidades de Newton. Juntos, os dois resultados formam a base sobre a qual repousam desenvolvimentos mais avançados, incluindo o estudo sistemático de como as raízes de um polinômio se transformam sob permutações, o que acaba levando ao arcabouço da teoria de Galois.
 
-> When the roots are not all distinct, Vieta's formulas remain valid provided that each root is listed in the elementary symmetric polynomials according to its multiplicity. A double root \(x_0\), for instance, appears as \(x_1 = x_2 = x_0\) in the list, and contributes accordingly to each \(e_k\).
+> Quando as raízes não são todas distintas, as fórmulas de Girard continuam válidas desde que cada raiz seja listada nos polinômios simétricos elementares de acordo com sua multiplicidade. Uma raiz dupla \(x_0\), por exemplo, aparece como \(x_1 = x_2 = x_0\) na lista e contribui correspondentemente para cada \(e_k\).

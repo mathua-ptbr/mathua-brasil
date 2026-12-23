@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Identify a quadratic trinomial",
-      "Recognize the coefficients",
-      "Prepare to factor"
+      "Identificar um trinômio quadrado",
+      "Reconhecer os coeficientes",
+      "Preparar para fatorar"
     ]
   },
   {
-    "label": "Classification",
-    "section": "Classification of trinomials",
+    "label": "Classificação",
+    "section": "Classificação dos trinômios",
     "subgoals": [
-      "Classify by leading coefficient",
-      "Choose the factoring method",
-      "Handle special cases"
+      "Classificar pelo coeficiente líder",
+      "Escolher o método de fatoração",
+      "Tratar casos especiais"
     ]
   },
   {
-    "label": "The discriminant",
-    "section": "The discriminant",
+    "label": "O discriminante",
+    "section": "O discriminante",
     "subgoals": [
-      "Compute b^2 - 4ac",
-      "Read the root structure",
-      "Decide real vs complex"
+      "Calcular b^2 - 4ac",
+      "Ler a estrutura das raízes",
+      "Decidir entre reais e complexas"
     ]
   }
 ]

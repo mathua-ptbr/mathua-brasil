@@ -1,15 +1,15 @@
 {
   "concept": "alg.poly.division",
-  "setup": "You are dividing ([[a]]x² + [[ra]]x) by x.",
+  "setup": "Você está dividindo ([[a]]x² + [[ra]]x) por x.",
   "steps": [
     {
       "fact": "a",
-      "say": "A polynomial divides term by term as long as every term carries the factor: each x² becomes an x."
+      "say": "Um polinômio se divide termo a termo desde que cada termo carregue o fator: cada x² se torna um x."
     },
     {
       "fact": "ra",
-      "say": "So [[a]]x² / x = [[a]]x, and [[ra]]x / x = [[ra]]."
+      "say": "Então [[a]]x² / x = [[a]]x, e [[ra]]x / x = [[ra]]."
     }
   ],
-  "answer": "So the quotient is [[a]]x + [[ra]]."
+  "answer": "Portanto, o quociente é [[a]]x + [[ra]]."
 }

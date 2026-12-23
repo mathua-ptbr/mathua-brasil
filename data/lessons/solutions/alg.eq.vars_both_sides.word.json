@@ -1,19 +1,19 @@
 {
   "concept": "alg.eq.vars_both_sides.word",
-  "setup": "[[a]] charges $[[joinA]] to join and $[[perA]] per [[unit]]. [[b]] charges $[[joinB]] to join and $[[perB]] per [[unit]].",
+  "setup": "[[a]] cobra $[[joinA]] para entrar e $[[perA]] por [[unit]]. [[b]] cobra $[[joinB]] para entrar e $[[perB]] por [[unit]].",
   "steps": [
     {
       "fact": "perA",
-      "say": "With n for the number of [[unit]]s, [[a]] costs $[[joinA]] + [[perA]]n."
+      "say": "Com n para o número de [[unit]], [[a]] custa $[[joinA]] + [[perA]]n."
     },
     {
       "fact": "perB",
-      "say": "[[b]] costs $[[joinB]] + [[perB]]n, so set the two expressions equal."
+      "say": "[[b]] custa $[[joinB]] + [[perB]]n, então iguale as duas expressões."
     },
     {
       "fact": "gap",
-      "say": "Collecting gives [[diff]]n = [[gap]], and n = [[uses]]."
+      "say": "Reduzindo os termos semelhantes, obtém-se [[diff]]n = [[gap]], e n = [[uses]]."
     }
   ],
-  "answer": "After [[uses]] [[unit]]s the two [[thing]]s cost the same."
+  "answer": "Após [[uses]] [[unit]], as duas [[thing]] custam o mesmo."
 }

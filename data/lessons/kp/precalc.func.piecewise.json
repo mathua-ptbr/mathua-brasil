@@ -1,7 +1,7 @@
 [
   {
     "label": "Introduction",
-    "section": "Introduction",
+    "section": "Introdução",
     "subgoals": [
       "Evaluate sgn(-7) = -1, sgn(0) = 0, sgn(4) = 1",
       "Split the graph into two rays plus the origin point",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Properties",
-    "section": "Properties",
+    "section": "Propriedades",
     "subgoals": [
       "Read the range as {-1, 0, 1}",
       "Locate the single root at x = 0",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Limits at infinity",
-    "section": "Limits at infinity",
+    "section": "Limites no infinito",
     "subgoals": [
       "Push x to -infinity and read sgn = -1",
       "Push x to +infinity and read sgn = 1",

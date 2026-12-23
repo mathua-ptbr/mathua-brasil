@@ -1,29 +1,29 @@
 [
   {
-    "label": "Roots and factors",
-    "section": "Roots and factors",
+    "label": "Raízes e fatores",
+    "section": "Raízes e fatores",
     "subgoals": [
-      "Divide by the linear expression",
-      "Read the remainder as the value at the point",
-      "Call it a factor exactly when the remainder is zero"
+      "Dividir pela expressão linear",
+      "Ler o resto como o valor no ponto",
+      "Chamar de fator exatamente quando o resto é zero"
     ]
   },
   {
-    "label": "Finding factors",
-    "section": "Finding factors",
+    "label": "Encontrar fatores",
+    "section": "Encontrando fatores",
     "subgoals": [
-      "Test a candidate by substitution",
-      "Divide out any factor that checks",
-      "Continue on the lower-degree quotient"
+      "Testar um candidato por substituição",
+      "Dividir por qualquer fator que seja verificado",
+      "Continuar no quociente de grau menor"
     ]
   },
   {
-    "label": "Consequences for graphs",
-    "section": "Consequences for graphs",
+    "label": "Consequências para os gráficos",
+    "section": "Consequências para os gráficos",
     "subgoals": [
-      "Read each root as an axis crossing",
-      "Distinguish a repeated root as a touch",
-      "Count roots with multiplicity against the degree"
+      "Ler cada raiz como um cruzamento do eixo",
+      "Distinguir uma raiz repetida como um toque",
+      "Contar raízes com multiplicidade em relação ao grau"
     ]
   }
 ]

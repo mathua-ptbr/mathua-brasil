@@ -1,29 +1,29 @@
 [
   {
-    "label": "The square root function",
-    "section": "The square root function",
+    "label": "A função raiz quadrada",
+    "section": "A função raiz quadrada",
     "subgoals": [
-      "Evaluate the square root at a perfect square",
-      "State the domain as x >= 0",
-      "Read monotonicity as strictly increasing"
+      "Calcular a raiz quadrada em um quadrado perfeito",
+      "Indicar o domínio como x >= 0",
+      "Identificar a monotonicidade como estritamente crescente"
     ]
   },
   {
-    "label": "Roots of odd index",
-    "section": "Roots of odd index",
+    "label": "Raízes de índice ímpar",
+    "section": "Raízes de índice ímpar",
     "subgoals": [
-      "Evaluate the cube root of a negative number",
-      "State the domain as all real numbers",
-      "Track the sign of the output against the input"
+      "Calcular a raiz cúbica de um número negativo",
+      "Indicar o domínio como todos os números reais",
+      "Acompanhar o sinal da saída em relação à entrada"
     ]
   },
   {
-    "label": "Domain",
-    "section": "Domain",
+    "label": "Domínio",
+    "section": "Domínio",
     "subgoals": [
-      "Impose radicand >= 0 for an even index",
-      "Solve the radicand inequality for the endpoint",
-      "Drop the restriction for an odd index"
+      "Impor radicando >= 0 para um índice par",
+      "Resolver a inequação do radicando para encontrar o extremo",
+      "Remover a restrição para um índice ímpar"
     ]
   }
 ]

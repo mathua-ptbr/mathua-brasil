@@ -1,16 +1,16 @@
 [
   {
-    "label": "The standard form",
-    "section": "The standard form",
+    "label": "A forma padrão",
+    "section": "A forma padrão",
     "subgoals": [
-      "Identify p from the equation",
-      "Relate p to the focus",
-      "Recognize the direction of opening"
+      "Identificar p a partir da equação",
+      "Relacionar p ao foco",
+      "Reconhecer a direção de abertura"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "p fixes the focus and the latus rectum",
-      "caption": "The standard form x² = 4py puts the focus at (0, p), the directrix at y = -p and the latus rectum, the chord through the focus parallel to the directrix, at length 4p. Here p = 1, so the focus is (0, 1), the directrix is y = -1 and the latus rectum is 4 units long.",
+      "title": "p fixa o foco e o latus rectum",
+      "caption": "A forma padrão x² = 4py coloca o foco em (0, p), a diretriz em y = -p e o latus rectum, a corda que passa pelo foco paralela à diretriz, com comprimento 4p. Aqui p = 1, então o foco é (0, 1), a diretriz é y = -1 e o latus rectum tem 4 unidades de comprimento.",
       "params": {
         "A": 1,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": 0
       },
       "predict": {
-        "question": "For x² = 4py, how long is the latus rectum?",
+        "question": "Para x² = 4py, qual é o comprimento do latus rectum?",
         "options": [
           "4p",
           "2p",
           "p"
         ],
         "answer": 0,
-        "explain": "The chord through the focus has endpoints (2p, p) and (-2p, p), because x² = 4p·p gives x = ±2p. Its length is 4p."
+        "explain": "A corda que passa pelo foco tem extremidades (2p, p) e (-2p, p), porque x² = 4p·p dá x = ±2p. Seu comprimento é 4p."
       }
     }
   },
   {
-    "label": "Focus and directrix",
-    "section": "Focus and directrix",
+    "label": "Foco e diretriz",
+    "section": "Foco e diretriz",
     "subgoals": [
-      "Write the focus",
-      "Write the directrix",
-      "Use the equidistance definition"
+      "Escrever o foco",
+      "Escrever a diretriz",
+      "Usar a definição de equidistância"
     ]
   },
   {
-    "label": "The latus rectum",
-    "section": "The latus rectum",
+    "label": "O latus rectum",
+    "section": "O latus rectum",
     "subgoals": [
-      "Compute the latus rectum length",
-      "Locate the chord",
-      "Connect p to the chord length"
+      "Calcular o comprimento do latus rectum",
+      "Localizar a corda",
+      "Relacionar p ao comprimento da corda"
     ]
   }
 ]

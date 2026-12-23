@@ -1,29 +1,29 @@
 [
   {
-    "label": "A tangent to a circle",
-    "section": "A tangent to a circle",
+    "label": "Uma tangente a um círculo",
+    "section": "Uma tangente a uma circunferência",
     "subgoals": [
-      "Write the tangent as x0 x plus y0 y equals r squared",
-      "Form the slope as negative x0 over y0",
-      "Use the radius as a perpendicular check"
+      "Escrever a tangente como x0 x mais y0 y igual a r ao quadrado",
+      "Formar o coeficiente angular como menos x0 sobre y0",
+      "Usar o raio como verificação de perpendicularidade"
     ]
   },
   {
-    "label": "A tangent to a parabola",
-    "section": "A tangent to a parabola",
+    "label": "Uma tangente a uma parábola",
+    "section": "Uma tangente a uma parábola",
     "subgoals": [
-      "Differentiate y equals x squared",
-      "Evaluate the derivative at the contact point",
-      "Write the tangent with its constant term"
+      "Derivar y igual a x ao quadrado",
+      "Calcular o valor da derivada no ponto de contato",
+      "Escrever a tangente com seu termo constante"
     ]
   },
   {
-    "label": "The intercept of a tangent",
-    "section": "The intercept of a tangent",
+    "label": "A interseção de uma tangente",
+    "section": "A interseção de uma tangente",
     "subgoals": [
-      "Parametrise the point on y squared equals four p x",
-      "Write the tangent as t y equals x plus p t squared",
-      "Read the x-intercept from the tangent equation"
+      "Parametrizar o ponto em y ao quadrado igual a quatro p x",
+      "Escrever a tangente como t y igual a x mais p t ao quadrado",
+      "Ler a interseção com o eixo x a partir da equação da tangente"
     ]
   }
 ]

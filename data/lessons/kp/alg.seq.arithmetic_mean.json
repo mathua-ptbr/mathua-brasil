@@ -1,29 +1,29 @@
 [
   {
-    "label": "One mean between two terms",
-    "section": "One mean between two terms",
+    "label": "Uma média entre dois termos",
+    "section": "Uma média entre dois termos",
     "subgoals": [
-      "Split the endpoint gap into two equal parts",
-      "Add half the difference to the first term",
-      "Check the mean as the average of the endpoints"
+      "Dividir a diferença entre os extremos em duas partes iguais",
+      "Adicionar metade da diferença ao primeiro termo",
+      "Conferir a média como a média aritmética dos extremos"
     ]
   },
   {
-    "label": "The common difference",
-    "section": "The common difference",
+    "label": "A razão da progressão",
+    "section": "A razão",
     "subgoals": [
-      "Count one more gap than the number of means",
-      "Divide the endpoint gap by the gap count",
-      "Step from the first term to the last"
+      "Contar um intervalo a mais que o número de médias",
+      "Dividir a diferença entre os extremos pelo número de intervalos",
+      "Avançar do primeiro termo até o último"
     ]
   },
   {
-    "label": "The later means",
-    "section": "The later means",
+    "label": "As médias seguintes",
+    "section": "As médias seguintes",
     "subgoals": [
-      "Index each mean from the first term",
-      "Multiply the position by the common difference",
-      "Check symmetry about the midpoint"
+      "Indexar cada média a partir do primeiro termo",
+      "Multiplicar a posição pela razão da progressão",
+      "Conferir a simetria em relação ao ponto médio"
     ]
   }
 ]

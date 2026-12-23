@@ -1,15 +1,15 @@
 {
   "concept": "alg.ineq.multi_step",
-  "setup": "The inequality is [[a]]x + [[b]] > [[c]].",
+  "setup": "A inequação é [[a]]x + [[b]] > [[c]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The moves that solve an equation work on an inequality too, and the greater-than sign keeps its direction because both sides shifted by the same amount."
+      "say": "Os passos que resolvem uma equação também funcionam em uma inequação, e o sinal de maior que mantém sua direção porque ambos os lados variaram a mesma quantidade."
     },
     {
       "fact": "rhs",
-      "say": "Subtracting [[b]] leaves [[a]]x > [[rhs]]; dividing by [[a]] isolates x."
+      "say": "Subtraindo [[b]], obtemos [[a]]x > [[rhs]]; dividindo por [[a]], isolamos x."
     }
   ],
-  "answer": "So the solution is the set of values above [[x]]; the boundary is [[x]]."
+  "answer": "Portanto, a solução é o conjunto de valores acima de [[x]]; o limite é [[x]]."
 }

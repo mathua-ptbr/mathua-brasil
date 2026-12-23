@@ -1,23 +1,23 @@
-# Logarithmic scales and orders of magnitude
+# Escalas logarítmicas e ordens de magnitude
 
-A logarithmic scale reports how many powers of ten separate two values. Equal distances on the scale mean equal multiplicative factors.
+Uma escala logarítmica informa quantas potências de dez separam dois valores. Distâncias iguais na escala significam fatores multiplicativos iguais.
 
-## Orders of magnitude
+## Ordens de magnitude
 
-One order of magnitude is a factor of 10. A value \(10^k\) times another differs by \(k\) orders of magnitude.
+Uma ordem de magnitude é um fator de 10. Um valor \(10^k\) vezes outro difere em \(k\) ordens de magnitude.
 
-Orders of magnitude compare size, not difference. Going from 100 to 1000 is one order, while going from 100 to 200 is less than one.
+Ordens de magnitude comparam tamanho, não diferença. Passar de 100 para 1000 é uma ordem, enquanto passar de 100 para 200 é menos de uma.
 
-## Decades and factors
+## Décadas e fatores
 
-A decade is a factor of 10, so \(k\) decades is a factor of \(10^k\). Two decades is a factor of 100.
+Uma década é um fator de 10, então \(k\) décadas é um fator de \(10^k\). Duas décadas é um fator de 100.
 
-The same idea appears in pH, decibels and Richter magnitude, where a fixed change on the scale multiplies the underlying quantity.
+A mesma ideia aparece no pH, nos decibéis e na magnitude Richter, em que uma variação fixa na escala multiplica a grandeza subjacente.
 
-## Reading a logarithm
+## Lendo um logaritmo
 
-\(\log_{10}(N)\) is the exponent \(k\) such that \(10^k=N\). So \(\log_{10}(1000)=3\).
+\(\log_{10}(N)\) é o expoente \(k\) tal que \(10^k=N\). Assim, \(\log_{10}(1000)=3\).
 
-A logarithm of a number between 1 and 10 lies between 0 and 1. Negative logarithms describe values below 1.
+O logaritmo de um número entre 1 e 10 fica entre 0 e 1. Logaritmos negativos descrevem valores abaixo de 1.
 
-A factor of 1000 is three decades, and a factor of 0.01 is two decades downward. The sign of the exponent records the direction.
+Um fator de 1000 são três décadas, e um fator de 0,01 são duas décadas para baixo. O sinal do expoente registra a direção.

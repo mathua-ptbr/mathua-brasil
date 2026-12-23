@@ -1,19 +1,19 @@
 {
   "concept": "alg.systems.concept",
-  "setup": "The system is \\(x + y = [[s]]\\) and \\(x - y = [[d]]\\).",
+  "setup": "O sistema é \\(x + y = [[s]]\\) e \\(x - y = [[d]]\\).",
   "steps": [
     {
       "fact": "s",
-      "say": "Adding the equations cancels \\(y\\), because \\((x + y) + (x - y) = [[s]] + [[d]]\\)."
+      "say": "Somando as equações, \\(y\\) é cancelado, porque \\((x + y) + (x - y) = [[s]] + [[d]]\\)."
     },
     {
       "fact": "d",
-      "say": "The left side is \\(2x\\), so \\(2x = [[s]] + [[d]]\\)."
+      "say": "O lado esquerdo é \\(2x\\), então \\(2x = [[s]] + [[d]]\\)."
     },
     {
       "fact": "answer",
-      "say": "Dividing both sides by 2 gives \\(x = [[answer]]\\)."
+      "say": "Dividindo ambos os lados por 2, obtemos \\(x = [[answer]]\\)."
     }
   ],
-  "answer": "So the value of \\(x\\) is \\([[answer]]\\)."
+  "answer": "Portanto, o valor de \\(x\\) é \\([[answer]]\\)."
 }

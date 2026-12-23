@@ -1,19 +1,19 @@
 {
   "concept": "alg.poly.binomial",
-  "setup": "The expansion is \\((x + [[a]])^{[[n]]}\\).",
+  "setup": "A expansão é \\((x + [[a]])^{[[n]]}\\).",
   "steps": [
     {
       "fact": "n",
-      "say": "The binomial theorem gives \\([[n]]+1\\) terms, one for each power of \\(x\\) from 0 to \\([[n]]\\)."
+      "say": "O teorema binomial fornece \\([[n]]+1\\) termos, um para cada potência de \\(x\\) de 0 a \\([[n]]\\)."
     },
     {
       "fact": "constant",
-      "say": "The constant term is \\([[a]]^{[[n]]} = [[constant]]\\)."
+      "say": "O termo constante é \\([[a]]^{[[n]]} = [[constant]]\\)."
     },
     {
       "fact": "sum",
-      "say": "Setting \\(x = 1\\) sums the coefficients: \\((1 + [[a]])^{[[n]]} = [[sum]]\\)."
+      "say": "Fazendo \\(x = 1\\), somam-se os coeficientes: \\((1 + [[a]])^{[[n]]} = [[sum]]\\)."
     }
   ],
-  "answer": "The requested coefficient is \\(\\binom{[[n]]}{k}[[a]]^{[[n]]-k}\\), and the constant term and coefficient sum are [[constant]] and [[sum]]."
+  "answer": "O coeficiente pedido é \\(\\binom{[[n]]}{k}[[a]]^{[[n]]-k}\\), e o termo constante e a soma dos coeficientes são [[constant]] e [[sum]]."
 }

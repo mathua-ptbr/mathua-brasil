@@ -1,29 +1,29 @@
 [
   {
-    "label": "What are quadratic inequalities",
-    "section": "What are quadratic inequalities?",
+    "label": "O que são inequações quadráticas",
+    "section": "O que são inequações do 2º grau?",
     "subgoals": [
-      "Identify the quadratic inequality",
-      "Move everything to one side",
-      "Prepare to analyze sign"
+      "Identificar a inequação quadrática",
+      "Passar tudo para um lado",
+      "Preparar para analisar o sinal"
     ]
   },
   {
-    "label": "Nature of solutions",
-    "section": "The nature of quadratic inequality solutions",
+    "label": "Natureza das soluções",
+    "section": "A natureza das soluções de uma inequação do 2º grau",
     "subgoals": [
-      "Classify by the discriminant",
-      "Expect intervals or empty sets",
-      "Predict the shape"
+      "Classificar pelo discriminante",
+      "Esperar intervalos ou conjuntos vazios",
+      "Prever a forma"
     ]
   },
   {
-    "label": "Sign analysis",
-    "section": "Sign analysis",
+    "label": "Análise de sinais",
+    "section": "Análise de sinais",
     "subgoals": [
-      "Find the roots",
-      "Test each interval",
-      "Pick the sign that satisfies"
+      "Encontrar as raízes",
+      "Testar cada intervalo",
+      "Escolher o sinal que satisfaz"
     ]
   }
 ]

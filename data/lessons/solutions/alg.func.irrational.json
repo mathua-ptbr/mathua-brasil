@@ -1,19 +1,19 @@
 {
   "concept": "alg.func.irrational",
-  "setup": "The expression is the [[root]] root of \\([[radicand]]\\).",
+  "setup": "A expressão é a raiz [[root]] de \\([[radicand]]\\).",
   "steps": [
     {
       "fact": "radicand",
-      "say": "\\([[radicand]]\\) is a perfect [[root]], which is why its [[root]] root is a whole number."
+      "say": "\\([[radicand]]\\) é um [[root]] perfeito, por isso sua raiz [[root]] é um número inteiro."
     },
     {
       "fact": "root",
-      "say": "The [[root]] root asks which number, raised to that power, gives the radicand."
+      "say": "A raiz [[root]] pergunta qual número, elevado a essa potência, resulta no radicando."
     },
     {
       "fact": "answer",
-      "say": "Raising \\([[answer]]\\) to that power returns \\([[radicand]]\\), so the root is exact."
+      "say": "Elevar \\([[answer]]\\) a essa potência retorna \\([[radicand]]\\), então a raiz é exata."
     }
   ],
-  "answer": "So the value is \\([[answer]]\\)."
+  "answer": "Portanto, o valor é \\([[answer]]\\)."
 }

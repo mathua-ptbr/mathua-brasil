@@ -1,29 +1,29 @@
 [
   {
-    "label": "Swapping domain and range",
-    "section": "Swapping domain and range",
+    "label": "Trocar domínio e imagem",
+    "section": "Trocar domínio e imagem",
     "subgoals": [
-      "Read the original's range as the inverse's domain",
-      "Read the original's domain as the inverse's range",
-      "Keep the two sets matched by the swap"
+      "Ler a imagem da função original como o domínio da inversa",
+      "Ler o domínio da função original como a imagem da inversa",
+      "Manter os dois conjuntos correspondidos pela troca"
     ]
   },
   {
-    "label": "One-to-one and how to fix it",
-    "section": "One-to-one and how to fix it",
+    "label": "Injetora e como corrigir",
+    "section": "Injetora e como corrigir isso",
     "subgoals": [
-      "Test whether distinct inputs give distinct outputs",
-      "Restrict the domain until they do",
-      "Name the branch chosen by the restriction"
+      "Testar se entradas distintas dão saídas distintas",
+      "Restringir o domínio até que isso aconteça",
+      "Nomear o ramo escolhido pela restrição"
     ]
   },
   {
-    "label": "Reading a graph",
-    "section": "Reading a graph",
+    "label": "Ler um gráfico",
+    "section": "Ler um gráfico",
     "subgoals": [
-      "Reflect the graph across the diagonal",
-      "Use the horizontal-line test for one-to-one",
-      "See the axes exchange as domain and range swap"
+      "Refletir o gráfico em relação à diagonal",
+      "Usar o teste da reta horizontal para injetividade",
+      "Ver os eixos trocarem quando domínio e imagem se invertem"
     ]
   }
 ]

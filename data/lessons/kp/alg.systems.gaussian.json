@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is Gaussian elimination",
-    "section": "What is Gaussian elimination",
+    "label": "O que é a eliminação de Gauss",
+    "section": "O que é a eliminação de Gauss",
     "subgoals": [
-      "Set up the augmented matrix",
-      "Identify the pivot columns",
-      "Prepare row operations"
+      "Montar a matriz aumentada",
+      "Identificar as colunas dos pivôs",
+      "Preparar as operações com linhas"
     ]
   },
   {
-    "label": "The process",
-    "section": "The process involves the following steps:",
+    "label": "O processo",
+    "section": "O processo envolve as seguintes etapas:",
     "subgoals": [
-      "Eliminate below each pivot",
-      "Scale pivots to one",
-      "Back-substitute"
+      "Eliminar abaixo de cada pivô",
+      "Escalonar os pivôs para um",
+      "Fazer a substituição regressiva"
     ]
   },
   {
-    "label": "Connection with matrices",
-    "section": "Connection with Matrices",
+    "label": "Conexão com matrizes",
+    "section": "Conexão com matrizes",
     "subgoals": [
-      "Read the row-echelon form",
-      "Interpret each row",
-      "Extract the solution"
+      "Ler a forma escalonada",
+      "Interpretar cada linha",
+      "Extrair a solução"
     ]
   }
 ]

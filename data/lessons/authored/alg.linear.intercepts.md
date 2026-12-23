@@ -1,21 +1,21 @@
-# Intercepts of a line
+# Interseções de uma reta
 
-An intercept is a point where the line meets an axis. It is found by setting the other variable to zero, which turns a two-variable equation into one equation in one unknown.
+Uma interseção é um ponto em que a reta encontra um eixo. Ela é encontrada igualando a outra variável a zero, o que transforma uma equação de duas variáveis em uma equação com uma incógnita.
 
-## Set the other variable to zero
+## Iguale a outra variável a zero
 
-For the \(x\)-intercept, set \(y=0\). Every term containing \(y\) disappears, and what remains is an equation in \(x\). For the \(y\)-intercept, set \(x=0\) and solve for \(y\).
+Para a interseção com o eixo \(x\), faça \(y=0\). Todo termo que contém \(y\) desaparece, e o que resta é uma equação em \(x\). Para a interseção com o eixo \(y\), faça \(x=0\) e resolva para \(y\).
 
-The two procedures are independent. Doing both is not extra work; it is the definition of the two intercepts.
+Os dois procedimentos são independentes. Fazer os dois não é trabalho extra; é a definição das duas interseções.
 
-## Solve each one-variable equation
+## Resolva cada equação de uma variável
 
-A line in standard form \(Ax+By=C\) becomes \(Ax=C\) for the \(x\)-intercept and \(By=C\) for the \(y\)-intercept. Divide by the remaining coefficient, keeping its sign.
+Uma reta na forma geral \(Ax+By=C\) se torna \(Ax=C\) para a interseção com o eixo \(x\) e \(By=C\) para a interseção com o eixo \(y\). Divida pelo coeficiente restante, mantendo o seu sinal.
 
-If the coefficient is negative, the intercept is negative. A negative intercept is ordinary: it means the crossing happens on the negative part of the axis, not that the answer is impossible.
+Se o coeficiente for negativo, a interseção é negativa. Uma interseção negativa é comum: significa que o cruzamento acontece na parte negativa do eixo, não que a resposta seja impossível.
 
-## Read the pair in order
+## Leia o par na ordem
 
-The question fixes the order, usually \((x\text{-intercept}, y\text{-intercept})\). Enter the two numbers in that order, separated by a comma. A swapped pair describes the same two points but answers a different question.
+A questão fixa a ordem, geralmente \((x\text{-interseção}, y\text{-interseção})\). Insira os dois números nessa ordem, separados por uma vírgula. Um par trocado descreve os mesmos dois pontos, mas responde a uma questão diferente.
 
-Check by substituting each intercept into the original equation. The point \((a,0)\) must satisfy it, and so must \((0,b)\). If one fails, the division or the sign went wrong.
+Confira substituindo cada interseção na equação original. O ponto \((a,0)\) deve satisfazê-la, e o ponto \((0,b)\) também. Se um deles falhar, a divisão ou o sinal saiu errado.

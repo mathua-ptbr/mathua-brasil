@@ -1,19 +1,19 @@
 {
   "concept": "alg.systems.cramer",
-  "setup": "The system is \\([[a]]x + [[b]]y = [[e]]\\) and \\([[c]]x + [[d]]y = [[f]]\\).",
+  "setup": "O sistema é \\([[a]]x + [[b]]y = [[e]]\\) e \\([[c]]x + [[d]]y = [[f]]\\).",
   "steps": [
     {
       "fact": "det",
-      "say": "The coefficient determinant is \\(([[a]])([[d]]) - ([[b]])([[c]]) = [[det]]\\)."
+      "say": "O determinante dos coeficientes é \\(([[a]])([[d]]) - ([[b]])([[c]]) = [[det]]\\)."
     },
     {
       "fact": "x",
-      "say": "Replacing the \\(x\\)-column with the constants gives \\(x = [[x]]\\)."
+      "say": "Substituindo a coluna de \\(x\\) pelos termos constantes, obtemos \\(x = [[x]]\\)."
     },
     {
       "fact": "y",
-      "say": "Replacing the \\(y\\)-column with the constants gives \\(y = [[y]]\\)."
+      "say": "Substituindo a coluna de \\(y\\) pelos termos constantes, obtemos \\(y = [[y]]\\)."
     }
   ],
-  "answer": "So \\(x = [[x]]\\) and \\(y = [[y]]\\)."
+  "answer": "Portanto, \\(x = [[x]]\\) e \\(y = [[y]]\\)."
 }

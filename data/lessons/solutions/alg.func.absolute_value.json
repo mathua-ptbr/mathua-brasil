@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.absolute_value",
-  "setup": "f(x) = |x|, and you want f([[x]]).",
+  "setup": "f(x) = |x|, e você quer calcular f([[x]]).",
   "steps": [
     {
       "fact": "x",
-      "say": "The absolute value is the distance from zero, so it drops the sign and keeps the size."
+      "say": "O valor absoluto é a distância até o zero, então ele elimina o sinal e mantém o módulo."
     },
     {
       "fact": "abs",
-      "say": "|[[x]]| is therefore [[abs]]."
+      "say": "Portanto, |[[x]]| é [[abs]]."
     }
   ],
-  "answer": "So f([[x]]) = [[abs]]."
+  "answer": "Então f([[x]]) = [[abs]]."
 }

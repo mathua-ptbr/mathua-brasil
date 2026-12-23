@@ -1,81 +1,81 @@
-> Content sourced from [Algebrica](https://algebrica.org/increasing-and-decreasing-functions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/increasing-and-decreasing-functions/), CC BY-NC 4.0
 
-# Increasing and Decreasing Functions
+# Funções crescentes e decrescentes
 
-## Introduction
+## Introdução
 
-Understanding the behavior of [functions](<../functions>) is fundamental in mathematics. Depending on how their output values change with respect to the input, functions can be classified as:
+Compreender o comportamento das [funções](<../functions>) é fundamental em matemática. Dependendo de como seus valores de saída variam em relação à entrada, as funções podem ser classificadas como:
 
-  * increasing
-  * decreasing
-  * monotonic
-
-
-##### These characteristics are closely tied to the geometry of their graphs in the Cartesian plane, revealing whether a function rises, falls, or maintains a consistent directional trend.
+  * crescentes
+  * decrescentes
+  * monótonas
 
 
-Let \( y = f(x)\) be a function defined on a [domain](<../determining-the-domain-of-a-function/>) \( X \subseteq \mathbb{R} \). We say that \( f \) is **strictly increasing** on an interval \(I \subseteq X \) if, for any two values \( x_1, x_2 \in I \) such that \( x_1 < x_2 \), the following condition holds: \[f(x_1) < f(x_2) \]
+##### Essas características estão intimamente ligadas à geometria de seus gráficos no plano cartesiano, revelando se uma função sobe, desce ou mantém uma tendência direcional consistente.
+
+
+Seja \( y = f(x)\) uma função definida em um [domínio](<../determining-the-domain-of-a-function/>) \( X \subseteq \mathbb{R} \). Dizemos que \( f \) é **estritamente crescente** em um intervalo \(I \subseteq X \) se, para quaisquer dois valores \( x_1, x_2 \in I \) tais que \( x_1 < x_2 \), vale a seguinte condição: \[f(x_1) < f(x_2) \]
 
 ![](/diagrams/algebrica/increasing-decreasing-functions-1-3.png)
 
-This means that as the input \( x \) increases within the interval \( I \), the output \( f(x) \) also strictly increases, without any flat or decreasing segments.
+Isso significa que, à medida que a entrada \( x \) aumenta dentro do intervalo \( I \), a saída \( f(x) \) também aumenta estritamente, sem trechos constantes ou decrescentes.
 
 
-Let \( y = f(x) \) be a function defined on a domain \( X \subseteq \mathbb{R} \). We say that \( f \) is **strictly decreasing** on an interval \( I \subseteq X \) if, for any two values \( x_1, x_2 \in I \) such that \( x_1 < x_2 \), the following condition holds:
+Seja \( y = f(x) \) uma função definida em um domínio \( X \subseteq \mathbb{R} \). Dizemos que \( f \) é **estritamente decrescente** em um intervalo \( I \subseteq X \) se, para quaisquer dois valores \( x_1, x_2 \in I \) tais que \( x_1 < x_2 \), vale a seguinte condição:
 
 \[f(x_1) > f(x_2) \]
 
 ![](/diagrams/algebrica/increasing-decreasing-functions-2-1.png)
 
-This means that as the input \( x \) increases within the interval \( I \), the output \( f(x) \) strictly decreases, with no flat or increasing sections.
+Isso significa que, à medida que a entrada \( x \) aumenta dentro do intervalo \( I \), a saída \( f(x) \) decresce estritamente, sem trechos constantes ou crescentes.
 
 
-A function with domain \( X \subseteq \mathbb{R} \) is said to be **strictly monotonic** on an interval \( I \subseteq X \) if it is either strictly increasing or strictly decreasing throughout the entire interval \( I \), with no change in direction or flat segments. In other words, the function maintains a consistent trend, either upward or downward, across \( I \).
+Uma função com domínio \( X \subseteq \mathbb{R} \) é dita **estritamente monótona** em um intervalo \( I \subseteq X \) se for estritamente crescente ou estritamente decrescente em todo o intervalo \( I \), sem mudança de direção ou trechos constantes. Em outras palavras, a função mantém uma tendência consistente, seja de crescimento ou de decrescimento, ao longo de \( I \).
 
-To summarize: let \( X \subseteq \mathbb{R} \), and let \( x_1, x_2 \in X \) with \( x_1 < x_2 \). Then the function \( f : X \to \mathbb{R} \) is said to be:
+Resumindo: seja \( X \subseteq \mathbb{R} \), e sejam \( x_1, x_2 \in X \) com \( x_1 < x_2 \). Então a função \( f : X \to \mathbb{R} \) é dita:
 
-  * Increasing: if \( f(x_1) \leq f(x_2) \).
-  * Strictly increasing: if \( f(x_1) < f(x_2) \).
-  * Decreasing: if \( f(x_1) \geq f(x_2) \).
-  * Strictly decreasing: if \( f(x_1) > f(x_2) \).
-  * (Strictly) monotonic: if the function is either (strictly) increasing or (strictly) decreasing.
-
-
-## Derivatives and monotonic behavior
-
-We know that [derivatives](<../derivatives>) are used to describe the shape and graph of functions. In particular, the first derivative of a function, \( f'(x) \), can indicate the intervals where the original function \( f(x) \) is increasing and where it is decreasing.
-
-In general, given a function \( y = f(x) \) that is [continuous](<../continuous-functions/>) on an interval \( I \) and differentiable at the interior points of \( I \):
-
-  * If \( f'(x) > 0 \) for every \( x \) in the interior of \( I \), then \( f(x) \) is increasing on \( I \).
-  * If \( f'(x) < 0 \) for every \( x \) in the interior of \( I \), then \( f(x) \) is decreasing on \( I \).
-  * If \( f'(x) = 0 \) for every \( x \) in the interior of \( I \), then \( f(x) \) is constant on \( I \).
+  * Crescente: se \( f(x_1) \leq f(x_2) \).
+  * Estritamente crescente: se \( f(x_1) < f(x_2) \).
+  * Decrescente: se \( f(x_1) \geq f(x_2) \).
+  * Estritamente decrescente: se \( f(x_1) > f(x_2) \).
+  * (Estritamente) monótona: se a função for (estritamente) crescente ou (estritamente) decrescente.
 
 
-To demonstrate these properties, we use the [Lagrange’s Theorem](<../lagrange-theorem>). Let’s imagine having two points \( a \) and \( b \) \(\in I \) with \( a < b \). Next, let us consider a point \( c \) belonging to the interval \( ]a, b[ \).
+## Derivadas e comportamento monótono
+
+Sabemos que as [derivadas](<../derivatives>) são usadas para descrever a forma e o gráfico das funções. Em particular, a primeira derivada de uma função, \( f'(x) \), pode indicar os intervalos em que a função original \( f(x) \) é crescente e onde é decrescente.
+
+Em geral, dada uma função \( y = f(x) \) [contínua](<../continuous-functions/>) em um intervalo \( I \) e diferenciável nos pontos interiores de \( I \):
+
+  * Se \( f'(x) > 0 \) para todo \( x \) no interior de \( I \), então \( f(x) \) é crescente em \( I \).
+  * Se \( f'(x) < 0 \) para todo \( x \) no interior de \( I \), então \( f(x) \) é decrescente em \( I \).
+  * Se \( f'(x) = 0 \) para todo \( x \) no interior de \( I \), então \( f(x) \) é constante em \( I \).
+
+
+Para demonstrar essas propriedades, usamos o [Teorema de Lagrange](<../lagrange-theorem>). Imaginemos ter dois pontos \( a \) e \( b \) \(\in I \) com \( a < b \). A seguir, consideremos um ponto \( c \) pertencente ao intervalo \( ]a, b[ \).
 
 ![](/diagrams/algebrica/increasing-decreasing-function.png)
 
-By the Lagrange’s Theorem, we have:
+Pelo Teorema de Lagrange, temos:
 
 \[f^{\prime}\left (c \right ) = \frac{f(b) - f(a)}{b - a} \]
 
-Since we have \( b - a > 0 \) and \( f'\left (c \right) > 0 \), it follows that \( f(b) - f(a) > 0 \), which implies \( f(b) > f(a) \). Since \( a \) and \( b \) are arbitrary points in \( I \), the function is increasing on \( I \).
+Como temos \( b - a > 0 \) e \( f'\left (c \right) > 0 \), segue que \( f(b) - f(a) > 0 \), o que implica \( f(b) > f(a) \). Como \( a \) e \( b \) são pontos arbitrários em \( I \), a função é crescente em \( I \).
 
-Similarly, considering the opposite case, since we have \( b - a > 0 \) and \( f'\left( c \right) < 0 \), it follows that \( f(b) - f(a) < 0 \), which implies \( f(b) < f(a) \). Since \( a \) and \( b \) are arbitrary points in \( I \), the function is decreasing on \( I \).
+De modo semelhante, considerando o caso oposto, como temos \( b - a > 0 \) e \( f'\left( c \right) < 0 \), segue que \( f(b) - f(a) < 0 \), o que implica \( f(b) < f(a) \). Como \( a \) e \( b \) são pontos arbitrários em \( I \), a função é decrescente em \( I \).
 
-## Example 1
+## Exemplo 1
 
-Let us consider the function: \[f(x) = \frac{x^4}{4} - \frac{x^2}{2}\]
+Consideremos a função: \[f(x) = \frac{x^4}{4} - \frac{x^2}{2}\]
 
 
-Let us compute its derivative: \[f'(x) = x(x^2 - 1)\]
+Calculemos sua derivada: \[f'(x) = x(x^2 - 1)\]
 
-Let us find the intervals where the derivative is greater than zero. We have:
+Vamos encontrar os intervalos em que a derivada é maior que zero. Temos:
 
-\[x > 0\] \[x^2 - 1 > 0 \implies x < -1 \text{ or } x > 1\]
+\[x > 0\] \[x^2 - 1 > 0 \implies x < -1 \text{ ou } x > 1\]
 
-By multiplying the signs of the first and second factors, we obtain the intervals where the derivative is positive.
+Multiplicando os sinais do primeiro e do segundo fatores, obtemos os intervalos em que a derivada é positiva.
 
 | | \[-1 \]| \[0 \]| \[1 \]  
 ---|---|---|---|---  
@@ -83,15 +83,15 @@ By multiplying the signs of the first and second factors, we obtain the interval
 \( x^2 - 1 > 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
 \[f'(x)\]| \( \boldsymbol{-}\)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \(\boldsymbol{+} \)  
   
-Therefore, the derivative \( x(x^2 - 1) \) is positive for:
+Portanto, a derivada \( x(x^2 - 1) \) é positiva para:
 
 \[x \in (-1,0) \cup (1,+\infty)\]
 
-##### For the sake of completeness, we recall that the sign analysis of a function, as in the given example, requires examining the signs of its individual factors and determining the overall sign for each interval by computing the product of these signs.
+##### Para fins de completude, lembramos que a análise de sinais de uma função, como no exemplo dado, exige examinar os sinais de seus fatores individuais e determinar o sinal geral para cada intervalo calculando o produto desses sinais.
 
 
-Graphically, its behavior is as follows:
+Graficamente, seu comportamento é o seguinte:
 
 ![](/diagrams/algebrica/increasing-decreasing-functions-2.png)
 
-Therefore, the function is increasing in the interval \((-1,0) \cup (1,+\infty)\) and decreasing in the interval \((-\infty, -1) \cup (0,1)\).
+Portanto, a função é crescente no intervalo \((-1,0) \cup (1,+\infty)\) e decrescente no intervalo \((-\infty, -1) \cup (0,1)\).

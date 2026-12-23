@@ -1,11 +1,11 @@
 {
   "concept": "alg.poly.concept",
-  "setup": "The polynomial's leading term is [[coeff]]x^[[exp]].",
+  "setup": "O termo principal do polinômio é [[coeff]]x^[[exp]].",
   "steps": [
     {
       "fact": "exp",
-      "say": "The degree of a polynomial is the **highest** exponent in it — the steepest power, not the number of terms. Here the exponents run up to [[exp]]."
+      "say": "O grau de um polinômio é o **maior** expoente nele — a potência mais alta, não o número de termos. Aqui os expoentes vão até [[exp]]."
     }
   ],
-  "answer": "So the degree is [[exp]]."
+  "answer": "Portanto, o grau é [[exp]]."
 }

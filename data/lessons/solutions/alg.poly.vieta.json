@@ -1,15 +1,15 @@
 {
   "concept": "alg.poly.vieta",
-  "setup": "For [[q]] = 0, you want the sum of the roots.",
+  "setup": "Para [[q]] = 0, você quer a soma das raízes.",
   "steps": [
     {
       "fact": "neg_b",
-      "say": "Vieta's shortcut: the roots add to −b. Here −b is [[neg_b]], so the sum is [[neg_b]] without solving anything."
+      "say": "Atalho de Girard: as raízes somam −b. Aqui −b é [[neg_b]], então a soma é [[neg_b]] sem resolver nada."
     },
     {
       "fact": "r1",
-      "say": "Solving would give [[r1]] and [[r2]], and those do add to [[sum]]."
+      "say": "Resolver daria [[r1]] e [[r2]], e essas realmente somam [[sum]]."
     }
   ],
-  "answer": "So the sum of the roots is [[sum]]."
+  "answer": "Portanto, a soma das raízes é [[sum]]."
 }

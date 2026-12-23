@@ -1,19 +1,19 @@
 {
   "concept": "alg.quad.word_problem",
-  "setup": "Let \\(w\\) be the width in meters.",
+  "setup": "Seja \\(w\\) a largura em metros.",
   "steps": [
     {
       "fact": "length_expr",
-      "say": "The length is \\([[length_expr]]\\), so the area equation is \\(w([[length_expr]]) = [[area]]\\)."
+      "say": "O comprimento é \\([[length_expr]]\\), então a equação da área é \\(w([[length_expr]]) = [[area]]\\)."
     },
     {
       "fact": "quadratic",
-      "say": "Expanding and moving the area gives \\([[quadratic]] = 0\\)."
+      "say": "Expandindo e passando a área para o outro lado, obtemos \\([[quadratic]] = 0\\)."
     },
     {
       "fact": "w",
-      "say": "The positive root is \\(w = [[w]]\\); the other root is negative and cannot be a width."
+      "say": "A raiz positiva é \\(w = [[w]]\\); a outra raiz é negativa e não pode ser uma largura."
     }
   ],
-  "answer": "So the width is \\([[w]]\\) meters."
+  "answer": "Portanto, a largura é \\([[w]]\\) metros."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Shifts and reflections",
-    "section": "Shifts and reflections",
+    "label": "Deslocamentos e reflexões",
+    "section": "Deslocamentos e reflexões",
     "subgoals": [
-      "Add outside the function to move vertically",
-      "Negate the output to flip it over the x-axis",
-      "Leave the shape unchanged"
+      "Some fora da função para mover verticalmente",
+      "Negue a saída para refletir em relação ao eixo x",
+      "Mantenha a forma inalterada"
     ]
   },
   {
-    "label": "Stretches and compressions",
-    "section": "Stretches and compressions",
+    "label": "Esticamentos e compressões",
+    "section": "Alongamentos e compressões",
     "subgoals": [
-      "Multiply the output for a vertical stretch",
-      "Match the input factor to the inverse horizontal change",
-      "Remember that inside changes reverse"
+      "Multiplique a saída para um esticamento vertical",
+      "Relacione o fator de entrada à variação horizontal inversa",
+      "Lembre-se de que as mudanças internas são invertidas"
     ]
   },
   {
-    "label": "Order matters",
-    "section": "Order matters",
+    "label": "A ordem importa",
+    "section": "A ordem importa",
     "subgoals": [
-      "Identify the parent function",
-      "List transformations from the outside in",
-      "Track a few key points through the changes"
+      "Identifique a função original",
+      "Liste as transformações de fora para dentro",
+      "Acompanhe alguns pontos-chave ao longo das mudanças"
     ]
   }
 ]

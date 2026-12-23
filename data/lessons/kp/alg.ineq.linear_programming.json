@@ -1,26 +1,26 @@
 [
   {
-    "label": "Feasible Regions",
-    "section": "Feasible Regions",
+    "label": "Regiões viáveis",
+    "section": "Regiões viáveis",
     "subgoals": [
-      "Graph a system of linear inequalities",
-      "Identify the feasible region"
+      "Esboçar o gráfico de um sistema de inequações lineares",
+      "Identificar a região viável"
     ]
   },
   {
-    "label": "Corner Points",
-    "section": "Corner Points",
+    "label": "Pontos extremos",
+    "section": "Pontos de vértice",
     "subgoals": [
-      "Find intersection points of boundary lines",
-      "Evaluate an objective at each corner"
+      "Encontrar os pontos de interseção das retas de fronteira",
+      "Calcular o valor de uma função objetivo em cada ponto extremo"
     ]
   },
   {
-    "label": "Optimising",
-    "section": "Optimising",
+    "label": "Otimização",
+    "section": "Otimização",
     "subgoals": [
-      "State the maximum or minimum value",
-      "Explain why a corner gives the optimum"
+      "Indicar o valor máximo ou mínimo",
+      "Explicar por que um ponto extremo fornece o ótimo"
     ]
   }
 ]

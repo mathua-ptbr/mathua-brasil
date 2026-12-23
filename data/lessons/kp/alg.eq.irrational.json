@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition of irrational equations",
+    "label": "Definição",
+    "section": "Definição de equações irracionais",
     "subgoals": [
-      "Recognize a radical equation",
-      "Identify the radical terms",
-      "Prepare to isolate them"
+      "Reconhecer uma equação irracional",
+      "Identificar os termos com radicais",
+      "Preparar-se para isolá-los"
     ]
   },
   {
-    "label": "General forms",
-    "section": "General forms of irrational equations",
+    "label": "Formas gerais",
+    "section": "Formas gerais de equações irracionais",
     "subgoals": [
-      "Isolate a radical",
-      "Raise both sides to the index",
-      "Repeat if needed"
+      "Isolar um radical",
+      "Elevar ambos os lados ao índice",
+      "Repetir se necessário"
     ]
   },
   {
-    "label": "Rational vs irrational equations",
-    "section": "Distinction between irrational and rational equations",
+    "label": "Equações racionais vs irracionais",
+    "section": "Distinção entre equações irracionais e racionais",
     "subgoals": [
-      "Classify the equation type",
-      "Choose the solving method",
-      "Check for extraneous solutions"
+      "Classificar o tipo de equação",
+      "Escolher o método de resolução",
+      "Verificar soluções estranhas"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Write the budget as an inequality",
-    "section": "Introduction to inequalities",
+    "label": "Escreva o orçamento como uma inequação",
+    "section": "Introdução às inequações",
     "subgoals": [
-      "Find the phrase that sets the limit",
-      "Decide which side of the limit is allowed",
-      "Write the cost as flat fee plus rate times the unknown"
+      "Encontre a frase que estabelece o limite",
+      "Decida qual lado do limite é permitido",
+      "Escreva o custo como taxa fixa mais valor unitário vezes a incógnita"
     ]
   },
   {
-    "label": "Solve the inequality",
-    "section": "How to solve literal first-degree inequalities",
+    "label": "Resolva a inequação",
+    "section": "Como resolver inequações literais do primeiro grau",
     "subgoals": [
-      "Take the flat fee off both sides",
-      "Divide both sides by the rate",
-      "Keep the direction of the inequality"
+      "Subtraia a taxa fixa dos dois lados",
+      "Divida os dois lados pelo valor unitário",
+      "Mantenha o sentido da inequação"
     ]
   },
   {
-    "label": "Take the greatest whole number",
-    "section": "Geometric interpretation",
+    "label": "Tome o maior número inteiro",
+    "section": "Interpretação geométrica",
     "subgoals": [
-      "Mark the solution boundary on a number line",
-      "Take the whole number that still fits",
-      "Check the next whole number is over the limit"
+      "Marque o limite da solução na reta numérica",
+      "Tome o número inteiro que ainda cabe",
+      "Verifique se o próximo número inteiro ultrapassa o limite"
     ]
   }
 ]

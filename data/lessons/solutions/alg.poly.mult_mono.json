@@ -1,15 +1,15 @@
 {
   "concept": "alg.poly.mult_mono",
-  "setup": "You are multiplying [[a]]x by ([[b]]x + [[c]]).",
+  "setup": "Você está multiplicando [[a]]x por ([[b]]x + [[c]]).",
   "steps": [
     {
       "fact": "a",
-      "say": "Multiplying a monomial by a sum means distributing it into every term inside — here by [[a]]."
+      "say": "Multiplicar um monômio por uma soma significa distribuí-lo em cada termo de dentro — aqui, por [[a]]."
     },
     {
       "fact": "ab",
-      "say": "The first term gives [[a]] × [[b]]x = [[ab]]x²; the second gives [[a]] × [[c]] = [[ac]]x."
+      "say": "O primeiro termo dá [[a]] × [[b]]x = [[ab]]x²; o segundo dá [[a]] × [[c]] = [[ac]]x."
     }
   ],
-  "answer": "So it expands to [[ab]]x² + [[ac]]x."
+  "answer": "Então a expressão se expande para [[ab]]x² + [[ac]]x."
 }

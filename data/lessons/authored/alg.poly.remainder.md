@@ -1,21 +1,21 @@
-# The remainder theorem
+# O teorema do resto
 
-Dividing a polynomial by \(x-a\) looks like long division, but the remainder can be found with one substitution. The remainder theorem says the remainder is \(f(a)\), the value of the polynomial at the number that makes the divisor zero.
+Dividir um polinômio por \(x-a\) parece uma divisão longa, mas o resto pode ser encontrado com uma única substituição. O teorema do resto diz que o resto é \(f(a)\), o valor do polinômio no número que anula o divisor.
 
-## Evaluate instead of divide
+## Calcular o valor em vez de dividir
 
-The divisor \(x-a\) is zero when \(x=a\). Substituting that value into the polynomial gives the remainder directly. For \(f(x)=x^3-2x+5\) divided by \(x-2\), the remainder is \(f(2)=8-4+5=9\).
+O divisor \(x-a\) é zero quando \(x=a\). Substituir esse valor no polinômio fornece o resto diretamente. Para \(f(x)=x^3-2x+5\) dividido por \(x-2\), o resto é \(f(2)=8-4+5=9\).
 
-This shortcut matters because long division is slow and easy to misalign. The theorem replaces a column of arithmetic with one evaluation. It works for any degree and any divisor of the form \(x-a\).
+Esse atalho importa porque a divisão longa é lenta e fácil de desalinhar. O teorema substitui uma coluna de aritmética por uma única avaliação. Ele funciona para qualquer grau e qualquer divisor da forma \(x-a\).
 
-## Why the theorem works
+## Por que o teorema funciona
 
-Write the division as \(f(x)=(x-a)q(x)+r\), where \(q\) is the quotient and \(r\) is a constant remainder. The remainder has degree lower than the divisor, so for a linear divisor it is a number.
+Escreva a divisão como \(f(x)=(x-a)q(x)+r\), em que \(q\) é o quociente e \(r\) é um resto constante. O resto tem grau menor que o divisor, então, para um divisor linear, ele é um número.
 
-Set \(x=a\). The factor \(x-a\) becomes zero, the quotient term disappears, and \(f(a)=r\). The identity holds for every \(x\), so it must hold at this particular one. That is the whole proof.
+Faça \(x=a\). O fator \(x-a\) se anula, o termo do quociente desaparece e \(f(a)=r\). A identidade vale para todo \(x\), logo deve valer nesse valor em particular. Essa é toda a demonstração.
 
-## Remainders and roots
+## Restos e raízes
 
-A remainder of zero means \(x-a\) divides the polynomial exactly, so \(a\) is a root. The remainder theorem therefore turns root testing into evaluation: if \(f(a)=0\), the factor belongs.
+Um resto zero significa que \(x-a\) divide o polinômio exatamente, então \(a\) é uma raiz. O teorema do resto, portanto, transforma o teste de raízes em uma avaliação: se \(f(a)=0\), o fator pertence à fatoração.
 
-A nonzero remainder is also useful. It says how far the polynomial is from being divisible at that point. In practice, the theorem is the fastest way to check a suspected factor before committing to a full factorisation.
+Um resto diferente de zero também é útil. Ele indica o quão longe o polinômio está de ser divisível naquele ponto. Na prática, o teorema é a maneira mais rápida de verificar um possível fator antes de partir para uma fatoração completa.

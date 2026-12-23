@@ -1,123 +1,123 @@
-> Content sourced from [Algebrica](https://algebrica.org/quadratic-inequalities/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/quadratic-inequalities/), CC BY-NC 4.0
 
-## What are quadratic inequalities?
+## O que são inequações do 2º grau?
 
-A quadratic inequality or [inequality](<../inequalities/>) of degree two is a second-degree [polynomial](<../polynomials/>) inequality in one variable. The standard form of a quadratic inequality presents the same organization of terms as a [quadratic equation](<../quadratic-equations/>), but instead of the equal sign, it presents the signs \( > \), \( < \), \( \geq \), or \( \leq \).
+Uma inequação do 2º grau ou [inequação](<../inequalities/>) de grau dois é uma inequação [polinomial](<../polynomials/>) de segundo grau em uma variável. A forma geral de uma inequação do 2º grau apresenta a mesma organização de termos que uma [equação do 2º grau](<../quadratic-equations/>), mas, em vez do sinal de igual, apresenta os sinais \( > \), \( < \), \( \geq \) ou \( \leq \).
 
-A quadratic inequality is of the form:
+Uma inequação do 2º grau tem a forma:
 
-\[ax^2 + bx + c \gt 0 \quad \text{where} \quad a \neq 0\]
+\[ax^2 + bx + c \gt 0 \quad \text{onde} \quad a \neq 0\]
 
-  * The coefficients \(a\), \(b\), and \(c\) are constants and \(x\) represents the variable.
-  * \(a\) is the coefficient of the quadratic term \(x^2\), \(b\) the coefficient of the linear term \(x\) and \(c\) the constant term.
-  * When \(a\) is equal to zero, the equation degenerates into a linear equation \(bx + c = 0\), or a constant equation, depending on the values of \(b\) and \(c\).
+  * Os coeficientes \(a\), \(b\) e \(c\) são constantes e \(x\) representa a variável.
+  * \(a\) é o coeficiente do termo quadrático \(x^2\), \(b\) o coeficiente do termo linear \(x\) e \(c\) o termo constante.
+  * Quando \(a\) é igual a zero, a equação degenera em uma equação linear \(bx + c = 0\), ou em uma equação constante, dependendo dos valores de \(b\) e \(c\).
 
 
-Quadratic inequalities not presented in standard form can be converted by transferring all terms to one side, resulting in zero on the right-hand side. For example, the inequality:
+Inequações do 2º grau que não estão na forma geral podem ser convertidas transferindo todos os termos para um lado, resultando em zero no lado direito. Por exemplo, a inequação:
 
 \[x^2 + 3 < 2x + 1\]
 
-is rewritten as \(x^2 - 2x + 2 < 0\) prior to applying the methods outlined in this section.
+é reescrita como \(x^2 - 2x + 2 < 0\) antes de aplicar os métodos descritos nesta seção.
 
-## The nature of quadratic inequality solutions
+## A natureza das soluções de uma inequação do 2º grau
 
-The solution to a quadratic inequality is typically expressed as a range of values that satisfy the inequality, rather than a single value. Depending on the sign of the quadratic expression and the nature of its roots, the solution may consist of:
+A solução de uma inequação do 2º grau é tipicamente expressa como um intervalo de valores que satisfazem a inequação, e não como um único valor. Dependendo do sinal da expressão quadrática e da natureza de suas raízes, a solução pode consistir em:
 
-  * an open or closed interval (a continuous set of values),
-  * two separate intervals,
-  * a single value, in cases where the inequality is satisfied only at one point,
-  * or no solution, when the inequality is never true for any real number.
-
-
-These outcomes depend on the discriminant of the associated quadratic equation and on the direction of the inequality symbol \(\gt, \lt \). Understanding this structure is essential for interpreting the graphical behavior of the parabola and identifying which regions of the number line satisfy the condition.
-
-## Resolution method
-
-The first step in solving a quadratic inequality is to find solutions to the corresponding second-degree equation. Then, based on the sign of the inequality, the range of values that satisfy it can be determined. Two widely used methods exist to obtain the solutions of the quadratic equation: the [quadratic formula](<../quadratic-formula/>) and the [factorization method](<../factoring-quadratic-equations/>).
-
-##### The quadratic formula provides solutions to any quadratic equation in a straightforward and systematic way, while the factorization method involves factoring the quadratic expression to obtain its solutions. Both methods are practical and widely used for solving quadratic equations.
+  * um intervalo aberto ou fechado (um conjunto contínuo de valores),
+  * dois intervalos separados,
+  * um único valor, nos casos em que a inequação é satisfeita apenas em um ponto,
+  * ou nenhuma solução, quando a inequação nunca é verdadeira para nenhum número real.
 
 
-Given an inequality in standard form \(ax^2 +bx +c \gt 0\) or \(ax^2 +bx +c \lt 0\), let’s translate it into the associated equation by setting the polynomial equal to zero. Thus, we obtain a second-degree equation in the form:  
+Esses resultados dependem do discriminante da equação do 2º grau associada e da direção do símbolo da inequação \(\gt, \lt \). Compreender essa estrutura é essencial para interpretar o comportamento gráfico da parábola e identificar quais regiões da reta numérica satisfazem a condição.
+
+## Método de resolução
+
+O primeiro passo para resolver uma inequação do 2º grau é encontrar as soluções da equação de segundo grau correspondente. Em seguida, com base no sinal da inequação, pode-se determinar o intervalo de valores que a satisfazem. Existem dois métodos amplamente utilizados para obter as soluções da equação do 2º grau: a [fórmula de Bhaskara](<../quadratic-formula/>) e o [método de fatoração](<../factoring-quadratic-equations/>).
+
+##### A fórmula de Bhaskara fornece soluções para qualquer equação do 2º grau de maneira direta e sistemática, enquanto o método de fatoração consiste em fatorar a expressão quadrática para obter suas soluções. Ambos os métodos são práticos e amplamente utilizados para resolver equações do 2º grau.
+
+
+Dada uma inequação na forma geral \(ax^2 +bx +c \gt 0\) ou \(ax^2 +bx +c \lt 0\), vamos transformá-la na equação associada igualando o polinômio a zero. Assim, obtemos uma equação de segundo grau na forma:  
 \[ax^2 +bx +c = 0 \]
 
-The real [roots](<../roots-of-a-polynomial/>) of the associated equation partition the real line into subintervals on which the quadratic polynomial preserves a constant sign. By determining the sign of the expression on each of these intervals, we can identify the values that satisfy the inequality.
+As [raízes](<../roots-of-a-polynomial/>) reais da equação associada dividem a reta real em subintervalos nos quais o polinômio quadrático mantém um sinal constante. Determinando o sinal da expressão em cada um desses intervalos, podemos identificar os valores que satisfazem a inequação.
 
-###### It is often useful to understand how the behaviour of a quadratic expression changes when the coefficients depend on a parameter. In these cases, the sign of the quadratic expression is governed by the discriminant as a function of the parameter, and the intervals of positivity or negativity may shift accordingly. A complete discussion of this topic can be found in the dedicated entry on [quadratic equations with parameters](<../quadratic-equations-with-parameters/>).
+###### Muitas vezes é útil entender como o comportamento de uma expressão quadrática muda quando os coeficientes dependem de um parâmetro. Nesses casos, o sinal da expressão quadrática é governado pelo discriminante em função do parâmetro, e os intervalos de positividade ou negatividade podem se deslocar de acordo. Uma discussão completa desse tópico pode ser encontrada na entrada dedicada sobre [equações do 2º grau com parâmetros](<../quadratic-equations-with-parameters/>).
 
-## Solutions when \(\Delta > 0\)
+## Soluções quando \(\Delta > 0\)
 
-As mentioned earlier, quadratic inequalities, unlike equations, typically yield a solution set consisting of a range of values, determined by the sign of the inequality. Given \(\Delta > 0\) (the discriminant of the [quadratic formula](<../quadratic-formula/>)), the associated equation has two distinct real roots \(x_1\) and \(x_2\). Assuming for simplicity that \(x_1 < x_2\), we have the following cases:
+Como mencionado anteriormente, as inequações do 2º grau, diferentemente das equações, tipicamente produzem um conjunto solução que consiste em um intervalo de valores, determinado pelo sinal da inequação. Dado \(\Delta > 0\) (o discriminante da [fórmula de Bhaskara](<../quadratic-formula/>)), a equação associada tem duas raízes reais distintas \(x_1\) e \(x_2\). Supondo, por simplicidade, que \(x_1 < x_2\), temos os seguintes casos:
 
-When the inequality is of the form \(ax^2+bx+c \geq 0\) or \(ax^2+bx+c > 0\):
+Quando a inequação é da forma \(ax^2+bx+c \geq 0\) ou \(ax^2+bx+c > 0\):
 
-\[\begin{align} x \leq x_1 \lor x \geq x_2 &\quad \text{for} \quad ax^2+bx+c \geq 0 \\\\[0.5em] x < x_1 \lor x > x_2 &\quad \text{for} \quad ax^2+bx+c > 0 \end{align} \]
+\[\begin{align} x \leq x_1 \lor x \geq x_2 &\quad \text{para} \quad ax^2+bx+c \geq 0 \\\\[0.5em] x < x_1 \lor x > x_2 &\quad \text{para} \quad ax^2+bx+c > 0 \end{align} \]
 
-When the inequality is of the form \(ax^2+bx+c \leq 0\) or \(ax^2+bx+c < 0\):
+Quando a inequação é da forma \(ax^2+bx+c \leq 0\) ou \(ax^2+bx+c < 0\):
 
-\[\begin{align} x_1 \leq x \leq x_2 &\quad \text{for} \quad ax^2+bx+c \leq 0 \\\\[0.5em] x_1 < x < x_2 &\quad \text{for} \quad ax^2+bx+c < 0 \end{align} \]
+\[\begin{align} x_1 \leq x \leq x_2 &\quad \text{para} \quad ax^2+bx+c \leq 0 \\\\[0.5em] x_1 < x < x_2 &\quad \text{para} \quad ax^2+bx+c < 0 \end{align} \]
 
-From a geometric perspective, recalling that a second-degree polynomial represents a [parabola](<../parabola/>), we obtain the following intervals:
+Do ponto de vista geométrico, lembrando que um polinômio de segundo grau representa uma [parábola](<../parabola/>), obtemos os seguintes intervalos:
 
 ![](/diagrams/algebrica/quadratic-inequalities-1-1.png)
 
-###### Unless otherwise specified, the assumption \(a > 0\) is maintained throughout this page. If \(a < 0\), the parabola opens downward, and the solution sets in the subsequent sections are reversed: expressions positive for \(a > 0\) become negative for \(a < 0\), and the converse holds.
+###### Salvo indicação em contrário, a hipótese \(a > 0\) é mantida ao longo de toda esta página. Se \(a < 0\), a parábola tem concavidade voltada para baixo, e os conjuntos solução nas seções seguintes se invertem: expressões positivas para \(a > 0\) tornam-se negativas para \(a < 0\), e vice-versa.
 
-## Solutions when \(\Delta = 0\)
+## Soluções quando \(\Delta = 0\)
 
-When \(\Delta = 0\), the associated equation has a single real root of multiplicity two, denoted \(x_1 = x_2\). We have the following cases:
+Quando \(\Delta = 0\), a equação associada tem uma única raiz real de multiplicidade dois, denotada \(x_1 = x_2\). Temos os seguintes casos:
 
-When the inequality is of the form \(ax^2+bx+c \geq 0\) or \(ax^2+bx+c > 0\):
+Quando a inequação é da forma \(ax^2+bx+c \geq 0\) ou \(ax^2+bx+c > 0\):
 
-\[\begin{align} \forall , x &\quad \text{for} \quad ax^2+bx+c \geq 0 \\\\[0.5em] \forall , x \neq x_1 &\quad \text{for} \quad ax^2+bx+c > 0 \end{align} \]
+\[\begin{align} \forall , x &\quad \text{para} \quad ax^2+bx+c \geq 0 \\\\[0.5em] \forall , x \neq x_1 &\quad \text{para} \quad ax^2+bx+c > 0 \end{align} \]
 
-When the inequality is of the form \(ax^2+bx+c \leq 0\) or \(ax^2+bx+c < 0\):
+Quando a inequação é da forma \(ax^2+bx+c \leq 0\) ou \(ax^2+bx+c < 0\):
 
-\[\begin{align} x = x_1 &\quad \text{for} \quad ax^2+bx+c \leq 0 \\\\[0.5em] \not\exists , x &\quad \text{for} \quad ax^2+bx+c < 0 \end{align} \]
+\[\begin{align} x = x_1 &\quad \text{para} \quad ax^2+bx+c \leq 0 \\\\[0.5em] \not\exists , x &\quad \text{para} \quad ax^2+bx+c < 0 \end{align} \]
 
-From a geometric point of view, when \(\Delta = 0\), the curve always takes positive values (assuming the coefficient \(a\) is greater than zero). The only point where the curve touches the x-axis is at the double root, where the value of the expression is zero \(x_1 = x_2\).
+Do ponto de vista geométrico, quando \(\Delta = 0\), a curva assume sempre valores positivos (supondo que o coeficiente \(a\) seja maior que zero). O único ponto em que a curva toca o eixo x é na raiz dupla, onde o valor da expressão é zero \(x_1 = x_2\).
 
 ![](/diagrams/algebrica/quadratic-inequalities-2.png)
 
-## Solutions when \(\Delta \lt 0\)
+## Soluções quando \(\Delta \lt 0\)
 
-Given \( \Delta < 0 \), the associated quadratic equation has [complex roots](<../quadratic-equations-with-complex-solutions/>). Therefore, the parabola does not intersect the x-axis. Based on the inequality sign and the sign of the leading coefficient ( a ), we distinguish the following cases:
+Dado \( \Delta < 0 \), a equação do 2º grau associada tem [raízes complexas](<../quadratic-equations-with-complex-solutions/>). Portanto, a parábola não intersecta o eixo x. Com base no sinal da inequação e no sinal do coeficiente principal ( a ), distinguimos os seguintes casos:
 
-  * When the inequality is of the form \(ax^2+bx+c \geq 0 \) or \(ax^2+bx+c \gt 0 \) we have for both cases: \(\forall \, x\)
+  * Quando a inequação é da forma \(ax^2+bx+c \geq 0 \) ou \(ax^2+bx+c \gt 0 \) temos, para ambos os casos: \(\forall \, x\)
 
-  * When the inequality is of the form \(ax^2+bx+c \leq 0 \) or \(ax^2+bx+c \lt 0 \) we have for both cases: \(\not\exists \; x\)
+  * Quando a inequação é da forma \(ax^2+bx+c \leq 0 \) ou \(ax^2+bx+c \lt 0 \) temos, para ambos os casos: \(\not\exists \; x\)
 
 
 ![](/diagrams/algebrica/quadratic-inequalities-3.png)
 
-When the coefficient \( a \) is positive, the concavity of the parabola is upward, while when \( a \) is negative, the concavity is downward. In the examples, we assumed the expressions were rewritten in the form \( ax^2 + bx + c > 0 \) with \( a \) positive, resulting in a concave-up parabola.
+Quando o coeficiente \( a \) é positivo, a concavidade da parábola é voltada para cima, enquanto quando \( a \) é negativo, a concavidade é voltada para baixo. Nos exemplos, supusemos que as expressões foram reescritas na forma \( ax^2 + bx + c > 0 \) com \( a \) positivo, resultando em uma parábola com concavidade voltada para cima.
 
-## Example 1
+## Exemplo 1
 
-Solve the quadratic inequality: \[2x^2 +5x - 3 \gt 0 \]
+Resolva a inequação do 2º grau: \[2x^2 +5x - 3 \gt 0 \]
 
-As illustrated above, the first fundamental step is to move to the associated quadratic equation by setting the polynomial equal to zero:
+Como ilustrado acima, o primeiro passo fundamental é passar para a equação do 2º grau associada, igualando o polinômio a zero:
 
 \[2x^2+5x-3 = 0 \]
 
-Now we use the [quadratic formula](<../quadratic-formula/>) to find the solutions of the equation.
+Agora usamos a [fórmula de Bhaskara](<../quadratic-formula/>) para encontrar as soluções da equação.
 
 \[\begin{align} x_{1,2} &= \frac{-5 \pm \sqrt{5^2 -4\cdot(2)\cdot(-3)}}{2\cdot 2} \\\\[1em] &= \frac{-5 \pm \sqrt{25 +24}}{4} \\\\[1em] &= \frac{-5 \pm 7}{4} \\\\[1em] \end{align}\]
 
 
-We obtain: \[x_1 = \frac{2}{4} \to \frac{1}{2} \] \[x_2 = - \frac{12}{4} \to -3 \]
+Obtemos: \[x_1 = \frac{2}{4} \to \frac{1}{2} \] \[x_2 = - \frac{12}{4} \to -3 \]
 
 
-Now determine the range of solutions to the inequality. We can use the graphical method to determine it visually. The inequality is of the form \(ax^2 +bx +c \gt 0\). We have:
+Agora determinamos o intervalo de soluções da inequação. Podemos usar o método gráfico para determiná-lo visualmente. A inequação é da forma \(ax^2 +bx +c \gt 0\). Temos:
 
 | \[-3\]| \[\frac{1}{2}\]|   
 ---|---|---|---  
 | | |   
 | | |   
   
-The solution of the inequality is: \[x \lt -3 \;\lor\; x \gt \frac{1}{2} \quad\text{or}\quad x \in \left(-\infty, -3\right) \cup \left(\frac{1}{2}, +\infty\right) \]
+A solução da inequação é: \[x \lt -3 \;\lor\; x \gt \frac{1}{2} \quad\text{ou}\quad x \in \left(-\infty, -3\right) \cup \left(\frac{1}{2}, +\infty\right) \]
 
-If the inequality had been of the form \(2x^2 +5x - 3 \lt 0\) we would have had:
+Se a inequação fosse da forma \(2x^2 +5x - 3 \lt 0\) teríamos:
 
 | \[-3\]| \[\frac{1}{2}\]|   
 ---|---|---|---  
@@ -126,23 +126,23 @@ If the inequality had been of the form \(2x^2 +5x - 3 \lt 0\) we would have had:
 | | |   
 | | |   
   
-In this case, the range of values to be considered is \(-3 \lt x \lt \frac{1}{2}\) and the solution to the equation is \(x \in \left(-3,\frac{1}{2}\right)\).
+Nesse caso, o intervalo de valores a considerar é \(-3 \lt x \lt \frac{1}{2}\) e a solução da equação é \(x \in \left(-3,\frac{1}{2}\right)\).
 
-## Sign analysis
+## Análise de sinais
 
-Another useful method for solving inequalities is [sign analysis](<../sign-analysis-in-inequalities/>). This method is used to determine the intervals where a given expression is positive, negative, or zero. For example, consider the following inequality:
+Outro método útil para resolver inequações é a [análise de sinais](<../sign-analysis-in-inequalities/>). Esse método é usado para determinar os intervalos em que uma dada expressão é positiva, negativa ou zero. Por exemplo, considere a seguinte inequação:
 
 \[x^2 - 2x - 3 > 0 \]
 
-The polynomial can be [factored](<../factoring-ac-method/>) as follows:
+O polinômio pode ser [fatorado](<../factoring-ac-method/>) da seguinte forma:
 
 \[(x - 3)(x + 1) > 0 \]
 
-According to the sign product rule, this polynomial factored into the product of two factors is positive when the following condition is met:
+De acordo com a regra do produto dos sinais, esse polinômio fatorado no produto de dois fatores é positivo quando a seguinte condição é satisfeita:
 
 \[\begin{align} &x - 3 > 0 \rightarrow x > 3 \\\\[0.5em] &x + 1 >0 \rightarrow x > -1 \end{align} \]
 
-Now, we represent the values on a number line and mark the corresponding intervals of positivity and negativity. We have:
+Agora, representamos os valores em uma reta numérica e marcamos os intervalos correspondentes de positividade e negatividade. Temos:
 
 | | \[-1 \]| \[3 \]  
 ---|---|---|---  
@@ -150,37 +150,37 @@ Now, we represent the values on a number line and mark the corresponding interva
 \[x -3 > 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
 \[(x + 1)(x - 3) > 0 \]| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
   
-###### A product of two factors is positive when both factors share the same sign, and negative when they have opposite signs; a complete treatment of this method is available in the dedicated entry on [sign analysis](<../sign-analysis-in-inequalities/>).
+###### Um produto de dois fatores é positivo quando ambos os fatores têm o mesmo sinal, e negativo quando têm sinais opostos; um tratamento completo desse método está disponível na entrada dedicada sobre [análise de sinais](<../sign-analysis-in-inequalities/>).
 
-In the last row, we insert the result of the product of the signs between the sign from row 1 and that from row 2, for each interval. The intervals that satisfy our initial inequality are:
+Na última linha, inserimos o resultado do produto dos sinais entre o sinal da linha 1 e o da linha 2, para cada intervalo. Os intervalos que satisfazem nossa inequação inicial são:
 
-\[x < -1 \quad \text{and} \quad x > 3 \]
+\[x < -1 \quad \text{e} \quad x > 3 \]
 
-In interval notation, the solution set is:
+Em notação de intervalo, o conjunto solução é:
 
 \[(-\infty, -1) \cup (3, +\infty)\]
 
-Plotting the curve on the axes, we obtain:
+Traçando a curva nos eixos, obtemos:
 
 ![](/diagrams/algebrica/quadratic-inequalities-4-1.png)
 
-In this way, we have solved the inequality using the sign table without resorting to solving the associated quadratic equation using the [quadratic formula](<../quadratic-formula>), which would have led to the same result.
+Dessa forma, resolvemos a inequação usando a tabela de sinais sem recorrer à resolução da equação do 2º grau associada pela [fórmula de Bhaskara](<../quadratic-formula>), o que teria levado ao mesmo resultado.
 
-## Example 2
+## Exemplo 2
 
-Consider the following inequality, where the discriminant will play a decisive role in determining the solution: \[3x^2 - 2x + 5 > 0\]
+Considere a seguinte inequação, em que o discriminante desempenhará um papel decisivo na determinação da solução: \[3x^2 - 2x + 5 > 0\]
 
-The discriminant of the associated equation \(3x^2 - 2x + 5 = 0\) is computed as follows: \[\Delta = (-2)^2 - 4 \cdot 3 \cdot 5 = 4 - 60 = -56\]
+O discriminante da equação associada \(3x^2 - 2x + 5 = 0\) é calculado da seguinte forma: \[\Delta = (-2)^2 - 4 \cdot 3 \cdot 5 = 4 - 60 = -56\]
 
-Because \(\Delta < 0\) and the leading coefficient \(a = 3 > 0\), the parabola opens upward and does not intersect the x-axis.
+Como \(\Delta < 0\) e o coeficiente principal \(a = 3 > 0\), a parábola tem concavidade voltada para cima e não intersecta o eixo x.
 
-![Quadratic inequalities.](/diagrams/algebrica/quadratic-inequalities-8.png)
+![Inequações do 2º grau.](/diagrams/algebrica/quadratic-inequalities-8.png)
 
-As a result, the quadratic expression remains strictly positive for all real values of \(x\).
+Como resultado, a expressão quadrática permanece estritamente positiva para todos os valores reais de \(x\).
 
-The solution is: \[\forall \, x \in \mathbb{R}\]
+A solução é: \[\forall \, x \in \mathbb{R}\]
 
-## Selected references
+## Referências selecionadas
 
   * **Stony Brook University**. [Quadratic Inequalities](https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-31-Handout.pdf)
   * **University of Illinois at Chicago, J. Baldwin**. [Solving Inequalities and Quadratics](http://homepages.math.uic.edu/~jbaldwin/alginit/solquadsh.pdf)

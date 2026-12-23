@@ -1,29 +1,29 @@
 [
   {
-    "label": "Factor before cancelling",
-    "section": "Factor before cancelling",
+    "label": "Fatorar antes de cancelar",
+    "section": "Fatorar antes de cancelar",
     "subgoals": [
-      "Factor the numerator completely",
-      "Factor the denominator completely",
-      "Match whole factors, not single terms"
+      "Fatorar o numerador completamente",
+      "Fatorar o denominador completamente",
+      "Cancelar fatores inteiros, não termos isolados"
     ]
   },
   {
-    "label": "Cancel a common factor",
-    "section": "Cancel a common factor",
+    "label": "Cancelar um fator comum",
+    "section": "Cancelar um fator comum",
     "subgoals": [
-      "Cancel one matching factor",
-      "Write the remaining factor",
-      "Do not cancel terms inside a sum"
+      "Cancelar um fator correspondente",
+      "Escrever o fator restante",
+      "Não cancelar termos dentro de uma soma"
     ]
   },
   {
-    "label": "Keep the domain restriction",
-    "section": "Keep the domain restriction",
+    "label": "Manter a restrição do domínio",
+    "section": "Manter a restrição do domínio",
     "subgoals": [
-      "Find the zero of each cancelled factor",
-      "State the excluded values",
-      "Keep the original domain"
+      "Encontrar o zero de cada fator cancelado",
+      "Indicar os valores excluídos",
+      "Manter o domínio original"
     ]
   }
 ]

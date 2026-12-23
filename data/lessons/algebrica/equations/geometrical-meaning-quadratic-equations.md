@@ -1,38 +1,38 @@
-> Content sourced from [Algebrica](https://algebrica.org/geometrical-meaning-quadratic-equations/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/geometrical-meaning-quadratic-equations/), CC BY-NC 4.0
 
-## From Equation to Parabola
+## Da Equação à Parábola
 
-The graphical representation of the related function \( y = ax^2 + bx + c \), associated with a [quadratic equation](<../quadratic-equations/>) \( ax^2 + bx + c = 0 \), is a [parabola](<../parabola>). Its vertex corresponds to the [maximum or minimum](<..maximum-minimum-and-inflection-points/>) point of the curve, depending on the sign of the coefficient \( a \): the vertex is a minimum if \( a > 0 \) and a maximum if \( a < 0 \). The shape and position of the parabola are determined by the values of the coefficients \( a \), \( b \), and \( c \).
+A representação gráfica da função associada \( y = ax^2 + bx + c \), relacionada a uma [equação do 2º grau](<../quadratic-equations/>) \( ax^2 + bx + c = 0 \), é uma [parábola](<../parabola>). Seu vértice corresponde ao ponto de [máximo ou mínimo](<..maximum-minimum-and-inflection-points/>) da curva, dependendo do sinal do coeficiente \( a \): o vértice é um ponto de mínimo se \( a > 0 \) e um ponto de máximo se \( a < 0 \). A forma e a posição da parábola são determinadas pelos valores dos coeficientes \( a \), \( b \) e \( c \).
 
-  * The coefficient \( a \) controls the direction, width, and steepness of the parabola: larger [absolute values](<../absolute-value>) of \( a \) make the graph narrower, while smaller values make it wider.
-  * The coefficient \( b \) influences the horizontal position of the vertex.
-  * The constant term \( c \) determines the vertical shift of the entire curve.
-
-
-If the parabola is expressed in standard form as \( f(x) = ax^2 + bx + c \), then:
-
-  * If \( a > 0 \), the parabola opens upward \( \cup \) and has a minimum point.
-
-  * If \( a < 0 \), the parabola opens downward \( \cap \) and has a maximum point.
-
-  * In both cases, the coordinates of the vertex are given by: \[V = \left(-\frac{b}{2a},\ f\left(-\frac{b}{2a}\right)\right) \]
+  * O coeficiente \( a \) controla a direção, a largura e a inclinação da parábola: [valores absolutos](<../absolute-value>) maiores de \( a \) tornam o gráfico mais estreito, enquanto valores menores o tornam mais largo.
+  * O coeficiente \( b \) influencia a posição horizontal do vértice.
+  * O termo constante \( c \) determina o deslocamento vertical de toda a curva.
 
 
-If the parabola is expressed in the standard form \( f(y) = ay^2 + by + c \), then:
+Se a parábola for expressa na forma geral como \( f(x) = ax^2 + bx + c \), então:
 
-  * If \( a > 0 \), the parabola opens to the right \( \subset \).
+  * Se \( a > 0 \), a parábola tem concavidade voltada para cima \( \cup \) e possui um ponto de mínimo.
 
-  * If \( a < 0 \), the parabola opens to the left \( \supset \).
+  * Se \( a < 0 \), a parábola tem concavidade voltada para baixo \( \cap \) e possui um ponto de máximo.
 
-  * In both cases, the vertex coordinates are given by: \[V = \left(f\left(-\frac{b}{2a}\right),\ -\frac{b}{2a}\right) \]
+  * Em ambos os casos, as coordenadas do vértice são dadas por: \[V = \left(-\frac{b}{2a},\ f\left(-\frac{b}{2a}\right)\right) \]
 
 
-## Vertex and symmetry in special cases
+Se a parábola for expressa na forma geral \( f(y) = ay^2 + by + c \), então:
 
-Graphically, a generic \(y = ax^2 + bx + c\) parabola with its axis parallel to the y-axis looks like the following:
+  * Se \( a > 0 \), a parábola tem concavidade voltada para a direita \( \subset \).
+
+  * Se \( a < 0 \), a parábola tem concavidade voltada para a esquerda \( \supset \).
+
+  * Em ambos os casos, as coordenadas do vértice são dadas por: \[V = \left(f\left(-\frac{b}{2a}\right),\ -\frac{b}{2a}\right) \]
+
+
+## Vértice e simetria em casos especiais
+
+Graficamente, uma parábola genérica \(y = ax^2 + bx + c\) com seu eixo paralelo ao eixo y tem o seguinte aspecto:
 
 ![](/diagrams/algebrica/parabola-5-1.png)
 
-  * When \( b = 0 \) and \( c \neq 0 \) the equation becomes \(y = ax^2 + c\). The parabola has its vertex at \( V(0, c) \), and its axis of symmetry is the y-axis.
+  * Quando \( b = 0 \) e \( c \neq 0 \), a equação se torna \(y = ax^2 + c\). A parábola tem seu vértice em \( V(0, c) \), e seu eixo de simetria é o eixo y.
 
-  * When Case: \( c = 0 \) and \( b \neq 0 \) the equation becomes \(y = ax^2 + bx\). The parabola has its vertex at: \[V \left( -\frac{b}{2a}, -\frac{b^2}{4a} \right) \] The parabola always passes through the origin ( 0, 0 ).
+  * Quando Caso: \( c = 0 \) e \( b \neq 0 \), a equação se torna \(y = ax^2 + bx\). A parábola tem seu vértice em: \[V \left( -\frac{b}{2a}, -\frac{b^2}{4a} \right) \] A parábola sempre passa pela origem ( 0, 0 ).

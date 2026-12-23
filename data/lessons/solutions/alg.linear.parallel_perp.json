@@ -1,17 +1,17 @@
 {
   "concept": "alg.linear.parallel_perp",
-  "setup": "The given line has slope [[m]], and the line in question is related to it.",
+  "setup": "A reta dada tem coeficiente angular [[m]], e a reta em questão está relacionada a ela.",
   "steps": [
     {
       "fact": "parallel",
-      "say": "Parallel lines never meet and run in exactly the same direction, so their slopes are equal — not merely alike, equal.",
+      "say": "Retas paralelas nunca se encontram e seguem exatamente a mesma direção, então seus coeficientes angulares são iguais — não apenas parecidos, iguais.",
       "optional": true
     },
     {
       "fact": "perp",
-      "say": "Perpendicular lines meet at a right angle, and the slopes of two lines meeting at a right angle are negative reciprocals: flip the sign and turn the fraction upside down.",
+      "say": "Retas perpendiculares se encontram formando um ângulo reto, e os coeficientes angulares de duas retas que se cruzam em ângulo reto são inversos com sinal trocado: troque o sinal e inverta a fração.",
       "optional": true
     }
   ],
-  "answer": "So the slope is [[answer]]."
+  "answer": "Portanto, o coeficiente angular é [[answer]]."
 }

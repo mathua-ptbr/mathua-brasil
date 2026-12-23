@@ -1,16 +1,16 @@
 [
   {
-    "label": "Conic sections intro",
-    "section": "Introduction to conic sections",
+    "label": "Introdução às cônicas",
+    "section": "Introdução às cônicas",
     "subgoals": [
-      "Recognize the circle as a conic section",
-      "Identify the standard form",
-      "Locate center and radius"
+      "Reconhecer a circunferência como uma cônica",
+      "Identificar a forma canônica",
+      "Localizar o centro e o raio"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "The centre and radius sit in the standard form",
-      "caption": "A circle written as (x − h)² + (y − k)² = r² has centre (h, k) and radius r. Here (x − 1)² + (y + 2)² = 4, so the centre is (1, −2) and the radius is 2. The expanded equation in the figure has the same centre and radius.",
+      "title": "O centro e o raio aparecem na forma canônica",
+      "caption": "Uma circunferência escrita como (x − h)² + (y − k)² = r² tem centro (h, k) e raio r. Aqui (x − 1)² + (y + 2)² = 4, então o centro é (1, −2) e o raio é 2. A equação expandida na figura tem o mesmo centro e o mesmo raio.",
       "params": {
         "A": 1,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": 1
       },
       "predict": {
-        "question": "For (x − 1)² + (y + 2)² = 4, what are the centre and radius?",
+        "question": "Para (x − 1)² + (y + 2)² = 4, quais são o centro e o raio?",
         "options": [
-          "Centre (−1, 2), radius 2",
-          "Centre (1, −2), radius 2",
-          "Centre (1, −2), radius 4"
+          "Centro (−1, 2), raio 2",
+          "Centro (1, −2), raio 2",
+          "Centro (1, −2), raio 4"
         ],
         "answer": 1,
-        "explain": "The signs inside the squares flip when you read the centre: h = 1 and k = −2. The right side is r² = 4, so r = 2, not 4."
+        "explain": "Os sinais dentro dos quadrados se invertem ao ler o centro: h = 1 e k = −2. O lado direito é r² = 4, então r = 2, e não 4."
       }
     }
   },
   {
-    "label": "What is a circumference",
-    "section": "What is a circumference",
+    "label": "O que é uma circunferência",
+    "section": "O que é uma circunferência",
     "subgoals": [
-      "Relate circumference to the radius",
-      "Use the circumference formula",
-      "Connect to the circle equation"
+      "Relacionar o comprimento da circunferência ao raio",
+      "Usar a fórmula do comprimento da circunferência",
+      "Conectar à equação da circunferência"
     ]
   },
   {
-    "label": "Center and radius from general form",
-    "section": "Center and radius from the general form",
+    "label": "Centro e raio a partir da forma geral",
+    "section": "Centro e raio a partir da forma geral",
     "subgoals": [
-      "Complete the square",
-      "Rewrite in standard form",
-      "Read off the center and radius"
+      "Completar o quadrado",
+      "Reescrever na forma canônica",
+      "Identificar o centro e o raio"
     ]
   }
 ]

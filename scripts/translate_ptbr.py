@@ -29,6 +29,8 @@ DONE_KP_TRACK3B = {
 }
 HEADING_RE = re.compile(r"^##\s+(.+?)\s*$", re.M)
 HEADING_LEVEL_RE = re.compile(r"^(#{1,4})\s+(.+?)\s*$", re.M)
+IMG_URL_RE = re.compile(r"!\[[^\]\n]*\]\(([^)\n]+)\)")
+LINK_URL_RE = re.compile(r"(?<!!)\[[^\]\n]+\]\(([^)\n]+)\)")
 SECTION_DELIM_RE = re.compile(r"\\\\[()\[\]]|\\[()\[\]]|\$\$?")
 _LESSONS_BY_CID = None
 FENCE_RE = re.compile(r"^```[a-zA-Z0-9_-]*\n(.*?)\n```$", re.S)
@@ -174,11 +176,22 @@ def translate_with_qa(api_key, model, sys_prompt, user_prompt, validator, json_m
 def translate_markdown_text(api_key, model, sys_prompt, orig_md, rel_path, is_teaching=False):
     orig_h2 = extract_headings(orig_md)
     orig_counts = heading_level_counts(orig_md) if is_teaching else None
+    is_algebrica = rel_path.startswith("data/lessons/algebrica/")
+    orig_imgs = IMG_URL_RE.findall(orig_md) if is_algebrica else None
+    orig_links = LINK_URL_RE.findall(orig_md) if is_algebrica else None
+    orig_katex_errs = []
+    qa.check_katex(orig_md, rel_path, orig_katex_errs)
 
     def validate(raw):
         out = strip_fences(raw).rstrip() + "\n"
         errs, warns = [], []
-        qa.check_katex(out, rel_path, errs)
+        if not orig_katex_errs:
+            qa.check_katex(out, rel_path, errs)
+        else:
+            k_errs = []
+            qa.check_katex(out, rel_path, k_errs)
+            if k_errs and k_errs != orig_katex_errs:
+                errs.extend(k_errs)
         qa.check_text_hygiene(out, rel_path, errs, warns)
         if is_teaching:
             got_counts = heading_level_counts(out)
@@ -190,13 +203,24 @@ def translate_markdown_text(api_key, model, sys_prompt, orig_md, rel_path, is_te
             got_h = extract_headings(out)
             if len(got_h) != len(orig_h2):
                 errs.append(f"## heading count {len(got_h)} != {len(orig_h2)} (expected {orig_h2})")
+        if is_algebrica:
+            if IMG_URL_RE.findall(out) != orig_imgs:
+                errs.append("image URLs changed or missing")
+            if sorted(LINK_URL_RE.findall(out)) != sorted(orig_links):
+                errs.append("markdown link targets changed or missing")
         return out, errs, warns
 
     if is_teaching:
         lvl_desc = ", ".join(f"{'#' * k}={v}" for k, v in orig_counts.items() if v)
+        if is_algebrica:
+            extra = " Preserve exatamente todos os alvos de links [...](...) e caminhos de imagens ![...](...) sem traduzi-los, e não adicione links ou citações que não existam no original."
+            if "Content sourced from [Algebrica]" in orig_md:
+                extra += " Mantenha a linha inicial de atribuição como `> Conteúdo adaptado de [Algebrica](URL), CC BY-NC 4.0`."
+        else:
+            extra = ""
         user_prompt = (
             f"Traduza integralmente o arquivo Markdown de aula abaixo ({rel_path}) para pt-BR, sem resumir ou omitir seções, exemplos ou exercícios. "
-            f"Mantenha exatamente a mesma contagem e ordem de títulos ({lvl_desc}).\n\n"
+            f"Mantenha exatamente a mesma contagem e ordem de títulos ({lvl_desc}).{extra}\n\n"
             + orig_md
         )
     else:
@@ -455,7 +479,7 @@ def resolve_heading(heading_map, sec):
     return heading_map.get(norm_section_key(sec))
 
 
-def get_heading_map(rel_kp, out_dir=None, ref="upstream-snapshot"):
+def get_heading_map(rel_kp, out_dir=None, ref="upstream-snapshot", skip_untranslated=False):
     stem = pathlib.Path(rel_kp).stem
     for rel_md, is_multi_level in resolve_lesson_sources(stem):
         orig_md = qa.git_show(ref, rel_md)
@@ -467,6 +491,8 @@ def get_heading_map(rel_kp, out_dir=None, ref="upstream-snapshot"):
         if not tr_path.exists():
             continue
         pt_md = tr_path.read_text(encoding="utf-8")
+        if skip_untranslated and pt_md == orig_md:
+            return {}
         if is_multi_level:
             oa, pa = extract_all_headings(orig_md), extract_all_headings(pt_md)
             if [lvl for lvl, _ in oa] != [lvl for lvl, _ in pa]:
@@ -495,6 +521,14 @@ def list_targets(prefix, types):
         res["teaching"] = sorted(
             p for p in glob.glob(f"data/lessons/teaching/{prefix}*.md")
         )
+    if "algebrica" in types:
+        lp = ROOT / "data/lessons/lessons.json"
+        alg_set = set()
+        if lp.exists():
+            for row in json.loads(lp.read_text(encoding="utf-8")):
+                if row["concept_id"].startswith(prefix) and row["source"].startswith("algebrica/"):
+                    alg_set.add(f"data/lessons/{row['source']}")
+        res["algebrica"] = sorted(alg_set)
     if "kp" in types:
         res["kp"] = sorted(
             p for p in glob.glob(f"data/lessons/kp/{prefix}*.json")
@@ -566,7 +600,7 @@ def sync_kp_sections(prefix, ref="upstream-snapshot", out_dir="", dry_run=False)
         if len(orig_data) != len(cur_data):
             unmatched.append((rel, "len_mismatch", len(orig_data), len(cur_data)))
             continue
-        hmap = get_heading_map(rel, out_dir=out_dir, ref=ref)
+        hmap = get_heading_map(rel, out_dir=out_dir, ref=ref, skip_untranslated=True)
         if not hmap:
             continue
         changed = False
@@ -606,7 +640,7 @@ def run_batch(args, api_key, sys_prompt):
                 sha_to_cached.setdefault(crow["src_sha256"], cpath)
 
     pending_by_type = {}
-    for kind in ("authored", "teaching", "kp", "solutions"):
+    for kind in ("authored", "teaching", "algebrica", "kp", "solutions"):
         if kind not in targets:
             continue
         pend = []
@@ -619,7 +653,10 @@ def run_batch(args, api_key, sys_prompt):
                 if rel in cache and cache[rel].get("src_sha256") == h:
                     continue
                 cur = (ROOT / rel).read_text(encoding="utf-8")
-                if cur != src:
+                if kind == "kp":
+                    if extract_kp_payload(json.loads(cur)) != extract_kp_payload(json.loads(src)):
+                        continue
+                elif cur != src:
                     continue
             pend.append((rel, src, h))
         if args.limit is not None:
@@ -677,7 +714,7 @@ def run_batch(args, api_key, sys_prompt):
 
         if kind == "authored":
             out, warns, st = translate_markdown_text(api_key, args.model, sys_prompt, src, rel, is_teaching=False)
-        elif kind == "teaching":
+        elif kind in ("teaching", "algebrica"):
             out, warns, st = translate_markdown_text(api_key, args.model, sys_prompt, src, rel, is_teaching=True)
         elif kind == "kp":
             hmap = get_heading_map(rel, out_dir=args.out_dir, ref=args.ref)
@@ -693,7 +730,7 @@ def run_batch(args, api_key, sys_prompt):
                 sha_to_cached.setdefault(h, rel)
         return [r for r, _, _ in rels_and_src], warns, st, None
 
-    for kind in ("authored", "teaching", "kp", "solutions"):
+    for kind in ("authored", "teaching", "algebrica", "kp", "solutions"):
         items = pending_by_type.get(kind, [])
         if not items:
             continue

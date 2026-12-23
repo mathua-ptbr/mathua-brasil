@@ -1,118 +1,118 @@
-# Roots of a Polynomial
+# Raízes de um Polinômio
 
-![Graph showing polynomial roots on x-axis](svg/polynomial-roots-graph.svg)
+![Gráfico mostrando raízes de um polinômio no eixo x](svg/polynomial-roots-graph.svg)
 
-## Definition
+## Definição
 
-Let \(p(x)\) be a polynomial with coefficients in a field \(\mathbb{F}\), typically \(\mathbb{R}\) or \(\mathbb{C}\). A root, or zero, of \(p\) is any element \(r \in \mathbb{F}\) such that:
+Seja \(p(x)\) um polinômio com coeficientes em um corpo \(\mathbb{F}\), tipicamente \(\mathbb{R}\) ou \(\mathbb{C}\). Uma raiz, ou zero, de \(p\) é qualquer elemento \(r \in \mathbb{F}\) tal que:
 
 \[
 p\(r\) = 0
 \]
 
-Given a polynomial of the form:
+Dado um polinômio da forma:
 
 \[
 p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_1 x + a_0
 \]
 
-with \(a_n \neq 0\), the element \(r\) is a root precisely when the substitution \(x = r\) produces the value \(p\(r\) = a_n r^n + a_{n-1} r^{n-1} + \cdots + a_1 r + a_0 = 0\). The terms root and zero are used interchangeably.
+com \(a_n \neq 0\), o elemento \(r\) é uma raiz precisamente quando a substituição \(x = r\) produz o valor \(p\(r\) = a_n r^n + a_{n-1} r^{n-1} + \cdots + a_1 r + a_0 = 0\). Os termos raiz e zero são usados de forma intercambiável.
 
-For a polynomial \(p : \mathbb{R} \to \mathbb{R}\), the real roots are the \(x\)-intercepts of its graph. The multiplicity of a root affects the graph locally. At a simple root, of multiplicity one, the graph crosses the \(x\)-axis cleanly and is not tangent to it.
+Para um polinômio \(p : \mathbb{R} \to \mathbb{R}\), as raízes reais são as interseções de seu gráfico com o eixo \(x\). A multiplicidade de uma raiz afeta localmente o gráfico. Em uma raiz simples, de multiplicidade um, o gráfico cruza o eixo \(x\) de forma limpa e não é tangente a ele.
 
-For a root of even multiplicity, the graph touches the \(x\)-axis but does not cross it. Since \((x - r)^m \geq 0\) for even \(m\), the polynomial does not change sign at \(r\), and the graph bounces back to the same side of the axis.
+Para uma raiz de multiplicidade par, o gráfico toca o eixo \(x\), mas não o cruza. Como \((x - r)^m \geq 0\) para \(m\) par, o polinômio não muda de sinal em \(r\), e o gráfico retorna ao mesmo lado do eixo.
 
-For roots of odd multiplicity greater than one, that is \(m \geq 3\), the graph crosses the axis but appears flatter at the intercept. The flattening becomes more pronounced as the multiplicity increases, giving the curve an inflexion-like appearance.
+Para raízes de multiplicidade ímpar maior que um, isto é, \(m \geq 3\), o gráfico cruza o eixo, mas parece mais achatado no ponto de interseção. O achatamento torna-se mais pronunciado à medida que a multiplicidade aumenta, dando à curva uma aparência de inflexão.
 
 
-These properties follow from the local factorization:
-
-\[
-p(x) = (x - r)^m q(x)
-\]
-
-with \(q\(r\) \neq 0\). Since \(q\) is continuous and nonzero at \(r\), it maintains a constant sign in some neighborhood of \(r\), so the sign of \(p(x)\) near \(r\) is determined entirely by the factor \((x - r)^m\).
-
-- When \(m\) is odd, \((x - r)^m\) changes sign as \(x\) passes through \(r\), so \(p\) crosses the axis.
-- When \(m\) is even, \((x - r)^m \geq 0\) on both sides of \(r\), so \(p\) does not change sign and the graph returns to the same side of the axis.
-
-A nonzero polynomial of degree \(n\) over any field has at most \(n\) roots, counted with multiplicity. This property follows from the fact that a polynomial of degree \(n\) cannot be divisible by more than \(n\) linear factors.
-
-> Two distinct polynomials of degree at most \(n\) cannot agree at more than \(n\) points. If \(p(x) - q(x)\) has degree at most \(n\) and vanishes at \(n + 1\) points, then \(p \equiv q\).
-
-## Multiplicity of a root
-
-The notion of multiplicity refines the definition of a root by quantifying how many times a given value is a root. Let \(p(x)\) be a polynomial with coefficients in a field \(\mathbb{F}\), and let \(r \in \mathbb{F}\) be a root of \(p(x)\). The multiplicity of \(r\) is the largest positive integer \(m\) such that \((x - r)^m\) divides \(p(x)\) in \(\mathbb{F}[x]\), while \((x - r)^{m+1}\) does not. Equivalently, \(p(x)\) admits the factorization:
+Essas propriedades decorrem da fatoração local:
 
 \[
 p(x) = (x - r)^m q(x)
 \]
 
-with \(q\(r\) \neq 0\). The polynomial \(q(x)\) collects all the remaining factors of \(p(x)\), and the condition \(q\(r\) \neq 0\) guarantees that the exponent \(m\) cannot be increased.
+com \(q\(r\) \neq 0\). Como \(q\) é contínuo e não nulo em \(r\), ele mantém um sinal constante em alguma vizinhança de \(r\), de modo que o sinal de \(p(x)\) próximo de \(r\) é determinado inteiramente pelo fator \((x - r)^m\).
 
-A root of multiplicity one is called a simple root. A root of multiplicity two or more is called a multiple root, with specific names attached to the lowest cases: a root of multiplicity two is a double root, a root of multiplicity three is a triple root. The sum of the multiplicities of all the roots of a polynomial of degree \(n\) cannot exceed \(n\). When equality holds, the polynomial decomposes completely into linear factors over \(\mathbb{F}\):
+- Quando \(m\) é ímpar, \((x - r)^m\) muda de sinal à medida que \(x\) passa por \(r\), então \(p\) cruza o eixo.
+- Quando \(m\) é par, \((x - r)^m \geq 0\) em ambos os lados de \(r\), então \(p\) não muda de sinal e o gráfico retorna ao mesmo lado do eixo.
+
+Um polinômio não nulo de grau \(n\) sobre qualquer corpo tem no máximo \(n\) raízes, contadas com multiplicidade. Essa propriedade decorre do fato de que um polinômio de grau \(n\) não pode ser divisível por mais de \(n\) fatores lineares.
+
+> Dois polinômios distintos de grau no máximo \(n\) não podem coincidir em mais de \(n\) pontos. Se \(p(x) - q(x)\) tem grau no máximo \(n\) e se anula em \(n + 1\) pontos, então \(p \equiv q\).
+
+## Multiplicidade de uma raiz
+
+A noção de multiplicidade refina a definição de raiz ao quantificar quantas vezes um dado valor é raiz. Seja \(p(x)\) um polinômio com coeficientes em um corpo \(\mathbb{F}\), e seja \(r \in \mathbb{F}\) uma raiz de \(p(x)\). A multiplicidade de \(r\) é o maior inteiro positivo \(m\) tal que \((x - r)^m\) divide \(p(x)\) em \(\mathbb{F}[x]\), enquanto \((x - r)^{m+1}\) não divide. Equivalentemente, \(p(x)\) admite a fatoração:
+
+\[
+p(x) = (x - r)^m q(x)
+\]
+
+com \(q\(r\) \neq 0\). O polinômio \(q(x)\) reúne todos os fatores restantes de \(p(x)\), e a condição \(q\(r\) \neq 0\) garante que o expoente \(m\) não pode ser aumentado.
+
+Uma raiz de multiplicidade um é chamada de raiz simples. Uma raiz de multiplicidade dois ou mais é chamada de raiz múltipla, com nomes específicos atribuídos aos casos mais baixos: uma raiz de multiplicidade dois é uma raiz dupla, uma raiz de multiplicidade três é uma raiz tripla. A soma das multiplicidades de todas as raízes de um polinômio de grau \(n\) não pode exceder \(n\). Quando a igualdade vale, o polinômio se decompõe completamente em fatores lineares sobre \(\mathbb{F}\):
 
 \[
 p(x) = a_n (x - r_1)^{m_1} (x - r_2)^{m_2} \cdots (x - r_k)^{m_k}
 \]
 
-with \(m_1 + m_2 + \cdots + m_k = n\). Over the field of complex numbers, the fundamental theorem of algebra ensures that this complete decomposition always exists.
+com \(m_1 + m_2 + \cdots + m_k = n\). Sobre o corpo dos números complexos, o teorema fundamental da álgebra garante que essa decomposição completa sempre existe.
 
-The multiplicity admits a differential characterization in terms of the derivatives of \(p(x)\). The element \(r\) is a root of multiplicity \(m\) of \(p(x)\) if and only if:
+A multiplicidade admite uma caracterização diferencial em termos das derivadas de \(p(x)\). O elemento \(r\) é uma raiz de multiplicidade \(m\) de \(p(x)\) se e somente se:
 
 \[
 p\(r\) = p'\(r\) = p''\(r\) = \cdots = p^{(m-1)}\(r\) = 0
 \]
 
-and
+e
 
 \[
 p^{(m)}\(r\) \neq 0
 \]
 
-This criterion provides a constructive method for determining the multiplicity of a known root: successive derivatives of \(p(x)\) are evaluated at \(r\) until the first nonzero value is obtained, and the order of that derivative coincides with the multiplicity.
+Esse critério fornece um método construtivo para determinar a multiplicidade de uma raiz conhecida: as derivadas sucessivas de \(p(x)\) são calculadas em \(r\) até que se obtenha o primeiro valor não nulo, e a ordem dessa derivada coincide com a multiplicidade.
 
-> The differential characterization explains the graphical behaviour described above. At a simple root, the polynomial vanishes but its derivative does not, so the graph crosses the \(x\)-axis with nonzero slope. At a root of multiplicity \(m \geq 2\), the first \(m-1\) derivatives also vanish at \(r\), and the graph becomes increasingly flat at the intercept as \(m\) grows.
+> A caracterização diferencial explica o comportamento gráfico descrito acima. Em uma raiz simples, o polinômio se anula, mas sua derivada não, então o gráfico cruza o eixo \(x\) com coeficiente angular não nulo. Em uma raiz de multiplicidade \(m \geq 2\), as primeiras \(m-1\) derivadas também se anulam em \(r\), e o gráfico torna-se cada vez mais achatado no ponto de interseção à medida que \(m\) cresce.
 
-## Rational root theorem
+## Teorema das raízes racionais
 
-Given a polynomial with integer coefficients:
+Dado um polinômio com coeficientes inteiros:
 
 \[
 p(x) = a_n x^n + \cdots + a_0 \in \mathbb{Z}[x]
 \]
 
-the rational root theorem identifies a finite set of candidates for rational roots. If \(r = s/q\) in lowest terms, with \(s, q \in \mathbb{Z}\) and \(q > 0\), is a root of \(p(x)\), then necessarily \(s \mid a_0\) and \(q \mid a_n\).
+o teorema das raízes racionais identifica um conjunto finito de candidatos a raízes racionais. Se \(r = s/q\) na forma irredutível, com \(s, q \in \mathbb{Z}\) e \(q > 0\), é uma raiz de \(p(x)\), então necessariamente \(s \mid a_0\) e \(q \mid a_n\).
 
-The theorem reduces the search for rational roots to a finite collection of fractions, each of which can be verified by direct substitution or synthetic division.
+O teorema reduz a busca por raízes racionais a uma coleção finita de frações, cada uma das quais pode ser verificada por substituição direta ou divisão sintética.
 
-## The fundamental theorem of algebra
+## O teorema fundamental da álgebra
 
-In the field of complex numbers \(\mathbb{C}\), every non-constant polynomial has at least one root. Applying the factor theorem repeatedly, any polynomial of degree \(n \geq 1\) decomposes completely into linear factors over \(\mathbb{C}\):
+No corpo dos números complexos \(\mathbb{C}\), todo polinômio não constante tem pelo menos uma raiz. Aplicando o teorema do fator repetidamente, qualquer polinômio de grau \(n \geq 1\) se decompõe completamente em fatores lineares sobre \(\mathbb{C}\):
 
 \[
 p(x) = a_n (x - r_1)^{m_1}(x - r_2)^{m_2} \cdots (x - r_k)^{m_k}
 \]
 
-where \(m_1 + m_2 + \cdots + m_k = n\). Counting roots with their multiplicities, a degree-\(n\) polynomial has exactly \(n\) roots in \(\mathbb{C}\). This property characterizes \(\mathbb{C}\) as an algebraically closed field. Over \(\mathbb{R}\), the complex roots of a real polynomial occur in conjugate pairs. If \(r = \alpha + \beta i\) with \(\beta \neq 0\) is a root of \(p \in \mathbb{R}[x]\), then \(\bar{r} = \alpha - \beta i\) is also a root, and the two factors combine into an irreducible quadratic over \(\mathbb{R}\):
+onde \(m_1 + m_2 + \cdots + m_k = n\). Contando as raízes com suas multiplicidades, um polinômio de grau \(n\) tem exatamente \(n\) raízes em \(\mathbb{C}\). Essa propriedade caracteriza \(\mathbb{C}\) como um corpo algebricamente fechado. Sobre \(\mathbb{R}\), as raízes complexas de um polinômio real ocorrem em pares conjugados. Se \(r = \alpha + \beta i\) com \(\beta \neq 0\) é uma raiz de \(p \in \mathbb{R}[x]\), então \(\bar{r} = \alpha - \beta i\) também é uma raiz, e os dois fatores se combinam em um quadrático irredutível sobre \(\mathbb{R}\):
 
 \[
 (x - r)(x - \bar{r}) = x^2 - 2\alpha x + (\alpha^2 + \beta^2)
 \]
 
-Every real polynomial of odd degree therefore has at least one real root. The factored form also establishes a direct relationship between roots and coefficients. Expanding the product:
+Todo polinômio real de grau ímpar, portanto, tem pelo menos uma raiz real. A forma fatorada também estabelece uma relação direta entre raízes e coeficientes. Expandindo o produto:
 
 \[
 a_n(x - r_1)(x - r_2)\cdots(x - r_n)
 \]
 
-and comparing with the standard form:
+e comparando com a forma padrão:
 
 \[
 a_n x^n + a_{n-1}x^{n-1} + \cdots + a_0
 \]
 
-yields Vieta's formulas, which express each coefficient as an elementary symmetric polynomial in the roots. In particular:
+obtêm-se as relações de Girard, que expressam cada coeficiente como um polinômio simétrico elementar nas raízes. Em particular:
 
 \[
 r_1 + r_2 + \cdots + r_n = \frac{-a_{n-1}}{a_n}
@@ -122,25 +122,25 @@ r_1 + r_2 + \cdots + r_n = \frac{-a_{n-1}}{a_n}
 r_1 r_2 \cdots r_n = \frac{(-1)^n a_0}{a_n}
 \]
 
-The quadratic case is treated in detail in the page on trinomials.
+O caso quadrático é tratado em detalhes na página sobre trinômios.
 
-## Finding roots: an overview of methods
+## Encontrando raízes: uma visão geral dos métodos
 
-For polynomials of degree 1 and 2, exact formulas are elementary. A linear polynomial \(ax + b\) has the unique root \(x = -b/a\). For a quadratic \(ax^2 + bx + c\), the roots are given by the quadratic formula:
+Para polinômios de grau 1 e 2, as fórmulas exatas são elementares. Um polinômio linear \(ax + b\) tem a raiz única \(x = -b/a\). Para um quadrático \(ax^2 + bx + c\), as raízes são dadas pela fórmula de Bhaskara:
 
 \[
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 \]
 
-The quantity \(\Delta = b^2 - 4ac\) is the discriminant.
+A quantidade \(\Delta = b^2 - 4ac\) é o discriminante.
 
-- If \(\Delta > 0\), the polynomial has two distinct real roots.
-- If \(\Delta = 0\), it has one real root of multiplicity 2.
-- If \(\Delta < 0\), it has two complex conjugate roots.
+- Se \(\Delta > 0\), o polinômio tem duas raízes reais distintas.
+- Se \(\Delta = 0\), ele tem uma raiz real de multiplicidade 2.
+- Se \(\Delta < 0\), ele tem duas raízes complexas conjugadas.
 
-> Closed-form solutions also exist for degree 3 (Cardano's formula) and degree 4 (Ferrari's method), though they are considerably more involved. For higher degrees, the problem requires more advanced techniques.
+> Também existem soluções em forma fechada para o grau 3 (fórmula de Cardano) e o grau 4 (método de Ferrari), embora sejam consideravelmente mais complicadas. Para graus superiores, o problema exige técnicas mais avançadas.
 
 
-The roots of a polynomial are precisely the solutions to the corresponding polynomial equation \(p(x) = 0\), and the methods outlined above apply directly to both settings.
+As raízes de um polinômio são precisamente as soluções da equação polinomial correspondente \(p(x) = 0\), e os métodos descritos acima se aplicam diretamente a ambos os contextos.
 
-An important application of polynomial roots occurs in partial fraction decomposition, where a rational function \(P(x)/Q(x)\) is expressed as a sum of simpler terms. The structure of these terms is determined by the roots and multiplicities of the denominator \(Q(x)\). Simple roots of \(Q(x)\) correspond to distinct linear factors, whereas repeated roots result in sequences of terms with increasing order.
+Uma aplicação importante das raízes de polinômios ocorre na decomposição em frações parciais, em que uma função racional \(P(x)/Q(x)\) é expressa como uma soma de termos mais simples. A estrutura desses termos é determinada pelas raízes e multiplicidades do denominador \(Q(x)\). Raízes simples de \(Q(x)\) correspondem a fatores lineares distintos, enquanto raízes repetidas resultam em sequências de termos com ordem crescente.

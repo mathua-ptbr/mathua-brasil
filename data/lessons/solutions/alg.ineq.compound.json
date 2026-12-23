@@ -1,19 +1,19 @@
 {
   "concept": "alg.ineq.compound",
-  "setup": "The compound inequality is [[a]] < [[b]]x + [[c]] < [[d]].",
+  "setup": "A inequação composta é [[a]] < [[b]]x + [[c]] < [[d]].",
   "steps": [
     {
       "fact": "a",
-      "say": "A compound inequality is really two inequalities at once, and both are solved in exactly the same way: get the x terms alone, then divide by [[b]]."
+      "say": "Uma inequação composta é, na verdade, duas inequações ao mesmo tempo, e ambas são resolvidas exatamente da mesma forma: isolar os termos com x e, em seguida, dividir por [[b]]."
     },
     {
       "fact": "lo",
-      "say": "That gives [[lo]] < x < [[hi]]."
+      "say": "Isso dá [[lo]] < x < [[hi]]."
     },
     {
       "fact": "x",
-      "say": "Only one whole number falls strictly between those bounds."
+      "say": "Apenas um número inteiro está estritamente entre esses limites."
     }
   ],
-  "answer": "So the solution is x = [[x]]."
+  "answer": "Portanto, a solução é x = [[x]]."
 }

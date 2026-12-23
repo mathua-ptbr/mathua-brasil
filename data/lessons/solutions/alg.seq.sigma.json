@@ -1,15 +1,15 @@
 {
   "concept": "alg.seq.sigma",
-  "setup": "The sum runs from i = 1 to [[n]] over the term [[a]]i + [[b]].",
+  "setup": "O somatório vai de i = 1 até [[n]] sobre o termo [[a]]i + [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The sum splits into [[a]] times the sum of i, plus [[b]] added [[n]] times."
+      "say": "O somatório se separa em [[a]] vezes o somatório de i, mais [[b]] somado [[n]] vezes."
     },
     {
       "fact": "n",
-      "say": "The integers from 1 to [[n]] add up to [[n]]([[n]]+1)/2, and there are [[n]] copies of [[b]]."
+      "say": "Os números inteiros de 1 a [[n]] somam [[n]]([[n]]+1)/2, e há [[n]] cópias de [[b]]."
     }
   ],
-  "answer": "So the total is [[answer]]."
+  "answer": "Portanto, o total é [[answer]]."
 }

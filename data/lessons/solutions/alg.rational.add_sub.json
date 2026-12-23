@@ -1,19 +1,19 @@
 {
   "concept": "alg.rational.add_sub",
-  "setup": "You are [[operation]] \\([[left]]\\) and \\([[right]]\\).",
+  "setup": "Você está [[operation]] \\([[left]]\\) e \\([[right]]\\).",
   "steps": [
     {
       "fact": "denominator",
-      "say": "The common denominator is \\([[denominator]]\\)."
+      "say": "O denominador comum é \\([[denominator]]\\)."
     },
     {
       "fact": "numerator",
-      "say": "Over it the numerators are \\([[expanded_left]]\\) and \\([[expanded_right]]\\), so the combined numerator is [[numerator]]."
+      "say": "Sobre ele, os numeradores são \\([[expanded_left]]\\) e \\([[expanded_right]]\\), então o numerador combinado é [[numerator]]."
     },
     {
       "fact": "valid_for",
-      "say": "The original denominators require \\([[valid_for]]\\)."
+      "say": "Os denominadores originais exigem \\([[valid_for]]\\)."
     }
   ],
-  "answer": "The simplified expression is \\([[result]]\\), valid for \\([[valid_for]]\\)."
+  "answer": "A expressão simplificada é \\([[result]]\\), válida para \\([[valid_for]]\\)."
 }

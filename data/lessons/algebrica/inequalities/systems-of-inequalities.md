@@ -1,28 +1,28 @@
-> Content sourced from [Algebrica](https://algebrica.org/systems-of-inequalities/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/systems-of-inequalities/), CC BY-NC 4.0
 
-## Linear systems of inequalities in one variable
+## Sistemas lineares de inequações em uma variável
 
-A system of inequalities is a collection of two or more inequalities that involve one or several variables and are considered simultaneously. The goal is to determine the set of all values of the variables that satisfy every inequality in the system at the same time. In other words, the solution is given by the common region (or the intersection) of the individual solution sets associated with each inequality.
+Um sistema de inequações é uma coleção de duas ou mais inequações que envolvem uma ou várias variáveis e são consideradas simultaneamente. O objetivo é determinar o conjunto de todos os valores das variáveis que satisfazem todas as inequações do sistema ao mesmo tempo. Em outras palavras, a solução é dada pela região comum (ou pela interseção) dos conjuntos-solução individuais associados a cada inequação.
 
-In this section, we focus on linear systems involving a single real variable \( x \). Such systems typically consist of inequalities of first degree and can be written in the general form:
+Nesta seção, focamos em sistemas lineares envolvendo uma única variável real \( x \). Tais sistemas tipicamente consistem em inequações do primeiro grau e podem ser escritos na forma geral:
 
 \[\begin{cases} f_1(x) \geq 0 \\\\[0.6em] f_2(x) \geq 0 \\\\[0.6em] \quad \quad \quad \vdots \\\\[0.6em] f_k(x) \geq 0 \end{cases} \]
 
-where \( f_i(x) \) are functions or expressions involving the variable \( x \) and the relation can be any inequality sign: \( <, \leq, >, \geq \). A system with no solutions is called an inconsistent system. If even a single inequality in the system has no solution, the entire system is considered inconsistent.
+onde \( f_i(x) \) são funções ou expressões envolvendo a variável \( x \) e a relação pode ser qualquer sinal de inequação: \( <, \leq, >, \geq \). Um sistema sem soluções é chamado de sistema inconsistente. Se mesmo uma única inequação do sistema não tiver solução, todo o sistema é considerado inconsistente.
 
-In the section on [linear inequalities](<../linear-inequalities>), we have seen examples of how to solve inequalities involving the [absolute value function](<../absolute-value-function>). In such cases, it is necessary to use a system of inequalities to find the solution. Let’s look at another example of how to solve a system of linear inequalities.
+Na seção sobre [inequações lineares](<../linear-inequalities>), vimos exemplos de como resolver inequações envolvendo a [função valor absoluto](<../absolute-value-function>). Nesses casos, é necessário usar um sistema de inequações para encontrar a solução. Vejamos outro exemplo de como resolver um sistema de inequações lineares.
 
-## Example 1
+## Exemplo 1
 
-Consider the following system of linear inequalities:
+Considere o seguinte sistema de inequações lineares:
 
 \[\begin{cases} 3x + 6 > 0 \\\\[0.6em] x - 3 \geq 0 \\\\[0.6em] 9 - x > 0 \end{cases} \]
 
-We need to find the values of \( x \) that simultaneously satisfy all three inequalities. Solving the individual inequalities, we obtain:
+Precisamos encontrar os valores de \( x \) que satisfazem simultaneamente as três inequações. Resolvendo as inequações individuais, obtemos:
 
 \[\begin{cases} 3x + > -6 \rightarrow x > -2\\\\[0.6em] x \geq 3 \\\\[0.6em] -x > -9 \rightarrow x < 9 \end{cases} \]
 
-We have, therefore, three intervals: \(x > -2\), \(x \geq 3\), \(x<9\). As mentioned, the solution to the system is the one that satisfies all three inequalities simultaneously. We will represent the values on the number line and determine the common interval that meets the requirements.
+Temos, portanto, três intervalos: \(x > -2\), \(x \geq 3\), \(x<9\). Como mencionado, a solução do sistema é aquela que satisfaz as três inequações simultaneamente. Vamos representar os valores na reta numérica e determinar o intervalo comum que atende aos requisitos.
 
 | \[-2\]| \[3\]| \[9\]|   
 ---|---|---|---|---  
@@ -32,41 +32,41 @@ We have, therefore, three intervals: \(x > -2\), \(x \geq 3\), \(x<9\). As menti
 | | | |   
 | | | |   
   
-The solution to the system is: \[x \in [3, 9)\]
+A solução do sistema é: \[x \in [3, 9)\]
 
-##### This interval includes 3 and excludes 9. For a more detailed discussion of the structure and interpretation of intervals, refer to the [dedicated entry](<../determining-the-domain-of-a-function/>).
+##### Esse intervalo inclui o 3 e exclui o 9. Para uma discussão mais detalhada da estrutura e da interpretação dos intervalos, consulte a [entrada dedicada](<../determining-the-domain-of-a-function/>).
 
-## General strategy for solving systems of inequalities
+## Estratégia geral para resolver sistemas de inequações
 
-What we have seen is a very simple system of three linear inequalities involving the variable \( x \). Systems of inequalities can be much more complex and may include rational functions, [roots](<../radicals>), [powers](<../powers/>), [logarithms](<../logarithms>), exponentials, and [trigonometric functions](<../sine-and-cosine>).
+O que vimos é um sistema muito simples de três inequações lineares envolvendo a variável \( x \). Sistemas de inequações podem ser muito mais complexos e podem incluir funções racionais, [raízes](<../radicals>), [potências](<../powers/>), [logaritmos](<../logarithms>), exponenciais e [funções trigonométricas](<../sine-and-cosine>).
 
-Although the specific solution procedure depends on the particular form and properties of the functions involved, the overarching principle remains the same: the admissible values are those that satisfy all inequalities in the system simultaneously, that is, the intersection of their individual solution sets.
+Embora o procedimento específico de resolução dependa da forma particular e das propriedades das funções envolvidas, o princípio geral permanece o mesmo: os valores admissíveis são aqueles que satisfazem todas as inequações do sistema simultaneamente, ou seja, a interseção de seus conjuntos-solução individuais.
 
-In general, the solution of a system of inequalities follows a well-defined sequence of steps. The typical procedure is as follows:
+Em geral, a solução de um sistema de inequações segue uma sequência bem definida de passos. O procedimento típico é o seguinte:
 
-  * Solve each inequality individually and determine its corresponding solution set.
-  * When appropriate, represent the solution sets on the real line to visualize the resulting intervals.
-  * Identify the intersection of all solution sets, since only the values shared by every inequality satisfy the system.
-  * Express the final solution using the appropriate interval notation, ensuring that inclusions and exclusions at the endpoints are correctly indicated.
+  * Resolva cada inequação individualmente e determine seu conjunto-solução correspondente.
+  * Quando apropriado, represente os conjuntos-solução na reta real para visualizar os intervalos resultantes.
+  * Identifique a interseção de todos os conjuntos-solução, pois apenas os valores compartilhados por todas as inequações satisfazem o sistema.
+  * Expresse a solução final usando a notação de intervalos apropriada, garantindo que as inclusões e exclusões nos extremos sejam indicadas corretamente.
 
 
-##### This structured approach provides a dependable framework that can be adapted to a wide variety of problems. As the complexity of the functions involved increases, the same principles guide the analysis, ensuring that each step remains logically grounded and methodologically consistent.
+##### Essa abordagem estruturada fornece um arcabouço confiável que pode ser adaptado a uma grande variedade de problemas. À medida que a complexidade das funções envolvidas aumenta, os mesmos princípios orientam a análise, garantindo que cada passo permaneça logicamente fundamentado e metodologicamente consistente.
 
-## Example 2
+## Exemplo 2
 
-Consider the following system of linear inequalities:
+Considere o seguinte sistema de inequações lineares:
 
 \[\begin{cases} \log_2(2x+4) > \log_2(x) \\\\[0.9em] x - 2 > 0 \end{cases} \]
 
-To solve this inequality, we first need to determine the [domain](<../determining-the-domain-of-a-function/>) of the logarithm. A logarithm is defined only when its argument is greater than zero. Therefore, in this case, we have:
+Para resolver essa inequação, primeiro precisamos determinar o [domínio](<../determining-the-domain-of-a-function/>) do logaritmo. Um logaritmo é definido apenas quando seu argumento é maior que zero. Portanto, neste caso, temos:
 
 \[\begin{align} &2x + 4 > 0 \rightarrow x > -2 \\\\[0.6em] &x > 0 \rightarrow x > 0 \end{align} \]
 
-The intersection of these two conditions yields \( x > 0 \). At this stage, we turn to the first inequality. Since the logarithms \( \log_2(2x + 4) \) and \( \log_2(x) \) share the same base, the inequality can be analyzed by directly comparing the arguments of the two logarithmic expressions.
+A interseção dessas duas condições resulta em \( x > 0 \). Nesta etapa, voltamo-nos para a primeira inequação. Como os logaritmos \( \log_2(2x + 4) \) e \( \log_2(x) \) têm a mesma base, a inequação pode ser analisada comparando diretamente os argumentos das duas expressões logarítmicas.
 
 \[2x+4 > x \rightarrow x > -2\]
 
-Now, by intersecting this solution with the domain of the logarithm, we obtain \( x > 0 \). Considering the second inequality, we obtain \( x > 2 \). Now, let’s check where the two solutions are satisfied simultaneously:
+Agora, intersectando essa solução com o domínio do logaritmo, obtemos \( x > 0 \). Considerando a segunda inequação, obtemos \( x > 2 \). Agora, vamos verificar onde as duas soluções são satisfeitas simultaneamente:
 
 | \[0\]| \[2\]|   
 ---|---|---|---  
@@ -75,12 +75,12 @@ Now, by intersecting this solution with the domain of the logarithm, we obtain \
 | | |   
 | | |   
   
-The solution to the system is: \[x> 2\]
+A solução do sistema é: \[x> 2\]
 
-## Multivariable systems of inequalities
+## Sistemas de inequações com várias variáveis
 
-There are also more complex systems of inequalities consisting of \( k \) inequalities involving \( m \) variables, having the general form:
+Existem também sistemas de inequações mais complexos, constituídos por \( k \) inequações envolvendo \( m \) variáveis, com a forma geral:
 
 \[\begin{cases} f_1(x_1, x_2, \ldots x_m) \geq 0 \\\\[0.6em] f_2(x_1, x_2, \ldots x_m) \geq 0 \\\\[0.6em] \quad \quad \quad \vdots \\\\[0.6em] f_k(x_1, x_2, \ldots x_m) \geq 0 \end{cases} \]
 
-These systems require more advanced solution methods, such as graphical methods, sign analysis, linear programming, and various numerical techniques. Therefore, they will be covered in more detail in other sections.
+Esses sistemas exigem métodos de resolução mais avançados, como métodos gráficos, análise de sinais, programação linear e diversas técnicas numéricas. Por isso, serão abordados com mais detalhes em outras seções.

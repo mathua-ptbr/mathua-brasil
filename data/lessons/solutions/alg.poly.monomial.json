@@ -1,11 +1,11 @@
 {
   "concept": "alg.poly.monomial",
-  "setup": "The monomial is [[a]]x^[[n]].",
+  "setup": "O monômio é [[a]]x^[[n]].",
   "steps": [
     {
       "fact": "n",
-      "say": "A monomial has exactly one term, so its degree is simply the exponent on the variable — [[n]]. The coefficient [[a]] has no effect on it."
+      "say": "Um monômio tem exatamente um termo, então seu grau é simplesmente o expoente da variável — [[n]]. O coeficiente [[a]] não tem efeito sobre ele."
     }
   ],
-  "answer": "So the degree is [[n]]."
+  "answer": "Portanto, o grau é [[n]]."
 }

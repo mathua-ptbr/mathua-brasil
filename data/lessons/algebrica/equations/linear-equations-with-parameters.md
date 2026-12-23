@@ -1,53 +1,53 @@
-# Linear Equations with Parameters
+# Equações Lineares com Parâmetros
 
 
-## Definition
+## Definição
 
-A first-degree linear equation involving parameters is an equation in which the unknown variable appears only to the first power, while some of the coefficients are represented by symbolic quantities rather than fixed numbers. A general form of such an equation is:
+Uma equação linear do 1º grau envolvendo parâmetros é uma equação na qual a incógnita aparece apenas elevada à primeira potência, enquanto alguns dos coeficientes são representados por quantidades simbólicas em vez de números fixos. Uma forma geral de tal equação é:
 
 \[
 a x + b = c
 \]
 
-+ \(x\) is the variable to be determined
-+ \(a\), \(b\), and \(c\) are parameters. These parameters may take different real values, and their specific choice influences how the equation behaves and whether a solution exists.
++ \(x\) é a variável a ser determinada
++ \(a\), \(b\) e \(c\) são parâmetros. Esses parâmetros podem assumir diferentes valores reais, e sua escolha específica influencia o comportamento da equação e a existência ou não de solução.
 
-One way to interpret this structure is to view each triple \((a, b, c)\) as selecting a particular instance of the equation. Changing the parameters modifies the balance between the terms and can turn the equation into a typical linear relation, an identity, or even an inconsistency. The leading coefficient \(a\) is especially important: when it is nonzero, the equation defines a unique value for \(x\); when it is zero, the expression reduces to a constant statement whose truth depends only on \(b\) and \(c\).
+Uma maneira de interpretar essa estrutura é enxergar cada terno \((a, b, c)\) como a seleção de uma instância particular da equação. Alterar os parâmetros modifica o equilíbrio entre os termos e pode transformar a equação em uma relação linear típica, em uma identidade ou até mesmo em uma inconsistência. O coeficiente principal \(a\) é especialmente importante: quando é diferente de zero, a equação define um valor único para \(x\); quando é zero, a expressão se reduz a uma afirmação constante cuja veracidade depende apenas de \(b\) e \(c\).
 
-This parametric perspective makes it possible to study not just a single equation, but an entire family of linear equations at once, highlighting how algebraic structure shifts as the parameters vary.
+Essa perspectiva paramétrica permite estudar não apenas uma única equação, mas toda uma família de equações lineares de uma só vez, evidenciando como a estrutura algébrica se modifica à medida que os parâmetros variam.
 
-> This page focuses on the linear case. For a broader discussion of parametric equations across different degrees, see equations with parameters.
+> Esta página concentra-se no caso linear. Para uma discussão mais ampla sobre equações paramétricas de diferentes graus, veja equações com parâmetros.
 
-## Classification of cases
+## Classificação dos casos
 
-For the parametric linear equation \(a x + b = c\) all possible behaviours can be reduced to three fundamental situations:
+Para a equação linear paramétrica \(a x + b = c\), todos os comportamentos possíveis podem ser reduzidos a três situações fundamentais:
 
-+ \(a \neq 0\): the equation admits a unique solution.
-+ \(a = 0\) and \(b = c\): the equation is an identity, satisfied for every real \(x\).
-+ \(a = 0\) and \(b \neq c\): the equation is a contradiction, with no solution.
++ \(a \neq 0\): a equação admite uma única solução.
++ \(a = 0\) e \(b = c\): a equação é uma identidade, satisfeita para todo \(x\) real.
++ \(a = 0\) e \(b \neq c\): a equação é uma contradição, sem solução.
 
-> These three cases cover the entire family of first-degree equations with parameters and allow the structure of the equation to be analysed systematically.
+> Esses três casos cobrem toda a família de equações do 1º grau com parâmetros e permitem analisar sistematicamente a estrutura da equação.
 
 
-When the leading coefficient satisfies \(a \neq 0\), the equation behaves as a standard linear relation. In this case the variable \(x\) can be isolated directly, giving:
+Quando o coeficiente principal satisfaz \(a \neq 0\), a equação se comporta como uma relação linear padrão. Nesse caso, a variável \(x\) pode ser isolada diretamente, obtendo-se:
 
 \[
 x = \frac{c - b}{a}
 \]
 
-This expression provides a single real solution for every choice of parameters with \(a \neq 0\).
+Essa expressão fornece uma única solução real para cada escolha de parâmetros com \(a \neq 0\).
 
 
-When \(a = 0\), the term containing \(x\) disappears and the equation becomes the constant statement:
+Quando \(a = 0\), o termo que contém \(x\) desaparece e a equação se torna a afirmação constante:
 
 \[
 b = c
 \]
 
-At this point the presence or absence of solutions depends entirely on the relationship between \(b\) and \(c\). When \(b = c\), the statement holds for every real \(x\), and the equation is an identity. When \(b \neq c\), the statement is false and no solution exists.
+Nesse ponto, a presença ou ausência de soluções depende inteiramente da relação entre \(b\) e \(c\). Quando \(b = c\), a afirmação vale para todo \(x\) real, e a equação é uma identidade. Quando \(b \neq c\), a afirmação é falsa e não existe solução.
 
 
-A compact summary of the three fundamental situations can be written as follows. Each condition on the parameters determines a different algebraic behaviour, ranging from a fully determined equation to an identity or a contradiction:
+Um resumo compacto das três situações fundamentais pode ser escrito da seguinte forma. Cada condição sobre os parâmetros determina um comportamento algébrico diferente, variando de uma equação totalmente determinada a uma identidade ou a uma contradição:
 
 \[
 a x + b = c
@@ -62,24 +62,24 @@ a \neq 0, \\; \forall \\; b, c
 \end{cases}
 \]
 
-This classification captures all possible outcomes for a linear equation with parameters and shows how different choices of \(a\), \(b\), and \(c\) affect the existence and uniqueness of the solution.
+Essa classificação captura todos os resultados possíveis para uma equação linear com parâmetros e mostra como diferentes escolhas de \(a\), \(b\) e \(c\) afetam a existência e a unicidade da solução.
 
-## Example 1
+## Exemplo 1
 
-In practice, the parameters need not be independent: a single real quantity, commonly denoted \(k\), may appear simultaneously in several coefficients, and the classification above applies by treating that quantity as the free parameter. As a concrete illustration of the general classification, consider the parametric equation
+Na prática, os parâmetros não precisam ser independentes: uma única quantidade real, comumente denotada por \(k\), pode aparecer simultaneamente em vários coeficientes, e a classificação acima se aplica tratando essa quantidade como o parâmetro livre. Como ilustração concreta da classificação geral, considere a equação paramétrica
 
 \[
 (a - 1)x = \frac{1}{c}
 \]
 
-Before analysing its solutions, we observe that the right-hand side is defined only when \(c \neq 0.\) This condition is required for the equation to be meaningful in the real numbers. Once this requirement is satisfied, the behaviour of the equation depends on the value of the coefficient \(a - 1\):
+Antes de analisar suas soluções, observamos que o lado direito está definido apenas quando \(c \neq 0.\) Essa condição é necessária para que a equação faça sentido nos números reais. Uma vez satisfeito esse requisito, o comportamento da equação depende do valor do coeficiente \(a - 1\):
 
 \[
 (a - 1)x = \frac{1}{c}
 \quad\rightarrow\quad
 \begin{cases}
 c = 0 
-& \\text{undefined} \\\\[10pt]
+& \\text{indefinido} \\\\[10pt]
 c \neq 0,\\; a = 1 
 & \varnothing \\\\[10pt]
 c \neq 0,\\; a \neq 1 
@@ -87,23 +87,23 @@ c \neq 0,\\; a \neq 1
 \end{cases}
 \]
 
-From the analysis of the possible cases, we obtain:
+A partir da análise dos casos possíveis, obtemos:
 
-+ If \(c = 0\), the quantity \(1/c\) is not defined and the equation loses meaning.  
-+ If \(c \neq 0\) and \(a = 1\), the coefficient of \(x\) vanishes and the equation becomes the false statement \(0 = 1/c\).  
-+ If \(c \neq 0\) and \(a \neq 1\), the equation remains linear and admits a single solution.
++ Se \(c = 0\), a quantidade \(1/c\) não está definida e a equação perde o sentido.  
++ Se \(c \neq 0\) e \(a = 1\), o coeficiente de \(x\) se anula e a equação se torna a afirmação falsa \(0 = 1/c\).  
++ Se \(c \neq 0\) e \(a \neq 1\), a equação permanece linear e admite uma única solução.
 
-This example highlights how changing the parameters can alter the nature of the equation itself, showing how a linear relation may shift from being undefined to impossible or uniquely solvable depending on their values.
+Esse exemplo destaca como a alteração dos parâmetros pode modificar a própria natureza da equação, mostrando como uma relação linear pode passar de indefinida a impossível ou unicamente solucionável, dependendo de seus valores.
 
-## Example 2
+## Exemplo 2
 
-Let us now examine a simple linear equation that depends on a real parameter. Consider the problem of solving:
+Vamos agora examinar uma equação linear simples que depende de um parâmetro real. Considere o problema de resolver:
 
 \[
 (2k - 3)x + (k + 1) = 4
 \]
 
-where \(k \in \mathbb{R}\). The equation behaves as an ordinary linear equation as long as the coefficient of \(x\) does not vanish. This coefficient is \(2k - 3\), so the equation is solvable in the usual way whenever:
+onde \(k \in \mathbb{R}\). A equação se comporta como uma equação linear comum desde que o coeficiente de \(x\) não se anule. Esse coeficiente é \(2k - 3\), então a equação é solucionável da maneira usual sempre que:
 
 \[
 2k - 3 \neq 0
@@ -112,22 +112,22 @@ k \neq \frac{3}{2}
 \]
 
 
-Under this condition, isolating the variable gives:
+Sob essa condição, isolando a variável, obtemos:
 
 \[
 x = \frac{4 - (k + 1)}{2k - 3}
    = \frac{3 - k}{2k - 3}
 \]
 
-If instead the parameter takes the value \(k = \frac{3}{2}\), the coefficient of \(x\) becomes zero and the equation reduces to a constant statement:
+Se, em vez disso, o parâmetro assumir o valor \(k = \frac{3}{2}\), o coeficiente de \(x\) se torna zero e a equação se reduz a uma afirmação constante:
 
 \[
 k + 1 = 4
 \]
 
-Since \(k = \frac{3}{2}\), the left-hand side evaluates to \(\frac{3}{2} + 1 = \frac{5}{2}\), which is not equal to 4. The statement is therefore false.
+Como \(k = \frac{3}{2}\), o lado esquerdo resulta em \(\frac{3}{2} + 1 = \frac{5}{2}\), que não é igual a 4. A afirmação é, portanto, falsa.
 
-Therefore, in this case no real value of \(x\) can satisfy the equation. Summarising the two possible situations we obtain:
+Logo, nesse caso, nenhum valor real de \(x\) pode satisfazer a equação. Resumindo as duas situações possíveis, obtemos:
 
 \[
 \begin{cases}
@@ -138,15 +138,15 @@ k \neq \tfrac{3}{2}
 \end{cases}
 \]
 
-## Example 3
+## Exemplo 3
 
-Consider the linear equation:
+Considere a equação linear:
 
 \[
 (k + 4)x = 2k - 1 \quad k \in \mathbb{R}
 \]
 
-The equation is well defined for every \(k\) except when the coefficient of \(x\) becomes zero. Thus the only value that requires special attention is:
+A equação está bem definida para todo \(k\), exceto quando o coeficiente de \(x\) se anula. Assim, o único valor que exige atenção especial é:
 
 \[
 k + 4 = 0
@@ -154,27 +154,27 @@ k + 4 = 0
 k = -4
 \]
 
-For all other values of \(k\), the equation can be solved directly:
+Para todos os outros valores de \(k\), a equação pode ser resolvida diretamente:
 
 \[
 x = \frac{2k - 1}{k + 4}
 \]
 
-Since the right-hand side is a real expression whenever \(k \neq -4\), the equation admits a real solution for every parameter in:
+Como o lado direito é uma expressão real sempre que \(k \neq -4\), a equação admite uma solução real para todo parâmetro em:
 
 \[
 k \in \mathbb{R} \setminus \\{-4\\}
 \]
 
-If the parameter takes the value \(k = -4\), the equation becomes:
+Se o parâmetro assumir o valor \(k = -4\), a equação se torna:
 
 \[
 0 \cdot x = -9
 \]
 
-which is a contradiction and therefore has no solution.
+o que é uma contradição e, portanto, não tem solução.
 
-In summary we have:
+Em resumo, temos:
 
 \[
 \begin{cases}

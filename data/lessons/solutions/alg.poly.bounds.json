@@ -1,19 +1,19 @@
 {
   "concept": "alg.poly.bounds",
-  "setup": "The polynomial is \\(P(x) = [[poly]]\\), with leading coefficient [[leading]] and constant term [[constant]].",
+  "setup": "O polinômio é \\(P(x) = [[poly]]\\), com coeficiente líder [[leading]] e termo constante [[constant]].",
   "steps": [
     {
       "fact": "positive_divisors",
-      "say": "Every integer root divides the constant term [[constant]], which has [[positive_divisors]] positive divisors."
+      "say": "Toda raiz inteira divide o termo constante [[constant]], que tem [[positive_divisors]] divisores positivos."
     },
     {
       "fact": "cauchy_bound",
-      "say": "Cauchy's bound is [[cauchy_bound]], so every real root has absolute value below that number."
+      "say": "A cota de Cauchy é [[cauchy_bound]], então toda raiz real tem valor absoluto abaixo desse número."
     },
     {
       "fact": "candidate_total",
-      "say": "The rational root theorem produces [[candidate_total]] signed candidates to test."
+      "say": "O teorema das raízes racionais produz [[candidate_total]] candidatos com sinal para testar."
     }
   ],
-  "answer": "The candidate count is [[candidate_total]] and the root bound is [[cauchy_bound]]."
+  "answer": "A contagem de candidatos é [[candidate_total]] e a cota para as raízes é [[cauchy_bound]]."
 }

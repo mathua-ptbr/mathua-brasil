@@ -1,71 +1,71 @@
 [
   {
-    "label": "The exponential function",
+    "label": "A função exponencial",
     "section": "",
     "subgoals": [
-      "Identify the base and exponent",
-      "Recognize exponential growth",
-      "Read values from the function"
+      "Identificar a base e o expoente",
+      "Reconhecer o crescimento exponencial",
+      "Ler valores da função"
     ],
     "slice": {
-      "rule": "The exponential function is $f(x) = a^x$ for a fixed base $a > 0$ with $a \\ne 1$. Unlike a power $x^n$, the variable sits in the exponent, so the output grows by a fixed *ratio* over each unit step rather than by a fixed amount. The domain is all of $\\mathbb{R}$ and the range is $\\mathbb{R}^+$.",
+      "rule": "A função exponencial é $f(x) = a^x$ para uma base fixa $a > 0$ com $a \\ne 1$. Diferentemente de uma potência $x^n$, a variável fica no expoente, então a saída cresce por uma *razão* fixa a cada passo unitário, e não por uma quantidade fixa. O domínio é todo o $\\mathbb{R}$ e a imagem é $\\mathbb{R}^+$.",
       "examples": [
         {
           "item": "$f(x) = 2^x$",
-          "says": "$f(0)=1$, and each step doubles"
+          "says": "$f(0)=1$, e cada passo dobra"
         },
         {
           "item": "$f(x) = \\tfrac12^x$",
-          "says": "each step halves"
+          "says": "cada passo reduz à metade"
         },
         {
           "item": "$f(x) = 1^x$",
-          "says": "constant $1$ — the case excluded by $a \\ne 1$"
+          "says": "constante $1$ — o caso excluído por $a \\ne 1$"
         }
       ],
-      "note": "Every output is positive, so an exponential never touches or crosses the $x$-axis."
+      "note": "Toda saída é positiva, então uma exponencial nunca toca nem cruza o eixo $x$."
     }
   },
   {
-    "label": "Exponential behavior",
+    "label": "Comportamento exponencial",
     "section": "",
     "subgoals": [
-      "Compare growth rates",
-      "Interpret the base",
-      "Sketch the shape"
+      "Comparar taxas de crescimento",
+      "Interpretar a base",
+      "Esboçar o gráfico"
     ],
     "slice": {
-      "rule": "Three regimes, decided by the base. For $a>1$ the function is strictly increasing from $0$ towards $\\infty$, passing through $(0,1)$. For $0<a<1$ it is strictly decreasing from $\\infty$ towards $0$. For $a=1$ it is the constant line $y=1$.",
+      "rule": "Três regimes, decididos pela base. Para $a>1$ a função é estritamente crescente de $0$ em direção a $\\infty$, passando por $(0,1)$. Para $0<a<1$ ela é estritamente decrescente de $\\infty$ em direção a $0$. Para $a=1$ ela é a reta constante $y=1$.",
       "examples": [
         {
           "item": "$a>1$",
-          "says": "increasing, convex"
+          "says": "crescente, convexa"
         },
         {
           "item": "$0<a<1$",
-          "says": "decreasing, still convex"
+          "says": "decrescente, ainda convexa"
         }
       ]
     }
   },
   {
-    "label": "Applications",
+    "label": "Aplicações",
     "section": "",
     "subgoals": [
-      "Recognize exponential models",
-      "Evaluate at given inputs",
-      "Interpret the output"
+      "Reconhecer modelos exponenciais",
+      "Calcular o valor da função para entradas dadas",
+      "Interpretar a saída"
     ],
     "slice": {
-      "rule": "Anything that compounds by a constant factor is exponential: population growth under a fixed rate, a balance earning a fixed rate, and radioactive decay. Read the base as the factor per unit of time.",
+      "rule": "Tudo o que varia por um fator constante é exponencial: crescimento populacional sob uma taxa fixa, um saldo rendendo a uma taxa fixa e o decaimento radioativo. Leia a base como o fator por unidade de tempo.",
       "examples": [
         {
-          "item": "a population growing 3% yearly",
-          "says": "base $1.03$ per year"
+          "item": "uma população crescendo 3% ao ano",
+          "says": "base $1{,}03$ por ano"
         },
         {
-          "item": "a balance earning 5% yearly",
-          "says": "base $1.05$ per year"
+          "item": "um saldo rendendo 5% ao ano",
+          "says": "base $1{,}05$ por ano"
         }
       ]
     }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The reflection of the exponential",
-    "section": "The reflection of the exponential",
+    "label": "A reflexão da exponencial",
+    "section": "A reflexão da exponencial",
     "subgoals": [
-      "Reflect the exponential across the diagonal",
-      "Turn the horizontal asymptote into a vertical one",
-      "Note the domain is the positive numbers"
+      "Refletir a exponencial em relação à diagonal",
+      "Transformar a assíntota horizontal em uma assíntota vertical",
+      "Observar que o domínio são os números positivos"
     ]
   },
   {
-    "label": "Growth without bound",
-    "section": "Growth without bound",
+    "label": "Crescimento sem limite",
+    "section": "Crescimento sem limite",
     "subgoals": [
-      "Increase without bound for a base above one",
-      "Reverse to decreasing for a base below one",
-      "Mark the points at input one and at the base"
+      "Aumentar sem limite para uma base maior que um",
+      "Inverter para decrescente para uma base menor que um",
+      "Marcar os pontos na entrada um e na base"
     ]
   },
   {
-    "label": "Building the graph",
-    "section": "Building the graph",
+    "label": "Construindo o gráfico",
+    "section": "Construindo o gráfico",
     "subgoals": [
-      "Report the exponent that reaches each input",
-      "Plot from an exact table of powers",
-      "Sketch from the asymptote and the fixed points"
+      "Indicar o expoente que atinge cada entrada",
+      "Plotar a partir de uma tabela exata de potências",
+      "Esboçar a partir da assíntota e dos pontos fixos"
     ]
   }
 ]

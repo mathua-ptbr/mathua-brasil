@@ -1,19 +1,19 @@
 {
   "concept": "alg.ineq.multi_step.word",
-  "setup": "A [[service]] charges $[[base]] plus $[[per]] per [[unit]], and the limit is $[[budget]].",
+  "setup": "Um [[service]] cobra \\$[[base]] mais \\$[[per]] por [[unit]], e o limite é \\$[[budget]].",
   "steps": [
     {
       "fact": "room",
-      "say": "Take the flat $[[base]] off the limit: $[[budget]] - $[[base]] = $[[room]] left for the [[unit]]s."
+      "say": "Retire o valor fixo de \\$[[base]] do limite: \\$[[budget]] - \\$[[base]] = \\$[[room]] restantes para os [[unit]]s."
     },
     {
       "fact": "quotient",
-      "say": "Each [[unit]] costs $[[per]], and $[[room]] / $[[per]] is [[quotient]] with something left over."
+      "say": "Cada [[unit]] custa \\$[[per]], e \\$[[room]] / \\$[[per]] é [[quotient]] com algo sobrando."
     },
     {
       "fact": "next_cost",
-      "say": "[[next]] [[unit]]s would cost $[[next_cost]], which is over the limit, so the greatest whole number is [[count]]."
+      "say": "[[next]] [[unit]]s custariam \\$[[next_cost]], o que ultrapassa o limite, então o maior número inteiro é [[count]]."
     }
   ],
-  "answer": "The greatest whole number is [[count]] [[unit]]s."
+  "answer": "O maior número inteiro é [[count]] [[unit]]s."
 }

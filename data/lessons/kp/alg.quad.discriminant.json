@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quadratic formula",
-    "section": "Solving Quadratic Equations with the Quadratic Formula",
+    "label": "Fórmula de Bhaskara",
+    "section": "Resolvendo Equações do 2º Grau com a Fórmula de Bhaskara",
     "subgoals": [
-      "Identify a, b, c",
-      "Substitute into the formula",
-      "Simplify the result"
+      "Identificar a, b, c",
+      "Substituir na fórmula",
+      "Simplificar o resultado"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Translate the problem",
-      "Set up the quadratic",
-      "Interpret the solutions"
+      "Traduzir o problema",
+      "Montar a equação do 2º grau",
+      "Interpretar as soluções"
     ]
   },
   {
-    "label": "Radical equations",
-    "section": "Radical Equations",
+    "label": "Equações com radicais",
+    "section": "Equações com Radicais",
     "subgoals": [
-      "Isolate the radical",
-      "Square both sides",
-      "Check for extraneous roots"
+      "Isolar o radical",
+      "Elevar ambos os lados ao quadrado",
+      "Verificar soluções estranhas"
     ]
   }
 ]

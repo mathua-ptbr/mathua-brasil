@@ -1,77 +1,77 @@
-> Content sourced from [Algebrica](https://algebrica.org/absolute-value-function/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/absolute-value-function/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-The [absolute value](<../absolute-value>) of a number, is defined as follows:
+O [valor absoluto](<../absolute-value>) de um número é definido da seguinte forma:
 
-\[|x| = \begin{cases} +x & \text{if } x \geq 0 \\\\[0.5em] -x & \text{if } x < 0 \end{cases} \quad \forall \, x \in \mathbb{R} \]
+\[|x| = \begin{cases} +x & \text{se } x \geq 0 \\\\[0.5em] -x & \text{se } x < 0 \end{cases} \quad \forall \, x \in \mathbb{R} \]
 
-The absolute value function assigns to each real number its distance from zero on the number line. This means that negative numbers are mapped to their positive counterparts, while positive numbers remain unchanged, since distance is always non-negative.
+A função valor absoluto associa a cada número real a sua distância até o zero na reta numérica. Isso significa que os números negativos são levados aos seus correspondentes positivos, enquanto os números positivos permanecem inalterados, já que a distância é sempre não negativa.
 
-![Geometrically, the absolute value of x, written |x|, represents the distance between x and 0 on the number line.](/diagrams/algebrica/absolute-value-1.png)
+![Geometricamente, o valor absoluto de x, escrito |x|, representa a distância entre x e 0 na reta numérica.](/diagrams/algebrica/absolute-value-1.png)
 
-More generally, the absolute value expression \(|x - a|\) can be interpreted as the distance between the point \(x\) and the point \(a\) on the number line. We have:
+De modo mais geral, a expressão de valor absoluto \(|x - a|\) pode ser interpretada como a distância entre o ponto \(x\) e o ponto \(a\) na reta numérica. Temos:
 
 \[|x-a| = |a-x| \]
 
-In fact, we can observe that \( a - x \) is simply the opposite of \( x - a \); in other words \(a - x = -(x - a)\). It follows that \(|a - x| = |- (x - a)| = |x - a|\). This shows that the two expressions have the same absolute value, even though the terms inside the parentheses appear in reverse order.
+De fato, podemos observar que \( a - x \) é simplesmente o oposto de \( x - a \); em outras palavras, \(a - x = -(x - a)\). Segue que \(|a - x| = |- (x - a)| = |x - a|\). Isso mostra que as duas expressões têm o mesmo valor absoluto, ainda que os termos dentro dos parênteses apareçam em ordem inversa.
 
-## Graph and symmetry of the absolute value function
+## Gráfico e simetria da função valor absoluto
 
-The absolute value function is:
+A função valor absoluto é:
 
-\[y = |x| = \begin{cases} +x & \text{if } x \geq 0 \\\\[0.5em] -x & \text{if } x < 0 \end{cases} \]
+\[y = |x| = \begin{cases} +x & \text{se } x \geq 0 \\\\[0.5em] -x & \text{se } x < 0 \end{cases} \]
 
-The graph of \(y= |x|\) is:
+O gráfico de \(y= |x|\) é:
 
-![The graph of the absolute value function is symmetric with respect to the y-axis. This symmetry implies that the function is even.](/diagrams/algebrica/absolute-value-6.png)
-
-
-The graph of the absolute value function \( |x| \) is symmetric with respect to the y-axis. This symmetry implies that the function is [even](<../even-and-odd-functions/>), meaning it satisfies the identity:
-
-\[|{-x}| = |x| \quad \text{for all } x \in \mathbb{R}\]
-
-## Properties
-
-  * [Domain](<../determining-the-domain-of-a-function/>): \( \mathbb{R} \).
-  * Range: \( \mathbb{R}^+_0 \).
-  * The function is [decreasing](<../increasing-and-decreasing-functions/>) on \( (-\infty, 0] \)and increasing on \( [0, +\infty) \).
-  * The function is [even](<../even-and-odd-functions/>), since \( |{-x}| = |x| \).
-  * The function is [continuous](<../continuous-functions/>) over the entire real line \( \mathbb{R} \).
-  * The function is differentiable everywhere except at \( x = 0 \) where it has a [corner point](<../points-of-non-differentiability/>).
-  * The function has an [absolute minimum](<../maximum-minimum-and-inflection-points/>) at \( x = 0 \), where \( |x| = 0 \) and it has no maximum.
-  * Limits as \( x \) approaches the extremes of the domain: \[\begin{align} \lim_{x \to -\infty} |x| &= +\infty \\\\[0.5em] \lim_{x \to +\infty} |x| &= +\infty \end{align} \]
+![O gráfico da função valor absoluto é simétrico em relação ao eixo y. Essa simetria implica que a função é par.](/diagrams/algebrica/absolute-value-6.png)
 
 
-## How to graph the absolute value of a function: flip the negative part
+O gráfico da função valor absoluto \( |x| \) é simétrico em relação ao eixo y. Essa simetria implica que a função é [par](<../even-and-odd-functions/>), ou seja, satisfaz a identidade:
 
-Let us consider the [parabola](<../parabola>) defined by the equation
+\[|{-x}| = |x| \quad \text{para todo } x \in \mathbb{R}\]
+
+## Propriedades
+
+  * [Domínio](<../determining-the-domain-of-a-function/>): \( \mathbb{R} \).
+  * Imagem: \( \mathbb{R}^+_0 \).
+  * A função é [decrescente](<../increasing-and-decreasing-functions/>) em \( (-\infty, 0] \) e crescente em \( [0, +\infty) \).
+  * A função é [par](<../even-and-odd-functions/>), pois \( |{-x}| = |x| \).
+  * A função é [contínua](<../continuous-functions/>) em toda a reta real \( \mathbb{R} \).
+  * A função é diferenciável em todos os pontos, exceto em \( x = 0 \), onde apresenta um [ponto anguloso](<../points-of-non-differentiability/>).
+  * A função tem um [mínimo absoluto](<../maximum-minimum-and-inflection-points/>) em \( x = 0 \), onde \( |x| = 0 \), e não tem máximo.
+  * Limites quando \( x \) se aproxima dos extremos do domínio: \[\begin{align} \lim_{x \to -\infty} |x| &= +\infty \\\\[0.5em] \lim_{x \to +\infty} |x| &= +\infty \end{align} \]
+
+
+## Como esboçar o gráfico do valor absoluto de uma função: rebater a parte negativa
+
+Consideremos a [parábola](<../parabola>) definida pela equação
 
 \[y = x^2 - 1 \]
 
-This graph includes a portion of the curve that lies below the x-axis, specifically in the interval where the function takes negative values.
+Esse gráfico inclui uma porção da curva que fica abaixo do eixo x, especificamente no intervalo em que a função assume valores negativos.
 
 ![](/diagrams/algebrica/absolute-value-3.png)
 
-To find this interval, we solve:
+Para encontrar esse intervalo, resolvemos:
 
 \[x^2 - 1 < 0 \rightarrow -1 < x < 1\. \]
 
-So, the function \( y = x^2 - 1 \) is negative on the open interval \( (-1, 1) \), and the graph dips below the x-axis in that region.
+Assim, a função \( y = x^2 - 1 \) é negativa no intervalo aberto \( (-1, 1) \), e o gráfico fica abaixo do eixo x nessa região.
 
 
-To graph the function \( f(x) = |x^2 - 1| \), we start from the graph of \( y = x^2 - 1 \). We leave unchanged the portions of the graph that lie on or above the x-axis, and we reflect across the x-axis all portions that were originally below it. We obtain:
+Para esboçar o gráfico da função \( f(x) = |x^2 - 1| \), partimos do gráfico de \( y = x^2 - 1 \). Deixamos inalteradas as porções do gráfico que estão sobre o eixo x ou acima dele, e rebatemos em relação ao eixo x todas as porções que originalmente estavam abaixo dele. Obtemos:
 
 ![](/diagrams/algebrica/absolute-value-4.png)
 
-This transformation ensures that all function values become non-negative, as required by the absolute value.
+Essa transformação garante que todos os valores da função se tornem não negativos, como exige o valor absoluto.
 
-## Limits, derivatives, and integrals of the absolute value function
+## Limites, derivadas e integrais da função valor absoluto
 
-The fundamental [limit](<../limits>) associated with the absolute value function is: \[\lim_{x \to 0} \frac{|x|}{x} \] This limit does not exist, because the left-hand and right-hand limits are different: \[\lim_{x \to 0^-} \frac{|x|}{x} = -1 \quad \text{and} \quad \lim_{x \to 0^+} \frac{|x|}{x} = 1 \] This behavior highlights the non-differentiability of \( |x| \) at \( x = 0 \).
-
-
-The [derivative](<../derivatives>) of the absolute value function is defined piecewise as: \[\frac{d}{dx} |x| = \begin{cases} 1 & \text{if } x > 0 \\\\[0.5em] -1 & \text{if } x < 0 \end{cases} \] The derivative does not exist at \( x = 0 \), because the function has a [sharp corner](<../points-of-non-differentiability/>) at that point.
+O [limite](<../limits>) fundamental associado à função valor absoluto é: \[\lim_{x \to 0} \frac{|x|}{x} \] Esse limite não existe, porque os limites laterais à esquerda e à direita são diferentes: \[\lim_{x \to 0^-} \frac{|x|}{x} = -1 \quad \text{e} \quad \lim_{x \to 0^+} \frac{|x|}{x} = 1 \] Esse comportamento evidencia a não diferenciabilidade de \( |x| \) em \( x = 0 \).
 
 
-The [indefinite integral](<../indefinite-integrals>) of the absolute value function is: \[\int |x| \, dx = \frac{x^2 \cdot \operatorname{sgn}(x)}{2} + c \] where \( \operatorname{sgn}(x) \) is the [sign function](<../sign-function/>), defined as: \[\operatorname{sgn}(x) = \begin{cases} -1 & \text{if } x < 0 \\\\[0.5em] 0 & \text{if } x = 0 \\\\[0.5em] 1 & \text{if } x > 0 \end{cases} \]
+A [derivada](<../derivatives>) da função valor absoluto é definida por partes como: \[\frac{d}{dx} |x| = \begin{cases} 1 & \text{se } x > 0 \\\\[0.5em] -1 & \text{se } x < 0 \end{cases} \] A derivada não existe em \( x = 0 \), porque a função tem um [ponto anguloso](<../points-of-non-differentiability/>) nesse ponto.
+
+
+A [integral indefinida](<../indefinite-integrals>) da função valor absoluto é: \[\int |x| \, dx = \frac{x^2 \cdot \operatorname{sgn}(x)}{2} + c \] em que \( \operatorname{sgn}(x) \) é a [função sinal](<../sign-function/>), definida como: \[\operatorname{sgn}(x) = \begin{cases} -1 & \text{se } x < 0 \\\\[0.5em] 0 & \text{se } x = 0 \\\\[0.5em] 1 & \text{se } x > 0 \end{cases} \]

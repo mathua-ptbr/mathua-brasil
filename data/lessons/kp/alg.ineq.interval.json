@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Define an interval",
-      "Use endpoint notation",
-      "Distinguish open and closed"
+      "Definir um intervalo",
+      "Usar a notação de extremos",
+      "Distinguir aberto e fechado"
     ]
   },
   {
-    "label": "Bounded intervals",
-    "section": "Bounded intervals",
+    "label": "Intervalos limitados",
+    "section": "Intervalos limitados",
     "subgoals": [
-      "Write bounded intervals",
-      "Read endpoint inclusion",
-      "Graph them"
+      "Escrever intervalos limitados",
+      "Interpretar a inclusão dos extremos",
+      "Representá-los graficamente"
     ]
   },
   {
-    "label": "Unbounded intervals",
-    "section": "Unbounded intervals",
+    "label": "Intervalos ilimitados",
+    "section": "Intervalos ilimitados",
     "subgoals": [
-      "Use infinity notation",
-      "Graph unbounded intervals",
-      "Combine with unions"
+      "Usar a notação de infinito",
+      "Representar graficamente intervalos ilimitados",
+      "Combinar com uniões"
     ]
   }
 ]

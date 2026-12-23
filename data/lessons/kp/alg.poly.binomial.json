@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting the terms",
-    "section": "Counting the terms",
+    "label": "Contando os termos",
+    "section": "Contando os termos",
     "subgoals": [
-      "Identify the binomial coefficient for a term",
-      "Use symmetry of the coefficients",
-      "Count the terms in an expansion"
+      "Identificar o coeficiente binomial de um termo",
+      "Usar a simetria dos coeficientes",
+      "Contar os termos de uma expansão"
     ]
   },
   {
-    "label": "The constant term and the sum",
-    "section": "The constant term and the sum",
+    "label": "O termo constante e a soma",
+    "section": "O termo constante e a soma",
     "subgoals": [
-      "Compute the constant term",
-      "Compute the sum of all coefficients",
-      "Explain why setting x = 1 gives the sum"
+      "Calcular o termo constante",
+      "Calcular a soma de todos os coeficientes",
+      "Explicar por que fazer x = 1 fornece a soma"
     ]
   },
   {
-    "label": "Reading one coefficient",
-    "section": "Reading one coefficient",
+    "label": "Lendo um coeficiente",
+    "section": "Lendo um coeficiente",
     "subgoals": [
-      "Apply the coefficient formula",
-      "Keep exponents adding to n",
-      "Check a coefficient against a small expansion"
+      "Aplicar a fórmula do coeficiente",
+      "Manter os expoentes somando n",
+      "Conferir um coeficiente com uma expansão pequena"
     ]
   }
 ]

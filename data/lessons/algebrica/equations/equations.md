@@ -1,107 +1,107 @@
-# Equations
+# Equações
 
 
-## What are equations
+## O que são equações
 
-An equation is a mathematical statement asserting that two expressions take the same value, typically written in the form \( F(x) = G(x) \), where one or more variables act as unknowns ranging over some specified set, such as \( \mathbb{R} \) or \( \mathbb{C} \). To solve an equation is to determine every value of the variable, within the appropriate domain, for which the equality holds. Many equations can be reorganized into the form:
+Uma equação é uma afirmação matemática que estabelece que duas expressões assumem o mesmo valor, geralmente escrita na forma \( F(x) = G(x) \), em que uma ou mais variáveis atuam como incógnitas percorrendo algum conjunto especificado, como \( \mathbb{R} \) ou \( \mathbb{C} \). Resolver uma equação é determinar todo valor da variável, dentro do domínio apropriado, para o qual a igualdade se verifica. Muitas equações podem ser reorganizadas na forma:
 
 \[
 F(x) = 0
 \]
 
-a representation that simplifies their study, highlights their structure, and provides a unified framework for approaching different methods of solution.
+uma representação que simplifica seu estudo, evidencia sua estrutura e fornece um quadro unificado para abordar diferentes métodos de resolução.
 
-## The solution to an equation
+## A solução de uma equação
 
-The solution to an equation is any value of the variables that makes the equality true. Depending on the equation and its structure, the solution set may contain:
+A solução de uma equação é qualquer valor das variáveis que torna a igualdade verdadeira. Dependendo da equação e de sua estrutura, o conjunto solução pode conter:
 
-+ a unique solution  
-+ multiple solutions  
-+ infinitely many solutions  
-+ no solution at all  
++ uma única solução  
++ várias soluções  
++ infinitas soluções  
++ nenhuma solução  
 
-> In some cases, such as with trigonometric equations, the set of solutions can be infinite because the functions involved are periodic.
+> Em alguns casos, como nas equações trigonométricas, o conjunto de soluções pode ser infinito porque as funções envolvidas são periódicas.
 
-In other contexts, especially in polynomial, exponential, or transcendental equations, the solutions may not lie within the real numbers. When no real value satisfies the equation, the natural setting becomes the complex plane, where solutions can still exist and be meaningfully interpreted.
+Em outros contextos, especialmente em equações polinomiais, exponenciais ou transcendentes, as soluções podem não estar nos números reais. Quando nenhum valor real satisfaz a equação, o ambiente natural passa a ser o plano complexo, onde as soluções ainda podem existir e ser interpretadas de forma significativa.
 
-A representative instance is the quadratic equation with negative discriminant, which admits no real roots but always has two complex conjugate solutions, as discussed in detail in the page on quadratic equations with complex solutions.
+Um exemplo representativo é a equação do 2º grau com discriminante negativo, que não admite raízes reais, mas sempre tem duas soluções complexas conjugadas, como discutido em detalhe na página sobre equações do 2º grau com soluções complexas.
 
-## Equivalent equations and admissible operations
+## Equações equivalentes e operações admissíveis
 
-Two equations are considered equivalent if they possess identical solution sets. The objective in solving an equation is to apply a sequence of transformations that maintain this equivalence, thereby reducing the equation to a simpler form in which the solutions are readily apparent.
+Duas equações são consideradas equivalentes se possuem conjuntos solução idênticos. O objetivo ao resolver uma equação é aplicar uma sequência de transformações que preservem essa equivalência, reduzindo assim a equação a uma forma mais simples na qual as soluções são imediatamente evidentes.
 
-Certain operations are guaranteed to yield an equivalent equation. Adding or subtracting the same expression on both sides, or multiplying both sides by a nonzero constant, does not alter the solution set. These manipulations form the basis of most elementary solution techniques. As a simple illustration, the equation \( 2x + 4 = 0 \) is equivalent to \( x + 2 = 0 \), obtained by dividing both sides by 2, and both equations share the unique solution \( x = -2 \).
+Certas operações garantem a obtenção de uma equação equivalente. Somar ou subtrair a mesma expressão em ambos os lados, ou multiplicar ambos os lados por uma constante não nula, não altera o conjunto solução. Essas manipulações formam a base da maioria das técnicas elementares de resolução. Como ilustração simples, a equação \( 2x + 4 = 0 \) é equivalente a \( x + 2 = 0 \), obtida dividindo ambos os lados por 2, e ambas as equações compartilham a única solução \( x = -2 \).
 
-Other operations can disrupt equivalence in less obvious ways. Multiplying both sides by an expression involving the variable may introduce extraneous solutions if the expression equals zero for some value of \( x \). Similarly, squaring both sides, a common technique for irrational equations, can produce solutions that satisfy the transformed equation but not the original. Conversely, dividing both sides by a variable expression may eliminate solutions at points where the expression is zero, a phenomenon addressed in detail in the discussion on loss of roots.
+Outras operações podem romper a equivalência de maneiras menos óbvias. Multiplicar ambos os lados por uma expressão que envolve a variável pode introduzir soluções estranhas se a expressão se anular para algum valor de \( x \). De modo semelhante, elevar ambos os lados ao quadrado, técnica comum em equações irracionais, pode produzir soluções que satisfazem a equação transformada, mas não a original. Por outro lado, dividir ambos os lados por uma expressão com a variável pode eliminar soluções nos pontos em que a expressão se anula, fenômeno abordado em detalhe na discussão sobre perda de raízes.
 
-## Algebraic equations
+## Equações algébricas
 
-Algebraic equations are equations in which both sides consist entirely of polynomials. A polynomial in one variable is a formal expression of the form
+Equações algébricas são equações em que ambos os lados consistem inteiramente em polinômios. Um polinômio em uma variável é uma expressão formal da forma
 
 \[
 P(x) = a_{n}x^{n} + a_{n-1}x^{n-1} + \cdots + a_{1}x + a_{0}
 \]
 
-where \( n \) is a non-negative integer, the coefficients \( a_0, a_1, \ldots, a_n \) belong to some fixed field (typically \( \mathbb{R} \) or \( \mathbb{C} \)), and \( a_n \neq 0 \) when \( n \geq 1 \). The integer \( n \) is the degree of the polynomial. An algebraic equation then takes the form \( P(x) = Q(x) \), or equivalently \( P(x) - Q(x) = 0 \), which reduces the problem to finding the roots of a single polynomial. Algebraic equations are classified according to the degree of the polynomial involved.
+em que \( n \) é um número inteiro não negativo, os coeficientes \( a_0, a_1, \ldots, a_n \) pertencem a algum corpo fixo (tipicamente \( \mathbb{R} \) ou \( \mathbb{C} \)), e \( a_n \neq 0 \) quando \( n \geq 1 \). O número inteiro \( n \) é o grau do polinômio. Uma equação algébrica assume então a forma \( P(x) = Q(x) \), ou equivalentemente \( P(x) - Q(x) = 0 \), o que reduz o problema a encontrar as raízes de um único polinômio. As equações algébricas são classificadas de acordo com o grau do polinômio envolvido.
 
-Linear equations have degree 1. They involve the variable raised to no power higher than the first, and their solution is always unique when the leading coefficient is nonzero.
+As equações lineares têm grau 1. Elas envolvem a variável elevada a nenhuma potência superior à primeira, e sua solução é sempre única quando o coeficiente líder é não nulo.
 
-Quadratic equations have degree 2 and take the standard form \( ax^2 + bx + c = 0 \), with \( a \neq 0 \). The nature of their solutions is governed by the discriminant \( \Delta = b^2 - 4ac \).
+As equações do 2º grau têm grau 2 e assumem a forma padrão \( ax^2 + bx + c = 0 \), com \( a \neq 0 \). A natureza de suas soluções é governada pelo discriminante \( \Delta = b^2 - 4ac \).
 
-+ If \( \Delta > 0 \) there are two distinct real solutions.
-+ If \( \Delta = 0 \) there is one repeated real solution.
-+ If \( \Delta < 0 \) the solutions are a pair of complex conjugates.
++ Se \( \Delta > 0 \) há duas soluções reais distintas.
++ Se \( \Delta = 0 \) há uma solução real repetida.
++ Se \( \Delta < 0 \) as soluções são um par de complexos conjugados.
 
-Cubic equations have degree 3 and take the general form \( ax^3 + bx^2 + cx + d = 0 \). By the Fundamental Theorem of Algebra, every polynomial of degree \( n \) with coefficients in \( \mathbb{C} \) has exactly \( n \) roots in \( \mathbb{C} \), counted with multiplicity. A cubic equation therefore has exactly three roots in \( \mathbb{C} \), which may be all real, or one real and two complex conjugates.
+As equações do 3º grau têm grau 3 e assumem a forma geral \( ax^3 + bx^2 + cx + d = 0 \). Pelo Teorema Fundamental da Álgebra, todo polinômio de grau \( n \) com coeficientes em \( \mathbb{C} \) tem exatamente \( n \) raízes em \( \mathbb{C} \), contadas com multiplicidade. Uma equação do 3º grau tem, portanto, exatamente três raízes em \( \mathbb{C} \), que podem ser todas reais, ou uma real e duas complexas conjugadas.
 
-Equations of degree higher than three follow the same principle: a polynomial equation of degree \( n \) has exactly \( n \) roots in \( \mathbb{C} \), counted with multiplicity, though explicit formulas for the roots in terms of radicals exist only for degrees up to four, a fact made precise by the theory of Galois.
+Equações de grau superior a três seguem o mesmo princípio: uma equação polinomial de grau \( n \) tem exatamente \( n \) raízes em \( \mathbb{C} \), contadas com multiplicidade, embora fórmulas explícitas para as raízes em termos de radicais existam apenas para graus até quatro, fato tornado preciso pela teoria de Galois.
 
-Among higher-degree equations, binomial and trinomial equations deserve particular attention. These are equations of degree greater than two that contain only two or three distinct terms, respectively, and can often be solved by substitution or by factoring into lower-degree polynomials.
+Entre as equações de grau mais alto, as equações binomiais e trinomiais merecem atenção especial. São equações de grau maior que dois que contêm apenas dois ou três termos distintos, respectivamente, e frequentemente podem ser resolvidas por substituição ou por fatoração em polinômios de grau inferior.
 
-## Rational equations
+## Equações racionais
 
-Rational equations are equations that contain at least one fractional expression whose numerator and denominator are polynomials. In their most general form, they involve a ratio of polynomials on both sides, and can always be reduced to the form
+Equações racionais são equações que contêm pelo menos uma expressão fracionária cujo numerador e denominador são polinômios. Em sua forma mais geral, envolvem uma razão de polinômios em ambos os lados e sempre podem ser reduzidas à forma
 
 \[
 \frac{P(x)}{Q(x)} = 0
 \]
 
-by transferring all terms to one side and combining them over a common denominator, with the restriction that \( Q(x) \neq 0 \). A standard approach is to clear denominators by multiplying both sides by the least common multiple of all denominators in the equation, thereby transforming the problem into a polynomial equation.
+transferindo todos os termos para um lado e combinando-os sobre um denominador comum, com a restrição de que \( Q(x) \neq 0 \). Uma abordagem padrão é eliminar os denominadores multiplicando ambos os lados pelo mínimo múltiplo comum de todos os denominadores da equação, transformando assim o problema em uma equação polinomial.
 
-> This step, however, requires careful attention: any value that makes a denominator vanish must be excluded from the solution set from the outset, and candidate solutions obtained after clearing must be checked against these excluded values.
+> Esse passo, no entanto, exige atenção cuidadosa: qualquer valor que anule um denominador deve ser excluído do conjunto solução desde o início, e as soluções candidatas obtidas após a eliminação devem ser verificadas em relação a esses valores excluídos.
 
-## Irrational equations
+## Equações irracionais
 
-Irrational equations have variables inside a radical. Typically, such equations have one radical, for example:
+Equações irracionais têm variáveis dentro de um radical. Tipicamente, tais equações têm um radical, por exemplo:
 
 \[
 \sqrt[n]{\\,f(x)\\,} = g(x)
 \]
 
-where \( f(x) \) and \( g(x) \) are polynomials with real coefficients, and the standard technique consists of isolating the radical and raising both sides to the \( n \)-th power to eliminate it. When the equation contains more than one radical, this process must be applied iteratively. After each step, a new radical is isolated, and the procedure is repeated until none remain. Each time both sides are raised to a power, the transformation is not equivalence-preserving and may introduce extraneous solutions.
+em que \( f(x) \) e \( g(x) \) são polinômios com coeficientes reais, e a técnica padrão consiste em isolar o radical e elevar ambos os lados à \( n \)-ésima potência para eliminá-lo. Quando a equação contém mais de um radical, esse processo deve ser aplicado iterativamente. Após cada passo, um novo radical é isolado, e o procedimento é repetido até que nenhum permaneça. Cada vez que ambos os lados são elevados a uma potência, a transformação não preserva a equivalência e pode introduzir soluções estranhas.
 
-It is therefore necessary to verify every candidate solution in the original equation, and this requirement becomes increasingly important as the number of radicals grows.
+É necessário, portanto, verificar cada solução candidata na equação original, e essa exigência torna-se cada vez mais importante à medida que o número de radicais aumenta.
 
-## Absolute value equations
+## Equações com valor absoluto
 
-Absolute value equations are equations in which the unknown appears inside an absolute value expression. The simplest case takes the form \( |x| = a \), where \( a \) is a real constant, and its solution set depends entirely on the sign of \( a \).
+Equações com valor absoluto são equações em que a incógnita aparece dentro de uma expressão de valor absoluto. O caso mais simples assume a forma \( |x| = a \), em que \( a \) é uma constante real, e seu conjunto solução depende inteiramente do sinal de \( a \).
 
-+ If \( a > 0 \), the equation has exactly two solutions, \( x = a \) and \( x = -a \), since both values have the same distance from the origin on the real line.
-+ If \( a = 0 \), the only solution is \( x = 0 \), as the absolute value of a real number vanishes if and only if the number itself is zero.
-+ If \( a < 0 \), the equation has no solution in \( \mathbb{R} \), because the absolute value is by definition non-negative and cannot equal a negative constant.
++ Se \( a > 0 \), a equação tem exatamente duas soluções, \( x = a \) e \( x = -a \), pois ambos os valores têm a mesma distância da origem na reta real.
++ Se \( a = 0 \), a única solução é \( x = 0 \), pois o valor absoluto de um número real se anula se e somente se o próprio número é zero.
++ Se \( a < 0 \), a equação não tem solução em \( \mathbb{R} \), porque o valor absoluto é, por definição, não negativo e não pode ser igual a uma constante negativa.
 
-> Absolute value equations that contain polynomial or rational expressions often require case analysis based on the sign of the inner expression. It is essential to verify that each candidate solution satisfies the original equation, since the case-splitting procedure may introduce extraneous solutions.
+> Equações com valor absoluto que contêm expressões polinomiais ou racionais frequentemente exigem análise de casos com base no sinal da expressão interna. É essencial verificar que cada solução candidata satisfaz a equação original, pois o procedimento de separação em casos pode introduzir soluções estranhas.
 
-## Transcendental equations
+## Equações transcendentes
 
-Transcendental equations are equations in which one or more variables appear within transcendental functions, such as exponential, logarithmic, or trigonometric functions, that cannot be expressed as finite combinations of algebraic operations. These equations go beyond polynomial or rational forms and frequently resist closed-form solution: in many cases no explicit formula for the roots exists, and one must resort to numerical methods to approximate them.
+Equações transcendentes são equações em que uma ou mais variáveis aparecem dentro de funções transcendentes, como funções exponenciais, logarítmicas ou trigonométricas, que não podem ser expressas como combinações finitas de operações algébricas. Essas equações vão além das formas polinomiais ou racionais e frequentemente resistem à solução em forma fechada: em muitos casos não existe fórmula explícita para as raízes, e é preciso recorrer a métodos numéricos para aproximá-las.
 
-Logarithmic equations are equations that involve a variable inside a logarithmic expression, such as \( 2\log_2{(2 - x)^2} = 0 \). These equations are typically solved by applying logarithmic properties, such as the power rule, the product and quotient rules, or the change of base formula, to simplify the expression and isolate the variable.
+Equações logarítmicas são equações que envolvem uma variável dentro de uma expressão logarítmica, como \( 2\log_2{(2 - x)^2} = 0 \). Essas equações são tipicamente resolvidas aplicando propriedades dos logaritmos, como a regra da potência, as regras do produto e do quociente, ou a fórmula de mudança de base, para simplificar a expressão e isolar a variável.
 
-Exponential equations are equations in which the variable appears in the exponent of an exponential expression. They typically involve forms like \( a^x = b \), where \( a \) and \( b \) are constants and \( x \) is the unknown.
+Equações exponenciais são equações em que a variável aparece no expoente de uma expressão exponencial. Elas tipicamente envolvem formas como \( a^x = b \), em que \( a \) e \( b \) são constantes e \( x \) é a incógnita.
 
-Trigonometric equations are equations that involve periodic trigonometric functions such as \( \sin(x) \), \( \cos(x) \), or \( \tan(x) \) containing a variable. Due to the periodic nature of these functions, trigonometric equations often have infinitely many solutions.
+Equações trigonométricas são equações que envolvem funções trigonométricas periódicas como \( \sin(x) \), \( \cos(x) \) ou \( \tan(x) \) contendo uma variável. Devido à natureza periódica dessas funções, as equações trigonométricas frequentemente têm infinitas soluções.
 
-## Systems of equations
+## Sistemas de equações
 
-A system of equations arises when multiple equations must be satisfied simultaneously by the same set of unknowns. Such a system consists of two or more equations involving the same variables, and a solution is any assignment of values to those variables that satisfies all equations concurrently. Systems may be classified as linear or nonlinear based on the form of their equations. Analysing these systems often requires advanced techniques beyond those used for single equations, including substitution, elimination, or matrix methods for linear systems.
+Um sistema de equações surge quando múltiplas equações devem ser satisfeitas simultaneamente pelo mesmo conjunto de incógnitas. Tal sistema consiste em duas ou mais equações envolvendo as mesmas variáveis, e uma solução é qualquer atribuição de valores a essas variáveis que satisfaça todas as equações ao mesmo tempo. Os sistemas podem ser classificados como lineares ou não lineares com base na forma de suas equações. A análise desses sistemas frequentemente exige técnicas avançadas além das usadas para equações isoladas, incluindo substituição, eliminação ou métodos matriciais para sistemas lineares.

@@ -1,57 +1,57 @@
-# Logarithms
+# Logaritmos
 
 
-## Definition
+## Definição
 
-If \(a\) and \(b\) are positive real numbers, where \(a \neq 1\), the logarithm of \(b\) to the base \(a\), denoted as \(\log_a(b)\), is defined as the real number \(c\) such that \(a^c = b\).
+Se \(a\) e \(b\) são números reais positivos, com \(a \neq 1\), o logaritmo de \(b\) na base \(a\), denotado por \(\log_a(b)\), é definido como o número real \(c\) tal que \(a^c = b\).
 
 \[\log_a{b} = c \iff a^c = b \]
 
-The following conditions must be satisfied:
+As seguintes condições devem ser satisfeitas:
 
 \[a>0 \quad a \neq 1 \quad b > 0 \]
 
-In simpler terms, the logarithm of a number refers to the exponent to which a specified base must be raised to obtain that number. Therefore, the logarithm is the inverse operation of exponentiation.
+Em termos mais simples, o logaritmo de um número refere-se ao expoente ao qual uma base especificada deve ser elevada para se obter esse número. Portanto, o logaritmo é a operação inversa da exponenciação.
 
-+ \(a\) is the base of the logarithm.
-+ \(b\) is the argument.
++ \(a\) é a base do logaritmo.
++ \(b\) é o logaritmando.
 
-> To clarify the concept, let's consider a simple example: \(\log{_2}8 = 3 \to 2^3 =8\).
+> Para esclarecer o conceito, consideremos um exemplo simples: \(\log{_2}8 = 3 \to 2^3 =8\).
 
 
-The condition \( a \neq 1 \) is essential. In fact, when \( a = 1 \), the exponential expression \( a^x \) becomes \( 1^x = 1 \quad \forall \\, x \in \mathbb{R} \) In this case, the exponential function is constant and therefore not invertible. Since the logarithm is defined as the inverse operation of exponentiation, it cannot be defined when the base is equal to 1. For this reason, the base of a logarithm must satisfy \( a > 0 \) and \( a \neq 1 \).
+A condição \( a \neq 1 \) é essencial. De fato, quando \( a = 1 \), a expressão exponencial \( a^x \) torna-se \( 1^x = 1 \quad \forall \\, x \in \mathbb{R} \) Nesse caso, a função exponencial é constante e, portanto, não é invertível. Como o logaritmo é definido como a operação inversa da exponenciação, ele não pode ser definido quando a base é igual a 1. Por esse motivo, a base de um logaritmo deve satisfazer \( a > 0 \) e \( a \neq 1 \).
 
-## Basic identities
+## Identidades básicas
 
-Understanding logarithms requires a review of the concept of powers, as these two mathematical ideas are closely related. The following identities arise directly from the principle that logarithms are the inverse operation of exponentiation:
+Compreender logaritmos exige uma revisão do conceito de potências, pois essas duas ideias matemáticas estão intimamente relacionadas. As identidades a seguir decorrem diretamente do princípio de que os logaritmos são a operação inversa da exponenciação:
 
 \[a^0 = 1 \to \log{_a}1 = 0 \]
 \[a^1 = a \to \log{_a}a = 1 \]
 
-Since the exponential is always positive, it is not possible to determine the logarithm of a negative number. In formal terms, \(\nexists\) a number \(c \in \mathbb{R}\) such that \(a^c < 0\).
+Como a exponencial é sempre positiva, não é possível determinar o logaritmo de um número negativo. Em termos formais, \(\nexists\) um número \(c \in \mathbb{R}\) tal que \(a^c < 0\).
 
-+ Logarithms with base \(e\), known as natural or Napierian logarithms, are typically denoted as \( \ln a \) without specifying the base, where \(e \approx 2.71828\) is Euler's number, the base of the natural exponential function \(e^x\).
++ Logaritmos de base \(e\), conhecidos como logaritmos naturais ou neperianos, são geralmente denotados como \( \ln a \) sem especificar a base, em que \(e \approx 2{,}71828\) é o número de Euler, a base da função exponencial natural \(e^x\).
 
-+ Logarithms with the base of the number 10, known as common logarithms, are typically denoted as \( \text{Log} a \) without specifying the base.
++ Logaritmos de base 10, conhecidos como logaritmos decimais, são geralmente denotados como \( \text{Log} a \) sem especificar a base.
 
-> The base-10 logarithm is especially useful when dealing with very large or very small numbers. It helps reduce the scale, making the values easier to interpret and compare. That’s why it’s commonly used in scientific and technical fields, often represented on logarithmic scales.
+> O logaritmo de base 10 é especialmente útil ao lidar com números muito grandes ou muito pequenos. Ele ajuda a reduzir a escala, tornando os valores mais fáceis de interpretar e comparar. Por isso, é comumente usado em áreas científicas e técnicas, frequentemente representado em escalas logarítmicas.
 
-## Logarithmic function
+## Função logarítmica
 
-As previously introduced, the logarithmic function is the inverse of the exponential function. Consequently, its domain and range are inverted compared to the exponential function. A logarithmic function is typically expressed in the following form:
+Como apresentado anteriormente, a função logarítmica é a inversa da função exponencial. Consequentemente, seu domínio e sua imagem são invertidos em relação à função exponencial. Uma função logarítmica é geralmente expressa na seguinte forma:
 
 \[
 \log_a : (0,+\infty) \to \mathbb{R}, \quad a > 0,\\; a \neq 1
 \]
 
-The domain is \(x \in \mathbb{R}^+ \) and the range is \(\mathbb{R}\). The function is continuous and differentiable on \( (0,+\infty) \).
+O domínio é \(x \in \mathbb{R}^+ \) e a imagem é \(\mathbb{R}\). A função é contínua e diferenciável em \( (0,+\infty) \).
 
 
-![Graphical representation of the function logₐ x with a > 1.](/diagrams/algebrica/logarithms-1.svg)
+![Representação gráfica da função logₐ x com a > 1.](/diagrams/algebrica/logarithms-1.svg)
 
-![Graphical representation of the function logₐ x with 0 < a < 1.](/diagrams/algebrica/logarithms-2.svg)
+![Representação gráfica da função logₐ x com 0 < a < 1.](/diagrams/algebrica/logarithms-2.svg)
 
-The graph above illustrates the monotonic behaviour and asymptotic properties of the logarithmic function. For values of \( a > 1 \), the function \(f(x) = \log_a x\) is strictly increasing on \( (0,+\infty) \). It has a vertical asymptote at \( x = 0 \), and its limits are:
+O gráfico acima ilustra o comportamento monótono e as propriedades assintóticas da função logarítmica. Para valores de \( a > 1 \), a função \(f(x) = \log_a x\) é estritamente crescente em \( (0,+\infty) \). Ela tem uma assíntota vertical em \( x = 0 \), e seus limites são:
 
 \[
 \begin{aligned}
@@ -61,7 +61,7 @@ The graph above illustrates the monotonic behaviour and asymptotic properties of
 \]
 
 
-For \( 0 < a < 1 \), the function is strictly decreasing on \( (0,+\infty) \). The line \( x = 0 \) is again a vertical asymptote, but the limiting behaviour is reversed:
+Para \( 0 < a < 1 \), a função é estritamente decrescente em \( (0,+\infty) \). A reta \( x = 0 \) é novamente uma assíntota vertical, mas o comportamento no limite é invertido:
 
 \[
 \begin{aligned}
@@ -70,13 +70,13 @@ For \( 0 < a < 1 \), the function is strictly decreasing on \( (0,+\infty) \). T
 \end{aligned}
 \]
 
-> The logarithmic function is utilised across various disciplines, for example in computer science, where it is fundamental to the analysis of algorithmic complexity. For example, algorithms such as binary search exhibit logarithmic time complexity, indicating that their performance remains efficient as input sizes increase. This characteristic demonstrates how logarithmic growth enables concise and effective representations of exponential processes.
+> A função logarítmica é utilizada em diversas áreas do conhecimento, por exemplo na ciência da computação, em que é fundamental para a análise da complexidade de algoritmos. Por exemplo, algoritmos como a busca binária apresentam complexidade de tempo logarítmica, indicando que seu desempenho permanece eficiente à medida que o tamanho da entrada aumenta. Essa característica demonstra como o crescimento logarítmico possibilita representações concisas e eficazes de processos exponenciais.
 
-## Properties of logarithms
+## Propriedades dos logaritmos
 
-Logarithms have properties that facilitate the manipulation of mathematical expressions and equations. These properties are fundamentally linked to those of exponential functions as each logarithmic identity directly results from a corresponding law of exponents.
+Os logaritmos têm propriedades que facilitam a manipulação de expressões e equações matemáticas. Essas propriedades estão fundamentalmente ligadas às das funções exponenciais, pois cada identidade logarítmica decorre diretamente de uma lei correspondente dos expoentes.
 
-Because the logarithm is defined as the inverse of the exponential function, the following identities are valid:
+Como o logaritmo é definido como a inversa da função exponencial, as seguintes identidades são válidas:
 
 \[
 a^{\log_a x} = x \qquad \forall x \in (0,+\infty)
@@ -87,197 +87,197 @@ a^{\log_a x} = x \qquad \forall x \in (0,+\infty)
 \]
 
 
-The product rule states that the logarithm of a product of two numbers is equal to the sum of their logarithms in the same base: \[\log_a(xy) = \log_ax + \log_ay \]
+A regra do produto afirma que o logaritmo de um produto de dois números é igual à soma de seus logaritmos na mesma base: \[\log_a(xy) = \log_ax + \log_ay \]
 
 
-The quotient rule states that the logarithm of a quotient of two numbers is equal to the difference of the numerator and the denominator: \[ \log_a{\frac{x}{y}} = \log_ax-\log_ay  \] From the previous expression, if the numerator \(x\) is equal to 1, we obtain: \[ \log_a{\frac{1}{y}} = -\log_ay \] This means that the logarithm of the reciprocal of a number \(\frac{1}{y}\) is the opposite of its logarithm, and this is called the co-logarithm, indicated as: \[\text{colog}_a{y} = -log_a{y} = \log_a{\frac{1}{y}}\]
+A regra do quociente afirma que o logaritmo de um quociente de dois números é igual à diferença entre o logaritmo do numerador e o do denominador: \[ \log_a{\frac{x}{y}} = \log_ax-\log_ay  \] A partir da expressão anterior, se o numerador \(x\) for igual a 1, obtemos: \[ \log_a{\frac{1}{y}} = -\log_ay \] Isso significa que o logaritmo do inverso de um número \(\frac{1}{y}\) é o oposto de seu logaritmo, e isso é chamado de cologaritmo, indicado como: \[\text{colog}_a{y} = -log_a{y} = \log_a{\frac{1}{y}}\]
 
 
-The property of the logarithm of a power states that the logarithm of a power of a number is equal to the product of the exponent and the logarithm of the base number: \[ \log{_a}x^n = n \cdot \log{_a}x \] This property directly follows from the properties of exponentials, as an expression like \( x^n \) can be understood as the result of multiplying \( x \) by itself \( n \) times.
+A propriedade do logaritmo de uma potência afirma que o logaritmo de uma potência de um número é igual ao produto do expoente pelo logaritmo do número da base: \[ \log{_a}x^n = n \cdot \log{_a}x \] Essa propriedade decorre diretamente das propriedades das exponenciais, pois uma expressão como \( x^n \) pode ser entendida como o resultado da multiplicação de \( x \) por si mesmo \( n \) vezes.
 
 
-From the previous property and the property of radicals, it follows that the logarithm of a radical is equal to the quotient between the logarithm of the radicand and the index of the root: \[\log_a\sqrt[n]{b} = \frac{1}{n}\log_ab \]
+Da propriedade anterior e da propriedade dos radicais, segue que o logaritmo de um radical é igual ao quociente entre o logaritmo do radicando e o índice da raiz: \[\log_a\sqrt[n]{b} = \frac{1}{n}\log_ab \]
 
-## Fundamental inequality for the natural logarithm
+## Desigualdade fundamental para o logaritmo natural
 
-A key inequality involving the natural logarithm \(\ln\)is given by:
+Uma desigualdade fundamental envolvendo o logaritmo natural \(\ln\) é dada por:
 
 \[
 \ln x \le x - 1 \qquad \forall x > 0
 \]
 
-This equality holds if and only if \( x = 1 \). This result follows directly from the concavity of the function \( \ln x \) on the interval \( (0,+\infty) \). Since the second derivative satisfies:
+Essa igualdade vale se e somente se \( x = 1 \). Esse resultado decorre diretamente da concavidade da função \( \ln x \) no intervalo \( (0,+\infty) \). Como a segunda derivada satisfaz:
 
 \[
 (\ln x)^{\prime\prime} = -\frac{1}{x^2} < 0 \qquad \forall x > 0
 \]
 
-The graph of the logarithm always lies below each of its tangent lines. In particular, consider the tangent at \( x = 1 \), where:
+O gráfico do logaritmo sempre fica abaixo de cada uma de suas retas tangentes. Em particular, considere a tangente em \( x = 1 \), em que:
 
 \[
-\ln 1 = 0 \quad \text{and} \quad (\ln x)' \big|_{x=1} = 1
+\ln 1 = 0 \quad \text{e} \quad (\ln x)' \big|_{x=1} = 1
 \]
 
-The equation of the tangent line is:
+A equação da reta tangente é:
 
 \[
 y = x - 1
 \]
 
-Therefore, the inequality expresses the geometric fact that the curve \( y = \ln x \) does not rise above its tangent at \( x = 1 \).
+Portanto, a desigualdade expressa o fato geométrico de que a curva \( y = \ln x \) não se eleva acima de sua tangente em \( x = 1 \).
 
 
-![lnx is a concave function and always remains below its tangent line at x = 1.](/diagrams/algebrica/logarithms-3.svg)
+![lnx é uma função côncava e permanece sempre abaixo de sua reta tangente em x = 1.](/diagrams/algebrica/logarithms-3.svg)
 
-## The role of logarithms in algebraic structure
+## O papel dos logaritmos na estrutura algébrica
 
-The logarithm acts as a structural bridge between two distinct algebraic systems. Within the set of positive real numbers \((0,+\infty)\), multiplication is the primary operation, while addition serves this role in \(\mathbb{R}\). The logarithm connects these systems by transforming multiplicative relationships into additive relationships. For example, consider the following product:
+O logaritmo atua como uma ponte estrutural entre dois sistemas algébricos distintos. No conjunto dos números reais positivos \((0,+\infty)\), a multiplicação é a operação principal, enquanto a adição desempenha esse papel em \(\mathbb{R}\). O logaritmo conecta esses sistemas transformando relações multiplicativas em relações aditivas. Por exemplo, considere o seguinte produto:
 
 \[
 x^3 y^2
 \]
 
-Taking logarithms gives:
+Aplicando logaritmos, obtemos:
 
 \[
 \log_a(x^3 y^2) = 3\log_a x + 2\log_a y
 \]
 
-This process converts the multiplicative structure, characterised by products and powers, into an additive structure, characterised by sums and scalar multiples. In this context, the logarithm functions as a homomorphism from the multiplicative group \((0,+\infty)\) to the additive group \(\mathbb{R}\), preserving the underlying structure while altering the operation. The standard logarithmic rules provide exact algebraic formulations of this transformation.
+Esse processo converte a estrutura multiplicativa, caracterizada por produtos e potências, em uma estrutura aditiva, caracterizada por somas e múltiplos escalares. Nesse contexto, o logaritmo funciona como um homomorfismo do grupo multiplicativo \((0,+\infty)\) para o grupo aditivo \(\mathbb{R}\), preservando a estrutura subjacente enquanto altera a operação. As regras logarítmicas usuais fornecem formulações algébricas exatas dessa transformação.
 
-> A homomorphism is a function between two algebraic structures that preserves the operation, meaning \(\varphi(x \star y) = \varphi(x) \circ \varphi(y)\). Here \( \star \) and \( \circ \) denote the operations of the two algebraic structures, such as addition or multiplication.
+> Um homomorfismo é uma função entre duas estruturas algébricas que preserva a operação, ou seja, \(\varphi(x \star y) = \varphi(x) \circ \varphi(y)\). Aqui \( \star \) e \( \circ \) denotam as operações das duas estruturas algébricas, como adição ou multiplicação.
 
-## Example 1
+## Exemplo 1
 
-Let's simplify the following logarithmic expression using the properties of logarithms:  
+Vamos simplificar a seguinte expressão logarítmica usando as propriedades dos logaritmos:
 
 \[
 \log_a \left( \frac{x^3 \cdot y}{z^2} \right)
 \]
 
-First, we apply the quotient rule, which states that the logarithm of a quotient is the difference between the logarithms of the numerator and the denominator:  
+Primeiro, aplicamos a regra do quociente, que afirma que o logaritmo de um quociente é a diferença entre os logaritmos do numerador e do denominador:
 
 \[
 \log_a \left( \frac{x^3 \cdot y}{z^2} \right) = \log_a(x^3 \cdot y) - \log_a(z^2)
 \]
 
-Next, we apply the product rule, which tells us that the logarithm of a product is the sum of the logarithms of the factors:  
+Em seguida, aplicamos a regra do produto, que nos diz que o logaritmo de um produto é a soma dos logaritmos dos fatores:
 
 \[
 \log_a(x^3 \cdot y) = \log_a(x^3) + \log_a(y)
 \]
 
-Thus, the expression becomes:  
+Assim, a expressão torna-se:
 
 \[
 \log_a \left( \frac{x^3 \cdot y}{z^2} \right) = \log_a(x^3) + \log_a(y) - \log_a(z^2)
 \]
 
-Now, we apply the power rule, which states that the logarithm of a power is the exponent times the logarithm of the base:  
+Agora, aplicamos a regra da potência, que afirma que o logaritmo de uma potência é o expoente vezes o logaritmo da base:
 
 \[
-\log_a(x^3) = 3 \log_a(x) \quad \text{and} \quad \log_a(z^2) = 2 \log_a(z)
+\log_a(x^3) = 3 \log_a(x) \quad \text{e} \quad \log_a(z^2) = 2 \log_a(z)
 \]
 
-Finally, we substitute and simplify, obtaining the expression:
+Por fim, substituímos e simplificamos, obtendo a expressão:
 
 \[
 \log_a \left( \frac{x^3 \cdot y}{z^2} \right) = 3 \log_a(x) + \log_a(y) - 2 \log_a(z)
 \]
 
-## Changing the base of a logarithm
+## Mudança de base de um logaritmo
 
-Any logarithm with base \(a\) can be represented as the ratio of logarithms with a common base. Specifically, a logarithm with base \(a\) and argument \(b\) can be written as the ratio of two logarithms with base \(p\), where the numerator has argument \(b\) and the denominator has argument \(a\):
+Qualquer logaritmo de base \(a\) pode ser representado como a razão de logaritmos com uma base comum. Especificamente, um logaritmo de base \(a\) e logaritmando \(b\) pode ser escrito como a razão de dois logaritmos de base \(p\), em que o numerador tem logaritmando \(b\) e o denominador tem logaritmando \(a\):
 
 \[\log{_a}b = \frac{\log{_p}b}{\log{_p}a} \]
 
-> This property is advantageous because it significantly simplifies calculations in various contexts.
+> Essa propriedade é vantajosa porque simplifica significativamente os cálculos em diversos contextos.
 
-## Example 2
+## Exemplo 2
 
-Let's use a simple example to demonstrate the formula for changing the base of the logarithms. According to the definition of logarithm, the logarithm in base \(a\) of a number \(x\), denoted as \(\log_a(x)\), represents the exponent to which we must raise the base \(a\) to get the number \(x\). We can write the change of base property as:
+Vamos usar um exemplo simples para demonstrar a fórmula de mudança de base dos logaritmos. De acordo com a definição de logaritmo, o logaritmo de base \(a\) de um número \(x\), denotado por \(\log_a(x)\), representa o expoente ao qual devemos elevar a base \(a\) para obter o número \(x\). Podemos escrever a propriedade de mudança de base como:
 
 \[\log_a(x) = \frac{\log_b(x)}{\log_b(a)}\]
 
-Let's consider the substitution \( y = \log_a(x) \), which means, according to the definition of logarithm, \( a^y = x \). We have:
+Consideremos a substituição \( y = \log_a(x) \), o que significa, de acordo com a definição de logaritmo, \( a^y = x \). Temos:
 
 \[\log_b(a^y) = \log_b(x)\]
 
 
-For the property of the power of a logarithm, we obtain:
+Pela propriedade da potência de um logaritmo, obtemos:
 
 \[y \cdot \log_b(a) = \log_b(x)\]
 
 
-Now, dividing both sides by \(\log_b(a) \) we obtain:
+Agora, dividindo ambos os lados por \(\log_b(a) \), obtemos:
 
 \[y = \frac{\log_b(x)}{\log_b(a)}\]
 
-While \( y = \log_a(x) \), we have proved that:
+Como \( y = \log_a(x) \), provamos que:
 
 \[\log_a(x) = \frac{\log_b(x)}{\log_b(a)}\]
 
-## Logarithmic equations
+## Equações logarítmicas
 
-Logarithmic equations are mathematical expressions in which the variable appears within a logarithmic function. Solving such equations requires a thorough understanding of logarithmic properties, which are essential for isolating and determining the variable's value. A typical logarithmic equation is structured as follows:
+Equações logarítmicas são expressões matemáticas nas quais a variável aparece dentro de uma função logarítmica. Resolver tais equações exige uma compreensão aprofundada das propriedades dos logaritmos, que são essenciais para isolar e determinar o valor da variável. Uma equação logarítmica típica é estruturada da seguinte forma:
 
 \[ \log_af(x) = g(x) \]
 
-+ \( a \) is the base of the logarithm and it must meet the condition \( a \gt 0, a\\neq 1.\)
++ \( a \) é a base do logaritmo e deve satisfazer a condição \( a \gt 0, a\\neq 1.\)
 
-+ The function \(f(x)\) serves as the argument of the logarithm and must be greater than zero. This requirement arises because the logarithm function is defined only for positive numbers.
-## The natural logarithm
++ A função \(f(x)\) é o logaritmando e deve ser maior que zero. Essa exigência surge porque a função logarítmica é definida apenas para números positivos.
+## O logaritmo natural
 
-From an analytical standpoint, the natural logarithm is defined independently of exponentiation using a definite integral. For every real number \( x > 0 \), the natural logarithm is given by:
+Do ponto de vista analítico, o logaritmo natural é definido independentemente da exponenciação por meio de uma integral definida. Para todo número real \( x > 0 \), o logaritmo natural é dado por:
 
 \[
 \ln x = \int_1^x \frac{1}{t} \\, dt
 \]
 
-This definition ensures that \( \ln x \) is well-defined for all positive real numbers because the function \( \frac{1}{t} \) is continuous on \( (0,+\infty) \). By the Fundamental Theorem of Calculus, the natural logarithm is differentiable and satisfies:
+Essa definição garante que \( \ln x \) está bem definido para todos os números reais positivos, pois a função \( \frac{1}{t} \) é contínua em \( (0,+\infty) \). Pelo Teorema Fundamental do Cálculo, o logaritmo natural é diferenciável e satisfaz:
 
 \[
 (\ln x)' = \frac{1}{x} \qquad x>0
 \]
 
-Furthermore, the natural logarithm is strictly increasing because its derivative is positive on \( (0,+\infty) \). It is also concave, as:
+Além disso, o logaritmo natural é estritamente crescente porque sua derivada é positiva em \( (0,+\infty) \). Ele também é côncavo, pois:
 
 \[
 (\ln x)^{\prime\prime}= -\frac{1}{x^2} < 0
 \]
 
 
-The exponential function \( e^x \) is defined as the inverse of \( \ln x \). Once the natural logarithm is established, logarithms with any base \( a>0 \), \( a\neq 1 \), are defined by:
+A função exponencial \( e^x \) é definida como a inversa de \( \ln x \). Uma vez estabelecido o logaritmo natural, os logaritmos de qualquer base \( a>0 \), \( a\neq 1 \), são definidos por:
 
 \[
 \log_a x = \frac{\ln x}{\ln a}
 \]
 
-This construction offers a rigorous analytical foundation for logarithms and accounts for their continuity, differentiability, and structural properties.
+Essa construção oferece uma base analítica rigorosa para os logaritmos e explica sua continuidade, diferenciabilidade e propriedades estruturais.
 
-## The AM-GM inequality via logarithms
+## A desigualdade MA-MG via logaritmos
 
-The arithmetic mean and the geometric mean of a finite set of positive real numbers satisfy a fundamental inequality: the arithmetic mean is always greater than or equal to the geometric mean. For positive real numbers \(x_1, x_2, \ldots, x_n\), this is stated as:
+A média aritmética e a média geométrica de um conjunto finito de números reais positivos satisfazem uma desigualdade fundamental: a média aritmética é sempre maior ou igual à média geométrica. Para números reais positivos \(x_1, x_2, \ldots, x_n\), isso é enunciado como:
 
 \[
 \frac{x_1 + x_2 + \cdots + x_n}{n} \geq \left( x_1 x_2 \cdots x_n \right)^{\frac{1}{n}}
 \]
 
-with equality if and only if \(x_1 = x_2 = \cdots = x_n\). The logarithm provides one of the most elegant proofs of this result, relying on a single concavity argument.
+com igualdade se e somente se \(x_1 = x_2 = \cdots = x_n\). O logaritmo fornece uma das provas mais elegantes desse resultado, baseando-se em um único argumento de concavidade.
 
 
-The key observation is that \(\ln\) is a strictly concave function on \((0,+\infty)\), since its second derivative satisfies \((\ln x)'' = -1/x^2 < 0\) for all \(x > 0\). Since \(\ln\) is concave, the following holds for any positive real numbers \(x_1, \ldots, x_n\):
+A observação fundamental é que \(\ln\) é uma função estritamente côncava em \((0,+\infty)\), pois sua segunda derivada satisfaz \((\ln x)'' = -1/x^2 < 0\) para todo \(x > 0\). Como \(\ln\) é côncava, vale o seguinte para quaisquer números reais positivos \(x_1, \ldots, x_n\):
 
 \[
 \frac{1}{n} \sum_{i=1}^{n} \ln x_i \leq \ln\\!\left( \frac{1}{n} \sum_{i=1}^{n} x_i \right)
 \]
 
-The left-hand side is the arithmetic mean of \(\ln x_1, \ldots, \ln x_n\), which by the logarithmic form of the geometric mean equals \(\ln M_g\). The right-hand side is \(\ln M_a\), where \(M_a\) denotes the arithmetic mean. The inequality therefore becomes:
+O lado esquerdo é a média aritmética de \(\ln x_1, \ldots, \ln x_n\), que, pela forma logarítmica da média geométrica, é igual a \(\ln M_g\). O lado direito é \(\ln M_a\), em que \(M_a\) denota a média aritmética. A desigualdade, portanto, torna-se:
 
 \[
 \ln M_g \leq \ln M_a
 \]
 
-Since \(\ln\) is strictly increasing, this is equivalent to \(M_g \leq M_a\), which is the AM-GM inequality. Equality holds if and only if all arguments are equal, that is, \(x_1 = x_2 = \cdots = x_n\).
+Como \(\ln\) é estritamente crescente, isso é equivalente a \(M_g \leq M_a\), que é a desigualdade MA-MG. A igualdade vale se e somente se todos os argumentos forem iguais, ou seja, \(x_1 = x_2 = \cdots = x_n\).
 
-> This proof makes explicit the structural role of the logarithm: by mapping the multiplicative structure of \(M_g\) into the additive structure of \(M_a\), it reduces the inequality between two different types of mean to a single analytic property of \(\ln\).
+> Essa prova torna explícito o papel estrutural do logaritmo: ao mapear a estrutura multiplicativa de \(M_g\) na estrutura aditiva de \(M_a\), ele reduz a desigualdade entre dois tipos diferentes de média a uma única propriedade analítica de \(\ln\).

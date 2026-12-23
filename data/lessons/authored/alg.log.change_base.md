@@ -1,35 +1,35 @@
-# Change of base
+# Mudança de base
 
-A logarithm with an awkward base can be rewritten with any other base. The change-of-base formula turns the logarithm into a ratio of two logarithms, and when both numbers are powers of the same base the ratio is exact.
+Um logaritmo com uma base inconveniente pode ser reescrito com qualquer outra base. A fórmula de mudança de base transforma o logaritmo em uma razão de dois logaritmos e, quando ambos os números são potências de uma mesma base, a razão é exata.
 
-## Write both numbers as powers
+## Escreva os dois números como potências
 
-If the base and the argument are powers of a common number \(a\), write
+Se a base e o logaritmando são potências de um número comum \(a\), escreva
 
 \[
 B=a^m,\qquad N=a^n.
 \]
 
-Then \(\log_B N\) asks which exponent on \(B\) produces \(N\). Since \(B=a^m\), the exponent \(m\) is applied to \(a\), and the target exponent is \(n\).
+Então \(\log_B N\) pergunta qual expoente em \(B\) produz \(N\). Como \(B=a^m\), o expoente \(m\) é aplicado a \(a\), e o expoente procurado é \(n\).
 
-## Division subtracts exponents
+## A divisão subtrai expoentes
 
-The change-of-base formula is
+A fórmula de mudança de base é
 
 \[
 \log_B N=\frac{\log N}{\log B}.
 \]
 
-With \(B=a^m\) and \(N=a^n\), the ratio is
+Com \(B=a^m\) e \(N=a^n\), a razão é
 
 \[
 \frac{\log a^n}{\log a^m}=\frac{n}{m}.
 \]
 
-The common factor \(\log a\) cancels, which is why the result does not depend on which logarithm the formula uses. Any base gives the same value.
+O fator comum \(\log a\) se cancela, e é por isso que o resultado não depende de qual logaritmo a fórmula usa. Qualquer base fornece o mesmo valor.
 
-## The answer is a ratio
+## A resposta é uma razão
 
-The answer is the ratio of the two exponents, \(n/m\), not the difference and not the product. Reduce the ratio, and leave it as a fraction when it is not a whole number.
+A resposta é a razão dos dois expoentes, \(n/m\), não a diferença e nem o produto. Reduza a razão e deixe-a como fração quando não for um número inteiro.
 
-A useful check is to substitute: \(B^{n/m}=N\). If that equation holds, the ratio is right. The sign of the answer follows the sizes: an argument smaller than the base gives a negative logarithm, and here that cannot happen because both exponents are positive.
+Uma verificação útil é substituir: \(B^{n/m}=N\). Se essa equação for verdadeira, a razão está correta. O sinal da resposta acompanha os tamanhos: um logaritmando menor que a base dá um logaritmo negativo e, aqui, isso não pode acontecer porque ambos os expoentes são positivos.

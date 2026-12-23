@@ -1,15 +1,15 @@
 {
   "concept": "alg.seq.sum_geo",
-  "setup": "A geometric series of [[n]] terms with ratio [[r]] is given.",
+  "setup": "É dada uma progressão geométrica de [[n]] termos com razão [[r]].",
   "steps": [
     {
       "fact": "rn",
-      "say": "A geometric sum is closed-form: the first term times (1 − rⁿ) over (1 − r). Here r to the power n is [[rn]]."
+      "say": "A soma de uma progressão geométrica tem forma fechada: o primeiro termo vezes (1 − rⁿ) sobre (1 − r). Aqui, r elevado a n é [[rn]]."
     },
     {
       "fact": "sum",
-      "say": "So the sum is [[a1]] × (1 − [[rn]]) ÷ (1 − [[r]]) = [[sum]]."
+      "say": "Então a soma é [[a1]] × (1 − [[rn]]) ÷ (1 − [[r]]) = [[sum]]."
     }
   ],
-  "answer": "So the sum is [[sum]]."
+  "answer": "Portanto, a soma é [[sum]]."
 }

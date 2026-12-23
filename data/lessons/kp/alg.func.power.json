@@ -1,29 +1,29 @@
 [
   {
-    "label": "Even natural exponents",
-    "section": "Even natural exponents",
+    "label": "Expoentes naturais pares",
+    "section": "Expoentes naturais pares",
     "subgoals": [
-      "Evaluate (-2)^4 by repeated multiplication",
-      "Read the minimum value 0 at x = 0",
-      "Conclude even parity from f(-x) = f(x)"
+      "Calcular (-2)^4 por multiplicação repetida",
+      "Identificar o valor mínimo 0 em x = 0",
+      "Concluir a paridade par a partir de f(-x) = f(x)"
     ]
   },
   {
-    "label": "Odd natural exponents",
-    "section": "Odd natural exponents",
+    "label": "Expoentes naturais ímpares",
+    "section": "Expoentes naturais ímpares",
     "subgoals": [
-      "Evaluate (-2)^3 keeping the sign",
-      "Read the range as all real numbers",
-      "Conclude the map is a bijection of R onto R"
+      "Calcular (-2)^3 mantendo o sinal",
+      "Identificar a imagem como todos os números reais",
+      "Concluir que a função é uma bijeção de R em R"
     ]
   },
   {
-    "label": "Negative integer exponents",
-    "section": "Negative integer exponents",
+    "label": "Expoentes inteiros negativos",
+    "section": "Expoentes inteiros negativos",
     "subgoals": [
-      "Rewrite x^(-2) as 1/x^2",
-      "Locate the vertical asymptote at x = 0",
-      "Read the sign of each branch"
+      "Reescrever x^(-2) como 1/x^2",
+      "Localizar a assíntota vertical em x = 0",
+      "Identificar o sinal de cada ramo"
     ]
   }
 ]

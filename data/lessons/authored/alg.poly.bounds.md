@@ -1,27 +1,27 @@
-# Upper and lower bounds for roots
+# Limites superior e inferior para raízes
 
-Before a root is found, its possible size can be bounded. Two classical tools do that work. The rational root theorem narrows the search to a finite list of candidates, and Cauchy's bound puts every real root inside a symmetric interval.
+Antes de encontrar uma raiz, é possível limitar seu tamanho possível. Duas ferramentas clássicas fazem esse trabalho. O teorema das raízes racionais restringe a busca a uma lista finita de candidatos, e o limite de Cauchy coloca toda raiz real dentro de um intervalo simétrico.
 
-## Divisors of the constant term
+## Divisores do termo constante
 
-For a monic polynomial with integer coefficients, every integer root divides the constant term. If \(P(x) = x^3 - 4x + 6\), then any integer root must be a divisor of 6. The positive divisors are 1, 2, 3 and 6, and each one has a negative partner.
+Para um polinômio mônico com coeficientes inteiros, toda raiz inteira divide o termo constante. Se \(P(x) = x^3 - 4x + 6\), então qualquer raiz inteira deve ser um divisor de 6. Os divisores positivos são 1, 2, 3 e 6, e cada um tem um par negativo.
 
-The test is quick because a divisor list is short. It also tells you when to stop looking: if none of the divisors makes the polynomial zero, the polynomial has no integer roots at all.
+O teste é rápido porque a lista de divisores é curta. Ele também indica quando parar de procurar: se nenhum dos divisores anula o polinômio, então o polinômio não tem nenhuma raiz inteira.
 
-The statement needs the polynomial to be monic. When the leading coefficient is not one, the rational root theorem replaces the integer test with a fraction test.
+O enunciado exige que o polinômio seja mônico. Quando o coeficiente líder não é um, o teorema das raízes racionais substitui o teste de inteiros por um teste de frações.
 
-## Cauchy's bound
+## Limite de Cauchy
 
-Cauchy's bound says every real root satisfies \(|x| < 1 + \max |a_i| / |a_n|\), where \(a_n\) is the leading coefficient and the maximum runs over the other coefficients. The right side is an upper bound on the absolute value of every root.
+O limite de Cauchy diz que toda raiz real satisfaz \(|x| < 1 + \max |a_i| / |a_n|\), em que \(a_n\) é o coeficiente líder e o máximo percorre os demais coeficientes. O lado direito é um limite superior para o valor absoluto de toda raiz.
 
-For \(P(x) = x^3 - 4x + 6\) the largest lower coefficient in absolute value is 6, and the leading coefficient is 1. The bound is \(1 + 6 = 7\), so every real root lies between -7 and 7.
+Para \(P(x) = x^3 - 4x + 6\), o maior coeficiente inferior em valor absoluto é 6, e o coeficiente líder é 1. O limite é \(1 + 6 = 7\), então toda raiz real está entre -7 e 7.
 
-The bound is often loose. A polynomial can satisfy it comfortably while its roots sit much closer to zero. Its value is that it turns an unbounded search into a finite interval.
+O limite costuma ser folgado. Um polinômio pode satisfazê-lo com folga enquanto suas raízes ficam bem mais próximas de zero. Seu valor está em transformar uma busca ilimitada em um intervalo finito.
 
-## Candidates from the rational root theorem
+## Candidatos do teorema das raízes racionais
 
-For a polynomial with integer coefficients, every rational root written in lowest terms has a numerator that divides the constant term and a denominator that divides the leading coefficient. Each numerator and denominator pair produces one positive and one negative candidate.
+Para um polinômio com coeficientes inteiros, toda raiz racional escrita na forma irredutível tem um numerador que divide o termo constante e um denominador que divide o coeficiente líder. Cada par de numerador e denominador produz um candidato positivo e um negativo.
 
-If the constant term has 4 positive divisors and the leading coefficient has 2, the theorem produces \(2 \times 4 \times 2 = 16\) signed candidates. The list may contain repeats after reduction, but it is still finite.
+Se o termo constante tem 4 divisores positivos e o coeficiente líder tem 2, o teorema produz \(2 \times 4 \times 2 = 16\) candidatos com sinal. A lista pode conter repetições após a simplificação, mas ainda assim é finita.
 
-Testing candidates is the last step. A candidate that survives is a root. A candidate that fails is discarded, and the bound and divisor counts explain why the list was complete in the first place.
+Testar candidatos é o último passo. Um candidato que sobrevive é uma raiz. Um candidato que falha é descartado, e a contagem de limites e divisores explica por que a lista era completa desde o início.

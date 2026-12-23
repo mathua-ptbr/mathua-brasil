@@ -1,29 +1,29 @@
 [
   {
-    "label": "One rule at a time",
-    "section": "One rule at a time",
+    "label": "Uma regra de cada vez",
+    "section": "Uma regra de cada vez",
     "subgoals": [
-      "Test the input against each condition",
-      "Use only the branch that owns the input",
-      "Ignore the more familiar formula"
+      "Testar a entrada em cada condição",
+      "Usar apenas o ramo ao qual a entrada pertence",
+      "Ignorar a fórmula mais familiar"
     ]
   },
   {
-    "label": "Reading the boundary",
-    "section": "Reading the boundary",
+    "label": "Lendo a fronteira",
+    "section": "Lendo a fronteira",
     "subgoals": [
-      "Distinguish open and solid dots",
-      "Decide which branch owns the boundary",
-      "Identify a jump at the join"
+      "Distinguir pontos abertos e fechados",
+      "Decidir a qual ramo pertence a fronteira",
+      "Identificar um salto na junção"
     ]
   },
   {
-    "label": "The graph tells the story",
-    "section": "The graph tells the story",
+    "label": "O gráfico conta a história",
+    "section": "O gráfico conta a história",
     "subgoals": [
-      "Read an output from the correct piece",
-      "Collect every input with a given output",
-      "Connect the graph to a real rate change"
+      "Ler uma saída a partir do trecho correto",
+      "Reunir todas as entradas com uma dada saída",
+      "Relacionar o gráfico a uma mudança real de taxa"
     ]
   }
 ]

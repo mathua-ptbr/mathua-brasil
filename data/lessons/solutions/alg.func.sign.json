@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.sign",
-  "setup": "f(x) = x, and you want its sign at x = [[x]].",
+  "setup": "f(x) = x, e você quer o sinal dela em x = [[x]].",
   "steps": [
     {
       "fact": "x",
-      "say": "At x = [[x]] the function takes the value [[x]] itself, since it is the identity."
+      "say": "Em x = [[x]] a função assume o próprio valor [[x]], já que é a identidade."
     },
     {
       "fact": "ans",
-      "say": "A [[ans]] value is on one side of zero; which side is the whole question."
+      "say": "Um valor [[ans]] está de um lado do zero; qual lado é a questão toda."
     }
   ],
-  "answer": "So the sign is [[ans]]."
+  "answer": "Então o sinal é [[ans]]."
 }

@@ -1,17 +1,17 @@
 {
   "concept": "alg.systems.gaussian",
-  "setup": "A two-equation system is given.",
+  "setup": "É dado um sistema de duas equações.",
   "steps": [
     {
       "fact": "is_solve",
-      "say": "Elimination adds or subtracts whole equations so one variable cancels, then back-substitutes. Gaussian elimination is the same idea carried out on the augmented matrix.",
+      "say": "A eliminação soma ou subtrai equações inteiras para que uma variável se cancele e, em seguida, faz a substituição retroativa. A eliminação de Gauss é a mesma ideia aplicada à matriz aumentada.",
       "optional": true
     },
     {
       "fact": "is_echelon",
-      "say": "Writing the system as an augmented matrix puts the equations in rows and the coefficients and constants in columns, so the elimination steps become ordinary row operations. Row echelon form is the triangular result.",
+      "say": "Escrever o sistema como uma matriz aumentada coloca as equações nas linhas e os coeficientes e termos constantes nas colunas, de modo que os passos de eliminação se tornam operações elementares sobre linhas. A forma escalonada é o resultado triangular.",
       "optional": true
     }
   ],
-  "answer": "So the answer is [[answer]]."
+  "answer": "Portanto, a resposta é [[answer]]."
 }

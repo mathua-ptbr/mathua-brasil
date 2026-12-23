@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the constant",
-    "section": "Find the constant",
+    "label": "Encontre a constante",
+    "section": "Encontre a constante",
     "subgoals": [
-      "Use k = y/x for direct variation",
-      "Use k = xy for inverse variation",
-      "Keep the given pair together"
+      "Use k = y/x para variação direta",
+      "Use k = xy para variação inversa",
+      "Mantenha o par dado junto"
     ]
   },
   {
-    "label": "Apply it to the new value",
-    "section": "Apply it to the new value",
+    "label": "Aplique ao novo valor",
+    "section": "Aplique ao novo valor",
     "subgoals": [
-      "Multiply for direct variation",
-      "Divide for inverse variation",
-      "Do not swap the two formulas"
+      "Multiplique para variação direta",
+      "Divida para variação inversa",
+      "Não troque as duas fórmulas"
     ]
   },
   {
-    "label": "Two different relationships",
-    "section": "Two different relationships",
+    "label": "Duas relações diferentes",
+    "section": "Duas relações diferentes",
     "subgoals": [
-      "Doubling x doubles y when direct",
-      "Doubling x halves y when inverse",
-      "Check the constant on both pairs"
+      "Dobrar x dobra y quando é direta",
+      "Dobrar x reduz y pela metade quando é inversa",
+      "Verifique a constante nos dois pares"
     ]
   }
 ]

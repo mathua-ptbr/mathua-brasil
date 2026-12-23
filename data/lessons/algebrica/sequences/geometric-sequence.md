@@ -1,69 +1,69 @@
-> Content sourced from [Algebrica](https://algebrica.org/geometric-sequence/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/geometric-sequence/), CC BY-NC 4.0
 
-## What is a geometric sequence
+## O que é uma progressão geométrica
 
-A [sequence](<../sequences>) \( a_n \) is called a **geometric sequence** (or geometric progression) if it consists of numbers arranged in such a way that the ratio between any term and the one before it is constant. It is characterized by terms of the form:
+Uma [sequência](<../sequences>) \( a_n \) é chamada de **progressão geométrica** se for composta por números dispostos de tal forma que a razão entre qualquer termo e o anterior seja constante. Ela é caracterizada por termos da forma:
 
-\[a_1, a_2, \ldots, a_n \quad \text{with} \quad \frac{a_n}{a_{n-1}} = r \]
+\[a_1, a_2, \ldots, a_n \quad \text{com} \quad \frac{a_n}{a_{n-1}} = r \]
 
-  * By convention, the first term of a geometric progression is typically indexed with \( n = 1 \).
-  * \( r \) represents the ratio between two consecutive terms in a geometric progression, and it is known as the common ratio.
-  * If \( r > 1 \), the progression is increasing ([exponentially](<../exponential-function/>)).
-  * If \( 0 < r < 1 \), the progression is decreasing toward zero.
-  * If \( r = 1 \), the progression is constant.
-  * If \( r < 0 \), the progression alternates in sign.
+  * Por convenção, o primeiro termo de uma progressão geométrica é normalmente indexado com \( n = 1 \).
+  * \( r \) representa a razão entre dois termos consecutivos de uma progressão geométrica e é conhecida como razão da progressão.
+  * Se \( r > 1 \), a progressão é crescente ([exponencialmente](<../exponential-function/>)).
+  * Se \( 0 < r < 1 \), a progressão é decrescente em direção a zero.
+  * Se \( r = 1 \), a progressão é constante.
+  * Se \( r < 0 \), a progressão alterna de sinal.
 
 
-Let us consider, for example, the sequence with general term:
+Consideremos, por exemplo, a sequência de termo geral:
 
 \[a_n = 3 \cdot 2^{n-1}\]
 
-This sequence is a geometric progression starting at 3, where each term is obtained by multiplying the previous one by \( r = 2 \).
+Essa sequência é uma progressão geométrica que começa em 3, em que cada termo é obtido multiplicando o anterior por \( r = 2 \).
 
 ![](/diagrams/algebrica/geometri-sequence-1.png)
 
 
-A geometric progression can also be defined recursively, meaning that each term is determined from the previous one. The recursive definition is given by:
+Uma progressão geométrica também pode ser definida de forma recursiva, ou seja, cada termo é determinado a partir do anterior. A definição recursiva é dada por:
 
-\[\begin{cases} a_1 = a \\\\[0.5em] a_n = a_{n-1} \cdot r \quad \text{for } n \geq 2 \end{cases} \]
+\[\begin{cases} a_1 = a \\\\[0.5em] a_n = a_{n-1} \cdot r \quad \text{para } n \geq 2 \end{cases} \]
 
-  * \( a \in \mathbb{R} \) is the first term,
-  * \( r \in \mathbb{R} \) is the common ratio,
-  * \( a_n \) is the general term of the sequence.
+  * \( a \in \mathbb{R} \) é o primeiro termo,
+  * \( r \in \mathbb{R} \) é a razão da progressão,
+  * \( a_n \) é o termo geral da sequência.
 
 
 ![](/diagrams/algebrica/geometri-sequence-2-1.png)
 
-A geometric progression exhibits a characteristic exponential growth pattern, where the ratio between consecutive terms remains constant, leading to rapid increases (or decreases) in magnitude.
+Uma progressão geométrica exibe um padrão característico de crescimento exponencial, em que a razão entre termos consecutivos permanece constante, levando a aumentos (ou reduções) rápidos de magnitude.
 
-##### An [arithmetic progression](<../arithmetic-sequence/>), instead, exhibits a characteristic linear growth pattern, where the difference between consecutive terms remains constant, resulting in a steady increase (or decrease) over time.
-
-
-In a geometric progression, each term \( a_n \) is obtained by multiplying the first term \( a_1 \) by the common ratio \( r \) raised to the power \( (n - 1) \). This gives the general formula for the \( n \)-th term:
-
-\[a_n = a_1 \cdot r^{n - 1} \quad \text{for } n \geq 1 \]
-
-This formula allows you to compute any term in the sequence directly, without knowing or listing all the previous ones.
-
-The key difference between the explicit form and the recursive form of a sequence lies in how each term is defined:
-
-  * In the explicit form, each term \( a_n \) is directly defined as a function of \( n \).  
-You can compute any term independently, without needing the previous ones.
-
-  * In the recursive form, each term \( a_n \) is defined based on one or more previous terms in the sequence. To compute a given term, you must first know the preceding ones.
+##### Uma [progressão aritmética](<../arithmetic-sequence/>), por outro lado, exibe um padrão característico de crescimento linear, em que a diferença entre termos consecutivos permanece constante, resultando em um aumento (ou redução) constante ao longo do tempo.
 
 
-**Example**
+Em uma progressão geométrica, cada termo \( a_n \) é obtido multiplicando o primeiro termo \( a_1 \) pela razão \( r \) elevada à potência \( (n - 1) \). Isso fornece a fórmula geral do \( n \)-ésimo termo:
 
-Let’s define a geometric sequence with first term \( a_1 = 2 \) and common ratio ( r = 3 ). We use the formula:
+\[a_n = a_1 \cdot r^{n - 1} \quad \text{para } n \geq 1 \]
+
+Essa fórmula permite calcular qualquer termo da sequência diretamente, sem conhecer ou listar todos os anteriores.
+
+A principal diferença entre a forma explícita e a forma recursiva de uma sequência está em como cada termo é definido:
+
+  * Na forma explícita, cada termo \( a_n \) é definido diretamente como uma função de \( n \).  
+Você pode calcular qualquer termo de forma independente, sem precisar dos anteriores.
+
+  * Na forma recursiva, cada termo \( a_n \) é definido com base em um ou mais termos anteriores da sequência. Para calcular um determinado termo, é preciso conhecer antes os termos que o precedem.
+
+
+**Exemplo**
+
+Vamos definir uma progressão geométrica com primeiro termo \( a_1 = 2 \) e razão ( r = 3 ). Usamos a fórmula:
 
 \[a_n = a_1 \cdot r^{n - 1} \]
 
-Plug in the values:
+Substituímos os valores:
 
 \[a_n = 2 \cdot 3^{n - 1} \]
 
-Now calculate the first few terms:
+Agora calculamos os primeiros termos:
 
   * \( a_1 = 2 \)
   * \( a_2 = 2 \cdot 3^1 = 6 \)
@@ -72,43 +72,43 @@ Now calculate the first few terms:
   * \( a_5 = 2 \cdot 3^4 = 162 \)
 
 
-The resulting sequence is: \[2,\ 6,\ 18,\ 54,\ 162,\ \dots \]
+A sequência resultante é: \[2,\ 6,\ 18,\ 54,\ 162,\ \dots \]
 
-## Sum of \( n \) terms of a geometric progression
+## Soma dos \( n \) termos de uma progressão geométrica
 
-The sum \( S_n \) of the first \( n \) terms \( a_1, a_2, \dots, a_n \) of a geometric progression is given by the formula:
+A soma \( S_n \) dos primeiros \( n \) termos \( a_1, a_2, \dots, a_n \) de uma progressão geométrica é dada pela fórmula:
 
-\[S_n = a_1 \cdot \frac{1 - r^n}{1 - r} \quad \text{for } r \neq 1 \]
+\[S_n = a_1 \cdot \frac{1 - r^n}{1 - r} \quad \text{para } r \neq 1 \]
 
-This formula allows you to quickly compute the total sum of a finite number of terms in a geometric progression. For example, consider the geometric progression:
+Essa fórmula permite calcular rapidamente a soma total de um número finito de termos de uma progressão geométrica. Por exemplo, considere a progressão geométrica:
 
 \[2,\ 4,\ 8,\ 16,\ 32 \]
 
-We want to calculate the sum of the first 5 terms (\( n = 5 \)). Using the formula, we have:
+Queremos calcular a soma dos primeiros 5 termos (\( n = 5 \)). Usando a fórmula, temos:
 
 \[S_5 = 2 \cdot \frac{1 - 2^5}{1 - 2} = 2 \cdot \frac{1 - 32}{-1} = 2 \cdot 31 = 62 \]
 
-## Limit behavior of a geometric sequence
+## Comportamento no limite de uma progressão geométrica
 
-Regarding the [limits](<../limits>) of a geometric sequence, we observe the following behavior:
+Em relação aos [limites](<../limits>) de uma progressão geométrica, observamos o seguinte comportamento:
 
-  * It diverges to \( +\infty \) if \( r > 1 \).
-  * It is constant (that is, \( a_n = a_0 \) for every \( n \in \mathbb{N} \)) if \( q = 1 \), and thus \(\lim_{n \to +\infty} a_n = a_0 = 1.\)
-  * It is infinitesimal if \( |r| < 1 \), meaning the terms approach zero.
-  * It is oscillatory (irregular) if \( r \leq -1 \), due to alternating signs and unbounded growth.
+  * Ela diverge para \( +\infty \) se \( r > 1 \).
+  * Ela é constante (ou seja, \( a_n = a_0 \) para todo \( n \in \mathbb{N} \)) se \( q = 1 \), e portanto \(\lim_{n \to +\infty} a_n = a_0 = 1.\)
+  * Ela é infinitesimal se \( |r| < 1 \), ou seja, os termos se aproximam de zero.
+  * Ela é oscilante (irregular) se \( r \leq -1 \), devido à alternância de sinais e ao crescimento ilimitado.
 
 
-The previously shown progression:
+A progressão mostrada anteriormente:
 
 \[a_n = 2 \cdot 3^{n - 1} \]
 
-diverges because the common ratio between its terms is \( r = 3 \), which satisfies \( r > 1 \). As a result, the terms grow exponentially and tend to \( +\infty \) as \( n \)\ increases.
+diverge porque a razão entre seus termos é \( r = 3 \), que satisfaz \( r > 1 \). Como resultado, os termos crescem exponencialmente e tendem a \( +\infty \) à medida que \( n \) aumenta.
 
 
-Let us consider, for example, the geometric progression shown in the figure:
+Consideremos, por exemplo, a progressão geométrica mostrada na figura:
 
 \[a_n = (-2)^{n - 1} \]
 
-Expanding the sequence, we observe that the common ratio is \( r = -2 \), which satisfies \( r \leq -1 \). As a result, the sequence displays an irregular oscillatory behavior, alternating the sign of each term while the absolute values grow exponentially.
+Expandindo a sequência, observamos que a razão é \( r = -2 \), que satisfaz \( r \leq -1 \). Como resultado, a sequência apresenta um comportamento oscilante irregular, alternando o sinal de cada termo enquanto os valores absolutos crescem exponencialmente.
 
 ![](/diagrams/algebrica/geometri-sequence-3-2.png)

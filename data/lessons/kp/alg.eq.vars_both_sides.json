@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve two-step equations",
-    "section": "Solving Two-Step Equations",
+    "label": "Resolver equações de dois passos",
+    "section": "Resolvendo Equações de Duas Etapas",
     "subgoals": [
-      "Collect variable terms on one side",
-      "Collect constants on the other",
-      "Solve the result"
+      "Reunir os termos com a variável em um lado",
+      "Reunir os termos constantes no outro lado",
+      "Resolver o resultado"
     ]
   },
   {
-    "label": "Solve multistep equations",
-    "section": "Solving Multistep Linear Equations",
+    "label": "Resolver equações de vários passos",
+    "section": "Resolvendo Equações Lineares com Várias Etapas",
     "subgoals": [
-      "Distribute when needed",
-      "Combine like terms",
-      "Isolate the variable"
+      "Aplicar a propriedade distributiva quando necessário",
+      "Reduzir os termos semelhantes",
+      "Isolar a variável"
     ]
   },
   {
-    "label": "Revisiting applications",
-    "section": "Revisiting Applications",
+    "label": "Retomando as aplicações",
+    "section": "Revisitando Aplicações",
     "subgoals": [
-      "Translate the story into an equation",
-      "Solve with variables on both sides",
-      "Answer with units"
+      "Traduzir o problema para uma equação",
+      "Resolver com variáveis em ambos os lados",
+      "Responder com as unidades"
     ]
   }
 ]

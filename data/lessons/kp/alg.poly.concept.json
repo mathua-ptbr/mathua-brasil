@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Identify a polynomial",
-      "Recognize the terms",
-      "Use standard notation"
+      "Identificar um polinômio",
+      "Reconhecer os termos",
+      "Usar a notação padrão"
     ]
   },
   {
-    "label": "Degree",
-    "section": "Degree of a polynomial",
+    "label": "Grau",
+    "section": "Grau de um polinômio",
     "subgoals": [
-      "Find the leading term",
-      "Read its exponent",
-      "State the degree"
+      "Encontrar o termo líder",
+      "Ler seu expoente",
+      "Indicar o grau"
     ]
   },
   {
-    "label": "Interpolation and degree",
-    "section": "Interpolation and degree of a polynomial",
+    "label": "Interpolação e grau",
+    "section": "Interpolação e grau de um polinômio",
     "subgoals": [
-      "Connect points to a polynomial",
-      "Expect degree-related freedom",
-      "Interpret the fit"
+      "Relacionar pontos a um polinômio",
+      "Esperar liberdade relacionada ao grau",
+      "Interpretar o ajuste"
     ]
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "label": "The Half-Life Model",
-    "section": "The Half-Life Model",
+    "label": "O modelo de meia-vida",
+    "section": "O modelo de meia-vida",
     "subgoals": [
-      "Write an exponential decay model",
-      "Interpret the half-life"
+      "Escrever um modelo de decaimento exponencial",
+      "Interpretar a meia-vida"
     ]
   },
   {
-    "label": "Computing Remaining Amount",
-    "section": "Computing Remaining Amount",
+    "label": "Cálculo da quantidade restante",
+    "section": "Cálculo da quantidade restante",
     "subgoals": [
-      "Apply repeated halving",
-      "Use the model at a given time"
+      "Aplicar a redução pela metade repetida",
+      "Usar o modelo em um dado instante"
     ]
   },
   {
-    "label": "Solving for Time",
-    "section": "Solving for Time",
+    "label": "Resolução do tempo",
+    "section": "Resolução para o tempo",
     "subgoals": [
-      "Find the time for a target amount",
-      "Compare two decay processes"
+      "Encontrar o tempo para uma quantidade-alvo",
+      "Comparar dois processos de decaimento"
     ]
   }
 ]

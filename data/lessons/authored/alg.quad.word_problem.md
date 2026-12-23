@@ -1,33 +1,33 @@
-# Quadratic word problems about area
+# Problemas com equações do 2º grau sobre área
 
-An area problem becomes quadratic when a rectangle's length is described in terms of its width. The equation comes from multiplying two expressions for the sides, and the geometry decides which root is allowed.
+Um problema de área se torna quadrático quando o comprimento de um retângulo é descrito em função de sua largura. A equação vem da multiplicação de duas expressões para os lados, e a geometria decide qual raiz é válida.
 
-## Name the width
+## Nomeie a largura
 
-Let \(w\) be the width in meters. Translate the sentence about the length into an expression in \(w\): a length that is some meters more than a multiple of the width has the form \(mw+d\).
+Seja \(w\) a largura em metros. Traduza a frase sobre o comprimento em uma expressão em \(w\): um comprimento que é alguns metros maior que um múltiplo da largura tem a forma \(mw+d\).
 
-The area is the product of the two sides, so
+A área é o produto dos dois lados, então
 
 \[
 w(mw+d)=A.
 \]
 
-Naming the variable is not decoration. It fixes what the answer means and prevents the common mistake of solving for the length when the question asks for the width.
+Nomear a variável não é enfeite. Isso fixa o que a resposta significa e evita o erro comum de resolver para o comprimento quando a pergunta pede a largura.
 
-## Build the equation
+## Monte a equação
 
-Expand the product and move the area to the same side:
+Expanda o produto e passe a área para o mesmo lado:
 
 \[
 mw^2+dw-A=0.
 \]
 
-This is a quadratic in \(w\). The coefficients are small integers because the problem was built from integer sides, so factoring is often faster than the formula. Both roots solve the equation, but only one describes a rectangle.
+Esta é uma equação do 2º grau em \(w\). Os coeficientes são inteiros pequenos porque o problema foi construído a partir de lados inteiros, então a fatoração costuma ser mais rápida que a fórmula. Ambas as raízes resolvem a equação, mas apenas uma descreve um retângulo.
 
-## Reject the negative root
+## Rejeite a raiz negativa
 
-A width cannot be negative. The product of the roots is negative because the constant term \(-A\) is negative, so the roots have opposite signs: precisely one is positive.
+Uma largura não pode ser negativa. O produto das raízes é negativo porque o termo constante \(-A\) é negativo, então as raízes têm sinais opostos: exatamente uma é positiva.
 
-That positive root is the width. The negative root is a solution of the algebra but not of the geometry, and the explanation should say so rather than leave it unexplained.
+Essa raiz positiva é a largura. A raiz negativa é solução da álgebra, mas não da geometria, e a explicação deve dizer isso em vez de deixá-la sem justificativa.
 
-Check the answer by rebuilding the length and multiplying: the area must be the number stated in the question.
+Confira a resposta reconstruindo o comprimento e multiplicando: a área deve ser o número indicado na pergunta.

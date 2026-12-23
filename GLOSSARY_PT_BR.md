@@ -131,3 +131,38 @@
 | dimensional analysis | análise dimensional | |
 | significant figures / precision | algarismos significativos / precisão | |
 | US customary units (`prealg.measure.*`) | unidades usuais (imperiais) | **Exceção à seção 2:** quando a aula *ensina* conversão de unidades usuais/imperiais (ex.: `prealg.measure.convert`, `capacity`, `weight`, `dimensional`, `temperature` °C↔°F), preservar as unidades ensinadas como conteúdo matemático |
+
+## 10. Álgebra (`alg.*`)
+
+| Inglês | Português (pt-BR) | Observação |
+| --- | --- | --- |
+| linear function (`y = mx + b`) | função afim | `função linear` para `y = mx` |
+| linear equation | equação linear / equação do 1º grau | |
+| slope | coeficiente angular / inclinação | `taxa de variação` em contexto |
+| slope-intercept form (`y = mx + b`) | forma reduzida | |
+| point-slope form | forma ponto-inclinação | |
+| standard form (of a line) | forma geral (`Ax + By = C`) | |
+| x-intercept / y-intercept | interseção com o eixo x / eixo y | também `raiz` (x) e `coeficiente linear` (y) |
+| quadratic equation | equação do 2º grau / equação quadrática | |
+| quadratic formula | fórmula de Bhaskara | manter `fórmula quadrática` se literal na forma padrão |
+| completing the square | completar o quadrado / completamento de quadrados | |
+| vertex form | forma canônica | |
+| discriminant | discriminante (`Δ`) | |
+| factoring / factor by grouping | fatoração / fatoração por agrupamento | `diferença de quadrados`, `soma/diferença de cubos` |
+| synthetic division | método de Briot-Ruffini | |
+| Vieta's formulas | relações de Girard | |
+| end behavior | comportamento no infinito | |
+| turning point | ponto de inflexão / ponto de extremo | alinhado ao conceito `alg.poly` |
+| extraneous solution | solução estranha | |
+| domain / codomain / range | domínio / contradomínio / imagem | nunca traduzir `range` de função como `intervalo` |
+| one-to-one / onto / bijective | injetora / sobrejetora / bijetora | |
+| piecewise function | função definida por partes | |
+| floor / ceiling function | função piso / função teto | |
+| absolute value | valor absoluto / módulo | `equação/inequação modular` |
+| sign chart / sign analysis | análise de sinais / quadro de sinais | |
+| rational expression / asymptote | expressão racional / assíntota | |
+| rationalize the denominator | racionalizar o denominador | `conjugado` |
+| arithmetic / geometric sequence | progressão aritmética (PA) / progressão geométrica (PG) | `razão` |
+| sigma notation | notação sigma | |
+| conic sections / parabola / ellipse / hyperbola | cônicas / parábola / elipse / hipérbole | `circunferência`, `foco`, `diretriz`, `vértice` |
+| systems of equations (elimination / substitution) | sistemas de equações (adição ou eliminação / substituição) | `escalonamento` / `eliminação de Gauss` |

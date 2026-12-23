@@ -1,97 +1,97 @@
-> Content sourced from [Algebrica](https://algebrica.org/dirichlet-function/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/dirichlet-function/), CC BY-NC 4.0
 
-Concept
+Conceito
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é apresentada no mapa conceitual, em que cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Advanced
+Avançado
 
 4
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Discontinuities of Real Functions](https://algebrica.org/discontinuities-of-real-functions/), [Functions](https://algebrica.org/functions/), [Limits](https://algebrica.org/limits/), [Riemann Integrability Criteria](https://algebrica.org/riemann-integrability-criteria/), are required as prerequisites for this entry.
+Os conceitos a seguir, [Descontinuidades de Funções Reais](https://algebrica.org/discontinuities-of-real-functions/), [Funções](https://algebrica.org/functions/), [Limites](https://algebrica.org/limits/), [Critérios de Integrabilidade de Riemann](https://algebrica.org/riemann-integrability-criteria/), são exigidos como pré-requisitos para este verbete.
 
-## Definition
+## Definição
 
-The Dirichlet function is defined on \(\mathbb{R}\) by the following rule:
+A função de Dirichlet é definida em \(\mathbb{R}\) pela seguinte regra:
 
-\[D(x) = \begin{cases} 1 & \text{if } x \in \mathbb{Q} \\\\[6pt] 0 & \text{if } x \in \mathbb{R} \setminus \mathbb{Q} \end{cases} \]
+\[D(x) = \begin{cases} 1 & \text{se } x \in \mathbb{Q} \\\\[6pt] 0 & \text{se } x \in \mathbb{R} \setminus \mathbb{Q} \end{cases} \]
 
-At first glance this appears to be an almost trivial definition, a simple distinction between rationals and irrationals. Yet precisely this simplicity conceals an extremely irregular analytic behaviour, which has made this function a key reference object in [integration](<../definite-integrals/>) theory and real analysis.
+À primeira vista, esta parece ser uma definição quase trivial, uma simples distinção entre racionais e irracionais. No entanto, é precisamente essa simplicidade que oculta um comportamento analítico extremamente irregular, o que tornou esta função um objeto de referência fundamental na teoria da [integração](<../definite-integrals/>) e na análise real.
 
 
-A notable property of \(D\) is its [discontinuity](<../discontinuities-of-real-functions/>) at every point of \(\mathbb{R}\). This result follows from the mutual density of \(\mathbb{Q}\) and \(\mathbb{R} \setminus \mathbb{Q}\) in the real line.
+Uma propriedade notável de \(D\) é a sua [descontinuidade](<../discontinuities-of-real-functions/>) em todos os pontos de \(\mathbb{R}\). Este resultado decorre da densidade mútua de \(\mathbb{Q}\) e \(\mathbb{R} \setminus \mathbb{Q}\) na reta real.
 
-For any fixed point \(x_0 \in \mathbb{R}\) and any \(\varepsilon > 0\), the [interval](<../intervals/>) \((x_0 - \varepsilon, x_0 + \varepsilon)\) contains both rational and irrational numbers. Therefore, there is no neighborhood of \(x_0\) on which \(D\) is constant, and any sequence converging to \(x_0\) can be constructed so that the values of \(D\) alternate indefinitely between 0 and 1. As a result, the following [limit](<../limits/>):
+Para qualquer ponto fixo \(x_0 \in \mathbb{R}\) e qualquer \(\varepsilon > 0\), o [intervalo](<../intervals/>) \((x_0 - \varepsilon, x_0 + \varepsilon)\) contém tanto números racionais quanto irracionais. Portanto, não existe vizinhança de \(x_0\) na qual \(D\) seja constante, e qualquer sequência que convirja para \(x_0\) pode ser construída de modo que os valores de \(D\) alternem indefinidamente entre 0 e 1. Como resultado, o seguinte [limite](<../limits/>):
 
 \[\lim_{x \to x_0} D(x)\]
 
-does not exist for any \(x_0\), establishing discontinuity at every point. Since a function that is discontinuous everywhere cannot be [Riemann integrable](<../riemann-integrability-criteria/>) on any non-degenerate interval, this can be confirmed by noting that the upper and lower Darboux sums remain fixed at 1 and 0, respectively, for every partition of the interval.
+não existe para nenhum \(x_0\), o que estabelece a descontinuidade em todos os pontos. Como uma função descontínua em todos os pontos não pode ser [integrável à Riemann](<../riemann-integrability-criteria/>) em nenhum intervalo não degenerado, isso pode ser confirmado observando que as somas de Darboux superior e inferior permanecem fixas em 1 e 0, respectivamente, para toda partição do intervalo.
 
-###### Darboux sums are sums obtained by multiplying the maximum or minimum value of a function on each subinterval of a partition by the width of that subinterval. These sums are used to approximate the integral from above and below.
+###### As somas de Darboux são somas obtidas multiplicando o valor máximo ou mínimo de uma função em cada subintervalo de uma partição pela largura desse subintervalo. Essas somas são usadas para aproximar a integral por cima e por baixo.
 
-## Non-integrability in the Riemann sense
+## Não integrabilidade no sentido de Riemann
 
-Consider an interval \([a, b]\) with \(a < b\) and any partition \(\mathcal{P}\) such that:
+Considere um intervalo \([a, b]\) com \(a < b\) e qualquer partição \(\mathcal{P}\) tal que:
 
 \[\mathcal{P} = {a = x_0 < x_1 < \cdots < x_n = b}\]
 
-On each subinterval \([x_{i-1}, x_i]\), the supremum of \(D\) is 1 due to the density of the rationals, while the infimum is 0 due to the density of the irrationals. Therefore:
+Em cada subintervalo \([x_{i-1}, x_i]\), o supremo de \(D\) é 1 devido à densidade dos racionais, enquanto o ínfimo é 0 devido à densidade dos irracionais. Portanto:
 
 \[U(D, \mathcal{P}) = \sum_{i=1}^{n} 1 \cdot (x_i - x_{i-1}) = b - a\] \[L(D, \mathcal{P}) = \sum_{i=1}^{n} 0 \cdot (x_i - x_{i-1}) = 0\]
 
-Because \(U(D, \mathcal{P}) - L(D, \mathcal{P}) = b - a > 0\) for every partition \(\mathcal{P}\), the Riemann criterion is not satisfied. Consequently, the function is not integrable in the classical sense on any non-trivial interval.
+Como \(U(D, \mathcal{P}) - L(D, \mathcal{P}) = b - a > 0\) para toda partição \(\mathcal{P}\), o critério de Riemann não é satisfeito. Consequentemente, a função não é integrável no sentido clássico em nenhum intervalo não trivial.
 
 
-Lebesgue’s integration theory introduces a significant shift in perspective. The set \(\mathbb{Q}\) is countable and therefore has Lebesgue measure zero: \(\lambda(\mathbb{Q}) = 0\). It follows that \(D(x) = 0\) almost everywhere with respect to the Lebesgue measure, and since a function that equals zero almost everywhere has integral zero, one obtains
+A teoria da integração de Lebesgue introduz uma mudança significativa de perspectiva. O conjunto \(\mathbb{Q}\) é enumerável e, portanto, tem medida de Lebesgue nula: \(\lambda(\mathbb{Q}) = 0\). Segue-se que \(D(x) = 0\) quase em toda parte com respeito à medida de Lebesgue, e como uma função que é igual a zero quase em toda parte tem integral zero, obtém-se
 
 \[\int_{a}^{b} D(x) \, d\lambda = 0 \]
 
-for every interval \([a, b]\). This is one of the more immediate illustrations of the greater reach of Lebesgue’s theory relative to Riemann’s: by construction, it assigns no weight to sets of measure zero, even when those sets are dense in the real line.
+para todo intervalo \([a, b]\). Esta é uma das ilustrações mais imediatas do maior alcance da teoria de Lebesgue em relação à de Riemann: por construção, ela não atribui peso a conjuntos de medida nula, mesmo quando esses conjuntos são densos na reta real.
 
-## Differentiability
+## Diferenciabilidade
 
-The question of whether \(D\) possesses a [derivative](<../derivatives/>) at any point has a definitive answer: \(D\) is nowhere differentiable. The derivative of \(D\) at a point \(x_0\) is defined as the limit:
+A questão de saber se \(D\) possui uma [derivada](<../derivatives/>) em algum ponto tem resposta definitiva: \(D\) não é diferenciável em nenhum ponto. A derivada de \(D\) em um ponto \(x_0\) é definida como o limite:
 
 \[D'(x_0) = \lim_{h \to 0} \frac{D(x_0 + h) - D(x_0)}{h} \]
 
-provided this limit exists. Since differentiability implies [continuity](<../continuous-functions/>) and \(D\) is discontinuous at every point of \(\mathbb{R}\), it follows immediately that \(D\) cannot be differentiable anywhere.
+desde que esse limite exista. Como a diferenciabilidade implica [continuidade](<../continuous-functions/>) e \(D\) é descontínua em todos os pontos de \(\mathbb{R}\), segue imediatamente que \(D\) não pode ser diferenciável em nenhum ponto.
 
-This conclusion can also be seen directly through [difference quotients](<../difference-quotient/>). Fix any \(x_0\) and consider two sequences \((r_n)\) and \((s_n)\) converging to \(x_0\), with \(r_n \in \mathbb{Q}\) and \(s_n \in \mathbb{R} \setminus \mathbb{Q}\) for all \(n\). If \(x_0 \in \mathbb{Q}\), then:
+Esta conclusão também pode ser vista diretamente por meio de [quocientes de diferenças](<../difference-quotient/>). Fixe qualquer \(x_0\) e considere duas sequências \((r_n)\) e \((s_n)\) que convergem para \(x_0\), com \(r_n \in \mathbb{Q}\) e \(s_n \in \mathbb{R} \setminus \mathbb{Q}\) para todo \(n\). Se \(x_0 \in \mathbb{Q}\), então:
 
 \[\frac{D(r_n) - D(x_0)}{r_n - x_0} = \frac{1 - 1}{r_n - x_0} = 0\] \[\frac{D(s_n) - D(x_0)}{s_n - x_0} = \frac{0 - 1}{s_n - x_0} = \frac{-1}{s_n - x_0}\]
 
-The second expression is unbounded as \(s_n \to x_0\). If instead \(x_0 \in \mathbb{R} \setminus \mathbb{Q}\), then:
+A segunda expressão é ilimitada quando \(s_n \to x_0\). Se, em vez disso, \(x_0 \in \mathbb{R} \setminus \mathbb{Q}\), então:
 
 \[\frac{D(r_n) - D(x_0)}{r_n - x_0} = \frac{1 - 0}{r_n - x_0} = \frac{1}{r_n - x_0}\] \[\frac{D(s_n) - D(x_0)}{s_n - x_0} = \frac{0 - 0}{s_n - x_0} = 0\]
 
-It is now the first expression that grows without bound as \(r_n \to x_0\). In either case, the difference quotient admits no finite limit, confirming that \(D'(x_0)\) does not exist.
+Agora é a primeira expressão que cresce sem limite quando \(r_n \to x_0\). Em ambos os casos, o quociente de diferenças não admite limite finito, o que confirma que \(D'(x_0)\) não existe.
 
-## The Thomae function
+## A função de Thomae
 
-A function closely related to the Dirichlet function, known as the Thomae function or the popcorn function, is defined as follows:
+Uma função intimamente relacionada à função de Dirichlet, conhecida como função de Thomae ou função pipoca, é definida da seguinte forma:
 
-\[T(x) = \begin{cases} \dfrac{1}{q} & \text{if } x = \dfrac{p}{q} \\\\[6pt] 0 & \text{if } x \in \mathbb{R} \setminus \mathbb{Q} \end{cases} \]
+\[T(x) = \begin{cases} \dfrac{1}{q} & \text{se } x = \dfrac{p}{q} \\\\[6pt] 0 & \text{se } x \in \mathbb{R} \setminus \mathbb{Q} \end{cases} \]
 
-We have \(p \in \mathbb{Z}\), \(q \in \mathbb{N}_{>0}\), and \(\gcd(|p|, q) = 1\), that is, the fraction \(p/q\) is in lowest terms.
+Temos \(p \in \mathbb{Z}\), \(q \in \mathbb{N}_{>0}\) e \(\gcd(|p|, q) = 1\), ou seja, a fração \(p/q\) está na forma irredutível.
 
-In contrast to the Dirichlet function, the Thomae function is continuous at every irrational point and discontinuous at every rational point. This behaviour exemplifies the boundary case allowed by the Lebesgue criterion for Riemann integrability: a Riemann-integrable function may be discontinuous on a set of measure zero, and the rationals, though dense, constitute precisely such a set.
+Em contraste com a função de Dirichlet, a função de Thomae é contínua em todos os pontos irracionais e descontínua em todos os pontos racionais. Esse comportamento exemplifica o caso-limite permitido pelo critério de Lebesgue para a integrabilidade de Riemann: uma função integrável à Riemann pode ser descontínua em um conjunto de medida nula, e os racionais, embora densos, constituem precisamente um conjunto desse tipo.
 
-Consequently, the Thomae function is Riemann integrable, with integral equal to zero on every interval, and serves as a well-behaved counterpart to the Dirichlet function.
+Consequentemente, a função de Thomae é integrável à Riemann, com integral igual a zero em todo intervalo, e serve como uma contraparte bem-comportada da função de Dirichlet.
 
-## Selected resources
+## Recursos selecionados
 
-  * **Harvard University, C. T. McMullen**. [Math 55b Course Notes](https://people.math.harvard.edu/~ctm/home/text/class/harvard/55b/10/html/home/course/course.pdf)
+  * **Universidade Harvard, C. T. McMullen**. [Notas de aula do curso Math 55b](https://people.math.harvard.edu/~ctm/home/text/class/harvard/55b/10/html/home/course/course.pdf)
 
-  * **Harvard University, A. Varilly**. [Thomae Function and Riemann Integrability](https://people.math.harvard.edu/~ctm/home/text/class/harvard/112/02/html/home/solns/sol11.pdf)
+  * **Universidade Harvard, A. Varilly**. [Função de Thomae e Integrabilidade de Riemann](https://people.math.harvard.edu/~ctm/home/text/class/harvard/112/02/html/home/solns/sol11.pdf)
 
-  * **MIT, R. B. Melrose**. [Dirichlet Function and Darboux Sums](https://math.mit.edu/~rbm/18.100B/HW8-solved.pdf)
+  * **MIT, R. B. Melrose**. [Função de Dirichlet e Somas de Darboux](https://math.mit.edu/~rbm/18.100B/HW8-solved.pdf)
 
-  * **Princeton University, J. Shapiro**. [Lebesgue’s Theorem and the Dirichlet Function](https://web.math.princeton.edu/~js129/PDFs/teaching/MAT425_spring_2025/MAT425_Lecture_Notes.pdf)
+  * **Universidade de Princeton, J. Shapiro**. [Teorema de Lebesgue e a Função de Dirichlet](https://web.math.princeton.edu/~js129/PDFs/teaching/MAT425_spring_2025/MAT425_Lecture_Notes.pdf)
 
-  * **UC Davis J. K. Hunter**. [The Riemann Integral](https://www.math.ucdavis.edu/~hunter/m125b/ch1.pdf)
+  * **UC Davis J. K. Hunter**. [A Integral de Riemann](https://www.math.ucdavis.edu/~hunter/m125b/ch1.pdf)

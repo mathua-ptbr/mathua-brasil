@@ -1,15 +1,15 @@
 {
   "concept": "alg.factor.trinomial",
-  "setup": "You are factoring x² + [[b]]x + [[c]].",
+  "setup": "Você está fatorando x² + [[b]]x + [[c]].",
   "steps": [
     {
       "fact": "c",
-      "say": "The two brackets multiply to a constant [[c]] and a middle term [[b]], so find two numbers that multiply to [[c]] and add to [[b]]."
+      "say": "Os dois parênteses se multiplicam para dar um termo constante [[c]] e um termo do meio [[b]], então encontre dois números que se multiplicam para dar [[c]] e se somam para dar [[b]]."
     },
     {
       "fact": "r1",
-      "say": "They are [[r1]] and [[r2]]."
+      "say": "Eles são [[r1]] e [[r2]]."
     }
   ],
-  "answer": "So it factors as (x + [[r1]])(x + [[r2]])."
+  "answer": "Então a fatoração é (x + [[r1]])(x + [[r2]])."
 }

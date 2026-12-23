@@ -1,15 +1,15 @@
-# Nonlinear Systems
+# Sistemas não lineares
 
-**Nonlinear system:** a system in which at least one equation is not linear; it is solved by substitution, which produces an equation that may have several solutions.
+**Sistema não linear:** um sistema em que pelo menos uma equação não é linear; ele é resolvido por substituição, o que produz uma equação que pode ter várias soluções.
 
-## Substitution
+## Substituição
 
-Nonlinear systems are usually solved by solving the simpler equation for one variable and substituting into the other. The result is a single equation in one variable, often a quadratic, whose solutions are substituted back to find the paired values. Every solution of the quadratic gives a point of the system, so the answer is a list of pairs rather than a single pair.
+Os sistemas não lineares costumam ser resolvidos isolando uma variável na equação mais simples e substituindo na outra. O resultado é uma única equação em uma variável, muitas vezes do 2º grau, cujas soluções são substituídas de volta para encontrar os valores correspondentes. Cada solução da equação do 2º grau fornece um ponto do sistema, então a resposta é uma lista de pares, e não um único par.
 
-## Several solutions
+## Várias soluções
 
-Because a quadratic can have two roots, a nonlinear system can have more than one solution, and each root of the substituted equation yields a distinct point. The geometric picture matches: a line and a parabola can meet in two points, one, or none. Every candidate pair must be checked in both original equations, since squaring or substituting can introduce pairs that satisfy only the transformed system.
+Como uma equação do 2º grau pode ter duas raízes, um sistema não linear pode ter mais de uma solução, e cada raiz da equação substituída gera um ponto distinto. A representação geométrica corresponde a isso: uma reta e uma parábola podem se encontrar em dois pontos, em um ou em nenhum. Todo par candidato deve ser verificado nas duas equações originais, pois elevar ao quadrado ou substituir pode introduzir pares que satisfazem apenas o sistema transformado.
 
-## Choosing the easier variable
+## Escolher a variável mais fácil
 
-When one equation is already solved for a variable, substituting directly is the shortest route, and when both are quadratic it is often easier to subtract the equations to eliminate a square. Choosing the substitution that avoids a fourth-degree equation keeps the work within reach. The aim is always to reduce the system to one equation in one variable that can be solved by factoring or the quadratic formula.
+Quando uma equação já está resolvida para uma variável, substituir diretamente é o caminho mais curto, e quando ambas são do 2º grau muitas vezes é mais fácil subtrair as equações para eliminar um quadrado. Escolher a substituição que evita uma equação do 4º grau mantém o trabalho ao alcance. O objetivo é sempre reduzir o sistema a uma equação em uma variável que possa ser resolvida por fatoração ou pela fórmula de Bhaskara.

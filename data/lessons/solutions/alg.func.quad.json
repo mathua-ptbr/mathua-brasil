@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.quad",
-  "setup": "f(x) = [[a]]x² + [[b]], and you want f(2).",
+  "setup": "f(x) = [[a]]x² + [[b]], e você quer calcular f(2).",
   "steps": [
     {
       "fact": "four_a",
-      "say": "At x = 2 the square is 2² = 4, so the first term becomes [[a]] × 4 = [[four_a]]."
+      "say": "Em x = 2, o quadrado é 2² = 4, então o primeiro termo se torna [[a]] × 4 = [[four_a]]."
     },
     {
       "fact": "y",
-      "say": "Adding the constant [[b]] gives [[y]]."
+      "say": "Somando a constante [[b]], obtemos [[y]]."
     }
   ],
-  "answer": "So f(2) = [[y]]."
+  "answer": "Portanto, f(2) = [[y]]."
 }

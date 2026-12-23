@@ -1,29 +1,29 @@
 [
   {
-    "label": "Base from a power",
-    "section": "Base from a power",
+    "label": "Base a partir de uma potência",
+    "section": "Base a partir de uma potência",
     "subgoals": [
-      "Rewrite the logarithm as a power equation",
-      "Take the matching root of the argument",
-      "Reject a nonpositive base candidate"
+      "Reescrever o logaritmo como uma equação de potência",
+      "Extrair a raiz correspondente do argumento",
+      "Rejeitar um candidato a base não positivo"
     ]
   },
   {
-    "label": "Base from a negative exponent",
-    "section": "Base from a negative exponent",
+    "label": "Base a partir de um expoente negativo",
+    "section": "Base a partir de um expoente negativo",
     "subgoals": [
-      "Translate a negative logarithm into a reciprocal",
-      "Take reciprocals of both sides",
-      "Solve the resulting positive power"
+      "Traduzir um logaritmo negativo em um inverso",
+      "Inverter ambos os lados",
+      "Resolver a potência positiva resultante"
     ]
   },
   {
-    "label": "Base from a fractional exponent",
-    "section": "Base from a fractional exponent",
+    "label": "Base a partir de um expoente fracionário",
+    "section": "Base a partir de um expoente fracionário",
     "subgoals": [
-      "Translate a half logarithm into a square root",
-      "Square both sides to isolate the base",
-      "Substitute the base back into the original equation"
+      "Traduzir um logaritmo de meio em uma raiz quadrada",
+      "Elevar ambos os lados ao quadrado para isolar a base",
+      "Substituir a base de volta na equação original"
     ]
   }
 ]

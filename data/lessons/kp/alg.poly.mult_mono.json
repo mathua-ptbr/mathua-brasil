@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distributive property",
-    "section": "Review of the Distributive Property",
+    "label": "Propriedade distributiva",
+    "section": "Revisão da Propriedade Distributiva",
     "subgoals": [
-      "Distribute the monomial",
-      "Multiply each term",
-      "Combine the products"
+      "Distribuir o monômio",
+      "Multiplicar cada termo",
+      "Combinar os produtos"
     ]
   },
   {
-    "label": "Multiplying binomials",
-    "section": "Multiplying Binomials",
+    "label": "Multiplicação de binômios",
+    "section": "Multiplicação de Binômios",
     "subgoals": [
-      "Apply distribution twice",
-      "Collect like terms",
-      "Simplify"
+      "Aplicar a distributiva duas vezes",
+      "Reunir termos semelhantes",
+      "Simplificar"
     ]
   },
   {
-    "label": "Binomials using distribution",
-    "section": "Multiplying Binomials Using Distribution",
+    "label": "Binômios usando a distributiva",
+    "section": "Multiplicação de Binômios Usando Distribuição",
     "subgoals": [
-      "Distribute term by term",
-      "Use FOIL as a shortcut",
-      "Verify the product"
+      "Distribuir termo a termo",
+      "Usar FOIL como atalho",
+      "Verificar o produto"
     ]
   }
 ]

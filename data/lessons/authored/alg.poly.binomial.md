@@ -1,23 +1,23 @@
-# The binomial theorem
+# O teorema binomial
 
-The binomial theorem expands a power of a sum by counting how many times each term can be chosen. It turns a long multiplication into a formula.
+O teorema binomial expande uma potência de uma soma contando quantas vezes cada termo pode ser escolhido. Ele transforma uma multiplicação longa em uma fórmula.
 
-## Counting the terms
+## Contando os termos
 
-In \((x+a)^n\), each term has the form \(\binom{n}{k}x^k a^{n-k}\). The binomial coefficient counts the ways to choose \(k\) factors of \(x\) from \(n\) factors.
+Em \((x+a)^n\), cada termo tem a forma \(\binom{n}{k}x^k a^{n-k}\). O coeficiente binomial conta as maneiras de escolher \(k\) fatores de \(x\) entre \(n\) fatores.
 
-There are \(n+1\) terms, and the coefficients are symmetric because \(\binom{n}{k}=\binom{n}{n-k}\).
+Há \(n+1\) termos, e os coeficientes são simétricos porque \(\binom{n}{k}=\binom{n}{n-k}\).
 
-## The constant term and the sum
+## O termo constante e a soma
 
-The constant term is the \(x^0\) term, so it equals \(a^n\). Nothing depends on the other coefficients.
+O termo constante é o termo em \(x^0\), então ele é igual a \(a^n\). Nada depende dos outros coeficientes.
 
-Setting \(x=1\) makes every term equal to a coefficient, so the sum of all coefficients is \((1+a)^n\).
+Fazer \(x=1\) torna cada termo igual a um coeficiente, então a soma de todos os coeficientes é \((1+a)^n\).
 
-## Reading one coefficient
+## Lendo um coeficiente
 
-To find the coefficient of \(x^k\), use \(\binom{n}{k}a^{n-k}\). Compute the binomial coefficient first, then multiply by the power of \(a\).
+Para encontrar o coeficiente de \(x^k\), use \(\binom{n}{k}a^{n-k}\). Calcule primeiro o coeficiente binomial e depois multiplique pela potência de \(a\).
 
-A common mistake is to use \(a^k\) instead of \(a^{n-k}\). The exponents in each term must add to \(n\).
+Um erro comum é usar \(a^k\) em vez de \(a^{n-k}\). Os expoentes em cada termo devem somar \(n\).
 
-For a small power such as \((x+2)^4\), writing the five terms and checking that the coefficients are 1, 8, 24, 32 and 16 builds confidence in the formula.
+Para uma potência pequena como \((x+2)^4\), escrever os cinco termos e verificar que os coeficientes são 1, 8, 24, 32 e 16 dá confiança na fórmula.

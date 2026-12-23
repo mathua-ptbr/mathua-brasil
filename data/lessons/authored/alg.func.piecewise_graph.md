@@ -1,21 +1,21 @@
-# Piecewise function graphs
+# Gráficos de funções definidas por partes
 
-A piecewise function is several rules sharing one domain. Each rule owns an interval, and the graph is the pieces placed side by side. Reading the graph means first deciding which rule applies, then evaluating that rule.
+Uma função definida por partes é um conjunto de várias regras que compartilham um mesmo domínio. Cada regra é responsável por um intervalo, e o gráfico é formado pelas partes colocadas lado a lado. Ler o gráfico significa primeiro decidir qual regra se aplica e, em seguida, calcular o valor dessa regra.
 
-## One rule at a time
+## Uma regra de cada vez
 
-The input decides the branch. Check the input against each condition before doing any arithmetic. If \(x<2\), use the rule written for \(x<2\); if \(x\ge 2\), use the other rule. The condition is about the input, not about the output or the shape of the graph.
+A entrada decide o ramo. Verifique a entrada em cada condição antes de fazer qualquer cálculo. Se \(x<2\), use a regra escrita para \(x<2\); se \(x\ge 2\), use a outra regra. A condição diz respeito à entrada, não à saída nem ao formato do gráfico.
 
-A common mistake is to evaluate the more familiar formula. The familiar formula has no priority. The inequality is the instruction, and it must be checked every time.
+Um erro comum é calcular o valor usando a fórmula mais familiar. A fórmula mais familiar não tem prioridade. A inequação é a instrução, e ela deve ser verificada todas as vezes.
 
-## Reading the boundary
+## Lendo a fronteira
 
-At the boundary the two pieces may meet, or they may leave a gap. A solid dot marks the value that belongs to the function; an open dot marks a value that is approached but not taken. The definition usually gives the boundary to the rule with \(\le\) or \(\ge\).
+Na fronteira, as duas partes podem se encontrar ou podem deixar um intervalo aberto. Um ponto preenchido marca o valor que pertence à função; um ponto aberto marca um valor que é aproximado, mas não assumido. A definição geralmente atribui a fronteira à regra com \(\le\) ou \(\ge\).
 
-Continuity at the boundary requires both one-sided pieces to arrive at the same height. If they arrive at different heights, the graph jumps. The function is still defined, but it is not continuous there.
+A continuidade na fronteira exige que as duas partes laterais cheguem à mesma altura. Se elas chegarem a alturas diferentes, o gráfico salta. A função ainda está definida, mas não é contínua nesse ponto.
 
-## The graph tells the story
+## O gráfico conta a história
 
-A piecewise graph can model a parking fee that changes after the first hour, a tax bracket, or a shipping rate that drops above a weight. The break is part of the model, not an error in the drawing.
+Um gráfico definido por partes pode modelar uma tarifa de estacionamento que muda após a primeira hora, uma faixa de tributação ou uma taxa de frete que diminui acima de um determinado peso. A quebra faz parte do modelo, não é um erro no desenho.
 
-To evaluate, find the input on the horizontal axis, move vertically to the piece that owns that input, and read the height. To work backward, find the height and collect every input whose piece reaches it. A piecewise function can therefore have several inputs with the same output.
+Para calcular o valor, localize a entrada no eixo horizontal, suba verticalmente até a parte responsável por essa entrada e leia a altura. Para fazer o caminho inverso, localize a altura e reúna todas as entradas cuja parte alcança essa altura. Uma função definida por partes pode, portanto, ter várias entradas com a mesma saída.

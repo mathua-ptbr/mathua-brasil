@@ -1,15 +1,15 @@
-# Asymptotes of Rational Functions
+# Assíntotas de Funções Racionais
 
-**Asymptote:** a line that the graph of a function approaches ever more closely without meeting; for a rational function, vertical asymptotes come from the zeros of the denominator and horizontal ones from the degrees.
+**Assíntota:** uma reta da qual o gráfico de uma função se aproxima cada vez mais sem nunca encontrá-la; para uma função racional, as assíntotas verticais vêm dos zeros do denominador e as horizontais, dos graus.
 
-## Vertical asymptotes
+## Assíntotas verticais
 
-A vertical asymptote occurs where the denominator is zero and the numerator is not, because the function grows without bound as the input approaches that value. Factoring the denominator locates the candidates, and each factor that does not also cancel from the numerator gives a true asymptote. A factor that cancels instead gives a hole, a single point missing from the graph rather than a barrier.
+Uma assíntota vertical ocorre onde o denominador é zero e o numerador não é, porque a função cresce sem limite à medida que a entrada se aproxima desse valor. Fatorar o denominador localiza os candidatos, e cada fator que não se cancela também com o numerador dá uma assíntota verdadeira. Um fator que se cancela, em vez disso, dá um furo, um único ponto que falta no gráfico, e não uma barreira.
 
-## Horizontal asymptotes
+## Assíntotas horizontais
 
-The horizontal asymptote is decided by the degrees of the numerator and denominator. When the denominator's degree is larger the horizontal asymptote is the horizontal axis; when the two degrees are equal it is the ratio of the leading coefficients; and when the numerator's degree is larger there is no horizontal asymptote, though a slanted one may appear. These three cases cover every rational function.
+A assíntota horizontal é decidida pelos graus do numerador e do denominador. Quando o grau do denominador é maior, a assíntota horizontal é o eixo horizontal; quando os dois graus são iguais, ela é a razão dos coeficientes principais; e quando o grau do numerador é maior, não há assíntota horizontal, embora uma assíntota oblíqua possa aparecer. Esses três casos cobrem toda função racional.
 
-## Sketching the graph
+## Esboçando o gráfico
 
-The asymptotes are the scaffolding of a rational graph: they divide the plane into regions, and the curve lives within each region without crossing its own asymptotes. Plotting a few points and the intercepts fixes the shape, and the sign of the function near each vertical asymptote shows whether the curve rises or falls toward it. Holes from cancelled factors are marked as open circles.
+As assíntotas são o andaime de um gráfico racional: elas dividem o plano em regiões, e a curva vive dentro de cada região sem cruzar suas próprias assíntotas. Marcar alguns pontos e as interseções com os eixos fixa a forma, e o sinal da função perto de cada assíntota vertical mostra se a curva sobe ou desce em direção a ela. Furos provenientes de fatores cancelados são marcados como círculos abertos.

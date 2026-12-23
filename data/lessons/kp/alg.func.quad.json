@@ -1,29 +1,29 @@
 [
   {
-    "label": "From equation to parabola",
-    "section": "From Equation to Parabola",
+    "label": "Da equação à parábola",
+    "section": "Da Equação à Parábola",
     "subgoals": [
-      "Identify the quadratic form",
-      "Find the vertex",
-      "Sketch the parabola"
+      "Identificar a forma quadrática",
+      "Encontrar o vértice",
+      "Esboçar a parábola"
     ]
   },
   {
-    "label": "Vertex and symmetry",
-    "section": "Vertex and symmetry in special cases",
+    "label": "Vértice e simetria",
+    "section": "Vértice e simetria em casos especiais",
     "subgoals": [
-      "Compute the axis of symmetry",
-      "Locate the vertex",
-      "Use symmetry to plot points"
+      "Calcular o eixo de simetria",
+      "Localizar o vértice",
+      "Usar a simetria para marcar pontos"
     ]
   },
   {
-    "label": "Read the graph",
+    "label": "Ler o gráfico",
     "section": "",
     "subgoals": [
-      "Find intercepts from the graph",
-      "Identify the opening direction",
-      "State the range"
+      "Encontrar as interseções a partir do gráfico",
+      "Identificar a direção da abertura",
+      "Determinar a imagem"
     ]
   }
 ]

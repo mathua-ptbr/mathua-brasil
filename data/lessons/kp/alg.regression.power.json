@@ -1,29 +1,29 @@
 [
   {
-    "label": "The exponent",
-    "section": "The exponent",
+    "label": "O expoente",
+    "section": "O expoente",
     "subgoals": [
-      "Take logarithms of both sides",
-      "Read the exponent as the slope in log space",
-      "Match ratios at two different inputs"
+      "Aplicar logaritmo em ambos os lados",
+      "Ler o expoente como o coeficiente angular no espaço logarítmico",
+      "Igualar razões em duas entradas diferentes"
     ]
   },
   {
-    "label": "The leading coefficient",
-    "section": "The leading coefficient",
+    "label": "O coeficiente principal",
+    "section": "O coeficiente principal",
     "subgoals": [
-      "Read the value at x equals one",
-      "Divide a data value by its power of x",
-      "Separate the scale from the exponent"
+      "Ler o valor quando x é igual a um",
+      "Dividir um valor de dados pela potência correspondente de x",
+      "Separar a escala do expoente"
     ]
   },
   {
-    "label": "A predicted value",
-    "section": "A predicted value",
+    "label": "Um valor previsto",
+    "section": "Um valor previsto",
     "subgoals": [
-      "Raise the input to the fitted exponent",
-      "Multiply by the leading coefficient",
-      "Check the prediction against a data point"
+      "Elevar a entrada ao expoente ajustado",
+      "Multiplicar pelo coeficiente principal",
+      "Conferir a previsão com um ponto dos dados"
     ]
   }
 ]

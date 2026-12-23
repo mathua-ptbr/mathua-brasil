@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Identify a binomial product",
-      "Prepare the four products",
-      "Write the sum"
+      "Identificar um produto de binômios",
+      "Preparar os quatro produtos",
+      "Escrever a soma"
     ]
   },
   {
-    "label": "FOIL method",
-    "section": "Multiplying two binomials: The FOIL Method",
+    "label": "Método FOIL",
+    "section": "Multiplicação de dois binômios: o método FOIL",
     "subgoals": [
-      "Multiply the first terms",
-      "Multiply outer and inner",
-      "Add the last terms"
+      "Multiplicar os primeiros termos",
+      "Multiplicar os termos externos e internos",
+      "Somar os últimos termos"
     ]
   },
   {
-    "label": "Notable products",
-    "section": "Special cases: notable products",
+    "label": "Produtos notáveis",
+    "section": "Casos especiais: produtos notáveis",
     "subgoals": [
-      "Recognize difference of squares",
-      "Recognize perfect squares",
-      "Expand quickly"
+      "Reconhecer a diferença de quadrados",
+      "Reconhecer quadrados perfeitos",
+      "Expandir rapidamente"
     ]
   }
 ]

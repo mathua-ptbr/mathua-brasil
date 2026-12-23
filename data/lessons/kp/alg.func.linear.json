@@ -1,29 +1,29 @@
 [
   {
-    "label": "Formal definition",
-    "section": "Formally Defining a Function",
+    "label": "Definição formal",
+    "section": "Definindo Formalmente uma Função",
     "subgoals": [
-      "Define the linear form f(x) = mx + b",
-      "Identify the slope and intercept",
-      "Check one input maps to one output"
+      "Definir a forma linear f(x) = mx + b",
+      "Identificar o coeficiente angular e o coeficiente linear",
+      "Verificar que cada entrada corresponde a uma única saída"
     ]
   },
   {
-    "label": "What is not a function",
-    "section": "Identifying What is *Not* a Function",
+    "label": "O que não é uma função",
+    "section": "Identificando o que *Não* é uma Função",
     "subgoals": [
-      "Detect multi-valued relations",
-      "Apply the vertical line test",
-      "Reject non-function graphs"
+      "Detectar relações com múltiplos valores",
+      "Aplicar o teste da reta vertical",
+      "Rejeitar gráficos que não são de funções"
     ]
   },
   {
-    "label": "Evaluate and graph",
+    "label": "Calcular valores e construir o gráfico",
     "section": "",
     "subgoals": [
-      "Evaluate at given inputs",
-      "Plot the line from slope and intercept",
-      "Read features from the graph"
+      "Calcular o valor da função para entradas dadas",
+      "Traçar a reta a partir do coeficiente angular e do coeficiente linear",
+      "Ler características no gráfico"
     ]
   }
 ]

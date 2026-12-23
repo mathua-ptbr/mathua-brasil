@@ -1,15 +1,15 @@
 {
   "concept": "alg.log.evaluate",
-  "setup": "You are evaluating log base [[base]] of [[val]].",
+  "setup": "Você está calculando o logaritmo de base [[base]] de [[val]].",
   "steps": [
     {
       "fact": "val",
-      "say": "Evaluating a logarithm means finding the exponent, so ask: [[base]] raised to what power gives [[val]]?"
+      "say": "Calcular um logaritmo significa encontrar o expoente, então pergunte: [[base]] elevado a qual potência dá [[val]]?"
     },
     {
       "fact": "exp",
-      "say": "It is [[exp]], since [[base]]^[[exp]] = [[val]]."
+      "say": "É [[exp]], pois [[base]]^[[exp]] = [[val]]."
     }
   ],
-  "answer": "So the value is [[exp]]."
+  "answer": "Portanto, o valor é [[exp]]."
 }

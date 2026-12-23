@@ -1,26 +1,26 @@
 [
   {
-    "label": "The Statement",
-    "section": "The Statement",
+    "label": "O Enunciado",
+    "section": "O Enunciado",
     "subgoals": [
-      "State the theorem for degree n",
-      "Count roots with multiplicity"
+      "Enunciar o teorema para grau n",
+      "Contar raízes com multiplicidade"
     ]
   },
   {
-    "label": "Real and Complex Roots",
-    "section": "Real and Complex Roots",
+    "label": "Raízes Reais e Complexas",
+    "section": "Raízes Reais e Complexas",
     "subgoals": [
-      "Recognise conjugate pairs",
-      "Factor over the complex numbers"
+      "Reconhecer pares conjugados",
+      "Fatorar no conjunto dos números complexos"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Relate degree to the number of linear factors",
-      "Explain why an odd-degree polynomial has a real root"
+      "Relacionar o grau ao número de fatores lineares",
+      "Explicar por que um polinômio de grau ímpar tem uma raiz real"
     ]
   }
 ]

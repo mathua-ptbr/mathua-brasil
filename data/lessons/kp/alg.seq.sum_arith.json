@@ -1,29 +1,29 @@
 [
   {
-    "label": "Informal definition",
-    "section": "Informal Definition of a Function",
+    "label": "Definição informal",
+    "section": "Definição Informal de uma Função",
     "subgoals": [
-      "Recognize the sequence terms",
-      "Identify the pattern",
-      "Prepare to sum"
+      "Reconhecer os termos da sequência",
+      "Identificar o padrão",
+      "Preparar para somar"
     ]
   },
   {
-    "label": "Tables and graphs",
-    "section": "Tables and Graphs",
+    "label": "Tabelas e gráficos",
+    "section": "Tabelas e Gráficos",
     "subgoals": [
-      "List the terms in a table",
-      "Read the pattern",
-      "Extend the sequence"
+      "Listar os termos em uma tabela",
+      "Ler o padrão",
+      "Estender a sequência"
     ]
   },
   {
-    "label": "Sum the arithmetic series",
+    "label": "Somar a série aritmética",
     "section": "",
     "subgoals": [
-      "Pair first and last",
-      "Multiply by the term count",
-      "Divide by two"
+      "Emparelhar o primeiro e o último",
+      "Multiplicar pela quantidade de termos",
+      "Dividir por dois"
     ]
   }
 ]

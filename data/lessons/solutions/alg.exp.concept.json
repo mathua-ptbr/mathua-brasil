@@ -1,15 +1,15 @@
 {
   "concept": "alg.exp.concept",
-  "setup": "f(x) = [[base]]^x, and you want f([[x]]).",
+  "setup": "f(x) = [[base]]^x, e você quer calcular f([[x]]).",
   "steps": [
     {
       "fact": "x",
-      "say": "An exponential function multiplies the base by itself once for each step, so the exponent counts the multiplications."
+      "say": "Uma função exponencial multiplica a base por ela mesma uma vez para cada passo, então o expoente conta as multiplicações."
     },
     {
       "fact": "val",
-      "say": "[[base]] to the power [[x]] is [[val]]."
+      "say": "[[base]] elevado a [[x]] é [[val]]."
     }
   ],
-  "answer": "So f([[x]]) = [[val]]."
+  "answer": "Portanto, f([[x]]) = [[val]]."
 }

@@ -1,27 +1,27 @@
-# Line and conic intersections
+# Interseções entre reta e cônica
 
-A line and a parabola can meet in zero, one or two points. Substituting the line into the parabola turns the geometry into a quadratic equation, and the discriminant decides how many real intersections exist.
+Uma reta e uma parábola podem se encontrar em zero, um ou dois pontos. Substituir a reta na parábola transforma a geometria em uma equação do 2º grau, e o discriminante decide quantas interseções reais existem.
 
-## Substitution
+## Substituição
 
-Take the parabola \(y = x^2\) and the line \(y = mx + b\). Replacing \(y\) gives
+Considere a parábola \(y = x^2\) e a reta \(y = mx + b\). Substituindo \(y\), obtemos
 \[
 x^2 = mx + b,
 \]
-or
+ou
 \[
 x^2 - mx - b = 0.
 \]
-Every intersection point has an \(x\)-coordinate that satisfies this quadratic. Once an \(x\)-coordinate is known, the line gives the corresponding \(y\)-coordinate.
+Cada ponto de interseção tem uma coordenada \(x\) que satisfaz essa equação do 2º grau. Uma vez conhecida a coordenada \(x\), a reta fornece a coordenada \(y\) correspondente.
 
-## The discriminant
+## O discriminante
 
-For a quadratic \(Ax^2 + Bx + C = 0\), the discriminant is \(B^2 - 4AC\). Here \(A = 1\), \(B = -m\) and \(C = -b\), so
+Para uma equação do 2º grau \(Ax^2 + Bx + C = 0\), o discriminante é \(B^2 - 4AC\). Aqui \(A = 1\), \(B = -m\) e \(C = -b\), então
 \[
 D = m^2 + 4b.
 \]
-If \(D > 0\), the line cuts the parabola twice. If \(D = 0\), the line is tangent and touches it once. If \(D < 0\), there is no real intersection.
+Se \(D > 0\), a reta corta a parábola duas vezes. Se \(D = 0\), a reta é tangente e a toca uma vez. Se \(D < 0\), não há interseção real.
 
-## Sums of intersection coordinates
+## Somas das coordenadas de interseção
 
-When there are two intersections, their \(x\)-coordinates are the two roots of \(x^2 - mx - b = 0\). By Vieta, their sum is \(m\) and their product is \(-b\). The sum does not depend on the discriminant, but the points are real only when \(D \ge 0\). The midpoint of the two intersections has \(x\)-coordinate \(m/2\).
+Quando há duas interseções, suas coordenadas \(x\) são as duas raízes de \(x^2 - mx - b = 0\). Pelas relações de Girard, a soma delas é \(m\) e o produto é \(-b\). A soma não depende do discriminante, mas os pontos são reais apenas quando \(D \ge 0\). O ponto médio das duas interseções tem coordenada \(x\) igual a \(m/2\).

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The growth factor",
-    "section": "The growth factor",
+    "label": "O fator de crescimento",
+    "section": "O fator de crescimento",
     "subgoals": [
-      "Divide consecutive output values",
-      "Recognise a constant ratio as exponential growth",
-      "Take logarithms to turn the fit into a line"
+      "Dividir valores de saída consecutivos",
+      "Reconhecer uma razão constante como crescimento exponencial",
+      "Aplicar logaritmos para transformar o ajuste em uma reta"
     ]
   },
   {
-    "label": "The initial value",
-    "section": "The initial value",
+    "label": "O valor inicial",
+    "section": "O valor inicial",
     "subgoals": [
-      "Read the value at x equals zero",
-      "Divide by the growth factor when the table starts later",
-      "Distinguish the initial value from the first table entry"
+      "Ler o valor quando x é igual a zero",
+      "Dividir pelo fator de crescimento quando a tabela começa depois",
+      "Distinguir o valor inicial da primeira entrada da tabela"
     ]
   },
   {
-    "label": "Predicting with the fitted model",
-    "section": "Predicting with the fitted model",
+    "label": "Prever com o modelo ajustado",
+    "section": "Previsão com o modelo ajustado",
     "subgoals": [
-      "Substitute the new input into the power",
-      "Multiply by the initial value",
-      "Separate extrapolation from interpolation"
+      "Substituir o novo valor de entrada na potência",
+      "Multiplicar pelo valor inicial",
+      "Separar extrapolação de interpolação"
     ]
   }
 ]

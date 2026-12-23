@@ -1,29 +1,29 @@
-# Vertex form by completing the square
+# Forma canônica completando o quadrado
 
-Vertex form writes a quadratic as \(y=(x-h)^2+k\), which displays the vertex \((h,k)\) directly. Converting from \(y=x^2+bx+c\) is completing the square, and it is a rewriting rather than a new equation.
+A forma canônica escreve uma equação do 2º grau como \(y=(x-h)^2+k\), o que exibe o vértice \((h,k)\) diretamente. Converter a partir de \(y=x^2+bx+c\) é completar o quadrado, e trata-se de uma reescrita, não de uma nova equação.
 
-## Complete the square
+## Completar o quadrado
 
-Take half of the \(x\)-coefficient and square it. For \(x^2+bx\),
+Tome a metade do coeficiente de \(x\) e eleve ao quadrado. Para \(x^2+bx\),
 
 \[
 x^2+bx=\left(x+\frac{b}{2}\right)^2-\frac{b^2}{4}.
 \]
 
-Adding the square and subtracting it changes nothing, so the expression keeps its value. With the quadratic monic, the coefficient of \(x^2\) is one, and the completed square always has the form \((x-h)^2\).
+Somar o quadrado e subtraí-lo não altera nada, então a expressão mantém seu valor. Com a equação do 2º grau mônica, o coeficiente de \(x^2\) é um, e o quadrado completado sempre tem a forma \((x-h)^2\).
 
-## Read off the vertex
+## Ler o vértice
 
-The value inside the square is \(h=-\frac{b}{2}\). The constant left outside is \(k=c-\frac{b^2}{4}\). In symbols,
+O valor dentro do quadrado é \(h=-\frac{b}{2}\). A constante que sobra fora é \(k=c-\frac{b^2}{4}\). Em símbolos,
 
 \[
 x^2+bx+c=(x-h)^2+k.
 \]
 
-The vertex is \((h,k)\), and because the leading coefficient is positive it is the minimum. The axis of symmetry is the vertical line \(x=h\), which is a useful check on the sign of \(h\).
+O vértice é \((h,k)\) e, como o coeficiente líder é positivo, ele é o mínimo. O eixo de simetria é a reta vertical \(x=h\), o que é uma verificação útil do sinal de \(h\).
 
-## Check by expanding
+## Conferir expandindo
 
-Expand \((x-h)^2+k\) and compare coefficients. The \(x\)-coefficient must be \(-2h\), and the constant must be \(h^2+k\). If either fails, the sign of \(h\) or the adjustment to \(k\) is wrong.
+Expanda \((x-h)^2+k\) e compare os coeficientes. O coeficiente de \(x\) deve ser \(-2h\), e a constante deve ser \(h^2+k\). Se qualquer um dos dois falhar, o sinal de \(h\) ou o ajuste em \(k\) está errado.
 
-The pair is entered as \(h\) first and \(k\) second, in that order, separated by a comma. The vertex itself is a point, but the question asks for the two numbers.
+O par é inserido com \(h\) primeiro e \(k\) em segundo, nessa ordem, separados por uma vírgula. O vértice em si é um ponto, mas a questão pede os dois números.

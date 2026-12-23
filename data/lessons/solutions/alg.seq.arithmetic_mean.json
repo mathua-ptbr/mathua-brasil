@@ -1,15 +1,15 @@
 {
   "concept": "alg.seq.arithmetic_mean",
-  "setup": "An arithmetic sequence runs from [[first]] to [[last]] with [[count]] means inserted between the endpoints.",
+  "setup": "Uma progressão aritmética vai de [[first]] a [[last]] com [[count]] meios inseridos entre os extremos.",
   "steps": [
     {
       "fact": "difference",
-      "say": "The terms are equally spaced, so the common difference is [[difference]]."
+      "say": "Os termos são igualmente espaçados, então a razão é [[difference]]."
     },
     {
       "fact": "mean_value",
-      "say": "Stepping by the common difference gives the mean [[mean_value]]."
+      "say": "Avançando pela razão, obtemos o meio [[mean_value]]."
     }
   ],
-  "answer": "The common difference is [[difference]], and the mean value is [[mean_value]]."
+  "answer": "A razão é [[difference]], e o valor do meio é [[mean_value]]."
 }

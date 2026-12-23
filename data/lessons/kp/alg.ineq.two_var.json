@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solving graphically",
-    "section": "Solving Inequalities Graphically",
+    "label": "Resolução gráfica",
+    "section": "Resolvendo Inequações Graficamente",
     "subgoals": [
-      "Graph the boundary line",
-      "Choose the half-plane",
-      "Shade the solution region"
+      "Traçar a reta limite",
+      "Escolher o semiplano",
+      "Hachurar a região solução"
     ]
   },
   {
-    "label": "Absolute value and quadratic",
-    "section": "Solving Absolute Value and Quadratic Inequalities Graphically",
+    "label": "Valor absoluto e quadrática",
+    "section": "Resolvendo Inequações com Valor Absoluto e Quadráticas Graficamente",
     "subgoals": [
-      "Sketch the V or parabola",
-      "Identify the region",
-      "Shade correctly"
+      "Esboçar o V ou a parábola",
+      "Identificar a região",
+      "Hachurar corretamente"
     ]
   },
   {
-    "label": "Compound graphically",
-    "section": "Solving Compound Inequalities Graphically",
+    "label": "Composta graficamente",
+    "section": "Resolvendo Inequações Compostas Graficamente",
     "subgoals": [
-      "Graph both parts",
-      "Intersect or union the regions",
-      "State the result"
+      "Traçar as duas partes",
+      "Fazer a interseção ou a união das regiões",
+      "Enunciar o resultado"
     ]
   }
 ]

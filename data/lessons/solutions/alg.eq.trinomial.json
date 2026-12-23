@@ -1,15 +1,15 @@
 {
   "concept": "alg.eq.trinomial",
-  "setup": "The quadratic is x² + [[coef]]x + [[const]] = 0.",
+  "setup": "A equação do 2º grau é x² + [[coef]]x + [[const]] = 0.",
   "steps": [
     {
       "fact": "r",
-      "say": "The constant is the square of the coefficient, which is the signature of a repeated root: x² + [[coef]]x + [[const]] is exactly (x + [[r]])²."
+      "say": "O termo constante é o quadrado do coeficiente, o que é a marca de uma raiz dupla: x² + [[coef]]x + [[const]] é exatamente (x + [[r]])²."
     },
     {
       "fact": "x",
-      "say": "Setting that to zero gives x = [[x]]."
+      "say": "Igualando isso a zero, obtemos x = [[x]]."
     }
   ],
-  "answer": "So the solution is x = [[x]]."
+  "answer": "Portanto, a solução é x = [[x]]."
 }

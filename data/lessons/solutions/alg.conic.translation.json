@@ -1,19 +1,19 @@
 {
   "concept": "alg.conic.translation",
-  "setup": "The translated ellipse is \\([[equation]]\\), with center \\((h, k) = ([[h]], [[k]])\\).",
+  "setup": "A elipse transladada é \\([[equation]]\\), com centro \\((h, k) = ([[h]], [[k]])\\).",
   "steps": [
     {
       "fact": "h",
-      "say": "The squared term in \\(x\\) vanishes at \\(x = [[h]]\\), so the center's \\(x\\)-coordinate is [[h]]."
+      "say": "O termo quadrático em \\(x\\) se anula em \\(x = [[h]]\\), então a coordenada \\(x\\) do centro é [[h]]."
     },
     {
       "fact": "k",
-      "say": "The squared term in \\(y\\) vanishes at \\(y = [[k]]\\), so the center's \\(y\\)-coordinate is [[k]]."
+      "say": "O termo quadrático em \\(y\\) se anula em \\(y = [[k]]\\), então a coordenada \\(y\\) do centro é [[k]]."
     },
     {
       "fact": "a",
-      "say": "The semi-axes have lengths \\(a = [[a]]\\) and \\(b = [[b]]\\), which translation does not change."
+      "say": "Os semieixos têm comprimentos \\(a = [[a]]\\) e \\(b = [[b]]\\), que a translação não altera."
     }
   ],
-  "answer": "The requested value is [[answer]]."
+  "answer": "O valor solicitado é [[answer]]."
 }

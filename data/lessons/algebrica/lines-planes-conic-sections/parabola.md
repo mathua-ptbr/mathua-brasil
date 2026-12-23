@@ -1,180 +1,180 @@
-> Content sourced from [Algebrica](https://algebrica.org/parabola/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/parabola/), CC BY-NC 4.0
 
-## Introduction to Conic Sections
+## Introdução às cônicas
 
-When a plane intersects a cone, the shape formed at the intersection, when projected onto the plane, can be a [circumference](<../circumference>), a parabola, an [ellipse](<../ellipse>), or a [hyperbola](<../hyperbola>). These curves are collectively known as conic sections, or simply conics. In more formal terms, a conic is a second-degree plane algebraic curve, defined as the set of points \( (x, y) \in \mathbb{R}^2 \) satisfying a quadratic equation in the variables \( x \) and \( y \):
+Quando um plano intersecta um cone, a figura formada na interseção, ao ser projetada sobre o plano, pode ser uma [circunferência](<../circumference>), uma parábola, uma [elipse](<../ellipse>) ou uma [hipérbole](<../hyperbola>). Essas curvas são coletivamente conhecidas como cônicas, ou simplesmente seções cônicas. Em termos mais formais, uma cônica é uma curva algébrica plana de segundo grau, definida como o conjunto de pontos \( (x, y) \in \mathbb{R}^2 \) que satisfazem uma equação quadrática nas variáveis \( x \) e \( y \):
 
 \[f(x, y) = a_{11}x^2 + 2a_{12}xy + a_{22}y^2 + 2a_{13}x + 2a_{23}y + a_{33} = 0 \]
 
-where the coefficients \( a_{ij} \in \mathbb{R} \), with \( a_{11} \) and \( a_{22} \) both nonzero to ensure the equation is genuinely quadratic.
+em que os coeficientes \( a_{ij} \in \mathbb{R} \), com \( a_{11} \) e \( a_{22} \) ambos não nulos, para garantir que a equação seja genuinamente quadrática.
 
-## Each coefficient carries specific geometric information about the conic.
+## Cada coeficiente carrega informações geométricas específicas sobre a cônica.
 
-  * \( a_{11} \), \( a_{22} \) determine the curvature along the x-axe and y-axe, respectively. They influence the shape (ellipse, hyperbola, parabola) and orientation of the conic.
-  * \( a_{12} \) controls the rotation of the conic. If \( a_{12} = 0 \), the conic is aligned with the coordinate axes.
-  * \( a_{13} \), \( a_{23} \) affect the position of the conic in the plane. They act as translation terms along the x-axis and y-axis.
-  * \( a_{33} 1\)determines the overall position of the curve with respect to the origin; it can be viewed as a constant term shifting the graph up/down or left/right depending on context.
+  * \( a_{11} \), \( a_{22} \) determinam a curvatura ao longo do eixo x e do eixo y, respectivamente. Eles influenciam a forma (elipse, hipérbole, parábola) e a orientação da cônica.
+  * \( a_{12} \) controla a rotação da cônica. Se \( a_{12} = 0 \), a cônica está alinhada com os eixos coordenados.
+  * \( a_{13} \), \( a_{23} \) afetam a posição da cônica no plano. Eles atuam como termos de translação ao longo do eixo x e do eixo y.
+  * \( a_{33} 1\)determina a posição geral da curva em relação à origem; pode ser visto como um termo constante que desloca o gráfico para cima/baixo ou para a esquerda/direita, dependendo do contexto.
 
 
-## Degenerate conic
+## Cônica degenerada
 
-If the polynomial \( f(x, y)\ \) can be factored as a product of two linear polynomials:
+Se o polinômio \( f(x, y)\ \) puder ser fatorado como o produto de dois polinômios lineares:
 
 \[f(x, y) = (ax + by + c)(a'x + b'y + c') = 0 \]
 
-where \(a, b, c, a', b', c' \in \mathbb{C}\), then the conic is said to be degenerate.
+em que \(a, b, c, a', b', c' \in \mathbb{C}\), então a cônica é dita degenerada.
 
 
-##### A degenerate conic does not represent a proper curved figure such as a parabola, ellipse, or hyperbola. Instead, it corresponds to simpler geometric objects like a pair of lines, a single line, or in some cases the empty set.
+##### Uma cônica degenerada não representa uma figura curva própria, como uma parábola, elipse ou hipérbole. Em vez disso, ela corresponde a objetos geométricos mais simples, como um par de retas, uma única reta ou, em alguns casos, o conjunto vazio.
 
-## The Parabola
+## A parábola
 
-The **parabola** is a plane curve defined as the set of all points that are equidistant from a fixed point \(F \) called the focus, and a fixed line \( d \) called the directrix.
+A **parábola** é uma curva plana definida como o conjunto de todos os pontos que são equidistantes de um ponto fixo \(F \), chamado foco, e de uma reta fixa \( d \), chamada diretriz.
 
-![Parabola](/diagrams/algebrica/parabola-1.png)
+![Parábola](/diagrams/algebrica/parabola-1.png)
 
-The length of the segment \( \overline{FP} \) is the same as that of the segment \( \overline{PD} \). The parabola is one of the so-called conic sections which includes the circle, ellipse, and hyperbola. These curves can be obtained by intersecting a conical surface with a plane. The specific curve formed depends on the angle at which the plane intersects the cone.
+O comprimento do segmento \( \overline{FP} \) é o mesmo do segmento \( \overline{PD} \). A parábola é uma das chamadas seções cônicas, que incluem a circunferência, a elipse e a hipérbole. Essas curvas podem ser obtidas pela interseção de uma superfície cônica com um plano. A curva específica formada depende do ângulo com que o plano intersecta o cone.
 
 
-The line passing through the focus and perpendicular to the directrix is called the axis of the parabola. The point \( V \) where the parabola intersects this axis is known as the vertex.
+A reta que passa pelo foco e é perpendicular à diretriz é chamada de eixo da parábola. O ponto \( V \) em que a parábola intersecta esse eixo é conhecido como vértice.
 
 ![](/diagrams/algebrica/parabola-2.png)
 
-The equation of a parabola with its vertex at the origin and its axis coinciding with the y-axis of the Cartesian plane is given by:
+A equação de uma parábola com vértice na origem e eixo coincidente com o eixo y do plano cartesiano é dada por:
 
 \[y = ax^2, \quad a \neq 0\]
 
-Every parabola that satisfies this equation is symmetric with respect to the y-axis. In the case where the coefficient \( a = 0 \), the parabola is said to be degenerate, and the equation becomes \( y = 0 \). The coordinates of the focus are:
+Toda parábola que satisfaz essa equação é simétrica em relação ao eixo y. No caso em que o coeficiente \( a = 0 \), a parábola é dita degenerada, e a equação se torna \( y = 0 \). As coordenadas do foco são:
 
 \[F = \left( 0, \frac{1}{4a} \right)\]
 
-The equation of the directrix is:
+A equação da diretriz é:
 
 \[y = - \frac{1}{4a} \]
 
 
-When the coefficient \( a > 0 \), the parabola opens upward. Therefore, \( y \geq 0 \) for every value of \( x \). The focus is also located on the positive half of the y-axis.
+Quando o coeficiente \( a > 0 \), a parábola abre para cima. Portanto, \( y \geq 0 \) para todo valor de \( x \). O foco também está localizado na metade positiva do eixo y.
 
 ![](/diagrams/algebrica/parabola-3.png)
 
 
-The coefficient \( a \) determines another characteristic of the parabola, namely its width or opening. If \( a > 0 \), as the value of \( a \) increases, the opening becomes narrower. Similarly, if \( a < 0 \) as the [absolute value](<../absolute-value>) of \( a \) increases, the opening also becomes narrower.
+O coeficiente \( a \) determina outra característica da parábola, a saber, sua largura ou abertura. Se \( a > 0 \), à medida que o valor de \( a \) aumenta, a abertura se torna mais estreita. De modo semelhante, se \( a < 0 \), à medida que o [valor absoluto](<../absolute-value>) de \( a \) aumenta, a abertura também se torna mais estreita.
 
 ![](/diagrams/algebrica/parabola-4.png)
 
-## The parabola in standard quadratic form
+## A parábola na forma quadrática padrão
 
-Let’s now consider the general case of the equation of a parabola with its axis parallel to the y-axis. The equation is given by:
+Consideremos agora o caso geral da equação de uma parábola com eixo paralelo ao eixo y. A equação é dada por:
 
-\[y = ax^2 + bx + c \quad \text{with} \quad a \neq 0\]
+\[y = ax^2 + bx + c \quad \text{com} \quad a \neq 0\]
 
-The equation that describes a parabola is a [second-degree equation](<../quadratic-equation>).
+A equação que descreve uma parábola é uma [equação do segundo grau](<../quadratic-equation>).
 
 
-The equation of the axis is given by:
+A equação do eixo é dada por:
 
 \[x = -\frac{b}{2a}\]
 
 
-The coordinates of the vertex are given by:
+As coordenadas do vértice são dadas por:
 
 \[V \left( -\frac{b}{2a}, \, -\frac{\Delta}{4a} \right)\]
 
-where \( \Delta = b^2 - 4ac \) is the [discriminant](<../quadratic-formula>) of the quadratic equation.
+em que \( \Delta = b^2 - 4ac \) é o [discriminante](<../quadratic-formula>) da equação do segundo grau.
 
 
-The coordinates of the focus are:
+As coordenadas do foco são:
 
 \[F \left( -\frac{b}{2a}, \, \frac{1 - \Delta}{4a} \right)\]
 
 
-The equation of the directrix is:
+A equação da diretriz é:
 
 \[y = -\frac{1 + \Delta}{4a}\]
 
-Graphically, a generic \(y = ax^2 + bx + c\) parabola with its axis parallel to the y-axis looks like the following:
+Graficamente, uma parábola genérica \(y = ax^2 + bx + c\) com eixo paralelo ao eixo y tem o seguinte aspecto:
 
 ![](/diagrams/algebrica/parabola-5-1.png)
 
-  * When \( b = 0 \) and \( c \neq 0 \) the equation becomes \(y = ax^2 + c\). The parabola has its vertex at \( V(0, c) \), and its axis of symmetry is the y-axis.
+  * Quando \( b = 0 \) e \( c \neq 0 \), a equação se torna \(y = ax^2 + c\). A parábola tem vértice em \( V(0, c) \), e seu eixo de simetria é o eixo y.
 
-  * When Case: \( c = 0 \) and \( b \neq 0 \) the equation becomes \(y = ax^2 + bx\). The parabola has its vertex at: \[V \left( -\frac{b}{2a}, -\frac{b^2}{4a} \right) \] The parabola always passes through the origin ( 0, 0 ).
-
-
-Let’s now see how to determine the intersection points, if they exist, between a parabola and a generic line with the equation \( y = mx + q \). To do this, we need to solve the system between the equation of the line and that of the parabola. We obtain:
-
-\[\begin{cases} y = ax^2 + bx + c \\\[0.5 em] y = mx + q \end{cases} \]
-
-Performing the calculations, we obtain:
-
-\[\begin{align} &ax^2 + bx + c = mx + q\\\[0.5 em] &ax^2 + bx + c - mx - q = 0\\\[0.5 em] &ax^2 + x(b- m) +c - q = 0 \end{align} \]
-
-The solutions of equation \((5)\) represent the \( x \)-coordinates of the intersection points between the parabola and the line. Since we are dealing with a quadratic equation, there can be at most two distinct solutions. More precisely, the number of solutions depends on the value of the discriminant \( \Delta \), as follows:
-
-  * If \( \Delta > 0 \) the solutions are real and distinct, and the line intersects the parabola at two points. In this case, the line is called a secant.
-  * If \( \Delta = 0 \) the solutions are real and coincident, and the line is tangent to the parabola at a single point.
-  * If \( \Delta < 0 \) there are no solutions, and the line is external to the parabola.
+  * Quando Caso: \( c = 0 \) e \( b \neq 0 \), a equação se torna \(y = ax^2 + bx\). A parábola tem vértice em: \[V \left( -\frac{b}{2a}, -\frac{b^2}{4a} \right) \] A parábola sempre passa pela origem ( 0, 0 ).
 
 
-Below is the representation of a secant line intersecting the parabola at two points.
+Vejamos agora como determinar os pontos de interseção, se existirem, entre uma parábola e uma reta genérica de equação \( y = mx + q \). Para isso, precisamos resolver o sistema entre a equação da reta e a da parábola. Obtemos:
+
+\[\begin{cases} y = ax^2 + bx + c \\[0.5 em] y = mx + q \end{cases} \]
+
+Efetuando os cálculos, obtemos:
+
+\[\begin{align} &ax^2 + bx + c = mx + q\\[0.5 em] &ax^2 + bx + c - mx - q = 0\\[0.5 em] &ax^2 + x(b- m) +c - q = 0 \end{align} \]
+
+As soluções da equação \((5)\) representam as coordenadas \( x \) dos pontos de interseção entre a parábola e a reta. Como estamos lidando com uma equação do segundo grau, pode haver no máximo duas soluções distintas. Mais precisamente, o número de soluções depende do valor do discriminante \( \Delta \), da seguinte forma:
+
+  * Se \( \Delta > 0 \), as soluções são reais e distintas, e a reta intersecta a parábola em dois pontos. Nesse caso, a reta é chamada de secante.
+  * Se \( \Delta = 0 \), as soluções são reais e coincidentes, e a reta é tangente à parábola em um único ponto.
+  * Se \( \Delta < 0 \), não há soluções, e a reta é externa à parábola.
+
+
+A seguir está a representação de uma reta secante que intersecta a parábola em dois pontos.
 
 ![](/diagrams/algebrica/parabola-6-2.png)
 
 
-Now, let’s consider a point \( P \) on the plane and determine the lines passing through this point that are tangent to the parabola. There are three possible cases:
+Agora, consideremos um ponto \( P \) no plano e determinemos as retas que passam por esse ponto e são tangentes à parábola. Há três casos possíveis:
 
-  * Both lines are tangent to the parabola: in this case, the point \(P\) is external to the parabola.
-  * Only one line is tangent to the parabola: in this case, the point \(P\) is on the parabola.
-  * There is no line tangent to the parabola: in this case, the point \(P\) is internal to the parabola.
+  * Ambas as retas são tangentes à parábola: nesse caso, o ponto \(P\) é externo à parábola.
+  * Apenas uma reta é tangente à parábola: nesse caso, o ponto \(P\) está sobre a parábola.
+  * Não há reta tangente à parábola: nesse caso, o ponto \(P\) é interno à parábola.
 
 
 ![](/diagrams/algebrica/parabola-7.png)
 
-To find the equations of the lines passing through a given point \( P(x_0, y_0) \) and tangent to the parabola described by the equation \( y = ax^2 + bx + c \), we need to formulate and solve the system consisting of the parabola’s equation and the equation of the pencil of lines passing through \( P \). We have:
+Para encontrar as equações das retas que passam por um ponto dado \( P(x_0, y_0) \) e são tangentes à parábola descrita pela equação \( y = ax^2 + bx + c \), precisamos formular e resolver o sistema composto pela equação da parábola e pela equação do feixe de retas que passam por \( P \). Temos:
 
 \[\begin{cases} y - y_0 = m(x - x_0) \\\\[0.5em] y = ax^2 + bx + c \end{cases} \]
 
-To impose the condition of tangency, we need to set the discriminant \( \Delta \) of the equation obtained from the system equal to zero. Then, we solve with respect to \( m \) and substitute the resulting values into the equation of the pencil of lines.
+Para impor a condição de tangência, precisamos igualar a zero o discriminante \( \Delta \) da equação obtida a partir do sistema. Em seguida, resolvemos em relação a \( m \) e substituímos os valores resultantes na equação do feixe de retas.
 
-## Example
+## Exemplo
 
-Determine the equations of any lines passing through \( P(3, -6) \) and tangent to the parabola described by the equation \( y = x^2 - 4 \).
+Determine as equações de quaisquer retas que passam por \( P(3, -6) \) e são tangentes à parábola descrita pela equação \( y = x^2 - 4 \).
 
 
-The general equation of the pencil of lines is:
+A equação geral do feixe de retas é:
 
 \[y - y_0 = m(x - x_0)\]
 
-By substituting the values \( x_0 = 3 \) and \( y_0 = -6 \) of the point \( P(3, -6) \), we obtain:
+Substituindo os valores \( x_0 = 3 \) e \( y_0 = -6 \) do ponto \( P(3, -6) \), obtemos:
 
 \[y + 6 = m(x - 3)\]
 
 
-The system becomes:
+O sistema se torna:
 
 \[\begin{cases} y = x^2 - 4 \\\\[0.5em] y + 6 = m(x - 3) \end{cases} \]
 
-We obtain: \[x^2 - 4 = m(x-3) - 6 \rightarrow x^2 -mx +3m -2 = 0 \]
+Obtemos: \[x^2 - 4 = m(x-3) - 6 \rightarrow x^2 -mx +3m -2 = 0 \]
 
 
-Let’s now determine the value of \( \Delta \) considering that \( a = 1 \), \( b = -m \), and \( c = 3m - 2 \). We have:
+Determinemos agora o valor de \( \Delta \), considerando que \( a = 1 \), \( b = -m \) e \( c = 3m - 2 \). Temos:
 
 \[\Delta = m^2 -12m - 8\]
 
 
-We apply the condition of tangency by setting \( \Delta = 0 \) and solving the second degree equation.
+Aplicamos a condição de tangência igualando \( \Delta = 0 \) e resolvendo a equação do segundo grau.
 
 \[m^2 -12m - 8 = 0 \rightarrow m_1, m_2 = \frac{12 \pm \sqrt{144+32}}{2}\]
 
-By simplifying the expression, we obtain:
+Simplificando a expressão, obtemos:
 
 \[m_1 = 6 - 2\sqrt{11}, \quad m_2 = 6 + 2\sqrt{11} \]
 
 
-By substituting these values into the equation of the pencil of lines, we obtain:
+Substituindo esses valores na equação do feixe de retas, obtemos:
 
 \[y = \left(6 - 2\sqrt{11}\right)\left(x - 3\right) -6 \] \[y = \left(6 + 2\sqrt{11}\right)\left(x - 3\right) - 6\]
 
-Therefore, the equations of the two tangent lines are given by:
+Portanto, as equações das duas retas tangentes são dadas por:
 
 \[\begin{align*} y &= \left(6 - 2\sqrt{11}\right)x + 6\sqrt{11} - 24 \\\\[0.5em] y &= \left(6 + 2\sqrt{11}\right)x - 6\sqrt{11} - 24 \end{align*} \]

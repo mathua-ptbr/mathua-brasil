@@ -1,116 +1,116 @@
-> Content sourced from [Algebrica](https://algebrica.org/ellipse/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/ellipse/), CC BY-NC 4.0
 
-## Introduction to conic sections
+## Introdução às cônicas
 
-When introducing the [parabola](<../parabola>), we saw that when a plane intersects a cone, the resulting shape, when projected onto the plane, can be a [circumference](<../circumference>), a parabola, an ellipse, or a [hyperbola](<../hyperbola>). These curves are collectively referred to as conics. More formally, a conic is a second-degree algebraic curve in the plane. It is defined as the set of points \( (x, y) \in \mathbb{R}^2 \) that satisfy a general quadratic equation in the variables \( x \) and \( y \):
+Ao apresentar a [parábola](<../parabola>), vimos que, quando um plano intersecta um cone, a figura resultante, ao ser projetada sobre o plano, pode ser uma [circunferência](<../circumference>), uma parábola, uma elipse ou uma [hipérbole](<../hyperbola>). Essas curvas são coletivamente chamadas de cônicas. De forma mais formal, uma cônica é uma curva algébrica de segundo grau no plano. Ela é definida como o conjunto dos pontos \( (x, y) \in \mathbb{R}^2 \) que satisfazem uma equação quadrática geral nas variáveis \( x \) e \( y \):
 
 \[f(x, y) = a_{11}x^2 + 2a_{12}xy + a_{22}y^2 + 2a_{13}x + 2a_{23}y + a_{33} = 0 \]
 
-Here, the coefficients \( a_{ij} \in \mathbb{R} \), and to ensure the curve is truly quadratic, we require that both \( a_{11} \) and \( a_{22} \) are nonzero.
+Aqui, os coeficientes \( a_{ij} \in \mathbb{R} \) e, para garantir que a curva seja realmente quadrática, exigimos que tanto \( a_{11} \) quanto \( a_{22} \) sejam diferentes de zero.
 
-## What is an ellipse
+## O que é uma elipse
 
-Given two fixed points in the plane, \( F_1 \) and \( F_2 \), an ellipse is defined as the set of all points \( P \) in the plane such that the sum of the distances from \( P \) to each focus is constant.
+Dados dois pontos fixos no plano, \( F_1 \) e \( F_2 \), uma elipse é definida como o conjunto de todos os pontos \( P \) do plano tais que a soma das distâncias de \( P \) a cada foco é constante.
 
-\[\overline{PF_1} + \overline{PF_2} = \text{constant} \]
+\[\overline{PF_1} + \overline{PF_2} = \text{constante} \]
 
 ![](/diagrams/algebrica/ellipse-1.png)
 
-\( F_1 \) and \( F_2 \) are the foci of the ellipse. Assuming that the focus \( F_1 \) has coordinates \( (-c, 0) \) and the focus \( F_2 \) has coordinates \( (c, 0) \), the distance between \( F_1 \) and \( F_2 \) is called the focal distance and is equal to \( 2c \). The midpoint of the segment \( \overline{F_1F_2} \) is the center of the ellipse.
+\( F_1 \) e \( F_2 \) são os focos da elipse. Supondo que o foco \( F_1 \) tenha coordenadas \( (-c, 0) \) e o foco \( F_2 \) tenha coordenadas \( (c, 0) \), a distância entre \( F_1 \) e \( F_2 \) é chamada de distância focal e é igual a \( 2c \). O ponto médio do segmento \( \overline{F_1F_2} \) é o centro da elipse.
 
 
-We define the major axis and minor axis of the ellipse, respectively, as the longest and shortest diameters passing through its center. The major axis lies along the direction of maximum extension of the ellipse and passes through both foci. Its total length is \( 2a \), where \( a \) is the semi-major axis. The minor axis is perpendicular to the major axis and also passes through the center of the ellipse. Its total length is \( 2b \), where \( b \) is the semi-minor axis.
+Definimos o eixo maior e o eixo menor da elipse, respectivamente, como os diâmetros mais longo e mais curto que passam pelo seu centro. O eixo maior está na direção de máxima extensão da elipse e passa pelos dois focos. Seu comprimento total é \( 2a \), em que \( a \) é o semieixo maior. O eixo menor é perpendicular ao eixo maior e também passa pelo centro da elipse. Seu comprimento total é \( 2b \), em que \( b \) é o semieixo menor.
 
 
-By choosing a point \( P = (a, 0) \), located at the right endpoint of the major axis, we consider the case where the ellipse intersects the \( x \)-axis at its farthest horizontal extent. In this configuration, the distance from the left focus \( F_1 = (-c, 0) \) to the point \( P \) is \(\overline{F_1P} = a + c\). Similarly, we have \(\overline{F_2P} = a + c\).
+Escolhendo um ponto \( P = (a, 0) \), localizado na extremidade direita do eixo maior, consideramos o caso em que a elipse intersecta o eixo \( x \) em sua maior extensão horizontal. Nessa configuração, a distância do foco esquerdo \( F_1 = (-c, 0) \) ao ponto \( P \) é \(\overline{F_1P} = a + c\). De modo análogo, temos \(\overline{F_2P} = a + c\).
 
 ![](/diagrams/algebrica/ellipse-2.png)
 
-From this, we conclude that the constant sum of the distances from any point on the ellipse to the two foci is:
+A partir disso, concluímos que a soma constante das distâncias de qualquer ponto da elipse aos dois focos é:
 
 \[\overline{F_1P} + \overline{F_2P} = (a + c) + (a - c) = 2a \]
 
-In the standard form, an ellipse centered at the origin with horizontal major axis is described by the equation:
+Na forma padrão, uma elipse centrada na origem com eixo maior horizontal é descrita pela equação:
 
 \[\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \]
 
-where \( b^2 = a^2 - c^2 \), with \( b > 0 \) and \( a > b \), from which it follows that:
+em que \( b^2 = a^2 - c^2 \), com \( b > 0 \) e \( a > b \), do que segue que:
 
 \[c = \sqrt{a^2 - b^2} \]
 
-## Why is the sum of distances to the foci always constant in an ellipse?
+## Por que a soma das distâncias aos focos é sempre constante em uma elipse?
 
-Because that’s what defines it. An ellipse is the set of all points for which the sum of the distances to the two foci is exactly \( 2a \). Any point not satisfying this condition lies outside or inside the curve.
+Porque é isso que a define. Uma elipse é o conjunto de todos os pontos para os quais a soma das distâncias aos dois focos é exatamente \( 2a \). Qualquer ponto que não satisfaça essa condição está fora ou dentro da curva.
 
-## Vertices
+## Vértices
 
-An ellipse intersects the coordinate axes at four key points, its vertices. The two on the major axis represent the farthest horizontal reach.
+Uma elipse intersecta os eixos coordenados em quatro pontos principais, seus vértices. Os dois sobre o eixo maior representam a maior extensão horizontal.
 
 ![](/diagrams/algebrica/ellipse-3.png)
 
-The two on the minor axis define the vertical extent. All are symmetric with respect to the center and capture the ellipse’s full geometric footprint.
+Os dois sobre o eixo menor definem a extensão vertical. Todos são simétricos em relação ao centro e capturam toda a extensão geométrica da elipse.
 
-## Eccentricity
+## Excentricidade
 
-The ratio between the focal distance and the length of the major axis of an ellipse is called its eccentricity. It is denoted by \( e \) and satisfies the condition:
+A razão entre a distância focal e o comprimento do eixo maior de uma elipse é chamada de excentricidade. Ela é denotada por \( e \) e satisfaz a condição:
 
 \[0 \leq e < 1 \]
 
 ![](/diagrams/algebrica/ellipse-4.png)
 
-The closer \( e \) is to 0, the more circular the ellipse appears. As \( e \) approaches 1, the ellipse becomes increasingly elongated. The value of the eccentricity \( e \) is given by:
+Quanto mais próximo \( e \) estiver de 0, mais circular a elipse parece. À medida que \( e \) se aproxima de 1, a elipse se torna cada vez mais alongada. O valor da excentricidade \( e \) é dado por:
 
 \[e = \frac{c}{a} = \frac{\sqrt{a^2 - b^2}}{a} \]
 
-##### Eccentricity describes how “stretched” an ellipse is. When \( e = 0 \), the ellipse is indistinguishable from a circle and its foci coincide at the center. As \( e \) increases, the foci move apart and the shape elongates along the major axis. What matters is not the size, but the ratio: eccentricity is a pure measure of shape.
+##### A excentricidade descreve o quanto uma elipse é “esticada”. Quando \( e = 0 \), a elipse é indistinguível de uma circunferência e seus focos coincidem no centro. À medida que \( e \) aumenta, os focos se afastam e a forma se alonga ao longo do eixo maior. O que importa não é o tamanho, mas a razão: a excentricidade é uma medida pura da forma.
 
-## Example
+## Exemplo
 
-Let us determine the equation of the ellipse with foci \( F_1 = (1, 0) \) and \( F_2 = (-1, 0) \), such that the sum of the distances from any point on the ellipse to the two foci is equal to 6.
+Vamos determinar a equação da elipse com focos \( F_1 = (1, 0) \) e \( F_2 = (-1, 0) \), tal que a soma das distâncias de qualquer ponto da elipse aos dois focos seja igual a 6.
 
 
-A point \( P(x, y) \) belongs to the ellipse if it satisfies the condition:
+Um ponto \( P(x, y) \) pertence à elipse se satisfizer a condição:
 
 \[\sqrt{(x - 1)^2 + y^2} + \sqrt{(x + 1)^2 + y^2} = 6 \]
 
-Each square root represents the Euclidean distance between \( P(x, y) \) and one of the two foci. This equation expresses the geometric definition of the ellipse: the set of all points in the plane such that the sum of their distances to the two foci is constant. Hence, determining the equation of the ellipse simply requires performing the necessary calculations. We have:
+Cada raiz quadrada representa a distância euclidiana entre \( P(x, y) \) e um dos dois focos. Essa equação expressa a definição geométrica da elipse: o conjunto de todos os pontos do plano tais que a soma de suas distâncias aos dois focos é constante. Assim, determinar a equação da elipse exige apenas realizar os cálculos necessários. Temos:
 
 \[\begin{align} &(x - 1)^2 + y^2 = 36 + (x + 1)^2 + y^2 - 12\sqrt{(x + 1)^2 + y^2}\\\\[0.5em] &x^2 - 2x + 1 + y^2 = 36 + x^2 +2x +1 +y^2 - 12\sqrt{(x + 1)^2 + y^2}\\\\[0.5em] &-4x -36 = - 12\sqrt{(x + 1)^2 + y^2}\\\\[0.5em] &x + 9 = 3\sqrt{(x + 1)^2 + y^2}\\\\[0.5em] \end{align} \]
 
 
-By squaring both sides of the equation, we obtain:
+Elevando ambos os lados da equação ao quadrado, obtemos:
 
 \[\begin{align} &(x + 9)^2 = (3\sqrt{(x + 1)^2 + y^2})^2\\\\[0.5em] &x^2 + 18x +81 = 9x^2 +18x +9 + 9y^2\\\\[0.5em] &8x^2 + 9y^2 = 72\\\\[0.5em] \end{align} \]
 
 
-Dividing both sides of the equation by 72, we obtain:
+Dividindo ambos os lados da equação por 72, obtemos:
 
 \[\frac{8x^2}{72} + \frac{9y^2}{72} = 1 \]
 
-Therefore, the equation of the ellipse passing through the points mentioned above, and such that the sum of the distances from any point ( P ) on the curve to the two foci is equal to 6, is:
+Portanto, a equação da elipse que passa pelos pontos mencionados acima e tal que a soma das distâncias de qualquer ponto \( P \) da curva aos dois focos é igual a 6 é:
 
 \[\frac{x^2}{9} + \frac{y^2}{8} = 1 \]
 
-## Glossary
+## Glossário
 
-  * Ellipse: the set of all points in a plane where the sum of the distances to two fixed points (foci) is constant.
+  * Elipse: o conjunto de todos os pontos de um plano em que a soma das distâncias a dois pontos fixos (focos) é constante.
 
-  * Foci: the two fixed points in the plane used to define an ellipse.
+  * Focos: os dois pontos fixos no plano usados para definir uma elipse.
 
-  * Conic section: a curve formed by the intersection of a plane and a cone; includes circumferences, parabolas, ellipses, and hyperbolas.
+  * Cônica: uma curva formada pela interseção de um plano e um cone; inclui circunferências, parábolas, elipses e hipérboles.
 
-  * Major axis: the longest diameter of an ellipse, passing through the foci and the center. Its length is \( 2a \).
+  * Eixo maior: o diâmetro mais longo de uma elipse, que passa pelos focos e pelo centro. Seu comprimento é \( 2a \).
 
-  * Semi-najor axis: half the length of the major axis, denoted by \( a \).
+  * Semieixo maior: metade do comprimento do eixo maior, denotado por \( a \).
 
-  * Minor axis: the shortest diameter of an ellipse, perpendicular to the major axis and passing through the center. Its length is \( 2b \).
+  * Eixo menor: o diâmetro mais curto de uma elipse, perpendicular ao eixo maior e que passa pelo centro. Seu comprimento é \( 2b \).
 
-  * Semi-minor axis: half the length of the minor axis, denoted by \( b \).
+  * Semieixo menor: metade do comprimento do eixo menor, denotado por \( b \).
 
-  * Center: the midpoint of the segment connecting the two foci.
+  * Centro: o ponto médio do segmento que une os dois focos.
 
-  * Focal distance: the distance between the two foci, equal to \( 2c \).
+  * Distância focal: a distância entre os dois focos, igual a \( 2c \).
 
-  * Vertices: the four points where an ellipse intersects the coordinate axes.
+  * Vértices: os quatro pontos em que uma elipse intersecta os eixos coordenados.
 
-  * Eccentricity \(e\): the ratio of the focal distance \( 2c \) to the length of the major axis \( 2a \), \( e = c/a \). It is a measure of how stretched the ellipse is, with \( 0 \leq e < 1 \).
+  * Excentricidade \(e\): a razão entre a distância focal \( 2c \) e o comprimento do eixo maior \( 2a \), \( e = c/a \). É uma medida de quanto a elipse é alongada, com \( 0 \leq e < 1 \).

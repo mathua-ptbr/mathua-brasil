@@ -1,29 +1,29 @@
 [
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "Start from the two initial ones",
-      "Add the previous two terms for each step",
-      "Reach a requested index by repeated addition"
+      "Começar pelos dois uns iniciais",
+      "Somar os dois termos anteriores a cada passo",
+      "Chegar a um índice pedido por adições sucessivas"
     ]
   },
   {
-    "label": "Neighbouring terms",
-    "section": "Neighbouring terms",
+    "label": "Termos vizinhos",
+    "section": "Termos vizinhos",
     "subgoals": [
-      "Add two consecutive terms to get the next",
-      "Subtract to recover the previous term",
-      "Extend a table in either direction"
+      "Somar dois termos consecutivos para obter o próximo",
+      "Subtrair para recuperar o termo anterior",
+      "Estender uma tabela em qualquer direção"
     ]
   },
   {
-    "label": "The sum of the first n terms",
-    "section": "The sum of the first n terms",
+    "label": "A soma dos n primeiros termos",
+    "section": "A soma dos primeiros n termos",
     "subgoals": [
-      "Apply the identity F(n+2) minus one",
-      "Check a small prefix by direct addition",
-      "Relate the identity to the recurrence"
+      "Aplicar a identidade F(n+2) menos um",
+      "Conferir um pequeno prefixo por adição direta",
+      "Relacionar a identidade à recorrência"
     ]
   }
 ]

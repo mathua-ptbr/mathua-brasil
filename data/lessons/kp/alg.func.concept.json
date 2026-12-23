@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is a function",
-    "section": "What is a function",
+    "label": "O que é uma função",
+    "section": "O que é uma função",
     "subgoals": [
-      "Match each input to one output",
-      "Recognize function notation",
-      "Identify the domain and codomain"
+      "Associar cada entrada a uma única saída",
+      "Reconhecer a notação de função",
+      "Identificar o domínio e o contradomínio"
     ]
   },
   {
-    "label": "What is not a function",
-    "section": "What is not a function",
+    "label": "O que não é uma função",
+    "section": "O que não é uma função",
     "subgoals": [
-      "Detect multiple outputs for one input",
-      "Apply the vertical line test",
-      "Correct the relation"
+      "Detectar múltiplas saídas para uma mesma entrada",
+      "Aplicar o teste da reta vertical",
+      "Corrigir a relação"
     ]
   },
   {
-    "label": "Codomain vs range",
-    "section": "Difference between codomain and range",
+    "label": "Contradomínio versus imagem",
+    "section": "Diferença entre contradomínio e imagem",
     "subgoals": [
-      "Define the codomain",
-      "Find the range of outputs",
-      "Distinguish the two sets"
+      "Definir o contradomínio",
+      "Encontrar a imagem das saídas",
+      "Distinguir os dois conjuntos"
     ]
   }
 ]

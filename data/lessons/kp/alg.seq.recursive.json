@@ -1,26 +1,26 @@
 [
   {
-    "label": "Recursive Rules",
-    "section": "Recursive Rules",
+    "label": "Regras Recursivas",
+    "section": "Regras Recursivas",
     "subgoals": [
-      "Read a recurrence and an initial term",
-      "Generate the first terms of a sequence"
+      "Ler uma recorrência e um termo inicial",
+      "Gerar os primeiros termos de uma sequência"
     ]
   },
   {
-    "label": "Arithmetic and Geometric Recursion",
-    "section": "Arithmetic and Geometric Recursion",
+    "label": "Recorrência Aritmética e Geométrica",
+    "section": "Recursão Aritmética e Geométrica",
     "subgoals": [
-      "Recognise additive recursion",
-      "Recognise multiplicative recursion"
+      "Reconhecer recorrência aditiva",
+      "Reconhecer recorrência multiplicativa"
     ]
   },
   {
-    "label": "Closed Forms",
-    "section": "Closed Forms",
+    "label": "Formas Fechadas",
+    "section": "Formas Fechadas",
     "subgoals": [
-      "Find a closed form for a simple recurrence",
-      "Use a closed form to jump to a later term"
+      "Encontrar uma forma fechada para uma recorrência simples",
+      "Usar uma forma fechada para saltar para um termo posterior"
     ]
   }
 ]

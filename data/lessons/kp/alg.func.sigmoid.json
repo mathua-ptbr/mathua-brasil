@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the sigmoid formula",
-      "Identify its range",
-      "Read the S shape"
+      "Escrever a fórmula da sigmoide",
+      "Identificar sua imagem",
+      "Reconhecer o formato em S"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties of the sigmoid function",
+    "label": "Propriedades",
+    "section": "Propriedades da função sigmoide",
     "subgoals": [
-      "Bound the output between 0 and 1",
-      "Find the midpoint",
-      "Use it as an activation"
+      "Limitar a saída entre 0 e 1",
+      "Encontrar o ponto médio",
+      "Usá-la como ativação"
     ]
   },
   {
-    "label": "Derivative",
-    "section": "Derivative of the sigmoid function",
+    "label": "Derivada",
+    "section": "Derivada da função sigmoide",
     "subgoals": [
-      "Compute the derivative",
-      "Express it via the function itself",
-      "Apply in backpropagation"
+      "Calcular a derivada",
+      "Expressá-la por meio da própria função",
+      "Aplicar na retropropagação"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "alg.log.properties",
-  "setup": "You are simplifying log base [[base]] of ([[a]] × [[b]]).",
+  "setup": "Você está simplificando o log de base [[base]] de ([[a]] × [[b]]).",
   "steps": [
     {
       "fact": "a",
-      "say": "The rule that helps is that the log of a product splits into the sum of the logs — which holds because multiplying the two arguments multiplies the two powers behind them."
+      "say": "A regra que ajuda é que o log de um produto se separa na soma dos logs — o que vale porque multiplicar os dois argumentos multiplica as duas potências por trás deles."
     },
     {
       "fact": "b",
-      "say": "So it becomes log base [[base]] of [[a]] plus log base [[base]] of [[b]]."
+      "say": "Então isso se torna log de base [[base]] de [[a]] mais log de base [[base]] de [[b]]."
     }
   ],
-  "answer": "So it simplifies to the sum of the two logarithms."
+  "answer": "Portanto, simplifica-se para a soma dos dois logaritmos."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "State Vieta's formulas",
-      "Connect roots to coefficients",
-      "Prepare to apply"
+      "Enunciar as relações de Girard",
+      "Relacionar raízes e coeficientes",
+      "Preparar para aplicar"
     ]
   },
   {
-    "label": "Quadratic case",
-    "section": "Quadratic case",
+    "label": "Caso quadrático",
+    "section": "Caso quadrático",
     "subgoals": [
-      "Sum the roots",
-      "Multiply the roots",
-      "Use them to factor"
+      "Somar as raízes",
+      "Multiplicar as raízes",
+      "Usá-las para fatorar"
     ]
   },
   {
-    "label": "General form",
-    "section": "General form",
+    "label": "Forma geral",
+    "section": "Forma geral",
     "subgoals": [
-      "Write the general relations",
-      "Apply to higher degrees",
-      "Verify with examples"
+      "Escrever as relações gerais",
+      "Aplicar a graus maiores",
+      "Verificar com exemplos"
     ]
   }
 ]

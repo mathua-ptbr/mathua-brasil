@@ -1,80 +1,80 @@
-> Content sourced from [Algebrica](https://algebrica.org/binomial-equations/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/binomial-equations/), CC BY-NC 4.0
 
-## What are binomial equations
+## O que são equações binomiais
 
-Binomial equations are a specific type of algebraic [equations](<../equations>) that involve only two terms, typically expressed in the form:
+Equações binomiais são um tipo específico de [equações](<../equations>) algébricas que envolvem apenas dois termos, normalmente expressas na forma:
 
 \[ax^n + b = 0\]
 
-  * \(a\) and \(b\) are constants.
-  * \(x\) is a variable raised to a power of \(n\), where \(n\) is a positive [integer](<../integers/>).
+  * \(a\) e \(b\) são constantes.
+  * \(x\) é uma variável elevada a uma potência \(n\), em que \(n\) é um [número inteiro](<../integers/>) positivo.
 
 
-##### Different strategies exist to solve these equations based on the value of \( n \). When \( n \) is an odd integer, the equation typically has a unique real solution. If \( n \) is even, the presence of real solutions depends on the sign of the right-hand side: for example, the equation has no real solutions if it requires taking an even root of a negative number. In more advanced contexts, solutions may also include complex numbers, especially when working with negative or non-real results.
+##### Existem diferentes estratégias para resolver essas equações, dependendo do valor de \( n \). Quando \( n \) é um número inteiro ímpar, a equação geralmente tem uma única solução real. Se \( n \) for par, a existência de soluções reais depende do sinal do lado direito: por exemplo, a equação não tem soluções reais se for necessário extrair uma raiz de índice par de um número negativo. Em contextos mais avançados, as soluções também podem incluir números complexos, especialmente quando se trabalha com resultados negativos ou não reais.
 
-## Equations with a degree less than two
+## Equações com grau menor que dois
 
-If the value of \(n\) equals 1, the given equation reduces to a simple [linear equation](<../linear-equations>) in the form of \(ax + b = 0\) that can be solved by isolating the variable \(x\) and finding its corresponding value.
+Se o valor de \(n\) for igual a 1, a equação dada se reduz a uma simples [equação do 1º grau](<../linear-equations>) na forma \(ax + b = 0\), que pode ser resolvida isolando a variável \(x\) e encontrando o valor correspondente.
 
 \[ax+b= 0 \quad \rightarrow \quad x = \frac{-b}{a} \]
 
-If the value of \(n\) equals 2, the given equation reduces to a [quadratic equation](<../quadratic-equations>) in the form of \(ax^2 + b = 0\) that can be solved using the [quadratic formula](<../quadratic-formula>) or in a more straightforward calculating the square root of the term \(\large{\frac{-b}{a}}\):
+Se o valor de \(n\) for igual a 2, a equação dada se reduz a uma [equação do 2º grau](<../quadratic-equations>) na forma \(ax^2 + b = 0\), que pode ser resolvida usando a [fórmula de Bhaskara](<../quadratic-formula>) ou, de modo mais direto, calculando a raiz quadrada do termo \(\large{\frac{-b}{a}}\):
 
 \[x = \pm \sqrt{\frac{-b}{a}} \]
 
-##### This formula yields real solutions only when \( -\dfrac{b}{a} \geq 0 \). Otherwise, the equation has [complex solutions](<../quadratic-equations-with-complex-solutions/>).
+##### Essa fórmula fornece soluções reais apenas quando \( -\dfrac{b}{a} \geq 0 \). Caso contrário, a equação tem [soluções complexas](<../quadratic-equations-with-complex-solutions/>).
 
-## Equations with a degree greater the than two
+## Equações com grau maior que dois
 
-If \(n\) is greater than 2, we are dealing with a relatively simple case of an equation with a degree higher than two. Generally, such [equations](<../equations>) can be solved by calculating the nth root of the value \(\large{\frac{-b}{a}}\) while considering two two distinct cases, depending on whether \(n\) os even or \(n\) odd:
+Se \(n\) for maior que 2, estamos lidando com um caso relativamente simples de uma equação com grau maior que dois. Em geral, tais [equações](<../equations>) podem ser resolvidas calculando a raiz de índice n do valor \(\large{\frac{-b}{a}}\), considerando dois casos distintos, dependendo de \(n\) ser par ou \(n\) ser ímpar:
 
-When \(n\) is even and \(\large{\frac{-b}{a}}\) is positive, we have two distinct solutions, or a single solution if \(\large{\frac{-b}{a}}\) equals 0 in the form:
+Quando \(n\) é par e \(\large{\frac{-b}{a}}\) é positivo, temos duas soluções distintas, ou uma única solução se \(\large{\frac{-b}{a}}\) for igual a 0, na forma:
 
 \[x = \pm \sqrt[\Large{n}]{\frac{-b}{a}} \]
 
-When \(n\) is even and \(\large{\frac{-b}{a}}\) is negative, the equation has no solutions in the [real number](<../types-of-numbers>) field.
+Quando \(n\) é par e \(\large{\frac{-b}{a}}\) é negativo, a equação não tem soluções no conjunto dos [números reais](<../types-of-numbers>).
 
 
-When \(n\) is odd, there is always a single solution in the form:
+Quando \(n\) é ímpar, há sempre uma única solução na forma:
 
 \[x = \sqrt[\Large{n}]{\frac{-b}{a}} \]
 
-In fact, the nth [root](<../roots>) of a negative number is feasible only when the root’s index is odd. This arithmetic operation is mathematically valid and can be executed using the same methodology as real positive numbers. The result of extracting the nth root of a negative number is also negative, except when the index is an even number. In such cases, there is no real solution.
+De fato, a [raiz](<../roots>) de índice n de um número negativo só é possível quando o índice da raiz é ímpar. Essa operação aritmética é matematicamente válida e pode ser executada usando a mesma metodologia dos números reais positivos. O resultado da extração da raiz de índice n de um número negativo também é negativo, exceto quando o índice é um número par. Nesses casos, não há solução real.
 
-## Example 1
+## Exemplo 1
 
-Solve the binomial equation \(x^3-27 = 0\).
+Resolva a equação binomial \(x^3-27 = 0\).
 
-We have:
+Temos:
 
 \begin{align*} x^3 &= 27 \\\\[0.6em] x &= \sqrt[\Large{3}]{27} x & = 3 \end{align*}
 
-##### In this case, \(n\) is odd, and the number under the root is positive, so the equation admits a single real solution.
+##### Nesse caso, \(n\) é ímpar e o número sob a raiz é positivo, então a equação admite uma única solução real.
 
-The solution to the equation is: \[x = 3 \]
+A solução da equação é: \[x = 3 \]
 
-## Example 2
+## Exemplo 2
 
-Solve the binomial equation \(x^3 + 8 = 0\).
+Resolva a equação binomial \(x^3 + 8 = 0\).
 
-We have:
+Temos:
 
 \begin{align*} x^3 &= -8 \\\\[0.6em] x &= \sqrt[\large{3}]{-8} \end{align*}
 
-In this case, \(n\) is odd, and the number under the root is negative, so the equation admits a single real solution.
+Nesse caso, \(n\) é ímpar e o número sob a raiz é negativo, então a equação admite uma única solução real.
 
-The solution to the equation is: \[x= -2\]
+A solução da equação é: \[x= -2\]
 
-## Example 3
+## Exemplo 3
 
-Solve the binomial equation \(x^4 +5 = 0\).
+Resolva a equação binomial \(x^4 +5 = 0\).
 
-We have:
+Temos:
 
 \begin{align*} x^4 &= -5 \\\\[0.6em] x &= \sqrt[\large{4}]{-5} \end{align*}
 
-In this case, \(n\) is even, and the number under the root is negative, so the equation does not admit real solutions.
+Nesse caso, \(n\) é par e o número sob a raiz é negativo, então a equação não admite soluções reais.
 
-The solution to the equation is: \[\nexists x \in \mathbb{R}\]
+A solução da equação é: \[\nexists x \in \mathbb{R}\]
 
-##### Indeed, the examples presented are merely generic illustrations of easily solvable equations. In practice, it is possible to encounter instances where complex [polynomial equations](<../polynomial-equations/>) may be reduced to binomial equations, which, as demonstrated, can be resolved using straightforward methods
+##### De fato, os exemplos apresentados são apenas ilustrações genéricas de equações facilmente solucionáveis. Na prática, é possível encontrar casos em que [equações polinomiais](<../polynomial-equations/>) complexas podem ser reduzidas a equações binomiais, que, como demonstrado, podem ser resolvidas usando métodos diretos

@@ -1,15 +1,15 @@
 {
   "concept": "alg.exp.graph",
-  "setup": "The function is f(x) = [[a]]·[[b]]^x, evaluated at x = [[x]].",
+  "setup": "A função é f(x) = [[a]]·[[b]]^x, calculada em x = [[x]].",
   "steps": [
     {
       "fact": "b",
-      "say": "Raise the base [[b]] to the power [[x]]."
+      "say": "Eleve a base [[b]] à potência [[x]]."
     },
     {
       "fact": "a",
-      "say": "Multiply that power by the leading coefficient [[a]]."
+      "say": "Multiplique essa potência pelo coeficiente principal [[a]]."
     }
   ],
-  "answer": "So f([[x]]) = [[answer]]."
+  "answer": "Portanto, f([[x]]) = [[answer]]."
 }

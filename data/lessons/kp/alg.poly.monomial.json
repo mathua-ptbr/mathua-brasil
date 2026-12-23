@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Identify a monomial",
-      "Recognize its coefficient",
-      "Recognize its variables"
+      "Identificar um monômio",
+      "Reconhecer seu coeficiente",
+      "Reconhecer suas variáveis"
     ]
   },
   {
-    "label": "Non-negative exponents",
-    "section": "Why exponents in a monomial must be non-negative integers",
+    "label": "Expoentes não negativos",
+    "section": "Por que os expoentes de um monômio devem ser inteiros não negativos",
     "subgoals": [
-      "Explain the exponent restriction",
-      "Spot invalid monomials",
-      "Keep the definition clean"
+      "Explicar a restrição dos expoentes",
+      "Identificar monômios inválidos",
+      "Manter a definição precisa"
     ]
   },
   {
-    "label": "Degree of a monomial",
-    "section": "Degree of a monomial",
+    "label": "Grau de um monômio",
+    "section": "Grau de um monômio",
     "subgoals": [
-      "Sum the exponents",
-      "State the degree",
-      "Classify monomials"
+      "Somar os expoentes",
+      "Indicar o grau",
+      "Classificar monômios"
     ]
   }
 ]

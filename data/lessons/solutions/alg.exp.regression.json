@@ -1,19 +1,19 @@
 {
   "concept": "alg.exp.regression",
-  "setup": "The regression has the form \\(y = a b^{x}\\).",
+  "setup": "A regressão tem a forma \\(y = a b^{x}\\).",
   "steps": [
     {
       "fact": "a",
-      "say": "The value at \\(x = 0\\) is [[y0]], so \\(a = [[a]]\\)."
+      "say": "O valor em \\(x = 0\\) é [[y0]], então \\(a = [[a]]\\)."
     },
     {
       "fact": "b",
-      "say": "Consecutive values have the constant ratio \\(b = [[b]]\\)."
+      "say": "Valores consecutivos têm a razão constante \\(b = [[b]]\\)."
     },
     {
       "fact": "y4",
-      "say": "At \\(x = 4\\) the model predicts [[y4]]."
+      "say": "Em \\(x = 4\\), o modelo prevê [[y4]]."
     }
   ],
-  "answer": "The fitted model is \\(y = [[a]] \\cdot [[b]]^{x}\\), which predicts [[y4]] at \\(x = 4\\)."
+  "answer": "O modelo ajustado é \\(y = [[a]] \\cdot [[b]]^{x}\\), que prevê [[y4]] em \\(x = 4\\)."
 }

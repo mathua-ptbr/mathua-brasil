@@ -1,7 +1,7 @@
 [
   {
     "label": "Definition",
-    "section": "Definition",
+    "section": "Definição",
     "subgoals": [
       "Differentiate x^n to n*x^(n-1)",
       "Differentiate 5x^3 to 15x^2",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Degree of a polynomial",
-    "section": "Degree of a polynomial",
+    "section": "Grau de um polinômio",
     "subgoals": [
       "Read the degree off the top exponent",
       "Contrast x^3 vs x^3+2x leading terms",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Interpolation and degree of a polynomial",
-    "section": "Interpolation and degree of a polynomial",
+    "section": "Interpolação e grau de um polinômio",
     "subgoals": [
       "Fit degree <= n through n+1 points",
       "Count roots against degree",

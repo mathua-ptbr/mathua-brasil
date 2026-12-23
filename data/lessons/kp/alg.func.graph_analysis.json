@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Sketch the graph",
-      "Identify key features",
-      "Prepare to analyze"
+      "Esboçar o gráfico",
+      "Identificar características principais",
+      "Preparar para analisar"
     ]
   },
   {
-    "label": "Domain",
-    "section": "Domain",
+    "label": "Domínio",
+    "section": "Domínio",
     "subgoals": [
-      "Read the x-extent from the graph",
-      "State the domain",
-      "Note discontinuities"
+      "Ler a extensão em x no gráfico",
+      "Determinar o domínio",
+      "Observar descontinuidades"
     ]
   },
   {
-    "label": "Symmetry and intercepts",
-    "section": "Symmetry",
+    "label": "Simetria e interseções",
+    "section": "Simetria",
     "subgoals": [
-      "Check for symmetry",
-      "Find x-intercepts",
-      "Find the y-intercept"
+      "Verificar simetria",
+      "Encontrar as interseções com o eixo x",
+      "Encontrar a interseção com o eixo y"
     ]
   }
 ]

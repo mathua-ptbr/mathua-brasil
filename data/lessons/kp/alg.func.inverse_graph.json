@@ -1,29 +1,29 @@
 [
   {
-    "label": "Swapping the coordinates",
-    "section": "Swapping the coordinates",
+    "label": "Trocando as coordenadas",
+    "section": "Trocando as coordenadas",
     "subgoals": [
-      "Turn a point on f into a point on its inverse",
-      "Read f-inverse of an output as the original input",
-      "Recognise points that lie on the diagonal"
+      "Transformar um ponto de f em um ponto de sua inversa",
+      "Ler f-inversa de uma saída como a entrada original",
+      "Reconhecer pontos que estão sobre a diagonal"
     ]
   },
   {
-    "label": "Reading the inverse backwards",
-    "section": "Reading the inverse backwards",
+    "label": "Lendo a inversa ao contrário",
+    "section": "Lendo a inversa ao contrário",
     "subgoals": [
-      "Reverse the coordinate pair when starting from the inverse",
-      "Exchange the domain and range",
-      "Recover an original function value from an inverse value"
+      "Inverter o par ordenado ao partir da inversa",
+      "Trocar o domínio e a imagem",
+      "Recuperar um valor original da função a partir de um valor da inversa"
     ]
   },
   {
-    "label": "The inverse of a line",
-    "section": "The inverse of a line",
+    "label": "A inversa de uma reta",
+    "section": "A inversa de uma reta",
     "subgoals": [
-      "Write a slope-one line as x plus a shift",
-      "Invert the shift by subtracting it",
-      "Locate the y-intercept of the reflected line"
+      "Escrever uma reta de coeficiente angular um como x mais um deslocamento",
+      "Inverter o deslocamento subtraindo-o",
+      "Localizar a interseção com o eixo y da reta refletida"
     ]
   }
 ]

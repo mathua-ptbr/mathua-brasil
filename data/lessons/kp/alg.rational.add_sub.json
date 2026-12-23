@@ -1,29 +1,29 @@
 [
   {
-    "label": "Build the common denominator",
-    "section": "Build the common denominator",
+    "label": "Construir o denominador comum",
+    "section": "Construir o denominador comum",
     "subgoals": [
-      "Multiply the two denominators",
-      "Find the missing factor for each fraction",
-      "Rewrite each numerator over the common denominator"
+      "Multiplicar os dois denominadores",
+      "Encontrar o fator que falta em cada fração",
+      "Reescrever cada numerador sobre o denominador comum"
     ]
   },
   {
-    "label": "Combine the numerators",
-    "section": "Combine the numerators",
+    "label": "Combinar os numeradores",
+    "section": "Combinar os numeradores",
     "subgoals": [
-      "Keep brackets around the second numerator",
-      "Distribute the subtraction",
-      "Collect like terms"
+      "Manter os parênteses em torno do segundo numerador",
+      "Aplicar a propriedade distributiva na subtração",
+      "Reduzir os termos semelhantes"
     ]
   },
   {
-    "label": "State the restrictions",
-    "section": "State the restrictions",
+    "label": "Enunciar as restrições",
+    "section": "Enunciar as restrições",
     "subgoals": [
-      "Exclude each original denominator's zero",
-      "Keep the restrictions in the answer",
-      "Check at one allowed value"
+      "Excluir o zero de cada denominador original",
+      "Manter as restrições na resposta",
+      "Verificar em um valor permitido"
     ]
   }
 ]

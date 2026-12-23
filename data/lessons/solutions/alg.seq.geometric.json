@@ -1,15 +1,15 @@
 {
   "concept": "alg.seq.geometric",
-  "setup": "The sequence is geometric and you want term [[n]].",
+  "setup": "A sequência é geométrica e você quer o termo [[n]].",
   "steps": [
     {
       "fact": "r",
-      "say": "A geometric sequence multiplies by a constant ratio each step, so the n-th term is the first term multiplied by the ratio taken [[nm1]] times."
+      "say": "Uma progressão geométrica multiplica por uma razão constante a cada passo, então o n-ésimo termo é o primeiro termo multiplicado pela razão [[nm1]] vezes."
     },
     {
       "fact": "an",
-      "say": "That gives [[a1]] × [[r]]^[[nm1]] = [[an]]."
+      "say": "Isso dá [[a1]] × [[r]]^[[nm1]] = [[an]]."
     }
   ],
-  "answer": "So a([[n]]) = [[an]]."
+  "answer": "Portanto, a([[n]]) = [[an]]."
 }

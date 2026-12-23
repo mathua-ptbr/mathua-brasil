@@ -1,32 +1,31 @@
+# Intervalos
 
-# Intervals
+![Reta numérica com notação de intervalos](svg/number-line-intervals.svg)
 
-![Number line with interval notation](svg/number-line-intervals.svg)
+## Definição
 
-## Definition
+Um intervalo é um subconjunto da reta real com a propriedade de que, sempre que dois pontos pertencem a ele, todo ponto situado entre eles também pertence a ele. Mais precisamente, um subconjunto \( I \subseteq \mathbb{R} \) é um intervalo se, e somente se, para todo par de pontos \( a, b \in I \) com \( a < b \), o conjunto \( \{x \in \mathbb{R} : a \leq x \leq b\} \) está inteiramente contido em \( I \). Essa propriedade, conhecida como convexidade na reta real, distingue os intervalos de subconjuntos arbitrários de \( \mathbb{R} \), como conjuntos finitos ou uniões de partes desconexas.
 
-An interval is a subset of the real line with the property that, whenever two points belong to it, every point lying between them also belongs to it. More precisely, a subset \( I \subseteq \mathbb{R} \) is an interval if and only if, for every pair of points \( a, b \in I \) with \( a < b \), the entire set \( \{x \in \mathbb{R} : a \leq x \leq b\} \) is contained in \( I \). This property, known as convexity on the real line, distinguishes intervals from arbitrary subsets of \( \mathbb{R} \) such as finite sets or unions of disconnected pieces.
+Os intervalos estão entre os objetos mais fundamentais da análise matemática. Eles aparecem como domínios de funções, como regiões de integração, como conjuntos nos quais se estudam continuidade e diferenciabilidade e como blocos de construção para descrever subconjuntos mais complexos da reta real.
 
-Intervals are among the most fundamental objects in mathematical analysis. They appear as domains of functions, as regions of integration, as sets on which continuity and differentiability are studied and as the building blocks for describing more complex subsets of the real line.
+Os intervalos são classificados conforme seus extremos sejam incluídos ou excluídos e conforme sejam limitados ou se estendam indefinidamente em uma ou em ambas as direções.
 
-Intervals are classified according to whether their endpoints are included or excluded, and  according to whether they are bounded or extend indefinitely in one or both directions.
+## Intervalos limitados
 
-## Bounded intervals
-
-A bounded interval is one that is contained within a finite portion of the real line, that is, one for which there exist real numbers \( a \) and \( b \) with \( a \leq b \) such that the interval is a subset of \( [a, b] \). The open interval with endpoints \( a \) and \( b \) is the set of all real numbers strictly between \( a \) and \( b \), excluding both endpoints. It is defined as follows:
+Um intervalo limitado é aquele que está contido em uma porção finita da reta real, isto é, aquele para o qual existem números reais \( a \) e \( b \) com \( a \leq b \) tais que o intervalo é um subconjunto de \( [a, b] \). O intervalo aberto com extremos \( a \) e \( b \) é o conjunto de todos os números reais estritamente entre \( a \) e \( b \), excluindo ambos os extremos. Ele é definido da seguinte forma:
 \[
 (a, b) = \{x \in \mathbb{R} : a < x < b\}
 \]
 
 
-The closed interval with endpoints \( a \) and \( b \) is the set of all real numbers between \( a \) and \( b \), including both endpoints. It is defined as follows:
+O intervalo fechado com extremos \( a \) e \( b \) é o conjunto de todos os números reais entre \( a \) e \( b \), incluindo ambos os extremos. Ele é definido da seguinte forma:
 \[
 [a, b] = \{x \in \mathbb{R} : a \leq x \leq b\}
 \]
 
 
-The two half-open intervals with endpoints \( a \) and \( b \) include one endpoint and
-exclude the other. They are defined as follows:
+Os dois intervalos semiabertos com extremos \( a \) e \( b \) incluem um extremo e
+excluem o outro. Eles são definidos da seguinte forma:
 \[
 [a, b) = \{x \in \mathbb{R} : a \leq x < b\}
 \]
@@ -37,15 +36,15 @@ exclude the other. They are defined as follows:
 \]
 
 
-A degenerate interval is the special case \( [a, a] = \\{a\\} \), which contains exactly one point. It satisfies the definition of an interval vacuously, since there are no two distinct points between which additional points could be required.
+Um intervalo degenerado é o caso especial \( [a, a] = \\{a\\} \), que contém exatamente um ponto. Ele satisfaz a definição de intervalo de forma vazia, pois não existem dois pontos distintos entre os quais pontos adicionais poderiam ser exigidos.
 
-## Unbounded intervals
+## Intervalos ilimitados
 
-An unbounded interval extends indefinitely in at least one direction. Since infinity is not
-a real number, the symbols \( +\infty \) and \( -\infty \) are used purely as notational
-conventions to indicate that the interval has no finite bound in the corresponding direction.
-Consequently, the endpoints \( +\infty \) and \( -\infty \) are always excluded, and
-the corresponding bracket is always a parenthesis. The four unbounded intervals are defined as follows.
+Um intervalo ilimitado se estende indefinidamente em pelo menos uma direção. Como o infinito não é
+um número real, os símbolos \( +\infty \) e \( -\infty \) são usados puramente como convenções
+notacionais para indicar que o intervalo não tem limite finito na direção correspondente.
+Consequentemente, os extremos \( +\infty \) e \( -\infty \) são sempre excluídos, e
+o colchete correspondente é sempre um parêntese. Os quatro intervalos ilimitados são definidos da seguinte forma.
 \[
 [a, +\infty) = \{x \in \mathbb{R} : x \geq a\}
 \]
@@ -66,70 +65,70 @@ the corresponding bracket is always a parenthesis. The four unbounded intervals 
 \]
 
 
-Finally, the entire real line is itself an interval, denoted \( (-\infty, +\infty) = \mathbb{R} \), which contains every real number and has no restriction of any kind.
+Por fim, a própria reta real é um intervalo, denotado \( (-\infty, +\infty) = \mathbb{R} \), que contém todos os números reais e não tem restrição de qualquer tipo.
 
-## Operations on intervals
+## Operações com intervalos
 
-Given two intervals, one may form new sets by combining them through the standard
-set-theoretic operations of intersection and union. The intersection \( I \cap J \) is the set of all points belonging to both intervals simultaneously. The intersection of two intervals is always an interval, possibly empty or degenerate. Consider for example \( I = (1, 5) \) and \( J = (3, 7) \). The values belonging to both are precisely those in \( (3, 5) \).
-
-
-The third row shows the intersection \( (3, 5) \), which is the portion shared by both
-intervals.
+Dados dois intervalos, pode-se formar novos conjuntos combinando-os por meio das operações
+conjuntistas usuais de interseção e união. A interseção \( I \cap J \) é o conjunto de todos os pontos que pertencem simultaneamente aos dois intervalos. A interseção de dois intervalos é sempre um intervalo, possivelmente vazio ou degenerado. Considere, por exemplo, \( I = (1, 5) \) e \( J = (3, 7) \). Os valores que pertencem a ambos são precisamente os de \( (3, 5) \).
 
 
-The union \( I \cup J \) is the set of all points belonging to at least one of the two
-intervals. Unlike intersection, the union of two intervals is not always an interval: it is
-an interval if and only if the two intervals overlap or share an endpoint. Consider the same
-example, \( I = (1, 5) \) and \( J = (3, 7) \). Since the two intervals overlap, their
-union is the interval \( (1, 7) \).
+A terceira linha mostra a interseção \( (3, 5) \), que é a porção compartilhada pelos dois
+intervalos.
 
 
-The third row shows the union \( (1, 7) \). By contrast, the union \( (1, 3) \cup (5, 7) \)
-is not an interval, because the points between 3 and 5 belong to neither set.
-## Intervals and neighborhoods
+A união \( I \cup J \) é o conjunto de todos os pontos que pertencem a pelo menos um dos dois
+intervalos. Diferentemente da interseção, a união de dois intervalos nem sempre é um intervalo: ela é
+um intervalo se, e somente se, os dois intervalos se sobrepõem ou compartilham um extremo. Considere o mesmo
+exemplo, \( I = (1, 5) \) e \( J = (3, 7) \). Como os dois intervalos se sobrepõem, sua
+união é o intervalo \( (1, 7) \).
 
-A concept closely related to intervals and central to mathematical analysis is that of a
-neighborhood of a point. Given a point \( x_0 \in \mathbb{R} \) and a real number
-\( \varepsilon > 0 \), the open interval:
+
+A terceira linha mostra a união \( (1, 7) \). Em contrapartida, a união \( (1, 3) \cup (5, 7) \)
+não é um intervalo, porque os pontos entre 3 e 5 não pertencem a nenhum dos dois conjuntos.
+## Intervalos e vizinhanças
+
+Um conceito intimamente relacionado aos intervalos e central na análise matemática é o de
+vizinhança de um ponto. Dado um ponto \( x_0 \in \mathbb{R} \) e um número real
+\( \varepsilon > 0 \), o intervalo aberto:
 
 \[
 (x_0 - \varepsilon,\\, x_0 + \varepsilon)
 \]
 
-is called the \( \varepsilon \)-neighborhood of \( x_0 \), or simply a neighborhood of
-\( x_0 \). It consists of all points whose distance from \( x_0 \) is strictly less than
-\( \varepsilon \), that is, all \( x \) satisfying \( |x-x_0| < \varepsilon \),
-where \( |\cdot| \) denotes the absolute value.
+é chamado de \( \varepsilon \)-vizinhança de \( x_0 \), ou simplesmente uma vizinhança de
+\( x_0 \). Ele consiste em todos os pontos cuja distância a \( x_0 \) é estritamente menor que
+\( \varepsilon \), isto é, todos os \( x \) que satisfazem \( |x-x_0| < \varepsilon \),
+em que \( |\cdot| \) denota o valor absoluto.
 
 
-Neighborhoods provide the language in which the definitions of limit, continuity, and differentiability are naturally expressed. A function \( f \) is continuous at \( x_0 \) if for every neighborhood of \( f(x_0) \) there exists a neighborhood of \( x_0 \) whose image under \( f \) is contained in the former. This formulation is equivalent to the classical \( \varepsilon \)-\( \delta \) definition and makes the role of intervals explicit.
+As vizinhanças fornecem a linguagem na qual as definições de limite, continuidade e diferenciabilidade são naturalmente expressas. Uma função \( f \) é contínua em \( x_0 \) se, para toda vizinhança de \( f(x_0) \), existe uma vizinhança de \( x_0 \) cuja imagem por \( f \) está contida na primeira. Essa formulação é equivalente à definição clássica \( \varepsilon \)-\( \delta \) e torna explícito o papel dos intervalos.
 
-A point \( x_0 \) is said to be interior to a set \( S \subseteq \mathbb{R} \) if some neighborhood of \( x_0 \) is entirely contained in \( S \). Every point of an open interval is interior to it, which is one reason open intervals play a privileged role in analysis. By contrast, the endpoints of a closed interval are not interior points: every
-neighborhood of an endpoint contains points outside the interval.
+Diz-se que um ponto \( x_0 \) é interior a um conjunto \( S \subseteq \mathbb{R} \) se alguma vizinhança de \( x_0 \) está inteiramente contida em \( S \). Todo ponto de um intervalo aberto é interior a ele, o que é uma das razões pelas quais os intervalos abertos desempenham um papel privilegiado na análise. Em contrapartida, os extremos de um intervalo fechado não são pontos interiores: toda
+vizinhança de um extremo contém pontos fora do intervalo.
 
-## Length of an interval
+## Comprimento de um intervalo
 
-The length of a bounded interval with endpoints \( a \) and \( b \) is defined as \( b - a \), regardless of whether the endpoints are included or excluded. That is, the four intervals \( (a, b) \), \( [a, b) \), \( (a, b] \), and \( [a, b] \) all have the same length, given by the following expression.
+O comprimento de um intervalo limitado com extremos \( a \) e \( b \) é definido como \( b - a \), independentemente de os extremos serem incluídos ou excluídos. Isto é, os quatro intervalos \( (a, b) \), \( [a, b) \), \( (a, b] \) e \( [a, b] \) têm todos o mesmo comprimento, dado pela seguinte expressão.
 
 \[
 \ell(I) = b-a
 \]
 
-This reflects the fact that a single point has no extent: adding or removing a finite number of points from an interval does not alter its length. A degenerate interval \( [a, a] \) has length \( \ell([a,a]) = 0 \), consistently with this observation. Unbounded intervals have infinite length, in the sense that for every \( M > 0 \) there exist points in the
-interval whose distance exceeds \( M \), so no finite value can be assigned as their length.
+Isso reflete o fato de que um único ponto não tem extensão: acrescentar ou remover um número finito de pontos de um intervalo não altera seu comprimento. Um intervalo degenerado \( [a, a] \) tem comprimento \( \ell([a,a]) = 0 \), de forma consistente com essa observação. Intervalos ilimitados têm comprimento infinito, no sentido de que, para todo \( M > 0 \), existem pontos no
+intervalo cuja distância excede \( M \), de modo que nenhum valor finito pode ser atribuído como seu comprimento.
 
-This notion of length is the starting point for the theory of measure on the real line, which assigns a generalized notion of size to arbitrary subsets of \( \mathbb{R} \). The measure of an interval \( [a, b] \) coincides with its length \( b - a \), and the extension of this assignment to more complex sets, through the notion of outer measure and measurability, forms the foundation of the Lebesgue integral.
+Essa noção de comprimento é o ponto de partida para a teoria da medida na reta real, que atribui uma noção generalizada de tamanho a subconjuntos arbitrários de \( \mathbb{R} \). A medida de um intervalo \( [a, b] \) coincide com seu comprimento \( b - a \), e a extensão dessa atribuição a conjuntos mais complexos, por meio da noção de medida exterior e mensurabilidade, constitui a base da integral de Lebesgue.
 
-## Characterization of intervals
+## Caracterização dos intervalos
 
-A subset of the real line is said to be connected if it cannot be written as the union of
-two disjoint non-empty open sets. The following theorem provides a complete characterization
-of intervals in terms of this property. A subset \( S \subseteq \mathbb{R} \) is an interval if and only if it is connected.
+Diz-se que um subconjunto da reta real é conexo se não puder ser escrito como a união de
+dois conjuntos abertos disjuntos não vazios. O teorema a seguir fornece uma caracterização completa
+dos intervalos em termos dessa propriedade. Um subconjunto \( S \subseteq \mathbb{R} \) é um intervalo se, e somente se, é conexo.
 
-This result makes precise the intuitive idea that an interval is a portion of the real line
-with no gaps. The condition of connectedness rules out sets such as \( (1, 2) \cup (3, 4) \),
-which fail to be intervals precisely because they can be separated into two disjoint open pieces.
+Esse resultado torna precisa a ideia intuitiva de que um intervalo é uma porção da reta real
+sem lacunas. A condição de conexidade exclui conjuntos como \( (1, 2) \cup (3, 4) \),
+que deixam de ser intervalos precisamente porque podem ser separados em duas partes abertas disjuntas.
 
 
-> The two intervals occupy separate, non-overlapping portions of the real line and cannot be joined into a single connected piece, which confirms that their union is not an interval.
+> Os dois intervalos ocupam porções separadas e não sobrepostas da reta real e não podem ser unidos em uma única parte conexa, o que confirma que sua união não é um intervalo.

@@ -1,86 +1,86 @@
-> Content sourced from [Algebrica](https://algebrica.org/trinomial-equations/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/trinomial-equations/), CC BY-NC 4.0
 
-## What are trinomial equations
+## O que são equações trinômias
 
-Trinomial equations are a specific type of [polynomial equation](<../polynomial-equations/>) that consist of three terms involving constants and [powers](<../powers>) of a variable.
+Equações trinômias são um tipo específico de [equação polinomial](<../polynomial-equations/>) que consiste em três termos envolvendo constantes e [potências](<../powers>) de uma variável.
 
 \[ax^{2n} + bx^{n} + c = 0 \]
 
-This form is especially useful because it allows for substitution strategies such as setting \(x^n = y\) to transform the equation into a standard quadratic.
+Essa forma é especialmente útil porque permite estratégias de substituição, como definir \(x^n = y\) para transformar a equação em uma equação do 2º grau padrão.
 
-  * \( a \), \( b \), and \( c \) are numerical coefficients.
-  * \( x \) is the unknown variable.
+  * \( a \), \( b \) e \( c \) são coeficientes numéricos.
+  * \( x \) é a incógnita.
 
 
-It is worth noting that if \( n = 1 \), the equation becomes a [quadratic equation](<../quadratic-equations>), often written in the form:
+Vale observar que, se \( n = 1 \), a equação se torna uma [equação do 2º grau](<../quadratic-equations>), frequentemente escrita na forma:
 
 \[ax^2 + bx + c = 0 \]
 
-## How to solve trinomial equations
+## Como resolver equações trinômias
 
-A general set of steps can be followed to solve a trinomial equation of the form \( ax^{2n} + bx^n + c = 0 \). The first step is to make a substitution that transforms the equation into a quadratic equation in \( y \), which is easier to solve. For example, we let:
+Um conjunto geral de passos pode ser seguido para resolver uma equação trinômia da forma \( ax^{2n} + bx^n + c = 0 \). O primeiro passo é fazer uma substituição que transforma a equação em uma equação do 2º grau em \( y \), que é mais fácil de resolver. Por exemplo, fazemos:
 
 \[x^n = y \]
 
-and obtain:
+e obtemos:
 
 \[ay^2 + by + c = 0 \]
 
-We can use techniques such as [factoring](<../factoring-quadratic-equations>), [completing the square](<../completing-the-square>), or the [quadratic formula](<../quadratic-formula>) to solve the resulting quadratic equation in \( y \). Once we find the solutions for \( y \), we substitute them back using the original substitution \( y = x^n \) to determine the corresponding values of \( x \). In short:
+Podemos usar técnicas como [fatoração](<../factoring-quadratic-equations>), [completar o quadrado](<../completing-the-square>) ou a [fórmula de Bhaskara](<../quadratic-formula>) para resolver a equação do 2º grau resultante em \( y \). Depois de encontrar as soluções para \( y \), substituímos de volta usando a substituição original \( y = x^n \) para determinar os valores correspondentes de \( x \). Em resumo:
 
-  * Let \( y = x^n \), so the equation becomes \( ay^2 + by + c = 0 \).
+  * Faça \( y = x^n \), de modo que a equação se torne \( ay^2 + by + c = 0 \).
 
-  * Solve the quadratic equation in \( y \).
+  * Resolva a equação do 2º grau em \( y \).
 
-  * For each solution \( y_i \), solve \( x^n = y_i \) to find the corresponding \( x \)-values.
+  * Para cada solução \( y_i \), resolva \( x^n = y_i \) para encontrar os valores correspondentes de \( x \).
 
-  * Check all solutions in the original equation to ensure they are valid.
+  * Verifique todas as soluções na equação original para garantir que sejam válidas.
 
 
-##### It is important to verify each solution by substituting it into the original equation to ensure its validity. The process may seem complex, but it’s actually practical and straightforward to implement.
+##### É importante verificar cada solução substituindo-a na equação original para garantir sua validade. O processo pode parecer complexo, mas na prática é simples e direto de implementar.
 
-When solving equations through substitution, extra solutions, called extraneous solutions, can sometimes appear. These might satisfy the transformed equation but not the original one. By substituting each solution back into the original equation, we ensure that it truly works and doesn’t violate any implicit conditions.
+Ao resolver equações por substituição, soluções extras, chamadas de soluções estranhas, podem às vezes aparecer. Elas podem satisfazer a equação transformada, mas não a original. Ao substituir cada solução de volta na equação original, garantimos que ela realmente funciona e não viola nenhuma condição implícita.
 
-## Example
+## Exemplo
 
-Solve the equation \(3x^4-7x^2 + 2 = 0\).
+Resolva a equação \(3x^4-7x^2 + 2 = 0\).
 
-Let’s substitute \(y = x^2\) to transform the equation into a quadratic equation:
+Vamos substituir \(y = x^2\) para transformar a equação em uma equação do 2º grau:
 
 \[3y^2-7y + 2 = 0\]
 
 
-We can use the [quadratic formula](<../quadratic-formula>) to find the value of \(y\). We obtain:
+Podemos usar a [fórmula de Bhaskara](<../quadratic-formula>) para encontrar o valor de \(y\). Obtemos:
 
 \begin{align*} y &= \frac{{-(-7) \pm \sqrt{{(-7)^2-4 \cdot 3 \cdot 2}}}}{{2 \cdot 3}} \\\\[0.6em] &= \frac{{7 \pm \sqrt{{49-24}}}}{6} \\\\[0.6em] &= \frac{{7 \pm \sqrt{25}}}{6} \\\\[0.6em] &= \frac{{7 \pm 5}}{6} \end{align*}
 
-So, we found:
+Assim, encontramos:
 
 \[y_1 = \frac{12}{6} = 2\] \[y_2 = \frac{2}{6} = \frac{1}{3}\]
 
 
-Once the solution for \(y\) are found, they can be substituted back into the original equation with \(x^2 = y\) to find the corresponding values of \(x\).
+Uma vez encontradas as soluções para \(y\), elas podem ser substituídas de volta na equação original com \(x^2 = y\) para encontrar os valores correspondentes de \(x\).
 
-For \(y = 2\) we have: \[x^2 = 2 \quad \rightarrow \quad x = \pm \sqrt{2} \]
+Para \(y = 2\) temos: \[x^2 = 2 \quad \rightarrow \quad x = \pm \sqrt{2} \]
 
-For \(y = \frac{1}{3}\) we have \[x^2 = \frac{1}{3} \quad \rightarrow \quad \pm \sqrt{\frac{1}{3}} \]
+Para \(y = \frac{1}{3}\) temos \[x^2 = \frac{1}{3} \quad \rightarrow \quad \pm \sqrt{\frac{1}{3}} \]
 
 
-It’s essential to verify that the solutions are correct by substituting them back into the original equation to ensure accuracy. To check if the given values are solutions to the equation \(3x^4-7x^2 + 2 = 0\), we must plug them into the equation and verify if they satisfy it.
+É essencial verificar que as soluções estão corretas substituindo-as de volta na equação original para garantir a precisão. Para verificar se os valores dados são soluções da equação \(3x^4-7x^2 + 2 = 0\), devemos substituí-los na equação e verificar se ela é satisfeita.
 
-For \( x = \sqrt{2} \):
+Para \( x = \sqrt{2} \):
 
 \[3(\sqrt{2})^4-7(\sqrt{2})^2 + 2 = 3 \cdot 2^2-7 \cdot 2 + 2 \] \[= 12 - 14 + 2 = 0 \]
 
 
-For \( x = -\sqrt{2} \): \[3(-\sqrt{2})^4-7(-\sqrt{2})^2 + 2 = 3 \cdot 2^2-7 \cdot 2 + 2 \] \[= 12 - 14 + 2 = 0 \]
+Para \( x = -\sqrt{2} \): \[3(-\sqrt{2})^4-7(-\sqrt{2})^2 + 2 = 3 \cdot 2^2-7 \cdot 2 + 2 \] \[= 12 - 14 + 2 = 0 \]
 
 
-For \( x = \sqrt{\dfrac{1}{3}} \): \[3\left(\sqrt{\frac{1}{3}}\right)^4-7\left(\sqrt{\frac{1}{3}}\right)^2 + 2 = 3 \cdot \left(\frac{1}{3}\right)^2 - 7 \cdot \frac{1}{3} + 2 \] \[= \frac{3}{9}-\frac{7}{3} + 2 = 0 \]
+Para \( x = \sqrt{\dfrac{1}{3}} \): \[3\left(\sqrt{\frac{1}{3}}\right)^4-7\left(\sqrt{\frac{1}{3}}\right)^2 + 2 = 3 \cdot \left(\frac{1}{3}\right)^2 - 7 \cdot \frac{1}{3} + 2 \] \[= \frac{3}{9}-\frac{7}{3} + 2 = 0 \]
 
 
-For \( x = -\sqrt{\dfrac{1}{3}} \): \[3\left(-\sqrt{\frac{1}{3}}\right)^4-7\left(-\sqrt{\frac{1}{3}}\right)^2 + 2 = 3 \cdot \left(\frac{1}{3}\right)^2-7 \cdot \frac{1}{3} + 2 \] \[= \frac{3}{9}- \frac{7}{3} + 2 = 0 \]
+Para \( x = -\sqrt{\dfrac{1}{3}} \): \[3\left(-\sqrt{\frac{1}{3}}\right)^4-7\left(-\sqrt{\frac{1}{3}}\right)^2 + 2 = 3 \cdot \left(\frac{1}{3}\right)^2-7 \cdot \frac{1}{3} + 2 \] \[= \frac{3}{9}- \frac{7}{3} + 2 = 0 \]
 
-All solutions satisfy the original equation.
+Todas as soluções satisfazem a equação original.
 
-The solution to the equation is: \[x = \pm \sqrt{2} \quad \text{and} \quad \pm \sqrt{\frac{1}{3}}\]
+A solução da equação é: \[x = \pm \sqrt{2} \quad \text{e} \quad \pm \sqrt{\frac{1}{3}}\]

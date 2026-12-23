@@ -1,26 +1,26 @@
 [
   {
-    "label": "Where e Comes From",
-    "section": "Where e Comes From",
+    "label": "De onde vem o número e",
+    "section": "De Onde Vem o e",
     "subgoals": [
-      "Describe e as a growth limit",
-      "Approximate e numerically"
+      "Descrever e como um limite de crescimento",
+      "Aproximar e numericamente"
     ]
   },
   {
-    "label": "The Exponential Function",
-    "section": "The Exponential Function",
+    "label": "A função exponencial",
+    "section": "A Função Exponencial",
     "subgoals": [
-      "Evaluate e to a power",
-      "Recognise the graph of e^x"
+      "Calcular e elevado a uma potência",
+      "Reconhecer o gráfico de e^x"
     ]
   },
   {
-    "label": "Natural Logarithms",
-    "section": "Natural Logarithms",
+    "label": "Logaritmos naturais",
+    "section": "Logaritmos Naturais",
     "subgoals": [
-      "Convert between e^x and ln x",
-      "Use ln to solve an exponential equation"
+      "Converter entre e^x e ln x",
+      "Usar ln para resolver uma equação exponencial"
     ]
   }
 ]

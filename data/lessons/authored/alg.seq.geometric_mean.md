@@ -1,27 +1,27 @@
-# Geometric means between terms
+# Médias geométricas entre termos
 
-A geometric mean between two terms keeps a constant ratio rather than a constant difference. Inserting means is a question about equal multiplicative steps, so the arithmetic uses roots and powers.
+Uma média geométrica entre dois termos mantém uma razão constante em vez de uma diferença constante. Inserir meios é uma questão sobre passos multiplicativos iguais, então a aritmética usa raízes e potências.
 
-## One mean between two terms
+## Uma média entre dois termos
 
-A single geometric mean between positive numbers \(a\) and \(c\) is \(\sqrt{ac}\). It is the number that makes the ratio from \(a\) to the mean equal to the ratio from the mean to \(c\).
+Uma única média geométrica entre números positivos \(a\) e \(c\) é \(\sqrt{ac}\). É o número que torna a razão de \(a\) até a média igual à razão da média até \(c\).
 
-For the endpoints 2 and 18, the product is 36 and the square root is 6. The sequence 2, 6, 18 has ratio 3 at each step, so the mean satisfies the defining property.
+Para os extremos 2 e 18, o produto é 36 e a raiz quadrada é 6. A sequência 2, 6, 18 tem razão 3 em cada passo, então a média satisfaz a propriedade que a define.
 
-Both endpoints must be positive for the real geometric mean to exist. A negative product has no real square root, and the geometric mean of a mixed-sign pair is not a real number.
+Ambos os extremos devem ser positivos para que a média geométrica real exista. Um produto negativo não tem raiz quadrada real, e a média geométrica de um par com sinais opostos não é um número real.
 
-## The common ratio
+## A razão comum
 
-When \(k\) means are inserted between \(a\) and \(b\), there are \(k + 1\) equal ratios. The common ratio is the \((k+1)\)-th root of \(b/a\), so \(r = (b/a)^{1/(k+1)}\).
+Quando \(k\) meios são inseridos entre \(a\) e \(b\), há \(k + 1\) razões iguais. A razão comum é a raiz de índice \((k+1)\) de \(b/a\), então \(r = (b/a)^{1/(k+1)}\).
 
-For 2 means between 3 and 81, there are 3 ratios and \(r = (81/3)^{1/3} = 27^{1/3} = 3\). The sequence is 3, 9, 27, 81.
+Para 2 meios entre 3 e 81, há 3 razões e \(r = (81/3)^{1/3} = 27^{1/3} = 3\). A sequência é 3, 9, 27, 81.
 
-The ratio can be below one. Between 81 and 3 the ratio is \(1/3\), and the sequence decreases. The root formula handles that case without a separate rule.
+A razão pode ser menor que um. Entre 81 e 3 a razão é \(1/3\), e a sequência decresce. A fórmula da raiz trata esse caso sem uma regra separada.
 
-## The later means
+## Os meios seguintes
 
-Each mean is the first term multiplied by a power of the ratio. The \(j\)-th mean is \(a r^{j}\), where \(r\) is the common ratio.
+Cada meio é o primeiro termo multiplicado por uma potência da razão. O \(j\)-ésimo meio é \(a r^{j}\), onde \(r\) é a razão comum.
 
-With first term 3 and ratio 3, the second mean is \(3 \times 3^{2} = 27\). The exponent counts the number of multiplicative steps from the first term, not the number of means already written.
+Com primeiro termo 3 e razão 3, o segundo meio é \(3 \times 3^{2} = 27\). O expoente conta o número de passos multiplicativos a partir do primeiro termo, não o número de meios já escritos.
 
-A check is to multiply the ratio through the list and confirm that the last step lands on the final endpoint. If the final term is not reached, the root or the exponent was taken with the wrong count.
+Uma verificação é multiplicar a razão ao longo da lista e confirmar que o último passo chega ao extremo final. Se o termo final não for alcançado, a raiz ou o expoente foi tomado com a contagem errada.

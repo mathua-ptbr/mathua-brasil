@@ -1,231 +1,231 @@
-# The Synthetic Division Method
+# O Método da Divisão Sintética
 
 
-## Introduction
+## Introdução
 
-The synthetic division (or Ruffini's rule) is a method for dividing a polynomial by a binomial of the form \((x - a)\). It is widely used to factorize polynomials and to simplify the resolution of equations of degree higher than two, especially when these cannot be reduced to quadratic equations, monomials, or standard trinomials. When \(a\) is a root of a polynomial \(P(x)\) of degree \(n\) and the binomial \((x - r)\) is a factor of \(P(x)\) we can write:
+A divisão sintética (ou regra de Ruffini) é um método para dividir um polinômio por um binômio da forma \((x - a)\). É amplamente utilizada para fatorar polinômios e simplificar a resolução de equações de grau superior a dois, especialmente quando estas não podem ser reduzidas a equações quadráticas, monômios ou trinômios padrão. Quando \(a\) é uma raiz de um polinômio \(P(x)\) de grau \(n\) e o binômio \((x - r)\) é um fator de \(P(x)\), podemos escrever:
 
 \[
-P(x) = (x - r)\\, Q(x)
+P(x) = (x - r)\ Q(x)
 \]
-where \(Q(x)\) is a polynomial of degree \(n - 1\).
+onde \(Q(x)\) é um polinômio de grau \(n - 1\).
 
-Synthetic division is useful for two reasons:
+A divisão sintética é útil por dois motivos:
 
-+ The method provides a simple way to divide by \((x - r)\), making the factorization of a polynomial almost immediate once a root has been identified.
++ O método fornece uma maneira simples de dividir por \((x - r)\), tornando a fatoração de um polinômio quase imediata assim que uma raiz é identificada.
 
-+ Since each step lowers the degree of the polynomial, higher-degree equations become easier to deal with, and other roots or factors often show up along the way.
++ Como cada passo reduz o grau do polinômio, equações de grau mais alto se tornam mais fáceis de lidar, e outras raízes ou fatores frequentemente aparecem ao longo do caminho.
 
-Although this method is often used in conjunction with the rational root theorem, it is not the only available technique. Depending on how the expression is built, other tools, like special products or factoring methods such as the AC method, can sometimes get you to the factorization more easily or directly.
+Embora esse método seja frequentemente usado em conjunto com o teorema das raízes racionais, ele não é a única técnica disponível. Dependendo de como a expressão é construída, outras ferramentas, como produtos notáveis ou métodos de fatoração como o método AC, às vezes podem levar à fatoração de forma mais fácil ou direta.
 
 
-## Rational root theorem
+## Teorema das raízes racionais
 
-The rational root theorem is used to find the rational roots of a polynomial with integer coefficients, when they exist. Consider a polynomial of the form:
+O teorema das raízes racionais é usado para encontrar as raízes racionais de um polinômio com coeficientes inteiros, quando elas existem. Considere um polinômio da forma:
 
 \[
 P(x) = a_{n}x^{n} + a_{n-1}x^{n-1} + \dotsb + a_{1}x + a_{0}
 \]
 
-where the coefficients \(a_n, a_{n-1}, \dotsc, a_0 \in \mathbb{Z}\) and \(a_n \neq 0\). The rational root theorem states that if \(P(x)\) admits a rational root, then that root can always be written as:
+onde os coeficientes \(a_n, a_{n-1}, \dotsc, a_0 \in \mathbb{Z}\) e \(a_n \neq 0\). O teorema das raízes racionais afirma que, se \(P(x)\) admite uma raiz racional, então essa raiz pode sempre ser escrita como:
 
 \[
 r = \frac{p}{q}
 \]
 
-where \(p\) and \(q\) are coprime integers, \(p\) is a divisor of the constant term \(a_0\) and \(q\) is a divisor of the leading coefficient \(a_n\). Both positive and negative divisors are admitted, since the sign of \(r\) depends on the signs of \(p\) and \(q\). In this way it is possible to reduce the search for rational solutions to a finite list of possible candidates, obtained by combining the divisors of \(a_0\) with those of \(a_n\).
+onde \(p\) e \(q\) são inteiros primos entre si, \(p\) é um divisor do termo constante \(a_0\) e \(q\) é um divisor do coeficiente líder \(a_n\). Tanto divisores positivos quanto negativos são admitidos, pois o sinal de \(r\) depende dos sinais de \(p\) e \(q\). Dessa forma, é possível reduzir a busca por soluções racionais a uma lista finita de candidatos possíveis, obtida combinando os divisores de \(a_0\) com os de \(a_n\).
 
-> Two integers are coprime when their greatest common divisor is 1. It means they share no factor other than 1.
+> Dois inteiros são primos entre si quando seu máximo divisor comum é 1. Isso significa que eles não compartilham nenhum fator além de 1.
 
 
-## Statement of the method
+## Enunciado do método
 
-To illustrate how the method works, consider a polynomial \(P(x)\) of degree \(n\) with real coefficients:
+Para ilustrar como o método funciona, considere um polinômio \(P(x)\) de grau \(n\) com coeficientes reais:
 
 \[
 P(x) = a_{n}x^{n} + a_{n-1}x^{n-1} + \dotsb + a_{1}x + a_{0}
 \]
 
-Dividing \(P(x)\) by a binomial of the form \((x - r)\), with \(r\) real, the result can be written as:
+Dividindo \(P(x)\) por um binômio da forma \((x - r)\), com \(r\) real, o resultado pode ser escrito como:
 
 \[
-P(x) = (x - r)\\, Q(x) + R
+P(x) = (x - r)\ Q(x) + R
 \]
 
-\(Q(x)\), the quotient, is a polynomial of degree \(n - 1\). \(R\) is the remainder (a real constant) and, by the remainder theorem, coincides with the value of \(P\(r\)\). Moreover, if \(r\) is a root of \(P(x)\), the remainder is zero and \((x - r)\) becomes a factor of the polynomial.
+\(Q(x)\), o quociente, é um polinômio de grau \(n - 1\). \(R\) é o resto (uma constante real) e, pelo teorema do resto, coincide com o valor de \(P\(r\)\). Além disso, se \(r\) é uma raiz de \(P(x)\), o resto é zero e \((x - r)\) se torna um fator do polinômio.
 
-The procedure as a whole is fairly mechanical and follows these steps:
+O procedimento como um todo é bastante mecânico e segue estes passos:
 
-+ Write down the coefficients of \(P(x)\) starting from the highest degree, and remember to put a zero whenever a power of \(x\) is missing.
-+ Place the candidate root \(r\) to the left of the row of coefficients.
-+ Bring down the leading coefficient \(a_n\) to the bottom row, where it becomes the leading coefficient of \(Q(x)\).
-+ Multiply the value just written in the bottom row by \(r\), and add the result to the next coefficient in the top row. Write the sum in the bottom row.
-+ Repeat the previous step for each coefficient, moving from left to right.
-+ The last value in the bottom row is the remainder \(R\). The preceding values are the coefficients of \(Q(x)\), arranged in order of decreasing degree.
++ Escreva os coeficientes de \(P(x)\) começando pelo grau mais alto, e lembre-se de colocar um zero sempre que faltar uma potência de \(x\).
++ Coloque a raiz candidata \(r\) à esquerda da linha de coeficientes.
++ Abaixe o coeficiente líder \(a_n\) para a linha de baixo, onde ele se torna o coeficiente líder de \(Q(x)\).
++ Multiplique o valor recém-escrito na linha de baixo por \(r\), e some o resultado ao próximo coeficiente da linha de cima. Escreva a soma na linha de baixo.
++ Repita o passo anterior para cada coeficiente, avançando da esquerda para a direita.
++ O último valor da linha de baixo é o resto \(R\). Os valores anteriores são os coeficientes de \(Q(x)\), organizados em ordem decrescente de grau.
 
-After \(n\) iterations the procedure stops, and you have both the quotient and the remainder. If \(R = 0\), then \(P(x) = (x - r)\\, Q(x)\), and you can apply the same procedure to \(Q(x)\) to find more roots.
+Após \(n\) iterações o procedimento termina, e você tem tanto o quociente quanto o resto. Se \(R = 0\), então \(P(x) = (x - r)\ Q(x)\), e você pode aplicar o mesmo procedimento a \(Q(x)\) para encontrar mais raízes.
 
-> Synthetic division is equivalent to polynomial long division by \((x - r)\) but it works only on the coefficients and skips rewriting the variable at each step. However, the choice of \(r\) is not guaranteed to produce a factor: if \(R \neq 0\), then \(r\) is not a root of \(P(x)\), and \((x - r)\) is not a factor of the polynomial.
+> A divisão sintética é equivalente à divisão longa de polinômios por \((x - r)\), mas opera apenas sobre os coeficientes e evita reescrever a variável a cada passo. No entanto, a escolha de \(r\) não garante que se produza um fator: se \(R \neq 0\), então \(r\) não é uma raiz de \(P(x)\), e \((x - r)\) não é um fator do polinômio.
 
 
-## Example
+## Exemplo
 
-Let us examine a concrete example. Consider the polynomial:
+Vamos examinar um exemplo concreto. Considere o polinômio:
 
 \[
 P(x) = x^3 - 6x^2 + 11x - 6
 \]
 
-We want to identify its rational roots using the rational root theorem. According to the theorem, any rational root must have the form:
+Queremos identificar suas raízes racionais usando o teorema das raízes racionais. De acordo com o teorema, qualquer raiz racional deve ter a forma:
 
 \[
 r = \frac{p}{q}
 \]
 
-where \(p\) divides the constant term \(a_0 = -6\) and \(q\) divides the leading coefficient \(a_3 = 1\). Since the only divisors of 1 are \(\pm 1\), the set of possible rational roots is:
+onde \(p\) divide o termo constante \(a_0 = -6\) e \(q\) divide o coeficiente líder \(a_3 = 1\). Como os únicos divisores de 1 são \(\pm 1\), o conjunto de raízes racionais possíveis é:
 
 \[
-r \in \\{\, \pm 1,\ \pm 2,\ \pm 3,\ \pm 6 \,\\}
+r \in \{\, \pm 1,\ \pm 2,\ \pm 3,\ \pm 6 \,\}
 \]
 
-To determine which of these candidates is an actual root, we evaluate \(P(x)\) at each value. Testing \(x = 1\):
+Para determinar qual desses candidatos é uma raiz de fato, calculamos \(P(x)\) em cada valor. Testando \(x = 1\):
 
 \[
 \begin{align}
-P(1) &= 1^3 - 6 \cdot 1^2 + 11 \cdot 1 - 6 \\\\[6pt]
-     &= 1 - 6 + 11 - 6 \\\\[6pt]
+P(1) &= 1^3 - 6 \cdot 1^2 + 11 \cdot 1 - 6 \\[6pt]
+     &= 1 - 6 + 11 - 6 \\[6pt]
      &= 0
 \end{align}
 \]
 
-Since \(P(1) = 0\), we conclude that \(x = 1\) is a root of the polynomial, and we can therefore apply synthetic division to divide \(P(x)\) by \((x - 1)\).
+Como \(P(1) = 0\), concluímos que \(x = 1\) é uma raiz do polinômio, e portanto podemos aplicar a divisão sintética para dividir \(P(x)\) por \((x - 1)\).
 
-We begin by setting up the table. In the top row we insert the coefficients of \(P(x)\) in order of decreasing degree. If a coefficient of a certain degree were missing, we would write 0 in its place. To the left we place the value of the root, which is 1. The bottom row is initially empty and will be filled during the procedure.
+Começamos montando a tabela. Na linha de cima inserimos os coeficientes de \(P(x)\) em ordem decrescente de grau. Se faltasse o coeficiente de algum grau, escreveríamos 0 em seu lugar. À esquerda colocamos o valor da raiz, que é 1. A linha de baixo está inicialmente vazia e será preenchida durante o procedimento.
 
 \[
 \begin{array}{c|cccc}
-  & 1 & -6 & 11 & -6 \\\\[4pt]
-1 &   &    &    &    \\\\[4pt]
+  & 1 & -6 & 11 & -6 \\[4pt]
+1 &   &    &    &    \\[4pt]
 \hline
   &   &    &    &
 \end{array}
 \]
 
-We bring down the leading coefficient unchanged, placing it as the first entry of the bottom row.
+Abaixamos o coeficiente líder sem alterá-lo, colocando-o como a primeira entrada da linha de baixo.
 
 \[
 \begin{array}{c|cccc}
-  & 1 & -6 & 11 & -6 \\\\[4pt]
-1 &   &    &    &    \\\\[4pt]
+  & 1 & -6 & 11 & -6 \\[4pt]
+1 &   &    &    &    \\[4pt]
 \hline
   & 1 &    &    &
 \end{array}
 \]
 
-Multiply the root by the value just written in the bottom row, and place the product in the middle row above the next coefficient.
+Multiplicamos a raiz pelo valor recém-escrito na linha de baixo, e colocamos o produto na linha do meio, acima do próximo coeficiente.
 
 \[
 \begin{array}{c|cccc}
-  & 1 & -6 & 11 & -6 \\\\[4pt]
-1 &   &  1 &    &    \\\\[4pt]
+  & 1 & -6 & 11 & -6 \\[4pt]
+1 &   &  1 &    &    \\[4pt]
 \hline
   & 1 &    &    &
 \end{array}
 \]
 
-Sum the coefficient in the top row with the product in the middle row, and write the result in the bottom row.
+Somamos o coeficiente da linha de cima com o produto da linha do meio, e escrevemos o resultado na linha de baixo.
 
 \[
 \begin{array}{c|cccc}
-  & 1 & -6 & 11 & -6 \\\\[4pt]
-1 &   &  1 &    &    \\\\[4pt]
+  & 1 & -6 & 11 & -6 \\[4pt]
+1 &   &  1 &    &    \\[4pt]
 \hline
   & 1 & -5 &    &
 \end{array}
 \]
 
-Multiply the root by the new value in the bottom row, and place the product above the next coefficient.
+Multiplicamos a raiz pelo novo valor da linha de baixo, e colocamos o produto acima do próximo coeficiente.
 
 \[
 \begin{array}{c|cccc}
-  & 1 & -6 & 11 & -6 \\\\[4pt]
-1 &   &  1 & -5 &    \\\\[4pt]
+  & 1 & -6 & 11 & -6 \\[4pt]
+1 &   &  1 & -5 &    \\[4pt]
 \hline
   & 1 & -5 &    &
 \end{array}
 \]
 
-Sum the coefficient with the product, and write the result in the bottom row.
+Somamos o coeficiente com o produto, e escrevemos o resultado na linha de baixo.
 
 \[
 \begin{array}{c|cccc}
-  & 1 & -6 & 11 & -6 \\\\[4pt]
-1 &   &  1 & -5 &    \\\\[4pt]
+  & 1 & -6 & 11 & -6 \\[4pt]
+1 &   &  1 & -5 &    \\[4pt]
 \hline
   & 1 & -5 &  6 &
 \end{array}
 \]
 
-Repeat the multiplication for the last column.
+Repetimos a multiplicação para a última coluna.
 
 \[
 \begin{array}{c|cccc}
-  & 1 & -6 & 11 & -6 \\\\[4pt]
-1 &   &  1 & -5 &  6 \\\\[4pt]
+  & 1 & -6 & 11 & -6 \\[4pt]
+1 &   &  1 & -5 &  6 \\[4pt]
 \hline
   & 1 & -5 &  6 &
 \end{array}
 \]
 
-Finally, sum the last coefficient with the product to obtain the remainder.
+Por fim, somamos o último coeficiente com o produto para obter o resto.
 
 \[
 \begin{array}{c|cccc}
-  & 1 & -6 & 11 & -6 \\\\[4pt]
-1 &   &  1 & -5 &  6 \\\\[4pt]
+  & 1 & -6 & 11 & -6 \\[4pt]
+1 &   &  1 & -5 &  6 \\[4pt]
 \hline
   & 1 & -5 &  6 &  0
 \end{array}
 \]
 
-The last entry of the bottom row is the remainder of the division, and in this case it is zero. This confirms that \(x = 1\) is a root of \(P(x)\) and that \((x - 1)\) is a factor of the polynomial. The preceding entries of the bottom row are the coefficients of the quotient \(Q(x)\), arranged in order of decreasing degree. Since the original polynomial has degree three, the quotient has degree two, and we obtain:
+A última entrada da linha de baixo é o resto da divisão, e neste caso é zero. Isso confirma que \(x = 1\) é uma raiz de \(P(x)\) e que \((x - 1)\) é um fator do polinômio. As entradas anteriores da linha de baixo são os coeficientes do quociente \(Q(x)\), organizados em ordem decrescente de grau. Como o polinômio original tem grau três, o quociente tem grau dois, e obtemos:
 
 \[
 Q(x) = x^2 - 5x + 6
 \]
 
-The polynomial can therefore be written as:
+O polinômio pode, portanto, ser escrito como:
 
 \[
 P(x) = (x - 1)(x^2 - 5x + 6)
 \]
 
-The quadratic factor can be further decomposed by elementary techniques. The two numbers whose product is 6 and whose sum is \(-5\) are \(-2\) and \(-3\), so we can write:
+O fator quadrático pode ser decomposto ainda mais por técnicas elementares. Os dois números cujo produto é 6 e cuja soma é \(-5\) são \(-2\) e \(-3\), então podemos escrever:
 
 \[
 x^2 - 5x + 6 = (x - 2)(x - 3)
 \]
 
-Substituting this factorization into the previous expression, the polynomial \(P(x)\) admits the complete factorization \(P(x) = (x - 1)(x - 2)(x - 3)\), and its three roots are 1, 2 and 3.
+Substituindo essa fatoração na expressão anterior, o polinômio \(P(x)\) admite a fatoração completa \(P(x) = (x - 1)(x - 2)(x - 3)\), e suas três raízes são 1, 2 e 3.
 
-> If the remainder is not zero, the value tested is not a root of the polynomial. In that case, the procedure must be repeated with a different candidate from the list provided by the rational root theorem.
+> Se o resto não for zero, o valor testado não é uma raiz do polinômio. Nesse caso, o procedimento deve ser repetido com um candidato diferente da lista fornecida pelo teorema das raízes racionais.
 
 
-## Limitations
+## Limitações
 
-In its usual form, the method applies to polynomials with real coefficients and linear divisors of the form \((x - r)\) where \(r \in \mathbb{R}\). It also has some limitations.
+Em sua forma usual, o método se aplica a polinômios com coeficientes reais e divisores lineares da forma \((x - r)\) onde \(r \in \mathbb{R}\). Ele também tem algumas limitações.
 
-The first is that if the divisor has the form \(x - (a + bi)\), the method cannot be applied directly, because the procedure only handles real numbers and not complex ones.
+A primeira é que, se o divisor tiver a forma \(x - (a + bi)\), o método não pode ser aplicado diretamente, porque o procedimento lida apenas com números reais e não com números complexos.
 
-The second limitation is that dividing by \((x - r)\) provides you with only one quotient and one remainder. Therefore, in order to completely factor a polynomial of degree \(n\), one must repeat the process multiple times.
+A segunda limitação é que dividir por \((x - r)\) fornece apenas um quociente e um resto. Portanto, para fatorar completamente um polinômio de grau \(n\), é preciso repetir o processo várias vezes.
 
-Advancing through the iterations requires knowing a valid root, which makes finding the roots impractical for high-degree polynomials.
+Avançar pelas iterações exige conhecer uma raiz válida, o que torna a busca pelas raízes impraticável para polinômios de grau elevado.
 
-> The rational root theorem makes the search easier for polynomials with integer coefficients, because it reduces it to a finite number of candidates. But it does not help when the remaining roots are irrational or complex.
+> O teorema das raízes racionais facilita a busca para polinômios com coeficientes inteiros, porque a reduz a um número finito de candidatos. Mas ele não ajuda quando as raízes restantes são irracionais ou complexas.
 
-## A practical case where the method cannot be applied
+## Um caso prático em que o método não pode ser aplicado
 
-Suppose we want to divide the polynomial \(P(x)\) by the binomial \(D(x)\):
+Suponha que queiramos dividir o polinômio \(P(x)\) pelo binômio \(D(x)\):
 
 \[
 P(x) = x^3 - 3x^2 + 4x - 4
@@ -234,31 +234,31 @@ P(x) = x^3 - 3x^2 + 4x - 4
 D(x) = x - (1 + i)
 \]
 
-As mentioned earlier, synthetic division only works with polynomials that have real coefficients and divisors of the form \(x - r\) with \(r \in \mathbb{R}\). In this example the divisor has the form \(x - r\), but the value \(r = 1 + i\) is a complex number rather than a real one, and for the reason explained above the synthetic division table cannot be used to carry out the division.
+Como mencionado anteriormente, a divisão sintética só funciona com polinômios que têm coeficientes reais e divisores da forma \(x - r\) com \(r \in \mathbb{R}\). Neste exemplo o divisor tem a forma \(x - r\), mas o valor \(r = 1 + i\) é um número complexo e não um número real, e pelo motivo explicado acima a tabela de divisão sintética não pode ser usada para realizar a divisão.
 
-Consider now the case when \(1 + i\) is a root of the polynomial, evaluating \(P(x)\) at this value we obtain:
+Considere agora o caso em que \(1 + i\) é uma raiz do polinômio; calculando \(P(x)\) nesse valor, obtemos:
 
 \[
 \begin{align}
-P(1 + i) &= (1 + i)^3 - 3(1 + i)^2 + 4(1 + i) - 4 \\\\[6pt]
-&= (-2 + 2i) - 6i + (4 + 4i) - 4 \\\\[6pt]
+P(1 + i) &= (1 + i)^3 - 3(1 + i)^2 + 4(1 + i) - 4 \\[6pt]
+&= (-2 + 2i) - 6i + (4 + 4i) - 4 \\[6pt]
 &= -2
 \end{align}
 \]
 
-The nonzero result demonstrates that \(1 + i\) is not a root of \(P(x)\). Although division by \(x - (1 + i)\) is a valid operation, standard synthetic division is not applicable. Instead, polynomial long division must be used, as it is a general method that imposes no restrictions on the type of coefficients.
+O resultado não nulo demonstra que \(1 + i\) não é uma raiz de \(P(x)\). Embora a divisão por \(x - (1 + i)\) seja uma operação válida, a divisão sintética padrão não é aplicável. Em vez disso, deve-se usar a divisão longa de polinômios, pois é um método geral que não impõe restrições ao tipo de coeficientes.
 
-> The roots of \(P(x) = x^3 - 3x^2 + 4x - 4\) are the real root \(x = 2\) and the complex conjugate pair \(x = \frac{1 \pm i\sqrt{7}}{2}\). The real root can be identified by inspection or by applying the rational root theorem. The remaining two roots are obtained from the quadratic factor that results after performing synthetic division with the real root.
+> As raízes de \(P(x) = x^3 - 3x^2 + 4x - 4\) são a raiz real \(x = 2\) e o par conjugado complexo \(x = \frac{1 \pm i\sqrt{7}}{2}\). A raiz real pode ser identificada por inspeção ou aplicando o teorema das raízes racionais. As duas raízes restantes são obtidas a partir do fator quadrático que resulta após realizar a divisão sintética com a raiz real.
 
 
-## Computational insight
+## Perspectiva computacional
 
-Why is synthetic division so useful in practice? It comes down to how it compares with the alternatives in terms of cost.
+Por que a divisão sintética é tão útil na prática? Tudo se resume a como ela se compara com as alternativas em termos de custo.
 
-Synthetic division consists of a sequence of operations, each requiring a constant amount of work, and for this reason its complexity is linear, \(O(n)\), where \(n\) is the degree of the polynomial. The cost increases proportionally with the number of coefficients, making division by \((x - r)\) efficient even for polynomials of high degree.
+A divisão sintética consiste em uma sequência de operações, cada uma exigindo uma quantidade constante de trabalho, e por esse motivo sua complexidade é linear, \(O(n)\), onde \(n\) é o grau do polinômio. O custo aumenta proporcionalmente ao número de coeficientes, tornando a divisão por \((x - r)\) eficiente mesmo para polinômios de grau elevado.
 
-Polynomial long division has a higher complexity of \(O(n^2)\). At each step you multiply and subtract polynomials of decreasing degree, and the total effort grows quadratically. Long division works with any kind of divisor, but when the divisor is linear, like \((x - r)\), synthetic division gives you the same result at a much lower cost.
+A divisão longa de polinômios tem complexidade maior, \(O(n^2)\). A cada passo você multiplica e subtrai polinômios de grau decrescente, e o esforço total cresce quadraticamente. A divisão longa funciona com qualquer tipo de divisor, mas quando o divisor é linear, como \((x - r)\), a divisão sintética fornece o mesmo resultado a um custo muito menor.
 
-Polynomial factorization is harder. For polynomials with integer coefficients, no polynomial-time algorithm is currently known, and in practice the process combines several techniques, like testing candidate roots. In this case synthetic division plays a key role: once a root is found, it removes the corresponding factor and leaves a simpler polynomial.
+A fatoração de polinômios é mais difícil. Para polinômios com coeficientes inteiros, nenhum algoritmo de tempo polinomial é conhecido atualmente, e na prática o processo combina várias técnicas, como testar raízes candidatas. Nesse caso, a divisão sintética desempenha um papel fundamental: uma vez encontrada uma raiz, ela remove o fator correspondente e deixa um polinômio mais simples.
 
-The expressions \(O(n)\) and \(O(n^2)\) use Big-O notation, the standard way of describing how the number of operations of an algorithm scales with the size of the input.
+As expressões \(O(n)\) e \(O(n^2)\) usam a notação Big-O, a maneira padrão de descrever como o número de operações de um algoritmo cresce com o tamanho da entrada.

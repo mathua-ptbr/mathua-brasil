@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two parts",
-    "section": "The two parts",
+    "label": "As duas partes",
+    "section": "As duas partes",
     "subgoals": [
-      "Prove the statement for the first integer",
-      "Assume it for n and derive it for n plus one",
-      "Combine the base and the step"
+      "Provar a afirmação para o primeiro número inteiro",
+      "Supor válida para n e deduzi-la para n mais um",
+      "Combinar a base e o passo"
     ]
   },
   {
-    "label": "Structuring the step",
-    "section": "Structuring the step",
+    "label": "Estruturando o passo",
+    "section": "Estruturando o passo",
     "subgoals": [
-      "State the induction hypothesis clearly",
-      "Write the n-plus-one case in terms of the n case",
-      "Substitute the hypothesis and simplify"
+      "Enunciar claramente a hipótese de indução",
+      "Escrever o caso n mais um em termos do caso n",
+      "Substituir a hipótese e simplificar"
     ]
   },
   {
-    "label": "Beyond the simple form",
-    "section": "Beyond the simple form",
+    "label": "Além da forma simples",
+    "section": "Além da forma simples",
     "subgoals": [
-      "Use strong induction when the step needs earlier cases",
-      "Start the base case where the statement begins to hold",
-      "Keep the chain unbroken from the base upwards"
+      "Usar indução forte quando o passo precisa de casos anteriores",
+      "Iniciar o caso base onde a afirmação começa a valer",
+      "Manter a cadeia ininterrupta a partir da base"
     ]
   }
 ]

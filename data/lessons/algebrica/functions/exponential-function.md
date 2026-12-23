@@ -1,184 +1,184 @@
-> Content sourced from [Algebrica](https://algebrica.org/exponential-function/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/exponential-function/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-1.The exponential function is a [function](<../functions/>) of the form:
+1.A função exponencial é uma [função](<../functions/>) da forma:
 
 $$f(x) = a^x, \quad a \in \mathbb{R}^+, \quad a \neq 1$$
 
-2.For any base $a > 0,$ the graph of the exponential function $y = a^x$ always intersects the y-axis at the point $(0, 1),$ because $a^0 = 1.$ It lies entirely above the x-axis, since $a^x > 0$ for all $x \in \mathbb{R},$ and never intersects the x-axis, so $a^x \neq 0$ for any real $x.$ The behavior of the function depends on the value of the base $a,$ and three cases are distinguished.
+2.Para qualquer base $a > 0,$ o gráfico da função exponencial $y = a^x$ sempre intersecta o eixo y no ponto $(0, 1),$ porque $a^0 = 1.$ Ele fica inteiramente acima do eixo x, já que $a^x > 0$ para todo $x \in \mathbb{R},$ e nunca intersecta o eixo x, portanto $a^x \neq 0$ para qualquer $x$ real. O comportamento da função depende do valor da base $a,$ e distinguem-se três casos.
 
-## Laws of exponents
+## Leis dos expoentes
 
-3.The rules that hold for [integer](<../integers/>) [powers](<../powers/>) extend to every real exponent, provided the base is positive. For all [real numbers](<../real-numbers/>) $x$ and $y$ and bases $a, b > 0$:
+3.As regras que valem para [potências](<../powers/>) de [expoente inteiro](<../integers/>) estendem-se a todo expoente real, desde que a base seja positiva. Para todos os [números reais](<../real-numbers/>) $x$ e $y$ e bases $a, b > 0$:
 
 $$ \begin{align} a^{x+y} &= a^x a^y \\\\[6pt] (a^x)^y &= a^{xy} \\\\[6pt] (ab)^x &= a^x b^x \end{align} $$
 
-4.The first identity is the functional equation of the exponential function, since it turns a sum in the exponent into a product of values. Together with $a^0 = 1,$ it fixes the value of a negative exponent. Setting $y = -x$ gives $a^x a^{-x} = a^0 = 1,$ so:
+4.A primeira identidade é a equação funcional da função exponencial, pois transforma uma soma no expoente em um produto de valores. Juntamente com $a^0 = 1,$ ela fixa o valor de um expoente negativo. Fazendo $y = -x$ obtém-se $a^x a^{-x} = a^0 = 1,$ logo:
 
 $$a^{-x} = \frac{1}{a^x}$$
 
-5.A negative exponent inverts the corresponding positive power, which agrees with the fact that $a^x$ stays positive for every real $x.$
+5.Um expoente negativo inverte a potência positiva correspondente, o que está de acordo com o fato de que $a^x$ permanece positivo para todo $x$ real.
 
-## Properties for $a$ greater than one
+## Propriedades para $a$ maior que um
 
-6.When $a > 1,$ the exponential function $y = a^x$ is [strictly increasing](<../increasing-and-decreasing-functions/>) over $\mathbb{R}.$
+6.Quando $a > 1,$ a função exponencial $y = a^x$ é [estritamente crescente](<../increasing-and-decreasing-functions/>) em $\mathbb{R}.$
 
-![The graph of the exponential function always lies above the x-axis.](/diagrams/algebrica/exponential-function-1.svg)
+![O gráfico da função exponencial fica sempre acima do eixo x.](/diagrams/algebrica/exponential-function-1.svg)
 
 7.
 
-  * [Domain](<../determining-the-domain-of-a-function/>): $\mathbb{R}$
-  * Range: $\mathbb{R}^+$
-  * Monotonicity: the function is strictly increasing over $\mathbb{R}$
-  * The function is bijective from $\mathbb{R}$ to $\mathbb{R}^+$
-  * The function is [continuous](<../continuous-functions/>) and differentiable over $\mathbb{R}$
-  * The function has no [maximum or minimum points](<../maximum-minimum-and-inflection-points/>)
+  * [Domínio](<../determining-the-domain-of-a-function/>): $\mathbb{R}$
+  * Imagem: $\mathbb{R}^+$
+  * Monotonicidade: a função é estritamente crescente em $\mathbb{R}$
+  * A função é bijetora de $\mathbb{R}$ em $\mathbb{R}^+$
+  * A função é [contínua](<../continuous-functions/>) e diferenciável em $\mathbb{R}$
+  * A função não tem [pontos de máximo ou de mínimo](<../maximum-minimum-and-inflection-points/>)
 
 
-8.The limits as $x$ approaches the extremes of the domain are:
+8.Os limites quando $x$ tende aos extremos do domínio são:
 
 $$ \begin{align} \lim_{x \to -\infty} a^x &= 0^+ \\\\[6pt] \lim_{x \to +\infty} a^x &= +\infty \end{align} $$
 
 > 9.
 > 
-> When $a > 1,$ the exponential function grows without bound as $x \to +\infty$ and approaches zero from above as $x \to -\infty.$ Each unit increase in $x$ multiplies the value of the function by the constant factor $a.$
+> Quando $a > 1,$ a função exponencial cresce sem limite quando $x \to +\infty$ e se aproxima de zero por cima quando $x \to -\infty.$ Cada aumento de uma unidade em $x$ multiplica o valor da função pelo fator constante $a.$
 
-## Properties for $a$ between zero and one
+## Propriedades para $a$ entre zero e um
 
-10.When $0 < a < 1,$ the exponential function $y = a^x$ is strictly decreasing over $\mathbb{R}.$
+10.Quando $0 < a < 1,$ a função exponencial $y = a^x$ é estritamente decrescente em $\mathbb{R}.$
 
-![When the base a is between 0 and 1, the function is decreasing.](/diagrams/algebrica/exponential-function-2.svg)
+![Quando a base a está entre 0 e 1, a função é decrescente.](/diagrams/algebrica/exponential-function-2.svg)
 
 11.
 
-  * Domain: $\mathbb{R}$
-  * Range: $\mathbb{R}^+$
-  * Monotonicity: the function is strictly decreasing over $\mathbb{R}$
-  * The function is bijective from $\mathbb{R}$ to $\mathbb{R}^+$
-  * The function is continuous and differentiable over $\mathbb{R}$
-  * The function has no maximum or minimum points
+  * Domínio: $\mathbb{R}$
+  * Imagem: $\mathbb{R}^+$
+  * Monotonicidade: a função é estritamente decrescente em $\mathbb{R}$
+  * A função é bijetora de $\mathbb{R}$ em $\mathbb{R}^+$
+  * A função é contínua e diferenciável em $\mathbb{R}$
+  * A função não tem pontos de máximo ou de mínimo
 
 
-12.The limits as $x$ approaches the extremes of the domain are:
+12.Os limites quando $x$ tende aos extremos do domínio são:
 
 $$ \begin{align} \lim_{x \to -\infty} a^x &= +\infty \\\\[6pt] \lim_{x \to +\infty} a^x &= 0^+ \end{align} $$
 
 > 13.
 > 
-> When $0 < a < 1,$ the exponential function decreases without bound as $x \to -\infty$ and approaches zero from above as $x \to +\infty.$ Each unit increase in $x$ multiplies the value of the function by the constant factor $a,$ which is less than one.
+> Quando $0 < a < 1,$ a função exponencial decresce sem limite quando $x \to -\infty$ e se aproxima de zero por cima quando $x \to +\infty.$ Cada aumento de uma unidade em $x$ multiplica o valor da função pelo fator constante $a,$ que é menor que um.
 
-## Properties for $a$ equal to one
+## Propriedades para $a$ igual a um
 
-14.When $a = 1,$ the exponential function reduces to the constant function $y = 1^x = 1,$ which is excluded from the standard definition. Its graph is a horizontal line at height $y = 1.$
+14.Quando $a = 1,$ a função exponencial reduz-se à função constante $y = 1^x = 1,$ que é excluída da definição padrão. Seu gráfico é uma reta horizontal na altura $y = 1.$
 
-![When a = 1, the function is parallel to the x-axis.](/diagrams/algebrica/exponential-function-3.svg)
+![Quando a = 1, a função é paralela ao eixo x.](/diagrams/algebrica/exponential-function-3.svg)
 
 15.
 
-  * Domain: $\mathbb{R}$
-  * Range: $\\{1\\}$
-  * Monotonicity: the function is constant over $\mathbb{R}$
-  * The function is continuous and differentiable over $\mathbb{R}$
+  * Domínio: $\mathbb{R}$
+  * Imagem: $\\{1\\}$
+  * Monotonicidade: a função é constante em $\mathbb{R}$
+  * A função é contínua e diferenciável em $\mathbb{R}$
 
 
-## Connection with the logarithmic function
+## Relação com a função logarítmica
 
-16.The exponential function $y = a^x$ is the [inverse](<../inverse-function/>) of the [logarithmic function](<../logarithmic-function/>) $y = \log_a(x),$ provided $a > 0$ and $a \neq 1.$ This inverse relationship means:
+16.A função exponencial $y = a^x$ é a [inversa](<../inverse-function/>) da [função logarítmica](<../logarithmic-function/>) $y = \log_a(x),$ desde que $a > 0$ e $a \neq 1.$ Essa relação de inversão significa:
 
 $$a^{\log_a(x)} = x, \qquad \log_a(a^x) = x$$
 
-17.When the base $a$ equals [Euler's number](<../euler-number-limit-sequence/>) $e \approx 2.71828,$ the function is the natural exponential function:
+17.Quando a base $a$ é igual ao [número de Euler](<../euler-number-limit-sequence/>) $e \approx 2,71828,$ a função é a função exponencial natural:
 
 $$f(x) = e^x$$
 
-## Exponential growth and decay
+## Crescimento e decaimento exponencial
 
-18.The natural exponential function is characterized by a differential equation together with an initial condition. It is the unique function whose rate of change equals its value at every point and whose value at the origin is one:
+18.A função exponencial natural é caracterizada por uma equação diferencial juntamente com uma condição inicial. É a única função cuja taxa de variação é igual ao seu valor em cada ponto e cujo valor na origem é um:
 
 $$f'(x) = f(x), \qquad f(0) = 1$$
 
-19.More generally, a quantity that changes at a rate proportional to its current size satisfies $f'(t) = k f(t),$ and the solutions of this equation are exactly the functions:
+19.De modo mais geral, uma grandeza que varia a uma taxa proporcional ao seu tamanho atual satisfaz $f'(t) = k f(t),$ e as soluções dessa equação são exatamente as funções:
 
 $$f(t) = C e^{kt}$$
 
-20.Here $k$ is the proportional rate of change, and $C = f(0)$ is the value at the initial time $t = 0.$ The sign of $k$ sets the behavior. When $k > 0$ the quantity grows, multiplying by a fixed factor over each fixed time span; when $k < 0$ it decays toward zero. A population that doubles over equal intervals and a radioactive sample whose mass drops by a fixed proportion in equal times both obey this law.
+20.Aqui $k$ é a taxa proporcional de variação, e $C = f(0)$ é o valor no instante inicial $t = 0.$ O sinal de $k$ determina o comportamento. Quando $k > 0$ a grandeza cresce, multiplicando-se por um fator fixo a cada intervalo de tempo fixo; quando $k < 0$ ela decai em direção a zero. Uma população que dobra em intervalos iguais e uma amostra radioativa cuja massa cai por uma proporção fixa em tempos iguais obedecem ambas a essa lei.
 
-21.For a decaying quantity the half-life is the time $t_{1/2}$ that reduces it to half its value. It follows from $C e^{k t_{1/2}} = \tfrac{1}{2} C$ by taking the [natural logarithm](<../logarithms/>) of both sides:
+21.Para uma grandeza em decaimento, a meia-vida é o tempo $t_{1/2}$ que a reduz à metade de seu valor. Isso decorre de $C e^{k t_{1/2}} = \tfrac{1}{2} C$ tomando o [logaritmo natural](<../logarithms/>) de ambos os lados:
 
 $$t_{1/2} = -\frac{\ln 2}{k}$$
 
-22.The constant $C$ cancels, so the half-life does not depend on the initial amount. For a growing quantity the same computation gives the doubling time $\ln 2 / k.$
+22.A constante $C$ se cancela, então a meia-vida não depende da quantidade inicial. Para uma grandeza em crescimento, o mesmo cálculo fornece o tempo de duplicação $\ln 2 / k.$
 
-23.The same $e^{-\lambda t}$ decay describes the [exponential distribution](<../exponential-distribution/>), which models the waiting time between events that occur independently at a constant rate $\lambda > 0.$
+23.O mesmo decaimento $e^{-\lambda t}$ descreve a [distribuição exponencial](<../exponential-distribution/>), que modela o tempo de espera entre eventos que ocorrem de forma independente a uma taxa constante $\lambda > 0.$
 
-## Generalized exponential functions
+## Funções exponenciais generalizadas
 
-24.Three cases arise when the base or the exponent is replaced by a function of $x.$
+24.Três casos surgem quando a base ou o expoente é substituído por uma função de $x.$
 
 25.
 
-  * If the function has the form $y = [f(x)]^{g(x)},$ it is defined at those points where $f(x) > 0$ and $g(x)$ is defined.
-  * If the function has the form $y = a^{f(x)}$ with $a > 0$ and $a \neq 1,$ it is defined wherever $f(x)$ is defined.
-  * If the function has the form $y = [f(x)]^a,$ the domain condition depends on the sign of the exponent: the function is defined for $f(x) \geq 0$ when $a \in \mathbb{R}^+,$ and for $f(x) > 0$ when $a \in \mathbb{R}^-.$
+  * Se a função tem a forma $y = [f(x)]^{g(x)},$ ela está definida nos pontos em que $f(x) > 0$ e $g(x)$ está definida.
+  * Se a função tem a forma $y = a^{f(x)}$ com $a > 0$ e $a \neq 1,$ ela está definida onde $f(x)$ estiver definida.
+  * Se a função tem a forma $y = [f(x)]^a,$ a condição de domínio depende do sinal do expoente: a função está definida para $f(x) \geq 0$ quando $a \in \mathbb{R}^+,$ e para $f(x) > 0$ quando $a \in \mathbb{R}^-.$
 
 
-## Limit, derivative and integral
+## Limite, derivada e integral
 
-26.The [remarkable limit](<../remarkable-limits/>) associated with the natural exponential function is:
+26.O [limite notável](<../remarkable-limits/>) associado à função exponencial natural é:
 
 $$\lim_{x \to 0} \frac{e^x - 1}{x} = 1$$
 
-27.This limit shows that the derivative of $e^x$ at the origin equals one, consistently with $\frac{d}{dx} e^x = e^x.$ For a general base $a > 0,$ $a \neq 1,$ the corresponding limit is:
+27.Esse limite mostra que a derivada de $e^x$ na origem é igual a um, de forma consistente com $\frac{d}{dx} e^x = e^x.$ Para uma base geral $a > 0,$ $a \neq 1,$ o limite correspondente é:
 
 $$\lim_{x \to 0} \frac{a^x - 1}{x} = \ln(a)$$
 
-28.The [derivative](<../derivatives/>) of the exponential function follows directly from the limit above. Differentiating $a^x$ with respect to $x$ gives:
+28.A [derivada](<../derivatives/>) da função exponencial decorre diretamente do limite acima. Derivando $a^x$ em relação a $x$ obtém-se:
 
 $$\frac{d}{dx} a^x = a^x \ln(a)$$
 
 $$\frac{d}{dx} e^x = e^x$$
 
-29.Differentiating once more shows that the exponential function is [convex](<../convexity-and-concavity-of-functions/>) for every admissible base. The second derivative is:
+29.Derivando mais uma vez, mostra-se que a função exponencial é [convexa](<../convexity-and-concavity-of-functions/>) para toda base admissível. A segunda derivada é:
 
 $$\frac{d^2}{dx^2} a^x = a^x (\ln a)^2$$
 
-30.Since $a^x > 0$ and $(\ln a)^2 > 0$ whenever $a \neq 1,$ the second derivative stays positive for every $x \in \mathbb{R},$ so the graph always bends upward, both when the function increases and when it decreases.
+30.Como $a^x > 0$ e $(\ln a)^2 > 0$ sempre que $a \neq 1,$ a segunda derivada permanece positiva para todo $x \in \mathbb{R},$ então o gráfico sempre se curva para cima, tanto quando a função cresce quanto quando decresce.
 
-31.The [integral of the exponential function](<../integral-of-the-exponential-function/>) is obtained by reversing the differentiation formulas above:
+31.A [integral da função exponencial](<../integral-of-the-exponential-function/>) é obtida invertendo as fórmulas de derivação acima:
 
 $$\int a^x \ dx = \frac{a^x}{\ln(a)} + c$$
 
 $$\int e^x \ dx = e^x + c$$
 
-## Asymptotic growth
+## Crescimento assintótico
 
-32.The exponential function grows faster than any [polynomial](<../polynomial-function/>) or [power function](<../power-function/>), and slower than the [factorial](<../factorial/>). For any $a > 1$ and any $k > 0$:
+32.A função exponencial cresce mais rápido que qualquer [polinômio](<../polynomial-function/>) ou [função potência](<../power-function/>), e mais devagar que o [fatorial](<../factorial/>). Para qualquer $a > 1$ e qualquer $k > 0$:
 
 $$\lim_{x \to +\infty} \frac{x^k}{a^x} = 0 \qquad \lim_{x \to +\infty} \frac{a^x}{x!} = 0$$
 
-33.This establishes the following hierarchy of growth rates as $x \to +\infty$:
+33.Isso estabelece a seguinte hierarquia de taxas de crescimento quando $x \to +\infty$:
 
 $$\log x \ll x^k \ll a^x \ll x!$$
 
-34.The table below illustrates this hierarchy for $a = 2.$
+34.A tabela abaixo ilustra essa hierarquia para $a = 2.$
 
 $x$| $\log_2 x$| $x^2$| $2^x$| $x!$  
 ---|---|---|---|---  
 1| 0| 1| 2| 1  
 2| 1| 4| 4| 2  
 4| 2| 16| 16| 24  
-8| 3| 64| 256| 40,320  
-16| 4| 256| 65,536| 2.09 × 10¹³  
-32| 5| 1024| 4.29 × 10⁹| 2.63 × 10³⁵  
+8| 3| 64| 256| 40.320  
+16| 4| 256| 65.536| 2,09 × 10¹³  
+32| 5| 1024| 4,29 × 10⁹| 2,63 × 10³⁵  
   
 > 35.
 > 
-> The hierarchy $\log x \ll x^k \ll a^x \ll x!$ appears in [asymptotic](<../asymptotes/>) analysis and in the classification of [algorithm complexity](<../big-o-notation/>) in computer science, where time and space requirements are measured against these growth rates.
+> A hierarquia $\log x \ll x^k \ll a^x \ll x!$ aparece na análise [assintótica](<../asymptotes/>) e na classificação da [complexidade de algoritmos](<../big-o-notation/>) em ciência da computação, onde os requisitos de tempo e espaço são medidos em relação a essas taxas de crescimento.
 
-## Hyperbolic functions derived from the exponential function
+## Funções hiperbólicas derivadas da função exponencial
 
-36.Combining $e^x$ and $e^{-x}$ yields the hyperbolic functions, which appear in analysis and geometry. The three main ones are the [hyperbolic sine](<../hyperbolic-sine-function/>), [hyperbolic cosine](<../hyperbolic-sine-and-cosine/>), and [hyperbolic tangent](<../hyperbolic-tangent-function/>), defined as follows:
+36.Combinando $e^x$ e $e^{-x}$ obtêm-se as funções hiperbólicas, que aparecem na análise e na geometria. As três principais são o [seno hiperbólico](<../hyperbolic-sine-function/>), o [cosseno hiperbólico](<../hyperbolic-sine-and-cosine/>) e a [tangente hiperbólica](<../hyperbolic-tangent-function/>), definidos como segue:
 
 $$\cosh(x) = \frac{e^{x} + e^{-x}}{2} \quad x \in \mathbb{R}$$
 
@@ -186,26 +186,26 @@ $$\sinh(x) = \frac{e^{x} - e^{-x}}{2} \quad x \in \mathbb{R}$$
 
 $$\tanh(x) = \frac{\sinh(x)}{\cosh(x)} \quad x \in \mathbb{R} \quad \tanh(x) \in (-1, 1)$$
 
-37.Because they are defined through the exponential function, hyperbolic functions are smooth and differentiable over $\mathbb{R}.$ The function $\tanh(x)$ is bounded, unlike $\sinh(x)$ and $\cosh(x),$ which grow without bound as $x \to \pm\infty.$
+37.Como são definidas por meio da função exponencial, as funções hiperbólicas são suaves e diferenciáveis em $\mathbb{R}.$ A função $\tanh(x)$ é limitada, ao contrário de $\sinh(x)$ e $\cosh(x),$ que crescem sem limite quando $x \to \pm\infty.$
 
 > 38.
 > 
-> Their definitions mirror those of the [trigonometric functions](<../sine-and-cosine/>), with the difference that $\cosh$ and $\sinh$ parametrize the unit [hyperbola](<../hyperbola/>) $x^2 - y^2 = 1$ rather than the [unit circle](<../unit-circle/>) $x^2 + y^2 = 1.$
+> Suas definições espelham as das [funções trigonométricas](<../sine-and-cosine/>), com a diferença de que $\cosh$ e $\sinh$ parametrizam a [hipérbole](<../hyperbola/>) unitária $x^2 - y^2 = 1$ em vez da [circunferência unitária](<../unit-circle/>) $x^2 + y^2 = 1.$
 
-The Graph
+O Gráfico
 
-Concept
+Conceito
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, onde cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Intermediate
+Intermediário
 
 1
 
-Requires
+Requer
 
 6
 
-Enables
+Habilita
 
-The following concepts, [Functions](https://algebrica.org/functions/), are required as prerequisites for this entry.
+Os conceitos a seguir, [Funções](https://algebrica.org/functions/), são exigidos como pré-requisitos para este verbete.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Substitution",
-    "section": "Substitution",
+    "label": "Substituição",
+    "section": "Substituição",
     "subgoals": [
-      "Replace y with the line",
-      "Collect the quadratic terms",
-      "Write the equation in standard form"
+      "Substituir y pela equação da reta",
+      "Reunir os termos quadráticos",
+      "Escrever a equação na forma geral"
     ]
   },
   {
-    "label": "The discriminant",
-    "section": "The discriminant",
+    "label": "O discriminante",
+    "section": "O discriminante",
     "subgoals": [
-      "Identify A, B and C",
-      "Compute B squared minus 4AC",
-      "Read the number of intersections"
+      "Identificar A, B e C",
+      "Calcular B ao quadrado menos 4AC",
+      "Interpretar o número de interseções"
     ]
   },
   {
-    "label": "Sums of intersection coordinates",
-    "section": "Sums of intersection coordinates",
+    "label": "Somas das coordenadas das interseções",
+    "section": "Somas das coordenadas de interseção",
     "subgoals": [
-      "Apply Vieta to the quadratic",
-      "Find the sum of the x-coordinates",
-      "Relate the sum to the line slope"
+      "Aplicar as relações de Girard à equação do 2º grau",
+      "Encontrar a soma das coordenadas x",
+      "Relacionar a soma ao coeficiente angular da reta"
     ]
   }
 ]

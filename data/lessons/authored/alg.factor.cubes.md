@@ -1,41 +1,41 @@
-# Sum and difference of cubes
+# Soma e diferença de cubos
 
-A cube plus a cube and a cube minus a cube each factor into a linear factor and a quadratic factor. The patterns are similar but not identical, and the sign inside the quadratic is the part that is easy to get wrong.
+Um cubo mais um cubo e um cubo menos um cubo se fatoram, cada um, em um fator linear e um fator quadrático. Os padrões são parecidos, mas não idênticos, e o sinal dentro do quadrático é a parte fácil de errar.
 
-## Recognize the cubes
+## Reconhecer os cubos
 
-Write each term as a cube. The number 8 is \(2^3\), 27 is \(3^3\), and \(x^3\) is already a cube. A sum has the form
+Escreva cada termo como um cubo. O número 8 é \(2^3\), 27 é \(3^3\), e \(x^3\) já é um cubo. Uma soma tem a forma
 
 \[
 x^3+n^3,
 \]
 
-and a difference has the form
+e uma diferença tem a forma
 
 \[
 x^3-n^3.
 \]
 
-The exponent in the quadratic factor is always two, and its constant is \(n^2\). That constant is positive in both patterns.
+O expoente no fator quadrático é sempre dois, e sua constante é \(n^2\). Essa constante é positiva nos dois padrões.
 
-## Apply the pattern
+## Aplicar o padrão
 
-The factorizations are
+As fatorações são
 
 \[
 x^3+n^3=(x+n)(x^2-nx+n^2)
 \]
 
-and
+e
 
 \[
 x^3-n^3=(x-n)(x^2+nx+n^2).
 \]
 
-The linear factor keeps the sign of the original expression. The middle term of the quadratic takes the opposite sign, and the last term is always positive. Multiplying the two factors back is the reliable check.
+O fator linear mantém o sinal da expressão original. O termo do meio do quadrático recebe o sinal oposto, e o último termo é sempre positivo. Multiplicar os dois fatores de volta é a verificação confiável.
 
-## Which factor the question wants
+## Qual fator a questão pede
 
-These questions ask for one factor, not the whole factorization. Read the wording: "the quadratic factor" means \(x^2\mp nx+n^2\), and "the linear factor" means \(x\pm n\). The two are different expressions, so the grader can tell them apart.
+Essas questões pedem um fator, não a fatoração completa. Leia o enunciado: "o fator quadrático" significa \(x^2\mp nx+n^2\), e "o fator linear" significa \(x\pm n\). São duas expressões diferentes, então o corretor consegue distingui-las.
 
-If the question asks for the quadratic factor, the answer starts with \(x^2\), never with \(x\).
+Se a questão pede o fator quadrático, a resposta começa com \(x^2\), nunca com \(x\).

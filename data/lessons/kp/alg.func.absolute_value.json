@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Define absolute value as distance",
-      "Recognize the V shape",
-      "Read the vertex"
+      "Definir valor absoluto como distância",
+      "Reconhecer a forma de V",
+      "Identificar o vértice"
     ]
   },
   {
-    "label": "Graph and symmetry",
-    "section": "Graph and symmetry of the absolute value function",
+    "label": "Gráfico e simetria",
+    "section": "Gráfico e simetria da função valor absoluto",
     "subgoals": [
-      "Plot the V shape",
-      "Identify the axis of symmetry",
-      "Transform the graph"
+      "Traçar a forma de V",
+      "Identificar o eixo de simetria",
+      "Transformar o gráfico"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Apply the nonnegativity property",
-      "Use the product property",
-      "Simplify expressions"
+      "Aplicar a propriedade de não negatividade",
+      "Usar a propriedade do produto",
+      "Simplificar expressões"
     ]
   }
 ]

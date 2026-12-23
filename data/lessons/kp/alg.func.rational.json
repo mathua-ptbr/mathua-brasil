@@ -1,29 +1,29 @@
 [
   {
-    "label": "What are rational functions",
-    "section": "What are rational functions",
+    "label": "O que são funções racionais",
+    "section": "O que são funções racionais",
     "subgoals": [
-      "Identify a ratio of polynomials",
-      "Find the domain",
-      "Exclude zero denominators"
+      "Identificar uma razão de polinômios",
+      "Determinar o domínio",
+      "Excluir denominadores nulos"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Locate vertical asymptotes",
-      "Find intercepts",
-      "Identify holes"
+      "Localizar assíntotas verticais",
+      "Encontrar interseções com os eixos",
+      "Identificar descontinuidades removíveis"
     ]
   },
   {
-    "label": "Limits at infinity",
-    "section": "Limits at infinity for rational functions",
+    "label": "Limites no infinito",
+    "section": "Limites no infinito para funções racionais",
     "subgoals": [
-      "Compare degrees",
-      "Find the horizontal asymptote",
-      "Describe end behavior"
+      "Comparar os graus",
+      "Encontrar a assíntota horizontal",
+      "Descrever o comportamento no infinito"
     ]
   }
 ]

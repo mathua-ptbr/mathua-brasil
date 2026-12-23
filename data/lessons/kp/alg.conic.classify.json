@@ -1,49 +1,49 @@
 [
   {
-    "label": "Count the squared terms",
-    "section": "Count the squared terms",
+    "label": "Conte os termos quadráticos",
+    "section": "Conte os termos elevados ao quadrado",
     "subgoals": [
-      "Check whether both variables are squared",
-      "A linear term is what makes a parabola possible",
-      "Two squared variables narrow it to three conics"
+      "Verifique se ambas as variáveis estão elevadas ao quadrado",
+      "Um termo linear é o que torna uma parábola possível",
+      "Duas variáveis elevadas ao quadrado restringem a três cônicas"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "One equation, several curves",
-      "caption": "The general equation Ax² + Bxy + Cy² + Dx + Ey + F = 0 covers every conic. A and C set the quadratic shape before rotation, and B turns the axes. When A and C have the same sign, raising |B| past 2√(AC) changes the sign of B² − 4AC, so an ellipse becomes a hyperbola; exactly at the boundary the curve is a pair of parallel lines. A linear term D or E is what makes a parabola possible.",
+      "title": "Uma equação, várias curvas",
+      "caption": "A equação geral Ax² + Bxy + Cy² + Dx + Ey + F = 0 abrange todas as cônicas. A e C definem a forma quadrática antes da rotação, e B gira os eixos. Quando A e C têm o mesmo sinal, aumentar |B| além de 2√(AC) muda o sinal de B² − 4AC, então uma elipse se torna uma hipérbole; exatamente no limite, a curva é um par de retas paralelas. Um termo linear D ou E é o que torna uma parábola possível.",
       "params": {
         "A": 1,
         "B": 0,
         "C": 0.5
       },
       "predict": {
-        "question": "With A = 1 and C = 0.5, raise the cross term B from 0. What happens when B passes √2?",
+        "question": "Com A = 1 e C = 0,5, aumente o termo cruzado B a partir de 0. O que acontece quando B ultrapassa √2?",
         "options": [
-          "The ellipse becomes a hyperbola",
-          "The ellipse only rotates",
-          "The ellipse becomes a parabola"
+          "A elipse se torna uma hipérbole",
+          "A elipse apenas gira",
+          "A elipse se torna uma parábola"
         ],
         "answer": 0,
-        "explain": "B rotates the principal axes. The discriminant B² − 4AC changes sign at B = 2√(AC) = √2. Below it the curve is an ellipse, above it a hyperbola, and exactly at it the curve is two parallel lines. A parabola needs a linear term."
+        "explain": "B gira os eixos principais. O discriminante B² − 4AC muda de sinal em B = 2√(AC) = √2. Abaixo dele, a curva é uma elipse; acima, uma hipérbole; e exatamente nele, a curva é duas retas paralelas. Uma parábola precisa de um termo linear."
       }
     }
   },
   {
-    "label": "Compare the coefficients",
-    "section": "Compare the coefficients",
+    "label": "Compare os coeficientes",
+    "section": "Compare os coeficientes",
     "subgoals": [
-      "Equal coefficients mean a circle",
-      "Unequal coefficients with the same sign mean an ellipse",
-      "Do not confuse a scaled circle with an ellipse"
+      "Coeficientes iguais significam uma circunferência",
+      "Coeficientes diferentes com o mesmo sinal significam uma elipse",
+      "Não confunda uma circunferência escalada com uma elipse"
     ]
   },
   {
-    "label": "Check the signs",
-    "section": "Check the signs",
+    "label": "Verifique os sinais",
+    "section": "Verifique os sinais",
     "subgoals": [
-      "Opposite signs mean a hyperbola",
-      "Same signs rule out a hyperbola",
-      "Classify without completing the square"
+      "Sinais opostos significam uma hipérbole",
+      "Sinais iguais descartam uma hipérbole",
+      "Classifique sem completar o quadrado"
     ]
   }
 ]

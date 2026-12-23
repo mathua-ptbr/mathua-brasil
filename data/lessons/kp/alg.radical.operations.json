@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adding and subtracting like radicals",
-    "section": "Adding and subtracting like radicals",
+    "label": "Adição e subtração de radicais semelhantes",
+    "section": "Adição e subtração de radicais semelhantes",
     "subgoals": [
-      "Match the radicals before combining",
-      "Add or subtract only the coefficients",
-      "Leave unlike radicals separate"
+      "Iguale os radicais antes de combinar",
+      "Some ou subtraia apenas os coeficientes",
+      "Deixe radicais diferentes separados"
     ]
   },
   {
-    "label": "Simplifying before combining",
-    "section": "Simplifying before combining",
+    "label": "Simplificação antes de combinar",
+    "section": "Simplificar antes de combinar",
     "subgoals": [
-      "Simplify each radical first",
-      "Compare the remaining radicals",
-      "Combine only the terms that now match"
+      "Simplifique cada radical primeiro",
+      "Compare os radicais restantes",
+      "Combine apenas os termos que agora coincidem"
     ]
   },
   {
-    "label": "Multiplying and dividing",
-    "section": "Multiplying and dividing",
+    "label": "Multiplicação e divisão",
+    "section": "Multiplicação e divisão",
     "subgoals": [
-      "Multiply the numbers under a common root",
-      "Divide under a common root",
-      "Simplify the result at the end"
+      "Multiplique os números sob uma raiz comum",
+      "Divida sob uma raiz comum",
+      "Simplifique o resultado no final"
     ]
   }
 ]

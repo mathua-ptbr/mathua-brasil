@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Rewrite as an exponent",
-      "Match the base",
-      "Evaluate the log"
+      "Reescrever como potência",
+      "Igualar a base",
+      "Calcular o logaritmo"
     ]
   },
   {
-    "label": "Basic identities",
-    "section": "Basic identities",
+    "label": "Identidades básicas",
+    "section": "Identidades básicas",
     "subgoals": [
-      "Evaluate log of 1",
-      "Evaluate log of the base",
-      "Evaluate powers"
+      "Calcular o logaritmo de 1",
+      "Calcular o logaritmo da base",
+      "Calcular potências"
     ]
   },
   {
-    "label": "Properties of logarithms",
-    "section": "Properties of logarithms",
+    "label": "Propriedades dos logaritmos",
+    "section": "Propriedades dos logaritmos",
     "subgoals": [
-      "Apply the product property",
-      "Apply the power property",
-      "Simplify evaluations"
+      "Aplicar a propriedade do produto",
+      "Aplicar a propriedade da potência",
+      "Simplificar os cálculos"
     ]
   }
 ]

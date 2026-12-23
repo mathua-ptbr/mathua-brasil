@@ -1,27 +1,27 @@
-# Translated conic equations
+# Equações de cônicas transladadas
 
-A conic can be moved without changing its shape. Replacing \(x\) by \(x - h\) and \(y\) by \(y - k\) translates the graph so that its center moves from the origin to \((h, k)\).
+Uma cônica pode ser deslocada sem que sua forma mude. Substituir \(x\) por \(x - h\) e \(y\) por \(y - k\) translada o gráfico de modo que seu centro passe da origem para \((h, k)\).
 
-## Reading the center
+## Lendo o centro
 
-The standard ellipse
+A elipse padrão
 \[
 \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1
 \]
-is centered at the origin. The translated ellipse
+tem centro na origem. A elipse transladada
 \[
 \frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1
 \]
-is centered at \((h, k)\). Each squared term vanishes at the corresponding coordinate of the center. For example,
+tem centro em \((h, k)\). Cada termo ao quadrado se anula na coordenada correspondente do centro. Por exemplo,
 \[
 \frac{(x - 3)^2}{25} + \frac{(y + 2)^2}{9} = 1
 \]
-is centered at \((3, -2)\). The plus sign inside the second square means the center has \(y = -2\), not \(y = 2\).
+tem centro em \((3, -2)\). O sinal de mais dentro do segundo quadrado significa que o centro tem \(y = -2\), e não \(y = 2\).
 
-## The standard form
+## A forma padrão
 
-To read a translated conic, compare each numerator with the pattern \((x - h)^2\) and \((y - k)^2\). A term \((x + 4)^2\) is \((x - (-4))^2\), so its center coordinate is \(-4\). The denominators give the squares of the semi-axes, so \(a\) and \(b\) are the positive square roots of those denominators.
+Para ler uma cônica transladada, compare cada numerador com o padrão \((x - h)^2\) e \((y - k)^2\). Um termo \((x + 4)^2\) é \((x - (-4))^2\), então sua coordenada do centro é \(-4\). Os denominadores fornecem os quadrados dos semieixos, de modo que \(a\) e \(b\) são as raízes quadradas positivas desses denominadores.
 
-## Center coordinates and sums
+## Coordenadas do centro e somas
 
-Once the center \((h, k)\) is known, questions about the center reduce to arithmetic. The sum of the coordinates is \(h + k\), and the midpoint of the major axis is the same point. Translation changes the center but not the lengths \(a\) and \(b\), so the shape and orientation stay fixed.
+Uma vez conhecido o centro \((h, k)\), as perguntas sobre o centro se reduzem a aritmética. A soma das coordenadas é \(h + k\), e o ponto médio do eixo maior é o mesmo ponto. A translação muda o centro, mas não os comprimentos \(a\) e \(b\), portanto a forma e a orientação permanecem fixas.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Orders of magnitude",
-    "section": "Orders of magnitude",
+    "label": "Ordens de grandeza",
+    "section": "Ordens de magnitude",
     "subgoals": [
-      "Count orders of magnitude",
-      "Use base 10",
-      "Distinguish ratios from differences"
+      "Contar ordens de grandeza",
+      "Usar base 10",
+      "Distinguir razões de diferenças"
     ]
   },
   {
-    "label": "Decades and factors",
-    "section": "Decades and factors",
+    "label": "Décadas e fatores",
+    "section": "Décadas e fatores",
     "subgoals": [
-      "Convert decades to a factor",
-      "Convert a factor to decades",
-      "Read a scale change as multiplication"
+      "Converter décadas em um fator",
+      "Converter um fator em décadas",
+      "Ler uma mudança de escala como multiplicação"
     ]
   },
   {
-    "label": "Reading a logarithm",
-    "section": "Reading a logarithm",
+    "label": "Ler um logaritmo",
+    "section": "Lendo um logaritmo",
     "subgoals": [
-      "Evaluate a base-10 logarithm",
-      "Relate logarithms to exponents",
-      "Place a value between powers of ten"
+      "Calcular o valor de um logaritmo de base 10",
+      "Relacionar logaritmos a expoentes",
+      "Posicionar um valor entre potências de dez"
     ]
   }
 ]

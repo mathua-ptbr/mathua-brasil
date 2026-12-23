@@ -1,15 +1,15 @@
 {
   "concept": "alg.log.scale",
-  "setup": "The scale is base 10, so a factor of \\(10^k\\) is \\(k\\) orders of magnitude.",
+  "setup": "A escala é de base 10, então um fator de \\(10^k\\) corresponde a \\(k\\) ordens de magnitude.",
   "steps": [
     {
       "fact": "exponent",
-      "say": "The exponent is \\([[exponent]]\\), which counts the powers of ten."
+      "say": "O expoente é \\([[exponent]]\\), que conta as potências de dez."
     },
     {
       "fact": "value",
-      "say": "The corresponding value is \\(10^{[[exponent]]} = [[value]]\\)."
+      "say": "O valor correspondente é \\(10^{[[exponent]]} = [[value]]\\)."
     }
   ],
-  "answer": "The scale change corresponds to \\([[exponent]]\\) powers of ten, with value \\([[value]]\\)."
+  "answer": "A mudança de escala corresponde a \\([[exponent]]\\) potências de dez, com valor \\([[value]]\\)."
 }

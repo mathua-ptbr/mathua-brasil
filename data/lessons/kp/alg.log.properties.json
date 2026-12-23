@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Recall the log definition",
-      "Identify the base",
-      "Prepare to transform"
+      "Recordar a definição de logaritmo",
+      "Identificar a base",
+      "Preparar para transformar"
     ]
   },
   {
-    "label": "Basic identities",
-    "section": "Basic identities",
+    "label": "Identidades básicas",
+    "section": "Identidades básicas",
     "subgoals": [
-      "Apply the zero and one logs",
-      "Use the inverse property",
-      "Combine simple cases"
+      "Aplicar os logaritmos de zero e de um",
+      "Usar a propriedade inversa",
+      "Combinar casos simples"
     ]
   },
   {
-    "label": "Properties of logarithms",
-    "section": "Properties of logarithms",
+    "label": "Propriedades dos logaritmos",
+    "section": "Propriedades dos logaritmos",
     "subgoals": [
-      "Expand a product log",
-      "Expand a quotient log",
-      "Bring exponents out"
+      "Expandir o logaritmo de um produto",
+      "Expandir o logaritmo de um quociente",
+      "Trazer os expoentes para fora"
     ]
   }
 ]

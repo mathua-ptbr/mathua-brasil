@@ -1,29 +1,29 @@
-# A line through two points
+# Uma reta por dois pontos
 
-Two points determine a line, and the slope-intercept form needs two numbers: the slope and the intercept. Both come from the coordinates, and the subtraction order must match on top and bottom.
+Dois pontos determinam uma reta, e a forma reduzida precisa de dois números: o coeficiente angular e o coeficiente linear. Ambos vêm das coordenadas, e a ordem da subtração deve ser a mesma no numerador e no denominador.
 
-## Slope first
+## Primeiro o coeficiente angular
 
-The slope is the change in \(y\) divided by the change in \(x\):
+O coeficiente angular é a variação em \(y\) dividida pela variação em \(x\):
 
 \[
 m=\frac{y_2-y_1}{x_2-x_1}.
 \]
 
-Subtract the coordinates in the same order in the numerator and the denominator. Reversing one subtraction and not the other changes the sign, which is the commonest error in this topic.
+Subtraia as coordenadas na mesma ordem no numerador e no denominador. Inverter uma subtração e não a outra muda o sinal, que é o erro mais comum nesse assunto.
 
-## Point into the equation
+## Substituir o ponto na equação
 
-Write \(y=mx+b\) and substitute one known point. With \(m\) already known, the only unknown is \(b\), so
+Escreva \(y=mx+b\) e substitua um ponto conhecido. Com \(m\) já conhecido, a única incógnita é \(b\), então
 
 \[
 b=y_1-mx_1.
 \]
 
-Either point gives the same \(b\). A useful check is to substitute the second point as well; if the equation fails there, the slope or the intercept is wrong.
+Qualquer um dos pontos fornece o mesmo \(b\). Uma verificação útil é substituir também o segundo ponto; se a equação não for satisfeita ali, o coeficiente angular ou o coeficiente linear está errado.
 
-## Checking the line
+## Conferindo a reta
 
-A finished answer should pass both points and show the slope read from the equation. Substitute both coordinates: the two sides must be equal. If the question asks only for the right-hand side, enter the expression and not the whole equation.
+Uma resposta finalizada deve passar pelos dois pontos e mostrar o coeficiente angular lido da equação. Substitua as duas coordenadas: os dois lados devem ser iguais. Se a questão pedir apenas o lado direito, insira a expressão e não a equação inteira.
 
-The intercept is where the line crosses the \(y\)-axis, so it is the value of \(y\) at \(x=0\). That is exactly what \(b\) measures, and it is why the point \((0,b)\) is always on the line.
+O coeficiente linear é onde a reta cruza o eixo \(y\), ou seja, é o valor de \(y\) quando \(x=0\). É exatamente isso que \(b\) mede, e é por isso que o ponto \((0,b)\) sempre pertence à reta.

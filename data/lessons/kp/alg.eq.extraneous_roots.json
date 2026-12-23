@@ -1,29 +1,29 @@
 [
   {
-    "label": "Loss of roots",
-    "section": "Loss of Roots",
+    "label": "Perda de raízes",
+    "section": "Perda de raízes",
     "subgoals": [
-      "Recognize when operations lose roots",
-      "Avoid dividing by a variable",
-      "Preserve all solutions"
+      "Reconhecer quando operações perdem raízes",
+      "Evitar dividir por uma variável",
+      "Preservar todas as soluções"
     ]
   },
   {
-    "label": "Correct method",
-    "section": "Correct method",
+    "label": "Método correto",
+    "section": "Método correto",
     "subgoals": [
-      "Factor instead of canceling",
-      "Keep every factor",
-      "List all solutions"
+      "Fatorar em vez de cancelar",
+      "Manter todos os fatores",
+      "Listar todas as soluções"
     ]
   },
   {
-    "label": "Loss of roots by squaring",
-    "section": "Loss of roots by squaring",
+    "label": "Perda de raízes por elevar ao quadrado",
+    "section": "Perda de raízes ao elevar ao quadrado",
     "subgoals": [
-      "Square carefully",
-      "Check for extraneous roots",
-      "Reject values that fail"
+      "Elevar ao quadrado com cuidado",
+      "Verificar raízes estranhas",
+      "Rejeitar valores que não satisfazem"
     ]
   }
 ]

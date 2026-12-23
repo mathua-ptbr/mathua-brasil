@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is an inverse function",
-    "section": "What is an inverse function",
+    "label": "O que é uma função inversa",
+    "section": "O que é uma função inversa",
     "subgoals": [
-      "Swap inputs and outputs",
-      "Solve for the new variable",
-      "Write f^-1"
+      "Trocar entradas e saídas",
+      "Resolver para a nova variável",
+      "Escrever f^-1"
     ]
   },
   {
-    "label": "Restricting the domain",
-    "section": "Making a function invertible by restricting its domain",
+    "label": "Restringir o domínio",
+    "section": "Tornando uma função invertível restringindo seu domínio",
     "subgoals": [
-      "Find where the function is one-to-one",
-      "Restrict the domain",
-      "Define the inverse on it"
+      "Encontrar onde a função é injetora",
+      "Restringir o domínio",
+      "Definir a inversa nele"
     ]
   },
   {
-    "label": "Inverse function theorem",
-    "section": "Inverse function theorem",
+    "label": "Teorema da função inversa",
+    "section": "Teorema da função inversa",
     "subgoals": [
-      "State the differentiability condition",
-      "Compute the inverse derivative",
-      "Apply to examples"
+      "Enunciar a condição de diferenciabilidade",
+      "Calcular a derivada da inversa",
+      "Aplicar a exemplos"
     ]
   }
 ]

@@ -1,27 +1,27 @@
-# Quadratic regression
+# Regressão quadrática
 
-Quadratic regression fits a parabola \(y = ax^2 + bx + c\) to a set of points. The three coefficients are chosen so that the squared vertical distances from the points to the curve are as small as possible.
+A regressão quadrática ajusta uma parábola \(y = ax^2 + bx + c\) a um conjunto de pontos. Os três coeficientes são escolhidos de modo que as distâncias verticais ao quadrado dos pontos até a curva sejam as menores possíveis.
 
-## The leading coefficient
+## O coeficiente principal
 
-The coefficient \(a\) controls the curvature and the direction of opening. A positive \(a\) opens upward, a negative \(a\) opens downward, and a larger magnitude makes the parabola narrower.
+O coeficiente \(a\) controla a curvatura e a direção da abertura. Um \(a\) positivo abre para cima, um \(a\) negativo abre para baixo, e uma magnitude maior torna a parábola mais estreita.
 
-In a least-squares fit the coefficient is found by solving the normal equations. The equations come from setting the partial derivatives of the squared error to zero, which produces one linear equation for each coefficient.
+Em um ajuste por mínimos quadrados, o coeficiente é encontrado resolvendo as equações normais. As equações vêm de igualar a zero as derivadas parciais do erro quadrático, o que produz uma equação linear para cada coeficiente.
 
-When the data lie exactly on a parabola, the fit recovers the coefficients without error. Substituting any three points that are not collinear determines a unique parabola, and the remaining points must agree with it.
+Quando os dados estão exatamente sobre uma parábola, o ajuste recupera os coeficientes sem erro. Substituir quaisquer três pontos não colineares determina uma única parábola, e os demais pontos devem concordar com ela.
 
-## The constant term
+## O termo constante
 
-The constant term is the fitted value at \(x = 0\). If the data include the point \((0, y_0)\), the constant term is \(y_0\) in an exact fit.
+O termo constante é o valor ajustado em \(x = 0\). Se os dados incluírem o ponto \((0, y_0)\), o termo constante é \(y_0\) em um ajuste exato.
 
-The constant term does not describe the vertex or the curvature. It only fixes the height where the parabola crosses the y-axis, and shifting every y-value by a constant shifts \(c\) by the same amount.
+O termo constante não descreve o vértice nem a curvatura. Ele apenas fixa a altura em que a parábola cruza o eixo y, e deslocar todos os valores de y por uma constante desloca \(c\) na mesma quantidade.
 
-For the points \((-1, 0)\), \((0, -3)\) and \((1, -4)\), the exact fit has \(c = -3\). The other coefficients then follow from the two remaining equations.
+Para os pontos \((-1, 0)\), \((0, -3)\) e \((1, -4)\), o ajuste exato tem \(c = -3\). Os outros coeficientes então decorrem das duas equações restantes.
 
-## A predicted value
+## Um valor previsto
 
-Prediction substitutes a new input into the fitted equation. For a quadratic, the arithmetic is one square, one product and one addition.
+A previsão substitui uma nova entrada na equação ajustada. Para uma função quadrática, a aritmética é um quadrado, um produto e uma adição.
 
-With \(y = 2x^2 - 3x + 1\), the prediction at \(x = 4\) is \(2 \times 16 - 3 \times 4 + 1 = 21\). The same equation gives 1 at \(x = 0\) and 0 at \(x = 1\).
+Com \(y = 2x^2 - 3x + 1\), a previsão em \(x = 4\) é \(2 \times 16 - 3 \times 4 + 1 = 21\). A mesma equação dá 1 em \(x = 0\) e 0 em \(x = 1\).
 
-A prediction is only as good as the model. A parabola can fit a curved pattern well inside the data range and still mislead outside it, so extrapolation needs a reason beyond the coefficient values.
+Uma previsão vale tanto quanto o modelo. Uma parábola pode ajustar bem um padrão curvo dentro do intervalo dos dados e ainda enganar fora dele, então a extrapolação precisa de uma razão além dos valores dos coeficientes.

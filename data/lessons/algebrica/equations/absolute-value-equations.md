@@ -1,16 +1,16 @@
-> Content sourced from [Algebrica](https://algebrica.org/absolute-value-equations/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/absolute-value-equations/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-Absolute value equations are a particular class of [equations](<../equations>) in which the variable \( x \) appears within an [absolute value](<../absolute-value>) expression. The absolute value represents how far a [number](<../types-of-numbers>) is from zero on the number line, regardless of its sign. It transforms any real number into its non-negative counterpart according to the following rule:
+As equações com valor absoluto são uma classe particular de [equações](<../equations>) nas quais a variável \( x \) aparece dentro de uma [expressão com valor absoluto](<../absolute-value>). O valor absoluto representa a distância de um [número](<../types-of-numbers>) até o zero na reta numérica, independentemente do seu sinal. Ele transforma qualquer número real em seu correspondente não negativo de acordo com a seguinte regra:
 
-\[|x| = \begin{cases} +x & \text{if } x \geq 0 \quad \forall \, x \in \mathbb{R} \\\\[0.6em] -x & \text{if } x < 0 \quad \forall \, x \in \mathbb{R} \end{cases} \]
+\[|x| = \begin{cases} +x & \text{se } x \geq 0 \quad \forall \, x \in \mathbb{R} \\\\[0.6em] -x & \text{se } x < 0 \quad \forall \, x \in \mathbb{R} \end{cases} \]
 
-When solving an equation that involves an absolute value, it is essential to consider both possible cases (positive and negative) since the sign of the expression inside the bars determines which definition must be applied. This process often leads to two separate linear equations that need to be examined individually.
+Ao resolver uma equação que envolve um valor absoluto, é essencial considerar os dois casos possíveis (positivo e negativo), pois o sinal da expressão dentro das barras determina qual definição deve ser aplicada. Esse processo frequentemente leva a duas equações lineares separadas que precisam ser examinadas individualmente.
 
-## Properties
+## Propriedades
 
-The [absolute value function](<../absolute-value-function>) \( |x| \) obeys several essential algebraic properties that describe how it interacts with basic arithmetic operations and comparisons. Understanding these rules is fundamental when simplifying expressions or solving equations that include absolute values. The following list summarizes the key properties that characterize the behavior of absolute values in real numbers:
+A [função valor absoluto](<../absolute-value-function>) \( |x| \) obedece a várias propriedades algébricas essenciais que descrevem como ela interage com as operações aritméticas básicas e com comparações. Compreender essas regras é fundamental ao simplificar expressões ou resolver equações que incluem valores absolutos. A lista a seguir resume as principais propriedades que caracterizam o comportamento dos valores absolutos nos números reais:
 
 \[|x| = |-x| \quad \forall x \in \mathbb{R} \]
 
@@ -29,93 +29,93 @@ The [absolute value function](<../absolute-value-function>) \( |x| \) obeys seve
 
 \[\sqrt{x^2} = |x| \quad \forall x \in \mathbb{R} \]
 
-##### These properties are useful for manipulating expressions involving absolute values and for simplifying calculations when solving related equations.
+##### Essas propriedades são úteis para manipular expressões que envolvem valores absolutos e para simplificar cálculos ao resolver equações relacionadas.
 
-## Solving absolute value equations
+## Resolução de equações com valor absoluto
 
-To solve equations involving absolute values, it is necessary to analyze the expression inside the bars and consider the possible signs it can assume. The general approach depends on the type of equation: whether the absolute value is equal to a constant or to another expression. In each case, the solution process involves separating the equation into distinct cases, reflecting the definition of the absolute value function.
+Para resolver equações que envolvem valores absolutos, é necessário analisar a expressão dentro das barras e considerar os possíveis sinais que ela pode assumir. A abordagem geral depende do tipo de equação: se o valor absoluto é igual a uma constante ou a outra expressão. Em cada caso, o processo de resolução envolve separar a equação em casos distintos, refletindo a definição da função valor absoluto.
 
-Let’s consider the basic case: \[|A(x)| = a \]
+Vamos considerar o caso básico: \[|A(x)| = a \]
 
-In general, if \( a \geq 0 \), the equation is equivalent to \( A(x) = a \) or \( A(x) = -a \). If \( a < 0 \), the equation has no solution. For example, the equation \( |3 + 2x| = -2 \) has no solution because the absolute value of an expression can never be negative.
+Em geral, se \( a \geq 0 \), a equação é equivalente a \( A(x) = a \) ou \( A(x) = -a \). Se \( a < 0 \), a equação não tem solução. Por exemplo, a equação \( |3 + 2x| = -2 \) não tem solução porque o valor absoluto de uma expressão nunca pode ser negativo.
 
 
-Let’s now consider the case:
+Vamos agora considerar o caso:
 
 \[|A(x)| = B(x) \]
 
-and solving it requires taking into account the sign of the absolute value when performing the calculations.
+e resolvê-lo exige levar em conta o sinal do valor absoluto ao realizar os cálculos.
 
-## Example 1
+## Exemplo 1
 
-Let’s solve the equation: \[|2x - 4| = x + 1 \]
-
-
-First, we analyze the sign of the expression inside the absolute value. We have \( 2x - 4 \geq 0 \), which leads to \( x \geq 2 \).
-
-According to (1), the equation becomes:
-
-\[|2x - 4| = \begin{cases} 2x-4 & \text{if } x \geq 2\\\\[0.5em] -2x+4 & \text{if } x < 2 \end{cases} \]
+Vamos resolver a equação: \[|2x - 4| = x + 1 \]
 
 
-Let’s now solve the first system given by:
+Primeiro, analisamos o sinal da expressão dentro do valor absoluto. Temos \( 2x - 4 \geq 0 \), o que leva a \( x \geq 2 \).
+
+De acordo com (1), a equação se torna:
+
+\[|2x - 4| = \begin{cases} 2x-4 & \text{se } x \geq 2\\\\[0.5em] -2x+4 & \text{se } x < 2 \end{cases} \]
+
+
+Vamos agora resolver o primeiro sistema dado por:
 
 \[\begin{cases} x \geq 2 \\\\[0.5em] 2x - 4 = x + 1 \end{cases} \]
 
 \[\begin{cases} x \geq 2 \\\\[0.5em] 2x - x = + 1 + 4 \rightarrow x = 5 \end{cases} \]
 
-This solution is acceptable because it satisfies the condition \( x \geq 2 \).
+Essa solução é aceitável porque satisfaz a condição \( x \geq 2 \).
 
-##### What we have just seen is a [system of inequalities](<../systems-of-inequalities>) with one variable and two inequalities. Explore the related entry to learn more about the solving process and how to handle more complex cases.
+##### O que acabamos de ver é um [sistema de inequações](<../systems-of-inequalities>) com uma variável e duas inequações. Explore o verbete relacionado para saber mais sobre o processo de resolução e como lidar com casos mais complexos.
 
 
-Let’s now solve the second system given by:
+Vamos agora resolver o segundo sistema dado por:
 
 \[\begin{cases} x < 2 \\\\[0.5em] -2x + 4 = x + 1 \end{cases} \]
 
 \[\begin{cases} x < 2 \\\\[0.5em] -2x -x =+ 1 - 4\rightarrow -3x = -3 \rightarrow x = 1 \end{cases} \]
 
-This solution is acceptable because it satisfies the condition \( x < 2 \).
+Essa solução é aceitável porque satisfaz a condição \( x < 2 \).
 
-The solution to the equation is:
+A solução da equação é:
 
 \[x= 1 \quad x=5\]
 
-## Example 2
+## Exemplo 2
 
-Let’s solve the equation: \[\frac{|3x|}{|x+1|} = |x|\]
+Vamos resolver a equação: \[\frac{|3x|}{|x+1|} = |x|\]
 
-We are dealing with a rational equation for which it is necessary to determine the conditions of existence, which in this case correspond to the values of \( x \) that make the denominator zero. The denominator becomes zero when \( x = -1 \), so this value must be excluded from the set of solutions.
+Estamos lidando com uma equação racional para a qual é necessário determinar as condições de existência, que neste caso correspondem aos valores de \( x \) que anulam o denominador. O denominador se anula quando \( x = -1 \), então esse valor deve ser excluído do conjunto de soluções.
 
 
-Using the properties of absolute value, we can rewrite the equation as:
+Usando as propriedades do valor absoluto, podemos reescrever a equação como:
 
 \[3 \left| \frac{x}{x+1} \right| = |x|\]
 
 
-We must therefore analyze the signs of the expressions. Let’s start by considering the following case:
+Devemos, portanto, analisar os sinais das expressões. Vamos começar considerando o seguinte caso:
 
 \[\frac{3x}{x+1} = x \rightarrow 3x = x^2 + x \rightarrow x^2 -2x \rightarrow x(x - 2)\]
 
-We have obtained a straightforward [quadratic equation](<quadratic-equations>) whose solutions are:
+Obtivemos uma [equação do 2º grau](<quadratic-equations>) simples cujas soluções são:
 
 \[x=0 \quad x= 2\]
 
-Both solutions are acceptable because they are different from \( -1 \).
+Ambas as soluções são aceitáveis porque são diferentes de \( -1 \).
 
-##### We solved the quadratic equation without using the [quadratic formula](<quadratic-formula>), by [factoring](<../factoring-quadratic-equations/>) the corresponding [polynomial](<../polynomials>) and finding the values of \( x \) that make each linear factor equal to zero.
+##### Resolvemos a equação do 2º grau sem usar a [fórmula de Bhaskara](<quadratic-formula>), por meio da [fatoração](<../factoring-quadratic-equations/>) do [polinômio](<../polynomials>) correspondente e encontrando os valores de \( x \) que anulam cada fator linear.
 
 
-Let’s now consider the case:
+Vamos agora considerar o caso:
 
 \[\frac{3x}{x+1} = -x \rightarrow 3x = -x^2 - x \rightarrow x^2 + 4x \rightarrow x(x +4)\]
 
-Proceeding as above we have obtained a straightforward quadratic equation whose solutions are:
+Procedendo como acima, obtivemos uma equação do 2º grau simples cujas soluções são:
 
 \[x=0 \quad x= -4\]
 
-Both solutions are acceptable because they are different from \( -1 \).
+Ambas as soluções são aceitáveis porque são diferentes de \( -1 \).
 
-The solution to the equation is:
+A solução da equação é:
 
 \[x=-4 \quad x=0 \quad x= 2 \]

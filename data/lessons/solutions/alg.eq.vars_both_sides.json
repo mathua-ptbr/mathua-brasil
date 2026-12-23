@@ -1,19 +1,19 @@
 {
   "concept": "alg.eq.vars_both_sides",
-  "setup": "The equation has x on both sides: [[a]]x + [[b]] = [[c]]x + [[d]].",
+  "setup": "A equação tem x em ambos os lados: [[a]]x + [[b]] = [[c]]x + [[d]].",
   "steps": [
     {
       "fact": "diff",
-      "say": "The x terms must be gathered onto one side before x can be isolated. Moving [[c]]x across gives a difference of [[a]] − [[c]] = [[diff]] on the left."
+      "say": "Os termos com x devem ser reunidos em um só lado antes que x possa ser isolado. Passando [[c]]x para o outro lado, obtemos uma diferença de [[a]] − [[c]] = [[diff]] no lado esquerdo."
     },
     {
       "fact": "rhs",
-      "say": "The constants end up on the right: [[d]] − [[b]] = [[rhs]]."
+      "say": "As constantes ficam no lado direito: [[d]] − [[b]] = [[rhs]]."
     },
     {
       "fact": "x",
-      "say": "Dividing through by the coefficient finishes it."
+      "say": "Dividindo tudo pelo coeficiente, concluímos."
     }
   ],
-  "answer": "So x = [[x]]."
+  "answer": "Portanto, x = [[x]]."
 }

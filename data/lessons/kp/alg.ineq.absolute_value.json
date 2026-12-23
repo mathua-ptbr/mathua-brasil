@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Recognize an absolute value inequality",
-      "Set up the two cases",
-      "Solve each interval"
+      "Reconhecer uma inequação modular",
+      "Montar os dois casos",
+      "Resolver cada intervalo"
     ]
   },
   {
-    "label": "Triangle inequality",
-    "section": "The triangle inequality",
+    "label": "Desigualdade triangular",
+    "section": "A desigualdade triangular",
     "subgoals": [
-      "State the inequality",
-      "Apply it to bounds",
-      "Use it in proofs"
+      "Enunciar a desigualdade",
+      "Aplicá-la a limites",
+      "Usá-la em demonstrações"
     ]
   },
   {
-    "label": "Non-constant right side",
-    "section": "Inequalities with a non-constant right-hand side",
+    "label": "Lado direito não constante",
+    "section": "Inequações com lado direito não constante",
     "subgoals": [
-      "Split by the sign of the right side",
-      "Solve the resulting cases",
-      "Unite the solutions"
+      "Separar pelo sinal do lado direito",
+      "Resolver os casos resultantes",
+      "Unir as soluções"
     ]
   }
 ]

@@ -1,19 +1,19 @@
 {
   "concept": "alg.quad.vertex_form",
-  "setup": "You are writing \\(y = [[quad]]\\) in vertex form.",
+  "setup": "Você está escrevendo \\(y = [[quad]]\\) na forma canônica.",
   "steps": [
     {
       "fact": "half",
-      "say": "Half of the \\(x\\)-coefficient is \\([[half]]\\), so the completed square is \\([[square]]\\)."
+      "say": "A metade do coeficiente de \\(x\\) é \\([[half]]\\), então o quadrado completado é \\([[square]]\\)."
     },
     {
       "fact": "k",
-      "say": "Adjusting the constant leaves \\(y = [[vertex_form]]\\), so \\(h = [[h]]\\) and \\(k = [[k]]\\)."
+      "say": "Ajustando a constante, obtém-se \\(y = [[vertex_form]]\\), logo \\(h = [[h]]\\) e \\(k = [[k]]\\)."
     },
     {
       "fact": "h",
-      "say": "The pair is \\([[h]],[[k]]\\), with \\(h\\) first."
+      "say": "O par é \\([[h]],[[k]]\\), com \\(h\\) primeiro."
     }
   ],
-  "answer": "So \\(y = [[vertex_form]]\\) and \\((h,k) = ([[h]],[[k]])\\)."
+  "answer": "Portanto, \\(y = [[vertex_form]]\\) e \\((h,k) = ([[h]],[[k]])\\)."
 }

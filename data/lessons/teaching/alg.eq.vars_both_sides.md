@@ -1,259 +1,259 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Solving Multistep Linear Equations
+# Resolvendo Equações Lineares com Várias Etapas
 
-We solved equations in  the section  where only one step was needed to isolate the variable. Now we will work with equations that need more than one step.
+Resolvemos equações na seção em que era necessária apenas uma etapa para isolar a variável. Agora vamos trabalhar com equações que precisam de mais de uma etapa.
 
-## Solving Two-Step Equations
+## Resolvendo Equações de Duas Etapas
 
-**Example**
+**Exemplo**
 
-A water tank can hold up to 140 gallons of water, but it starts with only 5 gallons. A tap is turned on, pouring 15 gallons of water into the tank every minute. After how many minutes will the tank be full?
+Um tanque de água pode conter até 530 litros de água, mas começa com apenas 19 litros. Uma torneira é aberta, despejando 57 litros de água no tanque a cada minuto. Depois de quantos minutos o tanque estará cheio?
 
-You might recognize that this is a "rate" scenario like we explored in  the section . If you didn't notice that, you can still explore the given information with a table. You may find a pattern that helps you understand the question better. (And even if you do not find a pattern, spending some time thinking about these quantities stills helps to understand the question better.)
+Você pode reconhecer que este é um cenário de "taxa" como exploramos na seção. Se você não percebeu isso, ainda pode explorar as informações dadas com uma tabela. Você pode encontrar um padrão que ajude a entender melhor a questão. (E mesmo que você não encontre um padrão, passar algum tempo pensando nessas quantidades ainda ajuda a entender melhor a questão.)
 
-Each additional minute of time gives us 15 more gallons of water. So after $t$ minutes, we've added "15 times $t$" gallons of water to the 5 gallons that we started with. So after $t$ minutes, we have $15t+5$ gallons. To find when the tank will be full with 140 gallons, we can write the equation
-
-$$
- 15t+5=140 
-$$
-
-This is the same equation we would get if we apply  the rate model formula .
-
-To solve this, first we isolate the variable term, $15t$. We need to "remove" the 5 from the left side of the equation. We can do this in a legal way using the  addition property of equality  by subtracting 5 from each side of the equation. Once the variable term is isolated, we can eliminate its coefficient and solve for $t$.
-
-The full process is:
+Cada minuto adicional de tempo nos dá 57 litros a mais de água. Então, após $t$ minutos, adicionamos "57 vezes $t$" litros de água aos 19 litros com que começamos. Assim, após $t$ minutos, temos $57t+19$ litros. Para descobrir quando o tanque estará cheio com 530 litros, podemos escrever a equação
 
 $$
-\begin{aligned}15t+5&=140 \\ 15t+5\subtractright{5}&=140\subtractright{5} \\ 15t&=135 \\ \divideunder{15t}{15}&=\divideunder{135}{15} \\ t&=9\end{aligned}
+ 57t+19=530 
 $$
 
-We should check this possible solution by substituting 9 in for $t$ in the original equation:
+Esta é a mesma equação que obteríamos se aplicássemos a fórmula do modelo de taxa.
+
+Para resolver isso, primeiro isolamos o termo com a variável, $57t$. Precisamos "remover" o 19 do lado esquerdo da equação. Podemos fazer isso de forma legal usando a propriedade aditiva da igualdade, subtraindo 19 de cada lado da equação. Uma vez que o termo com a variável esteja isolado, podemos eliminar seu coeficiente e resolver para $t$.
+
+O processo completo é:
 
 $$
-\begin{aligned}15t+5&=140 \\ 15(\substitute{9})+5&\wonder{=}140 \\ 135+5&\confirm{=}140\end{aligned}
+\begin{aligned}57t+19&=530 \\ 57t+19\subtractright{19}&=530\subtractright{19} \\ 57t&=511 \\ \divideunder{57t}{57}&=\divideunder{511}{57} \\ t&=9\end{aligned}
 $$
 
-And the solution 9 is verified.
+Devemos verificar esta possível solução substituindo 9 no lugar de $t$ na equação original:
 
-This problem had *context*. It was not simply solving an equation. It came with a story about a tank filling with water. So we should report a conclusion that uses that context. Something like "The tank will be full after 9 minutes."
+$$
+\begin{aligned}57t+19&=530 \\ 57(\substitute{9})+19&\wonder{=}530 \\ 513+19&\confirm{=}530\end{aligned}
+$$
 
-In solving the two-step equation in  the example , we first isolated the variable expression $15t$ and then eliminated the coefficient 15 by dividing each side of the equation by 15. These two steps are the heart of our approach to solving linear equations. Try these two steps in the following exercise.
+E a solução 9 está verificada.
 
-**Exercise**
+Este problema tinha *contexto*. Não era simplesmente resolver uma equação. Ele vinha com uma história sobre um tanque enchendo com água. Então devemos relatar uma conclusão que use esse contexto. Algo como "O tanque estará cheio após 9 minutos."
 
-In  the section , there was  the example . In that example, some background information let us set up an equation, but we didn't try to solve it. Now we can try solving it.
+Ao resolver a equação de duas etapas no exemplo, primeiro isolamos a expressão com a variável $57t$ e depois eliminamos o coeficiente 57 dividindo cada lado da equação por 57. Essas duas etapas são o coração da nossa abordagem para resolver equações lineares. Tente essas duas etapas no exercício a seguir.
 
-**Exercise**
+**Exercício**
 
-## Solving Multistep Linear Equations
+Na seção, havia o exemplo. Naquele exemplo, algumas informações de contexto nos permitiram montar uma equação, mas não tentamos resolvê-la. Agora podemos tentar resolvê-la.
 
-More complicated equations might need a few setup steps before we can do the two important steps of isolating the variable term and eliminating the coefficient. Here is a general guide for what the full process can be like.
+**Exercício**
 
-Steps to Solve Linear Equations
+## Resolvendo Equações Lineares com Várias Etapas
 
-**Example**
+Equações mais complicadas podem precisar de algumas etapas de preparação antes que possamos fazer as duas etapas importantes de isolar o termo com a variável e eliminar o coeficiente. Aqui está um guia geral de como o processo completo pode ser.
 
-Ahmed has $$\$2500$$ in his savings account and is going to start saving $$\$550$$ per month. Julia has $$\$4600$$ in her savings account and is going to start saving $$\$250$$ per month. If this situation continues, how long will it take for Ahmed to catch up with Julia in savings?
+Etapas para Resolver Equações Lineares
 
-Ahmed saves $$\$550$$ per month, so he can save $550t$ dollars in $t$ months. With the $$\$2500$$ he started with, after $t$ months he has $550t + 2500$ dollars. Similarly, after $t$ months, Julia has $250t + 4600$ dollars. To find when those two accounts will have the same amount of money, we write the equation
+**Exemplo**
+
+Ahmed tem $$\$2500$$ em sua conta poupança e vai começar a economizar $$\$550$$ por mês. Julia tem $$\$4600$$ em sua conta poupança e vai começar a economizar $$\$250$$ por mês. Se essa situação continuar, quanto tempo levará para Ahmed alcançar Julia na poupança?
+
+Ahmed economiza $$\$550$$ por mês, então ele pode economizar $550t$ dólares em $t$ meses. Com os $$\$2500$$ com que começou, após $t$ meses ele tem $550t + 2500$ dólares. Da mesma forma, após $t$ meses, Julia tem $250t + 4600$ dólares. Para descobrir quando essas duas contas terão a mesma quantidade de dinheiro, escrevemos a equação
 
 $$
  550t + 2500 = 250t + 4600 
 $$
 
-Each side is simplified, but unlike earlier examples, we have the variable $t$ on *both* side of the equation. But we can still use  properties of equality  to have only one $t$-term. We can start by subtracting $250t$ from each side.
+Cada lado está simplificado, mas, diferentemente dos exemplos anteriores, temos a variável $t$ em *ambos* os lados da equação. Mas ainda podemos usar as propriedades da igualdade para ter apenas um termo com $t$. Podemos começar subtraindo $250t$ de cada lado.
 
 $$
 \begin{aligned}550t+2500&=250t+4600 \\ 550t+2500\subtractright{250t}&=250t+4600\subtractright{250t} \\ 300t+2500&=4600 \\ 300t+2500\subtractright{2500}&=4600\subtractright{2500} \\ 300t&=2100 \\ \divideunder{300t}{300}&=\divideunder{2100}{300} \\ t&=7\end{aligned}
 $$
 
-Checking the solution 7:
+Verificando a solução 7:
 
 $$
 \begin{aligned}550t+2500&=250t+4600 \\ 550(\substitute{7})+2500&\wonder{=}250(\substitute{7})+4600 \\ 3850+2500&\wonder{=}1750+4600 \\ 6350&\confirm{=}6350\end{aligned}
 $$
 
-Ahmed will catch up to Julia after 7 months.
+Ahmed alcançará Julia após 7 meses.
 
-**Exercise**
+**Exercício**
 
-In  the exercise , we could have moved variable terms to the *right* side of the equal sign and number terms to the *left* side. We chose not to, but there's no reason why we couldn't have done that. Let's explore:
+No exercício, poderíamos ter movido os termos com a variável para o lado *direito* do sinal de igual e os termos numéricos para o lado *esquerdo*. Escolhemos não fazer isso, mas não há razão pela qual não poderíamos ter feito. Vamos explorar:
 
 $$
 \begin{aligned}5-2x&=5x-9 \\ 5-2x\addright{2x}&=5x-9\addright{2x} \\ 5&=7x-9 \\ 5\addright{9}&=7x-9\addright{9} \\ 14&=7x \\ \divideunder{14}{7}&=\divideunder{7x}{7} \\ 2&=x\end{aligned}
 $$
 
-The solution is the same either way.
+A solução é a mesma de qualquer forma.
 
-Also, we could save a step by moving variable terms and constant terms in one step:
+Além disso, poderíamos economizar uma etapa movendo os termos com a variável e os termos constantes em uma única etapa:
 
 $$
 \begin{aligned}5-2x&=5x-9 \\ 5-2x\addright{2x+9}&=5x-9\addright{2x+9} \\ 14&=7x \\ \divideunder{14}{7}&=\divideunder{7x}{7} \\ 2&=x\end{aligned}
 $$
 
-For the sake of a slow and careful explanation, the examples in this chapter will move variable terms and number terms in separate steps.
+Para o bem de uma explicação lenta e cuidadosa, os exemplos deste capítulo moverão os termos com a variável e os termos numéricos em etapas separadas.
 
-The next example requires combining like terms.
+O próximo exemplo exige reduzir termos semelhantes.
 
-**Example**
+**Exemplo**
 
-Solve for $n$ in $n-9+3n=n-3n$.
+Resolva para $n$ em $n-9+3n=n-3n$.
 
-We start by combining like terms. After this, we can separate the $n$-terms and constant terms, proceeding as before.
+Começamos reduzindo os termos semelhantes. Depois disso, podemos separar os termos com $n$ e os termos constantes, procedendo como antes.
 
 $$
 \begin{aligned}n-9+3n&=n-3n \\ 4n-9&=-2n \\ 4n-9\subtractright{4n}&=-2n\subtractright{4n} \\ -9&=-6n \\ \divideunder{-9}{-6}&=\divideunder{-6n}{-6} \\ \frac{3}{2}&=n\end{aligned}
 $$
 
-Checking the solution $\frac{3}{2}$:
+Verificando a solução $\frac{3}{2}$:
 
 $$
 \begin{aligned}n-9+3n&=n-3n \\ \substitute{\frac{3}{2}}-9+3\left(\substitute{\frac{3}{2}}\right)&\wonder{=}\substitute{\frac{3}{2}}-3\left(\substitute{\frac{3}{2}}\right) \\ \frac{3}{2}-9+\frac{9}{2}&\wonder{=}\frac{3}{2}-\frac{9}{2} \\ \frac{12}{2}-9&\wonder{=}-\frac{6}{2} \\ 6-9&\confirm{=}-3\end{aligned}
 $$
 
-The solution to the equation $n-9+3n=n-3n$ is $\frac{3}{2}$ and the solution set is $\left\{\frac{3}{2}\right\}$.
+A solução da equação $n-9+3n=n-3n$ é $\frac{3}{2}$ e o conjunto solução é $\left\{\frac{3}{2}\right\}$.
 
-**Example**
+**Exemplo**
 
-Solve for $a$ in $4 - (3 - a)=-2 - 2(2a + 1)$.
+Resolva para $a$ em $4 - (3 - a)=-2 - 2(2a + 1)$.
 
-This time we start by simplifying each side of the equation, which involves distributing as well as combining like terms. Here is a reminder to be careful when distributing a negative sign over a group of terms.
+Desta vez, começamos simplificando cada lado da equação, o que envolve aplicar a propriedade distributiva e reduzir termos semelhantes. Aqui vai um lembrete para ter cuidado ao distribuir um sinal negativo sobre um grupo de termos.
 
 $$
 \begin{aligned}4-(3-a)&=-2-2(2a+1) \\ 4-3+a&=-2-4a-2 \\ 1+a&=-4-4a \\ 1+a\addright{4a}&=-4-4a\addright{4a} \\ 1+5a&=-4 \\ 1+5a\subtractright{1}&=-4\subtractright{1} \\ 5a&=-5 \\ \divideunder{5a}{5}&=\divideunder{-5}{5} \\ a&=-1\end{aligned}
 $$
 
-Checking the solution $-1$:
+Verificando a solução $-1$:
 
 $$
 \begin{aligned}4-(3-a)&=-2-2(2a+1) \\ 4-(3-(\substitute{-1}))&\wonder{=}-2-2(2(\substitute{-1})+1) \\ 4-(4)&\wonder{=}-2-2(-1) \\ 0&\wonder{=}-2+2 \\ 0&\confirm{=}0\end{aligned}
 $$
 
-Therefore the solution to the equation is $-1$ and the solution set is $\{-1\}$.
+Portanto, a solução da equação é $-1$ e o conjunto solução é $\{-1\}$.
 
-**Exercise**
+**Exercício**
 
-## Revisiting Applications
+## Revisitando Aplicações
 
-In  the section , we explored several "word problem" scenarios that led to equations, but we did not try to solve those equations. Let's revisit some of those applications and try to solve them.
+Na seção, exploramos vários cenários de "problemas" que levavam a equações, mas não tentamos resolver essas equações. Vamos revisitar algumas dessas aplicações e tentar resolvê-las.
 
-Here we revisit  the example .
+Aqui revisitamos o exemplo.
 
-**Example**
+**Exemplo**
 
-A bathtub contains $2.5\,\text{ft}^{3}$ of water. More water is being poured in at a rate of $1.75\,\text{ft}^{3}$ per minute. How long will it be until the amount of water in the bathtub reaches $6.25\,\text{ft}^{3}$?
+Uma banheira contém $2,5\,\text{m}^{3}$ de água. Mais água está sendo despejada a uma taxa de $1,75\,\text{m}^{3}$ por minuto. Quanto tempo levará até que a quantidade de água na banheira atinja $6,25\,\text{m}^{3}$?
 
-We have an initial amount of water ($2.5\,\text{ft}^{3}$), a rate at which the amount of water is changing ($1.75\,\text{ft}^{3}$), and a final amount of water we are going to reach ($6.25\,\text{ft}^{3}$). So we can use the pattern for rate modeling from   .
+Temos uma quantidade inicial de água ($2,5\,\text{m}^{3}$), uma taxa na qual a quantidade de água está mudando ($1,75\,\text{m}^{3}$) e uma quantidade final de água que vamos atingir ($6,25\,\text{m}^{3}$). Então podemos usar o padrão para modelagem de taxa de.
 
-We should clearly identify the variable first though. The solution is supposed to represent an amount of time. So a reasonable variable to use is $t$. Let $t$ be the amount of time, in minutes, that it takes for the tub to reach $6.25\,\text{ft}^{3}$. And we have the equation:
-
-$$
- 2.5 + 1.75t = 6.25 
-$$
-
-Now we have the skills to solve this equation.
+Devemos identificar claramente a variável primeiro, no entanto. A solução deve representar uma quantidade de tempo. Então uma variável razoável para usar é $t$. Seja $t$ a quantidade de tempo, em minutos, que leva para a banheira atingir $6,25\,\text{m}^{3}$. E temos a equação:
 
 $$
-\begin{aligned}2.5 + 1.75t &= 6.25 \\ 2.5 + 1.75t\subtractright{2.5} &= 6.25\subtractright{2.5} \\ 1.75t&= 3.75 \\ \divideunder{1.75t}{1.75}&=\divideunder{3.75}{1.75} \\ t&\approx2.14\end{aligned}
+ 2,5 + 1,75t = 6,25 
 $$
 
-So it will take about 2.14 minutes for the tub to have $6.25\,\text{ft}^{3}$ of water.
-
-Here we revisit  the example .
-
-**Example**
-
-Jakobi's annual salary as a nurse this year is $$\$73{,}290$$. That's following a $4\%$ raise over last year's salary. What was his salary the previous year?
-
-As soon as you understand that the solution will be Jakobi's salary from last year, that is when you should clearly define a variable. Since it will represent a salary, we choose to use $S$ as the variable. Let $S$ represent Jakobi's salary from last year.
-
-To set up the equation, we need to think about how he arrived at this year's salary. His employer took last year's salary and added $4\%$ to that. In words, we have:
+Agora temos as habilidades para resolver esta equação.
 
 $$
- (\text{last year's salary})+(4\%\text{ of last year's salary}) = (\text{this year's salary}) 
+\begin{aligned}2,5 + 1,75t &= 6,25 \\ 2,5 + 1,75t\subtractright{2,5} &= 6,25\subtractright{2,5} \\ 1,75t&= 3,75 \\ \divideunder{1,75t}{1,75}&=\divideunder{3,75}{1,75} \\ t&\approx2,14\end{aligned}
 $$
 
-We represent "$4\%$ of last year's salary" with $0.04S$ since 0.04 is the decimal equivalent to $4\%$. So out equation is:
+Então levará cerca de 2,14 minutos para a banheira ter $6,25\,\text{m}^{3}$ de água.
+
+Aqui revisitamos o exemplo.
+
+**Exemplo**
+
+O salário anual de Jakobi como enfermeiro este ano é $$\$73.290$$. Isso representa um aumento de $4\%$ sobre o salário do ano passado. Qual era o salário dele no ano anterior?
+
+Assim que você entender que a solução será o salário de Jakobi do ano passado, é aí que você deve definir claramente uma variável. Como ela representará um salário, escolhemos usar $S$ como a variável. Seja $S$ o salário de Jakobi do ano passado.
+
+Para montar a equação, precisamos pensar em como ele chegou ao salário deste ano. O empregador dele pegou o salário do ano passado e adicionou $4\%$ a ele. Em palavras, temos:
 
 $$
- S + 0.04S = 73290 
+ (\text{salário do ano passado})+(4\%\text{ do salário do ano passado}) = (\text{salário deste ano}) 
 $$
 
-Now we have the skills to solve this equation.
+Representamos "$4\%$ do salário do ano passado" com $0,04S$, já que 0,04 é o equivalente decimal de $4\%$. Então nossa equação é:
 
 $$
-\begin{aligned}S + 0.04S &= 73290 \\ 1.04S &= 73290 \\ \divideunder{1.04S}{1.04}&=\divideunder{73290}{1.04} \\ S&\approx70471\end{aligned}
+ S + 0,04S = 73290 
 $$
 
-So last year, Jakobi's salary was about $$\$70{,}471$$.
+Agora temos as habilidades para resolver esta equação.
 
-Here we revisit  the exercise .
+$$
+\begin{aligned}S + 0,04S &= 73290 \\ 1,04S &= 73290 \\ \divideunder{1,04S}{1,04}&=\divideunder{73290}{1,04} \\ S&\approx70471\end{aligned}
+$$
 
-**Exercise**
+Então, no ano passado, o salário de Jakobi era cerca de $$\$70.471$$.
 
-## Differentiating between Simplifying Expressions, Evaluating Expressions and Solving Equations
+Aqui revisitamos o exercício.
 
-Consider the following three examples, which have similarities on the surface, but are fundamentally different from each other.
+**Exercício**
 
-**Example**
+## Diferenciando entre Simplificar Expressões, Calcular o Valor de Expressões e Resolver Equações
 
-Simplify the expression $10-3(x+2)$.
+Considere os três exemplos a seguir, que têm semelhanças na superfície, mas são fundamentalmente diferentes entre si.
 
-Distribute the $-3$ and then combine like terms.
+**Exemplo**
+
+Simplifique a expressão $10-3(x+2)$.
+
+Aplique a propriedade distributiva com o $-3$ e depois reduza os termos semelhantes.
 
 $$
 \begin{aligned}10-3(x+2)&=10-3x-6 \\ &=-3x+4\end{aligned}
 $$
 
-Note that our final result is an *expression*.
+Observe que nosso resultado final é uma *expressão*.
 
-**Example**
+**Exemplo**
 
-Evaluate the expression $10-3(x+2)$ when $x=2$.
+Calcule o valor da expressão $10-3(x+2)$ quando $x=2$.
 
-Substitute 2 in for $x$ in the expression:
+Substitua 2 no lugar de $x$ na expressão:
 
 $$
 \begin{aligned}10-3(x+2)&=10-3(\substitute{2}+2) \\ &=10-3(4) \\ &=10-12 \\ &=-2\end{aligned}
 $$
 
-Note that our final result here is a *number*.
+Observe que nosso resultado final aqui é um *número*.
 
-**Example**
+**Exemplo**
 
-Solve the equation $10-3(x+2)=x-16$.
+Resolva a equação $10-3(x+2)=x-16$.
 
-Follow the process we have been using in this section to solve a linear equation.
+Siga o processo que temos usado nesta seção para resolver uma equação linear.
 
 $$
 \begin{aligned}10-3(x+2)&=x-16 \\ 10-3x-6&=x-16 \\ -3x+4&=x-16 \\ -3x+4\subtractright{x}&=x-16\subtractright{x} \\ -4x+4&=-16 \\ -4x+4\subtractright{4}&=-16\subtractright{4} \\ -4x&=-20 \\ \divideunder{-4x}{-4}&=\divideunder{-20}{-4} \\ x&=5\end{aligned}
 $$
 
-So the solution set is $\{5\}$.
+Então o conjunto solução é $\{5\}$.
 
-Note that our final result here is a *solution set*.
+Observe que nosso resultado final aqui é um *conjunto solução*.
 
-*Simplifying*, *evaluating*, and *solving* are three different algebra tasks. Students often use these vocabulary terms incorrectly, using one when they meant another. Here is a summary collection of the differences that you should understand between these algebra tasks.
+*Simplificar*, *calcular o valor* e *resolver* são três tarefas algébricas diferentes. Os estudantes frequentemente usam esses termos de vocabulário incorretamente, usando um quando queriam dizer outro. Aqui está uma coleção resumida das diferenças que você deve entender entre essas tarefas algébricas.
 
-**Exercise**
+**Exercício**
 
-Matching Vocabulary
+Associando Vocabulário
 
-Match each piece of mathematics with the task that is most likely to be something you would do with it.
+Associe cada peça de matemática com a tarefa que é mais provável de ser algo que você faria com ela.
 
 ##
 
-**Exercise**
+**Exercício**
 
-Describe the five steps you might need to take when solving a linear equation.
+Descreva as cinco etapas que você pode precisar seguir ao resolver uma equação linear.
 
-**Exercise**
+**Exercício**
 
-In this section there is a reminder to take care with negative numbers when doing what?
+Nesta seção há um lembrete para ter cuidado com números negativos ao fazer o quê?
 
-**Exercise**
+**Exercício**
 
-Explain what is wrong with saying "I need to solve $3x+x-8$."
+Explique o que há de errado em dizer "Preciso resolver $3x+x-8$."
 
 ##

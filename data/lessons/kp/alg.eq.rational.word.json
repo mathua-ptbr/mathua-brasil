@@ -1,26 +1,26 @@
 [
   {
-    "label": "Setting Up the Equation",
-    "section": "Setting Up the Equation",
+    "label": "Montando a equação",
+    "section": "Montando a Equação",
     "subgoals": [
-      "Translate a rate or work problem into a rational equation",
-      "Name the unknown clearly"
+      "Traduzir um problema de taxa ou de trabalho em uma equação racional",
+      "Nomear a incógnita com clareza"
     ]
   },
   {
-    "label": "Solving the Equation",
-    "section": "Solving the Equation",
+    "label": "Resolvendo a equação",
+    "section": "Resolvendo a Equação",
     "subgoals": [
-      "Clear the denominators",
-      "Solve the resulting polynomial equation"
+      "Eliminar os denominadores",
+      "Resolver a equação polinomial resultante"
     ]
   },
   {
-    "label": "Checking the Answer",
-    "section": "Checking the Answer",
+    "label": "Verificando a resposta",
+    "section": "Verificando a Resposta",
     "subgoals": [
-      "Reject values that make a denominator zero",
-      "Interpret the result in context"
+      "Rejeitar valores que anulam um denominador",
+      "Interpretar o resultado no contexto"
     ]
   }
 ]

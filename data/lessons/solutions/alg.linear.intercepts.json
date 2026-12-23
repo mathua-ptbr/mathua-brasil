@@ -1,19 +1,19 @@
 {
   "concept": "alg.linear.intercepts",
-  "setup": "The line is \\([[eq]]\\).",
+  "setup": "A reta é \\([[eq]]\\).",
   "steps": [
     {
       "fact": "x_int",
-      "say": "Setting \\(y=0\\) gives \\([[coef_x]]x = [[rhs]]\\), so \\(x = [[x_int]]\\)."
+      "say": "Fazendo \\(y=0\\), obtemos \\([[coef_x]]x = [[rhs]]\\), logo \\(x = [[x_int]]\\)."
     },
     {
       "fact": "y_int",
-      "say": "Setting \\(x=0\\) gives \\([[coef_y]]y = [[rhs]]\\), so \\(y = [[y_int]]\\)."
+      "say": "Fazendo \\(x=0\\), obtemos \\([[coef_y]]y = [[rhs]]\\), logo \\(y = [[y_int]]\\)."
     },
     {
       "fact": "eq",
-      "say": "So the intercepts are \\(([[x_int]], 0)\\) and \\((0, [[y_int]])\\), entered as \\([[x_int]],[[y_int]]\\)."
+      "say": "Assim, as interseções são \\(([[x_int]], 0)\\) e \\((0, [[y_int]])\\), inseridas como \\([[x_int]],[[y_int]]\\)."
     }
   ],
-  "answer": "The intercept pair is \\([[x_int]],[[y_int]]\\)."
+  "answer": "O par de interseções é \\([[x_int]],[[y_int]]\\)."
 }

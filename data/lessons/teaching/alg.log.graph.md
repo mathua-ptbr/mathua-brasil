@@ -1,15 +1,15 @@
-# Graphs of Logarithmic Functions
+# Gráficos de Funções Logarítmicas
 
-**Logarithmic function:** the inverse of an exponential function, defined for positive inputs, with a vertical asymptote at zero and a graph that reflects the exponential across the diagonal.
+**Função logarítmica:** a inversa de uma função exponencial, definida para entradas positivas, com uma assíntota vertical em zero e um gráfico que reflete a exponencial em relação à diagonal.
 
-## The reflection of the exponential
+## A reflexão da exponencial
 
-The logarithm undoes the exponential, so its graph is the exponential graph reflected across the diagonal line where the two coordinates are equal. Where the exponential had a horizontal asymptote the logarithm has a vertical one, and where the exponential passed through a point with height one the logarithm passes through the point with input one and height zero. The domain is the positive numbers, matching the positive range of the exponential.
+O logaritmo desfaz a exponencial, então seu gráfico é o gráfico da exponencial refletido em relação à reta diagonal em que as duas coordenadas são iguais. Onde a exponencial tinha uma assíntota horizontal, o logaritmo tem uma vertical, e onde a exponencial passava por um ponto de altura um, o logaritmo passa pelo ponto de entrada um e altura zero. O domínio são os números positivos, correspondendo à imagem positiva da exponencial.
 
-## Growth without bound
+## Crescimento sem limite
 
-For a base greater than one the logarithm increases without bound as its input grows, but so slowly that it is eventually smaller than any positive power of the input. It is decreasing for a base between zero and one, which is the reflection of a decaying exponential. The curve is concave throughout and passes through two fixed points worth memorising: the input one gives height zero, and the input equal to the base gives height one.
+Para uma base maior que um, o logaritmo cresce sem limite à medida que sua entrada aumenta, mas tão lentamente que, eventualmente, é menor que qualquer potência positiva da entrada. Ele é decrescente para uma base entre zero e um, o que é a reflexão de uma exponencial decrescente. A curva é côncava em todo o seu domínio e passa por dois pontos fixos que vale a pena memorizar: a entrada um dá altura zero, e a entrada igual à base dá altura um.
 
-## Building the graph
+## Construindo o gráfico
 
-A table of values built from powers of the base gives a handful of exact points, because the logarithm reports the exponent needed to reach the input. The vertical asymptote at zero and the two fixed points are enough to sketch the shape, and the reflection of the exponential supplies the rest. The same curve appears whenever a quantity grows slowly enough that each doubling adds only a fixed amount, which is the pattern behind several logarithmic scales.
+Uma tabela de valores construída a partir de potências da base fornece alguns pontos exatos, porque o logaritmo informa o expoente necessário para alcançar a entrada. A assíntota vertical em zero e os dois pontos fixos são suficientes para esboçar a forma, e a reflexão da exponencial fornece o restante. A mesma curva aparece sempre que uma quantidade cresce lentamente o bastante para que cada duplicação acrescente apenas uma quantidade fixa, que é o padrão por trás de várias escalas logarítmicas.

@@ -1,81 +1,81 @@
-> Content sourced from [Algebrica](https://algebrica.org/composite-functions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/composite-functions/), CC BY-NC 4.0
 
-## What are composite functions
+## O que são funções compostas
 
-When we talk about composite functions, we refer to the process of applying one [function](<../functions>) to the result of another. In other words, given two functions \( f(x) \) and \( g(x) \), a composite function is formed by evaluating \( g \) at the output of \( f \). This is denoted by:
+Quando falamos de funções compostas, referimo-nos ao processo de aplicar uma [função](<../functions>) ao resultado de outra. Em outras palavras, dadas duas funções \( f(x) \) e \( g(x) \), uma função composta é formada ao calcular \( g \) na saída de \( f \). Isso é denotado por:
 
 \[g \circ f= g(f(x)) \]
 
-This means that we first apply \( f \) to the input \( x \), and then apply \( g \) to the result.
+Isso significa que primeiro aplicamos \( f \) à entrada \( x \), e então aplicamos \( g \) ao resultado.
 
 ![](/diagrams/algebrica/composite-functions-1-1.png)
 
-##### This diagram illustrates the concept of a composite function: the input \( x \) from set \( A \) is first mapped to \( f(x) \) in set \( B \), and then \( f(x) \) is mapped to \( g(f(x)) \) in set \( C \), resulting in the composition \( g \circ f \).
+##### Este diagrama ilustra o conceito de função composta: a entrada \( x \) do conjunto \( A \) é primeiro mapeada para \( f(x) \) no conjunto \( B \), e então \( f(x) \) é mapeada para \( g(f(x)) \) no conjunto \( C \), resultando na composição \( g \circ f \).
 
 
-More formally, let two functions \( f(x) \) and \( g(x) \) be given such that:
+Mais formalmente, sejam dadas duas funções \( f(x) \) e \( g(x) \) tais que:
 
   * \(f \colon A \rightarrow B \)
   * \(g \colon B \rightarrow C \)
   * \(f(A) \subseteq B\)
 
 
-The composite function is defined as follows:
+A função composta é definida da seguinte forma:
 
 \[g \circ f \colon x \in A \rightarrow g(f(x)) \in C \]
 
-This means that the function \( g \circ f \) maps each element \( x \) in the [domain](<../determining-the-domain-of-a-function/>) \( A \) to the value \( g(f(x)) \), provided that the image of \( f \) is contained in the domain of \( g \).
+Isso significa que a função \( g \circ f \) mapeia cada elemento \( x \) do [domínio](<../determining-the-domain-of-a-function/>) \( A \) para o valor \( g(f(x)) \), desde que a imagem de \( f \) esteja contida no domínio de \( g \).
 
-## Example
+## Exemplo
 
-Consider the following functions:
+Considere as seguintes funções:
 
   * \( f(x) = 2x + 3 \)
   * \( g(x) = x^2 \)
 
 
-We wanto to define the composite function \(g \circ f = g(f(x)) \). Let’s start by evaluating \( f(x) \):
+Queremos definir a função composta \(g \circ f = g(f(x)) \). Vamos começar calculando \( f(x) \):
 
 \[f(x) = 2x + 3 \]
 
-Now plug that into \( g(x) \):
+Agora substituímos isso em \( g(x) \):
 
 \[g(f(x)) = g(2x + 3) = (2x + 3)^2 \]
 
-Therefore, the composite function is: \[g \circ f = (2x + 3)^2 \]
+Portanto, a função composta é: \[g \circ f = (2x + 3)^2 \]
 
-## Composition with the inverse function
+## Composição com a função inversa
 
-If a function \( f \) is composed with its [inverse](<../inverse-function>) \( f^{-1} \), the result is the identity function, which maps each element of a set to itself:
+Se uma função \( f \) é composta com sua [inversa](<../inverse-function>) \( f^{-1} \), o resultado é a função identidade, que mapeia cada elemento de um conjunto para si mesmo:
 
 \[f(f^{-1}(x)) = f^{-1}(f(x)) = x \]
 
-##### This operation is valid only if the function \( f \) is invertible, meaning that it is both one-to-one (injective) and onto (surjective) over its domain.
+##### Esta operação é válida apenas se a função \( f \) for invertível, ou seja, se for ao mesmo tempo injetora (um a um) e sobrejetora sobre seu domínio.
 
-When the composition between two functions is well-defined, that is, when the output of the first function lies within the domain of the second, we can write:
+Quando a composição entre duas funções está bem definida, isto é, quando a saída da primeira função está dentro do domínio da segunda, podemos escrever:
 
-\[g(f(x)) \equiv g \circ f \quad \text{and} \quad f(g(x)) \equiv f \circ g \]
+\[g(f(x)) \equiv g \circ f \quad \text{e} \quad f(g(x)) \equiv f \circ g \]
 
-This notation highlights that function composition is **not commutative** : in general, the order in which functions are composed affects the outcome, and the following holds:
+Essa notação destaca que a composição de funções **não é comutativa**: em geral, a ordem em que as funções são compostas afeta o resultado, e vale o seguinte:
 
 \[g \circ f \neq f \circ g \]
 
-## Example
+## Exemplo
 
-Let’s demonstrate with a simple example that function composition is not a commutative operation, that is, in general, \( g \circ f \neq f \circ g \). Consider the two functions:
+Vamos demonstrar com um exemplo simples que a composição de funções não é uma operação comutativa, isto é, em geral, \( g \circ f \neq f \circ g \). Considere as duas funções:
 
   * \( f(x) = e^x \)
   * \( g(x) = x + 1 \)
 
 
-Compute \( f \circ g \): \[f \circ g = f(g(x)) = f(x + 1) = e^{x + 1} \]
+Calcule \( f \circ g \): \[f \circ g = f(g(x)) = f(x + 1) = e^{x + 1} \]
 
-Compute \( g \circ f \): \[g \circ f = g(f(x)) = g(e^x) = e^x + 1 \]
+Calcule \( g \circ f \): \[g \circ f = g(f(x)) = g(e^x) = e^x + 1 \]
 
-We have:
+Temos:
 
   * \( (f \circ g)(x) = e^{x + 1} = e \cdot e^x \)
   * \( (g \circ f)(x) = e^x + 1 \)
 
 
-These expressions are not equal and this proves that function composition is not commutative.
+Essas expressões não são iguais e isso prova que a composição de funções não é comutativa.

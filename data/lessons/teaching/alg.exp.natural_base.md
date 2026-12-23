@@ -1,13 +1,13 @@
-# The Natural Base e
+# A Base Natural e
 
-## Where e Comes From
+## De Onde Vem o e
 
-The number e is approximately 2.71828 and appears whenever growth is compounded continuously. It is the limit of (1 + 1/n)^n as n grows without bound, which is why it describes a quantity that grows at a rate proportional to its current size. Unlike a rounded base such as 2.7, e has the property that the function e^x has slope equal to its value at every point, and that is what makes it the natural base for calculus and for continuous models.
+O número e é aproximadamente 2,71828 e aparece sempre que um crescimento é composto continuamente. Ele é o limite de (1 + 1/n)^n quando n cresce sem limite, e é por isso que ele descreve uma quantidade que cresce a uma taxa proporcional ao seu tamanho atual. Diferentemente de uma base arredondada como 2,7, e tem a propriedade de que a função e^x tem inclinação igual ao seu valor em todos os pontos, e é isso que a torna a base natural para o cálculo e para modelos contínuos.
 
-## The Exponential Function
+## A Função Exponencial
 
-The function f(x) = e^x is always positive, passes through the point (0, 1), and grows quickly to the right while decaying toward zero to the left. Its inverse is the natural logarithm ln x, defined only for positive x. The two statements y = e^x and x = ln y say the same thing, so converting between them is the main skill. For example, ln 1 = 0 because e^0 = 1, and ln e = 1 because e^1 = e.
+A função f(x) = e^x é sempre positiva, passa pelo ponto (0, 1) e cresce rapidamente para a direita enquanto decai em direção a zero para a esquerda. Sua inversa é o logaritmo natural ln x, definido apenas para x positivo. As duas afirmações y = e^x e x = ln y dizem a mesma coisa, então converter entre elas é a principal habilidade. Por exemplo, ln 1 = 0 porque e^0 = 1, e ln e = 1 porque e^1 = e.
 
-## Natural Logarithms
+## Logaritmos Naturais
 
-To solve an equation such as e^(2x) = 7, take the natural logarithm of both sides and use ln(e^u) = u to obtain 2x = ln 7, so x = (ln 7)/2. Keeping the answer exact is usually better than rounding early. The same idea converts a continuous growth model A = P e^(rt) into a statement about doubling time or about the continuous rate r, and it connects exponential growth to the logarithm rules used elsewhere in algebra.
+Para resolver uma equação como e^(2x) = 7, aplique o logaritmo natural em ambos os lados e use ln(e^u) = u para obter 2x = ln 7, logo x = (ln 7)/2. Manter a resposta exata geralmente é melhor do que arredondar cedo demais. A mesma ideia converte um modelo de crescimento contínuo A = P e^(rt) em uma afirmação sobre o tempo de duplicação ou sobre a taxa contínua r, e conecta o crescimento exponencial às regras de logaritmos usadas em outras partes da álgebra.

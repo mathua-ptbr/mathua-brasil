@@ -1,29 +1,29 @@
 [
   {
-    "label": "Horizontal and vertical",
-    "section": "Horizontal Lines and Vertical Lines",
+    "label": "Retas horizontais e verticais",
+    "section": "Retas Horizontais e Retas Verticais",
     "subgoals": [
-      "Recognize zero slope",
-      "Recognize undefined slope",
-      "Write their equations"
+      "Reconhecer coeficiente angular nulo",
+      "Reconhecer coeficiente angular indefinido",
+      "Escrever suas equações"
     ]
   },
   {
-    "label": "Parallel lines",
-    "section": "Parallel Lines",
+    "label": "Retas paralelas",
+    "section": "Retas Paralelas",
     "subgoals": [
-      "Match equal slopes",
-      "Use the given intercept",
-      "Write the parallel line"
+      "Igualar coeficientes angulares iguais",
+      "Usar o coeficiente linear dado",
+      "Escrever a reta paralela"
     ]
   },
   {
-    "label": "Perpendicular lines",
-    "section": "Perpendicular Lines",
+    "label": "Retas perpendiculares",
+    "section": "Retas Perpendiculares",
     "subgoals": [
-      "Take the negative reciprocal",
-      "Verify the product is -1",
-      "Write the perpendicular line"
+      "Obter o inverso negativo (recíproco com sinal trocado)",
+      "Verificar que o produto é -1",
+      "Escrever a reta perpendicular"
     ]
   }
 ]

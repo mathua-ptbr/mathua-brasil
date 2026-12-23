@@ -1,29 +1,29 @@
 [
   {
-    "label": "Systematic method",
-    "section": "A systematic method for determining the domain of a function",
+    "label": "Método sistemático",
+    "section": "Um método sistemático para determinar o domínio de uma função",
     "subgoals": [
-      "Exclude division by zero",
-      "Exclude negative radicands of even roots",
-      "Exclude invalid logarithms"
+      "Excluir divisão por zero",
+      "Excluir radicandos negativos de raízes de índice par",
+      "Excluir logaritmos inválidos"
     ]
   },
   {
-    "label": "Types of intervals",
-    "section": "Types of intervals",
+    "label": "Tipos de intervalos",
+    "section": "Tipos de intervalos",
     "subgoals": [
-      "Use open and closed intervals",
-      "Write union notation",
-      "Express the domain"
+      "Usar intervalos abertos e fechados",
+      "Escrever notação de união",
+      "Expressar o domínio"
     ]
   },
   {
-    "label": "Elementary functions",
-    "section": "Domain of elementary functions",
+    "label": "Funções elementares",
+    "section": "Domínio de funções elementares",
     "subgoals": [
-      "State standard domains",
-      "Compose the constraints",
-      "Write the final domain"
+      "Enunciar domínios padrão",
+      "Compor as restrições",
+      "Escrever o domínio final"
     ]
   }
 ]

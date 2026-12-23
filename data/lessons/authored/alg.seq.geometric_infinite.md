@@ -1,23 +1,23 @@
-# Infinite geometric series
+# Série geométrica infinita
 
-An infinite geometric series adds the terms of a geometric sequence forever. It can have a finite sum when each term is smaller than the one before.
+Uma série geométrica infinita soma os termos de uma progressão geométrica indefinidamente. Ela pode ter soma finita quando cada termo é menor que o anterior.
 
-## When the sum exists
+## Quando a soma existe
 
-The series \(a+ar+ar^2+\cdots\) converges exactly when \(|r|<1\). In that case its sum is \(S=a/(1-r)\).
+A série \(a+ar+ar^2+\cdots\) converge exatamente quando \(|r|<1\). Nesse caso, sua soma é \(S=a/(1-r)\).
 
-If \(|r|\ge 1\), the terms do not shrink to zero, so the series diverges and has no finite sum.
+Se \(|r|\ge 1\), os termos não diminuem até zero, então a série diverge e não tem soma finita.
 
-## Finding the ratio
+## Encontrando a razão
 
-If the first term and the sum are known, solve \(S=a/(1-r)\) for \(r\). Rearranging gives \(r=1-a/S\).
+Se o primeiro termo e a soma são conhecidos, resolva \(S=a/(1-r)\) para \(r\). Reorganizando, obtém-se \(r=1-a/S\).
 
-The ratio must satisfy \(|r|<1\). A computed ratio outside that range means the data cannot describe a convergent series.
+A razão deve satisfazer \(|r|<1\). Uma razão calculada fora desse intervalo significa que os dados não podem descrever uma série convergente.
 
-## Finding the first term
+## Encontrando o primeiro termo
 
-Rearrange the sum formula as \(a=S(1-r)\). This is useful when a model gives the long-run total and the decay rate.
+Reorganize a fórmula da soma como \(a=S(1-r)\). Isso é útil quando um modelo fornece o total de longo prazo e a taxa de decaimento.
 
-For example, a series with ratio \(1/3\) and sum 12 has first term \(12(2/3)=8\).
+Por exemplo, uma série com razão \(1/3\) e soma 12 tem primeiro termo \(12(2/3)=8\).
 
-A repeating decimal is a geometric series in disguise. For instance, \(0.333\ldots\) has first term \(3/10\) and ratio \(1/10\), so its sum is \(1/3\).
+Uma dízima periódica é uma série geométrica disfarçada. Por exemplo, \(0,333\ldots\) tem primeiro termo \(3/10\) e razão \(1/10\), então sua soma é \(1/3\).

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The sum of two functions",
-    "section": "The sum of two functions",
+    "label": "A soma de duas funções",
+    "section": "A soma de duas funções",
     "subgoals": [
-      "Evaluate each function at the same input",
-      "Add the two output values",
-      "State the domain shared by both functions"
+      "Calcular o valor de cada função no mesmo valor de entrada",
+      "Somar os dois valores de saída",
+      "Indicar o domínio comum às duas funções"
     ]
   },
   {
-    "label": "The difference of two functions",
-    "section": "The difference of two functions",
+    "label": "A diferença de duas funções",
+    "section": "A diferença de duas funções",
     "subgoals": [
-      "Subtract in the order the notation names",
-      "Keep the sign of the second value",
-      "Compare the result with the reversed difference"
+      "Subtrair na ordem indicada pela notação",
+      "Manter o sinal do segundo valor",
+      "Comparar o resultado com a diferença invertida"
     ]
   },
   {
-    "label": "The product of two functions",
-    "section": "The product of two functions",
+    "label": "O produto de duas funções",
+    "section": "O produto de duas funções",
     "subgoals": [
-      "Multiply the two output values",
-      "Expand a product when a general rule is needed",
-      "Check a product at a chosen input"
+      "Multiplicar os dois valores de saída",
+      "Desenvolver um produto quando for necessária uma lei de formação geral",
+      "Verificar um produto em um valor de entrada escolhido"
     ]
   }
 ]

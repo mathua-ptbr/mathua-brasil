@@ -1,15 +1,15 @@
-# Solving Systems with Matrices
+# Resolvendo Sistemas com Matrizes
 
-**Augmented matrix:** a rectangular array holding the coefficients of a linear system with the constants in an extra column, reduced by row operations to solve the system.
+**Matriz aumentada:** um arranjo retangular que contém os coeficientes de um sistema linear com as constantes em uma coluna extra, reduzido por operações elementares sobre linhas para resolver o sistema.
 
-## Building the augmented matrix
+## Construindo a matriz aumentada
 
-Each equation contributes a row, with the coefficient of each variable in its own column and the constant in the rightmost augmented column. Missing variables get a zero, which keeps the columns aligned, and the vertical bar separates the coefficients from the constants. Once the system is in this form the variables themselves are absent from the work, and only the numbers are manipulated.
+Cada equação contribui com uma linha, com o coeficiente de cada variável em sua própria coluna e a constante na coluna aumentada mais à direita. Variáveis ausentes recebem um zero, o que mantém as colunas alinhadas, e a barra vertical separa os coeficientes das constantes. Uma vez que o sistema esteja nessa forma, as próprias variáveis ficam ausentes do trabalho, e apenas os números são manipulados.
 
-## Row operations
+## Operações elementares sobre linhas
 
-Three operations preserve the solution set: swap two rows, multiply a row by a nonzero constant, and add a multiple of one row to another. These correspond to reordering equations, scaling an equation, and adding a multiple of one equation to another. Reducing to row-echelon form with these operations turns the system into one that is solved by back-substitution, and reducing further to reduced row-echelon form reads the solution directly.
+Três operações preservam o conjunto solução: trocar duas linhas, multiplicar uma linha por uma constante não nula e somar um múltiplo de uma linha a outra. Elas correspondem a reordenar equações, multiplicar uma equação por uma constante e somar um múltiplo de uma equação a outra. Reduzir à forma escalonada com essas operações transforma o sistema em um que é resolvido por substituição regressiva, e reduzir ainda mais à forma escalonada reduzida permite ler a solução diretamente.
 
-## Reading the outcome
+## Interpretando o resultado
 
-The reduced matrix states plainly whether the system has one solution, none, or infinitely many. A pivot in every variable column gives a single solution; a row of zeros in the coefficient part with a nonzero constant states an impossibility and gives none; and a missing pivot gives a free variable and hence infinitely many solutions. The matrix reports the geometry of the system in a single glance.
+A matriz reduzida indica claramente se o sistema tem uma solução, nenhuma ou infinitas. Um pivô em cada coluna de variável fornece uma única solução; uma linha de zeros na parte dos coeficientes com uma constante não nula indica uma impossibilidade e não fornece nenhuma solução; e um pivô ausente fornece uma variável livre e, portanto, infinitas soluções. A matriz revela a geometria do sistema em um único olhar.

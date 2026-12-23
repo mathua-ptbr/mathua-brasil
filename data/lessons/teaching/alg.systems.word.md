@@ -1,176 +1,175 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Modeling with Equations and Inequalities
+# Modelagem com Equações e Inequações
 
-One reason why math is important is that it allows you to model real-life situations and then use that model to ask and answer questions about the real world. In this section, we practice setting up an equation (or inequality) from a contextualized scenario, and this is a form of modeling.
+Uma das razões pelas quais a matemática é importante é que ela permite modelar situações da vida real e, em seguida, usar esse modelo para fazer e responder perguntas sobre o mundo real. Nesta seção, praticamos a montagem de uma equação (ou inequação) a partir de um cenário contextualizado, e isso é uma forma de modelagem.
 
-## Translating Phrases into Algebraic Expressions and Equations/Inequalities
+## Traduzindo Frases em Expressões Algébricas e Equações/Inequações
 
-There are certain short phrases and expressions in English that have mathematical meaning,  and might show up in a modeling scenario. The following table translates some of these phrases  into algebraic expressions.
+Existem certas frases curtas e expressões em inglês que têm significado matemático e podem aparecer em um cenário de modelagem. A tabela a seguir traduz algumas dessas frases em expressões algébricas.
 
-Commas matter in English, and here is an example. An expression like "two times a number increased by three" means $2(x+3)$. The multiplication is happening between "two" and "a number increased by three". This is different from "two times a number, increased by three", which means $2x+3$. The comma indicates a pause where the multiplication can be concluded, and then the addition can happen.
+As vírgulas importam em inglês, e aqui está um exemplo. Uma expressão como "duas vezes um número aumentado de três" significa $2(x+3)$. A multiplicação está acontecendo entre "dois" e "um número aumentado de três". Isso é diferente de "duas vezes um número, aumentado de três", que significa $2x+3$. A vírgula indica uma pausa onde a multiplicação pode ser concluída, e então a adição pode acontecer.
 
-Complete sentences may be communicating an equation or inequality. We suggest breaking up sentences into smaller parts. There is usually a word or phrase that corresponds to the equals sign or one of the inequality symbols. For example "is" may correspond to an equal sign. These words/phrases are emphasized in this table.
+Frases completas podem estar comunicando uma equação ou inequação. Sugerimos dividir as frases em partes menores. Geralmente há uma palavra ou frase que corresponde ao sinal de igual ou a um dos símbolos de inequação. Por exemplo, "é" pode corresponder a um sinal de igual. Essas palavras/frases estão destacadas nesta tabela.
 
-Practice with translating these English phrases and sentences into math expressions, equations, and inequalities will be helpful for word problems that do have context. In the exercises for this section, you will find such practice exercises.
+Praticar a tradução dessas frases e sentenças do inglês para expressões, equações e inequações matemáticas será útil para problemas que têm contexto. Nos exercícios desta seção, você encontrará tais exercícios de prática.
 
-## Rate Models
+## Modelos de Taxa
 
-A *rate* is a measurement that tells us how much one quantity is changing with  respect to how some other quantity is changing. For example, the number of people on earth is growing by about 2.6 people per second. Time is passing second by second, and as that change in time happens, we have a net gain of about 2.6 people. The rate we are discussing is $2.6\,\frac{\text{people}}{\text{s}}$. Note that the unit on this rate is fractional---this is common with rates.
+Uma *taxa* é uma medida que nos diz quanto uma quantidade está mudando em relação a como alguma outra quantidade está mudando. Por exemplo, o número de pessoas na Terra está crescendo cerca de 2,6 pessoas por segundo. O tempo passa segundo a segundo e, à medida que essa mudança no tempo acontece, temos um ganho líquido de cerca de 2,6 pessoas. A taxa que estamos discutindo é $2{,}6\,\frac{\text{pessoas}}{\text{s}}$. Observe que a unidade dessa taxa é fracionária — isso é comum com taxas.
 
-One common class of modeling applications involve rates like these. Let's examine a first example.
+Uma classe comum de aplicações de modelagem envolve taxas como essas. Vamos examinar um primeiro exemplo.
 
-**Example**
+**Exemplo**
 
-Your savings account starts with $$\$500$$. Then each month, there is an automatic deposit of $$\$150$$. You need $$\$1700$$ to afford a deposit on a new apartment. Write an equation where the solution represents how much time this will take.
+Sua conta poupança começa com $$\$500$$. Então, a cada mês, há um depósito automático de $$\$150$$. Você precisa de $$\$1700$$ para pagar o depósito de um novo apartamento. Escreva uma equação cuja solução represente quanto tempo isso levará.
 
-Do you have an understanding of each of the numbers in this setting, and what they truly mean in context? The 500 is a number that only matters *once* in the story of this bank account: it is how much money was there when we started making automatic deposits. The 1700 also only matters *once*: at the end, we will have that much money.
+Você entende cada um dos números nesse contexto e o que eles realmente significam? O 500 é um número que importa apenas *uma vez* na história dessa conta bancária: é quanto dinheiro havia quando começamos a fazer depósitos automáticos. O 1700 também importa apenas *uma vez*: no final, teremos essa quantia de dinheiro.
 
-But the 150 is different. Month after month, the account balance goes up by $$\$150$$. This number is used repeatedly in the scenario. It might look like it's just a dollar amount, but it's actually a *rate*: it's $150\,\frac{\text{dollar}}{\text{month}}$.
+Mas o 150 é diferente. Mês após mês, o saldo da conta aumenta em $$\$150$$. Esse número é usado repetidamente no cenário. Pode parecer apenas um valor em dólares, mas na verdade é uma *taxa*: é $150\,\frac{\text{dólar}}{\text{mês}}$.
 
-If you have any uncertainty about understanding a rate value, it can help to make a table. We know the account balance is changing month by month, so it makes sense to track the months and the account balance.
+Se você tiver alguma incerteza sobre como entender um valor de taxa, pode ajudar montar uma tabela. Sabemos que o saldo da conta está mudando mês a mês, então faz sentido acompanhar os meses e o saldo da conta.
 
-In the first column, we go up by one month from one row to the next. In the second column, we go up by $$\$150$$ from one row to the next. If you are able to build a table like this, then you are dealing with a rate. In the second column, values increase by 150 dollars. In the first column, values increase by 1 month. The rate we are working with comes from dividing these: $\frac{150\,\text{dollars}}{1\,\text{month}}$, which is just $150\,\frac{\text{dollar}}{\text{month}}$.
+Na primeira coluna, avançamos um mês de uma linha para a próxima. Na segunda coluna, avançamos $$\$150$$ de uma linha para a próxima. Se você consegue montar uma tabela como essa, então está lidando com uma taxa. Na segunda coluna, os valores aumentam em 150 dólares. Na primeira coluna, os valores aumentam em 1 mês. A taxa com que estamos trabalhando vem da divisão desses valores: $\frac{150\,\text{dólares}}{1\,\text{mês}}$, que é simplesmente $150\,\frac{\text{dólar}}{\text{mês}}$.
 
-Now that we've spent time making sure we understand the meaning of the numbers in this story, we can try to do what we were asked to do: write an equation where the solution represents how much time it will take to reach $$\$1700$$. It's kind of a big deal to *clearly identify what variable* we will use. Our task is to write an equation where the solution represents "how much time" and we are measuring time in months. So one perfectly fine choice we can make is to let $m$ be our variable, where $m$ stands for the number of months it will take to reach $$\$1700$$. (Another common choice would be to use $t$, since it stands for an amount of time.)
+Agora que dedicamos um tempo para garantir que entendemos o significado dos números nessa história, podemos tentar fazer o que nos foi pedido: escrever uma equação cuja solução represente quanto tempo levará para atingir $$\$1700$$. É bastante importante *identificar claramente qual variável* usaremos. Nossa tarefa é escrever uma equação cuja solução represente "quanto tempo", e estamos medindo o tempo em meses. Então, uma escolha perfeitamente adequada é deixar $m$ ser nossa variável, onde $m$ representa o número de meses que levará para atingir $$\$1700$$. (Outra escolha comum seria usar $t$, já que representa uma quantidade de tempo.)
 
-What will the equation look like? For this example, let's return to the table we made earlier. Was there a pattern connecting the left column to the right column? For example in the left column there is a row where 3 months have passed. At that time, we have $$\$950$$. How did that $$\$950$$ come about? Well, we started with $$\$500$$ and then added $$\$150$$ not once, not twice, but three times. As an equation:
+Como será a equação? Para este exemplo, vamos voltar à tabela que fizemos antes. Havia um padrão conectando a coluna da esquerda à coluna da direita? Por exemplo, na coluna da esquerda há uma linha em que 3 meses se passaram. Nesse momento, temos $$\$950$$. Como esse $$\$950$$ surgiu? Bem, começamos com $$\$500$$ e então adicionamos $$\$150$$ não uma vez, não duas vezes, mas três vezes. Como equação:
 
 $$
  500+150(3)=950 
 $$
 
-Thinking in this manner, we can grow the table to show this pattern and extend it to when $m$ months have passed, even without a value in mind for $m$.
+Pensando dessa forma, podemos ampliar a tabela para mostrar esse padrão e estendê-lo para quando $m$ meses se passaram, mesmo sem ter um valor em mente para $m$.
 
-*Amount in Savings Account*
+*Valor na Conta Poupança*
 
-We want there to be $$\$1700$$ at the end, so apparently we want:
+Queremos que haja $$\$1700$$ no final, então aparentemente queremos:
 
 $$
  500 + 150m = 1700 
 $$
 
-And that was our objective: to write down that equation. Right now we are not interested in actually solving this equation. The skill of *setting up* that equation is challenging enough, and this section only focuses on that setup.
+E esse era o nosso objetivo: escrever essa equação. No momento, não estamos interessados em resolver essa equação de fato. A habilidade de *montar* essa equação já é desafiadora o suficiente, e esta seção se concentra apenas nessa montagem.
 
-There are some things worth noticing in this last example. There was a *starting value* for the account balance ($$\$500$$), a *rate* at which the account balance was changing ($150\,\frac{\text{dollars}}{\text{month}}$), and a *final value* (*\$1700*). In the end, we had the equation
-
-$$
- (\text{initial value}) \pm (\text{rate})\cdot\text{variable} = (\text{final value}) 
-$$
-
-and the variable represented how much the other quantity (time in this case, not the account balance) has changed. The $\pm$ is a $+$ if the quantity is growing, and is a $-$ if the quantity is reducing. This is a common setup for modeling with rates.
-
-**Example**
-
-A bathtub contains $2.5\,\text{ft}^{3}$ of water. More water is being poured in at a rate of $1.75\,\text{ft}^{3}$ per minute. Write an equation where the solution represents when the amount of water in the bathtub will reach $6.25\,\text{ft}^{3}$.
-
-In this example, we have an initial amount of water ($2.5\,\text{ft}^{3}$), a rate at which the amount of water is changing ($1.75\,\text{ft}^{3}$), and a final amount of water we are going to reach ($6.25\,\text{ft}^{3}$). So we can use the pattern for rate modeling from   .
-
-We should clearly identify the variable first though. The solution is supposed to represent an amount of time. So a reasonable variable to use is $t$. Let $t$ be the amount of time, in minutes, that it takes for the tub to reach $6.25\,\text{ft}^{3}$. And we have the equation:
+Há algumas coisas que vale a pena observar neste último exemplo. Havia um *valor inicial* para o saldo da conta ($$\$500$$), uma *taxa* pela qual o saldo da conta estava mudando ($150\,\frac{\text{dólares}}{\text{mês}}$) e um *valor final* (*\$1700*). No final, tínhamos a equação
 
 $$
- 2.5 + 1.75t = 6.25 
+ (\text{valor inicial}) \pm (\text{taxa})\cdot\text{variável} = (\text{valor final}) 
 $$
 
-(We are not concerned with solving this equation at this time.)
+e a variável representava quanto a outra quantidade (o tempo, neste caso, não o saldo da conta) mudou. O $\pm$ é um $+$ se a quantidade está crescendo, e é um $-$ se a quantidade está diminuindo. Essa é uma configuração comum para modelagem com taxas.
 
-**Exercise**
+**Exemplo**
 
-**Exercise**
+Uma banheira contém $2{,}5\,\text{m}^{3}$ de água. Mais água está sendo despejada a uma taxa de $1{,}75\,\text{m}^{3}$ por minuto. Escreva uma equação cuja solução represente quando a quantidade de água na banheira atingirá $6{,}25\,\text{m}^{3}$.
 
-## Percent Applications
+Neste exemplo, temos uma quantidade inicial de água ($2{,}5\,\text{m}^{3}$), uma taxa pela qual a quantidade de água está mudando ($1{,}75\,\text{m}^{3}$) e uma quantidade final de água que vamos atingir ($6{,}25\,\text{m}^{3}$). Então podemos usar o padrão para modelagem com taxas de   .
 
-the section  reviews the fundamentals of working with percentages. Here we look at some scenarios where there is an equation to set up based on percentages. One important consideration is that when doing math with percentages, it's almost always best to rewrite each percentage as a decimal. For example, $18\%$ should be written as 0.18 if you are going to use it to do algebra or arithmetic.
-
-**Example**
-
-Jakobi's annual salary as a nurse this year is $$\$73{,}290$$. That's following a $4\%$ raise over last year's salary. Write a linear equation modeling this scenario, where the solution represents Jakobi's salary from the previous year.
-
-As soon as you understand that the solution will be Jakobi's salary from last year, that is when you should clearly define a variable. Since it will represent a salary, we choose to use $S$ as the variable. Let $S$ represent Jakobi's salary from last year.
-
-To set up the equation, we need to think about how he arrived at this year's salary. His employer took last year's salary and added $4\%$ to that. In a diagram, we have:
+Devemos identificar claramente a variável primeiro, no entanto. A solução deve representar uma quantidade de tempo. Então, uma variável razoável de usar é $t$. Seja $t$ a quantidade de tempo, em minutos, que leva para a banheira atingir $6{,}25\,\text{m}^{3}$. E temos a equação:
 
 $$
- (\text{last year's salary})+(4\%\text{ of last year's salary}) = (\text{this year's salary}) 
+ 2{,}5 + 1{,}75t = 6{,}25 
 $$
 
-We represent "$4\%$ of last year's salary" with $0.04S$ since 0.04 is the decimal equivalent to $4\%$. So out equation is:
+(Não estamos preocupados em resolver essa equação neste momento.)
+
+**Exercício**
+
+**Exercício**
+
+## Aplicações com Porcentagem
+
+a seção  revisa os fundamentos de trabalhar com porcentagens. Aqui examinamos alguns cenários em que há uma equação a ser montada com base em porcentagens. Uma consideração importante é que, ao fazer matemática com porcentagens, quase sempre é melhor reescrever cada porcentagem como um decimal. Por exemplo, $18\%$ deve ser escrito como 0,18 se você for usá-lo para fazer álgebra ou aritmética.
+
+**Exemplo**
+
+O salário anual de Jakobi como enfermeiro este ano é $$\$73.290$$. Isso ocorre após um aumento de $4\%$ sobre o salário do ano passado. Escreva uma equação linear modelando esse cenário, em que a solução represente o salário de Jakobi do ano anterior.
+
+Assim que você entender que a solução será o salário de Jakobi do ano passado, é o momento de definir claramente uma variável. Como ela representará um salário, escolhemos usar $S$ como a variável. Seja $S$ o salário de Jakobi do ano passado.
+
+Para montar a equação, precisamos pensar em como ele chegou ao salário deste ano. O empregador dele pegou o salário do ano passado e adicionou $4\%$ a ele. Em um diagrama, temos:
 
 $$
- S + 0.04S = 73290 
+ (\text{salário do ano passado})+(4\%\text{ do salário do ano passado}) = (\text{salário deste ano}) 
 $$
 
-For now we are not trying to solve this equation, just practice setting it up.
-
-We can see a pattern here that may help with future percent applications.
+Representamos "$4\%$ do salário do ano passado" com $0{,}04S$, já que 0,04 é o equivalente decimal de $4\%$. Então nossa equação é:
 
 $$
- (\text{initial value}) \pm (\text{percent as decimal})\cdot(\text{initial value}) = (\text{final value}) 
+ S + 0{,}04S = 73290 
 $$
 
-In Jakobi's situation, his salary rose, so the $\pm$ symbols would be a $+$. We can imagine other applications (like a discount at a clothing store) where the initial value is reduced, and then the $\pm$ symbol would be a $-$.
+Por enquanto não estamos tentando resolver essa equação, apenas praticando como montá-la.
 
-Note the variable in Jakobi's situation is an initial value and it appears twice in the equation. This is common with percent application modeling.
-
-**Exercise**
-
-**Example**
-
-The cost of a refrigerator after a $15\%$ discount is $$\$612$$. Write a linear equation modeling this scenario where the original price of the refrigerator (before the discount was applied) is the solution.
-
-We'll let $p$ be the original price of the refrigerator. To obtain the discounted price, we would have to take the original price and *subtract*$15\%$ of that amount. In a diagram, we have:
+Podemos ver um padrão aqui que pode ajudar com futuras aplicações de porcentagem.
 
 $$
- (\text{original price})-(15\%\text{ of the original price}) = (\text{discounted price}) 
+ (\text{valor inicial}) \pm (\text{porcentagem como decimal})\cdot(\text{valor inicial}) = (\text{valor final}) 
 $$
 
-So given the details of this refrigerator sale and our choice to use $p$ to represent the original price, we have:
+Na situação de Jakobi, o salário dele aumentou, então os símbolos $\pm$ seriam um $+$. Podemos imaginar outras aplicações (como um desconto em uma loja de roupas) em que o valor inicial é reduzido, e então o símbolo $\pm$ seria um $-$.
+
+Observe que a variável na situação de Jakobi é um valor inicial e aparece duas vezes na equação. Isso é comum na modelagem de aplicações com porcentagem.
+
+**Exercício**
+
+**Exemplo**
+
+O custo de uma geladeira após um desconto de $15\%$ é $$\$612$$. Escreva uma equação linear modelando esse cenário em que o preço original da geladeira (antes de o desconto ser aplicado) é a solução.
+
+Vamos deixar $p$ ser o preço original da geladeira. Para obter o preço com desconto, teríamos que pegar o preço original e *subtrair* $15\%$ desse valor. Em um diagrama, temos:
 
 $$
- p - 0.15p = 612 
+ (\text{preço original})-(15\%\text{ do preço original}) = (\text{preço com desconto}) 
 $$
 
-We are happy to write this equation down and do not need to solve it for now.
-
-**Exercise**
-
-## Inequalities in Modeling
-
-Occasionally an equation is not the most appropriate tool for a model, and an inequality is better. To identify when an inequality is more appropriate, look for words/phrases like "at least", "at most", "minimum", "maximum", "no more than", "no less than", and more.
-
-**Example**
-
-The car share company Zipcar has a one-time registration fee of $$\$35$$ and charges $$\$9.50$$ per hour for use of their vehicles. Hana wants to use Zipcar this semester and has a maximum budget of $$\$300$$. Write a linear inequality representing this scenario, where the solution set represents how many hours total this semester that she could use a Zipcar vehicle.
-
-The solution will represent a number of hours which is an amount of time. So we choose to use $t$ as the variable. Let $t$ be the number of hours that Hana drives a Zipcar this semester.
-
-This exercise is much like the rate exercises from  the subsection . We have an initial expense: the $$\$35$$ one-time registration fee. We have a rate: $9.50\,\frac{\text{dollar}}{\text{hour}}$. And we have a final cost to work with: $$\$300$$. However we are not exactly trying to make Hana blow through her entire budget, so it's not appropriate to write the equation $35 + 9.50t = 300$. The $$\$300$$ is her *maximum*. It's totally fine (and encouraged!) for her to spend less than that. So we need to set this up using an inequality symbol. We need
+Então, dados os detalhes dessa promoção da geladeira e nossa escolha de usar $p$ para representar o preço original, temos:
 
 $$
-\begin{aligned}(\text{registration fee}) + (\text{cost of hours driven}) &\leq (\text{budget maximum}) \\ 35 + 9.50t &\leq 300\end{aligned}
+ p - 0{,}15p = 612 
 $$
 
-For now it is enough to write down this inequality, and we will solve it later.
+Ficamos satisfeitos em escrever essa equação e não precisamos resolvê-la por enquanto.
 
-**Exercise**
+**Exercício**
+
+## Inequações na Modelagem
+
+Ocasionalmente, uma equação não é a ferramenta mais adequada para um modelo, e uma inequação é melhor. Para identificar quando uma inequação é mais apropriada, procure palavras/frases como "pelo menos", "no máximo", "mínimo", "máximo", "não mais que", "não menos que" e outras.
+
+**Exemplo**
+
+A empresa de compartilhamento de carros Zipcar tem uma taxa de cadastro única de $$\$35$$ e cobra $$\$9{,}50$$ por hora pelo uso de seus veículos. Hana quer usar a Zipcar neste semestre e tem um orçamento máximo de $$\$300$$. Escreva uma inequação linear representando esse cenário, em que o conjunto solução represente quantas horas no total, neste semestre, ela poderia usar um veículo Zipcar.
+
+A solução representará um número de horas, que é uma quantidade de tempo. Então escolhemos usar $t$ como a variável. Seja $t$ o número de horas que Hana dirige um Zipcar neste semestre.
+
+Este exercício é muito parecido com os exercícios de taxa da subseção . Temos uma despesa inicial: a taxa de cadastro única de $$\$35$$. Temos uma taxa: $9{,}50\,\frac{\text{dólar}}{\text{hora}}$. E temos um custo final com que trabalhar: $$\$300$$. No entanto, não estamos exatamente tentando fazer Hana gastar todo o seu orçamento, então não é apropriado escrever a equação $35 + 9{,}50t = 300$. Os $$\$300$$ são o *máximo* dela. É totalmente aceitável (e incentivado!) que ela gaste menos que isso. Então precisamos montar isso usando um símbolo de inequação. Precisamos de
+
+$$
+\begin{aligned}(\text{taxa de cadastro}) + (\text{custo das horas dirigidas}) &\leq (\text{máximo do orçamento}) \\ 35 + 9{,}50t &\leq 300\end{aligned}
+$$
+
+Por enquanto, basta escrever essa inequação, e vamos resolvê-la mais tarde.
+
+**Exercício**
 
 ##
 
-**Exercise**
+**Exercício**
 
-In a word problem where there is some kind of rate, it can help you to understand the pattern if you make a .
+Em um problema em que há algum tipo de taxa, pode ajudar você a entender o padrão se você fizer um .
 
-**Exercise**
+**Exercício**
 
-It is common to come across a word problem where some percent is either added or subtracted from an unknown original value. With the approach described in this section for setting up an equation, how many times will you use the variable in such an equation?
+É comum encontrar um problema em que alguma porcentagem é adicionada ou subtraída de um valor original desconhecido. Com a abordagem descrita nesta seção para montar uma equação, quantas vezes você usará a variável em uma equação como essa?
 
-**Exercise**
+**Exercício**
 
-Is there any difference between these three phrases, or do they all mean the same thing?
+Há alguma diferença entre estas três frases, ou todas significam a mesma coisa?
 
 -
 -
 -
 
 ##
-

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Behavior of a function",
-    "section": "Behavior of a function",
+    "label": "Comportamento de uma função",
+    "section": "Comportamento de uma função",
     "subgoals": [
-      "Describe symmetry by eye",
-      "Test f(-x) versus f(x)",
-      "Classify the function"
+      "Descrever a simetria visualmente",
+      "Testar f(-x) versus f(x)",
+      "Classificar a função"
     ]
   },
   {
-    "label": "Even function",
-    "section": "Even function",
+    "label": "Função par",
+    "section": "Função par",
     "subgoals": [
-      "State the even condition",
-      "Verify symmetry about the y-axis",
-      "Test with examples"
+      "Enunciar a condição de função par",
+      "Verificar a simetria em relação ao eixo y",
+      "Testar com exemplos"
     ]
   },
   {
-    "label": "Odd function",
-    "section": "Odd function",
+    "label": "Função ímpar",
+    "section": "Função ímpar",
     "subgoals": [
-      "State the odd condition",
-      "Verify symmetry about the origin",
-      "Test with examples"
+      "Enunciar a condição de função ímpar",
+      "Verificar a simetria em relação à origem",
+      "Testar com exemplos"
     ]
   }
 ]

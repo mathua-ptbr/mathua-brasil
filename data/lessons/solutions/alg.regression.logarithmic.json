@@ -1,15 +1,15 @@
 {
   "concept": "alg.regression.logarithmic",
-  "setup": "The fitted logarithmic model is \\(y = a + b \\ln x\\).",
+  "setup": "O modelo logarítmico ajustado é \\(y = a + b \\ln x\\).",
   "steps": [
     {
       "fact": "b",
-      "say": "The coefficient of \\(\\ln x\\) is \\(b = [[b]]\\)."
+      "say": "O coeficiente de \\(\\ln x\\) é \\(b = [[b]]\\)."
     },
     {
       "fact": "a",
-      "say": "The intercept is \\(a = [[a]]\\)."
+      "say": "O intercepto é \\(a = [[a]]\\)."
     }
   ],
-  "answer": "The model is \\(y = [[a]] + [[b]] \\ln x\\), which predicts [[prediction]] at \\(x = e^{3}\\)."
+  "answer": "O modelo é \\(y = [[a]] + [[b]] \\ln x\\), que prevê [[prediction]] em \\(x = e^{3}\\)."
 }

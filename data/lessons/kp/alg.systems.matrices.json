@@ -1,29 +1,29 @@
 [
   {
-    "label": "Building the augmented matrix",
-    "section": "Building the augmented matrix",
+    "label": "Construindo a matriz ampliada",
+    "section": "Construindo a matriz aumentada",
     "subgoals": [
-      "Give each equation a row",
-      "Give each variable a column",
-      "Place the constants in the augmented column"
+      "Atribua uma linha a cada equação",
+      "Atribua uma coluna a cada variável",
+      "Coloque os termos constantes na coluna ampliada"
     ]
   },
   {
-    "label": "Row operations",
-    "section": "Row operations",
+    "label": "Operações com linhas",
+    "section": "Operações elementares sobre linhas",
     "subgoals": [
-      "Swap rows to move a pivot into place",
-      "Scale a row without changing its solutions",
-      "Add multiples to clear entries below a pivot"
+      "Troque linhas para posicionar um pivô",
+      "Multiplique uma linha sem alterar suas soluções",
+      "Some múltiplos para zerar as entradas abaixo de um pivô"
     ]
   },
   {
-    "label": "Reading the outcome",
-    "section": "Reading the outcome",
+    "label": "Interpretando o resultado",
+    "section": "Interpretando o resultado",
     "subgoals": [
-      "Count the pivots to number the solutions",
-      "Spot an impossible row for no solution",
-      "Find a free variable for infinitely many"
+      "Conte os pivôs para determinar o número de soluções",
+      "Identifique uma linha impossível para o caso sem solução",
+      "Encontre uma variável livre para o caso de infinitas soluções"
     ]
   }
 ]

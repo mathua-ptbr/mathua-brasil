@@ -1,26 +1,26 @@
 [
   {
-    "label": "Translating Words",
-    "section": "Translating Words",
+    "label": "Traduzindo palavras",
+    "section": "Traduzindo as Palavras",
     "subgoals": [
-      "Assign a variable to the unknown",
-      "Turn each phrase into an expression"
+      "Atribuir uma variável à incógnita",
+      "Transformar cada frase em uma expressão"
     ]
   },
   {
-    "label": "Building the Equation",
-    "section": "Building the Equation",
+    "label": "Montando a equação",
+    "section": "Montando a Equação",
     "subgoals": [
-      "Use the relationship stated in the problem",
-      "Check that both sides describe the same quantity"
+      "Usar a relação indicada no problema",
+      "Verificar que ambos os lados descrevem a mesma quantidade"
     ]
   },
   {
-    "label": "Solving and Checking",
-    "section": "Solving and Checking",
+    "label": "Resolvendo e conferindo",
+    "section": "Resolvendo e Verificando",
     "subgoals": [
-      "Solve the linear equation",
-      "Interpret the answer with units"
+      "Resolver a equação do 1º grau",
+      "Interpretar a resposta com unidades"
     ]
   }
 ]

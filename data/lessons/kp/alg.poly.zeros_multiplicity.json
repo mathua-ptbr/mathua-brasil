@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplicity from factors",
-    "section": "Multiplicity from factors",
+    "label": "Multiplicidade a partir dos fatores",
+    "section": "Multiplicidade a partir dos fatores",
     "subgoals": [
-      "Read multiplicity from an exponent",
-      "Distinguish even and odd multiplicity",
-      "Predict crossing or touching"
+      "Ler a multiplicidade a partir de um expoente",
+      "Distinguir multiplicidade par e ímpar",
+      "Prever se o gráfico cruza ou tangencia o eixo"
     ]
   },
   {
-    "label": "Degree from multiplicity",
-    "section": "Degree from multiplicity",
+    "label": "Grau a partir da multiplicidade",
+    "section": "Grau a partir da multiplicidade",
     "subgoals": [
-      "Add multiplicities",
-      "Compute the degree of a product",
-      "Ignore constant factors"
+      "Somar as multiplicidades",
+      "Calcular o grau de um produto",
+      "Ignorar fatores constantes"
     ]
   },
   {
-    "label": "Distinct zeros",
-    "section": "Distinct zeros",
+    "label": "Zeros distintos",
+    "section": "Zeros distintos",
     "subgoals": [
-      "List distinct zeros",
-      "Separate distinct zeros from multiplicity",
-      "Count the locations on the axis"
+      "Listar os zeros distintos",
+      "Separar os zeros distintos da multiplicidade",
+      "Contar os pontos no eixo"
     ]
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "label": "What is an arithmetic sequence",
-    "section": "What is an arithmetic sequence",
+    "section": "O que é uma progressão aritmética",
     "subgoals": [
       "Subtract consecutive terms to read d",
       "Compute a_n = a1 + (n-1)*d directly",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Example",
-    "section": "Example",
+    "section": "Exemplo",
     "subgoals": [
       "Seed a1 = 2 and d = 3",
       "Plug into a_n = 2 + (n-1)*3",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Sum of \\\\(n\\\\) terms of an arithmetic progression",
-    "section": "Sum of \\\\(n\\\\) terms of an arithmetic progression",
+    "section": "Soma dos \\(n\\) termos de uma progressão aritmética",
     "subgoals": [
       "Pair first and last terms into (a1+an)/2",
       "Multiply by n into S_n = n(a1+an)/2",

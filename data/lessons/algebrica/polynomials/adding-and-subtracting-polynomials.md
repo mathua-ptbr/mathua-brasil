@@ -1,9 +1,9 @@
-# Adding and Subtracting Polynomials
+# Adição e Subtração de Polinômios
 
 
-## Definition and basic properties
+## Definição e propriedades básicas
 
-Let \( R \) be a commutative ring and \( R[x] \) the ring of polynomials in one indeterminate over \( R \). Consider two polynomials \( P(x) \) and \( Q(x) \), where any missing coefficients are understood to be zero:
+Seja \( R \) um anel comutativo e \( R[x] \) o anel de polinômios em uma indeterminada sobre \( R \). Considere dois polinômios \( P(x) \) e \( Q(x) \), em que quaisquer coeficientes ausentes são considerados iguais a zero:
 
 \[
 P(x) = \sum_{k=0}^{n} a_k x^k
@@ -13,265 +13,265 @@ P(x) = \sum_{k=0}^{n} a_k x^k
 Q(x) = \sum_{k=0}^{m} b_k x^k
 \]
 
-Addition is performed by summing the coefficients of terms of equal degree:
+A adição é realizada somando os coeficientes dos termos de mesmo grau:
 
 \[
-P(x) + Q(x) = \sum_{k=0}^{\max(n,m)} (a_k + b_k)\\, x^k
+P(x) + Q(x) = \sum_{k=0}^{\max(n,m)} (a_k + b_k)\, x^k
 \]
 
-This operation is the Cauchy sum of the coefficient sequences of \( P \) and \( Q \), which ensures that polynomial addition is well-defined and independent of the representation chosen for each polynomial. The result is again a polynomial, and \( R[x] \) forms an abelian group under addition.
+Essa operação é a soma de Cauchy das sequências de coeficientes de \( P \) e \( Q \), o que garante que a adição de polinômios esteja bem definida e seja independente da representação escolhida para cada polinômio. O resultado é novamente um polinômio, e \( R[x] \) forma um grupo abeliano em relação à adição.
 
-> An abelian group is a set equipped with a binary operation that is commutative, associative, admits a neutral element, and assigns an inverse to every element. The pair \( (R[x], +) \) satisfies all four conditions, with the zero polynomial as neutral element and \( -P(x) \) as the inverse of \( P(x) \).
+> Um grupo abeliano é um conjunto munido de uma operação binária que é comutativa, associativa, admite elemento neutro e associa um inverso a cada elemento. O par \( (R[x], +) \) satisfaz todas as quatro condições, com o polinômio nulo como elemento neutro e \( -P(x) \) como inverso de \( P(x) \).
 
-Subtraction is defined analogously, with each coefficient \( b_k \) replaced by \( -b_k \):
+A subtração é definida de forma análoga, com cada coeficiente \( b_k \) substituído por \( -b_k \):
 
 \[
-P(x) - Q(x) = \sum_{k=0}^{\max(n,m)} (a_k - b_k)\\, x^k
+P(x) - Q(x) = \sum_{k=0}^{\max(n,m)} (a_k - b_k)\, x^k
 \]
 
-The degree of the result depends on whether the leading terms cancel. Denoting \( \deg P = n \) and \( \deg Q = m \), the general bound is:
+O grau do resultado depende de os termos dominantes se cancelarem ou não. Denotando \( \deg P = n \) e \( \deg Q = m \), a cota geral é:
 
 \[
-\deg\bigl(P(x) \pm Q(x)\bigr) \leq \max\\{n,\\, m\\}
+\deg\bigl(P(x) \pm Q(x)\bigr) \leq \max\{n,\, m\}
 \]
 
-If \( n \neq m \), the leading term of the polynomial of higher degree has no counterpart to cancel against, and the degree of the result is exactly \( \max\\{n,\\, m\\} \). When \( n = m \), the degree may decrease: under addition, the leading term cancels whenever \( a_n + b_n = 0 \); under subtraction, whenever \( a_n = b_n \). If every term cancels, the result is the zero polynomial, to which the deg
+Se \( n \neq m \), o termo dominante do polinômio de maior grau não tem termo correspondente para cancelar, e o grau do resultado é exatamente \( \max\{n,\, m\} \). Quando \( n = m \), o grau pode diminuir: na adição, o termo dominante se cancela sempre que \( a_n + b_n = 0 \); na subtração, sempre que \( a_n = b_n \). Se todos os termos se cancelarem, o resultado é o polinômio nulo, ao qual o grau
 
 
-## Addition and subtraction term by term
+## Adição e subtração termo a termo
 
-The summation form introduced above admits a concrete computational counterpart, in which the two polynomials are written in standard form and the coefficients of terms of equal degree are combined directly. This is the procedure used in practice whenever a sum or difference must be evaluated by hand.
+A forma de somatório apresentada acima admite uma contrapartida computacional concreta, na qual os dois polinômios são escritos na forma padrão e os coeficientes dos termos de mesmo grau são combinados diretamente. Esse é o procedimento usado na prática sempre que uma soma ou diferença precisa ser calculada à mão.
 
-Given two polynomials \( P(x) \) and \( Q(x) \), the sum is obtained in three steps: arrange both polynomials in decreasing order of degree, align the terms of equal degree, and add the corresponding coefficients. Missing terms are treated as having coefficient zero, so that every degree from 0 up to \( \max\\{\deg P,\\, \deg Q\\} \) is represented. Consider the following polynomials:
+Dados dois polinômios \( P(x) \) e \( Q(x) \), a soma é obtida em três etapas: organizar ambos os polinômios em ordem decrescente de grau, alinhar os termos de mesmo grau e somar os coeficientes correspondentes. Os termos ausentes são tratados como tendo coeficiente zero, de modo que todo grau de 0 até \( \max\{\deg P,\, \deg Q\} \) esteja representado. Considere os seguintes polinômios:
 
 \[ P(x) = 4x^3 + 2x - 7 \]
 
 \[ Q(x) = x^3 - 5x^2 + 3 \]
 
-The polynomial \( P(x) \) contains no degree-2 term and \( Q(x) \) contains no degree-1 term. The aligned form makes the missing coefficients explicit:
+O polinômio \( P(x) \) não contém termo de grau 2 e \( Q(x) \) não contém termo de grau 1. A forma alinhada torna explícitos os coeficientes ausentes:
 
 \[
 \begin{align}
-P(x) &= 4x^3 + 0\\,x^2 + 2x - 7 \\\\[6pt]
-Q(x) &= x^3 - 5x^2 + 0\\,x + 3
+P(x) &= 4x^3 + 0\,x^2 + 2x - 7 \\[6pt]
+Q(x) &= x^3 - 5x^2 + 0\,x + 3
 \end{align}
 \]
 
-The sum is then computed by adding the coefficients column by column:
+A soma é então calculada somando os coeficientes coluna por coluna:
 
 \[
 \begin{align}
 P(x) + Q(x)
-  &= (4+1)\\,x^3 + (0-5)\\,x^2 + (2+0)\\,x + (-7+3) \\\\[6pt]
+  &= (4+1)\,x^3 + (0-5)\,x^2 + (2+0)\,x + (-7+3) \\[6pt]
   &= 5x^3 - 5x^2 + 2x - 4
 \end{align}
 \]
 
-Subtraction follows the same procedure, with the coefficients of \( Q(x) \) replaced by their opposites before the column-wise combination. Equivalently, one may write \( P(x) - Q(x) = P(x) + (-Q(x)) \) and apply the addition rule. The difference of the two polynomials above is:
+A subtração segue o mesmo procedimento, com os coeficientes de \( Q(x) \) substituídos por seus opostos antes da combinação coluna por coluna. De forma equivalente, pode-se escrever \( P(x) - Q(x) = P(x) + (-Q(x)) \) e aplicar a regra de adição. A diferença dos dois polinômios acima é:
 
 \[
 \begin{align}
 P(x) - Q(x)
-  &= (4-1)\\,x^3 + (0+5)\\,x^2 + (2-0)\\,x + (-7-3) \\\\[6pt]
+  &= (4-1)\,x^3 + (0+5)\,x^2 + (2-0)\,x + (-7-3) \\[6pt]
   &= 3x^3 + 5x^2 + 2x - 10
 \end{align}
 \]
 
-> The columnar layout is not a separate definition but a notational convenience. It corresponds exactly to the summation form \( \sum (a_k \pm b_k)\\, x^k \), with the convention that any coefficient absent from the standard form of a polynomial is taken to be zero.
+> O layout em colunas não é uma definição separada, mas uma conveniência de notação. Ele corresponde exatamente à forma de somatório \( \sum (a_k \pm b_k)\, x^k \), com a convenção de que qualquer coeficiente ausente na forma padrão de um polinômio é considerado igual a zero.
 
 
-## Properties of polynomial addition and subtraction
+## Propriedades da adição e subtração de polinômios
 
-Polynomial addition inherits its structural properties directly from the addition of the underlying ring \( R \). Since the sum is defined coefficient by coefficient, every property that holds for \( + \) in \( R \) transfers to \( + \) in \( R[x] \). The four properties below characterize \( (R[x], +) \) as an abelian group. The first property is commutativity. For every pair of polynomials \( P(x) \) and \( Q(x):\)
+A adição de polinômios herda suas propriedades estruturais diretamente da adição do anel subjacente \( R \). Como a soma é definida coeficiente a coeficiente, toda propriedade que vale para \( + \) em \( R \) se transfere para \( + \) em \( R[x] \). As quatro propriedades abaixo caracterizam \( (R[x], +) \) como um grupo abeliano. A primeira propriedade é a comutatividade. Para todo par de polinômios \( P(x) \) e \( Q(x):\)
 
 \[
 P(x) + Q(x) = Q(x) + P(x)
 \]
 
-The second property is associativity. For every triple \( P(x) \), \( Q(x) \), \( R(x) \):
+A segunda propriedade é a associatividade. Para toda terna \( P(x) \), \( Q(x) \), \( R(x) \):
 
 \[
 \bigl(P(x) + Q(x)\bigr) + R(x) = P(x) + \bigl(Q(x) + R(x)\bigr)
 \]
 
-The third property is the existence of a neutral element. The zero polynomial, denoted 0, satisfies:
+A terceira propriedade é a existência de um elemento neutro. O polinômio nulo, denotado 0, satisfaz:
 
 \[
 P(x) + 0 = P(x)
 \]
 
-The fourth property is the existence of an additive inverse. For every polynomial \( P(x) = \sum_{k=0}^{n} a_k x^k \), the polynomial obtained by negating each coefficient,
+A quarta propriedade é a existência de um inverso aditivo. Para todo polinômio \( P(x) = \sum_{k=0}^{n} a_k x^k \), o polinômio obtido ao negar cada coeficiente,
 
 \[
--P(x) = \sum_{k=0}^{n} (-a_k)\\, x^k
+-P(x) = \sum_{k=0}^{n} (-a_k)\, x^k
 \]
 
-satisfies \( P(x) + \bigl(-P(x)\bigr) = 0 \). Subtraction is then defined as addition of the additive inverse:
+satisfaz \( P(x) + \bigl(-P(x)\bigr) = 0 \). A subtração é então definida como a adição do inverso aditivo:
 
 \[
 P(x) - Q(x) = P(x) + \bigl(-Q(x)\bigr)
 \]
 
-This definition makes subtraction a derived operation rather than a primitive one. As a consequence, subtraction is neither commutative nor associative: in general \( P(x) - Q(x) \neq Q(x) - P(x) \), and \( \bigl(P(x) - Q(x)\bigr) - R(x) \neq P(x) - \bigl(Q(x) - R(x)\bigr) \).
+Essa definição faz da subtração uma operação derivada, e não primitiva. Como consequência, a subtração não é comutativa nem associativa: em geral \( P(x) - Q(x) \neq Q(x) - P(x) \), e \( \bigl(P(x) - Q(x)\bigr) - R(x) \neq P(x) - \bigl(Q(x) - R(x)\bigr) \).
 
-A further property concerns the interaction with multiplication. Polynomial multiplication distributes over addition, both on the left and on the right:
+Uma propriedade adicional diz respeito à interação com a multiplicação. A multiplicação de polinômios distribui-se sobre a adição, tanto à esquerda quanto à direita:
 
 \[
 \begin{align}
-P(x) \cdot \bigl(Q(x) + R(x)\bigr) &= P(x)\,Q(x) + P(x)\,R(x) \\\\[6pt]
+P(x) \cdot \bigl(Q(x) + R(x)\bigr) &= P(x)\,Q(x) + P(x)\,R(x) \\[6pt]
 \bigl(P(x) + Q(x)\bigr) \cdot R(x) &= P(x)\,R(x) + Q(x)\,R(x)
 \end{align}
 \]
 
-Together with the abelian group structure of \( (R[x], +) \), distributivity is what makes \( R[x] \) a ring. When \( R \) is commutative, \( R[x] \) is also commutative, and the two distributive laws coincide.
+Juntamente com a estrutura de grupo abeliano de \( (R[x], +) \), a distributividade é o que faz de \( R[x] \) um anel. Quando \( R \) é comutativo, \( R[x] \) também é comutativo, e as duas leis distributivas coincidem.
 
 
-## Polynomials in several indeterminates
+## Polinômios em várias indeterminadas
 
-The construction extends naturally to polynomials in more than one indeterminate. Let \( R \) be a commutative ring and \( R[x_1, \dots, x_n] \) the ring of polynomials in \( n \) indeterminates over \( R \). A polynomial in this ring is a finite sum of monomials of the form:
-
-\[
-a_{\alpha}\\, x_1^{\alpha_1} x_2^{\alpha_2} \cdots x_n^{\alpha_n}
-\]
-
-The exponent vector \( \alpha = (\alpha_1, \dots, \alpha_n) \) is a multi-index of non-negative integers, and \( a_{\alpha} \in R \) is the coefficient associated with that multi-index. Using multi-index notation, a polynomial \( P(x_1, \dots, x_n) \) is written compactly as:
+A construção se estende naturalmente a polinômios em mais de uma indeterminada. Seja \( R \) um anel comutativo e \( R[x_1, \dots, x_n] \) o anel de polinômios em \( n \) indeterminadas sobre \( R \). Um polinômio nesse anel é uma soma finita de monômios da forma:
 
 \[
-P(x_1, \dots, x_n) = \sum_{\alpha} a_{\alpha}\\, x^{\alpha}
+a_{\alpha}\, x_1^{\alpha_1} x_2^{\alpha_2} \cdots x_n^{\alpha_n}
 \]
 
-The sum runs over a finite set of multi-indices, and \( x^{\alpha} \) denotes the monomial \( x_1^{\alpha_1} \cdots x_n^{\alpha_n} \).
-
-Addition is defined by combining the coefficients of monomials with the same multi-index. Given two polynomials,
+O vetor de expoentes \( \alpha = (\alpha_1, \dots, \alpha_n) \) é um multi-índice de inteiros não negativos, e \( a_{\alpha} \in R \) é o coeficiente associado a esse multi-índice. Usando a notação de multi-índices, um polinômio \( P(x_1, \dots, x_n) \) é escrito de forma compacta como:
 
 \[
-P(x_1, \dots, x_n) = \sum_{\alpha} a_{\alpha}\\, x^{\alpha}
+P(x_1, \dots, x_n) = \sum_{\alpha} a_{\alpha}\, x^{\alpha}
+\]
+
+A soma percorre um conjunto finito de multi-índices, e \( x^{\alpha} \) denota o monômio \( x_1^{\alpha_1} \cdots x_n^{\alpha_n} \).
+
+A adição é definida combinando os coeficientes dos monômios com o mesmo multi-índice. Dados dois polinômios,
+
+\[
+P(x_1, \dots, x_n) = \sum_{\alpha} a_{\alpha}\, x^{\alpha}
 \]
 
 \[
-Q(x_1, \dots, x_n) = \sum_{\alpha} b_{\alpha}\\, x^{\alpha},
+Q(x_1, \dots, x_n) = \sum_{\alpha} b_{\alpha}\, x^{\alpha},
 \]
 
-their sum is:
+sua soma é:
 
 \[
-P + Q = \sum_{\alpha} (a_{\alpha} + b_{\alpha})\\, x^{\alpha}
+P + Q = \sum_{\alpha} (a_{\alpha} + b_{\alpha})\, x^{\alpha}
 \]
 
-Subtraction is defined analogously, with each coefficient \( b_{\alpha} \) replaced by \( -b_{\alpha} \). The procedure is identical to the univariate case: only the indexing changes, with multi-indices replacing single integer exponents.
+A subtração é definida de forma análoga, com cada coeficiente \( b_{\alpha} \) substituído por \( -b_{\alpha} \). O procedimento é idêntico ao caso univariado: apenas a indexação muda, com multi-índices substituindo expoentes inteiros únicos.
 
-> Two monomials are combined only when they have identical exponents in every indeterminate. The monomials \( x_1^2 x_2 \) and \( x_1 x_2^2 \) correspond to distinct multi-indices, \( (2,1) \) and \( (1,2) \), and are therefore not combined.
+> Dois monômios são combinados apenas quando têm expoentes idênticos em todas as indeterminadas. Os monômios \( x_1^2 x_2 \) e \( x_1 x_2^2 \) correspondem a multi-índices distintos, \( (2,1) \) e \( (1,2) \), e portanto não são combinados.
 
-Consider the following polynomials in two indeterminates:
+Considere os seguintes polinômios em duas indeterminadas:
 
 \[ P(x, y) = 3x^2 y + 2xy - y^2 + 4 \]
 
 \[ Q(x, y) = x^2 y - xy + 5y^2 - 1 \]
 
-Their sum is computed by combining the coefficients of monomials of equal multi-index:
+Sua soma é calculada combinando os coeficientes dos monômios de mesmo multi-índice:
 
 \[
 \begin{align}
 P(x, y) + Q(x, y)
-  &= (3+1)\\, x^2 y + (2-1)\\, xy + (-1+5)\\, y^2 + (4-1) \\\\[6pt]
+  &= (3+1)\, x^2 y + (2-1)\, xy + (-1+5)\, y^2 + (4-1) \\[6pt]
   &= 4x^2 y + xy + 4y^2 + 3
 \end{align}
 \]
 
-The structural properties carry over without modification: \( (R[x_1, \dots, x_n], +) \) is an abelian group, with the zero polynomial as neutral element and \( -P \) as the additive inverse of \( P \). The multivariate setting introduces no new algebraic phenomena for addition and subtraction; the only conceptual shift is the indexing of coefficients by multi-indices rather than by a single integer.
+As propriedades estruturais se transferem sem modificação: \( (R[x_1, \dots, x_n], +) \) é um grupo abeliano, com o polinômio nulo como elemento neutro e \( -P \) como inverso aditivo de \( P \). O contexto multivariado não introduz novos fenômenos algébricos para adição e subtração; a única mudança conceitual é a indexação dos coeficientes por multi-índices em vez de por um único inteiro.
 
 
-## Example 1
+## Exemplo 1
 
-Consider the following polynomials of degree 2:
+Considere os seguintes polinômios de grau 2:
 
 \[ P(x) = x^2 + 3x - 1 \]
 
 \[ Q(x) = 2x^2 - x + 5 \]
 
-Their sum is computed by adding the coefficients of terms of equal degree:
+Sua soma é calculada somando os coeficientes dos termos de mesmo grau:
 
 \[
 \begin{align}
 P(x) + Q(x)
-  &= (x^2 + 3x - 1) + (2x^2 - x + 5) \\\\[6pt]
-  &= (1+2)\\,x^2 + (3-1)\\,x + (-1+5) \\\\[6pt]
+  &= (x^2 + 3x - 1) + (2x^2 - x + 5) \\[6pt]
+  &= (1+2)\,x^2 + (3-1)\,x + (-1+5) \\[6pt]
   &= 3x^2 + 2x + 4
 \end{align}
 \]
 
-The leading coefficients satisfy \( 1 + 2 = 3 \neq 0 \), so the degree-2 term is preserved. The sum is the polynomial \( 3x^2 + 2x + 4 \), of degree 2.
+Os coeficientes dominantes satisfazem \( 1 + 2 = 3 \neq 0 \), então o termo de grau 2 é preservado. A soma é o polinômio \( 3x^2 + 2x + 4 \), de grau 2.
 
 
-## Example 2
+## Exemplo 2
 
-Consider the following polynomials of degree 2:
+Considere os seguintes polinômios de grau 2:
 
 \[ P(x) = 2x^2 + 3x - 1 \]
 
 \[ Q(x) = 2x^2 - x + 5 \]
 
-Their difference is computed by subtracting the coefficients of terms of equal degree:
+Sua diferença é calculada subtraindo os coeficientes dos termos de mesmo grau:
 
 \[
 \begin{align}
 P(x) - Q(x)
-  &= (2x^2 + 3x - 1) - (2x^2 - x + 5) \\\\[6pt]
-  &= (2-2)\\,x^2 + (3+1)\\,x + (-1-5) \\\\[6pt]
+  &= (2x^2 + 3x - 1) - (2x^2 - x + 5) \\[6pt]
+  &= (2-2)\,x^2 + (3+1)\,x + (-1-5) \\[6pt]
   &= 4x - 6
 \end{align}
 \]
 
-The two polynomials share the same leading coefficient, so the degree-2 term cancels and the result has degree 1. This illustrates the strict case of the bound:
+Os dois polinômios têm o mesmo coeficiente dominante, então o termo de grau 2 se cancela e o resultado tem grau 1. Isso ilustra o caso estrito da cota:
 
-\[ \deg(P - Q) < \max\\{\deg P,\\, \deg Q\\} \]
+\[ \deg(P - Q) < \max\{\deg P,\, \deg Q\} \]
 
-The difference is the polynomial \( 4x - 6 \), of degree 1.
+A diferença é o polinômio \( 4x - 6 \), de grau 1.
 
 
-## Example 3
+## Exemplo 3
 
-Consider the following polynomials of different degrees:
+Considere os seguintes polinômios de graus diferentes:
 
 \[ P(x) = x^2 + 3x - 1 \]
 
 \[ Q(x) = 2x^4 - x + 5 \]
 
-Their sum is computed by aligning the coefficients of terms of equal degree:
+Sua soma é calculada alinhando os coeficientes dos termos de mesmo grau:
 
 \[
 \begin{align}
 P(x) + Q(x)
-  &= (x^2 + 3x - 1) + (2x^4 - x + 5) \\\\[6pt]
-  &= 2x^4 + x^2 + (3-1)\\,x + (-1+5) \\\\[6pt]
+  &= (x^2 + 3x - 1) + (2x^4 - x + 5) \\[6pt]
+  &= 2x^4 + x^2 + (3-1)\,x + (-1+5) \\[6pt]
   &= 2x^4 + x^2 + 2x + 4
 \end{align}
 \]
 
-Since the two polynomials have different degrees, the leading term of \( Q(x) \) has no counterpart in \( P(x) \) and is preserved in the result. The degree of the sum is therefore \( \max\\{2,\\, 4\\} = 4 \), and the result is the polynomial \( 2x^4 + x^2 + 2x + 4 \).
+Como os dois polinômios têm graus diferentes, o termo dominante de \( Q(x) \) não tem correspondente em \( P(x) \) e é preservado no resultado. O grau da soma é, portanto, \( \max\{2,\, 4\} = 4 \), e o resultado é o polinômio \( 2x^4 + x^2 + 2x + 4 \).
 
 
-## Example 4
+## Exemplo 4
 
-Consider the following polynomials of degree 3:
+Considere os seguintes polinômios de grau 3:
 
 \[ P(x) = 2x^3 - 4x^2 + x - 7 \]
 
 \[ Q(x) = 2x^3 - 4x^2 + x - 7 \]
 
-The two polynomials are identical, so their difference is computed by subtracting each coefficient from itself:
+Os dois polinômios são idênticos, então sua diferença é calculada subtraindo cada coeficiente de si mesmo:
 
 \[
 \begin{align}
 P(x) - Q(x)
-  &= (2x^3 - 4x^2 + x - 7) - (2x^3 - 4x^2 + x - 7) \\\\[6pt]
-  &= (2-2)\\, x^3 + (-4+4)\\, x^2 + (1-1)\\, x + (-7+7) \\\\[6pt]
+  &= (2x^3 - 4x^2 + x - 7) - (2x^3 - 4x^2 + x - 7) \\[6pt]
+  &= (2-2)\, x^3 + (-4+4)\, x^2 + (1-1)\, x + (-7+7) \\[6pt]
   &= 0
 \end{align}
 \]
 
-Every coefficient cancels and the result is the zero polynomial. By the convention introduced earlier, the degree of the zero polynomial is \( -\infty \), so:
+Todos os coeficientes se cancelam e o resultado é o polinômio nulo. Pela convenção introduzida anteriormente, o grau do polinômio nulo é \( -\infty \), logo:
 
 \[ \deg\bigl(P(x) - Q(x)\bigr) = -\infty \]
 
-This is the extreme case of the bound \( \deg(P - Q) \leq \max\\{\deg P,\\, \deg Q\\} \), in which the difference loses every term and the inequality becomes vacuous on the right-hand side. The convention \( \deg 0 = -\infty \) ensures that the multiplicative identity \( \deg(PQ) = \deg P + \deg Q \) continues to hold without exception, since adding \( -\infty \) to any finite degree yields \( -\infty \).
+Esse é o caso extremo da cota \( \deg(P - Q) \leq \max\{\deg P,\, \deg Q\} \), no qual a diferença perde todos os termos e a desigualdade se torna vazia no lado direito. A convenção \( \deg 0 = -\infty \) garante que a identidade multiplicativa \( \deg(PQ) = \deg P + \deg Q \) continue valendo sem exceção, já que somar \( -\infty \) a qualquer grau finito resulta em \( -\infty \).

@@ -1,6 +1,6 @@
 {
   "concept": "alg.rational.mult_div",
-  "setup": "You are [[operation]] \\([[first]]\\) and \\([[second]]\\).",
+  "setup": "Você está [[operation]] \\([[first]]\\) e \\([[second]]\\).",
   "steps": [
     {
       "fact": "approach",
@@ -8,12 +8,12 @@
     },
     {
       "fact": "num_factored",
-      "say": "Factor the difference of squares in the numerator as \\([[num_factored]]\\), then cancel \\([[cancelled]]\\)."
+      "say": "Fatore a diferença de quadrados no numerador como \\([[num_factored]]\\), depois cancele \\([[cancelled]]\\)."
     },
     {
       "fact": "valid_for",
-      "say": "The original denominators and the divisor require \\([[valid_for]]\\)."
+      "say": "Os denominadores originais e o divisor exigem \\([[valid_for]]\\)."
     }
   ],
-  "answer": "The simplified expression is \\([[remaining]]\\), valid for \\([[valid_for]]\\)."
+  "answer": "A expressão simplificada é \\([[remaining]]\\), válida para \\([[valid_for]]\\)."
 }

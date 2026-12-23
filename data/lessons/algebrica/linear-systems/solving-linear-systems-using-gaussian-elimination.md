@@ -1,94 +1,94 @@
-> Content sourced from [Algebrica](https://algebrica.org/solving-linear-systems-using-gaussian-elimination/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/solving-linear-systems-using-gaussian-elimination/), CC BY-NC 4.0
 
-## What is Gaussian elimination
+## O que é a eliminação de Gauss
 
-The Gauss method, or **Gaussian elimination** , is a technique used to solve [systems](<../systems-of-linear-equations/>) of \( n \) linear equations in \( n \) unknowns. The process involves applying a sequence of operations iteratively to eliminate one variable at a time, transforming the system into a form that is easy to solve. Let us consider the following system of equations:
+O método de Gauss, ou **eliminação de Gauss**, é uma técnica usada para resolver [sistemas](<../systems-of-linear-equations/>) de \( n \) equações lineares em \( n \) incógnitas. O processo consiste em aplicar uma sequência de operações de forma iterativa para eliminar uma variável de cada vez, transformando o sistema em uma forma fácil de resolver. Consideremos o seguinte sistema de equações:
 
 \[\begin{cases} a_{11}x_1 + a_{12}x_2 + a_{13}x_3 = b_1 \\\\[0.5em] a_{21}x_1 + a_{22}x_2 + a_{23}x_3 = b_2 \\\\[0.5em] a_{31}x_1 + a_{32}x_2 + a_{33}x_3 = b_3 \end{cases} \]
 
-##### To apply the method, it is essential that the system is square, that is, it must have the same number of equations and unknowns, like the \( 3 \times 3 \) system shown above.
+##### Para aplicar o método, é essencial que o sistema seja quadrado, ou seja, que tenha o mesmo número de equações e de incógnitas, como o sistema \( 3 \times 3 \) mostrado acima.
 
-## The process involves the following steps:
+## O processo envolve as seguintes etapas:
 
-  * Eliminate the variable \( x_1 \) from all equations except the first one.
-  * Eliminate the variable \( x_2 \) from the third equation.
-  * Solve the third equation to find the value of \( x_3 \).
-  * Work backwards to find the values of the remaining variables.
+  * Eliminar a variável \( x_1 \) de todas as equações, exceto da primeira.
+  * Eliminar a variável \( x_2 \) da terceira equação.
+  * Resolver a terceira equação para encontrar o valor de \( x_3 \).
+  * Fazer o caminho inverso para encontrar os valores das variáveis restantes.
 
 
-##### When the algorithm produces an inconsistent or indeterminate equation, the system cannot proceed further: this signals either no solution or an infinite set of solutions.
+##### Quando o algoritmo produz uma equação inconsistente ou indeterminada, o sistema não pode prosseguir: isso indica ou nenhuma solução ou um conjunto infinito de soluções.
 
-## Connection with Matrices
+## Conexão com matrizes
 
-The Gaussian elimination method transforms a [matrix](<../matrices>) into its row-echelon form. The objective is to rewrite the matrix so that each pivot position (on the main diagonal) contains a 1, and all entries below each pivot are 0. For example, starting from a generic matrix:
+O método de eliminação de Gauss transforma uma [matriz](<../matrices>) em sua forma escalonada. O objetivo é reescrever a matriz de modo que cada posição de pivô (na diagonal principal) contenha um 1, e todas as entradas abaixo de cada pivô sejam 0. Por exemplo, partindo de uma matriz genérica:
 
-\[A = \begin{bmatrix} a_{11} & a_{12} & a_{13} \\\ a_{21} & a_{22} & a_{23} \\\ a_{31} & a_{32} & a_{33} \end{bmatrix} \quad \xrightarrow{\text{to}} \quad \begin{bmatrix} 1 & b_{12} & b_{13} \\\ 0 & 1 & b_{23} \\\ 0 & 0 & 1 \end{bmatrix} \]
+\[A = \begin{bmatrix} a_{11} & a_{12} & a_{13} \\\ a_{21} & a_{22} & a_{23} \\\ a_{31} & a_{32} & a_{33} \end{bmatrix} \quad \xrightarrow{\text{para}} \quad \begin{bmatrix} 1 & b_{12} & b_{13} \\\ 0 & 1 & b_{23} \\\ 0 & 0 & 1 \end{bmatrix} \]
 
-## Let’s start by eliminating the variable \( x_1 \) from all equations except the first one.
+## Vamos começar eliminando a variável \( x_1 \) de todas as equações, exceto da primeira.
 
-To eliminate \( x_1 \) from the second equation, we multiply the first equation by \( a_{21} \) and the second by \( a_{11} \). We then subtract the two resulting equations and replace the second equation with the result. We obtain:
+Para eliminar \( x_1 \) da segunda equação, multiplicamos a primeira equação por \( a_{21} \) e a segunda por \( a_{11} \). Em seguida, subtraímos as duas equações resultantes e substituímos a segunda equação pelo resultado. Obtemos:
 
 \[\begin{cases} a_{11}x_1 + a_{12}x_2 + a_{13}x_3 = b_1 \\\\[0.5em] \left(a_{11}a_{22} - a_{21}a_{12}\right)x_2 + \left(a_{11}a_{23} - a_{21}a_{13}\right)x_3 = a_{11}b_2 - a_{21}b_1 \\\\[0.5em] a_{31}x_1 + a_{32}x_2 + a_{33}x_3 = b_3 \end{cases} \]
 
-To simplify the calculations, we rewrite the second equation as:
+Para simplificar os cálculos, reescrevemos a segunda equação como:
 
 \[a^\prime_{22} x_2 + a^\prime_{23} x_3 = b^\prime_2 \]
 
-The system becomes:
+O sistema se torna:
 
 \[\begin{cases} a_{11}x_1 + a_{12}x_2 + a_{13}x_3 = b_1 \\\\[0.5em] a^\prime_{22} x_2 + a^\prime_{23} x_3 = b^\prime_2\\\\[0.5em] a_{31}x_1 + a_{32}x_2 + a_{33}x_3 = b_3 \end{cases} \]
 
 
-Now, we multiply the first equation by \( a_{31} \) and the third equation by \( a_{11} \). We then subtract the two resulting equations and replace the third equation with the result.
+Agora, multiplicamos a primeira equação por \( a_{31} \) e a terceira equação por \( a_{11} \). Em seguida, subtraímos as duas equações resultantes e substituímos a terceira equação pelo resultado.
 
 \[\begin{cases} a_{11}x_1 + a_{12}x_2 + a_{13}x_3 = b_1 \\\\[0.5em] a^\prime_{22} x_2 + a^\prime_{23} x_3 = b^\prime_2\\\\[0.5em] \left(a_{11}a_{32} - a_{31}a_{12}\right)x_2 + \left(a_{11}a_{33} - a_{31}a_{13}\right)x_3 = a_{11}b_3 - a_{31}b_1 \end{cases} \]
 
-We rewrite the third equation as:
+Reescrevemos a terceira equação como:
 
 \[a^\prime_{32}x_2 + a^\prime_{33}x_3 = b'_3 \]
 
-We obtain:
+Obtemos:
 
 \[\begin{cases} a_{11}x_1 + a_{12}x_2 + a_{13}x_3 = b_1 \\\\[0.5em] a^\prime_{22} x_2 + a^\prime_{23} x_3 = b^\prime_2\\\\[0.5em] a^\prime_{32}x_2 + a^\prime_{33}x_3 = b'_3\end{cases} \]
 
-## We proceed with the second step and eliminate the variable \( x_2 \) from the third equation.
+## Prosseguimos com a segunda etapa e eliminamos a variável \( x_2 \) da terceira equação.
 
-We multiply the second equation by \( a^\prime_{32} \) and the third equation by \( a^\prime_{22} \). We then subtract the two resulting equations and replace the third equation with the result. By completing the calculations as in the first step, the system reduces to the following:
+Multiplicamos a segunda equação por \( a^\prime_{32} \) e a terceira equação por \( a^\prime_{22} \). Em seguida, subtraímos as duas equações resultantes e substituímos a terceira equação pelo resultado. Completando os cálculos como na primeira etapa, o sistema se reduz ao seguinte:
 
 \[\begin{cases} a_{11}x_1 + a_{12} x_2 + a_{13} x_3 = b_1 \\\\[0.5em] a^\prime_{22} x_2 + a^\prime_{23} x_3 = b^\prime_2 \\\\[0.5em] a^{\prime\prime}_{33} x_3 = b^{\prime\prime}_3 \end{cases} \]
 
-We have obtained a triangular system. At this point, we can solve for \( x_3 \) from the third equation, obtaining: \[x_3 = \frac{b^{\prime\prime_3}}{a^{\prime\prime_{33}}} \]
+Obtivemos um sistema triangular. Nesse ponto, podemos resolver \( x_3 \) a partir da terceira equação, obtendo: \[x_3 = \frac{b^{\prime\prime_3}}{a^{\prime\prime_{33}}} \]
 
-We can now determine each variable, starting from the known value of \(x_3\).
+Agora podemos determinar cada variável, partindo do valor conhecido de \(x_3\).
 
-## Example
+## Exemplo
 
-Let’s walk through a concrete example of Gaussian elimination applied to a 3×3 system. Consider the following system of linear equations:
+Vamos acompanhar um exemplo concreto de eliminação de Gauss aplicada a um sistema 3×3. Considere o seguinte sistema de equações lineares:
 
 \[\begin{cases} x + y + z = 6 \\\\[0.5em] 2x + 3y + z = 14 \\\\[0.5em] x + 2y + 3z = 14 \end{cases} \]
 
-To eliminate \( x \) from the second equation, subtract \( 2 \times \) equation 1 from equation 2:
+Para eliminar \( x \) da segunda equação, subtraia \( 2 \times \) a equação 1 da equação 2:
 
 \[(2x + 3y + z) - 2(x + y + z) = 0x + y - z = 2 \]
 
 
-Now eliminate \( x \) from the third equation by subtracting equation 1 from equation 3:
+Agora elimine \( x \) da terceira equação subtraindo a equação 1 da equação 3:
 
 \[(x + 2y + 3z) - (x + y + z) = 0x + y + 2z = 8 \]
 
-The system becomes:
+O sistema se torna:
 
 \[\begin{cases} x + y + z = 6 \\\\[0.5em] y - z = 2 \\\\[0.5em] y + 2z = 8 \end{cases} \]
 
 
-Now use the second equation as the new pivot. To eliminate \( y \) from the third equation, subtract equation 2 from equation 3:
+Agora use a segunda equação como o novo pivô. Para eliminar \( y \) da terceira equação, subtraia a equação 2 da equação 3:
 
 \[(y + 2z) - (y - z) = 3z = 6 \Rightarrow z = 2 \]
 
-Substituting back to find the remaining variables. From equation 2: \[y - z = 2 \rightarrow y = 2 + z = 2 + 2 = 4 \]
+Substituindo de volta para encontrar as variáveis restantes. Da equação 2: \[y - z = 2 \rightarrow y = 2 + z = 2 + 2 = 4 \]
 
-From equation 1: \[x + y + z = 6 \Rightarrow x = 6 - y - z = 6 - 4 - 2 = 0 \]
+Da equação 1: \[x + y + z = 6 \Rightarrow x = 6 - y - z = 6 - 4 - 2 = 0 \]
 
-The solution is
+A solução é
 
 \[x = 0 \quad y = 4 \quad z = 2 \]

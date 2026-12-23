@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.concept",
-  "setup": "f(x) = [[a]]x + [[b]], and you want f at [[x]].",
+  "setup": "f(x) = [[a]]x + [[b]], e você quer f em [[x]].",
   "steps": [
     {
       "fact": "ax",
-      "say": "f([[x]]) means: put [[x]] in place of x everywhere it appears, then work out the value."
+      "say": "f([[x]]) significa: coloque [[x]] no lugar de x em todos os lugares em que ele aparece, depois calcule o valor."
     },
     {
       "fact": "y",
-      "say": "[[a]] × [[x]] = [[ax]], and adding [[b]] gives [[y]]."
+      "say": "[[a]] × [[x]] = [[ax]], e somando [[b]] obtemos [[y]]."
     }
   ],
-  "answer": "So f([[x]]) = [[y]]."
+  "answer": "Portanto, f([[x]]) = [[y]]."
 }

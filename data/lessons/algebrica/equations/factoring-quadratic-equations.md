@@ -1,43 +1,43 @@
-# Factoring Quadratic Equations
+# Fatoração de Equações do 2º Grau
 
 
-## Introduction
+## Introdução
 
-A quadratic equation in standard form is written as:
+Uma equação do 2º grau na forma geral é escrita como:
 
 \[
 ax^{2}+bx+c = 0, \qquad a \neq 0
 \]
 
-Factoring the equation means rewriting the left-hand side as a product of linear factors with the same roots. When the discriminant \(\Delta = b^2 - 4ac\) is non-negative, the equation admits two real roots \(x_1\) and \(x_2\), and the following identity holds:
+Fatorar a equação significa reescrever o lado esquerdo como um produto de fatores lineares com as mesmas raízes. Quando o discriminante \(\Delta = b^2 - 4ac\) é não negativo, a equação admite duas raízes reais \(x_1\) e \(x_2\), e vale a seguinte identidade:
 
 \[
 ax^{2}+bx+c = a(x-x_1)(x-x_2) \tag{1}
 \]
 
-The roots may coincide when \(\Delta = 0\), in which case the factorization reduces to \(a(x-x_0)^2\). When \(\Delta < 0\) the polynomial is irreducible over \(\mathbb{R}\) and admits a factorization only over \(\mathbb{C}\), where the two roots are complex conjugates.
+As raízes podem coincidir quando \(\Delta = 0\), caso em que a fatoração se reduz a \(a(x-x_0)^2\). Quando \(\Delta < 0\), o polinômio é irredutível sobre \(\mathbb{R}\) e admite fatoração apenas sobre \(\mathbb{C}\), onde as duas raízes são complexas conjugadas.
 
-## Derivation
+## Dedução
 
-Consider the quadratic polynomial associated with the equation:
+Considere o polinômio do 2º grau associado à equação:
 
 \[
 P(x) = ax^2 + bx + c
 \]
 
-Since \(a \neq 0\), the leading coefficient can be factored out:
+Como \(a \neq 0\), o coeficiente líder pode ser colocado em evidência:
 
 \[
 P(x) = a\left(x^2 + \frac{b}{a}x + \frac{c}{a}\right)
 \]
 
-The coefficients of the monic polynomial inside the parentheses are linked to the roots through Viète's relations:
+Os coeficientes do polinômio mônico dentro dos parênteses estão ligados às raízes pelas relações de Girard:
 
 \[
 x_1 + x_2 = -\frac{b}{a}, \qquad x_1 \cdot x_2 = \frac{c}{a}
 \]
 
-Substituting these expressions into the polynomial gives:
+Substituindo essas expressões no polinômio, obtemos:
 
 \[\begin{align}
 P(x) &= a\left[x^2 - (x_1+x_2)\\,x + x_1 x_2\right] \\\\[6pt]
@@ -46,80 +46,80 @@ P(x) &= a\left[x^2 - (x_1+x_2)\\,x + x_1 x_2\right] \\\\[6pt]
 &= a(x-x_1)(x-x_2)
 \end{align}\]
 
-This establishes identity \((1)\). The roots of the equation are recovered by setting each linear factor equal to zero:
+Isso estabelece a identidade \((1)\). As raízes da equação são recuperadas igualando cada fator linear a zero:
 
 \[x - x_1 = 0 \\;\Rightarrow\\; x = x_1\]
 \[x - x_2 = 0 \\;\Rightarrow\\; x = x_2\]
 
-> The factorization above is exact and follows directly from the values of the roots. When the roots are not known in advance, they are obtained from the quadratic formula and substituted into \((1)\). An alternative approach, useful when the coefficients are integers and the roots are rational, is the AC method, which factors the polynomial without computing the discriminant explicitly.
+> A fatoração acima é exata e decorre diretamente dos valores das raízes. Quando as raízes não são conhecidas de antemão, elas são obtidas pela fórmula de Bhaskara e substituídas em \((1)\). Uma abordagem alternativa, útil quando os coeficientes são inteiros e as raízes são racionais, é o método AC, que fatora o polinômio sem calcular explicitamente o discriminante.
 
-## Example 1
+## Exemplo 1
 
-Consider a polynomial with integer roots:
+Considere um polinômio com raízes inteiras:
 
 \[
 x^{2} - 4x + 3
 \]
 
-Here \(a=1\), so identity \((1)\) reduces to \((x-x_1)(x-x_2)\). The roots can be found by inspection, looking for two numbers whose sum is 4 and whose product is 3. The pair \((1,\\,3)\) satisfies both conditions, and the factorization is:
+Aqui \(a=1\), então a identidade \((1)\) se reduz a \((x-x_1)(x-x_2)\). As raízes podem ser encontradas por inspeção, procurando dois números cuja soma é 4 e cujo produto é 3. O par \((1,\\,3)\) satisfaz ambas as condições, e a fatoração é:
 
 \[
 x^{2} - 4x + 3 = (x-1)(x-3)
 \]
 
-The associated equation has solutions \(x_1 = 1\) and \(x_2 = 3\).
+A equação associada tem soluções \(x_1 = 1\) e \(x_2 = 3\).
 
-## Example 2
+## Exemplo 2
 
-Consider a polynomial whose leading coefficient is different from one:
+Considere um polinômio cujo coeficiente líder é diferente de um:
 
 \[
 2x^{2} - 7x + 3
 \]
 
-The discriminant is \(\Delta = 49 - 24 = 25\), so the roots are real and distinct. Applying the quadratic formula:
+O discriminante é \(\Delta = 49 - 24 = 25\), então as raízes são reais e distintas. Aplicando a fórmula de Bhaskara:
 
 \[
 x = \frac{7 \pm 5}{4}
 \]
 
-which gives \(x_1 = 3\) and \(x_2 = \frac{1}{2}\).
+o que dá \(x_1 = 3\) e \(x_2 = \frac{1}{2}\).
 
-Substituting these values into \((1)\) with \(a = 2\):
+Substituindo esses valores em \((1)\) com \(a = 2\):
 
 \[
 2x^{2} - 7x + 3 = 2(x-3)\left(x-\tfrac{1}{2}\right) = (x-3)(2x-1)
 \]
 
-> The factor 2 has been absorbed into the second linear term to produce a factorization with integer coefficients.
+> O fator 2 foi absorvido no segundo termo linear para produzir uma fatoração com coeficientes inteiros.
 
-## Example 3
+## Exemplo 3
 
-Consider a polynomial whose discriminant vanishes, so that the two roots coincide:
+Considere um polinômio cujo discriminante se anula, de modo que as duas raízes coincidem:
 
 \[
 x^{2} - 6x + 9
 \]
 
-The discriminant is \(\Delta = 36 - 36 = 0\), and the unique root is \(x_0 = 3\). The factorization is:
+O discriminante é \(\Delta = 36 - 36 = 0\), e a raiz única é \(x_0 = 3\). A fatoração é:
 
 \[
 x^{2} - 6x + 9 = (x-3)^{2}
 \]
 
-This is consistent with identity \((1)\), where \(x_1 = x_2 = x_0\).
+Isso é consistente com a identidade \((1)\), em que \(x_1 = x_2 = x_0\).
 
-## Example 4
+## Exemplo 4
 
-Consider a polynomial whose discriminant is negative, so that the polynomial is irreducible over \(\mathbb{R}\):
+Considere um polinômio cujo discriminante é negativo, de modo que o polinômio é irredutível sobre \(\mathbb{R}\):
 
 \[
 x^{2} + 2x + 5
 \]
 
-The discriminant is \(\Delta = 4 - 20 = -16\), and the roots are the complex conjugate pair \(x_{1,2} = -1 \pm 2i\).
+O discriminante é \(\Delta = 4 - 20 = -16\), e as raízes são o par de complexos conjugados \(x_{1,2} = -1 \pm 2i\).
 
-The factorization holds only over \(\mathbb{C}\):
+A fatoração vale apenas sobre \(\mathbb{C}\):
 
 \[
 x^{2} + 2x + 5 = (x + 1 - 2i)(x + 1 + 2i)

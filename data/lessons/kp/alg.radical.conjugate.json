@@ -1,29 +1,29 @@
 [
   {
-    "label": "The conjugate and the difference of squares",
-    "section": "The conjugate and the difference of squares",
+    "label": "O conjugado e a diferença de quadrados",
+    "section": "O conjugado e a diferença de quadrados",
     "subgoals": [
-      "Reverse the sign between the two terms",
-      "Multiply the pair to get a difference of squares",
-      "Watch the radicals disappear"
+      "Inverter o sinal entre os dois termos",
+      "Multiplicar o par para obter uma diferença de quadrados",
+      "Observar os radicais desaparecerem"
     ]
   },
   {
-    "label": "Rationalizing a denominator",
-    "section": "Rationalizing a denominator",
+    "label": "Racionalizando um denominador",
+    "section": "Racionalizando um denominador",
     "subgoals": [
-      "Multiply above and below by the conjugate",
-      "Simplify the rational denominator",
-      "Keep the value equal by multiplying by one"
+      "Multiplicar acima e abaixo pelo conjugado",
+      "Simplificar o denominador racional",
+      "Manter o valor igual multiplicando por um"
     ]
   },
   {
-    "label": "Working an example",
-    "section": "Working an example",
+    "label": "Resolvendo um exemplo",
+    "section": "Resolvendo um exemplo",
     "subgoals": [
-      "Form the conjugate of the denominator",
-      "Multiply to get the difference of the squares",
-      "Divide by the whole number that remains"
+      "Formar o conjugado do denominador",
+      "Multiplicar para obter a diferença dos quadrados",
+      "Dividir pelo número inteiro que resta"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Set the other variable to zero",
-    "section": "Set the other variable to zero",
+    "label": "Iguale a outra variável a zero",
+    "section": "Iguale a outra variável a zero",
     "subgoals": [
-      "Set y = 0 for the x-intercept",
-      "Set x = 0 for the y-intercept",
-      "Keep the remaining one-variable equation"
+      "Faça y = 0 para a interseção com o eixo x",
+      "Faça x = 0 para a interseção com o eixo y",
+      "Mantenha a equação de uma variável restante"
     ]
   },
   {
-    "label": "Solve each one-variable equation",
-    "section": "Solve each one-variable equation",
+    "label": "Resolva cada equação de uma variável",
+    "section": "Resolva cada equação de uma variável",
     "subgoals": [
-      "Divide by the remaining coefficient",
-      "Keep the sign of the intercept",
-      "Accept negative intercepts"
+      "Divida pelo coeficiente restante",
+      "Mantenha o sinal da interseção",
+      "Aceite interseções negativas"
     ]
   },
   {
-    "label": "Read the pair in order",
-    "section": "Read the pair in order",
+    "label": "Leia o par na ordem",
+    "section": "Leia o par na ordem",
     "subgoals": [
-      "Put x before y",
-      "Separate with a comma",
-      "Substitute both points to check"
+      "Coloque x antes de y",
+      "Separe com uma vírgula",
+      "Substitua os dois pontos para conferir"
     ]
   }
 ]

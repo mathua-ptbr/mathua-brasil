@@ -1,27 +1,27 @@
-# Exponential regression
+# Regressão exponencial
 
-Exponential regression fits a model of the form \(y = a b^{x}\) to data that grow or decay by a constant factor. The two parameters have direct meanings: \(a\) is the value at \(x = 0\), and \(b\) is the factor by which the value changes when \(x\) increases by one.
+A regressão exponencial ajusta um modelo da forma \(y = a b^{x}\) a dados que crescem ou decaem por um fator constante. Os dois parâmetros têm significados diretos: \(a\) é o valor em \(x = 0\), e \(b\) é o fator pelo qual o valor muda quando \(x\) aumenta em uma unidade.
 
-## The growth factor
+## O fator de crescimento
 
-If the model is \(y = a b^{x}\), then consecutive values have the ratio \(y_{k+1}/y_k = b\). The ratio is constant, and that is the signature of exponential data.
+Se o modelo é \(y = a b^{x}\), então valores consecutivos têm a razão \(y_{k+1}/y_k = b\). A razão é constante, e essa é a marca dos dados exponenciais.
 
-For the points \((0, 4)\), \((1, 8)\) and \((2, 16)\), the ratios are \(8/4 = 2\) and \(16/8 = 2\). The growth factor is 2. A ratio above 1 means growth, and a ratio between 0 and 1 means decay.
+Para os pontos \((0, 4)\), \((1, 8)\) e \((2, 16)\), as razões são \(8/4 = 2\) e \(16/8 = 2\). O fator de crescimento é 2. Uma razão maior que 1 significa crescimento, e uma razão entre 0 e 1 significa decaimento.
 
-Taking logarithms turns the model into a line: \(\ln y = \ln a + x \ln b\). A linear fit on the logged values recovers \(\ln b\) as the slope, and exponentiating gives \(b\).
+Tomar logaritmos transforma o modelo em uma reta: \(\ln y = \ln a + x \ln b\). Um ajuste linear sobre os valores logaritmizados recupera \(\ln b\) como o coeficiente angular, e a exponenciação fornece \(b\).
 
-## The initial value
+## O valor inicial
 
-The parameter \(a\) is the model's value at \(x = 0\), because \(b^{0} = 1\). If the data include a point at \(x = 0\), the initial value can be read directly.
+O parâmetro \(a\) é o valor do modelo em \(x = 0\), porque \(b^{0} = 1\). Se os dados incluírem um ponto em \(x = 0\), o valor inicial pode ser lido diretamente.
 
-When the table starts at \(x = 1\), the value at \(x = 0\) is recovered by dividing by the growth factor. A point \((1, 8)\) with growth factor 2 implies \(a = 8/2 = 4\).
+Quando a tabela começa em \(x = 1\), o valor em \(x = 0\) é recuperado dividindo pelo fator de crescimento. Um ponto \((1, 8)\) com fator de crescimento 2 implica \(a = 8/2 = 4\).
 
-The initial value is not the same as the first number in the table unless that number happens to sit at \(x = 0\). Checking the input before naming \(a\) avoids that error.
+O valor inicial não é o mesmo que o primeiro número da tabela, a menos que esse número esteja em \(x = 0\). Verificar a entrada antes de nomear \(a\) evita esse erro.
 
-## Predicting with the fitted model
+## Previsão com o modelo ajustado
 
-Prediction substitutes a new input into \(y = a b^{x}\). Once \(a\) and \(b\) are known, the arithmetic is a single power and a single product.
+A previsão substitui uma nova entrada em \(y = a b^{x}\). Uma vez conhecidos \(a\) e \(b\), a aritmética é uma única potência e um único produto.
 
-For \(y = 3 \cdot 2^{x}\), the prediction at \(x = 5\) is \(3 \times 32 = 96\). The same model gives \(3 \times 2^{0} = 3\) at the start, so the value has grown by a factor of 32 over five steps.
+Para \(y = 3 \cdot 2^{x}\), a previsão em \(x = 5\) é \(3 \times 32 = 96\). O mesmo modelo fornece \(3 \times 2^{0} = 3\) no início, então o valor cresceu por um fator de 32 ao longo de cinco passos.
 
-Predictions outside the data range are extrapolations. The arithmetic still works, but the claim that the pattern continues is an assumption about the situation, not a result of the regression.
+Previsões fora do intervalo dos dados são extrapolações. A aritmética ainda funciona, mas a afirmação de que o padrão continua é uma suposição sobre a situação, não um resultado da regressão.

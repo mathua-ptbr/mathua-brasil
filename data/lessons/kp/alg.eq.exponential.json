@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Identify an exponential equation",
-      "Match bases when possible",
-      "Solve by equal exponents"
+      "Identificar uma equação exponencial",
+      "Igualar as bases quando possível",
+      "Resolver igualando os expoentes"
     ]
   },
   {
-    "label": "When bases differ",
-    "section": "When bases differ: solving with logarithms",
+    "label": "Quando as bases são diferentes",
+    "section": "Quando as bases são diferentes: resolução com logaritmos",
     "subgoals": [
-      "Take logarithms of both sides",
-      "Apply the power property",
-      "Solve for the variable"
+      "Aplicar logaritmo em ambos os lados",
+      "Aplicar a propriedade da potência",
+      "Resolver para a variável"
     ]
   },
   {
-    "label": "Verify the solution",
+    "label": "Verificar a solução",
     "section": "",
     "subgoals": [
-      "Substitute the solution back",
-      "Check both sides match",
-      "Reject extraneous values"
+      "Substituir a solução de volta",
+      "Conferir se os dois lados coincidem",
+      "Descartar valores estranhos"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "alg.systems.nonlinear",
-  "setup": "The system is y = x² and y = [[k]]x.",
+  "setup": "O sistema é y = x² e y = [[k]]x.",
   "steps": [
     {
       "fact": "k",
-      "say": "Setting the two expressions equal gives x² = [[k]]x, so x = 0 or x = [[k]]."
+      "say": "Igualando as duas expressões, obtemos x² = [[k]]x, logo x = 0 ou x = [[k]]."
     },
     {
       "fact": "answer",
-      "say": "The nonzero solution has y = [[k]]² = [[answer]]."
+      "say": "A solução não nula tem y = [[k]]² = [[answer]]."
     }
   ],
-  "answer": "So the y-coordinate of the nonzero solution is [[answer]]."
+  "answer": "Portanto, a coordenada y da solução não nula é [[answer]]."
 }

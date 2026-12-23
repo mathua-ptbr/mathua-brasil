@@ -1,13 +1,13 @@
-# Linear Programming in Two Variables
+# Programação linear em duas variáveis
 
-## Feasible Regions
+## Regiões viáveis
 
-A linear programming problem asks for the largest or smallest value of a linear objective subject to linear inequalities. Each inequality describes a half-plane, and the solution set of the whole system is their intersection, called the feasible region. Drawing the boundary lines and testing one point per region is enough to shade the correct side. The feasible region is usually a polygon, and it may be unbounded, which matters when the objective has no maximum.
+Um problema de programação linear pede o maior ou o menor valor de um objetivo linear sujeito a inequações lineares. Cada inequação descreve um semiplano, e o conjunto solução de todo o sistema é a interseção deles, chamada de região viável. Traçar as retas de fronteira e testar um ponto por região é suficiente para sombrear o lado correto. A região viável geralmente é um polígono, e pode ser ilimitada, o que importa quando o objetivo não tem máximo.
 
-## Corner Points
+## Pontos de vértice
 
-The objective function is a linear expression such as P = 3x + 2y. Its level curves are parallel lines, and moving them in the direction of increase or decrease until they leave the feasible region shows where the optimum occurs. Algebraically, the optimum of a linear objective over a polygon occurs at a corner point, so the reliable method is to list every corner and evaluate the objective there. A corner is found by solving the two boundary equations that meet at it.
+A função objetivo é uma expressão linear como P = 3x + 2y. Suas curvas de nível são retas paralelas, e deslocá-las na direção de crescimento ou de decrescimento até que saiam da região viável mostra onde ocorre o ótimo. Algebricamente, o ótimo de um objetivo linear sobre um polígono ocorre em um ponto de vértice, então o método confiável é listar cada vértice e calcular o valor do objetivo nele. Um vértice é encontrado resolvendo as duas equações de fronteira que se encontram nele.
 
-## Optimising
+## Otimização
 
-After evaluating, compare the values and state the answer with the point that produces it. If two corners tie, every point on the edge between them gives the same optimum. If the region is unbounded, check whether the objective grows without limit in the open direction. Writing the constraints, the corners and the objective values in a table makes the comparison auditable and catches arithmetic errors before the final answer is given.
+Após calcular os valores, compare-os e apresente a resposta com o ponto que a produz. Se dois vértices empatarem, todo ponto na aresta entre eles dá o mesmo ótimo. Se a região for ilimitada, verifique se o objetivo cresce sem limite na direção aberta. Escrever as restrições, os vértices e os valores do objetivo em uma tabela torna a comparação verificável e detecta erros de aritmética antes de dar a resposta final.

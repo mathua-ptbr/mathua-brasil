@@ -1,35 +1,35 @@
-# Factoring by grouping
+# Fatoração por agrupamento
 
-A four-term polynomial can sometimes be split into two pairs that share a binomial. The shared binomial is then one factor, and the leftover parts combine into the other.
+Um polinômio de quatro termos pode, às vezes, ser dividido em dois pares que compartilham um binômio. O binômio compartilhado é então um fator, e as partes restantes se combinam no outro.
 
-## Split into two pairs
+## Dividir em dois pares
 
-Group the first two terms and the last two terms. The split is not arbitrary: it is chosen so that each pair has a common monomial factor.
+Agrupe os dois primeiros termos e os dois últimos termos. A divisão não é arbitrária: ela é escolhida de modo que cada par tenha um fator monomial comum.
 
-For a polynomial such as
+Para um polinômio como
 
 \[
 ax^3+akx^2+cx+ck,
 \]
 
-the first pair shares \(ax^2\) and the second shares \(c\). The pairing is visible once each pair is written with its factor pulled out.
+o primeiro par compartilha \(ax^2\) e o segundo compartilha \(c\). O pareamento fica visível quando cada par é escrito com seu fator em evidência.
 
-## Factor each pair
+## Fatorar cada par
 
-Factor the greatest common factor from each pair separately:
+Fatore o máximo divisor comum de cada par separadamente:
 
 \[
 ax^2(x+k)+c(x+k).
 \]
 
-The two remaining parentheses must be identical. If they are not, either the pairing is wrong or the polynomial does not factor by grouping with integer coefficients. Swapping the middle terms is the usual repair.
+Os dois parênteses restantes devem ser idênticos. Se não forem, ou o pareamento está errado, ou o polinômio não se fatora por agrupamento com coeficientes inteiros. Trocar os termos do meio é o ajuste usual.
 
-## Take out the shared binomial
+## Colocar o binômio compartilhado em evidência
 
-The shared binomial \((x+k)\) is a common factor of the two products, so
+O binômio compartilhado \((x+k)\) é um fator comum dos dois produtos, então
 
 \[
 ax^2(x+k)+c(x+k)=(x+k)(ax^2+c).
 \]
 
-A question that asks for the shared binomial wants \(x+k\), not the whole factorization. Read the wording: entering the other factor is a different expression and is not equivalent to it.
+Uma questão que pede o binômio compartilhado quer \(x+k\), não a fatoração completa. Leia o enunciado: inserir o outro fator é uma expressão diferente e não é equivalente a ele.

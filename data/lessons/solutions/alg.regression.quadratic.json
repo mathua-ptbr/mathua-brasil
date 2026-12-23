@@ -1,19 +1,19 @@
 {
   "concept": "alg.regression.quadratic",
-  "setup": "The fitted parabola is \\(y = ax^2 + bx + c\\).",
+  "setup": "A parábola ajustada é \\(y = ax^2 + bx + c\\).",
   "steps": [
     {
       "fact": "a",
-      "say": "The leading coefficient is \\(a = [[a]]\\)."
+      "say": "O coeficiente principal é \\(a = [[a]]\\)."
     },
     {
       "fact": "b",
-      "say": "The linear coefficient is \\(b = [[b]]\\)."
+      "say": "O coeficiente linear é \\(b = [[b]]\\)."
     },
     {
       "fact": "c",
-      "say": "The constant term is \\(c = [[c]]\\)."
+      "say": "O termo constante é \\(c = [[c]]\\)."
     }
   ],
-  "answer": "The coefficients are [[a]], [[b]] and [[c]], and the prediction at \\(x = 3\\) is [[prediction]]."
+  "answer": "Os coeficientes são [[a]], [[b]] e [[c]], e a previsão em \\(x = 3\\) é [[prediction]]."
 }

@@ -1,16 +1,16 @@
 [
   {
-    "label": "Conic sections intro",
-    "section": "Introduction to conic sections",
+    "label": "Introdução às cônicas",
+    "section": "Introdução às cônicas",
     "subgoals": [
-      "Recognize the ellipse as a conic section",
-      "Identify the major and minor axes",
-      "Locate the center"
+      "Reconhecer a elipse como uma cônica",
+      "Identificar os eixos maior e menor",
+      "Localizar o centro"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "The larger denominator sets the major axis",
-      "caption": "For x²/a² + y²/b² = 1 the larger denominator belongs to the major axis. Here x²/4 + y² = 1 has a = 2 along x and b = 1 along y, so the major axis is horizontal and 4 units long.",
+      "title": "O maior denominador determina o eixo maior",
+      "caption": "Para x²/a² + y²/b² = 1, o maior denominador pertence ao eixo maior. Aqui x²/4 + y² = 1 tem a = 2 ao longo de x e b = 1 ao longo de y, então o eixo maior é horizontal e tem 4 unidades de comprimento.",
       "params": {
         "A": 0.25,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": -1
       },
       "predict": {
-        "question": "For x²/4 + y² = 1, which axis is major and how long is it?",
+        "question": "Para x²/4 + y² = 1, qual eixo é o maior e qual é o seu comprimento?",
         "options": [
-          "The vertical axis, length 2",
-          "Both axes are equal, length 2",
-          "The horizontal axis, length 4"
+          "O eixo vertical, comprimento 2",
+          "Os dois eixos são iguais, comprimento 2",
+          "O eixo horizontal, comprimento 4"
         ],
         "answer": 2,
-        "explain": "The denominator 4 is larger than 1, so the major axis lies along x. Its semi-axis is √4 = 2, which makes the full major axis 2a = 4."
+        "explain": "O denominador 4 é maior que 1, então o eixo maior está ao longo de x. Seu semieixo é √4 = 2, o que faz o eixo maior completo ser 2a = 4."
       }
     }
   },
   {
-    "label": "What is an ellipse",
-    "section": "What is an ellipse",
+    "label": "O que é uma elipse",
+    "section": "O que é uma elipse",
     "subgoals": [
-      "State the two-focus definition",
-      "Identify vertices and foci",
-      "Use the standard equation"
+      "Enunciar a definição com dois focos",
+      "Identificar vértices e focos",
+      "Usar a equação padrão"
     ]
   },
   {
-    "label": "Sum of distances to foci",
-    "section": "Why is the sum of distances to the foci always constant in an ellipse?",
+    "label": "Soma das distâncias aos focos",
+    "section": "Por que a soma das distâncias aos focos é sempre constante em uma elipse?",
     "subgoals": [
-      "Explain the constant-sum property",
-      "Verify it on points of the ellipse",
-      "Connect to the equation"
+      "Explicar a propriedade da soma constante",
+      "Verificá-la em pontos da elipse",
+      "Relacioná-la à equação"
     ]
   }
 ]

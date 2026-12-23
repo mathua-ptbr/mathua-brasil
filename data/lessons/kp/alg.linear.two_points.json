@@ -1,29 +1,29 @@
 [
   {
-    "label": "Slope first",
-    "section": "Slope first",
+    "label": "Coeficiente angular primeiro",
+    "section": "Primeiro o coeficiente angular",
     "subgoals": [
-      "Subtract y-coordinates in the numerator",
-      "Subtract x-coordinates in the same order",
-      "Reduce the difference quotient"
+      "Subtraia as coordenadas y no numerador",
+      "Subtraia as coordenadas x na mesma ordem",
+      "Reduza o quociente das diferenças"
     ]
   },
   {
-    "label": "Point into the equation",
-    "section": "Point into the equation",
+    "label": "Ponto na equação",
+    "section": "Substituir o ponto na equação",
     "subgoals": [
-      "Substitute one known point",
-      "Solve for the intercept",
-      "Write y = mx + b"
+      "Substitua um ponto conhecido",
+      "Resolva para o coeficiente linear",
+      "Escreva y = mx + b"
     ]
   },
   {
-    "label": "Checking the line",
-    "section": "Checking the line",
+    "label": "Verificando a reta",
+    "section": "Conferindo a reta",
     "subgoals": [
-      "Substitute the second point",
-      "Confirm both sides are equal",
-      "Enter only the right-hand side"
+      "Substitua o segundo ponto",
+      "Confirme que ambos os lados são iguais",
+      "Insira apenas o lado direito"
     ]
   }
 ]

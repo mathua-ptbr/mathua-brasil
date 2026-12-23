@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reading the inner function first",
-    "section": "Reading the inner function first",
+    "label": "Lendo primeiro a função interna",
+    "section": "Lendo primeiro a função interna",
     "subgoals": [
-      "Identify the inner function in a composition",
-      "Evaluate the inner function at the given input",
-      "Feed that output into the outer function"
+      "Identificar a função interna em uma composição",
+      "Calcular o valor da função interna no valor de entrada dado",
+      "Usar esse resultado como entrada da função externa"
     ]
   },
   {
-    "label": "Composing in the other order",
-    "section": "Composing in the other order",
+    "label": "Compondo na outra ordem",
+    "section": "Compondo na outra ordem",
     "subgoals": [
-      "Swap the inner and outer roles",
-      "Compare the two compositions at one input",
-      "Explain why composition is not commutative"
+      "Trocar os papéis de função interna e externa",
+      "Comparar as duas composições em um mesmo valor de entrada",
+      "Explicar por que a composição não é comutativa"
     ]
   },
   {
-    "label": "Composing a function with itself",
-    "section": "Composing a function with itself",
+    "label": "Compondo uma função com ela mesma",
+    "section": "Compondo uma função com ela mesma",
     "subgoals": [
-      "Evaluate the function once",
-      "Substitute that output back into the function",
-      "Check the repeated step against the formula"
+      "Calcular o valor da função uma vez",
+      "Substituir esse resultado de volta na função",
+      "Conferir o passo repetido com a fórmula"
     ]
   }
 ]

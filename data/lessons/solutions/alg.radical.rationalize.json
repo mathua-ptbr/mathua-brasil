@@ -1,19 +1,19 @@
 {
   "concept": "alg.radical.rationalize",
-  "setup": "Rationalize \\(\\frac{[[k]]}{\\sqrt{[[radicand]]}}\\).",
+  "setup": "Racionalize \\(\\frac{[[k]]}{\\sqrt{[[radicand]]}}\\).",
   "steps": [
     {
       "fact": "radicand",
-      "say": "Multiply numerator and denominator by \\(\\sqrt{[[radicand]]}\\); the denominator becomes [[radicand]]."
+      "say": "Multiplique o numerador e o denominador por \\(\\sqrt{[[radicand]]}\\); o denominador se torna [[radicand]]."
     },
     {
       "fact": "a",
-      "say": "The numerator becomes \\([[k]]\\sqrt{[[radicand]]}\\), and \\(\\frac{[[k]]}{[[radicand]]} = [[a]]\\)."
+      "say": "O numerador se torna \\([[k]]\\sqrt{[[radicand]]}\\), e \\(\\frac{[[k]]}{[[radicand]]} = [[a]]\\)."
     },
     {
       "fact": "k",
-      "say": "So the result is \\([[a]]\\sqrt{[[radicand]]}\\), giving \\(a = [[a]]\\) and \\(b = [[radicand]]\\)."
+      "say": "Assim, o resultado é \\([[a]]\\sqrt{[[radicand]]}\\), o que dá \\(a = [[a]]\\) e \\(b = [[radicand]]\\)."
     }
   ],
-  "answer": "The pair is \\([[a]],[[radicand]]\\)."
+  "answer": "O par é \\([[a]],[[radicand]]\\)."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Standard form definition",
-    "section": "Standard Form Definition",
+    "label": "Definição de forma geral",
+    "section": "Definição de forma geral",
     "subgoals": [
-      "Identify Ax + By = C",
-      "Keep A, B, C integers",
-      "Read the structure"
+      "Identificar Ax + By = C",
+      "Manter A, B, C inteiros",
+      "Ler a estrutura"
     ]
   },
   {
-    "label": "Intercepts",
-    "section": "The Importance of $x$- and $y$-Intercepts",
+    "label": "Interseções com os eixos",
+    "section": "A importância das interseções com os eixos $x$ e $y$",
     "subgoals": [
-      "Find the x-intercept",
-      "Find the y-intercept",
-      "Graph from the intercepts"
+      "Encontrar a interseção com o eixo x",
+      "Encontrar a interseção com o eixo y",
+      "Esboçar o gráfico a partir das interseções"
     ]
   },
   {
-    "label": "Transform forms",
-    "section": "Transforming between Standard Form and Slope-Intercept Form",
+    "label": "Transformar formas",
+    "section": "Transformando entre a forma geral e a forma reduzida",
     "subgoals": [
-      "Solve for y",
-      "Write slope-intercept form",
-      "Convert back"
+      "Isolar y",
+      "Escrever a forma reduzida",
+      "Converter de volta"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "alg.ineq.systems",
-  "setup": "You are testing whether ([[x]], [[y]]) satisfies y > [[a]]x + [[b]].",
+  "setup": "Você está verificando se ([[x]], [[y]]) satisfaz y > [[a]]x + [[b]].",
   "steps": [
     {
       "fact": "x",
-      "say": "A point satisfies an inequality only if it satisfies the statement, so work out the right-hand side at the point's x and compare."
+      "say": "Um ponto satisfaz uma inequação somente se satisfizer a sentença, então calcule o lado direito no x do ponto e compare."
     },
     {
       "fact": "rhs",
-      "say": "At x = [[x]] the right side is [[a]] × [[x]] + [[b]] = [[rhs]]."
+      "say": "Em x = [[x]], o lado direito é [[a]] × [[x]] + [[b]] = [[rhs]]."
     }
   ],
-  "answer": "So the point satisfies it: [[ans]]."
+  "answer": "Portanto, o ponto a satisfaz: [[ans]]."
 }

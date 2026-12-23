@@ -1,49 +1,49 @@
-> Content sourced from [Algebrica](https://algebrica.org/arithmetic-sequence/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/arithmetic-sequence/), CC BY-NC 4.0
 
-## What is an arithmetic sequence
+## O que é uma progressão aritmética
 
-A [sequence](<../sequences>) \( a_n \) is called an **arithmetic sequence** (or arithmetic progression) if it consists of numbers arranged in such a way that the difference between any term and the one before it is constant. It is characterized by terms of the form:
+Uma [sequência](<../sequences>) \( a_n \) é chamada de **progressão aritmética** (ou PA) se for composta por números dispostos de tal forma que a diferença entre qualquer termo e o anterior seja constante. Ela é caracterizada por termos da forma:
 
-\[a_1, a_2, \dots, a_n \quad \text{with} \quad a_n - a_{n-1} = d\]
+\[a_1, a_2, \dots, a_n \quad \text{com} \quad a_n - a_{n-1} = d\]
 
-  * By convention, the first term of an arithmetic progression is typically indexed with \( n = 1.\)
-  * \( d \) represents the difference between two consecutive terms in an arithmetic progression, and it is known as the common difference.
-  * If \( d > 0 \), the progression is increasing.
-  * If \( d < 0 \), the progression is decreasing.
-  * If \( d = 0 \), the progression is constant.
+  * Por convenção, o primeiro termo de uma progressão aritmética geralmente é indexado com \( n = 1.\)
+  * \( d \) representa a diferença entre dois termos consecutivos de uma progressão aritmética e é conhecida como razão.
+  * Se \( d > 0 \), a progressão é crescente.
+  * Se \( d < 0 \), a progressão é decrescente.
+  * Se \( d = 0 \), a progressão é constante.
 
 
-Let’s consider, for example, the sequence of non-negative even numbers:
+Consideremos, por exemplo, a sequência dos números pares não negativos:
 
 ![](/diagrams/algebrica/arithmetic-sequence.png)
 
 
-An arithmetic sequence can also be defined using a recursive formula:
+Uma progressão aritmética também pode ser definida por meio de uma fórmula recursiva:
 
-\[a_n = a_1 + n \cdot d \quad \text{where } a_1, d \in \mathbb{R} \]
+\[a_n = a_1 + n \cdot d \quad \text{onde } a_1, d \in \mathbb{R} \]
 
 ![](/diagrams/algebrica/arithmetic-sequence-2.png)
 
-An arithmetic progression exhibits a characteristic stepwise pattern, where the height of each step corresponds to the common difference between consecutive terms in the sequence.
+Uma progressão aritmética apresenta um padrão característico em degraus, em que a altura de cada degrau corresponde à razão entre termos consecutivos da sequência.
 
 
-In an arithmetic progression, each term \( a_n \) is obtained by adding the first term \( a_1 \) to the product of the common difference \( d \) and \( (n - 1) \). This gives the general formula for the \( n \)-th term:
+Em uma progressão aritmética, cada termo \( a_n \) é obtido somando o primeiro termo \( a_1 \) ao produto da razão \( d \) por \( (n - 1) \). Isso fornece a fórmula geral do \( n \)-ésimo termo:
 
-\[a_n = a_1 + (n - 1) \cdot d \quad \text{for } n \geq 1 \]
+\[a_n = a_1 + (n - 1) \cdot d \quad \text{para } n \geq 1 \]
 
-This formula allows you to compute any term in the sequence directly, without listing all the previous ones.
+Essa fórmula permite calcular qualquer termo da sequência diretamente, sem listar todos os anteriores.
 
-## Example
+## Exemplo
 
-Let’s define an arithmetic sequence with first term \( a_1 = 2 \) and common difference \( d = 3 \). We use the formula:
+Vamos definir uma progressão aritmética com primeiro termo \( a_1 = 2 \) e razão \( d = 3 \). Usamos a fórmula:
 
 \[a_n = a_1 + (n - 1) \cdot d \]
 
-Plug in the values:
+Substituímos os valores:
 
 \[a_n = 2 + (n - 1) \cdot 3 \]
 
-Now calculate the first few terms:
+Agora calculamos os primeiros termos:
 
   * \( a_1 = 2 \)
   * \( a_2 = 2 + 1 \cdot 3 = 5 \)
@@ -52,19 +52,19 @@ Now calculate the first few terms:
   * \( a_5 = 2 + 4 \cdot 3 = 14 \)
 
 
-The resulting sequence is:  
+A sequência resultante é:  
 \[2,\ 5,\ 8,\ 11,\ 14,\ \dots \]
 
-## Sum of \(n\) terms of an arithmetic progression
+## Soma dos \(n\) termos de uma progressão aritmética
 
-The sum \( S_n \) of the first \( n \) terms \( a_1, a_2, \dots, a_n \) of an arithmetic progression is equal to the product of \( n \) and the average of the first and last term:
+A soma \( S_n \) dos primeiros \( n \) termos \( a_1, a_2, \dots, a_n \) de uma progressão aritmética é igual ao produto de \( n \) pela média do primeiro e do último termo:
 
 \[S_n = n \cdot \frac{a_1 + a_n}{2} \]
 
-This formula allows you to quickly compute the total sum of a finite number of terms in an arithmetic progression. For example, consider the arithmetic progression of non-negative even numbers:  
+Essa fórmula permite calcular rapidamente a soma total de um número finito de termos de uma progressão aritmética. Por exemplo, considere a progressão aritmética dos números pares não negativos:  
 \[2,\ 4,\ 6,\ 8,\ 10 \]
 
-We want to calculate the sum of the first 5 terms \( (n = 5).\) Using the formula, we have:  
+Queremos calcular a soma dos 5 primeiros termos \( (n = 5).\) Usando a fórmula, temos:  
 \[S_5 = 5 \cdot \frac{2 + 10}{2} = 5 \cdot 6 = 30 \]
 
-##### This illustrates the same reasoning behind Gauss’s trick: by pairing the first and last terms, you can quickly compute the total sum of an arithmetic progression.
+##### Isso ilustra o mesmo raciocínio por trás do truque de Gauss: ao emparelhar o primeiro e o último termo, você pode calcular rapidamente a soma total de uma progressão aritmética.

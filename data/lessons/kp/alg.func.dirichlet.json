@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "State the Dirichlet function",
-      "Classify inputs by rationality",
-      "Evaluate it at points"
+      "Enunciar a função de Dirichlet",
+      "Classificar as entradas pela racionalidade",
+      "Calculá-la em pontos"
     ]
   },
   {
-    "label": "Non-integrability",
-    "section": "Non-integrability in the Riemann sense",
+    "label": "Não integrável",
+    "section": "Não integrabilidade no sentido de Riemann",
     "subgoals": [
-      "Explain why Riemann integration fails",
-      "See the density of both sets",
-      "Conclude non-integrability"
+      "Explicar por que a integração de Riemann falha",
+      "Observar a densidade de ambos os conjuntos",
+      "Concluir que não é integrável"
     ]
   },
   {
-    "label": "The Thomae function",
-    "section": "The Thomae function",
+    "label": "A função de Thomae",
+    "section": "A função de Thomae",
     "subgoals": [
-      "Define the Thomae function",
-      "Compare with Dirichlet",
-      "Note its continuity at irrationals"
+      "Definir a função de Thomae",
+      "Comparar com a de Dirichlet",
+      "Observar sua continuidade nos irracionais"
     ]
   }
 ]

@@ -1,16 +1,16 @@
 [
   {
-    "label": "Conic sections intro",
-    "section": "Introduction to Conic Sections",
+    "label": "Introdução às cônicas",
+    "section": "Introdução às cônicas",
     "subgoals": [
-      "Recognize the parabola as a conic section",
-      "Identify the focus and directrix",
-      "Locate the vertex"
+      "Reconhecer a parábola como uma cônica",
+      "Identificar o foco e a diretriz",
+      "Localizar o vértice"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "Vertex, focus and directrix",
-      "caption": "A parabola is the set of points equally far from its focus and its directrix. For x² = 4py the vertex is (0, 0), the focus is (0, p) and the directrix is y = -p. With p = 1 here, the focus is one unit above the vertex and the directrix one unit below it.",
+      "title": "Vértice, foco e diretriz",
+      "caption": "Uma parábola é o conjunto de pontos que estão à mesma distância do seu foco e da sua diretriz. Para x² = 4py, o vértice é (0, 0), o foco é (0, p) e a diretriz é y = -p. Com p = 1 aqui, o foco está uma unidade acima do vértice e a diretriz uma unidade abaixo dele.",
       "params": {
         "A": 1,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": 0
       },
       "predict": {
-        "question": "For x² = 4y, where is the focus?",
+        "question": "Para x² = 4y, onde está o foco?",
         "options": [
           "(0, 1)",
           "(1, 0)",
           "(0, 2)"
         ],
         "answer": 0,
-        "explain": "Compare x² = 4py with x² = 4y, so p = 1. The vertex is (0, 0) and the focus lies p units along the opening direction, at (0, 1). The directrix is y = -1."
+        "explain": "Compare x² = 4py com x² = 4y, então p = 1. O vértice é (0, 0) e o foco está p unidades na direção de abertura, em (0, 1). A diretriz é y = -1."
       }
     }
   },
   {
-    "label": "Coefficient geometry",
-    "section": "Each coefficient carries specific geometric information about the conic.",
+    "label": "Geometria dos coeficientes",
+    "section": "Cada coeficiente carrega informações geométricas específicas sobre a cônica.",
     "subgoals": [
-      "Read the vertex from the equation",
-      "Read the opening direction",
-      "Read the stretch factor"
+      "Ler o vértice a partir da equação",
+      "Ler a direção de abertura",
+      "Ler o fator de alongamento"
     ]
   },
   {
-    "label": "The parabola",
-    "section": "The Parabola",
+    "label": "A parábola",
+    "section": "A parábola",
     "subgoals": [
-      "Write the standard form",
-      "Find vertex, focus, directrix",
-      "Sketch the graph"
+      "Escrever a forma padrão",
+      "Encontrar vértice, foco e diretriz",
+      "Esboçar o gráfico"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Systems of Three Equations
+# Sistemas de Três Equações
 
-**System of three equations:** three linear equations in three unknowns; it is solved by eliminating one unknown at a time until a single equation in one unknown remains.
+**Sistema de três equações:** três equações lineares em três incógnitas; resolve-se eliminando uma incógnita de cada vez até que reste uma única equação em uma incógnita.
 
-## Elimination in three variables
+## Eliminação em três variáveis
 
-The method is elimination repeated: combine two pairs of equations to remove the same variable, leaving a system of two equations in two unknowns, then solve that and back-substitute. The choice of which variable to remove first is free, and it is worth choosing the one that produces the simplest coefficients. Each step is the two-variable elimination already known, applied carefully to keep the equations paired.
+O método é a eliminação repetida: combine dois pares de equações para remover a mesma variável, deixando um sistema de duas equações em duas incógnitas, depois resolva esse sistema e faça a substituição retroativa. A escolha de qual variável remover primeiro é livre, e vale a pena escolher a que produz os coeficientes mais simples. Cada passo é a eliminação em duas variáveis já conhecida, aplicada com cuidado para manter as equações emparelhadas.
 
-## Back-substitution
+## Substituição retroativa
 
-Once one unknown is known, its value is substituted into the earlier two-variable equations to find a second, and both go back into an original equation to find the third. Working backwards through the equations is why the method is called back-substitution. Checking the solution in all three original equations catches any arithmetic slip, since a correct triple satisfies every one of them.
+Uma vez conhecida uma incógnita, seu valor é substituído nas equações anteriores de duas variáveis para encontrar uma segunda, e ambas voltam a uma equação original para encontrar a terceira. Trabalhar de trás para frente pelas equações é o motivo de o método se chamar substituição retroativa. Verificar a solução nas três equações originais detecta qualquer deslize aritmético, pois um terno correto satisfaz todas elas.
 
-## What the solution means
+## O que a solução significa
 
-A triple that satisfies all three equations is a point common to three planes in space, and the geometry mirrors the cases of two dimensions: the planes may meet in a single point, along a line, or not at all. One solution means one common point, infinitely many mean a common line or plane, and none mean the planes are arranged so that no point lies on all three. The algebra and the picture agree at every step.
+Um terno que satisfaz as três equações é um ponto comum a três planos no espaço, e a geometria espelha os casos das duas dimensões: os planos podem se encontrar em um único ponto, ao longo de uma reta, ou não se encontrar. Uma solução significa um ponto comum, infinitas significam uma reta ou plano comum, e nenhuma significa que os planos estão dispostos de modo que nenhum ponto pertença aos três. A álgebra e a figura concordam em cada passo.

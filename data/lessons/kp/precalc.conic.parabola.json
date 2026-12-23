@@ -1,7 +1,7 @@
 [
   {
     "label": "Introduction to Conic Sections",
-    "section": "Introduction to Conic Sections",
+    "section": "Introdução às cônicas",
     "subgoals": [
       "Write the conic in the general quadratic f(x,y) = 0 form",
       "Check the discriminant is zero and the curve is not a pair of parallel lines",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Each coefficient carries specific geometric information about the conic.",
-    "section": "Each coefficient carries specific geometric information about the conic.",
+    "section": "Cada coeficiente carrega informações geométricas específicas sobre a cônica.",
     "subgoals": [
       "Read curvature and shape off a11 and a22",
       "Zero out a12 to align the conic with the axes",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Degenerate conic",
-    "section": "Degenerate conic",
+    "section": "Cônica degenerada",
     "subgoals": [
       "Factor f(x,y) into (ax+by+c)(a'x+b'y+c')",
       "Split the degenerate case into lines, one line, or empty set",

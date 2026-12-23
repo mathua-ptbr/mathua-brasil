@@ -1,100 +1,100 @@
-# Polynomial equations
+# Equações polinomiais
 
 
-## Definition
+## Definição
 
-A polynomial equation is an equation in which one side consists of a polynomial expression and the other is zero. The general form of such an equation is the following:
+Uma equação polinomial é uma equação em que um dos lados consiste em uma expressão polinomial e o outro é zero. A forma geral de tal equação é a seguinte:
 
 \[
 a_n x^n + a_{n-1} x^{n-1} + \cdots + a_1 x + a_0 = 0
 \]
 
-In this expression:
+Nessa expressão:
 
-+ \(n\) is a non-negative integer called the degree of the equation.
-+ The coefficients \(a_0, a_1, \ldots, a_n\) are real or complex numbers.
-+ The leading coefficient \(a_n\) is assumed to be non-zero.
-+ The unknown \(x\) is the variable for which a solution is sought.
++ \(n\) é um número inteiro não negativo chamado de grau da equação.
++ Os coeficientes \(a_0, a_1, \ldots, a_n\) são números reais ou complexos.
++ Supõe-se que o coeficiente líder \(a_n\) seja diferente de zero.
++ A incógnita \(x\) é a variável para a qual se busca uma solução.
 
-A value \(x_0\) that satisfies the equation is called a root, or a solution, of the polynomial equation.
+Um valor \(x_0\) que satisfaz a equação é chamado de raiz, ou solução, da equação polinomial.
 
-## Degree and classification
+## Grau e classificação
 
-The degree of a polynomial equation determines much of its behaviour and governs how many solutions one may expect to find. A polynomial equation of degree one is called a linear equation. Its general form is the following:
+O grau de uma equação polinomial determina boa parte de seu comportamento e governa quantas soluções se pode esperar encontrar. Uma equação polinomial de grau um é chamada de equação linear. Sua forma geral é a seguinte:
 
 \[
 a_1 x + a_0 = 0
 \]
 
-Since \(a_1 \neq 0\), this equation has exactly one real solution, which is obtained by isolating \(x\).
+Como \(a_1 \neq 0\), essa equação tem exatamente uma solução real, obtida isolando-se \(x\).
 
 \[
 x = -\frac{a_0}{a_1}
 \]
 
-A polynomial equation of degree two is called a quadratic equation. Its general form is the following:
+Uma equação polinomial de grau dois é chamada de equação do 2º grau. Sua forma geral é a seguinte:
 
 \[
 a_2 x^2 + a_1 x + a_0 = 0
 \]
 
-The solutions of a quadratic equation are described by the quadratic formula, which expresses them in terms of the discriminant \(\Delta = a_1^2 - 4 a_2 a_0\). A polynomial equation of degree three is called a cubic equation, and one of degree four is called a quartic equation.
+As soluções de uma equação do 2º grau são descritas pela fórmula de Bhaskara, que as expressa em termos do discriminante \(\Delta = a_1^2 - 4 a_2 a_0\). Uma equação polinomial de grau três é chamada de equação cúbica, e uma de grau quatro é chamada de equação quártica.
 
-> Beyond degree four, equations are generally referred to by their numerical degree: degree-five equations, degree-six equations, and so forth.
+> Acima do grau quatro, as equações são geralmente referidas por seu grau numérico: equações de grau cinco, equações de grau seis, e assim por diante.
 
-## The fundamental theorem of algebra
+## O teorema fundamental da álgebra
 
-The existence and count of roots of a polynomial equation are governed by the Fundamental Theorem of Algebra, which guarantees that every polynomial equation of degree \(n \geq 1\) with complex coefficients has exactly \(n\) roots in \(\mathbb{C}\), counted with multiplicity.
+A existência e a contagem das raízes de uma equação polinomial são regidas pelo Teorema Fundamental da Álgebra, que garante que toda equação polinomial de grau \(n \geq 1\) com coeficientes complexos tem exatamente \(n\) raízes em \(\mathbb{C}\), contadas com multiplicidade.
 
-The implications of this theorem, including the factorisation into linear factors over \(\mathbb{C}\) and the conjugate-pair structure of complex roots of real polynomials, are discussed in the entry on roots of a polynomial.
+As implicações desse teorema, incluindo a fatoração em fatores lineares sobre \(\mathbb{C}\) e a estrutura de pares conjugados das raízes complexas de polinômios reais, são discutidas no verbete sobre raízes de um polinômio.
 
-## Multiplicity of roots
+## Multiplicidade das raízes
 
-A root \(x_0\) is said to have multiplicity \(m\) if the factor \((x - x_0)^m\) divides the polynomial but \((x - x_0)^{m+1}\) does not.
+Diz-se que uma raiz \(x_0\) tem multiplicidade \(m\) se o fator \((x - x_0)^m\) divide o polinômio, mas \((x - x_0)^{m+1}\) não.
 
-+ A root of multiplicity one is called a simple root.
-+ A root of multiplicity two is called a double root, and so on.
++ Uma raiz de multiplicidade um é chamada de raiz simples.
++ Uma raiz de multiplicidade dois é chamada de raiz dupla, e assim por diante.
 
-The multiplicity of a root has a geometric interpretation: a simple root corresponds to a transversal crossing of the graph of the polynomial with the horizontal axis, while a root of even multiplicity corresponds to a tangency point where the graph touches but does not cross the axis.
+A multiplicidade de uma raiz tem uma interpretação geométrica: uma raiz simples corresponde a um cruzamento transversal do gráfico do polinômio com o eixo horizontal, enquanto uma raiz de multiplicidade par corresponde a um ponto de tangência em que o gráfico toca, mas não cruza, o eixo.
 
-## Rational root theorem
+## Teorema das raízes racionais
 
-When the coefficients of a polynomial equation are integers, it is possible to identify all candidates for rational roots without solving the equation directly. Suppose the equation is the following.
+Quando os coeficientes de uma equação polinomial são inteiros, é possível identificar todos os candidatos a raízes racionais sem resolver a equação diretamente. Suponha que a equação seja a seguinte.
 
 \[
 a_n x^n + a_{n-1} x^{n-1} + \cdots + a_1 x + a_0 = 0
 \]
 
-If \(x = p/q\) is a rational root expressed in lowest terms, then \(p\) must be a divisor of the constant term \(a_0\) and \(q\) must be a divisor of the leading coefficient \(a_n\). This result, known as the Rational Root Theorem, reduces the search for rational solutions to a finite list of candidates. As an illustration, consider the following equation.
+Se \(x = p/q\) é uma raiz racional expressa na forma irredutível, então \(p\) deve ser um divisor do termo constante \(a_0\) e \(q\) deve ser um divisor do coeficiente líder \(a_n\). Esse resultado, conhecido como Teorema das Raízes Racionais, reduz a busca por soluções racionais a uma lista finita de candidatos. Como ilustração, considere a seguinte equação.
 
 \[
 2x^3 - 3x^2 - 11x + 6 = 0
 \]
 
-The divisors of the constant term 6 are \(\pm 1, \pm 2, \pm 3, \pm 6\), and the divisors of the leading coefficient 2 are \(\pm 1, \pm 2\). The rational root candidates are therefore all fractions of the form \(p/q\) drawn from these two sets. Testing \(x = 3\) by direct substitution gives the following.
+Os divisores do termo constante 6 são \(\pm 1, \pm 2, \pm 3, \pm 6\), e os divisores do coeficiente líder 2 são \(\pm 1, \pm 2\). Os candidatos a raízes racionais são, portanto, todas as frações da forma \(p/q\) extraídas desses dois conjuntos. Testando \(x = 3\) por substituição direta, obtém-se o seguinte.
 
 \[
 2(27) - 3(9) - 11(3) + 6 = 54 - 27 - 33 + 6 = 0
 \]
 
-Since \(x = 3\) is a root, the factor \((x - 3)\) divides the polynomial. Performing the division yields the following factorisation.
+Como \(x = 3\) é uma raiz, o fator \((x - 3)\) divide o polinômio. Efetuando a divisão, obtém-se a seguinte fatoração.
 
 \[
 2x^3 - 3x^2 - 11x + 6 = (x - 3)(2x^2 + 3x - 2)
 \]
 
-The residual quadratic \(2x^2 + 3x - 2\) can be factored as \((2x - 1)(x + 2)\), giving the complete factorisation.
+A equação do 2º grau residual \(2x^2 + 3x - 2\) pode ser fatorada como \((2x - 1)(x + 2)\), resultando na fatoração completa.
 
 \[
 2x^3 - 3x^2 - 11x + 6 = (x - 3)(2x - 1)(x + 2)
 \]
 
-The three real roots are therefore \(x = 3\), \(x = 1/2\), and \(x = -2\).
+As três raízes reais são, portanto, \(x = 3\), \(x = 1/2\) e \(x = -2\).
 
 
-## Vieta's formulas
+## Relações de Girard
 
-The coefficients of a polynomial equation are not independent of its roots: they are related to them through a set of identities known as Vieta's formulas. For a monic polynomial equation of degree \(n\) with roots \(x_1, x_2, \ldots, x_n\), these identities take the following form.
+Os coeficientes de uma equação polinomial não são independentes de suas raízes: eles se relacionam com elas por meio de um conjunto de identidades conhecidas como relações de Girard. Para uma equação polinomial mônica de grau \(n\) com raízes \(x_1, x_2, \ldots, x_n\), essas identidades assumem a seguinte forma.
 
 \[
 \begin{align}
@@ -105,85 +105,85 @@ x_1 x_2 \cdots x_n &= (-1)^n c_0
 \end{align}
 \]
 
-In other words, each coefficient is an elementary symmetric polynomial in the roots. The derivation and a detailed discussion of the quadratic case are given in the entry on trinomials.
+Em outras palavras, cada coeficiente é um polinômio simétrico elementar nas raízes. A dedução e uma discussão detalhada do caso quadrático são apresentadas no verbete sobre trinômios.
 
-## Reduction to a polynomial equation
+## Redução a uma equação polinomial
 
-Many equations that do not appear polynomial at first sight can be reduced to polynomial form through algebraic manipulation, after which the methods discussed in this entry apply directly. A rational equation such as the following
+Muitas equações que não parecem polinomiais à primeira vista podem ser reduzidas à forma polinomial por meio de manipulação algébrica, após o que os métodos discutidos neste verbete se aplicam diretamente. Uma equação racional como a seguinte
 
 \[
 x + \frac{1}{x} = 3
 \]
 
-becomes polynomial upon multiplying both sides by \(x\), yielding \(x^2 - 3x + 1 = 0\). An irrational equation such as:
+torna-se polinomial ao multiplicar ambos os lados por \(x\), resultando em \(x^2 - 3x + 1 = 0\). Uma equação irracional como:
 
 \[
 \sqrt{x + 1} + x = 5
 \]
 
-becomes polynomial after isolating the radical and squaring both sides. Isolating the radical gives the following.
+torna-se polinomial após isolar o radical e elevar ambos os lados ao quadrado. Isolando o radical, obtém-se o seguinte.
 
 \[
 \sqrt{x + 1} = 5 - x
 \]
 
-Squaring both sides yields the following:
+Elevando ambos os lados ao quadrado, obtém-se o seguinte:
 
 \[
 x + 1 = (5 - x)^2 = 25 - 10x + x^2
 \]
 
-Rearranging, we obtains the quadratic equation:
+Reorganizando, obtém-se a equação do 2º grau:
 
 \[
 x^2 - 11x + 24 = 0
 \]
 
-whose solutions are \(x = 3\) and \(x = 8\). Substituting back into the original equation, \(x = 3\) satisfies it, while \(x = 8\) does not, since:
+cujas soluções são \(x = 3\) e \(x = 8\). Substituindo de volta na equação original, \(x = 3\) a satisfaz, enquanto \(x = 8\) não a satisfaz, pois:
 
 \[\sqrt{9} + 8 = 11 \neq 5\]
 
-The value \(x = 8\) is an extraneous solution introduced by the squaring step.
+O valor \(x = 8\) é uma solução estranha introduzida pela etapa de elevar ao quadrado.
 
-In both cases the reduction introduces constraints that must be checked: multiplying by \(x\) requires \(x \neq 0\), and squaring may introduce extraneous solutions that do not satisfy the original equation.
+Em ambos os casos, a redução introduz restrições que devem ser verificadas: multiplicar por \(x\) exige \(x \neq 0\), e elevar ao quadrado pode introduzir soluções estranhas que não satisfazem a equação original.
 
-The reduction technique and the verification of solutions are treated in detail in the entries on rational equations and irrational equations.
+A técnica de redução e a verificação das soluções são tratadas em detalhe nos verbetes sobre equações racionais e equações irracionais.
 
-## Solvability by radicals
+## Resolubilidade por radicais
 
-For polynomial equations of degree up to four, explicit formulas expressing the roots in terms of the coefficients by means of arithmetic operations and radicals are known. The quadratic formula handles degree two. Analogous but considerably more involved formulas, due to Cardano and Ferrari, handle degrees three and four respectively.
+Para equações polinomiais de grau até quatro, são conhecidas fórmulas explícitas que expressam as raízes em termos dos coeficientes por meio de operações aritméticas e radicais. A fórmula de Bhaskara cuida do grau dois. Fórmulas análogas, porém consideravelmente mais complicadas, devidas a Cardano e Ferrari, cuidam dos graus três e quatro, respectivamente.
 
-For degree five and beyond, no such general formula exists. This result, established rigorously by Abel and Ruffini and placed within a definitive theoretical framework by Galois, is one of the landmark theorems of modern algebra.
+Para grau cinco e além, não existe tal fórmula geral. Esse resultado, estabelecido rigorosamente por Abel e Ruffini e colocado dentro de um arcabouço teórico definitivo por Galois, é um dos teoremas marcantes da álgebra moderna.
 
-The Galois group of a general polynomial of degree five or higher is not solvable, which rules out any solution expressible solely by radicals. Particular equations of high degree may still be solvable by radicals if their Galois group happens to be solvable, but no universal formula of that type can exist.
+O grupo de Galois de um polinômio geral de grau cinco ou superior não é solúvel, o que descarta qualquer solução expressável apenas por radicais. Equações particulares de grau elevado ainda podem ser solúveis por radicais se seu grupo de Galois for solúvel, mas nenhuma fórmula universal desse tipo pode existir.
 
 
-To appreciate what this means concretely, consider this equations:
+Para apreciar o que isso significa concretamente, considere esta equação:
 
 \[
 x^5 - 1 = 0
 \]
 
-The equations factors as:
+A equação se fatora como:
 \[(x - 1)(x^4 + x^3 + x^2 + x + 1) = 0\]
 
-and its five roots are the fifth roots of unity, which can be written explicitly in terms of radicals and trigonometric values.
+e suas cinco raízes são as raízes quintas da unidade, que podem ser escritas explicitamente em termos de radicais e valores trigonométricos.
 
 
-Now consider the following equation:
+Agora considere a seguinte equação:
 
 \[
 x^5 - x - 1 = 0
 \]
 
-This equation has no such closed form. Its real root cannot be expressed by any finite combination of arithmetic operations and radicals applied to the coefficients. Both equations have degree five, but their algebraic structure differs in a way that determines whether a radical formula is possible.
+Essa equação não tem tal forma fechada. Sua raiz real não pode ser expressa por nenhuma combinação finita de operações aritméticas e radicais aplicados aos coeficientes. Ambas as equações têm grau cinco, mas suas estruturas algébricas diferem de uma maneira que determina se uma fórmula com radicais é possível.
 
-## Numerical methods
+## Métodos numéricos
 
-When an analytic solution is unavailable or impractical, polynomial equations are typically solved by numerical methods. The most widely used of these is Newton's method, which generates successive approximations to a root by iterating the following update rule:
+Quando uma solução analítica não está disponível ou é impraticável, as equações polinomiais são tipicamente resolvidas por métodos numéricos. O mais amplamente utilizado deles é o método de Newton, que gera aproximações sucessivas para uma raiz iterando a seguinte regra de atualização:
 
 \[
 x_{k+1} = x_k - \frac{p(x_k)}{p'(x_k)}
 \]
 
-Starting from an initial estimate \(x_0\) sufficiently close to a simple root, the sequence \((x_k)\) converges quadratically to that root, meaning that the number of correct decimal digits roughly doubles with each iteration. Other methods, such as the bisection method and Brent's method, sacrifice speed for guaranteed convergence and are preferred when robustness is a priority.
+Partindo de uma estimativa inicial \(x_0\) suficientemente próxima de uma raiz simples, a sequência \((x_k)\) converge quadraticamente para essa raiz, o que significa que o número de casas decimais corretas aproximadamente dobra a cada iteração. Outros métodos, como o método da bisseção e o método de Brent, sacrificam a velocidade em favor de uma convergência garantida e são preferidos quando a robustez é prioridade.

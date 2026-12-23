@@ -1,27 +1,27 @@
-# Combining functions
+# Combinando funções
 
-Two functions can be combined point by point. At every input where both functions are defined, their values can be added, subtracted or multiplied, and the result is a new function. The notation \((f+g)(x)\) means evaluate each function separately and then combine the two numbers.
+Duas funções podem ser combinadas ponto a ponto. Em cada entrada em que ambas as funções estão definidas, seus valores podem ser somados, subtraídos ou multiplicados, e o resultado é uma nova função. A notação \((f+g)(x)\) significa calcular cada função separadamente e depois combinar os dois números.
 
-## The sum of two functions
+## A soma de duas funções
 
-The sum is defined by \((f+g)(x) = f(x) + g(x)\). The definition is pointwise, so the work at a particular input is short: find \(f(x)\), find \(g(x)\), then add.
+A soma é definida por \((f+g)(x) = f(x) + g(x)\). A definição é ponto a ponto, então o trabalho em uma entrada específica é curto: encontre \(f(x)\), encontre \(g(x)\) e depois some.
 
-For \(f(x) = 3x + 1\) and \(g(x) = x - 4\), at \(x = 2\) the values are \(f(2) = 7\) and \(g(2) = -2\). The sum is \(7 + (-2) = 5\). Checking against the combined rule gives \((f+g)(x) = 4x - 3\), which is also 5 at \(x = 2\).
+Para \(f(x) = 3x + 1\) e \(g(x) = x - 4\), em \(x = 2\) os valores são \(f(2) = 7\) e \(g(2) = -2\). A soma é \(7 + (-2) = 5\). Conferindo pela regra combinada, obtém-se \((f+g)(x) = 4x - 3\), que também resulta em 5 para \(x = 2\).
 
-The domain of the sum is the set of inputs where both functions are defined. Addition does not create new inputs, and it does not remove any that both functions already share.
+O domínio da soma é o conjunto das entradas em que ambas as funções estão definidas. A adição não cria novas entradas e não remove nenhuma que as duas funções já compartilhem.
 
-## The difference of two functions
+## A diferença de duas funções
 
-The difference is defined by \((f-g)(x) = f(x) - g(x)\). Order matters here, because subtraction is not commutative. \((f-g)(2)\) and \((g-f)(2)\) are opposites of each other.
+A diferença é definida por \((f-g)(x) = f(x) - g(x)\). A ordem importa aqui, porque a subtração não é comutativa. \((f-g)(2)\) e \((g-f)(2)\) são opostos um do outro.
 
-With the same functions, \(f(2) - g(2) = 7 - (-2) = 9\). The combined rule is \((f-g)(x) = 2x + 5\), which gives 9 at \(x = 2\). Reversing the order gives -9.
+Com as mesmas funções, \(f(2) - g(2) = 7 - (-2) = 9\). A regra combinada é \((f-g)(x) = 2x + 5\), que resulta em 9 para \(x = 2\). Invertendo a ordem, obtém-se -9.
 
-A common slip is to subtract the functions in the order the names appear rather than the order in the notation. Reading \((f-g)\) as "f first" prevents it.
+Um erro comum é subtrair as funções na ordem em que os nomes aparecem, em vez da ordem indicada na notação. Ler \((f-g)\) como "f primeiro" evita isso.
 
-## The product of two functions
+## O produto de duas funções
 
-The product is defined by \((f \cdot g)(x) = f(x) \cdot g(x)\). Multiply the two values at the chosen input, not the two formulas unless a general rule is wanted.
+O produto é definido por \((f \cdot g)(x) = f(x) \cdot g(x)\). Multiplique os dois valores na entrada escolhida, não as duas fórmulas, a menos que se queira uma regra geral.
 
-At \(x = 2\) the product is \(7 \times (-2) = -14\). Expanding the general rule gives \((f \cdot g)(x) = (3x+1)(x-4) = 3x^2 - 11x - 4\), and substituting \(x = 2\) gives \(12 - 22 - 4 = -14\).
+Em \(x = 2\) o produto é \(7 \times (-2) = -14\). Desenvolvendo a regra geral, obtém-se \((f \cdot g)(x) = (3x+1)(x-4) = 3x^2 - 11x - 4\), e substituindo \(x = 2\) resulta em \(12 - 22 - 4 = -14\).
 
-Combining functions is the foundation for composition, which applies one function to the output of another. Sums, differences and products combine outputs side by side. Composition chains them.
+Combinar funções é a base para a composição, que aplica uma função à saída de outra. Somas, diferenças e produtos combinam as saídas lado a lado. A composição as encadeia.

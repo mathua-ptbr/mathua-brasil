@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pulling out perfect squares",
-    "section": "Pulling out perfect squares",
+    "label": "Extraindo quadrados perfeitos",
+    "section": "Extraindo quadrados perfeitos",
     "subgoals": [
-      "Factor out the largest perfect square",
-      "Split the root of the product",
-      "Leave a squarefree number under the radical"
+      "Fatorar o maior quadrado perfeito",
+      "Separar a raiz do produto",
+      "Deixar um número livre de quadrados sob o radical"
     ]
   },
   {
-    "label": "An example by hand",
-    "section": "An example by hand",
+    "label": "Um exemplo feito à mão",
+    "section": "Um exemplo feito à mão",
     "subgoals": [
-      "Write the number as a square times a squarefree part",
-      "Take the root of the square",
-      "Keep the squarefree factor under the radical"
+      "Escrever o número como um quadrado vezes uma parte livre de quadrados",
+      "Extrair a raiz do quadrado",
+      "Manter o fator livre de quadrados sob o radical"
     ]
   },
   {
-    "label": "Radicals in algebra",
-    "section": "Radicals in algebra",
+    "label": "Radicais na álgebra",
+    "section": "Radicais na álgebra",
     "subgoals": [
-      "Split even powers of variables out of the radical",
-      "Halve the exponent of each even power",
-      "Keep one copy of each odd power inside"
+      "Separar potências pares de variáveis para fora do radical",
+      "Dividir pela metade o expoente de cada potência par",
+      "Manter uma cópia de cada potência ímpar dentro"
     ]
   }
 ]

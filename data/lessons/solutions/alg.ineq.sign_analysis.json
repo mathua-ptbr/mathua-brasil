@@ -4,29 +4,29 @@
   "steps": [
     {
       "fact": "is_zeros",
-      "say": "A zero is where the whole product is zero, which happens when either factor is zero.",
+      "say": "Um zero ocorre onde o produto todo é zero, o que acontece quando qualquer um dos fatores é zero.",
       "optional": true
     },
     {
       "fact": "lo",
-      "say": "x + [[r]] = 0 gives x = [[lo]], and x − [[r]] = 0 gives x = [[hi]].",
+      "say": "x + [[r]] = 0 dá x = [[lo]], e x − [[r]] = 0 dá x = [[hi]].",
       "optional": true
     },
     {
       "fact": "is_between",
-      "say": "Between the two roots the first factor is positive and the second negative, so their product is negative.",
+      "say": "Entre as duas raízes, o primeiro fator é positivo e o segundo é negativo, então o produto deles é negativo.",
       "optional": true
     },
     {
       "fact": "is_below",
-      "say": "Below both roots each factor is negative, and a product of two negatives is positive.",
+      "say": "Abaixo de ambas as raízes, cada fator é negativo, e o produto de dois negativos é positivo.",
       "optional": true
     },
     {
       "fact": "is_above",
-      "say": "Above both roots each factor is positive, so the product is positive.",
+      "say": "Acima de ambas as raízes, cada fator é positivo, então o produto é positivo.",
       "optional": true
     }
   ],
-  "answer": "So the answer is [[answer]]."
+  "answer": "Portanto, a resposta é [[answer]]."
 }

@@ -1,26 +1,26 @@
 [
   {
-    "label": "Standard Form",
-    "section": "Standard Form",
+    "label": "Forma geral",
+    "section": "Forma Geral",
     "subgoals": [
-      "Write a quadratic in standard form",
-      "Identify a, b and c correctly"
+      "Escrever uma equação do 2º grau na forma geral",
+      "Identificar a, b e c corretamente"
     ]
   },
   {
-    "label": "Applying the Formula",
-    "section": "Applying the Formula",
+    "label": "Aplicando a fórmula",
+    "section": "Aplicando a Fórmula",
     "subgoals": [
-      "Substitute into the quadratic formula",
-      "Simplify the discriminant first"
+      "Substituir na fórmula de Bhaskara",
+      "Simplificar primeiro o discriminante"
     ]
   },
   {
-    "label": "Reading the Solutions",
-    "section": "Reading the Solutions",
+    "label": "Lendo as soluções",
+    "section": "Lendo as Soluções",
     "subgoals": [
-      "Interpret a negative discriminant",
-      "Recognise a double root"
+      "Interpretar um discriminante negativo",
+      "Reconhecer uma raiz dupla"
     ]
   }
 ]

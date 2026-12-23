@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply across",
-    "section": "Multiply across",
+    "label": "Multiplicar em cruz",
+    "section": "Multiplicar em cruz",
     "subgoals": [
-      "Factor both fractions first",
-      "Multiply numerators and denominators",
-      "Leave the product factored until cancelling"
+      "Fatorar as duas frações primeiro",
+      "Multiplicar os numeradores e os denominadores",
+      "Deixar o produto fatorado até cancelar"
     ]
   },
   {
-    "label": "Invert for division",
-    "section": "Invert for division",
+    "label": "Inverter para a divisão",
+    "section": "Inverter para dividir",
     "subgoals": [
-      "Keep the first fraction",
-      "Invert only the second fraction",
-      "Change division to multiplication"
+      "Manter a primeira fração",
+      "Inverter apenas a segunda fração",
+      "Transformar a divisão em multiplicação"
     ]
   },
   {
-    "label": "Cancel and state the restrictions",
-    "section": "Cancel and state the restrictions",
+    "label": "Cancelar e indicar as restrições",
+    "section": "Cancelar e indicar as restrições",
     "subgoals": [
-      "List every original denominator's zero",
-      "Include the divisor's numerator",
-      "Keep all restrictions in the answer"
+      "Listar o zero de cada denominador original",
+      "Incluir o numerador do divisor",
+      "Manter todas as restrições na resposta"
     ]
   }
 ]

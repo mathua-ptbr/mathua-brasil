@@ -1,285 +1,285 @@
-> Content sourced from [Algebrica](https://algebrica.org/functions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/functions/), CC BY-NC 4.0
 
-## What is a function
+## O que é uma função
 
-A function is a mathematical rule that connects two non-empty [subsets](<../sets/>) of the [real numbers](<../real-numbers/>), typically denoted as \( A \subseteq \mathbb{R} \) and \( B \subseteq \mathbb{R} \). A function \( f \) from \( A \) to \( B \) assigns exactly one real number in \( B \) to each real number in \( A \). This relationship is written as: \[f \colon A \to B \]
+Uma função é uma regra matemática que conecta dois [subconjuntos](<../sets/>) não vazios dos [números reais](<../real-numbers/>), tipicamente denotados por \( A \subseteq \mathbb{R} \) e \( B \subseteq \mathbb{R} \). Uma função \( f \) de \( A \) em \( B \) associa exatamente um número real em \( B \) a cada número real em \( A \). Essa relação é escrita como: \[f \colon A \to B \]
 
-  * The set \( A \) is called the [domain](<#domain>) of the function.
-  * The set \( B \) is the codomain.
-  * For every \( x \in A \), the function produces a unique value \( f(x) \in B \).
-  * The variable \( x \) is called the independent variable, while \( y \) is the dependent variable.
+  * O conjunto \( A \) é chamado de [domínio](<#domain>) da função.
+  * O conjunto \( B \) é o contradomínio.
+  * Para cada \( x \in A \), a função produz um valor único \( f(x) \in B \).
+  * A variável \( x \) é chamada de variável independente, enquanto \( y \) é a variável dependente.
 
 
 ![](/diagrams/algebrica/functions-5.png)
 
-> If such a rule holds, we say that the function is well-defined. Otherwise, the relation is not a function, since it either assigns no value or more than one value to an element of the domain.
+> Se tal regra vale, dizemos que a função está bem definida. Caso contrário, a relação não é uma função, pois ou não associa nenhum valor, ou associa mais de um valor a um elemento do domínio.
 
 
-A function from a set \( A \) (domain) to a set \( B \) (codomain), \( f : A \to B, \) can be classified as:
+Uma função de um conjunto \( A \) (domínio) em um conjunto \( B \) (contradomínio), \( f : A \to B, \) pode ser classificada como:
 
-  * Injective: if every element of \( B \) is the image of at most one element of \( A \), that is, if for any \(x_1, x_2 \in A\) with \(x_1 \neq x_2\), we have \(f(x_1) \neq f(x_2)\); equivalently, if for every \(y \in B\) there is at most one \(x \in A\) such that \(f(x) = y\).
-  * Surjective: if every element of \( B \) is the image of at least one element of \( A \), that is, if \(\forall \, y \in B\) there exists at least one \(x \in A\) such that \(f(x) = y.\)
-  * Bijective: if the function is both injective and surjective, that is, if for every \(y \in B\) there exists a unique \(x \in A\) such that \(f(x) = y\).
+  * Injetora: se todo elemento de \( B \) é imagem de no máximo um elemento de \( A \), isto é, se para quaisquer \(x_1, x_2 \in A\) com \(x_1 \neq x_2\), temos \(f(x_1) \neq f(x_2)\); equivalentemente, se para cada \(y \in B\) existe no máximo um \(x \in A\) tal que \(f(x) = y\).
+  * Sobrejetora: se todo elemento de \( B \) é imagem de pelo menos um elemento de \( A \), isto é, se \(\forall \, y \in B\) existe pelo menos um \(x \in A\) tal que \(f(x) = y.\)
+  * Bijetora: se a função é ao mesmo tempo injetora e sobrejetora, isto é, se para cada \(y \in B\) existe um único \(x \in A\) tal que \(f(x) = y\).
 
 
-An alternative definition states that a function \(f : A \to B\) is bijective if and only if there exists a function \(g : B \to A\) such that: \[(g \circ f)(x) = x, \; \forall \, x \in A\] \[(f \circ g)(y) = y, \; \forall y \in B\] Whenever such a function \(g\) exists, it is uniquely determined. In this case \(g\) is called the [inverse](<../inverse-function/>) of \(f\) and is denoted by \(f^{-1}\).
+Uma definição alternativa afirma que uma função \(f : A \to B\) é bijetora se e somente se existe uma função \(g : B \to A\) tal que: \[(g \circ f)(x) = x, \; \forall \, x \in A\] \[(f \circ g)(y) = y, \; \forall y \in B\] Sempre que tal função \(g\) existe, ela é determinada de forma única. Nesse caso, \(g\) é chamada de [inversa](<../inverse-function/>) de \(f\) e é denotada por \(f^{-1}\).
 
-> An example of an inverse function is the [logarithmic function](<../logarithmic-function/>), which serves as the inverse of the [exponential function](<../exponential-function/>), and conversely.
+> Um exemplo de função inversa é a [função logarítmica](<../logarithmic-function/>), que é a inversa da [função exponencial](<../exponential-function/>), e vice-versa.
 
-## What is not a function
+## O que não é uma função
 
-For greater clarity, let us illustrate the case in which we face a situation similar to the one shown in the previous figure, but where it is not possible to define a function. In formal terms, this occurs when there exist at least two distinct points \( (x, y_1) \) and \( (x, y_2) \) such that \( y_1 \ne y_2 \). In this case, the relation does not satisfy the definition of a function, since a single value of \( x \) is associated with more than one value of \( y \).
+Para maior clareza, vamos ilustrar o caso em que nos deparamos com uma situação semelhante à mostrada na figura anterior, mas na qual não é possível definir uma função. Em termos formais, isso ocorre quando existem pelo menos dois pontos distintos \( (x, y_1) \) e \( (x, y_2) \) tais que \( y_1 \ne y_2 \). Nesse caso, a relação não satisfaz a definição de função, pois um único valor de \( x \) está associado a mais de um valor de \( y \).
 
-![What is not a function.](/diagrams/algebrica/functions-4-1.png)
+![O que não é uma função.](/diagrams/algebrica/functions-4-1.png)
 
-In the image, a single element of the domain, denoted by \( x_0 \), corresponds to two distinct values in the codomain. This situation is not admissible according to the very definition of a function. Formally, a relation \( R \subseteq A \times B \) is a function if and only if:
+Na imagem, um único elemento do domínio, denotado por \( x_0 \), corresponde a dois valores distintos no contradomínio. Essa situação não é admissível de acordo com a própria definição de função. Formalmente, uma relação \( R \subseteq A \times B \) é uma função se e somente se:
 
 \[\forall \, x \in A, \; \exists! \, y \in B \; : \; (x, y) \in R \]
 
-In this case, there exist \( y_1, y_2 \in B \) with \( y_1 \ne y_2 \) such that \((x_0, y_1) \in R\) and \((x_0, y_2) \in R\) which violates the condition of uniqueness required for \( R \) to be a function. In simpler terms, imagine a situation where certain values of \(x\) are associated with corresponding values of \(y\), as shown in the following table.
+Nesse caso, existem \( y_1, y_2 \in B \) com \( y_1 \ne y_2 \) tais que \((x_0, y_1) \in R\) e \((x_0, y_2) \in R\), o que viola a condição de unicidade exigida para que \( R \) seja uma função. Em termos mais simples, imagine uma situação em que certos valores de \(x\) estão associados a valores correspondentes de \(y\), como mostra a tabela a seguir.
 
 X| -3| 1| -3| 5| 2  
 ---|---|---|---|---|---  
 Y| 7| 4| 10| -2| 8  
   
-In this case, the relation does not represent a function because for the same value \( x = -3 \), there are two different corresponding values of \( y \), namely \( y = 7 \) and \( y = 10 \). This violates the fundamental definition of a function, which requires that each element of the domain be associated with one and only one element of the codomain.
+Nesse caso, a relação não representa uma função porque, para o mesmo valor \( x = -3 \), há dois valores correspondentes diferentes de \( y \), a saber, \( y = 7 \) e \( y = 10 \). Isso viola a definição fundamental de função, que exige que cada elemento do domínio esteja associado a um e somente um elemento do contradomínio.
 
 
-A practical graphical criterion for deciding whether a curve in the plane represents a function is the vertical line test. Draw any vertical line and count how many times it intersects the curve. If every vertical line meets the curve in at most one point, then the curve represents a function.
+Um critério gráfico prático para decidir se uma curva no plano representa uma função é o teste da reta vertical. Trace qualquer reta vertical e conte quantas vezes ela intersecta a curva. Se toda reta vertical encontra a curva em no máximo um ponto, então a curva representa uma função.
 
-  * For each value of \( x \) there is at most one corresponding value of \( y \).
-  * If some vertical line crosses the curve in two or more points, the curve does not represent a function, because that value of \( x \) would be associated with multiple outputs.
+  * Para cada valor de \( x \) existe no máximo um valor correspondente de \( y \).
+  * Se alguma reta vertical cruza a curva em dois ou mais pontos, a curva não representa uma função, porque aquele valor de \( x \) estaria associado a múltiplas saídas.
 
 
 ![](/diagrams/algebrica/functions-10-1.png)
 
-The figure shows that the curve on the left (a [parabola](<../parabola/>)) is a function, since each \( x\ \) corresponds to exactly one \( y \), whereas the curve on the right is not, since for \( x_2 \) there are multiple possible values of \( y \).
+A figura mostra que a curva à esquerda (uma [parábola](<../parabola/>)) é uma função, pois cada \( x\ \) corresponde a exatamente um \( y \), enquanto a curva à direita não é, pois para \( x_2 \) há múltiplos valores possíveis de \( y \).
 
-## Difference between codomain and range
+## Diferença entre contradomínio e imagem
 
-  * The codomain is the set that we declare as the potential target of the outputs of a function. It is explicitly stated in the function’s definition. For instance, in a function written as \( f: A \to B \), the set \( B \) is the codomain.
+  * O contradomínio é o conjunto que declaramos como alvo potencial das saídas de uma função. Ele é explicitamente indicado na definição da função. Por exemplo, em uma função escrita como \( f: A \to B \), o conjunto \( B \) é o contradomínio.
 
-  * The range (or image) is the actual set of outputs that the function attains when evaluated over its domain. It includes all values \( f(x) \) for \( x \in A \). The range is always a subset of the codomain.
+  * A imagem (ou conjunto imagem) é o conjunto efetivo de saídas que a função atinge quando avaliada sobre seu domínio. Ela inclui todos os valores \( f(x) \) para \( x \in A \). A imagem é sempre um subconjunto do contradomínio.
 
 
-## Function equality and zeros
+## Igualdade de funções e zeros
 
-Two functions \( y = f(x) \) and \( y = g(x) \) are considered equal if they share the same domain \( D \) and satisfy the condition:
+Duas funções \( y = f(x) \) e \( y = g(x) \) são consideradas iguais se compartilham o mesmo domínio \( D \) e satisfazem a condição:
 
 \[f(x) = g(x) \quad \forall \, x \in D \]
 
 
-A real number \( a \in \mathbb{R} \) is called a zero of the function \( y = f(x) \) if the function evaluates to zero at that point, that is:
+Um número real \( a \in \mathbb{R} \) é chamado de zero da função \( y = f(x) \) se a função se anula nesse ponto, isto é:
 
 \[f(a) = 0 \]
 
-This means that the graph of the function intersects the x-axis at the point \( (a, 0) \). Identifying the zeros of a function is crucial for analyzing its behavior, solving [equations](<../equations/>), and determining where the function changes sign.
+Isso significa que o gráfico da função intersecta o eixo x no ponto \( (a, 0) \). Identificar os zeros de uma função é crucial para analisar seu comportamento, resolver [equações](<../equations/>) e determinar onde a função muda de sinal.
 
-## Symmetric functions
+## Funções simétricas
 
-When studying real-valued functions, it is often useful to understand how a function behaves with respect to reflections around the origin. This leads to the distinction between [even and odd functions](<../even-and-odd-functions/>). Let \(A \subseteq \mathbb{R}\) be a domain that is symmetric with respect to the origin, meaning that \(x \in A \Rightarrow -x \in A\). A function \(f : A \to \mathbb{R}\) is said to be:
+Ao estudar funções reais, muitas vezes é útil entender como uma função se comporta em relação a reflexões em torno da origem. Isso leva à distinção entre [funções pares e ímpares](<../even-and-odd-functions/>). Seja \(A \subseteq \mathbb{R}\) um domínio simétrico em relação à origem, ou seja, \(x \in A \Rightarrow -x \in A\). Uma função \(f : A \to \mathbb{R}\) é dita:
 
-  * Even if \(f(-x) = f(x) \quad \forall \; x \in A. \)
-  * Odd if \(f(-x) = -f(x) \quad \forall \; x \in A. \)
-
-
-More generally, for the function \(f(x) = x^{n}\) with \(n \in \mathbb{N}\), the function is even exactly when the exponent \(n\) is even, and it is odd exactly when \(n\) is odd.
-
-## Bounded functions
-
-Before introducing the formal definitions, it is useful to reflect on how a real-valued function behaves across its entire domain. In many situations we want to know whether the function stays within certain limits, never rising above a fixed threshold or never dropping below one. A function \(f : A \subseteq \mathbb{R} \to \mathbb{R}\) is said to be:
-
-  * Upper bounded if there exists a real number \(M \in \mathbb{R}\) such that \(f(x) \leq M\) \( \forall \; x \in A.\)
-  * Lower bounded if there exists a real number \(m \in \mathbb{R}\) such that \(m \leq f(x) \forall \; x \in A.\)
-  * Bounded if it satisfies both conditions above, meaning that there exist \(m, M \in \mathbb{R}\) for which \(m \leq f(x) \leq M\) holds \( \forall \; x \in A\).
+  * Par se \(f(-x) = f(x) \quad \forall \; x \in A. \)
+  * Ímpar se \(f(-x) = -f(x) \quad \forall \; x \in A. \)
 
 
-It is important to distinguish between the notion of a bounded function and the existence of a [maximum or minimum](<../maximum-minimum-and-inflection-points/>). Saying that a function is bounded does not imply that it actually attains a maximal or minimal value, either globally or locally. The requirement of boundedness simply means that the values of the function remain confined within a finite interval \([m, M]\).
+De modo mais geral, para a função \(f(x) = x^{n}\) com \(n \in \mathbb{N}\), a função é par exatamente quando o expoente \(n\) é par, e é ímpar exatamente quando \(n\) é ímpar.
 
-Of course, if a function has a global maximum, then it is automatically bounded from above. Similarly, the presence of a global minimum ensures that it is bounded from below. However, the converse is not true: a function may be bounded without attaining any maxima or minima. A typical example is:
+## Funções limitadas
+
+Antes de introduzir as definições formais, é útil refletir sobre como uma função real se comporta ao longo de todo o seu domínio. Em muitas situações, queremos saber se a função permanece dentro de certos limites, nunca ultrapassando um patamar fixo ou nunca caindo abaixo dele. Uma função \(f : A \subseteq \mathbb{R} \to \mathbb{R}\) é dita:
+
+  * Limitada superiormente se existe um número real \(M \in \mathbb{R}\) tal que \(f(x) \leq M\) \( \forall \; x \in A.\)
+  * Limitada inferiormente se existe um número real \(m \in \mathbb{R}\) tal que \(m \leq f(x) \forall \; x \in A.\)
+  * Limitada se satisfaz ambas as condições acima, ou seja, se existem \(m, M \in \mathbb{R}\) para os quais vale \(m \leq f(x) \leq M\) \( \forall \; x \in A\).
+
+
+É importante distinguir a noção de função limitada da existência de um [máximo ou mínimo](<../maximum-minimum-and-inflection-points/>). Dizer que uma função é limitada não implica que ela de fato atinja um valor máximo ou mínimo, seja global ou local. A exigência de limitação significa simplesmente que os valores da função permanecem confinados em um intervalo finito \([m, M]\).
+
+Naturalmente, se uma função tem um máximo global, então ela é automaticamente limitada superiormente. De modo semelhante, a presença de um mínimo global garante que ela é limitada inferiormente. No entanto, a recíproca não é verdadeira: uma função pode ser limitada sem atingir nenhum máximo ou mínimo. Um exemplo típico é:
 
 \[f(x) = \sin\\!\left(\frac{1}{x}\right) \quad x \neq 0  
 \]
 
-This function always stays between \(-1\) and 1, so it is indeed bounded. Nevertheless, it has neither a global maximum nor a global minimum, because as \(x\) approaches 0 the oscillations become arbitrarily rapid and the function never reaches its extreme values.
+Essa função permanece sempre entre \(-1\) e 1, portanto é de fato limitada. Ainda assim, ela não tem máximo global nem mínimo global, porque à medida que \(x\) se aproxima de 0 as oscilações tornam-se arbitrariamente rápidas e a função nunca atinge seus valores extremos.
 
-## Monotone functions
+## Funções monótonas
 
-In the analysis of real-valued functions, understanding whether a function increases, decreases, or maintains a consistent directional behavior is essential. These ideas are captured by the concepts of [increasing, decreasing, and monotone functions](<../increasing-and-decreasing-functions/>), which describe how the output values evolve as the input grows. Let \(A \subseteq \mathbb{R}\) and let \(x_1, x_2 \in A\) with \(x_1 < x_2\). A function \(f : A \to \mathbb{R}\) is said to be:
+Na análise de funções reais, entender se uma função cresce, decresce ou mantém um comportamento direcional consistente é essencial. Essas ideias são capturadas pelos conceitos de [funções crescentes, decrescentes e monótonas](<../increasing-and-decreasing-functions/>), que descrevem como os valores de saída evoluem à medida que a entrada cresce. Seja \(A \subseteq \mathbb{R}\) e sejam \(x_1, x_2 \in A\) com \(x_1 < x_2\). Uma função \(f : A \to \mathbb{R}\) é dita:
 
-  * Increasing if \(f(x_1) \leq f(x_2).\)
-  * Strictly increasing if \(f(x_1) < f(x_2).\)
-  * Decreasing if \(f(x_1) \geq f(x_2).\)
-  * Strictly decreasing if \(f(x_1) > f(x_2).\)
-  * Monotone if it satisfies one of the conditions above throughout its domain.
-
-
-## Periodic functions
-
-A function is called periodic when its values repeat after a fixed horizontal shift. More formally, if \(X \subseteq \mathbb{R}\) and \(T > 0\) is such that \(x + T \in X\) whenever \(x \in X\), a function: \[f : X \to \mathbb{R} \] is periodic with period \(T\) when \(T\) is the smallest positive number for which  
-\[f(x + T) = f(x) \] holds \(\forall \; x\) in the domain. As a simple illustration, the [sine](<../sine-function/>) and [cosine functions](<../cosine-function/>) are periodic: both repeat their entire pattern after an interval of length \(2\pi\).
-
-## Classification of functions
-
-Functions are classified as algebraic or transcendental. A function is said to be algebraic if its analytical expression \( y = f(x) \) involves only a finite number of operations such as addition, subtraction, multiplication, division, exponentiation to a rational [power](<../powers/>), and [root extraction](<../radicals/>). Algebraic functions can be further categorized based on the structure of their expressions:
-
-  * [Polynomial functions](<../polynomial-function/>) are defined by a [polynomial](<../polynomials/>) expression involving powers of \( x \) with constant coefficients.
-  * Rational functions are expressed as the [ratio of two polynomials](<../rational-equations/>).
-  * Irrational functions contain the variable \( x \) under a [root symbol](<../radicals/>), such as \( \sqrt{x} \).
+  * Crescente se \(f(x_1) \leq f(x_2).\)
+  * Estritamente crescente se \(f(x_1) < f(x_2).\)
+  * Decrescente se \(f(x_1) \geq f(x_2).\)
+  * Estritamente decrescente se \(f(x_1) > f(x_2).\)
+  * Monótona se satisfaz uma das condições acima em todo o seu domínio.
 
 
-Transcendental functions go beyond algebraic operations and include expressions that cannot be written using a finite combination of addition, subtraction, multiplication, division, and root extraction. Common examples are [exponential functions](<../exponential-function/>), [logarithmic functions](<../logarithmic-function/>), and [trigonometric functions](<../sine-function/>).
+## Funções periódicas
 
-## Domain of the main functions
+Uma função é chamada de periódica quando seus valores se repetem após um deslocamento horizontal fixo. Mais formalmente, se \(X \subseteq \mathbb{R}\) e \(T > 0\) é tal que \(x + T \in X\) sempre que \(x \in X\), uma função: \[f : X \to \mathbb{R} \] é periódica de período \(T\) quando \(T\) é o menor número positivo para o qual  
+\[f(x + T) = f(x) \] vale \(\forall \; x\) no domínio. Como ilustração simples, as funções [seno](<../sine-function/>) e [cosseno](<../cosine-function/>) são periódicas: ambas repetem todo o seu padrão após um intervalo de comprimento \(2\pi\).
 
-Below we will review the domains of the most common elementary functions. In practice, however, many functions encountered in real problems are considerably more intricate, and their domains cannot be identified at a glance. For all such situations in which the structure of the expression makes the analysis less immediate, we refer to [this method](<../determining-the-domain-of-a-function/>), which provides a systematic way to determine the domain of more complex functions.
+## Classificação das funções
+
+As funções são classificadas como algébricas ou transcendentes. Uma função é dita algébrica se sua expressão analítica \( y = f(x) \) envolve apenas um número finito de operações como adição, subtração, multiplicação, divisão, potenciação a um [expoente](<../powers/>) racional e [extração de raiz](<../radicals/>). As funções algébricas podem ser ainda categorizadas com base na estrutura de suas expressões:
+
+  * [Funções polinomiais](<../polynomial-function/>) são definidas por uma expressão [polinomial](<../polynomials/>) envolvendo potências de \( x \) com coeficientes constantes.
+  * Funções racionais são expressas como a [razão de dois polinômios](<../rational-equations/>).
+  * Funções irracionais contêm a variável \( x \) sob um [símbolo de raiz](<../radicals/>), como \( \sqrt{x} \).
 
 
-[Polynomial functions](<../polynomial-function/>) are defined by expressions of the form:
+As funções transcendentes vão além das operações algébricas e incluem expressões que não podem ser escritas usando uma combinação finita de adição, subtração, multiplicação, divisão e extração de raiz. Exemplos comuns são as [funções exponenciais](<../exponential-function/>), as [funções logarítmicas](<../logarithmic-function/>) e as [funções trigonométricas](<../sine-function/>).
+
+## Domínio das principais funções
+
+A seguir, revisaremos os domínios das funções elementares mais comuns. Na prática, porém, muitas funções encontradas em problemas reais são consideravelmente mais intricadas, e seus domínios não podem ser identificados de imediato. Para todas essas situações em que a estrutura da expressão torna a análise menos imediata, remetemos a [este método](<../determining-the-domain-of-a-function/>), que fornece uma maneira sistemática de determinar o domínio de funções mais complexas.
+
+
+As [funções polinomiais](<../polynomial-function/>) são definidas por expressões da forma:
 
 \[y = a_0 x^n + a_1 x^{n-1} + \dots + a_n \]
 
-where \( a_0, a_1, \dots, a_n \) are real coefficients and \( n \in \mathbb{N} \). The domain of a polynomial function is the entire set of real numbers, \( \mathbb{R} \), since it does not involve any operations that could restrict its definition. An example of a polynomial function is:
+onde \( a_0, a_1, \dots, a_n \) são coeficientes reais e \( n \in \mathbb{N} \). O domínio de uma função polinomial é todo o conjunto dos números reais, \( \mathbb{R} \), pois ela não envolve nenhuma operação que possa restringir sua definição. Um exemplo de função polinomial é:
 
 \[y = 2x^3 - 5x^2 + 3x - 1 \]
 
-This expression can be viewed as a linear combination of powers of \( x \), where each term \( a_i x^i \) has a real coefficient \( a_i \). Polynomial functions of this type are defined for every real number \( x \in \mathbb{R} \), since no operation in their form imposes any restriction on the domain.
+Essa expressão pode ser vista como uma combinação linear de potências de \( x \), em que cada termo \( a_i x^i \) tem um coeficiente real \( a_i \). Funções polinomiais desse tipo são definidas para todo número real \( x \in \mathbb{R} \), pois nenhuma operação em sua forma impõe qualquer restrição ao domínio.
 
 
-[Rational functions](<../rational-functions/>) are expressed in the form:
+As [funções racionais](<../rational-functions/>) são expressas na forma:
 
 \[y = \frac{N(x)}{D(x)} \]
 
-where \( N(x) \) and \( D(x) \) are polynomials. These functions are defined for all real numbers \( x \) such that \( D(x) \neq 0 \). The domain is therefore \( \mathbb{R} \) excluding the values that make the denominator zero. An example of a rational function is:
+onde \( N(x) \) e \( D(x) \) são polinômios. Essas funções são definidas para todos os números reais \( x \) tais que \( D(x) \neq 0 \). O domínio é, portanto, \( \mathbb{R} \) excluindo os valores que anulam o denominador. Um exemplo de função racional é:
 
 \[y = \frac{x^2 - 4}{x - 2} \]
 
-This expression represents the ratio of two polynomials and can be interpreted as a linear combination of powers of \( x \) in both the numerator and denominator. Rational functions of this type are defined for all real values of \( x \) except those that make the denominator equal to zero. In this example, the function is undefined at \( x = 2 \), since it would make the denominator vanish.
+Essa expressão representa a razão de dois polinômios e pode ser interpretada como uma combinação linear de potências de \( x \) tanto no numerador quanto no denominador. Funções racionais desse tipo são definidas para todos os valores reais de \( x \), exceto aqueles que tornam o denominador igual a zero. Neste exemplo, a função não está definida em \( x = 2 \), pois isso anularia o denominador.
 
 
-Irrational functions are expressions of the form:
+As funções irracionais são expressões da forma:
 
 \[y = \sqrt[n]{f(x)} \]
 
-The domain depends on the parity of the index \( n \). If \( n \) is even, the function is defined only when \( f(x) \geq 0 \), so the domain is:
+O domínio depende da paridade do índice \( n \). Se \( n \) é par, a função é definida apenas quando \( f(x) \geq 0 \), então o domínio é:
 
 \[{ x \in \mathbb{R} \mid f(x) \geq 0 } \]
 
-An example of an irrational function with an even index is:
+Um exemplo de função irracional com índice par é:
 
 \[y = \sqrt{x - 2} \]
 
-In this case, the expression under the radical must be non-negative, so the domain is given by \( x \ge 2 \). The function is therefore defined only for values of \( x \) that make the radicand \( x - 2 \) greater than or equal to zero. If \( n \) is odd, the function is defined for every value in the domain of \( f(x) \). An example with an odd index is:
+Nesse caso, a expressão sob o radical deve ser não negativa, então o domínio é dado por \( x \ge 2 \). A função é, portanto, definida apenas para valores de \( x \) que tornam o radicando \( x - 2 \) maior ou igual a zero. Se \( n \) é ímpar, a função é definida para todo valor no domínio de \( f(x) \). Um exemplo com índice ímpar é:
 
 \[y = \sqrt[3]{x - 2} \]
 
-Here, the cube root is defined for every real value of \( x \), since odd roots can also take negative arguments. Thus, the domain of the function is the entire set of real numbers, \( \mathbb{R} \).
+Aqui, a raiz cúbica é definida para todo valor real de \( x \), pois raízes de índice ímpar também podem ter argumentos negativos. Assim, o domínio da função é todo o conjunto dos números reais, \( \mathbb{R} \).
 
 
-[Logarithmic functions](<../logarithmic-function/>) are defined as:
+As [funções logarítmicas](<../logarithmic-function/>) são definidas como:
 
-\[y = \log_a{f(x)} \quad \text{with} \quad a > 0,\; a \ne 1 \]
+\[y = \log_a{f(x)} \quad \text{com} \quad a > 0,\; a \ne 1 \]
 
-They are defined only when the argument of the [logarithm](<../logarithms/>) is strictly positive. Therefore, their domain is:
+Elas são definidas apenas quando o argumento do [logaritmo](<../logarithms/>) é estritamente positivo. Portanto, seu domínio é:
 
 \[{x \in \mathbb{R} \mid f(x) > 0 } \]
 
-An example of a logarithmic function is:
+Um exemplo de função logarítmica é:
 
 \[y = \log_2(x - 1) \]
 
-This function is defined only when the argument of the logarithm, \( x - 1 \), is strictly positive. Therefore, the domain is \( x > 1 \). For any value of \( x \) less than or equal to 1, the expression becomes undefined because the [logarithm](<../logarithms/>) of a non-positive number does not exist in the real domain. Another example is:
+Essa função é definida apenas quando o argumento do logaritmo, \( x - 1 \), é estritamente positivo. Portanto, o domínio é \( x > 1 \). Para qualquer valor de \( x \) menor ou igual a 1, a expressão torna-se indefinida porque o [logaritmo](<../logarithms/>) de um número não positivo não existe no domínio real. Outro exemplo é:
 
 \[y = \ln(3x + 6) \]
 
-In this case, the argument \( 3x + 6 \) must also be positive, so the domain is \( x > -2 \). The same principle applies to all logarithmic functions: the argument of the logarithm must always be greater than zero for the function to be defined.
+Nesse caso, o argumento \( 3x + 6 \) também deve ser positivo, então o domínio é \( x > -2 \). O mesmo princípio se aplica a todas as funções logarítmicas: o argumento do logaritmo deve ser sempre maior que zero para que a função esteja definida.
 
 
-[Exponential functions](<../exponential-function/>) of the form:
+As [funções exponenciais](<../exponential-function/>) da forma:
 
-\[y = a^{f(x)} \quad \text{with} \quad a > 0,\; a \ne 1 \]
+\[y = a^{f(x)} \quad \text{com} \quad a > 0,\; a \ne 1 \]
 
-are defined for all values in the domain of \( f(x) \). An example of an exponential function is:
+são definidas para todos os valores no domínio de \( f(x) \). Um exemplo de função exponencial é:
 
 \[y = 2^x \]
 
-This function is defined for every real value of \( x \), since the base \( a = 2 \) is positive and different from 1. Its domain is therefore the entire set of real numbers, \( \mathbb{R} \), while the range is strictly positive, \( y > 0 \).
+Essa função é definida para todo valor real de \( x \), pois a base \( a = 2 \) é positiva e diferente de 1. Seu domínio é, portanto, todo o conjunto dos números reais, \( \mathbb{R} \), enquanto a imagem é estritamente positiva, \( y > 0 \).
 
 
-Exponential functions of the form:
+As funções exponenciais da forma:
 
 \[y = [f(x)]^{g(x)} \]
 
-are defined only when the base \( f(x) > 0 \), since real-valued exponentiation requires a positive base. Therefore, their domain is the intersection of:
+são definidas apenas quando a base \( f(x) > 0 \), pois a potenciação com valores reais exige uma base positiva. Portanto, seu domínio é a interseção de:
 
-\[\\{ x \in \mathbb{R} \mid f(x) > 0 \\} \, \cap \, \text{domain of } g(x) \]
+\[\\{ x \in \mathbb{R} \mid f(x) > 0 \\} \, \cap \, \text{domínio de } g(x) \]
 
 
-Exponential functions of the form:
+As funções exponenciais da forma:
 
 \[f(x)^{\alpha} \]
 
-where \( \alpha \in \mathbb{R} \setminus \mathbb{Q} \) are defined under the following conditions:
+onde \( \alpha \in \mathbb{R} \setminus \mathbb{Q} \) são definidas sob as seguintes condições:
 
-\[\\{ x \in \mathbb{R} \mid f(x) \geq 0 \\}, \quad \text{if } \alpha > 0 \] \[\\{ x \in \mathbb{R} \mid f(x) > 0 \\}, \quad \text{if } \alpha < 0 \]
+\[\\{ x \in \mathbb{R} \mid f(x) \geq 0 \\}, \quad \text{se } \alpha > 0 \] \[\\{ x \in \mathbb{R} \mid f(x) > 0 \\}, \quad \text{se } \alpha < 0 \]
 
-This ensures that the result of the expression remains within the set of real numbers.
+Isso garante que o resultado da expressão permaneça dentro do conjunto dos números reais.
 
 
-For trigonometric functions, the following domains apply:
+Para as funções trigonométricas, valem os seguintes domínios:
 
 \( y = \sin x, \quad y = \cos x \)  
-Domain: \( \mathbb{R} \)
+Domínio: \( \mathbb{R} \)
 
 \( y = \tan x \)  
-Domain: \( \mathbb{R} \setminus \left\lbrace \dfrac{\pi}{2} + k\pi \right\rbrace, \quad k \in \mathbb{Z} \)
+Domínio: \( \mathbb{R} \setminus \left\lbrace \dfrac{\pi}{2} + k\pi \right\rbrace, \quad k \in \mathbb{Z} \)
 
 \( y = \cot x \)  
-Domain: \( \mathbb{R} \setminus \left\lbrace k\pi \right\rbrace, \quad k \in \mathbb{Z} \)
+Domínio: \( \mathbb{R} \setminus \left\lbrace k\pi \right\rbrace, \quad k \in \mathbb{Z} \)
 
 \( y = \arcsin x, \quad y = \arccos x \)  
-Domain: \( [-1, 1] \)
+Domínio: \( [-1, 1] \)
 
 \( y = \arctan x, \quad y = \text{arccot}\,x \)  
-Domain: \( \mathbb{R} \)
+Domínio: \( \mathbb{R} \)
 
-> Understanding the domain of a function is a crucial step in solving equations, inequalities, and in [analyzing functions](<../analyzing-the-graphs-of-functions/>). In most cases, identifying the domain involves recognizing a few fundamental situations, summarized below.
+> Entender o domínio de uma função é um passo crucial para resolver equações, inequações e para [analisar funções](<../analyzing-the-graphs-of-functions/>). Na maioria dos casos, identificar o domínio envolve reconhecer algumas situações fundamentais, resumidas a seguir.
 
-## Operations between functions
+## Operações entre funções
 
-When two real functions are defined on the same domain, it is possible to combine them through the usual algebraic operations, obtaining new functions derived from the original ones. This generalizes the basic arithmetic of real numbers to the context of functions, where each operation is applied point by point for every value of \( x \) in the domain. In formal terms, if
+Quando duas funções reais estão definidas no mesmo domínio, é possível combiná-las por meio das operações algébricas usuais, obtendo novas funções derivadas das originais. Isso generaliza a aritmética básica dos números reais para o contexto das funções, em que cada operação é aplicada ponto a ponto para todo valor de \( x \) no domínio. Em termos formais, se
 
-\[f : X_1 \subseteq \mathbb{R} \to \mathbb{R} \quad \text{and} \quad g : X_2 \subseteq \mathbb{R} \to \mathbb{R} \]
+\[f : X_1 \subseteq \mathbb{R} \to \mathbb{R} \quad \text{e} \quad g : X_2 \subseteq \mathbb{R} \to \mathbb{R} \]
 
-are two functions, we define: \(X = X_1 \cap X_2\) as the common domain on which the following operations can be performed.
+são duas funções, definimos: \(X = X_1 \cap X_2\) como o domínio comum no qual as seguintes operações podem ser realizadas.
 
 
-The sum of two functions \( f \) and \( g \) is defined by:
+A soma de duas funções \( f \) e \( g \) é definida por:
 
 \[(f + g)(x) = f(x) + g(x) \]
 
-The resulting function assigns to each \( x \in X \) the sum of the corresponding values of \( f \) and \( g \).
+A função resultante associa a cada \( x \in X \) a soma dos valores correspondentes de \( f \) e \( g \).
 
 
-The difference of two functions is given by:
+A diferença de duas funções é dada por:
 
 \[(f - g)(x) = f(x) - g(x) \]
 
 
-The product of two functions is defined as:
+O produto de duas funções é definido como:
 
 \[(f \cdot g)(x) = f(x) \, g(x) \]
 
-The resulting function represents the pointwise multiplication of the two values.
+A função resultante representa a multiplicação ponto a ponto dos dois valores.
 
 
-The quotient of two functions is expressed by
+O quociente de duas funções é expresso por
 
 \[\left(\frac{f}{g}\right)(x) = \frac{f(x)}{g(x)} \]
 
-but it is defined only for those values of \( x \in X \) where \( g(x) \neq 0 \). The domain of this function is therefore obtained by excluding from \( X \) all points that make the denominator vanish.
+mas é definido apenas para os valores de \( x \in X \) em que \( g(x) \neq 0 \). O domínio dessa função é, portanto, obtido excluindo de \( X \) todos os pontos que anulam o denominador.
 
 
-The composition of two functions, written \( (g \circ f)(x) = g(f(x)) \), is another fundamental operation and is treated in detail on the dedicated page on [composite functions](<../composite-functions/>).
+A composição de duas funções, escrita \( (g \circ f)(x) = g(f(x)) \), é outra operação fundamental e é tratada em detalhe na página dedicada às [funções compostas](<../composite-functions/>).
 
-Concept
+Conceito

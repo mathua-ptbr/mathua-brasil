@@ -1,81 +1,81 @@
-> Content sourced from [Algebrica](https://algebrica.org/quadratic-equations-with-parameters/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/quadratic-equations-with-parameters/), CC BY-NC 4.0
 
-Concept
+Conceito
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, em que cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Easy
-
-0
-
-Requires
+Fácil
 
 0
 
-Enables
+Requer
 
-## Definition
+0
 
-[Quadratic equations](<../quadratic-equations/>) are usually introduced in their classical form, where all coefficients are fixed real numbers. The standard expression serves as the basic model for every second-degree equation: \[a x^{2} + b x + c = 0 \]
+Habilita
 
-The key ideas behind quadratic equations are closely linked to the geometry of the [parabola](<../parabola/>) and to the behaviour of the [discriminant](<../quadratic-formula/>). These elements determine how the graph bends, where its vertex lies, and whether the equation has two real solutions, a repeated solution, or a pair of [complex roots](<../quadratic-equations-with-complex-solutions/>).
+## Definição
+
+As [equações do 2º grau](<../quadratic-equations/>) costumam ser apresentadas em sua forma clássica, em que todos os coeficientes são números reais fixos. A expressão padrão serve como modelo básico para toda equação do segundo grau: \[a x^{2} + b x + c = 0 \]
+
+As ideias centrais por trás das equações do 2º grau estão intimamente ligadas à geometria da [parábola](<../parabola/>) e ao comportamento do [discriminante](<../quadratic-formula/>). Esses elementos determinam como o gráfico se curva, onde fica seu vértice e se a equação tem duas soluções reais, uma solução repetida ou um par de [raízes complexas](<../quadratic-equations-with-complex-solutions/>).
 
 ![](/diagrams/algebrica/quadratic-equations-params-6.png)
 
-In many situations, however, the coefficients are not constant but depend on an external quantity that we treat as a parameter. Instead of being fixed, the numbers \( a \), \( b \), and \( c \) become functions of a real parameter \( k \). A parametrised quadratic equation can therefore be written in the more general form:
+Em muitas situações, porém, os coeficientes não são constantes, mas dependem de uma quantidade externa que tratamos como parâmetro. Em vez de fixos, os números \( a \), \( b \) e \( c \) tornam-se funções de um parâmetro real \( k \). Uma equação do 2º grau parametrizada pode, portanto, ser escrita na forma mais geral:
 
 \[a(k)\,x^{2} + b(k)\,x + c(k) = 0 \] \[a(k) \ne 0 \]
 
-The condition \( a(k) \ne 0\) prevents the equation from collapsing into a [linear equation with parameters](<../linear-equations-with-parameters/>) when the parameter varies, ensuring that it retains the structure of a quadratic for all admissible values of \( k \).
+A condição \( a(k) \ne 0\) impede que a equação se reduza a uma [equação do 1º grau com parâmetros](<../linear-equations-with-parameters/>) quando o parâmetro varia, garantindo que ela mantenha a estrutura de uma equação do 2º grau para todos os valores admissíveis de \( k \).
 
-###### This page focuses on the quadratic case. For a broader discussion of parametric equations across different degrees, see [equations with parameters](<../equations-with-parameters/>).
+###### Esta página concentra-se no caso quadrático. Para uma discussão mais ampla sobre equações paramétricas de diferentes graus, veja [equações com parâmetros](<../equations-with-parameters/>).
 
-## The role of the discriminant
+## O papel do discriminante
 
-The discriminant allows to understand how the solutions of a quadratic equation behave. When the coefficients depend on a parameter, this idea remains the same, but the discriminant itself becomes a function of that parameter. Starting from the coefficients \( a(k) \), \( b(k) \), and \( c(k) \), we obtain:
+O discriminante permite compreender como as soluções de uma equação do 2º grau se comportam. Quando os coeficientes dependem de um parâmetro, essa ideia permanece a mesma, mas o próprio discriminante torna-se uma função desse parâmetro. Partindo dos coeficientes \( a(k) \), \( b(k) \) e \( c(k) \), obtemos:
 
 \[\Delta(k) = b(k)^{2} - 4\,a(k)\,c(k) \]
 
-Once written in this form, the discriminant gives a picture of what happens to the roots for each value of \( k \). Its sign tells us everything we need:
+Uma vez escrito dessa forma, o discriminante oferece um panorama do que acontece com as raízes para cada valor de \( k \). Seu sinal nos diz tudo o que precisamos:
 
-  * When \( \Delta(k) > 0 \), the equation has two distinct real solutions.
-  * When \( \Delta(k) = 0 \), the equation has one real solution that appears as a double root.
-  * When \( \Delta(k) < 0 \), the equation has two [complex conjugate solutions](<../quadratic-equations-with-complex-solutions/>).
+  * Quando \( \Delta(k) > 0 \), a equação tem duas soluções reais distintas.
+  * Quando \( \Delta(k) = 0 \), a equação tem uma solução real que aparece como raiz dupla.
+  * Quando \( \Delta(k) < 0 \), a equação tem duas [soluções complexas conjugadas](<../quadratic-equations-with-complex-solutions/>).
 
 
-## Example 1
+## Exemplo 1
 
-Let us begin with a very simple case and look at the quadratic equation: \[x^{2} + kx + 1 = 0 \]
+Vamos começar com um caso bem simples e observar a equação do 2º grau: \[x^{2} + kx + 1 = 0 \]
 
-This example is useful because each coefficient depends on the parameter \( k \) in a straightforward way:
+Este exemplo é útil porque cada coeficiente depende do parâmetro \( k \) de maneira direta:
 
 \[a(k) = 1 \qquad b(k) = k \qquad c(k) = 1 \]
 
-Before analysing the roots, it is useful to recall how the discriminant is defined in the general case. For a quadratic equation in the standard form the discriminant is:
+Antes de analisar as raízes, é útil recordar como o discriminante é definido no caso geral. Para uma equação do 2º grau na forma padrão, o discriminante é:
 
 \[\Delta = b^{2} - 4ac \]
 
-and its sign determines the nature of the solutions. We now examine how the discriminant changes when the coefficients depend on the parameter \(k\). By substituting \( a(k) \), \( b(k) \), and \( c(k) \) into the same formula, we obtain:
+e seu sinal determina a natureza das soluções. Examinamos agora como o discriminante muda quando os coeficientes dependem do parâmetro \(k\). Substituindo \( a(k) \), \( b(k) \) e \( c(k) \) na mesma fórmula, obtemos:
 
 \[\Delta(k) = b(k)^{2} - 4\,a(k)\,c(k) \]
 
-The expression simplifies to:
+A expressão se simplifica para:
 
 \[\Delta(k) = k^{2} - 4 \]
 
-To understand when real solutions exist, we study the [quadratic inequality](<../quadratic-inequalities/>):
+Para entender quando existem soluções reais, estudamos a [inequação do 2º grau](<../quadratic-inequalities/>):
 
 \[k^{2} - 4 \ge 0 \]
 
-Solving it yields two separate intervals:
+Resolvendo-a, obtemos dois intervalos separados:
 
-\[k \le -2 \quad\text{or}\quad k \ge 2 \]
+\[k \le -2 \quad\text{ou}\quad k \ge 2 \]
 
-For these values of the parameter, the discriminant is positive and the quadratic has two distinct real roots. At the boundary points \( k = \pm 2 \), the discriminant becomes zero and the equation collapses to a single repeated solution. When:
+Para esses valores do parâmetro, o discriminante é positivo e a equação do 2º grau tem duas raízes reais distintas. Nos pontos de fronteira \( k = \pm 2 \), o discriminante se anula e a equação se reduz a uma única solução repetida. Quando:
 
 \[-2 < k < 2 \]
 
-the discriminant is negative, and the equation no longer has real roots. Instead, it produces a pair of complex conjugate solutions. The following table summarises the [sign analysis](<../sign-analysis-in-inequalities/>) of the expressions \(k - 2\), \(k + 2\), and their product, highlighting how the sign changes across the three intervals determined by the critical points \(k = -2\) and (k = 2).
+o discriminante é negativo, e a equação deixa de ter raízes reais. Em vez disso, ela produz um par de soluções complexas conjugadas. A tabela a seguir resume a [análise de sinais](<../sign-analysis-in-inequalities/>) das expressões \(k - 2\), \(k + 2\) e de seu produto, destacando como o sinal muda nos três intervalos determinados pelos pontos críticos \(k = -2\) e (k = 2).
 
 | | \[-2 \]| \[2 \]  
 ---|---|---|---  
@@ -84,103 +84,103 @@ the discriminant is negative, and the equation no longer has real roots. Instead
 \( (k - 2)(k + 2) > 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
   
 
-Whenever the roots turn out to be real, it is useful to have an explicit expression for them.  
-By applying the quadratic formula to this particular family, the two real solutions can be written in closed form as
+Sempre que as raízes forem reais, é útil ter uma expressão explícita para elas.  
+Aplicando a fórmula de Bhaskara a esta família particular, as duas soluções reais podem ser escritas na forma fechada como
 
 \[x = \frac{-k \pm \sqrt{k^{2} - 4}}{2} \]
 
-This expression shows directly how each root depends on the parameter \(k\) and makes it possible to study how the solutions move along the real line as \(k\) varies.
+Essa expressão mostra diretamente como cada raiz depende do parâmetro \(k\) e permite estudar como as soluções se deslocam ao longo da reta real à medida que \(k\) varia.
 
-From the analysis above, the final outcomes are:
+A partir da análise acima, os resultados finais são:
 
-  * If \( k < -2 \) or \( k > 2 \), the equation has two real and distinct solutions.
-  * If \( k = \pm 2 \), there is one real double solution.
-  * If \( -2 < k < 2 \), the equation has two complex conjugate solutions.
+  * Se \( k < -2 \) ou \( k > 2 \), a equação tem duas soluções reais e distintas.
+  * Se \( k = \pm 2 \), há uma solução real dupla.
+  * Se \( -2 < k < 2 \), a equação tem duas soluções complexas conjugadas.
 
 
-## Geometric interpretation of parameter changes
+## Interpretação geométrica das mudanças no parâmetro
 
-Making reference to the quadratic equation used in example 1, it is also helpful to look at how the graph of the corresponding parabola changes as the parameter \(k\) varies. To each value of \(k\) we can associate the [parabola](<../parabola/>):
+Fazendo referência à equação do 2º grau usada no exemplo 1, também é útil observar como o gráfico da parábola correspondente muda à medida que o parâmetro \(k\) varia. A cada valor de \(k\) podemos associar a [parábola](<../parabola/>):
 
 \[y = x^{2} + kx + 1 \]
 
-so analysing the roots is equivalent to studying where this curve intersects the x-axis. As the parameter moves, the entire family of parabolas shifts in a smooth and predictable way. One way to describe this evolution is to examine what happens in three key regimes of the parameter.
+de modo que analisar as raízes equivale a estudar onde essa curva intersecta o eixo x. À medida que o parâmetro varia, toda a família de parábolas se desloca de maneira suave e previsível. Uma forma de descrever essa evolução é examinar o que acontece em três regimes-chave do parâmetro.
 
 
-When \(|k|\) becomes very large (\(k \to +\infty\) or \(k \to -\infty\)), the linear term \(kx\) dominates the expression and the two roots separate widely. A simple [asymptotic](<../asymptotes/>) argument shows that one root tends to 0, while the other behaves approximately like \(-k\). Geometrically, this means that the intersection points move far apart: one stays close to the origin, while the other drifts further and further along the negative axis. The parabola becomes increasingly tilted in appearance.
+Quando \(|k|\) se torna muito grande (\(k \to +\infty\) ou \(k \to -\infty\)), o termo linear \(kx\) domina a expressão e as duas raízes se separam amplamente. Um argumento [assintótico](<../asymptotes/>) simples mostra que uma raiz tende a 0, enquanto a outra se comporta aproximadamente como \(-k\). Geometricamente, isso significa que os pontos de interseção se afastam: um permanece próximo da origem, enquanto o outro se desloca cada vez mais ao longo do eixo negativo. A parábola torna-se cada vez mais inclinada em aparência.
 
 
-At the critical values \(k = \pm 2\), the discriminant becomes zero. This corresponds to the moment when the parabola touches the x-axis at exactly one point. In these cases the graph has a single point of tangency, the equation has one repeated root, and the vertex lies precisely on the axis.
+Nos valores críticos \(k = \pm 2\), o discriminante se anula. Isso corresponde ao momento em que a parábola toca o eixo x em exatamente um ponto. Nesses casos, o gráfico tem um único ponto de tangência, a equação tem uma raiz repetida e o vértice está precisamente sobre o eixo.
 
 
-Within the interval \(-2 < k < 2\), the discriminant is negative, so the equation has no real solutions. From a geometric perspective, this means that the parabola does not intersect the x-axis at all. Because the leading coefficient is positive, the parabola always opens upward, and in this parameter region the vertex lies strictly above the x-axis. As a result, the entire curve stays on one side of the axis, reflecting the fact that the solutions move into the complex plane.
+No intervalo \(-2 < k < 2\), o discriminante é negativo, então a equação não tem soluções reais. Do ponto de vista geométrico, isso significa que a parábola não intersecta o eixo x. Como o coeficiente principal é positivo, a parábola sempre abre para cima e, nessa região do parâmetro, o vértice está estritamente acima do eixo x. Como resultado, toda a curva permanece de um lado do eixo, refletindo o fato de que as soluções passam para o plano complexo.
 
-## Example 2
+## Exemplo 2
 
-Let us now consider a slightly more elaborate example than the previous one. We look at the parameter-dependent quadratic equation:
+Consideremos agora um exemplo um pouco mais elaborado que o anterior. Observamos a equação do 2º grau dependente do parâmetro:
 
 \[(a + 2)x^{2} + (3a - 1)x + (a - 4) = 0 a \neq -2 \]
 
-where the condition \(a \neq -2\) ensures that the coefficient of \(x^{2}\) does not vanish, so the expression remains a genuine quadratic equation for every admissible value of the parameter. Our goal is to determine for which values of \(a\) the equation admits two distinct real solutions. As usual, this depends on the sign of the [discriminant](<../quadratic-formula/>). To avoid confusion with the parameter \(a\), we denote the coefficients of the present quadratic by \(A\), \(B\), \(C\), so that the general formula reads:
+em que a condição \(a \neq -2\) garante que o coeficiente de \(x^{2}\) não se anule, de modo que a expressão permaneça uma equação do 2º grau genuína para todo valor admissível do parâmetro. Nosso objetivo é determinar para quais valores de \(a\) a equação admite duas soluções reais distintas. Como de costume, isso depende do sinal do [discriminante](<../quadratic-formula/>). Para evitar confusão com o parâmetro \(a\), denotamos os coeficientes da presente equação do 2º grau por \(A\), \(B\), \(C\), de modo que a fórmula geral fica:
 
 \[\Delta = B^{2} - 4AC \]
 
-We substitute the coefficients of the present quadratic equation and obtain:
+Substituímos os coeficientes da presente equação do 2º grau e obtemos:
 
 \[\Delta(a) = (3a - 1)^{2} - 4(a + 2)(a - 4) \]
 
 
-Expanding the two parts with only the essential intermediate steps, we first compute the square:
+Expandindo as duas partes com apenas os passos intermediários essenciais, calculamos primeiro o quadrado:
 
 \[(3a - 1)^{2} = 9a^{2} - 6a + 1 \]
 
-Then the product involving the quadratic and constant coefficients:
+Em seguida, o produto envolvendo os coeficientes quadrático e constante:
 
 \[(a + 2)(a - 4) = a^{2} - 2a - 8 \]
 
-Inserting these expressions back into the discriminant and collecting like terms leads to the simplified form
+Inserindo essas expressões de volta no discriminante e reduzindo os termos semelhantes, chegamos à forma simplificada
 
 \[\Delta(a) = 5a^{2} + 2a + 33 \]
 
 
-This is a quadratic function of \(a\) with positive leading coefficient. To understand whether it can ever be zero or negative, we examine its discriminant:
+Esta é uma função quadrática de \(a\) com coeficiente principal positivo. Para entender se ela pode algum dia ser zero ou negativa, examinamos seu discriminante:
 
 \[2^{2} - 4 \cdot 5 \cdot 33 = 4 - 660 < 0 \]
 
-Since this value is negative, the parabola associated with (5a^{2} + 2a + 33) never intersects the horizontal axis: it remains strictly positive for all real values of \(a\). Therefore:
+Como esse valor é negativo, a parábola associada a (5a^{2} + 2a + 33) nunca intersecta o eixo horizontal: ela permanece estritamente positiva para todos os valores reais de \(a\). Portanto:
 
 \[\Delta(a) > 0 \quad \forall a \in \mathbb{R} \]
 
-The equation has two real and distinct solutions for every real value of the parameter \(a\), except for \(a = -2\), which must be excluded because it would make the coefficient of \(x^{2}\) vanish and reduce the expression to a first-degree equation.
+A equação tem duas soluções reais e distintas para todo valor real do parâmetro \(a\), exceto \(a = -2\), que deve ser excluído porque faria o coeficiente de \(x^{2}\) se anular e reduziria a expressão a uma equação do 1º grau.
 
-## Example 3
+## Exemplo 3
 
-Consider the parameter-dependent quadratic equation:
+Considere a equação do 2º grau dependente do parâmetro:
 
 \[x^{2} - (a - 4)x + (a^{2} - a) = 0 \]
 
-where \(a\) is a real parameter. We want to determine the values of \(a\) for which the product of the two solutions is strictly less than 2. For a general quadratic equation of the form:
+em que \(a\) é um parâmetro real. Queremos determinar os valores de \(a\) para os quais o produto das duas soluções é estritamente menor que 2. Para uma equação do 2º grau geral da forma:
 
 \[x^{2} + bx + c = 0 \]
 
-the product of the solutions satisfies the identity \(x_{1}x_{2} = c\).
+o produto das soluções satisfaz a identidade \(x_{1}x_{2} = c\).
 
-###### This identity follows from the [factorised form](<../factoring-quadratic-equations/>) of a monic quadratic, where \(x^{2} + bx + c = (x - x_{1})(x - x_{2})\). By expanding the product, the constant term appears as \(x_{1}x_{2}\), which explains why the product of the solutions is equal to \(c\).
+###### Essa identidade decorre da [forma fatorada](<../factoring-quadratic-equations/>) de uma equação do 2º grau mônica, em que \(x^{2} + bx + c = (x - x_{1})(x - x_{2})\). Ao expandir o produto, o termo constante aparece como \(x_{1}x_{2}\), o que explica por que o produto das soluções é igual a \(c\).
 
 
-In this case the constant term is \(c = a^{2} - a\), and requiring the product of the two solutions to be less than 2 translates into the inequality:
+Neste caso, o termo constante é \(c = a^{2} - a\), e exigir que o produto das duas soluções seja menor que 2 se traduz na inequação:
 
 \[a^{2} - a < 2 \]
 
-Bringing all the terms to the left gives the inequality:
+Passando todos os termos para o lado esquerdo, obtemos a inequação:
 
 \[a^{2} - a - 2 < 0 \]
 
-The quadratic [polynomial](<../polynomials/>) on the left factors as
+O [polinômio](<../polynomials/>) do 2º grau à esquerda se fatora como
 
 \[a^{2} - a - 2 = (a - 2)(a + 1) \]
 
-The critical points are therefore (a = -1) and (a = 2). To determine where the expression is negative, we analyse the signs of the two factors.
+Os pontos críticos são, portanto, (a = -1) e (a = 2). Para determinar onde a expressão é negativa, analisamos os sinais dos dois fatores.
 
 | | \[-1\]| \[2\]  
 ---|---|---|---  
@@ -189,8 +189,8 @@ The critical points are therefore (a = -1) and (a = 2). To determine where the e
 \( (a - 2)(a + 1) < 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
   
 
-The sign chart shows that \((a - 2)(a + 1) < 0\) when the parameter lies between the two roots:
+O quadro de sinais mostra que \((a - 2)(a + 1) < 0\) quando o parâmetro está entre as duas raízes:
 
 \[-1 < a < 2 \]
 
-The product of the solutions satisfies \(x_{1}x_{2} < 2\) if and only if \(-1 < a < 2.\)
+O produto das soluções satisfaz \(x_{1}x_{2} < 2\) se e somente se \(-1 < a < 2.\)

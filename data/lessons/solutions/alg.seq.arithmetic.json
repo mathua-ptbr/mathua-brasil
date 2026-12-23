@@ -1,15 +1,15 @@
 {
   "concept": "alg.seq.arithmetic",
-  "setup": "The sequence is arithmetic and you want term [[n]].",
+  "setup": "A sequência é aritmética e você quer o termo [[n]].",
   "steps": [
     {
       "fact": "d",
-      "say": "An arithmetic sequence moves by a constant amount each step, so the n-th term is the first term plus that amount taken [[nm1]] times — the n−1 is there because term 1 already used none of them."
+      "say": "Uma progressão aritmética avança uma quantidade constante a cada passo, então o n-ésimo termo é o primeiro termo mais essa quantidade tomada [[nm1]] vezes — o n−1 está aí porque o termo 1 já não usou nenhuma delas."
     },
     {
       "fact": "an",
-      "say": "That gives [[a1]] + ([[nm1]])([[d]]) = [[an]]."
+      "say": "Isso dá [[a1]] + ([[nm1]])([[d]]) = [[an]]."
     }
   ],
-  "answer": "So a([[n]]) = [[an]]."
+  "answer": "Então a([[n]]) = [[an]]."
 }

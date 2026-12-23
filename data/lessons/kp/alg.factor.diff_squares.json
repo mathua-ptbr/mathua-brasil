@@ -1,29 +1,29 @@
 [
   {
-    "label": "Difference of squares",
-    "section": "Difference of Squares",
+    "label": "Diferença de quadrados",
+    "section": "Diferença de Quadrados",
     "subgoals": [
-      "Recognize a difference of squares",
-      "Write both square roots",
-      "Factor into the two binomials"
+      "Reconhecer uma diferença de quadrados",
+      "Escrever as duas raízes quadradas",
+      "Fatorar nos dois binômios"
     ]
   },
   {
-    "label": "Perfect square trinomials",
-    "section": "Perfect Square Trinomials",
+    "label": "Trinômios quadrados perfeitos",
+    "section": "Trinômios Quadrados Perfeitos",
     "subgoals": [
-      "Recognize the pattern",
-      "Write the squared binomial",
-      "Verify the middle term"
+      "Reconhecer o padrão",
+      "Escrever o binômio ao quadrado",
+      "Verificar o termo do meio"
     ]
   },
   {
-    "label": "Factoring in stages",
-    "section": "Factoring in Stages",
+    "label": "Fatoração em etapas",
+    "section": "Fatoração em Etapas",
     "subgoals": [
-      "Factor out the GCF first",
-      "Apply difference of squares",
-      "Factor completely"
+      "Colocar o MDC em evidência primeiro",
+      "Aplicar a diferença de quadrados",
+      "Fatorar completamente"
     ]
   }
 ]

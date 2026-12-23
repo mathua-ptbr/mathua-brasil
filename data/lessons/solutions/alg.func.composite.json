@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.composite",
-  "setup": "f(x) = [[a]]x and g(x) = x + [[b]], and you want f(g([[x]])).",
+  "setup": "f(x) = [[a]]x e g(x) = x + [[b]], e você quer calcular f(g([[x]])).",
   "steps": [
     {
       "fact": "gx",
-      "say": "A composite is read inside out: g([[x]]) first, and its result becomes the input to f."
+      "say": "Uma função composta é lida de dentro para fora: primeiro g([[x]]), e seu resultado se torna a entrada de f."
     },
     {
       "fact": "y",
-      "say": "g([[x]]) = [[gx]], so f is applied to [[gx]]: [[a]] × [[gx]] = [[y]]."
+      "say": "g([[x]]) = [[gx]], então f é aplicada a [[gx]]: [[a]] × [[gx]] = [[y]]."
     }
   ],
-  "answer": "So f(g([[x]])) = [[y]]."
+  "answer": "Portanto, f(g([[x]])) = [[y]]."
 }

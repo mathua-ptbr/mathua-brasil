@@ -1,23 +1,23 @@
-# Zeros and multiplicity
+# Zeros e multiplicidade
 
-The multiplicity of a zero is the exponent of its factor. It controls how the graph meets the axis at that zero.
+A multiplicidade de um zero é o expoente do seu fator. Ela controla como o gráfico encontra o eixo nesse zero.
 
-## Multiplicity from factors
+## Multiplicidade a partir dos fatores
 
-If \((x-r)^m\) is a factor, then \(r\) is a zero of multiplicity \(m\). A factor with exponent 1 gives a simple zero.
+Se \((x-r)^m\) é um fator, então \(r\) é um zero de multiplicidade \(m\). Um fator com expoente 1 dá um zero simples.
 
-An even multiplicity makes the graph touch the axis and turn around. An odd multiplicity makes it cross.
+Uma multiplicidade par faz o gráfico tocar o eixo e virar. Uma multiplicidade ímpar faz o gráfico cruzar.
 
-## Degree from multiplicity
+## Grau a partir da multiplicidade
 
-The degree of a factored polynomial is the sum of its multiplicities. A factor \((x-2)^3\) contributes 3 to the degree.
+O grau de um polinômio fatorado é a soma das suas multiplicidades. Um fator \((x-2)^3\) contribui com 3 para o grau.
 
-Multiplying by a constant does not change the degree. Only the exponents of the variable factors matter.
+Multiplicar por uma constante não altera o grau. Apenas os expoentes dos fatores com a variável importam.
 
-## Distinct zeros
+## Zeros distintos
 
-Distinct zeros are the different values of \(r\), not the exponents. A polynomial with factors \((x-1)^2(x+2)^3\) has two distinct zeros.
+Zeros distintos são os diferentes valores de \(r\), não os expoentes. Um polinômio com fatores \((x-1)^2(x+2)^3\) tem dois zeros distintos.
 
-The graph can cross or touch the axis at each distinct zero, but the number of distinct zeros counts each location once.
+O gráfico pode cruzar ou tocar o eixo em cada zero distinto, mas o número de zeros distintos conta cada local uma única vez.
 
-Multiplicity also affects the shape near the zero: a higher odd multiplicity looks flatter before crossing, and a higher even multiplicity looks flatter before turning.
+A multiplicidade também afeta a forma perto do zero: uma multiplicidade ímpar maior parece mais achatada antes de cruzar, e uma multiplicidade par maior parece mais achatada antes de virar.

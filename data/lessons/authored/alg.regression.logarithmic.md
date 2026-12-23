@@ -1,27 +1,27 @@
-# Logarithmic regression
+# Regressão logarítmica
 
-Logarithmic regression fits a model \(y = a + b \ln x\) to data that grow quickly at first and then level off. The output is linear in the logarithm of the input, so a plot against \(\ln x\) is a straight line.
+A regressão logarítmica ajusta um modelo \(y = a + b \ln x\) a dados que crescem rapidamente no início e depois se estabilizam. A saída é linear no logaritmo da entrada, então um gráfico em função de \(\ln x\) é uma reta.
 
-## The coefficient of the logarithm
+## O coeficiente do logaritmo
 
-The coefficient \(b\) is the change in \(y\) for each one-unit increase in \(\ln x\). A positive \(b\) means the output still grows, but more and more slowly.
+O coeficiente \(b\) é a variação de \(y\) para cada aumento de uma unidade em \(\ln x\). Um \(b\) positivo significa que a saída ainda cresce, mas cada vez mais devagar.
 
-If \(x\) is multiplied by \(e\), then \(\ln x\) increases by one, so the fitted value increases by \(b\). That is the natural unit for this model.
+Se \(x\) é multiplicado por \(e\), então \(\ln x\) aumenta em uma unidade, de modo que o valor ajustado aumenta em \(b\). Essa é a unidade natural para esse modelo.
 
-For the points \((1, 2)\), \((e, 5)\) and \((e^2, 8)\), the values rise by 3 for each unit of \(\ln x\). The coefficient is \(b = 3\).
+Para os pontos \((1, 2)\), \((e, 5)\) e \((e^2, 8)\), os valores sobem 3 para cada unidade de \(\ln x\). O coeficiente é \(b = 3\).
 
-## The intercept
+## O intercepto
 
-The intercept \(a\) is the fitted value when \(\ln x = 0\), which happens at \(x = 1\). It is not the value at \(x = 0\), because the logarithm is undefined there.
+O intercepto \(a\) é o valor ajustado quando \(\ln x = 0\), o que acontece em \(x = 1\). Ele não é o valor em \(x = 0\), porque o logaritmo não está definido nesse ponto.
 
-The intercept sets the height of the curve. Changing \(a\) shifts the whole fitted line up or down without changing its slope.
+O intercepto determina a altura da curva. Alterar \(a\) desloca toda a reta ajustada para cima ou para baixo sem mudar sua inclinação.
 
-In the example, the point at \(x = 1\) has \(y = 2\), so \(a = 2\). The model is \(y = 2 + 3 \ln x\).
+No exemplo, o ponto em \(x = 1\) tem \(y = 2\), então \(a = 2\). O modelo é \(y = 2 + 3 \ln x\).
 
-## A predicted value
+## Um valor previsto
 
-Prediction substitutes the new input into the logarithm and then applies the linear rule. For an input of the form \(e^{k}\), the logarithm is simply \(k\).
+A previsão substitui a nova entrada no logaritmo e depois aplica a regra linear. Para uma entrada da forma \(e^{k}\), o logaritmo é simplesmente \(k\).
 
-For \(y = 2 + 3 \ln x\), the prediction at \(x = e^{3}\) is \(2 + 3 \times 3 = 11\). At \(x = e\) it is 5, which matches the second data point.
+Para \(y = 2 + 3 \ln x\), a previsão em \(x = e^{3}\) é \(2 + 3 \times 3 = 11\). Em \(x = e\) é 5, o que corresponde ao segundo ponto dos dados.
 
-The model is defined only for positive inputs. A logarithmic regression therefore cannot describe a trend through zero or through negative values, and that restriction belongs to the model rather than to the fitting procedure.
+O modelo está definido apenas para entradas positivas. Uma regressão logarítmica, portanto, não pode descrever uma tendência que passe por zero ou por valores negativos, e essa restrição pertence ao modelo, e não ao procedimento de ajuste.

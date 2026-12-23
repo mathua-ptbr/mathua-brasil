@@ -1,21 +1,21 @@
-# Direct and inverse variation
+# Variação direta e inversa
 
-Variation describes a relationship of the form \(y=kx\) or \(y=k/x\), where \(k\) is a fixed constant. One data pair determines \(k\), and then the relationship answers any other question.
+A variação descreve uma relação da forma \(y=kx\) ou \(y=k/x\), em que \(k\) é uma constante fixa. Um par de dados determina \(k\), e então a relação responde a qualquer outra pergunta.
 
-## Find the constant
+## Encontre a constante
 
-For direct variation, \(y=kx\), so \(k=y/x\). For inverse variation, \(xy=k\), so \(k=xy\).
+Na variação direta, \(y=kx\), logo \(k=y/x\). Na variação inversa, \(xy=k\), logo \(k=xy\).
 
-The constant has units and a meaning, but the arithmetic is just division or multiplication of the given pair. Keep the pair together: the \(x\) that goes with a \(y\) is the one that determines \(k\).
+A constante tem unidades e um significado, mas a aritmética é apenas a divisão ou a multiplicação do par dado. Mantenha o par junto: o \(x\) que acompanha um \(y\) é o que determina \(k\).
 
-## Apply it to the new value
+## Aplique ao novo valor
 
-With \(k\) known, substitute the new \(x\). Direct variation multiplies: \(y=kx\). Inverse variation divides: \(y=k/x\).
+Com \(k\) conhecido, substitua o novo \(x\). A variação direta multiplica: \(y=kx\). A variação inversa divide: \(y=k/x\).
 
-The two formulas are not interchangeable. Using the direct formula on inverse data gives an answer that grows when it should shrink.
+As duas fórmulas não são intercambiáveis. Usar a fórmula da variação direta em dados de variação inversa dá uma resposta que cresce quando deveria diminuir.
 
-## Two different relationships
+## Duas relações diferentes
 
-In direct variation, doubling \(x\) doubles \(y\), and the graph is a line through the origin. In inverse variation, doubling \(x\) halves \(y\), and the graph is a hyperbola.
+Na variação direta, dobrar \(x\) dobra \(y\), e o gráfico é uma reta que passa pela origem. Na variação inversa, dobrar \(x\) reduz \(y\) à metade, e o gráfico é uma hipérbole.
 
-The constant is the product \(xy\) in the inverse case and the ratio \(y/x\) in the direct case. Checking that the given pair and the answer pair share the same constant is the fastest verification.
+A constante é o produto \(xy\) no caso inverso e a razão \(y/x\) no caso direto. Verificar que o par dado e o par da resposta compartilham a mesma constante é a verificação mais rápida.

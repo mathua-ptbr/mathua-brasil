@@ -1,29 +1,29 @@
 [
   {
-    "label": "The leading coefficient",
-    "section": "The leading coefficient",
+    "label": "O coeficiente principal",
+    "section": "O coeficiente principal",
     "subgoals": [
-      "Set up the normal equations for a parabola",
-      "Solve for the squared term coefficient",
-      "Read the direction of opening from its sign"
+      "Montar as equações normais para uma parábola",
+      "Resolver para o coeficiente do termo quadrático",
+      "Ler a direção da abertura a partir do seu sinal"
     ]
   },
   {
-    "label": "The constant term",
-    "section": "The constant term",
+    "label": "O termo constante",
+    "section": "O termo constante",
     "subgoals": [
-      "Read the fitted value at x equals zero",
-      "Use a data point on the y-axis when present",
-      "Separate the intercept from the vertex"
+      "Ler o valor ajustado quando x é igual a zero",
+      "Usar um ponto de dados sobre o eixo y quando houver",
+      "Separar a interseção com o eixo y do vértice"
     ]
   },
   {
-    "label": "A predicted value",
-    "section": "A predicted value",
+    "label": "Um valor previsto",
+    "section": "Um valor previsto",
     "subgoals": [
-      "Substitute the input into the fitted parabola",
-      "Square before multiplying by the leading coefficient",
-      "Keep extrapolation distinct from interpolation"
+      "Substituir a entrada na parábola ajustada",
+      "Elevar ao quadrado antes de multiplicar pelo coeficiente principal",
+      "Manter a extrapolação distinta da interpolação"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.variation",
-  "setup": "\\(y\\) varies [[kind]] as \\(x\\), and \\(y = [[y1]]\\) when \\(x = [[x1]]\\).",
+  "setup": "\\(y\\) varia [[kind]] com \\(x\\), e \\(y = [[y1]]\\) quando \\(x = [[x1]]\\).",
   "steps": [
     {
       "fact": "constant",
-      "say": "The constant of variation is [[constant]]."
+      "say": "A constante de variação é [[constant]]."
     },
     {
       "fact": "value",
-      "say": "At \\(x = [[x2]]\\), the value is \\(y = [[value]]\\)."
+      "say": "Em \\(x = [[x2]]\\), o valor é \\(y = [[value]]\\)."
     }
   ],
-  "answer": "So \\(y = [[value]]\\) when \\(x = [[x2]]\\)."
+  "answer": "Portanto, \\(y = [[value]]\\) quando \\(x = [[x2]]\\)."
 }

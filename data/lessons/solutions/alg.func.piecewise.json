@@ -1,15 +1,15 @@
 {
   "concept": "alg.func.piecewise",
-  "setup": "The rule uses 2x + 1 when the input is less than 0 and 3x − 2 when the input is 0 or more; here the input is [[x0]].",
+  "setup": "A lei de formação usa 2x + 1 quando a entrada é menor que 0 e 3x − 2 quando a entrada é 0 ou mais; aqui a entrada é [[x0]].",
   "steps": [
     {
       "fact": "x0",
-      "say": "Compare the input [[x0]] with the boundary 0 to choose the branch."
+      "say": "Compare a entrada [[x0]] com o valor de fronteira 0 para escolher o ramo."
     },
     {
       "fact": "answer",
-      "say": "Substituting [[x0]] into the chosen branch gives [[answer]]."
+      "say": "Substituindo [[x0]] no ramo escolhido, obtemos [[answer]]."
     }
   ],
-  "answer": "So f([[x0]]) = [[answer]]."
+  "answer": "Portanto, f([[x0]]) = [[answer]]."
 }
