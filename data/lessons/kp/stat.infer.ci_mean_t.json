@@ -1,16 +1,16 @@
 [
   {
-    "label": "Why t replaces z",
-    "section": "Why t replaces z",
+    "label": "Por que t substitui z",
+    "section": "Por que t substitui z",
     "subgoals": [
-      "Estimate the standard error with s",
-      "Count n minus one degrees of freedom",
-      "Explain the heavier tails"
+      "Estimar o erro padrão com s",
+      "Contar n menos um graus de liberdade",
+      "Explicar as caudas mais pesadas"
     ],
     "visual": {
       "type": "stat.inference",
-      "title": "The t interval has heavier tails",
-      "caption": "With a small sample the standard error is estimated by s. The t distribution has heavier tails than the normal, so the same confidence level needs a larger critical value and gives a wider interval.",
+      "title": "O intervalo t tem caudas mais pesadas",
+      "caption": "Com uma amostra pequena, o erro padrão é estimado por s. A distribuição t tem caudas mais pesadas que a normal, então o mesmo nível de confiança exige um valor crítico maior e fornece um intervalo mais amplo.",
       "params": {
         "dist": "t",
         "df": 9,
@@ -19,33 +19,33 @@
         "observed": 2.262
       },
       "predict": {
-        "question": "Why is a 95 percent t interval wider than a 95 percent z interval?",
+        "question": "Por que um intervalo t de 95 por cento é mais amplo que um intervalo z de 95 por cento?",
         "options": [
-          "The t critical value is larger",
-          "The t interval uses a smaller confidence level",
-          "The t statistic is always negative"
+          "O valor crítico t é maior",
+          "O intervalo t usa um nível de confiança menor",
+          "A estatística t é sempre negativa"
         ],
         "answer": 0,
-        "explain": "The t critical value at 9 degrees of freedom is about 2.262, above the normal 1.96. The larger multiplier widens the interval."
+        "explain": "O valor crítico t com 9 graus de liberdade é aproximadamente 2,262, acima do 1,96 da normal. O multiplicador maior amplia o intervalo."
       }
     }
   },
   {
-    "label": "The margin of error",
-    "section": "The margin of error",
+    "label": "A margem de erro",
+    "section": "A margem de erro",
     "subgoals": [
-      "Multiply the t critical value by the standard error",
-      "Match the critical value to the degrees of freedom",
-      "Distinguish a half-width from a full width"
+      "Multiplicar o valor crítico t pelo erro padrão",
+      "Relacionar o valor crítico aos graus de liberdade",
+      "Distinguir uma semi-amplitude de uma amplitude total"
     ]
   },
   {
-    "label": "Endpoints of the interval",
-    "section": "Endpoints of the interval",
+    "label": "Extremos do intervalo",
+    "section": "Extremos do intervalo",
     "subgoals": [
-      "Subtract the margin from the mean",
-      "Add the margin to the mean",
-      "State the repeated-sampling interpretation"
+      "Subtrair a margem da média",
+      "Somar a margem à média",
+      "Enunciar a interpretação de amostragem repetida"
     ]
   }
 ]

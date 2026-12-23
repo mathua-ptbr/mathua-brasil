@@ -1,36 +1,36 @@
-# The chi-square test of independence
+# O teste de qui-quadrado de independência
 
-The chi-square test of independence asks whether two categorical variables are associated in a population.
+O teste de qui-quadrado de independência pergunta se duas variáveis categóricas estão associadas em uma população.
 
-## Two categorical variables
+## Duas variáveis categóricas
 
-Arrange the counts in a contingency table. Rows are one variable and columns are the other. Each cell contains the number of cases in that row-column combination.
+Organize as contagens em uma tabela de contingência. As linhas são uma variável e as colunas são a outra. Cada célula contém o número de casos naquela combinação de linha e coluna.
 
-The hypotheses are:
+As hipóteses são:
 
-- $H_0$: the two variables are independent.
-- $H_a$: the two variables are associated.
+- $H_0$: as duas variáveis são independentes.
+- $H_a$: as duas variáveis estão associadas.
 
-The test compares the observed counts with the counts we would expect if the variables were independent.
+O teste compara as contagens observadas com as contagens que esperaríamos se as variáveis fossem independentes.
 
-## Expected counts and degrees of freedom
+## Contagens esperadas e graus de liberdade
 
-For a cell in row $i$ and column $j$,
+Para uma célula na linha $i$ e na coluna $j$,
 
-$$E_{ij} = \frac{(\text{row total}_i)(\text{column total}_j)}{\text{grand total}}.$$
+$$E_{ij} = \frac{(\text{total da linha}_i)(\text{total da coluna}_j)}{\text{total geral}}.$$
 
-A table with $r$ rows and $c$ columns has
+Uma tabela com $r$ linhas e $c$ colunas tem
 
 $$df = (r-1)(c-1)$$
 
-degrees of freedom. A $3 \times 2$ table therefore has $(3-1)(2-1)=2$ degrees of freedom.
+graus de liberdade. Uma tabela $3 \times 2$ tem, portanto, $(3-1)(2-1)=2$ graus de liberdade.
 
-## Cell contributions
+## Contribuições das células
 
-The test statistic is
+A estatística de teste é
 
 $$\chi^2 = \sum \frac{(O-E)^2}{E}.$$
 
-Each cell contributes its squared gap from expectation, divided by the expected count. Large contributions are evidence against independence.
+Cada célula contribui com o quadrado de sua diferença em relação ao valor esperado, dividido pela contagem esperada. Contribuições grandes são evidência contra a independência.
 
-The test requires expected counts that are not too small. A common rule is that every expected count should be at least 5. When that fails, combine categories or use an exact test.
+O teste exige contagens esperadas que não sejam muito pequenas. Uma regra comum é que toda contagem esperada seja de pelo menos 5. Quando isso não ocorre, combine categorias ou use um teste exato.

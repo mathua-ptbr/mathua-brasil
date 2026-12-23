@@ -1,25 +1,25 @@
-# Residuals and prediction error
+# Resíduos e erro de previsão
 
-A residual measures how far an observed value lies from the value predicted by a fitted model. Residuals show what the line missed.
+Um resíduo mede o quão distante um valor observado está do valor previsto por um modelo ajustado. Os resíduos mostram o que a reta deixou de captar.
 
-## Observed and predicted values
+## Valores observados e previstos
 
-For an observed response $y_i$ and a fitted value $\hat{y}_i$, the residual is
+Para uma resposta observada $y_i$ e um valor ajustado $\hat{y}_i$, o resíduo é
 
 $$e_i = y_i - \hat{y}_i.$$
 
-A positive residual means the observation lies above the line. A negative residual means it lies below. The fitted value comes from substituting the explanatory value into the regression equation.
+Um resíduo positivo significa que a observação está acima da reta. Um resíduo negativo significa que ela está abaixo. O valor ajustado vem da substituição do valor explicativo na equação de regressão.
 
-## The residual sum of squares
+## A soma dos quadrados dos resíduos
 
-Squaring removes the sign and penalises large misses. The residual sum of squares is
+Elevar ao quadrado elimina o sinal e penaliza os erros grandes. A soma dos quadrados dos resíduos é
 
 $$SSE = \sum_{i=1}^{n} e_i^2.$$
 
-The least-squares line is the line with the smallest possible SSE for the given data. A smaller SSE means the line passes closer to the observations.
+A reta de mínimos quadrados é a reta com a menor SSE possível para os dados dados. Uma SSE menor significa que a reta passa mais perto das observações.
 
-## Reading a residual plot
+## Lendo um gráfico de resíduos
 
-Plot the residuals against the explanatory variable. A random cloud around zero supports a straight-line fit. A curved pattern suggests a nonlinear relationship.
+Plote os resíduos em função da variável explicativa. Uma nuvem aleatória em torno de zero apoia um ajuste por reta. Um padrão curvo sugere uma relação não linear.
 
-A funnel shape means the spread changes with the explanatory variable. A single point far from the others may be influential and worth checking.
+Um formato de funil significa que a dispersão muda com a variável explicativa. Um único ponto distante dos demais pode ser influente e vale a pena verificar.

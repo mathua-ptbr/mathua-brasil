@@ -1,17 +1,17 @@
-# Stem-and-leaf plots
+# Diagramas de ramo e folha
 
-A stem-and-leaf plot splits each observation into a stem, usually its leading digits, plus a leaf, usually its last digit, so the shape and the original values stay visible together.
+Um diagrama de ramo e folha separa cada observação em um ramo, geralmente seus algarismos iniciais, mais uma folha, geralmente seu último algarismo, de modo que a forma e os valores originais permaneçam visíveis juntos.
 
-## Stems and leaves
+## Ramos e folhas
 
-Split each value at a chosen cut point. For 23, 27, 31, 34, 34 and 38 the stem is the tens digit and the leaf is the units digit, so the 2 row reads 3 7 and the 3 row reads 1 4 4 8. Nothing is lost, since six leaves mean the six observations can be recovered exactly.
+Separe cada valor em um ponto de corte escolhido. Para 23, 27, 31, 34, 34 e 38, o ramo é o algarismo das dezenas e a folha é o algarismo das unidades, então a linha do 2 lê-se 3 7 e a linha do 3 lê-se 1 4 4 8. Nada se perde, pois seis folhas significam que as seis observações podem ser recuperadas exatamente.
 
-## Ordering the data
+## Ordenação dos dados
 
-An unordered plot still shows a shape, but an ordered one is faster to read. Sort the leaves within each stem from smallest to largest, so a row 7 3 9 1 becomes 1 3 7 9. A stem of 10 holding 22 leaves then supports counting directly, because the eleventh and twelfth leaves in the ordered listing bracket the median.
+Um diagrama não ordenado ainda mostra uma forma, mas um ordenado é mais rápido de ler. Ordene as folhas dentro de cada ramo da menor para a maior, de modo que uma linha 7 3 9 1 se torne 1 3 7 9. Um ramo de 10 contendo 22 folhas então permite contar diretamente, porque a décima primeira e a décima segunda folhas na listagem ordenada delimitam a mediana.
 
-## Reading a plot
+## Leitura de um diagrama
 
-Rows are intervals and leaves are repeats. A row of twelve leaves at stem 4 says twelve observations fell between 40 and 49; the length of that row against its neighbours locates the mode. If stem 4 holds 12 leaves and stem 5 holds 3, the data are concentrated in the forties and thin out in the fifties.
+As linhas são intervalos e as folhas são repetições. Uma linha de doze folhas no ramo 4 diz que doze observações ficaram entre 40 e 49; o comprimento dessa linha em relação às suas vizinhas localiza a moda. Se o ramo 4 contém 12 folhas e o ramo 5 contém 3, os dados estão concentrados nos quarenta e diminuem nos cinquenta.
 
-The plot survives because it keeps every value, so a reader can check a claim against the raw data rather than trusting a summary.
+O diagrama sobrevive porque mantém todos os valores, de modo que um leitor pode verificar uma afirmação contra os dados brutos em vez de confiar em um resumo.

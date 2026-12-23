@@ -1,29 +1,29 @@
-> Content sourced from [Algebrica](https://algebrica.org/bernoulli-distribution/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/bernoulli-distribution/), CC BY-NC 4.0
 
-## Introduction to the Bernoulli distribution
+## Introdução à distribuição de Bernoulli
 
-The Bernoulli distribution models the outcome of a single experiment that can result in only two mutually exclusive events: success or failure. Such an experiment is known as a Bernoulli trial. A [discrete random variable](<../discrete-random-variables/>) is said to follow a Bernoulli distribution when it takes the value 1 if the trial results in success and the value 0 if it results in failure. The uncertainty of the experiment is governed entirely by a single parameter \( p \), which represents the probability of success in that trial. A Bernoulli trial must satisfy a few basic conditions:
+A distribuição de Bernoulli modela o resultado de um único experimento que pode resultar em apenas dois eventos mutuamente exclusivos: sucesso ou fracasso. Tal experimento é conhecido como ensaio de Bernoulli. Diz-se que uma [variável aleatória discreta](<../discrete-random-variables/>) segue uma distribuição de Bernoulli quando assume o valor 1 se o ensaio resultar em sucesso e o valor 0 se resultar em fracasso. A incerteza do experimento é governada inteiramente por um único parâmetro \( p \), que representa a probabilidade de sucesso nesse ensaio. Um ensaio de Bernoulli deve satisfazer algumas condições básicas:
 
-  * Only two outcomes are possible: success with probability \( p \), and failure with probability \( 1 - p = q\).
-  * The probability structure of the trial is fixed and determined solely by the value of \( p \).
-  * The outcome is represented by a random variable \( X \) taking values in the set \( {0,1} \).
-  * The result of the trial is single and mutually exclusive: either success or failure.
+  * Apenas dois resultados são possíveis: sucesso com probabilidade \( p \), e fracasso com probabilidade \( 1 - p = q\).
+  * A estrutura de probabilidade do ensaio é fixa e determinada unicamente pelo valor de \( p \).
+  * O resultado é representado por uma variável aleatória \( X \) assumindo valores no conjunto \( {0,1} \).
+  * O resultado do ensaio é único e mutuamente exclusivo: ou sucesso ou fracasso.
 
 
-Formally, the Bernoulli distribution is defined by the probability mass function:
+Formalmente, a distribuição de Bernoulli é definida pela função de probabilidade:
 
 \[P(X = x) = b(x;p) = p^{x}\,(1-p)^{\,1-x} \]
 
-where:
+onde:
 
-  * \( x \in {0,1} \) is the observed outcome of the trial.
-  * \( p \) is the probability of success.
-  * \( 1 - p = q \) is the probability of failure.
+  * \( x \in {0,1} \) é o resultado observado do ensaio.
+  * \( p \) é a probabilidade de sucesso.
+  * \( 1 - p = q \) é a probabilidade de fracasso.
 
 
-##### This simple model forms the basis for more complex discrete distributions, including the [binomial distribution](<../binomial-distribution/>), which extends the same structure to a fixed number of independent Bernoulli trials.
+##### Este modelo simples constitui a base para distribuições discretas mais complexas, incluindo a [distribuição binomial](<../binomial-distribution/>), que estende a mesma estrutura para um número fixo de ensaios de Bernoulli independentes.
 
-## Key features
+## Características principais
 
   * \[\text{1. } \quad P(X = x) = b(x;p) = p^{x}(1-p)^{\,1-x} \quad x \in {0,1} \]
 
@@ -34,89 +34,89 @@ where:
   * \[\text{4. } \quad \sigma = \sqrt{\,p(1 - p)\,} \]
 
 
-##### Each expression highlights a key property of the Bernoulli distribution, offering a quick overview of how it assigns probabilities, where its average outcome lies, and how its variability is determined.
+##### Cada expressão destaca uma propriedade fundamental da distribuição de Bernoulli, oferecendo uma visão rápida de como ela atribui probabilidades, onde se situa seu resultado médio e como sua variabilidade é determinada.
 
-## Mean of the Bernoulli distribution
+## Média da distribuição de Bernoulli
 
-The [mean](<../introduction-to-the-mean/>), or [expected value](<../mean-or-expected-value-of-a-random-variable/>), of a Bernoulli distribution represents the long–run average outcome of a sequence of identical Bernoulli trials. Since the random variable can take only the values 0 and 1, the mean expresses the proportion of successes that would be observed over many repetitions of the same experiment. To compute the mean formally, we start from the definition of the expected value of a discrete random variable:
+A [média](<../introduction-to-the-mean/>), ou [valor esperado](<../mean-or-expected-value-of-a-random-variable/>), de uma distribuição de Bernoulli representa o resultado médio de longo prazo de uma sequência de ensaios de Bernoulli idênticos. Como a variável aleatória pode assumir apenas os valores 0 e 1, a média expressa a proporção de sucessos que seria observada ao longo de muitas repetições do mesmo experimento. Para calcular a média formalmente, partimos da definição do valor esperado de uma variável aleatória discreta:
 
 \[\mu = E(X) = \sum_{x \in {0,1}} x \, b(x;p) \]
 
-For a Bernoulli distribution, the probability mass function, that is the rule assigning a probability to each possible value of the random variable, is given by:
+Para uma distribuição de Bernoulli, a função de probabilidade, isto é, a regra que atribui uma probabilidade a cada valor possível da variável aleatória, é dada por:
 
 \[b(x;p) = p^{x}(1-p)^{\,1-x} \]
 
-so the expectation becomes:
+então a esperança torna-se:
 
 \[E(X) = 0 \cdot (1-p) \;+\; 1 \cdot p \]
 
-We obtain:
+Obtemos:
 
 \[\mu = E(X) = p \]
 
-##### The parameter \( p \) of the Bernoulli distribution is itself the expected proportion of successes. If the experiment were repeated a large number of times, the average value of the observations would approach \( p \).
+##### O parâmetro \( p \) da distribuição de Bernoulli é ele próprio a proporção esperada de sucessos. Se o experimento fosse repetido um grande número de vezes, o valor médio das observações se aproximaria de \( p \).
 
-## Variance of the Bernoulli distribution
+## Variância da distribuição de Bernoulli
 
-The [variance](<../variance-and-covariance-of-a-random-variable/>) of a Bernoulli distribution quantifies how much the outcomes of a single Bernoulli trial are expected to fluctuate around the mean value \( \mu = p \). While the mean describes the long–run proportion of successes, the variance measures how dispersed the results are across repeated repetitions of the same experiment. Formally, the variance is defined as:
+A [variância](<../variance-and-covariance-of-a-random-variable/>) de uma distribuição de Bernoulli quantifica o quanto os resultados de um único ensaio de Bernoulli devem flutuar em torno do valor médio \( \mu = p \). Enquanto a média descreve a proporção de sucessos de longo prazo, a variância mede quão dispersos são os resultados ao longo de repetições do mesmo experimento. Formalmente, a variância é definida como:
 
 \[\sigma^{2} = \mathrm{Var}(X) = E(X^{2}) - [E(X)]^{2} \]
 
-For a Bernoulli random variable \( X \), only two outcomes are possible:  
-\[X = 0 \quad \text{or} \quad X = 1 \] Because squaring does not change these values, we have \( X^{2} = X \). Using this property, we can compute the expectation:
+Para uma variável aleatória de Bernoulli \( X \), apenas dois resultados são possíveis:  
+\[X = 0 \quad \text{ou} \quad X = 1 \] Como elevar ao quadrado não altera esses valores, temos \( X^{2} = X \). Usando essa propriedade, podemos calcular a esperança:
 
 \[E(X^{2}) = 0^{2}(1-p) + 1^{2}p = p \]
 
-We already know that:  
-\[E(X) = p \] so substituting into the variance formula yields:
+Já sabemos que:  
+\[E(X) = p \] então, substituindo na fórmula da variância, obtemos:
 
 \[\mathrm{Var}(X) = p - p^{2} = p(1-p) \]
 
-Therefore, the variance of a Bernoulli distribution is:
+Portanto, a variância de uma distribuição de Bernoulli é:
 
 \[\sigma^{2} = p(1-p) \]
 
-##### As \( p \) moves closer to 0 or 1, the variance decreases, since the experiment becomes more and more predictable and the outcome tends to repeat itself with little fluctuation.
+##### À medida que \( p \) se aproxima de 0 ou de 1, a variância diminui, pois o experimento torna-se cada vez mais previsível e o resultado tende a se repetir com pouca flutuação.
 
-## Example 1
+## Exemplo 1
 
-Consider a quality-control test performed on a single electronic component. During the inspection, the component is powered on and must reach a specific voltage level to be considered functional. Let \( X \) be the random variable representing the outcome of the test, where:
+Considere um teste de controle de qualidade realizado em um único componente eletrônico. Durante a inspeção, o componente é ligado e deve atingir um nível de tensão específico para ser considerado funcional. Seja \( X \) a variável aleatória que representa o resultado do teste, onde:
 
-  * \( X = 1 \) if the component meets the required standard (success).
-  * \( X = 0 \) if it fails the test (failure).
+  * \( X = 1 \) se o componente atende ao padrão exigido (sucesso).
+  * \( X = 0 \) se ele falha no teste (fracasso).
 
 
-Suppose that, based on historical data, the probability that a randomly selected component functions correctly is \( p = 0.85 \), so the random variable \( X \) follows a Bernoulli distribution with parameter \( p \). Since the distribution is Bernoulli, the probability mass function, that is, the rule assigning a probability to each possible value of the random variable, is given by:
+Suponha que, com base em dados históricos, a probabilidade de que um componente selecionado aleatoriamente funcione corretamente seja \( p = 0,85 \), de modo que a variável aleatória \( X \) segue uma distribuição de Bernoulli com parâmetro \( p \). Como a distribuição é de Bernoulli, a função de probabilidade, isto é, a regra que atribui uma probabilidade a cada valor possível da variável aleatória, é dada por:
 
 \[P(X = x) = p^{x}(1-p)^{\,1-x} \]
 
-To compute the probability of success (\( X = 1 \)):
+Para calcular a probabilidade de sucesso (\( X = 1 \)):
 
-\[P(X = 1) = p^{1}(1-p)^{0} = 0.85 \]
+\[P(X = 1) = p^{1}(1-p)^{0} = 0,85 \]
 
-Similarly, the probability of failure is:
+De modo semelhante, a probabilidade de fracasso é:
 
-\[P(X = 0) = p^{0}(1-p)^{1} = 0.15 \]
+\[P(X = 0) = p^{0}(1-p)^{1} = 0,15 \]
 
-Therefore, the probability that the component passes the test is ( 0.85 ), or 85%.
+Portanto, a probabilidade de que o componente passe no teste é ( 0,85 ), ou 85%.
 
-##### This example shows how past observations and the structure of the test work together in choosing a model. The historical success rate suggests the value of \( p \), and the fact that the test has only two possible outcomes makes the Bernoulli distribution a natural way to describe the uncertainty of the experiment.
+##### Este exemplo mostra como observações passadas e a estrutura do teste trabalham juntas na escolha de um modelo. A taxa de sucesso histórica sugere o valor de \( p \), e o fato de o teste ter apenas dois resultados possíveis torna a distribuição de Bernoulli uma maneira natural de descrever a incerteza do experimento.
 
-## The role of the Bernoulli distribution in the binomial model
+## O papel da distribuição de Bernoulli no modelo binomial
 
-The Bernoulli distribution is the foundation of the [binomial distribution](<../binomial-distribution>). A binomial random variable counts how many successes occur in \( n \) independent Bernoulli trials, each with probability \( p \). In this view, the binomial model simply summarizes the combined outcomes of repeated Bernoulli experiments. Its probability mass function,
+A distribuição de Bernoulli é a base da [distribuição binomial](<../binomial-distribution>). Uma variável aleatória binomial conta quantos sucessos ocorrem em \( n \) ensaios de Bernoulli independentes, cada um com probabilidade \( p \). Nessa visão, o modelo binomial simplesmente resume os resultados combinados de experimentos de Bernoulli repetidos. Sua função de probabilidade,
 
 \[P(X = k) = \binom{n}{k} p^{k} (1-p)^{\,n-k} \]
 
-describes all possible ways in which \( k \) successes can arise from \( n \) trials. From this structure follow the main properties of the binomial distribution, including its mean \( np \) and variance \( np(1-p) \), which derive directly from those of the Bernoulli model.
+descreve todas as maneiras possíveis pelas quais \( k \) sucessos podem surgir de \( n \) ensaios. Dessa estrutura decorrem as principais propriedades da distribuição binomial, incluindo sua média \( np \) e variância \( np(1-p) \), que derivam diretamente das do modelo de Bernoulli.
 
 
-The following table offers a concise side-by-side comparison of the Bernoulli and Binomial distributions. Although the two models are closely related, they differ in scope and interpretation: As noted above, the Bernoulli distribution describes a single success–failure experiment, while the Binomial distribution extends this idea to a fixed number of independent and identical trials.
+A tabela a seguir oferece uma comparação concisa lado a lado das distribuições de Bernoulli e Binomial. Embora os dois modelos estejam intimamente relacionados, eles diferem em escopo e interpretação: como observado acima, a distribuição de Bernoulli descreve um único experimento de sucesso–fracasso, enquanto a distribuição Binomial estende essa ideia para um número fixo de ensaios independentes e idênticos.
 
-Feature| Bernoulli| Binomial  
+Característica| Bernoulli| Binomial  
 ---|---|---  
-Number of trials| 1| \( n \)  
-Parameters| \( p \)| \( n, p \)  
-Support| \( {0,1} \)| \( {0, \dots, n} \)  
-Mean| \( p \)| \( np \)  
-Variance| \( p(1-p) \)| \( np(1-p) \)
+Número de ensaios| 1| \( n \)  
+Parâmetros| \( p \)| \( n, p \)  
+Suporte| \( {0,1} \)| \( {0, \dots, n} \)  
+Média| \( p \)| \( np \)  
+Variância| \( p(1-p) \)| \( np(1-p) \)

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The nearest-rank rule",
-    "section": "The nearest-rank rule",
+    "label": "A regra do posto mais próximo",
+    "section": "A regra do posto mais próximo",
     "subgoals": [
-      "Multiply the sample size by k over 100",
-      "Round the position up to a whole number",
-      "Take the value at that rank"
+      "Multiplique o tamanho da amostra por k sobre 100",
+      "Arredonde a posição para cima até um número inteiro",
+      "Tome o valor nesse posto"
     ]
   },
   {
-    "label": "Reading a percentile",
-    "section": "Reading a percentile",
+    "label": "Lendo um percentil",
+    "section": "Interpretando um percentil",
     "subgoals": [
-      "Separate rank from raw score",
-      "State the share below and above",
-      "Convert a percentile to a position"
+      "Separe o posto da pontuação bruta",
+      "Indique a proporção abaixo e acima",
+      "Converta um percentil em uma posição"
     ]
   },
   {
-    "label": "Counting below",
-    "section": "Counting below",
+    "label": "Contando abaixo",
+    "section": "Contando abaixo",
     "subgoals": [
-      "Multiply the share by the sample size",
-      "Allow for ties and rounding",
-      "Check the count against the data"
+      "Multiplique a proporção pelo tamanho da amostra",
+      "Considere empates e arredondamento",
+      "Confira a contagem com os dados"
     ]
   }
 ]

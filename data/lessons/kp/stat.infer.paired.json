@@ -1,29 +1,29 @@
 [
   {
-    "label": "Paired observations",
-    "section": "Paired observations",
+    "label": "Observações pareadas",
+    "section": "Observações pareadas",
     "subgoals": [
-      "Match each unit with itself",
-      "Recognise before-and-after data",
-      "Keep the pairs intact"
+      "Emparelhar cada unidade consigo mesma",
+      "Reconhecer dados de antes e depois",
+      "Manter os pares intactos"
     ]
   },
   {
-    "label": "Difference scores",
-    "section": "Difference scores",
+    "label": "Escores de diferença",
+    "section": "Escores de diferença",
     "subgoals": [
-      "Subtract within each pair",
-      "Average the differences",
-      "Read the sign of the mean difference"
+      "Subtrair dentro de cada par",
+      "Calcular a média das diferenças",
+      "Interpretar o sinal da diferença média"
     ]
   },
   {
-    "label": "The paired t statistic",
-    "section": "The paired t statistic",
+    "label": "A estatística t pareada",
+    "section": "A estatística t pareada",
     "subgoals": [
-      "Divide the mean difference by its standard error",
-      "Use n minus one degrees of freedom",
-      "Compare with the one-sample t form"
+      "Dividir a diferença média pelo seu erro padrão",
+      "Usar n menos um graus de liberdade",
+      "Comparar com a forma do teste t para uma amostra"
     ]
   }
 ]

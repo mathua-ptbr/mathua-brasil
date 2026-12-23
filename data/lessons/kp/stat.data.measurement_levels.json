@@ -1,29 +1,29 @@
 [
   {
-    "label": "Nominal and ordinal variables",
-    "section": "Nominal and ordinal variables",
+    "label": "Variáveis nominais e ordinais",
+    "section": "Variáveis nominais e ordinais",
     "subgoals": [
-      "Name a nominal variable",
-      "Recognise ordered categories",
-      "Separate labels from ranks"
+      "Nomear uma variável nominal",
+      "Reconhecer categorias ordenadas",
+      "Separar rótulos de postos"
     ]
   },
   {
-    "label": "Interval and ratio variables",
-    "section": "Interval and ratio variables",
+    "label": "Variáveis intervalares e de razão",
+    "section": "Variáveis intervalares e de razão",
     "subgoals": [
-      "Tell interval from ratio",
-      "Recognise a true zero",
-      "Compare differences and ratios"
+      "Distinguir intervalar de razão",
+      "Reconhecer um zero verdadeiro",
+      "Comparar diferenças e razões"
     ]
   },
   {
-    "label": "Choosing an appropriate summary",
-    "section": "Choosing an appropriate summary",
+    "label": "Escolher um resumo adequado",
+    "section": "Escolhendo um resumo adequado",
     "subgoals": [
-      "Match a level to a summary",
-      "Avoid ratios on interval data",
-      "Use counts for nominal data"
+      "Associar um nível a um resumo",
+      "Evitar razões em dados intervalares",
+      "Usar contagens para dados nominais"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to the binomial distribution",
-    "section": "Introduction to the binomial distribution",
+    "label": "Introdução à distribuição binomial",
+    "section": "Introdução à distribuição binomial",
     "subgoals": [
-      "Fix n trials with constant success p",
-      "Count x-success orders with C(n,x)",
-      "Multiply into C(n,x)*p^x*q^(n-x)"
+      "Fixar n tentativas com probabilidade de sucesso p constante",
+      "Contar as ordens com x sucessos usando C(n,x)",
+      "Multiplicar para obter C(n,x)*p^x*q^(n-x)"
     ]
   },
   {
-    "label": "Key features",
-    "section": "Key features",
+    "label": "Características principais",
+    "section": "Características principais",
     "subgoals": [
-      "Write b(x;n,p) = C(n,x)*p^x*q^(n-x)",
-      "Read mu = n*p off n and p",
-      "Compute sigma^2 = n*p*(1-p) and root into sigma"
+      "Escrever b(x;n,p) = C(n,x)*p^x*q^(n-x)",
+      "Ler mu = n*p a partir de n e p",
+      "Calcular sigma^2 = n*p*(1-p) e extrair a raiz para obter sigma"
     ]
   },
   {
-    "label": "Mean of the binomial distribution",
-    "section": "Mean of the binomial distribution",
+    "label": "Média da distribuição binomial",
+    "section": "Média da distribuição binomial",
     "subgoals": [
-      "Fold x*C(n,x) into n*C(n-1,x-1)",
-      "Factor n*p out of the expectation sum",
-      "Collapse the remaining sum into 1"
+      "Transformar x*C(n,x) em n*C(n-1,x-1)",
+      "Colocar n*p em evidência no somatório da esperança",
+      "Reduzir o somatório restante a 1"
     ]
   }
 ]

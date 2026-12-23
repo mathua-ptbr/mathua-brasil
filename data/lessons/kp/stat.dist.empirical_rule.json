@@ -1,29 +1,29 @@
 [
   {
-    "label": "The 68-95-99.7 rule",
-    "section": "The 68-95-99.7 rule",
+    "label": "A regra 68-95-99,7",
+    "section": "A regra 68-95-99,7",
     "subgoals": [
-      "Measure distance in standard deviations",
-      "Recall the three percentages",
-      "Apply the rule to a normal curve"
+      "Medir a distância em desvios padrão",
+      "Recordar as três porcentagens",
+      "Aplicar a regra a uma curva normal"
     ]
   },
   {
-    "label": "Intervals from the mean",
-    "section": "Intervals from the mean",
+    "label": "Intervalos a partir da média",
+    "section": "Intervalos a partir da média",
     "subgoals": [
-      "Add and subtract one standard deviation",
-      "Build a two-standard-deviation interval",
-      "Interpret the interval"
+      "Somar e subtrair um desvio padrão",
+      "Construir um intervalo de dois desvios padrão",
+      "Interpretar o intervalo"
     ]
   },
   {
-    "label": "Applying the rule",
-    "section": "Applying the rule",
+    "label": "Aplicando a regra",
+    "section": "Aplicando a regra",
     "subgoals": [
-      "Estimate a count in a large sample",
-      "Recognise a non-normal shape",
-      "Use the rule only as an approximation"
+      "Estimar uma contagem em uma amostra grande",
+      "Reconhecer uma forma não normal",
+      "Usar a regra apenas como aproximação"
     ]
   }
 ]

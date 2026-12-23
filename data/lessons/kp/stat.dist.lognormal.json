@@ -1,29 +1,29 @@
 [
   {
-    "label": "The logarithm is normal",
-    "section": "The logarithm is normal",
+    "label": "O logaritmo é normal",
+    "section": "O logaritmo é normal",
     "subgoals": [
-      "Write ln X as normal",
-      "Exponentiate the log-scale mean",
-      "Locate the median at e to the mu"
+      "Escrever ln X como normal",
+      "Exponenciar a média na escala logarítmica",
+      "Localizar a mediana em e elevado a mu"
     ]
   },
   {
-    "label": "Median and mean",
-    "section": "Median and mean",
+    "label": "Mediana e média",
+    "section": "Mediana e média",
     "subgoals": [
-      "State the mean formula",
-      "Add sigma squared over two to the exponent",
-      "Explain the right skew"
+      "Enunciar a fórmula da média",
+      "Adicionar sigma ao quadrado sobre dois ao expoente",
+      "Explicar a assimetria à direita"
     ]
   },
   {
-    "label": "The mean-to-median ratio",
-    "section": "The mean-to-median ratio",
+    "label": "A razão entre média e mediana",
+    "section": "A razão entre média e mediana",
     "subgoals": [
-      "Divide the mean by the median",
-      "Cancel the common exponential factor",
-      "Interpret the remaining factor"
+      "Dividir a média pela mediana",
+      "Cancelar o fator exponencial comum",
+      "Interpretar o fator restante"
     ]
   }
 ]

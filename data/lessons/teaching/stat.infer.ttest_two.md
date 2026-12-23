@@ -1,25 +1,25 @@
-# The two-sample t test
+# O teste t para duas amostras
 
-The two-sample t test compares the means of two independent groups. It asks whether the observed difference is larger than the difference expected from sampling variation alone.
+O teste t para duas amostras compara as médias de dois grupos independentes. Ele pergunta se a diferença observada é maior do que a diferença esperada apenas pela variação amostral.
 
-## Two independent samples
+## Duas amostras independentes
 
-The null hypothesis says the two population means are equal. The alternative says they differ, or says one is larger than the other.
+A hipótese nula afirma que as duas médias populacionais são iguais. A hipótese alternativa afirma que elas diferem, ou afirma que uma é maior do que a outra.
 
-Independence matters. A measurement in the first group must not be paired with a measurement in the second group. Paired observations need the paired t test instead.
+A independência é importante. Uma medição no primeiro grupo não deve estar emparelhada com uma medição no segundo grupo. Observações emparelhadas exigem o teste t pareado.
 
-## The standard error of the difference
+## O erro padrão da diferença
 
-Each sample mean has its own standard error. For sample standard deviations $s_1$ and $s_2$ with sample sizes $n_1$ and $n_2$, the standard error of the difference is
+Cada média amostral tem seu próprio erro padrão. Para desvios padrão amostrais $s_1$ e $s_2$ com tamanhos de amostra $n_1$ e $n_2$, o erro padrão da diferença é
 
 $$SE = \sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}.$$
 
-The variances add because the two samples are independent. Larger samples make the standard error smaller.
+As variâncias se somam porque as duas amostras são independentes. Amostras maiores tornam o erro padrão menor.
 
-## The two-sample t statistic
+## A estatística t para duas amostras
 
-The test statistic is
+A estatística de teste é
 
 $$t = \frac{\bar{x}_1 - \bar{x}_2}{SE}.$$
 
-The pooled degrees of freedom for the equal-variance form are $n_1 + n_2 - 2$. A large absolute t statistic is evidence against the null hypothesis.
+Os graus de liberdade agrupados para a forma de variâncias iguais são $n_1 + n_2 - 2$. Uma estatística t absoluta grande é evidência contra a hipótese nula.

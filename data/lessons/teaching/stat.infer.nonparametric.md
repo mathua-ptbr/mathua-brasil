@@ -1,31 +1,31 @@
-# Nonparametric Tests
+# Testes não paramétricos
 
-**Nonparametric test:** A test that does not assume a particular distribution for the population, often working with signs or ranks instead of the raw values. The sign test and the Wilcoxon signed-rank test are the standard paired examples.
+**Teste não paramétrico:** Um teste que não assume uma distribuição específica para a população, trabalhando frequentemente com sinais ou postos em vez dos valores brutos. O teste dos sinais e o teste de postos sinalizados de Wilcoxon são os exemplos pareados padrão.
 
-## When normality is not available
+## Quando a normalidade não está disponível
 
-Small samples, ordinal data and heavy outliers all undermine tests that assume normality. A nonparametric test replaces the distributional assumption with a weaker one, usually only that the observations are independent and come from a continuous distribution under the null.
+Amostras pequenas, dados ordinais e valores atípicos extremos comprometem os testes que assumem normalidade. Um teste não paramétrico substitui a suposição de distribuição por uma mais fraca, geralmente apenas que as observações são independentes e provêm de uma distribuição contínua sob a hipótese nula.
 
-## Worked: the sign test
+## Resolvido: o teste dos sinais
 
-1. For paired data, record only whether each difference is positive or negative.
-2. Under the null of no effect, each sign is equally likely, so the number of positive signs is binomial with $n$ trials and $p = 1/2$.
-3. Compare the observed count with that binomial distribution; an extreme count is evidence against the null.
+1. Para dados pareados, registre apenas se cada diferença é positiva ou negativa.
+2. Sob a hipótese nula de nenhum efeito, cada sinal é igualmente provável, então o número de sinais positivos é binomial com $n$ tentativas e $p = 1/2$.
+3. Compare a contagem observada com essa distribuição binomial; uma contagem extrema é evidência contra a hipótese nula.
 
-## Ranks and the cost of fewer assumptions
+## Postos e o custo de menos suposições
 
-The Wilcoxon signed-rank test ranks the absolute differences before comparing the positive and negative sums, which recovers some information about magnitude. Suppose eight pairs give differences
+O teste de postos sinalizados de Wilcoxon ordena as diferenças absolutas antes de comparar as somas positivas e negativas, o que recupera alguma informação sobre a magnitude. Suponha que oito pares forneçam as diferenças
 
 $$2,\ -1,\ 5,\ 8,\ -3,\ 4,\ 6,\ -2.$$
 
-Their absolute values are 2, 1, 5, 8, 3, 4, 6 and 2. Ranking from smallest to largest gives the ranks 2, 1, 5, 8, 3, 4, 7 and 6 in the original order; the two differences of size 2 share the tied ranks 2 and 3, so each receives 2.5. The positive differences then contribute
+Seus valores absolutos são 2, 1, 5, 8, 3, 4, 6 e 2. Ordenando do menor para o maior, obtêm-se os postos 2, 1, 5, 8, 3, 4, 7 e 6 na ordem original; as duas diferenças de tamanho 2 compartilham os postos empatados 2 e 3, então cada uma recebe 2,5. As diferenças positivas contribuem então com
 
-$$2.5 + 6 + 8 + 5 + 7 = 28.5,$$
+$$2{,}5 + 6 + 8 + 5 + 7 = 28{,}5,$$
 
-and the negative differences contribute
+e as diferenças negativas contribuem com
 
-$$1 + 4 + 2.5 = 7.5.$$
+$$1 + 4 + 2{,}5 = 7{,}5.$$
 
-The test compares these two sums. A large imbalance is evidence that the median difference is not zero, while a small imbalance is consistent with no effect.
+O teste compara essas duas somas. Um desequilíbrio grande é evidência de que a mediana das diferenças não é zero, enquanto um desequilíbrio pequeno é consistente com nenhum efeito.
 
-Dropping the magnitudes costs power when the parametric assumptions actually hold. The signed-rank test also assumes the differences are symmetric about their median, and ties need a correction. Choose the nonparametric route when the assumptions are doubtful, not merely because it sounds safer. With clearly normal paired data and no serious outliers, the paired $t$ test is usually the better choice.
+Descartar as magnitudes custa poder quando as suposições paramétricas de fato se verificam. O teste de postos sinalizados também assume que as diferenças são simétricas em relação à sua mediana, e os empates precisam de uma correção. Escolha a via não paramétrica quando as suposições forem duvidosas, não apenas porque ela soa mais segura. Com dados pareados claramente normais e sem valores atípicos graves, o teste $t$ pareado costuma ser a melhor escolha.

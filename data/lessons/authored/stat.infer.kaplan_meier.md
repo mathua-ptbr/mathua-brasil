@@ -1,17 +1,17 @@
-# The Kaplan-Meier estimator
+# O estimador de Kaplan-Meier
 
-The Kaplan-Meier estimator estimates a survival curve from censored data.
+O estimador de Kaplan-Meier estima uma curva de sobrevivência a partir de dados censurados.
 
-## Compute a survival step
+## Calcular um passo de sobrevivência
 
-At each event time multiply the current survival probability by one minus events over at-risk. Censored observations leave the curve unchanged at their time. The result is a step function.
+Em cada tempo de evento, multiplique a probabilidade de sobrevivência atual por um menos os eventos sobre os em risco. As observações censuradas deixam a curva inalterada em seu tempo. O resultado é uma função escada.
 
-## Account for censoring
+## Considerar a censura
 
-A censored observation is removed from the risk set after its censoring time. It does not count as an event. This is why censoring reduces the at-risk denominator without lowering the curve directly.
+Uma observação censurada é removida do conjunto de risco após seu tempo de censura. Ela não conta como um evento. É por isso que a censura reduz o denominador dos em risco sem diminuir a curva diretamente.
 
-## Find the median survival
+## Encontrar a mediana de sobrevivência
 
-The median is the first time the curve reaches one half. If the curve never reaches one half the median is not estimable. The median is read from the step plot.
+A mediana é o primeiro tempo em que a curva atinge um meio. Se a curva nunca atinge um meio, a mediana não é estimável. A mediana é lida no gráfico de escada.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

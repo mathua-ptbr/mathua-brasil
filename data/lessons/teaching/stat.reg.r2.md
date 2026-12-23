@@ -1,17 +1,17 @@
-# The Coefficient of Determination
+# O Coeficiente de Determinação
 
-**R-squared:** $R^2 = 1 - \mathrm{SSE}/\mathrm{SST}$ is the fraction of the total variation in the response explained by the regression. It lies between 0 and 1, with 1 meaning the fitted values reproduce the data exactly.
+**R-quadrado:** $R^2 = 1 - \mathrm{SSE}/\mathrm{SST}$ é a fração da variação total da resposta explicada pela regressão. Ele fica entre 0 e 1, sendo que 1 significa que os valores ajustados reproduzem os dados exatamente.
 
-## The share of variation explained
+## A parcela de variação explicada
 
-SST measures the total spread of the response around its mean; SSE measures what the regression leaves unexplained. Their ratio is the unexplained share, so one minus that ratio is the explained share. For a simple linear regression, $R^2$ is also the square of the correlation between the response and the predictor.
+O SST mede a dispersão total da resposta em torno de sua média; o SSE mede o que a regressão deixa sem explicar. A razão entre eles é a parcela não explicada, de modo que um menos essa razão é a parcela explicada. Para uma regressão linear simples, $R^2$ também é o quadrado da correlação entre a resposta e a variável preditora.
 
-## Worked: R-squared from sums of squares
+## Resolvido: R-quadrado a partir das somas de quadrados
 
-1. A regression has SST = 100 and SSE = 25.
-2. The unexplained share is $25/100 = 0.25$.
-3. So $R^2 = 1 - 0.25 = 0.75$: the line explains 75 percent of the variation.
+1. Uma regressão tem SST = 100 e SSE = 25.
+2. A parcela não explicada é $25/100 = 0,25$.
+3. Assim, $R^2 = 1 - 0,25 = 0,75$: a reta explica 75 por cento da variação.
 
-## What R-squared misses
+## O que o R-quadrado não capta
 
-A high $R^2$ does not prove the model is correct, and a low one does not prove it is useless: the relationship may be nonlinear, the data may contain outliers, or the response may be genuinely noisy. Adding predictors can only raise $R^2$, which is why adjusted $R^2$ and residual plots are read alongside it. It also says nothing about causation.
+Um $R^2$ alto não prova que o modelo está correto, e um $R^2$ baixo não prova que ele é inútil: a relação pode ser não linear, os dados podem conter valores atípicos ou a resposta pode ser genuinamente ruidosa. Acrescentar variáveis preditoras só pode aumentar o $R^2$, e é por isso que o $R^2$ ajustado e os gráficos de resíduos são analisados em conjunto com ele. Ele também não diz nada sobre causalidade.

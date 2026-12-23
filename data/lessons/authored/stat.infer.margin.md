@@ -1,19 +1,19 @@
-# The margin of error
+# A margem de erro
 
-## Half the interval's width
+## Metade da largura do intervalo
 
-The margin of error is the critical value multiplied by the standard error, and it is half the width of the confidence interval. An interval is reported as the estimate plus or minus the margin, so the margin is the part that expresses uncertainty.
+A margem de erro é o valor crítico multiplicado pelo erro padrão, e é metade da largura do intervalo de confiança. Um intervalo é reportado como a estimativa mais ou menos a margem, então a margem é a parte que expressa a incerteza.
 
-A larger margin means a less precise estimate, and it comes from a larger critical value or a larger standard error.
+Uma margem maior significa uma estimativa menos precisa, e ela vem de um valor crítico maior ou de um erro padrão maior.
 
-## The critical value
+## O valor crítico
 
-The critical value is chosen from the confidence level: about 2 for 95 percent and about 3 for 99 percent, with the exact values coming from the normal or t distribution. Choosing it is the step that decides the level of confidence the interval claims.
+O valor crítico é escolhido a partir do nível de confiança: cerca de 2 para 95 por cento e cerca de 3 para 99 por cento, com os valores exatos vindo da distribuição normal ou t. Escolhê-lo é o passo que decide o nível de confiança que o intervalo afirma.
 
-A higher confidence level needs a wider interval, so there is a trade between the certainty claimed and the precision offered.
+Um nível de confiança mais alto exige um intervalo mais largo, então há um trade-off entre a certeza afirmada e a precisão oferecida.
 
-## What it does not say
+## O que ele não diz
 
-The margin of error assumes the sample was drawn without bias, and it says nothing about a sample that was not. A confidence interval from a biased sample is a precise answer to the wrong question, and no margin can repair it.
+A margem de erro pressupõe que a amostra foi extraída sem viés, e não diz nada sobre uma amostra que não foi. Um intervalo de confiança de uma amostra enviesada é uma resposta precisa para a pergunta errada, e nenhuma margem pode consertar isso.
 
-That is why a reported interval is always worth reading together with how the data was collected, and why the number alone is not the finding.
+É por isso que um intervalo reportado sempre vale a pena ser lido junto com a forma como os dados foram coletados, e por isso que o número sozinho não é a conclusão.

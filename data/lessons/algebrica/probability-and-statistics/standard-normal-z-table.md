@@ -1,117 +1,117 @@
-> Content sourced from [Algebrica](https://algebrica.org/standard-normal-z-table/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/standard-normal-z-table/), CC BY-NC 4.0
 
-## From the normal to the standard normal distribution
+## Da distribuição normal à distribuição normal padrão
 
-A generic [normal distribution](<../normal-distribution>) \( \mathcal{N}(x; \mu, \sigma) \) can always be transformed into its standardized form \( N(x; 0, 1) \) by introducing the standard variable \( Z \), defined as
+Uma [distribuição normal](<../normal-distribution>) genérica \( \mathcal{N}(x; \mu, \sigma) \) sempre pode ser transformada em sua forma padronizada \( N(x; 0, 1) \) introduzindo a variável padrão \( Z \), definida como
 
 \[Z = \frac{X - \mu}{\sigma} \]
 
-This transformation, known as standardization, expresses each value of the [continuous random variable](<../continuous-random-variables/>) \( X \) in terms of the number of [standard deviations](<../variance-and-covariance-of-a-random-variable/>) it lies away from the [mean](<../mean-or-expected-value-of-a-random-variable/>) \( \mu \). As a result, the new variable \( Z \) follows a standard normal distribution with mean 0 and standard deviation 1.
+Essa transformação, conhecida como padronização, expressa cada valor da [variável aleatória contínua](<../continuous-random-variables/>) \( X \) em termos do número de [desvios padrão](<../variance-and-covariance-of-a-random-variable/>) em que ele se afasta da [média](<../mean-or-expected-value-of-a-random-variable/>) \( \mu \). Como resultado, a nova variável \( Z \) segue uma distribuição normal padrão com média 0 e desvio padrão 1.
 
 
-The process of standardization is particularly useful because it places different normal distributions on a common scale. Once the variable \( X \) has been transformed into the standard variable \( Z \), probabilities and critical values can be derived directly from the standard normal distribution \( N(x; 0, 1) \).
+O processo de padronização é particularmente útil porque coloca diferentes distribuições normais em uma escala comum. Uma vez que a variável \( X \) foi transformada na variável padrão \( Z \), probabilidades e valores críticos podem ser obtidos diretamente da distribuição normal padrão \( N(x; 0, 1) \).
 
-This allows statistical problems to be solved using a single universal reference table (Z table), simplifying calculations and comparisons across different contexts.
+Isso permite que problemas estatísticos sejam resolvidos usando uma única tabela de referência universal (tabela Z), simplificando cálculos e comparações em diferentes contextos.
 
-## Standard Z Table
+## Tabela Z padrão
 
-**The standard Z table** lists, for each cell, the cumulative probability to the left of a given \(Z\) value. In other words, it shows the probability that a standard normal variable takes on a value less than or equal to a specified Z-score. These values correspond to the area under the standard normal curve from negative infinity up to the chosen point on the horizontal axis, represented by the value of \( z \).
+**A tabela Z padrão** lista, para cada célula, a probabilidade acumulada à esquerda de um dado valor \(Z\). Em outras palavras, ela mostra a probabilidade de uma variável normal padrão assumir um valor menor ou igual a um escore Z especificado. Esses valores correspondem à área sob a curva normal padrão desde o infinito negativo até o ponto escolhido no eixo horizontal, representado pelo valor de \( z \).
 
 ![](/diagrams/algebrica/normal-distribution-standard-1.png)
 
-The complete Z table is extensive, as it contains values for a wide range of Z-scores. For brevity, only a portion of the table is shown below as an illustrative extract.
+A tabela Z completa é extensa, pois contém valores para uma ampla faixa de escores Z. Por brevidade, apenas uma parte da tabela é mostrada abaixo como um extrato ilustrativo.
 
 z| .00| .01| .02| .03| .04| .05| .06| .07| .08| …  
 ---|---|---|---|---|---|---|---|---|---|---  
-0.0| .5000| .5040| .5080| .5120| .5160| .5199| .5239| .5279| .5319| …  
-0.1| .5398| .5438| .5478| .5517| .5557| .5596| .5636| .5675| .5714| …  
-0.2| .5793| .5832| .5871| .5910| .5948| .5987| .6026| .6064| .6103| …  
-0.3| .6179| .6217| .6255| .6293| .6331| .6368| .6406| .6443| .6480| …  
-0.4| .6554| .6591| .6628| .6664| .6700| .6736| .6772| .6808| .6844| …  
-0.5| .6915| .6950| .6985| .7019| .7054| .7088| .7123| .7157| .7190| …  
-0.6| .7257| .7291| .7324| .7357| .7389| .7422| .7454| .7486| .7517| …  
-0.7| .7580| .7611| .7642| .7673| .7704| .7734| .7764| .7794| .7823| …  
-0.8| .7881| .7910| .7939| .7967| .7995| .8023| .8051| .8078| .8106| …  
-0.9| .8159| .8186| .8212| .8238| .8264| .8289| .8315| .8340| .8365| …  
-1.0| .8413| .8438| .8461| .8485| .8508| .8531| .8554| .8577| .8599| …  
+0,0| .5000| .5040| .5080| .5120| .5160| .5199| .5239| .5279| .5319| …  
+0,1| .5398| .5438| .5478| .5517| .5557| .5596| .5636| .5675| .5714| …  
+0,2| .5793| .5832| .5871| .5910| .5948| .5987| .6026| .6064| .6103| …  
+0,3| .6179| .6217| .6255| .6293| .6331| .6368| .6406| .6443| .6480| …  
+0,4| .6554| .6591| .6628| .6664| .6700| .6736| .6772| .6808| .6844| …  
+0,5| .6915| .6950| .6985| .7019| .7054| .7088| .7123| .7157| .7190| …  
+0,6| .7257| .7291| .7324| .7357| .7389| .7422| .7454| .7486| .7517| …  
+0,7| .7580| .7611| .7642| .7673| .7704| .7734| .7764| .7794| .7823| …  
+0,8| .7881| .7910| .7939| .7967| .7995| .8023| .8051| .8078| .8106| …  
+0,9| .8159| .8186| .8212| .8238| .8264| .8289| .8315| .8340| .8365| …  
+1,0| .8413| .8438| .8461| .8485| .8508| .8531| .8554| .8577| .8599| …  
 …| …| …| …| …| …| …| …| …| …| …  
   
-##### Several online resources, both static and [interactive](https://ztable.io), allow users to compute cumulative probabilities for different values of \( z \).
+##### Diversos recursos online, tanto estáticos quanto [interativos](https://ztable.io), permitem que os usuários calculem probabilidades acumuladas para diferentes valores de \( z \).
 
 
-Using the Z table is straightforward.
+Usar a tabela Z é simples.
 
-  * The row corresponding to the \(Z\) value contains the [integer](<../integers/>) part and the first decimal place
-  * The column represents the remaining decimal places starting from the second one.
-  * The cell at the intersection of the selected row and column gives the cumulative probability up to the specified value of \( z \).
+  * A linha correspondente ao valor \(Z\) contém a parte [inteira](<../integers/>) e a primeira casa decimal
+  * A coluna representa as casas decimais restantes a partir da segunda.
+  * A célula na interseção da linha e da coluna selecionadas fornece a probabilidade acumulada até o valor especificado de \( z \).
 
 
-## Example 1
+## Exemplo 1
 
-Let us consider a simple example to illustrate how the Z table is used to determine the cumulative probability corresponding to a given value of the standardized variable \( Z \). Let us consider the case of a standardized variable \( Z \) such that:
+Vamos considerar um exemplo simples para ilustrar como a tabela Z é usada para determinar a probabilidade acumulada correspondente a um dado valor da variável padronizada \( Z \). Vamos considerar o caso de uma variável padronizada \( Z \) tal que:
 
-\[z = 0.16\]
+\[z = 0{,}16\]
 
-To find the cumulative probability to the left of the standardized variable \( z \), we locate the value 0.1 in the row and 0.06 in the column of the Z table. The intersection of these two entries gives the corresponding probability value, which in this case is 0.5636.
+Para encontrar a probabilidade acumulada à esquerda da variável padronizada \( z \), localizamos o valor 0.1 na linha e 0.06 na coluna da tabela Z. A interseção dessas duas entradas fornece o valor de probabilidade correspondente, que neste caso é 0.5636.
 
 z| .00| .01| .02| .03| .04| .05| **.06**| .07| .08| …  
 ---|---|---|---|---|---|---|---|---|---|---  
-0.0| .5000| .5040| .5080| .5120| .5160| .5199| .5239| .5279| .5319| …  
-**0.1**| .5398| .5438| .5478| .5517| .5557| .5596| **.5636**| .5675| .5714| …  
+0,0| .5000| .5040| .5080| .5120| .5160| .5199| .5239| .5279| .5319| …  
+**0,1**| .5398| .5438| .5478| .5517| .5557| .5596| **.5636**| .5675| .5714| …  
 …| …| …| …| …| …| …| …| …| …| …  
   
 
-This means that approximately 56.36% of the observations in a standard normal distribution fall below this value of \( z \). We can therefore state that the probability of the standardized variable \( Z \) being less than \( z = 0.16 \) is equal to 0.5636, that is:
+Isso significa que aproximadamente 56,36% das observações em uma distribuição normal padrão ficam abaixo desse valor de \( z \). Podemos, portanto, afirmar que a probabilidade de a variável padronizada \( Z \) ser menor que \( z = 0{,}16 \) é igual a 0.5636, ou seja:
 
-\[P(Z < 0.16) = 0.5636 \]
+\[P(Z < 0{,}16) = 0{,}5636 \]
 
 ![](/diagrams/algebrica/normal-distribution-standard-2-1.png)
 
-Since the total area under the standard normal curve equals 1, and the distribution is symmetric with respect to its [mean](<../mean-or-expected-value-of-a-random-variable/>), we can immediately deduce that
+Como a área total sob a curva normal padrão é igual a 1, e a distribuição é simétrica em relação à sua [média](<../mean-or-expected-value-of-a-random-variable/>), podemos deduzir imediatamente que
 
-\[P(Z > 0.16) = 1 - 0.5636 \]
+\[P(Z > 0{,}16) = 1 - 0{,}5636 \]
 
-Moreover, the probability that \( Z \) lies between 0 and 0.16 is obtained by subtracting the cumulative probability up to \( Z = 0 \) from that up to \( Z = 0.16 \):
+Além disso, a probabilidade de \( Z \) estar entre 0 e 0.16 é obtida subtraindo a probabilidade acumulada até \( Z = 0 \) daquela até \( Z = 0{,}16 \):
 
-\[P(0 < Z < 0.16) = P(Z < 0.16) - P(Z < 0) \]
+\[P(0 < Z < 0{,}16) = P(Z < 0{,}16) - P(Z < 0) \]
 
-Substituting the corresponding values gives
+Substituindo os valores correspondentes, obtemos
 
-\[P(0 < Z < 0.16) = 0.5636 - 0.5 = 0.0636 \]
+\[P(0 < Z < 0{,}16) = 0{,}5636 - 0{,}5 = 0{,}0636 \]
 
-Finally, due to the symmetry of the normal distribution about its mean, the probability that \( Z \) lies within the [interval](<../intervals/>) \( -0.16 < Z < 0.16 \) is twice the probability of being between 0 and 0.16:
+Por fim, devido à simetria da distribuição normal em relação à sua média, a probabilidade de \( Z \) estar dentro do [intervalo](<../intervals/>) \( -0{,}16 < Z < 0{,}16 \) é o dobro da probabilidade de estar entre 0 e 0.16:
 
-\[P(-0.16 < Z < 0.16) = 2 \times P(0 < Z < 0.16) = 0.1272 \]
+\[P(-0{,}16 < Z < 0{,}16) = 2 \times P(0 < Z < 0{,}16) = 0{,}1272 \]
 
-## Example 2
+## Exemplo 2
 
-Suppose that the average lifetime of a rechargeable battery is \( \mu = 8.0 \) hours, with a standard deviation of \( \sigma = 1.2 \) hours, and that battery life follows a normal distribution. We want to calculate the probability that a randomly selected battery lasts less than 6.5 hours.
+Suponha que a vida útil média de uma bateria recarregável seja \( \mu = 8{,}0 \) horas, com desvio padrão de \( \sigma = 1{,}2 \) horas, e que a vida útil da bateria siga uma distribuição normal. Queremos calcular a probabilidade de uma bateria escolhida aleatoriamente durar menos de 6.5 horas.
 
 
-To find the probability \( P(X < 6.5) \), we need to determine the area under the normal curve to the left of 6.5. For this purpose, we apply the standardization formula:
+Para encontrar a probabilidade \( P(X < 6{,}5) \), precisamos determinar a área sob a curva normal à esquerda de 6.5. Para isso, aplicamos a fórmula de padronização:
 
 \[z = \frac{x - \mu}{\sigma} \]
 
-where \( x \) represents the observed value of the random variable, which in this case corresponds to 6.5 hours. We have:
+onde \( x \) representa o valor observado da variável aleatória, que neste caso corresponde a 6.5 horas. Temos:
 
-\[z = \frac{6.5 - 8.0}{1.2} = \frac{-1.5}{1.2} = -1.25 \]
+\[z = \frac{6{,}5 - 8{,}0}{1{,}2} = \frac{-1{,}5}{1{,}2} = -1{,}25 \]
 
-We can then use the Z table to find \( P(Z < -1.25) \), which gives the cumulative probability associated with this value of \( z \).
+Podemos então usar a tabela Z para encontrar \( P(Z < -1{,}25) \), que fornece a probabilidade acumulada associada a esse valor de \( z \).
 
 z| .00| .01| .02| .03| .04| **.05**| .06| .07| .08| …  
 ---|---|---|---|---|---|---|---|---|---|---  
--1.0| .1587| .1562| .1539| .1515| .1492| .1469| .1446| .1423| .1401| …  
-**-1.2**| .1151| .1131| .1112| .1093| .1075| **.1056**| .1038| .1020| .1003| …  
--1.3| .0968| .0951| .0934| .0918| .0901| .0885| .0869| .0853| .0838| …  
+-1,0| .1587| .1562| .1539| .1515| .1492| .1469| .1446| .1423| .1401| …  
+**-1,2**| .1151| .1131| .1112| .1093| .1075| **.1056**| .1038| .1020| .1003| …  
+-1,3| .0968| .0951| .0934| .0918| .0901| .0885| .0869| .0853| .0838| …  
 …| …| …| …| …| …| …| …| …| …| …  
   
 
-From the intersection of the selected row and column, we obtain a probability value equal to 0.1056. The figure below illustrates where this probability is located under the standard normal curve, corresponding to the cumulative area to the left of \( z = -1.25 \).
+Da interseção da linha e da coluna selecionadas, obtemos um valor de probabilidade igual a 0.1056. A figura abaixo ilustra onde essa probabilidade está localizada sob a curva normal padrão, correspondendo à área acumulada à esquerda de \( z = -1{,}25 \).
 
 ![](/diagrams/algebrica/normal-distribution-standard-4.png)
 
-From the standard normal table, we obtain
+Da tabela normal padrão, obtemos
 
-\[P(Z < -1.25) = 0.1056 \]
+\[P(Z < -1{,}25) = 0{,}1056 \]
 
-##### This means that approximately 10.56% of all batteries are expected to last less than 6.5 hours.
+##### Isso significa que aproximadamente 10,56% de todas as baterias devem durar menos de 6.5 horas.

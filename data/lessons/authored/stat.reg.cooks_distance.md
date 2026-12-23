@@ -1,17 +1,17 @@
-# Cook's distance
+# Distância de Cook
 
-Cook's distance measures how much the fitted values of a regression change when one observation is removed, so it ranks observations by influence.
+A distância de Cook mede o quanto os valores ajustados de uma regressão mudam quando uma observação é removida, de modo que ela ordena as observações por influência.
 
-## Influence of one point
+## Influência de um ponto
 
-An observation is influential when deleting it moves the fitted line noticeably, which is not the same as being an outlier. A point with a large residual but little leverage moves nothing, while a point with a modest residual at the edge of the predictor range can move everything. Cook's distance combines the two, weighting the residual by the leverage \(h_i\) through \(D_i = r_i^2 h_i/(p(1-h_i)^2)\), with p the number of parameters.
+Uma observação é influente quando removê-la desloca a reta ajustada de forma perceptível, o que não é o mesmo que ser um valor atípico. Um ponto com resíduo grande, mas pouco alavancamento, não desloca nada, enquanto um ponto com resíduo modesto na borda do intervalo do preditor pode deslocar tudo. A distância de Cook combina os dois, ponderando o resíduo pelo alavancamento \(h_i\) por meio de \(D_i = r_i^2 h_i/(p(1-h_i)^2)\), com p o número de parâmetros.
 
-## The 4/n cutoff
+## O ponto de corte 4/n
 
-A common rule flags observations with \(D_i\) above \(4/n\). For 50 observations the threshold is \(4/50 = 0.08\), a small number that is easy to exceed and is meant to prompt inspection rather than deletion. The threshold is a screening device rather than a test, so it says nothing about whether the observation is wrong.
+Uma regra comum sinaliza observações com \(D_i\) acima de \(4/n\). Para 50 observações, o limiar é \(4/50 = 0,08\), um número pequeno, fácil de ultrapassar, e que serve para motivar uma inspeção, não uma exclusão. O limiar é um instrumento de triagem, e não um teste, de modo que não diz nada sobre se a observação está errada.
 
-## A worked check
+## Uma verificação resolvida
 
-With 40 observations the cutoff is \(4/40 = 0.1\). Suppose one point has leverage 0.2, a standardised residual of 2 and the model has 2 parameters. Then \(D = 4 \times 0.2/(2 \times 0.64) = 0.8/1.28 = 0.625\), more than six times the cutoff, so the point is worth examining. Dropping it and refitting shows the change in the slope, which is the number a reader needs.
+Com 40 observações, o ponto de corte é \(4/40 = 0,1\). Suponha que um ponto tenha alavancamento 0,2, um resíduo padronizado de 2 e que o modelo tenha 2 parâmetros. Então \(D = 4 \times 0,2/(2 \times 0,64) = 0,8/1,28 = 0,625\), mais de seis vezes o ponto de corte, de modo que vale a pena examinar o ponto. Removê-lo e reajustar o modelo mostra a mudança no coeficiente angular, que é o número de que o leitor precisa.
 
-A large distance is a question about the data rather than a verdict, so the answer belongs in the report beside the fitted model.
+Uma distância grande é uma pergunta sobre os dados, e não um veredito, de modo que a resposta pertence ao relatório, ao lado do modelo ajustado.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partitioning the sample space",
-    "section": "Partitioning the sample space",
+    "label": "Particionando o espaço amostral",
+    "section": "Particionando o espaço amostral",
     "subgoals": [
-      "List mutually exclusive parts",
-      "Check that the parts cover every case",
-      "Assign each part its probability"
+      "Listar as partes mutuamente exclusivas",
+      "Verificar se as partes cobrem todos os casos",
+      "Atribuir a cada parte a sua probabilidade"
     ]
   },
   {
-    "label": "Weighting each part",
-    "section": "Weighting each part",
+    "label": "Ponderando cada parte",
+    "section": "Ponderando cada parte",
     "subgoals": [
-      "Multiply the conditional by the part probability",
-      "Add one term for each part",
-      "Confirm the weights sum to 1"
+      "Multiplicar a condicional pela probabilidade da parte",
+      "Somar um termo para cada parte",
+      "Confirmar que os pesos somam 1"
     ]
   },
   {
-    "label": "A worked total",
-    "section": "A worked total",
+    "label": "Um total resolvido",
+    "section": "Um total resolvido",
     "subgoals": [
-      "Compute each path probability",
-      "Add the contributions",
-      "Convert a contribution into a share"
+      "Calcular a probabilidade de cada caminho",
+      "Somar as contribuições",
+      "Converter uma contribuição em uma parcela"
     ]
   }
 ]

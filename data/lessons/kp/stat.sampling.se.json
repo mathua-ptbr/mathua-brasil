@@ -1,29 +1,29 @@
 [
   {
-    "label": "The precision of an estimate",
-    "section": "The precision of an estimate",
+    "label": "A precisão de uma estimativa",
+    "section": "A precisão de uma estimativa",
     "subgoals": [
-      "Define the standard error",
-      "Contrast it with the standard deviation",
-      "Connect it to a second sample"
+      "Definir o erro padrão",
+      "Contrastá-lo com o desvio padrão",
+      "Conectá-lo a uma segunda amostra"
     ]
   },
   {
-    "label": "The square root of the sample size",
-    "section": "The square root of the sample size",
+    "label": "A raiz quadrada do tamanho da amostra",
+    "section": "A raiz quadrada do tamanho da amostra",
     "subgoals": [
-      "State the formula",
-      "Explain the square root",
-      "Say what quadrupling the sample does"
+      "Enunciar a fórmula",
+      "Explicar a raiz quadrada",
+      "Dizer o que quadruplicar a amostra faz"
     ]
   },
   {
-    "label": "Comparing with the standard deviation",
-    "section": "Comparing with the standard deviation",
+    "label": "Comparando com o desvio padrão",
+    "section": "Comparação com o desvio padrão",
     "subgoals": [
-      "Say which changes with the sample",
-      "Name the common confusion",
-      "Note the shared units"
+      "Dizer qual muda com a amostra",
+      "Nomear a confusão comum",
+      "Observar as unidades compartilhadas"
     ]
   }
 ]

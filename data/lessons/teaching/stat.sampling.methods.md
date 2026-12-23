@@ -1,27 +1,27 @@
-# Sampling methods
+# Métodos de amostragem
 
-A sample is a subset of a population. The sampling method determines whether the sample can support a general claim about the whole population.
+Uma amostra é um subconjunto de uma população. O método de amostragem determina se a amostra pode sustentar uma afirmação geral sobre toda a população.
 
-## Simple and systematic samples
+## Amostras aleatórias simples e sistemáticas
 
-A simple random sample gives every unit the same chance of selection and makes selections independent.
+Uma amostra aleatória simples dá a cada unidade a mesma chance de seleção e torna as seleções independentes.
 
-A systematic sample selects every $k$th unit from a list after a random start. If the list has $N$ units, the sampling interval is often $k=N/n$. The number selected is about $N/k$.
+Uma amostra sistemática seleciona cada $k$-ésima unidade de uma lista após um início aleatório. Se a lista tem $N$ unidades, o intervalo de amostragem é frequentemente $k=N/n$. O número selecionado é aproximadamente $N/k$.
 
-Systematic sampling is easy to administer. It can fail when the list has a repeating pattern that matches the interval.
+A amostragem sistemática é fácil de administrar. Ela pode falhar quando a lista tem um padrão repetitivo que coincide com o intervalo.
 
-## Cluster samples
+## Amostras por conglomerados
 
-A cluster sample divides the population into clusters, selects whole clusters at random and studies every unit inside the selected clusters.
+Uma amostra por conglomerados divide a população em conglomerados, seleciona conglomerados inteiros ao acaso e estuda cada unidade dentro dos conglomerados selecionados.
 
-If each cluster has $m$ units and the design selects $c$ clusters, the sample size is $cm$. Cluster sampling is cheap when the clusters are already grouped geographically.
+Se cada conglomerado tem $m$ unidades e o delineamento seleciona $c$ conglomerados, o tamanho da amostra é $cm$. A amostragem por conglomerados é barata quando os conglomerados já estão agrupados geograficamente.
 
-It usually has a larger design effect than simple random sampling because units inside a cluster tend to be similar.
+Ela geralmente tem um efeito de delineamento maior do que a amostragem aleatória simples, porque as unidades dentro de um conglomerado tendem a ser semelhantes.
 
-## Stratified samples
+## Amostras estratificadas
 
-A stratified sample divides the population into strata and samples inside every stratum. Proportional allocation matches each stratum's share of the sample to its share of the population.
+Uma amostra estratificada divide a população em estratos e amostra dentro de cada estrato. A alocação proporcional faz com que a participação de cada estrato na amostra corresponda à sua participação na população.
 
-If a stratum is one quarter of the population and the sample size is 120, the stratum contributes 30 units.
+Se um estrato é um quarto da população e o tamanho da amostra é 120, o estrato contribui com 30 unidades.
 
-Stratification can improve precision when the strata are more homogeneous than the population. It differs from cluster sampling: strata are all sampled, while clusters are sampled as whole groups.
+A estratificação pode melhorar a precisão quando os estratos são mais homogêneos do que a população. Ela difere da amostragem por conglomerados: todos os estratos são amostrados, enquanto os conglomerados são amostrados como grupos inteiros.

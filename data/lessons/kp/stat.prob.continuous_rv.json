@@ -1,48 +1,48 @@
 [
   {
-    "label": "Definition of a continuous random variable",
-    "section": "Definition of a continuous random variable",
+    "label": "Definição de variável aleatória contínua",
+    "section": "Definição de uma variável aleatória contínua",
     "subgoals": [
-      "Map each outcome to a real X value",
-      "Zero out P(X = x0) for exact points",
-      "Drop endpoints without changing the probability"
+      "Associar cada resultado a um valor real X",
+      "Zerar P(X = x0) para pontos exatos",
+      "Descartar os extremos sem alterar a probabilidade"
     ],
     "visual": {
       "type": "stat.family",
-      "title": "Same spread, different distributions",
-      "caption": "All three densities here have standard deviation 1. Move x and compare the shaded tail with the other two: the same interval gets a different probability from each family.",
+      "title": "Mesma dispersão, distribuições diferentes",
+      "caption": "As três densidades aqui têm desvio padrão 1. Mova x e compare a cauda sombreada com as outras duas: o mesmo intervalo recebe uma probabilidade diferente de cada família.",
       "params": {
         "emphasis": "uniform",
         "x": 1
       },
       "predict": {
-        "question": "At x = 1, which family puts the most probability below that point?",
+        "question": "Em x = 1, qual família concentra a maior probabilidade abaixo desse ponto?",
         "options": [
-          "Exponential",
-          "Uniform",
+          "Exponencial",
+          "Uniforme",
           "Normal"
         ],
         "answer": 2,
-        "explain": "The normal accumulates fastest near its centre, giving about 0.84, against 0.79 for the uniform and 0.63 for the exponential."
+        "explain": "A normal acumula mais rapidamente perto do seu centro, dando cerca de 0,84, contra 0,79 da uniforme e 0,63 da exponencial."
       }
     }
   },
   {
-    "label": "Probability from the density function",
-    "section": "Probability from the density function",
+    "label": "Probabilidade a partir da função densidade",
+    "section": "Probabilidade a partir da função densidade",
     "subgoals": [
-      "Check f(x) >= 0 everywhere",
-      "Integrate f over R into 1",
-      "Integrate f from a to b for P(a<X<b)"
+      "Verificar que f(x) >= 0 em todos os pontos",
+      "Integrar f em R e obter 1",
+      "Integrar f de a até b para P(a<X<b)"
     ]
   },
   {
-    "label": "Cumulative distribution function",
-    "section": "Cumulative distribution function",
+    "label": "Função de distribuição acumulada",
+    "section": "Função de distribuição acumulada",
     "subgoals": [
-      "Accumulate F(x) by integrating f from -inf to x",
-      "Subtract F(b)-F(a) for interval probability",
-      "Differentiate F back into the density f"
+      "Acumular F(x) integrando f de -inf até x",
+      "Subtrair F(b)-F(a) para a probabilidade do intervalo",
+      "Derivar F e recuperar a densidade f"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# The Chi-Square Goodness-of-Fit Test
+# O teste de aderência qui-quadrado
 
-**Goodness of fit:** Compare observed counts $O_i$ with the counts $E_i$ expected under a null model using $\chi^2 = \sum (O_i - E_i)^2/E_i$. Large values mean the observed counts stray far from the model, relative to the size of the expected counts.
+**Aderência:** Compare as contagens observadas $O_i$ com as contagens $E_i$ esperadas sob um modelo nulo usando $\chi^2 = \sum (O_i - E_i)^2/E_i$. Valores grandes significam que as contagens observadas se afastam muito do modelo, em relação ao tamanho das contagens esperadas.
 
-## Comparing observed with expected counts
+## Comparando contagens observadas com esperadas
 
-Each term squares a discrepancy and divides by the expected count, so a difference of 2 counts matters more when 10 were expected than when 1000 were. The statistic is nonnegative and is zero exactly when every observed count equals its expected count.
+Cada termo eleva ao quadrado uma discrepância e divide pela contagem esperada, de modo que uma diferença de 2 contagens importa mais quando 10 eram esperadas do que quando 1000 eram. A estatística é não negativa e é zero exatamente quando toda contagem observada é igual à sua contagem esperada.
 
-## Worked: three categories
+## Resolvido: três categorias
 
-1. Observed counts 12, 9, 9 against expected 10, 10, 10.
-2. The terms are $4/10$, $1/10$ and $1/10$.
-3. Summing gives $\chi^2 = 0.6$, a small value consistent with the null.
+1. Contagens observadas 12, 9, 9 contra esperadas 10, 10, 10.
+2. Os termos são $4/10$, $1/10$ e $1/10$.
+3. Somando, obtém-se $\chi^2 = 0,6$, um valor pequeno consistente com a hipótese nula.
 
-## Degrees of freedom
+## Graus de liberdade
 
-For $k$ categories the statistic has $k - 1$ degrees of freedom, because the counts must add to the fixed total. A larger statistic than the critical value for the chosen alpha rejects the null model. The test says the model fits poorly; it does not say which category is responsible, so inspect the largest terms.
+Para $k$ categorias, a estatística tem $k - 1$ graus de liberdade, porque as contagens devem somar o total fixo. Uma estatística maior que o valor crítico para o alfa escolhido rejeita o modelo nulo. O teste diz que o modelo se ajusta mal; ele não diz qual categoria é a responsável, então inspecione os maiores termos.

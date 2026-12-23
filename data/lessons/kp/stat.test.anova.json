@@ -1,29 +1,29 @@
 [
   {
-    "label": "Comparing several means at once",
-    "section": "Comparing several means at once",
+    "label": "Comparando várias médias ao mesmo tempo",
+    "section": "Comparando várias médias ao mesmo tempo",
     "subgoals": [
-      "Avoid many pairwise t tests",
-      "Split variation into between and within",
-      "Expect F near 1 under the null"
+      "Evitar muitos testes t pareados",
+      "Dividir a variação entre e dentro",
+      "Esperar F próximo de 1 sob a hipótese nula"
     ]
   },
   {
-    "label": "Worked: three groups",
-    "section": "Worked: three groups",
+    "label": "Resolvido: três grupos",
+    "section": "Resolvido: três grupos",
     "subgoals": [
-      "Find group means 2, 4, 6 and grand mean 4",
-      "Compute SSB = 16 on 2 degrees of freedom",
-      "Divide MSB by MSW for F = 4"
+      "Encontrar as médias dos grupos 2, 4, 6 e a média geral 4",
+      "Calcular SSB = 16 com 2 graus de liberdade",
+      "Dividir MSB por MSW para obter F = 4"
     ]
   },
   {
-    "label": "The F ratio",
-    "section": "The F ratio",
+    "label": "A razão F",
+    "section": "A razão F",
     "subgoals": [
-      "Read F as a signal-to-noise ratio",
-      "Use k - 1 and N - k degrees of freedom",
-      "Follow a significant F with comparisons"
+      "Ler F como uma razão sinal-ruído",
+      "Usar k - 1 e N - k graus de liberdade",
+      "Após um F significativo, fazer comparações"
     ]
   }
 ]

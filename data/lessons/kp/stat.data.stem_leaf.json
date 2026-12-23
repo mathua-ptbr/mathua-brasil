@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stems and leaves",
-    "section": "Stems and leaves",
+    "label": "Ramos e folhas",
+    "section": "Ramos e folhas",
     "subgoals": [
-      "Choose a cut point for the stem",
-      "Write the remaining digit as the leaf",
-      "Recover each value from its row"
+      "Escolher um ponto de corte para o ramo",
+      "Escrever o dígito restante como folha",
+      "Recuperar cada valor a partir de sua linha"
     ]
   },
   {
-    "label": "Ordering the data",
-    "section": "Ordering the data",
+    "label": "Ordenação dos dados",
+    "section": "Ordenação dos dados",
     "subgoals": [
-      "Sort leaves within each stem",
-      "Keep every observation represented",
-      "Locate the median position in the listing"
+      "Ordenar as folhas dentro de cada ramo",
+      "Manter cada observação representada",
+      "Localizar a posição da mediana na listagem"
     ]
   },
   {
-    "label": "Reading a plot",
-    "section": "Reading a plot",
+    "label": "Leitura de um diagrama",
+    "section": "Leitura de um diagrama",
     "subgoals": [
-      "Treat each stem as an interval",
-      "Compare row lengths to find the mode",
-      "Describe the shape from the rows"
+      "Tratar cada ramo como um intervalo",
+      "Comparar os comprimentos das linhas para encontrar a moda",
+      "Descrever a forma a partir das linhas"
     ]
   }
 ]

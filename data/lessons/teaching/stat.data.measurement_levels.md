@@ -1,21 +1,21 @@
-# Levels of measurement
+# Níveis de mensuração
 
-A variable's level of measurement says which comparisons and summaries are meaningful. The four levels are nominal, ordinal, interval and ratio.
+O nível de mensuração de uma variável indica quais comparações e resumos fazem sentido. Os quatro níveis são nominal, ordinal, intervalar e de razão.
 
-## Nominal and ordinal variables
+## Variáveis nominais e ordinais
 
-A nominal variable only names a category. Eye colour, country of birth and favourite sport are nominal. The values can be counted, but they cannot be ordered.
+Uma variável nominal apenas nomeia uma categoria. Cor dos olhos, país de nascimento e esporte favorito são nominais. Os valores podem ser contados, mas não podem ser ordenados.
 
-An ordinal variable has a meaningful order. A satisfaction rating from poor to excellent is ordinal. The order matters, but the distance between neighbouring categories need not be equal.
+Uma variável ordinal tem uma ordem significativa. Uma avaliação de satisfação de ruim a excelente é ordinal. A ordem importa, mas a distância entre categorias vizinhas não precisa ser igual.
 
-## Interval and ratio variables
+## Variáveis intervalares e de razão
 
-An interval variable has equal distances between values but no true zero. Temperature in degrees Celsius is interval: the difference between 10 and 20 equals the difference between 20 and 30, but 20 degrees is not twice as warm as 10 degrees.
+Uma variável intervalar tem distâncias iguais entre os valores, mas não tem zero verdadeiro. A temperatura em graus Celsius é intervalar: a diferença entre 10 e 20 é igual à diferença entre 20 e 30, mas 20 graus não é duas vezes mais quente que 10 graus.
 
-A ratio variable has equal distances and a true zero. Height, mass and income are ratio variables. A mass of 20 kilograms is twice a mass of 10 kilograms because zero kilograms means no mass.
+Uma variável de razão tem distâncias iguais e um zero verdadeiro. Altura, massa e renda são variáveis de razão. Uma massa de 20 quilogramas é o dobro de uma massa de 10 quilogramas porque zero quilograma significa ausência de massa.
 
-## Choosing an appropriate summary
+## Escolhendo um resumo adequado
 
-Counts and modes suit nominal data. Medians suit ordinal data. Means and standard deviations suit interval or ratio data when the distribution is not badly skewed.
+Contagens e modas são adequadas para dados nominais. Medianas são adequadas para dados ordinais. Médias e desvios padrão são adequados para dados intervalares ou de razão quando a distribuição não é muito assimétrica.
 
-Ratios of values are meaningful only at the ratio level. Saying one Celsius temperature is twice another is not meaningful, even though both numbers are valid temperatures.
+Razões entre valores só fazem sentido no nível de razão. Dizer que uma temperatura em Celsius é o dobro de outra não faz sentido, mesmo que ambos os números sejam temperaturas válidas.

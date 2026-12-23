@@ -1,16 +1,16 @@
 [
   {
-    "label": "From Populations to samples",
-    "section": "From Populations to samples",
+    "label": "Das populações às amostras",
+    "section": "Das populações às amostras",
     "subgoals": [
-      "Draw a random subset from the population",
-      "Compute sample mean, variance, proportion as statistics",
-      "Repeat sampling to trace the statistic's distribution"
+      "Sortear um subconjunto aleatório da população",
+      "Calcular média, variância e proporção amostrais como estatísticas",
+      "Repetir a amostragem para traçar a distribuição da estatística"
     ],
     "visual": {
       "type": "stat.sampling",
-      "title": "The statistic has its own distribution",
-      "caption": "Each bar counts the mean of one sample. The population is fixed, yet the means spread less as the sample grows, which is why a statistic needs its own distribution.",
+      "title": "A estatística tem sua própria distribuição",
+      "caption": "Cada barra conta a média de uma amostra. A população é fixa, mas as médias se espalham menos à medida que a amostra cresce, e é por isso que uma estatística precisa de sua própria distribuição.",
       "params": {
         "population": "skewed",
         "n": 9,
@@ -18,33 +18,33 @@
         "seed": 7
       },
       "predict": {
-        "question": "As the sample size grows, the sampling distribution of the mean:",
+        "question": "À medida que o tamanho da amostra cresce, a distribuição amostral da média:",
         "options": [
-          "Narrows around the population mean",
-          "Widens",
-          "Keeps the population spread"
+          "Estreita-se em torno da média populacional",
+          "Alarga-se",
+          "Mantém a dispersão da população"
         ],
         "answer": 0,
-        "explain": "The standard error is σ/√n, so the histogram narrows as n grows. The dashed normal curve uses exactly that spread."
+        "explain": "O erro padrão é σ/√n, então o histograma se estreita à medida que n cresce. A curva normal tracejada usa exatamente essa dispersão."
       }
     }
   },
   {
-    "label": "Mean, mode, and median of a sampling distribution",
-    "section": "Mean, mode, and median of a sampling distribution",
+    "label": "Média, moda e mediana de uma distribuição amostral",
+    "section": "Média, moda e mediana de uma distribuição amostral",
     "subgoals": [
-      "Average Xbar = (4+6+5+7+8)/5 = 6",
-      "Name the most frequent value the sample mode",
-      "Split ordered values at the middle median"
+      "Média Xbar = (4+6+5+7+8)/5 = 6",
+      "Nomear o valor mais frequente como moda amostral",
+      "Dividir os valores ordenados ao meio como mediana"
     ]
   },
   {
-    "label": "Sample variance and sample standard deviation",
-    "section": "Sample variance and sample standard deviation",
+    "label": "Variância amostral e desvio padrão amostral",
+    "section": "Variância amostral e desvio padrão amostral",
     "subgoals": [
-      "Divide sum(Xi-Xbar)^2 by n-1, not n",
-      "Spend one degree of freedom on Xbar",
-      "Root S^2 into the sample standard deviation S"
+      "Dividir soma(Xi-Xbar)^2 por n-1, não por n",
+      "Gastar um grau de liberdade em Xbar",
+      "Extrair a raiz de S^2 para obter o desvio padrão amostral S"
     ]
   }
 ]

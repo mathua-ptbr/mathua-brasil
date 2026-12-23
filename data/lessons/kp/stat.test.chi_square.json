@@ -1,29 +1,29 @@
 [
   {
-    "label": "Comparing observed with expected counts",
-    "section": "Comparing observed with expected counts",
+    "label": "Comparando contagens observadas com esperadas",
+    "section": "Comparando contagens observadas com esperadas",
     "subgoals": [
-      "List observed and expected counts",
-      "Square each difference over its expectation",
-      "Sum the terms"
+      "Listar as contagens observadas e esperadas",
+      "Elevar ao quadrado cada diferença dividida pela expectativa",
+      "Somar os termos"
     ]
   },
   {
-    "label": "Worked: three categories",
-    "section": "Worked: three categories",
+    "label": "Resolvido: três categorias",
+    "section": "Resolvido: três categorias",
     "subgoals": [
-      "Take 12, 9, 9 against 10, 10, 10",
-      "Compute 4/10, 1/10, 1/10",
-      "Sum to 0.6"
+      "Considerar 12, 9, 9 contra 10, 10, 10",
+      "Calcular 4/10, 1/10, 1/10",
+      "Somar para obter 0,6"
     ]
   },
   {
-    "label": "Degrees of freedom",
-    "section": "Degrees of freedom",
+    "label": "Graus de liberdade",
+    "section": "Graus de liberdade",
     "subgoals": [
-      "Count k - 1",
-      "Compare with the critical value",
-      "Inspect the largest terms after rejection"
+      "Contar k - 1",
+      "Comparar com o valor crítico",
+      "Inspecionar os maiores termos após a rejeição"
     ]
   }
 ]

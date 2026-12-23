@@ -1,29 +1,29 @@
 [
   {
-    "label": "Trials until r successes",
-    "section": "Trials until r successes",
+    "label": "Tentativas até r sucessos",
+    "section": "Ensaios até r sucessos",
     "subgoals": [
-      "State the negative-binomial probability",
-      "Count arrangements of the earlier successes",
-      "Restrict the support to k at least r"
+      "Enunciar a probabilidade binomial negativa",
+      "Contar os arranjos dos sucessos anteriores",
+      "Restringir o suporte a k pelo menos r"
     ]
   },
   {
-    "label": "The probability of a given trial count",
-    "section": "The probability of a given trial count",
+    "label": "A probabilidade de um número de tentativas dado",
+    "section": "A probabilidade de uma dada contagem de ensaios",
     "subgoals": [
-      "Identify the final trial as a success",
-      "Evaluate the binomial coefficient",
-      "Keep the probability as an exact fraction"
+      "Identificar a tentativa final como um sucesso",
+      "Calcular o coeficiente binomial",
+      "Manter a probabilidade como fração exata"
     ]
   },
   {
-    "label": "Mean and failures",
-    "section": "Mean and failures",
+    "label": "Média e fracassos",
+    "section": "Média e falhas",
     "subgoals": [
-      "Compute E[X] = r/p",
-      "Subtract the required successes",
-      "Interpret the expected failure count"
+      "Calcular E[X] = r/p",
+      "Subtrair os sucessos exigidos",
+      "Interpretar o número esperado de fracassos"
     ]
   }
 ]

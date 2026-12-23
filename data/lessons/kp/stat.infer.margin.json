@@ -1,29 +1,29 @@
 [
   {
-    "label": "Half the interval's width",
-    "section": "Half the interval's width",
+    "label": "Metade da largura do intervalo",
+    "section": "Metade da largura do intervalo",
     "subgoals": [
-      "Define the margin",
-      "Relate it to the interval",
-      "Say what a larger margin means"
+      "Definir a margem",
+      "Relacioná-la ao intervalo",
+      "Dizer o que significa uma margem maior"
     ]
   },
   {
-    "label": "The critical value",
-    "section": "The critical value",
+    "label": "O valor crítico",
+    "section": "O valor crítico",
     "subgoals": [
-      "Choose from the confidence level",
-      "Give the 95 and 99 values",
-      "Note the confidence-precision trade"
+      "Escolher a partir do nível de confiança",
+      "Dar os valores de 95 e 99",
+      "Observar o compromisso entre confiança e precisão"
     ]
   },
   {
-    "label": "What it does not say",
-    "section": "What it does not say",
+    "label": "O que ela não diz",
+    "section": "O que ele não diz",
     "subgoals": [
-      "Name the no-bias assumption",
-      "Explain why bias is fatal",
-      "Say what to read with the interval"
+      "Nomear a suposição de ausência de viés",
+      "Explicar por que o viés é fatal",
+      "Dizer o que ler junto com o intervalo"
     ]
   }
 ]

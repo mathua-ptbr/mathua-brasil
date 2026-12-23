@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is the harmonic mean?",
-    "section": "What is the harmonic mean?",
+    "label": "O que é a média harmônica?",
+    "section": "O que é a média harmônica?",
     "subgoals": [
-      "Define harmonic mean via reciprocals",
-      "Write the M_{-1} formula",
-      "Decide when rate data calls for it"
+      "Definir a média harmônica por meio de inversos",
+      "Escrever a fórmula M_{-1}",
+      "Decidir quando dados de taxa exigem seu uso"
     ]
   },
   {
-    "label": "Example 1 \u2014 average speed over equal segments",
-    "section": "Example 1",
+    "label": "Exemplo 1 — velocidade média em trechos iguais",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Name the slower speed as the weight driver",
-      "Compute 2/(1/60 + 1/90)",
-      "Confirm against the arithmetic mean"
+      "Identificar a velocidade mais lenta como fator de peso",
+      "Calcular 2/(1/60 + 1/90)",
+      "Confirmar em comparação com a média aritmética"
     ]
   },
   {
-    "label": "Example 2 \u2014 average rate over equal periods",
-    "section": "Example 2",
+    "label": "Exemplo 2 — taxa média em períodos iguais",
+    "section": "Exemplo 2",
     "subgoals": [
-      "List the five period rates",
-      "Sum the five reciprocals and divide into 5",
-      "Compare with the naive average"
+      "Listar as cinco taxas por período",
+      "Somar os cinco inversos e dividir por 5",
+      "Comparar com a média ingênua"
     ]
   }
 ]

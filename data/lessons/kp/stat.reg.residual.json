@@ -1,29 +1,29 @@
 [
   {
-    "label": "Observed and predicted values",
-    "section": "Observed and predicted values",
+    "label": "Valores observados e previstos",
+    "section": "Valores observados e previstos",
     "subgoals": [
-      "Read the observed value",
-      "Substitute into the fitted line",
-      "Subtract prediction from observation"
+      "Ler o valor observado",
+      "Substituir na reta ajustada",
+      "Subtrair a previsão da observação"
     ]
   },
   {
-    "label": "The residual sum of squares",
-    "section": "The residual sum of squares",
+    "label": "A soma dos quadrados dos resíduos",
+    "section": "A soma dos quadrados dos resíduos",
     "subgoals": [
-      "Square each residual",
-      "Add the squares",
-      "Compare competing fits"
+      "Elevar cada resíduo ao quadrado",
+      "Somar os quadrados",
+      "Comparar ajustes concorrentes"
     ]
   },
   {
-    "label": "Reading a residual plot",
-    "section": "Reading a residual plot",
+    "label": "Ler um gráfico de resíduos",
+    "section": "Lendo um gráfico de resíduos",
     "subgoals": [
-      "Look for a pattern",
-      "Check constant spread",
-      "Spot influential points"
+      "Procurar um padrão",
+      "Verificar a dispersão constante",
+      "Identificar pontos influentes"
     ]
   }
 ]

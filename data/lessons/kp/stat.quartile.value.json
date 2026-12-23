@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quartiles as medians of halves",
-    "section": "Quartiles as medians of halves",
+    "label": "Quartis como medianas das metades",
+    "section": "Quartis como medianas das metades",
     "subgoals": [
-      "Define each quartile",
-      "Find two medians",
-      "Say which one is the median"
+      "Definir cada quartil",
+      "Encontrar duas medianas",
+      "Dizer qual delas é a mediana"
     ]
   },
   {
-    "label": "Five-number summaries",
-    "section": "Five-number summaries",
+    "label": "Resumos de cinco números",
+    "section": "Resumos de cinco números",
     "subgoals": [
-      "List the five numbers",
-      "Draw a box plot from them",
-      "Say what the summary describes"
+      "Listar os cinco números",
+      "Desenhar um box plot a partir deles",
+      "Dizer o que o resumo descreve"
     ]
   },
   {
-    "label": "Reading them from a sorted list",
-    "section": "Reading them from a sorted list",
+    "label": "Ler os quartis em uma lista ordenada",
+    "section": "Lendo-os a partir de uma lista ordenada",
     "subgoals": [
-      "Sort first",
-      "Split at the median",
-      "Check by counting from the ends"
+      "Ordenar primeiro",
+      "Dividir na mediana",
+      "Conferir contando pelas extremidades"
     ]
   }
 ]

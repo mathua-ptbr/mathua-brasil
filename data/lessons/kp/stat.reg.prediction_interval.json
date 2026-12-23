@@ -1,29 +1,29 @@
 [
   {
-    "label": "A new observation is harder to predict",
-    "section": "A new observation is harder to predict",
+    "label": "Uma nova observação é mais difícil de prever",
+    "section": "Uma nova observação é mais difícil de prever",
     "subgoals": [
-      "Separate observation noise from mean uncertainty",
-      "Add the two variance components",
-      "Explain why the interval has a floor"
+      "Separar o ruído da observação da incerteza da média",
+      "Somar os dois componentes de variância",
+      "Explicar por que o intervalo tem um piso"
     ]
   },
   {
-    "label": "The half-width",
-    "section": "The half-width",
+    "label": "A metade da largura",
+    "section": "A semi-amplitude",
     "subgoals": [
-      "Multiply the critical value by the standard error of prediction",
-      "Round the half-width",
-      "Form the two endpoints"
+      "Multiplicar o valor crítico pelo erro padrão de previsão",
+      "Arredondar a metade da largura",
+      "Formar os dois extremos"
     ]
   },
   {
-    "label": "Combining the two standard errors",
-    "section": "Combining the two standard errors",
+    "label": "Combinando os dois erros padrão",
+    "section": "Combinando os dois erros padrão",
     "subgoals": [
-      "Square the residual standard error",
-      "Square the standard error of the mean",
-      "Add and take the square root"
+      "Elevar ao quadrado o erro padrão residual",
+      "Elevar ao quadrado o erro padrão da média",
+      "Somar e extrair a raiz quadrada"
     ]
   }
 ]

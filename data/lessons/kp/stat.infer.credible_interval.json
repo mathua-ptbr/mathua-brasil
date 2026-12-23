@@ -1,29 +1,29 @@
 [
   {
-    "label": "Form the posterior",
-    "section": "Form the posterior",
+    "label": "Formar a posteriori",
+    "section": "Formar a posteriori",
     "subgoals": [
-      "State the governing relation for bayesian credible intervals",
-      "Identify the quantities in the form the posterior step",
-      "Carry out the form the posterior computation"
+      "Enunciar a relação que rege os intervalos de credibilidade bayesianos",
+      "Identificar as quantidades na etapa de formar a posteriori",
+      "Executar o cálculo da etapa de formar a posteriori"
     ]
   },
   {
-    "label": "Find the interval",
-    "section": "Find the interval",
+    "label": "Encontrar o intervalo",
+    "section": "Encontrar o intervalo",
     "subgoals": [
-      "State the governing relation for bayesian credible intervals",
-      "Identify the quantities in the find the interval step",
-      "Carry out the find the interval computation"
+      "Enunciar a relação que rege os intervalos de credibilidade bayesianos",
+      "Identificar as quantidades na etapa de encontrar o intervalo",
+      "Executar o cálculo da etapa de encontrar o intervalo"
     ]
   },
   {
-    "label": "Interpret the prior effect",
-    "section": "Interpret the prior effect",
+    "label": "Interpretar o efeito da priori",
+    "section": "Interpretar o efeito da priori",
     "subgoals": [
-      "State the governing relation for bayesian credible intervals",
-      "Identify the quantities in the interpret the prior effect step",
-      "Carry out the interpret the prior effect computation"
+      "Enunciar a relação que rege os intervalos de credibilidade bayesianos",
+      "Identificar as quantidades na etapa de interpretar o efeito da priori",
+      "Executar o cálculo da etapa de interpretar o efeito da priori"
     ]
   }
 ]

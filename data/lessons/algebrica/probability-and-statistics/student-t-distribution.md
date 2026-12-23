@@ -1,36 +1,36 @@
-> Content sourced from [Algebrica](https://algebrica.org/student-t-distribution/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/student-t-distribution/), CC BY-NC 4.0
 
-## Introduction to the student’s \(t\) distribution
+## Introdução à distribuição \(t\) de Student
 
-In statistical inference, when the goal is to draw conclusions about the mean of a normally distributed population but the [variance](<../variance/>) is unknown and must be estimated from the sample, the [standard normal distribution](<../normal-distribution/>) \(\mathcal{N}(x; 0, 1) \) is no longer the correct reference model. In such situations, the **student’s \(t\) distribution** is used because it incorporates the additional variability introduced by estimating the population variance. The student’s \(t\) [continuous random variable](<../continuous-random-variables/>) is defined as:
+Na inferência estatística, quando o objetivo é tirar conclusões sobre a média de uma população com distribuição normal, mas a [variância](<../variance/>) é desconhecida e precisa ser estimada a partir da amostra, a [distribuição normal padrão](<../normal-distribution/>) \(\mathcal{N}(x; 0, 1) \) deixa de ser o modelo de referência correto. Nessas situações, utiliza-se a **distribuição \(t\) de Student**, pois ela incorpora a variabilidade adicional introduzida pela estimativa da variância populacional. A [variável aleatória contínua](<../continuous-random-variables/>) \(t\) de Student é definida como:
 
 \[T = \frac{Z}{\sqrt{V/k}} \]
 
-  * \( Z \) is a standard normal random variable.
-  * \( V \) is a [chi-square random variable](<../chi-square-distribution/>) with \( k \) degrees of freedom, independent of \( Z \).
-  * \( k \) denotes the degrees of freedom and determines how heavy the tails of the distribution are.
+  * \( Z \) é uma variável aleatória normal padrão.
+  * \( V \) é uma [variável aleatória qui-quadrado](<../chi-square-distribution/>) com \( k \) graus de liberdade, independente de \( Z \).
+  * \( k \) denota os graus de liberdade e determina quão pesadas são as caudas da distribuição.
 
 
-For a student’s \(t\) random variable \( T \) with \( k \) degrees of freedom, the probability density function is:
+Para uma variável aleatória \(t\) de Student \( T \) com \( k \) graus de liberdade, a função densidade de probabilidade é:
 
 \[f(t,k) = \frac{\Gamma\left(\frac{k+1}{2}\right)}{\Gamma\left(\frac{k}{2}\right)\sqrt{k\pi}} \left(1 + \frac{t^{2}}{k}\right)^{-\frac{k+1}{2}} \]
 
-This expression shows how the shape of the distribution depends on the parameter \( k \). Smaller values of \( k \) produce heavier tails, reflecting the additional uncertainty associated with estimating the population variance. As \( k \to \infty \), the density converges to the standard normal distribution \(\mathcal{N}(x; 0, 1). \)
+Essa expressão mostra como a forma da distribuição depende do parâmetro \( k \). Valores menores de \( k \) produzem caudas mais pesadas, refletindo a incerteza adicional associada à estimativa da variância populacional. Quando \( k \to \infty \), a densidade converge para a distribuição normal padrão \(\mathcal{N}(x; 0, 1). \)
 
 ![](/diagrams/algebrica/student-t-distribution.png)
 
-##### The plot visually highlights how the \(t\) curves gradually tighten around the center as the degrees of freedom grow, illustrating the smooth transition from a heavier-tailed distribution to the familiar bell shape of the normal model.
+##### O gráfico destaca visualmente como as curvas \(t\) se estreitam gradualmente em torno do centro à medida que os graus de liberdade aumentam, ilustrando a transição suave de uma distribuição de caudas mais pesadas para a conhecida forma de sino do modelo normal.
 
-  * The total area under the curve equals 1. This means that the [integral](<../definite-integrals/>) of its probability density function over the entire real line, from \(-\infty\) to \(+\infty\), is equal to 1.
+  * A área total sob a curva é igual a 1. Isso significa que a [integral](<../definite-integrals/>) de sua função densidade de probabilidade ao longo de toda a reta real, de \(-\infty\) a \(+\infty\), é igual a 1.
 
-  * The curve is [symmetric](<../even-and-odd-functions/>) around the [mean](<../introduction-to-the-mean/>) 0. Because the student’s \(t\) distribution is centered at zero and is symmetric, half of the total probability lies on each side of the origin.
+  * A curva é [simétrica](<../even-and-odd-functions/>) em torno da [média](<../introduction-to-the-mean/>) 0. Como a distribuição \(t\) de Student é centrada em zero e é simétrica, metade da probabilidade total está de cada lado da origem.
 
-  * The curve has two [inflection points](<../maximum-minimum-and-inflection-points/>), whose location depends on the degrees of freedom \(k\). For small \(k\), the inflection points lie farther from the center, reflecting the heavier tails; as \(k\) increases, they move closer to 0, approaching those of the standard normal curve.
+  * A curva tem dois [pontos de inflexão](<../maximum-minimum-and-inflection-points/>), cuja localização depende dos graus de liberdade \(k\). Para \(k\) pequeno, os pontos de inflexão ficam mais distantes do centro, refletindo as caudas mais pesadas; à medida que \(k\) aumenta, eles se aproximam de 0, aproximando-se dos da curva normal padrão.
 
-  * The curve is [asymptotic](<../algebrica.org/asymptotes/>) to the x-axis. As \(t\) moves farther away from the center, the probability density approaches (0), but more slowly than the normal distribution when \(k\) is small, due to its heavier tails.
+  * A curva é [assintótica](<../algebrica.org/asymptotes/>) ao eixo x. À medida que \(t\) se afasta do centro, a densidade de probabilidade se aproxima de (0), mas mais lentamente do que a distribuição normal quando \(k\) é pequeno, devido às suas caudas mais pesadas.
 
 
-## Key features
+## Características principais
 
   * \[\text{1. } \quad f(t; k) = \frac{\Gamma\left(\frac{k+1}{2}\right)} {\Gamma\left(\frac{k}{2}\right)\sqrt{k\pi}} \left(1 + \frac{t^{2}}{k}\right)^{-\frac{k+1}{2}} \]
 
@@ -39,61 +39,61 @@ This expression shows how the shape of the distribution depends on the parameter
   * \[\text{3. } \quad \sigma^{2} = \mathrm{Var}(T) = \frac{k}{k-2} \quad \text{for } k > 2 \]
 
 
-##### Each expression summarizes a fundamental property of the student’s \(t\) distribution, whose center is fixed at zero while its spread and tail behavior depend entirely on the degrees of freedom \(k\).
+##### Cada expressão resume uma propriedade fundamental da distribuição \(t\) de Student, cujo centro é fixado em zero, enquanto sua dispersão e o comportamento das caudas dependem inteiramente dos graus de liberdade \(k\).
 
-The mean and variance of the student’s \(t\) distribution exist only when the integrals that define them converge. For \(k \le 1\) the integral for the mean diverges, and for \(k \le 2\) the integral for the variance diverges because the distribution has heavy tails, meaning that the density decreases so slowly that observations far from the center contribute enough to make the integral infinite.
+A média e a variância da distribuição \(t\) de Student existem apenas quando as integrais que as definem convergem. Para \(k \le 1\) a integral da média diverge, e para \(k \le 2\) a integral da variância diverge, porque a distribuição tem caudas pesadas, ou seja, a densidade diminui tão lentamente que observações distantes do centro contribuem o suficiente para tornar a integral infinita.
 
-## Symmetry of the student’s \(t\) distribution
+## Simetria da distribuição \(t\) de Student
 
-The student’s \(t\) distribution is symmetric around zero, and this structural property has important consequences for how its critical values are interpreted. Because the left and right sides of the curve are mirror images of one another, every probability located on one tail corresponds to an equal probability on the opposite tail. This symmetry can be expressed through the relationship
+A distribuição \(t\) de Student é simétrica em torno de zero, e essa propriedade estrutural tem consequências importantes para a interpretação de seus valores críticos. Como os lados esquerdo e direito da curva são imagens espelhadas um do outro, toda probabilidade localizada em uma cauda corresponde a uma probabilidade igual na cauda oposta. Essa simetria pode ser expressa pela relação
 
 \[t_{1-\alpha} = -\,t_{\alpha} \]
 
-which states that the \(t\) value leaving an area of \(1 - \alpha\) in the right tail is simply the negative of the \(t\) value leaving an area of \(\alpha\) in that same tail. Equivalently, the [quantile](<../median/>) on the left that captures probability \(\alpha\) is positioned at the same height as its right-tail counterpart but reflected across the vertical axis.
+que afirma que o valor \(t\) que deixa uma área de \(1 - \alpha\) na cauda direita é simplesmente o negativo do valor \(t\) que deixa uma área de \(\alpha\) nessa mesma cauda. De modo equivalente, o [quantil](<../median/>) à esquerda que captura a probabilidade \(\alpha\) está posicionado na mesma altura que seu correspondente na cauda direita, mas refletido em relação ao eixo vertical.
 
 ![](/diagrams/algebrica/student-t-distribution-2.png)
 
-Assuming that the area to the left of \( t_{1-\alpha} \) is roughly 12%, the area to the right of \( t_{\alpha} \) is approximately the same, about 12%. Taken together, the two tails account for about 24% of the total area under the curve.
+Supondo que a área à esquerda de \( t_{1-\alpha} \) seja aproximadamente 12%, a área à direita de \( t_{\alpha} \) é aproximadamente a mesma, cerca de 12%. Tomadas em conjunto, as duas caudas representam cerca de 24% da área total sob a curva.
 
-##### Visually, the graph of the \(t\) density makes this behavior immediate: the curve descends from its peak at zero in a perfectly balanced way, and the shaded tail areas match in both shape and magnitude.
+##### Visualmente, o gráfico da densidade \(t\) torna esse comportamento imediato: a curva desce de seu pico em zero de maneira perfeitamente equilibrada, e as áreas sombreadas das caudas coincidem tanto em forma quanto em magnitude.
 
 
-When computing areas under the student’s \(t\) distribution, the procedure is similar to that used for other continuous distributions. In the same way that the standard normal distribution relies on [z-tables](<../standard-normal-z-table/>) to report cumulative probabilities and critical values, the \(t\) distribution uses dedicated t-tables. These tables list the critical values associated with specific tail areas, but they also account for the degrees of freedom \( k \), which determine the exact shape of the distribution.
+Ao calcular áreas sob a distribuição \(t\) de Student, o procedimento é semelhante ao usado para outras distribuições contínuas. Da mesma forma que a distribuição normal padrão se apoia em [tabelas z](<../standard-normal-z-table/>) para reportar probabilidades acumuladas e valores críticos, a distribuição \(t\) utiliza tabelas t dedicadas. Essas tabelas listam os valores críticos associados a áreas específicas de cauda, mas também levam em conta os graus de liberdade \( k \), que determinam a forma exata da distribuição.
 
-The idea is the same as in the normal case: z-tables allow you to find either the probability \( P(Z < z) \) or the z-value corresponding to a chosen area. T-tables serve the same purpose for the \(t\) distribution, with the only difference being that each row corresponds to a different value of \( k \). Because the distribution changes with \( k \), the critical values do as well.
+A ideia é a mesma do caso normal: as tabelas z permitem encontrar tanto a probabilidade \( P(Z < z) \) quanto o valor z correspondente a uma área escolhida. As tabelas t servem ao mesmo propósito para a distribuição \(t\), com a única diferença de que cada linha corresponde a um valor diferente de \( k \). Como a distribuição muda com \( k \), os valores críticos também mudam.
 
-##### In practice, both tables provide a convenient way to obtain probabilities and quantiles without performing the integral of the density function, with t-tables extending the logic of z-tables to situations where the variance must be estimated from the sample.
+##### Na prática, ambas as tabelas oferecem uma maneira conveniente de obter probabilidades e quantis sem realizar a integral da função densidade, com as tabelas t estendendo a lógica das tabelas z para situações em que a variância precisa ser estimada a partir da amostra.
 
-## Example 1
+## Exemplo 1
 
-Suppose we want to determine the value of the \(t\) statistic with \( k = 12 \) degrees of freedom that leaves an area of 0.01 in the left tail of the distribution. Because the student’s \(t\) distribution is symmetric around zero, the \(t\) value that leaves an area of 0.01 in the left tail corresponds to the negative of the \(t\) value that leaves an area of 0.01 in the right tail. In terms of quantiles, this means:
+Suponha que queremos determinar o valor da estatística \(t\) com \( k = 12 \) graus de liberdade que deixa uma área de 0,01 na cauda esquerda da distribuição. Como a distribuição \(t\) de Student é simétrica em torno de zero, o valor \(t\) que deixa uma área de 0,01 na cauda esquerda corresponde ao negativo do valor \(t\) que deixa uma área de 0,01 na cauda direita. Em termos de quantis, isso significa:
 
-\[t_{0.99} = -\,t_{0.01} \]
+\[t_{0{,}99} = -\,t_{0{,}01} \]
 
-To find the needed value, we use te T-table and look up the row corresponding to \( k = 12 \) and the column for a tail probability of 0.01. The intersection in the is shown below:
+Para encontrar o valor necessário, usamos a tabela T e procuramos a linha correspondente a \( k = 12 \) e a coluna para uma probabilidade de cauda de 0,01. A interseção é mostrada abaixo:
 
-\(k\)| 0.10| 0.05| 0.025| 0.01| …  
+\(k\)| 0,10| 0,05| 0,025| 0,01| …  
 ---|---|---|---|---|---  
-10| 1.372| 1.812| 2.228| 2.764| …  
-11| 1.363| 1.796| 2.201| 2.718| …  
-12| 1.356| 1.782| 2.179| **2.681**|  …  
-13| 1.350| 1.771| 2.160| 2.650| …  
+10| 1,372| 1,812| 2,228| 2,764| …  
+11| 1,363| 1,796| 2,201| 2,718| …  
+12| 1,356| 1,782| 2,179| **2,681**|  …  
+13| 1,350| 1,771| 2,160| 2,650| …  
 …| …| …| …| …| …  
   
-From the table we obtain:
+Da tabela obtemos:
 
-\[-t_{0.01} = -2.681 \]
+\[-t_{0{,}01} = -2{,}681 \]
 
-Thus, the \(t\) value that leaves 1% of the total probability on the left side of the distribution is: \(t_{0.99} = 2.681\).
+Assim, o valor \(t\) que deixa 1% da probabilidade total no lado esquerdo da distribuição é: \(t_{0{,}99} = 2{,}681\).
 
-## Note on tail probabilities
+## Nota sobre probabilidades de cauda
 
-Since the student’s \(t\) distribution is symmetric around zero, the probability contained in the two tails is simply twice the probability in one tail. In the example 1, the right-tail area is 0.01, and the left-tail area is the same. Therefore, the total probability outside the [interval](<../intervals/>) \([-t_{0.99},1, t_{0.99}]\) is:
+Como a distribuição \(t\) de Student é simétrica em torno de zero, a probabilidade contida nas duas caudas é simplesmente o dobro da probabilidade em uma cauda. No exemplo 1, a área da cauda direita é 0,01, e a área da cauda esquerda é a mesma. Portanto, a probabilidade total fora do [intervalo](<../intervals/>) \([-t_{0{,}99}; t_{0{,}99}]\) é:
 
-\[2 \times 0.01 = 0.02 \]
+\[2 \times 0{,}01 = 0{,}02 \]
 
-Consequently, the central area between \(-t_{0.99}\) and \(t_{0.99}\) equals:
+Consequentemente, a área central entre \(-t_{0{,}99}\) e \(t_{0{,}99}\) é igual a:
 
-\[1 - 0.02 = 0.98 \]
+\[1 - 0{,}02 = 0{,}98 \]
 
-This illustrates how single-tail critical values allow you to determine both the tail probability and the corresponding central probability under the \(t\) distribution.
+Isso ilustra como valores críticos de uma única cauda permitem determinar tanto a probabilidade da cauda quanto a probabilidade central correspondente sob a distribuição \(t\).

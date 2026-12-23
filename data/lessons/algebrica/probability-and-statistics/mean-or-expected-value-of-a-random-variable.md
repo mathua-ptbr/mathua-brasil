@@ -1,116 +1,116 @@
-> Content sourced from [Algebrica](https://algebrica.org/mean-or-expected-value-of-a-random-variable/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/mean-or-expected-value-of-a-random-variable/), CC BY-NC 4.0
 
-## What is the expected value of a random variable?
+## O que é o valor esperado de uma variável aleatória?
 
-The [mean](<../introduction-to-the-mean>) represents a fundamental statistical measure that characterizes the central tendency of a dataset. It reduces an entire distribution to a single, informative quantity indicating the point around which values are balanced.
+A [média](<../introduction-to-the-mean>) representa uma medida estatística fundamental que caracteriza a tendência central de um conjunto de dados. Ela reduz uma distribuição inteira a uma única quantidade informativa, indicando o ponto em torno do qual os valores se equilibram.
 
-Among the main types of means are the [arithmetic mean](<../arithmetic-mean>) and the [geometric mean](<../geometric-mean>), both used to summarize a finite set of numerical values. While these measures describe the central tendency of observed data, the concept of the mean can also be extended to [discrete random variables](<../discrete-random-variables>) and [continuous random variables](<../continuous-random-variables/>).
+Entre os principais tipos de médias estão a [média aritmética](<../arithmetic-mean>) e a [média geométrica](<../geometric-mean>), ambas usadas para resumir um conjunto finito de valores numéricos. Enquanto essas medidas descrevem a tendência central de dados observados, o conceito de média também pode ser estendido às [variáveis aleatórias discretas](<../discrete-random-variables>) e às [variáveis aleatórias contínuas](<../continuous-random-variables/>).
 
-Given a random variable \(X\), its mean, also called the **expected value** or mathematical expectation, is defined as the quantity \(\mu = E[X]\). It expresses the long-term average value that the random variable would produce if the same random process were repeated indefinitely under the same conditions.
+Dada uma variável aleatória \(X\), sua média, também chamada de **valor esperado** ou esperança matemática, é definida como a quantidade \(\mu = E[X]\). Ela expressa o valor médio de longo prazo que a variável aleatória produziria se o mesmo processo aleatório fosse repetido indefinidamente sob as mesmas condições.
 
-Conceptually, it marks the balance point of the distribution, the level around which the possible outcomes tend to concentrate.
+Conceitualmente, ela marca o ponto de equilíbrio da distribuição, o nível em torno do qual os resultados possíveis tendem a se concentrar.
 
 
-In the case of [discrete random variables](<../discrete-random-variables>), the mean is defined as:
+No caso das [variáveis aleatórias discretas](<../discrete-random-variables>), a média é definida como:
 
 \[\mu = E(X) = \sum_x x f(x) \]
 
-where \(x\) represents the possible values that the random variable \(X\) can take, and \(f(x)\) is the probability associated with each value of \(x\).
+onde \(x\) representa os possíveis valores que a variável aleatória \(X\) pode assumir, e \(f(x)\) é a probabilidade associada a cada valor de \(x\).
 
 
-In the case of continuous random variables, the mean is defined as:
+No caso das variáveis aleatórias contínuas, a média é definida como:
 
 \[\mu = E(X) = \int_{-\infty}^{+\infty} x f(x) dx \]
 
-where \(f(x)\) is the probability density function of the random variable \(X\), and the [integral](<..definite-integrals/>) sums the contributions of all possible values of \(x\) across the entire real line.
+onde \(f(x)\) é a função densidade de probabilidade da variável aleatória \(X\), e a [integral](<..definite-integrals/>) soma as contribuições de todos os valores possíveis de \(x\) ao longo de toda a reta real.
 
-##### In both cases, the mean is derived from the probability distribution itself. Instead of being calculated from a limited set of data points, it reflects the balance of all possible outcomes of \(X\), each contributing in proportion to how likely it is to occur.
+##### Em ambos os casos, a média é obtida a partir da própria distribuição de probabilidade. Em vez de ser calculada a partir de um conjunto limitado de pontos de dados, ela reflete o equilíbrio de todos os resultados possíveis de \(X\), cada um contribuindo proporcionalmente à sua probabilidade de ocorrência.
 
-## Properties of the expected value of a random variable
+## Propriedades do valor esperado de uma variável aleatória
 
-The expected value possesses several fundamental properties that emerge from its definition and are valid for both discrete and continuous random variables. The monotonicity property states that if one random variable is always greater than or equal to another for every possible outcome, then the same relation holds for their expected values. In other words, if for all outcomes \( \omega \) we have \( X(\omega) \ge Y(\omega) \), it follows that  
-\[E(X) \ge E(Y) \] This expresses the idea that expectation preserves order: the mean of a larger quantity cannot be smaller than the mean of a smaller one.
-
-
-The linearity with respect to constants indicates how expectation reacts to a constant multiplier. When a random variable \( X \) is multiplied by a real constant \( c \), the expected value scales by the same factor, that is,  
-\[E(cX) = c\,E(X) \] This reflects the fact that multiplying all possible values of \( X \) by the same constant simply stretches or compresses its distribution, without altering the underlying proportional relationships.
+O valor esperado possui várias propriedades fundamentais que decorrem de sua definição e são válidas tanto para variáveis aleatórias discretas quanto contínuas. A propriedade de monotonicidade afirma que, se uma variável aleatória é sempre maior ou igual a outra para todo resultado possível, então a mesma relação vale para seus valores esperados. Em outras palavras, se para todos os resultados \( \omega \) temos \( X(\omega) \ge Y(\omega) \), segue que  
+\[E(X) \ge E(Y) \] Isso expressa a ideia de que a esperança preserva a ordem: a média de uma quantidade maior não pode ser menor que a média de uma quantidade menor.
 
 
-Finally, the additivity property establishes that the expected value of the sum of two random variables equals the sum of their individual expectations:  
-\[E(X + Y) = E(X) + E(Y) \] This result is particularly important because it holds regardless of whether the variables are independent or not.
+A linearidade em relação a constantes indica como a esperança reage a um multiplicador constante. Quando uma variável aleatória \( X \) é multiplicada por uma constante real \( c \), o valor esperado é multiplicado pelo mesmo fator, ou seja,  
+\[E(cX) = c\,E(X) \] Isso reflete o fato de que multiplicar todos os valores possíveis de \( X \) pela mesma constante simplesmente estica ou comprime sua distribuição, sem alterar as relações proporcionais subjacentes.
 
-## Expectation for jointly distributed variables
 
-The concept of the mean, or expected value, can also be extended to functions of two random variables \(X\) and \(Y\) that follow a joint probability distribution \(f(x, y)\). In this case, we can compute the expected value of a new variable \(g(X, Y)\), defined in terms of \(X\) and \(Y\).
+Por fim, a propriedade de aditividade estabelece que o valor esperado da soma de duas variáveis aleatórias é igual à soma de suas esperanças individuais:  
+\[E(X + Y) = E(X) + E(Y) \] Esse resultado é particularmente importante porque vale independentemente de as variáveis serem independentes ou não.
 
-For discrete random variables, the expected value is given by:
+## Esperança para variáveis conjuntamente distribuídas
+
+O conceito de média, ou valor esperado, também pode ser estendido a funções de duas variáveis aleatórias \(X\) e \(Y\) que seguem uma distribuição de probabilidade conjunta \(f(x, y)\). Nesse caso, podemos calcular o valor esperado de uma nova variável \(g(X, Y)\), definida em termos de \(X\) e \(Y\).
+
+Para variáveis aleatórias discretas, o valor esperado é dado por:
 
 \[\mu_{g(X,Y)} = E[g(X,Y)] = \sum_x \sum_y g(x, y) f(x, y) \]
 
-For continuous random variables, the expression becomes:
+Para variáveis aleatórias contínuas, a expressão se torna:
 
 \[\mu_{g(X,Y)} = E[g(X,Y)] = \int_{-\infty}^{+\infty} \int_{-\infty}^{+\infty} g(x, y) f(x, y) dx dy \]
 
-In both forms, the mean represents the weighted average of the function \(g(X, Y)\), where the weights are provided by the joint probability distribution of \(X\) and \(Y\).
+Em ambas as formas, a média representa a média ponderada da função \(g(X, Y)\), onde os pesos são fornecidos pela distribuição de probabilidade conjunta de \(X\) e \(Y\).
 
-## Example 1
+## Exemplo 1
 
-Consider a discrete random variable \(X\) that represents the number of defective items found in a random sample of two products taken from a batch where 10% of all items are defective. Each item can be either defective (D) or non-defective (N), and the probability of defect is the same for each draw.
+Considere uma variável aleatória discreta \(X\) que representa o número de itens defeituosos encontrados em uma amostra aleatória de dois produtos retirados de um lote em que 10% de todos os itens são defeituosos. Cada item pode ser defeituoso (D) ou não defeituoso (N), e a probabilidade de defeito é a mesma para cada retirada.
 
-The possible values of \(X\) are 0, 1, and 2, corresponding to the number of defective items in the sample. Assuming independence between draws, the probability distribution is:
+Os valores possíveis de \(X\) são 0, 1 e 2, correspondendo ao número de itens defeituosos na amostra. Supondo independência entre as retiradas, a distribuição de probabilidade é:
 
 \(x\)| 0| 1| 2  
 ---|---|---|---  
-\(f(x)\)| \(0.9^2\)| \(2 \cdot 0.1 \cdot 0.9\)| \(0.1^2\)  
-\(f(x)\)| 0.81| 0.18| 0.01  
+\(f(x)\)| \(0,9^2\)| \(2 \cdot 0,1 \cdot 0,9\)| \(0,1^2\)  
+\(f(x)\)| 0,81| 0,18| 0,01  
   
-Using the formula for the mean of a discrete random variable
+Usando a fórmula da média de uma variável aleatória discreta
 
 \[\mu = E(X) = \sum_x x f(x) \]
 
-we obtain:
+obtemos:
 
-\[\begin{align} \mu = E(X) &= 0 \cdot 0.81 + 1 \cdot 0.18 + 2 \cdot 0.01 \\\\[6pt] &= 0 + 0.18 + 0.02 \\\\[6pt] &= 0.20 \end{align} \]
+\[\begin{align} \mu = E(X) &= 0 \cdot 0,81 + 1 \cdot 0,18 + 2 \cdot 0,01 \\\\[6pt] &= 0 + 0,18 + 0,02 \\\\[6pt] &= 0,20 \end{align} \]
 
-The expected number of defective items in the two-product sample is therefore 0.2. This means that, on average, one defective item is expected every five samples of two products drawn under the same conditions.
+O número esperado de itens defeituosos na amostra de dois produtos é, portanto, 0,2. Isso significa que, em média, espera-se um item defeituoso a cada cinco amostras de dois produtos retirados sob as mesmas condições.
 
-## Example 2
+## Exemplo 2
 
-Let’s now consider an example that involves the continuous case, where the random variable can take infinitely many values within a given interval. We will study the lifetime, measured in hours, of a light bulb, assuming that longer lifetimes are more likely than shorter ones. The random variable \( X \) represents the lifetime of a light bulb, and its [probability density function](<../continuous-random-variables/>) is defined as:
+Consideremos agora um exemplo que envolve o caso contínuo, em que a variável aleatória pode assumir infinitos valores dentro de um dado intervalo. Estudaremos a vida útil, medida em horas, de uma lâmpada, supondo que vidas úteis mais longas são mais prováveis que as mais curtas. A variável aleatória \( X \) representa a vida útil de uma lâmpada, e sua [função densidade de probabilidade](<../continuous-random-variables/>) é definida como:
 
-\[f(x) = \begin{cases} \dfrac{2x}{25^2} & 0 \le x \le 25 \\\\[6pt] 0 & \text{otherwise} \end{cases} \]
+\[f(x) = \begin{cases} \dfrac{2x}{25^2} & 0 \le x \le 25 \\\\[6pt] 0 & \text{caso contrário} \end{cases} \]
 
-The expected value, or mean, represents the theoretical average lifetime of the bulb.  
-For a continuous random variable, it is defined as:
+O valor esperado, ou média, representa a vida útil média teórica da lâmpada.  
+Para uma variável aleatória contínua, ele é definido como:
 
 \[\mu = E(X) = \int_{-\infty}^{+\infty} x f(x)\,dx \]
 
-Since the density is zero outside the interval \([0,25]\), this simplifies to:
+Como a densidade é zero fora do intervalo \([0,25]\), isso se simplifica para:
 
 \[\mu = \int_0^{25} x \cdot \frac{2x}{25^2}\,dx \]
 
-This expression calculates the weighted average of all possible lifetimes, where each value \( x \) is weighted by its likelihood according to \( f(x) \).
+Essa expressão calcula a média ponderada de todas as vidas úteis possíveis, em que cada valor \( x \) é ponderado por sua probabilidade de acordo com \( f(x) \).
 
 
-We can now compute the integral:
+Podemos agora calcular a integral:
 
 \[\mu = \frac{2}{25^2} \int_0^{25} x^2\,dx \]
 
-Let’s focus on the integral, which can be solved directly. We have:
+Vamos nos concentrar na integral, que pode ser resolvida diretamente. Temos:
 
 \[\int_0^{25} x^2\,dx = \frac{25^3}{3} = \frac{15625}{3} \]
 
-In fact, by integrating \( x^2 \), we obtain its antiderivative \( \tfrac{1}{3}x^3 \). Evaluating it at the limits from 0 to 25 gives:
+De fato, integrando \( x^2 \), obtemos sua primitiva \( \tfrac{1}{3}x^3 \). Calculando-a nos limites de 0 a 25, obtemos:
 
 \[\frac{1}{3} \cdot 25^3 - \frac{1}{3} \cdot 0^3 = \frac{25^3}{3} \]
 
-which represents the value of the definite integral.
+que representa o valor da integral definida.
 
 
-Substituting this result we obtain:
+Substituindo esse resultado, obtemos:
 
 \[\mu = \frac{2}{625} \cdot \frac{15625}{3} = \frac{50}{3} \]
 
-Therefore, the mean lifetime of the light bulb is:
+Portanto, a vida útil média da lâmpada é:
 
-\[\mu = \frac{50}{3} \approx 16.67 \text{ hours} \]
+\[\mu = \frac{50}{3} \approx 16,67 \text{ horas} \]

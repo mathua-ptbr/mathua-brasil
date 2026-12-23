@@ -1,19 +1,19 @@
-# The z-score
+# O escore z
 
-## Standard deviations from the mean
+## Desvios padrão em relação à média
 
-A z-score says how many standard deviations a value lies from the mean, and in which direction. It is the difference from the mean divided by the standard deviation, so a value one standard deviation above the mean has a z-score of one.
+Um escore z diz quantos desvios padrão um valor está distante da média e em qual direção. É a diferença em relação à média dividida pelo desvio padrão, então um valor que está um desvio padrão acima da média tem escore z igual a um.
 
-The division is what makes values from different distributions comparable: a height and a test score have nothing in common until both are expressed in their own standard deviations.
+A divisão é o que torna comparáveis valores de distribuições diferentes: uma altura e uma nota de prova não têm nada em comum até que ambas sejam expressas em seus próprios desvios padrão.
 
-## Standardising
+## Padronização
 
-Subtracting the mean and dividing by the standard deviation turns any distribution into one with mean zero and standard deviation one, and that operation is called standardising. Every z-score is a value of the standardised version of its own data.
+Subtrair a média e dividir pelo desvio padrão transforma qualquer distribuição em uma com média zero e desvio padrão um, e essa operação é chamada de padronização. Todo escore z é um valor da versão padronizada dos seus próprios dados.
 
-The standard normal table is exactly the table of z-scores, which is why the transformation is the first step of any normal-probability question.
+A tabela da normal padrão é exatamente a tabela dos escores z, e é por isso que a transformação é o primeiro passo de qualquer questão de probabilidade com a distribuição normal.
 
-## What the sign and size mean
+## O que o sinal e o tamanho significam
 
-A positive z-score is above the mean and a negative one below, and the magnitude says how unusual the value is. In a roughly normal distribution, about two thirds of the values have z-scores between minus one and one, and almost all are within three.
+Um escore z positivo está acima da média e um negativo está abaixo, e o módulo diz quão incomum é o valor. Em uma distribuição aproximadamente normal, cerca de dois terços dos valores têm escores z entre menos um e um, e quase todos estão dentro de três.
 
-That is why a z-score of three is worth commenting on and a z-score of a half is not, regardless of the units the original measurement was in.
+É por isso que um escore z de três merece comentário e um escore z de meio não, independentemente das unidades em que a medida original foi feita.

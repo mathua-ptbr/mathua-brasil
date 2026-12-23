@@ -1,17 +1,17 @@
-# p-values and Significance
+# Valores-p e significância
 
-**p-value:** The probability, computed under the null hypothesis, of observing a test statistic at least as extreme as the one obtained. It measures compatibility with the null; it is not the probability that the null is true.
+**valor-p:** A probabilidade, calculada sob a hipótese nula, de observar uma estatística de teste pelo menos tão extrema quanto a obtida. Ele mede a compatibilidade com a hipótese nula; não é a probabilidade de que a hipótese nula seja verdadeira.
 
-## The probability of data this extreme
+## A probabilidade de dados tão extremos
 
-A small p-value says that data like ours would be unusual if the null held. A two-sided test counts both tails, a one-sided test counts only the direction of the alternative. The p-value is a summary of the evidence, not a decision: the decision comes from comparing it with the significance level fixed in advance.
+Um valor-p pequeno diz que dados como os nossos seriam incomuns se a hipótese nula fosse válida. Um teste bilateral conta as duas caudas; um teste unilateral conta apenas a direção da hipótese alternativa. O valor-p é um resumo das evidências, não uma decisão: a decisão vem da comparação dele com o nível de significância fixado previamente.
 
-## Worked: comparing p with alpha
+## Resolvido: comparando p com alfa
 
-1. A test gives p = 0.03 and alpha is 0.05.
-2. Since 0.03 < 0.05, the result is statistically significant and the null is rejected.
-3. With p = 0.20 the same test would fail to reject, because the data are not unusual enough under the null.
+1. Um teste fornece p = 0,03 e alfa é 0,05.
+2. Como 0,03 < 0,05, o resultado é estatisticamente significativo e a hipótese nula é rejeitada.
+3. Com p = 0,20, o mesmo teste não rejeitaria, porque os dados não são suficientemente incomuns sob a hipótese nula.
 
-## What a p-value does not say
+## O que um valor-p não diz
 
-It does not give the probability that the null is true, the size of the effect, or the probability that a replication will succeed. A tiny effect in a huge sample can produce a tiny p-value, and a large effect in a small sample can produce a large one. Report the effect size and interval alongside the p-value.
+Ele não fornece a probabilidade de que a hipótese nula seja verdadeira, o tamanho do efeito nem a probabilidade de que uma replicação tenha sucesso. Um efeito minúsculo em uma amostra enorme pode produzir um valor-p minúsculo, e um efeito grande em uma amostra pequena pode produzir um valor-p grande. Relate o tamanho do efeito e o intervalo de confiança junto com o valor-p.

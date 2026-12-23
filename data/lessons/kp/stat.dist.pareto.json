@@ -1,29 +1,29 @@
 [
   {
-    "label": "The tail index",
-    "section": "The tail index",
+    "label": "O índice da cauda",
+    "section": "O índice de cauda",
     "subgoals": [
-      "Write the survival function",
-      "Evaluate survival at twice the minimum",
-      "Connect a small index to heavy tails"
+      "Escrever a função de sobrevivência",
+      "Calcular a sobrevivência no dobro do mínimo",
+      "Relacionar um índice pequeno a caudas pesadas"
     ]
   },
   {
-    "label": "The mean",
-    "section": "The mean",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Apply the mean formula",
-      "State the condition on the index",
-      "Explain the divergence near 1"
+      "Aplicar a fórmula da média",
+      "Enunciar a condição sobre o índice",
+      "Explicar a divergência próxima de 1"
     ]
   },
   {
-    "label": "A worked example",
-    "section": "A worked example",
+    "label": "Um exemplo resolvido",
+    "section": "Um exemplo resolvido",
     "subgoals": [
-      "Compute the mean of the tail",
-      "Take a share above a threshold",
-      "Read the result as concentration"
+      "Calcular a média da cauda",
+      "Obter uma fração acima de um limiar",
+      "Interpretar o resultado como concentração"
     ]
   }
 ]

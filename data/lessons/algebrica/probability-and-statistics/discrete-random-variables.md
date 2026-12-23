@@ -1,105 +1,105 @@
-> Content sourced from [Algebrica](https://algebrica.org/discrete-random-variables/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/discrete-random-variables/), CC BY-NC 4.0
 
-## Definition of a discrete random variable
+## Definição de uma variável aleatória discreta
 
-A **discrete random variable** is a function that assigns a real number to each element of a discrete sample space. In other words, it maps the possible outcomes of a random experiment to numerical values that can be analyzed statistically. Formally, a discrete random variable is a function:
+Uma **variável aleatória discreta** é uma função que associa um número real a cada elemento de um espaço amostral discreto. Em outras palavras, ela mapeia os resultados possíveis de um experimento aleatório para valores numéricos que podem ser analisados estatisticamente. Formalmente, uma variável aleatória discreta é uma função:
 
 \[X : \Omega \rightarrow \mathbb{R} \]
 
-where \(\Omega\) is a discrete sample space.
+em que \(\Omega\) é um espaço amostral discreto.
 
-##### When the sample space is continuous, composed of infinitely many infinitesimally close outcomes, we speak of [continuous random variables](<../continuous-random-variables/>).
+##### Quando o espaço amostral é contínuo, composto por infinitos resultados infinitesimalmente próximos, falamos de [variáveis aleatórias contínuas](<../continuous-random-variables/>).
 
 
-To illustrate the concept in a simple way, consider an experiment where a single die is rolled twice, and let the random variable \(X\) represent the number of sixes obtained. The possible values of \(X\) are 0, 1, and 2 where 0 means that no six appears in the two rolls, 1 means that exactly one six appears, and 2 means that both rolls show a six.
+Para ilustrar o conceito de forma simples, considere um experimento em que um único dado é lançado duas vezes, e seja a variável aleatória \(X\) o número de vezes que sai a face seis. Os valores possíveis de \(X\) são 0, 1 e 2, em que 0 significa que nenhum seis aparece nos dois lançamentos, 1 significa que exatamente um seis aparece e 2 significa que os dois lançamentos mostram seis.
 
 \(x\)| 0| 1| 2  
 ---|---|---|---  
 \[f(x)\]| \[\frac{25}{36}\]| \[\frac{10}{36}\]| \[\frac{1}{36}\]  
   
-where \(x\) represents the possible outcomes of the random variable \(X\) and \(f(x)\) represents the probability associated with each outcome. The probabilities satisfy:
+em que \(x\) representa os resultados possíveis da variável aleatória \(X\) e \(f(x)\) representa a probabilidade associada a cada resultado. As probabilidades satisfazem:
 
 \[\sum f(x) = 1 \]
 
-This is consistent with the law of total probability, which states that the sum of the probabilities of all mutually exclusive outcomes of a random variable must equal 1. It ensures that the probability distribution accounts for every possible event in the experiment.
+Isso é consistente com a lei da probabilidade total, que afirma que a soma das probabilidades de todos os resultados mutuamente exclusivos de uma variável aleatória deve ser igual a 1. Isso garante que a distribuição de probabilidade contemple todos os eventos possíveis do experimento.
 
 
-Since probability calculations can be tricky at first, the following shows how the values of \(f(x)\) for 0, 1, and 2 are obtained.
+Como os cálculos de probabilidade podem ser complicados no início, a seguir mostramos como os valores de \(f(x)\) para 0, 1 e 2 são obtidos.
 
 \[\begin{aligned} P(X = 0) &= \left(\frac{5}{6}\right)^2 = \frac{25}{36} \\\\[1em] P(X = 1) &= 2 \cdot \frac{1}{6} \cdot \frac{5}{6} = \frac{10}{36} \\\\[1em] P(X = 2) &= \left(\frac{1}{6}\right)^2 = \frac{1}{36} \end{aligned} \]
 
-  * In the case of \(x = 0\), both dice show numbers other than six. Since the probability of not getting a six on a single roll is \(\tfrac{5}{6}\), the probability that this happens twice in a row is \(\left(\tfrac{5}{6}\right)^2\).
-  * In the case of \(x = 1\), exactly one six appears in the two rolls. There are two possible ways this can happen: the first die shows a six and the second does not,  
-or the first does not show a six and the second does. Each event has a probability of \(\tfrac{1}{6} \cdot \tfrac{5}{6}\), so the total probability is \(2 \cdot \tfrac{1}{6} \cdot \tfrac{5}{6}\).
-  * Finally, in the case of \(x = 2\), both dice show a six. Since the probability of rolling a six on a single die is \(\tfrac{1}{6}\), the probability that this occurs twice in a row is \(\left(\tfrac{1}{6}\right)^2\).
+  * No caso de \(x = 0\), os dois dados mostram números diferentes de seis. Como a probabilidade de não sair seis em um único lançamento é \(\tfrac{5}{6}\), a probabilidade de isso acontecer duas vezes seguidas é \(\left(\tfrac{5}{6}\right)^2\).
+  * No caso de \(x = 1\), exatamente um seis aparece nos dois lançamentos. Há duas maneiras possíveis de isso acontecer: o primeiro dado mostra seis e o segundo não,  
+ou o primeiro não mostra seis e o segundo mostra. Cada evento tem probabilidade \(\tfrac{1}{6} \cdot \tfrac{5}{6}\), então a probabilidade total é \(2 \cdot \tfrac{1}{6} \cdot \tfrac{5}{6}\).
+  * Por fim, no caso de \(x = 2\), os dois dados mostram seis. Como a probabilidade de sair seis em um único dado é \(\tfrac{1}{6}\), a probabilidade de isso ocorrer duas vezes seguidas é \(\left(\tfrac{1}{6}\right)^2\).
 
 
-## Discrete probability distribution
+## Distribuição de probabilidade discreta
 
-A discrete random variable has a certain probability of taking each of its possible values.  
-This probability is described by a function \(f(x)\), called the probability mass function or **discrete probability distribution**. For such a distribution, the following conditions must hold:
+Uma variável aleatória discreta tem certa probabilidade de assumir cada um de seus valores possíveis.  
+Essa probabilidade é descrita por uma função \(f(x)\), chamada de função de probabilidade ou **distribuição de probabilidade discreta**. Para tal distribuição, as seguintes condições devem valer:
 
 \[\begin{aligned} & f(x) \ge 0 \\\\[8pt] & \sum_x f(x) = 1 \\\\[5pt] & P(X = x) = f(x) \end{aligned} \]
 
-These conditions ensure that all probabilities are non-negative, that their total equals one,  
-and that the probability of a specific value \(x\) is exactly given by its corresponding \(f(x)\).
+Essas condições garantem que todas as probabilidades sejam não negativas, que seu total seja igual a um  
+e que a probabilidade de um valor específico \(x\) seja exatamente dada pelo \(f(x)\) correspondente.
 
 
-When dealing with a discrete random variable \(X\), it is often useful to describe the probability that \(X\) takes a value up to a certain threshold (x). This leads to the definition of the **cumulative distribution function** , denoted by \(F(x)\):
+Ao lidar com uma variável aleatória discreta \(X\), muitas vezes é útil descrever a probabilidade de que \(X\) assuma um valor até certo limite (x). Isso leva à definição da **função de distribuição acumulada**, denotada por \(F(x)\):
 
 \[F(x) = P(X \le x) = \sum_{t \le x} f(t) \]
 
-The function \(F(x)\) expresses the total probability accumulated up to \(x\). It is defined for all real values of \(x\) and increases step by step as new probability mass is added. Being cumulative by nature, \(F(x)\) is always non-decreasing and never exceeds 1. To better illustrate the concept, let us return to the example of rolling two dice and show how the cumulative distribution function is constructed. The random variable \(X\) represents the number of sixes obtained. Its probability mass function is:
+A função \(F(x)\) expressa a probabilidade total acumulada até \(x\). Ela é definida para todos os valores reais de \(x\) e aumenta passo a passo à medida que nova massa de probabilidade é adicionada. Por ser cumulativa por natureza, \(F(x)\) é sempre não decrescente e nunca ultrapassa 1. Para ilustrar melhor o conceito, voltemos ao exemplo do lançamento de dois dados e mostremos como a função de distribuição acumulada é construída. A variável aleatória \(X\) representa o número de vezes que sai a face seis. Sua função de probabilidade é:
 
 \(x\)| 0| 1| 2  
 ---|---|---|---  
 \[f(x)\]| \[\frac{25}{36}\]| \[\frac{10}{36}\]| \[\frac{1}{36}\]  
   
-The cumulative distribution function (F(x)) is obtained by adding the probabilities  
-up to each value of \(x\):
+A função de distribuição acumulada (F(x)) é obtida somando as probabilidades  
+até cada valor de \(x\):
 
 \(x\)| 0| 1| 2  
 ---|---|---|---  
 \[F(x)\]| \[\frac{25}{36}\]| \[\frac{35}{36}\]| \[1\]  
   
-In fact, we have:
+De fato, temos:
 
 \[\begin{aligned} F(0) &= P(X \le 0) = f(0) = \tfrac{25}{36} \\\\[6pt] F(1) &= P(X \le 1) = f(0) + f(1) = \tfrac{25}{36} + \tfrac{10}{36} = \tfrac{35}{36} \\\\[6pt] F(2) &= P(X \le 2) = f(0) + f(1) + f(2) = 1 \end{aligned} \]
 
-The function \(F(x)\) shows how probability accumulates as \(x\) increases. It starts at \(\tfrac{25}{36}\) when no sixes are obtained and reaches 1 when all possible outcomes have been included.
+A função \(F(x)\) mostra como a probabilidade se acumula à medida que \(x\) aumenta. Ela começa em \(\tfrac{25}{36}\) quando nenhum seis é obtido e chega a 1 quando todos os resultados possíveis foram incluídos.
 
-## Joint probability distributions
+## Distribuições de probabilidade conjuntas
 
-In cases where the sample space is multidimensional, meaning that each outcome depends on two or more random variables, the corresponding probabilities are described by **joint probability distributions** for discrete random variables. In some experiments, two discrete random variables can occur together, each taking specific values within the same outcome. The probability of this combined occurrence is described by a function \(f(x, y)\), which assigns a probability to every possible pair \((x, y)\). We have:
+Nos casos em que o espaço amostral é multidimensional, ou seja, cada resultado depende de duas ou mais variáveis aleatórias, as probabilidades correspondentes são descritas por **distribuições de probabilidade conjuntas** para variáveis aleatórias discretas. Em alguns experimentos, duas variáveis aleatórias discretas podem ocorrer juntas, cada uma assumindo valores específicos dentro do mesmo resultado. A probabilidade dessa ocorrência combinada é descrita por uma função \(f(x, y)\), que associa uma probabilidade a cada par possível \((x, y)\). Temos:
 
 \[f(x, y) = P(X = x; \quad Y = y) \]
 
-This function expresses how likely it is that \(X\) takes the value \(x\) while, at the same time, \(Y\) takes the value \(y\). For joint probability distributions, the following conditions must hold:
+Essa função expressa a probabilidade de que \(X\) assuma o valor \(x\) enquanto, ao mesmo tempo, \(Y\) assume o valor \(y\). Para distribuições de probabilidade conjuntas, as seguintes condições devem valer:
 
 \[\begin{aligned} & f(x, y) \ge 0 \quad \forall \ (x, y) \\\\[8pt] & \sum_x \sum_y f(x, y) = 1 \\\\[5pt] & P(X = x; \ Y = y) = f(x, y) \end{aligned} \]
 
-These conditions state that all probabilities are non-negative, that their total sum over all possible pairs \((x, y)\) equals one, and that each joint probability \(P(X = x, Y = y)\) is represented by the value of \(f(x, y)\).
+Essas condições afirmam que todas as probabilidades são não negativas, que sua soma total sobre todos os pares possíveis \((x, y)\) é igual a um e que cada probabilidade conjunta \(P(X = x, Y = y)\) é representada pelo valor de \(f(x, y)\).
 
-## Example 1
+## Exemplo 1
 
-To better illustrate the concept of a joint probability distribution for discrete random variables, consider the following simple example.Consider a small box containing 4 balls, 2 white and 2 black. Two balls are drawn at random without replacement. Let:
+Para ilustrar melhor o conceito de distribuição de probabilidade conjunta para variáveis aleatórias discretas, considere o seguinte exemplo simples. Considere uma pequena caixa contendo 4 bolas, 2 brancas e 2 pretas. Duas bolas são retiradas ao acaso sem reposição. Seja:
 
-  * \(X\) = the number of black balls drawn
-  * \(Y\) = the number of white balls drawn
+  * \(X\) = o número de bolas pretas retiradas
+  * \(Y\) = o número de bolas brancas retiradas
 
 
-The possible pairs \((x, y)\) represent all combinations of black and white balls that can be drawn. Since only two balls are extracted, \(x + y = 2\), and the possible pairs are:
+Os pares possíveis \((x, y)\) representam todas as combinações de bolas pretas e brancas que podem ser retiradas. Como apenas duas bolas são extraídas, \(x + y = 2\), e os pares possíveis são:
 
 \[(0, 2),\ (1, 1),\ (2, 0) \]
 
-The joint probability distribution \(f(x, y)\) is given by:
+A distribuição de probabilidade conjunta \(f(x, y)\) é dada por:
 
 \[f(x, y) = \frac{\binom{2}{x}\binom{2}{y}}{\binom{4}{2}} \]
 
-By representing the values assumed by each pair \((x, y)\), we obtain the following table showing the joint probability distribution \(f(x, y)\):
+Representando os valores assumidos por cada par \((x, y)\), obtemos a seguinte tabela que mostra a distribuição de probabilidade conjunta \(f(x, y)\):
 
-\[\begin{array}{c|ccc|c} f(x, y) & 0 & 1 & 2 & \text{Totals} \\\\[6pt] \hline 0 & \frac{0}{6} & \frac{0}{6} & \frac{1}{6} & \frac{1}{6} \\\\[6pt] 1 & \frac{0}{6} & \frac{4}{6} & \frac{0}{6} & \frac{4}{6} \\\\[6pt] 2 & \frac{1}{6} & \frac{0}{6} & \frac{0}{6} & \frac{1}{6} \\\\[6pt] \hline \text{Totals} & \tfrac{1}{6} & \tfrac{4}{6} & \tfrac{1}{6} & 1 \end{array} \]
+\[\begin{array}{c|ccc|c} f(x, y) & 0 & 1 & 2 & \text{Totais} \\\\[6pt] \hline 0 & \frac{0}{6} & \frac{0}{6} & \frac{1}{6} & \frac{1}{6} \\\\[6pt] 1 & \frac{0}{6} & \frac{4}{6} & \frac{0}{6} & \frac{4}{6} \\\\[6pt] 2 & \frac{1}{6} & \frac{0}{6} & \frac{0}{6} & \frac{1}{6} \\\\[6pt] \hline \text{Totais} & \tfrac{1}{6} & \tfrac{4}{6} & \tfrac{1}{6} & 1 \end{array} \]
 
-This example helps visualize how probabilities can be distributed across two discrete random variables. Each cell in the table represents the likelihood of a specific combination of black and white balls being drawn. By summing across rows and columns, we obtain the marginal probabilities of \(X\) and \(Y\), confirming that the total probability of all possible outcomes equals one.
+Este exemplo ajuda a visualizar como as probabilidades podem ser distribuídas entre duas variáveis aleatórias discretas. Cada célula da tabela representa a probabilidade de uma combinação específica de bolas pretas e brancas ser retirada. Somando ao longo das linhas e colunas, obtemos as probabilidades marginais de \(X\) e \(Y\), confirmando que a probabilidade total de todos os resultados possíveis é igual a um.
 
-##### It’s a simple yet effective way to understand how joint distributions organize and relate probabilities in a two-variable system.
+##### É uma maneira simples, porém eficaz, de entender como as distribuições conjuntas organizam e relacionam probabilidades em um sistema de duas variáveis.

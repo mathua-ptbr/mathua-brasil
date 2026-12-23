@@ -1,17 +1,17 @@
-# Missing-data mechanisms and imputation
+# Mecanismos de dados ausentes e imputação
 
-Missing data can distort an analysis. The mechanism determines whether a correction is possible.
+Dados ausentes podem distorcer uma análise. O mecanismo determina se uma correção é possível.
 
-## Identify the missingness mechanism
+## Identifique o mecanismo de ausência
 
-MCAR means missingness is independent of the data. MAR means it depends on observed variables. MNAR means it depends on the missing value itself.
+MCAR significa que a ausência é independente dos dados. MAR significa que ela depende de variáveis observadas. MNAR significa que ela depende do próprio valor ausente.
 
-## Impute a value
+## Impute um valor
 
-Mean imputation replaces a missing value by the observed mean. It preserves the sample size but shrinks variance. Multiple imputation adds the uncertainty back.
+A imputação pela média substitui um valor ausente pela média observada. Ela preserva o tamanho da amostra, mas reduz a variância. A imputação múltipla acrescenta a incerteza de volta.
 
-## Measure the bias
+## Meça o viés
 
-Compare the complete-case estimate with the imputed estimate. A large difference signals that the missingness is informative. The direction of the bias depends on the mechanism.
+Compare a estimativa de casos completos com a estimativa imputada. Uma diferença grande sinaliza que a ausência é informativa. A direção do viés depende do mecanismo.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

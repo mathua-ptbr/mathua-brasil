@@ -1,17 +1,17 @@
-# Cumulative frequency tables
+# Tabelas de frequência acumulada
 
-A cumulative frequency table adds the counts of a frequency table as it goes, so each entry gives the number of observations at or below that class boundary.
+Uma tabela de frequência acumulada soma as contagens de uma tabela de frequência à medida que avança, de modo que cada entrada fornece o número de observações iguais ou inferiores àquele limite de classe.
 
-## Running totals
+## Totais acumulados
 
-A cumulative frequency is a running total, not a separate count. Take classes with frequencies 4, 7, 9 and 5. The cumulative entries are 4, 11, 20 and 25. Each entry repeats the previous one plus the next frequency, so the last entry equals the number of observations.
+Uma frequência acumulada é um total acumulado, não uma contagem separada. Considere classes com frequências 4, 7, 9 e 5. As entradas acumuladas são 4, 11, 20 e 25. Cada entrada repete a anterior mais a próxima frequência, de modo que a última entrada é igual ao número de observações.
 
-## Finding a total
+## Encontrando um total
 
-The final cumulative entry is the sample size, which makes the table a check on every earlier step. If a table of 25 observations ends at 23, two observations have been dropped or misread. The total also locates the median: for 25 observations the median is the value at position 13, which falls in the third class with cumulative entry 20.
+A entrada acumulada final é o tamanho da amostra, o que faz da tabela uma verificação de cada etapa anterior. Se uma tabela de 25 observações termina em 23, duas observações foram omitidas ou lidas incorretamente. O total também localiza a mediana: para 25 observações, a mediana é o valor na posição 13, que cai na terceira classe com entrada acumulada 20.
 
-## Recovering a class
+## Recuperando uma classe
 
-Subtract consecutive cumulative entries to recover a frequency that was lost. If the entries at the second and third boundaries are 11 and 20, the third class holds \(20 - 11 = 9\) observations. The same subtraction recovers every class except the first, whose frequency is its own cumulative entry. A gap of zero is a legitimate empty class.
+Subtraia entradas acumuladas consecutivas para recuperar uma frequência que foi perdida. Se as entradas no segundo e no terceiro limites são 11 e 20, a terceira classe contém \(20 - 11 = 9\) observações. A mesma subtração recupera todas as classes, exceto a primeira, cuja frequência é a sua própria entrada acumulada. Uma diferença de zero é uma classe vazia legítima.
 
-Cumulative counts are cheap to build and cheap to audit, which is why they appear wherever a distribution has to be read quickly.
+As contagens acumuladas são baratas de construir e baratas de auditar, e é por isso que aparecem sempre que uma distribuição precisa ser lida rapidamente.

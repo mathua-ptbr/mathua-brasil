@@ -1,26 +1,26 @@
 [
   {
-    "label": "One mode, several modes or no mode",
-    "section": "One mode, several modes or no mode",
+    "label": "Uma moda, várias modas ou nenhuma moda",
+    "section": "Uma moda, várias modas ou nenhuma moda",
     "subgoals": [
-      "Count how often each value appears",
-      "Identify data with one mode, several modes or no mode"
+      "Contar quantas vezes cada valor aparece",
+      "Identificar dados com uma moda, várias modas ou nenhuma moda"
     ]
   },
   {
-    "label": "The mode, mean and median",
-    "section": "The mode, mean and median",
+    "label": "A moda, a média e a mediana",
+    "section": "A moda, a média e a mediana",
     "subgoals": [
-      "Distinguish the mode from the mean and median",
-      "Use the mode with categorical data"
+      "Distinguir a moda da média e da mediana",
+      "Usar a moda com dados categóricos"
     ]
   },
   {
-    "label": "Finding the mode",
-    "section": "Finding the mode",
+    "label": "Encontrar a moda",
+    "section": "Encontrando a moda",
     "subgoals": [
-      "Find the mode of a list by counting frequencies",
-      "Report the mode, or state that there is no mode"
+      "Encontrar a moda de uma lista contando frequências",
+      "Indicar a moda ou afirmar que não há moda"
     ]
   }
 ]

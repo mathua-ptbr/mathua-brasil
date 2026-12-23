@@ -1,17 +1,17 @@
-# The One-Sample t Statistic
+# A estatística t para uma amostra
 
-**t statistic:** $t = (\bar{x} - \mu_0)/(s/\sqrt{n})$ replaces the unknown population standard deviation with the sample standard deviation $s$. The reference distribution is Student's t with $n - 1$ degrees of freedom, which has heavier tails than the normal.
+**estatística t:** $t = (\bar{x} - \mu_0)/(s/\sqrt{n})$ substitui o desvio padrão populacional desconhecido pelo desvio padrão amostral $s$. A distribuição de referência é a t de Student com $n - 1$ graus de liberdade, que tem caudas mais pesadas que a normal.
 
-## Replacing sigma with s
+## Substituindo sigma por s
 
-Using $s$ adds variability, because $s$ is itself estimated from the same sample. The t distribution accounts for that extra uncertainty: it is wider than the normal, especially for small samples, so the same t value is less surprising than the same z value.
+Usar $s$ acrescenta variabilidade, porque o próprio $s$ é estimado a partir da mesma amostra. A distribuição t leva em conta essa incerteza extra: ela é mais larga que a normal, especialmente para amostras pequenas, de modo que o mesmo valor de t é menos surpreendente que o mesmo valor de z.
 
-## Worked: computing t
+## Resolvido: calculando t
 
-1. A sample of 9 has mean 54, null mean 50 and sample standard deviation 6.
-2. The standard error is $6/\sqrt{9} = 2$.
-3. So $t = (54 - 50)/2 = 2$, to be compared with a t distribution on 8 degrees of freedom.
+1. Uma amostra de 9 tem média 54, média nula 50 e desvio padrão amostral 6.
+2. O erro padrão é $6/\sqrt{9} = 2$.
+3. Assim, $t = (54 - 50)/2 = 2$, a ser comparado com uma distribuição t com 8 graus de liberdade.
 
-## Degrees of freedom and heavier tails
+## Graus de liberdade e caudas mais pesadas
 
-The degrees of freedom are $n - 1$, one less than the sample size because the deviations are measured from the estimated mean. As $n$ grows the t distribution approaches the normal, so the distinction matters most for small samples. A t test is the standard one-sample test whenever $\sigma$ is unknown.
+Os graus de liberdade são $n - 1$, um a menos que o tamanho da amostra, porque os desvios são medidos a partir da média estimada. À medida que $n$ cresce, a distribuição t se aproxima da normal, de modo que a distinção importa mais para amostras pequenas. Um teste t é o teste padrão para uma amostra sempre que $\sigma$ é desconhecido.

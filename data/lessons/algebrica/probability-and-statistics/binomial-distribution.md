@@ -1,40 +1,40 @@
-> Content sourced from [Algebrica](https://algebrica.org/binomial-distribution/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/binomial-distribution/), CC BY-NC 4.0
 
-## Introduction to the binomial distribution
+## Introdução à distribuição binomial
 
-The **binomial distribution** is a discrete probability distribution that models the number of successes in a sequence of independent experiments, each one following a [Bernoulli distribution](<../bernoulli-distribution/>) with the same probability of success. In this sense, the binomial model is derived directly from repeated Bernoulli trials. In each trial, only two outcomes are possible: success or failure. The binomial model therefore quantifies, for every possible value of \( x \), the probability of observing exactly \( x \) successes in a total of \( n \) trials, assuming that the probability of success in each trial remains constant and equal to \( p \). This type of experiment must satisfy a series of properties:
+A **distribuição binomial** é uma distribuição de probabilidade discreta que modela o número de sucessos em uma sequência de experimentos independentes, cada um seguindo uma [distribuição de Bernoulli](<../bernoulli-distribution/>) com a mesma probabilidade de sucesso. Nesse sentido, o modelo binomial é derivado diretamente de ensaios de Bernoulli repetidos. Em cada ensaio, apenas dois resultados são possíveis: sucesso ou fracasso. O modelo binomial, portanto, quantifica, para cada valor possível de \( x \), a probabilidade de observar exatamente \( x \) sucessos em um total de \( n \) ensaios, supondo que a probabilidade de sucesso em cada ensaio permaneça constante e igual a \( p \). Esse tipo de experimento deve satisfazer uma série de propriedades:
 
-  * There are only two possible outcomes for each trial: success, with probability \( p \), and failure, with probability \( 1 - p \).
-  * The trials are independent.
-  * The probability of success \( p \) remains constant across all trials.
-  * The total number of trials \( n \) is fixed in advance.
-  * The random variable \( X \) represents the number of successes obtained in the sequence of trials.
-  * Each trial produces a single, mutually exclusive outcome, either success or failure.
+  * Há apenas dois resultados possíveis para cada ensaio: sucesso, com probabilidade \( p \), e fracasso, com probabilidade \( 1 - p \).
+  * Os ensaios são independentes.
+  * A probabilidade de sucesso \( p \) permanece constante em todos os ensaios.
+  * O número total de ensaios \( n \) é fixado previamente.
+  * A variável aleatória \( X \) representa o número de sucessos obtidos na sequência de ensaios.
+  * Cada ensaio produz um único resultado, mutuamente exclusivo, seja sucesso ou fracasso.
 
 
-Formally, the binomial distribution is expressed as
+Formalmente, a distribuição binomial é expressa como
 
 \[P(X = x) = b(x; n, p) = \binom{n}{x} p^{x} q^{n - x} \]
 
-where:
+onde:
 
   * \( q = 1 - p \).
-  * \( n \) represents the total number of independent trials.
-  * \( x \) is the number of observed successes.
-  * \( p \) is the probability of success in each individual trial.
-  * \( q \) is the probability of failure, equal to ( 1 - p ).
-  * \( \dbinom{n}{x} \) is the [binomial coefficient](<../binomial-coefficient>), which counts the number of distinct ways to obtain \( x \) successes out of \( n \) trials.
+  * \( n \) representa o número total de ensaios independentes.
+  * \( x \) é o número de sucessos observados.
+  * \( p \) é a probabilidade de sucesso em cada ensaio individual.
+  * \( q \) é a probabilidade de fracasso, igual a ( 1 - p ).
+  * \( \dbinom{n}{x} \) é o [coeficiente binomial](<../binomial-coefficient>), que conta o número de maneiras distintas de obter \( x \) sucessos em \( n \) ensaios.
 
 
-Considering that \( p + q = 1 \), the binomial model satisfies the fundamental condition required of any probability distribution:
+Considerando que \( p + q = 1 \), o modelo binomial satisfaz a condição fundamental exigida de qualquer distribuição de probabilidade:
 
 \[\sum_{x = 0}^{n} b(x; n, p) = 1 \]
 
-This relationship ensures that the total probability across all possible outcomes is equal to one, meaning that the distribution fully describes every potential result of the \( n \) Bernoulli trials.
+Essa relação garante que a probabilidade total em todos os resultados possíveis seja igual a um, ou seja, que a distribuição descreva completamente todos os resultados possíveis dos \( n \) ensaios de Bernoulli.
 
-##### The binomial distribution is directly related to the [binomial theorem](<../binomial-theorem>), which states that the expansion of \( (p + q)^n \) yields all possible combinations of successes and failures across \( n \) trials. Each term in this expansion corresponds to a possible number of successes \( x \), with its associated probability given precisely by the binomial formula above.
+##### A distribuição binomial está diretamente relacionada ao [teorema binomial](<../binomial-theorem>), que afirma que a expansão de \( (p + q)^n \) produz todas as combinações possíveis de sucessos e fracassos ao longo de \( n \) ensaios. Cada termo dessa expansão corresponde a um possível número de sucessos \( x \), com sua probabilidade associada dada precisamente pela fórmula binomial acima.
 
-## Key features
+## Características principais
 
   * \[\text{1. } \quad P(X = x) = b(x; n, p) = \binom{n}{x}\, p^{x}\, q^{\,n - x} \quad x = 0,1,\dots,n \]
 
@@ -45,182 +45,182 @@ This relationship ensures that the total probability across all possible outcome
   * \[\text{4. } \quad \sigma = \sqrt{\,np(1 - p)\,} \]
 
 
-##### Each expression highlights a key property of the binomial distribution, summarizing how it models the number of successes, where its average behavior lies, and how its variability increases with the number of trials.
+##### Cada expressão destaca uma propriedade fundamental da distribuição binomial, resumindo como ela modela o número de sucessos, onde está seu comportamento médio e como sua variabilidade aumenta com o número de ensaios.
 
-## Mean of the binomial distribution
+## Média da distribuição binomial
 
-The [mean](<../introduction-to-the-mean/>), or [expected value](<../mean-or-expected-value-of-a-random-variable/>), of a binomial distribution represents the average number of successes that can be expected over a large number of identical experiments. To compute the mean formally, we start from the definition of the expected value:
+A [média](<../introduction-to-the-mean/>), ou [valor esperado](<../mean-or-expected-value-of-a-random-variable/>), de uma distribuição binomial representa o número médio de sucessos que se pode esperar ao longo de um grande número de experimentos idênticos. Para calcular a média formalmente, partimos da definição do valor esperado:
 
 \[\mu = E(X) = \sum_{x=0}^{n} x \, P(X = x) = n p \]
 
-Substituting the probability mass function of the binomial distribution we have:
+Substituindo a função de probabilidade da distribuição binomial, temos:
 
 \[E(X) = \sum_{x=0}^{n} x \, \binom{n}{x} p^{x} (1 - p)^{n - x} \]
 
-Using the identity, which connects two related binomial coefficients by reducing both \( n \) and \( x \) by one:
+Usando a identidade, que conecta dois coeficientes binomiais relacionados, reduzindo tanto \( n \) quanto \( x \) em uma unidade:
 
 \[x \binom{n}{x} = n \binom{n-1}{x-1} \]
 
-the expression becomes:
+a expressão se torna:
 
 \[E(X) = n p \sum_{x=1}^{n} \binom{n-1}{x-1} p^{x-1} (1 - p)^{(n-1)-(x-1)} \]
 
-The summation term equals 1, because it corresponds to the total probability of a binomial distribution with parameters \( n - 1 \) and \( p \). Therefore, we obtain:
+O termo do somatório é igual a 1, pois corresponde à probabilidade total de uma distribuição binomial com parâmetros \( n - 1 \) e \( p \). Portanto, obtemos:
 
 \[\mu = E(X) = n p \]
 
-This shows that the mean of a binomial distribution depends linearly on both the number of trials and the probability of success in each trial. On average, we expect \( n p \) of the \( n \) experiments to produce a successful outcome.
+Isso mostra que a média de uma distribuição binomial depende linearmente tanto do número de ensaios quanto da probabilidade de sucesso em cada ensaio. Em média, esperamos que \( n p \) dos \( n \) experimentos produzam um resultado de sucesso.
 
 
-This result can also be derived by noting that the binomial random variable \( X \) can be expressed as the sum of ( n ) independent Bernoulli random variables \( X_1, X_2, \ldots, X_n \), each taking the value 1 (success) with probability \( p \) and 0 (failure) with probability \( 1 - p \):
+Esse resultado também pode ser obtido observando que a variável aleatória binomial \( X \) pode ser expressa como a soma de ( n ) variáveis aleatórias de Bernoulli independentes \( X_1, X_2, \ldots, X_n \), cada uma assumindo o valor 1 (sucesso) com probabilidade \( p \) e 0 (fracasso) com probabilidade \( 1 - p \):
 
 \[X = X_1 + X_2 + \cdots + X_n \]
 
-By the linearity of expectation:
+Pela linearidade do valor esperado:
 
 \[E(X) = E(X_1) + E(X_2) + \cdots + E(X_n) = n p \]
 
-## Variance of the binomial distribution
+## Variância da distribuição binomial
 
-The [variance](<../variance-and-covariance-of-a-random-variable/>) of a binomial distribution measures how much the number of observed successes is expected to vary around the mean value \( \mu = n p \). While the mean describes the central tendency of the distribution, the variance quantifies its spread that is, how concentrated or dispersed the outcomes are across repeated experiments. Formally, the variance is defined as:
+A [variância](<../variance-and-covariance-of-a-random-variable/>) de uma distribuição binomial mede o quanto se espera que o número de sucessos observados varie em torno do valor médio \( \mu = n p \). Enquanto a média descreve a tendência central da distribuição, a variância quantifica sua dispersão, isto é, quão concentrados ou dispersos estão os resultados ao longo de experimentos repetidos. Formalmente, a variância é definida como:
 
 \[\sigma^2 = \mathrm{Var}(X) = E(X^2) - [E(X)]^2 = n p q \]
 
-To compute it, we recall that the binomial variable \( X \) can be expressed as the sum of \( n \) independent Bernoulli variables \( X_1, X_2, \ldots, X_n \), where each trial has probability of success \( p \):
+Para calculá-la, lembramos que a variável binomial \( X \) pode ser expressa como a soma de \( n \) variáveis de Bernoulli independentes \( X_1, X_2, \ldots, X_n \), em que cada ensaio tem probabilidade de sucesso \( p \):
 
 \[X = X_1 + X_2 + \cdots + X_n \]
 
-Since the variance of a Bernoulli variable is \( \mathrm{Var}(X_i) = p(1 - p) \), and the trials are independent, the variance of their sum is simply the sum of the individual variances:
+Como a variância de uma variável de Bernoulli é \( \mathrm{Var}(X_i) = p(1 - p) \), e os ensaios são independentes, a variância de sua soma é simplesmente a soma das variâncias individuais:
 
 \[\mathrm{Var}(X) = \mathrm{Var}(X_1) + \mathrm{Var}(X_2) + \cdots + \mathrm{Var}(X_n) \]
 
-Therefore, the variance of the binomial distribution is:
+Portanto, a variância da distribuição binomial é:
 
 \[\sigma^2 = n p q \]
 
-##### This result shows that the variability of the distribution increases linearly with the number of trials \( n \), and depends on both the probability of success \( p \) and the probability of failure \( (1 - p) \).
+##### Esse resultado mostra que a variabilidade da distribuição aumenta linearmente com o número de ensaios \( n \), e depende tanto da probabilidade de sucesso \( p \) quanto da probabilidade de fracasso \( (1 - p) \).
 
-## Example 1
+## Exemplo 1
 
-Consider a factory that produces electronic sensors. Each sensor is tested to verify whether it operates correctly under specific temperature conditions. Suppose 6 sensors are selected at random from a production batch, and the probability that a single sensor passes the test is ( p = 0.7 ). We want to find the probability that exactly 4 of the 6 sensors will function properly during the test.
+Considere uma fábrica que produz sensores eletrônicos. Cada sensor é testado para verificar se opera corretamente sob condições específicas de temperatura. Suponha que 6 sensores sejam selecionados aleatoriamente de um lote de produção, e a probabilidade de que um único sensor passe no teste seja ( p = 0.7 ). Queremos encontrar a probabilidade de que exatamente 4 dos 6 sensores funcionem corretamente durante o teste.
 
 
-Assuming that each test is independent, the probability is given by:
+Supondo que cada teste seja independente, a probabilidade é dada por:
 
-\[\begin{align} b(4; 6, 0.7) &= \binom{6}{4} (0.7)^4 (0.3)^2 \\\\[5pt] &= \frac{6!}{4! \, 2!} (0.7)^4 (0.3)^2 \\\\[10pt] &= 15 \times 0.2401 \times 0.09 = 0.324135 \end{align} \]
+\[\begin{align} b(4; 6, 0{,}7) &= \binom{6}{4} (0{,}7)^4 (0{,}3)^2 \\\\[5pt] &= \frac{6!}{4! \, 2!} (0{,}7)^4 (0{,}3)^2 \\\\[10pt] &= 15 \times 0{,}2401 \times 0{,}09 = 0{,}324135 \end{align} \]
 
-##### The [factorial](<../factorial>) symbol \((!)\) indicates the product of all positive integers up to a given number.
+##### O símbolo de [fatorial](<../factorial>) \((!)\) indica o produto de todos os inteiros positivos até um determinado número.
 
-Therefore, the probability that exactly four sensors out of six will pass the test is approximately 0.324, or 32.4%.
+Portanto, a probabilidade de que exatamente quatro sensores em seis passem no teste é aproximadamente 0,324, ou 32,4%.
 
-## Cumulative binomial distribution
+## Distribuição binomial acumulada
 
-In some contexts, the goal is not to find the probability of getting exactly \( x \) successes, but rather the probability of getting no more than a certain number of successes \( r \) in \( n \) Bernoulli trials. This type of probability is obtained by summing all individual terms of the binomial distribution from \( x = 0 \) up to \( x = r \):
+Em alguns contextos, o objetivo não é encontrar a probabilidade de obter exatamente \( x \) sucessos, mas sim a probabilidade de obter no máximo um certo número de sucessos \( r \) em \( n \) ensaios de Bernoulli. Esse tipo de probabilidade é obtido somando todos os termos individuais da distribuição binomial de \( x = 0 \) até \( x = r \):
 
 \[B(r; n, p) = \sum_{x = 0}^{r} b(x; n, p) \]
 
-where \( b(x; n, p) \) represents the probability mass function of the binomial distribution. The values of the cumulative binomial distribution are often provided in dedicated tables, similar in purpose to the [standard normal Z table](<../standard-normal-z-table/>). Each entry in these tables corresponds to the cumulative probability of obtaining up to a given number of successes, for specific combinations of \( n \) and \( p \).
+onde \( b(x; n, p) \) representa a função de probabilidade da distribuição binomial. Os valores da distribuição binomial acumulada são frequentemente fornecidos em tabelas dedicadas, semelhantes em propósito à [tabela Z da normal padrão](<../standard-normal-z-table/>). Cada entrada nessas tabelas corresponde à probabilidade acumulada de obter até um determinado número de sucessos, para combinações específicas de \( n \) e \( p \).
 
-In more formal terms, the cumulative probability of the binomial distribution can be expressed as:
+Em termos mais formais, a probabilidade acumulada da distribuição binomial pode ser expressa como:
 
 \[P[X \le c] = \sum_{x = 0}^{c} \binom{n}{x} p^{x} (1 - p)^{n - x} \]
 
-This probability is often computed using cumulative binomial tables, which list pre-calculated values of \( P[X \le c] \) for selected values of \( n \) and \( p \). A simplified portion of such a table is shown below.
+Essa probabilidade é frequentemente calculada usando tabelas binomiais acumuladas, que listam valores pré-calculados de \( P[X \le c] \) para valores selecionados de \( n \) e \( p \). Uma porção simplificada de tal tabela é mostrada abaixo.
 
-n| c| p = 0.05| p = 0.10| p = 0.20| p = 0.30| p = 0.40| p = 0.50| …  
+n| c| p = 0,05| p = 0,10| p = 0,20| p = 0,30| p = 0,40| p = 0,50| …  
 ---|---|---|---|---|---|---|---|---  
-1| 0| 0.950| 0.900| 0.800| 0.700| 0.600| 0.500| …  
-1| 1| 1.000| 1.000| 1.000| 1.000| 1.000| 1.000| …  
-2| 0| 0.903| 0.810| 0.640| 0.490| 0.360| 0.250| …  
-2| 1| 0.998| 0.990| 0.960| 0.910| 0.840| 0.750| …  
-2| 2| 1.000| 1.000| 1.000| 1.000| 1.000| 1.000| …  
+1| 0| 0,950| 0,900| 0,800| 0,700| 0,600| 0,500| …  
+1| 1| 1,000| 1,000| 1,000| 1,000| 1,000| 1,000| …  
+2| 0| 0,903| 0,810| 0,640| 0,490| 0,360| 0,250| …  
+2| 1| 0,998| 0,990| 0,960| 0,910| 0,840| 0,750| …  
+2| 2| 1,000| 1,000| 1,000| 1,000| 1,000| 1,000| …  
 …| …| …| …| …| …| …| …| …  
   
-These tables allow users to quickly find cumulative probabilities without computing each term of the summation, in the same way that the [standard normal Z table](<../standard-normal-z-table/>) is used to determine cumulative probabilities under the normal distribution. The intersection between a row and a column gives the cumulative probability \( P[X \le c] \), that is, the probability of obtaining up to \( c \) successes for the corresponding value of \( n \) and \( p \).
+Essas tabelas permitem que os usuários encontrem rapidamente probabilidades acumuladas sem calcular cada termo do somatório, da mesma forma que a [tabela Z da normal padrão](<../standard-normal-z-table/>) é usada para determinar probabilidades acumuladas sob a distribuição normal. A interseção entre uma linha e uma coluna fornece a probabilidade acumulada \( P[X \le c] \), isto é, a probabilidade de obter até \( c \) sucessos para o valor correspondente de \( n \) e \( p \).
 
-##### Such tabulated values allow for quick estimation of binomial probabilities without performing the full summation manually, just as the Z table simplifies the computation of probabilities under the [normal distribution](<../normal-distribution>).
+##### Tais valores tabelados permitem uma estimativa rápida das probabilidades binomiais sem realizar manualmente o somatório completo, assim como a tabela Z simplifica o cálculo de probabilidades sob a [distribuição normal](<../normal-distribution>).
 
-## Normal approximation of the binomial distribution
+## Aproximação normal da distribuição binomial
 
-In certain cases, the binomial distribution, which is inherently discrete, can be effectively approximated by a continuous [normal distribution](<../normal-distribution>). This approximation is appropriate when the binomial distribution exhibits a roughly symmetric and bell-shaped form, closely resembling the profile of a normal curve. Such situations typically occur when the number of trials \( n \) is large and the probability of success \( p \) is not too close to 0 or 1.
+Em certos casos, a distribuição binomial, que é inerentemente discreta, pode ser efetivamente aproximada por uma [distribuição normal](<../normal-distribution>) contínua. Essa aproximação é adequada quando a distribuição binomial exibe uma forma aproximadamente simétrica e em forma de sino, assemelhando-se de perto ao perfil de uma curva normal. Tais situações ocorrem tipicamente quando o número de ensaios \( n \) é grande e a probabilidade de sucesso \( p \) não está muito próxima de 0 ou 1.
 
-In these conditions, the random variable \( X \), distributed as \( \mathrm{Bin}(n, p) \), can be approximated by a normal distribution with the same mean and variance:
+Nessas condições, a variável aleatória \( X \), distribuída como \( \mathrm{Bin}(n, p) \), pode ser aproximada por uma distribuição normal com a mesma média e variância:
 
 \[X \approx \mathcal{N}(x; n p, n p q) \]
 
-This method simplifies calculations and allows binomial probabilities to be estimated using the tools and [Z tables](https://algebrica.org/standard-normal-z-table/) associated with the normal distribution, providing accurate results in most practical applications.
+Esse método simplifica os cálculos e permite estimar probabilidades binomiais usando as ferramentas e [tabelas Z](https://algebrica.org/standard-normal-z-table/) associadas à distribuição normal, fornecendo resultados precisos na maioria das aplicações práticas.
 
 
-If \( X \) is a binomial random variable with mean \( \mu = n p \) and variance \( \sigma^2 = n p q \), then the limiting distribution of the standardized variable \( Z \), defined as:
+Se \( X \) é uma variável aleatória binomial com média \( \mu = n p \) e variância \( \sigma^2 = n p q \), então a distribuição limite da variável padronizada \( Z \), definida como:
 
 \[\frac{X - n p}{\sqrt{n p q}} \xrightarrow{d} \mathcal{N}(x; 0, 1) \quad \text{as } n \to \infty \]
 
-is the [standard normal distribution](<../normal-distribution/>):
+é a [distribuição normal padrão](<../normal-distribution/>):
 
 \[Z \sim \mathcal{N}(x; 0, 1) \]
 
-##### The notation \( \xrightarrow{d} \) denotes convergence in distribution, meaning that the probability distribution of the standardized variable gradually approaches the standard normal distribution as \( n \) increases.
+##### A notação \( \xrightarrow{d} \) denota convergência em distribuição, significando que a distribuição de probabilidade da variável padronizada se aproxima gradualmente da distribuição normal padrão à medida que \( n \) aumenta.
 
-## Example 2
+## Exemplo 2
 
-To better illustrate the normal approximation to the binomial distribution, consider a company that produces small electronic components. During quality control, each item is tested to check whether it meets the required electrical specifications. Suppose that 100 components are tested and that the probability a single component passes the test is \( p = 0.9 \). We want to find the probability that between 85 and 92 components pass the inspection successfully.
-
-
-Let \( X \) be the discrete random variable representing the number of components that pass the test. Then the probability of interest can be written as:
-
-\[P(85 \le X \le 92) = \sum_{x=85}^{92} b(x; 100, 0.9) \]
-
-Since \( n \) is large and \( p \) is not too close to 0 or 1, we can use the normal approximation with:
-
-\[\mu = n p = 100 \times 0.9 = 90 \] \[\sigma = \sqrt{n p q} = \sqrt{100 \times 0.9 \times 0.1} = 3 \]
-
-Because the binomial variable \( X \) is discrete (it only takes [integer](<../integers/>) values) and the normal distribution is continuous, the probability of \( X \) lying between 85 and 92 is better approximated by the area under the normal curve from half a unit below 85 to half a unit above 92. For this reason, we replace the discrete bounds with
-
-\[x_1 = 84.5 \quad \text{and} \quad x_2 = 92.5 \]
+Para ilustrar melhor a aproximação normal da distribuição binomial, considere uma empresa que produz pequenos componentes eletrônicos. Durante o controle de qualidade, cada item é testado para verificar se atende às especificações elétricas exigidas. Suponha que 100 componentes sejam testados e que a probabilidade de um único componente passar no teste seja \( p = 0{,}9 \). Queremos encontrar a probabilidade de que entre 85 e 92 componentes passem na inspeção com sucesso.
 
 
-We then compute the corresponding standardized values using the [transformation](<../normal-distribution>):
+Seja \( X \) a variável aleatória discreta que representa o número de componentes que passam no teste. Então a probabilidade de interesse pode ser escrita como:
+
+\[P(85 \le X \le 92) = \sum_{x=85}^{92} b(x; 100, 0{,}9) \]
+
+Como \( n \) é grande e \( p \) não está muito próximo de 0 ou 1, podemos usar a aproximação normal com:
+
+\[\mu = n p = 100 \times 0{,}9 = 90 \] \[\sigma = \sqrt{n p q} = \sqrt{100 \times 0{,}9 \times 0{,}1} = 3 \]
+
+Como a variável binomial \( X \) é discreta (assume apenas valores [inteiros](<../integers/>)) e a distribuição normal é contínua, a probabilidade de \( X \) estar entre 85 e 92 é melhor aproximada pela área sob a curva normal de meia unidade abaixo de 85 até meia unidade acima de 92. Por esse motivo, substituímos os limites discretos por
+
+\[x_1 = 84{,}5 \quad \text{and} \quad x_2 = 92{,}5 \]
+
+
+Em seguida, calculamos os valores padronizados correspondentes usando a [transformação](<../normal-distribution>):
 
 \[z = \frac{x - \mu}{\sigma} \]
 
-which gives:
+o que dá:
 
-\[z_1 = \frac{84.5 - 90}{3} = -1.83, \quad z_2 = \frac{92.5 - 90}{3} = 0.83 \]
+\[z_1 = \frac{84{,}5 - 90}{3} = -1{,}83, \quad z_2 = \frac{92{,}5 - 90}{3} = 0{,}83 \]
 
-We can write:
+Podemos escrever:
 
-\[P(85 \le X \le 92) = \sum_{x=85}^{92} b(x; 100, 0.9) \approx P(-1.83 \le Z \le 0.83) \]
-
-
-According to the standard normal distribution, we have:
-
-\[P(-1.83 \le Z \le 0.83) = P(Z \le 0.83) - P(Z \le -1.83) \]
-
-From the [standard normal Z table](<../standard-normal-z-table/>):
-
-\[P(Z \le 0.83) = 0.7967, \quad P(Z \le -1.83) = 0.0336 \]
+\[P(85 \le X \le 92) = \sum_{x=85}^{92} b(x; 100, 0{,}9) \approx P(-1{,}83 \le Z \le 0{,}83) \]
 
 
-Thus we obtain:
+De acordo com a distribuição normal padrão, temos:
 
-\[P(-1.83 \le Z \le 0.83) = 0.7967 - 0.0336 = 0.7631 \]
+\[P(-1{,}83 \le Z \le 0{,}83) = P(Z \le 0{,}83) - P(Z \le -1{,}83) \]
 
-Therefore, the probability that between 85 and 92 components pass the quality test is approximately 0.763, or 76.3%:
+Da [tabela Z da normal padrão](<../standard-normal-z-table/>):
 
-## Comparison between the binomial and hypergeometric distributions
+\[P(Z \le 0{,}83) = 0{,}7967, \quad P(Z \le -1{,}83) = 0{,}0336 \]
 
-The binomial distribution applies when each trial has the same probability of success and when one trial does not influence the next. This setting is appropriate for sampling with replacement or for situations in which the population is large enough that removing a single item does not change its overall composition. In many real-world problems, however (such as quality control), the selected items are not replaced. In these cases, the composition of the population changes after each draw, and the binomial assumptions are no longer valid. The correct model becomes the [hypergeometric distribution](<../hypergeometric-distribution>).
 
-When the population size \(N\) is not large compared with the sample size \(n\), the probability of success can no longer be treated as constant across trials. The binomial model must then be replaced by its finite-population counterpart:
+Assim obtemos:
+
+\[P(-1{,}83 \le Z \le 0{,}83) = 0{,}7967 - 0{,}0336 = 0{,}7631 \]
+
+Portanto, a probabilidade de que entre 85 e 92 componentes passem no teste de qualidade é aproximadamente 0,763, ou 76,3%:
+
+## Comparação entre as distribuições binomial e hipergeométrica
+
+A distribuição binomial se aplica quando cada ensaio tem a mesma probabilidade de sucesso e quando um ensaio não influencia o próximo. Esse cenário é adequado para amostragem com reposição ou para situações em que a população é grande o suficiente para que a remoção de um único item não altere sua composição geral. Em muitos problemas do mundo real, no entanto (como no controle de qualidade), os itens selecionados não são repostos. Nesses casos, a composição da população muda após cada retirada, e as suposições binomiais deixam de ser válidas. O modelo correto passa a ser a [distribuição hipergeométrica](<../hypergeometric-distribution>).
+
+Quando o tamanho da população \(N\) não é grande em comparação com o tamanho da amostra \(n\), a probabilidade de sucesso não pode mais ser tratada como constante entre os ensaios. O modelo binomial deve então ser substituído por sua contraparte de população finita:
 
 \[X \sim \text{Hyp}(N, K, n) \]
 
-where \(K\) is the number of successes in the population. Moving from the binomial to the hypergeometric distribution reflects the shift from independent trials with fixed probabilities to the more realistic setting of sampling without replacement.
+onde \(K\) é o número de sucessos na população. Passar da distribuição binomial para a hipergeométrica reflete a mudança de ensaios independentes com probabilidades fixas para o cenário mais realista de amostragem sem reposição.
 
-## Connection between the binomial and the Poisson distribution
+## Conexão entre a distribuição binomial e a de Poisson
 
-When the number of trials \( n \) is large and the probability of success \( p \) is small, while keeping \( n p = \lambda \) constant, the binomial distribution converges to the [Poisson Distribution](<../poisson-distribution/>):
+Quando o número de ensaios \( n \) é grande e a probabilidade de sucesso \( p \) é pequena, mantendo \( n p = \lambda \) constante, a distribuição binomial converge para a [distribuição de Poisson](<../poisson-distribution/>):
 
 \[P(X = x) = \frac{e^{-\lambda}\lambda^x}{x!} \]
 
-##### The binomial distribution thus serves as the foundation from which the Poisson model arises in the limit, offering a simplified representation of rare and independent events occurring over time or space.
+##### A distribuição binomial serve, assim, como a base a partir da qual o modelo de Poisson surge no limite, oferecendo uma representação simplificada de eventos raros e independentes que ocorrem ao longo do tempo ou do espaço.

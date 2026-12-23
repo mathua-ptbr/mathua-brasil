@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to the Bernoulli distribution",
-    "section": "Introduction to the Bernoulli distribution",
+    "label": "Introdução à distribuição de Bernoulli",
+    "section": "Introdução à distribuição de Bernoulli",
     "subgoals": [
-      "Restrict X to {0,1} for a single trial",
-      "Write P(X=x) = p^x*(1-p)^(1-x)",
-      "Split p for success against q = 1-p for failure"
+      "Restringir X a {0,1} para um único ensaio",
+      "Escrever P(X=x) = p^x*(1-p)^(1-x)",
+      "Separar p para sucesso contra q = 1-p para fracasso"
     ]
   },
   {
-    "label": "Key features",
-    "section": "Key features",
+    "label": "Características principais",
+    "section": "Características principais",
     "subgoals": [
-      "Write the pmf p^x*(1-p)^(1-x) for x in {0,1}",
-      "Read mu = p straight off the parameter",
-      "Compute sigma^2 = p(1-p) and root into sigma"
+      "Escrever a função de probabilidade p^x*(1-p)^(1-x) para x em {0,1}",
+      "Ler mu = p diretamente do parâmetro",
+      "Calcular sigma^2 = p(1-p) e extrair a raiz para obter sigma"
     ]
   },
   {
-    "label": "Mean of the Bernoulli distribution",
-    "section": "Mean of the Bernoulli distribution",
+    "label": "Média da distribuição de Bernoulli",
+    "section": "Média da distribuição de Bernoulli",
     "subgoals": [
-      "Expand E(X) into 0*(1-p) + 1*p",
-      "Collapse the sum into mu = p",
-      "Interpret p as the long-run success share"
+      "Expandir E(X) em 0*(1-p) + 1*p",
+      "Reduzir a soma a mu = p",
+      "Interpretar p como a proporção de sucessos a longo prazo"
     ]
   }
 ]

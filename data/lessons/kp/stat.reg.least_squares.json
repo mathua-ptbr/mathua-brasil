@@ -1,29 +1,29 @@
 [
   {
-    "label": "The least-squares line",
-    "section": "The least-squares line",
+    "label": "A reta de mínimos quadrados",
+    "section": "A reta de mínimos quadrados",
     "subgoals": [
-      "Write y-hat = b0 + b1 x",
-      "Use the slope formula with r and the standard deviations",
-      "Use the means to find the intercept"
+      "Escrever y-chapéu = b0 + b1 x",
+      "Usar a fórmula do coeficiente angular com r e os desvios padrão",
+      "Usar as médias para encontrar o intercepto"
     ]
   },
   {
-    "label": "Slope and intercept from data",
-    "section": "Slope and intercept from data",
+    "label": "Coeficiente angular e intercepto a partir dos dados",
+    "section": "Coeficiente angular e coeficiente linear a partir dos dados",
     "subgoals": [
-      "Compute rise over run",
-      "Substitute one point to find b0",
-      "Write the fitted equation"
+      "Calcular a variação vertical sobre a variação horizontal",
+      "Substituir um ponto para encontrar b0",
+      "Escrever a equação ajustada"
     ]
   },
   {
-    "label": "Prediction and residuals",
-    "section": "Prediction and residuals",
+    "label": "Previsão e resíduos",
+    "section": "Previsão e resíduos",
     "subgoals": [
-      "Substitute an x value into the fitted line",
-      "Subtract the prediction from the observation",
-      "Stay inside the observed x range"
+      "Substituir um valor de x na reta ajustada",
+      "Subtrair a previsão da observação",
+      "Permanecer dentro do intervalo observado de x"
     ]
   }
 ]

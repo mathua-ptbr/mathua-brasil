@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spread relative to the mean",
-    "section": "Spread relative to the mean",
+    "label": "Dispersão em relação à média",
+    "section": "Dispersão em relação à média",
     "subgoals": [
-      "Define the coefficient of variation",
-      "Divide the standard deviation by the mean",
-      "Convert the ratio to a percentage"
+      "Definir o coeficiente de variação",
+      "Dividir o desvio padrão pela média",
+      "Converter a razão em porcentagem"
     ]
   },
   {
-    "label": "Recovering the standard deviation",
-    "section": "Recovering the standard deviation",
+    "label": "Recuperando o desvio padrão",
+    "section": "Recuperando o desvio padrão",
     "subgoals": [
-      "Rearrange the percentage formula",
-      "Multiply the mean by the coefficient",
-      "Divide by 100"
+      "Reorganizar a fórmula da porcentagem",
+      "Multiplicar a média pelo coeficiente",
+      "Dividir por 100"
     ]
   },
   {
-    "label": "Comparing two samples",
-    "section": "Comparing two samples",
+    "label": "Comparando duas amostras",
+    "section": "Comparando duas amostras",
     "subgoals": [
-      "Compute each coefficient",
-      "Form the ratio",
-      "Interpret a ratio above or below one"
+      "Calcular cada coeficiente",
+      "Formar a razão",
+      "Interpretar uma razão maior ou menor que um"
     ]
   }
 ]

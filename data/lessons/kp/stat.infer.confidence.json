@@ -1,29 +1,29 @@
 [
   {
-    "label": "Point estimation",
-    "section": "Point estimation",
+    "label": "Estimação pontual",
+    "section": "Estimação pontual",
     "subgoals": [
-      "Estimate theta with the statistic theta-hat from the sample",
-      "Center E(theta-hat) exactly on theta for unbiasedness",
-      "Shrink Var(Xbar) = sigma^2/n by growing n"
+      "Estimar teta com a estatística teta-chapéu a partir da amostra",
+      "Centrar E(teta-chapéu) exatamente em teta para não haver viés",
+      "Reduzir Var(Xbarra) = sigma^2/n aumentando n"
     ]
   },
   {
-    "label": "Interval estimation",
-    "section": "Interval estimation",
+    "label": "Estimação por intervalo",
+    "section": "Estimação por intervalo",
     "subgoals": [
-      "Bracket theta between theta-hat_L and theta-hat_U",
-      "Trap the error delta = theta-hat - theta inside the bounds",
-      "Cover theta with probability 1-alpha across samples"
+      "Enquadrar teta entre teta-chapéu_L e teta-chapéu_U",
+      "Prender o erro delta = teta-chapéu - teta dentro dos limites",
+      "Cobrir teta com probabilidade 1-alfa em todas as amostras"
     ]
   },
   {
-    "label": "Interval estimation of the mean with known \\\\(\\sigma\\\\)",
-    "section": "Interval estimation of the mean with known \\\\(\\sigma\\\\)",
+    "label": "Estimação por intervalo da média com \\\\(\\sigma\\\\) conhecido",
+    "section": "Estimação por intervalo da média com \\(\\sigma\\) conhecido",
     "subgoals": [
-      "Standardize Z = (Xbar-mu)/(sigma/sqrt(n))",
-      "Cut alpha/2 tails with z_(alpha/2) on N(0,1)",
-      "Isolate mu inside the solved inequality"
+      "Padronizar Z = (Xbarra-mu)/(sigma/sqrt(n))",
+      "Cortar as caudas alfa/2 com z_(alfa/2) em N(0,1)",
+      "Isolar mu dentro da inequação resolvida"
     ]
   }
 ]

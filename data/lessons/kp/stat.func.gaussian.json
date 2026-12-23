@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Evaluate e^(-x^2) at x = 0",
-      "Read the maximum value 1 at the centre",
-      "Conclude symmetry about x = 0"
+      "Calcular e^(-x^2) em x = 0",
+      "Identificar o valor máximo 1 no centro",
+      "Concluir a simetria em relação a x = 0"
     ]
   },
   {
-    "label": "Inflection points and concavity",
-    "section": "Inflection points and concavity",
+    "label": "Pontos de inflexão e concavidade",
+    "section": "Pontos de inflexão e concavidade",
     "subgoals": [
-      "Locate the inflection points at one sigma each side",
-      "Mark the bell as concave near the centre",
-      "Mark the tails as convex past the inflection"
+      "Localizar os pontos de inflexão a um sigma de cada lado",
+      "Marcar a curva em sino como côncava perto do centro",
+      "Marcar as caudas como convexas após a inflexão"
     ]
   },
   {
-    "label": "The Gaussian integral",
-    "section": "The Gaussian integral",
+    "label": "A integral gaussiana",
+    "section": "A integral gaussiana",
     "subgoals": [
-      "State the total area as sqrt(pi)",
-      "Rescale the curve to unit area",
-      "Scale the area by sigma for a general width"
+      "Enunciar a área total como sqrt(pi)",
+      "Reescalar a curva para área unitária",
+      "Multiplicar a área por sigma para uma largura geral"
     ]
   }
 ]

@@ -1,43 +1,43 @@
-# Multinomial distribution
+# Distribuição multinomial
 
-The multinomial distribution generalizes the binomial from two outcomes to several categories. A trial still has one outcome, but that outcome now falls into one of \(k\) categories with probabilities \(p_1, p_2, \dots, p_k\) that sum to one. After \(n\) independent trials the data are the counts in each category, and the distribution describes how those counts vary.
+A distribuição multinomial generaliza a binomial de dois resultados para várias categorias. Um ensaio ainda tem um resultado, mas esse resultado agora cai em uma de \(k\) categorias com probabilidades \(p_1, p_2, \dots, p_k\) que somam um. Após \(n\) ensaios independentes, os dados são as contagens em cada categoria, e a distribuição descreve como essas contagens variam.
 
-## Counting sequences
+## Contagem de sequências
 
-The number of distinct sequences with counts \(n_1, n_2, \dots, n_k\) is the multinomial coefficient
+O número de sequências distintas com contagens \(n_1, n_2, \dots, n_k\) é o coeficiente multinomial
 
 \[
 \binom{n}{n_1, n_2, \dots, n_k} = \frac{n!}{n_1! n_2! \cdots n_k!}.
 \]
 
-The numerator counts every ordering of the \(n\) trials. The denominator removes the orderings inside each category, because two sequences that differ only by swapping two trials in the same category are the same sequence of outcomes.
+O numerador conta todas as ordenações dos \(n\) ensaios. O denominador remove as ordenações dentro de cada categoria, porque duas sequências que diferem apenas pela troca de dois ensaios na mesma categoria são a mesma sequência de resultados.
 
-For three categories with counts 3, 2 and 1, the coefficient is \(6!/(3!2!1!) = 60\). That number is the size of the sample space when only the counts are recorded. It is not a probability, and it can be much larger than the number of trials.
+Para três categorias com contagens 3, 2 e 1, o coeficiente é \(6!/(3!2!1!) = 60\). Esse número é o tamanho do espaço amostral quando apenas as contagens são registradas. Não é uma probabilidade, e pode ser muito maior que o número de ensaios.
 
-The coefficient also appears in the binomial as a special case. Setting \(k = 2\) and writing \(n_1 = j\), \(n_2 = n-j\) recovers the familiar \(\binom{n}{j}\).
+O coeficiente também aparece na binomial como um caso especial. Fazendo \(k = 2\) e escrevendo \(n_1 = j\), \(n_2 = n-j\), recupera-se o conhecido \(\binom{n}{j}\).
 
-## Expected counts
+## Contagens esperadas
 
-Each trial contributes one count to exactly one category, so the count \(N_i\) in category \(i\) has expectation
+Cada ensaio contribui com uma contagem para exatamente uma categoria, então a contagem \(N_i\) na categoria \(i\) tem esperança
 
 \[
 E[N_i] = n p_i.
 \]
 
-Linearity of expectation does not require the categories to be independent, and it does not require the trials to be independent either. The expected count is simply the number of trials multiplied by the probability of landing in that category.
+A linearidade da esperança não exige que as categorias sejam independentes, e também não exige que os ensaios sejam independentes. A contagem esperada é simplesmente o número de ensaios multiplicado pela probabilidade de cair naquela categoria.
 
-For a multinomial experiment with 200 trials and a category probability of 0.35, the expected count is \(200 \times 0.35 = 70\). The variance of that count is \(n p_i (1-p_i)\), the same as a binomial variance, because the question of whether a trial lands in category \(i\) is a Bernoulli question.
+Para um experimento multinomial com 200 ensaios e uma probabilidade de categoria de 0,35, a contagem esperada é \(200 \times 0,35 = 70\). A variância dessa contagem é \(n p_i (1-p_i)\), a mesma variância binomial, porque a questão de saber se um ensaio cai na categoria \(i\) é uma questão de Bernoulli.
 
-Expected counts are the bridge to the chi-square goodness-of-fit test. That test compares the observed count in each category with \(n p_i\), so the multinomial mean is the quantity that test is built around.
+As contagens esperadas são a ponte para o teste de aderência qui-quadrado. Esse teste compara a contagem observada em cada categoria com \(n p_i\), então a média multinomial é a quantidade em torno da qual esse teste é construído.
 
-## The multinomial probability
+## A probabilidade multinomial
 
-The probability of a particular count vector is the coefficient multiplied by the probability of one sequence:
+A probabilidade de um vetor de contagens específico é o coeficiente multiplicado pela probabilidade de uma sequência:
 
 \[
 P(N_1 = n_1, \dots, N_k = n_k) = \frac{n!}{n_1! \cdots n_k!} p_1^{n_1} \cdots p_k^{n_k}.
 \]
 
-Each sequence with the stated counts has probability \(p_1^{n_1} \cdots p_k^{n_k}\), and the coefficient counts how many such sequences exist. When the categories are equally likely, each sequence has probability \((1/k)^n\), so the count probability is the coefficient divided by \(k^n\).
+Cada sequência com as contagens indicadas tem probabilidade \(p_1^{n_1} \cdots p_k^{n_k}\), e o coeficiente conta quantas dessas sequências existem. Quando as categorias são igualmente prováveis, cada sequência tem probabilidade \((1/k)^n\), então a probabilidade da contagem é o coeficiente dividido por \(k^n\).
 
-With three equally likely categories and counts 2, 1 and 0 in three trials, the coefficient is \(3!/(2!1!0!) = 3\), and the probability is \(3/27 = 1/9\). Keeping the answer as a fraction shows the exact value before any decimal approximation.
+Com três categorias igualmente prováveis e contagens 2, 1 e 0 em três ensaios, o coeficiente é \(3!/(2!1!0!) = 3\), e a probabilidade é \(3/27 = 1/9\). Manter a resposta como fração mostra o valor exato antes de qualquer aproximação decimal.

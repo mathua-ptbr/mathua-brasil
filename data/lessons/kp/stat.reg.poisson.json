@@ -1,29 +1,29 @@
 [
   {
-    "label": "Apply the log link",
-    "section": "Apply the log link",
+    "label": "Aplicar a função de ligação logarítmica",
+    "section": "Aplicar a ligação logarítmica",
     "subgoals": [
-      "State the governing relation for poisson regression",
-      "Identify the quantities in the apply the log link step",
-      "Carry out the apply the log link computation"
+      "Enunciar a relação fundamental da regressão de Poisson",
+      "Identificar as grandezas na etapa de aplicar a função de ligação logarítmica",
+      "Executar o cálculo de aplicar a função de ligação logarítmica"
     ]
   },
   {
-    "label": "Compute a rate",
-    "section": "Compute a rate",
+    "label": "Calcular uma taxa",
+    "section": "Calcular uma taxa",
     "subgoals": [
-      "State the governing relation for poisson regression",
-      "Identify the quantities in the compute a rate step",
-      "Carry out the compute a rate computation"
+      "Enunciar a relação fundamental da regressão de Poisson",
+      "Identificar as grandezas na etapa de calcular uma taxa",
+      "Executar o cálculo de calcular uma taxa"
     ]
   },
   {
-    "label": "Interpret a coefficient",
-    "section": "Interpret a coefficient",
+    "label": "Interpretar um coeficiente",
+    "section": "Interpretar um coeficiente",
     "subgoals": [
-      "State the governing relation for poisson regression",
-      "Identify the quantities in the interpret a coefficient step",
-      "Carry out the interpret a coefficient computation"
+      "Enunciar a relação fundamental da regressão de Poisson",
+      "Identificar as grandezas na etapa de interpretar um coeficiente",
+      "Executar o cálculo de interpretar um coeficiente"
     ]
   }
 ]

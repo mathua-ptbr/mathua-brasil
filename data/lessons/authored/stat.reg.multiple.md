@@ -1,45 +1,45 @@
-# Multiple regression
+# Regressão múltipla
 
-Multiple regression predicts one response from several explanatory variables at once. Each predictor has its own coefficient, and the coefficient describes the change in the predicted response when that predictor rises by one unit while the others are held fixed. The model is still linear in the coefficients, even though it can use several variables.
+A regressão múltipla prevê uma resposta a partir de várias variáveis explicativas ao mesmo tempo. Cada preditor tem seu próprio coeficiente, e o coeficiente descreve a mudança na resposta prevista quando esse preditor aumenta em uma unidade enquanto os demais são mantidos fixos. O modelo continua linear nos coeficientes, mesmo que possa usar várias variáveis.
 
-## The fitted value
+## O valor ajustado
 
-The fitted model is
+O modelo ajustado é
 
 \[
 \hat{y} = b_0 + b_1 x_1 + b_2 x_2 + \cdots + b_k x_k.
 \]
 
-The intercept \(b_0\) is the predicted response when every predictor is zero. That value is sometimes meaningful and sometimes outside the data range, so it should be read with care. Each slope \(b_j\) is the partial effect of \(x_j\), holding the other predictors constant.
+O intercepto \(b_0\) é a resposta prevista quando todos os preditores são zero. Esse valor às vezes tem significado e às vezes está fora do intervalo dos dados, por isso deve ser lido com cuidado. Cada coeficiente angular \(b_j\) é o efeito parcial de \(x_j\), mantendo os outros preditores constantes.
 
-Substitution is the basic operation. For a model \(\hat{y} = 12 + 3x_1 - 2x_2\), the prediction at \(x_1 = 4\) and \(x_2 = 5\) is \(12 + 12 - 10 = 14\). The arithmetic is ordinary, but the interpretation depends on the predictors being measured on their own scales.
+A substituição é a operação básica. Para um modelo \(\hat{y} = 12 + 3x_1 - 2x_2\), a previsão em \(x_1 = 4\) e \(x_2 = 5\) é \(12 + 12 - 10 = 14\). A aritmética é comum, mas a interpretação depende de os preditores serem medidos em suas próprias escalas.
 
-The sign of a coefficient is not the same as the sign of a simple correlation. A predictor can have a positive slope in the multiple model and a negative raw correlation, because the other predictors absorb part of its variation. That reversal is one reason multiple regression is not just a stack of separate simple regressions.
+O sinal de um coeficiente não é o mesmo que o sinal de uma correlação simples. Um preditor pode ter coeficiente angular positivo no modelo múltiplo e uma correlação bruta negativa, porque os outros preditores absorvem parte de sua variação. Essa inversão é uma das razões pelas quais a regressão múltipla não é apenas um empilhamento de regressões simples separadas.
 
-## Residuals
+## Resíduos
 
-The residual for an observation is
+O resíduo de uma observação é
 
 \[
 e = y - \hat{y}.
 \]
 
-It is the part of the response the model did not explain. A positive residual means the observed value is above the prediction, and a negative residual means it is below. The residuals are the raw material for every regression diagnostic, from the residual plot to the standard error of the estimate.
+É a parte da resposta que o modelo não explicou. Um resíduo positivo significa que o valor observado está acima da previsão, e um resíduo negativo significa que está abaixo. Os resíduos são a matéria-prima de todo diagnóstico de regressão, desde o gráfico de resíduos até o erro padrão da estimativa.
 
-Residuals should be plotted against the fitted values and against each predictor. A pattern in the plot suggests that the linear form is missing something, such as curvature or an interaction. A fan shape suggests that the variance changes with the fitted value, which violates the usual constant-variance assumption.
+Os resíduos devem ser plotados em função dos valores ajustados e em função de cada preditor. Um padrão no gráfico sugere que a forma linear está deixando algo de fora, como curvatura ou interação. Um formato de leque sugere que a variância muda com o valor ajustado, o que viola a suposição usual de variância constante.
 
-The sum of the residuals is zero when the model includes an intercept and is fitted by least squares. That identity is a consequence of the normal equations, not an extra assumption. It also means the residuals are not independent, because one is determined by the others.
+A soma dos resíduos é zero quando o modelo inclui um intercepto e é ajustado por mínimos quadrados. Essa identidade é consequência das equações normais, não uma suposição adicional. Isso também significa que os resíduos não são independentes, pois um fica determinado pelos outros.
 
-## Adjusted R-squared
+## R-quadrado ajustado
 
-Adding predictors to a regression can only increase \(R^2\), even when the new predictors are noise. The adjusted version penalizes the addition:
+Adicionar preditores a uma regressão só pode aumentar o \(R^2\), mesmo quando os novos preditores são ruído. A versão ajustada penaliza essa adição:
 
 \[
 R^2_{\text{adj}} = 1 - (1-R^2)\frac{n-1}{n-k-1},
 \]
 
-where \(n\) is the number of observations and \(k\) is the number of predictors. The fraction is larger than one when \(k > 0\), so the adjusted value is lower than the ordinary \(R^2\).
+em que \(n\) é o número de observações e \(k\) é o número de preditores. A fração é maior que um quando \(k > 0\), então o valor ajustado é menor que o \(R^2\) comum.
 
-The penalty grows as \(k\) approaches \(n-1\), and the formula is undefined when \(n-k-1 = 0\). A model with as many predictors as observations can fit the data perfectly and says nothing about a new observation, which is why the adjusted measure refuses that case.
+A penalidade cresce à medida que \(k\) se aproxima de \(n-1\), e a fórmula é indefinida quando \(n-k-1 = 0\). Um modelo com tantos preditores quanto observações pode ajustar os dados perfeitamente e não diz nada sobre uma nova observação, e é por isso que a medida ajustada rejeita esse caso.
 
-Adjusted \(R^2\) is useful for comparing models with different numbers of predictors on the same data. It is not a measure of causal importance, and it does not replace a residual analysis. A high adjusted value with a patterned residual plot is still a model that is missing structure.
+O \(R^2\) ajustado é útil para comparar modelos com números diferentes de preditores sobre os mesmos dados. Não é uma medida de importância causal e não substitui uma análise de resíduos. Um valor ajustado alto com um gráfico de resíduos padronizado ainda é um modelo ao qual falta estrutura.

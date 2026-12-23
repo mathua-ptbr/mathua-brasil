@@ -1,29 +1,29 @@
 [
   {
-    "label": "The variability of a proportion",
-    "section": "The variability of a proportion",
+    "label": "A variabilidade de uma proporção",
+    "section": "A variabilidade de uma proporção",
     "subgoals": [
-      "Write a proportion as a mean of zeros and ones",
-      "Compute p-hat(1 - p-hat)/n",
-      "Maximise the factor at one half"
+      "Escrever uma proporção como média de zeros e uns",
+      "Calcular p-chapéu(1 - p-chapéu)/n",
+      "Maximizar o fator em um meio"
     ]
   },
   {
-    "label": "Worked: a poll of 400",
-    "section": "Worked: a poll of 400",
+    "label": "Resolvido: uma pesquisa com 400",
+    "section": "Resolvido: uma pesquisa com 400",
     "subgoals": [
-      "Take p-hat = 0.5 and n = 400",
-      "Compute 0.25/400",
-      "Take the square root for 0.025"
+      "Tomar p-chapéu = 0,5 e n = 400",
+      "Calcular 0,25/400",
+      "Extrair a raiz quadrada para obter 0,025"
     ]
   },
   {
-    "label": "From standard error to margin",
-    "section": "From standard error to margin",
+    "label": "Do erro padrão à margem",
+    "section": "Do erro padrão à margem",
     "subgoals": [
-      "Multiply by the critical value",
-      "Read 1.96 for 95 percent",
-      "State the independence assumption"
+      "Multiplicar pelo valor crítico",
+      "Ler 1,96 para 95 por cento",
+      "Enunciar a suposição de independência"
     ]
   }
 ]

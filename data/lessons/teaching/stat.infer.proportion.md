@@ -1,17 +1,17 @@
-# Standard Error of a Proportion
+# Erro padrão de uma proporção
 
-**Standard error of a proportion:** For a sample proportion $\hat{p}$ from $n$ independent trials, $\mathrm{SE} = \sqrt{\hat{p}(1 - \hat{p})/n}$. It estimates the standard deviation of the sampling distribution of $\hat{p}$.
+**Erro padrão de uma proporção:** Para uma proporção amostral $\hat{p}$ obtida de $n$ tentativas independentes, $\mathrm{SE} = \sqrt{\hat{p}(1 - \hat{p})/n}$. Ele estima o desvio padrão da distribuição amostral de $\hat{p}$.
 
-## The variability of a proportion
+## A variabilidade de uma proporção
 
-A proportion is a mean of zeros and ones, so its standard error follows the same pattern as the mean's: variability shrinks as the square root of the sample size. The factor $\hat{p}(1-\hat{p})$ is largest at 0.5, so a poll near a tied race is the most uncertain.
+Uma proporção é uma média de zeros e uns, então seu erro padrão segue o mesmo padrão do erro padrão da média: a variabilidade diminui com a raiz quadrada do tamanho da amostra. O fator $\hat{p}(1-\hat{p})$ é máximo em 0,5, então uma pesquisa eleitoral próxima de um empate é a mais incerta.
 
-## Worked: a poll of 400
+## Resolvido: uma pesquisa com 400
 
-1. A poll of 400 gives $\hat{p} = 0.5$.
-2. Then $\hat{p}(1-\hat{p})/n = 0.25/400 = 0.000625$.
-3. The standard error is $\sqrt{0.000625} = 0.025$, or 2.5 percentage points.
+1. Uma pesquisa com 400 entrevistados fornece $\hat{p} = 0,5$.
+2. Então $\hat{p}(1-\hat{p})/n = 0,25/400 = 0,000625$.
+3. O erro padrão é $\sqrt{0,000625} = 0,025$, ou 2,5 pontos percentuais.
 
-## From standard error to margin
+## Do erro padrão à margem
 
-A 95 percent interval is roughly $\hat{p} \pm 1.96\,\mathrm{SE}$, so the poll above has a margin of about 4.9 percentage points. The interval is wider for smaller samples and for proportions near 0.5. Its accuracy also assumes independent, randomly selected respondents, which is often the harder assumption to defend.
+Um intervalo de 95 por cento é aproximadamente $\hat{p} \pm 1,96\,\mathrm{SE}$, então a pesquisa acima tem uma margem de cerca de 4,9 pontos percentuais. O intervalo é mais largo para amostras menores e para proporções próximas de 0,5. Sua precisão também pressupõe respondentes independentes e selecionados aleatoriamente, o que costuma ser a hipótese mais difícil de defender.

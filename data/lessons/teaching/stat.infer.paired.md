@@ -1,23 +1,23 @@
-# The paired t test
+# O teste t pareado
 
-The paired t test compares two measurements taken on the same unit. Each pair produces one difference, and the test asks whether the mean difference is zero.
+O teste t pareado compara duas medições feitas na mesma unidade. Cada par produz uma diferença, e o teste pergunta se a média das diferenças é zero.
 
-## Paired observations
+## Observações pareadas
 
-Before-and-after measurements are paired. A reading from the same person under two treatments is paired. The pairing removes the variation between units, which often makes the test more sensitive.
+Medições antes e depois são pareadas. Uma leitura da mesma pessoa sob dois tratamentos é pareada. O pareamento remove a variação entre as unidades, o que frequentemente torna o teste mais sensível.
 
-The pairs must stay together. Treating paired observations as two independent samples discards the pairing and gives the wrong standard error.
+Os pares devem permanecer juntos. Tratar observações pareadas como duas amostras independentes descarta o pareamento e fornece o erro padrão errado.
 
-## Difference scores
+## Escores de diferença
 
-For each pair, subtract one measurement from the other. If the before value is $b$ and the after value is $a$, use $d = a - b$.
+Para cada par, subtraia uma medição da outra. Se o valor antes é $b$ e o valor depois é $a$, use $d = a - b$.
 
-The sample mean of the differences is $\bar{d}$. A positive mean difference means the second measurement tends to be larger. A negative mean difference means the first tends to be larger.
+A média amostral das diferenças é $\bar{d}$. Uma média das diferenças positiva significa que a segunda medição tende a ser maior. Uma média das diferenças negativa significa que a primeira tende a ser maior.
 
-## The paired t statistic
+## A estatística t pareada
 
-Let $s_d$ be the standard deviation of the differences and $n$ the number of pairs. The test statistic is
+Seja $s_d$ o desvio padrão das diferenças e $n$ o número de pares. A estatística de teste é
 
 $$t = \frac{\bar{d}}{s_d / \sqrt{n}}.$$
 
-The degrees of freedom are $n - 1$. The calculation is the one-sample t test applied to the difference scores.
+Os graus de liberdade são $n - 1$. O cálculo é o teste t de uma amostra aplicado aos escores de diferença.

@@ -1,41 +1,41 @@
-> Content sourced from [Algebrica](https://algebrica.org/poisson-distribution/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/poisson-distribution/), CC BY-NC 4.0
 
-## Introduction to the Poisson distribution
+## Introdução à distribuição de Poisson
 
-The **Poisson distribution** is a discrete probability distribution that describes how many times a specific event may occur within a fixed period of time or space. It is applied when events occur randomly, independently of each other, and with a constant average rate over the observed [interval](<../intervals/>). This distribution is particularly useful for modeling rare or random occurrences, such as the number of customer arrivals per hour or the frequency of network failures in a day.
+A **distribuição de Poisson** é uma distribuição de probabilidade discreta que descreve quantas vezes um determinado evento pode ocorrer dentro de um período fixo de tempo ou espaço. Ela é aplicada quando os eventos ocorrem de forma aleatória, independentemente uns dos outros e com uma taxa média constante ao longo do [intervalo](<../intervals/>) observado. Essa distribuição é particularmente útil para modelar ocorrências raras ou aleatórias, como o número de clientes que chegam por hora ou a frequência de falhas de rede em um dia.
 
-Formally, the Poisson distribution is expressed as
+Formalmente, a distribuição de Poisson é expressa como
 
 \[p(x; \lambda) = P(X = x) = \frac{e^{-\lambda} \lambda^x}{x!} \]
 
-where:
+onde:
 
-  * \( X \) represents the discrete random variable counting the number of events occurring in a given interval.
-  * \( x \) is the specific number of occurrences being observed.
-  * \( \lambda \) is the average rate of occurrence, that is, the expected number of events per interval.
-  * \( e \) is [Euler’s number](<../euler-number-limit-sequence/>).
-  * \( x! \) denotes the [factorial](<../factorial>) of \( x \).
-
-
-The parameter \( \lambda \) fully characterizes the Poisson distribution and must be positive (\( \lambda > 0 \)).
-
-## The Poisson process
-
-The Poisson distribution is closely related to the Poisson process, which models the random occurrence and accumulation of events over time or space, while the Poisson distribution expresses the probability of observing a specific number of such events within a fixed interval. A process can be defined as a Poisson process if it satisfies the following conditions:
-
-  * Events occur one at a time, never simultaneously.
-  * The events are independent, meaning that the occurrence of one does not influence the probability of another.
-  * The average rate of occurrence (λ) remains constant over time or space.
-  * The probability of more than one event occurring in an infinitesimally small interval is negligible.
+  * \( X \) representa a variável aleatória discreta que conta o número de eventos que ocorrem em um dado intervalo.
+  * \( x \) é o número específico de ocorrências observadas.
+  * \( \lambda \) é a taxa média de ocorrência, ou seja, o número esperado de eventos por intervalo.
+  * \( e \) é o [número de Euler](<../euler-number-limit-sequence/>).
+  * \( x! \) denota o [fatorial](<../factorial>) de \( x \).
 
 
-Under these assumptions, the number of events observed in any fixed interval of duration \( t \) follows a Poisson distribution with parameter \( \lambda t \), which represents the expected number of occurrences during that interval. Formally, the probability that exactly \( x \) events occur in time \( t \) is given by:
+O parâmetro \( \lambda \) caracteriza completamente a distribuição de Poisson e deve ser positivo (\( \lambda > 0 \)).
+
+## O processo de Poisson
+
+A distribuição de Poisson está intimamente relacionada ao processo de Poisson, que modela a ocorrência e o acúmulo aleatórios de eventos ao longo do tempo ou do espaço, enquanto a distribuição de Poisson expressa a probabilidade de observar um número específico desses eventos dentro de um intervalo fixo. Um processo pode ser definido como um processo de Poisson se satisfizer as seguintes condições:
+
+  * Os eventos ocorrem um de cada vez, nunca simultaneamente.
+  * Os eventos são independentes, ou seja, a ocorrência de um não influencia a probabilidade de outro.
+  * A taxa média de ocorrência (λ) permanece constante ao longo do tempo ou do espaço.
+  * A probabilidade de mais de um evento ocorrer em um intervalo infinitesimalmente pequeno é desprezível.
+
+
+Sob essas hipóteses, o número de eventos observados em qualquer intervalo fixo de duração \( t \) segue uma distribuição de Poisson com parâmetro \( \lambda t \), que representa o número esperado de ocorrências durante esse intervalo. Formalmente, a probabilidade de que exatamente \( x \) eventos ocorram no tempo \( t \) é dada por:
 
 \[p(x; \lambda t) = P(X = x) = \frac{e^{-\lambda t}(\lambda t)^x}{x!} \] \[x = 0, 1, 2, \ldots \]
 
-When \( t = 1 \), the expression reduces to the standard form of the Poisson distribution with parameter \( \lambda \).
+Quando \( t = 1 \), a expressão se reduz à forma padrão da distribuição de Poisson com parâmetro \( \lambda \).
 
-## Key features
+## Características principais
 
   * \[\text{1. } \quad P(X = x) = \dfrac{\lambda^{x} e^{-\lambda}}{x!} \quad x = 0,1,2,\dots \]
 
@@ -46,143 +46,143 @@ When \( t = 1 \), the expression reduces to the standard form of the Poisson dis
   * \[\text{4. } \quad \sigma = \sqrt{\lambda} \]
 
 
-##### Each expression highlights a key property of the Poisson distribution, describing how it models the frequency of rare events, where its mean value lies, and how its variability is directly linked to the rate parameter \(\lambda\).
+##### Cada expressão destaca uma propriedade fundamental da distribuição de Poisson, descrevendo como ela modela a frequência de eventos raros, onde se situa seu valor médio e como sua variabilidade está diretamente ligada ao parâmetro de taxa \(\lambda\).
 
-## Mean of the Poisson distribution
+## Média da distribuição de Poisson
 
-The [mean](<../introduction-to-the-mean/>), or [expected value](<../mean-or-expected-value-of-a-random-variable/>), of a Poisson distribution represents the average number of events that can be expected to occur in a fixed interval of time or space. It provides a direct measure of the central tendency of the distribution. Formally, the expected value is defined as:
+A [média](<../introduction-to-the-mean/>), ou [valor esperado](<../mean-or-expected-value-of-a-random-variable/>), de uma distribuição de Poisson representa o número médio de eventos que se pode esperar que ocorram em um intervalo fixo de tempo ou espaço. Ela fornece uma medida direta da tendência central da distribuição. Formalmente, o valor esperado é definido como:
 
 \[\mu = E(X) = \sum_{x=0}^{\infty} x \, P(X = x) = \lambda \]
 
-Substituting the probability mass function of the Poisson distribution we have:
+Substituindo a função de probabilidade da distribuição de Poisson, temos:
 
 \[E(X) = \sum_{x=0}^{\infty} x \frac{e^{-\lambda}\lambda^x}{x!} \]
 
-Since the term with \( x = 0 \) equals zero, we can start the summation from \( x = 1 \):
+Como o termo com \( x = 0 \) é igual a zero, podemos iniciar o somatório a partir de \( x = 1 \):
 
 \[E(X) = e^{-\lambda} \sum_{x=1}^{\infty} \frac{x \lambda^x}{x!}. \]
 
-Using the [factorial](<../factorial>) identity ( x/x! = 1/(x - 1)! ), the expression can be rewritten as:
+Usando a identidade do [fatorial](<../factorial>) ( x/x! = 1/(x - 1)! ), a expressão pode ser reescrita como:
 
 \[E(X) = e^{-\lambda} \lambda \sum_{x=1}^{\infty} \frac{\lambda^{x-1}}{(x-1)!}. \]
 
-By changing the index of summation \( x-1 = k \), we obtain:
+Fazendo a mudança do índice do somatório \( x-1 = k \), obtemos:
 
 \[E(X) = e^{-\lambda} \lambda \sum_{k=0}^{\infty} \frac{\lambda^{k}}{k!}. \]
 
-The infinite sum equals \( e^{\lambda} \), which cancels out the \(e^{-\lambda} \) term, giving:
+A soma infinita é igual a \( e^{\lambda} \), o que cancela o termo \(e^{-\lambda} \), resultando em:
 
 \[\mu = E(X) = \lambda \]
 
-This result shows that for a Poisson distribution, the mean value is equal to the parameter \( \lambda \), which also represents the expected number of events occurring within the given interval. In other words, \( \lambda \) characterizes both the average and the rate at which events occur.
+Esse resultado mostra que, para uma distribuição de Poisson, o valor médio é igual ao parâmetro \( \lambda \), que também representa o número esperado de eventos que ocorrem dentro do intervalo dado. Em outras palavras, \( \lambda \) caracteriza tanto a média quanto a taxa com que os eventos ocorrem.
 
-## Variance of the Poisson distribution
+## Variância da distribuição de Poisson
 
-The [variance](<../variance-and-covariance-of-a-random-variable/>) of a Poisson distribution describes how much the number of observed events tends to fluctuate around the mean value \( \mu = \lambda \). While the mean expresses the expected frequency of occurrence, the variance indicates how widely the actual counts may differ from this average when the experiment is repeated many times. By definition, the variance is written as:
+A [variância](<../variance-and-covariance-of-a-random-variable/>) de uma distribuição de Poisson descreve o quanto o número de eventos observados tende a flutuar em torno do valor médio \( \mu = \lambda \). Enquanto a média expressa a frequência esperada de ocorrência, a variância indica o quanto as contagens reais podem se afastar dessa média quando o experimento é repetido muitas vezes. Por definição, a variância é escrita como:
 
 \[\sigma^2 = \mathrm{Var}(X) = E(X^2) - [E(X)]^2 = \lambda \]
 
-We can rewrite \( x^2 \) as \( x[(x-1)+1] \), which gives:
+Podemos reescrever \( x^2 \) como \( x[(x-1)+1] \), o que dá:
 
 \[E(X^2) = \lambda e^{-\lambda} \left[ \sum_{x=1}^{\infty} \frac{\lambda^{x-1}}{(x-1)!} + \sum_{x=2}^{\infty} \frac{\lambda^{x-2}}{(x-2)!} \right] \]
 
-Since these sums correspond to exponential series, the expression can be rewritten as:
+Como essas somas correspondem a séries exponenciais, a expressão pode ser reescrita como:
 
 \[E(X^2) = \lambda e^{-\lambda} (\lambda e^{\lambda} + e^{\lambda}) = \lambda(\lambda + 1) \]
 
-Since the mean of the Poisson distribution is \( E(X) = \lambda \), the variance is obtained as:
+Como a média da distribuição de Poisson é \( E(X) = \lambda \), a variância é obtida como:
 
 \[\mathrm{Var}(X) = E(X^2) - [E(X)]^2 = \lambda(\lambda + 1) - \lambda^2 = \lambda \]
 
-Thus, the variance of a Poisson distribution is equal to its mean:
+Assim, a variância de uma distribuição de Poisson é igual à sua média:
 
 \[\sigma^2 = \lambda \]
 
-##### This equality between mean and variance is a defining property of the Poisson model, indicating that the expected frequency of events \( \lambda \) also determines the variability observed within any fixed interval of time or space.
+##### Essa igualdade entre média e variância é uma propriedade que define o modelo de Poisson, indicando que a frequência esperada de eventos \( \lambda \) também determina a variabilidade observada dentro de qualquer intervalo fixo de tempo ou espaço.
 
-## Cumulative Poisson distribution
+## Distribuição de Poisson acumulada
 
-In many applications, the focus is not on finding the probability of observing exactly \( x \) events, but rather on determining the probability of observing no more than a certain number of events within a fixed time or spatial interval. This concept is described by the cumulative Poisson distribution, obtained by adding together the probabilities of all outcomes from \( x = 0 \) up to a chosen value \( x = r \):
+Em muitas aplicações, o foco não está em encontrar a probabilidade de observar exatamente \( x \) eventos, mas sim em determinar a probabilidade de observar no máximo um certo número de eventos dentro de um intervalo fixo de tempo ou espaço. Esse conceito é descrito pela distribuição de Poisson acumulada, obtida somando as probabilidades de todos os resultados de \( x = 0 \) até um valor escolhido \( x = r \):
 
 \[F(r; \lambda) = \sum_{x=0}^{r} \frac{e^{-\lambda}\lambda^x}{x!}. \]
 
-Hence, the cumulative probability that the [random variable](<../discrete-random-variables/>) \( X \) takes a value less than or equal to \( r \) is:
+Portanto, a probabilidade acumulada de que a [variável aleatória](<../discrete-random-variables/>) \( X \) assuma um valor menor ou igual a \( r \) é:
 
 \[P(X \le r) = e^{-\lambda}\sum_{x=0}^{r}\frac{\lambda^x}{x!} \]
 
-Each term in this summation represents the probability of exactly \( x \) events occurring, while the total sum expresses the probability of observing at most \( r \) events in the given interval. These probabilities are usually obtained from Poisson cumulative tables that provide pre-calculated values of \( P(X \le r) \) for different values of the parameter \( \lambda \). Their structure is similar to that of the [standard normal Z table](<../standard-normal-z-table/>):
+Cada termo dessa soma representa a probabilidade de exatamente \( x \) eventos ocorrerem, enquanto a soma total expressa a probabilidade de observar no máximo \( r \) eventos no intervalo dado. Essas probabilidades são geralmente obtidas a partir de tabelas de Poisson acumuladas que fornecem valores pré-calculados de \( P(X \le r) \) para diferentes valores do parâmetro \( \lambda \). Sua estrutura é semelhante à da [tabela Z normal padrão](<../standard-normal-z-table/>):
 
 λ| x = 0| 1| 2| 3| 4| …  
 ---|---|---|---|---|---|---  
-0.02| 0.980| 1.000| | | | …  
-0.04| 0.961| 0.999| 1.000| | | …  
-0.06| 0.942| 0.998| 1.000| | | …  
-0.08| 0.923| 0.997| 1.000| | | …  
-0.10| 0.905| 0.995| 1.000| | | …  
-0.15| 0.861| 0.990| 0.999| 1.000| | …  
+0,02| 0,980| 1,000| | | | …  
+0,04| 0,961| 0,999| 1,000| | | …  
+0,06| 0,942| 0,998| 1,000| | | …  
+0,08| 0,923| 0,997| 1,000| | | …  
+0,10| 0,905| 0,995| 1,000| | | …  
+0,15| 0,861| 0,990| 0,999| 1,000| | …  
 …| …| …| …| …| …| …  
   
-In this table, each value represents a cumulative probability of the Poisson distribution. To use it, locate the value of \(\lambda\) along the rows, which indicates the average expected number of events, and find the value of x along the columns, which represents the maximum number of events considered. The cell at the intersection of these two values gives the cumulative probability \( P(X \le x) \), meaning the probability that the observed number of events is less than or equal to x for the chosen \(\lambda\).
+Nessa tabela, cada valor representa uma probabilidade acumulada da distribuição de Poisson. Para usá-la, localize o valor de \(\lambda\) nas linhas, que indica o número médio esperado de eventos, e encontre o valor de x nas colunas, que representa o número máximo de eventos considerados. A célula na interseção desses dois valores fornece a probabilidade acumulada \( P(X \le x) \), ou seja, a probabilidade de que o número observado de eventos seja menor ou igual a x para o \(\lambda\) escolhido.
 
-##### Where no numerical value is displayed, the probability is either extremely small or practically equal to one, and therefore omitted for clarity.
+##### Onde nenhum valor numérico é exibido, a probabilidade é extremamente pequena ou praticamente igual a um e, portanto, é omitida para maior clareza.
 
-## Example 1
+## Exemplo 1
 
-Consider a call center that receives customer service calls throughout the day. Historical data show that, on average, five calls are received every ten minutes. We want to determine the probability that exactly eight calls are received during a ten-minute interval.
+Considere uma central de atendimento que recebe ligações de clientes ao longo do dia. Dados históricos mostram que, em média, cinco ligações são recebidas a cada dez minutos. Queremos determinar a probabilidade de que exatamente oito ligações sejam recebidas durante um intervalo de dez minutos.
 
 
-Let \( X \) be the random variable representing the number of calls received in ten minutes. Assuming that calls arrive independently and at a constant average rate, \( X \) follows a Poisson distribution with parameter \( \lambda = 5 \). The probability mass function is:
+Seja \( X \) a variável aleatória que representa o número de ligações recebidas em dez minutos. Supondo que as ligações cheguem de forma independente e a uma taxa média constante, \( X \) segue uma distribuição de Poisson com parâmetro \( \lambda = 5 \). A função de probabilidade é:
 
 \[P(X = x) = \frac{e^{-\lambda}\lambda^x}{x!} \]
 
-Substituting \( x = 8 \) and \( \lambda = 5 \) we obtain:
+Substituindo \( x = 8 \) e \( \lambda = 5 \), obtemos:
 
 \[P(X = 8) = \frac{e^{-5}5^8}{8!} \]
 
-We have:
+Temos:
 
-\[P(X = 8) = \frac{e^{-5} \cdot 390625}{40320} \approx 0.0653 \]
+\[P(X = 8) = \frac{e^{-5} \cdot 390625}{40320} \approx 0,0653 \]
 
-Thus, the probability that exactly eight calls are received in ten minutes is approximately 0.065, or 6.5%.
-
-
-However, the calculations are not always straightforward, and in such cases it is often more convenient to use cumulative Poisson tables. In these tables, each entry represents a cumulative probability up to a certain value of \( x \). Therefore, to find the probability of exactly eight calls, we subtract the cumulative probability up to \( x = 7 \) from the cumulative probability up to \( x = 8 \), since both values include all outcomes up to their respective limits.
-
-\[P(X \le 8) = 0.9319, \quad P(X \le 7) = 0.8666 \]
-
-The difference between them gives:
-
-\[P(X = 8) = 0.9319 - 0.8666 = 0.0653 \]
-
-Therefore, the probability that exactly eight calls are received during a ten-minute interval is approximately 0.0653, meaning there is about a \(6.5%\) chance of observing this specific count of calls under the assumed conditions.
-
-## From the binomial to the Poisson distribution
-
-The Poisson distribution can be derived as a limiting form of the [binomial distribution](<../binomial-distribution>) when the number of trials becomes very large and the probability of success in each trial becomes very small. Imagine dividing a fixed time interval \( T \) into \( n \) smaller subintervals, each of length \( T/n \). We assume that:
-
-  * In each subinterval at most one event may occur.
-  * The probability of occurrence in any subinterval is proportional to its length: \[P(E_k) = \frac{\lambda}{n} \quad (k=1,2, \ldots, n) \] where \( \lambda = cT \) represents the expected number of events in the whole interval.
-  * All events are independent of one another.
+Assim, a probabilidade de que exatamente oito ligações sejam recebidas em dez minutos é aproximadamente 0,065, ou 6,5%.
 
 
-Under these conditions, the number of observed events \( X \) follows a binomial distribution: \[P(X = x) = \binom{n}{x} p^x (1 - p)^{n - x} \quad \text{with } p = \frac{\lambda}{n} \]
+No entanto, os cálculos nem sempre são simples e, nesses casos, muitas vezes é mais conveniente usar tabelas de Poisson acumuladas. Nessas tabelas, cada entrada representa uma probabilidade acumulada até um certo valor de \( x \). Portanto, para encontrar a probabilidade de exatamente oito ligações, subtraímos a probabilidade acumulada até \( x = 7 \) da probabilidade acumulada até \( x = 8 \), já que ambos os valores incluem todos os resultados até seus respectivos limites.
 
-Now consider the [limit](<../limits>) as \( n \) grows indefinitely large and \( p \) becomes very small, while keeping their product \( n p = \lambda \) constant. In this limit, the binomial expression approaches:
+\[P(X \le 8) = 0,9319, \quad P(X \le 7) = 0,8666 \]
+
+A diferença entre eles dá:
+
+\[P(X = 8) = 0,9319 - 0,8666 = 0,0653 \]
+
+Portanto, a probabilidade de que exatamente oito ligações sejam recebidas durante um intervalo de dez minutos é aproximadamente 0,0653, o que significa que há cerca de \(6,5%\) de chance de observar essa contagem específica de ligações sob as condições supostas.
+
+## Da distribuição binomial à distribuição de Poisson
+
+A distribuição de Poisson pode ser obtida como uma forma limite da [distribuição binomial](<../binomial-distribution>) quando o número de tentativas se torna muito grande e a probabilidade de sucesso em cada tentativa se torna muito pequena. Imagine dividir um intervalo de tempo fixo \( T \) em \( n \) subintervalos menores, cada um de comprimento \( T/n \). Supomos que:
+
+  * Em cada subintervalo, no máximo um evento pode ocorrer.
+  * A probabilidade de ocorrência em qualquer subintervalo é proporcional ao seu comprimento: \[P(E_k) = \frac{\lambda}{n} \quad (k=1,2, \ldots, n) \] onde \( \lambda = cT \) representa o número esperado de eventos em todo o intervalo.
+  * Todos os eventos são independentes entre si.
+
+
+Sob essas condições, o número de eventos observados \( X \) segue uma distribuição binomial: \[P(X = x) = \binom{n}{x} p^x (1 - p)^{n - x} \quad \text{com } p = \frac{\lambda}{n} \]
+
+Agora considere o [limite](<../limits>) quando \( n \) cresce indefinidamente e \( p \) se torna muito pequeno, mantendo seu produto \( n p = \lambda \) constante. Nesse limite, a expressão binomial se aproxima de:
 
 \[p(x; \lambda) = P(X = x) = \frac{e^{-\lambda} \lambda^x}{x!} \]
 
-which is exactly the Poisson distribution. Let’s see the derivation formally:
+que é exatamente a distribuição de Poisson. Vejamos a dedução formalmente:
 
 \[P(X = x) = \binom{n}{x} \left(\frac{\lambda}{n}\right)^x \left(1 - \frac{\lambda}{n}\right)^{n - x} \]
 
 \[= \frac{n!}{x!(n - x)!} \frac{\lambda^x}{n^x} \left(1 - \frac{\lambda}{n}\right)^n \left(1 - \frac{\lambda}{n}\right)^{-x} \]
 
-As \( n \) increases:
+À medida que \( n \) aumenta:
 
 \[\left(1 - \frac{\lambda}{n}\right)^n \to e^{-\lambda}, \quad \frac{n!}{(n - x)! n^x} \to 1 \]
 
-and thus we obtain the limit:
+e assim obtemos o limite:
 
 \[p(x; \lambda) = P(X = x) = \frac{e^{-\lambda} \lambda^x}{x!} \]
 
-##### This limiting relationship shows that the Poisson distribution can be seen as an approximation of the binomial law for rare events that occur independently and infrequently over time or space.
+##### Essa relação de limite mostra que a distribuição de Poisson pode ser vista como uma aproximação da lei binomial para eventos raros que ocorrem de forma independente e pouco frequente ao longo do tempo ou do espaço.

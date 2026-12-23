@@ -1,39 +1,39 @@
-# Negative binomial distribution
+# Distribuição binomial negativa
 
-The negative binomial distribution counts the trials needed to reach a fixed number of successes. It is the natural extension of the geometric distribution, which waits for one success, and it appears whenever a process is repeated until a quota is met. The two parameters are the success probability \(p\) and the required number of successes \(r\).
+A distribuição binomial negativa conta os ensaios necessários para atingir um número fixo de sucessos. É a extensão natural da distribuição geométrica, que espera por um sucesso, e aparece sempre que um processo é repetido até que uma cota seja atingida. Os dois parâmetros são a probabilidade de sucesso \(p\) e o número exigido de sucessos \(r\).
 
-## Trials until r successes
+## Ensaios até r sucessos
 
-Let \(X\) be the total number of trials, including the final success, needed to obtain \(r\) successes. The last trial must be a success, and the remaining \(r-1\) successes are placed among the first \(k-1\) trials. That counting gives
+Seja \(X\) o número total de ensaios, incluindo o sucesso final, necessários para obter \(r\) sucessos. O último ensaio deve ser um sucesso, e os \(r-1\) sucessos restantes são distribuídos entre os primeiros \(k-1\) ensaios. Essa contagem fornece
 
 \[
 P(X = k) = \binom{k-1}{r-1} p^r (1-p)^{k-r}, \qquad k = r, r+1, r+2, \dots
 \]
 
-The binomial coefficient counts the arrangements of the earlier successes. The factor \(p^r\) accounts for all \(r\) successes, and \((1-p)^{k-r}\) accounts for the failures. Every sequence with the same counts has the same probability, which is why counting sequences is enough.
+O coeficiente binomial conta os arranjos dos sucessos anteriores. O fator \(p^r\) responde pelos \(r\) sucessos, e \((1-p)^{k-r}\) responde pelas falhas. Toda sequência com as mesmas contagens tem a mesma probabilidade, e é por isso que contar sequências é suficiente.
 
-The support starts at \(r\). Fewer than \(r\) trials cannot contain \(r\) successes, so the probability is zero there. The distribution is skewed to the right, and the skew is strongest when \(p\) is small.
+O suporte começa em \(r\). Menos de \(r\) ensaios não podem conter \(r\) sucessos, então a probabilidade é zero nesses casos. A distribuição é assimétrica à direita, e a assimetria é mais forte quando \(p\) é pequeno.
 
-## The probability of a given trial count
+## A probabilidade de uma dada contagem de ensaios
 
-To evaluate the formula, first identify the last trial as a success. Then choose the positions of the other \(r-1\) successes among the first \(k-1\) positions. For example, with \(r = 2\), \(k = 4\) and \(p = 1/2\), there are \(\binom{3}{1} = 3\) arrangements of the first success among the first three trials. Each arrangement has probability \((1/2)^4 = 1/16\), so the total is \(3/16\).
+Para calcular a fórmula, primeiro identifique o último ensaio como um sucesso. Em seguida, escolha as posições dos outros \(r-1\) sucessos entre as primeiras \(k-1\) posições. Por exemplo, com \(r = 2\), \(k = 4\) e \(p = 1/2\), há \(\binom{3}{1} = 3\) arranjos do primeiro sucesso entre os três primeiros ensaios. Cada arranjo tem probabilidade \((1/2)^4 = 1/16\), então o total é \(3/16\).
 
-Keeping the answer as an exact fraction avoids the rounding that makes two nearby probabilities look equal. The denominator is a power of the success-probability denominator, and the numerator is a product of a binomial coefficient and a power of the failure probability. Reducing the fraction is the final step, not a change of value.
+Manter a resposta como uma fração exata evita o arredondamento que faz duas probabilidades próximas parecerem iguais. O denominador é uma potência do denominador da probabilidade de sucesso, e o numerador é um produto de um coeficiente binomial e uma potência da probabilidade de falha. Reduzir a fração é o passo final, não uma mudança de valor.
 
-The formula also works when \(r = 1\). Then the binomial coefficient is one, the last trial is the only success, and the result is the geometric distribution on the number of trials.
+A fórmula também funciona quando \(r = 1\). Nesse caso, o coeficiente binomial é um, o último ensaio é o único sucesso, e o resultado é a distribuição geométrica sobre o número de ensaios.
 
-## Mean and failures
+## Média e falhas
 
-The expected number of trials is
+O número esperado de ensaios é
 
 \[
 E[X] = \frac{r}{p}.
 \]
 
-If each trial succeeds with probability \(1/5\) and three successes are required, the expected count is \(3 \times 5 = 15\) trials. The expected number of failures before the \(r\)-th success is the expected trial count minus the \(r\) successes themselves:
+Se cada ensaio tem probabilidade de sucesso \(1/5\) e três sucessos são exigidos, a contagem esperada é \(3 \times 5 = 15\) ensaios. O número esperado de falhas antes do \(r\)-ésimo sucesso é a contagem esperada de ensaios menos os próprios \(r\) sucessos:
 
 \[
 E[X - r] = \frac{r(1-p)}{p} = r\left(\frac{1}{p} - 1\right).
 \]
 
-The failure form is often more natural in applications. A quality inspector who needs three acceptable parts expects \(r(1-p)/p\) rejects before the quota is filled, and that number can be much larger than \(r\) when \(p\) is small. The variance is \(r(1-p)/p^2\), which grows quickly as \(p\) falls, so the waiting time becomes less predictable as success becomes rarer.
+A forma em termos de falhas costuma ser mais natural nas aplicações. Um inspetor de qualidade que precisa de três peças aceitáveis espera \(r(1-p)/p\) rejeições antes de completar a cota, e esse número pode ser muito maior que \(r\) quando \(p\) é pequeno. A variância é \(r(1-p)/p^2\), que cresce rapidamente à medida que \(p\) diminui, de modo que o tempo de espera se torna menos previsível conforme o sucesso se torna mais raro.

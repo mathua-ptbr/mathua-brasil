@@ -1,16 +1,16 @@
 [
   {
-    "label": "Two claims, one decision",
-    "section": "Two claims, one decision",
+    "label": "Duas afirmações, uma decisão",
+    "section": "Duas afirmações, uma decisão",
     "subgoals": [
-      "State the null and the alternative",
-      "Choose one- or two-sided",
-      "Fix alpha before the data"
+      "Enunciar a hipótese nula e a alternativa",
+      "Escolher entre unilateral ou bilateral",
+      "Fixar o alfa antes dos dados"
     ],
     "visual": {
       "type": "stat.inference",
-      "title": "Two curves and one rejection region",
-      "caption": "The null curve is the distribution of the statistic when the null claim is true. Alpha sets the two tail areas that count as evidence against it. The observed statistic and the alternative curve are drawn from the same model.",
+      "title": "Duas curvas e uma região de rejeição",
+      "caption": "A curva da hipótese nula é a distribuição da estatística quando a afirmação nula é verdadeira. O alfa define as duas áreas das caudas que contam como evidência contra ela. A estatística observada e a curva da hipótese alternativa são desenhadas a partir do mesmo modelo.",
       "params": {
         "dist": "z",
         "df": 10,
@@ -19,33 +19,33 @@
         "observed": 1.96
       },
       "predict": {
-        "question": "Before seeing the data, what does alpha fix?",
+        "question": "Antes de ver os dados, o que o alfa fixa?",
         "options": [
-          "The total tail area used to reject the null",
-          "The probability that the null is true",
-          "The observed value of the statistic"
+          "A área total das caudas usada para rejeitar a hipótese nula",
+          "A probabilidade de a hipótese nula ser verdadeira",
+          "O valor observado da estatística"
         ],
         "answer": 0,
-        "explain": "Alpha is chosen before the data. It is the Type I error rate, the total area in the two rejection tails when the null is true."
+        "explain": "O alfa é escolhido antes dos dados. É a taxa de erro de tipo I, a área total nas duas caudas de rejeição quando a hipótese nula é verdadeira."
       }
     }
   },
   {
-    "label": "Worked: writing the hypotheses",
-    "section": "Worked: writing the hypotheses",
+    "label": "Resolvido: escrevendo as hipóteses",
+    "section": "Resolvido: escrevendo as hipóteses",
     "subgoals": [
-      "Translate the claim into mu = 500",
-      "Choose the direction of the alternative",
-      "Decide one- versus two-sided"
+      "Traduzir a afirmação para mu = 500",
+      "Escolher a direção da hipótese alternativa",
+      "Decidir entre unilateral e bilateral"
     ]
   },
   {
-    "label": "Significance is a rule fixed in advance",
-    "section": "Significance is a rule fixed in advance",
+    "label": "Significância é uma regra fixada de antemão",
+    "section": "A significância é uma regra fixada de antemão",
     "subgoals": [
-      "Set the maximum false-alarm rate",
-      "Compare the p-value with alpha",
-      "Distinguish failing to reject from proving"
+      "Definir a taxa máxima de falso alarme",
+      "Comparar o valor-p com o alfa",
+      "Distinguir não rejeitar de provar"
     ]
   }
 ]

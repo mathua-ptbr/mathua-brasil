@@ -1,29 +1,29 @@
 [
   {
-    "label": "Order does not matter",
-    "section": "Order does not matter",
+    "label": "A ordem não importa",
+    "section": "A ordem não importa",
     "subgoals": [
-      "Identify a selection where order is irrelevant",
-      "Compare a selection with its orderings",
-      "Keep only one copy of each subset"
+      "Identificar uma seleção em que a ordem é irrelevante",
+      "Comparar uma seleção com seus ordenamentos",
+      "Manter apenas uma cópia de cada subconjunto"
     ]
   },
   {
-    "label": "Dividing out the orderings",
-    "section": "Dividing out the orderings",
+    "label": "Dividindo pelos ordenamentos",
+    "section": "Dividindo pelas ordenações",
     "subgoals": [
-      "Write the binomial formula",
-      "Divide by r factorial",
-      "Divide by the factorial of the remainder"
+      "Escrever a fórmula binomial",
+      "Dividir por r fatorial",
+      "Dividir pelo fatorial do restante"
     ]
   },
   {
-    "label": "A worked count",
-    "section": "A worked count",
+    "label": "Uma contagem resolvida",
+    "section": "Uma contagem resolvida",
     "subgoals": [
-      "Substitute the two counts",
-      "Simplify the factorials",
-      "Turn the count into a probability"
+      "Substituir as duas contagens",
+      "Simplificar os fatoriais",
+      "Transformar a contagem em uma probabilidade"
     ]
   }
 ]

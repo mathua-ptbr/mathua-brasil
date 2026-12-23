@@ -1,17 +1,17 @@
-# Permutation tests
+# Testes de permutação
 
-A permutation test compares an observed statistic with the distribution obtained by relabelling the data.
+Um teste de permutação compara uma estatística observada com a distribuição obtida ao reatribuir os rótulos dos dados.
 
-## Compute the observed statistic
+## Calcule a estatística observada
 
-Choose a statistic such as the difference in group means. Compute it on the original labels. This is the value the test will compare against.
+Escolha uma estatística, como a diferença entre as médias dos grupos. Calcule-a com os rótulos originais. Esse é o valor com o qual o teste fará a comparação.
 
-## Permute the labels
+## Permute os rótulos
 
-Randomly reassign the labels to the pooled observations. Recompute the statistic. Repeating this gives the permutation distribution under the null hypothesis.
+Reatribua aleatoriamente os rótulos às observações agrupadas. Recalcule a estatística. Repetir esse processo fornece a distribuição de permutação sob a hipótese nula.
 
-## Read the permutation p-value
+## Leia o valor-p de permutação
 
-Count the permuted statistics at least as extreme as the observed one. Divide by the number of permutations. The result is the permutation p-value.
+Conte as estatísticas permutadas que sejam pelo menos tão extremas quanto a observada. Divida pelo número de permutações. O resultado é o valor-p de permutação.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de prática pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

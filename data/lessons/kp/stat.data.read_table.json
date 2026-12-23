@@ -1,29 +1,29 @@
 [
   {
-    "label": "Modeling data with two variables",
-    "section": "Modeling data with two variables",
+    "label": "Modelando dados com duas variáveis",
+    "section": "Modelando dados com duas variáveis",
     "subgoals": [
-      "Read each year-share pair out of the table",
-      "Transfer each pair onto the Cartesian plane",
-      "Spot the 2008 dip and 2020 drop on the curve"
+      "Ler cada par ano-participação na tabela",
+      "Transferir cada par para o plano cartesiano",
+      "Identificar a queda de 2008 e a queda de 2020 na curva"
     ]
   },
   {
-    "label": "Patterns in Tables",
-    "section": "Patterns in Tables",
+    "label": "Padrões em tabelas",
+    "section": "Padrões em tabelas",
     "subgoals": [
-      "Read left-to-right assignments row by row",
-      "Double 5 into 10 for the numeric table",
-      "Fill the missing (5,10) cell from the pattern"
+      "Ler as atribuições da esquerda para a direita, linha por linha",
+      "Dobrar 5 para 10 na tabela numérica",
+      "Preencher a célula (5,10) que falta a partir do padrão"
     ]
   },
   {
-    "label": "Rate of Change",
-    "section": "Rate of Change",
+    "label": "Taxa de variação",
+    "section": "Taxa de variação",
     "subgoals": [
-      "Read 17458 (2000) and 19887 (2010) off the table",
-      "Subtract into 2429 diagnoses over 10 years",
-      "Divide into 242.9 diagnoses per year"
+      "Ler 17458 (2000) e 19887 (2010) na tabela",
+      "Subtrair para obter 2429 diagnósticos em 10 anos",
+      "Dividir para obter 242,9 diagnósticos por ano"
     ]
   }
 ]

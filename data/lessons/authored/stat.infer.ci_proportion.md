@@ -1,43 +1,43 @@
-# Confidence interval for a proportion
+# Intervalo de confiança para uma proporção
 
-A proportion is a mean in disguise. Code each success as one and each failure as zero, and the sample proportion is the average of those zeros and ones. The confidence interval follows the same pattern as the interval for a mean, with a standard error built from the proportion itself.
+Uma proporção é uma média disfarçada. Codifique cada sucesso como um e cada fracasso como zero, e a proporção amostral é a média desses zeros e uns. O intervalo de confiança segue o mesmo padrão do intervalo para uma média, com um erro padrão construído a partir da própria proporção.
 
-## The standard error of a proportion
+## O erro padrão de uma proporção
 
-For a sample of size \(n\) with sample proportion \(\hat{p}\), the estimated standard error is
+Para uma amostra de tamanho \(n\) com proporção amostral \(\hat{p}\), o erro padrão estimado é
 
 \[
 SE(\hat{p}) = \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}.
 \]
 
-The numerator is the Bernoulli variance and the denominator shrinks it by the sample size. The largest standard error for a fixed \(n\) occurs at \(\hat{p} = 0.5\), where the product \(\hat{p}(1-\hat{p})\) reaches one quarter. That is why polls near a tied race need larger samples for the same margin.
+O numerador é a variância de Bernoulli e o denominador a reduz pelo tamanho da amostra. O maior erro padrão para um \(n\) fixo ocorre em \(\hat{p} = 0,5\), onde o produto \(\hat{p}(1-\hat{p})\) atinge um quarto. É por isso que pesquisas próximas de uma disputa empatada precisam de amostras maiores para a mesma margem.
 
-The standard error has the same units as a proportion, so it lies between zero and one. A standard error of 0.05 says the sample proportion typically differs from the true proportion by about five percentage points. The approximation is based on the normal distribution and works best when both \(n\hat{p}\) and \(n(1-\hat{p})\) are at least about ten.
+O erro padrão tem as mesmas unidades de uma proporção, então fica entre zero e um. Um erro padrão de 0,05 diz que a proporção amostral tipicamente difere da proporção verdadeira em cerca de cinco pontos percentuais. A aproximação é baseada na distribuição normal e funciona melhor quando tanto \(n\hat{p}\) quanto \(n(1-\hat{p})\) são pelo menos cerca de dez.
 
-## The margin of error
+## A margem de erro
 
-The margin of error is the critical value multiplied by the standard error:
+A margem de erro é o valor crítico multiplicado pelo erro padrão:
 
 \[
 E = z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}.
 \]
 
-For 95 percent confidence the critical value is 1.96. For 90 percent it is 1.645, and for 99 percent it is 2.576. The critical value comes from the standard normal distribution because the sample proportion is approximately normal for large samples.
+Para 95 por cento de confiança o valor crítico é 1,96. Para 90 por cento é 1,645, e para 99 por cento é 2,576. O valor crítico vem da distribuição normal padrão porque a proporção amostral é aproximadamente normal para amostras grandes.
 
-A poll of 400 respondents with \(\hat{p} = 0.5\) has standard error \(\sqrt{0.25/400} = 0.025\). The 95 percent margin is \(1.96 \times 0.025 = 0.049\), or 4.9 percentage points. Doubling the sample size would divide the standard error by the square root of two, which is why reducing a margin by half costs four times the sample.
+Uma pesquisa de 400 respondentes com \(\hat{p} = 0,5\) tem erro padrão \(\sqrt{0,25/400} = 0,025\). A margem de 95 por cento é \(1,96 \times 0,025 = 0,049\), ou 4,9 pontos percentuais. Dobrar o tamanho da amostra dividiria o erro padrão pela raiz quadrada de dois, e é por isso que reduzir uma margem pela metade custa quatro vezes a amostra.
 
-The margin uses the estimated proportion, not a guessed population value. If the true proportion is unknown, the sample value is the only available estimate, and the interval is built around it.
+A margem usa a proporção estimada, não um valor populacional suposto. Se a proporção verdadeira é desconhecida, o valor amostral é a única estimativa disponível, e o intervalo é construído em torno dele.
 
-## Reading the interval
+## Lendo o intervalo
 
-The interval is
+O intervalo é
 
 \[
 \hat{p} \pm z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}.
 \]
 
-With the poll above, the interval runs from 0.451 to 0.549. The correct interpretation is again about the procedure: about 95 percent of intervals built this way from repeated samples would contain the true proportion. The particular interval either contains it or does not.
+Com a pesquisa acima, o intervalo vai de 0,451 a 0,549. A interpretação correta é novamente sobre o procedimento: cerca de 95 por cento dos intervalos construídos dessa forma a partir de amostras repetidas conteriam a proporção verdadeira. O intervalo particular ou a contém ou não.
 
-The interval is not a prediction about the next sample. A new poll of the same size has its own sampling error, and the spread of new poll results is wider than the confidence interval for the mean. That distinction between a confidence interval and a prediction interval is the same one that appears in regression.
+O intervalo não é uma previsão sobre a próxima amostra. Uma nova pesquisa do mesmo tamanho tem seu próprio erro amostral, e a dispersão dos resultados de novas pesquisas é maior que o intervalo de confiança para a média. Essa distinção entre um intervalo de confiança e um intervalo de previsão é a mesma que aparece na regressão.
 
-When the interval includes 0.5, a claim that the population is evenly split is compatible with the data. When it lies entirely above or below 0.5, the data point to a side. The width of the interval says how strong that evidence is, so the endpoints are more informative than a yes or no conclusion.
+Quando o intervalo inclui 0,5, uma afirmação de que a população está dividida igualmente é compatível com os dados. Quando ele está inteiramente acima ou abaixo de 0,5, os dados apontam para um lado. A largura do intervalo diz quão forte é essa evidência, então os extremos são mais informativos do que uma conclusão de sim ou não.

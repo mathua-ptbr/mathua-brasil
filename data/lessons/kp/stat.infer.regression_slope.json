@@ -1,29 +1,29 @@
 [
   {
-    "label": "The slope as an estimate",
-    "section": "The slope as an estimate",
+    "label": "O coeficiente angular como estimativa",
+    "section": "O coeficiente angular como estimativa",
     "subgoals": [
-      "Read the sample slope",
-      "State the null slope",
-      "Separate slope from correlation"
+      "Ler o coeficiente angular amostral",
+      "Enunciar o coeficiente angular nulo",
+      "Separar coeficiente angular de correlação"
     ]
   },
   {
-    "label": "Standard error of the slope",
-    "section": "Standard error of the slope",
+    "label": "Erro padrão do coeficiente angular",
+    "section": "Erro padrão do coeficiente angular",
     "subgoals": [
-      "Use the residual spread",
-      "Divide by the spread in x",
-      "Shrink with more data"
+      "Usar a dispersão dos resíduos",
+      "Dividir pela dispersão em x",
+      "Diminuir com mais dados"
     ]
   },
   {
-    "label": "Testing the slope",
-    "section": "Testing the slope",
+    "label": "Testar o coeficiente angular",
+    "section": "Teste para o coeficiente angular",
     "subgoals": [
-      "Form the t statistic",
-      "Use n minus two degrees of freedom",
-      "Connect the test to correlation"
+      "Formar a estatística t",
+      "Usar n menos dois graus de liberdade",
+      "Conectar o teste à correlação"
     ]
   }
 ]

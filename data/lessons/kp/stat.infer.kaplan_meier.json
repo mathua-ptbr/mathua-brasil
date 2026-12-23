@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compute a survival step",
-    "section": "Compute a survival step",
+    "label": "Calcular um passo de sobrevivência",
+    "section": "Calcular um passo de sobrevivência",
     "subgoals": [
-      "State the governing relation for the kaplan-meier estimator",
-      "Identify the quantities in the compute a survival step step",
-      "Carry out the compute a survival step computation"
+      "Enunciar a relação que rege o estimador de Kaplan-Meier",
+      "Identificar as quantidades no passo de calcular um passo de sobrevivência",
+      "Executar o cálculo de calcular um passo de sobrevivência"
     ]
   },
   {
-    "label": "Account for censoring",
-    "section": "Account for censoring",
+    "label": "Considerar a censura",
+    "section": "Considerar a censura",
     "subgoals": [
-      "State the governing relation for the kaplan-meier estimator",
-      "Identify the quantities in the account for censoring step",
-      "Carry out the account for censoring computation"
+      "Enunciar a relação que rege o estimador de Kaplan-Meier",
+      "Identificar as quantidades no passo de considerar a censura",
+      "Executar o cálculo de considerar a censura"
     ]
   },
   {
-    "label": "Find the median survival",
-    "section": "Find the median survival",
+    "label": "Encontrar a mediana de sobrevivência",
+    "section": "Encontrar a mediana de sobrevivência",
     "subgoals": [
-      "State the governing relation for the kaplan-meier estimator",
-      "Identify the quantities in the find the median survival step",
-      "Carry out the find the median survival computation"
+      "Enunciar a relação que rege o estimador de Kaplan-Meier",
+      "Identificar as quantidades no passo de encontrar a mediana de sobrevivência",
+      "Executar o cálculo de encontrar a mediana de sobrevivência"
     ]
   }
 ]

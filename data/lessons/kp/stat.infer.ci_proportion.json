@@ -1,29 +1,29 @@
 [
   {
-    "label": "The standard error of a proportion",
-    "section": "The standard error of a proportion",
+    "label": "O erro padrão de uma proporção",
+    "section": "O erro padrão de uma proporção",
     "subgoals": [
-      "Write the Bernoulli variance",
-      "Divide by the sample size",
-      "Take the square root"
+      "Escrever a variância de Bernoulli",
+      "Dividir pelo tamanho da amostra",
+      "Extrair a raiz quadrada"
     ]
   },
   {
-    "label": "The margin of error",
-    "section": "The margin of error",
+    "label": "A margem de erro",
+    "section": "A margem de erro",
     "subgoals": [
-      "Multiply by the critical value",
-      "Use the normal critical value for the confidence level",
-      "Explain the effect of sample size"
+      "Multiplicar pelo valor crítico",
+      "Usar o valor crítico normal para o nível de confiança",
+      "Explicar o efeito do tamanho da amostra"
     ]
   },
   {
-    "label": "Reading the interval",
-    "section": "Reading the interval",
+    "label": "Interpretar o intervalo",
+    "section": "Lendo o intervalo",
     "subgoals": [
-      "Add and subtract the margin",
-      "State the repeated-sampling interpretation",
-      "Compare the interval with 0.5"
+      "Somar e subtrair a margem",
+      "Enunciar a interpretação de amostragem repetida",
+      "Comparar o intervalo com 0,5"
     ]
   }
 ]

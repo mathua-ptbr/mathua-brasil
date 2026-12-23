@@ -1,27 +1,27 @@
-# Logistic regression for binary outcomes
+# Regressão logística para desfechos binários
 
-Logistic regression for binary outcomes is part of the statistics curriculum. This lesson develops the idea in three sections, from the defining picture through the main computation to the interpretation.
+A regressão logística para desfechos binários faz parte do currículo de estatística. Esta aula desenvolve a ideia em três seções, desde a imagem que a define, passando pelo cálculo principal, até a interpretação.
 
-## From Probability to Log-Odds
+## Da Probabilidade ao Log-Odds
 
-A binary outcome takes one of two values, so a straight regression line is not suitable: it can predict probabilities below zero or above one. Logistic regression instead models the log-odds of success as a linear function of the predictors. If p is the probability of success, the odds are p/(1-p) and the log-odds are ln(p/(1-p)). The model sets this log-odds equal to b0 + b1 x1 + and further terms for additional predictors.
+Um desfecho binário assume um de dois valores, de modo que uma reta de regressão simples não é adequada: ela pode prever probabilidades abaixo de zero ou acima de um. A regressão logística, em vez disso, modela o log-odds de sucesso como uma função linear dos preditores. Se p é a probabilidade de sucesso, as chances são p/(1-p) e o log-odds é ln(p/(1-p)). O modelo iguala esse log-odds a b0 + b1 x1 e termos adicionais para preditores extras.
 
-The inverse transformation turns a linear score z into a probability through the sigmoid function 1/(1+e^(-z)). A score of zero gives probability one half, large positive scores approach one and large negative scores approach zero. This keeps every fitted probability inside the valid interval while preserving a linear structure on the log-odds scale.
+A transformação inversa converte um escore linear z em uma probabilidade por meio da função sigmoide 1/(1+e^(-z)). Um escore zero dá probabilidade um meio, escores positivos grandes se aproximam de um e escores negativos grandes se aproximam de zero. Isso mantém toda probabilidade ajustada dentro do intervalo válido, preservando uma estrutura linear na escala do log-odds.
 
-The odds ratio is the exponential of a coefficient. If b1 equals 0.7, then increasing x1 by one unit multiplies the odds by about two, holding the other predictors fixed. That interpretation is the main reason logistic regression remains widely used: the coefficients describe changes in odds rather than changes in the probability itself, and the latter depend on the starting probability.
+A razão de chances é a exponencial de um coeficiente. Se b1 é igual a 0,7, então aumentar x1 em uma unidade multiplica as chances por cerca de dois, mantendo os outros preditores fixos. Essa interpretação é a principal razão pela qual a regressão logística continua amplamente utilizada: os coeficientes descrevem mudanças nas chances, e não mudanças na própria probabilidade, e estas últimas dependem da probabilidade inicial.
 
-## Fitting the Model
+## Ajuste do Modelo
 
-Logistic regression is usually fitted by maximum likelihood rather than least squares. The likelihood of the observed outcomes is the product of the predicted probabilities for successes and one minus those probabilities for failures. Maximising the log-likelihood gives a concave problem with a unique solution when the data are not separated, and numerical methods such as Newton or gradient descent find the coefficients.
+A regressão logística geralmente é ajustada por máxima verossimilhança, e não por mínimos quadrados. A verossimilhança dos desfechos observados é o produto das probabilidades previstas para os sucessos e de um menos essas probabilidades para os fracassos. Maximizar o log da verossimilhança dá um problema côncavo com solução única quando os dados não estão separados, e métodos numéricos como Newton ou descida de gradiente encontram os coeficientes.
 
-The fitted model produces a probability for every case, and a threshold converts that probability into a predicted class. The default threshold of one half is convenient but not mandatory. In a medical screening problem the cost of a missed case may justify a lower threshold, while a spam filter may prefer a higher one. The threshold is a decision rule, not a parameter estimated by the regression.
+O modelo ajustado produz uma probabilidade para cada caso, e um limiar converte essa probabilidade em uma classe prevista. O limiar padrão de um meio é conveniente, mas não obrigatório. Em um problema de triagem médica, o custo de um caso não detectado pode justificar um limiar mais baixo, enquanto um filtro de spam pode preferir um mais alto. O limiar é uma regra de decisão, não um parâmetro estimado pela regressão.
 
-Model assessment uses the same ideas as other classifiers: confusion matrices, sensitivity, specificity and the area under the ROC curve. Calibration is also important, because a model can rank cases well while its probabilities are systematically too high or too low. A reliability plot compares predicted probabilities with observed frequencies and reveals that kind of error.
+A avaliação do modelo usa as mesmas ideias de outros classificadores: matrizes de confusão, sensibilidade, especificidade e a área sob a curva ROC. A calibração também é importante, porque um modelo pode ordenar bem os casos enquanto suas probabilidades são sistematicamente altas ou baixas demais. Um gráfico de confiabilidade compara probabilidades previstas com frequências observadas e revela esse tipo de erro.
 
-## Interpreting Coefficients
+## Interpretação dos Coeficientes
 
-Each coefficient describes the change in log-odds for a one-unit increase in its predictor, holding the others constant. Exponentiation converts that change into an odds ratio. A coefficient of zero means no association on the log-odds scale, a positive coefficient means higher odds of success and a negative coefficient means lower odds. The sign is usually more robust to interpret than the exact size.
+Cada coeficiente descreve a mudança no log-odds para um aumento de uma unidade em seu preditor, mantendo os demais constantes. A exponenciação converte essa mudança em uma razão de chances. Um coeficiente zero significa nenhuma associação na escala do log-odds, um coeficiente positivo significa chances maiores de sucesso e um coeficiente negativo significa chances menores. O sinal costuma ser mais robusto de interpretar do que o tamanho exato.
 
-Because the model is nonlinear in the probability, a one-unit change does not produce a constant change in probability. The effect is largest near a probability of one half and smaller near the extremes. Reporting an average marginal effect, or the effect at a representative value, is often clearer than quoting a single probability change for all cases.
+Como o modelo é não linear na probabilidade, uma mudança de uma unidade não produz uma mudança constante na probabilidade. O efeito é maior perto de uma probabilidade de um meio e menor perto dos extremos. Relatar um efeito marginal médio, ou o efeito em um valor representativo, costuma ser mais claro do que citar uma única mudança de probabilidade para todos os casos.
 
-Correlated predictors complicate interpretation in the same way they do in ordinary regression. Coefficients can change substantially when another predictor is added or removed, and a large standard error may signal collinearity rather than a weak relationship. Standardising predictors or examining the correlation structure before fitting helps avoid misleading conclusions about which variables matter.
+Preditores correlacionados complicam a interpretação da mesma forma que na regressão comum. Os coeficientes podem mudar substancialmente quando outro preditor é adicionado ou removido, e um erro padrão grande pode sinalizar colinearidade em vez de uma relação fraca. Padronizar os preditores ou examinar a estrutura de correlação antes do ajuste ajuda a evitar conclusões enganosas sobre quais variáveis importam.

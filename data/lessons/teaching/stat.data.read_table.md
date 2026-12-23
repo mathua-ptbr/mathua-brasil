@@ -1,162 +1,161 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Exploring Two-Variable Data and Rate of Change
+# Explorando dados com duas variáveis e taxa de variação
 
-This section is about making observations about data and the patterns that you might see. In some cases, we are able to turn those observations into useful mathematical calculations.
+Esta seção trata de fazer observações sobre dados e os padrões que você pode ver. Em alguns casos, conseguimos transformar essas observações em cálculos matemáticos úteis.
 
-## Modeling data with two variables
+## Modelando dados com duas variáveis
 
-Math helps us understand data from the world around us. We can use what we discover to understand the world better and make better decisions. Here's an example with economic data from the US, plotted in a Cartesian plane.
+A matemática nos ajuda a entender dados do mundo ao nosso redor. Podemos usar o que descobrimos para compreender melhor o mundo e tomar decisões melhores. Aqui está um exemplo com dados econômicos dos EUA, representados em um plano cartesiano.
 
-For the years from 2000 to 2021, consider what percent of American wealth was held by the wealthiest 1% of Americans. The table below gives the numbers (source: [FEE.org](https://fee.org/articles/the-top-1-hold-a-record-amount-of-wealth-in-the-us-here-s-how-much-and-why/)), but any pattern there might not be apparent when looking at the data organized this way. Plotting the data in a Cartesian coordinates system can make an overall pattern or trend become visible.
+Para os anos de 2000 a 2021, considere qual porcentagem da riqueza americana era detida pelo 1% mais rico dos americanos. A tabela abaixo apresenta os números (fonte: [FEE.org](https://fee.org/articles/the-top-1-hold-a-record-amount-of-wealth-in-the-us-here-s-how-much-and-why/)), mas qualquer padrão ali pode não ser aparente ao olhar os dados organizados dessa forma. Representar os dados em um sistema de coordenadas cartesianas pode tornar visível um padrão ou tendência geral.
 
-| year | % | year | % |
+| ano | % | ano | % |
 |---:|---:|---:|---:|
-| 2000 | 28.5 | 2011 | 29.4 |
-| 2001 | 27.0 | 2012 | 29.5 |
-| 2002 | 26.0 | 2013 | 30.2 |
-| 2003 | 25.0 | 2014 | 30.5 |
-| 2004 | 27.3 | 2015 | 31.1 |
-| 2005 | 27.7 | 2016 | 31.2 |
-| 2006 | 28.7 | 2017 | 31.0 |
-| 2007 | 29.0 | 2018 | 31.0 |
-| 2008 | 29.1 | 2019 | 30.9 |
-| 2009 | 27.0 | 2020 | 30.2 |
-| 2010 | 28.4 | 2021 | 32.1 |
+| 2000 | 28,5 | 2011 | 29,4 |
+| 2001 | 27,0 | 2012 | 29,5 |
+| 2002 | 26,0 | 2013 | 30,2 |
+| 2003 | 25,0 | 2014 | 30,5 |
+| 2004 | 27,3 | 2015 | 31,1 |
+| 2005 | 27,7 | 2016 | 31,2 |
+| 2006 | 28,7 | 2017 | 31,0 |
+| 2007 | 29,0 | 2018 | 31,0 |
+| 2008 | 29,1 | 2019 | 30,9 |
+| 2009 | 27,0 | 2020 | 30,2 |
+| 2010 | 28,4 | 2021 | 32,1 |
 
-*Table: Share of all income held by the top 1% of wage earners, 2000 to 2021*
+*Tabela: Participação de toda a renda detida pelo 1% mais rico dos assalariados, 2000 a 2021*
 
-![A scatter plot of the percentage of United States wealth held by the wealthiest 1% for each year from 2000 to 2021.](/diagrams/statistics/top-one-percent-wealth-scatter.svg)
-*Share of all income held by the top 1% of wage earners*
+![Um gráfico de dispersão da porcentagem da riqueza dos Estados Unidos detida pelo 1% mais rico em cada ano de 2000 a 2021.](/diagrams/statistics/top-one-percent-wealth-scatter.svg)
+*Participação de toda a renda detida pelo 1% mais rico dos assalariados*
 
-What observations do you see now that you couldn't easily see from the numbers in the table? Do you see evidence of the COVID pandemic? Evidence of the Great Recession of 2008?
+Que observações você vê agora que não conseguia ver facilmente nos números da tabela? Você vê evidências da pandemia de COVID? Evidências da Grande Recessão de 2008?
 
-Overall, do you see a larger pattern with wealth distribution? Assuming that you see the rising pattern, is it easier to see that with the graph than with the table?
+De modo geral, você vê um padrão maior na distribuição de riqueza? Supondo que você veja o padrão de crescimento, é mais fácil percebê-lo no gráfico do que na tabela?
 
-## Patterns in Tables
+## Padrões em tabelas
 
-**Example**
+**Exemplo**
 
-Find a pattern in each table, using only the table itself. What is the missing entry in each table? Can you describe each pattern in words and/or mathematics?
+Encontre um padrão em cada tabela, usando apenas a própria tabela. Qual é a entrada que falta em cada tabela? Você consegue descrever cada padrão em palavras e/ou em linguagem matemática?
 
-*Patterns in 3 tables*
+*Padrões em 3 tabelas*
 
 
 
-*Patterns in 3 tables*
+*Padrões em 3 tabelas*
 
-Generally in a table with two columns of data, we can think of the table as *assigning* value on the right to each value on the left. The first table *assigns*"white" to "black", as its opposite. The second table *assigns*"Paris" to "France", as its capital city. The third table *assigns*10 to 5, as its double.
-Only the third table in  the example  is a table of numbers. Let's examine that data graphically.
-With the data plotted, and the question being what should happen when $x$ is 5, our eyes can converge to the point $(5,10)$ and we conclude the missing value will be 10. Graphically, we didn't have to use the observation that the $y$-values were twice the $x$-values.
+Em geral, em uma tabela com duas colunas de dados, podemos pensar na tabela como *atribuindo* um valor à direita para cada valor à esquerda. A primeira tabela *atribui* "branco" a "preto", como seu oposto. A segunda tabela *atribui* "Paris" a "França", como sua capital. A terceira tabela *atribui* 10 a 5, como seu dobro.
+Apenas a terceira tabela do exemplo é uma tabela de números. Vamos examinar esses dados graficamente.
+Com os dados representados, e a pergunta sendo o que deve acontecer quando $x$ é 5, nossos olhos podem convergir para o ponto $(5,10)$ e concluímos que o valor que falta será 10. Graficamente, não precisamos usar a observação de que os valores de $y$ eram o dobro dos valores de $x$.
 
-For each of the following tables, find an equation that describes the pattern you see. Numerical pattern recognition may or may not come naturally for you and you may want to use a graph to help visually process the numbers. Either way, pattern recognition is an important mathematical skill that anyone can develop. The solutions for these exercises offer some hints about what patterns you might look for.
+Para cada uma das tabelas a seguir, encontre uma equação que descreva o padrão que você vê. O reconhecimento de padrões numéricos pode ou não vir naturalmente para você, e talvez você queira usar um gráfico para ajudar a processar visualmente os números. De qualquer forma, o reconhecimento de padrões é uma habilidade matemática importante que qualquer pessoa pode desenvolver. As soluções desses exercícios oferecem algumas dicas sobre quais padrões você pode procurar.
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-## Rate of Change
+## Taxa de variação
 
-For an hourly wage-earner, the amount of money they earn depends on how many hours they work. If a worker earns $$\$15$$ per hour, then 10 hours of work corresponds to $$\$150$$ of pay. Working *one* additional hour will change 10 hours to 11 hours; and this will cause the $$\$150$$ in pay to rise by *fifteen* dollars to $$\$165$$ in pay. Any time we compare how one amount changes (dollars earned) as a consequence of another amount changing (hours worked), we are talking about a *rate of change*.
+Para um trabalhador que recebe por hora, a quantia de dinheiro que ele ganha depende de quantas horas ele trabalha. Se um trabalhador ganha $$\$15$$ por hora, então 10 horas de trabalho correspondem a $$\$150$$ de pagamento. Trabalhar *uma* hora adicional mudará 10 horas para 11 horas; e isso fará com que os $$\$150$$ de pagamento subam *quinze* dólares, para $$\$165$$ de pagamento. Sempre que comparamos como uma quantia muda (dólares ganhos) como consequência de outra quantia mudar (horas trabalhadas), estamos falando de uma *taxa de variação*.
 
-Given a table of two-variable data, between any two rows we can compute a *rate of change*.
+Dada uma tabela de dados com duas variáveis, entre quaisquer duas linhas podemos calcular uma *taxa de variação*.
 
-**Example**
+**Exemplo**
 
-The following data, given in both table and graphed form, gives the counts of invasive cancer diagnoses in Oregon over a period of time. ()
+Os dados a seguir, apresentados tanto em forma de tabela quanto em forma de gráfico, fornecem as contagens de diagnósticos de câncer invasivo no Oregon ao longo de um período. ()
 
-Note the severe drop in 2020 is probably explained by under-diagnosing, when people were in quarantine at home and it was difficult to see a doctor for things like a cancer screening.
+Observe que a queda acentuada em 2020 provavelmente se explica pelo subdiagnóstico, quando as pessoas estavam em quarentena em casa e era difícil consultar um médico para coisas como um exame de rastreamento de câncer.
 
-What was the *rate of change* in Oregon invasive cancer diagnoses between 2000 and 2010? The total (net) change in diagnoses over that timespan is
+Qual foi a *taxa de variação* nos diagnósticos de câncer invasivo no Oregon entre 2000 e 2010? A variação total (líquida) nos diagnósticos nesse intervalo de tempo é
 
 $$
  19887 - 17458 = 2429 
 $$
 
-meaning that there were 2429 more invasive cancer incidents in 2010 than in 2000. Since 10 years passed (which you can calculate as $2010-2000$), the rate of change is 2429 diagnoses per 10 years, or
+o que significa que houve 2429 casos a mais de câncer invasivo em 2010 do que em 2000. Como se passaram 10 anos (o que você pode calcular como $2010-2000$), a taxa de variação é de 2429 diagnósticos por 10 anos, ou
 
 $$
- \frac{2429\,\text{diagnoses}}{10\,\text{year}}=242.9\,\frac{\text{diagnoses}}{\text{year}} 
+ \frac{2429\,\text{diagnósticos}}{10\,\text{anos}}=242,9\,\frac{\text{diagnósticos}}{\text{ano}} 
 $$
 
-We read that last quantity as "242.9 diagnoses per year". This rate of change means that between the years 2000 and 2010, there were 242.9 more diagnoses *each* year, on average. This is just an average over those ten years---it does not mean that the diagnoses grew by exactly this much each year.
+Lemos essa última quantidade como "242,9 diagnósticos por ano". Essa taxa de variação significa que, entre os anos 2000 e 2010, houve 242,9 diagnósticos a mais *a cada* ano, em média. Isso é apenas uma média ao longo desses dez anos — não significa que os diagnósticos cresceram exatamente nessa quantidade a cada ano.
 
-**Exercise**
+**Exercício**
 
-Use the data in  the example  to find the rate of change in Oregon invasive cancer diagnoses between 2000 and 2003.
+Use os dados do exemplo para encontrar a taxa de variação nos diagnósticos de câncer invasivo no Oregon entre 2000 e 2003.
 
-Solution
+Solução
 
-And what was the rate of change between 2015 and 2020?
+E qual foi a taxa de variação entre 2015 e 2020?
 
-Solution
+Solução
 
-We are ready to give a formal definition for "rate of change". Considering our work from  the example  and  the exercise , we settle on:
+Estamos prontos para dar uma definição formal de "taxa de variação". Considerando nosso trabalho do exemplo e do exercício, estabelecemos:
 
-**Definition**
+**Definição**
 
-Rate of Change
+Taxa de variação
 
-If $\left(x_1,y_1\right)$ and $\left(x_2,y_2\right)$ are two data points from a set of two-variable data, then the *rate of change* between them is
-
-$$
- \frac{\text{change in y}}{\text{change in x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
-$$
-
-. The Greek letter delta, $\Delta$, is used to represent "change in" since it is the first letter of the Greek word for "difference".
-
-In  the example  and  the exercise  we found three rates of change.  the figure  highlights the three pairs of points that were used to make these calculations.
-
-Note how the larger the numerical rate of change between two points, the steeper the line is that connects them. Also when the $y$-values went down as you read the graph left-to-right, the rate of change was negative. This is such an important observation, we'll put it in an official remark.
-
-**Remark**
-
-The rate of change between two data points is related to the steepness of the line segment that connects those points.
-
-1. The steeper the line, the larger the rate of change, and vice versa.
-2. If one rate of change between two data points equals another rate of change between two different data points, then the corresponding line segments will have the same steepness.
-3. We always measure rate of change from left to right. When a line segment between two data points slants up from left to right, the rate of change between those points will be positive. When a line segment between two data points slants down from left to right, the rate of change between those points will be negative.
-
-In the solution to  the exercise , the key observation was that the rate of change from one row to the next was constant: 3 units of increase in $y$ for every 1 unit of increase in $x$. Graphing this pattern in  the figure , we see that every line segment here has the same steepness, so the whole picture is a straight line.
-
-Whenever the rate of change is constant no matter which two $(x,y)$-pairs (or data pairs) are chosen from a data set, then you can conclude the graph will be a straight line *even without making the graph*. We call this kind of relationship a *linear* relationship. We'll study linear relationships in more detail throughout this chapter. Right  now in this section, we feel it is important to simply identify if data has a linear relationship or not.
-
-**Exercise**
-
-**Exercise**
-
-**Exercise**
-
-Let's return to the data that we opened the section with, in  the figure . Is that data linear? Well, yes and no. To be completely honest, it's not linear. It's easy to pick out pairs of points where the steepness changes from one pair to the next. In other words, the points do not line up into a single straight line.
-
-However if we step back, there does seem to be an overall upward trend that is captured by the line overlaying the data in  the figure . Points on the overlaid line *do* have a linear pattern. Let's estimate the rate of change between some pair of points on this line. We are free to use any pair of points to do this, so let's make this calculation easier by choosing points we can clearly identify on the graph: $(2005,27.7)$ and $(2018,31)$.
-
-![A scatter plot of the percentage of United States wealth held by the wealthiest 1% from 2000 to 2021, with a straight trend line overlaid and the points (2005, 27.7) and (2018, 31) labelled.](/diagrams/statistics/top-one-percent-wealth-trend.svg)
-*Share of all income held by the top 1%, United States, 2000–2021*
-
-The rate of change between those two points is
+Se $\left(x_1,y_1\right)$ e $\left(x_2,y_2\right)$ são dois pontos de dados de um conjunto de dados com duas variáveis, então a *taxa de variação* entre eles é
 
 $$
- \frac{(31-27.7)\,\text{pct. points}}{(2018-2005)\,\text{years}}=\frac{3.4\,\text{pct. points}}{13\,\text{years}}\approx0.2615\,\frac{\text{pct. points}}{\text{year}} 
+ \frac{\text{variação em y}}{\text{variação em x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
 $$
 
-So we might say that *on average*, the rate of change expressed by this data is 0.2615 percentage points per year.
+. A letra grega delta, $\Delta$, é usada para representar "variação em", pois é a primeira letra da palavra grega para "diferença".
+
+No exemplo e no exercício, encontramos três taxas de variação. A figura destaca os três pares de pontos que foram usados para fazer esses cálculos.
+
+Observe como, quanto maior a taxa de variação numérica entre dois pontos, mais inclinada é a reta que os conecta. Além disso, quando os valores de $y$ diminuíam ao ler o gráfico da esquerda para a direita, a taxa de variação era negativa. Essa observação é tão importante que vamos colocá-la em uma observação oficial.
+
+**Observação**
+
+A taxa de variação entre dois pontos de dados está relacionada à inclinação do segmento de reta que conecta esses pontos.
+
+1. Quanto mais inclinada a reta, maior a taxa de variação, e vice-versa.
+2. Se uma taxa de variação entre dois pontos de dados for igual a outra taxa de variação entre dois pontos de dados diferentes, então os segmentos de reta correspondentes terão a mesma inclinação.
+3. Sempre medimos a taxa de variação da esquerda para a direita. Quando um segmento de reta entre dois pontos de dados sobe da esquerda para a direita, a taxa de variação entre esses pontos será positiva. Quando um segmento de reta entre dois pontos de dados desce da esquerda para a direita, a taxa de variação entre esses pontos será negativa.
+
+Na solução do exercício, a observação-chave foi que a taxa de variação de uma linha para a seguinte era constante: 3 unidades de aumento em $y$ para cada 1 unidade de aumento em $x$. Representando esse padrão graficamente na figura, vemos que cada segmento de reta aqui tem a mesma inclinação, então o quadro todo é uma reta.
+
+Sempre que a taxa de variação for constante, não importando qual par de $(x,y)$ (ou par de dados) seja escolhido de um conjunto de dados, então você pode concluir que o gráfico será uma reta *mesmo sem fazer o gráfico*. Chamamos esse tipo de relação de relação *linear*. Estudaremos as relações lineares com mais detalhes ao longo deste capítulo. Agora, nesta seção, consideramos importante simplesmente identificar se os dados têm ou não uma relação linear.
+
+**Exercício**
+
+**Exercício**
+
+**Exercício**
+
+Vamos voltar aos dados com que abrimos a seção, na figura. Esses dados são lineares? Bem, sim e não. Para ser completamente honesto, não são lineares. É fácil identificar pares de pontos em que a inclinação muda de um par para o seguinte. Em outras palavras, os pontos não se alinham em uma única reta.
+
+No entanto, se recuarmos um pouco, parece haver uma tendência geral de crescimento que é capturada pela reta sobreposta aos dados na figura. Os pontos sobre a reta sobreposta *têm* um padrão linear. Vamos estimar a taxa de variação entre algum par de pontos dessa reta. Somos livres para usar qualquer par de pontos para fazer isso, então vamos facilitar esse cálculo escolhendo pontos que podemos identificar claramente no gráfico: $(2005,27,7)$ e $(2018,31)$.
+
+![Um gráfico de dispersão da porcentagem da riqueza dos Estados Unidos detida pelo 1% mais rico de 2000 a 2021, com uma reta de tendência sobreposta e os pontos (2005, 27,7) e (2018, 31) marcados.](/diagrams/statistics/top-one-percent-wealth-trend.svg)
+*Participação de toda a renda detida pelo 1% mais rico, Estados Unidos, 2000–2021*
+
+A taxa de variação entre esses dois pontos é
+
+$$
+ \frac{(31-27,7)\,\text{pontos pct.}}{(2018-2005)\,\text{anos}}=\frac{3,4\,\text{pontos pct.}}{13\,\text{anos}}\approx0,2615\,\frac{\text{pontos pct.}}{\text{ano}} 
+$$
+
+Assim, podemos dizer que, *em média*, a taxa de variação expressa por esses dados é de 0,2615 pontos percentuais por ano.
 
 ##
 
-**Exercise**
+**Exercício**
 
-Given a table of data with $x$- and $y$-values, explain how to calculate the rate of change from one row to the next.
+Dada uma tabela de dados com valores de $x$ e $y$, explique como calcular a taxa de variação de uma linha para a seguinte.
 
-**Exercise**
+**Exercício**
 
-If there is a table of data with $x$- and $y$-values, and the plot of all that data makes a straight line, what is true about the rates of change as you move from row to row in the table?
+Se há uma tabela de dados com valores de $x$ e $y$, e o gráfico de todos esses dados forma uma reta, o que é verdade sobre as taxas de variação à medida que você passa de uma linha para outra na tabela?
 
-**Exercise**
+**Exercício**
 
-What does it mean for a rate of change to be positive versus negative?
+O que significa uma taxa de variação ser positiva em comparação com negativa?
 
 ##
-

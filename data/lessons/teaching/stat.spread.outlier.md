@@ -1,23 +1,23 @@
-# Detecting outliers
+# Detecção de valores atípicos
 
-An outlier is a value that lies far from the rest of the data. It may be a genuine extreme observation or a recording error, so detection is not the same as deletion.
+Um valor atípico (outlier) é um valor que está muito distante do restante dos dados. Pode ser uma observação extrema genuína ou um erro de registro, portanto a detecção não é o mesmo que a exclusão.
 
-## What an outlier is
+## O que é um valor atípico
 
-There is no universal cutoff. A value can be unusual in one data set and ordinary in another. Always compare a suspect value with the spread and context of the other observations.
+Não existe um ponto de corte universal. Um valor pode ser incomum em um conjunto de dados e comum em outro. Sempre compare um valor suspeito com a dispersão e o contexto das demais observações.
 
-An outlier can change the mean and standard deviation substantially. The median and interquartile range are more resistant to extreme values.
+Um valor atípico pode alterar substancialmente a média e o desvio padrão. A mediana e o intervalo interquartil são mais resistentes a valores extremos.
 
-## The interquartile range fence
+## A cerca do intervalo interquartil
 
-Order the data and find the first quartile $Q_1$ and third quartile $Q_3$. The interquartile range is
+Ordene os dados e encontre o primeiro quartil $Q_1$ e o terceiro quartil $Q_3$. O intervalo interquartil é
 
 $$IQR = Q_3 - Q_1.$$
 
-The lower fence is $Q_1 - 1.5\,IQR$ and the upper fence is $Q_3 + 1.5\,IQR$. Values outside the fences are flagged as potential outliers.
+A cerca inferior é $Q_1 - 1,5\,IQR$ e a cerca superior é $Q_3 + 1,5\,IQR$. Valores fora das cercas são sinalizados como possíveis valores atípicos.
 
-## Deciding what to do
+## Decidindo o que fazer
 
-Do not delete a value just because it is outside a fence. First check the measurement and the context. A genuine extreme observation may be the most informative part of the data.
+Não exclua um valor apenas porque ele está fora de uma cerca. Primeiro verifique a medição e o contexto. Uma observação extrema genuína pode ser a parte mais informativa dos dados.
 
-If a value is removed or corrected, report the decision and show the analysis with and without it when the conclusion changes.
+Se um valor for removido ou corrigido, relate a decisão e mostre a análise com e sem ele quando a conclusão mudar.

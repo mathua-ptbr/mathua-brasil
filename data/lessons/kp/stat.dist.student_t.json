@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to the student’s \\\\(t\\\\) distribution",
-    "section": "Introduction to the student’s \\\\(t\\\\) distribution",
+    "label": "Introdução à distribuição \\\\(t\\\\) de Student",
+    "section": "Introdução à distribuição \\(t\\) de Student",
     "subgoals": [
-      "Divide Z by sqrt(V/k) for unknown variance",
-      "Track k degrees of freedom into tail weight",
-      "Converge the density to N(0,1) as k grows"
+      "Dividir Z por sqrt(V/k) para variância desconhecida",
+      "Acompanhar k graus de liberdade no peso das caudas",
+      "Convergir a densidade para N(0,1) conforme k cresce"
     ]
   },
   {
-    "label": "Key features",
-    "section": "Key features",
+    "label": "Características principais",
+    "section": "Características principais",
     "subgoals": [
-      "Write the Gamma-ratio density in t and k",
-      "Read mu = 0 for k > 1",
-      "Compute sigma^2 = k/(k-2) for k > 2"
+      "Escrever a densidade da razão de Gamas em t e k",
+      "Ler mu = 0 para k > 1",
+      "Calcular sigma^2 = k/(k-2) para k > 2"
     ]
   },
   {
-    "label": "Symmetry of the student’s \\\\(t\\\\) distribution",
-    "section": "Symmetry of the student’s \\\\(t\\\\) distribution",
+    "label": "Simetria da distribuição \\\\(t\\\\) de Student",
+    "section": "Simetria da distribuição \\(t\\) de Student",
     "subgoals": [
-      "Mirror left-tail alpha onto right-tail alpha",
-      "Negate t_alpha into t_(1-alpha) = -t_alpha",
-      "Look critical values up by k in the t-table"
+      "Espelhar a cauda esquerda alfa na cauda direita alfa",
+      "Negar t_alpha em t_(1-alpha) = -t_alpha",
+      "Consultar valores críticos por k na tabela t"
     ]
   }
 ]

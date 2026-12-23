@@ -1,29 +1,29 @@
 [
   {
-    "label": "Simple and systematic samples",
-    "section": "Simple and systematic samples",
+    "label": "Amostras aleatórias simples e sistemáticas",
+    "section": "Amostras aleatórias simples e sistemáticas",
     "subgoals": [
-      "Distinguish random selection from a fixed interval",
-      "Compute N/k for a systematic sample",
-      "Watch for periodic lists"
+      "Distinguir a seleção aleatória do intervalo fixo",
+      "Calcular N/k para uma amostra sistemática",
+      "Ficar atento a listas periódicas"
     ]
   },
   {
-    "label": "Cluster samples",
-    "section": "Cluster samples",
+    "label": "Amostras por conglomerados",
+    "section": "Amostras por conglomerados",
     "subgoals": [
-      "Select whole clusters",
-      "Multiply cluster size by the number selected",
-      "Recognise the design effect"
+      "Selecionar conglomerados inteiros",
+      "Multiplicar o tamanho do conglomerado pelo número selecionado",
+      "Reconhecer o efeito de delineamento"
     ]
   },
   {
-    "label": "Stratified samples",
-    "section": "Stratified samples",
+    "label": "Amostras estratificadas",
+    "section": "Amostras estratificadas",
     "subgoals": [
-      "Sample every stratum",
-      "Allocate the sample proportionally",
-      "Contrast strata with clusters"
+      "Amostrar todos os estratos",
+      "Alocar a amostra proporcionalmente",
+      "Contrastar estratos com conglomerados"
     ]
   }
 ]

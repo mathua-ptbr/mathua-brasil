@@ -1,148 +1,148 @@
-> Content sourced from [Algebrica](https://algebrica.org/variance-and-covariance-of-a-random-variable/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/variance-and-covariance-of-a-random-variable/), CC BY-NC 4.0
 
-## What is the variance of a random variable?
+## O que é a variância de uma variável aleatória?
 
-In descriptive statistics, the [variance](<../variance>) expresses how much a set of values differs, on average, from its [mean](<../introduction-to-the-mean>). It is obtained by squaring each deviation from the mean and taking their average and is generally expressed as:
+Na estatística descritiva, a [variância](<../variance>) expressa o quanto um conjunto de valores se afasta, em média, de sua [média](<../introduction-to-the-mean>). Ela é obtida elevando ao quadrado cada desvio em relação à média e calculando a média desses quadrados, sendo geralmente expressa como:
 
 \[\sigma^2 = \frac{1}{n}\sum_{i=1}^{n}(x_i - M)^2 \]
 
-An equivalent form emphasizes that variance can also be obtained through the relationship:
+Uma forma equivalente destaca que a variância também pode ser obtida por meio da relação:
 
 \[\sigma^2 = M(x^2) - [M(x)]^2 \]
 
-This second formulation connects the average of squared values with the square of the average, offering a simpler way to compute dispersion when both quantities are known.
+Essa segunda formulação conecta a média dos valores ao quadrado com o quadrado da média, oferecendo uma maneira mais simples de calcular a dispersão quando ambas as quantidades são conhecidas.
 
 
-When we move to random variables, the concept of the variance of a random variable \(X\) naturally follows from the general definition introduced above, with a few important refinements. In general terms, the variance of a random variable \(X\) expresses how much the possible values of \(X\) are expected to deviate from their mean, that is, from their [expected value](<../mean-or-expected-value-of-a-random-variable>) \(E[X]\). It quantifies the overall spread of the distribution, providing a measure of how far the outcomes of the variable tend to lie from this theoretical center.
+Quando passamos para as variáveis aleatórias, o conceito de variância de uma variável aleatória \(X\) decorre naturalmente da definição geral apresentada acima, com alguns refinamentos importantes. Em termos gerais, a variância de uma variável aleatória \(X\) expressa o quanto se espera que os valores possíveis de \(X\) se afastem de sua média, isto é, de seu [valor esperado](<../mean-or-expected-value-of-a-random-variable>) \(E[X]\). Ela quantifica a dispersão global da distribuição, fornecendo uma medida de quão distantes os resultados da variável tendem a estar desse centro teórico.
 
-In the case of [discrete random variables](<../discrete-random-variables>), the variance is expressed as:
+No caso de [variáveis aleatórias discretas](<../discrete-random-variables>), a variância é expressa como:
 
 \[\sigma^2 = E[(X - \mu)^2] = \sum_x (x - \mu)^2 f(x) \]
 
-  * \(x\) represents each possible value that the random variable \(X\) can take
-  * \(\mu = E[X]\) is the [expected value](<../mean-or-expected-value-of-a-random-variable>) or theoretical mean of the variable
-  * \(f(x)\) is the probability mass function, which assigns a probability to each possible outcome of \(X\).
+  * \(x\) representa cada valor possível que a variável aleatória \(X\) pode assumir
+  * \(\mu = E[X]\) é o [valor esperado](<../mean-or-expected-value-of-a-random-variable>) ou média teórica da variável
+  * \(f(x)\) é a função de probabilidade, que atribui uma probabilidade a cada resultado possível de \(X\).
 
 
-In the case of [continuous random variables](<../continuous-random-variables>), the variance is given by the following [integral](<../definite-integrals/>):
+No caso de [variáveis aleatórias contínuas](<../continuous-random-variables>), a variância é dada pela seguinte [integral](<../definite-integrals/>):
 
 \[\sigma^2 = E[(X - \mu)^2] = \int_{-\infty}^{+\infty} (x - \mu)^2 f(x)\,dx \]
 
-Here, \(f(x)\) is the probability density function, which describes how the probability is distributed over the possible values of \(X\).
+Aqui, \(f(x)\) é a função densidade de probabilidade, que descreve como a probabilidade está distribuída sobre os valores possíveis de \(X\).
 
-##### It should be recalled that when moving from variables that take discrete values to those defined over a continuous range, the summation is replaced by an integral.
+##### Vale lembrar que, ao passar de variáveis que assumem valores discretos para aquelas definidas em um intervalo contínuo, o somatório é substituído por uma integral.
 
-## Deviation and Standard Deviation
+## Desvio e desvio padrão
 
-The term \(x - \mu\) is called the deviation of an observation from its mean. It indicates how far a specific value \(x\) lies from the central reference point \(\mu = E[X]\), showing whether that value is above or below the mean and by how much.
+O termo \(x - \mu\) é chamado de desvio de uma observação em relação à sua média. Ele indica quão distante um valor específico \(x\) está do ponto de referência central \(\mu = E[X]\), mostrando se esse valor está acima ou abaixo da média e em quanto.
 
-The positive square root of the variance, denoted by \(\sigma\), is known as the standard deviation. It represents the typical amount by which the values of a random variable tend to differ from their mean, providing a more intuitive measure of spread expressed in the same units as the data.
+A raiz quadrada positiva da variância, denotada por \(\sigma\), é conhecida como desvio padrão. Ela representa a quantidade típica pela qual os valores de uma variável aleatória tendem a diferir de sua média, fornecendo uma medida de dispersão mais intuitiva, expressa nas mesmas unidades dos dados.
 
-## Example 1
+## Exemplo 1
 
-Let us consider a random variable \(X\) representing the number of defective pieces found in a batch of ten components produced by a manufacturing line. Based on previous observations, the probability distribution of \(X\) is given as follows:
+Consideremos uma variável aleatória \(X\) que representa o número de peças defeituosas encontradas em um lote de dez componentes produzidos por uma linha de montagem. Com base em observações anteriores, a distribuição de probabilidade de \(X\) é dada a seguir:
 
 \(x\)| 0| 1| 2| 3| 4  
 ---|---|---|---|---|---  
-\(f(x)\)| 0.1| 0.3| 0.4| 0.1| 0.1  
+\(f(x)\)| 0,1| 0,3| 0,4| 0,1| 0,1  
   
-Let us now try to calculate the variance and the standard deviation of this random variable.
+Vamos agora tentar calcular a variância e o desvio padrão dessa variável aleatória.
 
 
-We start by finding the expected value, which represents the theoretical mean of the distribution. For a discrete random variable, the expected value is defined as:
+Começamos encontrando o valor esperado, que representa a média teórica da distribuição. Para uma variável aleatória discreta, o valor esperado é definido como:
 
 \[E[X] = \sum_x x f(x) \]
 
-By substituting the numerical values, we obtain:
+Substituindo os valores numéricos, obtemos:
 
-\[\begin{align} E[X] &= (0)(0.1) + (1)(0.3) + (2)(0.4) + (3)(0.1) + (4)(0.1) \\\\[6pt] &= 0 + 0.3 + 0.8 + 0.3 + 0.4 = 1.8 \end{align} \]
+\[\begin{align} E[X] &= (0)(0,1) + (1)(0,3) + (2)(0,4) + (3)(0,1) + (4)(0,1) \\\\[6pt] &= 0 + 0,3 + 0,8 + 0,3 + 0,4 = 1,8 \end{align} \]
 
-Therefore, the mean value of (X) is \(mu = 1.8\) This means that, on average, about 1.8 defective pieces are expected in each production batch.
+Portanto, o valor médio de \(X\) é \(\mu = 1,8\). Isso significa que, em média, espera-se cerca de 1,8 peça defeituosa em cada lote de produção.
 
 
-We can now compute the variance, which for a discrete random variable is defined as:
+Podemos agora calcular a variância, que, para uma variável aleatória discreta, é definida como:
 
 \[\mathrm{Var}(X) = \sum_x (x - \mu)^2 f(x) \]
 
-Substituting the values from the table gives:
+Substituindo os valores da tabela, obtemos:
 
-\[\begin{align} \mathrm{Var}(X) &= (0 - 1.8)^2(0.1) + (1 - 1.8)^2(0.3) + (2 - 1.8)^2(0.4) + (3 - 1.8)^2(0.1) + (4 - 1.8)^2(0.1) \\\\[6pt] &= (3.24)(0.1) + (0.64)(0.3) + (0.04)(0.4) + (1.44)(0.1) + (4.84)(0.1)\\\\[6pt] &= 0.324 + 0.192 + 0.016 + 0.144 + 0.484 = 1.16 \end{align} \]
+\[\begin{align} \mathrm{Var}(X) &= (0 - 1,8)^2(0,1) + (1 - 1,8)^2(0,3) + (2 - 1,8)^2(0,4) + (3 - 1,8)^2(0,1) + (4 - 1,8)^2(0,1) \\\\[6pt] &= (3,24)(0,1) + (0,64)(0,3) + (0,04)(0,4) + (1,44)(0,1) + (4,84)(0,1)\\\\[6pt] &= 0,324 + 0,192 + 0,016 + 0,144 + 0,484 = 1,16 \end{align} \]
 
-Finally, the standard deviation is the positive square root of the variance:
+Por fim, o desvio padrão é a raiz quadrada positiva da variância:
 
-\[\sigma = \sqrt{\mathrm{Var}(X)} = \sqrt{1.16} \approx 1.08 \]
+\[\sigma = \sqrt{\mathrm{Var}(X)} = \sqrt{1,16} \approx 1,08 \]
 
-In conclusion, the variance of \(X\) is \( \sigma^2 = 1.16 \), and the standard deviation is \( \sigma \approx 1.08 \).
+Em conclusão, a variância de \(X\) é \( \sigma^2 = 1,16 \), e o desvio padrão é \( \sigma \approx 1,08 \).
 
-##### This result shows that the number of defective pieces per batch typically deviates by about one unit from the average value of 1.8, indicating a moderate level of variability in the production process.
+##### Esse resultado mostra que o número de peças defeituosas por lote se desvia tipicamente cerca de uma unidade do valor médio de 1,8, indicando um nível moderado de variabilidade no processo de produção.
 
-## Covariance of a random variable
+## Covariância de uma variável aleatória
 
-When we want to examine how two random variables are related, we use the covariance. It quantifies the extent to which two variables, \(X\) and \(Y\), vary together. In the case of discrete random variables, the covariance is given by:
+Quando queremos examinar como duas variáveis aleatórias se relacionam, usamos a covariância. Ela quantifica em que medida duas variáveis, \(X\) e \(Y\), variam juntas. No caso de variáveis aleatórias discretas, a covariância é dada por:
 
 \[\sigma_{XY} = E[(X - \mu_X)(Y - \mu_Y)] = \sum_x \sum_y (x - \mu_X)(y - \mu_Y) f(x, y) \]
 
-  * \((x - \mu_X)\) represents the deviation of each value of \(X\) from its mean.
-  * \((y - \mu_Y)\) represents the deviation of each value of \(Y\) from its mean.
-  * \(f(x, y)\) denotes the [joint probability distribution](<../discrete-random-variables/>) of the two variables, which assigns a probability to each possible pair of outcomes \((x, y)\).
+  * \((x - \mu_X)\) representa o desvio de cada valor de \(X\) em relação à sua média.
+  * \((y - \mu_Y)\) representa o desvio de cada valor de \(Y\) em relação à sua média.
+  * \(f(x, y)\) denota a [distribuição de probabilidade conjunta](<../discrete-random-variables/>) das duas variáveis, que atribui uma probabilidade a cada par possível de resultados \((x, y)\).
 
 
-In the case of continuous random variables, the covariance is defined as:
+No caso de variáveis aleatórias contínuas, a covariância é definida como:
 
 \[\sigma_{XY} = E[(X - \mu_X)(Y - \mu_Y)] = \int_{-\infty}^{+\infty} \int_{-\infty}^{+\infty} (x - \mu_X)(y - \mu_Y) f(x, y), dx, dy \]
 
-In this expression, \(f(x, y)\) denotes the [joint probability density function](<../continuous-random-variables>) of the two variables.
+Nessa expressão, \(f(x, y)\) denota a [função densidade de probabilidade conjunta](<../continuous-random-variables>) das duas variáveis.
 
-## Correlation coefficient
+## Coeficiente de correlação
 
-To understand how strongly two random variables \(X\) and \(Y\) are linearly related, we use a measure known as the correlation coefficient. Unlike covariance, which only indicates whether two quantities move in the same or in opposite directions, the correlation coefficient provides a standardized measure that is independent of the scale of the variables.
+Para entender quão fortemente duas variáveis aleatórias \(X\) e \(Y\) estão linearmente relacionadas, usamos uma medida conhecida como coeficiente de correlação. Diferentemente da covariância, que apenas indica se duas grandezas se movem no mesmo sentido ou em sentidos opostos, o coeficiente de correlação fornece uma medida padronizada, independente da escala das variáveis.
 
-It is obtained by dividing the covariance by the product of the standard deviations of \(X\) and \(Y\). This normalization step removes the influence of the measurement units and allows the relationship between the two variables to be expressed on a fixed numerical scale.
+Ele é obtido dividindo a covariância pelo produto dos desvios padrão de \(X\) e \(Y\). Essa etapa de normalização remove a influência das unidades de medida e permite que a relação entre as duas variáveis seja expressa em uma escala numérica fixa.
 
-Formally, the correlation coefficient, denoted by \(\rho_{XY}\), is defined as:
+Formalmente, o coeficiente de correlação, denotado por \(\rho_{XY}\), é definido como:
 
 \[\rho_{XY} = \frac{\sigma_{XY}}{\sigma_X \sigma_Y} = \frac{\mathrm{Cov}(X, Y)}{\sqrt{\mathrm{Var}(X)} \sqrt{\mathrm{Var}(Y)}} \]
 
-  * \(\sigma_{XY}\) represents the covariance between \(X\) and \(Y\)
-  * \(\sigma_X\), \(\sigma_Y\) are the respective standard deviations of the two variables.
-  * The value of \(\rho_{XY}\) always lies between \(−1\) and \(+1\).
+  * \(\sigma_{XY}\) representa a covariância entre \(X\) e \(Y\)
+  * \(\sigma_X\), \(\sigma_Y\) são os respectivos desvios padrão das duas variáveis.
+  * O valor de \(\rho_{XY}\) está sempre entre \(−1\) e \(+1\).
 
 
-A value close to 1 indicates a strong positive linear relationship and both variables tend to increase together. A value close to \(−1\) indicates a strong negative relationship, so when one variable increases, the other tends to decrease. A value near 0 suggests that there is no linear association between them.
+Um valor próximo de 1 indica uma forte relação linear positiva, e ambas as variáveis tendem a aumentar juntas. Um valor próximo de \(−1\) indica uma forte relação negativa, de modo que, quando uma variável aumenta, a outra tende a diminuir. Um valor próximo de 0 sugere que não há associação linear entre elas.
 
-## Example 2
+## Exemplo 2
 
-Let us consider a situation in which two random variables are strongly, but not perfectly, related. The variable \(X\) may represent the number of hours spent studying during a week, and \(Y\) the corresponding result obtained in a short assessment. Their joint probability distribution is defined as follows:
+Consideremos uma situação em que duas variáveis aleatórias estão fortemente relacionadas, mas não de forma perfeita. A variável \(X\) pode representar o número de horas dedicadas ao estudo durante uma semana, e \(Y\) o resultado correspondente obtido em uma breve avaliação. A distribuição de probabilidade conjunta delas é definida a seguir:
 
 \(X\)| \(Y\)| \(f(x, y)\)  
 ---|---|---  
-1| 2| 0.2  
-2| 3| 0.3  
-3| 5| 0.3  
-4| 6| 0.2  
+1| 2| 0,2  
+2| 3| 0,3  
+3| 5| 0,3  
+4| 6| 0,2  
   
-Let us compute the correlation coefficient.
+Vamos calcular o coeficiente de correlação.
 
-##### The table shows a clear positive relationship: larger values of \(X\) are generally associated with higher values of \(Y\), though not in a perfectly proportional way.
-
-
-We begin by calculating the expected values of the two variables, which are obtained as follows:
-
-\[\begin{align} E[X] &= (1)(0.2) + (2)(0.3) + (3)(0.3) + (4)(0.2) = 2.5 \\\\[6pt] E[Y] &= (2)(0.2) + (3)(0.3) + (5)(0.3) + (6)(0.2)\ = 4.0 \end{align} \]
-
-The expected value of the product \(XY\) is: \[\begin{align} E[XY] &= (1 \cdot 2)(0.2) + (2 \cdot 3)(0.3) + (3 \cdot 5)(0.3) + (4 \cdot 6)(0.2) \\\\[6pt] &= 0.4 + 1.8 + 4.5 + 4.8 = 11.5 \end{align} \]
+##### A tabela mostra uma clara relação positiva: valores maiores de \(X\) estão geralmente associados a valores maiores de \(Y\), embora não de forma perfeitamente proporcional.
 
 
-We can now compute the covariance:
+Começamos calculando os valores esperados das duas variáveis, que são obtidos da seguinte forma:
 
-\[\begin{align} \mathrm{Cov}(X, Y) &= E[XY] - E[X]E[Y] \\\\[6pt] &= 11.5 - (2.5)(4.0) = 11.5 - 10 = 1.5 \end{align} \]
+\[\begin{align} E[X] &= (1)(0,2) + (2)(0,3) + (3)(0,3) + (4)(0,2) = 2,5 \\\\[6pt] E[Y] &= (2)(0,2) + (3)(0,3) + (5)(0,3) + (6)(0,2)\ = 4,0 \end{align} \]
 
-
-The variance of \(X\) is: \[\mathrm{Var}(X) = E[X^2] - [E[X]]^2 = 7.3 - (2.5)^2 = 7.3 - 6.25 = 1.05 \]
-
-The variance of \(Y\) is: \[\mathrm{Var}(Y) = E[Y^2] - [E[Y]]^2 = 18.2 - (4.0)^2 = 18.2 - 16 = 2.2 \]
+O valor esperado do produto \(XY\) é: \[\begin{align} E[XY] &= (1 \cdot 2)(0,2) + (2 \cdot 3)(0,3) + (3 \cdot 5)(0,3) + (4 \cdot 6)(0,2) \\\\[6pt] &= 0,4 + 1,8 + 4,5 + 4,8 = 11,5 \end{align} \]
 
 
-The correlation coefficient is obtained as: \[\begin{align} \rho_{XY} &= \frac{\mathrm{Cov}(X, Y)}{\sqrt{\mathrm{Var}(X)} \sqrt{\mathrm{Var}(Y)}} \\\\[6pt] &= \frac{1.5}{\sqrt{1.05}\sqrt{2.2}} \\\\[6pt] &= \frac{1.5}{1.075 \times 1.483} = \frac{1.5}{1.594} \approx 0.94 \end{align} \]
+Podemos agora calcular a covariância:
 
-The correlation between \(X\) and \(Y\) is approximately 0.94. This value indicates a very strong positive linear relationship: when \(X\) increases, \(Y\) tends to increase almost proportionally, though not in a perfectly exact way.
+\[\begin{align} \mathrm{Cov}(X, Y) &= E[XY] - E[X]E[Y] \\\\[6pt] &= 11,5 - (2,5)(4,0) = 11,5 - 10 = 1,5 \end{align} \]
+
+
+A variância de \(X\) é: \[\mathrm{Var}(X) = E[X^2] - [E[X]]^2 = 7,3 - (2,5)^2 = 7,3 - 6,25 = 1,05 \]
+
+A variância de \(Y\) é: \[\mathrm{Var}(Y) = E[Y^2] - [E[Y]]^2 = 18,2 - (4,0)^2 = 18,2 - 16 = 2,2 \]
+
+
+O coeficiente de correlação é obtido como: \[\begin{align} \rho_{XY} &= \frac{\mathrm{Cov}(X, Y)}{\sqrt{\mathrm{Var}(X)} \sqrt{\mathrm{Var}(Y)}} \\\\[6pt] &= \frac{1,5}{\sqrt{1,05}\sqrt{2,2}} \\\\[6pt] &= \frac{1,5}{1,075 \times 1,483} = \frac{1,5}{1,594} \approx 0,94 \end{align} \]
+
+A correlação entre \(X\) e \(Y\) é aproximadamente 0,94. Esse valor indica uma relação linear positiva muito forte: quando \(X\) aumenta, \(Y\) tende a aumentar quase proporcionalmente, embora não de forma perfeitamente exata.

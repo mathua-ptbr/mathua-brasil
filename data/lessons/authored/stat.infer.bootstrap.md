@@ -1,17 +1,17 @@
-# Bootstrap confidence intervals
+# Intervalos de confiança por bootstrap
 
-The bootstrap estimates the sampling distribution of a statistic by resampling the observed data.
+O bootstrap estima a distribuição amostral de uma estatística por meio da reamostragem dos dados observados.
 
-## Resample a statistic
+## Reamostrar uma estatística
 
-Draw a sample with replacement from the observed data. Compute the statistic on the resample. Repeat many times to build the bootstrap distribution.
+Retire uma amostra com reposição dos dados observados. Calcule a estatística na reamostra. Repita muitas vezes para construir a distribuição bootstrap.
 
-## Build a percentile interval
+## Construir um intervalo percentílico
 
-Order the bootstrap statistics. Take the lower and upper percentiles. The interval between them is the percentile confidence interval.
+Ordene as estatísticas bootstrap. Tome os percentis inferior e superior. O intervalo entre eles é o intervalo de confiança percentílico.
 
-## Estimate the standard error
+## Estimar o erro padrão
 
-The standard deviation of the bootstrap distribution estimates the standard error. The variance is the square of that standard deviation. More resamples reduce Monte Carlo noise but not the data noise.
+O desvio padrão da distribuição bootstrap estima o erro padrão. A variância é o quadrado desse desvio padrão. Mais reamostragens reduzem o ruído de Monte Carlo, mas não o ruído dos dados.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de prática pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

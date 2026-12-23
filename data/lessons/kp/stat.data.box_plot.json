@@ -1,29 +1,29 @@
 [
   {
-    "label": "The five-number summary",
-    "section": "The five-number summary",
+    "label": "O resumo de cinco números",
+    "section": "O resumo de cinco números",
     "subgoals": [
-      "Order the values",
-      "Find the median",
-      "Identify the minimum and maximum"
+      "Ordenar os valores",
+      "Encontrar a mediana",
+      "Identificar o mínimo e o máximo"
     ]
   },
   {
-    "label": "Quartiles and the interquartile range",
-    "section": "Quartiles and the interquartile range",
+    "label": "Quartis e o intervalo interquartil",
+    "section": "Quartis e o intervalo interquartil",
     "subgoals": [
-      "Find Q1 from the lower half",
-      "Find Q3 from the upper half",
-      "Subtract Q1 from Q3"
+      "Encontrar Q1 na metade inferior",
+      "Encontrar Q3 na metade superior",
+      "Subtrair Q1 de Q3"
     ]
   },
   {
-    "label": "Outlier fences",
-    "section": "Outlier fences",
+    "label": "Cercas para valores atípicos",
+    "section": "Cercas para valores atípicos",
     "subgoals": [
-      "Compute 1.5 times the IQR",
-      "Build the lower and upper fences",
-      "Count values outside the fences"
+      "Calcular 1,5 vez o IIQ",
+      "Construir as cercas inferior e superior",
+      "Contar os valores fora das cercas"
     ]
   }
 ]

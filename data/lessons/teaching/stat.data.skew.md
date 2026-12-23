@@ -1,21 +1,21 @@
-# Skewness and distribution shape
+# Assimetria e forma da distribuição
 
-Skewness describes an asymmetry in a distribution. A right-skewed distribution has a longer right tail, while a left-skewed distribution has a longer left tail.
+A assimetria descreve uma falta de simetria em uma distribuição. Uma distribuição assimétrica à direita tem uma cauda direita mais longa, enquanto uma distribuição assimétrica à esquerda tem uma cauda esquerda mais longa.
 
-## Symmetry and tails
+## Simetria e caudas
 
-A symmetric distribution has tails of similar length. A right-skewed distribution has a few unusually large values that stretch the right tail. Income and house prices are often right-skewed.
+Uma distribuição simétrica tem caudas de comprimento semelhante. Uma distribuição assimétrica à direita tem alguns valores excepcionalmente grandes que esticam a cauda direita. Renda e preços de imóveis costumam ser assimétricos à direita.
 
-A left-skewed distribution has a longer left tail. Exam scores with a ceiling effect can look left-skewed because many scores cluster near the top.
+Uma distribuição assimétrica à esquerda tem uma cauda esquerda mais longa. Notas de provas com efeito teto podem parecer assimétricas à esquerda porque muitas notas se concentram perto do topo.
 
-## Mean and median under skew
+## Média e mediana sob assimetria
 
-In a right-skewed distribution the mean is usually larger than the median, because extreme large values pull the mean upward. In a left-skewed distribution the mean is usually smaller than the median.
+Em uma distribuição assimétrica à direita, a média geralmente é maior que a mediana, porque valores extremos grandes puxam a média para cima. Em uma distribuição assimétrica à esquerda, a média geralmente é menor que a mediana.
 
-The direction of the pull is a useful check, not a proof. Compare the mean and median together with a graph instead of relying on one summary.
+A direção do deslocamento é uma verificação útil, não uma prova. Compare a média e a mediana junto com um gráfico em vez de confiar em um único resumo.
 
-## Reading shape from a graph
+## Ler a forma a partir de um gráfico
 
-A histogram shows the tails, the centre and the number of peaks. Two separated peaks mean the data may mix two groups, and a single summary can hide that structure.
+Um histograma mostra as caudas, o centro e o número de picos. Dois picos separados significam que os dados podem misturar dois grupos, e um único resumo pode esconder essa estrutura.
 
-Skewness is a property of the whole distribution. A mean, median or standard deviation alone cannot tell you the shape.
+A assimetria é uma propriedade de toda a distribuição. Uma média, mediana ou desvio padrão sozinhos não conseguem dizer a forma.

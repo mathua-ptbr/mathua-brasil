@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symmetry and tails",
-    "section": "Symmetry and tails",
+    "label": "Simetria e caudas",
+    "section": "Simetria e caudas",
     "subgoals": [
-      "Compare the two tails",
-      "Locate the longer tail",
-      "Name the direction of skew"
+      "Comparar as duas caudas",
+      "Localizar a cauda mais longa",
+      "Nomear a direção da assimetria"
     ]
   },
   {
-    "label": "Mean and median under skew",
-    "section": "Mean and median under skew",
+    "label": "Média e mediana sob assimetria",
+    "section": "Média e mediana sob assimetria",
     "subgoals": [
-      "Compare their positions",
-      "Predict the direction from the comparison",
-      "Explain the pull of extreme values"
+      "Comparar suas posições",
+      "Prever a direção a partir da comparação",
+      "Explicar o efeito dos valores extremos"
     ]
   },
   {
-    "label": "Reading shape from a graph",
-    "section": "Reading shape from a graph",
+    "label": "Ler a forma a partir de um gráfico",
+    "section": "Ler a forma a partir de um gráfico",
     "subgoals": [
-      "Inspect a histogram",
-      "Look for more than one peak",
-      "Avoid judging shape from a single number"
+      "Inspecionar um histograma",
+      "Procurar mais de um pico",
+      "Evitar julgar a forma a partir de um único número"
     ]
   }
 ]

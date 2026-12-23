@@ -1,17 +1,17 @@
-# The sign test
+# O teste dos sinais
 
-The sign test compares paired observations by counting how many differences are positive, ignoring their sizes.
+O teste dos sinais compara observações emparelhadas contando quantas diferenças são positivas, ignorando seus tamanhos.
 
-## Signs of differences
+## Sinais das diferenças
 
-Subtract one measurement from the other for each pair and record only whether the difference is positive, negative or zero. For ten pairs with differences 3, minus 1, 4, 2, minus 2, 5, 1, 3, 2 and 6 there are 8 positive signs and 2 negative signs. The magnitudes 6 and 1 count the same, which is both the price and the protection of the method.
+Subtraia uma medição da outra em cada par e registre apenas se a diferença é positiva, negativa ou nula. Para dez pares com diferenças 3, menos 1, 4, 2, menos 2, 5, 1, 3, 2 e 6, há 8 sinais positivos e 2 sinais negativos. As magnitudes 6 e 1 contam o mesmo, o que é ao mesmo tempo o preço e a proteção do método.
 
-## The test statistic
+## A estatística do teste
 
-Under the null hypothesis each non-zero difference is equally likely to be positive or negative, so the positive count is binomial with n equal to the number of non-zero differences and \(p=0.5\). The statistic is that count; the p-value is the probability of a split at least as uneven. With 8 positives out of 10 the one-sided p-value is \((45 + 10 + 1)/1024 = 56/1024\), about 0.055.
+Sob a hipótese nula, cada diferença não nula tem a mesma probabilidade de ser positiva ou negativa, então a contagem de positivos é binomial com n igual ao número de diferenças não nulas e \(p=0,5\). A estatística é essa contagem; o valor-p é a probabilidade de uma divisão pelo menos tão desigual. Com 8 positivos em 10, o valor-p unilateral é \((45 + 10 + 1)/1024 = 56/1024\), aproximadamente 0,055.
 
-## A worked count
+## Uma contagem resolvida
 
-Zeros are dropped before counting, so 12 pairs with one zero leave 11 tests. If 9 of 11 are positive, the one-sided p-value is \((55 + 11 + 1)/2048 = 67/2048\), about 0.033, which is significant at the 5 percent level, while 8 of 11 gives \((165 + 55 + 11 + 1)/2048 = 232/2048\), about 0.113, which is not.
+Os zeros são descartados antes da contagem, então 12 pares com um zero deixam 11 testes. Se 9 de 11 forem positivos, o valor-p unilateral é \((55 + 11 + 1)/2048 = 67/2048\), aproximadamente 0,033, o que é significativo ao nível de 5 por cento, enquanto 8 de 11 dá \((165 + 55 + 11 + 1)/2048 = 232/2048\), aproximadamente 0,113, o que não é.
 
-The sign test is the weakest of the paired tests and the most robust, so it is the right choice when the differences are ordinal or their distribution is unknown.
+O teste dos sinais é o mais fraco dos testes emparelhados e o mais robusto, por isso é a escolha certa quando as diferenças são ordinais ou sua distribuição é desconhecida.

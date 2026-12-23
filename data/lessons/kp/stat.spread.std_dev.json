@@ -1,29 +1,29 @@
 [
   {
-    "label": "Standard deviation as a distance",
-    "section": "Standard deviation as a distance",
+    "label": "Desvio padrão como uma distância",
+    "section": "O desvio padrão como uma distância",
     "subgoals": [
-      "Read the mean from the data",
-      "Square each distance from the mean",
-      "Take the square root of the average squared distance"
+      "Ler a média dos dados",
+      "Elevar ao quadrado cada distância em relação à média",
+      "Extrair a raiz quadrada da média das distâncias ao quadrado"
     ]
   },
   {
-    "label": "Computing population and sample spread",
-    "section": "Computing population and sample spread",
+    "label": "Cálculo da dispersão populacional e amostral",
+    "section": "Calculando a dispersão populacional e amostral",
     "subgoals": [
-      "Divide by N for a population",
-      "Divide by n-1 for a sample",
-      "Keep the answer in the data's units"
+      "Dividir por N para uma população",
+      "Dividir por n-1 para uma amostra",
+      "Manter a resposta nas unidades dos dados"
     ]
   },
   {
-    "label": "Comparing distributions",
-    "section": "Comparing distributions",
+    "label": "Comparação de distribuições",
+    "section": "Comparando distribuições",
     "subgoals": [
-      "Compare centres before spread",
-      "Compare spread only in comparable units",
-      "Use standard deviation to describe typical distance"
+      "Comparar os centros antes da dispersão",
+      "Comparar a dispersão apenas em unidades comparáveis",
+      "Usar o desvio padrão para descrever a distância típica"
     ]
   }
 ]

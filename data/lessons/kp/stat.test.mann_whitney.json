@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rank the pooled sample",
-    "section": "Rank the pooled sample",
+    "label": "Ordenar as posições da amostra combinada",
+    "section": "Ordenar a amostra combinada",
     "subgoals": [
-      "State the governing relation for the mann-whitney u test",
-      "Identify the quantities in the rank the pooled sample step",
-      "Carry out the rank the pooled sample computation"
+      "Enunciar a relação que rege o teste U de Mann-Whitney",
+      "Identificar as quantidades na etapa de ordenar as posições da amostra combinada",
+      "Executar o cálculo de ordenar as posições da amostra combinada"
     ]
   },
   {
-    "label": "Compute U",
-    "section": "Compute U",
+    "label": "Calcular U",
+    "section": "Calcular U",
     "subgoals": [
-      "State the governing relation for the mann-whitney u test",
-      "Identify the quantities in the compute u step",
-      "Carry out the compute u computation"
+      "Enunciar a relação que rege o teste U de Mann-Whitney",
+      "Identificar as quantidades na etapa de calcular U",
+      "Executar o cálculo de U"
     ]
   },
   {
-    "label": "Read the test conclusion",
-    "section": "Read the test conclusion",
+    "label": "Ler a conclusão do teste",
+    "section": "Ler a conclusão do teste",
     "subgoals": [
-      "State the governing relation for the mann-whitney u test",
-      "Identify the quantities in the read the test conclusion step",
-      "Carry out the read the test conclusion computation"
+      "Enunciar a relação que rege o teste U de Mann-Whitney",
+      "Identificar as quantidades na etapa de ler a conclusão do teste",
+      "Executar o cálculo de ler a conclusão do teste"
     ]
   }
 ]

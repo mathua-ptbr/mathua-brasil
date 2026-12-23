@@ -1,29 +1,29 @@
 [
   {
-    "label": "When a binomial looks normal",
-    "section": "When a binomial looks normal",
+    "label": "Quando uma binomial se aproxima da normal",
+    "section": "Quando uma binomial se parece com uma normal",
     "subgoals": [
-      "Check the success count",
-      "Check the failure count",
-      "Match the mean and variance"
+      "Verificar a contagem de sucessos",
+      "Verificar a contagem de fracassos",
+      "Igualar a média e a variância"
     ]
   },
   {
-    "label": "The continuity correction",
-    "section": "The continuity correction",
+    "label": "A correção de continuidade",
+    "section": "A correção de continuidade",
     "subgoals": [
-      "Shift the boundary by half a unit",
-      "Standardise the shifted value",
-      "Read the normal probability"
+      "Deslocar o limite em meia unidade",
+      "Padronizar o valor deslocado",
+      "Ler a probabilidade normal"
     ]
   },
   {
-    "label": "Accuracy of the approximation",
-    "section": "Accuracy of the approximation",
+    "label": "Precisão da aproximação",
+    "section": "Precisão da aproximação",
     "subgoals": [
-      "Compare with the exact binomial",
-      "Grow the sample size",
-      "Watch rare outcomes"
+      "Comparar com a binomial exata",
+      "Aumentar o tamanho da amostra",
+      "Observar resultados raros"
     ]
   }
 ]

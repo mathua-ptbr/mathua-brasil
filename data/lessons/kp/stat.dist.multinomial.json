@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting sequences",
-    "section": "Counting sequences",
+    "label": "Contagem de sequências",
+    "section": "Contagem de sequências",
     "subgoals": [
-      "Write the multinomial coefficient",
-      "Divide by each category factorial",
-      "Evaluate a three-category count"
+      "Escrever o coeficiente multinomial",
+      "Dividir pelo fatorial de cada categoria",
+      "Calcular uma contagem com três categorias"
     ]
   },
   {
-    "label": "Expected counts",
-    "section": "Expected counts",
+    "label": "Contagens esperadas",
+    "section": "Contagens esperadas",
     "subgoals": [
-      "Multiply n by the category probability",
-      "State the variance of a count",
-      "Connect the mean to a goodness-of-fit test"
+      "Multiplicar n pela probabilidade da categoria",
+      "Indicar a variância de uma contagem",
+      "Relacionar a média a um teste de aderência"
     ]
   },
   {
-    "label": "The multinomial probability",
-    "section": "The multinomial probability",
+    "label": "A probabilidade multinomial",
+    "section": "A probabilidade multinomial",
     "subgoals": [
-      "Multiply the coefficient by one sequence probability",
-      "Raise each category probability to its count",
-      "Reduce the resulting fraction"
+      "Multiplicar o coeficiente pela probabilidade de uma sequência",
+      "Elevar a probabilidade de cada categoria à sua contagem",
+      "Reduzir a fração resultante"
     ]
   }
 ]

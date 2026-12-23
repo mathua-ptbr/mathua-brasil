@@ -1,29 +1,29 @@
 [
   {
-    "label": "The survival function",
-    "section": "The survival function",
+    "label": "A função de sobrevivência",
+    "section": "A função de sobrevivência",
     "subgoals": [
-      "Write survival as a power of time",
-      "Evaluate it at the scale",
-      "Compute survival at a fraction of the scale"
+      "Escrever a sobrevivência como uma potência do tempo",
+      "Calculá-la na escala",
+      "Calcular a sobrevivência em uma fração da escala"
     ]
   },
   {
-    "label": "The shape parameter",
-    "section": "The shape parameter",
+    "label": "O parâmetro de forma",
+    "section": "O parâmetro de forma",
     "subgoals": [
-      "Read a falling hazard from k below 1",
-      "Read a constant hazard at k equal to 1",
-      "Read a rising hazard from k above 2"
+      "Identificar um risco decrescente quando k é menor que 1",
+      "Identificar um risco constante quando k é igual a 1",
+      "Identificar um risco crescente quando k é maior que 2"
     ]
   },
   {
-    "label": "Reading a ratio",
-    "section": "Reading a ratio",
+    "label": "Ler uma razão",
+    "section": "Lendo uma razão",
     "subgoals": [
-      "Divide survival at two times",
-      "Cancel the scale parameter",
-      "Interpret a sharp fall past the scale"
+      "Dividir a sobrevivência em dois tempos",
+      "Cancelar o parâmetro de escala",
+      "Interpretar uma queda acentuada após a escala"
     ]
   }
 ]

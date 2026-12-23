@@ -1,29 +1,29 @@
 [
   {
-    "label": "Standardized mean difference",
-    "section": "Standardized mean difference",
+    "label": "Diferença de médias padronizada",
+    "section": "Diferença de médias padronizada",
     "subgoals": [
-      "Write Cohen's d",
-      "Divide the mean difference by the standard deviation",
-      "Read the sign and the magnitude"
+      "Escrever o d de Cohen",
+      "Dividir a diferença de médias pelo desvio padrão",
+      "Ler o sinal e a magnitude"
     ]
   },
   {
-    "label": "Recovering the mean difference",
-    "section": "Recovering the mean difference",
+    "label": "Recuperando a diferença de médias",
+    "section": "Recuperando a diferença de médias",
     "subgoals": [
-      "Multiply d by the standard deviation",
-      "Convert back to the original units",
-      "Compare standardized and raw effects"
+      "Multiplicar d pelo desvio padrão",
+      "Converter de volta para as unidades originais",
+      "Comparar efeitos padronizados e brutos"
     ]
   },
   {
-    "label": "Two-sample effect size",
-    "section": "Two-sample effect size",
+    "label": "Tamanho de efeito para duas amostras",
+    "section": "Tamanho de efeito para duas amostras",
     "subgoals": [
-      "Compute the pooled standard deviation",
-      "Subtract the group means",
-      "Divide by the pooled value"
+      "Calcular o desvio padrão combinado",
+      "Subtrair as médias dos grupos",
+      "Dividir pelo valor combinado"
     ]
   }
 ]

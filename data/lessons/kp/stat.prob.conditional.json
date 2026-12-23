@@ -1,29 +1,29 @@
 [
   {
-    "label": "Restricting to a condition",
-    "section": "Restricting to a condition",
+    "label": "Restringindo a uma condição",
+    "section": "Restringindo a uma condição",
     "subgoals": [
-      "Describe the restriction",
-      "See the sample space shrink",
-      "Divide by the condition's probability"
+      "Descrever a restrição",
+      "Ver o espaço amostral encolher",
+      "Dividir pela probabilidade da condição"
     ]
   },
   {
-    "label": "The ratio of two probabilities",
-    "section": "The ratio of two probabilities",
+    "label": "A razão entre duas probabilidades",
+    "section": "A razão entre duas probabilidades",
     "subgoals": [
-      "Write the formula",
-      "Identify the numerator",
-      "Explain the rescaling"
+      "Escrever a fórmula",
+      "Identificar o numerador",
+      "Explicar a reescalagem"
     ]
   },
   {
-    "label": "Why the order matters",
-    "section": "Why the order matters",
+    "label": "Por que a ordem importa",
+    "section": "Por que a ordem importa",
     "subgoals": [
-      "Give the rain and wet-ground case",
-      "Say the two are not equal",
-      "Name Bayes' theorem"
+      "Apresentar o caso da chuva e do chão molhado",
+      "Dizer que os dois não são iguais",
+      "Nomear o teorema de Bayes"
     ]
   }
 ]

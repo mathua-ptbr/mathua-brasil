@@ -1,16 +1,16 @@
 [
   {
-    "label": "Definition of the normal distribution",
-    "section": "Definition of the normal distribution",
+    "label": "Definição da distribuição normal",
+    "section": "Definição da distribuição normal",
     "subgoals": [
-      "Center the bell at mu with spread sigma",
-      "Split probability half-half around mu",
-      "Mark inflection points at mu-sigma and mu+sigma"
+      "Centrar a curva em mu com dispersão sigma",
+      "Dividir a probabilidade ao meio em torno de mu",
+      "Marcar os pontos de inflexão em mu-sigma e mu+sigma"
     ],
     "visual": {
       "type": "stat.normal",
-      "title": "Area under the normal curve",
-      "caption": "Change mu, sigma or x: the shaded left tail is P(X <= x), and the probability inside one standard deviation stays about 0.6827.",
+      "title": "Área sob a curva normal",
+      "caption": "Altere mu, sigma ou x: a cauda esquerda sombreada é P(X <= x), e a probabilidade dentro de um desvio padrão permanece em cerca de 0,6827.",
       "params": {
         "mu": 0,
         "sigma": 1,
@@ -18,33 +18,33 @@
         "bands": true
       },
       "predict": {
-        "question": "If sigma doubles, the probability inside one standard deviation does what?",
+        "question": "Se sigma dobrar, o que acontece com a probabilidade dentro de um desvio padrão?",
         "options": [
-          "Doubles",
-          "Stays about 0.6827",
-          "Halves"
+          "Dobra",
+          "Permanece em cerca de 0,6827",
+          "Cai pela metade"
         ],
         "answer": 1,
-        "explain": "The band widens with the curve, so the fraction of the area it holds is unchanged; only the spread on the x axis changes."
+        "explain": "A faixa se alarga junto com a curva, então a fração da área que ela contém não muda; apenas a dispersão no eixo x muda."
       }
     }
   },
   {
-    "label": "Key features",
-    "section": "Key features",
+    "label": "Características principais",
+    "section": "Características principais",
     "subgoals": [
-      "Write (1/(sigma*sqrt(2pi)))*exp(-(x-mu)^2/(2sigma^2))",
-      "Read mu as center and sigma^2 as spread",
-      "Integrate the full curve into area 1"
+      "Escrever (1/(sigma*sqrt(2pi)))*exp(-(x-mu)^2/(2sigma^2))",
+      "Ler mu como centro e sigma^2 como dispersão",
+      "Integrar a curva completa resultando em área 1"
     ]
   },
   {
-    "label": "Probability density function of the normal distribution",
-    "section": "Probability density function of the normal distribution",
+    "label": "Função densidade de probabilidade da distribuição normal",
+    "section": "Função densidade de probabilidade da distribuição normal",
     "subgoals": [
-      "Plug mu, sigma into the normal density",
-      "Integrate the density between x0 and x1",
-      "Shade P(x0 < X < x1) under the curve"
+      "Substituir mu e sigma na densidade normal",
+      "Integrar a densidade entre x0 e x1",
+      "Sombra P(x0 < X < x1) sob a curva"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is the quadratic mean?",
-    "section": "What is the quadratic mean?",
+    "label": "O que é a média quadrática?",
+    "section": "O que é a média quadrática?",
     "subgoals": [
-      "Define root mean square",
-      "Write the M_2 formula",
-      "Apply it to signed values"
+      "Definir raiz da média dos quadrados",
+      "Escrever a fórmula de M_2",
+      "Aplicá-la a valores com sinal"
     ]
   },
   {
-    "label": "Example 1 \u2014 temperature variation magnitude",
-    "section": "Example 1",
+    "label": "Exemplo 1 — magnitude da variação de temperatura",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Square first so signs cannot cancel",
-      "Square, average, and root the five readings",
-      "Compare with the arithmetic mean"
+      "Elevar ao quadrado primeiro para que os sinais não se cancelem",
+      "Elevar ao quadrado, calcular a média e extrair a raiz das cinco leituras",
+      "Comparar com a média aritmética"
     ]
   },
   {
-    "label": "Example 1 \u2014 quadratic vs arithmetic mean",
-    "section": "Example 1",
+    "label": "Exemplo 1 — média quadrática vs. média aritmética",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Contrast the 2.56 and 0.18 summaries",
-      "Explain the sign-cancellation difference",
-      "Name which summary fits magnitudes"
+      "Contrastar os resumos 2,56 e 0,18",
+      "Explicar a diferença quanto ao cancelamento de sinais",
+      "Nomear qual resumo se adequa a magnitudes"
     ]
   }
 ]

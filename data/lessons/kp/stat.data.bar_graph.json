@@ -1,29 +1,29 @@
 [
   {
-    "label": "Graphing Lines by Plotting Points",
-    "section": "Graphing Lines by Plotting Points",
+    "label": "Gráficos de retas marcando pontos",
+    "section": "Construção de gráficos de retas por marcação de pontos",
     "subgoals": [
-      "Tabulate W(x) = -0.6x+12 across x values",
-      "Plot each table row as one point",
-      "Connect the 12-gallon drain points into a line"
+      "Tabelar W(x) = -0,6x+12 para valores de x",
+      "Marcar cada linha da tabela como um ponto",
+      "Ligar os pontos do escoamento de 12 litros em uma reta"
     ]
   },
   {
-    "label": "Graphing Lines in Slope-Intercept Form",
-    "section": "Graphing Lines in Slope-Intercept Form",
+    "label": "Gráficos de retas na forma reduzida",
+    "section": "Construção de gráficos de retas na forma reduzida",
     "subgoals": [
-      "Split y = mx+b into slope m and intercept (0,b)",
-      "Rewrite -0.6 as -3/5 for slope triangles",
-      "Step 5 right and 3 down from (0,12)"
+      "Separar y = mx+b em coeficiente angular m e coeficiente linear (0,b)",
+      "Reescrever -0,6 como -3/5 para triângulos de inclinação",
+      "Avançar 5 para a direita e 3 para baixo a partir de (0,12)"
     ]
   },
   {
-    "label": "Graphing Lines in Point-Slope Form",
-    "section": "Graphing Lines in Point-Slope Form",
+    "label": "Gráficos de retas na forma ponto-inclinação",
+    "section": "Construção de gráficos de retas na forma ponto-inclinação",
     "subgoals": [
-      "Read slope m and point (x0,y0) off y=m(x-x0)+y0",
-      "Check (-1,-3) satisfies m(x) = -9/5(x+1)-3",
-      "Step 5 right and 9 down into (4,-12) and (9,-21)"
+      "Ler o coeficiente angular m e o ponto (x0,y0) de y=m(x-x0)+y0",
+      "Verificar que (-1,-3) satisfaz m(x) = -9/5(x+1)-3",
+      "Avançar 5 para a direita e 9 para baixo até (4,-12) e (9,-21)"
     ]
   }
 ]

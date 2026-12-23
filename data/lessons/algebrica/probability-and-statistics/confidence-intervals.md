@@ -1,106 +1,106 @@
-> Content sourced from [Algebrica](https://algebrica.org/confidence-intervals/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/confidence-intervals/), CC BY-NC 4.0
 
-## Point estimation
+## Estimação pontual
 
-When we rely on a sample to learn something about an unknown population parameter, say the [mean](<../introduction-to-the-mean/>) \( \mu \), a natural first step is to use a point estimator. In practice, this means choosing a statistic \( \hat{\theta} \) computed from the data and hoping that it captures, in a reasonable way, the value of the parameter we are trying to estimate. A property of a good estimator is unbiasedness: on average, across all possible samples we could have drawn, the estimator should hit the correct target. Formally, this requirement is written as: \[\mu_{\hat{\theta}} = E(\hat{\theta}) = \theta \] meaning that the [sampling distribution](<../sampling-distributions/>) of \( \hat{\theta} \) is centered exactly at the true parameter.
-
-
-Of course, being centered on the right value does not mean that every single estimate will be perfect. Each sample carries its own variability, and this inevitably propagates to the estimator. The degree of this fluctuation is described by the sampling [variance](<../variance/>) \[\operatorname{Var}(\hat{\theta}) \] which quantifies how much the estimator tends to move around from one sample to the next. For instance, when estimating a population mean, the sample mean \( \bar{X} \) has the properties  
-\[E(\bar{X})=\mu \quad \operatorname{Var}(\bar{X})=\frac{\sigma^{2}}{n} \] so its accuracy improves naturally as the sample size \( n \) grows. A natural consequence of this variability is that any point estimate will generally differ from the true parameter by some amount. This difference is often referred to as the estimation error, and it can be written formally as  
-\[\delta = \hat{\theta} - \theta \] Because different samples lead to different values of \( \hat{\theta} \), the estimation error is itself a random quantity. While we cannot eliminate this error \(\delta\), we can study its behavior, quantify how large it is likely to be, and design estimators whose variability is as small as possible.
+Quando nos baseamos em uma amostra para aprender algo sobre um parâmetro populacional desconhecido, digamos a [média](<../introduction-to-the-mean/>) \( \mu \), um primeiro passo natural é usar um estimador pontual. Na prática, isso significa escolher uma estatística \( \hat{\theta} \) calculada a partir dos dados e esperar que ela capture, de maneira razoável, o valor do parâmetro que estamos tentando estimar. Uma propriedade de um bom estimador é a não tendenciosidade: em média, considerando todas as amostras possíveis que poderíamos ter extraído, o estimador deve acertar o alvo correto. Formalmente, esse requisito é escrito como: \[\mu_{\hat{\theta}} = E(\hat{\theta}) = \theta \] o que significa que a [distribuição amostral](<../sampling-distributions/>) de \( \hat{\theta} \) está centrada exatamente no parâmetro verdadeiro.
 
 
-Despite this, it remains rather unlikely that the specific value of \( \hat{\theta} \) obtained from a single sample will match the true parameter exactly. Every sample is just one of many possible snapshots of the population, each with its own quirks and randomness. This unavoidable sample-to-sample variation is precisely why statisticians often go beyond point estimates. To convey uncertainty in a more faithful and transparent way, it becomes essential to complement any point estimate with a range of plausible values, a principle that lies at the foundation of **confidence intervals**.
-
-##### All these considerations take place within the framework of [sampling distributions](https://algebrica.org/sampling-distributions/). Different samples drawn from the same population can produce different results, and examining the distribution of a statistic across all such samples helps us understand its variability and the uncertainty involved when inferring population parameters from sample data.
-
-## Interval estimation
-
-Since a point estimate will almost never coincide exactly with the true value of a population parameter, it is often more meaningful to report a range of values within which the parameter is likely to fall. This leads to the idea of _interval estimation_. The intuition is simple: rather than committing to a single number, we use the information in the sample to build two bounds that frame the parameter. In symbolic form, we write  
-\[\hat{\theta}_{L} < \theta < \hat{\theta}_{U} \] where \( \hat{\theta}_{L} \) and \( \hat{\theta}_{U} \) represent the lower and upper limits derived from the data. In this way, the estimate acknowledges the uncertainty inherent in sampling and provides a realistic range of plausible values for the population parameter, such as the mean \( \mu \). The interval can also be interpreted as providing bounds on the estimation error: the deviation \( \delta = \hat{\theta} - \theta \) is confined between the lower and upper limits, ensuring that the error cannot exceed the specified range.
+É claro que estar centrado no valor correto não significa que toda estimativa individual será perfeita. Cada amostra carrega sua própria variabilidade, e isso inevitavelmente se propaga para o estimador. O grau dessa flutuação é descrito pela [variância](<../variance/>) amostral \[\operatorname{Var}(\hat{\theta}) \] que quantifica o quanto o estimador tende a se deslocar de uma amostra para outra. Por exemplo, ao estimar uma média populacional, a média amostral \( \bar{X} \) tem as propriedades  
+\[E(\bar{X})=\mu \quad \operatorname{Var}(\bar{X})=\frac{\sigma^{2}}{n} \] de modo que sua precisão melhora naturalmente à medida que o tamanho da amostra \( n \) cresce. Uma consequência natural dessa variabilidade é que qualquer estimativa pontual geralmente difere do parâmetro verdadeiro por alguma quantidade. Essa diferença costuma ser chamada de erro de estimação e pode ser escrita formalmente como  
+\[\delta = \hat{\theta} - \theta \] Como amostras diferentes levam a valores diferentes de \( \hat{\theta} \), o erro de estimação é ele próprio uma quantidade aleatória. Embora não possamos eliminar esse erro \(\delta\), podemos estudar seu comportamento, quantificar o quão grande ele provavelmente será e projetar estimadores cuja variabilidade seja a menor possível.
 
 
-To make this idea more precise, it helps to remember that the interval itself is built from the sample. This means that its endpoints, \( \hat{\theta}_{L} \) and \( \hat{\theta}_{U} \), change from one sample to another, just as any statistic does. As a result, the interval is not fixed but every time we draw a new sample, we would obtain a slightly different pair of bounds.
+Apesar disso, continua bastante improvável que o valor específico de \( \hat{\theta} \) obtido a partir de uma única amostra coincida exatamente com o parâmetro verdadeiro. Cada amostra é apenas um entre muitos instantâneos possíveis da população, cada um com suas próprias peculiaridades e aleatoriedade. Essa variação inevitável de amostra para amostra é precisamente a razão pela qual os estatísticos frequentemente vão além das estimativas pontuais. Para transmitir a incerteza de forma mais fiel e transparente, torna-se essencial complementar qualquer estimativa pontual com um intervalo de valores plausíveis, princípio que está na base dos **intervalos de confiança**.
 
-What we can consider is the probability that the interval constructed from the sample will contain the true parameter \( \theta \). This probability is called the confidence level, and it is written as: \[P\\!\left( \hat{\theta}_{L} < \theta < \hat{\theta}_{U} \right) = 1 - \alpha \] In simpler terms, if we were to repeat the sampling process many times, roughly a fraction \( 1 - \alpha \) of the intervals we compute would succeed in capturing the actual value of the parameter. In summary:
+##### Todas essas considerações ocorrem no âmbito das [distribuições amostrais](https://algebrica.org/sampling-distributions/). Amostras diferentes extraídas da mesma população podem produzir resultados diferentes, e examinar a distribuição de uma estatística em todas essas amostras nos ajuda a entender sua variabilidade e a incerteza envolvida ao inferir parâmetros populacionais a partir de dados amostrais.
 
-  * The interval \(\hat{\theta}_{L} < \theta < \hat{\theta}_{U}\) defines the \(100(1-\alpha)%\) confidence interval.
-  * The quantity \(1 - \alpha\) is the confidence level.
-  * The bounds \( \hat{\theta}_{L} \) and \( \hat{\theta}_{U} \) are the lower and upper confidence limits.
+## Estimação por intervalo
+
+Como uma estimativa pontual quase nunca coincidirá exatamente com o valor verdadeiro de um parâmetro populacional, muitas vezes é mais significativo relatar um intervalo de valores dentro do qual o parâmetro provavelmente se encontra. Isso leva à ideia de _estimação por intervalo_. A intuição é simples: em vez de nos comprometermos com um único número, usamos as informações da amostra para construir dois limites que enquadram o parâmetro. Em forma simbólica, escrevemos  
+\[\hat{\theta}_{L} < \theta < \hat{\theta}_{U} \] onde \( \hat{\theta}_{L} \) e \( \hat{\theta}_{U} \) representam os limites inferior e superior derivados dos dados. Dessa forma, a estimativa reconhece a incerteza inerente à amostragem e fornece um intervalo realista de valores plausíveis para o parâmetro populacional, como a média \( \mu \). O intervalo também pode ser interpretado como fornecendo limites para o erro de estimação: o desvio \( \delta = \hat{\theta} - \theta \) fica confinado entre os limites inferior e superior, garantindo que o erro não possa exceder o intervalo especificado.
 
 
-In practice, the value of \( \alpha \) is often chosen so that the confidence level \( 1 - \alpha \) falls between 95% and 99%. These levels strike a balance between having an interval that is sufficiently narrow to be informative and sufficiently wide to capture the true parameter with high probability. As the confidence level increases, the interval necessarily widens, reflecting the fact that a broader range gives a higher chance of containing the unknown parameter.
+Para tornar essa ideia mais precisa, é útil lembrar que o intervalo é construído a partir da amostra. Isso significa que seus extremos, \( \hat{\theta}_{L} \) e \( \hat{\theta}_{U} \), mudam de uma amostra para outra, assim como qualquer estatística. Como resultado, o intervalo não é fixo, mas a cada nova amostra extraída obteríamos um par de limites ligeiramente diferente.
 
-## Interval estimation of the mean with known \(\sigma\)
+O que podemos considerar é a probabilidade de que o intervalo construído a partir da amostra contenha o parâmetro verdadeiro \( \theta \). Essa probabilidade é chamada de nível de confiança e é escrita como: \[P\\!\left( \hat{\theta}_{L} < \theta < \hat{\theta}_{U} \right) = 1 - \alpha \] Em termos mais simples, se repetíssemos o processo de amostragem muitas vezes, aproximadamente uma fração \( 1 - \alpha \) dos intervalos que calculamos conseguiria capturar o valor real do parâmetro. Em resumo:
 
-Consider the problem of estimating the population mean by constructing an interval from a single sample drawn from a normally distributed population with known \(sigma\). In this setting, a confidence interval for the mean \( \mu \) can be obtained by using the [Central Limit Theorem](<../normal-distribution/>) and the fact that the standardized sample mean follows the [standard normal distribution](<../normal-distribution/>). These results describe the behavior of the sampling distribution of \( \bar{X} \) and make it possible to quantify the uncertainty associated with the estimate.
+  * O intervalo \(\hat{\theta}_{L} < \theta < \hat{\theta}_{U}\) define o intervalo de confiança de \(100(1-\alpha)%\).
+  * A quantidade \(1 - \alpha\) é o nível de confiança.
+  * Os limites \( \hat{\theta}_{L} \) e \( \hat{\theta}_{U} \) são os limites inferior e superior de confiança.
 
-To construct the confidence interval, we introduce the standardized variable  
+
+Na prática, o valor de \( \alpha \) costuma ser escolhido de modo que o nível de confiança \( 1 - \alpha \) fique entre 95% e 99%. Esses níveis estabelecem um equilíbrio entre ter um intervalo suficientemente estreito para ser informativo e suficientemente amplo para capturar o parâmetro verdadeiro com alta probabilidade. À medida que o nível de confiança aumenta, o intervalo necessariamente se amplia, refletindo o fato de que um intervalo mais amplo oferece maior chance de conter o parâmetro desconhecido.
+
+## Estimação por intervalo da média com \(\sigma\) conhecido
+
+Considere o problema de estimar a média populacional construindo um intervalo a partir de uma única amostra extraída de uma população com distribuição normal e \(sigma\) conhecido. Nesse contexto, um intervalo de confiança para a média \( \mu \) pode ser obtido usando o [Teorema Central do Limite](<../normal-distribution/>) e o fato de que a média amostral padronizada segue a [distribuição normal padrão](<../normal-distribution/>). Esses resultados descrevem o comportamento da distribuição amostral de \( \bar{X} \) e tornam possível quantificar a incerteza associada à estimativa.
+
+Para construir o intervalo de confiança, introduzimos a variável padronizada  
 \[Z = \frac{\bar{X} - \mu}{\sigma / \sqrt{n}} \]  
-which follows the standard normal distribution when the population variance \( \sigma^{2} \) is known. Using this variable, we build an interval that captures the central portion of the distribution:
+que segue a distribuição normal padrão quando a variância populacional \( \sigma^{2} \) é conhecida. Usando essa variável, construímos um intervalo que captura a porção central da distribuição:
 
 \[P\\!\left( -z_{\alpha/2} < Z < z_{\alpha/2} \right) = 1 - \alpha \]
 
-where \( z_{\alpha/2} \) is the critical value such that the area in the two tails of the standard normal curve sums to \( \alpha \), and each tail individually accounts for \( \alpha/2 \). In other words, \( z_{\alpha/2} \) is chosen so that the area to its right under the standard normal density is exactly \( \alpha/2 \).
+onde \( z_{\alpha/2} \) é o valor crítico tal que a área nas duas caudas da curva normal padrão soma \( \alpha \), e cada cauda individualmente responde por \( \alpha/2 \). Em outras palavras, \( z_{\alpha/2} \) é escolhido de modo que a área à sua direita sob a densidade normal padrão seja exatamente \( \alpha/2 \).
 
-![Confidence intervals.](/diagrams/algebrica/confidence-intervals.png)
+![Intervalos de confiança.](/diagrams/algebrica/confidence-intervals.png)
 
-To solve for the population mean \( \mu \), we substitute the expression for \( Z \) into the probability statement above, obtaining:
+Para isolar a média populacional \( \mu \), substituímos a expressão de \( Z \) na afirmação de probabilidade acima, obtendo:
 
 \[P\\!\left( -z_{\alpha/2} < \frac{\bar{X} - \mu}{\sigma / \sqrt{n}} < z_{\alpha/2} \right) = 1 - \alpha \]
 
-By isolating the parameter \( \mu \) within the [inequality](<../linear-inequalities/>), we obtain an expression that directly describes the range of plausible values for the population mean. Solving for \( \mu \) yields:
+Isolando o parâmetro \( \mu \) dentro da [inequação](<../linear-inequalities/>), obtemos uma expressão que descreve diretamente o intervalo de valores plausíveis para a média populacional. Resolvendo para \( \mu \), obtemos:
 
 \[P!\left( \bar{X} - z_{\alpha/2},\frac{\sigma}{\sqrt{n}} \;<\; \mu \;<\; \bar{X} + z_{\alpha/2}\,\frac{\sigma}{\sqrt{n}} \right) = 1 - \alpha \]
 
-which represents the \( 100(1-\alpha)% \) confidence interval for the mean.
+que representa o intervalo de confiança de \( 100(1-\alpha)% \) para a média.
 
 
-A confidence interval with level \(100(1-\alpha)%\) offers a quantitative measure of the reliability of a point estimate. If the true mean \( \mu \) were positioned exactly at the midpoint of the interval, then \( \bar{X} \) would coincide with \( \mu \) and no estimation error would arise. In general, though, the sample mean will not match the population mean perfectly, and the resulting estimate inevitably deviates from the true value.
+Um intervalo de confiança com nível \(100(1-\alpha)%\) oferece uma medida quantitativa da confiabilidade de uma estimativa pontual. Se a média verdadeira \( \mu \) estivesse posicionada exatamente no ponto médio do intervalo, então \( \bar{X} \) coincidiria com \( \mu \) e nenhum erro de estimação surgiria. Em geral, porém, a média amostral não coincidirá perfeitamente com a média populacional, e a estimativa resultante inevitavelmente se desvia do valor verdadeiro.
 
-This deviation can be described through the absolute difference \( |\bar{X} - \mu| \) and with probability \( 1-\alpha \) the error is bounded above by: \[z_{\alpha/2}\,\frac{\sigma}{\sqrt{n}} \]
+Esse desvio pode ser descrito pela diferença absoluta \( |\bar{X} - \mu| \) e, com probabilidade \( 1-\alpha \), o erro é limitado superiormente por: \[z_{\alpha/2}\,\frac{\sigma}{\sqrt{n}} \]
 
-A common misunderstanding is to think that a 95% confidence interval means there is a 95% chance that \( \mu \) is inside this interval. This is not the right interpretation. The true value \( \mu \) is fixed, it does not move and it does not come with a probability attached to it. What actually changes from sample to sample is the interval itself.
+Um equívoco comum é pensar que um intervalo de confiança de 95% significa que há 95% de chance de \( \mu \) estar dentro desse intervalo. Essa não é a interpretação correta. O valor verdadeiro \( \mu \) é fixo, ele não se move e não tem uma probabilidade associada a ele. O que realmente muda de amostra para amostra é o próprio intervalo.
 
-If we were to collect many samples and build a new interval each time, about 95% of those intervals would include the true mean. So the 95% refers to how well the method works in the long run, not to the chance that \( \mu \)lies in the specific interval we obtained from our single sample.
+Se fôssemos coletar muitas amostras e construir um novo intervalo a cada vez, cerca de 95% desses intervalos incluiriam a média verdadeira. Portanto, o 95% refere-se a quão bem o método funciona no longo prazo, e não à chance de \( \mu \) estar no intervalo específico que obtivemos a partir de nossa única amostra.
 
-## Sample size
+## Tamanho da amostra
 
-One practical question that often arises when working with interval estimation is how large the sample needs to be in order to keep the estimation error below a chosen threshold \( \delta \). In other words, we want a sample size that allows us to be confident at the \(100(1-\alpha)%\) level that the difference between the sample mean and the true population mean will not exceed \( \delta \).
+Uma questão prática que frequentemente surge ao trabalhar com estimação por intervalo é quão grande a amostra precisa ser para manter o erro de estimação abaixo de um limite escolhido \( \delta \). Em outras palavras, queremos um tamanho de amostra que nos permita ter confiança, no nível \(100(1-\alpha)%\), de que a diferença entre a média amostral e a média populacional verdadeira não excederá \( \delta \).
 
-This formula applies specifically to the case in which the population standard deviation \( \sigma \) is known. Under this assumption, the minimum sample size required is:
+Essa fórmula se aplica especificamente ao caso em que o desvio padrão populacional \( \sigma \) é conhecido. Sob essa suposição, o tamanho mínimo de amostra necessário é:
 
 \[n = \left( \frac{z_{\alpha/2}\,\sigma}{\delta} \right)^{2} \]
 
-## Example
+## Exemplo
 
-A company tests the battery life of a new model of smartphone. From a sample of 25 phones, the average battery duration recorded is \(\bar{x} = 11.8\) hours. Assume that previous studies indicate a known population standard deviation of \(\sigma = 1.5\) hours.
+Uma empresa testa a duração da bateria de um novo modelo de smartphone. A partir de uma amostra de 25 aparelhos, a duração média registrada da bateria é \(\bar{x} = 11,8\) horas. Suponha que estudos anteriores indiquem um desvio padrão populacional conhecido de \(\sigma = 1,5\) horas.
 
-  * Compute the 95% confidence interval for the true mean battery life \( \mu \).
-  * Determine how large the sample must be to ensure, with 95% confidence, that the estimation error does not exceed \( \delta = 0.20 \) hours.
-
-
-We are dealing with a standard example in which the task is to determine a confidence interval for a sample drawn from a population with known variance. Since the population standard deviation \( \sigma \) is known, we use the standard normal distribution. For a 95% confidence level, the critical value is:
-
-\[z_{0.025} = 1.96 \]
-
-###### The value 1.96 is obtained from the [standard normal Z Table](<../standard-normal-z-table/>).
+  * Calcule o intervalo de confiança de 95% para a duração média verdadeira da bateria \( \mu \).
+  * Determine quão grande a amostra deve ser para garantir, com 95% de confiança, que o erro de estimação não exceda \( \delta = 0,20 \) horas.
 
 
-To construct the interval, we first compute the standard error of the sample mean, which measures how much \( \bar{X} \) is expected to vary from sample to sample. Using the known population standard deviation, we obtain: \[\frac{\sigma}{\sqrt{n}} = \frac{1.5}{\sqrt{25}} = \frac{1.5}{5} = 0.30 \]
+Estamos lidando com um exemplo padrão no qual a tarefa é determinar um intervalo de confiança para uma amostra extraída de uma população com variância conhecida. Como o desvio padrão populacional \( \sigma \) é conhecido, usamos a distribuição normal padrão. Para um nível de confiança de 95%, o valor crítico é:
 
-Next, we determine the margin of error by multiplying the standard error by the critical value \( z_{0.025} = 1.96 \): \[1.96 \times 0.30 = 0.588 \]
+\[z_{0{,}025} = 1{,}96 \]
 
-This gives the half-width of the confidence interval. Therefore, the 95% confidence interval for the population mean \( \mu \) is \(11.8 \pm 0.588\) which corresponds to the range \((11.212,\; 12.388)\).
+###### O valor 1,96 é obtido da [tabela Z normal padrão](<../standard-normal-z-table/>).
 
 
-Using the standard formula for the sample size when the population standard deviation is known, we write: \[n = \left( \frac{z_{\alpha/2},\sigma}{\delta} \right)^{2} \]
+Para construir o intervalo, primeiro calculamos o erro padrão da média amostral, que mede o quanto \( \bar{X} \) deve variar de amostra para amostra. Usando o desvio padrão populacional conhecido, obtemos: \[\frac{\sigma}{\sqrt{n}} = \frac{1{,}5}{\sqrt{25}} = \frac{1{,}5}{5} = 0{,}30 \]
 
-We now substitute the numerical values into the expression: \[n = \left( \frac{1.96 \times 1.5}{0.20} \right)^{2} = \left( \frac{2.94}{0.20} \right)^{2} = 216.09 \]
+Em seguida, determinamos a margem de erro multiplicando o erro padrão pelo valor crítico \( z_{0{,}025} = 1{,}96 \): \[1{,}96 \times 0{,}30 = 0{,}588 \]
 
-Since the sample size must be an [integer](<../integers/>) and we always round upward to preserve the desired confidence level, the required sample size is \( n = 217 \).
+Isso fornece a semi-largura do intervalo de confiança. Portanto, o intervalo de confiança de 95% para a média populacional \( \mu \) é \(11,8 \pm 0,588\), o que corresponde ao intervalo \((11,212,\; 12,388)\).
 
-In summary, the two results we obtain are:
 
-  * 95% confidence interval for the mean \((11.212,\; 12.388)\).
-  * Required sample size for an error of \( \delta = 0.20 \) is \(n = 217\).
+Usando a fórmula padrão para o tamanho da amostra quando o desvio padrão populacional é conhecido, escrevemos: \[n = \left( \frac{z_{\alpha/2},\sigma}{\delta} \right)^{2} \]
+
+Agora substituímos os valores numéricos na expressão: \[n = \left( \frac{1{,}96 \times 1{,}5}{0{,}20} \right)^{2} = \left( \frac{2{,}94}{0{,}20} \right)^{2} = 216{,}09 \]
+
+Como o tamanho da amostra deve ser um [número inteiro](<../integers/>) e sempre arredondamos para cima para preservar o nível de confiança desejado, o tamanho de amostra necessário é \( n = 217 \).
+
+Em resumo, os dois resultados que obtemos são:
+
+  * Intervalo de confiança de 95% para a média \((11,212,\; 12,388)\).
+  * Tamanho de amostra necessário para um erro de \( \delta = 0,20 \) é \(n = 217\).

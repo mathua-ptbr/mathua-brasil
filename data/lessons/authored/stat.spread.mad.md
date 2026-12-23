@@ -1,19 +1,19 @@
-# The mean absolute deviation
+# O desvio médio absoluto
 
-## Distance from the mean
+## Distância em relação à média
 
-The mean absolute deviation is the average distance between a data value and the mean, with the signs discarded. Each value's distance from the mean is taken, the distances are added, and the total is divided by the count.
+O desvio médio absoluto é a distância média entre um valor de dados e a média, com os sinais descartados. Toma-se a distância de cada valor em relação à média, somam-se as distâncias e divide-se o total pela contagem.
 
-A small value means the data sits close to its mean and a large one means it is spread out, which is the same thing the standard deviation says in different units.
+Um valor pequeno significa que os dados ficam próximos de sua média, e um valor grande significa que estão espalhados, o que é a mesma coisa que o desvio padrão diz em unidades diferentes.
 
-## Why absolute values
+## Por que valores absolutos
 
-Squaring the distances, as the variance does, gives extra weight to the values far from the mean, so an outlier moves the standard deviation much more than it moves the mean absolute deviation. Taking the absolute value instead treats every distance in proportion to its size.
+Elevar as distâncias ao quadrado, como faz a variância, dá peso extra aos valores distantes da média, de modo que um valor atípico desloca o desvio padrão muito mais do que desloca o desvio médio absoluto. Tomar o valor absoluto, em vez disso, trata cada distância em proporção ao seu tamanho.
 
-The trade is that absolute values are harder to work with algebraically, which is why the standard deviation is the usual choice and this one is preferred when robustness matters.
+O custo disso é que valores absolutos são mais difíceis de manipular algebricamente, e é por isso que o desvio padrão é a escolha usual e este é preferido quando a robustez importa.
 
-## Comparing with the standard deviation
+## Comparação com o desvio padrão
 
-The two measures always rank data sets the same way on average but not always on the same pair, and neither is wrong. The mean absolute deviation is in the data's own units, so it is easier to read; the standard deviation has the algebra that statistics needs.
+As duas medidas sempre ordenam os conjuntos de dados da mesma forma em média, mas não necessariamente em um mesmo par, e nenhuma delas está errada. O desvio médio absoluto está nas próprias unidades dos dados, então é mais fácil de ler; o desvio padrão tem a álgebra de que a estatística precisa.
 
-Both are useful, and a data set's spread is worth describing with one of them rather than only with a range, since a range depends on two values and ignores the rest.
+Ambos são úteis, e vale a pena descrever a dispersão de um conjunto de dados com um deles em vez de apenas com uma amplitude, já que uma amplitude depende de dois valores e ignora os demais.

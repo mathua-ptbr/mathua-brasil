@@ -1,29 +1,29 @@
 [
   {
-    "label": "Standard deviations from the mean",
-    "section": "Standard deviations from the mean",
+    "label": "Desvios padrão em relação à média",
+    "section": "Desvios padrão em relação à média",
     "subgoals": [
-      "Define a z-score",
-      "Compute one",
-      "Say why it makes values comparable"
+      "Definir um escore z",
+      "Calcular um",
+      "Explicar por que ele torna os valores comparáveis"
     ]
   },
   {
-    "label": "Standardising",
-    "section": "Standardising",
+    "label": "Padronização",
+    "section": "Padronização",
     "subgoals": [
-      "Describe the transformation",
-      "Name its result",
-      "Connect it to the normal table"
+      "Descrever a transformação",
+      "Nomear seu resultado",
+      "Conectá-la à tabela normal"
     ]
   },
   {
-    "label": "What the sign and size mean",
-    "section": "What the sign and size mean",
+    "label": "O que o sinal e o tamanho significam",
+    "section": "O que o sinal e o tamanho significam",
     "subgoals": [
-      "Read the sign",
-      "Read the magnitude",
-      "Give the two-thirds rule"
+      "Interpretar o sinal",
+      "Interpretar a magnitude",
+      "Apresentar a regra dos dois terços"
     ]
   }
 ]

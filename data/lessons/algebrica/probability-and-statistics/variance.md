@@ -1,26 +1,26 @@
-> Content sourced from [Algebrica](https://algebrica.org/variance/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/variance/), CC BY-NC 4.0
 
-## Introduction to mean deviations
+## Introdução aos desvios médios
 
-One of the key principles in statistics is that the [mean](<../introduction-to-the-mean>) alone cannot fully describe a dataset. What truly matters is understanding how the individual observations are spread around the mean, that is, how far each value deviates from the central tendency. For this reason, it is essential to introduce the concept of **mean deviations** , expressed by the following general formula:
+Um dos princípios fundamentais da estatística é que a [média](<../introduction-to-the-mean>) sozinha não consegue descrever completamente um conjunto de dados. O que realmente importa é entender como as observações individuais se distribuem em torno da média, ou seja, o quanto cada valor se afasta da tendência central. Por esse motivo, é essencial introduzir o conceito de **desvios médios**, expresso pela seguinte fórmula geral:
 
 \[^sS_{\bar{x}} = \left[ \frac{ \sum_{i=1}^{n} \left| x_i - \bar{x} \right|^s }{n} \right]^{1/s} \]
 
-  * The symbol \(\bar{x}\) represents the reference mean value around which deviations are measured.
-  * The superscript \(s\) denotes the order of the powered mean being considered.
+  * O símbolo \(\bar{x}\) representa o valor médio de referência em torno do qual os desvios são medidos.
+  * O expoente \(s\) indica a ordem da média potenciada considerada.
 
 
-Within the family of mean deviations, the **quadratic mean deviation** (or root mean square deviation) measures the average magnitude of deviations from the mean. It is defined as the square root of the ratio between the sum of squared deviations (also known as deviance) and the total number of observations:
+Dentro da família dos desvios médios, o **desvio médio quadrático** (ou desvio padrão) mede a magnitude média dos desvios em relação à média. Ele é definido como a raiz quadrada da razão entre a soma dos desvios ao quadrado (também conhecida como desvio quadrático) e o número total de observações:
 
 \[^2S = \sqrt{ \frac{\sum_{i=1}^{n}(x_i - M)^2}{n} } \]
 
-Here, \(x_i\) represents the \(i-th\) observation in the dataset, while \(M\) denotes the reference mean value, typically the [arithmetic mean](<../arithmetic-mean>).
+Aqui, \(x_i\) representa a \(i\)-ésima observação do conjunto de dados, enquanto \(M\) denota o valor médio de referência, tipicamente a [média aritmética](<../arithmetic-mean>).
 
-## Example 1
+## Exemplo 1
 
-To illustrate how the quadratic mean deviation is computed, let us consider a simple dataset composed of five observed values. This measure will allow us to understand how far, on average, each observation lies from the mean when larger deviations are given proportionally greater weight. The dataset is as follows:
+Para ilustrar como o desvio médio quadrático é calculado, consideremos um conjunto de dados simples composto por cinco valores observados. Essa medida nos permitirá entender o quanto, em média, cada observação se afasta da média quando desvios maiores recebem peso proporcionalmente maior. O conjunto de dados é o seguinte:
 
-\(X_i\)| Observation  
+\(X_i\)| Observação  
 ---|---  
 \(x_{1}\)| 3  
 \(x_{2}\)| 5  
@@ -28,12 +28,12 @@ To illustrate how the quadratic mean deviation is computed, let us consider a si
 \(x_{4}\)| 10  
 \(x_{5}\)| 15  
   
-The [arithmetic mean](<../arithmetic-mean>) of the observations is:
+A [média aritmética](<../arithmetic-mean>) das observações é:
 
 \[\bar{x} = \frac{3 + 5 + 7 + 10 + 15}{5} = \frac{40}{5} = 8 \]
 
 
-Next, we calculate the squared deviations of each observation from the mean:
+Em seguida, calculamos os desvios ao quadrado de cada observação em relação à média:
 
 \(x_i\)| \(x_i - \bar{x}\)| \((x_i - \bar{x})^2\)  
 ---|---|---  
@@ -43,61 +43,61 @@ Next, we calculate the squared deviations of each observation from the mean:
 10| 2| 4  
 15| 7| 49  
   
-The sum of squared deviations is:
+A soma dos desvios ao quadrado é:
 
 \[\sum (x_i - \bar{x})^2 = 25 + 9 + 1 + 4 + 49 = 88 \]
 
 
-Dividing this value by the total number of observations and taking the square root, we obtain:
+Dividindo esse valor pelo número total de observações e extraindo a raiz quadrada, obtemos:
 
-\[^2S = \sqrt{ \frac{ \sum (x_i - \bar{x})^2 }{n} } = \sqrt{ \frac{88}{5} } = \sqrt{17.6} \approx 4.195 \]
+\[^2S = \sqrt{ \frac{ \sum (x_i - \bar{x})^2 }{n} } = \sqrt{ \frac{88}{5} } = \sqrt{17,6} \approx 4,195 \]
 
-The quadratic mean deviation of the dataset is therefore \(^2S \approx 4.20\). This means that, on average, the observations differ from the mean by about 4.2 units.
+O desvio médio quadrático do conjunto de dados é, portanto, \(^2S \approx 4,20\). Isso significa que, em média, as observações diferem da média em cerca de 4,2 unidades.
 
-## Variance
+## Variância
 
-The square of the quadratic mean deviation is called the **variance**. It represents the average of the squared differences between each observation and a reference value \(M\), providing a measure of how widely the data are dispersed around that point. Unlike the quadratic mean deviation, which retains the same unit of measurement as the data, the variance is expressed in squared units. Its expression is:
-
-\[\sigma^2 = \frac{\sum_{i=1}^{n}(x_i - M)^2}{n} \]
-
-  * When \(\sigma^2 = 0\), all the observed values coincide with the reference value \(M\). In this case, there is no dispersion at all, since every observation is identical and perfectly aligned with the mean.
-  * When \(\sigma^2 = 1\), the average squared deviation of the observations from the reference value (M) is exactly one unit. This means that, on average, each observation differs from (M) by one unit in squared terms. In practical terms, it indicates a moderate level of dispersion: the data are not identical, but their deviations from the mean are relatively small and balanced.
-  * If a constant value is added to all observations, the variance remains unchanged.
-  * If each observation is multiplied by a constant \(a\), the variance is multiplied by \(a^2\).
-  * The larger the variance, the greater the spread of the data around \(M\), indicating higher heterogeneity within the dataset.
-
-
-The variance can also be expressed in an alternative and more compact form by expanding the squared term in its definition. We start from the general formula:
+O quadrado do desvio médio quadrático é chamado de **variância**. Ela representa a média das diferenças ao quadrado entre cada observação e um valor de referência \(M\), fornecendo uma medida de quão amplamente os dados estão dispersos em torno desse ponto. Diferentemente do desvio médio quadrático, que mantém a mesma unidade de medida dos dados, a variância é expressa em unidades ao quadrado. Sua expressão é:
 
 \[\sigma^2 = \frac{\sum_{i=1}^{n}(x_i - M)^2}{n} \]
 
-[Expanding the square](<../notable-products/>) gives:
+  * Quando \(\sigma^2 = 0\), todos os valores observados coincidem com o valor de referência \(M\). Nesse caso, não há dispersão alguma, pois todas as observações são idênticas e perfeitamente alinhadas com a média.
+  * Quando \(\sigma^2 = 1\), o desvio quadrático médio das observações em relação ao valor de referência (M) é exatamente uma unidade. Isso significa que, em média, cada observação difere de (M) em uma unidade em termos quadráticos. Em termos práticos, indica um nível moderado de dispersão: os dados não são idênticos, mas seus desvios em relação à média são relativamente pequenos e equilibrados.
+  * Se um valor constante for adicionado a todas as observações, a variância permanece inalterada.
+  * Se cada observação for multiplicada por uma constante \(a\), a variância é multiplicada por \(a^2\).
+  * Quanto maior a variância, maior a dispersão dos dados em torno de \(M\), indicando maior heterogeneidade dentro do conjunto de dados.
+
+
+A variância também pode ser expressa de uma forma alternativa e mais compacta, expandindo o termo ao quadrado em sua definição. Partimos da fórmula geral:
+
+\[\sigma^2 = \frac{\sum_{i=1}^{n}(x_i - M)^2}{n} \]
+
+[Expandindo o quadrado](<../notable-products/>), obtemos:
 
 \[(x_i - M)^2 = x_i^2 - 2Mx_i + M^2 \]
 
-By substituting this expression into the original formula, we obtain:
+Substituindo essa expressão na fórmula original, obtemos:
 
 \[\sigma^2 = \frac{\sum_{i=1}^{n}x_i^2 - 2M\sum_{i=1}^{n}x_i + nM^2}{n} \]
 
-At this point, we recall that the mean \(M\) is defined as \(M = \frac{\sum_{i=1}^{n}x_i}{n}\). Replacing this relationship inside the equation allows us to simplify the expression step by step:
+Neste ponto, lembramos que a média \(M\) é definida como \(M = \frac{\sum_{i=1}^{n}x_i}{n}\). Substituindo essa relação na equação, podemos simplificar a expressão passo a passo:
 
 \[\sigma^2 = \frac{\sum_{i=1}^{n}x_i^2}{n} - 2M^2 + M^2 \]
 
-Simplifying further, the two terms in \(M^2\) combine as follows:
+Simplificando ainda mais, os dois termos em \(M^2\) se combinam da seguinte forma:
 
 \[\sigma^2 = \frac{\sum_{i=1}^{n}x_i^2}{n} - M^2 \]
 
-We can therefore express the variance in a more compact and elegant way:
+Podemos, portanto, expressar a variância de uma forma mais compacta e elegante:
 
 \[\sigma^2 = M(x^2) - M^2 \]
 
-Here, \(M(x^2)\) represents the mean of the squared observations, while \(M\) denotes the mean of the original data. This identity shows that the variance can be computed simply as the mean of the squares minus the square of the mean.
+Aqui, \(M(x^2)\) representa a média das observações ao quadrado, enquanto \(M\) denota a média dos dados originais. Essa identidade mostra que a variância pode ser calculada simplesmente como a média dos quadrados menos o quadrado da média.
 
-## Example 2
+## Exemplo 2
 
-Let us now compute the variance for the following dataset, which consists of five observed values:
+Vamos agora calcular a variância para o seguinte conjunto de dados, que consiste em cinco valores observados:
 
-\(X_i\)| Observation  
+\(X_i\)| Observação  
 ---|---  
 \(x_{(1)}\)| 5  
 \(x_{(2)}\)| 7  
@@ -105,13 +105,13 @@ Let us now compute the variance for the following dataset, which consists of fiv
 \(x_{(4)}\)| 12  
 \(x_{(5)}\)| 17  
   
-The first step is to determine the mean of the observations. By summing all the values and dividing by the number of cases, we obtain:
+O primeiro passo é determinar a média das observações. Somando todos os valores e dividindo pelo número de casos, obtemos:
 
 \[M = \frac{5 + 7 + 9 + 12 + 17}{5} = \frac{50}{5} = 10 \]
 
 
-Each observation can now be compared with the mean to find out how far it deviates from it.  
-We then square these deviations to avoid sign cancellation and to give greater weight to larger differences:
+Cada observação pode agora ser comparada com a média para descobrir o quanto ela se afasta dela.  
+Em seguida, elevamos esses desvios ao quadrado para evitar o cancelamento de sinais e dar maior peso às diferenças maiores:
 
 \(x_i\)| \(x_i - M\)| \((x_i - M)^2\)  
 ---|---|---  
@@ -121,24 +121,24 @@ We then square these deviations to avoid sign cancellation and to give greater w
 12| 2| 4  
 17| 7| 49  
   
-Adding up all the squared deviations gives:
+Somando todos os desvios ao quadrado, obtemos:
 
 \[\sum (x_i - M)^2 = 25 + 9 + 1 + 4 + 49 = 88 \]
 
 
-To obtain the variance, we divide this total by the number of observations:
+Para obter a variância, dividimos esse total pelo número de observações:
 
-\[\sigma^2 = \frac{88}{5} = 17.6 \]
+\[\sigma^2 = \frac{88}{5} = 17,6 \]
 
-The variance of this dataset is therefore equal to:
+A variância desse conjunto de dados é, portanto, igual a:
 
-\[\sigma^2 = 17.6 \]
+\[\sigma^2 = 17,6 \]
 
-##### This result means that, on average, the squared distance of the observations from the mean is 17.6 units. If we take the square root of this value, we find the corresponding quadratic mean deviation \(\sigma = \sqrt{17.6} \approx 4.20\). In other words, the data values differ from the mean by about 4.2 units on average, indicating a moderate level of dispersion around the central value.
+##### Esse resultado significa que, em média, a distância ao quadrado das observações em relação à média é de 17,6 unidades. Se extrairmos a raiz quadrada desse valor, encontramos o desvio médio quadrático correspondente \(\sigma = \sqrt{17,6} \approx 4,20\). Em outras palavras, os valores dos dados diferem da média em cerca de 4,2 unidades em média, indicando um nível moderado de dispersão em torno do valor central.
 
-## Example 3
+## Exemplo 3
 
-In some cases, the variance can be computed more efficiently by using an alternative expression that involves the mean of the squared values and the square of the mean. This formulation provides the same result as the standard definition but simplifies the calculation, especially when the necessary sums are already known. Let’s see how it works through a simple example. Consider the following dataset:
+Em alguns casos, a variância pode ser calculada de forma mais eficiente usando uma expressão alternativa que envolve a média dos valores ao quadrado e o quadrado da média. Essa formulação fornece o mesmo resultado que a definição padrão, mas simplifica o cálculo, especialmente quando as somas necessárias já são conhecidas. Vejamos como funciona por meio de um exemplo simples. Considere o seguinte conjunto de dados:
 
 \(i\)| \(x_i\)  
 ---|---  
@@ -147,47 +147,47 @@ In some cases, the variance can be computed more efficiently by using an alterna
 3| 11  
 4| 14  
   
-First, we calculate the mean of the observations:
+Primeiro, calculamos a média das observações:
 
-\[M = \frac{3 + 9 + 11 + 14}{4} = \frac{37}{4} = 9.25 \]
-
-
-Next, we find the mean of the squared values:
-
-\[\begin{align} M(x^2) &= \frac{3^2 + 9^2 + 11^2 + 14^2}{4} \\\\[3pt] &= \frac{9 + 81 + 121 + 196}{4} \\\\[3pt] &= \frac{407}{4} = 101.75 \end{align} \]
+\[M = \frac{3 + 9 + 11 + 14}{4} = \frac{37}{4} = 9,25 \]
 
 
-Now we apply the simplified formula for the variance:
+Em seguida, encontramos a média dos valores ao quadrado:
+
+\[\begin{align} M(x^2) &= \frac{3^2 + 9^2 + 11^2 + 14^2}{4} \\\\[3pt] &= \frac{9 + 81 + 121 + 196}{4} \\\\[3pt] &= \frac{407}{4} = 101,75 \end{align} \]
+
+
+Agora aplicamos a fórmula simplificada para a variância:
 
 \[\sigma^2 = M(x^2) - M^2 \]
 
-Substituting the values gives:
+Substituindo os valores, obtemos:
 
-\[\sigma^2 = 101.75 - (9.25)^2 = 101.75 - 85.56 = 16.19 \]
+\[\sigma^2 = 101,75 - (9,25)^2 = 101,75 - 85,56 = 16,19 \]
 
-Therefore, the variance of the dataset is \(\sigma^2 = 16.19\).
+Portanto, a variância do conjunto de dados é \(\sigma^2 = 16,19\).
 
-##### This approach shows that the variance can be derived directly from the mean of the squared values and the square of the mean, offering a more streamlined way to measure data dispersion when working with aggregated information.
+##### Essa abordagem mostra que a variância pode ser obtida diretamente a partir da média dos valores ao quadrado e do quadrado da média, oferecendo uma maneira mais simplificada de medir a dispersão dos dados quando se trabalha com informações agregadas.
 
-## Variance of discrete and continuous random variables
+## Variância de variáveis aleatórias discretas e contínuas
 
-In the case of [discrete random variables](<../discrete-random-variables>), the [variance](<../variance-and-covariance-of-a-random-variable/>) is defined as:
+No caso de [variáveis aleatórias discretas](<../discrete-random-variables>), a [variância](<../variance-and-covariance-of-a-random-variable/>) é definida como:
 
 \[\sigma^2 = E[(X - \mu)^2] = \sum_x (x - \mu)^2 f(x) \]
 
-where \( x \) denotes each possible value that the random variable \( X\) can assume, \( \mu = E[X] \) represents the [expected value](<../mean-or-expected-value-of-a-random-variable/>) or theoretical mean of the variable and \( f(x) \) is the probability mass function (PMF), which assigns a probability to every possible outcome of \( X \).
+onde \( x \) denota cada valor possível que a variável aleatória \( X\) pode assumir, \( \mu = E[X] \) representa o [valor esperado](<../mean-or-expected-value-of-a-random-variable/>) ou média teórica da variável e \( f(x) \) é a função de probabilidade (PMF), que atribui uma probabilidade a cada resultado possível de \( X \).
 
 
-In the case of [continuous random variables](<../continuous-random-variables>), the variance is defined as:
+No caso de [variáveis aleatórias contínuas](<../continuous-random-variables>), a variância é definida como:
 
 \[\sigma^2 = E[(X - \mu)^2] = \int_{-\infty}^{+\infty} (x - \mu)^2 f(x),dx \]
 
-Here, \( f(x) \) is the probability density function, which describes how the probability is distributed over the possible values of \( X \).
+Aqui, \( f(x) \) é a função densidade de probabilidade, que descreve como a probabilidade está distribuída sobre os valores possíveis de \( X \).
 
-## Variance of a sampling distribution
+## Variância de uma distribuição amostral
 
-The [sample variance](<../sampling-distributions/>) describes how the data in a sample are spread around the sample mean. A larger variance means that the observations are more widely dispersed, while a smaller variance indicates that they are closer to the mean. Formally, given \( X_1, X_2, \ldots, X_n \) random variables, the sample variance is defined as:
+A [variância amostral](<../sampling-distributions/>) descreve como os dados de uma amostra se distribuem em torno da média amostral. Uma variância maior significa que as observações estão mais amplamente dispersas, enquanto uma variância menor indica que elas estão mais próximas da média. Formalmente, dadas \( X_1, X_2, \ldots, X_n \) variáveis aleatórias, a variância amostral é definida como:
 
 \[S^2 = \frac{1}{n - 1} \sum_{i=1}^{n} (X_i - \overline{X})^2 \]
 
-where \( S^2 \) is the sample variance, \( \overline{X} \) is the sample mean, and \( n \) is the sample size.
+onde \( S^2 \) é a variância amostral, \( \overline{X} \) é a média amostral e \( n \) é o tamanho da amostra.

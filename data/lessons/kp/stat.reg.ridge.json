@@ -1,29 +1,29 @@
 [
   {
-    "label": "The ridge penalty",
-    "section": "The ridge penalty",
+    "label": "A penalidade ridge",
+    "section": "A penalidade ridge",
     "subgoals": [
-      "Add a penalty on squared coefficients",
-      "Leave the intercept unpenalised",
-      "Describe the fit at the two extremes of the penalty"
+      "Adicionar uma penalidade sobre os coeficientes ao quadrado",
+      "Deixar o intercepto sem penalização",
+      "Descrever o ajuste nos dois extremos da penalidade"
     ]
   },
   {
-    "label": "The closed form",
-    "section": "The closed form",
+    "label": "A forma fechada",
+    "section": "A forma fechada",
     "subgoals": [
-      "Add the penalty to the diagonal",
-      "Invert the penalised matrix",
-      "Explain why the inverse now exists"
+      "Adicionar a penalidade à diagonal",
+      "Inverter a matriz penalizada",
+      "Explicar por que a inversa agora existe"
     ]
   },
   {
-    "label": "Choosing lambda",
-    "section": "Choosing lambda",
+    "label": "Escolhendo lambda",
+    "section": "Escolha de lambda",
     "subgoals": [
-      "Search a grid of penalty values",
-      "Compare held-out errors",
-      "Standardise predictors before penalising"
+      "Pesquisar uma grade de valores de penalidade",
+      "Comparar erros em dados separados",
+      "Padronizar os preditores antes de penalizar"
     ]
   }
 ]

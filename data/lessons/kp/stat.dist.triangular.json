@@ -1,29 +1,29 @@
 [
   {
-    "label": "Three parameters",
-    "section": "Three parameters",
+    "label": "Três parâmetros",
+    "section": "Três parâmetros",
     "subgoals": [
-      "Name the minimum, maximum and mode",
-      "Write the density on each side of the mode",
-      "Evaluate the density at the peak"
+      "Nomeie o mínimo, o máximo e a moda",
+      "Escreva a densidade em cada lado da moda",
+      "Calcule a densidade no pico"
     ]
   },
   {
-    "label": "The mean",
-    "section": "The mean",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Average the three parameters",
-      "Compare the mean with the mode",
-      "Read the direction the mode pulls"
+      "Faça a média dos três parâmetros",
+      "Compare a média com a moda",
+      "Leia a direção para a qual a moda puxa"
     ]
   },
   {
-    "label": "A worked triangle",
-    "section": "A worked triangle",
+    "label": "Um triângulo resolvido",
+    "section": "Um triângulo resolvido",
     "subgoals": [
-      "Substitute the three parameters",
-      "Compute the mean and variance",
-      "Take the square root for the spread"
+      "Substitua os três parâmetros",
+      "Calcule a média e a variância",
+      "Tire a raiz quadrada para obter a dispersão"
     ]
   }
 ]

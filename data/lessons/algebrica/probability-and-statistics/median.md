@@ -1,214 +1,214 @@
-> Content sourced from [Algebrica](https://algebrica.org/median/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/median/), CC BY-NC 4.0
 
-## The central position in a data distribution
+## A posição central em uma distribuição de dados
 
-The median is a key measure of central tendency used to describe the typical value within a dataset. While the [mean](<../introduction-to-the-mean>) expresses the numerical balance of all values, the median focuses instead on position, it identifies the value that divides the ordered data into two equally sized groups. Half of the observations fall below the median, and half lie above it. Because it depends only on the relative ordering of the data, the median remains stable in the presence of extreme values. This makes it especially useful when the distribution is skewed or when outliers would otherwise distort the [arithmetic mean](<../arithmetic-mean>).
+A mediana é uma medida fundamental de tendência central usada para descrever o valor típico dentro de um conjunto de dados. Enquanto a [média](<../introduction-to-the-mean>) expressa o equilíbrio numérico de todos os valores, a mediana concentra-se na posição: ela identifica o valor que divide os dados ordenados em dois grupos de tamanhos iguais. Metade das observações fica abaixo da mediana e metade fica acima dela. Como depende apenas da ordenação relativa dos dados, a mediana permanece estável na presença de valores extremos. Isso a torna especialmente útil quando a distribuição é assimétrica ou quando valores atípicos distorceriam a [média aritmética](<../arithmetic-mean>).
 
 
-A formal definition of the median can be expressed as follows: Let \( n \) numerical observations be arranged in ascending order:
+Uma definição formal da mediana pode ser expressa da seguinte forma: sejam \( n \) observações numéricas organizadas em ordem crescente:
 
 \[x_{1} \leq x_{2} \leq \dots \leq x_{n} \]
 
-If \( n \) is odd, the median corresponds to the central element of the sequence:
+Se \( n \) for ímpar, a mediana corresponde ao elemento central da sequência:
 
 \[\tilde{M} = x_{\left(\frac{n+1}{2}\right)} \]
 
-If \( n \) is even, it is defined as the average of the two middle values:
+Se \( n \) for par, ela é definida como a média dos dois valores centrais:
 
 \[\tilde{M} = \frac{x_{\left(\frac{n}{2}\right)} + x_{\left(\frac{n}{2}+1\right)}}{2} \]
 
-##### This definition ensures that the number of data points smaller than the median equals the number that are larger, providing a perfectly balanced partition of the dataset.
+##### Essa definição garante que o número de dados menores que a mediana seja igual ao número de dados maiores, proporcionando uma partição perfeitamente equilibrada do conjunto de dados.
 
-## Example 1
+## Exemplo 1
 
-To illustrate how the median is calculated when the number of observations is odd, let’s look at a simple example showing the monthly salaries of seven employees working in the same company:
+Para ilustrar como a mediana é calculada quando o número de observações é ímpar, vejamos um exemplo simples que mostra os salários mensais de sete funcionários que trabalham na mesma empresa:
 
-Employee \(x_i\)| Salary ($)  
+Funcionário \(x_i\)| Salário (R$)  
 ---|---  
-\(x_1\)| 1,200  
-\(x_2\)| 1,300  
-\(x_3\)| 1,400  
-\(x_4\)| 1,500  
-\(x_5\)| 3,000  
-\(x_6\)| 3,200  
-\(x_7\)| 4,000  
+\(x_1\)| 1.200  
+\(x_2\)| 1.300  
+\(x_3\)| 1.400  
+\(x_4\)| 1.500  
+\(x_5\)| 3.000  
+\(x_6\)| 3.200  
+\(x_7\)| 4.000  
   
-Since there are \( n = 7 \) observations, the median is the value that occupies the central position:
+Como há \( n = 7 \) observações, a mediana é o valor que ocupa a posição central:
 
 \[\tilde{M} = x_{\left(\frac{n+1}{2}\right)} = x_{4} \]
 
-The fourth value in the ordered list is 1,500, so the median is \(\tilde{M} = 1,500\).
+O quarto valor da lista ordenada é 1.500, então a mediana é \(\tilde{M} = 1.500\).
 
-##### This means that half of the employees earn less than $ 1,500, and the other half earn more.
+##### Isso significa que metade dos funcionários ganha menos de R$ 1.500, e a outra metade ganha mais.
 
-## A distance-based definition of the median
+## Uma definição da mediana baseada em distâncias
 
-The median can be described as the point that minimizes the total absolute deviation of all observations:
+A mediana pode ser descrita como o ponto que minimiza o desvio absoluto total de todas as observações:
 
 \[\tilde{M} = \arg \min_{m} \sum_{i=1}^{n} |x_i - m| \]
 
-where \(|x_i - m|\) is the sum of absolute deviations. This property emphasizes that the median identifies the value that best captures the central location of a distribution when balance is defined in terms of distances instead of averages. Because it is less affected by extreme values, the median is often preferred when data are skewed or contain outliers.
+onde \(|x_i - m|\) é a soma dos desvios absolutos. Essa propriedade enfatiza que a mediana identifica o valor que melhor captura a localização central de uma distribuição quando o equilíbrio é definido em termos de distâncias em vez de médias. Como é menos afetada por valores extremos, a mediana costuma ser preferida quando os dados são assimétricos ou contêm valores atípicos.
 
 
-Let’s apply this property to the data from Example 1, where the salaries (in dollars) are:
+Vamos aplicar essa propriedade aos dados do Exemplo 1, em que os salários (em reais) são:
 
 \[1200,\ 1300,\ 1400,\ 1500,\ 3000,\ 3200,\ 4000 \]
 
-We compute the total absolute deviation for several possible values of \( m \).
+Calculamos o desvio absoluto total para vários valores possíveis de \( m \).
 
-For \(m= 1200\) we have \(\sum_{i=1}^{n} |x_i - m|\): \[\begin{aligned} &= |1200 - 1200| + \\\ &+ |1300 - 1200| \\\ &+ |1400 - 1200| \\\ &+ |1500 - 1200| \\\ &+ |3000 - 1200| \\\ &+ |3200 - 1200| \\\ &+ |4000 - 1200| \\\ &= 7,100 \end{aligned} \]
+Para \(m= 1200\) temos \(\sum_{i=1}^{n} |x_i - m|\): \[\begin{aligned} &= |1200 - 1200| + \\\ &+ |1300 - 1200| \\\ &+ |1400 - 1200| \\\ &+ |1500 - 1200| \\\ &+ |3000 - 1200| \\\ &+ |3200 - 1200| \\\ &+ |4000 - 1200| \\\ &= 7.100 \end{aligned} \]
 
-For \(m= 1300\) we have \(\sum_{i=1}^{n} |x_i - m|\): \[\begin{aligned} &= |1200 - 1300| + \\\ &+ |1300 - 1300| \\\ &+ |1400 - 1300| \\\ &+ |1500 - 1300| \\\ &+ |3000 - 1300| \\\ &+ |3200 - 1300| \\\ &+ |4000 - 1300| \\\ &= 6,700 \end{aligned} \]
+Para \(m= 1300\) temos \(\sum_{i=1}^{n} |x_i - m|\): \[\begin{aligned} &= |1200 - 1300| + \\\ &+ |1300 - 1300| \\\ &+ |1400 - 1300| \\\ &+ |1500 - 1300| \\\ &+ |3000 - 1300| \\\ &+ |3200 - 1300| \\\ &+ |4000 - 1300| \\\ &= 6.700 \end{aligned} \]
 
-Iterating the same procedure for each value of \(m\) gives the following total results.
+Repetindo o mesmo procedimento para cada valor de \(m\), obtemos os seguintes resultados totais.
 
 \(m\)| \(S(m) = \sum |x_i - m|\)  
 ---|---  
-1200| 7,100  
-1300| 6,700  
-1400| 6,400  
-1500| 6,300  
-3000| 7,800  
-3200| 8,400  
-4000| 12,400  
+1200| 7.100  
+1300| 6.700  
+1400| 6.400  
+1500| 6.300  
+3000| 7.800  
+3200| 8.400  
+4000| 12.400  
   
-The median is therefore 1500, as this value minimizes the total sum of absolute deviations, with \(S(m) = 6300\) being the smallest among all those computed.
+A mediana é, portanto, 1500, pois esse valor minimiza a soma total dos desvios absolutos, com \(S(m) = 6300\) sendo o menor entre todos os calculados.
 
-## Example 2
+## Exemplo 2
 
-Let’s now consider another example, this time with an even number of observations. The dataset shows the selling prices of six houses recently sold in the same neighborhood:
+Consideremos agora outro exemplo, desta vez com um número par de observações. O conjunto de dados mostra os preços de venda de seis casas vendidas recentemente no mesmo bairro:
 
-House \(x_i\)| Price $  
+Casa \(x_i\)| Preço R$  
 ---|---  
-\(x_1\)| 180,000  
-\(x_2\)| 190,000  
-\(x_3\)| 200,000  
-\(x_4\)| 220,000  
-\(x_5\)| 300,000  
-\(x_6\)| 450,000  
+\(x_1\)| 180.000  
+\(x_2\)| 190.000  
+\(x_3\)| 200.000  
+\(x_4\)| 220.000  
+\(x_5\)| 300.000  
+\(x_6\)| 450.000  
   
-Since there are \( n = 6 \) observations, the median is given by the average of the two central values:
+Como há \( n = 6 \) observações, a mediana é dada pela média dos dois valores centrais:
 
 \[\tilde{M} = \frac{x_{\left(\frac{n}{2}\right)} + x_{\left(\frac{n}{2}+1\right)}}{2} = \frac{x_{3} + x_{4}}{2} \]
 
-Substituting the corresponding values:
+Substituindo os valores correspondentes:
 
-\[\tilde{M} = \frac{200,000 + 220,000}{2} = 210,000 \]
+\[\tilde{M} = \frac{200.000 + 220.000}{2} = 210.000 \]
 
-The median house price is $ 210,000.
+A mediana do preço das casas é R$ 210.000.
 
-##### This means that half of the houses were sold for less than $ 210,000 and the other half for more.
+##### Isso significa que metade das casas foi vendida por menos de R$ 210.000 e a outra metade por mais.
 
-## Example 3
+## Exemplo 3
 
-Let’s now consider a slightly more complex case, where data are organized into frequency classes. When data are grouped into classes, the median is obtained by interpolation within the median class, providing an estimated measure of the central tendency of the distribution. The following table shows the monthly household electricity consumption (in kWh) for a group of families, grouped into four classes:
+Consideremos agora um caso um pouco mais complexo, em que os dados estão organizados em classes de frequência. Quando os dados são agrupados em classes, a mediana é obtida por interpolação dentro da classe mediana, fornecendo uma medida estimada da tendência central da distribuição. A tabela a seguir mostra o consumo mensal de energia elétrica residencial (em kWh) de um grupo de famílias, agrupado em quatro classes:
 
-Class interval (kWh)| Frequency (\(f_i\))  
+Intervalo de classe (kWh)| Frequência (\(f_i\))  
 ---|---  
 (100, 200]| 5  
 (200, 300]| 8  
 (300, 400]| 12  
 (400, 500]| 5  
   
-The total number of observations is:
+O número total de observações é:
 
 \[n = \sum f_i = 5 + 8 + 12 + 5 = 30 \]
 
-To find the median, we first determine the class that contains the middle observation. Since \( n = 30 \), the middle position is:
+Para encontrar a mediana, primeiro determinamos a classe que contém a observação central. Como \( n = 30 \), a posição central é:
 
 \[\frac{n}{2} = \frac{30}{2} = 15 \]
 
-We now determine the cumulative frequencies, which represent the progressive total of observations up to each class. In this example, the cumulative frequency allows us to locate the class that contains the middle observation (that is, the median class) from which the value of the median will be computed.
+Determinamos agora as frequências acumuladas, que representam o total progressivo de observações até cada classe. Neste exemplo, a frequência acumulada permite localizar a classe que contém a observação central (ou seja, a classe mediana), a partir da qual o valor da mediana será calculado.
 
-Class interval (kWh)| Frequency (\(f_i\))| Cumulative frequency  
+Intervalo de classe (kWh)| Frequência (\(f_i\))| Frequência acumulada  
 ---|---|---  
 (100, 200]| 5| 5  
 (200, 300]| 8| 13  
 (300, 400]| 12| 25  
 (400, 500]| 5| 30  
   
-The 15th observation falls into the class (300, 400], which is therefore the median class. The median for grouped data is given by:
+A 15ª observação cai na classe (300, 400], que é, portanto, a classe mediana. A mediana para dados agrupados é dada por:
 
 \[\tilde{M} = L + \left( \frac{\frac{n}{2} - F}{f_m} \right) \times c \]
 
-where:
+onde:
 
-  * \(L\) = lower boundary of the median class
-  * \(F\) = cumulative frequency before the median class
-  * \(f_m\) = frequency of the median class
-  * \(c\) = class width
+  * \(L\) = limite inferior da classe mediana
+  * \(F\) = frequência acumulada antes da classe mediana
+  * \(f_m\) = frequência da classe mediana
+  * \(c\) = amplitude da classe
 
 
-Substituting the values we obtain:
+Substituindo os valores, obtemos:
 
 \[L = 300, \quad F = 13, \quad f_m = 12, \quad c = 100 \]
 
-\[\tilde{M} = 300 + \left( \frac{15 - 13}{12} \right) \times 100 = 300 + \left( \frac{2}{12} \times 100 \right) = 316.7 \]
+\[\tilde{M} = 300 + \left( \frac{15 - 13}{12} \right) \times 100 = 300 + \left( \frac{2}{12} \times 100 \right) = 316,7 \]
 
-The median electricity consumption is approximately 317 kWh.
+A mediana do consumo de energia elétrica é aproximadamente 317 kWh.
 
-##### This means that half of the families consume less than 317 kWh per month, and the other half consume more.
+##### Isso significa que metade das famílias consome menos de 317 kWh por mês, e a outra metade consome mais.
 
-## Median and quantiles
+## Mediana e quantis
 
-The median is a particular case of the **quantiles** , statistical measures that divide a distribution into equal parts. Specifically, the median corresponds to the quantile that separates the lower 50% of observations from the upper 50%, and it is therefore denoted as the quantile \(x_{0.5}\).
+A mediana é um caso particular dos **quantis**, medidas estatísticas que dividem uma distribuição em partes iguais. Especificamente, a mediana corresponde ao quantil que separa os 50% inferiores das observações dos 50% superiores e, portanto, é denotada como o quantil \(x_{0{,}5}\).
 
-To introduce the concept of a quantile, we begin by considering a real number \(p\) such that \(0 < p < 1\). This parameter identifies the proportion of observations lying below a specific threshold within a distribution. The corresponding value, denoted by \(x_p\), is called the quantile of order \(p\) and represents the point that divides the data in such a way that a fraction \(p\) of the observations are less than or equal to it, and the remaining \(1 - p\) are greater.
+Para introduzir o conceito de quantil, começamos considerando um número real \(p\) tal que \(0 < p < 1\). Esse parâmetro identifica a proporção de observações que ficam abaixo de um determinado limiar dentro de uma distribuição. O valor correspondente, denotado por \(x_p\), é chamado de quantil de ordem \(p\) e representa o ponto que divide os dados de modo que uma fração \(p\) das observações seja menor ou igual a ele, e as \(1 - p\) restantes sejam maiores.
 
-From an analytical perspective, the quantile \(x_p\) can also be defined as the value that minimizes a global loss function obtained from the sum of asymmetric deviations:
+De uma perspectiva analítica, o quantil \(x_p\) também pode ser definido como o valor que minimiza uma função de perda global obtida a partir da soma de desvios assimétricos:
 
 \[g(x_i, \bar{x}) = \begin{cases} (1 - p)\, |x_i - \bar{x}| & \text{if } x_i \le \bar{x} \\\\[6pt] p\, |x_i - \bar{x}| & \text{if } x_i > \bar{x} \end{cases} \]
 
-Commonly used quantiles include:
+Os quantis comumente usados incluem:
 
-  * \(x_{0.25}\), first quartile, that identifies the value below which lies \(1/4\) of the distribution.
-  * \(x_{0.50}\), median, that divides the data into two equal halves \(1/2\).
-  * \(x_{0.75}\), third quartile, that marks the value below which lies \(3/4\) of the observations.
+  * \(x_{0{,}25}\), primeiro quartil, que identifica o valor abaixo do qual está \(1/4\) da distribuição.
+  * \(x_{0{,}50}\), mediana, que divide os dados em duas metades iguais \(1/2\).
+  * \(x_{0{,}75}\), terceiro quartil, que marca o valor abaixo do qual estão \(3/4\) das observações.
 
 
-The **interquantile range** is a measure of statistical dispersion that expresses the spread of the central portion of a distribution. It is defined as the difference between two quantiles of order \(p_1\) and \(p_2\) \((0 < p_1 < p_2 < 1)\):
+O **intervalo interquantílico** é uma medida de dispersão estatística que expressa a propagação da porção central de uma distribuição. Ele é definido como a diferença entre dois quantis de ordem \(p_1\) e \(p_2\) \((0 < p_1 < p_2 < 1)\):
 
 \[IQR = x_{p_2} - x_{p_1} \]
 
-When the two quantiles correspond to the first and third quartiles, that is \(p_1 = 0.25\) and \(p_2 = 0.75\), the interquantile range becomes:
+Quando os dois quantis correspondem ao primeiro e ao terceiro quartis, ou seja, \(p_1 = 0{,}25\) e \(p_2 = 0{,}75\), o intervalo interquantílico torna-se:
 
-\[IQR = x_{0.75} - x_{0.25} \]
+\[IQR = x_{0{,}75} - x_{0{,}25} \]
 
-This interval contains the central 50% of the observations and is particularly useful for describing the variability of a dataset in a way that is robust to outliers, since it ignores the extreme values located in the tails of the distribution.
+Esse intervalo contém os 50% centrais das observações e é particularmente útil para descrever a variabilidade de um conjunto de dados de forma robusta a valores atípicos, pois ignora os valores extremos localizados nas caudas da distribuição.
 
-## Example 4
+## Exemplo 4
 
-Let’s consider a small dataset representing the monthly salaries of ten employees in a company:
+Consideremos um pequeno conjunto de dados que representa os salários mensais de dez funcionários de uma empresa:
 
-\(i\)| \(x_i\) (Salary in $)  
+\(i\)| \(x_i\) (Salário em R$)  
 ---|---  
-1| 2,200  
-2| 2,400  
-3| 2,600  
-4| 2,700  
-5| 2,800  
-6| 2,900  
-7| 3,100  
-8| 3,300  
-9| 3,400  
-10| 3,700  
+1| 2.200  
+2| 2.400  
+3| 2.600  
+4| 2.700  
+5| 2.800  
+6| 2.900  
+7| 3.100  
+8| 3.300  
+9| 3.400  
+10| 3.700  
   
-Since there are \(n = 10\) observations, we can compute the positions of the first and third quartiles as:
+Como há \(n = 10\) observações, podemos calcular as posições do primeiro e do terceiro quartis como:
 
-\[Q_1 = x_{0.25} = x_{(n+1)\times0.25} = x_{2.75} \] \[Q_3 = x_{0.75} = x_{(n+1)\times0.75} = x_{8.25} \]
+\[Q_1 = x_{0{,}25} = x_{(n+1)\times0{,}25} = x_{2{,}75} \] \[Q_3 = x_{0{,}75} = x_{(n+1)\times0{,}75} = x_{8{,}25} \]
 
-These positions correspond to fractional ranks, so we interpolate between the nearest observations.
+Essas posições correspondem a postos fracionários, então interpolamos entre as observações mais próximas.
 
-\(x_{2.75}\) lies between the 2nd and 3rd values:  
-\[x_{0.25} = 2400 + 0.75 \times (2600 - 2400) = 2400 + 150 = 2550 \]
+\(x_{2{,}75}\) fica entre o 2º e o 3º valores:  
+\[x_{0{,}25} = 2400 + 0{,}75 \times (2600 - 2400) = 2400 + 150 = 2550 \]
 
-\(x_{8.25}\) lies between the 8th and 9th values:  
-\[x_{0.75} = 3300 + 0.25 \times (3400 - 3300) = 3300 + 25 = 3325 \]
+\(x_{8{,}25}\) fica entre o 8º e o 9º valores:  
+\[x_{0{,}75} = 3300 + 0{,}25 \times (3400 - 3300) = 3300 + 25 = 3325 \]
 
-We now calculate the interquantile range between the third and the first quantile. We obtain:
+Calculamos agora o intervalo interquantílico entre o terceiro e o primeiro quantil. Obtemos:
 
-\[IQR = x_{0.75} - x_{0.25} = 3325 - 2550 = 775 \]
+\[IQR = x_{0{,}75} - x_{0{,}25} = 3325 - 2550 = 775 \]
 
-The interquantile range is 775 dollars.
+O intervalo interquantílico é de 775 reais.
 
-##### This means that the central 50% of the employees have salaries that fall within a range of 775 dollars.
+##### Isso significa que os 50% centrais dos funcionários têm salários que ficam dentro de um intervalo de 775 reais.

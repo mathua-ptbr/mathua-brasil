@@ -1,17 +1,17 @@
-# The Pareto distribution
+# A distribuição de Pareto
 
-A Pareto distribution describes a positive quantity whose tail decays as a power of the value, so a small share of cases can hold a large share of the total.
+Uma distribuição de Pareto descreve uma quantidade positiva cuja cauda decai como uma potência do valor, de modo que uma pequena parcela dos casos pode concentrar uma grande parcela do total.
 
-## The tail index
+## O índice de cauda
 
-The survival function is \(S(x) = (x_m/x)^\alpha\) for x at least the minimum \(x_m\), with tail index \(\alpha\). Small values of \(\alpha\) mean heavy tails. With \(x_m\) of 1000 and \(\alpha\) of 2, survival beyond 2000 is \((1/2)^2 = 0.25\), so a quarter of the cases exceed twice the minimum.
+A função de sobrevivência é \(S(x) = (x_m/x)^\alpha\) para x pelo menos o mínimo \(x_m\), com índice de cauda \(\alpha\). Valores pequenos de \(\alpha\) significam caudas pesadas. Com \(x_m\) de 1000 e \(\alpha\) de 2, a sobrevivência além de 2000 é \((1/2)^2 = 0,25\), então um quarto dos casos ultrapassa o dobro do mínimo.
 
-## The mean
+## A média
 
-The mean is \(\alpha x_m/(\alpha-1)\); it exists only when \(\alpha\) exceeds 1. With \(\alpha\) of 2 and \(x_m\) of 1000 the mean is 2000, twice the minimum. As \(\alpha\) approaches 1 the mean grows without bound; at or below 1 there is no finite mean at all. Near that boundary the sample mean wanders without settling.
+A média é \(\alpha x_m/(\alpha-1)\); ela existe apenas quando \(\alpha\) é maior que 1. Com \(\alpha\) de 2 e \(x_m\) de 1000, a média é 2000, o dobro do mínimo. À medida que \(\alpha\) se aproxima de 1, a média cresce sem limite; em 1 ou abaixo de 1 não há média finita alguma. Perto dessa fronteira, a média amostral vagueia sem se estabilizar.
 
-## A worked example
+## Um exemplo resolvido
 
-Suppose incomes above 20,000 follow a Pareto tail with \(\alpha=1.5\). The mean of the tail is \(1.5 \times 20000/0.5 = 60000\). The share held by those above 80,000 is \(4^{1-1.5} = 4^{-0.5} = 0.5\), so half of the tail's income sits with the top quarter.
+Suponha que rendas acima de 20.000 sigam uma cauda de Pareto com \(\alpha=1,5\). A média da cauda é \(1,5 \times 20000/0,5 = 60000\). A parcela detida por aqueles acima de 80.000 é \(4^{1-1,5} = 4^{-0,5} = 0,5\), então metade da renda da cauda está com o quarto superior.
 
-A power-law tail is a statement about relative proportions; it stays true when the units change.
+Uma cauda de lei de potência é uma afirmação sobre proporções relativas; ela permanece verdadeira quando as unidades mudam.

@@ -1,17 +1,17 @@
-# The Mann-Whitney U test
+# O teste U de Mann-Whitney
 
-The Mann-Whitney U test compares two independent groups using ranks.
+O teste U de Mann-Whitney compara dois grupos independentes usando postos.
 
-## Rank the pooled sample
+## Ordenar a amostra combinada
 
-Combine the two groups and rank all observations. Ties receive average ranks. Keep the group labels so the ranks can be split back.
+Combine os dois grupos e atribua postos a todas as observações. Empates recebem postos médios. Mantenha os rótulos dos grupos para que os postos possam ser separados novamente.
 
-## Compute U
+## Calcular U
 
-Sum the ranks in group one and subtract the minimum possible sum. The result is U1. The complementary value U2 is the total number of pairs minus U1.
+Some os postos do grupo um e subtraia a soma mínima possível. O resultado é U1. O valor complementar U2 é o número total de pares menos U1.
 
-## Read the test conclusion
+## Ler a conclusão do teste
 
-Compare the smaller U with a table or a normal approximation. A small U suggests the groups differ in location. The test is distribution-free under the null hypothesis.
+Compare o menor U com uma tabela ou com uma aproximação pela normal. Um U pequeno sugere que os grupos diferem em localização. O teste é livre de distribuição sob a hipótese nula.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

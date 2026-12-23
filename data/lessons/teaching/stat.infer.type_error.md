@@ -1,17 +1,17 @@
-# Type I and II Errors and Power
+# Erros de tipo I e II e poder estatístico
 
-**Two errors:** A Type I error rejects a true null (a false alarm, rate $\alpha$); a Type II error fails to reject a false null (a missed detection, rate $\beta$). Power is $1 - \beta$, the chance of detecting a real effect.
+**Dois erros:** Um erro de tipo I rejeita uma hipótese nula verdadeira (um alarme falso, taxa $\alpha$); um erro de tipo II não rejeita uma hipótese nula falsa (uma detecção perdida, taxa $\beta$). O poder estatístico é $1 - \beta$, a chance de detectar um efeito real.
 
-## Two ways to be wrong
+## Duas maneiras de errar
 
-The four outcomes form a table: a true null is either kept correctly or rejected wrongly, and a false null is either detected or missed. Lowering alpha shrinks the false-alarm region, but with a fixed sample it also enlarges the missed-detection region, because the rejection threshold moves.
+Os quatro resultados formam uma tabela: uma hipótese nula verdadeira é mantida corretamente ou rejeitada erroneamente, e uma hipótese nula falsa é detectada ou não. Reduzir o alfa diminui a região de alarme falso, mas, com uma amostra fixa, também amplia a região de detecção perdida, porque o limiar de rejeição se desloca.
 
-## Worked: the trade in one table
+## Resolvido: a troca em uma tabela
 
-1. Test at alpha = 0.05: 5 percent of true nulls are rejected, and a real effect is detected with whatever power the design provides.
-2. Tighten to alpha = 0.01: false alarms fall to 1 percent, but the critical value moves outward and power drops.
-3. Increase the sample size: the standard error shrinks, so power rises without raising alpha.
+1. Teste com alfa = 0,05: 5 por cento das hipóteses nulas verdadeiras são rejeitadas, e um efeito real é detectado com o poder estatístico que o delineamento proporciona.
+2. Aperte para alfa = 0,01: os alarmes falsos caem para 1 por cento, mas o valor crítico se desloca para fora e o poder estatístico diminui.
+3. Aumente o tamanho da amostra: o erro padrão diminui, então o poder estatístico aumenta sem elevar o alfa.
 
-## Power and sample size
+## Poder estatístico e tamanho da amostra
 
-Power depends on the effect size, the variance, the sample size and alpha. The usual way to raise it is to collect more data, which shrinks the standard error and separates the true effect from noise. Power is worth computing before an experiment: an underpowered study can miss a real effect and still look perfectly valid.
+O poder estatístico depende do tamanho de efeito, da variância, do tamanho da amostra e do alfa. A maneira usual de aumentá-lo é coletar mais dados, o que reduz o erro padrão e separa o efeito real do ruído. Vale a pena calcular o poder estatístico antes de um experimento: um estudo com poder insuficiente pode não detectar um efeito real e ainda assim parecer perfeitamente válido.

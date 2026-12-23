@@ -1,29 +1,29 @@
 [
   {
-    "label": "Resample a statistic",
-    "section": "Resample a statistic",
+    "label": "Reamostrar uma estatística",
+    "section": "Reamostrar uma estatística",
     "subgoals": [
-      "State the governing relation for bootstrap confidence intervals",
-      "Identify the quantities in the resample a statistic step",
-      "Carry out the resample a statistic computation"
+      "Enunciar a relação que rege os intervalos de confiança por bootstrap",
+      "Identificar as quantidades na etapa de reamostrar uma estatística",
+      "Executar o cálculo de reamostrar uma estatística"
     ]
   },
   {
-    "label": "Build a percentile interval",
-    "section": "Build a percentile interval",
+    "label": "Construir um intervalo percentílico",
+    "section": "Construir um intervalo percentílico",
     "subgoals": [
-      "State the governing relation for bootstrap confidence intervals",
-      "Identify the quantities in the build a percentile interval step",
-      "Carry out the build a percentile interval computation"
+      "Enunciar a relação que rege os intervalos de confiança por bootstrap",
+      "Identificar as quantidades na etapa de construir um intervalo percentílico",
+      "Executar o cálculo de construir um intervalo percentílico"
     ]
   },
   {
-    "label": "Estimate the standard error",
-    "section": "Estimate the standard error",
+    "label": "Estimar o erro padrão",
+    "section": "Estimar o erro padrão",
     "subgoals": [
-      "State the governing relation for bootstrap confidence intervals",
-      "Identify the quantities in the estimate the standard error step",
-      "Carry out the estimate the standard error computation"
+      "Enunciar a relação que rege os intervalos de confiança por bootstrap",
+      "Identificar as quantidades na etapa de estimar o erro padrão",
+      "Executar o cálculo de estimar o erro padrão"
     ]
   }
 ]

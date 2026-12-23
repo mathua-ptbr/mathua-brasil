@@ -1,22 +1,22 @@
-> Content sourced from [Algebrica](https://algebrica.org/normal-distribution/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/normal-distribution/), CC BY-NC 4.0
 
-## Definition of the normal distribution
+## Definição da distribuição normal
 
-The **normal distribution** , also known as the Gaussian distribution, is one of the most important continuous probability distributions in both probability and statistics. It plays a central role in modeling real-world phenomena where values tend to cluster around a mean, following a characteristic bell-shaped curve. Mathematically, the normal distribution is defined by two parameters: the [mean](<../introduction-to-the-mean/>) \( \mu \), which determines the center of the distribution, and the [standard deviation](<../variance/>) \( \sigma \), which controls its spread. It is usually denoted as:
+A **distribuição normal**, também conhecida como distribuição gaussiana, é uma das distribuições de probabilidade contínuas mais importantes tanto na probabilidade quanto na estatística. Ela desempenha um papel central na modelagem de fenômenos do mundo real em que os valores tendem a se concentrar em torno de uma média, seguindo uma característica curva em forma de sino. Matematicamente, a distribuição normal é definida por dois parâmetros: a [média](<../introduction-to-the-mean/>) \( \mu \), que determina o centro da distribuição, e o [desvio padrão](<../variance/>) \( \sigma \), que controla sua dispersão. Costuma ser denotada como:
 
 \[\mathcal{N}(x; \mu, \sigma) \]
 
-As previously introduced, the normal distribution has a distinctive bell-shaped form and follows a set of well-defined mathematical properties that make it unique among continuous probability distributions.
+Como apresentado anteriormente, a distribuição normal tem uma forma distinta em sino e segue um conjunto de propriedades matemáticas bem definidas que a tornam única entre as distribuições de probabilidade contínuas.
 
 ![](/diagrams/algebrica/normal-distribution-1.png)
 
-  * The total area under the curve equals 1. This means that the integral of its probability density function over the entire real line, from \( -\infty \) to \( +\infty \), is equal to 1.
-  * The curve is symmetric around the mean \( \mu \). In other words, it looks the same on both sides of the mean, with half of the total probability lying to the left and the other half to the right.
-  * The curve has two [inflection points](<../maximum-minimum-and-inflection-points/>), located at \( x = \mu + \sigma \) and \( x = \mu - \sigma \). At these points, the curvature of the graph [changes sign](<../sign-analysis-in-inequalities/>), marking the transition between the concave and convex regions of the distribution.
-  * The curve is asymptotic to the x-axis for values of \( x \) that move farther away from the mean.
+  * A área total sob a curva é igual a 1. Isso significa que a integral de sua função densidade de probabilidade sobre toda a reta real, de \( -\infty \) a \( +\infty \), é igual a 1.
+  * A curva é simétrica em relação à média \( \mu \). Em outras palavras, ela é igual nos dois lados da média, com metade da probabilidade total à esquerda e a outra metade à direita.
+  * A curva tem dois [pontos de inflexão](<../maximum-minimum-and-inflection-points/>), localizados em \( x = \mu + \sigma \) e \( x = \mu - \sigma \). Nesses pontos, a curvatura do gráfico [muda de sinal](<../sign-analysis-in-inequalities/>), marcando a transição entre as regiões côncava e convexa da distribuição.
+  * A curva é assintótica ao eixo x para valores de \( x \) que se afastam cada vez mais da média.
 
 
-## Key features
+## Características principais
 
   * \[\text{1. } \quad \mathcal{N}(x; \mu, \sigma) = \frac{1}{\sigma \sqrt{2\pi}} \exp\\!\left( -\,\frac{(x - \mu)^{2}}{2\sigma^{2}} \right) \]
 
@@ -27,90 +27,90 @@ As previously introduced, the normal distribution has a distinctive bell-shaped 
   * \[\text{4. } \quad \sigma = \sigma \]
 
 
-##### Each expression highlights a key property of the normal distribution, showing how its bell shape is fully determined by the mean \(\mu\) and the standard deviation \(\sigma\), which control its center and spread.
+##### Cada expressão destaca uma propriedade fundamental da distribuição normal, mostrando como sua forma em sino é totalmente determinada pela média \(\mu\) e pelo desvio padrão \(\sigma\), que controlam seu centro e sua dispersão.
 
-## Probability density function of the normal distribution
+## Função densidade de probabilidade da distribuição normal
 
-The random variable \( X \) that follows a normal distribution is known as a normal random variable. It represents a [continuous random variable](<../continuous-random-variables/>) whose probabilities are described by the normal probability density [function](<../functions>), defined as:
+A variável aleatória \( X \) que segue uma distribuição normal é conhecida como variável aleatória normal. Ela representa uma [variável aleatória contínua](<../continuous-random-variables/>) cujas probabilidades são descritas pela [função](<../functions>) densidade de probabilidade normal, definida como:
 
 \[\mathcal{N}(x; \mu, \sigma) = \frac{1}{\sqrt{2\pi} \,\sigma} \, e^{-\frac{1}{2\sigma^2}(x - \mu)^2} \]
 
 \[-\infty < x < +\infty\]
 
-This function describes how probability is distributed over the possible values of the continuous random variable \( X \), depending on the mean \( \mu \) and the standard deviation \( \sigma \). To explore in greater depth the concepts of the mean (or expected value), variance, and standard deviation of a random variable ([discrete](<../discrete-random-variables/>) or [continuous](<continuous-random-variables/>)), refer to the following related topics:
+Essa função descreve como a probabilidade se distribui sobre os possíveis valores da variável aleatória contínua \( X \), dependendo da média \( \mu \) e do desvio padrão \( \sigma \). Para explorar com maior profundidade os conceitos de média (ou valor esperado), variância e desvio padrão de uma variável aleatória ([discreta](<../discrete-random-variables/>) ou [contínua](<continuous-random-variables/>)), consulte os tópicos relacionados a seguir:
 
-  * 1.3k [Mean or Expected Value of a Random Variable](https://algebrica.org/mean-or-expected-value-of-a-random-variable/)
-  * 1.1k [Variance and Covariance of a Random Variable](https://algebrica.org/variance-and-covariance-of-a-random-variable/)
+  * 1,3k [Média ou valor esperado de uma variável aleatória](https://algebrica.org/mean-or-expected-value-of-a-random-variable/)
+  * 1,1k [Variância e covariância de uma variável aleatória](https://algebrica.org/variance-and-covariance-of-a-random-variable/)
 
 
-As discussed above, the integral of the normal density function over the entire real line, from \( -\infty \) to \( +\infty \), is equal to 1:
+Como discutido acima, a integral da função densidade normal sobre toda a reta real, de \( -\infty \) a \( +\infty \), é igual a 1:
 
 \[\frac{1}{\sqrt{2\pi}\,\sigma} \, \int_{-\infty}^{+\infty} e^{-\frac{1}{2\sigma^2}(x - \mu)^2} \, dx = 1 \]
 
-From the integral it follows that, if we want to compute the area under the curve between two points \( x_0 \) and \( x_1 \), we must evaluate the [definite integral](<../definite-integrals/>) of the normal density function within that [interval](<../intervals/>).
+Da integral segue que, se quisermos calcular a área sob a curva entre dois pontos \( x_0 \) e \( x_1 \), devemos calcular a [integral definida](<../definite-integrals/>) da função densidade normal dentro desse [intervalo](<../intervals/>).
 
 ![](/diagrams/algebrica/normal-distribution-2.png)
 
-It follows intuitively that the shaded area under the curve represents the probability that the random variable \( X \) assumes a value within the interval \([x_0, x_1]\). In other words, the integral of the normal density function over this range quantifies the likelihood of observing \( X \) between those two limits. Formally, the probability that the random variable \( X \) takes a value between \( x_0 \) and \( x_1 \) is given by:
+Segue intuitivamente que a área sombreada sob a curva representa a probabilidade de a variável aleatória \( X \) assumir um valor dentro do intervalo \([x_0, x_1]\). Em outras palavras, a integral da função densidade normal nesse intervalo quantifica a probabilidade de observar \( X \) entre esses dois limites. Formalmente, a probabilidade de a variável aleatória \( X \) assumir um valor entre \( x_0 \) e \( x_1 \) é dada por:
 
 \[\begin{align} P(x_0 < X < x_1) &= \int_{x_0}^{x_1} n(x; \mu, \sigma)\,dx \\\\[6pt] &= \frac{1}{\sqrt{2\pi}\,\sigma} \int_{x_0}^{x_1} e^{-\frac{1}{2\sigma^2}(x - \mu)^2}\,dx \end{align} \]
 
-## Standard normal distribution
+## Distribuição normal padrão
 
-To make probability calculations easier and more general, the normal distribution is often rewritten in a standardized form. In this process, the original variable \( X \) is transformed into a new variable \( Z \), defined as:
+Para tornar os cálculos de probabilidade mais fáceis e mais gerais, a distribuição normal é frequentemente reescrita em uma forma padronizada. Nesse processo, a variável original \( X \) é transformada em uma nova variável \( Z \), definida como:
 
 \[Z = \frac{X - \mu}{\sigma} \]
 
-This new variable \( Z \) follows what is called the **standard normal distribution** , a special case where the mean is 0 and the standard deviation is 1. By standardizing, we can work with a single universal curve and use [the standard normal Z table](<../standard-normal-z-table/>) to find probabilities, instead of computing the integral for each specific distribution. In practice, every normal distribution can be converted into the standard one, making comparisons and calculations much simpler.
+Essa nova variável \( Z \) segue o que se chama de **distribuição normal padrão**, um caso especial em que a média é 0 e o desvio padrão é 1. Ao padronizar, podemos trabalhar com uma única curva universal e usar [a tabela Z da normal padrão](<../standard-normal-z-table/>) para encontrar probabilidades, em vez de calcular a integral para cada distribuição específica. Na prática, toda distribuição normal pode ser convertida na padrão, tornando as comparações e os cálculos muito mais simples.
 
-##### The values reported in Z-tables represent the cumulative area under the standard normal curve to the left of a given \( Z \) value.
+##### Os valores apresentados nas tabelas Z representam a área acumulada sob a curva normal padrão à esquerda de um dado valor \( Z \).
 
 
-Let us reconsider the case of the probability defined over a generic interval \([x_0, x_1]\). It can be expressed as:
+Vamos reconsiderar o caso da probabilidade definida sobre um intervalo genérico \([x_0, x_1]\). Ela pode ser expressa como:
 
 \[\begin{align} P(x_0 < X < x_1) &= \frac{1}{\sqrt{2\pi}\,\sigma} \int_{x_0}^{x_1} e^{-\frac{1}{2\sigma^2}(x - \mu)^2}\,dx \end{align} \]
 
-If we transform the variable \( X \) into its standardized form, the interval \( P(x_0 < X < x_1) \) can be rewritten in terms of the standard variable \( Z \) as:
+Se transformarmos a variável \( X \) em sua forma padronizada, o intervalo \( P(x_0 < X < x_1) \) pode ser reescrito em termos da variável padrão \( Z \) como:
 
 \[P(x_0 < X < x_1) = P\left( \frac{x_0 - \mu}{\sigma} < Z < \frac{x_1 - \mu}{\sigma} \right) \]
 
-where the variable \( X \) has been replaced by its standardized form \( Z \), and the limits \( x_0 \) and \( x_1 \) have been replaced by their corresponding standardized values. This transformation allows us to express the probability in the standard normal framework, where \( Z \) follows a distribution with mean 0 and standard deviation 1. Starting from the general form of the probability over an interval \([x_0, x_1]\) we have:
+em que a variável \( X \) foi substituída por sua forma padronizada \( Z \), e os limites \( x_0 \) e \( x_1 \) foram substituídos por seus valores padronizados correspondentes. Essa transformação nos permite expressar a probabilidade no contexto da normal padrão, em que \( Z \) segue uma distribuição com média 0 e desvio padrão 1. Partindo da forma geral da probabilidade sobre um intervalo \([x_0, x_1]\), temos:
 
 \[\begin{align} P(x_0 < X < x_1) &= \frac{1}{\sqrt{2\pi}\,\sigma} \int_{x_0}^{x_1} e^{-\frac{1}{2\sigma^2}(x - \mu)^2}\,dx\\\\[6pt] &=\frac{1}{\sqrt{2\pi}\,\sigma} \int_{z_0}^{z_1} e^{-\frac{1}{2}(z)^2}\,dx = P(z_0 < Z < z_1) \end{align} \]
 
-This formulation highlights how the process of standardization provides a direct link between any normal distribution and the standard normal curve, enabling probabilities to be determined through universal reference values of \( Z \).
+Essa formulação destaca como o processo de padronização fornece uma ligação direta entre qualquer distribuição normal e a curva normal padrão, permitindo que as probabilidades sejam determinadas por meio de valores de referência universais de \( Z \).
 
-## Three-sigma rule
+## Regra dos três sigmas
 
-In a normal distribution, probabilities are symmetrically arranged around the mean.  
-There exists a fundamental relationship between these probabilities and their distance from the mean, known as the 68–95–99.7 rule or three-sigma rule, which describes how most of the probability mass is concentrated near the center of the distribution.
+Em uma distribuição normal, as probabilidades estão dispostas simetricamente em torno da média.  
+Existe uma relação fundamental entre essas probabilidades e sua distância da média, conhecida como regra 68–95–99,7 ou regra dos três sigmas, que descreve como a maior parte da massa de probabilidade se concentra próxima ao centro da distribuição.
 
 ![](/diagrams/algebrica/normal-distribution-3.png)
 
-  * Approximately 68% of all values fall within one standard deviation of the mean, with about 34.1% on each side.
-  * Expanding the range to two standard deviations includes roughly 95% of the data
-  * Expanding the range to three standard deviations cover about 99.7% of all possible values.
+  * Aproximadamente 68% de todos os valores ficam dentro de um desvio padrão da média, com cerca de 34,1% de cada lado.
+  * Ampliando o intervalo para dois desvios padrão, incluem-se aproximadamente 95% dos dados
+  * Ampliando o intervalo para três desvios padrão, cobrem-se cerca de 99,7% de todos os valores possíveis.
 
 
-## Central limit theorem
+## Teorema central do limite
 
-Let \( X_1, X_2, \dots, X_n \) be a sequence of independent and identically distributed random variables, each having an expected value \( E[X_i] = \mu \) and a finite variance \( \mathrm{Var}(X_i) = \sigma^2 > 0 \). We define their sample mean as:
+Sejam \( X_1, X_2, \dots, X_n \) uma sequência de variáveis aleatórias independentes e identicamente distribuídas, cada uma com valor esperado \( E[X_i] = \mu \) e variância finita \( \mathrm{Var}(X_i) = \sigma^2 > 0 \). Definimos sua média amostral como:
 
 \[\bar{X}_{n} = \frac{1}{n} \sum_{i=1}^{n} X_i \]
 
-As the number of observations \( n \) grows larger, the distribution of the standardized variable \(Z\)
+À medida que o número de observações \( n \) cresce, a distribuição da variável padronizada \(Z\)
 
 \[Z = \frac{\bar{X}_n - \mu}{\sigma / \sqrt{n}} \]
 
-gradually approaches the standard normal distribution in law, according to the relation:
+aproxima-se gradualmente da distribuição normal padrão em lei, de acordo com a relação:
 
 \[\frac{\bar{X}_n - \mu}{\sigma / \sqrt{n}} \xrightarrow{d} \mathcal{N}(x; 0,1) \quad \text{as } n \to \infty \]
 
-In other words, regardless of the original distribution of the random variables the distribution of their mean tends to become approximately normal as the sample size increases. This result explains why the normal distribution appears so frequently in statistics: it acts as a limiting model for the behavior of averages when the number of observations is sufficiently large.
+Em outras palavras, independentemente da distribuição original das variáveis aleatórias, a distribuição de sua média tende a se tornar aproximadamente normal à medida que o tamanho da amostra aumenta. Esse resultado explica por que a distribuição normal aparece com tanta frequência na estatística: ela atua como um modelo limite para o comportamento das médias quando o número de observações é suficientemente grande.
 
-##### The notation \( \xrightarrow{d} \) denotes “convergence in distribution”, meaning that the probability distribution of the standardized variable gradually approaches the standard normal distribution as \( n \) increases.
+##### A notação \( \xrightarrow{d} \) denota “convergência em distribuição”, significando que a distribuição de probabilidade da variável padronizada se aproxima gradualmente da distribuição normal padrão à medida que \( n \) aumenta.
 
-## Selected references
+## Referências selecionadas
 
   * **L. Wasserman**. [All of Statistics (free PDF draft)](https://www.stat.cmu.edu/~larry/all-of-statistics/)
 

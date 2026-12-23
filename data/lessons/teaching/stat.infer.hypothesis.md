@@ -1,17 +1,17 @@
-# Hypothesis Tests
+# Testes de hipóteses
 
-**Hypothesis test:** A procedure that starts with a null hypothesis $H_0$ (a default value or no effect) and an alternative $H_1$, then asks whether the data are compatible with $H_0$. The significance level $\alpha$ is fixed before the data arrive and caps the chance of rejecting a true null.
+**Teste de hipóteses:** Um procedimento que parte de uma hipótese nula $H_0$ (um valor padrão ou ausência de efeito) e de uma hipótese alternativa $H_1$, e então pergunta se os dados são compatíveis com $H_0$. O nível de significância $\alpha$ é fixado antes de os dados chegarem e limita a chance de rejeitar uma hipótese nula verdadeira.
 
-## Two claims, one decision
+## Duas afirmações, uma decisão
 
-The null is the baseline that the test tries to discredit; the alternative is what replaces it if the evidence is strong enough. A one-sided alternative puts the whole rejection region in one tail, while a two-sided alternative splits it between both. The choice belongs to the question, not to the data.
+A hipótese nula é a referência que o teste tenta desacreditar; a alternativa é o que a substitui se as evidências forem suficientemente fortes. Uma alternativa unilateral coloca toda a região de rejeição em uma cauda, enquanto uma alternativa bilateral a divide entre as duas. A escolha pertence à pergunta, não aos dados.
 
-## Worked: writing the hypotheses
+## Resolvido: escrevendo as hipóteses
 
-1. A factory claims bags weigh 500 grams. A sample average far below 500 is the concern.
-2. The null is $\mu = 500$; the alternative is $\mu < 500$, a one-sided test.
-3. If either overfilling or underfilling mattered, the alternative would be $\mu \ne 500$ and the test two-sided.
+1. Uma fábrica afirma que os pacotes pesam 500 gramas. Uma média amostral muito abaixo de 500 é a preocupação.
+2. A hipótese nula é $\mu = 500$; a alternativa é $\mu < 500$, um teste unilateral.
+3. Se tanto o excesso quanto a falta de preenchimento importassem, a alternativa seria $\mu \ne 500$ e o teste seria bilateral.
 
-## Significance is a rule fixed in advance
+## A significância é uma regra fixada de antemão
 
-Alpha is the maximum false-alarm rate the analyst is willing to accept, commonly 0.05. Fixing it before looking at the data prevents moving the goalposts after the result. The test then rejects $H_0$ exactly when the p-value falls below alpha, and "fail to reject" never means that $H_0$ has been proved.
+O alfa é a taxa máxima de falso alarme que o analista está disposto a aceitar, comumente 0,05. Fixá-lo antes de olhar os dados evita mudar as regras do jogo depois do resultado. O teste então rejeita $H_0$ exatamente quando o valor-p fica abaixo de alfa, e "não rejeitar" nunca significa que $H_0$ foi provada.

@@ -1,17 +1,17 @@
-# The trimmed mean
+# A média aparada
 
-A trimmed mean discards a fixed share of the largest and smallest observations before averaging what remains, so a few extreme values cannot drag the average far.
+Uma média aparada descarta uma fração fixa das maiores e das menores observações antes de calcular a média do que resta, de modo que alguns valores extremos não consigam deslocar muito a média.
 
-## Why trim
+## Por que aparar
 
-An ordinary mean gives every observation the same leverage, so one outlier can move it a long way. Nine measurements near 20 with a single reading of 900 have a mean of 108, while the median is 20. A trimmed mean sits between the two, keeping more information than the median because it averages the values near the centre.
+Uma média comum dá a cada observação a mesma influência, então um valor atípico pode deslocá-la bastante. Nove medições próximas de 20 com uma única leitura de 900 têm média 108, enquanto a mediana é 20. Uma média aparada fica entre as duas, preservando mais informação do que a mediana porque calcula a média dos valores próximos do centro.
 
-## Removing the extremes
+## Removendo os extremos
 
-A 10 percent trimmed mean removes the same count from both ends, not 10 percent of each tail independently. With 20 ordered values, 10 percent is 2 values, so drop the smallest 2 and the largest 2 and average the remaining 16. With 25 values the calculation gives 2.5, which must be rounded; the rounding rule changes the answer.
+Uma média aparada de 10 por cento remove a mesma quantidade das duas pontas, e não 10 por cento de cada extremidade independentemente. Com 20 valores ordenados, 10 por cento é 2 valores, então descartamos os 2 menores e os 2 maiores e calculamos a média dos 16 restantes. Com 25 valores, o cálculo dá 2,5, que precisa ser arredondado; a regra de arredondamento altera a resposta.
 
-## The trimmed average
+## Cálculo da média aparada
 
-Take the ordered values 4, 8, 9, 11, 12, 13, 15 and 60. Dropping the smallest and the largest leaves 8, 9, 11, 12, 13 and 15, whose sum is 68 and whose mean is \(68/6 = 11.33\). The untrimmed mean is \(132/8 = 16.5\), pulled upward by the 60, so reporting both states how much the extreme value mattered.
+Tome os valores ordenados 4, 8, 9, 11, 12, 13, 15 e 60. Descartando o menor e o maior, restam 8, 9, 11, 12, 13 e 15, cuja soma é 68 e cuja média é \(68/6 = 11,33\). A média sem aparar é \(132/8 = 16,5\), puxada para cima pelo 60, então apresentar as duas mostra o quanto o valor extremo importou.
 
-Trimming is a decision about which data to ignore, so the share trimmed belongs in the report rather than in a footnote.
+Aparar é uma decisão sobre quais dados ignorar, então a fração aparada deve constar no relatório, e não em uma nota de rodapé.

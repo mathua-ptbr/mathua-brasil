@@ -1,17 +1,17 @@
-# Information criteria for model selection
+# Critérios de informação para seleção de modelos
 
-Information criteria compare models by balancing fit against complexity.
+Os critérios de informação comparam modelos equilibrando o ajuste com a complexidade.
 
-## Compute AIC
+## Calcular o AIC
 
-AIC is twice the negative log-likelihood plus twice the number of parameters. A smaller AIC is better. The penalty discourages an unnecessarily large model.
+O AIC é duas vezes o negativo da log-verossimilhança mais duas vezes o número de parâmetros. Um AIC menor é melhor. A penalidade desencoraja um modelo desnecessariamente grande.
 
-## Compute BIC
+## Calcular o BIC
 
-BIC uses the same fit term but a penalty of log n times the number of parameters. It penalises complexity more strongly for large samples. The model with the smaller BIC is preferred.
+O BIC usa o mesmo termo de ajuste, mas com uma penalidade de log n vezes o número de parâmetros. Ele penaliza a complexidade com mais força em amostras grandes. O modelo com o menor BIC é preferido.
 
-## Compare two models
+## Comparar dois modelos
 
-Compare the criteria on the same data and the same response. A difference of a few points is weak evidence. The comparison is relative, not an absolute goodness-of-fit test.
+Compare os critérios sobre os mesmos dados e a mesma variável resposta. Uma diferença de alguns pontos é evidência fraca. A comparação é relativa, não um teste absoluto de qualidade de ajuste.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

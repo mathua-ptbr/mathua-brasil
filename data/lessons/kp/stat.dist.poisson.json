@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to the Poisson distribution",
-    "section": "Introduction to the Poisson distribution",
+    "label": "Introdução à distribuição de Poisson",
+    "section": "Introdução à distribuição de Poisson",
     "subgoals": [
-      "Count events x in a fixed interval",
-      "Plug lambda and x into e^-lambda*lambda^x/x!",
-      "Fix lambda > 0 as the mean rate"
+      "Contar eventos x em um intervalo fixo",
+      "Substituir lambda e x em e^-lambda*lambda^x/x!",
+      "Fixar lambda > 0 como a taxa média"
     ]
   },
   {
-    "label": "The Poisson process",
-    "section": "The Poisson process",
+    "label": "O processo de Poisson",
+    "section": "O processo de Poisson",
     "subgoals": [
-      "Rule out simultaneous events",
-      "Hold the rate lambda constant over time",
-      "Scale lambda*t for intervals of length t"
+      "Descartar eventos simultâneos",
+      "Manter a taxa lambda constante ao longo do tempo",
+      "Escalar lambda*t para intervalos de comprimento t"
     ]
   },
   {
-    "label": "Key features",
-    "section": "Key features",
+    "label": "Características principais",
+    "section": "Características principais",
     "subgoals": [
-      "Write P(X=x) = lambda^x*e^-lambda/x!",
-      "Read mu = lambda and sigma^2 = lambda off the rate",
-      "Root lambda into sigma = sqrt(lambda)"
+      "Escrever P(X=x) = lambda^x*e^-lambda/x!",
+      "Ler mu = lambda e sigma^2 = lambda a partir da taxa",
+      "Relacionar lambda com sigma = sqrt(lambda)"
     ]
   }
 ]

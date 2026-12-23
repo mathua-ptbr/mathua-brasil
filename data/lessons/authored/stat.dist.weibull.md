@@ -1,17 +1,17 @@
-# Weibull lifetime distributions
+# Distribuições de tempo de vida de Weibull
 
-A Weibull distribution models a positive lifetime with a scale parameter and a shape parameter, giving a survival function that decays as a power of time.
+Uma distribuição de Weibull modela um tempo de vida positivo com um parâmetro de escala e um parâmetro de forma, fornecendo uma função de sobrevivência que decai como uma potência do tempo.
 
-## The survival function
+## A função de sobrevivência
 
-The survival function is \(S(t) = \exp(-(t/\lambda)^k)\), the probability that a unit survives past time t, with scale \(\lambda\) and shape k. At \(t=\lambda\) survival is \(e^{-1}\), about 0.368, whatever the shape. With \(\lambda=1000\) hours and \(k=2\), survival at 500 hours is \(\exp(-(0.5)^2) = \exp(-0.25)\), about 0.779, so more than three quarters of the units are still running at half the scale.
+A função de sobrevivência é \(S(t) = \exp(-(t/\lambda)^k)\), a probabilidade de uma unidade sobreviver além do tempo t, com escala \(\lambda\) e forma k. Em \(t=\lambda\) a sobrevivência é \(e^{-1}\), cerca de 0,368, qualquer que seja a forma. Com \(\lambda=1000\) horas e \(k=2\), a sobrevivência em 500 horas é \(\exp(-(0,5)^2) = \exp(-0,25)\), cerca de 0,779, então mais de três quartos das unidades ainda estão funcionando na metade da escala.
 
-## The shape parameter
+## O parâmetro de forma
 
-The shape decides which phase of life the hazard describes. For \(k=1\) the hazard is constant and the distribution is exponential. For \(k<1\) the hazard falls, which describes early failures that remove weak units. For \(k>2\) the hazard rises, the wear-out regime. At \(k=2\) the hazard grows in proportion to time, so at 2000 hours with \(\lambda=1000\) it is twice its value at 1000 hours.
+A forma decide qual fase da vida a taxa de falha descreve. Para \(k=1\) a taxa de falha é constante e a distribuição é exponencial. Para \(k<1\) a taxa de falha cai, o que descreve falhas precoces que removem as unidades fracas. Para \(k>2\) a taxa de falha sobe, o regime de desgaste. Em \(k=2\) a taxa de falha cresce em proporção ao tempo, então em 2000 horas com \(\lambda=1000\) ela é o dobro do seu valor em 1000 horas.
 
-## Reading a ratio
+## Lendo uma razão
 
-Dividing survival at two times removes the scale. The ratio \(S(2t)/S(t)\) equals \(\exp(-(2^k - 1)(t/\lambda)^k)\), so with \(k=2\) and \(t=\lambda\) the ratio is \(\exp(-3)\), about 0.0498. Survival therefore collapses across a single scale interval once t passes the scale, which is why a fitted shape well above 3 usually points at a wear-out mechanism rather than at random failure.
+Dividir a sobrevivência em dois tempos elimina a escala. A razão \(S(2t)/S(t)\) é igual a \(\exp(-(2^k - 1)(t/\lambda)^k)\), então com \(k=2\) e \(t=\lambda\) a razão é \(\exp(-3)\), cerca de 0,0498. A sobrevivência, portanto, desmorona ao longo de um único intervalo de escala assim que t ultrapassa a escala, e é por isso que uma forma ajustada bem acima de 3 geralmente aponta para um mecanismo de desgaste em vez de falha aleatória.
 
-The two parameters answer different questions; a fitted shape is usually the more informative of the two because it names the failure regime.
+Os dois parâmetros respondem a perguntas diferentes; uma forma ajustada costuma ser o mais informativo dos dois porque nomeia o regime de falha.

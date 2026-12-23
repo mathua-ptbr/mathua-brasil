@@ -1,17 +1,17 @@
-# Counting ordered arrangements
+# Contagem de arranjos ordenados
 
-A permutation counts arrangements of a chosen number of objects in which the order of those objects is part of the arrangement.
+Uma permutação conta arranjos de um número escolhido de objetos nos quais a ordem desses objetos faz parte do arranjo.
 
-## Order matters
+## A ordem importa
 
-Two selections are different permutations when they contain the same objects in a different order. Choosing a president and a vice president from 6 candidates gives 30 ordered pairs, while choosing two delegates gives 15 unordered pairs. The factor of 2 between them is the two orders of one pair.
+Duas seleções são permutações diferentes quando contêm os mesmos objetos em ordem diferente. Escolher um presidente e um vice-presidente entre 6 candidatos dá 30 pares ordenados, enquanto escolher dois delegados dá 15 pares não ordenados. O fator de 2 entre eles corresponde às duas ordens de um mesmo par.
 
-## The falling product
+## O produto decrescente
 
-The number of ways to fill r ordered positions from n objects is \(n(n-1)\cdots(n-r+1)\), a product of r descending factors. Each factor counts the choices left once the earlier positions are filled. For 8 runners and 3 medals the product is \(8 \times 7 \times 6 = 336\).
+O número de maneiras de preencher r posições ordenadas a partir de n objetos é \(n(n-1)\cdots(n-r+1)\), um produto de r fatores decrescentes. Cada fator conta as escolhas restantes depois que as posições anteriores são preenchidas. Para 8 corredores e 3 medalhas, o produto é \(8 \times 7 \times 6 = 336\).
 
-## A worked count
+## Uma contagem resolvida
 
-A club of 12 members elects a chair, a secretary and a treasurer. The chair has 12 choices, the secretary 11 and the treasurer 10, so there are \(12 \times 11 \times 10 = 1320\) outcomes. A committee of three with no titles would give \(1320/6 = 220\), because each committee has \(3! = 6\) assignments to the roles.
+Um clube de 12 membros elege um presidente, um secretário e um tesoureiro. O presidente tem 12 escolhas, o secretário 11 e o tesoureiro 10, então há \(12 \times 11 \times 10 = 1320\) resultados. Uma comissão de três sem cargos daria \(1320/6 = 220\), porque cada comissão tem \(3! = 6\) atribuições aos cargos.
 
-Counting ordered arrangements is mostly a matter of deciding, before multiplying, whether two arrangements that swap objects count once or twice. That decision fixes whether the count is a permutation or a combination.
+Contar arranjos ordenados é, em grande parte, decidir, antes de multiplicar, se dois arranjos que trocam objetos contam uma ou duas vezes. Essa decisão define se a contagem é uma permutação ou uma combinação.

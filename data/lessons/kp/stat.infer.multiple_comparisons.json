@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bonferroni correction",
-    "section": "Bonferroni correction",
+    "label": "Correção de Bonferroni",
+    "section": "Correção de Bonferroni",
     "subgoals": [
-      "State the governing relation for multiple comparisons and false discovery rate",
-      "Identify the quantities in the bonferroni correction step",
-      "Carry out the bonferroni correction computation"
+      "Enunciar a relação que rege as comparações múltiplas e a taxa de falsas descobertas",
+      "Identificar as quantidades na etapa da correção de Bonferroni",
+      "Realizar o cálculo da correção de Bonferroni"
     ]
   },
   {
-    "label": "Family-wise error",
-    "section": "Family-wise error",
+    "label": "Erro por família",
+    "section": "Erro por família",
     "subgoals": [
-      "State the governing relation for multiple comparisons and false discovery rate",
-      "Identify the quantities in the family-wise error step",
-      "Carry out the family-wise error computation"
+      "Enunciar a relação que rege as comparações múltiplas e a taxa de falsas descobertas",
+      "Identificar as quantidades na etapa do erro por família",
+      "Realizar o cálculo do erro por família"
     ]
   },
   {
     "label": "Benjamini-Hochberg",
     "section": "Benjamini-Hochberg",
     "subgoals": [
-      "State the governing relation for multiple comparisons and false discovery rate",
-      "Identify the quantities in the benjamini-hochberg step",
-      "Carry out the benjamini-hochberg computation"
+      "Enunciar a relação que rege as comparações múltiplas e a taxa de falsas descobertas",
+      "Identificar as quantidades na etapa de Benjamini-Hochberg",
+      "Realizar o cálculo de Benjamini-Hochberg"
     ]
   }
 ]

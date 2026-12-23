@@ -1,17 +1,17 @@
-# Poisson regression
+# Regressão de Poisson
 
-Poisson regression models a count with a log link. The mean count is the exponential of the linear predictor.
+A regressão de Poisson modela uma contagem com uma função de ligação logarítmica. A contagem média é a exponencial do preditor linear.
 
-## Apply the log link
+## Aplicar a ligação logarítmica
 
-The model says the log of the mean count is a linear function of the predictors. The mean is therefore the exponential of that linear function. The link keeps the mean positive.
+O modelo diz que o logaritmo da contagem média é uma função linear dos preditores. A média é, portanto, a exponencial dessa função linear. A ligação mantém a média positiva.
 
-## Compute a rate
+## Calcular uma taxa
 
-Exponentiate the linear predictor at the chosen covariate values. The result is the predicted rate. For an intercept-only model it is the exponential of the intercept.
+Exponencie o preditor linear nos valores escolhidos das covariáveis. O resultado é a taxa prevista. Para um modelo apenas com intercepto, é a exponencial do intercepto.
 
-## Interpret a coefficient
+## Interpretar um coeficiente
 
-A one-unit increase in a predictor multiplies the mean by the exponential of its coefficient. A coefficient of zero means no multiplicative effect. The interpretation is multiplicative, not additive.
+Um aumento de uma unidade em um preditor multiplica a média pela exponencial do seu coeficiente. Um coeficiente igual a zero significa nenhum efeito multiplicativo. A interpretação é multiplicativa, não aditiva.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de prática pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

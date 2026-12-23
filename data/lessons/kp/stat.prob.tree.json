@@ -1,29 +1,29 @@
 [
   {
-    "label": "Branches and paths",
-    "section": "Branches and paths",
+    "label": "Ramos e caminhos",
+    "section": "Ramos e caminhos",
     "subgoals": [
-      "Split the first stage into branches",
-      "Label each later branch conditionally",
-      "Update probabilities after each draw"
+      "Dividir a primeira etapa em ramos",
+      "Rotular cada ramo seguinte de forma condicional",
+      "Atualizar as probabilidades após cada retirada"
     ]
   },
   {
-    "label": "Multiplying along a path",
-    "section": "Multiplying along a path",
+    "label": "Multiplicar ao longo de um caminho",
+    "section": "Multiplicando ao longo de um caminho",
     "subgoals": [
-      "Find the product of branch probabilities",
-      "Read a path as one outcome",
-      "Compare paths that select the same pair"
+      "Encontrar o produto das probabilidades dos ramos",
+      "Ler um caminho como um único resultado",
+      "Comparar caminhos que selecionam o mesmo par"
     ]
   },
   {
-    "label": "Complementary paths",
-    "section": "Complementary paths",
+    "label": "Caminhos complementares",
+    "section": "Caminhos complementares",
     "subgoals": [
-      "Sum the leaf probabilities to 1",
-      "Use the complement path as a shortcut",
-      "Check the total against 1"
+      "Somar as probabilidades das folhas até 1",
+      "Usar o caminho complementar como atalho",
+      "Conferir o total em relação a 1"
     ]
   }
 ]

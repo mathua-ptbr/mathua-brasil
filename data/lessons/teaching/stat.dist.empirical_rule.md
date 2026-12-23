@@ -1,23 +1,23 @@
-# The empirical rule
+# A regra empírica
 
-For a roughly normal distribution, the empirical rule gives the share of observations within one, two and three standard deviations of the mean.
+Para uma distribuição aproximadamente normal, a regra empírica fornece a proporção de observações dentro de um, dois e três desvios padrão da média.
 
-## The 68-95-99.7 rule
+## A regra 68-95-99,7
 
-About 68 percent of observations lie within one standard deviation of the mean. About 95 percent lie within two standard deviations. About 99.7 percent lie within three.
+Cerca de 68 por cento das observações estão dentro de um desvio padrão da média. Cerca de 95 por cento estão dentro de dois desvios padrão. Cerca de 99,7 por cento estão dentro de três.
 
-The rule is a shorthand for the normal curve. It is not a theorem about every data set, and it works poorly for strongly skewed distributions.
+A regra é uma forma abreviada de descrever a curva normal. Não é um teorema sobre todo conjunto de dados e funciona mal para distribuições fortemente assimétricas.
 
-## Intervals from the mean
+## Intervalos a partir da média
 
-If the mean is $\mu$ and the standard deviation is $\sigma$, the two-standard-deviation interval is
+Se a média é $\mu$ e o desvio padrão é $\sigma$, o intervalo de dois desvios padrão é
 
 $$[\mu - 2\sigma,\ \mu + 2\sigma].$$
 
-A value outside that interval is unusual for a normal distribution, though not impossible. The interval describes the middle of the distribution, not a guarantee about every observation.
+Um valor fora desse intervalo é incomum para uma distribuição normal, embora não seja impossível. O intervalo descreve o centro da distribuição, não uma garantia sobre cada observação.
 
-## Applying the rule
+## Aplicando a regra
 
-In a normal sample of 1000 observations, about 680 should lie within one standard deviation and about 950 within two. These are expected counts, so the observed counts will vary.
+Em uma amostra normal de 1000 observações, cerca de 680 devem estar dentro de um desvio padrão e cerca de 950 dentro de dois. Essas são contagens esperadas, então as contagens observadas irão variar.
 
-Check the shape before using the rule. A histogram with a long tail or two peaks is not well described by a single normal curve.
+Verifique a forma antes de usar a regra. Um histograma com uma cauda longa ou dois picos não é bem descrito por uma única curva normal.

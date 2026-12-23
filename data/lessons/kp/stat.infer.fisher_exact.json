@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fixed margins",
-    "section": "Fixed margins",
+    "label": "Margens fixas",
+    "section": "Margens fixas",
     "subgoals": [
-      "Condition on both sets of totals",
-      "Show that one cell fixes the table",
-      "Name the null distribution"
+      "Condicionar aos dois conjuntos de totais",
+      "Mostrar que uma célula determina a tabela",
+      "Nomear a distribuição nula"
     ]
   },
   {
-    "label": "The range of a cell",
-    "section": "The range of a cell",
+    "label": "O intervalo de uma célula",
+    "section": "O intervalo de uma célula",
     "subgoals": [
-      "Compute the lower bound from the margins",
-      "Compute the upper bound from the margins",
-      "Reject values forcing a negative cell"
+      "Calcular o limite inferior a partir das margens",
+      "Calcular o limite superior a partir das margens",
+      "Rejeitar valores que forçam uma célula negativa"
     ]
   },
   {
-    "label": "Why it is exact",
-    "section": "Why it is exact",
+    "label": "Por que é exato",
+    "section": "Por que é exato",
     "subgoals": [
-      "Sum hypergeometric probabilities",
-      "Compute the probability of one table",
-      "Add the tables at least as extreme"
+      "Somar probabilidades hipergeométricas",
+      "Calcular a probabilidade de uma tabela",
+      "Somar as tabelas pelo menos tão extremas"
     ]
   }
 ]

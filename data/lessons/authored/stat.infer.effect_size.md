@@ -1,51 +1,51 @@
-# Effect size
+# Tamanho de efeito
 
-A p-value says whether an effect is detectable, but it does not say how large the effect is. A very small difference can be significant in a large sample, and a large difference can be missed in a small one. Effect size measures the magnitude on a scale that does not depend on the sample size, which is why it belongs beside every test result.
+Um valor-p diz se um efeito é detectável, mas não diz qual é o tamanho desse efeito. Uma diferença muito pequena pode ser significativa em uma amostra grande, e uma diferença grande pode passar despercebida em uma amostra pequena. O tamanho de efeito mede a magnitude em uma escala que não depende do tamanho da amostra, e é por isso que ele acompanha todo resultado de teste.
 
-## Standardized mean difference
+## Diferença de médias padronizada
 
-Cohen's d expresses the distance between two means in standard deviation units:
+O d de Cohen expressa a distância entre duas médias em unidades de desvio padrão:
 
 \[
 d = \frac{\bar{x} - \mu}{s}
 \]
 
-for a one-sample comparison, and
+para uma comparação de uma amostra, e
 
 \[
-d = \frac{\bar{x}_1 - \bar{x}_2}{s_{\text{pooled}}}
+d = \frac{\bar{x}_1 - \bar{x}_2}{s_{\text{agrupado}}}
 \]
 
-for two groups. The denominator makes the result unitless, so a d of 0.5 means the means differ by half a standard deviation whether the measurement is in seconds or in kilograms.
+para dois grupos. O denominador torna o resultado adimensional, de modo que um d de 0,5 significa que as médias diferem em meio desvio padrão, seja a medida em segundos ou em quilogramas.
 
-The sign reports direction. A positive d means the first mean is larger, and a negative d means it is smaller. The magnitude reports size, and the usual rough labels are small near 0.2, medium near 0.5 and large near 0.8. Those labels are conventions from social science, not mathematical thresholds.
+O sinal indica a direção. Um d positivo significa que a primeira média é maior, e um d negativo significa que ela é menor. A magnitude indica o tamanho, e os rótulos aproximados usuais são pequeno perto de 0,2, médio perto de 0,5 e grande perto de 0,8. Esses rótulos são convenções das ciências sociais, não limiares matemáticos.
 
-A d of zero means the means coincide. It does not mean the groups are identical, because the distributions can still differ in spread or shape. Effect size summarizes one aspect of a difference, not every aspect.
+Um d igual a zero significa que as médias coincidem. Isso não significa que os grupos são idênticos, pois as distribuições ainda podem diferir em dispersão ou forma. O tamanho de efeito resume um aspecto de uma diferença, não todos os aspectos.
 
-## Recovering the mean difference
+## Recuperando a diferença de médias
 
-The formula can be rearranged to recover the original units:
+A fórmula pode ser rearranjada para recuperar as unidades originais:
 
 \[
 \bar{x} - \mu = d \, s.
 \]
 
-If a study reports d = 0.8 and a standard deviation of 5 points, the means differ by 4 points. That conversion is the first thing a reader should do, because the units are what a decision maker can act on. A standardized effect is comparable across studies, while the raw difference is what a policy or a treatment plan needs.
+Se um estudo reporta d = 0,8 e um desvio padrão de 5 pontos, as médias diferem em 4 pontos. Essa conversão é a primeira coisa que um leitor deve fazer, porque as unidades são aquilo sobre o que quem decide pode agir. Um efeito padronizado é comparável entre estudos, enquanto a diferença bruta é o que uma política ou um plano de tratamento precisa.
 
-The reverse direction also works. Given a raw mean difference and a standard deviation, dividing produces the standardized effect. That operation is how a meta-analysis puts studies with different scales on one axis.
+A direção inversa também funciona. Dada uma diferença de médias bruta e um desvio padrão, a divisão produz o efeito padronizado. É assim que uma meta-análise coloca estudos com escalas diferentes em um único eixo.
 
-The conversion assumes the standard deviation is the right yardstick for the comparison. For a skewed variable the standard deviation may not describe the spread well, and a different standardized measure may be preferable.
+A conversão pressupõe que o desvio padrão é a régua adequada para a comparação. Para uma variável assimétrica, o desvio padrão pode não descrever bem a dispersão, e uma medida padronizada diferente pode ser preferível.
 
-## Two-sample effect size
+## Tamanho de efeito para duas amostras
 
-For two independent groups the denominator is the pooled standard deviation:
+Para dois grupos independentes, o denominador é o desvio padrão agrupado:
 
 \[
-s_{\text{pooled}} = \sqrt{\frac{(n_1-1)s_1^2 + (n_2-1)s_2^2}{n_1+n_2-2}}.
+s_{\text{agrupado}} = \sqrt{\frac{(n_1-1)s_1^2 + (n_2-1)s_2^2}{n_1+n_2-2}}.
 \]
 
-The pooled value weights each group's variance by its degrees of freedom. When the groups are the same size and have the same standard deviation, the pooled value is just that common standard deviation.
+O valor agrupado pondera a variância de cada grupo pelos seus graus de liberdade. Quando os grupos têm o mesmo tamanho e o mesmo desvio padrão, o valor agrupado é simplesmente esse desvio padrão comum.
 
-A two-sample d uses the difference in group means in the numerator and the pooled standard deviation in the denominator. The result answers the same question as the one-sample version: how far apart are the groups, measured in the spread of the observations themselves?
+Um d para duas amostras usa a diferença entre as médias dos grupos no numerador e o desvio padrão agrupado no denominador. O resultado responde à mesma pergunta da versão de uma amostra: quão distantes estão os grupos, medidos pela dispersão das próprias observações?
 
-The pooled standard deviation should not be used when the groups have very different spreads or very different sizes. In that case a standardized difference based on one group, or a raw difference with both standard deviations reported, is more honest than a single pooled number.
+O desvio padrão agrupado não deve ser usado quando os grupos têm dispersões muito diferentes ou tamanhos muito diferentes. Nesse caso, uma diferença padronizada baseada em um dos grupos, ou uma diferença bruta com os dois desvios padrão reportados, é mais honesta do que um único número agrupado.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two independent samples",
-    "section": "Two independent samples",
+    "label": "Duas amostras independentes",
+    "section": "Duas amostras independentes",
     "subgoals": [
-      "Identify the two groups",
-      "State the difference in means",
-      "Keep the samples independent"
+      "Identificar os dois grupos",
+      "Indicar a diferença entre as médias",
+      "Manter as amostras independentes"
     ]
   },
   {
-    "label": "The standard error of the difference",
-    "section": "The standard error of the difference",
+    "label": "O erro padrão da diferença",
+    "section": "O erro padrão da diferença",
     "subgoals": [
-      "Combine the two variances",
-      "Divide each variance by its sample size",
-      "Take the square root"
+      "Combinar as duas variâncias",
+      "Dividir cada variância pelo tamanho da sua amostra",
+      "Extrair a raiz quadrada"
     ]
   },
   {
-    "label": "The two-sample t statistic",
-    "section": "The two-sample t statistic",
+    "label": "A estatística t para duas amostras",
+    "section": "A estatística t para duas amostras",
     "subgoals": [
-      "Subtract the means",
-      "Divide by the standard error",
-      "Use the pooled degrees of freedom"
+      "Subtrair as médias",
+      "Dividir pelo erro padrão",
+      "Usar os graus de liberdade combinados"
     ]
   }
 ]

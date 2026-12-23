@@ -1,16 +1,16 @@
 [
   {
-    "label": "A signal measured in standard errors",
-    "section": "A signal measured in standard errors",
+    "label": "Um sinal medido em erros padrão",
+    "section": "Um sinal medido em erros padrão",
     "subgoals": [
-      "Compute the standard error sigma/sqrt(n)",
-      "Subtract the null mean",
-      "Divide the gap by the standard error"
+      "Calcular o erro padrão sigma/sqrt(n)",
+      "Subtrair a média nula",
+      "Dividir a diferença pelo erro padrão"
     ],
     "visual": {
       "type": "stat.inference",
-      "title": "A statistic measured in standard errors",
-      "caption": "The z statistic is the gap between the estimate and the null mean divided by the standard error. The curve is the standard normal, and the observed line is that number of standard errors from zero.",
+      "title": "Uma estatística medida em erros padrão",
+      "caption": "A estatística z é a diferença entre a estimativa e a média nula dividida pelo erro padrão. A curva é a normal padrão, e a linha observada está a esse número de erros padrão de zero.",
       "params": {
         "dist": "z",
         "df": 10,
@@ -19,33 +19,33 @@
         "observed": 2.2
       },
       "predict": {
-        "question": "A z statistic of 2.2 is tested at alpha 0.05. What is the decision?",
+        "question": "Uma estatística z de 2,2 é testada com alfa 0,05. Qual é a decisão?",
         "options": [
-          "Fail to reject because 2.2 is below 1.96",
-          "Reject because the two-sided p-value is below 0.05",
-          "Reject because 2.2 is positive"
+          "Não rejeitar porque 2,2 está abaixo de 1,96",
+          "Rejeitar porque o valor-p bilateral está abaixo de 0,05",
+          "Rejeitar porque 2,2 é positivo"
         ],
         "answer": 1,
-        "explain": "The two-sided p-value at 2.2 is about 0.028. It is below 0.05, so the null is rejected."
+        "explain": "O valor-p bilateral em 2,2 é aproximadamente 0,028. Está abaixo de 0,05, então a hipótese nula é rejeitada."
       }
     }
   },
   {
-    "label": "Worked: computing z",
-    "section": "Worked: computing z",
+    "label": "Resolvido: calculando z",
+    "section": "Resolvido: calculando z",
     "subgoals": [
-      "Take xbar = 48 and mu = 50",
-      "Compute the standard error 4/sqrt(16)",
-      "Divide -2 by 1"
+      "Tomar xbar = 48 e mu = 50",
+      "Calcular o erro padrão 4/sqrt(16)",
+      "Dividir -2 por 1"
     ]
   },
   {
-    "label": "When the z statistic applies",
-    "section": "When the z statistic applies",
+    "label": "Quando a estatística z se aplica",
+    "section": "Quando a estatística z se aplica",
     "subgoals": [
-      "Require a known sigma",
-      "Invoke the central limit theorem",
-      "Switch to t when sigma is estimated"
+      "Exigir um sigma conhecido",
+      "Invocar o teorema central do limite",
+      "Mudar para t quando sigma é estimado"
     ]
   }
 ]

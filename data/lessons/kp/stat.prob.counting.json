@@ -1,29 +1,29 @@
 [
   {
-    "label": "5.5 Averages and Probability",
-    "section": "5.5 Averages and Probability",
+    "label": "5.5 Médias e Probabilidade",
+    "section": "5.5 Médias e Probabilidade",
     "subgoals": [
-      "List every outcome the process can produce",
-      "Multiply choice counts stage by stage",
-      "Check the list exhausts all branches"
+      "Listar todos os resultados que o processo pode produzir",
+      "Multiplicar as contagens de escolhas etapa por etapa",
+      "Verificar se a lista esgota todos os ramos"
     ]
   },
   {
-    "label": "Calculate the Mean of a Set of Numbers",
-    "section": "Calculate the Mean of a Set of Numbers",
+    "label": "Calcular a Média de um Conjunto de Números",
+    "section": "Calcular a média de um conjunto de números",
     "subgoals": [
-      "Add 85+88+94 into 267",
-      "Divide 267 by 3 into 89",
-      "Report Ethan's mean as 89 points"
+      "Somar 85+88+94 obtendo 267",
+      "Dividir 267 por 3 obtendo 89",
+      "Indicar a média de Ethan como 89 pontos"
     ]
   },
   {
-    "label": "The Mean",
-    "section": "The Mean",
+    "label": "A Média",
+    "section": "A média",
     "subgoals": [
-      "Divide the data sum by n",
-      "Count ordered selections against unordered ones",
-      "Divide out permutations for combinations"
+      "Dividir a soma dos dados por n",
+      "Comparar seleções ordenadas com não ordenadas",
+      "Dividir pelas permutações para obter combinações"
     ]
   }
 ]

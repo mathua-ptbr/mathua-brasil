@@ -1,32 +1,32 @@
-> Content sourced from [Algebrica](https://algebrica.org/geometric-distribution/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/geometric-distribution/), CC BY-NC 4.0
 
-## Introduction to the geometric distribution
+## Introdução à distribuição geométrica
 
-The **geometric distribution** describes the number of independent trials required to observe the first success in a repeated experiment. The setting involves a sequence of identical [Bernoulli trials](<../bernoulli-distribution/>), each with the same probability of success, so the distribution models a waiting time rather than a fixed number of successes. Unlike distributions based on sampling without replacement, for example the [hypergeometric distribution](<../hypergeometric-distribution/>) where the probability of success changes after each draw, the geometric distribution assumes that the success probability remains constant across all trials.
+A **distribuição geométrica** descreve o número de tentativas independentes necessárias para observar o primeiro sucesso em um experimento repetido. O contexto envolve uma sequência de [ensaios de Bernoulli](<../bernoulli-distribution/>) idênticos, cada um com a mesma probabilidade de sucesso, de modo que a distribuição modela um tempo de espera, e não um número fixo de sucessos. Diferentemente das distribuições baseadas em amostragem sem reposição, por exemplo a [distribuição hipergeométrica](<../hypergeometric-distribution/>), em que a probabilidade de sucesso muda após cada retirada, a distribuição geométrica assume que a probabilidade de sucesso permanece constante em todas as tentativas.
 
-To formalize this context, consider a sequence of trials where each outcome can be classified as either a success or a failure. The probability of success is denoted by \( p \), and the trials are assumed to be independent. The random variable \( X \) represents the trial on which the first success occurs. This framework is based on the following assumptions:
+Para formalizar esse contexto, considere uma sequência de tentativas em que cada resultado pode ser classificado como sucesso ou fracasso. A probabilidade de sucesso é denotada por \( p \), e as tentativas são consideradas independentes. A variável aleatória \( X \) representa a tentativa em que ocorre o primeiro sucesso. Esse arcabouço baseia-se nas seguintes hipóteses:
 
-  * Each trial yields one of two outcomes: success or failure.
-  * The probability of success \( p \) is constant across all trials.
-  * Trials are mutually independent.
-  * The variable \( X \) counts how many trials are needed before the first success appears.
+  * Cada tentativa produz um de dois resultados: sucesso ou fracasso.
+  * A probabilidade de sucesso \( p \) é constante em todas as tentativas.
+  * As tentativas são mutuamente independentes.
+  * A variável \( X \) conta quantas tentativas são necessárias antes que o primeiro sucesso apareça.
 
 
-Formally, the geometric distribution is defined by the probability mass function:
+Formalmente, a distribuição geométrica é definida pela função de probabilidade:
 
 \[P(X = k) = (1 - p)^{\,k - 1}\, p \]
 
-where:
+em que:
 
-  * \( p \) is the probability of success in a single trial.
-  * \( 1 - p \) represents the probability of failure.
-  * \( k \) denotes the index of the trial where the first success occurs, \(k = 1, 2, 3, \dots\)
-  * The term \( (1 - p)^{k - 1} \) corresponds to observing \( k - 1 \) consecutive failures.
+  * \( p \) é a probabilidade de sucesso em uma única tentativa.
+  * \( 1 - p \) representa a probabilidade de fracasso.
+  * \( k \) denota o índice da tentativa em que ocorre o primeiro sucesso, \(k = 1, 2, 3, \dots\)
+  * O termo \( (1 - p)^{k - 1} \) corresponde a observar \( k - 1 \) fracassos consecutivos.
 
 
-##### This distribution is appropriate whenever one is interested in the waiting time until the first success under constant and independent probabilistic conditions. It is often used in reliability studies, communication processes, and scenarios involving repeated attempts until a favorable outcome is achieved.
+##### Essa distribuição é apropriada sempre que se está interessado no tempo de espera até o primeiro sucesso sob condições probabilísticas constantes e independentes. Ela é frequentemente usada em estudos de confiabilidade, processos de comunicação e cenários que envolvem tentativas repetidas até que um resultado favorável seja alcançado.
 
-## Key features
+## Características principais
 
   * \[\text{1. } \quad P(X = k) = (1 - p)^{\,k - 1}\, p \qquad k = 1, 2, 3, \dots \]
 
@@ -37,96 +37,96 @@ where:
   * \[\text{4. } \quad \sigma = \sqrt{\frac{1 - p}{p^{2}}} \]
 
 
-##### Each expression highlights a core aspect of the geometric distribution: the probability of observing the first success on the \(k\)-th trial, the average waiting time, and the variability associated with repeated independent Bernoulli experiments where the probability of success remains constant.
+##### Cada expressão destaca um aspecto central da distribuição geométrica: a probabilidade de observar o primeiro sucesso na \(k\)-ésima tentativa, o tempo médio de espera e a variabilidade associada a experimentos de Bernoulli independentes repetidos em que a probabilidade de sucesso permanece constante.
 
-## Deriving the geometric distribution
+## Dedução da distribuição geométrica
 
-To understand the probability law of the geometric distribution, consider a sequence of independent Bernoulli trials \( Y_1, Y_2, \dots \), each with success probability \( p \). The random variable \( X \) represents the index of the first trial in which a success occurs. To determine its distribution, we examine what it means for \( X \) to take a specific value.
+Para compreender a lei de probabilidade da distribuição geométrica, considere uma sequência de ensaios de Bernoulli independentes \( Y_1, Y_2, \dots \), cada um com probabilidade de sucesso \( p \). A variável aleatória \( X \) representa o índice da primeira tentativa em que ocorre um sucesso. Para determinar sua distribuição, examinamos o que significa \( X \) assumir um valor específico.
 
-  * If \( X = 1 \), the first trial must already be a success, which happens with probability \( p. \)
-  * If \( X = 2 \), the first trial must be a failure and the second a success, giving probability \( (1 - p)p. \)
-  * Similarly, \( X = 3 \) requires two initial failures followed by a success: \( (1 - p)^{2}p \).
-  * In general, the event \( X = k \) means that the first \( k - 1 \) trials produce no success and the \( k \)-th trial does. Because the trials are independent, the probability of observing this pattern is:
+  * Se \( X = 1 \), a primeira tentativa já deve ser um sucesso, o que ocorre com probabilidade \( p. \)
+  * Se \( X = 2 \), a primeira tentativa deve ser um fracasso e a segunda um sucesso, o que dá probabilidade \( (1 - p)p. \)
+  * De modo semelhante, \( X = 3 \) exige dois fracassos iniciais seguidos de um sucesso: \( (1 - p)^{2}p \).
+  * Em geral, o evento \( X = k \) significa que as primeiras \( k - 1 \) tentativas não produzem sucesso e a \( k \)-ésima tentativa produz. Como as tentativas são independentes, a probabilidade de observar esse padrão é:
 
 
 \[P(X = k) = (1 - p)^{\,k - 1} p \]
 
-This reasoning shows that the geometric distribution arises naturally from repeating identical Bernoulli experiments until the first success occurs. The factor \( (1 - p)^{k-1} \) accounts for the sequence of consecutive failures, while the final \( p \) corresponds to the success that ends the waiting time.
+Esse raciocínio mostra que a distribuição geométrica surge naturalmente da repetição de experimentos de Bernoulli idênticos até que ocorra o primeiro sucesso. O fator \( (1 - p)^{k-1} \) contabiliza a sequência de fracassos consecutivos, enquanto o \( p \) final corresponde ao sucesso que encerra o tempo de espera.
 
-##### Since observing the first success at a later trial requires a longer sequence of consecutive failures, the probability \(P(X = k)\) becomes smaller as \(k\) increases.
+##### Como observar o primeiro sucesso em uma tentativa mais distante exige uma sequência mais longa de fracassos consecutivos, a probabilidade \(P(X = k)\) torna-se menor à medida que \(k\) aumenta.
 
-## Mean of the geometric distribution
+## Média da distribuição geométrica
 
-The [mean](<../introduction-to-the-mean/>) or [expected value](<../mean-or-expected-value-of-a-random-variable/>) of a geometric distribution represents the average number of independent trials required to observe the first success. Since each trial is a Bernoulli experiment with the same probability of success \( p \), the geometric distribution models a waiting time under identical and independent probabilistic conditions. To compute the mean formally, we begin with the definition of the expected value for [random discrete variables](<../discrete-random-variables/>):
+A [média](<../introduction-to-the-mean/>) ou [valor esperado](<../mean-or-expected-value-of-a-random-variable/>) de uma distribuição geométrica representa o número médio de tentativas independentes necessárias para observar o primeiro sucesso. Como cada tentativa é um experimento de Bernoulli com a mesma probabilidade de sucesso \( p \), a distribuição geométrica modela um tempo de espera sob condições probabilísticas idênticas e independentes. Para calcular a média formalmente, começamos com a definição do valor esperado para [variáveis aleatórias discretas](<../discrete-random-variables/>):
 
 \[\mu = E(X) = \sum_{k=1}^{\infty} k\, P(X = k) \]
 
-Substituting the probability mass function of the geometric distribution gives:
+Substituindo a função de probabilidade da distribuição geométrica, obtemos:
 
 \[E(X) = \sum_{k=1}^{\infty} k\, (1 - p)^{\,k - 1} p \]
 
-To simplify this expression, we recall a standard series identity involving the sum of a weighted [geometric progression](<../geometric-sequence/>):
+Para simplificar essa expressão, recordamos uma identidade padrão de séries envolvendo a soma de uma [progressão geométrica](<../geometric-sequence/>) ponderada:
 
 \[\sum_{k=1}^{\infty} k\, r^{\,k - 1} = \frac{1}{(1 - r)^{2}} \qquad |r| < 1 \]
 
-Setting \( r = 1 - p \), we obtain:
+Fazendo \( r = 1 - p \), obtemos:
 
 \[\sum_{k=1}^{\infty} k\, (1 - p)^{\,k - 1} = \frac{1}{p^{2}} \]
 
-Multiplying this result by \( p \) gives the expected value of the geometric distribution:
+Multiplicando esse resultado por \( p \), obtemos o valor esperado da distribuição geométrica:
 
 \[E(X) = p \cdot \frac{1}{p^{2}} = \frac{1}{p} \]
 
-##### This result shows that the mean of a geometric distribution depends only on the probability of success \( p \). On average, one expects to perform \( 1/p \) independent trials before the first success occurs, reflecting the constant nature of the probability across all repetitions.
+##### Esse resultado mostra que a média de uma distribuição geométrica depende apenas da probabilidade de sucesso \( p \). Em média, espera-se realizar \( 1/p \) tentativas independentes antes que o primeiro sucesso ocorra, o que reflete a natureza constante da probabilidade em todas as repetições.
 
-## Variance of the geometric distribution
+## Variância da distribuição geométrica
 
-The [variance](<../variance-and-covariance-of-a-random-variable/>) of a geometric distribution quantifies how much the number of trials required to obtain the first success is expected to fluctuate around the mean value \( \mu = 1/p \). While the mean represents the average waiting time, the variance describes how widely the waiting times are spread when each trial is an independent Bernoulli experiment with the same probability of success. Formally, the variance for a discrete random variable is defined as:
+A [variância](<../variance-and-covariance-of-a-random-variable/>) de uma distribuição geométrica quantifica o quanto se espera que o número de tentativas necessárias para obter o primeiro sucesso flutue em torno do valor médio \( \mu = 1/p \). Enquanto a média representa o tempo médio de espera, a variância descreve quão amplamente os tempos de espera estão distribuídos quando cada tentativa é um experimento de Bernoulli independente com a mesma probabilidade de sucesso. Formalmente, a variância de uma variável aleatória discreta é definida como:
 
 \[\sigma^{2} = \mathrm{Var}(X) = E(X^{2}) - [E(X)]^{2} \]
 
-To compute it, we begin by recalling the probability mass function of the geometric distribution:
+Para calculá-la, começamos recordando a função de probabilidade da distribuição geométrica:
 
 \[P(X = k) = (1 - p)^{\,k - 1} p \]
 
-The second moment \(E(X^2)\) can be obtained using a known series identity for weighted geometric sums:
+O segundo momento \(E(X^2)\) pode ser obtido usando uma identidade de séries conhecida para somas geométricas ponderadas:
 
 \[\sum_{k=1}^{\infty} k^{2}\, r^{\,k - 1} = \frac{1 + r}{(1 - r)^{3}} \qquad |r| < 1 \]
 
-Setting \( r = 1 - p \), we have:
+Fazendo \( r = 1 - p \), temos:
 
 \[E(X^{2}) = p \sum_{k=1}^{\infty} k^{2} (1 - p)^{,k - 1} = p \cdot \frac{1 + (1 - p)}{p^{3}} = \frac{2 - p}{p^{3}} \]
 
-Using this result together with the expression for the mean \( E(X) = 1/p \), the variance becomes:
+Usando esse resultado juntamente com a expressão da média \( E(X) = 1/p \), a variância torna-se:
 
 \[\mathrm{Var}(X) = \frac{2 - p}{p^{3}} - \left(\frac{1}{p}\right)^{2} \]
 
-Simplifying the expression gives the standard closed-form formula for the geometric distribution:
+Simplificando a expressão, obtemos a fórmula fechada padrão para a distribuição geométrica:
 
 \[\sigma^{2} = \frac{1 - p}{p^{2}} \]
 
-##### This formula shows that the variability of the geometric distribution depends only on the probability of success ( p ). When ( p ) is small, successes are rare and the waiting time becomes more dispersed; when ( p ) is large, the outcomes concentrate around a smaller number of trials.
+##### Essa fórmula mostra que a variabilidade da distribuição geométrica depende apenas da probabilidade de sucesso ( p ). Quando ( p ) é pequeno, os sucessos são raros e o tempo de espera torna-se mais disperso; quando ( p ) é grande, os resultados concentram-se em torno de um número menor de tentativas.
 
-## Example 1
+## Exemplo 1
 
-A technician is testing a digital sensor that occasionally fails to detect a signal. Each detection attempt is independent, and the probability that the sensor correctly registers the signal on a single attempt is \( p = 0.2 \). Let \( X \) be the number of attempts required until the first successful detection occurs.
+Um técnico está testando um sensor digital que ocasionalmente falha em detectar um sinal. Cada tentativa de detecção é independente, e a probabilidade de que o sensor registre corretamente o sinal em uma única tentativa é \( p = 0{,}2 \). Seja \( X \) o número de tentativas necessárias até que ocorra a primeira detecção bem-sucedida.
 
-Write the probability mass function of \( X \). Since \( X \) counts the number of independent trials until the first success, it follows a geometric distribution with parameter \( p = 0.2 \). Therefore, \[P(X = k) = (1 - p)^{k - 1} p = (0.8)^{k - 1}(0.2), \qquad k = 1, 2, 3, \dots \]
-
-
-Compute the expected value \( E(X) \). The mean of a geometric distribution is \[E(X) = \frac{1}{p} = \frac{1}{0.2} = 5 \]
+Escreva a função de probabilidade de \( X \). Como \( X \) conta o número de tentativas independentes até o primeiro sucesso, ela segue uma distribuição geométrica com parâmetro \( p = 0{,}2 \). Portanto, \[P(X = k) = (1 - p)^{k - 1} p = (0{,}8)^{k - 1}(0{,}2), \qquad k = 1, 2, 3, \dots \]
 
 
-Compute the variance \( \mathrm{Var}(X) \). Using the closed-form expression for the variance, we have: \[\mathrm{Var}(X) = \frac{1 - p}{p^{2}} = \frac{0.8}{(0.2)^{2}} = \frac{0.8}{0.04} = 20 \]
+Calcule o valor esperado \( E(X) \). A média de uma distribuição geométrica é \[E(X) = \frac{1}{p} = \frac{1}{0{,}2} = 5 \]
 
-For a geometric distribution with \(p = 0.2\), the mean is \(E(X) = 5\) and the variance is \(\mathrm{Var}(X) = 20\).
 
-## Connection between the geometric and exponential distributions
+Calcule a variância \( \mathrm{Var}(X) \). Usando a expressão fechada para a variância, temos: \[\mathrm{Var}(X) = \frac{1 - p}{p^{2}} = \frac{0{,}8}{(0{,}2)^{2}} = \frac{0{,}8}{0{,}04} = 20 \]
 
-The geometric distribution is commonly viewed as the discrete analogue of the [exponential distribution](<../exponential-distribution/>) because both describe how long one must wait before an event occurs for the first time. The difference lies in how time is represented. In the geometric setting, time progresses in discrete steps, each corresponding to a Bernoulli trial with constant success probability \( p \). The random variable \( X \) counts how many such trials take place before the first success.
+Para uma distribuição geométrica com \(p = 0{,}2\), a média é \(E(X) = 5\) e a variância é \(\mathrm{Var}(X) = 20\).
 
-In continuous time, this role is played by the exponential distribution, where events occur at a constant rate \( \lambda \). The waiting time \( T \) until the first event is a continuous random variable with density \[f(t;\lambda) = \begin{cases} \lambda e^{-\lambda t} & t > 0 \\\ 0 & t \le 0 \end{cases} \]
+## Conexão entre as distribuições geométrica e exponencial
 
-Even though one distribution is discrete and the other continuous, they share a distinctive structural property: memorylessness. For the geometric distribution, \[P(X > m + n \mid X > m) = P(X > n) \] and the exponential distribution satisfies the corresponding identity, \[P(T > s + t \mid T > s) = P(T > t) \]
+A distribuição geométrica é comumente vista como o análogo discreto da [distribuição exponencial](<../exponential-distribution/>), pois ambas descrevem quanto tempo se deve esperar antes que um evento ocorra pela primeira vez. A diferença está em como o tempo é representado. No contexto geométrico, o tempo avança em passos discretos, cada um correspondendo a um ensaio de Bernoulli com probabilidade de sucesso constante \( p \). A variável aleatória \( X \) conta quantos desses ensaios ocorrem antes do primeiro sucesso.
 
-This property shows that the probability of waiting additional time does not depend on how long one has already waited. Among standard distributions, the geometric is the only discrete law with this feature, and the exponential is the only continuous one.
+No tempo contínuo, esse papel é desempenhado pela distribuição exponencial, em que os eventos ocorrem a uma taxa constante \( \lambda \). O tempo de espera \( T \) até o primeiro evento é uma variável aleatória contínua com densidade \[f(t;\lambda) = \begin{cases} \lambda e^{-\lambda t} & t > 0 \\\ 0 & t \le 0 \end{cases} \]
+
+Embora uma distribuição seja discreta e a outra contínua, elas compartilham uma propriedade estrutural distintiva: a ausência de memória. Para a distribuição geométrica, \[P(X > m + n \mid X > m) = P(X > n) \] e a distribuição exponencial satisfaz a identidade correspondente, \[P(T > s + t \mid T > s) = P(T > t) \]
+
+Essa propriedade mostra que a probabilidade de esperar um tempo adicional não depende de quanto tempo já se esperou. Entre as distribuições padrão, a geométrica é a única lei discreta com essa característica, e a exponencial é a única contínua.

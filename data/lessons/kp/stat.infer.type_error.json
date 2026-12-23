@@ -1,16 +1,16 @@
 [
   {
-    "label": "Two ways to be wrong",
-    "section": "Two ways to be wrong",
+    "label": "Duas maneiras de errar",
+    "section": "Duas maneiras de errar",
     "subgoals": [
-      "Name the Type I error",
-      "Name the Type II error",
-      "Separate alpha from beta"
+      "Nomear o erro de tipo I",
+      "Nomear o erro de tipo II",
+      "Separar alfa de beta"
     ],
     "visual": {
       "type": "stat.inference",
-      "title": "Two errors, two areas",
-      "caption": "Alpha is the area in the rejection region under the null. Beta is the area outside the rejection region under the alternative. Power is the remaining area of the alternative inside the rejection region.",
+      "title": "Dois erros, duas áreas",
+      "caption": "Alfa é a área na região de rejeição sob a hipótese nula. Beta é a área fora da região de rejeição sob a hipótese alternativa. O poder é a área restante da alternativa dentro da região de rejeição.",
       "params": {
         "dist": "z",
         "df": 10,
@@ -19,33 +19,33 @@
         "observed": 1.0
       },
       "predict": {
-        "question": "Which error is a Type II error?",
+        "question": "Qual erro é um erro de tipo II?",
         "options": [
-          "Rejecting a true null",
-          "Rejecting a false null",
-          "Failing to reject a false null"
+          "Rejeitar uma hipótese nula verdadeira",
+          "Rejeitar uma hipótese nula falsa",
+          "Não rejeitar uma hipótese nula falsa"
         ],
         "answer": 2,
-        "explain": "A Type II error is failing to reject the null when the alternative is true. Its probability is beta, and power is one minus beta."
+        "explain": "Um erro de tipo II é não rejeitar a hipótese nula quando a alternativa é verdadeira. Sua probabilidade é beta, e o poder é um menos beta."
       }
     }
   },
   {
-    "label": "Worked: the trade in one table",
-    "section": "Worked: the trade in one table",
+    "label": "Resolvido: a troca em uma tabela",
+    "section": "Resolvido: a troca em uma tabela",
     "subgoals": [
-      "Lower alpha from 0.05 to 0.01",
-      "Watch power fall",
-      "Raise the sample size instead"
+      "Reduzir alfa de 0,05 para 0,01",
+      "Observar o poder cair",
+      "Aumentar o tamanho da amostra em vez disso"
     ]
   },
   {
-    "label": "Power and sample size",
-    "section": "Power and sample size",
+    "label": "Poder e tamanho da amostra",
+    "section": "Poder estatístico e tamanho da amostra",
     "subgoals": [
-      "Define power as one minus beta",
-      "List effect size, variance, n and alpha",
-      "Shrink the standard error with more data"
+      "Definir poder como um menos beta",
+      "Listar tamanho de efeito, variância, n e alfa",
+      "Diminuir o erro padrão com mais dados"
     ]
   }
 ]

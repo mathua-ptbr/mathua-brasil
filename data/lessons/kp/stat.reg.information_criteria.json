@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compute AIC",
-    "section": "Compute AIC",
+    "label": "Calcular o AIC",
+    "section": "Calcular o AIC",
     "subgoals": [
-      "State the governing relation for information criteria for model selection",
-      "Identify the quantities in the compute aic step",
-      "Carry out the compute aic computation"
+      "Enunciar a relação que rege os critérios de informação para seleção de modelos",
+      "Identificar as quantidades na etapa de cálculo do AIC",
+      "Realizar o cálculo do AIC"
     ]
   },
   {
-    "label": "Compute BIC",
-    "section": "Compute BIC",
+    "label": "Calcular o BIC",
+    "section": "Calcular o BIC",
     "subgoals": [
-      "State the governing relation for information criteria for model selection",
-      "Identify the quantities in the compute bic step",
-      "Carry out the compute bic computation"
+      "Enunciar a relação que rege os critérios de informação para seleção de modelos",
+      "Identificar as quantidades na etapa de cálculo do BIC",
+      "Realizar o cálculo do BIC"
     ]
   },
   {
-    "label": "Compare two models",
-    "section": "Compare two models",
+    "label": "Comparar dois modelos",
+    "section": "Comparar dois modelos",
     "subgoals": [
-      "State the governing relation for information criteria for model selection",
-      "Identify the quantities in the compare two models step",
-      "Carry out the compare two models computation"
+      "Enunciar a relação que rege os critérios de informação para seleção de modelos",
+      "Identificar as quantidades na etapa de comparação de dois modelos",
+      "Realizar o cálculo da comparação de dois modelos"
     ]
   }
 ]

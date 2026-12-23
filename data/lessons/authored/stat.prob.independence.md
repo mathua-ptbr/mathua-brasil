@@ -1,39 +1,39 @@
-# Independent events
+# Eventos independentes
 
-Two events are independent when knowing that one occurred does not change the probability of the other. Independence is a statement about a probability model, not about whether the events look unrelated in a story. The definition is short, but it has several equivalent forms, and each one is useful in a different question.
+Dois eventos são independentes quando saber que um deles ocorreu não altera a probabilidade do outro. A independência é uma afirmação sobre um modelo de probabilidade, não sobre se os eventos parecem não relacionados em um enunciado. A definição é curta, mas tem várias formas equivalentes, e cada uma é útil em um tipo diferente de questão.
 
-## The product rule
+## A regra do produto
 
-Events \(A\) and \(B\) are independent exactly when
-
-\[
-P(A \text{ and } B) = P(A)P(B).
-\]
-
-The product rule is the definition. If the joint probability equals the product of the marginal probabilities, then the occurrence of one event carries no information about the other. If the joint probability is larger than the product, the events tend to occur together. If it is smaller, they tend to exclude one another.
-
-A common mistake is to check the product rule with rounded decimals. The comparison should be made with exact fractions or with integers cross-multiplied, because two probabilities that differ by a rounding error can look equal. The generator prints fractions for that reason.
-
-## Conditioning does not change the probability
-
-The conditional probability of \(A\) given \(B\) is
+Os eventos \(A\) e \(B\) são independentes exatamente quando
 
 \[
-P(A \mid B) = \frac{P(A \text{ and } B)}{P(B)}.
+P(A \text{ e } B) = P(A)P(B).
 \]
 
-When \(A\) and \(B\) are independent, substituting the product rule gives \(P(A \mid B) = P(A)\). This is the interpretation most people carry: the conditioning event does not move the probability.
+A regra do produto é a definição. Se a probabilidade conjunta é igual ao produto das probabilidades marginais, então a ocorrência de um evento não traz informação sobre o outro. Se a probabilidade conjunta é maior que o produto, os eventos tendem a ocorrer juntos. Se é menor, eles tendem a se excluir mutuamente.
 
-The equivalence runs in both directions. If \(P(A \mid B) = P(A)\) and \(P(B) > 0\), then the joint probability factors and the events are independent. Comparing a conditional probability with a marginal probability is therefore a complete independence test, not a rough diagnostic.
+Um erro comum é verificar a regra do produto com decimais arredondados. A comparação deve ser feita com frações exatas ou com inteiros multiplicados em cruz, porque duas probabilidades que diferem por um erro de arredondamento podem parecer iguais. O gerador imprime frações por esse motivo.
 
-## Recovering an intersection
+## Condicionar não altera a probabilidade
 
-Sometimes the question supplies \(P(A)\), \(P(B)\) and \(P(A \text{ or } B)\) instead of the intersection. The addition rule recovers it:
+A probabilidade condicional de \(A\) dado \(B\) é
 
 \[
-P(A \text{ and } B) = P(A) + P(B) - P(A \text{ or } B).
+P(A \mid B) = \frac{P(A \text{ e } B)}{P(B)}.
 \]
 
-Once the intersection is known, the product rule decides independence. This route is common when the data arrive as a union, for example when a survey reports the share of people who own a car, the share who own a bicycle and the share who own at least one of the two.
+Quando \(A\) e \(B\) são independentes, substituir a regra do produto dá \(P(A \mid B) = P(A)\). Essa é a interpretação que a maioria das pessoas carrega: o evento condicionante não desloca a probabilidade.
 
-The subtraction must be done exactly. A union larger than the sum of the two marginals would make the intersection negative, which is impossible. A union equal to the sum means the events are disjoint, and disjoint events with positive probabilities are never independent. That connection between disjointness and dependence is worth remembering, because the two words are often confused.
+A equivalência vale nos dois sentidos. Se \(P(A \mid B) = P(A)\) e \(P(B) > 0\), então a probabilidade conjunta se fatora e os eventos são independentes. Comparar uma probabilidade condicional com uma probabilidade marginal é, portanto, um teste completo de independência, não um diagnóstico aproximado.
+
+## Recuperando uma interseção
+
+Às vezes a questão fornece \(P(A)\), \(P(B)\) e \(P(A \text{ ou } B)\) em vez da interseção. A regra da adição a recupera:
+
+\[
+P(A \text{ e } B) = P(A) + P(B) - P(A \text{ ou } B).
+\]
+
+Uma vez conhecida a interseção, a regra do produto decide a independência. Esse caminho é comum quando os dados chegam como uma união, por exemplo quando uma pesquisa informa a proporção de pessoas que possuem um carro, a proporção que possui uma bicicleta e a proporção que possui pelo menos um dos dois.
+
+A subtração deve ser feita exatamente. Uma união maior que a soma das duas marginais tornaria a interseção negativa, o que é impossível. Uma união igual à soma significa que os eventos são mutuamente exclusivos, e eventos mutuamente exclusivos com probabilidades positivas nunca são independentes. Vale lembrar dessa conexão entre exclusão mútua e dependência, porque as duas palavras são frequentemente confundidas.

@@ -1,17 +1,17 @@
-# Two-way tables
+# Tabelas de dupla entrada
 
-A two-way table classifies every case by two categorical variables at once, so each cell counts the cases holding one level of each variable.
+Uma tabela de dupla entrada classifica cada caso por duas variáveis categóricas ao mesmo tempo, de modo que cada célula conta os casos que apresentam um nível de cada variável.
 
-## Reading the cells
+## Leitura das células
 
-Each interior cell counts the cases that satisfy one level of each variable. Its position names both levels. A table of 60 commuters by mode and trip length puts 14 people in the bus cell for trips over 30 minutes. Those 14 are bus riders with long trips, not all bus riders. Saying both labels before quoting a cell prevents the error.
+Cada célula interna conta os casos que satisfazem um nível de cada variável. Sua posição nomeia ambos os níveis. Uma tabela de 60 passageiros por modo de transporte e duração da viagem coloca 14 pessoas na célula do ônibus para viagens com mais de 30 minutos. Esses 14 são passageiros de ônibus com viagens longas, não todos os passageiros de ônibus. Dizer os dois rótulos antes de citar uma célula evita o erro.
 
-## Row and column totals
+## Totais de linha e de coluna
 
-The margins hold the one-variable counts. A row total adds across a row to give the count for that level of the row variable. A column total does the same down a column. If the bus row holds 14 and 11, the row total is 25 bus riders whatever their trip length. The grand total must equal the sum of every row and column, which is the check that catches a transcription slip.
+As margens contêm as contagens de uma única variável. Um total de linha soma ao longo de uma linha para dar a contagem daquele nível da variável de linha. Um total de coluna faz o mesmo ao longo de uma coluna. Se a linha do ônibus contém 14 e 11, o total da linha é 25 passageiros de ônibus, qualquer que seja a duração da viagem. O total geral deve ser igual à soma de todas as linhas e colunas, o que é a verificação que detecta um erro de transcrição.
 
-## A worked table
+## Uma tabela resolvida
 
-Take 18 and 7 in the first row, then 12 and 23 in the second. Row totals are 25 and 35, column totals are 30 and 30; the grand total is 60. The cell 18 is therefore 30 percent of the grand total and 72 percent of its row. A percentage within a row answers a different question from a percentage within a column.
+Considere 18 e 7 na primeira linha, depois 12 e 23 na segunda. Os totais de linha são 25 e 35, os totais de coluna são 30 e 30; o total geral é 60. A célula 18 é, portanto, 30 por cento do total geral e 72 por cento de sua linha. Uma porcentagem dentro de uma linha responde a uma pergunta diferente de uma porcentagem dentro de uma coluna.
 
-The arithmetic is trivial, but the discipline is not, because every count carries two labels.
+A aritmética é trivial, mas a disciplina não é, porque cada contagem carrega dois rótulos.

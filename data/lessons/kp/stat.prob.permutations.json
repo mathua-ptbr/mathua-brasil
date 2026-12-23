@@ -1,29 +1,29 @@
 [
   {
-    "label": "Order matters",
-    "section": "Order matters",
+    "label": "A ordem importa",
+    "section": "A ordem importa",
     "subgoals": [
-      "Distinguish ordered pairs from pairs",
-      "Count both orders of one selection",
-      "Compare with the unordered count"
+      "Distinguir pares ordenados de pares não ordenados",
+      "Contar as duas ordens de uma mesma seleção",
+      "Comparar com a contagem não ordenada"
     ]
   },
   {
-    "label": "The falling product",
-    "section": "The falling product",
+    "label": "O produto decrescente",
+    "section": "O produto decrescente",
     "subgoals": [
-      "Multiply descending factors",
-      "Use one factor per position",
-      "Stop after r factors"
+      "Multiplicar fatores decrescentes",
+      "Usar um fator por posição",
+      "Parar após r fatores"
     ]
   },
   {
-    "label": "A worked count",
-    "section": "A worked count",
+    "label": "Uma contagem resolvida",
+    "section": "Uma contagem resolvida",
     "subgoals": [
-      "Assign choices to each role",
-      "Multiply the choice counts",
-      "Divide by the factorial for untitled roles"
+      "Atribuir escolhas a cada função",
+      "Multiplicar as quantidades de escolhas",
+      "Dividir pelo fatorial para funções sem título"
     ]
   }
 ]

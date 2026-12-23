@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is the geometric mean?",
-    "section": "What is the geometric mean?",
+    "label": "O que é a média geométrica?",
+    "section": "O que é a média geométrica?",
     "subgoals": [
-      "Multiply x1..xn into one product",
-      "Take the n-th root of the product",
-      "Restrict to positive-product data sets"
+      "Multiplicar x1..xn em um único produto",
+      "Extrair a raiz n-ésima do produto",
+      "Restringir a conjuntos de dados com produto positivo"
     ]
   },
   {
-    "label": "Geometric mean logarithmic form",
-    "section": "Geometric mean logarithmic form",
+    "label": "Forma logarítmica da média geométrica",
+    "section": "Forma logarítmica da média geométrica",
     "subgoals": [
-      "Log each xi and average the ln(xi)",
-      "Exponentiate the log-average back into Mg",
-      "Damp multi-order-magnitude overflow via logs"
+      "Calcular o logaritmo de cada xi e a média dos ln(xi)",
+      "Exponenciar a média dos logaritmos de volta para Mg",
+      "Atenuar estouro de várias ordens de magnitude por meio de logaritmos"
     ]
   },
   {
-    "label": "Weighted geometric mean",
-    "section": "Weighted geometric mean",
+    "label": "Média geométrica ponderada",
+    "section": "Média geométrica ponderada",
     "subgoals": [
-      "Raise each xi to its weight wi",
-      "Divide the exponent by the weight total",
-      "Collapse equal weights into the plain Mg"
+      "Elevar cada xi ao seu peso wi",
+      "Dividir o expoente pelo total dos pesos",
+      "Reduzir pesos iguais à Mg simples"
     ]
   }
 ]

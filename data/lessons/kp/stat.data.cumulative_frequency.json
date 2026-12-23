@@ -1,29 +1,29 @@
 [
   {
-    "label": "Running totals",
-    "section": "Running totals",
+    "label": "Totais acumulados",
+    "section": "Totais acumulados",
     "subgoals": [
-      "Add each frequency in turn",
-      "Carry the previous total forward",
-      "Confirm the last entry counts every observation"
+      "Some cada frequência na ordem",
+      "Transfira o total anterior para a linha seguinte",
+      "Confirme que a última entrada conta todas as observações"
     ]
   },
   {
-    "label": "Finding a total",
-    "section": "Finding a total",
+    "label": "Encontrando um total",
+    "section": "Encontrando um total",
     "subgoals": [
-      "Read the sample size from the last entry",
-      "Locate the median position",
-      "Pick the class holding that position"
+      "Leia o tamanho da amostra na última entrada",
+      "Localize a posição da mediana",
+      "Escolha a classe que contém essa posição"
     ]
   },
   {
-    "label": "Recovering a class",
-    "section": "Recovering a class",
+    "label": "Recuperando uma classe",
+    "section": "Recuperando uma classe",
     "subgoals": [
-      "Subtract consecutive cumulative entries",
-      "Read the first class from its own entry",
-      "Recognise a zero gap as an empty class"
+      "Subtraia entradas acumuladas consecutivas",
+      "Leia a primeira classe a partir de sua própria entrada",
+      "Reconheça um intervalo nulo como uma classe vazia"
     ]
   }
 ]

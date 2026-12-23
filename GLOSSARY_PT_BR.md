@@ -284,4 +284,35 @@
 | greedy algorithm / dynamic programming / divide and conquer / backtracking | algoritmo guloso / programação dinâmica / divisão e conquista / backtracking |
 | binary search / quicksort / mergesort / Dijkstra's algorithm | busca binária / quicksort / mergesort / algoritmo de Dijkstra |
 | Hamming code / linear code / parity-check matrix / Shannon entropy | código de Hamming / código linear / matriz de verificação de paridade / entropia de Shannon |
+## 17. Estatística (`stat.*`)
 
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| sample space / outcome / event / complement | espaço amostral / resultado / evento / complemento |
+| mutually exclusive / independent events | eventos mutuamente exclusivos / eventos independentes |
+| conditional probability / Bayes' theorem / total probability | probabilidade condicional / teorema de Bayes / probabilidade total |
+| odds / tree diagram / fundamental counting principle | chances / diagrama de árvore / princípio fundamental da contagem |
+| arrangement (ordered) / combination (selection) | arranjo / combinação |
+| random variable (discrete / continuous) / expected value | variável aleatória (discreta / contínua) / valor esperado (esperança) |
+| variance / standard deviation / covariance / MAD | variância / desvio padrão / covariância / desvio médio absoluto |
+| mean / median / mode / range / weighted mean / trimmed mean / midrange | média / mediana / moda / amplitude / média ponderada / média aparada / ponto médio do intervalo |
+| geometric mean / harmonic mean / root mean square (RMS) | média geométrica / média harmônica / raiz da média dos quadrados (RMS) |
+| quartile / percentile / interquartile range (IQR) / five-number summary | quartil / percentil / intervalo interquartil (IIQ) / resumo de cinco números |
+| bar graph / line plot (dot plot) / histogram / box plot / stem-and-leaf plot | gráfico de barras / gráfico de pontos / histograma / box plot / diagrama de ramo e folha |
+| two-way table / cumulative frequency table | tabela de dupla entrada / tabela de frequência acumulada |
+| outlier / skewness / empirical rule / z-score | valor atípico (outlier) / assimetria / regra empírica / escore z |
+| Bernoulli / binomial / geometric / hypergeometric / Poisson distribution | distribuição de Bernoulli / binomial / geométrica / hipergeométrica / de Poisson |
+| uniform / normal (Gaussian) / standard normal / exponential / gamma / beta | distribuição uniforme / normal (gaussiana) / normal padrão / exponencial / gama / beta |
+| Weibull / Cauchy / Pareto / chi-square / Student's t / lognormal / triangular | distribuição de Weibull / de Cauchy / de Pareto / qui-quadrado / t de Student / lognormal / triangular |
+| negative binomial / multinomial distribution | distribuição binomial negativa / distribuição multinomial |
+| sampling distribution / standard error / margin of error / confidence interval | distribuição amostral / erro padrão / margem de erro / intervalo de confiança |
+| null hypothesis / alternative hypothesis / p-value / significance level | hipótese nula / hipótese alternativa / valor-p / nível de significância |
+| Type I and Type II errors / statistical power / effect size | erros de tipo I e II / poder estatístico / tamanho de efeito |
+| z-test / t-test (one-sample / two-sample / paired) / ANOVA | teste z / teste t (uma amostra / duas amostras / pareado) / ANOVA |
+| chi-square goodness-of-fit / independence test / Fisher's exact / McNemar | teste de aderência qui-quadrado / teste de independência qui-quadrado / teste exato de Fisher / teste de McNemar |
+| Kruskal-Wallis / Wilcoxon / Mann-Whitney / sign test / permutation test | teste de Kruskal-Wallis / teste de postos sinalizados de Wilcoxon / teste U de Mann-Whitney / teste dos sinais / teste de permutação |
+| bootstrap / credible interval / Kaplan-Meier / missing data & imputation | bootstrap / intervalo de credibilidade / estimador de Kaplan-Meier / dados ausentes e imputação |
+| least-squares regression / residual / correlation coefficient / R^2 | regressão por mínimos quadrados / resíduo / coeficiente de correlação / coeficiente de determinação (R²) |
+| multiple / polynomial / logistic / Poisson / quantile / ridge regression | regressão múltipla / polinomial / logística / de Poisson / quantílica / ridge |
+| prediction interval / Cook's distance / information criteria | intervalo de previsão / distância de Cook / critérios de informação |
+| study design / sampling methods / levels of measurement / false discovery rate | delineamento de estudo / métodos de amostragem / níveis de mensuração / taxa de falsas descobertas |

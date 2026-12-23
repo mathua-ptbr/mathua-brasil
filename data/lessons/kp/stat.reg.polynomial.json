@@ -1,29 +1,29 @@
 [
   {
-    "label": "Curvature in the model",
-    "section": "Curvature in the model",
+    "label": "Curvatura no modelo",
+    "section": "Curvatura no modelo",
     "subgoals": [
-      "Explain what a constant slope assumes",
-      "Add a squared predictor term",
-      "Read the sign of the squared coefficient"
+      "Explicar o que um coeficiente angular constante pressupõe",
+      "Adicionar um termo preditor ao quadrado",
+      "Ler o sinal do coeficiente ao quadrado"
     ]
   },
   {
-    "label": "Coefficients and predictors",
-    "section": "Coefficients and predictors",
+    "label": "Coeficientes e preditores",
+    "section": "Coeficientes e preditores",
     "subgoals": [
-      "Treat each power as a separate predictor",
-      "Test the squared coefficient",
-      "Centre the predictor before fitting"
+      "Tratar cada potência como um preditor separado",
+      "Testar o coeficiente ao quadrado",
+      "Centralizar o preditor antes do ajuste"
     ]
   },
   {
-    "label": "Interactions",
-    "section": "Interactions",
+    "label": "Interações",
+    "section": "Interações",
     "subgoals": [
-      "Distinguish a product term from a power term",
-      "Count interaction terms for several predictors",
-      "Choose the term from the mechanism"
+      "Distinguir um termo de produto de um termo de potência",
+      "Contar termos de interação para vários preditores",
+      "Escolher o termo a partir do mecanismo"
     ]
   }
 ]

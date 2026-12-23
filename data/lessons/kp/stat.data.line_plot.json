@@ -1,29 +1,29 @@
 [
   {
-    "label": "Modeling data with two variables",
-    "section": "Modeling data with two variables",
+    "label": "Modelagem de dados com duas variáveis",
+    "section": "Modelando dados com duas variáveis",
     "subgoals": [
-      "Plot yearly top-1% shares from the table",
-      "Spot the 2008 dip and 2020 drop on the curve",
-      "Read the rising concentration trend off the graph"
+      "Marcar no gráfico as parcelas anuais do 1% mais rico a partir da tabela",
+      "Identificar a queda de 2008 e a queda de 2020 na curva",
+      "Ler no gráfico a tendência de concentração crescente"
     ]
   },
   {
-    "label": "Patterns in Tables",
-    "section": "Patterns in Tables",
+    "label": "Padrões em tabelas",
+    "section": "Padrões em tabelas",
     "subgoals": [
-      "Pair each left entry with its right assignment",
-      "Double 5 into 10 for the numeric table",
-      "Fill the missing (5,10) point from the pattern"
+      "Relacionar cada entrada da esquerda com sua atribuição da direita",
+      "Dobrar 5 para obter 10 na tabela numérica",
+      "Completar o ponto (5,10) que falta a partir do padrão"
     ]
   },
   {
-    "label": "Rate of Change",
-    "section": "Rate of Change",
+    "label": "Taxa de variação",
+    "section": "Taxa de variação",
     "subgoals": [
-      "Subtract 19887 - 17458 into 2429 diagnoses",
-      "Divide 2429 by 10 years into 242.9/year",
-      "Price one extra hour at $15 for the wage rate"
+      "Subtrair 19887 - 17458 para obter 2429 diagnósticos",
+      "Dividir 2429 por 10 anos para obter 242,9 por ano",
+      "Calcular o valor de uma hora extra a 15 reais para a taxa de salário"
     ]
   }
 ]

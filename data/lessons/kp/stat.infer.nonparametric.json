@@ -1,29 +1,29 @@
 [
   {
-    "label": "When normality is not available",
-    "section": "When normality is not available",
+    "label": "Quando a normalidade não está disponível",
+    "section": "Quando a normalidade não está disponível",
     "subgoals": [
-      "Recognise ordinal data and outliers",
-      "Weaken the distributional assumption",
-      "Keep independence"
+      "Reconhecer dados ordinais e valores atípicos",
+      "Enfraquecer a suposição de distribuição",
+      "Manter a independência"
     ]
   },
   {
-    "label": "Worked: the sign test",
-    "section": "Worked: the sign test",
+    "label": "Resolvido: o teste dos sinais",
+    "section": "Resolvido: o teste dos sinais",
     "subgoals": [
-      "Reduce pairs to signs",
-      "Use the binomial null with p = 1/2",
-      "Compare the positive count with the binomial"
+      "Reduzir pares a sinais",
+      "Usar a hipótese nula binomial com p = 1/2",
+      "Comparar a contagem de positivos com a binomial"
     ]
   },
   {
-    "label": "Ranks and the cost of fewer assumptions",
-    "section": "Ranks and the cost of fewer assumptions",
+    "label": "Postos e o custo de menos suposições",
+    "section": "Postos e o custo de menos suposições",
     "subgoals": [
-      "Rank absolute differences for Wilcoxon",
-      "Accept lower power under normality",
-      "Choose by the plausibility of the assumptions"
+      "Ordenar as diferenças absolutas para o teste de Wilcoxon",
+      "Aceitar menor poder sob normalidade",
+      "Escolher pela plausibilidade das suposições"
     ]
   }
 ]

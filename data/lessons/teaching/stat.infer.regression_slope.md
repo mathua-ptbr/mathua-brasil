@@ -1,25 +1,25 @@
-# Inference for the regression slope
+# Inferência para o coeficiente angular da regressão
 
-The fitted slope is an estimate from one sample. Inference for the slope asks whether the population slope could be zero, which would mean no straight-line relationship.
+O coeficiente angular ajustado é uma estimativa obtida a partir de uma amostra. A inferência para o coeficiente angular pergunta se o coeficiente angular populacional poderia ser zero, o que significaria ausência de relação linear.
 
-## The slope as an estimate
+## O coeficiente angular como estimativa
 
-The null hypothesis is usually $H_0: \beta_1 = 0$. The alternative says the population slope is positive, negative or nonzero.
+A hipótese nula geralmente é $H_0: \beta_1 = 0$. A hipótese alternativa afirma que o coeficiente angular populacional é positivo, negativo ou diferente de zero.
 
-A nonzero sample slope is not enough on its own. Random samples from a population with zero slope can still produce a sloping least-squares line.
+Um coeficiente angular amostral diferente de zero não é suficiente por si só. Amostras aleatórias provenientes de uma população com coeficiente angular zero ainda podem produzir uma reta de mínimos quadrados inclinada.
 
-## Standard error of the slope
+## Erro padrão do coeficiente angular
 
-The standard error of the slope measures how much the estimate would vary across samples. It grows with the residual spread and shrinks as the values of the explanatory variable spread out.
+O erro padrão do coeficiente angular mede o quanto a estimativa variaria entre amostras. Ele cresce com a dispersão dos resíduos e diminui à medida que os valores da variável explicativa se espalham.
 
-More observations and a wider range of $x$ values both make the slope more precise. Extrapolating far beyond the observed range remains risky even when the slope is precise.
+Mais observações e uma amplitude maior de valores de $x$ tornam o coeficiente angular mais preciso. Extrapolar muito além do intervalo observado continua sendo arriscado mesmo quando o coeficiente angular é preciso.
 
-## Testing the slope
+## Teste para o coeficiente angular
 
-The test statistic is
+A estatística de teste é
 
 $$t = \frac{b_1}{SE(b_1)},$$
 
-with $n - 2$ degrees of freedom for a simple linear regression. For a simple regression, testing a zero slope gives the same p-value as testing a zero correlation.
+com $n - 2$ graus de liberdade para uma regressão linear simples. Para uma regressão simples, testar um coeficiente angular nulo fornece o mesmo valor-p que testar uma correlação nula.
 
-A confidence interval for the slope combines the estimate with its standard error. If the interval excludes zero, the data are inconsistent with a zero population slope at that confidence level.
+Um intervalo de confiança para o coeficiente angular combina a estimativa com seu erro padrão. Se o intervalo exclui o zero, os dados são inconsistentes com um coeficiente angular populacional nulo naquele nível de confiança.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the missingness mechanism",
-    "section": "Identify the missingness mechanism",
+    "label": "Identificar o mecanismo de ausência",
+    "section": "Identifique o mecanismo de ausência",
     "subgoals": [
-      "State the governing relation for missing-data mechanisms and imputation",
-      "Identify the quantities in the identify the missingness mechanism step",
-      "Carry out the identify the missingness mechanism computation"
+      "Enunciar a relação que governa os mecanismos de dados ausentes e a imputação",
+      "Identificar as quantidades na etapa de identificar o mecanismo de ausência",
+      "Executar o cálculo da etapa de identificar o mecanismo de ausência"
     ]
   },
   {
-    "label": "Impute a value",
-    "section": "Impute a value",
+    "label": "Imputar um valor",
+    "section": "Impute um valor",
     "subgoals": [
-      "State the governing relation for missing-data mechanisms and imputation",
-      "Identify the quantities in the impute a value step",
-      "Carry out the impute a value computation"
+      "Enunciar a relação que governa os mecanismos de dados ausentes e a imputação",
+      "Identificar as quantidades na etapa de imputar um valor",
+      "Executar o cálculo da etapa de imputar um valor"
     ]
   },
   {
-    "label": "Measure the bias",
-    "section": "Measure the bias",
+    "label": "Medir o viés",
+    "section": "Meça o viés",
     "subgoals": [
-      "State the governing relation for missing-data mechanisms and imputation",
-      "Identify the quantities in the measure the bias step",
-      "Carry out the measure the bias computation"
+      "Enunciar a relação que governa os mecanismos de dados ausentes e a imputação",
+      "Identificar as quantidades na etapa de medir o viés",
+      "Executar o cálculo da etapa de medir o viés"
     ]
   }
 ]

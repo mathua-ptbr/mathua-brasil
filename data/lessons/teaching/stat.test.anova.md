@@ -1,17 +1,17 @@
-# One-Way ANOVA
+# ANOVA de um fator
 
-**One-way ANOVA:** Compare the means of $k$ groups by splitting the total variation into a between-group part and a within-group part. The test statistic is $F = \mathrm{MSB}/\mathrm{MSW}$, where each mean square is a sum of squares divided by its degrees of freedom.
+**ANOVA de um fator:** Compare as médias de $k$ grupos dividindo a variação total em uma parte entre grupos e uma parte dentro dos grupos. A estatística de teste é $F = \mathrm{MSB}/\mathrm{MSW}$, em que cada quadrado médio é uma soma de quadrados dividida pelos seus graus de liberdade.
 
-## Comparing several means at once
+## Comparando várias médias ao mesmo tempo
 
-Running many pairwise t tests inflates the chance of a false positive. ANOVA asks one question instead: is the variation between group means larger than the variation inside the groups? If the groups are all draws from the same population, both mean squares estimate the same variance and F is near 1.
+Executar muitos testes t pareados infla a chance de um falso positivo. A ANOVA faz uma única pergunta: a variação entre as médias dos grupos é maior que a variação dentro dos grupos? Se os grupos são todos amostras da mesma população, ambos os quadrados médios estimam a mesma variância e F fica próximo de 1.
 
-## Worked: three groups
+## Resolvido: três grupos
 
-1. Groups 1, 3; 3, 5; 5, 7 have means 2, 4, 6 and grand mean 4.
-2. Between: $2(2-4)^2 + 2(4-4)^2 + 2(6-4)^2 = 16$ on 2 degrees of freedom, so MSB = 8.
-3. Within: each group contributes 2, so SSW = 6 on 3 degrees of freedom, MSW = 2, and $F = 8/2 = 4$.
+1. Os grupos 1, 3; 3, 5; 5, 7 têm médias 2, 4, 6 e média geral 4.
+2. Entre grupos: $2(2-4)^2 + 2(4-4)^2 + 2(6-4)^2 = 16$ com 2 graus de liberdade, então MSB = 8.
+3. Dentro dos grupos: cada grupo contribui com 2, então SSW = 6 com 3 graus de liberdade, MSW = 2, e $F = 8/2 = 4$.
 
-## The F ratio
+## A razão F
 
-F near 1 means the between-group spread is what chance alone would produce; large F means the group means are farther apart than the within-group noise explains. The F distribution depends on both degrees of freedom, $k - 1$ and $N - k$. A significant F says at least one mean differs, not which one, so follow-up comparisons are needed.
+F próximo de 1 significa que a dispersão entre os grupos é o que o acaso sozinho produziria; F grande significa que as médias dos grupos estão mais distantes do que o ruído dentro dos grupos explica. A distribuição F depende de ambos os graus de liberdade, $k - 1$ e $N - k$. Um F significativo diz que ao menos uma média difere, mas não qual delas, então comparações de acompanhamento são necessárias.

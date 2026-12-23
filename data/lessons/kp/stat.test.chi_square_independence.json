@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two categorical variables",
-    "section": "Two categorical variables",
+    "label": "Duas variáveis categóricas",
+    "section": "Duas variáveis categóricas",
     "subgoals": [
-      "Build a contingency table",
-      "State the independence hypotheses",
-      "Identify rows and columns"
+      "Construir uma tabela de contingência",
+      "Enunciar as hipóteses de independência",
+      "Identificar linhas e colunas"
     ]
   },
   {
-    "label": "Expected counts and degrees of freedom",
-    "section": "Expected counts and degrees of freedom",
+    "label": "Contagens esperadas e graus de liberdade",
+    "section": "Contagens esperadas e graus de liberdade",
     "subgoals": [
-      "Multiply row total by column total",
-      "Divide by the grand total",
-      "Compute (r-1)(c-1)"
+      "Multiplicar o total da linha pelo total da coluna",
+      "Dividir pelo total geral",
+      "Calcular (r-1)(c-1)"
     ]
   },
   {
-    "label": "Cell contributions",
-    "section": "Cell contributions",
+    "label": "Contribuições das células",
+    "section": "Contribuições das células",
     "subgoals": [
-      "Subtract E from O",
-      "Square the difference",
-      "Divide by E and sum over cells"
+      "Subtrair E de O",
+      "Elevar a diferença ao quadrado",
+      "Dividir por E e somar sobre as células"
     ]
   }
 ]

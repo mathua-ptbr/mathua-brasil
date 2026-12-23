@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is the exponential probability distribution",
-    "section": "What is the exponential probability distribution",
+    "label": "O que é a distribuição de probabilidade exponencial",
+    "section": "O que é a distribuição exponencial de probabilidade",
     "subgoals": [
-      "Write f(x;lambda) = lambda*e^(-lambda*x) for x > 0",
-      "Raise the rate lambda to shorten waits",
-      "Integrate lambda*e^(-lambda*x) over [0,inf) into 1"
+      "Escrever f(x;lambda) = lambda*e^(-lambda*x) para x > 0",
+      "Aumentar a taxa lambda para encurtar as esperas",
+      "Integrar lambda*e^(-lambda*x) em [0,inf) resultando em 1"
     ]
   },
   {
-    "label": "Key features",
-    "section": "Key features",
+    "label": "Características principais",
+    "section": "Características principais",
     "subgoals": [
-      "Write f(x) = lambda*e^(-lambda*x) for x >= 0",
-      "Read mu = 1/lambda off the rate",
-      "Square into sigma^2 = 1/lambda^2 with sigma = 1/lambda"
+      "Escrever f(x) = lambda*e^(-lambda*x) para x >= 0",
+      "Ler mu = 1/lambda a partir da taxa",
+      "Elevar ao quadrado para obter sigma^2 = 1/lambda^2 com sigma = 1/lambda"
     ]
   },
   {
-    "label": "Expected value and variance of the exponential distribution",
-    "section": "Expected value and variance of the exponential distribution",
+    "label": "Valor esperado e variância da distribuição exponencial",
+    "section": "Valor esperado e variância da distribuição exponencial",
     "subgoals": [
-      "Integrate x*lambda*e^(-lambda*x) into 1/lambda",
-      "Evaluate E(X^2) = 2/lambda^2 by parts",
-      "Subtract 2/lambda^2 - 1/lambda^2 into sigma^2"
+      "Integrar x*lambda*e^(-lambda*x) resultando em 1/lambda",
+      "Calcular E(X^2) = 2/lambda^2 por partes",
+      "Subtrair 2/lambda^2 - 1/lambda^2 resultando em sigma^2"
     ]
   }
 ]

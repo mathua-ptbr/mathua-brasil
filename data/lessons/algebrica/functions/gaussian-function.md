@@ -1,41 +1,41 @@
-## Definition
+## Definição
 
-A Gaussian function of a real variable is a real multiple of the exponential function with a negative quadratic exponent. Its general form depends on three parameters:
+Uma função gaussiana de variável real é um múltiplo real da função exponencial com expoente quadrático negativo. Sua forma geral depende de três parâmetros:
 
 $$f(x) = ae^{-\frac{(x-b)^{2}}{2c^{2}}}$$
 
-Here $a$ and $b$ are real and $c \neq 0.$ Replacing $c$ by $-c$ leaves the function unchanged, so we take $c > 0.$ We assume $a > 0.$ Under these assumptions, $a$ is the maximum value, $b$ is the center, and $c$ controls the width.
+Aqui $a$ e $b$ são reais e $c \neq 0.$ Substituir $c$ por $-c$ deixa a função inalterada, então tomamos $c > 0.$ Supomos $a > 0.$ Sob essas hipóteses, $a$ é o valor máximo, $b$ é o centro e $c$ controla a largura.
 
 ![](/diagrams/algebrica/gaussian-function-1.svg)
 
-+ The domain is $\mathbb{R},$ because the formula is defined for every real $x.$
-+ Since $a > 0$ and the exponential is positive, $f(x) > 0$ for every $x,$ and the range is $(0, a].$
-+ The graph is symmetric about $x = b.$
-+ The limits at infinity are $\lim_{x \to -\infty} f(x) = 0$ and $\lim_{x \to +\infty} f(x) = 0,$ so the horizontal axis is a horizontal asymptote.
++ O domínio é $\mathbb{R},$ porque a fórmula está definida para todo $x$ real.
++ Como $a > 0$ e a exponencial é positiva, $f(x) > 0$ para todo $x,$ e a imagem é $(0, a].$
++ O gráfico é simétrico em relação a $x = b.$
++ Os limites no infinito são $\lim_{x \to -\infty} f(x) = 0$ e $\lim_{x \to +\infty} f(x) = 0,$ então o eixo horizontal é uma assíntota horizontal.
 
-The exponent $-(x-b)^{2}/(2c^{2})$ has maximum 0 at $x = b.$ Since the exponential is strictly increasing, $f$ has maximum value $a$ at the same point. Its tails satisfy $\lim_{|x| \to +\infty}f(x)e^{k|x|} = 0$ for every $k > 0.$
+O expoente $-(x-b)^{2}/(2c^{2})$ tem máximo 0 em $x = b.$ Como a exponencial é estritamente crescente, $f$ tem valor máximo $a$ no mesmo ponto. Suas caudas satisfazem $\lim_{|x| \to +\infty}f(x)e^{k|x|} = 0$ para todo $k > 0.$
 
 - - -
 
-Dividing by $a$ and setting $t = (x-b)/c$ gives the reduced Gaussian:
+Dividindo por $a$ e fazendo $t = (x-b)/c$ obtemos a gaussiana reduzida:
 
 $$g(t) = e^{-\frac{t^{2}}{2}}$$
 
-In the identity $f(x) = ag((x-b)/c),$ the parameter $b$ translates the graph horizontally, $c$ scales it horizontally, and $a$ scales it vertically. The properties of $g$ transfer to $f$ under this change of variable.
+Na identidade $f(x) = ag((x-b)/c),$ o parâmetro $b$ translada o gráfico horizontalmente, $c$ o escala horizontalmente e $a$ o escala verticalmente. As propriedades de $g$ se transferem para $f$ por essa mudança de variável.
 
-## Derivative and monotonicity
+## Derivada e monotonicidade
 
-Differentiating the exponent and applying the chain rule gives a derivative proportional to $f:$
+Derivando o expoente e aplicando a regra da cadeia obtemos uma derivada proporcional a $f:$
 
 $$f'(x) = -\frac{a(x-b)}{c^{2}}e^{-\frac{(x-b)^{2}}{2c^{2}}} = -\frac{x-b}{c^{2}}f(x)$$
 
-Since $f(x) > 0$ for every $x,$ the sign of $f'$ is opposite to the sign of $x - b.$ The function is therefore strictly increasing on $(-\infty, b)$ and strictly decreasing on $(b, +\infty),$ with a single stationary point at $x = b.$ That point is an absolute maximum with value $a,$ and the function has no local minimum.
+Como $f(x) > 0$ para todo $x,$ o sinal de $f'$ é oposto ao sinal de $x - b.$ A função é, portanto, estritamente crescente em $(-\infty, b)$ e estritamente decrescente em $(b, +\infty),$ com um único ponto estacionário em $x = b.$ Esse ponto é um máximo absoluto com valor $a,$ e a função não tem mínimo local.
 
-> The identity $f'(x) = -\dfrac{x-b}{c^{2}}f(x)$ shows that $f$ solves the separable differential equation $y' = -\dfrac{x-b}{c^{2}}y.$ Separating the variables and imposing $y(b) = a$ recovers $f$ uniquely. Its relative rate of change is $f'(x)/f(x) = -(x-b)/c^{2},$ a decreasing linear function of $x.$
+> A identidade $f'(x) = -\dfrac{x-b}{c^{2}}f(x)$ mostra que $f$ resolve a equação diferencial separável $y' = -\dfrac{x-b}{c^{2}}y.$ Separando as variáveis e impondo $y(b) = a$ recuperamos $f$ de forma única. Sua taxa de variação relativa é $f'(x)/f(x) = -(x-b)/c^{2},$ uma função afim decrescente de $x.$
 
-## Inflection points and concavity
+## Pontos de inflexão e concavidade
 
-Differentiating $f'(x) = -\dfrac{x-b}{c^{2}}f(x)$ with the product rule and substituting the expression for $f'$ gives the second derivative:
+Derivando $f'(x) = -\dfrac{x-b}{c^{2}}f(x)$ com a regra do produto e substituindo a expressão de $f'$ obtemos a segunda derivada:
 
 $$
 \begin{align}
@@ -45,65 +45,65 @@ f''(x) &= -\frac{1}{c^{2}}f(x) - \frac{x-b}{c^{2}}f'(x) \\[6pt]
 \end{align}
 $$
 
-Since $f(x)/c^{2} > 0,$ $f''$ has the sign of $(x-b)^{2} - c^{2}.$ This expression is negative on $(b-c, b+c),$ positive outside this interval, and zero at $x = b-c$ and $x = b+c.$ Hence the function is concave downward on $(b-c, b+c)$ and concave upward outside this interval, with inflection points at:
+Como $f(x)/c^{2} > 0,$ $f''$ tem o sinal de $(x-b)^{2} - c^{2}.$ Essa expressão é negativa em $(b-c, b+c),$ positiva fora desse intervalo e nula em $x = b-c$ e $x = b+c.$ Logo a função é côncava para baixo em $(b-c, b+c)$ e côncava para cima fora desse intervalo, com pontos de inflexão em:
 
 $$x = b - c \qquad x = b + c$$
 
-The function has the same value at both inflection points:
+A função tem o mesmo valor nos dois pontos de inflexão:
 
-$$f(b \pm c) = ae^{-\frac{1}{2}} \approx 0.6065a$$
+$$f(b \pm c) = ae^{-\frac{1}{2}} \approx 0{,}6065a$$
 
-The horizontal distance from the axis of symmetry to either inflection point is $c.$
+A distância horizontal do eixo de simetria a qualquer um dos pontos de inflexão é $c.$
 
-## Width at half maximum
+## Largura à meia altura
 
-A second measure of the spread is the width of the curve at half its height. Setting $f(x) = a/2$ and dividing by $a$ gives:
+Uma segunda medida da dispersão é a largura da curva na metade de sua altura. Fazendo $f(x) = a/2$ e dividindo por $a$ obtemos:
 
 $$e^{-\frac{(x-b)^{2}}{2c^{2}}} = \frac{1}{2}$$
 
-Taking logarithms of both sides and using $\ln(1/2) = -\ln 2$ gives $(x-b)^{2} = 2c^{2}\ln 2,$ so the two solutions are:
+Tomando logaritmos de ambos os lados e usando $\ln(1/2) = -\ln 2$ obtemos $(x-b)^{2} = 2c^{2}\ln 2,$ então as duas soluções são:
 
 $$x = b \pm c\sqrt{2\ln 2}$$
 
-Their distance is the full width at half maximum:
+A distância entre elas é a largura total à meia altura:
 
-$$\mathrm{FWHM} = 2c\sqrt{2\ln 2} \approx 2.3548c$$
+$$\mathrm{FWHM} = 2c\sqrt{2\ln 2} \approx 2{,}3548c$$
 
-The full width at half maximum is independent of $a$ and $b.$ Multiplying $c$ by a positive factor $k$ multiplies the width by $k$ and leaves the maximum value $a$ unchanged.
+A largura total à meia altura é independente de $a$ e $b.$ Multiplicar $c$ por um fator positivo $k$ multiplica a largura por $k$ e deixa o valor máximo $a$ inalterado.
 
-## The Gaussian integral
+## A integral gaussiana
 
-The area under the curve is finite despite its unbounded domain. We first evaluate the improper integral:
+A área sob a curva é finita apesar de seu domínio ilimitado. Primeiro calculamos a integral imprópria:
 
 $$I = \int_{-\infty}^{+\infty} e^{-x^{2}} \ dx = \sqrt{\pi}$$
 
-Since the integrand has no elementary antiderivative, we compute $I^{2}.$ Writing the second factor with a different variable of integration, the square is a double integral over the plane:
+Como o integrando não tem primitiva elementar, calculamos $I^{2}.$ Escrevendo o segundo fator com uma variável de integração diferente, o quadrado é uma integral dupla sobre o plano:
 
 $$I^{2} = \left(\int_{-\infty}^{+\infty} e^{-x^{2}} \ dx\right)\left(\int_{-\infty}^{+\infty} e^{-y^{2}} \ dy\right) = \iint_{\mathbb{R}^{2}} e^{-(x^{2}+y^{2})} \ dx \ dy$$
 
-Because the integrand is nonnegative, Tonelli's theorem justifies the double-integral identity.
+Como o integrando é não negativo, o teorema de Tonelli justifica a identidade da integral dupla.
 
 - - -
 
-The exponent depends on $x$ and $y$ only through $x^{2} + y^{2},$ so we use polar coordinates. With $x = r\cos\theta$ and $y = r\sin\theta,$ we have $x^{2} + y^{2} = r^{2},$ the area element is $r \ dr \ d\theta,$ and $\mathbb{R}^{2}$ corresponds to $r \in [0, +\infty)$ and $\theta \in [0, 2\pi]:$
+O expoente depende de $x$ e $y$ apenas por meio de $x^{2} + y^{2},$ então usamos coordenadas polares. Com $x = r\cos\theta$ e $y = r\sin\theta,$ temos $x^{2} + y^{2} = r^{2},$ o elemento de área é $r \ dr \ d\theta,$ e $\mathbb{R}^{2}$ corresponde a $r \in [0, +\infty)$ e $\theta \in [0, 2\pi]:$
 
 $$I^{2} = \int_{0}^{2\pi} \int_{0}^{+\infty} e^{-r^{2}} r \ dr \ d\theta$$
 
-The substitution $u = r^{2},$ with $du = 2r \ dr,$ gives:
+A substituição $u = r^{2},$ com $du = 2r \ dr,$ dá:
 
 $$\int_{0}^{+\infty} e^{-r^{2}} r \ dr = \frac{1}{2}\int_{0}^{+\infty} e^{-u} \ du = \frac{1}{2}$$
 
-Since the inner integral equals $1/2,$ the remaining integral is:
+Como a integral interna é igual a $1/2,$ a integral restante é:
 
 $$I^{2} = \int_{0}^{2\pi} \frac{1}{2} \ d\theta = \pi$$
 
-Since the integrand is positive, $I > 0,$ so $I = \sqrt{\pi}.$
+Como o integrando é positivo, $I > 0,$ então $I = \sqrt{\pi}.$
 
-> The change to polar coordinates works because the level curves of $e^{-(x^{2}+y^{2})}$ are circles centered at the origin.
+> A mudança para coordenadas polares funciona porque as curvas de nível de $e^{-(x^{2}+y^{2})}$ são circunferências centradas na origem.
 
-## Area under a general Gaussian
+## Área sob uma gaussiana geral
 
-The value of $I$ determines the area under any curve of the form $ae^{-(x-b)^{2}/(2c^{2})}.$ The substitution $t = (x-b)/(c\sqrt{2}),$ with $dx = c\sqrt{2} \ dt,$ turns the exponent into $-t^{2}$ and leaves the limits at $\pm\infty$ unchanged:
+O valor de $I$ determina a área sob qualquer curva da forma $ae^{-(x-b)^{2}/(2c^{2})}.$ A substituição $t = (x-b)/(c\sqrt{2}),$ com $dx = c\sqrt{2} \ dt,$ transforma o expoente em $-t^{2}$ e deixa os limites em $\pm\infty$ inalterados:
 
 $$
 \begin{align}
@@ -113,94 +113,94 @@ $$
 \end{align}
 $$
 
-The area is proportional to the height $a$ and to the width parameter $c,$ and it is independent of the center $b,$ since a translation leaves the area unchanged.
+A área é proporcional à altura $a$ e ao parâmetro de largura $c,$ e é independente do centro $b,$ pois uma translação deixa a área inalterada.
 
 ![](/diagrams/algebrica/gaussian-function-2.svg)
 
-Unit area requires $ac\sqrt{2\pi} = 1,$ so $a = 1/(c\sqrt{2\pi}).$ The normalized function is:
+Área unitária exige $ac\sqrt{2\pi} = 1,$ então $a = 1/(c\sqrt{2\pi}).$ A função normalizada é:
 
 $$f(x) = \frac{1}{c\sqrt{2\pi}}e^{-\frac{(x-b)^{2}}{2c^{2}}}$$
 
-This is the density of the normal distribution with mean $b$ and standard deviation $c.$ It is nonnegative and has total integral 1, the two requirements for a probability density. Its axis of symmetry is $x = b,$ and the horizontal distance from this line to either inflection point is the standard deviation $c.$
+Esta é a densidade da distribuição normal com média $b$ e desvio padrão $c.$ Ela é não negativa e tem integral total 1, os dois requisitos para uma densidade de probabilidade. Seu eixo de simetria é $x = b,$ e a distância horizontal dessa reta a qualquer um dos pontos de inflexão é o desvio padrão $c.$
 
-## The error function
+## A função erro
 
-The function $e^{-x^{2}}$ has no elementary antiderivative. The error function is its definite integral from 0 to $x,$ scaled so that its limit at $+\infty$ is $1:$
+A função $e^{-x^{2}}$ não tem primitiva elementar. A função erro é sua integral definida de 0 a $x,$ escalada de modo que seu limite em $+\infty$ seja $1:$
 
 $$\mathrm{erf}(x) = \frac{2}{\sqrt{\pi}}\int_{0}^{x} e^{-t^{2}} \ dt$$
 
-Since $I = \sqrt{\pi}$ and the integrand is even, $\int_{0}^{+\infty} e^{-t^{2}} \ dt = \sqrt{\pi}/2.$ Thus the factor $2/\sqrt{\pi}$ makes $\mathrm{erf}(x)$ tend to 1 as $x \to +\infty.$ The integral of an even function from 0 to $x$ is odd, and the positive integrand makes $\mathrm{erf}$ strictly increasing. By oddness, $\mathrm{erf}(x)$ tends to $-1$ as $x \to -\infty,$ so its range is $(-1, 1),$ and $\mathrm{erf}(0) = 0.$
+Como $I = \sqrt{\pi}$ e o integrando é par, $\int_{0}^{+\infty} e^{-t^{2}} \ dt = \sqrt{\pi}/2.$ Assim, o fator $2/\sqrt{\pi}$ faz $\mathrm{erf}(x)$ tender a 1 quando $x \to +\infty.$ A integral de uma função par de 0 a $x$ é ímpar, e o integrando positivo faz $\mathrm{erf}$ estritamente crescente. Pela imparidade, $\mathrm{erf}(x)$ tende a $-1$ quando $x \to -\infty,$ então sua imagem é $(-1, 1),$ e $\mathrm{erf}(0) = 0.$
 
-The cumulative distribution function $\Phi$ of the standard normal variable is a rescaling of $\mathrm{erf}.$ Splitting the integral defining $\Phi$ at the origin and substituting $t = u\sqrt{2}$ gives:
+A função de distribuição acumulada $\Phi$ da variável normal padrão é um reescalonamento de $\mathrm{erf}.$ Dividindo a integral que define $\Phi$ na origem e substituindo $t = u\sqrt{2}$ obtemos:
 
 $$\Phi(z) = \frac{1}{2}\left(1 + \mathrm{erf}\left(\frac{z}{\sqrt{2}}\right)\right)$$
 
-The standard normal Z table lists values of $\Phi$ obtained from this identity or from numerical integration of the density.
+A tabela Z da normal padrão lista valores de $\Phi$ obtidos a partir dessa identidade ou da integração numérica da densidade.
 
-## Moments of the Gaussian
+## Momentos da gaussiana
 
-For $\lambda > 0,$ the Gaussian integral determines $\int_{-\infty}^{+\infty} x^{n}e^{-\lambda x^{2}} \ dx$ for every nonnegative integer $n.$ When $n = 0,$ the substitution $t = x\sqrt{\lambda}$ gives:
+Para $\lambda > 0,$ a integral gaussiana determina $\int_{-\infty}^{+\infty} x^{n}e^{-\lambda x^{2}} \ dx$ para todo inteiro não negativo $n.$ Quando $n = 0,$ a substituição $t = x\sqrt{\lambda}$ dá:
 
 $$J(\lambda) = \int_{-\infty}^{+\infty} e^{-\lambda x^{2}} \ dx = \sqrt{\frac{\pi}{\lambda}}$$
 
-For $\lambda > 0,$ exponential decay justifies differentiation under the integral sign. Differentiating with respect to $\lambda$ brings down a factor $-x^{2}:$
+Para $\lambda > 0,$ o decaimento exponencial justifica a derivação sob o sinal da integral. Derivar em relação a $\lambda$ traz um fator $-x^{2}:$
 
 $$\int_{-\infty}^{+\infty} x^{2}e^{-\lambda x^{2}} \ dx = -J'(\lambda) = \frac{1}{2}\sqrt{\frac{\pi}{\lambda^{3}}}$$
 
-Each differentiation with respect to $\lambda$ raises the exponent of $x$ by two, so repeated differentiation gives every even case. When $n$ is odd, the integrand is odd and the integral vanishes.
+Cada derivação em relação a $\lambda$ aumenta o expoente de $x$ em dois, então derivações repetidas dão todos os casos pares. Quando $n$ é ímpar, o integrando é ímpar e a integral se anula.
 
 - - -
 
-Applying the case $n = 2$ with $\lambda = 1/2$ and dividing by the normalizing constant $\sqrt{2\pi}$ gives the variance of the standard normal variable:
+Aplicando o caso $n = 2$ com $\lambda = 1/2$ e dividindo pela constante de normalização $\sqrt{2\pi}$ obtemos a variância da variável normal padrão:
 
 $$\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{+\infty} x^{2}e^{-\frac{x^{2}}{2}} \ dx = \frac{1}{\sqrt{2\pi}}\sqrt{2\pi} = 1$$
 
-For the general density, the substitution $x = b + ct$ reduces the integrals for the expected value and variance to standard normal integrals. Hence the expected value is $b$ and the variance is $c^{2}.$ For $n \geq 1,$ the even moments of the standard normal variable are the products of the odd integers up to $2n-1:$
+Para a densidade geral, a substituição $x = b + ct$ reduz as integrais do valor esperado e da variância a integrais da normal padrão. Logo o valor esperado é $b$ e a variância é $c^{2}.$ Para $n \geq 1,$ os momentos pares da variável normal padrão são os produtos dos inteiros ímpares até $2n-1:$
 
 $$E(X^{2n}) = (2n-1)!! = 1 \cdot 3 \cdot 5 \cdots (2n-1)$$
 
-The odd moments are 0 by symmetry. The substitution $t = u^{2}$ in $\Gamma(1/2) = \int_{0}^{+\infty} t^{-1/2}e^{-t} \ dt$ gives:
+Os momentos ímpares são 0 por simetria. A substituição $t = u^{2}$ em $\Gamma(1/2) = \int_{0}^{+\infty} t^{-1/2}e^{-t} \ dt$ dá:
 
 $$\Gamma\left(\frac{1}{2}\right) = 2\int_{0}^{+\infty} e^{-u^{2}} \ du = \sqrt{\pi}$$
 
-Together with $\Gamma(s+1) = s\Gamma(s),$ this identity determines $\Gamma(n+1/2)$ for every nonnegative integer $n.$ These values occur in the normalizing constants of gamma distributions with half-integer shape parameters and chi-square distributions with odd degrees of freedom. A chi-square variable with $k$ degrees of freedom is the sum of the squares of $k$ independent standard normal variables.
+Junto com $\Gamma(s+1) = s\Gamma(s),$ essa identidade determina $\Gamma(n+1/2)$ para todo inteiro não negativo $n.$ Esses valores aparecem nas constantes de normalização de distribuições gama com parâmetros de forma semi-inteiros e de distribuições qui-quadrado com graus de liberdade ímpares. Uma variável qui-quadrado com $k$ graus de liberdade é a soma dos quadrados de $k$ variáveis normais padrão independentes.
 
-## Products and convolutions
+## Produtos e convoluções
 
-The product of two Gaussian functions is again a Gaussian function. Multiplying $e^{-(x-b_1)^{2}/(2c_1^{2})}$ and $e^{-(x-b_2)^{2}/(2c_2^{2})}$ adds the exponents, and the sum is a quadratic polynomial in $x$ with negative leading coefficient. After completing the square, that polynomial has the form $-(x-b_3)^{2}/(2c_3^{2}) + k,$ where $k$ is independent of $x.$ The parameters satisfy:
+O produto de duas funções gaussianas é novamente uma função gaussiana. Multiplicar $e^{-(x-b_1)^{2}/(2c_1^{2})}$ e $e^{-(x-b_2)^{2}/(2c_2^{2})}$ soma os expoentes, e a soma é um polinômio quadrático em $x$ com coeficiente líder negativo. Depois de completar o quadrado, esse polinômio tem a forma $-(x-b_3)^{2}/(2c_3^{2}) + k,$ em que $k$ é independente de $x.$ Os parâmetros satisfazem:
 
 $$\frac{1}{c_3^{2}} = \frac{1}{c_1^{2}} + \frac{1}{c_2^{2}} \qquad b_3 = c_3^{2}\left(\frac{b_1}{c_1^{2}} + \frac{b_2}{c_2^{2}}\right)$$
 
-The factor $e^{k}$ multiplies the two height factors. The product has center $b_3$ and width parameter $c_3.$ The reciprocals of the squared widths add, so the product is narrower than either factor.
+O fator $e^{k}$ multiplica os dois fatores de altura. O produto tem centro $b_3$ e parâmetro de largura $c_3.$ Os inversos das larguras ao quadrado se somam, então o produto é mais estreito que qualquer um dos fatores.
 
-The convolution of two normalized Gaussians is a normalized Gaussian. If $f_1$ and $f_2$ have parameters $(b_1, c_1)$ and $(b_2, c_2),$ completing the square in the convolution integral and using the Gaussian integral shows that the convolution has parameters:
+A convolução de duas gaussianas normalizadas é uma gaussiana normalizada. Se $f_1$ e $f_2$ têm parâmetros $(b_1, c_1)$ e $(b_2, c_2),$ completar o quadrado na integral de convolução e usar a integral gaussiana mostra que a convolução tem parâmetros:
 
 $$b = b_1 + b_2 \qquad c = \sqrt{c_1^{2} + c_2^{2}}$$
 
-The centers add, and the squared widths add. The convolution of two densities is the density of the sum of two independent variables. Hence a sum of independent normal variables is normal. Its mean and variance are the sums of the component means and variances. Among nondegenerate distributions stable under sums up to a change of location and scale, the normal distribution is the only one with finite variance. For independent, identically distributed random variables with finite nonzero variance, the central limit theorem states that their centered and scaled sums converge in distribution to a normal law.
+Os centros se somam, e as larguras ao quadrado se somam. A convolução de duas densidades é a densidade da soma de duas variáveis independentes. Logo, uma soma de variáveis normais independentes é normal. Sua média e sua variância são as somas das médias e das variâncias das componentes. Entre as distribuições não degeneradas estáveis sob somas a menos de uma mudança de locação e escala, a distribuição normal é a única com variância finita. Para variáveis aleatórias independentes e identicamente distribuídas com variância finita não nula, o teorema central do limite afirma que suas somas centradas e escaladas convergem em distribuição para uma lei normal.
 
-## Example
+## Exemplo
 
-Consider the function:
+Considere a função:
 
 $$f(x) = 5e^{-2(x-3)^{2}}$$
 
-Matching the exponent with the general form gives $b = 3$ and $\dfrac{1}{2c^{2}} = 2.$ Since $c > 0,$ the equation $c^{2} = \dfrac{1}{4}$ gives $c = \dfrac{1}{2}.$ The coefficient of the exponential gives $a = 5.$
+Igualando o expoente à forma geral obtemos $b = 3$ e $\dfrac{1}{2c^{2}} = 2.$ Como $c > 0,$ a equação $c^{2} = \dfrac{1}{4}$ dá $c = \dfrac{1}{2}.$ O coeficiente da exponencial dá $a = 5.$
 
-The maximum is $f(3) = 5,$ attained at $x = 3,$ and the curve is symmetric about the line $x = 3.$ The inflection points are at distance $c$ from the center:
+O máximo é $f(3) = 5,$ atingido em $x = 3,$ e a curva é simétrica em relação à reta $x = 3.$ Os pontos de inflexão estão à distância $c$ do centro:
 
-$$x = 3 - \frac{1}{2} = 2.5 \qquad x = 3 + \frac{1}{2} = 3.5$$
+$$x = 3 - \frac{1}{2} = 2{,}5 \qquad x = 3 + \frac{1}{2} = 3{,}5$$
 
-At both points the function has value $5e^{-1/2} \approx 3.033.$ The full width at half maximum is:
+Nos dois pontos a função tem valor $5e^{-1/2} \approx 3{,}033.$ A largura total à meia altura é:
 
-$$\mathrm{FWHM} = 2c\sqrt{2\ln 2} = \sqrt{2\ln 2} \approx 1.177$$
+$$\mathrm{FWHM} = 2c\sqrt{2\ln 2} = \sqrt{2\ln 2} \approx 1{,}177$$
 
-The area under the curve is $ac\sqrt{2\pi}:$
+A área sob a curva é $ac\sqrt{2\pi}:$
 
-$$\int_{-\infty}^{+\infty} 5e^{-2(x-3)^{2}} \ dx = 5 \cdot \frac{1}{2} \cdot \sqrt{2\pi} = \frac{5\sqrt{2\pi}}{2} \approx 6.267$$
+$$\int_{-\infty}^{+\infty} 5e^{-2(x-3)^{2}} \ dx = 5 \cdot \frac{1}{2} \cdot \sqrt{2\pi} = \frac{5\sqrt{2\pi}}{2} \approx 6{,}267$$
 
-Dividing $f$ by this area gives a function with unit integral:
+Dividindo $f$ por essa área obtemos uma função com integral unitária:
 
 $$\frac{2}{5\sqrt{2\pi}}f(x) = \frac{2}{\sqrt{2\pi}}e^{-2(x-3)^{2}}$$
 
-This function is the density of a normal distribution with mean 3, standard deviation $\dfrac{1}{2},$ and variance $\dfrac{1}{4}.$
+Essa função é a densidade de uma distribuição normal com média 3, desvio padrão $\dfrac{1}{2},$ e variância $\dfrac{1}{4}.$

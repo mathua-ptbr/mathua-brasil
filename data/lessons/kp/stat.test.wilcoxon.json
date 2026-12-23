@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rank the absolute differences",
-    "section": "Rank the absolute differences",
+    "label": "Ordenar as diferenças absolutas",
+    "section": "Ordenar as diferenças absolutas",
     "subgoals": [
-      "State the governing relation for the wilcoxon signed-rank test",
-      "Identify the quantities in the rank the absolute differences step",
-      "Carry out the rank the absolute differences computation"
+      "Enunciar a relação que rege o teste de postos sinalizados de Wilcoxon",
+      "Identificar as quantidades na etapa de ordenar as diferenças absolutas",
+      "Executar o cálculo de ordenar as diferenças absolutas"
     ]
   },
   {
-    "label": "Sum the signed ranks",
-    "section": "Sum the signed ranks",
+    "label": "Somar os postos sinalizados",
+    "section": "Somar os postos sinalizados",
     "subgoals": [
-      "State the governing relation for the wilcoxon signed-rank test",
-      "Identify the quantities in the sum the signed ranks step",
-      "Carry out the sum the signed ranks computation"
+      "Enunciar a relação que rege o teste de postos sinalizados de Wilcoxon",
+      "Identificar as quantidades na etapa de somar os postos sinalizados",
+      "Executar o cálculo de somar os postos sinalizados"
     ]
   },
   {
-    "label": "Read the test conclusion",
-    "section": "Read the test conclusion",
+    "label": "Ler a conclusão do teste",
+    "section": "Ler a conclusão do teste",
     "subgoals": [
-      "State the governing relation for the wilcoxon signed-rank test",
-      "Identify the quantities in the read the test conclusion step",
-      "Carry out the read the test conclusion computation"
+      "Enunciar a relação que rege o teste de postos sinalizados de Wilcoxon",
+      "Identificar as quantidades na etapa de ler a conclusão do teste",
+      "Executar o cálculo de ler a conclusão do teste"
     ]
   }
 ]

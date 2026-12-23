@@ -1,35 +1,35 @@
-# Coefficient of variation
+# Coeficiente de variação
 
-The coefficient of variation expresses the standard deviation as a fraction of the mean. A standard deviation of 5 points means something different for a test scored out of 20 and for a salary measured in thousands, so dividing by the mean produces a unitless number that can be compared across measurements. The result is usually written as a percentage.
+O coeficiente de variação expressa o desvio padrão como uma fração da média. Um desvio padrão de 5 pontos significa algo diferente para uma prova cuja nota máxima é 20 e para um salário medido em milhares, então dividir pela média produz um número adimensional que pode ser comparado entre medições. O resultado costuma ser escrito como porcentagem.
 
-## Spread relative to the mean
+## Dispersão em relação à média
 
-For a sample with mean \(\bar{x}\) and standard deviation \(s\), the coefficient of variation is
+Para uma amostra com média \(\bar{x}\) e desvio padrão \(s\), o coeficiente de variação é
 
 \[
 CV = \frac{s}{\bar{x}} \times 100\%.
 \]
 
-The mean must be positive for the ratio to be interpreted in the usual way, because a negative mean changes the sign without changing the spread. A coefficient of 20 percent says the typical distance from the mean is one fifth of the mean itself.
+A média deve ser positiva para que a razão seja interpretada da maneira usual, porque uma média negativa muda o sinal sem alterar a dispersão. Um coeficiente de 20 por cento diz que a distância típica em relação à média é um quinto da própria média.
 
-The measure is scale-free. Multiplying every observation by a constant multiplies both the mean and the standard deviation by that constant, so the ratio is unchanged. That is exactly what a comparison between centimetres and inches needs, and it is why the coefficient of variation appears whenever the units of two data sets differ.
+A medida é adimensional. Multiplicar todas as observações por uma constante multiplica tanto a média quanto o desvio padrão por essa constante, então a razão não se altera. É exatamente disso que uma comparação entre centímetros e metros precisa, e é por isso que o coeficiente de variação aparece sempre que as unidades de dois conjuntos de dados diferem.
 
-## Recovering the standard deviation
+## Recuperando o desvio padrão
 
-The formula can be read in reverse. Given a mean and a coefficient of variation, the standard deviation is
+A fórmula pode ser lida ao contrário. Dados uma média e um coeficiente de variação, o desvio padrão é
 
 \[
 s = \frac{CV \cdot \bar{x}}{100}.
 \]
 
-If a sample has mean 80 and a coefficient of variation of 60 percent, then \(s = 60 \times 80 / 100 = 48\). The same rearrangement recovers the mean when the standard deviation and the coefficient are known, provided the coefficient is not zero.
+Se uma amostra tem média 80 e coeficiente de variação de 60 por cento, então \(s = 60 \times 80 / 100 = 48\). O mesmo rearranjo recupera a média quando o desvio padrão e o coeficiente são conhecidos, desde que o coeficiente não seja zero.
 
-This direction is common in reporting. A journal may publish a mean and a coefficient of variation because the original standard deviation was measured on a different scale. Recovering the standard deviation puts the result back into the units of the data.
+Essa direção é comum em relatórios. Um periódico pode publicar uma média e um coeficiente de variação porque o desvio padrão original foi medido em uma escala diferente. Recuperar o desvio padrão devolve o resultado às unidades dos dados.
 
-## Comparing two samples
+## Comparando duas amostras
 
-Two samples are compared by forming the ratio of their coefficients of variation. A ratio above one says the first sample is more variable relative to its own mean, and a ratio below one says the opposite.
+Duas amostras são comparadas formando a razão entre seus coeficientes de variação. Uma razão acima de um diz que a primeira amostra é mais variável em relação à sua própria média, e uma razão abaixo de um diz o contrário.
 
-The comparison is only meaningful when both means are positive and measured on scales that can be rescaled. A coefficient of variation for a temperature in degrees Celsius is not comparable with one for a temperature in kelvin, because the zero point matters. For ratio-scale measurements such as length, mass or money, the comparison is safe.
+A comparação só faz sentido quando ambas as médias são positivas e medidas em escalas que podem ser reescaladas. Um coeficiente de variação para uma temperatura em graus Celsius não é comparável com um para uma temperatura em kelvin, porque o ponto zero importa. Para medições em escala de razão, como comprimento, massa ou dinheiro, a comparação é segura.
 
-Reporting the ratio rather than the two coefficients also removes the percent sign and makes the conclusion a single number. A ratio of 1.4 says the first sample is 40 percent more variable than the second, relative to their own means.
+Relatar a razão em vez dos dois coeficientes também elimina o sinal de porcentagem e transforma a conclusão em um único número. Uma razão de 1,4 diz que a primeira amostra é 40 por cento mais variável que a segunda, em relação às suas próprias médias.

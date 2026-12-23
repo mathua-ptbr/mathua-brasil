@@ -1,29 +1,29 @@
 [
   {
-    "label": "From the normal to the standard normal distribution",
-    "section": "From the normal to the standard normal distribution",
+    "label": "Da distribuição normal à distribuição normal padrão",
+    "section": "Da distribuição normal à distribuição normal padrão",
     "subgoals": [
-      "Define the standardization Z = (X - mu)/sigma",
-      "Convert a normal value to standard deviations from the mean",
-      "Standardize one value end to end"
+      "Definir a padronização Z = (X - mu)/sigma",
+      "Converter um valor normal em desvios padrão em relação à média",
+      "Padronizar um valor do início ao fim"
     ]
   },
   {
-    "label": "Standard Z Table",
-    "section": "Standard Z Table",
+    "label": "Tabela Z padrão",
+    "section": "Tabela Z padrão",
     "subgoals": [
-      "Map row plus column to one cumulative cell",
-      "Look up a cumulative probability by row and column",
-      "Cross-check a second cell"
+      "Mapear linha mais coluna para uma célula acumulada",
+      "Consultar uma probabilidade acumulada por linha e coluna",
+      "Conferir uma segunda célula"
     ]
   },
   {
-    "label": "Example 1 \u2014 reading P(Z < 0.16)",
-    "section": "Example 1",
+    "label": "Exemplo 1 — leitura de P(Z < 0,16)",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Split 0.16 into row 0.1 and column .06",
-      "Read the 0.5636 cell and derive complements",
-      "Derive P(Z > 0.16) as complement"
+      "Dividir 0,16 na linha 0,1 e na coluna 0,06",
+      "Ler a célula 0,5636 e obter os complementos",
+      "Obter P(Z > 0,16) como complemento"
     ]
   }
 ]

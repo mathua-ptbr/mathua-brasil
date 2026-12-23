@@ -1,17 +1,17 @@
-# The Wilcoxon signed-rank test
+# O teste de postos sinalizados de Wilcoxon
 
-The Wilcoxon signed-rank test compares paired differences without assuming normality.
+O teste de postos sinalizados de Wilcoxon compara diferenças pareadas sem assumir normalidade.
 
-## Rank the absolute differences
+## Ordenar as diferenças absolutas
 
-Discard zero differences. Rank the remaining absolute differences from smallest to largest. Tied ranks receive the average rank.
+Descarte as diferenças nulas. Ordene as diferenças absolutas restantes da menor para a maior. Postos empatados recebem a média dos postos.
 
-## Sum the signed ranks
+## Somar os postos sinalizados
 
-Attach the sign of each difference to its rank. Sum the positive ranks and the negative ranks separately. The test statistic is usually the smaller of the two sums.
+Atribua o sinal de cada diferença ao seu posto. Some os postos positivos e os postos negativos separadamente. A estatística de teste é, em geral, a menor das duas somas.
 
-## Read the test conclusion
+## Ler a conclusão do teste
 
-Compare the statistic with a table or a normal approximation. A small statistic rejects the null hypothesis of a symmetric median difference. The conclusion is about the median, not the mean.
+Compare a estatística com uma tabela ou com uma aproximação normal. Uma estatística pequena rejeita a hipótese nula de diferença de medianas simétrica. A conclusão é sobre a mediana, não sobre a média.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

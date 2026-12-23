@@ -1,16 +1,16 @@
 [
   {
-    "label": "The probability of data this extreme",
-    "section": "The probability of data this extreme",
+    "label": "A probabilidade de dados tão extremos",
+    "section": "A probabilidade de dados tão extremos",
     "subgoals": [
-      "Assume the null is true",
-      "Measure the tail area at least as extreme",
-      "Double the tail for a two-sided test"
+      "Suponha que a hipótese nula é verdadeira",
+      "Meça a área da cauda pelo menos tão extrema",
+      "Dobre a cauda para um teste bilateral"
     ],
     "visual": {
       "type": "stat.inference",
-      "title": "The tail beyond the observation",
-      "caption": "The p-value is the area at least as extreme as the observed statistic under the null. For a two-sided test both tails count, so the same distance on the other side is included.",
+      "title": "A cauda além da observação",
+      "caption": "O valor-p é a área pelo menos tão extrema quanto a estatística observada sob a hipótese nula. Para um teste bilateral, ambas as caudas contam, então a mesma distância do outro lado é incluída.",
       "params": {
         "dist": "z",
         "df": 10,
@@ -19,33 +19,33 @@
         "observed": 2.5
       },
       "predict": {
-        "question": "The observed statistic is 2.5. What is the two-sided p-value?",
+        "question": "A estatística observada é 2,5. Qual é o valor-p bilateral?",
         "options": [
-          "About 0.006",
-          "About 0.012",
-          "About 0.050"
+          "Aproximadamente 0,006",
+          "Aproximadamente 0,012",
+          "Aproximadamente 0,050"
         ],
         "answer": 1,
-        "explain": "The upper tail beyond 2.5 is about 0.0062. A two-sided test doubles it, so p is about 0.0124."
+        "explain": "A cauda superior além de 2,5 é aproximadamente 0,0062. Um teste bilateral a dobra, então p é aproximadamente 0,0124."
       }
     }
   },
   {
-    "label": "Worked: comparing p with alpha",
-    "section": "Worked: comparing p with alpha",
+    "label": "Resolvido: comparando p com alfa",
+    "section": "Resolvido: comparando p com alfa",
     "subgoals": [
-      "Compare 0.03 with 0.05",
-      "Reject the null",
-      "Contrast with p = 0.20"
+      "Compare 0,03 com 0,05",
+      "Rejeite a hipótese nula",
+      "Contraste com p = 0,20"
     ]
   },
   {
-    "label": "What a p-value does not say",
-    "section": "What a p-value does not say",
+    "label": "O que um valor-p não diz",
+    "section": "O que um valor-p não diz",
     "subgoals": [
-      "Reject the probability-the-null reading",
-      "Separate significance from effect size",
-      "Report an interval alongside"
+      "Rejeite a leitura de probabilidade-da-hipótese-nula",
+      "Separe significância de tamanho de efeito",
+      "Relate um intervalo junto"
     ]
   }
 ]

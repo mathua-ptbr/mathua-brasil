@@ -1,29 +1,29 @@
 [
   {
-    "label": "A single population proportion",
-    "section": "A single population proportion",
+    "label": "Uma única proporção populacional",
+    "section": "Uma única proporção populacional",
     "subgoals": [
-      "State the null proportion",
-      "Count the successes",
-      "Form the sample proportion"
+      "Enunciar a proporção nula",
+      "Contar os sucessos",
+      "Formar a proporção amostral"
     ]
   },
   {
-    "label": "Standard error under the null",
-    "section": "Standard error under the null",
+    "label": "Erro padrão sob a hipótese nula",
+    "section": "Erro padrão sob a hipótese nula",
     "subgoals": [
-      "Use the null proportion",
-      "Divide by the sample size",
-      "Take the square root"
+      "Usar a proporção nula",
+      "Dividir pelo tamanho da amostra",
+      "Extrair a raiz quadrada"
     ]
   },
   {
-    "label": "The one-proportion z statistic",
-    "section": "The one-proportion z statistic",
+    "label": "A estatística z para uma proporção",
+    "section": "A estatística z para uma proporção",
     "subgoals": [
-      "Subtract the null proportion",
-      "Divide by the standard error",
-      "Check the large-sample condition"
+      "Subtrair a proporção nula",
+      "Dividir pelo erro padrão",
+      "Verificar a condição de grande amostra"
     ]
   }
 ]

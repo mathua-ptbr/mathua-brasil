@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ranks instead of values",
-    "section": "Ranks instead of values",
+    "label": "Postos em vez de valores",
+    "section": "Postos em vez de valores",
     "subgoals": [
-      "Pool and sort the observations",
-      "Assign ranks from one to N",
-      "Average tied ranks"
+      "Reunir e ordenar as observações",
+      "Atribuir postos de um a N",
+      "Calcular a média dos postos empatados"
     ]
   },
   {
-    "label": "The H statistic",
-    "section": "The H statistic",
+    "label": "A estatística H",
+    "section": "A estatística H",
     "subgoals": [
-      "Write the Kruskal-Wallis formula",
-      "Square each group rank sum",
-      "Divide by the group size"
+      "Escrever a fórmula de Kruskal-Wallis",
+      "Elevar ao quadrado cada soma de postos do grupo",
+      "Dividir pelo tamanho do grupo"
     ]
   },
   {
-    "label": "Degrees of freedom and interpretation",
-    "section": "Degrees of freedom and interpretation",
+    "label": "Graus de liberdade e interpretação",
+    "section": "Graus de liberdade e interpretação",
     "subgoals": [
-      "Count k minus one degrees of freedom",
-      "Compare H with a chi-square critical value",
-      "Describe a significant result as at least one difference"
+      "Contar k menos um graus de liberdade",
+      "Comparar H com um valor crítico da distribuição qui-quadrado",
+      "Descrever um resultado significativo como pelo menos uma diferença"
     ]
   }
 ]

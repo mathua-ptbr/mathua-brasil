@@ -1,29 +1,29 @@
 [
   {
-    "label": "The fitted value",
-    "section": "The fitted value",
+    "label": "O valor ajustado",
+    "section": "O valor ajustado",
     "subgoals": [
-      "Write the multiple regression equation",
-      "Substitute each predictor",
-      "Read a coefficient as a partial effect"
+      "Escrever a equação de regressão múltipla",
+      "Substituir cada preditor",
+      "Interpretar um coeficiente como efeito parcial"
     ]
   },
   {
-    "label": "Residuals",
-    "section": "Residuals",
+    "label": "Resíduos",
+    "section": "Resíduos",
     "subgoals": [
-      "Subtract the fitted value from the observation",
-      "Plot residuals against fitted values",
-      "Recognize a patterned residual plot"
+      "Subtrair o valor ajustado da observação",
+      "Plotar os resíduos em função dos valores ajustados",
+      "Reconhecer um gráfico de resíduos com padrão"
     ]
   },
   {
-    "label": "Adjusted R-squared",
-    "section": "Adjusted R-squared",
+    "label": "R-quadrado ajustado",
+    "section": "R-quadrado ajustado",
     "subgoals": [
-      "Write the adjustment factor",
-      "Penalize each added predictor",
-      "Compare models with different predictor counts"
+      "Escrever o fator de ajuste",
+      "Penalizar cada preditor adicionado",
+      "Comparar modelos com quantidades diferentes de preditores"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Heavy tails",
-    "section": "Heavy tails",
+    "label": "Caudas pesadas",
+    "section": "Caudas pesadas",
     "subgoals": [
-      "Compare the tail decay with the normal",
-      "Estimate a far-tail probability",
-      "Explain why the mean integral diverges"
+      "Comparar o decaimento da cauda com o da normal",
+      "Estimar uma probabilidade de cauda distante",
+      "Explicar por que a integral da média diverge"
     ]
   },
   {
-    "label": "The quartiles",
-    "section": "The quartiles",
+    "label": "Os quartis",
+    "section": "Os quartis",
     "subgoals": [
-      "Invert the distribution function",
-      "Solve for the quartile values",
-      "Contrast the spread with the variance"
+      "Inverter a função de distribuição",
+      "Resolver para os valores dos quartis",
+      "Contrastar a dispersão com a variância"
     ]
   },
   {
-    "label": "A worked spread",
-    "section": "A worked spread",
+    "label": "Uma dispersão resolvida",
+    "section": "Uma dispersão exemplificada",
     "subgoals": [
-      "Locate the median in an ordered sample",
-      "Show how one draw moves the mean",
-      "Prefer the median for heavy tails"
+      "Localizar a mediana em uma amostra ordenada",
+      "Mostrar como um único valor desloca a média",
+      "Preferir a mediana para caudas pesadas"
     ]
   }
 ]

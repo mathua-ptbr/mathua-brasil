@@ -1,17 +1,17 @@
-# Multiple comparisons and false discovery rate
+# Múltiplas comparações e taxa de falsas descobertas
 
-Multiple testing raises the chance of a false positive when many hypotheses are tested at once. Bonferroni controls the family-wise error rate, and Benjamini-Hochberg controls the false discovery rate.
+O teste múltiplo aumenta a chance de um falso positivo quando muitas hipóteses são testadas ao mesmo tempo. Bonferroni controla a taxa de erro por família, e Benjamini-Hochberg controla a taxa de falsas descobertas.
 
-## Bonferroni correction
+## Correção de Bonferroni
 
-Bonferroni divides the target error rate by the number of tests. A p-value is rejected when it is at most alpha divided by m. The rule is simple and controls the family-wise error rate without assumptions about dependence.
+Bonferroni divide a taxa de erro alvo pelo número de testes. Um valor-p é rejeitado quando é no máximo alfa dividido por m. A regra é simples e controla a taxa de erro por família sem suposições sobre dependência.
 
-## Family-wise error
+## Erro por família
 
-The family-wise error rate is the probability of at least one false rejection. The Bonferroni bound is alpha times m before correction. It is conservative when many tests are correlated.
+A taxa de erro por família é a probabilidade de pelo menos uma rejeição falsa. O limite de Bonferroni é alfa vezes m antes da correção. É conservador quando muitos testes são correlacionados.
 
 ## Benjamini-Hochberg
 
-Order the p-values from smallest to largest. Compare the i-th p-value with i times alpha divided by m and take the largest i that passes. This step-up rule controls the false discovery rate under independence or positive dependence.
+Ordene os valores-p do menor para o maior. Compare o i-ésimo valor-p com i vezes alfa dividido por m e tome o maior i que passa. Essa regra de passo crescente controla a taxa de falsas descobertas sob independência ou dependência positiva.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

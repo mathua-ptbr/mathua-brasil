@@ -1,27 +1,27 @@
-# Mode
+# Moda
 
-The mode is the value that appears most often in a data set. To find it, count how many times each value appears. The value with the highest count is the mode.
+A moda é o valor que aparece com mais frequência em um conjunto de dados. Para encontrá-la, conte quantas vezes cada valor aparece. O valor com a maior contagem é a moda.
 
-For example, in the data set
+Por exemplo, no conjunto de dados
 
 1, 4, 16, 8, 1, 1, 1, 6
 
-the value 1 appears four times. Every other value appears once. The mode is 1.
+o valor 1 aparece quatro vezes. Todos os outros valores aparecem uma vez. A moda é 1.
 
-## One mode, several modes or no mode
+## Uma moda, várias modas ou nenhuma moda
 
-A data set can have one mode, more than one mode or no mode.
+Um conjunto de dados pode ter uma moda, mais de uma moda ou nenhuma moda.
 
-If two or more values tie for the highest frequency, each is a mode. A data set with two modes is bimodal; one with more than two is multimodal.
+Se dois ou mais valores empatam na maior frequência, cada um deles é uma moda. Um conjunto de dados com duas modas é bimodal; um com mais de duas é multimodal.
 
-If every value appears the same number of times, there is no mode. For example, 2, 4, 6, 8 has no mode because each value appears once.
+Se todos os valores aparecem o mesmo número de vezes, não há moda. Por exemplo, 2, 4, 6, 8 não tem moda, pois cada valor aparece uma vez.
 
-## The mode, mean and median
+## A moda, a média e a mediana
 
-The mode is not the same as the mean or the median. The mean uses every value, the median is the middle value and the mode is the most frequent value. The mode need not sit near the centre of the data.
+A moda não é o mesmo que a média ou a mediana. A média usa todos os valores, a mediana é o valor do meio e a moda é o valor mais frequente. A moda não precisa ficar próxima do centro dos dados.
 
-The mode is useful for categories as well as numbers. If the most common answer to a survey is "blue", then "blue" is the mode, even though it is not a number.
+A moda é útil tanto para categorias quanto para números. Se a resposta mais comum em uma pesquisa é "azul", então "azul" é a moda, mesmo não sendo um número.
 
-## Finding the mode
+## Encontrando a moda
 
-Find the mode of 3, 7, 3, 2, 9, 3. The value 3 appears three times, more than any other value, so the mode is 3.
+Encontre a moda de 3, 7, 3, 2, 9, 3. O valor 3 aparece três vezes, mais do que qualquer outro valor, então a moda é 3.

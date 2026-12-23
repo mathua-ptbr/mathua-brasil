@@ -1,35 +1,35 @@
-# Box plots and the five-number summary
+# Box plots e o resumo de cinco números
 
-A box plot displays a data set through five numbers: the minimum, the lower quartile, the median, the upper quartile and the maximum.
+Um box plot exibe um conjunto de dados por meio de cinco números: o mínimo, o quartil inferior, a mediana, o quartil superior e o máximo.
 
-## The five-number summary
+## O resumo de cinco números
 
-Order the data first. The median splits the data into two halves. The lower quartile $Q_1$ is the median of the lower half. The upper quartile $Q_3$ is the median of the upper half.
+Ordene os dados primeiro. A mediana divide os dados em duas metades. O quartil inferior $Q_1$ é a mediana da metade inferior. O quartil superior $Q_3$ é a mediana da metade superior.
 
-For $2, 4, 6, 8, 10, 12, 14$, the median is 8. The lower half is $2, 4, 6$, whose median is 4. The upper half is $10, 12, 14$, whose median is 12. The five-number summary is $2, 4, 8, 12, 14$.
+Para $2, 4, 6, 8, 10, 12, 14$, a mediana é 8. A metade inferior é $2, 4, 6$, cuja mediana é 4. A metade superior é $10, 12, 14$, cuja mediana é 12. O resumo de cinco números é $2, 4, 8, 12, 14$.
 
-The box runs from $Q_1$ to $Q_3$. The line inside the box marks the median. The whiskers reach the smallest and largest values that are not outliers.
+A caixa vai de $Q_1$ até $Q_3$. A linha dentro da caixa marca a mediana. Os bigodes alcançam o menor e o maior valores que não são valores atípicos.
 
-## Quartiles and the interquartile range
+## Quartis e o intervalo interquartil
 
-The interquartile range is
+O intervalo interquartil é
 
 $$IQR = Q_3 - Q_1.$$
 
-It measures the spread of the middle half of the data. In the example, $IQR = 12 - 4 = 8$.
+Ele mede a dispersão da metade central dos dados. No exemplo, $IQR = 12 - 4 = 8$.
 
-The IQR is resistant to extreme values because it ignores the lowest quarter and the highest quarter of the data.
+O IIQ é resistente a valores extremos porque ignora o quarto mais baixo e o quarto mais alto dos dados.
 
-## Outlier fences
+## Cercas para valores atípicos
 
-A value is a potential outlier when it lies below
+Um valor é um possível valor atípico quando está abaixo de
 
-$$Q_1 - 1.5\,IQR$$
+$$Q_1 - 1{,}5\,IQR$$
 
-or above
+ou acima de
 
-$$Q_3 + 1.5\,IQR.$$
+$$Q_3 + 1{,}5\,IQR.$$
 
-For the example, the fences are $4 - 12 = -8$ and $12 + 12 = 24$. A value of 30 would lie above the upper fence and would be plotted as a separate point.
+Para o exemplo, as cercas são $4 - 12 = -8$ e $12 + 12 = 24$. Um valor de 30 estaria acima da cerca superior e seria representado como um ponto separado.
 
-Always report the rule you used. Different software packages sometimes compute quartiles in slightly different ways.
+Sempre informe a regra que você usou. Diferentes programas de computador às vezes calculam os quartis de maneiras ligeiramente diferentes.

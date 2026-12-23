@@ -1,19 +1,19 @@
-# Quartiles
+# Quartis
 
-## Quartiles as medians of halves
+## Quartis como medianas das metades
 
-The quartiles cut a sorted data set into four groups of about equal size. The lower quartile is the median of the lower half and the upper quartile the median of the upper half, so finding them is finding two medians rather than dividing the range.
+Os quartis dividem um conjunto de dados ordenado em quatro grupos de tamanho aproximadamente igual. O quartil inferior é a mediana da metade inferior e o quartil superior é a mediana da metade superior, de modo que encontrá-los é encontrar duas medianas em vez de dividir a amplitude.
 
-The middle quartile is the median itself, which is why only two of the three quartiles are usually reported.
+O quartil do meio é a própria mediana, e é por isso que normalmente se reportam apenas dois dos três quartis.
 
-## Five-number summaries
+## Resumos de cinco números
 
-The minimum, the lower quartile, the median, the upper quartile and the maximum together are the five-number summary, and they are what a box plot draws. The two quartiles give the box's edges and the median its line, with the extremes as the whiskers.
+O mínimo, o quartil inferior, a mediana, o quartil superior e o máximo, juntos, formam o resumo de cinco números, e são o que um box plot desenha. Os dois quartis dão as bordas da caixa e a mediana a sua linha, com os extremos como os bigodes.
 
-The summary describes a distribution's shape coarsely but honestly: where its middle sits, how wide that middle is, and how far the extremes reach.
+O resumo descreve a forma de uma distribuição de maneira grosseira, mas honesta: onde fica o seu meio, quão larga é essa parte central e até onde chegam os extremos.
 
-## Reading them from a sorted list
+## Lendo-os a partir de uma lista ordenada
 
-The data must be sorted first, and the halves are split at the median. With an even count the halves are equal; with an odd count the median itself is excluded from both halves, which is the convention that keeps the quartiles symmetric.
+Os dados devem ser ordenados primeiro, e as metades são divididas na mediana. Com uma contagem par, as metades são iguais; com uma contagem ímpar, a própria mediana é excluída de ambas as metades, que é a convenção que mantém os quartis simétricos.
 
-Counting from the ends is a useful check: the lower quartile should have about a quarter of the values below it, and the upper quartile about three quarters.
+Contar a partir das extremidades é uma verificação útil: o quartil inferior deve ter cerca de um quarto dos valores abaixo dele, e o quartil superior cerca de três quartos.

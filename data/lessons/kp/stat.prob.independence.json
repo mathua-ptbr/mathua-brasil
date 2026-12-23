@@ -1,29 +1,29 @@
 [
   {
-    "label": "The product rule",
-    "section": "The product rule",
+    "label": "A regra do produto",
+    "section": "A regra do produto",
     "subgoals": [
-      "State P(A and B) = P(A)P(B)",
-      "Multiply the two marginals",
-      "Compare the product with the joint probability"
+      "Enunciar P(A e B) = P(A)P(B)",
+      "Multiplicar as duas probabilidades marginais",
+      "Comparar o produto com a probabilidade conjunta"
     ]
   },
   {
-    "label": "Conditioning does not change the probability",
-    "section": "Conditioning does not change the probability",
+    "label": "O condicionamento não altera a probabilidade",
+    "section": "Condicionar não altera a probabilidade",
     "subgoals": [
-      "Write the conditional-probability formula",
-      "Compare P(A | B) with P(A)",
-      "Conclude independence from equality"
+      "Escrever a fórmula da probabilidade condicional",
+      "Comparar P(A | B) com P(A)",
+      "Concluir a independência a partir da igualdade"
     ]
   },
   {
-    "label": "Recovering an intersection",
-    "section": "Recovering an intersection",
+    "label": "Recuperando uma interseção",
+    "section": "Recuperando uma interseção",
     "subgoals": [
-      "Apply the addition rule",
-      "Subtract the union from the marginal sum",
-      "Test the recovered intersection with the product rule"
+      "Aplicar a regra da adição",
+      "Subtrair a união da soma das marginais",
+      "Testar a interseção recuperada com a regra do produto"
     ]
   }
 ]

@@ -1,51 +1,51 @@
-> Content sourced from [Algebrica](https://algebrica.org/harmonic-mean/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/harmonic-mean/), CC BY-NC 4.0
 
-## What is the harmonic mean?
+## O que é a média harmônica?
 
-The **harmonic mean** belongs to the broader family of power [means](<../introduction-to-the-mean/>) and plays a distinctive role whenever the data being analyzed combine reciprocally rather than additively. Instead of summing the observations, it takes the reciprocal of each value, computes their arithmetic mean, and then takes the reciprocal of that result.
+A **média harmônica** pertence à família mais ampla das [médias](<../introduction-to-the-mean/>) de potência e desempenha um papel distintivo sempre que os dados analisados se combinam de forma recíproca, e não aditiva. Em vez de somar as observações, ela toma o inverso de cada valor, calcula a média aritmética desses inversos e, em seguida, toma o inverso desse resultado.
 
-This mean is particularly appropriate when averaging rates, ratios, or speeds, such as velocity, cost per unit, or productivity, cases where smaller values exert a stronger influence on the overall balance. While the [arithmetic mean](<../arithmetic-mean>) emphasizes larger [numbers](<../types-of-numbers/>), the harmonic mean highlights the contribution of smaller ones, providing a more accurate picture when the data vary inversely with respect to a fixed total.
+Essa média é particularmente adequada quando se calculam médias de taxas, razões ou velocidades, como velocidade, custo por unidade ou produtividade, casos em que os valores menores exercem uma influência mais forte sobre o equilíbrio geral. Enquanto a [média aritmética](<../arithmetic-mean>) enfatiza os [números](<../types-of-numbers/>) maiores, a média harmônica destaca a contribuição dos menores, oferecendo um quadro mais preciso quando os dados variam de forma inversamente proporcional em relação a um total fixo.
 
 
-In general form, the harmonic mean is expressed as:
+Na forma geral, a média harmônica é expressa como:
 
 \[M_{-1} = \frac{n}{\displaystyle\sum_{i=1}^{n} \frac{1}{x_i}} \]
 
-where \(x_1, x_2, \ldots, x_n\) are the observed positive values and \(n\) is the total number of elements in the dataset.
+em que \(x_1, x_2, \ldots, x_n\) são os valores positivos observados e \(n\) é o número total de elementos do conjunto de dados.
 
-  * The harmonic mean gives greater weight to smaller values, making it suitable for datasets based on rates or proportional quantities.
-  * It can only be calculated for positive, non-zero values because it involves taking the reciprocal of each observation.
-  * It is always less than or equal to the [geometric mean](<../geometric-mean>), which in turn is less than or equal to the arithmetic mean.
-  * When data represent uniform measures of work or distance completed at varying speeds, the harmonic mean expresses the true average rate more accurately than other means.
-
-
-##### The harmonic mean is often denoted as \( M_{-1} \) because it represents a specific case within the [Hölder mean family](<../introduction-to-the-mean>) (or power means), corresponding to the exponent ( s = -1 ).
-
-## Example 1
-
-To understand how the harmonic mean works in practice, let’s look at a simple situation involving average speed. Imagine a car that travels a road divided into two equal segments:
-
-  * On the first half, the car moves at 60 km/h.
-  * On the second half, it moves faster, at 90 km/h.
+  * A média harmônica dá maior peso aos valores menores, o que a torna adequada para conjuntos de dados baseados em taxas ou quantidades proporcionais.
+  * Ela só pode ser calculada para valores positivos e não nulos, pois envolve tomar o inverso de cada observação.
+  * Ela é sempre menor ou igual à [média geométrica](<../geometric-mean>), que por sua vez é menor ou igual à média aritmética.
+  * Quando os dados representam medidas uniformes de trabalho ou distância percorrida a velocidades variadas, a média harmônica expressa a taxa média verdadeira com mais precisão do que as outras médias.
 
 
-Even though the distance is the same, the time spent on each part of the trip is not. Because the slower speed takes more time, it has a greater influence on the overall average. That’s why using the arithmetic mean \((75 \text{ km/h})\) would give a misleading result, the correct approach is the harmonic mean.
+##### A média harmônica costuma ser denotada por \( M_{-1} \) porque representa um caso específico dentro da [família das médias de Hölder](<../introduction-to-the-mean>) (ou médias de potência), correspondente ao expoente ( s = -1 ).
 
-Substituting the two speed values to the formula we obtain:
+## Exemplo 1
+
+Para entender como a média harmônica funciona na prática, vejamos uma situação simples envolvendo velocidade média. Imagine um carro que percorre uma estrada dividida em dois trechos iguais:
+
+  * Na primeira metade, o carro se move a 60 km/h.
+  * Na segunda metade, ele se move mais rápido, a 90 km/h.
+
+
+Embora a distância seja a mesma, o tempo gasto em cada parte da viagem não é. Como a velocidade menor consome mais tempo, ela tem maior influência sobre a média geral. Por isso, usar a média aritmética \((75 \text{ km/h})\) daria um resultado enganoso; a abordagem correta é a média harmônica.
+
+Substituindo os dois valores de velocidade na fórmula, obtemos:
 
 \[M_{-1} = \frac{2}{\frac{1}{60} + \frac{1}{90}} = \frac{2}{\frac{5}{180}} = \frac{360}{5} = 72 \]
 
-##### The harmonic mean accurately represents the true average rate when distances are equal, because it reflects the additional time spent at lower speeds. Its formulation captures the reciprocal relationship between the variables, recognizing that time varies inversely with velocity. In essence, the harmonic mean describes balance within rate-based or proportional data, offering a precise and unbiased measure whenever the values being averaged represent performance, efficiency, or speed rather than direct quantities.
+##### A média harmônica representa com precisão a taxa média verdadeira quando as distâncias são iguais, pois reflete o tempo adicional gasto em velocidades menores. Sua formulação captura a relação recíproca entre as variáveis, reconhecendo que o tempo varia de forma inversamente proporcional à velocidade. Em essência, a média harmônica descreve o equilíbrio dentro de dados baseados em taxas ou proporcionais, oferecendo uma medida precisa e não tendenciosa sempre que os valores cuja média se calcula representam desempenho, eficiência ou velocidade, e não quantidades diretas.
 
-Therefore, the harmonic mean speed for the trip is:
+Portanto, a velocidade média harmônica da viagem é:
 
 \[M_h = 72 \text{ km/h} \]
 
-## Example 2
+## Exemplo 2
 
-Consider a scenario involving a machine that operates at different production rates over five equal time periods. Each period lasts the same amount of time, but the output rate, measured in units per minute, changes due to varying efficiency or workload conditions.
+Considere um cenário envolvendo uma máquina que opera a diferentes taxas de produção ao longo de cinco períodos de tempo iguais. Cada período tem a mesma duração, mas a taxa de produção, medida em unidades por minuto, varia devido a condições de eficiência ou carga de trabalho diferentes.
 
-Period| Rate (units/minute)  
+Período| Taxa (unidades/minuto)  
 ---|---  
 1| 10  
 2| 12  
@@ -53,12 +53,12 @@ Period| Rate (units/minute)
 4| 15  
 5| 9  
   
-Since each interval has the same duration, the correct way to find the overall average rate is through the harmonic mean, not the arithmetic one. This is because the slower periods have a stronger impact on the final result, reflecting the inverse relationship between time and rate.
+Como cada intervalo tem a mesma duração, a maneira correta de encontrar a taxa média geral é por meio da média harmônica, e não da aritmética. Isso porque os períodos mais lentos têm um impacto mais forte sobre o resultado final, refletindo a relação inversa entre tempo e taxa.
 
-Substituting the observed values we obtain:
+Substituindo os valores observados, obtemos:
 
-\[\begin{align} M_{-1} &= \frac{5}{\frac{1}{10} + \frac{1}{12} + \frac{1}{8} + \frac{1}{15} + \frac{1}{9}} \\\\[3pt] &= \frac{5}{0.1 + 0.0833 + 0.125 + 0.0667 + 0.1111} \\\\[8pt] &= \frac{5}{0.4861} \approx 10.29 \end{align} \]
+\[\begin{align} M_{-1} &= \frac{5}{\frac{1}{10} + \frac{1}{12} + \frac{1}{8} + \frac{1}{15} + \frac{1}{9}} \\\\[3pt] &= \frac{5}{0,1 + 0,0833 + 0,125 + 0,0667 + 0,1111} \\\\[8pt] &= \frac{5}{0,4861} \approx 10,29 \end{align} \]
 
-Hence, the harmonic mean rate of production is approximately:
+Assim, a taxa média harmônica de produção é aproximadamente:
 
-\[M_{-1} \approx 10.3 \text{ units per minute} \]
+\[M_{-1} \approx 10,3 \text{ unidades por minuto} \]

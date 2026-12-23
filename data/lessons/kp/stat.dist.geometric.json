@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to the geometric distribution",
-    "section": "Introduction to the geometric distribution",
+    "label": "Introdução à distribuição geométrica",
+    "section": "Introdução à distribuição geométrica",
     "subgoals": [
-      "Count k-1 failures before the first success",
-      "Multiply (1-p)^(k-1) by the final p",
-      "Hold p constant across independent trials"
+      "Contar k-1 fracassos antes do primeiro sucesso",
+      "Multiplicar (1-p)^(k-1) pelo p final",
+      "Manter p constante ao longo de tentativas independentes"
     ]
   },
   {
-    "label": "Key features",
-    "section": "Key features",
+    "label": "Características principais",
+    "section": "Características principais",
     "subgoals": [
-      "Write P(X=k) = (1-p)^(k-1)*p",
-      "Invert mu = 1/p into mean waiting time",
-      "Compute sigma^2 = (1-p)/p^2 and root into sigma"
+      "Escrever P(X=k) = (1-p)^(k-1)*p",
+      "Inverter mu = 1/p para obter o tempo médio de espera",
+      "Calcular sigma^2 = (1-p)/p^2 e extrair a raiz para obter sigma"
     ]
   },
   {
-    "label": "Deriving the geometric distribution",
-    "section": "Deriving the geometric distribution",
+    "label": "Dedução da distribuição geométrica",
+    "section": "Dedução da distribuição geométrica",
     "subgoals": [
-      "Map X=1 to p and X=2 to (1-p)*p",
-      "Extend the failure run to (1-p)^(k-1)*p",
-      "Shrink P(X=k) as k grows"
+      "Associar X=1 a p e X=2 a (1-p)*p",
+      "Estender a sequência de fracassos para (1-p)^(k-1)*p",
+      "Diminuir P(X=k) conforme k cresce"
     ]
   }
 ]

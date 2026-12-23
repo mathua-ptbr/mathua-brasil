@@ -1,29 +1,29 @@
 [
   {
-    "label": "Influence of one point",
-    "section": "Influence of one point",
+    "label": "Influência de um ponto",
+    "section": "Influência de um ponto",
     "subgoals": [
-      "Distinguish influence from a large residual",
-      "Weight the residual by leverage",
-      "Read the distance as a change in fitted values"
+      "Distinguir influência de um resíduo grande",
+      "Ponderar o resíduo pela alavancagem",
+      "Ler a distância como uma mudança nos valores ajustados"
     ]
   },
   {
-    "label": "The 4/n cutoff",
-    "section": "The 4/n cutoff",
+    "label": "O ponto de corte 4/n",
+    "section": "O ponto de corte 4/n",
     "subgoals": [
-      "Divide 4 by the sample size",
-      "Compare each distance with the cutoff",
-      "Treat the cutoff as a screen"
+      "Dividir 4 pelo tamanho da amostra",
+      "Comparar cada distância com o ponto de corte",
+      "Tratar o ponto de corte como um filtro"
     ]
   },
   {
-    "label": "A worked check",
-    "section": "A worked check",
+    "label": "Uma verificação resolvida",
+    "section": "Uma verificação resolvida",
     "subgoals": [
-      "Substitute leverage and residual",
-      "Compare with the cutoff",
-      "Refit without the point to measure the change"
+      "Substituir alavancagem e resíduo",
+      "Comparar com o ponto de corte",
+      "Reajustar sem o ponto para medir a mudança"
     ]
   }
 ]

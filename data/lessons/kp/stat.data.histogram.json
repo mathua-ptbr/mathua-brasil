@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bins and counts",
-    "section": "Bins and counts",
+    "label": "Classes e contagens",
+    "section": "Classes e contagens",
     "subgoals": [
-      "Choose equal-width half-open bins",
-      "Count values in each bin",
-      "Use counts as bar heights"
+      "Escolher classes de mesma largura, semiabertas",
+      "Contar os valores em cada classe",
+      "Usar as contagens como alturas das barras"
     ]
   },
   {
-    "label": "Worked: reading a bin",
-    "section": "Worked: reading a bin",
+    "label": "Resolvido: lendo uma classe",
+    "section": "Resolvido: lendo uma classe",
     "subgoals": [
-      "List 5, 12, 14, 19, 22, 25",
-      "Keep 12, 14, 19 for [10,20)",
-      "Read heights 1, 3, 2"
+      "Listar 5, 12, 14, 19, 22, 25",
+      "Manter 12, 14, 19 para [10,20)",
+      "Ler as alturas 1, 3, 2"
     ]
   },
   {
-    "label": "Choosing bin width",
-    "section": "Choosing bin width",
+    "label": "Escolhendo a largura das classes",
+    "section": "Escolhendo a largura das classes",
     "subgoals": [
-      "Start near the square root of n",
-      "Avoid too few or too many bins",
-      "Use relative frequencies for unequal groups"
+      "Começar perto da raiz quadrada de n",
+      "Evitar classes em número muito pequeno ou muito grande",
+      "Usar frequências relativas para grupos desiguais"
     ]
   }
 ]

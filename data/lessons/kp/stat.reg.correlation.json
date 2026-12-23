@@ -1,29 +1,29 @@
 [
   {
-    "label": "Association and sign",
-    "section": "Association and sign",
+    "label": "Associação e sinal",
+    "section": "Associação e sinal",
     "subgoals": [
-      "Read direction from the scatterplot",
-      "Read strength from the closeness to a line",
-      "Connect the sign to r"
+      "Ler a direção no diagrama de dispersão",
+      "Ler a força pela proximidade de uma reta",
+      "Relacionar o sinal a r"
     ]
   },
   {
-    "label": "The correlation coefficient",
-    "section": "The correlation coefficient",
+    "label": "O coeficiente de correlação",
+    "section": "O coeficiente de correlação",
     "subgoals": [
-      "Standardise x and y",
-      "Average the products of standardised pairs",
-      "Recognise r = 1 and r = -1"
+      "Padronizar x e y",
+      "Calcular a média dos produtos dos pares padronizados",
+      "Reconhecer r = 1 e r = -1"
     ]
   },
   {
-    "label": "Correlation is not causation",
-    "section": "Correlation is not causation",
+    "label": "Correlação não é causalidade",
+    "section": "Correlação não é causalidade",
     "subgoals": [
-      "Look for a lurking variable",
-      "Plot the data before trusting r",
-      "Distinguish association from causation"
+      "Procurar uma variável oculta",
+      "Traçar o gráfico dos dados antes de confiar em r",
+      "Distinguir associação de causalidade"
     ]
   }
 ]

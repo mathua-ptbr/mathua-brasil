@@ -1,29 +1,29 @@
 [
   {
-    "label": "Signs of differences",
-    "section": "Signs of differences",
+    "label": "Sinais das diferenças",
+    "section": "Sinais das diferenças",
     "subgoals": [
-      "Subtract each pair in a fixed direction",
-      "Record only the sign",
-      "Ignore the size of the difference"
+      "Subtraia cada par em uma direção fixa",
+      "Registre apenas o sinal",
+      "Ignore o tamanho da diferença"
     ]
   },
   {
-    "label": "The test statistic",
-    "section": "The test statistic",
+    "label": "A estatística de teste",
+    "section": "A estatística do teste",
     "subgoals": [
-      "Count the positive signs",
-      "Drop the zero differences",
-      "Use the binomial with p equal to one half"
+      "Conte os sinais positivos",
+      "Descarte as diferenças nulas",
+      "Use a binomial com p igual a um meio"
     ]
   },
   {
-    "label": "A worked count",
-    "section": "A worked count",
+    "label": "Uma contagem resolvida",
+    "section": "Uma contagem resolvida",
     "subgoals": [
-      "Reduce the sample by the zeros",
-      "Sum the tail probabilities",
-      "Compare the p-value with 0.05"
+      "Reduza a amostra pelos zeros",
+      "Some as probabilidades das caudas",
+      "Compare o valor-p com 0,05"
     ]
   }
 ]

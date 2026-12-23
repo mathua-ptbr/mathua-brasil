@@ -1,29 +1,29 @@
 [
   {
-    "label": "The weighted average",
-    "section": "The weighted average",
+    "label": "A média ponderada",
+    "section": "A média ponderada",
     "subgoals": [
-      "State the weighted-mean formula",
-      "Multiply each value by its weight",
-      "Divide by the total weight"
+      "Enunciar a fórmula da média ponderada",
+      "Multiplicar cada valor pelo seu peso",
+      "Dividir pelo peso total"
     ]
   },
   {
-    "label": "Solving for a missing weight or value",
-    "section": "Solving for a missing weight or value",
+    "label": "Resolver para um peso ou valor ausente",
+    "section": "Resolvendo para um peso ou valor desconhecido",
     "subgoals": [
-      "Rearrange the weighted-mean equation",
-      "Subtract the known weighted total",
-      "Divide by the missing component weight"
+      "Reorganizar a equação da média ponderada",
+      "Subtrair o total ponderado conhecido",
+      "Dividir pelo peso do componente ausente"
     ]
   },
   {
-    "label": "Weighted and unweighted means compared",
-    "section": "Weighted and unweighted means compared",
+    "label": "Médias ponderada e não ponderada comparadas",
+    "section": "Médias ponderada e não ponderada comparadas",
     "subgoals": [
-      "Compute both means",
-      "Subtract the unweighted mean",
-      "Read the sign as which values the weights favour"
+      "Calcular ambas as médias",
+      "Subtrair a média não ponderada",
+      "Interpretar o sinal como os valores que os pesos favorecem"
     ]
   }
 ]

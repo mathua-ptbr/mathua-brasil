@@ -1,114 +1,114 @@
-> Content sourced from [Algebrica](https://algebrica.org/geometric-mean/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/geometric-mean/), CC BY-NC 4.0
 
-## What is the geometric mean?
+## O que é a média geométrica?
 
-The **geometric mean** belongs to the family of power means. Unlike the simple [arithmetic mean](<arithmetic-mean/>), it is based on the product of the elements rather than their sum, making it especially useful for measuring average rates of growth, returns over time, or quantities that vary multiplicatively. It captures the central tendency of data that evolves through proportional or percentage changes, offering a more accurate representation than the arithmetic mean when dealing with ratios, indices, or compound phenomena.
+A **média geométrica** pertence à família das médias de potência. Diferentemente da [média aritmética](<arithmetic-mean/>) simples, ela se baseia no produto dos elementos e não na sua soma, o que a torna especialmente útil para medir taxas médias de crescimento, retornos ao longo do tempo ou grandezas que variam de forma multiplicativa. Ela captura a tendência central de dados que evoluem por meio de variações proporcionais ou percentuais, oferecendo uma representação mais precisa do que a média aritmética quando se lida com razões, índices ou fenômenos compostos.
 
 
-In general form, the geometric mean is expressed as:
+Na forma geral, a média geométrica é expressa como:
 
 \[M_g = \left( \prod_{i=1}^{n} x_i \right)^{\frac{1}{n}} \]
 
-where \( x_1, x_2, \dots, x_n \) are positive values and \( n \) is the total number of elements.
+em que \( x_1, x_2, \dots, x_n \) são valores positivos e \( n \) é o número total de elementos.
 
-  * The geometric mean can only be applied to a set of values whose overall product is positive, since the calculation involves both multiplication and the extraction of a [root](<../radicals/>).
-  * Because it operates on products, the geometric mean is closely related to [exponential growth](<../exponential-function/>).
-  * The geometric mean is always less than or equal to the arithmetic mean.
+  * A média geométrica só pode ser aplicada a um conjunto de valores cujo produto total seja positivo, pois o cálculo envolve tanto a multiplicação quanto a extração de uma [raiz](<../radicals/>).
+  * Como opera sobre produtos, a média geométrica está intimamente relacionada ao [crescimento exponencial](<../exponential-function/>).
+  * A média geométrica é sempre menor ou igual à média aritmética.
 
 
-## Geometric mean logarithmic form
+## Forma logarítmica da média geométrica
 
-Another useful way to express the geometric mean is through its [logarithmic](<../logarithms/>) form. In this representation, the geometric mean of a set of positive values \( x_1, x_2, \ldots, x_n \) can be written as:
+Outra maneira útil de expressar a média geométrica é por meio da sua forma [logarítmica](<../logarithms/>). Nessa representação, a média geométrica de um conjunto de valores positivos \( x_1, x_2, \ldots, x_n \) pode ser escrita como:
 
 \[M_g = \exp\left(\frac{1}{n} \sum_{i=1}^{n} \ln x_i \right) \]
 
-  * By taking logarithms, products are transformed into sums and exponents into multipliers, which greatly simplifies both computation and interpretation.
-  * This formula shows that the geometric mean is the exponential of [arithmetic mean](<../arithmetic-mean>) of the logarithms of the data values.
-  * The logarithmic form is especially convenient when dealing with numbers that span several orders of magnitude or when direct multiplication might cause computational issues.
+  * Ao tomar logaritmos, os produtos se transformam em somas e os expoentes em multiplicadores, o que simplifica bastante tanto o cálculo quanto a interpretação.
+  * Essa fórmula mostra que a média geométrica é a exponencial da [média aritmética](<../arithmetic-mean>) dos logaritmos dos valores dos dados.
+  * A forma logarítmica é especialmente conveniente quando se lida com números que abrangem várias ordens de grandeza ou quando a multiplicação direta pode causar problemas computacionais.
 
 
-## Example 1
+## Exemplo 1
 
-Let’s consider the following data set of five positive values:
+Vamos considerar o seguinte conjunto de dados de cinco valores positivos:
 
-\(\mathbf{x_i}\)| Values  
+\(\mathbf{x_i}\)| Valores  
 ---|---  
-\(x_1\)| 2.0  
-\(x_2\)| 3.5  
-\(x_3\)| 4.0  
-\(x_4\)| 5.5  
-\(x_5\)| 6.0  
+\(x_1\)| 2,0  
+\(x_2\)| 3,5  
+\(x_3\)| 4,0  
+\(x_4\)| 5,5  
+\(x_5\)| 6,0  
   
-In this case, \( n = 5 \). Substituting the values, we get:
+Nesse caso, \( n = 5 \). Substituindo os valores, obtemos:
 
-\[M_g = (2.0 \times 3.5 \times 4.0 \times 5.5 \times 6.0)^{\frac{1}{5}} \]
+\[M_g = (2,0 \times 3,5 \times 4,0 \times 5,5 \times 6,0)^{\frac{1}{5}} \]
 
-\[M_g = (924)^{\frac{1}{5}} \approx 3.93 \]
+\[M_g = (924)^{\frac{1}{5}} \approx 3,93 \]
 
-##### The geometric mean provides a sense of the typical multiplicative value within a dataset.While the arithmetic mean of these numbers is \( (2.0 + 3.5 + 4.0 + 5.5 + 6.0)/5 = 4.2 \), the geometric mean is slightly lower (3.93) because it gives less weight to higher values and more to lower ones.
+##### A média geométrica fornece uma noção do valor multiplicativo típico dentro de um conjunto de dados. Enquanto a média aritmética desses números é \( (2,0 + 3,5 + 4,0 + 5,5 + 6,0)/5 = 4,2 \), a média geométrica é um pouco menor (3,93) porque atribui menos peso aos valores mais altos e mais peso aos mais baixos.
 
-Hence, the geometric mean of the series is approximately:
+Portanto, a média geométrica da série é aproximadamente:
 
-\[M_g \approx 3.93\]
+\[M_g \approx 3,93\]
 
-## Example 2
+## Exemplo 2
 
-Let’s see how the geometric mean can be applied to determine the overall average return of a stock over a given period. In finance, investment returns combine multiplicatively rather than additively, each month’s performance compounds with the previous ones, influencing the total outcome in a nonlinear way. The geometric mean naturally reflects this compounding effect, offering a more accurate measure of an asset’s true average growth rate than the arithmetic mean.
+Vamos ver como a média geométrica pode ser aplicada para determinar o retorno médio geral de uma ação ao longo de um determinado período. Em finanças, os retornos de investimento se combinam de forma multiplicativa e não aditiva: o desempenho de cada mês se acumula sobre os anteriores, influenciando o resultado total de maneira não linear. A média geométrica reflete naturalmente esse efeito de composição, oferecendo uma medida mais precisa da verdadeira taxa média de crescimento de um ativo do que a média aritmética.
 
 
-In the following example, we’ll calculate the geometric mean of Tesla’s monthly returns for the first five months of 2025 to estimate its average monthly performance across the period.
+No exemplo a seguir, calcularemos a média geométrica dos retornos mensais da Tesla nos cinco primeiros meses de 2025 para estimar seu desempenho médio mensal ao longo do período.
 
-Month (2025)| Return  
+Mês (2025)| Retorno  
 ---|---  
-January| +12.4%  
-February| –3.8%  
-March| +7.6%  
-April| +2.1%  
-May| +4.5%  
+Janeiro| +12,4%  
+Fevereiro| –3,8%  
+Março| +7,6%  
+Abril| +2,1%  
+Maio| +4,5%  
   
-When dealing with percentage returns, direct multiplication can quickly lead to very small or misleading values, especially when negative returns are involved. To handle this correctly, each percentage return \( x_i \) is first converted into a growth factor by adding 1 (that is, \( 1 + x_i \)). These factors are then multiplied together, the \( n \)-th root is taken, and finally, 1 is subtracted to bring the result back to percentage form.
+Ao lidar com retornos percentuais, a multiplicação direta pode rapidamente levar a valores muito pequenos ou enganosos, especialmente quando há retornos negativos envolvidos. Para tratar isso corretamente, cada retorno percentual \( x_i \) é primeiro convertido em um fator de crescimento somando 1 (ou seja, \( 1 + x_i \)). Esses fatores são então multiplicados entre si, extrai-se a raiz \( n \)-ésima e, por fim, subtrai-se 1 para trazer o resultado de volta à forma percentual.
 
 \[M_g = \left[ \prod_{i=1}^{n} (1 + x_i) \right]^{\frac{1}{n}} - 1 \]
 
 
-By considering the values for the five periods, we obtain:
+Considerando os valores dos cinco períodos, obtemos:
 
-\[\begin{align} M_g &= \left[(1.124) \times (0.962) \times (1.076) \times (1.021) \times (1.045)\right]^{\tfrac{1}{5}} - 1 \\\\[3pt] &= 1.0442 - 1 \\\\[3pt] &= 0.0442 \\\\[3pt] &= 4.42\% \end{align} \]
+\[\begin{align} M_g &= \left[(1,124) \times (0,962) \times (1,076) \times (1,021) \times (1,045)\right]^{\tfrac{1}{5}} - 1 \\\\[3pt] &= 1,0442 - 1 \\\\[3pt] &= 0,0442 \\\\[3pt] &= 4,42\% \end{align} \]
 
-Therefore, the average monthly return of Tesla’s stock over the first five months of 2025 was approximately \(4.4\%\).
+Portanto, o retorno médio mensal da ação da Tesla nos cinco primeiros meses de 2025 foi de aproximadamente \(4,4\%\).
 
-## Weighted geometric mean
+## Média geométrica ponderada
 
-In some cases, not all data points contribute equally to the overall result. The weighted geometric mean extends the idea of the standard geometric mean by assigning a weight \( w_i \) to each observation \( x_i \), reflecting its relative importance or frequency within the dataset. It is defined as:
+Em alguns casos, nem todos os pontos de dados contribuem igualmente para o resultado final. A média geométrica ponderada amplia a ideia da média geométrica padrão ao atribuir um peso \( w_i \) a cada observação \( x_i \), refletindo sua importância relativa ou frequência dentro do conjunto de dados. Ela é definida como:
 
 \[M_{gw} = \left( \prod_{i=1}^{n} x_i^{w_i} \right)^{\frac{1}{\sum_{i=1}^{n} w_i}} \]
 
-where \( x_i > 0 \) are the observed values and \( w_i > 0 \) are their associated weights.
+em que \( x_i > 0 \) são os valores observados e \( w_i > 0 \) são os pesos associados a eles.
 
-  * The weighted geometric mean generalizes the simple geometric mean by introducing importance factors \( w_i \).
-  * It ensures that larger or more relevant observations have a stronger influence on the final result.
-  * When all weights are equal, the weighted geometric mean reduces to the standard geometric mean.
+  * A média geométrica ponderada generaliza a média geométrica simples ao introduzir fatores de importância \( w_i \).
+  * Ela garante que observações maiores ou mais relevantes tenham uma influência mais forte sobre o resultado final.
+  * Quando todos os pesos são iguais, a média geométrica ponderada se reduz à média geométrica padrão.
 
 
-## Example 3
+## Exemplo 3
 
-Let’s consider the same Tesla example as above, this time applying a set of arbitrary weights chosen according to the rationale shown in the note.
+Vamos considerar o mesmo exemplo da Tesla acima, desta vez aplicando um conjunto de pesos arbitrários escolhidos de acordo com a justificativa mostrada na nota.
 
-Month| Return| Weight  
+Mês| Retorno| Peso  
 ---|---|---  
-January| +12.4%| 3  
-February| –3.8%| 1  
-March| +7.6%| 2  
-April| +2.1%| 1  
-May| +4.5%| 3  
+Janeiro| +12,4%| 3  
+Fevereiro| –3,8%| 1  
+Março| +7,6%| 2  
+Abril| +2,1%| 1  
+Maio| +4,5%| 3  
   
-##### January, strong growth period, higher importance. February, Negative month, lower importance. March, partial recovery, medium weight. April, stable month, limited impact. May, positive performance, higher importance.
+##### Janeiro, período de forte crescimento, maior importância. Fevereiro, mês negativo, menor importância. Março, recuperação parcial, peso médio. Abril, mês estável, impacto limitado. Maio, desempenho positivo, maior importância.
 
 
-We now calculate the weighted geometric mean, taking into account the growth factors \((1 + x_i)\) and the corresponding weights \(w_i\) assigned to each observation. We obtain:
+Agora calculamos a média geométrica ponderada, levando em conta os fatores de crescimento \((1 + x_i)\) e os pesos correspondentes \(w_i\) atribuídos a cada observação. Obtemos:
 
-\[\begin{align} M_{gw} &= \left[(1.124)^3 \times (0.962)^1 \times (1.076)^2 \times (1.021)^1 \times (1.045)^3\right]^{\tfrac{1}{10}} - 1 \\\\[3pt] &= (1.8428)^{0.1} - 1 \\\\[3pt] &= 1.0630 - 1 \\\\[3pt] &= 0.0630 \\\\[3pt] &= 6.30\% \end{align} \]
+\[\begin{align} M_{gw} &= \left[(1,124)^3 \times (0,962)^1 \times (1,076)^2 \times (1,021)^1 \times (1,045)^3\right]^{\tfrac{1}{10}} - 1 \\\\[3pt] &= (1,8428)^{0,1} - 1 \\\\[3pt] &= 1,0630 - 1 \\\\[3pt] &= 0,0630 \\\\[3pt] &= 6,30\% \end{align} \]
 
-##### In this case, the exponent \( \tfrac{1}{10} \) is obtained as the reciprocal of the sum of all weights.Since the weights assigned to each month are \( w_i = {3, 1, 2, 1, 3} \), their total is \( \sum w_i = 10 \).
+##### Nesse caso, o expoente \( \tfrac{1}{10} \) é obtido como o inverso da soma de todos os pesos. Como os pesos atribuídos a cada mês são \( w_i = {3, 1, 2, 1, 3} \), o total é \( \sum w_i = 10 \).
 
-Therefore, after applying the chosen weights, Tesla’s weighted average monthly return for the first five months of 2025 was approximately \(6.30\%\) slightly higher than the unweighted value due to the greater influence of months with positive performance.
+Portanto, após aplicar os pesos escolhidos, o retorno médio mensal ponderado da Tesla nos cinco primeiros meses de 2025 foi de aproximadamente \(6,30\%\), um pouco superior ao valor não ponderado devido à maior influência dos meses com desempenho positivo.

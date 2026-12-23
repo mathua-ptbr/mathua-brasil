@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is the expected value of a random variable?",
-    "section": "What is the expected value of a random variable?",
+    "label": "O que é o valor esperado de uma variável aleatória?",
+    "section": "O que é o valor esperado de uma variável aleatória?",
     "subgoals": [
-      "Weight each x by f(x) and sum into E(X)",
-      "Integrate x*f(x) over R for continuous X",
-      "Balance the distribution at mu = E[X]"
+      "Ponderar cada x por f(x) e somar em E(X)",
+      "Integrar x*f(x) sobre R para X contínua",
+      "Equilibrar a distribuição em mu = E[X]"
     ]
   },
   {
-    "label": "Properties of the expected value of a random variable",
-    "section": "Properties of the expected value of a random variable",
+    "label": "Propriedades do valor esperado de uma variável aleatória",
+    "section": "Propriedades do valor esperado de uma variável aleatória",
     "subgoals": [
-      "Scale E(cX) out as c*E(X)",
-      "Split E(X+Y) into E(X)+E(Y)",
-      "Preserve X >= Y order into E(X) >= E(Y)"
+      "Fatorar E(cX) como c*E(X)",
+      "Separar E(X+Y) em E(X)+E(Y)",
+      "Preservar a ordem X >= Y em E(X) >= E(Y)"
     ]
   },
   {
-    "label": "Expectation for jointly distributed variables",
-    "section": "Expectation for jointly distributed variables",
+    "label": "Esperança para variáveis com distribuição conjunta",
+    "section": "Esperança para variáveis conjuntamente distribuídas",
     "subgoals": [
-      "Weight g(x,y) by the joint f(x,y)",
-      "Double-sum g*f over all pairs for discrete data",
-      "Double-integrate g*f over R^2 for continuous data"
+      "Ponderar g(x,y) pela conjunta f(x,y)",
+      "Somar duplamente g*f sobre todos os pares para dados discretos",
+      "Integrar duplamente g*f sobre R^2 para dados contínuos"
     ]
   }
 ]

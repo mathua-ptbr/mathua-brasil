@@ -1,29 +1,29 @@
 [
   {
-    "label": "What an outlier is",
-    "section": "What an outlier is",
+    "label": "O que é um valor atípico",
+    "section": "O que é um valor atípico",
     "subgoals": [
-      "Compare a value with the bulk",
-      "Separate unusual from impossible",
-      "Check the data before removing"
+      "Comparar um valor com o conjunto",
+      "Separar o incomum do impossível",
+      "Verificar os dados antes de remover"
     ]
   },
   {
-    "label": "The interquartile range fence",
-    "section": "The interquartile range fence",
+    "label": "A cerca do intervalo interquartil",
+    "section": "A cerca do intervalo interquartil",
     "subgoals": [
-      "Find the quartiles",
-      "Compute the interquartile range",
-      "Place fences at 1.5 IQR"
+      "Encontrar os quartis",
+      "Calcular o intervalo interquartil",
+      "Posicionar as cercas em 1,5 IIQ"
     ]
   },
   {
-    "label": "Deciding what to do",
-    "section": "Deciding what to do",
+    "label": "Decidir o que fazer",
+    "section": "Decidindo o que fazer",
     "subgoals": [
-      "Keep a genuine extreme value",
-      "Investigate a suspected error",
-      "Report the choice"
+      "Manter um valor extremo legítimo",
+      "Investigar um possível erro",
+      "Relatar a escolha"
     ]
   }
 ]

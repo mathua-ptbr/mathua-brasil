@@ -1,29 +1,29 @@
 [
   {
-    "label": "What it is and what Bayes’ Theorem is used for",
-    "section": "What it is and what Bayes’ Theorem is used for",
+    "label": "O que é e para que serve o Teorema de Bayes",
+    "section": "O que é e para que serve o Teorema de Bayes",
     "subgoals": [
-      "Multiply likelihood P(B|A) by prior P(A)",
-      "Divide by the evidence P(B)",
-      "Expand P(B) via total probability"
+      "Multiplicar a verossimilhança P(B|A) pela probabilidade a priori P(A)",
+      "Dividir pela evidência P(B)",
+      "Expandir P(B) pela probabilidade total"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Tabulate P(S)=0.40, P(D|S)=0.95, P(D|not S)=0.02",
-      "Add 0.38+0.012 into P(D) = 0.392",
-      "Divide 0.38/0.392 into P(S|D) approx 0.969"
+      "Tabelar P(S)=0,40, P(D|S)=0,95, P(D|não S)=0,02",
+      "Somar 0,38+0,012 em P(D) = 0,392",
+      "Dividir 0,38/0,392 em P(S|D) aprox. 0,969"
     ]
   },
   {
-    "label": "Glossary",
-    "section": "Glossary",
+    "label": "Glossário",
+    "section": "Glossário",
     "subgoals": [
-      "Tag P(A|B) posterior and P(A) prior",
-      "Tag P(B|A) likelihood and P(B) evidence",
-      "Intersect A and B for the joint probability"
+      "Rotular P(A|B) como posteriori e P(A) como a priori",
+      "Rotular P(B|A) como verossimilhança e P(B) como evidência",
+      "Interseção de A e B para a probabilidade conjunta"
     ]
   }
 ]

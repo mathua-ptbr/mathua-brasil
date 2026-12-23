@@ -1,17 +1,17 @@
-# The One-Sample z Statistic
+# A estatística z para uma amostra
 
-**z statistic:** $z = (\bar{x} - \mu_0)/(\sigma/\sqrt{n})$ measures how many standard errors the sample mean lies from the null mean $\mu_0$. It is used when the population standard deviation $\sigma$ is known and the sampling distribution is approximately normal.
+**estatística z:** $z = (\bar{x} - \mu_0)/(\sigma/\sqrt{n})$ mede quantos erros padrão a média amostral está distante da média nula $\mu_0$. Ela é usada quando o desvio padrão populacional $\sigma$ é conhecido e a distribuição amostral é aproximadamente normal.
 
-## A signal measured in standard errors
+## Um sinal medido em erros padrão
 
-The denominator is the standard error of the mean: the typical distance between a sample mean and the population mean for samples of size $n$. Dividing by it puts the gap on a universal scale. A z of 1 means the sample mean is one standard error above the null value; a z of 2.5 is much stronger evidence.
+O denominador é o erro padrão da média: a distância típica entre uma média amostral e a média populacional para amostras de tamanho $n$. Dividir por ele coloca a diferença em uma escala universal. Um z de 1 significa que a média amostral está um erro padrão acima do valor nulo; um z de 2,5 é uma evidência muito mais forte.
 
-## Worked: computing z
+## Resolvido: calculando z
 
-1. A sample of 16 has mean 48, and the null mean is 50 with $\sigma = 4$.
-2. The standard error is $4/\sqrt{16} = 1$.
-3. So $z = (48 - 50)/1 = -2$: the sample mean is two standard errors below the null value.
+1. Uma amostra de 16 tem média 48, e a média nula é 50 com $\sigma = 4$.
+2. O erro padrão é $4/\sqrt{16} = 1$.
+3. Então $z = (48 - 50)/1 = -2$: a média amostral está dois erros padrão abaixo do valor nulo.
 
-## When the z statistic applies
+## Quando a estatística z se aplica
 
-The z version needs the population standard deviation, which is rarely known in practice. It also relies on the sampling distribution of the mean being normal, which the central limit theorem supplies for large samples even when the population is not normal. When $\sigma$ is estimated from the data, the t statistic replaces z.
+A versão z exige o desvio padrão populacional, que raramente é conhecido na prática. Ela também depende de a distribuição amostral da média ser normal, o que o teorema central do limite fornece para amostras grandes mesmo quando a população não é normal. Quando $\sigma$ é estimado a partir dos dados, a estatística t substitui o z.

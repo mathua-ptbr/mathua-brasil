@@ -1,27 +1,27 @@
-# Standard deviation
+# Desvio padrão
 
-Standard deviation measures how far a data set typically sits from its mean. It is the square root of variance, so it is in the same units as the data.
+O desvio padrão mede o quão distante um conjunto de dados costuma estar da sua média. Ele é a raiz quadrada da variância, portanto está nas mesmas unidades dos dados.
 
-## Standard deviation as a distance
+## O desvio padrão como uma distância
 
-For a population of $N$ values with mean $\mu$, the standard deviation is
+Para uma população de $N$ valores com média $\mu$, o desvio padrão é
 
 $$\sigma = \sqrt{\frac{1}{N}\sum_{i=1}^{N}(x_i-\mu)^2}.$$
 
-Each term is a squared distance from the mean. Dividing by $N$ averages those squared distances. The square root returns the answer to the original units.
+Cada termo é uma distância ao quadrado em relação à média. Dividir por $N$ calcula a média dessas distâncias ao quadrado. A raiz quadrada devolve a resposta às unidades originais.
 
-A small standard deviation means the values cluster near the mean. A large one means they spread farther away.
+Um desvio padrão pequeno significa que os valores se concentram perto da média. Um desvio padrão grande significa que eles se espalham mais longe.
 
-## Computing population and sample spread
+## Calculando a dispersão populacional e amostral
 
-The population variance of $2, 2, 8, 8$ is 9, because each value is 3 from the mean 5. The population standard deviation is $\sqrt{9}=3$.
+A variância populacional de $2, 2, 8, 8$ é 9, porque cada valor está a 3 de distância da média 5. O desvio padrão populacional é $\sqrt{9}=3$.
 
-For a sample of $n$ values, the sample variance divides the squared deviations by $n-1$ rather than $n$. The sample standard deviation is the square root of that quantity.
+Para uma amostra de $n$ valores, a variância amostral divide os desvios ao quadrado por $n-1$ em vez de $n$. O desvio padrão amostral é a raiz quadrada dessa quantidade.
 
-The denominator $n-1$ corrects the tendency of a sample to underestimate the spread of the population it came from.
+O denominador $n-1$ corrige a tendência de uma amostra subestimar a dispersão da população da qual ela veio.
 
-## Comparing distributions
+## Comparando distribuições
 
-Two data sets can have the same mean and different standard deviations. The set $48, 49, 50, 51, 52$ is tight around 50. The set $30, 40, 50, 60, 70$ has the same centre but a much larger standard deviation.
+Dois conjuntos de dados podem ter a mesma média e desvios padrão diferentes. O conjunto $48, 49, 50, 51, 52$ está concentrado em torno de 50. O conjunto $30, 40, 50, 60, 70$ tem o mesmo centro, mas um desvio padrão muito maior.
 
-When you compare spread, compare standard deviations only when the units and the means are comparable. A standard deviation of 5 means something different for incomes in dollars than for heights in centimetres.
+Ao comparar a dispersão, compare os desvios padrão apenas quando as unidades e as médias forem comparáveis. Um desvio padrão de 5 significa algo diferente para rendas em reais do que para alturas em centímetros.

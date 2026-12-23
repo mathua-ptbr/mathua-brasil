@@ -1,27 +1,27 @@
-# Study design
+# Delineamento de estudo
 
-Study design determines what a data set can support. A well-designed experiment can support a causal claim. An observational study usually cannot.
+O delineamento de estudo determina o que um conjunto de dados pode sustentar. Um experimento bem delineado pode sustentar uma afirmação causal. Um estudo observacional geralmente não pode.
 
-## Experimental units and groups
+## Unidades experimentais e grupos
 
-The experimental units are the people, plants or objects that receive a treatment. A treatment group receives one condition. A control group receives a baseline or placebo condition.
+As unidades experimentais são as pessoas, plantas ou objetos que recebem um tratamento. Um grupo de tratamento recebe uma condição. Um grupo de controle recebe uma condição de linha de base ou placebo.
 
-If an experiment has $g$ groups with $n$ units in each, the total number of units is $gn$. Random assignment decides which unit enters which group.
+Se um experimento tem $g$ grupos com $n$ unidades em cada, o número total de unidades é $gn$. A atribuição aleatória decide qual unidade entra em qual grupo.
 
-Randomisation protects against systematic differences between the groups. Without it, a difference in the response may reflect a difference that existed before the treatment.
+A aleatorização protege contra diferenças sistemáticas entre os grupos. Sem ela, uma diferença na resposta pode refletir uma diferença que já existia antes do tratamento.
 
-## Randomized blocks
+## Blocos aleatorizados
 
-A randomized block design first divides units into blocks that are similar. Each block then receives every treatment in random order.
+Um delineamento em blocos aleatorizados primeiro divide as unidades em blocos que são semelhantes. Cada bloco então recebe todos os tratamentos em ordem aleatória.
 
-With $t$ treatments and $b$ blocks, there are $tb$ treatment-block cells. Blocking reduces variability caused by the blocking variable, so the treatment comparison becomes more precise.
+Com $t$ tratamentos e $b$ blocos, há $tb$ células de tratamento-bloco. O bloqueamento reduz a variabilidade causada pela variável de bloqueamento, de modo que a comparação entre tratamentos se torna mais precisa.
 
-A matched-pairs design is the special case with two treatments and one pair per block.
+Um delineamento de pares casados é o caso especial com dois tratamentos e um par por bloco.
 
-## Proportional allocation
+## Alocação proporcional
 
-In a stratified sample, the population is divided into strata. Proportional allocation gives each stratum a share of the sample equal to its share of the population.
+Em uma amostra estratificada, a população é dividida em estratos. A alocação proporcional dá a cada estrato uma parcela da amostra igual à sua parcela da população.
 
-If one stratum is one quarter of the population and the sample has 80 units, that stratum receives $80/4=20$ units.
+Se um estrato é um quarto da população e a amostra tem 80 unidades, esse estrato recebe $80/4=20$ unidades.
 
-Report the design, the randomisation and the sample size. A number without its design is hard to interpret.
+Relate o delineamento, a aleatorização e o tamanho da amostra. Um número sem seu delineamento é difícil de interpretar.

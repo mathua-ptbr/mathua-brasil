@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compute the observed statistic",
-    "section": "Compute the observed statistic",
+    "label": "Calcular a estatística observada",
+    "section": "Calcule a estatística observada",
     "subgoals": [
-      "State the governing relation for permutation tests",
-      "Identify the quantities in the compute the observed statistic step",
-      "Carry out the compute the observed statistic computation"
+      "Enunciar a relação que rege os testes de permutação",
+      "Identificar as quantidades na etapa de calcular a estatística observada",
+      "Executar o cálculo da estatística observada"
     ]
   },
   {
-    "label": "Permute the labels",
-    "section": "Permute the labels",
+    "label": "Permutar os rótulos",
+    "section": "Permute os rótulos",
     "subgoals": [
-      "State the governing relation for permutation tests",
-      "Identify the quantities in the permute the labels step",
-      "Carry out the permute the labels computation"
+      "Enunciar a relação que rege os testes de permutação",
+      "Identificar as quantidades na etapa de permutar os rótulos",
+      "Executar o cálculo da permutação dos rótulos"
     ]
   },
   {
-    "label": "Read the permutation p-value",
-    "section": "Read the permutation p-value",
+    "label": "Ler o valor-p da permutação",
+    "section": "Leia o valor-p de permutação",
     "subgoals": [
-      "State the governing relation for permutation tests",
-      "Identify the quantities in the read the permutation p-value step",
-      "Carry out the read the permutation p-value computation"
+      "Enunciar a relação que rege os testes de permutação",
+      "Identificar as quantidades na etapa de ler o valor-p da permutação",
+      "Executar o cálculo da leitura do valor-p da permutação"
     ]
   }
 ]

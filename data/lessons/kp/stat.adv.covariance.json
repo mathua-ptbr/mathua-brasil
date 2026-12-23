@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is the variance of a random variable?",
-    "section": "What is the variance of a random variable?",
+    "label": "O que é a variância de uma variável aleatória?",
+    "section": "O que é a variância de uma variável aleatória?",
     "subgoals": [
-      "Square each (x-mu) deviation from the mean",
-      "Weight each square by f(x) and sum into sigma^2",
-      "Swap the sum for M(x^2)-[M(x)]^2"
+      "Elevar ao quadrado cada desvio (x-mu) em relação à média",
+      "Ponderar cada quadrado por f(x) e somar em sigma^2",
+      "Trocar a soma por M(x^2)-[M(x)]^2"
     ]
   },
   {
-    "label": "Deviation and Standard Deviation",
-    "section": "Deviation and Standard Deviation",
+    "label": "Desvio e desvio padrão",
+    "section": "Desvio e desvio padrão",
     "subgoals": [
-      "Subtract mu from x to get the deviation x-mu",
-      "Root sigma^2 into the positive sigma",
-      "Report sigma in the original data units"
+      "Subtrair mu de x para obter o desvio x-mu",
+      "Extrair a raiz de sigma^2 para obter o sigma positivo",
+      "Apresentar sigma nas unidades originais dos dados"
     ]
   },
   {
-    "label": "Covariance of a random variable",
-    "section": "Covariance of a random variable",
+    "label": "Covariância de uma variável aleatória",
+    "section": "Covariância de uma variável aleatória",
     "subgoals": [
-      "Multiply deviation pairs (x-mu_X)(y-mu_Y)",
-      "Weight each pair by the joint f(x,y)",
-      "Sum over all (x,y) into sigma_XY"
+      "Multiplicar os pares de desvios (x-mu_X)(y-mu_Y)",
+      "Ponderar cada par pela f(x,y) conjunta",
+      "Somar sobre todos os (x,y) em sigma_XY"
     ]
   }
 ]

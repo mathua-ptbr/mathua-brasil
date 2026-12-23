@@ -1,29 +1,29 @@
 [
   {
-    "label": "The middle half",
-    "section": "The middle half",
+    "label": "A metade central",
+    "section": "A metade central",
     "subgoals": [
-      "Define the interquartile range",
-      "Name the values it covers",
-      "See that it ignores the extremes"
+      "Definir o intervalo interquartil",
+      "Nomear os valores que ele abrange",
+      "Perceber que ele ignora os extremos"
     ]
   },
   {
-    "label": "Splitting at the median",
-    "section": "Splitting at the median",
+    "label": "Dividindo na mediana",
+    "section": "Dividindo na mediana",
     "subgoals": [
-      "Find the two quartiles",
-      "Subtract them",
-      "Note the even and odd cases"
+      "Encontrar os dois quartis",
+      "Subtraí-los",
+      "Observar os casos com quantidade par e ímpar"
     ]
   },
   {
-    "label": "Why it resists outliers",
-    "section": "Why it resists outliers",
+    "label": "Por que ele resiste a valores atípicos",
+    "section": "Por que ele resiste a valores atípicos",
     "subgoals": [
-      "Explain why one extreme value does not move it",
-      "Pair it with the median",
-      "Say when it describes data better"
+      "Explicar por que um valor extremo não o desloca",
+      "Combiná-lo com a mediana",
+      "Dizer quando ele descreve melhor os dados"
     ]
   }
 ]

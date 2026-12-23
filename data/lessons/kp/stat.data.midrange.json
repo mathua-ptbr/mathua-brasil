@@ -1,29 +1,29 @@
 [
   {
-    "label": "The midpoint of the extremes",
-    "section": "The midpoint of the extremes",
+    "label": "O ponto médio dos extremos",
+    "section": "O ponto médio dos extremos",
     "subgoals": [
-      "Identify the minimum and maximum",
-      "Centre the range interval",
-      "Contrast it with the median"
+      "Identificar o mínimo e o máximo",
+      "Centralizar o intervalo da amplitude",
+      "Contrastá-lo com a mediana"
     ]
   },
   {
-    "label": "Computing it",
-    "section": "Computing it",
+    "label": "Calculando-o",
+    "section": "Como calculá-lo",
     "subgoals": [
-      "Add the two extremes",
-      "Halve the sum",
-      "Compare the result with the mean"
+      "Somar os dois extremos",
+      "Dividir a soma pela metade",
+      "Comparar o resultado com a média"
     ]
   },
   {
-    "label": "Its limits",
-    "section": "Its limits",
+    "label": "Suas limitações",
+    "section": "Seus limites",
     "subgoals": [
-      "Explain the zero breakdown point",
-      "Name a case where the extremes are reliable",
-      "Avoid calling it a robust centre"
+      "Explicar o ponto de ruptura zero",
+      "Citar um caso em que os extremos são confiáveis",
+      "Evitar chamá-lo de centro robusto"
     ]
   }
 ]

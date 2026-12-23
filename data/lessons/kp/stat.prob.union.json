@@ -1,29 +1,29 @@
 [
   {
-    "label": "The union of two events",
-    "section": "The union of two events",
+    "label": "A união de dois eventos",
+    "section": "A união de dois eventos",
     "subgoals": [
-      "List outcomes in either event",
-      "Add the two probabilities",
-      "Notice the outcomes counted twice"
+      "Listar os resultados em qualquer um dos eventos",
+      "Somar as duas probabilidades",
+      "Observar os resultados contados duas vezes"
     ]
   },
   {
-    "label": "Subtracting the overlap",
-    "section": "Subtracting the overlap",
+    "label": "Subtraindo a interseção",
+    "section": "Subtraindo a interseção",
     "subgoals": [
-      "Write the addition rule",
-      "Identify the intersection",
-      "Drop the term when events are exclusive"
+      "Escrever a regra da adição",
+      "Identificar a interseção",
+      "Descartar o termo quando os eventos são mutuamente exclusivos"
     ]
   },
   {
-    "label": "A worked union",
-    "section": "A worked union",
+    "label": "Uma união resolvida",
+    "section": "Uma união resolvida",
     "subgoals": [
-      "Add the two counts",
-      "Subtract the joint count",
-      "Divide by the grand total"
+      "Somar as duas contagens",
+      "Subtrair a contagem conjunta",
+      "Dividir pelo total geral"
     ]
   }
 ]

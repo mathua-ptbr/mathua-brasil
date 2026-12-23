@@ -1,29 +1,29 @@
 [
   {
-    "label": "The central position in a data distribution",
-    "section": "The central position in a data distribution",
+    "label": "A posição central em uma distribuição de dados",
+    "section": "A posição central em uma distribuição de dados",
     "subgoals": [
-      "Define the median as the middle ordered value",
-      "Separate the odd-n and even-n cases",
-      "Pick the middle value for odd n"
+      "Definir a mediana como o valor central dos dados ordenados",
+      "Separar os casos de n ímpar e n par",
+      "Escolher o valor central para n ímpar"
     ]
   },
   {
-    "label": "A distance-based definition of the median",
-    "section": "A distance-based definition of the median",
+    "label": "Uma definição da mediana baseada em distância",
+    "section": "Uma definição da mediana baseada em distâncias",
     "subgoals": [
-      "Minimize absolute deviations",
-      "Apply the absolute-deviation criterion",
-      "Test the median against the mean"
+      "Minimizar os desvios absolutos",
+      "Aplicar o critério do desvio absoluto",
+      "Comparar a mediana com a média"
     ]
   },
   {
-    "label": "Median and quantiles",
-    "section": "Median and quantiles",
+    "label": "Mediana e quantis",
+    "section": "Mediana e quantis",
     "subgoals": [
-      "Locate the median as the x_{0.5} quantile",
-      "Split quartiles and form the interquartile range",
-      "Verify quartiles split evenly"
+      "Localizar a mediana como o quantil x_{0,5}",
+      "Dividir os quartis e formar o intervalo interquartil",
+      "Verificar se os quartis dividem os dados igualmente"
     ]
   }
 ]

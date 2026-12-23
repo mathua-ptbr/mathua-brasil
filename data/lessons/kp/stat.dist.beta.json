@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to the beta distribution",
-    "section": "Introduction to the beta distribution",
+    "label": "Introdução à distribuição beta",
+    "section": "Introdução à distribuição beta",
     "subgoals": [
-      "Confine x to (0,1) for proportions",
-      "Normalize x^(a-1)(1-x)^(b-1) by B(a,b)",
-      "Expand B(a,b) into Gamma(a)Gamma(b)/Gamma(a+b)"
+      "Restringir x a (0,1) para proporções",
+      "Normalizar x^(a-1)(1-x)^(b-1) por B(a,b)",
+      "Expandir B(a,b) em Gama(a)Gama(b)/Gama(a+b)"
     ]
   },
   {
-    "label": "The shape of the beta distribution",
-    "section": "The shape of the beta distribution",
+    "label": "A forma da distribuição beta",
+    "section": "A forma da distribuição beta",
     "subgoals": [
-      "Compute the mode x0 = (a-1)/(a+b-2)",
-      "Peak the density for a,b > 1",
-      "Mirror the curve at x = 1/2 when a = b"
+      "Calcular a moda x0 = (a-1)/(a+b-2)",
+      "Atingir o pico da densidade para a,b > 1",
+      "Espelhar a curva em x = 1/2 quando a = b"
     ]
   },
   {
-    "label": "Key features",
-    "section": "Key features",
+    "label": "Características principais",
+    "section": "Características principais",
     "subgoals": [
-      "Write f(x) with a,b in the normalizer",
-      "Read mu = a/(a+b) off the parameters",
-      "Compute sigma^2 = a*b/((a+b)^2(a+b+1))"
+      "Escrever f(x) com a,b no normalizador",
+      "Ler mu = a/(a+b) diretamente dos parâmetros",
+      "Calcular sigma^2 = a*b/((a+b)^2(a+b+1))"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Counting unordered selections
+# Contagem de seleções não ordenadas
 
-A combination counts the subsets of a given size drawn from a larger set, so two selections that differ only in order are counted once.
+Uma combinação conta os subconjuntos de um dado tamanho retirados de um conjunto maior, de modo que duas seleções que diferem apenas na ordem são contadas uma única vez.
 
-## Order does not matter
+## A ordem não importa
 
-A hand of cards is the standard case. The five cards dealt are the same hand whatever order they arrive in, so the count must not multiply by the orders. Choosing 3 of 7 books for a bag gives 35 selections rather than the 210 ordered sequences, because each selection has \(3! = 6\) orders.
+Uma mão de cartas é o caso padrão. As cinco cartas distribuídas formam a mesma mão qualquer que seja a ordem em que chegam, então a contagem não deve ser multiplicada pelas ordens. Escolher 3 de 7 livros para uma bolsa dá 35 seleções em vez das 210 sequências ordenadas, porque cada seleção tem \(3! = 6\) ordens.
 
-## Dividing out the orderings
+## Dividindo pelas ordenações
 
-The formula is \(\binom{n}{r} = n!/(r!(n-r)!)\). The numerator counts ordered selections and the denominator divides by the r! orders within a selection and by the \((n-r)!\) orders of the objects left behind. For \(n=7\) and \(r=3\) the value is \(5040/(6 \times 24) = 35\). Row 7 of Pascal's triangle reads 1, 7, 21, 35, 35, 21, 7, 1.
+A fórmula é \(\binom{n}{r} = n!/(r!(n-r)!)\). O numerador conta as seleções ordenadas e o denominador divide pelas r! ordens dentro de uma seleção e pelas \((n-r)!\) ordens dos objetos deixados de fora. Para \(n=7\) e \(r=3\) o valor é \(5040/(6 \times 24) = 35\). A linha 7 do triângulo de Pascal é 1, 7, 21, 35, 35, 21, 7, 1.
 
-## A worked count
+## Uma contagem resolvida
 
-A lottery draws 6 numbers from 50 without regard to order. The number of tickets is \(\binom{50}{6} = 50!/(6! \times 44!)\), which equals 15,890,700, so a single ticket has probability one in 15,890,700. An ordered draw would give \(50 \times 49 \times \cdots \times 45\), larger by a factor of 720.
+Uma loteria sorteia 6 números entre 50 sem considerar a ordem. O número de bilhetes é \(\binom{50}{6} = 50!/(6! \times 44!)\), que é igual a 15.890.700, então um único bilhete tem probabilidade de um em 15.890.700. Um sorteio ordenado daria \(50 \times 49 \times \cdots \times 45\), maior por um fator de 720.
 
-The formula is small but the arithmetic is not; the safe habit is to write the falling product first and divide by the factorial afterwards.
+A fórmula é pequena, mas a aritmética não é; o hábito seguro é escrever primeiro o produto decrescente e dividir pelo fatorial depois.

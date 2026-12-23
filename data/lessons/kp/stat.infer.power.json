@@ -1,16 +1,16 @@
 [
   {
-    "label": "Power and the two errors",
-    "section": "Power and the two errors",
+    "label": "Poder e os dois erros",
+    "section": "Poder e os dois erros",
     "subgoals": [
-      "Define a Type II error",
-      "Write power as one minus beta",
-      "Explain the trade with alpha"
+      "Definir um erro de tipo II",
+      "Escrever o poder como um menos beta",
+      "Explicar a troca com alfa"
     ],
     "visual": {
       "type": "stat.inference",
-      "title": "A larger effect moves the alternative",
-      "caption": "The alternative curve is centred at the true effect. Moving it farther from zero puts more of its area inside the rejection region, so power rises without changing alpha.",
+      "title": "Um efeito maior desloca a alternativa",
+      "caption": "A curva alternativa está centrada no efeito verdadeiro. Deslocá-la para mais longe de zero coloca mais de sua área dentro da região de rejeição, então o poder aumenta sem alterar alfa.",
       "params": {
         "dist": "z",
         "df": 10,
@@ -19,33 +19,33 @@
         "observed": 1.96
       },
       "predict": {
-        "question": "Holding alpha fixed, which change raises power?",
+        "question": "Mantendo alfa fixo, qual mudança aumenta o poder?",
         "options": [
-          "A larger true effect",
-          "A smaller sample size",
-          "A stricter smaller alpha"
+          "Um efeito verdadeiro maior",
+          "Um tamanho de amostra menor",
+          "Um alfa menor mais rigoroso"
         ],
         "answer": 0,
-        "explain": "A larger true effect shifts the alternative farther into the rejection region. A smaller sample or a stricter alpha usually lowers power."
+        "explain": "Um efeito verdadeiro maior desloca a alternativa para mais dentro da região de rejeição. Uma amostra menor ou um alfa mais rigoroso geralmente diminuem o poder."
       }
     }
   },
   {
-    "label": "Recovering beta",
-    "section": "Recovering beta",
+    "label": "Recuperando beta",
+    "section": "Recuperando beta",
     "subgoals": [
-      "Subtract power from one",
-      "Interpret the miss probability",
-      "Name the alternative that the power refers to"
+      "Subtrair o poder de um",
+      "Interpretar a probabilidade de erro",
+      "Nomear a alternativa à qual o poder se refere"
     ]
   },
   {
-    "label": "Power from a critical region",
-    "section": "Power from a critical region",
+    "label": "Poder a partir de uma região crítica",
+    "section": "Poder a partir de uma região crítica",
     "subgoals": [
-      "Standardize the critical value under the alternative",
-      "Read the upper-tail probability",
-      "Interpret a negative standardized distance"
+      "Padronizar o valor crítico sob a alternativa",
+      "Ler a probabilidade da cauda superior",
+      "Interpretar uma distância padronizada negativa"
     ]
   }
 ]

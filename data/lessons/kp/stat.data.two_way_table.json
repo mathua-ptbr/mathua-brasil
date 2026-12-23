@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reading the cells",
-    "section": "Reading the cells",
+    "label": "Lendo as células",
+    "section": "Leitura das células",
     "subgoals": [
-      "Name both variables for a cell",
-      "Count only cases holding both levels",
-      "Separate a cell from its row total"
+      "Nomear as duas variáveis de uma célula",
+      "Contar apenas os casos que apresentam os dois níveis",
+      "Separar uma célula do total de sua linha"
     ]
   },
   {
-    "label": "Row and column totals",
-    "section": "Row and column totals",
+    "label": "Totais de linha e de coluna",
+    "section": "Totais de linha e de coluna",
     "subgoals": [
-      "Add a row to its one-variable count",
-      "Add a column to its one-variable count",
-      "Check the grand total against both margins"
+      "Somar uma linha à sua contagem de uma variável",
+      "Somar uma coluna à sua contagem de uma variável",
+      "Conferir o total geral com ambas as margens"
     ]
   },
   {
-    "label": "A worked table",
-    "section": "A worked table",
+    "label": "Uma tabela resolvida",
+    "section": "Uma tabela resolvida",
     "subgoals": [
-      "Compute the four margins",
-      "Take a share of the grand total",
-      "Take a share within a row"
+      "Calcular as quatro margens",
+      "Obter uma fração do total geral",
+      "Obter uma fração dentro de uma linha"
     ]
   }
 ]

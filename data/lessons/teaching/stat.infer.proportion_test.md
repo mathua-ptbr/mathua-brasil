@@ -1,33 +1,33 @@
-# The one-proportion z test
+# O teste z para uma proporção
 
-The one-proportion z test compares a sample proportion with a claimed population proportion. It is the proportion analogue of the one-sample z test for a mean.
+O teste z para uma proporção compara uma proporção amostral com uma proporção populacional alegada. É o análogo, para proporções, do teste z para uma amostra de uma média.
 
-## A single population proportion
+## Uma única proporção populacional
 
-The null hypothesis names a value $p_0$. The sample proportion is
+A hipótese nula nomeia um valor $p_0$. A proporção amostral é
 
 $$\hat{p} = \frac{x}{n},$$
 
-where $x$ is the number of successes and $n$ is the sample size. For a two-sided test the alternative says $p \ne p_0$.
+em que $x$ é o número de sucessos e $n$ é o tamanho da amostra. Para um teste bilateral, a hipótese alternativa diz que $p \ne p_0$.
 
-## Standard error under the null
+## Erro padrão sob a hipótese nula
 
-The standard error uses the null proportion, not the sample proportion:
+O erro padrão usa a proporção da hipótese nula, não a proporção amostral:
 
 $$SE = \sqrt{\frac{p_0(1-p_0)}{n}}.$$
 
-Using the null value keeps the test honest: the hypothesised model determines the variability expected under that model.
+Usar o valor da hipótese nula mantém o teste honesto: o modelo hipotetizado determina a variabilidade esperada sob esse modelo.
 
-## The one-proportion z statistic
+## A estatística z para uma proporção
 
-The test statistic is
+A estatística de teste é
 
 $$z = \frac{\hat{p} - p_0}{SE}.$$
 
-The normal approximation is reasonable when $n p_0$ and $n(1-p_0)$ are both at least about 10. Otherwise an exact binomial test is safer.
+A aproximação normal é razoável quando $n p_0$ e $n(1-p_0)$ são ambos pelo menos cerca de 10. Caso contrário, um teste binomial exato é mais seguro.
 
-## Reading the result
+## Interpretando o resultado
 
-A large positive $z$ means the sample proportion sits far above the claimed value in the direction the null model measures. A large negative $z$ means it sits far below. The p-value turns that distance into a probability by asking how often a $z$ at least that extreme would appear if $p_0$ were true.
+Um $z$ positivo grande significa que a proporção amostral está bem acima do valor alegado, na direção que o modelo nulo mede. Um $z$ negativo grande significa que ela está bem abaixo. O valor-p transforma essa distância em uma probabilidade, perguntando com que frequência um $z$ pelo menos tão extremo apareceria se $p_0$ fosse verdadeiro.
 
-The test assumes independent observations and a sample that is small relative to the population. A survey that samples the same household twice, or that draws from a list with duplicate entries, breaks independence and makes the standard error too small, so the test overstates its evidence. Report the sample proportion, the null value, the standard error and the p-value together, because the statistic alone does not say how large the difference is in practical terms.
+O teste pressupõe observações independentes e uma amostra pequena em relação à população. Uma pesquisa que amostra o mesmo domicílio duas vezes, ou que sorteia de uma lista com entradas duplicadas, quebra a independência e faz o erro padrão ficar pequeno demais, de modo que o teste exagera suas evidências. Relate a proporção amostral, o valor da hipótese nula, o erro padrão e o valor-p em conjunto, porque a estatística sozinha não diz quão grande é a diferença em termos práticos.

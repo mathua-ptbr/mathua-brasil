@@ -1,59 +1,59 @@
-> Content sourced from [Algebrica](https://algebrica.org/beta-distribution/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/beta-distribution/), CC BY-NC 4.0
 
-## Introduction to the beta distribution
+## Introdução à distribuição beta
 
-The **beta distribution** is a continuous probability distribution defined over the open [interval](<../intervals/>) \( (0, 1) \). It depends on two positive numbers, \( \alpha \) and \( \beta \), which determine how the curve bends and how its mass is distributed along the interval. Because it only takes values between 0 and 1, it is often used to describe random quantities that represent proportions, ratios, or probabilities, situations where the outcomes are naturally limited within these bounds. In formal terms, the beta distribution is defined by the following probability density function:
+A **distribuição beta** é uma distribuição de probabilidade contínua definida sobre o [intervalo](<../intervals/>) aberto \( (0, 1) \). Ela depende de dois números positivos, \( \alpha \) e \( \beta \), que determinam como a curva se inclina e como sua massa se distribui ao longo do intervalo. Como assume apenas valores entre 0 e 1, é frequentemente usada para descrever grandezas aleatórias que representam proporções, razões ou probabilidades, situações em que os resultados são naturalmente limitados a esses extremos. Em termos formais, a distribuição beta é definida pela seguinte função densidade de probabilidade:
 
 \[B(x; \alpha, \beta) = \frac{x^{\alpha - 1}(1 - x)^{\beta - 1}}{B(\alpha, \beta)} \quad 0 < x < 1 \]
 
-where \( B(\alpha, \beta) \) is the beta function, related to the Gamma function by:
+onde \( B(\alpha, \beta) \) é a função beta, relacionada à função gama por:
 
 \[B(\alpha, \beta) = \frac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha + \beta)} \]
 
-Therefore, the probability density function can also be written explicitly in terms of the Gamma function as:
+Portanto, a função densidade de probabilidade também pode ser escrita explicitamente em termos da função gama como:
 
 \[B(x; \alpha, \beta) = \frac{\Gamma(\alpha + \beta)}{\Gamma(\alpha)\Gamma(\beta)} \, x^{\alpha - 1}(1 - x)^{\beta - 1} \]
 
-with \( B(x; \alpha, \beta) = 0 \) for \( x \notin (0, 1) \). The gamma function \( \Gamma(c) \) itself is defined, for every \( c \in \mathbb{R}^+, \) by the following [integral](<../definite-integrals/>) representation:
+com \( B(x; \alpha, \beta) = 0 \) para \( x \notin (0, 1) \). A própria função gama \( \Gamma(c) \) é definida, para todo \( c \in \mathbb{R}^+, \) pela seguinte representação [integral](<../definite-integrals/>):
 
 \[\Gamma(c) = \int_{0}^{+\infty} x^{c - 1} e^{-x} \, dx \]
 
-The gamma function can be regarded as a continuous extension of the [factorial](<../factorial/>), which is defined only for [natural numbers](<../natural-numbers>), to all positive real values.
+A função gama pode ser considerada uma extensão contínua do [fatorial](<../factorial/>), que é definido apenas para [números naturais](<../natural-numbers>), a todos os valores reais positivos.
 
-## The shape of the beta distribution
+## A forma da distribuição beta
 
-The shape of the beta distribution depends on the values of its parameters \( \alpha \) and \( \beta \). Depending on their magnitude, the distribution can take various forms: unimodal, U-shaped, or [monotonic](<../increasing-and-decreasing-functions/>). The distribution reaches its mode at the point
+A forma da distribuição beta depende dos valores de seus parâmetros \( \alpha \) e \( \beta \). Dependendo de sua magnitude, a distribuição pode assumir diversas formas: unimodal, em forma de U ou [monotônica](<../increasing-and-decreasing-functions/>). A distribuição atinge sua moda no ponto
 
 \[x_0 = \frac{\alpha - 1}{\alpha + \beta - 2} \]
 
-  * If \( \alpha > 1 \) and \( \beta > 1 \), the distribution has a mode at \( x_0 \), corresponding to a maximum point of the density function.
-  * If \( \alpha < 1 \) and \( \beta < 1 \), the function has a [minimum](<../maximum-minimum-and-inflection-points/>) at the same point.
-  * In all other parameter combinations, the distribution is monotonic.
-  * When \( \alpha = \beta \), the distribution is [symmetric](<../even-and-odd-functions/>) with respect to the vertical line \( x = x_0 = \tfrac{1}{2} \).
+  * Se \( \alpha > 1 \) e \( \beta > 1 \), a distribuição tem uma moda em \( x_0 \), correspondente a um ponto de máximo da função densidade.
+  * Se \( \alpha < 1 \) e \( \beta < 1 \), a função tem um [mínimo](<../maximum-minimum-and-inflection-points/>) no mesmo ponto.
+  * Em todas as outras combinações de parâmetros, a distribuição é monotônica.
+  * Quando \( \alpha = \beta \), a distribuição é [simétrica](<../even-and-odd-functions/>) em relação à reta vertical \( x = x_0 = \tfrac{1}{2} \).
 
 
-The figure illustrates one of the possible shapes of the beta distribution when both parameters \( \alpha \) and \( \beta \) are less than 1 and equal to each other. In this configuration, the distribution takes on a characteristic U-shaped form, with the density approaching infinity near the boundaries of the interval \( (0, 1) \). It is possible to observe a minimum point located at \( x = x_0 \), corresponding to the lowest value of the probability density within the [domain](<../determining-the-domain-of-a-function/>).
+A figura ilustra uma das possíveis formas da distribuição beta quando ambos os parâmetros \( \alpha \) e \( \beta \) são menores que 1 e iguais entre si. Nessa configuração, a distribuição assume uma forma característica em U, com a densidade tendendo ao infinito próximo às extremidades do intervalo \( (0, 1) \). É possível observar um ponto de mínimo localizado em \( x = x_0 \), correspondente ao menor valor da densidade de probabilidade dentro do [domínio](<../determining-the-domain-of-a-function/>).
 
-![Typical U-shaped form of the Beta distribution with α < 1, β < 1, and α = β.
+![Forma típica em U da distribuição Beta com α < 1, β < 1 e α = β.
 ](/diagrams/algebrica/beta-distribution-1.png)
 
-An interesting case occurs when the two parameters are equal, that is \( \alpha = \beta \), and both are greater than 1. In this situation, the beta distribution becomes symmetric with respect to the vertical line \( x = \tfrac{1}{2} \) and takes on a unimodal (that is, a single-peaked curve), bell-shaped form with a single central peak. As the values of \( \alpha \) and \( \beta \) increase, the curve becomes progressively narrower and increasingly similar to a [normal distribution](<../normal-distribution>) centered around \( x = 0.5 \).
+Um caso interessante ocorre quando os dois parâmetros são iguais, isto é, \( \alpha = \beta \), e ambos são maiores que 1. Nessa situação, a distribuição beta torna-se simétrica em relação à reta vertical \( x = \tfrac{1}{2} \) e assume uma forma unimodal (ou seja, uma curva com um único pico), em forma de sino, com um único pico central. À medida que os valores de \( \alpha \) e \( \beta \) aumentam, a curva torna-se progressivamente mais estreita e cada vez mais semelhante a uma [distribuição normal](<../normal-distribution>) centrada em torno de \( x = 0,5 \).
 
-![As α and β increase, the Beta distribution approaches a normal curve centered at 0.5.](/diagrams/algebrica/beta-distribution-2.png)
+![À medida que α e β aumentam, a distribuição Beta se aproxima de uma curva normal centrada em 0,5.](/diagrams/algebrica/beta-distribution-2.png)
 
-To be more precise, this is an [asymptotic](<../asymptotes/>) approximation that holds for large values of \( \alpha \) and \( \beta \). For sufficiently large parameters, the Beta distribution can be approximated by a normal distribution with:
+Para ser mais preciso, trata-se de uma aproximação [assintótica](<../asymptotes/>) que vale para valores grandes de \( \alpha \) e \( \beta \). Para parâmetros suficientemente grandes, a distribuição Beta pode ser aproximada por uma distribuição normal com:
 
 \[\mu = \frac{\alpha}{\alpha + \beta} \] \[\sigma^2 = \frac{\alpha \beta}{(\alpha + \beta)^2 (\alpha + \beta + 1)} \]
 
-In the symmetric case, where \( \alpha = \beta = k \) we have:
+No caso simétrico, em que \( \alpha = \beta = k \), temos:
 
 \[\mu = \tfrac{1}{2} \quad \sigma^2 = \frac{1}{8(2k + 1)} \approx \frac{1}{16k} \]
 
-Therefore, as \( k \to \infty \):
+Portanto, quando \( k \to \infty \):
 
-\[\mathrm{B}(x; k, k) \approx \mathcal{N}\\!\left(\tfrac{1}{2}, \tfrac{1}{8(k + 1)}\right) \]
+\[\mathrm{B}(x; k, k) \approx \mathcal{N}\!\left(\tfrac{1}{2}, \tfrac{1}{8(k + 1)}\right) \]
 
-## Key features
+## Características principais
 
   * \[\text{1. } \quad f(x) = \frac{x^{\alpha - 1}(1 - x)^{\beta - 1}}{B(\alpha, \beta)} \quad 0 \le x \le 1 \]
 
@@ -64,68 +64,68 @@ Therefore, as \( k \to \infty \):
   * \[\text{4. } \quad \sigma = \sqrt{\frac{\alpha \beta}{(\alpha + \beta)^{2}(\alpha + \beta + 1)}} \]
 
 
-##### Each expression highlights a key property of the Beta distribution, showing how its shape depends on the parameters \(\alpha\) and \(\beta\), and how its mean and variability reflect the balance between these two shape parameters.
+##### Cada expressão destaca uma propriedade fundamental da distribuição Beta, mostrando como sua forma depende dos parâmetros \(\alpha\) e \(\beta\), e como sua média e variabilidade refletem o equilíbrio entre esses dois parâmetros de forma.
 
-## Mean of the beta distribution
+## Média da distribuição beta
 
-The [mean](<../introduction-to-the-mean/>), or [expected value](<../mean-or-expected-value-of-a-random-variable/>), of a beta distribution represents the average value of a random variable defined on the interval \( (0, 1) \), depending on the shape parameters \( \alpha \) and \( \beta \). Formally, the mean is obtained from the general definition of the expected value:
+A [média](<../introduction-to-the-mean/>), ou [valor esperado](<../mean-or-expected-value-of-a-random-variable/>), de uma distribuição beta representa o valor médio de uma variável aleatória definida no intervalo \( (0, 1) \), dependendo dos parâmetros de forma \( \alpha \) e \( \beta \). Formalmente, a média é obtida a partir da definição geral do valor esperado:
 
 \[\mu = E(X) = \int_{0}^{1} x \, B(x; \alpha, \beta) \, dx \]
 
-Substituting the probability density function of the Beta distribution we have:
+Substituindo a função densidade de probabilidade da distribuição Beta, temos:
 
 \[E(X) = \int_{0}^{1} x \, \frac{x^{\alpha - 1} (1 - x)^{\beta - 1}}{B(\alpha, \beta)} \, dx \]
 
-which simplifies to:
+que se simplifica para:
 
 \[E(X) = \frac{1}{B(\alpha, \beta)} \int_{0}^{1} x^{\alpha} (1 - x)^{\beta - 1} \, dx \]
 
-Recognizing that the integral on the right-hand side is itself the Beta function \( B(\alpha + 1, \beta) \), we obtain:
+Reconhecendo que a integral do lado direito é ela própria a função Beta \( B(\alpha + 1, \beta) \), obtemos:
 
 \[E(X) = \frac{B(\alpha + 1, \beta)}{B(\alpha, \beta)} \]
 
-Using the identity that relates the Beta and Gamma functions we obtain:
+Usando a identidade que relaciona as funções Beta e Gama, obtemos:
 
 \[B(\alpha, \beta) = \frac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha + \beta)} \]
 
-Therefore, the mean can be expressed as:
+Portanto, a média pode ser expressa como:
 
 \[E(X) = \frac{\alpha}{\alpha + \beta} \]
 
-##### Hence, the mean of the Beta distribution depends only on the two shape parameters and expresses the balance between them.
+##### Assim, a média da distribuição Beta depende apenas dos dois parâmetros de forma e expressa o equilíbrio entre eles.
 
-## Variance of the beta distribution
+## Variância da distribuição beta
 
-The [variance](<../variance-and-covariance-of-a-random-variable/>) of the beta distribution measures how much the random variable is expected to vary around its mean value. While the mean describes the central tendency of the distribution, the variance quantifies its spread, that is, how concentrated or dispersed the possible outcomes are within the interval \( (0, 1) \). Formally, the variance is defined as:
+A [variância](<../variance-and-covariance-of-a-random-variable/>) da distribuição beta mede o quanto se espera que a variável aleatória varie em torno de seu valor médio. Enquanto a média descreve a tendência central da distribuição, a variância quantifica sua dispersão, isto é, o quão concentrados ou dispersos estão os possíveis resultados dentro do intervalo \( (0, 1) \). Formalmente, a variância é definida como:
 
 \[\sigma^2 = \mathrm{Var}(X) = E(X^2) - [E(X)]^2 \]
 
-Starting from the probability density function of the beta distribution:
+Partindo da função densidade de probabilidade da distribuição beta:
 
 \[B(x; \alpha, \beta) = \frac{x^{\alpha - 1} (1 - x)^{\beta - 1}}{B(\alpha, \beta)} \]
 
-the expression can be rewritten as:
+a expressão pode ser reescrita como:
 
-\[\begin{align} E(X^2) &= \int_{0}^{1} x^2 f(x; \alpha, \beta) \, dx \\\ &= \frac{1}{B(\alpha, \beta)} \int_{0}^{1} x^{\alpha + 1} (1 - x)^{\beta - 1} \, dx \\\[12 pt] &= \frac{B(\alpha + 2, \beta)}{B(\alpha, \beta)} \end{align} \]
+\[\begin{align} E(X^2) &= \int_{0}^{1} x^2 f(x; \alpha, \beta) \, dx \\\\ &= \frac{1}{B(\alpha, \beta)} \int_{0}^{1} x^{\alpha + 1} (1 - x)^{\beta - 1} \, dx \\\\[12 pt] &= \frac{B(\alpha + 2, \beta)}{B(\alpha, \beta)} \end{align} \]
 
-Substituting this expression and the mean into the formula gives:
+Substituindo essa expressão e a média na fórmula, obtemos:
 
 \[\sigma^2 = \frac{B(\alpha + 2, \beta)}{B(\alpha, \beta)} - \left(\frac{\alpha}{\alpha + \beta}\right)^2 \]
 
-Using the relationship between the beta and gamma functions:
+Usando a relação entre as funções beta e gama:
 
 \[B(\alpha, \beta) = \frac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha + \beta)} \]
 
-we obtain the simplified expression for the variance:
+obtemos a expressão simplificada para a variância:
 
 \[\sigma^2 = \frac{\alpha \beta} {(\alpha + \beta)^2 (\alpha + \beta + 1)} \]
 
-##### When \( \alpha \) and \( \beta \) increase together, the variance decreases, causing the distribution to become more concentrated around its mean.
+##### Quando \( \alpha \) e \( \beta \) aumentam juntos, a variância diminui, fazendo com que a distribuição se torne mais concentrada em torno de sua média.
 
-## Relationship between the beta and uniform distribution
+## Relação entre a distribuição beta e a distribuição uniforme
 
-The [uniform distribution](<../uniform-distribution/>) can be regarded as a special case of the beta distribution. When both parameters are equal to one, that is \( \alpha = \beta = 1 \), the probability density function of the beta distribution becomes constant over the interval \( (0, 1) \). In the general case, the continuous uniform distribution defined over an interval \( (a, b) \) is given by:
+A [distribuição uniforme](<../uniform-distribution/>) pode ser considerada um caso especial da distribuição beta. Quando ambos os parâmetros são iguais a um, isto é, \( \alpha = \beta = 1 \), a função densidade de probabilidade da distribuição beta torna-se constante ao longo do intervalo \( (0, 1) \). No caso geral, a distribuição uniforme contínua definida sobre um intervalo \( (a, b) \) é dada por:
 
 \[f(x) = \begin{cases} \dfrac{1}{b - a} & a < x < b \\\\[10pt] 0 & \text{otherwise} \end{cases} \]
 
-For \( a = 0 \) and \( b = 1 \), this expression reduces to \( f(x) = 1 \), which corresponds exactly to the \(B(1, 1)\) distribution. In this case, the two parameters of the beta distribution take the values \( \alpha = 1 \) and \( \beta = 1 \), producing a constant probability density across the interval \(0, 1\).
+Para \( a = 0 \) e \( b = 1 \), essa expressão se reduz a \( f(x) = 1 \), o que corresponde exatamente à distribuição \(B(1, 1)\). Nesse caso, os dois parâmetros da distribuição beta assumem os valores \( \alpha = 1 \) e \( \beta = 1 \), produzindo uma densidade de probabilidade constante ao longo do intervalo \(0, 1\).

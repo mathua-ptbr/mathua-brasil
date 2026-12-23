@@ -1,39 +1,39 @@
-# The least-squares regression line
+# A reta de regressão por mínimos quadrados
 
-A regression line predicts a response $y$ from an explanatory variable $x$. The least-squares line is the line that makes the sum of squared vertical residuals as small as possible.
+Uma reta de regressão prevê uma resposta $y$ a partir de uma variável explicativa $x$. A reta de mínimos quadrados é a reta que torna a soma dos quadrados dos resíduos verticais a menor possível.
 
-## The least-squares line
+## A reta de mínimos quadrados
 
-Write the fitted line as
+Escreva a reta ajustada como
 
 $$\hat{y} = b_0 + b_1 x.$$
 
-The slope is
+O coeficiente angular é
 
 $$b_1 = r\frac{s_y}{s_x},$$
 
-and the intercept is
+e o coeficiente linear é
 
 $$b_0 = \bar{y} - b_1\bar{x}.$$
 
-The line always passes through the point $(\bar{x}, \bar{y})$. The slope says how many units $\hat{y}$ changes when $x$ increases by one unit.
+A reta sempre passa pelo ponto $(\bar{x}, \bar{y})$. O coeficiente angular indica quantas unidades $\hat{y}$ varia quando $x$ aumenta em uma unidade.
 
-## Slope and intercept from data
+## Coeficiente angular e coeficiente linear a partir dos dados
 
-Suppose a line passes through $(2, 5)$ and $(6, 13)$. The slope is
+Suponha que uma reta passe por $(2, 5)$ e $(6, 13)$. O coeficiente angular é
 
 $$b_1 = \frac{13-5}{6-2} = 2.$$
 
-Using the first point, $5 = 2(2) + b_0$, so $b_0 = 1$. The fitted line is $\hat{y} = 2x + 1$.
+Usando o primeiro ponto, $5 = 2(2) + b_0$, logo $b_0 = 1$. A reta ajustada é $\hat{y} = 2x + 1$.
 
-With real data the points rarely lie exactly on a line. The least-squares formulas choose the line that balances the vertical distances.
+Com dados reais, os pontos raramente ficam exatamente sobre uma reta. As fórmulas de mínimos quadrados escolhem a reta que equilibra as distâncias verticais.
 
-## Prediction and residuals
+## Previsão e resíduos
 
-A residual is
+Um resíduo é
 
 $$e = y - \hat{y}.$$
 
-It is the vertical gap between an observed value and the prediction. A positive residual means the observation lies above the line.
+É a distância vertical entre um valor observado e a previsão. Um resíduo positivo significa que a observação está acima da reta.
 
-Prediction is safest inside the range of the observed $x$ values. Extrapolating far beyond that range assumes the straight-line pattern continues, which the data may not support.
+A previsão é mais segura dentro do intervalo dos valores observados de $x$. Extrapolar muito além desse intervalo supõe que o padrão de reta continue, o que os dados podem não sustentar.

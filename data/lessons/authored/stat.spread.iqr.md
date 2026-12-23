@@ -1,19 +1,19 @@
-# The interquartile range
+# O intervalo interquartil
 
-## The middle half
+## A metade central
 
-The interquartile range is the distance between the upper and lower quartiles, so it measures the spread of the middle half of the data. Half the values lie within it: the quarter below the median and the quarter above.
+O intervalo interquartil é a distância entre o quartil superior e o quartil inferior, portanto mede a dispersão da metade central dos dados. Metade dos valores está dentro dele: o quarto abaixo da mediana e o quarto acima.
 
-Because it ignores the top and bottom quarters entirely, one extreme value does not change it.
+Como ignora inteiramente os quartos superior e inferior, um valor extremo não o altera.
 
-## Splitting at the median
+## Dividindo na mediana
 
-The lower quartile is the median of the values below the median, and the upper quartile is the median of the values above it. So the interquartile range is two medians and a subtraction, and no summing is involved.
+O quartil inferior é a mediana dos valores abaixo da mediana, e o quartil superior é a mediana dos valores acima dela. Assim, o intervalo interquartil é duas medianas e uma subtração, sem envolver soma alguma.
 
-The method is worth stating explicitly because the exact half to take depends on whether the count is even or odd, and different conventions exist for the odd case.
+Vale explicitar o método porque a metade exata a tomar depende de a contagem ser par ou ímpar, e existem convenções diferentes para o caso ímpar.
 
-## Why it resists outliers
+## Por que ele resiste a valores atípicos
 
-A single very large value moves the maximum and the mean but leaves the quartiles where they were, since it lands in the top quarter and does not change which values are in the middle. That is why it is reported beside the median rather than beside the mean.
+Um único valor muito grande desloca o máximo e a média, mas deixa os quartis onde estavam, já que cai no quarto superior e não muda quais valores estão no meio. É por isso que ele é reportado ao lado da mediana, e não ao lado da média.
 
-For a distribution with a long tail, the median and interquartile range describe the typical value and its spread better than the mean and standard deviation do.
+Para uma distribuição com cauda longa, a mediana e o intervalo interquartil descrevem o valor típico e sua dispersão melhor do que a média e o desvio padrão.

@@ -1,24 +1,24 @@
-> Content sourced from [Algebrica](https://algebrica.org/uniform-distribution/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/uniform-distribution/), CC BY-NC 4.0
 
-## Definition of the uniform distribution
+## Definição da distribuição uniforme
 
-The uniform distribution is one of the simplest continuous distributions to describe. It models a random variable that can take any value within a specified [interval](<../intervals/>), assigning the same probability to all subintervals of equal length. In other words, the possible outcomes are spread evenly across the interval, with no region being more likely than another.
+A distribuição uniforme é uma das distribuições contínuas mais simples de descrever. Ela modela uma variável aleatória que pode assumir qualquer valor dentro de um [intervalo](<../intervals/>) especificado, atribuindo a mesma probabilidade a todos os subintervalos de igual comprimento. Em outras palavras, os resultados possíveis estão distribuídos de maneira uniforme ao longo do intervalo, sem que nenhuma região seja mais provável que outra.
 
-In formal terms, a [continuous random variable](<../continuous-random-variables/>) \( X \) is said to follow a uniform distribution on the interval \(A = [a, b]\) if its probability density function is constant on that interval. Formally we have:
+Em termos formais, dizemos que uma [variável aleatória contínua](<../continuous-random-variables/>) \( X \) segue uma distribuição uniforme no intervalo \(A = [a, b]\) se sua função densidade de probabilidade for constante nesse intervalo. Formalmente, temos:
 
 \[U(x;a,b) = \begin{cases} \dfrac{1}{\,b - a\,} & x \in A \\\\[0.6em] 0 & x \notin A \end{cases} \]
 
-For any two subintervals \( I_1 \) and \( I_2 \) contained in \([a, b]\) and having the same length, the uniform distribution assigns them the same probability. If \( w \) denotes the common width of these intervals, then:
+Para quaisquer dois subintervalos \( I_1 \) e \( I_2 \) contidos em \([a, b]\) e que tenham o mesmo comprimento, a distribuição uniforme atribui a eles a mesma probabilidade. Se \( w \) denota a largura comum desses intervalos, então:
 
 \[P(I_1) = P(I_2) = \frac{w}{\,b - a\,} \]
 
-The image shows the density of the uniform distribution over the interval \([a, b]\). The flat horizontal line indicates that every value between \(a\) and \(b\) is assigned the same likelihood. The endpoints are drawn as open circles to highlight a key property of continuous distributions: individual points have zero probability and we have:
+A imagem mostra a densidade da distribuição uniforme no intervalo \([a, b]\). A linha horizontal plana indica que cada valor entre \(a\) e \(b\) recebe a mesma probabilidade. Os extremos são representados por círculos abertos para destacar uma propriedade fundamental das distribuições contínuas: pontos individuais têm probabilidade zero, e temos:
 
 \[P(X = x_0) = 0 \]
 
-![The figure illustrates the density of the uniform distribution on the interval \[a,b\], showing its constant height and the equal likelihood assigned to all values within the range.](/diagrams/algebrica/uniform-distribution.png)
+![A figura ilustra a densidade da distribuição uniforme no intervalo \[a,b\], mostrando sua altura constante e a igual probabilidade atribuída a todos os valores dentro do intervalo.](/diagrams/algebrica/uniform-distribution.png)
 
-## Key features
+## Características principais
 
   * \[\text{1. } \quad U(x;a,b) = \frac{1}{b - a} \quad a \le x \le b \]
 
@@ -29,144 +29,144 @@ The image shows the density of the uniform distribution over the interval \([a, 
   * \[\text{4. } \quad \sigma = \frac{b - a}{2\sqrt{3}} \]
 
 
-##### Each expression highlights a key property of the uniform distribution, showing how probability is spread evenly across the interval and how its mean and variability depend solely on the endpoints \(a\) and \(b\).
+##### Cada expressão destaca uma propriedade fundamental da distribuição uniforme, mostrando como a probabilidade se distribui de maneira uniforme ao longo do intervalo e como sua média e sua variabilidade dependem apenas dos extremos \(a\) e \(b\).
 
-## Mean of the uniform distribution
+## Média da distribuição uniforme
 
-The [mean](<../introduction-to-the-mean/>), or [expected value](<../mean-or-expected-value-of-a-random-variable/>), of a uniform distribution describes the average outcome we would expect from a random variable that can take any value between \(a\) and \(b\) with equal likelihood. Because the distribution is completely flat over this interval, computing the expected value is straightforward and follows directly from the general definition:
+A [média](<../introduction-to-the-mean/>), ou [valor esperado](<../mean-or-expected-value-of-a-random-variable/>), de uma distribuição uniforme descreve o resultado médio que esperaríamos de uma variável aleatória que pode assumir qualquer valor entre \(a\) e \(b\) com igual probabilidade. Como a distribuição é completamente plana nesse intervalo, o cálculo do valor esperado é direto e decorre da definição geral:
 
 \[\mu = E(X) = \int_{a}^{b} x\, U(x;a,b) \, dx \]
 
-For the uniform distribution, the probability density function is constant:
+Para a distribuição uniforme, a função densidade de probabilidade é constante:
 
 \[f(x) = \frac{1}{b - a} \qquad \text{for } a \le x \le b \]
 
-Substituting this expression into the [integral](<../definite-integrals/>) gives us:
+Substituindo essa expressão na [integral](<../definite-integrals/>), obtemos:
 
 \[E(X) = \int_{a}^{b} x \frac{1}{b - a} \, dx \]
 
-Since the density does not vary across the interval, we can simply factor it out of the integral:
+Como a densidade não varia ao longo do intervalo, podemos simplesmente colocá-la em evidência fora da integral:
 
 \[E(X) = \frac{1}{b - a} \int_{a}^{b} x \, dx \]
 
-The remaining integral is elementary. The antiderivative of \(x\) is \(x^{2}/2\), so evaluating it between \(a\) and \(b\) yields:
+A integral restante é elementar. A primitiva de \(x\) é \(x^{2}/2\), então, calculando-a entre \(a\) e \(b\), obtemos:
 
 \[\int_{a}^{b} x \, dx = \frac{b^{2}}{2} - \frac{a^{2}}{2} \]
 
-Plugging this back into the expression for the expected value, we obtain:
+Substituindo isso de volta na expressão do valor esperado, obtemos:
 
 \[E(X) = \frac{1}{b - a} \left( \frac{b^{2} - a^{2}}{2} \right) \]
 
-Noting that \( b^{2} - a^{2} = (b - a)(b + a) \), the expression simplifies neatly to:
+Observando que \( b^{2} - a^{2} = (b - a)(b + a) \), a expressão se simplifica de forma elegante para:
 
 \[E(X) = \frac{b + a}{2} \]
 
-##### This shows that the mean of the uniform distribution is exactly the midpoint of the interval \([a, b]\).
+##### Isso mostra que a média da distribuição uniforme é exatamente o ponto médio do intervalo \([a, b]\).
 
-## Variance of the uniform distribution
+## Variância da distribuição uniforme
 
-The [variance](<../variance-and-covariance-of-a-random-variable/>) of a uniform distribution describes how much the random variable is expected to spread out around its mean. While the mean identifies the central value of the interval, the variance quantifies how concentrated or dispersed the outcomes are across \([a, b]\). Because the uniform distribution assigns the same density to every point in the interval, its variability depends entirely on the length of that interval. Formally, the variance for a continuous random variable is defined as:
+A [variância](<../variance-and-covariance-of-a-random-variable/>) de uma distribuição uniforme descreve o quanto se espera que a variável aleatória se disperse em torno de sua média. Enquanto a média identifica o valor central do intervalo, a variância quantifica o quão concentrados ou dispersos estão os resultados ao longo de \([a, b]\). Como a distribuição uniforme atribui a mesma densidade a cada ponto do intervalo, sua variabilidade depende inteiramente do comprimento desse intervalo. Formalmente, a variância de uma variável aleatória contínua é definida como:
 
 \[\sigma^{2} = \mathrm{Var}(X) = E(X^{2}) - [E(X)]^{2} \]
 
-Starting from the probability density function of the uniform distribution we have:
+Partindo da função densidade de probabilidade da distribuição uniforme, temos:
 
 \[E(X^{2}) = \int_{a}^{b} x^{2} U(x;a,b)\, dx \]
 
-For the uniform distribution, the density is:
+Para a distribuição uniforme, a densidade é:
 
 \[U(x;a,b) = \frac{1}{b - a} \]
 
-Substituting this expression into the formula gives:
+Substituindo essa expressão na fórmula, obtemos:
 
 \[E(X^{2}) = \int_{a}^{b} x^{2} \frac{1}{b - a} \, dx = \frac{1}{b - a} \int_{a}^{b} x^{2}\, dx \]
 
-The integral of \(x^{2}\) is straightforward to evaluate:
+A integral de \(x^{2}\) é simples de calcular:
 
 \[\int_{a}^{b} x^{2}\, dx = \frac{b^{3}}{3} - \frac{a^{3}}{3} \]
 
-Thus, we have:
+Assim, temos:
 
 \[E(X^{2}) = \frac{1}{b - a} \left( \frac{b^{3} - a^{3}}{3} \right) \]
 
-Using the [factorization](<../notable-products/>) \( b^{3} - a^{3} = (b - a)(b^{2} + ab + a^{2}) \), the expression simplifies to:
+Usando a [fatoração](<../notable-products/>) \( b^{3} - a^{3} = (b - a)(b^{2} + ab + a^{2}) \), a expressão se simplifica para:
 
 \[E(X^{2}) = \frac{b^{2} + ab + a^{2}}{3} \]
 
-We now combine this with the mean of the uniform distribution,
+Combinamos agora isso com a média da distribuição uniforme,
 
 \[E(X) = \frac{a + b}{2} \]
 
-so that:
+de modo que:
 
 \[[E(X)]^{2} = \left( \frac{a + b}{2} \right)^{2} = \frac{a^{2} + 2ab + b^{2}}{4} \]
 
-Putting everything together, we obtain:
+Reunindo tudo, obtemos:
 
 \[\mathrm{Var}(X) = \frac{b^{2} + ab + a^{2}}{3} \- \frac{a^{2} + 2ab + b^{2}}{4} \]
 
-After simplifying the expression, the variance reduces to the form:
+Após simplificar a expressão, a variância se reduz à forma:
 
 \[\sigma^{2} = \mathrm{Var}(X) = \frac{(b - a)^{2}}{12} \]
 
-## Relationship between the uniform and the beta distribution
+## Relação entre a distribuição uniforme e a distribuição beta
 
-There is a connection between the uniform distribution and the [beta distribution](<../beta-distribution>) \(B(x),\alpha,\beta\). When the two shape parameters are both equal to one, that is \( \alpha = 1 \) and \( \beta = 1 \), the density of the beta distribution becomes perfectly flat over the interval \((0,1)\). The probability density function of a beta distribution is:
+Há uma conexão entre a distribuição uniforme e a [distribuição beta](<../beta-distribution>) \(B(x),\alpha,\beta\). Quando os dois parâmetros de forma são ambos iguais a um, isto é, \( \alpha = 1 \) e \( \beta = 1 \), a densidade da distribuição beta se torna perfeitamente plana no intervalo \((0,1)\). A função densidade de probabilidade de uma distribuição beta é:
 
 \[B(x;\alpha,\beta) = \frac{x^{\alpha - 1} (1 - x)^{\beta - 1}}{B(\alpha,\beta)} \] \[0 < x < 1 \]
 
-Setting \( \alpha = 1 \) and \( \beta = 1 \) makes both exponents in the numerator equal to zero, and the beta function evaluates to \( B(1,1) = 1 \). As a result, the density simplifies to:
+Fazendo \( \alpha = 1 \) e \( \beta = 1 \), ambos os expoentes no numerador se tornam zero, e a função beta resulta em \( B(1,1) = 1 \). Como resultado, a densidade se simplifica para:
 
 \[B(x;1,1) = 1 \]
 
-which is exactly the density of a uniform random variable on \((0,1)\).
+que é exatamente a densidade de uma variável aleatória uniforme em \((0,1)\).
 
-## Example 1
+## Exemplo 1
 
-An industrial cutting machine completes a full cycle in a time that varies slightly due to mechanical tolerances and temperature fluctuations. Measurements show that the cycle time is equally likely to take any value between 4.8 and 5.4 seconds. Let \(X\) denote the cycle time in seconds, and assume
+Uma máquina de corte industrial completa um ciclo em um tempo que varia ligeiramente devido a tolerâncias mecânicas e flutuações de temperatura. As medições mostram que o tempo de ciclo tem a mesma probabilidade de assumir qualquer valor entre 4,8 e 5,4 segundos. Seja \(X\) o tempo de ciclo em segundos, e suponha
 
-\[X \sim \mathrm{U}(x; 4.8, 5.4) \]
-
-
-Compute the probability that a randomly selected cycle lasts less than 5 seconds. The density of a uniform distribution on \((a, b)\) is constant and equal to \(1/(b - a)\). Therefore,
-
-\[P(X < 5) = \frac{5 - 4.8}{5.4 - 4.8} \]
-
-We obtain:
-
-\[P(X < 5) = \frac{0.2}{0.6} = \frac{1}{3} \]
-
-So the probability is approximately 0.333.
+\[X \sim \mathrm{U}(x; 4{,}8, 5{,}4) \]
 
 
-Determine the probability that the cycle time lies between 5.1 and 5.3 seconds. We have:
+Calcule a probabilidade de que um ciclo escolhido aleatoriamente dure menos de 5 segundos. A densidade de uma distribuição uniforme em \((a, b)\) é constante e igual a \(1/(b - a)\). Portanto,
 
-\[P(5.1 \le X \le 5.3) = \frac{5.3 - 5.1}{5.4 - 4.8} \]
+\[P(X < 5) = \frac{5 - 4{,}8}{5{,}4 - 4{,}8} \]
 
-This gives:
+Obtemos:
 
-\[P(5.1 \le X \le 5.3) = \frac{0.2}{0.6} = \frac{1}{3} \]
+\[P(X < 5) = \frac{0{,}2}{0{,}6} = \frac{1}{3} \]
 
-So the probability is again approximately 0.333.
+Assim, a probabilidade é aproximadamente 0,333.
 
 
-Find the expected cycle time \(E(X)\). For a uniform distribution on \((a, b)\) we have:
+Determine a probabilidade de que o tempo de ciclo esteja entre 5,1 e 5,3 segundos. Temos:
+
+\[P(5{,}1 \le X \le 5{,}3) = \frac{5{,}3 - 5{,}1}{5{,}4 - 4{,}8} \]
+
+Isso dá:
+
+\[P(5{,}1 \le X \le 5{,}3) = \frac{0{,}2}{0{,}6} = \frac{1}{3} \]
+
+Portanto, a probabilidade é novamente aproximadamente 0,333.
+
+
+Encontre o tempo de ciclo esperado \(E(X)\). Para uma distribuição uniforme em \((a, b)\), temos:
 
 \[E(X) = \frac{a + b}{2} \]
 
-Thus:
+Assim:
 
-\[E(X) = \frac{4.8 + 5.4}{2} = \frac{10.2}{2} = 5.1 \]
+\[E(X) = \frac{4{,}8 + 5{,}4}{2} = \frac{10{,}2}{2} = 5{,}1 \]
 
-The expected cycle time is 5.1 seconds.
+O tempo de ciclo esperado é 5,1 segundos.
 
 
-Calculate the variance \(\mathrm{Var}(X)\). The variance of a uniform distribution on \((a, b)\) is:
+Calcule a variância \(\mathrm{Var}(X)\). A variância de uma distribuição uniforme em \((a, b)\) é:
 
 \[\mathrm{Var}(X) = \frac{(b - a)^{2}}{12} \]
 
-Substituting the values we obtain:
+Substituindo os valores, obtemos:
 
-\[\mathrm{Var}(X) = \frac{(5.4 - 4.8)^{2}}{12} = \frac{0.6^{2}}{12} = \frac{0.36}{12} = 0.03 \]
+\[\mathrm{Var}(X) = \frac{(5{,}4 - 4{,}8)^{2}}{12} = \frac{0{,}6^{2}}{12} = \frac{0{,}36}{12} = 0{,}03 \]
 
-So the variance is 0.03.
+Portanto, a variância é 0,03.

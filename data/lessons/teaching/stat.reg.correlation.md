@@ -1,27 +1,27 @@
-# Correlation
+# Correlação
 
-Correlation summarises the direction and strength of a straight-line association between two quantitative variables.
+A correlação resume a direção e a intensidade de uma associação linear entre duas variáveis quantitativas.
 
-## Association and sign
+## Associação e sinal
 
-A positive association means that larger values of $x$ tend to go with larger values of $y$. A negative association means that larger values of $x$ tend to go with smaller values of $y$.
+Uma associação positiva significa que valores maiores de $x$ tendem a acompanhar valores maiores de $y$. Uma associação negativa significa que valores maiores de $x$ tendem a acompanhar valores menores de $y$.
 
-The correlation coefficient $r$ lies between -1 and 1. Its sign gives the direction. A value near 0 means little straight-line association.
+O coeficiente de correlação $r$ está entre -1 e 1. Seu sinal indica a direção. Um valor próximo de 0 significa pouca associação linear.
 
-A correlation of $r=0.9$ is a strong positive association. A correlation of $r=-0.9$ is a strong negative association. Both are equally strong, because strength depends on the distance from 0, not on the sign.
+Uma correlação de $r=0,9$ é uma associação positiva forte. Uma correlação de $r=-0,9$ é uma associação negativa forte. Ambas são igualmente fortes, porque a intensidade depende da distância até 0, e não do sinal.
 
-## The correlation coefficient
+## O coeficiente de correlação
 
-For paired data,
+Para dados emparelhados,
 
 $$r = \frac{1}{n-1}\sum_{i=1}^{n}\left(\frac{x_i-\bar{x}}{s_x}\right)\left(\frac{y_i-\bar{y}}{s_y}\right).$$
 
-Each value is converted to a standardised distance from its mean. The products are large and positive when the points lie in the same direction from their means. They are large and negative when one variable is above its mean while the other is below.
+Cada valor é convertido em uma distância padronizada em relação à sua média. Os produtos são grandes e positivos quando os pontos estão na mesma direção em relação às suas médias. Eles são grandes e negativos quando uma variável está acima da sua média enquanto a outra está abaixo.
 
-If every point lies exactly on a line with positive slope, then $r=1$. If every point lies exactly on a line with negative slope, then $r=-1$.
+Se todos os pontos estiverem exatamente sobre uma reta com coeficiente angular positivo, então $r=1$. Se todos os pontos estiverem exatamente sobre uma reta com coeficiente angular negativo, então $r=-1$.
 
-## Correlation is not causation
+## Correlação não é causalidade
 
-A strong correlation does not prove that one variable causes the other. Ice-cream sales and drowning deaths correlate because both rise in hot weather. The heat is a lurking variable.
+Uma correlação forte não prova que uma variável causa a outra. As vendas de sorvete e as mortes por afogamento se correlacionam porque ambas aumentam no clima quente. O calor é uma variável oculta.
 
-Correlation also ignores curved relationships. A perfect parabola can have $r=0$ even though $y$ is completely determined by $x$. Always plot the data before trusting a single number.
+A correlação também ignora relações curvas. Uma parábola perfeita pode ter $r=0$ mesmo que $y$ seja completamente determinado por $x$. Sempre faça o gráfico dos dados antes de confiar em um único número.

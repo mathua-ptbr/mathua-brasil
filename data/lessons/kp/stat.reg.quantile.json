@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate the quantile loss",
-    "section": "Evaluate the quantile loss",
+    "label": "Calcular a perda quantílica",
+    "section": "Calcular a perda quantílica",
     "subgoals": [
-      "State the governing relation for quantile regression",
-      "Identify the quantities in the evaluate the quantile loss step",
-      "Carry out the evaluate the quantile loss computation"
+      "Enunciar a relação que rege a regressão quantílica",
+      "Identificar as grandezas na etapa de calcular a perda quantílica",
+      "Executar o cálculo da perda quantílica"
     ]
   },
   {
-    "label": "Estimate a coefficient",
-    "section": "Estimate a coefficient",
+    "label": "Estimar um coeficiente",
+    "section": "Estimar um coeficiente",
     "subgoals": [
-      "State the governing relation for quantile regression",
-      "Identify the quantities in the estimate a coefficient step",
-      "Carry out the estimate a coefficient computation"
+      "Enunciar a relação que rege a regressão quantílica",
+      "Identificar as grandezas na etapa de estimar um coeficiente",
+      "Executar o cálculo da estimativa de um coeficiente"
     ]
   },
   {
-    "label": "Predict a quantile",
-    "section": "Predict a quantile",
+    "label": "Prever um quantil",
+    "section": "Prever um quantil",
     "subgoals": [
-      "State the governing relation for quantile regression",
-      "Identify the quantities in the predict a quantile step",
-      "Carry out the predict a quantile computation"
+      "Enunciar a relação que rege a regressão quantílica",
+      "Identificar as grandezas na etapa de prever um quantil",
+      "Executar o cálculo da previsão de um quantil"
     ]
   }
 ]

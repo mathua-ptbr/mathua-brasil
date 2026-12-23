@@ -1,176 +1,176 @@
-> Content sourced from [Algebrica](https://algebrica.org/sampling-distributions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/sampling-distributions/), CC BY-NC 4.0
 
-## From Populations to samples
+## Das populações às amostras
 
-A **sampling distribution** represents the distribution of a statistic obtained from all possible samples of a given size drawn from a population. In statistics, some problems, due to the size or complexity of the observable data, do not allow for a direct analysis of every element in a population.
+Uma **distribuição amostral** representa a distribuição de uma estatística obtida a partir de todas as amostras possíveis de um determinado tamanho retiradas de uma população. Em estatística, alguns problemas, devido ao tamanho ou à complexidade dos dados observáveis, não permitem uma análise direta de cada elemento de uma população.
 
-For this reason, it becomes necessary to select a sample, that is, a smaller set of observations drawn from the population. A sample is a representative subset of the population, chosen randomly to minimize potential distortions or bias arising from other selection criteria. The process of selecting a sample is called sampling.
+Por esse motivo, torna-se necessário selecionar uma amostra, isto é, um conjunto menor de observações retiradas da população. Uma amostra é um subconjunto representativo da população, escolhido aleatoriamente para minimizar possíveis distorções ou vieses decorrentes de outros critérios de seleção. O processo de seleção de uma amostra é chamado de amostragem.
 
-Inferential statistics uses samples to infer, from their observed characteristics, the properties or parameters of the entire population. A statistic is the value of a variable computed from the data of a sample. Examples of statistics include the sample mean, the sample variance, and the sample proportion. Sampling distributions describe how these values vary from one sample to another when the sampling process is repeated from the same population.
+A estatística inferencial utiliza amostras para inferir, a partir de suas características observadas, as propriedades ou os parâmetros de toda a população. Uma estatística é o valor de uma variável calculado a partir dos dados de uma amostra. Exemplos de estatísticas incluem a média amostral, a variância amostral e a proporção amostral. As distribuições amostrais descrevem como esses valores variam de uma amostra para outra quando o processo de amostragem é repetido a partir da mesma população.
 
-## Mean, mode, and median of a sampling distribution
+## Média, moda e mediana de uma distribuição amostral
 
-Also for sampling distributions, it is possible to define the mean, mode, and median, each describing in a different way the central tendency of the distribution. The sample mean differs from the [simple arithmetic mean](<../introduction-to-the-mean/>) in that it represents the average of the observed values in a sample drawn from a population and is used as an estimate of the population mean. Unlike the arithmetic mean, which describes a fixed set of known data, the sample mean plays an inferential role, as it varies from one sample to another and follows its own sampling distribution.
+Também para as distribuições amostrais é possível definir a média, a moda e a mediana, cada uma descrevendo de maneira diferente a tendência central da distribuição. A média amostral difere da [média aritmética simples](<../introduction-to-the-mean/>) por representar a média dos valores observados em uma amostra retirada de uma população e por ser usada como estimativa da média populacional. Diferentemente da média aritmética, que descreve um conjunto fixo de dados conhecidos, a média amostral desempenha um papel inferencial, pois varia de uma amostra para outra e segue sua própria distribuição amostral.
 
 
-In formal terms, the sample mean is defined as
+Em termos formais, a média amostral é definida como
 
 \[\overline{X} = \frac{1}{n} \sum_{i=1}^{n} X_i \]
 
-  * \( \overline{X} \) represents the sample mean.
-  * \( n \) is the sample size.
-  * \( X_i \) denotes the value of the \( i \)-th observation in the sample.
+  * \( \overline{X} \) representa a média amostral.
+  * \( n \) é o tamanho da amostra.
+  * \( X_i \) denota o valor da \( i \)-ésima observação na amostra.
 
 
-For example, consider a sample \( X \) consisting of 5 observed values:
+Por exemplo, considere uma amostra \( X \) composta por 5 valores observados:
 
 \( i \)| 1| 2| 3| 4| 5  
 ---|---|---|---|---|---  
 \( X_i \)| 4| 6| 5| 7| 8  
   
-The sample mean is computed as
+A média amostral é calculada como
 
 \[\overline{X} = \frac{1}{n} \sum_{i=1}^{n} X_i = \frac{1}{5}(4 + 6 + 5 + 7 + 8) \]
 
 \[\overline{X} = \frac{30}{5} = 6 \]
 
-Therefore, the sample mean is \( \overline{X} = 6 \).
+Portanto, a média amostral é \( \overline{X} = 6 \).
 
-##### It is worth noting that this mean is representative only of the specific sample considered and not of all the possible samples that could be drawn from the population, nor of the population itself.
+##### Vale observar que essa média é representativa apenas da amostra específica considerada e não de todas as amostras possíveis que poderiam ser retiradas da população, nem da própria população.
 
 
-The sample mode, on the other hand, is the value that occurs most frequently within the sample. It represents the most common observation and provides an indication of where the sample values tend to cluster. Formally, the sample mode can be expressed as
+A moda amostral, por sua vez, é o valor que ocorre com maior frequência dentro da amostra. Ela representa a observação mais comum e fornece uma indicação de onde os valores da amostra tendem a se concentrar. Formalmente, a moda amostral pode ser expressa como
 
 \[\mathrm{Mode}(X) = x_k \, : \, f(x_k) = \max_{x_i} f(x_i) \]
 
-  * \( X \) denotes the random variable representing the sample data.
-  * \( f(x_i) \) denotes the frequency of the value \( x_i \) in the sample
-  * \( x_k \) is the observation that occurs most frequently.
+  * \( X \) denota a variável aleatória que representa os dados da amostra.
+  * \( f(x_i) \) denota a frequência do valor \( x_i \) na amostra
+  * \( x_k \) é a observação que ocorre com maior frequência.
 
 
-Consider a sample \( X \) consisting of 7 observed values:
+Considere uma amostra \( X \) composta por 7 valores observados:
 
 \( i \)| 1| 2| 3| 4| 5| 6| 7  
 ---|---|---|---|---|---|---|---  
 \( X_i \)| 4| 6| 5| 6| 8| 6| 7  
   
-The sample mode is the value that occurs most frequently within the sample. In this case, the value 6 appears three times, more than any other observation. Therefore, the sample mode is 6.
+A moda amostral é o valor que ocorre com maior frequência dentro da amostra. Nesse caso, o valor 6 aparece três vezes, mais do que qualquer outra observação. Portanto, a moda amostral é 6.
 
-It is important to note that the mode is sensitive to the frequency of individual observations and may not be unique, multiple modes can exist if two or more values occur with the same highest frequency. In such cases, the distribution is referred to as multimodal.
+É importante observar que a moda é sensível à frequência das observações individuais e pode não ser única; podem existir múltiplas modas se dois ou mais valores ocorrerem com a mesma frequência mais alta. Nesses casos, a distribuição é chamada de multimodal.
 
 
-The sample median, on the other hand, is defined as the middle value of the ordered sample.  
-It divides the data set into two equal parts, with 50% of the observations below and 50% above this value. Formally, the sample median can be expressed as
+A mediana amostral, por sua vez, é definida como o valor central da amostra ordenada.  
+Ela divide o conjunto de dados em duas partes iguais, com 50% das observações abaixo e 50% acima desse valor. Formalmente, a mediana amostral pode ser expressa como
 
 \[\tilde{x} = \begin{cases} x_{\frac{n+1}{2}}, & \text{if } n \text{ is odd} \\\\[6pt] \frac{1}{2}\left(x_{\frac{n}{2}} + x_{\frac{n}{2}+1}\right), & \text{if } n \text{ is even} \end{cases} \]
 
-  * \( x_i \) are the ordered observations of the sample.
-  * \( n \) is the sample size.
+  * \( x_i \) são as observações ordenadas da amostra.
+  * \( n \) é o tamanho da amostra.
 
 
-Consider a sample \( X \) consisting of 6 observed values:
+Considere uma amostra \( X \) composta por 6 valores observados:
 
 \( i \)| 1| 2| 3| 4| 5| 6  
 ---|---|---|---|---|---|---  
 \( X_i \)| 4| 5| 6| 8| 9| 10  
   
-To find the sample median, the observations must first be ordered from smallest to largest (which they already are in this case). When the sample size \( n \) is even, the median is calculated as the average of the two central values:
+Para encontrar a mediana amostral, as observações devem primeiro ser ordenadas do menor para o maior (o que já ocorre neste caso). Quando o tamanho da amostra \( n \) é par, a mediana é calculada como a média dos dois valores centrais:
 
 \[\begin{align} \tilde{x} = \frac{1}{2}\left(x_{\frac{n}{2}} + x_{\frac{n}{2}+1}\right) \end{align} \]
 
-Substituting the corresponding values we have:
+Substituindo os valores correspondentes, temos:
 
 \[\begin{align} \tilde{x} = \frac{1}{2}(x_3 + x_4) = \frac{1}{2}(6 + 8) = 7 \end{align} \]
 
-Therefore, the sample median is \( \tilde{x} = 7 \).
+Portanto, a mediana amostral é \( \tilde{x} = 7 \).
 
-##### The median is less sensitive to extreme values (outliers) compared to the mean, making it a more robust measure of central tendency in samples that contain skewed or non-symmetric data.
+##### A mediana é menos sensível a valores extremos (valores atípicos) em comparação com a média, o que a torna uma medida de tendência central mais robusta em amostras que contêm dados assimétricos ou não simétricos.
 
-## Sample variance and sample standard deviation
+## Variância amostral e desvio padrão amostral
 
-The sample variance measures how the observations in a sample are distributed with respect to the sample mean. Larger values of variance indicate that the observations are spread out more widely around the mean, while smaller values indicate that they are more tightly clustered.  
-Formally, given \( X_1, X_2, \dots, X_n \) [random variables](<../discrete-random-variables/>), the sample variance is defined as
+A variância amostral mede como as observações de uma amostra se distribuem em relação à média amostral. Valores maiores de variância indicam que as observações estão mais espalhadas em torno da média, enquanto valores menores indicam que estão mais agrupadas.  
+Formalmente, dadas \( X_1, X_2, \dots, X_n \) [variáveis aleatórias](<../discrete-random-variables/>), a variância amostral é definida como
 
 \[\begin{align} S^2 = \frac{1}{n - 1} \sum_{i=1}^{n} (X_i - \overline{X})^2 \end{align} \]
 
-  * \( S^2 \) denotes the sample variance
-  * \( \overline{X} \) is the sample mean
-  * \( n \) is the sample size.
+  * \( S^2 \) denota a variância amostral
+  * \( \overline{X} \) é a média amostral
+  * \( n \) é o tamanho da amostra.
 
 
-The sample variance differs from the [simple variance](<../variance/>) because it divides by \( n - 1 \) instead of \( n \), where \( n - 1 \) represents the degrees of freedom. This adjustment accounts for the fact that the sample mean, being used in the calculation, constrains one observation and leaves only \( n - 1 \) values free to vary. Dividing by \( n - 1 \) compensates for this constraint and ensures that the sample variance is an unbiased estimator of the population variance.
+A variância amostral difere da [variância simples](<../variance/>) porque divide por \( n - 1 \) em vez de \( n \), em que \( n - 1 \) representa os graus de liberdade. Esse ajuste leva em conta o fato de que a média amostral, sendo usada no cálculo, restringe uma observação e deixa apenas \( n - 1 \) valores livres para variar. Dividir por \( n - 1 \) compensa essa restrição e garante que a variância amostral seja um estimador não viesado da variância populacional.
 
 
-The sample variance can also be written in an equivalent computational form that avoids explicitly calculating the sample mean. This alternative expression is obtained by [expanding the squared differences](<../notable-products/>) and simplifying the terms of the variance formula:
+A variância amostral também pode ser escrita em uma forma computacional equivalente que evita calcular explicitamente a média amostral. Essa expressão alternativa é obtida [expandindo os quadrados das diferenças](<../notable-products/>) e simplificando os termos da fórmula da variância:
 
 \[S^2 = \frac{1}{n(n - 1)} \left[ n \sum_{i=1}^{n} X_i^2 - \left( \sum_{i=1}^{n} X_i \right)^2 \right] \]
 
-This formulation is particularly useful for manual calculations or when working with large data sets, as it reduces the need for repeated subtraction of the mean and minimizes rounding errors.
+Essa formulação é particularmente útil para cálculos manuais ou ao trabalhar com grandes conjuntos de dados, pois reduz a necessidade de subtrair repetidamente a média e minimiza erros de arredondamento.
 
 
-The sample standard deviation is defined as the [square root](<../radicals/>) of the sample variance \( S^2 \). It provides a measure of dispersion expressed in the same units as the data, indicating how much, on average, the observations deviate from the sample mean.  
-Formally, it is expressed as
+O desvio padrão amostral é definido como a [raiz quadrada](<../radicals/>) da variância amostral \( S^2 \). Ele fornece uma medida de dispersão expressa nas mesmas unidades dos dados, indicando quanto, em média, as observações se afastam da média amostral.  
+Formalmente, é expresso como
 
 \[S = \sqrt{S^2} = \sqrt{\frac{1}{n - 1} \sum_{i=1}^{n} (X_i - \overline{X})^2} \]
 
-A smaller value of ( S ) indicates that the data points are closely clustered around the mean, whereas a larger value suggests greater variability within the sample.
+Um valor menor de ( S ) indica que os pontos de dados estão agrupados próximos da média, enquanto um valor maior sugere maior variabilidade dentro da amostra.
 
-## Sample range
+## Amplitude amostral
 
-The sample range is defined as the difference between the largest and smallest observed values within a sample. It provides a simple measure of dispersion that indicates the total spread of the data, though it is highly sensitive to extreme values. Formally, it can be expressed as
+A amplitude amostral é definida como a diferença entre o maior e o menor valor observado dentro de uma amostra. Ela fornece uma medida simples de dispersão que indica a extensão total dos dados, embora seja altamente sensível a valores extremos. Formalmente, pode ser expressa como
 
 \[R = X_{\text{max}} - X_{\text{min}} \]
 
-where \( X_{\text{max}} \) and \( X_{\text{min}} \) represent, respectively, the maximum and minimum observations in the sample.
+em que \( X_{\text{max}} \) e \( X_{\text{min}} \) representam, respectivamente, as observações máxima e mínima da amostra.
 
-## Connection with the normal distribution
+## Conexão com a distribuição normal
 
-As a consequence of the [Central Limit Theorem](<../normal-distribution/>), when the sample size \( n \) becomes large, the distribution of the sample mean \( \overline{X} \) approaches a normal distribution with mean \( \mu \) and variance \( \frac{\sigma^2}{n} \). This can be expressed through the standardized variable
+Como consequência do [Teorema Central do Limite](<../normal-distribution/>), quando o tamanho da amostra \( n \) se torna grande, a distribuição da média amostral \( \overline{X} \) se aproxima de uma distribuição normal com média \( \mu \) e variância \( \frac{\sigma^2}{n} \). Isso pode ser expresso por meio da variável padronizada
 
 \[Z = \frac{\overline{X} - \mu}{\sigma / \sqrt{n}} \]
 
-which, for sufficiently large \( n \), follows approximately the [standard normal distribution](<../standard-normal-z-table/>)
+que, para \( n \) suficientemente grande, segue aproximadamente a [distribuição normal padrão](<../standard-normal-z-table/>)
 
 \[Z \sim \mathcal{N}(x; 0, 1) \]
 
-regardless of the shape of the population distribution. There is no exact value of \( n \) that guarantees normality, since the Central Limit Theorem describes an asymptotic behavior.  
-However, in practice, the sample mean tends to be approximately normal when:
+independentemente da forma da distribuição populacional. Não existe um valor exato de \( n \) que garanta a normalidade, pois o Teorema Central do Limite descreve um comportamento assintótico.  
+No entanto, na prática, a média amostral tende a ser aproximadamente normal quando:
 
-  * \( n \ge 30 \) for most population distributions with finite variance.
-  * \( n < 30 \) if the population is already close to normal.
-  * \( n > 50 \) or \( n > 100 \) if the population is highly skewed or contains outliers.
-
-
-##### In general, the larger the sample size, the closer the sampling distribution of the mean is to the normal distribution.
-
-## Example 1
-
-To show in practice how sampling distributions are connected to the normal distribution, consider a company that manufactures industrial machines whose operating lifespan follows a normal distribution with a mean of 5,000 hours and a standard deviation of 200 hours.  
-We want to calculate the probability that a random sample of 25 machines has an average lifespan of less than 4,950 hours.
+  * \( n \ge 30 \) para a maioria das distribuições populacionais com variância finita.
+  * \( n < 30 \) se a população já for próxima da normal.
+  * \( n > 50 \) ou \( n > 100 \) se a população for altamente assimétrica ou contiver valores atípicos.
 
 
-According to the Central Limit Theorem, the sampling distribution of \( \overline{X} \) will be approximately normal, with mean
+##### Em geral, quanto maior o tamanho da amostra, mais próxima da distribuição normal estará a distribuição amostral da média.
+
+## Exemplo 1
+
+Para mostrar na prática como as distribuições amostrais se conectam à distribuição normal, considere uma empresa que fabrica máquinas industriais cuja vida útil operacional segue uma distribuição normal com média de 5.000 horas e desvio padrão de 200 horas.  
+Queremos calcular a probabilidade de que uma amostra aleatória de 25 máquinas tenha uma vida útil média inferior a 4.950 horas.
+
+
+De acordo com o Teorema Central do Limite, a distribuição amostral de \( \overline{X} \) será aproximadamente normal, com média
 
 \[\mu_{\overline{X}} = 5000 \]
 
-and standard deviation
+e desvio padrão
 
 \[\sigma_{\overline{X}} = \frac{\sigma}{\sqrt{n}} = \frac{200}{\sqrt{25}} = 40 \]
 
-For the observed sample mean \( \overline{X} = 4950 \), we can apply the standardization formula to convert it into a corresponding \( z \)-score. The transformation from a sample mean to a standard normal variable is given by:
+Para a média amostral observada \( \overline{X} = 4950 \), podemos aplicar a fórmula de padronização para convertê-la em um \( z \)-escore correspondente. A transformação de uma média amostral para uma variável normal padrão é dada por:
 
 \[Z = \frac{\overline{X} - \mu_{\overline{X}}}{\sigma_{\overline{X}}} \]
 
-Substituting the known values, we obtain
+Substituindo os valores conhecidos, obtemos
 
-\[z = \frac{4{,}950 - 5{,}000}{40} = \frac{-50}{40} = -1.25 \]
+\[z = \frac{4.950 - 5.000}{40} = \frac{-50}{40} = -1{,}25 \]
 
-This means that the sample mean of 4950 hours is 1.25 standard deviations below the expected population mean. We can therefore express the probability associated with the sample mean in terms of the standardized variable \( Z \). By substituting the corresponding \( z \)-score, the probability becomes
+Isso significa que a média amostral de 4950 horas está 1,25 desvios padrão abaixo da média populacional esperada. Podemos, portanto, expressar a probabilidade associada à média amostral em termos da variável padronizada \( Z \). Substituindo o \( z \)-escore correspondente, a probabilidade se torna
 
-\[P(\overline{X} < 4{,}950) = P(Z < -1.25) \]
+\[P(\overline{X} < 4.950) = P(Z < -1{,}25) \]
 
-Using the [standard normal Z table](<../standard-normal-z-table/>), we find that
+Usando a [tabela da normal padrão Z](<../standard-normal-z-table/>), encontramos que
 
-\[P(Z < -1.25) = 0.1056 \]
+\[P(Z < -1{,}25) = 0{,}1056 \]
 
-##### This means there is approximately a 10.56% probability that the sample of 25 machines will have an average lifespan shorter than 4,950 hours.
+##### Isso significa que há aproximadamente 10,56% de probabilidade de que a amostra de 25 máquinas tenha uma vida útil média inferior a 4.950 horas.
