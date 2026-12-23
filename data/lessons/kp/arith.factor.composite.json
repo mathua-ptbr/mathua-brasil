@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify multiples",
-    "section": "Identify Multiples of Numbers",
+    "label": "Identificar múltiplos",
+    "section": "Identificar múltiplos de números",
     "subgoals": [
-      "Define composite by its factors",
-      "Recognize more than two factors",
-      "Contrast with primes"
+      "Definir número composto por seus fatores",
+      "Reconhecer mais de dois fatores",
+      "Contrastar com números primos"
     ]
   },
   {
-    "label": "Divisibility tests",
-    "section": "Use Common Divisibility Tests",
+    "label": "Testes de divisibilidade",
+    "section": "Usar testes de divisibilidade comuns",
     "subgoals": [
-      "Test divisibility to find factors",
-      "Verify the factor count",
-      "Use the tests to classify"
+      "Testar a divisibilidade para encontrar fatores",
+      "Verificar a contagem de fatores",
+      "Usar os testes para classificar"
     ]
   },
   {
-    "label": "Find all factors",
-    "section": "Find All the Factors of a Number",
+    "label": "Encontrar todos os fatores",
+    "section": "Encontrar todos os fatores de um número",
     "subgoals": [
-      "List all factors of the number",
-      "Count the factors",
-      "Decide composite or prime"
+      "Listar todos os fatores do número",
+      "Contar os fatores",
+      "Decidir se é composto ou primo"
     ]
   }
 ]

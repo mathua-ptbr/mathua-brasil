@@ -1,19 +1,19 @@
 {
   "concept": "arith.word.comparison",
-  "setup": "This instance publishes [[first]] and [[second]].",
+  "setup": "Esta instância publica [[first]] e [[second]].",
   "steps": [
     {
       "fact": "first",
-      "say": "Read [[first]] from the generated instance."
+      "say": "Leia [[first]] da instância gerada."
     },
     {
       "fact": "second",
-      "say": "Read [[second]] from the generated instance."
+      "say": "Leia [[second]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

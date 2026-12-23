@@ -1,27 +1,27 @@
 {
   "concept": "arith.div.average",
-  "setup": "This instance publishes [[n1]], [[n2]], [[n3]] and [[n4]].",
+  "setup": "Esta instância publica [[n1]], [[n2]], [[n3]] e [[n4]].",
   "steps": [
     {
       "fact": "n1",
-      "say": "Read [[n1]] from the generated instance."
+      "say": "Leia [[n1]] da instância gerada."
     },
     {
       "fact": "n2",
-      "say": "Read [[n2]] from the generated instance."
+      "say": "Leia [[n2]] da instância gerada."
     },
     {
       "fact": "n3",
-      "say": "Read [[n3]] from the generated instance."
+      "say": "Leia [[n3]] da instância gerada."
     },
     {
       "fact": "n4",
-      "say": "Read [[n4]] from the generated instance."
+      "say": "Leia [[n4]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

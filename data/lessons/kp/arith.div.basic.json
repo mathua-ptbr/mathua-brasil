@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use division notation",
-    "section": "Use Division Notation",
+    "label": "Usar a notação de divisão",
+    "section": "Usar a Notação de Divisão",
     "subgoals": [
-      "Recognize the parts of a division",
-      "Read the notation",
-      "Relate to a fact family"
+      "Reconhecer as partes de uma divisão",
+      "Ler a notação",
+      "Relacionar com uma família de fatos"
     ]
   },
   {
-    "label": "Model division",
-    "section": "Model Division of Whole Numbers",
+    "label": "Modelar a divisão",
+    "section": "Modelar a Divisão de Números Inteiros",
     "subgoals": [
-      "Partition into equal groups",
-      "Count groups or per-group",
-      "Verify with multiplication"
+      "Partilhar em grupos iguais",
+      "Contar grupos ou por grupo",
+      "Verificar com a multiplicação"
     ]
   },
   {
-    "label": "Divide whole numbers",
-    "section": "Divide Whole Numbers",
+    "label": "Dividir números inteiros",
+    "section": "Dividir Números Inteiros",
     "subgoals": [
-      "Divide without remainder",
-      "Use times tables",
-      "Check the quotient"
+      "Dividir sem resto",
+      "Usar a tabuada",
+      "Conferir o quociente"
     ]
   }
 ]

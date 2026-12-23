@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use multiplication notation",
-    "section": "Use Multiplication Notation",
+    "label": "Usar a notação de multiplicação",
+    "section": "Usar a Notação de Multiplicação",
     "subgoals": [
-      "Identify the factors",
-      "Rewrite as repeated addition",
-      "Estimate the product"
+      "Identificar os fatores",
+      "Reescrever como adição repetida",
+      "Estimar o produto"
     ]
   },
   {
-    "label": "Model multiplication",
-    "section": "Model Multiplication of Whole Numbers",
+    "label": "Modelar a multiplicação",
+    "section": "Modelar a Multiplicação de Números Inteiros",
     "subgoals": [
-      "Break the multiplier into tens and ones",
-      "Model with arrays or blocks",
-      "Combine the parts"
+      "Decompor o multiplicador em dezenas e unidades",
+      "Modelar com matrizes ou blocos",
+      "Combinar as partes"
     ]
   },
   {
-    "label": "Multiply whole numbers",
-    "section": "Multiply Whole Numbers",
+    "label": "Multiplicar números inteiros",
+    "section": "Multiplicar Números Inteiros",
     "subgoals": [
-      "Multiply the ones",
-      "Multiply the tens",
-      "Add the partial products"
+      "Multiplicar as unidades",
+      "Multiplicar as dezenas",
+      "Somar os produtos parciais"
     ]
   }
 ]

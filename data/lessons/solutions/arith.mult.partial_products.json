@@ -1,19 +1,19 @@
 {
   "concept": "arith.mult.partial_products",
-  "setup": "Split both factors into tens and ones. The first factor is [[a]] = 10[[t]] + [[u]] and the second is [[b]] = 10[[v]] + [[w]].",
+  "setup": "Separe ambos os fatores em dezenas e unidades. O primeiro fator é [[a]] = 10[[t]] + [[u]] e o segundo é [[b]] = 10[[v]] + [[w]].",
   "steps": [
     {
       "fact": "t",
-      "say": "The tens digit of the first factor is [[t]]."
+      "say": "O algarismo das dezenas do primeiro fator é [[t]]."
     },
     {
       "fact": "u",
-      "say": "The ones digit of the first factor is [[u]]."
+      "say": "O algarismo das unidades do primeiro fator é [[u]]."
     },
     {
       "fact": "b",
-      "say": "Multiply each part of the first factor by [[b]] and add the partial products."
+      "say": "Multiplique cada parte do primeiro fator por [[b]] e some os produtos parciais."
     }
   ],
-  "answer": "The requested integer is [[answer]]."
+  "answer": "O número inteiro solicitado é [[answer]]."
 }

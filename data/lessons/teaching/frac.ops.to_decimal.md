@@ -369,7 +369,7 @@ Um círculo tem raio de 50 centímetros. Aproxime sua (a) circunferência e (b) 
 
 ### Tente 5.74
 
-Um círculo tem raio de 100 pés. Aproxime sua (a) circunferência e (b) área.
+Um círculo tem raio de 100 metros. Aproxime sua (a) circunferência e (b) área.
 
 ### Exemplo 5.38
 

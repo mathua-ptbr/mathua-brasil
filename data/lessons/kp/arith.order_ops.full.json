@@ -1,28 +1,28 @@
 [
   {
-    "label": "Grouping symbols",
-    "section": "Grouping Symbols",
+    "label": "Símbolos de agrupamento",
+    "section": "Símbolos de agrupamento",
     "subgoals": [
-      "Recognize all grouping symbols",
-      "Evaluate the inner groups first"
+      "Reconhecer todos os símbolos de agrupamento",
+      "Calcular primeiro os grupos internos"
     ]
   },
   {
-    "label": "Order of operations",
-    "section": "Order of Operations",
+    "label": "Ordem das operações",
+    "section": "Ordem das Operações",
     "subgoals": [
-      "Apply BODMAS in full",
-      "Handle exponents before multiplying",
-      "Work left to right"
+      "Aplicar a ordem das operações por completo",
+      "Resolver os expoentes antes de multiplicar",
+      "Trabalhar da esquerda para a direita"
     ]
   },
   {
-    "label": "Absolute value and grouping",
-    "section": "Absolute Value and Implied Grouping",
+    "label": "Valor absoluto e agrupamento",
+    "section": "Valor absoluto e agrupamento implícito",
     "subgoals": [
-      "Evaluate absolute values first",
-      "Apply implied grouping",
-      "Simplify fully"
+      "Calcular primeiro os valores absolutos",
+      "Aplicar o agrupamento implícito",
+      "Simplificar completamente"
     ]
   }
 ]

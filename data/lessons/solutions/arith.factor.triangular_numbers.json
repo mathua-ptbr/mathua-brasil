@@ -1,15 +1,15 @@
 {
   "concept": "arith.factor.triangular_numbers",
-  "setup": "This instance for Triangular numbers publishes [[n]].",
+  "setup": "Esta instância para números triangulares publica [[n]].",
   "steps": [
     {
       "fact": "n",
-      "say": "Read [[n]] from the generated instance."
+      "say": "Leia [[n]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Triangular numbers. The requested value is [[answer]]."
+      "say": "Aplique a relação para números triangulares. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

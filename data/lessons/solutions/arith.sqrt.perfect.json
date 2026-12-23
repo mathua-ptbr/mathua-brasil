@@ -1,15 +1,15 @@
 {
   "concept": "arith.sqrt.perfect",
-  "setup": "You are finding $\\sqrt{[[radicand]]}$.",
+  "setup": "Você está calculando $\\sqrt{[[radicand]]}$.",
   "steps": [
     {
       "fact": "r",
-      "say": "A square root is the number that squares to the number under the root. Here [[r]] × [[r]] = [[radicand]]."
+      "say": "A raiz quadrada é o número que, elevado ao quadrado, resulta no número que está sob o radical. Aqui [[r]] × [[r]] = [[radicand]]."
     },
     {
       "fact": "r",
-      "say": "So [[r]] is exactly the number being looked for."
+      "say": "Portanto, [[r]] é exatamente o número procurado."
     }
   ],
-  "answer": "$\\sqrt{[[radicand]]} = [[r]]$, because [[r]]² = [[radicand]]."
+  "answer": "$\\sqrt{[[radicand]]} = [[r]]$, porque [[r]]² = [[radicand]]."
 }

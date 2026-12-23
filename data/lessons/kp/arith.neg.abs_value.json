@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
+    "label": "Definição",
     "section": "Definition",
     "subgoals": [
-      "Define the absolute value as distance from zero",
-      "Evaluate absolute values of negatives",
-      "Recognize that the result is never negative"
+      "Definir o valor absoluto como a distância até o zero",
+      "Calcular valores absolutos de números negativos",
+      "Reconhecer que o resultado nunca é negativo"
     ]
   },
   {
-    "label": "Properties",
+    "label": "Propriedades",
     "section": "Properties",
     "subgoals": [
-      "Apply the product property",
-      "Use the triangle-inequality intuition",
-      "Simplify expressions with absolute value"
+      "Aplicar a propriedade do produto",
+      "Usar a intuição da desigualdade triangular",
+      "Simplificar expressões com valor absoluto"
     ]
   },
   {
-    "label": "Triangle inequality",
+    "label": "Desigualdade triangular",
     "section": "Triangle inequality",
     "subgoals": [
-      "State the inequality in words",
-      "Verify it on examples",
-      "Use it to bound sums"
+      "Enunciar a desigualdade em palavras",
+      "Verificá-la em exemplos",
+      "Usá-la para limitar somas"
     ]
   }
 ]

@@ -1,19 +1,19 @@
 {
   "concept": "arith.estimate.product",
-  "setup": "You are estimating [[a]] and [[b]] by rounding each factor to the nearest ten.",
+  "setup": "Você está estimando [[a]] e [[b]] arredondando cada fator para a dezena mais próxima.",
   "steps": [
     {
       "fact": "rounded_a",
-      "say": "[[a]] rounds to [[rounded_a]]."
+      "say": "[[a]] arredonda para [[rounded_a]]."
     },
     {
       "fact": "rounded_b",
-      "say": "[[b]] rounds to [[rounded_b]]."
+      "say": "[[b]] arredonda para [[rounded_b]]."
     },
     {
       "fact": "estimate",
-      "say": "Multiplying the rounded factors gives [[estimate]]."
+      "say": "Multiplicando os fatores arredondados, obtém-se [[estimate]]."
     }
   ],
-  "answer": "The estimate is [[estimate]]."
+  "answer": "A estimativa é [[estimate]]."
 }

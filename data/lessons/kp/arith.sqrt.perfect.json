@@ -1,29 +1,29 @@
 [
   {
-    "label": "Square root facts",
-    "section": "Square Root Facts",
+    "label": "Fatos sobre raízes quadradas",
+    "section": "Fatos sobre a raiz quadrada",
     "subgoals": [
-      "Recognize the perfect squares",
-      "Recall common square roots",
-      "Relate squaring and taking roots"
+      "Reconhecer os quadrados perfeitos",
+      "Lembrar raízes quadradas comuns",
+      "Relacionar elevar ao quadrado e extrair raízes"
     ]
   },
   {
-    "label": "Calculating square roots",
-    "section": "Calculating Square Roots with a Calculator",
+    "label": "Calcular raízes quadradas",
+    "section": "Calculando raízes quadradas com uma calculadora",
     "subgoals": [
-      "Enter the radical",
-      "Read the calculator result",
-      "Identify exact versus rounded values"
+      "Inserir o radical",
+      "Ler o resultado da calculadora",
+      "Identificar valores exatos versus arredondados"
     ]
   },
   {
-    "label": "Square roots of fractions",
-    "section": "Square Roots of Fractions",
+    "label": "Raízes quadradas de frações",
+    "section": "Raízes quadradas de frações",
     "subgoals": [
-      "Take the root of the numerator",
-      "Take the root of the denominator",
-      "Simplify the fraction"
+      "Extrair a raiz do numerador",
+      "Extrair a raiz do denominador",
+      "Simplificar a fração"
     ]
   }
 ]

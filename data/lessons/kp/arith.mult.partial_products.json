@@ -1,29 +1,29 @@
 [
   {
-    "label": "Splitting the first factor",
-    "section": "Splitting the first factor",
+    "label": "Decompor o primeiro fator",
+    "section": "Decompondo o primeiro fator",
     "subgoals": [
-      "State the relation for partial products",
-      "Identify the quantities in the splitting the first factor step",
-      "Carry out the splitting the first factor computation"
+      "Enunciar a relação para produtos parciais",
+      "Identificar as quantidades na etapa de decompor o primeiro fator",
+      "Realizar o cálculo da etapa de decompor o primeiro fator"
     ]
   },
   {
-    "label": "The two partial products",
-    "section": "The two partial products",
+    "label": "Os dois produtos parciais",
+    "section": "Os dois produtos parciais",
     "subgoals": [
-      "State the relation for partial products",
-      "Identify the quantities in the the two partial products step",
-      "Carry out the the two partial products computation"
+      "Enunciar a relação para produtos parciais",
+      "Identificar as quantidades na etapa dos dois produtos parciais",
+      "Realizar o cálculo da etapa dos dois produtos parciais"
     ]
   },
   {
-    "label": "Adding to the product",
-    "section": "Adding to the product",
+    "label": "Somar ao produto",
+    "section": "Somando para obter o produto",
     "subgoals": [
-      "State the relation for partial products",
-      "Identify the quantities in the adding to the product step",
-      "Carry out the adding to the product computation"
+      "Enunciar a relação para produtos parciais",
+      "Identificar as quantidades na etapa de somar ao produto",
+      "Realizar o cálculo da etapa de somar ao produto"
     ]
   }
 ]

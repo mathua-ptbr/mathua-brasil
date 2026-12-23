@@ -1,19 +1,19 @@
 {
   "concept": "arith.place.binary",
-  "setup": "Read the binary numeral [[binary]] by expanding each 1 over its power of two.",
+  "setup": "Leia o numeral binário [[binary]] expandindo cada 1 sobre sua potência de dois.",
   "steps": [
     {
       "fact": "binary",
-      "say": "The binary numeral is [[binary]]."
+      "say": "O numeral binário é [[binary]]."
     },
     {
       "fact": "n",
-      "say": "Its decimal value is [[n]]."
+      "say": "Seu valor decimal é [[n]]."
     },
     {
       "fact": "n",
-      "say": "The same numeral also determines the highest power of two and the number of 1 bits."
+      "say": "O mesmo numeral também determina a maior potência de dois e o número de bits 1."
     }
   ],
-  "answer": "The requested integer is [[answer]]."
+  "answer": "O número inteiro solicitado é [[answer]]."
 }

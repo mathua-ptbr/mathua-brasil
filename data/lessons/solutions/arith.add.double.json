@@ -1,19 +1,19 @@
 {
   "concept": "arith.add.double",
-  "setup": "You are adding the two-digit numbers [[a]] and [[b]].",
+  "setup": "Você está somando os números de dois dígitos [[a]] e [[b]].",
   "steps": [
     {
       "fact": "ones_a",
-      "say": "Start with the ones column: [[ones_a]] and [[ones_b]]."
+      "say": "Comece pela coluna das unidades: [[ones_a]] e [[ones_b]]."
     },
     {
       "fact": "sum",
-      "say": "If those reach 10 or more, the extra ten is a carry — it adds one to the tens column on the left, and the ones column keeps only what is left over."
+      "say": "Se a soma chegar a 10 ou mais, a dezena extra é um reagrupamento — ela adiciona um à coluna das dezenas à esquerda, e a coluna das unidades mantém apenas o que sobra."
     },
     {
       "fact": "sum",
-      "say": "Now the tens column, with that carry added, gives the tens digit of [[sum]]."
+      "say": "Agora a coluna das dezenas, com esse reagrupamento adicionado, dá o algarismo das dezenas de [[sum]]."
     }
   ],
-  "answer": "Column by column, [[a]] + [[b]] = [[sum]]."
+  "answer": "Coluna por coluna, [[a]] + [[b]] = [[sum]]."
 }

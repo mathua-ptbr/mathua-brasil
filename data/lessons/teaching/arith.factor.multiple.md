@@ -1,19 +1,19 @@
-# Multiples of a Number
+# Múltiplos de um Número
 
-## What a Multiple Is
+## O que é um Múltiplo
 
-A multiple of a number is the result of multiplying that number by a whole number. The multiples of 6 are 6, 12, 18, 24 and so on. Zero is a multiple of every number because every number times zero is zero.
+Um múltiplo de um número é o resultado da multiplicação desse número por um número inteiro. Os múltiplos de 6 são 6, 12, 18, 24 e assim por diante. Zero é múltiplo de todo número, porque todo número multiplicado por zero é zero.
 
-Multiples continue without end. A factor, by contrast, divides a number exactly and is never larger than the number. The two ideas are linked because a multiple of 6 has 6 as a factor.
+Os múltiplos continuam sem fim. Um fator, por outro lado, divide um número exatamente e nunca é maior que o número. As duas ideias estão ligadas porque um múltiplo de 6 tem 6 como fator.
 
-## Finding Multiples in a Range
+## Encontrando Múltiplos em um Intervalo
 
-To count multiples in a range, divide the largest value by the number and subtract the count below the smallest value. For multiples of 7 between 20 and 80, the largest count is 11 and the count below 20 is 2, leaving 9.
+Para contar múltiplos em um intervalo, divida o maior valor pelo número e subtraia a contagem abaixo do menor valor. Para os múltiplos de 7 entre 20 e 80, a maior contagem é 11 e a contagem abaixo de 20 é 2, restando 9.
 
-Listing works for short ranges. Division is faster and less error prone when the range is wide. Both methods should agree, so one checks the other.
+Listar funciona para intervalos curtos. A divisão é mais rápida e menos sujeita a erros quando o intervalo é amplo. Os dois métodos devem concordar, então um confere o outro.
 
-## Common Multiples
+## Múltiplos Comuns
 
-A common multiple of two numbers is a multiple of both. The least common multiple is the smallest positive one. For 4 and 6 the multiples are 4, 8, 12 and 6, 12, 18, so the least common multiple is 12.
+Um múltiplo comum de dois números é um múltiplo de ambos. O mínimo múltiplo comum é o menor positivo. Para 4 e 6, os múltiplos são 4, 8, 12 e 6, 12, 18, então o mínimo múltiplo comum é 12.
 
-Common multiples are useful when fractions need the same denominator. The least common multiple gives the smallest shared denominator, which keeps the later arithmetic simple.
+Os múltiplos comuns são úteis quando frações precisam do mesmo denominador. O mínimo múltiplo comum fornece o menor denominador compartilhado, o que mantém a aritmética posterior simples.

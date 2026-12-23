@@ -1,19 +1,19 @@
 {
   "concept": "arith.ops.making_ten",
-  "setup": "Use a make-ten strategy with addends [[a]] and [[b]].",
+  "setup": "Use a estratégia de completar dez com as parcelas [[a]] e [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "The first addend is [[a]], so the complement to ten is 10 - [[a]]."
+      "say": "A primeira parcela é [[a]], então o complemento para dez é 10 - [[a]]."
     },
     {
       "fact": "b",
-      "say": "The second addend is [[b]]."
+      "say": "A segunda parcela é [[b]]."
     },
     {
       "fact": "a",
-      "say": "Add the complement and the remaining part to finish the calculation."
+      "say": "Some o complemento e a parte restante para concluir o cálculo."
     }
   ],
-  "answer": "The requested integer is [[answer]]."
+  "answer": "O número inteiro solicitado é [[answer]]."
 }

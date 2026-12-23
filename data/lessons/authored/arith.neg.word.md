@@ -1,25 +1,25 @@
-# Integer word problems
+# Problemas com números inteiros
 
-A word problem about temperature or elevation starts at a signed value. The words that describe the change decide whether to add a positive or a negative number.
+Um problema sobre temperatura ou elevação começa em um valor com sinal. As palavras que descrevem a variação decidem se devemos somar um número positivo ou um número negativo.
 
-## Choose the sign of the change
+## Escolha o sinal da variação
 
-A rise, an increase or a gain is positive. A fall, a drop or a descent is negative. "The temperature fell 8 degrees" means a change of \(-8\), even though the sentence contains no minus sign.
+Uma subida, um aumento ou um ganho é positivo. Uma queda, uma descida ou um declínio é negativo. "A temperatura caiu 8 graus" significa uma variação de \(-8\), mesmo que a frase não contenha nenhum sinal de menos.
 
-Write the starting value and the signed change before calculating. For a temperature of \(-4\) degrees that rises 9 degrees, the starting value is \(-4\) and the change is \(+9\).
+Escreva o valor inicial e a variação com sinal antes de calcular. Para uma temperatura de \(-4\) graus que sobe 9 graus, o valor inicial é \(-4\) e a variação é \(+9\).
 
-## Add the signed change
+## Some a variação com sinal
 
-Add the starting value and the change:
+Some o valor inicial e a variação:
 
 \[
 -4 + 9 = 5.
 \]
 
-The temperature is now 5 degrees. Adding a negative change works the same way: \(-4 + (-9) = -13\). On a number line, a positive change moves right and a negative change moves left.
+A temperatura agora é 5 graus. Somar uma variação negativa funciona da mesma forma: \(-4 + (-9) = -13\). Na reta numérica, uma variação positiva desloca para a direita e uma variação negativa desloca para a esquerda.
 
-## Check the direction
+## Verifique a direção
 
-Ask whether the result makes sense. A rise from a negative temperature can stay below zero or cross above it. A fall from a positive temperature can do the same in the other direction. If the result moves opposite to the stated direction, the sign of the change was reversed.
+Pergunte se o resultado faz sentido. Uma subida a partir de uma temperatura negativa pode permanecer abaixo de zero ou ultrapassá-lo. Uma queda a partir de uma temperatura positiva pode fazer o mesmo na direção oposta. Se o resultado se mover na direção oposta à indicada, o sinal da variação foi invertido.
 
-For a diver at \(-12\) meters who rises 5 meters, the change is \(+5\) and the new position is \(-7\) meters. The diver is still below the surface, which fits a rise of only 5 meters.
+Para um mergulhador a \(-12\) metros que sobe 5 metros, a variação é \(+5\) e a nova posição é \(-7\) metros. O mergulhador ainda está abaixo da superfície, o que é coerente com uma subida de apenas 5 metros.

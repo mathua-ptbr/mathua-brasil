@@ -1,29 +1,29 @@
 [
   {
-    "label": "Break the number into place values",
-    "section": "Break the number into place values",
+    "label": "Decomponha o número em valores posicionais",
+    "section": "Decomponha o número em valores posicionais",
     "subgoals": [
-      "Name the thousands, hundreds, tens and ones",
-      "Multiply each digit by its place value",
-      "Skip digits that are zero"
+      "Nomeie os milhares, as centenas, as dezenas e as unidades",
+      "Multiplique cada algarismo pelo seu valor posicional",
+      "Ignore os algarismos que são zero"
     ]
   },
   {
-    "label": "Write the sum",
-    "section": "Write the sum",
+    "label": "Escreva a soma",
+    "section": "Escreva a soma",
     "subgoals": [
-      "List the nonzero values largest first",
-      "Join them with plus signs",
-      "Keep the values in place order"
+      "Liste os valores diferentes de zero do maior para o menor",
+      "Junte-os com sinais de mais",
+      "Mantenha os valores na ordem posicional"
     ]
   },
   {
-    "label": "Check the total",
-    "section": "Check the total",
+    "label": "Confira o total",
+    "section": "Confira o total",
     "subgoals": [
-      "Add the parts",
-      "Compare the total with the original number",
-      "Reassign a part if the total differs"
+      "Some as partes",
+      "Compare o total com o número original",
+      "Reatribua uma parte se o total for diferente"
     ]
   }
 ]

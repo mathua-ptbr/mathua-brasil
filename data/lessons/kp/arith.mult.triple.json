@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use multiplication notation",
-    "section": "Use Multiplication Notation",
+    "label": "Usar a notação de multiplicação",
+    "section": "Usar a Notação de Multiplicação",
     "subgoals": [
-      "Identify the factors",
-      "Estimate the product",
-      "Prepare the vertical form"
+      "Identificar os fatores",
+      "Estimar o produto",
+      "Preparar a forma vertical"
     ]
   },
   {
-    "label": "Model multiplication",
-    "section": "Model Multiplication of Whole Numbers",
+    "label": "Modelar a multiplicação",
+    "section": "Modelar a Multiplicação de Números Inteiros",
     "subgoals": [
-      "Model three-digit by one-digit",
-      "Multiply by the ones first",
-      "Regroup across columns"
+      "Modelar três dígitos por um dígito",
+      "Multiplicar primeiro pelas unidades",
+      "Reagrupar entre as colunas"
     ]
   },
   {
-    "label": "Multiply whole numbers",
-    "section": "Multiply Whole Numbers",
+    "label": "Multiplicar números inteiros",
+    "section": "Multiplicar Números Inteiros",
     "subgoals": [
-      "Multiply ones, then tens, then hundreds",
-      "Carry between columns",
-      "Check with estimation"
+      "Multiplicar as unidades, depois as dezenas, depois as centenas",
+      "Transportar entre as colunas",
+      "Conferir com estimativa"
     ]
   }
 ]

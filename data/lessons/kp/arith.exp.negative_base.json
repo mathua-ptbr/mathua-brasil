@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parentheses include the sign",
-    "section": "Parentheses include the sign",
+    "label": "Parênteses incluem o sinal",
+    "section": "Os parênteses incluem o sinal",
     "subgoals": [
-      "Make the negative number the base",
-      "Multiply the base by itself the stated number of times",
-      "Count the negative factors"
+      "Tornar o número negativo a base",
+      "Multiplicar a base por ela mesma o número indicado de vezes",
+      "Contar os fatores negativos"
     ]
   },
   {
-    "label": "No parentheses: the power acts first",
-    "section": "No parentheses: the power acts first",
+    "label": "Sem parênteses: a potência atua primeiro",
+    "section": "Sem parênteses: a potência age primeiro",
     "subgoals": [
-      "Evaluate the positive base",
-      "Apply the negative sign after the power",
-      "Keep the result negative"
+      "Calcular a base positiva",
+      "Aplicar o sinal negativo após a potência",
+      "Manter o resultado negativo"
     ]
   },
   {
-    "label": "Even and odd powers",
-    "section": "Even and odd powers",
+    "label": "Potências pares e ímpares",
+    "section": "Potências pares e ímpares",
     "subgoals": [
-      "Pair the negative factors",
-      "Leave a negative result for an odd count",
-      "Read the parentheses before calculating"
+      "Agrupar os fatores negativos em pares",
+      "Deixar o resultado negativo para uma quantidade ímpar",
+      "Ler os parênteses antes de calcular"
     ]
   }
 ]

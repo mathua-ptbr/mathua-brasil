@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify multiples",
-    "section": "Identify Multiples of Numbers",
+    "label": "Identificar múltiplos",
+    "section": "Identificar múltiplos de números",
     "subgoals": [
-      "Define prime by exactly two factors",
-      "Check 1 and the number itself",
-      "List the small primes"
+      "Definir primo por exatamente dois fatores",
+      "Verificar 1 e o próprio número",
+      "Listar os primos pequenos"
     ]
   },
   {
-    "label": "Divisibility tests",
-    "section": "Use Common Divisibility Tests",
+    "label": "Testes de divisibilidade",
+    "section": "Usar testes de divisibilidade comuns",
     "subgoals": [
-      "Test divisibility by small primes",
-      "Rule out composite candidates",
-      "Classify each number"
+      "Testar a divisibilidade por primos pequenos",
+      "Descartar candidatos compostos",
+      "Classificar cada número"
     ]
   },
   {
-    "label": "Find all factors",
-    "section": "Find All the Factors of a Number",
+    "label": "Encontrar todos os fatores",
+    "section": "Encontrar todos os fatores de um número",
     "subgoals": [
-      "List the factor pairs",
-      "Confirm exactly two factors",
-      "Conclude prime"
+      "Listar os pares de fatores",
+      "Confirmar exatamente dois fatores",
+      "Concluir que é primo"
     ]
   }
 ]

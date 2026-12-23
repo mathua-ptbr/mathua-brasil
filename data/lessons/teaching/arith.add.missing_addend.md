@@ -1,19 +1,19 @@
-# Finding a Missing Addend
+# Encontrando um Termo que Falta
 
-## The Addition Relationship
+## A Relação da Adição
 
-An equation such as 7 plus what equals 12 hides one addend. The total and the other addend are known. Subtraction recovers the missing part because addition and subtraction are inverse operations.
+Uma equação como 7 mais quanto é igual a 12 esconde uma parcela. O total e a outra parcela são conhecidos. A subtração recupera a parte que falta porque a adição e a subtração são operações inversas.
 
-The missing addend is the total minus the known addend. In the example, 12 minus 7 equals 5. Substituting 5 back into the original sentence gives 7 plus 5 equals 12, which confirms the answer.
+A parcela que falta é o total menos a parcela conhecida. No exemplo, 12 menos 7 é igual a 5. Substituindo 5 de volta na sentença original, obtemos 7 mais 5 é igual a 12, o que confirma a resposta.
 
-## Larger Numbers
+## Números Maiores
 
-The same method works for multi-digit numbers. If 248 plus what equals 615, subtract 248 from 615. The missing addend is 367.
+O mesmo método funciona para números com vários algarismos. Se 248 mais quanto é igual a 615, subtraia 248 de 615. A parcela que falta é 367.
 
-Column subtraction with borrowing may be needed. Line up the place values, subtract from the ones, and regroup when a digit is too small. The check is always to add the two addends and compare with the total.
+Pode ser necessário fazer a subtração em colunas com empréstimo. Alinhe os valores posicionais, subtraia a partir das unidades e reagrupe quando um algarismo for pequeno demais. A verificação é sempre somar as duas parcelas e comparar com o total.
 
-## Words That Hide an Addend
+## Palavras que Escondem uma Parcela
 
-Word problems rarely say plus what. Phrases such as how many more are needed or how many are still missing describe the same unknown addend.
+Os problemas raramente dizem "mais quanto". Expressões como "quantos mais são necessários" ou "quantos ainda faltam" descrevem a mesma parcela desconhecida.
 
-Identify the total and the known part before computing. If a shelf holds 40 books and 17 are on it, the number still to be placed is 40 minus 17, which is 23.
+Identifique o total e a parte conhecida antes de calcular. Se uma prateleira comporta 40 livros e 17 estão nela, o número que ainda falta colocar é 40 menos 17, que é 23.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Powers of Ten",
-    "section": "Powers of Ten",
+    "label": "Potências de Dez",
+    "section": "Potências de Dez",
     "subgoals": [
-      "Explain powers of ten",
-      "Apply powers of ten to a worked example",
-      "Expand the power of ten and compare place values"
+      "Explicar potências de dez",
+      "Aplicar potências de dez a um exemplo resolvido",
+      "Expandir a potência de dez e comparar valores posicionais"
     ]
   },
   {
-    "label": "Moving the Decimal Point",
-    "section": "Moving the Decimal Point",
+    "label": "Deslocando a Vírgula Decimal",
+    "section": "Deslocando a Vírgula",
     "subgoals": [
-      "Explain moving the decimal point",
-      "Apply moving the decimal point to a worked example",
-      "Expand the power of ten and compare place values"
+      "Explicar o deslocamento da vírgula decimal",
+      "Aplicar o deslocamento da vírgula decimal a um exemplo resolvido",
+      "Expandir a potência de dez e comparar valores posicionais"
     ]
   },
   {
-    "label": "Converting Back",
-    "section": "Converting Back",
+    "label": "Convertendo de Volta",
+    "section": "Convertendo de Volta",
     "subgoals": [
-      "Explain converting back",
-      "Apply converting back to a worked example",
-      "Expand the power of ten and compare place values"
+      "Explicar a conversão de volta",
+      "Aplicar a conversão de volta a um exemplo resolvido",
+      "Expandir a potência de dez e comparar valores posicionais"
     ]
   }
 ]

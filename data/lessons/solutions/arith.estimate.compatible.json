@@ -1,23 +1,23 @@
 {
   "concept": "arith.estimate.compatible",
-  "setup": "This instance publishes [[dividend]], [[divisor]] and [[friendly]].",
+  "setup": "Esta instância publica [[dividend]], [[divisor]] e [[friendly]].",
   "steps": [
     {
       "fact": "dividend",
-      "say": "Read [[dividend]] from the generated instance."
+      "say": "Leia [[dividend]] da instância gerada."
     },
     {
       "fact": "divisor",
-      "say": "Read [[divisor]] from the generated instance."
+      "say": "Leia [[divisor]] da instância gerada."
     },
     {
       "fact": "friendly",
-      "say": "Read [[friendly]] from the generated instance."
+      "say": "Leia [[friendly]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

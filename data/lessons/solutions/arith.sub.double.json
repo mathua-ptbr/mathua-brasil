@@ -1,14 +1,14 @@
 {
   "concept": "arith.sub.double",
-  "setup": "You are subtracting the two-digit number [[b]] from [[a]].",
+  "setup": "Você está subtraindo o número de dois dígitos [[b]] de [[a]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Start at [[a]] and take away [[b]]."
+      "say": "Comece em [[a]] e retire [[b]]."
     },
     {
       "fact": "diff",
-      "say": "Counting down by [[b]] lands on [[diff]]."
+      "say": "Contando para baixo [[b]], chega-se a [[diff]]."
     }
   ],
   "answer": "[[a]] − [[b]] = [[diff]]."

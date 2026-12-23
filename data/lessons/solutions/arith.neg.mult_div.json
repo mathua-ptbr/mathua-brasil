@@ -1,14 +1,14 @@
 {
   "concept": "arith.neg.mult_div",
-  "setup": "You are multiplying [[a]] by [[b]].",
+  "setup": "Você está multiplicando [[a]] por [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Multiplying by a negative flips the sign of the result, because each negative factor stands for \"the other way\" on the number line."
+      "say": "Multiplicar por um número negativo inverte o sinal do resultado, porque cada fator negativo representa \"o sentido oposto\" na reta numérica."
     },
     {
       "fact": "product",
-      "say": "Signs first: the product is [[product]]."
+      "say": "Primeiro os sinais: o produto é [[product]]."
     }
   ],
   "answer": "[[a]] × [[b]] = [[product]]."

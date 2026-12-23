@@ -1,19 +1,19 @@
 {
   "concept": "arith.mult.three_by_two",
-  "setup": "This instance publishes [[a]] and [[b]].",
+  "setup": "Esta instância publica [[a]] e [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

@@ -1,15 +1,15 @@
 {
   "concept": "arith.div.concept",
-  "setup": "You have [[total]] items to share into [[groups]] equal groups.",
+  "setup": "Você tem [[total]] itens para repartir em [[groups]] grupos iguais.",
   "steps": [
     {
       "fact": "groups",
-      "say": "The number of groups is [[groups]], so each group holds the same number."
+      "say": "O número de grupos é [[groups]], então cada grupo contém a mesma quantidade."
     },
     {
       "fact": "per_group",
-      "say": "[[total]] ÷ [[groups]] = [[per_group]] — check by multiplying back: [[groups]] × [[per_group]] = [[total]]."
+      "say": "[[total]] ÷ [[groups]] = [[per_group]] — confira multiplicando de volta: [[groups]] × [[per_group]] = [[total]]."
     }
   ],
-  "answer": "Each group holds [[per_group]] items."
+  "answer": "Cada grupo contém [[per_group]] itens."
 }

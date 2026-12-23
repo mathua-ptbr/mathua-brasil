@@ -1,19 +1,19 @@
-# Dividing by a Two-Digit Divisor
+# Divisão por um Divisor de Dois Algarismos
 
-## Estimating the Quotient
+## Estimando o Quociente
 
-Long division with a two-digit divisor starts with an estimate. Round the divisor to a friendly number and ask how many copies fit into the leading part of the dividend. The estimate is rarely exact, but it narrows the digit to try.
+A divisão longa com um divisor de dois algarismos começa com uma estimativa. Arredonde o divisor para um número compatível e pergunte quantas cópias cabem na parte inicial do dividendo. A estimativa raramente é exata, mas restringe o algarismo a ser testado.
 
-The estimate must be adjusted by multiplication. Multiply the divisor by the trial digit and compare with the current partial dividend. If the product is too large, lower the digit by one and try again.
+A estimativa deve ser ajustada pela multiplicação. Multiplique o divisor pelo algarismo testado e compare com o dividendo parcial atual. Se o produto for grande demais, diminua o algarismo em uma unidade e tente novamente.
 
-## Recording the Steps
+## Registrando os Passos
 
-Write the trial digit above the digit of the dividend that ends the partial product. Multiply, subtract and bring down the next digit. Each round produces one digit of the quotient and a remainder smaller than the divisor.
+Escreva o algarismo testado acima do algarismo do dividendo que encerra o produto parcial. Multiplique, subtraia e abaixe o próximo algarismo. Cada rodada produz um algarismo do quociente e um resto menor que o divisor.
 
-The remainder is the check on the work. A remainder that is equal to or larger than the divisor means the quotient digit is too small. A negative subtraction means it is too large.
+O resto é a verificação do trabalho. Um resto igual ou maior que o divisor significa que o algarismo do quociente é pequeno demais. Uma subtração negativa significa que ele é grande demais.
 
-## Checking With Multiplication
+## Conferindo com a Multiplicação
 
-Division and multiplication undo each other. Multiply the quotient by the divisor and add the remainder. The result must equal the original dividend.
+A divisão e a multiplicação se desfazem mutuamente. Multiplique o quociente pelo divisor e some o resto. O resultado deve ser igual ao dividendo original.
 
-This check catches most errors in one line. It also prepares for decimal division, where the same relationship holds once the remainder is written as a fraction or continued as a decimal.
+Essa conferência detecta a maioria dos erros em uma única linha. Ela também prepara para a divisão com decimais, em que a mesma relação se mantém quando o resto é escrito como fração ou continuado como decimal.

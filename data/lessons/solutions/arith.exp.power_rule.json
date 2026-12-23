@@ -1,15 +1,15 @@
 {
   "concept": "arith.exp.power_rule",
-  "setup": "You are simplifying $([[base]]^{[[e1]]})^{[[e2]]}$.",
+  "setup": "Você está simplificando $([[base]]^{[[e1]]})^{[[e2]]}$.",
   "steps": [
     {
       "fact": "e1",
-      "say": "The inner power is [[base]] multiplied by itself [[e1]] times."
+      "say": "A potência interna é [[base]] multiplicado por si mesmo [[e1]] vezes."
     },
     {
       "fact": "e2",
-      "say": "Raising that to [[e2]] multiplies [[e1]] copies of [[e2]] copies — so the exponents multiply: [[e1]] × [[e2]] = [[prod_exp]]."
+      "say": "Elevar isso a [[e2]] multiplica [[e1]] cópias de [[e2]] cópias — então os expoentes se multiplicam: [[e1]] × [[e2]] = [[prod_exp]]."
     }
   ],
-  "answer": "So $([[base]]^{[[e1]]})^{[[e2]]} = [[base]]^{[[prod_exp]]}$."
+  "answer": "Então $([[base]]^{[[e1]]})^{[[e2]]} = [[base]]^{[[prod_exp]]}$."
 }

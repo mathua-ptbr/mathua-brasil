@@ -1,304 +1,299 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Arithmetic with Negative Numbers
+# Aritmética com Números Negativos
 
-There are special things to consider when adding, subtracting, multiplying, dividing, and raising to powers, when negative numbers are involved. This section reviews those arithmetic operations with negative numbers.
+Há coisas especiais a considerar ao adicionar, subtrair, multiplicar, dividir e elevar a potências, quando números negativos estão envolvidos. Esta seção revisa essas operações aritméticas com números negativos.
 
-## Signed Numbers
+## Números com Sinal
 
-Is it valid to subtract a large number from a smaller one? It may be hard to imagine what it would mean physically to subtract 3 cars from your garage if you only have 1 car there in there in the first place. But mathematics gives meaning to expressions like $1-3$ using *signed numbers*.
+É válido subtrair um número grande de um número menor? Pode ser difícil imaginar o que significaria fisicamente subtrair 3 carros da sua garagem se você só tem 1 carro lá para começar. Mas a matemática dá significado a expressões como $1-3$ usando *números com sinal*.
 
-You've probably seen signed numbers used to describe the temperature of very cold things. Most people on Earth use the Celsius scale for temperature. If you're not familiar with the Celsius temperature scale, think about these examples:
+Você provavelmente já viu números com sinal usados para descrever a temperatura de coisas muito frias. A maioria das pessoas na Terra usa a escala Celsius para temperatura. Se você não está familiarizado com a escala de temperatura Celsius, pense nestes exemplos:
 
-![Number line with interesting Celsius temperatures](/diagrams/arithmetic/neg-number-line-celsius.svg)
+![Reta numérica com temperaturas Celsius interessantes](/diagrams/arithmetic/neg-number-line-celsius.svg)
 
-*Number line with interesting Celsius temperatures*
+*Reta numérica com temperaturas Celsius interessantes*
 
-The figure uses a *number line* to illustrate these positive and negative numbers. A number line is a useful device for visualizing how numbers relate to each other and combine with each other. Values to the right of 0 are called *positive* numbers and values to the left of 0 are called *negative numbers*.
+A figura usa uma *reta numérica* para ilustrar esses números positivos e negativos. Uma reta numérica é um dispositivo útil para visualizar como os números se relacionam entre si e se combinam entre si. Valores à direita de 0 são chamados de números *positivos* e valores à esquerda de 0 são chamados de *números negativos*.
 
-**Warning**
+**Aviso**
 
-Subtraction Sign versus Negative Sign
+Sinal de Subtração versus Sinal Negativo
 
-Unfortunately, the symbol we use for subtraction looks just like the symbol we use for marking a negative number. We must be able to identify when a "minus" sign means to subtract and when it means to negate. Here are some examples.
+Infelizmente, o símbolo que usamos para subtração é igual ao símbolo que usamos para marcar um número negativo. Precisamos ser capazes de identificar quando um sinal de "menos" significa subtrair e quando significa negar. Aqui estão alguns exemplos.
 
-- $-13$ has one negative sign and no subtraction sign.
-- $20-13$ has no negative signs and one subtraction sign.
-- $-20-13$ has a negative sign and then a subtraction sign.
-- $(-20)(-13)$ has two negative signs and no subtraction sign.
+- $-13$ tem um sinal negativo e nenhum sinal de subtração.
+- $20-13$ não tem sinais negativos e tem um sinal de subtração.
+- $-20-13$ tem um sinal negativo e depois um sinal de subtração.
+- $(-20)(-13)$ tem dois sinais negativos e nenhum sinal de subtração.
 
-**Exercise**
+**Exercício**
 
-Identify "Minus" Signs
+Identifique os Sinais de "Menos"
 
-How many negative signs and subtraction signs does $1-9$ have?
+Quantos sinais negativos e sinais de subtração tem $1-9$?
 
-Solution
+Solução
 
-$1-9$ has zero negative signs and one subtraction sign.
+$1-9$ tem zero sinais negativos e um sinal de subtração.
 
-How many negative signs and subtraction signs does $-12+(-50)$ have?
+Quantos sinais negativos e sinais de subtração tem $-12+(-50)$?
 
-Solution
+Solução
 
-$-12+(-50)$ has two negative signs and zero subtraction signs.
+$-12+(-50)$ tem dois sinais negativos e zero sinais de subtração.
 
-How many negative signs and subtraction signs does $\dfrac{-13-(-15)-17}{23-4}$ have?
+Quantos sinais negativos e sinais de subtração tem $\dfrac{-13-(-15)-17}{23-4}$?
 
-Solution
+Solução
 
-$\dfrac{-13-(-15)-17}{23-4}$ has two negative signs and three subtraction signs.
+$\dfrac{-13-(-15)-17}{23-4}$ tem dois sinais negativos e três sinais de subtração.
 
-## Adding
+## Adição
 
-To adding two numbers with the *same sign* you can (at first) ignore their signs, and add the two numbers as if they were positive. Then make sure your result is either positive or negative, depending on what the sign was.
+Para adicionar dois números com o *mesmo sinal*, você pode (a princípio) ignorar seus sinais e adicionar os dois números como se fossem positivos. Depois, certifique-se de que seu resultado seja positivo ou negativo, dependendo de qual era o sinal.
 
-**Example**
+**Exemplo**
 
-Add Two Negative Numbers
+Adicionar Dois Números Negativos
 
-If you needed to add $-18$ and $-7$, note that both are negative. Maybe you have this expression in front of you:
+Se você precisasse adicionar $-18$ e $-7$, note que ambos são negativos. Talvez você tenha esta expressão à sua frente:
 
 $$
  -18+-7 
 $$
 
-That "plus minus" is awkward, and in this book you are more likely to see this expression:
+Esse "mais menos" é estranho, e neste livro você provavelmente verá esta expressão:
 
 $$
  -18+(-7) 
 $$
 
-with extra parentheses. Since *both* terms are *negative*, we can add 18 and 7 to get 25 but realize that our final result should be negative. So our result is $-25$:
+com parênteses extras. Como *ambos* os termos são *negativos*, podemos adicionar 18 e 7 para obter 25, mas perceber que nosso resultado final deve ser negativo. Então nosso resultado é $-25$:
 
 $$
  -18+(-7)=-25 
 $$
 
-This approach works because adding numbers is like having two people tugging on a rope, with strength indicated by each number. In  the example  we have two people pulling to the left, one with strength 18 and the other with strength 7. Their forces combine to pull *left* with strength 25, giving us our total of $-25$, as illustrated in  the figure .
+Essa abordagem funciona porque adicionar números é como ter duas pessoas puxando uma corda, com a força indicada por cada número. No exemplo, temos duas pessoas puxando para a esquerda, uma com força 18 e a outra com força 7. Suas forças se combinam para puxar para a *esquerda* com força 25, dando-nos nosso total de $-25$, como ilustrado na figura.
 
-If we are adding two numbers that have *opposite* signs, then the two people are tugging the rope in opposing directions. If either of them is using more strength than the other, then overall there will be a net pull in the stronger person's direction. And the overall pull on the rope will be the *difference* of the two strengths. This is illustrated in  the figure .
+Se estivermos adicionando dois números que têm sinais *opostos*, então as duas pessoas estão puxando a corda em direções opostas. Se uma delas estiver usando mais força que a outra, então, no geral, haverá um puxão resultante na direção da pessoa mais forte. E o puxão total na corda será a *diferença* das duas forças. Isso é ilustrado na figura.
 
-*Working together*
+*Trabalhando juntos*
 
-*Working in opposition*
+*Trabalhando em oposição*
 
-**Example**
+**Exemplo**
 
-Adding One Number of Each Sign
+Adicionando Um Número de Cada Sinal
 
-Here are four examples of addition where one number is positive and the other is negative.
+Aqui estão quatro exemplos de adição em que um número é positivo e o outro é negativo.
 
 1. $-15+12$
 
-   We have one number of each sign, with sizes 15 and 12. Their difference is 3. But of the two numbers, the negative number is stronger. So the result from adding these is also negative: $-3$.
+   Temos um número de cada sinal, com tamanhos 15 e 12. A diferença entre eles é 3. Mas, dos dois números, o negativo é mais forte. Então o resultado da adição desses também é negativo: $-3$.
 2. $200+(-100)$
 
-   We have one number of each sign, with sizes 200 and 100. Their difference is 100. But of the two numbers, the positive number is stronger. So the result from adding these is also positive: 100.
-3. $12.8+(-20)$
+   Temos um número de cada sinal, com tamanhos 200 e 100. A diferença entre eles é 100. Mas, dos dois números, o positivo é mais forte. Então o resultado da adição desses também é positivo: 100.
+3. $12,8+(-20)$
 
-   We have one number of each sign, with sizes 12.8 and 20. Their difference is 7.2. But of the two numbers, the negative number is stronger. So the result from adding these is also negative: $-7.2$.
-4. $-87.3+87.3$
+   Temos um número de cada sinal, com tamanhos 12,8 e 20. A diferença entre eles é 7,2. Mas, dos dois números, o negativo é mais forte. Então o resultado da adição desses também é negativo: $-7,2$.
+4. $-87,3+87,3$
 
-   We have one number of each sign, both with size 87.3. The opposing forces cancel each other, leaving a result of 0.
+   Temos um número de cada sinal, ambos com tamanho 87,3. As forças opostas se cancelam, deixando um resultado de 0.
 
-**Exercise**
+**Exercício**
 
-Addition with Negative Numbers
+Adição com Números Negativos
 
-Add $-1+9$.
+Adicione $-1+9$.
 
-Solution
+Solução
 
-The two numbers have opposite sign, so we subtract $9-1=8$. Of the two numbers being added, the positive is larger, so the result should positive as well: 8.
+Os dois números têm sinais opostos, então subtraímos $9-1=8$. Dos dois números sendo adicionados, o positivo é maior, então o resultado também deve ser positivo: 8.
 
-Add $-12+(-98)$.
+Adicione $-12+(-98)$.
 
-Solution
+Solução
 
-The two numbers are both negative, so we can add $12+98=110$, and take the negative of that as the answer: $-110$.
+Os dois números são ambos negativos, então podemos adicionar $12+98=110$ e tomar o negativo disso como resposta: $-110$.
 
-Add $100+(-123)$.
+Adicione $100+(-123)$.
 
-Solution
+Solução
 
-The two numbers have opposite sign, so we subtract $123-100=23$. Of the two numbers being added, the negative is larger, so the result should be negative: $-23$.
+Os dois números têm sinais opostos, então subtraímos $123-100=23$. Dos dois números sendo adicionados, o negativo é maior, então o resultado deve ser negativo: $-23$.
 
-Find the sum $-2.1+(-2.1)$.
+Encontre a soma $-2,1+(-2,1)$.
 
-Solution
+Solução
 
-The two numbers are both negative, so we can add $2.1+2.1=4.2$, and take the negative of that as the answer: $-4.2$.
+Os dois números são ambos negativos, então podemos adicionar $2,1+2,1=4,2$ e tomar o negativo disso como resposta: $-4,2$.
 
-Find the sum $-34.67+81.53$.
+Encontre a soma $-34,67+81,53$.
 
-Solution
+Solução
 
-The two numbers have opposite sign, so we can subtract $81.53-34.67=46.86$. Of the two numbers being added, the positive is larger, so the result should be positive: 46.86.
+Os dois números têm sinais opostos, então podemos subtrair $81,53-34,67=46,86$. Dos dois números sendo adicionados, o positivo é maior, então o resultado deve ser positivo: 46,86.
 
-## Subtracting
+## Subtração
 
-Subtracting a small positive number from a larger number, such as $18-5$, is a skill you are familiar with. Subtraction can also be done where a small positive number subtracts a larger number, or where one or both numbers are negative. Subtracting with negative numbers can cause confusion, and to avoid that confusion, it may help to think of subtraction as *adding* the opposite number.
+Subtrair um número positivo pequeno de um número maior, como $18-5$, é uma habilidade com a qual você está familiarizado. A subtração também pode ser feita quando um número positivo pequeno subtrai um número maior, ou quando um ou ambos os números são negativos. Subtrair com números negativos pode causar confusão e, para evitar essa confusão, pode ajudar pensar na subtração como *adicionar* o número oposto.
 
-This strategy will reduce subtraction to addition. So if you are already comfortable adding positive and negative numbers, subtraction becomes just as familiar. These examples show how it is done:
+Essa estratégia reduz a subtração à adição. Então, se você já está confortável adicionando números positivos e negativos, a subtração se torna igualmente familiar. Estes exemplos mostram como isso é feito:
 
 $$
 \begin{aligned}12-30&=12+(-30) \\ &=-18\end{aligned}
 $$
 
 $$
-\begin{aligned}-8.1-17&=-8.1+(-17) \\ &=-25.1\end{aligned}
+\begin{aligned}-8,1-17&=-8,1+(-17) \\ &=-25,1\end{aligned}
 $$
 
 $$
 \begin{aligned}42-(-23)&=42+23 \\ &=65\end{aligned}
 $$
 
-**Exercise**
+**Exercício**
 
-Subtraction with Negative Numbers
+Subtração com Números Negativos
 
-Subtract $-1$ from 9.
+Subtraia $-1$ de 9.
 
-Solution
+Solução
 
-After writing this as $9-(-1)$, we can change to $9+1$ and get 10.
+Depois de escrever isso como $9-(-1)$, podemos mudar para $9+1$ e obter 10.
 
-Subtract $32-50$.
+Subtraia $32-50$.
 
-Solution
+Solução
 
-We can change this to $32+(-50)$. Two numbers are added, and the larger one is negative. So we find the difference $50-32=18$, but the final result must be negative: $-18$.
+Podemos mudar isso para $32+(-50)$. Dois números são adicionados, e o maior é negativo. Então encontramos a diferença $50-32=18$, mas o resultado final deve ser negativo: $-18$.
 
-Subtract $108-(-108)$.
+Subtraia $108-(-108)$.
 
-Solution
+Solução
 
-We can rewrite this as $108+108$ and get 216.
+Podemos reescrever isso como $108+108$ e obter 216.
 
-Find the difference $-5.9-(-3.1)$.
+Encontre a diferença $-5,9-(-3,1)$.
 
-Solution
+Solução
 
-We can rewrite this as $-5.9+3.1$. Now it is the sum of two numbers of opposite sign, so we find the difference $5.9-3.1=2.8$. We were adding two numbers where the larger one was negative. So the final result should also be negative: $-2.8$.
+Podemos reescrever isso como $-5,9+3,1$. Agora é a soma de dois números de sinais opostos, então encontramos a diferença $5,9-3,1=2,8$. Estávamos adicionando dois números em que o maior era negativo. Então o resultado final também deve ser negativo: $-2,8$.
 
-Find the difference $-12.04-17.2$.
+Encontre a diferença $-12,04-17,2$.
 
-Solution
+Solução
 
-Since we are subtracting a positive number from a negative number, the result should be an even more negative number. We can add $12.04+17.2$ to get 29.24, but our final answer should be the opposite, $-29.24$.
+Como estamos subtraindo um número positivo de um número negativo, o resultado deve ser um número ainda mais negativo. Podemos adicionar $12,04+17,2$ para obter 29,24, mas nossa resposta final deve ser o oposto, $-29,24$.
 
-## Multiplying
+## Multiplicação
 
-Multiplication with negative numbers is possible too. We can view multiplication as repeated addition. For example $3\cdot7=7+7+7$. We can do the same when there is a negative number in the product. The first figure represents $3\cdot(-7)$.
+A multiplicação com números negativos também é possível. Podemos ver a multiplicação como adição repetida. Por exemplo, $3\cdot7=7+7+7$. Podemos fazer o mesmo quando há um número negativo no produto. A primeira figura representa $3\cdot(-7)$.
 
-![Viewing $3\cdot(-7)$ as repeated addition](/diagrams/arithmetic/neg-mult-repeated-add.svg)
+![Vendo $3\cdot(-7)$ como adição repetida](/diagrams/arithmetic/neg-mult-repeated-add.svg)
 
-The figure illustrates that $3\cdot(-7)=-21$. Notice how a positive number multiplied by a negative number will make a negative result.
+A figura ilustra que $3\cdot(-7)=-21$. Observe como um número positivo multiplicado por um número negativo produz um resultado negativo.
 
-What about the product $-3\cdot(-7)$, where both factors are negative? Should the result be positive or negative? If $3\cdot(-7)$ can be seen as *adding* $-7$ three times as in the first figure, then it is natural to interpret $-3\cdot(-7)$ as *subtracting* $-7$ three times. In other words, as *adding* 7 three times. This is illustrated in the second figure.
+E quanto ao produto $-3\cdot(-7)$, em que ambos os fatores são negativos? O resultado deve ser positivo ou negativo? Se $3\cdot(-7)$ pode ser visto como *adicionar* $-7$ três vezes, como na primeira figura, então é natural interpretar $-3\cdot(-7)$ como *subtrair* $-7$ três vezes. Em outras palavras, como *adicionar* 7 três vezes. Isso é ilustrado na segunda figura.
 
-![Viewing $-3\cdot(-7)$ as repeated subtraction](/diagrams/arithmetic/neg-mult-repeated-sub.svg)
+![Vendo $-3\cdot(-7)$ como subtração repetida](/diagrams/arithmetic/neg-mult-repeated-sub.svg)
 
-This illustrates that $-3\cdot(-7)=21$, and it shows that a negative number times a negative number gives a positive result.
+Isso ilustra que $-3\cdot(-7)=21$, e mostra que um número negativo vezes um número negativo dá um resultado positivo.
 
-Positive and negative numbers are not the whole story. The number 0 is neither positive nor negative. What happens with multiplication by 0? You can choose to view $7\cdot0$ as adding the number 0 seven times. And you can choose to view $0\cdot7$ as adding the number 7 zero times. Either way, the result is 0.
+Números positivos e negativos não são toda a história. O número 0 não é nem positivo nem negativo. O que acontece com a multiplicação por 0? Você pode escolher ver $7\cdot0$ como adicionar o número 0 sete vezes. E você pode escolher ver $0\cdot7$ como adicionar o número 7 zero vezes. De qualquer forma, o resultado é 0.
 
-**Fact**
+**Fato**
 
-Multiplication by 0
+Multiplicação por 0
 
-Multiplying any number by 0 results in 0.
+Multiplicar qualquer número por 0 resulta em 0.
 
-**Exercise**
+**Exercício**
 
-Multiplication with Negative Numbers
+Multiplicação com Números Negativos
 
-Multiply $-13\cdot2$.
+Multiplique $-13\cdot2$.
 
-Solution
+Solução
 
-Since $13\cdot2=26$, and we are multiplying numbers of opposite signs, the answer is negative: $-26$.
+Como $13\cdot2=26$, e estamos multiplicando números de sinais opostos, a resposta é negativa: $-26$.
 
-Find the product of 30 and $-50$.
+Encontre o produto de 30 e $-50$.
 
-Solution
+Solução
 
-Since $30\cdot50=1500$, and we are multiplying numbers of opposite signs, the answer is negative: $-1500$.
+Como $30\cdot50=1500$, e estamos multiplicando números de sinais opostos, a resposta é negativa: $-1500$.
 
-Compute $-12(-7)$.
+Calcule $-12(-7)$.
 
-Solution
+Solução
 
-Since $12\cdot7=84$, and we are multiplying numbers of the same sign, the answer is positive: 84.
+Como $12\cdot7=84$, e estamos multiplicando números de mesmo sinal, a resposta é positiva: 84.
 
-Find the product $-285(0)$.
+Encontre o produto $-285(0)$.
 
-Solution
+Solução
 
-Any number multiplied by 0 is 0.
+Qualquer número multiplicado por 0 é 0.
 
-## Powers
+## Potências
 
-Negative numbers can arise as the *base* of a power. An exponent is shorthand for how many times to multiply the base together. For example, $(-2)^5$ means
-
-$$
- \overbrace{(-2)\cdot(-2)\cdot(-2)\cdot(-2)\cdot(-2)}^{5\text{ instances}} 
-$$
-
-Will the result here be positive or negative? Since we can view $(-2)^5$ as repeated multiplication, and since multiplying two negatives gives a positive result, this expression can be thought of this way:
+Números negativos podem surgir como a *base* de uma potência. Um expoente é uma forma abreviada de indicar quantas vezes multiplicar a base por ela mesma. Por exemplo, $(-2)^5$ significa
 
 $$
- \underbrace{\underbrace{(-2)\cdot(-2)}_{\text{positive}}\cdot\underbrace{(-2)\cdot(-2)}_{\text{positive}}}_{\text{positive}}\cdot(-2) 
+ \overbrace{(-2)\cdot(-2)\cdot(-2)\cdot(-2)\cdot(-2)}^{5\text{ instâncias}} 
 $$
 
-and that last unmatched negative number will be responsible for making the final product negative.
+O resultado aqui será positivo ou negativo? Como podemos ver $(-2)^5$ como multiplicação repetida, e como multiplicar dois negativos dá um resultado positivo, esta expressão pode ser pensada assim:
 
-More generally, if the base of a power is negative, then whether or not the result is positive or negative depends on if the exponent is even or odd. It depends on whether or not the factors can all be paired up to "cancel" negative signs, or if there will be a lone negative factor left unpaired.
+$$
+ \underbrace{\underbrace{(-2)\cdot(-2)}_{\text{positivo}}\cdot\underbrace{(-2)\cdot(-2)}_{\text{positivo}}}_{\text{positivo}}\cdot(-2) 
+$$
 
-Once you understand whether the result is positive or negative, for a moment you may forget about signs. Returning to the example, you could calculate that $2^5=32$, and then since we separately know that $(-2)^5$ should be negative, you can conclude:
+e esse último número negativo sem par será responsável por tornar o produto final negativo.
+
+De modo mais geral, se a base de uma potência é negativa, então se o resultado é positivo ou negativo depende de o expoente ser par ou ímpar. Depende de os fatores poderem todos ser emparelhados para "cancelar" os sinais negativos, ou se haverá um fator negativo solitário sem par.
+
+Depois de entender se o resultado é positivo ou negativo, por um momento você pode esquecer os sinais. Voltando ao exemplo, você poderia calcular que $2^5=32$ e, como sabemos separadamente que $(-2)^5$ deve ser negativo, você pode concluir:
 
 $$
  (-2)^5=-32 
 $$
 
-**Warning**
+**Aviso**
 
-Negative Signs and Exponents
+Sinais Negativos e Expoentes
 
-Expressions like $-3^4$ may not mean what you think they mean. What base do you see here? The correct answer is 3. The exponent 4 only applies to the 3, not to $-3$. So this expression, $-3^4$, is actually the same as $-\mathopen{}\left(3^4\right)\mathclose{}$, which is $-81$. Be careful not to treat $-3^4$ as having base $-3$. That would make it equivalent to $(-3)^4$, which is *positive*81.
+Expressões como $-3^4$ podem não significar o que você pensa que significam. Qual base você vê aqui? A resposta correta é 3. O expoente 4 se aplica apenas ao 3, não ao $-3$. Então esta expressão, $-3^4$, é na verdade o mesmo que $-\mathopen{}\left(3^4\right)\mathclose{}$, que é $-81$. Tenha cuidado para não tratar $-3^4$ como tendo base $-3$. Isso o tornaria equivalente a $(-3)^4$, que é *positivo*81.
 
-**Exercise**
+**Exercício**
 
-Exponents with Negative Bases
+Expoentes com Bases Negativas
 
-Compute $(-8)^2$.
+Calcule $(-8)^2$.
 
-Solution
+Solução
 
-Since $8^2$ is 64 and we are raising a negative number to an *even* power, the answer is positive: 64.
+Como $8^2$ é 64 e estamos elevando um número negativo a uma potência *par*, a resposta é positiva: 64.
 
-Calculate the power $(-1)^{203}$.
+Calcule a potência $(-1)^{203}$.
 
-Solution
+Solução
 
-Since $1^{203}$ is 1 and we are raising a negative number to an *odd* power, the answer is negative: $-1$.
+Como $1^{203}$ é 1 e estamos elevando um número negativo a uma potência *ímpar*, a resposta é negativa: $-1$.
 
-Find $(-3)^3$.
+Encontre $(-3)^3$.
 
-Solution
+Solução
 
-Since $3^{3}$ is 27 and we are raising a negative number to an *odd* power, the answer is negative: $-27$.
+Como $3^{3}$ é 27 e estamos elevando um número negativo a uma potência *ímpar*, a resposta é negativa: $-27$.
 
-Calculate $-5^2$.
+Calcule $-5^2$.
 
-Solution
+Solução
 
-Be careful: here we are raising *positive*5 to the second power to get 25 and *then* negating the result: $-25$.
+Tenha cuidado: aqui estamos elevando *positivo*5 à segunda potência para obter 25 e *depois* negando o resultado: $-25$.
 
-## Summary
-
-
-
-##
-
+## Resumo

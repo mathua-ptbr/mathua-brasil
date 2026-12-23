@@ -1,19 +1,19 @@
-# Even and Odd Numbers
+# Números Pares e Ímpares
 
-## The Definition
+## A Definição
 
-An even number can be split into two equal whole-number groups. An odd number leaves one over. The last digit decides the parity because every place above the ones is a multiple of ten and ten is even.
+Um número par pode ser dividido em dois grupos iguais de números inteiros. Um número ímpar deixa um de fora. O último algarismo decide a paridade porque toda casa acima das unidades é um múltiplo de dez e dez é par.
 
-A number ending in 0, 2, 4, 6 or 8 is even. A number ending in 1, 3, 5, 7 or 9 is odd. The rule applies to numbers of any size.
+Um número terminado em 0, 2, 4, 6 ou 8 é par. Um número terminado em 1, 3, 5, 7 ou 9 é ímpar. A regra se aplica a números de qualquer tamanho.
 
-## Parity of Sums and Differences
+## Paridade de Somas e Diferenças
 
-Adding two even numbers gives an even number. Adding two odd numbers also gives an even number because the two leftovers pair up. Adding an even number and an odd number gives an odd number.
+Somar dois números pares resulta em um número par. Somar dois números ímpares também resulta em um número par, porque os dois que sobraram formam um par. Somar um número par e um número ímpar resulta em um número ímpar.
 
-Subtraction follows the same pattern because subtraction is addition of the opposite. The parity of a difference depends only on whether the two starting numbers have the same parity.
+A subtração segue o mesmo padrão, porque a subtração é a adição do oposto. A paridade de uma diferença depende apenas de os dois números iniciais terem a mesma paridade.
 
-## Parity of Products
+## Paridade de Produtos
 
-A product is even if either factor is even. An even factor contributes a factor of two, so the product is divisible by two. A product is odd only when both factors are odd.
+Um produto é par se qualquer um dos fatores for par. Um fator par contribui com um fator dois, então o produto é divisível por dois. Um produto é ímpar somente quando ambos os fatores são ímpares.
 
-This rule explains why a multiplication table has even answers in whole rows and columns. It also gives a fast check on a computed product: an even times an odd cannot produce an odd result.
+Essa regra explica por que uma tabuada de multiplicação tem respostas pares em linhas e colunas inteiras. Ela também fornece uma verificação rápida de um produto calculado: um par vezes um ímpar não pode produzir um resultado ímpar.

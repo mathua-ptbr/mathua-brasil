@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use addition notation",
-    "section": "Use Addition Notation",
+    "label": "Usar a notação de adição",
+    "section": "Usar a Notação de Adição",
     "subgoals": [
-      "Identify the addends and the sum",
-      "Read three-digit expressions",
-      "Relate vertical form to notation"
+      "Identificar as parcelas e a soma",
+      "Ler expressões de três dígitos",
+      "Relacionar a forma vertical à notação"
     ]
   },
   {
-    "label": "Model addition with blocks",
-    "section": "Model Addition of Whole Numbers",
+    "label": "Modelar a adição com blocos",
+    "section": "Modelar a Adição de Números Inteiros",
     "subgoals": [
-      "Model three-digit addends with blocks",
-      "Combine hundreds, tens, and ones",
-      "Exchange across columns"
+      "Modelar parcelas de três dígitos com blocos",
+      "Combinar centenas, dezenas e unidades",
+      "Trocar entre colunas"
     ]
   },
   {
-    "label": "Add whole numbers",
-    "section": "Add Whole Numbers Without Models",
+    "label": "Somar números inteiros",
+    "section": "Adicionar Números Inteiros sem Modelos",
     "subgoals": [
-      "Align hundreds, tens, and ones",
-      "Add right to left, carrying as needed",
-      "Check with estimation"
+      "Alinhar centenas, dezenas e unidades",
+      "Somar da direita para a esquerda, reagrupando quando necessário",
+      "Conferir com estimativa"
     ]
   }
 ]

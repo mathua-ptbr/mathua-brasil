@@ -1,17 +1,17 @@
-# Number of positive divisors
+# Número de divisores positivos
 
-Counting divisors pairs each factor below the square root with one above it.
+Contar divisores emparelha cada fator abaixo da raiz quadrada com um acima dela.
 
-## The idea
+## A ideia
 
-Counting divisors pairs each factor below the square root with one above it. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
+Contar divisores emparelha cada fator abaixo da raiz quadrada com um acima dela. A aula mantém cada quantidade exata, de modo que a resposta pode ser conferida recalculando-a a partir dos valores apresentados. Leia a questão para identificar a quantidade solicitada antes de escolher uma fórmula. O mesmo conceito aparece com números diferentes, então o método importa mais do que uma resposta memorizada.
 
-## The computation
+## O cálculo
 
-Test each integer up to the square root, count each factor and its partner, and count a square root once. Work one small instance first, then repeat the same steps with the given values. Keep the units, signs and order of operations visible in the written work. If the calculation has a natural check, perform it before moving to the next question.
+Teste cada número inteiro até a raiz quadrada, conte cada fator e seu par, e conte uma raiz quadrada uma única vez. Resolva primeiro um exemplo pequeno e depois repita os mesmos passos com os valores dados. Mantenha as unidades, os sinais e a ordem das operações visíveis no desenvolvimento escrito. Se o cálculo tiver uma conferência natural, faça-a antes de passar para a próxima questão.
 
-## Reading the result
+## Lendo o resultado
 
-Multiplying each divisor pair should return the original number. A useful final step is to compare the answer with the original quantities and with any obvious bound. If the result is a count or a length, it should be nonnegative. If it is a fraction or a sine, it should lie in its usual range. Record the answer in the form the question requests.
+Multiplicar cada par de divisores deve retornar o número original. Um passo final útil é comparar a resposta com as quantidades originais e com qualquer limite óbvio. Se o resultado for uma contagem ou um comprimento, ele deve ser não negativo. Se for uma fração ou um seno, deve estar em seu intervalo usual. Registre a resposta na forma que a questão pede.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third checks the result. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira confere o resultado. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

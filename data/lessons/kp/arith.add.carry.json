@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use addition notation",
-    "section": "Use Addition Notation",
+    "label": "Usar a notação de adição",
+    "section": "Usar a Notação de Adição",
     "subgoals": [
-      "Identify when a column sum exceeds 9",
-      "Prepare to regroup 10 ones into 1 ten",
-      "Recognize carrying notation"
+      "Identificar quando a soma de uma coluna ultrapassa 9",
+      "Preparar-se para reagrupar 10 unidades em 1 dezena",
+      "Reconhecer a notação de empréstimo"
     ]
   },
   {
-    "label": "Model addition with blocks",
-    "section": "Model Addition of Whole Numbers",
+    "label": "Modelar a adição com blocos",
+    "section": "Modelar a Adição de Números Inteiros",
     "subgoals": [
-      "Model the addends with base-10 blocks",
-      "Exchange 10 ones for 1 ten",
-      "Count the result"
+      "Modelar as parcelas com blocos de base 10",
+      "Trocar 10 unidades por 1 dezena",
+      "Contar o resultado"
     ]
   },
   {
-    "label": "Add whole numbers",
-    "section": "Add Whole Numbers Without Models",
+    "label": "Somar números inteiros",
+    "section": "Adicionar Números Inteiros sem Modelos",
     "subgoals": [
-      "Write the small 1 above the next column",
-      "Add each place value right to left",
-      "Carry repeatedly when needed"
+      "Escrever o pequeno 1 acima da próxima coluna",
+      "Somar cada valor posicional da direita para a esquerda",
+      "Fazer o empréstimo repetidamente quando necessário"
     ]
   }
 ]

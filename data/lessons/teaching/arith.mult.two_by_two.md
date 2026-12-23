@@ -1,19 +1,19 @@
-# Multiplying Two Two-Digit Numbers
+# Multiplicando Dois Números de Dois Dígitos
 
-## Splitting Both Factors
+## Decompondo Ambos os Fatores
 
-A two-digit number is a sum of tens and ones. When both factors have two digits, split each one before multiplying. The product then becomes four smaller products that are added together.
+Um número de dois dígitos é uma soma de dezenas e unidades. Quando ambos os fatores têm dois dígitos, decomponha cada um antes de multiplicar. O produto então se torna quatro produtos menores que são somados.
 
-For 34 times 26, write 34 as 30 + 4 and 26 as 20 + 6. The four pieces are 30 times 20, 30 times 6, 4 times 20 and 4 times 6. Add the pieces at the end rather than in the middle so a lost term is easy to spot.
+Para 34 vezes 26, escreva 34 como 30 + 4 e 26 como 20 + 6. As quatro partes são 30 vezes 20, 30 vezes 6, 4 vezes 20 e 4 vezes 6. Some as partes no final, e não no meio, para que um termo perdido seja fácil de identificar.
 
-## The Standard Algorithm
+## O Algoritmo Padrão
 
-The written method records the same four products in two rows. Multiply by the ones digit first, then multiply by the tens digit and shift the result one place left. Adding the rows gives the product.
+O método escrito registra os mesmos quatro produtos em duas linhas. Multiplique primeiro pelo dígito das unidades, depois multiplique pelo dígito das dezenas e desloque o resultado uma casa para a esquerda. Somar as linhas dá o produto.
 
-Keep the columns aligned by place value. A common error is to forget the zero that holds the empty ones place in the second row. Writing the zero explicitly makes the alignment visible and prevents a product that is ten times too small.
+Mantenha as colunas alinhadas por valor posicional. Um erro comum é esquecer o zero que ocupa a casa das unidades vazia na segunda linha. Escrever o zero explicitamente torna o alinhamento visível e evita um produto dez vezes menor.
 
-## Checking the Result
+## Conferindo o Resultado
 
-Estimate before multiplying. Round each factor to the nearest ten and multiply the rounded values. The exact product should be close to that estimate, so a result far away signals a place-value mistake rather than a small slip.
+Estime antes de multiplicar. Arredonde cada fator para a dezena mais próxima e multiplique os valores arredondados. O produto exato deve ficar próximo dessa estimativa, então um resultado muito distante sinaliza um erro de valor posicional, e não um pequeno deslize.
 
-A second check uses the ones digits. The ones digit of the product must match the ones digit of the product of the two ones digits. If 34 times 26 ends in 4, the final digit should be 4 because 4 times 6 is 24.
+Uma segunda conferência usa os dígitos das unidades. O dígito das unidades do produto deve coincidir com o dígito das unidades do produto dos dois dígitos das unidades. Se 34 vezes 26 termina em 4, o dígito final deve ser 4, porque 4 vezes 6 é 24.

@@ -1,19 +1,19 @@
-# Subtracting Across Zeros
+# Subtração com Zeros no Minuendo
 
-## Why Zeros Need Care
+## Por que os Zeros Exigem Cuidado
 
-A zero in the minuend cannot lend a unit because it has none. The borrow must come from the next place that has a value. That place gives one unit to the zero, which then becomes ten and can lend onward.
+Um zero no minuendo não pode emprestar uma unidade porque não tem nenhuma. O empréstimo deve vir da próxima ordem que tenha valor. Essa ordem dá uma unidade ao zero, que então se torna dez e pode emprestar adiante.
 
-The chain can cross several zeros. In 400 minus 178, the hundreds place lends to the tens, the tens becomes ten and immediately lends one to the ones, leaving nine tens. The ones then becomes ten and the subtraction proceeds.
+A cadeia pode atravessar vários zeros. Em 400 menos 178, a ordem das centenas empresta para as dezenas, as dezenas se tornam dez e imediatamente emprestam uma para as unidades, restando nove dezenas. As unidades então se tornam dez e a subtração prossegue.
 
-## Working the Chain
+## Trabalhando a Cadeia
 
-Rewrite the top number after the borrows before subtracting. In 400 minus 178 the top becomes 3 hundreds, 9 tens and 10 ones. Subtract ones from ones, tens from tens and hundreds from hundreds.
+Reescreva o número de cima após os empréstimos antes de subtrair. Em 400 menos 178, o número de cima se torna 3 centenas, 9 dezenas e 10 unidades. Subtraia unidades de unidades, dezenas de dezenas e centenas de centenas.
 
-Writing the regrouped values above the digits keeps the chain visible. It also shows why the hundreds digit drops by one even though the original hundreds digit was borrowed only indirectly.
+Escrever os valores reagrupados acima dos algarismos mantém a cadeia visível. Também mostra por que o algarismo das centenas diminui em uma unidade, mesmo que o algarismo original das centenas tenha sido emprestado apenas indiretamente.
 
-## Checking the Difference
+## Conferindo a Diferença
 
-Add the difference to the subtrahend. The sum must equal the original minuend. This check is especially useful across zeros because a skipped borrow changes the answer by a whole place value.
+Some a diferença ao subtraendo. A soma deve ser igual ao minuendo original. Essa conferência é especialmente útil com zeros, porque um empréstimo omitido altera a resposta em uma ordem de grandeza inteira.
 
-Estimate as a second check. 400 minus 178 is close to 400 minus 180, which is 220. An answer near 22 or 2,200 is off by a factor of ten.
+Estime como segunda conferência. 400 menos 178 é próximo de 400 menos 180, que é 220. Uma resposta próxima de 22 ou 2.200 está errada por um fator de dez.

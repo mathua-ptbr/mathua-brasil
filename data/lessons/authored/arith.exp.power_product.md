@@ -1,31 +1,31 @@
-# Power of a product
+# Potência de um produto
 
-A product raised to a power applies that power to every factor. The rule is often written \((ab)^n = a^n b^n\).
+Um produto elevado a uma potência aplica essa potência a cada fator. A regra costuma ser escrita como \((ab)^n = a^n b^n\).
 
-## Raise each factor
+## Eleve cada fator
 
-For \((3x)^2\), the base of the power is the product \(3x\). Squaring the product means multiplying it by itself:
+Para \((3x)^2\), a base da potência é o produto \(3x\). Elevar o produto ao quadrado significa multiplicá-lo por ele mesmo:
 
 \[
 (3x)^2 = (3x)(3x) = 9x^2.
 \]
 
-The coefficient 3 is squared along with the variable. Writing \(3x^2\) would square only the variable and leave the coefficient unchanged, which is a different expression.
+O coeficiente 3 é elevado ao quadrado junto com a variável. Escrever \(3x^2\) elevaria ao quadrado apenas a variável e deixaria o coeficiente inalterado, o que é uma expressão diferente.
 
-## Multiply the powers
+## Multiplique as potências
 
-The rule distributes the exponent over each factor:
+A regra distribui o expoente sobre cada fator:
 
 \[
 (ab)^n = a^n b^n.
 \]
 
-For \((4x)^3\), cube the coefficient and cube the variable separately. \(4^3 = 64\), and \(x^3\) stays \(x^3\), so the result is \(64x^3\).
+Para \((4x)^3\), eleve o coeficiente ao cubo e a variável ao cubo separadamente. \(4^3 = 64\), e \(x^3\) permanece \(x^3\), então o resultado é \(64x^3\).
 
-The exponent does not add to itself. \((4x)^3\) is not \(4x^3\) and not \(12x^3\). The 4 is raised to the third power.
+O expoente não se soma a si mesmo. \((4x)^3\) não é \(4x^3\) nem \(12x^3\). O 4 é elevado à terceira potência.
 
-## Check with numbers
+## Confira com números
 
-Replace the variable with 1. The expression \((4x)^3\) becomes \(4^3 = 64\), and the simplified form \(64x^3\) becomes 64. The two agree.
+Substitua a variável por 1. A expressão \((4x)^3\) se torna \(4^3 = 64\), e a forma simplificada \(64x^3\) se torna 64. As duas coincidem.
 
-Try another value, such as \(x = 2\). The original is \(8^3 = 512\), and the simplified form is \(64 \times 8 = 512\). Agreement at two values is a quick check that the coefficient and exponent were handled together.
+Tente outro valor, como \(x = 2\). A original é \(8^3 = 512\), e a forma simplificada é \(64 \times 8 = 512\). A coincidência em dois valores é uma verificação rápida de que o coeficiente e o expoente foram tratados em conjunto.

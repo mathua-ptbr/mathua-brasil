@@ -1,29 +1,29 @@
 [
   {
-    "label": "Estimating the Quotient",
-    "section": "Estimating the Quotient",
+    "label": "Estimando o quociente",
+    "section": "Estimando o Quociente",
     "subgoals": [
-      "Explain estimating the quotient",
-      "Apply estimating the quotient to a worked example",
-      "Multiply the quotient by the divisor and add the remainder"
+      "Explicar a estimativa do quociente",
+      "Aplicar a estimativa do quociente a um exemplo resolvido",
+      "Multiplicar o quociente pelo divisor e somar o resto"
     ]
   },
   {
-    "label": "Recording the Steps",
-    "section": "Recording the Steps",
+    "label": "Registrando os passos",
+    "section": "Registrando os Passos",
     "subgoals": [
-      "Explain recording the steps",
-      "Apply recording the steps to a worked example",
-      "Multiply the quotient by the divisor and add the remainder"
+      "Explicar o registro dos passos",
+      "Aplicar o registro dos passos a um exemplo resolvido",
+      "Multiplicar o quociente pelo divisor e somar o resto"
     ]
   },
   {
-    "label": "Checking With Multiplication",
-    "section": "Checking With Multiplication",
+    "label": "Conferindo com a multiplicação",
+    "section": "Conferindo com a Multiplicação",
     "subgoals": [
-      "Explain checking with multiplication",
-      "Apply checking with multiplication to a worked example",
-      "Multiply the quotient by the divisor and add the remainder"
+      "Explicar a conferência com a multiplicação",
+      "Aplicar a conferência com a multiplicação a um exemplo resolvido",
+      "Multiplicar o quociente pelo divisor e somar o resto"
     ]
   }
 ]

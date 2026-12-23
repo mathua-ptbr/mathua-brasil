@@ -1,25 +1,25 @@
-# Expanded form
+# Forma expandida
 
-Every digit in a whole number names a value, not just a symbol. Expanded form writes those values as a sum.
+Cada algarismo de um número inteiro representa um valor, não apenas um símbolo. A forma expandida escreve esses valores como uma soma.
 
-## Break the number into place values
+## Decomponha o número em valores posicionais
 
-Read a four-digit number from left to right as thousands, hundreds, tens and ones. In 4305, the 4 is worth 4000, the 3 is worth 300, the 0 is worth 0, and the 5 is worth 5.
+Leia um número de quatro algarismos da esquerda para a direita como milhares, centenas, dezenas e unidades. Em 4305, o 4 vale 4000, o 3 vale 300, o 0 vale 0 e o 5 vale 5.
 
-A zero digit contributes nothing to the sum. Skip it rather than writing "+ 0". The expanded form contains only the nonzero place values.
+Um algarismo zero não contribui em nada para a soma. Pule-o em vez de escrever "+ 0". A forma expandida contém apenas os valores posicionais diferentes de zero.
 
-## Write the sum
+## Escreva a soma
 
-Write each nonzero place value in descending order and join them with plus signs:
+Escreva cada valor posicional diferente de zero em ordem decrescente e junte-os com sinais de mais:
 
 \[
 4305 = 4000 + 300 + 5.
 \]
 
-The order matters for reading the number back. Largest first keeps the thousands value in front, just as the standard form does.
+A ordem importa para ler o número de volta. Do maior para o menor mantém o valor dos milhares na frente, assim como na forma padrão.
 
-## Check the total
+## Confira o total
 
-Add the parts to recover the original number. For 4305, \(4000 + 300 + 5 = 4305\). If the total differs, a place value was assigned to the wrong column.
+Some as partes para recuperar o número original. Para 4305, \(4000 + 300 + 5 = 4305\). Se o total for diferente, algum valor posicional foi atribuído à coluna errada.
 
-The same method works for any whole number. For 7026, the nonzero parts are 7000, 20 and 6, so \(7026 = 7000 + 20 + 6\). For 5007, they are 5000 and 7.
+O mesmo método funciona para qualquer número inteiro. Para 7026, as partes diferentes de zero são 7000, 20 e 6, então \(7026 = 7000 + 20 + 6\). Para 5007, são 5000 e 7.

@@ -1,19 +1,19 @@
-# Numbers in Standard Form
+# Números em Notação Científica
 
-## Powers of Ten
+## Potências de Dez
 
-A power of ten is written with an exponent that counts the zeros. Ten to the third power is 1,000, which has three zeros. Ten to the sixth power is 1,000,000, which has six.
+Uma potência de dez é escrita com um expoente que conta os zeros. Dez elevado à terceira potência é 1.000, que tem três zeros. Dez elevado à sexta potência é 1.000.000, que tem seis.
 
-Standard form writes a number as a value between one and ten multiplied by a power of ten. 4,300 becomes 4.3 times ten to the third power. The exponent records how far the decimal point moved.
+A notação científica escreve um número como um valor entre um e dez multiplicado por uma potência de dez. 4.300 torna-se 4,3 vezes dez elevado à terceira potência. O expoente registra quantas casas a vírgula se deslocou.
 
-## Moving the Decimal Point
+## Deslocando a Vírgula
 
-For numbers larger than one, the exponent is positive and equals the number of places the point moves left. For 52,000 the point moves four places, so the exponent is four and the coefficient is 5.2.
+Para números maiores que um, o expoente é positivo e é igual ao número de casas que a vírgula se desloca para a esquerda. Para 52.000 a vírgula se desloca quatro casas, então o expoente é quatro e o coeficiente é 5,2.
 
-For numbers between zero and one, the exponent is negative and equals the number of places the point moves right. 0.007 becomes 7 times ten to the negative third power because the point moves three places.
+Para números entre zero e um, o expoente é negativo e é igual ao número de casas que a vírgula se desloca para a direita. 0,007 torna-se 7 vezes dez elevado à terceira potência negativa porque a vírgula se desloca três casas.
 
-## Converting Back
+## Convertendo de Volta
 
-To return to ordinary form, move the decimal point by the exponent. A positive exponent moves the point right and a negative exponent moves it left. Add zeros when the digits run out.
+Para retornar à forma comum, desloque a vírgula de acordo com o expoente. Um expoente positivo desloca a vírgula para a direita e um expoente negativo a desloca para a esquerda. Acrescente zeros quando os algarismos acabarem.
 
-Check the direction against the size of the result. A positive exponent should produce a number larger than the coefficient, while a negative exponent should produce a smaller one. A reversed direction is the most common error.
+Verifique a direção em relação ao tamanho do resultado. Um expoente positivo deve produzir um número maior que o coeficiente, enquanto um expoente negativo deve produzir um número menor. Uma direção invertida é o erro mais comum.

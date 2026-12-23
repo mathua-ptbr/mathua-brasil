@@ -1,14 +1,14 @@
 {
   "concept": "arith.div.long",
-  "setup": "You are dividing [[dividend]] by [[divisor]].",
+  "setup": "Você está dividindo [[dividend]] por [[divisor]].",
   "steps": [
     {
       "fact": "divisor",
-      "say": "Work in the same way as short division: bring digits down and ask how many [[divisor]]s fit at each step."
+      "say": "Trabalhe da mesma forma que na divisão curta: desça os algarismos e pergunte quantos [[divisor]] cabem em cada etapa."
     },
     {
       "fact": "quotient",
-      "say": "[[divisor]] × [[quotient]] = [[dividend]], so the quotient is [[quotient]]."
+      "say": "[[divisor]] × [[quotient]] = [[dividend]], então o quociente é [[quotient]]."
     }
   ],
   "answer": "[[dividend]] ÷ [[divisor]] = [[quotient]]."

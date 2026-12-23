@@ -41,3 +41,29 @@
 * **Placeholders em `solutions/`:** `frac.{add.same,mixed.add,sub.same}.json` usam `[[op_ing]]` vindo de `opIng()` em `internal/generator/fractions/generators.go`. Ao traduzir `solutions/frac.*.json` na Fase 4, atualizar `opIng()` para `"somando"` / `"subtraindo"`.
 * **Decimais em geradores Go:** manter `0.%02d`, `%.2f`, `%.3f`, `%g` em `Answer`, `Facts` e strings numéricas formatadas (o `internal/server/ptbr_display.go` converte `.` -> `,` e `{,}` em LaTeX na saída HTTP); em prosa fixa (ex.: `"0,5"`), já escrever com vírgula.
 * **Múltipla escolha (`choices.go`):** preservar o formato `\n\nA) ...` emitido por `MultipleChoice(...)`.
+## 5. Aritmética (`arith.*`)
+| Inglês | Português (pt-BR) | Observação |
+|---|---|---|
+| place value | valor posicional | *unidades, dezenas, centenas, milhares, milhões* |
+| expanded form | forma expandida | |
+| rounding (nearest ten/hundred/thousand) | arredondar para a dezena/centena/milhar mais próxima | |
+| addend / sum / difference | parcela / soma / diferença | |
+| minuend / subtrahend | minuendo / subtraendo | |
+| factor / multiple / product | fator (ou divisor) / múltiplo / produto | *divisor* ao falar de divisibilidade |
+| dividend / divisor / quotient / remainder | dividendo / divisor / quociente / resto | |
+| long division | divisão longa | |
+| prime / composite number | número primo / número composto | |
+| prime factorization | fatoração em primos | |
+| least common multiple (LCM) | mínimo múltiplo comum (MMC) | |
+| compatible numbers | números compatíveis | |
+| fact family | família de fatos | |
+| order of operations | ordem das operações | Manter *PEMDAS* quando mencionado; *colchetes* = brackets |
+| base / exponent / power | base / expoente / potência | *quadrado perfeito*, *cubo perfeito* |
+| square root / cube root | raiz quadrada / raiz cúbica | |
+| absolute value | valor absoluto | |
+| scientific notation | notação científica | |
+| factorial | fatorial | |
+| elapsed time | tempo decorrido | |
+| unit price / unit rate | preço unitário / taxa unitária | |
+| reasonable / estimate | razoável / estimar (estimativa) | |
+| regroup / carry / borrow | reagrupamento / empréstimo | |

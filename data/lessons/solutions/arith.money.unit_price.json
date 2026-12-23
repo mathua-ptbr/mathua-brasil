@@ -1,19 +1,19 @@
 {
   "concept": "arith.money.unit_price",
-  "setup": "This instance publishes [[total]] and [[items]].",
+  "setup": "Esta instância publica [[total]] e [[items]].",
   "steps": [
     {
       "fact": "total",
-      "say": "Read [[total]] from the generated instance."
+      "say": "Leia [[total]] da instância gerada."
     },
     {
       "fact": "items",
-      "say": "Read [[items]] from the generated instance."
+      "say": "Leia [[items]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

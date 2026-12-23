@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify multiples",
-    "section": "Identify Multiples of Numbers",
+    "label": "Identificar múltiplos",
+    "section": "Identificar múltiplos de números",
     "subgoals": [
-      "Recognize a multiple of a number",
-      "List multiples by skip counting",
-      "Identify multiples in a list"
+      "Reconhecer um múltiplo de um número",
+      "Listar múltiplos por contagem saltada",
+      "Identificar múltiplos em uma lista"
     ]
   },
   {
-    "label": "Divisibility tests",
-    "section": "Use Common Divisibility Tests",
+    "label": "Testes de divisibilidade",
+    "section": "Usar testes de divisibilidade comuns",
     "subgoals": [
-      "Apply the 2, 3, 5, 9, and 10 tests",
-      "Check divisibility quickly",
-      "Use the tests to narrow factors"
+      "Aplicar os testes de 2, 3, 5, 9 e 10",
+      "Verificar a divisibilidade rapidamente",
+      "Usar os testes para restringir os fatores"
     ]
   },
   {
-    "label": "Find all factors",
-    "section": "Find All the Factors of a Number",
+    "label": "Encontrar todos os fatores",
+    "section": "Encontrar todos os fatores de um número",
     "subgoals": [
-      "Start with 1 and the number itself",
-      "Test each integer in order",
-      "List the factor pairs"
+      "Começar com 1 e o próprio número",
+      "Testar cada número inteiro em ordem",
+      "Listar os pares de fatores"
     ]
   }
 ]

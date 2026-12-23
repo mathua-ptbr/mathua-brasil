@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exponent basics",
-    "section": "Exponent Basics",
+    "label": "Noções básicas de expoentes",
+    "section": "Noções Básicas de Expoentes",
     "subgoals": [
-      "Identify the base and the exponent",
-      "Expand the power",
-      "Extend to negative exponents"
+      "Identificar a base e o expoente",
+      "Expandir a potência",
+      "Estender para expoentes negativos"
     ]
   },
   {
-    "label": "Exponent rules",
-    "section": "Exponent Rules",
+    "label": "Regras dos expoentes",
+    "section": "Regras de Expoentes",
     "subgoals": [
-      "Apply the negative-exponent rule",
-      "Rewrite as a reciprocal",
-      "Evaluate the result"
+      "Aplicar a regra do expoente negativo",
+      "Reescrever como inverso",
+      "Calcular o resultado"
     ]
   },
   {
-    "label": "Product rule",
-    "section": "Product Rule",
+    "label": "Regra do produto",
+    "section": "Regra do Produto",
     "subgoals": [
-      "Add exponents with the same base",
-      "Handle negative exponents in products",
-      "Simplify the expression"
+      "Somar expoentes de mesma base",
+      "Trabalhar com expoentes negativos em produtos",
+      "Simplificar a expressão"
     ]
   }
 ]

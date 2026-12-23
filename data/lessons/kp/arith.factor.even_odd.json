@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Definition",
-    "section": "The Definition",
+    "label": "A Definição",
+    "section": "A Definição",
     "subgoals": [
-      "Explain the definition",
-      "Apply the definition to a worked example",
-      "Check parity after the operation on a small example"
+      "Explicar a definição",
+      "Aplicar a definição a um exemplo resolvido",
+      "Verificar a paridade após a operação em um exemplo pequeno"
     ]
   },
   {
-    "label": "Parity of Sums and Differences",
-    "section": "Parity of Sums and Differences",
+    "label": "Paridade de Somas e Diferenças",
+    "section": "Paridade de Somas e Diferenças",
     "subgoals": [
-      "Explain parity of sums and differences",
-      "Apply parity of sums and differences to a worked example",
-      "Check parity after the operation on a small example"
+      "Explicar a paridade de somas e diferenças",
+      "Aplicar a paridade de somas e diferenças a um exemplo resolvido",
+      "Verificar a paridade após a operação em um exemplo pequeno"
     ]
   },
   {
-    "label": "Parity of Products",
-    "section": "Parity of Products",
+    "label": "Paridade de Produtos",
+    "section": "Paridade de Produtos",
     "subgoals": [
-      "Explain parity of products",
-      "Apply parity of products to a worked example",
-      "Check parity after the operation on a small example"
+      "Explicar a paridade de produtos",
+      "Aplicar a paridade de produtos a um exemplo resolvido",
+      "Verificar a paridade após a operação em um exemplo pequeno"
     ]
   }
 ]

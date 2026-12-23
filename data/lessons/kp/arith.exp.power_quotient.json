@@ -1,29 +1,29 @@
 [
   {
-    "label": "Raise numerator and denominator",
-    "section": "Raise numerator and denominator",
+    "label": "Eleve o numerador e o denominador",
+    "section": "Elevar numerador e denominador",
     "subgoals": [
-      "Apply the exponent to the numerator",
-      "Apply the exponent to the denominator",
-      "Keep the fraction bar"
+      "Aplique o expoente ao numerador",
+      "Aplique o expoente ao denominador",
+      "Mantenha a barra da fração"
     ]
   },
   {
-    "label": "Keep the fraction",
-    "section": "Keep the fraction",
+    "label": "Mantenha a fração",
+    "section": "Manter a fração",
     "subgoals": [
-      "Evaluate the denominator power",
-      "Leave the numerator power in variable form",
-      "Do not move the denominator into the numerator"
+      "Calcule a potência do denominador",
+      "Deixe a potência do numerador na forma com variável",
+      "Não mova o denominador para o numerador"
     ]
   },
   {
-    "label": "Check the denominator",
-    "section": "Check the denominator",
+    "label": "Verifique o denominador",
+    "section": "Verificar o denominador",
     "subgoals": [
-      "Confirm the denominator is nonzero",
-      "Substitute a value for the variable",
-      "Compare the original and simplified values"
+      "Confirme que o denominador é diferente de zero",
+      "Substitua um valor para a variável",
+      "Compare os valores original e simplificado"
     ]
   }
 ]

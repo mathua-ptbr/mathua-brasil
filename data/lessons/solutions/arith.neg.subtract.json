@@ -1,15 +1,15 @@
 {
   "concept": "arith.neg.subtract",
-  "setup": "Subtract the negative value using [[a]] and [[b]].",
+  "setup": "Subtraia o valor negativo usando [[a]] e [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Rewrite subtracting a negative as adding the positive."
+      "say": "Reescreva a subtração de um negativo como a adição do positivo."
     },
     {
       "fact": "b",
-      "say": "Combine the two signed values, keeping the sign of the larger magnitude."
+      "say": "Combine os dois valores com sinal, mantendo o sinal do de maior valor absoluto."
     }
   ],
-  "answer": "The result is [[answer]]."
+  "answer": "O resultado é [[answer]]."
 }

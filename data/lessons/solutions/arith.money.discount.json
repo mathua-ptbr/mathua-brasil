@@ -1,19 +1,19 @@
 {
   "concept": "arith.money.discount",
-  "setup": "This instance publishes [[price]] and [[percent]].",
+  "setup": "Esta instância publica [[price]] e [[percent]].",
   "steps": [
     {
       "fact": "price",
-      "say": "Read [[price]] from the generated instance."
+      "say": "Leia [[price]] da instância gerada."
     },
     {
       "fact": "percent",
-      "say": "Read [[percent]] from the generated instance."
+      "say": "Leia [[percent]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

@@ -1,17 +1,17 @@
-# GCF and LCM word problems
+# Problemas com MDC e MMC
 
-GCF and LCM connect common factors and common multiples.
+MDC e MMC conectam fatores comuns e múltiplos comuns.
 
-## The idea
+## A ideia
 
-GCF and LCM connect common factors and common multiples. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
+MDC e MMC conectam fatores comuns e múltiplos comuns. A aula mantém cada quantidade exata, de modo que a resposta pode ser conferida recalculando-a a partir dos valores apresentados. Leia a questão para identificar a quantidade solicitada antes de escolher uma fórmula. O mesmo conceito aparece com números diferentes, então o método importa mais do que uma resposta memorizada.
 
-## The computation
+## O cálculo
 
-Use prime factors or the Euclidean algorithm. Work one small instance first, then repeat the same steps with the given values. Keep the units, signs and order of operations visible in the written work. If the calculation has a natural check, perform it before moving to the next question.
+Use fatores primos ou o algoritmo de Euclides. Resolva primeiro um exemplo pequeno, depois repita os mesmos passos com os valores dados. Mantenha as unidades, os sinais e a ordem das operações visíveis no desenvolvimento escrito. Se o cálculo tiver uma verificação natural, faça-a antes de passar para a próxima questão.
 
-## Reading the result
+## Lendo o resultado
 
-The product of the GCF and LCM is the product of the two numbers. A useful final step is to compare the answer with the original quantities and with any obvious bound. If the result is a count or a length, it should be nonnegative. If it is a fraction or a sine, it should lie in its usual range. Record the answer in the form the question requests.
+O produto do MDC e do MMC é o produto dos dois números. Um passo final útil é comparar a resposta com as quantidades originais e com qualquer limite óbvio. Se o resultado for uma contagem ou um comprimento, ele deve ser não negativo. Se for uma fração ou um seno, deve estar em seu intervalo usual. Registre a resposta na forma que a questão pede.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third checks the result. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira confere o resultado. A prática pede uma família de cada seção, para que os três movimentos permaneçam conectados.

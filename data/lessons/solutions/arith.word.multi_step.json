@@ -1,19 +1,19 @@
 {
   "concept": "arith.word.multi_step",
-  "setup": "You are finding how many [[item]] remain after a two-step change.",
+  "setup": "Você está descobrindo quantos [[item]] restam após uma mudança em duas etapas.",
   "steps": [
     {
       "fact": "a",
-      "say": "There are [[a]] [[container]] with [[b]] [[item]] each, so the first quantity is [[a]] times [[b]]."
+      "say": "Há [[a]] [[container]] com [[b]] [[item]] cada, então a primeira quantidade é [[a]] vezes [[b]]."
     },
     {
       "fact": "c",
-      "say": "The problem removes [[c]] [[item]] from that quantity."
+      "say": "O problema remove [[c]] [[item]] dessa quantidade."
     },
     {
       "fact": "result",
-      "say": "Subtracting gives [[result]]."
+      "say": "Subtraindo, obtém-se [[result]]."
     }
   ],
-  "answer": "[[result]] [[item]] remain."
+  "answer": "Restam [[result]] [[item]]."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use multiplication notation",
-    "section": "Use Multiplication Notation",
+    "label": "Usar a notação de multiplicação",
+    "section": "Usar a Notação de Multiplicação",
     "subgoals": [
-      "Recognize the factors and the product",
-      "Read 2 × 6 as two times six",
-      "Rewrite repeated addition as multiplication"
+      "Reconhecer os fatores e o produto",
+      "Ler 2 × 6 como dois vezes seis",
+      "Reescrever a adição repetida como multiplicação"
     ]
   },
   {
-    "label": "Model multiplication",
-    "section": "Model Multiplication of Whole Numbers",
+    "label": "Modelar a multiplicação",
+    "section": "Modelar a Multiplicação de Números Inteiros",
     "subgoals": [
-      "Model rows and columns",
-      "Count the total objects",
-      "Relate the array to the product"
+      "Modelar linhas e colunas",
+      "Contar o total de objetos",
+      "Relacionar o arranjo retangular ao produto"
     ]
   },
   {
-    "label": "Multiply whole numbers",
-    "section": "Multiply Whole Numbers",
+    "label": "Multiplicar números inteiros",
+    "section": "Multiplicar Números Inteiros",
     "subgoals": [
-      "Use known times facts",
-      "Line up by place value",
-      "Multiply and add partial products"
+      "Usar fatos de multiplicação conhecidos",
+      "Alinhar pelo valor posicional",
+      "Multiplicar e somar os produtos parciais"
     ]
   }
 ]

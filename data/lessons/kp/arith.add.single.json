@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use addition notation",
-    "section": "Use Addition Notation",
+    "label": "Usar a notação de adição",
+    "section": "Usar a Notação de Adição",
     "subgoals": [
-      "Identify the addends and the sum",
-      "Read 3 + 4 as three plus four",
-      "Translate word phrases into addition notation"
+      "Identificar as parcelas e a soma",
+      "Ler 3 + 4 como três mais quatro",
+      "Traduzir frases em palavras para a notação de adição"
     ]
   },
   {
-    "label": "Model addition with blocks",
-    "section": "Model Addition of Whole Numbers",
+    "label": "Modelar a adição com blocos",
+    "section": "Modelar a Adição de Números Inteiros",
     "subgoals": [
-      "Model the first addend with ones blocks",
-      "Model the second addend",
-      "Count the total"
+      "Modelar a primeira parcela com blocos de unidades",
+      "Modelar a segunda parcela",
+      "Contar o total"
     ]
   },
   {
-    "label": "Add whole numbers",
-    "section": "Add Whole Numbers Without Models",
+    "label": "Somar números inteiros",
+    "section": "Adicionar Números Inteiros sem Modelos",
     "subgoals": [
-      "Line up digits by place value",
-      "Add ones, then tens, then hundreds",
-      "Carry when a column sums to 10 or more"
+      "Alinhar os algarismos pelo valor posicional",
+      "Somar as unidades, depois as dezenas, depois as centenas",
+      "Fazer o reagrupamento quando uma coluna soma 10 ou mais"
     ]
   }
 ]

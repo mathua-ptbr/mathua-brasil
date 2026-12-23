@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why Zeros Need Care",
-    "section": "Why Zeros Need Care",
+    "label": "Por que os zeros exigem cuidado",
+    "section": "Por que os Zeros Exigem Cuidado",
     "subgoals": [
-      "Explain why zeros need care",
-      "Apply why zeros need care to a worked example",
-      "Add the difference to the subtrahend to recover the minuend"
+      "Explicar por que os zeros exigem cuidado",
+      "Aplicar por que os zeros exigem cuidado a um exemplo resolvido",
+      "Somar a diferença ao subtraendo para recuperar o minuendo"
     ]
   },
   {
-    "label": "Working the Chain",
-    "section": "Working the Chain",
+    "label": "Trabalhando a cadeia",
+    "section": "Trabalhando a Cadeia",
     "subgoals": [
-      "Explain working the chain",
-      "Apply working the chain to a worked example",
-      "Add the difference to the subtrahend to recover the minuend"
+      "Explicar como trabalhar a cadeia",
+      "Aplicar como trabalhar a cadeia a um exemplo resolvido",
+      "Somar a diferença ao subtraendo para recuperar o minuendo"
     ]
   },
   {
-    "label": "Checking the Difference",
-    "section": "Checking the Difference",
+    "label": "Conferindo a diferença",
+    "section": "Conferindo a Diferença",
     "subgoals": [
-      "Explain checking the difference",
-      "Apply checking the difference to a worked example",
-      "Add the difference to the subtrahend to recover the minuend"
+      "Explicar como conferir a diferença",
+      "Aplicar como conferir a diferença a um exemplo resolvido",
+      "Somar a diferença ao subtraendo para recuperar o minuendo"
     ]
   }
 ]

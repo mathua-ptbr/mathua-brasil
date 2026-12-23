@@ -1,14 +1,14 @@
 {
   "concept": "arith.order_ops.full",
-  "setup": "You are evaluating [[q]].",
+  "setup": "Você está calculando [[q]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Brackets are the very first step in PEMDAS, so settle $([[a]] + [[b]])$ before anything outside it is touched."
+      "say": "Os colchetes são o primeiro passo do PEMDAS, então resolva $([[a]] + [[b]])$ antes de mexer em qualquer coisa fora dele."
     },
     {
       "fact": "c",
-      "say": "Then the multiplication carries that bracketed total into [[c]]."
+      "say": "Em seguida, a multiplicação leva esse total entre colchetes para [[c]]."
     }
   ],
   "answer": "[[q]] = [[result]]."

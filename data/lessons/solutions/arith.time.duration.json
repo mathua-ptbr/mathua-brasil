@@ -1,19 +1,19 @@
 {
   "concept": "arith.time.duration",
-  "setup": "This instance publishes [[start]] and [[end]].",
+  "setup": "Esta instância publica [[start]] e [[end]].",
   "steps": [
     {
       "fact": "start",
-      "say": "Read [[start]] from the generated instance."
+      "say": "Leia [[start]] da instância gerada."
     },
     {
       "fact": "end",
-      "say": "Read [[end]] from the generated instance."
+      "say": "Leia [[end]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

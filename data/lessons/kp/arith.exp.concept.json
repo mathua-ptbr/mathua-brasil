@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to powers",
+    "label": "Introdução às potências",
     "section": "Introduction to powers",
     "subgoals": [
-      "Identify the base and the exponent",
-      "Read a power aloud",
-      "Expand as repeated multiplication"
+      "Identificar a base e o expoente",
+      "Ler uma potência em voz alta",
+      "Expandir como multiplicação repetida"
     ]
   },
   {
-    "label": "Powers with real exponents",
+    "label": "Potências com expoentes reais",
     "section": "Powers with real exponents",
     "subgoals": [
-      "Evaluate powers with integer exponents",
-      "Apply signs to the base",
-      "Interpret the value"
+      "Calcular potências com expoentes inteiros",
+      "Aplicar sinais à base",
+      "Interpretar o valor"
     ]
   },
   {
-    "label": "Fundamental rules of powers",
+    "label": "Regras fundamentais das potências",
     "section": "Fundamental rules of powers",
     "subgoals": [
-      "Multiply powers with the same base",
-      "Divide powers with the same base",
-      "Raise a power to a power"
+      "Multiplicar potências de mesma base",
+      "Dividir potências de mesma base",
+      "Elevar uma potência a outra potência"
     ]
   }
 ]

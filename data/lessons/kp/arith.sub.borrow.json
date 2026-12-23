@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use subtraction notation",
-    "section": "Use Subtraction Notation",
+    "label": "Usar a notação de subtração",
+    "section": "Usar a Notação de Subtração",
     "subgoals": [
-      "Spot when borrowing is required",
-      "Read the vertical form",
-      "Prepare to regroup a ten"
+      "Identificar quando o empréstimo é necessário",
+      "Ler a forma vertical",
+      "Preparar-se para reagrupar uma dezena"
     ]
   },
   {
-    "label": "Model subtraction",
-    "section": "Model Subtraction of Whole Numbers",
+    "label": "Modelar a subtração",
+    "section": "Modelar a Subtração de Números Inteiros",
     "subgoals": [
-      "Model the larger number",
-      "Exchange 1 ten for 10 ones",
-      "Subtract each column"
+      "Modelar o número maior",
+      "Trocar 1 dezena por 10 unidades",
+      "Subtrair cada coluna"
     ]
   },
   {
-    "label": "Subtract whole numbers",
-    "section": "Subtract Whole Numbers",
+    "label": "Subtrair números inteiros",
+    "section": "Subtrair Números Inteiros",
     "subgoals": [
-      "Write the regrouped digits",
-      "Subtract right to left",
-      "Verify by adding back"
+      "Escrever os algarismos reagrupados",
+      "Subtrair da direita para a esquerda",
+      "Verificar somando de volta"
     ]
   }
 ]

@@ -1,19 +1,19 @@
 {
   "concept": "arith.div.partial_quotients",
-  "setup": "This instance for Partial quotients publishes [[dividend]], [[divisor]].",
+  "setup": "Esta instância de Quocientes parciais publica [[dividend]], [[divisor]].",
   "steps": [
     {
       "fact": "dividend",
-      "say": "Read [[dividend]] from the generated instance."
+      "say": "Leia [[dividend]] da instância gerada."
     },
     {
       "fact": "divisor",
-      "say": "Read [[divisor]] from the generated instance."
+      "say": "Leia [[divisor]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Partial quotients. The requested value is [[answer]]."
+      "say": "Aplique a relação para Quocientes parciais. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

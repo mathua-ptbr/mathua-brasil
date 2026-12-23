@@ -1,15 +1,15 @@
 {
   "concept": "arith.add.single",
-  "setup": "You are adding [[a]] and [[b]].",
+  "setup": "Você está somando [[a]] e [[b]].",
   "steps": [
     {
       "fact": "sum",
-      "say": "The ones digits are [[ones_a]] and [[ones_b]]. They add to [[ones_a]] + [[ones_b]], and if that reaches 10 or more you write the extra ten on the left as a carry and keep only the ones digit here."
+      "say": "Os algarismos das unidades são [[ones_a]] e [[ones_b]]. Eles se somam em [[ones_a]] + [[ones_b]], e se isso chegar a 10 ou mais, você escreve a dezena extra à esquerda como um reagrupamento e mantém apenas o algarismo das unidades aqui."
     },
     {
       "fact": "sum",
-      "say": "So the answer is [[sum]]."
+      "say": "Portanto, a resposta é [[sum]]."
     }
   ],
-  "answer": "Adding [[a]] and [[b]] gives [[sum]]."
+  "answer": "Somando [[a]] e [[b]], obtém-se [[sum]]."
 }

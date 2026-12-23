@@ -1,29 +1,29 @@
 [
   {
-    "label": "Powers of two as places",
-    "section": "Powers of two as places",
+    "label": "Potências de dois como posições",
+    "section": "Potências de dois como posições",
     "subgoals": [
-      "State the relation for binary place value",
-      "Identify the quantities in the powers of two as places step",
-      "Carry out the powers of two as places computation"
+      "Enunciar a relação para o valor posicional binário",
+      "Identificar as quantidades na etapa de potências de dois como posições",
+      "Realizar o cálculo de potências de dois como posições"
     ]
   },
   {
-    "label": "Converting a numeral",
-    "section": "Converting a numeral",
+    "label": "Convertendo um numeral",
+    "section": "Convertendo um numeral",
     "subgoals": [
-      "State the relation for binary place value",
-      "Identify the quantities in the converting a numeral step",
-      "Carry out the converting a numeral computation"
+      "Enunciar a relação para o valor posicional binário",
+      "Identificar as quantidades na etapa de conversão de um numeral",
+      "Realizar o cálculo de conversão de um numeral"
     ]
   },
   {
-    "label": "Counting one bits",
-    "section": "Counting one bits",
+    "label": "Contando bits iguais a um",
+    "section": "Contando bits iguais a um",
     "subgoals": [
-      "State the relation for binary place value",
-      "Identify the quantities in the counting one bits step",
-      "Carry out the counting one bits computation"
+      "Enunciar a relação para o valor posicional binário",
+      "Identificar as quantidades na etapa de contagem de bits iguais a um",
+      "Realizar o cálculo de contagem de bits iguais a um"
     ]
   }
 ]

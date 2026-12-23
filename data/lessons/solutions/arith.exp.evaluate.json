@@ -1,14 +1,14 @@
 {
   "concept": "arith.exp.evaluate",
-  "setup": "You are evaluating [[base]] to the power [[exp]].",
+  "setup": "Você está calculando [[base]] elevado à potência [[exp]].",
   "steps": [
     {
       "fact": "exp",
-      "say": "Write out the repeated multiplication: [[base]] used [[exp]] times."
+      "say": "Escreva a multiplicação repetida: [[base]] usado [[exp]] vezes."
     },
     {
       "fact": "value",
-      "say": "Multiplying them out gives [[value]]."
+      "say": "Multiplicando tudo, obtemos [[value]]."
     }
   ],
   "answer": "$[[base]]^{[[exp]]} = [[value]]$."

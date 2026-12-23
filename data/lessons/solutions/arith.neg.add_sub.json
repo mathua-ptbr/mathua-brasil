@@ -1,14 +1,14 @@
 {
   "concept": "arith.neg.add_sub",
-  "setup": "You are adding [[a]] and the negative number [[b]].",
+  "setup": "Você está somando [[a]] e o número negativo [[b]].",
   "steps": [
     {
       "fact": "b_neg",
-      "say": "Adding a negative is the same as subtracting its size: [[b]] is [[b_neg]] without the sign."
+      "say": "Somar um número negativo é o mesmo que subtrair o seu valor: [[b]] é [[b_neg]] sem o sinal."
     },
     {
       "fact": "sum",
-      "say": "So [[a]] + [[b]] works out as [[a]] − [[b_neg]] = [[sum]]."
+      "say": "Então [[a]] + [[b]] resulta em [[a]] − [[b_neg]] = [[sum]]."
     }
   ],
   "answer": "[[a]] + [[b]] = [[sum]]."

@@ -1,15 +1,15 @@
 {
   "concept": "arith.place.powers_ten",
-  "setup": "You are shifting the digits of [[n]] using a power of ten.",
+  "setup": "Você está deslocando os dígitos de [[n]] usando uma potência de dez.",
   "steps": [
     {
       "fact": "shift",
-      "say": "The power of ten moves each digit [[shift]]."
+      "say": "A potência de dez move cada dígito [[shift]]."
     },
     {
       "fact": "operation",
-      "say": "A multiplication moves the digits left; a division moves them right."
+      "say": "Uma multiplicação desloca os dígitos para a esquerda; uma divisão os desloca para a direita."
     }
   ],
-  "answer": "The result is [[value]]."
+  "answer": "O resultado é [[value]]."
 }

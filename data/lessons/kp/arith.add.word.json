@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use addition notation",
-    "section": "Use Addition Notation",
+    "label": "Usar a notação de adição",
+    "section": "Usar a Notação de Adição",
     "subgoals": [
-      "Find the action words that mean add",
-      "Translate a word phrase into math",
-      "Choose the addends"
+      "Encontrar as palavras de ação que significam adicionar",
+      "Traduzir uma frase em palavras para a linguagem matemática",
+      "Escolher as parcelas"
     ]
   },
   {
-    "label": "Translate word phrases",
-    "section": "Translate Word Phrases to Math Notation",
+    "label": "Traduzir frases em palavras",
+    "section": "Traduzir Frases em Palavras para Notação Matemática",
     "subgoals": [
-      "Spot keywords like sum and total",
-      "Write the expression",
-      "Add to simplify"
+      "Identificar palavras-chave como soma e total",
+      "Escrever a expressão",
+      "Somar para simplificar"
     ]
   },
   {
-    "label": "Add in applications",
-    "section": "Add Whole Numbers in Applications",
+    "label": "Adicionar em aplicações",
+    "section": "Adicionar Números Inteiros em Aplicações",
     "subgoals": [
-      "Read the problem and underline the question",
-      "Write a word phrase for what to find",
-      "Answer with the correct units"
+      "Ler o problema e sublinhar a pergunta",
+      "Escrever uma frase em palavras para o que se deve encontrar",
+      "Responder com as unidades corretas"
     ]
   }
 ]

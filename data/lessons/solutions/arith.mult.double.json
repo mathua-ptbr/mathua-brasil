@@ -1,14 +1,14 @@
 {
   "concept": "arith.mult.double",
-  "setup": "You are multiplying the two-digit number [[a]] by [[b]].",
+  "setup": "Você está multiplicando o número de dois dígitos [[a]] por [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Split [[a]] into its tens and ones, and multiply each part by [[b]]."
+      "say": "Separe [[a]] em suas dezenas e unidades, e multiplique cada parte por [[b]]."
     },
     {
       "fact": "total",
-      "say": "Adding the two parts gives [[total]]."
+      "say": "Somando as duas partes, obtém-se [[total]]."
     }
   ],
   "answer": "[[a]] × [[b]] = [[total]]."

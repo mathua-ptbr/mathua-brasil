@@ -1,23 +1,23 @@
 {
   "concept": "arith.div.missing_dividend",
-  "setup": "This instance publishes [[divisor]], [[quotient]] and [[remainder]].",
+  "setup": "Esta instância publica [[divisor]], [[quotient]] e [[remainder]].",
   "steps": [
     {
       "fact": "divisor",
-      "say": "Read [[divisor]] from the generated instance."
+      "say": "Leia [[divisor]] da instância gerada."
     },
     {
       "fact": "quotient",
-      "say": "Read [[quotient]] from the generated instance."
+      "say": "Leia [[quotient]] da instância gerada."
     },
     {
       "fact": "remainder",
-      "say": "Read [[remainder]] from the generated instance."
+      "say": "Leia [[remainder]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação enunciada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

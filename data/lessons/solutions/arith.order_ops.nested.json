@@ -1,18 +1,18 @@
 {
   "concept": "arith.order_ops.nested",
-  "setup": "You are evaluating [[q]].",
+  "setup": "Você está calculando [[q]].",
   "steps": [
     {
       "fact": "e",
-      "say": "Work strictly inside-out. First the power: $([[b]])^{[[e]]}$ is [[b]] multiplied by itself [[e]] times."
+      "say": "Trabalhe estritamente de dentro para fora. Primeiro a potência: $([[b]])^{[[e]]}$ é [[b]] multiplicado por ele mesmo [[e]] vezes."
     },
     {
       "fact": "c",
-      "say": "Next the multiplication, with [[c]] and the power."
+      "say": "Em seguida a multiplicação, com [[c]] e a potência."
     },
     {
       "fact": "a",
-      "say": "Only now, with everything else a single value, does the outside addition of [[a]] happen."
+      "say": "Só agora, com todo o resto já reduzido a um único valor, acontece a adição externa de [[a]]."
     }
   ],
   "answer": "[[q]] = [[result]]."

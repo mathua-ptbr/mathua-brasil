@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subtract a negative number",
-    "section": "Subtracting a Negative",
+    "label": "Subtrair um número negativo",
+    "section": "Subtraindo um número negativo",
     "subgoals": [
-      "Rewrite the subtraction as addition",
-      "Add the opposite value",
-      "Check the move on a number line"
+      "Reescrever a subtração como adição",
+      "Adicionar o valor oposto",
+      "Conferir o deslocamento na reta numérica"
     ]
   },
   {
-    "label": "Subtract between negatives",
-    "section": "Two Negative Numbers",
+    "label": "Subtrair entre negativos",
+    "section": "Dois números negativos",
     "subgoals": [
-      "Keep the first number's sign",
-      "Add the opposite of the second",
-      "Avoid flipping both signs"
+      "Manter o sinal do primeiro número",
+      "Adicionar o oposto do segundo",
+      "Evitar trocar os dois sinais"
     ]
   },
   {
-    "label": "Order a signed expression",
-    "section": "Order With Negatives",
+    "label": "Ordenar uma expressão com sinais",
+    "section": "Ordem com números negativos",
     "subgoals": [
-      "Rewrite every subtraction as addition",
-      "Work from left to right",
-      "Keep positive terms unchanged"
+      "Reescrever toda subtração como adição",
+      "Resolver da esquerda para a direita",
+      "Manter os termos positivos inalterados"
     ]
   }
 ]

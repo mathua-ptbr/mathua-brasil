@@ -1,29 +1,29 @@
 [
   {
-    "label": "The complement to ten",
-    "section": "The complement to ten",
+    "label": "O complemento para dez",
+    "section": "O complemento para dez",
     "subgoals": [
-      "State the relation for making ten",
-      "Identify the quantities in the the complement to ten step",
-      "Carry out the the complement to ten computation"
+      "Enunciar a relação para formar dez",
+      "Identificar as quantidades na etapa do complemento para dez",
+      "Realizar o cálculo do complemento para dez"
     ]
   },
   {
-    "label": "Adding across ten",
-    "section": "Adding across ten",
+    "label": "Adicionar passando pelo dez",
+    "section": "Somando através do dez",
     "subgoals": [
-      "State the relation for making ten",
-      "Identify the quantities in the adding across ten step",
-      "Carry out the adding across ten computation"
+      "Enunciar a relação para formar dez",
+      "Identificar as quantidades na etapa de adicionar passando pelo dez",
+      "Realizar o cálculo de adicionar passando pelo dez"
     ]
   },
   {
-    "label": "The amount above ten",
-    "section": "The amount above ten",
+    "label": "A quantidade acima de dez",
+    "section": "A quantidade acima de dez",
     "subgoals": [
-      "State the relation for making ten",
-      "Identify the quantities in the the amount above ten step",
-      "Carry out the the amount above ten computation"
+      "Enunciar a relação para formar dez",
+      "Identificar as quantidades na etapa da quantidade acima de dez",
+      "Realizar o cálculo da quantidade acima de dez"
     ]
   }
 ]

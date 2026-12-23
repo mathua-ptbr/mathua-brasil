@@ -1,29 +1,29 @@
-# Powers with negative bases
+# Potências com bases negativas
 
-A negative sign in a power can belong to the base or stand outside the power. Parentheses decide which.
+Um sinal de menos em uma potência pode pertencer à base ou ficar fora da potência. Os parênteses decidem qual é o caso.
 
-## Parentheses include the sign
+## Os parênteses incluem o sinal
 
-In \((-2)^3\), the parentheses make \(-2\) the base. The exponent applies to the whole negative number:
+Em \((-2)^3\), os parênteses fazem de \(-2\) a base. O expoente se aplica a todo o número negativo:
 
 \[
 (-2)^3 = (-2)(-2)(-2) = -8.
 \]
 
-An even power of a negative base is positive, because the negative factors pair up. An odd power stays negative.
+Uma potência par de uma base negativa é positiva, porque os fatores negativos se agrupam aos pares. Uma potência ímpar permanece negativa.
 
-## No parentheses: the power acts first
+## Sem parênteses: a potência age primeiro
 
-In \(-2^3\), there are no parentheses around the negative sign. The exponent applies to 2 first, and the negative sign stays outside:
+Em \(-2^3\), não há parênteses em torno do sinal de menos. O expoente se aplica primeiro ao 2, e o sinal de menos fica fora:
 
 \[
 -2^3 = -(2^3) = -8.
 \]
 
-This expression is negative for every exponent, even or odd, because the minus sign is applied after the power. The notation is a convention, not an optional detail. \(-2^2 = -4\), while \((-2)^2 = 4\).
+Essa expressão é negativa para todo expoente, par ou ímpar, porque o sinal de menos é aplicado depois da potência. A notação é uma convenção, não um detalhe opcional. \(-2^2 = -4\), enquanto \((-2)^2 = 4\).
 
-## Even and odd powers
+## Potências pares e ímpares
 
-For a parenthesized negative base, count the factors. Two negative factors give a positive product, three give a negative product, and so on. For an unparenthesized expression, the sign is negative regardless of the exponent.
+Para uma base negativa entre parênteses, conte os fatores. Dois fatores negativos dão um produto positivo, três dão um produto negativo, e assim por diante. Para uma expressão sem parênteses, o sinal é negativo independentemente do expoente.
 
-Read the parentheses before calculating. Most errors in this topic come from treating \(-2^2\) as if it meant \((-2)^2\).
+Leia os parênteses antes de calcular. A maioria dos erros nesse tópico vem de tratar \(-2^2\) como se significasse \((-2)^2\).

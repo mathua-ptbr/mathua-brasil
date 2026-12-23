@@ -1,17 +1,17 @@
-# Estimating quotients with compatible numbers
+# Estimando quocientes com números compatíveis
 
-Estimating quotients with compatible numbers replaces the divisor with a nearby friendly number.
+Estimar quocientes com números compatíveis substitui o divisor por um número amigável próximo.
 
-## The idea
+## A ideia
 
-Estimating quotients with compatible numbers replaces the divisor with a nearby friendly number. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
+Estimar quocientes com números compatíveis substitui o divisor por um número amigável próximo. A aula mantém todas as quantidades exatas, de modo que a resposta pode ser conferida recalculando-a a partir dos valores apresentados. Leia a questão para identificar a quantidade solicitada antes de escolher uma fórmula. O mesmo conceito aparece com números diferentes, então o método importa mais do que uma resposta memorizada.
 
-## The computation
+## O cálculo
 
-Replace the divisor with the nearest multiple of ten or one hundred that divides the dividend exactly. Work one small instance first, then repeat the same steps with the given values. Keep the units, signs and order of operations visible in the written work. If the calculation has a natural check, perform it before moving to the next question.
+Substitua o divisor pelo múltiplo de dez ou de cem mais próximo que divide o dividendo exatamente. Resolva primeiro um exemplo pequeno e, em seguida, repita os mesmos passos com os valores dados. Mantenha as unidades, os sinais e a ordem das operações visíveis no desenvolvimento escrito. Se o cálculo tiver uma verificação natural, faça-a antes de passar para a próxima questão.
 
-## Reading the result
+## Lendo o resultado
 
-The estimate should be close to the exact quotient and easy to compute mentally. A useful final step is to compare the answer with the original quantities and with any obvious bound. If the result is a count or a length, it should be nonnegative. If it is a fraction or a sine, it should lie in its usual range. Record the answer in the form the question requests.
+A estimativa deve ficar próxima do quociente exato e ser fácil de calcular mentalmente. Um passo final útil é comparar a resposta com as quantidades originais e com qualquer limite óbvio. Se o resultado for uma contagem ou um comprimento, ele deve ser não negativo. Se for uma fração ou um seno, deve estar em seu intervalo usual. Registre a resposta na forma que a questão pede.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third checks the result. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira confere o resultado. A prática pede uma família de cada seção, para que os três movimentos permaneçam conectados.

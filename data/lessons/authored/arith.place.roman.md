@@ -1,12 +1,12 @@
-# Roman numerals
+# Números romanos
 
-Roman numerals use seven symbols. Add the symbols from left to right, and subtract when a smaller value is written before a larger one.
+Os números romanos usam sete símbolos. Some os símbolos da esquerda para a direita e subtraia quando um valor menor estiver escrito antes de um maior.
 
-## The idea
+## A ideia
 
-Each symbol has a fixed value.
+Cada símbolo tem um valor fixo.
 
-| Symbol | Value |
+| Símbolo | Valor |
 | --- | --- |
 | I | 1 |
 | V | 5 |
@@ -16,9 +16,9 @@ Each symbol has a fixed value.
 | D | 500 |
 | M | 1000 |
 
-Add the values when symbols go from larger to smaller: XII is 10 + 1 + 1 = 12. Subtract when a smaller symbol comes immediately before a larger one: IV is 5 - 1 = 4. Only six subtractive pairs are used.
+Some os valores quando os símbolos vão do maior para o menor: XII é 10 + 1 + 1 = 12. Subtraia quando um símbolo menor vem imediatamente antes de um maior: IV é 5 - 1 = 4. Apenas seis pares subtrativos são usados.
 
-| Pair | Value |
+| Par | Valor |
 | --- | --- |
 | IV | 4 |
 | IX | 9 |
@@ -27,18 +27,18 @@ Add the values when symbols go from larger to smaller: XII is 10 + 1 + 1 = 12. S
 | CD | 400 |
 | CM | 900 |
 
-Every other numeral adds its symbols, and no symbol repeats more than three times. So 4 is IV, not IIII, and 40 is XL, not XXXX.
+Todos os outros numerais somam seus símbolos, e nenhum símbolo se repete mais de três vezes. Assim, 4 é IV, não IIII, e 40 é XL, não XXXX.
 
-## The computation
+## O cálculo
 
-Split the numeral at its subtractive pairs, then add the values of the parts.
+Separe o numeral em seus pares subtrativos e depois some os valores das partes.
 
-- XIV splits into X and IV: 10 + 4 = 14.
-- XLII splits into XL, I and I: 40 + 1 + 1 = 42.
-- MCMXCIV splits into M, CM, XC and IV: 1000 + 900 + 90 + 4 = 1994.
+- XIV se separa em X e IV: 10 + 4 = 14.
+- XLII se separa em XL, I e I: 40 + 1 + 1 = 42.
+- MCMXCIV se separa em M, CM, XC e IV: 1000 + 900 + 90 + 4 = 1994.
 
-To write a number as a numeral, take the largest symbol value that fits, subtract it and repeat. For 1987: 1000 leaves 987, so write M; 900 leaves 87, so write CM; 50 leaves 37, so write L; 10 leaves 27, then another 10 leaves 17, and another 10 leaves 7, so write XXX; 5 leaves 2, so write V; then two I symbols. The numeral is MCMLXXXVII.
+Para escrever um número como numeral, pegue o maior valor de símbolo que caiba, subtraia-o e repita. Para 1987: 1000 deixa 987, então escreva M; 900 deixa 87, então escreva CM; 50 deixa 37, então escreva L; 10 deixa 27, depois mais 10 deixa 17, e mais 10 deixa 7, então escreva XXX; 5 deixa 2, então escreva V; depois dois símbolos I. O numeral é MCMLXXXVII.
 
-## Reading the result
+## Lendo o resultado
 
-Read from left to right. A smaller symbol before a larger one subtracts, and a smaller symbol after a larger one adds. Recompute the total from the table to check the answer. The numerals in this course run from 1 to 399, so a result outside that range is a sign that a pair or a repeated symbol was misread.
+Leia da esquerda para a direita. Um símbolo menor antes de um maior subtrai, e um símbolo menor depois de um maior soma. Recalcule o total a partir da tabela para conferir a resposta. Os numerais neste curso vão de 1 a 399, então um resultado fora desse intervalo é sinal de que um par ou um símbolo repetido foi lido incorretamente.

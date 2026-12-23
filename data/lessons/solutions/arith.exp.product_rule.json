@@ -1,15 +1,15 @@
 {
   "concept": "arith.exp.product_rule",
-  "setup": "You are simplifying $[[base]]^{[[e1]]} \\times [[base]]^{[[e2]]}$.",
+  "setup": "Você está simplificando $[[base]]^{[[e1]]} \\times [[base]]^{[[e2]]}$.",
   "steps": [
     {
       "fact": "e1",
-      "say": "Both powers have the same base [[base]], so the exponents combine by adding: [[e1]] + [[e2]] = [[sum_exp]]."
+      "say": "Ambas as potências têm a mesma base [[base]], então os expoentes se combinam por adição: [[e1]] + [[e2]] = [[sum_exp]]."
     },
     {
       "fact": "sum_exp",
-      "say": "That is the product rule — it works because each power is repeated multiplication, so multiplying them stacks all the copies together."
+      "say": "Essa é a regra do produto — ela funciona porque cada potência é uma multiplicação repetida, então ao multiplicá-las empilhamos todas as cópias juntas."
     }
   ],
-  "answer": "The product is $[[base]]^{[[sum_exp]]}$."
+  "answer": "O produto é $[[base]]^{[[sum_exp]]}$."
 }

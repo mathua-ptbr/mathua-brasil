@@ -1,21 +1,21 @@
-# Comparing and ordering whole numbers
+# Comparando e ordenando números inteiros
 
-Place value decides which of two whole numbers is larger. Compare the digits from the left, one place at a time.
+O valor posicional decide qual de dois números inteiros é maior. Compare os algarismos da esquerda para a direita, uma casa por vez.
 
-## Compare by place value
+## Compare pelo valor posicional
 
-Line up the numbers by place. The number with more digits is larger when the extra digit is not zero. For numbers with the same number of digits, compare the thousands digit first, then the hundreds digit, then the tens digit, then the ones digit. Stop at the first place where the digits differ.
+Alinhe os números por casa. O número com mais algarismos é maior quando o algarismo extra não é zero. Para números com a mesma quantidade de algarismos, compare primeiro o algarismo dos milhares, depois o das centenas, depois o das dezenas e, por fim, o das unidades. Pare na primeira casa em que os algarismos forem diferentes.
 
-For example, 4582 and 4528 both have four digits. The thousands digits are equal, and the hundreds digits are equal. The tens digits are 8 and 2, so 4582 is larger.
+Por exemplo, 4582 e 4528 têm ambos quatro algarismos. Os algarismos dos milhares são iguais, e os das centenas também. Os algarismos das dezenas são 8 e 2, então 4582 é maior.
 
-## Use the symbols
+## Use os símbolos
 
-The symbol \(>\) means "is greater than", and \(<\) means "is less than". The wider end faces the larger number. So \(4582 > 4528\), and \(4528 < 4582\).
+O símbolo \(>\) significa "é maior que", e \(<\) significa "é menor que". A extremidade mais aberta fica voltada para o número maior. Assim, \(4582 > 4528\), e \(4528 < 4582\).
 
-When two numbers name the same value, use \(=\). Place value makes that comparison exact. 4070 and 4070 are equal even if one is written with a leading zero in a table.
+Quando dois números representam o mesmo valor, use \(=\). O valor posicional torna essa comparação exata. 4070 e 4070 são iguais, mesmo que um deles seja escrito com um zero à esquerda em uma tabela.
 
-## Order a list
+## Ordene uma lista
 
-To order three or more numbers, compare them in pairs and place the smallest first. A reliable method is to scan for the smallest number, write it down, then scan the rest for the next smallest. Repeat until every number is used.
+Para ordenar três ou mais números, compare-os em pares e coloque o menor primeiro. Um método confiável é procurar o menor número, anotá-lo e depois procurar o próximo menor entre os restantes. Repita até que todos os números sejam usados.
 
-For 4582, 4528 and 4852, the smallest is 4528, then 4582, then 4852. The ordered list is 4528, 4582, 4852. Check the result by reading the list back. Each number must be no larger than the one after it.
+Para 4582, 4528 e 4852, o menor é 4528, depois 4582 e depois 4852. A lista ordenada é 4528, 4582, 4852. Confira o resultado lendo a lista de volta. Cada número não pode ser maior que o número seguinte.

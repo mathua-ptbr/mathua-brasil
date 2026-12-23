@@ -1,29 +1,29 @@
 [
   {
-    "label": "The place-value shift",
-    "section": "The place-value shift",
+    "label": "O deslocamento do valor posicional",
+    "section": "O deslocamento do valor posicional",
     "subgoals": [
-      "Count the zeros in the power of ten",
-      "Move each digit one place per zero",
-      "Keep the digits in the same order"
+      "Conte os zeros na potência de dez",
+      "Mova cada algarismo uma casa por zero",
+      "Mantenha os algarismos na mesma ordem"
     ]
   },
   {
-    "label": "Multiplying",
-    "section": "Multiplying",
+    "label": "Multiplicação",
+    "section": "Multiplicação",
     "subgoals": [
-      "Move the digits left",
-      "Fill empty places with zeros",
-      "Compare the result with the original number"
+      "Mova os algarismos para a esquerda",
+      "Preencha as casas vazias com zeros",
+      "Compare o resultado com o número original"
     ]
   },
   {
-    "label": "Dividing",
-    "section": "Dividing",
+    "label": "Divisão",
+    "section": "Divisão",
     "subgoals": [
-      "Move the digits right",
-      "Remove the trailing zeros that were shifted",
-      "Multiply back to check"
+      "Mova os algarismos para a direita",
+      "Remova os zeros finais que foram deslocados",
+      "Multiplique de volta para conferir"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to powers",
+    "label": "Introdução às potências",
     "section": "Introduction to powers",
     "subgoals": [
-      "Recognize a power raised to a power",
-      "Identify the base and both exponents",
-      "Count nested factors"
+      "Reconhecer uma potência elevada a outra potência",
+      "Identificar a base e os dois expoentes",
+      "Contar fatores aninhados"
     ]
   },
   {
-    "label": "Fundamental rules of powers",
+    "label": "Regras fundamentais das potências",
     "section": "Fundamental rules of powers",
     "subgoals": [
-      "Multiply the exponents",
-      "Keep the base unchanged",
-      "Apply the rule in steps"
+      "Multiplicar os expoentes",
+      "Manter a base inalterada",
+      "Aplicar a regra passo a passo"
     ]
   },
   {
-    "label": "Powers with real exponents",
+    "label": "Potências com expoentes reais",
     "section": "Powers with real exponents",
     "subgoals": [
-      "Extend the rule to three exponents",
-      "Verify by expanding",
-      "Apply the rule in expressions"
+      "Estender a regra para três expoentes",
+      "Verificar expandindo",
+      "Aplicar a regra em expressões"
     ]
   }
 ]

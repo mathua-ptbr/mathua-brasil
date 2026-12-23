@@ -1,19 +1,19 @@
 {
   "concept": "arith.place.base_five",
-  "setup": "This instance for Base-five place value publishes [[n]], [[numeral]].",
+  "setup": "Esta instância de valor posicional na base cinco publica [[n]], [[numeral]].",
   "steps": [
     {
       "fact": "n",
-      "say": "Read [[n]] from the generated instance."
+      "say": "Leia [[n]] da instância gerada."
     },
     {
       "fact": "numeral",
-      "say": "Read [[numeral]] from the generated instance."
+      "say": "Leia [[numeral]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Base-five place value. The requested value is [[answer]]."
+      "say": "Aplique a relação para valor posicional na base cinco. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

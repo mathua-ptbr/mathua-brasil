@@ -1,19 +1,19 @@
 {
   "concept": "arith.mult.lattice",
-  "setup": "This instance for Lattice multiplication publishes [[a]], [[b]].",
+  "setup": "Esta instância para multiplicação por reticulado publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Lattice multiplication. The requested value is [[answer]]."
+      "say": "Aplique a relação para multiplicação por reticulado. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Round each factor",
-    "section": "Round each factor",
+    "label": "Arredonde cada fator",
+    "section": "Arredonde cada fator",
     "subgoals": [
-      "Round both factors to the nearest ten",
-      "Leave multiples of ten unchanged",
-      "Write the rounded factors"
+      "Arredonde os dois fatores para a dezena mais próxima",
+      "Deixe os múltiplos de dez inalterados",
+      "Escreva os fatores arredondados"
     ]
   },
   {
-    "label": "Multiply the estimates",
-    "section": "Multiply the estimates",
+    "label": "Multiplique as estimativas",
+    "section": "Multiplique as estimativas",
     "subgoals": [
-      "Multiply the nonzero digits",
-      "Count the zeros",
-      "Attach the zeros to the product"
+      "Multiplique os algarismos diferentes de zero",
+      "Conte os zeros",
+      "Acrescente os zeros ao produto"
     ]
   },
   {
-    "label": "Check the size",
-    "section": "Check the size",
+    "label": "Verifique a ordem de grandeza",
+    "section": "Verifique a ordem de grandeza",
     "subgoals": [
-      "Compare with the original factors",
-      "Decide whether the exact product is above or below",
-      "Reject answers with the wrong number of places"
+      "Compare com os fatores originais",
+      "Decida se o produto exato é maior ou menor",
+      "Rejeite respostas com o número errado de ordens"
     ]
   }
 ]

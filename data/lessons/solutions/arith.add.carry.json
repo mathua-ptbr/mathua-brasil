@@ -1,19 +1,19 @@
 {
   "concept": "arith.add.carry",
-  "setup": "You are adding [[a]] and [[b]], and the ones digits force a carry.",
+  "setup": "Você está somando [[a]] e [[b]], e os algarismos das unidades forçam um reagrupamento.",
   "steps": [
     {
       "fact": "ones_a",
-      "say": "The ones digits are [[ones_a]] and [[ones_b]]. Together they make [[ones_a]] + [[ones_b]], which is 10 or more — this is the carry case."
+      "say": "Os algarismos das unidades são [[ones_a]] e [[ones_b]]. Juntos, eles formam [[ones_a]] + [[ones_b]], que é 10 ou mais — este é o caso de reagrupamento."
     },
     {
       "fact": "sum",
-      "say": "Write the ones digit of the total in the ones column and carry the ten leftwards, adding it to the tens column."
+      "say": "Escreva o algarismo das unidades do total na coluna das unidades e leve a dezena para a esquerda, somando-a à coluna das dezenas."
     },
     {
       "fact": "sum",
-      "say": "That gives [[sum]]."
+      "say": "Isso dá [[sum]]."
     }
   ],
-  "answer": "The carry is what makes this more than a digit-by-digit sum: [[a]] + [[b]] = [[sum]]."
+  "answer": "O reagrupamento é o que faz isso ser mais do que uma soma algarismo por algarismo: [[a]] + [[b]] = [[sum]]."
 }

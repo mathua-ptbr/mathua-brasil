@@ -1,15 +1,15 @@
 {
   "concept": "arith.div.remainder",
-  "setup": "You are dividing [[dividend]] by [[divisor]], and the division does not come out even.",
+  "setup": "Você está dividindo [[dividend]] por [[divisor]], e a divisão não é exata.",
   "steps": [
     {
       "fact": "divisor",
-      "say": "Find the largest number of times [[divisor]] fits inside [[dividend]]: that is [[quotient]] times, using [[used]] and leaving something over."
+      "say": "Encontre o maior número de vezes que [[divisor]] cabe dentro de [[dividend]]: isso é [[quotient]] vezes, usando [[used]] e deixando algo de resto."
     },
     {
       "fact": "remainder",
-      "say": "What is left is [[dividend]] − [[used]] = [[remainder]]. It must be smaller than [[divisor]], or another [[divisor]] would have fitted."
+      "say": "O que sobra é [[dividend]] − [[used]] = [[remainder]]. Ele deve ser menor que [[divisor]], ou então outro [[divisor]] teria cabido."
     }
   ],
-  "answer": "The quotient is [[quotient]] with a remainder of [[remainder]]."
+  "answer": "O quociente é [[quotient]] com resto [[remainder]]."
 }

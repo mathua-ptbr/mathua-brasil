@@ -1,19 +1,19 @@
 {
   "concept": "arith.time.convert",
-  "setup": "This instance publishes [[hours]] and [[minutes]].",
+  "setup": "Esta instância publica [[hours]] e [[minutes]].",
   "steps": [
     {
       "fact": "hours",
-      "say": "Read [[hours]] from the generated instance."
+      "say": "Leia [[hours]] da instância gerada."
     },
     {
       "fact": "minutes",
-      "say": "Read [[minutes]] from the generated instance."
+      "say": "Leia [[minutes]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

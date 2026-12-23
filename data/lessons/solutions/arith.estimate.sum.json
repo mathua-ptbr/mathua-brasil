@@ -1,19 +1,19 @@
 {
   "concept": "arith.estimate.sum",
-  "setup": "You are estimating [[a]] and [[b]] by rounding each to the nearest hundred.",
+  "setup": "Você está estimando [[a]] e [[b]] arredondando cada um para a centena mais próxima.",
   "steps": [
     {
       "fact": "rounded_a",
-      "say": "[[a]] rounds to [[rounded_a]]."
+      "say": "[[a]] arredonda para [[rounded_a]]."
     },
     {
       "fact": "rounded_b",
-      "say": "[[b]] rounds to [[rounded_b]]."
+      "say": "[[b]] arredonda para [[rounded_b]]."
     },
     {
       "fact": "estimate",
-      "say": "Using the original operation on the rounded values gives [[estimate]]."
+      "say": "Usando a operação original nos valores arredondados, obtém-se [[estimate]]."
     }
   ],
-  "answer": "The estimate is [[estimate]]."
+  "answer": "A estimativa é [[estimate]]."
 }

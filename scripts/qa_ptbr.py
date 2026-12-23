@@ -3,7 +3,7 @@
 import argparse, json, pathlib, re, subprocess, sys
 
 IMPERIAL_RE = re.compile(
-    r"\b(inch|inches|foot|feet|yard|yards|mile|miles|pound|pounds|ounce|ounces|gallon|gallons|quart|quarts|pint|pints|fahrenheit|acre|acres|polegada|polegadas|jarda|jardas|milha|milhas|libra|libras|onça|onças|galão|galões)\b",
+    r"\b(inch|inches|foot|feet|yard|yards|mile|miles|pound|pounds|ounce|ounces|gallon|gallons|quart|quarts|pint|pints|fahrenheit|acre|acres|polegada|polegadas|jarda|jardas|milha|milhas|libra|libras|onça|onças|galão|galões|pé|pés)\b",
     re.I,
 )
 # Match emoji/pictograph ranges matching web/next-app/test/noEmoji.test.ts spirit

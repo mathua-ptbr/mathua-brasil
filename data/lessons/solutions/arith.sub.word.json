@@ -1,15 +1,15 @@
 {
   "concept": "arith.sub.word",
-  "setup": "You have [[a]] [[item]] and give away [[b]] of them.",
+  "setup": "Você tem [[a]] [[item]] e dá [[b]] deles.",
   "steps": [
     {
       "fact": "a",
-      "say": "You start with [[a]] [[item]]."
+      "say": "Você começa com [[a]] [[item]]."
     },
     {
       "fact": "diff",
-      "say": "Giving away [[b]] means counting down by [[b]], leaving [[diff]]."
+      "say": "Dar [[b]] significa contar para trás [[b]], restando [[diff]]."
     }
   ],
-  "answer": "There are [[diff]] [[item]] left."
+  "answer": "Restam [[diff]] [[item]]."
 }

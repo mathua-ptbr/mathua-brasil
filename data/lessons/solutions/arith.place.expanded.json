@@ -1,15 +1,15 @@
 {
   "concept": "arith.place.expanded",
-  "setup": "You are writing [[n]] as a sum of its nonzero place values.",
+  "setup": "Você está escrevendo [[n]] como uma soma de seus valores posicionais diferentes de zero.",
   "steps": [
     {
       "fact": "n",
-      "say": "Read [[n]] by place: thousands, hundreds, tens and ones."
+      "say": "Leia [[n]] por posição: milhares, centenas, dezenas e unidades."
     },
     {
       "fact": "parts",
-      "say": "The nonzero place values are [[expanded]]."
+      "say": "Os valores posicionais diferentes de zero são [[expanded]]."
     }
   ],
-  "answer": "The expanded form is [[expanded]]."
+  "answer": "A forma expandida é [[expanded]]."
 }

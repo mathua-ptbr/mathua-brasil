@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting and whole numbers",
-    "section": "Identify Counting Numbers and Whole Numbers",
+    "label": "Contagem e números inteiros",
+    "section": "Identificar Números de Contagem e Números Inteiros",
     "subgoals": [
-      "Recognize numbers into the thousands",
-      "Count in thousands",
-      "Compare magnitudes"
+      "Reconhecer números na casa dos milhares",
+      "Contar de mil em mil",
+      "Comparar magnitudes"
     ]
   },
   {
-    "label": "Model whole numbers",
-    "section": "Model Whole Numbers",
+    "label": "Representar números inteiros",
+    "section": "Modelar Números Inteiros",
     "subgoals": [
-      "Model thousands with blocks",
-      "Regroup 10 hundreds into 1 thousand",
-      "Read the model"
+      "Representar milhares com blocos",
+      "Reagrupar 10 centenas em 1 milhar",
+      "Ler a representação"
     ]
   },
   {
-    "label": "Place value of a digit",
-    "section": "Identify the Place Value of a Digit",
+    "label": "Valor posicional de um algarismo",
+    "section": "Identificar o Valor Posicional de um Algarismo",
     "subgoals": [
-      "Label up to the thousands place",
-      "Name each digit's value",
-      "Write in expanded form"
+      "Identificar até a casa dos milhares",
+      "Nomear o valor de cada algarismo",
+      "Escrever na forma expandida"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use division notation",
-    "section": "Use Division Notation",
+    "label": "Usar a notação de divisão",
+    "section": "Usar a Notação de Divisão",
     "subgoals": [
-      "Find the action words that mean divide",
-      "Translate the phrase into math",
-      "Choose the dividend and divisor"
+      "Encontrar as palavras de ação que significam dividir",
+      "Traduzir a frase para a linguagem matemática",
+      "Escolher o dividendo e o divisor"
     ]
   },
   {
-    "label": "Model division",
-    "section": "Model Division of Whole Numbers",
+    "label": "Modelar a divisão",
+    "section": "Modelar a Divisão de Números Inteiros",
     "subgoals": [
-      "Share the items into equal groups",
-      "Count per group",
-      "Handle leftovers"
+      "Repartir os itens em grupos iguais",
+      "Contar por grupo",
+      "Lidar com as sobras"
     ]
   },
   {
-    "label": "Divide whole numbers",
-    "section": "Divide Whole Numbers",
+    "label": "Dividir números inteiros",
+    "section": "Dividir Números Inteiros",
     "subgoals": [
-      "Compute the quotient",
-      "Answer with the correct units",
-      "Check the reasonableness"
+      "Calcular o quociente",
+      "Responder com as unidades corretas",
+      "Verificar a razoabilidade"
     ]
   }
 ]

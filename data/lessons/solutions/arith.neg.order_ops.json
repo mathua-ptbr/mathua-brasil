@@ -1,15 +1,15 @@
 {
   "concept": "arith.neg.order_ops",
-  "setup": "You are evaluating [[a]] + ([[b]]) × [[c]].",
+  "setup": "Você está calculando [[a]] + ([[b]]) × [[c]].",
   "steps": [
     {
       "fact": "c",
-      "say": "Multiplication is done before addition, whatever the signs: ([[b]]) × [[c]] = [[product]]."
+      "say": "A multiplicação é feita antes da adição, independentemente dos sinais: ([[b]]) × [[c]] = [[product]]."
     },
     {
       "fact": "a",
-      "say": "Then add [[a]], which is [[result]]."
+      "say": "Em seguida, some [[a]], o que resulta em [[result]]."
     }
   ],
-  "answer": "The value is [[result]]."
+  "answer": "O valor é [[result]]."
 }

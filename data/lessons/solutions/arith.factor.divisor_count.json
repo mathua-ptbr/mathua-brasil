@@ -1,15 +1,15 @@
 {
   "concept": "arith.factor.divisor_count",
-  "setup": "This instance publishes [[n]], the only quantity needed.",
+  "setup": "Esta instância publica [[n]], a única quantidade necessária.",
   "steps": [
     {
       "fact": "n",
-      "say": "Read [[n]] from the generated instance."
+      "say": "Leia [[n]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

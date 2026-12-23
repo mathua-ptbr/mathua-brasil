@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to powers",
+    "label": "Introdução às potências",
     "section": "Introduction to powers",
     "subgoals": [
-      "Identify the base and the exponent",
-      "Expand the power",
-      "Simplify the product"
+      "Identificar a base e o expoente",
+      "Expandir a potência",
+      "Simplificar o produto"
     ]
   },
   {
-    "label": "Powers with real exponents",
+    "label": "Potências com expoentes reais",
     "section": "Powers with real exponents",
     "subgoals": [
-      "Evaluate positive exponents",
-      "Evaluate with a negative base",
-      "Estimate by comparison"
+      "Calcular potências com expoentes positivos",
+      "Calcular potências com base negativa",
+      "Estimar por comparação"
     ]
   },
   {
-    "label": "Fundamental rules of powers",
+    "label": "Regras fundamentais das potências",
     "section": "Fundamental rules of powers",
     "subgoals": [
-      "Apply the product rule",
-      "Apply the quotient rule",
-      "Combine the rules"
+      "Aplicar a regra do produto",
+      "Aplicar a regra do quociente",
+      "Combinar as regras"
     ]
   }
 ]

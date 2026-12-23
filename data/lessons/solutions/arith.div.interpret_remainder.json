@@ -1,19 +1,19 @@
 {
   "concept": "arith.div.interpret_remainder",
-  "setup": "You are dividing [[total]] [[item]] into groups of [[per]].",
+  "setup": "Você está dividindo [[total]] [[item]] em grupos de [[per]].",
   "steps": [
     {
       "fact": "quotient",
-      "say": "[[per]] fits into [[total]] [[quotient]] times."
+      "say": "[[per]] cabe em [[total]] [[quotient]] vezes."
     },
     {
       "fact": "remainder",
-      "say": "The remainder is [[remainder]] [[item]]."
+      "say": "O resto é [[remainder]] [[item]]."
     },
     {
       "fact": "rule",
       "say": "[[rule]]"
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

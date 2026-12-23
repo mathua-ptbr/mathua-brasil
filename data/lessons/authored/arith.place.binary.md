@@ -1,40 +1,40 @@
-# Binary place value
+# Valor posicional binário
 
-Binary writes a number with only zero and one, using powers of two as place values. It is the place-value system computers use.
+O sistema binário escreve um número usando apenas zero e um, com potências de dois como valores posicionais. É o sistema de valor posicional que os computadores usam.
 
-## Powers of two as places
+## Potências de dois como posições
 
-The places in a binary numeral are one, two, four, eight, and so on. Each digit says whether that power is present. Reading from the right, the place values double at each step: \(2^0 = 1\), \(2^1 = 2\), \(2^2 = 4\), \(2^3 = 8\), and \(2^4 = 16\).
+As posições em um numeral binário são um, dois, quatro, oito e assim por diante. Cada dígito indica se essa potência está presente. Lendo da direita para a esquerda, os valores posicionais dobram a cada passo: \(2^0 = 1\), \(2^1 = 2\), \(2^2 = 4\), \(2^3 = 8\) e \(2^4 = 16\).
 
-**Example:** What is the largest power of two that is at most 21?
-Double 1 repeatedly until the next double would exceed 21: \(1, 2, 4, 8, 16, 32\). Since \(16 \le 21\) and \(32 > 21\), the largest power of two is **16**.
+**Exemplo:** Qual é a maior potência de dois que é no máximo 21?
+Dobre 1 repetidamente até que a próxima duplicação ultrapasse 21: \(1, 2, 4, 8, 16, 32\). Como \(16 \le 21\) e \(32 > 21\), a maior potência de dois é **16**.
 
-## Converting a numeral
+## Convertendo um numeral
 
-Multiply each bit by its place value and add the results. Reading from right to left, the exponents increase starting at \(2^0\).
+Multiplique cada bit pelo seu valor posicional e some os resultados. Lendo da direita para a esquerda, os expoentes aumentam a partir de \(2^0\).
 
-**Example:** Convert \(1011_2\) to decimal.
-Read the bits from right to left:
+**Exemplo:** Converta \(1011_2\) para decimal.
+Leia os bits da direita para a esquerda:
 * \(1 \times 2^0 = 1\)
 * \(1 \times 2^1 = 2\)
 * \(0 \times 2^2 = 0\)
 * \(1 \times 2^3 = 8\)
 
-Add the results: \(1 + 2 + 0 + 8 = 11\). So \(1011_2 = 11\).
+Some os resultados: \(1 + 2 + 0 + 8 = 11\). Logo, \(1011_2 = 11\).
 
-## Counting one bits
+## Contando bits iguais a um
 
-The number of one bits is the number of powers of two in the expansion. It is also called the popcount. Repeatedly halving the number and adding the remainders counts the same bits.
+O número de bits iguais a um é o número de potências de dois na expansão. Também é chamado de popcount. Dividir o número repetidamente por dois e somar os restos conta os mesmos bits.
 
-**Example:** How many 1 bits are in the binary expansion of 13?
-Divide by 2 repeatedly and track the remainders:
-* \(13 \div 2 = 6\) remainder 1
-* \(6 \div 2 = 3\) remainder 0
-* \(3 \div 2 = 1\) remainder 1
-* \(1 \div 2 = 0\) remainder 1
+**Exemplo:** Quantos bits iguais a 1 há na expansão binária de 13?
+Divida por 2 repetidamente e acompanhe os restos:
+* \(13 \div 2 = 6\) resto 1
+* \(6 \div 2 = 3\) resto 0
+* \(3 \div 2 = 1\) resto 1
+* \(1 \div 2 = 0\) resto 1
 
-Reading the remainders from bottom to top gives \(1101_2\). There are **3** ones in the expansion.
+Lendo os restos de baixo para cima, obtém-se \(1101_2\). Há **3** uns na expansão.
 
 ---
 
-Practice should be answered without a calculator first. Write the relation, substitute the published values and state the integer result. Then check the result against the defining identity or a second representation before moving to the next question.
+A prática deve ser respondida sem calculadora primeiro. Escreva a relação, substitua os valores publicados e indique o resultado inteiro. Em seguida, verifique o resultado em relação à identidade que o define ou a uma segunda representação antes de passar para a próxima questão.

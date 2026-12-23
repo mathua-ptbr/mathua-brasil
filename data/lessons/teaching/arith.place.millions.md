@@ -1,19 +1,19 @@
-# Place Value to Millions
+# Valor posicional até os milhões
 
-## The Periods of a Large Number
+## Os períodos de um número grande
 
-Large numbers are grouped in periods of three digits. From the right, the periods are ones, thousands and millions. Each period repeats the same ones, tens and hundreds pattern.
+Números grandes são agrupados em períodos de três algarismos. Da direita para a esquerda, os períodos são unidades, milhares e milhões. Cada período repete o mesmo padrão de unidades, dezenas e centenas.
 
-In 4,207,315 the millions period holds 4, the thousands period holds 207 and the ones period holds 315. Reading the periods in order gives four million, two hundred seven thousand, three hundred fifteen.
+Em 4.207.315, o período dos milhões contém 4, o período dos milhares contém 207 e o período das unidades contém 315. Lendo os períodos em ordem, obtém-se quatro milhões, duzentos e sete mil, trezentos e quinze.
 
-## The Value of a Digit
+## O valor de um algarismo
 
-A digit's value is the digit times the value of its place. The 2 in 4,207,315 sits in the hundred-thousands place, so its value is 200,000 even though the digit itself is 2.
+O valor de um algarismo é o algarismo multiplicado pelo valor da sua posição. O 2 em 4.207.315 está na casa das centenas de milhar, então seu valor é 200.000, mesmo que o algarismo em si seja 2.
 
-Moving one place left multiplies the value by ten. Moving one place right divides it by ten. This pattern is what makes expanded form and standard form interchangeable.
+Mover uma posição para a esquerda multiplica o valor por dez. Mover uma posição para a direita divide o valor por dez. Esse padrão é o que torna a forma expandida e a forma padrão intercambiáveis.
 
-## Writing and Comparing
+## Escrever e comparar
 
-Expanded form writes a number as a sum of place values. 4,207,315 becomes 4,000,000 plus 200,000 plus 7,000 plus 300 plus 10 plus 5. Adding the parts returns the standard form.
+A forma expandida escreve um número como uma soma de valores posicionais. 4.207.315 torna-se 4.000.000 mais 200.000 mais 7.000 mais 300 mais 10 mais 5. Somar as partes retorna a forma padrão.
 
-To compare two large numbers, compare the number of digits first. If the counts match, compare the leading digit and move right until the digits differ. The first difference decides the ordering.
+Para comparar dois números grandes, compare primeiro a quantidade de algarismos. Se as quantidades forem iguais, compare o algarismo inicial e avance para a direita até que os algarismos sejam diferentes. A primeira diferença decide a ordenação.

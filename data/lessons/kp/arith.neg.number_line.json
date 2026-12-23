@@ -1,49 +1,49 @@
 [
   {
-    "label": "Signed numbers",
-    "section": "Signed Numbers",
+    "label": "Números com sinal",
+    "section": "Números com Sinal",
     "subgoals": [
-      "Place negative numbers left of zero",
-      "Read positions on the number line",
-      "Compare negative values"
+      "Posicionar números negativos à esquerda do zero",
+      "Ler posições na reta numérica",
+      "Comparar valores negativos"
     ],
     "visual": {
       "type": "arith.line",
-      "title": "Which number is farther left?",
-      "caption": "A signed number line places negative values left of zero. The marker positions are the numbers themselves, so comparison is the same as reading left to right.",
+      "title": "Qual número está mais à esquerda?",
+      "caption": "Uma reta numérica com sinal posiciona valores negativos à esquerda do zero. As posições dos marcadores são os próprios números, então comparar é o mesmo que ler da esquerda para a direita.",
       "params": {
         "mode": "signed",
         "a": -4,
         "b": 2
       },
       "predict": {
-        "question": "Which statement about -4 and 2 is true?",
+        "question": "Qual afirmação sobre -4 e 2 é verdadeira?",
         "options": [
-          "-4 is farther left, so -4 < 2",
-          "2 is farther left, so 2 < -4",
-          "They are the same distance from zero"
+          "-4 está mais à esquerda, então -4 < 2",
+          "2 está mais à esquerda, então 2 < -4",
+          "Eles estão à mesma distância do zero"
         ],
         "answer": 0,
-        "explain": "-4 lies four units left of zero and 2 lies two units right, so -4 is farther left and -4 < 2."
+        "explain": "-4 fica quatro unidades à esquerda do zero e 2 fica duas unidades à direita, então -4 está mais à esquerda e -4 < 2."
       }
     }
   },
   {
-    "label": "Adding signed numbers",
-    "section": "Adding",
+    "label": "Adição de números com sinal",
+    "section": "Adição",
     "subgoals": [
-      "Add by moving on the number line",
-      "Move left for negatives",
-      "Find the sum"
+      "Somar movendo-se na reta numérica",
+      "Mover para a esquerda nos negativos",
+      "Encontrar a soma"
     ]
   },
   {
-    "label": "Subtracting signed numbers",
-    "section": "Subtracting",
+    "label": "Subtração de números com sinal",
+    "section": "Subtração",
     "subgoals": [
-      "Subtract by moving right",
-      "Rewrite subtraction as addition of the opposite",
-      "Find the difference"
+      "Subtrair movendo-se para a direita",
+      "Reescrever a subtração como adição do oposto",
+      "Encontrar a diferença"
     ]
   }
 ]

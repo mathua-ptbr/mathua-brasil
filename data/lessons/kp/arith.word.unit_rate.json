@@ -1,29 +1,29 @@
 [
   {
-    "label": "The idea",
-    "section": "The idea",
+    "label": "A ideia",
+    "section": "A ideia",
     "subgoals": [
-      "State the relation used in the the idea step",
-      "Identify the quantities in the the idea step",
-      "Carry out the the idea computation for unit rate word problems"
+      "Enunciar a relação usada na etapa a ideia",
+      "Identificar as quantidades na etapa a ideia",
+      "Realizar o cálculo da etapa a ideia em problemas de taxa unitária"
     ]
   },
   {
-    "label": "The computation",
-    "section": "The computation",
+    "label": "O cálculo",
+    "section": "O cálculo",
     "subgoals": [
-      "State the relation used in the the computation step",
-      "Identify the quantities in the the computation step",
-      "Carry out the the computation computation for unit rate word problems"
+      "Enunciar a relação usada na etapa o cálculo",
+      "Identificar as quantidades na etapa o cálculo",
+      "Realizar o cálculo da etapa o cálculo em problemas de taxa unitária"
     ]
   },
   {
-    "label": "Reading the result",
-    "section": "Reading the result",
+    "label": "Lendo o resultado",
+    "section": "Lendo o resultado",
     "subgoals": [
-      "State the relation used in the reading the result step",
-      "Identify the quantities in the reading the result step",
-      "Carry out the reading the result computation for unit rate word problems"
+      "Enunciar a relação usada na etapa lendo o resultado",
+      "Identificar as quantidades na etapa lendo o resultado",
+      "Realizar o cálculo da etapa lendo o resultado em problemas de taxa unitária"
     ]
   }
 ]

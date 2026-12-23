@@ -1,15 +1,15 @@
 {
   "concept": "arith.factor.find",
-  "setup": "A factor of [[n]] is a number that divides into [[n]] exactly, with nothing left over.",
+  "setup": "Um fator de [[n]] é um número que divide [[n]] exatamente, sem deixar resto.",
   "steps": [
     {
       "fact": "n",
-      "say": "Start at 1: it divides everything, so 1 is always a factor of [[n]]."
+      "say": "Comece pelo 1: ele divide tudo, então 1 é sempre um fator de [[n]]."
     },
     {
       "fact": "factors",
-      "say": "Work upwards from 1 to [[n]], keeping each number that divides [[n]] with no remainder. The ones that survive are [[factors]]."
+      "say": "Percorra de 1 até [[n]], mantendo cada número que divide [[n]] sem deixar resto. Os que permanecem são [[factors]]."
     }
   ],
-  "answer": "The factors of [[n]] are [[factors]]."
+  "answer": "Os fatores de [[n]] são [[factors]]."
 }

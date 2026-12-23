@@ -1,23 +1,23 @@
 {
   "concept": "arith.money.total",
-  "setup": "This instance publishes [[p1]], [[p2]] and [[p3]].",
+  "setup": "Esta instância publica [[p1]], [[p2]] e [[p3]].",
   "steps": [
     {
       "fact": "p1",
-      "say": "Read [[p1]] from the generated instance."
+      "say": "Leia [[p1]] da instância gerada."
     },
     {
       "fact": "p2",
-      "say": "Read [[p2]] from the generated instance."
+      "say": "Leia [[p2]] da instância gerada."
     },
     {
       "fact": "p3",
-      "say": "Read [[p3]] from the generated instance."
+      "say": "Leia [[p3]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

@@ -1,19 +1,19 @@
 {
   "concept": "arith.sub.missing_subtrahend",
-  "setup": "This instance publishes [[a]] and [[c]].",
+  "setup": "Esta instância publica [[a]] e [[c]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "c",
-      "say": "Read [[c]] from the generated instance."
+      "say": "Leia [[c]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

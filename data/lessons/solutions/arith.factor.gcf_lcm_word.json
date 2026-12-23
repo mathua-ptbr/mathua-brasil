@@ -1,19 +1,19 @@
 {
   "concept": "arith.factor.gcf_lcm_word",
-  "setup": "This instance for GCF and LCM word problems publishes [[a]], [[b]].",
+  "setup": "Esta instância para problemas de MDC e MMC publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for GCF and LCM word problems. The requested value is [[answer]]."
+      "say": "Aplique a relação para problemas de MDC e MMC. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

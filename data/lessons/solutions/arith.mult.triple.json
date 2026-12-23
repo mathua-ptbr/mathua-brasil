@@ -1,10 +1,10 @@
 {
   "concept": "arith.mult.triple",
-  "setup": "You are multiplying [[a]] by [[b]].",
+  "setup": "Você está multiplicando [[a]] por [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Because [[a]] is a whole number, the easiest route is repeated addition: [[b]] added together [[a]] times."
+      "say": "Como [[a]] é um número inteiro, o caminho mais fácil é a adição repetida: [[b]] somado [[a]] vezes."
     },
     {
       "fact": "total",

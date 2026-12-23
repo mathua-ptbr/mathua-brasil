@@ -1,15 +1,15 @@
 {
   "concept": "arith.add.word",
-  "setup": "You start with [[a]] [[item]], and are given [[b]] more.",
+  "setup": "Você começa com [[a]] [[item]] e recebe mais [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "You already have [[a]], so that is where the count starts."
+      "say": "Você já tem [[a]], então é daí que a contagem começa."
     },
     {
       "fact": "sum",
-      "say": "Receiving [[b]] more means counting up from [[a]] by [[b]], which lands on [[sum]]."
+      "say": "Receber mais [[b]] significa contar a partir de [[a]] de [[b]] em diante, o que chega a [[sum]]."
     }
   ],
-  "answer": "You now have [[sum]] [[item]]."
+  "answer": "Agora você tem [[sum]] [[item]]."
 }

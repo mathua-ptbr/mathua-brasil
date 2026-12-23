@@ -1,31 +1,31 @@
-# Cube roots
+# Raízes cúbicas
 
-A cube root reverses cubing. The cube root of a number is the value whose cube gives that number.
+Uma raiz cúbica desfaz a elevação ao cubo. A raiz cúbica de um número é o valor cujo cubo resulta nesse número.
 
-## The inverse of cubing
+## O inverso da elevação ao cubo
 
-Cubing means multiplying a number by itself three times: \(4^3 = 64\). The cube root of 64 is therefore 4, written
+Elevar ao cubo significa multiplicar um número por ele mesmo três vezes: \(4^3 = 64\). A raiz cúbica de 64 é, portanto, 4, escrita como
 
 \[
 \sqrt[3]{64} = 4.
 \]
 
-The small 3 in the radical is the index. It says "cube root", not "square root". A square root would ask for a value whose square is 64, which is 8.
+O pequeno 3 no radical é o índice. Ele indica "raiz cúbica", e não "raiz quadrada". Uma raiz quadrada pediria um valor cujo quadrado é 64, que é 8.
 
-## Perfect cubes
+## Cubos perfeitos
 
-The perfect cubes are the results of cubing whole numbers: 1, 8, 27, 64, 125, 216, and so on. Recognizing them makes cube roots fast. For example, \(5^3 = 125\), so \(\sqrt[3]{125} = 5\).
+Os cubos perfeitos são os resultados de elevar números inteiros ao cubo: 1, 8, 27, 64, 125, 216, e assim por diante. Reconhecê-los torna o cálculo das raízes cúbicas rápido. Por exemplo, \(5^3 = 125\), então \(\sqrt[3]{125} = 5\).
 
-A cube root of a perfect cube is exact. A cube root of a number between perfect cubes is not a whole number. It lies between the two neighboring whole numbers.
+A raiz cúbica de um cubo perfeito é exata. A raiz cúbica de um número entre cubos perfeitos não é um número inteiro. Ela fica entre os dois números inteiros vizinhos.
 
-## Negative radicands
+## Radicandos negativos
 
-A negative number can have a real cube root, because a negative number cubed is negative:
+Um número negativo pode ter raiz cúbica real, porque um número negativo elevado ao cubo é negativo:
 
 \[
 (-3)^3 = -27, \quad \sqrt[3]{-27} = -3.
 \]
 
-This is different from a square root, which has no real value for a negative radicand. The odd index is what allows the negative result.
+Isso é diferente de uma raiz quadrada, que não tem valor real para um radicando negativo. É o índice ímpar que permite o resultado negativo.
 
-Check a cube root by cubing the answer. If the cube returns the radicand, the root is correct.
+Confira uma raiz cúbica elevando a resposta ao cubo. Se o cubo retornar o radicando, a raiz está correta.

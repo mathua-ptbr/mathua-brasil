@@ -1,19 +1,19 @@
-# Making ten
+# Formando dez
 
-Making ten is a mental addition strategy. It breaks one addend into the amount needed to reach ten and the amount left over.
+Formar dez é uma estratégia de adição mental. Ela decompõe uma parcela na quantidade necessária para chegar a dez e na quantidade que sobra.
 
-## The complement to ten
+## O complemento para dez
 
-For an addend a, the complement to ten is ten minus a. Adding that complement first produces a friendly ten. The complement is the missing addend in the equation a plus something equals ten.
+Para uma parcela a, o complemento para dez é dez menos a. Somar esse complemento primeiro produz um dez amigável. O complemento é a parcela que falta na equação a mais algo igual a dez.
 
-## Adding across ten
+## Somando através do dez
 
-To add a and b, first add the complement of a. The remaining amount is b minus that complement. The total is ten plus the remainder.
+Para somar a e b, primeiro some o complemento de a. A quantidade restante é b menos esse complemento. O total é dez mais o resto.
 
-## The amount above ten
+## A quantidade acima de dez
 
-The amount above ten is a plus b minus ten. It is positive when the sum crosses ten. This quantity is the part left after the friendly ten is formed.
+A quantidade acima de dez é a mais b menos dez. Ela é positiva quando a soma ultrapassa dez. Essa quantidade é a parte que sobra depois que o dez amigável é formado.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.
 
-Practice should be answered without a calculator first. Write the relation, substitute the published values and state the integer result. Then check the result against the defining identity or a second representation before moving to the next question.
+A prática deve ser respondida sem calculadora primeiro. Escreva a relação, substitua os valores publicados e indique o resultado inteiro. Em seguida, verifique o resultado com a identidade que o define ou com uma segunda representação antes de passar para a próxima questão.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the first quantity",
-    "section": "Find the first quantity",
+    "label": "Encontre a primeira quantidade",
+    "section": "Encontre a primeira quantidade",
     "subgoals": [
-      "Identify equal groups and the size of each",
-      "Multiply to build the first quantity",
-      "Name the unit of that quantity"
+      "Identifique grupos iguais e o tamanho de cada um",
+      "Multiplique para obter a primeira quantidade",
+      "Nomeie a unidade dessa quantidade"
     ]
   },
   {
-    "label": "Use it in the next step",
-    "section": "Use it in the next step",
+    "label": "Use-a no próximo passo",
+    "section": "Use-a no próximo passo",
     "subgoals": [
-      "Read what happens to the first quantity",
-      "Choose addition or subtraction",
-      "Keep the units consistent"
+      "Leia o que acontece com a primeira quantidade",
+      "Escolha entre adição ou subtração",
+      "Mantenha as unidades consistentes"
     ]
   },
   {
-    "label": "Answer the question asked",
-    "section": "Answer the question asked",
+    "label": "Responda à pergunta feita",
+    "section": "Responda à pergunta feita",
     "subgoals": [
-      "Reread the final sentence",
-      "Match the answer to the requested quantity",
-      "Work backward to check"
+      "Releia a frase final",
+      "Relacione a resposta com a quantidade pedida",
+      "Faça o caminho inverso para conferir"
     ]
   }
 ]

@@ -1,15 +1,15 @@
 {
   "concept": "arith.exp.neg",
-  "setup": "You are simplifying [[base]]^(−[[exp]]).",
+  "setup": "Você está simplificando [[base]]^(−[[exp]]).",
   "steps": [
     {
       "fact": "exp",
-      "say": "A negative exponent means \"divide by that power\", which is the same as taking the reciprocal of the positive power."
+      "say": "Um expoente negativo significa \"dividir por essa potência\", o que é o mesmo que tomar o inverso da potência positiva."
     },
     {
       "fact": "value",
-      "say": "So [[base]]^(−[[exp]]) = 1/[[base]]^[[exp]] = 1/[[value]]."
+      "say": "Então [[base]]^(−[[exp]]) = 1/[[base]]^[[exp]] = 1/[[value]]."
     }
   ],
-  "answer": "So it equals 1/[[value]]."
+  "answer": "Portanto, é igual a 1/[[value]]."
 }

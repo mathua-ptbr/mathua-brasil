@@ -1,44 +1,44 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 1.4 Multiply Whole Numbers
+## 1.4 Multiplicar Números Inteiros
 
-### Learning Objectives
+### Objetivos de Aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Use multiplication notation
-- Model multiplication of whole numbers
-- Multiply whole numbers
-- Translate word phrases to math notation
-- Multiply whole numbers in applications
+- Usar a notação de multiplicação
+- Modelar a multiplicação de números inteiros
+- Multiplicar números inteiros
+- Traduzir frases em palavras para notação matemática
+- Multiplicar números inteiros em aplicações
 
-### Use Multiplication Notation
+### Usar a Notação de Multiplicação
 
-Suppose you were asked to count all these pennies shown in Figure 1.11.
+Suponha que lhe pedissem para contar todas estas moedas de um centavo mostradas na Figura 1.11.
 
-![An image of 3 horizontal rows of pennies, each row containing 8 pennies.](/diagrams/prealgebra/1.11.png)
+![Uma imagem de 3 fileiras horizontais de moedas de um centavo, cada fileira contendo 8 moedas.](/diagrams/prealgebra/1.11.png)
 
-*Figure 1.11*
+*Figura 1.11*
 
-Would you count the pennies individually? Or would you count the number of pennies in each row and add that number 3 times.
+Você contaria as moedas individualmente? Ou contaria o número de moedas em cada fileira e somaria esse número 3 vezes.
 
 $$
 8 + 8 + 8
 $$
 
-Multiplication is a way to represent repeated addition. So instead of adding 8 three times, we could write a multiplication expression.
+A multiplicação é uma forma de representar a adição repetida. Então, em vez de somar 8 três vezes, poderíamos escrever uma expressão de multiplicação.
 
 $$
 3\  \times \ 8
 $$
 
-We call each number being multiplied a factor and the result the product. We read $3\  \times \ 8$ as *three times eight*, and the result as *the product of three and eight*.
+Chamamos cada número que está sendo multiplicado de fator e o resultado de produto. Lemos $3\  \times \ 8$ como *três vezes oito*, e o resultado como *o produto de três e oito*.
 
-There are several symbols that represent multiplication. These include the symbol $\times$ as well as the dot, $\cdot$, and parentheses $\left( \ \text{).} \right.$
+Existem vários símbolos que representam a multiplicação. Estes incluem o símbolo $\times$, bem como o ponto, $\cdot$, e os parênteses $\left( \ \text{).} \right.$
 
-### Operation Symbols for Multiplication
+### Símbolos de Operação para Multiplicação
 
-To describe multiplication, we can use symbols and words.
+Para descrever a multiplicação, podemos usar símbolos e palavras.
 
 <table class="unnumbered" data-id="fs-id1187222" data-label="" data-summary="A table with 5 columns and 1 row. The first column is labeled “operation” and has the value “multiplication”. The second column is labeled “notation” and has three values - the x multiplication symbol, the dot multiplication symbol, and the parenthesis multiplication symbol. The third column is labeled “expression” and has three values - 3 times 8 with the different multiplication symbols from the second column. The fourth column is labeled “read as” and has the value “three times eight”. The fifth column has the label “result” and has the value “the product of 3 and 8”.">
 <colgroup>
@@ -50,89 +50,89 @@ To describe multiplication, we can use symbols and words.
 </colgroup>
 <thead>
 <tr data-valign="top">
-<th data-align="left" scope="col">Operation</th>
-<th data-align="left" scope="col">Notation</th>
-<th data-align="left" scope="col">Expression</th>
-<th data-align="left" scope="col">Read as</th>
-<th data-align="left" scope="col">Result</th>
+<th data-align="left" scope="col">Operação</th>
+<th data-align="left" scope="col">Notação</th>
+<th data-align="left" scope="col">Expressão</th>
+<th data-align="left" scope="col">Lê-se</th>
+<th data-align="left" scope="col">Resultado</th>
 </tr>
 </thead>
 <tbody>
 <tr data-valign="top">
-<td data-align="left" data-valign="top">$Multiplication$</td>
+<td data-align="left" data-valign="top">$Multiplicação$</td>
 <td data-align="left" data-valign="top">$\times$<br />
 $⋅$<br />
 $( )$</td>
 <td data-align="left" data-valign="top">$3 \times 8$<br />
 $3 ⋅ 8$<br />
 $3(8)$</td>
-<td data-align="left" data-valign="top">$three times eight$</td>
-<td data-align="left" data-valign="top">$the product of 3 and 8$</td>
+<td data-align="left" data-valign="top">$três vezes oito$</td>
+<td data-align="left" data-valign="top">$o produto de 3 e 8$</td>
 </tr>
 </tbody>
 </table>
 
-### Example 1.39
+### Exemplo 1.39
 
-Translate from math notation to words:
+Traduza da notação matemática para palavras:
 
 1.  (a) $7\  \times \ 6$
 2.  (b) $12 \cdot 14$
 3.  (c) $6(13)$
 
-#### Solution
+#### Solução
 
-- (a) We read this as *seven times six* and the result is *the product of seven and six*.
-- (b) We read this as *twelve times fourteen* and the result is *the product of twelve and fourteen*.
-- (c) We read this as *six times thirteen* and the result is *the product of six and thirteen*.
+- (a) Lemos isto como *sete vezes seis* e o resultado é *o produto de sete e seis*.
+- (b) Lemos isto como *doze vezes quatorze* e o resultado é *o produto de doze e quatorze*.
+- (c) Lemos isto como *seis vezes treze* e o resultado é *o produto de seis e treze*.
 
-### Try It 1.77
+### Tente 1.77
 
-Translate from math notation to words:
+Traduza da notação matemática para palavras:
 
 1.  (a) $8\  \times \ 7$
 2.  (b) $18 \cdot 11$
 
-### Try It 1.78
+### Tente 1.78
 
-Translate from math notation to words:
+Traduza da notação matemática para palavras:
 
 1.  (a) $(13)(7)$
 2.  (b) $5(16)$
 
-### Model Multiplication of Whole Numbers
+### Modelar a Multiplicação de Números Inteiros
 
-There are many ways to model multiplication. Unlike in the previous sections where we used $\text{base-10}$ blocks, here we will use counters to help us understand the meaning of multiplication. A counter is any object that can be used for counting. We will use round blue counters.
+Existem muitas maneiras de modelar a multiplicação. Diferentemente das seções anteriores, em que usamos blocos de $\text{base-10}$, aqui usaremos fichas para nos ajudar a entender o significado da multiplicação. Uma ficha é qualquer objeto que pode ser usado para contar. Usaremos fichas redondas azuis.
 
-### Example 1.40
+### Exemplo 1.40
 
-Model: $3\  \times \ 8.$
+Modele: $3\  \times \ 8.$
 
-#### Solution
+#### Solução
 
-To model the product $3\  \times \ 8,$ we’ll start with a row of 8 counters.  
+Para modelar o produto $3\  \times \ 8,$ começaremos com uma fileira de 8 fichas.  
 
-The other factor is 3, so we’ll make 3 rows of 8 counters.  
+O outro fator é 3, então faremos 3 fileiras de 8 fichas.  
 
-Now we can count the result. There are 24 counters in all.
+Agora podemos contar o resultado. Há 24 fichas no total.
 
 $3\  \times \ 8 = 24$
 
-If you look at the counters sideways, you’ll see that we could have also made 8 rows of 3 counters. The product would have been the same. We’ll get back to this idea later.
+Se você olhar as fichas de lado, verá que também poderíamos ter feito 8 fileiras de 3 fichas. O produto teria sido o mesmo. Voltaremos a essa ideia mais adiante.
 
-### Try It 1.79
+### Tente 1.79
 
-Model each multiplication: $4\  \times \ 6.$
+Modele cada multiplicação: $4\  \times \ 6.$
 
-### Try It 1.80
+### Tente 1.80
 
-Model each multiplication: $5\  \times \ 7.$
+Modele cada multiplicação: $5\  \times \ 7.$
 
-### Multiply Whole Numbers
+### Multiplicar Números Inteiros
 
-In order to multiply without using models, you need to know all the one digit multiplication facts. Make sure you know them fluently before proceeding in this section.
+Para multiplicar sem usar modelos, você precisa conhecer todas as tabuadas de multiplicação de um dígito. Certifique-se de conhecê-las com fluência antes de prosseguir nesta seção.
 
-Table 1.4 shows the multiplication facts. Each box shows the product of the number down the left column and the number across the top row. If you are unsure about a product, model it. It is important that you memorize any number facts you do not already know so you will be ready to multiply larger numbers.
+A Tabela 1.4 mostra as tabuadas de multiplicação. Cada caixa mostra o produto do número da coluna da esquerda pelo número da linha superior. Se você não tiver certeza sobre um produto, modele-o. É importante memorizar quaisquer fatos numéricos que você ainda não saiba, para que esteja pronto para multiplicar números maiores.
 
 | ×   | 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   |
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -147,13 +147,13 @@ Table 1.4 shows the multiplication facts. Each box shows the product of the numb
 | 8   | 0   | 8   | 16  | 24  | 32  | 40  | 48  | 56  | 64  | 72  |
 | 9   | 0   | 9   | 18  | 27  | 36  | 45  | 54  | 63  | 72  | 81  |
 
-Table 1.4
+Tabela 1.4
 
-What happens when you multiply a number by zero? You can see that the product of any number and zero is zero. This is called the Multiplication Property of Zero.
+O que acontece quando você multiplica um número por zero? Você pode ver que o produto de qualquer número e zero é zero. Isso é chamado de Propriedade do Zero na Multiplicação.
 
-### Multiplication Property of Zero
+### Propriedade do Zero na Multiplicação
 
-The product of any number and 0 is 0.
+O produto de qualquer número e 0 é 0.
 
 $$
 \begin{matrix}
@@ -163,41 +163,41 @@ $$
 \end{matrix}
 $$
 
-### Example 1.41
+### Exemplo 1.41
 
-Multiply:
+Multiplique:
 
 1.  (a) $0 \cdot 11$
 2.  (b) $(42)0$
 
-#### Solution
+#### Solução
 
 |                                             |                |
 |---------------------------------------------|----------------|
 | (a)                                           | $0 \cdot 11$ |
-| The product of any number and zero is zero. | 0          |
+| O produto de qualquer número e zero é zero. | 0          |
 | (b)                                           | $(42)0$      |
-| Multiplying by zero results in zero.        | 0          |
+| Multiplicar por zero resulta em zero.        | 0          |
 
-### Try It 1.81
+### Tente 1.81
 
-Find each product:
+Encontre cada produto:
 
 1.  (a) $0 \cdot 19$
 2.  (b) $(39)0$
 
-### Try It 1.82
+### Tente 1.82
 
-Find each product:
+Encontre cada produto:
 
 1.  (a) $0 \cdot 24$
 2.  (b) $(57)0$
 
-What happens when you multiply a number by one? Multiplying a number by one does not change its value. We call this fact the Identity Property of Multiplication, and 1 is called the multiplicative identity.
+O que acontece quando você multiplica um número por um? Multiplicar um número por um não altera seu valor. Chamamos esse fato de Propriedade do Elemento Neutro da Multiplicação, e 1 é chamado de elemento neutro multiplicativo.
 
-### Identity Property of Multiplication
+### Propriedade do Elemento Neutro da Multiplicação
 
-The product of any number and 1 is the number.
+O produto de qualquer número e 1 é o próprio número.
 
 $$
 \begin{matrix}
@@ -206,39 +206,39 @@ $$
 \end{matrix}
 $$
 
-### Example 1.42
+### Exemplo 1.42
 
-Multiply:
+Multiplique:
 
 1.  (a) $(11)1$
 2.  (b) $1 \cdot 42$
 
-#### Solution
+#### Solução
 
 |                                                  |                |
 |--------------------------------------------------|----------------|
 | (a)                                                | $(11)1$      |
-| The product of any number and one is the number. | 11         |
+| O produto de qualquer número e um é o próprio número. | 11         |
 | (b)                                                | $1 \cdot 42$ |
-| Multiplying by one does not change the value.    | 42         |
+| Multiplicar por um não altera o valor.    | 42         |
 
-### Try It 1.83
+### Tente 1.83
 
-Find each product:
+Encontre cada produto:
 
 1.  (a) $(19)1$
 2.  (b) $1 \cdot 39$
 
-### Try It 1.84
+### Tente 1.84
 
-Find each product:
+Encontre cada produto:
 
 1.  (a)$(24)(1)$
 2.  (b) $1\  \times \ 57$
 
-Earlier in this chapter, we learned that the Commutative Property of Addition states that changing the order of addition does not change the sum. We saw that $8 + 9 = 17$ is the same as $9 + 8 = 17.$
+Anteriormente neste capítulo, aprendemos que a Propriedade Comutativa da Adição afirma que mudar a ordem da adição não altera a soma. Vimos que $8 + 9 = 17$ é o mesmo que $9 + 8 = 17.$
 
-Is this also true for multiplication? Let’s look at a few pairs of factors.
+Isso também é verdade para a multiplicação? Vejamos alguns pares de fatores.
 
 $$
 4 \cdot 7 = 28\qquad 7 \cdot 4 = 28
@@ -252,49 +252,49 @@ $$
 8 \cdot 9 = 72\qquad 9 \cdot 8 = 72
 $$
 
-When the order of the factors is reversed, the product does not change. This is called the Commutative Property of Multiplication.
+Quando a ordem dos fatores é invertida, o produto não muda. Isso é chamado de Propriedade Comutativa da Multiplicação.
 
-### Commutative Property of Multiplication
+### Propriedade Comutativa da Multiplicação
 
-Changing the order of the factors does not change their product.
+Mudar a ordem dos fatores não altera o produto.
 
 $$
 a \cdot b = b \cdot a
 $$
 
-### Example 1.43
+### Exemplo 1.43
 
-Multiply:
+Multiplique:
 
 1.  (a) $8 \cdot 7$
 2.  (b) $7 \cdot 8$
 
-#### Solution
+#### Solução
 
 |           |               |
 |-----------|---------------|
 | (a)         | $8 \cdot 7$ |
-| Multiply. | 56        |
+| Multiplique. | 56        |
 | (b)         | $7 \cdot 8$ |
-| Multiply. | 56        |
+| Multiplique. | 56        |
 
-Changing the order of the factors does not change the product.
+Mudar a ordem dos fatores não altera o produto.
 
-### Try It 1.85
+### Tente 1.85
 
-Multiply:
+Multiplique:
 
 1.  (a) $9 \cdot 6$
 2.  (b) $6 \cdot 9$
 
-### Try It 1.86
+### Tente 1.86
 
-Multiply:
+Multiplique:
 
 1.  (a) $8 \cdot 6$
 2.  (b) $6 \cdot 8$
 
-To multiply numbers with more than one digit, it is usually easier to write the numbers vertically in columns just as we did for addition and subtraction.
+Para multiplicar números com mais de um dígito, geralmente é mais fácil escrever os números verticalmente em colunas, assim como fizemos para a adição e a subtração.
 
 $$
 \begin{array}{r}
@@ -303,25 +303,25 @@ $$
 \end{array}
 $$
 
-We start by multiplying 3 by 7.
+Começamos multiplicando 3 por 7.
 
 $$
 3\  \times \ 7 = 21
 $$
 
-We write the 1 in the ones place of the product. We carry the 2 tens by writing 2 above the tens place.
+Escrevemos o 1 na casa das unidades do produto. Transportamos as 2 dezenas escrevendo 2 acima da casa das dezenas.
 
-Then we multiply the 3 by the 2, and add the 2 above the tens place to the product. So $3\  \times \ 2 = 6,$ and $6 + 2 = 8.$ Write the 8 in the tens place of the product.
+Em seguida, multiplicamos o 3 pelo 2 e somamos o 2 acima da casa das dezenas ao produto. Então $3\  \times \ 2 = 6,$ e $6 + 2 = 8.$ Escrevemos o 8 na casa das dezenas do produto.
 
-The product is 81.
+O produto é 81.
 
-When we multiply two numbers with a different number of digits, it’s usually easier to write the smaller number on the bottom. You could write it the other way, too, but this way is easier to work with.
+Quando multiplicamos dois números com uma quantidade diferente de dígitos, geralmente é mais fácil escrever o número menor embaixo. Você também poderia escrever ao contrário, mas dessa forma é mais fácil de trabalhar.
 
-### Example 1.44
+### Exemplo 1.44
 
-Multiply: $15 \cdot 4.$
+Multiplique: $15 \cdot 4.$
 
-#### Solution
+#### Solução
 
 <table class="unnumbered unstyled" data-id="eip-id1168287565780" data-label="" data-summary="a" role="presentation">
 <colgroup>
@@ -330,18 +330,18 @@ Multiply: $15 \cdot 4.$
 </colgroup>
 <tbody>
 <tr>
-<td>Write the numbers so the digits 5 and 4 line up vertically.</td>
+<td>Escreva os números de modo que os dígitos 5 e 4 fiquem alinhados verticalmente.</td>
 <td>$$\begin{array}{r}
 {15} \\
 \underset{\text{\_\_\_\_\_}}{\times\; 4}
 \end{array}$$</td>
 </tr>
 <tr>
-<td>Multiply 4 by the digit in the ones place of 15. $4 ⋅ 5 = 20.$</td>
+<td>Multiplique 4 pelo dígito na casa das unidades de 15. $4 ⋅ 5 = 20.$</td>
 <td></td>
 </tr>
 <tr>
-<td>Write 0 in the ones place of the product and carry the 2 tens.</td>
+<td>Escreva 0 na casa das unidades do produto e transporte as 2 dezenas.</td>
 <td>$$\begin{array}{r}
 {\overset{2}{1}5} \\
 \underset{\text{\_\_\_\_\_}}{\times\; 4} \\
@@ -349,12 +349,12 @@ Multiply: $15 \cdot 4.$
 \end{array}$$</td>
 </tr>
 <tr>
-<td>Multiply 4 by the digit in the tens place of 15. $4 ⋅ 1 = 4$.<br />
-Add the 2 tens we carried. $4 + 2 = 6$.</td>
+<td>Multiplique 4 pelo dígito na casa das dezenas de 15. $4 ⋅ 1 = 4$.<br />
+Some as 2 dezenas que transportamos. $4 + 2 = 6$.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write the 6 in the tens place of the product.</td>
+<td>Escreva o 6 na casa das dezenas do produto.</td>
 <td>$$\begin{array}{r}
 {\overset{2}{1}5} \\
 \underset{\text{\_\_\_\_\_}}{\times\; 4} \\
@@ -364,19 +364,19 @@ Add the 2 tens we carried. $4 + 2 = 6$.</td>
 </tbody>
 </table>
 
-### Try It 1.87
+### Tente 1.87
 
-Multiply: $64 \cdot 8.$
+Multiplique: $64 \cdot 8.$
 
-### Try It 1.88
+### Tente 1.88
 
-Multiply: $57 \cdot 6.$
+Multiplique: $57 \cdot 6.$
 
-### Example 1.45
+### Exemplo 1.45
 
-Multiply: $286 \cdot 5.$
+Multiplique: $286 \cdot 5.$
 
-#### Solution
+#### Solução
 
 <table class="unnumbered unstyled" data-id="eip-id1168288632671" data-label="" data-summary="a" role="presentation">
 <colgroup>
@@ -385,18 +385,18 @@ Multiply: $286 \cdot 5.$
 </colgroup>
 <tbody>
 <tr>
-<td>Write the numbers so the digits 5 and 6 line up vertically.</td>
+<td>Escreva os números de modo que os dígitos 5 e 6 fiquem alinhados verticalmente.</td>
 <td>$$\begin{array}{r}
 {286} \\
 \underset{\text{\_\_\_\_\_}}{\times\; 5}
 \end{array}$$</td>
 </tr>
 <tr>
-<td>Multiply 5 by the digit in the ones place of 286. $5 ⋅ 6 = 30.$</td>
+<td>Multiplique 5 pelo dígito na casa das unidades de 286. $5 ⋅ 6 = 30.$</td>
 <td></td>
 </tr>
 <tr>
-<td>Write the 0 in the ones place of the product and carry the 3 to the tens place.Multiply 5 by the digit in the tens place of 286. $5 ⋅ 8 = 40$.</td>
+<td>Escreva o 0 na casa das unidades do produto e transporte o 3 para a casa das dezenas. Multiplique 5 pelo dígito na casa das dezenas de 286. $5 ⋅ 8 = 40$.</td>
 <td>$$\begin{array}{r}
  \\
 {2\overset{3}{8}6} \\
@@ -405,8 +405,8 @@ Multiply: $286 \cdot 5.$
 \end{array}$$</td>
 </tr>
 <tr>
-<td>Add the 3 tens we carried to get $40 + 3 = 43$.<br />
-Write the 3 in the tens place of the product and carry the 4 to the hundreds place.</td>
+<td>Some as 3 dezenas que transportamos para obter $40 + 3 = 43$.<br />
+Escreva o 3 na casa das dezenas do produto e transporte o 4 para a casa das centenas.</td>
 <td>$$\begin{array}{r}
 {\overset{4}{2}\overset{3}{8}6} \\
 \underset{\text{\_\_\_\_\_}}{\times\; 5} \\
@@ -414,76 +414,76 @@ Write the 3 in the tens place of the product and carry the 4 to the hundreds pla
 \end{array}$$</td>
 </tr>
 <tr>
-<td>Multiply 5 by the digit in the hundreds place of 286. $5 ⋅ 2 = 10.$<br />
-Add the 4 hundreds we carried to get $10 + 4 = 14.$<br />
-Write the 4 in the hundreds place of the product and the 1 to the thousands place.</td>
+<td>Multiplique 5 pelo dígito na casa das centenas de 286. $5 ⋅ 2 = 10.$<br />
+Some as 4 centenas que transportamos para obter $10 + 4 = 14.$<br />
+Escreva o 4 na casa das centenas do produto e o 1 na casa dos milhares.</td>
 <td>$$\begin{array}{r}
 {\overset{4}{2}\overset{3}{8}6} \\
 \underset{\text{\_\_\_\_\_}}{\times\; 5} \\
-{1,430\ }
+{1.430\ }
 \end{array}$$</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 1.89
+### Tente 1.89
 
-Multiply: $347 \cdot 5.$
+Multiplique: $347 \cdot 5.$
 
-### Try It 1.90
+### Tente 1.90
 
-Multiply: $462 \cdot 7.$
+Multiplique: $462 \cdot 7.$
 
-When we multiply by a number with two or more digits, we multiply by each of the digits separately, working from right to left. Each separate product of the digits is called a partial product. When we write partial products, we must make sure to line up the place values.
+Quando multiplicamos por um número com dois ou mais dígitos, multiplicamos por cada um dos dígitos separadamente, trabalhando da direita para a esquerda. Cada produto separado dos dígitos é chamado de produto parcial. Quando escrevemos produtos parciais, devemos garantir o alinhamento dos valores posicionais.
 
-### How To
+### Como Fazer
 
-#### Multiply two whole numbers to find the product.
+#### Multiplicar dois números inteiros para encontrar o produto.
 
-1.  Step 1. Write the numbers so each place value lines up vertically.
-2.  Step 2. Multiply the digits in each place value.
-    - Work from right to left, starting with the ones place in the bottom number.
-      - Multiply the bottom number by the ones digit in the top number, then by the tens digit, and so on.
-      - If a product in a place value is more than 9, carry to the next place value.
-      - Write the partial products, lining up the digits in the place values with the numbers above.
-    - Repeat for the tens place in the bottom number, the hundreds place, and so on.
-    - Insert a zero as a placeholder with each additional partial product.
-3.  Step 3. Add the partial products.
+1.  Passo 1. Escreva os números de modo que cada valor posicional fique alinhado verticalmente.
+2.  Passo 2. Multiplique os dígitos em cada valor posicional.
+    - Trabalhe da direita para a esquerda, começando pela casa das unidades no número de baixo.
+      - Multiplique o número de baixo pelo dígito das unidades no número de cima, depois pelo dígito das dezenas, e assim por diante.
+      - Se um produto em um valor posicional for maior que 9, transporte para o próximo valor posicional.
+      - Escreva os produtos parciais, alinhando os dígitos nos valores posicionais com os números acima.
+    - Repita para a casa das dezenas no número de baixo, a casa das centenas, e assim por diante.
+    - Insira um zero como marcador de posição a cada produto parcial adicional.
+3.  Passo 3. Some os produtos parciais.
 
-### Example 1.46
+### Exemplo 1.46
 
-Multiply: $62{(87)}.$
+Multiplique: $62{(87)}.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| Write the numbers so each place lines up vertically. |  |
-| Start by multiplying 7 by 62. Multiply 7 by the digit in the ones place of 62. $7 \cdot 2 = 14.$ Write the 4 in the ones place of the product and carry the 1 to the tens place. |  |
-| Multiply 7 by the digit in the tens place of 62. $7 \cdot 6 = 42.$ Add the 1 ten we carried. $42 + 1 = 43$. Write the 3 in the tens place of the product and the 4 in the hundreds place. |  |
-| The first partial product is 434. |  |
-| Now, write a 0 under the 4 in the ones place of the next partial product as a placeholder since we now multiply the digit in the tens place of 87 by 62. Multiply 8 by the digit in the ones place of 62. $8 \cdot 2 = 16.$ Write the 6 in the next place of the product, which is the tens place. Carry the 1 to the tens place. |  |
-| Multiply 8 by 6, the digit in the tens place of 62, then add the 1 ten we carried to get 49. Write the 9 in the hundreds place of the product and the 4 in the thousands place. |  |
-| The second partial product is 4960. Add the partial products. |  |
+| Escreva os números de modo que cada casa fique alinhada verticalmente. |  |
+| Comece multiplicando 7 por 62. Multiplique 7 pelo dígito na casa das unidades de 62. $7 \cdot 2 = 14.$ Escreva o 4 na casa das unidades do produto e transporte o 1 para a casa das dezenas. |  |
+| Multiplique 7 pelo dígito na casa das dezenas de 62. $7 \cdot 6 = 42.$ Some a 1 dezena que transportamos. $42 + 1 = 43$. Escreva o 3 na casa das dezenas do produto e o 4 na casa das centenas. |  |
+| O primeiro produto parcial é 434. |  |
+| Agora, escreva um 0 sob o 4 na casa das unidades do próximo produto parcial como marcador de posição, já que agora multiplicamos o dígito na casa das dezenas de 87 por 62. Multiplique 8 pelo dígito na casa das unidades de 62. $8 \cdot 2 = 16.$ Escreva o 6 na próxima casa do produto, que é a casa das dezenas. Transporte o 1 para a casa das dezenas. |  |
+| Multiplique 8 por 6, o dígito na casa das dezenas de 62, depois some a 1 dezena que transportamos para obter 49. Escreva o 9 na casa das centenas do produto e o 4 na casa dos milhares. |  |
+| O segundo produto parcial é 4.960. Some os produtos parciais. |  |
 
-The product is 5,394.
+O produto é 5.394.
 
-### Try It 1.91
+### Tente 1.91
 
-Multiply: $43(78).$
+Multiplique: $43(78).$
 
-### Try It 1.92
+### Tente 1.92
 
-Multiply: $64(59).$
+Multiplique: $64(59).$
 
-### Example 1.47
+### Exemplo 1.47
 
-Multiply:
+Multiplique:
 
 1.  (a) $47 \cdot 10$
 2.  (b) $47 \cdot 100.$
 
-#### Solution
+#### Solução
 
 |                    |                                                 |
 |--------------------|-------------------------------------------------|
@@ -502,54 +502,54 @@ Multiply:
                       000 \\                                           
                       {4700}                                           
                       \end{array}} \\                                  
-                      {4,700\ }                                        
+                      {4.700\ }                                        
                       \end{array}\$                                    |
 
-When we multiplied 47 times 10, the product was 470. Notice that 10 has one zero, and we put one zero after 47 to get the product. When we multiplied 47 times 100, the product was 4,700. Notice that 100 has two zeros and we put two zeros after 47 to get the product.
+Quando multiplicamos 47 por 10, o produto foi 470. Observe que 10 tem um zero, e colocamos um zero após 47 para obter o produto. Quando multiplicamos 47 por 100, o produto foi 4.700. Observe que 100 tem dois zeros e colocamos dois zeros após 47 para obter o produto.
 
-Do you see the pattern? If we multiplied 47 times 10,000, which has four zeros, we would put four zeros after 47 to get the product 470,000.
+Você percebe o padrão? Se multiplicássemos 47 por 10.000, que tem quatro zeros, colocaríamos quatro zeros após 47 para obter o produto 470.000.
 
-### Try It 1.93
+### Tente 1.93
 
-Multiply:
+Multiplique:
 
 1.  (a) $54 \cdot 10$
 2.  (b) $54 \cdot 100.$
 
-### Try It 1.94
+### Tente 1.94
 
-Multiply:
+Multiplique:
 
 1.  (a) $75 \cdot 10$
 2.  (b) $75 \cdot 100.$
 
-### Example 1.48
+### Exemplo 1.48
 
-Multiply: $(354)(438).$
+Multiplique: $(354)(438).$
 
-#### Solution
+#### Solução
 
-There are three digits in the factors so there will be 3 partial products. We do not have to write the 0 as a placeholder as long as we write each partial product in the correct place.  
+Há três dígitos nos fatores, então haverá 3 produtos parciais. Não precisamos escrever o 0 como marcador de posição, desde que escrevamos cada produto parcial na casa correta.  
 
-### Try It 1.95
+### Tente 1.95
 
-Multiply: $(265)(483).$
+Multiplique: $(265)(483).$
 
-### Try It 1.96
+### Tente 1.96
 
-Multiply: $(823)(794).$
+Multiplique: $(823)(794).$
 
-### Example 1.49
+### Exemplo 1.49
 
-Multiply: $(896)201.$
+Multiplique: $(896)201.$
 
-#### Solution
+#### Solução
 
-There should be 3 partial products. The second partial product will be the result of multiplying 896 by 0.  
+Deve haver 3 produtos parciais. O segundo produto parcial será o resultado da multiplicação de 896 por 0.  
 
-Notice that the second partial product of all zeros doesn’t really affect the result. We can place a zero as a placeholder in the tens place and then proceed directly to multiplying by the 2 in the hundreds place, as shown.
+Observe que o segundo produto parcial de todos os zeros não afeta realmente o resultado. Podemos colocar um zero como marcador de posição na casa das dezenas e então prosseguir diretamente para a multiplicação pelo 2 na casa das centenas, como mostrado.
 
-Multiply by 10, but insert only one zero as a placeholder in the tens place. Multiply by 200, putting the 2 from the 12. $2 \cdot 6 = 12$ in the hundreds place.
+Multiplique por 10, mas insira apenas um zero como marcador de posição na casa das dezenas. Multiplique por 200, colocando o 2 do 12. $2 \cdot 6 = 12$ na casa das centenas.
 
 $$
 \begin{array}{r}
@@ -559,29 +559,29 @@ $$
 {\underset{\text{\_\_\_\_\_}}{\times 201}\;} \\
 {896} \\
 {\underset{\text{\_\_\_\_\_\_\_\_\_\_}}{17920}\;} \\
-{180,096}
+{180.096}
 \end{array}
 $$
 
-### Try It 1.97
+### Tente 1.97
 
-Multiply: $(718)509.$
+Multiplique: $(718)509.$
 
-### Try It 1.98
+### Tente 1.98
 
-Multiply: $(627)804.$
+Multiplique: $(627)804.$
 
-When there are three or more factors, we multiply the first two and then multiply their product by the next factor. For example:
+Quando há três ou mais fatores, multiplicamos os dois primeiros e depois multiplicamos o produto deles pelo próximo fator. Por exemplo:
 
 |                               |                       |
 |-------------------------------|-----------------------|
-| to multiply                   | $8 \cdot 3 \cdot 2$ |
-| first multiply $8 \cdot 3$  | $24 \cdot 2$        |
-| then multiply $24 \cdot 2$. | 48                |
+| para multiplicar                   | $8 \cdot 3 \cdot 2$ |
+| primeiro multiplique $8 \cdot 3$  | $24 \cdot 2$        |
+| depois multiplique $24 \cdot 2$. | 48                |
 
-### Translate Word Phrases to Math Notation
+### Traduzir Frases em Palavras para Notação Matemática
 
-Earlier in this section, we translated math notation into words. Now we’ll reverse the process and translate word phrases into math notation. Some of the words that indicate multiplication are given in Table 1.5.
+Anteriormente nesta seção, traduzimos notação matemática para palavras. Agora faremos o processo inverso e traduziremos frases em palavras para notação matemática. Algumas das palavras que indicam multiplicação são dadas na Tabela 1.5.
 
 <table data-id="fs-id1971628" data-summary="A table with 4 columns and 3 rows. The first column is labeled “operation” and has the value “multiplication”, which spans all rows. The second column is labeled “word phrase” and has the values “times; product; and twice”. The third column is labeled “example” and has the values “3 times 8; the product of 3 and 8; twice 4”. The fourth column is labeled “expression” and has the values “3 times 8 (with 3 notations); 3 times 8 (in parentheses notation); and 2 times 4 (in dot notation)”.">
 <colgroup>
@@ -592,184 +592,184 @@ Earlier in this section, we translated math notation into words. Now we’ll rev
 </colgroup>
 <thead>
 <tr data-valign="top">
-<th data-align="left" scope="col">Operation</th>
-<th data-align="left" scope="col">Word Phrase</th>
-<th data-align="left" scope="col">Example</th>
-<th data-align="left" scope="col">Expression</th>
+<th data-align="left" scope="col">Operação</th>
+<th data-align="left" scope="col">Frase em Palavras</th>
+<th data-align="left" scope="col">Exemplo</th>
+<th data-align="left" scope="col">Expressão</th>
 </tr>
 </thead>
 <tbody>
 <tr data-valign="top">
-<td data-align="left" data-valign="top">Multiplication</td>
-<td data-align="left" data-valign="top">times<br />
-product<br />
-twice</td>
-<td data-align="left" data-valign="top">3 times 8<br />
-the product of 3 and 8<br />
-twice 4</td>
+<td data-align="left" data-valign="top">Multiplicação</td>
+<td data-align="left" data-valign="top">vezes<br />
+produto<br />
+o dobro de</td>
+<td data-align="left" data-valign="top">3 vezes 8<br />
+o produto de 3 e 8<br />
+o dobro de 4</td>
 <td data-align="left" data-valign="top">$3 \times 8, 3 ⋅ 8, (3)(8),$<br />
-$(3)8, or 3(8)$<br />
+$(3)8, ou 3(8)$<br />
 $2 ⋅ 4$</td>
 </tr>
 </tbody>
 </table>
 
-Table 1.5
+Tabela 1.5
 
-### Example 1.50
+### Exemplo 1.50
 
-Translate and simplify: the product of 12 and 27.
+Traduza e simplifique: o produto de 12 e 27.
 
-#### Solution
+#### Solução
 
-The word *product* tells us to multiply. The words *of* 12 *and* 27 tell us the two factors.
-
-|            |                          |
-|------------|--------------------------|
-|            | the product of 12 and 27 |
-| Translate. | $12 \cdot 27$          |
-| Multiply.  | 324                  |
-
-### Try It 1.99
-
-Translate and simplify the product of 13 and 28.
-
-### Try It 1.100
-
-Translate and simplify the product of 47 and 14.
-
-### Example 1.51
-
-Translate and simplify: twice two hundred eleven.
-
-#### Solution
-
-The word *twice* tells us to multiply by 2.
+A palavra *produto* nos diz para multiplicar. As palavras *de* 12 *e* 27 nos dizem os dois fatores.
 
 |            |                          |
 |------------|--------------------------|
-|            | twice two hundred eleven |
-| Translate. | 2(211)                   |
-| Multiply.  | 422                      |
+|            | o produto de 12 e 27 |
+| Traduza. | $12 \cdot 27$          |
+| Multiplique.  | 324                  |
 
-### Try It 1.101
+### Tente 1.99
 
-Translate and simplify: twice one hundred sixty-seven.
+Traduza e simplifique o produto de 13 e 28.
 
-### Try It 1.102
+### Tente 1.100
 
-Translate and simplify: twice two hundred fifty-eight.
+Traduza e simplifique o produto de 47 e 14.
 
-### Multiply Whole Numbers in Applications
+### Exemplo 1.51
 
-We will use the same strategy we used previously to solve applications of multiplication. First, we need to determine what we are looking for. Then we write a phrase that gives the information to find it. We then translate the phrase into math notation and simplify to get the answer. Finally, we write a sentence to answer the question.
+Traduza e simplifique: o dobro de duzentos e onze.
 
-### Example 1.52
+#### Solução
 
-Humberto bought 4 sheets of stamps. Each sheet had 20 stamps. How many stamps did Humberto buy?
+A palavra *dobro* nos diz para multiplicar por 2.
 
-#### Solution
+|            |                          |
+|------------|--------------------------|
+|            | o dobro de duzentos e onze |
+| Traduza. | 2(211)                   |
+| Multiplique.  | 422                      |
 
-We are asked to find the total number of stamps.
+### Tente 1.101
+
+Traduza e simplifique: o dobro de cento e sessenta e sete.
+
+### Tente 1.102
+
+Traduza e simplifique: o dobro de duzentos e cinquenta e oito.
+
+### Multiplicar Números Inteiros em Aplicações
+
+Usaremos a mesma estratégia que usamos anteriormente para resolver aplicações de multiplicação. Primeiro, precisamos determinar o que estamos procurando. Depois escrevemos uma frase que fornece a informação para encontrá-lo. Em seguida, traduzimos a frase para notação matemática e simplificamos para obter a resposta. Por fim, escrevemos uma frase para responder à pergunta.
+
+### Exemplo 1.52
+
+Humberto comprou 4 folhas de selos. Cada folha tinha 20 selos. Quantos selos Humberto comprou?
+
+#### Solução
+
+Pede-se para encontrar o número total de selos.
 
 |                                          |                            |
 |------------------------------------------|----------------------------|
-| Write a phrase for the total.            | the product of 4 and 20    |
-| Translate to math notation.              | $4 \cdot 20$             |
-| Multiply.                                |                            |
-| Write a sentence to answer the question. | Humberto bought 80 stamps. |
+| Escreva uma frase para o total.            | o produto de 4 e 20    |
+| Traduza para notação matemática.              | $4 \cdot 20$             |
+| Multiplique.                                |                            |
+| Escreva uma frase para responder à pergunta. | Humberto comprou 80 selos. |
 
-### Try It 1.103
+### Tente 1.103
 
-Valia donated water for the snack bar at her son’s baseball game. She brought 6 cases of water bottles. Each case had 24 water bottles. How many water bottles did Valia donate?
+Valia doou água para o bar de lanches no jogo de beisebol de seu filho. Ela trouxe 6 caixas de garrafas de água. Cada caixa tinha 24 garrafas de água. Quantas garrafas de água Valia doou?
 
-### Try It 1.104
+### Tente 1.104
 
-Vanessa brought 8 packs of hot dogs to a family reunion. Each pack has 10 hot dogs. How many hot dogs did Vanessa bring?
+Vanessa trouxe 8 pacotes de cachorro-quente para uma reunião de família. Cada pacote tem 10 cachorros-quentes. Quantos cachorros-quentes Vanessa trouxe?
 
-### Example 1.53
+### Exemplo 1.53
 
-When Rena cooks rice, she uses twice as much water as rice. How much water does she need to cook 4 cups of rice?
+Quando Rena cozinha arroz, ela usa o dobro de água em relação ao arroz. Quanta água ela precisa para cozinhar 4 xícaras de arroz?
 
-#### Solution
+#### Solução
 
-We are asked to find how much water Rena needs.
-
-|  |  |
-|----|----|
-| Write as a phrase. | twice as much as 4 cups |
-| Translate to math notation. | $2 \cdot 4$ |
-| Multiply to simplify. | 8 |
-| Write a sentence to answer the question. | Rena needs 8 cups of water for cups of rice. |
-
-### Try It 1.105
-
-Erin is planning her flower garden. She wants to plant twice as many dahlias as sunflowers. If she plants 14 sunflowers, how many dahlias does she need?
-
-### Try It 1.106
-
-A college choir has twice as many women as men. There are 18 men in the choir. How many women are in the choir?
-
-### Example 1.54
-
-Van is planning to build a patio. He will have 8 rows of tiles, with 14 tiles in each row. How many tiles does he need for the patio?
-
-#### Solution
-
-We are asked to find the total number of tiles.
+Pede-se para encontrar quanta água Rena precisa.
 
 |  |  |
 |----|----|
-| Write a phrase. | the product of 8 and 14 |
-| Translate to math notation. | $8 \cdot 14$ |
-| Multiply to simplify. | \$\begin{matrix}
+| Escreva como uma frase. | o dobro de 4 xícaras |
+| Traduza para notação matemática. | $2 \cdot 4$ |
+| Multiplique para simplificar. | 8 |
+| Escreva uma frase para responder à pergunta. | Rena precisa de 8 xícaras de água para xícaras de arroz. |
+
+### Tente 1.105
+
+Erin está planejando seu jardim de flores. Ela quer plantar o dobro de dálias em relação a girassóis. Se ela plantar 14 girassóis, quantas dálias ela precisa?
+
+### Tente 1.106
+
+Um coral universitário tem o dobro de mulheres em relação a homens. Há 18 homens no coral. Quantas mulheres há no coral?
+
+### Exemplo 1.54
+
+Van está planejando construir um pátio. Ele terá 8 fileiras de ladrilhos, com 14 ladrilhos em cada fileira. Quantos ladrilhos ele precisa para o pátio?
+
+#### Solução
+
+Pede-se para encontrar o número total de ladrilhos.
+
+|  |  |
+|----|----|
+| Escreva uma frase. | o produto de 8 e 14 |
+| Traduza para notação matemática. | $8 \cdot 14$ |
+| Multiplique para simplificar. | \$\begin{matrix}
 \qquad \\
 {\overset{3}{1}4} \\
 {\underset{\text{\_\_\_}}{\times 8}} \\
 112
 \end{matrix}\$ |
-| Write a sentence to answer the question. | Van needs 112 tiles for his patio. |
+| Escreva uma frase para responder à pergunta. | Van precisa de 112 ladrilhos para seu pátio. |
 
-### Try It 1.107
+### Tente 1.107
 
-Jane is tiling her living room floor. She will need 16 rows of tile, with 20 tiles in each row. How many tiles does she need for the living room floor?
+Jane está ladrilhando o piso de sua sala de estar. Ela precisará de 16 fileiras de ladrilhos, com 20 ladrilhos em cada fileira. Quantos ladrilhos ela precisa para o piso da sala de estar?
 
-### Try It 1.108
+### Tente 1.108
 
-Yousef is putting shingles on his garage roof. He will need 24 rows of shingles, with 45 shingles in each row. How many shingles does he need for the garage roof?
+Yousef está colocando telhas no telhado de sua garagem. Ele precisará de 24 fileiras de telhas, com 45 telhas em cada fileira. Quantas telhas ele precisa para o telhado da garagem?
 
-If we want to know the size of a wall that needs to be painted or a floor that needs to be carpeted, we will need to find its area. The area is a measure of the amount of surface that is covered by the shape. Area is measured in square units. We often use square inches, square feet, square centimeters, or square miles to measure area. A square centimeter is a square that is one centimeter (cm.) on a side. A square inch is a square that is one inch on each side, and so on.
+Se quisermos saber o tamanho de uma parede que precisa ser pintada ou de um piso que precisa ser revestido com carpete, precisaremos encontrar sua área. A área é uma medida da quantidade de superfície coberta pela forma. A área é medida em unidades quadradas. Frequentemente usamos centímetros quadrados, metros quadrados ou quilômetros quadrados para medir a área. Um centímetro quadrado é um quadrado que tem um centímetro (cm) de lado. Um metro quadrado é um quadrado que tem um metro de cada lado, e assim por diante.
 
-For a rectangular figure, the area is the product of the length and the width. Figure 1.12 shows a rectangular rug with a length of 2 feet and a width of 3 feet. Each square is 1 foot wide by 1 foot long, or 1 square foot. The rug is made of 6 squares. The area of the rug is 6 square feet.
+Para uma figura retangular, a área é o produto do comprimento pela largura. A Figura 1.12 mostra um tapete retangular com comprimento de 2 metros e largura de 3 metros. Cada quadrado tem 1 metro de largura por 1 metro de comprimento, ou 1 metro quadrado. O tapete é feito de 6 quadrados. A área do tapete é 6 metros quadrados.
 
-![The area of a rectangle is the product of its length and its width, or 6 square feet.](/diagrams/arithmetic/rectangle-area.svg)
+![A área de um retângulo é o produto de seu comprimento e sua largura, ou 6 metros quadrados.](/diagrams/arithmetic/rectangle-area.svg)
 
-*Figure 1.12 The area of a rectangle is the product of its length and its width, or 6 square feet.*
+*Figura 1.12 A área de um retângulo é o produto de seu comprimento e sua largura, ou 6 metros quadrados.*
 
-### Example 1.55
+### Exemplo 1.55
 
-Jen’s kitchen ceiling is a rectangle that measures 9 feet long by 12 feet wide. What is the area of Jen’s kitchen ceiling?
+O teto da cozinha de Jen é um retângulo que mede 9 metros de comprimento por 12 metros de largura. Qual é a área do teto da cozinha de Jen?
 
-#### Solution
+#### Solução
 
-We are asked to find the area of the kitchen ceiling.
+Pede-se para encontrar a área do teto da cozinha.
 
 |  |  |
 |----|----|
-| Write a phrase for the area. | the product of 9 and 12 |
-| Translate to math notation. | $9 \cdot 12$ |
-| Multiply. | \$\begin{matrix}
+| Escreva uma frase para a área. | o produto de 9 e 12 |
+| Traduza para notação matemática. | $9 \cdot 12$ |
+| Multiplique. | \$\begin{matrix}
 \qquad \\
 {\overset{1}{1}2} \\
 {\underset{\text{\_\_\_}}{\times 9}} \\
 108
 \end{matrix}\$ |
-| Answer with a sentence. | The area of Jen's kitchen ceiling is 108 square feet. |
+| Responda com uma frase. | A área do teto da cozinha de Jen é 108 metros quadrados. |
 
-### Try It 1.109
+### Tente 1.109
 
-Zoila bought a rectangular rug. The rug is 8 feet long by 5 feet wide. What is the area of the rug?
+Zoila comprou um tapete retangular. O tapete tem 8 metros de comprimento por 5 metros de largura. Qual é a área do tapete?
 
-### Try It 1.110
+### Tente 1.110
 
-Rene’s driveway is a rectangle 45 feet long by 20 feet wide. What is the area of the driveway?
+A entrada da garagem de Rene é um retângulo de 45 metros de comprimento por 20 metros de largura. Qual é a área da entrada da garagem?

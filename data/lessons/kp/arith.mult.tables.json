@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use multiplication notation",
-    "section": "Use Multiplication Notation",
+    "label": "Usar a notação de multiplicação",
+    "section": "Usar a Notação de Multiplicação",
     "subgoals": [
-      "Recognize the factors in a fact",
-      "Say the fact aloud",
-      "Relate 2 × 3 to 3 × 2"
+      "Reconhecer os fatores em um fato",
+      "Dizer o fato em voz alta",
+      "Relacionar 2 × 3 a 3 × 2"
     ]
   },
   {
-    "label": "Model multiplication",
-    "section": "Model Multiplication of Whole Numbers",
+    "label": "Modelar a multiplicação",
+    "section": "Modelar a Multiplicação de Números Inteiros",
     "subgoals": [
-      "Build the array for the fact",
-      "Count in groups",
-      "State the product"
+      "Construir o arranjo para o fato",
+      "Contar em grupos",
+      "Indicar o produto"
     ]
   },
   {
-    "label": "Multiply whole numbers",
-    "section": "Multiply Whole Numbers",
+    "label": "Multiplicar números inteiros",
+    "section": "Multiplicar Números Inteiros",
     "subgoals": [
-      "Recall the 1–12 table fact",
-      "Practice for speed and accuracy",
-      "Use the table to estimate"
+      "Recordar o fato da tabuada de 1 a 12",
+      "Praticar para ganhar velocidade e precisão",
+      "Usar a tabuada para estimar"
     ]
   }
 ]

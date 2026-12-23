@@ -1,25 +1,25 @@
-# Power of a quotient
+# Potência de um quociente
 
-A fraction raised to a power applies that power to the numerator and to the denominator. The rule is \((x/y)^n = x^n / y^n\), provided \(y\) is not zero.
+Uma fração elevada a uma potência aplica essa potência ao numerador e ao denominador. A regra é \((x/y)^n = x^n / y^n\), desde que \(y\) não seja zero.
 
-## Raise numerator and denominator
+## Elevar numerador e denominador
 
-For \((x/3)^2\), the base is the quotient \(x/3\). Squaring it means
+Para \((x/3)^2\), a base é o quociente \(x/3\). Elevá-lo ao quadrado significa
 
 \[
 \left(\frac{x}{3}\right)^2 = \frac{x^2}{3^2} = \frac{x^2}{9}.
 \]
 
-The numerator and denominator are treated separately. The exponent does not apply to the fraction as a single number in some other way.
+O numerador e o denominador são tratados separadamente. O expoente não se aplica à fração como um único número de alguma outra forma.
 
-## Keep the fraction
+## Manter a fração
 
-The denominator is a number, so evaluate its power. \(3^2 = 9\), and the result stays a fraction: \(x^2/9\). Do not move the 9 into the numerator.
+O denominador é um número, então calcule sua potência. \(3^2 = 9\), e o resultado continua sendo uma fração: \(x^2/9\). Não mova o 9 para o numerador.
 
-For \((x/4)^3\), cube the numerator and the denominator: \(x^3/64\). The denominator grows quickly because it is raised to the same power as the numerator.
+Para \((x/4)^3\), eleve o numerador e o denominador ao cubo: \(x^3/64\). O denominador cresce rapidamente porque é elevado à mesma potência que o numerador.
 
-## Check the denominator
+## Verificar o denominador
 
-The denominator must not be zero. In \((x/3)^2\), the original fraction already excludes values that make the denominator zero. Here the denominator is the constant 3, so the expression is defined for every \(x\).
+O denominador não pode ser zero. Em \((x/3)^2\), a fração original já exclui valores que tornam o denominador zero. Aqui o denominador é a constante 3, então a expressão está definida para todo \(x\).
 
-Check with \(x = 6\). The original is \((6/3)^2 = 2^2 = 4\), and the simplified form is \(36/9 = 4\). Agreement confirms that both parts were raised to the power.
+Verifique com \(x = 6\). A original é \((6/3)^2 = 2^2 = 4\), e a forma simplificada é \(36/9 = 4\). A concordância confirma que ambas as partes foram elevadas à potência.

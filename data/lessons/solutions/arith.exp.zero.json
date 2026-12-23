@@ -1,16 +1,16 @@
 {
   "concept": "arith.exp.zero",
-  "setup": "This is about the zeroth power of [[base]].",
+  "setup": "Isto é sobre a potência de expoente zero de [[base]].",
   "steps": [
     {
       "fact": "which",
       "optional": true,
-      "say": "In the expression, the number being raised is the **base** and the small number above it is the **exponent**. Here the base is [[base]]."
+      "say": "Na expressão, o número que está sendo elevado é a **base** e o número pequeno acima dele é o **expoente**. Aqui a base é [[base]]."
     },
     {
       "fact": "base",
-      "say": "Any non-zero number raised to the power 0 equals 1: the exponent is asking how many copies of the base to multiply together, and asking for zero of them leaves the empty product, which is 1."
+      "say": "Qualquer número diferente de zero elevado à potência 0 é igual a 1: o expoente está perguntando quantas cópias da base devem ser multiplicadas entre si, e pedir zero delas deixa o produto vazio, que é 1."
     }
   ],
-  "answer": "So [[base]]^0 = 1, and the base is [[base]]."
+  "answer": "Então [[base]]^0 = 1, e a base é [[base]]."
 }

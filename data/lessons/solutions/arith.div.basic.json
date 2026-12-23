@@ -1,14 +1,14 @@
 {
   "concept": "arith.div.basic",
-  "setup": "You are dividing [[dividend]] by [[divisor]].",
+  "setup": "Você está dividindo [[dividend]] por [[divisor]].",
   "steps": [
     {
       "fact": "divisor",
-      "say": "Ask how many groups of [[divisor]] fit inside [[dividend]] — that count is the quotient."
+      "say": "Pergunte quantos grupos de [[divisor]] cabem em [[dividend]] — essa contagem é o quociente."
     },
     {
       "fact": "quotient",
-      "say": "[[dividend]] ÷ [[divisor]] = [[quotient]]. Check it: [[divisor]] × [[quotient]] = [[dividend]]."
+      "say": "[[dividend]] ÷ [[divisor]] = [[quotient]]. Confira: [[divisor]] × [[quotient]] = [[dividend]]."
     }
   ],
   "answer": "[[dividend]] ÷ [[divisor]] = [[quotient]]."

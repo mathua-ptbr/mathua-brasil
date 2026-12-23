@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use division notation",
-    "section": "Use Division Notation",
+    "label": "Usar a notação de divisão",
+    "section": "Usar a Notação de Divisão",
     "subgoals": [
-      "Recognize when division is not exact",
-      "Read the remainder",
-      "Relate to the fact family"
+      "Reconhecer quando a divisão não é exata",
+      "Ler o resto",
+      "Relacionar com a família de fatos"
     ]
   },
   {
-    "label": "Model division",
-    "section": "Model Division of Whole Numbers",
+    "label": "Modelar a divisão",
+    "section": "Modelar a Divisão de Números Inteiros",
     "subgoals": [
-      "Share the dividend into equal groups",
-      "Count the leftover",
-      "Write quotient with remainder"
+      "Repartir o dividendo em grupos iguais",
+      "Contar o que sobra",
+      "Escrever o quociente com o resto"
     ]
   },
   {
-    "label": "Divide whole numbers",
-    "section": "Divide Whole Numbers",
+    "label": "Dividir números inteiros",
+    "section": "Dividir Números Inteiros",
     "subgoals": [
-      "Divide as usual",
-      "Record the remainder",
-      "Check: divisor × quotient + remainder"
+      "Dividir como de costume",
+      "Registrar o resto",
+      "Conferir: divisor × quociente + resto"
     ]
   }
 ]

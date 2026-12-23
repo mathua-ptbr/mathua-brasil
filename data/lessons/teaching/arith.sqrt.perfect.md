@@ -1,119 +1,118 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Absolute Value and Square Root
+# Valor absoluto e raiz quadrada
 
-In this section, we will learn the basics of *absolute value* and *square root*. These are actions you can *do* to a given number, often changing the number into something else.
+Nesta seção, aprenderemos o básico sobre *valor absoluto* e *raiz quadrada*. Essas são ações que você pode *fazer* com um número dado, muitas vezes transformando-o em outra coisa.
 
-## Introduction to Absolute Value
+## Introdução ao valor absoluto
 
-**Definition**
+**Definição**
 
-The *absolute value* of a number is the distance between that number and 0 on a number line. For the absolute value of $x$, we write $\abs{x}$.
+O *valor absoluto* de um número é a distância entre esse número e 0 em uma reta numérica. Para o valor absoluto de $x$, escrevemos $\abs{x}$.
 
-Let's look at $\abs{2}$ and $\abs{-2}$, the absolute value of 2 and the absolute value of $-2$.
+Vamos observar $\abs{2}$ e $\abs{-2}$, o valor absoluto de 2 e o valor absoluto de $-2$.
 
-*$\abs{2}$ and $\abs{-2}$*
+*$\abs{2}$ e $\abs{-2}$*
 
-Since the distance between 2 and 0 on the number line is 2 units, the absolute value of 2 is 2. We write $\abs{2}=2$.
+Como a distância entre 2 e 0 na reta numérica é de 2 unidades, o valor absoluto de 2 é 2. Escrevemos $\abs{2}=2$.
 
-Since the distance between $-2$ and 0 on the number line is also 2 units, the absolute value of $-2$ is also 2. We write $\abs{-2}=2$.
+Como a distância entre $-2$ e 0 na reta numérica também é de 2 unidades, o valor absoluto de $-2$ também é 2. Escrevemos $\abs{-2}=2$.
 
-**Fact**
+**Fato**
 
-Absolute Value
+Valor absoluto
 
-Taking the absolute value of a number results in whatever the "positive version" of that number is. This is because the real meaning of absolute value is its *distance* from zero.
+Tomar o valor absoluto de um número resulta na "versão positiva" desse número. Isso acontece porque o significado real do valor absoluto é a sua *distância* em relação ao zero.
 
-**Exercise**
+**Exercício**
 
-Calculating Absolute Value
+Calculando o valor absoluto
 
-Try calculating some absolute values.
+Tente calcular alguns valores absolutos.
 
 $\abs{57}=$
 
-Solution
+Solução
 
-57 is 57 units away from 0 on a number line, so $\abs{57}=57$. Another way to think about this is that the "positive version" of 57 is 57.
+57 está a 57 unidades de distância de 0 na reta numérica, então $\abs{57}=57$. Outra forma de pensar nisso é que a "versão positiva" de 57 é 57.
 
 $\abs{-43}=$
 
-Solution
+Solução
 
-$-43$ is 43 units away from 0 on a number line, so $\abs{-43}=43$. Another way to think about this is that the "positive version" of $-43$ is 43.
+$-43$ está a 43 unidades de distância de 0 na reta numérica, então $\abs{-43}=43$. Outra forma de pensar nisso é que a "versão positiva" de $-43$ é 43.
 
 $\abs{\frac{2}{-5}}=$
 
-Solution
+Solução
 
-$\frac{2}{-5}$ is $\frac{2}{5}$ units away from 0 on a number line, so $\abs{\frac{2}{-5}}=\frac{2}{5}$. Another way to think about this is that the "positive version" of $\frac{2}{-5}$ is $\frac{2}{5}$.
+$\frac{2}{-5}$ está a $\frac{2}{5}$ unidades de distância de 0 na reta numérica, então $\abs{\frac{2}{-5}}=\frac{2}{5}$. Outra forma de pensar nisso é que a "versão positiva" de $\frac{2}{-5}$ é $\frac{2}{5}$.
 
-**Warning**
+**Atenção**
 
-Absolute Value Does Not Exactly "Make Everything Positive"
+O valor absoluto não "torna tudo positivo" exatamente
 
-Students may see an expression like $\abs{2-5}$ and incorrectly think it is OK to "make everything positive" and write $2+5$. This is incorrect since $\abs{2-5}$ works out to be 3, not 7, as we are actually taking the absolute value of $-3$ (the equivalent number inside the absolute value).
+Os estudantes podem ver uma expressão como $\abs{2-5}$ e pensar incorretamente que é correto "tornar tudo positivo" e escrever $2+5$. Isso está incorreto, pois $\abs{2-5}$ resulta em 3, e não em 7, já que na verdade estamos tomando o valor absoluto de $-3$ (o número equivalente dentro do valor absoluto).
 
-## Square Root Facts
+## Fatos sobre a raiz quadrada
 
-If you have learned your basic multiplication table, you know:
-The numbers along the diagonal are special; they are known as *perfect squares*.  And for working with square roots, it will be helpful if you can memorize these first few perfect square numbers.
+Se você aprendeu a tabuada básica de multiplicação, você sabe:
+Os números ao longo da diagonal são especiais; eles são conhecidos como *quadrados perfeitos*. E, para trabalhar com raízes quadradas, será útil se você conseguir memorizar esses primeiros números quadrados perfeitos.
 
-"Taking a square root" is the opposite action of squaring a number. For example, when you  square 3, the result is 9. So when you take the square root of 9, the result is 3. Just knowing that 9 comes about as $3^2$ lets us realize that 3 is the square root of 9. This is why memorizing the perfect squares from the multiplication table can be so helpful.
+"Extrair uma raiz quadrada" é a ação oposta de elevar um número ao quadrado. Por exemplo, quando você eleva 3 ao quadrado, o resultado é 9. Então, quando você extrai a raiz quadrada de 9, o resultado é 3. Só saber que 9 surge como $3^2$ já nos permite perceber que 3 é a raiz quadrada de 9. É por isso que memorizar os quadrados perfeitos da tabuada pode ser tão útil.
 
-The notation we use for taking a square root is the *radical*, $\sqrt{\phantom{x}}$. For example, "the square root of 9" is denoted $\sqrt{9}$. And now we know enough to be able to write $\sqrt{9}=3$.
+A notação que usamos para extrair uma raiz quadrada é o *radical*, $\sqrt{\phantom{x}}$. Por exemplo, "a raiz quadrada de 9" é denotada por $\sqrt{9}$. E agora sabemos o suficiente para escrever $\sqrt{9}=3$.
 
-Tossing in a few extra special square roots, it's advisable to memorize the following:
+Acrescentando algumas raízes quadradas especiais extras, é aconselhável memorizar o seguinte:
 
-## Calculating Square Roots with a Calculator
+## Calculando raízes quadradas com uma calculadora
 
-Most square roots are actually numbers with decimal places that go on forever. Take $\sqrt{5}$ as an example:
+A maioria das raízes quadradas são, na verdade, números com casas decimais que continuam para sempre. Tome $\sqrt{5}$ como exemplo:
 
 $$
 \begin{aligned}\sqrt{4}&=2&\sqrt{5}&=\mathord{?}&\sqrt{9}&=3\end{aligned}
 $$
 
-Since 5 is between 4 and 9, then $\sqrt{5}$ must be somewhere between 2 and 3. There are no whole numbers between 2 and 3, so $\sqrt{5}$ must be some number with decimal places. If the decimal places eventually stopped, then squaring it would give you another number with decimal places that stop further out. But squaring it gives you 5 with no decimal places. So the only possibility is that $\sqrt{5}$ is a decimal between 2 and 3 that goes on forever. With a calculator, we can see:
+Como 5 está entre 4 e 9, então $\sqrt{5}$ deve estar em algum lugar entre 2 e 3. Não há números inteiros entre 2 e 3, então $\sqrt{5}$ deve ser algum número com casas decimais. Se as casas decimais eventualmente parassem, então elevá-lo ao quadrado daria outro número com casas decimais que param mais adiante. Mas elevá-lo ao quadrado dá 5 sem casas decimais. Então a única possibilidade é que $\sqrt{5}$ seja um decimal entre 2 e 3 que continua para sempre. Com uma calculadora, podemos ver:
 
 $$
- \sqrt{5}\approx2.236 
+ \sqrt{5}\approx2,236 
 $$
 
-Actually the decimal will not terminate, and that is why we used the $\approx$ symbol instead of an equal sign. To get 2.236 we rounded down slightly from the true value of $\sqrt{5}$. With a calculator, we can check that $2.236^2=4.999696$, a little shy of 5.
+Na verdade, o decimal não termina, e é por isso que usamos o símbolo $\approx$ em vez do sinal de igual. Para obter 2,236, arredondamos ligeiramente para baixo a partir do valor verdadeiro de $\sqrt{5}$. Com uma calculadora, podemos verificar que $2,236^2=4,999696$, um pouco abaixo de 5.
 
-## Square Roots of Fractions
+## Raízes quadradas de frações
 
-We can calculate the square root of some fractions by hand, such as $\sqrt{\frac{1}{4}}$. The idea is the same: can you think of a number that you would square to get $\frac{1}{4}$? Being familiar with fraction multiplication, we know that $\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{4}$ and so $\sqrt{\frac{1}{4}}=\frac{1}{2}$.
+Podemos calcular a raiz quadrada de algumas frações à mão, como $\sqrt{\frac{1}{4}}$. A ideia é a mesma: você consegue pensar em um número que, elevado ao quadrado, dê $\frac{1}{4}$? Estando familiarizados com a multiplicação de frações, sabemos que $\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{4}$ e, portanto, $\sqrt{\frac{1}{4}}=\frac{1}{2}$.
 
-**Exercise**
+**Exercício**
 
-Square Roots of Fractions
+Raízes quadradas de frações
 
-Try calculating some absolute values.
+Tente calcular alguns valores absolutos.
 
 $\sqrt{\dfrac{1}{25}}=$
 
-Solution
+Solução
 
-Since $\sqrt{1}=1$ and $\sqrt{25}=5$, then $\sqrt{\dfrac{1}{25}}=\dfrac{1}{5}$.
+Como $\sqrt{1}=1$ e $\sqrt{25}=5$, então $\sqrt{\dfrac{1}{25}}=\dfrac{1}{5}$.
 
 $\sqrt{\dfrac{4}{9}}=$
 
-Solution
+Solução
 
-Since $\sqrt{4}=2$ and $\sqrt{9}=3$, then $\sqrt{\dfrac{4}{9}}=\dfrac{2}{3}$.
+Como $\sqrt{4}=2$ e $\sqrt{9}=3$, então $\sqrt{\dfrac{4}{9}}=\dfrac{2}{3}$.
 
 $\sqrt{\dfrac{81}{121}}=$
 
-Solution
+Solução
 
-Since $\sqrt{81}=9$ and $\sqrt{121}=11$, then $\sqrt{\dfrac{81}{121}}=\dfrac{9}{11}$.
+Como $\sqrt{81}=9$ e $\sqrt{121}=11$, então $\sqrt{\dfrac{81}{121}}=\dfrac{9}{11}$.
 
-## Square Root of Negative Numbers
+## Raiz quadrada de números negativos
 
-Can we find the square root of a negative number, such as $\sqrt{-25}$? That would mean that there is some number out there that multiplies by itself to make $-25$. Would $\sqrt{-25}$ be positive or negative? Either way, once you square it (multiply it by itself) the result would be positive. So it couldn't possibly square to $-25$. So there is no square root of $-25$ or of any negative number for that matter.
+Podemos encontrar a raiz quadrada de um número negativo, como $\sqrt{-25}$? Isso significaria que existe algum número que, multiplicado por si mesmo, resulta em $-25$. $\sqrt{-25}$ seria positivo ou negativo? De qualquer forma, ao elevá-lo ao quadrado (multiplicá-lo por si mesmo), o resultado seria positivo. Então ele não poderia, de modo algum, resultar em $-25$ ao ser elevado ao quadrado. Portanto, não existe raiz quadrada de $-25$ nem de qualquer número negativo, aliás.
 
-If you are confronted with an expression like $\sqrt{-25}$, or any other square root of a negative number, you can state that "there is no real square root" or that the result "does not exist" (as a real number).
+Se você se deparar com uma expressão como $\sqrt{-25}$, ou qualquer outra raiz quadrada de um número negativo, você pode afirmar que "não existe raiz quadrada real" ou que o resultado "não existe" (como número real).
 
 ##
-

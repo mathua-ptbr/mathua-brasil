@@ -1,15 +1,15 @@
 {
   "concept": "arith.ops.factorial_notation",
-  "setup": "This instance for Factorial notation publishes [[n]].",
+  "setup": "Esta instância para notação fatorial publica [[n]].",
   "steps": [
     {
       "fact": "n",
-      "say": "Read [[n]] from the generated instance."
+      "say": "Leia [[n]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Factorial notation. The requested value is [[answer]]."
+      "say": "Aplique a relação para notação fatorial. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

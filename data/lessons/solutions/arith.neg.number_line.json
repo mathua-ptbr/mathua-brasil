@@ -1,15 +1,15 @@
 {
   "concept": "arith.neg.number_line",
-  "setup": "You are finding the opposite of [[a]] on a number line.",
+  "setup": "Você está encontrando o oposto de [[a]] na reta numérica.",
   "steps": [
     {
       "fact": "a",
-      "say": "The opposite is the same distance from zero but on the other side, which means the sign flips."
+      "say": "O oposto está à mesma distância do zero, mas do outro lado, o que significa que o sinal se inverte."
     },
     {
       "fact": "opposite",
-      "say": "So the opposite of [[a]] is [[opposite]]."
+      "say": "Então, o oposto de [[a]] é [[opposite]]."
     }
   ],
-  "answer": "The opposite of [[a]] is [[opposite]]."
+  "answer": "O oposto de [[a]] é [[opposite]]."
 }

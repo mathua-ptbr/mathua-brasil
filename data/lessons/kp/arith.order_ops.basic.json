@@ -1,29 +1,29 @@
 [
   {
-    "label": "Grouping symbols",
-    "section": "Grouping Symbols",
+    "label": "Símbolos de agrupamento",
+    "section": "Símbolos de agrupamento",
     "subgoals": [
-      "Recognize parentheses and brackets",
-      "Evaluate inside grouping first",
-      "Handle nested groups"
+      "Reconhecer parênteses e colchetes",
+      "Resolver primeiro o que está dentro do agrupamento",
+      "Lidar com agrupamentos aninhados"
     ]
   },
   {
-    "label": "Order of operations",
-    "section": "Order of Operations",
+    "label": "Ordem das operações",
+    "section": "Ordem das Operações",
     "subgoals": [
-      "Multiply before adding",
-      "Divide before subtracting",
-      "Work left to right on ties"
+      "Multiplicar antes de somar",
+      "Dividir antes de subtrair",
+      "Resolver da esquerda para a direita em caso de empate"
     ]
   },
   {
-    "label": "Absolute value and grouping",
-    "section": "Absolute Value and Implied Grouping",
+    "label": "Valor absoluto e agrupamento",
+    "section": "Valor absoluto e agrupamento implícito",
     "subgoals": [
-      "Treat absolute value as a grouping symbol",
-      "Evaluate the inside first",
-      "Simplify the result"
+      "Tratar o valor absoluto como um símbolo de agrupamento",
+      "Resolver primeiro o que está dentro",
+      "Simplificar o resultado"
     ]
   }
 ]

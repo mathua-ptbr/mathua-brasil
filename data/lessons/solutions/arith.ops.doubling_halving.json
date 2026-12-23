@@ -1,19 +1,19 @@
 {
   "concept": "arith.ops.doubling_halving",
-  "setup": "This instance for Doubling and halving publishes [[a]], [[b]].",
+  "setup": "Esta instância de Dobrar e dividir pela metade publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Doubling and halving. The requested value is [[answer]]."
+      "say": "Aplique a relação para Dobrar e dividir pela metade. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

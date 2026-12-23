@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use subtraction notation",
-    "section": "Use Subtraction Notation",
+    "label": "Usar a notação de subtração",
+    "section": "Usar a Notação de Subtração",
     "subgoals": [
-      "Identify the minuend and the subtrahend",
-      "Read 7 - 2 as seven minus two",
-      "Relate subtraction to the missing addend"
+      "Identificar o minuendo e o subtraendo",
+      "Ler 7 - 2 como sete menos dois",
+      "Relacionar a subtração à parcela que falta"
     ]
   },
   {
-    "label": "Model subtraction",
-    "section": "Model Subtraction of Whole Numbers",
+    "label": "Modelar a subtração",
+    "section": "Modelar a Subtração de Números Inteiros",
     "subgoals": [
-      "Model the minuend",
-      "Take away the subtrahend",
-      "Count what remains"
+      "Modelar o minuendo",
+      "Retirar o subtraendo",
+      "Contar o que resta"
     ]
   },
   {
-    "label": "Subtract whole numbers",
-    "section": "Subtract Whole Numbers",
+    "label": "Subtrair números inteiros",
+    "section": "Subtrair Números Inteiros",
     "subgoals": [
-      "Line up digits by place value",
-      "Subtract right to left",
-      "Borrow when needed"
+      "Alinhar os algarismos pelo valor posicional",
+      "Subtrair da direita para a esquerda",
+      "Fazer empréstimo quando necessário"
     ]
   }
 ]

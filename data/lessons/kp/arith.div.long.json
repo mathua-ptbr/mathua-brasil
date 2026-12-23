@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use division notation",
-    "section": "Use Division Notation",
+    "label": "Usar a notação de divisão",
+    "section": "Usar a Notação de Divisão",
     "subgoals": [
-      "Set up the long-division bracket",
-      "Divide the leading digit",
-      "Bring down the next digit"
+      "Montar o dispositivo da divisão longa",
+      "Dividir o primeiro algarismo",
+      "Baixar o próximo algarismo"
     ]
   },
   {
-    "label": "Model division",
-    "section": "Model Division of Whole Numbers",
+    "label": "Modelar a divisão",
+    "section": "Modelar a Divisão de Números Inteiros",
     "subgoals": [
-      "Model with base-10 blocks",
-      "Share the tens first",
-      "Share the remainder as ones"
+      "Modelar com blocos de base 10",
+      "Repartir primeiro as dezenas",
+      "Repartir o resto como unidades"
     ]
   },
   {
-    "label": "Divide whole numbers",
-    "section": "Divide Whole Numbers",
+    "label": "Dividir números inteiros",
+    "section": "Dividir Números Inteiros",
     "subgoals": [
-      "Divide, multiply, subtract, bring down",
-      "Repeat for each digit",
-      "Check by multiplying back"
+      "Dividir, multiplicar, subtrair, baixar",
+      "Repetir para cada algarismo",
+      "Conferir multiplicando de volta"
     ]
   }
 ]

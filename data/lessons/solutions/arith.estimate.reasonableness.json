@@ -1,23 +1,23 @@
 {
   "concept": "arith.estimate.reasonableness",
-  "setup": "This instance publishes [[a]], [[b]] and [[unit]].",
+  "setup": "Esta instância publica [[a]], [[b]] e [[unit]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "unit",
-      "say": "Read [[unit]] from the generated instance."
+      "say": "Leia [[unit]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

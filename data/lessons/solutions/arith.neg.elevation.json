@@ -1,19 +1,19 @@
 {
   "concept": "arith.neg.elevation",
-  "setup": "This instance publishes [[high]] and [[low]].",
+  "setup": "Esta instância publica [[high]] e [[low]].",
   "steps": [
     {
       "fact": "high",
-      "say": "Read [[high]] from the generated instance."
+      "say": "Leia [[high]] da instância gerada."
     },
     {
       "fact": "low",
-      "say": "Read [[low]] from the generated instance."
+      "say": "Leia [[low]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

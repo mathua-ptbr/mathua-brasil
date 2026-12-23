@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Addition Relationship",
-    "section": "The Addition Relationship",
+    "label": "A Relação da Adição",
+    "section": "A Relação da Adição",
     "subgoals": [
-      "Explain the addition relationship",
-      "Apply the addition relationship to a worked example",
-      "Substitute the missing addend and confirm the total"
+      "Explicar a relação da adição",
+      "Aplicar a relação da adição a um exemplo resolvido",
+      "Substituir a parcela que falta e confirmar o total"
     ]
   },
   {
-    "label": "Larger Numbers",
-    "section": "Larger Numbers",
+    "label": "Números Maiores",
+    "section": "Números Maiores",
     "subgoals": [
-      "Explain larger numbers",
-      "Apply larger numbers to a worked example",
-      "Substitute the missing addend and confirm the total"
+      "Explicar números maiores",
+      "Aplicar números maiores a um exemplo resolvido",
+      "Substituir a parcela que falta e confirmar o total"
     ]
   },
   {
-    "label": "Words That Hide an Addend",
-    "section": "Words That Hide an Addend",
+    "label": "Palavras Que Escondem uma Parcela",
+    "section": "Palavras que Escondem uma Parcela",
     "subgoals": [
-      "Explain words that hide an addend",
-      "Apply words that hide an addend to a worked example",
-      "Substitute the missing addend and confirm the total"
+      "Explicar palavras que escondem uma parcela",
+      "Aplicar palavras que escondem uma parcela a um exemplo resolvido",
+      "Substituir a parcela que falta e confirmar o total"
     ]
   }
 ]

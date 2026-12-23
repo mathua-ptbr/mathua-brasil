@@ -1,25 +1,25 @@
-# Estimating sums and differences
+# Estimando somas e diferenças
 
-An estimate is a quick answer that is close enough to judge size. Rounding first keeps the arithmetic in your head.
+Uma estimativa é uma resposta rápida que é suficientemente próxima para avaliar a ordem de grandeza. Arredondar primeiro mantém a aritmética mental.
 
-## Round first
+## Arredonde primeiro
 
-Choose the place that matters. For three-digit numbers, rounding to the nearest hundred is usually enough. Find the hundreds digit, look at the tens digit, and round up when the tens digit is 5 or more.
+Escolha a ordem que importa. Para números de três algarismos, arredondar para a centena mais próxima geralmente é suficiente. Encontre o algarismo das centenas, observe o algarismo das dezenas e arredonde para cima quando o algarismo das dezenas for 5 ou mais.
 
-For example, 487 rounds to 500 because the tens digit is 8. 213 rounds to 200 because the tens digit is 1.
+Por exemplo, 487 arredonda para 500 porque o algarismo das dezenas é 8. 213 arredonda para 200 porque o algarismo das dezenas é 1.
 
-## Add or subtract the estimates
+## Some ou subtraia as estimativas
 
-Use the same operation as the original problem. For \(487 + 213\), add the rounded values:
+Use a mesma operação do problema original. Para \(487 + 213\), some os valores arredondados:
 
 \[
 500 + 200 = 700.
 \]
 
-For a difference, subtract the rounded values in the same order. If the problem is \(695 - 213\), the estimate is \(700 - 200 = 500\).
+Para uma diferença, subtraia os valores arredondados na mesma ordem. Se o problema for \(695 - 213\), a estimativa é \(700 - 200 = 500\).
 
-## Judge the result
+## Avalie o resultado
 
-The estimate is not the exact answer. It tells you whether an exact answer is plausible. If a calculation of \(487 + 213\) produces 70, the estimate of 700 shows that a place value was lost. If it produces 7000, the estimate shows that an extra place was added.
+A estimativa não é a resposta exata. Ela indica se uma resposta exata é plausível. Se um cálculo de \(487 + 213\) produz 70, a estimativa de 700 mostra que um valor posicional foi perdido. Se produz 7000, a estimativa mostra que uma ordem a mais foi acrescentada.
 
-Rounding both numbers in the same direction can push an estimate a little high or low. That is expected. The purpose is a fast check, not the exact sum.
+Arredondar os dois números na mesma direção pode deixar a estimativa um pouco acima ou abaixo. Isso é esperado. O objetivo é uma verificação rápida, não a soma exata.

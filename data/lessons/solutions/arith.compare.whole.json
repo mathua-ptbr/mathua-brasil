@@ -1,11 +1,11 @@
 {
   "concept": "arith.compare.whole",
-  "setup": "You are ordering [[numbers]] from least to greatest.",
+  "setup": "Você está ordenando [[numbers]] do menor para o maior.",
   "steps": [
     {
       "fact": "numbers",
-      "say": "Compare the digits from the leftmost place; the first place where the digits differ decides the larger number."
+      "say": "Compare os algarismos a partir da casa mais à esquerda; a primeira casa em que os algarismos diferem decide o número maior."
     }
   ],
-  "answer": "Least to greatest: [[ordered]]."
+  "answer": "Do menor para o maior: [[ordered]]."
 }

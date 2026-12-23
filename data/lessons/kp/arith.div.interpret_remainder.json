@@ -1,29 +1,29 @@
 [
   {
-    "label": "Divide and name the remainder",
-    "section": "Divide and name the remainder",
+    "label": "Dividir e nomear o resto",
+    "section": "Divida e nomeie o resto",
     "subgoals": [
-      "Divide the total by the group size",
-      "Write the whole-number quotient",
-      "Check that the remainder is smaller than the divisor"
+      "Dividir o total pelo tamanho do grupo",
+      "Escrever o quociente inteiro",
+      "Verificar que o resto é menor que o divisor"
     ]
   },
   {
-    "label": "Drop the remainder for full groups",
-    "section": "Drop the remainder for full groups",
+    "label": "Descartar o resto para grupos completos",
+    "section": "Descarte o resto para grupos completos",
     "subgoals": [
-      "Read whether only complete groups count",
-      "Keep the quotient",
-      "Explain why the leftover does not add a group"
+      "Verificar se apenas grupos completos contam",
+      "Manter o quociente",
+      "Explicar por que a sobra não acrescenta um grupo"
     ]
   },
   {
-    "label": "Round up when every item must fit",
-    "section": "Round up when every item must fit",
+    "label": "Arredondar para cima quando cada item precisa caber",
+    "section": "Arredonde para cima quando todo item precisa caber",
     "subgoals": [
-      "Check whether the remainder is nonzero",
-      "Add one to the quotient",
-      "State what the extra group holds"
+      "Verificar se o resto é diferente de zero",
+      "Adicionar um ao quociente",
+      "Indicar o que o grupo extra contém"
     ]
   }
 ]

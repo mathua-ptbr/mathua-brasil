@@ -1,27 +1,27 @@
-# Estimating products
+# Estimando produtos
 
-Rounding each factor to a friendly number turns a two-digit multiplication into a one-digit fact with zeros.
+Arredondar cada fator para um número amigável transforma uma multiplicação de dois dígitos em um fato de um dígito com zeros.
 
-## Round each factor
+## Arredonde cada fator
 
-Round each factor to the nearest ten. Look at the ones digit: 1 to 4 rounds down, 5 to 9 rounds up. For 38 and 52, the rounded factors are 40 and 50.
+Arredonde cada fator para a dezena mais próxima. Observe o algarismo das unidades: de 1 a 4 arredonda para baixo, de 5 a 9 arredonda para cima. Para 38 e 52, os fatores arredondados são 40 e 50.
 
-A factor that is already a multiple of ten, such as 60, stays as it is.
+Um fator que já é múltiplo de dez, como 60, permanece como está.
 
-## Multiply the estimates
+## Multiplique as estimativas
 
-Multiply the rounded factors. For \(38 \times 52\),
+Multiplique os fatores arredondados. Para \(38 \times 52\),
 
 \[
 40 \times 50 = 2000.
 \]
 
-The zeros make the multiplication short. \(4 \times 5 = 20\), and the two factors contribute three zeros in total, so the product is 2000.
+Os zeros tornam a multiplicação curta. \(4 \times 5 = 20\), e os dois fatores contribuem com três zeros no total, então o produto é 2000.
 
-## Check the size
+## Verifique a ordem de grandeza
 
-Compare the estimate with the original factors. Both original factors are slightly below the rounded ones, so the exact product is a little below 2000. An exact answer far outside that range signals a place-value error.
+Compare a estimativa com os fatores originais. Ambos os fatores originais estão um pouco abaixo dos arredondados, então o produto exato é um pouco menor que 2000. Uma resposta exata muito fora desse intervalo indica um erro de valor posicional.
 
-Rounding one factor up and the other down can bring the estimate close to the exact product even when each rounding error is large. The two errors partly cancel, which is why an estimate from rounded factors is often more accurate than either rounded factor alone.
+Arredondar um fator para cima e o outro para baixo pode aproximar a estimativa do produto exato mesmo quando cada erro de arredondamento é grande. Os dois erros se cancelam em parte, e é por isso que uma estimativa a partir de fatores arredondados costuma ser mais precisa do que qualquer um dos fatores arredondados isoladamente.
 
-For \(61 \times 47\), the rounded factors are 60 and 50, so the estimate is 3000. The exact product is close to 3000, not 300 or 30000.
+Para \(61 \times 47\), os fatores arredondados são 60 e 50, então a estimativa é 3000. O produto exato é próximo de 3000, não 300 nem 30000.

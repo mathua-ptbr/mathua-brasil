@@ -1,19 +1,19 @@
-# Partial products
+# Produtos parciais
 
-Partial products split a two-digit factor into tens and ones. Multiplying each part by the other factor and adding the results gives the full product.
+Os produtos parciais decompõem um fator de dois dígitos em dezenas e unidades. Multiplicar cada parte pelo outro fator e somar os resultados fornece o produto completo.
 
-## Splitting the first factor
+## Decompondo o primeiro fator
 
-Write the first factor as ten times its tens digit plus its ones digit. For example, 34 is 30 plus 4. The second factor stays whole during the first pass.
+Escreva o primeiro fator como dez vezes o seu algarismo das dezenas mais o seu algarismo das unidades. Por exemplo, 34 é 30 mais 4. O segundo fator permanece inteiro durante a primeira passagem.
 
-## The two partial products
+## Os dois produtos parciais
 
-Multiply the tens part by the second factor and multiply the ones part by the second factor. Each product is an integer. Keeping the two products separate makes the place value visible.
+Multiplique a parte das dezenas pelo segundo fator e multiplique a parte das unidades pelo segundo fator. Cada produto é um número inteiro. Manter os dois produtos separados torna o valor posicional visível.
 
-## Adding to the product
+## Somando para obter o produto
 
-Add the two partial products to obtain the full product. The tens product contributes a multiple of ten and the ones product contributes the rest. The sum is the same as multiplying the original two-digit factors.
+Some os dois produtos parciais para obter o produto completo. O produto das dezenas contribui com um múltiplo de dez e o produto das unidades contribui com o restante. A soma é a mesma que multiplicar os fatores originais de dois dígitos.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.
 
-Practice should be answered without a calculator first. Write the relation, substitute the published values and state the integer result. Then check the result against the defining identity or a second representation before moving to the next question.
+A prática deve ser respondida sem calculadora primeiro. Escreva a relação, substitua os valores publicados e indique o resultado inteiro. Em seguida, confira o resultado com a identidade que o define ou com uma segunda representação antes de passar para a próxima questão.

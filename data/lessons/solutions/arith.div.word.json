@@ -1,15 +1,15 @@
 {
   "concept": "arith.div.word",
-  "setup": "You have [[total]] [[item]] shared equally among [[people]] [[person]].",
+  "setup": "Você tem [[total]] [[item]] para repartir igualmente entre [[people]] [[person]].",
   "steps": [
     {
       "fact": "people",
-      "say": "The number being shared among is [[people]], so each gets the same amount."
+      "say": "O número de pessoas entre as quais a partilha é feita é [[people]], então cada uma recebe a mesma quantidade."
     },
     {
       "fact": "quotient",
-      "say": "[[total]] ÷ [[people]] = [[quotient]] [[item]] each. Check: [[people]] × [[quotient]] = [[total]]."
+      "say": "[[total]] ÷ [[people]] = [[quotient]] [[item]] para cada uma. Verificação: [[people]] × [[quotient]] = [[total]]."
     }
   ],
-  "answer": "Each [[person]] gets [[quotient]] [[item]]."
+  "answer": "Cada [[person]] recebe [[quotient]] [[item]]."
 }

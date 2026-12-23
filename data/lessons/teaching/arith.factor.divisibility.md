@@ -1,19 +1,19 @@
-# Divisibility Rules
+# Regras de Divisibilidade
 
-## Rules for Small Divisors
+## Regras para Divisores Pequenos
 
-A divisibility rule tests a factor without doing the division. A number is divisible by 2 when its last digit is even, by 5 when it ends in 0 or 5, and by 10 when it ends in 0.
+Uma regra de divisibilidade testa um fator sem fazer a divisão. Um número é divisível por 2 quando seu último algarismo é par, por 5 quando termina em 0 ou 5, e por 10 quando termina em 0.
 
-The rule for 3 uses the digit sum. Add the digits and test whether the sum is divisible by 3. The rule for 9 is the same with divisibility by 9. These rules work because ten leaves remainder one when divided by 3 or 9.
+A regra para 3 usa a soma dos algarismos. Some os algarismos e teste se a soma é divisível por 3. A regra para 9 é a mesma, com a divisibilidade por 9. Essas regras funcionam porque dez deixa resto um quando dividido por 3 ou por 9.
 
-## Rules Built From Others
+## Regras Construídas a Partir de Outras
 
-Rules combine when the factors are coprime. A number is divisible by 6 when it is divisible by both 2 and 3. It is divisible by 15 when it is divisible by both 3 and 5.
+As regras se combinam quando os fatores são primos entre si. Um número é divisível por 6 quando é divisível por 2 e por 3 ao mesmo tempo. É divisível por 15 quando é divisível por 3 e por 5 ao mesmo tempo.
 
-The combination fails when the factors share a factor. Being divisible by 2 and by 4 does not prove divisibility by 8, because 2 and 4 are not coprime. Test the rule that matches the factor directly.
+A combinação falha quando os fatores compartilham um fator. Ser divisível por 2 e por 4 não prova a divisibilidade por 8, porque 2 e 4 não são primos entre si. Teste a regra que corresponde diretamente ao fator.
 
-## Using Rules to Find Factors
+## Usando Regras para Encontrar Fatores
 
-Divisibility rules speed up factor searches. Test the small primes in order and stop at the square root of the number. Every factor below the square root pairs with one above it.
+As regras de divisibilidade aceleram a busca por fatores. Teste os primos pequenos em ordem e pare na raiz quadrada do número. Todo fator abaixo da raiz quadrada forma par com um fator acima dela.
 
-The rules also explain why a number such as 1,234,567 is not prime. Its digit sum is 28, which is not divisible by 3, but its last digit is odd, so the test moves on to 7, 11 and the remaining primes.
+As regras também explicam por que um número como 1.234.567 não é primo. A soma de seus algarismos é 28, que não é divisível por 3, mas seu último algarismo é ímpar, então o teste segue para 7, 11 e os primos restantes.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Motivation for factoring",
-    "section": "Motivation for Factoring",
+    "label": "Motivação para a fatoração",
+    "section": "Motivação para a Fatoração",
     "subgoals": [
-      "List the factors of each number",
-      "Find the common factors",
-      "Explain why factoring matters"
+      "Listar os fatores de cada número",
+      "Encontrar os fatores comuns",
+      "Explicar por que a fatoração é importante"
     ]
   },
   {
-    "label": "Identifying the GCF",
-    "section": "Identifying the Greatest Common Factor",
+    "label": "Identificando o MDC",
+    "section": "Identificando o Máximo Divisor Comum",
     "subgoals": [
-      "Compare the factor lists",
-      "Pick the largest common factor",
-      "Verify it divides both numbers"
+      "Comparar as listas de fatores",
+      "Escolher o maior fator comum",
+      "Verificar se ele divide ambos os números"
     ]
   },
   {
-    "label": "Factoring out the GCF",
-    "section": "Factoring Out the Greatest Common Factor",
+    "label": "Fatorando o MDC",
+    "section": "Fatorando em Evidência o Máximo Divisor Comum",
     "subgoals": [
-      "Identify the GCF",
-      "Divide each term by the GCF",
-      "Rewrite as a product"
+      "Identificar o MDC",
+      "Dividir cada termo pelo MDC",
+      "Reescrever como um produto"
     ]
   }
 ]

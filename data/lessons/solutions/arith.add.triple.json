@@ -1,19 +1,19 @@
 {
   "concept": "arith.add.triple",
-  "setup": "You are adding [[a]] and [[b]], both three-digit numbers.",
+  "setup": "Você está somando [[a]] e [[b]], ambos números de três dígitos.",
   "steps": [
     {
       "fact": "ones_a",
-      "say": "Line the digits up by place value. Units: [[ones_a]] and [[ones_b]]."
+      "say": "Alinhe os dígitos pelo valor posicional. Unidades: [[ones_a]] e [[ones_b]]."
     },
     {
       "fact": "sum",
-      "say": "Add each column from the right, carrying any ten into the column on its left, until every column is done."
+      "say": "Some cada coluna da direita para a esquerda, transportando qualquer dezena para a coluna à sua esquerda, até que todas as colunas sejam concluídas."
     },
     {
       "fact": "sum",
-      "say": "The result is [[sum]]."
+      "say": "O resultado é [[sum]]."
     }
   ],
-  "answer": "Adding in place-value columns, with carries where a column reaches ten, gives [[sum]]."
+  "answer": "Somando nas colunas de valor posicional, com reagrupamentos quando uma coluna atinge dez, obtém-se [[sum]]."
 }

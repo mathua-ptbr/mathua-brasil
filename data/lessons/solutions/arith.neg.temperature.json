@@ -1,19 +1,19 @@
 {
   "concept": "arith.neg.temperature",
-  "setup": "This instance publishes [[start]] and [[change]].",
+  "setup": "Esta instância publica [[start]] e [[change]].",
   "steps": [
     {
       "fact": "start",
-      "say": "Read [[start]] from the generated instance."
+      "say": "Leia [[start]] da instância gerada."
     },
     {
       "fact": "change",
-      "say": "Read [[change]] from the generated instance."
+      "say": "Leia [[change]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

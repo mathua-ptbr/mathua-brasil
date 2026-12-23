@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use subtraction notation",
-    "section": "Use Subtraction Notation",
+    "label": "Usar a notação de subtração",
+    "section": "Usar a Notação de Subtração",
     "subgoals": [
-      "Recognize the minuend, subtrahend, and difference",
-      "Write subtraction vertically",
-      "Estimate the difference"
+      "Reconhecer o minuendo, o subtraendo e a diferença",
+      "Escrever a subtração na vertical",
+      "Estimar a diferença"
     ]
   },
   {
-    "label": "Model subtraction",
-    "section": "Model Subtraction of Whole Numbers",
+    "label": "Modelar a subtração",
+    "section": "Modelar a Subtração de Números Inteiros",
     "subgoals": [
-      "Model tens and ones",
-      "Take away ones first",
-      "Exchange 1 ten for 10 ones when needed"
+      "Modelar dezenas e unidades",
+      "Retirar primeiro as unidades",
+      "Trocar 1 dezena por 10 unidades quando necessário"
     ]
   },
   {
-    "label": "Subtract whole numbers",
-    "section": "Subtract Whole Numbers",
+    "label": "Subtrair números inteiros",
+    "section": "Subtrair Números Inteiros",
     "subgoals": [
-      "Align place values",
-      "Subtract ones, then tens",
-      "Borrow across columns"
+      "Alinhar os valores posicionais",
+      "Subtrair as unidades e depois as dezenas",
+      "Fazer empréstimo entre as colunas"
     ]
   }
 ]

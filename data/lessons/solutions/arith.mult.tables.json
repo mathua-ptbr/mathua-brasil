@@ -1,10 +1,10 @@
 {
   "concept": "arith.mult.tables",
-  "setup": "You are multiplying [[a]] by [[b]].",
+  "setup": "Você está multiplicando [[a]] por [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Take [[b]] groups of [[a]] — or [[a]] groups of [[b]]; the product is the same either way."
+      "say": "Tome [[b]] grupos de [[a]] — ou [[a]] grupos de [[b]]; o produto é o mesmo de qualquer forma."
     },
     {
       "fact": "total",

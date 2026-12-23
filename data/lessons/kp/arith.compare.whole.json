@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compare by place value",
-    "section": "Compare by place value",
+    "label": "Comparar pelo valor posicional",
+    "section": "Compare pelo valor posicional",
     "subgoals": [
-      "Line up the numbers by place",
-      "Find the first place where the digits differ",
-      "Decide which digit is larger"
+      "Alinhe os números por posição",
+      "Encontre a primeira posição em que os algarismos diferem",
+      "Decida qual algarismo é maior"
     ]
   },
   {
-    "label": "Use the symbols",
-    "section": "Use the symbols",
+    "label": "Usar os símbolos",
+    "section": "Use os símbolos",
     "subgoals": [
-      "Read > as greater than",
-      "Read < as less than",
-      "Face the wider end toward the larger number"
+      "Leia > como maior que",
+      "Leia < como menor que",
+      "Aponte a abertura maior para o número maior"
     ]
   },
   {
-    "label": "Order a list",
-    "section": "Order a list",
+    "label": "Ordenar uma lista",
+    "section": "Ordene uma lista",
     "subgoals": [
-      "Find the smallest number first",
-      "Remove it and repeat",
-      "Check that each number is no larger than the next"
+      "Encontre primeiro o menor número",
+      "Remova-o e repita",
+      "Verifique se cada número não é maior que o seguinte"
     ]
   }
 ]

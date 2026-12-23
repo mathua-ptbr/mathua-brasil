@@ -1,25 +1,25 @@
-# Interpreting a remainder
+# Interpretando um resto
 
-A division with a remainder answers two different questions: how many full groups fit, and how many items are left over. The wording decides which number the problem wants.
+Uma divisão com resto responde a duas perguntas diferentes: quantos grupos completos cabem e quantos itens sobram. O enunciado decide qual número o problema quer.
 
-## Divide and name the remainder
+## Divida e nomeie o resto
 
-For 53 cookies packed 6 to a bag, divide:
+Para 53 biscoitos embalados de 6 em 6 por saco, divida:
 
 \[
-53 \div 6 = 8 \text{ remainder } 5.
+53 \div 6 = 8 \text{ com resto } 5.
 \]
 
-Eight bags can be filled, and 5 cookies remain. The remainder is always smaller than the divisor. If it is not, another full group fits.
+Oito sacos podem ser preenchidos, e restam 5 biscoitos. O resto é sempre menor que o divisor. Se não for, cabe mais um grupo completo.
 
-## Drop the remainder for full groups
+## Descarte o resto para grupos completos
 
-If the question asks how many full bags can be filled, only complete groups count. The 5 leftover cookies do not make a full bag, so the answer is 8.
+Se a pergunta for quantos sacos completos podem ser preenchidos, apenas os grupos completos contam. Os 5 biscoitos que sobraram não formam um saco completo, então a resposta é 8.
 
-This is not rounding the quotient down by habit. It is answering a question about complete groups, where a partial group does not qualify.
+Isso não é arredondar o quociente para baixo por hábito. É responder a uma pergunta sobre grupos completos, em que um grupo parcial não se qualifica.
 
-## Round up when every item must fit
+## Arredonde para cima quando todo item precisa caber
 
-If the question asks how many bags are needed to hold all 53 cookies, the 5 leftovers still need a bag. Eight bags hold 48 cookies. One more bag holds the remaining 5, so the answer is 9.
+Se a pergunta for quantos sacos são necessários para acomodar todos os 53 biscoitos, os 5 que sobraram ainda precisam de um saco. Oito sacos acomodam 48 biscoitos. Mais um saco acomoda os 5 restantes, então a resposta é 9.
 
-Check the choice against the wording. "Full bags" keeps the quotient. "Bags needed" or "containers required" adds one when the remainder is not zero.
+Confira a escolha com o enunciado. "Sacos completos" mantém o quociente. "Sacos necessários" ou "recipientes necessários" acrescenta um quando o resto não é zero.

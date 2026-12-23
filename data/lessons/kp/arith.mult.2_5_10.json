@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use multiplication notation",
-    "section": "Use Multiplication Notation",
+    "label": "Usar a notação de multiplicação",
+    "section": "Usar a Notação de Multiplicação",
     "subgoals": [
-      "Recognize the patterns in the 2s, 5s, and 10s",
-      "Double for the 2s table",
-      "Count by 5s and 10s"
+      "Reconhecer os padrões nas tabuadas do 2, do 5 e do 10",
+      "Dobrar para a tabuada do 2",
+      "Contar de 5 em 5 e de 10 em 10"
     ]
   },
   {
-    "label": "Model multiplication",
-    "section": "Model Multiplication of Whole Numbers",
+    "label": "Modelar a multiplicação",
+    "section": "Modelar a Multiplicação de Números Inteiros",
     "subgoals": [
-      "Group objects in 2s, 5s, and 10s",
-      "Count the groups",
-      "State the fact"
+      "Agrupar objetos de 2 em 2, de 5 em 5 e de 10 em 10",
+      "Contar os grupos",
+      "Enunciar o fato"
     ]
   },
   {
-    "label": "Multiply whole numbers",
-    "section": "Multiply Whole Numbers",
+    "label": "Multiplicar números inteiros",
+    "section": "Multiplicar Números Inteiros",
     "subgoals": [
-      "Apply the pattern to larger numbers",
-      "Multiply by 10 by appending a zero",
-      "Verify with repeated addition"
+      "Aplicar o padrão a números maiores",
+      "Multiplicar por 10 acrescentando um zero",
+      "Verificar com adição repetida"
     ]
   }
 ]

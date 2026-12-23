@@ -1,29 +1,29 @@
 [
   {
-    "label": "One Set of Numbers",
-    "section": "One Set of Numbers",
+    "label": "Um Conjunto de Números",
+    "section": "Um Conjunto de Números",
     "subgoals": [
-      "Explain one set of numbers",
-      "Apply one set of numbers to a worked example",
-      "Write the matching division fact for the product"
+      "Explicar um conjunto de números",
+      "Aplicar um conjunto de números a um exemplo resolvido",
+      "Escrever o fato de divisão correspondente ao produto"
     ]
   },
   {
-    "label": "Using a Family to Divide",
-    "section": "Using a Family to Divide",
+    "label": "Usando uma Família para Dividir",
+    "section": "Usando uma Família para Dividir",
     "subgoals": [
-      "Explain using a family to divide",
-      "Apply using a family to divide to a worked example",
-      "Write the matching division fact for the product"
+      "Explicar o uso de uma família para dividir",
+      "Aplicar o uso de uma família para dividir a um exemplo resolvido",
+      "Escrever o fato de divisão correspondente ao produto"
     ]
   },
   {
-    "label": "Missing Numbers",
-    "section": "Missing Numbers",
+    "label": "Números Faltantes",
+    "section": "Números Faltantes",
     "subgoals": [
-      "Explain missing numbers",
-      "Apply missing numbers to a worked example",
-      "Write the matching division fact for the product"
+      "Explicar números faltantes",
+      "Aplicar números faltantes a um exemplo resolvido",
+      "Escrever o fato de divisão correspondente ao produto"
     ]
   }
 ]

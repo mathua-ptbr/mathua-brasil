@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting and whole numbers",
-    "section": "Identify Counting Numbers and Whole Numbers",
+    "label": "Contagem e números inteiros",
+    "section": "Identificar Números de Contagem e Números Inteiros",
     "subgoals": [
-      "Distinguish counting numbers from whole numbers",
-      "Recognize zero as a whole number",
-      "Order numbers by size"
+      "Distinguir números de contagem de números inteiros",
+      "Reconhecer o zero como número inteiro",
+      "Ordenar números por tamanho"
     ]
   },
   {
-    "label": "Model whole numbers",
-    "section": "Model Whole Numbers",
+    "label": "Modelar números inteiros",
+    "section": "Modelar Números Inteiros",
     "subgoals": [
-      "Model numbers with base-10 blocks",
-      "Group 10 ones into 1 ten",
-      "Read the model"
+      "Modelar números com blocos de base 10",
+      "Agrupar 10 unidades em 1 dezena",
+      "Ler o modelo"
     ]
   },
   {
-    "label": "Place value of a digit",
-    "section": "Identify the Place Value of a Digit",
+    "label": "Valor posicional de um algarismo",
+    "section": "Identificar o Valor Posicional de um Algarismo",
     "subgoals": [
-      "Label the ones and tens places",
-      "Name the value of each digit",
-      "Write in expanded form"
+      "Identificar as ordens das unidades e das dezenas",
+      "Nomear o valor de cada algarismo",
+      "Escrever na forma expandida"
     ]
   }
 ]

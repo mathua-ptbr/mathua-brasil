@@ -1,15 +1,15 @@
 {
   "concept": "arith.exp.negative_base",
-  "setup": "You are evaluating a power with base magnitude [[base]] and exponent [[power]].",
+  "setup": "Você está calculando uma potência com base de magnitude [[base]] e expoente [[power]].",
   "steps": [
     {
       "fact": "shape",
-      "say": "The expression is [[shape]], which decides whether the negative sign is inside the base."
+      "say": "A expressão é [[shape]], o que determina se o sinal negativo está dentro da base."
     },
     {
       "fact": "rule",
       "say": "[[rule]]"
     }
   ],
-  "answer": "The value is [[value]]."
+  "answer": "O valor é [[value]]."
 }

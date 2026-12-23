@@ -1,15 +1,15 @@
 {
   "concept": "arith.neg.abs_value",
-  "setup": "You are finding the absolute value of [[n]].",
+  "setup": "Você está encontrando o valor absoluto de [[n]].",
   "steps": [
     {
       "fact": "n",
-      "say": "Absolute value is distance from zero, and distance is never negative — so the sign is dropped and only the size is kept."
+      "say": "O valor absoluto é a distância até o zero, e a distância nunca é negativa — então o sinal é descartado e apenas o tamanho é mantido."
     },
     {
       "fact": "abs",
-      "say": "[[n]] is [[n]] units from zero."
+      "say": "[[n]] está a [[n]] unidades do zero."
     }
   ],
-  "answer": "The absolute value is [[abs]]."
+  "answer": "O valor absoluto é [[abs]]."
 }

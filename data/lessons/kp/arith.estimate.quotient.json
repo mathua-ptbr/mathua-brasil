@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rounding Before Dividing",
-    "section": "Rounding Before Dividing",
+    "label": "Arredondar antes de dividir",
+    "section": "Arredondar Antes de Dividir",
     "subgoals": [
-      "Explain rounding before dividing",
-      "Apply rounding before dividing to a worked example",
-      "Compare the estimate with the exact quotient"
+      "Explicar o arredondamento antes de dividir",
+      "Aplicar o arredondamento antes de dividir a um exemplo resolvido",
+      "Comparar a estimativa com o quociente exato"
     ]
   },
   {
-    "label": "Choosing Useful Numbers",
-    "section": "Choosing Useful Numbers",
+    "label": "Escolher números úteis",
+    "section": "Escolhendo Números Úteis",
     "subgoals": [
-      "Explain choosing useful numbers",
-      "Apply choosing useful numbers to a worked example",
-      "Compare the estimate with the exact quotient"
+      "Explicar a escolha de números úteis",
+      "Aplicar a escolha de números úteis a um exemplo resolvido",
+      "Comparar a estimativa com o quociente exato"
     ]
   },
   {
-    "label": "Using the Estimate",
-    "section": "Using the Estimate",
+    "label": "Usar a estimativa",
+    "section": "Usando a Estimativa",
     "subgoals": [
-      "Explain using the estimate",
-      "Apply using the estimate to a worked example",
-      "Compare the estimate with the exact quotient"
+      "Explicar o uso da estimativa",
+      "Aplicar o uso da estimativa a um exemplo resolvido",
+      "Comparar a estimativa com o quociente exato"
     ]
   }
 ]

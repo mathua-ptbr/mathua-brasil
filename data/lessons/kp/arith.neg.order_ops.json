@@ -1,29 +1,29 @@
 [
   {
-    "label": "Signed numbers",
-    "section": "Signed Numbers",
+    "label": "Números com sinal",
+    "section": "Números com Sinal",
     "subgoals": [
-      "Identify the signs of each term",
-      "Apply the sign rules",
-      "Predict the sign of the result"
+      "Identificar os sinais de cada termo",
+      "Aplicar as regras de sinais",
+      "Prever o sinal do resultado"
     ]
   },
   {
-    "label": "Adding signed numbers",
-    "section": "Adding",
+    "label": "Adição de números com sinal",
+    "section": "Adição",
     "subgoals": [
-      "Add the absolute values for like signs",
-      "Subtract for opposite signs",
-      "Write the result with the right sign"
+      "Somar os valores absolutos para sinais iguais",
+      "Subtrair para sinais opostos",
+      "Escrever o resultado com o sinal correto"
     ]
   },
   {
-    "label": "Multiplying signed numbers",
-    "section": "Multiplying",
+    "label": "Multiplicação de números com sinal",
+    "section": "Multiplicação",
     "subgoals": [
-      "Multiply the absolute values",
-      "Determine the sign from the count of negatives",
-      "Apply the order of operations"
+      "Multiplicar os valores absolutos",
+      "Determinar o sinal pela contagem de negativos",
+      "Aplicar a ordem das operações"
     ]
   }
 ]

@@ -1,19 +1,19 @@
 {
   "concept": "arith.factor.lcm",
-  "setup": "You are finding the smallest number that both [[a]] and [[b]] divide into exactly.",
+  "setup": "Você está encontrando o menor número que tanto [[a]] quanto [[b]] dividem exatamente.",
   "steps": [
     {
       "fact": "a",
-      "say": "The LCM is a multiple of [[a]] and a multiple of [[b]], so it has to be at least as large as each."
+      "say": "O MMC é um múltiplo de [[a]] e um múltiplo de [[b]], então ele precisa ser pelo menos tão grande quanto cada um deles."
     },
     {
       "fact": "gcd",
-      "say": "There is a shortcut: LCM = ([[a]] × [[b]]) ÷ GCF. The two numbers share a factor of [[gcd]], which is counted twice unless it is divided back out once."
+      "say": "Há um atalho: MMC = ([[a]] × [[b]]) ÷ MDC. Os dois números compartilham um fator [[gcd]], que é contado duas vezes a menos que seja dividido de volta uma vez."
     },
     {
       "fact": "lcm",
-      "say": "So the LCM is [[lcm]]."
+      "say": "Então o MMC é [[lcm]]."
     }
   ],
-  "answer": "The least common multiple of [[a]] and [[b]] is [[lcm]]."
+  "answer": "O mínimo múltiplo comum de [[a]] e [[b]] é [[lcm]]."
 }

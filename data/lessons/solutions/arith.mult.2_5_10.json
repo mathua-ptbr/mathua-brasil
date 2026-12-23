@@ -1,10 +1,10 @@
 {
   "concept": "arith.mult.2_5_10",
-  "setup": "You are multiplying [[n]] by [[factor]].",
+  "setup": "Você está multiplicando [[n]] por [[factor]].",
   "steps": [
     {
       "fact": "factor",
-      "say": "Multiplying by [[factor]] means counting [[n]] that many times."
+      "say": "Multiplicar por [[factor]] significa contar [[n]] essa quantidade de vezes."
     },
     {
       "fact": "total",

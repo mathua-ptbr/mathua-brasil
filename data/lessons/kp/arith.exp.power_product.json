@@ -1,29 +1,29 @@
 [
   {
-    "label": "Raise each factor",
-    "section": "Raise each factor",
+    "label": "Eleve cada fator",
+    "section": "Eleve cada fator",
     "subgoals": [
-      "Identify the coefficient and the variable",
-      "Apply the exponent to both factors",
-      "Write the coefficient power and the variable power"
+      "Identifique o coeficiente e a variável",
+      "Aplique o expoente a ambos os fatores",
+      "Escreva a potência do coeficiente e a potência da variável"
     ]
   },
   {
-    "label": "Multiply the powers",
-    "section": "Multiply the powers",
+    "label": "Multiplique as potências",
+    "section": "Multiplique as potências",
     "subgoals": [
-      "Use the rule (ab)^n = a^n b^n",
-      "Evaluate the coefficient power",
-      "Keep the variable power unchanged"
+      "Use a regra (ab)^n = a^n b^n",
+      "Calcule a potência do coeficiente",
+      "Mantenha a potência da variável inalterada"
     ]
   },
   {
-    "label": "Check with numbers",
-    "section": "Check with numbers",
+    "label": "Confira com números",
+    "section": "Confira com números",
     "subgoals": [
-      "Substitute 1 for the variable",
-      "Substitute a second value",
-      "Compare both results with the simplified form"
+      "Substitua a variável por 1",
+      "Substitua por um segundo valor",
+      "Compare os dois resultados com a forma simplificada"
     ]
   }
 ]

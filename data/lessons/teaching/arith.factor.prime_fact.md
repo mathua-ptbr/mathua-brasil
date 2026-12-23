@@ -1,21 +1,21 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo extraído de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) de Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 2.4 Find Multiples and Factors
+## 2.4 Encontrar múltiplos e fatores
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Identify multiples of numbers
-- Use common divisibility tests
-- Find all the factors of a number
-- Identify prime and composite numbers
+- Identificar múltiplos de números
+- Usar testes de divisibilidade comuns
+- Encontrar todos os fatores de um número
+- Identificar números primos e compostos
 
-### Identify Multiples of Numbers
+### Identificar múltiplos de números
 
-Annie is counting the shoes in her closet. The shoes are matched in pairs, so she doesn’t have to count each one. She counts by twos: 2,4,6,8,10,12. She has 12 shoes in her closet.
+Annie está contando os sapatos em seu armário. Os sapatos estão combinados em pares, então ela não precisa contar cada um. Ela conta de dois em dois: 2,4,6,8,10,12. Ela tem 12 sapatos em seu armário.
 
-The numbers 2,4,6,8,10,12 are called multiples of 2. Multiples of 2 can be written as the product of a counting number and 2. The first six multiples of 2 are given below.
+Os números 2,4,6,8,10,12 são chamados de múltiplos de 2. Os múltiplos de 2 podem ser escritos como o produto de um número de contagem e 2. Os primeiros seis múltiplos de 2 são dados abaixo.
 
 $$
 \begin{array}{l}
@@ -28,7 +28,7 @@ $$
 \end{array}
 $$
 
-A multiple of a number is the product of the number and a counting number. So a multiple of 3 would be the product of a counting number and 3. Below are the first six multiples of 3.
+Um múltiplo de um número é o produto do número e um número de contagem. Então, um múltiplo de 3 seria o produto de um número de contagem e 3. Abaixo estão os primeiros seis múltiplos de 3.
 
 $$
 \begin{array}{l}
@@ -41,176 +41,176 @@ $$
 \end{array}
 $$
 
-We can find the multiples of any number by continuing this process. Table 2.8 shows the multiples of 2 through 9 for the first twelve counting numbers.
+Podemos encontrar os múltiplos de qualquer número continuando esse processo. A Tabela 2.8 mostra os múltiplos de 2 a 9 para os primeiros doze números de contagem.
 
-| **Counting Number** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| **Número de contagem** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |----|----|----|----|----|----|----|----|----|----|----|----|----|
-| $\text{Multiples of}\ 2$ | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 |
-| $\text{Multiples of}\ 3$ | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 | 27 | 30 | 33 | 36 |
-| $\text{Multiples of}\ 4$ | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40 | 44 | 48 |
-| $\text{Multiples of}\ 5$ | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 |
-| $\text{Multiples of}\ 6$ | 6 | 12 | 18 | 24 | 30 | 36 | 42 | 48 | 54 | 60 | 66 | 72 |
-| $\text{Multiples of}\ 7$ | 7 | 14 | 21 | 28 | 35 | 42 | 49 | 56 | 63 | 70 | 77 | 84 |
-| $\text{Multiples of}\ 8$ | 8 | 16 | 24 | 32 | 40 | 48 | 56 | 64 | 72 | 80 | 88 | 96 |
-| $\text{Multiples of}\ 9$ | 9 | 18 | 27 | 36 | 45 | 54 | 63 | 72 | 81 | 90 | 99 | 108 |
+| $\text{Múltiplos de}\ 2$ | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 |
+| $\text{Múltiplos de}\ 3$ | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 | 27 | 30 | 33 | 36 |
+| $\text{Múltiplos de}\ 4$ | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40 | 44 | 48 |
+| $\text{Múltiplos de}\ 5$ | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 |
+| $\text{Múltiplos de}\ 6$ | 6 | 12 | 18 | 24 | 30 | 36 | 42 | 48 | 54 | 60 | 66 | 72 |
+| $\text{Múltiplos de}\ 7$ | 7 | 14 | 21 | 28 | 35 | 42 | 49 | 56 | 63 | 70 | 77 | 84 |
+| $\text{Múltiplos de}\ 8$ | 8 | 16 | 24 | 32 | 40 | 48 | 56 | 64 | 72 | 80 | 88 | 96 |
+| $\text{Múltiplos de}\ 9$ | 9 | 18 | 27 | 36 | 45 | 54 | 63 | 72 | 81 | 90 | 99 | 108 |
 
-Table 2.8
+Tabela 2.8
 
-### Multiple of a Number
+### Múltiplo de um número
 
-A number is a multiple of $n$ if it is the product of a counting number and $n.$
+Um número é um múltiplo de $n$ se for o produto de um número de contagem e $n.$
 
-Recognizing the patterns for multiples of $2,5,10,\text{and}\ 3$ will be helpful to you as you continue in this course.
+Reconhecer os padrões para múltiplos de $2,5,10,\text{e}\ 3$ será útil para você à medida que continuar neste curso.
 
-### Manipulative Mathematics
+### Matemática manipulativa
 
-Doing the Manipulative Mathematics activity “Multiples” will help you develop a better understanding of multiples.
+Fazer a atividade de Matemática manipulativa “Múltiplos” ajudará você a desenvolver uma melhor compreensão dos múltiplos.
 
-Figure 2.6 shows the counting numbers from 1 to 50. Multiples of 2 are highlighted. Do you notice a pattern?
+A Figura 2.6 mostra os números de contagem de 1 a 50. Os múltiplos de 2 estão destacados. Você percebe um padrão?
 
-![Multiples of 2 between 1 and 50](/diagrams/prealgebra/2.6.png)
+![Múltiplos de 2 entre 1 e 50](/diagrams/prealgebra/2.6.png)
 
-*Figure 2.6 Multiples of 2 between 1 and 50*
+*Figura 2.6 Múltiplos de 2 entre 1 e 50*
 
-The last digit of each highlighted number in Figure 2.6 is either $0,2,4,6,\text{or}\ 8.$ This is true for the product of 2 and any counting number. So, to tell if any number is a multiple of 2 look at the last digit. If it is $0,2,4,6,\ \text{or}\ 8,$ then the number is a multiple of 2.
+O último dígito de cada número destacado na Figura 2.6 é $0,2,4,6,\text{ou}\ 8.$ Isso é verdade para o produto de 2 e qualquer número de contagem. Então, para dizer se qualquer número é um múltiplo de 2, olhe para o último dígito. Se for $0,2,4,6,\ \text{ou}\ 8,$ então o número é um múltiplo de 2.
 
-### Example 2.40
+### Exemplo 2.40
 
-Determine whether each of the following is a multiple of $2\text{:}$
+Determine se cada um dos seguintes é um múltiplo de $2\text{:}$
 
 1.  (a)489
-2.  (b) 3,714
+2.  (b) 3.714
 
-#### Solution
+#### Solução
 
 |                                     |                             |
 |-------------------------------------|-----------------------------|
 | (a)                                   |                             |
-| Is 489 a multiple of 2?             |                             |
-| Is the last digit 0, 2, 4, 6, or 8? | No.                         |
-|                                     | 489 is not a multiple of 2. |
+| 489 é um múltiplo de 2?             |                             |
+| O último dígito é 0, 2, 4, 6 ou 8? | Não.                         |
+|                                     | 489 não é um múltiplo de 2. |
 
 |                                     |                           |
 |-------------------------------------|---------------------------|
 | (b)                                   |                           |
-| Is 3,714 a multiple of 2?           |                           |
-| Is the last digit 0, 2, 4, 6, or 8? | Yes.                      |
-|                                     | 3,714 is a multiple of 2. |
+| 3.714 é um múltiplo de 2?           |                           |
+| O último dígito é 0, 2, 4, 6 ou 8? | Sim.                      |
+|                                     | 3.714 é um múltiplo de 2. |
 
-### Try It 2.79
+### Tente 2.79
 
-Determine whether each number is a multiple of $2\text{:}$
+Determine se cada número é um múltiplo de $2\text{:}$
 
 1.  (a) 678
-2.  (b) 21,493
+2.  (b) 21.493
 
-### Try It 2.80
+### Tente 2.80
 
-Determine whether each number is a multiple of $2\text{:}$
+Determine se cada número é um múltiplo de $2\text{:}$
 
 1.  (a) 979
-2.  (b) 17,780
+2.  (b) 17.780
 
-Now let’s look at multiples of 5. Figure 2.7 highlights all of the multiples of 5 between 1 and 50. What do you notice about the multiples of $5?$
+Agora vamos olhar para os múltiplos de 5. A Figura 2.7 destaca todos os múltiplos de 5 entre 1 e 50. O que você percebe sobre os múltiplos de $5?$
 
-![Multiples of 5 between 1 and 50](/diagrams/prealgebra/2.7.png)
+![Múltiplos de 5 entre 1 e 50](/diagrams/prealgebra/2.7.png)
 
-*Figure 2.7 Multiples of 5 between 1 and 50*
+*Figura 2.7 Múltiplos de 5 entre 1 e 50*
 
-All multiples of 5 end with either 5 or 0. Just like we identify multiples of 2 by looking at the last digit, we can identify multiples of 5 by looking at the last digit.
+Todos os múltiplos de 5 terminam com 5 ou 0. Assim como identificamos múltiplos de 2 olhando para o último dígito, podemos identificar múltiplos de 5 olhando para o último dígito.
 
-### Example 2.41
+### Exemplo 2.41
 
-Determine whether each of the following is a multiple of $5\text{:}$
+Determine se cada um dos seguintes é um múltiplo de $5\text{:}$
 
 1.  (a) 579
 2.  (b) 880
 
-#### Solution
+#### Solução
 
 |                           |                             |
 |---------------------------|-----------------------------|
 | (a)                         |                             |
-| Is 579 a multiple of 5?   |                             |
-| Is the last digit 5 or 0? | No.                         |
-|                           | 579 is not a multiple of 5. |
+| 579 é um múltiplo de 5?   |                             |
+| O último dígito é 5 ou 0? | Não.                         |
+|                           | 579 não é um múltiplo de 5. |
 
 |                           |                         |
 |---------------------------|-------------------------|
 | (b)                         |                         |
-| Is 880 a multiple of 5?   |                         |
-| Is the last digit 5 or 0? | Yes.                    |
-|                           | 880 is a multiple of 5. |
+| 880 é um múltiplo de 5?   |                         |
+| O último dígito é 5 ou 0? | Sim.                    |
+|                           | 880 é um múltiplo de 5. |
 
-### Try It 2.81
+### Tente 2.81
 
-Determine whether each number is a multiple of 5.
+Determine se cada número é um múltiplo de 5.
 
 1.  (a) 675
-2.  (b) 1,578
+2.  (b) 1.578
 
-### Try It 2.82
+### Tente 2.82
 
-Determine whether each number is a multiple of 5.
+Determine se cada número é um múltiplo de 5.
 
 1.  (a) 421
-2.  (b) 2,690
+2.  (b) 2.690
 
-Figure 2.8 highlights the multiples of 10 between 1 and 50. All multiples of 10 all end with a zero.
+A Figura 2.8 destaca os múltiplos de 10 entre 1 e 50. Todos os múltiplos de 10 terminam com um zero.
 
-![Multiples of 10 between 1 and 50](/diagrams/prealgebra/2.8.png)
+![Múltiplos de 10 entre 1 e 50](/diagrams/prealgebra/2.8.png)
 
-*Figure 2.8 Multiples of 10 between 1 and 50*
+*Figura 2.8 Múltiplos de 10 entre 1 e 50*
 
-### Example 2.42
+### Exemplo 2.42
 
-Determine whether each of the following is a multiple of $10\text{:}$
+Determine se cada um dos seguintes é um múltiplo de $10\text{:}$
 
 1.  (a) 425
 2.  (b) 350
 
-#### Solution
+#### Solução
 
 |                          |                              |
 |--------------------------|------------------------------|
 | (a)                        |                              |
-| Is 425 a multiple of 10? |                              |
-| Is the last digit zero?  | No.                          |
-|                          | 425 is not a multiple of 10. |
+| 425 é um múltiplo de 10? |                              |
+| O último dígito é zero?  | Não.                          |
+|                          | 425 não é um múltiplo de 10. |
 
 |                          |                          |
 |--------------------------|--------------------------|
 | (b)                        |                          |
-| Is 350 a multiple of 10? |                          |
-| Is the last digit zero?  | Yes.                     |
-|                          | 350 is a multiple of 10. |
+| 350 é um múltiplo de 10? |                          |
+| O último dígito é zero?  | Sim.                     |
+|                          | 350 é um múltiplo de 10. |
 
-### Try It 2.83
+### Tente 2.83
 
-Determine whether each number is a multiple of $10\text{:}$
+Determine se cada número é um múltiplo de $10\text{:}$
 
 1.  (a) 179
-2.  (b) 3,540
+2.  (b) 3.540
 
-### Try It 2.84
+### Tente 2.84
 
-Determine whether each number is a multiple of $10\text{:}$
+Determine se cada número é um múltiplo de $10\text{:}$
 
 1.  (a) 110
-2.  (b) 7,595
+2.  (b) 7.595
 
-Figure 2.9 highlights multiples of 3. The pattern for multiples of 3 is not as obvious as the patterns for multiples of $2,5,\text{and}\ 10.$
+A Figura 2.9 destaca múltiplos de 3. O padrão para múltiplos de 3 não é tão óbvio quanto os padrões para múltiplos de $2,5,\text{e}\ 10.$
 
-![Multiples of 3 between 1 and 50](/diagrams/prealgebra/2.9.png)
+![Múltiplos de 3 entre 1 e 50](/diagrams/prealgebra/2.9.png)
 
-*Figure 2.9 Multiples of 3 between 1 and 50*
+*Figura 2.9 Múltiplos de 3 entre 1 e 50*
 
-Unlike the other patterns we’ve examined so far, this pattern does not involve the last digit. The pattern for multiples of 3 is based on the sum of the digits. If the sum of the digits of a number is a multiple of 3, then the number itself is a multiple of 3. See Table 2.9.
+Diferentemente dos outros padrões que examinamos até agora, este padrão não envolve o último dígito. O padrão para múltiplos de 3 é baseado na soma dos dígitos. Se a soma dos dígitos de um número é um múltiplo de 3, então o próprio número é um múltiplo de 3. Veja a Tabela 2.9.
 
 |  |  |  |  |  |  |  |  |  |
 |----|----|----|----|----|----|----|----|----|
-| $\textbf{Multiple of 3}$ | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 |
-| $\textbf{Sum of digits}$ | 3 | 6 | 9 | \$\begin{matrix}
+| $\textbf{Múltiplo de 3}$ | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 |
+| $\textbf{Soma dos dígitos}$ | 3 | 6 | 9 | \$\begin{matrix}
 {1 + 2} \\
 3
 \end{matrix}$ | $\begin{matrix}
@@ -227,86 +227,86 @@ Unlike the other patterns we’ve examined so far, this pattern does not involve
 6
 \end{matrix}\$ |
 
-Table 2.9
+Tabela 2.9
 
-Consider the number 42. The digits are 4 and 2, and their sum is $4 + 2 = 6.$ Since 6 is a multiple of 3, we know that 42 is also a multiple of 3.
+Considere o número 42. Os dígitos são 4 e 2, e sua soma é $4 + 2 = 6.$ Como 6 é um múltiplo de 3, sabemos que 42 também é um múltiplo de 3.
 
-### Example 2.43
+### Exemplo 2.43
 
-Determine whether each of the given numbers is a multiple of $3\text{:}$
+Determine se cada um dos números dados é um múltiplo de $3\text{:}$
 
 1.  (a) 645
-2.  (b) 10,519
+2.  (b) 10.519
 
-#### Solution
+#### Solução
 
-(a) Is 645 a multiple of $3?$
+(a) 645 é um múltiplo de $3?$
 
 |  |  |
 |----|----|
-| Find the sum of the digits. | $6 + 4 + 5 = 15$ |
-| Is 15 a multiple of 3? | Yes. |
-| If we're not sure, we could add its digits to find out. We can check it by dividing 645 by 3. | $645 \div 3$ |
-| The quotient is 215. | $3 \cdot 215 = 645$ |
+| Encontre a soma dos dígitos. | $6 + 4 + 5 = 15$ |
+| 15 é um múltiplo de 3? | Sim. |
+| Se não tivermos certeza, poderíamos somar seus dígitos para descobrir. Podemos verificar dividindo 645 por 3. | $645 \div 3$ |
+| O quociente é 215. | $3 \cdot 215 = 645$ |
 
-(b) Is 10,519 a multiple of $3?$
+(b) 10.519 é um múltiplo de $3?$
 
 |                                               |                            |
 |-----------------------------------------------|----------------------------|
-| Find the sum of the digits.                   | $1 + 0 + 5 + 1 + 9 = 16$ |
-| Is 16 a multiple of 3?                        | No.                        |
-| So 10,519 is not a multiple of 3 either..     | $645 \div 3$             |
-| We can check this by dividing by 10,519 by 3. | \$\begin{matrix}           
-                                                 {3,506\text{R}1} \\         
-                                                 {310,519\quad}              
+| Encontre a soma dos dígitos.                   | $1 + 0 + 5 + 1 + 9 = 16$ |
+| 16 é um múltiplo de 3?                        | Não.                        |
+| Então 10.519 também não é um múltiplo de 3.     | $645 \div 3$             |
+| Podemos verificar isso dividindo 10.519 por 3. | \$\begin{matrix}           
+                                                 {3.506\text{R}1} \\         
+                                                 {310.519\quad}              
                                                  \end{matrix}\$              |
 
-When we divide 10,519 by 3, we do not get a counting number, so 10,519 is not the product of a counting number and 3. It is not a multiple of 3.
+Quando dividimos 10.519 por 3, não obtemos um número de contagem, então 10.519 não é o produto de um número de contagem e 3. Não é um múltiplo de 3.
 
-### Try It 2.85
+### Tente 2.85
 
-Determine whether each number is a multiple of $3\text{:}$
+Determine se cada número é um múltiplo de $3\text{:}$
 
 1.  (a) 954
-2.  (b) 3,742
+2.  (b) 3.742
 
-### Try It 2.86
+### Tente 2.86
 
-Determine whether each number is a multiple of $3\text{:}$
+Determine se cada número é um múltiplo de $3\text{:}$
 
 1.  (a) 643
-2.  (b) 8,379
+2.  (b) 8.379
 
-Look back at the charts where you highlighted the multiples of 2, of 5, and of 10. Notice that the multiples of 10 are the numbers that are multiples of both 2 and 5. That is because $10 = 2 \cdot 5.$ Likewise, since $6 = 2 \cdot 3,$ the multiples of 6 are the numbers that are multiples of both 2 and 3.
+Volte aos gráficos onde você destacou os múltiplos de 2, de 5 e de 10. Observe que os múltiplos de 10 são os números que são múltiplos de 2 e de 5 ao mesmo tempo. Isso ocorre porque $10 = 2 \cdot 5.$ Da mesma forma, como $6 = 2 \cdot 3,$ os múltiplos de 6 são os números que são múltiplos de 2 e de 3 ao mesmo tempo.
 
-### Use Common Divisibility Tests
+### Usar testes de divisibilidade comuns
 
-Another way to say that 375 is a multiple of 5 is to say that 375 is divisible by 5. In fact, $375 \div 5$ is 75, so 375 is $5 \cdot 75.$ Notice in Example 2.43 that 10,519 is not a multiple 3. When we divided 10,519 by 3 we did not get a counting number, so 10,519 is not divisible by 3.
+Outra maneira de dizer que 375 é um múltiplo de 5 é dizer que 375 é divisível por 5. De fato, $375 \div 5$ é 75, então 375 é $5 \cdot 75.$ Observe no Exemplo 2.43 que 10.519 não é um múltiplo de 3. Quando dividimos 10.519 por 3, não obtivemos um número de contagem, então 10.519 não é divisível por 3.
 
-### Divisibility
+### Divisibilidade
 
-If a number $m$ is a multiple of $n,$ then we say that $m$ is divisible by $n.$
+Se um número $m$ é um múltiplo de $n,$ então dizemos que $m$ é divisível por $n.$
 
-Since multiplication and division are inverse operations, the patterns of multiples that we found can be used as divisibility tests. Table 2.10 summarizes divisibility tests for some of the counting numbers between one and ten.
+Como a multiplicação e a divisão são operações inversas, os padrões de múltiplos que encontramos podem ser usados como testes de divisibilidade. A Tabela 2.10 resume os testes de divisibilidade para alguns dos números de contagem entre um e dez.
 
-| **Divisibility Tests** |  |
+| **Testes de divisibilidade** |  |
 |----|----|
-| **A number is divisible by** |  |
-| 2 | if the last digit is $0,\ 2,\ 4,\ 6,\ \text{or}\ 8$ |
-| 3 | if the sum of the digits is divisible by 3 |
-| 5 | if the last digit is 5 or 0 |
-| 6 | if divisible by both 2 and 3 |
-| 10 | if the last digit is 0 |
+| **Um número é divisível por** |  |
+| 2 | se o último dígito é $0,\ 2,\ 4,\ 6,\ \text{ou}\ 8$ |
+| 3 | se a soma dos dígitos é divisível por 3 |
+| 5 | se o último dígito é 5 ou 0 |
+| 6 | se é divisível por 2 e por 3 |
+| 10 | se o último dígito é 0 |
 
-Table 2.10
+Tabela 2.10
 
-### Example 2.44
+### Exemplo 2.44
 
-Determine whether 1,290 is divisible by $2,3,5,\text{and}\ 10.$
+Determine se 1.290 é divisível por $2,3,5,\text{e}\ 10.$
 
-#### Solution
+#### Solução
 
-Table 2.11 applies the divisibility tests to 1,290. In the far right column, we check the results of the divisibility tests by seeing if the quotient is a whole number.
+A Tabela 2.11 aplica os testes de divisibilidade a 1.290. Na coluna da extrema direita, verificamos os resultados dos testes de divisibilidade vendo se o quociente é um número inteiro.
 
 <table data-id="fs-id1405269" data-summary="This table has five rows and four columns. The first row is a header row that labels each column. The columns are labeled “Divisible by”, “Test”, “Divisible?” and “Check”. The second row shows the number 2 in the first column, the question “Is the last digit 0, 2, 4, 6, or 8? “ is in the second column, the word yes in the third column and the equation 1290 divided by 2 equals 645 in the fourth column.  The third row shows the number 3 in the first column, the question “Is the sum of the digits divisible by 3” then the equation 1 plus 2 plus 9 plus 0 = 12 is in the second column, the word yes in the third column and the equation 1290 divided by 3 equals 430 in the fourth column.  The fourth row shows the number 5 in the first column, the question “Is the last digit 5 or 0” is in the second column, the word yes in the third column and the equation 1290 divided by 5 equals 258 in the fourth column.  The fifth row shows the number 10 in the first column, the question “Is the last digit 0” is in the second column,  the word yes in the third column and the equation 1290 divided by 10 equals 129 in the fourth column.">
 <colgroup>
@@ -317,64 +317,64 @@ Table 2.11 applies the divisibility tests to 1,290. In the far right column, we 
 </colgroup>
 <thead>
 <tr data-valign="top">
-<th data-align="center" scope="col"><strong>Divisible by…?</strong></th>
-<th data-align="center" scope="col"><strong>Test</strong></th>
-<th data-align="center" scope="col"><strong>Divisible?</strong></th>
-<th data-align="center" scope="col"><strong>Check</strong></th>
+<th data-align="center" scope="col"><strong>Divisível por…?</strong></th>
+<th data-align="center" scope="col"><strong>Teste</strong></th>
+<th data-align="center" scope="col"><strong>Divisível?</strong></th>
+<th data-align="center" scope="col"><strong>Verificação</strong></th>
 </tr>
 </thead>
 <tbody>
 <tr data-valign="top">
 <td data-align="center">2</td>
-<td data-align="left">Is last digit $0, 2, 4, 6, or 8?$ <em>Yes.</em></td>
-<td data-align="center">yes</td>
+<td data-align="left">O último dígito é $0, 2, 4, 6, ou 8?$ <em>Sim.</em></td>
+<td data-align="center">sim</td>
 <td data-align="center">$1290 \div 2 = 645$</td>
 </tr>
 <tr data-valign="top">
 <td data-align="center">3</td>
-<td data-align="left">$Is sum of digits divisible by 3?$<br />
-$1 + 2 + 9 + 0 = 12$ <em>Yes.</em></td>
-<td data-align="center">yes</td>
+<td data-align="left">$A soma dos dígitos é divisível por 3?$<br />
+$1 + 2 + 9 + 0 = 12$ <em>Sim.</em></td>
+<td data-align="center">sim</td>
 <td data-align="center">$1290 \div 3 = 430$</td>
 </tr>
 <tr data-valign="top">
 <td data-align="center">5</td>
-<td data-align="left">Is last digit 5 or $0?$ <em>Yes.</em></td>
-<td data-align="center">yes</td>
+<td data-align="left">O último dígito é 5 ou $0?$ <em>Sim.</em></td>
+<td data-align="center">sim</td>
 <td data-align="center">$1290 \div 5 = 258$</td>
 </tr>
 <tr data-valign="top">
 <td data-align="center">10</td>
-<td data-align="left">Is last digit $0?$ <em>Yes.</em></td>
-<td data-align="center">yes</td>
+<td data-align="left">O último dígito é $0?$ <em>Sim.</em></td>
+<td data-align="center">sim</td>
 <td data-align="center">$1290 \div 10 = 129$</td>
 </tr>
 </tbody>
 </table>
 
-Table 2.11
+Tabela 2.11
 
-Thus, 1,290 is divisible by $2,3,5,\text{and}\ 10.$
+Assim, 1.290 é divisível por $2,3,5,\text{e}\ 10.$
 
-### Try It 2.87
+### Tente 2.87
 
-Determine whether the given number is divisible by $2,3,5,\text{and}\ 10.$
+Determine se o número dado é divisível por $2,3,5,\text{e}\ 10.$
 
 6240
 
-### Try It 2.88
+### Tente 2.88
 
-Determine whether the given number is divisible by $2,3,5,\text{and}\ 10.$
+Determine se o número dado é divisível por $2,3,5,\text{e}\ 10.$
 
 7248
 
-### Example 2.45
+### Exemplo 2.45
 
-Determine whether 5,625 is divisible by $2,3,5,\text{and}\ 10.$
+Determine se 5.625 é divisível por $2,3,5,\text{e}\ 10.$
 
-#### Solution
+#### Solução
 
-Table 2.12 applies the divisibility tests to 5,625 and tests the results by finding the quotients.
+A Tabela 2.12 aplica os testes de divisibilidade a 5.625 e testa os resultados encontrando os quocientes.
 
 <table data-id="fs-id1970659" data-summary="This table has five rows and four columns. The first row is a header row that labels each column. The columns are labeled “Divisible by”, “Test”, “Divisible?” and “Check”. The second row shows the number 2 in the first column, the question “Is the last digit 0, 2, 4, 6, or 8? “ is in the second column, the word no in the third column and the equation 5625 divided by 2 equals 2812.5 in the fourth column.  The third row shows the number 3 in the first column, the question “Is the sum of the digits divisible by 3” then the equation 5 plus 6 plus 2 plus 5 = 18 is in the second column, the word yes in the third column and the equation 5625 divided by 3 equals 1875 in the fourth column.  The fourth row shows the number 5 in the first column, the question “Is the last digit 5 or 0” is in the second column, the word yes in the third column and the equation 5625 divided by 5 equals 1125 in the fourth column.  The fifth row shows the number 10 in the first column, the question “Is the last digit 0” is in the second column,  the word no in the third column and the equation 5625 divided by 10 equals 562.5 in the fourth column.">
 <colgroup>
@@ -385,76 +385,76 @@ Table 2.12 applies the divisibility tests to 5,625 and tests the results by find
 </colgroup>
 <thead>
 <tr data-valign="top">
-<th data-align="center" scope="col"><strong>Divisible by…?</strong></th>
-<th data-align="center" scope="col"><strong>Test</strong></th>
-<th data-align="center" scope="col"><strong>Divisible?</strong></th>
-<th data-align="center" scope="col"><strong>Check</strong></th>
+<th data-align="center" scope="col"><strong>Divisível por…?</strong></th>
+<th data-align="center" scope="col"><strong>Teste</strong></th>
+<th data-align="center" scope="col"><strong>Divisível?</strong></th>
+<th data-align="center" scope="col"><strong>Verificação</strong></th>
 </tr>
 </thead>
 <tbody>
 <tr data-valign="top">
 <td data-align="center">2</td>
-<td data-align="left">Is last digit $0, 2, 4, 6, or 8?$ <em>No.</em></td>
-<td data-align="center">no</td>
+<td data-align="left">O último dígito é $0, 2, 4, 6, ou 8?$ <em>Não.</em></td>
+<td data-align="center">não</td>
 <td data-align="center">$5625 \div 2 = 2812.5$</td>
 </tr>
 <tr data-valign="top">
 <td data-align="center">3</td>
-<td data-align="left">$Is sum of digits divisible by 3?$<br />
-$5 + 6 + 2 + 5 = 18$ <em>Yes.</em></td>
-<td data-align="center">yes</td>
+<td data-align="left">$A soma dos dígitos é divisível por 3?$<br />
+$5 + 6 + 2 + 5 = 18$ <em>Sim.</em></td>
+<td data-align="center">sim</td>
 <td data-align="center">$5625 \div 3 = 1875$</td>
 </tr>
 <tr data-valign="top">
 <td data-align="center">5</td>
-<td data-align="left">Is last digit is 5 or $0?$ <em>Yes.</em></td>
-<td data-align="center">yes</td>
+<td data-align="left">O último dígito é 5 ou $0?$ <em>Sim.</em></td>
+<td data-align="center">sim</td>
 <td data-align="center">$5625 \div 5 = 1125$</td>
 </tr>
 <tr data-valign="top">
 <td data-align="center">10</td>
-<td data-align="left">Is last digit $0?$ <em>No.</em></td>
-<td data-align="center">no</td>
+<td data-align="left">O último dígito é $0?$ <em>Não.</em></td>
+<td data-align="center">não</td>
 <td data-align="center">$5625 \div 10 = 562.5$</td>
 </tr>
 </tbody>
 </table>
 
-Table 2.12
+Tabela 2.12
 
-Thus, 5,625 is divisible by 3 and 5, but not 2, or 10.
+Assim, 5.625 é divisível por 3 e 5, mas não por 2 ou 10.
 
-### Try It 2.89
+### Tente 2.89
 
-Determine whether the given number is divisible $\text{by}\ 2,3,5,\text{and}\ 10.$
+Determine se o número dado é divisível $\text{por}\ 2,3,5,\text{e}\ 10.$
 
 4962
 
-### Try It 2.90
+### Tente 2.90
 
-Determine whether the given number is divisible $\text{by}\ 2,3,5,\text{and}\ 10.$
+Determine se o número dado é divisível $\text{por}\ 2,3,5,\text{e}\ 10.$
 
 3765
 
-### Find All the Factors of a Number
+### Encontrar todos os fatores de um número
 
-There are often several ways to talk about the same idea. So far, we’ve seen that if $m$ is a multiple of $n,$ we can say that $m$ is divisible by $n.$ We know that 72 is the product of 8 and 9, so we can say 72 is a multiple of 8 and 72 is a multiple of 9. We can also say 72 is divisible by 8 and by 9. Another way to talk about this is to say that 8 and 9 are factors of 72. When we write $72 = 8 \cdot 9$ we can say that we have factored 72.
+Frequentemente há várias maneiras de falar sobre a mesma ideia. Até agora, vimos que se $m$ é um múltiplo de $n,$ podemos dizer que $m$ é divisível por $n.$ Sabemos que 72 é o produto de 8 e 9, então podemos dizer que 72 é um múltiplo de 8 e 72 é um múltiplo de 9. Também podemos dizer que 72 é divisível por 8 e por 9. Outra maneira de falar sobre isso é dizer que 8 e 9 são fatores de 72. Quando escrevemos $72 = 8 \cdot 9$ podemos dizer que fatoramos 72.
 
-### Factors
+### Fatores
 
-If $a \cdot b = m,$ then $a\ \text{and}\ b$ are factors of $m,$ and $m$ is the product of $a\ \text{and}\ b.$
+Se $a \cdot b = m,$ então $a\ \text{e}\ b$ são fatores de $m,$ e $m$ é o produto de $a\ \text{e}\ b.$
 
-In algebra, it can be useful to determine all of the factors of a number. This is called factoring a number, and it can help us solve many kinds of problems.
+Em álgebra, pode ser útil determinar todos os fatores de um número. Isso é chamado de fatorar um número, e pode nos ajudar a resolver muitos tipos de problemas.
 
-### Manipulative Mathematics
+### Matemática manipulativa
 
-Doing the Manipulative Mathematics activity “Model Multiplication and Factoring” will help you develop a better understanding of multiplication and factoring.
+Fazer a atividade de Matemática manipulativa “Modelar multiplicação e fatoração” ajudará você a desenvolver uma melhor compreensão da multiplicação e da fatoração.
 
-For example, suppose a choreographer is planning a dance for a ballet recital. There are 24 dancers, and for a certain scene, the choreographer wants to arrange the dancers in groups of equal sizes on stage.
+Por exemplo, suponha que um coreógrafo esteja planejando uma dança para um recital de balé. Há 24 dançarinos e, para uma certa cena, o coreógrafo quer organizar os dançarinos em grupos de tamanhos iguais no palco.
 
-In how many ways can the dancers be put into groups of equal size? Answering this question is the same as identifying the factors of 24. Table 2.13 summarizes the different ways that the choreographer can arrange the dancers.
+De quantas maneiras os dançarinos podem ser colocados em grupos de tamanho igual? Responder a essa pergunta é o mesmo que identificar os fatores de 24. A Tabela 2.13 resume as diferentes maneiras pelas quais o coreógrafo pode organizar os dançarinos.
 
-| **Number of Groups** | **Dancers per Group** | **Total Dancers**   |
+| **Número de grupos** | **Dançarinos por grupo** | **Total de dançarinos**   |
 |----------------------|-----------------------|---------------------|
 | 1                | 24                | $1 \cdot 24 = 24$ |
 | 2                | 12                | $2 \cdot 12 = 24$ |
@@ -465,124 +465,124 @@ In how many ways can the dancers be put into groups of equal size? Answering thi
 | 12               | 2                 | $12 \cdot 2 = 24$ |
 | 24               | 1                 | $24 \cdot 1 = 24$ |
 
-Table 2.13
+Tabela 2.13
 
-What patterns do you see in Table 2.13? Did you notice that the number of groups times the number of dancers per group is always $24?$ This makes sense, since there are always 24 dancers.
+Que padrões você vê na Tabela 2.13? Você percebeu que o número de grupos vezes o número de dançarinos por grupo é sempre $24?$ Isso faz sentido, já que há sempre 24 dançarinos.
 
-You may notice another pattern if you look carefully at the first two columns. These two columns contain the exact same set of numbers, but in reverse order. They are mirrors of one another, and in fact, both columns list all of the factors of 24, which are:
+Você pode notar outro padrão se olhar com atenção para as duas primeiras colunas. Essas duas colunas contêm exatamente o mesmo conjunto de números, mas em ordem inversa. Elas são espelhos uma da outra e, de fato, ambas as colunas listam todos os fatores de 24, que são:
 
 $$
 1,2,3,4,6,8,12,24
 $$
 
-We can find all the factors of any counting number by systematically dividing the number by each counting number, starting with 1. If the quotient is also a counting number, then the divisor and the quotient are factors of the number. We can stop when the quotient becomes smaller than the divisor.
+Podemos encontrar todos os fatores de qualquer número de contagem dividindo sistematicamente o número por cada número de contagem, começando com 1. Se o quociente também for um número de contagem, então o divisor e o quociente são fatores do número. Podemos parar quando o quociente se tornar menor que o divisor.
 
-### How To
+### Como fazer
 
-#### Find all the factors of a counting number.
+#### Encontrar todos os fatores de um número de contagem.
 
-1.  Step 1. Divide the number by each of the counting numbers, in order, until the quotient is smaller than the divisor.
-    - If the quotient is a counting number, the divisor and quotient are a pair of factors.
-    - If the quotient is not a counting number, the divisor is not a factor.
-2.  Step 2. List all the factor pairs.
-3.  Step 3. Write all the factors in order from smallest to largest.
+1.  Passo 1. Divida o número por cada um dos números de contagem, em ordem, até que o quociente seja menor que o divisor.
+    - Se o quociente for um número de contagem, o divisor e o quociente são um par de fatores.
+    - Se o quociente não for um número de contagem, o divisor não é um fator.
+2.  Passo 2. Liste todos os pares de fatores.
+3.  Passo 3. Escreva todos os fatores em ordem, do menor para o maior.
 
-### Example 2.46
+### Exemplo 2.46
 
-Find all the factors of 72.
+Encontre todos os fatores de 72.
 
-#### Solution
+#### Solução
 
-Divide 72 by each of the counting numbers starting with 1. If the quotient is a whole number, the divisor and quotient are a pair of factors.  
+Divida 72 por cada um dos números de contagem começando com 1. Se o quociente for um número inteiro, o divisor e o quociente são um par de fatores.  
 
-The next line would have a divisor of 9 and a quotient of 8. The quotient would be smaller than the divisor, so we stop. If we continued, we would end up only listing the same factors again in reverse order. Listing all the factors from smallest to greatest, we have
+A próxima linha teria um divisor de 9 e um quociente de 8. O quociente seria menor que o divisor, então paramos. Se continuássemos, acabaríamos listando apenas os mesmos fatores novamente em ordem inversa. Listando todos os fatores do menor para o maior, temos
 
-$1,2,3,4,6,8,9,12,18,24,36,\text{and}\ 72$
+$1,2,3,4,6,8,9,12,18,24,36,\text{e}\ 72$
 
-### Try It 2.91
+### Tente 2.91
 
-Find all the factors of the given number:
+Encontre todos os fatores do número dado:
 
 96
 
-### Try It 2.92
+### Tente 2.92
 
-Find all the factors of the given number:
+Encontre todos os fatores do número dado:
 
 80
 
-### Identify Prime and Composite Numbers
+### Identificar números primos e compostos
 
-Some numbers, like 72, have many factors. Other numbers, such as 7, have only two factors: 1 and the number. A number with only two factors is called a prime number. A number with more than two factors is called a composite number. The number 1 is neither prime nor composite. It has only one factor, itself.
+Alguns números, como 72, têm muitos fatores. Outros números, como 7, têm apenas dois fatores: 1 e o próprio número. Um número com apenas dois fatores é chamado de número primo. Um número com mais de dois fatores é chamado de número composto. O número 1 não é primo nem composto. Ele tem apenas um fator, ele mesmo.
 
-### Prime Numbers and Composite Numbers
+### Números primos e números compostos
 
-A prime number is a counting number greater than 1 whose only factors are 1 and itself.
+Um número primo é um número de contagem maior que 1 cujos únicos fatores são 1 e ele mesmo.
 
-A composite number is a counting number that is not prime.
+Um número composto é um número de contagem que não é primo.
 
-Figure 2.10 lists the counting numbers from 2 through 20 along with their factors. The highlighted numbers are prime, since each has only two factors.
+A Figura 2.10 lista os números de contagem de 2 a 20 junto com seus fatores. Os números destacados são primos, pois cada um tem apenas dois fatores.
 
-![Factors of the counting numbers from 2 through 20, with prime numbers highlighted](/diagrams/prealgebra/2.10.png)
+![Fatores dos números de contagem de 2 a 20, com os números primos destacados](/diagrams/prealgebra/2.10.png)
 
-*Figure 2.10 Factors of the counting numbers from 2 through 20, with prime numbers highlighted*
+*Figura 2.10 Fatores dos números de contagem de 2 a 20, com os números primos destacados*
 
-The prime numbers less than 20 are $2,3,5,7,11,13,17,\text{and}\ 19.$ There are many larger prime numbers too. In order to determine whether a number is prime or composite, we need to see if the number has any factors other than 1 and itself. To do this, we can test each of the smaller prime numbers in order to see if it is a factor of the number. If none of the prime numbers are factors, then that number is also prime.
+Os números primos menores que 20 são $2,3,5,7,11,13,17,\text{e}\ 19.$ Há muitos números primos maiores também. Para determinar se um número é primo ou composto, precisamos ver se o número tem algum fator além de 1 e ele mesmo. Para fazer isso, podemos testar cada um dos números primos menores, em ordem, para ver se é um fator do número. Se nenhum dos números primos for fator, então esse número também é primo.
 
-### How To
+### Como fazer
 
-#### Determine if a number is prime.
+#### Determinar se um número é primo.
 
-1.  Step 1. Test each of the primes, in order, to see if it is a factor of the number.
-2.  Step 2. Start with 2 and stop when the quotient is smaller than the divisor or when a prime factor is found.
-3.  Step 3. If the number has a prime factor, then it is a composite number. If it has no prime factors, then the number is prime.
+1.  Passo 1. Teste cada um dos primos, em ordem, para ver se é um fator do número.
+2.  Passo 2. Comece com 2 e pare quando o quociente for menor que o divisor ou quando um fator primo for encontrado.
+3.  Passo 3. Se o número tiver um fator primo, então é um número composto. Se não tiver fatores primos, então o número é primo.
 
-### Example 2.47
+### Exemplo 2.47
 
-Identify each number as prime or composite:
+Identifique cada número como primo ou composto:
 
 1.  (a) 83
 2.  (b) 77
 
-#### Solution
+#### Solução
 
-(a) Test each prime, in order, to see if it is a factor of 83, starting with 2, as shown. We will stop when the quotient is smaller than the divisor.
+(a) Teste cada primo, em ordem, para ver se é um fator de 83, começando com 2, como mostrado. Vamos parar quando o quociente for menor que o divisor.
 
-| **Prime** | **Test** | **Factor of** $83?$ |
+| **Primo** | **Teste** | **Fator de** $83?$ |
 |----|----|----|
-| 2 | Last digit of 83 is not $0,2,4,6,\text{or}\ 8.$ | No. |
-| 3 | $8 + 3 = 11,$ and 11 is not divisible by 3. | No. |
-| 5 | The last digit of 83 is not 5 or 0. | No. |
-| 7 | $83 \div 7 = 11.857\text{….}$ | No. |
-| 11 | $83 \div 11 = 7.545\text{…}$ | No. |
+| 2 | O último dígito de 83 não é $0,2,4,6,\text{ou}\ 8.$ | Não. |
+| 3 | $8 + 3 = 11,$ e 11 não é divisível por 3. | Não. |
+| 5 | O último dígito de 83 não é 5 ou 0. | Não. |
+| 7 | $83 \div 7 = 11,857\text{….}$ | Não. |
+| 11 | $83 \div 11 = 7,545\text{…}$ | Não. |
 
-We can stop when we get to 11 because the quotient $\text{(7.545…)}$ is less than the divisor.
+Podemos parar quando chegamos a 11 porque o quociente $\text{(7,545…)}$ é menor que o divisor.
 
-We did not find any prime numbers that are factors of 83, so we know 83 is prime.
+Não encontramos nenhum número primo que seja fator de 83, então sabemos que 83 é primo.
 
-(b) Test each prime, in order, to see if it is a factor of 77.
+(b) Teste cada primo, em ordem, para ver se é um fator de 77.
 
-| **Prime** | **Test** | **Factor of $77?$** |
+| **Primo** | **Teste** | **Fator de $77?$** |
 |----|----|----|
-| 2 | Last digit is not $0,2,4,6,\text{or}\ 8.$ | No. |
-| 3 | $7 + 7 = 14,$ and 14 is not divisible by 3. | No. |
-| 5 | the last digit is not 5 or 0. | No. |
-| 7 | $77 \div 7 = 11$ | Yes. |
+| 2 | O último dígito não é $0,2,4,6,\text{ou}\ 8.$ | Não. |
+| 3 | $7 + 7 = 14,$ e 14 não é divisível por 3. | Não. |
+| 5 | o último dígito não é 5 ou 0. | Não. |
+| 7 | $77 \div 7 = 11$ | Sim. |
 
-Since 77 is divisible by 7, we know it is not a prime number. It is composite.
+Como 77 é divisível por 7, sabemos que não é um número primo. É composto.
 
-### Try It 2.93
+### Tente 2.93
 
-Identify the number as prime or composite:
+Identifique o número como primo ou composto:
 
 91
 
-### Try It 2.94
+### Tente 2.94
 
-Identify the number as prime or composite:
+Identifique o número como primo ou composto:
 
 137
 
-### Links To Literacy
+### Links para a alfabetização
 
-The Links to Literacy activities *One Hundred Hungry Ants*, *Spunky Monkeys on Parade* and *A Remainder of One* will provide you with another view of the topics covered in this section.
+As atividades de Links para a alfabetização *One Hundred Hungry Ants*, *Spunky Monkeys on Parade* e *A Remainder of One* fornecerão a você outra visão dos tópicos abordados nesta seção.

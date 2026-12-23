@@ -1,29 +1,29 @@
 [
   {
-    "label": "The a times 10^n form",
-    "section": "Scientific Notation",
+    "label": "A forma a vezes 10^n",
+    "section": "Notação científica",
     "subgoals": [
-      "Split a number into a factor between 1 and 10",
-      "Read the power of 10 from the decimal shift",
-      "Flip the exponent sign below 1"
+      "Separar um número em um fator entre 1 e 10",
+      "Ler a potência de 10 a partir do deslocamento da vírgula",
+      "Inverter o sinal do expoente para valores abaixo de 1"
     ]
   },
   {
-    "label": "Convert decimal to scientific notation",
-    "section": "Convert from Decimal Notation to Scientific Notation",
+    "label": "Converter decimal em notação científica",
+    "section": "Converter da notação decimal para a notação científica",
     "subgoals": [
-      "Move the point to isolate one nonzero digit",
-      "Count the places moved",
-      "Attach 10^n with the shift sign"
+      "Deslocar a vírgula para isolar um único algarismo não nulo",
+      "Contar as casas deslocadas",
+      "Anexar 10^n com o sinal do deslocamento"
     ]
   },
   {
-    "label": "Convert scientific notation to decimal form",
-    "section": "Convert Scientific Notation to Decimal Form",
+    "label": "Converter notação científica em forma decimal",
+    "section": "Converter a notação científica para a forma decimal",
     "subgoals": [
-      "Read n from the power of 10",
-      "Shift right for positive n, left for negative",
-      "Add zeros as placeholders"
+      "Ler n a partir da potência de 10",
+      "Deslocar para a direita se n for positivo, para a esquerda se negativo",
+      "Adicionar zeros como espaços reservados"
     ]
   }
 ]

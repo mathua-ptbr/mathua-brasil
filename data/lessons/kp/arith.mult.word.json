@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use multiplication notation",
-    "section": "Use Multiplication Notation",
+    "label": "Usar a notação de multiplicação",
+    "section": "Usar a Notação de Multiplicação",
     "subgoals": [
-      "Find the action words that mean multiply",
-      "Translate the phrase into an expression",
-      "Choose the factors"
+      "Encontrar as palavras de ação que indicam multiplicação",
+      "Traduzir a frase para uma expressão",
+      "Escolher os fatores"
     ]
   },
   {
-    "label": "Model multiplication",
-    "section": "Model Multiplication of Whole Numbers",
+    "label": "Modelar a multiplicação",
+    "section": "Modelar a Multiplicação de Números Inteiros",
     "subgoals": [
-      "Draw the equal groups",
-      "Count the total",
-      "Write the multiplication"
+      "Desenhar os grupos iguais",
+      "Contar o total",
+      "Escrever a multiplicação"
     ]
   },
   {
-    "label": "Multiply whole numbers",
-    "section": "Multiply Whole Numbers",
+    "label": "Multiplicar números inteiros",
+    "section": "Multiplicar Números Inteiros",
     "subgoals": [
-      "Compute the product",
-      "Answer with the correct units",
-      "Check the reasonableness"
+      "Calcular o produto",
+      "Responder com as unidades corretas",
+      "Verificar a razoabilidade"
     ]
   }
 ]

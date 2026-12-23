@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use division notation",
-    "section": "Use Division Notation",
+    "label": "Usar a notação de divisão",
+    "section": "Usar a Notação de Divisão",
     "subgoals": [
-      "Identify the dividend, divisor, and quotient",
-      "Read 12 ÷ 3 as twelve divided by three",
-      "Relate division to multiplication"
+      "Identificar o dividendo, o divisor e o quociente",
+      "Ler 12 ÷ 3 como doze dividido por três",
+      "Relacionar a divisão com a multiplicação"
     ]
   },
   {
-    "label": "Model division",
-    "section": "Model Division of Whole Numbers",
+    "label": "Modelar a divisão",
+    "section": "Modelar a Divisão de Números Inteiros",
     "subgoals": [
-      "Share the dividend into equal groups",
-      "Count how many per group",
-      "State the quotient"
+      "Repartir o dividendo em grupos iguais",
+      "Contar quantos há em cada grupo",
+      "Indicar o quociente"
     ]
   },
   {
-    "label": "Divide whole numbers",
-    "section": "Divide Whole Numbers",
+    "label": "Dividir números inteiros",
+    "section": "Dividir Números Inteiros",
     "subgoals": [
-      "Use related multiplication facts",
-      "Divide step by step",
-      "Check with multiplication"
+      "Usar fatos de multiplicação relacionados",
+      "Dividir passo a passo",
+      "Conferir com a multiplicação"
     ]
   }
 ]

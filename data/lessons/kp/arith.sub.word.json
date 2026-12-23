@@ -1,29 +1,29 @@
 [
   {
-    "label": "Use subtraction notation",
-    "section": "Use Subtraction Notation",
+    "label": "Usar a notação de subtração",
+    "section": "Usar a Notação de Subtração",
     "subgoals": [
-      "Find the action words that mean subtract",
-      "Translate the phrase into math",
-      "Identify the larger number first"
+      "Encontrar as palavras de ação que indicam subtração",
+      "Traduzir a frase para a linguagem matemática",
+      "Identificar primeiro o número maior"
     ]
   },
   {
-    "label": "Model subtraction",
-    "section": "Model Subtraction of Whole Numbers",
+    "label": "Modelar a subtração",
+    "section": "Modelar a Subtração de Números Inteiros",
     "subgoals": [
-      "Model the starting amount",
-      "Remove the amount taken away",
-      "Count what is left"
+      "Modelar a quantidade inicial",
+      "Retirar a quantidade subtraída",
+      "Contar o que sobrou"
     ]
   },
   {
-    "label": "Subtract whole numbers",
-    "section": "Subtract Whole Numbers",
+    "label": "Subtrair números inteiros",
+    "section": "Subtrair Números Inteiros",
     "subgoals": [
-      "Set up the vertical subtraction",
-      "Subtract and simplify",
-      "Check with addition"
+      "Montar a subtração vertical",
+      "Subtrair e simplificar",
+      "Conferir com a adição"
     ]
   }
 ]

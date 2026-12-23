@@ -1,15 +1,15 @@
 {
   "concept": "arith.exp.power_product",
-  "setup": "You are raising the product [[coefficient]]x to the power [[power]].",
+  "setup": "Você está elevando o produto [[coefficient]]x à potência [[power]].",
   "steps": [
     {
       "fact": "coefficient",
-      "say": "Raise the coefficient [[coefficient]] to the power [[power]] to get [[coefficient_power]]."
+      "say": "Eleve o coeficiente [[coefficient]] à potência [[power]] para obter [[coefficient_power]]."
     },
     {
       "fact": "power",
-      "say": "Raise x to the power [[power]]."
+      "say": "Eleve x à potência [[power]]."
     }
   ],
-  "answer": "The simplified expression is \\([[answer]]\\)."
+  "answer": "A expressão simplificada é \\([[answer]]\\)."
 }

@@ -1,194 +1,193 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Order of Operations
+# Ordem das Operações
 
-When you write something down, it's important that the people who read it will understand what you actually meant. But language can be ambiguous. If we say in English, "two times three squared", do we mean that:
+Quando você escreve algo, é importante que as pessoas que leiam entendam o que você realmente quis dizer. Mas a linguagem pode ser ambígua. Se dissermos em português "dois vezes três ao quadrado", queremos dizer que:
 
-- 2 is multiplied by 3, and then the result is squared? That would mean first we have 6, and then we square 6 to end with 36.
-- Or that 2 is multiplied by "three squared"? That would mean first we square 3 to get 9, and then we multiply by 2 to end with 18.
+- 2 é multiplicado por 3, e depois o resultado é elevado ao quadrado? Isso significaria que primeiro temos 6, e depois elevamos 6 ao quadrado para terminar com 36.
+- Ou que 2 é multiplicado por "três ao quadrado"? Isso significaria que primeiro elevamos 3 ao quadrado para obter 9, e depois multiplicamos por 2 para terminar com 18.
 
-So it makes a difference, and the English phrase "two times three squared" is arguably ambiguous.
+Então isso faz diferença, e a frase em português "dois vezes três ao quadrado" é, no mínimo, ambígua.
 
-English is allowed to be ambiguous. But math needs to be unambiguous and mean the same thing for everyone who reads it. So for this reason, there are some rules that we've all agreed to that control what a math expression really means. These rules are called the "order of operations", which we review here.
+A linguagem comum pode ser ambígua. Mas a matemática precisa ser inequívoca e significar a mesma coisa para todos que a leem. Por esse motivo, existem algumas regras que todos concordamos em seguir e que controlam o que uma expressão matemática realmente significa. Essas regras são chamadas de "ordem das operações", que revisamos aqui.
 
-## Grouping Symbols
+## Símbolos de agrupamento
 
-Consider the expression $2\cdot3^2$. There are two math operations here: at some point two things will be multiplied, and at some point something will be raised to a power. The result depends on which operation you decide to do first: If you multiply $2\cdot3$, and then square the result, you end with 36. If you square 3, and then multiply that result by 2, you end with 18. So if we want all people everywhere to interpret $2\cdot3^2$ in the same way, then only *one* of these can be correct.
+Considere a expressão $2\cdot3^2$. Há duas operações matemáticas aqui: em algum momento duas coisas serão multiplicadas, e em algum momento algo será elevado a uma potência. O resultado depende de qual operação você decide fazer primeiro: se você multiplicar $2\cdot3$ e depois elevar o resultado ao quadrado, você termina com 36. Se você elevar 3 ao quadrado e depois multiplicar esse resultado por 2, você termina com 18. Então, se queremos que todas as pessoas em todos os lugares interpretem $2\cdot3^2$ da mesma forma, apenas *uma* dessas interpretações pode estar correta.
 
-One tool that we have to clearly tell readers which thing to do first is a pair of grouping symbols, like parentheses and brackets. If you *intend* to do the multiplication first, then writing $(2\cdot3)^2$clearly tells your reader to do that. And if you *intend* to execute the power first, then writing $2\cdot\left(3^2\right)$ clearly tells your reader to do that.
+Uma ferramenta que temos para dizer claramente aos leitores qual coisa fazer primeiro é um par de símbolos de agrupamento, como parênteses e colchetes. Se você *pretende* fazer a multiplicação primeiro, então escrever $(2\cdot3)^2$ diz claramente ao seu leitor para fazer isso. E se você *pretende* executar a potência primeiro, então escrever $2\cdot\left(3^2\right)$ diz claramente ao seu leitor para fazer isso.
 
-To visualize the difference between $2\cdot \left(3^2\right)$ or $(2\cdot 3)^2$, consider these garden plots:
+Para visualizar a diferença entre $2\cdot \left(3^2\right)$ ou $(2\cdot 3)^2$, considere estes canteiros de jardim:
 
-*is squared, then doubled: $2\cdot\left(3^2\right)$*
+*é elevado ao quadrado, depois dobrado: $2\cdot\left(3^2\right)$*
 
-*&#x20;is doubled, then squared: $(2\cdot3)^2$*
+*&#x20;é dobrado, depois elevado ao quadrado: $(2\cdot3)^2$*
 
-If we find $3^2$, we have the area of one of the small square garden plots on the left. Then if we double that, we have $2\cdot\left(3^2\right)$, the area of the entire left garden plot.
+Se calcularmos $3^2$, temos a área de um dos pequenos canteiros quadrados à esquerda. Então, se dobrarmos isso, temos $2\cdot\left(3^2\right)$, a área de todo o canteiro da esquerda.
 
-But if we find $(2\cdot3)^2$, then first we are doubling 3. So we are getting the area of a large square garden plot whose sides are twice as long. We end up with the area of the entire garden plot on the right.
+Mas se calcularmos $(2\cdot3)^2$, primeiro estamos dobrando 3. Assim, estamos obtendo a área de um canteiro quadrado grande cujos lados são duas vezes mais longos. Terminamos com a área de todo o canteiro da direita.
 
-The point is that these amounts are different.
+O ponto é que essas quantidades são diferentes.
 
-**Exercise**
+**Exercício**
 
-## Order of Operations
+## Ordem das Operações
 
-If math expressions used grouping symbols for every arithmetic operation, we wouldn't need "order of operations". Some computer systems work that way, *requiring* the use of grouping symbols all the time. But it is more common to allow math expressions that don't have grouping symbols everywhere, like $5+3\cdot2$. Should the addition $5+3$ be done first, or should the multiplication $3\cdot2$ be done first? We have a set of rules the world has agreed to, known as the "order of operations". They tell us what to do first.
+Se as expressões matemáticas usassem símbolos de agrupamento para toda operação aritmética, não precisaríamos da "ordem das operações". Alguns sistemas de computador funcionam assim, *exigindo* o uso de símbolos de agrupamento o tempo todo. Mas é mais comum permitir expressões matemáticas que não tenham símbolos de agrupamento em todos os lugares, como $5+3\cdot2$. A adição $5+3$ deve ser feita primeiro, ou a multiplicação $3\cdot2$ deve ser feita primeiro? Temos um conjunto de regras que o mundo concordou em seguir, conhecido como "ordem das operações". Elas nos dizem o que fazer primeiro.
 
-The *order of operations* is nothing more than an agreement that we all have made to prioritize doing arithmetic operations in a certain order.
+A *ordem das operações* não é nada mais do que um acordo que todos fizemos para priorizar a realização de operações aritméticas em uma certa ordem.
 
-Order of Operations
+Ordem das Operações
 
-- Grouping symbols "group" the expression inside them, and the arithmetic within that group needs to be done first.
-- After grouping symbols, exponentiation has the highest priority. Raise things to powers before doing any other arithmetic.
-- After all exponentiation is done, start doing multiplication, division, and negation. These things all have equal priority. If there are more than one of them in your expression, do these things in order from left to right as you would naturally read the expression.
-- After all other arithmetic is done, addition and subtraction are all that is left. They have equal priority. If there are more than one of them in your expression, do these things in order from left to right as you would naturally read the expression.
+- Os símbolos de agrupamento "agrupam" a expressão dentro deles, e a aritmética dentro desse grupo precisa ser feita primeiro.
+- Depois dos símbolos de agrupamento, a exponenciação tem a prioridade mais alta. Eleve coisas a potências antes de fazer qualquer outra aritmética.
+- Depois de toda a exponenciação feita, comece a fazer multiplicação, divisão e negação. Essas coisas todas têm a mesma prioridade. Se houver mais de uma delas na sua expressão, faça essas coisas em ordem da esquerda para a direita, como você naturalmente leria a expressão.
+- Depois de toda a outra aritmética feita, a adição e a subtração são tudo o que resta. Elas têm a mesma prioridade. Se houver mais de uma delas na sua expressão, faça essas coisas em ordem da esquerda para a direita, como você naturalmente leria a expressão.
 
-To help remember the order of operations, consider the acronym . You might use mnemonic devices to help remember this such as "Please Excuse My Dear Aunt Sally", "People Eat More Donuts After School", etc.
+Para ajudar a lembrar a ordem das operações, considere a sigla . Você pode usar recursos mnemônicos para ajudar a lembrar disso, como "Please Excuse My Dear Aunt Sally", "People Eat More Donuts After School", etc.
 
-We'll start with a few examples that only invoke a few operations each.
+Vamos começar com alguns exemplos que invocam apenas algumas operações cada.
 
-**Example**
+**Exemplo**
 
-Use the order of operations to simplify the following expressions.
+Use a ordem das operações para simplificar as seguintes expressões.
 
-1. $10+2\cdot 3$. With this expression, we have addition and multiplication. The order of operations says the multiplication has higher priority, so do that first:
+1. $10+2\cdot 3$. Com esta expressão, temos adição e multiplicação. A ordem das operações diz que a multiplicação tem prioridade mais alta, então faça isso primeiro:
    $$
    \begin{aligned}10+2\cdot 3& =10+2\cdot 3 \\ &=10+\highlight{6} \\ &=\highlight{16}\end{aligned}
    $$
-2. $4+10\div 2 - 1$. According to the order of operations, the first thing to do is the division. After that, we'll apply the addition and subtraction working left to right:
+2. $4+10\div 2 - 1$. De acordo com a ordem das operações, a primeira coisa a fazer é a divisão. Depois disso, aplicaremos a adição e a subtração trabalhando da esquerda para a direita:
    $$
    \begin{aligned}4+10\div2-1&=4+10\div2-1 \\ &=4+\highlight{5}-1 \\ &=\highlight{9}-1 \\ &=\highlight{8}\end{aligned}
    $$
-3. $7-10+4$. This expression *only* has subtraction and addition. These operations tie for priority (even though "A" comes before "S" in ). So we work left to right to do them:
+3. $7-10+4$. Esta expressão tem *apenas* subtração e adição. Essas operações empatam em prioridade (mesmo que "A" venha antes de "S" em ). Então trabalhamos da esquerda para a direita para fazê-las:
    $$
    \begin{aligned}7-10+4&=7-10+4 \\ &=\highlight{-3}+4 \\ &=1\end{aligned}
    $$
-4. $20\div 4\cdot 7$. This expression has only division and multiplication. Again, we have two operations that tie for priority, so we do them in order from left to right:
+4. $20\div 4\cdot 7$. Esta expressão tem apenas divisão e multiplicação. Novamente, temos duas operações que empatam em prioridade, então as fazemos em ordem da esquerda para a direita:
    $$
    \begin{aligned}20\div 4\cdot 5&=20\div 4 \cdot 5 \\ &=\highlight{5}\cdot5 \\ &=\highlight{25}\end{aligned}
    $$
-5. $(6+7)^2$. Here we have addition inside parentheses, and an exponent of 2 outside. We must do the arithmetic inside the parentheses first:
+5. $(6+7)^2$. Aqui temos adição dentro dos parênteses e um expoente 2 fora. Devemos fazer a aritmética dentro dos parênteses primeiro:
    $$
    \begin{aligned}(6+7)^2&= (6+7)^2 \\ &= \highlight{13}^2 \\ &= \highlight{169}\end{aligned}
    $$
-6. $4(2)^3$. This expression has multiplication and an exponent. There are parentheses, but no operation inside them. Parentheses used this way are just to make it clear that the 4 and 2 are separate numbers, not to be confused with the number 42. Exponentiation has the higher priority, so we'll do that part first, and then multiply:
+6. $4(2)^3$. Esta expressão tem multiplicação e um expoente. Há parênteses, mas nenhuma operação dentro deles. Parênteses usados dessa forma servem apenas para deixar claro que o 4 e o 2 são números separados, e não devem ser confundidos com o número 42. A exponenciação tem a prioridade mais alta, então faremos essa parte primeiro, e depois multiplicamos:
    $$
    \begin{aligned}4(2)^3 &= 4(2)^3 \\ &= 4(\highlight{8}) \\ &= \highlight{32}\end{aligned}
    $$
 
-**Remark**
+**Observação**
 
-There are several different ways to write multiplication. We can use the symbols $\cdot$, $\times$, and $*$ to mean multiplication. We can also write two things right next to each other with no symbol in between them to mean multiplication. That is what is happening in  Item , where the 4 is written right next to the $(2)^3$ with no symbol in between.
+Há várias maneiras diferentes de escrever a multiplicação. Podemos usar os símbolos $\cdot$, $\times$ e $*$ para significar multiplicação. Também podemos escrever duas coisas uma ao lado da outra sem nenhum símbolo entre elas para significar multiplicação. É o que acontece no Item , onde o 4 está escrito logo ao lado de $(2)^3$ sem nenhum símbolo entre eles.
 
-Using a symbol for multiplication is called "explicit multiplication" and not writing  any symbol at all is called "implicit multiplication". For this textbook, explicit and  implicit multiplication have the same priority in the order of operations. However there are some conventions out in the real world where implicit multiplication has a higher priority in the order of operations than explicit multiplication. You may have seen memes with expressions like $6\div2(3)$ that play on how the real world has more than one convention for the order of operations.
+Usar um símbolo para multiplicação é chamado de "multiplicação explícita", e não escrever nenhum símbolo é chamado de "multiplicação implícita". Neste livro-texto, a multiplicação explícita e a implícita têm a mesma prioridade na ordem das operações. No entanto, existem algumas convenções no mundo real em que a multiplicação implícita tem prioridade mais alta na ordem das operações do que a multiplicação explícita. Você pode ter visto memes com expressões como $6\div2(3)$ que brincam com o fato de o mundo real ter mais de uma convenção para a ordem das operações.
 
-**Exercise**
+**Exercício**
 
-Practice with order of operations
+Pratique com a ordem das operações
 
 $5-3(7-4)^2={}$
 
-Solution
+Solução
 
 $\phantom{5-3(7-4)^2}={}$
 
-Solution
+Solução
 
 $\phantom{5-3(7-4)^2}={}$
 
-Solution
+Solução
 
 $\phantom{5-3(7-4)^2}={}$
 
-Solution
+Solução
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-## Absolute Value and Implied Grouping
+## Valor absoluto e agrupamento implícito
 
-Grouping symbols are more than just parentheses and brackets. Each of the following operations *implies* some grouping.
+Símbolos de agrupamento são mais do que apenas parênteses e colchetes. Cada uma das seguintes operações *implica* algum agrupamento.
 
 
 
-Each of these implied groupings also ask you to do something once the arithmetic on the inside is completed. Actually taking the absolute value or the square root, perhaps. Doing the division in the case of a fraction. Raising something to a power. But *before* doing those things, all of the arithmetic *inside* the groups should be take care of.
+Cada um desses agrupamentos implícitos também pede que você faça algo depois que a aritmética interna é concluída. Talvez calcular o valor absoluto ou a raiz quadrada. Fazer a divisão, no caso de uma fração. Elevar algo a uma potência. Mas *antes* de fazer essas coisas, toda a aritmética *dentro* dos grupos deve ser resolvida.
 
-**Example**
+**Exemplo**
 
-Use the order of operations to simplify the following expressions.
+Use a ordem das operações para simplificar as seguintes expressões.
 
-1. $4-3\abs{5-7}$. The absolute value bars group the $5-7$ so we must do that subtraction first. Then we take the absolute value and continue:
+1. $4-3\abs{5-7}$. As barras de valor absoluto agrupam o $5-7$, então devemos fazer essa subtração primeiro. Depois calculamos o valor absoluto e continuamos:
    $$
    \begin{aligned}4-3\abs{5-7} &= 4-3\abs{5-7} \\ &= 4-3\abs{\highlight{-2}} \\ &= 4-3(\highlight{2}) \\ &= 4-\highlight{6} \\ &= \highlight{-2}\end{aligned}
    $$
-   It would be a mistake to subtract $4-3$ first, because that 3 is multiplied by the $\abs{5-7}$. So subtracting $4-3$ would violate the order of operations.
-2. $8-\sqrt{5^2-8\cdot 2}$. The radical is grouping $5^2-8\cdot 2$, which must be simplified first. Then we take the square root and continue:
+   Seria um erro subtrair $4-3$ primeiro, porque esse 3 está multiplicado por $\abs{5-7}$. Então subtrair $4-3$ violaria a ordem das operações.
+2. $8-\sqrt{5^2-8\cdot 2}$. O radical está agrupando $5^2-8\cdot 2$, que deve ser simplificado primeiro. Depois calculamos a raiz quadrada e continuamos:
    $$
    \begin{aligned}8-\sqrt{5^2-8\cdot 2} &= 8-\sqrt{5^2-8\cdot 2} \\ &= 8-\sqrt{\highlight{25}-8\cdot 2} \\ &= 8-\sqrt{25-\highlight{16}} \\ &= 8-\sqrt{\highlight{9}} \\ &= 8-\highlight{3} \\ &= \highlight{5}\end{aligned}
    $$
-3. $\dfrac{2^4+3\cdot 6}{5-18\div 2}$. We recognize that the fraction bar is creating two groups. We should simplify the numerator and denominator separately according to the order of operations, and proceed from there:
+3. $\dfrac{2^4+3\cdot 6}{5-18\div 2}$. Reconhecemos que a barra de fração está criando dois grupos. Devemos simplificar o numerador e o denominador separadamente de acordo com a ordem das operações, e prosseguir a partir daí:
    $$
    \begin{aligned}\frac{2^4+3\cdot 6}{5-18\div 2} &= \frac{2^4+3\cdot 6}{5-18\div 2} \\ &=\frac{\highlight{16}+3\cdot 6}{5-\highlight{9}} \\ &=\frac{16+\highlight{18}}{\highlight{-4}} \\ &=\frac{\highlight{34}}{-4} \\ &=-\frac{17}{2}\end{aligned}
    $$
 
-**Exercise**
+**Exercício**
 
-Implied Grouping
+Agrupamento implícito
 
-**Exercise**
+**Exercício**
 
-## Understanding $(-a)^m$ versus $-a^m$
+## Entendendo $(-a)^m$ versus $-a^m$
 
-We noted in the  order of operations  that using the minus sign to negate a number has the same priority as multiplication and division.
+Observamos na  ordem das operações  que usar o sinal de menos para negar um número tem a mesma prioridade que a multiplicação e a divisão.
 
-How would you write a math expression that takes the number $-4$ and squares it? Is it OK to write $-4^2$? How about $(-4)^2$?
+Como você escreveria uma expressão matemática que pega o número $-4$ e o eleva ao quadrado? É correto escrever $-4^2$? E quanto a $(-4)^2$?
 
-These expressions mean very different things. The second option, $(-4)^2$ is squaring the number $-4$. The parentheses make this clear. The result is 16.
+Essas expressões significam coisas muito diferentes. A segunda opção, $(-4)^2$, está elevando o número $-4$ ao quadrado. Os parênteses deixam isso claro. O resultado é 16.
 
-The first expression $-4^2$ is different. There are two actions here: a negation and exponentiation. According to the order of operations, the exponentiation has higher priority, so we should do $4^2$ first.
+A primeira expressão $-4^2$ é diferente. Há duas ações aqui: uma negação e uma exponenciação. De acordo com a ordem das operações, a exponenciação tem prioridade mais alta, então devemos fazer $4^2$ primeiro.
 
 $$
 \begin{aligned}-4^2&=-4^2 \\ &=-16\end{aligned}
 $$
 
-and this is not the same as $(-4)^2$, which is *positive*16.
+e isso não é o mesmo que $(-4)^2$, que é *positivo* 16.
 
-**Warning**
+**Atenção**
 
-Negative Numbers Raised to Powers
+Números negativos elevados a potências
 
-You may find yourself needing to raise a negative number to a power, and using a calculator to do the work for you. If you do not understand the issue described above, then you may get incorrect results.
+Você pode se ver precisando elevar um número negativo a uma potência e usando uma calculadora para fazer o trabalho por você. Se você não entender a questão descrita acima, poderá obter resultados incorretos.
 
-- Entering `-4^2` into a calculator or computer will result in $-16$.
-- Entering `(-4)^2` into a calculator or computer will result in 16.
+- Digitar `-4^2` em uma calculadora ou computador resultará em $-16$.
+- Digitar `(-4)^2` em uma calculadora ou computador resultará em 16.
 
-Try entering these into your own calculator.
+Tente digitar essas expressões na sua própria calculadora.
 
-**Exercise**
+**Exercício**
 
-Negating and Raising to Powers
+Negar e elevar a potências
 
-$-3^4={}$ and $(-3)^4={}$
+$-3^4={}$ e $(-3)^4={}$
 
-Solution
+Solução
 
-$-3^4=-81$ and $(-3)^4=81$
+$-3^4=-81$ e $(-3)^4=81$
 
-$-4^3={}$ and $(-4)^3={}$
+$-4^3={}$ e $(-4)^3={}$
 
-Solution
+Solução
 
-$-4^3=-64$ and $(-4)^3=-64$
+$-4^3=-64$ e $(-4)^3=-64$
 
-$-1.1^2={}$ and $(-1.1)^2={}$
+$-1.1^2={}$ e $(-1.1)^2={}$
 
-Solution
+Solução
 
-$-1.1^2=-1.21$ and $(-1.1)^2=1.21$
+$-1.1^2=-1,21$ e $(-1.1)^2=1,21$
 
-You might notice in  the exercise  that $-4^3$ and $(-4)^3$ each have the same result, $-64$. It's true that the results are the same, but the two expressions say different things. With $-4^3$, you raise to a power first, then negate. With $(-4)^3$, you negate first, then raise to a power. It's like two different roads that happen to lead to the same place, which happens sometimes.
+Você pode notar no  exercício  que $-4^3$ e $(-4)^3$ têm cada um o mesmo resultado, $-64$. É verdade que os resultados são iguais, mas as duas expressões dizem coisas diferentes. Com $-4^3$, você eleva a uma potência primeiro, depois nega. Com $(-4)^3$, você nega primeiro, depois eleva a uma potência. É como dois caminhos diferentes que por acaso levam ao mesmo lugar, o que acontece às vezes.
 
 ##
-

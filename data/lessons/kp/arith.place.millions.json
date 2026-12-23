@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Periods of a Large Number",
-    "section": "The Periods of a Large Number",
+    "label": "Os Períodos de um Número Grande",
+    "section": "Os períodos de um número grande",
     "subgoals": [
-      "Explain the periods of a large number",
-      "Apply the periods of a large number to a worked example",
-      "Regroup the digits and read the number aloud"
+      "Explicar os períodos de um número grande",
+      "Aplicar os períodos de um número grande a um exemplo resolvido",
+      "Reagrupar os algarismos e ler o número em voz alta"
     ]
   },
   {
-    "label": "The Value of a Digit",
-    "section": "The Value of a Digit",
+    "label": "O Valor de um Algarismo",
+    "section": "O valor de um algarismo",
     "subgoals": [
-      "Explain the value of a digit",
-      "Apply the value of a digit to a worked example",
-      "Regroup the digits and read the number aloud"
+      "Explicar o valor de um algarismo",
+      "Aplicar o valor de um algarismo a um exemplo resolvido",
+      "Reagrupar os algarismos e ler o número em voz alta"
     ]
   },
   {
-    "label": "Writing and Comparing",
-    "section": "Writing and Comparing",
+    "label": "Escrever e Comparar",
+    "section": "Escrever e comparar",
     "subgoals": [
-      "Explain writing and comparing",
-      "Apply writing and comparing to a worked example",
-      "Regroup the digits and read the number aloud"
+      "Explicar como escrever e comparar",
+      "Aplicar como escrever e comparar a um exemplo resolvido",
+      "Reagrupar os algarismos e ler o número em voz alta"
     ]
   }
 ]

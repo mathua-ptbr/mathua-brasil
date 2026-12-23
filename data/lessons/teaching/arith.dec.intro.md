@@ -1,145 +1,145 @@
-> Content sourced from [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) by Marecek & Anthony-Smith, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Prealgebra](https://openstax.org/books/prealgebra/pages/1-introduction) por Marecek & Anthony-Smith, CC BY-NC-SA 4.0
 
-## 5.1 Decimals
+## 5.1 Decimais
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-By the end of this section, you will be able to:
+Ao final desta seção, você será capaz de:
 
-- Name decimals
-- Write decimals
-- Convert decimals to fractions or mixed numbers
-- Locate decimals on the number line
-- Order decimals
-- Round decimals
+- Nomear decimais
+- Escrever decimais
+- Converter decimais em frações ou números mistos
+- Localizar decimais na reta numérica
+- Ordenar decimais
+- Arredondar decimais
 
-### Name Decimals
+### Nomear decimais
 
-You probably already know quite a bit about decimals based on your experience with money. Suppose you buy a sandwich and a bottle of water for lunch. If the sandwich costs $\text{\$3.45}$, the bottle of water costs $\text{\$1.25}$, and the total sales tax is $\text{\$0.33}$, what is the total cost of your lunch?
+Você provavelmente já sabe bastante sobre decimais com base na sua experiência com dinheiro. Suponha que você compre um sanduíche e uma garrafa de água para o almoço. Se o sanduíche custa $\text{\$3,45}$, a garrafa de água custa $\text{\$1,25}$ e o imposto total sobre a venda é $\text{\$0,33}$, qual é o custo total do seu almoço?
 
-The total is $\text{\$5.03}.$ Suppose you pay with a $\text{\$5}$ bill and 3 pennies. Should you wait for change? No, $\text{\$5}$ and 3 pennies is the same as $\text{\$5.03}.$
+O total é $\text{\$5,03}.$ Suponha que você pague com uma nota de $\text{\$5}$ e 3 moedas de um centavo. Você deve esperar pelo troco? Não, $\text{\$5}$ e 3 moedas de um centavo é o mesmo que $\text{\$5,03}.$
 
-Because $\text{100 pennies} = \text{\$1},$ each penny is worth $\frac{1}{100}$ of a dollar. We write the value of one penny as $\$ 0.01,$ since $0.01 = \frac{1}{100}.$
+Como $\text{100 moedas de um centavo} = \text{\$1},$ cada moeda de um centavo vale $\frac{1}{100}$ de um dólar. Escrevemos o valor de uma moeda de um centavo como $\$ 0,01,$ pois $0,01 = \frac{1}{100}.$
 
-Writing a number with a decimal is known as decimal notation. It is a way of showing parts of a whole when the whole is a power of ten. In other words, decimals are another way of writing fractions whose denominators are powers of ten. Just as the counting numbers are based on powers of ten, decimals are based on powers of ten. Table 5.1 shows the counting numbers.
+Escrever um número com vírgula decimal é conhecido como notação decimal. É uma forma de mostrar partes de um todo quando o todo é uma potência de dez. Em outras palavras, os decimais são outra forma de escrever frações cujos denominadores são potências de dez. Assim como os números naturais são baseados em potências de dez, os decimais também são baseados em potências de dez. A Tabela 5.1 mostra os números naturais.
 
-| Counting number                            | Name         |
+| Número natural                            | Nome         |
 |--------------------------------------------|--------------|
-| 1                                      | One          |
-| $10 = 10$                                | Ten          |
-| $10 \cdot 10 = 100$                      | One hundred  |
-| $10 \cdot 10 \cdot 10 = 1000$            | One thousand |
-| $10 \cdot 10 \cdot 10 \cdot 10 = 10,000$ | Ten thousand |
+| 1                                      | Um          |
+| $10 = 10$                                | Dez          |
+| $10 \cdot 10 = 100$                      | Cem  |
+| $10 \cdot 10 \cdot 10 = 1000$            | Mil |
+| $10 \cdot 10 \cdot 10 \cdot 10 = 10.000$ | Dez mil |
 
-Table 5.1
+Tabela 5.1
 
-How are decimals related to fractions? Table 5.2 shows the relation.
+Como os decimais se relacionam com as frações? A Tabela 5.2 mostra a relação.
 
-| Decimal    | Fraction             | Name               |
+| Decimal    | Fração             | Nome               |
 |------------|----------------------|--------------------|
-| 0.1    | $\frac{1}{10}$     | One tenth          |
-| 0.01   | $\frac{1}{100}$    | One hundredth      |
-| 0.001  | $\frac{1}{1,000}$  | One thousandth     |
-| 0.0001 | $\frac{1}{10,000}$ | One ten-thousandth |
+| 0,1    | $\frac{1}{10}$     | Um décimo          |
+| 0,01   | $\frac{1}{100}$    | Um centésimo      |
+| 0,001  | $\frac{1}{1.000}$  | Um milésimo     |
+| 0,0001 | $\frac{1}{10.000}$ | Um décimo de milésimo |
 
-Table 5.2
+Tabela 5.2
 
-When we name a whole number, the name corresponds to the place value based on the powers of ten. In Whole Numbers, we learned to read 10,000 as *ten thousand*. Likewise, the names of the decimal places correspond to their fraction values. Notice how the place value names in Figure 5.2 relate to the names of the fractions from Table 5.2.
+Quando nomeamos um número natural, o nome corresponde ao valor posicional baseado nas potências de dez. Em Números Naturais, aprendemos a ler 10.000 como *dez mil*. Da mesma forma, os nomes das casas decimais correspondem aos seus valores fracionários. Observe como os nomes dos valores posicionais na Figura 5.2 se relacionam com os nomes das frações da Tabela 5.2.
 
-![This chart illustrates place values to the left and right of the decimal point.](/diagrams/prealgebra/5.2.png)
+![Este quadro ilustra os valores posicionais à esquerda e à direita da vírgula decimal.](/diagrams/prealgebra/5.2.png)
 
-*Figure 5.2 This chart illustrates place values to the left and right of the decimal point.*
+*Figura 5.2 Este quadro ilustra os valores posicionais à esquerda e à direita da vírgula decimal.*
 
-Notice two important facts shown in Figure 5.2.
+Observe dois fatos importantes mostrados na Figura 5.2.
 
-- The “th” at the end of the name means the number is a fraction. “One thousand” is a number larger than one, but “one thousandth” is a number smaller than one.
-- The tenths place is the first place to the right of the decimal, but the tens place is two places to the left of the decimal.
+- O “ésimo” no final do nome significa que o número é uma fração. “Mil” é um número maior que um, mas “um milésimo” é um número menor que um.
+- A casa dos décimos é a primeira casa à direita da vírgula decimal, mas a casa das dezenas fica duas casas à esquerda da vírgula decimal.
 
-Remember that $\text{\$5}.03$ lunch? We read $\text{\$5.03}$ as *five dollars and three cents*. Naming decimals (those that don’t represent money) is done in a similar way. We read the number 5.03 as *five and three hundredths*.
+Lembra-se do almoço de $\text{\$5},03$? Lemos $\text{\$5,03}$ como *cinco dólares e três centavos*. Nomear decimais (aqueles que não representam dinheiro) é feito de forma semelhante. Lemos o número 5,03 como *cinco e três centésimos*.
 
-We sometimes need to translate a number written in decimal notation into words. As shown in Figure 5.3, we write the amount on a check in both words and numbers.
+Às vezes precisamos traduzir um número escrito em notação decimal para palavras. Como mostrado na Figura 5.3, escrevemos o valor em um cheque tanto em palavras quanto em números.
 
-![When we write a check, we write the amount as a decimal number as well as in words. The bank looks at the check to make sure both numbers match. This helps prevent errors.](/diagrams/prealgebra/5.3.png)
+![Quando escrevemos um cheque, escrevemos o valor como um número decimal e também em palavras. O banco examina o cheque para garantir que os dois números coincidam. Isso ajuda a evitar erros.](/diagrams/prealgebra/5.3.png)
 
-*Figure 5.3 When we write a check, we write the amount as a decimal number as well as in words. The bank looks at the check to make sure both numbers match. This helps prevent errors.*
+*Figura 5.3 Quando escrevemos um cheque, escrevemos o valor como um número decimal e também em palavras. O banco examina o cheque para garantir que os dois números coincidam. Isso ajuda a evitar erros.*
 
 |  |  |
 |----|----|
-| Let’s try naming a decimal, such as 15.68. |  |
-| We start by naming the number to the left of the decimal. | fifteen\_\_\_\_\_\_ |
-| We use the word “and” to indicate the decimal point. | fifteen and\_\_\_\_\_ |
-| Then we name the number to the right of the decimal point as if it were a whole number. | fifteen and sixty-eight\_\_\_\_\_ |
-| Last, name the decimal place of the last digit. | fifteen and sixty-eight hundredths |
+| Vamos tentar nomear um decimal, como 15,68. |  |
+| Começamos nomeando o número à esquerda da vírgula decimal. | quinze\_\_\_\_\_\_ |
+| Usamos a palavra “e” para indicar a vírgula decimal. | quinze e\_\_\_\_\_ |
+| Em seguida, nomeamos o número à direita da vírgula decimal como se fosse um número natural. | quinze e sessenta e oito\_\_\_\_\_ |
+| Por último, nomeamos a casa decimal do último algarismo. | quinze e sessenta e oito centésimos |
 
-The number 15.68 is read *fifteen and sixty-eight hundredths*.
+O número 15,68 é lido como *quinze e sessenta e oito centésimos*.
 
-### How To
+### Como fazer
 
-#### Name a decimal number.
+#### Nomear um número decimal.
 
-- Name the number to the left of the decimal point.
-- Write “and” for the decimal point.
-- Name the “number” part to the right of the decimal point as if it were a whole number.
-- Name the decimal place of the last digit.
+- Nomeie o número à esquerda da vírgula decimal.
+- Escreva “e” para a vírgula decimal.
+- Nomeie a “parte numérica” à direita da vírgula decimal como se fosse um número natural.
+- Nomeie a casa decimal do último algarismo.
 
-### Example 5.1
+### Exemplo 5.1
 
-Name each decimal: (a)4.3 (b)2.45 (c)0.009 (d)$-15.571.$
+Nomeie cada decimal: (a)4,3 (b)2,45 (c)0,009 (d)$-15,571.$
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
 | (a) |  |
-|  | 4.3 |
-| Name the number to the left of the decimal point. | four\_\_\_\_\_ |
-| Write "and" for the decimal point. | four and\_\_\_\_\_ |
-| Name the number to the right of the decimal point as if it were a whole number. | four and three\_\_\_\_\_ |
-| Name the decimal place of the last digit. | four and three tenths |
+|  | 4,3 |
+| Nomeie o número à esquerda da vírgula decimal. | quatro\_\_\_\_\_ |
+| Escreva "e" para a vírgula decimal. | quatro e\_\_\_\_\_ |
+| Nomeie o número à direita da vírgula decimal como se fosse um número natural. | quatro e três\_\_\_\_\_ |
+| Nomeie a casa decimal do último algarismo. | quatro e três décimos |
 
 |  |  |
 |----|----|
 | (b) |  |
-|  | 2.45 |
-| Name the number to the left of the decimal point. | two\_\_\_\_\_ |
-| Write "and" for the decimal point. | two and\_\_\_\_\_ |
-| Name the number to the right of the decimal point as if it were a whole number. | two and forty-five\_\_\_\_\_ |
-| Name the decimal place of the last digit. | two and forty-five hundredths |
+|  | 2,45 |
+| Nomeie o número à esquerda da vírgula decimal. | dois\_\_\_\_\_ |
+| Escreva "e" para a vírgula decimal. | dois e\_\_\_\_\_ |
+| Nomeie o número à direita da vírgula decimal como se fosse um número natural. | dois e quarenta e cinco\_\_\_\_\_ |
+| Nomeie a casa decimal do último algarismo. | dois e quarenta e cinco centésimos |
 
 |  |  |
 |----|----|
 | (c) |  |
-|  | 0.009 |
-| Name the number to the left of the decimal point. | Zero is the number to the left of the decimal; it is not included in the name. |
-| Name the number to the right of the decimal point as if it were a whole number. | nine\_\_\_\_\_ |
-| Name the decimal place of the last digit. | nine thousandths |
+|  | 0,009 |
+| Nomeie o número à esquerda da vírgula decimal. | Zero é o número à esquerda da vírgula decimal; ele não é incluído no nome. |
+| Nomeie o número à direita da vírgula decimal como se fosse um número natural. | nove\_\_\_\_\_ |
+| Nomeie a casa decimal do último algarismo. | nove milésimos |
 
 |  |  |
 |----|----|
 | (d) |  |
-|  | $- 15.571$ |
-| Name the number to the left of the decimal point. | negative fifteen |
-| Write "and" for the decimal point. | negative fifteen and\_\_\_\_\_ |
-| Name the number to the right of the decimal point as if it were a whole number. | negative fifteen and five hundred seventy-one\_\_\_\_\_ |
-| Name the decimal place of the last digit. | negative fifteen and five hundred seventy-one thousandths |
+|  | $- 15,571$ |
+| Nomeie o número à esquerda da vírgula decimal. | quinze negativo |
+| Escreva "e" para a vírgula decimal. | quinze negativo e\_\_\_\_\_ |
+| Nomeie o número à direita da vírgula decimal como se fosse um número natural. | quinze negativo e quinhentos e setenta e um\_\_\_\_\_ |
+| Nomeie a casa decimal do último algarismo. | quinze negativo e quinhentos e setenta e um milésimos |
 
-### Try It 5.1
+### Tente 5.1
 
-Name each decimal:
+Nomeie cada decimal:
 
-(a)6.7 (b)19.58 (c)0.018 (d)$-2.053$
+(a)6,7 (b)19,58 (c)0,018 (d)$-2,053$
 
-### Try It 5.2
+### Tente 5.2
 
-Name each decimal:
+Nomeie cada decimal:
 
-(a)5.8 (b)3.57 (c)0.005 (d)$-13.461$
+(a)5,8 (b)3,57 (c)0,005 (d)$-13,461$
 
-### Write Decimals
+### Escrever decimais
 
-Now we will translate the name of a decimal number into decimal notation. We will reverse the procedure we just used.
+Agora vamos traduzir o nome de um número decimal para a notação decimal. Vamos inverter o procedimento que acabamos de usar.
 
-Let’s start by writing the number six and seventeen hundredths:
+Vamos começar escrevendo o número seis e dezessete centésimos:
 
 <table class="unnumbered unstyled" data-id="eip-id1168469639112" data-label="" data-summary="." role="presentation">
 <colgroup>
@@ -149,71 +149,71 @@ Let’s start by writing the number six and seventeen hundredths:
 <tbody>
 <tr>
 <td></td>
-<td>six and seventeen hundredths</td>
+<td>seis e dezessete centésimos</td>
 </tr>
 <tr>
-<td>The word <em>and</em> tells us to place a decimal point.</td>
-<td>___.___</td>
+<td>A palavra <em>e</em> nos diz para colocar uma vírgula decimal.</td>
+<td>___,___</td>
 </tr>
 <tr>
-<td>The word before <em>and</em> is the whole number; write it to the left of the decimal point.</td>
-<td>6._____</td>
+<td>A palavra antes de <em>e</em> é o número inteiro; escreva-o à esquerda da vírgula decimal.</td>
+<td>6,_____</td>
 </tr>
 <tr>
-<td>The decimal part is seventeen hundredths.<br />
-Mark two places to the right of the decimal point for hundredths.</td>
-<td>6._ _</td>
+<td>A parte decimal é dezessete centésimos.<br />
+Marque duas casas à direita da vírgula decimal para os centésimos.</td>
+<td>6,_ _</td>
 </tr>
 <tr>
-<td>Write the numerals for seventeen in the places marked.</td>
-<td>6.17</td>
+<td>Escreva os algarismos de dezessete nas casas marcadas.</td>
+<td>6,17</td>
 </tr>
 </tbody>
 </table>
 
-### Example 5.2
+### Exemplo 5.2
 
-Write fourteen and thirty-seven hundredths as a decimal.
+Escreva catorze e trinta e sete centésimos como um decimal.
 
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-|  | fourteen and thirty-seven hundredths |
-| Place a decimal point under the word ‘and’. | \_\_\_\_\_\_. \_\_\_\_\_\_\_\_\_ |
-| Translate the words before ‘and’ into the whole number and place it to the left of the decimal point. | 14\. \_\_\_\_\_\_\_\_\_ |
-| Mark two places to the right of the decimal point for “hundredths”. | 14.\_\_ \_\_ |
-| Translate the words after “and” and write the number to the right of the decimal point. | 14.37 |
-|  | Fourteen and thirty-seven hundredths is written 14.37. |
+|  | catorze e trinta e sete centésimos |
+| Coloque uma vírgula decimal sob a palavra ‘e’. | \_\_\_\_\_\_, \_\_\_\_\_\_\_\_\_ |
+| Traduza as palavras antes de ‘e’ para o número inteiro e coloque-o à esquerda da vírgula decimal. | 14, \_\_\_\_\_\_\_\_\_ |
+| Marque duas casas à direita da vírgula decimal para “centésimos”. | 14,\_\_ \_\_ |
+| Traduza as palavras depois de “e” e escreva o número à direita da vírgula decimal. | 14,37 |
+|  | Catorze e trinta e sete centésimos é escrito 14,37. |
 
-### Try It 5.3
+### Tente 5.3
 
-Write as a decimal: thirteen and sixty-eight hundredths.
+Escreva como um decimal: treze e sessenta e oito centésimos.
 
-### Try It 5.4
+### Tente 5.4
 
-Write as a decimal: five and eight hundred ninety-four thousandths.
+Escreva como um decimal: cinco e oitocentos e noventa e quatro milésimos.
 
-### How To
+### Como fazer
 
-#### Write a decimal number from its name.
+#### Escrever um número decimal a partir do seu nome.
 
-1.  Step 1. Look for the word “and”, it locates the decimal point.
-2.  Step 2. Mark the number of decimal places needed to the right of the decimal point by noting the place value indicated by the last word.
-    - Place a decimal point under the word “and.” Translate the words before “and” into the whole number and place it to the left of the decimal point.
-    - If there is no “and,” write a “0” with a decimal point to its right.
-3.  Step 3. Translate the words after “and” into the number to the right of the decimal point. Write the number in the spaces, putting the final digit in the last place.
-4.  Step 4. Fill in zeros for place holders as needed.
+1.  Passo 1. Procure a palavra “e”, ela localiza a vírgula decimal.
+2.  Passo 2. Marque o número de casas decimais necessárias à direita da vírgula decimal observando o valor posicional indicado pela última palavra.
+    - Coloque uma vírgula decimal sob a palavra “e”. Traduza as palavras antes de “e” para o número inteiro e coloque-o à esquerda da vírgula decimal.
+    - Se não houver “e”, escreva um “0” com uma vírgula decimal à sua direita.
+3.  Passo 3. Traduza as palavras depois de “e” para o número à direita da vírgula decimal. Escreva o número nos espaços, colocando o algarismo final na última casa.
+4.  Passo 4. Preencha com zeros como marcadores de posição conforme necessário.
 
-The second bullet in Step 2 is needed for decimals that have no whole number part, like ‘nine thousandths’. We recognize them by the words that indicate the place value after the decimal – such as ‘tenths’ or ‘hundredths.’ Since there is no whole number, there is no ‘and.’ We start by placing a zero to the left of the decimal and continue by filling in the numbers to the right, as we did above.
+O segundo item do Passo 2 é necessário para decimais que não têm parte inteira, como ‘nove milésimos’. Reconhecemo-los pelas palavras que indicam o valor posicional após a vírgula decimal – como ‘décimos’ ou ‘centésimos’. Como não há número inteiro, não há ‘e’. Começamos colocando um zero à esquerda da vírgula decimal e continuamos preenchendo os números à direita, como fizemos acima.
 
-### Example 5.3
+### Exemplo 5.3
 
-Write twenty-four thousandths as a decimal.
+Escreva vinte e quatro milésimos como um decimal.
 
-#### Solution
+#### Solução
 
-<table class="unnumbered unstyled" data-id="eip-id1168466165707" data-label="" data-summary="The first line says, “twenty-four thousandths”. The next line says, “Look for the word &#39;and&#39;. There is no &#39;and&#39; so start with 0. The next line says, “To the right of the decimal point, put three decimal places for thousandths.” There is an image of a zero followed by a decimal point, then three lines labeled from left to right as tenths, hundredths, thousandths. The next line says, “Write the number 24 with the 4 in the thousandths place.” The same image as the last line is shown with 2 above the hundredths line and 4 above the thousandths line. The next line says, “Put zeros as placeholders in the remaining decimal places.” 0.024 is shown. The last line says, “So, twenty-four thousandths is written 0.024.”" role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168466165707" data-label="" data-summary="A primeira linha diz: “vinte e quatro milésimos”. A linha seguinte diz: “Procure a palavra &#39;e&#39;. Não há &#39;e&#39;, então comece com 0. A linha seguinte diz: “À direita da vírgula decimal, coloque três casas decimais para os milésimos.” Há uma imagem de um zero seguido de uma vírgula decimal, depois três linhas rotuladas da esquerda para a direita como décimos, centésimos, milésimos. A linha seguinte diz: “Escreva o número 24 com o 4 na casa dos milésimos.” A mesma imagem da última linha é mostrada com 2 acima da linha dos centésimos e 4 acima da linha dos milésimos. A linha seguinte diz: “Coloque zeros como marcadores de posição nas casas decimais restantes.” 0,024 é mostrado. A última linha diz: “Então, vinte e quatro milésimos é escrito 0,024.”" role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -221,95 +221,95 @@ Write twenty-four thousandths as a decimal.
 <tbody>
 <tr>
 <td></td>
-<td>twenty-four thousandths</td>
+<td>vinte e quatro milésimos</td>
 </tr>
 <tr>
-<td>Look for the word "and".</td>
-<td>There is no "and" so start with 0<br />
-0.</td>
+<td>Procure a palavra "e".</td>
+<td>Não há "e", então comece com 0<br />
+0,</td>
 </tr>
 <tr>
-<td>To the right of the decimal point, put three decimal places for thousandths.</td>
+<td>À direita da vírgula decimal, coloque três casas decimais para os milésimos.</td>
 <td data-align="left"></td>
 </tr>
 <tr>
-<td>Write the number 24 with the 4 in the thousandths place.</td>
+<td>Escreva o número 24 com o 4 na casa dos milésimos.</td>
 <td data-align="left"></td>
 </tr>
 <tr>
-<td>Put zeros as placeholders in the remaining decimal places.</td>
-<td>0.024</td>
+<td>Coloque zeros como marcadores de posição nas casas decimais restantes.</td>
+<td>0,024</td>
 </tr>
 <tr>
 <td></td>
-<td>So, twenty-four thousandths is written 0.024</td>
+<td>Então, vinte e quatro milésimos é escrito 0,024</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 5.5
+### Tente 5.5
 
-Write as a decimal: fifty-eight thousandths.
+Escreva como um decimal: cinquenta e oito milésimos.
 
-### Try It 5.6
+### Tente 5.6
 
-Write as a decimal: sixty-seven thousandths.
+Escreva como um decimal: sessenta e sete milésimos.
 
-Before we move on to our next objective, think about money again. We know that $\text{\$1}$ is the same as $\text{\$1.00}.$ The way we write $\text{\$1}\ {({\text{or}\ \text{\$1.00}})}$ depends on the context. In the same way, integers can be written as decimals with as many zeros as needed to the right of the decimal.
+Antes de passarmos ao nosso próximo objetivo, pense sobre dinheiro novamente. Sabemos que $\text{\$1}$ é o mesmo que $\text{\$1,00}.$ A forma como escrevemos $\text{\$1}\ {({\text{ou}\ \text{\$1,00}})}$ depende do contexto. Da mesma forma, os números inteiros podem ser escritos como decimais com tantos zeros quantos forem necessários à direita da vírgula decimal.
 
 $$
 \begin{array}{lccl}
-{5 = 5.0} & & & {-2 = -2.0} \\
-{5 = 5.00} & & & {-2 = -2.00} \\
-{5 = 5.000} & & & {-2 = -2.000}
+{5 = 5,0} & & & {-2 = -2,0} \\
+{5 = 5,00} & & & {-2 = -2,00} \\
+{5 = 5,000} & & & {-2 = -2,000}
 \end{array}
 $$
 
 $$
-\text{and so on…}
+\text{e assim por diante…}
 $$
 
-### Convert Decimals to Fractions or Mixed Numbers
+### Converter decimais em frações ou números mistos
 
-We often need to rewrite decimals as fractions or mixed numbers. Let’s go back to our lunch order to see how we can convert decimal numbers to fractions. We know that $\text{\$5.03}$ means 5 dollars and 3 cents. Since there are 100 cents in one dollar, 3 cents means $\frac{3}{100}$ of a dollar, so $0.03 = \frac{3}{100}.$
+Frequentemente precisamos reescrever decimais como frações ou números mistos. Vamos voltar ao nosso pedido de almoço para ver como podemos converter números decimais em frações. Sabemos que $\text{\$5,03}$ significa 5 dólares e 3 centavos. Como há 100 centavos em um dólar, 3 centavos significa $\frac{3}{100}$ de um dólar, então $0,03 = \frac{3}{100}.$
 
-We convert decimals to fractions by identifying the place value of the farthest right digit. In the decimal 0.03, the 3 is in the hundredths place, so 100 is the denominator of the fraction equivalent to 0.03.
-
-$$
-0.03 = \frac{3}{100}
-$$
-
-For our $\text{\$5.03}$ lunch, we can write the decimal 5.03 as a mixed number.
+Convertemos decimais em frações identificando o valor posicional do algarismo mais à direita. No decimal 0,03, o 3 está na casa dos centésimos, então 100 é o denominador da fração equivalente a 0,03.
 
 $$
-5.03 = 5\frac{3}{100}
+0,03 = \frac{3}{100}
 $$
 
-Notice that when the number to the left of the decimal is zero, we get a proper fraction. When the number to the left of the decimal is not zero, we get a mixed number.
+Para o nosso almoço de $\text{\$5,03}$, podemos escrever o decimal 5,03 como um número misto.
 
-### How To
+$$
+5,03 = 5\frac{3}{100}
+$$
 
-#### Convert a decimal number to a fraction or mixed number.
+Observe que quando o número à esquerda da vírgula decimal é zero, obtemos uma fração própria. Quando o número à esquerda da vírgula decimal não é zero, obtemos um número misto.
 
-1.  Step 1. Look at the number to the left of the decimal.
-    - If it is zero, the decimal converts to a proper fraction.
-    - If it is not zero, the decimal converts to a mixed number.
-      - Write the whole number.
-2.  Step 2. Determine the place value of the final digit.
-3.  Step 3. Write the fraction.
-    - numerator, the ‘numbers’ to the right of the decimal point
-    - denominator, the place value corresponding to the final digit
-4.  Step 4. Simplify the fraction, if possible.
+### Como fazer
 
-### Example 5.4
+#### Converter um número decimal em uma fração ou número misto.
 
-Write each of the following decimal numbers as a fraction or a mixed number:
+1.  Passo 1. Observe o número à esquerda da vírgula decimal.
+    - Se for zero, o decimal se converte em uma fração própria.
+    - Se não for zero, o decimal se converte em um número misto.
+      - Escreva o número inteiro.
+2.  Passo 2. Determine o valor posicional do algarismo final.
+3.  Passo 3. Escreva a fração.
+    - numerador, os ‘números’ à direita da vírgula decimal
+    - denominador, o valor posicional correspondente ao algarismo final
+4.  Passo 4. Simplifique a fração, se possível.
 
-(a)4.09 (b)3.7 (c)$-0.286$
+### Exemplo 5.4
 
-#### Solution
+Escreva cada um dos seguintes números decimais como uma fração ou um número misto:
 
-<table class="unnumbered unstyled" data-id="eip-id1168466515055" data-label="" data-summary="The first line shows 4.09. The next line says, “There is a 4 to the left of he decimal point. Write &#39;4&#39; as the whole number part of the mixed number.” An image of 4 next to an empty rectangle over an empty rectangle is shown. The next line says, “Determine the place value of the final digit.” The original number is shown with tenths written below the 0 and hundredths written below the 9. The next line says, “Write the fraction. Write 9 in the numerator as it is the number to the right of the decimal point.” An image of 4 next to a 9 over an empty rectangle is shown. The next line says, “Write 100 in the denominator as the place of the final digit, 9, is hundredths.” 4 and 9 over 100 is shown. The last line says, “The fraction is in simplest form. So, 4.09 equals 4 and 9 over 100.”" role="presentation">
+(a)4,09 (b)3,7 (c)$-0,286$
+
+#### Solução
+
+<table class="unnumbered unstyled" data-id="eip-id1168466515055" data-label="" data-summary="A primeira linha mostra 4,09. A linha seguinte diz: “Há um 4 à esquerda da vírgula decimal. Escreva &#39;4&#39; como a parte inteira do número misto.” Uma imagem de 4 ao lado de um retângulo vazio sobre um retângulo vazio é mostrada. A linha seguinte diz: “Determine o valor posicional do algarismo final.” O número original é mostrado com décimos escritos abaixo do 0 e centésimos escritos abaixo do 9. A linha seguinte diz: “Escreva a fração. Escreva 9 no numerador, pois é o número à direita da vírgula decimal.” Uma imagem de 4 ao lado de um 9 sobre um retângulo vazio é mostrada. A linha seguinte diz: “Escreva 100 no denominador, pois a casa do algarismo final, 9, é centésimos.” 4 e 9 sobre 100 é mostrado. A última linha diz: “A fração está na forma irredutível. Então, 4,09 é igual a 4 e 9 sobre 100.”" role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -321,36 +321,36 @@ Write each of the following decimal numbers as a fraction or a mixed number:
 </tr>
 <tr>
 <td></td>
-<td>4.09</td>
+<td>4,09</td>
 </tr>
 <tr>
-<td>There is a 4 to the left of the decimal point.<br />
-Write "4" as the whole number part of the mixed number.</td>
+<td>Há um 4 à esquerda da vírgula decimal.<br />
+Escreva "4" como a parte inteira do número misto.</td>
 <td></td>
 </tr>
 <tr>
-<td>Determine the place value of the final digit.</td>
+<td>Determine o valor posicional do algarismo final.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write the fraction.<br />
-Write 9 in the numerator as it is the number to the right of the decimal point.</td>
+<td>Escreva a fração.<br />
+Escreva 9 no numerador, pois é o número à direita da vírgula decimal.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write 100 in the denominator as the place value of the final digit, 9, is hundredth.</td>
+<td>Escreva 100 no denominador, pois o valor posicional do algarismo final, 9, é centésimos.</td>
 <td></td>
 </tr>
 <tr>
-<td>The fraction is in simplest form.</td>
+<td>A fração está na forma irredutível.</td>
 <td></td>
 </tr>
 </tbody>
 </table>
 
-Did you notice that the number of zeros in the denominator is the same as the number of decimal places?
+Você notou que o número de zeros no denominador é o mesmo que o número de casas decimais?
 
-<table class="unnumbered unstyled" data-id="eip-id1168468328458" data-label="" data-summary="The first line shows 3.7. The next line says, “There is a 3 to the left of he decimal point. Write &#39;3&#39; as the whole number part of the mixed number.” An image of 3 next to an empty rectangle over an empty rectangle is shown. The next line says, “Determine the place value of the final digit.” The original number is shown with tenths written below the 7. The next line says, “Write the fraction. Write 7 in the numerator as it is the number to the right of the decimal point.” An image of 3 next to a 7 over an empty rectangle is shown. The next line says, “Write 10 in the denominator as the place of the final digit, 7, is tenths.”  3 and 7 over 100 is shown. The last line says, “The fraction is in simplest form. So, 3.7 equals 3 and 7 over 10.”" role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168468328458" data-label="" data-summary="A primeira linha mostra 3,7. A linha seguinte diz: “Há um 3 à esquerda da vírgula decimal. Escreva &#39;3&#39; como a parte inteira do número misto.” Uma imagem de 3 ao lado de um retângulo vazio sobre um retângulo vazio é mostrada. A linha seguinte diz: “Determine o valor posicional do algarismo final.” O número original é mostrado com décimos escritos abaixo do 7. A linha seguinte diz: “Escreva a fração. Escreva 7 no numerador, pois é o número à direita da vírgula decimal.” Uma imagem de 3 ao lado de um 7 sobre um retângulo vazio é mostrada. A linha seguinte diz: “Escreva 10 no denominador, pois a casa do algarismo final, 7, é décimos.” 3 e 7 sobre 100 é mostrado. A última linha diz: “A fração está na forma irredutível. Então, 3,7 é igual a 3 e 7 sobre 10.”" role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -362,34 +362,34 @@ Did you notice that the number of zeros in the denominator is the same as the nu
 </tr>
 <tr>
 <td></td>
-<td>3.7</td>
+<td>3,7</td>
 </tr>
 <tr>
-<td>There is a 3 to the left of the decimal point.<br />
-Write "3" as the whole number part of the mixed number.</td>
+<td>Há um 3 à esquerda da vírgula decimal.<br />
+Escreva "3" como a parte inteira do número misto.</td>
 <td></td>
 </tr>
 <tr>
-<td>Determine the place value of the final digit.</td>
+<td>Determine o valor posicional do algarismo final.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write the fraction.<br />
-Write 7 in the numerator as it is the number to the right of the decimal point.</td>
+<td>Escreva a fração.<br />
+Escreva 7 no numerador, pois é o número à direita da vírgula decimal.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write 10 in the denominator as the place value of the final digit, 7, is tenths.</td>
+<td>Escreva 10 no denominador, pois o valor posicional do algarismo final, 7, é décimos.</td>
 <td></td>
 </tr>
 <tr>
-<td>The fraction is in simplest form.</td>
+<td>A fração está na forma irredutível.</td>
 <td></td>
 </tr>
 </tbody>
 </table>
 
-<table class="unnumbered unstyled" data-id="eip-id1168468662484" data-label="" data-summary="The first line shows negative 0.286. The next line says, “There is a 0 to the left of the decimal point. Write a negative sign before the fraction.” An image of a negative sign next to an empty rectangle over an empty rectangle is shown. The next line says, “Determine the place value of the final digit and write it in the denominator.” The original number is shown with tenths written below the 2, hundredths written below the 8, and thousandths written below the 6. The next line says, “Write the fraction. Write 286 in the numerator as it is the number to the right of the decimal point. Write 1000 in the denominator as the place value of the final digit, 6, is thousandths.” Negative 286 over 1000 is shown. The last line says, “We remove a common factor of 2 to simplify the fraction.” Negative 143 over 500 is shown." role="presentation">
+<table class="unnumbered unstyled" data-id="eip-id1168468662484" data-label="" data-summary="A primeira linha mostra menos 0,286. A linha seguinte diz: “Há um 0 à esquerda da vírgula decimal. Escreva um sinal de menos antes da fração.” Uma imagem de um sinal de menos ao lado de um retângulo vazio sobre um retângulo vazio é mostrada. A linha seguinte diz: “Determine o valor posicional do algarismo final e escreva-o no denominador.” O número original é mostrado com décimos escritos abaixo do 2, centésimos escritos abaixo do 8 e milésimos escritos abaixo do 6. A linha seguinte diz: “Escreva a fração. Escreva 286 no numerador, pois é o número à direita da vírgula decimal. Escreva 1000 no denominador, pois o valor posicional do algarismo final, 6, é milésimos.” Menos 286 sobre 1000 é mostrado. A última linha diz: “Removemos um fator comum de 2 para simplificar a fração.” Menos 143 sobre 500 é mostrado." role="presentation">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -401,151 +401,151 @@ Write 7 in the numerator as it is the number to the right of the decimal point.<
 </tr>
 <tr>
 <td></td>
-<td>−0.286</td>
+<td>−0,286</td>
 </tr>
 <tr>
-<td>There is a 0 to the left of the decimal point.<br />
-Write a negative sign before the fraction.</td>
+<td>Há um 0 à esquerda da vírgula decimal.<br />
+Escreva um sinal de menos antes da fração.</td>
 <td></td>
 </tr>
 <tr>
-<td>Determine the place value of the final digit and write it in the denominator.</td>
+<td>Determine o valor posicional do algarismo final e escreva-o no denominador.</td>
 <td></td>
 </tr>
 <tr>
-<td>Write the fraction.<br />
-Write 286 in the numerator as it is the number to the right of the decimal point.<br />
-Write 1,000 in the denominator as the place value of the final digit, 6, is thousandths.</td>
+<td>Escreva a fração.<br />
+Escreva 286 no numerador, pois é o número à direita da vírgula decimal.<br />
+Escreva 1.000 no denominador, pois o valor posicional do algarismo final, 6, é milésimos.</td>
 <td></td>
 </tr>
 <tr>
-<td>We remove a common factor of 2 to simplify the fraction.</td>
+<td>Removemos um fator comum de 2 para simplificar a fração.</td>
 <td></td>
 </tr>
 </tbody>
 </table>
 
-### Try It 5.7
+### Tente 5.7
 
-Write as a fraction or mixed number. Simplify the answer if possible.
+Escreva como uma fração ou número misto. Simplifique a resposta se possível.
 
-(a)5.3 (b)6.07 (c)$-0.234$
+(a)5,3 (b)6,07 (c)$-0,234$
 
-### Try It 5.8
+### Tente 5.8
 
-Write as a fraction or mixed number. Simplify the answer if possible.
+Escreva como uma fração ou número misto. Simplifique a resposta se possível.
 
-(a)8.7 (b)1.03 (c)$-0.024$
+(a)8,7 (b)1,03 (c)$-0,024$
 
-### Locate Decimals on the Number Line
+### Localizar decimais na reta numérica
 
-Since decimals are forms of fractions, locating decimals on the number line is similar to locating fractions on the number line.
+Como os decimais são formas de frações, localizar decimais na reta numérica é semelhante a localizar frações na reta numérica.
 
-### Example 5.5
+### Exemplo 5.5
 
-Locate 0.4 on a number line.
+Localize 0,4 em uma reta numérica.
 
-#### Solution
+#### Solução
 
-The decimal 0.4 is equivalent to $\frac{4}{10},$ so 0.4 is located between 0 and 1. On a number line, divide the interval between 0 and 1 into 10 equal parts and place marks to separate the parts.
+O decimal 0,4 é equivalente a $\frac{4}{10},$ então 0,4 está localizado entre 0 e 1. Em uma reta numérica, divida o intervalo entre 0 e 1 em 10 partes iguais e coloque marcas para separar as partes.
 
-Label the marks 0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0. We write 0 as 0.0 and 1 as 1.0, so that the numbers are consistently in tenths. Finally, mark 0.4 on the number line.  
+Rotule as marcas 0,1, 0,2, 0,3, 0,4, 0,5, 0,6, 0,7, 0,8, 0,9, 1,0. Escrevemos 0 como 0,0 e 1 como 1,0, para que os números fiquem consistentemente em décimos. Por fim, marque 0,4 na reta numérica.  
 
-### Try It 5.9
+### Tente 5.9
 
-Locate 0.6 on a number line.
+Localize 0,6 em uma reta numérica.
 
-### Try It 5.10
+### Tente 5.10
 
-Locate 0.9 on a number line.
+Localize 0,9 em uma reta numérica.
 
-### Example 5.6
+### Exemplo 5.6
 
-Locate $-0.74$ on a number line.
+Localize $-0,74$ em uma reta numérica.
 
-#### Solution
+#### Solução
 
-The decimal $-0.74$ is equivalent to $- \frac{74}{100},$ so it is located between 0 and $-1.$ On a number line, mark off and label the multiples of $-0.10$ in the interval between 0 and $-1$ ($-0.10$, $-0.20$, etc.) and mark $-0.74$ between $-0.70$ and $-0.80,$ a little closer to $-0.70$.  
+O decimal $-0,74$ é equivalente a $- \frac{74}{100},$ então está localizado entre 0 e $-1.$ Em uma reta numérica, marque e rotule os múltiplos de $-0,10$ no intervalo entre 0 e $-1$ ($-0,10$, $-0,20$, etc.) e marque $-0,74$ entre $-0,70$ e $-0,80,$ um pouco mais próximo de $-0,70$.  
 
-### Try It 5.11
+### Tente 5.11
 
-Locate $-0.63$ on a number line.
+Localize $-0,63$ em uma reta numérica.
 
-### Try It 5.12
+### Tente 5.12
 
-Locate $-0.25$ on a number line.
+Localize $-0,25$ em uma reta numérica.
 
-### Order Decimals
+### Ordenar decimais
 
-Which is larger, 0.04 or $0.40?$
+Qual é maior, 0,04 ou $0,40?$
 
-If you think of this as money, you know that $\text{\$0.40}$ (forty cents) is greater than $\text{\$0.04}$ (four cents). So,
+Se você pensar nisso como dinheiro, sabe que $\text{\$0,40}$ (quarenta centavos) é maior que $\text{\$0,04}$ (quatro centavos). Então,
 
 $$
-0.40 > 0.04
+0,40 > 0,04
 $$
 
-In previous chapters, we used the number line to order numbers.
+Em capítulos anteriores, usamos a reta numérica para ordenar números.
 
 $$
 \begin{array}{l}
  \\
-{a < b ‘a\ \text{is less than}\ b'\ \text{when}\ a\ \text{is to the left of}\ b\ \text{on the number line}} \\
-{a > b ‘a\ \text{is greater than}\ b'\ \text{when}\ a\ \text{is to the right of}\ b\ \text{on the number line}}
+{a < b ‘a\ \text{é menor que}\ b'\ \text{quando}\ a\ \text{está à esquerda de}\ b\ \text{na reta numérica}} \\
+{a > b ‘a\ \text{é maior que}\ b'\ \text{quando}\ a\ \text{está à direita de}\ b\ \text{na reta numérica}}
 \end{array}
 $$
 
-Where are 0.04 and 0.40 located on the number line?
+Onde estão 0,04 e 0,40 na reta numérica?
 
-We see that 0.40 is to the right of 0.04. So we know $0.40 > 0.04.$
+Vemos que 0,40 está à direita de 0,04. Então sabemos que $0,40 > 0,04.$
 
-How does 0.31 compare to $0.308?$ This doesn’t translate into money to make the comparison easy. But if we convert 0.31 and 0.308 to fractions, we can tell which is larger.
+Como 0,31 se compara a $0,308?$ Isso não se traduz em dinheiro para facilitar a comparação. Mas se convertermos 0,31 e 0,308 em frações, podemos dizer qual é maior.
 
 |  |  |  |
 |----|----|----|
-|  | 0.31 | 0.308 |
-| Convert to fractions. | $\frac{31}{100}$ | $\frac{308}{1000}$ |
-| We need a common denominator to compare them. |  | $\frac{308}{1000}$ |
+|  | 0,31 | 0,308 |
+| Converta em frações. | $\frac{31}{100}$ | $\frac{308}{1000}$ |
+| Precisamos de um denominador comum para compará-las. |  | $\frac{308}{1000}$ |
 |  | $\frac{310}{1000}$ | $\frac{308}{1000}$ |
 
-Because $310 > 308,$ we know that $\frac{310}{1000} > \frac{308}{1000}.$ Therefore, $0.31 > 0.308.$
+Como $310 > 308,$ sabemos que $\frac{310}{1000} > \frac{308}{1000}.$ Portanto, $0,31 > 0,308.$
 
-Notice what we did in converting 0.31 to a fraction, we started with the fraction $\frac{31}{100}$ and ended with the equivalent fraction $\frac{310}{1000}.$ Converting $\frac{310}{1000}$ back to a decimal gives 0.310. So 0.31 is equivalent to 0.310. Writing zeros at the end of a decimal does not change its value.
-
-$$
-\frac{31}{100} = \frac{310}{1000}\text{and}\ 0.31 = 0.310
-$$
-
-If two decimals have the same value, they are said to be equivalent decimals.
+Observe o que fizemos ao converter 0,31 em uma fração: começamos com a fração $\frac{31}{100}$ e terminamos com a fração equivalente $\frac{310}{1000}.$ Converter $\frac{310}{1000}$ de volta para decimal dá 0,310. Então 0,31 é equivalente a 0,310. Escrever zeros no final de um decimal não altera seu valor.
 
 $$
-0.31 = 0.310
+\frac{31}{100} = \frac{310}{1000}\text{e}\ 0,31 = 0,310
 $$
 
-We say 0.31 and 0.310 are equivalent decimals.
+Se dois decimais têm o mesmo valor, dizemos que são decimais equivalentes.
 
-### Equivalent Decimals
+$$
+0,31 = 0,310
+$$
 
-Two decimals are equivalent decimals if they convert to equivalent fractions.
+Dizemos que 0,31 e 0,310 são decimais equivalentes.
 
-Remember, writing zeros at the end of a decimal does not change its value.
+### Decimais equivalentes
 
-### How To
+Dois decimais são decimais equivalentes se se convertem em frações equivalentes.
 
-#### Order decimals.
+Lembre-se: escrever zeros no final de um decimal não altera seu valor.
 
-1.  Step 1. Check to see if both numbers have the same number of decimal places. If not, write zeros at the end of the one with fewer digits to make them match.
-2.  Step 2. Compare the numbers to the right of the decimal point as if they were whole numbers.
-3.  Step 3. Order the numbers using the appropriate inequality sign.
+### Como fazer
 
-### Example 5.7
+#### Ordenar decimais.
 
-Order the following decimals using $< \ \text{or}\ \text{>:}$
+1.  Passo 1. Verifique se ambos os números têm o mesmo número de casas decimais. Se não tiverem, escreva zeros no final do que tem menos algarismos para igualá-los.
+2.  Passo 2. Compare os números à direita da vírgula decimal como se fossem números naturais.
+3.  Passo 3. Ordene os números usando o sinal de desigualdade apropriado.
 
-1.  (a)$0.64\ \text{\;\;}0.6$
-2.  (b)$0.83\ \text{\;\;}0.803$
+### Exemplo 5.7
 
-#### Solution
+Ordene os seguintes decimais usando $< \ \text{ou}\ \text{:>}$
+
+1.  (a)$0,64\ \text{\;\;}0,6$
+2.  (b)$0,83\ \text{\;\;}0,803$
+
+#### Solução
 
 <table class="unnumbered unstyled" data-id="eip-id1168466266395" data-label="" data-summary="." role="presentation">
 <colgroup>
@@ -559,21 +559,21 @@ Order the following decimals using $< \ \text{or}\ \text{>:}$
 </tr>
 <tr>
 <td></td>
-<td data-align="center">$ 0.64 \;\; 0.6$</td>
+<td data-align="center">$ 0,64 \;\; 0,6$</td>
 </tr>
 <tr>
-<td>Check to see if both numbers have the same number of decimal places. They do not, so write one zero at the right of 0.6.</td>
-<td data-align="center">$ 0.64 \;\; 0.60$</td>
+<td>Verifique se ambos os números têm o mesmo número de casas decimais. Não têm, então escreva um zero à direita de 0,6.</td>
+<td data-align="center">$ 0,64 \;\; 0,60$</td>
 </tr>
 <tr>
-<td>Compare the numbers to the right of the decimal point as if they were whole numbers.</td>
+<td>Compare os números à direita da vírgula decimal como se fossem números naturais.</td>
 <td data-align="center">$64 > 60$</td>
 </tr>
 <tr>
-<td>Order the numbers using the appropriate inequality sign.</td>
-<td data-align="center">$0.64 > 0.60$<br />
+<td>Ordene os números usando o sinal de desigualdade apropriado.</td>
+<td data-align="center">$0,64 > 0,60$<br />
 <br />
-$0.64 > 0.6$</td>
+$0,64 > 0,6$</td>
 </tr>
 </tbody>
 </table>
@@ -590,46 +590,46 @@ $0.64 > 0.6$</td>
 </tr>
 <tr>
 <td></td>
-<td data-align="center">$ 0.83 \;\; 0.803$</td>
+<td data-align="center">$ 0,83 \;\; 0,803$</td>
 </tr>
 <tr>
-<td>Check to see if both numbers have the same number of decimal places. They do not, so write one zero at the right of 0.83.</td>
-<td data-align="center">$ 0.830 \;\; 0.803$</td>
+<td>Verifique se ambos os números têm o mesmo número de casas decimais. Não têm, então escreva um zero à direita de 0,83.</td>
+<td data-align="center">$ 0,830 \;\; 0,803$</td>
 </tr>
 <tr>
-<td>Compare the numbers to the right of the decimal point as if they were whole numbers.</td>
+<td>Compare os números à direita da vírgula decimal como se fossem números naturais.</td>
 <td data-align="center">$830 > 803$</td>
 </tr>
 <tr>
-<td>Order the numbers using the appropriate inequality sign.</td>
-<td data-align="center">$0.830 > 0.803$<br />
+<td>Ordene os números usando o sinal de desigualdade apropriado.</td>
+<td data-align="center">$0,830 > 0,803$<br />
 <br />
-$0.83 > 0.803$</td>
+$0,83 > 0,803$</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 5.13
+### Tente 5.13
 
-Order each of the following pairs of numbers, using $< \ \text{or}\ \text{>:}$
+Ordene cada um dos seguintes pares de números, usando $< \ \text{ou}\ \text{:>}$
 
-(a)$0.42\text{\;\;}0.4$ (b)$0.76\text{\;\;}0.706$
+(a)$0,42\text{\;\;}0,4$ (b)$0,76\text{\;\;}0,706$
 
-### Try It 5.14
+### Tente 5.14
 
-Order each of the following pairs of numbers, using $< \ \text{or}\ \text{>:}$
+Ordene cada um dos seguintes pares de números, usando $< \ \text{ou}\ \text{:>}$
 
-(a)$0.1\text{\;\;}0.18$ (b)$0.305\text{\;\;}0.35$
+(a)$0,1\text{\;\;}0,18$ (b)$0,305\text{\;\;}0,35$
 
-When we order negative decimals, it is important to remember how to order negative integers. Recall that larger numbers are to the right on the number line. For example, because $-2$ lies to the right of $-3$ on the number line, we know that $-2 > -3.$ Similarly, smaller numbers lie to the left on the number line. For example, because $-9$ lies to the left of $-6$ on the number line, we know that $-9 < -6.$
+Quando ordenamos decimais negativos, é importante lembrar como ordenar números inteiros negativos. Lembre-se de que os números maiores estão à direita na reta numérica. Por exemplo, como $-2$ está à direita de $-3$ na reta numérica, sabemos que $-2 > -3.$ Da mesma forma, os números menores estão à esquerda na reta numérica. Por exemplo, como $-9$ está à esquerda de $-6$ na reta numérica, sabemos que $-9 < -6.$
 
-If we zoomed in on the interval between 0 and $-1,$ we would see in the same way that $-0.2 > -0.3\ \text{and}\ -0.9 < -0.6.$
+Se ampliássemos o intervalo entre 0 e $-1,$ veríamos da mesma forma que $-0,2 > -0,3\ \text{e}\ -0,9 < -0,6.$
 
-### Example 5.8
+### Exemplo 5.8
 
-Use $< \ \text{or}\  >$ to order. $-0.1\text{\;\;}-0.8.$
+Use $< \ \text{ou}\  >$ para ordenar. $-0,1\text{\;\;}-0,8.$
 
-#### Solution
+#### Solução
 
 <table class="unnumbered unstyled" data-id="eip-id1168468485697" data-label="" data-summary="." role="presentation">
 <colgroup>
@@ -639,111 +639,111 @@ Use $< \ \text{or}\  >$ to order. $-0.1\text{\;\;}-0.8.$
 <tbody>
 <tr>
 <td></td>
-<td>$  - 0.1 \;\;  - 0.8$</td>
+<td>$  - 0,1 \;\;  - 0,8$</td>
 </tr>
 <tr>
-<td>Write the numbers one under the other, lining up the decimal points.</td>
-<td>$-0.1$<br />
+<td>Escreva os números um sob o outro, alinhando as vírgulas decimais.</td>
+<td>$-0,1$<br />
 <br />
-$-0.8$</td>
+$-0,8$</td>
 </tr>
 <tr>
-<td>They have the same number of digits.</td>
+<td>Eles têm o mesmo número de algarismos.</td>
 <td></td>
 </tr>
 <tr>
-<td>Since $-1 > -8, -1$ tenth is greater than $-8$ tenths.</td>
-<td>$-0.1 > -0.8$</td>
+<td>Como $-1 > -8, -1$ décimo é maior que $-8$ décimos.</td>
+<td>$-0,1 > -0,8$</td>
 </tr>
 </tbody>
 </table>
 
-### Try It 5.15
+### Tente 5.15
 
-Order each of the following pairs of numbers, using $< \ \text{or}\ \text{>:}$
+Ordene cada um dos seguintes pares de números, usando $< \ \text{ou}\ \text{:>}$
 
-$-0.3\;\;\_-0.5$
+$-0,3\;\;\_-0,5$
 
-### Try It 5.16
+### Tente 5.16
 
-Order each of the following pairs of numbers, using $< \ \text{or}\ \text{>:}$
+Ordene cada um dos seguintes pares de números, usando $< \ \text{ou}\ \text{:>}$
 
-$-0.6\;\;\_-0.7$
+$-0,6\;\;\_-0,7$
 
-### Round Decimals
+### Arredondar decimais
 
-In the United States, gasoline prices are usually written with the decimal part as thousandths of a dollar. For example, a gas station might post the price of unleaded gas at $\text{\$3.279}$ per gallon. But if you were to buy exactly one gallon of gas at this price, you would pay $\text{\$3.28}$, because the final price would be rounded to the nearest cent. In Whole Numbers, we saw that we round numbers to get an approximate value when the exact value is not needed. Suppose we wanted to round $\text{\$2.72}$ to the nearest dollar. Is it closer to $\text{\$2}$ or to $\text{\$3}?$ What if we wanted to round $\text{\$2.72}$ to the nearest ten cents; is it closer to $\text{\$2.70}$ or to $\text{\$2.80}?$ The number lines in Figure 5.4 can help us answer those questions.
+Nos Estados Unidos, os preços da gasolina geralmente são escritos com a parte decimal em milésimos de dólar. Por exemplo, um posto de gasolina pode anunciar o preço da gasolina comum a $\text{\$3,279}$ por galão. Mas se você comprasse exatamente um galão de gasolina a esse preço, pagaria $\text{\$3,28}$, porque o preço final seria arredondado para o centavo mais próximo. Em Números Naturais, vimos que arredondamos números para obter um valor aproximado quando o valor exato não é necessário. Suponha que quiséssemos arredondar $\text{\$2,72}$ para o dólar mais próximo. Está mais próximo de $\text{\$2}$ ou de $\text{\$3}?$ E se quiséssemos arredondar $\text{\$2,72}$ para a dezena de centavos mais próxima; está mais próximo de $\text{\$2,70}$ ou de $\text{\$2,80}?$ As retas numéricas da Figura 5.4 podem nos ajudar a responder a essas perguntas.
 
-![(a) We see that 2.72 is closer to 3 than to 2. So, 2.72 rounded to the nearest whole number is 3. (b) We see that 2.72 is closer to 2.70 than 2.80. So we say that 2.72 rounded to the nearest tenth is 2.7.](/diagrams/prealgebra/5.4.png)
+![(a) Vemos que 2,72 está mais próximo de 3 do que de 2. Então, 2,72 arredondado para o número inteiro mais próximo é 3. (b) Vemos que 2,72 está mais próximo de 2,70 do que de 2,80. Então dizemos que 2,72 arredondado para o décimo mais próximo é 2,7.](/diagrams/prealgebra/5.4.png)
 
-*Figure 5.4 (a) We see that 2.72 is closer to 3 than to 2. So, 2.72 rounded to the nearest whole number is 3. (b) We see that 2.72 is closer to 2.70 than 2.80. So we say that 2.72 rounded to the nearest tenth is 2.7.*
+*Figura 5.4 (a) Vemos que 2,72 está mais próximo de 3 do que de 2. Então, 2,72 arredondado para o número inteiro mais próximo é 3. (b) Vemos que 2,72 está mais próximo de 2,70 do que de 2,80. Então dizemos que 2,72 arredondado para o décimo mais próximo é 2,7.*
 
-Can we round decimals without number lines? Yes! We use a method based on the one we used to round whole numbers.
+Podemos arredondar decimais sem retas numéricas? Sim! Usamos um método baseado no que usamos para arredondar números naturais.
 
-### How To
+### Como fazer
 
-#### Round a decimal.
+#### Arredondar um decimal.
 
-1.  Step 1. Locate the given place value and mark it with an arrow.
-2.  Step 2. Underline the digit to the right of the given place value.
-3.  Step 3. Is this digit greater than or equal to $5?$
-    - Yes - add 1 to the digit in the given place value.
-    - No - do not change the digit in the given place value
-4.  Step 4. Rewrite the number, removing all digits to the right of the given place value.
+1.  Passo 1. Localize o valor posicional dado e marque-o com uma seta.
+2.  Passo 2. Sublinhe o algarismo à direita do valor posicional dado.
+3.  Passo 3. Esse algarismo é maior ou igual a $5?$
+    - Sim - adicione 1 ao algarismo no valor posicional dado.
+    - Não - não altere o algarismo no valor posicional dado
+4.  Passo 4. Reescreva o número, removendo todos os algarismos à direita do valor posicional dado.
 
-### Example 5.9
+### Exemplo 5.9
 
-Round 18.379 to the nearest hundredth.
+Arredonde 18,379 para o centésimo mais próximo.
 
-#### Solution
-
-|  |  |
-|----|----|
-|  |  |
-| Locate the hundredths place and mark it with an arrow. |  |
-| Underline the digit to the right of the 7. |  |
-| Because 9 is greater than or equal to 5, add 1 to the 7. |  |
-| Rewrite the number, deleting all digits to the right of the hundredths place. |  |
-|  | 18.38 is 18.379 rounded to the nearest hundredth. |
-
-### Try It 5.17
-
-Round to the nearest hundredth: 1.047.
-
-### Try It 5.18
-
-Round to the nearest hundredth: 9.173.
-
-### Example 5.10
-
-Round 18.379 to the nearest (a) tenth (b) whole number.
-
-#### Solution
+#### Solução
 
 |  |  |
 |----|----|
-| (a) Round 18.379 to the nearest tenth. |  |
 |  |  |
-| Locate the tenths place and mark it with an arrow. |  |
-| Underline the digit to the right of the tenths digit. |  |
-| Because 7 is greater than or equal to 5, add 1 to the 3. |  |
-| Rewrite the number, deleting all digits to the right of the tenths place. |  |
-|  | So, 18.379 rounded to the nearest tenth is 18.4. |
+| Localize a casa dos centésimos e marque-a com uma seta. |  |
+| Sublinhe o algarismo à direita do 7. |  |
+| Como 9 é maior ou igual a 5, adicione 1 ao 7. |  |
+| Reescreva o número, excluindo todos os algarismos à direita da casa dos centésimos. |  |
+|  | 18,38 é 18,379 arredondado para o centésimo mais próximo. |
+
+### Tente 5.17
+
+Arredonde para o centésimo mais próximo: 1,047.
+
+### Tente 5.18
+
+Arredonde para o centésimo mais próximo: 9,173.
+
+### Exemplo 5.10
+
+Arredonde 18,379 para o (a) décimo mais próximo (b) número inteiro mais próximo.
+
+#### Solução
 
 |  |  |
 |----|----|
-| (b) Round 18.379 to the nearest whole number. |  |
+| (a) Arredonde 18,379 para o décimo mais próximo. |  |
 |  |  |
-| Locate the ones place and mark it with an arrow. |  |
-| Underline the digit to the right of the ones place. |  |
-| Since 3 is not greater than or equal to 5, do not add 1 to the 8. |  |
-| Rewrite the number, deleting all digits to the right of the ones place. |  |
-|  | So 18.379 rounded to the nearest whole number is 18. |
+| Localize a casa dos décimos e marque-a com uma seta. |  |
+| Sublinhe o algarismo à direita do algarismo dos décimos. |  |
+| Como 7 é maior ou igual a 5, adicione 1 ao 3. |  |
+| Reescreva o número, excluindo todos os algarismos à direita da casa dos décimos. |  |
+|  | Então, 18,379 arredondado para o décimo mais próximo é 18,4. |
 
-### Try It 5.19
+|  |  |
+|----|----|
+| (b) Arredonde 18,379 para o número inteiro mais próximo. |  |
+|  |  |
+| Localize a casa das unidades e marque-a com uma seta. |  |
+| Sublinhe o algarismo à direita da casa das unidades. |  |
+| Como 3 não é maior ou igual a 5, não adicione 1 ao 8. |  |
+| Reescreva o número, excluindo todos os algarismos à direita da casa das unidades. |  |
+|  | Então 18,379 arredondado para o número inteiro mais próximo é 18. |
 
-Round 6.582 to the nearest (a) hundredth (b) tenth (c) whole number.
+### Tente 5.19
 
-### Try It 5.20
+Arredonde 6,582 para o (a) centésimo mais próximo (b) décimo mais próximo (c) número inteiro mais próximo.
 
-Round 15.2175 to the nearest (a) thousandth (b) hundredth (c) tenth.
+### Tente 5.20
+
+Arredonde 15,2175 para o (a) milésimo mais próximo (b) centésimo mais próximo (c) décimo mais próximo.

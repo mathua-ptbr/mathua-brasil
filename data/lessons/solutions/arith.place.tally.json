@@ -1,19 +1,19 @@
 {
   "concept": "arith.place.tally",
-  "setup": "This instance for Tally marks and unary counting publishes [[n]], [[groups]].",
+  "setup": "Esta instância para marcas de contagem e contagem unária publica [[n]], [[groups]].",
   "steps": [
     {
       "fact": "n",
-      "say": "Read [[n]] from the generated instance."
+      "say": "Leia [[n]] da instância gerada."
     },
     {
       "fact": "groups",
-      "say": "Read [[groups]] from the generated instance."
+      "say": "Leia [[groups]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Tally marks and unary counting. The requested value is [[answer]]."
+      "say": "Aplique a relação para marcas de contagem e contagem unária. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

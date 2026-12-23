@@ -1,29 +1,29 @@
 [
   {
-    "label": "Splitting Both Factors",
-    "section": "Splitting Both Factors",
+    "label": "Decompor ambos os fatores",
+    "section": "Decompondo Ambos os Fatores",
     "subgoals": [
-      "Explain splitting both factors",
-      "Apply splitting both factors to a worked example",
-      "Recompute with the partial products in reverse order"
+      "Explicar a decomposição de ambos os fatores",
+      "Aplicar a decomposição de ambos os fatores a um exemplo resolvido",
+      "Recalcular com os produtos parciais na ordem inversa"
     ]
   },
   {
-    "label": "The Standard Algorithm",
-    "section": "The Standard Algorithm",
+    "label": "O algoritmo padrão",
+    "section": "O Algoritmo Padrão",
     "subgoals": [
-      "Explain the standard algorithm",
-      "Apply the standard algorithm to a worked example",
-      "Recompute with the partial products in reverse order"
+      "Explicar o algoritmo padrão",
+      "Aplicar o algoritmo padrão a um exemplo resolvido",
+      "Recalcular com os produtos parciais na ordem inversa"
     ]
   },
   {
-    "label": "Checking the Result",
-    "section": "Checking the Result",
+    "label": "Conferir o resultado",
+    "section": "Conferindo o Resultado",
     "subgoals": [
-      "Explain checking the result",
-      "Apply checking the result to a worked example",
-      "Recompute with the partial products in reverse order"
+      "Explicar a conferência do resultado",
+      "Aplicar a conferência do resultado a um exemplo resolvido",
+      "Recalcular com os produtos parciais na ordem inversa"
     ]
   }
 ]

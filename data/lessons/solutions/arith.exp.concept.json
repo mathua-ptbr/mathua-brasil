@@ -1,14 +1,14 @@
 {
   "concept": "arith.exp.concept",
-  "setup": "You are evaluating [[base]] to the power [[exp]].",
+  "setup": "Você está calculando [[base]] elevado à potência [[exp]].",
   "steps": [
     {
       "fact": "exp",
-      "say": "A power is repeated multiplication: [[base]] to the [[exp]] is [[base]] multiplied by itself [[exp]] times."
+      "say": "Uma potência é uma multiplicação repetida: [[base]] elevado a [[exp]] é [[base]] multiplicado por ele mesmo [[exp]] vezes."
     },
     {
       "fact": "value",
-      "say": "That product is [[value]]."
+      "say": "Esse produto é [[value]]."
     }
   ],
   "answer": "$[[base]]^{[[exp]]} = [[value]]$."

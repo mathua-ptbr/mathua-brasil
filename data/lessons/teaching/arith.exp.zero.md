@@ -1,189 +1,188 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Introduction to Exponent Rules
+# Introdução às Regras de Expoentes
 
-In this section, we look at some properties of exponents that we can use when simplifying expressions that have multiplication and exponents.
+Nesta seção, examinamos algumas propriedades dos expoentes que podemos usar ao simplificar expressões que envolvem multiplicação e expoentes.
 
-## Exponent Basics
+## Noções Básicas de Expoentes
 
-Before we discuss any exponent rules, let's remind ourselves about exponent fundamentals. When working with expressions with exponents, we have the following vocabulary:
+Antes de discutirmos qualquer regra de expoentes, vamos relembrar os fundamentos dos expoentes. Ao trabalhar com expressões com expoentes, temos o seguinte vocabulário:
 
 $$
- \text{base}^{\text{exponent}} = \text{power} 
+ \text{base}^{\text{expoente}} = \text{potência} 
 $$
 
-For example, when we calculate $8^{2} = 64$, the *base* is 8, the *exponent* is 2, and the expression $8^{2}$ is called the 2nd *power* of 8.
+Por exemplo, quando calculamos $8^{2} = 64$, a *base* é 8, o *expoente* é 2, e a expressão $8^{2}$ é chamada de 2ª *potência* de 8.
 
-Exponents indicate repeated multiplication. When the exponent is a positive integer, the power can be rewritten as repeated multiplication of the base. For example, the 4th power of 3 can be written as 4 factors of 3 like so:
+Os expoentes indicam multiplicação repetida. Quando o expoente é um número inteiro positivo, a potência pode ser reescrita como multiplicação repetida da base. Por exemplo, a 4ª potência de 3 pode ser escrita como 4 fatores de 3 assim:
 
 $$
  3^{4} = 3 \cdot 3 \cdot 3 \cdot 3 
 $$
 
-## Exponent Rules
+## Regras de Expoentes
 
-### Product Rule
+### Regra do Produto
 
-If we write out $3^5\cdot 3^2$ without using exponents, we'd have:
+Se escrevermos $3^5\cdot 3^2$ sem usar expoentes, teríamos:
 
 $$
  3^5 \cdot 3^2 = \left(3 \cdot 3\cdot 3\cdot 3\cdot 3\right) \cdot \left(3 \cdot 3\right) 
 $$
 
-If we then count how many 3s are being multiplied together, we find we have $5+2=7$, a total of seven 3s. So $3^5\cdot 3^2$ simplifies like this:
+Se então contarmos quantos 3 estão sendo multiplicados juntos, descobrimos que temos $5+2=7$, um total de sete 3. Então $3^5\cdot 3^2$ simplifica assim:
 
 $$
 \begin{aligned}3^5\cdot 3^2 &= 3^{5+2} \\ &= 3^7\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Simplify $x^2\cdot x^3$.
+Simplifique $x^2\cdot x^3$.
 
-To simplify $x^2\cdot x^3$, we write this out in its expanded form, as a product of $x$'s, we have
+Para simplificar $x^2\cdot x^3$, escrevemos isso na forma expandida, como um produto de $x$, e temos
 
 $$
 \begin{aligned}x^2\cdot x^3 &=(x\cdot x)(x \cdot x \cdot x) \\ &=x\cdot x\cdot x \cdot x \cdot x \\ &=x^5\end{aligned}
 $$
 
-Note that we obtained the exponent of 5 by adding 2 and 3.
+Observe que obtivemos o expoente 5 somando 2 e 3.
 
-This demonstrates our first exponent rule, the *Product Rule*: when multiplying two  expressions that have the same base, we can simplify the product by adding the exponents.
+Isso demonstra nossa primeira regra de expoentes, a *Regra do Produto*: ao multiplicar duas expressões que têm a mesma base, podemos simplificar o produto somando os expoentes.
 
 $$
  x^m \cdot x^n = x^{m+n} 
 $$
 
-**Exercise**
+**Exercício**
 
-Recall that $x=x^1$. It helps to remember this when multiplying certain expressions together.
+Lembre-se de que $x=x^1$. É útil lembrar disso ao multiplicar certas expressões entre si.
 
-**Example**
+**Exemplo**
 
-Multiply $x(x^3+2)$ by using the distributive property.
+Multiplique $x(x^3+2)$ usando a propriedade distributiva.
 
-According to the distributive property,
+De acordo com a propriedade distributiva,
 
 $$
  x(x^3+2)=x\cdot x^3 + x\cdot2 
 $$
 
-How can we simplify that term $x\cdot x^3$? It's really the same as $x^1\cdot x^3$, so according to the Product Rule, it is $x^4$. So we have:
+Como podemos simplificar o termo $x\cdot x^3$? É realmente o mesmo que $x^1\cdot x^3$, então, de acordo com a Regra do Produto, é $x^4$. Assim, temos:
 
 $$
 \begin{aligned}x(x^3+2)&=x\cdot x^3 + x\cdot2 \\ &=x^4+2x\end{aligned}
 $$
 
-### Power to a Power Rule
+### Regra da Potência de uma Potência
 
-If we write out $\left(3^5\right)^2$ without using exponents, we'd have $3^5$ multiplied by itself:
+Se escrevermos $\left(3^5\right)^2$ sem usar expoentes, teríamos $3^5$ multiplicado por si mesmo:
 
 $$
 \begin{aligned}\left(3^5\right)^2 &= \left(3^5\right)\cdot \left(3^5\right) \\ &= \left(3\cdot 3\cdot 3\cdot 3 \cdot 3 \right) \cdot \left(3 \cdot 3\cdot 3\cdot 3\cdot 3\right)\end{aligned}
 $$
 
-If we again count how many 3s are being multiplied, we have a total of two groups each with five 3s. So we'd have $2\cdot 5=10$ instances of a 3. So $\left(3^5\right)^2$ simplifies like this:
+Se novamente contarmos quantos 3 estão sendo multiplicados, temos um total de dois grupos, cada um com cinco 3. Então teríamos $2\cdot 5=10$ ocorrências de um 3. Assim, $\left(3^5\right)^2$ simplifica assim:
 
 $$
 \begin{aligned}\left(3^5\right)^2 &= 3^{2\cdot 5} \\ &= 3^{10}\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Simplify $\left(x^2\right)^3$.
+Simplifique $\left(x^2\right)^3$.
 
-To simplify $\left(x^2\right)^3$, we write this out in its expanded form, as a product of $x$'s, we have
+Para simplificar $\left(x^2\right)^3$, escrevemos isso na forma expandida, como um produto de $x$, e temos
 
 $$
 \begin{aligned}\left(x^2\right)^3 &=\left(x^2\right) \cdot \left(x^2\right)\cdot\left(x^2\right) \\ &=(x \cdot x)\cdot (x \cdot x)\cdot (x \cdot x) \\ &=x^6\end{aligned}
 $$
 
-Note that we obtained the exponent of 6 by multiplying 2 and 3.
+Observe que obtivemos o expoente 6 multiplicando 2 e 3.
 
-This demonstrates our second exponent rule, the *Power to a Power Rule*: when a  base is raised to an exponent and that expression is raised to another exponent, we multiply the exponents.
+Isso demonstra nossa segunda regra de expoentes, a *Regra da Potência de uma Potência*: quando uma base é elevada a um expoente e essa expressão é elevada a outro expoente, multiplicamos os expoentes.
 
 $$
  \left(x^m\right)^n = x^{m \cdot n} 
 $$
 
-**Exercise**
+**Exercício**
 
-### Product to a Power Rule
+### Regra do Produto Elevado a uma Potência
 
-The third exponent rule deals with having multiplication inside a set of parentheses and an exponent outside the parentheses. If we write out $\left(3t\right)^5$ without using an exponent, we'd have $3t$ multiplied by itself five times:
+A terceira regra de expoentes trata de ter uma multiplicação dentro de um par de parênteses e um expoente fora dos parênteses. Se escrevermos $\left(3t\right)^5$ sem usar um expoente, teríamos $3t$ multiplicado por si mesmo cinco vezes:
 
 $$
  (3t)^5= (3t)(3t)(3t)(3t)(3t) 
 $$
 
-Keeping in mind that there is multiplication between every 3 and $t$, and multiplication between all of the parentheses pairs, we can reorder and regroup the factors:
+Lembrando que há multiplicação entre cada 3 e $t$, e multiplicação entre todos os pares de parênteses, podemos reordenar e reagrupar os fatores:
 
 $$
 \begin{aligned}\left(3t\right)^5 &= (3\cdot t)\cdot (3\cdot t)\cdot (3\cdot t)\cdot (3\cdot t)\cdot (3\cdot t) \\ &= \left(3\cdot 3\cdot 3\cdot 3\cdot 3 \right) \cdot \left(t \cdot t \cdot t \cdot t \cdot t\right) \\ &= 3^5 t^5\end{aligned}
 $$
 
-We could leave it written this way if $3^5$ feels especially large. But if you are able to evaluate $3^5=243$, then perhaps a better final version of this expression is $243t^5$.
+Poderíamos deixar escrito assim se $3^5$ parecer especialmente grande. Mas se você conseguir calcular $3^5=243$, então talvez uma versão final melhor dessa expressão seja $243t^5$.
 
-We essentially applied the outer exponent to each factor inside the parentheses. It is important to see how the exponent 5 applied to *both* the 3*and* the $t$, not just to the $t$.
+Essencialmente aplicamos o expoente externo a cada fator dentro dos parênteses. É importante ver como o expoente 5 se aplicou a *ambos* o 3 *e* o $t$, não apenas ao $t$.
 
-**Example**
+**Exemplo**
 
-Simplify $(xy)^5$.
+Simplifique $(xy)^5$.
 
-To simplify $(xy)^5$, we write this out in its expanded form, as a product of $x$'s and $y$'s, we have
+Para simplificar $(xy)^5$, escrevemos isso na forma expandida, como um produto de $x$ e $y$, e temos
 
 $$
 \begin{aligned}(xy)^5 &=(x \cdot y) \cdot (x \cdot y) \cdot (x \cdot y) \cdot (x \cdot y) \cdot (x \cdot y) \\ &=(x \cdot x \cdot x \cdot x \cdot x) \cdot (y \cdot y \cdot y \cdot y \cdot y) \\ &=x^5 y^5\end{aligned}
 $$
 
-Note that the exponent on $xy$ can simply be applied to both $x$ and $y$.
+Observe que o expoente em $xy$ pode simplesmente ser aplicado tanto a $x$ quanto a $y$.
 
-This demonstrates our third exponent rule, the *Product to a Power Rule*: when a  product is raised to an exponent, we can apply the exponent to each factor in the product.
+Isso demonstra nossa terceira regra de expoentes, a *Regra do Produto Elevado a uma Potência*: quando um produto é elevado a um expoente, podemos aplicar o expoente a cada fator do produto.
 
 $$
  \left(x\cdot y\right)^n = x^{n}\cdot y^{n} 
 $$
 
-**Exercise**
+**Exercício**
 
-Summary of the Rules of Exponents for Multiplication
+Resumo das Regras de Expoentes para Multiplicação
 
 - $b^{m} \cdot b^{n} = b^{m+n}$
 - $(b^{m})^{n} = b^{m\cdot n}$
 - $(bc)^{m} = b^{m} \cdot c^{m}$
 
-Many examples will make use of more than one exponent rule. In deciding which exponent rule to work with first, it's important to remember that the order of operations still applies.
+Muitos exemplos usarão mais de uma regra de expoentes. Ao decidir com qual regra de expoentes trabalhar primeiro, é importante lembrar que a ordem das operações ainda se aplica.
 
-**Example**
+**Exemplo**
 
-Simplify the following expressions.
+Simplifique as seguintes expressões.
 
 1. $\left(3^7r^5\right)^4$
 2. $\left(t^3\right)^2\cdot \left(t^4\right)^5$
 
-1) Since we cannot simplify anything inside the parentheses, we'll begin simplifying this expression using the   . We'll apply the outer exponent of 4 to each factor inside the parentheses. Then we'll use the    to finish the simplification process.
+1) Como não podemos simplificar nada dentro dos parênteses, começaremos a simplificar esta expressão usando a   . Aplicaremos o expoente externo 4 a cada fator dentro dos parênteses. Em seguida, usaremos a    para concluir o processo de simplificação.
    $$
    \begin{aligned}\left(3^7r^5\right)^4 &= \left(3^7\right)^4 \cdot \left(r^5\right)^4 \\ &= 3^{7\cdot4} \cdot r^{5\cdot 4} \\ &= 3^{28}r^{20}\end{aligned}
    $$
-   Note that $3^{28}$ is too large to actually compute, even with a calculator, so we leave it written as $3^{28}$.
-2) According to the order of operations, we should first simplify any exponents before carrying out any multiplication. Therefore, we'll begin simplifying this by applying the    and then finish using the   .
+   Observe que $3^{28}$ é grande demais para ser realmente calculado, mesmo com uma calculadora, então o deixamos escrito como $3^{28}$.
+2) De acordo com a ordem das operações, devemos primeiro simplificar quaisquer expoentes antes de realizar qualquer multiplicação. Portanto, começaremos a simplificar isso aplicando a    e depois terminaremos usando a   .
    $$
    \begin{aligned}\left(t^3\right)^2\cdot \left(t^4\right)^5 &= t^{3\cdot2}\cdot t^{4\cdot5} \\ &= t^6 \cdot t^{20} \\ &= t^{6+20} \\ &= t^{26}\end{aligned}
    $$
 
-**Remark**
+**Observação**
 
-We cannot simplify an expression like $x^2y^3$ using the   , as the factors $x^2$ and $y^3$ do not have the same base.
-
-##
-
-**Exercise**
-
-How many exponent rules are discussed in this section? Write an example of each rule in action.
-
-**Exercise**
-
-The order of operations say that operations inside parentheses should get the highest priority. But with $(5x)^3$, you cannot actually do anything with the 5 and the $x$. Which exponent rule allows you to sidestep the order of operations and still simplify this expression a little?
+Não podemos simplificar uma expressão como $x^2y^3$ usando a   , pois os fatores $x^2$ e $y^3$ não têm a mesma base.
 
 ##
 
+**Exercício**
+
+Quantas regras de expoentes são discutidas nesta seção? Escreva um exemplo de cada regra em ação.
+
+**Exercício**
+
+A ordem das operações diz que as operações dentro dos parênteses devem ter a maior prioridade. Mas com $(5x)^3$, você não pode realmente fazer nada com o 5 e o $x$. Qual regra de expoentes permite contornar a ordem das operações e ainda simplificar um pouco essa expressão?
+
+##

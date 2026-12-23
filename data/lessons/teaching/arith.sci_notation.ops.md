@@ -1,99 +1,99 @@
-> Content sourced from [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
+> Conteúdo obtido de [ORCCA](https://pcc.edu/orcca) (Open Resources for Community College Algebra), CC BY 4.0
 
-# Scientific Notation
+# Notação científica
 
-Very large and very small numbers can be awkward to write and calculate with. These kinds of numbers can show in the sciences. For example in biology, a human hair might be as thick as 0.000181 meters. And the closest that Mars gets to the sun is 206620000 meters. Keeping track of the decimal places and extra zeros raises the potential for mistakes to be made. In this section, we discuss a format used for very large and very small numbers called *scientific notation* that helps alleviate the issues with these numbers.
+Números muito grandes e muito pequenos podem ser difíceis de escrever e de calcular. Esse tipo de número pode aparecer nas ciências. Por exemplo, em biologia, um fio de cabelo humano pode ter a espessura de 0,000181 metros. E a menor distância entre Marte e o Sol é de 206620000 metros. Acompanhar as casas decimais e os zeros extras aumenta a possibilidade de erros. Nesta seção, discutimos um formato usado para números muito grandes e muito pequenos chamado *notação científica*, que ajuda a amenizar os problemas com esses números.
 
-## The Basics of Scientific Notation
+## Noções básicas de notação científica
 
-An October 3, 2016 CBS News headline read:
+Uma manchete da CBS News de 3 de outubro de 2016 dizia:
 
-> Federal Debt in FY 2016 Jumped $$\$1{,}422{,}827{,}047{,}452.46$$---that's $$\$12{,}036$$ Per Household.
+> A dívida federal no ano fiscal de 2016 saltou para $$\$1.422.827.047.452{,}46$$ — isto é, $$\$12.036$$ por domicílio.
 
-The article also later states:
+O artigo também afirma mais adiante:
 
-> By the close of business on Sept. 30, 2016, the last day of fiscal 2016, it had climbed to $$\$19{,}573{,}444{,}713{,}936.79$$.
+> No encerramento do expediente em 30 de setembro de 2016, último dia do ano fiscal de 2016, ela havia subido para $$\$19.573.444.713.936{,}79$$.
 
-When presented in this format, trying to comprehend the value of these numbers can be overwhelming. More commonly, such numbers would be presented in a descriptive manner:
+Quando apresentados nesse formato, tentar compreender o valor desses números pode ser esmagador. Mais comumente, tais números seriam apresentados de forma descritiva:
 
-- The federal debt climbed by 1.42 trillion dollars in 2016.
-- The federal debt was 19.6 trillion dollars at the close of business on Sept. 30, 2016.
+- A dívida federal aumentou em 1,42 trilhão de dólares em 2016.
+- A dívida federal era de 19,6 trilhões de dólares no encerramento do expediente em 30 de setembro de 2016.
 
-In science, government, business, and many other disciplines, it's not uncommon to deal with very large numbers like these. When numbers get this large, it can be hard to discern when a number has eleven digits and when it has twelve.
+Na ciência, no governo, nos negócios e em muitas outras áreas, não é incomum lidar com números muito grandes como esses. Quando os números ficam tão grandes, pode ser difícil distinguir quando um número tem onze dígitos e quando tem doze.
 
-We have descriptive language for all numbers based on the place value of the different digits: ones, tens, thousands, ten thousands, etc. We tend to rely upon this language more when we start dealing with larger numbers. Here's a chart for some of the most common numbers we see and use in the world around us:
+Temos uma linguagem descritiva para todos os números com base no valor posicional dos diferentes dígitos: unidades, dezenas, centenas, milhares, dezenas de milhares etc. Tendemos a nos apoiar mais nessa linguagem quando começamos a lidar com números maiores. Aqui está um quadro com alguns dos números mais comuns que vemos e usamos no mundo ao nosso redor:
 
-*Whole Number Powers of 10*
+*Potências de 10 com expoente inteiro positivo*
 
-Each number above has a corresponding power of ten and this power of ten will be important as we start to work with the content in this section. This descriptive language also covers even larger numbers: trillion, quadrillion, quintillion, sextillion, septillion, and so on. There's also corresponding language to describe very small numbers, such as thousandth, millionth, billionth, trillionth, etc.
+Cada número acima tem uma potência de dez correspondente, e essa potência de dez será importante à medida que começarmos a trabalhar com o conteúdo desta seção. Essa linguagem descritiva também abrange números ainda maiores: trilhão, quatrilhão, quintilhão, sextilhão, septilhão e assim por diante. Há também uma linguagem correspondente para descrever números muito pequenos, como milésimo, milionésimo, bilionésimo, trilionésimo etc.
 
-Through centuries of scientific progress, humanity became increasingly aware of very large numbers and very small measurements. As one example, the star that is nearest to our sun is . Proxima Centauri is about $25{,}000{,}000{,}000{,}000$ miles from our sun. Again, many will find the descriptive language easier to read: Proxima Centauri is about 25 trillion miles from our sun.
+Ao longo de séculos de progresso científico, a humanidade tornou-se cada vez mais consciente de números muito grandes e de medidas muito pequenas. Como um exemplo, a estrela mais próxima do nosso Sol é Próxima Centauri. Ela está a cerca de $40.000.000.000.000$ quilômetros do nosso Sol. Novamente, muitos acharão a linguagem descritiva mais fácil de ler: Próxima Centauri está a cerca de 40 trilhões de quilômetros do nosso Sol.
 
-To make computations involving such numbers more manageable, a standardized notation called "scientific notation" was established. The foundation of scientific notation is the fact that multiplying or dividing by a power of 10 will move the decimal point of a number so many places to the right or left, respectively. So first, let's take a moment to review that level of basic arithmetic.
+Para tornar os cálculos envolvendo tais números mais administráveis, foi estabelecida uma notação padronizada chamada "notação científica". A base da notação científica é o fato de que multiplicar ou dividir por uma potência de 10 desloca a vírgula decimal de um número tantas casas para a direita ou para a esquerda, respectivamente. Então, primeiro, vamos reservar um momento para revisar esse nível de aritmética básica.
 
-**Exercise**
+**Exercício**
 
-Multiplying a number by $10^n$ where $n$ is a positive integer had the effect of moving the decimal point $n$ places to the right.
+Multiplicar um número por $10^n$, em que $n$ é um número inteiro positivo, teve o efeito de deslocar a vírgula decimal $n$ casas para a direita.
 
-Every number can be written as a product of a number between 1 and 10 and a power of 10. For example, $650 = 6.5 \times 100$. Since $100 = 10^2$, we can also write
+Todo número pode ser escrito como o produto de um número entre 1 e 10 e uma potência de 10. Por exemplo, $650 = 6.5 \times 100$. Como $100 = 10^2$, também podemos escrever
 
 $$
  650 = 6.5 \times 10^{2} 
 $$
 
-and this is our first example of writing a number in scientific notation.
+e este é o nosso primeiro exemplo de escrever um número em notação científica.
 
-**Definition**
+**Definição**
 
-A positive number is written in *scientific notation* when it has the form $a \times 10^n$ where $n$ is an integer and $1 \le a \lt 10 $. In other words, $a$ has precisely one nonzero digit to the left of the decimal place. The exponent $n$ used here is called the number's *order of magnitude*. The number $a$ is sometimes called the *significand* or the *mantissa*.
+Um número positivo é escrito em *notação científica* quando tem a forma $a \times 10^n$, em que $n$ é um número inteiro e $1 \le a \lt 10 $. Em outras palavras, $a$ tem exatamente um dígito não nulo à esquerda da vírgula decimal. O expoente $n$ usado aqui é chamado de *ordem de grandeza* do número. O número $a$ às vezes é chamado de *significando* ou *mantissa*.
 
-Some conventions do not require $a$ to be between 1 and 10, excluding both values, but that is the convention used in this book.
+Algumas convenções não exigem que $a$ esteja entre 1 e 10, excluindo ambos os valores, mas essa é a convenção usada neste livro.
 
-Some calculators and computer readouts cannot display exponents in superscript. In some cases, these devices will display scientific notation in the form `6.5E2` instead of $6.5\times10^2$.
+Algumas calculadoras e leituras de computador não conseguem exibir expoentes em sobrescrito. Em alguns casos, esses dispositivos exibirão a notação científica na forma `6.5E2` em vez de $6.5\times10^2$.
 
-## Scientific Notation for Large Numbers
+## Notação científica para números grandes
 
-To write a number larger than 10 in scientific notation, like 89412, first write the number with the decimal point right after its first digit, like 8.9412. Now count how many places there are between where the decimal point originally was and where it is now.
+Para escrever um número maior que 10 em notação científica, como 89412, primeiro escreva o número com a vírgula decimal logo após seu primeiro dígito, como 8,9412. Agora conte quantas casas há entre onde a vírgula decimal estava originalmente e onde ela está agora.
 
 $$
 8.\overbrace{9412}^{4}
 $$
 
-Use that count as the power of 10. In this example, we have
+Use essa contagem como a potência de 10. Neste exemplo, temos
 
 $$
 89412=8.9412\times10^4
 $$
 
-Scientific notation communicates the "essence" of the number (8.9412) and then its size, or order of magnitude ($10^4$).
+A notação científica comunica a "essência" do número (8,9412) e depois o seu tamanho, ou ordem de grandeza ($10^4$).
 
-**Example**
+**Exemplo**
 
-To get a sense of how scientific notation works, let's consider familiar lengths of time converted to seconds.
+Para ter uma noção de como a notação científica funciona, vamos considerar comprimentos de tempo familiares convertidos em segundos.
 
-Note that roughly 2.6*million* seconds is one month, while roughly 2.5*billion* seconds is an entire lifetime.
+Observe que aproximadamente 2,6 *milhões* de segundos é um mês, enquanto aproximadamente 2,5 *bilhões* de segundos é uma vida inteira.
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-## Scientific Notation for Small Numbers
+## Notação científica para números pequenos
 
-Scientific notation can also be useful when working with numbers smaller than 1. As we saw in  Figure , we can represent thousands, millions, billions, trillions, etc., with positive integer exponents on 10. We can similarly represent numbers smaller than 1 (which are written as tenths, hundredths, thousandths, millionths, billionths, trillionths, etc.), with *negative* integer exponents on 10. This relationship is outlined in  Figure .
+A notação científica também pode ser útil ao trabalhar com números menores que 1. Como vimos na Figura , podemos representar milhares, milhões, bilhões, trilhões etc. com expoentes inteiros positivos em 10. Podemos representar de forma semelhante números menores que 1 (que são escritos como décimos, centésimos, milésimos, milionésimos, bilionésimos, trilionésimos etc.) com expoentes inteiros *negativos* em 10. Essa relação é apresentada na Figura .
 
-*Negative Integer Powers of 10*
+*Potências de 10 com expoente inteiro negativo*
 
-To see how this works with a digit other than 1, let's look at 0.005. When we state 0.005 as a number, we say "5 thousandths." Thus $0.005=5\times \frac{1}{1000}$. The fraction $\frac{1}{1000}$ can be written as $\frac{1}{10^3}$, which we know is equivalent to $10^{-3}$. Using negative exponents, we can then rewrite 0.005 as $5\times10^{-3}$. This is the scientific notation for 0.005.
+Para ver como isso funciona com um dígito diferente de 1, vamos observar 0,005. Quando enunciamos 0,005 como um número, dizemos "5 milésimos". Assim, $0.005=5\times \frac{1}{1000}$. A fração $\frac{1}{1000}$ pode ser escrita como $\frac{1}{10^3}$, que sabemos ser equivalente a $10^{-3}$. Usando expoentes negativos, podemos então reescrever 0,005 como $5\times10^{-3}$. Esta é a notação científica de 0,005.
 
-In practice, we won't generally do that much computation. To write a small number in scientific notation we start as we did before and place the decimal point behind the first nonzero digit. We then count the number of decimal places between where the decimal had originally been and where it now is. Keep in mind that negative powers of ten are used to help represent very small numbers (smaller than 1) and positive powers of ten are used to represent very large numbers (larger than 1). So to convert 0.005 to scientific notation, we have:
+Na prática, geralmente não faremos tanta conta. Para escrever um número pequeno em notação científica, começamos como fizemos antes e colocamos a vírgula decimal atrás do primeiro dígito não nulo. Em seguida, contamos o número de casas decimais entre onde a vírgula estava originalmente e onde ela está agora. Lembre-se de que potências negativas de dez são usadas para ajudar a representar números muito pequenos (menores que 1) e potências positivas de dez são usadas para representar números muito grandes (maiores que 1). Então, para converter 0,005 em notação científica, temos:
 
 $$
  0\overbrace{.\highlight{005}}^{3}=5\times 10^{-3} 
 $$
 
-**Example**
+**Exemplo**
 
-In quantum mechanics, there is an important value called . Written as a decimal, the value of Planck's constant (rounded to six significant digits) is
+Na mecânica quântica, há um valor importante chamado . Escrito como decimal, o valor da constante de Planck (arredondado para seis algarismos significativos) é
 
 $$
  0.000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,662\,607 
@@ -101,52 +101,52 @@ $$
 
 .
 
-In scientific notation, this number will be $6.62607\times 10^{\mathord{?}}$. To determine the exponent, we need to count the number of places from where the decimal originally is to where we will move it (following the first "6"):
+Em notação científica, esse número será $6.62607\times 10^{\mathord{?}}$. Para determinar o expoente, precisamos contar o número de casas desde onde a vírgula decimal está originalmente até onde vamos movê-la (seguindo o primeiro "6"):
 
 $$
- 0\overbrace{.\highlight{000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,6}}^{34\text{ places}}62\,607 
+ 0\overbrace{.\highlight{000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,6}}^{34\text{ casas}}62\,607 
 $$
 
-So in scientific notation, Planck's Constant is $6.62607 \times 10^{-34}$. It will be much easier to use $6.62607 \times 10^{-34}$ in a calculation, and an added benefit is that scientific notation quickly communicates both the value and the order of magnitude of Planck's Constant.
+Assim, em notação científica, a Constante de Planck é $6.62607 \times 10^{-34}$. Será muito mais fácil usar $6.62607 \times 10^{-34}$ em um cálculo, e um benefício adicional é que a notação científica comunica rapidamente tanto o valor quanto a ordem de grandeza da Constante de Planck.
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-**Exercise**
+**Exercício**
 
-## Multiplying and Dividing Using Scientific Notation
+## Multiplicação e divisão usando notação científica
 
-One main reason for having scientific notation is to make calculations involving immensely large or small numbers easier to perform. By having the order of magnitude separated out in scientific notation, we can separate any calculation into two components.
+Uma das principais razões para ter notação científica é tornar mais fáceis os cálculos envolvendo números imensamente grandes ou pequenos. Ao separar a ordem de grandeza na notação científica, podemos separar qualquer cálculo em dois componentes.
 
-**Example**
+**Exemplo**
 
-On Sept. 30th, 2016, the  was about $$\$19{,}600{,}000{,}000{,}000$$ and the US population was about $323{,}000{,}000$. What was the average debt per person that day?
+Em 30 de setembro de 2016, a dívida federal dos EUA era de cerca de $$\$19.600.000.000.000$$ e a população dos EUA era de cerca de $323.000.000$. Qual era a dívida média por pessoa naquele dia?
 
-1. Calculate the answer using the numbers provided, which are not in scientific notation.
-2. First, confirm that the given values in scientific notation are $1.96 \times 10^{13}$ and $3.23 \times 10^8$. Then calculate the answer using scientific notation.
+1. Calcule a resposta usando os números fornecidos, que não estão em notação científica.
+2. Primeiro, confirme que os valores dados em notação científica são $1.96 \times 10^{13}$ e $3.23 \times 10^8$. Em seguida, calcule a resposta usando notação científica.
 
-We've been asked to answer the same question, but to perform the calculation using two different approaches. In both cases, we'll need to divide the debt by the population.
+Foi pedido que respondêssemos à mesma pergunta, mas realizando o cálculo com duas abordagens diferentes. Em ambos os casos, precisaremos dividir a dívida pela população.
 
-1. We may need to use a calculator to handle such large numbers and we have to be careful that we type the correct number of `0`s.
+1. Podemos precisar usar uma calculadora para lidar com números tão grandes, e temos que ter cuidado para digitar a quantidade correta de `0`s.
    $$
    \frac{19600000000000}{323000000}\approx 60681.11
    $$
-2. To perform this calculation using scientific notation, our work would begin by setting up the quotient as $\frac{1.96 \times 10^{13}}{3.23 \times 10^8}$. Dividing this quotient follows the same process we did with variable expressions of the same format, such as $\frac{1.96 w^{13}}{3.23 w^8}$. In both situations, we'll divide the coefficients and then use exponent properties to simplify the powers.
+2. Para realizar esse cálculo usando notação científica, nosso trabalho começaria montando o quociente como $\frac{1.96 \times 10^{13}}{3.23 \times 10^8}$. Dividir esse quociente segue o mesmo processo que fizemos com expressões variáveis do mesmo formato, como $\frac{1.96 w^{13}}{3.23 w^8}$. Em ambas as situações, dividiremos os coeficientes e depois usaremos as propriedades dos expoentes para simplificar as potências.
    $$
    \begin{aligned}\frac{1.96 \times 10^{13}}{3.23 \times 10^8} &= \frac{1.96 }{3.23} \times\frac{10^{13}}{ 10^8} \\ &\approx 0.6068111 \times 10^5 \\ &\approx 60681.11\end{aligned}
    $$
 
-The federal debt per capita in the US on September 30th, 2016 was about $$\$60{,}681.11$$ per person. Both calculations give us the same answer, but the calculation relying upon scientific notation has less room for error and allows us to perform the calculation as two smaller steps.
+A dívida federal per capita nos EUA em 30 de setembro de 2016 era de cerca de $$\$60.681{,}11$$ por pessoa. Ambos os cálculos nos dão a mesma resposta, mas o cálculo que usa notação científica tem menos margem para erro e nos permite realizar o cálculo como duas etapas menores.
 
-Whenever we multiply or divide numbers that are written in scientific notation, we must separate the calculation for the coefficients from the calculation for the powers of ten, just as we simplified earlier expressions using variables and the exponent properties.
+Sempre que multiplicamos ou dividimos números escritos em notação científica, devemos separar o cálculo dos coeficientes do cálculo das potências de dez, assim como simplificamos expressões anteriores usando variáveis e as propriedades dos expoentes.
 
-**Example**
+**Exemplo**
 
-1. Multiply $\left( 2\times 10^5 \right)\left( 3\times10^4 \right)$.
-2. Divide $\dfrac{8\times 10^{17}}{4\times 10^2}$.
+1. Multiplique $\left( 2\times 10^5 \right)\left( 3\times10^4 \right)$.
+2. Divida $\dfrac{8\times 10^{17}}{4\times 10^2}$.
 
-We will simplify the significand/mantissa parts as one step and then simplify the powers of 10 as a separate step.
+Simplificaremos as partes do significando/mantissa como uma etapa e depois simplificaremos as potências de 10 como uma etapa separada.
 
 1. $$
 \begin{aligned}[t] \left( 2\times 10^5 \right)\left( 3\times10^4 \right) &= \left( 2\times 3 \right)\times \left(10^5 \times 10^4 \right)\\ &= 6 \times 10^{9} \end{aligned}
@@ -155,43 +155,43 @@ $$
 \begin{aligned}[t] \frac{8 \times 10^{17}}{4\times 10^2} &= \frac{8}{4} \times \frac{10^{17}}{10^2}\\ &= 2 \times 10^{15} \end{aligned}
 $$
 
-Often when we multiply or divide numbers in scientific notation, the resulting value will not be in scientific notation. Suppose we were multiplying $\left( 9.3\times 10^{17} \right)\left( 8.2 \times 10^{-6} \right)$ and need to state our answer using scientific notation. We would start as we have previously:
+Frequentemente, quando multiplicamos ou dividimos números em notação científica, o valor resultante não estará em notação científica. Suponha que estivéssemos multiplicando $\left( 9.3\times 10^{17} \right)\left( 8.2 \times 10^{-6} \right)$ e precisássemos declarar nossa resposta usando notação científica. Começaríamos como fizemos anteriormente:
 
 $$
 \begin{aligned}\left( 9.3\times 10^{17} \right)\left( 8.2 \times 10^{-6} \right) &=\left( 9.3\times 8.2 \right)\times \left( 10^{17} \times 10^{-6} \right) \\ &= 76.26 \times 10^{11}\end{aligned}
 $$
 
-While this is a correct value, it is not written using scientific notation. One way to convert this answer into scientific notation is to turn just the coefficient into scientific notation and momentarily ignore the power of ten:
+Embora este seja um valor correto, ele não está escrito usando notação científica. Uma maneira de converter essa resposta em notação científica é transformar apenas o coeficiente em notação científica e ignorar momentaneamente a potência de dez:
 
 $$
 \begin{aligned}&=\highlight{76.26} \times 10^{11} \\ &= \highlight{7.626 \times 10^1} \times 10^{11}\end{aligned}
 $$
 
-Now that the coefficient fits into the proper format, we can combine the powers of ten and have our answer written using scientific notation.
+Agora que o coeficiente se encaixa no formato adequado, podemos combinar as potências de dez e ter nossa resposta escrita usando notação científica.
 
 $$
 \begin{aligned}&=7.626 \times \highlight{10^1 \times 10^{11}} \\ &= 7.626 \times 10^{12}\end{aligned}
 $$
 
-**Example**
+**Exemplo**
 
-Multiply or divide as indicated. Write your answer using scientific notation.
+Multiplique ou divida conforme indicado. Escreva sua resposta usando notação científica.
 
 1.
 2.
 
-Again, we'll separate out the work for the significand/mantissa from the work for the powers of ten. If the resulting coefficient is not between 1 and 10, we'll need to adjust that coefficient to put it into scientific notation.
+Novamente, separaremos o trabalho do significando/mantissa do trabalho das potências de dez. Se o coeficiente resultante não estiver entre 1 e 10, precisaremos ajustar esse coeficiente para colocá-lo em notação científica.
 
 1. $$
 \begin{aligned}[t] \left( 8 \times 10^{21} \right)\left( 2 \times 10^{-7} \right) &= \left( 8 \times 2 \right)\times\left( 10^{21} \times 10^{-7} \right)\\ &= \highlight{16} \times 10^{14}\\ &= \highlight{1.6\times 10^1} \times 10^{14}\\ &= 1.6 \times 10^{15} \end{aligned}
 $$
 
-   We need to remember to apply the  product property  for exponents to the powers of ten.
+   Precisamos lembrar de aplicar a  propriedade do produto  para expoentes às potências de dez.
 2. $$
 \begin{aligned}[t] \frac{ 2 \times 10^{-6} }{ 8 \times 10^{-19} } &= \frac{ 2 }{ 8 }\times\frac{ 10^{-6} }{ 10^{-19} }\\ &= \highlight{0.25} \times 10^{13}\\ &= \highlight{2.5\times 10^{-1}} \times 10^{13}\\ &= 2.5 \times 10^{12} \end{aligned}
 $$
 
-There are times where we will have to raise numbers written in scientific notation to a power. For example, suppose we have to find the area of a square whose radius is $3\times 10^7$ feet. To perform this calculation, we first remember the formula for the area of a square, $A=s^2$ and then substitute $3\times 10^7$ for $s$: $A = \left( 3\times 10^7 \right)^2$. To perform this calculation, we'll need to remember to use the  product to a power property  and the  power to a power property :
+Há momentos em que teremos que elevar números escritos em notação científica a uma potência. Por exemplo, suponha que tenhamos que encontrar a área de um quadrado cujo lado é $3\times 10^7$ metros. Para realizar esse cálculo, primeiro lembramos a fórmula da área de um quadrado, $A=s^2$, e depois substituímos $3\times 10^7$ por $s$: $A = \left( 3\times 10^7 \right)^2$. Para realizar esse cálculo, precisaremos lembrar de usar a  propriedade do produto elevado a uma potência  e a  propriedade da potência elevada a uma potência :
 
 $$
 \begin{aligned}A &= \left( 3\times 10^7 \right)^2 \\ &= \left( 3\right)^2 \times \left(10^7 \right)^2 \\ &= 9 \times 10^{14}\end{aligned}
@@ -199,21 +199,20 @@ $$
 
 ##
 
-**Exercise**
+**Exercício**
 
-Which number is very large and which number is very small?
+Qual número é muito grande e qual número é muito pequeno?
 
 $$
  9.99\times10^{-47}\qquad1.01\times10^{23} 
 $$
 
-**Exercise**
+**Exercício**
 
-Since some computer/calculator screens can't display an exponent, how might a computer/calculator display the number $2.318\times10^{13}$?
+Como algumas telas de computador/calculadora não conseguem exibir um expoente, como um computador/calculadora poderia exibir o número $2.318\times10^{13}$?
 
-**Exercise**
+**Exercício**
 
-Why do we bother having scientific notation for numbers?
+Por que nos damos ao trabalho de ter notação científica para números?
 
 ##
-

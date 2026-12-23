@@ -1,29 +1,29 @@
 [
   {
-    "label": "Signed numbers",
-    "section": "Signed Numbers",
+    "label": "Números com sinal",
+    "section": "Números com Sinal",
     "subgoals": [
-      "Identify the signs of the factors",
-      "Apply the sign rule for products",
-      "Predict the result sign"
+      "Identificar os sinais dos fatores",
+      "Aplicar a regra de sinais para produtos",
+      "Prever o sinal do resultado"
     ]
   },
   {
-    "label": "Multiplying signed numbers",
-    "section": "Multiplying",
+    "label": "Multiplicação de números com sinal",
+    "section": "Multiplicação",
     "subgoals": [
-      "Multiply the absolute values",
-      "Determine the sign",
-      "State the product"
+      "Multiplicar os valores absolutos",
+      "Determinar o sinal",
+      "Indicar o produto"
     ]
   },
   {
-    "label": "Powers of signed numbers",
-    "section": "Powers",
+    "label": "Potências de números com sinal",
+    "section": "Potências",
     "subgoals": [
-      "Multiply powers of negative bases",
-      "Apply the sign rules to exponents",
-      "Handle even and odd powers"
+      "Multiplicar potências de bases negativas",
+      "Aplicar as regras de sinais aos expoentes",
+      "Trabalhar com expoentes pares e ímpares"
     ]
   }
 ]

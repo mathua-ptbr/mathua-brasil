@@ -1,19 +1,19 @@
 {
   "concept": "arith.mult.powers_ten",
-  "setup": "This instance publishes [[n]] and [[k]].",
+  "setup": "Esta instância publica [[n]] e [[k]].",
   "steps": [
     {
       "fact": "n",
-      "say": "Read [[n]] from the generated instance."
+      "say": "Leia [[n]] da instância gerada."
     },
     {
       "fact": "k",
-      "say": "Read [[k]] from the generated instance."
+      "say": "Leia [[k]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the stated relation to the published quantities. The requested value is [[answer]]."
+      "say": "Aplique a relação indicada às quantidades publicadas. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

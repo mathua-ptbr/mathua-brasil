@@ -1,19 +1,19 @@
 {
   "concept": "arith.mult.area_model",
-  "setup": "This instance for The area model of multiplication publishes [[a]], [[b]].",
+  "setup": "Esta instância para O modelo de área da multiplicação publica [[a]], [[b]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "b",
-      "say": "Read [[b]] from the generated instance."
+      "say": "Leia [[b]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for The area model of multiplication. The requested value is [[answer]]."
+      "say": "Aplique a relação para O modelo de área da multiplicação. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

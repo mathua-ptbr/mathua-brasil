@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to powers",
+    "label": "Introdução às potências",
     "section": "Introduction to powers",
     "subgoals": [
-      "Recognize a quotient of powers",
-      "Identify the common base",
-      "Cancel common factors"
+      "Reconhecer um quociente de potências",
+      "Identificar a base comum",
+      "Cancelar fatores comuns"
     ]
   },
   {
-    "label": "Fundamental rules of powers",
+    "label": "Regras fundamentais das potências",
     "section": "Fundamental rules of powers",
     "subgoals": [
-      "Subtract the exponents of the same base",
-      "Keep the base unchanged",
-      "Handle a zero exponent"
+      "Subtrair os expoentes de mesma base",
+      "Manter a base inalterada",
+      "Lidar com expoente zero"
     ]
   },
   {
-    "label": "Powers with real exponents",
+    "label": "Potências com expoentes reais",
     "section": "Powers with real exponents",
     "subgoals": [
-      "Extend the rule",
-      "Verify by expanding",
-      "Apply the rule in expressions"
+      "Estender a regra",
+      "Verificar por expansão",
+      "Aplicar a regra em expressões"
     ]
   }
 ]

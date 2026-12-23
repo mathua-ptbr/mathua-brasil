@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inverse of cubing",
-    "section": "The inverse of cubing",
+    "label": "O inverso de elevar ao cubo",
+    "section": "O inverso da elevação ao cubo",
     "subgoals": [
-      "Write the cube of the root",
-      "Identify the index as 3",
-      "Recover the root from the cube"
+      "Escrever o cubo da raiz",
+      "Identificar o índice como 3",
+      "Recuperar a raiz a partir do cubo"
     ]
   },
   {
-    "label": "Perfect cubes",
-    "section": "Perfect cubes",
+    "label": "Cubos perfeitos",
+    "section": "Cubos perfeitos",
     "subgoals": [
-      "List the cubes of whole numbers",
-      "Match the radicand to a cube",
-      "Report the whole-number root"
+      "Listar os cubos dos números inteiros",
+      "Associar o radicando a um cubo",
+      "Indicar a raiz inteira"
     ]
   },
   {
-    "label": "Negative radicands",
-    "section": "Negative radicands",
+    "label": "Radicandos negativos",
+    "section": "Radicandos negativos",
     "subgoals": [
-      "Cube a negative number",
-      "Keep the negative sign under an odd index",
-      "Check by cubing the answer"
+      "Elevar um número negativo ao cubo",
+      "Manter o sinal negativo sob um índice ímpar",
+      "Conferir elevando a resposta ao cubo"
     ]
   }
 ]

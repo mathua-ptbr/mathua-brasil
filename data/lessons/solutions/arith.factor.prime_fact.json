@@ -1,15 +1,15 @@
 {
   "concept": "arith.factor.prime_fact",
-  "setup": "You are breaking [[n]] down into primes.",
+  "setup": "Você está decompondo [[n]] em fatores primos.",
   "steps": [
     {
       "fact": "n",
-      "say": "Divide [[n]] by the smallest prime that fits, and keep dividing. Each factor you pull out must be prime — that is what makes the factorization unique."
+      "say": "Divida [[n]] pelo menor primo que couber e continue dividindo. Cada fator que você retira deve ser primo — é isso que torna a fatoração única."
     },
     {
       "fact": "factors",
-      "say": "The prime factors multiply back to [[n]]: [[factors]]."
+      "say": "Os fatores primos multiplicados de volta resultam em [[n]]: [[factors]]."
     }
   ],
-  "answer": "So [[n]] = [[factors]], and because every factor is prime this is the only such way."
+  "answer": "Portanto, [[n]] = [[factors]], e como todos os fatores são primos, essa é a única forma possível."
 }

@@ -1,17 +1,17 @@
-# Calculating a discount
+# Calculando um desconto
 
-Calculating a discount multiplies a price by a percentage and divides by one hundred.
+Calcular um desconto multiplica um preço por uma porcentagem e divide por cem.
 
-## The idea
+## A ideia
 
-Calculating a discount multiplies a price by a percentage and divides by one hundred. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
+Calcular um desconto multiplica um preço por uma porcentagem e divide por cem. A aula mantém todas as quantidades exatas, de modo que a resposta pode ser conferida recalculando-a a partir dos valores apresentados. Leia a questão para identificar a quantidade solicitada antes de escolher uma fórmula. O mesmo conceito aparece com números diferentes, então o método importa mais do que uma resposta memorizada.
 
-## The computation
+## O cálculo
 
-Multiply the price by the percentage and divide by one hundred. Work one small instance first, then repeat the same steps with the given values. Keep the units, signs and order of operations visible in the written work. If the calculation has a natural check, perform it before moving to the next question.
+Multiplique o preço pela porcentagem e divida por cem. Resolva primeiro um exemplo pequeno e depois repita os mesmos passos com os valores dados. Mantenha as unidades, os sinais e a ordem das operações visíveis no trabalho escrito. Se o cálculo tiver uma conferência natural, faça-a antes de passar para a próxima questão.
 
-## Reading the result
+## Lendo o resultado
 
-Adding the discount back to the reduced price should return the original price. A useful final step is to compare the answer with the original quantities and with any obvious bound. If the result is a count or a length, it should be nonnegative. If it is a fraction or a sine, it should lie in its usual range. Record the answer in the form the question requests.
+Somar o desconto de volta ao preço reduzido deve retornar ao preço original. Um passo final útil é comparar a resposta com as quantidades originais e com qualquer limite óbvio. Se o resultado for uma contagem ou um comprimento, ele deve ser não negativo. Se for uma fração ou um seno, ele deve estar em seu intervalo usual. Registre a resposta na forma que a questão pede.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third checks the result. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira confere o resultado. A prática pede uma família de cada seção, para que os três movimentos permaneçam conectados.

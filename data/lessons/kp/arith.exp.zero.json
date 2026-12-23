@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exponent basics",
-    "section": "Exponent Basics",
+    "label": "Noções básicas de expoentes",
+    "section": "Noções Básicas de Expoentes",
     "subgoals": [
-      "Identify the base and the exponent",
-      "Expand the power",
-      "Consider the case of a zero exponent"
+      "Identificar a base e o expoente",
+      "Expandir a potência",
+      "Considerar o caso do expoente zero"
     ]
   },
   {
-    "label": "Exponent rules",
-    "section": "Exponent Rules",
+    "label": "Regras dos expoentes",
+    "section": "Regras de Expoentes",
     "subgoals": [
-      "Apply the zero-exponent rule",
-      "Explain why any nonzero base gives 1",
-      "Evaluate expressions with zero exponents"
+      "Aplicar a regra do expoente zero",
+      "Explicar por que qualquer base não nula resulta em 1",
+      "Calcular expressões com expoentes zero"
     ]
   },
   {
-    "label": "Product to a power rule",
-    "section": "Product to a Power Rule",
+    "label": "Regra da potência de um produto",
+    "section": "Regra do Produto Elevado a uma Potência",
     "subgoals": [
-      "Distribute the exponent over a product",
-      "Keep the base rules consistent",
-      "Simplify the expression"
+      "Distribuir o expoente sobre um produto",
+      "Manter as regras das bases consistentes",
+      "Simplificar a expressão"
     ]
   }
 ]

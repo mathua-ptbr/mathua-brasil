@@ -1,29 +1,29 @@
-# Multiplying and dividing by powers of ten
+# Multiplicação e divisão por potências de dez
 
-Multiplying or dividing by 10, 100 or 1000 moves every digit to a new place. The digits themselves do not change.
+Multiplicar ou dividir por 10, 100 ou 1000 desloca cada algarismo para uma nova posição. Os algarismos em si não mudam.
 
-## The place-value shift
+## O deslocamento do valor posicional
 
-A power of ten is a one followed by zeros: 10, 100, 1000. Each zero corresponds to one place. Multiplying by 10 moves a digit one place to the left, so its value becomes ten times larger. Multiplying by 100 moves it two places, and so on.
+Uma potência de dez é um algarismo um seguido de zeros: 10, 100, 1000. Cada zero corresponde a uma posição. Multiplicar por 10 desloca um algarismo uma posição para a esquerda, de modo que seu valor fica dez vezes maior. Multiplicar por 100 desloca-o duas posições, e assim por diante.
 
-Dividing reverses the move. Dividing by 10 moves every digit one place to the right, making its value ten times smaller.
+Dividir inverte o deslocamento. Dividir por 10 desloca cada algarismo uma posição para a direita, tornando seu valor dez vezes menor.
 
-## Multiplying
+## Multiplicação
 
-For \(37 \times 100\), the factor 100 has two zeros, so each digit of 37 moves two places left. The 3 tens become 3 thousands, and the 7 ones become 7 hundreds:
+Para \(37 \times 100\), o fator 100 tem dois zeros, então cada algarismo de 37 se desloca duas posições para a esquerda. As 3 dezenas se tornam 3 milhares, e as 7 unidades se tornam 7 centenas:
 
 \[
 37 \times 100 = 3700.
 \]
 
-When zeros are available, appending them is the same shift. For 37, appending two zeros gives 3700.
+Quando há zeros disponíveis, acrescentá-los é o mesmo deslocamento. Para 37, acrescentar dois zeros dá 3700.
 
-## Dividing
+## Divisão
 
-For \(4200 \div 100\), the divisor has two zeros, so each digit moves two places right. The 4 thousands become 4 tens, and the 2 hundreds become 2 ones:
+Para \(4200 \div 100\), o divisor tem dois zeros, então cada algarismo se desloca duas posições para a direita. Os 4 milhares se tornam 4 dezenas, e as 2 centenas se tornam 2 unidades:
 
 \[
 4200 \div 100 = 42.
 \]
 
-Check a division by multiplying the result by the same power: \(42 \times 100 = 4200\). That check catches a shift in the wrong direction.
+Confira uma divisão multiplicando o resultado pela mesma potência: \(42 \times 100 = 4200\). Essa verificação detecta um deslocamento na direção errada.

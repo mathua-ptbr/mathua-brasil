@@ -1,19 +1,19 @@
 {
   "concept": "arith.ops.compensation",
-  "setup": "This instance for Compensation in addition and subtraction publishes [[a]], [[delta]].",
+  "setup": "Esta instância de Compensação na adição e subtração publica [[a]], [[delta]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Read [[a]] from the generated instance."
+      "say": "Leia [[a]] da instância gerada."
     },
     {
       "fact": "delta",
-      "say": "Read [[delta]] from the generated instance."
+      "say": "Leia [[delta]] da instância gerada."
     },
     {
       "fact": "answer",
-      "say": "Apply the relation for Compensation in addition and subtraction. The requested value is [[answer]]."
+      "say": "Aplique a relação de Compensação na adição e subtração. O valor solicitado é [[answer]]."
     }
   ],
-  "answer": "The answer is [[answer]]."
+  "answer": "A resposta é [[answer]]."
 }

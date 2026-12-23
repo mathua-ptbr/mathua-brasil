@@ -1,19 +1,19 @@
 {
   "concept": "arith.round.tens",
-  "setup": "You are rounding [[n]] to the nearest [[to]].",
+  "setup": "Você está arredondando [[n]] para a [[to]] mais próxima.",
   "steps": [
     {
       "fact": "n",
-      "say": "Write the number down: [[n]]."
+      "say": "Escreva o número: [[n]]."
     },
     {
       "fact": "remainder",
-      "say": "See what is left over after the [[to]]s: [[n]] leaves [[remainder]]."
+      "say": "Veja o que sobra depois das [[to]]s: [[n]] deixa [[remainder]]."
     },
     {
       "fact": "rounded",
-      "say": "If the leftover is half of [[to]] or more, round up to the next [[to]]; if less, round down. That gives [[rounded]]."
+      "say": "Se o que sobra for metade de [[to]] ou mais, arredonde para cima até a próxima [[to]]; se for menos, arredonde para baixo. Isso dá [[rounded]]."
     }
   ],
-  "answer": "Rounded to the nearest [[to]], [[n]] becomes [[rounded]]."
+  "answer": "Arredondado para a [[to]] mais próxima, [[n]] se torna [[rounded]]."
 }

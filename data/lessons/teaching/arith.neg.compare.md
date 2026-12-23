@@ -1,19 +1,19 @@
-# Comparing Negative Numbers
+# Comparando Números Negativos
 
-## Order on the Number Line
+## Ordem na Reta Numérica
 
-On a number line, values increase from left to right. A negative number further left is smaller even though its digits look larger. Minus 8 is less than minus 3 because minus 8 lies further left.
+Em uma reta numérica, os valores aumentam da esquerda para a direita. Um número negativo mais à esquerda é menor, ainda que seus algarismos pareçam maiores. Menos 8 é menor que menos 3 porque menos 8 fica mais à esquerda.
 
-The comparison rule reverses the usual digit comparison for negatives. Between minus 8 and minus 3, the one with the larger absolute value is smaller. Between a negative and a positive number, the negative is always smaller.
+A regra de comparação inverte a comparação usual de algarismos para os negativos. Entre menos 8 e menos 3, aquele com o maior valor absoluto é o menor. Entre um número negativo e um número positivo, o negativo é sempre menor.
 
-## Absolute Value and Order
+## Valor Absoluto e Ordem
 
-Absolute value measures distance from zero and ignores direction. Minus 8 has absolute value 8 while minus 3 has absolute value 3. The larger absolute value belongs to the smaller negative number.
+O valor absoluto mede a distância até o zero e ignora a direção. Menos 8 tem valor absoluto 8, enquanto menos 3 tem valor absoluto 3. O maior valor absoluto pertence ao menor número negativo.
 
-This relationship explains temperature ordering. Minus 8 degrees is colder than minus 3 degrees, so it is the smaller temperature even though 8 is the larger count of degrees below zero.
+Essa relação explica a ordenação de temperaturas. Menos 8 graus é mais frio que menos 3 graus, portanto é a temperatura menor, ainda que 8 seja a maior quantidade de graus abaixo de zero.
 
-## Comparing Several Values
+## Comparando Vários Valores
 
-To order a list, separate the negatives from the non-negatives. Sort the negatives by decreasing absolute value, then append the non-negatives in increasing order.
+Para ordenar uma lista, separe os negativos dos não negativos. Ordene os negativos pelo valor absoluto decrescente e, em seguida, acrescente os não negativos em ordem crescente.
 
-For minus 2, 5, minus 7 and 0, the negatives are minus 2 and minus 7. The order is minus 7, minus 2, 0, 5. A quick sketch on a number line confirms the sequence from left to right.
+Para menos 2, 5, menos 7 e 0, os negativos são menos 2 e menos 7. A ordem é menos 7, menos 2, 0, 5. Um esboço rápido na reta numérica confirma a sequência da esquerda para a direita.

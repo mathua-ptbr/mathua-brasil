@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find all factors",
-    "section": "Find All the Factors of a Number",
+    "label": "Encontrar todos os fatores",
+    "section": "Encontrar todos os fatores de um número",
     "subgoals": [
-      "Find the factors of the number",
-      "Check which factors are prime",
-      "Separate the prime factors"
+      "Encontrar os fatores do número",
+      "Verificar quais fatores são primos",
+      "Separar os fatores primos"
     ]
   },
   {
-    "label": "Divisibility tests",
-    "section": "Use Common Divisibility Tests",
+    "label": "Testes de divisibilidade",
+    "section": "Usar testes de divisibilidade comuns",
     "subgoals": [
-      "Divide by small primes",
-      "Rewrite as a product of primes",
-      "Continue until all factors are prime"
+      "Dividir por primos pequenos",
+      "Reescrever como um produto de primos",
+      "Continuar até que todos os fatores sejam primos"
     ]
   },
   {
-    "label": "Identify multiples",
-    "section": "Identify Multiples of Numbers",
+    "label": "Identificar múltiplos",
+    "section": "Identificar múltiplos de números",
     "subgoals": [
-      "Express the number as a product",
-      "Verify by multiplication",
-      "Write the prime factorization"
+      "Expressar o número como um produto",
+      "Verificar por multiplicação",
+      "Escrever a fatoração em primos"
     ]
   }
 ]

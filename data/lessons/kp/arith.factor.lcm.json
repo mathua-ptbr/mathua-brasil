@@ -1,29 +1,29 @@
 [
   {
-    "label": "Prime factorization",
-    "section": "Find the Prime Factorization of a Composite Number",
+    "label": "Fatoração em primos",
+    "section": "Encontrar a fatoração em primos de um número composto",
     "subgoals": [
-      "Break the number into any factor pair",
-      "Factor each branch",
-      "Collect the prime factors"
+      "Decomponha o número em qualquer par de fatores",
+      "Fatore cada ramo",
+      "Reúna os fatores primos"
     ]
   },
   {
-    "label": "Factor-tree method",
-    "section": "Prime Factorization Using the Factor Tree Method",
+    "label": "Método da árvore de fatores",
+    "section": "Fatoração em primos usando o método da árvore de fatores",
     "subgoals": [
-      "Draw the factor tree",
-      "Factor until every leaf is prime",
-      "Write the product of primes"
+      "Desenhe a árvore de fatores",
+      "Fatore até que cada folha seja prima",
+      "Escreva o produto dos primos"
     ]
   },
   {
-    "label": "Using prime factorization",
-    "section": "Prime Factorization",
+    "label": "Usando a fatoração em primos",
+    "section": "Fatoração em primos",
     "subgoals": [
-      "Verify the prime product",
-      "Compare with the ladder method",
-      "Apply prime factorization to the LCM"
+      "Verifique o produto dos primos",
+      "Compare com o método da escada",
+      "Aplique a fatoração em primos ao MMC"
     ]
   }
 ]

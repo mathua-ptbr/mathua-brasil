@@ -1,14 +1,14 @@
 {
   "concept": "arith.sub.single",
-  "setup": "You are subtracting [[b]] from [[a]].",
+  "setup": "Você está subtraindo [[b]] de [[a]].",
   "steps": [
     {
       "fact": "a",
-      "say": "Start at [[a]] — that is how many you have to begin with."
+      "say": "Comece em [[a]] — essa é a quantidade que você tem inicialmente."
     },
     {
       "fact": "diff",
-      "say": "Take away [[b]], counting down. You land on [[diff]]."
+      "say": "Tire [[b]], contando para trás. Você chega em [[diff]]."
     }
   ],
   "answer": "[[a]] − [[b]] = [[diff]]."

@@ -1,29 +1,29 @@
 [
   {
-    "label": "What division means",
-    "section": "What division means",
+    "label": "O que a divisão significa",
+    "section": "O que a divisão significa",
     "subgoals": [
-      "Write division as the inverse of multiplication",
-      "Name the dividend, divisor and quotient",
-      "Require a unique quotient"
+      "Escrever a divisão como o inverso da multiplicação",
+      "Nomear o dividendo, o divisor e o quociente",
+      "Exigir um quociente único"
     ]
   },
   {
-    "label": "Why zero cannot be a divisor",
-    "section": "Why zero cannot be a divisor",
+    "label": "Por que o zero não pode ser divisor",
+    "section": "Por que zero não pode ser divisor",
     "subgoals": [
-      "Set the divisor to zero",
-      "Try to solve divisor times quotient equals dividend",
-      "Conclude that no unique quotient exists"
+      "Definir o divisor como zero",
+      "Tentar resolver divisor vezes quociente igual a dividendo",
+      "Concluir que não existe um quociente único"
     ]
   },
   {
-    "label": "Zero divided by a nonzero number",
-    "section": "Zero divided by a nonzero number",
+    "label": "Zero dividido por um número diferente de zero",
+    "section": "Zero dividido por um número diferente de zero",
     "subgoals": [
-      "Keep the divisor nonzero",
-      "Solve divisor times quotient equals zero",
-      "Conclude that the quotient is zero"
+      "Manter o divisor diferente de zero",
+      "Resolver divisor vezes quociente igual a zero",
+      "Concluir que o quociente é zero"
     ]
   }
 ]
