@@ -1,29 +1,29 @@
 [
   {
-    "label": "The tail",
-    "section": "The tail",
+    "label": "A cauda",
+    "section": "A cauda",
     "subgoals": [
-      "Identify the first omitted term",
-      "Divide by one minus the ratio",
-      "Write the tail"
+      "Identificar o primeiro termo omitido",
+      "Dividir por um menos a razão",
+      "Escrever a cauda"
     ]
   },
   {
-    "label": "Bounding the error",
-    "section": "Bounding the error",
+    "label": "Limitando o erro",
+    "section": "Limitando o erro",
     "subgoals": [
-      "Take the absolute value",
-      "Use the ratio bound",
-      "State the guarantee"
+      "Tomar o valor absoluto",
+      "Usar a cota da razão",
+      "Enunciar a garantia"
     ]
   },
   {
-    "label": "Choosing n",
-    "section": "Choosing n",
+    "label": "Escolhendo n",
+    "section": "Escolhendo n",
     "subgoals": [
-      "Set the target",
-      "Solve the inequality",
-      "Round up"
+      "Definir a meta",
+      "Resolver a inequação",
+      "Arredondar para cima"
     ]
   }
 ]

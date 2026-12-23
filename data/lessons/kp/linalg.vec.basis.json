@@ -1,7 +1,7 @@
 [
   {
     "label": "Definition",
-    "section": "Definition",
+    "section": "Definição",
     "subgoals": [
       "Test independence via c1v1 + ... + ckvk = 0",
       "Check the set spans the whole space",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Coordinate representation",
-    "section": "Coordinate representation",
+    "section": "Representação em coordenadas",
     "subgoals": [
       "Express v as a unique combination of basis vectors",
       "Read the scalars as the coordinate tuple",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Matrix–Vector interpretation",
-    "section": "Matrix–Vector interpretation",
+    "section": "Interpretação matriz–vetor",
     "subgoals": [
       "Pack basis vectors as columns of A",
       "Solve Ax = b for the coordinates",

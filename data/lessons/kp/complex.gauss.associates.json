@@ -1,29 +1,29 @@
 [
   {
-    "label": "The associate class",
-    "section": "The associate class",
+    "label": "A classe dos associados",
+    "section": "A classe de associados",
     "subgoals": [
-      "List the four associates",
-      "Apply a unit",
-      "Recognise the class"
+      "Listar os quatro associados",
+      "Aplicar uma unidade",
+      "Reconhecer a classe"
     ]
   },
   {
-    "label": "Norm and associates",
-    "section": "Norm and associates",
+    "label": "Norma e associados",
+    "section": "Norma e associados",
     "subgoals": [
-      "Compare the norms",
-      "Check the invariant",
-      "Use the norm test"
+      "Comparar as normas",
+      "Verificar o invariante",
+      "Usar o teste da norma"
     ]
   },
   {
-    "label": "Choosing a representative",
-    "section": "Choosing a representative",
+    "label": "Escolher um representante",
+    "section": "Escolhendo um representante",
     "subgoals": [
-      "Pick a canonical associate",
-      "State the rule",
-      "Check uniqueness"
+      "Escolher um associado canônico",
+      "Enunciar a regra",
+      "Verificar a unicidade"
     ]
   }
 ]

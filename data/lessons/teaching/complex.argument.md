@@ -1,30 +1,30 @@
-# Argument of a Complex Number
+# Argumento de um Número Complexo
 
-**Argument:** For $z \ne 0$, $\arg(z)$ is the counter-clockwise angle from the positive real axis to $z$. Axis points sit at 0, 90, 180, and 270 degrees.
+**Argumento:** Para $z \ne 0$, $\arg(z)$ é o ângulo no sentido anti-horário a partir do eixo real positivo até $z$. Os pontos sobre os eixos ficam em 0, 90, 180 e 270 graus.
 
-## Worked: argument of 1+i
+## Resolvido: argumento de 1+i
 
-Find $\arg(1+i)$:
-1. Locate the quadrant: $a=1 > 0$ and $b=1 > 0$, so $z$ is in the first quadrant.
-2. Take the ratio: $b/a=1$, and $\arctan(1)=45$ degrees.
-3. Confirm on the circle: $|z|=\sqrt{2}$ and $z=\sqrt{2}(\cos 45+i\sin 45)$.
+Encontre $\arg(1+i)$:
+1. Localize o quadrante: $a=1 > 0$ e $b=1 > 0$, então $z$ está no primeiro quadrante.
+2. Faça a razão: $b/a=1$, e $\arctan(1)=45$ graus.
+3. Confirme no círculo: $|z|=\sqrt{2}$ e $z=\sqrt{2}(\cos 45+i\sin 45)$.
 
-So in the first quadrant the argument is just $\arctan(b/a)$; the other quadrants shift this by 180 or 360 degrees.
+Assim, no primeiro quadrante o argumento é apenas $\arctan(b/a)$; os outros quadrantes deslocam isso em 180 ou 360 graus.
 
-## Worked: arguments on the axes
+## Resolvido: argumentos sobre os eixos
 
-Read the four axis arguments directly off the plane:
-1. $z=1$ points along the positive real axis, so $\arg(1)=0$ degrees.
-2. $z=i$ points straight up, so $\arg(i)=90$ degrees.
-3. $z=-1$ points left, so $\arg(-1)=180$ degrees.
+Leia os quatro argumentos dos eixos diretamente do plano:
+1. $z=1$ aponta ao longo do eixo real positivo, então $\arg(1)=0$ grau.
+2. $z=i$ aponta para cima, então $\arg(i)=90$ graus.
+3. $z=-1$ aponta para a esquerda, então $\arg(-1)=180$ graus.
 
-So the axes give the reference angles; every other argument is measured against them counter-clockwise.
+Assim, os eixos fornecem os ângulos de referência; todo outro argumento é medido em relação a eles no sentido anti-horário.
 
-## Worked: arguments add under multiplication
+## Resolvido: argumentos se somam na multiplicação
 
-Multiply $z_1=1+i$ by $z_2=1+i$ and track the angle:
-1. Each factor has argument 45 degrees, summing to 90 degrees.
-2. Multiply out: $(1+i)(1+i)=1+2i+i^2=2i$.
-3. Check: $\arg(2i)=90$ degrees, matching the sum.
+Multiplique $z_1=1+i$ por $z_2=1+i$ e acompanhe o ângulo:
+1. Cada fator tem argumento 45 graus, somando 90 graus.
+2. Multiplique: $(1+i)(1+i)=1+2i+i^2=2i$.
+3. Verifique: $\arg(2i)=90$ graus, coincidindo com a soma.
 
-So $\arg(z_1 z_2)=\arg(z_1)+\arg(z_2)$ modulo 360 degrees: moduli multiply while angles add.
+Assim, $\arg(z_1 z_2)=\arg(z_1)+\arg(z_2)$ módulo 360 graus: os módulos se multiplicam enquanto os ângulos se somam.

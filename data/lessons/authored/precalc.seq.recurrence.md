@@ -1,21 +1,21 @@
-# Closed forms for first-order recurrences
+# Formas fechadas para recorrências de primeira ordem
 
-A linear recurrence expresses each term from earlier terms. For a first-order recurrence with a constant multiplier, the closed form is a geometric sequence.
+Uma recorrência linear expressa cada termo a partir de termos anteriores. Para uma recorrência de primeira ordem com um multiplicador constante, a forma fechada é uma progressão geométrica.
 
-## Iterating
+## Iterando
 
-Repeated substitution expresses the nth term in terms of the first term and the multiplier raised to a power.
+A substituição repetida expressa o enésimo termo em termos do primeiro termo e do multiplicador elevado a uma potência.
 
-## The closed form
+## A forma fechada
 
-A recurrence of the form a(n+1) = r a(n) has solution a(n) = a(0) r to the n, which is a geometric sequence.
+Uma recorrência da forma a(n+1) = r a(n) tem solução a(n) = a(0) r elevado a n, que é uma progressão geométrica.
 
-## Affine recurrences
+## Recorrências afins
 
-Adding a constant produces a shifted geometric sequence. The fixed point of the recurrence reveals the shift.
+Adicionar uma constante produz uma progressão geométrica deslocada. O ponto fixo da recorrência revela o deslocamento.
 
-To check your understanding, substitute repeatedly, identify the ratio and find the fixed point.
+Para verificar seu entendimento, substitua repetidamente, identifique a razão e encontre o ponto fixo.
 
-A closed form replaces iteration, so it can be evaluated at any index directly.
+Uma forma fechada substitui a iteração, então pode ser calculada em qualquer índice diretamente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

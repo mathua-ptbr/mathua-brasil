@@ -1,17 +1,17 @@
-# The Casorati-Weierstrass theorem
+# O teorema de Casorati-Weierstrass
 
-Near an essential singularity an analytic function comes arbitrarily close to every complex value.
+Próximo a uma singularidade essencial, uma função analítica se aproxima arbitrariamente de qualquer valor complexo.
 
-## Identify an essential singularity
+## Identificar uma singularidade essencial
 
-Look at the Laurent series at the point. An essential singularity has infinitely many negative-power terms. A pole has only finitely many.
+Observe a série de Laurent no ponto. Uma singularidade essencial tem infinitos termos de potência negativa. Um polo tem apenas um número finito deles.
 
-## Describe the local image
+## Descrever a imagem local
 
-Every neighbourhood of an essential singularity has an image dense in the complex plane. The function does not need to attain the value. It only needs to come arbitrarily close.
+Toda vizinhança de uma singularidade essencial tem imagem densa no plano complexo. A função não precisa atingir o valor. Ela só precisa se aproximar arbitrariamente dele.
 
-## Apply Casorati-Weierstrass
+## Aplicar Casorati-Weierstrass
 
-The theorem rules out a removable singularity or a pole when the image is not dense. It is weaker than Picard's theorem, which gives an omitted value.
+O teorema descarta uma singularidade removível ou um polo quando a imagem não é densa. Ele é mais fraco que o teorema de Picard, que fornece um valor omitido.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

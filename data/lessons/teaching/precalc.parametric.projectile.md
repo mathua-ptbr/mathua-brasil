@@ -1,17 +1,17 @@
-# Projectile Motion
+# Movimento de Projéteis
 
-**Projectile motion:** With gravity and no air resistance, horizontal and vertical motion separate. The height is $y(t) = h + v_y t - \frac12 g t^2$ and the horizontal position is $x(t) = x_0 + v_x t$, so the path is a parabola.
+**Movimento de projéteis:** Com a gravidade e sem resistência do ar, os movimentos horizontal e vertical se separam. A altura é $y(t) = h + v_y t - \frac12 g t^2$ e a posição horizontal é $x(t) = x_0 + v_x t$, de modo que a trajetória é uma parábola.
 
-## Separate horizontal and vertical motion
+## Separação dos movimentos horizontal e vertical
 
-Gravity acts only vertically, so the horizontal velocity stays constant while the vertical velocity decreases by $g$ each second. The two equations share the time $t$, and eliminating it gives the parabolic path. Near the surface, $g \approx 9.8$ m/s², often rounded to 10 for clean numbers.
+A gravidade atua apenas na vertical, então a velocidade horizontal permanece constante enquanto a velocidade vertical diminui em $g$ a cada segundo. As duas equações compartilham o tempo $t$, e eliminá-lo fornece a trajetória parabólica. Próximo à superfície, $g \approx 9,8$ m/s², muitas vezes arredondado para 10 em busca de números exatos.
 
-## Worked: maximum height
+## Resolvido: altura máxima
 
-1. A projectile is launched vertically at $v = 20$ m/s with $g = 10$ m/s².
-2. The height is $y = 20t - 5t^2$.
-3. The vertex is at $t = v/g = 2$, and $y(2) = 40 - 20 = 20$ m.
+1. Um projétil é lançado verticalmente a $v = 20$ m/s com $g = 10$ m/s².
+2. A altura é $y = 20t - 5t^2$.
+3. O vértice está em $t = v/g = 2$, e $y(2) = 40 - 20 = 20$ m.
 
-## Range and time of flight
+## Alcance e tempo de voo
 
-For a launch at angle $\theta$, $v_x = v\cos\theta$ and $v_y = v\sin\theta$. The time of flight is $2v_y/g$ when the landing height equals the launch height, and the range is $v_x$ times that time, $v^2\sin(2\theta)/g$. The maximum range at fixed speed occurs at 45 degrees.
+Para um lançamento com ângulo $\theta$, $v_x = v\cos\theta$ e $v_y = v\sin\theta$. O tempo de voo é $2v_y/g$ quando a altura de pouso é igual à altura de lançamento, e o alcance é $v_x$ multiplicado por esse tempo, $v^2\sin(2\theta)/g$. O alcance máximo, com velocidade fixa, ocorre a 45 graus.

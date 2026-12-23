@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate the kernel",
-    "section": "Evaluate the kernel",
+    "label": "Calcular o núcleo",
+    "section": "Calcular o núcleo",
     "subgoals": [
-      "State the governing relation for the poisson kernel",
-      "Identify the quantities in the evaluate the kernel step",
-      "Carry out the evaluate the kernel computation"
+      "Enunciar a relação que rege o núcleo de Poisson",
+      "Identificar as grandezas na etapa de calcular o núcleo",
+      "Executar o cálculo do núcleo"
     ]
   },
   {
-    "label": "Integrate against a boundary value",
-    "section": "Integrate against a boundary value",
+    "label": "Integrar contra um valor de fronteira",
+    "section": "Integrar contra um valor de fronteira",
     "subgoals": [
-      "State the governing relation for the poisson kernel",
-      "Identify the quantities in the integrate against a boundary value step",
-      "Carry out the integrate against a boundary value computation"
+      "Enunciar a relação que rege o núcleo de Poisson",
+      "Identificar as grandezas na etapa de integrar contra um valor de fronteira",
+      "Executar o cálculo da integração contra um valor de fronteira"
     ]
   },
   {
-    "label": "Recover the boundary limit",
-    "section": "Recover the boundary limit",
+    "label": "Recuperar o limite de fronteira",
+    "section": "Recuperar o limite na fronteira",
     "subgoals": [
-      "State the governing relation for the poisson kernel",
-      "Identify the quantities in the recover the boundary limit step",
-      "Carry out the recover the boundary limit computation"
+      "Enunciar a relação que rege o núcleo de Poisson",
+      "Identificar as grandezas na etapa de recuperar o limite de fronteira",
+      "Executar o cálculo da recuperação do limite de fronteira"
     ]
   }
 ]

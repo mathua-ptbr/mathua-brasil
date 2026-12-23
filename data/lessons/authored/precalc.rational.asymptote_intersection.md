@@ -1,18 +1,18 @@
-# Intersections with an oblique asymptote
+# Interseções com uma assíntota oblíqua
 
-A rational function can cross its oblique asymptote. The crossing points are the finite solutions of a polynomial equation.
+Uma função racional pode cruzar sua assíntota oblíqua. Os pontos de cruzamento são as soluções finitas de uma equação polinomial.
 
-## The oblique asymptote
+## A assíntota oblíqua
 
-Divide the numerator by the denominator to find the linear part. That line is the oblique asymptote. The remainder controls the approach at infinity.
+Divida o numerador pelo denominador para encontrar a parte linear. Essa reta é a assíntota oblíqua. O resto controla o comportamento no infinito.
 
-## Solving the intersection
+## Resolvendo a interseção
 
-Set the rational function equal to the asymptote line. Multiply by the denominator and simplify. The resulting equation has degree equal to the remainder degree.
+Iguale a função racional à reta da assíntota. Multiplique pelo denominador e simplifique. A equação resultante tem grau igual ao grau do resto.
 
-## When intersections are absent
+## Quando não há interseções
 
-If the simplified equation has no real solution, the graph never crosses the asymptote. A positive constant remainder keeps the graph on one side. The asymptotic approach is still present.
+Se a equação simplificada não tiver solução real, o gráfico nunca cruza a assíntota. Um resto constante positivo mantém o gráfico de um mesmo lado. A aproximação assintótica ainda está presente.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

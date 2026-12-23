@@ -1,21 +1,21 @@
-# Branch cuts
+# Cortes de ramificação
 
-A multivalued function needs a cut joining its branch points before a single-valued branch can be chosen.
+Uma função multivalorada precisa de um corte unindo seus pontos de ramificação antes que um ramo univalorado possa ser escolhido.
 
-## Branch points
+## Pontos de ramificação
 
-A branch point is a point around which the function changes value after one loop, as zero and infinity do for the logarithm.
+Um ponto de ramificação é um ponto em torno do qual a função muda de valor após uma volta, como o zero e o infinito fazem para o logaritmo.
 
-## Cuts
+## Cortes
 
-A cut is a curve joining branch points that the domain avoids, so the remaining region is simply connected.
+Um corte é uma curva unindo pontos de ramificação que o domínio evita, de modo que a região restante seja simplesmente conexa.
 
-## Principal branch
+## Ramo principal
 
-On the cut plane the principal argument lies in a fixed interval, which fixes the logarithm and every power.
+No plano cortado, o argumento principal está em um intervalo fixo, o que fixa o logaritmo e toda potência.
 
-To check your understanding, locate a branch point, join the branch points and fix the argument range.
+Para verificar sua compreensão, localize um ponto de ramificação, una os pontos de ramificação e fixe o intervalo do argumento.
 
-A branch cut turns a multivalued expression into a function.
+Um corte de ramificação transforma uma expressão multivalorada em uma função.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

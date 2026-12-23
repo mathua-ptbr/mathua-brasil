@@ -1,21 +1,21 @@
-# Perpendicularity conditions
+# Condições de perpendicularidade
 
-Two vectors are perpendicular when their dot product vanishes, and parallel when their determinant vanishes.
+Dois vetores são perpendiculares quando o produto escalar entre eles se anula, e paralelos quando o determinante se anula.
 
-## Dot product
+## Produto escalar
 
-For \(u=a+bi\) and \(v=c+di\), the dot product is \(ac+bd\), the real part of \(u\bar v\).
+Para \(u=a+bi\) e \(v=c+di\), o produto escalar é \(ac+bd\), a parte real de \(u\bar v\).
 
-## Determinant
+## Determinante
 
-The determinant \(ad-bc\), the imaginary part of \(u\bar v\), measures the signed area of the parallelogram.
+O determinante \(ad-bc\), a parte imaginária de \(u\bar v\), mede a área orientada do paralelogramo.
 
-## Right angles
+## Ângulos retos
 
-Perpendicularity is the vanishing of the dot product, which in complex form is \(\operatorname{Re}(u\bar v)=0\).
+A perpendicularidade é o anulamento do produto escalar, que na forma complexa é \(\operatorname{Re}(u\bar v)=0\).
 
-To check your understanding, multiply the real parts, cross multiply and test the dot product.
+Para verificar seu entendimento, multiplique as partes reais, faça a multiplicação cruzada e teste o produto escalar.
 
-Real and imaginary parts of one product test perpendicularity and parallelism.
+As partes real e imaginária de um produto testam perpendicularidade e paralelismo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

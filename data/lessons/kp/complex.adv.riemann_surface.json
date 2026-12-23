@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the sheets",
-    "section": "Identify the sheets",
+    "label": "Identificar as folhas",
+    "section": "Identificar as folhas",
     "subgoals": [
-      "State the governing relation for riemann surfaces",
-      "Identify the quantities in the identify the sheets step",
-      "Carry out the identify the sheets computation"
+      "Enunciar a relação que governa as superfícies de Riemann",
+      "Identificar as grandezas na etapa de identificar as folhas",
+      "Executar o cálculo da etapa de identificar as folhas"
     ]
   },
   {
-    "label": "Locate a branch point",
-    "section": "Locate a branch point",
+    "label": "Localizar um ponto de ramificação",
+    "section": "Localizar um ponto de ramificação",
     "subgoals": [
-      "State the governing relation for riemann surfaces",
-      "Identify the quantities in the locate a branch point step",
-      "Carry out the locate a branch point computation"
+      "Enunciar a relação que governa as superfícies de Riemann",
+      "Identificar as grandezas na etapa de localizar um ponto de ramificação",
+      "Executar o cálculo da etapa de localizar um ponto de ramificação"
     ]
   },
   {
-    "label": "Compute the local model",
-    "section": "Compute the local model",
+    "label": "Calcular o modelo local",
+    "section": "Calcular o modelo local",
     "subgoals": [
-      "State the governing relation for riemann surfaces",
-      "Identify the quantities in the compute the local model step",
-      "Carry out the compute the local model computation"
+      "Enunciar a relação que governa as superfícies de Riemann",
+      "Identificar as grandezas na etapa de calcular o modelo local",
+      "Executar o cálculo da etapa de calcular o modelo local"
     ]
   }
 ]

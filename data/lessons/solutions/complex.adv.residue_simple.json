@@ -1,23 +1,23 @@
 {
   "concept": "complex.adv.residue_simple",
-  "setup": "The function is \\(f(z) = [[fz]]\\), with a simple pole at \\(z = [[z0]]\\).",
+  "setup": "A função é \\(f(z) = [[fz]]\\), com um polo simples em \\(z = [[z0]]\\).",
   "steps": [
     {
       "fact": "z0",
-      "say": "At a simple pole the residue is the limit of \\((z - z_0)f(z)\\) as \\(z \\to z_0\\)."
+      "say": "Em um polo simples, o resíduo é o limite de \\((z - z_0)f(z)\\) quando \\(z \\to z_0\\)."
     },
     {
       "fact": "a",
-      "say": "The numerator is \\([[a]]z [[constant]]\\), and multiplying by \\(z - [[z0]]\\) leaves exactly that."
+      "say": "O numerador é \\([[a]]z [[constant]]\\), e multiplicar por \\(z - [[z0]]\\) deixa exatamente isso."
     },
     {
       "fact": "real",
-      "say": "Evaluating at \\(z = [[z0]]\\) gives real part [[real]] and imaginary part [[imag]]."
+      "say": "Calcular o valor em \\(z = [[z0]]\\) dá parte real [[real]] e parte imaginária [[imag]]."
     },
     {
       "fact": "value",
-      "say": "So the residue is \\([[value]]\\)."
+      "say": "Portanto, o resíduo é \\([[value]]\\)."
     }
   ],
-  "answer": "So the residue is \\([[value]]\\)."
+  "answer": "Portanto, o resíduo é \\([[value]]\\)."
 }

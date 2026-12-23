@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adding perpendicular components",
-    "section": "Adding perpendicular components",
+    "label": "Somando componentes perpendiculares",
+    "section": "Somando componentes perpendiculares",
     "subgoals": [
-      "Square both components",
-      "Add the squares",
-      "Take the square root"
+      "Elevar ambas as componentes ao quadrado",
+      "Somar os quadrados",
+      "Extrair a raiz quadrada"
     ]
   },
   {
-    "label": "Worked: the 3-4-5 resultant",
-    "section": "Worked: the 3-4-5 resultant",
+    "label": "Resolvido: o resultante 3-4-5",
+    "section": "Resolvido: a resultante 3-4-5",
     "subgoals": [
-      "Square 3 and 4",
-      "Add for 25",
-      "Take the root for 5"
+      "Elevar 3 e 4 ao quadrado",
+      "Somar para obter 25",
+      "Extrair a raiz para obter 5"
     ]
   },
   {
-    "label": "Components in general",
-    "section": "Components in general",
+    "label": "Componentes em geral",
+    "section": "Componentes em geral",
     "subgoals": [
-      "Resolve each vector",
-      "Add horizontal and vertical parts",
-      "Recompute magnitude and angle"
+      "Decompor cada vetor",
+      "Somar as partes horizontal e vertical",
+      "Recalcular o módulo e o ângulo"
     ]
   }
 ]

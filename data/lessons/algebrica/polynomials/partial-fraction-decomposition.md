@@ -1,93 +1,93 @@
-# Partial Fraction Decomposition
+# Decomposição em Frações Parciais
 
 
-## Introduction
+## Introdução
 
-Partial fraction decomposition is a method that allows rewriting a rational function as a sum of fractions, based on the idea that when the denominator can be factored into its irreducible components, the original function can be expressed as a combination of basic terms. Consider, for example, a rational function of the form:
+A decomposição em frações parciais é um método que permite reescrever uma função racional como uma soma de frações, com base na ideia de que, quando o denominador pode ser fatorado em seus componentes irredutíveis, a função original pode ser expressa como uma combinação de termos básicos. Considere, por exemplo, uma função racional da forma:
 
 \[\frac{P(x)}{Q(x)}\]
 
-We have the following constraints:
+Temos as seguintes restrições:
 
-+ \(P(x)\) and \(Q(x)\) are polynomials.
-+ the degree of \(P(x)\) is strictly less than the degree of \(Q(x)\).
++ \(P(x)\) e \(Q(x)\) são polinômios.
++ o grau de \(P(x)\) é estritamente menor que o grau de \(Q(x)\).
 
-The procedure consists in factoring \(Q(x)\) and rewriting \(P(x)/Q(x)\) as a sum of fractions whose denominators are those factors. The result is a sum of elementary fractions, one term for each linear or irreducible quadratic factor of \(Q(x)\).
+O procedimento consiste em fatorar \(Q(x)\) e reescrever \(P(x)/Q(x)\) como uma soma de frações cujos denominadores são esses fatores. O resultado é uma soma de frações elementares, um termo para cada fator linear ou quadrático irredutível de \(Q(x)\).
 
-> The method is useful, for instance, when integrating rational functions: each partial fraction has a standard antiderivative.
+> O método é útil, por exemplo, ao integrar funções racionais: cada fração parcial tem uma primitiva padrão.
 
 
-## Example 1
+## Exemplo 1
 
-To illustrate how the method works, consider the following rational function:
+Para ilustrar como o método funciona, considere a seguinte função racional:
 \[
 \frac{5x + 4}{(x - 2)(2x + 3)}
 \]
-Both the numerator and the denominator are polynomials, and the degree of the numerator is strictly less than the degree of the denominator. Hence the expression is a proper rational function, and the conditions required for applying the partial fraction method are satisfied.
+Tanto o numerador quanto o denominador são polinômios, e o grau do numerador é estritamente menor que o grau do denominador. Portanto, a expressão é uma função racional própria, e as condições necessárias para aplicar o método das frações parciais são satisfeitas.
 
-As a first step, we rewrite the function as a sum of two simpler terms, each having one of the linear factors of the denominator as its denominator. In other words, we seek constants \(A\) and \(B\) such that the expression can be written as
+Como primeiro passo, reescrevemos a função como uma soma de dois termos mais simples, cada um tendo como denominador um dos fatores lineares do denominador. Em outras palavras, buscamos constantes \(A\) e \(B\) tais que a expressão possa ser escrita como
 \[
 \frac{5x + 4}{(x - 2)(2x + 3)} = \frac{A}{x - 2} + \frac{B}{2x + 3} \tag{1}
 \]
-At this point, our objective is to determine the constants \(A\) and \(B\) so that the identity above holds for all real values of \(x\). Multiplying both sides of equation \((1)\) by \((x - 2)(2x + 3)\) clears the denominators and yields the polynomial identity:
+Neste ponto, nosso objetivo é determinar as constantes \(A\) e \(B\) de modo que a identidade acima seja válida para todos os valores reais de \(x\). Multiplicando ambos os lados da equação \((1)\) por \((x - 2)(2x + 3)\), eliminamos os denominadores e obtemos a identidade polinomial:
 \[
 5x + 4 = A(2x + 3) + B(x - 2) \tag{2}
 \]
-This relation must hold for every value of \(x\). The advantage of this transformation is that it converts the original rational expression into an equation involving only polynomials, allowing us to determine the unknown coefficients through direct algebraic comparison. To find \(A\) and \(B\), we apply a simple procedure known as the cover-up rule. The idea is to assign strategic values to \(x\) so as to eliminate one coefficient at a time: by choosing values that make one of the linear factors vanish, we remove the corresponding term from the equation and can solve directly for the remaining coefficient.
+Essa relação deve valer para todo valor de \(x\). A vantagem dessa transformação é que ela converte a expressão racional original em uma equação envolvendo apenas polinômios, permitindo determinar os coeficientes desconhecidos por meio de comparação algébrica direta. Para encontrar \(A\) e \(B\), aplicamos um procedimento simples conhecido como regra da cobertura. A ideia é atribuir valores estratégicos a \(x\) de modo a eliminar um coeficiente de cada vez: ao escolher valores que anulam um dos fatores lineares, removemos o termo correspondente da equação e podemos resolver diretamente para o coeficiente restante.
 
-For example, by choosing \(x = 2\) we eliminate the term involving \(B\), since the factor \((x - 2)\) becomes zero. Substituting \(x = 2\) into identity \((2)\) we obtain:
+Por exemplo, ao escolher \(x = 2\), eliminamos o termo que envolve \(B\), pois o fator \((x - 2)\) se anula. Substituindo \(x = 2\) na identidade \((2)\), obtemos:
 \[
 5(2) + 4 = A(2 \cdot 2 + 3) + B(0)
 \]
-This simplifies to:
+Isso se simplifica para:
 \[
 14 = 7A
 \]
-and therefore:
+e, portanto:
 \[
 A = 2
 \]
-To determine \(B\), we choose the value of \(x\) that makes the factor \(2x + 3\) vanish. Setting \(x = -\dfrac{3}{2}\) eliminates the term involving \(A\). Substituting this value into identity \((2)\) we obtain:
+Para determinar \(B\), escolhemos o valor de \(x\) que anula o fator \(2x + 3\). Fazendo \(x = -\dfrac{3}{2}\), eliminamos o termo que envolve \(A\). Substituindo esse valor na identidade \((2)\), obtemos:
 \[
 5\left(-\frac{3}{2}\right) + 4 = A(0) + B\left(-\frac{3}{2} - 2\right)
 \]
-Simplifying each term gives:
+Simplificando cada termo, obtemos:
 \[
 -\frac{7}{2} = -\frac{7}{2}\\, B
 \]
-and therefore:
+e, portanto:
 \[
 B = 1
 \]
 
-Substituting the values of \(A\) and \(B\) into equation \((1)\), the original rational function admits the partial fraction representation:
+Substituindo os valores de \(A\) e \(B\) na equação \((1)\), a função racional original admite a representação em frações parciais:
 
 \[
 \frac{5x + 4}{(x - 2)(2x + 3)} = \frac{2}{x - 2} + \frac{1}{2x + 3}
 \]
 
 
-## Application to the computation of integrals
+## Aplicação ao cálculo de integrais
 
-As mentioned at the beginning, partial fraction decomposition is useful in practical settings, especially when integrating rational functions. Returning to the function from Example 1, consider the integral:
+Como mencionado no início, a decomposição em frações parciais é útil em contextos práticos, especialmente ao integrar funções racionais. Retomando a função do Exemplo 1, considere a integral:
 
 \[
 \int \frac{5x + 4}{(x - 2)(2x + 3)} \\, dx
 \]
 
-In this form the expression is not straightforward to evaluate, but once the integrand is rewritten as a sum of simpler terms, however, we obtain:
+Nessa forma, a expressão não é simples de calcular, mas, uma vez que o integrando é reescrito como uma soma de termos mais simples, obtemos:
 
 \[
 \int \frac{5x + 4}{(x - 2)(2x + 3)} \\, dx = \int \left( \frac{2}{x - 2} + \frac{1}{2x + 3} \right) \\, dx
 \]
 
-By the linearity property, the integral of a sum equals the sum of the integrals. Hence:
+Pela propriedade da linearidade, a integral de uma soma é igual à soma das integrais. Assim:
 
 \[
 \int \frac{5x + 4}{(x - 2)(2x + 3)} \\, dx = 2 \int \frac{1}{x - 2} \\, dx + \int \frac{1}{2x + 3} \\, dx
 \]
 
-Each term on the right-hand side can now be evaluated using standard logarithmic formulas:
+Cada termo do lado direito pode agora ser calculado usando fórmulas logarítmicas padrão:
 
 \[
 \int \frac{1}{x - 2} \\, dx = \ln|x - 2| + c_{1}
@@ -97,24 +97,24 @@ Each term on the right-hand side can now be evaluated using standard logarithmic
 \int \frac{1}{2x + 3} \\, dx = \frac{1}{2} \ln|2x + 3| + c_{2}
 \]
 
-Combining the results yields the antiderivative of the original rational function:
+Combinando os resultados, obtemos a primitiva da função racional original:
 
 \[
 \int \frac{5x + 4}{(x - 2)(2x + 3)} \\, dx = 2 \ln|x - 2| + \frac{1}{2} \ln|2x + 3| + c
 \]
 
 
-## General structure of partial fraction decomposition
+## Estrutura geral da decomposição em frações parciais
 
-The decomposition of a rational function into partial fractions is governed by a systematic rule that depends exclusively on the factorization of the denominator. Once the denominator is expressed as a product of linear and irreducible quadratic factors, possibly with multiplicity greater than one, the rational function admits a representation as a sum of elementary terms, each determined by one such factor.
+A decomposição de uma função racional em frações parciais é regida por uma regra sistemática que depende exclusivamente da fatoração do denominador. Uma vez que o denominador é expresso como um produto de fatores lineares e quadráticos irredutíveis, possivelmente com multiplicidade maior que um, a função racional admite uma representação como uma soma de termos elementares, cada um determinado por um desses fatores.
 
-To every linear factor of the form \(x + a\) corresponds a term:
+A cada fator linear da forma \(x + a\) corresponde um termo:
 
 \[
 \frac{A}{x + a}
 \]
 
-If the factor occurs with multiplicity \(k\), the decomposition includes \(k\) terms, one for each power up to \(k\):
+Se o fator ocorre com multiplicidade \(k\), a decomposição inclui \(k\) termos, um para cada potência até \(k\):
 
 \[
 \frac{A_{1}}{x + a}
@@ -123,13 +123,13 @@ If the factor occurs with multiplicity \(k\), the decomposition includes \(k\) t
 + \frac{A_{k}}{(x + a)^{k}}
 \]
 
-To every irreducible quadratic factor \(x^{2} + ax + b\) corresponds a term:
+A cada fator quadrático irredutível \(x^{2} + ax + b\) corresponde um termo:
 
 \[
 \frac{Bx + C}{x^{2} + ax + b}
 \]
 
-The numerator is a linear polynomial because the denominator has degree two, and a proper fraction with such a denominator admits a numerator of degree at most one. If the quadratic factor is repeated \(k\) times, the decomposition contains the full sequence:
+O numerador é um polinômio linear porque o denominador tem grau dois, e uma fração própria com tal denominador admite um numerador de grau no máximo um. Se o fator quadrático se repete \(k\) vezes, a decomposição contém a sequência completa:
 
 \[
 \frac{B_{1}x + C_{1}}{x^{2} + ax + b}
@@ -138,24 +138,24 @@ The numerator is a linear polynomial because the denominator has degree two, and
 + \frac{B_{k}x + C_{k}}{(x^{2} + ax + b)^{k}}
 \]
 
-> Every rational function whose denominator factors over the real numbers admits a unique partial fraction representation, determined up to the values of the coefficients.
+> Toda função racional cujo denominador se fatora sobre os números reais admite uma representação única em frações parciais, determinada a menos dos valores dos coeficientes.
 
 
-## Example 2
+## Exemplo 2
 
-Let us now consider a more complicated example. We want to find the partial fraction decomposition of the rational function:
+Consideremos agora um exemplo mais complicado. Queremos encontrar a decomposição em frações parciais da função racional:
 
 \[
 \frac{1}{x^{3} - 6x^{2} + 11x - 6}
 \]
 
-Although the numerator is already as simple as possible, the denominator is a cubic polynomial, and its factorization will guide the entire decomposition process. Our first step is to factor the denominator into its irreducible components. Testing possible rational roots, we find that \(x = 1\) satisfies:
+Embora o numerador já seja o mais simples possível, o denominador é um polinômio cúbico, e sua fatoração guiará todo o processo de decomposição. Nosso primeiro passo é fatorar o denominador em seus componentes irredutíveis. Testando possíveis raízes racionais, verificamos que \(x = 1\) satisfaz:
 
 \[
 1 - 6 + 11 - 6 = 0
 \]
 
-so \((x - 1)\) is a factor. Dividing the polynomial by \((x - 1)\) using synthetic division we have:
+logo \((x - 1)\) é um fator. Dividindo o polinômio por \((x - 1)\) usando o método de Briot-Ruffini, temos:
 
 \[
 \begin{array}{r|rrrr}
@@ -166,92 +166,92 @@ so \((x - 1)\) is a factor. Dividing the polynomial by \((x - 1)\) using synthet
 \end{array}
 \]
 
-In this way we obtain the quotient \(x^{2} - 5x + 6\), which further factorizes as:
+Dessa forma, obtemos o quociente \(x^{2} - 5x + 6\), que se fatora ainda mais como:
 
 \[
 x^{2} - 5x + 6 = (x - 2)(x - 3)
 \]
 
-The complete factorization of the denominator is therefore:
+A fatoração completa do denominador é, portanto:
 
 \[
 x^{3} - 6x^{2} + 11x - 6 = (x - 1)(x - 2)(x - 3)
 \]
 
-Since all factors are linear and distinct, the rational function admits the decomposition:
+Como todos os fatores são lineares e distintos, a função racional admite a decomposição:
 
 \[
 \frac{1}{(x - 1)(x - 2)(x - 3)} = \frac{A}{x - 1} + \frac{B}{x - 2} + \frac{C}{x - 3}
 \]
 
-To determine the constants \(A\), \(B\) and \(C\), we multiply both sides by the common denominator \((x - 1)(x - 2)(x - 3)\), obtaining the polynomial identity:
+Para determinar as constantes \(A\), \(B\) e \(C\), multiplicamos ambos os lados pelo denominador comum \((x - 1)(x - 2)(x - 3)\), obtendo a identidade polinomial:
 
 \[
 1 = A(x - 2)(x - 3) + B(x - 1)(x - 3) + C(x - 1)(x - 2)
 \]
 
-This relation must hold for every real \(x\). By substituting values that annul each linear factor in turn, we eliminate two of the three terms at a time and solve directly for the remaining coefficient. Setting \(x = 1\) eliminates the contributions of \(B\) and \(C\), leaving:
+Essa relação deve valer para todo \(x\) real. Substituindo valores que anulam cada fator linear por vez, eliminamos dois dos três termos de cada vez e resolvemos diretamente para o coeficiente restante. Fazendo \(x = 1\), eliminamos as contribuições de \(B\) e \(C\), restando:
 
 \[
 1 = A(1 - 2)(1 - 3) = 2A
 \]
 
-so that \(A = \tfrac{1}{2}\). Setting \(x = 2\) gives:
+de modo que \(A = \tfrac{1}{2}\). Fazendo \(x = 2\), obtemos:
 
 \[
 1 = B(2 - 1)(2 - 3) = -B
 \]
 
-from which \(B = -1\). Finally, setting \(x = 3\) gives:
+de onde \(B = -1\). Por fim, fazendo \(x = 3\), obtemos:
 
 \[
 1 = C(3 - 1)(3 - 2) = 2C
 \]
 
-and therefore \(C = \tfrac{1}{2}\).
+e, portanto, \(C = \tfrac{1}{2}\).
 
-Substituting the three values into the decomposition, the original rational function can be written as:
+Substituindo os três valores na decomposição, a função racional original pode ser escrita como:
 
 \[
 \frac{1}{x^{3} - 6x^{2} + 11x - 6} = \frac{1}{2(x - 1)} - \frac{1}{x - 2} + \frac{1}{2(x - 3)}
 \]
 
-> This expresses the original rational function as a sum of elementary fractions, each associated with one of the linear factors of the denominator, and shows how the partial fraction method extends naturally to denominators of higher degree once they have been properly factorized.
+> Isso expressa a função racional original como uma soma de frações elementares, cada uma associada a um dos fatores lineares do denominador, e mostra como o método das frações parciais se estende naturalmente a denominadores de grau mais alto, uma vez que tenham sido devidamente fatorados.
 
 
-## Example 3
+## Exemplo 3
 
-Let us now consider a case in which one of the linear factors of the denominator appears with multiplicity greater than one. We want to find the partial fraction decomposition of the rational function:
+Consideremos agora um caso em que um dos fatores lineares do denominador aparece com multiplicidade maior que um. Queremos encontrar a decomposição em frações parciais da função racional:
 
 \[
 \frac{2x + 3}{(x - 1)^{2}(x + 2)}
 \]
 
-The denominator is already factored, but the factor \((x - 1)\) appears squared. According to the general rule, the decomposition must therefore include two distinct terms associated with this repeated factor, one for each power up to the multiplicity. We may write:
+O denominador já está fatorado, mas o fator \((x - 1)\) aparece elevado ao quadrado. De acordo com a regra geral, a decomposição deve, portanto, incluir dois termos distintos associados a esse fator repetido, um para cada potência até a multiplicidade. Podemos escrever:
 
 \[
 \frac{2x + 3}{(x - 1)^{2}(x + 2)} = \frac{A}{x - 1} + \frac{B}{(x - 1)^{2}} + \frac{C}{x + 2}
 \]
 
-Multiplying both sides by the common denominator \((x - 1)^{2}(x + 2)\) yields the polynomial identity:
+Multiplicando ambos os lados pelo denominador comum \((x - 1)^{2}(x + 2)\), obtemos a identidade polinomial:
 
 \[
 2x + 3 = A(x - 1)(x + 2) + B(x + 2) + C(x - 1)^{2} \tag{3}
 \]
 
-This relation must hold for every real \(x\). To determine the three constants we now combine two complementary techniques. The cover-up rule allows us to compute \(B\) and \(C\) directly. Setting \(x = 1\) annuls both \((x - 1)\) and \((x - 1)^{2}\), eliminating the contributions of \(A\) and \(C\):
+Essa relação deve valer para todo \(x\) real. Para determinar as três constantes, combinamos agora duas técnicas complementares. A regra da cobertura nos permite calcular \(B\) e \(C\) diretamente. Fazendo \(x = 1\), anulamos tanto \((x - 1)\) quanto \((x - 1)^{2}\), eliminando as contribuições de \(A\) e \(C\):
 
 \[
 2(1) + 3 = B(1 + 2)
 \]
 
-which gives \(B = \tfrac{5}{3}\). Setting \(x = -2\) annuls \((x + 2)\) and eliminates the contributions of \(A\) and \(B\):
+o que dá \(B = \tfrac{5}{3}\). Fazendo \(x = -2\), anulamos \((x + 2)\) e eliminamos as contribuições de \(A\) e \(B\):
 
 \[
 2(-2) + 3 = C(-2 - 1)^{2}
 \]
 
-which gives \(C = -\tfrac{1}{9}\). The constant \(A\), however, cannot be obtained in the same way: no real value of \(x\) annuls only the factors associated with \(B\) and \(C\) while leaving \(A\) isolated. To determine it we apply the method of comparison of coefficients, which consists in expanding the right-hand side of identity \((3)\) and matching the coefficients of equal powers of \(x\) with those of the left-hand side. Expanding the right-hand side gives:
+o que dá \(C = -\tfrac{1}{9}\). A constante \(A\), no entanto, não pode ser obtida da mesma forma: nenhum valor real de \(x\) anula apenas os fatores associados a \(B\) e \(C\) deixando \(A\) isolado. Para determiná-la, aplicamos o método de comparação de coeficientes, que consiste em expandir o lado direito da identidade \((3)\) e igualar os coeficientes de potências iguais de \(x\) com os do lado esquerdo. Expandindo o lado direito, obtemos:
 
 \[
 \begin{align}
@@ -261,58 +261,58 @@ C(x - 1)^{2} &= C x^{2} - 2C x + C
 \end{align}
 \]
 
-Collecting terms by degree, the right-hand side of identity \((3)\) becomes:
+Agrupando os termos por grau, o lado direito da identidade \((3)\) se torna:
 
 \[
 (A + C)\, x^{2} + (A + B - 2C)\, x + (-2A + 2B + C)
 \]
 
-Since the left-hand side is \(2x + 3\), the coefficient of \(x^{2}\) on the right-hand side must vanish, and we obtain the relation:
+Como o lado esquerdo é \(2x + 3\), o coeficiente de \(x^{2}\) no lado direito deve se anular, e obtemos a relação:
 
 \[
 A + C = 0
 \]
 
-Substituting the value \(C = -\tfrac{1}{9}\) found above gives \(A = \tfrac{1}{9}\).
+Substituindo o valor \(C = -\tfrac{1}{9}\) encontrado acima, obtemos \(A = \tfrac{1}{9}\).
 
-Substituting the three constants into the decomposition, the original rational function admits the partial fraction representation:
+Substituindo as três constantes na decomposição, a função racional original admite a representação em frações parciais:
 
 \[
 \frac{2x + 3}{(x - 1)^{2}(x + 2)} = \frac{1}{9(x - 1)} + \frac{5}{3(x - 1)^{2}} - \frac{1}{9(x + 2)}
 \]
 
-> This example shows that, when the denominator contains a repeated linear factor, the cover-up rule still determines the coefficients associated with the highest power of each factor, while the remaining coefficients are recovered by comparing the coefficients of the polynomial identity.
+> Este exemplo mostra que, quando o denominador contém um fator linear repetido, a regra da cobertura ainda determina os coeficientes associados à maior potência de cada fator, enquanto os coeficientes restantes são recuperados pela comparação dos coeficientes da identidade polinomial.
 
 
-## Example 4
+## Exemplo 4
 
-We now consider a case in which the denominator contains an irreducible quadratic factor. We want to find the partial fraction decomposition of the rational function:
+Consideremos agora um caso em que o denominador contém um fator quadrático irredutível. Queremos encontrar a decomposição em frações parciais da função racional:
 
 \[
 \frac{3x + 1}{(x - 1)(x^{2} + 1)}
 \]
 
-The factor \(x^{2} + 1\) has discriminant \(\Delta = -4 < 0\), so it has no real roots and cannot be factored further over the real numbers. According to the general rule, the term of the decomposition associated with this factor must therefore have a numerator of degree at most one. We may write:
+O fator \(x^{2} + 1\) tem discriminante \(\Delta = -4 < 0\), portanto não tem raízes reais e não pode ser fatorado mais sobre os números reais. De acordo com a regra geral, o termo da decomposição associado a esse fator deve, portanto, ter numerador de grau no máximo um. Podemos escrever:
 
 \[
 \frac{3x + 1}{(x - 1)(x^{2} + 1)} = \frac{A}{x - 1} + \frac{Bx + C}{x^{2} + 1}
 \]
 
-Multiplying both sides by the common denominator \((x - 1)(x^{2} + 1)\) yields the polynomial identity:
+Multiplicando ambos os lados pelo denominador comum \((x - 1)(x^{2} + 1)\), obtemos a identidade polinomial:
 
 \[
 3x + 1 = A(x^{2} + 1) + (Bx + C)(x - 1) \tag{4}
 \]
 
-This relation must hold for every real \(x\). The cover-up rule still allows us to determine the constant \(A\), since \(x = 1\) annuls the factor \((x - 1)\) and eliminates the contribution of \(Bx + C\). Substituting into identity \((4)\) gives:
+Essa relação deve valer para todo \(x\) real. A regra da cobertura ainda nos permite determinar a constante \(A\), pois \(x = 1\) anula o fator \((x - 1)\) e elimina a contribuição de \(Bx + C\). Substituindo na identidade \((4)\), obtemos:
 
 \[
 3(1) + 1 = A(1^{2} + 1)
 \]
 
-which simplifies to \(4 = 2A\), and therefore \(A = 2\).
+o que se simplifica para \(4 = 2A\) e, portanto, \(A = 2\).
 
-To determine \(B\) and \(C\) we apply the method of comparison of coefficients, since no real value of \(x\) annuls the factor \(x^{2} + 1\). Expanding the right-hand side of identity \((4)\) gives:
+Para determinar \(B\) e \(C\), aplicamos o método de comparação de coeficientes, pois nenhum valor real de \(x\) anula o fator \(x^{2} + 1\). Expandindo o lado direito da identidade \((4)\), obtemos:
 
 \[
 \begin{align}
@@ -321,13 +321,13 @@ A(x^{2} + 1) &= A x^{2} + A \\\\[6pt]
 \end{align}
 \]
 
-Collecting terms by degree, the right-hand side becomes:
+Agrupando os termos por grau, o lado direito se torna:
 
 \[
 (A + B)\, x^{2} + (-B + C)\, x + (A - C)
 \]
 
-Since the left-hand side of identity \((4)\) is \(3x + 1\), the coefficients of equal powers of \(x\) on both sides must match. This produces the system:
+Como o lado esquerdo da identidade \((4)\) é \(3x + 1\), os coeficientes de potências iguais de \(x\) em ambos os lados devem coincidir. Isso produz o sistema:
 
 \[
 \begin{align}
@@ -337,37 +337,37 @@ A - C &= 1
 \end{align}
 \]
 
-Substituting \(A = 2\) into the first equation gives \(B = -2\). Substituting \(A = 2\) into the third equation gives \(C = 1\). The second equation \(-(-2) + 1 = 3\) is automatically satisfied, confirming the consistency of the values found.
+Substituindo \(A = 2\) na primeira equação, obtemos \(B = -2\). Substituindo \(A = 2\) na terceira equação, obtemos \(C = 1\). A segunda equação \(-(-2) + 1 = 3\) é automaticamente satisfeita, confirmando a consistência dos valores encontrados.
 
-Substituting the three constants into the decomposition, the original rational function admits the partial fraction representation:
+Substituindo as três constantes na decomposição, a função racional original admite a representação em frações parciais:
 
 \[
 \frac{3x + 1}{(x - 1)(x^{2} + 1)} = \frac{2}{x - 1} + \frac{-2x + 1}{x^{2} + 1}
 \]
 
-> This example shows how the partial fraction method handles an irreducible quadratic factor: the corresponding numerator is taken as a generic polynomial of degree one, and its coefficients are recovered by comparing the
+> Este exemplo mostra como o método das frações parciais lida com um fator quadrático irredutível: o numerador correspondente é tomado como um polinômio genérico de grau um, e seus coeficientes são recuperados pela comparação dos
 
 
-## The case of improper rational functions
+## O caso das funções racionais impróprias
 
-In the form presented above, the partial fraction method requires the rational function to be proper, that is, \(\deg P(x) < \deg Q(x)\). When this condition fails, the function is improper, and a preliminary step precedes the decomposition. The numerator is divided by the denominator via polynomial division, yielding a quotient \(S(x)\) and a remainder \(R(x)\). The rational function then rewrites as:
+Na forma apresentada acima, o método das frações parciais exige que a função racional seja própria, isto é, \(\deg P(x) < \deg Q(x)\). Quando essa condição não é satisfeita, a função é imprópria, e um passo preliminar precede a decomposição. O numerador é dividido pelo denominador por meio da divisão de polinômios, produzindo um quociente \(S(x)\) e um resto \(R(x)\). A função racional se reescreve então como:
 
 \[
 \frac{P(x)}{Q(x)} = S(x) + \frac{R(x)}{Q(x)}
 \]
 
-with \(\deg R(x) < \deg Q(x)\). The first term is a polynomial and requires no further treatment; the second is a proper rational function, to which the partial fraction rules apply directly. Consider, for example:
+com \(\deg R(x) < \deg Q(x)\). O primeiro termo é um polinômio e não requer tratamento adicional; o segundo é uma função racional própria, à qual as regras das frações parciais se aplicam diretamente. Considere, por exemplo:
 
 \[
 \frac{x^{3} + 2x}{x^{2} - 1}
 \]
 
-The numerator has degree three and the denominator degree two, so the function is improper. Polynomial division of \(x^{3} + 2x\) by \(x^{2} - 1\) yields quotient \(x\) and remainder \(3x\), giving:
+O numerador tem grau três e o denominador grau dois, portanto a função é imprópria. A divisão de polinômios de \(x^{3} + 2x\) por \(x^{2} - 1\) produz o quociente \(x\) e o resto \(3x\), dando:
 
 \[
 \frac{x^{3} + 2x}{x^{2} - 1} = x + \frac{3x}{x^{2} - 1}
 \]
 
-The polynomial part is now separated from the proper rational part, and the partial fraction method applies to the latter after factoring \(x^{2} - 1 = (x - 1)(x + 1)\).
+A parte polinomial está agora separada da parte racional própria, e o método das frações parciais se aplica a esta última após fatorar \(x^{2} - 1 = (x - 1)(x + 1)\).
 
-> When the degree condition fails, the preliminary division is performed first; the partial fraction decomposition is then applied to the proper remainder, never to the original improper expression.
+> Quando a condição de grau não é satisfeita, a divisão preliminar é realizada primeiro; a decomposição em frações parciais é então aplicada ao resto próprio, nunca à expressão imprópria original.

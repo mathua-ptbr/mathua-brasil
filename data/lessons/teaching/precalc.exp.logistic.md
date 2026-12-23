@@ -1,25 +1,25 @@
-# Logistic Growth Models
+# Modelos de Crescimento Logístico
 
-## The logistic formula
+## A fórmula logística
 
-The model is P(t) = L / (1 + A e^(-kt)).
-L is the carrying capacity of the environment.
-A and k set the starting point and the speed of growth.
+O modelo é P(t) = L / (1 + A e^(-kt)).
+L é a capacidade de suporte do ambiente.
+A e k definem o ponto de partida e a velocidade do crescimento.
 
-The logistic model starts like exponential growth and then bends toward a ceiling. The bend appears because the factor 1 - P/L shrinks as the population approaches L. In a restricted habitat that ceiling is usually set by food, space or waste.
+O modelo logístico começa como um crescimento exponencial e depois se curva em direção a um teto. A curvatura aparece porque o fator 1 - P/L diminui à medida que a população se aproxima de L. Em um habitat restrito, esse teto geralmente é determinado por alimento, espaço ou resíduos.
 
-## Reading the parameters
+## Lendo os parâmetros
 
-The initial population is L / (1 + A).
-As t grows the exponential term vanishes and P approaches L.
-A large k makes the population approach the capacity sooner.
+A população inicial é L / (1 + A).
+À medida que t cresce, o termo exponencial desaparece e P se aproxima de L.
+Um k grande faz a população se aproximar da capacidade mais cedo.
 
-When t is zero the term e^0 equals one, so the denominator is 1 + A and the starting value follows immediately. When t becomes large the exponential term tends to zero and the denominator tends to one, which is why the model levels off at L.
+Quando t é zero, o termo e^0 é igual a um, então o denominador é 1 + A e o valor inicial segue imediatamente. Quando t se torna grande, o termo exponencial tende a zero e o denominador tende a um, e é por isso que o modelo se estabiliza em L.
 
-## Where growth is fastest
+## Onde o crescimento é mais rápido
 
-The steepest point of the curve is at half the carrying capacity.
-Below L/2 the population grows faster each period.
-Above L/2 the growth slows as the environment fills.
+O ponto mais íngreme da curva está na metade da capacidade de suporte.
+Abaixo de L/2 a população cresce mais rápido a cada período.
+Acima de L/2 o crescimento desacelera à medida que o ambiente se satura.
 
-The growth rate is the product of k, the current population and the unused fraction of capacity. That product is largest when the population is exactly L/2. Harvesting or conservation decisions often use this point as a reference.
+A taxa de crescimento é o produto de k, da população atual e da fração não utilizada da capacidade. Esse produto é máximo quando a população é exatamente L/2. Decisões de colheita ou de conservação frequentemente usam esse ponto como referência.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The main identity",
-    "section": "The main identity",
+    "label": "A identidade principal",
+    "section": "A identidade principal",
     "subgoals": [
-      "Square sine and cosine",
-      "Add them",
-      "Use the circle"
+      "Elevar seno e cosseno ao quadrado",
+      "Somá-los",
+      "Usar o círculo"
     ]
   },
   {
-    "label": "Dividing through",
-    "section": "Dividing through",
+    "label": "Dividindo tudo",
+    "section": "Dividindo tudo",
     "subgoals": [
-      "Divide by cosine squared",
-      "Divide by sine squared",
-      "Name both forms"
+      "Dividir por cosseno ao quadrado",
+      "Dividir por seno ao quadrado",
+      "Nomear as duas formas"
     ]
   },
   {
-    "label": "Using an identity",
-    "section": "Using an identity",
+    "label": "Usando uma identidade",
+    "section": "Usando uma identidade",
     "subgoals": [
-      "Choose a replacement",
-      "Convert to one function",
-      "Simplify"
+      "Escolher uma substituição",
+      "Converter para uma única função",
+      "Simplificar"
     ]
   }
 ]

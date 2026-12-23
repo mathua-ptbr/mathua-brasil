@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the vertices",
-    "section": "Identify the vertices",
+    "label": "Identificar os vértices",
+    "section": "Identifique os vértices",
     "subgoals": [
-      "State the governing relation for the schwarz-christoffel mapping",
-      "Identify the quantities in the identify the vertices step",
-      "Carry out the identify the vertices computation"
+      "Enunciar a relação que rege a transformação de Schwarz-Christoffel",
+      "Identificar as grandezas na etapa de identificar os vértices",
+      "Executar o cálculo de identificar os vértices"
     ]
   },
   {
-    "label": "Apply the exponent formula",
-    "section": "Apply the exponent formula",
+    "label": "Aplicar a fórmula do expoente",
+    "section": "Aplique a fórmula do expoente",
     "subgoals": [
-      "State the governing relation for the schwarz-christoffel mapping",
-      "Identify the quantities in the apply the exponent formula step",
-      "Carry out the apply the exponent formula computation"
+      "Enunciar a relação que rege a transformação de Schwarz-Christoffel",
+      "Identificar as grandezas na etapa de aplicar a fórmula do expoente",
+      "Executar o cálculo de aplicar a fórmula do expoente"
     ]
   },
   {
-    "label": "Check the mapping",
-    "section": "Check the mapping",
+    "label": "Verificar a transformação",
+    "section": "Verifique a transformação",
     "subgoals": [
-      "State the governing relation for the schwarz-christoffel mapping",
-      "Identify the quantities in the check the mapping step",
-      "Carry out the check the mapping computation"
+      "Enunciar a relação que rege a transformação de Schwarz-Christoffel",
+      "Identificar as grandezas na etapa de verificar a transformação",
+      "Executar o cálculo de verificar a transformação"
     ]
   }
 ]

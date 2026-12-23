@@ -1,19 +1,19 @@
-# Oblique asymptotes
+# Assíntotas oblíquas
 
-## When the degree is one higher
+## Quando o grau é uma unidade maior
 
-A rational function whose numerator's degree exceeds its denominator's by exactly one has an oblique asymptote: the graph approaches a slanted line rather than a horizontal one. If the difference is larger there is no asymptote at all, only higher-degree growth.
+Uma função racional cujo grau do numerador excede o do denominador em exatamente uma unidade tem uma assíntota oblíqua: o gráfico se aproxima de uma reta inclinada, e não de uma reta horizontal. Se a diferença for maior, não há assíntota alguma, apenas crescimento de grau superior.
 
-The distinction matters because the end behaviour of the function is then linear rather than constant.
+A distinção importa porque o comportamento no infinito da função é então linear, e não constante.
 
-## Finding the slope
+## Encontrando a inclinação
 
-Dividing the numerator by the denominator gives a quotient plus a proper remainder. The remainder becomes negligible for large \(x\), so the quotient is the asymptote, and its leading coefficient is the slope.
+Dividir o numerador pelo denominador fornece um quociente mais um resto próprio. O resto torna-se desprezível para \(x\) grande, então o quociente é a assíntota, e seu coeficiente líder é a inclinação.
 
-For \((2x^2 + 3x + 1)/(x + 4)\), the quotient is \(2x - 5\) with a remainder, so the asymptote is \(y = 2x - 5\) and the slope is 2.
+Para \((2x^2 + 3x + 1)/(x + 4)\), o quociente é \(2x - 5\) com um resto, então a assíntota é \(y = 2x - 5\) e a inclinação é 2.
 
-## The polynomial division behind it
+## A divisão de polinômios por trás disso
 
-The division is the same long division that finds a remainder, and the identity \(f(x) = q(x) + r(x)/d(x)\) is what makes the asymptotic statement precise. As \(x\) grows, the fraction \(r(x)/d(x)\) tends to zero because the remainder has lower degree than the divisor, so the function and its quotient differ by less and less.
+A divisão é a mesma divisão longa que encontra um resto, e a identidade \(f(x) = q(x) + r(x)/d(x)\) é o que torna precisa a afirmação assintótica. À medida que \(x\) cresce, a fração \(r(x)/d(x)\) tende a zero porque o resto tem grau menor que o divisor, então a função e seu quociente diferem cada vez menos.
 
-That identity also explains the horizontal case: when the degree difference is zero, the quotient is a constant and the asymptote is horizontal.
+Essa identidade também explica o caso horizontal: quando a diferença de graus é zero, o quociente é uma constante e a assíntota é horizontal.

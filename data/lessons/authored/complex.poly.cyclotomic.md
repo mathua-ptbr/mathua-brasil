@@ -1,21 +1,21 @@
-# Polynomials for primitive roots
+# Polinômios para raízes primitivas
 
-The n-th cyclotomic polynomial has degree φ(n) and its roots are the primitive n-th roots of unity.
+O n-ésimo polinômio ciclotômico tem grau φ(n) e suas raízes são as raízes n-ésimas primitivas da unidade.
 
-## Definition
+## Definição
 
-\(\Phi_{n}(z)=\prod_{\gcd(k,n)=1}(z-\zeta^{k})\), so its roots are exactly the primitive roots.
+\(\Phi_{n}(z)=\prod_{\gcd(k,n)=1}(z-\zeta^{k})\), então suas raízes são exatamente as raízes primitivas.
 
-## Degree
+## Grau
 
-The degree is Euler's totient \(\varphi(n)\), the count of residues coprime to \(n\).
+O grau é o totiente de Euler \(\varphi(n)\), a contagem dos resíduos coprimos com \(n\).
 
-## Prime case
+## Caso primo
 
-For a prime \(p\), \(\Phi_{p}(z)=1+z+\cdots+z^{p-1}\) and the degree is \(p-1\).
+Para um primo \(p\), \(\Phi_{p}(z)=1+z+\cdots+z^{p-1}\) e o grau é \(p-1\).
 
-To check your understanding, list the primitive roots, compute the totient and write the prime polynomial.
+Para verificar seu entendimento, liste as raízes primitivas, calcule o totiente e escreva o polinômio primo.
 
-Cyclotomic polynomials isolate the primitive roots of each order.
+Os polinômios ciclotômicos isolam as raízes primitivas de cada ordem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

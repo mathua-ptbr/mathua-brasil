@@ -1,29 +1,29 @@
 [
   {
-    "label": "Follow a loop",
-    "section": "Follow a loop",
+    "label": "Percorrer um laço",
+    "section": "Percorrer um laço",
     "subgoals": [
-      "State the governing relation for monodromy",
-      "Identify the quantities in the follow a loop step",
-      "Carry out the follow a loop computation"
+      "Enunciar a relação que rege a monodromia",
+      "Identificar as grandezas na etapa de percorrer um laço",
+      "Realizar o cálculo de percorrer um laço"
     ]
   },
   {
-    "label": "Compute the change of branch",
-    "section": "Compute the change of branch",
+    "label": "Calcular a mudança de ramo",
+    "section": "Calcular a mudança de ramo",
     "subgoals": [
-      "State the governing relation for monodromy",
-      "Identify the quantities in the compute the change of branch step",
-      "Carry out the compute the change of branch computation"
+      "Enunciar a relação que rege a monodromia",
+      "Identificar as grandezas na etapa de calcular a mudança de ramo",
+      "Realizar o cálculo de calcular a mudança de ramo"
     ]
   },
   {
-    "label": "Describe the monodromy",
-    "section": "Describe the monodromy",
+    "label": "Descrever a monodromia",
+    "section": "Descrever a monodromia",
     "subgoals": [
-      "State the governing relation for monodromy",
-      "Identify the quantities in the describe the monodromy step",
-      "Carry out the describe the monodromy computation"
+      "Enunciar a relação que rege a monodromia",
+      "Identificar as grandezas na etapa de descrever a monodromia",
+      "Realizar o cálculo de descrever a monodromia"
     ]
   }
 ]

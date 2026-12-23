@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equal bases",
-    "section": "Equal bases",
+    "label": "Bases iguais",
+    "section": "Bases iguais",
     "subgoals": [
-      "Rewrite a constant as a power",
-      "Equate the exponents",
-      "Solve a small case"
+      "Reescrever uma constante como potência",
+      "Igualar os expoentes",
+      "Resolver um caso simples"
     ]
   },
   {
-    "label": "Logarithms as the general tool",
-    "section": "Logarithms as the general tool",
+    "label": "Logaritmos como ferramenta geral",
+    "section": "Logaritmos como a ferramenta geral",
     "subgoals": [
-      "Take a logarithm of both sides",
-      "Isolate the exponent",
-      "Explain why the step is safe"
+      "Aplicar logaritmo em ambos os lados",
+      "Isolar o expoente",
+      "Explicar por que o passo é válido"
     ]
   },
   {
-    "label": "Combining the rules",
-    "section": "Combining the rules",
+    "label": "Combinando as regras",
+    "section": "Combinando as regras",
     "subgoals": [
-      "Rewrite both sides with one base",
-      "Reduce to a linear equation",
-      "Choose between the two methods"
+      "Reescrever ambos os lados com uma única base",
+      "Reduzir a uma equação do 1º grau",
+      "Escolher entre os dois métodos"
     ]
   }
 ]

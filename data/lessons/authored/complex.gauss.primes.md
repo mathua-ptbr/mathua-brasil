@@ -1,21 +1,21 @@
-# Gaussian primes
+# Primos gaussianos
 
-A Gaussian prime has no factor except a unit or an associate. An ordinary prime p stays prime when p is 3 mod 4, splits when p is 1 mod 4, and ramifies when p is 2.
+Um primo gaussiano não tem fator algum além de uma unidade ou de um associado. Um primo comum p permanece primo quando p é 3 mod 4, se decompõe quando p é 1 mod 4 e se ramifica quando p é 2.
 
-## The three cases
+## Os três casos
 
-If \(p\equiv3\pmod4\) then \(p\) is a Gaussian prime. If \(p\equiv1\pmod4\) then \(p=(a+bi)(a-bi)\) with \(a^{2}+b^{2}=p\). The prime 2 factors as \((1+i)(1-i)\) up to a unit.
+Se \(p\equiv3\pmod4\), então \(p\) é um primo gaussiano. Se \(p\equiv1\pmod4\), então \(p=(a+bi)(a-bi)\) com \(a^{2}+b^{2}=p\). O primo 2 se fatora como \((1+i)(1-i)\) a menos de uma unidade.
 
-## Counting primes
+## Contagem de primos
 
-Counting ordinary primes in a residue class is the first step in counting Gaussian primes by norm.
+Contar primos comuns em uma classe de resíduos é o primeiro passo para contar primos gaussianos por norma.
 
-## Norms of factors
+## Normas dos fatores
 
-A Gaussian prime over \(p\equiv1\pmod4\) has norm \(p\), while the two factors of 2 both have norm 2.
+Um primo gaussiano sobre \(p\equiv1\pmod4\) tem norma \(p\), enquanto os dois fatores de 2 têm ambos norma 2.
 
-To check your understanding, name the split case, count a residue class and read a factor norm.
+Para verificar sua compreensão, nomeie o caso de decomposição, conte uma classe de resíduos e leia a norma de um fator.
 
-The residue of an ordinary prime modulo four decides how it factors in the Gaussian integers.
+O resíduo de um primo comum módulo quatro decide como ele se fatora nos inteiros gaussianos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

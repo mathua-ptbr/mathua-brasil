@@ -1,21 +1,21 @@
-# Open and closed sets in the plane
+# Conjuntos abertos e fechados no plano
 
-A set is **open** when every point of it has a small disk around it that stays inside the set, and **closed** when its complement is open. The boundary is the set of points that every disk around them meets both inside and outside.
+Um conjunto é **aberto** quando todo ponto dele tem um pequeno disco ao seu redor que permanece dentro do conjunto, e **fechado** quando seu complementar é aberto. A fronteira é o conjunto dos pontos que todo disco ao seu redor encontra tanto dentro quanto fora.
 
-## Disks and interior points
+## Discos e pontos interiores
 
-The disk \(\{z : |z| < r\}\) is open: around any point of it there is room up to the boundary, so a smaller disk fits. The point on the boundary is not in the set, which is what makes the whole interior safe.
+O disco \(\{z : |z| < r\}\) é aberto: ao redor de qualquer ponto dele há espaço até a fronteira, de modo que um disco menor cabe. O ponto na fronteira não pertence ao conjunto, e é isso que torna todo o interior seguro.
 
-The set \(\{z : |z| \le r\}\) is not open, because a point with \(|z| = r\) has no disk that stays inside: every disk around it leaves through the circle.
+O conjunto \(\{z : |z| \le r\}\) não é aberto, porque um ponto com \(|z| = r\) não tem nenhum disco que permaneça dentro: todo disco ao seu redor escapa pela circunferência.
 
-## Boundaries and closure
+## Fronteiras e fecho
 
-The boundary of both sets is the circle \(|z| = r\). The closure of the open disk is the closed disk, and the interior of the closed disk is the open one, so the boundary is exactly the difference.
+A fronteira de ambos os conjuntos é a circunferência \(|z| = r\). O fecho do disco aberto é o disco fechado, e o interior do disco fechado é o aberto, de modo que a fronteira é exatamente a diferença.
 
-A half-plane such as \(\{z : \operatorname{Re} z > 0\}\) is open, and its boundary is the imaginary axis. Included (closed) and excluded (open) boundaries are the whole distinction.
+Um semiplano como \(\{z : \operatorname{Re} z > 0\}\) é aberto, e sua fronteira é o eixo imaginário. Fronteiras incluídas (fechadas) e excluídas (abertas) são toda a distinção.
 
-## Classifying a set
+## Classificando um conjunto
 
-Ask two questions: does the set contain its boundary, and does its complement? A set that contains no boundary point is open, one that contains all of them is closed, and one that contains some is neither.
+Faça duas perguntas: o conjunto contém sua fronteira, e seu complementar a contém? Um conjunto que não contém nenhum ponto da fronteira é aberto, um que contém todos eles é fechado, e um que contém alguns não é nem um nem outro.
 
-"Both open and closed" is possible, but only for the empty set and the whole plane in this setting, not for a disk or a half-plane, which is why the option is a distractor rather than a classification.
+"Ambos aberto e fechado" é possível, mas apenas para o conjunto vazio e para o plano inteiro neste contexto, não para um disco ou um semiplano, e é por isso que essa opção é um distrator em vez de uma classificação.

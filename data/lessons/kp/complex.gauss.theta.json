@@ -1,29 +1,29 @@
 [
   {
-    "label": "The series",
-    "section": "The series",
+    "label": "A série",
+    "section": "A série",
     "subgoals": [
-      "Count the terms with small indices",
-      "Read an exponent",
-      "Identify the coefficient"
+      "Contar os termos com índices pequenos",
+      "Ler um expoente",
+      "Identificar o coeficiente"
     ]
   },
   {
-    "label": "Coefficients",
-    "section": "Coefficients",
+    "label": "Coeficientes",
+    "section": "Coeficientes",
     "subgoals": [
-      "Count signed points",
-      "Use the circle",
-      "Compare with r2"
+      "Contar pontos com sinal",
+      "Usar o círculo",
+      "Comparar com r2"
     ]
   },
   {
-    "label": "Modularity",
-    "section": "Modularity",
+    "label": "Modularidade",
+    "section": "Modularidade",
     "subgoals": [
-      "State the transformation",
-      "Track the factor",
-      "Recognise a modular form"
+      "Enunciar a transformação",
+      "Acompanhar o fator",
+      "Reconhecer uma forma modular"
     ]
   }
 ]

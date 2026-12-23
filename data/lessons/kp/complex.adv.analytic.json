@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: z squared is entire",
-    "section": "Worked: z squared is entire",
+    "label": "Resolvido: z ao quadrado é inteira",
+    "section": "Resolvido: z ao quadrado é inteira",
     "subgoals": [
-      "Compute the four partials of x^2-y^2 and 2xy",
-      "Verify both Cauchy-Riemann equations",
-      "Differentiate directly to get f'(z) = 2z"
+      "Calcular as quatro derivadas parciais de x^2-y^2 e 2xy",
+      "Verificar as duas equações de Cauchy-Riemann",
+      "Derivar diretamente para obter f'(z) = 2z"
     ]
   },
   {
-    "label": "Worked: the conjugate is analytic nowhere",
-    "section": "Worked: the conjugate is analytic nowhere",
+    "label": "Resolvido: o conjugado não é analítico em nenhum ponto",
+    "section": "Resolvido: o conjugado não é analítico em ponto algum",
     "subgoals": [
-      "Compute u_x and v_y for conjugate z",
-      "Show the first CR equation fails everywhere",
-      "Conclude no complex derivative exists"
+      "Calcular u_x e v_y para o conjugado de z",
+      "Mostrar que a primeira equação de CR falha em todos os pontos",
+      "Concluir que não existe derivada complexa"
     ]
   },
   {
-    "label": "Worked: modulus squared is analytic only at zero",
-    "section": "Worked: modulus squared is analytic only at zero",
+    "label": "Resolvido: o módulo ao quadrado é analítico apenas em zero",
+    "section": "Resolvido: o módulo ao quadrado é analítico apenas em zero",
     "subgoals": [
-      "Compute the partials of x^2+y^2",
-      "Force CR to hold only at the origin",
-      "Note the equations hold at no neighborhood"
+      "Calcular as derivadas parciais de x^2+y^2",
+      "Forçar CR a valer apenas na origem",
+      "Observar que as equações não valem em nenhuma vizinhança"
     ]
   }
 ]

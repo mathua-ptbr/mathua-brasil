@@ -1,29 +1,29 @@
 [
   {
-    "label": "Local and absolute",
-    "section": "Local and absolute",
+    "label": "Extremos locais e absolutos",
+    "section": "Local e absoluto",
     "subgoals": [
-      "Compare nearby values",
-      "Compare the whole domain",
-      "Name the type"
+      "Comparar valores próximos",
+      "Comparar todo o domínio",
+      "Nomear o tipo"
     ]
   },
   {
-    "label": "Turning points",
-    "section": "Turning points",
+    "label": "Pontos de inflexão",
+    "section": "Pontos de inflexão",
     "subgoals": [
-      "Find where direction changes",
-      "Read the peak",
-      "Read the valley"
+      "Encontrar onde a direção muda",
+      "Ler o pico",
+      "Ler o vale"
     ]
   },
   {
-    "label": "Counting extrema",
-    "section": "Counting extrema",
+    "label": "Contagem de extremos",
+    "section": "Contando extremos",
     "subgoals": [
-      "Use the degree",
-      "Subtract one",
-      "Bound the count"
+      "Usar o grau",
+      "Subtrair um",
+      "Limitar a contagem"
     ]
   }
 ]

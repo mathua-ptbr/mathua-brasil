@@ -1,7 +1,7 @@
 [
   {
     "label": "Definition",
-    "section": "Definition",
+    "section": "Definição",
     "subgoals": [
       "Scale each vector by its coefficient ci",
       "Add the scaled vectors tip to tail",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Coordinate representation",
-    "section": "Coordinate representation",
+    "section": "Representação em coordenadas",
     "subgoals": [
       "Fix the standard basis e1..en",
       "Read off the coordinates of v in that basis",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Matrix–Vector interpretation",
-    "section": "Matrix–Vector interpretation",
+    "section": "Interpretação matriz–vetor",
     "subgoals": [
       "Multiply A times x row by column",
       "Read each output entry as a row-dot-column sum",

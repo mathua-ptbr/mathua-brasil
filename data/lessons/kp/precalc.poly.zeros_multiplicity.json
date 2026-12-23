@@ -1,29 +1,29 @@
 [
   {
-    "label": "What multiplicity means",
-    "section": "What multiplicity means",
+    "label": "O que significa multiplicidade",
+    "section": "O que a multiplicidade significa",
     "subgoals": [
-      "Read a multiplicity from a factored form",
-      "Add the multiplicities to get the degree",
-      "Distinguish it from a simple zero"
+      "Ler uma multiplicidade a partir de uma forma fatorada",
+      "Somar as multiplicidades para obter o grau",
+      "Distinguir de um zero simples"
     ]
   },
   {
-    "label": "Even and odd multiplicities",
-    "section": "Even and odd multiplicities",
+    "label": "Multiplicidades pares e ímpares",
+    "section": "Multiplicidades pares e ímpares",
     "subgoals": [
-      "Describe an even-multiplicity touch",
-      "Describe an odd-multiplicity crossing",
-      "Predict the graph's shape at a zero"
+      "Descrever um toque de multiplicidade par",
+      "Descrever um cruzamento de multiplicidade ímpar",
+      "Prever a forma do gráfico em um zero"
     ]
   },
   {
-    "label": "Finding the multiplicity",
-    "section": "Finding the multiplicity",
+    "label": "Encontrando a multiplicidade",
+    "section": "Encontrando a multiplicidade",
     "subgoals": [
-      "Use the exponent when factored",
-      "Differentiate to find it",
-      "Check it against the degree"
+      "Usar o expoente quando fatorado",
+      "Derivar para encontrá-la",
+      "Conferir com o grau"
     ]
   }
 ]

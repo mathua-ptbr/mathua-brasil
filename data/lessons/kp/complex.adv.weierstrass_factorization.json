@@ -1,29 +1,29 @@
 [
   {
-    "label": "List the zeros",
-    "section": "List the zeros",
+    "label": "Listar os zeros",
+    "section": "Liste os zeros",
     "subgoals": [
-      "State the governing relation for the weierstrass factorization theorem",
-      "Identify the quantities in the list the zeros step",
-      "Carry out the list the zeros computation"
+      "Enunciar a relação que rege o teorema da fatoração de Weierstrass",
+      "Identificar as quantidades na etapa de listar os zeros",
+      "Executar o cálculo da etapa de listar os zeros"
     ]
   },
   {
-    "label": "Determine the order",
-    "section": "Determine the order",
+    "label": "Determinar a ordem",
+    "section": "Determine a ordem",
     "subgoals": [
-      "State the governing relation for the weierstrass factorization theorem",
-      "Identify the quantities in the determine the order step",
-      "Carry out the determine the order computation"
+      "Enunciar a relação que rege o teorema da fatoração de Weierstrass",
+      "Identificar as quantidades na etapa de determinar a ordem",
+      "Executar o cálculo da etapa de determinar a ordem"
     ]
   },
   {
-    "label": "Build the product",
-    "section": "Build the product",
+    "label": "Construir o produto",
+    "section": "Construa o produto",
     "subgoals": [
-      "State the governing relation for the weierstrass factorization theorem",
-      "Identify the quantities in the build the product step",
-      "Carry out the build the product computation"
+      "Enunciar a relação que rege o teorema da fatoração de Weierstrass",
+      "Identificar as quantidades na etapa de construir o produto",
+      "Executar o cálculo da etapa de construir o produto"
     ]
   }
 ]

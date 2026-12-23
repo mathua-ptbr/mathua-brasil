@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Split each z into a + bi",
-      "Read Re(z) = a and Im(z) = b",
-      "Embed real a as a + 0i"
+      "Separar cada z em a + bi",
+      "Ler Re(z) = a e Im(z) = b",
+      "Incorporar o real a como a + 0i"
     ]
   },
   {
-    "label": "Sum and difference of complex numbers",
-    "section": "Sum and difference of complex numbers",
+    "label": "Soma e diferença de números complexos",
+    "section": "Soma e diferença de números complexos",
     "subgoals": [
-      "Add real parts a + c",
-      "Add imaginary parts b + d",
-      "Combine into (a+c) + (b+d)i"
+      "Somar as partes reais a + c",
+      "Somar as partes imaginárias b + d",
+      "Combinar em (a+c) + (b+d)i"
     ]
   },
   {
-    "label": "Product of complex numbers",
-    "section": "Product of complex numbers",
+    "label": "Produto de números complexos",
+    "section": "Produto de números complexos",
     "subgoals": [
-      "Expand (a+bi)(c+di) term by term",
-      "Replace i^2 by -1",
-      "Collect into (ac-bd) + (ad+bc)i"
+      "Expandir (a+bi)(c+di) termo a termo",
+      "Substituir i^2 por -1",
+      "Agrupar em (ac-bd) + (ad+bc)i"
     ]
   }
 ]

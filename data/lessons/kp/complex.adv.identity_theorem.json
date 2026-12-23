@@ -1,29 +1,29 @@
 [
   {
-    "label": "Zeros of analytic functions",
-    "section": "Zeros of analytic functions",
+    "label": "Zeros de funções analíticas",
+    "section": "Zeros de funções analíticas",
     "subgoals": [
-      "Zeros of a nonzero analytic function on a domain are isolated. If the function vanishes at a point and is not ",
-      "This isolation is a strong rigidity property. A nonzero analytic function cannot vanish on an open set, on a c",
-      "The order of a zero is the first index with a nonzero Taylor coefficient. It measures how flat the function is"
+      "Os zeros de uma função analítica não nula em um domínio são isolados. Se a função se anula em um ponto e não é ",
+      "Esse isolamento é uma forte propriedade de rigidez. Uma função analítica não nula não pode se anular em um conjunto aberto, em um c",
+      "A ordem de um zero é o primeiro índice com coeficiente de Taylor não nulo. Ela mede quão plana a função é"
     ]
   },
   {
-    "label": "Agreement on a set",
-    "section": "Agreement on a set",
+    "label": "Concordância em um conjunto",
+    "section": "Concordância em um conjunto",
     "subgoals": [
-      "If two analytic functions on a domain agree on a set with an accumulation point inside the domain, then they a",
-      "The accumulation point must lie inside the domain, not merely on the boundary. Agreement on a boundary arc doe",
-      "The theorem justifies analytic continuation. If a function is defined by a power series on one disc and by ano"
+      "Se duas funções analíticas em um domínio coincidem em um conjunto com ponto de acumulação dentro do domínio, então elas ",
+      "O ponto de acumulação deve estar dentro do domínio, não apenas na fronteira. A concordância em um arco de fronteira não ",
+      "O teorema justifica a continuação analítica. Se uma função é definida por uma série de potências em um disco e por outra "
     ]
   },
   {
-    "label": "Analytic continuation",
-    "section": "Analytic continuation",
+    "label": "Continuação analítica",
+    "section": "Continuação analítica",
     "subgoals": [
-      "Analytic continuation extends a function along paths by repeatedly expanding in power series. The identity the",
-      "The logarithm illustrates the phenomenon. Continuing the principal logarithm around the origin once returns a ",
-      "Uniqueness also underlies the standard method of proving identities. To show two analytic expressions are equa"
+      "A continuação analítica estende uma função ao longo de caminhos expandindo repetidamente em séries de potências. O teorema da identidade ",
+      "O logaritmo ilustra o fenômeno. Continuar o logaritmo principal ao redor da origem uma vez retorna um ",
+      "A unicidade também fundamenta o método padrão de provar identidades. Para mostrar que duas expressões analíticas são iguais "
     ]
   }
 ]

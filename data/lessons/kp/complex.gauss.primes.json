@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three cases",
-    "section": "The three cases",
+    "label": "Os três casos",
+    "section": "Os três casos",
     "subgoals": [
-      "Name the split case",
-      "Name the inert case",
-      "Name the ramified case"
+      "Nomear o caso de decomposição",
+      "Nomear o caso inerte",
+      "Nomear o caso ramificado"
     ]
   },
   {
-    "label": "Counting primes",
-    "section": "Counting primes",
+    "label": "Contagem de primos",
+    "section": "Contagem de primos",
     "subgoals": [
-      "Count a residue class",
-      "List the primes",
-      "Check the bound"
+      "Contar uma classe de resíduos",
+      "Listar os primos",
+      "Verificar o limite"
     ]
   },
   {
-    "label": "Norms of factors",
-    "section": "Norms of factors",
+    "label": "Normas dos fatores",
+    "section": "Normas dos fatores",
     "subgoals": [
-      "Read a factor norm",
-      "Compare with the prime",
-      "Handle the factor of two"
+      "Ler a norma de um fator",
+      "Comparar com o primo",
+      "Tratar o fator dois"
     ]
   }
 ]

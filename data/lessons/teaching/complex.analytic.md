@@ -1,30 +1,30 @@
-# Analytic Functions
+# Funções Analíticas
 
-**Analytic:** $f$ is analytic (holomorphic) on a domain $D$ if it is complex-differentiable at every point of $D$. Equivalently it satisfies Cauchy-Riemann with continuous partials, or is locally given by a convergent power series.
+**Analítica:** $f$ é analítica (holomorfa) em um domínio $D$ se for diferenciável no sentido complexo em todos os pontos de $D$. De forma equivalente, satisfaz as equações de Cauchy-Riemann com derivadas parciais contínuas, ou é dada localmente por uma série de potências convergente.
 
-## Worked: z squared is entire
+## Resolvido: z ao quadrado é inteira
 
-Check $f(z)=z^2$ with $u=x^2-y^2$ and $v=2xy$:
-1. Compute the partials: $u_x=2x$, $v_y=2x$, $u_y=-2y$, $v_x=2y$.
-2. Verify CR: $u_x=v_y$ and $u_y=-v_x$ at every point.
-3. Differentiate directly: $f'(z)=2z$ exists everywhere.
+Verifique $f(z)=z^2$ com $u=x^2-y^2$ e $v=2xy$:
+1. Calcule as derivadas parciais: $u_x=2x$, $v_y=2x$, $u_y=-2y$, $v_x=2y$.
+2. Verifique as equações de Cauchy-Riemann: $u_x=v_y$ e $u_y=-v_x$ em todos os pontos.
+3. Derive diretamente: $f'(z)=2z$ existe em todos os pontos.
 
-So $z^2$ is analytic on all of $\mathbb C$; in general every polynomial is entire, with derivative from the usual power rule.
+Portanto $z^2$ é analítica em todo o $\mathbb C$; em geral, todo polinômio é inteiro, com derivada obtida pela regra usual das potências.
 
-## Worked: the conjugate is analytic nowhere
+## Resolvido: o conjugado não é analítico em ponto algum
 
-Check $f(z)=\bar{z}$ with $u=x$ and $v=-y$:
-1. Compute the partials: $u_x=1$ and $v_y=-1$.
-2. Compare: $u_x \ne v_y$, so CR fails at every point.
-3. Conclude no complex derivative exists anywhere.
+Verifique $f(z)=\bar{z}$ com $u=x$ e $v=-y$:
+1. Calcule as derivadas parciais: $u_x=1$ e $v_y=-1$.
+2. Compare: $u_x \ne v_y$, logo as equações de Cauchy-Riemann falham em todos os pontos.
+3. Conclua que não existe derivada complexa em ponto algum.
 
-So continuity is far weaker than analyticity: $\bar{z}$ is smooth as a real map but holomorphic nowhere.
+Assim, a continuidade é muito mais fraca que a analiticidade: $\bar{z}$ é suave como aplicação real, mas holomorfa em nenhum ponto.
 
-## Worked: modulus squared is analytic only at zero
+## Resolvido: o módulo ao quadrado é analítico apenas em zero
 
-Check $f(z)=|z|^2$ with $u=x^2+y^2$ and $v=0$:
-1. Compute the partials: $u_x=2x$, $v_y=0$, $u_y=2y$, $v_x=0$.
-2. Impose CR: $2x=0$ and $2y=0$, forcing $x=y=0$.
-3. Note the equations hold only at the origin, never on a neighborhood.
+Verifique $f(z)=|z|^2$ com $u=x^2+y^2$ e $v=0$:
+1. Calcule as derivadas parciais: $u_x=2x$, $v_y=0$, $u_y=2y$, $v_x=0$.
+2. Imponha as equações de Cauchy-Riemann: $2x=0$ e $2y=0$, o que força $x=y=0$.
+3. Observe que as equações valem apenas na origem, nunca em uma vizinhança.
 
-So CR at an isolated point does not make $f$ analytic there: analyticity needs differentiability on a whole neighborhood, and indeed a function analytic at every point is infinitely differentiable.
+Portanto, as equações de Cauchy-Riemann em um ponto isolado não tornam $f$ analítica ali: a analiticidade exige diferenciabilidade em toda uma vizinhança e, de fato, uma função analítica em todos os pontos é infinitamente diferenciável.

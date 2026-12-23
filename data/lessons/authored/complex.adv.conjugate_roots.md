@@ -1,21 +1,21 @@
-# Conjugate roots of real polynomials
+# Raízes conjugadas de polinômios reais
 
-A polynomial with real coefficients that has \(3 - 2i\) as a root must also have \(3 + 2i\) as a root. The reason is that conjugation commutes with real arithmetic, and it forces the non-real roots to appear in pairs.
+Um polinômio com coeficientes reais que tem \(3 - 2i\) como raiz também deve ter \(3 + 2i\) como raiz. A razão é que a conjugação comuta com a aritmética real, e isso força as raízes não reais a aparecerem em pares.
 
-## Why pairs appear
+## Por que os pares aparecem
 
-For a polynomial \(p\) with real coefficients, \(p(\bar z) = \overline{p(z)}\): conjugating the input conjugates the output, because the coefficients are unchanged by conjugation. So if \(p(z_0) = 0\), then \(\overline{p(z_0)} = 0\), which is \(p(\bar z_0) = 0\).
+Para um polinômio \(p\) com coeficientes reais, \(p(\bar z) = \overline{p(z)}\): conjugar a entrada conjuga a saída, porque os coeficientes não se alteram pela conjugação. Assim, se \(p(z_0) = 0\), então \(\overline{p(z_0)} = 0\), que é \(p(\bar z_0) = 0\).
 
-The pair is therefore not a coincidence of the example but a theorem. Only the pair with the same real part and the opposite imaginary part qualifies; \(-3 + 2i\) is not forced by \(3 - 2i\).
+O par, portanto, não é uma coincidência do exemplo, mas um teorema. Apenas o par com a mesma parte real e a parte imaginária oposta se qualifica; \(-3 + 2i\) não é forçado por \(3 - 2i\).
 
-## Multiplicity and degree
+## Multiplicidade e grau
 
-The pairing preserves multiplicity: if \(z_0\) is a root of multiplicity \(k\), so is \(\bar z_0\), because the factorisation over the reals pairs \((z - z_0)(z - \bar z_0) = z^2 - 2\operatorname{Re}(z_0) z + |z_0|^2\), a real quadratic.
+O emparelhamento preserva a multiplicidade: se \(z_0\) é raiz de multiplicidade \(k\), então \(\bar z_0\) também é, porque a fatoração sobre os reais emparelha \((z - z_0)(z - \bar z_0) = z^2 - 2\operatorname{Re}(z_0) z + |z_0|^2\), um quadrático real.
 
-So a real polynomial factors into linear factors for its real roots and irreducible real quadratics for its conjugate pairs, which is the version of the fundamental theorem of algebra that stays inside the reals.
+Assim, um polinômio real se fatora em fatores lineares para suas raízes reais e quadráticos reais irredutíveis para seus pares conjugados, que é a versão do teorema fundamental da álgebra que permanece dentro dos reais.
 
-## Counting roots
+## Contando raízes
 
-A real polynomial of odd degree has at least one real root, because the non-real roots come in pairs and cannot account for an odd count. A polynomial of degree four with two non-real roots therefore has two real roots, counted with multiplicity.
+Um polinômio real de grau ímpar tem pelo menos uma raiz real, porque as raízes não reais vêm em pares e não podem explicar uma contagem ímpar. Um polinômio de grau quatro com duas raízes não reais tem, portanto, duas raízes reais, contadas com multiplicidade.
 
-That counting is often enough to answer a question without finding any root: degree minus the number of non-real roots, each counted twice, is the number of real roots.
+Essa contagem muitas vezes é suficiente para responder a uma pergunta sem encontrar nenhuma raiz: o grau menos o número de raízes não reais, cada uma contada duas vezes, é o número de raízes reais.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Divide the nominal rate",
-      "Add one",
-      "Raise to n and subtract one"
+      "Dividir a taxa nominal",
+      "Somar um",
+      "Elevar a n e subtrair um"
     ]
   },
   {
-    "label": "Continuous limit",
-    "section": "Continuous limit",
+    "label": "Limite contínuo",
+    "section": "Limite contínuo",
     "subgoals": [
-      "Take the limit",
-      "Use e to the r",
-      "Subtract one"
+      "Calcular o limite",
+      "Usar e elevado a r",
+      "Subtrair um"
     ]
   },
   {
-    "label": "Comparison",
-    "section": "Comparison",
+    "label": "Comparação",
+    "section": "Comparação",
     "subgoals": [
-      "Convert both offers",
-      "Compare percentages",
-      "Choose the larger"
+      "Converter as duas ofertas",
+      "Comparar as porcentagens",
+      "Escolher a maior"
     ]
   }
 ]

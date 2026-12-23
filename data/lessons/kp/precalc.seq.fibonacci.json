@@ -1,29 +1,29 @@
 [
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "Add two terms",
-      "Keep the order",
-      "Continue the list"
+      "Somar dois termos",
+      "Manter a ordem",
+      "Continuar a lista"
     ]
   },
   {
-    "label": "The golden ratio",
-    "section": "The golden ratio",
+    "label": "A razão áurea",
+    "section": "A razão áurea",
     "subgoals": [
-      "Form the ratio",
-      "Solve the quadratic",
-      "Take the positive root"
+      "Formar a razão",
+      "Resolver a equação do 2º grau",
+      "Tomar a raiz positiva"
     ]
   },
   {
-    "label": "Identities",
-    "section": "Identities",
+    "label": "Identidades",
+    "section": "Identidades",
     "subgoals": [
-      "Sum consecutive terms",
-      "Shift the index",
-      "Check by induction"
+      "Somar termos consecutivos",
+      "Deslocar o índice",
+      "Verificar por indução"
     ]
   }
 ]

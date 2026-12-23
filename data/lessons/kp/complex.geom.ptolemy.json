@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inequality",
-    "section": "The inequality",
+    "label": "A desigualdade",
+    "section": "A desigualdade",
     "subgoals": [
-      "Multiply opposite distances",
-      "Multiply adjacent pairs",
-      "Compare the sides"
+      "Multiplicar as distâncias opostas",
+      "Multiplicar os pares adjacentes",
+      "Comparar os lados"
     ]
   },
   {
-    "label": "Rectangle case",
-    "section": "Rectangle case",
+    "label": "Caso do retângulo",
+    "section": "Caso do retângulo",
     "subgoals": [
-      "Use the diagonal",
-      "Use the sides",
-      "Check equality"
+      "Usar a diagonal",
+      "Usar os lados",
+      "Verificar a igualdade"
     ]
   },
   {
-    "label": "Equality",
-    "section": "Equality",
+    "label": "Igualdade",
+    "section": "Igualdade",
     "subgoals": [
-      "Test concyclicity",
-      "Check the order",
-      "Decide the case"
+      "Testar a conciclicidade",
+      "Verificar a ordem",
+      "Decidir o caso"
     ]
   }
 ]

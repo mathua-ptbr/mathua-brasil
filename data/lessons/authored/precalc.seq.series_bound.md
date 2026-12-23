@@ -1,21 +1,21 @@
-# Bounds on series remainders
+# Limites para os restos de séries
 
-A convergent series can be approximated by a partial sum, and the error is bounded by the size of the remaining tail. For geometric series the tail has a closed form.
+Uma série convergente pode ser aproximada por uma soma parcial, e o erro é limitado pelo tamanho da cauda restante. Para séries geométricas, a cauda tem uma forma fechada.
 
-## The tail
+## A cauda
 
-The remainder after n terms is the sum of all later terms. For a geometric series it is the first omitted term divided by one minus the ratio.
+O resto após n termos é a soma de todos os termos seguintes. Para uma série geométrica, é o primeiro termo omitido dividido por um menos a razão.
 
-## Bounding the error
+## Limitando o erro
 
-Taking the absolute value of the tail gives an upper bound on the error of the partial sum, provided the ratio has absolute value below one.
+Tomar o valor absoluto da cauda fornece um limite superior para o erro da soma parcial, desde que a razão tenha valor absoluto menor que um.
 
-## Choosing n
+## Escolhendo n
 
-Set the bound below a target error and solve the resulting inequality for n, then round up because the term count is an integer.
+Defina o limite abaixo de um erro desejado e resolva a inequação resultante para n, depois arredonde para cima, pois a quantidade de termos é um número inteiro.
 
-To check your understanding, identify the first omitted term, take the absolute value and set the target.
+Para verificar sua compreensão, identifique o primeiro termo omitido, tome o valor absoluto e defina a meta.
 
-A bound is a guarantee, so a smaller computed error does not weaken it.
+Um limite é uma garantia, então um erro calculado menor não o enfraquece.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# Sums of roots of unity
+# Somas de raízes da unidade
 
-The n-th roots of unity sum to zero, and so does any power sum whose exponent is not a multiple of n.
+As raízes n-ésimas da unidade somam zero, e o mesmo vale para qualquer soma de potências cujo expoente não seja múltiplo de n.
 
-## The roots
+## As raízes
 
-The roots are \(\zeta^{k}\) for \(\zeta=e^{2\pi i/n}\) and \(k=0,\ldots,n-1\), and they form a regular polygon.
+As raízes são \(\zeta^{k}\) para \(\zeta=e^{2\pi i/n}\) e \(k=0,\ldots,n-1\), e elas formam um polígono regular.
 
-## Power sums
+## Somas de potências
 
-\(\sum_{k=0}^{n-1}\zeta^{kj}\) equals \(n\) when \(n\) divides \(j\) and zero otherwise.
+\(\sum_{k=0}^{n-1}\zeta^{kj}\) é igual a \(n\) quando \(n\) divide \(j\) e zero caso contrário.
 
-## Geometric proof
+## Prova geométrica
 
-The sum is a finite geometric series with ratio \(\zeta^{j}\), and the ratio is not one unless \(n\) divides \(j\).
+A soma é uma série geométrica finita de razão \(\zeta^{j}\), e a razão não é igual a um a menos que \(n\) divida \(j\).
 
-To check your understanding, list the roots, test divisibility and form the ratio.
+Para verificar seu entendimento, liste as raízes, teste a divisibilidade e forme a razão.
 
-Roots of unity cancel in complete sets, and only multiples of the order survive.
+As raízes da unidade se cancelam em conjuntos completos, e apenas os múltiplos da ordem sobrevivem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um erro de sinal ou de ordem das operações, não uma aproximação.

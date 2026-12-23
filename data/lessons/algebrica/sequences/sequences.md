@@ -1,97 +1,97 @@
-> Content sourced from [Algebrica](https://algebrica.org/sequences/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/sequences/), CC BY-NC 4.0
 
-## What is a sequence
+## O que é uma sequência
 
-A sequence is an ordered collection of elements, each assigned to a specific position indexed by a [natural number](<../natural-numbers/>). Let us consider the set of real numbers \(\mathbb{R}\). A sequence with values in \(\mathbb{R}\) is a function of the form \(\mathbb{N} \rightarrow \mathbb{R}\), that assigns to each \( n \in \mathbb{N} \) a unique real number \( a(n) \in \mathbb{R} \).
+Uma sequência é uma coleção ordenada de elementos, cada um associado a uma posição específica indexada por um [número natural](<../natural-numbers/>). Consideremos o conjunto dos números reais \(\mathbb{R}\). Uma sequência com valores em \(\mathbb{R}\) é uma função da forma \(\mathbb{N} \rightarrow \mathbb{R}\), que associa a cada \( n \in \mathbb{N} \) um único número real \( a(n) \in \mathbb{R} \).
 
-  * A sequence \( a : \mathbb{N} \rightarrow \mathbb{R} \) is denoted by \(\lbrace a_n \rbrace_{n \in \mathbb{N}}.\)
-  * Each element produced by the sequence is known as a term.
-  * The expression for \( a_n \) defines the rule that determines every term of the sequence.
+  * Uma sequência \( a : \mathbb{N} \rightarrow \mathbb{R} \) é denotada por \(\lbrace a_n \rbrace_{n \in \mathbb{N}}.\)
+  * Cada elemento produzido pela sequência é chamado de termo.
+  * A expressão de \( a_n \) define a regra que determina cada termo da sequência.
 
 
-It is often useful to consider sequences defined only on a subset of natural numbers, such as those starting from a specific [integer](<../integers/>) value. These are sequences of the form:
+Muitas vezes é útil considerar sequências definidas apenas em um subconjunto dos números naturais, como aquelas que começam a partir de um valor [inteiro](<../integers/>) específico. São sequências da forma:
 
 \[a : {n \in \mathbb{N} : n \geq n_0} \to \mathbb{R}. \]
 
-This means the sequence is defined for all natural numbers greater than or equal to some initial index \( n_0 \).
+Isso significa que a sequência está definida para todos os números naturais maiores ou iguais a um índice inicial \( n_0 \).
 
 
-Consider, for example, the [function](<../functions>) \( a: \mathbb{N}^+ \to \mathbb{R} \) defined by \( a(n) := \dfrac{1}{n} \). This is a real-valued sequence defined for every \( n \in \mathbb{N}^+ \), and its terms are:
+Considere, por exemplo, a [função](<../functions>) \( a: \mathbb{N}^+ \to \mathbb{R} \) definida por \( a(n) := \dfrac{1}{n} \). Esta é uma sequência de valores reais definida para todo \( n \in \mathbb{N}^+ \), e seus termos são:
 
 \[a_1 = 1, \quad a_2 = \frac{1}{2}, \quad \dots, \quad a_n = \frac{1}{n} \quad \forall n \in \mathbb{N}^+. \]
 
 
-Another example of a sequence is \( a_n = n! \), the [factorial](<../factorial>) of \( n \), which is defined as the product of all positive integers from 1 to \( n \). The first few terms of the sequence are:
+Outro exemplo de sequência é \( a_n = n! \), o [fatorial](<../factorial>) de \( n \), que é definido como o produto de todos os inteiros positivos de 1 até \( n \). Os primeiros termos da sequência são:
 
 \[a_1 = 1, \quad a_2 = 2, \quad a_3 = 6, \quad a_4 = 24, \quad a_5 = 120, \quad \dots \]
 
-## Example
+## Exemplo
 
-Consider, for example, the formula:
+Considere, por exemplo, a fórmula:
 
 \[a_n := \frac{1}{n - 2} \]
 
-defines a real-valued sequence \( a : {3, 4, 5, \dots} \to \mathbb{R} \), where the values \( 3, 4, 5, \dots \) represent the indices of the sequence. Indeed, since the denominator becomes zero for \( n = 2 \), the term \( a_2 \) is undefined. To avoid this singularity, we restrict the [domain](<../determining-the-domain-of-a-function/>) to \( n \geq 3 \). In this case, we write the sequence as:
+que define uma sequência de valores reais \( a : {3, 4, 5, \dots} \to \mathbb{R} \), em que os valores \( 3, 4, 5, \dots \) representam os índices da sequência. De fato, como o denominador se anula para \( n = 2 \), o termo \( a_2 \) é indefinido. Para evitar essa singularidade, restringimos o [domínio](<../determining-the-domain-of-a-function/>) a \( n \geq 3 \). Nesse caso, escrevemos a sequência como:
 
 \[(a_n)_{n \geq 3} = \left( \frac{1}{n - 2} \right)_{n \geq 3} \]
 
-The first few terms of the sequence are:
+Os primeiros termos da sequência são:
 
 \[a_3 = 1, \quad a_4 = \frac{1}{2}, \quad a_5 = \frac{1}{3}, \quad a_6 = \frac{1}{4}, \quad a_7 = \frac{1}{5}, \ \dots \]
 
-As we can see, this sequence decreases and converges to zero as \( n \to \infty \) (we will see later what this means).
+Como podemos ver, essa sequência é decrescente e converge para zero quando \( n \to \infty \) (veremos mais adiante o que isso significa).
 
-## Recursively defined sequences
+## Sequências definidas recursivamente
 
-A recursive sequence is a sequence where each term is defined in terms of one or more of the preceding terms. To define such a sequence, two components are needed:
+Uma sequência recursiva é uma sequência em que cada termo é definido em função de um ou mais dos termos anteriores. Para definir uma sequência desse tipo, são necessários dois componentes:
 
-  * An initial value.
-  * A recurrence relation, which determines how to compute each new term.
+  * Um valor inicial.
+  * Uma relação de recorrência, que determina como calcular cada novo termo.
 
 
-One of the most famous recursive sequences is the Fibonacci sequence, defined as:
+Uma das sequências recursivas mais famosas é a sequência de Fibonacci, definida como:
 
-\[\begin{cases} a_0 = 0, \\\\[0.5em] a_1 = 1, \\\\[0.5em] a_n = a_{n-1} + a_{n-2} \quad \text{for all } n \geq 2 \end{cases} \]
+\[\begin{cases} a_0 = 0, \\\\[0.5em] a_1 = 1, \\\\[0.5em] a_n = a_{n-1} + a_{n-2} \quad \text{para todo } n \geq 2 \end{cases} \]
 
-This means that every term is the sum of the two preceding ones. The first few terms of the sequence are:
+Isso significa que cada termo é a soma dos dois anteriores. Os primeiros termos da sequência são:
 
 \[\begin{aligned} a_0 &= 0 \\\\[0.5em] a_1 &= 1 \\\\[0.5em] a_2 &= 1 \\\\[0.5em] a_3 &= 2 \\\\[0.5em] a_4 &= 3 \\\\[0.5em] a_5 &= 5 \\\\[0.5em] a_6 &= 8 \\\\[0.5em] &\vdots \end{aligned} \]
 
-##### Recursion is a common strategy in programming that allows complex tasks to be solved by repeatedly applying the same rule until a base case is reached. It’s especially effective for generating sequences and solving problems with a self-repeating structure.
+##### A recursão é uma estratégia comum em programação que permite resolver tarefas complexas aplicando repetidamente a mesma regra até atingir um caso base. É especialmente eficaz para gerar sequências e resolver problemas com estrutura autorrepetitiva.
 
-## Monotonic sequences
+## Sequências monótonas
 
-A sequence can be classified based on how its terms evolve. In general, a sequence that satisfies any of these conditions is called a [monotonic sequence](<../monotone-sequences/>):
+Uma sequência pode ser classificada de acordo com a forma como seus termos evoluem. Em geral, uma sequência que satisfaz qualquer uma destas condições é chamada de [sequência monótona](<../monotone-sequences/>):
 
-  * Constant: if every term is equal to the previous one: \(a_n = a_{n+1} \quad \forall n \in \mathbb{N}\).
+  * Constante: se cada termo é igual ao anterior: \(a_n = a_{n+1} \quad \forall n \in \mathbb{N}\).
 
-  * Increasing: if each term is greater than the previous one: \(a_n < a_{n+1} \quad \forall n \in \mathbb{N}\).
+  * Crescente: se cada termo é maior que o anterior: \(a_n < a_{n+1} \quad \forall n \in \mathbb{N}\).
 
-  * Decreasing: if each term is less than the previous one: \(a_n > a_{n+1} \quad \forall n \in \mathbb{N}\).
+  * Decrescente: se cada termo é menor que o anterior: \(a_n > a_{n+1} \quad \forall n \in \mathbb{N}\).
 
-  * Non-decreasing: \(a_n \leq a_{n+1} \quad \forall n \in \mathbb{N}\).
+  * Não decrescente: \(a_n \leq a_{n+1} \quad \forall n \in \mathbb{N}\).
 
-  * Non-increasing: \(a_n \geq a_{n+1} \quad \forall n \in \mathbb{N}\).
+  * Não crescente: \(a_n \geq a_{n+1} \quad \forall n \in \mathbb{N}\).
 
 
-If a sequence \( (a_n)_{n \in \mathbb{N}} \) is monotonic and bounded, then it admits a (finite) limit. Moreover, the following holds:
+Se uma sequência \( (a_n)_{n \in \mathbb{N}} \) é monótona e limitada, então ela admite um limite (finito). Além disso, vale o seguinte:
 
-\[\lim_{n \to +\infty} a_n = \begin{cases} \sup { a_n : n \in \mathbb{N} } & \text{if } (a_n)_{n \in \mathbb{N}} \text{ is increasing} \\\\[0.5em] \inf { a_n : n \in \mathbb{N} } & \text{if } (a_n)_{n \in \mathbb{N}} \text{ is decreasing} \end{cases} \]
+\[\lim_{n \to +\infty} a_n = \begin{cases} \sup { a_n : n \in \mathbb{N} } & \text{se } (a_n)_{n \in \mathbb{N}} \text{ é crescente} \\\\[0.5em] \inf { a_n : n \in \mathbb{N} } & \text{se } (a_n)_{n \in \mathbb{N}} \text{ é decrescente} \end{cases} \]
 
-This result guarantees that bounded monotonic sequences always converge, and their limit corresponds to the supremum or infimum depending on the direction of monotonicity.
+Esse resultado garante que sequências monótonas limitadas sempre convergem, e seu limite corresponde ao supremo ou ao ínfimo, dependendo do sentido da monotonicidade.
 
-## Glossary
+## Glossário
 
-  * Sequence: an ordered collection of elements, each assigned to a specific position indexed by a natural number.
+  * Sequência: uma coleção ordenada de elementos, cada um associado a uma posição específica indexada por um número natural.
 
-  * Term: each individual element produced by a sequence.
+  * Termo: cada elemento individual produzido por uma sequência.
 
-  * Index: a natural number that indicates the position of a term within a sequence.
+  * Índice: um número natural que indica a posição de um termo dentro de uma sequência.
 
-  * Monotonic sequence: a sequence that is either constant, increasing, decreasing, non-decreasing, or non-increasing.
+  * Sequência monótona: uma sequência que é constante, crescente, decrescente, não decrescente ou não crescente.
 
-  * Limit: the value that the terms of a sequence approach as the index \( n \) goes to infinity.
+  * Limite: o valor para o qual os termos de uma sequência se aproximam quando o índice \( n \) tende ao infinito.
 
-  * Supremum: the least upper bound of a set of numbers.
+  * Supremo: a menor cota superior de um conjunto de números.
 
-  * Infimum: the greatest lower bound of a set of numbers.
+  * Ínfimo: a maior cota inferior de um conjunto de números.

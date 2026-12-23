@@ -1,29 +1,29 @@
 [
   {
-    "label": "Testing a rule",
-    "section": "Testing a rule",
+    "label": "Testando uma regra",
+    "section": "Testando uma lei de formação",
     "subgoals": [
-      "Substitute -x",
-      "Simplify",
-      "Compare with f(x)"
+      "Substituir -x",
+      "Simplificar",
+      "Comparar com f(x)"
     ]
   },
   {
-    "label": "Powers",
-    "section": "Powers",
+    "label": "Potências",
+    "section": "Potências",
     "subgoals": [
-      "Check the exponent",
-      "Check every term",
-      "Decide the parity"
+      "Verificar o expoente",
+      "Verificar cada termo",
+      "Decidir a paridade"
     ]
   },
   {
-    "label": "Symmetry",
-    "section": "Symmetry",
+    "label": "Simetria",
+    "section": "Simetria",
     "subgoals": [
-      "Reflect across the y-axis",
-      "Rotate about the origin",
-      "Name the symmetry"
+      "Refletir em relação ao eixo y",
+      "Girar em torno da origem",
+      "Nomear a simetria"
     ]
   }
 ]

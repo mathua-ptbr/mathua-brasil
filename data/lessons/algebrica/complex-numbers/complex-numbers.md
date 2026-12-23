@@ -1,43 +1,43 @@
-# Complex Numbers
+# Números Complexos
 
 
-## Introduction
+## Introdução
 
-Complex numbers arise to overcome the limitations of the set of real numbers \(\mathbb{R}\), particularly the impossibility of taking even-indexed roots of negative numbers. One major consequence of this restriction is the inability to determine the solutions of a quadratic equation with a negative discriminant.
+Os números complexos surgem para superar as limitações do conjunto dos números reais \(\mathbb{R}\), particularmente a impossibilidade de extrair raízes de índice par de números negativos. Uma consequência importante dessa restrição é a incapacidade de determinar as soluções de uma equação do 2º grau com discriminante negativo.
 
-In the set of real numbers \( \mathbb{R} \), it is impossible to find a number whose square is \(-1\), since the square of any real number is always non-negative. Consequently, solving the equation \( p(x) = x^2 + 1 = 0 \) has no solutions in \( \mathbb{R} \). Indeed, this would lead to \( x^2 = -1 \), which is never satisfied in the set of real numbers \( \mathbb{R} \).
+No conjunto dos números reais \( \mathbb{R} \), é impossível encontrar um número cujo quadrado seja \(-1\), pois o quadrado de qualquer número real é sempre não negativo. Consequentemente, resolver a equação \( p(x) = x^2 + 1 = 0 \) não tem soluções em \( \mathbb{R} \). De fato, isso levaria a \( x^2 = -1 \), o que nunca é satisfeito no conjunto dos números reais \( \mathbb{R} \).
 
-Starting from this very equation, we introduce the symbol \( i \), known as the imaginary unit, which is defined by the property:
+A partir dessa mesma equação, introduzimos o símbolo \( i \), conhecido como unidade imaginária, que é definido pela propriedade:
 \[ i^2 = -1 \]
 
-In this way, the equation \( x^2 + 1 = 0 \) has two distinct complex roots, given by \( \pm i \).
+Dessa forma, a equação \( x^2 + 1 = 0 \) tem duas raízes complexas distintas, dadas por \( \pm i \).
 
-## Construction of the complex numbers
+## Construção dos números complexos
 
-The introduction of complex numbers is sometimes treated as a matter of convenient notation, as though the symbol \( i \) were simply declared to satisfy \( i^2 = -1 \) and the matter were settled.This approach leaves an important question unanswered: does such an object actually exist, and if so, in what mathematical sense? The answer requires a short excursion into the construction of \( \mathbb{C} \) from the real numbers.
+A introdução dos números complexos às vezes é tratada como uma questão de notação conveniente, como se o símbolo \( i \) fosse simplesmente declarado satisfazer \( i^2 = -1 \) e o assunto estivesse encerrado. Essa abordagem deixa uma questão importante sem resposta: tal objeto realmente existe e, se sim, em que sentido matemático? A resposta exige uma breve incursão na construção de \( \mathbb{C} \) a partir dos números reais.
 
-The starting point is the Cartesian product \( \mathbb{R}^2 \), the set of all ordered pairs of real numbers. Each element of this set is a pair of the form \( (a, b) \) with \( a, b \in \mathbb{R} \). This set is the familiar Euclidean plane but here we want to equip it with an algebraic structure that makes it a field. To do so, addition and multiplication must be defined on \( \mathbb{R}^2 \).
+O ponto de partida é o produto cartesiano \( \mathbb{R}^2 \), o conjunto de todos os pares ordenados de números reais. Cada elemento desse conjunto é um par da forma \( (a, b) \) com \( a, b \in \mathbb{R} \). Esse conjunto é o familiar plano euclidiano, mas aqui queremos dotá-lo de uma estrutura algébrica que o torne um corpo. Para isso, a adição e a multiplicação devem ser definidas em \( \mathbb{R}^2 \).
 
-Addition is defined componentwise. Given two pairs \( (a, b) \) and \( (c, d) \), their sum is the following:
+A adição é definida componente a componente. Dados dois pares \( (a, b) \) e \( (c, d) \), sua soma é a seguinte:
 \[
 (a,\\, b) + (c,\\, d) \\;=\\; (a + c,\\; b + d)
 \]
-This is the natural extension of vector addition in the plane and presents no difficulty.
+Esta é a extensão natural da adição de vetores no plano e não apresenta dificuldade.
 
 
-Multiplication is more subtle, and it is precisely here that the algebraic structure of the complex numbers diverges from that of \( \mathbb{R}^2 \) viewed merely as a vector space. The product of two pairs is defined as follows.
+A multiplicação é mais sutil, e é precisamente aqui que a estrutura algébrica dos números complexos diverge daquela de \( \mathbb{R}^2 \) visto apenas como espaço vetorial. O produto de dois pares é definido como segue.
 \[
 (a,\\, b) \cdot (c,\\, d) \\;=\\; (ac - bd,\\; ad + bc)
 \]
-This rule is not arbitrary. It is the unique multiplication that turns \( \mathbb{R}^2 \) into a field extending \( \mathbb{R} \), as will become apparent once the connection with the standard algebraic notation is made explicit. The set \( \mathbb{R}^2 \) equipped with these two operations is denoted \( \mathbb{C} \) and its elements are called complex numbers.
+Essa regra não é arbitrária. É a única multiplicação que transforma \( \mathbb{R}^2 \) em um corpo que estende \( \mathbb{R} \), como ficará evidente assim que a conexão com a notação algébrica padrão for explicitada. O conjunto \( \mathbb{R}^2 \) dotado dessas duas operações é denotado \( \mathbb{C} \) e seus elementos são chamados de números complexos.
 
-The real numbers embed into \( \mathbb{C} \) through the identification \( a \mapsto (a, 0) \). One can verify directly that this map preserves both addition and multiplication, so \( \mathbb{R} \) sits inside \( \mathbb{C} \) as a subfield in a precise algebraic sense. The element \( (0, 1) \), which has no counterpart in this embedded copy of \( \mathbb{R} \), plays a distinguished role. Computing its square according to the multiplication rule gives the following result.
+Os números reais se imergem em \( \mathbb{C} \) por meio da identificação \( a \mapsto (a, 0) \). Pode-se verificar diretamente que essa aplicação preserva tanto a adição quanto a multiplicação, de modo que \( \mathbb{R} \) se situa dentro de \( \mathbb{C} \) como um subcorpo em um sentido algébrico preciso. O elemento \( (0, 1) \), que não tem contraparte nessa cópia imersa de \( \mathbb{R} \), desempenha um papel distinto. Calcular seu quadrado de acordo com a regra de multiplicação dá o seguinte resultado.
 \[
 (0,\\, 1) \cdot (0,\\, 1) \\;=\\; (0 \cdot 0 - 1 \cdot 1,\\; 0 \cdot 1 + 1 \cdot 0) \\;=\\; (-1,\\; 0)
 \]
-Under the identification above, the pair \( (-1, 0) \) corresponds to the real number \( -1 \). In other words, the element \( (0, 1) \) of \( \mathbb{C} \) satisfies exactly the relation that the symbol \( i \) is traditionally required to satisfy. This element is called the imaginary unit and is denoted \( i \), so that by definition \( i = (0, 1) \) and consequently \( i^2 = -1 \). The property \( i^2 = -1 \) is therefore not a postulate imposed on an undefined symbol: it is a theorem that follows from the multiplication rule on \( \mathbb{R}^2 \).
+Sob a identificação acima, o par \( (-1, 0) \) corresponde ao número real \( -1 \). Em outras palavras, o elemento \( (0, 1) \) de \( \mathbb{C} \) satisfaz exatamente a relação que o símbolo \( i \) tradicionalmente deve satisfazer. Esse elemento é chamado de unidade imaginária e é denotado \( i \), de modo que, por definição, \( i = (0, 1) \) e, consequentemente, \( i^2 = -1 \). A propriedade \( i^2 = -1 \) não é, portanto, um postulado imposto a um símbolo indefinido: é um teorema que decorre da regra de multiplicação em \( \mathbb{R}^2 \).
 
-With this notation established, every complex number \( (a, b) \) can be decomposed as a combination of the two basis elements \( (1, 0) \) and \( (0, 1) \), which correspond to 1 and \( i \) respectively. The decomposition takes the familiar form \( a + bi \), since the following chain of equalities holds.
+Com essa notação estabelecida, todo número complexo \( (a, b) \) pode ser decomposto como uma combinação dos dois elementos da base \( (1, 0) \) e \( (0, 1) \), que correspondem a 1 e \( i \), respectivamente. A decomposição assume a forma familiar \( a + bi \), pois a seguinte cadeia de igualdades é válida.
 \[
 \begin{align}
 (a,\\, b) &= (a,\\, 0) + (0,\\, b) \\\\[6pt]
@@ -45,28 +45,28 @@ With this notation established, every complex number \( (a, b) \) can be decompo
 &= a + bi
 \end{align}
 \]
-The notation \( z = a + bi \) is thus a compact encoding of the ordered pair \( (a, b) \), with \( a \) called the real part and \( b \) the imaginary part of \( z \). These are written as \( \mathrm{Re}(z) = a \) and \( \mathrm{Im}(z) = b \). Note that the imaginary part is the real number \( b \), not the quantity \( bi \).
+A notação \( z = a + bi \) é, portanto, uma codificação compacta do par ordenado \( (a, b) \), com \( a \) chamado de parte real e \( b \) de parte imaginária de \( z \). Escreve-se \( \mathrm{Re}(z) = a \) e \( \mathrm{Im}(z) = b \). Observe que a parte imaginária é o número real \( b \), não a quantidade \( bi \).
 
 
-It remains to verify that the algebraic properties expected of a field actually hold. The verification is mechanical but worth summarising. Under addition, \( \mathbb{C} \) forms an abelian group: commutativity and associativity are inherited directly from \( \mathbb{R} \), the additive identity is \( (0, 0) \), and the additive inverse of \( (a, b) \) is \( (-a, -b) \).
+Resta verificar que as propriedades algébricas esperadas de um corpo realmente valem. A verificação é mecânica, mas vale resumir. Sob a adição, \( \mathbb{C} \) forma um grupo abeliano: a comutatividade e a associatividade são herdadas diretamente de \( \mathbb{R} \), o elemento neutro aditivo é \( (0, 0) \) e o inverso aditivo de \( (a, b) \) é \( (-a, -b) \).
 
-Multiplication is also commutative and associative, as can be confirmed by direct computation, and the multiplicative identity is \( (1, 0) \). The distributive law holds. The only property requiring genuine attention is the existence of multiplicative inverses for nonzero elements. Given \( (a, b) \neq (0, 0) \), one checks that its multiplicative inverse is the following pair.
+A multiplicação também é comutativa e associativa, como se pode confirmar por cálculo direto, e o elemento neutro multiplicativo é \( (1, 0) \). A propriedade distributiva é válida. A única propriedade que exige atenção genuína é a existência de inversos multiplicativos para elementos não nulos. Dado \( (a, b) \neq (0, 0) \), verifica-se que seu inverso multiplicativo é o seguinte par.
 \[
 (a,\\, b)^{-1} \\;=\\; \left(\frac{a}{a^2 + b^2},\\; \frac{-b}{a^2 + b^2}\right)
 \]
-The denominator \( a^2 + b^2 \) is strictly positive when \( (a, b) \neq (0, 0) \), which ensures the formula is well defined for every nonzero complex number. The conclusion is that \( \mathbb{C} \), as constructed, is a field. Moreover, since \( \mathbb{R} \) embeds into it as a subfield, \( \mathbb{C} \) is an extension field of \( \mathbb{R} \). This is the precise mathematical sense in which the complex numbers extend the real number system.
+O denominador \( a^2 + b^2 \) é estritamente positivo quando \( (a, b) \neq (0, 0) \), o que garante que a fórmula está bem definida para todo número complexo não nulo. A conclusão é que \( \mathbb{C} \), conforme construído, é um corpo. Além disso, como \( \mathbb{R} \) se imerge nele como um subcorpo, \( \mathbb{C} \) é um corpo de extensão de \( \mathbb{R} \). Este é o sentido matemático preciso no qual os números complexos estendem o sistema dos números reais.
 
-One may also observe that, as a vector space over \( \mathbb{R} \), the field \( \mathbb{C} \) has dimension two, with basis \( \{1, i\} \). This two-dimensionality is what makes the geometric interpretation in the complex plane so natural: the real and imaginary parts of a complex number serve as coordinates with respect to this basis.
+Pode-se também observar que, como espaço vetorial sobre \( \mathbb{R} \), o corpo \( \mathbb{C} \) tem dimensão dois, com base \( \{1, i\} \). É essa bidimensionalidade que torna tão natural a interpretação geométrica no plano complexo: as partes real e imaginária de um número complexo servem como coordenadas em relação a essa base.
 
-The construction just described also generalises: replacing \( \mathbb{R} \) with an arbitrary field \( F \) and seeking an extension in which a chosen irreducible polynomial has a root leads to the broader theory of field extensions, of which \( \mathbb{C} \cong \mathbb{R}[x]/(x^2 + 1) \) is the simplest and most important example.
+A construção que acabamos de descrever também se generaliza: substituir \( \mathbb{R} \) por um corpo arbitrário \( F \) e buscar uma extensão na qual um polinômio irredutível escolhido tenha uma raiz leva à teoria mais ampla das extensões de corpos, da qual \( \mathbb{C} \cong \mathbb{R}[x]/(x^2 + 1) \) é o exemplo mais simples e mais importante.
 
-## Definition
+## Definição
 
-A complex number \( z \) is a number of the form \( z = a + bi \), where \( a \) and \( b \) are real numbers. The set of complex numbers is denoted by \( \mathbb{C} \) and is formally defined as follows.
+Um número complexo \( z \) é um número da forma \( z = a + bi \), onde \( a \) e \( b \) são números reais. O conjunto dos números complexos é denotado por \( \mathbb{C} \) e é formalmente definido como segue.
 \[
 \mathbb{C} := \{ z = a + ib \mid a, b \in \mathbb{R}\}
 \]
-Let \( z \) be any complex number. The quantity \( a \) is referred to as the real part of \( z \) and is denoted by \( \mathrm{Re}(z) \), while \( b \) is called the imaginary part of \( z \) and is denoted by \( \mathrm{Im}(z) \):
+Seja \( z \) um número complexo qualquer. A quantidade \( a \) é chamada de parte real de \( z \) e é denotada por \( \mathrm{Re}(z) \), enquanto \( b \) é chamada de parte imaginária de \( z \) e é denotada por \( \mathrm{Im}(z) \):
 \[
 z = a + ib \quad \rightarrow \quad
 \begin{cases}
@@ -74,104 +74,104 @@ z = a + ib \quad \rightarrow \quad
 \mathrm{Im}(z) = b \\\\
 \end{cases}
 \]
-+ The representation \( z = a + ib \) is called the algebraic form of a complex number. As established in the construction above, the complex number \( a + bi \) is the ordered pair \( (a, b) \in \mathbb{R} \times \mathbb{R} \), and the set \( \mathbb{C} \) coincides with the Cartesian product \( \mathbb{R} \times \mathbb{R} \) equipped with the operations defined there.
-+ The complex number \( z = 2 + 3i \) has a real part of 2 and an imaginary part of 3.
-+ Numbers of the form \( z = ib \) are called purely imaginary numbers.
++ A representação \( z = a + ib \) é chamada de forma algébrica de um número complexo. Como estabelecido na construção acima, o número complexo \( a + bi \) é o par ordenado \( (a, b) \in \mathbb{R} \times \mathbb{R} \), e o conjunto \( \mathbb{C} \) coincide com o produto cartesiano \( \mathbb{R} \times \mathbb{R} \) dotado das operações ali definidas.
++ O número complexo \( z = 2 + 3i \) tem parte real 2 e parte imaginária 3.
++ Números da forma \( z = ib \) são chamados de números imaginários puros.
 
 
-While the algebraic form is the most familiar representation of complex numbers, an alternative and often more powerful way to express them is through their polar trigonometric form:
+Embora a forma algébrica seja a representação mais familiar dos números complexos, uma maneira alternativa e frequentemente mais poderosa de expressá-los é por meio de sua forma trigonométrica polar:
 \[z = r (\cos\theta + i\sin\theta) \]
-Another representation is the exponential form:
+Outra representação é a forma exponencial:
 \[z = r e^{i\theta} \]
 
-## Complex plane
+## Plano complexo
 
-Due to the structure of the set \( \mathbb{C} \) as a Cartesian product, complex numbers can be represented geometrically in the complex plane (also known as the Gaussian or Argand plane), where the real part corresponds to the \( x \)-coordinate and the imaginary part corresponds to the \( y \)-coordinate. Thus, the complex number:
+Devido à estrutura do conjunto \( \mathbb{C} \) como produto cartesiano, os números complexos podem ser representados geometricamente no plano complexo (também conhecido como plano de Gauss ou de Argand), onde a parte real corresponde à coordenada \( x \) e a parte imaginária corresponde à coordenada \( y \). Assim, o número complexo:
 
 \[ z = x + iy \]
 
-can be represented as the point \( (x, y) \) in the plane, which is known as the Gaussian plane (or complex plane).
+pode ser representado como o ponto \( (x, y) \) no plano, que é conhecido como plano de Gauss (ou plano complexo).
 
-![Complex plane](svg/complex-plane.svg)
+![Plano complexo](svg/complex-plane.svg)
 
-A purely imaginary number is represented by the ordered pair \( i = (0,1) \).
+Um número imaginário puro é representado pelo par ordenado \( i = (0,1) \).
 
-## Conjugate and modulus
+## Conjugado e módulo
 
-Given the complex number \( z = a + bi \), the conjugate of \( z \) is defined as the complex number:
+Dado o número complexo \( z = a + bi \), o conjugado de \( z \) é definido como o número complexo:
 
 \[ \overline{z} = a - bi \]
 
-\( \overline{z} \) is represented in the complex plane by the point symmetric to \( z \) with respect to the \( x \)-axis.
+\( \overline{z} \) é representado no plano complexo pelo ponto simétrico a \( z \) em relação ao eixo \( x \).
 
-Given the complex number \( z = a + bi \), the modulus of \( z \) is defined as:  
+Dado o número complexo \( z = a + bi \), o módulo de \( z \) é definido como:
 
 \[
 |z| = \sqrt{a^2 + b^2}
 \]
 
-It represents the distance from the origin to the point \( (a, b) \) in the complex plane. This definition is directly derived from the Pythagorean theorem, since the modulus corresponds to the hypotenuse of a right triangle with legs of lengths \( |a| \) and \( |b| \):
+Ele representa a distância da origem ao ponto \( (a, b) \) no plano complexo. Essa definição é derivada diretamente do teorema de Pitágoras, pois o módulo corresponde à hipotenusa de um triângulo retângulo com catetos de comprimentos \( |a| \) e \( |b| \):
 
 \[
 |z|^2 = a^2 + b^2
 \]
 
-## Example
+## Exemplo
 
-Let’s consider the complex number \(z = 3 + 2i\). Using the modulus formula, we substitute \( a = 3 \) and \( b = 2 \):
+Consideremos o número complexo \(z = 3 + 2i\). Usando a fórmula do módulo, substituímos \( a = 3 \) e \( b = 2 \):
 
 \[|z| = \sqrt{3^2 + 2^2} = \sqrt{9 + 4} = \sqrt{13}\]
 
-Thus, the modulus of \( z = 3 + 2i \) is:
+Assim, o módulo de \( z = 3 + 2i \) é:
 
-\[|z| = \sqrt{13} \approx 3.61 \]
+\[|z| = \sqrt{13} \approx 3,61 \]
 
-> This value represents the distance of \( z \) from the origin in the complex plane for the complex number \(3 + 2i\).
+> Esse valor representa a distância de \( z \) à origem no plano complexo para o número complexo \(3 + 2i\).
 
-## Argument
+## Argumento
 
-The argument of a complex number \( z = a + bi \) is the angle \( \theta \) formed between the positive real axis and the segment connecting the origin to the point \( (a, b) \) in the complex plane. It is measured in radians, counterclockwise from the positive real axis, and is denoted by \( \arg(z) \).
+O argumento de um número complexo \( z = a + bi \) é o ângulo \( \theta \) formado entre o semieixo real positivo e o segmento que liga a origem ao ponto \( (a, b) \) no plano complexo. Ele é medido em radianos, no sentido anti-horário a partir do semieixo real positivo, e é denotado por \( \arg(z) \).
 
-The argument is not uniquely determined: any two angles differing by an integer multiple of \( 2\pi \) describe the same geometric direction. To resolve this ambiguity, one typically works with the principal argument, denoted \( \mathrm{Arg}(z) \), which is the unique value of \( \theta \) satisfying the following condition.
+O argumento não é determinado de forma única: dois ângulos quaisquer que difiram por um múltiplo inteiro de \( 2\pi \) descrevem a mesma direção geométrica. Para resolver essa ambiguidade, costuma-se trabalhar com o argumento principal, denotado \( \mathrm{Arg}(z) \), que é o único valor de \( \theta \) que satisfaz a seguinte condição.
 \[
 -\pi < \mathrm{Arg}(z) \leq \pi
 \]
 
-Computing the argument requires care, because the naive formula \( \theta = \arctan(b/a) \) is insufficient: the arctangent function returns values only in the interval \( (-\pi/2,\, \pi/2) \), which covers only the right half of the complex plane and fails entirely when \( a = 0 \). The correct determination of \( \theta \) depends on the quadrant in which \( (a, b) \) lies, and must be handled case by case.
+Calcular o argumento exige cuidado, pois a fórmula ingênua \( \theta = \arctan(b/a) \) é insuficiente: a função arco-tangente retorna valores apenas no intervalo \( (-\pi/2,\, \pi/2) \), que cobre somente a metade direita do plano complexo e falha completamente quando \( a = 0 \). A determinação correta de \( \theta \) depende do quadrante em que \( (a, b) \) se encontra e deve ser tratada caso a caso.
 
-When \( a > 0 \), the point lies in the right half-plane and the principal argument is given by the arctangent.
+Quando \( a > 0 \), o ponto está no semiplano direito e o argumento principal é dado pela arco-tangente.
 \[
 \mathrm{Arg}(z) = \arctan\\!\left(\frac{b}{a}\right)
 \]
-When \( a < 0 \) and \( b \geq 0 \), the point lies in the second quadrant, and a correction of \( \pi \) must be added to bring the angle into the correct range.
+Quando \( a < 0 \) e \( b \geq 0 \), o ponto está no segundo quadrante, e uma correção de \( \pi \) deve ser adicionada para trazer o ângulo à faixa correta.
 \[
 \mathrm{Arg}(z) = \arctan\\!\left(\frac{b}{a}\right) + \pi
 \]
-When \( a < 0 \) and \( b < 0 \), the point lies in the third quadrant, and the correction is \( -\pi \).
+Quando \( a < 0 \) e \( b < 0 \), o ponto está no terceiro quadrante, e a correção é \( -\pi \).
 \[
 \mathrm{Arg}(z) = \arctan\\!\left(\frac{b}{a}\right) - \pi
 \]
-When \( a = 0 \), the point lies on the imaginary axis and the arctangent is undefined. In this case the argument is determined directly from the sign of \( b \): if \( b > 0 \) then \( \mathrm{Arg}(z) = \pi/2 \), and if \( b < 0 \) then \( \mathrm{Arg}(z) = -\pi/2 \). The case \( z = 0 \) is excluded, since the argument of the origin is undefined.
+Quando \( a = 0 \), o ponto está sobre o eixo imaginário e a arco-tangente é indefinida. Nesse caso, o argumento é determinado diretamente pelo sinal de \( b \): se \( b > 0 \), então \( \mathrm{Arg}(z) = \pi/2 \), e se \( b < 0 \), então \( \mathrm{Arg}(z) = -\pi/2 \). O caso \( z = 0 \) é excluído, pois o argumento da origem é indefinido.
 
 
-As an illustration, consider the complex number \( z = -1 + i \). Its real part is negative and its imaginary part is positive, so the point lies in the second quadrant. Applying the arctangent to the ratio \( b/a = 1/(-1) = -1 \) gives \( \arctan(-1) = -\pi/4 \), which falls in the fourth quadrant and is therefore incorrect. Since \( a < 0 \) and \( b \geq 0 \), the correction of \( +\pi \) must be applied, yielding the following.
+Como ilustração, considere o número complexo \( z = -1 + i \). Sua parte real é negativa e sua parte imaginária é positiva, então o ponto está no segundo quadrante. Aplicar a arco-tangente à razão \( b/a = 1/(-1) = -1 \) dá \( \arctan(-1) = -\pi/4 \), que cai no quarto quadrante e é, portanto, incorreto. Como \( a < 0 \) e \( b \geq 0 \), a correção de \( +\pi \) deve ser aplicada, resultando no seguinte.
 \[
 \mathrm{Arg}(z) = -\frac{\pi}{4} + \pi = \frac{3\pi}{4}
 \]
-This value is consistent with the geometric position of \( z = -1 + i \): the point lies at equal distances from both axes in the second quadrant, forming an angle of \( 135° \) with the positive real axis.
+Esse valor é consistente com a posição geométrica de \( z = -1 + i \): o ponto está a distâncias iguais de ambos os eixos no segundo quadrante, formando um ângulo de \( 135° \) com o semieixo real positivo.
 
-## Properties of \(\mathbb{C}\)
+## Propriedades de \(\mathbb{C}\)
 
-The sum and product of complex numbers satisfy the associative, commutative, and distributive properties, just like the set of real numbers.
-Associative property for sum and product. When adding or multiplying complex numbers, the way in which the numbers are grouped does not affect the result.
+A soma e o produto de números complexos satisfazem as propriedades associativa, comutativa e distributiva, assim como o conjunto dos números reais.
+Propriedade associativa para a soma e o produto. Ao somar ou multiplicar números complexos, a maneira como os números são agrupados não afeta o resultado.
 \[(z_1 + z_2) + z_3 = z_1 + (z_2 + z_3) \]
 \[(z_1 \cdot z_2) \cdot z_3 = z_1 \cdot (z_2 \cdot z_3) \]
-Commutative property. The order in which two complex numbers are added or multiplied does not change the result.
+Propriedade comutativa. A ordem em que dois números complexos são somados ou multiplicados não altera o resultado.
 \[z_1 + z_2 = z_2 + z_1 \]
 \[z_1 \cdot z_2 = z_2 \cdot z_1 \]
-Distributive property. Multiplying a number by a sum gives the same result as multiplying each addend individually and then adding the products.
+Propriedade distributiva. Multiplicar um número por uma soma dá o mesmo resultado que multiplicar cada parcela individualmente e depois somar os produtos.
 \[z_1 \cdot (z_2 + z_3) = z_1 \cdot z_2 + z_1 \cdot z_3 \]
-The complex number \( 0 + 0i \) is the additive identity in \( \mathbb{C} \), since for every complex number \( z = a + bi \), we have:
+O número complexo \( 0 + 0i \) é o elemento neutro aditivo em \( \mathbb{C} \), pois para todo número complexo \( z = a + bi \), temos:
 \[
 \begin{align}
 z + (0 + 0i) &= (a + bi) + (0 + 0i) \\\\[6pt]
@@ -180,7 +180,7 @@ z + (0 + 0i) &= (a + bi) + (0 + 0i) \\\\[6pt]
 &= z
 \end{align}
 \]
-The complex number \( 1 + 0i \) is the multiplicative identity in \( \mathbb{C} \), since for every complex number \( z = a + bi \), we have:
+O número complexo \( 1 + 0i \) é o elemento neutro multiplicativo em \( \mathbb{C} \), pois para todo número complexo \( z = a + bi \), temos:
 \[
 \begin{align}
 z \cdot (1 + 0i) &= (a + bi) \cdot (1 + 0i) \\\\[6pt]
@@ -189,12 +189,12 @@ z \cdot (1 + 0i) &= (a + bi) \cdot (1 + 0i) \\\\[6pt]
 &= z
 \end{align}
 \]
-The opposite of \( a + bi \) is the complex number:
+O oposto de \( a + bi \) é o número complexo:
 \[-(a + bi) = -a - bi \]
-The reciprocal of a nonzero complex number \( z = a + bi \) is the complex number:
+O inverso de um número complexo não nulo \( z = a + bi \) é o número complexo:
 \[\frac{1}{z} = \frac{a}{a^2 + b^2} - \frac{b}{a^2 + b^2} i \]
-Complex numbers of the form \( z = a + 0i \), where the imaginary part is zero, are precisely the real numbers.
-The set of complex numbers \( \mathbb{C} \) cannot be ordered in a way that is compatible with addition and multiplication. If there existed a total order \( \leq \) on \( \mathbb{C} \), we should be able to compare \( i \) with 0. There are two possible cases:  
-+ If \( i > 0 \), then multiplying both sides by \( i \) gives \( i^2 = -1 > 0 \), which is a contradiction.  
-+ If \( i < 0 \), multiplying both sides by \( i \) again leads to the same contradiction: \( -1 > 0 \).  
-Since neither case is valid, no total order on \( \mathbb{C} \) can be defined.
+Números complexos da forma \( z = a + 0i \), em que a parte imaginária é zero, são precisamente os números reais.
+O conjunto dos números complexos \( \mathbb{C} \) não pode ser ordenado de maneira compatível com a adição e a multiplicação. Se existisse uma ordem total \( \leq \) em \( \mathbb{C} \), deveríamos poder comparar \( i \) com 0. Há dois casos possíveis:
++ Se \( i > 0 \), então multiplicando ambos os lados por \( i \) obtemos \( i^2 = -1 > 0 \), o que é uma contradição.
++ Se \( i < 0 \), multiplicando ambos os lados por \( i \) novamente chegamos à mesma contradição: \( -1 > 0 \).
+Como nenhum dos casos é válido, nenhuma ordem total em \( \mathbb{C} \) pode ser definida.

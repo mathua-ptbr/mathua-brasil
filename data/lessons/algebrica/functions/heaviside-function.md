@@ -1,44 +1,44 @@
-## Introduction
+## Introdução
 
-The Heaviside step function is 0 to the left of the origin and 1 to the right. With $H(0)=\frac{1}{2},$ its piecewise definition is:
+A função degrau de Heaviside é 0 à esquerda da origem e 1 à direita. Com $H(0)=\frac{1}{2},$ sua definição por partes é:
 
 $$
 H(x) =
 \begin{cases}
-0 & \text{if } x < 0 \\[6pt]
-\dfrac{1}{2} & \text{if } x = 0 \\[8pt]
-1 & \text{if } x > 0
+0 & \text{se } x < 0 \\[6pt]
+\dfrac{1}{2} & \text{se } x = 0 \\[8pt]
+1 & \text{se } x > 0
 \end{cases}
 \quad \forall \ x \in \mathbb{R}
 $$
 
-For example, the definition gives:
+Por exemplo, a definição fornece:
 
 $$
 H(-3) = 0 \qquad H(0) = \frac{1}{2} \qquad H(5) = 1
 $$
 
-When $x$ denotes time, $H(x)$ models a quantity that is 0 for $x<0$ and has the constant value 1 for $x>0,$ such as the normalised voltage of a circuit switched on at time zero.
+Quando $x$ representa o tempo, $H(x)$ modela uma grandeza que é 0 para $x<0$ e tem o valor constante 1 para $x>0,$ como a tensão normalizada de um circuito ligado no instante zero.
 
 ![](/diagrams/algebrica/heaviside-function-1.svg)
 
-The graph has two horizontal half-lines, one at height 0 for $x<0$ and one at height 1 for $x>0,$ together with the isolated point $\left(0, \frac{1}{2}\right)$ midway between them. Neither horizontal half-line meets the $y$-axis.
+O gráfico tem duas semirretas horizontais, uma na altura 0 para $x<0$ e outra na altura 1 para $x>0,$ juntamente com o ponto isolado $\left(0, \frac{1}{2}\right)$ a meio caminho entre elas. Nenhuma das semirretas horizontais encontra o eixo $y$.
 
-> The value of $H(0)$ depends on the convention. The choice $H(0)=0$ makes $H$ continuous from the left at the jump, while the choice $H(0)=1$ makes it continuous from the right. The value $\frac{1}{2}$ adopted here keeps the identity $H(x)+H(-x)=1$ valid on the whole real line and makes $H$ the pointwise limit of the rescaled sigmoid $\sigma(kx)$ as $k \to +\infty.$
+> O valor de $H(0)$ depende da convenção. A escolha $H(0)=0$ torna $H$ contínua à esquerda no salto, enquanto a escolha $H(0)=1$ a torna contínua à direita. O valor $\frac{1}{2}$ adotado aqui mantém válida a identidade $H(x)+H(-x)=1$ em toda a reta real e faz de $H$ o limite pontual da sigmoide reescalada $\sigma(kx)$ quando $k \to +\infty.$
 
-## Properties
+## Propriedades
 
-+ Domain: $\mathbb{R}$
-+ Range: $\left\{ 0,\ \dfrac{1}{2},\ 1 \right\}$
-+ The function is bounded, since $0 \leq H(x) \leq 1$ for every $x \in \mathbb{R}.$
-+ The function is non-decreasing on $\mathbb{R}$ and is constant on each of the intervals $(-\infty, 0)$ and $(0, +\infty).$
-+ The function is neither even nor odd; it satisfies $H(x)+H(-x)=1$ for every $x \in \mathbb{R}.$
-+ The function has a jump discontinuity of amplitude 1 at $x=0$ and is continuous at every other point.
-+ The derivative exists and equals zero at each point of the two open half-lines. At the origin the derivative does not exist.
-+ The function is idempotent away from the origin, since $H(x)^2 = H(x)$ whenever $x \neq 0.$
-+ The function is Riemann integrable on every bounded interval, since it is bounded and its only discontinuity is at $x=0.$
++ Domínio: $\mathbb{R}$
++ Imagem: $\left\{ 0,\ \dfrac{1}{2},\ 1 \right\}$
++ A função é limitada, pois $0 \leq H(x) \leq 1$ para todo $x \in \mathbb{R}.$
++ A função é não decrescente em $\mathbb{R}$ e é constante em cada um dos intervalos $(-\infty, 0)$ e $(0, +\infty).$
++ A função não é par nem ímpar; ela satisfaz $H(x)+H(-x)=1$ para todo $x \in \mathbb{R}.$
++ A função tem uma descontinuidade de salto de amplitude 1 em $x=0$ e é contínua em todos os outros pontos.
++ A derivada existe e é igual a zero em cada ponto das duas semirretas abertas. Na origem a derivada não existe.
++ A função é idempotente fora da origem, pois $H(x)^2 = H(x)$ sempre que $x \neq 0.$
++ A função é integrável à Riemann em todo intervalo limitado, pois é limitada e sua única descontinuidade está em $x=0.$
 
-The two one-sided limits at the origin are:
+Os dois limites laterais na origem são:
 
 $$
 \begin{align}
@@ -47,11 +47,11 @@ $$
 \end{align}
 $$
 
-Their values differ, so the two-sided limit $\lim_{x \to 0} H(x)$ does not exist and $H$ has a jump discontinuity at the origin. The jump has amplitude $1-0=1.$
+Seus valores são diferentes, então o limite bilateral $\lim_{x \to 0} H(x)$ não existe e $H$ tem uma descontinuidade de salto na origem. O salto tem amplitude $1-0=1.$
 
-## Limits, derivatives, and integrals
+## Limites, derivadas e integrais
 
-Since $H$ is constant on each half-line, its limits at infinity are:
+Como $H$ é constante em cada semirreta, seus limites no infinito são:
 
 $$
 \begin{align}
@@ -60,153 +60,153 @@ $$
 \end{align}
 $$
 
-The lines $y=0$ and $y=1$ are horizontal asymptotes. The graph coincides with $y=0$ on $(-\infty,0)$ and with $y=1$ on $(0,+\infty).$
+As retas $y=0$ e $y=1$ são assíntotas horizontais. O gráfico coincide com $y=0$ em $(-\infty,0)$ e com $y=1$ em $(0,+\infty).$
 
 - - -
 
-Since $H$ is constant on each open half-line, its derivative is:
+Como $H$ é constante em cada semirreta aberta, sua derivada é:
 
 $$
-\frac{d}{dx} H(x) = 0 \quad \text{for } x \neq 0
+\frac{d}{dx} H(x) = 0 \quad \text{para } x \neq 0
 $$
 
-At $x=0$ the classical derivative does not exist, since a function that is not continuous at a point cannot be differentiable there. In the sense of distributions, the derivative of the Heaviside function is the Dirac delta:
+Em $x=0$ a derivada clássica não existe, pois uma função que não é contínua em um ponto não pode ser diferenciável nesse ponto. No sentido das distribuições, a derivada da função de Heaviside é a delta de Dirac:
 
 $$
 \frac{d}{dx} H(x) = \delta(x)
 $$
 
-The Dirac delta is supported at the origin and has total mass 1, equal to the amplitude of the jump. Equivalently, $H$ is a distributional primitive of $\delta.$ This identity does not determine the value at the origin, because changing a function at one point does not change its associated distribution.
+A delta de Dirac tem suporte na origem e massa total 1, igual à amplitude do salto. De modo equivalente, $H$ é uma primitiva distribucional de $\delta.$ Essa identidade não determina o valor na origem, porque alterar uma função em um único ponto não altera a distribuição associada a ela.
 
-The sign function jumps from $-1$ to 1 at the origin. Its jump has amplitude 2, and its distributional derivative is $2\delta(x).$
+A função sinal salta de $-1$ para 1 na origem. Seu salto tem amplitude 2, e sua derivada distribucional é $2\delta(x).$
 
 - - -
 
-On each open half-line, $xH(x)+c$ is a classical antiderivative of $H.$ No classical antiderivative exists on any open interval containing the origin, since Darboux's theorem gives every derivative the intermediate value property while $H$ has a jump. The accumulated integral from the origin is:
+Em cada semirreta aberta, $xH(x)+c$ é uma primitiva clássica de $H.$ Não existe primitiva clássica em nenhum intervalo aberto que contenha a origem, pois o teorema de Darboux garante que toda derivada tem a propriedade do valor intermediário, enquanto $H$ tem um salto. A integral acumulada a partir da origem é:
 
 $$
 \int_0^x H(t) \ dt = xH(x)
 $$
 
-The definite integral over an interval $[a,b]$ measures the part of that interval lying to the right of the origin. For $a<b$ we obtain:
+A integral definida em um intervalo $[a,b]$ mede a parte desse intervalo situada à direita da origem. Para $a<b$ obtemos:
 
 $$
 \int_a^b H(x) \ dx =
 \begin{cases}
-0 & \text{if } b \leq 0 \\[6pt]
-b & \text{if } a < 0 < b \\[6pt]
-b-a & \text{if } 0 \leq a
+0 & \text{se } b \leq 0 \\[6pt]
+b & \text{se } a < 0 < b \\[6pt]
+b-a & \text{se } 0 \leq a
 \end{cases}
 $$
 
-In the middle case, $H$ is 0 on $[a,0)$ and 1 on $(0,b].$ Its value at 0 does not affect the integral, which is the length of $[0,b],$ namely $b.$
+No caso intermediário, $H$ é 0 em $[a,0)$ e 1 em $(0,b].$ Seu valor em 0 não afeta a integral, que é o comprimento de $[0,b],$ ou seja, $b.$
 
-## The ramp function
+## A função rampa
 
-The accumulated integral above is the ramp function:
+A integral acumulada acima é a função rampa:
 
 $$R(x) = xH(x)$$
 
 ![](/diagrams/algebrica/heaviside-function-2.svg)
 
-The graph is the negative half of the $x$-axis joined to the bisector $y=x$ in the first quadrant. In circuit models, $R$ describes a voltage that grows at a constant rate after the switch closes, whereas $H$ has an instantaneous jump.
+O gráfico é a metade negativa do eixo $x$ unida à bissetriz $y=x$ no primeiro quadrante. Em modelos de circuitos, $R$ descreve uma tensão que cresce a uma taxa constante após o fechamento da chave, enquanto $H$ tem um salto instantâneo.
 
-The ramp function is continuous at the origin, since both one-sided limits are zero and $R(0)=0.$ Differentiating on each half-line gives $R'(x)=0$ for $x<0$ and $R'(x)=1$ for $x>0.$ The two one-sided derivatives at the origin differ, so $R$ has a corner point there. Thus $R'(x)=H(x)$ for every $x\neq 0.$
+A função rampa é contínua na origem, pois ambos os limites laterais são zero e $R(0)=0.$ Derivando em cada semirreta obtemos $R'(x)=0$ para $x<0$ e $R'(x)=1$ para $x>0.$ As duas derivadas laterais na origem são diferentes, então $R$ tem um ponto anguloso ali. Assim, $R'(x)=H(x)$ para todo $x\neq 0.$
 
-The ramp function has an equivalent expression in terms of the absolute value:
+A função rampa tem uma expressão equivalente em termos do valor absoluto:
 
 $$R(x) = \frac{x+|x|}{2}$$
 
-For $x>0$ the numerator equals $2x$ and the quotient equals $x.$ For $x<0$ we have $|x|=-x,$ so the numerator equals $x-x=0.$ At the origin both expressions vanish, and the two formulas agree on all of $\mathbb{R}.$
+Para $x>0$ o numerador é igual a $2x$ e o quociente é igual a $x.$ Para $x<0$ temos $|x|=-x,$ então o numerador é igual a $x-x=0.$ Na origem ambas as expressões se anulam, e as duas fórmulas coincidem em todo o $\mathbb{R}.$
 
-## Relationship with the sign function and the absolute value
+## Relação com a função sinal e o valor absoluto
 
-The Heaviside function and the sign function differ by an affine transformation of their values. Adding 1 to $\mathrm{sgn}(x)$ and halving the result gives:
+A função de Heaviside e a função sinal diferem por uma transformação afim de seus valores. Somando 1 a $\mathrm{sgn}(x)$ e dividindo o resultado por dois, obtemos:
 
 $$H(x) = \frac{1+\mathrm{sgn}(x)}{2}$$
 
-Solving the relation for $\mathrm{sgn}(x)$ gives:
+Resolvendo a relação para $\mathrm{sgn}(x)$ obtemos:
 
 $$\mathrm{sgn}(x) = 2H(x)-1$$
 
-At the origin, where $H(0)=\frac{1}{2},$ the two identities reduce to $\frac{1}{2}=\frac{1+0}{2}$ and $0=2\cdot\frac{1}{2}-1.$
+Na origem, onde $H(0)=\frac{1}{2},$ as duas identidades se reduzem a $\frac{1}{2}=\frac{1+0}{2}$ e $0=2\cdot\frac{1}{2}-1.$
 
-Substituting the second identity into $|x| = x\mathrm{sgn}(x)$ gives an expression for the absolute value in terms of $H:$
+Substituindo a segunda identidade em $|x| = x\mathrm{sgn}(x)$ obtemos uma expressão para o valor absoluto em termos de $H:$
 
 $$|x| = x\left(2H(x)-1\right)$$
 
-For $x>0$ the bracket equals 1 and the product equals $x,$ while for $x<0$ the bracket equals $-1$ and the product equals $-x.$
+Para $x>0$ o colchete é igual a 1 e o produto é igual a $x,$ enquanto para $x<0$ o colchete é igual a $-1$ e o produto é igual a $-x.$
 
-## Translating the step and writing piecewise functions compactly
+## Transladar o degrau e escrever funções por partes de forma compacta
 
-Replacing $x$ by $x-a$ moves the jump from the origin to the point $a:$
+Substituir $x$ por $x-a$ desloca o salto da origem para o ponto $a:$
 
 $$
 H(x-a) =
 \begin{cases}
-0 & \text{if } x < a \\[6pt]
-\dfrac{1}{2} & \text{if } x = a \\[8pt]
-1 & \text{if } x > a
+0 & \text{se } x < a \\[6pt]
+\dfrac{1}{2} & \text{se } x = a \\[8pt]
+1 & \text{se } x > a
 \end{cases}
 $$
 
-The translated step is 0 for $x<a$ and 1 for $x>a.$ Multiplying a formula by $H(x-a)$ retains it for $x>a$ and makes it zero for $x<a,$ which gives a compact notation for piecewise functions. Given two formulas $f_1$ and $f_2$ joined at $a,$ consider the expression:
+O degrau transladado é 0 para $x<a$ e 1 para $x>a.$ Multiplicar uma fórmula por $H(x-a)$ a mantém para $x>a$ e a torna zero para $x<a,$ o que fornece uma notação compacta para funções definidas por partes. Dadas duas fórmulas $f_1$ e $f_2$ unidas em $a,$ considere a expressão:
 
 $$f(x) = f_1(x) + \left(f_2(x)-f_1(x)\right)H(x-a)$$
 
-It equals $f_1(x)$ for $x<a$ and $f_2(x)$ for $x>a,$ because $H(x-a)=0$ in the first case and $H(x-a)=1$ in the second. At the junction, the expression has the value $\frac{f_1(a)+f_2(a)}{2}.$ Consider the function defined by:
+Ela é igual a $f_1(x)$ para $x<a$ e a $f_2(x)$ para $x>a,$ porque $H(x-a)=0$ no primeiro caso e $H(x-a)=1$ no segundo. Na junção, a expressão tem o valor $\frac{f_1(a)+f_2(a)}{2}.$ Considere a função definida por:
 
 $$
 f(x) =
 \begin{cases}
-2 & \text{if } x < 3 \\[6pt]
-x^2 & \text{if } x > 3
+2 & \text{se } x < 3 \\[6pt]
+x^2 & \text{se } x > 3
 \end{cases}
 $$
 
-For $x\neq 3,$ it can be written as $f(x) = 2 + (x^2-2)H(x-3).$ At $x=3$ this expression has the value $\frac{11}{2},$ while the piecewise definition above does not specify a value.
+Para $x\neq 3,$ ela pode ser escrita como $f(x) = 2 + (x^2-2)H(x-3).$ Em $x=3$ essa expressão tem o valor $\frac{11}{2},$ enquanto a definição por partes acima não especifica um valor.
 
 - - -
 
-Subtracting one translated step from another isolates a bounded interval. For $a<b,$ define:
+Subtrair um degrau transladado de outro isola um intervalo limitado. Para $a<b,$ defina:
 
 $$p(x) = H(x-a)-H(x-b)$$
 
-The function $p$ equals 1 on $(a,b)$ and 0 for $x<a$ or $x>b.$
+A função $p$ é igual a 1 em $(a,b)$ e a 0 para $x<a$ ou $x>b.$
 
 ![](/diagrams/algebrica/heaviside-function-3.svg)
 
-Because $H(0)=\frac{1}{2},$ we have $p(a)=p(b)=\frac{1}{2}.$ The function $p$ is the rectangular pulse of unit height supported on $[a,b].$ Multiplying a formula by $p$ preserves it on $(a,b),$ makes it zero outside $[a,b],$ and halves its values at the endpoints. Away from the junctions, a function with formulas $f_1,$ $f_2,$ and $f_3$ on $(-\infty,a),$ $(a,b),$ and $(b,+\infty)$ can be written as:
+Como $H(0)=\frac{1}{2},$ temos $p(a)=p(b)=\frac{1}{2}.$ A função $p$ é o pulso retangular de altura unitária com suporte em $[a,b].$ Multiplicar uma fórmula por $p$ a preserva em $(a,b),$ a torna zero fora de $[a,b],$ e divide seus valores pela metade nos extremos. Fora das junções, uma função com fórmulas $f_1,$ $f_2$ e $f_3$ em $(-\infty,a),$ $(a,b)$ e $(b,+\infty)$ pode ser escrita como:
 
 $$f(x) = f_1(x) + \left(f_2(x)-f_1(x)\right)H(x-a) + \left(f_3(x)-f_2(x)\right)H(x-b)$$
 
-At $a$ and $b,$ this formula assigns the averages of the adjacent values. Any other values at the junctions must be specified separately.
+Em $a$ e $b,$ essa fórmula atribui as médias dos valores adjacentes. Quaisquer outros valores nas junções devem ser especificados separadamente.
 
 - - -
 
-If $t$ denotes time, a switch that changes a voltage from 0 to 120 volts at $t=5$ is modelled by:
+Se $t$ representa o tempo, uma chave que muda uma tensão de 0 para 120 volts em $t=5$ é modelada por:
 
 $$V(t) = 120H(t-5)$$
 
-The voltage is 0 for $t<5,$ is 120 volts for $t>5,$ and equals 60 volts at $t=5$ under the adopted convention.
+A tensão é 0 para $t<5,$ é 120 volts para $t>5,$ e é igual a 60 volts em $t=5$ sob a convenção adotada.
 
-A voltage that rises at a constant rate from 0 to 120 volts over the first 60 seconds and then stays there is modelled by a linear combination of two ramps:
+Uma tensão que cresce a uma taxa constante de 0 a 120 volts ao longo dos primeiros 60 segundos e depois permanece nesse valor é modelada por uma combinação linear de duas rampas:
 
 $$V(t) = 2tH(t)-2(t-60)H(t-60)$$
 
-For $0<t<60$ the second term is zero and $V(t)=2t,$ which reaches 120 at $t=60.$ For $t>60$ both Heaviside factors equal 1, and the difference is $2t-2(t-60)=120,$ so the voltage remains constant at 120 volts.
+Para $0<t<60$ o segundo termo é zero e $V(t)=2t,$ que atinge 120 em $t=60.$ Para $t>60$ ambos os fatores de Heaviside são iguais a 1, e a diferença é $2t-2(t-60)=120,$ então a tensão permanece constante em 120 volts.
 
-## Laplace transform of the Heaviside function
+## Transformada de Laplace da função de Heaviside
 
-For real $s,$ the Laplace transform of a function $f$ defined for $t \geq 0$ is the improper integral below, whenever it converges:
+Para $s$ real, a transformada de Laplace de uma função $f$ definida para $t \geq 0$ é a integral imprópria abaixo, sempre que ela converge:
 
 $$\mathcal{L}\{f(t)\}(s) = \int_0^{+\infty} f(t)e^{-st} \ dt$$
 
-For the translated step with $a \geq 0,$ the factor $H(t-a)$ is 0 for $t<a$ and 1 for $t>a.$ Its value $\frac{1}{2}$ at $t=a$ does not affect the integral, so the lower limit becomes $a:$
+Para o degrau transladado com $a \geq 0,$ o fator $H(t-a)$ é 0 para $t<a$ e 1 para $t>a.$ Seu valor $\frac{1}{2}$ em $t=a$ não afeta a integral, então o limite inferior passa a ser $a:$
 
 $$\mathcal{L}\{H(t-a)\}(s) = \int_a^{+\infty} e^{-st} \ dt$$
 
-Integrating up to a finite bound $M$ and letting $M \to +\infty$ gives, for $s>0:$
+Integrando até um limite finito $M$ e fazendo $M \to +\infty$ obtemos, para $s>0:$
 
 $$
 \begin{align}
@@ -215,14 +215,14 @@ $$
 \end{align}
 $$
 
-The transform of the translated step is therefore:
+A transformada do degrau transladado é, portanto:
 
-$$\mathcal{L}\{H(t-a)\}(s) = \frac{e^{-as}}{s} \quad \text{for } s>0$$
+$$\mathcal{L}\{H(t-a)\}(s) = \frac{e^{-as}}{s} \quad \text{para } s>0$$
 
-Setting $a=0$ recovers the transform of the step at the origin, $\mathcal{L}\{H(t)\}(s)=\frac{1}{s}.$ The restriction $s>0$ is needed for the improper integral to converge, since $e^{-Ms}$ tends to zero only when $s$ is positive.
+Fazendo $a=0$ recuperamos a transformada do degrau na origem, $\mathcal{L}\{H(t)\}(s)=\frac{1}{s}.$ A restrição $s>0$ é necessária para que a integral imprópria convirja, pois $e^{-Ms}$ tende a zero apenas quando $s$ é positivo.
 
-For $a \geq 0,$ the same computation applied to a product yields the shifting rule. If $F(s)=\mathcal{L}\{f(t)\}(s),$ the substitution $u=t-a$ in the defining integral gives:
+Para $a \geq 0,$ o mesmo cálculo aplicado a um produto fornece a regra do deslocamento. Se $F(s)=\mathcal{L}\{f(t)\}(s),$ a substituição $u=t-a$ na integral que define a transformada fornece:
 
 $$\mathcal{L}\{H(t-a)f(t-a)\}(s) = e^{-as}F(s)$$
 
-Thus $H(t-a)f(t-a)$ is the input $f$ delayed by $a,$ and its Laplace transform is $e^{-as}F(s).$
+Assim, $H(t-a)f(t-a)$ é a entrada $f$ atrasada de $a,$ e sua transformada de Laplace é $e^{-as}F(s).$

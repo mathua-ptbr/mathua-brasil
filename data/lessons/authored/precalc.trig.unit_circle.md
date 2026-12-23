@@ -1,21 +1,21 @@
-# The unit circle
+# O círculo trigonométrico
 
-The unit circle is the circle of radius one centred at the origin. A point on it at angle theta has coordinates cosine theta and sine theta.
+O círculo trigonométrico é o círculo de raio um centrado na origem. Um ponto sobre ele em um ângulo teta tem coordenadas cosseno de teta e seno de teta.
 
-## Coordinates
+## Coordenadas
 
-The x coordinate is the cosine and the y coordinate is the sine, so the defining identity sine squared plus cosine squared equals one is the circle equation.
+A coordenada x é o cosseno e a coordenada y é o seno, então a identidade fundamental seno ao quadrado mais cosseno ao quadrado igual a um é a equação do círculo.
 
-## Quadrants
+## Quadrantes
 
-Signs follow the quadrant: both coordinates are positive in the first, only sine in the second, both negative in the third and only cosine in the fourth.
+Os sinais seguem o quadrante: ambas as coordenadas são positivas no primeiro, apenas o seno no segundo, ambas negativas no terceiro e apenas o cosseno no quarto.
 
-## Reference angles
+## Ângulos de referência
 
-Every angle reduces to a reference angle in the first quadrant plus a sign pattern, which produces exact values without memorising every case.
+Todo ângulo se reduz a um ângulo de referência no primeiro quadrante mais um padrão de sinais, o que produz valores exatos sem memorizar cada caso.
 
-To check your understanding, read x as cosine, locate the quadrant and reduce the angle.
+Para verificar seu entendimento, leia x como cosseno, localize o quadrante e reduza o ângulo.
 
-The unit circle turns trigonometry into coordinates.
+O círculo trigonométrico transforma a trigonometria em coordenadas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

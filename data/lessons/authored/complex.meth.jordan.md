@@ -1,21 +1,21 @@
-# Jordan's lemma
+# Lema de Jordan
 
-Jordan's lemma bounds the semicircular part of a contour integral when the integrand carries e^{iz} and the denominator has larger degree.
+O lema de Jordan limita a parte semicircular de uma integral de contorno quando o integrando contém e^{iz} e o denominador tem grau maior.
 
-## Degree gap
+## Diferença de graus
 
-The semicircular contribution vanishes as the radius grows when the denominator degree exceeds the numerator degree by at least one and the exponential decays in the upper half-plane.
+A contribuição semicircular tende a zero à medida que o raio cresce quando o grau do denominador excede o grau do numerador em pelo menos um e a exponencial decai no semiplano superior.
 
-## Semicircle
+## Semicírculo
 
-The bound is uniform in the radius, so the arc integral tends to zero even though its length grows.
+A cota é uniforme em relação ao raio, de modo que a integral sobre o arco tende a zero mesmo que seu comprimento cresça.
 
-## Half-plane poles
+## Polos no semiplano
 
-Only poles in the chosen half-plane contribute, so the residue sum runs over those poles.
+Apenas os polos no semiplano escolhido contribuem, então a soma dos resíduos percorre esses polos.
 
-To check your understanding, compare the degrees, bound the arc and locate the poles.
+Para verificar sua compreensão, compare os graus, limite o arco e localize os polos.
 
-Jordan's lemma lets a closed contour replace an integral over the real line.
+O lema de Jordan permite que um contorno fechado substitua uma integral sobre a reta real.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

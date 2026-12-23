@@ -1,21 +1,21 @@
-# Domains in the complex plane
+# Domínios no plano complexo
 
-A **domain** is a set that is both open and connected. The two requirements are independent, and a set that fails either one is not a domain, however natural it looks.
+Um **domínio** é um conjunto que é ao mesmo tempo aberto e conexo. Os dois requisitos são independentes, e um conjunto que falha em qualquer um deles não é um domínio, por mais natural que pareça.
 
-## Openness
+## Abertura
 
-Openness says the set has no boundary points of its own: every point is surrounded by a small disk that stays inside. The open unit disk is open; the closed disk is not, and the real axis is not open in the complex plane, because a point on the line has no disk that stays on it.
+A abertura diz que o conjunto não tem pontos de fronteira próprios: todo ponto está cercado por um pequeno disco que permanece dentro do conjunto. O disco unitário aberto é aberto; o disco fechado não é, e o eixo real não é aberto no plano complexo, porque um ponto sobre a reta não tem nenhum disco que permaneça sobre ela.
 
-Openness is about the interior, not about shape, so a set with a hole can still be open as long as the hole's boundary is excluded.
+A abertura diz respeito ao interior, não à forma, então um conjunto com um furo ainda pode ser aberto, desde que a fronteira do furo seja excluída.
 
-## Connectedness
+## Conexidade
 
-Connectedness says the set cannot be split into two disjoint, non-empty open pieces. Two disjoint open disks are open but not connected, so they are not a domain even though each piece is.
+A conexidade diz que o conjunto não pode ser dividido em duas partes abertas, disjuntas e não vazias. Dois discos abertos disjuntos são abertos, mas não são conexos, então não são um domínio, ainda que cada parte seja.
 
-The punctured plane \(\mathbb{C} \setminus \{0\}\) is connected despite the missing point: two points can be joined by a path that goes around the origin. Connectedness is about whether paths can travel inside the set, not about whether the set has holes.
+O plano perfurado \(\mathbb{C} \setminus \{0\}\) é conexo apesar do ponto que falta: dois pontos podem ser unidos por um caminho que contorna a origem. A conexidade diz respeito a se os caminhos podem percorrer o interior do conjunto, não a se o conjunto tem furos.
 
-## Both at once
+## As duas ao mesmo tempo
 
-A domain needs the two properties together: an open set in which any two points can be joined by a path that stays inside. The punctured plane, an open disk, the upper half-plane and an annulus \(\{z : 1 < |z| < 2\}\) all qualify.
+Um domínio precisa das duas propriedades juntas: um conjunto aberto no qual quaisquer dois pontos podem ser unidos por um caminho que permanece dentro dele. O plano perfurado, um disco aberto, o semiplano superior e uma coroa circular \(\{z : 1 < |z| < 2\}\) todos se qualificam.
 
-The closed disk fails openness, and the union of two disjoint open disks fails connectedness, the two failure modes are different, and an explanation that separates them is the one that teaches the definition.
+O disco fechado falha na abertura, e a união de dois discos abertos disjuntos falha na conexidade; os dois modos de falha são diferentes, e uma explicação que os separa é a que ensina a definição.

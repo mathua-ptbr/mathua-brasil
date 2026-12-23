@@ -1,29 +1,29 @@
 [
   {
-    "label": "What the parts mean",
-    "section": "What the parts mean",
+    "label": "O que as partes significam",
+    "section": "O que as partes significam",
     "subgoals": [
-      "Read the real and imaginary parts separately",
-      "Place the number at (a, b)",
-      "Keep the imaginary part a real number"
+      "Ler a parte real e a parte imaginária separadamente",
+      "Localizar o número em (a, b)",
+      "Manter a parte imaginária como um número real"
     ]
   },
   {
-    "label": "Equality of complex numbers",
-    "section": "Equality of complex numbers",
+    "label": "Igualdade de números complexos",
+    "section": "Igualdade de números complexos",
     "subgoals": [
-      "Match real parts",
-      "Match imaginary parts",
-      "Turn one equation into two"
+      "Igualar as partes reais",
+      "Igualar as partes imaginárias",
+      "Transformar uma equação em duas"
     ]
   },
   {
-    "label": "Reading coefficients",
-    "section": "Reading coefficients",
+    "label": "Leitura de coeficientes",
+    "section": "Lendo coeficientes",
     "subgoals": [
-      "Handle an expression as a part",
-      "Divide when the coefficient is scaled",
-      "Refuse to compare i with a number"
+      "Tratar uma expressão como uma parte",
+      "Dividir quando o coeficiente está multiplicado",
+      "Não comparar i com um número"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The mean",
-    "section": "The mean",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Multiply the endpoints",
-      "Take the root",
-      "Choose the positive value"
+      "Multiplique os extremos",
+      "Extraia a raiz",
+      "Escolha o valor positivo"
     ]
   },
   {
-    "label": "Several means",
-    "section": "Several means",
+    "label": "Várias médias",
+    "section": "Várias médias",
     "subgoals": [
-      "Count the gaps",
-      "Take the root of the ratio",
-      "Insert the terms"
+      "Conte os intervalos",
+      "Extraia a raiz da razão",
+      "Insira os termos"
     ]
   },
   {
-    "label": "Growth averages",
-    "section": "Growth averages",
+    "label": "Médias de crescimento",
+    "section": "Médias de crescimento",
     "subgoals": [
-      "Multiply the factors",
-      "Take the root",
-      "Compare with arithmetic"
+      "Multiplique os fatores",
+      "Extraia a raiz",
+      "Compare com a aritmética"
     ]
   }
 ]

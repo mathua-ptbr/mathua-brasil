@@ -1,29 +1,29 @@
 [
   {
-    "label": "Iterating",
-    "section": "Iterating",
+    "label": "Iteração",
+    "section": "Iterando",
     "subgoals": [
-      "Substitute repeatedly",
-      "Collect the multiplier",
-      "Count the steps"
+      "Substituir repetidamente",
+      "Coletar o multiplicador",
+      "Contar os passos"
     ]
   },
   {
-    "label": "The closed form",
-    "section": "The closed form",
+    "label": "A forma fechada",
+    "section": "A forma fechada",
     "subgoals": [
-      "Identify the ratio",
-      "Write the power",
-      "Fix the initial term"
+      "Identificar a razão",
+      "Escrever a potência",
+      "Ajustar o termo inicial"
     ]
   },
   {
-    "label": "Affine recurrences",
-    "section": "Affine recurrences",
+    "label": "Recorrências afins",
+    "section": "Recorrências afins",
     "subgoals": [
-      "Find the fixed point",
-      "Shift the sequence",
-      "Write the form"
+      "Encontrar o ponto fixo",
+      "Deslocar a sequência",
+      "Escrever a forma"
     ]
   }
 ]

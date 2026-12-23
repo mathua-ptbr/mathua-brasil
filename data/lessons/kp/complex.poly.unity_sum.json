@@ -1,29 +1,29 @@
 [
   {
-    "label": "The roots",
-    "section": "The roots",
+    "label": "As raízes",
+    "section": "As raízes",
     "subgoals": [
-      "List the roots",
-      "Count them",
-      "Check the polygon"
+      "Listar as raízes",
+      "Contá-las",
+      "Verificar o polígono"
     ]
   },
   {
-    "label": "Power sums",
-    "section": "Power sums",
+    "label": "Somas de potências",
+    "section": "Somas de potências",
     "subgoals": [
-      "Test divisibility",
-      "Sum the powers",
-      "Read the two cases"
+      "Testar a divisibilidade",
+      "Somar as potências",
+      "Ler os dois casos"
     ]
   },
   {
-    "label": "Geometric proof",
-    "section": "Geometric proof",
+    "label": "Prova geométrica",
+    "section": "Prova geométrica",
     "subgoals": [
-      "Form the ratio",
-      "Apply the series formula",
-      "Identify the exception"
+      "Formar a razão",
+      "Aplicar a fórmula da série",
+      "Identificar a exceção"
     ]
   }
 ]

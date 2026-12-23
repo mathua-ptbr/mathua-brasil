@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: modulus of 3+4i",
-    "section": "Worked: modulus of 3+4i",
+    "label": "Resolvido: módulo de 3+4i",
+    "section": "Resolvido: módulo de 3+4i",
     "subgoals": [
-      "Square the real and imaginary parts",
-      "Add the squares",
-      "Take the square root for the distance"
+      "Elevar ao quadrado as partes real e imaginária",
+      "Somar os quadrados",
+      "Extrair a raiz quadrada para obter a distância"
     ]
   },
   {
-    "label": "Worked: modulus squared via the conjugate",
-    "section": "Worked: modulus squared via the conjugate",
+    "label": "Resolvido: módulo ao quadrado pelo conjugado",
+    "section": "Resolvido: módulo ao quadrado pelo conjugado",
     "subgoals": [
-      "Form the conjugate",
-      "Multiply z by its conjugate",
-      "Match the product against the squared modulus"
+      "Formar o conjugado",
+      "Multiplicar z pelo seu conjugado",
+      "Comparar o produto com o módulo ao quadrado"
     ]
   },
   {
-    "label": "Worked: triangle inequality on two vectors",
-    "section": "Worked: triangle inequality on two vectors",
+    "label": "Resolvido: desigualdade triangular com dois vetores",
+    "section": "Resolvido: desigualdade triangular com dois vetores",
     "subgoals": [
-      "Read the two moduli and add them",
-      "Add the complex numbers and take the modulus",
-      "Compare the sum of moduli against the modulus of the sum"
+      "Ler os dois módulos e somá-los",
+      "Somar os números complexos e calcular o módulo",
+      "Comparar a soma dos módulos com o módulo da soma"
     ]
   }
 ]

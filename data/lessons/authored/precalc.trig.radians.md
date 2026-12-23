@@ -1,21 +1,21 @@
-# Radian measure
+# Medida em radianos
 
-A radian is the angle that subtends an arc equal to the radius. A full turn is two pi radians, which makes radian measure the natural unit for calculus.
+O radiano é o ângulo que subentende um arco de comprimento igual ao raio. Uma volta completa equivale a dois pi radianos, o que faz da medida em radianos a unidade natural para o cálculo.
 
-## Conversion
+## Conversão
 
-Multiply degrees by pi over 180 to obtain radians and multiply radians by 180 over pi to return. The conversion is a change of unit, not of angle.
+Multiplique os graus por pi sobre 180 para obter radianos e multiplique os radianos por 180 sobre pi para retornar. A conversão é uma mudança de unidade, não de ângulo.
 
-## Arc length
+## Comprimento de arco
 
-On a circle of radius r, an angle of theta radians cuts an arc of length r theta, which is the definition restated.
+Em um círculo de raio r, um ângulo de teta radianos determina um arco de comprimento r teta, o que é a própria definição reescrita.
 
-## Common angles
+## Ângulos notáveis
 
-Thirty degrees is pi over six, forty-five is pi over four and sixty is pi over three. These three anchor most exact values.
+Trinta graus é pi sobre seis, quarenta e cinco é pi sobre quatro e sessenta é pi sobre três. Esses três ancoram a maioria dos valores exatos.
 
-To check your understanding, multiply by pi over 180, multiply radius by angle and recall the fractions.
+Para verificar sua compreensão, multiplique por pi sobre 180, multiplique o raio pelo ângulo e recorde as frações.
 
-Radian measure is dimensionless, which is why it appears inside every trigonometric derivative.
+A medida em radianos é adimensional, e é por isso que ela aparece dentro de toda derivada trigonométrica.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# Area from complex coordinates
+# Área a partir de coordenadas complexas
 
-The signed area of a triangle is half the imaginary part of (b-a) times the conjugate of (c-a). Integer coordinates make the doubled area an integer.
+A área orientada de um triângulo é metade da parte imaginária de (b-a) vezes o conjugado de (c-a). Coordenadas inteiras fazem com que a área dobrada seja um número inteiro.
 
-## The formula
+## A fórmula
 
-For vertices \(a,b,c\), twice the signed area is \(\operatorname{Im}\big((b-a)\overline{(c-a)}\big)\).
+Para os vértices \(a,b,c\), o dobro da área orientada é \(\operatorname{Im}\big((b-a)\overline{(c-a)}\big)\).
 
-## Doubled area
+## Área dobrada
 
-With integer coordinates the determinant is an integer, so the doubled area avoids fractions.
+Com coordenadas inteiras, o determinante é um número inteiro, então a área dobrada evita frações.
 
-## Collinearity
+## Colinearidade
 
-The three points are collinear exactly when the doubled area is zero.
+Os três pontos são colineares exatamente quando a área dobrada é zero.
 
-To check your understanding, form the two differences, compute the determinant and set the area to zero.
+Para verificar seu entendimento, forme as duas diferenças, calcule o determinante e iguale a área a zero.
 
-A determinant in complex notation measures area and detects collinearity.
+Um determinante em notação complexa mede área e detecta colinearidade.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

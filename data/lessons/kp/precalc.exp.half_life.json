@@ -1,29 +1,29 @@
 [
   {
-    "label": "The model",
-    "section": "The model",
+    "label": "O modelo",
+    "section": "O modelo",
     "subgoals": [
-      "Write the base",
-      "Divide time by the half-life",
-      "Multiply the initial amount"
+      "Escrever a base",
+      "Dividir o tempo pela meia-vida",
+      "Multiplicar a quantidade inicial"
     ]
   },
   {
-    "label": "Solving for time",
-    "section": "Solving for time",
+    "label": "Resolver para o tempo",
+    "section": "Resolvendo para o tempo",
     "subgoals": [
-      "Take logarithms",
-      "Isolate the exponent",
-      "Divide by the log"
+      "Aplicar logaritmos",
+      "Isolar o expoente",
+      "Dividir pelo logaritmo"
     ]
   },
   {
-    "label": "Remaining fraction",
-    "section": "Remaining fraction",
+    "label": "Fração restante",
+    "section": "Fração restante",
     "subgoals": [
-      "Count half-lives",
-      "Use a power of one half",
-      "Check the fraction"
+      "Contar as meias-vidas",
+      "Usar uma potência de um meio",
+      "Verificar a fração"
     ]
   }
 ]

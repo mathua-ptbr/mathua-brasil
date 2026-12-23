@@ -1,19 +1,19 @@
-# Work from the dot product
+# Trabalho a partir do produto escalar
 
-Work is the component of force along a displacement multiplied by the displacement length. The dot product computes it directly.
+Trabalho é a componente da força ao longo de um deslocamento multiplicada pelo comprimento do deslocamento. O produto escalar calcula isso diretamente.
 
-## Work as a dot product
+## Trabalho como produto escalar
 
-Work equals force dot displacement. Only the force component parallel to the displacement contributes. A perpendicular force does no work.
+O trabalho é igual à força escalarmente multiplicada pelo deslocamento. Apenas a componente da força paralela ao deslocamento contribui. Uma força perpendicular não realiza trabalho.
 
-## Projection
+## Projeção
 
-The scalar projection of force onto displacement is the dot product divided by the displacement length. Multiplying by the length returns the work. The sign records whether the force assists or opposes the motion.
+A projeção escalar da força sobre o deslocamento é o produto escalar dividido pelo comprimento do deslocamento. Multiplicar pelo comprimento retorna o trabalho. O sinal registra se a força auxilia ou se opõe ao movimento.
 
-## Sign of work
+## Sinal do trabalho
 
-Positive work adds energy to the object. Negative work removes energy. Zero work means the force is perpendicular to the displacement.
+Trabalho positivo adiciona energia ao objeto. Trabalho negativo remove energia. Trabalho nulo significa que a força é perpendicular ao deslocamento.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

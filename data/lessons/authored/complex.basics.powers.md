@@ -1,21 +1,21 @@
-# Powers of complex numbers
+# Potências de números complexos
 
-Raising a complex number to a whole-number power is repeated multiplication, and repeated multiplication of \(i\) has a period: \(i, -1, -i, 1\) and then back to \(i\).
+Elevar um número complexo a uma potência de expoente natural é uma multiplicação repetida, e a multiplicação repetida de \(i\) tem um período: \(i, -1, -i, 1\) e depois volta a \(i\).
 
-## The cycle of i
+## O ciclo de i
 
-The powers of \(i\) repeat with period four, so \(i^n\) depends only on the remainder of \(n\) on division by four. With remainder 0 the value is 1, with remainder 1 it is \(i\), with remainder 2 it is \(-1\), and with remainder 3 it is \(-i\).
+As potências de \(i\) se repetem com período quatro, então \(i^n\) depende apenas do resto da divisão de \(n\) por quatro. Com resto 0 o valor é 1, com resto 1 é \(i\), com resto 2 é \(-1\) e com resto 3 é \(-i\).
 
-So \(i^{23} = i^{20} \cdot i^{3} = (i^4)^5 \cdot i^3 = -i\). The reduction is the whole method; no multiplication is needed beyond the remainder.
+Assim, \(i^{23} = i^{20} \cdot i^{3} = (i^4)^5 \cdot i^3 = -i\). A redução é todo o método; não é necessária nenhuma multiplicação além do resto.
 
-## Squaring an expression
+## Elevar uma expressão ao quadrado
 
-Squaring \(a + bi\) means multiplying it by itself: \((a+bi)^2 = a^2 + 2abi + b^2 i^2 = a^2 - b^2 + 2abi\). The cross term doubles and the \(i^2\) contributes the negative sign that mixes the parts.
+Elevar \(a + bi\) ao quadrado significa multiplicá-lo por ele mesmo: \((a+bi)^2 = a^2 + 2abi + b^2 i^2 = a^2 - b^2 + 2abi\). O termo cruzado dobra e o \(i^2\) contribui com o sinal negativo que mistura as partes.
 
-For \(2 + 3i\): \(a = 2\) and \(b = 3\), so the real part is \(4 - 9 = -5\) and the imaginary part is \(2 \cdot 2 \cdot 3 = 12\). The square is \(-5 + 12i\).
+Para \(2 + 3i\): \(a = 2\) e \(b = 3\), então a parte real é \(4 - 9 = -5\) e a parte imaginária é \(2 \cdot 2 \cdot 3 = 12\). O quadrado é \(-5 + 12i\).
 
-## Beyond squares
+## Além dos quadrados
 
-Higher powers follow the binomial theorem, and the same collapse happens: every \(i^2\) becomes \(-1\), so the result is again a real part plus an imaginary part. For large powers the polar form is faster, since \((r(\cos\theta + i\sin\theta))^n = r^n(\cos n\theta + i\sin n\theta)\).
+Potências maiores seguem o teorema binomial, e o mesmo colapso acontece: todo \(i^2\) se torna \(-1\), então o resultado é novamente uma parte real mais uma parte imaginária. Para potências grandes, a forma polar é mais rápida, pois \((r(\cos\theta + i\sin\theta))^n = r^n(\cos n\theta + i\sin n\theta)\).
 
-A useful check is that powers of a number with modulus greater than one grow in modulus, and powers of a number on the unit circle stay on it. A square that leaves the unit circle when the original did not is an arithmetic error.
+Uma verificação útil é que as potências de um número com módulo maior que um crescem em módulo, e as potências de um número sobre a circunferência unitária permanecem nela. Um quadrado que sai da circunferência unitária quando o número original não estava nela é um erro de cálculo.

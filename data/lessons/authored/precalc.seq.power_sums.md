@@ -1,19 +1,19 @@
-# Sums of powers
+# Somas de potências
 
-The sums of the first n integers, squares and cubes have closed formulas. They turn many finite sums into arithmetic.
+As somas dos primeiros n números inteiros, quadrados e cubos têm fórmulas fechadas. Elas transformam muitas somas finitas em aritmética.
 
-## Sum of the first n integers
+## Soma dos primeiros n números inteiros
 
-The sum from one to n of k is n times n plus one divided by two. Pairing the first and last terms explains the formula. The result is always an integer.
+A soma de um até n de k é n vezes n mais um dividido por dois. Emparelhar o primeiro e o último termo explica a fórmula. O resultado é sempre um número inteiro.
 
-## Squares and cubes
+## Quadrados e cubos
 
-The sum of squares is n times n plus one times 2n plus one divided by six. The sum of cubes is the square of the sum of the first n integers. Both formulas are exact for every positive n.
+A soma dos quadrados é n vezes n mais um vezes 2n mais um dividido por seis. A soma dos cubos é o quadrado da soma dos primeiros n números inteiros. Ambas as fórmulas são exatas para todo n positivo.
 
-## Using the formulas
+## Uso das fórmulas
 
-Split a combined sum into power sums and constants. Apply the formulas term by term. Check the result on a small n before trusting a long calculation.
+Separe uma soma combinada em somas de potências e constantes. Aplique as fórmulas termo a termo. Verifique o resultado com um n pequeno antes de confiar em um cálculo longo.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e apresenta o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

@@ -1,30 +1,30 @@
-# Schwarz Lemma
+# Lema de Schwarz
 
-**Schwarz lemma:** If $f$ is analytic on the unit disk $\mathbb D$ with $f(0)=0$ and $|f(z)| \le 1$, then $|f(z)| \le |z|$ and $|f'(0)| \le 1$. Equality at any nonzero point forces the rotation $f(z)=e^{i\theta}z$.
+**Lema de Schwarz:** Se $f$ é analítica no disco unitário $\mathbb D$ com $f(0)=0$ e $|f(z)| \le 1$, então $|f(z)| \le |z|$ e $|f'(0)| \le 1$. A igualdade em qualquer ponto não nulo força a rotação $f(z)=e^{i\theta}z$.
 
-## Worked: z squared obeys the bound strictly
+## Resolvido: z ao quadrado obedece à cota estritamente
 
-Test $f(z)=z^2$ on $\mathbb D$:
-1. Check hypotheses: $f$ is analytic, $f(0)=0$, and $|z^2| < 1$ on the disk.
-2. Compare: $|f(z)|=|z|^2 \le |z|$ since $|z| < 1$.
-3. Check the derivative: $f'(0)=0 \le 1$, strict on both counts.
+Teste $f(z)=z^2$ em $\mathbb D$:
+1. Verifique as hipóteses: $f$ é analítica, $f(0)=0$ e $|z^2| < 1$ no disco.
+2. Compare: $|f(z)|=|z|^2 \le |z|$, pois $|z| < 1$.
+3. Verifique a derivada: $f'(0)=0 \le 1$, estrita em ambos os casos.
 
-So typical maps sit strictly inside the bound; the lemma caps how fast a normalized bounded map can grow.
+Assim, aplicações típicas ficam estritamente dentro da cota; o lema limita o quão rápido uma aplicação limitada e normalizada pode crescer.
 
-## Worked: rotations attain the bound
+## Resolvido: rotações atingem a cota
 
-Test $f(z)=e^{i\theta}z$ on $\mathbb D$:
-1. Check hypotheses: analytic, $f(0)=0$, $|f(z)|=|z| \le 1$.
-2. Compare: $|f(z)|=|z|$ exactly, at every point.
-3. Check the derivative: $|f'(0)|=|e^{i\theta}|=1$.
+Teste $f(z)=e^{i\theta}z$ em $\mathbb D$:
+1. Verifique as hipóteses: analítica, $f(0)=0$, $|f(z)|=|z| \le 1$.
+2. Compare: $|f(z)|=|z|$ exatamente, em todos os pontos.
+3. Verifique a derivada: $|f'(0)|=|e^{i\theta}|=1$.
 
-So rotations are the extremal case: equality anywhere nonzero forces the map to be a rotation, with no other possibilities.
+Assim, as rotações são o caso extremal: a igualdade em qualquer ponto não nulo força a aplicação a ser uma rotação, sem outras possibilidades.
 
-## Worked: bounding a shifted map via Schwarz-Pick
+## Resolvido: limitando uma aplicação deslocada via Schwarz-Pick
 
-Bound $f(z)=(z-1/2)/(1-z/2)$ at $z=0$ using the invariant form:
-1. Note $f$ is a disk automorphism with $f(1/2)=0$.
-2. Apply Schwarz-Pick with $z_1=0$ and $z_2=1/2$: both sides reduce to $|f(0)| \le 1/2$.
-3. Verify: $f(0)=-1/2$, saturating the bound.
+Limite $f(z)=(z-1/2)/(1-z/2)$ em $z=0$ usando a forma invariante:
+1. Observe que $f$ é um automorfismo do disco com $f(1/2)=0$.
+2. Aplique Schwarz-Pick com $z_1=0$ e $z_2=1/2$: ambos os lados se reduzem a $|f(0)| \le 1/2$.
+3. Verifique: $f(0)=-1/2$, saturando a cota.
 
-So the invariant form $|f(z_1)-f(z_2)|/|1-\overline{f(z_2)}f(z_1)| \le |z_1-z_2|/|1-\bar{z_2}z_1|$ controls every analytic self-map of the disk, with automorphisms $(z-a)/(1-\bar{a}z)$ as the extremals.
+Assim, a forma invariante $|f(z_1)-f(z_2)|/|1-\overline{f(z_2)}f(z_1)| \le |z_1-z_2|/|1-\bar{z_2}z_1|$ controla toda aplicação analítica do disco em si mesmo, com os automorfismos $(z-a)/(1-\bar{a}z)$ como os extremos.

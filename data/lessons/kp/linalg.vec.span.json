@@ -1,7 +1,7 @@
 [
   {
     "label": "Definition",
-    "section": "Definition",
+    "section": "Definição",
     "subgoals": [
       "Form all sums c1v1 + ... + ckvk",
       "Vary the scalars across R",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Coordinate representation",
-    "section": "Coordinate representation",
+    "section": "Representação em coordenadas",
     "subgoals": [
       "Fix the standard basis e1..en",
       "Expand v in that coordinate frame",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Matrix–Vector interpretation",
-    "section": "Matrix–Vector interpretation",
+    "section": "Interpretação matriz–vetor",
     "subgoals": [
       "Multiply A times x to sweep the column combinations",
       "Vary x over all of R^n",

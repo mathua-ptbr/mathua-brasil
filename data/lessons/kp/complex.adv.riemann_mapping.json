@@ -1,29 +1,29 @@
 [
   {
-    "label": "Conformal equivalence",
-    "section": "Conformal equivalence",
+    "label": "Equivalência conforme",
+    "section": "Equivalência conforme",
     "subgoals": [
-      "Two domains are conformally equivalent when a one-to-one analytic map sends one onto the other with an analyti",
-      "The Riemann mapping theorem states that every simply connected proper domain in the complex plane is conformal",
-      "The theorem is an existence result. It does not usually give a formula for the map, and explicit maps are know"
+      "Dois domínios são conformemente equivalentes quando uma aplicação analítica bijetora leva um sobre o outro com uma analíti",
+      "O teorema da aplicação conforme de Riemann afirma que todo domínio próprio simplesmente conexo no plano complexo é conform",
+      "O teorema é um resultado de existência. Ele geralmente não fornece uma fórmula para a aplicação, e aplicações explícitas são conhe"
     ]
   },
   {
-    "label": "The mapping theorem",
-    "section": "The mapping theorem",
+    "label": "O teorema da aplicação",
+    "section": "O teorema da aplicação",
     "subgoals": [
-      "The proof has two parts: a normal family argument shows that a suitable extremal map exists, and a boundary ar",
-      "Uniqueness follows from the Schwarz lemma. If two maps have the same normalization, their composition with the",
-      "The theorem fails without simple connectivity. An annulus is not conformally equivalent to the disc, because i"
+      "A demonstração tem duas partes: um argumento de família normal mostra que existe uma aplicação extrema adequada, e um ar de fronteira",
+      "A unicidade decorre do lema de Schwarz. Se duas aplicações têm a mesma normalização, sua composição com a",
+      "O teorema falha sem a conexidade simples. Um anel não é conformemente equivalente ao disco, porque e"
     ]
   },
   {
-    "label": "Boundary behaviour",
-    "section": "Boundary behaviour",
+    "label": "Comportamento na fronteira",
+    "section": "Comportamento na fronteira",
     "subgoals": [
-      "The interior map does not automatically extend nicely to the boundary. For domains bounded by Jordan curves, C",
-      "Boundary behaviour matters for applications because boundary values determine harmonic functions. If the map e",
-      "The theorem is also a warning about invariants. Angles, harmonicity and analytic structure are preserved, but "
+      "A aplicação no interior não se estende automaticamente de forma adequada à fronteira. Para domínios limitados por curvas de Jordan, C",
+      "O comportamento na fronteira importa para as aplicações porque os valores de fronteira determinam funções harmônicas. Se a aplicação e",
+      "O teorema também é um alerta sobre invariantes. Ângulos, harmonicidade e estrutura analítica são preservados, mas "
     ]
   }
 ]

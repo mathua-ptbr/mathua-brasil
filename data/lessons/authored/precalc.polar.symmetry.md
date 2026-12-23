@@ -1,18 +1,18 @@
-# Symmetry tests for polar graphs
+# Testes de simetria para gráficos polares
 
-Polar graphs can have symmetry about the polar axis, the vertical axis or the pole. Substitution tests detect each kind.
+Gráficos polares podem ter simetria em relação ao eixo polar, ao eixo vertical ou ao polo. Os testes de substituição detectam cada tipo.
 
-## Three symmetry tests
+## Três testes de simetria
 
-Replace theta by minus theta for polar-axis symmetry. Replace r by minus r for symmetry about the pole. Replace theta by pi minus theta for symmetry about the vertical axis.
+Substitua teta por menos teta para a simetria em relação ao eixo polar. Substitua r por menos r para a simetria em relação ao polo. Substitua teta por pi menos teta para a simetria em relação ao eixo vertical.
 
-## Substitution
+## Substituição
 
-Apply one replacement and simplify. If the equation is unchanged, the graph has that symmetry. A failed test does not prove the absence of symmetry because another representation may pass.
+Aplique uma substituição e simplifique. Se a equação permanecer inalterada, o gráfico tem essa simetria. Um teste que falha não prova a ausência de simetria, pois outra representação pode passar.
 
-## Graphing consequences
+## Consequências para o gráfico
 
-A symmetry reduces the amount of curve that must be plotted. It also explains repeated petals and mirrored branches. The tests are a guide rather than a complete classification.
+Uma simetria reduz a quantidade de curva que precisa ser traçada. Ela também explica pétalas repetidas e ramos espelhados. Os testes são um guia, e não uma classificação completa.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

@@ -1,17 +1,17 @@
-# Decomposing a vector into orthogonal components
+# Decompondo um vetor em componentes ortogonais
 
-Any vector can be split into a component parallel to a chosen direction and a component perpendicular to it. The two pieces add back to the original vector.
+Qualquer vetor pode ser dividido em uma componente paralela a uma direção escolhida e uma componente perpendicular a ela. As duas partes somadas reconstituem o vetor original.
 
-## The parallel component
+## A componente paralela
 
-The projection of v onto u is the scalar k u, where k is the dot product of v and u divided by the squared length of u. This component lies along u. Its length is the absolute value of k times the length of u.
+A projeção de v sobre u é o escalar k u, em que k é o produto escalar de v e u dividido pelo quadrado do comprimento de u. Essa componente está ao longo de u. Seu comprimento é o valor absoluto de k multiplicado pelo comprimento de u.
 
-## The perpendicular component
+## A componente perpendicular
 
-Subtract the parallel component from v to get the perpendicular component. The dot product of the perpendicular component with u is zero. That zero is the check that the split is orthogonal.
+Subtraia a componente paralela de v para obter a componente perpendicular. O produto escalar da componente perpendicular com u é zero. Esse zero é a verificação de que a decomposição é ortogonal.
 
-## Checking the decomposition
+## Verificando a decomposição
 
-Add the two components and recover v. Then dot the perpendicular component with u. A nonzero dot product means the decomposition has an arithmetic error.
+Some as duas componentes e recupere v. Em seguida, faça o produto escalar da componente perpendicular com u. Um produto escalar diferente de zero indica que a decomposição tem um erro aritmético.
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
+A prática conecta as três seções: enunciar a relação, realizar o cálculo e interpretar o resultado. Um segundo método é uma verificação útil quando houver um disponível.

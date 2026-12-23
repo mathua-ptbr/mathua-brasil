@@ -1,10 +1,10 @@
 {
   "concept": "complex.basics.powers",
-  "setup": "The task is to compute \\([[base]]^{[[exponent]]}\\).",
+  "setup": "A tarefa é calcular \\([[base]]^{[[exponent]]}\\).",
   "steps": [
     {
       "fact": "base",
-      "say": "Write the base as \\([[base]]\\) and the exponent as [[exponent]]."
+      "say": "Escreva a base como \\([[base]]\\) e o expoente como [[exponent]]."
     },
     {
       "fact": "method",
@@ -12,8 +12,8 @@
     },
     {
       "fact": "value",
-      "say": "So the value is \\([[value]]\\)."
+      "say": "Portanto, o valor é \\([[value]]\\)."
     }
   ],
-  "answer": "So \\([[base]]^{[[exponent]]} = [[value]]\\)."
+  "answer": "Logo, \\([[base]]^{[[exponent]]} = [[value]]\\)."
 }

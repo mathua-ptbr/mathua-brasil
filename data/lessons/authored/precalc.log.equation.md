@@ -1,19 +1,19 @@
-# Solving logarithmic equations
+# Resolvendo equações logarítmicas
 
-## Undoing the logarithm
+## Desfazendo o logaritmo
 
-An equation \(\log_a x = k\) is solved by undoing the logarithm with its inverse, the exponential: \(x = a^k\). For \(\log_2 x = 5\) the solution is \(x = 32\).
+Uma equação \(\log_a x = k\) é resolvida desfazendo o logaritmo com sua inversa, a exponencial: \(x = a^k\). Para \(\log_2 x = 5\), a solução é \(x = 32\).
 
-The domain must be checked, since a logarithm is only defined for positive arguments, and the exponential step produces a positive number automatically.
+O domínio deve ser verificado, pois um logaritmo só está definido para argumentos positivos, e o passo exponencial produz automaticamente um número positivo.
 
-## Checking for extraneous solutions
+## Verificando soluções estranhas
 
-An equation that combines two logarithms into one, such as \(\log_a(\text{first}) = \log_a(\text{second})\), is solved by equating the arguments. That step can produce a value for which one of the original arguments is negative or zero, and such a value must be discarded rather than kept.
+Uma equação que combina dois logaritmos em um só, como \(\log_a(\text{primeiro}) = \log_a(\text{segundo})\), é resolvida igualando os argumentos. Esse passo pode produzir um valor para o qual um dos argumentos originais é negativo ou zero, e tal valor deve ser descartado em vez de mantido.
 
-This is the one place where solving a logarithmic equation differs from solving an exponential one: the algebraic step is safe, but the domain is not preserved by it.
+Este é o único ponto em que resolver uma equação logarítmica difere de resolver uma exponencial: o passo algébrico é seguro, mas o domínio não é preservado por ele.
 
-## Equations with a sum of logarithms
+## Equações com uma soma de logaritmos
 
-A sum of logarithms becomes the logarithm of a product, and a difference becomes a quotient. Rewriting first is what makes the equation one logarithm on each side, after which the arguments can be equated and the domain checked.
+Uma soma de logaritmos se torna o logaritmo de um produto, e uma diferença se torna um quociente. Reescrever primeiro é o que faz a equação ter um logaritmo em cada lado, depois do que os argumentos podem ser igualados e o domínio verificado.
 
-For \(\log_2 x + \log_2(x - 2) = 3\), the product form gives \(x(x-2) = 8\), whose solutions are 4 and -2, and the negative one is discarded because the original logarithm required \(x > 2\).
+Para \(\log_2 x + \log_2(x - 2) = 3\), a forma de produto dá \(x(x-2) = 8\), cujas soluções são 4 e -2, e a negativa é descartada porque o logaritmo original exigia \(x > 2\).

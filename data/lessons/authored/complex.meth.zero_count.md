@@ -1,21 +1,21 @@
-# Counting zeros
+# Contagem de zeros
 
-The argument principle counts zeros minus poles as the change in argument divided by 2π.
+O princípio do argumento conta zeros menos polos como a variação do argumento dividida por 2π.
 
-## Principle
+## Princípio
 
-For a meromorphic function, the winding of its image equals the number of zeros minus the number of poles inside the contour.
+Para uma função meromorfa, o número de voltas de sua imagem é igual ao número de zeros menos o número de polos dentro do contorno.
 
-## Polynomials
+## Polinômios
 
-A polynomial has no poles, so the count reduces to its zeros, and outside the roots the count is zero.
+Um polinômio não tem polos, então a contagem se reduz aos seus zeros, e fora das raízes a contagem é zero.
 
-## Entire functions
+## Funções inteiras
 
-An entire function with no zeros gives a zero count for every contour, as \(e^{z}\) does.
+Uma função inteira sem zeros dá contagem zero para todo contorno, como \(e^{z}\) faz.
 
-To check your understanding, count zeros, use the degree and test for zeros.
+Para verificar seu entendimento, conte zeros, use o grau e teste para zeros.
 
-The argument principle converts an analytic count into a geometric winding.
+O princípio do argumento converte uma contagem analítica em um número de voltas geométrico.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

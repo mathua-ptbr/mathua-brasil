@@ -1,21 +1,21 @@
-# Partial fractions
+# Frações parciais
 
-Distinct linear factors give constant numerators, and the coefficients are residues.
+Fatores lineares distintos dão numeradores constantes, e os coeficientes são resíduos.
 
-## Form
+## Forma
 
-A proper rational function with distinct poles splits as \(\sum A_{k}/(z-c_{k})\) with constant numerators.
+Uma função racional própria com polos distintos se decompõe como \(\sum A_{k}/(z-c_{k})\) com numeradores constantes.
 
-## Coefficients
+## Coeficientes
 
-Multiplying by \(z-c_{k}\) and setting \(z=c_{k}\) returns \(A_{k}\), the residue at that pole.
+Multiplicando por \(z-c_{k}\) e fazendo \(z=c_{k}\), obtém-se \(A_{k}\), o resíduo nesse polo.
 
-## Sum
+## Soma
 
-The sum of the coefficients is the value the rational function would have at infinity, often zero.
+A soma dos coeficientes é o valor que a função racional teria no infinito, muitas vezes zero.
 
-To check your understanding, write the sum, isolate one coefficient and add the coefficients.
+Para verificar seu entendimento, escreva a soma, isole um coeficiente e some os coeficientes.
 
-Partial fractions and residues are the same decomposition viewed twice.
+Frações parciais e resíduos são a mesma decomposição vista duas vezes.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

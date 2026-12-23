@@ -1,26 +1,25 @@
-# The Maximum Modulus Principle
+# O Princípio do Módulo Máximo
 
-## The maximum principle
+## O princípio do máximo
 
-The maximum modulus principle says that a nonconstant analytic function on a domain cannot attain a maximum modulus at an interior point. If the modulus has a local maximum inside the domain, the function must be constant on that domain. The maximum can occur on the boundary, and for a bounded domain it often does.
+O princípio do módulo máximo diz que uma função analítica não constante em um domínio não pode atingir um módulo máximo em um ponto interior. Se o módulo tem um máximo local dentro do domínio, a função deve ser constante nesse domínio. O máximo pode ocorrer na fronteira e, para um domínio limitado, frequentemente ocorre.
 
-The principle follows from the open mapping property or from Cauchy's integral formula. If the modulus were maximal at an interior point, averaging over a small circle would force every value on the circle to have the same modulus, and then the function would be constant nearby. Connectedness extends the conclusion to the whole domain.
+O princípio decorre da propriedade de aplicação aberta ou da fórmula integral de Cauchy. Se o módulo fosse máximo em um ponto interior, a média sobre um pequeno círculo forçaria todo valor no círculo a ter o mesmo módulo, e então a função seria constante nas proximidades. A conexidade estende a conclusão para todo o domínio.
 
-For a continuous function on a closed bounded domain that is analytic inside, the maximum modulus is attained somewhere on the boundary. This turns a two-dimensional optimization problem into a one-dimensional one. The minimum modulus does not behave the same way, because zeros can occur inside.
+Para uma função contínua em um domínio fechado e limitado que é analítica no interior, o módulo máximo é atingido em algum ponto da fronteira. Isso transforma um problema de otimização bidimensional em um unidimensional. O módulo mínimo não se comporta da mesma maneira, porque zeros podem ocorrer no interior.
 
-## The minimum principle
+## O princípio do mínimo
 
-If an analytic function is nonzero on a domain, then its reciprocal is analytic, so the maximum principle applied to the reciprocal gives a minimum principle for the original function. A nonzero analytic function cannot attain a positive minimum modulus at an interior point unless it is constant.
+Se uma função analítica é não nula em um domínio, então seu inverso é analítico, de modo que o princípio do máximo aplicado ao inverso fornece um princípio do mínimo para a função original. Uma função analítica não nula não pode atingir um módulo mínimo positivo em um ponto interior, a menos que seja constante.
 
-Zeros are the exception. The modulus is zero at a zero, which is certainly a minimum, but the function is not constant. The correct statement therefore excludes zeros or treats them separately. On a closed bounded domain, the minimum modulus is either zero at an interior zero or attained on the boundary.
+Os zeros são a exceção. O módulo é zero em um zero, o que certamente é um mínimo, mas a função não é constante. O enunciado correto, portanto, exclui os zeros ou os trata separadamente. Em um domínio fechado e limitado, o módulo mínimo ou é zero em um zero interior ou é atingido na fronteira.
 
-These two principles are useful for bounding solutions of equations. If a function is known on the boundary of a disc, the maximum principle bounds it inside. If it has no zeros, the minimum principle gives a lower bound as well. Together they sandwich the modulus between boundary data.
+Esses dois princípios são úteis para limitar soluções de equações. Se uma função é conhecida na fronteira de um disco, o princípio do máximo a limita no interior. Se ela não tem zeros, o princípio do mínimo fornece também uma cota inferior. Juntos, eles encerram o módulo entre os dados de fronteira.
 
-## Applications
+## Aplicações
 
-The maximum modulus principle proves that a nonconstant polynomial must have a root. If a polynomial had no root, its reciprocal would be entire and bounded, since the polynomial tends to infinity at infinity. Liouville's theorem would then force the reciprocal to be constant, which is impossible for a nonconstant polynomial.
+O princípio do módulo máximo prova que um polinômio não constante deve ter uma raiz. Se um polinômio não tivesse raiz, seu inverso seria inteiro e limitado, já que o polinômio tende ao infinito no infinito. O teorema de Liouville forçaria então o inverso a ser constante, o que é impossível para um polinômio não constante.
 
-The principle also gives uniqueness for boundary value problems. If two analytic functions have the same boundary values on a domain, their difference is analytic and has zero boundary values, so its maximum modulus is zero and the functions agree. This is a prototype for elliptic uniqueness theorems in analysis.
+O princípio também fornece unicidade para problemas de valor de fronteira. Se duas funções analíticas têm os mesmos valores de fronteira em um domínio, sua diferença é analítica e tem valores de fronteira nulos, de modo que seu módulo máximo é zero e as funções coincidem. Este é um protótipo para teoremas de unicidade elípticos em análise.
 
-Numerically, the principle warns against searching for a maximum modulus in the interior. Evaluate on the boundary, or use the structure of the function to identify candidate boundary points. For a disc, parametrize the boundary circle and reduce the problem to a trigonometric optimization, which is often simpler than a two-variable search.
-
+Numericamente, o princípio adverte contra procurar um módulo máximo no interior. Calcule na fronteira, ou use a estrutura da função para identificar pontos candidatos na fronteira. Para um disco, parametrize a circunferência de fronteira e reduza o problema a uma otimização trigonométrica, que costuma ser mais simples do que uma busca em duas variáveis.

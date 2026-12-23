@@ -1,174 +1,174 @@
-# Vectors
+# Vetores
 
 
-## Geometric representation
+## Representação geométrica
 
-A vector is a quantity characterised by both a magnitude and a direction, in contrast to a scalar, which is described by magnitude alone. This distinction arises naturally in geometry and physics, where quantities such as displacement, velocity, and force require directional information that a single real number cannot encode.
+Um vetor é uma grandeza caracterizada tanto por um módulo quanto por uma direção, em contraste com um escalar, que é descrito apenas pelo módulo. Essa distinção surge naturalmente na geometria e na física, onde grandezas como deslocamento, velocidade e força exigem informação direcional que um único número real não consegue codificar.
 
-The formal treatment developed here is algebraic and applies to vectors in the Euclidean spaces \(\mathbb{R}^2\) and \(\mathbb{R}^3\), which are sufficient for most basic applications in calculus, geometry, and mechanics. A vector in the plane or in three-dimensional space is represented as a directed line segment, that is, a segment with a specified initial point and a terminal point. The direction of the segment indicates the orientation of the vector, and its length represents the magnitude.
+O tratamento formal desenvolvido aqui é algébrico e se aplica a vetores nos espaços euclidianos \(\mathbb{R}^2\) e \(\mathbb{R}^3\), que são suficientes para a maioria das aplicações básicas em cálculo, geometria e mecânica. Um vetor no plano ou no espaço tridimensional é representado como um segmento de reta orientado, isto é, um segmento com um ponto inicial e um ponto terminal especificados. A direção do segmento indica a orientação do vetor, e seu comprimento representa o módulo.
 
-Two directed segments that have the same length and the same direction are considered to represent the same vector, regardless of their position in space. This equivalence is the basis for the notion of a free vector, which is entirely characterised by its direction and magnitude, independently of where it is drawn.
+Dois segmentos orientados que têm o mesmo comprimento e a mesma direção são considerados como representando o mesmo vetor, independentemente de sua posição no espaço. Essa equivalência é a base da noção de vetor livre, que é inteiramente caracterizado por sua direção e seu módulo, independentemente de onde é desenhado.
 
-It is standard to denote vectors using boldface letters such as \(\mathbf{v}\), or alternatively with an arrow notation \(\vec{v}\). The zero vector, denoted \(\mathbf{0}\), has zero magnitude and no defined direction; it plays the role of the additive identity in vector arithmetic.
+É padrão denotar vetores usando letras em negrito, como \(\mathbf{v}\), ou alternativamente com a notação de seta \(\vec{v}\). O vetor nulo, denotado por \(\mathbf{0}\), tem módulo zero e nenhuma direção definida; ele desempenha o papel de elemento neutro aditivo na aritmética vetorial.
 
 ![Vector arrow in plane](svg/vector-arrow.svg)
 
-## Components and coordinate representation
+## Componentes e representação em coordenadas
 
-In a Cartesian coordinate system, every vector in \(\mathbb{R}^n\) can be expressed in terms of its components along the coordinate axes. A vector \(\mathbf{v}\) in \(\mathbb{R}^2\) is written as an ordered pair:
+Em um sistema de coordenadas cartesianas, todo vetor em \(\mathbb{R}^n\) pode ser expresso em termos de suas componentes ao longo dos eixos coordenados. Um vetor \(\mathbf{v}\) em \(\mathbb{R}^2\) é escrito como um par ordenado:
 
-\[\mathbf{v} = (v_1,\\, v_2) \in \mathbb{R}^2\]
+\[\mathbf{v} = (v_1,\ v_2) \in \mathbb{R}^2\]
 
-A vector in \(\mathbb{R}^3\) is written as an ordered triple.
+Um vetor em \(\mathbb{R}^3\) é escrito como uma tripla ordenada.
 
-\[ \mathbf{v} = (v_1,\\, v_2,\\, v_3) \in \mathbb{R}^3\]
+\[ \mathbf{v} = (v_1,\ v_2,\ v_3) \in \mathbb{R}^3\]
 
-The real numbers \(v_1, v_2, v_3\) are called the components of \(\mathbf{v}\) with respect to the chosen coordinate system. The standard basis vectors in \(\mathbb{R}^3\) are defined as follows.
-
-\[
-\mathbf{i} = (1,\\,0,\\,0) \qquad \mathbf{j} = (0,\\,1,\\,0) \qquad \mathbf{k} = (0,\\,0,\\,1)
-\]
-
-Every vector in \(\mathbb{R}^3\) can be expressed as a linear combination of these basis vectors.
+Os números reais \(v_1, v_2, v_3\) são chamados de componentes de \(\mathbf{v}\) em relação ao sistema de coordenadas escolhido. Os vetores da base canônica em \(\mathbb{R}^3\) são definidos como segue.
 
 \[
-\mathbf{v} = v_1\\,\mathbf{i} + v_2\\,\mathbf{j} + v_3\\,\mathbf{k}
+\mathbf{i} = (1,\ 0,\ 0) \qquad \mathbf{j} = (0,\ 1,\ 0) \qquad \mathbf{k} = (0,\ 0,\ 1)
 \]
-In this expression, each scalar coefficient selects the contribution of the corresponding basis vector: \(v_1\) scales \(\mathbf{i}\) along the \(x\)-axis, \(v_2\) scales \(\mathbf{j}\) along the \(y\)-axis, and \(v_3\) scales \(\mathbf{k}\) along the \(z\)-axis. The sum of these three scaled basis vectors reconstructs \(\mathbf{v}\) exactly. For example, the vector \((3, -1, 2)\) is written as \(3\\,\mathbf{i} - \mathbf{j} + 2\\,\mathbf{k}\), meaning a displacement of three units in the \(x\)-direction, one unit in the negative \(y\)-direction, and two units in the \(z\)-direction. This representation makes explicit the decomposition of \(\mathbf{v}\) into contributions along each coordinate direction.
 
-## Vector operations
-
-The basic algebraic operations on vectors are addition, subtraction, and scalar multiplication. These operations are defined component-wise and admit clear geometric interpretations. Given two vectors \(\mathbf{u} = (u_1, u_2, u_3)\) and \(\mathbf{v} = (v_1, v_2, v_3)\) in \(\mathbb{R}^3\), their sum is defined as follows.
+Todo vetor em \(\mathbb{R}^3\) pode ser expresso como uma combinação linear desses vetores da base.
 
 \[
-\mathbf{u} + \mathbf{v} = (u_1+v_1,\\; u_2+v_2,\\; u_3+v_3)
+\mathbf{v} = v_1\,\mathbf{i} + v_2\,\mathbf{j} + v_3\,\mathbf{k}
 \]
+Nessa expressão, cada coeficiente escalar seleciona a contribuição do vetor da base correspondente: \(v_1\) escala \(\mathbf{i}\) ao longo do eixo \(x\), \(v_2\) escala \(\mathbf{j}\) ao longo do eixo \(y\), e \(v_3\) escala \(\mathbf{k}\) ao longo do eixo \(z\). A soma desses três vetores da base escalonados reconstrói \(\mathbf{v}\) exatamente. Por exemplo, o vetor \((3, -1, 2)\) é escrito como \(3\,\mathbf{i} - \mathbf{j} + 2\,\mathbf{k}\), significando um deslocamento de três unidades na direção \(x\), uma unidade na direção negativa de \(y\) e duas unidades na direção \(z\). Essa representação torna explícita a decomposição de \(\mathbf{v}\) em contribuições ao longo de cada direção coordenada.
 
-Geometrically, vector addition corresponds to placing the initial point of \(\mathbf{v}\) at the terminal point of \(\mathbf{u}\). The resulting vector connects the initial point of \(\mathbf{u}\) to the terminal point of \(\mathbf{v}\). This construction is known as the triangle rule.
+## Operações com vetores
 
-An equivalent formulation, the parallelogram rule, places both vectors at a common initial point and identifies their sum with the diagonal of the parallelogram they determine.
-
-Scalar multiplication by a real number \(\lambda \in \mathbb{R}\) scales each component uniformly.
+As operações algébricas básicas com vetores são a adição, a subtração e a multiplicação por escalar. Essas operações são definidas componente a componente e admitem interpretações geométricas claras. Dados dois vetores \(\mathbf{u} = (u_1, u_2, u_3)\) e \(\mathbf{v} = (v_1, v_2, v_3)\) em \(\mathbb{R}^3\), sua soma é definida como segue.
 
 \[
-\lambda\\,\mathbf{v} = (\lambda v_1,\\; \lambda v_2,\\; \lambda v_3)
+\mathbf{u} + \mathbf{v} = (u_1+v_1,\; u_2+v_2,\; u_3+v_3)
 \]
 
-When \(\lambda > 0\), the resulting vector has the same direction as \(\mathbf{v}\) and magnitude scaled by \(\lambda\). When \(\lambda < 0\), the direction is reversed. When \(\lambda = 0\), the result is the zero vector. Subtraction is defined by combining the two preceding operations: \(\mathbf{u} - \mathbf{v} = \mathbf{u} + (-1)\mathbf{v}\), which yields \((u_1-v_1,\\, u_2-v_2,\\, u_3-v_3)\).
+Geometricamente, a adição de vetores corresponde a colocar o ponto inicial de \(\mathbf{v}\) no ponto terminal de \(\mathbf{u}\). O vetor resultante conecta o ponto inicial de \(\mathbf{u}\) ao ponto terminal de \(\mathbf{v}\). Essa construção é conhecida como regra do triângulo.
 
-## Algebraic properties
+Uma formulação equivalente, a regra do paralelogramo, coloca ambos os vetores em um ponto inicial comum e identifica sua soma com a diagonal do paralelogramo que eles determinam.
 
-The operations of vector addition and scalar multiplication satisfy a set of fundamental properties that hold for all vectors \(\mathbf{u}, \mathbf{v}, \mathbf{w} \in \mathbb{R}^n\) and all scalars \(\lambda, \mu \in \mathbb{R}\).
-
-+ Addition is commutative, meaning that \(\mathbf{u} + \mathbf{v} = \mathbf{v} + \mathbf{u}\), and associative, so that \((\mathbf{u} + \mathbf{v}) + \mathbf{w} = \mathbf{u} + (\mathbf{v} + \mathbf{w}).\)
-
-+ The zero vector \(\mathbf{0}\) acts as the additive identity, satisfying \(\mathbf{v} + \mathbf{0} = \mathbf{v}\) for every \(\mathbf{v}\), and each vector \(\mathbf{v}\) has an additive inverse \(-\mathbf{v} = (-1)\mathbf{v}\) such that \(\mathbf{v} + (-\mathbf{v}) = \mathbf{0}.\)
-
-+ Scalar multiplication distributes over vector addition according to \(\lambda(\mathbf{u} + \mathbf{v}) = \lambda\mathbf{u} + \lambda\mathbf{v}\), and over scalar addition according to \((\lambda + \mu)\mathbf{v} = \lambda\mathbf{v} + \mu\mathbf{v}\). Scalar multiplication is compatible with scalar product: \((\lambda\mu)\mathbf{v} = \lambda(\mu\mathbf{v})\), and the scalar 1 acts as the multiplicative identity, with \(1 \cdot \mathbf{v} = \mathbf{v}.\)
-
-> These properties are not incidental: together they constitute the defining axioms of a vector space. The set \(\mathbb{R}^n\) equipped with these two operations forms a vector space over the field \(\mathbb{R}\), a structure that will be examined in greater generality in the entry on vector spaces.
-
-## Norm of a vector
-
-The norm, or magnitude, of a vector \(\mathbf{v} = (v_1, v_2, v_3)\) is a non-negative real number that measures its length. It is defined by the following expression:
+A multiplicação por escalar por um número real \(\lambda \in \mathbb{R}\) escala cada componente uniformemente.
 
 \[
-\\|\mathbf{v}\\| = \sqrt{v_1^2 + v_2^2 + v_3^2}
+\lambda\,\mathbf{v} = (\lambda v_1,\; \lambda v_2,\; \lambda v_3)
 \]
 
-This formula is a direct consequence of the Pythagorean theorem applied iteratively along the coordinate axes. In \(\mathbb{R}^2\), the analogous formula is:
+Quando \(\lambda > 0\), o vetor resultante tem a mesma direção de \(\mathbf{v}\) e módulo escalonado por \(\lambda\). Quando \(\lambda < 0\), a direção é invertida. Quando \(\lambda = 0\), o resultado é o vetor nulo. A subtração é definida combinando as duas operações anteriores: \(\mathbf{u} - \mathbf{v} = \mathbf{u} + (-1)\mathbf{v}\), o que resulta em \((u_1-v_1,\ u_2-v_2,\ u_3-v_3)\).
 
-\[\\|\mathbf{v}\\| = \sqrt{v_1^2 + v_2^2}\]
+## Propriedades algébricas
 
-As an example, consider the vector \(\mathbf{v} = (2, -3, 6)\) in \(\mathbb{R}^3\). Its norm is computed by summing the squares of its components and taking the square root:
+As operações de adição de vetores e multiplicação por escalar satisfazem um conjunto de propriedades fundamentais que valem para todos os vetores \(\mathbf{u}, \mathbf{v}, \mathbf{w} \in \mathbb{R}^n\) e todos os escalares \(\lambda, \mu \in \mathbb{R}\).
+
++ A adição é comutativa, ou seja, \(\mathbf{u} + \mathbf{v} = \mathbf{v} + \mathbf{u}\), e associativa, de modo que \((\mathbf{u} + \mathbf{v}) + \mathbf{w} = \mathbf{u} + (\mathbf{v} + \mathbf{w}).\)
+
++ O vetor nulo \(\mathbf{0}\) atua como elemento neutro aditivo, satisfazendo \(\mathbf{v} + \mathbf{0} = \mathbf{v}\) para todo \(\mathbf{v}\), e cada vetor \(\mathbf{v}\) tem um inverso aditivo \(-\mathbf{v} = (-1)\mathbf{v}\) tal que \(\mathbf{v} + (-\mathbf{v}) = \mathbf{0}.\)
+
++ A multiplicação por escalar distribui-se sobre a adição de vetores de acordo com \(\lambda(\mathbf{u} + \mathbf{v}) = \lambda\mathbf{u} + \lambda\mathbf{v}\), e sobre a adição de escalares de acordo com \((\lambda + \mu)\mathbf{v} = \lambda\mathbf{v} + \mu\mathbf{v}\). A multiplicação por escalar é compatível com o produto de escalares: \((\lambda\mu)\mathbf{v} = \lambda(\mu\mathbf{v})\), e o escalar 1 atua como elemento neutro multiplicativo, com \(1 \cdot \mathbf{v} = \mathbf{v}.\)
+
+> Essas propriedades não são incidentais: juntas, elas constituem os axiomas que definem um espaço vetorial. O conjunto \(\mathbb{R}^n\) equipado com essas duas operações forma um espaço vetorial sobre o corpo \(\mathbb{R}\), uma estrutura que será examinada com maior generalidade no verbete sobre espaços vetoriais.
+
+## Norma de um vetor
+
+A norma, ou módulo, de um vetor \(\mathbf{v} = (v_1, v_2, v_3)\) é um número real não negativo que mede seu comprimento. Ela é definida pela seguinte expressão:
+
+\[
+\|\mathbf{v}\| = \sqrt{v_1^2 + v_2^2 + v_3^2}
+\]
+
+Essa fórmula é uma consequência direta do teorema de Pitágoras aplicado iterativamente ao longo dos eixos coordenados. Em \(\mathbb{R}^2\), a fórmula análoga é:
+
+\[\|\mathbf{v}\| = \sqrt{v_1^2 + v_2^2}\]
+
+Como exemplo, considere o vetor \(\mathbf{v} = (2, -3, 6)\) em \(\mathbb{R}^3\). Sua norma é calculada somando os quadrados de suas componentes e extraindo a raiz quadrada:
 
 \[
 \begin{align}
-\\|\mathbf{v}\\| &= \sqrt{2^2+(-3)^2+6^2} \\\\[6pt]
-               &= \sqrt{4+9+36} \\\\[6pt]
-               &= \sqrt{49} \\\\[6pt]
+\|\mathbf{v}\| &= \sqrt{2^2+(-3)^2+6^2} \\[6pt]
+               &= \sqrt{4+9+36} \\[6pt]
+               &= \sqrt{49} \\[6pt]
                &= 7
 \end{align}
 \]
 
-Each term under the radical corresponds to the squared contribution of one coordinate direction, and the result confirms that \(\mathbf{v}\) has length 7. A vector whose norm is equal to one is called a unit vector. Given any non-zero vector \(\mathbf{v}\), it is always possible to construct a unit vector pointing in the same direction by dividing \(\mathbf{v}\) by its norm. This operation is called normalisation.
+Cada termo sob o radical corresponde à contribuição quadrática de uma direção coordenada, e o resultado confirma que \(\mathbf{v}\) tem comprimento 7. Um vetor cuja norma é igual a um é chamado de vetor unitário. Dado qualquer vetor não nulo \(\mathbf{v}\), é sempre possível construir um vetor unitário apontando na mesma direção dividindo \(\mathbf{v}\) por sua norma. Essa operação é chamada de normalização.
 
 \[
-\hat{\mathbf{v}} = \frac{\mathbf{v}}{\\|\mathbf{v}\\|}
+\hat{\mathbf{v}} = \frac{\mathbf{v}}{\|\mathbf{v}\|}
 \]
 
-The resulting vector \(\hat{\mathbf{v}}\) satisfies \(\\|\hat{\mathbf{v}}\\| = 1\) by construction.
+O vetor resultante \(\hat{\mathbf{v}}\) satisfaz \(\|\hat{\mathbf{v}}\| = 1\) por construção.
 
-## Dot product
+## Produto escalar
 
-The dot product, also called the scalar product or inner product, is a binary operation that takes two vectors and returns a real number. For \(\mathbf{u}, \mathbf{v} \in \mathbb{R}^n\), it is defined algebraically as the sum of the products of corresponding components.
+O produto escalar, também chamado de produto interno, é uma operação binária que toma dois vetores e retorna um número real. Para \(\mathbf{u}, \mathbf{v} \in \mathbb{R}^n\), ele é definido algebricamente como a soma dos produtos das componentes correspondentes.
 
 \[
-\mathbf{u} \cdot \mathbf{v} = \sum_{i=1}^{n} u_i\\, v_i = u_1 v_1 + u_2 v_2 + \cdots + u_n v_n
+\mathbf{u} \cdot \mathbf{v} = \sum_{i=1}^{n} u_i\, v_i = u_1 v_1 + u_2 v_2 + \cdots + u_n v_n
 \]
 
-The dot product admits an equivalent geometric formulation in terms of the angle \(\theta\) between the two vectors.
+O produto escalar admite uma formulação geométrica equivalente em termos do ângulo \(\theta\) entre os dois vetores.
 
 \[
-\mathbf{u} \cdot \mathbf{v} = \\|\mathbf{u}\\| \\,\\|\mathbf{v}\\|\cos\theta
+\mathbf{u} \cdot \mathbf{v} = \|\mathbf{u}\| \,\|\mathbf{v}\|\cos\theta
 \]
 
-The factor \(\cos\theta\) connects the dot product to the cosine of the angle between the two vectors, and it is precisely this relationship that makes the dot product a powerful tool for measuring alignment and orthogonality. When \(\mathbf{u} \cdot \mathbf{v} = 0\) and neither vector is zero, it follows that \(\cos\theta = 0\), hence \(\theta = \pi/2\). Two vectors satisfying this condition are said to be orthogonal. Conversely, when the vectors are parallel, \(\theta = 0\) or \(\theta = \pi\), and the dot product equals \(\pm\\|\mathbf{u}\\|\,\\|\mathbf{v}\\|\). The dot product also provides a direct expression for the norm: \(\|\mathbf{v}\|^2 = \mathbf{v} \cdot \mathbf{v}\). As an application, consider \(\mathbf{u} = (1, 2, -1)\) and \(\mathbf{v} = (3, 0, 3)\). The dot product is computed as follows.
+O fator \(\cos\theta\) conecta o produto escalar ao cosseno do ângulo entre os dois vetores, e é precisamente essa relação que torna o produto escalar uma ferramenta poderosa para medir alinhamento e ortogonalidade. Quando \(\mathbf{u} \cdot \mathbf{v} = 0\) e nenhum dos vetores é nulo, segue que \(\cos\theta = 0\), logo \(\theta = \pi/2\). Dois vetores que satisfazem essa condição são ditos ortogonais. Reciprocamente, quando os vetores são paralelos, \(\theta = 0\) ou \(\theta = \pi\), e o produto escalar é igual a \(\pm\|\mathbf{u}\|\,\|\mathbf{v}\|\). O produto escalar também fornece uma expressão direta para a norma: \(\|\mathbf{v}\|^2 = \mathbf{v} \cdot \mathbf{v}\). Como aplicação, considere \(\mathbf{u} = (1, 2, -1)\) e \(\mathbf{v} = (3, 0, 3)\). O produto escalar é calculado como segue.
 
 \[
 \begin{align}
-\mathbf{u} \cdot \mathbf{v} &= (1)(3)+(2)(0)+(-1)(3) \\\\[6pt]
-                             &= 3+0-3 \\\\[6pt]
+\mathbf{u} \cdot \mathbf{v} &= (1)(3)+(2)(0)+(-1)(3) \\[6pt]
+                             &= 3+0-3 \\[6pt]
                              &= 0
 \end{align}
 \]
 
-Since the result is zero, the two vectors are orthogonal. This conclusion can be verified geometrically by observing that neither vector is a scalar multiple of the other and their components satisfy the orthogonality condition exactly.
+Como o resultado é zero, os dois vetores são ortogonais. Essa conclusão pode ser verificada geometricamente observando que nenhum dos vetores é um múltiplo escalar do outro e que suas componentes satisfazem exatamente a condição de ortogonalidade.
 
-## Cross product
+## Produto vetorial
 
-The cross product is an operation defined for vectors in \(\mathbb{R}^3\) that takes two vectors and returns a third vector. Unlike the dot product, the result is not a scalar but a vector, and for this reason the operation is also called the vector product. Given \(\mathbf{u} = (u_1, u_2, u_3)\) and \(\mathbf{v} = (v_1, v_2, v_3)\), their cross product is defined by the following formula, expressed as the determinant of a matrix.
+O produto vetorial é uma operação definida para vetores em \(\mathbb{R}^3\) que toma dois vetores e retorna um terceiro vetor. Diferentemente do produto escalar, o resultado não é um escalar, mas um vetor, e por essa razão a operação também é chamada de produto vetorial. Dados \(\mathbf{u} = (u_1, u_2, u_3)\) e \(\mathbf{v} = (v_1, v_2, v_3)\), seu produto vetorial é definido pela seguinte fórmula, expressa como o determinante de uma matriz.
 
 \[
 \mathbf{u} \times \mathbf{v} =
 \begin{vmatrix}
-\mathbf{i} & \mathbf{j} & \mathbf{k} \\\\[6pt]
-u_1 & u_2 & u_3 \\\\[6pt]
+\mathbf{i} & \mathbf{j} & \mathbf{k} \\[6pt]
+u_1 & u_2 & u_3 \\[6pt]
 v_1 & v_2 & v_3
 \end{vmatrix}
 \]
 
-Expanding along the first row yields the explicit component form.
+Expandindo ao longo da primeira linha, obtém-se a forma explícita em componentes.
 
 \[
-\mathbf{u} \times \mathbf{v} = (u_2 v_3 - u_3 v_2,\\; u_3 v_1 - u_1 v_3,\\; u_1 v_2 - u_2 v_1)
+\mathbf{u} \times \mathbf{v} = (u_2 v_3 - u_3 v_2,\; u_3 v_1 - u_1 v_3,\; u_1 v_2 - u_2 v_1)
 \]
 
-The resulting vector is orthogonal to both \(\mathbf{u}\) and \(\mathbf{v}\), as can be verified by computing the dot products \((\mathbf{u} \times \mathbf{v}) \cdot \mathbf{u}\) and \((\mathbf{u} \times \mathbf{v}) \cdot \mathbf{v}\), both of which equal zero. The direction of \(\mathbf{u} \times \mathbf{v}\) is determined by the right-hand rule: if the fingers of the right hand curl from \(\mathbf{u}\) toward \(\mathbf{v}\), the thumb points in the direction of \(\mathbf{u} \times \mathbf{v}\). The magnitude of the cross product has a natural geometric interpretation:
+O vetor resultante é ortogonal tanto a \(\mathbf{u}\) quanto a \(\mathbf{v}\), como pode ser verificado calculando os produtos escalares \((\mathbf{u} \times \mathbf{v}) \cdot \mathbf{u}\) e \((\mathbf{u} \times \mathbf{v}) \cdot \mathbf{v}\), ambos iguais a zero. A direção de \(\mathbf{u} \times \mathbf{v}\) é determinada pela regra da mão direita: se os dedos da mão direita se curvam de \(\mathbf{u}\) em direção a \(\mathbf{v}\), o polegar aponta na direção de \(\mathbf{u} \times \mathbf{v}\). O módulo do produto vetorial tem uma interpretação geométrica natural:
 \[
-\\|\mathbf{u} \times \mathbf{v}\\| = \\|\mathbf{u}\\|\\,\\|\mathbf{v}\\|\sin\theta
+\|\mathbf{u} \times \mathbf{v}\| = \|\mathbf{u}\|\,\|\mathbf{v}\|\sin\theta
 \]
 
-This quantity equals the area of the parallelogram spanned by \(\mathbf{u}\) and \(\mathbf{v}\). In particular, \(\mathbf{u} \times \mathbf{v} = \mathbf{0}\) if and only if \(\sin\theta = 0\), that is, if and only if the vectors are parallel. The cross product is anti-commutative: \(\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})\), which reflects the reversal of orientation when the order of the operands is exchanged.
+Essa quantidade é igual à área do paralelogramo gerado por \(\mathbf{u}\) e \(\mathbf{v}\). Em particular, \(\mathbf{u} \times \mathbf{v} = \mathbf{0}\) se e somente se \(\sin\theta = 0\), isto é, se e somente se os vetores são paralelos. O produto vetorial é anticomutativo: \(\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})\), o que reflete a inversão de orientação quando a ordem dos operandos é trocada.
 
 
-As a concrete example, consider \(\mathbf{u} = (1, 2, 3)\) and \(\mathbf{v} = (4, 5, 6)\). Applying the component formula yields the following.
+Como exemplo concreto, considere \(\mathbf{u} = (1, 2, 3)\) e \(\mathbf{v} = (4, 5, 6)\). Aplicando a fórmula em componentes, obtém-se o seguinte.
 \[
 \begin{align}
-\mathbf{u} \times \mathbf{v} &= (u_2v_3-u_3v_2,\\; u_3v_1-u_1v_3,\\; u_1v_2-u_2v_1) \\\\[6pt]
-&= (2\cdot6-3\cdot5,\\; 3\cdot4-1\cdot6,\\; 1\cdot5-2\cdot4) \\\\[6pt]
-&= (12-15,\\; 12-6,\\; 5-8) \\\\[6pt]
-&= (-3,\\; 6,\\; -3)
+\mathbf{u} \times \mathbf{v} &= (u_2v_3-u_3v_2,\; u_3v_1-u_1v_3,\; u_1v_2-u_2v_1) \\[6pt]
+&= (2\cdot6-3\cdot5,\; 3\cdot4-1\cdot6,\; 1\cdot5-2\cdot4) \\[6pt]
+&= (12-15,\; 12-6,\; 5-8) \\[6pt]
+&= (-3,\; 6,\; -3)
 \end{align}
 \]
-One can verify that the result is orthogonal to both \(\mathbf{u}\) and \(\mathbf{v}\) by computing the two dot products. For the first:
+Pode-se verificar que o resultado é ortogonal tanto a \(\mathbf{u}\) quanto a \(\mathbf{v}\) calculando os dois produtos escalares. Para o primeiro:
 \[
-(-3,\\;6,\\;-3)\cdot(1,\\;2,\\;3) = - 3 + 12 - 9 = 0
+(-3,\;6,\;-3)\cdot(1,\;2,\;3) = - 3 + 12 - 9 = 0
 \]
-and for the second:
+e para o segundo:
 
 \[
-(-3,\\;6,\\;-3)\cdot(4,\\;5,\\;6) = - 12 + 30 - 18 = 0
+(-3,\;6,\;-3)\cdot(4,\;5,\;6) = - 12 + 30 - 18 = 0
 \]
 
-Both results are zero, confirming that \(\mathbf{u} \times \mathbf{v}\) is perpendicular to both factors.
+Ambos os resultados são zero, confirmando que \(\mathbf{u} \times \mathbf{v}\) é perpendicular a ambos os fatores.

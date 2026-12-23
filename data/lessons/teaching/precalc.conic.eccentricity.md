@@ -1,25 +1,25 @@
-# Eccentricity of a Conic
+# Excentricidade de uma Cônica
 
-## A measure of shape
+## Uma medida de forma
 
-Eccentricity describes how far a conic departs from a circle.
-A circle has eccentricity zero.
-The value is the same for every point on the curve.
+A excentricidade descreve o quanto uma cônica se afasta de um círculo.
+Um círculo tem excentricidade zero.
+O valor é o mesmo para todo ponto da curva.
 
-Eccentricity compares the distance to the focus with the distance to the directrix. A small value keeps the curve close to circular, while a value near one stretches it into a long ellipse.
+A excentricidade compara a distância ao foco com a distância à diretriz. Um valor pequeno mantém a curva próxima de um círculo, enquanto um valor próximo de um a estica em uma elipse alongada.
 
-## Ellipses and hyperbolas
+## Elipses e hipérboles
 
-For an ellipse e = c / a with c^2 = a^2 - b^2.
-For a hyperbola e = c / a with c^2 = a^2 + b^2.
-An ellipse has e between zero and one, and a hyperbola has e above one.
+Para uma elipse, e = c / a com c^2 = a^2 - b^2.
+Para uma hipérbole, e = c / a com c^2 = a^2 + b^2.
+Uma elipse tem e entre zero e um, e uma hipérbole tem e maior que um.
 
-For an ellipse the foci lie inside the curve, so c is smaller than a. For a hyperbola the foci lie outside the branches, so c is larger than a. The two formulas for c differ by a single sign.
+Para uma elipse, os focos ficam dentro da curva, então c é menor que a. Para uma hipérbole, os focos ficam fora dos ramos, então c é maior que a. As duas fórmulas para c diferem por um único sinal.
 
-## The parabola case
+## O caso da parábola
 
-A parabola has eccentricity exactly one.
-Every point on a parabola is equally far from the focus and the directrix.
-The eccentricity therefore distinguishes all three conic types.
+Uma parábola tem excentricidade exatamente igual a um.
+Todo ponto de uma parábola está igualmente distante do foco e da diretriz.
+A excentricidade, portanto, distingue os três tipos de cônicas.
 
-The parabola is the boundary case because its focus and directrix are equally distant at every point. That equality is exactly the statement e = 1. Classifying a conic by eccentricity therefore rests on one definition rather than on three separate rules.
+A parábola é o caso limite porque seu foco e sua diretriz estão igualmente distantes em todo ponto. Essa igualdade é exatamente a afirmação e = 1. Classificar uma cônica pela excentricidade, portanto, baseia-se em uma única definição, e não em três regras separadas.

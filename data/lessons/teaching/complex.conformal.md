@@ -1,30 +1,30 @@
-# Conformal Mappings
+# Transformações Conformes
 
-**Conformal:** An analytic $f$ with $f'(z_0) \ne 0$ preserves angles and orientation at $z_0$. Where the derivative vanishes the map folds angles instead; Mobius transformations are conformal everywhere on the sphere.
+**Conforme:** Uma função analítica $f$ com $f'(z_0) \ne 0$ preserva ângulos e orientação em $z_0$. Onde a derivada se anula, a transformação dobra os ângulos; as transformações de Möbius são conformes em toda a esfera.
 
-## Worked: e to the z is conformal everywhere
+## Resolvido: e elevado a z é conforme em toda parte
 
-Check $f(z)=e^z$:
-1. Differentiate: $f'(z)=e^z$.
-2. Test for zeros: $|e^z|=e^x > 0$ for every $z$, so $f'$ never vanishes.
-3. Conclude $f$ is conformal at every point: vertical lines go to circles and horizontal lines to rays, meeting at the same angles.
+Verifique $f(z)=e^z$:
+1. Derive: $f'(z)=e^z$.
+2. Teste os zeros: $|e^z|=e^x > 0$ para todo $z$, então $f'$ nunca se anula.
+3. Conclua que $f$ é conforme em todo ponto: retas verticais viram círculos e retas horizontais viram semirretas, encontrando-se nos mesmos ângulos.
 
-So nonzero derivative is the whole test: analytic plus $f' \ne 0$ preserves the angles between curves.
+Portanto, derivada não nula é todo o teste: analítica mais $f' \ne 0$ preserva os ângulos entre curvas.
 
-## Worked: z squared doubles angles at zero
+## Resolvido: z ao quadrado dobra os ângulos na origem
 
-Track two rays under $w=z^2$ at the origin:
-1. Take rays at angles $\theta$ and $\theta+\phi$ leaving 0.
-2. Square: their images leave 0 at angles $2\theta$ and $2\theta+2\phi$.
-3. Compare: the opening angle $\phi$ becomes $2\phi$.
+Acompanhe duas semirretas sob $w=z^2$ na origem:
+1. Tome semirretas com ângulos $\theta$ e $\theta+\phi$ partindo de 0.
+2. Eleve ao quadrado: suas imagens partem de 0 com ângulos $2\theta$ e $2\theta+2\phi$.
+3. Compare: o ângulo de abertura $\phi$ torna-se $2\phi$.
 
-So $w=z^2$ is not conformal at 0 where $w'=0$: critical points multiply angles by the vanishing order, and conformality holds only away from them.
+Assim, $w=z^2$ não é conforme em 0, onde $w'=0$: os pontos críticos multiplicam os ângulos pela ordem de anulamento, e a conformidade vale apenas longe deles.
 
-## Worked: Mobius maps are conformal on the sphere
+## Resolvido: transformações de Möbius são conformes na esfera
 
-Check $w=(az+b)/(cz+d)$ with $ad-bc \ne 0$:
-1. Differentiate by the quotient rule: $w'=(ad-bc)/(cz+d)^2$.
-2. Test for zeros: the numerator $ad-bc$ is a nonzero constant, so $w'$ never vanishes.
-3. Conclude conformality at every point, including $\infty$ after the chart change.
+Verifique $w=(az+b)/(cz+d)$ com $ad-bc \ne 0$:
+1. Derive pela regra do quociente: $w'=(ad-bc)/(cz+d)^2$.
+2. Teste os zeros: o numerador $ad-bc$ é uma constante não nula, então $w'$ nunca se anula.
+3. Conclua a conformidade em todo ponto, incluindo $\infty$ após a mudança de carta.
 
-So every Mobius transformation is a conformal automorphism of the sphere; they are exactly the bijective conformal self-maps.
+Portanto, toda transformação de Möbius é um automorfismo conforme da esfera; elas são exatamente as aplicações conformes bijetoras de si mesma.

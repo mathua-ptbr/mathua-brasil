@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rounding down and rounding up",
-    "section": "Rounding down and rounding up",
+    "label": "Arredondar para baixo e arredondar para cima",
+    "section": "Arredondar para baixo e arredondar para cima",
     "subgoals": [
-      "Evaluate the floor of a positive decimal",
-      "Evaluate the ceiling of a negative decimal",
-      "Pin down both values at an integer input"
+      "Calcular a função piso de um decimal positivo",
+      "Calcular a função teto de um decimal negativo",
+      "Determinar ambos os valores em uma entrada inteira"
     ]
   },
   {
-    "label": "Comparing a floor or a ceiling with an integer",
-    "section": "Comparing a floor or a ceiling with an integer",
+    "label": "Comparar uma função piso ou teto com um número inteiro",
+    "section": "Comparar um piso ou um teto com um número inteiro",
     "subgoals": [
-      "Split the comparison into cases n <= x < n+1",
-      "Solve floor(x) = 3 as a half-open interval",
-      "Solve ceiling(x) = -1 as a half-open interval"
+      "Dividir a comparação em casos n <= x < n+1",
+      "Resolver floor(x) = 3 como um intervalo semiaberto",
+      "Resolver ceiling(x) = -1 como um intervalo semiaberto"
     ]
   },
   {
-    "label": "Division with remainder",
-    "section": "Division with remainder",
+    "label": "Divisão com resto",
+    "section": "Divisão com resto",
     "subgoals": [
-      "Compute the quotient as floor(a/b)",
-      "Read the remainder off a - bq",
-      "Check the remainder lies in [0, b)"
+      "Calcular o quociente como floor(a/b)",
+      "Obter o resto a partir de a - bq",
+      "Verificar que o resto está em [0, b)"
     ]
   }
 ]

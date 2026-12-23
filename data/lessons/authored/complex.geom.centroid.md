@@ -1,21 +1,21 @@
-# Centroids and averages
+# Centroides e médias
 
-The centroid of a triangle is the average of its vertices, and in complex notation that is a single arithmetic mean.
+O baricentro de um triângulo é a média de seus vértices e, em notação complexa, isso é uma única média aritmética.
 
-## Average
+## Média
 
-The centroid of vertices \(a,b,c\) is \((a+b+c)/3\).
+O baricentro dos vértices \(a,b,c\) é \((a+b+c)/3\).
 
-## Coordinates
+## Coordenadas
 
-The real and imaginary parts average separately, so the coordinates of the centroid are the coordinate averages.
+As partes real e imaginária têm médias separadas, então as coordenadas do baricentro são as médias das coordenadas.
 
-## Invariance
+## Invariância
 
-Affine maps send centroids to centroids, which is why the centroid is independent of the chosen origin.
+Transformações afins levam baricentros em baricentros, e é por isso que o baricentro independe da origem escolhida.
 
-To check your understanding, sum the vertices, average the real parts and apply an affine map.
+Para verificar seu entendimento, some os vértices, calcule a média das partes reais e aplique uma transformação afim.
 
-A centroid is an average, and complex addition performs the average coordinate by coordinate.
+Um baricentro é uma média, e a adição de números complexos realiza a média coordenada por coordenada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

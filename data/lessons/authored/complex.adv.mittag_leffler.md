@@ -1,17 +1,17 @@
-# The Mittag-Leffler theorem
+# O teorema de Mittag-Leffler
 
-The Mittag-Leffler theorem builds a meromorphic function from its prescribed principal parts at its poles.
+O teorema de Mittag-Leffler constrói uma função meromorfa a partir de suas partes principais prescritas em seus polos.
 
-## List the poles
+## Liste os polos
 
-The poles are isolated and have prescribed orders. Each pole has a principal part, a finite sum of negative powers. The theorem constructs a function with exactly those poles.
+Os polos são isolados e têm ordens prescritas. Cada polo tem uma parte principal, uma soma finita de potências negativas. O teorema constrói uma função com exatamente esses polos.
 
-## Find the principal parts
+## Encontre as partes principais
 
-The principal part is the negative-power part of the Laurent series at the pole. For cosecant at k pi the pole is simple. Its residue is minus one raised to k.
+A parte principal é a parte de potências negativas da série de Laurent no polo. Para a cossecante em k pi o polo é simples. Seu resíduo é menos um elevado a k.
 
-## Build the series
+## Construa a série
 
-The Mittag-Leffler expansion sums the principal parts plus convergence terms. The convergence terms are polynomials chosen to make the sum converge. The result is meromorphic with the prescribed poles.
+A expansão de Mittag-Leffler soma as partes principais mais os termos de convergência. Os termos de convergência são polinômios escolhidos para fazer a soma convergir. O resultado é meromorfo com os polos prescritos.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

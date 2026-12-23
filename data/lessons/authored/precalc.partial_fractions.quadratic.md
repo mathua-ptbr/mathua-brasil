@@ -1,18 +1,18 @@
-# Partial fractions with irreducible quadratic factors
+# Frações parciais com fatores quadráticos irredutíveis
 
-An irreducible quadratic factor needs a linear numerator. The discriminant tells whether the quadratic can be factored over the reals.
+Um fator quadrático irredutível precisa de um numerador linear. O discriminante indica se o quadrático pode ser fatorado nos reais.
 
-## Irreducible quadratic factors
+## Fatores quadráticos irredutíveis
 
-The decomposition includes a term whose numerator is linear. The denominator is the irreducible quadratic. A repeated quadratic factor needs one term for each power.
+A decomposição inclui um termo cujo numerador é linear. O denominador é o quadrático irredutível. Um fator quadrático repetido precisa de um termo para cada potência.
 
-## Clearing denominators
+## Eliminação dos denominadores
 
-Multiply by the full denominator and collect like powers. The resulting identity determines the linear numerator and the other constants. Substituting the roots of the linear factors simplifies the system.
+Multiplique pelo denominador completo e agrupe as potências semelhantes. A identidade resultante determina o numerador linear e as demais constantes. Substituir as raízes dos fatores lineares simplifica o sistema.
 
-## The discriminant
+## O discriminante
 
-A negative discriminant means the quadratic has no real roots and is irreducible over the reals. A zero discriminant gives a repeated linear factor. A positive discriminant permits two linear factors.
+Um discriminante negativo significa que o quadrático não tem raízes reais e é irredutível nos reais. Um discriminante nulo fornece um fator linear repetido. Um discriminante positivo permite dois fatores lineares.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

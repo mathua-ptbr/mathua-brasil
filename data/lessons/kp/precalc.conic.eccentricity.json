@@ -1,16 +1,16 @@
 [
   {
-    "label": "A measure of shape",
-    "section": "A measure of shape",
+    "label": "Uma medida de forma",
+    "section": "Uma medida de forma",
     "subgoals": [
-      "Eccentricity describes how far a conic departs from a circle.",
-      "A circle has eccentricity zero.",
-      "The value is the same for every point on the curve."
+      "A excentricidade descreve o quanto uma cônica se afasta de um círculo.",
+      "Um círculo tem excentricidade zero.",
+      "O valor é o mesmo para todo ponto da curva."
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "Eccentricity belongs to the conic",
-      "caption": "Eccentricity describes the shape of a conic, not the position of a point on it. For this ellipse e = c/a = 1/√2 ≈ 0.707. Moving the probe changes PF1 and PF2, but their sum stays 2a and e stays 0.707.",
+      "title": "A excentricidade pertence à cônica",
+      "caption": "A excentricidade descreve a forma de uma cônica, não a posição de um ponto sobre ela. Para esta elipse, e = c/a = 1/√2 ≈ 0,707. Mover o ponto de sondagem altera PF1 e PF2, mas a soma deles permanece 2a e e permanece 0,707.",
       "params": {
         "A": 1,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": -1
       },
       "predict": {
-        "question": "Move the probe around the ellipse. What happens to its eccentricity?",
+        "question": "Mova o ponto de sondagem ao redor da elipse. O que acontece com sua excentricidade?",
         "options": [
-          "It stays 0.707",
-          "It rises near a focus",
-          "It falls at a vertex"
+          "Ela permanece 0,707",
+          "Ela aumenta perto de um foco",
+          "Ela diminui em um vértice"
         ],
         "answer": 0,
-        "explain": "Eccentricity is computed from a and b, so it is a constant of the conic. The focal distances change with the probe, but their sum stays 2a and e stays c/a."
+        "explain": "A excentricidade é calculada a partir de a e b, então é uma constante da cônica. As distâncias focais mudam com o ponto de sondagem, mas a soma delas permanece 2a e e permanece c/a."
       }
     }
   },
   {
-    "label": "Ellipses and hyperbolas",
-    "section": "Ellipses and hyperbolas",
+    "label": "Elipses e hipérboles",
+    "section": "Elipses e hipérboles",
     "subgoals": [
-      "For an ellipse e = c / a with c^2 = a^2 - b^2.",
-      "For a hyperbola e = c / a with c^2 = a^2 + b^2.",
-      "An ellipse has e between zero and one, and a hyperbola has e above one."
+      "Para uma elipse, e = c / a com c^2 = a^2 - b^2.",
+      "Para uma hipérbole, e = c / a com c^2 = a^2 + b^2.",
+      "Uma elipse tem e entre zero e um, e uma hipérbole tem e maior que um."
     ]
   },
   {
-    "label": "The parabola case",
-    "section": "The parabola case",
+    "label": "O caso da parábola",
+    "section": "O caso da parábola",
     "subgoals": [
-      "A parabola has eccentricity exactly one.",
-      "Every point on a parabola is equally far from the focus and the directrix.",
-      "The eccentricity therefore distinguishes all three conic types."
+      "Uma parábola tem excentricidade exatamente igual a um.",
+      "Todo ponto de uma parábola está igualmente distante do foco e da diretriz.",
+      "A excentricidade, portanto, distingue os três tipos de cônicas."
     ]
   }
 ]

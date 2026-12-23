@@ -1,29 +1,29 @@
 [
   {
-    "label": "The multiplier",
-    "section": "The multiplier",
+    "label": "O multiplicador",
+    "section": "O multiplicador",
     "subgoals": [
-      "Read the scale",
-      "Read the angle",
-      "Apply the map"
+      "Ler a escala",
+      "Ler o ângulo",
+      "Aplicar a transformação"
     ]
   },
   {
-    "label": "Ratio and angle",
-    "section": "Ratio and angle",
+    "label": "Razão e ângulo",
+    "section": "Razão e ângulo",
     "subgoals": [
-      "Form the quotient",
-      "Take the modulus",
-      "Take the argument"
+      "Formar o quociente",
+      "Calcular o módulo",
+      "Calcular o argumento"
     ]
   },
   {
-    "label": "Composition",
-    "section": "Composition",
+    "label": "Composição",
+    "section": "Composição",
     "subgoals": [
-      "Multiply the scales",
-      "Add the angles",
-      "Compose the maps"
+      "Multiplicar as escalas",
+      "Somar os ângulos",
+      "Compor as transformações"
     ]
   }
 ]

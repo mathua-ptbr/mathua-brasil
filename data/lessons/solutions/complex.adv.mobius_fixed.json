@@ -1,23 +1,23 @@
 {
   "concept": "complex.adv.mobius_fixed",
-  "setup": "The transformation is \\(f(z) = [[fz]]\\).",
+  "setup": "A transformação é \\(f(z) = [[fz]]\\).",
   "steps": [
     {
       "fact": "fz",
-      "say": "A fixed point satisfies \\(z = f(z)\\), so clear the denominator and collect terms: \\(cz^2 + (d-a)z - b = 0\\)."
+      "say": "Um ponto fixo satisfaz \\(z = f(z)\\), então elimine o denominador e agrupe os termos: \\(cz^2 + (d-a)z - b = 0\\)."
     },
     {
       "fact": "a",
-      "say": "Here \\(a = [[a]]\\), \\(b = [[b]]\\), \\(c = [[c]]\\) and \\(d = [[d]]\\)."
+      "say": "Aqui \\(a = [[a]]\\), \\(b = [[b]]\\), \\(c = [[c]]\\) e \\(d = [[d]]\\)."
     },
     {
       "fact": "root1",
-      "say": "The quadratic has roots [[root1]] and [[root2]]."
+      "say": "A equação do 2º grau tem raízes [[root1]] e [[root2]]."
     },
     {
       "fact": "value",
-      "say": "Both are real, so the larger real part is the larger root: [[value]]."
+      "say": "Ambas são reais, então a maior parte real é a maior raiz: [[value]]."
     }
   ],
-  "answer": "So the fixed point is [[value]]."
+  "answer": "Portanto, o ponto fixo é [[value]]."
 }

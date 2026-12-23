@@ -1,30 +1,30 @@
-# Cauchy-Riemann Equations
+# Equações de Cauchy-Riemann
 
-**Cauchy-Riemann equations:** Write $f(z)=u(x,y)+iv(x,y)$ with $z=x+iy$. If $f$ is complex-differentiable at a point then $u_x=v_y$ and $u_y=-v_x$ there; with continuous partials these equations are also sufficient.
+**Equações de Cauchy-Riemann:** Escreva $f(z)=u(x,y)+iv(x,y)$ com $z=x+iy$. Se $f$ é diferenciável no sentido complexo em um ponto, então $u_x=v_y$ e $u_y=-v_x$ nesse ponto; com derivadas parciais contínuas, essas equações também são suficientes.
 
-## Worked: z squared satisfies CR everywhere
+## Resolvido: z ao quadrado satisfaz as CR em todos os pontos
 
-Test $f(z)=z^2$ with $u=x^2-y^2$ and $v=2xy$:
-1. Differentiate in $x$: $u_x=2x$ and $v_x=2y$.
-2. Differentiate in $y$: $u_y=-2y$ and $v_y=2x$.
-3. Compare: $u_x=2x=v_y$ and $u_y=-2y=-v_x$ at every point.
+Teste $f(z)=z^2$ com $u=x^2-y^2$ e $v=2xy$:
+1. Derive em $x$: $u_x=2x$ e $v_x=2y$.
+2. Derive em $y$: $u_y=-2y$ e $v_y=2x$.
+3. Compare: $u_x=2x=v_y$ e $u_y=-2y=-v_x$ em todos os pontos.
 
-So $z^2$ satisfies CR everywhere and is entire; polynomials pass the test because their real and imaginary parts are matched in degree.
+Assim, $z^2$ satisfaz as CR em todos os pontos e é inteira; os polinômios passam no teste porque suas partes real e imaginária estão combinadas em grau.
 
-## Worked: the conjugate fails CR everywhere
+## Resolvido: o conjugado falha nas CR em todos os pontos
 
-Test $f(z)=\bar{z}$ with $u=x$ and $v=-y$:
-1. Differentiate in $x$: $u_x=1$ and $v_x=0$.
-2. Differentiate in $y$: $u_y=0$ and $v_y=-1$.
-3. Compare: $u_x=1 \ne -1=v_y$, so the first equation already fails.
+Teste $f(z)=\bar{z}$ com $u=x$ e $v=-y$:
+1. Derive em $x$: $u_x=1$ e $v_x=0$.
+2. Derive em $y$: $u_y=0$ e $v_y=-1$.
+3. Compare: $u_x=1 \ne -1=v_y$, então a primeira equação já falha.
 
-So $\bar{z}$ is analytic nowhere: reflection across the real axis reverses orientation, which no complex derivative can do.
+Assim, $\bar{z}$ não é analítica em nenhum ponto: a reflexão em relação ao eixo real inverte a orientação, o que nenhuma derivada complexa pode fazer.
 
-## Worked: e to the z satisfies CR everywhere
+## Resolvido: e elevado a z satisfaz as CR em todos os pontos
 
-Test $f(z)=e^z$ with $u=e^x\cos y$ and $v=e^x\sin y$:
-1. Differentiate in $x$: $u_x=e^x\cos y$ and $v_x=e^x\sin y$.
-2. Differentiate in $y$: $u_y=-e^x\sin y$ and $v_y=e^x\cos y$.
-3. Compare: $u_x=v_y$ and $u_y=-v_x$ at every point.
+Teste $f(z)=e^z$ com $u=e^x\cos y$ e $v=e^x\sin y$:
+1. Derive em $x$: $u_x=e^x\cos y$ e $v_x=e^x\sin y$.
+2. Derive em $y$: $u_y=-e^x\sin y$ e $v_y=e^x\cos y$.
+3. Compare: $u_x=v_y$ e $u_y=-v_x$ em todos os pontos.
 
-So $e^z$ is entire: the exponential differentiates itself in $x$ while the $y$-derivative rotates through sine and cosine to match.
+Assim, $e^z$ é inteira: a exponencial se diferencia em $x$ enquanto a derivada em $y$ gira por meio do seno e do cosseno para coincidir.

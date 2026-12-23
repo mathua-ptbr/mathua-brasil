@@ -1,21 +1,21 @@
-# The Richter scale
+# A escala Richter
 
-The Richter magnitude of an earthquake is a logarithm of the amplitude recorded by a seismograph. One unit of magnitude multiplies the amplitude by ten.
+A magnitude de Richter de um terremoto é o logaritmo da amplitude registrada por um sismógrafo. Uma unidade de magnitude multiplica a amplitude por dez.
 
-## The definition
+## A definição
 
-Magnitude is the base-ten logarithm of the ratio of amplitude to a reference amplitude, so equal differences in magnitude are equal ratios of amplitude.
+A magnitude é o logaritmo na base dez da razão entre a amplitude e uma amplitude de referência, de modo que diferenças iguais de magnitude correspondem a razões iguais de amplitude.
 
-## Comparing events
+## Comparando eventos
 
-Two events differing by m magnitudes differ in amplitude by a factor of ten to the m.
+Dois eventos que diferem em m magnitudes diferem em amplitude por um fator de dez elevado a m.
 
-## Energy
+## Energia
 
-Energy grows faster than amplitude. A modest magnitude difference corresponds to a much larger energy ratio, which is why the scale is compressed.
+A energia cresce mais rápido que a amplitude. Uma diferença modesta de magnitude corresponde a uma razão de energia muito maior, e é por isso que a escala é comprimida.
 
-To check your understanding, take the ratio, subtract magnitudes and compare magnitudes.
+Para verificar seu entendimento, calcule a razão, subtraia as magnitudes e compare as magnitudes.
 
-A logarithmic scale reports ratios, never absolute sizes.
+Uma escala logarítmica informa razões, nunca tamanhos absolutos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

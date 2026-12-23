@@ -1,21 +1,21 @@
-# Sign charts for functions
+# Quadros de sinais para funções
 
-A sign chart records where a function is positive, negative or zero. It turns an inequality into a sequence of test intervals separated by zeros and undefined points.
+Um quadro de sinais registra onde uma função é positiva, negativa ou nula. Ele transforma uma inequação em uma sequência de intervalos de teste separados por zeros e pontos de indefinição.
 
-## Critical inputs
+## Entradas críticas
 
-Zeros make the function equal to zero and undefined points break the chart. Together they are the only places the sign can change.
+Os zeros fazem a função ser igual a zero e os pontos de indefinição quebram o quadro. Juntos, eles são os únicos lugares onde o sinal pode mudar.
 
-## Test values
+## Valores de teste
 
-Choose one input inside each interval and evaluate the sign there. The sign is constant on the whole interval.
+Escolha uma entrada dentro de cada intervalo e calcule o sinal ali. O sinal é constante em todo o intervalo.
 
-## Reading the chart
+## Leitura do quadro
 
-A plus interval satisfies a greater-than inequality and a minus interval satisfies a less-than inequality. Endpoints are included only when the inequality is not strict.
+Um intervalo com mais satisfaz uma inequação de maior que e um intervalo com menos satisfaz uma inequação de menor que. Os extremos são incluídos apenas quando a inequação não é estrita.
 
-To check your understanding, find zeros, pick one input per interval and choose plus or minus.
+Para verificar sua compreensão, encontre os zeros, escolha uma entrada por intervalo e escolha mais ou menos.
 
-The chart answers an inequality without graphing the function.
+O quadro responde a uma inequação sem esboçar o gráfico da função.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

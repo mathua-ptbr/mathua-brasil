@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
+    "label": "Introdução",
     "section": "Introdução",
     "subgoals": [
-      "Evaluate sgn(-7) = -1, sgn(0) = 0, sgn(4) = 1",
-      "Split the graph into two rays plus the origin point",
-      "Check oddness via sgn(-x) = -sgn(x)"
+      "Calcular sgn(-7) = -1, sgn(0) = 0, sgn(4) = 1",
+      "Dividir o gráfico em duas semirretas mais o ponto de origem",
+      "Verificar a paridade ímpar por meio de sgn(-x) = -sgn(x)"
     ]
   },
   {
-    "label": "Properties",
+    "label": "Propriedades",
     "section": "Propriedades",
     "subgoals": [
-      "Read the range as {-1, 0, 1}",
-      "Locate the single root at x = 0",
-      "Split the left limit -1 from the right limit 1 at 0"
+      "Ler a imagem como {-1, 0, 1}",
+      "Localizar a única raiz em x = 0",
+      "Separar o limite à esquerda -1 do limite à direita 1 em 0"
     ]
   },
   {
-    "label": "Limits at infinity",
+    "label": "Limites no infinito",
     "section": "Limites no infinito",
     "subgoals": [
-      "Push x to -infinity and read sgn = -1",
-      "Push x to +infinity and read sgn = 1",
-      "Hold the value constant on each side of 0"
+      "Fazer x tender a -infinito e ler sgn = -1",
+      "Fazer x tender a +infinito e ler sgn = 1",
+      "Manter o valor constante em cada lado de 0"
     ]
   }
 ]

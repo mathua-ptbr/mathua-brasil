@@ -1,16 +1,16 @@
 [
   {
-    "label": "Worked: e to the z is conformal everywhere",
-    "section": "Worked: e to the z is conformal everywhere",
+    "label": "Resolvido: e elevado a z é conforme em todos os pontos",
+    "section": "Resolvido: e elevado a z é conforme em toda parte",
     "subgoals": [
-      "Differentiate e^z",
-      "Show the derivative never vanishes",
-      "Conclude angles are preserved at every point"
+      "Derivar e^z",
+      "Mostrar que a derivada nunca se anula",
+      "Concluir que os ângulos são preservados em todos os pontos"
     ],
     "visual": {
       "type": "complex.map",
-      "title": "The angle survives an analytic map",
-      "caption": "Both rays leave z at the same point and the map carries them to new directions. For an analytic map the angle between them is unchanged; the conjugate reflects and flips its sense.",
+      "title": "O ângulo sobrevive a uma aplicação analítica",
+      "caption": "Os dois raios partem de z no mesmo ponto e a aplicação os leva a novas direções. Para uma aplicação analítica, o ângulo entre eles não muda; o conjugado reflete e inverte o sentido.",
       "params": {
         "map": "square",
         "z": [
@@ -20,33 +20,33 @@
         "turn": 60
       },
       "predict": {
-        "question": "Square the plane and carry two rays through z. What happens to the angle between them?",
+        "question": "Eleve o plano ao quadrado e conduza dois raios por z. O que acontece com o ângulo entre eles?",
         "options": [
-          "It doubles",
-          "It is unchanged",
-          "It is reversed"
+          "Ele dobra",
+          "Ele não muda",
+          "Ele se inverte"
         ],
         "answer": 1,
-        "explain": "z squared multiplies every tangent by 2z, a rotation with a scale. A common rotation preserves the angle, which is what conformal means."
+        "explain": "z ao quadrado multiplica cada vetor tangente por 2z, uma rotação com escala. Uma rotação comum preserva o ângulo, que é o que significa ser conforme."
       }
     }
   },
   {
-    "label": "Worked: z squared doubles angles at zero",
-    "section": "Worked: z squared doubles angles at zero",
+    "label": "Resolvido: z ao quadrado dobra os ângulos na origem",
+    "section": "Resolvido: z ao quadrado dobra os ângulos na origem",
     "subgoals": [
-      "Take two rays leaving the origin",
-      "Square to double both ray angles",
-      "Compare the opening angle before and after"
+      "Tomar dois raios que partem da origem",
+      "Elevar ao quadrado para dobrar os ângulos dos dois raios",
+      "Comparar o ângulo de abertura antes e depois"
     ]
   },
   {
-    "label": "Worked: Mobius maps are conformal on the sphere",
-    "section": "Worked: Mobius maps are conformal on the sphere",
+    "label": "Resolvido: transformações de Möbius são conformes na esfera",
+    "section": "Resolvido: transformações de Möbius são conformes na esfera",
     "subgoals": [
-      "Differentiate with the quotient rule",
-      "Show the nonzero determinant keeps w' nonzero",
-      "Conclude conformality at every sphere point"
+      "Derivar usando a regra do quociente",
+      "Mostrar que o determinante não nulo mantém w' diferente de zero",
+      "Concluir a conformidade em todos os pontos da esfera"
     ]
   }
 ]

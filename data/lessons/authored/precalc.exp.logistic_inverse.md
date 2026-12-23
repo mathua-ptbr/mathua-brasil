@@ -1,19 +1,19 @@
-# The inverse logistic function
+# A função logística inversa
 
-The logistic function maps a real input into the interval between zero and one. Its inverse is the logit, which returns the original input.
+A função logística leva um número real de entrada ao intervalo entre zero e um. Sua inversa é o logit, que devolve a entrada original.
 
-## The logit
+## O logit
 
-The logit of p is ln of p divided by one minus p. It is defined only for probabilities strictly between zero and one. The logit is positive above one half and negative below it.
+O logit de p é o ln de p dividido por um menos p. Ele é definido apenas para probabilidades estritamente entre zero e um. O logit é positivo acima de um meio e negativo abaixo dele.
 
-## Inverting the logistic
+## Invertendo a logística
 
-Set p equal to the logistic value and solve for the input. The exponential form isolates the odds. Taking a logarithm gives the original input back.
+Iguale p ao valor da logística e resolva para a entrada. A forma exponencial isola as chances. Aplicar o logaritmo devolve a entrada original.
 
-## The restricted range
+## O intervalo restrito
 
-The logistic never reaches zero or one. The logit therefore has no value at the endpoints. A probability of one half gives a logit of zero.
+A logística nunca atinge zero nem um. O logit, portanto, não tem valor nos extremos. Uma probabilidade de um meio dá um logit igual a zero.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Order",
-    "section": "Order",
+    "label": "Ordem",
+    "section": "Ordem",
     "subgoals": [
-      "Factor the denominator",
-      "Count the vanishing",
-      "Read the order"
+      "Fatorar o denominador",
+      "Contar o anulamento",
+      "Ler a ordem"
     ]
   },
   {
-    "label": "Coefficient index",
-    "section": "Coefficient index",
+    "label": "Índice do coeficiente",
+    "section": "Índice do coeficiente",
     "subgoals": [
-      "Expand in powers",
-      "Find exponent minus one",
-      "Read the coefficient"
+      "Expandir em potências",
+      "Encontrar o expoente menos um",
+      "Ler o coeficiente"
     ]
   },
   {
-    "label": "Simple case",
-    "section": "Simple case",
+    "label": "Caso simples",
+    "section": "Caso simples",
     "subgoals": [
-      "Reduce to order one",
-      "Differentiate the numerator",
-      "Check the formula"
+      "Reduzir à ordem um",
+      "Derivar o numerador",
+      "Verificar a fórmula"
     ]
   }
 ]

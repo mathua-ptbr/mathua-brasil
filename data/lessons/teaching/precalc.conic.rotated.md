@@ -1,25 +1,25 @@
-# Rotated Conic Sections
+# Cônicas Rotacionadas
 
-## When axes are tilted
+## Quando os eixos estão inclinados
 
-A rotated conic contains an xy term.
-The shape is the same as an unrotated conic.
-The coordinate axes no longer line up with the conic axes.
+Uma cônica rotacionada contém um termo xy.
+A forma é a mesma de uma cônica não rotacionada.
+Os eixos coordenados não coincidem mais com os eixos da cônica.
 
-The xy term appears when the conic axes are not parallel to the coordinate axes. Rotating the coordinate system aligns the axes with the conic and removes that term. The shape itself does not change during the rotation.
+O termo xy aparece quando os eixos da cônica não são paralelos aos eixos coordenados. Rotacionar o sistema de coordenadas alinha os eixos com a cônica e elimina esse termo. A forma em si não muda durante a rotação.
 
-## The discriminant
+## O discriminante
 
-For Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0 compute B^2 - 4AC.
-A negative value means an ellipse.
-Zero means a parabola and a positive value means a hyperbola.
+Para Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0, calcule B^2 - 4AC.
+Um valor negativo significa uma elipse.
+Zero significa uma parábola e um valor positivo significa uma hipérbole.
 
-The discriminant is unchanged by rotation, which is why it can classify the conic before any angle is found. Its sign records whether the quadratic part is positive definite, degenerate or indefinite. That is the algebraic reason the three conic types separate.
+O discriminante não se altera com a rotação, e é por isso que ele pode classificar a cônica antes de se encontrar qualquer ângulo. Seu sinal registra se a parte quadrática é definida positiva, degenerada ou indefinida. Essa é a razão algébrica pela qual os três tipos de cônica se separam.
 
-## Finding the angle
+## Encontrando o ângulo
 
-The rotation angle satisfies tan(2 theta) = B / (A - C).
-Rotating by that angle removes the xy term.
-After rotation the conic can be read in standard form.
+O ângulo de rotação satisfaz tan(2 theta) = B / (A - C).
+Rotacionar por esse ângulo elimina o termo xy.
+Após a rotação, a cônica pode ser lida na forma padrão.
 
-The double-angle formula connects the coefficient B and the difference A - C to the rotation angle. Once the angle is known the new coordinates can be substituted and the conic written in standard form. In practice one finds 2 theta first because the tangent is simpler than the half-angle expressions.
+A fórmula do arco duplo relaciona o coeficiente B e a diferença A - C ao ângulo de rotação. Uma vez conhecido o ângulo, as novas coordenadas podem ser substituídas e a cônica escrita na forma padrão. Na prática, encontra-se 2 theta primeiro porque a tangente é mais simples do que as expressões do arco metade.

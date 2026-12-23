@@ -1,29 +1,29 @@
 [
   {
-    "label": "The direction-cosine formula",
-    "section": "The direction-cosine formula",
+    "label": "A fórmula dos cossenos diretores",
+    "section": "A fórmula dos cossenos diretores",
     "subgoals": [
-      "State the direction-cosine formula",
-      "Identify the quantities in the direction cosines step",
-      "Carry out the direction cosines computation"
+      "Enunciar a fórmula dos cossenos diretores",
+      "Identificar as grandezas na etapa dos cossenos diretores",
+      "Realizar o cálculo dos cossenos diretores"
     ]
   },
   {
-    "label": "The identity",
-    "section": "The identity",
+    "label": "A identidade",
+    "section": "A identidade",
     "subgoals": [
-      "State the relation used in the identity",
-      "Identify the quantities in the the identity step",
-      "Carry out the the identity computation"
+      "Enunciar a relação usada na identidade",
+      "Identificar as grandezas na etapa da identidade",
+      "Realizar o cálculo da identidade"
     ]
   },
   {
-    "label": "Recovering a component",
-    "section": "Recovering a component",
+    "label": "Recuperando uma componente",
+    "section": "Recuperando uma componente",
     "subgoals": [
-      "State the relation used in recovering a component",
-      "Identify the quantities in the recovering a component step",
-      "Carry out the recovering a component computation"
+      "Enunciar a relação usada na recuperação de uma componente",
+      "Identificar as grandezas na etapa de recuperação de uma componente",
+      "Realizar o cálculo de recuperação de uma componente"
     ]
   }
 ]

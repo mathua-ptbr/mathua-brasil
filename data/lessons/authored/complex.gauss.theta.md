@@ -1,21 +1,21 @@
-# Theta series of the square lattice
+# Série teta da rede quadrada
 
-The theta series of the square lattice counts representations of n as a sum of two squares. Its coefficients are the r2 function.
+A série teta da rede quadrada conta as representações de n como uma soma de dois quadrados. Seus coeficientes são a função r2.
 
-## The series
+## A série
 
-\(\theta(q)=\sum_{m,n}q^{m^{2}+n^{2}}=\sum_{k\ge0}r_{2}(k)q^{k}\), so each exponent records a squared distance.
+\(\theta(q)=\sum_{m,n}q^{m^{2}+n^{2}}=\sum_{k\ge0}r_{2}(k)q^{k}\), então cada expoente registra uma distância ao quadrado.
 
-## Coefficients
+## Coeficientes
 
-The coefficient of \(q^{k}\) is the number of signed lattice points on the circle of squared radius \(k\).
+O coeficiente de \(q^{k}\) é o número de pontos da rede com sinal sobre a circunferência de raio ao quadrado \(k\).
 
-## Modularity
+## Modularidade
 
-Under a modular transformation the theta series changes by a factor, which is the first example of a modular form.
+Sob uma transformação modular, a série teta muda por um fator, o que é o primeiro exemplo de uma forma modular.
 
-To check your understanding, count the terms with small indices, count signed points and state the transformation.
+Para verificar sua compreensão, conte os termos com índices pequenos, conte os pontos com sinal e indique a transformação.
 
-The theta series packages the sum-of-two-squares counts into one generating function.
+A série teta reúne as contagens de soma de dois quadrados em uma única função geradora.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

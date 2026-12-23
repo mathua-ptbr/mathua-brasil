@@ -1,18 +1,18 @@
-# Doubling time
+# Tempo de duplicação
 
-Doubling time is the time needed for an exponential quantity to grow by a factor of two. It depends only on the growth rate.
+O tempo de duplicação é o tempo necessário para que uma quantidade exponencial cresça por um fator de dois. Ele depende apenas da taxa de crescimento.
 
-## The doubling formula
+## A fórmula da duplicação
 
-For a quantity A times 2 to the t over T, the doubling time is T. After k doubling periods the value is A times 2 to the k. The initial value scales the result but does not change T.
+Para uma quantidade A vezes 2 elevado a t sobre T, o tempo de duplicação é T. Após k períodos de duplicação, o valor é A vezes 2 elevado a k. O valor inicial escala o resultado, mas não altera T.
 
-## Time from a rate
+## Tempo a partir de uma taxa
 
-A continuous growth rate r gives a doubling time of ln 2 divided by r. The natural logarithm appears because the growth is continuous. The formula is independent of the starting amount.
+Uma taxa de crescimento contínuo r fornece um tempo de duplicação de ln 2 dividido por r. O logaritmo natural aparece porque o crescimento é contínuo. A fórmula é independente da quantidade inicial.
 
-## Reading the doubling time
+## Interpretando o tempo de duplicação
 
-A short doubling time means fast growth. Two successive doublings multiply the quantity by four. The same language applies to decay with a half-life and a negative rate.
+Um tempo de duplicação curto significa crescimento rápido. Duas duplicações sucessivas multiplicam a quantidade por quatro. A mesma linguagem se aplica ao decaimento com uma meia-vida e uma taxa negativa.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

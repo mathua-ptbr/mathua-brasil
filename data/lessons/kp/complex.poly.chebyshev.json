@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Apply the recurrence",
-      "Check the degree",
-      "Compute a low case"
+      "Aplicar a recorrência",
+      "Verificar o grau",
+      "Calcular um caso simples"
     ]
   },
   {
-    "label": "Values at 1 and -1",
-    "section": "Values at 1 and -1",
+    "label": "Valores em 1 e -1",
+    "section": "Valores em 1 e -1",
     "subgoals": [
-      "Evaluate at one",
-      "Evaluate at minus one",
-      "Apply the parity"
+      "Calcular em um",
+      "Calcular em menos um",
+      "Aplicar a paridade"
     ]
   },
   {
-    "label": "Values at zero",
-    "section": "Values at zero",
+    "label": "Valores em zero",
+    "section": "Valores em zero",
     "subgoals": [
-      "Test odd degree",
-      "Test even degree",
-      "Read the sign"
+      "Testar grau ímpar",
+      "Testar grau par",
+      "Ler o sinal"
     ]
   }
 ]

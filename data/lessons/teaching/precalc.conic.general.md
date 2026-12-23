@@ -1,17 +1,17 @@
-# Classifying a General Conic
+# Classificando uma Cônica Geral
 
-**General conic:** An equation $Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0$. The discriminant $B^2 - 4AC$ decides the type: negative for an ellipse (or circle), zero for a parabola, positive for a hyperbola.
+**Cônica geral:** Uma equação $Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0$. O discriminante $B^2 - 4AC$ decide o tipo: negativo para uma elipse (ou circunferência), zero para uma parábola, positivo para uma hipérbole.
 
-## The discriminant decides the type
+## O discriminante decide o tipo
 
-The sign of $B^2 - 4AC$ is invariant under rotation of the axes, so it classifies the conic even when the cross term $Bxy$ is present. The circle is the special ellipse with $A = C$ and $B = 0$; a degenerate case can collapse to a point or a pair of lines.
+O sinal de $B^2 - 4AC$ é invariante sob rotação dos eixos, então ele classifica a cônica mesmo quando o termo cruzado $Bxy$ está presente. A circunferência é o caso especial de elipse com $A = C$ e $B = 0$; um caso degenerado pode se reduzir a um ponto ou a um par de retas.
 
-## Worked: ellipse, parabola and hyperbola
+## Resolvido: elipse, parábola e hipérbole
 
-1. $2x^2 + 3xy + 4y^2 + \cdots = 0$ has $B^2 - 4AC = 9 - 32 = -23$, so it is an ellipse.
-2. $x^2 + 2xy + y^2 + \cdots = 0$ has $4 - 4 = 0$, so it is a parabola.
-3. $x^2 - y^2 + \cdots = 0$ has $0 + 4 = 4$, so it is a hyperbola.
+1. $2x^2 + 3xy + 4y^2 + \cdots = 0$ tem $B^2 - 4AC = 9 - 32 = -23$, então é uma elipse.
+2. $x^2 + 2xy + y^2 + \cdots = 0$ tem $4 - 4 = 0$, então é uma parábola.
+3. $x^2 - y^2 + \cdots = 0$ tem $0 + 4 = 4$, então é uma hipérbole.
 
-## Rotation and the cross term
+## Rotação e o termo cruzado
 
-A nonzero $B$ means the axes of the conic are rotated relative to the coordinate axes. Rotating by the angle that removes the cross term puts the equation in standard form, and the discriminant is unchanged by that rotation. That invariance is why the sign alone is enough to classify the curve.
+Um $B$ não nulo significa que os eixos da cônica estão rotacionados em relação aos eixos coordenados. Rotacionar pelo ângulo que elimina o termo cruzado coloca a equação na forma padrão, e o discriminante não se altera com essa rotação. Essa invariância é o motivo pelo qual apenas o sinal já basta para classificar a curva.

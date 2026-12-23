@@ -1,29 +1,29 @@
 [
   {
-    "label": "Linear factors over the complex numbers",
-    "section": "Linear factors over the complex numbers",
+    "label": "Fatores lineares sobre os números complexos",
+    "section": "Fatores lineares no conjunto dos números complexos",
     "subgoals": [
-      "State the relation used in linear factors over the complex numbers",
-      "Identify the quantities in the linear factors over the complex numbers step",
-      "Carry out the linear factors over the complex numbers computation"
+      "Enunciar a relação usada em fatores lineares sobre os números complexos",
+      "Identificar as quantidades na etapa de fatores lineares sobre os números complexos",
+      "Realizar o cálculo de fatores lineares sobre os números complexos"
     ]
   },
   {
-    "label": "Counting the factors",
-    "section": "Counting the factors",
+    "label": "Contagem dos fatores",
+    "section": "Contando os fatores",
     "subgoals": [
-      "State the relation used in counting the factors",
-      "Identify the quantities in the counting the factors step",
-      "Carry out the counting the factors computation"
+      "Enunciar a relação usada na contagem dos fatores",
+      "Identificar as quantidades na etapa de contagem dos fatores",
+      "Realizar o cálculo de contagem dos fatores"
     ]
   },
   {
-    "label": "Reconstructing the polynomial",
-    "section": "Reconstructing the polynomial",
+    "label": "Reconstrução do polinômio",
+    "section": "Reconstruindo o polinômio",
     "subgoals": [
-      "State the relation used in reconstructing the polynomial",
-      "Identify the quantities in the reconstructing the polynomial step",
-      "Carry out the reconstructing the polynomial computation"
+      "Enunciar a relação usada na reconstrução do polinômio",
+      "Identificar as quantidades na etapa de reconstrução do polinômio",
+      "Realizar o cálculo de reconstrução do polinômio"
     ]
   }
 ]

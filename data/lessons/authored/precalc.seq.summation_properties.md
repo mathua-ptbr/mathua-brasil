@@ -1,19 +1,19 @@
-# Properties of summation notation
+# Propriedades da notação de somatório
 
-Summation notation is linear. A sum can be split, scaled or combined with another sum over the same index range.
+A notação de somatório é linear. Um somatório pode ser dividido, multiplicado por uma constante ou combinado com outro somatório no mesmo intervalo de índices.
 
-## Linearity
+## Linearidade
 
-The sum of a constant times a term is the constant times the sum. The sum of a sum is the sum of the sums. These rules let a complicated sum be separated into known pieces.
+O somatório de uma constante vezes um termo é a constante vezes o somatório. O somatório de uma soma é a soma dos somatórios. Essas regras permitem separar um somatório complicado em partes conhecidas.
 
-## Splitting a sum
+## Dividindo um somatório
 
-A sum from one to n can be split at an intermediate index. The two pieces cover the same terms without overlap. Reversing the order is also allowed.
+Um somatório de um até n pode ser dividido em um índice intermediário. As duas partes cobrem os mesmos termos sem sobreposição. Também é permitido inverter a ordem.
 
-## Changing the index
+## Mudando o índice
 
-A shift in the index changes the limits and every occurrence of the index. The total value stays the same. A correct shift preserves the number of terms.
+Um deslocamento no índice altera os limites e todas as ocorrências do índice. O valor total permanece o mesmo. Um deslocamento correto preserva a quantidade de termos.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e apresenta o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate the gamma function",
-    "section": "Evaluate the gamma function",
+    "label": "Calcular a função gama",
+    "section": "Calcular a função gama",
     "subgoals": [
-      "State the governing relation for the complex gamma function",
-      "Identify the quantities in the evaluate the gamma function step",
-      "Carry out the evaluate the gamma function computation"
+      "Enunciar a relação que rege a função gama complexa",
+      "Identificar as quantidades na etapa de calcular a função gama",
+      "Executar o cálculo de calcular a função gama"
     ]
   },
   {
-    "label": "Use the reflection formula",
-    "section": "Use the reflection formula",
+    "label": "Usar a fórmula de reflexão",
+    "section": "Usar a fórmula de reflexão",
     "subgoals": [
-      "State the governing relation for the complex gamma function",
-      "Identify the quantities in the use the reflection formula step",
-      "Carry out the use the reflection formula computation"
+      "Enunciar a relação que rege a função gama complexa",
+      "Identificar as quantidades na etapa de usar a fórmula de reflexão",
+      "Executar o cálculo de usar a fórmula de reflexão"
     ]
   },
   {
-    "label": "Locate the poles",
-    "section": "Locate the poles",
+    "label": "Localizar os polos",
+    "section": "Localizar os polos",
     "subgoals": [
-      "State the governing relation for the complex gamma function",
-      "Identify the quantities in the locate the poles step",
-      "Carry out the locate the poles computation"
+      "Enunciar a relação que rege a função gama complexa",
+      "Identificar as quantidades na etapa de localizar os polos",
+      "Executar o cálculo de localizar os polos"
     ]
   }
 ]

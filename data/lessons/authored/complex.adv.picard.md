@@ -1,17 +1,17 @@
-# Picard's theorem
+# Teorema de Picard
 
-Picard's great theorem says an essential singularity omits at most one value in every neighbourhood. Picard's little theorem says a nonconstant entire function omits at most one value.
+O grande teorema de Picard diz que uma singularidade essencial omite no máximo um valor em cada vizinhança. O pequeno teorema de Picard diz que uma função inteira não constante omite no máximo um valor.
 
-## Identify the exceptional value
+## Identifique o valor excepcional
 
-The exponential function omits zero. A nonconstant entire function can omit at most one value. The omitted value is called the exceptional value.
+A função exponencial omite o zero. Uma função inteira não constante pode omitir no máximo um valor. O valor omitido é chamado de valor excepcional.
 
-## Count omitted values
+## Conte os valores omitidos
 
-At most one value can be omitted near an essential singularity. A function that omits two values cannot have an essential singularity there. The count is the key hypothesis.
+No máximo um valor pode ser omitido perto de uma singularidade essencial. Uma função que omite dois valores não pode ter uma singularidade essencial nesse ponto. A contagem é a hipótese fundamental.
 
-## Apply Picard's theorem
+## Aplique o teorema de Picard
 
-Picard strengthens Casorati-Weierstrass from density to all but one value. It is used to classify entire functions and singularities. The theorem is existence-heavy and rarely gives a numerical value directly.
+Picard fortalece o teorema de Casorati-Weierstrass, passando da densidade para todos os valores, exceto um. Ele é usado para classificar funções inteiras e singularidades. O teorema é fortemente existencial e raramente fornece um valor numérico diretamente.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Composition in both orders",
-    "section": "Composition in both orders",
+    "label": "Composição em ambas as ordens",
+    "section": "Composição nas duas ordens",
     "subgoals": [
-      "State the relation used in composition in both orders",
-      "Identify the quantities in the composition in both orders step",
-      "Carry out the composition in both orders computation"
+      "Enunciar a relação usada na composição em ambas as ordens",
+      "Identificar as quantidades na etapa de composição em ambas as ordens",
+      "Realizar o cálculo da composição em ambas as ordens"
     ]
   },
   {
-    "label": "The inverse test",
-    "section": "The inverse test",
+    "label": "O teste da inversa",
+    "section": "O teste da inversa",
     "subgoals": [
-      "State the relation used in the inverse test",
-      "Identify the quantities in the the inverse test step",
-      "Carry out the the inverse test computation"
+      "Enunciar a relação usada no teste da inversa",
+      "Identificar as quantidades na etapa do teste da inversa",
+      "Realizar o cálculo do teste da inversa"
     ]
   },
   {
-    "label": "Domain restrictions",
-    "section": "Domain restrictions",
+    "label": "Restrições de domínio",
+    "section": "Restrições de domínio",
     "subgoals": [
-      "State the relation used in domain restrictions",
-      "Identify the quantities in the domain restrictions step",
-      "Carry out the domain restrictions computation"
+      "Enunciar a relação usada nas restrições de domínio",
+      "Identificar as quantidades na etapa de restrições de domínio",
+      "Realizar o cálculo das restrições de domínio"
     ]
   }
 ]

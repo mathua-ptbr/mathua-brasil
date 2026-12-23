@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Compute r = sqrt(a^2 + b^2)",
-      "Read th = arg(z) off the plane",
-      "Write z = r e^{i th}"
+      "Calcular r = sqrt(a^2 + b^2)",
+      "Ler th = arg(z) no plano",
+      "Escrever z = r e^{i th}"
     ]
   },
   {
-    "label": "Properties of the exponential form",
-    "section": "Properties of the exponential form",
+    "label": "Propriedades da forma exponencial",
+    "section": "Propriedades da forma exponencial",
     "subgoals": [
-      "Multiply moduli r1.r2",
-      "Add arguments th1 + th2",
-      "Divide by subtracting arguments"
+      "Multiplicar os módulos r1.r2",
+      "Somar os argumentos th1 + th2",
+      "Dividir subtraindo os argumentos"
     ]
   },
   {
-    "label": "Roots in exponential form",
-    "section": "Roots in exponential form",
+    "label": "Raízes na forma exponencial",
+    "section": "Raízes na forma exponencial",
     "subgoals": [
-      "Take the nth root of r",
-      "Split 2pi k/n around the circle",
-      "List k = 0..n-1 for all roots"
+      "Extrair a raiz n-ésima de r",
+      "Distribuir 2pi k/n ao longo da circunferência",
+      "Listar k = 0..n-1 para todas as raízes"
     ]
   }
 ]

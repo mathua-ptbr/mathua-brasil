@@ -1,21 +1,21 @@
-# Roots and multiplicity
+# Raízes e multiplicidade
 
-A root of multiplicity k accounts for k factors, and the multiplicities sum to the degree.
+Uma raiz de multiplicidade k corresponde a k fatores, e as multiplicidades somam o grau.
 
-## Multiplicity
+## Multiplicidade
 
-The multiplicity is the largest \(k\) such that \((z-r)^{k}\) divides the polynomial.
+A multiplicidade é o maior \(k\) tal que \((z-r)^{k}\) divide o polinômio.
 
-## Distinct roots
+## Raízes distintas
 
-The number of distinct roots is the degree minus the sum of the repetitions beyond the first.
+O número de raízes distintas é o grau menos a soma das repetições além da primeira.
 
-## Degree count
+## Contagem do grau
 
-The multiplicities of all distinct roots add up to the degree, which is the factorisation statement again.
+As multiplicidades de todas as raízes distintas somam o grau, o que é novamente o enunciado da fatoração.
 
-To check your understanding, divide by the factor, count the distinct values and sum the multiplicities.
+Para verificar seu entendimento, divida pelo fator, conte os valores distintos e some as multiplicidades.
 
-Multiplicity keeps the root count equal to the degree.
+A multiplicidade mantém a contagem de raízes igual ao grau.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

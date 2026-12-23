@@ -1,21 +1,21 @@
-# The law of cosines
+# A lei dos cossenos
 
-The law of cosines relates the three sides of a triangle to one angle. It extends the Pythagorean theorem to triangles that are not right-angled.
+A lei dos cossenos relaciona os três lados de um triângulo a um ângulo. Ela estende o teorema de Pitágoras a triângulos que não são retângulos.
 
-## The rule
+## A regra
 
-The square of a side equals the sum of the squares of the other two sides minus twice their product times the cosine of the included angle.
+O quadrado de um lado é igual à soma dos quadrados dos outros dois lados menos o dobro do produto deles pelo cosseno do ângulo compreendido entre eles.
 
-## Finding an angle
+## Determinar um ângulo
 
-Rearrange the rule to isolate the cosine, then take the inverse cosine. The result lies between zero and pi.
+Reorganize a regra para isolar o cosseno e, em seguida, aplique o arco-cosseno. O resultado fica entre zero e pi.
 
-## Right-triangle check
+## Verificação no triângulo retângulo
 
-When the included angle is a right angle the cosine is zero and the rule reduces to the Pythagorean theorem.
+Quando o ângulo compreendido é reto, o cosseno é zero e a regra se reduz ao teorema de Pitágoras.
 
-To check your understanding, square the unknown side, rearrange for cosine and set the angle to a right angle.
+Para verificar seu entendimento, eleve ao quadrado o lado desconhecido, reorganize para o cosseno e faça o ângulo igual a um ângulo reto.
 
-The angle in the formula must be the one between the two sides being multiplied.
+O ângulo na fórmula deve ser o que fica entre os dois lados que estão sendo multiplicados.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

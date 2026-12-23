@@ -1,17 +1,17 @@
-# Newton's Law of Cooling
+# Lei do resfriamento de Newton
 
-**Newton's law of cooling:** The rate at which an object cools is proportional to the difference between its temperature and the ambient temperature: $T' = -k(T - T_{env})$ with $k > 0$. The solution is $T(t) = T_{env} + (T_0 - T_{env})e^{-kt}$.
+**Lei do resfriamento de Newton:** A taxa com que um objeto esfria é proporcional à diferença entre sua temperatura e a temperatura ambiente: $T' = -k(T - T_{env})$ com $k > 0$. A solução é $T(t) = T_{env} + (T_0 - T_{env})e^{-kt}$.
 
-## The rate follows the temperature gap
+## A taxa acompanha a diferença de temperatura
 
-When the object is far from room temperature it cools quickly; as the gap shrinks, cooling slows. The model therefore predicts an exponential approach rather than a linear one, and the constant $k$ depends on the object and its surroundings.
+Quando o objeto está longe da temperatura ambiente, ele esfria rapidamente; à medida que a diferença diminui, o resfriamento desacelera. O modelo, portanto, prevê uma aproximação exponencial em vez de linear, e a constante $k$ depende do objeto e de seu entorno.
 
-## Worked: a cooling body
+## Resolvido: um corpo em resfriamento
 
-1. A body at 90 C is placed in a 20 C room, and the model is $T(t) = 20 + 70e^{-0.1t}$.
-2. The temperature excess is $70e^{-0.1t}$.
-3. After 10 minutes the excess is $70e^{-1} \approx 25.75$, so the body is about 45.75 C.
+1. Um corpo a 90 °C é colocado em uma sala a 20 °C, e o modelo é $T(t) = 20 + 70e^{-0,1t}$.
+2. O excesso de temperatura é $70e^{-0,1t}$.
+3. Após 10 minutos, o excesso é $70e^{-1} \approx 25,75$, então o corpo está a aproximadamente 45,75 °C.
 
-## The ambient limit
+## O limite ambiente
 
-As $t \to \infty$ the exponential term vanishes and $T \to T_{env}$: the object approaches room temperature but never crosses it in the model. The ambient temperature is the constant term, and the initial temperature is $T_{env}$ plus the coefficient of the exponential. A negative $k$ would model heating away from the ambient value, which is unphysical for passive cooling.
+Quando $t \to \infty$, o termo exponencial se anula e $T \to T_{env}$: o objeto se aproxima da temperatura ambiente, mas nunca a ultrapassa no modelo. A temperatura ambiente é o termo constante, e a temperatura inicial é $T_{env}$ mais o coeficiente da exponencial. Um $k$ negativo modelaria um aquecimento que se afasta do valor ambiente, o que é não físico para um resfriamento passivo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: e to the i pi is negative one",
-    "section": "Worked: e to the i pi is negative one",
+    "label": "Resolvido: e elevado a i pi é menos um",
+    "section": "Resolvido: e elevado a i pi é menos um",
     "subgoals": [
-      "Split e^{i pi} into cosine and sine parts",
-      "Read cos pi and sin pi",
-      "Recombine to get -1"
+      "Separar e^{i pi} em partes de cosseno e seno",
+      "Ler cos pi e sen pi",
+      "Recombinar para obter -1"
     ]
   },
   {
-    "label": "Worked: e to the i pi over two is i",
-    "section": "Worked: e to the i pi over two is i",
+    "label": "Resolvido: e elevado a i pi sobre dois é i",
+    "section": "Resolvido: e elevado a i pi sobre dois é i",
     "subgoals": [
-      "Split e^{i pi/2} into cosine and sine parts",
-      "Read cos(pi/2) and sin(pi/2)",
-      "Recombine to get i"
+      "Separar e^{i pi/2} em partes de cosseno e seno",
+      "Ler cos(pi/2) e sen(pi/2)",
+      "Recombinar para obter i"
     ]
   },
   {
-    "label": "Worked: e to the two i pi is one",
-    "section": "Worked: e to the two i pi is one",
+    "label": "Resolvido: e elevado a dois i pi é um",
+    "section": "Resolvido: e elevado a dois i pi é um",
     "subgoals": [
-      "Split e^{2i pi} into cosine and sine parts",
-      "Read cos(2 pi) and sin(2 pi)",
-      "Recombine to get 1"
+      "Separar e^{2i pi} em partes de cosseno e seno",
+      "Ler cos(2 pi) e sen(2 pi)",
+      "Recombinar para obter 1"
     ]
   }
 ]

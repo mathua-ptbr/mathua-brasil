@@ -1,7 +1,7 @@
 [
   {
     "label": "What is a sequence",
-    "section": "What is a sequence",
+    "section": "O que é uma sequência",
     "subgoals": [
       "Write a_n formula and first five terms",
       "Plot n vs a_n",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Example",
-    "section": "Example",
+    "section": "Exemplo",
     "subgoals": [
       "Compute a_1..a_5 of (-1)^n/n",
       "Separate odd vs even subsequences",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Recursively defined sequences",
-    "section": "Recursively defined sequences",
+    "section": "Sequências definidas recursivamente",
     "subgoals": [
       "Unroll a_1 given plus a_(n+1) rule",
       "Compute five Fibonacci-style terms",

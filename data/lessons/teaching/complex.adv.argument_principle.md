@@ -1,26 +1,25 @@
-# The Argument Principle
+# O Princípio do Argumento
 
-## Zeros and poles
+## Zeros e polos
 
-The argument principle relates the change in the argument of an analytic function along a closed contour to the zeros and poles inside. For a function meromorphic inside a simple closed contour with no zeros or poles on the contour, the change in argument divided by two pi equals the number of zeros minus the number of poles, counted with multiplicity.
+O princípio do argumento relaciona a variação do argumento de uma função analítica ao longo de um contorno fechado com os zeros e polos no interior. Para uma função meromorfa no interior de um contorno fechado simples, sem zeros ou polos sobre o contorno, a variação do argumento dividida por dois pi é igual ao número de zeros menos o número de polos, contados com multiplicidade.
 
-The statement is a bookkeeping device for the winding number. As the contour is traversed, the image curve winds around the origin once for each zero and once in the opposite direction for each pole. The total winding is the difference. This is why the principle is also called the argument principle or the principle of the argument.
+O enunciado é um artifício de contabilidade para o número de voltas. À medida que o contorno é percorrido, a curva imagem dá uma volta em torno da origem para cada zero e uma volta no sentido oposto para cada polo. O número total de voltas é a diferença. É por isso que o princípio também é chamado de princípio do argumento.
 
-To apply it, factor the function near each zero or pole. A zero of order m contributes m, and a pole of order m contributes minus m. The contour must avoid all of these points, so small circles around them are excluded if necessary. The change in argument is then computed along the remaining curve.
+Para aplicá-lo, fatore a função nas proximidades de cada zero ou polo. Um zero de ordem m contribui com m, e um polo de ordem m contribui com menos m. O contorno deve evitar todos esses pontos, de modo que pequenos círculos em torno deles são excluídos se necessário. A variação do argumento é então calculada ao longo da curva restante.
 
-## The winding contribution
+## A contribuição do número de voltas
 
-The change in argument is a real number, but it is only defined modulo two pi until we choose a continuous branch along the contour. The total change is an integer multiple of two pi precisely because the image curve is closed. That integer is the winding number of the image around the origin.
+A variação do argumento é um número real, mas só está definida a menos de dois pi até que escolhamos um ramo contínuo ao longo do contorno. A variação total é um múltiplo inteiro de dois pi precisamente porque a curva imagem é fechada. Esse inteiro é o número de voltas da imagem em torno da origem.
 
-For a rational function, the argument principle gives the difference between the number of zeros and the number of poles. If the function is a polynomial, there are no poles, so the change in argument counts the zeros. This is the usual way to count roots inside a contour without solving the equation.
+Para uma função racional, o princípio do argumento fornece a diferença entre o número de zeros e o número de polos. Se a função é um polinômio, não há polos, então a variação do argumento conta os zeros. Essa é a maneira usual de contar raízes no interior de um contorno sem resolver a equação.
 
-Computing the change directly is often harder than counting zeros and poles. The principle is most useful in the other direction: known zeros and poles predict the winding, which can then be used to analyze stability or to prove that a curve surrounds the origin. In control theory this becomes the Nyquist criterion.
+Calcular a variação diretamente costuma ser mais difícil do que contar zeros e polos. O princípio é mais útil na direção oposta: zeros e polos conhecidos preveem o número de voltas, que pode então ser usado para analisar estabilidade ou para provar que uma curva envolve a origem. Na teoria de controle, isso se torna o critério de Nyquist.
 
-## Rouche as a consequence
+## Rouché como consequência
 
-Rouche's theorem compares two analytic functions on a contour. If one function is strictly larger than the other on the contour, then the two functions have the same number of zeros inside. The proof applies the argument principle to the family that interpolates between them and notes that the winding number cannot change without a zero on the contour.
+O teorema de Rouché compara duas funções analíticas sobre um contorno. Se uma função é estritamente maior que a outra sobre o contorno, então as duas funções têm o mesmo número de zeros no interior. A demonstração aplica o princípio do argumento à família que interpola entre elas e observa que o número de voltas não pode mudar sem um zero sobre o contorno.
 
-The usual application counts zeros of a complicated polynomial by comparing it with its dominant term on a large circle. For example, a polynomial of degree n is dominated by its leading term on a sufficiently large circle, so it has n zeros counting multiplicity. This proves the fundamental theorem of algebra without solving the equation.
+A aplicação usual conta os zeros de um polinômio complicado comparando-o com seu termo dominante sobre um círculo grande. Por exemplo, um polinômio de grau n é dominado por seu termo líder sobre um círculo suficientemente grande, então ele tem n zeros contados com multiplicidade. Isso prova o teorema fundamental da álgebra sem resolver a equação.
 
-Rouche is also useful for locating zeros in a region. Choose a comparison function whose zeros are known and verify the strict inequality on the boundary. The conclusion is local to the region, so different regions can be handled separately. The strict inequality is essential; equality on the contour allows the count to change.
-
+Rouché também é útil para localizar zeros em uma região. Escolha uma função de comparação cujos zeros sejam conhecidos e verifique a desigualdade estrita na fronteira. A conclusão é local à região, então regiões diferentes podem ser tratadas separadamente. A desigualdade estrita é essencial; a igualdade sobre o contorno permite que a contagem mude.

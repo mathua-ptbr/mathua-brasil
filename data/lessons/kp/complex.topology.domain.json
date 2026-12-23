@@ -1,29 +1,29 @@
 [
   {
-    "label": "Openness",
-    "section": "Openness",
+    "label": "Abertura",
+    "section": "Abertura",
     "subgoals": [
-      "Every point has a disk inside",
-      "Punctured plane still open",
-      "Real axis not open in C"
+      "Todo ponto tem um disco contido no conjunto",
+      "O plano perfurado ainda é aberto",
+      "O eixo real não é aberto em C"
     ]
   },
   {
-    "label": "Connectedness",
-    "section": "Connectedness",
+    "label": "Conexidade",
+    "section": "Conexidade",
     "subgoals": [
-      "No split into two open pieces",
-      "Paths inside the set",
-      "Punctured plane is connected"
+      "Não se divide em duas partes abertas",
+      "Caminhos dentro do conjunto",
+      "O plano perfurado é conexo"
     ]
   },
   {
-    "label": "Both at once",
-    "section": "Both at once",
+    "label": "Ambos ao mesmo tempo",
+    "section": "As duas ao mesmo tempo",
     "subgoals": [
-      "Require open and connected",
-      "Name two failure modes",
-      "Check standard examples"
+      "Exigir aberto e conexo",
+      "Nomear dois modos de falha",
+      "Verificar os exemplos padrão"
     ]
   }
 ]

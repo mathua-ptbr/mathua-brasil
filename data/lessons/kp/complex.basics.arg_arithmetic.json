@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adding arguments",
-    "section": "Adding arguments",
+    "label": "Somando argumentos",
+    "section": "Somando argumentos",
     "subgoals": [
-      "Multiply moduli and add arguments",
-      "Derive it from the addition formulas",
-      "Name the rotation-and-scaling reading"
+      "Multiplicar os módulos e somar os argumentos",
+      "Deduzir isso a partir das fórmulas de adição",
+      "Nomear a leitura de rotação e escala"
     ]
   },
   {
-    "label": "Reducing modulo 360",
-    "section": "Reducing modulo 360",
+    "label": "Reduzindo módulo 360",
+    "section": "Reduzindo módulo 360",
     "subgoals": [
-      "Add the two angles",
-      "Subtract 360 until in range",
-      "Treat the result as a direction"
+      "Somar os dois ângulos",
+      "Subtrair 360 até ficar no intervalo",
+      "Tratar o resultado como uma direção"
     ]
   },
   {
-    "label": "Powers and multiples",
-    "section": "Powers and multiples",
+    "label": "Potências e múltiplos",
+    "section": "Potências e múltiplos",
     "subgoals": [
-      "Multiply the argument by the power",
-      "Raise the modulus to the power",
-      "Connect it to De Moivre"
+      "Multiplicar o argumento pela potência",
+      "Elevar o módulo à potência",
+      "Conectar isso ao Teorema de De Moivre"
     ]
   }
 ]

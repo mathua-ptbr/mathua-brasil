@@ -1,17 +1,17 @@
-# Principal values and branch cuts
+# Valores principais e cortes de ramificação
 
-A multivalued complex function needs a branch cut and a principal value to become single-valued.
+Uma função complexa multivalorada precisa de um corte de ramificação e de um valor principal para se tornar univalorada.
 
-## Choose the principal value
+## Escolha o valor principal
 
-The principal argument lies between minus pi and pi. The principal logarithm uses that argument. The choice fixes the imaginary part of the logarithm.
+O argumento principal está entre menos pi e pi. O logaritmo principal usa esse argumento. A escolha fixa a parte imaginária do logaritmo.
 
-## Locate the branch cut
+## Localize o corte de ramificação
 
-The cut is where the chosen argument jumps. For the principal logarithm the cut is the negative real axis. Crossing the cut changes the value by a multiple of 2 pi i.
+O corte é onde o argumento escolhido salta. Para o logaritmo principal, o corte é o semieixo real negativo. Atravessar o corte altera o valor por um múltiplo de 2 pi i.
 
-## Test continuity across the cut
+## Teste a continuidade ao longo do corte
 
-Approach the cut from above and below. The limits differ by 2 pi i, so the principal value is discontinuous. A different branch can make the function continuous on the cut but not around the origin.
+Aproxime-se do corte por cima e por baixo. Os limites diferem por 2 pi i, então o valor principal é descontínuo. Um ramo diferente pode tornar a função contínua no corte, mas não ao redor da origem.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

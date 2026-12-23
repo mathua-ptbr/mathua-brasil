@@ -1,19 +1,19 @@
-# Descartes' rule of signs
+# Regra de sinais de Descartes
 
-## Counting sign changes
+## Contando as variações de sinal
 
-Read the coefficients of a polynomial in order of descending degree and count how many times the sign flips. For \(x^3 - 2x^2 - x + 3\) the signs are \(+,-,-,+\), which change twice.
+Leia os coeficientes de um polinômio em ordem decrescente de grau e conte quantas vezes o sinal muda. Para \(x^3 - 2x^2 - x + 3\) os sinais são \(+,-,-,+\), que mudam duas vezes.
 
-The count is a property of how the polynomial is written, so it must be in standard form with the zero coefficients kept out rather than written as zeros.
+A contagem é uma propriedade de como o polinômio está escrito, então ele deve estar na forma padrão com os coeficientes nulos omitidos, em vez de escritos como zeros.
 
-## What the count bounds
+## O que a contagem limita
 
-The number of positive real roots is at most the number of sign changes, and it has the same parity as that count: from the maximum you may subtract 2, 4, 6 and so on. Two sign changes therefore allow two positive roots or none.
+O número de raízes reais positivas é no máximo o número de variações de sinal, e tem a mesma paridade dessa contagem: do máximo você pode subtrair 2, 4, 6 e assim por diante. Duas variações de sinal, portanto, permitem duas raízes positivas ou nenhuma.
 
-Applying the rule to \(p(-x)\) bounds the negative roots the same way, which together with the candidates gives a short list to test.
+Aplicando a regra a \(p(-x)\) limita-se as raízes negativas da mesma forma, o que, junto com os candidatos, fornece uma lista curta para testar.
 
-## Using it with the candidates
+## Usando-a com os candidatos
 
-The rule is a bound, not a list, so it is used with the rational-root theorem: the candidates say which numbers to try, and the sign changes say how many of them can succeed with which sign.
+A regra é um limite, não uma lista, então ela é usada com o teorema das raízes racionais: os candidatos dizem quais números tentar, e as variações de sinal dizem quantos deles podem ter sucesso e com qual sinal.
 
-A polynomial of degree 3 with two sign changes has either two positive roots and one negative, or none positive and three negative, and the candidates decide which.
+Um polinômio de grau 3 com duas variações de sinal tem ou duas raízes positivas e uma negativa, ou nenhuma positiva e três negativas, e os candidatos decidem qual.

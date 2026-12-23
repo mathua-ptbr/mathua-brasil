@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the periods",
-    "section": "Find the periods",
+    "label": "Encontrar os períodos",
+    "section": "Encontre os períodos",
     "subgoals": [
-      "State the governing relation for elliptic functions",
-      "Identify the quantities in the find the periods step",
-      "Carry out the find the periods computation"
+      "Enunciar a relação fundamental das funções elípticas",
+      "Identificar as grandezas na etapa de encontrar os períodos",
+      "Realizar o cálculo para encontrar os períodos"
     ]
   },
   {
-    "label": "Locate the poles",
-    "section": "Locate the poles",
+    "label": "Localizar os polos",
+    "section": "Localize os polos",
     "subgoals": [
-      "State the governing relation for elliptic functions",
-      "Identify the quantities in the locate the poles step",
-      "Carry out the locate the poles computation"
+      "Enunciar a relação fundamental das funções elípticas",
+      "Identificar as grandezas na etapa de localizar os polos",
+      "Realizar o cálculo para localizar os polos"
     ]
   },
   {
-    "label": "Use the addition relation",
-    "section": "Use the addition relation",
+    "label": "Usar a relação de adição",
+    "section": "Use a relação de adição",
     "subgoals": [
-      "State the governing relation for elliptic functions",
-      "Identify the quantities in the use the addition relation step",
-      "Carry out the use the addition relation computation"
+      "Enunciar a relação fundamental das funções elípticas",
+      "Identificar as grandezas na etapa de usar a relação de adição",
+      "Realizar o cálculo para usar a relação de adição"
     ]
   }
 ]

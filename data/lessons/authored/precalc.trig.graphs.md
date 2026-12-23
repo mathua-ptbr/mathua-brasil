@@ -1,21 +1,21 @@
-# Graphs of sine and cosine
+# Gráficos do seno e do cosseno
 
-The graphs of sine and cosine are waves with the same shape shifted by a quarter turn. Amplitude, period, phase shift and midline describe every transformation.
+Os gráficos do seno e do cosseno são ondas com a mesma forma, deslocadas de um quarto de volta. Amplitude, período, deslocamento de fase e linha média descrevem todas as transformações.
 
-## Parameters
+## Parâmetros
 
-The coefficient in front sets the amplitude, the coefficient of the angle sets the period, the constant inside sets the phase shift and the constant outside sets the midline.
+O coeficiente à frente determina a amplitude, o coeficiente do ângulo determina o período, a constante interna determina o deslocamento de fase e a constante externa determina a linha média.
 
-## Five key points
+## Cinco pontos-chave
 
-One period is divided into four equal parts at which the wave reaches its midline, maximum, midline, minimum and midline again.
+Um período é dividido em quatro partes iguais, nas quais a onda atinge a linha média, o máximo, a linha média, o mínimo e a linha média novamente.
 
-## Phase shift
+## Deslocamento de fase
 
-A shift inside the angle moves the wave horizontally. Factoring the frequency out of the angle reveals the shift with the correct sign.
+Um deslocamento dentro do ângulo move a onda horizontalmente. Colocar a frequência em evidência no ângulo revela o deslocamento com o sinal correto.
 
-To check your understanding, read the amplitude, mark the midline and factor the frequency.
+Para verificar sua compreensão, leia a amplitude, marque a linha média e coloque a frequência em evidência.
 
-Sketch one period from five key points and repeat it by translation.
+Esboce um período a partir de cinco pontos-chave e repita-o por translação.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

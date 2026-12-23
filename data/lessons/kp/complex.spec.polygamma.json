@@ -1,29 +1,29 @@
 [
   {
-    "label": "Digamma",
-    "section": "Digamma",
+    "label": "Digama",
+    "section": "Digama",
     "subgoals": [
-      "Differentiate the log gamma",
-      "Evaluate at one",
-      "Read the constant"
+      "Derivar o logaritmo da função gama",
+      "Calcular o valor em um",
+      "Identificar a constante"
     ]
   },
   {
-    "label": "Harmonic numbers",
-    "section": "Harmonic numbers",
+    "label": "Números harmônicos",
+    "section": "Números harmônicos",
     "subgoals": [
-      "Take the difference",
-      "Build the harmonic sum",
-      "Check a small case"
+      "Calcular a diferença",
+      "Construir a soma harmônica",
+      "Verificar um caso pequeno"
     ]
   },
   {
-    "label": "Poles",
-    "section": "Poles",
+    "label": "Polos",
+    "section": "Polos",
     "subgoals": [
-      "Locate a pole",
-      "Read the order",
-      "Check the sign"
+      "Localizar um polo",
+      "Identificar a ordem",
+      "Verificar o sinal"
     ]
   }
 ]

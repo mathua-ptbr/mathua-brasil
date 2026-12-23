@@ -1,16 +1,16 @@
 [
   {
-    "label": "Introduction to conic sections",
+    "label": "Introdução às cônicas",
     "section": "Introdução às cônicas",
     "subgoals": [
-      "Expand the conic into the six-term quadratic f(x,y) = 0",
-      "Check the discriminant is positive and the curve is not a pair of lines",
-      "Name the cone cut circle, parabola, ellipse, or hyperbola"
+      "Expandir a cônica na equação quadrática de seis termos f(x,y) = 0",
+      "Verificar se o discriminante é positivo e se a curva não é um par de retas",
+      "Nomear o corte do cone: circunferência, parábola, elipse ou hipérbole"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "A positive discriminant can still be a true hyperbola",
-      "caption": "The equation x² − 0.25y² − 1 = 0 has B² − 4AC = 1, so the discriminant is positive. Its right side is not zero, which keeps the two branches apart. Setting the constant to zero would give the intersecting lines x = ±0.5y instead.",
+      "title": "Um discriminante positivo ainda pode ser uma hipérbole verdadeira",
+      "caption": "A equação x² − 0,25y² − 1 = 0 tem B² − 4AC = 1, então o discriminante é positivo. Seu lado direito não é zero, o que mantém os dois ramos separados. Igualar a constante a zero daria as retas concorrentes x = ±0,5y.",
       "params": {
         "A": 1,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": -1
       },
       "predict": {
-        "question": "For x² − 0.25y² − 1 = 0, why is this a hyperbola rather than two intersecting lines?",
+        "question": "Para x² − 0,25y² − 1 = 0, por que isso é uma hipérbole e não duas retas concorrentes?",
         "options": [
-          "A positive discriminant always means lines",
-          "The x² coefficient is larger than the y² coefficient",
-          "The constant −1 keeps the branches away from the centre"
+          "Um discriminante positivo sempre significa retas",
+          "O coeficiente de x² é maior que o coeficiente de y²",
+          "A constante −1 mantém os ramos afastados do centro"
         ],
         "answer": 2,
-        "explain": "A positive discriminant only says the quadratic part has opposite signs. The constant term −1 moves the two branches away from the centre. If the constant were zero, the equation would factor into the two lines x = ±0.5y."
+        "explain": "Um discriminante positivo apenas indica que a parte quadrática tem sinais opostos. O termo constante −1 afasta os dois ramos do centro. Se a constante fosse zero, a equação se fatoraria nas duas retas x = ±0,5y."
       }
     }
   },
   {
-    "label": "What is a hyperbola",
+    "label": "O que é uma hipérbole",
     "section": "O que é uma hipérbole",
     "subgoals": [
-      "Subtract PF1 - PF2 and fix the absolute value at 2a",
-      "Mark the vertices at (a, 0) and (-a, 0)",
-      "Draw asymptotes y = +/-(b/a)x through the center"
+      "Subtrair PF1 - PF2 e fixar o valor absoluto em 2a",
+      "Marcar os vértices em (a, 0) e (-a, 0)",
+      "Traçar as assíntotas y = +/-(b/a)x passando pelo centro"
     ]
   },
   {
-    "label": "Why is the difference of distances to the foci always constant in a hyperbola?",
+    "label": "Por que a diferença das distâncias aos focos é sempre constante em uma hipérbole?",
     "section": "Por que a diferença das distâncias aos focos é sempre constante em uma hipérbole?",
     "subgoals": [
-      "Test each point against |PF1 - PF2| = 2a",
-      "Reject points whose difference misses 2a",
-      "Read the constant 2a off the vertex (a, 0)"
+      "Testar cada ponto contra |PF1 - PF2| = 2a",
+      "Rejeitar pontos cuja diferença não seja 2a",
+      "Ler a constante 2a a partir do vértice (a, 0)"
     ]
   }
 ]

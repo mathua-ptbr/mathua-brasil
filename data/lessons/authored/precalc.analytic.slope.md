@@ -1,21 +1,21 @@
-# Slope and inclination
+# Inclinação e coeficiente angular
 
-Slope measures vertical change per unit of horizontal change. The inclination is the angle the line makes with the positive x-axis, and the two are related by the tangent.
+O coeficiente angular mede a variação vertical por unidade de variação horizontal. A inclinação é o ângulo que a reta forma com o eixo x positivo, e os dois estão relacionados pela tangente.
 
-## The formula
+## A fórmula
 
-Slope is the difference of y coordinates divided by the difference of x coordinates, with the points taken in the same order.
+O coeficiente angular é a diferença das coordenadas y dividida pela diferença das coordenadas x, com os pontos tomados na mesma ordem.
 
-## Inclination
+## Inclinação
 
-The inclination is the angle between zero and pi whose tangent is the slope. A vertical line has inclination pi over two and no finite slope.
+A inclinação é o ângulo entre zero e pi cuja tangente é o coeficiente angular. Uma reta vertical tem inclinação pi sobre dois e nenhum coeficiente angular finito.
 
-## Parallel and perpendicular
+## Paralelas e perpendiculares
 
-Parallel lines share a slope. Perpendicular lines have slopes whose product is minus one, with vertical and horizontal lines as the exceptional pair.
+Retas paralelas têm o mesmo coeficiente angular. Retas perpendiculares têm coeficientes angulares cujo produto é menos um, com as retas vertical e horizontal como o par excepcional.
 
-To check your understanding, subtract the y values, take the tangent and compare slopes.
+Para verificar sua compreensão, subtraia os valores de y, calcule a tangente e compare os coeficientes angulares.
 
-Slope is a ratio, so it is unchanged by which two points on the line are chosen.
+O coeficiente angular é uma razão, portanto não se altera dependendo de quais dois pontos da reta são escolhidos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

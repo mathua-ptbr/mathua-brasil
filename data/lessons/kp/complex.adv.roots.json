@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Set z^n = 1",
-      "Write candidates e^{2 pi i k/n}",
-      "Verify n distinct points on the unit circle"
+      "Fazer z^n = 1",
+      "Escrever os candidatos e^{2 pi i k/n}",
+      "Verificar n pontos distintos no círculo unitário"
     ]
   },
   {
-    "label": "Group structure",
-    "section": "Group structure",
+    "label": "Estrutura de grupo",
+    "section": "Estrutura de grupo",
     "subgoals": [
-      "Multiply two nth roots angle by angle",
-      "Invert by negating the angle",
-      "Close the set under the product"
+      "Multiplicar duas raízes n-ésimas ângulo por ângulo",
+      "Inverter negando o ângulo",
+      "Fechar o conjunto sob o produto"
     ]
   },
   {
-    "label": "Geometric interpretation",
-    "section": "Geometric interpretation",
+    "label": "Interpretação geométrica",
+    "section": "Interpretação geométrica",
     "subgoals": [
-      "Plot n evenly spaced points on |z| = 1",
-      "Step the angle by 2pi/n each time",
-      "Spot the regular n-gon vertices"
+      "Marcar n pontos igualmente espaçados em |z| = 1",
+      "Avançar o ângulo em 2pi/n a cada passo",
+      "Identificar os vértices do polígono regular de n lados"
     ]
   }
 ]

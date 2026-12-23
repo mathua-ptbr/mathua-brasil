@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: radius of one over one minus z",
-    "section": "Worked: radius of one over one minus z",
+    "label": "Resolvido: raio de um sobre um menos z",
+    "section": "Resolvido: raio de um sobre um menos z",
     "subgoals": [
-      "Sum the geometric series inside the disk",
-      "Locate the pole at distance 1",
-      "Read the radius from the pole distance"
+      "Somar a série geométrica dentro do disco",
+      "Localizar o polo a distância 1",
+      "Ler o raio a partir da distância ao polo"
     ]
   },
   {
-    "label": "Worked: e to the z has infinite radius",
-    "section": "Worked: e to the z has infinite radius",
+    "label": "Resolvido: e elevado a z tem raio infinito",
+    "section": "Resolvido: e elevado a z tem raio infinito",
     "subgoals": [
-      "Apply the ratio test to z^n/n!",
-      "Read infinite radius from the zero limit",
-      "Match against e^z being entire"
+      "Aplicar o teste da razão a z^n/n!",
+      "Ler o raio infinito a partir do limite zero",
+      "Comparar com o fato de e^z ser inteira"
     ]
   },
   {
-    "label": "Worked: differentiating the geometric series",
-    "section": "Worked: differentiating the geometric series",
+    "label": "Resolvido: derivar a série geométrica",
+    "section": "Resolvido: diferenciando a série geométrica",
     "subgoals": [
-      "Differentiate the series term by term",
-      "Differentiate the closed form 1/(1-z)",
-      "Equate both sides on the disk"
+      "Derivar a série termo a termo",
+      "Derivar a forma fechada 1/(1-z)",
+      "Igualar ambos os lados no disco"
     ]
   }
 ]

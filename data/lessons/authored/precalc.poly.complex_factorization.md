@@ -1,17 +1,17 @@
-# Factoring over the complex numbers
+# Fatoração no conjunto dos números complexos
 
-Every polynomial with real coefficients factors into linear factors over the complex numbers. Complex roots occur in conjugate pairs, and the factor count follows the degree.
+Todo polinômio com coeficientes reais se fatora em fatores lineares no conjunto dos números complexos. As raízes complexas ocorrem em pares conjugados, e a quantidade de fatores acompanha o grau.
 
-## Linear factors over the complex numbers
+## Fatores lineares no conjunto dos números complexos
 
-A real polynomial of degree n has exactly n linear factors when complex factors are allowed. A real root a contributes x minus a. A conjugate pair a plus or minus b i contributes the quadratic x minus a squared plus b squared.
+Um polinômio real de grau n tem exatamente n fatores lineares quando se permitem fatores complexos. Uma raiz real a contribui com x menos a. Um par conjugado a mais ou menos b i contribui com o quadrático x menos a ao quadrado mais b ao quadrado.
 
-## Counting the factors
+## Contando os fatores
 
-Count one linear factor for each real root and two for each complex conjugate pair. The total equals the degree of the polynomial. A cubic with one real root and one complex pair therefore has three linear factors.
+Conte um fator linear para cada raiz real e dois para cada par conjugado complexo. O total é igual ao grau do polinômio. Um polinômio cúbico com uma raiz real e um par complexo tem, portanto, três fatores lineares.
 
-## Reconstructing the polynomial
+## Reconstruindo o polinômio
 
-Multiplying the linear factors returns the original polynomial up to a constant. The sum of the roots and the product of the roots follow from Vieta. Both are useful checks on a factorisation.
+Multiplicar os fatores lineares retorna o polinômio original a menos de uma constante. A soma das raízes e o produto das raízes decorrem das relações de Girard. Ambos são verificações úteis de uma fatoração.
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
+A prática conecta as três seções: enunciar a relação, realizar o cálculo e interpretar o resultado. Um segundo método é uma verificação útil quando houver um disponível.

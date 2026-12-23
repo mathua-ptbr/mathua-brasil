@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Square i to get -1",
-      "Solve x^2 + 1 = 0 with +-i",
-      "Split z into a + bi"
+      "Elevar i ao quadrado para obter -1",
+      "Resolver x^2 + 1 = 0 com +-i",
+      "Separar z em a + bi"
     ]
   },
   {
-    "label": "Construction of the complex numbers",
-    "section": "Construction of the complex numbers",
+    "label": "Construção dos números complexos",
+    "section": "Construção dos números complexos",
     "subgoals": [
-      "Pair reals as (a,b)",
-      "Add pairs component-wise",
-      "Multiply via (a+bi)(c+di) with i^2 = -1"
+      "Emparelhar reais como (a,b)",
+      "Somar pares componente a componente",
+      "Multiplicar via (a+bi)(c+di) com i^2 = -1"
     ]
   },
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Read Re(z) = a off the real axis",
-      "Read Im(z) = b off the imaginary axis",
-      "Identify real a with a + 0i"
+      "Ler Re(z) = a no eixo real",
+      "Ler Im(z) = b no eixo imaginário",
+      "Identificar o real a com a + 0i"
     ]
   }
 ]

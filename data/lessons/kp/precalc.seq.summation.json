@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is a sequence",
-    "section": "What is a sequence",
+    "label": "O que é uma sequência",
+    "section": "O que é uma sequência",
     "subgoals": [
-      "Index each term by n in N",
-      "Evaluate a_n = 1/n into 1, 1/2, ...",
-      "Multiply out n! into 1, 2, 6, 24, 120"
+      "Indexar cada termo por n em N",
+      "Calcular o valor de a_n = 1/n em 1, 1/2, ...",
+      "Desenvolver n! em 1, 2, 6, 24, 120"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Cut n = 2 out of the domain of 1/(n-2)",
-      "Restart the index at n >= 3",
-      "List a3 = 1, a4 = 1/2, a5 = 1/3, ..."
+      "Excluir n = 2 do domínio de 1/(n-2)",
+      "Reiniciar o índice em n >= 3",
+      "Listar a3 = 1, a4 = 1/2, a5 = 1/3, ..."
     ]
   },
   {
-    "label": "Recursively defined sequences",
-    "section": "Recursively defined sequences",
+    "label": "Sequências definidas recursivamente",
+    "section": "Sequências definidas recursivamente",
     "subgoals": [
-      "Seed a0 = 0 and a1 = 1",
-      "Add predecessors via a_n = a_(n-1)+a_(n-2)",
-      "List 0, 1, 1, 2, 3, 5, 8 in order"
+      "Iniciar com a0 = 0 e a1 = 1",
+      "Somar os antecessores por meio de a_n = a_(n-1)+a_(n-2)",
+      "Listar 0, 1, 1, 2, 3, 5, 8 em ordem"
     ]
   }
 ]

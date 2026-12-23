@@ -1,21 +1,21 @@
-# The Gaussian gcd
+# O MDC gaussiano
 
-The Gaussian gcd is produced by the Euclidean algorithm and is unique up to multiplication by a unit.
+O MDC gaussiano é produzido pelo algoritmo de Euclides e é único a menos de multiplicação por uma unidade.
 
-## Euclidean steps
+## Passos de Euclides
 
-Each step replaces \(z,w\) by \(w,r\) with \(r=z-qw\). The final nonzero remainder is a gcd.
+Cada passo substitui \(z,w\) por \(w,r\) com \(r=z-qw\). O último resto não nulo é um MDC.
 
-## Common divisors
+## Divisores comuns
 
-A common divisor of \(z\) and \(w\) divides every integer combination, so it divides the gcd produced by the algorithm.
+Um divisor comum de \(z\) e \(w\) divide toda combinação inteira, logo divide o MDC produzido pelo algoritmo.
 
-## Coprime pairs
+## Pares coprimos
 
-Two Gaussian integers are coprime when their gcd is a unit. Conjugate pairs with coprime coordinates are an example.
+Dois inteiros gaussianos são coprimos quando seu MDC é uma unidade. Pares conjugados com coordenadas coprimas são um exemplo.
 
-To check your understanding, run one Euclidean step, test a common divisor and test for a unit gcd.
+Para verificar sua compreensão, execute um passo de Euclides, teste um divisor comum e teste se o MDC é uma unidade.
 
-Uniqueness up to a unit is the Gaussian form of uniqueness of the gcd.
+A unicidade a menos de uma unidade é a forma gaussiana da unicidade do MDC.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

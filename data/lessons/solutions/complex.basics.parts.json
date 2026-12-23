@@ -1,23 +1,23 @@
 {
   "concept": "complex.basics.parts",
-  "setup": "The equality is \\([[statement]]\\), and the question asks for \\(x + y\\).",
+  "setup": "A igualdade é \\([[statement]]\\), e a questão pede \\(x + y\\).",
   "steps": [
     {
       "fact": "statement",
-      "say": "Two complex numbers are equal exactly when their real parts agree and their imaginary parts agree, so \\([[statement]]\\) is two equations, not one."
+      "say": "Dois números complexos são iguais exatamente quando suas partes reais coincidem e suas partes imaginárias coincidem, então \\([[statement]]\\) são duas equações, não uma."
     },
     {
       "fact": "x",
-      "say": "The real parts give \\(x = [[x]]\\)."
+      "say": "As partes reais dão \\(x = [[x]]\\)."
     },
     {
       "fact": "y",
-      "say": "The imaginary parts give \\(y = [[y]]\\)."
+      "say": "As partes imaginárias dão \\(y = [[y]]\\)."
     },
     {
       "fact": "value",
-      "say": "Adding them, \\(x + y = [[value]]\\)."
+      "say": "Somando-as, \\(x + y = [[value]]\\)."
     }
   ],
-  "answer": "So \\(x + y = [[value]]\\)."
+  "answer": "Portanto, \\(x + y = [[value]]\\)."
 }

@@ -1,26 +1,25 @@
-# The Identity Theorem
+# O Teorema da Identidade
 
-## Zeros of analytic functions
+## Zeros de funções analíticas
 
-Zeros of a nonzero analytic function on a domain are isolated. If the function vanishes at a point and is not identically zero, its power series has a first nonzero coefficient, so the zero has a finite order. In a small punctured neighbourhood the function is nonzero.
+Os zeros de uma função analítica não nula em um domínio são isolados. Se a função se anula em um ponto e não é identicamente nula, sua série de potências tem um primeiro coeficiente não nulo, de modo que o zero tem ordem finita. Em uma pequena vizinhança perfurada a função é não nula.
 
-This isolation is a strong rigidity property. A nonzero analytic function cannot vanish on an open set, on a curve or on any set with an accumulation point inside the domain. If it did, the accumulation point would force all Taylor coefficients to vanish, and the function would be zero on a neighbourhood, then on the whole connected domain.
+Esse isolamento é uma forte propriedade de rigidez. Uma função analítica não nula não pode se anular em um conjunto aberto, em uma curva ou em qualquer conjunto com um ponto de acumulação no interior do domínio. Se isso ocorresse, o ponto de acumulação forçaria todos os coeficientes de Taylor a se anularem, e a função seria nula em uma vizinhança e, em seguida, em todo o domínio conexo.
 
-The order of a zero is the first index with a nonzero Taylor coefficient. It measures how flat the function is at the point. A zero of order one is simple, order two is double, and so on. The order controls the local behaviour and appears in the argument principle and in residue computations.
+A ordem de um zero é o primeiro índice com coeficiente de Taylor não nulo. Ela mede o quão plana a função é no ponto. Um zero de ordem um é simples, de ordem dois é duplo, e assim por diante. A ordem controla o comportamento local e aparece no princípio do argumento e em cálculos de resíduos.
 
-## Agreement on a set
+## Concordância em um conjunto
 
-If two analytic functions on a domain agree on a set with an accumulation point inside the domain, then they agree everywhere. Apply the theorem to their difference. The difference is analytic, vanishes on the set, and therefore has a non-isolated zero, so it must be identically zero.
+Se duas funções analíticas em um domínio coincidem em um conjunto com um ponto de acumulação no interior do domínio, então elas coincidem em todo o domínio. Aplique o teorema à diferença entre elas. A diferença é analítica, anula-se no conjunto e, portanto, tem um zero não isolado, de modo que deve ser identicamente nula.
 
-The accumulation point must lie inside the domain, not merely on the boundary. Agreement on a boundary arc does not force agreement inside unless additional hypotheses such as continuity up to the boundary are present. This distinction is a common source of errors in uniqueness arguments.
+O ponto de acumulação deve estar no interior do domínio, e não apenas na fronteira. A concordância em um arco de fronteira não força a concordância no interior, a menos que hipóteses adicionais, como continuidade até a fronteira, estejam presentes. Essa distinção é uma fonte comum de erros em argumentos de unicidade.
 
-The theorem justifies analytic continuation. If a function is defined by a power series on one disc and by another expression on an overlapping disc, and the two agree on the overlap, then they define the same analytic function on the union. The continuation is unique whenever the union is connected.
+O teorema justifica a continuação analítica. Se uma função é definida por uma série de potências em um disco e por outra expressão em um disco sobreposto, e as duas coincidem na sobreposição, então elas definem a mesma função analítica na união. A continuação é única sempre que a união é conexa.
 
-## Analytic continuation
+## Continuação analítica
 
-Analytic continuation extends a function along paths by repeatedly expanding in power series. The identity theorem guarantees that different continuations along homotopic paths agree. Along non-homotopic paths, the continuation can differ, which produces monodromy and multivalued functions such as the logarithm.
+A continuação analítica estende uma função ao longo de caminhos, expandindo repetidamente em séries de potências. O teorema da identidade garante que continuações diferentes ao longo de caminhos homotópicos coincidem. Ao longo de caminhos não homotópicos, a continuação pode diferir, o que produz monodromia e funções multivalentes, como o logaritmo.
 
-The logarithm illustrates the phenomenon. Continuing the principal logarithm around the origin once returns a value shifted by two pi i. The function is not single-valued on the punctured plane, but it is single-valued on any simply connected domain that avoids the origin.
+O logaritmo ilustra o fenômeno. Continuar o logaritmo principal ao redor da origem uma vez retorna um valor deslocado de dois pi i. A função não é univalente no plano perfurado, mas é univalente em qualquer domínio simplesmente conexo que evite a origem.
 
-Uniqueness also underlies the standard method of proving identities. To show two analytic expressions are equal, prove they agree on a set with an accumulation point, such as an interval of real numbers. Polynomial identities, trigonometric identities and series identities can all be established this way.
-
+A unicidade também está na base do método padrão de demonstração de identidades. Para mostrar que duas expressões analíticas são iguais, prove que elas coincidem em um conjunto com um ponto de acumulação, como um intervalo de números reais. Identidades polinomiais, identidades trigonométricas e identidades de séries podem todas ser estabelecidas dessa maneira.

@@ -1,30 +1,30 @@
-# Riemann Sphere and Stereographic Projection
+# Esfera de Riemann e projeção estereográfica
 
-**Riemann sphere:** The one-point compactification $\hat{\mathbb C}=\mathbb C \cup \{\infty\}$ is the sphere $S^2$ via stereographic projection from the north pole: $(X,Y,Z)$ maps to $z=(X+iY)/(1-Z)$, and the north pole itself is $\infty$.
+**Esfera de Riemann:** A compactificação de um ponto $\hat{\mathbb C}=\mathbb C \cup \{\infty\}$ é a esfera $S^2$ por meio da projeção estereográfica a partir do polo norte: $(X,Y,Z)$ é levado em $z=(X+iY)/(1-Z)$, e o próprio polo norte é $\infty$.
 
-## Worked: one over z swaps zero and infinity
+## Resolvido: um sobre z troca zero e infinito
 
-Track $w=1/z$ on the sphere:
-1. As $z$ approaches 0, $|w|=1/|z|$ blows up, so $w$ tends to the north pole $\infty$.
-2. As $|z|$ grows without bound, $|w|$ tends to 0, the south pole.
-3. Read the swap: 0 and $\infty$ exchange places, a rotation of the sphere.
+Acompanhe $w=1/z$ na esfera:
+1. Quando $z$ se aproxima de 0, $|w|=1/|z|$ explode, então $w$ tende ao polo norte $\infty$.
+2. Quando $|z|$ cresce sem limite, $|w|$ tende a 0, o polo sul.
+3. Leia a troca: 0 e $\infty$ permutam de lugar, uma rotação da esfera.
 
-So $\infty$ is an ordinary point of the sphere: behavior there is studied in the chart $w=1/z$, where it becomes behavior at 0.
+Assim, $\infty$ é um ponto comum da esfera: o comportamento ali é estudado na carta $w=1/z$, onde ele se torna o comportamento em 0.
 
-## Worked: the unit circle lifts to the equator
+## Resolvido: a circunferência unitária se eleva ao equador
 
-Lift $|z|=1$ through stereographic projection:
-1. Points with $|z|=1$ satisfy $X^2+Y^2=(1-Z)^2$ on the sphere.
-2. Combined with $X^2+Y^2+Z^2=1$ this forces $Z=0$.
-3. Read the image: the equator $Z=0$, a circle on the sphere.
+Eleve $|z|=1$ pela projeção estereográfica:
+1. Os pontos com $|z|=1$ satisfazem $X^2+Y^2=(1-Z)^2$ na esfera.
+2. Combinado com $X^2+Y^2+Z^2=1$, isso força $Z=0$.
+3. Leia a imagem: o equador $Z=0$, uma circunferência na esfera.
 
-So stereographic projection sends circles on the sphere to circles or lines in the plane: the equator gives a circle, while any circle through the north pole gives a line.
+Assim, a projeção estereográfica envia circunferências na esfera em circunferências ou retas no plano: o equador dá uma circunferência, enquanto qualquer circunferência que passa pelo polo norte dá uma reta.
 
-## Worked: z squared has a double pole at infinity
+## Resolvido: z ao quadrado tem um polo duplo no infinito
 
-Study $f(z)=z^2$ at $\infty$ via $w=1/z$:
-1. Substitute: $g(w)=f(1/w)=w^{-2}$.
-2. Read the singularity: a pole of order 2 at $w=0$.
-3. Conclude $z^2$ has a double pole at $\infty$ on the sphere.
+Estude $f(z)=z^2$ em $\infty$ por meio de $w=1/z$:
+1. Substitua: $g(w)=f(1/w)=w^{-2}$.
+2. Leia a singularidade: um polo de ordem 2 em $w=0$.
+3. Conclua que $z^2$ tem um polo duplo em $\infty$ na esfera.
 
-So meromorphic functions on the sphere are exactly rational functions: poles of finite order everywhere including $\infty$ leave only quotients of polynomials.
+Assim, as funções meromorfas na esfera são exatamente as funções racionais: polos de ordem finita em toda parte, incluindo $\infty$, deixam apenas quocientes de polinômios.

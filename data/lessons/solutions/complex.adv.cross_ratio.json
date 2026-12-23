@@ -1,19 +1,19 @@
 {
   "concept": "complex.adv.cross_ratio",
-  "setup": "The points are \\(z_1 = [[z1]]\\), \\(z_2 = [[z2]]\\), \\(z_3 = [[z3]]\\) and \\(z_4 = [[z4]]\\).",
+  "setup": "Os pontos são \\(z_1 = [[z1]]\\), \\(z_2 = [[z2]]\\), \\(z_3 = [[z3]]\\) e \\(z_4 = [[z4]]\\).",
   "steps": [
     {
       "fact": "numerator",
-      "say": "The numerator is \\((z_3 - z_1)(z_4 - z_2) = [[numerator]]\\)."
+      "say": "O numerador é \\((z_3 - z_1)(z_4 - z_2) = [[numerator]]\\)."
     },
     {
       "fact": "denominator",
-      "say": "The denominator is \\((z_3 - z_2)(z_4 - z_1) = [[denominator]]\\)."
+      "say": "O denominador é \\((z_3 - z_2)(z_4 - z_1) = [[denominator]]\\)."
     },
     {
       "fact": "value",
-      "say": "So the cross-ratio is \\([[numerator]]/[[denominator]] = [[value]]\\), and it is real because the four points are collinear."
+      "say": "Assim, a razão cruzada é \\([[numerator]]/[[denominator]] = [[value]]\\), e ela é real porque os quatro pontos são colineares."
     }
   ],
-  "answer": "So the cross-ratio is \\([[value]]\\)."
+  "answer": "Portanto, a razão cruzada é \\([[value]]\\)."
 }

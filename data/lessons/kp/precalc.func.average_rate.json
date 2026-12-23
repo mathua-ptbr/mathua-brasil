@@ -1,29 +1,29 @@
 [
   {
-    "label": "Secant Lines and Average Rate",
-    "section": "Secant Lines and Average Rate",
+    "label": "Retas secantes e taxa média",
+    "section": "Retas secantes e taxa média",
     "subgoals": [
-      "Identify the two points that define a secant line",
-      "Write the average rate of change as a difference quotient",
-      "Interpret the sign of the result"
+      "Identificar os dois pontos que definem uma reta secante",
+      "Escrever a taxa de variação média como um quociente de diferenças",
+      "Interpretar o sinal do resultado"
     ]
   },
   {
-    "label": "Computing an Average Rate",
-    "section": "Computing an Average Rate",
+    "label": "Calculando uma taxa média",
+    "section": "Cálculo de uma taxa média",
     "subgoals": [
-      "Evaluate the function at both endpoints",
-      "Subtract and divide by the interval length",
-      "Use the result in an applied context"
+      "Calcular o valor da função nos dois extremos",
+      "Subtrair e dividir pelo comprimento do intervalo",
+      "Usar o resultado em um contexto aplicado"
     ]
   },
   {
-    "label": "Average Rate as a Bridge to the Derivative",
-    "section": "Average Rate as a Bridge to the Derivative",
+    "label": "Taxa média como ponte para a derivada",
+    "section": "Taxa média como ponte para a derivada",
     "subgoals": [
-      "Explain how a secant line becomes a tangent line",
-      "Connect average rate to instantaneous rate",
-      "Recognise average rate in velocity and cost problems"
+      "Explicar como uma reta secante se torna uma reta tangente",
+      "Relacionar taxa média e taxa instantânea",
+      "Reconhecer a taxa média em problemas de velocidade e de custo"
     ]
   }
 ]

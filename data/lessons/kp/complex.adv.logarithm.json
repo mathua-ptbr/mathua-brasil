@@ -1,29 +1,29 @@
 [
   {
-    "label": "Principal value selection",
-    "section": "The principal logarithm",
+    "label": "Escolha do valor principal",
+    "section": "O logaritmo principal",
     "subgoals": [
-      "Restrict Arg to (-pi, pi]",
-      "Compute Log(-sqrt(3)-i) = ln 2 - 5pi i/6",
-      "Separate Log from the full set log"
+      "Restringir Arg a (-pi, pi]",
+      "Calcular Log(-sqrt(3)-i) = ln 2 - 5pi i/6",
+      "Separar Log do conjunto completo log"
     ]
   },
   {
-    "label": "Cuts enable branches",
-    "section": "Logarithmic branches and branch cuts",
+    "label": "Cortes permitem ramos",
+    "section": "Ramos logarítmicos e cortes de ramificação",
     "subgoals": [
-      "Circle the origin and watch constancy fail",
-      "Delete a ray to restore continuity",
-      "Differ two branches by 2m pi i"
+      "Circundar a origem e observar a falha da constância",
+      "Remover uma semirreta para restaurar a continuidade",
+      "Diferenciar dois ramos por 2m pi i"
     ]
   },
   {
-    "label": "Product law needs correction",
-    "section": "Logarithmic identities and their restrictions",
+    "label": "A lei do produto precisa de correção",
+    "section": "Identidades logarítmicas e suas restrições",
     "subgoals": [
-      "Add principal arguments naively",
-      "Detect exit from (-pi, pi]",
-      "Subtract 2m pi i back inside"
+      "Somar argumentos principais de forma ingênua",
+      "Detectar a saída de (-pi, pi]",
+      "Subtrair 2m pi i para voltar ao intervalo"
     ]
   }
 ]

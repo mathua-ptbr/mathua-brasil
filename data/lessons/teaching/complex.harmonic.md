@@ -1,30 +1,30 @@
-# Harmonic Functions and Mean Value
+# Funções Harmônicas e Valor Médio
 
-**Harmonic:** $u(x,y)$ is harmonic if $\Delta u=u_{xx}+u_{yy}=0$. The real and imaginary parts of any analytic $f=u+iv$ are harmonic by CR; on a simply connected domain every harmonic $u$ has a conjugate $v$ making $u+iv$ analytic.
+**Harmônica:** $u(x,y)$ é harmônica se $\Delta u=u_{xx}+u_{yy}=0$. As partes real e imaginária de qualquer $f=u+iv$ analítica são harmônicas pelas equações de Cauchy-Riemann; em um domínio simplesmente conexo, toda $u$ harmônica tem uma conjugada $v$ que torna $u+iv$ analítica.
 
-## Worked: x squared minus y squared is harmonic
+## Resolvido: x ao quadrado menos y ao quadrado é harmônica
 
-Test $u=x^2-y^2$:
-1. Differentiate twice in $x$: $u_x=2x$, then $u_{xx}=2$.
-2. Differentiate twice in $y$: $u_y=-2y$, then $u_{yy}=-2$.
-3. Add: $\Delta u=2+(-2)=0$.
+Teste $u=x^2-y^2$:
+1. Derive duas vezes em $x$: $u_x=2x$, então $u_{xx}=2$.
+2. Derive duas vezes em $y$: $u_y=-2y$, então $u_{yy}=-2$.
+3. Some: $\Delta u=2+(-2)=0$.
 
-So $u$ is harmonic; it is $\operatorname{Re} z^2$, and indeed the real part of every analytic function passes the Laplacian test.
+Logo $u$ é harmônica; ela é $\operatorname{Re} z^2$, e de fato a parte real de toda função analítica passa no teste do laplaciano.
 
-## Worked: recovering the conjugate of x squared minus y squared
+## Resolvido: recuperando a conjugada de x ao quadrado menos y ao quadrado
 
-Find $v$ with $u+iv$ analytic for $u=x^2-y^2$:
-1. Use $v_x=-u_y$: here $u_y=-2y$, so $v_x=2y$, giving $v=2xy+h(y)$.
-2. Use $v_y=u_x$: here $u_x=2x$, and $v_y=2x+h'(y)$, so $h'(y)=0$.
-3. Take $h=0$: the conjugate is $v=2xy$, and $u+iv=z^2$.
+Encontre $v$ tal que $u+iv$ seja analítica para $u=x^2-y^2$:
+1. Use $v_x=-u_y$: aqui $u_y=-2y$, então $v_x=2y$, o que dá $v=2xy+h(y)$.
+2. Use $v_y=u_x$: aqui $u_x=2x$, e $v_y=2x+h'(y)$, então $h'(y)=0$.
+3. Tome $h=0$: a conjugada é $v=2xy$, e $u+iv=z^2$.
 
-So harmonic conjugates come from integrating CR: the two equations determine $v$ up to an additive constant.
+Assim, as conjugadas harmônicas vêm da integração das equações de Cauchy-Riemann: as duas equações determinam $v$ a menos de uma constante aditiva.
 
-## Worked: mean value on x squared minus y squared
+## Resolvido: valor médio em x ao quadrado menos y ao quadrado
 
-Average $u=x^2-y^2$ over the circle of radius $r$ around the origin:
-1. Parametrize: $x=r\cos t$, $y=r\sin t$, so $u=r^2(\cos^2 t-\sin^2 t)=r^2\cos 2t$.
-2. Average $t$ from 0 to $2\pi$: $\cos 2t$ averages to 0.
-3. Compare with the center: $u(0,0)=0$, matching the average.
+Média de $u=x^2-y^2$ sobre a circunferência de raio $r$ em torno da origem:
+1. Parametrize: $x=r\cos t$, $y=r\sin t$, então $u=r^2(\cos^2 t-\sin^2 t)=r^2\cos 2t$.
+2. Faça a média de $t$ de 0 a $2\pi$: $\cos 2t$ tem média 0.
+3. Compare com o centro: $u(0,0)=0$, coincidindo com a média.
 
-So harmonic functions satisfy the mean value property: $u(a)$ equals the average of $u$ over any surrounding circle, which also forces non-constant harmonic functions to take maxima only on the boundary.
+Assim, funções harmônicas satisfazem a propriedade do valor médio: $u(a)$ é igual à média de $u$ sobre qualquer circunferência ao seu redor, o que também força funções harmônicas não constantes a assumir máximos apenas na fronteira.

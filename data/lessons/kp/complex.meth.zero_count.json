@@ -1,29 +1,29 @@
 [
   {
-    "label": "Principle",
-    "section": "Principle",
+    "label": "Princípio",
+    "section": "Princípio",
     "subgoals": [
-      "Count zeros",
-      "Count poles",
-      "Subtract and compare with the winding"
+      "Contar zeros",
+      "Contar polos",
+      "Subtrair e comparar com o número de voltas"
     ]
   },
   {
-    "label": "Polynomials",
-    "section": "Polynomials",
+    "label": "Polinômios",
+    "section": "Polinômios",
     "subgoals": [
-      "Use the degree",
-      "Check the contour",
-      "Read the count"
+      "Usar o grau",
+      "Verificar o contorno",
+      "Ler a contagem"
     ]
   },
   {
-    "label": "Entire functions",
-    "section": "Entire functions",
+    "label": "Funções inteiras",
+    "section": "Funções inteiras",
     "subgoals": [
-      "Test for zeros",
-      "Check the winding",
-      "Decide the count"
+      "Testar quanto a zeros",
+      "Verificar o número de voltas",
+      "Decidir a contagem"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Associates and factorisation
+# Associados e fatoração
 
-Associates differ by multiplication by a unit, so every nonzero Gaussian integer has four associates, all with the same norm.
+Associados diferem por multiplicação por uma unidade, então todo inteiro gaussiano não nulo tem quatro associados, todos com a mesma norma.
 
-## The associate class
+## A classe de associados
 
-The associates of \(z\) are \(z,-z,iz,-iz\). They occupy four points of the square lattice at the same distance from the origin.
+Os associados de \(z\) são \(z,-z,iz,-iz\). Eles ocupam quatro pontos da rede quadrada à mesma distância da origem.
 
-## Norm and associates
+## Norma e associados
 
-Multiplication by a unit does not change the norm, so all four associates share \(N(z)\).
+A multiplicação por uma unidade não altera a norma, então os quatro associados compartilham \(N(z)\).
 
-## Choosing a representative
+## Escolhendo um representante
 
-A factorisation is unique only after associates are identified, so a canonical representative is chosen by a rule such as positive real part.
+Uma fatoração é única apenas depois que os associados são identificados, então um representante canônico é escolhido por uma regra como parte real positiva.
 
-To check your understanding, list the four associates, compare the norms and pick a canonical associate.
+Para verificar sua compreensão, liste os quatro associados, compare as normas e escolha um associado canônico.
 
-Associates are the Gaussian version of a sign, and factorisation is unique only up to them.
+Associados são a versão gaussiana de um sinal, e a fatoração é única apenas a menos deles.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

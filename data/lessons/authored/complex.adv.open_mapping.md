@@ -1,17 +1,17 @@
-# The open mapping theorem
+# O teorema da aplicação aberta
 
-A nonconstant analytic function maps open sets to open sets. This rules out a nonconstant analytic function that collapses an open set to a point.
+Uma função analítica não constante leva conjuntos abertos em conjuntos abertos. Isso descarta uma função analítica não constante que colapsa um conjunto aberto em um ponto.
 
-## Identify an open image
+## Identificar uma imagem aberta
 
-The image of an open disk under a nonconstant analytic map is open. A constant map has a one-point image, which is not open. The theorem is local and does not require a global inverse.
+A imagem de um disco aberto sob uma aplicação analítica não constante é aberta. Uma aplicação constante tem imagem de um único ponto, que não é aberta. O teorema é local e não exige uma inversa global.
 
-## Test the hypothesis
+## Testar a hipótese
 
-The function must be analytic on the open set and not constant there. A zero derivative at one point does not make the function constant. The theorem still applies near that point.
+A função deve ser analítica no conjunto aberto e não constante nele. Uma derivada nula em um ponto não torna a função constante. O teorema ainda se aplica nas proximidades desse ponto.
 
-## Apply the theorem
+## Aplicar o teorema
 
-Openness implies that a nonconstant analytic function cannot have a local maximum of its modulus. It also implies that zeros are isolated. The theorem is the source of many maximum-principle arguments.
+A abertura implica que uma função analítica não constante não pode ter um máximo local de seu módulo. Também implica que os zeros são isolados. O teorema é a origem de muitos argumentos do princípio do máximo.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de prática pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

@@ -1,21 +1,21 @@
-# End behavior
+# Comportamento no infinito
 
-End behavior describes what a function does as its input grows without bound in either direction. For polynomials the leading term decides it.
+O comportamento no infinito descreve o que uma função faz quando sua entrada cresce sem limite em qualquer direção. Para polinômios, o termo dominante decide isso.
 
-## Leading term
+## Termo dominante
 
-The term of highest degree dominates for large inputs, so the sign and degree of that term fix both ends of the graph.
+O termo de maior grau domina para entradas grandes, então o sinal e o grau desse termo fixam as duas extremidades do gráfico.
 
-## Even and odd degree
+## Grau par e grau ímpar
 
-An even-degree leading term sends both ends the same way. An odd-degree term sends them in opposite directions.
+Um termo dominante de grau par leva as duas extremidades para o mesmo lado. Um termo de grau ímpar as leva em direções opostas.
 
-## Rational functions
+## Funções racionais
 
-A rational function follows the ratio of its leading terms, which produces a horizontal asymptote, a slant asymptote or unbounded growth.
+Uma função racional segue a razão de seus termos dominantes, o que produz uma assíntota horizontal, uma assíntota oblíqua ou crescimento ilimitado.
 
-To check your understanding, identify the highest degree, check the parity and compare degrees.
+Para verificar sua compreensão, identifique o maior grau, verifique a paridade e compare os graus.
 
-Write end behavior as a limit statement, because the graph never reaches the end.
+Escreva o comportamento no infinito como uma afirmação de limite, porque o gráfico nunca alcança a extremidade.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

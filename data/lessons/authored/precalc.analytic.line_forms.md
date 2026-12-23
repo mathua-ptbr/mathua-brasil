@@ -1,21 +1,21 @@
-# Forms of a line
+# Formas de uma reta
 
-A line can be written in slope-intercept, point-slope or standard form. Each form displays different information and converts to the others by rearrangement.
+Uma reta pode ser escrita na forma reduzida, na forma ponto-inclinação ou na forma geral. Cada forma exibe informações diferentes e se converte nas outras por meio de rearranjos.
 
-## Slope-intercept
+## Forma reduzida
 
-The form y = mx + b displays the slope and the y-intercept directly, which suits graphing.
+A forma y = mx + b exibe o coeficiente angular e a interseção com o eixo y diretamente, o que é adequado para esboçar o gráfico.
 
-## Point-slope
+## Forma ponto-inclinação
 
-The form through a known point displays the slope and one point, which suits construction from data.
+A forma que passa por um ponto conhecido exibe o coeficiente angular e um ponto, o que é adequado para construir a equação a partir de dados.
 
-## Standard form
+## Forma geral
 
-The form with both variables on one side suits systems and intercept finding, and its coefficients can be scaled without changing the line.
+A forma com ambas as variáveis em um mesmo lado é adequada para sistemas e para encontrar as interseções, e seus coeficientes podem ser multiplicados por um mesmo fator sem alterar a reta.
 
-To check your understanding, read the slope, use a known point and collect the variables.
+Para verificar sua compreensão, leia o coeficiente angular, use um ponto conhecido e agrupe as variáveis.
 
-The same line has infinitely many equations, so a form is a presentation rather than a fact.
+A mesma reta tem infinitas equações, então uma forma é uma apresentação, e não um fato.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, e não uma aproximação.

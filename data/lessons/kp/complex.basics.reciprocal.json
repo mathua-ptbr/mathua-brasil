@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplying by the conjugate",
-    "section": "Multiplying by the conjugate",
+    "label": "Multiplicando pelo conjugado",
+    "section": "Multiplicando pelo conjugado",
     "subgoals": [
-      "Multiply above and below",
-      "Simplify the denominator to a^2+b^2",
-      "Keep the numerator complex"
+      "Multiplicar em cima e embaixo",
+      "Simplificar o denominador para a^2+b^2",
+      "Manter o numerador complexo"
     ]
   },
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Divide the conjugate's parts by the modulus squared",
-      "Flip the imaginary sign",
-      "Note the one number with no reciprocal"
+      "Dividir as partes do conjugado pelo módulo ao quadrado",
+      "Inverter o sinal da parte imaginária",
+      "Observar o único número sem inverso"
     ]
   },
   {
-    "label": "What the answer looks like",
-    "section": "What the answer looks like",
+    "label": "Como é a resposta",
+    "section": "Como é a resposta",
     "subgoals": [
-      "Write rational coefficients",
-      "Accept an equivalent decimal",
-      "Check by multiplying back"
+      "Escrever coeficientes racionais",
+      "Aceitar um decimal equivalente",
+      "Conferir multiplicando de volta"
     ]
   }
 ]

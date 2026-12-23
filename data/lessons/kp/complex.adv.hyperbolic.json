@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cosh of an imaginary angle",
-    "section": "Cosh of an imaginary angle",
+    "label": "Cosseno hiperbólico de um ângulo imaginário",
+    "section": "Cosseno hiperbólico de um ângulo imaginário",
     "subgoals": [
-      "Substitute x = i theta",
-      "Recognise the cosine sum",
-      "Conclude cosh(i theta) = cos theta"
+      "Substituir x = i teta",
+      "Reconhecer a soma de cossenos",
+      "Concluir que cosh(i teta) = cos teta"
     ]
   },
   {
-    "label": "Sinh of an imaginary angle",
-    "section": "Sinh of an imaginary angle",
+    "label": "Seno hiperbólico de um ângulo imaginário",
+    "section": "Seno hiperbólico de um ângulo imaginário",
     "subgoals": [
-      "Substitute x = i theta",
-      "Use the sine difference",
-      "Keep the factor i"
+      "Substituir x = i teta",
+      "Usar a diferença de senos",
+      "Manter o fator i"
     ]
   },
   {
-    "label": "The rotation reading",
-    "section": "The rotation reading",
+    "label": "A leitura como rotação",
+    "section": "A leitura por rotação",
     "subgoals": [
-      "See an imaginary hyperbolic angle as a rotation",
-      "Compare the addition formulas",
-      "Relate the Pythagorean identities"
+      "Ver um ângulo hiperbólico imaginário como uma rotação",
+      "Comparar as fórmulas de adição",
+      "Relacionar as identidades pitagóricas"
     ]
   }
 ]

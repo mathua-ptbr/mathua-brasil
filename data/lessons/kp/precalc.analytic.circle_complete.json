@@ -1,29 +1,29 @@
 [
   {
-    "label": "Completing the square",
-    "section": "Completing the square",
+    "label": "Completar quadrados",
+    "section": "Completar quadrados",
     "subgoals": [
-      "Group the terms",
-      "Add half-coefficient squares",
-      "Balance both sides"
+      "Agrupar os termos",
+      "Somar os quadrados da metade dos coeficientes",
+      "Equilibrar os dois lados"
     ]
   },
   {
-    "label": "Reading the centre",
-    "section": "Reading the centre",
+    "label": "Ler o centro",
+    "section": "Lendo o centro",
     "subgoals": [
-      "Read the shifts",
-      "Reverse the signs",
-      "State the centre"
+      "Ler os deslocamentos",
+      "Inverter os sinais",
+      "Indicar o centro"
     ]
   },
   {
-    "label": "The radius",
-    "section": "The radius",
+    "label": "O raio",
+    "section": "O raio",
     "subgoals": [
-      "Isolate the constant",
-      "Take the root",
-      "Check the sign"
+      "Isolar a constante",
+      "Extrair a raiz",
+      "Verificar o sinal"
     ]
   }
 ]

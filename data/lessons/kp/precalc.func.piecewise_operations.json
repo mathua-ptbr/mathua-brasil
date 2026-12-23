@@ -1,29 +1,29 @@
 [
   {
-    "label": "Combining branches",
-    "section": "Combining branches",
+    "label": "Combinando os ramos",
+    "section": "Combinando ramos",
     "subgoals": [
-      "State the relation used in combining branches",
-      "Identify the quantities in the combining branches step",
-      "Carry out the combining branches computation"
+      "Enunciar a relação usada na combinação dos ramos",
+      "Identificar as quantidades na etapa de combinação dos ramos",
+      "Realizar o cálculo da combinação dos ramos"
     ]
   },
   {
-    "label": "Common domain",
-    "section": "Common domain",
+    "label": "Domínio comum",
+    "section": "Domínio comum",
     "subgoals": [
-      "State the relation used in common domain",
-      "Identify the quantities in the common domain step",
-      "Carry out the common domain computation"
+      "Enunciar a relação usada no domínio comum",
+      "Identificar as quantidades na etapa do domínio comum",
+      "Realizar o cálculo do domínio comum"
     ]
   },
   {
-    "label": "Reading the result",
-    "section": "Reading the result",
+    "label": "Leitura do resultado",
+    "section": "Lendo o resultado",
     "subgoals": [
-      "State the relation used in reading the result",
-      "Identify the quantities in the reading the result step",
-      "Carry out the reading the result computation"
+      "Enunciar a relação usada na leitura do resultado",
+      "Identificar as quantidades na etapa de leitura do resultado",
+      "Realizar o cálculo da leitura do resultado"
     ]
   }
 ]

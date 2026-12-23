@@ -1,17 +1,17 @@
-# Analytic continuation
+# Continuação analítica
 
-Analytic continuation extends a power series beyond its original disk along paths that avoid singularities.
+A continuação analítica estende uma série de potências além do seu disco original ao longo de caminhos que evitam singularidades.
 
-## Continue a power series
+## Continue uma série de potências
 
-Re-expand the function around a new centre inside the old disk. The new series has its own radius. Repeating the process follows a path through the domain.
+Reexpanda a função em torno de um novo centro dentro do disco antigo. A nova série tem seu próprio raio. Repetir o processo percorre um caminho pelo domínio.
 
-## Find the new radius
+## Encontre o novo raio
 
-The radius is the distance from the new centre to the nearest singularity. The singularity may be a pole, a branch point or a natural boundary. The radius is not changed by the old series once the new centre is chosen.
+O raio é a distância do novo centro até a singularidade mais próxima. A singularidade pode ser um polo, um ponto de ramificação ou uma fronteira natural. O raio não é alterado pela série antiga uma vez escolhido o novo centro.
 
-## Identify the obstruction
+## Identifique a obstrução
 
-A singularity blocks continuation along some paths. A branch point may allow continuation around it but not through it. A natural boundary blocks every path.
+Uma singularidade bloqueia a continuação ao longo de alguns caminhos. Um ponto de ramificação pode permitir a continuação ao redor dele, mas não através dele. Uma fronteira natural bloqueia todos os caminhos.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

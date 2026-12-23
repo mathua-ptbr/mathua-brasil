@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Average the x values",
-      "Average the y values",
-      "Write the point"
+      "Calcular a média dos valores de x",
+      "Calcular a média dos valores de y",
+      "Escrever o ponto"
     ]
   },
   {
-    "label": "Missing endpoint",
-    "section": "Missing endpoint",
+    "label": "Extremo desconhecido",
+    "section": "Extremidade desconhecida",
     "subgoals": [
-      "Double the midpoint",
-      "Subtract the known point",
-      "State the endpoint"
+      "Dobrar o ponto médio",
+      "Subtrair o ponto conhecido",
+      "Indicar o extremo"
     ]
   },
   {
-    "label": "Three dimensions",
-    "section": "Three dimensions",
+    "label": "Três dimensões",
+    "section": "Três dimensões",
     "subgoals": [
-      "Average each coordinate",
-      "Keep the order",
-      "Write the triple"
+      "Calcular a média de cada coordenada",
+      "Manter a ordem",
+      "Escrever o terno"
     ]
   }
 ]

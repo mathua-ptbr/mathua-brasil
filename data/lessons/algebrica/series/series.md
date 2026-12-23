@@ -1,124 +1,124 @@
-> Content sourced from [Algebrica](https://algebrica.org/series/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/series/), CC BY-NC 4.0
 
-## What is a series
+## O que é uma série
 
-The concept of a **series** is closely tied to infinite [sequences](<../sequences>) of [real numbers](<../types-of-numbers>), with the main goal of studying the behavior of their infinite sum. This involves determining whether the sum approaches a finite [limit](<../limits>) (convergence) or grows without bound (divergence). From a formal point of view, let \(\lbrace a_n \rbrace_{n \in \mathbb{N}}\) be a sequence of real numbers. We define the partial sums of the sequence as follows:
+O conceito de **série** está intimamente ligado ao de [sequências](<../sequences>) infinitas de [números reais](<../types-of-numbers>), tendo como objetivo principal estudar o comportamento de sua soma infinita. Isso envolve determinar se a soma se aproxima de um [limite](<../limits>) finito (convergência) ou cresce sem limite (divergência). Do ponto de vista formal, seja \(\lbrace a_n \rbrace_{n \in \mathbb{N}}\) uma sequência de números reais. Definimos as somas parciais da sequência da seguinte forma:
 
 \[\begin{align} s_1 &= a_1\\\\[0.5em] s_2 &= a_1 + a_2 \\\\[0.5em] s_3 &= a_1 + a_2 + a_3 \\\\[0.5em] \vdots \\\\[0.5em] s_n &= a_1 + a_2 + \cdots + a_n \end{align} \]
 
-The sequence \({s_n}\), with \(n \geq 1 \), is called the sequence of partial sums, and each term is given by:
+A sequência \({s_n}\), com \(n \geq 1 \), é chamada de sequência das somas parciais, e cada termo é dado por:
 
 \[s_n = \sum_{k=1}^{n} a_k \]
 
-A series with general term \(a_k\) is defined as the formal expression:
+Uma série de termo geral \(a_k\) é definida como a expressão formal:
 
 \[\sum_{k=1}^{\infty} a_k \]
 
-## Nature of a series
+## Natureza de uma série
 
-The nature of a series is determined by analyzing the limit of its sequence of partial sums:
+A natureza de uma série é determinada analisando o limite de sua sequência de somas parciais:
 
 \[\lim_{n \to \infty} s_n = \lim_{n \to \infty} \sum_{k=1}^{n} a_k \]
 
-  * If the limit exists and is finite, the series \(\sum a_n\) is said to converge. In this case, the value of the limi is called the sum of the series.
-  * If the limit is \(+\infty\) or \(-\infty\), the series \(\sum a_n\) is said to diverge.
-  * In all other cases, such as when the limit does not exist or oscillates, the series \(\sum a_n\) is considered indeterminate.
+  * Se o limite existe e é finito, diz-se que a série \(\sum a_n\) converge. Nesse caso, o valor do limite é chamado de soma da série.
+  * Se o limite é \(+\infty\) ou \(-\infty\), diz-se que a série \(\sum a_n\) diverge.
+  * Em todos os outros casos, como quando o limite não existe ou oscila, a série \(\sum a_n\) é considerada indeterminada.
 
 
-A series \(\sum a_k\) is said to **converge absolutely** if the series of [absolute values](<../absolute-value>) \(\sum |a_k|\) also converges. That is, the convergence is not affected by the signs of the terms.
+Diz-se que uma série \(\sum a_k\) **converge absolutamente** se a série de [valores absolutos](<../absolute-value>) \(\sum |a_k|\) também converge. Ou seja, a convergência não é afetada pelos sinais dos termos.
 
-##### The expression “sum of a series” is a conventional term: since infinitely many terms are involved, it is not a finite sum in the traditional sense, but the limit of the sequence of partial sums.
+##### A expressão “soma de uma série” é um termo convencional: como estão envolvidos infinitos termos, não se trata de uma soma finita no sentido tradicional, mas do limite da sequência das somas parciais.
 
-Altering a finite number of terms in the series does not affect its convergence or divergence. That is, two series that differ only by finitely many terms share the same convergence nature. However, they do not necessarily have the same sum.
+Alterar um número finito de termos da série não afeta sua convergência ou divergência. Ou seja, duas séries que diferem apenas por um número finito de termos têm a mesma natureza de convergência. No entanto, elas não têm necessariamente a mesma soma.
 
-## Necessary condition for convergence
+## Condição necessária para a convergência
 
-Suppose that the series \(\sum_{n=1}^{\infty} a_n\) is convergent. As discussed above, this means that the sequence of partial sums converges to a finite limit. A necessary condition for convergence is:
+Suponha que a série \(\sum_{n=1}^{\infty} a_n\) seja convergente. Como discutido acima, isso significa que a sequência das somas parciais converge para um limite finito. Uma condição necessária para a convergência é:
 
 \[\lim_{n \to \infty} a_n = 0 \]
 
-In other words, the general term of the series must tend to zero. However, this condition is not sufficient: the fact that \(a_n \to 0\) does not guarantee that the series converges.
+Em outras palavras, o termo geral da série deve tender a zero. No entanto, essa condição não é suficiente: o fato de \(a_n \to 0\) não garante que a série converge.
 
 
-This property can be proven by analyzing the sequence of partial sums \({s_n}\), where:
+Essa propriedade pode ser demonstrada analisando a sequência das somas parciais \({s_n}\), em que:
 
 \[s_n = \sum_{k=1}^{n} a_k \]
 
-By definition, if the series converges, this sequence must tend to a finite limit. Let \(S\) be the sum of the series; then:
+Por definição, se a série converge, essa sequência deve tender a um limite finito. Seja \(S\) a soma da série; então:
 
 \[S = \lim_{n \to \infty} s_n = \lim_{n \to \infty} s_{n-1} \]
 
-Since both \(s_n\) and \(s_{n-1}\) converge to the same limit \(S\), the difference between consecutive partial sums must tend to zero:
+Como tanto \(s_n\) quanto \(s_{n-1}\) convergem para o mesmo limite \(S\), a diferença entre somas parciais consecutivas deve tender a zero:
 
 \[\lim_{n \to \infty} (s_n - s_{n-1}) = \lim_{n \to \infty} a_n = S - S = 0 \]
 
-## Linear properties of series
+## Propriedades lineares das séries
 
-Let \(\sum_{k=1}^{\infty} a_k\) be a convergent series, and let \(\lambda \in \mathbb{R}\), \(\lambda \ne 0\). Then the series \(\sum_{k=1}^{\infty} \lambda a_k\) also converges, and its sum is:
+Seja \(\sum_{k=1}^{\infty} a_k\) uma série convergente, e seja \(\lambda \in \mathbb{R}\), \(\lambda \ne 0\). Então a série \(\sum_{k=1}^{\infty} \lambda a_k\) também converge, e sua soma é:
 
 \[\sum_{k=1}^{\infty} \lambda a_k = \lambda \sum_{k=0}^{\infty} a_k \]
 
 
-If both series \(\sum_{k=1}^{\infty} a_k\) and \(\sum_{k=1}^{\infty} b_k\) converge, then their term-by-term sum also defines a convergent series:
+Se ambas as séries \(\sum_{k=1}^{\infty} a_k\) e \(\sum_{k=1}^{\infty} b_k\) convergem, então sua soma termo a termo também define uma série convergente:
 
 \[\sum_{k=1}^{\infty} (a_k + b_k) \]
 
-Moreover, the sum of the resulting series is equal to the sum of the individual series:
+Além disso, a soma da série resultante é igual à soma das séries individuais:
 
 \[\sum_{k=1}^{\infty} (a_k + b_k) = \sum_{k=1}^{\infty} a_k + \sum_{k=1}^{\infty} b_k \]
 
-## Well-known series
+## Séries conhecidas
 
-Consider the following series:
+Considere a seguinte série:
 
 \[\sum_{n=1}^{\infty} \frac{1}{n} = 1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{n} + \cdots \]
 
-The series is called the harmonic series, and it is divergent.
+A série é chamada de série harmônica, e é divergente.
 
 
-The following series is called the [generalized harmonic series](<../harmonic-series>):
+A série a seguir é chamada de [série harmônica generalizada](<../harmonic-series>):
 
 \[\sum_{n=1}^{\infty} \frac{1}{n^p} = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \cdots + \frac{1}{n^p} + \cdots, \quad p \in \mathbb{R} \]
 
-The convergence of the series depends on the value of \(p\):
+A convergência da série depende do valor de \(p\):
 
-  * If \(p > 1\) the series converges.
-  * If \(p \leq 1\) the series diverges.
+  * Se \(p > 1\) a série converge.
+  * Se \(p \leq 1\) a série diverge.
 
 
-Consider the [geometric series](<../geometric-series/>) of ratio \(q\):
+Considere a [série geométrica](<../geometric-series/>) de razão \(q\):
 
 \[\sum_{n=0}^{\infty} q^n = 1 + q + q^2 + q^3 + \cdots + q^n + \cdots \]
 
-The convergence of the series depends on the value of \(q\):
+A convergência da série depende do valor de \(q\):
 
-  * If \(-1 < q < 1\), the series converges.
-  * If \(q \geq 1\), the series diverges.
-  * If \(q \leq -1\), the series is irregular (diverges or oscillates).
+  * Se \(-1 < q < 1\), a série converge.
+  * Se \(q \geq 1\), a série diverge.
+  * Se \(q \leq -1\), a série é irregular (diverge ou oscila).
 
 
-Consider the following series, known as a telescoping series:
+Considere a seguinte série, conhecida como série telescópica:
 
 \[\sum_{n=1}^{\infty} \frac{1}{n(n+1)} = \frac{1}{2} + \frac{1}{6} + \cdots + \frac{1}{n(n+1)} + \cdots = 1 \]
 
-This series is convergent.
+Essa série é convergente.
 
-## Glossary
+## Glossário
 
-  * Series: the limit of the sum of the terms of a sequence.
+  * Série: o limite da soma dos termos de uma sequência.
 
-  * Sequence: an ordered list of numbers.
+  * Sequência: uma lista ordenada de números.
 
-  * Partial sums \( s_n \): the sum of the first \( n \) terms of a sequence.
+  * Somas parciais \( s_n \): a soma dos primeiros \( n \) termos de uma sequência.
 
-  * Convergence: a series converges if the limit of its sequence of partial sums is a finite number.
+  * Convergência: uma série converge se o limite de sua sequência de somas parciais é um número finito.
 
-  * Converge absolutely: a series \( \sum a_k \) converges absolutely if the series of absolute values \( \sum |a_k| \) converges.
+  * Convergir absolutamente: uma série \( \sum a_k \) converge absolutamente se a série de valores absolutos \( \sum |a_k| \) converge.
 
-  * Divergence: a series diverges if the limit of its sequence of partial sums is \( +\infty \) or \( -\infty \).
+  * Divergência: uma série diverge se o limite de sua sequência de somas parciais é \( +\infty \) ou \( -\infty \).
 
-  * Indeterminate: a series is indeterminate if the limit of its sequence of partial sums does not exist or oscillates.
+  * Indeterminada: uma série é indeterminada se o limite de sua sequência de somas parciais não existe ou oscila.
 
-  * Sum of the series: the finite limit of the sequence of partial sums for a convergent series.
+  * Soma da série: o limite finito da sequência de somas parciais de uma série convergente.
 
-  * General term \( a_n \) or \( a_k \): the formula or expression that defines each term of a sequence or series.
+  * Termo geral \( a_n \) ou \( a_k \): a fórmula ou expressão que define cada termo de uma sequência ou série.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The rule",
-    "section": "The rule",
+    "label": "A regra",
+    "section": "A regra",
     "subgoals": [
-      "Square the unknown side",
-      "Add the other squares",
-      "Subtract the cosine term"
+      "Elevar ao quadrado o lado desconhecido",
+      "Somar os outros quadrados",
+      "Subtrair o termo do cosseno"
     ]
   },
   {
-    "label": "Finding an angle",
-    "section": "Finding an angle",
+    "label": "Determinar um ângulo",
+    "section": "Determinar um ângulo",
     "subgoals": [
-      "Rearrange for cosine",
-      "Take the inverse",
-      "Check the range"
+      "Reorganizar para o cosseno",
+      "Aplicar a função inversa",
+      "Verificar o intervalo"
     ]
   },
   {
-    "label": "Right-triangle check",
-    "section": "Right-triangle check",
+    "label": "Verificação no triângulo retângulo",
+    "section": "Verificação no triângulo retângulo",
     "subgoals": [
-      "Set the angle to a right angle",
-      "Drop the cosine term",
-      "Recover Pythagoras"
+      "Definir o ângulo como reto",
+      "Eliminar o termo do cosseno",
+      "Recuperar o teorema de Pitágoras"
     ]
   }
 ]

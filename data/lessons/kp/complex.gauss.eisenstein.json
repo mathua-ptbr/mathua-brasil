@@ -1,29 +1,29 @@
 [
   {
-    "label": "The ring",
-    "section": "The ring",
+    "label": "O anel",
+    "section": "O anel",
     "subgoals": [
-      "Use the cube-root relation",
-      "Reduce a power of omega",
-      "Identify the lattice"
+      "Usar a relação da raiz cúbica",
+      "Reduzir uma potência de ômega",
+      "Identificar a rede"
     ]
   },
   {
-    "label": "The norm",
-    "section": "The norm",
+    "label": "A norma",
+    "section": "A norma",
     "subgoals": [
-      "Compute the norm",
-      "Check positivity",
-      "Compare with the Gaussian norm"
+      "Calcular a norma",
+      "Verificar a positividade",
+      "Comparar com a norma gaussiana"
     ]
   },
   {
-    "label": "Units and primes",
-    "section": "Units and primes",
+    "label": "Unidades e primos",
+    "section": "Unidades e primos",
     "subgoals": [
-      "Count the units",
-      "List them",
-      "State the Euclidean property"
+      "Contar as unidades",
+      "Listá-las",
+      "Enunciar a propriedade euclidiana"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Zeros of complex trigonometric functions
+# Zeros de funções trigonométricas complexas
 
-Complex sine and cosine are defined through exponentials. Their zeros are real and evenly spaced.
+O seno e o cosseno complexos são definidos por meio de exponenciais. Seus zeros são reais e igualmente espaçados.
 
-## Solve a trigonometric zero
+## Resolver um zero trigonométrico
 
-Set sine z equal to zero. The exponential form gives e to the i z equal to e to the minus i z. The solutions are integer multiples of pi.
+Iguale seno de z a zero. A forma exponencial dá e elevado a i z igual a e elevado a menos i z. As soluções são múltiplos inteiros de pi.
 
-## State the period
+## Enunciar o período
 
-Sine and cosine have period 2 pi. A scaled function sine of k z has period 2 pi over k. The period controls how often the zeros repeat.
+Seno e cosseno têm período 2 pi. Uma função escalonada seno de k z tem período 2 pi sobre k. O período controla com que frequência os zeros se repetem.
 
-## Count zeros in a range
+## Contar zeros em um intervalo
 
-The zeros of sine are k pi for integer k. Count the integers k whose multiples lie in the interval. A closed interval includes both endpoints when they are zeros.
+Os zeros do seno são k pi para k inteiro. Conte os inteiros k cujos múltiplos estão no intervalo. Um intervalo fechado inclui ambos os extremos quando eles são zeros.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

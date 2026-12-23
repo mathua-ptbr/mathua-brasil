@@ -1,16 +1,16 @@
 [
   {
-    "label": "Swapping coordinates",
-    "section": "Swapping coordinates",
+    "label": "Trocar as coordenadas",
+    "section": "Trocar as coordenadas",
     "subgoals": [
-      "Swap x and y",
-      "Plot the image point",
-      "Check the pair"
+      "Trocar x e y",
+      "Marcar o ponto imagem",
+      "Conferir o par"
     ],
     "visual": {
       "type": "function.graph",
-      "title": "Reflecting across y = x swaps the coordinates",
-      "caption": "Every point (x, y) on y = 2ˣ has a mirror point (y, x) on the dashed curve. The mirror is y = log₂ x: it is a function because each y has one x. Switch Show inverse off and on to compare.",
+      "title": "Refletir em relação a y = x troca as coordenadas",
+      "caption": "Cada ponto (x, y) em y = 2ˣ tem um ponto espelhado (y, x) na curva tracejada. O espelho é y = log₂ x: é uma função porque cada y tem um único x. Alterne Mostrar inversa entre desligado e ligado para comparar.",
       "params": {
         "family": "exponential",
         "a": 1,
@@ -19,33 +19,33 @@
         "showInverse": true
       },
       "predict": {
-        "question": "The graph of y = 2ˣ is reflected in y = x. Which equation does the reflection follow?",
+        "question": "O gráfico de y = 2ˣ é refletido em relação a y = x. Qual equação a reflexão segue?",
         "options": [
           "y = x²",
           "y = log₂ x",
           "y = 2^(−x)"
         ],
         "answer": 1,
-        "explain": "Reflecting swaps x and y, so y = 2ˣ becomes x = 2ʸ. Solving for y gives y = log₂ x, and every positive x has exactly one logarithm."
+        "explain": "A reflexão troca x e y, então y = 2ˣ se torna x = 2ʸ. Resolvendo para y, obtemos y = log₂ x, e cada x positivo tem exatamente um logaritmo."
       }
     }
   },
   {
-    "label": "Reflection",
-    "section": "Reflection",
+    "label": "Reflexão",
+    "section": "Reflexão",
     "subgoals": [
-      "Draw the mirror line",
-      "Reflect the curve",
-      "Swap asymptotes"
+      "Traçar a reta espelho",
+      "Refletir a curva",
+      "Trocar as assíntotas"
     ]
   },
   {
-    "label": "Restricting the domain",
-    "section": "Restricting the domain",
+    "label": "Restringir o domínio",
+    "section": "Restringir o domínio",
     "subgoals": [
-      "Test one-to-one",
-      "Choose a branch",
-      "Reflect that branch"
+      "Testar se é injetora",
+      "Escolher um ramo",
+      "Refletir esse ramo"
     ]
   }
 ]

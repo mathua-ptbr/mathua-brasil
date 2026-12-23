@@ -1,18 +1,18 @@
-# Verifying inverse functions by composition
+# Verificando funções inversas por composição
 
-Two functions are inverses when each composition returns the input. Composition checks the inverse relationship without solving for a formula.
+Duas funções são inversas quando cada composição retorna o valor de entrada. A composição verifica a relação inversa sem resolver para obter uma fórmula.
 
-## Composition in both orders
+## Composição nas duas ordens
 
-Compute f of g of x and g of f of x at a chosen input. An inverse pair returns the original input in both orders. A mismatch in either order is enough to reject the pair.
+Calcule f de g de x e g de f de x em um valor de entrada escolhido. Um par de inversas retorna o valor de entrada original nas duas ordens. Uma divergência em qualquer uma das ordens já basta para rejeitar o par.
 
-## The inverse test
+## O teste da inversa
 
-For linear functions, the composition coefficients must satisfy both the constant and the slope conditions. The composition f of g has slope m n and constant m b plus c. The pair is inverse only when the product of slopes is one and the constant cancels.
+Para funções afins, os coeficientes da composição devem satisfazer tanto a condição do termo constante quanto a da inclinação. A composição f de g tem inclinação m n e termo constante m b mais c. O par é inverso somente quando o produto das inclinações é um e o termo constante se cancela.
 
-## Domain restrictions
+## Restrições de domínio
 
-An inverse pair may be valid only on a restricted domain. The composition test still works on that domain. State the restriction before claiming the functions are inverses everywhere.
+Um par de inversas pode ser válido apenas em um domínio restrito. O teste da composição ainda funciona nesse domínio. Enuncie a restrição antes de afirmar que as funções são inversas em todo o domínio.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

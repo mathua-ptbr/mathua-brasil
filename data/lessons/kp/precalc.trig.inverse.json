@@ -1,29 +1,29 @@
 [
   {
-    "label": "Principal ranges",
-    "section": "Principal ranges",
+    "label": "Intervalos principais",
+    "section": "Contradomínios principais",
     "subgoals": [
-      "Recall the range",
-      "Check the input",
-      "Read the angle"
+      "Lembrar o intervalo",
+      "Verificar a entrada",
+      "Ler o ângulo"
     ]
   },
   {
-    "label": "Composition",
-    "section": "Composition",
+    "label": "Composição",
+    "section": "Composição",
     "subgoals": [
-      "Apply the inverse",
-      "Compare with the range",
-      "Adjust the angle"
+      "Aplicar a inversa",
+      "Comparar com o intervalo",
+      "Ajustar o ângulo"
     ]
   },
   {
-    "label": "Solving equations",
-    "section": "Solving equations",
+    "label": "Resolução de equações",
+    "section": "Resolução de equações",
     "subgoals": [
-      "Find the principal value",
-      "Add the period",
-      "List all solutions"
+      "Encontrar o valor principal",
+      "Adicionar o período",
+      "Listar todas as soluções"
     ]
   }
 ]

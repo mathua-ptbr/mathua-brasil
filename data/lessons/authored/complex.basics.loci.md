@@ -1,21 +1,21 @@
-# Loci in the complex plane
+# Lugares geométricos no plano complexo
 
-A condition on \(z\) selects a set of points, and the usual conditions are written with moduli: a fixed distance from one point gives a circle, and equal distances to two points give a line.
+Uma condição sobre \(z\) seleciona um conjunto de pontos, e as condições usuais são escritas com módulos: uma distância fixa a um ponto dá uma circunferência, e distâncias iguais a dois pontos dão uma reta.
 
-## A fixed distance from a point
+## Uma distância fixa a um ponto
 
-The equation \(|z - z_0| = r\) says that the distance from \(z\) to \(z_0\) is \(r\). The set is the circle centred at \(z_0\) with radius \(r\), and it is a circle rather than a disc because the equality excludes both the interior and the exterior.
+A equação \(|z - z_0| = r\) diz que a distância de \(z\) a \(z_0\) é \(r\). O conjunto é a circunferência de centro \(z_0\) e raio \(r\), e é uma circunferência e não um círculo porque a igualdade exclui tanto o interior quanto o exterior.
 
-For \(|z - (2+3i)| = 4\) the centre is \(2 + 3i\) and the radius is four. The point \(2 + 3i\) is not a solution, its distance to itself is zero.
+Para \(|z - (2+3i)| = 4\) o centro é \(2 + 3i\) e o raio é quatro. O ponto \(2 + 3i\) não é solução, sua distância a si mesmo é zero.
 
-## Equal distances to two points
+## Distâncias iguais a dois pontos
 
-The equation \(|z - z_1| = |z - z_2|\) says that \(z\) is as far from \(z_1\) as from \(z_2\). The set is the perpendicular bisector of the segment joining them, because a point is equidistant from two points exactly when it lies on that perpendicular line.
+A equação \(|z - z_1| = |z - z_2|\) diz que \(z\) está tão distante de \(z_1\) quanto de \(z_2\). O conjunto é a mediatriz do segmento que os une, porque um ponto é equidistante de dois pontos exatamente quando está sobre essa reta perpendicular.
 
-For \(|z - 1| = |z - 5|\) the solution is the line \(\operatorname{Re} z = 3\): every point with real part three is equally far from one and five.
+Para \(|z - 1| = |z - 5|\) a solução é a reta \(\operatorname{Re} z = 3\): todo ponto com parte real três está igualmente distante de um e de cinco.
 
-## Reading a description back
+## Lendo uma descrição de volta
 
-Going the other way, "the circle centred at \(i\) with radius two" is \(|z - i| = 2\), and "the perpendicular bisector of 0 and \(4i\)" is \(|z| = |z - 4i|\). Translating in both directions is the skill.
+No sentido inverso, "a circunferência de centro \(i\) e raio dois" é \(|z - i| = 2\), e "a mediatriz de 0 e \(4i\)" é \(|z| = |z - 4i|\). Traduzir nos dois sentidos é a habilidade.
 
-The general condition \(|z - z_1| = k|z - z_2|\) for \(k \neq 1\) gives a circle rather than a line, and the line is the limiting case \(k = 1\).
+A condição geral \(|z - z_1| = k|z - z_2|\) para \(k \neq 1\) dá uma circunferência e não uma reta, e a reta é o caso limite \(k = 1\).

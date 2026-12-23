@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify an open image",
-    "section": "Identify an open image",
+    "label": "Identificar uma imagem aberta",
+    "section": "Identificar uma imagem aberta",
     "subgoals": [
-      "State the governing relation for the open mapping theorem",
-      "Identify the quantities in the identify an open image step",
-      "Carry out the identify an open image computation"
+      "Enunciar a relação que rege o teorema da aplicação aberta",
+      "Identificar as grandezas na etapa de identificar uma imagem aberta",
+      "Realizar o cálculo de identificar uma imagem aberta"
     ]
   },
   {
-    "label": "Test the hypothesis",
-    "section": "Test the hypothesis",
+    "label": "Testar a hipótese",
+    "section": "Testar a hipótese",
     "subgoals": [
-      "State the governing relation for the open mapping theorem",
-      "Identify the quantities in the test the hypothesis step",
-      "Carry out the test the hypothesis computation"
+      "Enunciar a relação que rege o teorema da aplicação aberta",
+      "Identificar as grandezas na etapa de testar a hipótese",
+      "Realizar o cálculo de testar a hipótese"
     ]
   },
   {
-    "label": "Apply the theorem",
-    "section": "Apply the theorem",
+    "label": "Aplicar o teorema",
+    "section": "Aplicar o teorema",
     "subgoals": [
-      "State the governing relation for the open mapping theorem",
-      "Identify the quantities in the apply the theorem step",
-      "Carry out the apply the theorem computation"
+      "Enunciar a relação que rege o teorema da aplicação aberta",
+      "Identificar as grandezas na etapa de aplicar o teorema",
+      "Realizar o cálculo de aplicar o teorema"
     ]
   }
 ]

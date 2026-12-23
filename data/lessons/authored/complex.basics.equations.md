@@ -1,21 +1,21 @@
-# Linear equations over the complex numbers
+# Equações lineares no conjunto dos números complexos
 
-An equation like \((a+bi)z = c+di\) is solved the same way as its real analogue: divide both sides by the coefficient. The division is multiplication by the reciprocal, which means multiplying above and below by the conjugate.
+Uma equação como \((a+bi)z = c+di\) é resolvida da mesma forma que sua análoga real: divide-se ambos os lados pelo coeficiente. A divisão é a multiplicação pelo inverso, o que significa multiplicar o numerador e o denominador pelo conjugado.
 
-## Isolating z
+## Isolando z
 
-The coefficient is a complex number, not a symbol to be moved across the equals sign. Dividing by it is a computation: \(z = \frac{c+di}{a+bi} = \frac{(c+di)(a-bi)}{a^2+b^2}\).
+O coeficiente é um número complexo, não um símbolo a ser movido para o outro lado do sinal de igual. Dividir por ele é um cálculo: \(z = \frac{c+di}{a+bi} = \frac{(c+di)(a-bi)}{a^2+b^2}\).
 
-For \((1+i)z = 5+i\): the conjugate of \(1+i\) is \(1-i\) and the denominator is 2, so \(z = \frac{(5+i)(1-i)}{2} = \frac{5 - 5i + i + 1}{2} = \frac{6 - 4i}{2} = 3 - 2i\).
+Para \((1+i)z = 5+i\): o conjugado de \(1+i\) é \(1-i\) e o denominador é 2, então \(z = \frac{(5+i)(1-i)}{2} = \frac{5 - 5i + i + 1}{2} = \frac{6 - 4i}{2} = 3 - 2i\).
 
-## Dividing by a complex number
+## Dividindo por um número complexo
 
-The pattern is always the same: multiply the numerator and denominator by the coefficient's conjugate, expand the numerator, and divide both parts by the real denominator. The denominator is the squared modulus and is positive unless the coefficient is zero.
+O padrão é sempre o mesmo: multiplicar o numerador e o denominador pelo conjugado do coeficiente, expandir o numerador e dividir ambas as partes pelo denominador real. O denominador é o módulo ao quadrado e é positivo, a menos que o coeficiente seja zero.
 
-A coefficient of zero makes the equation either impossible (if the right side is nonzero) or true for every \(z\), which is worth naming rather than dividing by zero.
+Um coeficiente igual a zero torna a equação impossível (se o lado direito for diferente de zero) ou verdadeira para todo \(z\), o que merece ser nomeado em vez de dividir por zero.
 
-## Checking the answer
+## Verificando a resposta
 
-Substitute the answer back: \((1+i)(3-2i) = 3 - 2i + 3i - 2i^2 = 3 + i + 2 = 5 + i\). The check is a multiplication, and it catches a sign error in either part where a single component check would not.
+Substitua a resposta de volta: \((1+i)(3-2i) = 3 - 2i + 3i - 2i^2 = 3 + i + 2 = 5 + i\). A verificação é uma multiplicação, e ela detecta um erro de sinal em qualquer uma das partes, o que uma verificação de um único componente não faria.
 
-Because the solution is a single complex number, "two solutions" is a sign that a quadratic was solved by mistake, or that the equation was not linear.
+Como a solução é um único número complexo, "duas soluções" é um sinal de que uma equação do 2º grau foi resolvida por engano, ou de que a equação não era linear.

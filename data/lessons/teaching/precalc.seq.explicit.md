@@ -1,25 +1,25 @@
-# Explicit Formulas for Sequences
+# Fórmulas explícitas para sequências
 
-## Terms from a formula
+## Termos a partir de uma fórmula
 
-An explicit formula gives a term directly from its index.
-Substitute n into the formula to get the nth term.
-No earlier term is needed.
+Uma fórmula explícita fornece um termo diretamente a partir de seu índice.
+Substitua n na fórmula para obter o n-ésimo termo.
+Nenhum termo anterior é necessário.
 
-An explicit formula turns the index into a term without any intermediate steps. This makes it possible to compute a distant term such as a_50 directly. It also makes it easy to test whether a proposed value belongs to the sequence.
+Uma fórmula explícita transforma o índice em um termo sem etapas intermediárias. Isso torna possível calcular diretamente um termo distante, como a_50. Também facilita testar se um valor proposto pertence à sequência.
 
-## Arithmetic and geometric cases
+## Casos aritmético e geométrico
 
-An arithmetic sequence has a constant difference d.
-A geometric sequence has a constant ratio r.
-Both can be written as explicit formulas in n.
+Uma progressão aritmética tem uma diferença constante d.
+Uma progressão geométrica tem uma razão constante r.
+Ambas podem ser escritas como fórmulas explícitas em n.
 
-In an arithmetic sequence each step adds the same number, so the formula is linear in n. In a geometric sequence each step multiplies by the same number, so the formula is exponential in n. Recognising which pattern a list follows usually identifies the formula.
+Em uma progressão aritmética, cada passo soma o mesmo número, então a fórmula é linear em n. Em uma progressão geométrica, cada passo multiplica pelo mesmo número, então a fórmula é exponencial em n. Reconhecer qual padrão uma lista segue geralmente identifica a fórmula.
 
-## Comparing with recursion
+## Comparação com a recursão
 
-A recursive rule needs one or more starting terms.
-An explicit rule jumps straight to any term.
-The two descriptions can define the same sequence.
+Uma regra recursiva precisa de um ou mais termos iniciais.
+Uma regra explícita salta diretamente para qualquer termo.
+As duas descrições podem definir a mesma sequência.
 
-A recursive definition is convenient for describing how a sequence is built, while an explicit formula is convenient for computing one term. Some sequences have both descriptions and some have only a recursion. Converting between the two is a central skill in precalculus.
+Uma definição recursiva é conveniente para descrever como uma sequência é construída, enquanto uma fórmula explícita é conveniente para calcular um termo. Algumas sequências têm as duas descrições e algumas têm apenas uma recursão. Converter entre as duas é uma habilidade central no pré-cálculo.

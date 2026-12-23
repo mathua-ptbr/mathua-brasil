@@ -1,29 +1,29 @@
 [
   {
-    "label": "A cancelled factor is a hole",
-    "section": "A cancelled factor is a hole",
+    "label": "Um fator cancelado é um buraco",
+    "section": "Um fator cancelado é um buraco",
     "subgoals": [
-      "Factor numerator and denominator",
-      "Cancel the common factor",
-      "Record the excluded value"
+      "Fatorar o numerador e o denominador",
+      "Cancelar o fator comum",
+      "Registrar o valor excluído"
     ]
   },
   {
-    "label": "Worked: (x^2 - 4)/(x - 2)",
-    "section": "Worked: (x^2 - 4)/(x - 2)",
+    "label": "Resolvido: (x^2 - 4)/(x - 2)",
+    "section": "Resolvido: (x^2 - 4)/(x - 2)",
     "subgoals": [
-      "Factor as (x-2)(x+2)",
-      "Cancel x-2",
-      "Place the hole at (2,4)"
+      "Fatorar como (x-2)(x+2)",
+      "Cancelar x-2",
+      "Colocar o buraco em (2,4)"
     ]
   },
   {
-    "label": "Holes versus asymptotes",
-    "section": "Holes versus asymptotes",
+    "label": "Buracos versus assíntotas",
+    "section": "Buracos versus assíntotas",
     "subgoals": [
-      "Cancel first",
-      "Assign cancelled factors to holes",
-      "Assign surviving factors to asymptotes"
+      "Cancelar primeiro",
+      "Atribuir os fatores cancelados aos buracos",
+      "Atribuir os fatores restantes às assíntotas"
     ]
   }
 ]

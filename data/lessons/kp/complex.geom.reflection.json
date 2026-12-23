@@ -1,29 +1,29 @@
 [
   {
-    "label": "Real axis",
-    "section": "Real axis",
+    "label": "Eixo real",
+    "section": "Eixo real",
     "subgoals": [
-      "Conjugate a point",
-      "Compare the parts",
-      "Locate the mirror"
+      "Conjugar um ponto",
+      "Comparar as partes",
+      "Localizar o espelho"
     ]
   },
   {
-    "label": "Imaginary axis",
-    "section": "Imaginary axis",
+    "label": "Eixo imaginário",
+    "section": "Eixo imaginário",
     "subgoals": [
-      "Negate the conjugate",
-      "Read the coordinates",
-      "Check the axis"
+      "Negar o conjugado",
+      "Ler as coordenadas",
+      "Verificar o eixo"
     ]
   },
   {
-    "label": "Two reflections",
-    "section": "Two reflections",
+    "label": "Duas reflexões",
+    "section": "Duas reflexões",
     "subgoals": [
-      "Apply twice",
-      "Compose two reflections",
-      "Identify the rotation"
+      "Aplicar duas vezes",
+      "Compor duas reflexões",
+      "Identificar a rotação"
     ]
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "label": "Geometric representation",
-    "section": "Geometric representation",
+    "section": "Representação geométrica",
     "subgoals": [
       "Multiply |a||b|cos(theta)",
       "Read theta as the angle between tails",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Components and coordinate representation",
-    "section": "Components and coordinate representation",
+    "section": "Componentes e representação em coordenadas",
     "subgoals": [
       "Multiply matching components ai*bi",
       "Sum the pairwise products",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Vector operations",
-    "section": "Vector operations",
+    "section": "Operações com vetores",
     "subgoals": [
       "Add dot products term by term",
       "Pull scalars out front",

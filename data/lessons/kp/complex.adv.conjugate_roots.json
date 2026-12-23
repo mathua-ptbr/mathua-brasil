@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why pairs appear",
-    "section": "Why pairs appear",
+    "label": "Por que os pares aparecem",
+    "section": "Por que os pares aparecem",
     "subgoals": [
-      "Conjugation commutes with real arithmetic",
-      "Conjugate both sides of p(z)=0",
-      "Conclude the pair"
+      "A conjugação comuta com a aritmética real",
+      "Conjugar ambos os lados de p(z)=0",
+      "Concluir o par"
     ]
   },
   {
-    "label": "Multiplicity and degree",
-    "section": "Multiplicity and degree",
+    "label": "Multiplicidade e grau",
+    "section": "Multiplicidade e grau",
     "subgoals": [
-      "Pair the factors",
-      "Multiply the pair into a real quadratic",
-      "State the real factorisation"
+      "Agrupar os fatores em pares",
+      "Multiplicar o par para obter um quadrático real",
+      "Enunciar a fatoração real"
     ]
   },
   {
-    "label": "Counting roots",
-    "section": "Counting roots",
+    "label": "Contagem de raízes",
+    "section": "Contando raízes",
     "subgoals": [
-      "Count non-real roots twice",
-      "Deduct from the degree",
-      "Conclude an odd degree has a real root"
+      "Contar as raízes não reais duas vezes",
+      "Subtrair do grau",
+      "Concluir que um grau ímpar tem uma raiz real"
     ]
   }
 ]

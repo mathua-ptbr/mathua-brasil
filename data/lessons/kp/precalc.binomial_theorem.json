@@ -1,29 +1,29 @@
 [
   {
-    "label": "Binomial Theorem",
-    "section": "Binomial Theorem",
+    "label": "Teorema binomial",
+    "section": "Teorema Binomial",
     "subgoals": [
-      "Read row n of Pascal's triangle as expansion coefficients",
-      "Pair each coefficient with one a^(n-k) b^k term",
-      "Count n+1 terms in the full expansion"
+      "Ler a linha n do triângulo de Pascal como coeficientes da expansão",
+      "Associar cada coeficiente a um termo a^(n-k) b^k",
+      "Contar n+1 termos na expansão completa"
     ]
   },
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Expand (a+b)^n into n+1 coefficient-weighted terms",
-      "Run a's exponent down from n to 0",
-      "Match C(n,k) against C(n,n-k) for symmetry"
+      "Expandir (a+b)^n em n+1 termos ponderados por coeficientes",
+      "Fazer o expoente de a cair de n até 0",
+      "Comparar C(n,k) com C(n,n-k) para verificar a simetria"
     ]
   },
   {
-    "label": "Binomial coefficient",
-    "section": "Binomial coefficient",
+    "label": "Coeficiente binomial",
+    "section": "Coeficiente binomial",
     "subgoals": [
-      "Compute C(n,k) as n! over k!(n-k)!",
-      "Zero out C(n,k) when n < k",
-      "Count unordered k-choices from n elements"
+      "Calcular C(n,k) como n! sobre k!(n-k)!",
+      "Anular C(n,k) quando n < k",
+      "Contar escolhas não ordenadas de k elementos entre n"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is an arithmetic sequence",
+    "label": "O que é uma progressão aritmética",
     "section": "O que é uma progressão aritmética",
     "subgoals": [
-      "Subtract consecutive terms to read d",
-      "Compute a_n = a1 + (n-1)*d directly",
-      "Sort d>0 increasing, d<0 decreasing, d=0 constant"
+      "Subtrair termos consecutivos para obter d",
+      "Calcular a_n = a1 + (n-1)*d diretamente",
+      "Classificar d>0 crescente, d<0 decrescente, d=0 constante"
     ]
   },
   {
-    "label": "Example",
+    "label": "Exemplo",
     "section": "Exemplo",
     "subgoals": [
-      "Seed a1 = 2 and d = 3",
-      "Plug into a_n = 2 + (n-1)*3",
-      "List 2, 5, 8, 11, 14 term by term"
+      "Definir a1 = 2 e d = 3",
+      "Substituir em a_n = 2 + (n-1)*3",
+      "Listar 2, 5, 8, 11, 14 termo a termo"
     ]
   },
   {
-    "label": "Sum of \\\\(n\\\\) terms of an arithmetic progression",
+    "label": "Soma de \\\\(n\\\\) termos de uma progressão aritmética",
     "section": "Soma dos \\(n\\) termos de uma progressão aritmética",
     "subgoals": [
-      "Pair first and last terms into (a1+an)/2",
-      "Multiply by n into S_n = n(a1+an)/2",
-      "Evaluate S_5 = 5*(2+10)/2 = 30"
+      "Combinar o primeiro e o último termo em (a1+an)/2",
+      "Multiplicar por n para obter S_n = n(a1+an)/2",
+      "Calcular S_5 = 5*(2+10)/2 = 30"
     ]
   }
 ]

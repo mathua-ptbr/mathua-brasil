@@ -1,21 +1,21 @@
-# Orders of zeros and poles
+# Ordens de zeros e polos
 
-The order of a zero or pole is the exponent of the first nonzero Laurent term.
+A ordem de um zero ou polo é o expoente do primeiro termo não nulo da série de Laurent.
 
 ## Zeros
 
-A zero of order \(k\) contributes a factor \((z-c)^{k}\), so the first nonzero term has exponent \(k\).
+Um zero de ordem \(k\) contribui com um fator \((z-c)^{k}\), então o primeiro termo não nulo tem expoente \(k\).
 
-## Products
+## Produtos
 
-Orders add under multiplication, because the exponents add.
+As ordens se somam na multiplicação, porque os expoentes se somam.
 
-## Quotients
+## Quocientes
 
-Orders subtract under division, and a negative result records a pole.
+As ordens se subtraem na divisão, e um resultado negativo registra um polo.
 
-To check your understanding, find the first term, add the orders and subtract the orders.
+Para verificar seu entendimento, encontre o primeiro termo, some as ordens e subtraia as ordens.
 
-One integer records how fast a function vanishes or blows up.
+Um número inteiro registra a rapidez com que uma função se anula ou explode.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

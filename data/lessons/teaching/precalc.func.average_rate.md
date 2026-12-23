@@ -1,29 +1,29 @@
-# Average Rate of Change
+# Taxa de variação média
 
-The average rate of change measures how quickly one quantity changes relative to another over an interval. It is the slope of the secant line through two points on a graph.
+A taxa de variação média mede quão rapidamente uma quantidade varia em relação a outra ao longo de um intervalo. Ela é o coeficiente angular da reta secante que passa por dois pontos de um gráfico.
 
-## Secant Lines and Average Rate
+## Retas secantes e taxa média
 
-For a function $f$, the average rate of change from $x=a$ to $x=b$ is the slope of the line through $(a,f(a))$ and $(b,f(b))$.
+Para uma função $f$, a taxa de variação média de $x=a$ a $x=b$ é o coeficiente angular da reta que passa por $(a,f(a))$ e $(b,f(b))$.
 
 \[
-\text{average rate of change}=\frac{f(b)-f(a)}{b-a}
+\text{taxa de variação média}=\frac{f(b)-f(a)}{b-a}
 \]
 
-The line through the two points is a secant line. Unlike a tangent line, it touches the graph twice.
+A reta que passa pelos dois pontos é uma reta secante. Diferentemente de uma reta tangente, ela toca o gráfico duas vezes.
 
-## Computing an Average Rate
+## Cálculo de uma taxa média
 
-For $f(x)=x^2$ on $[1,4]$, the values are $f(1)=1$ and $f(4)=16$. The average rate of change is
+Para $f(x)=x^2$ em $[1,4]$, os valores são $f(1)=1$ e $f(4)=16$. A taxa de variação média é
 
 \[
 \frac{16-1}{4-1}=\frac{15}{3}=5.
 \]
 
-The sign matters. A negative result means the function is lower at the right endpoint on average.
+O sinal importa. Um resultado negativo significa que a função é, em média, menor no extremo direito.
 
-## Average Rate as a Bridge to the Derivative
+## Taxa média como ponte para a derivada
 
-If the interval shrinks toward a single point, the secant line approaches the tangent line. The average rate of change then approaches the instantaneous rate of change, which is the derivative.
+Se o intervalo se estreita em direção a um único ponto, a reta secante se aproxima da reta tangente. A taxa de variação média então se aproxima da taxa de variação instantânea, que é a derivada.
 
-Average rates also appear in applications: average velocity is displacement divided by elapsed time, and average cost is total cost divided by the number of items.
+As taxas médias também aparecem em aplicações: a velocidade média é o deslocamento dividido pelo tempo decorrido, e o custo médio é o custo total dividido pelo número de itens.

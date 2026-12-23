@@ -1,17 +1,17 @@
-# Continuous Compounding
+# Capitalização contínua
 
-**Continuous compounding:** At nominal annual rate $r$, a principal $P$ grows to $A = P e^{rt}$ after $t$ years. It is the limit of $P(1+r/n)^{nt}$ as the number of compounding periods $n$ grows without bound.
+**Capitalização contínua:** a uma taxa nominal anual $r$, um capital inicial $P$ cresce para $A = P e^{rt}$ após $t$ anos. É o limite de $P(1+r/n)^{nt}$ quando o número de períodos de capitalização $n$ cresce sem limite.
 
-## The limit of more frequent compounding
+## O limite da capitalização mais frequente
 
-Compounding more often raises the effective rate, but the increases shrink: monthly is slightly better than quarterly, daily slightly better than monthly, and the sequence converges. The limit is the exponential $e^{rt}$, where $e$ is the base that makes the growth rate exactly $r$ at every instant.
+Capitalizar com mais frequência aumenta a taxa efetiva, mas os aumentos diminuem: mensal é ligeiramente melhor que trimestral, diária ligeiramente melhor que mensal, e a sequência converge. O limite é a exponencial $e^{rt}$, em que $e$ é a base que faz a taxa de crescimento ser exatamente $r$ em cada instante.
 
-## Worked: doubling with continuous compounding
+## Resolvido: duplicação com capitalização contínua
 
-1. Start with $P = 1000$ and $r = 0.05$.
-2. The amount is $A(t) = 1000 e^{0.05t}$.
-3. At $t = 0$ the amount is 1000; at $t = 10$ it is $1000 e^{0.5} \approx 1648.72$.
+1. Comece com $P = 1000$ e $r = 0{,}05$.
+2. O montante é $A(t) = 1000 e^{0{,}05t}$.
+3. Em $t = 0$ o montante é 1000; em $t = 10$ é $1000 e^{0{,}5} \approx 1648{,}72$.
 
-## Why e appears
+## Por que o e aparece
 
-The limit $\lim_{n\to\infty}(1+r/n)^n = e^r$ is the definition of the exponential in disguise. For the same nominal rate, continuous compounding gives the largest amount, so annual compounding is a lower bound and continuous compounding is the upper bound. In practice the difference is small for modest rates, but it is the clean formula for growth at every instant.
+O limite $\lim_{n\to\infty}(1+r/n)^n = e^r$ é a definição da exponencial disfarçada. Para a mesma taxa nominal, a capitalização contínua fornece o maior montante, então a capitalização anual é um limite inferior e a capitalização contínua é o limite superior. Na prática, a diferença é pequena para taxas modestas, mas é a fórmula limpa para o crescimento em cada instante.

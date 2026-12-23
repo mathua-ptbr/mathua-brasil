@@ -1,29 +1,29 @@
 [
   {
-    "label": "Repeated linear factors",
-    "section": "Repeated linear factors",
+    "label": "Fatores lineares repetidos",
+    "section": "Fatores lineares repetidos",
     "subgoals": [
-      "State the relation used in repeated linear factors",
-      "Identify the quantities in the repeated linear factors step",
-      "Carry out the repeated linear factors computation"
+      "Enunciar a relação usada em fatores lineares repetidos",
+      "Identificar as quantidades na etapa de fatores lineares repetidos",
+      "Realizar o cálculo de fatores lineares repetidos"
     ]
   },
   {
-    "label": "Clearing denominators",
-    "section": "Clearing denominators",
+    "label": "Eliminação dos denominadores",
+    "section": "Eliminação dos denominadores",
     "subgoals": [
-      "State the relation used in clearing denominators",
-      "Identify the quantities in the clearing denominators step",
-      "Carry out the clearing denominators computation"
+      "Enunciar a relação usada na eliminação dos denominadores",
+      "Identificar as quantidades na etapa de eliminação dos denominadores",
+      "Realizar o cálculo de eliminação dos denominadores"
     ]
   },
   {
-    "label": "Evaluating coefficients",
-    "section": "Evaluating coefficients",
+    "label": "Cálculo dos coeficientes",
+    "section": "Cálculo dos coeficientes",
     "subgoals": [
-      "State the relation used in evaluating coefficients",
-      "Identify the quantities in the evaluating coefficients step",
-      "Carry out the evaluating coefficients computation"
+      "Enunciar a relação usada no cálculo dos coeficientes",
+      "Identificar as quantidades na etapa de cálculo dos coeficientes",
+      "Realizar o cálculo dos coeficientes"
     ]
   }
 ]

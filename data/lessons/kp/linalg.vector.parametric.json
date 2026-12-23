@@ -1,7 +1,7 @@
 [
   {
     "label": "From Cartesian to vector form",
-    "section": "From Cartesian to vector form",
+    "section": "Da forma cartesiana à forma vetorial",
     "subgoals": [
       "Fix point P0 on the line",
       "Attach direction vector v at P0",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Parametric form",
-    "section": "Parametric form",
+    "section": "Forma paramétrica",
     "subgoals": [
       "Split P = P0 + t v into coordinates",
       "Read x = x0 + t vx per axis",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Example",
-    "section": "Example",
+    "section": "Exemplo",
     "subgoals": [
       "Plug t = 0 to recover P0",
       "Plug t = 1 to step one v forward",

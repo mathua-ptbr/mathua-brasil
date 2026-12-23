@@ -1,21 +1,21 @@
-# Solving exponential equations
+# Resolvendo equações exponenciais
 
-## Equal bases
+## Bases iguais
 
-When both sides of an equation can be written as powers of the same base, the exponents must be equal:
+Quando ambos os lados de uma equação podem ser escritos como potências de uma mesma base, os expoentes devem ser iguais:
 
 \[
-a^m = a^n \quad \text{implies} \quad m = n.
+a^m = a^n \quad \text{implica} \quad m = n.
 \]
 
-So \(2^x = 32\) becomes \(2^x = 2^5\) and \(x = 5\). The step that makes it work is rewriting the constant as a power of the base, which is why the small powers are worth recognising rather than computing.
+Assim, \(2^x = 32\) se torna \(2^x = 2^5\) e \(x = 5\). O passo que faz isso funcionar é reescrever a constante como uma potência da base, e é por isso que vale a pena reconhecer as pequenas potências em vez de calculá-las.
 
-## Logarithms as the general tool
+## Logaritmos como a ferramenta geral
 
-When the two sides do not share a base, take a logarithm: \(a^x = c\) gives \(x = \log_a c\). The logarithm is the inverse of the exponential, which is what lets it pull the exponent down to where it can be solved for.
+Quando os dois lados não compartilham uma base, aplica-se um logaritmo: \(a^x = c\) dá \(x = \log_a c\). O logaritmo é o inverso da exponencial, e é isso que permite trazer o expoente para baixo, onde ele pode ser isolado.
 
-Applying the same logarithm to both sides is legitimate because a logarithm is one-to-one, so the step neither introduces nor destroys a solution.
+Aplicar o mesmo logaritmo a ambos os lados é legítimo porque um logaritmo é injetor, de modo que o passo não introduz nem elimina soluções.
 
-## Combining the rules
+## Combinando as regras
 
-An equation such as \(2^{x+1} = 8^x\) is solved by writing both sides with base 2, which turns it into a linear equation. Solving an exponential equation usually means either reducing both sides to equal bases or isolating one exponential and taking a logarithm.
+Uma equação como \(2^{x+1} = 8^x\) é resolvida escrevendo ambos os lados com base 2, o que a transforma em uma equação do 1º grau. Resolver uma equação exponencial geralmente significa reduzir ambos os lados a bases iguais ou isolar uma exponencial e aplicar um logaritmo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Form the two differences",
-      "Take the imaginary part",
-      "Halve the result"
+      "Formar as duas diferenças",
+      "Tomar a parte imaginária",
+      "Dividir o resultado por dois"
     ]
   },
   {
-    "label": "Doubled area",
-    "section": "Doubled area",
+    "label": "Área dobrada",
+    "section": "Área dobrada",
     "subgoals": [
-      "Compute the determinant",
-      "Keep it doubled",
-      "Read the area"
+      "Calcular o determinante",
+      "Manter o valor dobrado",
+      "Ler a área"
     ]
   },
   {
-    "label": "Collinearity",
-    "section": "Collinearity",
+    "label": "Colinearidade",
+    "section": "Colinearidade",
     "subgoals": [
-      "Set the area to zero",
-      "Test three points",
-      "Decide the case"
+      "Igualar a área a zero",
+      "Testar três pontos",
+      "Decidir o caso"
     ]
   }
 ]

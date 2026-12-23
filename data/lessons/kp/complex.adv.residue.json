@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: residue of one over z",
-    "section": "Worked: residue of one over z",
+    "label": "Resolvido: resíduo de um sobre z",
+    "section": "Resolvido: resíduo de um sobre z",
     "subgoals": [
-      "Write 1/z as its Laurent expansion at 0",
-      "Read the z^{-1} coefficient",
-      "Record the residue"
+      "Escrever 1/z como sua série de Laurent em 0",
+      "Ler o coeficiente de z^{-1}",
+      "Registrar o resíduo"
     ]
   },
   {
-    "label": "Worked: residue of one over z squared",
-    "section": "Worked: residue of one over z squared",
+    "label": "Resolvido: resíduo de um sobre z ao quadrado",
+    "section": "Resolvido: resíduo de um sobre z ao quadrado",
     "subgoals": [
-      "Write 1/z^2 exposing the empty z^{-1} slot",
-      "Read a_{-1} = 0",
-      "Conclude the closed-loop integral vanishes"
+      "Escrever 1/z^2 evidenciando o espaço vazio de z^{-1}",
+      "Ler a_{-1} = 0",
+      "Concluir que a integral de contorno fechado se anula"
     ]
   },
   {
-    "label": "Worked: closing the contour on one over z",
-    "section": "Worked: closing the contour on one over z",
+    "label": "Resolvido: fechando o contorno em um sobre z",
+    "section": "Resolvido: fechando o contorno em um sobre z",
     "subgoals": [
-      "List the interior pole and its residue",
-      "Sum the enclosed residues",
-      "Multiply by 2 pi i"
+      "Listar o polo interior e seu resíduo",
+      "Somar os resíduos envolvidos",
+      "Multiplicar por 2 pi i"
     ]
   }
 ]

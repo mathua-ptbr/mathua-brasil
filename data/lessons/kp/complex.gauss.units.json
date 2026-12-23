@@ -1,29 +1,29 @@
 [
   {
-    "label": "The four units",
-    "section": "The four units",
+    "label": "As quatro unidades",
+    "section": "As quatro unidades",
     "subgoals": [
-      "Count the units",
-      "Use the norm test",
-      "List the four elements"
+      "Contar as unidades",
+      "Usar o teste da norma",
+      "Listar os quatro elementos"
     ]
   },
   {
-    "label": "Multiplication by a unit",
-    "section": "Multiplication by a unit",
+    "label": "Multiplicação por uma unidade",
+    "section": "Multiplicação por uma unidade",
     "subgoals": [
-      "Apply a quarter turn",
-      "Negate both parts",
-      "Track the imaginary part"
+      "Aplicar um quarto de volta",
+      "Trocar o sinal de ambas as partes",
+      "Acompanhar a parte imaginária"
     ]
   },
   {
-    "label": "Associates",
-    "section": "Associates",
+    "label": "Associados",
+    "section": "Associados",
     "subgoals": [
-      "Identify an associate",
-      "Compare the norms",
-      "Choose a representative"
+      "Identificar um associado",
+      "Comparar as normas",
+      "Escolher um representante"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parametric coordinates",
-    "section": "Parametric coordinates",
+    "label": "Coordenadas paramétricas",
+    "section": "Coordenadas paramétricas",
     "subgoals": [
-      "State the relation used in parametric coordinates",
-      "Identify the quantities in the parametric coordinates step",
-      "Carry out the parametric coordinates computation"
+      "Enunciar a relação usada nas coordenadas paramétricas",
+      "Identificar as grandezas na etapa de coordenadas paramétricas",
+      "Realizar o cálculo das coordenadas paramétricas"
     ]
   },
   {
-    "label": "Eliminating the parameter",
-    "section": "Eliminating the parameter",
+    "label": "Eliminação do parâmetro",
+    "section": "Eliminação do parâmetro",
     "subgoals": [
-      "State the relation used in eliminating the parameter",
-      "Identify the quantities in the eliminating the parameter step",
-      "Carry out the eliminating the parameter computation"
+      "Enunciar a relação usada na eliminação do parâmetro",
+      "Identificar as grandezas na etapa de eliminação do parâmetro",
+      "Realizar o cálculo da eliminação do parâmetro"
     ]
   },
   {
-    "label": "Identifying the conic",
-    "section": "Identifying the conic",
+    "label": "Identificação da cônica",
+    "section": "Identificação da cônica",
     "subgoals": [
-      "State the relation used in identifying the conic",
-      "Identify the quantities in the identifying the conic step",
-      "Carry out the identifying the conic computation"
+      "Enunciar a relação usada na identificação da cônica",
+      "Identificar as grandezas na etapa de identificação da cônica",
+      "Realizar o cálculo da identificação da cônica"
     ]
   }
 ]

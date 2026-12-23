@@ -1,29 +1,29 @@
 [
   {
-    "label": "Undoing the function",
-    "section": "Undoing the function",
+    "label": "Desfazendo a função",
+    "section": "Desfazendo a função",
     "subgoals": [
-      "Define an inverse",
-      "Solve for the inverse of a linear function",
-      "Evaluate an inverse at a point"
+      "Definir uma inversa",
+      "Determinar a inversa de uma função afim",
+      "Calcular o valor da inversa em um ponto"
     ]
   },
   {
-    "label": "Undoing in reverse order",
-    "section": "Undoing in reverse order",
+    "label": "Desfazendo na ordem inversa",
+    "section": "Desfazendo na ordem inversa",
     "subgoals": [
-      "Reverse the order of operations",
-      "Explain why the order matters",
-      "Invert a two-step function"
+      "Inverter a ordem das operações",
+      "Explicar por que a ordem importa",
+      "Inverter uma função de duas etapas"
     ]
   },
   {
-    "label": "Graphs and domains",
-    "section": "Graphs and domains",
+    "label": "Gráficos e domínios",
+    "section": "Gráficos e domínios",
     "subgoals": [
-      "Reflect in the line y = x",
-      "Move a domain restriction",
-      "Say why one-to-one is required"
+      "Refletir na reta y = x",
+      "Deslocar uma restrição de domínio",
+      "Explicar por que é necessário que a função seja injetora"
     ]
   }
 ]

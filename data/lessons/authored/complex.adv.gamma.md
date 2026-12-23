@@ -1,17 +1,17 @@
-# The complex gamma function
+# A função gama complexa
 
-The gamma function extends the factorial to the complex plane. It is meromorphic with simple poles at the nonpositive integers.
+A função gama estende o fatorial ao plano complexo. Ela é meromorfa, com polos simples nos inteiros não positivos.
 
-## Evaluate the gamma function
+## Calcular a função gama
 
-For a positive integer n, Gamma of n is n minus 1 factorial. The functional equation Gamma of z plus 1 equals z Gamma of z extends the values. The reflection formula relates Gamma of z and Gamma of 1 minus z.
+Para um número inteiro positivo n, Gama de n é n menos 1 fatorial. A equação funcional Gama de z mais 1 é igual a z Gama de z estende os valores. A fórmula de reflexão relaciona Gama de z e Gama de 1 menos z.
 
-## Use the reflection formula
+## Usar a fórmula de reflexão
 
-The formula is Gamma of z Gamma of 1 minus z equals pi over sine of pi z. It gives values in the left half-plane from values in the right half-plane. The sine zeros produce the poles.
+A fórmula é Gama de z Gama de 1 menos z igual a pi sobre seno de pi z. Ela fornece valores no semiplano esquerdo a partir de valores no semiplano direito. Os zeros do seno produzem os polos.
 
-## Locate the poles
+## Localizar os polos
 
-The poles are at 0, minus 1, minus 2 and so on. Each pole is simple. The order of the pole at minus k is one.
+Os polos estão em 0, menos 1, menos 2 e assim por diante. Cada polo é simples. A ordem do polo em menos k é um.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

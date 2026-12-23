@@ -1,17 +1,17 @@
-# Compound interest
+# Juros compostos
 
-## The yearly factor
+## O fator anual
 
-Interest compounded once a year multiplies a balance by \(1 + r\) each year, where \(r\) is the rate as a decimal. A rate of 25% is a factor of 1.25, and a rate of 50% is 1.5.
+Juros compostos uma vez ao ano multiplicam um saldo por \(1 + r\) a cada ano, em que \(r\) é a taxa na forma decimal. Uma taxa de 25% corresponde a um fator de 1,25, e uma taxa de 50% corresponde a 1,5.
 
-So the balance after \(t\) years is \(P(1+r)^t\), which is the exponential model with a base greater than 1 and the number of years as the exponent.
+Assim, o saldo após \(t\) anos é \(P(1+r)^t\), que é o modelo exponencial com base maior que 1 e o número de anos no expoente.
 
-## Repeated multiplication
+## Multiplicação repetida
 
-The compounding is repeated multiplication, which is why the growth accelerates: an investment of 500 at 25% is 625 after one year, 781.25 after two, and 976.5625 after three, and the yearly gain itself grows.
+A capitalização composta é uma multiplicação repetida, e é por isso que o crescimento se acelera: um investimento de 500 a 25% é 625 após um ano, 781,25 após dois e 976,5625 após três, e o próprio ganho anual cresce.
 
-More frequent compounding uses the same idea with more periods of smaller size, and the limit as the periods shorten is where the number \(e\) appears.
+Capitalizações mais frequentes usam a mesma ideia com mais períodos de menor duração, e o limite quando os períodos encurtam é onde o número \(e\) aparece.
 
-## Why it beats simple interest
+## Por que supera os juros simples
 
-Simple interest adds the same amount every year, so the balance grows linearly: \(P(1 + rt)\). Compound interest multiplies, so the balance grows exponentially, and the difference is small at first and enormous later, which is the same distinction that separates an exponential model from a linear one.
+Os juros simples acrescentam a mesma quantia a cada ano, então o saldo cresce linearmente: \(P(1 + rt)\). Os juros compostos multiplicam, então o saldo cresce exponencialmente, e a diferença é pequena no início e enorme depois, que é a mesma distinção que separa um modelo exponencial de um linear.

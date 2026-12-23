@@ -1,29 +1,29 @@
 [
   {
-    "label": "Components and length",
-    "section": "Components and length",
+    "label": "Componentes e comprimento",
+    "section": "Componentes e comprimento",
     "subgoals": [
-      "A three-dimensional vector has three components.",
-      "Its length uses the sum of three squares.",
-      "The length formula extends the two-dimensional distance formula."
+      "Um vetor tridimensional tem três componentes.",
+      "Seu comprimento usa a soma de três quadrados.",
+      "A fórmula do comprimento estende a fórmula da distância bidimensional."
     ]
   },
   {
-    "label": "Operations",
-    "section": "Operations",
+    "label": "Operações",
+    "section": "Operações",
     "subgoals": [
-      "Addition and scalar multiplication work component by component.",
-      "The dot product multiplies matching components and adds the results.",
-      "A zero dot product means the vectors are perpendicular."
+      "A adição e a multiplicação por escalar funcionam componente a componente.",
+      "O produto escalar multiplica as componentes correspondentes e soma os resultados.",
+      "Um produto escalar nulo significa que os vetores são perpendiculares."
     ]
   },
   {
-    "label": "Geometry in space",
-    "section": "Geometry in space",
+    "label": "Geometria no espaço",
+    "section": "Geometria no espaço",
     "subgoals": [
-      "A vector gives a direction and a length in space.",
-      "The difference of two position vectors gives a displacement.",
-      "Lengths and angles follow the same rules as in the plane."
+      "Um vetor fornece uma direção e um comprimento no espaço.",
+      "A diferença de dois vetores posição fornece um deslocamento.",
+      "Comprimentos e ângulos seguem as mesmas regras do plano."
     ]
   }
 ]

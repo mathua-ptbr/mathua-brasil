@@ -1,21 +1,21 @@
-# Winding numbers
+# Números de enrolamento
 
-The winding number counts signed turns of a closed curve about a point.
+O número de enrolamento conta as voltas com sinal de uma curva fechada em torno de um ponto.
 
-## Definition
+## Definição
 
-The winding number is the net change in argument along the curve divided by \(2\pi\).
+O número de enrolamento é a variação líquida do argumento ao longo da curva dividida por \(2\pi\).
 
-## Multiple turns
+## Múltiplas voltas
 
-Traversing the same circle twice gives winding number two, and reversing the orientation gives minus one.
+Percorrer o mesmo círculo duas vezes dá número de enrolamento dois, e inverter a orientação dá menos um.
 
-## Orientation
+## Orientação
 
-Counterclockwise turns count positive and clockwise turns negative, so the sign records direction.
+Voltas no sentido anti-horário contam positivo e voltas no sentido horário contam negativo, então o sinal registra a direção.
 
-To check your understanding, track the argument, count the turns and reverse the curve.
+Para verificar seu entendimento, acompanhe o argumento, conte as voltas e inverta a curva.
 
-A winding number is an integer because a closed argument change is a multiple of a full turn.
+Um número de enrolamento é um número inteiro porque uma variação de argumento em curva fechada é um múltiplo de uma volta completa.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

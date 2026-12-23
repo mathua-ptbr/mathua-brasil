@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the series",
-      "Check the convergence",
-      "Identify the order"
+      "Escrever a série",
+      "Verificar a convergência",
+      "Identificar a ordem"
     ]
   },
   {
-    "label": "At one",
-    "section": "At one",
+    "label": "Em um",
+    "section": "Em um",
     "subgoals": [
-      "Set z to one",
-      "Recognise the zeta series",
-      "Read the value"
+      "Definir z igual a um",
+      "Reconhecer a série zeta",
+      "Ler o valor"
     ]
   },
   {
-    "label": "Dilogarithm",
-    "section": "Dilogarithm",
+    "label": "Dilogaritmo",
+    "section": "Dilogaritmo",
     "subgoals": [
-      "Use the logarithm case",
-      "Evaluate at one",
-      "Read the constant"
+      "Usar o caso do logaritmo",
+      "Calcular o valor em um",
+      "Ler a constante"
     ]
   }
 ]

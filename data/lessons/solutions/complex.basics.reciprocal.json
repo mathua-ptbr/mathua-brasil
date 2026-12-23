@@ -1,23 +1,23 @@
 {
   "concept": "complex.basics.reciprocal",
-  "setup": "The number is \\(z = [[z]]\\), and the question asks for \\(1/z\\).",
+  "setup": "O número é \\(z = [[z]]\\), e a questão pede \\(1/z\\).",
   "steps": [
     {
       "fact": "conjugate",
-      "say": "Multiply above and below by the conjugate \\([[conjugate]]\\), which leaves the value unchanged."
+      "say": "Multiplique o numerador e o denominador pelo conjugado \\([[conjugate]]\\), o que não altera o valor."
     },
     {
       "fact": "den",
-      "say": "The denominator becomes \\([[z]] \\cdot [[conjugate]] = [[den]]\\), a positive real number."
+      "say": "O denominador se torna \\([[z]] \\cdot [[conjugate]] = [[den]]\\), um número real positivo."
     },
     {
       "fact": "real_num",
-      "say": "The numerator's real part is [[real_num]] and its imaginary part is [[imag_num]], both over [[den]]."
+      "say": "A parte real do numerador é [[real_num]] e sua parte imaginária é [[imag_num]], ambas sobre [[den]]."
     },
     {
       "fact": "value",
-      "say": "So \\(1/[[z]] = [[value]]\\)."
+      "say": "Portanto, \\(1/[[z]] = [[value]]\\)."
     }
   ],
-  "answer": "So \\(1/[[z]] = [[value]]\\)."
+  "answer": "Portanto, \\(1/[[z]] = [[value]]\\)."
 }

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the integral",
-      "Check the normalisation",
-      "Evaluate at zero"
+      "Escrever a integral",
+      "Verificar a normalização",
+      "Calcular o valor em zero"
     ]
   },
   {
-    "label": "Special values",
-    "section": "Special values",
+    "label": "Valores especiais",
+    "section": "Valores especiais",
     "subgoals": [
-      "Use the origin",
-      "Use the limit at infinity",
-      "Apply the odd symmetry"
+      "Usar a origem",
+      "Usar o limite no infinito",
+      "Aplicar a simetria ímpar"
     ]
   },
   {
-    "label": "Gaussian integral",
-    "section": "Gaussian integral",
+    "label": "Integral gaussiana",
+    "section": "Integral gaussiana",
     "subgoals": [
-      "Integrate the Gaussian",
-      "Compare with the constant",
-      "Read the value"
+      "Integrar a gaussiana",
+      "Comparar com a constante",
+      "Ler o valor"
     ]
   }
 ]

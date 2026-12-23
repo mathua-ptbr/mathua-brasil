@@ -1,29 +1,29 @@
 [
   {
-    "label": "Disks and interior points",
-    "section": "Disks and interior points",
+    "label": "Discos e pontos interiores",
+    "section": "Discos e pontos interiores",
     "subgoals": [
-      "Define an open set by disks",
-      "See why the open disk is open",
-      "See why the closed disk is not"
+      "Definir um conjunto aberto por meio de discos",
+      "Ver por que o disco aberto é aberto",
+      "Ver por que o disco fechado não é"
     ]
   },
   {
-    "label": "Boundaries and closure",
-    "section": "Boundaries and closure",
+    "label": "Fronteiras e fecho",
+    "section": "Fronteiras e fecho",
     "subgoals": [
-      "Identify the boundary",
-      "Relate closure and interior",
-      "Note inclusion or exclusion of the boundary"
+      "Identificar a fronteira",
+      "Relacionar fecho e interior",
+      "Observar a inclusão ou exclusão da fronteira"
     ]
   },
   {
-    "label": "Classifying a set",
-    "section": "Classifying a set",
+    "label": "Classificando um conjunto",
+    "section": "Classificando um conjunto",
     "subgoals": [
-      "Ask about its own boundary",
-      "Ask about the complement's boundary",
-      "Rule out both open and closed for a disk"
+      "Perguntar sobre sua própria fronteira",
+      "Perguntar sobre a fronteira do complementar",
+      "Descartar tanto aberto quanto fechado para um disco"
     ]
   }
 ]

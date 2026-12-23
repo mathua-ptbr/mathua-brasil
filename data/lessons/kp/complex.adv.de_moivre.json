@@ -1,29 +1,29 @@
 [
   {
-    "label": "Motivation for De Moivre’s Theorem",
-    "section": "Motivation for De Moivre’s Theorem",
+    "label": "Motivação para o Teorema de De Moivre",
+    "section": "Motivação para o Teorema de De Moivre",
     "subgoals": [
-      "Square (a+ib) by expanding directly",
-      "Count the cross terms as the power grows",
-      "Switch to r(cos th + i sin th) past power 3"
+      "Elevar (a+ib) ao quadrado expandindo diretamente",
+      "Contar os termos cruzados conforme a potência cresce",
+      "Passar para r(cos th + i sen th) a partir da potência 3"
     ]
   },
   {
-    "label": "De Moivre's theorem and exponential notation for complex numbers",
-    "section": "De Moivre's theorem and exponential notation for complex numbers",
+    "label": "Teorema de De Moivre e notação exponencial para números complexos",
+    "section": "O teorema de De Moivre e a notação exponencial para números complexos",
     "subgoals": [
-      "Raise r to the nth power",
-      "Multiply the angle by n",
-      "Rewrite as r^n(cos nth + i sin nth)"
+      "Elevar r à enésima potência",
+      "Multiplicar o ângulo por n",
+      "Reescrever como r^n(cos nth + i sen nth)"
     ]
   },
   {
-    "label": "A proof by induction",
-    "section": "A proof by induction",
+    "label": "Uma demonstração por indução",
+    "section": "Uma demonstração por indução",
     "subgoals": [
-      "Anchor the base case at n = 1",
-      "Multiply the n-case by (cos th + i sin th)",
-      "Apply angle-addition to reach n+1"
+      "Fixar o caso base em n = 1",
+      "Multiplicar o caso n por (cos th + i sen th)",
+      "Aplicar a adição de arcos para chegar a n+1"
     ]
   }
 ]

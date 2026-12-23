@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Take the ratio",
-      "Apply base ten",
-      "Read the magnitude"
+      "Calcular a razão",
+      "Aplicar a base dez",
+      "Ler a magnitude"
     ]
   },
   {
-    "label": "Comparing events",
-    "section": "Comparing events",
+    "label": "Comparando eventos",
+    "section": "Comparando eventos",
     "subgoals": [
-      "Subtract magnitudes",
-      "Raise ten",
-      "State the factor"
+      "Subtrair as magnitudes",
+      "Elevar dez",
+      "Indicar o fator"
     ]
   },
   {
-    "label": "Energy",
-    "section": "Energy",
+    "label": "Energia",
+    "section": "Energia",
     "subgoals": [
-      "Compare magnitudes",
-      "Apply the energy relation",
-      "State the ratio"
+      "Comparar as magnitudes",
+      "Aplicar a relação de energia",
+      "Indicar a razão"
     ]
   }
 ]

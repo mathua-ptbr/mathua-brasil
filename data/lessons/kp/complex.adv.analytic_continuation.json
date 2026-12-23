@@ -1,29 +1,29 @@
 [
   {
-    "label": "Continue a power series",
-    "section": "Continue a power series",
+    "label": "Continuar uma série de potências",
+    "section": "Continue uma série de potências",
     "subgoals": [
-      "State the governing relation for analytic continuation",
-      "Identify the quantities in the continue a power series step",
-      "Carry out the continue a power series computation"
+      "Enunciar a relação que rege a continuação analítica",
+      "Identificar as grandezas na etapa de continuar uma série de potências",
+      "Executar o cálculo de continuar uma série de potências"
     ]
   },
   {
-    "label": "Find the new radius",
-    "section": "Find the new radius",
+    "label": "Encontrar o novo raio",
+    "section": "Encontre o novo raio",
     "subgoals": [
-      "State the governing relation for analytic continuation",
-      "Identify the quantities in the find the new radius step",
-      "Carry out the find the new radius computation"
+      "Enunciar a relação que rege a continuação analítica",
+      "Identificar as grandezas na etapa de encontrar o novo raio",
+      "Executar o cálculo de encontrar o novo raio"
     ]
   },
   {
-    "label": "Identify the obstruction",
-    "section": "Identify the obstruction",
+    "label": "Identificar a obstrução",
+    "section": "Identifique a obstrução",
     "subgoals": [
-      "State the governing relation for analytic continuation",
-      "Identify the quantities in the identify the obstruction step",
-      "Carry out the identify the obstruction computation"
+      "Enunciar a relação que rege a continuação analítica",
+      "Identificar as grandezas na etapa de identificar a obstrução",
+      "Executar o cálculo de identificar a obstrução"
     ]
   }
 ]

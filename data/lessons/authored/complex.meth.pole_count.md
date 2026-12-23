@@ -1,21 +1,21 @@
-# Counting poles
+# Contagem de polos
 
-The number of poles inside a contour is read from the denominator's factors.
+O número de polos dentro de um contorno é lido a partir dos fatores do denominador.
 
-## Inside
+## Dentro
 
-Factor the denominator and count the roots that lie inside the contour, with multiplicity.
+Fatore o denominador e conte as raízes que estão dentro do contorno, com multiplicidade.
 
-## Outside
+## Fora
 
-Roots outside the contour do not contribute to the contour integral and are excluded from the count.
+Raízes fora do contorno não contribuem para a integral de contorno e são excluídas da contagem.
 
-## Multiplicity
+## Multiplicidade
 
-A repeated factor counts once per repetition, so the pole count is the degree inside the contour.
+Um fator repetido conta uma vez por repetição, então a contagem de polos é o grau dentro do contorno.
 
-To check your understanding, factor the denominator, test the exterior and count repetitions.
+Para verificar seu entendimento, fatore o denominador, teste o exterior e conte as repetições.
 
-Pole counting is root counting for the denominator.
+A contagem de polos é a contagem de raízes do denominador.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

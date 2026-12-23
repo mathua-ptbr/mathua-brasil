@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convergence by modulus",
-    "section": "Convergence by modulus",
+    "label": "Convergência pelo módulo",
+    "section": "Convergência pelo módulo",
     "subgoals": [
-      "Write the partial sums",
-      "Require |r| < 1",
-      "See rotation does not prevent convergence"
+      "Escrever as somas parciais",
+      "Exigir |r| < 1",
+      "Ver que a rotação não impede a convergência"
     ]
   },
   {
-    "label": "The sum formula",
-    "section": "The sum formula",
+    "label": "A fórmula da soma",
+    "section": "A fórmula da soma",
     "subgoals": [
-      "Use 1/(1-r)",
-      "Substitute the complex ratio",
-      "Keep r not equal to 1"
+      "Usar 1/(1-r)",
+      "Substituir a razão complexa",
+      "Manter r diferente de 1"
     ]
   },
   {
-    "label": "Dividing by a conjugate",
-    "section": "Dividing by a conjugate",
+    "label": "Dividir por um conjugado",
+    "section": "Dividindo pelo conjugado",
     "subgoals": [
-      "Multiply by the conjugate of 1-r",
-      "Expand the numerator",
-      "Divide by the squared modulus"
+      "Multiplicar pelo conjugado de 1-r",
+      "Expandir o numerador",
+      "Dividir pelo módulo ao quadrado"
     ]
   }
 ]

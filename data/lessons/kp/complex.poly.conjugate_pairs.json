@@ -1,29 +1,29 @@
 [
   {
-    "label": "The pairing",
-    "section": "The pairing",
+    "label": "O pareamento",
+    "section": "O emparelhamento",
     "subgoals": [
-      "Conjugate a root",
-      "Check the coefficients",
-      "Find the partner"
+      "Conjugar uma raiz",
+      "Verificar os coeficientes",
+      "Encontrar a parceira"
     ]
   },
   {
-    "label": "Counting",
-    "section": "Counting",
+    "label": "Contagem",
+    "section": "Contagem",
     "subgoals": [
-      "Count nonreal roots",
-      "Divide into pairs",
-      "Check parity"
+      "Contar raízes não reais",
+      "Dividir em pares",
+      "Verificar a paridade"
     ]
   },
   {
-    "label": "Odd degree",
-    "section": "Odd degree",
+    "label": "Grau ímpar",
+    "section": "Grau ímpar",
     "subgoals": [
-      "Use the degree parity",
-      "Guarantee a real root",
-      "Check the count"
+      "Usar a paridade do grau",
+      "Garantir uma raiz real",
+      "Verificar a contagem"
     ]
   }
 ]

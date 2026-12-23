@@ -1,29 +1,29 @@
 [
   {
-    "label": "Denominators",
-    "section": "Denominators",
+    "label": "Denominadores",
+    "section": "Denominadores",
     "subgoals": [
-      "Find excluded inputs",
-      "Solve the denominator",
-      "State the domain"
+      "Encontrar as entradas excluídas",
+      "Resolver o denominador",
+      "Indicar o domínio"
     ]
   },
   {
-    "label": "Even roots",
-    "section": "Even roots",
+    "label": "Raízes de índice par",
+    "section": "Raízes de índice par",
     "subgoals": [
-      "Set the radicand non-negative",
-      "Solve the inequality",
-      "Include the endpoint"
+      "Impor que o radicando seja não negativo",
+      "Resolver a inequação",
+      "Incluir o extremo"
     ]
   },
   {
-    "label": "Logarithms",
-    "section": "Logarithms",
+    "label": "Logaritmos",
+    "section": "Logaritmos",
     "subgoals": [
-      "Require a positive argument",
-      "Solve the inequality",
-      "Intersect restrictions"
+      "Exigir um argumento positivo",
+      "Resolver a inequação",
+      "Fazer a interseção das restrições"
     ]
   }
 ]

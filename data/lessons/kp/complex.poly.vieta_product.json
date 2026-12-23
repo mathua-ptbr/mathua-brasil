@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quadratic",
-    "section": "Quadratic",
+    "label": "Equação do 2º grau",
+    "section": "Equação do 2º grau",
     "subgoals": [
-      "Read the constant term",
-      "Divide by the leading term",
-      "Check the sign"
+      "Ler o termo constante",
+      "Dividir pelo coeficiente líder",
+      "Verificar o sinal"
     ]
   },
   {
-    "label": "Cubic",
-    "section": "Cubic",
+    "label": "Equação do 3º grau",
+    "section": "Equação do 3º grau",
     "subgoals": [
-      "Apply the cubic sign",
-      "Read the constant term",
-      "Check the product"
+      "Aplicar a regra de sinais do 3º grau",
+      "Ler o termo constante",
+      "Verificar o produto"
     ]
   },
   {
-    "label": "Roots of unity",
-    "section": "Roots of unity",
+    "label": "Raízes da unidade",
+    "section": "Raízes da unidade",
     "subgoals": [
-      "Use the constant term",
-      "Apply the parity rule",
-      "Check small n"
+      "Usar o termo constante",
+      "Aplicar a regra de paridade",
+      "Verificar para n pequeno"
     ]
   }
 ]

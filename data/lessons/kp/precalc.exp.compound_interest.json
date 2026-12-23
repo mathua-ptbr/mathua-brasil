@@ -1,29 +1,29 @@
 [
   {
-    "label": "The yearly factor",
-    "section": "The yearly factor",
+    "label": "O fator anual",
+    "section": "O fator anual",
     "subgoals": [
-      "Write the yearly multiplier",
-      "Express a rate as a decimal",
-      "Write the balance after t years"
+      "Escrever o multiplicador anual",
+      "Expressar uma taxa como decimal",
+      "Escrever o saldo após t anos"
     ]
   },
   {
-    "label": "Repeated multiplication",
-    "section": "Repeated multiplication",
+    "label": "Multiplicação repetida",
+    "section": "Multiplicação repetida",
     "subgoals": [
-      "Compute a few years",
-      "Explain the accelerating growth",
-      "Note the limit that gives e"
+      "Calcular alguns anos",
+      "Explicar o crescimento acelerado",
+      "Observar o limite que dá e"
     ]
   },
   {
-    "label": "Why it beats simple interest",
-    "section": "Why it beats simple interest",
+    "label": "Por que supera os juros simples",
+    "section": "Por que supera os juros simples",
     "subgoals": [
-      "Write the simple-interest formula",
-      "Contrast linear with exponential",
-      "Say when the difference shows"
+      "Escrever a fórmula dos juros simples",
+      "Contrastar o linear com o exponencial",
+      "Dizer quando a diferença aparece"
     ]
   }
 ]

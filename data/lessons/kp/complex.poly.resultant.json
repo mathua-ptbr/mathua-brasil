@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Form the root differences",
-      "Multiply them",
-      "Read the sign"
+      "Formar as diferenças das raízes",
+      "Multiplicá-las",
+      "Ler o sinal"
     ]
   },
   {
-    "label": "Linear factors",
-    "section": "Linear factors",
+    "label": "Fatores lineares",
+    "section": "Fatores lineares",
     "subgoals": [
-      "List both root sets",
-      "Multiply differences",
-      "Check the value"
+      "Listar os dois conjuntos de raízes",
+      "Multiplicar as diferenças",
+      "Verificar o valor"
     ]
   },
   {
-    "label": "Common roots",
-    "section": "Common roots",
+    "label": "Raízes comuns",
+    "section": "Raízes comuns",
     "subgoals": [
-      "Test for a shared root",
-      "Check the zero case",
-      "Decide the answer"
+      "Testar se há uma raiz compartilhada",
+      "Verificar o caso zero",
+      "Decidir a resposta"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is a geometric series",
+    "label": "O que é uma série geométrica",
     "section": "O que é uma série geométrica",
     "subgoals": [
-      "Write the series as a sum of r^n from n = 0 to infinity",
-      "Multiply s_n by r and subtract into (1-r^(n+1))/(1-r)",
-      "Split r=0 (sum 1) from r=1 (diverges)"
+      "Escrever a série como uma soma de r^n de n = 0 até o infinito",
+      "Multiplicar s_n por r e subtrair em (1-r^(n+1))/(1-r)",
+      "Separar r=0 (soma 1) de r=1 (diverge)"
     ]
   },
   {
-    "label": "Example",
+    "label": "Exemplo",
     "section": "Exemplo",
     "subgoals": [
-      "Split (3^n+4^n)/5^n into (3/5)^n + (4/5)^n",
-      "Sum 1/(1-3/5) = 5/2 and 1/(1-4/5) = 5",
-      "Add 5/2 + 5 into 15/2"
+      "Separar (3^n+4^n)/5^n em (3/5)^n + (4/5)^n",
+      "Somar 1/(1-3/5) = 5/2 e 1/(1-4/5) = 5",
+      "Somar 5/2 + 5 em 15/2"
     ]
   },
   {
-    "label": "Determine the nature of the following series and compute their sum.",
+    "label": "Determine a natureza das séries a seguir e calcule sua soma.",
     "section": "Determine a natureza das seguintes séries e calcule sua soma.",
     "subgoals": [
-      "Read the ratio r off each listed series",
-      "Test |r| < 1 for convergence",
-      "Sum convergent cases via 1/(1-r)"
+      "Identificar a razão r de cada série listada",
+      "Testar |r| < 1 para convergência",
+      "Somar os casos convergentes por meio de 1/(1-r)"
     ]
   }
 ]

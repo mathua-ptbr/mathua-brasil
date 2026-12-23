@@ -1,21 +1,21 @@
-# Ptolemy's inequality
+# Desigualdade de Ptolomeu
 
-Ptolemy's inequality holds for every four points and becomes an equality exactly when they are concyclic in order.
+A desigualdade de Ptolomeu vale para quaisquer quatro pontos e se torna uma igualdade exatamente quando eles são concíclicos em ordem.
 
-## The inequality
+## A desigualdade
 
-For four points \(a,b,c,d\), \(ac\cdot bd\le ab\cdot cd+bc\cdot da\), with distances written as moduli.
+Para quatro pontos \(a,b,c,d\), \(ac\cdot bd\le ab\cdot cd+bc\cdot da\), com as distâncias escritas como módulos.
 
-## Rectangle case
+## Caso do retângulo
 
-At the vertices of a rectangle the two products are equal, so the inequality is an equality.
+Nos vértices de um retângulo os dois produtos são iguais, então a desigualdade é uma igualdade.
 
-## Equality
+## Igualdade
 
-Equality forces the four points onto a common circle in the stated cyclic order.
+A igualdade força os quatro pontos a pertencerem a uma mesma circunferência na ordem cíclica indicada.
 
-To check your understanding, multiply opposite distances, use the diagonal and test concyclicity.
+Para verificar seu entendimento, multiplique as distâncias opostas, use a diagonal e teste a conciclicidade.
 
-Ptolemy turns a metric inequality into a statement about four points on a circle.
+Ptolomeu transforma uma desigualdade métrica em uma afirmação sobre quatro pontos em uma circunferência.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

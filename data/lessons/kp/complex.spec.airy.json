@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equation",
-    "section": "Equation",
+    "label": "Equação",
+    "section": "Equação",
     "subgoals": [
-      "Read the order",
-      "Identify the coefficient",
-      "Name the solutions"
+      "Ler a ordem",
+      "Identificar o coeficiente",
+      "Nomear as soluções"
     ]
   },
   {
-    "label": "Two solutions",
-    "section": "Two solutions",
+    "label": "Duas soluções",
+    "section": "Duas soluções",
     "subgoals": [
-      "Count the basis",
-      "Form a combination",
-      "Check independence"
+      "Contar a base",
+      "Formar uma combinação",
+      "Verificar a independência"
     ]
   },
   {
-    "label": "Wronskian",
-    "section": "Wronskian",
+    "label": "Wronskiano",
+    "section": "Wronskiano",
     "subgoals": [
-      "Compute the Wronskian",
-      "Check it is constant",
-      "Decide independence"
+      "Calcular o wronskiano",
+      "Verificar que é constante",
+      "Decidir a independência"
     ]
   }
 ]

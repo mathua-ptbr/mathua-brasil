@@ -1,29 +1,29 @@
 [
   {
-    "label": "Slope-intercept",
-    "section": "Slope-intercept",
+    "label": "Forma reduzida",
+    "section": "Forma reduzida",
     "subgoals": [
-      "Read the slope",
-      "Read the intercept",
-      "Graph the line"
+      "Ler o coeficiente angular",
+      "Ler o coeficiente linear",
+      "Esboçar o gráfico da reta"
     ]
   },
   {
-    "label": "Point-slope",
-    "section": "Point-slope",
+    "label": "Forma ponto-inclinação",
+    "section": "Forma ponto-inclinação",
     "subgoals": [
-      "Use a known point",
-      "Insert the slope",
-      "Expand if needed"
+      "Usar um ponto conhecido",
+      "Inserir o coeficiente angular",
+      "Expandir se necessário"
     ]
   },
   {
-    "label": "Standard form",
-    "section": "Standard form",
+    "label": "Forma geral",
+    "section": "Forma geral",
     "subgoals": [
-      "Collect the variables",
-      "Scale the coefficients",
-      "Find the intercepts"
+      "Reunir as variáveis",
+      "Ajustar os coeficientes",
+      "Encontrar as interseções com os eixos"
     ]
   }
 ]

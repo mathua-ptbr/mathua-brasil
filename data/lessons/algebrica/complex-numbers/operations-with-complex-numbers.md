@@ -1,43 +1,43 @@
-# Operations with Complex Numbers
+# Operações com Números Complexos
 
 
-## Introduction
+## Introdução
 
-A complex number \( z \) is an expression of the form \( z = a + bi \), where \( a \) and \( b \) are real numbers and \( i \) is the imaginary unit, characterized by the defining relation \( i^2 = -1 \).
+Um número complexo \( z \) é uma expressão da forma \( z = a + bi \), em que \( a \) e \( b \) são números reais e \( i \) é a unidade imaginária, caracterizada pela relação definidora \( i^2 = -1 \).
 
-The real number \( a \) is called the real part of \( z \) and is denoted \( \operatorname{Re}(z) \). The real number \( b \) is called the imaginary part and is denoted \( \operatorname{Im}(z) \). The set of all complex numbers is defined as follows:
+O número real \( a \) é chamado de parte real de \( z \) e é denotado por \( \operatorname{Re}(z) \). O número real \( b \) é chamado de parte imaginária e é denotado por \( \operatorname{Im}(z) \). O conjunto de todos os números complexos é definido da seguinte forma:
 
 \[
 \mathbb{C} := \\{\\, z = a + bi \mid a,\\, b \in \mathbb{R} \\,\\}
 \]
 
-Every real number \( a \in \mathbb{R} \) can be identified with the complex number \( a + 0i \), so \( \mathbb{R} \) embeds naturally into \( \mathbb{C} \) as a subfield.
+Todo número real \( a \in \mathbb{R} \) pode ser identificado com o número complexo \( a + 0i \), de modo que \( \mathbb{R} \) se imerge naturalmente em \( \mathbb{C} \) como um subcorpo.
 
 
-The set \( \mathbb{C} \), equipped with the addition and multiplication defined in the sections below, forms a field. Before examining each operation individually, it is useful to recall the field axioms that govern the arithmetic of complex numbers.
+O conjunto \( \mathbb{C} \), munido da adição e da multiplicação definidas nas seções abaixo, forma um corpo. Antes de examinar cada operação individualmente, é útil recordar os axiomas de corpo que regem a aritmética dos números complexos.
 
-+ Closure: for any \( z_1, z_2 \in \mathbb{C} \), the sum \( z_1 + z_2 \) and the product \( z_1 \cdot z_2 \) both belong to \( \mathbb{C} \).
++ Fechamento: para quaisquer \( z_1, z_2 \in \mathbb{C} \), a soma \( z_1 + z_2 \) e o produto \( z_1 \cdot z_2 \) pertencem ambos a \( \mathbb{C} \).
 
-+ Commutativity and associativity: addition and multiplication are commutative and associative, in strict analogy with \( \mathbb{R} \).
++ Comutatividade e associatividade: a adição e a multiplicação são comutativas e associativas, em estrita analogia com \( \mathbb{R} \).
 
-+ Neutral elements: the number \( 0 = 0 + 0i \) is the additive identity, and \( 1 = 1 + 0i \) is the multiplicative identity.
++ Elementos neutros: o número \( 0 = 0 + 0i \) é o elemento neutro da adição, e \( 1 = 1 + 0i \) é o elemento neutro da multiplicação.
 
-+ Additive inverse: for every \( z = a + bi \), the additive inverse is \( -z = -a - bi \), and one has \( z + (-z) = 0 \).
++ Inverso aditivo: para todo \( z = a + bi \), o inverso aditivo é \( -z = -a - bi \), e tem-se \( z + (-z) = 0 \).
 
-+ Multiplicative inverse: for every \( z \neq 0 \), there exists a unique \( z^{-1} \in \mathbb{C} \) such that \( z \cdot z^{-1} = 1 \). Its explicit form is derived in the section on division below.
++ Inverso multiplicativo: para todo \( z \neq 0 \), existe um único \( z^{-1} \in \mathbb{C} \) tal que \( z \cdot z^{-1} = 1 \). Sua forma explícita é deduzida na seção sobre divisão abaixo.
 
-+ Distributivity: for all \( z_1, z_2, z_3 \in \mathbb{C} \), the following identity holds:
++ Distributividade: para todos \( z_1, z_2, z_3 \in \mathbb{C} \), vale a seguinte identidade:
 \[
 z_1 \cdot (z_2 + z_3) = z_1 \cdot z_2 + z_1 \cdot z_3
 \]
 
-Two structural properties distinguish \( \mathbb{C} \) from \( \mathbb{R} \). Unlike \( \mathbb{R} \), the field \( \mathbb{C} \) is not an ordered field. There is no total order on \( \mathbb{C} \) compatible with its field operations, and expressions such as \( z_1 < z_2 \) are therefore undefined for general complex numbers.
+Duas propriedades estruturais distinguem \( \mathbb{C} \) de \( \mathbb{R} \). Diferentemente de \( \mathbb{R} \), o corpo \( \mathbb{C} \) não é um corpo ordenado. Não existe uma ordem total em \( \mathbb{C} \) compatível com suas operações de corpo, e expressões como \( z_1 < z_2 \) são, portanto, indefinidas para números complexos em geral.
 
-More remarkably, \( \mathbb{C} \) is algebraically closed. Every nonconstant polynomial with coefficients in \( \mathbb{C} \) has at least one root in \( \mathbb{C} \). This result, known as the fundamental theorem of algebra, has no analogue in \( \mathbb{R} \), where polynomials such as \( x^2 + 1 \) admit no real roots.
+De modo ainda mais notável, \( \mathbb{C} \) é algebricamente fechado. Todo polinômio não constante com coeficientes em \( \mathbb{C} \) tem pelo menos uma raiz em \( \mathbb{C} \). Esse resultado, conhecido como teorema fundamental da álgebra, não tem análogo em \( \mathbb{R} \), onde polinômios como \( x^2 + 1 \) não admitem raízes reais.
 
-## Sum and difference of complex numbers
+## Soma e diferença de números complexos
 
-The sum and difference of two complex numbers are defined componentwise, by operating separately on the real and imaginary parts. Given \( z_1 = a + bi \) and \( z_2 = c + di \), the definitions are the following.
+A soma e a diferença de dois números complexos são definidas componente a componente, operando-se separadamente sobre as partes real e imaginária. Dados \( z_1 = a + bi \) e \( z_2 = c + di \), as definições são as seguintes.
 
 \[
 z_1 + z_2 = (a + c) + (b + d)i
@@ -47,7 +47,7 @@ z_1 - z_2 = (a - c) + (b - d)i
 \]
 
 
-Let \( z_1 = 2 - 3i \) and \( z_2 = 3 + 5i \). To compute \( z_1 - z_2 \), we subtract the real parts and the imaginary parts separately. Subtracting \( z_2 \) is equivalent to adding the additive inverse \( -z_2 = -3 - 5i \), so the operation reduces to a componentwise subtraction.
+Sejam \( z_1 = 2 - 3i \) e \( z_2 = 3 + 5i \). Para calcular \( z_1 - z_2 \), subtraímos as partes reais e as partes imaginárias separadamente. Subtrair \( z_2 \) é equivalente a somar o inverso aditivo \( -z_2 = -3 - 5i \), de modo que a operação se reduz a uma subtração componente a componente.
 
 \[
 \begin{align}
@@ -57,7 +57,7 @@ z_1 - z_2 &= (2 - 3i) - (3 + 5i) \\\\[6pt]
 \end{align}
 \]
 
-Let \( z_1 = -4 + 2i \) and \( z_2 = 6 - 7i \). To compute \( z_1 + z_2 \), we add the real parts and the imaginary parts separately, since addition in \( \mathbb{C} \) acts componentwise by definition.
+Sejam \( z_1 = -4 + 2i \) e \( z_2 = 6 - 7i \). Para calcular \( z_1 + z_2 \), somamos as partes reais e as partes imaginárias separadamente, pois a adição em \( \mathbb{C} \) atua componente a componente por definição.
 
 \[
 \begin{align}
@@ -67,53 +67,53 @@ z_1 + z_2 &= (-4 + 2i) + (6 - 7i) \\\\[6pt]
 \end{align}
 \]
 
-> The sum and difference of complex numbers inherit from the field structure of \( \mathbb{C} \) all the algebraic properties that hold in \( \mathbb{R} \): commutativity, associativity, and distributivity with respect to multiplication.
+> A soma e a diferença de números complexos herdam da estrutura de corpo de \( \mathbb{C} \) todas as propriedades algébricas que valem em \( \mathbb{R} \): comutatividade, associatividade e distributividade em relação à multiplicação.
 
 - ---
 
-From a geometric point of view, complex numbers can be interpreted as vectors in the complex plane, where the horizontal axis represents the real part and the vertical axis represents the imaginary part. Given two complex numbers \( z_1 \) and \( z_2 \), represented as vectors from the origin, their sum \( z_1 + z_2 \) corresponds to vector addition by the parallelogram rule.
+Do ponto de vista geométrico, os números complexos podem ser interpretados como vetores no plano complexo, em que o eixo horizontal representa a parte real e o eixo vertical representa a parte imaginária. Dados dois números complexos \( z_1 \) e \( z_2 \), representados como vetores a partir da origem, sua soma \( z_1 + z_2 \) corresponde à adição vetorial pela regra do paralelogramo.
 
-+ The vector corresponding to \( z_2 \) is translated so that its tail coincides with the tip of the vector corresponding to \( z_1 \).
++ O vetor correspondente a \( z_2 \) é transladado de modo que sua origem coincida com a extremidade do vetor correspondente a \( z_1 \).
 
-+ The vector drawn from the origin to the new tip represents the resulting complex number \( z_1 + z_2 \).
++ O vetor traçado da origem até a nova extremidade representa o número complexo resultante \( z_1 + z_2 \).
 
-The two constructions together provide a complete geometric interpretation of addition and subtraction in the complex plane.
+As duas construções, em conjunto, fornecem uma interpretação geométrica completa da adição e da subtração no plano complexo.
 
-The difference \( z_1 - z_2 \) is obtained by adding \( z_1 \) to the additive inverse \( -z_2 \), whose vector is the reflection of \( z_2 \) through the origin. Geometrically, \( z_1 - z_2 \) corresponds to the vector from the tip of \( z_2 \) to the tip of \( z_1 \), when both vectors originate at the origin.
+A diferença \( z_1 - z_2 \) é obtida somando \( z_1 \) ao inverso aditivo \( -z_2 \), cujo vetor é a reflexão de \( z_2 \) em relação à origem. Geometricamente, \( z_1 - z_2 \) corresponde ao vetor que vai da extremidade de \( z_2 \) até a extremidade de \( z_1 \), quando ambos os vetores têm origem na origem do sistema.
 
-## Product of complex numbers
+## Produto de números complexos
 
-The product of two complex numbers is defined by applying the distributive property and the fundamental relation \( i^2 = -1 \). Given \( z_1 = a + bi \) and \( z_2 = c + di \), expanding the product yields the following.
+O produto de dois números complexos é definido aplicando-se a propriedade distributiva e a relação fundamental \( i^2 = -1 \). Dados \( z_1 = a + bi \) e \( z_2 = c + di \), expandindo o produto obtém-se o seguinte.
 
 \[
 (a + bi)(c + di) = (ac - bd) + (ad + bc)i
 \]
 
-This formula need not be memorized as a rule: it is simply the result of distributing the multiplication and substituting \( i^2 = -1 \), as shown in the examples below.
+Essa fórmula não precisa ser memorizada como uma regra: ela é simplesmente o resultado de distribuir a multiplicação e substituir \( i^2 = -1 \), como mostram os exemplos abaixo.
 
-An important property of multiplication in \( \mathbb{C} \) is the multiplicativity of the modulus. Recalling that the modulus of \( z = a + bi \) is defined as \( |z| = \sqrt{a^2 + b^2} \), one can verify that for any \( z_1, z_2 \in \mathbb{C} \) the following identity holds.
+Uma propriedade importante da multiplicação em \( \mathbb{C} \) é a multiplicatividade do módulo. Recordando que o módulo de \( z = a + bi \) é definido como \( |z| = \sqrt{a^2 + b^2} \), pode-se verificar que, para quaisquer \( z_1, z_2 \in \mathbb{C} \), vale a seguinte identidade.
 
 \[
 |z_1 \cdot z_2| = |z_1| \cdot |z_2|
 \]
 
-This means that multiplication scales the moduli of the two factors. The same identity extends to division: for any \( z_1, z_2 \in \mathbb{C} \) with \( z_2 \neq 0 \), one has the following.
+Isso significa que a multiplicação escala os módulos dos dois fatores. A mesma identidade se estende à divisão: para quaisquer \( z_1, z_2 \in \mathbb{C} \) com \( z_2 \neq 0 \), tem-se o seguinte.
 
 \[
 \left|\frac{z_1}{z_2}\right| = \frac{|z_1|}{|z_2|}
 \]
 
-The geometric significance of both identities becomes fully transparent in the trigonometric representation, where multiplication adds the arguments and division subtracts them.
+O significado geométrico de ambas as identidades torna-se plenamente transparente na representação trigonométrica, em que a multiplicação soma os argumentos e a divisão os subtrai.
 
-## Properties of the complex conjugate
+## Propriedades do conjugado de um número complexo
 
-The complex conjugate satisfies several algebraic identities that follow directly from its definition. Let \( z, z_1, z_2 \in \mathbb{C} \). The conjugation map is an involution, meaning that applying it twice returns the original number:
+O conjugado de um número complexo satisfaz várias identidades algébricas que decorrem diretamente de sua definição. Sejam \( z, z_1, z_2 \in \mathbb{C} \). A aplicação de conjugação é uma involução, ou seja, aplicá-la duas vezes retorna o número original:
 
 \[
 \overline{\overline{z}} = z
 \]
 
-Conjugation is compatible with addition, subtraction, and multiplication in the following sense:
+A conjugação é compatível com a adição, a subtração e a multiplicação no seguinte sentido:
 
 \[
 \overline{z_1 + z_2} = \overline{z_1} + \overline{z_2}
@@ -125,33 +125,33 @@ Conjugation is compatible with addition, subtraction, and multiplication in the 
 \overline{z_1 \cdot z_2} = \overline{z_1} \cdot \overline{z_2}
 \]
 
-These identities show that conjugation is a field automorphism of \( \mathbb{C}. \) It preserves the algebraic structure of the field while fixing every element of \( \mathbb{R}.\) Finally, the product of a complex number with its own conjugate yields the square of the modulus, a nonnegative real number.
+Essas identidades mostram que a conjugação é um automorfismo de corpo de \( \mathbb{C}. \) Ela preserva a estrutura algébrica do corpo e fixa cada elemento de \( \mathbb{R}.\) Por fim, o produto de um número complexo por seu próprio conjugado resulta no quadrado do módulo, um número real não negativo.
 
 \[
 z \cdot \overline{z} = a^2 + b^2 = |z|^2
 \]
 
-This last identity is the key step in the computation of both the reciprocal and the quotient of complex numbers: multiplying the denominator by its conjugate produces the real number \( |z|^2, \) which can then be divided out without leaving any imaginary part.
+Essa última identidade é o passo-chave no cálculo tanto do inverso quanto do quociente de números complexos: multiplicar o denominador por seu conjugado produz o número real \( |z|^2, \) que pode então ser dividido sem deixar qualquer parte imaginária.
 
-> field automorphism is a bijective map from a field to itself that preserves addition and multiplication. Conjugation satisfies this condition, and since it fixes every real number, it is an automorphism of \( \mathbb{C} \) over \( \mathbb{R} \).
+> automorfismo de corpo é uma aplicação bijetora de um corpo nele mesmo que preserva a adição e a multiplicação. A conjugação satisfaz essa condição e, como fixa todo número real, é um automorfismo de \( \mathbb{C} \) sobre \( \mathbb{R} \).
 
-## Division of complex numbers
+## Divisão de números complexos
 
-To divide two complex numbers, we multiply both the numerator and the denominator by the complex conjugate of the denominator. This eliminates the imaginary part from the denominator and reduces the quotient to standard form. Given \( z_1 = a + bi \) and \( z_2 = c + di \) with \( z_2 \neq 0 \), the conjugate of the denominator is \( \overline{z_2} = c - di \), and the procedure begins as follows.
+Para dividir dois números complexos, multiplicamos tanto o numerador quanto o denominador pelo conjugado do denominador. Isso elimina a parte imaginária do denominador e reduz o quociente à forma padrão. Dados \( z_1 = a + bi \) e \( z_2 = c + di \) com \( z_2 \neq 0 \), o conjugado do denominador é \( \overline{z_2} = c - di \), e o procedimento começa da seguinte forma.
 
 \[
 \frac{a + bi}{c + di} = \frac{(a + bi)(c - di)}{(c + di)(c - di)}
 \]
 
-Since \( (c + di)(c - di) = c^2 + d^2 \), which is a strictly positive real number whenever \( z_2 \neq 0 \), the quotient reduces to the following explicit form.
+Como \( (c + di)(c - di) = c^2 + d^2 \), que é um número real estritamente positivo sempre que \( z_2 \neq 0 \), o quociente se reduz à seguinte forma explícita.
 
 \[
 \frac{a + bi}{c + di} = \frac{ac + bd}{c^2 + d^2} + \frac{bc - ad}{c^2 + d^2}\\,i
 \]
 
-As with multiplication, this closed form need not be memorized: it is more instructive to multiply by the conjugate directly in each case.
+Assim como na multiplicação, essa forma fechada não precisa ser memorizada: é mais instrutivo multiplicar pelo conjugado diretamente em cada caso.
 
-Let \( z_1 = 5 + 3i \) and \( z_2 = 2 - i \). To compute the quotient \( z_1 / z_2 \), we multiply both numerator and denominator by the conjugate of the denominator, which is \( \overline{z_2} = 2 + i \). Since we are multiplying by \( \overline{z_2} / \overline{z_2} = 1 \), the value of the expression is unchanged, while the denominator becomes a positive real number.
+Sejam \( z_1 = 5 + 3i \) e \( z_2 = 2 - i \). Para calcular o quociente \( z_1 / z_2 \), multiplicamos tanto o numerador quanto o denominador pelo conjugado do denominador, que é \( \overline{z_2} = 2 + i \). Como estamos multiplicando por \( \overline{z_2} / \overline{z_2} = 1 \), o valor da expressão não se altera, enquanto o denominador se torna um número real positivo.
 
 \[
 \begin{align}
@@ -163,15 +163,15 @@ Let \( z_1 = 5 + 3i \) and \( z_2 = 2 - i \). To compute the quotient \( z_1 / z
 \end{align}
 \]
 
-## Reciprocal of a complex number
+## Inverso de um número complexo
 
-The reciprocal of a nonzero complex number \( z = a + bi \) is the multiplicative inverse \( z^{-1} \), defined by the condition \( z \cdot z^{-1} = 1 \). It is a special case of division with numerator equal to 1, and is computed by the same technique: multiplying numerator and denominator by the conjugate \( \overline{z} = a - bi \). The general formula is the following.
+O inverso de um número complexo não nulo \( z = a + bi \) é o inverso multiplicativo \( z^{-1} \), definido pela condição \( z \cdot z^{-1} = 1 \). É um caso particular da divisão com numerador igual a 1 e é calculado pela mesma técnica: multiplicando numerador e denominador pelo conjugado \( \overline{z} = a - bi \). A fórmula geral é a seguinte.
 
 \[
 z^{-1} = \frac{1}{a + bi} = \frac{a - bi}{a^2 + b^2} = \frac{a}{a^2 + b^2} - \frac{b}{a^2 + b^2}\\,i
 \]
 
-Let \( z = 3 - 2i \). To compute \( z^{-1} \), we multiply numerator and denominator by the conjugate \( \overline{z} = 3 + 2i \). The denominator becomes \( |z|^2 = 3^2 + 2^2 = 13 \), a positive real number, so the expression reduces to a standard complex number.
+Seja \( z = 3 - 2i \). Para calcular \( z^{-1} \), multiplicamos numerador e denominador pelo conjugado \( \overline{z} = 3 + 2i \). O denominador se torna \( |z|^2 = 3^2 + 2^2 = 13 \), um número real positivo, de modo que a expressão se reduz a um número complexo na forma padrão.
 
 \[
 \begin{align}
@@ -182,14 +182,14 @@ Let \( z = 3 - 2i \). To compute \( z^{-1} \), we multiply numerator and denomin
 \end{align}
 \]
 
-## Multiplication and division in trigonometric form
+## Multiplicação e divisão na forma trigonométrica
 
-The operations of multiplication and division acquire a particularly transparent geometric interpretation when complex numbers are expressed in trigonometric or exponential form. Consider the following complex numbers:
+As operações de multiplicação e divisão adquirem uma interpretação geométrica particularmente transparente quando os números complexos são expressos na forma trigonométrica ou exponencial. Considere os seguintes números complexos:
 
 \[ z_1 = r_1(\cos\theta_1 + i\sin\theta_1) \]
 \[ z_2 = r_2(\cos\theta_2 + i\sin\theta_2) \]
 
-Their product and quotient take the following form:
+Seu produto e seu quociente assumem a seguinte forma:
 
 \[
 z_1 \cdot z_2 = r_1 r_2 \bigl(\cos(\theta_1 + \theta_2) + i\sin(\theta_1 + \theta_2)\bigr)
@@ -198,4 +198,4 @@ z_1 \cdot z_2 = r_1 r_2 \bigl(\cos(\theta_1 + \theta_2) + i\sin(\theta_1 + \thet
 \frac{z_1}{z_2} = \frac{r_1}{r_2} \bigl(\cos(\theta_1 - \theta_2) + i\sin(\theta_1 - \theta_2)\bigr)
 \]
 
-Multiplication therefore scales the moduli and adds the arguments, while division divides the moduli and subtracts the arguments. This geometric structure is entirely hidden in the algebraic form \( a + bi \), and becomes visible only in the trigonometric and exponential representations of complex numbers.
+A multiplicação, portanto, escala os módulos e soma os argumentos, enquanto a divisão divide os módulos e subtrai os argumentos. Essa estrutura geométrica fica inteiramente oculta na forma algébrica \( a + bi \), e se torna visível apenas nas representações trigonométrica e exponencial dos números complexos.

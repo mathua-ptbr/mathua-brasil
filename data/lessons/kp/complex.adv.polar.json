@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Compute r = sqrt(a^2 + b^2)",
-      "Solve cos th = a/r and sin th = b/r",
-      "Write z = r(cos th + i sin th)"
+      "Calcular r = sqrt(a^2 + b^2)",
+      "Resolver cos th = a/r e sin th = b/r",
+      "Escrever z = r(cos th + i sin th)"
     ]
   },
   {
-    "label": "Operations",
-    "section": "Operations",
+    "label": "Operações",
+    "section": "Operações",
     "subgoals": [
-      "Multiply moduli and add angles",
-      "Divide moduli and subtract angles",
-      "Raise to powers via r^n and n th"
+      "Multiplicar os módulos e somar os ângulos",
+      "Dividir os módulos e subtrair os ângulos",
+      "Elevar a potências via r^n e n th"
     ]
   },
   {
-    "label": "Modulus and argument",
-    "section": "Modulus and argument",
+    "label": "Módulo e argumento",
+    "section": "Módulo e argumento",
     "subgoals": [
-      "Measure r as distance from the origin",
-      "Read th from the positive real axis",
-      "Normalize th into (-pi,pi]"
+      "Medir r como a distância até a origem",
+      "Ler th a partir do semieixo real positivo",
+      "Normalizar th em (-pi,pi]"
     ]
   }
 ]

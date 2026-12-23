@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partial fractions",
-    "section": "Partial fractions",
+    "label": "Frações parciais",
+    "section": "Frações parciais",
     "subgoals": [
-      "Split the term",
-      "Write consecutive forms",
-      "Line them up"
+      "Separar o termo",
+      "Escrever as formas consecutivas",
+      "Alinhá-las"
     ]
   },
   {
-    "label": "Cancellation",
-    "section": "Cancellation",
+    "label": "Cancelamento",
+    "section": "Cancelamento",
     "subgoals": [
-      "List early terms",
-      "List late terms",
-      "Keep the survivors"
+      "Listar os primeiros termos",
+      "Listar os últimos termos",
+      "Manter os sobreviventes"
     ]
   },
   {
-    "label": "Infinite case",
-    "section": "Infinite case",
+    "label": "Caso infinito",
+    "section": "Caso infinito",
     "subgoals": [
-      "Take partial sums",
-      "Pass to the limit",
-      "Check convergence"
+      "Calcular as somas parciais",
+      "Passar ao limite",
+      "Verificar a convergência"
     ]
   }
 ]

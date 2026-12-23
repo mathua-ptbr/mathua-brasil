@@ -1,21 +1,21 @@
-# The fundamental theorem for complex polynomials
+# O teorema fundamental para polinômios complexos
 
-Every nonconstant polynomial with complex coefficients has a root, so degree n counts n roots with multiplicity.
+Todo polinômio não constante com coeficientes complexos tem uma raiz, então o grau n conta n raízes com multiplicidade.
 
-## Statement
+## Enunciado
 
-A polynomial of degree \(n\ge1\) factors into \(n\) linear factors over the complex numbers.
+Um polinômio de grau \(n\ge1\) se fatora em \(n\) fatores lineares sobre os números complexos.
 
-## Counting roots
+## Contagem de raízes
 
-The number of roots counted with multiplicity equals the degree, so a quintic always has five roots in some sense.
+O número de raízes contadas com multiplicidade é igual ao grau, então um polinômio de grau cinco sempre tem cinco raízes em algum sentido.
 
-## Multiplicity
+## Multiplicidade
 
-A repeated root contributes one factor per repetition, and those repetitions add up to the degree.
+Uma raiz repetida contribui com um fator por repetição, e essas repetições somam o grau.
 
-To check your understanding, state the factorisation, count with multiplicity and read a repeated factor.
+Para verificar seu entendimento, escreva a fatoração, conte com multiplicidade e leia um fator repetido.
 
-The complex numbers are algebraically closed, and degree measures the full root count.
+Os números complexos são algebricamente fechados, e o grau mede a contagem total de raízes.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

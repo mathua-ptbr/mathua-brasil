@@ -1,29 +1,29 @@
 [
   {
-    "label": "Vertical asymptotes",
-    "section": "Vertical asymptotes",
+    "label": "Assíntotas verticais",
+    "section": "Assíntotas verticais",
     "subgoals": [
-      "Find where the denominator vanishes",
-      "Distinguish an asymptote from a hole",
-      "Solve a denominator for zero"
+      "Encontrar onde o denominador se anula",
+      "Distinguir uma assíntota de um ponto de descontinuidade removível",
+      "Igualar o denominador a zero e resolver"
     ]
   },
   {
-    "label": "Horizontal asymptotes",
-    "section": "Horizontal asymptotes",
+    "label": "Assíntotas horizontais",
+    "section": "Assíntotas horizontais",
     "subgoals": [
-      "Compare the degrees",
-      "Use the ratio when they are equal",
-      "Recognise when there is none"
+      "Comparar os graus",
+      "Usar a razão quando forem iguais",
+      "Reconhecer quando não existe"
     ]
   },
   {
-    "label": "Sketching",
-    "section": "Sketching",
+    "label": "Esboço do gráfico",
+    "section": "Esboço",
     "subgoals": [
-      "Use the asymptotes and intercepts",
-      "Determine the branch signs",
-      "Cross a horizontal asymptote"
+      "Usar as assíntotas e as interseções com os eixos",
+      "Determinar os sinais dos ramos",
+      "Atravessar uma assíntota horizontal"
     ]
   }
 ]

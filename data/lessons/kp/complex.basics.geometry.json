@@ -1,29 +1,29 @@
 [
   {
-    "label": "Differences as displacements",
-    "section": "Differences as displacements",
+    "label": "Diferenças como deslocamentos",
+    "section": "Diferenças como deslocamentos",
     "subgoals": [
-      "Subtract the parts",
-      "Read the difference as a vector",
-      "See it is independent of the origin"
+      "Subtrair as partes",
+      "Ler a diferença como um vetor",
+      "Ver que ela é independente da origem"
     ]
   },
   {
-    "label": "The modulus of a difference",
-    "section": "The modulus of a difference",
+    "label": "O módulo de uma diferença",
+    "section": "O módulo de uma diferença",
     "subgoals": [
-      "Apply the distance formula",
-      "Relate it to the midpoint",
-      "Use the modulus of z-w"
+      "Aplicar a fórmula da distância",
+      "Relacioná-la ao ponto médio",
+      "Usar o módulo de z-w"
     ]
   },
   {
-    "label": "Recognising triples",
-    "section": "Recognising triples",
+    "label": "Reconhecer ternos",
+    "section": "Reconhecendo ternos",
     "subgoals": [
-      "Spot a Pythagorean triple",
-      "Ignore the signs",
-      "State the exact integer distance"
+      "Identificar um terno pitagórico",
+      "Ignorar os sinais",
+      "Indicar a distância inteira exata"
     ]
   }
 ]

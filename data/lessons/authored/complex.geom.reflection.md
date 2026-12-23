@@ -1,21 +1,21 @@
-# Reflection in the axes
+# Reflexão nos eixos
 
-Conjugation reflects across the real axis, and negation of the conjugate reflects across the imaginary axis.
+A conjugação reflete em relação ao eixo real, e a negação do conjugado reflete em relação ao eixo imaginário.
 
-## Real axis
+## Eixo real
 
-\(\bar z=a-bi\) has the same real part and the opposite imaginary part, so it is the mirror image in the real axis.
+\(\bar z=a-bi\) tem a mesma parte real e a parte imaginária oposta, então é a imagem espelhada em relação ao eixo real.
 
-## Imaginary axis
+## Eixo imaginário
 
-\(-\bar z=-a+bi\) reflects \(z\) in the imaginary axis.
+\(-\bar z=-a+bi\) reflete \(z\) em relação ao eixo imaginário.
 
-## Two reflections
+## Duas reflexões
 
-Applying the same reflection twice returns the original point, and composing the two axis reflections gives a half turn.
+Aplicar a mesma reflexão duas vezes retorna ao ponto original, e compor as duas reflexões nos eixos dá meia volta.
 
-To check your understanding, conjugate a point, negate the conjugate and apply twice.
+Para verificar seu entendimento, conjugue um ponto, negue o conjugado e aplique duas vezes.
 
-Conjugation is reflection, and units generate the symmetries of the square.
+A conjugação é uma reflexão, e as unidades geram as simetrias do quadrado.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# Exponential growth and decay models
+# Modelos de crescimento e decaimento exponencial
 
-## Repeated multiplication
+## Multiplicação repetida
 
-When a quantity multiplies by the same factor in every period, its size after \(t\) periods is
+Quando uma quantidade é multiplicada pelo mesmo fator em cada período, seu valor após \(t\) períodos é
 
 \[
 P(t) = P_0 \cdot a^t.
 \]
 
-A culture that doubles every hour is multiplied by \(2^t\) over \(t\) hours, which is why its numbers grow far faster than any repeated addition would give.
+Uma cultura que dobra a cada hora é multiplicada por \(2^t\) ao longo de \(t\) horas, e é por isso que seus valores crescem muito mais rápido do que qualquer adição repetida poderia proporcionar.
 
-## What the base means
+## O que a base significa
 
-A base greater than 1 is growth, and a base between 0 and 1 is decay. A decay of half per period is a base of \(1/2\), and a decay to a tenth is \(1/10\), so the base is the fraction that survives each period rather than the amount lost.
+Uma base maior que 1 representa crescimento, e uma base entre 0 e 1 representa decaimento. Um decaimento de metade por período tem base \(1/2\), e um decaimento até um décimo tem base \(1/10\), de modo que a base é a fração que sobrevive a cada período, e não a quantidade perdida.
 
-A rate given as a percentage becomes a base of \(1 + r\): growth of 5% per year is a base of 1.05, and decay of 5% per year is 0.95.
+Uma taxa dada em porcentagem torna-se uma base \(1 + r\): um crescimento de 5% ao ano tem base 1,05, e um decaimento de 5% ao ano tem base 0,95.
 
-## Doubling time and half-life
+## Tempo de duplicação e meia-vida
 
-The time to double solves \(a^t = 2\), so it is \(\log_a 2\), and the half-life is \(\log_a(1/2)\). Neither depends on the starting amount, which is the property that makes them useful: a population's doubling time does not change as the population grows.
+O tempo para dobrar resolve \(a^t = 2\), portanto é \(\log_a 2\), e a meia-vida é \(\log_a(1/2)\). Nenhum dos dois depende da quantidade inicial, e é essa propriedade que os torna úteis: o tempo de duplicação de uma população não muda à medida que a população cresce.

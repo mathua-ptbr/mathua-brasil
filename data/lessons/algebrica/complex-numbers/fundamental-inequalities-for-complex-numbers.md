@@ -1,48 +1,48 @@
-# Fundamental Inequalities for Complex Numbers
+# Desigualdades Fundamentais para Números Complexos
 
 
-## Introduction
+## Introdução
 
-A defining feature of the field \( \mathbb{C} \) is the absence of a total order compatible with its arithmetic operations. As established in the discussion of complex numbers, no relation \( \leq \) can be defined on \( \mathbb{C} \) so that it behaves consistently with addition and multiplication. Statements such as \( z_1 < z_2 \) are therefore meaningless for arbitrary complex numbers, and the comparison techniques available in \( \mathbb{R} \) do not transfer to the complex setting.
+Uma característica que define o corpo \( \mathbb{C} \) é a ausência de uma ordem total compatível com suas operações aritméticas. Como foi estabelecido na discussão sobre números complexos, nenhuma relação \( \leq \) pode ser definida em \( \mathbb{C} \) de modo que se comporte de maneira consistente com a adição e a multiplicação. Afirmações como \( z_1 < z_2 \) são, portanto, desprovidas de sentido para números complexos arbitrários, e as técnicas de comparação disponíveis em \( \mathbb{R} \) não se transferem para o contexto complexo.
 
-What survives, and what makes a quantitative theory possible, is the modulus \( |z| \). It assigns to every complex number a non-negative real value, and through it one can compare sizes, estimate distances, and bound sums and products. The inequalities collected here form the basic toolkit for these comparisons. They appear repeatedly in the analysis of complex sequences, in the convergence of series of complex terms, and in the geometric description of regions of the plane defined by analytic conditions.
+O que sobrevive, e o que torna possível uma teoria quantitativa, é o módulo \( |z| \). Ele associa a cada número complexo um valor real não negativo e, por meio dele, pode-se comparar tamanhos, estimar distâncias e limitar somas e produtos. As desigualdades aqui reunidas formam o conjunto básico de ferramentas para essas comparações. Elas aparecem repetidamente na análise de sequências complexas, na convergência de séries de termos complexos e na descrição geométrica de regiões do plano definidas por condições analíticas.
 
-> The presentation that follows proceeds from the simplest estimates, those concerning the real and imaginary components, towards the triangle inequality and its consequences, and concludes with the Cauchy-Schwarz inequality, which provides a unifying perspective on the others.
+> A exposição que se segue parte das estimativas mais simples, aquelas relativas às componentes real e imaginária, avança em direção à desigualdade triangular e suas consequências, e conclui com a desigualdade de Cauchy-Schwarz, que oferece uma perspectiva unificadora sobre as demais.
 
-## Inequalities involving real and imaginary parts
+## Desigualdades envolvendo as partes real e imaginária
 
-Let \( z = a + bi \) be a complex number, with \( a = \mathrm{Re}(z) \) and \( b = \mathrm{Im}(z) \). The modulus is defined by \( |z| = \sqrt{a^2 + b^2} \), and from this definition follow three elementary inequalities that compare the modulus with the absolute values of the components.
+Seja \( z = a + bi \) um número complexo, com \( a = \mathrm{Re}(z) \) e \( b = \mathrm{Im}(z) \). O módulo é definido por \( |z| = \sqrt{a^2 + b^2} \), e dessa definição decorrem três desigualdades elementares que comparam o módulo com os valores absolutos das componentes.
 
-The first asserts that the absolute value of either part cannot exceed the modulus:
+A primeira afirma que o valor absoluto de qualquer das partes não pode exceder o módulo:
 
 \[
 |\mathrm{Re}(z)| \leq |z|, \qquad |\mathrm{Im}(z)| \leq |z|
 \]
 
-The proof is immediate. Since \( a^2 \leq a^2 + b^2 \), taking square roots yields \( |a| \leq \sqrt{a^2 + b^2} = |z| \), and the corresponding argument applies to \( b \). Equality for the real part holds precisely when \( b = 0 \), that is, when \( z \) is real. Analogously, equality for the imaginary part holds exactly when \( a = 0 \), so when \( z \) is purely imaginary.
+A demonstração é imediata. Como \( a^2 \leq a^2 + b^2 \), extraindo as raízes quadradas obtém-se \( |a| \leq \sqrt{a^2 + b^2} = |z| \), e o argumento correspondente se aplica a \( b \). A igualdade para a parte real vale precisamente quando \( b = 0 \), isto é, quando \( z \) é real. Analogamente, a igualdade para a parte imaginária vale exatamente quando \( a = 0 \), ou seja, quando \( z \) é puramente imaginário.
 
-Geometrically, this is the statement that the projection of a vector onto either coordinate axis cannot be longer than the vector itself. The projections become equal to the original length only in the degenerate case where the vector is already aligned with the axis.
+Geometricamente, este é o enunciado de que a projeção de um vetor sobre qualquer um dos eixos coordenados não pode ser maior que o próprio vetor. As projeções tornam-se iguais ao comprimento original apenas no caso degenerado em que o vetor já está alinhado com o eixo.
 
 
-The second inequality reverses the comparison and provides an upper bound for the modulus in terms of its components:
+A segunda desigualdade inverte a comparação e fornece um limite superior para o módulo em termos de suas componentes:
 
 \[
 |z| \leq |\mathrm{Re}(z)| + |\mathrm{Im}(z)|
 \]
 
-This bound follows from the algebraic identity \( (|a| + |b|)^2 = a^2 + 2|a|\\,|b| + b^2 \), in which the cross term is non-negative. Hence one has \( a^2 + b^2 \leq (|a| + |b|)^2 \), and taking square roots gives the assertion. Equality occurs when \( |a|\\,|b| = 0 \), so when at least one of the components vanishes.
+Esse limite decorre da identidade algébrica \( (|a| + |b|)^2 = a^2 + 2|a|\\,|b| + b^2 \), na qual o termo cruzado é não negativo. Logo, tem-se \( a^2 + b^2 \leq (|a| + |b|)^2 \), e extraindo as raízes quadradas obtém-se a afirmação. A igualdade ocorre quando \( |a|\\,|b| = 0 \), ou seja, quando ao menos uma das componentes se anula.
 
-These three inequalities allow one to convert bounds on \( |z| \) into bounds on the components, and conversely.
+Essas três desigualdades permitem converter limites sobre \( |z| \) em limites sobre as componentes, e vice-versa.
 
-## Triangle inequality
+## Desigualdade triangular
 
-The most important inequality in the arithmetic of complex numbers is the triangle inequality, which asserts that the modulus of a sum is bounded by the sum of the moduli. For any \( z_1, z_2 \in \mathbb{C} \) the following relation holds.
+A desigualdade mais importante na aritmética dos números complexos é a desigualdade triangular, que afirma que o módulo de uma soma é limitado pela soma dos módulos. Para quaisquer \( z_1, z_2 \in \mathbb{C} \) vale a seguinte relação.
 
 \[
 |z_1 + z_2| \leq |z_1| + |z_2|
 \]
 
-The proof relies on the identity \( |z|^2 = z\\,\overline{z} \), which converts modulus computations into algebraic manipulations of conjugates. Expanding the square of the modulus of the sum gives the following.
+A demonstração baseia-se na identidade \( |z|^2 = z\\,\overline{z} \), que converte cálculos de módulo em manipulações algébricas de conjugados. Expandindo o quadrado do módulo da soma, obtém-se o seguinte.
 
 \[
 \begin{align}
@@ -52,99 +52,99 @@ The proof relies on the identity \( |z|^2 = z\\,\overline{z} \), which converts 
 \end{align}
 \]
 
-The two middle terms are complex conjugates of one another, so their sum is a real number equal to twice the real part of either:
+Os dois termos centrais são conjugados complexos um do outro, de modo que sua soma é um número real igual ao dobro da parte real de qualquer um deles:
 
 \[
 z_1 \overline{z_2} + \overline{z_1} z_2 = 2\\,\mathrm{Re}(z_1 \overline{z_2})
 \]
 
-By the inequality on real parts established in the previous section, one has \( \mathrm{Re}(z_1 \overline{z_2}) \leq |z_1 \overline{z_2}| = |z_1|\\,|z_2| \). Substituting this bound yields the following estimate.
+Pela desigualdade sobre as partes reais estabelecida na seção anterior, tem-se \( \mathrm{Re}(z_1 \overline{z_2}) \leq |z_1 \overline{z_2}| = |z_1|\\,|z_2| \). Substituindo esse limite, obtém-se a seguinte estimativa.
 
 \[
 |z_1 + z_2|^2 \leq |z_1|^2 + 2|z_1|\\,|z_2| + |z_2|^2 = (|z_1| + |z_2|)^2
 \]
 
-Taking square roots, both sides being non-negative, completes the argument.
+Extraindo as raízes quadradas, sendo ambos os lados não negativos, conclui-se o argumento.
 
 
-Equality in the triangle inequality holds precisely when \( \mathrm{Re}(z_1 \overline{z_2}) = |z_1 \overline{z_2}| \), which occurs if and only if \( z_1 \overline{z_2} \) is a non-negative real number. Geometrically, this condition means that \( z_1 \) and \( z_2 \) lie on the same ray from the origin, or that one of the two vanishes. In all other configurations the inequality is strict.
+A igualdade na desigualdade triangular vale precisamente quando \( \mathrm{Re}(z_1 \overline{z_2}) = |z_1 \overline{z_2}| \), o que ocorre se e somente se \( z_1 \overline{z_2} \) é um número real não negativo. Geometricamente, essa condição significa que \( z_1 \) e \( z_2 \) estão sobre a mesma semirreta com origem no ponto inicial, ou que um dos dois se anula. Em todas as outras configurações a desigualdade é estrita.
 
-The geometric content is transparent. Interpreting \( z_1 \) and \( z_2 \) as vectors in the plane, the sum \( z_1 + z_2 \) is the diagonal of the parallelogram whose sides are the two vectors. The diagonal cannot exceed the sum of the lengths of the sides, and the two coincide only when the parallelogram degenerates into a segment, that is, when the vectors are parallel and point in the same direction.
+O conteúdo geométrico é transparente. Interpretando \( z_1 \) e \( z_2 \) como vetores no plano, a soma \( z_1 + z_2 \) é a diagonal do paralelogramo cujos lados são os dois vetores. A diagonal não pode exceder a soma dos comprimentos dos lados, e as duas coincidem apenas quando o paralelogramo degenera em um segmento, isto é, quando os vetores são paralelos e apontam na mesma direção.
 
 
-A useful corollary applies to differences. Replacing \( z_2 \) with \( -z_2 \), and noting that \( |-z_2| = |z_2| \), one obtains the following.
+Um corolário útil aplica-se às diferenças. Substituindo \( z_2 \) por \( -z_2 \), e observando que \( |-z_2| = |z_2| \), obtém-se o seguinte.
 
 \[
 |z_1 - z_2| \leq |z_1| + |z_2|
 \]
 
-This estimate has a direct interpretation as a bound on the distance between two points of the complex plane: the distance from \( z_1 \) to \( z_2 \) cannot exceed the sum of the distances of the two points from the origin.
+Essa estimativa tem interpretação direta como um limite para a distância entre dois pontos do plano complexo: a distância de \( z_1 \) a \( z_2 \) não pode exceder a soma das distâncias dos dois pontos à origem.
 
-## Reverse triangle inequality
+## Desigualdade triangular reversa
 
-The triangle inequality has a companion result, often called the reverse triangle inequality, which provides a lower bound for the modulus of a difference. For any \( z_1, z_2 \in \mathbb{C} \) one has the following.
+A desigualdade triangular tem um resultado companheiro, frequentemente chamado de desigualdade triangular reversa, que fornece um limite inferior para o módulo de uma diferença. Para quaisquer \( z_1, z_2 \in \mathbb{C} \) tem-se o seguinte.
 
 \[
 \bigl|\\,|z_1| - |z_2|\\,\bigr| \leq |z_1 - z_2|
 \]
 
-The derivation rests on a simple rewriting. Starting from the identity \( z_1 = (z_1 - z_2) + z_2 \) and applying the triangle inequality to the right-hand side, one obtains:
+A dedução apoia-se em uma reescrita simples. Partindo da identidade \( z_1 = (z_1 - z_2) + z_2 \) e aplicando a desigualdade triangular ao lado direito, obtém-se:
 
 \[
 |z_1| \leq |z_1 - z_2| + |z_2|
 \]
 
-Rearranging gives \( |z_1| - |z_2| \leq |z_1 - z_2| \). Exchanging the roles of \( z_1 \) and \( z_2 \), and using \( |z_2 - z_1| = |z_1 - z_2| \), produces the symmetric estimate \( |z_2| - |z_1| \leq |z_1 - z_2| \). Combining the two inequalities yields the desired bound on the absolute value of the difference of the moduli.
+Reorganizando, obtém-se \( |z_1| - |z_2| \leq |z_1 - z_2| \). Trocando os papéis de \( z_1 \) e \( z_2 \), e usando \( |z_2 - z_1| = |z_1 - z_2| \), produz-se a estimativa simétrica \( |z_2| - |z_1| \leq |z_1 - z_2| \). Combinando as duas desigualdades, obtém-se o limite desejado para o valor absoluto da diferença dos módulos.
 
-Equality holds, as in the direct triangle inequality, when \( z_1 \) and \( z_2 \) lie on the same ray from the origin.
+A igualdade vale, como na desigualdade triangular direta, quando \( z_1 \) e \( z_2 \) estão sobre a mesma semirreta com origem no ponto inicial.
 
 
-The reverse triangle inequality has an important analytic consequence. Viewed as a map \( |\\,\cdot\\,| : \mathbb{C} \to \mathbb{R} \), the modulus is a Lipschitz function with constant 1. The inequality says exactly that the change in modulus is no larger than the distance between the two points. As a consequence, the modulus is uniformly continuous on \( \mathbb{C} \), a property routinely invoked in the analysis of sequences, series, and limits of complex-valued expressions.
+A desigualdade triangular reversa tem uma consequência analítica importante. Vista como uma aplicação \( |\\,\cdot\\,| : \mathbb{C} \to \mathbb{R} \), o módulo é uma função Lipschitz com constante 1. A desigualdade diz exatamente que a variação do módulo não é maior que a distância entre os dois pontos. Como consequência, o módulo é uniformemente contínuo em \( \mathbb{C} \), uma propriedade rotineiramente invocada na análise de sequências, séries e limites de expressões com valores complexos.
 
-> Lipschitz continuity with constant 1 is a strong form of uniform continuity. It guarantees that arbitrarily small variations of \( z \) produce variations of \( |z| \) that are no larger in magnitude than the variation of \( z \) itself.
+> A continuidade de Lipschitz com constante 1 é uma forma forte de continuidade uniforme. Ela garante que variações arbitrariamente pequenas de \( z \) produzem variações de \( |z| \) que não são maiores em magnitude que a variação do próprio \( z \).
 
-## Generalized triangle inequality
+## Desigualdade triangular generalizada
 
-The triangle inequality extends to finite sums of arbitrary length. For any \( n \geq 1 \) and any complex numbers \( z_1, z_2, \ldots, z_n \), one has the following.
+A desigualdade triangular estende-se a somas finitas de comprimento arbitrário. Para qualquer \( n \geq 1 \) e quaisquer números complexos \( z_1, z_2, \ldots, z_n \), tem-se o seguinte.
 
 \[
 \left|\\, \sum_{k=1}^{n} z_k \\,\right| \leq \sum_{k=1}^{n} |z_k|
 \]
 
-The proof proceeds by induction on \( n \). The case \( n = 1 \) is trivial, since both sides reduce to \( |z_1| \), and the case \( n = 2 \) is precisely the original triangle inequality. Suppose the bound holds for some \( n \geq 2 \). Writing the sum of \( n + 1 \) terms as the sum of two complex numbers, one consisting of the first \( n \) summands and one consisting of the last, the triangle inequality gives:
+A demonstração procede por indução sobre \( n \). O caso \( n = 1 \) é trivial, pois ambos os lados se reduzem a \( |z_1| \), e o caso \( n = 2 \) é precisamente a desigualdade triangular original. Suponha que o limite valha para algum \( n \geq 2 \). Escrevendo a soma de \( n + 1 \) termos como a soma de dois números complexos, um formado pelas primeiras \( n \) parcelas e outro formado pela última, a desigualdade triangular fornece:
 
 \[
 \left|\\, \sum_{k=1}^{n+1} z_k \\,\right| = \left|\\, \sum_{k=1}^{n} z_k + z_{n+1} \\,\right| \leq \left|\\, \sum_{k=1}^{n} z_k \\,\right| + |z_{n+1}|
 \]
 
-Applying the inductive hypothesis to the first term on the right yields:
+Aplicando a hipótese de indução ao primeiro termo do lado direito, obtém-se:
 
 \[
 \left|\\, \sum_{k=1}^{n+1} z_k \\,\right| \leq \sum_{k=1}^{n} |z_k| + |z_{n+1}| = \sum_{k=1}^{n+1} |z_k|
 \]
 
-The estimate therefore holds at step \( n + 1 \), which completes the induction.
+A estimativa, portanto, vale no passo \( n + 1 \), o que conclui a indução.
 
 
-Equality requires more attention than in the two-term case. It holds if and only if all the non-zero summands lie on a single ray from the origin, that is, there exists a fixed unit vector \( e^{i\alpha} \) and non-negative real numbers \( r_1, r_2, \ldots, r_n \) such that \( z_k = r_k e^{i\alpha} \) for every \( k \). Under this condition the sum is itself a non-negative multiple of \( e^{i\alpha} \), and its modulus equals the sum of the individual moduli.
+A igualdade exige mais atenção do que no caso de dois termos. Ela vale se e somente se todas as parcelas não nulas estão sobre uma única semirreta com origem no ponto inicial, isto é, se existe um vetor unitário fixo \( e^{i\alpha} \) e números reais não negativos \( r_1, r_2, \ldots, r_n \) tais que \( z_k = r_k e^{i\alpha} \) para todo \( k \). Sob essa condição, a soma é ela própria um múltiplo não negativo de \( e^{i\alpha} \), e seu módulo é igual à soma dos módulos individuais.
 
-The generalized triangle inequality is the foundation on which the theory of series of complex terms is built. The notion of absolute convergence, in particular, depends on this estimate, since it allows one to control the modulus of partial sums by partial sums of moduli, which are real and non-negative.
+A desigualdade triangular generalizada é o fundamento sobre o qual se constrói a teoria das séries de termos complexos. A noção de convergência absoluta, em particular, depende dessa estimativa, pois ela permite controlar o módulo das somas parciais por somas parciais de módulos, que são reais e não negativas.
 
-## Cauchy-Schwarz inequality
+## Desigualdade de Cauchy-Schwarz
 
-The Cauchy-Schwarz inequality is a quantitative refinement that relates sums of products of complex numbers to sums of their squared moduli. In its finite form, for any complex numbers \( a_1, \ldots, a_n \) and \( b_1, \ldots, b_n \) one has the following.
+A desigualdade de Cauchy-Schwarz é um refinamento quantitativo que relaciona somas de produtos de números complexos com somas de seus módulos ao quadrado. Em sua forma finita, para quaisquer números complexos \( a_1, \ldots, a_n \) e \( b_1, \ldots, b_n \) tem-se o seguinte.
 
 \[
 \left|\\, \sum_{k=1}^{n} a_k \overline{b_k} \\,\right|^2 \leq \left( \sum_{k=1}^{n} |a_k|^2 \right) \left( \sum_{k=1}^{n} |b_k|^2 \right)
 \]
 
-A standard derivation considers, for an arbitrary complex parameter \( t \), the non-negative quantity:
+Uma dedução padrão considera, para um parâmetro complexo arbitrário \( t \), a quantidade não negativa:
 
 \[
 P(t) = \sum_{k=1}^{n} |a_k - t b_k|^2
 \]
 
-Setting \( \sigma = \sum_{k=1}^{n} a_k \overline{b_k} \) and expanding the squared moduli gives the following.
+Definindo \( \sigma = \sum_{k=1}^{n} a_k \overline{b_k} \) e expandindo os módulos ao quadrado, obtém-se o seguinte.
 
 \[
 \begin{align}
@@ -153,57 +153,57 @@ P(t) &= \sum_{k=1}^{n} (a_k - t b_k)(\overline{a_k} - \overline{t}\\,\overline{b
 \end{align}
 \]
 
-If \( \sum_{k=1}^{n} |b_k|^2 = 0 \), then every \( b_k \) vanishes and the inequality holds trivially. In all other cases the choice \( t = \sigma / \sum_{k=1}^{n} |b_k|^2 \) minimises \( P(t) \) and substituting this value yields the following estimate.
+Se \( \sum_{k=1}^{n} |b_k|^2 = 0 \), então todo \( b_k \) se anula e a desigualdade vale trivialmente. Em todos os outros casos, a escolha \( t = \sigma / \sum_{k=1}^{n} |b_k|^2 \) minimiza \( P(t) \) e, substituindo esse valor, obtém-se a seguinte estimativa.
 
 \[
 0 \leq P(t) = \sum_{k=1}^{n} |a_k|^2 - \frac{|\sigma|^2}{\sum_{k=1}^{n} |b_k|^2}
 \]
 
-Rearranging the last inequality produces the bound:
+Reorganizando a última desigualdade, produz-se o limite:
 
 \[
 |\sigma|^2 \leq \left( \sum_{k=1}^{n} |a_k|^2 \right) \left( \sum_{k=1}^{n} |b_k|^2 \right)
 \]
 
-which is exactly the Cauchy-Schwarz inequality.
+que é exatamente a desigualdade de Cauchy-Schwarz.
 
 
-Equality holds when \( P(t) = 0 \) for some value of \( t \), which means that \( a_k = t b_k \) for every index \( k \). In other words, equality occurs precisely when the tuples \( (a_1, \ldots, a_n) \) and \( (b_1, \ldots, b_n) \) are proportional in \( \mathbb{C}^n \).
+A igualdade vale quando \( P(t) = 0 \) para algum valor de \( t \), o que significa que \( a_k = t b_k \) para todo índice \( k \). Em outras palavras, a igualdade ocorre precisamente quando as listas \( (a_1, \ldots, a_n) \) e \( (b_1, \ldots, b_n) \) são proporcionais em \( \mathbb{C}^n \).
 
-> The inequality is named after Augustin-Louis Cauchy, who established the version for real numbers, and Hermann Schwarz, who later extended it to inner product spaces. The complex finite-dimensional case presented here is the natural intermediate step between the two formulations.
+> A desigualdade leva o nome de Augustin-Louis Cauchy, que estabeleceu a versão para números reais, e de Hermann Schwarz, que posteriormente a estendeu para espaços com produto interno. O caso complexo de dimensão finita aqui apresentado é o passo intermediário natural entre as duas formulações.
 
-The role of Cauchy-Schwarz extends well beyond the present setting. In the theory of inner product spaces, of which \( \mathbb{C}^n \) is the prototypical finite-dimensional example, the inequality becomes the foundational estimate from which the geometric notion of angle, the parallelogram identity, and the entire structure of orthogonality follow.
+O papel da desigualdade de Cauchy-Schwarz estende-se muito além do contexto presente. Na teoria dos espaços com produto interno, dos quais \( \mathbb{C}^n \) é o exemplo prototípico de dimensão finita, a desigualdade torna-se a estimativa fundamental da qual decorrem a noção geométrica de ângulo, a identidade do paralelogramo e toda a estrutura de ortogonalidade.
 
-## Examples and applications
+## Exemplos e aplicações
 
-A first illustration concerns the use of the elementary component inequalities. Suppose \( z = a + bi \) satisfies \( |z| \leq 5 \). The estimate \( |a| \leq |z| \) gives \( -5 \leq a \leq 5 \), and the corresponding bound for \( b \) shows that the point \( z \) is contained in the square of side 10 centred at the origin. Conversely, if \( |a| \leq 3 \) and \( |b| \leq 4 \), the inequality \( |z| \leq |a| + |b| \) gives the loose bound \( |z| \leq 7 \). The sharper estimate \( |z| \leq \sqrt{9 + 16} = 5 \) requires the full Pythagorean computation but produces a tighter result.
+Uma primeira ilustração diz respeito ao uso das desigualdades elementares sobre as componentes. Suponha que \( z = a + bi \) satisfaça \( |z| \leq 5 \). A estimativa \( |a| \leq |z| \) fornece \( -5 \leq a \leq 5 \), e o limite correspondente para \( b \) mostra que o ponto \( z \) está contido no quadrado de lado 10 centrado na origem. Reciprocamente, se \( |a| \leq 3 \) e \( |b| \leq 4 \), a desigualdade \( |z| \leq |a| + |b| \) fornece o limite frouxo \( |z| \leq 7 \). A estimativa mais precisa \( |z| \leq \sqrt{9 + 16} = 5 \) exige o cálculo pitagórico completo, mas produz um resultado mais justo.
 
 
-A second application concerns the localisation of roots of polynomials. Consider a monic polynomial of degree \( n \):
+Uma segunda aplicação diz respeito à localização das raízes de polinômios. Considere um polinômio mônico de grau \( n \):
 
 \[
 p(z) = z^n + a_{n-1} z^{n-1} + \cdots + a_1 z + a_0
 \]
 
-Suppose \( z_0 \in \mathbb{C} \) is a root of \( p \), so that \( z_0^n = -a_{n-1} z_0^{n-1} - \cdots - a_0 \). Applying the generalized triangle inequality to the right-hand side yields the following bound.
+Suponha que \( z_0 \in \mathbb{C} \) seja uma raiz de \( p \), de modo que \( z_0^n = -a_{n-1} z_0^{n-1} - \cdots - a_0 \). Aplicando a desigualdade triangular generalizada ao lado direito, obtém-se o seguinte limite.
 
 \[
 |z_0|^n \leq \sum_{k=0}^{n-1} |a_k| \cdot |z_0|^k
 \]
 
-Setting \( M = \max_{0 \leq k \leq n-1} |a_k| \) and assuming \( |z_0| > 1 \), the right-hand side admits the upper bound \( M \cdot \frac{|z_0|^n - 1}{|z_0| - 1} \leq M \cdot \frac{|z_0|^n}{|z_0| - 1} \), from which one derives the inequality \( |z_0| - 1 \leq M \). Consequently every root of \( p \) satisfies the following estimate.
+Definindo \( M = \max_{0 \leq k \leq n-1} |a_k| \) e supondo \( |z_0| > 1 \), o lado direito admite o limite superior \( M \cdot \frac{|z_0|^n - 1}{|z_0| - 1} \leq M \cdot \frac{|z_0|^n}{|z_0| - 1} \), do qual se deduz a desigualdade \( |z_0| - 1 \leq M \). Consequentemente, toda raiz de \( p \) satisfaz a seguinte estimativa.
 
 \[
 |z_0| \leq 1 + M
 \]
 
-This is a classical bound, due to Cauchy, asserting that all the complex roots of a monic polynomial lie in a closed disc whose radius is determined by the largest coefficient. The argument is short, but it combines the triangle inequality with the geometric series and illustrates how the basic estimates yield substantive structural information about polynomial equations.
+Este é um limite clássico, devido a Cauchy, que afirma que todas as raízes complexas de um polinômio mônico estão contidas em um disco fechado cujo raio é determinado pelo maior coeficiente. O argumento é curto, mas combina a desigualdade triangular com a série geométrica e ilustra como as estimativas básicas fornecem informação estrutural substancial sobre equações polinomiais.
 
 
-A third application uses the Cauchy-Schwarz inequality directly. Given complex numbers \( z_1, \ldots, z_n \), choosing \( a_k = z_k \) and \( b_k = 1 \) in the inequality gives the following.
+Uma terceira aplicação usa diretamente a desigualdade de Cauchy-Schwarz. Dados números complexos \( z_1, \ldots, z_n \), escolhendo \( a_k = z_k \) e \( b_k = 1 \) na desigualdade, obtém-se o seguinte.
 
 \[
 \left|\\, \sum_{k=1}^{n} z_k \\,\right|^2 \leq n \sum_{k=1}^{n} |z_k|^2
 \]
 
-This estimate compares the squared modulus of a sum of \( n \) terms with the sum of the squared moduli, weighted by the number of summands. Unlike the generalized triangle inequality, which involves the linear sum of moduli, the bound on the right depends on the quadratic average of the \( |z_k| \), and grows only as \( \sqrt{n} \) when the moduli remain uniformly bounded. This sharper behaviour is one of the reasons why Cauchy-Schwarz plays a central role in the analysis of orthogonal sums and in the convergence of Fourier expansions.
+Essa estimativa compara o módulo ao quadrado de uma soma de \( n \) termos com a soma dos módulos ao quadrado, ponderada pelo número de parcelas. Diferentemente da desigualdade triangular generalizada, que envolve a soma linear dos módulos, o limite do lado direito depende da média quadrática dos \( |z_k| \) e cresce apenas como \( \sqrt{n} \) quando os módulos permanecem uniformemente limitados. Esse comportamento mais preciso é uma das razões pelas quais a desigualdade de Cauchy-Schwarz desempenha um papel central na análise de somas ortogonais e na convergência de expansões de Fourier.

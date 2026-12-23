@@ -1,7 +1,7 @@
 [
   {
     "label": "Telescoping mechanism",
-    "section": "Well-known series",
+    "section": "Séries conhecidas",
     "subgoals": [
       "Split terms into differences",
       "Cancel interior terms",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Partial fractions setup",
-    "section": "Well-known series",
+    "section": "Séries conhecidas",
     "subgoals": [
       "Decompose 1/(n(n+1))",
       "Expose the telescoping form",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Series glossary",
-    "section": "Glossary",
+    "section": "Glossário",
     "subgoals": [
       "Define telescoping as interior cancellation",
       "Distinguish from geometric series",

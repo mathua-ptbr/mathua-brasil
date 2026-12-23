@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Write the line in general form",
-      "Evaluate at the point",
-      "Divide by the norm"
+      "Escrever a reta na forma geral",
+      "Calcular o valor no ponto",
+      "Dividir pela norma"
     ]
   },
   {
-    "label": "Why the denominator",
-    "section": "Why the denominator",
+    "label": "Por que o denominador",
+    "section": "Por que o denominador",
     "subgoals": [
-      "Collect coefficients",
-      "Square and add",
-      "Take the root"
+      "Reunir os coeficientes",
+      "Elevar ao quadrado e somar",
+      "Extrair a raiz"
     ]
   },
   {
-    "label": "Perpendicular construction",
-    "section": "Perpendicular construction",
+    "label": "Construção perpendicular",
+    "section": "Construção da perpendicular",
     "subgoals": [
-      "Build the perpendicular",
-      "Find the intersection",
-      "Measure the segment"
+      "Construir a perpendicular",
+      "Encontrar a interseção",
+      "Medir o segmento"
     ]
   }
 ]

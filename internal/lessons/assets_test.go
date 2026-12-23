@@ -265,7 +265,7 @@ func TestPlacedFiguresAreInTheSectionTheirPlacementNamed(t *testing.T) {
 	}
 	type want struct{ lesson, file, section string }
 	expect := []want{
-		{"roots-of-unity.md", "roots-of-unity-1.svg", "geometric interpretation"},
+		{"roots-of-unity.md", "roots-of-unity-1.svg", "Interpretação geométrica"},
 		{"cauchy-theorem.md", "cauchy-theorem-1.svg", "introduction"},
 		{"exponential-function.md", "exponential-function-1.svg", "Propriedades para a maior que um"},
 		{"exponential-function.md", "exponential-function-2.svg", "Propriedades para a entre zero e um"},
@@ -291,7 +291,7 @@ func TestPlacedFiguresAreInTheSectionTheirPlacementNamed(t *testing.T) {
 		{"radicals.md", "radicals-1.svg", "definição de radicais"},
 		{"radicals.md", "radicals-2.svg", "construção geométrica do segmento \\(\\sqrt{a}\\)"},
 		{"euler-number-limit-sequence.md", "euler-number-limit-sequence-1.svg", ""},
-		{"principle-of-mathematical-induction.md", "principle-of-mathematical-induction-1.svg", "mathematical induction"},
+		{"principle-of-mathematical-induction.md", "principle-of-mathematical-induction-1.svg", "Indução matemática"},
 		{"power-series.md", "power-series-1.svg", "radius of convergence"},
 		{"power-series.md", "power-series-2.svg", "radius of convergence"},
 		{"integers.md", "integers-1.svg", "definition"},

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: integral of z squared over a triangle is zero",
-    "section": "Worked: integral of z squared over a triangle is zero",
+    "label": "Resolvido: integral de z ao quadrado sobre um triângulo é zero",
+    "section": "Resolvido: a integral de z ao quadrado sobre um triângulo é zero",
     "subgoals": [
-      "Take the antiderivative z^3/3",
-      "Walk the three edges and telescope",
-      "Close the loop at total zero"
+      "Tomar a primitiva z^3/3",
+      "Percorrer as três arestas e telescopar",
+      "Fechar o laço em zero total"
     ]
   },
   {
-    "label": "Worked: one over z breaks the conclusion",
-    "section": "Worked: one over z breaks the conclusion",
+    "label": "Resolvido: um sobre z quebra a conclusão",
+    "section": "Resolvido: um sobre z quebra a conclusão",
     "subgoals": [
-      "Spot the singularity inside the circle",
-      "Compute the nonzero integral 2 pi i",
-      "Blame the failed analyticity hypothesis"
+      "Identificar a singularidade dentro do círculo",
+      "Calcular a integral não nula 2 pi i",
+      "Culpar a hipótese de analiticidade falha"
     ]
   },
   {
-    "label": "Worked: Goursat bisection on a triangle",
-    "section": "Worked: Goursat bisection on a triangle",
+    "label": "Resolvido: bissecção de Goursat em um triângulo",
+    "section": "Resolvido: bissecção de Goursat em um triângulo",
     "subgoals": [
-      "Split the triangle and keep the worst quarter",
-      "Nest the triangles down to a point",
-      "Linearize at the limit point to squeeze to zero"
+      "Dividir o triângulo e manter o pior quarto",
+      "Aninhar os triângulos até um ponto",
+      "Linearizar no ponto limite para forçar a zero"
     ]
   }
 ]

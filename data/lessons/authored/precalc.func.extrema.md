@@ -1,21 +1,21 @@
-# Local extrema
+# Extremos locais
 
-A local maximum is a value at least as large as every nearby value, and a local minimum is a value at most as large as every nearby value. They are the peaks and valleys of a graph.
+Um máximo local é um valor pelo menos tão grande quanto todos os valores próximos, e um mínimo local é um valor no máximo tão grande quanto todos os valores próximos. Eles são os picos e vales de um gráfico.
 
-## Local and absolute
+## Local e absoluto
 
-A local extremum compares with nearby points only. An absolute extremum compares with the whole domain.
+Um extremo local se compara apenas com pontos próximos. Um extremo absoluto se compara com todo o domínio.
 
-## Turning points
+## Pontos de inflexão
 
-At a smooth turning point the graph changes direction, so a local extremum sits where the curve stops rising and starts falling, or the reverse.
+Em um ponto de inflexão suave o gráfico muda de direção, então um extremo local fica onde a curva para de subir e começa a descer, ou o contrário.
 
-## Counting extrema
+## Contando extremos
 
-A polynomial of degree n has at most n - 1 turning points, so it has at most n - 1 local extrema.
+Um polinômio de grau n tem no máximo n - 1 pontos de inflexão, então tem no máximo n - 1 extremos locais.
 
-To check your understanding, compare nearby values, find where direction changes and use the degree.
+Para verificar seu entendimento, compare valores próximos, encontre onde a direção muda e use o grau.
 
-A local extremum is a value of the function, while the input where it occurs is the location.
+Um extremo local é um valor da função, enquanto a entrada onde ele ocorre é a localização.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

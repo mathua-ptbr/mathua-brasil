@@ -1,18 +1,18 @@
-# Partial fractions with repeated factors
+# Frações parciais com fatores repetidos
 
-A repeated linear factor needs one term for each power of the factor. The coefficients are found by clearing denominators.
+Um fator linear repetido exige um termo para cada potência do fator. Os coeficientes são encontrados eliminando os denominadores.
 
-## Repeated linear factors
+## Fatores lineares repetidos
 
-For a denominator with a squared linear factor, the decomposition includes a term over the factor and a term over its square. The numerator of the squared term is a constant. The other term may also be constant when the factor is linear.
+Para um denominador com um fator linear ao quadrado, a decomposição inclui um termo sobre o fator e um termo sobre o seu quadrado. O numerador do termo ao quadrado é uma constante. O outro termo também pode ser constante quando o fator é linear.
 
-## Clearing denominators
+## Eliminação dos denominadores
 
-Multiply both sides by the full denominator. The result is a polynomial identity. Evaluate at the repeated root to isolate the highest-power coefficient.
+Multiplique ambos os lados pelo denominador completo. O resultado é uma identidade polinomial. Calcule o valor na raiz repetida para isolar o coeficiente de maior potência.
 
-## Evaluating coefficients
+## Cálculo dos coeficientes
 
-Compare coefficients or substitute convenient values to find the remaining constants. A coefficient can also be read from the numerator at a chosen point. Check the decomposition by combining the terms again.
+Compare coeficientes ou substitua valores convenientes para encontrar as constantes restantes. Um coeficiente também pode ser lido do numerador em um ponto escolhido. Verifique a decomposição combinando os termos novamente.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

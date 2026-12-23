@@ -1,21 +1,21 @@
-# Airy functions
+# Funções de Airy
 
-Airy functions solve y''=xy and describe turning points, with a fixed Wronskian.
+As funções de Airy resolvem y''=xy e descrevem pontos de inflexão, com um wronskiano fixo.
 
-## Equation
+## Equação
 
-The Airy equation \(y''=xy\) has two independent solutions, \(\operatorname{Ai}\) and \(\operatorname{Bi}\).
+A equação de Airy \(y''=xy\) tem duas soluções independentes, \(\operatorname{Ai}\) e \(\operatorname{Bi}\).
 
-## Two solutions
+## Duas soluções
 
-Because the equation is second order, its solution space has dimension two and every solution is a combination of the pair.
+Como a equação é de segunda ordem, seu espaço de soluções tem dimensão dois e toda solução é uma combinação do par.
 
-## Wronskian
+## Wronskiano
 
-The Wronskian of \(\operatorname{Ai}\) and \(\operatorname{Bi}\) is a nonzero constant, so the two solutions are independent everywhere.
+O wronskiano de \(\operatorname{Ai}\) e \(\operatorname{Bi}\) é uma constante não nula, então as duas soluções são independentes em todos os pontos.
 
-To check your understanding, read the order, count the basis and compute the Wronskian.
+Para verificar seu entendimento, leia a ordem, conte a base e calcule o wronskiano.
 
-The Airy equation is the simplest model of a turning point.
+A equação de Airy é o modelo mais simples de um ponto de inflexão.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

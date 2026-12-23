@@ -1,21 +1,21 @@
-# Effective annual rate
+# Taxa efetiva anual
 
-The effective annual rate is the single yearly growth factor that matches a nominal rate compounded several times per year. It makes competing offers comparable.
+A taxa efetiva anual é o único fator de crescimento anual que corresponde a uma taxa nominal capitalizada várias vezes por ano. Ela torna ofertas concorrentes comparáveis.
 
-## The formula
+## A fórmula
 
-With nominal rate r compounded n times per year, the effective rate is one plus r over n, raised to n, minus one.
+Com taxa nominal r capitalizada n vezes por ano, a taxa efetiva é um mais r sobre n, elevado a n, menos um.
 
-## Continuous limit
+## Limite contínuo
 
-As the compounding count grows without bound the effective rate approaches e to the r minus one.
+À medida que o número de capitalizações cresce sem limite, a taxa efetiva se aproxima de e elevado a r menos um.
 
-## Comparison
+## Comparação
 
-A higher nominal rate does not always give a higher effective rate, because the compounding frequency also matters.
+Uma taxa nominal mais alta nem sempre resulta em uma taxa efetiva mais alta, porque a frequência de capitalização também importa.
 
-To check your understanding, divide the nominal rate, take the limit and convert both offers.
+Para verificar seu entendimento, divida a taxa nominal, calcule o limite e converta as duas ofertas.
 
-Compare offers on the effective rate, because that is the factor that actually multiplies the balance.
+Compare as ofertas pela taxa efetiva, porque esse é o fator que de fato multiplica o saldo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um erro de sinal ou de ordem das operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# Resultants of split polynomials
+# Resultantes de polinômios cindidos
 
-The resultant of two polynomials vanishes exactly when they share a root, and for linear factors it is a product of differences.
+A resultante de dois polinômios se anula exatamente quando eles compartilham uma raiz e, para fatores lineares, é um produto de diferenças.
 
-## Definition
+## Definição
 
-For monic polynomials with roots \(a_{i}\) and \(b_{j}\), the resultant is \(\prod_{i,j}(a_{i}-b_{j})\).
+Para polinômios mônicos com raízes \(a_{i}\) e \(b_{j}\), a resultante é \(\prod_{i,j}(a_{i}-b_{j})\).
 
-## Linear factors
+## Fatores lineares
 
-For \((z-a)(z-b)\) and \((z-c)\), the resultant is \((a-c)(b-c)\).
+Para \((z-a)(z-b)\) e \((z-c)\), a resultante é \((a-c)(b-c)\).
 
-## Common roots
+## Raízes comuns
 
-The resultant is zero precisely when some \(a_{i}\) equals some \(b_{j}\), which is a shared root.
+A resultante é zero precisamente quando algum \(a_{i}\) é igual a algum \(b_{j}\), o que é uma raiz compartilhada.
 
-To check your understanding, form the root differences, list both root sets and test for a shared root.
+Para verificar seu entendimento, forme as diferenças das raízes, liste os dois conjuntos de raízes e teste se há uma raiz compartilhada.
 
-The resultant is a single number that detects a shared factor.
+A resultante é um único número que detecta um fator compartilhado.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um erro de sinal ou de ordem das operações, não uma aproximação.

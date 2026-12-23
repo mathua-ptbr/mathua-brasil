@@ -1,16 +1,16 @@
 [
   {
-    "label": "Completing the square",
-    "section": "Completing the square",
+    "label": "Completar o quadrado",
+    "section": "Completar quadrados",
     "subgoals": [
-      "Complete the square in x",
-      "Complete the square in y",
-      "Read the centre from the coefficients"
+      "Completar o quadrado em x",
+      "Completar o quadrado em y",
+      "Ler o centro a partir dos coeficientes"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "Completing the square recovers the radius",
-      "caption": "Starting from x² + y² − 4x + 2y − 4 = 0, complete the square in x and y. The equation becomes (x − 2)² + (y + 1)² = 9, so the centre is (2, −1) and the radius is 3.",
+      "title": "Completar o quadrado revela o raio",
+      "caption": "Partindo de x² + y² − 4x + 2y − 4 = 0, complete o quadrado em x e y. A equação se torna (x − 2)² + (y + 1)² = 9, então o centro é (2, −1) e o raio é 3.",
       "params": {
         "A": 1,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": -4
       },
       "predict": {
-        "question": "Complete the square for x² + y² − 4x + 2y − 4 = 0. What is the radius?",
+        "question": "Complete o quadrado para x² + y² − 4x + 2y − 4 = 0. Qual é o raio?",
         "options": [
           "9",
           "3",
           "4"
         ],
         "answer": 1,
-        "explain": "Move the constant to get x² − 4x + y² + 2y = 4. Add 4 and 1 to both sides, giving (x − 2)² + (y + 1)² = 9. The right side is r², so r = 3."
+        "explain": "Mova a constante para obter x² − 4x + y² + 2y = 4. Some 4 e 1 a ambos os lados, obtendo (x − 2)² + (y + 1)² = 9. O lado direito é r², então r = 3."
       }
     }
   },
   {
-    "label": "Reading the radius",
-    "section": "Reading the radius",
+    "label": "Ler o raio",
+    "section": "Ler o raio",
     "subgoals": [
-      "Use the radius formula",
-      "Compute a radius",
-      "Explain the sign condition"
+      "Usar a fórmula do raio",
+      "Calcular um raio",
+      "Explicar a condição de sinal"
     ]
   },
   {
-    "label": "From the general form to the standard one",
-    "section": "From the general form to the standard one",
+    "label": "Da forma geral para a forma padrão",
+    "section": "Da forma geral para a forma reduzida",
     "subgoals": [
-      "Recognise the conic from its coefficients",
-      "Normalise before completing the square",
-      "State what distinguishes a circle"
+      "Reconhecer a cônica pelos coeficientes",
+      "Normalizar antes de completar o quadrado",
+      "Indicar o que distingue um círculo"
     ]
   }
 ]

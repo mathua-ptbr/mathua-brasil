@@ -1,29 +1,29 @@
 [
   {
-    "label": "Geometric representation",
-    "section": "Geometric representation",
+    "label": "Representação geométrica",
+    "section": "Representação geométrica",
     "subgoals": [
-      "Split a vector into magnitude plus direction",
-      "Slide equal-length parallel arrows into one free vector",
-      "Zero out magnitude and direction for the 0 vector"
+      "Decompor um vetor em módulo mais direção",
+      "Deslizar setas paralelas de mesmo comprimento para um único vetor livre",
+      "Zerar módulo e direção para o vetor nulo"
     ]
   },
   {
-    "label": "Components and coordinate representation",
-    "section": "Components and coordinate representation",
+    "label": "Componentes e representação em coordenadas",
+    "section": "Componentes e representação em coordenadas",
     "subgoals": [
-      "Write v as (v1, v2, v3) in R^3",
-      "Expand v into v1*i + v2*j + v3*k",
-      "Decode (3,-1,2) as 3i - j + 2k"
+      "Escrever v como (v1, v2, v3) em R^3",
+      "Expandir v em v1*i + v2*j + v3*k",
+      "Interpretar (3,-1,2) como 3i - j + 2k"
     ]
   },
   {
-    "label": "Vector operations",
-    "section": "Vector operations",
+    "label": "Operações com vetores",
+    "section": "Operações com vetores",
     "subgoals": [
-      "Add component-wise into (u1+v1, u2+v2, u3+v3)",
-      "Chain u then v tip-to-tail for the triangle rule",
-      "Scale by lambda and flip direction for lambda < 0"
+      "Somar componente a componente em (u1+v1, u2+v2, u3+v3)",
+      "Encadear u e depois v ponta com cauda para a regra do triângulo",
+      "Multiplicar por lambda e inverter a direção para lambda < 0"
     ]
   }
 ]

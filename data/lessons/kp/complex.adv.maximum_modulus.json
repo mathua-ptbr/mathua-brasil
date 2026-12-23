@@ -1,29 +1,29 @@
 [
   {
-    "label": "The maximum principle",
-    "section": "The maximum principle",
+    "label": "O princípio do máximo",
+    "section": "O princípio do máximo",
     "subgoals": [
-      "The maximum modulus principle says that a nonconstant analytic function on a domain cannot attain a maximum mo",
-      "The principle follows from the open mapping property or from Cauchy's integral formula. If the modulus were ma",
-      "For a continuous function on a closed bounded domain that is analytic inside, the maximum modulus is attained "
+      "O princípio do módulo máximo diz que uma função analítica não constante em um domínio não pode atingir um máximo de módulo",
+      "O princípio decorre da propriedade de aplicação aberta ou da fórmula integral de Cauchy. Se o módulo fosse máximo",
+      "Para uma função contínua em um domínio fechado e limitado que é analítica no interior, o módulo máximo é atingido"
     ]
   },
   {
-    "label": "The minimum principle",
-    "section": "The minimum principle",
+    "label": "O princípio do mínimo",
+    "section": "O princípio do mínimo",
     "subgoals": [
-      "If an analytic function is nonzero on a domain, then its reciprocal is analytic, so the maximum principle appl",
-      "Zeros are the exception. The modulus is zero at a zero, which is certainly a minimum, but the function is not ",
-      "These two principles are useful for bounding solutions of equations. If a function is known on the boundary of"
+      "Se uma função analítica é não nula em um domínio, então seu inverso é analítico, de modo que o princípio do máximo se aplica",
+      "Os zeros são a exceção. O módulo é zero em um zero, o que certamente é um mínimo, mas a função não é",
+      "Esses dois princípios são úteis para limitar soluções de equações. Se uma função é conhecida na fronteira de"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "The maximum modulus principle proves that a nonconstant polynomial must have a root. If a polynomial had no ro",
-      "The principle also gives uniqueness for boundary value problems. If two analytic functions have the same bound",
-      "Numerically, the principle warns against searching for a maximum modulus in the interior. Evaluate on the boun"
+      "O princípio do módulo máximo prova que um polinômio não constante deve ter uma raiz. Se um polinômio não tivesse raiz",
+      "O princípio também fornece unicidade para problemas de valor de fronteira. Se duas funções analíticas têm a mesma fronteira",
+      "Numericamente, o princípio alerta contra a busca de um módulo máximo no interior. Calcule na fronteira"
     ]
   }
 ]

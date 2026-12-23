@@ -1,19 +1,19 @@
-# The cycloid
+# A cicloide
 
-A cycloid is traced by a point on a rolling circle. Its parametric equations combine a linear motion with a rotation.
+Uma cicloide é traçada por um ponto sobre um círculo que rola. Suas equações paramétricas combinam um movimento linear com uma rotação.
 
-## The cycloid equations
+## As equações da cicloide
 
-For a circle of radius a rolling along the x-axis, x is a times t minus sine t and y is a times one minus cosine t. The parameter t is the rolling angle. One arch corresponds to t from zero to 2 pi.
+Para um círculo de raio a rolando ao longo do eixo x, x é a vezes t menos seno de t e y é a vezes um menos cosseno de t. O parâmetro t é o ângulo de rolamento. Um arco corresponde a t de zero a 2 pi.
 
-## Maximum height
+## Altura máxima
 
-The cosine term ranges from minus one to one. The height y therefore ranges from zero to 2a. The maximum occurs at t equal to pi.
+O termo cosseno varia de menos um a um. A altura y, portanto, varia de zero a 2a. O máximo ocorre em t igual a pi.
 
-## Period
+## Período
 
-The horizontal distance between successive arches is 2 pi a. The vertical period is zero because the curve stays above the axis. The arch repeats after a full rotation.
+A distância horizontal entre arcos sucessivos é 2 pi a. O período vertical é zero porque a curva permanece acima do eixo. O arco se repete após uma rotação completa.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

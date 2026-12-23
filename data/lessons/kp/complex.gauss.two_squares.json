@@ -1,29 +1,29 @@
 [
   {
-    "label": "The criterion",
-    "section": "The criterion",
+    "label": "O critério",
+    "section": "O critério",
     "subgoals": [
-      "Factor the integer",
-      "Check the exponent of three mod four primes",
-      "Decide the case"
+      "Fatorar o inteiro",
+      "Verificar o expoente dos primos congruentes a três módulo quatro",
+      "Decidir o caso"
     ]
   },
   {
-    "label": "Counting representations",
-    "section": "Counting representations",
+    "label": "Contagem de representações",
+    "section": "Contando representações",
     "subgoals": [
-      "Count divisors in each class",
-      "Subtract the counts",
-      "Multiply by four"
+      "Contar os divisores em cada classe",
+      "Subtrair as contagens",
+      "Multiplicar por quatro"
     ]
   },
   {
-    "label": "Small examples",
-    "section": "Small examples",
+    "label": "Exemplos pequenos",
+    "section": "Pequenos exemplos",
     "subgoals": [
-      "Count the representations of a square",
-      "Find both decompositions",
-      "Check the sign count"
+      "Contar as representações de um quadrado",
+      "Encontrar as duas decomposições",
+      "Verificar a contagem de sinais"
     ]
   }
 ]

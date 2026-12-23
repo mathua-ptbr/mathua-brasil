@@ -1,29 +1,29 @@
 [
   {
-    "label": "The doubling formula",
-    "section": "The doubling formula",
+    "label": "A fórmula do tempo de duplicação",
+    "section": "A fórmula da duplicação",
     "subgoals": [
-      "State the relation used in the doubling formula",
-      "Identify the quantities in the the doubling formula step",
-      "Carry out the the doubling formula computation"
+      "Enunciar a relação usada na fórmula do tempo de duplicação",
+      "Identificar as grandezas na etapa da fórmula do tempo de duplicação",
+      "Realizar o cálculo da fórmula do tempo de duplicação"
     ]
   },
   {
-    "label": "Time from a rate",
-    "section": "Time from a rate",
+    "label": "Tempo a partir de uma taxa",
+    "section": "Tempo a partir de uma taxa",
     "subgoals": [
-      "State the relation used in time from a rate",
-      "Identify the quantities in the time from a rate step",
-      "Carry out the time from a rate computation"
+      "Enunciar a relação usada no tempo a partir de uma taxa",
+      "Identificar as grandezas na etapa do tempo a partir de uma taxa",
+      "Realizar o cálculo do tempo a partir de uma taxa"
     ]
   },
   {
-    "label": "Reading the doubling time",
-    "section": "Reading the doubling time",
+    "label": "Leitura do tempo de duplicação",
+    "section": "Interpretando o tempo de duplicação",
     "subgoals": [
-      "State the relation used in reading the doubling time",
-      "Identify the quantities in the reading the doubling time step",
-      "Carry out the reading the doubling time computation"
+      "Enunciar a relação usada na leitura do tempo de duplicação",
+      "Identificar as grandezas na etapa da leitura do tempo de duplicação",
+      "Realizar o cálculo da leitura do tempo de duplicação"
     ]
   }
 ]

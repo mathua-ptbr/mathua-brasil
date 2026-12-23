@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reading a graph",
-    "section": "Reading a graph",
+    "label": "Leitura de um gráfico",
+    "section": "Leitura de um gráfico",
     "subgoals": [
-      "Move left to right",
-      "Mark rising sections",
-      "Mark falling sections"
+      "Mover da esquerda para a direita",
+      "Marcar os trechos crescentes",
+      "Marcar os trechos decrescentes"
     ]
   },
   {
-    "label": "Turning points",
-    "section": "Turning points",
+    "label": "Pontos de extremo",
+    "section": "Pontos de inflexão",
     "subgoals": [
-      "Locate maxima",
-      "Locate minima",
-      "Split the intervals"
+      "Localizar os máximos",
+      "Localizar os mínimos",
+      "Dividir os intervalos"
     ]
   },
   {
-    "label": "Open intervals",
-    "section": "Open intervals",
+    "label": "Intervalos abertos",
+    "section": "Intervalos abertos",
     "subgoals": [
-      "Use open endpoints",
-      "Exclude turning points",
-      "Write interval notation"
+      "Usar extremos abertos",
+      "Excluir os pontos de extremo",
+      "Escrever a notação de intervalo"
     ]
   }
 ]

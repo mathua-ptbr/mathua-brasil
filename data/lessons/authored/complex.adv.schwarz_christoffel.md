@@ -1,17 +1,17 @@
-# The Schwarz-Christoffel mapping
+# A transformação de Schwarz-Christoffel
 
-The Schwarz-Christoffel formula maps the upper half-plane conformally onto a polygon.
+A fórmula de Schwarz-Christoffel aplica o semiplano superior conformemente sobre um polígono.
 
-## Identify the vertices
+## Identifique os vértices
 
-The preimages of the polygon vertices lie on the real axis. An n-gon has n such prevertices, with one often at infinity. The order of the vertices determines the order of the factors.
+As pré-imagens dos vértices do polígono estão sobre o eixo real. Um n-ágono tem n tais pré-vértices, com um deles frequentemente no infinito. A ordem dos vértices determina a ordem dos fatores.
 
-## Apply the exponent formula
+## Aplique a fórmula do expoente
 
-The derivative is a product of z minus x sub k raised to alpha sub k minus 1. The exponent is the exterior angle divided by pi minus 1. For a right angle the exponent is minus one half.
+A derivada é um produto de z menos x índice k elevado a alfa índice k menos 1. O expoente é o ângulo externo dividido por pi menos 1. Para um ângulo reto o expoente é menos um meio.
 
-## Check the mapping
+## Verifique a transformação
 
-The exponents sum to minus 2 for a bounded polygon. Integrating the derivative gives the map. The constants of integration translate and rotate the polygon.
+Os expoentes somam menos 2 para um polígono limitado. Integrar a derivada fornece a transformação. As constantes de integração transladam e rotacionam o polígono.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de exercícios pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

@@ -1,17 +1,17 @@
-# Rouché's theorem
+# Teorema de Rouché
 
-Rouché's theorem counts the zeros of a sum by comparing the two terms on a contour.
+O teorema de Rouché conta os zeros de uma soma comparando os dois termos sobre um contorno.
 
-## Compare two functions on a contour
+## Comparar duas funções sobre um contorno
 
-On the contour, one term must be strictly smaller than the other. Then the sum has the same number of zeros inside as the dominant term. The comparison is an inequality on the boundary, not inside.
+Sobre o contorno, um termo deve ser estritamente menor que o outro. Então a soma tem o mesmo número de zeros no interior que o termo dominante. A comparação é uma desigualdade na fronteira, não no interior.
 
-## Count zeros
+## Contar zeros
 
-Count the zeros of the dominant term inside the contour. That count is also the count for the sum. Multiplicity is counted with the same multiplicity.
+Conte os zeros do termo dominante no interior do contorno. Essa contagem também é a contagem para a soma. A multiplicidade é contada com a mesma multiplicidade.
 
-## Apply the conclusion
+## Aplicar a conclusão
 
-Rouché's theorem turns a hard zero count into an easier one. It is often used to locate zeros in an annulus or a half-plane. The contour must avoid the zeros of the dominant term.
+O teorema de Rouché transforma uma contagem difícil de zeros em uma mais fácil. Ele é frequentemente usado para localizar zeros em uma coroa circular ou em um semiplano. O contorno deve evitar os zeros do termo dominante.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

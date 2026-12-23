@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Take the concentration",
-      "Apply the log",
-      "Change the sign"
+      "Tomar a concentração",
+      "Aplicar o logaritmo",
+      "Mudar o sinal"
     ]
   },
   {
-    "label": "Converting back",
-    "section": "Converting back",
+    "label": "Convertendo de volta",
+    "section": "Convertendo de volta",
     "subgoals": [
-      "Negate the pH",
-      "Raise ten",
-      "State the concentration"
+      "Inverter o sinal do pH",
+      "Elevar dez",
+      "Indicar a concentração"
     ]
   },
   {
-    "label": "Neutrality",
-    "section": "Neutrality",
+    "label": "Neutralidade",
+    "section": "Neutralidade",
     "subgoals": [
-      "Compare with seven",
-      "Classify the solution",
-      "Check the direction"
+      "Comparar com sete",
+      "Classificar a solução",
+      "Verificar a direção"
     ]
   }
 ]

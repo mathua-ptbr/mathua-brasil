@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the gamma ratio",
-      "Cancel common factors",
-      "Read the value"
+      "Escrever a razão de gamas",
+      "Cancelar fatores comuns",
+      "Ler o valor"
     ]
   },
   {
-    "label": "Integer values",
-    "section": "Integer values",
+    "label": "Valores inteiros",
+    "section": "Valores inteiros",
     "subgoals": [
-      "Build the factorial ratio",
-      "Reduce the fraction",
-      "Read the denominator"
+      "Montar a razão de fatoriais",
+      "Reduzir a fração",
+      "Ler o denominador"
     ]
   },
   {
-    "label": "Symmetry",
-    "section": "Symmetry",
+    "label": "Simetria",
+    "section": "Simetria",
     "subgoals": [
-      "Swap the arguments",
-      "Check the value",
-      "Use the integral"
+      "Trocar os argumentos",
+      "Verificar o valor",
+      "Usar a integral"
     ]
   }
 ]

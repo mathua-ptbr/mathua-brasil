@@ -1,29 +1,29 @@
 [
   {
-    "label": "Geometric representation",
-    "section": "Geometric representation",
+    "label": "Representação geométrica",
+    "section": "Representação geométrica",
     "subgoals": [
-      "Split a vector into magnitude plus direction",
-      "Feed two magnitudes plus their enclosed angle into |u||v|cos",
-      "Slide equal arrows into one free vector"
+      "Decompor um vetor em módulo mais direção",
+      "Inserir dois módulos e o ângulo entre eles em |u||v|cos",
+      "Deslizar setas iguais para um único vetor livre"
     ]
   },
   {
-    "label": "Components and coordinate representation",
-    "section": "Components and coordinate representation",
+    "label": "Componentes e representação por coordenadas",
+    "section": "Componentes e representação em coordenadas",
     "subgoals": [
-      "Write u, v as triples (u1,u2,u3), (v1,v2,v3)",
-      "Multiply matching components into u1v1+u2v2+u3v3",
-      "Collapse the sum into the scalar u.v"
+      "Escrever u, v como ternos (u1,u2,u3), (v1,v2,v3)",
+      "Multiplicar as componentes correspondentes em u1v1+u2v2+u3v3",
+      "Reduzir a soma ao escalar u.v"
     ]
   },
   {
-    "label": "Vector operations",
-    "section": "Vector operations",
+    "label": "Operações com vetores",
+    "section": "Operações com vetores",
     "subgoals": [
-      "Distribute the dot over u + v sums",
-      "Pull scalars out via (lambda*u).v = lambda*(u.v)",
-      "Test orthogonality with u.v = 0"
+      "Distribuir o produto escalar sobre as somas u + v",
+      "Colocar escalares em evidência via (lambda*u).v = lambda*(u.v)",
+      "Testar a ortogonalidade com u.v = 0"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Harmonic motion
+# Movimento harmônico
 
-Simple harmonic motion is a sinusoidal displacement with a fixed amplitude, period and phase. Springs, pendulums and alternating currents all follow the same model.
+O movimento harmônico simples é um deslocamento senoidal com amplitude, período e fase fixos. Molas, pêndulos e correntes alternadas seguem todos o mesmo modelo.
 
-## The model
+## O modelo
 
-Displacement equals amplitude times cosine of angular frequency times time plus phase, optionally shifted by an equilibrium offset.
+O deslocamento é igual à amplitude vezes o cosseno da frequência angular vezes o tempo mais a fase, opcionalmente deslocado por um offset de equilíbrio.
 
-## Period and frequency
+## Período e frequência
 
-The period is two pi divided by the angular frequency and the frequency is its reciprocal, so period and frequency carry the same information.
+O período é dois pi dividido pela frequência angular e a frequência é o seu inverso (recíproco), de modo que período e frequência carregam a mesma informação.
 
-## Reading parameters
+## Leitura dos parâmetros
 
-The maximum displacement is the amplitude, the equilibrium is the midline and the starting position is the value at time zero.
+O deslocamento máximo é a amplitude, o equilíbrio é a linha média e a posição inicial é o valor no instante zero.
 
-To check your understanding, write the cosine, divide two pi and read the amplitude.
+Para verificar seu entendimento, escreva o cosseno, divida dois pi e leia a amplitude.
 
-Harmonic motion is the projection of uniform circular motion onto a line.
+O movimento harmônico é a projeção do movimento circular uniforme sobre uma reta.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

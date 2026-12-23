@@ -1,17 +1,17 @@
-# Elliptic functions
+# Funções elípticas
 
-Elliptic functions are meromorphic and doubly periodic. They are the natural functions on a torus.
+As funções elípticas são meromorfas e duplamente periódicas. São as funções naturais em um toro.
 
-## Find the periods
+## Encontre os períodos
 
-A nonconstant elliptic function has two independent periods. The period lattice generates all periods. The quotient of the plane by the lattice is a torus.
+Uma função elíptica não constante tem dois períodos independentes. A rede de períodos gera todos os períodos. O quociente do plano pela rede é um toro.
 
-## Locate the poles
+## Localize os polos
 
-In a fundamental parallelogram the function has at least two poles counted with multiplicity. The sum of the residues is zero. A single simple pole is impossible.
+Em um paralelogramo fundamental a função tem pelo menos dois polos contados com multiplicidade. A soma dos resíduos é zero. Um único polo simples é impossível.
 
-## Use the addition relation
+## Use a relação de adição
 
-The Weierstrass elliptic function satisfies a differential equation with a cubic right-hand side. Its addition formula combines two points on the associated cubic. The relation is the group law on the torus.
+A função elíptica de Weierstrass satisfaz uma equação diferencial com o lado direito cúbico. Sua fórmula de adição combina dois pontos na cúbica associada. A relação é a lei de grupo no toro.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

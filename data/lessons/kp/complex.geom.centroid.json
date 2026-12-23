@@ -1,29 +1,29 @@
 [
   {
-    "label": "Average",
-    "section": "Average",
+    "label": "Média",
+    "section": "Média",
     "subgoals": [
-      "Sum the vertices",
-      "Divide by three",
-      "Read the centroid"
+      "Somar os vértices",
+      "Dividir por três",
+      "Ler o baricentro"
     ]
   },
   {
-    "label": "Coordinates",
-    "section": "Coordinates",
+    "label": "Coordenadas",
+    "section": "Coordenadas",
     "subgoals": [
-      "Average the real parts",
-      "Average the imaginary parts",
-      "Combine the results"
+      "Calcular a média das partes reais",
+      "Calcular a média das partes imaginárias",
+      "Combinar os resultados"
     ]
   },
   {
-    "label": "Invariance",
-    "section": "Invariance",
+    "label": "Invariância",
+    "section": "Invariância",
     "subgoals": [
-      "Apply an affine map",
-      "Track the centroid",
-      "Check the image"
+      "Aplicar uma transformação afim",
+      "Acompanhar o baricentro",
+      "Verificar a imagem"
     ]
   }
 ]

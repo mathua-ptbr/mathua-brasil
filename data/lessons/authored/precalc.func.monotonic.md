@@ -1,21 +1,21 @@
-# Increasing and decreasing intervals
+# Intervalos de crescimento e decrescimento
 
-A function is increasing on an interval when larger inputs give larger outputs, and decreasing when larger inputs give smaller outputs. The intervals are read from the graph from left to right.
+Uma função é crescente em um intervalo quando entradas maiores produzem saídas maiores, e decrescente quando entradas maiores produzem saídas menores. Os intervalos são lidos no gráfico da esquerda para a direita.
 
-## Reading a graph
+## Leitura de um gráfico
 
-Follow the curve from left to right. Where it rises the function is increasing; where it falls it is decreasing.
+Percorra a curva da esquerda para a direita. Onde ela sobe, a função é crescente; onde ela desce, é decrescente.
 
-## Turning points
+## Pontos de inflexão
 
-A local maximum ends an increasing interval and begins a decreasing one. A local minimum does the reverse.
+Um máximo local encerra um intervalo de crescimento e inicia um de decrescimento. Um mínimo local faz o contrário.
 
-## Open intervals
+## Intervalos abertos
 
-Intervals of increase and decrease are written with open endpoints, because the turning point itself belongs to neither direction.
+Os intervalos de crescimento e decrescimento são escritos com extremos abertos, porque o próprio ponto de inflexão não pertence a nenhuma das direções.
 
-To check your understanding, move left to right, locate maxima and use open endpoints.
+Para verificar seu entendimento, mova-se da esquerda para a direita, localize os máximos e use extremos abertos.
 
-State intervals in input values, never in output values.
+Enuncie os intervalos em valores de entrada, nunca em valores de saída.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

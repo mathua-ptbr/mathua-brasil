@@ -1,21 +1,21 @@
-# The hypergeometric function
+# A função hipergeométrica
 
-The hypergeometric function sums a ratio of rising factorials, and Gauss evaluated it at 1.
+A função hipergeométrica soma uma razão de fatoriais ascendentes, e Gauss a calculou em 1.
 
-## Series
+## Série
 
 \({}_{2}F_{1}(a,b;c;z)=\sum_{n\ge0}\frac{(a)_{n}(b)_{n}}{(c)_{n}}\frac{z^{n}}{n!}\).
 
-## Gauss value
+## Valor de Gauss
 
-At \(z=1\) the series equals \(\frac{\Gamma(c)\Gamma(c-a-b)}{\Gamma(c-a)\Gamma(c-b)}\) when the real parts allow it.
+Em \(z=1\) a série é igual a \(\frac{\Gamma(c)\Gamma(c-a-b)}{\Gamma(c-a)\Gamma(c-b)}\) quando as partes reais permitem.
 
-## Special cases
+## Casos especiais
 
-Many elementary functions are hypergeometric with one parameter suppressed, and the geometric series is \({}_{1}F_{0}(1;;z)\).
+Muitas funções elementares são hipergeométricas com um parâmetro suprimido, e a série geométrica é \({}_{1}F_{0}(1;;z)\).
 
-To check your understanding, read the parameters, apply the Gauss formula and reduce a parameter.
+Para verificar sua compreensão, leia os parâmetros, aplique a fórmula de Gauss e reduza um parâmetro.
 
-Hypergeometric series unify most of the classical special functions.
+As séries hipergeométricas unificam a maioria das funções especiais clássicas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

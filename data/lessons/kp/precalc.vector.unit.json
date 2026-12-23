@@ -1,29 +1,29 @@
 [
   {
-    "label": "Length of a vector",
-    "section": "Length of a vector",
+    "label": "Comprimento de um vetor",
+    "section": "Comprimento de um vetor",
     "subgoals": [
-      "The length of (a, b) is the square root of a^2 + b^2.",
-      "Length is always zero or positive.",
-      "A vector of length 1 is called a unit vector."
+      "O comprimento de (a, b) é a raiz quadrada de a^2 + b^2.",
+      "O comprimento é sempre zero ou positivo.",
+      "Um vetor de comprimento 1 é chamado de vetor unitário."
     ]
   },
   {
-    "label": "Dividing by the length",
-    "section": "Dividing by the length",
+    "label": "Dividindo pelo comprimento",
+    "section": "Dividindo pelo comprimento",
     "subgoals": [
-      "Divide each component by the length to get a unit vector.",
-      "The result points in the same direction as the original vector.",
-      "Check the result by squaring its components and adding them."
+      "Divida cada componente pelo comprimento para obter um vetor unitário.",
+      "O resultado aponta na mesma direção que o vetor original.",
+      "Confira o resultado elevando ao quadrado suas componentes e somando-as."
     ]
   },
   {
-    "label": "Direction angles",
-    "section": "Direction angles",
+    "label": "Ângulos de direção",
+    "section": "Ângulos de direção",
     "subgoals": [
-      "A unit vector at angle theta is (cos theta, sin theta).",
-      "The components are the cosine and sine of the direction angle.",
-      "This form links vectors to polar coordinates."
+      "Um vetor unitário no ângulo teta é (cos teta, sen teta).",
+      "As componentes são o cosseno e o seno do ângulo de direção.",
+      "Essa forma liga vetores a coordenadas polares."
     ]
   }
 ]

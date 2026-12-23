@@ -1,29 +1,29 @@
 [
   {
-    "label": "The multinomial coefficient",
-    "section": "The multinomial coefficient",
+    "label": "O coeficiente multinomial",
+    "section": "O coeficiente multinomial",
     "subgoals": [
-      "State the relation used in the multinomial coefficient",
-      "Identify the quantities in the the multinomial coefficient step",
-      "Carry out the the multinomial coefficient computation"
+      "Enunciar a relação usada no coeficiente multinomial",
+      "Identificar as quantidades na etapa do coeficiente multinomial",
+      "Realizar o cálculo do coeficiente multinomial"
     ]
   },
   {
-    "label": "Number of terms",
-    "section": "Number of terms",
+    "label": "Número de termos",
+    "section": "Número de termos",
     "subgoals": [
-      "State the relation used in number of terms",
-      "Identify the quantities in the number of terms step",
-      "Carry out the number of terms computation"
+      "Enunciar a relação usada no número de termos",
+      "Identificar as quantidades na etapa do número de termos",
+      "Realizar o cálculo do número de termos"
     ]
   },
   {
-    "label": "Evaluating at one",
-    "section": "Evaluating at one",
+    "label": "Cálculo em um",
+    "section": "Cálculo do valor em um",
     "subgoals": [
-      "State the relation used in evaluating at one",
-      "Identify the quantities in the evaluating at one step",
-      "Carry out the evaluating at one computation"
+      "Enunciar a relação usada no cálculo em um",
+      "Identificar as quantidades na etapa do cálculo em um",
+      "Realizar o cálculo em um"
     ]
   }
 ]

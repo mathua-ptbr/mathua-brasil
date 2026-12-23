@@ -1,21 +1,21 @@
-# Residues from the derivative formula
+# Resíduos a partir da fórmula da derivada
 
-At a simple pole c the residue is g(c)/h'(c) for f=g/h.
+Em um polo simples c, o resíduo é g(c)/h'(c) para f=g/h.
 
-## Formula
+## Fórmula
 
-If \(f(z)=g(z)/h(z)\) with \(h(c)=0\) and \(h'(c)\ne0\), then \(\operatorname{Res}_{c}f=g(c)/h'(c)\).
+Se \(f(z)=g(z)/h(z)\) com \(h(c)=0\) e \(h'(c)\ne0\), então \(\operatorname{Res}_{c}f=g(c)/h'(c)\).
 
-## Examples
+## Exemplos
 
-The residue of \((z+A)/(z-B)\) at \(B\) is \(A+B\), and the residue of \(1/(z-c)\) is one.
+O resíduo de \((z+A)/(z-B)\) em \(B\) é \(A+B\), e o resíduo de \(1/(z-c)\) é um.
 
-## Pole count
+## Contagem de polos
 
-A rational function written over distinct linear factors has one simple pole per factor.
+Uma função racional escrita sobre fatores lineares distintos tem um polo simples por fator.
 
-To check your understanding, evaluate the numerator, compute a linear residue and factor the denominator.
+Para verificar seu entendimento, calcule o valor do numerador, compute um resíduo linear e fatore o denominador.
 
-A simple pole contributes one residue, computed from the numerator and the derivative.
+Um polo simples contribui com um resíduo, calculado a partir do numerador e da derivada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

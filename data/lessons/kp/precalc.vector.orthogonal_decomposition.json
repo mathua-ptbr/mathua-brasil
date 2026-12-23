@@ -1,29 +1,29 @@
 [
   {
-    "label": "The parallel component",
-    "section": "The parallel component",
+    "label": "A componente paralela",
+    "section": "A componente paralela",
     "subgoals": [
-      "State the relation used in the parallel component",
-      "Identify the quantities in the the parallel component step",
-      "Carry out the the parallel component computation"
+      "Enunciar a relação usada na componente paralela",
+      "Identificar as grandezas na etapa da componente paralela",
+      "Realizar o cálculo da componente paralela"
     ]
   },
   {
-    "label": "The perpendicular component",
-    "section": "The perpendicular component",
+    "label": "A componente perpendicular",
+    "section": "A componente perpendicular",
     "subgoals": [
-      "State the relation used in the perpendicular component",
-      "Identify the quantities in the the perpendicular component step",
-      "Carry out the the perpendicular component computation"
+      "Enunciar a relação usada na componente perpendicular",
+      "Identificar as grandezas na etapa da componente perpendicular",
+      "Realizar o cálculo da componente perpendicular"
     ]
   },
   {
-    "label": "Checking the decomposition",
-    "section": "Checking the decomposition",
+    "label": "Verificação da decomposição",
+    "section": "Verificando a decomposição",
     "subgoals": [
-      "State the relation used in checking the decomposition",
-      "Identify the quantities in the checking the decomposition step",
-      "Carry out the checking the decomposition computation"
+      "Enunciar a relação usada na verificação da decomposição",
+      "Identificar as grandezas na etapa da verificação da decomposição",
+      "Realizar o cálculo da verificação da decomposição"
     ]
   }
 ]

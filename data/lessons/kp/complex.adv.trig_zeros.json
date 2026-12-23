@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve a trigonometric zero",
-    "section": "Solve a trigonometric zero",
+    "label": "Resolver um zero trigonométrico",
+    "section": "Resolver um zero trigonométrico",
     "subgoals": [
-      "State the governing relation for zeros of complex trigonometric functions",
-      "Identify the quantities in the solve a trigonometric zero step",
-      "Carry out the solve a trigonometric zero computation"
+      "Enunciar a relação que rege os zeros de funções trigonométricas complexas",
+      "Identificar as quantidades na etapa de resolver um zero trigonométrico",
+      "Executar o cálculo de resolver um zero trigonométrico"
     ]
   },
   {
-    "label": "State the period",
-    "section": "State the period",
+    "label": "Enunciar o período",
+    "section": "Enunciar o período",
     "subgoals": [
-      "State the governing relation for zeros of complex trigonometric functions",
-      "Identify the quantities in the state the period step",
-      "Carry out the state the period computation"
+      "Enunciar a relação que rege os zeros de funções trigonométricas complexas",
+      "Identificar as quantidades na etapa de enunciar o período",
+      "Executar o cálculo de enunciar o período"
     ]
   },
   {
-    "label": "Count zeros in a range",
-    "section": "Count zeros in a range",
+    "label": "Contar zeros em um intervalo",
+    "section": "Contar zeros em um intervalo",
     "subgoals": [
-      "State the governing relation for zeros of complex trigonometric functions",
-      "Identify the quantities in the count zeros in a range step",
-      "Carry out the count zeros in a range computation"
+      "Enunciar a relação que rege os zeros de funções trigonométricas complexas",
+      "Identificar as quantidades na etapa de contar zeros em um intervalo",
+      "Executar o cálculo de contar zeros em um intervalo"
     ]
   }
 ]

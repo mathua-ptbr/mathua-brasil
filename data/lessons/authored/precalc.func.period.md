@@ -1,21 +1,21 @@
-# Periodic functions
+# Funções periódicas
 
-A periodic function repeats its values at a fixed spacing called the period. The smallest positive spacing with that property is the fundamental period.
+Uma função periódica repete seus valores em um espaçamento fixo chamado período. O menor espaçamento positivo com essa propriedade é o período fundamental.
 
-## Definition
+## Definição
 
-A function is periodic with period p when f(x + p) = f(x) for every input x. Any multiple of a period is also a period.
+Uma função é periódica de período p quando f(x + p) = f(x) para todo valor de entrada x. Qualquer múltiplo de um período também é um período.
 
-## Fundamental period
+## Período fundamental
 
-The fundamental period is the smallest positive period. A graph that repeats every 4 units and also every 8 units has fundamental period 4.
+O período fundamental é o menor período positivo. Um gráfico que se repete a cada 4 unidades e também a cada 8 unidades tem período fundamental 4.
 
-## Scaled periods
+## Períodos com escala
 
-For sin(bx) and cos(bx) the fundamental period is 2 pi divided by the absolute value of b, so a larger frequency shortens the period.
+Para sin(bx) e cos(bx), o período fundamental é 2 pi dividido pelo valor absoluto de b, de modo que uma frequência maior encurta o período.
 
-To check your understanding, state the repeat rule, find the smallest repeat and divide by the frequency.
+Para verificar seu entendimento, determine a regra de repetição, encontre a menor repetição e divida pela frequência.
 
-Periodicity lets one cycle determine the whole graph.
+A periodicidade permite que um ciclo determine todo o gráfico.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

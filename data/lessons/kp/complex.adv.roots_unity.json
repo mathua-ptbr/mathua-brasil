@@ -1,29 +1,29 @@
 [
   {
-    "label": "List the roots",
-    "section": "List the roots",
+    "label": "Listar as raízes",
+    "section": "Listar as raízes",
     "subgoals": [
-      "State the governing relation for roots of unity",
-      "Identify the quantities in the list the roots step",
-      "Carry out the list the roots computation"
+      "Enunciar a relação que rege as raízes da unidade",
+      "Identificar as quantidades na etapa de listar as raízes",
+      "Executar o cálculo de listar as raízes"
     ]
   },
   {
-    "label": "Sum the roots",
-    "section": "Sum the roots",
+    "label": "Somar as raízes",
+    "section": "Somar as raízes",
     "subgoals": [
-      "State the governing relation for roots of unity",
-      "Identify the quantities in the sum the roots step",
-      "Carry out the sum the roots computation"
+      "Enunciar a relação que rege as raízes da unidade",
+      "Identificar as quantidades na etapa de somar as raízes",
+      "Executar o cálculo de somar as raízes"
     ]
   },
   {
-    "label": "Identify primitive roots",
-    "section": "Identify primitive roots",
+    "label": "Identificar as raízes primitivas",
+    "section": "Identificar raízes primitivas",
     "subgoals": [
-      "State the governing relation for roots of unity",
-      "Identify the quantities in the identify primitive roots step",
-      "Carry out the identify primitive roots computation"
+      "Enunciar a relação que rege as raízes da unidade",
+      "Identificar as quantidades na etapa de identificar as raízes primitivas",
+      "Executar o cálculo de identificar as raízes primitivas"
     ]
   }
 ]

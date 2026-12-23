@@ -1,29 +1,29 @@
 [
   {
-    "label": "The boundary",
-    "section": "The boundary",
+    "label": "A fronteira",
+    "section": "A fronteira",
     "subgoals": [
-      "State the relation used in the boundary",
-      "Identify the quantities in the the boundary step",
-      "Carry out the the boundary computation"
+      "Enunciar a relação usada na fronteira",
+      "Identificar as quantidades na etapa da fronteira",
+      "Realizar o cálculo da fronteira"
     ]
   },
   {
-    "label": "Test points",
-    "section": "Test points",
+    "label": "Pontos de teste",
+    "section": "Pontos de teste",
     "subgoals": [
-      "State the relation used in test points",
-      "Identify the quantities in the test points step",
-      "Carry out the test points computation"
+      "Enunciar a relação usada nos pontos de teste",
+      "Identificar as quantidades na etapa dos pontos de teste",
+      "Realizar o cálculo dos pontos de teste"
     ]
   },
   {
-    "label": "Solid and dashed boundaries",
-    "section": "Solid and dashed boundaries",
+    "label": "Fronteiras sólidas e tracejadas",
+    "section": "Fronteiras contínuas e tracejadas",
     "subgoals": [
-      "State the relation used in solid and dashed boundaries",
-      "Identify the quantities in the solid and dashed boundaries step",
-      "Carry out the solid and dashed boundaries computation"
+      "Enunciar a relação usada nas fronteiras sólidas e tracejadas",
+      "Identificar as quantidades na etapa das fronteiras sólidas e tracejadas",
+      "Realizar o cálculo das fronteiras sólidas e tracejadas"
     ]
   }
 ]

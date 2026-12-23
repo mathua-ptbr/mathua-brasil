@@ -1,21 +1,21 @@
-# Reflecting graphs to invert them
+# Refletir gráficos para invertê-los
 
-The graph of an inverse function is the reflection of the original graph across the line y = x. Input and output trade places at every point.
+O gráfico de uma função inversa é a reflexão do gráfico original em relação à reta y = x. Entrada e saída trocam de lugar em cada ponto.
 
-## Swapping coordinates
+## Trocar as coordenadas
 
-A point (a, b) on the graph of f becomes (b, a) on the graph of its inverse, provided the inverse exists.
+Um ponto (a, b) no gráfico de f torna-se (b, a) no gráfico de sua inversa, desde que a inversa exista.
 
-## Reflection
+## Reflexão
 
-Reflecting across y = x turns a rising curve into a rising curve and swaps horizontal and vertical features, so asymptotes trade orientation.
+Refletir em relação a y = x transforma uma curva crescente em uma curva crescente e troca as características horizontais e verticais, de modo que as assíntotas trocam de orientação.
 
-## Restricting the domain
+## Restringir o domínio
 
-A function that is not one-to-one on its whole domain needs a restriction before an inverse graph can be drawn.
+Uma função que não é injetora em todo o seu domínio precisa de uma restrição antes que o gráfico da inversa possa ser traçado.
 
-To check your understanding, swap x and y, draw the mirror line and test one-to-one.
+Para verificar sua compreensão, troque x e y, desenhe a reta espelho e teste se a função é injetora.
 
-The reflection is a geometric statement of the algebraic rule that composition returns the input.
+A reflexão é uma afirmação geométrica da regra algébrica de que a composição retorna a entrada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

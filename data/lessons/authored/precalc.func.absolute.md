@@ -1,21 +1,21 @@
-# Absolute value functions
+# Funções com valor absoluto
 
-The absolute value function returns the distance of its input from zero. Its graph is a V shape with a corner at the input where the expression inside vanishes.
+A função valor absoluto retorna a distância de sua entrada até zero. Seu gráfico é uma forma de V com um vértice na entrada em que a expressão interna se anula.
 
-## Piecewise form
+## Forma por partes
 
-The rule splits at the zero of the inner expression: one linear piece with a positive sign and one with a negative sign.
+A regra se divide no zero da expressão interna: uma parte linear com sinal positivo e outra com sinal negativo.
 
-## Transformations
+## Transformações
 
-Shifts, stretches and reflections move the vertex and change the steepness of the two arms without changing the corner.
+Translações, dilatações e reflexões movem o vértice e alteram a inclinação dos dois ramos sem mudar o vértice.
 
-## Equations
+## Equações
 
-An equation with one absolute value splits into two linear equations, one for each sign, and both must be checked in the original equation.
+Uma equação com um valor absoluto se divide em duas equações lineares, uma para cada sinal, e ambas devem ser verificadas na equação original.
 
-To check your understanding, find the zero, move the vertex and split the signs.
+Para verificar seu entendimento, encontre o zero, mova o vértice e separe os sinais.
 
-The corner is where the two pieces meet, so it is the natural anchor for every sketch.
+O vértice é onde as duas partes se encontram, então é a âncora natural para todo esboço.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

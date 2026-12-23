@@ -1,25 +1,25 @@
-# Unit Vectors
+# Vetores unitários
 
-## Length of a vector
+## Comprimento de um vetor
 
-The length of (a, b) is the square root of a^2 + b^2.
-Length is always zero or positive.
-A vector of length 1 is called a unit vector.
+O comprimento de (a, b) é a raiz quadrada de a^2 + b^2.
+O comprimento é sempre zero ou positivo.
+Um vetor de comprimento 1 é chamado de vetor unitário.
 
-Length comes from the distance formula, so a vector and the arrow from the origin to its tip have the same length. Squaring the components removes negative signs before they are added.
+O comprimento vem da fórmula da distância, então um vetor e a seta da origem até sua ponta têm o mesmo comprimento. Elevar as componentes ao quadrado elimina os sinais negativos antes de serem somadas.
 
-## Dividing by the length
+## Dividindo pelo comprimento
 
-Divide each component by the length to get a unit vector.
-The result points in the same direction as the original vector.
-Check the result by squaring its components and adding them.
+Divida cada componente pelo comprimento para obter um vetor unitário.
+O resultado aponta na mesma direção que o vetor original.
+Confira o resultado elevando suas componentes ao quadrado e somando-as.
 
-Normalising a vector keeps its direction and changes only its length. If the original vector is zero the division is impossible, so the zero vector has no unit direction. For every other vector the result has length one.
+Normalizar um vetor mantém sua direção e altera apenas seu comprimento. Se o vetor original for nulo, a divisão é impossível, então o vetor nulo não tem direção unitária. Para qualquer outro vetor, o resultado tem comprimento um.
 
-## Direction angles
+## Ângulos de direção
 
-A unit vector at angle theta is (cos theta, sin theta).
-The components are the cosine and sine of the direction angle.
-This form links vectors to polar coordinates.
+Um vetor unitário no ângulo teta é (cos teta, sen teta).
+As componentes são o cosseno e o seno do ângulo de direção.
+Essa forma liga vetores a coordenadas polares.
 
-The pair (cos theta, sin theta) is the unit vector at angle theta. Reading a direction as an angle and as a pair of components therefore uses the same information in two forms. This connection is used later for polar coordinates and for resolving forces.
+O par (cos teta, sen teta) é o vetor unitário no ângulo teta. Ler uma direção como um ângulo e como um par de componentes usa, portanto, a mesma informação em duas formas. Essa conexão é usada mais adiante para coordenadas polares e para decompor forças.

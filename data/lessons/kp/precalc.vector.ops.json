@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Scale each vi by ci and add into sum ci*vi",
-      "Sweep a,b over R to trace the plane from v,w",
-      "Drop to one vector for lines through the origin"
+      "Multiplique cada vi por ci e some em sum ci*vi",
+      "Percorra a,b em R para traçar o plano a partir de v,w",
+      "Reduza a um único vetor para retas que passam pela origem"
     ]
   },
   {
-    "label": "Coordinate representation",
-    "section": "Coordinate representation",
+    "label": "Representação por coordenadas",
+    "section": "Representação em coordenadas",
     "subgoals": [
-      "Stack each vi into an n-entry column",
-      "Combine matching entries across the columns",
-      "Reduce the vector sum to n scalar combinations"
+      "Empilhe cada vi em uma coluna de n entradas",
+      "Combine as entradas correspondentes entre as colunas",
+      "Reduza a soma vetorial a n combinações escalares"
     ]
   },
   {
-    "label": "Matrix–Vector interpretation",
-    "section": "Matrix–Vector interpretation",
+    "label": "Interpretação matriz–vetor",
+    "section": "Interpretação matriz–vetor",
     "subgoals": [
-      "Pack v1..vk as the columns of A",
-      "Pack c1..ck into the coefficient vector c",
-      "Read A*c as c1*v1 + ... + ck*vk"
+      "Organize v1..vk como as colunas de A",
+      "Organize c1..ck no vetor de coeficientes c",
+      "Leia A*c como c1*v1 + ... + ck*vk"
     ]
   }
 ]

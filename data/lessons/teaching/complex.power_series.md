@@ -1,30 +1,30 @@
-# Power Series and Radius of Convergence
+# Séries de potências e raio de convergência
 
-**Power series:** An $f$ analytic at $z_0$ expands as $\sum a_n(z-z_0)^n$ converging in the disk out to the nearest singularity. The radius comes from Hadamard's formula $1/R=\limsup |a_n|^{1/n}$; inside the disk the series differentiates term by term.
+**Série de potências:** Uma função $f$ analítica em $z_0$ se expande como $\sum a_n(z-z_0)^n$ convergindo no disco até a singularidade mais próxima. O raio vem da fórmula de Hadamard $1/R=\limsup |a_n|^{1/n}$; dentro do disco a série se diferencia termo a termo.
 
-## Worked: radius of one over one minus z
+## Resolvido: raio de um sobre um menos z
 
-Find the radius of $\sum z^n$ at 0:
-1. Sum the geometric series: it equals $1/(1-z)$ for $|z| < 1$.
-2. Locate the nearest singularity: a pole at $z=1$, distance 1 from 0.
-3. Read the radius: $R=1$, and the series diverges for $|z| > 1$.
+Encontre o raio de $\sum z^n$ em 0:
+1. Some a série geométrica: ela é igual a $1/(1-z)$ para $|z| < 1$.
+2. Localize a singularidade mais próxima: um polo em $z=1$, a distância 1 de 0.
+3. Leia o raio: $R=1$, e a série diverge para $|z| > 1$.
 
-So the radius is the distance to the nearest singularity: the series converges exactly until it hits the first obstruction.
+Assim, o raio é a distância até a singularidade mais próxima: a série converge exatamente até atingir a primeira obstrução.
 
-## Worked: e to the z has infinite radius
+## Resolvido: e elevado a z tem raio infinito
 
-Find the radius of $\sum z^n/n!$ at 0:
-1. Apply the ratio test: $|a_{n+1}/a_n|=1/(n+1)$, tending to 0.
-2. Read the radius: $R=\infty$.
-3. Match the function: $e^z$ is entire, with no finite singularity to stop at.
+Encontre o raio de $\sum z^n/n!$ em 0:
+1. Aplique o teste da razão: $|a_{n+1}/a_n|=1/(n+1)$, tendendo a 0.
+2. Leia o raio: $R=\infty$.
+3. Compare com a função: $e^z$ é inteira, sem nenhuma singularidade finita para interromper.
 
-So entire functions have everywhere-convergent Taylor series; finite radius always signals a hidden singularity at exactly that distance.
+Assim, funções inteiras têm séries de Taylor convergentes em toda parte; raio finito sempre sinaliza uma singularidade oculta exatamente a essa distância.
 
-## Worked: differentiating the geometric series
+## Resolvido: diferenciando a série geométrica
 
-Differentiate $\sum z^n=1/(1-z)$ term by term for $|z| < 1$:
-1. Differentiate inside: $\sum n z^{n-1}$ for $n \ge 1$.
-2. Differentiate the sum: the derivative of $1/(1-z)$ is $1/(1-z)^2$.
-3. Equate: $\sum n z^{n-1}=1/(1-z)^2$ on the same disk.
+Diferencie $\sum z^n=1/(1-z)$ termo a termo para $|z| < 1$:
+1. Diferencie dentro do somatório: $\sum n z^{n-1}$ para $n \ge 1$.
+2. Diferencie a soma: a derivada de $1/(1-z)$ é $1/(1-z)^2$.
+3. Iguale: $\sum n z^{n-1}=1/(1-z)^2$ no mesmo disco.
 
-So uniform convergence on smaller disks justifies termwise differentiation; analytic continuation then extends identities like this one beyond the original disk through overlapping disks.
+Assim, a convergência uniforme em discos menores justifica a diferenciação termo a termo; a continuação analítica então estende identidades como essa para além do disco original, por meio de discos sobrepostos.

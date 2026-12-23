@@ -1,29 +1,29 @@
 [
   {
-    "label": "Linearity",
-    "section": "Linearity",
+    "label": "Linearidade",
+    "section": "Linearidade",
     "subgoals": [
-      "State the relation used in linearity",
-      "Identify the quantities in the linearity step",
-      "Carry out the linearity computation"
+      "Enunciar a relação usada na linearidade",
+      "Identificar as quantidades na etapa de linearidade",
+      "Realizar o cálculo da linearidade"
     ]
   },
   {
-    "label": "Splitting a sum",
-    "section": "Splitting a sum",
+    "label": "Separação de uma soma",
+    "section": "Dividindo um somatório",
     "subgoals": [
-      "State the relation used in splitting a sum",
-      "Identify the quantities in the splitting a sum step",
-      "Carry out the splitting a sum computation"
+      "Enunciar a relação usada na separação de uma soma",
+      "Identificar as quantidades na etapa de separação de uma soma",
+      "Realizar o cálculo da separação de uma soma"
     ]
   },
   {
-    "label": "Changing the index",
-    "section": "Changing the index",
+    "label": "Mudança de índice",
+    "section": "Mudando o índice",
     "subgoals": [
-      "State the relation used in changing the index",
-      "Identify the quantities in the changing the index step",
-      "Carry out the changing the index computation"
+      "Enunciar a relação usada na mudança de índice",
+      "Identificar as quantidades na etapa de mudança de índice",
+      "Realizar o cálculo da mudança de índice"
     ]
   }
 ]

@@ -1,16 +1,16 @@
 [
   {
-    "label": "Parameters",
-    "section": "Parameters",
+    "label": "Parâmetros",
+    "section": "Parâmetros",
     "subgoals": [
-      "Read the amplitude",
-      "Read the period",
-      "Read the shifts"
+      "Ler a amplitude",
+      "Ler o período",
+      "Ler os deslocamentos"
     ],
     "visual": {
       "type": "trig.sinusoid",
-      "title": "Read all four parameters from one equation",
-      "caption": "In y = 2 sin(3(x + π/4)) − 1 the amplitude is 2, the period is 2π/3, the phase shift is π/4 to the left and the midline is y = −1.",
+      "title": "Ler os quatro parâmetros de uma única equação",
+      "caption": "Em y = 2 sin(3(x + π/4)) − 1, a amplitude é 2, o período é 2π/3, o deslocamento de fase é π/4 para a esquerda e a linha média é y = −1.",
       "params": {
         "form": "sin",
         "amplitude": 2,
@@ -20,33 +20,33 @@
         "showReference": true
       },
       "predict": {
-        "question": "For y = 2 sin(3(x + π/4)) − 1, what is the phase shift?",
+        "question": "Para y = 2 sin(3(x + π/4)) − 1, qual é o deslocamento de fase?",
         "options": [
-          "π/4 left",
-          "π/4 right",
-          "π/12 left"
+          "π/4 para a esquerda",
+          "π/4 para a direita",
+          "π/12 para a esquerda"
         ],
         "answer": 0,
-        "explain": "The inside is 3(x + π/4), which is 3(x − (−π/4)). The phase shift is C = −π/4, so the graph moves π/4 to the left; the 3 changes the period, not the size of the shift."
+        "explain": "O interior é 3(x + π/4), que é 3(x − (−π/4)). O deslocamento de fase é C = −π/4, então o gráfico se move π/4 para a esquerda; o 3 altera o período, não o tamanho do deslocamento."
       }
     }
   },
   {
-    "label": "Five key points",
-    "section": "Five key points",
+    "label": "Cinco pontos-chave",
+    "section": "Cinco pontos-chave",
     "subgoals": [
-      "Mark the midline",
-      "Mark the extrema",
-      "Join one period"
+      "Marcar a linha média",
+      "Marcar os extremos",
+      "Unir um período"
     ]
   },
   {
-    "label": "Phase shift",
-    "section": "Phase shift",
+    "label": "Deslocamento de fase",
+    "section": "Deslocamento de fase",
     "subgoals": [
-      "Factor the frequency",
-      "Read the shift",
-      "Move the wave"
+      "Fatorar a frequência",
+      "Ler o deslocamento",
+      "Mover a onda"
     ]
   }
 ]

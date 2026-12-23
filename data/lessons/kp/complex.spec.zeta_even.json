@@ -1,29 +1,29 @@
 [
   {
-    "label": "Values",
-    "section": "Values",
+    "label": "Valores",
+    "section": "Valores",
     "subgoals": [
-      "Read the value at two",
-      "Read the value at four",
-      "Identify the pattern"
+      "Ler o valor em dois",
+      "Ler o valor em quatro",
+      "Identificar o padrão"
     ]
   },
   {
-    "label": "Denominators",
-    "section": "Denominators",
+    "label": "Denominadores",
+    "section": "Denominadores",
     "subgoals": [
-      "Use the Bernoulli number",
-      "Form the denominator",
-      "Check the sign"
+      "Usar o número de Bernoulli",
+      "Formar o denominador",
+      "Verificar o sinal"
     ]
   },
   {
-    "label": "Trivial zeros",
-    "section": "Trivial zeros",
+    "label": "Zeros triviais",
+    "section": "Zeros triviais",
     "subgoals": [
-      "Test a negative even integer",
-      "Read the zero",
-      "Name the zero type"
+      "Testar um inteiro par negativo",
+      "Ler o zero",
+      "Nomear o tipo de zero"
     ]
   }
 ]

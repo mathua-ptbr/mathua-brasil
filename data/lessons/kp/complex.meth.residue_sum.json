@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finite sum",
-    "section": "Finite sum",
+    "label": "Soma finita",
+    "section": "Soma finita",
     "subgoals": [
-      "List the finite poles",
-      "Add the residues",
-      "Read the total"
+      "Liste os polos finitos",
+      "Some os resíduos",
+      "Leia o total"
     ]
   },
   {
-    "label": "Infinity",
-    "section": "Infinity",
+    "label": "Infinito",
+    "section": "Infinito",
     "subgoals": [
-      "Negate the finite total",
-      "Check the decaying case",
-      "Read the residue"
+      "Tome o oposto do total finito",
+      "Verifique o caso de decaimento",
+      "Leia o resíduo"
     ]
   },
   {
     "label": "Total",
     "section": "Total",
     "subgoals": [
-      "Add every residue",
-      "Include infinity",
-      "Check zero"
+      "Some todos os resíduos",
+      "Inclua o infinito",
+      "Verifique o zero"
     ]
   }
 ]

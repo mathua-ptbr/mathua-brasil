@@ -1,17 +1,17 @@
-# Logarithmic Scales
+# Escalas logarítmicas
 
-**Logarithmic scale:** A scale that reports the logarithm of a ratio rather than the ratio itself. Equal steps mean equal multiplicative factors, so a large range of physical values compresses into a small range of numbers.
+**Escala logarítmica:** Uma escala que informa o logaritmo de uma razão em vez da própria razão. Passos iguais significam fatores multiplicativos iguais, de modo que uma grande faixa de valores físicos se comprime em uma pequena faixa de números.
 
-## Equal steps, multiplicative changes
+## Passos iguais, mudanças multiplicativas
 
-On a base-10 log scale, one unit is a factor of 10, and two units are a factor of 100. This is why an earthquake of magnitude 6 releases far more energy than one of magnitude 4: the difference of 2 is two factors of 10 in amplitude.
+Em uma escala logarítmica de base 10, uma unidade é um fator de 10, e duas unidades são um fator de 100. É por isso que um terremoto de magnitude 6 libera muito mais energia do que um de magnitude 4: a diferença de 2 corresponde a dois fatores de 10 na amplitude.
 
-## Worked: pH, Richter and decibels
+## Resolvido: pH, Richter e decibéis
 
-1. pH is $-\log_{10}[H^+]$, so $[H^+] = 10^{-3}$ gives pH 3.
-2. Richter magnitude is $\log_{10}(A/A_0)$, so an amplitude ratio of $10^4$ gives magnitude 4.
-3. Sound level is $10\log_{10}(I/I_0)$ decibels, so an intensity ratio of $10^6$ gives 60 dB.
+1. O pH é $-\log_{10}[H^+]$, então $[H^+] = 10^{-3}$ dá pH 3.
+2. A magnitude Richter é $\log_{10}(A/A_0)$, então uma razão de amplitudes de $10^4$ dá magnitude 4.
+3. O nível sonoro é $10\log_{10}(I/I_0)$ decibéis, então uma razão de intensidades de $10^6$ dá 60 dB.
 
-## Reading a scale backwards
+## Lendo uma escala ao contrário
 
-To recover the physical quantity, invert the logarithm: $[H^+] = 10^{-\mathrm{pH}}$, $A/A_0 = 10^{M}$, and $I/I_0 = 10^{L/10}$. A change of 1 on the pH scale is a factor of 10 in concentration; a change of 10 dB is a factor of 10 in intensity. The scales are convenient precisely because the underlying quantities span many orders of magnitude.
+Para recuperar a quantidade física, inverta o logaritmo: $[H^+] = 10^{-\mathrm{pH}}$, $A/A_0 = 10^{M}$ e $I/I_0 = 10^{L/10}$. Uma variação de 1 na escala de pH é um fator de 10 na concentração; uma variação de 10 dB é um fator de 10 na intensidade. As escalas são convenientes justamente porque as quantidades subjacentes abrangem muitas ordens de magnitude.

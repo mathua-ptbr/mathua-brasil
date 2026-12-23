@@ -1,29 +1,29 @@
 [
   {
-    "label": "Zeros and poles",
-    "section": "Zeros and poles",
+    "label": "Zeros e polos",
+    "section": "Zeros e polos",
     "subgoals": [
-      "The argument principle relates the change in the argument of an analytic function along a closed contour to th",
-      "The statement is a bookkeeping device for the winding number. As the contour is traversed, the image curve win",
-      "To apply it, factor the function near each zero or pole. A zero of order m contributes m, and a pole of order "
+      "O princípio do argumento relaciona a variação do argumento de uma função analítica ao longo de um contorno fechado com o",
+      "O enunciado é um instrumento de contagem do número de enrolamento. À medida que o contorno é percorrido, a curva imagem dá",
+      "Para aplicá-lo, fatore a função nas proximidades de cada zero ou polo. Um zero de ordem m contribui com m, e um polo de ordem "
     ]
   },
   {
-    "label": "The winding contribution",
-    "section": "The winding contribution",
+    "label": "A contribuição do número de enrolamento",
+    "section": "A contribuição do número de voltas",
     "subgoals": [
-      "The change in argument is a real number, but it is only defined modulo two pi until we choose a continuous bra",
-      "For a rational function, the argument principle gives the difference between the number of zeros and the numbe",
-      "Computing the change directly is often harder than counting zeros and poles. The principle is most useful in t"
+      "A variação do argumento é um número real, mas só está definida a menos de dois pi até escolhermos um ramo contínuo",
+      "Para uma função racional, o princípio do argumento fornece a diferença entre o número de zeros e o número de",
+      "Calcular a variação diretamente costuma ser mais difícil do que contar zeros e polos. O princípio é mais útil quando"
     ]
   },
   {
-    "label": "Rouche as a consequence",
-    "section": "Rouche as a consequence",
+    "label": "Rouché como consequência",
+    "section": "Rouché como consequência",
     "subgoals": [
-      "Rouche's theorem compares two analytic functions on a contour. If one function is strictly larger than the oth",
-      "The usual application counts zeros of a complicated polynomial by comparing it with its dominant term on a lar",
-      "Rouche is also useful for locating zeros in a region. Choose a comparison function whose zeros are known and v"
+      "O teorema de Rouché compara duas funções analíticas sobre um contorno. Se uma função for estritamente maior que a outra",
+      "A aplicação usual conta os zeros de um polinômio complicado comparando-o com seu termo dominante em um",
+      "Rouché também é útil para localizar zeros em uma região. Escolha uma função de comparação cujos zeros sejam conhecidos e"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The theta function
+# A função teta
 
-The theta function is a sum of q^{n^2}, so its coefficients count representations by squares.
+A função teta é uma soma de q^{n^2}, então seus coeficientes contam representações por quadrados.
 
-## Series
+## Série
 
 \(\theta_{3}(q)=\sum_{n\in\mathbb{Z}}q^{n^{2}}=1+2q+2q^{4}+2q^{9}+\cdots\).
 
-## Coefficients
+## Coeficientes
 
-The coefficient of \(q^{k}\) is the number of integers \(n\) with \(n^{2}=k\), which is two for a nonzero square and one for zero.
+O coeficiente de \(q^{k}\) é o número de inteiros \(n\) com \(n^{2}=k\), que é dois para um quadrado não nulo e um para zero.
 
-## Modularity
+## Modularidade
 
-Under \(q\mapsto e^{-2\pi/t}\) the theta function transforms into itself up to a factor, which is the prototype of a modular form.
+Sob \(q\mapsto e^{-2\pi/t}\) a função teta se transforma em si mesma a menos de um fator, o que é o protótipo de uma forma modular.
 
-To check your understanding, write the first terms, count the solutions and apply the transformation.
+Para verificar sua compreensão, escreva os primeiros termos, conte as soluções e aplique a transformação.
 
-Theta is the generating function of squares.
+Teta é a função geradora dos quadrados.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

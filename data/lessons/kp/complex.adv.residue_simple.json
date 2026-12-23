@@ -1,29 +1,29 @@
 [
   {
-    "label": "The limit formula",
-    "section": "The limit formula",
+    "label": "A fórmula do limite",
+    "section": "A fórmula do limite",
     "subgoals": [
-      "Multiply by z - z0",
-      "Take the limit",
-      "Require a simple pole"
+      "Multiplicar por z - z0",
+      "Calcular o limite",
+      "Exigir um polo simples"
     ]
   },
   {
-    "label": "Why simple poles are easy",
-    "section": "Why simple poles are easy",
+    "label": "Por que polos simples são fáceis",
+    "section": "Por que polos simples são fáceis",
     "subgoals": [
-      "Read the Laurent coefficient",
-      "No series expansion needed",
-      "Use P(z0)/Q'(z0) for a quotient"
+      "Ler o coeficiente da série de Laurent",
+      "Não é necessário expandir em série",
+      "Usar P(z0)/Q'(z0) para um quociente"
     ]
   },
   {
-    "label": "A worked residue",
-    "section": "A worked residue",
+    "label": "Um resíduo resolvido",
+    "section": "Um resíduo resolvido",
     "subgoals": [
-      "Identify the pole",
-      "Evaluate the numerator there",
-      "Check with the limit"
+      "Identificar o polo",
+      "Calcular o valor do numerador nesse ponto",
+      "Conferir com o limite"
     ]
   }
 ]

@@ -1,41 +1,41 @@
-# Linear Combinations
+# Combinações lineares
 
 
-## Definition
+## Definição
 
-In linear algebra, a linear combination is the fundamental operation that relates vectors to one another within a given collection. Each vector is scaled by a real coefficient, and the scaled vectors are then summed to produce a new vector. Simple as this construction is, it generates the core concepts of the subject: span, linear independence, rank, and dimension. It also gives rise to the geometric objects that structure \( \mathbb{R}^n \), including lines, planes, and higher-dimensional subspaces. Let \( V = \mathbb{R}^n \) and consider a finite collection of vectors:
+Em álgebra linear, uma combinação linear é a operação fundamental que relaciona vetores entre si dentro de uma dada coleção. Cada vetor é multiplicado por um coeficiente real, e os vetores escalonados são então somados para produzir um novo vetor. Por mais simples que seja essa construção, ela gera os conceitos centrais da matéria: gerador, independência linear, posto e dimensão. Ela também dá origem aos objetos geométricos que estruturam \( \mathbb{R}^n \), incluindo retas, planos e subespaços de dimensões maiores. Seja \( V = \mathbb{R}^n \) e considere uma coleção finita de vetores:
 
 \[
 v_1, v_2, \dots, v_k \in \mathbb{R}^n
 \]
 
-A linear combination of these vectors is any vector of the form:
+Uma combinação linear desses vetores é qualquer vetor da forma:
 
 \[
 c_1 v_1 + c_2 v_2 + \dots + c_k v_k
 \]
 
-where \(c_1, c_2, \dots, c_k \in \mathbb{R} \) are real scalars. Each vector \( v_i \) is multiplied by a scalar coefficient \( c_i \), and the resulting scaled vectors are then added. The scalars determine how strongly each vector contributes to the final result. Although the definition is elementary, it captures the fundamental mechanism through which vectors interact inside \( \mathbb{R}^n \).
+em que \(c_1, c_2, \dots, c_k \in \mathbb{R} \) são escalares reais. Cada vetor \( v_i \) é multiplicado por um coeficiente escalar \( c_i \), e os vetores escalonados resultantes são então somados. Os escalares determinam quão fortemente cada vetor contribui para o resultado final. Embora a definição seja elementar, ela captura o mecanismo fundamental pelo qual os vetores interagem dentro de \( \mathbb{R}^n \).
 
-![Vector addition parallelogram](svg/vector-addition.svg)
+![Paralelogramo da adição de vetores](svg/vector-addition.svg)
 
 
-A linear combination carries a concrete geometric meaning. Consider two vectors \( v, w \in \mathbb{R}^n \). By forming expressions of the type:
+Uma combinação linear carrega um significado geométrico concreto. Considere dois vetores \( v, w \in \mathbb{R}^n \). Ao formar expressões do tipo:
 
 \[
 a v + b w
 \]
 
-with \( a, b \in \mathbb{R} \), we allow each vector to be independently scaled and then combined through vector addition. Varying the coefficients \( a \) and \( b \) produces an entire collection of vectors, all obtained from the same two building blocks.
+com \( a, b \in \mathbb{R} \), permitimos que cada vetor seja multiplicado independentemente e depois combinado por meio da adição de vetores. Variar os coeficientes \( a \) e \( b \) produz toda uma coleção de vetores, todos obtidos a partir dos mesmos dois blocos de construção.
 
-+ If the vectors \( v \) and \( w \) are not scalar multiples of one another, these combinations sweep out a plane passing through the origin. Every point of that plane can be reached by a suitable choice of the coefficients.
-+ If, on the other hand, the two vectors are collinear, all linear combinations collapse onto a single line through the origin, since one vector can already be expressed in terms of the other.
++ Se os vetores \( v \) e \( w \) não são múltiplos escalares um do outro, essas combinações varrem um plano que passa pela origem. Todo ponto desse plano pode ser alcançado por uma escolha adequada dos coeficientes.
++ Se, por outro lado, os dois vetores são colineares, todas as combinações lineares colapsam sobre uma única reta que passa pela origem, já que um vetor pode ser expresso em termos do outro.
 
-> In this way, linear combinations naturally generate geometric objects such as lines and planes, and more generally subsets of \( \mathbb{R}^n \) that exhibit a linear structure. The dimension of the object obtained depends entirely on how the vectors relate to one another and on whether they contribute genuinely independent directions.
+> Dessa forma, as combinações lineares geram naturalmente objetos geométricos como retas e planos e, mais geralmente, subconjuntos de \( \mathbb{R}^n \) que exibem uma estrutura linear. A dimensão do objeto obtido depende inteiramente de como os vetores se relacionam entre si e de se eles contribuem com direções genuinamente independentes.
 
-## Coordinate representation
+## Representação em coordenadas
 
-To understand more concretely how linear combinations operate, it is helpful to express everything in coordinates. Since vectors in \( \mathbb{R}^n \) are represented as ordered \( n \)-tuples of real numbers, every operation on vectors can be described component by component. Suppose each vector \( v_i \in \mathbb{R}^n \) has components:
+Para entender de modo mais concreto como as combinações lineares operam, é útil expressar tudo em coordenadas. Como os vetores em \( \mathbb{R}^n \) são representados como \( n \)-uplas ordenadas de números reais, toda operação com vetores pode ser descrita componente a componente. Suponha que cada vetor \( v_i \in \mathbb{R}^n \) tenha componentes:
 
 \[
 v_i =
@@ -47,7 +47,7 @@ v_{in}
 \end{pmatrix}
 \]
 
-When we form a linear combination of these vectors, the operation unfolds coordinatewise. Indeed, we obtain:
+Quando formamos uma combinação linear desses vetores, a operação se desenrola coordenada a coordenada. De fato, obtemos:
 
 \[
 c_1 v_1 + \dots + c_k v_k
@@ -60,11 +60,11 @@ c_1 v_{1n} + \dots + c_k v_{kn}
 \end{pmatrix}
 \]
 
-Each entry of the resulting vector is therefore a linear combination of real numbers drawn from the corresponding entries of the original vectors. In other words, scalar multiplication and vector addition are performed independently in each coordinate. This explicit description confirms that the concept of linear combination is fully compatible with the coordinate structure of \( \mathbb{R}^n \). The global operation of combining vectors reduces to familiar arithmetic carried out entry by entry.
+Cada entrada do vetor resultante é, portanto, uma combinação linear de números reais extraídos das entradas correspondentes dos vetores originais. Em outras palavras, a multiplicação por escalar e a adição de vetores são realizadas independentemente em cada coordenada. Essa descrição explícita confirma que o conceito de combinação linear é totalmente compatível com a estrutura de coordenadas de \( \mathbb{R}^n \). A operação global de combinar vetores se reduz à aritmética familiar feita entrada por entrada.
 
-## Matrix–Vector interpretation
+## Interpretação matriz–vetor
 
-The relationship between linear combinations and matrices becomes especially clear when we look at matrix–vector multiplication more closely. Consider a matrix whose columns are the vectors \( v_1, \dots, v_k \):
+A relação entre combinações lineares e matrizes fica especialmente clara quando olhamos a multiplicação matriz–vetor mais de perto. Considere uma matriz cujas colunas são os vetores \( v_1, \dots, v_k \):
 
 \[
 A =
@@ -75,7 +75,7 @@ v_1 & v_2 & \dots & v_k \\\\
 \end{pmatrix}
 \]
 
-Now take a vector of scalars:
+Agora tome um vetor de escalares:
 
 \[
 c =
@@ -87,40 +87,40 @@ c_k
 \end{pmatrix}
 \]
 
-When we compute the product \( A c \) what happens is remarkably simple: each column of \( A \) is multiplied by the corresponding entry of \( c \), and the resulting vectors are added together. Writing this explicitly, we obtain:
+Quando calculamos o produto \( A c \), o que acontece é notavelmente simples: cada coluna de \( A \) é multiplicada pela entrada correspondente de \( c \), e os vetores resultantes são somados. Escrevendo isso explicitamente, obtemos:
 
 \[
 A c = c_1 v_1 + c_2 v_2 + \dots + c_k v_k
 \]
 
-In other words, multiplying a matrix by a vector is nothing more than forming a linear combination of its columns. The entries of the vector \( c \) play the role of coefficients that determine how strongly each column contributes to the result.
+Em outras palavras, multiplicar uma matriz por um vetor não é nada mais do que formar uma combinação linear de suas colunas. As entradas do vetor \( c \) desempenham o papel de coeficientes que determinam quão fortemente cada coluna contribui para o resultado.
 
-> Seen from this perspective, matrix multiplication is not just a computational rule involving rows and columns. It is a structured way of assembling vectors from simpler building blocks, and every matrix–vector product can be understood as a controlled linear combination of the columns of the matrix.
+> Visto dessa perspectiva, a multiplicação de matrizes não é apenas uma regra computacional envolvendo linhas e colunas. É uma maneira estruturada de montar vetores a partir de blocos de construção mais simples, e todo produto matriz–vetor pode ser entendido como uma combinação linear controlada das colunas da matriz.
 
-## Linear systems and solvability
+## Sistemas lineares e solubilidade
 
-Let us now return to one of the central objects of linear algebra: a linear system written in matrix form:
+Voltemos agora a um dos objetos centrais da álgebra linear: um sistema linear escrito na forma matricial:
 
 \[
 A x = b
 \]
 
-This equation represents a compact way of writing several linear equations at once. However, once we interpret matrix–vector multiplication as a linear combination of columns, the meaning of the system becomes much clearer. Suppose the columns of \( A \) are the vectors \( v_1, \dots, v_k \). Expanding the product \( A x \) according to the definition of matrix multiplication, we obtain:
+Essa equação representa uma maneira compacta de escrever várias equações lineares de uma só vez. No entanto, uma vez que interpretamos a multiplicação matriz–vetor como uma combinação linear de colunas, o significado do sistema fica muito mais claro. Suponha que as colunas de \( A \) sejam os vetores \( v_1, \dots, v_k \). Expandindo o produto \( A x \) de acordo com a definição de multiplicação de matrizes, obtemos:
 
 \[
 x_1 v_1 + x_2 v_2 + \dots + x_k v_k = b
 \]
 
-Seen in this way, solving the system does not primarily mean manipulating equations. It means searching for scalars \( x_1, \dots, x_k \) that combine the columns of \( A \) to produce the vector \( b \). The problem of solvability therefore acquires a geometric interpretation. The question is no longer only algebraic. It becomes: can the vector \( b \) be assembled from the columns of \( A \)? In other words, does \( b \) belong to the set of all linear combinations generated by those vectors?
+Visto dessa maneira, resolver o sistema não significa primordialmente manipular equações. Significa procurar escalares \( x_1, \dots, x_k \) que combinem as colunas de \( A \) para produzir o vetor \( b \). O problema da solubilidade adquire, portanto, uma interpretação geométrica. A questão deixa de ser apenas algébrica. Ela se torna: o vetor \( b \) pode ser montado a partir das colunas de \( A \)? Em outras palavras, \( b \) pertence ao conjunto de todas as combinações lineares geradas por esses vetores?
 
-+ If such scalars exist, the system has at least one solution.
-+ If no such combination is possible, the system is inconsistent.
++ Se tais escalares existem, o sistema tem pelo menos uma solução.
++ Se nenhuma combinação desse tipo é possível, o sistema é inconsistente.
 
-The structure of the solution set is thus determined entirely by how the vector \( b \) relates to the space generated by the columns of \( A \).
+A estrutura do conjunto solução é, assim, determinada inteiramente por como o vetor \( b \) se relaciona com o espaço gerado pelas colunas de \( A \).
 
-## Span
+## Gerador
 
-Once the notion of linear combination is in place, a natural question arises: given a finite collection of vectors, what is the totality of vectors that can be produced by scaling and summing them in all possible ways? The set of all linear combinations of \( v_1, \dots, v_k \) is called their span:
+Uma vez estabelecida a noção de combinação linear, surge uma pergunta natural: dada uma coleção finita de vetores, qual é a totalidade dos vetores que podem ser produzidos multiplicando-os e somando-os de todas as maneiras possíveis? O conjunto de todas as combinações lineares de \( v_1, \dots, v_k \) é chamado de gerador deles:
 
 \[
 \operatorname{span}(v_1, \dots, v_k)
@@ -128,29 +128,29 @@ Once the notion of linear combination is in place, a natural question arises: gi
 \{ \sum_{i=1}^k c_i v_i \mid c_i \in \mathbb{R} \}
 \]
 
-In other words, the span consists of every vector that can be built from \( v_1, \dots, v_k \) using the operations of scalar multiplication and vector addition. It represents the entire region of \( \mathbb{R}^n \) that becomes accessible once those vectors are taken as building blocks.
+Em outras palavras, o gerador consiste em todo vetor que pode ser construído a partir de \( v_1, \dots, v_k \) usando as operações de multiplicação por escalar e adição de vetores. Ele representa toda a região de \( \mathbb{R}^n \) que se torna acessível uma vez que esses vetores são tomados como blocos de construção.
 
 
-By construction, the span is closed under addition and scalar multiplication. If two vectors belong to the span, any linear combination of them also belongs to the span. For this reason, the span is not just a subset of \( \mathbb{R}^n \), but a subspace of \( \mathbb{R}^n \). From a geometric point of view we have:
+Por construção, o gerador é fechado sob adição e multiplicação por escalar. Se dois vetores pertencem ao gerador, qualquer combinação linear deles também pertence ao gerador. Por essa razão, o gerador não é apenas um subconjunto de \( \mathbb{R}^n \), mas um subespaço de \( \mathbb{R}^n \). Do ponto de vista geométrico, temos:
 
-- A single nonzero vector spans a line through the origin.
-- Two vectors that are not collinear span a plane through the origin.
-- Three vectors, provided they introduce independent directions, may span a three-dimensional subspace.
+- Um único vetor não nulo gera uma reta que passa pela origem.
+- Dois vetores que não são colineares geram um plano que passa pela origem.
+- Três vetores, desde que introduzam direções independentes, podem gerar um subespaço tridimensional.
 
 
-The geometric description above suggests that the span behaves like a flat region passing through the origin. This intuition can be made precise by verifying that the span satisfies the defining properties of a subspace of \( \mathbb{R}^n \). First, the zero vector belongs to the span. Indeed, by choosing all coefficients equal to zero, we obtain:
+A descrição geométrica acima sugere que o gerador se comporta como uma região plana que passa pela origem. Essa intuição pode ser tornada precisa verificando que o gerador satisfaz as propriedades que definem um subespaço de \( \mathbb{R}^n \). Primeiro, o vetor nulo pertence ao gerador. De fato, escolhendo todos os coeficientes iguais a zero, obtemos:
 
 \[
 0 = 0 v_1 + 0 v_2 + \dots + 0 v_k
 \]
 
-Hence:
+Logo:
 
 \[
 0 \in \operatorname{span}(v_1, \dots, v_k)
 \]
 
-Second, the span is closed under linear combinations. Let:
+Segundo, o gerador é fechado sob combinações lineares. Sejam:
 
 \[
 u = \sum_{i=1}^{k} a_i v_i
@@ -158,7 +158,7 @@ u = \sum_{i=1}^{k} a_i v_i
 w = \sum_{i=1}^{k} b_i v_i
 \]
 
-be two arbitrary vectors in \( \operatorname{span}(v_1, \dots, v_k) \), and let \( \alpha, \beta \in \mathbb{R} \). Then:
+dois vetores arbitrários em \( \operatorname{span}(v_1, \dots, v_k) \), e sejam \( \alpha, \beta \in \mathbb{R} \). Então:
 
 \[
 \begin{align}
@@ -167,19 +167,19 @@ be two arbitrary vectors in \( \operatorname{span}(v_1, \dots, v_k) \), and let 
 \end{align}
 \]
 
-Since the coefficients \( \alpha a_i + \beta b_i \) are real numbers, the resulting vector is again a linear combination of \( v_1, \dots, v_k \). Therefore:
+Como os coeficientes \( \alpha a_i + \beta b_i \) são números reais, o vetor resultante é novamente uma combinação linear de \( v_1, \dots, v_k \). Portanto:
 
 \[
 \alpha u + \beta w \in \operatorname{span}(v_1, \dots, v_k)
 \]
 
-These properties show that the span is not merely a subset of \( \mathbb{R}^n \), but a subspace: it contains the zero vector and is closed under addition and scalar multiplication.
+Essas propriedades mostram que o gerador não é meramente um subconjunto de \( \mathbb{R}^n \), mas um subespaço: ele contém o vetor nulo e é fechado sob adição e multiplicação por escalar.
 
-## Example
+## Exemplo
 
-Let us now see how the concept of span works in practice. When we say that a vector belongs to the span of other vectors, we are claiming that it can be constructed as a linear combination of them. In concrete terms, this means that there must exist suitable scalar coefficients that, when applied to the given vectors and added together, reproduce the target vector. Testing whether a vector lies in a span therefore amounts to solving a linear system. We will make this idea explicit through a direct computation.
+Vejamos agora como o conceito de gerador funciona na prática. Quando dizemos que um vetor pertence ao gerador de outros vetores, estamos afirmando que ele pode ser construído como uma combinação linear deles. Em termos concretos, isso significa que devem existir coeficientes escalares adequados que, aplicados aos vetores dados e somados, reproduzam o vetor-alvo. Testar se um vetor está em um gerador equivale, portanto, a resolver um sistema linear. Vamos tornar essa ideia explícita por meio de um cálculo direto.
 
-Consider the vectors in \( \mathbb{R}^3 \):
+Considere os vetores em \( \mathbb{R}^3 \):
 
 \[
 v_1 =
@@ -197,7 +197,7 @@ v_2 =
 \end{pmatrix}
 \]
 
-We ask whether the vector:
+Perguntamos se o vetor:
 
 \[
 b =
@@ -208,13 +208,13 @@ b =
 \end{pmatrix}
 \]
 
-belongs to \( \operatorname{span}(v_1, v_2) \). To answer this question, we must determine whether there exist scalars \( c_1, c_2 \in \mathbb{R} \) such that:
+pertence a \( \operatorname{span}(v_1, v_2) \). Para responder a essa pergunta, devemos determinar se existem escalares \( c_1, c_2 \in \mathbb{R} \) tais que:
 
 \[
 c_1 v_1 + c_2 v_2 = b
 \]
 
-Writing the linear combination explicitly, we obtain:
+Escrevendo a combinação linear explicitamente, obtemos:
 
 \[
 c_1
@@ -238,7 +238,7 @@ c_2
 \end{pmatrix}
 \]
 
-Equating the components yields the system:
+Igualando as componentes, obtemos o sistema:
 
 \[
 \begin{cases}
@@ -248,22 +248,22 @@ c_1 + c_2 = 5
 \end{cases}
 \]
 
-From the first equation we obtain \( c_1 = 3 \). Substituting into the second equation gives:
+Da primeira equação obtemos \( c_1 = 3 \). Substituindo na segunda equação, vem:
 
 \[
 2(3) + c_2 = 7 \quad \rightarrow \quad c_2 = 1
 \]
 
-However, checking the third equation:
+No entanto, verificando a terceira equação:
 
 \[
 3 + 1 = 4 \neq 5
 \]
 
-The system is inconsistent. Therefore, no scalars \( c_1, c_2 \) produce the vector \( b \), and we conclude that \( b \notin \operatorname{span}(v_1, v_2)\).
+O sistema é inconsistente. Portanto, nenhum escalar \( c_1, c_2 \) produz o vetor \( b \), e concluímos que \( b \notin \operatorname{span}(v_1, v_2)\).
 
 
-Now consider instead:
+Considere agora, em vez disso:
 
 \[
 b =
@@ -274,7 +274,7 @@ b =
 \end{pmatrix}
 \]
 
-Repeating the same computation, we obtain:
+Repetindo o mesmo cálculo, obtemos:
 
 \[
 \begin{cases}
@@ -284,67 +284,67 @@ c_1 + c_2 = 4
 \end{cases}
 \]
 
-Substituting \( c_1 = 3 \) into the second equation gives \( c_2 = 1 \), and the third equation becomes:
+Substituindo \( c_1 = 3 \) na segunda equação, obtemos \( c_2 = 1 \), e a terceira equação se torna:
 
 \[
 3 + 1 = 4
 \]
 
-which is satisfied. Hence:
+que é satisfeita. Logo:
 
 \[
 b =
 3 v_1 + 1 v_2
 \]
 
-and therefore \(b \in \operatorname{span}(v_1, v_2)\)
+e, portanto, \(b \in \operatorname{span}(v_1, v_2)\)
 
-This simple example shows concretely that belonging to a span is not an abstract property but a solvability condition: a vector lies in the span of given vectors if and only if a corresponding linear system admits a solution.
+Esse exemplo simples mostra concretamente que pertencer a um gerador não é uma propriedade abstrata, mas uma condição de solubilidade: um vetor está no gerador de vetores dados se, e somente se, um sistema linear correspondente admite solução.
 
-## Uniqueness of representation
+## Unicidade da representação
 
-Suppose that a vector \( b \) can be written as a linear combination of the vectors \( v_1, \dots, v_k \), namely:
+Suponha que um vetor \( b \) possa ser escrito como uma combinação linear dos vetores \( v_1, \dots, v_k \), isto é:
 
 \[
 b = c_1 v_1 + \dots + c_k v_k
 \]
 
-At this point, a natural question arises. Once such a representation has been found, are the coefficients \( c_1, \dots, c_k \) uniquely determined? Or could there exist different choices of scalars producing the same vector \( b \)? To investigate this, imagine that two distinct families of scalars lead to the same vector. Subtracting the two representations would produce an expression of the form
+Nesse ponto, surge uma pergunta natural. Uma vez encontrada tal representação, os coeficientes \( c_1, \dots, c_k \) ficam determinados de modo único? Ou poderiam existir escolhas diferentes de escalares produzindo o mesmo vetor \( b \)? Para investigar isso, imagine que duas famílias distintas de escalares levem ao mesmo vetor. Subtraindo as duas representações, obteríamos uma expressão da forma
 
 \[
 c_1 v_1 + \dots + c_k v_k = 0
 \]
 
-where not all the coefficients are zero. The existence of such a relation means that the zero vector itself can be obtained as a nontrivial linear combination of the vectors \( v_1, \dots, v_k \) This situation has an important structural consequence. If a nontrivial combination of the vectors yields the zero vector, then at least one of the vectors can be expressed as a linear combination of the others. In that case, the original representation of \( b \) need not be unique: different choices of coefficients may lead to the same vector.
+em que nem todos os coeficientes são nulos. A existência de tal relação significa que o próprio vetor nulo pode ser obtido como uma combinação linear não trivial dos vetores \( v_1, \dots, v_k \). Essa situação tem uma consequência estrutural importante. Se uma combinação não trivial dos vetores resulta no vetor nulo, então pelo menos um dos vetores pode ser expresso como combinação linear dos outros. Nesse caso, a representação original de \( b \) não precisa ser única: escolhas diferentes de coeficientes podem levar ao mesmo vetor.
 
-> The question of uniqueness is therefore connected with the existence of nontrivial linear relations among the vectors. When no such relation exists, that is, when the only way to obtain the zero vector is by setting all coefficients to zero, the representation of any vector in the span is necessarily unique. This property defines what it means for a collection of vectors to be linearly independent, a concept that will be examined in detail in the dedicated entry.
+> A questão da unicidade está, portanto, ligada à existência de relações lineares não triviais entre os vetores. Quando tal relação não existe, isto é, quando a única maneira de obter o vetor nulo é igualando todos os coeficientes a zero, a representação de qualquer vetor do gerador é necessariamente única. Essa propriedade define o que significa uma coleção de vetores ser linearmente independente, conceito que será examinado em detalhe no verbete dedicado.
 
-## General vector spaces
+## Espaços vetoriais gerais
 
-The definition of linear combination given above is stated for vectors in \( \mathbb{R}^n \), but the concept extends without modification to any vector space over a field. Let \( V \) be a vector space over a field \( \mathbb{F} \), and let \( v_1, v_2, \dots, v_k \in V \). A linear combination of these vectors is any element of \( V \) of the form:
+A definição de combinação linear dada acima é enunciada para vetores em \( \mathbb{R}^n \), mas o conceito se estende sem modificação a qualquer espaço vetorial sobre um corpo. Seja \( V \) um espaço vetorial sobre um corpo \( \mathbb{F} \), e sejam \( v_1, v_2, \dots, v_k \in V \). Uma combinação linear desses vetores é qualquer elemento de \( V \) da forma:
 
 \[
 c_1 v_1 + c_2 v_2 + \dots + c_k v_k
 \]
 
-where \( c_1, c_2, \dots, c_k \in \mathbb{F} \). The field \( \mathbb{F} \) may be taken to be \( \mathbb{R} \) or \( \mathbb{C} \), and the vector space \( V \) may be a space of polynomials, of matrices, or of continuous functions, among many others. In each of these settings, the notions of span and linear independence carry over directly, and the structural results of linear algebra remain valid in full generality.
+em que \( c_1, c_2, \dots, c_k \in \mathbb{F} \). O corpo \( \mathbb{F} \) pode ser tomado como \( \mathbb{R} \) ou \( \mathbb{C} \), e o espaço vetorial \( V \) pode ser um espaço de polinômios, de matrizes ou de funções contínuas, entre muitos outros. Em cada um desses contextos, as noções de gerador e de independência linear se transferem diretamente, e os resultados estruturais da álgebra linear permanecem válidos em toda a sua generalidade.
 
-## Affine, conical, and convex combinations
+## Combinações afins, cônicas e convexas
 
-The notion of linear combination is the most general within a family of related operations, all obtained by imposing restrictions on the coefficients. Each restriction selects a different geometric object and a different kind of subset closed under the corresponding operation. If the coefficients are required to sum to one:
+A noção de combinação linear é a mais geral dentro de uma família de operações relacionadas, todas obtidas impondo restrições aos coeficientes. Cada restrição seleciona um objeto geométrico diferente e um tipo diferente de subconjunto fechado sob a operação correspondente. Se os coeficientes devem somar um:
 
 \[
 c_1 + c_2 + \\dots + c_k = 1
 \]
 
-the resulting expression is called an affine combination. The set of all affine combinations of a given collection of vectors is an affine subspace, that is, a translate of a linear subspace that need not pass through the origin. Lines and planes not containing the origin are typical examples. If the coefficients are required to be nonnegative:
+a expressão resultante é chamada de combinação afim. O conjunto de todas as combinações afins de uma dada coleção de vetores é um subespaço afim, isto é, uma translação de um subespaço linear que não precisa passar pela origem. Retas e planos que não contêm a origem são exemplos típicos. Se os coeficientes devem ser não negativos:
 
 \[
 c_1, c_2, \\dots, c_k \\geq 0
 \]
 
-the expression is called a conical combination, and the set of all such combinations forms a convex cone. Quadrants and orthants in \(\\mathbb{R}^n\) are simple instances.
+a expressão é chamada de combinação cônica, e o conjunto de todas essas combinações forma um cone convexo. Quadrantes e octantes em \(\\mathbb{R}^n\) são exemplos simples.
 
-If both conditions are imposed simultaneously, that is, nonnegative coefficients summing to one, the expression is called a convex combination. The set of all convex combinations of a finite collection of vectors is a convex polytope, the simplest example being the segment joining two points or the triangle determined by three.
+Se ambas as condições são impostas simultaneamente, isto é, coeficientes não negativos que somam um, a expressão é chamada de combinação convexa. O conjunto de todas as combinações convexas de uma coleção finita de vetores é um politopo convexo, sendo o exemplo mais simples o segmento que une dois pontos ou o triângulo determinado por três.
 
-> Vector subspaces are the smallest of these structures: every linear combination is in particular affine, conical, and convex, so a subspace is automatically all three. The converse does not hold, and this is what makes these notions more general.
+> Os subespaços vetoriais são a menor dessas estruturas: toda combinação linear é, em particular, afim, cônica e convexa, de modo que um subespaço é automaticamente todas as três. A recíproca não vale, e é isso que torna essas noções mais gerais.

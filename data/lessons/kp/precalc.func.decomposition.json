@@ -1,29 +1,29 @@
 [
   {
-    "label": "Composition in reverse",
-    "section": "Composition in reverse",
+    "label": "Composição inversa",
+    "section": "Composição ao contrário",
     "subgoals": [
-      "Identify the outer operation",
-      "Read the inner expression",
-      "Check by composing"
+      "Identificar a operação externa",
+      "Ler a expressão interna",
+      "Verificar compondo"
     ]
   },
   {
-    "label": "Worked: (x + 1)^2",
-    "section": "Worked: (x + 1)^2",
+    "label": "Resolvido: (x + 1)^2",
+    "section": "Resolvido: (x + 1)^2",
     "subgoals": [
-      "Name squaring as outer",
-      "Set g(x) = x + 1",
-      "Check f(g(x)) = h(x)"
+      "Nomear a elevação ao quadrado como operação externa",
+      "Definir g(x) = x + 1",
+      "Verificar f(g(x)) = h(x)"
     ]
   },
   {
-    "label": "More than one valid decomposition",
-    "section": "More than one valid decomposition",
+    "label": "Mais de uma decomposição válida",
+    "section": "Mais de uma decomposição válida",
     "subgoals": [
-      "Try a simpler outer function",
-      "Compare equivalent decompositions",
-      "Prefer the useful inner function"
+      "Tentar uma função externa mais simples",
+      "Comparar decomposições equivalentes",
+      "Preferir a função interna útil"
     ]
   }
 ]

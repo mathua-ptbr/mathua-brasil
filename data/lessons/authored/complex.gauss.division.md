@@ -1,21 +1,21 @@
-# Division in the Gaussian integers
+# Divisão nos inteiros gaussianos
 
-Gaussian division rounds the real and imaginary parts of a quotient to the nearest integers. The remainder is smaller than the divisor in norm.
+A divisão gaussiana arredonda as partes real e imaginária de um quociente para os números inteiros mais próximos. O resto é menor que o divisor em norma.
 
-## Rounding the quotient
+## Arredondando o quociente
 
-Divide \(z\) by \(w\) in the complex numbers, then round both coordinates to the nearest integer to obtain the Gaussian quotient.
+Divida \(z\) por \(w\) nos números complexos e, em seguida, arredonde ambas as coordenadas para o número inteiro mais próximo para obter o quociente gaussiano.
 
-## The remainder bound
+## A cota do resto
 
-The remainder \(r=z-qw\) satisfies \(N(r)\le N(w)/2\), which is the analogue of a remainder smaller than the divisor.
+O resto \(r=z-qw\) satisfaz \(N(r)\le N(w)/2\), que é o análogo de um resto menor que o divisor.
 
-## Euclidean algorithm
+## Algoritmo de Euclides
 
-Replacing the pair by the divisor and the remainder decreases the norm, so the process terminates at a greatest common divisor.
+Substituir o par pelo divisor e pelo resto diminui a norma, então o processo termina em um máximo divisor comum.
 
-To check your understanding, round a real quotient, square the remainder and take one Euclidean step.
+Para verificar seu entendimento, arredonde um quociente real, eleve o resto ao quadrado e dê um passo do algoritmo de Euclides.
 
-Rounding the quotient makes the Gaussian integers a Euclidean domain.
+Arredondar o quociente torna os inteiros gaussianos um domínio euclidiano.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

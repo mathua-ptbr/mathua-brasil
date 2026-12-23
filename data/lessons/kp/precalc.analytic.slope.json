@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Subtract the y values",
-      "Subtract the x values",
-      "Divide in order"
+      "Subtraia os valores de y",
+      "Subtraia os valores de x",
+      "Divida na ordem"
     ]
   },
   {
-    "label": "Inclination",
-    "section": "Inclination",
+    "label": "Inclinação",
+    "section": "Inclinação",
     "subgoals": [
-      "Take the tangent",
-      "Find the angle",
-      "Handle the vertical case"
+      "Calcule a tangente",
+      "Encontre o ângulo",
+      "Trate o caso vertical"
     ]
   },
   {
-    "label": "Parallel and perpendicular",
-    "section": "Parallel and perpendicular",
+    "label": "Paralelas e perpendiculares",
+    "section": "Paralelas e perpendiculares",
     "subgoals": [
-      "Compare slopes",
-      "Multiply for perpendicularity",
-      "Check the exceptions"
+      "Compare os coeficientes angulares",
+      "Multiplique para verificar a perpendicularidade",
+      "Verifique as exceções"
     ]
   }
 ]

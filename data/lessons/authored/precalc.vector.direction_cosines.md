@@ -1,19 +1,19 @@
-# Direction cosines
+# Cossenos diretores
 
-The direction cosines of a vector are its components divided by its length. Their squares sum to one.
+Os cossenos diretores de um vetor são suas componentes divididas pelo seu módulo. Seus quadrados somam um.
 
-## The direction-cosine formula
+## A fórmula dos cossenos diretores
 
-For a vector with components a, b and c, the cosine with the x-axis is a divided by the length. The other two cosines use b and c. Each cosine is between minus one and one.
+Para um vetor com componentes a, b e c, o cosseno com o eixo x é a dividido pelo módulo. Os outros dois cossenos usam b e c. Cada cosseno está entre menos um e um.
 
-## The identity
+## A identidade
 
-Squaring the three cosines and adding gives one. This is the three-dimensional Pythagorean identity. It is a quick check on a normalized direction.
+Elevar os três cossenos ao quadrado e somar dá um. Esta é a identidade pitagórica tridimensional. É uma verificação rápida de uma direção normalizada.
 
-## Recovering a component
+## Recuperando uma componente
 
-A component is the length times the corresponding direction cosine. Given the length and one cosine, the component follows by multiplication. The sign of the cosine fixes the direction.
+Uma componente é o módulo multiplicado pelo cosseno diretor correspondente. Dados o módulo e um cosseno, a componente segue por multiplicação. O sinal do cosseno fixa a direção.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Onde houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

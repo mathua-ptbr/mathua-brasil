@@ -1,29 +1,29 @@
 [
   {
-    "label": "The model",
-    "section": "The model",
+    "label": "O modelo",
+    "section": "O modelo",
     "subgoals": [
-      "Write the cosine",
-      "Insert the frequency",
-      "Add the offset"
+      "Escrever o cosseno",
+      "Inserir a frequência",
+      "Adicionar o deslocamento"
     ]
   },
   {
-    "label": "Period and frequency",
-    "section": "Period and frequency",
+    "label": "Período e frequência",
+    "section": "Período e frequência",
     "subgoals": [
-      "Divide two pi",
-      "Take the reciprocal",
-      "Check the units"
+      "Dividir dois pi",
+      "Tomar o inverso",
+      "Verificar as unidades"
     ]
   },
   {
-    "label": "Reading parameters",
-    "section": "Reading parameters",
+    "label": "Ler os parâmetros",
+    "section": "Leitura dos parâmetros",
     "subgoals": [
-      "Read the amplitude",
-      "Read the midline",
-      "Read the start"
+      "Ler a amplitude",
+      "Ler a linha média",
+      "Ler o início"
     ]
   }
 ]

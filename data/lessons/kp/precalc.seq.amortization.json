@@ -1,29 +1,29 @@
 [
   {
-    "label": "The payment formula",
-    "section": "The payment formula",
+    "label": "A fórmula do pagamento",
+    "section": "A fórmula da prestação",
     "subgoals": [
-      "Find the periodic rate",
-      "Compute the factor",
-      "Divide and subtract"
+      "Encontrar a taxa periódica",
+      "Calcular o fator",
+      "Dividir e subtrair"
     ]
   },
   {
-    "label": "Interest and principal",
-    "section": "Interest and principal",
+    "label": "Juros e principal",
+    "section": "Juros e principal",
     "subgoals": [
-      "Compute interest",
-      "Subtract from payment",
-      "Reduce the balance"
+      "Calcular os juros",
+      "Subtrair do pagamento",
+      "Reduzir o saldo"
     ]
   },
   {
-    "label": "Remaining balance",
-    "section": "Remaining balance",
+    "label": "Saldo devedor",
+    "section": "Saldo devedor restante",
     "subgoals": [
-      "Apply the rate",
-      "Subtract the payment",
-      "Track the balance"
+      "Aplicar a taxa",
+      "Subtrair o pagamento",
+      "Acompanhar o saldo"
     ]
   }
 ]

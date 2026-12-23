@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Drop the ordering z1 < z2 as meaningless",
-      "Replace size by the modulus |z|",
-      "Compare |z| values on the real line"
+      "Descartar a ordenação z1 < z2 como sem sentido",
+      "Substituir o tamanho pelo módulo |z|",
+      "Comparar valores de |z| na reta real"
     ]
   },
   {
-    "label": "Inequalities involving real and imaginary parts",
-    "section": "Inequalities involving real and imaginary parts",
+    "label": "Inequações envolvendo partes real e imaginária",
+    "section": "Desigualdades envolvendo as partes real e imaginária",
     "subgoals": [
-      "Bound Re(z) by |z|",
-      "Bound Im(z) by |z|",
-      "Squeeze |Re(z)|,|Im(z)| <= |z|"
+      "Limitar Re(z) por |z|",
+      "Limitar Im(z) por |z|",
+      "Enquadrar |Re(z)|,|Im(z)| <= |z|"
     ]
   },
   {
-    "label": "Triangle inequality",
-    "section": "Triangle inequality",
+    "label": "Desigualdade triangular",
+    "section": "Desigualdade triangular",
     "subgoals": [
-      "Add vectors tip to tail in the plane",
-      "Bound |z+w| by |z| + |w|",
-      "Confirm equality only for same-direction pairs"
+      "Somar vetores ponta a ponta no plano",
+      "Limitar |z+w| por |z| + |w|",
+      "Confirmar a igualdade apenas para pares de mesma direção"
     ]
   }
 ]

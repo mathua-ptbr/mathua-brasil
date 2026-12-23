@@ -1,21 +1,21 @@
-# The discriminant
+# O discriminante
 
-The discriminant b^2-4ac decides whether a quadratic has distinct roots, a double root or a conjugate pair.
+O discriminante b^2-4ac decide se uma equação do 2º grau tem raízes distintas, uma raiz dupla ou um par conjugado.
 
-## Formula
+## Fórmula
 
-For \(az^{2}+bz+c\) the discriminant is \(\Delta=b^{2}-4ac\).
+Para \(az^{2}+bz+c\) o discriminante é \(\Delta=b^{2}-4ac\).
 
-## Sign
+## Sinal
 
-A positive discriminant gives two real roots, a negative one gives a conjugate pair and zero gives a double root.
+Um discriminante positivo fornece duas raízes reais, um negativo fornece um par conjugado e zero fornece uma raiz dupla.
 
-## Double roots
+## Raízes duplas
 
-A double root occurs exactly when the discriminant vanishes, and then the root is \(-b/(2a)\).
+Uma raiz dupla ocorre exatamente quando o discriminante se anula, e então a raiz é \(-b/(2a)\).
 
-To check your understanding, square the linear coefficient, test the sign and set the discriminant to zero.
+Para verificar seu entendimento, eleve ao quadrado o coeficiente linear, teste o sinal e iguale o discriminante a zero.
 
-One integer decides the entire root picture of a quadratic.
+Um número inteiro decide todo o quadro de raízes de uma equação do 2º grau.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

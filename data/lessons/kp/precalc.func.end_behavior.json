@@ -1,29 +1,29 @@
 [
   {
-    "label": "Leading term",
-    "section": "Leading term",
+    "label": "Termo dominante",
+    "section": "Termo dominante",
     "subgoals": [
-      "Identify the highest degree",
-      "Read its coefficient",
-      "Fix the ends"
+      "Identificar o grau mais alto",
+      "Ler seu coeficiente",
+      "Fixar os extremos"
     ]
   },
   {
-    "label": "Even and odd degree",
-    "section": "Even and odd degree",
+    "label": "Grau par e ímpar",
+    "section": "Grau par e grau ímpar",
     "subgoals": [
-      "Check the parity",
-      "Compare the two ends",
-      "Sketch the tails"
+      "Verificar a paridade",
+      "Comparar os dois extremos",
+      "Esboçar as caudas"
     ]
   },
   {
-    "label": "Rational functions",
-    "section": "Rational functions",
+    "label": "Funções racionais",
+    "section": "Funções racionais",
     "subgoals": [
-      "Compare degrees",
-      "Find the asymptote",
-      "State the limit"
+      "Comparar os graus",
+      "Encontrar a assíntota",
+      "Enunciar o limite"
     ]
   }
 ]

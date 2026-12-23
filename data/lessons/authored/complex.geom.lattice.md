@@ -1,21 +1,21 @@
-# The Gaussian lattice
+# O reticulado gaussiano
 
-The Gaussian integers form the square lattice, so counting lattice points is counting Gaussian integers in a region.
+Os inteiros gaussianos formam o reticulado quadrado, então contar pontos do reticulado é contar inteiros gaussianos em uma região.
 
-## Lattice points
+## Pontos do reticulado
 
-An \(n\times n\) square of unit cells with corners on the lattice contains \(n^{2}\) cells and \((n+1)^{2}\) lattice points.
+Um quadrado \(n\times n\) de células unitárias com vértices no reticulado contém \(n^{2}\) células e \((n+1)^{2}\) pontos do reticulado.
 
-## Distances
+## Distâncias
 
-The squared distance between two lattice points is the norm of their difference.
+A distância ao quadrado entre dois pontos do reticulado é a norma da diferença entre eles.
 
-## Areas
+## Áreas
 
-A lattice parallelogram has integer area equal to the absolute determinant of its two edge vectors.
+Um paralelogramo do reticulado tem área inteira igual ao determinante absoluto de seus dois vetores de aresta.
 
-To check your understanding, count the cells, subtract the points and form the determinant.
+Para verificar sua compreensão, conte as células, subtraia os pontos e forme o determinante.
 
-Gaussian integers are lattice points, so their arithmetic answers geometric counting questions.
+Os inteiros gaussianos são pontos do reticulado, então sua aritmética responde a questões geométricas de contagem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

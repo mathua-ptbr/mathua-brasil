@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Flip the sign of Im to form z-bar",
-      "Reflect z across the real axis",
-      "Fix real numbers under conjugation"
+      "Trocar o sinal de Im para formar z-barra",
+      "Refletir z em relação ao eixo real",
+      "Manter os números reais fixos sob conjugação"
     ]
   },
   {
-    "label": "Sum and difference of complex numbers",
-    "section": "Sum and difference of complex numbers",
+    "label": "Soma e diferença de números complexos",
+    "section": "Soma e diferença de números complexos",
     "subgoals": [
-      "Conjugate the sum as z-bar + w-bar",
-      "Conjugate the difference as z-bar - w-bar",
-      "Recover Re(z) = (z + z-bar)/2"
+      "Conjugar a soma como z-barra + w-barra",
+      "Conjugar a diferença como z-barra - w-barra",
+      "Recuperar Re(z) = (z + z-barra)/2"
     ]
   },
   {
-    "label": "Product of complex numbers",
-    "section": "Product of complex numbers",
+    "label": "Produto de números complexos",
+    "section": "Produto de números complexos",
     "subgoals": [
-      "Conjugate the product as z-bar.w-bar",
-      "Compute z.z-bar = a^2 + b^2",
-      "Divide via w-bar over |w|^2"
+      "Conjugar o produto como z-barra.w-barra",
+      "Calcular z.z-barra = a^2 + b^2",
+      "Dividir por meio de w-barra sobre |w|^2"
     ]
   }
 ]

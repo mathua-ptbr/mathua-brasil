@@ -1,29 +1,29 @@
 [
   {
-    "label": "Isolating z",
-    "section": "Isolating z",
+    "label": "Isolando z",
+    "section": "Isolando z",
     "subgoals": [
-      "Divide both sides by the coefficient",
-      "Keep the division exact",
-      "Watch for a zero coefficient"
+      "Divida ambos os lados pelo coeficiente",
+      "Mantenha a divisão exata",
+      "Fique atento a um coeficiente nulo"
     ]
   },
   {
-    "label": "Dividing by a complex number",
-    "section": "Dividing by a complex number",
+    "label": "Dividindo por um número complexo",
+    "section": "Dividindo por um número complexo",
     "subgoals": [
-      "Multiply by the conjugate",
-      "Expand the numerator",
-      "Divide both parts by the modulus squared"
+      "Multiplique pelo conjugado",
+      "Expanda o numerador",
+      "Divida ambas as partes pelo módulo ao quadrado"
     ]
   },
   {
-    "label": "Checking the answer",
-    "section": "Checking the answer",
+    "label": "Verificando a resposta",
+    "section": "Verificando a resposta",
     "subgoals": [
-      "Multiply back",
-      "Check both parts",
-      "Rule out two solutions"
+      "Multiplique de volta",
+      "Verifique ambas as partes",
+      "Descarte duas soluções"
     ]
   }
 ]

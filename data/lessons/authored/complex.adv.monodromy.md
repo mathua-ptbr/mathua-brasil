@@ -1,17 +1,17 @@
-# Monodromy
+# Monodromia
 
-Monodromy measures how an analytic continuation changes when the path winds around a singularity.
+A monodromia mede como uma continuação analítica muda quando o caminho dá voltas em torno de uma singularidade.
 
-## Follow a loop
+## Percorrer um laço
 
-Continue the function along a closed loop that avoids the singularities. The endpoint may lie on a different branch. The change is the monodromy of the loop.
+Continue a função ao longo de um laço fechado que evita as singularidades. O ponto final pode estar em um ramo diferente. A mudança é a monodromia do laço.
 
-## Compute the change of branch
+## Calcular a mudança de ramo
 
-For the logarithm, one counterclockwise loop adds 2 pi i. For a power z to the alpha, the change is a factor of e to the 2 pi i alpha. The winding number multiplies the change.
+Para o logaritmo, um laço no sentido anti-horário acrescenta 2 pi i. Para uma potência z elevado a alfa, a mudança é um fator de e elevado a 2 pi i alfa. O número de enrolamento multiplica a mudança.
 
-## Describe the monodromy
+## Descrever a monodromia
 
-The monodromy group collects the changes from all loops. A trivial monodromy means the continuation is single-valued on the punctured domain. A nontrivial group signals a branch point.
+O grupo de monodromia reúne as mudanças de todos os laços. Uma monodromia trivial significa que a continuação é univalente no domínio perfurado. Um grupo não trivial sinaliza um ponto de ramificação.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

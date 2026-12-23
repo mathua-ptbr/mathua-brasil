@@ -1,36 +1,36 @@
-## Definition
+## Definição
 
-The real exponential is a bijection from $\mathbb{R}$ to $(0,\infty),$ and its inverse function is the real logarithm. The complex exponential has period $2\pi i,$ so it is not injective on $\mathbb{C}.$ For every $w\in\mathbb{C}$ and every integer $k\in\mathbb{Z},$ we have:
+A exponencial real é uma bijeção de $\mathbb{R}$ em $(0,\infty),$ e sua função inversa é o logaritmo real. A exponencial complexa tem período $2\pi i,$ portanto não é injetora em $\mathbb{C}.$ Para todo $w\in\mathbb{C}$ e todo inteiro $k\in\mathbb{Z},$ temos:
 
 $$e^{w+2k\pi i}=e^w$$
 
-Two complex numbers that differ by an integer multiple of $2\pi i$ have the same exponential. Fix a nonzero complex number $z.$ Every solution $w\in\mathbb{C}$ of the following equation is called a complex logarithm of $z:$
+Dois números complexos que diferem por um múltiplo inteiro de $2\pi i$ têm a mesma exponencial. Fixe um número complexo não nulo $z.$ Toda solução $w\in\mathbb{C}$ da equação a seguir é chamada de logaritmo complexo de $z:$
 
 $$e^w=z$$
 
-To solve this equation, write $w=u+iv$ with $u,v\in\mathbb{R},$ and write $z$ in exponential form as $z=re^{i\theta},$ where $r=|z|>0$ and $\theta$ is one argument of $z.$ The exponential of $w$ is:
+Para resolver essa equação, escreva $w=u+iv$ com $u,v\in\mathbb{R},$ e escreva $z$ na forma exponencial como $z=re^{i\theta},$ em que $r=|z|>0$ e $\theta$ é um argumento de $z.$ A exponencial de $w$ é:
 
 $$e^w=e^{u+iv}=e^u(\cos v+i\sin v)$$
 
-The equality $e^w=z$ holds exactly when $e^u=r$ and $v=\theta+2k\pi$ for some $k\in\mathbb{Z}.$ Since $e^u=r,$ we have $u=\ln r.$ The complete set of logarithms of $z$ is:
+A igualdade $e^w=z$ vale exatamente quando $e^u=r$ e $v=\theta+2k\pi$ para algum $k\in\mathbb{Z}.$ Como $e^u=r,$ temos $u=\ln r.$ O conjunto completo de logaritmos de $z$ é:
 
 $$\log z:=\{\ \ln|z|+i(\theta+2k\pi)\mid k\in\mathbb{Z}\ \}$$
 
-Choosing another argument $\theta+2m\pi$ does not change this set, because the index $k$ then shifts by the integer $m.$ All logarithms of a fixed $z$ have real part $\ln|z|,$ and their imaginary parts differ by integer multiples of $2\pi.$ In the complex plane they lie on the vertical line whose real coordinate is $\ln|z|,$ equally spaced at distance $2\pi.$
+Escolher outro argumento $\theta+2m\pi$ não altera esse conjunto, porque o índice $k$ então se desloca pelo inteiro $m.$ Todos os logaritmos de um $z$ fixo têm parte real $\ln|z|,$ e suas partes imaginárias diferem por múltiplos inteiros de $2\pi.$ No plano complexo, eles estão sobre a reta vertical cuja coordenada real é $\ln|z|,$ igualmente espaçados a uma distância $2\pi.$
 
-For every finite $u,$ the modulus $|e^{u+iv}|=e^u$ is positive. The complex exponential never vanishes, so the number 0 has no complex logarithm.
+Para todo $u$ finito, o módulo $|e^{u+iv}|=e^u$ é positivo. A exponencial complexa nunca se anula, portanto o número 0 não tem logaritmo complexo.
 
-## The principal logarithm
+## O logaritmo principal
 
-A standard single-valued choice uses the principal argument. For $z\neq0,$ the number $\mathrm{Arg}(z)$ is the unique argument in the interval $(-\pi,\pi].$ The principal logarithm is:
+Uma escolha padrão de valor único usa o argumento principal. Para $z\neq0,$ o número $\mathrm{Arg}(z)$ é o único argumento no intervalo $(-\pi,\pi].$ O logaritmo principal é:
 
 $$\mathrm{Log}(z):=\ln|z|+i\mathrm{Arg}(z)$$
 
-The capitalized notation $\mathrm{Log}$ is the selected value, while the lowercase notation $\log z$ is the full set. On the positive real axis the definition agrees with the real natural logarithm. If $x>0,$ then $\mathrm{Arg}(x)=0$ and $\mathrm{Arg}(-x)=\pi,$ so the corresponding principal values are:
+A notação com maiúscula $\mathrm{Log}$ é o valor selecionado, enquanto a notação com minúscula $\log z$ é o conjunto completo. No eixo real positivo, a definição coincide com o logaritmo natural real. Se $x>0,$ então $\mathrm{Arg}(x)=0$ e $\mathrm{Arg}(-x)=\pi,$ de modo que os valores principais correspondentes são:
 
 $$\mathrm{Log}(x)=\ln x,\qquad \mathrm{Log}(-x)=\ln x+i\pi$$
 
-The number $z=-\sqrt{3}-i$ is in the third quadrant. Its modulus and principal argument are:
+O número $z=-\sqrt{3}-i$ está no terceiro quadrante. Seu módulo e argumento principal são:
 
 $$
 \begin{align}
@@ -39,61 +39,61 @@ $$
 \end{align}
 $$
 
-Its principal logarithm is:
+Seu logaritmo principal é:
 
 $$\mathrm{Log}(-\sqrt{3}-i)=\ln 2-\frac{5\pi i}{6}$$
 
-All logarithms of $-\sqrt{3}-i$ are:
+Todos os logaritmos de $-\sqrt{3}-i$ são:
 
 $$\log(-\sqrt{3}-i)=\left\{\ \ln 2+i\left(-\frac{5\pi}{6}+2k\pi\right)\mid k\in\mathbb{Z}\ \right\}$$
 
-The value for $k=0$ is principal, and every other value differs from it by $2k\pi i.$
+O valor para $k=0$ é o principal, e todo outro valor difere dele por $2k\pi i.$
 
 - - -
 
-The principal logarithm is a right inverse of the exponential on nonzero complex numbers:
+O logaritmo principal é uma inversa à direita da exponencial nos números complexos não nulos:
 
 $$e^{\mathrm{Log}(z)}=z$$
 
-The inverse identity in the other order holds only on a horizontal strip. If $w=x+iy,$ let $k$ be the unique integer for which $-\pi<y-2k\pi\leq\pi.$ Then:
+A identidade inversa na outra ordem vale apenas em uma faixa horizontal. Se $w=x+iy,$ seja $k$ o único inteiro para o qual $-\pi<y-2k\pi\leq\pi.$ Então:
 
 $$\mathrm{Log}(e^w)=w-2k\pi i$$
 
-The equality $\mathrm{Log}(e^w)=w$ holds exactly when $-\pi<\mathrm{Im}(w)\leq\pi.$ On this half-open horizontal strip, the principal logarithm is the inverse of the exponential.
+A igualdade $\mathrm{Log}(e^w)=w$ vale exatamente quando $-\pi<\mathrm{Im}(w)\leq\pi.$ Nessa faixa horizontal semiaberta, o logaritmo principal é a inversa da exponencial.
 
-## Logarithmic branches and branch cuts
+## Ramos logarítmicos e cortes de ramificação
 
-Let $U$ be a connected open subset of $\mathbb{C}^{*}:=\mathbb{C}\setminus\{\ 0\ \}.$ A logarithmic branch on $U$ is a continuous function $L:U\to\mathbb{C}$ such that the following identity holds for every $z\in U:$
+Seja $U$ um subconjunto aberto e conexo de $\mathbb{C}^{*}:=\mathbb{C}\setminus\{\ 0\ \}.$ Um ramo logarítmico em $U$ é uma função contínua $L:U\to\mathbb{C}$ tal que a identidade a seguir vale para todo $z\in U:$
 
 $$e^{L(z)}=z$$
 
-No logarithmic branch exists on the whole punctured plane $\mathbb{C}^{*}.$ If such a branch $L$ existed, the parametrization of the unit circle by $z=e^{it},$ with $0\leq t\leq2\pi,$ would define the continuous function:
+Não existe ramo logarítmico em todo o plano perfurado $\mathbb{C}^{*}.$ Se tal ramo $L$ existisse, a parametrização da circunferência unitária por $z=e^{it},$ com $0\leq t\leq2\pi,$ definiria a função contínua:
 
 $$h(t):=L(e^{it})-it$$
 
-For every $t,$ one has $e^{h(t)}=1,$ so $h(t)$ belongs to the discrete set $2\pi i\mathbb{Z}.$ A continuous function from an interval into a discrete set is constant. Both endpoints of the path are the point 1, because $e^0=e^{2\pi i}=1,$ but:
+Para todo $t,$ tem-se $e^{h(t)}=1,$ logo $h(t)$ pertence ao conjunto discreto $2\pi i\mathbb{Z}.$ Uma função contínua de um intervalo em um conjunto discreto é constante. Ambos os extremos do caminho são o ponto 1, porque $e^0=e^{2\pi i}=1,$ mas:
 
 $$h(0)=L(1),\qquad h(2\pi)=L(1)-2\pi i$$
 
-The two values differ by $2\pi i,$ which contradicts constancy. Along one circuit of the unit circle, a continuous argument changes by $2\pi,$ although the starting and ending point are both 1.
+Os dois valores diferem por $2\pi i,$ o que contradiz a constância. Ao longo de uma volta completa na circunferência unitária, um argumento contínuo varia $2\pi,$ embora o ponto inicial e o final sejam ambos 1.
 
 - - -
 
-A branch cut is a deleted curve that prevents such a circuit. After a ray from the origin to infinity has been removed, the remaining plane has a continuous choice of argument. Fix an angle $\beta$ and remove the ray:
+Um corte de ramificação é uma curva removida que impede tal volta. Depois que uma semirreta da origem ao infinito é removida, o plano restante tem uma escolha contínua de argumento. Fixe um ângulo $\beta$ e remova a semirreta:
 
 $$R_{\beta}:=\{\ re^{i\beta}\mid r\geq0\ \}$$
 
-Every point of $\mathbb{C}\setminus R_{\beta}$ has a unique argument $\mathrm{Arg}_{\beta}(z)$ in the interval $(\beta,\beta+2\pi).$ The branch for this interval is:
+Todo ponto de $\mathbb{C}\setminus R_{\beta}$ tem um único argumento $\mathrm{Arg}_{\beta}(z)$ no intervalo $(\beta,\beta+2\pi).$ O ramo para esse intervalo é:
 
 $$L_{\beta}(z):=\ln|z|+i\mathrm{Arg}_{\beta}(z)$$
 
-For $\beta=-\pi,$ the removed ray is the non-positive real axis and the selected angles are in $(-\pi,\pi).$ This branch is the principal branch on:
+Para $\beta=-\pi,$ a semirreta removida é o eixo real não positivo e os ângulos selecionados estão em $(-\pi,\pi).$ Esse ramo é o ramo principal em:
 
 $$\mathbb{C}\setminus(-\infty,0]$$
 
-The principal value $\mathrm{Log}(z)$ is defined pointwise on every $z\neq0,$ including negative real numbers. Its restriction to the cut plane is continuous and complex differentiable, so this restriction is the principal branch. On the whole punctured plane $\mathbb{C}^{*},$ the principal value is not a logarithmic branch.
+O valor principal $\mathrm{Log}(z)$ é definido ponto a ponto para todo $z\neq0,$ incluindo os números reais negativos. Sua restrição ao plano cortado é contínua e complexamente diferenciável, portanto essa restrição é o ramo principal. Em todo o plano perfurado $\mathbb{C}^{*},$ o valor principal não é um ramo logarítmico.
 
-For a fixed $x<0,$ the values on opposite sides of the cut have the limits:
+Para um $x<0$ fixo, os valores em lados opostos do corte têm os limites:
 
 $$
 \begin{align}
@@ -102,33 +102,33 @@ $$
 \end{align}
 $$
 
-The jump across the negative real axis is $2\pi i.$ With a different branch cut, the jump is on a different curve. No domain of a single-valued branch can contain a closed path that winds a nonzero number of times around the origin.
+O salto através do eixo real negativo é $2\pi i.$ Com um corte de ramificação diferente, o salto ocorre em uma curva diferente. Nenhum domínio de um ramo de valor único pode conter um caminho fechado que dá um número não nulo de voltas em torno da origem.
 
-If $L_1$ and $L_2$ are two branches on the same connected domain, their difference has values in $2\pi i\mathbb{Z},$ because $e^{L_1(z)-L_2(z)}=1.$ The difference is continuous, and the domain is connected, so it is constant. This constant has the form $2m\pi i$ for some fixed integer $m:$
+Se $L_1$ e $L_2$ são dois ramos no mesmo domínio conexo, sua diferença tem valores em $2\pi i\mathbb{Z},$ porque $e^{L_1(z)-L_2(z)}=1.$ A diferença é contínua, e o domínio é conexo, logo ela é constante. Essa constante tem a forma $2m\pi i$ para algum inteiro fixo $m:$
 
 $$L_1(z)-L_2(z)=2m\pi i$$
 
-## Logarithmic identities and their restrictions
+## Identidades logarítmicas e suas restrições
 
-For the multivalued logarithm, the product law is an equality of sets. For nonzero $z_1$ and $z_2,$ one has:
+Para o logaritmo multivalente, a lei do produto é uma igualdade de conjuntos. Para $z_1$ e $z_2$ não nulos, tem-se:
 
 $$\log(z_1z_2)=\log z_1+\log z_2$$
 
-The right-hand side is the set of all sums of one logarithm of each factor. If $\theta_1$ and $\theta_2$ are arguments of $z_1$ and $z_2,$ these sums have the form:
+O lado direito é o conjunto de todas as somas de um logaritmo de cada fator. Se $\theta_1$ e $\theta_2$ são argumentos de $z_1$ e $z_2,$ essas somas têm a forma:
 
 $$\ln|z_1|+\ln|z_2|+i(\theta_1+\theta_2+2k\pi)$$
 
-Since $|z_1z_2|=|z_1||z_2|$ and $\theta_1+\theta_2$ is an argument of $z_1z_2,$ these are exactly the logarithms of the product.
+Como $|z_1z_2|=|z_1||z_2|$ e $\theta_1+\theta_2$ é um argumento de $z_1z_2,$ esses são exatamente os logaritmos do produto.
 
-For principal values, the same formula can fail because the sum of two principal arguments can leave $(-\pi,\pi].$ The correct formula is:
+Para valores principais, a mesma fórmula pode falhar porque a soma de dois argumentos principais pode sair de $(-\pi,\pi].$ A fórmula correta é:
 
 $$\mathrm{Log}(z_1z_2)=\mathrm{Log}(z_1)+\mathrm{Log}(z_2)-2m\pi i$$
 
-The integer $m$ is the unique member of $\{\ -1,0,1\ \}$ for which $\mathrm{Arg}(z_1)+\mathrm{Arg}(z_2)-2m\pi$ is in $(-\pi,\pi].$ The product law has no correction when:
+O inteiro $m$ é o único elemento de $\{\ -1,0,1\ \}$ para o qual $\mathrm{Arg}(z_1)+\mathrm{Arg}(z_2)-2m\pi$ está em $(-\pi,\pi].$ A lei do produto não tem correção quando:
 
 $$-\pi<\mathrm{Arg}(z_1)+\mathrm{Arg}(z_2)\leq\pi$$
 
-For example, $\mathrm{Log}(-1)=i\pi$ and $(-1)(-1)=1.$ The two sides are:
+Por exemplo, $\mathrm{Log}(-1)=i\pi$ e $(-1)(-1)=1.$ Os dois lados são:
 
 $$
 \begin{align}
@@ -137,13 +137,13 @@ $$
 \end{align}
 $$
 
-The two expressions differ by $2\pi i.$ The quotient law and the formula for the principal logarithm of an integer power have analogous correction terms in $2\pi i\mathbb{Z}.$ Before applying a real logarithm law to principal complex logarithms, one must check whether the selected arguments cross the branch cut.
+As duas expressões diferem por $2\pi i.$ A lei do quociente e a fórmula para o logaritmo principal de uma potência inteira têm termos de correção análogos em $2\pi i\mathbb{Z}.$ Antes de aplicar uma lei do logaritmo real a logaritmos complexos principais, é preciso verificar se os argumentos selecionados cruzam o corte de ramificação.
 
-## Derivative and local power series
+## Derivada e série de potências local
 
-Every logarithmic branch on an open domain is complex differentiable. Fix a point $z_0$ in the domain of $L.$ The derivative of the exponential at $L(z_0)$ is $e^{L(z_0)}=z_0\neq0.$ By the local inverse function theorem, the exponential is injective on some neighborhood $V$ of $L(z_0),$ and its inverse on the image of $V$ is complex differentiable. Since $L$ is continuous, a sufficiently small neighborhood $W$ of $z_0$ is contained in this image and has $L(W)\subseteq V.$ For each $z\in W,$ both $L(z)$ and the local inverse are in $V$ and have exponential $z,$ so they are equal. Hence $L$ is complex differentiable near every point of its domain.
+Todo ramo logarítmico em um domínio aberto é complexamente diferenciável. Fixe um ponto $z_0$ no domínio de $L.$ A derivada da exponencial em $L(z_0)$ é $e^{L(z_0)}=z_0\neq0.$ Pelo teorema da função inversa local, a exponencial é injetora em alguma vizinhança $V$ de $L(z_0),$ e sua inversa na imagem de $V$ é complexamente diferenciável. Como $L$ é contínua, uma vizinhança $W$ suficientemente pequena de $z_0$ está contida nessa imagem e tem $L(W)\subseteq V.$ Para cada $z\in W,$ tanto $L(z)$ quanto a inversa local estão em $V$ e têm exponencial $z,$ logo são iguais. Portanto, $L$ é complexamente diferenciável perto de todo ponto de seu domínio.
 
-Differentiating the identity $e^{L(z)}=z$ with the chain rule, we have:
+Derivando a identidade $e^{L(z)}=z$ com a regra da cadeia, temos:
 
 $$
 \begin{align}
@@ -153,28 +153,28 @@ L'(z)&=\frac{1}{z}
 \end{align}
 $$
 
-The derivative is independent of the branch because two branches on a connected domain differ by a constant multiple of $2\pi i.$
+A derivada é independente do ramo porque dois ramos em um domínio conexo diferem por um múltiplo constante de $2\pi i.$
 
-Near $z=1,$ the principal branch has a power series. For $|u|<1,$ the geometric series for $1/(1+u)$ converges. Its termwise antiderivative with value 0 at $u=0$ is $\mathrm{Log}(1+u):$
+Perto de $z=1,$ o ramo principal tem uma série de potências. Para $|u|<1,$ a série geométrica para $1/(1+u)$ converge. Sua primitiva termo a termo com valor 0 em $u=0$ é $\mathrm{Log}(1+u):$
 
 $$\mathrm{Log}(1+u)=\sum_{n=1}^{\infty}(-1)^{n+1}\frac{u^n}{n}=u-\frac{u^2}{2}+\frac{u^3}{3}-\frac{u^4}{4}+\cdots$$
 
-The condition $|u|<1$ means that $1+u$ is in the open disk centered at 1 with radius 1. This disk contains neither the origin nor any point of the branch cut, so the sum of the series is $\mathrm{Log}(1+u)$ throughout the disk.
+A condição $|u|<1$ significa que $1+u$ está no disco aberto centrado em 1 com raio 1. Esse disco não contém a origem nem qualquer ponto do corte de ramificação, portanto a soma da série é $\mathrm{Log}(1+u)$ em todo o disco.
 
-## Connection with complex powers
+## Conexão com potências complexas
 
-Once a logarithmic branch $L$ has been fixed on a domain $U,$ the corresponding power for $a\in\mathbb{C}$ and $z\in U$ is:
+Uma vez fixado um ramo logarítmico $L$ em um domínio $U,$ a potência correspondente para $a\in\mathbb{C}$ e $z\in U$ é:
 
 $$z^a:=e^{aL(z)}$$
 
-If $L$ is replaced by the branch $L+2k\pi i,$ the value is multiplied by $e^{2k\pi ia}.$ When $a$ is an integer, this factor is 1, so the value is independent of the branch. For a general complex exponent, the power can have different values on different branches.
+Se $L$ é substituído pelo ramo $L+2k\pi i,$ o valor é multiplicado por $e^{2k\pi ia}.$ Quando $a$ é um inteiro, esse fator é 1, logo o valor é independente do ramo. Para um expoente complexo geral, a potência pode ter valores diferentes em ramos diferentes.
 
-For $i^i,$ all logarithms of $i$ are:
+Para $i^i,$ todos os logaritmos de $i$ são:
 
 $$\log i=\left\{\ i\left(\frac{\pi}{2}+2k\pi\right)\mid k\in\mathbb{Z}\ \right\}$$
 
-The corresponding values of $i^i$ are:
+Os valores correspondentes de $i^i$ são:
 
 $$i^i=\left\{\ e^{-\pi/2-2k\pi}\mid k\in\mathbb{Z}\ \right\}$$
 
-Every value in this set is a positive real number. For the principal logarithm, $k=0,$ so the principal value of $i^i$ is $e^{-\pi/2}.$
+Todo valor nesse conjunto é um número real positivo. Para o logaritmo principal, $k=0,$ logo o valor principal de $i^i$ é $e^{-\pi/2}.$

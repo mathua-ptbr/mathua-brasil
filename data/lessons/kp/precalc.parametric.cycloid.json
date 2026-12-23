@@ -1,29 +1,29 @@
 [
   {
-    "label": "The cycloid equations",
-    "section": "The cycloid equations",
+    "label": "As equações da cicloide",
+    "section": "As equações da cicloide",
     "subgoals": [
-      "State the relation used in the cycloid equations",
-      "Identify the quantities in the the cycloid equations step",
-      "Carry out the the cycloid equations computation"
+      "Enunciar a relação usada nas equações da cicloide",
+      "Identificar as grandezas na etapa das equações da cicloide",
+      "Realizar o cálculo das equações da cicloide"
     ]
   },
   {
-    "label": "Maximum height",
-    "section": "Maximum height",
+    "label": "Altura máxima",
+    "section": "Altura máxima",
     "subgoals": [
-      "State the relation used in maximum height",
-      "Identify the quantities in the maximum height step",
-      "Carry out the maximum height computation"
+      "Enunciar a relação usada na altura máxima",
+      "Identificar as grandezas na etapa da altura máxima",
+      "Realizar o cálculo da altura máxima"
     ]
   },
   {
-    "label": "Period",
-    "section": "Period",
+    "label": "Período",
+    "section": "Período",
     "subgoals": [
-      "State the relation used in period",
-      "Identify the quantities in the period step",
-      "Carry out the period computation"
+      "Enunciar a relação usada no período",
+      "Identificar as grandezas na etapa do período",
+      "Realizar o cálculo do período"
     ]
   }
 ]

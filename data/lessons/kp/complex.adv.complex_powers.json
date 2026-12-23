@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate a power",
-    "section": "Evaluate a power",
+    "label": "Calcular uma potência",
+    "section": "Calcular uma potência",
     "subgoals": [
-      "State the governing relation for complex exponentiation",
-      "Identify the quantities in the evaluate a power step",
-      "Carry out the evaluate a power computation"
+      "Enunciar a relação que rege a exponenciação complexa",
+      "Identificar as grandezas na etapa de calcular uma potência",
+      "Executar o cálculo da etapa de calcular uma potência"
     ]
   },
   {
-    "label": "Apply the principal branch",
-    "section": "Apply the principal branch",
+    "label": "Aplicar o ramo principal",
+    "section": "Aplicar o ramo principal",
     "subgoals": [
-      "State the governing relation for complex exponentiation",
-      "Identify the quantities in the apply the principal branch step",
-      "Carry out the apply the principal branch computation"
+      "Enunciar a relação que rege a exponenciação complexa",
+      "Identificar as grandezas na etapa de aplicar o ramo principal",
+      "Executar o cálculo da etapa de aplicar o ramo principal"
     ]
   },
   {
-    "label": "Use the exponential identity",
-    "section": "Use the exponential identity",
+    "label": "Usar a identidade exponencial",
+    "section": "Usar a identidade exponencial",
     "subgoals": [
-      "State the governing relation for complex exponentiation",
-      "Identify the quantities in the use the exponential identity step",
-      "Carry out the use the exponential identity computation"
+      "Enunciar a relação que rege a exponenciação complexa",
+      "Identificar as grandezas na etapa de usar a identidade exponencial",
+      "Executar o cálculo da etapa de usar a identidade exponencial"
     ]
   }
 ]

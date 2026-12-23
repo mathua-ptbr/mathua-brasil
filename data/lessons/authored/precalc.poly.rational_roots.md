@@ -1,23 +1,23 @@
-# The rational-root theorem
+# O teorema das raízes racionais
 
-## Where the candidates come from
+## De onde vêm os candidatos
 
-If a polynomial with whole-number coefficients has a rational root, then in lowest terms that root has the form
+Se um polinômio com coeficientes inteiros tem uma raiz racional, então, na forma irredutível, essa raiz tem a forma
 
 \[
-\pm\frac{\text{a divisor of the constant term}}{\text{a divisor of the leading coefficient}}.
+\pm\frac{\text{um divisor do termo constante}}{\text{um divisor do coeficiente líder}}.
 \]
 
-Both the numerator and the denominator are constrained, which is what makes the list finite. A polynomial whose leading coefficient is 1 has only the divisors of its constant term to test.
+Tanto o numerador quanto o denominador estão restritos, e é isso que torna a lista finita. Um polinômio cujo coeficiente líder é 1 tem apenas os divisores do seu termo constante para testar.
 
-## Counting the candidates
+## Contando os candidatos
 
-The number of candidates is the number of divisors of the constant term times the number of divisors of the leading coefficient, and then doubled for the two signs.
+O número de candidatos é o número de divisores do termo constante vezes o número de divisores do coeficiente líder, e depois dobrado pelos dois sinais.
 
-For a leading coefficient of 2 and a constant term of 12 the divisor counts are 2 and 6, so there are \(2 \times 6 = 12\) candidates before the signs are added.
+Para um coeficiente líder 2 e um termo constante 12, as contagens de divisores são 2 e 6, então há \(2 \times 6 = 12\) candidatos antes de acrescentar os sinais.
 
-## What it is and is not
+## O que ele é e o que não é
 
-The theorem gives candidates, not roots: a candidate may fail, and a polynomial with no rational root still has a full list of candidates that all fail. It also says nothing about irrational or complex roots, so a cubic can have three real roots and no rational one.
+O teorema fornece candidatos, não raízes: um candidato pode falhar, e um polinômio sem raiz racional ainda tem uma lista completa de candidatos que todos falham. Ele também não diz nada sobre raízes irracionais ou complexas, então um polinômio cúbico pode ter três raízes reais e nenhuma racional.
 
-The practical use is to reduce an unbounded search to a short list, and then test that list by substitution, which is where the remainder theorem does the work.
+O uso prático é reduzir uma busca ilimitada a uma lista curta e, em seguida, testar essa lista por substituição, que é onde o teorema do resto faz o trabalho.

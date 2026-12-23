@@ -1,7 +1,7 @@
 [
   {
     "label": "Inductive set",
-    "section": "Inductive set",
+    "section": "Conjunto indutivo",
     "subgoals": [
       "Check 0 lands in A",
       "Close under x -> x+1",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Mathematical induction",
-    "section": "Mathematical induction",
+    "section": "Indução matemática",
     "subgoals": [
       "Anchor the base case at n = 0",
       "Assume the statement at n = k",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Applications: divisibility",
-    "section": "Applications: divisibility",
+    "section": "Aplicações: divisibilidade",
     "subgoals": [
       "Evaluate the base number directly",
       "Factor the k+1 expression to expose the hypothesis",

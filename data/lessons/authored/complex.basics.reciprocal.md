@@ -1,21 +1,21 @@
-# The reciprocal of a complex number
+# O inverso de um número complexo
 
-The reciprocal of \(z = a + bi\) is another complex number, found by multiplying above and below by the conjugate \(a - bi\). The denominator becomes \(a^2 + b^2\), which is a positive real number, and the result is real and imaginary parts over that denominator.
+O inverso de \(z = a + bi\) é outro número complexo, obtido multiplicando o numerador e o denominador pelo conjugado \(a - bi\). O denominador se torna \(a^2 + b^2\), que é um número real positivo, e o resultado tem parte real e parte imaginária sobre esse denominador.
 
-## Multiplying by the conjugate
+## Multiplicando pelo conjugado
 
-The move is \(\frac{1}{a+bi} = \frac{a-bi}{(a+bi)(a-bi)}\), and the denominator simplifies because \((a+bi)(a-bi) = a^2 + b^2\). That number is the squared modulus, \(|z|^2\), so the reciprocal is the conjugate divided by the squared modulus.
+O procedimento é \(\frac{1}{a+bi} = \frac{a-bi}{(a+bi)(a-bi)}\), e o denominador se simplifica porque \((a+bi)(a-bi) = a^2 + b^2\). Esse número é o módulo ao quadrado, \(|z|^2\), então o inverso é o conjugado dividido pelo módulo ao quadrado.
 
-For \(3 + 4i\): the conjugate is \(3 - 4i\) and the denominator is \(9 + 16 = 25\), so \(\frac{1}{3+4i} = \frac{3}{25} - \frac{4}{25}i\).
+Para \(3 + 4i\): o conjugado é \(3 - 4i\) e o denominador é \(9 + 16 = 25\), então \(\frac{1}{3+4i} = \frac{3}{25} - \frac{4}{25}i\).
 
-## The formula
+## A fórmula
 
-In one line, \(\frac{1}{a+bi} = \frac{a}{a^2+b^2} - \frac{b}{a^2+b^2}i\). The parts are the conjugate's parts divided by the squared modulus, and the sign of the imaginary part flips because the conjugate flips it.
+Em uma linha, \(\frac{1}{a+bi} = \frac{a}{a^2+b^2} - \frac{b}{a^2+b^2}i\). As partes são as partes do conjugado divididas pelo módulo ao quadrado, e o sinal da parte imaginária se inverte porque o conjugado o inverte.
 
-The formula never divides by zero: \(a^2 + b^2 = 0\) only when \(a = b = 0\), and that is the one complex number with no reciprocal.
+A fórmula nunca divide por zero: \(a^2 + b^2 = 0\) apenas quando \(a = b = 0\), e esse é o único número complexo que não tem inverso.
 
-## What the answer looks like
+## Como é a resposta
 
-The answer is a complex number, not a fraction standing for one, and it can be written with rational coefficients. The reciprocal of \(2 + i\) is \(\frac{2}{5} - \frac{1}{5}i\), and the reciprocal of \(1 + i\) is \(\frac{1}{2} - \frac{1}{2}i\).
+A resposta é um número complexo, não uma fração que o representa, e pode ser escrita com coeficientes racionais. O inverso de \(2 + i\) é \(\frac{2}{5} - \frac{1}{5}i\), e o inverso de \(1 + i\) é \(\frac{1}{2} - \frac{1}{2}i\).
 
-Decimals describe the same numbers, so \(0.12 - 0.16i\) is the reciprocal of \(3 + 4i\) as well. The check is multiplication: \((3+4i)(0.12 - 0.16i)\) should be 1.
+Os decimais descrevem os mesmos números, então \(0,12 - 0,16i\) também é o inverso de \(3 + 4i\). A verificação é a multiplicação: \((3+4i)(0,12 - 0,16i)\) deve ser 1.

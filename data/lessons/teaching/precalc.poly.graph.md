@@ -1,25 +1,25 @@
-# Sketching Polynomial Graphs
+# Esboçando gráficos de polinômios
 
-## End behavior
+## Comportamento no infinito
 
-The degree controls what happens far to the left and far to the right.
-An even degree sends both ends the same way.
-An odd degree sends the two ends in opposite directions.
+O grau controla o que acontece bem à esquerda e bem à direita.
+Um grau par leva as duas extremidades para o mesmo lado.
+Um grau ímpar leva as duas extremidades em direções opostas.
 
-The leading term dominates once |x| is large, so the other terms cannot change the eventual direction. That is why a sketch starts from the two ends and then fills in the middle.
+O termo dominante prevalece quando |x| é grande, então os outros termos não podem mudar a direção final. É por isso que um esboço começa pelas duas extremidades e depois preenche o meio.
 
-## Zeros and multiplicity
+## Zeros e multiplicidade
 
-A zero of odd multiplicity crosses the axis.
-A zero of even multiplicity touches the axis and turns back.
-The multiplicity also controls how flat the graph looks at that zero.
+Um zero de multiplicidade ímpar cruza o eixo.
+Um zero de multiplicidade par toca o eixo e volta.
+A multiplicidade também controla o quão achatado o gráfico parece nesse zero.
 
-At a zero of multiplicity one the graph passes straight through. At multiplicity two it turns, and at multiplicity three it passes through while flattening against the axis. These local shapes are the second thing to mark.
+Em um zero de multiplicidade um, o gráfico passa direto. Na multiplicidade dois, ele faz uma curva, e na multiplicidade três, ele passa enquanto se achata contra o eixo. Essas formas locais são a segunda coisa a marcar.
 
-## Turning points
+## Pontos de extremo
 
-A polynomial of degree n has at most n - 1 turning points.
-The graph can have fewer turning points than the maximum.
-Combine end behavior, zeros and turning points into one sketch.
+Um polinômio de grau n tem no máximo n - 1 pontos de extremo.
+O gráfico pode ter menos pontos de extremo do que o máximo.
+Combine comportamento no infinito, zeros e pontos de extremo em um único esboço.
 
-A degree n polynomial has at most n real zeros counted with multiplicity and at most n - 1 turning points. A sketch that respects those limits is consistent even when the exact heights are unknown.
+Um polinômio de grau n tem no máximo n zeros reais contados com multiplicidade e no máximo n - 1 pontos de extremo. Um esboço que respeita esses limites é consistente mesmo quando as alturas exatas são desconhecidas.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The logit",
-    "section": "The logit",
+    "label": "O logit",
+    "section": "O logit",
     "subgoals": [
-      "State the relation used in the logit",
-      "Identify the quantities in the the logit step",
-      "Carry out the the logit computation"
+      "Enunciar a relação usada no logit",
+      "Identificar as grandezas na etapa do logit",
+      "Realizar o cálculo do logit"
     ]
   },
   {
-    "label": "Inverting the logistic",
-    "section": "Inverting the logistic",
+    "label": "Inverter a logística",
+    "section": "Invertendo a logística",
     "subgoals": [
-      "State the relation used in inverting the logistic",
-      "Identify the quantities in the inverting the logistic step",
-      "Carry out the inverting the logistic computation"
+      "Enunciar a relação usada na inversão da logística",
+      "Identificar as grandezas na etapa de inversão da logística",
+      "Realizar o cálculo da inversão da logística"
     ]
   },
   {
-    "label": "The restricted range",
-    "section": "The restricted range",
+    "label": "O intervalo restrito",
+    "section": "O intervalo restrito",
     "subgoals": [
-      "State the relation used in the restricted range",
-      "Identify the quantities in the the restricted range step",
-      "Carry out the the restricted range computation"
+      "Enunciar a relação usada no intervalo restrito",
+      "Identificar as grandezas na etapa do intervalo restrito",
+      "Realizar o cálculo do intervalo restrito"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Inverse trigonometric functions
+# Funções trigonométricas inversas
 
-Inverse trigonometric functions return an angle for a given ratio. Each has a restricted range so that it is one-to-one.
+As funções trigonométricas inversas retornam um ângulo para uma dada razão. Cada uma tem um contradomínio restrito para que seja injetora.
 
-## Principal ranges
+## Contradomínios principais
 
-Arcsine returns angles from minus pi over two to pi over two, arccosine from zero to pi and arctangent from minus pi over two to pi over two.
+O arco-seno retorna ângulos de menos pi sobre dois a pi sobre dois, o arco-cosseno de zero a pi e o arco-tangente de menos pi sobre dois a pi sobre dois.
 
-## Composition
+## Composição
 
-The composition of a trigonometric function with its inverse returns the input only inside the principal range. Outside it, the result is the reference angle.
+A composição de uma função trigonométrica com sua inversa retorna o valor de entrada apenas dentro do contradomínio principal. Fora dele, o resultado é o ângulo de referência.
 
-## Solving equations
+## Resolução de equações
 
-An inverse function gives one solution. The periodic symmetry of the trigonometric function supplies the others.
+Uma função inversa fornece uma solução. A simetria periódica da função trigonométrica fornece as demais.
 
-To check your understanding, recall the range, apply the inverse and find the principal value.
+Para verificar seu entendimento, recorde o contradomínio, aplique a inversa e encontre o valor principal.
 
-The restricted range is what makes the inverse a function rather than a relation.
+O contradomínio restrito é o que faz da inversa uma função em vez de uma relação.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

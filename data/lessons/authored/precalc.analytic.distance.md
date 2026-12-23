@@ -1,25 +1,25 @@
-# Distance between two points
+# Distância entre dois pontos
 
-## The distance formula
+## A fórmula da distância
 
-The distance between two points is
+A distância entre dois pontos é
 
 \[
 d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}.
 \]
 
-The two differences are the legs of a right triangle whose hypotenuse joins the points, and the formula is the Pythagorean theorem applied to that triangle.
+As duas diferenças são os catetos de um triângulo retângulo cuja hipotenusa une os pontos, e a fórmula é o teorema de Pitágoras aplicado a esse triângulo.
 
-For \((1,2)\) and \((4,6)\) the differences are 3 and 4, so the distance is \(\sqrt{9 + 16} = 5\).
+Para \((1,2)\) e \((4,6)\) as diferenças são 3 e 4, então a distância é \(\sqrt{9 + 16} = 5\).
 
-## It is the Pythagorean theorem
+## É o teorema de Pitágoras
 
-Reading the formula as a theorem rather than as something to memorise is what makes it usable in three dimensions: adding a third squared difference gives the distance in space, and the same argument with one more leg applies.
+Ler a fórmula como um teorema, e não como algo a memorizar, é o que a torna utilizável em três dimensões: acrescentar uma terceira diferença ao quadrado dá a distância no espaço, e o mesmo argumento com mais um cateto se aplica.
 
-The order of subtraction does not matter, because each difference is squared, which is why the formula is symmetric in the two points.
+A ordem da subtração não importa, porque cada diferença é elevada ao quadrado, e é por isso que a fórmula é simétrica em relação aos dois pontos.
 
-## Midpoints and the same idea
+## Ponto médio e a mesma ideia
 
-The midpoint of a segment is the average of the endpoints, \(\left(\frac{x_1+x_2}{2}, \frac{y_1+y_2}{2}\right)\), which is the same "add the coordinates" idea as the distance formula's differences, applied by averaging instead of subtracting.
+O ponto médio de um segmento é a média dos extremos, \(\left(\frac{x_1+x_2}{2}, \frac{y_1+y_2}{2}\right)\), que é a mesma ideia de "somar as coordenadas" das diferenças da fórmula da distância, aplicada por meio de uma média em vez de uma subtração.
 
-Both are the plane's arithmetic: points are added and scaled coordinate by coordinate, and the distance formula is the length of a difference.
+Ambos são a aritmética do plano: os pontos são somados e multiplicados coordenada por coordenada, e a fórmula da distância é o comprimento de uma diferença.

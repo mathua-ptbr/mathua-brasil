@@ -1,21 +1,21 @@
-# Eisenstein integers
+# Inteiros de Eisenstein
 
-Eisenstein integers are a+bω with ω^3=1 and 1+ω+ω^2=0. Their norm is a^2-ab+b^2 and there are six units.
+Os inteiros de Eisenstein são a+bω com ω^3=1 e 1+ω+ω^2=0. Sua norma é a^2-ab+b^2 e há seis unidades.
 
-## The ring
+## O anel
 
-\(\omega=e^{2\pi i/3}\) satisfies \(\omega^{2}+\omega+1=0\), so the Eisenstein integers form a triangular lattice.
+\(\omega=e^{2\pi i/3}\) satisfaz \(\omega^{2}+\omega+1=0\), então os inteiros de Eisenstein formam uma rede triangular.
 
-## The norm
+## A norma
 
-The norm of \(a+b\omega\) is \(a^{2}-ab+b^{2}\), the squared distance to the origin in that lattice.
+A norma de \(a+b\omega\) é \(a^{2}-ab+b^{2}\), a distância ao quadrado até a origem nessa rede.
 
-## Units and primes
+## Unidades e primos
 
-The six units are \(\pm1,\pm\omega,\pm\omega^{2}\). The ring is Euclidean, so it has unique factorisation up to units.
+As seis unidades são \(\pm1,\pm\omega,\pm\omega^{2}\). O anel é euclidiano, então tem fatoração única a menos de unidades.
 
-To check your understanding, use the cube-root relation, compute the norm and count the units.
+Para verificar sua compreensão, use a relação da raiz cúbica, calcule a norma e conte as unidades.
 
-The Eisenstein integers repeat the Gaussian story on a triangular lattice.
+Os inteiros de Eisenstein repetem a história dos inteiros gaussianos em uma rede triangular.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

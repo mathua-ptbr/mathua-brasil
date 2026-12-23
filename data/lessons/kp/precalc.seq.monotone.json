@@ -1,29 +1,29 @@
 [
   {
-    "label": "Increasing and decreasing",
-    "section": "Increasing and decreasing",
+    "label": "Crescente e decrescente",
+    "section": "Crescente e decrescente",
     "subgoals": [
-      "Compare consecutive terms",
-      "Find the difference",
-      "Decide the direction"
+      "Comparar termos consecutivos",
+      "Encontrar a diferença",
+      "Decidir a direção"
     ]
   },
   {
-    "label": "Boundedness",
-    "section": "Boundedness",
+    "label": "Limitada",
+    "section": "Limitação",
     "subgoals": [
-      "Find an upper bound",
-      "Find a lower bound",
-      "Check the terms"
+      "Encontrar um limitante superior",
+      "Encontrar um limitante inferior",
+      "Verificar os termos"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Use monotonicity",
-      "Use boundedness",
-      "Name the limit"
+      "Usar a monotonicidade",
+      "Usar a limitação",
+      "Nomear o limite"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Amortisation
+# Amortização
 
-An amortised loan is repaid with equal payments whose present value equals the amount borrowed. Each payment covers the interest due and reduces the balance.
+Um empréstimo amortizado é pago com prestações iguais cujo valor presente é igual ao valor emprestado. Cada prestação cobre os juros devidos e reduz o saldo devedor.
 
-## The payment formula
+## A fórmula da prestação
 
-The payment is the loan amount times the periodic rate divided by one minus the growth factor raised to the negative number of periods.
+A prestação é o valor do empréstimo multiplicado pela taxa periódica dividido por um menos o fator de crescimento elevado ao número negativo de períodos.
 
-## Interest and principal
+## Juros e principal
 
-The interest part of a payment is the balance times the periodic rate. The remainder reduces the principal, so the split changes over the life of the loan.
+A parte de juros de uma prestação é o saldo devedor multiplicado pela taxa periódica. O restante reduz o principal, de modo que a divisão entre juros e principal muda ao longo da vida do empréstimo.
 
-## Remaining balance
+## Saldo devedor restante
 
-The balance after a payment is the previous balance times the growth factor minus the payment.
+O saldo após uma prestação é o saldo anterior multiplicado pelo fator de crescimento menos a prestação.
 
-To check your understanding, find the periodic rate, compute interest and apply the rate.
+Para verificar seu entendimento, encontre a taxa periódica, calcule os juros e aplique a taxa.
 
-A larger payment shortens the loan superlinearly, because it also reduces future interest.
+Uma prestação maior encurta o empréstimo de forma superlinear, porque também reduz os juros futuros.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

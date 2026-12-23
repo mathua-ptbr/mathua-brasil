@@ -1,21 +1,21 @@
-# The polygamma function
+# A função poligama
 
-The polygamma functions are derivatives of the digamma function, and their differences give harmonic numbers.
+As funções poligama são derivadas da função digama, e suas diferenças fornecem os números harmônicos.
 
-## Digamma
+## Digama
 
-\(\psi(z)=\Gamma'(z)/\Gamma(z)\), and \(\psi(1)=-\gamma\).
+\(\psi(z)=\Gamma'(z)/\Gamma(z)\), e \(\psi(1)=-\gamma\).
 
-## Harmonic numbers
+## Números harmônicos
 
-\(\psi(n+1)-\psi(1)=H_{n}\), the \(n\)-th harmonic number.
+\(\psi(n+1)-\psi(1)=H_{n}\), o \(n\)-ésimo número harmônico.
 
-## Poles
+## Polos
 
-Every polygamma function has a pole of order one at each nonpositive integer.
+Toda função poligama tem um polo de ordem um em cada inteiro não positivo.
 
-To check your understanding, differentiate the log gamma, take the difference and locate a pole.
+Para verificar seu entendimento, derive o logaritmo da gama, calcule a diferença e localize um polo.
 
-Polygamma functions differentiate the logarithm of gamma.
+As funções poligama derivam o logaritmo da gama.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

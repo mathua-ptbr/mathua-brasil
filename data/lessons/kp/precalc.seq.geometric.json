@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is a geometric sequence",
+    "label": "O que é uma progressão geométrica",
     "section": "O que é uma progressão geométrica",
     "subgoals": [
-      "Divide consecutive terms to read r",
-      "Compute a_n = 3*2^(n-1) term by term",
-      "Seed a1 = a and step a_n = a_(n-1)*r"
+      "Dividir termos consecutivos para obter r",
+      "Calcular a_n = 3*2^(n-1) termo a termo",
+      "Iniciar com a1 = a e passo a_n = a_(n-1)*r"
     ]
   },
   {
-    "label": "Sum of \\\\( n \\\\) terms of a geometric progression",
+    "label": "Soma de \\\\( n \\\\) termos de uma progressão geométrica",
     "section": "Soma dos \\( n \\) termos de uma progressão geométrica",
     "subgoals": [
-      "Plug n=5, r=2 into S_n = a1*(1-r^n)/(1-r)",
-      "Evaluate S_5 = 2*(1-32)/(-1) = 62",
-      "Split r = 1 off as the separate constant case"
+      "Substituir n=5, r=2 em S_n = a1*(1-r^n)/(1-r)",
+      "Calcular S_5 = 2*(1-32)/(-1) = 62",
+      "Separar r = 1 como o caso constante à parte"
     ]
   },
   {
-    "label": "Limit behavior of a geometric sequence",
+    "label": "Comportamento no limite de uma progressão geométrica",
     "section": "Comportamento no limite de uma progressão geométrica",
     "subgoals": [
-      "Send r > 1 terms to +infinity like 2*3^(n-1)",
-      "Shrink |r| < 1 terms toward 0",
-      "Flag r <= -1 as sign-alternating oscillation"
+      "Levar termos com r > 1 para +infinito, como 2*3^(n-1)",
+      "Fazer termos com |r| < 1 tenderem a 0",
+      "Indicar r <= -1 como oscilação com alternância de sinal"
     ]
   }
 ]

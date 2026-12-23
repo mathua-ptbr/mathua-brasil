@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Split dividend and divisor into a + bi",
-      "Multiply top and bottom by the conjugate w-bar",
-      "Simplify i^2 to -1 in the denominator"
+      "Separar o dividendo e o divisor na forma a + bi",
+      "Multiplicar o numerador e o denominador pelo conjugado \\bar{w}",
+      "Simplificar i^2 para -1 no denominador"
     ]
   },
   {
-    "label": "Sum and difference of complex numbers",
-    "section": "Sum and difference of complex numbers",
+    "label": "Soma e diferença de números complexos",
+    "section": "Soma e diferença de números complexos",
     "subgoals": [
-      "Add real parts and imaginary parts separately",
-      "Subtract component-wise for the difference",
-      "Group into real-plus-imaginary form"
+      "Somar as partes reais e as partes imaginárias separadamente",
+      "Subtrair componente a componente para obter a diferença",
+      "Agrupar na forma parte real mais parte imaginária"
     ]
   },
   {
-    "label": "Product of complex numbers",
-    "section": "Product of complex numbers",
+    "label": "Produto de números complexos",
+    "section": "Produto de números complexos",
     "subgoals": [
-      "Expand the product (a+bi)(c+di) first",
-      "Replace i^2 by -1 and collect terms",
-      "Divide the result by |w|^2 via the conjugate"
+      "Expandir primeiro o produto (a+bi)(c+di)",
+      "Substituir i^2 por -1 e reunir os termos",
+      "Dividir o resultado por |w|^2 usando o conjugado"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Terms from a formula",
-    "section": "Terms from a formula",
+    "label": "Termos a partir de uma fórmula",
+    "section": "Termos a partir de uma fórmula",
     "subgoals": [
-      "An explicit formula gives a term directly from its index.",
-      "Substitute n into the formula to get the nth term.",
-      "No earlier term is needed."
+      "Uma fórmula explícita fornece um termo diretamente a partir de seu índice.",
+      "Substitua n na fórmula para obter o n-ésimo termo.",
+      "Nenhum termo anterior é necessário."
     ]
   },
   {
-    "label": "Arithmetic and geometric cases",
-    "section": "Arithmetic and geometric cases",
+    "label": "Casos aritmético e geométrico",
+    "section": "Casos aritmético e geométrico",
     "subgoals": [
-      "An arithmetic sequence has a constant difference d.",
-      "A geometric sequence has a constant ratio r.",
-      "Both can be written as explicit formulas in n."
+      "Uma progressão aritmética tem diferença constante d.",
+      "Uma progressão geométrica tem razão constante r.",
+      "Ambas podem ser escritas como fórmulas explícitas em n."
     ]
   },
   {
-    "label": "Comparing with recursion",
-    "section": "Comparing with recursion",
+    "label": "Comparação com a recursão",
+    "section": "Comparação com a recursão",
     "subgoals": [
-      "A recursive rule needs one or more starting terms.",
-      "An explicit rule jumps straight to any term.",
-      "The two descriptions can define the same sequence."
+      "Uma regra recursiva precisa de um ou mais termos iniciais.",
+      "Uma regra explícita salta diretamente para qualquer termo.",
+      "As duas descrições podem definir a mesma sequência."
     ]
   }
 ]

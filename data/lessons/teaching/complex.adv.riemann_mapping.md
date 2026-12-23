@@ -1,26 +1,25 @@
-# The Riemann Mapping Theorem
+# O Teorema da Aplicação de Riemann
 
-## Conformal equivalence
+## Equivalência conforme
 
-Two domains are conformally equivalent when a one-to-one analytic map sends one onto the other with an analytic inverse. Conformal equivalence preserves angles, harmonic functions and the local structure of analytic functions. The unit disc is the model domain for the simply connected case.
+Dois domínios são conformemente equivalentes quando uma aplicação analítica bijetora leva um sobre o outro com inversa analítica. A equivalência conforme preserva ângulos, funções harmônicas e a estrutura local das funções analíticas. O disco unitário é o domínio modelo para o caso simplesmente conexo.
 
-The Riemann mapping theorem states that every simply connected proper domain in the complex plane is conformally equivalent to the open unit disc. Proper means not the whole plane. Simply connected means no holes, equivalently that every closed curve can be contracted to a point inside the domain.
+O teorema da aplicação de Riemann afirma que todo domínio próprio simplesmente conexo no plano complexo é conformemente equivalente ao disco unitário aberto. Próprio significa que não é o plano inteiro. Simplesmente conexo significa que não há buracos, ou seja, que toda curva fechada pode ser contraída a um ponto dentro do domínio.
 
-The theorem is an existence result. It does not usually give a formula for the map, and explicit maps are known only for special domains such as half-planes, strips and polygons. For polygons, the Schwarz-Christoffel formula provides the map in terms of an integral.
+O teorema é um resultado de existência. Ele geralmente não fornece uma fórmula para a aplicação, e aplicações explícitas são conhecidas apenas para domínios especiais, como semiplanos, faixas e polígonos. Para polígonos, a fórmula de Schwarz-Christoffel fornece a aplicação em termos de uma integral.
 
-## The mapping theorem
+## O teorema da aplicação
 
-The proof has two parts: a normal family argument shows that a suitable extremal map exists, and a boundary argument shows that its image cannot omit a point. The extremal map maximizes the derivative at a chosen interior point among maps into the disc that send that point to zero.
+A demonstração tem duas partes: um argumento de família normal mostra que existe uma aplicação extrema adequada, e um argumento de fronteira mostra que sua imagem não pode omitir um ponto. A aplicação extrema maximiza a derivada em um ponto interior escolhido, entre as aplicações no disco que levam esse ponto ao zero.
 
-Uniqueness follows from the Schwarz lemma. If two maps have the same normalization, their composition with the inverse of the other is an automorphism of the disc fixing the origin. Such an automorphism is a rotation, and the derivative normalization forces the rotation to be the identity.
+A unicidade decorre do lema de Schwarz. Se duas aplicações têm a mesma normalização, sua composição com a inversa da outra é um automorfismo do disco que fixa a origem. Tal automorfismo é uma rotação, e a normalização da derivada força a rotação a ser a identidade.
 
-The theorem fails without simple connectivity. An annulus is not conformally equivalent to the disc, because it has a hole and the fundamental group is infinite cyclic. The classification of annuli up to conformal equivalence is by a real modulus, which is a much finer invariant than topological type.
+O teorema falha sem a conexidade simples. Um anel não é conformemente equivalente ao disco, porque tem um buraco e o grupo fundamental é cíclico infinito. A classificação dos anéis a menos de equivalência conforme se dá por um módulo real, que é um invariante muito mais fino do que o tipo topológico.
 
-## Boundary behaviour
+## Comportamento na fronteira
 
-The interior map does not automatically extend nicely to the boundary. For domains bounded by Jordan curves, Caratheodory's theorem guarantees that the map extends to a homeomorphism of the closures. For more complicated boundaries, the extension can fail at a dense set of points.
+A aplicação no interior não se estende automaticamente de forma adequada à fronteira. Para domínios limitados por curvas de Jordan, o teorema de Carathéodory garante que a aplicação se estende a um homeomorfismo dos fechos. Para fronteiras mais complicadas, a extensão pode falhar em um conjunto denso de pontos.
 
-Boundary behaviour matters for applications because boundary values determine harmonic functions. If the map extends continuously, solving a boundary value problem on a complicated domain can be reduced to solving it on the disc and pulling back. This is the classical method for the Dirichlet problem on simply connected domains.
+O comportamento na fronteira importa para as aplicações porque os valores de fronteira determinam funções harmônicas. Se a aplicação se estende continuamente, resolver um problema de valor de fronteira em um domínio complicado pode ser reduzido a resolvê-lo no disco e trazê-lo de volta. Este é o método clássico para o problema de Dirichlet em domínios simplesmente conexos.
 
-The theorem is also a warning about invariants. Angles, harmonicity and analytic structure are preserved, but distances and areas are not. A conformal map can distort lengths dramatically near the boundary. Quantitative control of that distortion is the subject of distortion theorems and quasiconformal mapping.
-
+O teorema também é um alerta sobre invariantes. Ângulos, harmonicidade e estrutura analítica são preservados, mas distâncias e áreas não. Uma aplicação conforme pode distorcer comprimentos drasticamente perto da fronteira. O controle quantitativo dessa distorção é o objeto dos teoremas de distorção e da aplicação quasiconforme.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The converse of Cauchy",
-    "section": "The converse of Cauchy",
+    "label": "A recíproca de Cauchy",
+    "section": "A recíproca de Cauchy",
     "subgoals": [
-      "Morera's theorem is the converse of Cauchy's theorem. If a function is continuous on a domain and its integral",
-      "The triangle hypothesis is convenient because triangles are convex and the proof can use a primitive. Define a",
-      "Once a primitive exists, the original function is the derivative of an analytic function, hence analytic. This"
+      "O teorema de Morera é a recíproca do teorema de Cauchy. Se uma função é contínua em um domínio e sua integral",
+      "A hipótese sobre triângulos é conveniente porque triângulos são convexos e a demonstração pode usar uma primitiva. Defina uma",
+      "Uma vez que existe uma primitiva, a função original é a derivada de uma função analítica, logo analítica. Isso"
     ]
   },
   {
-    "label": "Triangles and analyticity",
-    "section": "Triangles and analyticity",
+    "label": "Triângulos e analiticidade",
+    "section": "Triângulos e analiticidade",
     "subgoals": [
-      "The theorem only needs the triangle condition, not the integral over every closed curve. On a convex domain, e",
-      "Continuity is essential. A function that is not continuous can have zero triangle integrals and still fail to ",
-      "Morera is often used to prove that a limit of analytic functions is analytic. If a sequence converges uniforml"
+      "O teorema precisa apenas da condição sobre triângulos, não da integral sobre toda curva fechada. Em um domínio convexo, e",
+      "A continuidade é essencial. Uma função que não é contínua pode ter integrais nulas sobre triângulos e ainda assim não ser",
+      "Morera é frequentemente usado para provar que o limite de funções analíticas é analítico. Se uma sequência converge uniformemente"
     ]
   },
   {
-    "label": "Using Morera",
-    "section": "Using Morera",
+    "label": "Usando Morera",
+    "section": "Usando Morera",
     "subgoals": [
-      "To apply Morera, verify continuity first, then show that the integral over every triangle vanishes. In practic",
-      "Morera also proves that a continuous function with continuous partial derivatives satisfying the Cauchy-Rieman",
-      "A typical exam question gives a piecewise definition and asks whether the function is analytic at a junction. "
+      "Para aplicar Morera, verifique primeiro a continuidade e, em seguida, mostre que a integral sobre todo triângulo se anula. Na prática",
+      "Morera também prova que uma função contínua com derivadas parciais contínuas que satisfazem as equações de Cauchy-Riemann",
+      "Uma questão típica de prova fornece uma definição por partes e pergunta se a função é analítica em uma junção."
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "State the factorisation",
-      "Check the degree",
-      "Count the factors"
+      "Enunciar a fatoração",
+      "Verificar o grau",
+      "Contar os fatores"
     ]
   },
   {
-    "label": "Counting roots",
-    "section": "Counting roots",
+    "label": "Contagem de raízes",
+    "section": "Contagem de raízes",
     "subgoals": [
-      "Count with multiplicity",
-      "Compare with the degree",
-      "Handle repetitions"
+      "Contar com multiplicidade",
+      "Comparar com o grau",
+      "Tratar as repetições"
     ]
   },
   {
-    "label": "Multiplicity",
-    "section": "Multiplicity",
+    "label": "Multiplicidade",
+    "section": "Multiplicidade",
     "subgoals": [
-      "Read a repeated factor",
-      "Add the repetitions",
-      "Recover the degree"
+      "Identificar um fator repetido",
+      "Somar as repetições",
+      "Recuperar o grau"
     ]
   }
 ]

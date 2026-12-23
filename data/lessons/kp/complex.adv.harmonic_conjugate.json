@@ -1,16 +1,16 @@
 [
   {
-    "label": "Find the conjugate",
-    "section": "Find the conjugate",
+    "label": "Encontrar o conjugado",
+    "section": "Encontrar o conjugado",
     "subgoals": [
-      "State the governing relation for harmonic conjugates",
-      "Identify the quantities in the find the conjugate step",
-      "Carry out the find the conjugate computation"
+      "Enunciar a relação que rege os conjugados harmônicos",
+      "Identificar as grandezas na etapa de encontrar o conjugado",
+      "Executar o cálculo de encontrar o conjugado"
     ],
     "visual": {
       "type": "complex.levels",
-      "title": "Two families of curves, always at right angles",
-      "caption": "Blue is Re f, teal is Im f. Cauchy-Riemann makes the families perpendicular wherever f' is not zero, and at a critical point neither has a tangent to be perpendicular to.",
+      "title": "Duas famílias de curvas, sempre em ângulos retos",
+      "caption": "Azul é Re f, verde-azulado é Im f. As equações de Cauchy-Riemann tornam as famílias perpendiculares onde f' não é zero, e em um ponto crítico nenhuma das duas tem tangente para ser perpendicular.",
       "params": {
         "fn": "square",
         "probe": [
@@ -21,33 +21,33 @@
         "showImag": true
       },
       "predict": {
-        "question": "Choose the conjugate map, which is not analytic. Do the two families still cross at a right angle?",
+        "question": "Escolha o mapa conjugado, que não é analítico. As duas famílias ainda se cruzam em ângulo reto?",
         "options": [
-          "Yes, orthogonality is visual only",
-          "No, the angles stop being right",
-          "Only on the axes"
+          "Sim, a ortogonalidade é apenas visual",
+          "Não, os ângulos deixam de ser retos",
+          "Somente nos eixos"
         ],
         "answer": 1,
-        "explain": "Orthogonality is a consequence of the Cauchy-Riemann equations, not of drawing two families of curves."
+        "explain": "A ortogonalidade é consequência das equações de Cauchy-Riemann, não do desenho de duas famílias de curvas."
       }
     }
   },
   {
-    "label": "Verify the Cauchy-Riemann equations",
-    "section": "Verify the Cauchy-Riemann equations",
+    "label": "Verificar as equações de Cauchy-Riemann",
+    "section": "Verificar as equações de Cauchy-Riemann",
     "subgoals": [
-      "State the governing relation for harmonic conjugates",
-      "Identify the quantities in the verify the cauchy-riemann equations step",
-      "Carry out the verify the cauchy-riemann equations computation"
+      "Enunciar a relação que rege os conjugados harmônicos",
+      "Identificar as grandezas na etapa de verificar as equações de Cauchy-Riemann",
+      "Executar o cálculo de verificar as equações de Cauchy-Riemann"
     ]
   },
   {
-    "label": "Check harmonicity",
-    "section": "Check harmonicity",
+    "label": "Verificar a harmonicidade",
+    "section": "Verificar a harmonicidade",
     "subgoals": [
-      "State the governing relation for harmonic conjugates",
-      "Identify the quantities in the check harmonicity step",
-      "Carry out the check harmonicity computation"
+      "Enunciar a relação que rege os conjugados harmônicos",
+      "Identificar as grandezas na etapa de verificar a harmonicidade",
+      "Executar o cálculo de verificar a harmonicidade"
     ]
   }
 ]

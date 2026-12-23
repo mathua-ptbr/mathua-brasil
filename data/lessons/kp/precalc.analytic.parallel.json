@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parallel test",
-    "section": "Parallel test",
+    "label": "Teste de paralelismo",
+    "section": "Teste de paralelismo",
     "subgoals": [
-      "Compare slopes",
-      "Allow vertical lines",
-      "Decide parallelism"
+      "Comparar os coeficientes angulares",
+      "Considerar retas verticais",
+      "Decidir se são paralelas"
     ]
   },
   {
-    "label": "Perpendicular test",
-    "section": "Perpendicular test",
+    "label": "Teste de perpendicularidade",
+    "section": "Teste de perpendicularidade",
     "subgoals": [
-      "Negate the slope",
-      "Take the reciprocal",
-      "Check the product"
+      "Inverter o sinal do coeficiente angular",
+      "Tomar o inverso (recíproco)",
+      "Verificar o produto"
     ]
   },
   {
-    "label": "Building a line",
-    "section": "Building a line",
+    "label": "Construir uma reta",
+    "section": "Construindo uma reta",
     "subgoals": [
-      "Choose the slope",
-      "Use point-slope form",
-      "Rearrange"
+      "Escolher o coeficiente angular",
+      "Usar a forma ponto-inclinação",
+      "Reorganizar"
     ]
   }
 ]

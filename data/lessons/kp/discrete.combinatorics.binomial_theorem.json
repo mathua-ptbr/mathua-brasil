@@ -1,7 +1,7 @@
 [
   {
     "label": "Binomial Theorem",
-    "section": "Binomial Theorem",
+    "section": "Teorema Binomial",
     "subgoals": [
       "Expand (a+b)^n into n+1 terms",
       "Pair a^{n-k} with b^k per term",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Statement",
-    "section": "Statement",
+    "section": "Enunciado",
     "subgoals": [
       "Read the exponent n off (a+b)^n",
       "Run k from 0 to n",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Binomial coefficient",
-    "section": "Binomial coefficient",
+    "section": "Coeficiente binomial",
     "subgoals": [
       "Compute n!/(k!(n-k)!) for each weight",
       "Read row n of Pascal's triangle",

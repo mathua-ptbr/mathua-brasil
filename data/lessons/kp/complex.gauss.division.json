@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rounding the quotient",
-    "section": "Rounding the quotient",
+    "label": "Arredondando o quociente",
+    "section": "Arredondando o quociente",
     "subgoals": [
-      "Round a real quotient",
-      "Round both coordinates",
-      "Recover the quotient"
+      "Arredondar um quociente real",
+      "Arredondar ambas as coordenadas",
+      "Recuperar o quociente"
     ]
   },
   {
-    "label": "The remainder bound",
-    "section": "The remainder bound",
+    "label": "A cota do resto",
+    "section": "A cota do resto",
     "subgoals": [
-      "Square the remainder",
-      "Compare with half the divisor norm",
-      "Check the bound"
+      "Elevar o resto ao quadrado",
+      "Comparar com metade da norma do divisor",
+      "Verificar a cota"
     ]
   },
   {
-    "label": "Euclidean algorithm",
-    "section": "Euclidean algorithm",
+    "label": "Algoritmo de Euclides",
+    "section": "Algoritmo de Euclides",
     "subgoals": [
-      "Take one Euclidean step",
-      "Check the norm decreases",
-      "Name the stopping case"
+      "Dar um passo euclidiano",
+      "Verificar que a norma diminui",
+      "Nomear o caso de parada"
     ]
   }
 ]

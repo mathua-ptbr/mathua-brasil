@@ -1,30 +1,30 @@
-# Contour Integration
+# Integração de Contorno
 
-**Contour integral:** The integral $\int_C f(z)\,dz$ follows a curve $C$ in the plane. For analytic $f$ on a simply connected domain every closed-loop integral is 0; otherwise the residue theorem converts it into $2\pi i$ times enclosed residues.
+**Integral de contorno:** A integral $\int_C f(z)\,dz$ percorre uma curva $C$ no plano. Para $f$ analítica em um domínio simplesmente conexo, toda integral em laço fechado é 0; caso contrário, o teorema dos resíduos a converte em $2\pi i$ vezes os resíduos envolvidos.
 
-## Worked: integral of one over z around the unit circle
+## Resolvido: integral de um sobre z ao redor da circunferência unitária
 
-Evaluate $\oint_{|z|=1} dz/z$ by parametrization $z=e^{it}$:
-1. Substitute: $dz=i e^{it}\,dt$, so $dz/z=i\,dt$.
-2. Integrate $t$ from 0 to $2\pi$: the integral is $2\pi i$.
-3. Match residues: one interior pole of residue 1 gives $2\pi i \cdot 1$.
+Calcule $\oint_{|z|=1} dz/z$ pela parametrização $z=e^{it}$:
+1. Substitua: $dz=i e^{it}\,dt$, logo $dz/z=i\,dt$.
+2. Integre $t$ de 0 a $2\pi$: a integral é $2\pi i$.
+3. Confira com os resíduos: um polo interior de resíduo 1 dá $2\pi i \cdot 1$.
 
-So the direct computation agrees with the residue theorem; deforming the loop without crossing the pole keeps the same value.
+Assim, o cálculo direto concorda com o teorema dos resíduos; deformar o laço sem cruzar o polo mantém o mesmo valor.
 
-## Worked: integral of one over z squared is zero
+## Resolvido: integral de um sobre z ao quadrado é zero
 
-Evaluate $\oint_{|z|=1} dz/z^2$ the same way:
-1. Substitute: $dz/z^2=i e^{-it}\,dt$.
-2. Integrate $t$ from 0 to $2\pi$: $e^{-it}$ averages to 0.
-3. Match residues: $a_{-1}=0$ at the double pole, so the theorem gives 0.
+Calcule $\oint_{|z|=1} dz/z^2$ do mesmo modo:
+1. Substitua: $dz/z^2=i e^{-it}\,dt$.
+2. Integre $t$ de 0 a $2\pi$: $e^{-it}$ tem média 0.
+3. Confira com os resíduos: $a_{-1}=0$ no polo duplo, então o teorema dá 0.
 
-So not every singularity contributes: $1/z^2$ has antiderivative $-1/z$ away from 0, and closed loops of derivatives integrate to 0.
+Assim, nem toda singularidade contribui: $1/z^2$ tem primitiva $-1/z$ fora de 0, e laços fechados de derivadas integram a 0.
 
-## Worked: ML bound for z squared on the unit circle
+## Resolvido: cota ML para z ao quadrado na circunferência unitária
 
-Bound $\oint_{|z|=1} z^2\,dz$ without computing it:
-1. Take the supremum: $|z^2|=1$ on $|z|=1$, so $M=1$.
-2. Measure the loop: the unit circle has length $L=2\pi$.
-3. Multiply: the integral is at most $M \cdot L=2\pi$ in modulus (it is exactly 0).
+Limite $\oint_{|z|=1} z^2\,dz$ sem calculá-la:
+1. Tome o supremo: $|z^2|=1$ em $|z|=1$, logo $M=1$.
+2. Meça o laço: a circunferência unitária tem comprimento $L=2\pi$.
+3. Multiplique: a integral é, em módulo, no máximo $M \cdot L=2\pi$ (ela é exatamente 0).
 
-So the ML estimate $|\oint_C f| \le M \cdot L$ gives a quick ceiling: supremum of $|f|$ times the length of the path.
+Assim, a estimativa ML $|\oint_C f| \le M \cdot L$ dá um teto rápido: o supremo de $|f|$ vezes o comprimento do caminho.

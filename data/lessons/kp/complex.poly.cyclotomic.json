@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "List the primitive roots",
-      "Form the product",
-      "Check the degree"
+      "Listar as raízes primitivas",
+      "Formar o produto",
+      "Verificar o grau"
     ]
   },
   {
-    "label": "Degree",
-    "section": "Degree",
+    "label": "Grau",
+    "section": "Grau",
     "subgoals": [
-      "Compute the totient",
-      "Count coprime residues",
-      "Read the degree"
+      "Calcular o totiente",
+      "Contar os resíduos coprimos",
+      "Ler o grau"
     ]
   },
   {
-    "label": "Prime case",
-    "section": "Prime case",
+    "label": "Caso primo",
+    "section": "Caso primo",
     "subgoals": [
-      "Write the prime polynomial",
-      "Read the degree",
-      "Check the coefficients"
+      "Escrever o polinômio primo",
+      "Ler o grau",
+      "Verificar os coeficientes"
     ]
   }
 ]

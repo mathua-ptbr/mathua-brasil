@@ -1,17 +1,17 @@
-# Resultant Vectors
+# Vetores Resultantes
 
-**Resultant:** The single vector that has the same effect as two or more vectors added together. For perpendicular components $a$ and $b$, its magnitude is $\sqrt{a^2 + b^2}$ and its direction is $\arctan(b/a)$ from the horizontal.
+**Resultante:** O vetor único que tem o mesmo efeito que dois ou mais vetores somados. Para componentes perpendiculares $a$ e $b$, seu módulo é $\sqrt{a^2 + b^2}$ e sua direção é $\arctan(b/a)$ em relação à horizontal.
 
-## Adding perpendicular components
+## Somando componentes perpendiculares
 
-Perpendicular components do not interfere: the horizontal part of the resultant is the sum of the horizontal parts, and the vertical part is the sum of the vertical parts. Pythagoras then gives the magnitude, and the inverse tangent gives the angle.
+Componentes perpendiculares não interferem entre si: a parte horizontal da resultante é a soma das partes horizontais, e a parte vertical é a soma das partes verticais. Pitágoras então fornece o módulo, e a tangente inversa fornece o ângulo.
 
-## Worked: the 3-4-5 resultant
+## Resolvido: a resultante 3-4-5
 
-1. A vector has perpendicular components 3 and 4.
-2. The magnitude is $\sqrt{9 + 16} = 5$.
-3. The direction is $\arctan(4/3) \approx 53.1^\circ$ above the horizontal.
+1. Um vetor tem componentes perpendiculares 3 e 4.
+2. O módulo é $\sqrt{9 + 16} = 5$.
+3. A direção é $\arctan(4/3) \approx 53,1^\circ$ acima da horizontal.
 
-## Components in general
+## Componentes em geral
 
-For vectors at arbitrary angles, resolve each into horizontal and vertical components first, add the components separately, then recompute magnitude and direction. The same procedure handles forces, velocities and displacements. The resultant is zero exactly when the component sums are both zero, which is the condition for equilibrium.
+Para vetores em ângulos arbitrários, decomponha cada um em componentes horizontal e vertical primeiro, some as componentes separadamente e depois recalcule o módulo e a direção. O mesmo procedimento serve para forças, velocidades e deslocamentos. A resultante é nula exatamente quando as somas das componentes são ambas zero, o que é a condição de equilíbrio.

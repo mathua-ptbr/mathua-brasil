@@ -1,29 +1,29 @@
 [
   {
-    "label": "Branch points",
-    "section": "Branch points",
+    "label": "Pontos de ramificação",
+    "section": "Pontos de ramificação",
     "subgoals": [
-      "Locate a branch point",
-      "Loop around it",
-      "Check the change"
+      "Localizar um ponto de ramificação",
+      "Dar uma volta ao redor dele",
+      "Verificar a variação"
     ]
   },
   {
-    "label": "Cuts",
-    "section": "Cuts",
+    "label": "Cortes",
+    "section": "Cortes",
     "subgoals": [
-      "Join the branch points",
-      "Remove the cut",
-      "Check simple connectivity"
+      "Unir os pontos de ramificação",
+      "Remover o corte",
+      "Verificar a conexidade simples"
     ]
   },
   {
-    "label": "Principal branch",
-    "section": "Principal branch",
+    "label": "Ramo principal",
+    "section": "Ramo principal",
     "subgoals": [
-      "Fix the argument range",
-      "Choose the branch",
-      "Evaluate the function"
+      "Fixar o intervalo do argumento",
+      "Escolher o ramo",
+      "Calcular o valor da função"
     ]
   }
 ]

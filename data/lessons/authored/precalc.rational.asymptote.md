@@ -1,19 +1,19 @@
-# Asymptotes of a rational function
+# Assíntotas de uma função racional
 
-## Vertical asymptotes
+## Assíntotas verticais
 
-A rational function has a vertical asymptote where its denominator vanishes and its numerator does not. Solving the denominator for zero gives the location, and the graph rises or falls without bound on each side of it.
+Uma função racional tem uma assíntota vertical onde seu denominador se anula e seu numerador não. Resolver o denominador igual a zero dá a localização, e o gráfico sobe ou desce sem limite em cada lado dela.
 
-For \(f(x) = (3x + 1)/(2x - 8)\) the denominator vanishes at \(x = 4\), so that is the vertical asymptote. If the numerator vanished there too, the common factor would cancel and the graph would have a hole instead of an asymptote.
+Para \(f(x) = (3x + 1)/(2x - 8)\) o denominador se anula em \(x = 4\), então essa é a assíntota vertical. Se o numerador também se anulasse ali, o fator comum se cancelaria e o gráfico teria um furo em vez de uma assíntota.
 
-## Horizontal asymptotes
+## Assíntotas horizontais
 
-The end behaviour is decided by the degrees. A denominator of higher degree gives the horizontal asymptote \(y = 0\); equal degrees give the ratio of the leading coefficients; a numerator of higher degree gives no horizontal asymptote, though there may be an oblique one.
+O comportamento no infinito é decidido pelos graus. Um denominador de grau maior dá a assíntota horizontal \(y = 0\); graus iguais dão a razão dos coeficientes principais; um numerador de grau maior não dá assíntota horizontal, embora possa haver uma oblíqua.
 
-For \((2x^2 + 5)/(4x^2 - 1)\) the degrees are equal, so the horizontal asymptote is \(y = 2/4 = 1/2\).
+Para \((2x^2 + 5)/(4x^2 - 1)\) os graus são iguais, então a assíntota horizontal é \(y = 2/4 = 1/2\).
 
-## Sketching
+## Esboço
 
-The two kinds of asymptote, the intercepts, and the sign of the function between the vertical asymptotes are enough to sketch the shape without plotting many points. The signs are what say which way each branch leaves.
+Os dois tipos de assíntota, as interseções com os eixos e o sinal da função entre as assíntotas verticais são suficientes para esboçar a forma sem marcar muitos pontos. Os sinais é que dizem para que lado cada ramo sai.
 
-A graph that crosses its horizontal asymptote is possible and common, because the asymptote describes the end behaviour only, not a barrier the curve cannot cross.
+Um gráfico que cruza sua assíntota horizontal é possível e comum, porque a assíntota descreve apenas o comportamento no infinito, não uma barreira que a curva não pode cruzar.

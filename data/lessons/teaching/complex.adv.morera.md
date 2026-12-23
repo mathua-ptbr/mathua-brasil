@@ -1,26 +1,25 @@
-# Morera's Theorem
+# Teorema de Morera
 
-## The converse of Cauchy
+## A recíproca de Cauchy
 
-Morera's theorem is the converse of Cauchy's theorem. If a function is continuous on a domain and its integral over every triangle inside the domain is zero, then the function is analytic. Cauchy's theorem says analytic functions have this property; Morera says the property characterizes them.
+O teorema de Morera é a recíproca do teorema de Cauchy. Se uma função é contínua em um domínio e sua integral sobre todo triângulo contido no domínio é zero, então a função é analítica. O teorema de Cauchy diz que funções analíticas têm essa propriedade; Morera diz que a propriedade as caracteriza.
 
-The triangle hypothesis is convenient because triangles are convex and the proof can use a primitive. Define a primitive by integrating from a fixed base point along a path. The triangle condition makes the integral path-independent, and the resulting primitive has derivative equal to the original function.
+A hipótese sobre os triângulos é conveniente porque triângulos são convexos e a demonstração pode usar uma primitiva. Defina uma primitiva integrando a partir de um ponto base fixo ao longo de um caminho. A condição sobre os triângulos torna a integral independente do caminho, e a primitiva resultante tem derivada igual à função original.
 
-Once a primitive exists, the original function is the derivative of an analytic function, hence analytic. This argument also shows that Morera's theorem implies the existence of primitives on simply connected domains. The triangle condition is a local substitute for simple connectivity.
+Uma vez que existe uma primitiva, a função original é a derivada de uma função analítica, logo é analítica. Esse argumento também mostra que o teorema de Morera implica a existência de primitivas em domínios simplesmente conexos. A condição sobre os triângulos é um substituto local para a conexidade simples.
 
-## Triangles and analyticity
+## Triângulos e analiticidade
 
-The theorem only needs the triangle condition, not the integral over every closed curve. On a convex domain, every closed polygonal curve can be decomposed into triangles, so the triangle condition extends to all closed curves. This is why triangles are the right building blocks.
+O teorema precisa apenas da condição sobre os triângulos, não da integral sobre toda curva fechada. Em um domínio convexo, toda curva poligonal fechada pode ser decomposta em triângulos, de modo que a condição sobre os triângulos se estende a todas as curvas fechadas. É por isso que os triângulos são os blocos de construção adequados.
 
-Continuity is essential. A function that is not continuous can have zero triangle integrals and still fail to be analytic. The proof uses continuity to compare the primitive with a difference quotient, and without it the limiting argument breaks down.
+A continuidade é essencial. Uma função que não é contínua pode ter integrais nulas sobre triângulos e ainda assim não ser analítica. A demonstração usa a continuidade para comparar a primitiva com um quociente de diferenças, e sem ela o argumento de limite se desfaz.
 
-Morera is often used to prove that a limit of analytic functions is analytic. If a sequence converges uniformly on compact sets, the limit is continuous, and its triangle integrals are limits of the integrals of the approximants. Each approximant has zero triangle integral by Cauchy's theorem, so the limit does too.
+Morera é frequentemente usado para provar que o limite de funções analíticas é analítico. Se uma sequência converge uniformemente sobre conjuntos compactos, o limite é contínuo, e suas integrais sobre triângulos são limites das integrais das aproximantes. Cada aproximante tem integral nula sobre triângulos pelo teorema de Cauchy, logo o limite também tem.
 
-## Using Morera
+## Usando Morera
 
-To apply Morera, verify continuity first, then show that the integral over every triangle vanishes. In practice, one shows that the function is a uniform limit of analytic functions, or that it has a primitive. Both routes are common in convergence theorems and in constructions of analytic functions by series.
+Para aplicar Morera, verifique primeiro a continuidade e, em seguida, mostre que a integral sobre todo triângulo se anula. Na prática, mostra-se que a função é um limite uniforme de funções analíticas, ou que ela tem uma primitiva. Ambos os caminhos são comuns em teoremas de convergência e em construções de funções analíticas por séries.
 
-Morera also proves that a continuous function with continuous partial derivatives satisfying the Cauchy-Riemann equations is analytic. The triangle integral can be converted into a boundary integral, and the Cauchy-Riemann equations make the integrand exact, so the integral vanishes.
+Morera também prova que uma função contínua com derivadas parciais contínuas que satisfazem as equações de Cauchy-Riemann é analítica. A integral sobre o triângulo pode ser convertida em uma integral de contorno, e as equações de Cauchy-Riemann tornam o integrando exato, de modo que a integral se anula.
 
-A typical exam question gives a piecewise definition and asks whether the function is analytic at a junction. Morera can establish analyticity on each piece, but continuity and the matching of derivatives at the junction require separate checks. The theorem does not replace those checks.
-
+Uma questão típica de prova fornece uma definição por partes e pergunta se a função é analítica em uma junção. Morera pode estabelecer a analiticidade em cada parte, mas a continuidade e a coincidência das derivadas na junção exigem verificações separadas. O teorema não substitui essas verificações.

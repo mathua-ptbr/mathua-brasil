@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to Conic Sections",
+    "label": "Introdução às cônicas",
     "section": "Introdução às cônicas",
     "subgoals": [
-      "Write the conic in the general quadratic f(x,y) = 0 form",
-      "Check the discriminant is zero and the curve is not a pair of parallel lines",
-      "Sort the cone cut into circle, parabola, ellipse, or hyperbola"
+      "Escrever a cônica na forma quadrática geral f(x,y) = 0",
+      "Verificar que o discriminante é zero e que a curva não é um par de retas paralelas",
+      "Classificar o corte do cone em circunferência, parábola, elipse ou hipérbole"
     ]
   },
   {
-    "label": "Each coefficient carries specific geometric information about the conic.",
+    "label": "Cada coeficiente carrega informações geométricas específicas sobre a cônica.",
     "section": "Cada coeficiente carrega informações geométricas específicas sobre a cônica.",
     "subgoals": [
-      "Read curvature and shape off a11 and a22",
-      "Zero out a12 to align the conic with the axes",
-      "Shift position with a13, a23, and a33"
+      "Ler a curvatura e a forma a partir de a11 e a22",
+      "Zerar a12 para alinhar a cônica com os eixos",
+      "Deslocar a posição com a13, a23 e a33"
     ]
   },
   {
-    "label": "Degenerate conic",
+    "label": "Cônica degenerada",
     "section": "Cônica degenerada",
     "subgoals": [
-      "Factor f(x,y) into (ax+by+c)(a'x+b'y+c')",
-      "Split the degenerate case into lines, one line, or empty set",
-      "Test factorability over C before calling it degenerate"
+      "Fatorar f(x,y) em (ax+by+c)(a'x+b'y+c')",
+      "Dividir o caso degenerado em retas, uma reta ou conjunto vazio",
+      "Testar a fatorabilidade sobre C antes de chamá-la de degenerada"
     ]
   }
 ]

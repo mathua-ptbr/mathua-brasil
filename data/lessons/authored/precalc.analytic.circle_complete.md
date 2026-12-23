@@ -1,21 +1,21 @@
-# Completing the square for circles
+# Completar quadrados para circunferências
 
-A circle written in general form reveals its centre and radius after completing the square in both variables. The process turns a quadratic expression into a squared binomial plus a constant.
+Uma circunferência escrita na forma geral revela seu centro e seu raio após completar os quadrados em ambas as variáveis. O processo transforma uma expressão quadrática em um binômio ao quadrado mais uma constante.
 
-## Completing the square
+## Completar quadrados
 
-Group the x terms and the y terms, add and subtract the square of half each linear coefficient, then collect the constants.
+Agrupe os termos em x e os termos em y, some e subtraia o quadrado da metade de cada coeficiente linear e, em seguida, reúna as constantes.
 
-## Reading the centre
+## Lendo o centro
 
-The completed form shows the centre as the numbers subtracted from x and y, with signs reversed from the parentheses.
+A forma completada mostra o centro como os números subtraídos de x e de y, com os sinais invertidos em relação aos parênteses.
 
-## The radius
+## O raio
 
-The constant on the right is the square of the radius, so the radius is its positive square root. A negative constant means no real circle.
+A constante do lado direito é o quadrado do raio, então o raio é sua raiz quadrada positiva. Uma constante negativa significa que não há circunferência real.
 
-To check your understanding, group the terms, read the shifts and isolate the constant.
+Para verificar sua compreensão, agrupe os termos, leia os deslocamentos e isole a constante.
 
-A circle needs equal coefficients on x squared and y squared before completing the square.
+Uma circunferência precisa de coeficientes iguais em x ao quadrado e em y ao quadrado antes de completar os quadrados.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

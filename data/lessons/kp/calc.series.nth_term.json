@@ -1,7 +1,7 @@
 [
   {
     "label": "Necessary condition",
-    "section": "Necessary condition for convergence",
+    "section": "Condição necessária para a convergência",
     "subgoals": [
       "State a(n) → 0 is required",
       "Reject n/(n+1) via limit 1",
@@ -10,7 +10,7 @@
   },
   {
     "label": "What series are",
-    "section": "What is a series",
+    "section": "O que é uma série",
     "subgoals": [
       "Define series via partial sums",
       "Separate terms from sums",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Harmonic warning",
-    "section": "Nature of a series",
+    "section": "Natureza de uma série",
     "subgoals": [
       "Show 1/n → 0 yet diverges",
       "Use harmonic as counterexample",

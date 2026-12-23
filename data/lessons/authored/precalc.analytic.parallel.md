@@ -1,21 +1,21 @@
-# Line parallelism and perpendicularity
+# Paralelismo e perpendicularidade de retas
 
-Parallel lines never meet and share a slope. Perpendicular lines meet at a right angle and have slopes whose product is minus one.
+Retas paralelas nunca se encontram e têm o mesmo coeficiente angular. Retas perpendiculares se encontram em um ângulo reto e têm coeficientes angulares cujo produto é menos um.
 
-## Parallel test
+## Teste de paralelismo
 
-Two non-vertical lines are parallel exactly when their slopes are equal. Vertical lines are parallel to each other.
+Duas retas não verticais são paralelas exatamente quando seus coeficientes angulares são iguais. Retas verticais são paralelas entre si.
 
-## Perpendicular test
+## Teste de perpendicularidade
 
-A line with slope m is perpendicular to every line with slope minus one over m. A horizontal line is perpendicular to every vertical line.
+Uma reta com coeficiente angular m é perpendicular a toda reta com coeficiente angular menos um sobre m. Uma reta horizontal é perpendicular a toda reta vertical.
 
-## Building a line
+## Construindo uma reta
 
-Use the required slope through a given point in point-slope form, then rearrange if standard form is wanted.
+Use o coeficiente angular necessário passando por um ponto dado na forma ponto-inclinação e, em seguida, reorganize se a forma geral for desejada.
 
-To check your understanding, compare slopes, negate the slope and choose the slope.
+Para verificar sua compreensão, compare coeficientes angulares, troque o sinal do coeficiente angular e escolha o coeficiente angular.
 
-Perpendicularity is a negative reciprocal, not a negative slope.
+A perpendicularidade é um inverso com sinal trocado, não um coeficiente angular negativo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

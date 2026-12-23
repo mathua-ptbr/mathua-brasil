@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: z squared obeys the bound strictly",
-    "section": "Worked: z squared obeys the bound strictly",
+    "label": "Resolvido: z ao quadrado satisfaz a cota estritamente",
+    "section": "Resolvido: z ao quadrado obedece à cota estritamente",
     "subgoals": [
-      "Check the hypotheses on the unit disk",
-      "Compare |z|^2 against |z|",
-      "Check the derivative bound at 0"
+      "Verificar as hipóteses no disco unitário",
+      "Comparar |z|^2 com |z|",
+      "Verificar a cota da derivada em 0"
     ]
   },
   {
-    "label": "Worked: rotations attain the bound",
-    "section": "Worked: rotations attain the bound",
+    "label": "Resolvido: rotações atingem a cota",
+    "section": "Resolvido: rotações atingem a cota",
     "subgoals": [
-      "Check the hypotheses for e^{i theta} z",
-      "Compare |f(z)| against |z| exactly",
-      "Check the derivative hits modulus 1"
+      "Verificar as hipóteses para e^{i theta} z",
+      "Comparar |f(z)| com |z| exatamente",
+      "Verificar que a derivada atinge módulo 1"
     ]
   },
   {
-    "label": "Worked: bounding a shifted map via Schwarz-Pick",
-    "section": "Worked: bounding a shifted map via Schwarz-Pick",
+    "label": "Resolvido: limitar uma aplicação deslocada via Schwarz-Pick",
+    "section": "Resolvido: limitando uma aplicação deslocada via Schwarz-Pick",
     "subgoals": [
-      "Identify the automorphism sending 1/2 to 0",
-      "Apply the invariant form at 0 and 1/2",
-      "Verify the bound is saturated"
+      "Identificar o automorfismo que leva 1/2 em 0",
+      "Aplicar a forma invariante em 0 e 1/2",
+      "Verificar que a cota é saturada"
     ]
   }
 ]

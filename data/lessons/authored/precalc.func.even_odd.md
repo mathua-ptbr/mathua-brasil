@@ -1,21 +1,21 @@
-# Parity of functions
+# Paridade de funções
 
-An even function satisfies f(-x) = f(x) and an odd function satisfies f(-x) = -f(x). The first graph is symmetric about the y-axis and the second about the origin.
+Uma função par satisfaz f(-x) = f(x) e uma função ímpar satisfaz f(-x) = -f(x). O primeiro gráfico é simétrico em relação ao eixo y e o segundo em relação à origem.
 
-## Testing a rule
+## Testando uma lei de formação
 
-Substitute -x for x and simplify. If the result equals the original rule the function is even; if it is the negative of the original rule it is odd.
+Substitua -x no lugar de x e simplifique. Se o resultado for igual à lei original, a função é par; se for o oposto da lei original, ela é ímpar.
 
-## Powers
+## Potências
 
-A single power x^n is even when n is even and odd when n is odd. A sum of powers is even or odd only when every term has the same parity.
+Uma potência isolada x^n é par quando n é par e ímpar quando n é ímpar. Uma soma de potências é par ou ímpar somente quando todos os termos têm a mesma paridade.
 
-## Symmetry
+## Simetria
 
-Even and odd are symmetry statements, so a graph can be tested by reflecting it across the y-axis or rotating it by a half turn about the origin.
+Par e ímpar são afirmações de simetria, então um gráfico pode ser testado refletindo-o em relação ao eixo y ou girando-o meia volta em torno da origem.
 
-To check your understanding, substitute -x, check the exponent and reflect across the y-axis.
+Para verificar seu entendimento, substitua -x, confira o expoente e reflita em relação ao eixo y.
 
-Most functions are neither even nor odd, and a sum of mixed parities is one of them.
+A maioria das funções não é par nem ímpar, e uma soma de paridades mistas é uma delas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

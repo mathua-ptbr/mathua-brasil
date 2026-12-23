@@ -1,21 +1,21 @@
-# Changing the logarithm base
+# Mudança de base do logaritmo
 
-A logarithm in one base can be rewritten in another base by dividing two logarithms of the same new base. This makes any logarithm computable from natural or common logarithms.
+Um logaritmo em uma base pode ser reescrito em outra base dividindo dois logaritmos da mesma nova base. Isso torna qualquer logaritmo calculável a partir de logaritmos naturais ou decimais.
 
-## The formula
+## A fórmula
 
-The logarithm of x in base b equals the logarithm of x in base c divided by the logarithm of b in base c.
+O logaritmo de x na base b é igual ao logaritmo de x na base c dividido pelo logaritmo de b na base c.
 
-## Choosing a base
+## Escolhendo uma base
 
-Base ten suits hand calculation and base e suits calculus, so the choice is a convenience rather than a mathematical difference.
+A base dez é adequada para o cálculo manual e a base e é adequada para o cálculo diferencial e integral, de modo que a escolha é uma conveniência, e não uma diferença matemática.
 
-## Check by exponentiating
+## Verificação por exponenciação
 
-Raising the base to the computed value recovers the argument, which verifies the conversion.
+Elevar a base ao valor calculado recupera o logaritmando, o que verifica a conversão.
 
-To check your understanding, write the quotient, pick ten for arithmetic and raise the base.
+Para verificar sua compreensão, escreva o quociente, escolha dez para a aritmética e eleve a base.
 
-The base of the answer becomes the argument of the denominator.
+A base da resposta torna-se o logaritmando do denominador.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, e não uma aproximação.

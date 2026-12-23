@@ -1,29 +1,29 @@
 [
   {
-    "label": "Polar form of a conic",
-    "section": "Polar form of a conic",
+    "label": "Forma polar de uma cônica",
+    "section": "Forma polar de uma cônica",
     "subgoals": [
-      "State the relation used in polar form of a conic",
-      "Identify the quantities in the polar form of a conic step",
-      "Carry out the polar form of a conic computation"
+      "Enunciar a relação usada na forma polar de uma cônica",
+      "Identificar as quantidades na etapa da forma polar de uma cônica",
+      "Realizar o cálculo da forma polar de uma cônica"
     ]
   },
   {
-    "label": "Eccentricity and directrix",
-    "section": "Eccentricity and directrix",
+    "label": "Excentricidade e diretriz",
+    "section": "Excentricidade e diretriz",
     "subgoals": [
-      "State the relation used in eccentricity and directrix",
-      "Identify the quantities in the eccentricity and directrix step",
-      "Carry out the eccentricity and directrix computation"
+      "Enunciar a relação usada na excentricidade e diretriz",
+      "Identificar as quantidades na etapa da excentricidade e diretriz",
+      "Realizar o cálculo da excentricidade e diretriz"
     ]
   },
   {
-    "label": "Reading the denominator",
-    "section": "Reading the denominator",
+    "label": "Leitura do denominador",
+    "section": "Lendo o denominador",
     "subgoals": [
-      "State the relation used in reading the denominator",
-      "Identify the quantities in the reading the denominator step",
-      "Carry out the reading the denominator computation"
+      "Enunciar a relação usada na leitura do denominador",
+      "Identificar as quantidades na etapa da leitura do denominador",
+      "Realizar o cálculo da leitura do denominador"
     ]
   }
 ]

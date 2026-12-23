@@ -1,29 +1,29 @@
 [
   {
-    "label": "Future value",
-    "section": "Future value",
+    "label": "Valor futuro",
+    "section": "Valor futuro",
     "subgoals": [
-      "Accumulate each payment",
-      "Sum the factors",
-      "Multiply by the payment"
+      "Acumular cada pagamento",
+      "Somar os fatores",
+      "Multiplicar pelo pagamento"
     ]
   },
   {
-    "label": "The sum",
-    "section": "The sum",
+    "label": "A soma",
+    "section": "A soma",
     "subgoals": [
-      "Use the geometric sum",
-      "Substitute the ratio",
-      "Simplify"
+      "Usar a soma geométrica",
+      "Substituir a razão",
+      "Simplificar"
     ]
   },
   {
-    "label": "Present value",
-    "section": "Present value",
+    "label": "Valor presente",
+    "section": "Valor presente",
     "subgoals": [
-      "Discount each payment",
-      "Sum the factors",
-      "Compare with future value"
+      "Descontar cada pagamento",
+      "Somar os fatores",
+      "Comparar com o valor futuro"
     ]
   }
 ]

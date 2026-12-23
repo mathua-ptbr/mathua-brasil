@@ -1,29 +1,29 @@
 [
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Evaluate H at a negative input, at zero, and at a positive input",
-      "Read the jump amplitude as 1 at the origin",
-      "State the value H(0) = 1/2"
+      "Calcular H em uma entrada negativa, em zero e em uma entrada positiva",
+      "Ler a amplitude do salto como 1 na origem",
+      "Enunciar o valor H(0) = 1/2"
     ]
   },
   {
-    "label": "Translating the step and writing piecewise functions compactly",
-    "section": "Translating the step and writing piecewise functions compactly",
+    "label": "Transladar o degrau e escrever funções definidas por partes de forma compacta",
+    "section": "Transladar o degrau e escrever funções por partes de forma compacta",
     "subgoals": [
-      "Locate the jump of H(t - a) at t = a",
-      "Write a two-piece step as a combination of shifted Heavisides",
-      "Read the jump amplitude off the coefficient"
+      "Localizar o salto de H(t - a) em t = a",
+      "Escrever um degrau de duas partes como combinação de funções de Heaviside transladadas",
+      "Ler a amplitude do salto a partir do coeficiente"
     ]
   },
   {
-    "label": "Laplace transform of the Heaviside function",
-    "section": "Laplace transform of the Heaviside function",
+    "label": "Transformada de Laplace da função de Heaviside",
+    "section": "Transformada de Laplace da função de Heaviside",
     "subgoals": [
-      "Transform H(t) at the origin to 1/s",
-      "Apply the delay rule to H(t - a) to get e^(-as)/s",
-      "Combine a delay factor e^(-as) with a given F(s)"
+      "Transformar H(t) na origem em 1/s",
+      "Aplicar a regra do atraso a H(t - a) para obter e^(-as)/s",
+      "Combinar um fator de atraso e^(-as) com um F(s) dado"
     ]
   }
 ]

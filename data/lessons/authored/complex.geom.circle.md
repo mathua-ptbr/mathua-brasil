@@ -1,21 +1,21 @@
-# Circles in the complex plane
+# Círculos no plano complexo
 
-The set |z-c|=r is a circle centred at c. Squaring the modulus avoids square roots.
+O conjunto |z-c|=r é um círculo com centro em c. Elevar o módulo ao quadrado evita raízes quadradas.
 
-## Equation
+## Equação
 
-The circle of radius \(r\) about \(c\) is \(|z-c|^{2}=r^{2}\), which expands to a real quadratic equation.
+O círculo de raio \(r\) em torno de \(c\) é \(|z-c|^{2}=r^{2}\), que se expande em uma equação quadrática real.
 
-## Centre and radius
+## Centro e raio
 
-Completing the square recovers the centre and the squared radius from the coefficients.
+Completar o quadrado recupera o centro e o raio ao quadrado a partir dos coeficientes.
 
-## Diameter form
+## Forma do diâmetro
 
-If \(p\) and \(q\) are endpoints of a diameter, the centre is their midpoint and the squared radius is a quarter of \(|p-q|^{2}\).
+Se \(p\) e \(q\) são extremidades de um diâmetro, o centro é o ponto médio delas e o raio ao quadrado é um quarto de \(|p-q|^{2}\).
 
-To check your understanding, write the squared equation, complete the square and average the endpoints.
+Para verificar seu entendimento, escreva a equação ao quadrado, complete o quadrado e faça a média das extremidades.
 
-Squaring the modulus turns a circle into an integer equation.
+Elevar o módulo ao quadrado transforma um círculo em uma equação com números inteiros.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# The gamma function at half-integers
+# A função gama em semi-inteiros
 
-The gamma function extends the factorial, and at half-integers its values carry sqrt(pi) times a rational number.
+A função gama estende o fatorial e, em semi-inteiros, seus valores carregam \(\sqrt{\pi}\) vezes um número racional.
 
-## Factorials
+## Fatoriais
 
-\(\Gamma(n+1)=n!\) for every nonnegative integer \(n\), so gamma interpolates the factorial.
+\(\Gamma(n+1)=n!\) para todo inteiro não negativo \(n\), de modo que a gama interpola o fatorial.
 
-## Half-integers
+## Semi-inteiros
 
-\(\Gamma(1/2)=\sqrt{\pi}\), and the recursion produces \(\Gamma(n+1/2)=\frac{(2n)!}{4^{n}n!}\sqrt{\pi}\).
+\(\Gamma(1/2)=\sqrt{\pi}\), e a recursão produz \(\Gamma(n+1/2)=\frac{(2n)!}{4^{n}n!}\sqrt{\pi}\).
 
-## Duplication
+## Duplicação
 
-The duplication formula relates \(\Gamma(z)\Gamma(z+1/2)\) to \(\Gamma(2z)\), which pins the half-integer constants.
+A fórmula de duplicação relaciona \(\Gamma(z)\Gamma(z+1/2)\) a \(\Gamma(2z)\), o que fixa as constantes dos semi-inteiros.
 
-To check your understanding, evaluate at an integer, use the half-integer formula and apply duplication.
+Para verificar seu entendimento, calcule o valor em um inteiro, use a fórmula dos semi-inteiros e aplique a duplicação.
 
-Gamma is the factorial with a square root of pi at the half-integers.
+A gama é o fatorial com uma raiz quadrada de pi nos semi-inteiros.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

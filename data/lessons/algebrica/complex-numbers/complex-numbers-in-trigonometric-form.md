@@ -1,23 +1,23 @@
-# Complex Numbers in Trigonometric Form
+# Números Complexos na Forma Trigonométrica
 
 
-## Definition
+## Definição
 
-The algebraic form \( z = a + bi \) represents a complex number through its real and imaginary components directly. Every nonzero complex number can also be described by two geometric quantities, its distance from the origin and its angular position in the complex plane. This leads to the trigonometric form of a complex number:
+A forma algébrica \( z = a + bi \) representa um número complexo por meio de suas componentes real e imaginária diretamente. Todo número complexo não nulo também pode ser descrito por duas grandezas geométricas: sua distância até a origem e sua posição angular no plano complexo. Isso leva à forma trigonométrica de um número complexo:
 
 \[z = r (\cos\theta + i\sin\theta)\]
 
-- \( r = |z| = \sqrt{a^2 + b^2} \) is the modulus, representing the distance of \( z \) from the origin in the complex plane.
-- \( \theta = \arg(z) \) is the argument, the angle in radians between the positive real axis and the vector representing \( z \).
+- \( r = |z| = \sqrt{a^2 + b^2} \) é o módulo, que representa a distância de \( z \) até a origem no plano complexo.
+- \( \theta = \arg(z) \) é o argumento, o ângulo em radianos entre o eixo real positivo e o vetor que representa \( z \).
 
-Since the point \( z = (a, b) \) lies in the complex plane at distance \( r \) from the origin, and \( \theta \) is the angle it forms with the positive real axis, the real and imaginary components can be expressed through the definitions of sine and cosine in a right triangle. The projections onto the two axes are the following.
+Como o ponto \( z = (a, b) \) está no plano complexo a uma distância \( r \) da origem, e \( \theta \) é o ângulo que ele forma com o eixo real positivo, as componentes real e imaginária podem ser expressas por meio das definições de seno e cosseno em um triângulo retângulo. As projeções sobre os dois eixos são as seguintes.
 
-![Complex plane with trigonometric form](svg/complex-plane.svg)
+![Plano complexo com a forma trigonométrica](svg/complex-plane.svg)
 
 \[\overline{OA} = \overline{OP} \cdot \cos(\theta) = r \cos(\theta)\]
 \[\overline{OB} = \overline{OP} \cdot \sin(\theta) = r \sin(\theta)\]
 
-That is, \( a = r\cos(\theta) \) and \( b = r\sin(\theta) \). Substituting these into the algebraic form of a complex number yields its trigonometric representation.
+Ou seja, \( a = r\cos(\theta) \) e \( b = r\sin(\theta) \). Substituindo essas expressões na forma algébrica de um número complexo, obtém-se sua representação trigonométrica.
 
 \[
 \begin{align}
@@ -28,95 +28,95 @@ z = (a, b) &= a + ib \\\\[6pt]
 \]
 
 
-The complex conjugate \( \bar{z} \) of a complex number \( z \) in trigonometric form is obtained by replacing \( \theta \) with \( -\theta \), which corresponds geometrically to reflecting \( z \) across the real axis. Since cosine is an even function and sine is odd, the result takes the following form.
+O conjugado \( \bar{z} \) de um número complexo \( z \) na forma trigonométrica é obtido substituindo \( \theta \) por \( -\theta \), o que corresponde geometricamente a refletir \( z \) em relação ao eixo real. Como o cosseno é uma função par e o seno é ímpar, o resultado assume a seguinte forma.
 
 \[\bar{z} = r (\cos\theta - i\sin\theta)\]
 
-> See also how to express a complex number in its exponential form.
+> Veja também como expressar um número complexo em sua forma exponencial.
 
-## Operations
+## Operações
 
-Given two complex numbers in trigonometric form:
+Dados dois números complexos na forma trigonométrica:
 
 \[z_1 = r_1 [\cos(\theta_1) + i \sin(\theta_1)]\]
 \[z_2 = r_2 [\cos(\theta_2) + i \sin(\theta_2)]\]
 
-their product is another complex number whose modulus is the product of the moduli and whose argument is the sum of the arguments. The multiplication formula is the following.
+o produto deles é outro número complexo cujo módulo é o produto dos módulos e cujo argumento é a soma dos argumentos. A fórmula da multiplicação é a seguinte.
 
 \[z_1 z_2 = r_1 r_2 [\cos(\theta_1 + \theta_2) + i \sin(\theta_1 + \theta_2)]\]
 
-Geometrically, multiplying two complex numbers corresponds to scaling their distances from the origin by the product of their moduli and rotating the result by the sum of their arguments, combining a dilation and a rotation in a single operation.
+Geometricamente, multiplicar dois números complexos corresponde a escalar suas distâncias até a origem pelo produto de seus módulos e girar o resultado pela soma de seus argumentos, combinando uma dilatação e uma rotação em uma única operação.
 
-> This interpretation extends naturally to integer powers through De Moivre's theorem.
+> Essa interpretação se estende naturalmente a potências inteiras por meio do Teorema de De Moivre.
 
 
-The quotient of two complex numbers in trigonometric form, defined for \( z_2 \neq 0 \), follows a symmetric rule: the modulus of the result is the ratio of the moduli, and the argument is the difference of the arguments.
+O quociente de dois números complexos na forma trigonométrica, definido para \( z_2 \neq 0 \), segue uma regra simétrica: o módulo do resultado é a razão dos módulos, e o argumento é a diferença dos argumentos.
 
 \[\frac{z_1}{z_2} = \frac{r_1}{r_2} \left[ \cos(\theta_1 - \theta_2) + i\sin(\theta_1 - \theta_2) \right]\]
 
 
-Addition does not admit a comparably compact formula. The most direct approach is to convert both numbers to algebraic form, add their real and imaginary parts separately, and then convert the result back to trigonometric form if needed. The real and imaginary parts of the sum are the following.
+A adição não admite uma fórmula igualmente compacta. A abordagem mais direta é converter ambos os números para a forma algébrica, somar suas partes real e imaginária separadamente e, em seguida, converter o resultado de volta para a forma trigonométrica, se necessário. As partes real e imaginária da soma são as seguintes.
 
 \[x = r_1\cos\theta_1 + r_2\cos\theta_2\]
 \[y = r_1\sin\theta_1 + r_2\sin\theta_2\]
 
-The sum \( z_1 + z_2 \) is then expressed in algebraic form as \( x + iy \). To recover the trigonometric form, one computes the modulus and the argument of the result. The modulus is given by the following.
+A soma \( z_1 + z_2 \) é então expressa na forma algébrica como \( x + iy \). Para recuperar a forma trigonométrica, calculam-se o módulo e o argumento do resultado. O módulo é dado pelo seguinte.
 
 \[r = \sqrt{x^2 + y^2}\]
 
-The argument requires attention to the quadrant of the point \( (x, y) \) in the complex plane. When \( x > 0 \), one has the following.
+O argumento exige atenção ao quadrante do ponto \( (x, y) \) no plano complexo. Quando \( x > 0 \), tem-se o seguinte.
 
 \[\theta = \arctan\\!\left(\frac{y}{x}\right)\]
 
-When \( x < 0 \), a correction of \( \pm\pi \) must be applied depending on the sign of \( y \), and when \( x = 0 \) the argument is \( \pm\pi/2 \) according to the sign of \( y \).
+Quando \( x < 0 \), uma correção de \( \pm\pi \) deve ser aplicada dependendo do sinal de \( y \), e quando \( x = 0 \) o argumento é \( \pm\pi/2 \) de acordo com o sinal de \( y \).
 
-## Modulus and argument
+## Módulo e argumento
 
-The modulus \( r \) of a complex number represents its distance from the origin in the complex plane. It is computed via the Pythagorean theorem applied to the real and imaginary components, and its value is always non-negative.
+O módulo \( r \) de um número complexo representa sua distância até a origem no plano complexo. Ele é calculado pelo teorema de Pitágoras aplicado às componentes real e imaginária, e seu valor é sempre não negativo.
 
 \[r = |z| = \sqrt{a^2 + b^2} \geq 0\]
 
-Since the modulus measures a geometric length, it cannot be negative. When \( r = 0 \), the only complex number satisfying this condition is \( z = 0 \), which corresponds to the origin of the complex plane. In that case, there is no directional component and the argument \( \theta \) is undefined. For every nonzero complex number, the modulus is strictly positive, that is, \( r > 0 \).
+Como o módulo mede um comprimento geométrico, ele não pode ser negativo. Quando \( r = 0 \), o único número complexo que satisfaz essa condição é \( z = 0 \), que corresponde à origem do plano complexo. Nesse caso, não há componente direcional e o argumento \( \theta \) é indefinido. Para todo número complexo não nulo, o módulo é estritamente positivo, ou seja, \( r > 0 \).
 
 
-The argument \( \theta \) of a complex number describes its angular position in the complex plane, measured in radians from the positive real axis. Unlike the modulus, which is uniquely determined, the argument is not unique: two angles that differ by an integer multiple of \( 2\pi \) describe the same direction, and therefore the same complex number. More precisely, for any \( k \in \mathbb{Z} \), the angles \( \theta \) and \( \theta + 2k\pi \) correspond to the same point in the complex plane. This is often written in the following compact form:
+O argumento \( \theta \) de um número complexo descreve sua posição angular no plano complexo, medida em radianos a partir do eixo real positivo. Diferentemente do módulo, que é determinado de forma única, o argumento não é único: dois ângulos que diferem por um múltiplo inteiro de \( 2\pi \) descrevem a mesma direção e, portanto, o mesmo número complexo. Mais precisamente, para qualquer \( k \in \mathbb{Z} \), os ângulos \( \theta \) e \( \theta + 2k\pi \) correspondem ao mesmo ponto no plano complexo. Isso costuma ser escrito na seguinte forma compacta:
 
 \[\arg(z) = \theta + 2k\pi, \quad k \in \mathbb{Z}\]
 
-To obtain a unique representative, one typically selects the principal argument, denoted \( \text{Arg}(z), \) which is the value of \( \theta \) lying in the interval below.
+Para obter um representante único, costuma-se escolher o argumento principal, denotado \( \text{Arg}(z), \) que é o valor de \( \theta \) pertencente ao intervalo abaixo.
 
 \[-\pi < \theta \leq \pi\]
 
-In this convention, angles are measured counterclockwise from the positive real axis, with negative values corresponding to directions below it. An alternative convention, common in engineering and applied mathematics, restricts the argument to the interval below.
+Nessa convenção, os ângulos são medidos no sentido anti-horário a partir do eixo real positivo, com valores negativos correspondendo a direções abaixo dele. Uma convenção alternativa, comum na engenharia e na matemática aplicada, restringe o argumento ao intervalo abaixo.
 
 \[0 \leq \theta < 2\pi\]
 
-In this case all arguments are taken as non-negative. Both conventions are equally valid; the choice depends on the context. Regardless of the convention adopted, the argument of \( z = 0 \) remains undefined, since the origin carries no directional information.
+Nesse caso, todos os argumentos são tomados como não negativos. Ambas as convenções são igualmente válidas; a escolha depende do contexto. Independentemente da convenção adotada, o argumento de \( z = 0 \) permanece indefinido, pois a origem não carrega informação direcional.
 
-## How to express a complex number in trigonometric form
+## Como expressar um número complexo na forma trigonométrica
 
-- Given a complex number \( z = a + bi \), compute its modulus using the following formula.
+- Dado um número complexo \( z = a + bi \), calcule seu módulo usando a seguinte fórmula.
   \[r = \sqrt{a^2 + b^2}\]
-- Determine the argument \( \theta \) by identifying the quadrant of the point \( (a, b) \) in the complex plane. When \( a > 0 \), the argument is given by the following.
+- Determine o argumento \( \theta \) identificando o quadrante do ponto \( (a, b) \) no plano complexo. Quando \( a > 0 \), o argumento é dado pelo seguinte.
   \[\theta = \arctan\\!\left(\frac{b}{a}\right)\]
-  When \( a < 0 \), a correction of \( \pm\pi \) must be added depending on the sign of \( b \). When \( a = 0 \) the argument is \( \pi/2 \) if \( b > 0 \) and \( -\pi/2 \) if \( b < 0 \).
-- Substitute \( r \) and \( \theta \) into the trigonometric form.
+  Quando \( a < 0 \), uma correção de \( \pm\pi \) deve ser adicionada dependendo do sinal de \( b \). Quando \( a = 0 \) o argumento é \( \pi/2 \) se \( b > 0 \) e \( -\pi/2 \) se \( b < 0 \).
+- Substitua \( r \) e \( \theta \) na forma trigonométrica.
   \[z = r (\cos \theta + i \sin \theta)\]
 
-## Example
+## Exemplo
 
-Consider the complex number \( z = 1 + i \) and its conversion to trigonometric form. The modulus is computed by applying the definition directly. Since \( a = 1 \) and \( b = 1 \), one obtains the following:
+Considere o número complexo \( z = 1 + i \) e sua conversão para a forma trigonométrica. O módulo é calculado aplicando a definição diretamente. Como \( a = 1 \) e \( b = 1 \), obtém-se o seguinte:
 
 \[r = \sqrt{a^2 + b^2} = \sqrt{1^2 + 1^2} = \sqrt{2}\]
 
-To determine the argument, observe that the point \( (1, 1) \) lies in the first quadrant of the complex plane, where both components are positive. Since \( a > 0 \), the argument is given by the arctangent of the ratio \( b/a \). Substituting the values yields the following:
+Para determinar o argumento, observe que o ponto \( (1, 1) \) está no primeiro quadrante do plano complexo, onde ambas as componentes são positivas. Como \( a > 0 \), o argumento é dado pelo arco-tangente da razão \( b/a \). Substituindo os valores, obtém-se o seguinte:
 
 \[\theta = \arctan\\!\left(\frac{b}{a}\right) = \arctan\\!\left(\frac{1}{1}\right) = \arctan(1) = \frac{\pi}{4}\]
 
-This result is consistent with the geometry of the situation: the complex number \( 1 + i \) lies along the bisector of the first quadrant, which forms an angle of \( \pi/4 \) radians with the positive real axis.
+Esse resultado é consistente com a geometria da situação: o número complexo \( 1 + i \) está sobre a bissetriz do primeiro quadrante, que forma um ângulo de \( \pi/4 \) radianos com o eixo real positivo.
 
-Substituting \( r = \sqrt{2} \) and \( \theta = \dfrac{\pi}{4} \) into the trigonometric form gives the final result.
+Substituindo \( r = \sqrt{2} \) e \( \theta = \dfrac{\pi}{4} \) na forma trigonométrica, obtém-se o resultado final.
 
-The complex number \( 1 + i \) in its trigonometric form is:
+O número complexo \( 1 + i \) em sua forma trigonométrica é:
 
 \[z = \sqrt{2} \left(\cos\frac{\pi}{4} + i\sin\frac{\pi}{4} \right)\]

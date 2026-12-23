@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Read a logarithm as an exponent",
-      "Evaluate from the definition",
-      "Explain why it is the inverse"
+      "Ler um logaritmo como um expoente",
+      "Calcular o valor a partir da definição",
+      "Explicar por que ele é o inverso"
     ]
   },
   {
-    "label": "The rules",
-    "section": "The rules",
+    "label": "As propriedades",
+    "section": "As regras",
     "subgoals": [
-      "State the product rule",
-      "State the quotient rule",
-      "Pull an exponent out"
+      "Enunciar a propriedade do produto",
+      "Enunciar a propriedade do quociente",
+      "Colocar um expoente em evidência"
     ]
   },
   {
-    "label": "Common values",
-    "section": "Common values",
+    "label": "Valores comuns",
+    "section": "Valores comuns",
     "subgoals": [
-      "Use the log of 1 and of the base",
-      "Handle a power of the base",
-      "State the domain limit"
+      "Usar o logaritmo de 1 e o da base",
+      "Trabalhar com uma potência da base",
+      "Enunciar a restrição do domínio"
     ]
   }
 ]

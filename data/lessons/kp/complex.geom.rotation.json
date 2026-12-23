@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quarter turns",
-    "section": "Quarter turns",
+    "label": "Quartos de volta",
+    "section": "Quartos de volta",
     "subgoals": [
-      "Apply one quarter turn",
-      "Swap the coordinates",
-      "Track the sign"
+      "Aplicar um quarto de volta",
+      "Trocar as coordenadas",
+      "Acompanhar o sinal"
     ]
   },
   {
-    "label": "Coordinates",
-    "section": "Coordinates",
+    "label": "Coordenadas",
+    "section": "Coordenadas",
     "subgoals": [
-      "List the four positions",
-      "Check the square",
-      "Read a coordinate"
+      "Listar as quatro posições",
+      "Verificar o quadrado",
+      "Ler uma coordenada"
     ]
   },
   {
-    "label": "Cycles",
-    "section": "Cycles",
+    "label": "Ciclos",
+    "section": "Ciclos",
     "subgoals": [
-      "Count the applications",
-      "Find the period",
-      "Return to the start"
+      "Contar as aplicações",
+      "Encontrar o período",
+      "Retornar ao início"
     ]
   }
 ]

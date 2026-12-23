@@ -1,17 +1,17 @@
-# Holes in Rational Graphs
+# Buracos em Gráficos de Funções Racionais
 
-**Hole:** A point where a rational function is undefined because a factor cancelled, but the surrounding values approach a finite limit. The graph has a missing point there rather than an asymptote.
+**Buraco:** Um ponto onde uma função racional é indefinida porque um fator foi cancelado, mas os valores ao redor se aproximam de um limite finito. O gráfico tem um ponto faltante ali, em vez de uma assíntota.
 
-## A cancelled factor is a hole
+## Um fator cancelado é um buraco
 
-If the numerator and denominator share the factor $(x-a)$, the function is undefined at $a$, but after cancelling, the simplified function is defined there. The original graph is the simplified graph with the point at $x = a$ removed.
+Se o numerador e o denominador compartilham o fator $(x-a)$, a função é indefinida em $a$, mas após o cancelamento, a função simplificada é definida ali. O gráfico original é o gráfico simplificado com o ponto em $x = a$ removido.
 
-## Worked: (x^2 - 4)/(x - 2)
+## Resolvido: (x^2 - 4)/(x - 2)
 
-1. Factor the numerator: $x^2 - 4 = (x-2)(x+2)$.
-2. Cancel $x-2$: the simplified function is $x+2$, defined everywhere.
-3. The original is undefined at $x = 2$, so the graph is the line $y = x+2$ with a hole at $(2,4)$.
+1. Fatore o numerador: $x^2 - 4 = (x-2)(x+2)$.
+2. Cancele $x-2$: a função simplificada é $x+2$, definida em todos os pontos.
+3. A original é indefinida em $x = 2$, então o gráfico é a reta $y = x+2$ com um buraco em $(2,4)$.
 
-## Holes versus asymptotes
+## Buracos versus assíntotas
 
-A hole comes from a factor that cancels; a vertical asymptote comes from a factor that remains in the denominator. After cancelling, check which factors are left: the cancelled ones give holes, the surviving ones give asymptotes. A factor that appears more often in the denominator than the numerator still leaves an asymptote after partial cancellation.
+Um buraco vem de um fator que se cancela; uma assíntota vertical vem de um fator que permanece no denominador. Após o cancelamento, verifique quais fatores restaram: os cancelados geram buracos, os que permanecem geram assíntotas. Um fator que aparece mais vezes no denominador do que no numerador ainda deixa uma assíntota após o cancelamento parcial.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and order",
-    "section": "Definition and order",
+    "label": "Definição e ordem",
+    "section": "Definição e ordem",
     "subgoals": [
-      "Write the four differences",
-      "Keep the stated order",
-      "See how swapping changes the value"
+      "Escrever as quatro diferenças",
+      "Manter a ordem indicada",
+      "Ver como a troca de posições altera o valor"
     ]
   },
   {
-    "label": "Why real values matter",
-    "section": "Why real values matter",
+    "label": "Por que valores reais importam",
+    "section": "Por que valores reais importam",
     "subgoals": [
-      "Real exactly for collinear or concyclic points",
-      "Use it as a circle test",
-      "Treat a line as a circle through infinity"
+      "Real exatamente para pontos colineares ou concíclicos",
+      "Usar como teste de circunferência",
+      "Tratar uma reta como uma circunferência que passa pelo infinito"
     ]
   },
   {
-    "label": "Computing one",
-    "section": "Computing one",
+    "label": "Calcular uma razão cruzada",
+    "section": "Calculando uma",
     "subgoals": [
-      "Substitute the four points",
-      "Reduce the fraction",
-      "Sanity-check that the value is real"
+      "Substituir os quatro pontos",
+      "Reduzir a fração",
+      "Verificar que o valor é real"
     ]
   }
 ]

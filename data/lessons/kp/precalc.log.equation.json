@@ -1,29 +1,29 @@
 [
   {
-    "label": "Undoing the logarithm",
-    "section": "Undoing the logarithm",
+    "label": "Desfazendo o logaritmo",
+    "section": "Desfazendo o logaritmo",
     "subgoals": [
-      "Exponentiate both sides",
-      "Solve a simple case",
-      "Check the domain"
+      "Exponenciar ambos os lados",
+      "Resolver um caso simples",
+      "Verificar o domínio"
     ]
   },
   {
-    "label": "Checking for extraneous solutions",
-    "section": "Checking for extraneous solutions",
+    "label": "Verificando soluções estranhas",
+    "section": "Verificando soluções estranhas",
     "subgoals": [
-      "Explain how a spurious root appears",
-      "Discard a value outside the domain",
-      "Keep the surviving root"
+      "Explicar como surge uma raiz espúria",
+      "Descartar um valor fora do domínio",
+      "Manter a raiz que sobrevive"
     ]
   },
   {
-    "label": "Equations with a sum of logarithms",
-    "section": "Equations with a sum of logarithms",
+    "label": "Equações com uma soma de logaritmos",
+    "section": "Equações com uma soma de logaritmos",
     "subgoals": [
-      "Combine a sum into a product",
-      "Equate the arguments",
-      "Filter by the domain"
+      "Combinar uma soma em um produto",
+      "Igualar os argumentos",
+      "Filtrar pelo domínio"
     ]
   }
 ]

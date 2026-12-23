@@ -1,21 +1,21 @@
-# Geometric means
+# Médias geométricas
 
-A geometric mean between two numbers is the middle term that makes the three numbers a geometric sequence. Its square equals the product of the endpoints.
+A média geométrica entre dois números é o termo central que faz dos três números uma progressão geométrica. Seu quadrado é igual ao produto dos extremos.
 
-## The mean
+## A média
 
-The geometric mean of a and b is the positive square root of their product, which lies between them when both are positive.
+A média geométrica de a e b é a raiz quadrada positiva do produto deles, que fica entre eles quando ambos são positivos.
 
-## Several means
+## Várias médias
 
-Inserting k geometric means between two terms requires a common ratio whose power matches the number of steps.
+Inserir k médias geométricas entre dois termos exige uma razão cuja potência corresponda ao número de passos.
 
-## Growth averages
+## Médias de crescimento
 
-The geometric mean is the correct average for growth factors, because successive factors multiply rather than add.
+A média geométrica é a média correta para fatores de crescimento, porque fatores sucessivos se multiplicam em vez de se somar.
 
-To check your understanding, multiply the endpoints, count the gaps and multiply the factors.
+Para verificar sua compreensão, multiplique os extremos, conte os intervalos e multiplique os fatores.
 
-Use a geometric mean for ratios and an arithmetic mean for differences.
+Use uma média geométrica para razões e uma média aritmética para diferenças.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

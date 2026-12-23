@@ -1,21 +1,21 @@
-# The two-squares theorem
+# O teorema dos dois quadrados
 
-An integer is a sum of two squares exactly when every prime congruent to 3 mod 4 appears to an even power. The count of representations is four times the excess of divisors congruent to 1 mod 4 over those congruent to 3.
+Um número inteiro é uma soma de dois quadrados exatamente quando todo primo congruente a 3 módulo 4 aparece com expoente par. A contagem de representações é quatro vezes o excesso dos divisores congruentes a 1 módulo 4 sobre os congruentes a 3.
 
-## The criterion
+## O critério
 
-Factor \(n\). If some \(p\equiv3\pmod4\) has an odd exponent, \(n\) is not a sum of two squares.
+Fatore \(n\). Se algum \(p\equiv3\pmod4\) tiver expoente ímpar, \(n\) não é uma soma de dois quadrados.
 
-## Counting representations
+## Contando representações
 
-If \(d_{1}(n)\) counts divisors congruent to 1 and \(d_{3}(n)\) counts divisors congruent to 3, then \(r_{2}(n)=4(d_{1}(n)-d_{3}(n))\) counts signed representations in order.
+Se \(d_{1}(n)\) conta os divisores congruentes a 1 e \(d_{3}(n)\) conta os divisores congruentes a 3, então \(r_{2}(n)=4(d_{1}(n)-d_{3}(n))\) conta as representações com sinal e em ordem.
 
-## Small examples
+## Pequenos exemplos
 
-\(25=5^{2}+0^{2}=3^{2}+4^{2}\) has twelve signed representations, while 3 has none because its exponent of 3 is odd.
+\(25=5^{2}+0^{2}=3^{2}+4^{2}\) tem doze representações com sinal, enquanto 3 não tem nenhuma porque seu expoente de 3 é ímpar.
 
-To check your understanding, factor the integer, count divisors in each class and count the representations of a square.
+Para verificar sua compreensão, fatore o número inteiro, conte os divisores em cada classe e conte as representações de um quadrado.
 
-The Gaussian norm turns the sum-of-two-squares question into a question about divisors.
+A norma gaussiana transforma a questão da soma de dois quadrados em uma questão sobre divisores.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

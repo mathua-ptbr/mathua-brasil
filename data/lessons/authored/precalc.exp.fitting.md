@@ -1,21 +1,21 @@
-# Fitting an exponential model
+# Ajuste de um modelo exponencial
 
-An exponential model is fitted from two data points by solving for the growth factor and then for the initial value. The ratio of two outputs gives the factor directly.
+Um modelo exponencial é ajustado a partir de dois pontos de dados resolvendo para o fator de crescimento e, em seguida, para o valor inicial. A razão entre duas saídas fornece o fator diretamente.
 
-## The ratio
+## A razão
 
-Dividing the later output by the earlier one cancels the initial value and leaves the growth factor raised to the elapsed time.
+Dividir a saída posterior pela anterior cancela o valor inicial e deixa o fator de crescimento elevado ao tempo decorrido.
 
-## The growth factor
+## O fator de crescimento
 
-Take the appropriate root to recover the factor for one time unit. A factor above one means growth and a factor below one means decay.
+Tome a raiz apropriada para recuperar o fator referente a uma unidade de tempo. Um fator maior que um significa crescimento, e um fator menor que um significa decaimento.
 
-## The initial value
+## O valor inicial
 
-Substitute one data point back into the model to solve for the initial value.
+Substitua um ponto de dados de volta no modelo para resolver para o valor inicial.
 
-To check your understanding, divide the outputs, take the root and substitute a point.
+Para verificar sua compreensão, divida as saídas, tome a raiz e substitua um ponto.
 
-Two points determine two parameters, which is exactly the number in the model.
+Dois pontos determinam dois parâmetros, que é exatamente o número presente no modelo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

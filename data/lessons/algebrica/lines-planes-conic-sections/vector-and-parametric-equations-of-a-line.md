@@ -1,91 +1,91 @@
-> Content sourced from [Algebrica](https://algebrica.org/vector-and-parametric-equations-of-a-line/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/vector-and-parametric-equations-of-a-line/), CC BY-NC 4.0
 
-## From Cartesian to vector form
+## Da forma cartesiana à forma vetorial
 
-We’ve seen that the equation of a line can be written in [Cartesian form](<../lines>), such as the explicit equation: \[y = mx + q \]
+Vimos que a equação de uma reta pode ser escrita na [forma cartesiana](<../lines>), como na equação explícita: \[y = mx + q \]
 
-where the line is described using coordinates in the plane. However, lines can also be expressed in **vector form** , using points and direction [vectors](<../vectors/>) to represent their position and orientation.
+em que a reta é descrita usando coordenadas no plano. No entanto, as retas também podem ser expressas na **forma vetorial**, usando pontos e [vetores](<../vectors/>) diretores para representar sua posição e orientação.
 
 
-Let’s consider a directed vector \( \vec{v} \). The line passing through a point \( P_0 \) and parallel to \( \vec{v} \) consists of all points \(P\) such that the vector \(P - P_0 \) is parallel to \( \vec{v} \). The **vector equation** of a line is given by:
+Consideremos um vetor diretor \( \vec{v} \). A reta que passa por um ponto \( P_0 \) e é paralela a \( \vec{v} \) é formada por todos os pontos \(P\) tais que o vetor \(P - P_0 \) é paralelo a \( \vec{v} \). A **equação vetorial** de uma reta é dada por:
 
-\[P - P_0 = t \vec{v} \quad \text{with} \quad t \in \mathbb{R} \]
+\[P - P_0 = t \vec{v} \quad \text{com} \quad t \in \mathbb{R} \]
 
-![Vector equations of a line.](/diagrams/algebrica/vector-equation-line-1.png)
+![Equações vetoriais de uma reta.](/diagrams/algebrica/vector-equation-line-1.png)
 
-Here, \( P_0 \) is a fixed point on the line, \( \vec{v} \) is a direction vector, and \( t \) is a real parameter. The point \( P \) varies along the line as \( t \) changes.
+Aqui, \( P_0 \) é um ponto fixo da reta, \( \vec{v} \) é um vetor diretor e \( t \) é um parâmetro real. O ponto \( P \) varia ao longo da reta conforme \( t \) muda.
 
-##### The vector representation of a line expresses all its points in a compact and geometric form, making the direction and position immediately clear, and serves as a natural bridge between coordinate geometry and linear algebra.
+##### A representação vetorial de uma reta expressa todos os seus pontos de forma compacta e geométrica, tornando imediatamente claros a direção e a posição, e serve como uma ponte natural entre a geometria analítica e a álgebra linear.
 
-## Parametric form
+## Forma paramétrica
 
-Let’s now fix an orthonormal basis, that is a reference system where the axes are perpendicular to each other and the vectors that define them have unit length. In practice, this means we’re working in the standard Cartesian plane, where the x-axis is aligned with \( \vec{i} = (1, 0) \) and the y-axis with \( \vec{j} = (0, 1) \).
+Fixemos agora uma base ortonormal, isto é, um sistema de referência em que os eixos são perpendiculares entre si e os vetores que os definem têm comprimento unitário. Na prática, isso significa que estamos trabalhando no plano cartesiano padrão, em que o eixo x está alinhado com \( \vec{i} = (1, 0) \) e o eixo y com \( \vec{j} = (0, 1) \).
 
-Let’s represent the fixed point \( P_0 \) and a generic point \( P \) using coordinates:
+Representemos o ponto fixo \( P_0 \) e um ponto genérico \( P \) usando coordenadas:
 
-\[P_0 = (x_0, y_0) \quad \text{and} \quad P = (x, y) \]
+\[P_0 = (x_0, y_0) \quad \text{e} \quad P = (x, y) \]
 
-Using the vector equation of the line, we obtain:
+Usando a equação vetorial da reta, obtemos:
 
 \[\begin{align} P - P_0 &= (P - O) - (P_0 - O)\\\\[0.5em] &= (x - x_0)\vec{i} + (y - y_0)\vec{j} \end{align} \]
 
-Let’s now take into account the fact that in an orthonormal basis, any vector can be decomposed along the x and y axes. In other words:
+Levemos agora em conta o fato de que, em uma base ortonormal, qualquer vetor pode ser decomposto ao longo dos eixos x e y. Em outras palavras:
 
-\[\vec{v} = \text{(movement along x)} \cdot \vec{i} + \text{(movement along y)} \cdot \vec{j} \]
+\[\vec{v} = \text{(deslocamento ao longo de x)} \cdot \vec{i} + \text{(deslocamento ao longo de y)} \cdot \vec{j} \]
 
-Therefore, the term \( t\vec{v} \) on the right-hand side of the vector equation of the line can be written as:
+Portanto, o termo \( t\vec{v} \) no lado direito da equação vetorial da reta pode ser escrito como:
 
 \[\vec{v} = k\vec{i} + h\vec{j} \]
 
-so the expression becomes:
+de modo que a expressão se torna:
 
 \[t\vec{v} = t(k\vec{i} + h\vec{j}) \]
 
-We can now rewrite the vector equation of the line as:
+Podemos agora reescrever a equação vetorial da reta como:
 
 \[(x - x_0)\vec{i} + (y - y_0)\vec{j} = tk\vec{i} + th\vec{j} \]
 
-By equating the components along the \( \vec{i} \) and \( \vec{j} \) directions, we obtain the following system of **parametric equations** :
+Igualando as componentes ao longo das direções \( \vec{i} \) e \( \vec{j} \), obtemos o seguinte sistema de **equações paramétricas**:
 
 \[\begin{cases} x = x_0 + kt \\\\[0.5em] y = y_0 + ht \end{cases} \]
 
-## Example
+## Exemplo
 
-Let’s find the parametric equations of the line passing through the points:
+Vamos encontrar as equações paramétricas da reta que passa pelos pontos:
 
-\[P_0 = (2, 1) \quad \text{and} \quad P = (5, 4) \]
+\[P_0 = (2, 1) \quad \text{e} \quad P = (5, 4) \]
 
 
-To define a line parametrically, we need a point and a direction. Since both \( P_0 \) and \( P \) lie on the line, we can compute the direction vector \( \vec{v} \) by subtracting their coordinates:
+Para definir uma reta parametricamente, precisamos de um ponto e de uma direção. Como tanto \( P_0 \) quanto \( P \) pertencem à reta, podemos calcular o vetor diretor \( \vec{v} \) subtraindo suas coordenadas:
 
 \[\vec{v} = P - P_0 = (5 - 2, 4 - 1) = (3, 3) \]
 
-This vector tells us how to move along the line starting from \( P_0 \): for every 3 units in the x-direction, we move 3 units in the y-direction. We now use the parametric form of the line, which expresses each coordinate as a function of a parameter \( t \):
+Esse vetor nos diz como nos mover ao longo da reta partindo de \( P_0 \): para cada 3 unidades na direção x, deslocamo-nos 3 unidades na direção y. Usamos agora a forma paramétrica da reta, que expressa cada coordenada como função de um parâmetro \( t \):
 
-\[\begin{cases} x = x_0 + kt \\\\[0.5em] y = y_0 + ht \end{cases} \quad \text{with } t \in \mathbb{R} \]
+\[\begin{cases} x = x_0 + kt \\\\[0.5em] y = y_0 + ht \end{cases} \quad \text{com } t \in \mathbb{R} \]
 
-In our case we have:
+No nosso caso, temos:
 
-  * Coordinates of \( P_0 \): \( x_0 = 2 \), \( y_0 = 1 \)
-  * components of the direction vector \( \vec{v} \): \( k = 3 \), \( h = 3 \)
+  * Coordenadas de \( P_0 \): \( x_0 = 2 \), \( y_0 = 1 \)
+  * componentes do vetor diretor \( \vec{v} \): \( k = 3 \), \( h = 3 \)
 
 
-Substituting into the equations, we obtain:
+Substituindo nas equações, obtemos:
 
-\( \begin{cases} x = 2 + 3t \\\\[0.5em] y = 1 + 3t \end{cases} \quad \text{with } t \in \mathbb{R} \)
+\( \begin{cases} x = 2 + 3t \\\\[0.5em] y = 1 + 3t \end{cases} \quad \text{com } t \in \mathbb{R} \)
 
-This system describes all the points on the line that passes through \( (2, 1) \) and \( (5, 4) \). By varying \( t \), we can generate every point along the line in both directions.
+Esse sistema descreve todos os pontos da reta que passa por \( (2, 1) \) e \( (5, 4) \). Variando \( t \), podemos gerar todos os pontos ao longo da reta em ambas as direções.
 
-##### This method works for any two points: by finding the direction vector and using the parametric form, we can always describe the entire line.
+##### Este método funciona para quaisquer dois pontos: encontrando o vetor diretor e usando a forma paramétrica, podemos sempre descrever a reta inteira.
 
-## How are the vector and parametric forms of a line different?
+## Em que diferem as formas vetorial e paramétrica de uma reta?
 
-The vector form describes the line geometrically: it builds every point \( P \) by starting from a fixed point \( P_0 \) and moving in the direction of a vector \( \vec{v} \). It looks like this:
+A forma vetorial descreve a reta geometricamente: ela constrói cada ponto \( P \) partindo de um ponto fixo \( P_0 \) e movendo-se na direção de um vetor \( \vec{v} \). Ela se apresenta assim:
 
 \[P = P_0 + t\vec{v} \]
 
-The parametric form takes that same rule and writes it out in terms of coordinates, one equation for each axis, using the components of the direction vector:
+A forma paramétrica pega essa mesma regra e a escreve em termos de coordenadas, uma equação para cada eixo, usando as componentes do vetor diretor:
 
 \[\begin{cases} x = x_0 + kt \\\\[0.5em] y = y_0 + ht \end{cases} \quad t \in \mathbb{R} \]
 
-Both forms describe the same set of points. The vector form is compact and geometric; the parametric form is explicit and ready to calculate with. Use whichever makes more sense for the problem you’re solving, they’re mathematically identical.
+As duas formas descrevem o mesmo conjunto de pontos. A forma vetorial é compacta e geométrica; a forma paramétrica é explícita e pronta para cálculos. Use a que fizer mais sentido para o problema que você está resolvendo, elas são matematicamente idênticas.

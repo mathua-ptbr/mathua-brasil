@@ -1,26 +1,25 @@
-# The Winding Number
+# O Número de Enrolamento
 
-## Winding around a point
+## Enrolamento em torno de um ponto
 
-The winding number of a closed curve around a point counts how many times the curve travels counterclockwise around that point. It is an integer, positive for counterclockwise motion, negative for clockwise motion and zero when the point lies outside the curve. The winding number is constant on each connected component of the complement of the curve.
+O número de enrolamento de uma curva fechada em torno de um ponto conta quantas vezes a curva percorre o sentido anti-horário ao redor desse ponto. É um número inteiro, positivo para movimento no sentido anti-horário, negativo para movimento no sentido horário e zero quando o ponto está fora da curva. O número de enrolamento é constante em cada componente conexa do complemento da curva.
 
-For a curve parametrized by z of t, the winding number around a is the change in the argument of z of t minus a, divided by two pi. This definition is analytic rather than topological, but it agrees with the intuitive count. The curve must be closed and must not pass through the point.
+Para uma curva parametrizada por z de t, o número de enrolamento em torno de a é a variação do argumento de z de t menos a, dividida por dois pi. Essa definição é analítica e não topológica, mas coincide com a contagem intuitiva. A curva deve ser fechada e não pode passar pelo ponto.
 
-Winding numbers are the reason contour integrals detect holes. The integral of one over z minus a around a closed curve equals two pi i times the winding number. Cauchy's theorem therefore holds for curves that wind zero times around every singularity, even if the curve is complicated.
+Os números de enrolamento são a razão pela qual as integrais de contorno detectam buracos. A integral de um sobre z menos a ao longo de uma curva fechada é igual a dois pi i vezes o número de enrolamento. O teorema de Cauchy, portanto, vale para curvas que dão zero voltas em torno de cada singularidade, mesmo que a curva seja complicada.
 
-## Computing the winding number
+## Calculando o número de enrolamento
 
-For a circle traversed once counterclockwise, the winding number around its centre is one. Around a point outside, it is zero. Reversing the orientation changes the sign. These two facts cover most textbook examples and provide a quick check before computing a full argument change.
+Para um círculo percorrido uma vez no sentido anti-horário, o número de enrolamento em torno de seu centro é um. Em torno de um ponto externo, é zero. Inverter a orientação muda o sinal. Esses dois fatos cobrem a maioria dos exemplos de livros didáticos e fornecem uma verificação rápida antes de calcular uma variação completa do argumento.
 
-For a curve that winds several times, the winding number is the net number of turns. A figure-eight curve can wind once around one lobe and once in the opposite direction around the other, giving zero for a point between the lobes. The winding number is additive when curves are concatenated, which makes it a homotopy invariant.
+Para uma curva que dá várias voltas, o número de enrolamento é o número líquido de voltas. Uma curva em forma de oito pode dar uma volta em torno de um lóbulo e uma volta na direção oposta em torno do outro, resultando em zero para um ponto entre os lóbulos. O número de enrolamento é aditivo quando as curvas são concatenadas, o que o torna um invariante de homotopia.
 
-To compute it from a parametrization, track the argument continuously and count crossings of the negative real axis. Each counterclockwise crossing adds one, and each clockwise crossing subtracts one. The total is the winding number. This method works even when the curve is not a circle, as long as the point is not on the curve.
+Para calculá-lo a partir de uma parametrização, acompanhe o argumento continuamente e conte os cruzamentos do eixo real negativo. Cada cruzamento no sentido anti-horário adiciona um, e cada cruzamento no sentido horário subtrai um. O total é o número de enrolamento. Esse método funciona mesmo quando a curva não é um círculo, desde que o ponto não esteja sobre a curva.
 
-## Winding and argument change
+## Enrolamento e variação do argumento
 
-The argument principle is the statement that the winding number of the image curve equals the zero count minus the pole count. This connects the topological winding number to the algebraic data of a meromorphic function. It is one of the clearest examples of topology influencing analysis.
+O princípio do argumento é a afirmação de que o número de enrolamento da curva imagem é igual à contagem de zeros menos a contagem de polos. Isso conecta o número de enrolamento topológico aos dados algébricos de uma função meromorfa. É um dos exemplos mais claros de como a topologia influencia a análise.
 
-The winding number also classifies maps from the circle to the punctured plane up to homotopy. Two such maps are homotopic exactly when they have the same winding number. This is the first nontrivial homotopy group computation and the prototype for degree theory in higher dimensions.
+O número de enrolamento também classifica as aplicações do círculo no plano perfurado a menos de homotopia. Duas dessas aplicações são homotópicas exatamente quando têm o mesmo número de enrolamento. Esse é o primeiro cálculo não trivial de grupo de homotopia e o protótipo para a teoria do grau em dimensões superiores.
 
-In applications, winding numbers detect whether a curve encloses a point and how many times. They are used in contour integration, in the stability criterion for feedback systems and in the definition of the index of a vector field. The integer is robust: small perturbations of the curve do not change it unless the curve crosses the point.
-
+Em aplicações, os números de enrolamento detectam se uma curva envolve um ponto e quantas vezes. Eles são usados na integração de contorno, no critério de estabilidade para sistemas de realimentação e na definição do índice de um campo vetorial. O número inteiro é robusto: pequenas perturbações da curva não o alteram, a menos que a curva cruze o ponto.

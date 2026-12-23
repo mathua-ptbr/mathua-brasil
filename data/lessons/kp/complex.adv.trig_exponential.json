@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cosine as an average",
-    "section": "Cosine as an average",
+    "label": "Cosseno como uma média",
+    "section": "Cosseno como uma média",
     "subgoals": [
-      "Add the two Euler formulas",
-      "Cancel the sine terms",
-      "Divide by two"
+      "Somar as duas fórmulas de Euler",
+      "Cancelar os termos em seno",
+      "Dividir por dois"
     ]
   },
   {
-    "label": "Sine as a difference",
-    "section": "Sine as a difference",
+    "label": "Seno como uma diferença",
+    "section": "Seno como uma diferença",
     "subgoals": [
-      "Subtract the two formulas",
-      "Keep the factor i",
-      "Divide by 2i"
+      "Subtrair as duas fórmulas",
+      "Manter o fator i",
+      "Dividir por 2i"
     ]
   },
   {
-    "label": "Euler's formula behind both",
-    "section": "Euler's formula behind both",
+    "label": "A fórmula de Euler por trás de ambas",
+    "section": "A fórmula de Euler por trás de ambas",
     "subgoals": [
-      "Read the same formula twice",
-      "Convert products to sums",
-      "Note the complex-argument extension"
+      "Ler a mesma fórmula duas vezes",
+      "Converter produtos em somas",
+      "Observar a extensão para argumentos complexos"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Telescoping sums
+# Somas telescópicas
 
-A telescoping sum cancels almost every term because each term is written as a difference of consecutive values. Only the first and last pieces survive.
+Uma soma telescópica cancela quase todos os termos porque cada termo é escrito como a diferença de valores consecutivos. Apenas as primeiras e as últimas parcelas sobrevivem.
 
-## Partial fractions
+## Frações parciais
 
-A rational term can often be split into a difference, which is the usual way to create a telescoping sum.
+Um termo racional pode frequentemente ser decomposto em uma diferença, que é a maneira usual de criar uma soma telescópica.
 
-## Cancellation
+## Cancelamento
 
-Write the first few and last few terms to see which survive. Usually the sum reduces to one endpoint minus the other.
+Escreva os primeiros e os últimos termos para ver quais sobrevivem. Normalmente a soma se reduz a um extremo menos o outro.
 
-## Infinite case
+## Caso infinito
 
-For an infinite telescoping sum the value is the limit of the partial sums, which exists exactly when the surviving endpoint converges.
+Para uma soma telescópica infinita, o valor é o limite das somas parciais, que existe exatamente quando o extremo sobrevivente converge.
 
-To check your understanding, split the term, list early terms and take partial sums.
+Para verificar sua compreensão, decomponha o termo, liste os primeiros termos e calcule as somas parciais.
 
-The cancellation is structural, so write the endpoints rather than adding terms.
+O cancelamento é estrutural, então escreva os extremos em vez de somar os termos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

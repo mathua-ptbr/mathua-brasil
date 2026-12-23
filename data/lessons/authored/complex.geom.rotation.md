@@ -1,21 +1,21 @@
-# Rotation by multiplication
+# Rotação por multiplicação
 
-Multiplication by i rotates the plane by ninety degrees about the origin. Repeated multiplication cycles through four positions.
+A multiplicação por i gira o plano em noventa graus em torno da origem. Multiplicações repetidas percorrem um ciclo de quatro posições.
 
-## Quarter turns
+## Quartos de volta
 
-Multiplying \(z=a+bi\) by \(i\) gives \(-b+ai\), which swaps the coordinates and changes one sign.
+Multiplicar \(z=a+bi\) por \(i\) resulta em \(-b+ai\), o que troca as coordenadas e muda um sinal.
 
-## Coordinates
+## Coordenadas
 
-The four products \(z,iz,-z,-iz\) form a square centred at the origin.
+Os quatro produtos \(z,iz,-z,-iz\) formam um quadrado centrado na origem.
 
-## Cycles
+## Ciclos
 
-Four quarter turns return every point to itself, so the rotation has order four.
+Quatro quartos de volta retornam cada ponto a si mesmo, então a rotação tem ordem quatro.
 
-To check your understanding, apply one quarter turn, list the four positions and count the applications.
+Para verificar seu entendimento, aplique um quarto de volta, liste as quatro posições e conte as aplicações.
 
-The imaginary unit is the quarter-turn operator of the plane.
+A unidade imaginária é o operador de quarto de volta do plano.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

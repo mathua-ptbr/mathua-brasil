@@ -1,29 +1,29 @@
 [
   {
-    "label": "Formula",
-    "section": "Formula",
+    "label": "Fórmula",
+    "section": "Fórmula",
     "subgoals": [
-      "Square the linear coefficient",
-      "Subtract four times the product",
-      "Read the sign"
+      "Elevar ao quadrado o coeficiente linear",
+      "Subtrair quatro vezes o produto",
+      "Ler o sinal"
     ]
   },
   {
-    "label": "Sign",
-    "section": "Sign",
+    "label": "Sinal",
+    "section": "Sinal",
     "subgoals": [
-      "Test the sign",
-      "Name the root type",
-      "Count the roots"
+      "Testar o sinal",
+      "Nomear o tipo de raiz",
+      "Contar as raízes"
     ]
   },
   {
-    "label": "Double roots",
-    "section": "Double roots",
+    "label": "Raízes duplas",
+    "section": "Raízes duplas",
     "subgoals": [
-      "Set the discriminant to zero",
-      "Compute the root",
-      "Check the multiplicity"
+      "Igualar o discriminante a zero",
+      "Calcular a raiz",
+      "Verificar a multiplicidade"
     ]
   }
 ]

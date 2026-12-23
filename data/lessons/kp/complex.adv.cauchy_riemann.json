@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: z squared satisfies CR everywhere",
-    "section": "Worked: z squared satisfies CR everywhere",
+    "label": "Resolvido: z ao quadrado satisfaz as equações de Cauchy-Riemann em todos os pontos",
+    "section": "Resolvido: z ao quadrado satisfaz as CR em todos os pontos",
     "subgoals": [
-      "Differentiate u and v in x",
-      "Differentiate u and v in y",
-      "Match u_x against v_y and u_y against -v_x"
+      "Derivar u e v em relação a x",
+      "Derivar u e v em relação a y",
+      "Comparar u_x com v_y e u_y com -v_x"
     ]
   },
   {
-    "label": "Worked: the conjugate fails CR everywhere",
-    "section": "Worked: the conjugate fails CR everywhere",
+    "label": "Resolvido: o conjugado não satisfaz as equações de Cauchy-Riemann em nenhum ponto",
+    "section": "Resolvido: o conjugado falha nas CR em todos os pontos",
     "subgoals": [
-      "Differentiate the parts of conjugate z in x",
-      "Differentiate the parts in y",
-      "Show u_x differs from v_y at every point"
+      "Derivar as partes do conjugado de z em relação a x",
+      "Derivar as partes em relação a y",
+      "Mostrar que u_x difere de v_y em todos os pontos"
     ]
   },
   {
-    "label": "Worked: e to the z satisfies CR everywhere",
-    "section": "Worked: e to the z satisfies CR everywhere",
+    "label": "Resolvido: e elevado a z satisfaz as equações de Cauchy-Riemann em todos os pontos",
+    "section": "Resolvido: e elevado a z satisfaz as CR em todos os pontos",
     "subgoals": [
-      "Differentiate e^x cos y and e^x sin y in x",
-      "Differentiate both parts in y",
-      "Match the cross partials to confirm CR"
+      "Derivar e^x cos y e e^x sin y em relação a x",
+      "Derivar ambas as partes em relação a y",
+      "Comparar as derivadas parciais cruzadas para confirmar as equações de Cauchy-Riemann"
     ]
   }
 ]

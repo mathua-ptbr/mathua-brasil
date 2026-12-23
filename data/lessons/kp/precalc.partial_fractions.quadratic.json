@@ -1,29 +1,29 @@
 [
   {
-    "label": "Irreducible quadratic factors",
-    "section": "Irreducible quadratic factors",
+    "label": "Fatores quadráticos irredutíveis",
+    "section": "Fatores quadráticos irredutíveis",
     "subgoals": [
-      "State the relation used in irreducible quadratic factors",
-      "Identify the quantities in the irreducible quadratic factors step",
-      "Carry out the irreducible quadratic factors computation"
+      "Enunciar a relação usada em fatores quadráticos irredutíveis",
+      "Identificar as quantidades na etapa de fatores quadráticos irredutíveis",
+      "Executar o cálculo de fatores quadráticos irredutíveis"
     ]
   },
   {
-    "label": "Clearing denominators",
-    "section": "Clearing denominators",
+    "label": "Eliminação dos denominadores",
+    "section": "Eliminação dos denominadores",
     "subgoals": [
-      "State the relation used in clearing denominators",
-      "Identify the quantities in the clearing denominators step",
-      "Carry out the clearing denominators computation"
+      "Enunciar a relação usada na eliminação dos denominadores",
+      "Identificar as quantidades na etapa de eliminação dos denominadores",
+      "Executar o cálculo de eliminação dos denominadores"
     ]
   },
   {
-    "label": "The discriminant",
-    "section": "The discriminant",
+    "label": "O discriminante",
+    "section": "O discriminante",
     "subgoals": [
-      "State the relation used in the discriminant",
-      "Identify the quantities in the the discriminant step",
-      "Carry out the the discriminant computation"
+      "Enunciar a relação usada no discriminante",
+      "Identificar as quantidades na etapa do discriminante",
+      "Executar o cálculo do discriminante"
     ]
   }
 ]

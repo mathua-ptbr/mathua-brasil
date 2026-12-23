@@ -1,21 +1,21 @@
-# Spiral similarities
+# Semelhanças espirais
 
-A spiral similarity multiplies by a complex constant, scaling by its modulus and rotating by its argument.
+Uma semelhança espiral multiplica por uma constante complexa, dilatando pelo seu módulo e girando pelo seu argumento.
 
-## The multiplier
+## O multiplicador
 
-The map \(z\mapsto \lambda z+\mu\) sends every segment to a similar segment, with scale \(|\lambda|\) and turn \(\arg\lambda\).
+A transformação \(z\mapsto \lambda z+\mu\) leva todo segmento a um segmento semelhante, com escala \(|\lambda|\) e giro \(\arg\lambda\).
 
-## Ratio and angle
+## Razão e ângulo
 
-For two segments \(ab\) and \(cd\), the multiplier is \((d-c)/(b-a)\). Its modulus is the length ratio and its argument is the turn.
+Para dois segmentos \(ab\) e \(cd\), o multiplicador é \((d-c)/(b-a)\). Seu módulo é a razão entre os comprimentos e seu argumento é o giro.
 
-## Composition
+## Composição
 
-Composing two spiral similarities multiplies the scale factors and adds the angles.
+Compor duas semelhanças espirais multiplica os fatores de escala e soma os ângulos.
 
-To check your understanding, read the scale, form the quotient and multiply the scales.
+Para verificar sua compreensão, leia a escala, forme o quociente e multiplique as escalas.
 
-One complex multiplier carries both the scale and the rotation of a similarity.
+Um único multiplicador complexo carrega tanto a escala quanto a rotação de uma semelhança.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

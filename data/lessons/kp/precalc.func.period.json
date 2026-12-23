@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "State the repeat rule",
-      "Check a shift",
-      "Use any period"
+      "Enunciar a regra de repetição",
+      "Verificar um deslocamento",
+      "Usar qualquer período"
     ]
   },
   {
-    "label": "Fundamental period",
-    "section": "Fundamental period",
+    "label": "Período fundamental",
+    "section": "Período fundamental",
     "subgoals": [
-      "Find the smallest repeat",
-      "Reject multiples",
-      "Name the period"
+      "Encontrar a menor repetição",
+      "Rejeitar múltiplos",
+      "Nomear o período"
     ]
   },
   {
-    "label": "Scaled periods",
-    "section": "Scaled periods",
+    "label": "Períodos com escala",
+    "section": "Períodos com escala",
     "subgoals": [
-      "Divide by the frequency",
-      "Take the absolute value",
-      "Measure one cycle"
+      "Dividir pela frequência",
+      "Tomar o valor absoluto",
+      "Medir um ciclo"
     ]
   }
 ]

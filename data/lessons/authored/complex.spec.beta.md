@@ -1,21 +1,21 @@
-# Euler integrals of the first kind
+# Integrais de Euler do primeiro tipo
 
-The beta function is a ratio of gamma values, and at positive integers it is a ratio of factorials.
+A função beta é uma razão de valores gama e, em inteiros positivos, é uma razão de fatoriais.
 
-## Definition
+## Definição
 
-\(B(p,q)=\Gamma(p)\Gamma(q)/\Gamma(p+q)\) for positive real parts.
+\(B(p,q)=\Gamma(p)\Gamma(q)/\Gamma(p+q)\) para partes reais positivas.
 
-## Integer values
+## Valores inteiros
 
-\(B(m,n)=\frac{(m-1)!(n-1)!}{(m+n-1)!}\), a rational number with an integer denominator.
+\(B(m,n)=\frac{(m-1)!(n-1)!}{(m+n-1)!}\), um número racional com denominador inteiro.
 
-## Symmetry
+## Simetria
 
-\(B(p,q)=B(q,p)\), visible from the definition and from the integral representation.
+\(B(p,q)=B(q,p)\), visível a partir da definição e da representação integral.
 
-To check your understanding, write the gamma ratio, build the factorial ratio and swap the arguments.
+Para verificar seu entendimento, escreva a razão de gamas, monte a razão de fatoriais e troque os argumentos.
 
-The beta function packages a ratio of factorials as a single symbol.
+A função beta empacota uma razão de fatoriais em um único símbolo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

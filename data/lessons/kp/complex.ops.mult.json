@@ -1,16 +1,16 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Split each factor into a + bi",
-      "Read off the four pairwise products",
-      "Replace i^2 by -1"
+      "Separe cada fator na forma a + bi",
+      "Identifique os quatro produtos dois a dois",
+      "Substitua i^2 por -1"
     ],
     "visual": {
       "type": "complex.multiply",
-      "title": "Multiplication rotates and scales",
-      "caption": "Drag z or w: the product's modulus is |z||w| and its argument is arg z + arg w, so multiplying by w rotates z by w's angle and scales it by w's length.",
+      "title": "A multiplicação gira e escala",
+      "caption": "Arraste z ou w: o módulo do produto é |z||w| e seu argumento é arg z + arg w, então multiplicar por w gira z pelo ângulo de w e o escala pelo comprimento de w.",
       "params": {
         "z": [
           1.5,
@@ -23,33 +23,33 @@
         "showUnitCircle": true
       },
       "predict": {
-        "question": "If the modulus of w is 1, multiplying z by w does what?",
+        "question": "Se o módulo de w é 1, multiplicar z por w faz o quê?",
         "options": [
-          "Scales z and leaves its angle alone",
-          "Reflects z across the real axis",
-          "Rotates z and leaves its length alone"
+          "Escala z e mantém seu ângulo inalterado",
+          "Reflete z em relação ao eixo real",
+          "Gira z e mantém seu comprimento inalterado"
         ],
         "answer": 2,
-        "explain": "Multiplication adds arguments and multiplies moduli, so a unit modulus contributes only the rotation."
+        "explain": "A multiplicação soma os argumentos e multiplica os módulos, então um módulo unitário contribui apenas com a rotação."
       }
     }
   },
   {
-    "label": "Sum and difference of complex numbers",
-    "section": "Sum and difference of complex numbers",
+    "label": "Soma e diferença de números complexos",
+    "section": "Soma e diferença de números complexos",
     "subgoals": [
-      "Add real parts and imaginary parts separately",
-      "Subtract component-wise for the difference",
-      "Group into real-plus-imaginary form"
+      "Some as partes reais e as partes imaginárias separadamente",
+      "Subtraia componente a componente para obter a diferença",
+      "Agrupe na forma parte real mais parte imaginária"
     ]
   },
   {
-    "label": "Product of complex numbers",
-    "section": "Product of complex numbers",
+    "label": "Produto de números complexos",
+    "section": "Produto de números complexos",
     "subgoals": [
-      "Expand (a+bi)(c+di) term by term",
-      "Collect (ac-bd) + (ad+bc)i",
-      "Scale the modulus by |w| and rotate by arg(w)"
+      "Expanda (a+bi)(c+di) termo a termo",
+      "Agrupe em (ac-bd) + (ad+bc)i",
+      "Escale o módulo por |w| e gire por arg(w)"
     ]
   }
 ]

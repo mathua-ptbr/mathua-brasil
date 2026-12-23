@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quadratic case",
-    "section": "Quadratic case",
+    "label": "Caso quadrático",
+    "section": "Caso quadrático",
     "subgoals": [
-      "Identify the coefficients",
-      "Negate the linear coefficient",
-      "Divide by the leading term"
+      "Identificar os coeficientes",
+      "Trocar o sinal do coeficiente linear",
+      "Dividir pelo termo líder"
     ]
   },
   {
-    "label": "General case",
-    "section": "General case",
+    "label": "Caso geral",
+    "section": "Caso geral",
     "subgoals": [
-      "Read the next-to-leading coefficient",
-      "Apply the sign",
-      "Check the degree"
+      "Ler o coeficiente do termo de grau imediatamente inferior",
+      "Aplicar o sinal",
+      "Verificar o grau"
     ]
   },
   {
-    "label": "Roots of unity",
-    "section": "Roots of unity",
+    "label": "Raízes da unidade",
+    "section": "Raízes da unidade",
     "subgoals": [
-      "Sum the roots",
-      "Use the missing term",
-      "Check the case n=2"
+      "Somar as raízes",
+      "Usar o termo ausente",
+      "Verificar o caso n=2"
     ]
   }
 ]

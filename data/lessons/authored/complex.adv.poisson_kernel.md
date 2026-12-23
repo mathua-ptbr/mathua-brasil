@@ -1,17 +1,17 @@
-# The Poisson kernel
+# O núcleo de Poisson
 
-The Poisson kernel solves the Dirichlet problem in the unit disk. It averages boundary values with a harmonic weight.
+O núcleo de Poisson resolve o problema de Dirichlet no disco unitário. Ele faz a média dos valores de fronteira com um peso harmônico.
 
-## Evaluate the kernel
+## Calcular o núcleo
 
-At the centre the kernel is 1. At radius r and angle zero it is 1 plus r over 1 minus r. The kernel is positive and integrates to 1 over the circle.
+No centro, o núcleo é 1. No raio r e ângulo zero, ele é 1 mais r sobre 1 menos r. O núcleo é positivo e sua integral sobre a circunferência é 1.
 
-## Integrate against a boundary value
+## Integrar contra um valor de fronteira
 
-The harmonic extension is the integral of the boundary value times the kernel. The integral runs over the boundary circle. A constant boundary value gives the same constant inside.
+A extensão harmônica é a integral do valor de fronteira multiplicado pelo núcleo. A integral percorre a circunferência de fronteira. Um valor de fronteira constante resulta na mesma constante no interior.
 
-## Recover the boundary limit
+## Recuperar o limite na fronteira
 
-As the interior point approaches a boundary point, the kernel concentrates at that point. The extension tends to the boundary value. This is the defining approximation property of an approximate identity.
+À medida que o ponto interior se aproxima de um ponto da fronteira, o núcleo se concentra nesse ponto. A extensão tende ao valor de fronteira. Essa é a propriedade de aproximação que define uma identidade aproximada.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

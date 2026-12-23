@@ -1,19 +1,19 @@
-# Operating on piecewise functions
+# Operações com funções definidas por partes
 
-Piecewise functions are combined branch by branch. The sum or product is defined only where both functions are defined.
+Funções definidas por partes são combinadas ramo a ramo. A soma ou o produto é definido apenas onde ambas as funções estão definidas.
 
-## Combining branches
+## Combinando ramos
 
-Evaluate each function on the branch that contains the input. Add or multiply the two values. The result is the value of the combined function at that input.
+Calcule o valor de cada função no ramo que contém a entrada. Some ou multiplique os dois valores. O resultado é o valor da função combinada naquela entrada.
 
-## Common domain
+## Domínio comum
 
-The domain of a sum or product is the intersection of the two domains. A point outside either domain is outside the combined domain. The branch formulas do not repair a missing input.
+O domínio de uma soma ou de um produto é a interseção dos dois domínios. Um ponto fora de qualquer um dos domínios está fora do domínio combinado. As fórmulas dos ramos não corrigem uma entrada ausente.
 
-## Reading the result
+## Lendo o resultado
 
-A piecewise result may have a jump at a branch boundary. The combined function inherits both jumps. Check the boundary points separately when the question asks for continuity.
+Um resultado definido por partes pode ter um salto em uma fronteira entre ramos. A função combinada herda ambos os saltos. Verifique os pontos de fronteira separadamente quando a questão pedir continuidade.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

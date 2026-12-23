@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inequality",
-    "section": "The inequality",
+    "label": "A desigualdade",
+    "section": "A desigualdade",
     "subgoals": [
-      "Add the moduli",
-      "Compare with the sum",
-      "Check the bound"
+      "Somar os módulos",
+      "Comparar com a soma",
+      "Verificar o limite"
     ]
   },
   {
-    "label": "Squared form",
-    "section": "Squared form",
+    "label": "Forma quadrática",
+    "section": "Forma quadrática",
     "subgoals": [
-      "Expand the square",
-      "Identify the cross term",
-      "Bound it"
+      "Expandir o quadrado",
+      "Identificar o termo cruzado",
+      "Limitá-lo"
     ]
   },
   {
-    "label": "Equality case",
-    "section": "Equality case",
+    "label": "Caso de igualdade",
+    "section": "Caso de igualdade",
     "subgoals": [
-      "Test the direction",
-      "Check the ratio",
-      "Decide equality"
+      "Testar a direção",
+      "Verificar a razão",
+      "Decidir a igualdade"
     ]
   }
 ]

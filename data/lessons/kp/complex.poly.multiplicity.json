@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplicity",
-    "section": "Multiplicity",
+    "label": "Multiplicidade",
+    "section": "Multiplicidade",
     "subgoals": [
-      "Divide by the factor",
-      "Count the divisions",
-      "Read the multiplicity"
+      "Dividir pelo fator",
+      "Contar as divisões",
+      "Ler a multiplicidade"
     ]
   },
   {
-    "label": "Distinct roots",
-    "section": "Distinct roots",
+    "label": "Raízes distintas",
+    "section": "Raízes distintas",
     "subgoals": [
-      "Count the distinct values",
-      "Subtract repetitions",
-      "Check the total"
+      "Contar os valores distintos",
+      "Subtrair as repetições",
+      "Conferir o total"
     ]
   },
   {
-    "label": "Degree count",
-    "section": "Degree count",
+    "label": "Contagem do grau",
+    "section": "Contagem do grau",
     "subgoals": [
-      "Sum the multiplicities",
-      "Compare with the degree",
-      "Account for every factor"
+      "Somar as multiplicidades",
+      "Comparar com o grau",
+      "Contabilizar cada fator"
     ]
   }
 ]

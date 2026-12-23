@@ -1,29 +1,29 @@
 [
   {
-    "label": "Conversion",
-    "section": "Conversion",
+    "label": "Conversão",
+    "section": "Conversão",
     "subgoals": [
-      "Multiply by pi over 180",
-      "Simplify the fraction",
-      "Keep the unit"
+      "Multiplicar por pi sobre 180",
+      "Simplificar a fração",
+      "Manter a unidade"
     ]
   },
   {
-    "label": "Arc length",
-    "section": "Arc length",
+    "label": "Comprimento de arco",
+    "section": "Comprimento de arco",
     "subgoals": [
-      "Multiply radius by angle",
-      "Keep radians",
-      "Measure the arc"
+      "Multiplicar o raio pelo ângulo",
+      "Manter os radianos",
+      "Medir o arco"
     ]
   },
   {
-    "label": "Common angles",
-    "section": "Common angles",
+    "label": "Ângulos notáveis",
+    "section": "Ângulos notáveis",
     "subgoals": [
-      "Recall the fractions",
-      "Convert both ways",
-      "Check a full turn"
+      "Lembrar as frações",
+      "Converter nos dois sentidos",
+      "Verificar uma volta completa"
     ]
   }
 ]

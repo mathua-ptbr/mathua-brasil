@@ -1,29 +1,29 @@
 [
   {
-    "label": "The shoelace formula",
-    "section": "The shoelace formula",
+    "label": "A fórmula do cadarço",
+    "section": "A fórmula do laço",
     "subgoals": [
-      "State the relation used in the shoelace formula",
-      "Identify the quantities in the the shoelace formula step",
-      "Carry out the the shoelace formula computation"
+      "Enunciar a relação usada na fórmula do cadarço",
+      "Identificar as grandezas na etapa da fórmula do cadarço",
+      "Executar o cálculo da fórmula do cadarço"
     ]
   },
   {
-    "label": "Triangles and rectangles",
-    "section": "Triangles and rectangles",
+    "label": "Triângulos e retângulos",
+    "section": "Triângulos e retângulos",
     "subgoals": [
-      "State the relation used in triangles and rectangles",
-      "Identify the quantities in the triangles and rectangles step",
-      "Carry out the triangles and rectangles computation"
+      "Enunciar a relação usada em triângulos e retângulos",
+      "Identificar as grandezas na etapa de triângulos e retângulos",
+      "Executar o cálculo de triângulos e retângulos"
     ]
   },
   {
-    "label": "Missing coordinates",
-    "section": "Missing coordinates",
+    "label": "Coordenadas desconhecidas",
+    "section": "Coordenadas ausentes",
     "subgoals": [
-      "State the relation used in missing coordinates",
-      "Identify the quantities in the missing coordinates step",
-      "Carry out the missing coordinates computation"
+      "Enunciar a relação usada em coordenadas desconhecidas",
+      "Identificar as grandezas na etapa de coordenadas desconhecidas",
+      "Executar o cálculo de coordenadas desconhecidas"
     ]
   }
 ]

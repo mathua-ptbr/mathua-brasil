@@ -1,21 +1,21 @@
-# Pythagorean identities
+# Identidades pitagóricas
 
-The Pythagorean identities follow from the unit circle. Dividing the defining identity by cosine squared or sine squared produces the tangent and cotangent forms.
+As identidades pitagóricas decorrem do círculo trigonométrico. Dividindo a identidade fundamental pelo cosseno ao quadrado ou pelo seno ao quadrado, obtêm-se as formas com tangente e cotangente.
 
-## The main identity
+## A identidade principal
 
-Sine squared plus cosine squared equals one for every angle, because the point lies on the unit circle.
+Seno ao quadrado mais cosseno ao quadrado é igual a um para todo ângulo, pois o ponto pertence ao círculo trigonométrico.
 
-## Dividing through
+## Dividindo tudo
 
-Dividing by cosine squared gives one plus tangent squared equals secant squared. Dividing by sine squared gives one plus cotangent squared equals cosecant squared.
+Dividindo por cosseno ao quadrado, obtém-se um mais tangente ao quadrado igual a secante ao quadrado. Dividindo por seno ao quadrado, obtém-se um mais cotangente ao quadrado igual a cossecante ao quadrado.
 
-## Using an identity
+## Usando uma identidade
 
-Replace a squared trigonometric function by one minus its partner, which simplifies expressions and converts equations into a single function.
+Substitua uma função trigonométrica ao quadrado por um menos a sua parceira, o que simplifica expressões e converte equações em uma única função.
 
-To check your understanding, square sine and cosine, divide by cosine squared and choose a replacement.
+Para verificar seu entendimento, eleve seno e cosseno ao quadrado, divida por cosseno ao quadrado e escolha uma substituição.
 
-Every form is the same circle equation in different coordinates.
+Toda forma é a mesma equação do círculo em coordenadas diferentes.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, pois o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

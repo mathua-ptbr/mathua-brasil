@@ -1,29 +1,29 @@
 [
   {
-    "label": "Choose the principal value",
-    "section": "Choose the principal value",
+    "label": "Escolher o valor principal",
+    "section": "Escolha o valor principal",
     "subgoals": [
-      "State the governing relation for principal values and branch cuts",
-      "Identify the quantities in the choose the principal value step",
-      "Carry out the choose the principal value computation"
+      "Enunciar a relação que rege os valores principais e os cortes de ramificação",
+      "Identificar as grandezas na etapa de escolher o valor principal",
+      "Realizar o cálculo de escolher o valor principal"
     ]
   },
   {
-    "label": "Locate the branch cut",
-    "section": "Locate the branch cut",
+    "label": "Localizar o corte de ramificação",
+    "section": "Localize o corte de ramificação",
     "subgoals": [
-      "State the governing relation for principal values and branch cuts",
-      "Identify the quantities in the locate the branch cut step",
-      "Carry out the locate the branch cut computation"
+      "Enunciar a relação que rege os valores principais e os cortes de ramificação",
+      "Identificar as grandezas na etapa de localizar o corte de ramificação",
+      "Realizar o cálculo de localizar o corte de ramificação"
     ]
   },
   {
-    "label": "Test continuity across the cut",
-    "section": "Test continuity across the cut",
+    "label": "Testar a continuidade através do corte",
+    "section": "Teste a continuidade ao longo do corte",
     "subgoals": [
-      "State the governing relation for principal values and branch cuts",
-      "Identify the quantities in the test continuity across the cut step",
-      "Carry out the test continuity across the cut computation"
+      "Enunciar a relação que rege os valores principais e os cortes de ramificação",
+      "Identificar as grandezas na etapa de testar a continuidade através do corte",
+      "Realizar o cálculo de testar a continuidade através do corte"
     ]
   }
 ]

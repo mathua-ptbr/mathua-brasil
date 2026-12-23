@@ -1,29 +1,29 @@
 [
   {
-    "label": "Formula",
-    "section": "Formula",
+    "label": "Fórmula",
+    "section": "Fórmula",
     "subgoals": [
-      "Evaluate the numerator",
-      "Evaluate the derivative",
-      "Form the quotient"
+      "Calcular o numerador",
+      "Calcular a derivada",
+      "Formar o quociente"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Compute a linear residue",
-      "Check the unit residue",
-      "Use the formula"
+      "Calcular um resíduo linear",
+      "Verificar o resíduo unitário",
+      "Usar a fórmula"
     ]
   },
   {
-    "label": "Pole count",
-    "section": "Pole count",
+    "label": "Contagem de polos",
+    "section": "Contagem de polos",
     "subgoals": [
-      "Factor the denominator",
-      "Count the factors",
-      "Match poles to residues"
+      "Fatorar o denominador",
+      "Contar os fatores",
+      "Associar polos a resíduos"
     ]
   }
 ]

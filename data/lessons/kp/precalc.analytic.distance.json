@@ -1,29 +1,29 @@
 [
   {
-    "label": "The distance formula",
-    "section": "The distance formula",
+    "label": "A fórmula da distância",
+    "section": "A fórmula da distância",
     "subgoals": [
-      "State the formula",
-      "Compute a distance",
-      "Note the symmetry in the two points"
+      "Enunciar a fórmula",
+      "Calcular uma distância",
+      "Observar a simetria entre os dois pontos"
     ]
   },
   {
-    "label": "It is the Pythagorean theorem",
-    "section": "It is the Pythagorean theorem",
+    "label": "É o teorema de Pitágoras",
+    "section": "É o teorema de Pitágoras",
     "subgoals": [
-      "Draw the right triangle",
-      "Extend it to three dimensions",
-      "See why order does not matter"
+      "Desenhar o triângulo retângulo",
+      "Estendê-lo para três dimensões",
+      "Entender por que a ordem não importa"
     ]
   },
   {
-    "label": "Midpoints and the same idea",
-    "section": "Midpoints and the same idea",
+    "label": "Pontos médios e a mesma ideia",
+    "section": "Ponto médio e a mesma ideia",
     "subgoals": [
-      "Compute a midpoint",
-      "Relate it to averaging",
-      "Describe the plane's coordinate arithmetic"
+      "Calcular um ponto médio",
+      "Relacioná-lo à média aritmética",
+      "Descrever a aritmética de coordenadas no plano"
     ]
   }
 ]

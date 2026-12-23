@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inside out",
-    "section": "Inside out",
+    "label": "De dentro para fora",
+    "section": "De dentro para fora",
     "subgoals": [
-      "Read a composition in the right order",
-      "Evaluate the inner function first",
-      "Compute a value"
+      "Ler uma composição na ordem correta",
+      "Calcular primeiro a função interna",
+      "Obter um valor"
     ]
   },
   {
-    "label": "Order matters",
-    "section": "Order matters",
+    "label": "A ordem importa",
+    "section": "A ordem importa",
     "subgoals": [
-      "Show the two orders differ",
-      "State the domain condition",
-      "Explain why composition can fail to exist"
+      "Mostrar que as duas ordens são diferentes",
+      "Enunciar a condição de domínio",
+      "Explicar por que a composição pode não existir"
     ]
   },
   {
-    "label": "Composition and inverses",
-    "section": "Composition and inverses",
+    "label": "Composição e inversas",
+    "section": "Composição e inversas",
     "subgoals": [
-      "Define an inverse by composition",
-      "Check an inverse both ways",
-      "Invert a composition"
+      "Definir uma inversa por composição",
+      "Verificar uma inversa nos dois sentidos",
+      "Inverter uma composição"
     ]
   }
 ]

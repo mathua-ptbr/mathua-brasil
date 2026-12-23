@@ -1,30 +1,30 @@
-# Möbius Transformations
+# Transformações de Möbius
 
-**Mobius transformation:** The map $w=(az+b)/(cz+d)$ with $ad-bc \ne 0$ is bijective on the sphere $\hat{\mathbb C}$. These maps form the group $PSL(2,\mathbb C)$: they preserve cross-ratios and send circles and lines to circles and lines.
+**Transformação de Möbius:** A aplicação $w=(az+b)/(cz+d)$ com $ad-bc \ne 0$ é bijetora na esfera $\hat{\mathbb C}$. Essas aplicações formam o grupo $PSL(2,\mathbb C)$: elas preservam as razões cruzadas e levam circunferências e retas em circunferências e retas.
 
-## Worked: one over z is the swap map
+## Resolvido: um sobre z é a aplicação de troca
 
-Check $w=1/z$ against the definition:
-1. Read the coefficients: $a=0$, $b=1$, $c=1$, $d=0$.
-2. Test the determinant: $ad-bc=0-1=-1 \ne 0$.
-3. Track the poles: $w$ sends 0 to $\infty$ and $\infty$ to 0.
+Verifique $w=1/z$ contra a definição:
+1. Leia os coeficientes: $a=0$, $b=1$, $c=1$, $d=0$.
+2. Teste o determinante: $ad-bc=0-1=-1 \ne 0$.
+3. Acompanhe os polos: $w$ leva 0 em $\infty$ e $\infty$ em 0.
 
-So $1/z$ is Mobius: inversion plus reflection, swapping inside and outside the unit circle.
+Portanto $1/z$ é de Möbius: inversão mais reflexão, trocando o interior e o exterior da circunferência unitária.
 
-## Worked: one over z fixes the unit circle
+## Resolvido: um sobre z fixa a circunferência unitária
 
-Apply $w=1/z$ to $|z|=1$:
-1. Take moduli: $|w|=1/|z|$.
-2. Impose $|z|=1$: then $|w|=1$ as well.
-3. Conclude the unit circle maps onto itself, inside exchanging with outside.
+Aplique $w=1/z$ a $|z|=1$:
+1. Tome os módulos: $|w|=1/|z|$.
+2. Imponha $|z|=1$: então $|w|=1$ também.
+3. Conclua que a circunferência unitária é aplicada sobre si mesma, com o interior trocando com o exterior.
 
-So Mobius maps preserve the circle-line family: this one sends the unit circle to itself while swapping 0 with $\infty$.
+Assim, as transformações de Möbius preservam a família de circunferências e retas: esta leva a circunferência unitária nela mesma enquanto troca 0 com $\infty$.
 
-## Worked: pinning three points with z minus one over z plus one
+## Resolvido: fixando três pontos com z menos um sobre z mais um
 
-Study $w=(z-1)/(z+1)$:
-1. Plug in $z=1$: $w=0/2=0$.
-2. Plug in $z=-1$: the denominator vanishes, so $w=\infty$.
-3. Let $|z|$ grow: $w$ tends to 1.
+Estude $w=(z-1)/(z+1)$:
+1. Substitua $z=1$: $w=0/2=0$.
+2. Substitua $z=-1$: o denominador se anula, então $w=\infty$.
+3. Deixe $|z|$ crescer: $w$ tende a 1.
 
-So one Mobius map sends 1 to 0, $-1$ to $\infty$, and $\infty$ to 1; in general any three distinct points go to any other three, which is 3-transitivity.
+Assim, uma transformação de Möbius leva 1 em 0, $-1$ em $\infty$ e $\infty$ em 1; em geral, quaisquer três pontos distintos vão para quaisquer outros três, o que é a 3-transitividade.

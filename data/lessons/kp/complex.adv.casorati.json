@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify an essential singularity",
-    "section": "Identify an essential singularity",
+    "label": "Identificar uma singularidade essencial",
+    "section": "Identificar uma singularidade essencial",
     "subgoals": [
-      "State the governing relation for the casorati-weierstrass theorem",
-      "Identify the quantities in the identify an essential singularity step",
-      "Carry out the identify an essential singularity computation"
+      "Enunciar a relação fundamental do teorema de Casorati-Weierstrass",
+      "Identificar as grandezas na etapa de identificar uma singularidade essencial",
+      "Realizar o cálculo de identificar uma singularidade essencial"
     ]
   },
   {
-    "label": "Describe the local image",
-    "section": "Describe the local image",
+    "label": "Descrever a imagem local",
+    "section": "Descrever a imagem local",
     "subgoals": [
-      "State the governing relation for the casorati-weierstrass theorem",
-      "Identify the quantities in the describe the local image step",
-      "Carry out the describe the local image computation"
+      "Enunciar a relação fundamental do teorema de Casorati-Weierstrass",
+      "Identificar as grandezas na etapa de descrever a imagem local",
+      "Realizar o cálculo de descrever a imagem local"
     ]
   },
   {
-    "label": "Apply Casorati-Weierstrass",
-    "section": "Apply Casorati-Weierstrass",
+    "label": "Aplicar o teorema de Casorati-Weierstrass",
+    "section": "Aplicar Casorati-Weierstrass",
     "subgoals": [
-      "State the governing relation for the casorati-weierstrass theorem",
-      "Identify the quantities in the apply casorati-weierstrass step",
-      "Carry out the apply casorati-weierstrass computation"
+      "Enunciar a relação fundamental do teorema de Casorati-Weierstrass",
+      "Identificar as grandezas na etapa de aplicar o teorema de Casorati-Weierstrass",
+      "Realizar o cálculo de aplicar o teorema de Casorati-Weierstrass"
     ]
   }
 ]

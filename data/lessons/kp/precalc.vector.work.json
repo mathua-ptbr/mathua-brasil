@@ -1,29 +1,29 @@
 [
   {
-    "label": "Work as a dot product",
-    "section": "Work as a dot product",
+    "label": "Trabalho como produto escalar",
+    "section": "Trabalho como produto escalar",
     "subgoals": [
-      "State the relation used in work as a dot product",
-      "Identify the quantities in the work as a dot product step",
-      "Carry out the work as a dot product computation"
+      "Enunciar a relação usada no trabalho como produto escalar",
+      "Identificar as grandezas na etapa de trabalho como produto escalar",
+      "Realizar o cálculo do trabalho como produto escalar"
     ]
   },
   {
-    "label": "Projection",
-    "section": "Projection",
+    "label": "Projeção",
+    "section": "Projeção",
     "subgoals": [
-      "State the relation used in projection",
-      "Identify the quantities in the projection step",
-      "Carry out the projection computation"
+      "Enunciar a relação usada na projeção",
+      "Identificar as grandezas na etapa de projeção",
+      "Realizar o cálculo da projeção"
     ]
   },
   {
-    "label": "Sign of work",
-    "section": "Sign of work",
+    "label": "Sinal do trabalho",
+    "section": "Sinal do trabalho",
     "subgoals": [
-      "State the relation used in sign of work",
-      "Identify the quantities in the sign of work step",
-      "Carry out the sign of work computation"
+      "Enunciar a relação usada no sinal do trabalho",
+      "Identificar as grandezas na etapa do sinal do trabalho",
+      "Realizar o cálculo do sinal do trabalho"
     ]
   }
 ]

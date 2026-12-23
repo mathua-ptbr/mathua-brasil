@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is a linear system?",
+    "label": "O que é um sistema linear?",
     "section": "O que é um sistema linear?",
     "subgoals": [
-      "Write the m-by-n system in standard coefficient form",
-      "Read a_ij as the x_j multiplier in row i",
-      "Check every variable appears to the first power"
+      "Escrever o sistema m por n na forma padrão de coeficientes",
+      "Ler a_ij como o multiplicador de x_j na linha i",
+      "Verificar que toda variável aparece elevada à primeira potência"
     ]
   },
   {
-    "label": "Omogeneous systems",
+    "label": "Sistemas homogêneos",
     "section": "Sistemas homogêneos",
     "subgoals": [
-      "Set every b_i = 0 for the homogeneous form",
-      "Plug the all-zero vector into every row",
-      "Separate homogeneous from non-homogeneous systems"
+      "Definir cada b_i = 0 para a forma homogênea",
+      "Substituir o vetor nulo em cada linha",
+      "Separar sistemas homogêneos de não homogêneos"
     ]
   },
   {
-    "label": "Why is the matrix form important?",
+    "label": "Por que a forma matricial é importante?",
     "section": "Por que a forma matricial é importante?",
     "subgoals": [
-      "Compress the system into matrix-times-vector form",
-      "Shrink m equations into one row stack",
-      "Run elimination on the compact matrix form"
+      "Comprimir o sistema na forma matriz vezes vetor",
+      "Reduzir m equações a uma pilha de linhas",
+      "Aplicar a eliminação na forma matricial compacta"
     ]
   }
 ]

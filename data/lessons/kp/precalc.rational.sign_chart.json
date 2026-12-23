@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test intervals",
-    "section": "Test intervals",
+    "label": "Testar intervalos",
+    "section": "Intervalos de teste",
     "subgoals": [
-      "State the relation used in test intervals",
-      "Identify the quantities in the test intervals step",
-      "Carry out the test intervals computation"
+      "Enunciar a relação usada ao testar intervalos",
+      "Identificar as quantidades na etapa de testar intervalos",
+      "Executar o cálculo de testar intervalos"
     ]
   },
   {
-    "label": "Zeros and poles",
-    "section": "Zeros and poles",
+    "label": "Zeros e polos",
+    "section": "Zeros e polos",
     "subgoals": [
-      "State the relation used in zeros and poles",
-      "Identify the quantities in the zeros and poles step",
-      "Carry out the zeros and poles computation"
+      "Enunciar a relação usada em zeros e polos",
+      "Identificar as quantidades na etapa de zeros e polos",
+      "Executar o cálculo de zeros e polos"
     ]
   },
   {
-    "label": "Reading the sign",
-    "section": "Reading the sign",
+    "label": "Leitura do sinal",
+    "section": "Leitura do sinal",
     "subgoals": [
-      "State the relation used in reading the sign",
-      "Identify the quantities in the reading the sign step",
-      "Carry out the reading the sign computation"
+      "Enunciar a relação usada na leitura do sinal",
+      "Identificar as quantidades na etapa de leitura do sinal",
+      "Executar o cálculo de leitura do sinal"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "When the degree is one higher",
-    "section": "When the degree is one higher",
+    "label": "Quando o grau é uma unidade maior",
+    "section": "Quando o grau é uma unidade maior",
     "subgoals": [
-      "State the degree condition",
-      "Distinguish it from the horizontal case",
-      "Say what happens at a larger difference"
+      "Enunciar a condição de grau",
+      "Distinguir do caso horizontal",
+      "Dizer o que acontece com uma diferença maior"
     ]
   },
   {
-    "label": "Finding the slope",
-    "section": "Finding the slope",
+    "label": "Encontrar o coeficiente angular",
+    "section": "Encontrando a inclinação",
     "subgoals": [
-      "Divide the numerator by the denominator",
-      "Read the slope from the quotient",
-      "Work a small example"
+      "Dividir o numerador pelo denominador",
+      "Ler o coeficiente angular no quociente",
+      "Resolver um exemplo pequeno"
     ]
   },
   {
-    "label": "The polynomial division behind it",
-    "section": "The polynomial division behind it",
+    "label": "A divisão de polinômios por trás disso",
+    "section": "A divisão de polinômios por trás disso",
     "subgoals": [
-      "Write the division identity",
-      "See why the remainder vanishes",
-      "Explain the horizontal case the same way"
+      "Escrever a identidade da divisão",
+      "Ver por que o resto se anula",
+      "Explicar o caso horizontal da mesma forma"
     ]
   }
 ]

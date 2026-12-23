@@ -1,23 +1,23 @@
-# Evaluating logarithms
+# Calculando logaritmos
 
-## The definition
+## A definição
 
-\(\log_a b\) is the exponent that turns \(a\) into \(b\): it is the \(x\) with \(a^x = b\). So \(\log_2 8 = 3\) because \(2^3 = 8\), and the definition is the whole method for exact values.
+\(\log_a b\) é o expoente que transforma \(a\) em \(b\): é o \(x\) tal que \(a^x = b\). Assim, \(\log_2 8 = 3\) porque \(2^3 = 8\), e a definição é todo o método para valores exatos.
 
-Reading a logarithm as "what power" is what keeps the arithmetic manageable. Treating it as a function to be computed invites a calculator where recognition would do.
+Ler um logaritmo como "qual potência" é o que mantém a aritmética administrável. Tratá-lo como uma função a ser calculada convida ao uso de uma calculadora onde o reconhecimento bastaria.
 
-## The rules
+## As regras
 
-The three rules follow from the exponent rules: a product becomes a sum, a quotient a difference, and a power pulls its exponent out as a factor.
+As três regras decorrem das propriedades das potências: um produto vira uma soma, um quociente vira uma diferença, e uma potência puxa seu expoente para fora como um fator.
 
 \[
 \log_a(xy) = \log_a x + \log_a y, \qquad \log_a\frac{x}{y} = \log_a x - \log_a y, \qquad \log_a x^k = k\log_a x.
 \]
 
-The bases must match for any of them to apply, which is why converting to a common base is often the first step of a longer calculation.
+As bases devem ser iguais para que qualquer uma delas se aplique, e é por isso que converter para uma base comum costuma ser o primeiro passo de um cálculo mais longo.
 
-## Common values
+## Valores comuns
 
-\(\log_a 1 = 0\) for every base, \(\log_a a = 1\), and \(\log_a a^k = k\). Those three cover most exact evaluations and are worth recognising rather than deriving each time.
+\(\log_a 1 = 0\) para toda base, \(\log_a a = 1\), e \(\log_a a^k = k\). Esses três cobrem a maioria dos cálculos exatos e vale a pena reconhecê-los em vez de deduzi-los a cada vez.
 
-A logarithm of a non-positive number is undefined over the reals, which is why the domain of a logarithmic function is restricted rather than an afterthought.
+O logaritmo de um número não positivo é indefinido nos reais, e é por isso que o domínio de uma função logarítmica é restrito, e não uma consideração secundária.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Product and quotient",
-    "section": "Product and quotient",
+    "label": "Produto e quociente",
+    "section": "Produto e quociente",
     "subgoals": [
-      "Split a product",
-      "Split a quotient",
-      "Keep the base"
+      "Separar um produto",
+      "Separar um quociente",
+      "Manter a base"
     ]
   },
   {
-    "label": "Power rule",
-    "section": "Power rule",
+    "label": "Regra da potência",
+    "section": "Regra da potência",
     "subgoals": [
-      "Move the exponent",
-      "Multiply the log",
-      "Isolate the unknown"
+      "Mover o expoente",
+      "Multiplicar o logaritmo",
+      "Isolar a incógnita"
     ]
   },
   {
-    "label": "Validity",
-    "section": "Validity",
+    "label": "Validade",
+    "section": "Validade",
     "subgoals": [
-      "Require positive arguments",
-      "Track restrictions",
-      "Check the solution"
+      "Exigir argumentos positivos",
+      "Acompanhar as restrições",
+      "Verificar a solução"
     ]
   }
 ]

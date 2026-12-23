@@ -1,21 +1,21 @@
-# Residues at simple poles
+# Resíduos em polos simples
 
-The **residue** of a function at a pole is the coefficient of \((z - z_0)^{-1}\) in its Laurent series there. At a **simple pole**, one where that term is the most singular, the coefficient has a one-line formula: \(\operatorname{Res}(f, z_0) = \lim_{z\to z_0} (z - z_0)f(z)\).
+O **resíduo** de uma função em um polo é o coeficiente de \((z - z_0)^{-1}\) em sua série de Laurent nesse ponto. Em um **polo simples**, aquele em que esse termo é o mais singular, o coeficiente tem uma fórmula de uma linha: \(\operatorname{Res}(f, z_0) = \lim_{z\to z_0} (z - z_0)f(z)\).
 
-## The limit formula
+## A fórmula do limite
 
-If \(f(z) = \frac{g(z)}{z - z_0}\) with \(g\) analytic and nonzero at \(z_0\), then multiplying by \(z - z_0\) leaves \(g(z)\), and the limit is \(g(z_0)\). That is the residue.
+Se \(f(z) = \frac{g(z)}{z - z_0}\) com \(g\) analítica e não nula em \(z_0\), então multiplicar por \(z - z_0\) deixa \(g(z)\), e o limite é \(g(z_0)\). Esse é o resíduo.
 
-The formula requires the pole to be simple: if \(f\) has \(1/(z-z_0)^2\), multiplying by \(z-z_0\) still leaves a pole and the limit does not exist.
+A fórmula exige que o polo seja simples: se \(f\) tem \(1/(z-z_0)^2\), multiplicar por \(z-z_0\) ainda deixa um polo e o limite não existe.
 
-## Why simple poles are easy
+## Por que polos simples são fáceis
 
-The residue is the coefficient that survives the residue theorem's integral, so computing it is the step that turns a contour integral into arithmetic. For a simple pole no series expansion is needed, only a substitution.
+O resíduo é o coeficiente que sobrevive à integral do teorema dos resíduos, então calculá-lo é o passo que transforma uma integral de contorno em aritmética. Para um polo simples não é necessária nenhuma expansão em série, apenas uma substituição.
 
-For a rational function \(\frac{P(z)}{Q(z)}\) with a simple zero of \(Q\) at \(z_0\), the residue is \(\frac{P(z_0)}{Q'(z_0)}\), which is the same limit in quotient form.
+Para uma função racional \(\frac{P(z)}{Q(z)}\) com um zero simples de \(Q\) em \(z_0\), o resíduo é \(\frac{P(z_0)}{Q'(z_0)}\), que é o mesmo limite na forma de quociente.
 
-## A worked residue
+## Um resíduo resolvido
 
-Take \(f(z) = \frac{5z+i}{z - (1+i)}\), which has a simple pole at \(z_0 = 1+i\). The residue is the numerator at \(z_0\): \(5(1+i) + i = 5 + 6i\).
+Tome \(f(z) = \frac{5z+i}{z - (1+i)}\), que tem um polo simples em \(z_0 = 1+i\). O resíduo é o numerador em \(z_0\): \(5(1+i) + i = 5 + 6i\).
 
-The check is the definition: \((z - (1+i))f(z) = 5z + i\) everywhere except at the pole, and its limit there is \(5 + 6i\).
+A verificação é a definição: \((z - (1+i))f(z) = 5z + i\) em todos os pontos exceto no polo, e seu limite ali é \(5 + 6i\).

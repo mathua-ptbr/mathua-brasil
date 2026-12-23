@@ -1,17 +1,17 @@
-# The Weierstrass factorization theorem
+# O teorema da fatoração de Weierstrass
 
-The Weierstrass factorization theorem writes an entire function as a product over its zeros.
+O teorema da fatoração de Weierstrass escreve uma função inteira como um produto sobre seus zeros.
 
-## List the zeros
+## Liste os zeros
 
-The zeros of an entire function are isolated unless the function is identically zero. Their multiplicities are part of the data. The product must reproduce every zero with the correct order.
+Os zeros de uma função inteira são isolados, a menos que a função seja identicamente nula. Suas multiplicidades fazem parte dos dados. O produto deve reproduzir cada zero com a ordem correta.
 
-## Determine the order
+## Determine a ordem
 
-The order of a zero is its multiplicity. A simple zero contributes one factor. A zero of order m contributes the factor raised to m.
+A ordem de um zero é sua multiplicidade. Um zero simples contribui com um fator. Um zero de ordem m contribui com o fator elevado a m.
 
-## Build the product
+## Construa o produto
 
-The product uses elementary factors to make the infinite product converge. A finite number of zeros needs only the factors z minus z sub k. Infinitely many zeros need the exponential convergence factors.
+O produto usa fatores elementares para fazer o produto infinito convergir. Um número finito de zeros precisa apenas dos fatores z menos z índice k. Infinitos zeros precisam dos fatores exponenciais de convergência.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

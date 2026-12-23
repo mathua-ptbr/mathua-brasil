@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compare two functions on a contour",
-    "section": "Compare two functions on a contour",
+    "label": "Comparar duas funções em um contorno",
+    "section": "Comparar duas funções sobre um contorno",
     "subgoals": [
-      "State the governing relation for rouch\u00e9's theorem",
-      "Identify the quantities in the compare two functions on a contour step",
-      "Carry out the compare two functions on a contour computation"
+      "Enunciar a relação que rege o teorema de Rouché",
+      "Identificar as grandezas na etapa de comparar duas funções em um contorno",
+      "Realizar o cálculo de comparar duas funções em um contorno"
     ]
   },
   {
-    "label": "Count zeros",
-    "section": "Count zeros",
+    "label": "Contar zeros",
+    "section": "Contar zeros",
     "subgoals": [
-      "State the governing relation for rouch\u00e9's theorem",
-      "Identify the quantities in the count zeros step",
-      "Carry out the count zeros computation"
+      "Enunciar a relação que rege o teorema de Rouché",
+      "Identificar as grandezas na etapa de contar zeros",
+      "Realizar o cálculo de contar zeros"
     ]
   },
   {
-    "label": "Apply the conclusion",
-    "section": "Apply the conclusion",
+    "label": "Aplicar a conclusão",
+    "section": "Aplicar a conclusão",
     "subgoals": [
-      "State the governing relation for rouch\u00e9's theorem",
-      "Identify the quantities in the apply the conclusion step",
-      "Carry out the apply the conclusion computation"
+      "Enunciar a relação que rege o teorema de Rouché",
+      "Identificar as grandezas na etapa de aplicar a conclusão",
+      "Realizar o cálculo de aplicar a conclusão"
     ]
   }
 ]

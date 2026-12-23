@@ -1,18 +1,18 @@
-# Parametric equations of conics
+# Equações paramétricas das cônicas
 
-A conic can be described by a parameter instead of a single implicit equation. The parameter traces the curve as it varies.
+Uma cônica pode ser descrita por um parâmetro em vez de uma única equação implícita. O parâmetro percorre a curva à medida que varia.
 
-## Parametric coordinates
+## Coordenadas paramétricas
 
-A circle uses cosine and sine. An ellipse scales those coordinates by its semi-axes. A hyperbola uses hyperbolic functions or a rational parameterization.
+Uma circunferência usa cosseno e seno. Uma elipse escala essas coordenadas pelos seus semieixos. Uma hipérbole usa funções hiperbólicas ou uma parametrização racional.
 
-## Eliminating the parameter
+## Eliminação do parâmetro
 
-Solve one coordinate for the parameter and substitute into the other. The result is the implicit equation of the conic. The parameter range determines which arc is traced.
+Resolva uma coordenada para o parâmetro e substitua na outra. O resultado é a equação implícita da cônica. O intervalo do parâmetro determina qual arco é percorrido.
 
-## Identifying the conic
+## Identificação da cônica
 
-The squared terms and their signs identify the conic type. Equal positive coefficients give a circle. Different positive coefficients give an ellipse and opposite signs give a hyperbola.
+Os termos quadráticos e seus sinais identificam o tipo de cônica. Coeficientes positivos iguais dão uma circunferência. Coeficientes positivos diferentes dão uma elipse e sinais opostos dão uma hipérbole.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

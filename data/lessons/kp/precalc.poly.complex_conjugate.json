@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why the pairs appear",
-    "section": "Why the pairs appear",
+    "label": "Por que os pares aparecem",
+    "section": "Por que os pares aparecem",
     "subgoals": [
-      "State the conjugate-root theorem",
-      "Explain why conjugation preserves it",
-      "Say why the coefficients must be real"
+      "Enunciar o teorema da raiz conjugada",
+      "Explicar por que a conjugação o preserva",
+      "Dizer por que os coeficientes devem ser reais"
     ]
   },
   {
-    "label": "Building the quadratic factor",
-    "section": "Building the quadratic factor",
+    "label": "Construindo o fator quadrático",
+    "section": "Construindo o fator quadrático",
     "subgoals": [
-      "Multiply the conjugate pair",
-      "Recover the coefficient of x",
-      "Recognise an irreducible factor"
+      "Multiplicar o par conjugado",
+      "Recuperar o coeficiente de x",
+      "Reconhecer um fator irredutível"
     ]
   },
   {
-    "label": "What it implies for odd degrees",
-    "section": "What it implies for odd degrees",
+    "label": "O que isso implica para graus ímpares",
+    "section": "O que isso implica para graus ímpares",
     "subgoals": [
-      "Guarantee a real root",
-      "See why even degrees have no guarantee",
-      "Give an example with no real root"
+      "Garantir uma raiz real",
+      "Ver por que graus pares não têm garantia",
+      "Dar um exemplo sem raiz real"
     ]
   }
 ]

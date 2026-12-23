@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: argument of 1+i",
-    "section": "Worked: argument of 1+i",
+    "label": "Resolvido: argumento de 1+i",
+    "section": "Resolvido: argumento de 1+i",
     "subgoals": [
-      "Locate the quadrant of 1+i",
-      "Take arctan of the ratio b/a",
-      "Confirm against the polar form"
+      "Localizar o quadrante de 1+i",
+      "Calcular o arco-tangente da razão b/a",
+      "Confirmar com a forma polar"
     ]
   },
   {
-    "label": "Worked: arguments on the axes",
-    "section": "Worked: arguments on the axes",
+    "label": "Resolvido: argumentos sobre os eixos",
+    "section": "Resolvido: argumentos sobre os eixos",
     "subgoals": [
-      "Point 1 along the positive real axis",
-      "Point i straight up the imaginary axis",
-      "Point -1 along the negative real axis"
+      "Apontar 1 ao longo do eixo real positivo",
+      "Apontar i para cima no eixo imaginário",
+      "Apontar -1 ao longo do eixo real negativo"
     ]
   },
   {
-    "label": "Worked: arguments add under multiplication",
-    "section": "Worked: arguments add under multiplication",
+    "label": "Resolvido: os argumentos se somam na multiplicação",
+    "section": "Resolvido: argumentos se somam na multiplicação",
     "subgoals": [
-      "Add the two factor arguments",
-      "Multiply out (1+i)(1+i)",
-      "Check the product argument against the sum"
+      "Somar os argumentos dos dois fatores",
+      "Desenvolver (1+i)(1+i)",
+      "Conferir o argumento do produto com a soma"
     ]
   }
 ]

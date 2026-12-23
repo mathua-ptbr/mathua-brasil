@@ -1,21 +1,21 @@
-# Conjugate pairs
+# Pares conjugados
 
-A real polynomial has nonreal roots in conjugate pairs, so their number is even.
+Um polinômio real tem raízes não reais em pares conjugados, portanto o número delas é par.
 
-## The pairing
+## O emparelhamento
 
-If \(p\) has real coefficients and \(p(z)=0\), then \(p(\bar z)=\overline{p(z)}=0\) as well.
+Se \(p\) tem coeficientes reais e \(p(z)=0\), então \(p(\bar z)=\overline{p(z)}=0\) também.
 
-## Counting
+## Contagem
 
-Nonreal roots therefore come in pairs, and the count of nonreal roots is even.
+As raízes não reais, portanto, vêm em pares, e a contagem de raízes não reais é par.
 
-## Odd degree
+## Grau ímpar
 
-An odd-degree real polynomial has at least one real root, because the nonreal roots cannot account for the odd degree alone.
+Um polinômio real de grau ímpar tem pelo menos uma raiz real, porque as raízes não reais não podem, sozinhas, responder pelo grau ímpar.
 
-To check your understanding, conjugate a root, count nonreal roots and use the degree parity.
+Para verificar seu entendimento, conjugue uma raiz, conte as raízes não reais e use a paridade do grau.
 
-Complex conjugation pairs the nonreal roots of every real polynomial.
+A conjugação complexa emparelha as raízes não reais de todo polinômio real.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

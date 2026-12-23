@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equation",
-    "section": "Equation",
+    "label": "Equação",
+    "section": "Equação",
     "subgoals": [
-      "Write the squared equation",
-      "Expand the modulus",
-      "Read the radius"
+      "Escrever a equação ao quadrado",
+      "Expandir o módulo",
+      "Identificar o raio"
     ]
   },
   {
-    "label": "Centre and radius",
-    "section": "Centre and radius",
+    "label": "Centro e raio",
+    "section": "Centro e raio",
     "subgoals": [
-      "Complete the square",
-      "Recover the centre",
-      "Recover the radius"
+      "Completar o quadrado",
+      "Recuperar o centro",
+      "Recuperar o raio"
     ]
   },
   {
-    "label": "Diameter form",
-    "section": "Diameter form",
+    "label": "Forma com diâmetro",
+    "section": "Forma do diâmetro",
     "subgoals": [
-      "Average the endpoints",
-      "Compute the diameter",
-      "Halve the squared length"
+      "Calcular a média dos extremos",
+      "Calcular o diâmetro",
+      "Dividir por dois o comprimento ao quadrado"
     ]
   }
 ]

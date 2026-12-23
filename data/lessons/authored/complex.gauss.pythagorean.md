@@ -1,21 +1,21 @@
-# Pythagorean triples from squares
+# Ternos pitagóricos a partir de quadrados
 
-Squaring a+bi gives (a^2-b^2)+2abi, and its modulus gives a Pythagorean triple. Every primitive triple arises this way.
+Elevar \(a+bi\) ao quadrado dá \((a^2-b^2)+2abi\), e seu módulo fornece um terno pitagórico. Todo terno primitivo surge dessa forma.
 
-## Squaring
+## Elevar ao quadrado
 
-The square of \(a+bi\) has real part \(a^{2}-b^{2}\) and imaginary part \(2ab\), so its norm is \((a^{2}+b^{2})^{2}\).
+O quadrado de \(a+bi\) tem parte real \(a^{2}-b^{2}\) e parte imaginária \(2ab\), então sua norma é \((a^{2}+b^{2})^{2}\).
 
-## The triple
+## O terno
 
-The legs are \(|a^{2}-b^{2}|\) and \(2ab\), and the hypotenuse is \(a^{2}+b^{2}\).
+Os catetos são \(|a^{2}-b^{2}|\) e \(2ab\), e a hipotenusa é \(a^{2}+b^{2}\).
 
-## Perimeter and hypotenuse
+## Perímetro e hipotenusa
 
-The perimeter is the sum of the two legs and the hypotenuse, and the hypotenuse is the norm of \(a+bi\).
+O perímetro é a soma dos dois catetos e da hipotenusa, e a hipotenusa é a norma de \(a+bi\).
 
-To check your understanding, compute the real part, read the legs and sum the three sides.
+Para verificar seu entendimento, calcule a parte real, leia os catetos e some os três lados.
 
-One complex square produces one Pythagorean triple, with the norm as hypotenuse.
+Um quadrado de número complexo produz um terno pitagórico, com a norma como hipotenusa.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

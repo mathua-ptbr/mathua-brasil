@@ -1,21 +1,21 @@
-# Fixed points of Möbius transformations
+# Pontos fixos de transformações de Möbius
 
-A **Möbius transformation** is \(f(z) = \frac{az+b}{cz+d}\) with \(ad - bc \neq 0\), and a **fixed point** is a \(z\) with \(f(z) = z\). Setting the two equal clears the denominator into a quadratic, so a Möbius transformation has at most two fixed points.
+Uma **transformação de Möbius** é \(f(z) = \frac{az+b}{cz+d}\) com \(ad - bc \neq 0\), e um **ponto fixo** é um \(z\) com \(f(z) = z\). Igualando as duas expressões, elimina-se o denominador e obtém-se uma equação do 2º grau, de modo que uma transformação de Möbius tem no máximo dois pontos fixos.
 
-## Setting z equal to f(z)
+## Igualando z a f(z)
 
-The equation \(z = \frac{az+b}{cz+d}\) becomes \(z(cz+d) = az+b\) once the denominator is cleared, and that is \(cz^2 + (d-a)z - b = 0\).
+A equação \(z = \frac{az+b}{cz+d}\) torna-se \(z(cz+d) = az+b\) depois de eliminar o denominador, e isso é \(cz^2 + (d-a)z - b = 0\).
 
-The coefficient of \(z^2\) is \(c\). When \(c = 0\) the map is affine and the equation is linear, with one fixed point unless the map is the identity.
+O coeficiente de \(z^2\) é \(c\). Quando \(c = 0\), a transformação é afim e a equação é do 1º grau, com um ponto fixo, a menos que a transformação seja a identidade.
 
-## The quadratic that follows
+## A equação do 2º grau que resulta
 
-For \(f(z) = \frac{2z+3}{z+4}\): \(z(z+4) = 2z+3\), so \(z^2 + 2z - 3 = 0\), and the roots are 1 and \(-3\).
+Para \(f(z) = \frac{2z+3}{z+4}\): \(z(z+4) = 2z+3\), logo \(z^2 + 2z - 3 = 0\), e as raízes são 1 e \(-3\).
 
-The two roots are the fixed points, and they can be real, complex, or a repeated pair. A repeated fixed point is called parabolic, and the map is then conjugate to a translation.
+As duas raízes são os pontos fixos, e elas podem ser reais, complexas ou um par repetido. Um ponto fixo repetido é chamado parabólico, e a transformação é então conjugada a uma translação.
 
-## Choosing the root
+## Escolhendo a raiz
 
-When a question asks for one fixed point, the rule that selects it has to be stated: "the one with the larger real part" is a total order on two distinct roots unless they share a real part, and then the imaginary part decides.
+Quando uma questão pede um ponto fixo, a regra que o seleciona precisa ser enunciada: "o de maior parte real" é uma ordem total sobre duas raízes distintas, a menos que elas tenham a mesma parte real, e nesse caso a parte imaginária decide.
 
-For the example above the larger real part belongs to 1, so the answer is 1, not \(-3\). The choice matters because the two points are different answers to the same equation.
+No exemplo acima, a maior parte real pertence a 1, então a resposta é 1, e não \(-3\). A escolha importa porque os dois pontos são respostas diferentes para a mesma equação.

@@ -1,21 +1,21 @@
-# Units of the Gaussian integers
+# Unidades dos inteiros gaussianos
 
-A unit is a Gaussian integer whose inverse is also a Gaussian integer. There are exactly four: 1, -1, i and -i.
+Uma unidade é um inteiro gaussiano cujo inverso também é um inteiro gaussiano. Existem exatamente quatro: 1, -1, i e -i.
 
-## The four units
+## As quatro unidades
 
-A unit must have norm one, and the only integer solutions of \(a^{2}+b^{2}=1\) are \((\pm1,0)\) and \((0,\pm1)\).
+Uma unidade deve ter norma um, e as únicas soluções inteiras de \(a^{2}+b^{2}=1\) são \((\pm1,0)\) e \((0,\pm1)\).
 
-## Multiplication by a unit
+## Multiplicação por uma unidade
 
-Multiplying by \(i\) rotates a Gaussian integer by a quarter turn. Multiplication by \(-1\) negates both parts.
+Multiplicar por \(i\) gira um inteiro gaussiano em um quarto de volta. Multiplicar por \(-1\) troca o sinal de ambas as partes.
 
-## Associates
+## Associados
 
-Two Gaussian integers are associates when they differ by a unit. Every nonzero element has four associates, all with the same norm.
+Dois inteiros gaussianos são associados quando diferem por uma unidade. Todo elemento não nulo tem quatro associados, todos com a mesma norma.
 
-To check your understanding, count the units, apply a quarter turn and identify an associate.
+Para verificar sua compreensão, conte as unidades, aplique um quarto de volta e identifique um associado.
 
-Units are the only Gaussian integers with an inverse, and there are four of them.
+As unidades são os únicos inteiros gaussianos que têm inverso, e existem quatro delas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

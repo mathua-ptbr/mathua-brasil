@@ -1,30 +1,30 @@
-# Modulus of a Complex Number
+# Módulo de um Número Complexo
 
-**Modulus:** For $z=a+bi$, the modulus is $|z|=\sqrt{a^2+b^2}$, the distance from $z$ to the origin. It satisfies $|z|^2=z\bar{z}$.
+**Módulo:** Para $z=a+bi$, o módulo é $|z|=\sqrt{a^2+b^2}$, a distância de $z$ até a origem. Ele satisfaz $|z|^2=z\bar{z}$.
 
-## Worked: modulus of 3+4i
+## Resolvido: módulo de 3+4i
 
-Find $|3+4i|$:
-1. Square the parts: $a^2=9$ and $b^2=16$.
-2. Add: $|z|^2=9+16=25$.
-3. Take the root: $|z|=\sqrt{25}=5$.
+Calcule $|3+4i|$:
+1. Eleve as partes ao quadrado: $a^2=9$ e $b^2=16$.
+2. Some: $|z|^2=9+16=25$.
+3. Extraia a raiz: $|z|=\sqrt{25}=5$.
 
-So the modulus is ordinary Euclidean distance: $|a+bi|$ is the hypotenuse of the right triangle with legs $|a|$ and $|b|$.
+Assim, o módulo é a distância euclidiana comum: $|a+bi|$ é a hipotenusa do triângulo retângulo cujos catetos medem $|a|$ e $|b|$.
 
-## Worked: modulus squared via the conjugate
+## Resolvido: módulo ao quadrado pelo conjugado
 
-Check $|z|^2=z\bar{z}$ on $z=3+4i$:
-1. Form the conjugate: $\bar{z}=3-4i$.
-2. Multiply: $z\bar{z}=(3+4i)(3-4i)=9+12i-12i+16=25$.
-3. Compare with $|z|^2=25$ from the previous computation, they agree.
+Verifique $|z|^2=z\bar{z}$ para $z=3+4i$:
+1. Forme o conjugado: $\bar{z}=3-4i$.
+2. Multiplique: $z\bar{z}=(3+4i)(3-4i)=9+12i-12i+16=25$.
+3. Compare com $|z|^2=25$ do cálculo anterior; eles coincidem.
 
-So $|z|^2=z\bar{z}$ in general: the cross terms cancel, leaving $a^2+b^2$.
+Portanto, $|z|^2=z\bar{z}$ em geral: os termos cruzados se cancelam, restando $a^2+b^2$.
 
-## Worked: triangle inequality on two vectors
+## Resolvido: desigualdade triangular com dois vetores
 
-Test $|z+w| \le |z|+|w|$ with $z=3+4i$ and $w=5+12i$:
-1. Read the moduli: $|z|=5$ and $|w|=13$, so $|z|+|w|=18$.
-2. Add: $z+w=8+16i$.
-3. Take the modulus: $|z+w|=\sqrt{64+256}=\sqrt{320}$, and $\sqrt{320} < 18$ since $18^2=324$.
+Teste $|z+w| \le |z|+|w|$ com $z=3+4i$ e $w=5+12i$:
+1. Leia os módulos: $|z|=5$ e $|w|=13$, logo $|z|+|w|=18$.
+2. Some: $z+w=8+16i$.
+3. Calcule o módulo: $|z+w|=\sqrt{64+256}=\sqrt{320}$, e $\sqrt{320} < 18$, pois $18^2=324$.
 
-So $|z+w| \le |z|+|w|$ holds here; in general the direct path never exceeds the detour through $w$.
+Assim, $|z+w| \le |z|+|w|$ vale aqui; em geral, o caminho direto nunca excede o desvio passando por $w$.

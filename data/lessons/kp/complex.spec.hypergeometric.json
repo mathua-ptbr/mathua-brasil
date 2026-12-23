@@ -1,29 +1,29 @@
 [
   {
-    "label": "Series",
-    "section": "Series",
+    "label": "Série",
+    "section": "Série",
     "subgoals": [
-      "Read the parameters",
-      "Form the first terms",
-      "Check the ratio"
+      "Ler os parâmetros",
+      "Formar os primeiros termos",
+      "Verificar a razão"
     ]
   },
   {
-    "label": "Gauss value",
-    "section": "Gauss value",
+    "label": "Valor de Gauss",
+    "section": "Valor de Gauss",
     "subgoals": [
-      "Apply the Gauss formula",
-      "Cancel the gammas",
-      "Read the value"
+      "Aplicar a fórmula de Gauss",
+      "Cancelar as funções gama",
+      "Ler o valor"
     ]
   },
   {
-    "label": "Special cases",
-    "section": "Special cases",
+    "label": "Casos especiais",
+    "section": "Casos especiais",
     "subgoals": [
-      "Reduce a parameter",
-      "Recognise the series",
-      "Check the sum"
+      "Reduzir um parâmetro",
+      "Reconhecer a série",
+      "Verificar a soma"
     ]
   }
 ]

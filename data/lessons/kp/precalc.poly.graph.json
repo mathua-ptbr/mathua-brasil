@@ -1,16 +1,16 @@
 [
   {
-    "label": "End behavior",
-    "section": "End behavior",
+    "label": "Comportamento no infinito",
+    "section": "Comportamento no infinito",
     "subgoals": [
-      "The degree controls what happens far to the left and far to the right.",
-      "An even degree sends both ends the same way.",
-      "An odd degree sends the two ends in opposite directions."
+      "O grau controla o que acontece bem à esquerda e bem à direita.",
+      "Um grau par leva as duas extremidades para o mesmo lado.",
+      "Um grau ímpar leva as duas extremidades para lados opostos."
     ],
     "visual": {
       "type": "function.graph",
-      "title": "The degree and the sign decide the ends",
-      "caption": "For y = −x³, the degree is odd, so the two ends go opposite ways. The negative leading coefficient sends the left end up and the right end down. Change the family and scale to watch the pattern; the readout names both ends.",
+      "title": "O grau e o sinal decidem as extremidades",
+      "caption": "Para y = −x³, o grau é ímpar, então as duas extremidades vão para lados opostos. O coeficiente líder negativo leva a extremidade esquerda para cima e a direita para baixo. Mude a família e a escala para observar o padrão; a leitura nomeia as duas extremidades.",
       "params": {
         "family": "cubic",
         "a": -1,
@@ -19,33 +19,33 @@
         "showInverse": false
       },
       "predict": {
-        "question": "For y = −x³, what happens at the far left and far right?",
+        "question": "Para y = −x³, o que acontece bem à esquerda e bem à direita?",
         "options": [
-          "Both ends go to +∞",
-          "Both ends go to −∞",
-          "The left end goes to +∞ and the right end to −∞"
+          "As duas extremidades vão para +∞",
+          "As duas extremidades vão para −∞",
+          "A extremidade esquerda vai para +∞ e a direita para −∞"
         ],
         "answer": 2,
-        "explain": "An odd degree sends the ends opposite ways. The negative leading coefficient reverses the usual cubic pattern, so x → −∞ gives y → +∞ and x → +∞ gives y → −∞."
+        "explain": "Um grau ímpar leva as extremidades para lados opostos. O coeficiente líder negativo inverte o padrão usual do cúbico, então x → −∞ dá y → +∞ e x → +∞ dá y → −∞."
       }
     }
   },
   {
-    "label": "Zeros and multiplicity",
-    "section": "Zeros and multiplicity",
+    "label": "Zeros e multiplicidade",
+    "section": "Zeros e multiplicidade",
     "subgoals": [
-      "A zero of odd multiplicity crosses the axis.",
-      "A zero of even multiplicity touches the axis and turns back.",
-      "The multiplicity also controls how flat the graph looks at that zero."
+      "Um zero de multiplicidade ímpar cruza o eixo.",
+      "Um zero de multiplicidade par toca o eixo e volta.",
+      "A multiplicidade também controla o quão achatado o gráfico parece nesse zero."
     ]
   },
   {
-    "label": "Turning points",
-    "section": "Turning points",
+    "label": "Pontos de inflexão",
+    "section": "Pontos de extremo",
     "subgoals": [
-      "A polynomial of degree n has at most n - 1 turning points.",
-      "The graph can have fewer turning points than the maximum.",
-      "Combine end behavior, zeros and turning points into one sketch."
+      "Um polinômio de grau n tem no máximo n - 1 pontos de inflexão.",
+      "O gráfico pode ter menos pontos de inflexão que o máximo.",
+      "Combine comportamento no infinito, zeros e pontos de inflexão em um único esboço."
     ]
   }
 ]

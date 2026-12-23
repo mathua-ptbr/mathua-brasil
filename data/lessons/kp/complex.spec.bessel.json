@@ -1,29 +1,29 @@
 [
   {
-    "label": "At zero",
-    "section": "At zero",
+    "label": "Em zero",
+    "section": "Em zero",
     "subgoals": [
-      "Evaluate order zero",
-      "Evaluate a positive order",
-      "Check the vanishing"
+      "Calcular a ordem zero",
+      "Calcular uma ordem positiva",
+      "Verificar o anulamento"
     ]
   },
   {
-    "label": "Parity",
-    "section": "Parity",
+    "label": "Paridade",
+    "section": "Paridade",
     "subgoals": [
-      "Apply the sign rule",
-      "Relate the orders",
-      "Check an odd case"
+      "Aplicar a regra de sinal",
+      "Relacionar as ordens",
+      "Verificar um caso ímpar"
     ]
   },
   {
-    "label": "Series",
-    "section": "Series",
+    "label": "Série",
+    "section": "Série",
     "subgoals": [
-      "Read the leading power",
-      "Compute the coefficient",
-      "Check the factorial"
+      "Identificar a potência dominante",
+      "Calcular o coeficiente",
+      "Verificar o fatorial"
     ]
   }
 ]

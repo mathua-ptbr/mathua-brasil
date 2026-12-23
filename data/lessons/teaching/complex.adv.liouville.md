@@ -1,26 +1,25 @@
-# Liouville's Theorem
+# Teorema de Liouville
 
-## Bounded entire functions
+## Funções inteiras limitadas
 
-Liouville's theorem states that a bounded entire function is constant. An entire function is analytic on the whole complex plane, and bounded means that its modulus is at most some fixed number everywhere. The theorem is surprising because real differentiable functions can be bounded and nonconstant, such as sine and cosine.
+O teorema de Liouville afirma que uma função inteira limitada é constante. Uma função inteira é analítica em todo o plano complexo, e limitada significa que seu módulo é no máximo algum número fixo em todos os pontos. O teorema é surpreendente porque funções diferenciáveis reais podem ser limitadas e não constantes, como o seno e o cosseno.
 
-The proof uses Cauchy's estimate for the first derivative. On a circle of radius r around any point, the derivative is bounded by the maximum modulus on that circle divided by r. Letting r grow makes the bound tend to zero, so the derivative vanishes everywhere. A function with zero derivative on a connected domain is constant.
+A demonstração usa a estimativa de Cauchy para a primeira derivada. Sobre uma circunferência de raio r em torno de qualquer ponto, a derivada é limitada pelo módulo máximo nessa circunferência dividido por r. Fazer r crescer faz a cota tender a zero, então a derivada se anula em todos os pontos. Uma função com derivada nula em um domínio conexo é constante.
 
-An equivalent statement is that a nonconstant entire function is unbounded. This form is often easier to apply: if a problem gives a nonconstant entire function and claims a global bound, the claim is false. Polynomials of positive degree, the exponential and sine are all unbounded on the complex plane.
+Uma afirmação equivalente é que uma função inteira não constante é ilimitada. Essa forma costuma ser mais fácil de aplicar: se um problema fornece uma função inteira não constante e afirma uma cota global, a afirmação é falsa. Polinômios de grau positivo, a exponencial e o seno são todos ilimitados no plano complexo.
 
-## The proof
+## A demonstração
 
-The estimate is the heart of the proof. Analyticity gives a power series at each point, and Cauchy's integral formula gives the derivative as an integral over a circle. The modulus of the integral is at most the length of the circle times the maximum of the integrand, which produces the factor of r in the denominator.
+A estimativa é o coração da demonstração. A analiticidade fornece uma série de potências em cada ponto, e a fórmula integral de Cauchy fornece a derivada como uma integral sobre uma circunferência. O módulo da integral é no máximo o comprimento da circunferência vezes o máximo do integrando, o que produz o fator de r no denominador.
 
-Letting the radius tend to infinity is legitimate because the function is entire, so the circle can be chosen as large as we like. The bound on the derivative tends to zero, and since the point was arbitrary, the derivative is identically zero. Connectedness of the plane then forces the function to be constant.
+Fazer o raio tender ao infinito é legítimo porque a função é inteira, então a circunferência pode ser escolhida tão grande quanto quisermos. A cota sobre a derivada tende a zero e, como o ponto era arbitrário, a derivada é identicamente nula. A conexidade do plano então força a função a ser constante.
 
-The theorem has a converse in spirit: constants are exactly the bounded entire functions. That classification is the first step in many arguments. For instance, if an entire function misses a value, one can compose with a Möbius map and apply Liouville to prove a stronger result, which leads toward Picard's theorem.
+O teorema tem uma recíproca em espírito: as constantes são exatamente as funções inteiras limitadas. Essa classificação é o primeiro passo em muitos argumentos. Por exemplo, se uma função inteira não assume um valor, pode-se compor com uma transformação de Möbius e aplicar Liouville para provar um resultado mais forte, o que conduz ao teorema de Picard.
 
-## Polynomial growth
+## Crescimento polinomial
 
-A useful generalization says that if an entire function grows at most like a constant times the n-th power of the modulus, then it is a polynomial of degree at most n. The proof applies Cauchy's estimates to derivatives of order n plus one and lets the radius tend to infinity, forcing those derivatives to vanish.
+Uma generalização útil diz que, se uma função inteira cresce no máximo como uma constante vezes a n-ésima potência do módulo, então ela é um polinômio de grau no máximo n. A demonstração aplica as estimativas de Cauchy às derivadas de ordem n mais um e faz o raio tender ao infinito, forçando essas derivadas a se anularem.
 
-This polynomial-growth version explains why entire functions with slow growth are so rigid. A bounded entire function is the case n equal to zero. Linear growth forces an affine function, quadratic growth forces a quadratic, and so on. The bound only needs to hold for large modulus, since a finite initial region is compact and can be absorbed into the constant.
+Essa versão de crescimento polinomial explica por que funções inteiras com crescimento lento são tão rígidas. Uma função inteira limitada é o caso em que n é igual a zero. O crescimento linear força uma função afim, o crescimento quadrático força uma função quadrática, e assim por diante. A cota só precisa valer para módulo grande, pois uma região inicial finita é compacta e pode ser absorvida na constante.
 
-When solving problems, identify the growth exponent first. If the hypothesis gives a bound of the form C times modulus to the n, the conclusion is a polynomial of degree at most n. If the function is also known to have degree exactly n, then it must be a polynomial of that degree, and its leading coefficient can often be recovered from a limit.
-
+Ao resolver problemas, identifique primeiro o expoente de crescimento. Se a hipótese fornece uma cota da forma C vezes o módulo elevado a n, a conclusão é um polinômio de grau no máximo n. Se a função também tem grau exatamente n conhecido, então ela deve ser um polinômio desse grau, e seu coeficiente líder frequentemente pode ser recuperado a partir de um limite.

@@ -1,26 +1,25 @@
-# Real Integrals by Residues
+# Integrais Reais por Resíduos
 
-## Contour and residues
+## Contorno e resíduos
 
-Residues evaluate many definite integrals of real functions by closing the integration path with a complex contour. The real integral becomes one piece of a closed contour, and the residue theorem replaces the contour integral by a sum over enclosed singularities. The remaining pieces must tend to zero or be computable.
+Os resíduos calculam muitas integrais definidas de funções reais fechando o caminho de integração com um contorno complexo. A integral real torna-se uma parte de um contorno fechado, e o teorema dos resíduos substitui a integral de contorno por uma soma sobre as singularidades envolvidas. As partes restantes devem tender a zero ou ser calculáveis.
 
-The standard rational case integrates a function of x over the whole real line. Close the contour with a large semicircle in the upper half-plane. If the degree of the denominator exceeds the degree of the numerator by at least two, the semicircle contribution vanishes as the radius grows, so the real integral equals two pi i times the sum of residues in the upper half-plane.
+O caso racional padrão integra uma função de x sobre toda a reta real. Feche o contorno com uma semicircunferência grande no semiplano superior. Se o grau do denominador excede o grau do numerador em pelo menos dois, a contribuição da semicircunferência se anula à medida que o raio cresce, de modo que a integral real é igual a dois pi i vezes a soma dos resíduos no semiplano superior.
 
-Trigonometric integrals over a full period use the unit circle instead. Substitute z on the unit circle, write cosine and sine in terms of z, and convert the real integral into a contour integral around the circle. The residues inside the unit disc then determine the answer, and the orientation is counterclockwise.
+Integrais trigonométricas sobre um período completo usam o círculo trigonométrico em vez disso. Substitua z no círculo trigonométrico, escreva cosseno e seno em termos de z e converta a integral real em uma integral de contorno ao redor do círculo. Os resíduos dentro do disco unitário determinam então a resposta, e a orientação é no sentido anti-horário.
 
-## Rational integrands
+## Integrandos racionais
 
-For an integrand with real coefficients, the poles occur in conjugate pairs. Only the upper half-plane poles contribute when the contour is closed above, and the lower half-plane poles would contribute if the contour were closed below with the opposite orientation. Choosing the half-plane consistently avoids sign errors.
+Para um integrando com coeficientes reais, os polos ocorrem em pares conjugados. Apenas os polos do semiplano superior contribuem quando o contorno é fechado por cima, e os polos do semiplano inferior contribuiriam se o contorno fosse fechado por baixo com a orientação oposta. Escolher o semiplano de forma consistente evita erros de sinal.
 
-A pole on the real axis is not enclosed by either semicircle in the usual limit. Such an integral is interpreted as a principal value, and the contour is indented around the pole. The indentation contributes half a residue, a detail that is easy to miss. Problems that avoid real poles are safer for a first pass.
+Um polo sobre o eixo real não é envolvido por nenhuma das semicircunferências no limite usual. Tal integral é interpretada como um valor principal, e o contorno é indentado ao redor do polo. A indentação contribui com meio resíduo, um detalhe fácil de passar despercebido. Problemas que evitam polos reais são mais seguros em uma primeira abordagem.
 
-Before computing residues, check that the denominator has no real zeros and that the decay condition holds. If the numerator and denominator have the same degree, the large semicircle does not vanish, and the integral may diverge or require a different method. Partial fractions can sometimes reduce the problem to simpler pieces.
+Antes de calcular resíduos, verifique que o denominador não tem zeros reais e que a condição de decaimento é satisfeita. Se o numerador e o denominador têm o mesmo grau, a semicircunferência grande não se anula, e a integral pode divergir ou exigir um método diferente. A decomposição em frações parciais pode, às vezes, reduzir o problema a partes mais simples.
 
-## Choosing the contour
+## Escolha do contorno
 
-The contour should enclose the singularities you want and avoid the singularities you do not want. A semicircle is natural for the real line, a circle for a periodic integrand, and a rectangle for integrals involving exponentials or hyperbolic functions. The choice is guided by the decay of the integrand in different directions.
+O contorno deve envolver as singularidades que você quer e evitar as singularidades que você não quer. Uma semicircunferência é natural para a reta real, um círculo para um integrando periódico e um retângulo para integrais envolvendo exponenciais ou funções hiperbólicas. A escolha é guiada pelo decaimento do integrando em diferentes direções.
 
-Exponential factors require Jordan's lemma. If the integrand contains e to the i a z with a positive, the upper half-plane is the correct side because the exponential decays there. For a negative frequency, close below. The lemma controls the semicircle even when the rational factor decays only like one over the modulus.
+Fatores exponenciais exigem o lema de Jordan. Se o integrando contém e elevado a i a z com a positivo, o semiplano superior é o lado correto porque a exponencial decai ali. Para uma frequência negativa, feche por baixo. O lema controla a semicircunferência mesmo quando o fator racional decai apenas como um sobre o módulo.
 
-After closing the contour, write the real integral as the contour integral minus the other pieces. Estimate each remaining piece and show that it tends to zero. The residue sum then gives the answer. Checking the estimate is not optional, because a contour that does not vanish leads to a wrong value even if the residues are computed correctly.
-
+Depois de fechar o contorno, escreva a integral real como a integral de contorno menos as outras partes. Estime cada parte restante e mostre que ela tende a zero. A soma dos resíduos fornece então a resposta. Verificar a estimativa não é opcional, porque um contorno que não se anula leva a um valor errado mesmo que os resíduos sejam calculados corretamente.

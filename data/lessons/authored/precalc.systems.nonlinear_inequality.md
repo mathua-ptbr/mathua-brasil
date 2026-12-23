@@ -1,19 +1,19 @@
-# Nonlinear inequalities in two variables
+# Inequações não lineares em duas variáveis
 
-A nonlinear inequality describes a region rather than a curve. The boundary curve and a test point determine the region.
+Uma inequação não linear descreve uma região, e não uma curva. A curva de fronteira e um ponto de teste determinam a região.
 
-## The boundary
+## A fronteira
 
-Replace the inequality by an equation to draw the boundary. A strict inequality uses a dashed boundary. A non-strict inequality uses a solid boundary.
+Substitua a inequação por uma equação para traçar a fronteira. Uma inequação estrita usa uma fronteira tracejada. Uma inequação não estrita usa uma fronteira contínua.
 
-## Test points
+## Pontos de teste
 
-Choose a point not on the boundary and substitute it into the inequality. A true result means the region contains that point. The other side of the boundary is the complement.
+Escolha um ponto que não esteja na fronteira e substitua-o na inequação. Um resultado verdadeiro significa que a região contém esse ponto. O outro lado da fronteira é o complemento.
 
-## Solid and dashed boundaries
+## Fronteiras contínuas e tracejadas
 
-The boundary itself belongs to the solution only when equality is allowed. A circle and a parabola can create several regions. Test each region separately.
+A própria fronteira pertence à solução somente quando a igualdade é permitida. Uma circunferência e uma parábola podem criar várias regiões. Teste cada região separadamente.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

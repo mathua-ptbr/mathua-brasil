@@ -1,7 +1,7 @@
 [
   {
     "label": "Geometric representation",
-    "section": "Geometric representation",
+    "section": "Representação geométrica",
     "subgoals": [
       "Place vectors tail to tail",
       "Complete the parallelogram diagonal",
@@ -37,7 +37,7 @@
   },
   {
     "label": "Components and coordinate representation",
-    "section": "Components and coordinate representation",
+    "section": "Componentes e representação em coordenadas",
     "subgoals": [
       "Split each vector into x/y/z components",
       "Add matching components separately",
@@ -46,7 +46,7 @@
   },
   {
     "label": "Vector operations",
-    "section": "Vector operations",
+    "section": "Operações com vetores",
     "subgoals": [
       "Add component-wise for u + v",
       "Scale each component by r for r v",

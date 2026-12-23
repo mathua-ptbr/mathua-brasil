@@ -1,29 +1,29 @@
 [
   {
-    "label": "Piecewise form",
-    "section": "Piecewise form",
+    "label": "Forma por partes",
+    "section": "Forma por partes",
     "subgoals": [
-      "Find the zero",
-      "Write both pieces",
-      "Join them"
+      "Encontrar o zero",
+      "Escrever as duas partes",
+      "Juntá-las"
     ]
   },
   {
-    "label": "Transformations",
-    "section": "Transformations",
+    "label": "Transformações",
+    "section": "Transformações",
     "subgoals": [
-      "Move the vertex",
-      "Change the slope",
-      "Reflect an arm"
+      "Mover o vértice",
+      "Alterar a inclinação",
+      "Refletir um ramo"
     ]
   },
   {
-    "label": "Equations",
-    "section": "Equations",
+    "label": "Equações",
+    "section": "Equações",
     "subgoals": [
-      "Split the signs",
-      "Solve both",
-      "Check both"
+      "Separar os sinais",
+      "Resolver ambas",
+      "Verificar ambas"
     ]
   }
 ]

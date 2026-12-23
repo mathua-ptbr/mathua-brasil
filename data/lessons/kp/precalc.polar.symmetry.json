@@ -1,29 +1,29 @@
 [
   {
-    "label": "Three symmetry tests",
-    "section": "Three symmetry tests",
+    "label": "Três testes de simetria",
+    "section": "Três testes de simetria",
     "subgoals": [
-      "State the relation used in three symmetry tests",
-      "Identify the quantities in the three symmetry tests step",
-      "Carry out the three symmetry tests computation"
+      "Enunciar a relação usada nos três testes de simetria",
+      "Identificar as grandezas na etapa dos três testes de simetria",
+      "Realizar o cálculo dos três testes de simetria"
     ]
   },
   {
-    "label": "Substitution",
-    "section": "Substitution",
+    "label": "Substituição",
+    "section": "Substituição",
     "subgoals": [
-      "State the relation used in substitution",
-      "Identify the quantities in the substitution step",
-      "Carry out the substitution computation"
+      "Enunciar a relação usada na substituição",
+      "Identificar as grandezas na etapa de substituição",
+      "Realizar o cálculo da substituição"
     ]
   },
   {
-    "label": "Graphing consequences",
-    "section": "Graphing consequences",
+    "label": "Consequências gráficas",
+    "section": "Consequências para o gráfico",
     "subgoals": [
-      "State the relation used in graphing consequences",
-      "Identify the quantities in the graphing consequences step",
-      "Carry out the graphing consequences computation"
+      "Enunciar a relação usada nas consequências gráficas",
+      "Identificar as grandezas na etapa das consequências gráficas",
+      "Realizar o cálculo das consequências gráficas"
     ]
   }
 ]

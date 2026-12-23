@@ -1,29 +1,29 @@
 [
   {
-    "label": "Setting z equal to f(z)",
-    "section": "Setting z equal to f(z)",
+    "label": "Igualando z a f(z)",
+    "section": "Igualando z a f(z)",
     "subgoals": [
-      "Clear the denominator",
-      "Collect into a quadratic",
-      "Note the c=0 exception"
+      "Eliminar o denominador",
+      "Reunir em uma equação do 2º grau",
+      "Observar a exceção c=0"
     ]
   },
   {
-    "label": "The quadratic that follows",
-    "section": "The quadratic that follows",
+    "label": "A equação do 2º grau que resulta",
+    "section": "A equação do 2º grau que resulta",
     "subgoals": [
-      "Identify the coefficients",
-      "Solve or factor",
-      "Name a repeated root parabolic"
+      "Identificar os coeficientes",
+      "Resolver ou fatorar",
+      "Nomear uma parábola com raiz dupla"
     ]
   },
   {
-    "label": "Choosing the root",
-    "section": "Choosing the root",
+    "label": "Escolhendo a raiz",
+    "section": "Escolhendo a raiz",
     "subgoals": [
-      "State the selection rule",
-      "Compare real parts",
-      "Break a tie by the imaginary part"
+      "Enunciar a regra de seleção",
+      "Comparar as partes reais",
+      "Desempatar pela parte imaginária"
     ]
   }
 ]

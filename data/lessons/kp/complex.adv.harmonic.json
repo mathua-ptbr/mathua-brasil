@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: x squared minus y squared is harmonic",
-    "section": "Worked: x squared minus y squared is harmonic",
+    "label": "Resolvido: x ao quadrado menos y ao quadrado é harmônica",
+    "section": "Resolvido: x ao quadrado menos y ao quadrado é harmônica",
     "subgoals": [
-      "Differentiate twice in x",
-      "Differentiate twice in y",
-      "Add to get Laplacian zero"
+      "Derivar duas vezes em x",
+      "Derivar duas vezes em y",
+      "Somar para obter laplaciano zero"
     ]
   },
   {
-    "label": "Worked: recovering the conjugate of x squared minus y squared",
-    "section": "Worked: recovering the conjugate of x squared minus y squared",
+    "label": "Resolvido: recuperando o conjugado de x ao quadrado menos y ao quadrado",
+    "section": "Resolvido: recuperando a conjugada de x ao quadrado menos y ao quadrado",
     "subgoals": [
-      "Integrate v_x = -u_y for v up to h(y)",
-      "Pin h with v_y = u_x",
-      "Assemble u + iv as z^2"
+      "Integrar v_x = -u_y para v até h(y)",
+      "Determinar h com v_y = u_x",
+      "Montar u + iv como z^2"
     ]
   },
   {
-    "label": "Worked: mean value on x squared minus y squared",
-    "section": "Worked: mean value on x squared minus y squared",
+    "label": "Resolvido: valor médio em x ao quadrado menos y ao quadrado",
+    "section": "Resolvido: valor médio em x ao quadrado menos y ao quadrado",
     "subgoals": [
-      "Parametrize the circle of radius r",
-      "Average cos 2t over the full turn",
-      "Match the average against the center value"
+      "Parametrizar a circunferência de raio r",
+      "Calcular a média de cos 2t ao longo da volta completa",
+      "Comparar a média com o valor no centro"
     ]
   }
 ]

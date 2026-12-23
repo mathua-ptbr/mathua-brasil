@@ -1,25 +1,25 @@
-# Vectors in Three Dimensions
+# Vetores em três dimensões
 
-## Components and length
+## Componentes e comprimento
 
-A three-dimensional vector has three components.
-Its length uses the sum of three squares.
-The length formula extends the two-dimensional distance formula.
+Um vetor tridimensional tem três componentes.
+Seu comprimento usa a soma de três quadrados.
+A fórmula do comprimento estende a fórmula da distância em duas dimensões.
 
-A point in space needs three coordinates, so a displacement also needs three components. The distance formula extends by adding a third squared difference under the square root.
+Um ponto no espaço precisa de três coordenadas, então um deslocamento também precisa de três componentes. A fórmula da distância se estende acrescentando uma terceira diferença ao quadrado sob a raiz quadrada.
 
-## Operations
+## Operações
 
-Addition and scalar multiplication work component by component.
-The dot product multiplies matching components and adds the results.
-A zero dot product means the vectors are perpendicular.
+A adição e a multiplicação por escalar funcionam componente a componente.
+O produto escalar multiplica as componentes correspondentes e soma os resultados.
+Um produto escalar nulo significa que os vetores são perpendiculares.
 
-The dot product in three dimensions follows the same pattern as in two dimensions. It measures how much of one vector lies along another and produces a single number. Perpendicular vectors have a dot product of zero just as they do in the plane.
+O produto escalar em três dimensões segue o mesmo padrão que em duas dimensões. Ele mede quanto de um vetor está na direção de outro e produz um único número. Vetores perpendiculares têm produto escalar zero, assim como no plano.
 
-## Geometry in space
+## Geometria no espaço
 
-A vector gives a direction and a length in space.
-The difference of two position vectors gives a displacement.
-Lengths and angles follow the same rules as in the plane.
+Um vetor fornece uma direção e um comprimento no espaço.
+A diferença de dois vetores posição fornece um deslocamento.
+Comprimentos e ângulos seguem as mesmas regras que no plano.
 
-Three-dimensional vectors describe velocity, force and displacement in physical space. The same algebra used for plane vectors therefore carries over without new rules. Coordinates, lengths and angles remain the basic tools for analysing motion in space.
+Vetores tridimensionais descrevem velocidade, força e deslocamento no espaço físico. A mesma álgebra usada para vetores no plano, portanto, se aplica sem novas regras. Coordenadas, comprimentos e ângulos continuam sendo as ferramentas básicas para analisar o movimento no espaço.

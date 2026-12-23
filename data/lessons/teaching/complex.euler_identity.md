@@ -1,30 +1,30 @@
-# Euler's Identity
+# Identidade de Euler
 
-**Euler's identity:** The special case of Euler's formula $e^{i\theta}=\cos\theta+i\sin\theta$ at $\theta=\pi$ is $e^{i\pi}+1=0$, linking 0, 1, $i$, $\pi$, and $e$ in one equation.
+**Identidade de Euler:** O caso especial da fórmula de Euler $e^{i\theta}=\cos\theta+i\sin\theta$ em $\theta=\pi$ é $e^{i\pi}+1=0$, ligando 0, 1, $i$, $\pi$ e $e$ em uma única equação.
 
-## Worked: e to the i pi is negative one
+## Resolvido: e elevado a i pi é menos um
 
-Evaluate $e^{i\pi}$ from the formula:
-1. Split into parts: $e^{i\pi}=\cos\pi+i\sin\pi$.
-2. Read the trig values: $\cos\pi=-1$ and $\sin\pi=0$.
-3. Recombine: $e^{i\pi}=-1+0i=-1$, so $e^{i\pi}+1=0$.
+Calcule $e^{i\pi}$ a partir da fórmula:
+1. Separe em partes: $e^{i\pi}=\cos\pi+i\sin\pi$.
+2. Leia os valores trigonométricos: $\cos\pi=-1$ e $\sin\pi=0$.
+3. Recombine: $e^{i\pi}=-1+0i=-1$, logo $e^{i\pi}+1=0$.
 
-So rotating by a half turn lands exactly on $-1$: the identity is the half-turn case of Euler's formula.
+Assim, girar meia volta resulta exatamente em $-1$: a identidade é o caso de meia volta da fórmula de Euler.
 
-## Worked: e to the i pi over two is i
+## Resolvido: e elevado a i pi sobre dois é i
 
-Evaluate $e^{i\pi/2}$ the same way:
-1. Split: $e^{i\pi/2}=\cos(\pi/2)+i\sin(\pi/2)$.
-2. Read the values: $\cos(\pi/2)=0$ and $\sin(\pi/2)=1$.
+Calcule $e^{i\pi/2}$ do mesmo modo:
+1. Separe: $e^{i\pi/2}=\cos(\pi/2)+i\sin(\pi/2)$.
+2. Leia os valores: $\cos(\pi/2)=0$ e $\sin(\pi/2)=1$.
 3. Recombine: $e^{i\pi/2}=0+1i=i$.
 
-So a quarter turn lands on $i$: each special angle puts $e^{i\theta}$ at the matching point of the unit circle.
+Assim, um quarto de volta resulta em $i$: cada ângulo notável coloca $e^{i\theta}$ no ponto correspondente do círculo trigonométrico.
 
-## Worked: e to the two i pi is one
+## Resolvido: e elevado a dois i pi é um
 
-Evaluate $e^{2i\pi}$:
-1. Split: $e^{2i\pi}=\cos(2\pi)+i\sin(2\pi)$.
-2. Read the values: $\cos(2\pi)=1$ and $\sin(2\pi)=0$.
+Calcule $e^{2i\pi}$:
+1. Separe: $e^{2i\pi}=\cos(2\pi)+i\sin(2\pi)$.
+2. Leia os valores: $\cos(2\pi)=1$ e $\sin(2\pi)=0$.
 3. Recombine: $e^{2i\pi}=1+0i=1$.
 
-So a full turn returns to 1: $e^{i\theta}$ is $2\pi$-periodic, parametrizing the unit circle exactly once per period.
+Assim, uma volta completa retorna a 1: $e^{i\theta}$ é $2\pi$-periódica, parametrizando o círculo trigonométrico exatamente uma vez por período.

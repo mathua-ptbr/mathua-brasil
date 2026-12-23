@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate the integral",
-    "section": "Evaluate the integral",
+    "label": "Calcular a integral",
+    "section": "Calcular a integral",
     "subgoals": [
-      "State the governing relation for jensen's formula",
-      "Identify the quantities in the evaluate the integral step",
-      "Carry out the evaluate the integral computation"
+      "Enunciar a relação que rege a fórmula de Jensen",
+      "Identificar as grandezas na etapa de calcular a integral",
+      "Executar o cálculo da etapa de calcular a integral"
     ]
   },
   {
-    "label": "Count zeros inside",
-    "section": "Count zeros inside",
+    "label": "Contar os zeros no interior",
+    "section": "Contar os zeros no interior",
     "subgoals": [
-      "State the governing relation for jensen's formula",
-      "Identify the quantities in the count zeros inside step",
-      "Carry out the count zeros inside computation"
+      "Enunciar a relação que rege a fórmula de Jensen",
+      "Identificar as grandezas na etapa de contar os zeros no interior",
+      "Executar o cálculo da etapa de contar os zeros no interior"
     ]
   },
   {
-    "label": "Apply Jensen's formula",
-    "section": "Apply Jensen's formula",
+    "label": "Aplicar a fórmula de Jensen",
+    "section": "Aplicar a fórmula de Jensen",
     "subgoals": [
-      "State the governing relation for jensen's formula",
-      "Identify the quantities in the apply jensen's formula step",
-      "Carry out the apply jensen's formula computation"
+      "Enunciar a relação que rege a fórmula de Jensen",
+      "Identificar as grandezas na etapa de aplicar a fórmula de Jensen",
+      "Executar o cálculo da etapa de aplicar a fórmula de Jensen"
     ]
   }
 ]

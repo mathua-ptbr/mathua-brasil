@@ -1,21 +1,21 @@
-# Poles of higher order
+# Polos de ordem superior
 
-A pole of order m needs the coefficient of (z-c)^{-1} in the Laurent expansion.
+Um polo de ordem m precisa do coeficiente de (z-c)^{-1} na expansão de Laurent.
 
-## Order
+## Ordem
 
-A pole has order \(m\) when the denominator vanishes to order \(m\) and the numerator does not.
+Um polo tem ordem \(m\) quando o denominador se anula com ordem \(m\) e o numerador não.
 
-## Coefficient index
+## Índice do coeficiente
 
-In the Laurent series the residue is the coefficient of \((z-c)^{-1}\), the term with exponent minus one.
+Na série de Laurent, o resíduo é o coeficiente de \((z-c)^{-1}\), o termo com expoente menos um.
 
-## Simple case
+## Caso simples
 
-Order one reduces to the simple-pole formula, and order two needs one derivative of the numerator.
+A ordem um se reduz à fórmula do polo simples, e a ordem dois precisa de uma derivada do numerador.
 
-To check your understanding, factor the denominator, expand in powers and reduce to order one.
+Para verificar seu entendimento, fatore o denominador, expanda em potências e reduza à ordem um.
 
-Higher-order poles are handled by reading one Laurent coefficient.
+Polos de ordem superior são tratados lendo um coeficiente de Laurent.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

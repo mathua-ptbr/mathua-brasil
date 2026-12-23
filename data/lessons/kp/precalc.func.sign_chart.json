@@ -1,29 +1,29 @@
 [
   {
-    "label": "Critical inputs",
-    "section": "Critical inputs",
+    "label": "Valores críticos de entrada",
+    "section": "Entradas críticas",
     "subgoals": [
-      "Find zeros",
-      "Find undefined points",
-      "Order them"
+      "Encontrar os zeros",
+      "Encontrar os pontos de indefinição",
+      "Ordená-los"
     ]
   },
   {
-    "label": "Test values",
-    "section": "Test values",
+    "label": "Valores de teste",
+    "section": "Valores de teste",
     "subgoals": [
-      "Pick one input per interval",
-      "Evaluate the sign",
-      "Record it"
+      "Escolher um valor de entrada por intervalo",
+      "Calcular o sinal",
+      "Registrá-lo"
     ]
   },
   {
-    "label": "Reading the chart",
-    "section": "Reading the chart",
+    "label": "Leitura do quadro de sinais",
+    "section": "Leitura do quadro",
     "subgoals": [
-      "Choose plus or minus",
-      "Include endpoints",
-      "Write the solution"
+      "Escolher mais ou menos",
+      "Incluir os extremos",
+      "Escrever a solução"
     ]
   }
 ]

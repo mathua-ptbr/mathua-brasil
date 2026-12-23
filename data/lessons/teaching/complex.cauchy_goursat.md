@@ -1,30 +1,30 @@
-# Cauchy-Goursat Theorem
+# Teorema de Cauchy-Goursat
 
-**Cauchy-Goursat:** If $f$ is analytic inside and on a simple closed contour $C$, then $\oint_C f(z)\,dz=0$. Goursat's proof needs only analyticity, not continuity of $f'$; locally $f$ then has a path-independent antiderivative.
+**Cauchy-Goursat:** Se $f$ é analítica no interior e sobre um contorno fechado simples $C$, então $\oint_C f(z)\,dz=0$. A demonstração de Goursat precisa apenas da analiticidade, não da continuidade de $f'$; localmente $f$ tem então uma primitiva independente do caminho.
 
-## Worked: integral of z squared over a triangle is zero
+## Resolvido: a integral de z ao quadrado sobre um triângulo é zero
 
-Integrate $f(z)=z^2$ around any triangle $T$:
-1. Take the antiderivative $F(z)=z^3/3$, valid everywhere since $z^2$ is entire.
-2. Walk the three edges: consecutive endpoint values telescope and cancel.
-3. Total 0: the starting and ending values of $F$ coincide.
+Integre $f(z)=z^2$ ao longo de qualquer triângulo $T$:
+1. Tome a primitiva $F(z)=z^3/3$, válida em toda parte, pois $z^2$ é inteira.
+2. Percorra as três arestas: os valores consecutivos nos extremos se telescopam e se cancelam.
+3. Total 0: os valores inicial e final de $F$ coincidem.
 
-So entire functions integrate to zero over closed loops; analyticity on and inside the loop supplies the antiderivative locally.
+Assim, funções inteiras têm integral zero ao longo de laços fechados; a analiticidade sobre e no interior do laço fornece a primitiva localmente.
 
-## Worked: one over z breaks the conclusion
+## Resolvido: um sobre z quebra a conclusão
 
-Integrate $f(z)=1/z$ around $|z|=1$:
-1. Check the hypothesis: $f$ is not analytic at 0, which lies inside the circle.
-2. Compute directly: the integral is $2\pi i \ne 0$.
-3. Diagnose: the interior singularity voids the theorem.
+Integre $f(z)=1/z$ ao longo de $|z|=1$:
+1. Verifique a hipótese: $f$ não é analítica em 0, que está no interior do círculo.
+2. Calcule diretamente: a integral é $2\pi i \ne 0$.
+3. Diagnostique: a singularidade interior invalida o teorema.
 
-So the hypothesis "analytic everywhere inside" is sharp: one interior pole changes the integral from 0 to $2\pi i$.
+Portanto, a hipótese "analítica em todo o interior" é precisa: um polo interior muda a integral de 0 para $2\pi i$.
 
-## Worked: Goursat bisection on a triangle
+## Resolvido: bissecção de Goursat em um triângulo
 
-Sketch why only analyticity is needed, for a triangle $T$:
-1. Split $T$ into 4 congruent subtriangles; one of them, call it $T_1$, carries at least a quarter of the integral.
-2. Repeat: nested triangles $T \supset T_1 \supset T_2 \supset \cdots$ shrink to a point $z_0$ while concentrating the integral.
-3. Linearize at $z_0$: analyticity makes $f$ nearly linear there, and linear functions integrate to 0 over triangles, squeezing the integral to 0.
+Esboce por que apenas a analiticidade é necessária, para um triângulo $T$:
+1. Divida $T$ em 4 subtriângulos congruentes; um deles, chame-o de $T_1$, carrega pelo menos um quarto da integral.
+2. Repita: triângulos encaixados $T \supset T_1 \supset T_2 \supset \cdots$ encolhem para um ponto $z_0$ enquanto concentram a integral.
+3. Linearize em $z_0$: a analiticidade faz $f$ ser quase linear ali, e funções lineares têm integral 0 sobre triângulos, comprimindo a integral a 0.
 
-So Goursat's subdivision removes the continuity-of-$f'$ assumption: analyticity plus shrinking geometry already forces the integral to vanish, which then yields local antiderivatives and infinite differentiability.
+Assim, a subdivisão de Goursat elimina a hipótese de continuidade de $f'$: a analiticidade mais a geometria que encolhe já forçam a integral a se anular, o que então produz primitivas locais e diferenciabilidade infinita.

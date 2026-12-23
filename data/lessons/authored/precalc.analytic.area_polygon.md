@@ -1,18 +1,18 @@
-# Area of a polygon from coordinates
+# Área de um polígono a partir de coordenadas
 
-The shoelace formula uses the coordinates of a polygon directly. It avoids splitting the figure into triangles.
+A fórmula do laço (shoelace) usa diretamente as coordenadas de um polígono. Ela evita dividir a figura em triângulos.
 
-## The shoelace formula
+## A fórmula do laço
 
-List the vertices in order and repeat the first vertex. Sum the cross products of consecutive coordinates. Half the absolute value of the difference is the area.
+Liste os vértices em ordem e repita o primeiro vértice. Some os produtos cruzados das coordenadas consecutivas. Metade do valor absoluto da diferença é a área.
 
-## Triangles and rectangles
+## Triângulos e retângulos
 
-For a triangle the formula reduces to half the absolute determinant. For a rectangle aligned with the axes it reduces to width times height. The general formula handles every simple polygon.
+Para um triângulo, a fórmula se reduz à metade do determinante em valor absoluto. Para um retângulo alinhado com os eixos, ela se reduz a largura vezes altura. A fórmula geral trata qualquer polígono simples.
 
-## Missing coordinates
+## Coordenadas ausentes
 
-A missing coordinate can be recovered from a known area. Substitute the known vertices into the shoelace expression and solve the resulting linear equation. Check that the recovered point keeps the polygon simple.
+Uma coordenada ausente pode ser recuperada a partir de uma área conhecida. Substitua os vértices conhecidos na expressão do laço e resolva a equação linear resultante. Verifique se o ponto recuperado mantém o polígono simples.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

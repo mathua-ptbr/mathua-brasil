@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the weight",
-    "section": "Identify the weight",
+    "label": "Identificar o peso",
+    "section": "Identifique o peso",
     "subgoals": [
-      "State the governing relation for modular forms",
-      "Identify the quantities in the identify the weight step",
-      "Carry out the identify the weight computation"
+      "Enunciar a relação que rege as formas modulares",
+      "Identificar as grandezas na etapa de identificar o peso",
+      "Realizar o cálculo de identificar o peso"
     ]
   },
   {
-    "label": "Apply the transformation",
-    "section": "Apply the transformation",
+    "label": "Aplicar a transformação",
+    "section": "Aplique a transformação",
     "subgoals": [
-      "State the governing relation for modular forms",
-      "Identify the quantities in the apply the transformation step",
-      "Carry out the apply the transformation computation"
+      "Enunciar a relação que rege as formas modulares",
+      "Identificar as grandezas na etapa de aplicar a transformação",
+      "Realizar o cálculo de aplicar a transformação"
     ]
   },
   {
-    "label": "Read the q-expansion",
-    "section": "Read the q-expansion",
+    "label": "Ler a q-expansão",
+    "section": "Leia a q-expansão",
     "subgoals": [
-      "State the governing relation for modular forms",
-      "Identify the quantities in the read the q-expansion step",
-      "Carry out the read the q-expansion computation"
+      "Enunciar a relação que rege as formas modulares",
+      "Identificar as grandezas na etapa de ler a q-expansão",
+      "Realizar o cálculo de ler a q-expansão"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Repeated multiplication",
-    "section": "Repeated multiplication",
+    "label": "Multiplicação repetida",
+    "section": "Multiplicação repetida",
     "subgoals": [
-      "Write the exponential model",
-      "Compute a value after t periods",
-      "Explain the growth rate"
+      "Escrever o modelo exponencial",
+      "Calcular um valor após t períodos",
+      "Explicar a taxa de crescimento"
     ]
   },
   {
-    "label": "What the base means",
-    "section": "What the base means",
+    "label": "O que a base significa",
+    "section": "O que a base significa",
     "subgoals": [
-      "Distinguish growth from decay",
-      "Convert a percentage to a base",
-      "Read the base as the surviving fraction"
+      "Distinguir crescimento de decaimento",
+      "Converter uma porcentagem em base",
+      "Ler a base como a fração que permanece"
     ]
   },
   {
-    "label": "Doubling time and half-life",
-    "section": "Doubling time and half-life",
+    "label": "Tempo de duplicação e meia-vida",
+    "section": "Tempo de duplicação e meia-vida",
     "subgoals": [
-      "Solve for the doubling time",
-      "Relate the half-life to the base",
-      "Explain independence from the start"
+      "Resolver para o tempo de duplicação",
+      "Relacionar a meia-vida à base",
+      "Explicar a independência do valor inicial"
     ]
   }
 ]

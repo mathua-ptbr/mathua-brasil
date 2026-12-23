@@ -1,29 +1,29 @@
 [
   {
-    "label": "List the poles",
-    "section": "List the poles",
+    "label": "Listar os polos",
+    "section": "Liste os polos",
     "subgoals": [
-      "State the governing relation for the mittag-leffler theorem",
-      "Identify the quantities in the list the poles step",
-      "Carry out the list the poles computation"
+      "Enunciar a relação que rege o teorema de Mittag-Leffler",
+      "Identificar as grandezas na etapa de listar os polos",
+      "Executar o cálculo da etapa de listar os polos"
     ]
   },
   {
-    "label": "Find the principal parts",
-    "section": "Find the principal parts",
+    "label": "Encontrar as partes principais",
+    "section": "Encontre as partes principais",
     "subgoals": [
-      "State the governing relation for the mittag-leffler theorem",
-      "Identify the quantities in the find the principal parts step",
-      "Carry out the find the principal parts computation"
+      "Enunciar a relação que rege o teorema de Mittag-Leffler",
+      "Identificar as grandezas na etapa de encontrar as partes principais",
+      "Executar o cálculo da etapa de encontrar as partes principais"
     ]
   },
   {
-    "label": "Build the series",
-    "section": "Build the series",
+    "label": "Construir a série",
+    "section": "Construa a série",
     "subgoals": [
-      "State the governing relation for the mittag-leffler theorem",
-      "Identify the quantities in the build the series step",
-      "Carry out the build the series computation"
+      "Enunciar a relação que rege o teorema de Mittag-Leffler",
+      "Identificar as grandezas na etapa de construir a série",
+      "Executar o cálculo da etapa de construir a série"
     ]
   }
 ]

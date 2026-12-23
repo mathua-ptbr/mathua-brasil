@@ -1,21 +1,21 @@
-# Half-life
+# Meia-vida
 
-Half-life is the time a decaying quantity needs to fall to half its current size. The model is exponential with a base of one half per half-life.
+Meia-vida é o tempo necessário para que uma quantidade em decaimento caia à metade do seu valor atual. O modelo é exponencial com base um meio por meia-vida.
 
-## The model
+## O modelo
 
-After t time units the amount is the initial amount times one half raised to t over the half-life.
+Após t unidades de tempo, a quantidade é a quantidade inicial multiplicada por um meio elevado a t sobre a meia-vida.
 
-## Solving for time
+## Resolvendo para o tempo
 
-Take a logarithm of both sides to bring the exponent down, then divide by the logarithm of one half.
+Aplique o logaritmo em ambos os lados para trazer o expoente para baixo e, em seguida, divida pelo logaritmo de um meio.
 
-## Remaining fraction
+## Fração restante
 
-After n half-lives the remaining fraction is one over two to the n, which is the cleanest way to check an answer.
+Após n meias-vidas, a fração restante é um sobre dois elevado a n, que é a maneira mais direta de verificar uma resposta.
 
-To check your understanding, write the base, take logarithms and count half-lives.
+Para verificar seu entendimento, escreva a base, aplique logaritmos e conte as meias-vidas.
 
-Half-life is a unit of time, so it never appears inside a logarithm without its time unit.
+Meia-vida é uma unidade de tempo, então ela nunca aparece dentro de um logaritmo sem a sua unidade de tempo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solving polar equations",
-    "section": "Solving polar equations",
+    "label": "Resolução de equações polares",
+    "section": "Resolvendo equações polares",
     "subgoals": [
-      "State the relation used in solving polar equations",
-      "Identify the quantities in the solving polar equations step",
-      "Carry out the solving polar equations computation"
+      "Enunciar a relação usada na resolução de equações polares",
+      "Identificar as grandezas na etapa de resolução de equações polares",
+      "Executar o cálculo da resolução de equações polares"
     ]
   },
   {
-    "label": "Angles and common points",
-    "section": "Angles and common points",
+    "label": "Ângulos e pontos comuns",
+    "section": "Ângulos e pontos comuns",
     "subgoals": [
-      "State the relation used in angles and common points",
-      "Identify the quantities in the angles and common points step",
-      "Carry out the angles and common points computation"
+      "Enunciar a relação usada em ângulos e pontos comuns",
+      "Identificar as grandezas na etapa de ângulos e pontos comuns",
+      "Executar o cálculo de ângulos e pontos comuns"
     ]
   },
   {
-    "label": "Counting intersections",
-    "section": "Counting intersections",
+    "label": "Contagem de interseções",
+    "section": "Contando interseções",
     "subgoals": [
-      "State the relation used in counting intersections",
-      "Identify the quantities in the counting intersections step",
-      "Carry out the counting intersections computation"
+      "Enunciar a relação usada na contagem de interseções",
+      "Identificar as grandezas na etapa de contagem de interseções",
+      "Executar o cálculo da contagem de interseções"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The sum of residues
+# A soma dos resíduos
 
-The sum of all residues of a rational function on the Riemann sphere is zero, so the residue at infinity is minus the finite sum.
+A soma de todos os resíduos de uma função racional na esfera de Riemann é zero, então o resíduo no infinito é menos a soma finita.
 
-## Finite sum
+## Soma finita
 
-Sum the residues at every finite pole of a rational function.
+Some os resíduos em cada polo finito de uma função racional.
 
-## Infinity
+## Infinito
 
-The residue at infinity completes the sum, so it equals the negative of the finite total.
+O resíduo no infinito completa a soma, então ele é igual ao negativo do total finito.
 
 ## Total
 
-Including infinity, the residues of a rational function add to zero on the sphere.
+Incluindo o infinito, os resíduos de uma função racional somam zero na esfera.
 
-To check your understanding, list the finite poles, negate the finite total and add every residue.
+Para verificar seu entendimento, liste os polos finitos, troque o sinal do total finito e some todos os resíduos.
 
-Residues are conserved on the sphere, with infinity carrying the balancing term.
+Os resíduos se conservam na esfera, com o infinito carregando o termo de equilíbrio.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

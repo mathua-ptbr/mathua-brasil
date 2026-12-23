@@ -1,29 +1,29 @@
 [
   {
-    "label": "The rate follows the temperature gap",
-    "section": "The rate follows the temperature gap",
+    "label": "A taxa segue a diferença de temperatura",
+    "section": "A taxa acompanha a diferença de temperatura",
     "subgoals": [
-      "Write T - T_env",
-      "Set the rate proportional to the gap",
-      "Solve the exponential decay"
+      "Escrever T - T_amb",
+      "Definir a taxa proporcional à diferença",
+      "Resolver o decaimento exponencial"
     ]
   },
   {
-    "label": "Worked: a cooling body",
-    "section": "Worked: a cooling body",
+    "label": "Resolvido: um corpo em resfriamento",
+    "section": "Resolvido: um corpo em resfriamento",
     "subgoals": [
-      "Read the ambient 20 C",
-      "Read the excess coefficient 70",
-      "Evaluate the excess at t = 10"
+      "Ler a temperatura ambiente 20 °C",
+      "Ler o coeficiente de excesso 70",
+      "Calcular o excesso em t = 10"
     ]
   },
   {
-    "label": "The ambient limit",
-    "section": "The ambient limit",
+    "label": "O limite ambiente",
+    "section": "O limite ambiente",
     "subgoals": [
-      "Send t to infinity",
-      "Identify the constant term",
-      "Check the initial temperature"
+      "Fazer t tender ao infinito",
+      "Identificar o termo constante",
+      "Verificar a temperatura inicial"
     ]
   }
 ]

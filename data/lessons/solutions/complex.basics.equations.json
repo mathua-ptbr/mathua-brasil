@@ -1,23 +1,23 @@
 {
   "concept": "complex.basics.equations",
-  "setup": "The equation is \\(([[lhs]])z = [[rhs]]\\).",
+  "setup": "A equação é \\(([[lhs]])z = [[rhs]]\\).",
   "steps": [
     {
       "fact": "lhs",
-      "say": "Divide both sides by the coefficient \\([[lhs]]\\), which means multiplying by its conjugate over its squared modulus."
+      "say": "Divida ambos os lados pelo coeficiente \\([[lhs]]\\), o que significa multiplicar pelo seu conjugado sobre o seu módulo ao quadrado."
     },
     {
       "fact": "rhs",
-      "say": "With \\(a = [[a]]\\), \\(b = [[b]]\\), \\(c = [[c]]\\) and \\(d = [[d]]\\), the solution is \\(z = (c+di)(a-bi)/(a^2+b^2)\\)."
+      "say": "Com \\(a = [[a]]\\), \\(b = [[b]]\\), \\(c = [[c]]\\) e \\(d = [[d]]\\), a solução é \\(z = (c+di)(a-bi)/(a^2+b^2)\\)."
     },
     {
       "fact": "re",
-      "say": "The real part comes out as [[re]] and the imaginary part as [[im]]."
+      "say": "A parte real resulta em [[re]] e a parte imaginária em [[im]]."
     },
     {
       "fact": "value",
-      "say": "So \\(z = [[value]]\\), and substituting it back reproduces [[rhs]]."
+      "say": "Assim, \\(z = [[value]]\\), e substituindo de volta obtém-se [[rhs]]."
     }
   ],
-  "answer": "So \\(z = [[value]]\\)."
+  "answer": "Portanto, \\(z = [[value]]\\)."
 }

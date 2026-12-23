@@ -1,29 +1,29 @@
 [
   {
-    "label": "The rule",
-    "section": "The rule",
+    "label": "A regra",
+    "section": "A regra",
     "subgoals": [
-      "Pair side and angle",
-      "Write the ratios",
-      "Solve for the unknown"
+      "Emparelhar lado e ângulo",
+      "Escrever as razões",
+      "Resolver para a incógnita"
     ]
   },
   {
-    "label": "The ambiguous case",
-    "section": "The ambiguous case",
+    "label": "O caso ambíguo",
+    "section": "O caso ambíguo",
     "subgoals": [
-      "Find the sine",
-      "Test the supplement",
-      "Check the angle sum"
+      "Encontrar o seno",
+      "Testar o suplemento",
+      "Verificar a soma dos ângulos"
     ]
   },
   {
-    "label": "Circumference",
-    "section": "Circumference",
+    "label": "Circunferência",
+    "section": "Circunferência circunscrita",
     "subgoals": [
-      "Use the common ratio",
-      "Double the radius",
-      "Verify the sides"
+      "Usar a razão comum",
+      "Dobrar o raio",
+      "Verificar os lados"
     ]
   }
 ]

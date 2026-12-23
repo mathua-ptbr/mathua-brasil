@@ -1,16 +1,16 @@
 [
   {
-    "label": "Worked: integral of one over z around the unit circle",
-    "section": "Worked: integral of one over z around the unit circle",
+    "label": "Resolvido: integral de um sobre z ao redor da circunferência unitária",
+    "section": "Resolvido: integral de um sobre z ao redor da circunferência unitária",
     "subgoals": [
-      "Parametrize with z = e^{it}",
-      "Integrate i dt from 0 to 2 pi",
-      "Match against the enclosed residue"
+      "Parametrizar com z = e^{it}",
+      "Integrar i dt de 0 a 2 pi",
+      "Comparar com o resíduo envolvido"
     ],
     "visual": {
       "type": "complex.contour",
-      "title": "The integral accumulates in a second plane",
-      "caption": "Sweep t: the vector in the right plane is the integral so far, and it returns to the origin for every analytic function. At the pole 1/z has no value, so the figure reports the crossing rather than a number.",
+      "title": "A integral se acumula em um segundo plano",
+      "caption": "Percorra t: o vetor no plano da direita é a integral acumulada até o momento, e ele retorna à origem para toda função analítica. No polo, 1/z não tem valor, então a figura registra a passagem em vez de um número.",
       "params": {
         "path": "circle",
         "fn": "inv",
@@ -20,33 +20,33 @@
         "t": 1
       },
       "predict": {
-        "question": "Traverse the unit circle backwards with 1/z. What is the integral?",
+        "question": "Percorra a circunferência unitária no sentido inverso com 1/z. Qual é a integral?",
         "options": [
           "2πi",
           "−2πi",
           "0"
         ],
         "answer": 1,
-        "explain": "Reversing the path reverses the sign: the integral is −2πi, not 2πi and certainly not zero."
+        "explain": "Inverter o caminho inverte o sinal: a integral é −2πi, não 2πi e certamente não zero."
       }
     }
   },
   {
-    "label": "Worked: integral of one over z squared is zero",
-    "section": "Worked: integral of one over z squared is zero",
+    "label": "Resolvido: integral de um sobre z ao quadrado é zero",
+    "section": "Resolvido: integral de um sobre z ao quadrado é zero",
     "subgoals": [
-      "Parametrize to get i e^{-it} dt",
-      "Average e^{-it} over the full turn",
-      "Match against the zero residue"
+      "Parametrizar para obter i e^{-it} dt",
+      "Calcular a média de e^{-it} ao longo da volta completa",
+      "Comparar com o resíduo nulo"
     ]
   },
   {
-    "label": "Worked: ML bound for z squared on the unit circle",
-    "section": "Worked: ML bound for z squared on the unit circle",
+    "label": "Resolvido: cota ML para z ao quadrado na circunferência unitária",
+    "section": "Resolvido: cota ML para z ao quadrado na circunferência unitária",
     "subgoals": [
-      "Take the supremum M of |z^2| on the circle",
-      "Measure the loop length L",
-      "Multiply to bound the integral"
+      "Tomar o supremo M de |z^2| na circunferência",
+      "Medir o comprimento L do laço",
+      "Multiplicar para limitar a integral"
     ]
   }
 ]

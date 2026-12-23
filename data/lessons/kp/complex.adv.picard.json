@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the exceptional value",
-    "section": "Identify the exceptional value",
+    "label": "Identificar o valor excepcional",
+    "section": "Identifique o valor excepcional",
     "subgoals": [
-      "State the governing relation for picard's theorem",
-      "Identify the quantities in the identify the exceptional value step",
-      "Carry out the identify the exceptional value computation"
+      "Enunciar a relação fundamental do teorema de Picard",
+      "Identificar as grandezas na etapa de identificar o valor excepcional",
+      "Realizar o cálculo de identificar o valor excepcional"
     ]
   },
   {
-    "label": "Count omitted values",
-    "section": "Count omitted values",
+    "label": "Contar os valores omitidos",
+    "section": "Conte os valores omitidos",
     "subgoals": [
-      "State the governing relation for picard's theorem",
-      "Identify the quantities in the count omitted values step",
-      "Carry out the count omitted values computation"
+      "Enunciar a relação fundamental do teorema de Picard",
+      "Identificar as grandezas na etapa de contar os valores omitidos",
+      "Realizar o cálculo de contar os valores omitidos"
     ]
   },
   {
-    "label": "Apply Picard's theorem",
-    "section": "Apply Picard's theorem",
+    "label": "Aplicar o teorema de Picard",
+    "section": "Aplique o teorema de Picard",
     "subgoals": [
-      "State the governing relation for picard's theorem",
-      "Identify the quantities in the apply picard's theorem step",
-      "Carry out the apply picard's theorem computation"
+      "Enunciar a relação fundamental do teorema de Picard",
+      "Identificar as grandezas na etapa de aplicar o teorema de Picard",
+      "Realizar o cálculo de aplicar o teorema de Picard"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Exponential inequalities
+# Inequações exponenciais
 
-An exponential inequality compares powers and is solved by matching bases or taking logarithms. The direction of the inequality depends on whether the base is above or below one.
+Uma inequação exponencial compara potências e é resolvida igualando as bases ou aplicando logaritmos. O sentido da inequação depende de a base ser maior ou menor que um.
 
-## Matching bases
+## Igualar as bases
 
-Rewrite both sides with the same base. If the base exceeds one the inequality keeps its direction; if it lies between zero and one the direction reverses.
+Reescreva ambos os lados com a mesma base. Se a base for maior que um, a inequação mantém o seu sentido; se estiver entre zero e um, o sentido se inverte.
 
-## Logarithms
+## Logaritmos
 
-Taking a logarithm of both sides is valid because logarithms are increasing. A base smaller than one needs the reversal rule applied explicitly.
+Aplicar o logaritmo em ambos os lados é válido porque os logaritmos são crescentes. Uma base menor que um exige que a regra de inversão seja aplicada explicitamente.
 
-## Integer solutions
+## Soluções inteiras
 
-When the variable counts discrete steps, solve the real inequality first and then round in the direction the inequality requires.
+Quando a variável conta passos discretos, resolva primeiro a inequação nos reais e depois arredonde no sentido exigido pela inequação.
 
-To check your understanding, rewrite both sides, take the log and solve over the reals.
+Para verificar seu entendimento, reescreva ambos os lados, aplique o logaritmo e resolva nos reais.
 
-Check the base before trusting the direction of the inequality sign.
+Confira a base antes de confiar no sentido do sinal da inequação.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um erro de sinal ou de ordem das operações, não uma aproximação.

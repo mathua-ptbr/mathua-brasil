@@ -1,29 +1,29 @@
 [
   {
-    "label": "Squaring",
-    "section": "Squaring",
+    "label": "Elevar ao quadrado",
+    "section": "Elevar ao quadrado",
     "subgoals": [
-      "Compute the real part",
-      "Compute the imaginary part",
-      "Check the norm"
+      "Calcular a parte real",
+      "Calcular a parte imaginária",
+      "Verificar a norma"
     ]
   },
   {
-    "label": "The triple",
-    "section": "The triple",
+    "label": "O terno",
+    "section": "O terno",
     "subgoals": [
-      "Read the legs",
-      "Read the hypotenuse",
-      "Check the identity"
+      "Identificar os catetos",
+      "Identificar a hipotenusa",
+      "Verificar a identidade"
     ]
   },
   {
-    "label": "Perimeter and hypotenuse",
-    "section": "Perimeter and hypotenuse",
+    "label": "Perímetro e hipotenusa",
+    "section": "Perímetro e hipotenusa",
     "subgoals": [
-      "Sum the three sides",
-      "Use the norm",
-      "Compare with the square"
+      "Somar os três lados",
+      "Usar a norma",
+      "Comparar com o quadrado"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Arguments under multiplication
+# Argumentos na multiplicação
 
-Multiplying complex numbers multiplies their moduli and adds their arguments. That single fact explains why multiplication rotates and scales the plane, and it is the bridge between the algebra and the geometry.
+Multiplicar números complexos multiplica seus módulos e soma seus argumentos. Esse único fato explica por que a multiplicação gira e escala o plano, e é a ponte entre a álgebra e a geometria.
 
-## Adding arguments
+## Somando argumentos
 
-Write \(z = r_1(\cos\alpha + i\sin\alpha)\) and \(w = r_2(\cos\beta + i\sin\beta)\). Multiplying expands to \(r_1 r_2\) times the cosine and sine addition formulas, so the product has modulus \(r_1 r_2\) and argument \(\alpha + \beta\).
+Escreva \(z = r_1(\cos\alpha + i\sin\alpha)\) e \(w = r_2(\cos\beta + i\sin\beta)\). A multiplicação se expande para \(r_1 r_2\) vezes as fórmulas de soma do cosseno e do seno, então o produto tem módulo \(r_1 r_2\) e argumento \(\alpha + \beta\).
 
-So \(z\) with argument \(300^\circ\) and \(w\) with argument \(90^\circ\) give a product with argument \(390^\circ\), which is the same direction as \(30^\circ\).
+Assim, \(z\) com argumento \(300^\circ\) e \(w\) com argumento \(90^\circ\) dão um produto com argumento \(390^\circ\), que é a mesma direção que \(30^\circ\).
 
-## Reducing modulo 360
+## Reduzindo módulo 360
 
-Arguments are directions, so they are defined modulo \(360^\circ\) (or \(2\pi\)). Adding two arguments can leave the interval, and the answer is reduced: \(390^\circ\) becomes \(30^\circ\), and \(-450^\circ\) becomes \(270^\circ\).
+Argumentos são direções, então são definidos módulo \(360^\circ\) (ou \(2\pi\)). Somar dois argumentos pode sair do intervalo, e a resposta é reduzida: \(390^\circ\) se torna \(30^\circ\), e \(-450^\circ\) se torna \(270^\circ\).
 
-The reduction is not a correction but part of the answer: the product's argument is the class of \(390^\circ\) modulo \(360^\circ\), and every representation of that class names the same direction.
+A redução não é uma correção, mas parte da resposta: o argumento do produto é a classe de \(390^\circ\) módulo \(360^\circ\), e toda representação dessa classe nomeia a mesma direção.
 
-## Powers and multiples
+## Potências e múltiplos
 
-Applying the rule repeatedly gives \(\arg(z^n) = n\arg z\) modulo \(360^\circ\), which is De Moivre's theorem in geometric form. Squaring doubles the argument, cubing triples it, and the modulus is raised to the same power.
+Aplicar a regra repetidamente dá \(\arg(z^n) = n\arg z\) módulo \(360^\circ\), que é o Teorema de De Moivre na forma geométrica. Elevar ao quadrado dobra o argumento, elevar ao cubo o triplica, e o módulo é elevado à mesma potência.
 
-A consequence worth knowing: multiplying by a complex number of modulus one is exactly a rotation, and multiplying by one of modulus \(r\) is a rotation composed with a scaling by \(r\).
+Uma consequência que vale a pena conhecer: multiplicar por um número complexo de módulo um é exatamente uma rotação, e multiplicar por um de módulo \(r\) é uma rotação composta com uma dilatação por \(r\).

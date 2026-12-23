@@ -1,16 +1,16 @@
 [
   {
-    "label": "Introduction to conic sections",
+    "label": "Introdução às cônicas",
     "section": "Introdução às cônicas",
     "subgoals": [
-      "Collect the six terms into f(x,y) = 0",
-      "Check the discriminant is negative and the curve is not a point or empty",
-      "Name the cone cut circle, parabola, ellipse, or hyperbola"
+      "Reunir os seis termos em f(x,y) = 0",
+      "Verificar se o discriminante é negativo e se a curva não é um ponto ou vazia",
+      "Nomear o corte do cone como circunferência, parábola, elipse ou hipérbole"
     ],
     "visual": {
       "type": "geo.conic",
-      "title": "A negative discriminant rules out a hyperbola",
-      "caption": "The six-term equation x² + 0.25y² − 2x + y + 1 = 0 has A = 1, B = 0 and C = 0.25. Its discriminant is B² − 4AC = −1, so the curve is an ellipse, not a hyperbola. The figure shows its centre at (1, −2).",
+      "title": "Um discriminante negativo descarta a hipérbole",
+      "caption": "A equação de seis termos x² + 0,25y² − 2x + y + 1 = 0 tem A = 1, B = 0 e C = 0,25. Seu discriminante é B² − 4AC = −1, então a curva é uma elipse, não uma hipérbole. A figura mostra seu centro em (1, −2).",
       "params": {
         "A": 1,
         "B": 0,
@@ -20,33 +20,33 @@
         "F": 1
       },
       "predict": {
-        "question": "For x² + 0.25y² − 2x + y + 1 = 0, what is B² − 4AC?",
+        "question": "Para x² + 0,25y² − 2x + y + 1 = 0, quanto vale B² − 4AC?",
         "options": [
           "−1",
           "1",
           "0"
         ],
         "answer": 0,
-        "explain": "With B = 0, A = 1 and C = 0.25, B² − 4AC = 0 − 4(1)(0.25) = −1. A negative discriminant means an ellipse. The linear terms translate the centre but do not change the type."
+        "explain": "Com B = 0, A = 1 e C = 0,25, B² − 4AC = 0 − 4(1)(0,25) = −1. Um discriminante negativo significa uma elipse. Os termos lineares transladam o centro, mas não mudam o tipo."
       }
     }
   },
   {
-    "label": "What is an ellipse",
+    "label": "O que é uma elipse",
     "section": "O que é uma elipse",
     "subgoals": [
-      "Add PF1 + PF2 and set the sum to 2a",
-      "Place the foci at (-c, 0) and (c, 0)",
-      "Measure the axes as 2a across and 2b tall"
+      "Somar PF1 + PF2 e igualar a soma a 2a",
+      "Posicionar os focos em (-c, 0) e (c, 0)",
+      "Medir os eixos como 2a na horizontal e 2b na vertical"
     ]
   },
   {
-    "label": "Why is the sum of distances to the foci always constant in an ellipse?",
+    "label": "Por que a soma das distâncias aos focos é sempre constante em uma elipse?",
     "section": "Por que a soma das distâncias aos focos é sempre constante em uma elipse?",
     "subgoals": [
-      "Test each point against PF1 + PF2 = 2a",
-      "Push non-2a points inside or outside the curve",
-      "Read the constant 2a off the vertex (a, 0)"
+      "Testar cada ponto na condição PF1 + PF2 = 2a",
+      "Empurrar pontos fora de 2a para dentro ou para fora da curva",
+      "Ler a constante 2a a partir do vértice (a, 0)"
     ]
   }
 ]

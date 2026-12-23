@@ -1,29 +1,29 @@
 [
   {
-    "label": "Form",
-    "section": "Form",
+    "label": "Forma",
+    "section": "Forma",
     "subgoals": [
-      "Write the sum",
-      "Match the factors",
-      "Clear denominators"
+      "Escrever a soma",
+      "Igualar os fatores",
+      "Eliminar os denominadores"
     ]
   },
   {
-    "label": "Coefficients",
-    "section": "Coefficients",
+    "label": "Coeficientes",
+    "section": "Coeficientes",
     "subgoals": [
-      "Isolate one coefficient",
-      "Set the pole value",
-      "Read the residue"
+      "Isolar um coeficiente",
+      "Definir o valor do polo",
+      "Ler o resíduo"
     ]
   },
   {
-    "label": "Sum",
-    "section": "Sum",
+    "label": "Soma",
+    "section": "Soma",
     "subgoals": [
-      "Add the coefficients",
-      "Compare with infinity",
-      "Check the proper case"
+      "Somar os coeficientes",
+      "Comparar com o infinito",
+      "Verificar o caso próprio"
     ]
   }
 ]

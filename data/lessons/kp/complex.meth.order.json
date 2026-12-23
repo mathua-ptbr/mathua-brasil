@@ -3,27 +3,27 @@
     "label": "Zeros",
     "section": "Zeros",
     "subgoals": [
-      "Find the first term",
-      "Read the exponent",
-      "Name the order"
+      "Encontrar o primeiro termo",
+      "Ler o expoente",
+      "Nomear a ordem"
     ]
   },
   {
-    "label": "Products",
-    "section": "Products",
+    "label": "Produtos",
+    "section": "Produtos",
     "subgoals": [
-      "Add the orders",
-      "Check the product",
-      "Read the total"
+      "Somar as ordens",
+      "Verificar o produto",
+      "Ler o total"
     ]
   },
   {
-    "label": "Quotients",
-    "section": "Quotients",
+    "label": "Quocientes",
+    "section": "Quocientes",
     "subgoals": [
-      "Subtract the orders",
-      "Interpret the sign",
-      "Name the pole"
+      "Subtrair as ordens",
+      "Interpretar o sinal",
+      "Nomear o polo"
     ]
   }
 ]

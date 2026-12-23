@@ -1,18 +1,18 @@
-# The multinomial theorem
+# O teorema multinomial
 
-The multinomial theorem expands a power of a sum with more than two terms. Each monomial coefficient counts the ways to choose the exponents.
+O teorema multinomial expande uma potência de uma soma com mais de dois termos. Cada coeficiente de um monômio conta as maneiras de escolher os expoentes.
 
-## The multinomial coefficient
+## O coeficiente multinomial
 
-The coefficient of a product of powers is the factorial of the total exponent divided by the product of the factorials of the exponents. The exponents must sum to the total. The coefficient is an integer.
+O coeficiente de um produto de potências é o fatorial do expoente total dividido pelo produto dos fatoriais dos expoentes. Os expoentes devem somar o total. O coeficiente é um número inteiro.
 
-## Number of terms
+## Número de termos
 
-The number of monomials in the expansion of a sum of m terms raised to n is the combinations of n plus m minus one choose m minus one. For three terms this is n plus two choose two. The count includes monomials with zero exponents.
+O número de monômios na expansão de uma soma de m termos elevada a n é a combinação de n mais m menos um escolha m menos um. Para três termos, isso é n mais dois escolha dois. A contagem inclui monômios com expoentes zero.
 
-## Evaluating at one
+## Cálculo do valor em um
 
-Setting every variable to one turns the expansion into the sum of all coefficients. The sum equals m to the n. This is a quick check on a computed expansion.
+Atribuir um a cada variável transforma a expansão na soma de todos os coeficientes. A soma é igual a m elevado a n. Essa é uma verificação rápida de uma expansão calculada.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e apresenta o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

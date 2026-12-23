@@ -1,18 +1,18 @@
-# Polar equations of conics
+# Equações polares de cônicas
 
-A conic with a focus at the pole has a simple polar equation. The eccentricity and the directrix distance determine the shape.
+Uma cônica com foco no polo tem uma equação polar simples. A excentricidade e a distância à diretriz determinam a forma.
 
-## Polar form of a conic
+## Forma polar de uma cônica
 
-The equation r equals e d divided by one plus e cosine theta describes a conic with focus at the pole. The numerator sets the scale and the denominator controls the shape. A different trigonometric function rotates the conic.
+A equação r igual a e d dividido por um mais e cosseno teta descreve uma cônica com foco no polo. O numerador define a escala e o denominador controla a forma. Uma função trigonométrica diferente rotaciona a cônica.
 
-## Eccentricity and directrix
+## Excentricidade e diretriz
 
-Eccentricity below one gives an ellipse. Eccentricity equal to one gives a parabola and eccentricity above one gives a hyperbola. The directrix distance d fixes the size.
+Excentricidade menor que um dá uma elipse. Excentricidade igual a um dá uma parábola e excentricidade maior que um dá uma hipérbole. A distância à diretriz d fixa o tamanho.
 
-## Reading the denominator
+## Lendo o denominador
 
-At theta equal to zero the denominator is one plus e. The radius is largest there for an ellipse. The denominator vanishes at an asymptote direction for a hyperbola.
+Em teta igual a zero o denominador é um mais e. O raio é maior ali para uma elipse. O denominador se anula em uma direção de assíntota para uma hipérbole.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

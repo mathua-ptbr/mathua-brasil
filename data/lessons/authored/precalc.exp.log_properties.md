@@ -1,21 +1,21 @@
-# The laws of logarithms
+# As leis dos logaritmos
 
-Logarithms turn products into sums, quotients into differences and powers into factors. These three rules are the reason logarithms simplify exponential equations.
+Os logaritmos transformam produtos em somas, quocientes em diferenças e potências em fatores. Essas três regras são a razão pela qual os logaritmos simplificam equações exponenciais.
 
-## Product and quotient
+## Produto e quociente
 
-The log of a product is the sum of the logs and the log of a quotient is the difference, both in the same base.
+O logaritmo de um produto é a soma dos logaritmos e o logaritmo de um quociente é a diferença, ambos na mesma base.
 
-## Power rule
+## Regra da potência
 
-An exponent inside the logarithm moves to the front as a multiplier, which is what allows an unknown exponent to be isolated.
+Um expoente dentro do logaritmo passa para a frente como multiplicador, o que permite isolar um expoente desconhecido.
 
-## Validity
+## Validade
 
-Every argument must stay positive. Combining logs can hide a domain restriction that the original expression had.
+Todo argumento deve permanecer positivo. Combinar logaritmos pode ocultar uma restrição de domínio que a expressão original tinha.
 
-To check your understanding, split a product, move the exponent and require positive arguments.
+Para verificar sua compreensão, separe um produto, mova o expoente e exija argumentos positivos.
 
-Expand before solving and condense only after checking the domains.
+Expanda antes de resolver e condense somente depois de verificar os domínios.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

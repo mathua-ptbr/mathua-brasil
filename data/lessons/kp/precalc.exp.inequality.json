@@ -1,29 +1,29 @@
 [
   {
-    "label": "Matching bases",
-    "section": "Matching bases",
+    "label": "Bases iguais",
+    "section": "Igualar as bases",
     "subgoals": [
-      "Rewrite both sides",
-      "Check the base",
-      "Keep or reverse"
+      "Reescrever ambos os lados",
+      "Verificar a base",
+      "Manter ou inverter"
     ]
   },
   {
-    "label": "Logarithms",
-    "section": "Logarithms",
+    "label": "Logaritmos",
+    "section": "Logaritmos",
     "subgoals": [
-      "Take the log",
-      "Isolate the variable",
-      "Respect monotonicity"
+      "Aplicar o logaritmo",
+      "Isolar a variável",
+      "Respeitar a monotonicidade"
     ]
   },
   {
-    "label": "Integer solutions",
-    "section": "Integer solutions",
+    "label": "Soluções inteiras",
+    "section": "Soluções inteiras",
     "subgoals": [
-      "Solve over the reals",
-      "Round the bound",
-      "List the integers"
+      "Resolver nos reais",
+      "Arredondar o limite",
+      "Listar os inteiros"
     ]
   }
 ]

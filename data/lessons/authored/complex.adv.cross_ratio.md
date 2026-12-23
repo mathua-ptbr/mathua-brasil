@@ -1,21 +1,21 @@
-# The cross-ratio
+# A razão cruzada
 
-The **cross-ratio** of four points is \((z_1, z_2; z_3, z_4) = \frac{(z_3 - z_1)(z_4 - z_2)}{(z_3 - z_2)(z_4 - z_1)}\). It is the one arrangement of four differences that is unchanged by Möbius transformations.
+A **razão cruzada** de quatro pontos é \((z_1, z_2; z_3, z_4) = \frac{(z_3 - z_1)(z_4 - z_2)}{(z_3 - z_2)(z_4 - z_1)}\). É o único arranjo de quatro diferenças que não se altera por transformações de Möbius.
 
-## Definition and order
+## Definição e ordem
 
-The order of the four points matters: swapping the first two points inverts the value, and swapping the pairs sends it to \(1 - \) the value. A computation has to use the order the question puts the points in.
+A ordem dos quatro pontos importa: trocar os dois primeiros pontos inverte o valor, e trocar os pares o envia para \(1 - \) o valor. Um cálculo deve usar a ordem em que a questão apresenta os pontos.
 
-The denominator is nonzero when the four points are distinct, which is the standing assumption.
+O denominador é diferente de zero quando os quatro pontos são distintos, o que é a hipótese adotada.
 
-## Why real values matter
+## Por que valores reais importam
 
-The cross-ratio is real exactly when the four points lie on a common circle or line. That is the practical use: with four concyclic points the value is a real number, and a question can ask for it as an ordinary rational.
+A razão cruzada é real exatamente quando os quatro pontos estão sobre uma mesma circunferência ou reta. Esse é o uso prático: com quatro pontos concíclicos o valor é um número real, e uma questão pode pedi-lo como um racional comum.
 
-For four points on a line the same statement holds, because a line is a circle through infinity. Computing the cross-ratio of real points therefore always gives a real number.
+Para quatro pontos sobre uma reta vale o mesmo enunciado, pois uma reta é uma circunferência que passa pelo infinito. Calcular a razão cruzada de pontos reais, portanto, sempre dá um número real.
 
-## Computing one
+## Calculando uma
 
-For \(z_1 = 0\), \(z_2 = 2\), \(z_3 = 4\), \(z_4 = 8\): the numerator is \((4-0)(8-2) = 24\) and the denominator is \((4-2)(8-0) = 16\), so the value is \(24/16 = 3/2\).
+Para \(z_1 = 0\), \(z_2 = 2\), \(z_3 = 4\), \(z_4 = 8\): o numerador é \((4-0)(8-2) = 24\) e o denominador é \((4-2)(8-0) = 16\), então o valor é \(24/16 = 3/2\).
 
-The result is real, as the criterion promises. A complex value from four real inputs would mean an arithmetic error, which makes the computation self-checking.
+O resultado é real, como o critério promete. Um valor complexo a partir de quatro entradas reais indicaria um erro aritmético, o que torna o cálculo autocorretivo.

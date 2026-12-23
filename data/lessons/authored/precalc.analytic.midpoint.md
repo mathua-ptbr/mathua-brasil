@@ -1,21 +1,21 @@
-# The midpoint formula
+# A fórmula do ponto médio
 
-The midpoint of a segment averages the coordinates of its endpoints. It is the point halfway along the segment in both directions.
+O ponto médio de um segmento é a média das coordenadas de suas extremidades. É o ponto que fica a meio caminho ao longo do segmento nas duas direções.
 
-## The formula
+## A fórmula
 
-The midpoint coordinates are the averages of the corresponding endpoint coordinates.
+As coordenadas do ponto médio são as médias das coordenadas correspondentes das extremidades.
 
-## Missing endpoint
+## Extremidade desconhecida
 
-Doubling the midpoint and subtracting the known endpoint recovers the other endpoint.
+Dobrar o ponto médio e subtrair a extremidade conhecida recupera a outra extremidade.
 
-## Three dimensions
+## Três dimensões
 
-The same average applies to each coordinate, so the formula extends to space without a new idea.
+A mesma média se aplica a cada coordenada, então a fórmula se estende ao espaço sem nenhuma ideia nova.
 
-To check your understanding, average the x values, double the midpoint and average each coordinate.
+Para verificar sua compreensão, calcule a média dos valores de x, dobre o ponto médio e calcule a média de cada coordenada.
 
-A midpoint is an average, so it always lies between the endpoints coordinate by coordinate.
+Um ponto médio é uma média, então ele sempre fica entre as extremidades, coordenada por coordenada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

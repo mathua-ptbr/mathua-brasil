@@ -1,29 +1,29 @@
 [
   {
-    "label": "A fixed distance from a point",
-    "section": "A fixed distance from a point",
+    "label": "Uma distância fixa a partir de um ponto",
+    "section": "Uma distância fixa a um ponto",
     "subgoals": [
-      "Read a modulus as a distance",
-      "Identify the centre and radius",
-      "Exclude the interior"
+      "Ler um módulo como uma distância",
+      "Identificar o centro e o raio",
+      "Excluir o interior"
     ]
   },
   {
-    "label": "Equal distances to two points",
-    "section": "Equal distances to two points",
+    "label": "Distâncias iguais a dois pontos",
+    "section": "Distâncias iguais a dois pontos",
     "subgoals": [
-      "Set the two moduli equal",
-      "Recognise the perpendicular bisector",
-      "Write the line in terms of Re z"
+      "Igualar os dois módulos",
+      "Reconhecer a mediatriz",
+      "Escrever a reta em termos de Re z"
     ]
   },
   {
-    "label": "Reading a description back",
-    "section": "Reading a description back",
+    "label": "Interpretar uma descrição de volta",
+    "section": "Lendo uma descrição de volta",
     "subgoals": [
-      "Turn a described circle into an equation",
-      "Turn a bisector into an equation",
-      "Separate the k=1 case from k not 1"
+      "Transformar um círculo descrito em uma equação",
+      "Transformar uma mediatriz em uma equação",
+      "Separar o caso k=1 do caso k diferente de 1"
     ]
   }
 ]

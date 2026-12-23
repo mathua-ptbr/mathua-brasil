@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Compute the norm from the parts",
-      "Check that the norm is nonnegative",
-      "Recognise a norm of one"
+      "Calcular a norma a partir das partes",
+      "Verificar que a norma é não negativa",
+      "Reconhecer uma norma igual a um"
     ]
   },
   {
-    "label": "Geometry",
-    "section": "Geometry",
+    "label": "Geometria",
+    "section": "Geometria",
     "subgoals": [
-      "Read the norm as squared distance",
-      "List the four points of norm one",
-      "Relate conjugation to the norm"
+      "Ler a norma como distância ao quadrado",
+      "Listar os quatro pontos de norma um",
+      "Relacionar a conjugação com a norma"
     ]
   },
   {
-    "label": "Arithmetic",
-    "section": "Arithmetic",
+    "label": "Aritmética",
+    "section": "Aritmética",
     "subgoals": [
-      "Multiply two norms",
-      "Check multiplicativity",
-      "Apply the product rule to a square"
+      "Multiplicar duas normas",
+      "Verificar a multiplicatividade",
+      "Aplicar a regra do produto a um quadrado"
     ]
   }
 ]

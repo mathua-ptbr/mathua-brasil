@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bounded entire functions",
-    "section": "Bounded entire functions",
+    "label": "Funções inteiras limitadas",
+    "section": "Funções inteiras limitadas",
     "subgoals": [
-      "Liouville's theorem states that a bounded entire function is constant. An entire function is analytic on the w",
-      "The proof uses Cauchy's estimate for the first derivative. On a circle of radius r around any point, the deriv",
-      "An equivalent statement is that a nonconstant entire function is unbounded. This form is often easier to apply"
+      "O teorema de Liouville afirma que uma função inteira limitada é constante. Uma função inteira é analítica em todo o plano complexo",
+      "A demonstração usa a estimativa de Cauchy para a primeira derivada. Em um círculo de raio r em torno de qualquer ponto, a derivada",
+      "Uma afirmação equivalente é que uma função inteira não constante é ilimitada. Essa forma costuma ser mais fácil de aplicar"
     ]
   },
   {
-    "label": "The proof",
-    "section": "The proof",
+    "label": "A demonstração",
+    "section": "A demonstração",
     "subgoals": [
-      "The estimate is the heart of the proof. Analyticity gives a power series at each point, and Cauchy's integral ",
-      "Letting the radius tend to infinity is legitimate because the function is entire, so the circle can be chosen ",
-      "The theorem has a converse in spirit: constants are exactly the bounded entire functions. That classification "
+      "A estimativa é o coração da demonstração. A analiticidade fornece uma série de potências em cada ponto, e a integral de Cauchy",
+      "Fazer o raio tender ao infinito é legítimo porque a função é inteira, de modo que o círculo pode ser escolhido",
+      "O teorema tem uma recíproca em espírito: as constantes são exatamente as funções inteiras limitadas. Essa classificação"
     ]
   },
   {
-    "label": "Polynomial growth",
-    "section": "Polynomial growth",
+    "label": "Crescimento polinomial",
+    "section": "Crescimento polinomial",
     "subgoals": [
-      "A useful generalization says that if an entire function grows at most like a constant times the n-th power of ",
-      "This polynomial-growth version explains why entire functions with slow growth are so rigid. A bounded entire f",
-      "When solving problems, identify the growth exponent first. If the hypothesis gives a bound of the form C times"
+      "Uma generalização útil afirma que, se uma função inteira cresce no máximo como uma constante vezes a n-ésima potência de",
+      "Essa versão de crescimento polinomial explica por que funções inteiras com crescimento lento são tão rígidas. Uma função inteira limitada",
+      "Ao resolver problemas, identifique primeiro o expoente de crescimento. Se a hipótese fornece um limitante da forma C vezes"
     ]
   }
 ]

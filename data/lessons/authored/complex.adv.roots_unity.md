@@ -1,17 +1,17 @@
-# Roots of unity
+# Raízes da unidade
 
-The nth roots of unity are the complex solutions of z to the n equals 1. They divide the unit circle into n equal arcs.
+As raízes n-ésimas da unidade são as soluções complexas de z elevado a n igual a 1. Elas dividem a circunferência unitária em n arcos iguais.
 
-## List the roots
+## Listar as raízes
 
-The roots are e to the 2 pi i k over n for k from 0 to n minus 1. They are equally spaced around the unit circle. The first root is 1 and the last approaches 1 from below.
+As raízes são e elevado a 2 pi i k sobre n, para k de 0 a n menos 1. Elas estão igualmente espaçadas ao redor da circunferência unitária. A primeira raiz é 1 e a última se aproxima de 1 por baixo.
 
-## Sum the roots
+## Somar as raízes
 
-The sum of all nth roots of unity is zero for n greater than 1. The roots are the roots of z to the n minus 1, whose coefficient of z to the n minus 1 is zero. For n equal to 1 the only root is 1.
+A soma de todas as raízes n-ésimas da unidade é zero para n maior que 1. As raízes são as raízes de z elevado a n menos 1, cujo coeficiente de z elevado a n menos 1 é zero. Para n igual a 1, a única raiz é 1.
 
-## Identify primitive roots
+## Identificar raízes primitivas
 
-A primitive root generates all the others by its powers. It corresponds to an exponent k coprime to n. The number of primitive roots is the totient of n.
+Uma raiz primitiva gera todas as outras por meio de suas potências. Ela corresponde a um expoente k coprimo com n. O número de raízes primitivas é o totiente de n.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de prática pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

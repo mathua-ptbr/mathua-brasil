@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lattice points",
-    "section": "Lattice points",
+    "label": "Pontos da rede",
+    "section": "Pontos do reticulado",
     "subgoals": [
-      "Count the cells",
-      "Count the points",
-      "Check the square"
+      "Contar as células",
+      "Contar os pontos",
+      "Verificar o quadrado"
     ]
   },
   {
-    "label": "Distances",
-    "section": "Distances",
+    "label": "Distâncias",
+    "section": "Distâncias",
     "subgoals": [
-      "Subtract the points",
-      "Take the norm",
-      "Read the distance"
+      "Subtrair os pontos",
+      "Calcular a norma",
+      "Ler a distância"
     ]
   },
   {
-    "label": "Areas",
-    "section": "Areas",
+    "label": "Áreas",
+    "section": "Áreas",
     "subgoals": [
-      "Form the determinant",
-      "Take the absolute value",
-      "Read the area"
+      "Formar o determinante",
+      "Tomar o valor absoluto",
+      "Ler a área"
     ]
   }
 ]

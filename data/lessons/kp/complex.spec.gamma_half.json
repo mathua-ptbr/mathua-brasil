@@ -1,29 +1,29 @@
 [
   {
-    "label": "Factorials",
-    "section": "Factorials",
+    "label": "Fatoriais",
+    "section": "Fatoriais",
     "subgoals": [
-      "Evaluate at an integer",
-      "Use the recursion",
-      "Compare with the factorial"
+      "Calcular em um número inteiro",
+      "Usar a recorrência",
+      "Comparar com o fatorial"
     ]
   },
   {
-    "label": "Half-integers",
-    "section": "Half-integers",
+    "label": "Semi-inteiros",
+    "section": "Semi-inteiros",
     "subgoals": [
-      "Use the half-integer formula",
-      "Compute the rational factor",
-      "Attach the square root"
+      "Usar a fórmula dos semi-inteiros",
+      "Calcular o fator racional",
+      "Anexar a raiz quadrada"
     ]
   },
   {
-    "label": "Duplication",
-    "section": "Duplication",
+    "label": "Duplicação",
+    "section": "Duplicação",
     "subgoals": [
-      "Apply duplication",
-      "Cancel the gamma terms",
-      "Check the constant"
+      "Aplicar a duplicação",
+      "Cancelar os termos gama",
+      "Verificar a constante"
     ]
   }
 ]

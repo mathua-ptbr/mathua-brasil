@@ -1,21 +1,21 @@
-# Norm in the Gaussian integers
+# Norma nos inteiros gaussianos
 
-The norm N(a+bi)=a^2+b^2 turns multiplication of Gaussian integers into multiplication of ordinary integers. It measures squared distance from the origin and decides which Gaussian integers are units or primes.
+A norma N(a+bi)=a^2+b^2 transforma a multiplicação de inteiros gaussianos em multiplicação de inteiros comuns. Ela mede a distância ao quadrado até a origem e decide quais inteiros gaussianos são unidades ou primos.
 
-## Definition
+## Definição
 
-The norm of \(z=a+bi\) is \(N(z)=z\bar z=a^{2}+b^{2}\). It is nonnegative and vanishes only at zero.
+A norma de \(z=a+bi\) é \(N(z)=z\bar z=a^{2}+b^{2}\). Ela é não negativa e se anula apenas no zero.
 
-## Geometry
+## Geometria
 
-\(N(z)\) is the squared distance from the origin, so the Gaussian integers of norm one are the four points on the unit circle.
+\(N(z)\) é a distância ao quadrado até a origem, então os inteiros gaussianos de norma um são os quatro pontos sobre a circunferência unitária.
 
-## Arithmetic
+## Aritmética
 
-The norm is multiplicative, \(N(zw)=N(z)N(w)\), because conjugation reverses the order of a product.
+A norma é multiplicativa, \(N(zw)=N(z)N(w)\), porque a conjugação inverte a ordem de um produto.
 
-To check your understanding, compute the norm from the parts, read the norm as squared distance and multiply two norms.
+Para verificar seu entendimento, calcule a norma a partir das partes, leia a norma como distância ao quadrado e multiplique duas normas.
 
-The norm is the bridge between Gaussian arithmetic and ordinary integer arithmetic.
+A norma é a ponte entre a aritmética gaussiana e a aritmética comum dos inteiros.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

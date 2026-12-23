@@ -1,29 +1,29 @@
 [
   {
-    "label": "From Cartesian to vector form",
-    "section": "From Cartesian to vector form",
+    "label": "Da forma cartesiana à forma vetorial",
+    "section": "Da forma cartesiana à forma vetorial",
     "subgoals": [
-      "Plot y = mx + q point by point from a table",
-      "Redraw the line through P0 along v",
-      "Sweep t over R to trace the full line"
+      "Marcar y = mx + q ponto a ponto a partir de uma tabela",
+      "Redesenhar a reta passando por P0 na direção de v",
+      "Percorrer t em R para traçar a reta completa"
     ]
   },
   {
-    "label": "Parametric form",
-    "section": "Parametric form",
+    "label": "Forma paramétrica",
+    "section": "Forma paramétrica",
     "subgoals": [
-      "Step t through values to plot (x0+kt, y0+ht)",
-      "Read the step direction (k, h) off the plotted dots",
-      "Join the plotted dots into the line"
+      "Variar t por valores para marcar (x0+kt, y0+ht)",
+      "Ler a direção do passo (k, h) a partir dos pontos marcados",
+      "Unir os pontos marcados para formar a reta"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Mark P0 = (2,1) and P = (5,4) on the plane",
-      "Plug t = 0, 1, -1 into x=2+3t, y=1+3t",
-      "Join the dots into the line through (2,1) and (5,4)"
+      "Marcar P0 = (2,1) e P = (5,4) no plano",
+      "Substituir t = 0, 1, -1 em x=2+3t, y=1+3t",
+      "Unir os pontos para formar a reta que passa por (2,1) e (5,4)"
     ]
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "label": "Geometric representation",
-    "section": "Geometric representation",
+    "section": "Representação geométrica",
     "subgoals": [
       "Draw the directed segment from tail to head",
       "Measure its length for magnitude",
@@ -10,7 +10,7 @@
   },
   {
     "label": "Components and coordinate representation",
-    "section": "Components and coordinate representation",
+    "section": "Componentes e representação em coordenadas",
     "subgoals": [
       "Drop perpendiculars to read x/y/z components",
       "Compute length via sqrt(x^2 + y^2 + z^2)",
@@ -19,7 +19,7 @@
   },
   {
     "label": "Vector operations",
-    "section": "Vector operations",
+    "section": "Operações com vetores",
     "subgoals": [
       "Add vectors tip to tail",
       "Scale by stretching along the same line",

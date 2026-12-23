@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inside",
-    "section": "Inside",
+    "label": "Interior",
+    "section": "Dentro",
     "subgoals": [
-      "Factor the denominator",
-      "Test each root",
-      "Count the inside roots"
+      "Fatorar o denominador",
+      "Testar cada raiz",
+      "Contar as raízes no interior"
     ]
   },
   {
-    "label": "Outside",
-    "section": "Outside",
+    "label": "Exterior",
+    "section": "Fora",
     "subgoals": [
-      "Test the exterior",
-      "Exclude those roots",
-      "Check the boundary"
+      "Testar o exterior",
+      "Excluir essas raízes",
+      "Verificar a fronteira"
     ]
   },
   {
-    "label": "Multiplicity",
-    "section": "Multiplicity",
+    "label": "Multiplicidade",
+    "section": "Multiplicidade",
     "subgoals": [
-      "Count repetitions",
-      "Add the orders",
-      "Read the total"
+      "Contar as repetições",
+      "Somar as ordens",
+      "Ler o total"
     ]
   }
 ]
