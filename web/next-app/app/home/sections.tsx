@@ -96,7 +96,7 @@ function StartPanel({ onClose }: { onClose: () => void }) {
                 username: '',
                 concepts_mastered: 0,
                 current_streak: 0,
-                level: 'Novice',
+                level: 'Iniciante',
                 diagnostic_completed: data.diagnostic_completed,
               })
               router.push('/learn')

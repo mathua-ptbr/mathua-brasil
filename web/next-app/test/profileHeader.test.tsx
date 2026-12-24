@@ -18,7 +18,7 @@ const catalogue: CatalogueConcept[] = [
 
 const scores = {
   lifetime_points: 100, weekly_score: 10, speed_bonus: 0, concepts_mastered: 1,
-  current_streak: 2, level: 'Novice', xp_total: 120, xp_today: 6, daily_xp_goal: 10,
+  current_streak: 2, level: 'Iniciante', xp_total: 120, xp_today: 6, daily_xp_goal: 10,
 } as Scores
 
 const progress = { a: { status: 'MASTERED', streak: 3 } } satisfies Record<string, ConceptProgress>
@@ -28,7 +28,7 @@ describe('ProfileHeader', () => {
     render(
       <ProfileHeader name="Tester" scores={scores} catalogue={catalogue} progress={progress} />,
     )
-    expect(screen.getByText(/Tester · NV 01 Novice/)).toBeTruthy()
+    expect(screen.getByText(/Tester · NV 01 Iniciante/)).toBeTruthy()
     const position = screen.getByRole('region', { name: 'Onde você está' })
     expect(position.textContent).toMatch(/1 de 3 ao seu alcance/)
     expect(position.textContent).toMatch(/120 XP no total/)

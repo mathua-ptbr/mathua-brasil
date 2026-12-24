@@ -33,7 +33,7 @@ func TestRenderSlice(t *testing.T) {
 	if strings.Contains(rendered, "ignored empty item") {
 		t.Errorf("expected empty item to be skipped, got:\n%s", rendered)
 	}
-	if !strings.Contains(rendered, "Watch out: Do not confuse pi with a variable.") {
+	if !strings.Contains(rendered, "Atenção: Do not confuse pi with a variable.") {
 		t.Errorf("expected note in output, got:\n%s", rendered)
 	}
 
@@ -43,7 +43,7 @@ func TestRenderSlice(t *testing.T) {
 	if strings.Contains(renderedEmpty, "**") {
 		t.Errorf("unexpected header for empty label, got:\n%s", renderedEmpty)
 	}
-	if strings.Contains(renderedEmpty, "Examples") {
+	if strings.Contains(renderedEmpty, "Exemplos") {
 		t.Errorf("unexpected Examples section for slice without examples, got:\n%s", renderedEmpty)
 	}
 }
@@ -53,7 +53,7 @@ func TestRenderMinimalSlice(t *testing.T) {
 	if !strings.Contains(withLabel, "**Core Concept**\n\n") {
 		t.Errorf("expected label header, got:\n%s", withLabel)
 	}
-	if !strings.Contains(withLabel, "There isn't a written explanation for this step yet.") {
+	if !strings.Contains(withLabel, "Ainda não há uma explicação escrita para esta etapa.") {
 		t.Errorf("expected placeholder text, got:\n%s", withLabel)
 	}
 
@@ -61,7 +61,7 @@ func TestRenderMinimalSlice(t *testing.T) {
 	if strings.HasPrefix(withoutLabel, "**") {
 		t.Errorf("expected no label header when empty, got:\n%s", withoutLabel)
 	}
-	if !strings.Contains(withoutLabel, "There isn't a written explanation for this step yet.") {
+	if !strings.Contains(withoutLabel, "Ainda não há uma explicação escrita para esta etapa.") {
 		t.Errorf("expected placeholder text, got:\n%s", withoutLabel)
 	}
 }
@@ -109,7 +109,7 @@ func TestTeachingSlice(t *testing.T) {
 		Label: "Unauthored Step",
 	}
 	body, ok = l.TeachingSlice("calc.derivatives.empty", kpMinimal)
-	if !ok || !strings.Contains(body, "There isn't a written explanation for this step yet.") {
+	if !ok || !strings.Contains(body, "Ainda não há uma explicação escrita para esta etapa.") {
 		t.Fatalf("expected minimal slice placeholder, got ok=%v body=%q", ok, body)
 	}
 }

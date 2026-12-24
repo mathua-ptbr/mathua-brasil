@@ -109,13 +109,13 @@ describe('TimedQuizHost', () => {
 
   it('starts a due timed quiz and shows the persisted result', async () => {
     render(<TimedQuizHost />)
-    const start = await screen.findByRole('button', { name: 'Start timed quiz' })
+    const start = await screen.findByRole('button', { name: 'Iniciar quiz cronometrado' })
     fireEvent.click(start)
 
     typeAnswer(await findAnswerField(), '4')
-    fireEvent.click(screen.getByRole('button', { name: 'Check answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
-    await waitFor(() => expect(screen.getByText('100% correct')).toBeDefined())
+    await waitFor(() => expect(screen.getByText('100% de acerto')).toBeDefined())
     expect(submitTimedQuizAnswer).toHaveBeenCalledWith(
       'run-1',
       'run-1:0',
@@ -129,23 +129,23 @@ describe('TimedQuizHost', () => {
 
   it('uses the math editor, whose keypad carries the symbol keys', async () => {
     render(<TimedQuizHost />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Start timed quiz' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Iniciar quiz cronometrado' }))
     const field = await findAnswerField('math')
     expect(field.tagName.toLowerCase()).toBe('math-field')
   })
 
   it('lets the learner switch to the phone keypad and back', async () => {
     render(<TimedQuizHost />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Start timed quiz' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Iniciar quiz cronometrado' }))
     await findAnswerField('math')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Use phone keypad' }))
-    const phoneInput = await screen.findByLabelText('Your answer')
+    fireEvent.click(screen.getByRole('button', { name: 'Usar teclado numérico' }))
+    const phoneInput = await screen.findByLabelText('Sua resposta')
     expect(phoneInput.tagName.toLowerCase()).toBe('input')
     expect(phoneInput).toHaveAttribute('inputmode', 'numeric')
     expect(window.localStorage.getItem('mathua_timed_quiz_phone_keypad')).toBe('1')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Use math keypad' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Usar teclado matemático' }))
     const mathField = await findAnswerField('math')
     expect(mathField.tagName.toLowerCase()).toBe('math-field')
     expect(window.localStorage.getItem('mathua_timed_quiz_phone_keypad')).toBe('0')
@@ -154,9 +154,9 @@ describe('TimedQuizHost', () => {
   it('restores a remembered phone-keypad choice', async () => {
     window.localStorage.setItem('mathua_timed_quiz_phone_keypad', '1')
     render(<TimedQuizHost />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Start timed quiz' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Iniciar quiz cronometrado' }))
     await waitFor(() => {
-      const field = screen.getByLabelText('Your answer')
+      const field = screen.getByLabelText('Sua resposta')
       expect(field.tagName.toLowerCase()).toBe('input')
       expect(field).toHaveAttribute('inputmode', 'numeric')
     })
@@ -166,6 +166,6 @@ describe('TimedQuizHost', () => {
     vi.mocked(getTimedQuiz).mockResolvedValue({ ...summary, eligible_xp: 20, due: false })
     render(<TimedQuizHost />)
     await screen.findByText(/Earn 130 more eligible XP/)
-    expect(screen.queryByRole('button', { name: 'Start timed quiz' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Iniciar quiz cronometrado' })).toBeNull()
   })
 })

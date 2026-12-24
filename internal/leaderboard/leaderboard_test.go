@@ -11,17 +11,17 @@ func TestComputeLevel(t *testing.T) {
 		mastered int
 		expected string
 	}{
-		{0, "Novice"},
-		{31, "Novice"},
-		{32, "Apprentice"},
-		{64, "Student"},
-		{96, "Scholar"},
-		{128, "Adept"},
-		{160, "Expert"},
-		{192, "Master"},
-		{224, "Grandmaster"},
-		{256, "Math Architect"},
-		{284, "Math Architect"},
+		{0, "Iniciante"},
+		{31, "Iniciante"},
+		{32, "Aprendiz"},
+		{64, "Estudante"},
+		{96, "Estudioso"},
+		{128, "Adepto"},
+		{160, "Especialista"},
+		{192, "Mestre"},
+		{224, "Grão-Mestre"},
+		{256, "Arquiteto da Matemática"},
+		{284, "Arquiteto da Matemática"},
 	}
 	for _, tc := range cases {
 		got := levels.Compute(tc.mastered)

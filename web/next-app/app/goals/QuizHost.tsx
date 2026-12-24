@@ -293,9 +293,9 @@ export default function QuizHost() {
   if (phase === 'intro') {
     return (
       <>
-        <SectionHeader label="Quiz" title="Mastery check" />
+        <SectionHeader label="Quiz" title="Verificação de domínio" />
         <div className="max-w-2xl mx-auto min-w-0 overflow-hidden px-2 sm:px-0">
-          <BriefingCard eyebrow="Before you start" items={QUIZ_BRIEFING} />
+          <BriefingCard eyebrow="Antes de começar" items={QUIZ_BRIEFING} />
           <div className="mt-6 text-center">
             <button
               type="button"
@@ -322,13 +322,13 @@ export default function QuizHost() {
   if (phase === 'failed') {
     return (
       <div className="max-w-2xl mx-auto text-center">
-        <SectionHeader label="Quiz" title={startBlocked ? 'Mastery check not due yet' : startNoCandidates ? 'No mastery check ready yet' : 'Quiz could not start'} />
+        <SectionHeader label="Quiz" title={startBlocked ? 'Verificação de domínio ainda não disponível' : startNoCandidates ? 'Nenhuma verificação de domínio pronta ainda' : 'Não foi possível iniciar o quiz'} />
         <p role="alert" className="font-mono text-sm text-mathua-secondary mt-4">
           {startError || 'The quiz could not start.'}
         </p>
         <div className="mt-6 flex gap-3 justify-center">
-          <button type="button" onClick={() => { void startQuiz() }} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Try again →</button>
-          <Link href="/learn" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Practice in Learn →</Link>
+          <button type="button" onClick={() => { void startQuiz() }} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Tentar novamente →</button>
+          <Link href="/learn" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Praticar em Estudar →</Link>
         </div>
       </div>
     )
@@ -339,16 +339,16 @@ export default function QuizHost() {
       <div className="max-w-2xl mx-auto text-center">
         {quizAccuracy.total === 0 && skipCount === 0 ? (
           <>
-            <SectionHeader label="Quiz" title="No questions available" />
+            <SectionHeader label="Quiz" title="Nenhuma questão disponível" />
             <p className="font-mono text-sm text-mathua-secondary mt-4">There are no quiz questions available right now, try again later.</p>
             <div className="mt-6 flex gap-3 justify-center">
-              <button type="button" onClick={startQuiz} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Try again →</button>
-              <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Back to Profile →</Link>
+              <button type="button" onClick={startQuiz} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Tentar novamente →</button>
+              <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Voltar para o perfil →</Link>
             </div>
           </>
         ) : (
           <>
-            <SectionHeader label="Quiz complete" title={`${quizAccuracy.correct}/${quizAccuracy.total} correct`} />
+            <SectionHeader label="Quiz concluído" title={`${quizAccuracy.correct}/${quizAccuracy.total} corretas`} />
             <p className="font-mono text-sm text-mathua-secondary mt-4">
               {quizRetakeAvailable
                 ? 'XP awarded for each correct answer. A retake is available now.'
@@ -363,7 +363,7 @@ export default function QuizHost() {
             />
             {quizRemedial.length > 0 && (
               <div className="mt-6 border border-mathua-border bg-mathua-surface p-4 text-left">
-                <p className="font-mono text-xs uppercase tracking-wider text-mathua-muted mb-2">Focus next in Learn</p>
+                <p className="font-mono text-xs uppercase tracking-wider text-mathua-muted mb-2">Foque a seguir em Estudar</p>
                 <ul className="space-y-1">
                   {quizRemedial.map(id => {
                     const label = conceptsData.find(c => c.id === id)?.label ?? id
@@ -380,14 +380,14 @@ export default function QuizHost() {
             )}
             <div className="mt-6 flex gap-3 justify-center">
               {quizRetakeAvailable ? (
-                <button type="button" onClick={startQuiz} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Retake Quiz →</button>
+                <button type="button" onClick={startQuiz} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Refazer quiz →</button>
               ) : (
-                <Link href="/learn" className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm inline-flex items-center">Keep learning →</Link>
+                <Link href="/learn" className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm inline-flex items-center">Continuar estudando →</Link>
               )}
-              <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Back to Profile →</Link>
+              <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Voltar para o perfil →</Link>
             </div>
             <div className="mt-3 text-center">
-              <Link href="/history" className="font-mono text-xs text-mathua-muted hover:text-mathua-blue">Every question you&apos;ve answered →</Link>
+              <Link href="/history" className="font-mono text-xs text-mathua-muted hover:text-mathua-blue">Todas as questões que você respondeu →</Link>
             </div>
           </>
         )}
@@ -407,7 +407,7 @@ export default function QuizHost() {
               {(quizLastResult.xp ?? 0) + (quizLastResult.xpAdjustment ?? 0)} XP
             </span>
           ) : null}
-          {quizClosedBook ? <span className="text-mathua-muted">Closed book</span> : null}
+          {quizClosedBook ? <span className="text-mathua-muted">Sem consulta</span> : null}
         </div>
         <div className={`bg-mathua-surface border rounded-none p-4 sm:p-6 mb-6 transition-colors w-full max-w-full min-w-0 overflow-hidden ${quizLastResult ? (quizLastResult.correct ? 'border-mathua-green-faint' : 'border-mathua-red-faint') : 'border-mathua-border'}`}>
           <div className="bg-mathua-code border border-mathua-border rounded-none p-4 sm:p-6 text-center mb-4">
@@ -417,7 +417,7 @@ export default function QuizHost() {
           {!quizLastResult ? (
             <>
               <form onSubmit={e => { e.preventDefault(); void submitQuizAnswerFn(false) }} className="flex flex-col sm:flex-row gap-3 min-w-0">
-                <label htmlFor="quiz-answer" className="sr-only">Your answer</label>
+                <label htmlFor="quiz-answer" className="sr-only">Sua resposta</label>
                 <MathAnswerInput
                   id="quiz-answer"
                   value={quizAnswerInput}
@@ -432,7 +432,7 @@ export default function QuizHost() {
                   className="sm:flex-1"
                   focusRef={quizInputRef}
                 />
-                <button type="submit" disabled={!quizAnswerInput.trim() || loading} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-6 font-medium text-sm disabled:opacity-50 shrink-0 w-auto self-end sm:self-auto">Check Answer</button>
+                <button type="submit" disabled={!quizAnswerInput.trim() || loading} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-6 font-medium text-sm disabled:opacity-50 shrink-0 w-auto self-end sm:self-auto">Verificar resposta</button>
               </form>
               <div className="mt-2 flex items-center justify-between gap-2">
                 <p className="font-mono text-[11px] text-mathua-muted">{answerFormat.hint}</p>
@@ -463,7 +463,7 @@ export default function QuizHost() {
             </>
           ) : (
             <div className="animate-fadeIn">
-              <p className={`text-base font-medium mb-2 ${quizLastResult.correct ? 'text-mathua-green' : 'text-mathua-red'}`}>{quizLastResult.dontKnow ? 'No answer' : quizLastResult.correct ? '✓ Correct!' : '✗ Not quite'}</p>
+              <p className={`text-base font-medium mb-2 ${quizLastResult.correct ? 'text-mathua-green' : 'text-mathua-red'}`}>{quizLastResult.dontKnow ? 'Sem resposta' : quizLastResult.correct ? 'Correto!' : 'Não foi dessa vez'}</p>
               {/* Assessment state, and nothing else. This used to render the served worked
                   solution and a one-sentence diagnosis on both verdicts; the diagnosis was
                   answer-revealing on its own ("you are exactly one away"), and the solution
@@ -493,7 +493,7 @@ export default function QuizHost() {
               onSkip={skipQuiz}
               skipsLeft={MAX_SKIPS - skipCount}
               onRestart={restartQuiz}
-              restartLabel="Restart quiz"
+              restartLabel="Reiniciar quiz"
               retrying={loading}
             />
           </div>

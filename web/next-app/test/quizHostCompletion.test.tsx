@@ -85,15 +85,15 @@ async function finishQuiz(retakeAvailable: boolean) {
 
   expect(await screen.findByText(/quiz question 1 of 2/i)).toBeTruthy()
   fireEvent.change(screen.getByLabelText('answer'), { target: { value: '5' } })
-  fireEvent.click(screen.getByRole('button', { name: /check answer/i }))
+  fireEvent.click(screen.getByRole('button', { name: /verificar resposta/i }))
   const next = await screen.findByRole('button', { name: /next/i })
   fireEvent.click(next)
 
   expect(await screen.findByText(/quiz question 2 of 2/i)).toBeTruthy()
   fireEvent.change(screen.getByLabelText('answer'), { target: { value: '7' } })
-  fireEvent.click(screen.getByRole('button', { name: /check answer/i }))
+  fireEvent.click(screen.getByRole('button', { name: /verificar resposta/i }))
 
-  expect(await screen.findByText(/quiz complete/i, {}, { timeout: 3000 })).toBeTruthy()
+  expect(await screen.findByText(/quiz concluído/i, {}, { timeout: 3000 })).toBeTruthy()
 }
 
 describe('QuizHost completion lifecycle', () => {
@@ -108,13 +108,13 @@ describe('QuizHost completion lifecycle', () => {
     expect(screen.queryByText(/more for faster answers/i)).toBeNull()
     expect(screen.getByText(/keep learning to earn your next mastery check/i)).toBeTruthy()
     expect(screen.queryByText(/a retake is available now/i)).toBeNull()
-    expect(screen.queryByRole('button', { name: /retake quiz/i })).toBeNull()
+    expect(screen.queryByRole('button', { name: /refazer quiz/i })).toBeNull()
     expect(screen.queryByText(/retake anytime/i)).toBeNull()
 
-    const learn = screen.getByText('Keep learning →').closest('a')
+    const learn = screen.getByText('Continuar estudando →').closest('a')
     expect(learn?.getAttribute('href')).toBe('/learn')
 
-    const history = screen.getByText(/every question you've answered/i).closest('a')
+    const history = screen.getByText(/todas as questões que você respondeu/i).closest('a')
     expect(history?.getAttribute('href')).toBe('/history')
   })
 
@@ -124,7 +124,7 @@ describe('QuizHost completion lifecycle', () => {
     expect(screen.getByText(/a retake is available now/i)).toBeTruthy()
     expect(screen.queryByText(/keep learning to earn your next mastery check/i)).toBeNull()
 
-    const retake = screen.getByRole('button', { name: /retake quiz/i })
+    const retake = screen.getByRole('button', { name: /refazer quiz/i })
     fireEvent.click(retake)
 
     await waitFor(() => expect(startQuizSession).toHaveBeenCalledTimes(2))

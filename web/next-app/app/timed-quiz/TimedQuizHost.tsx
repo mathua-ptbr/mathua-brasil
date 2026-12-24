@@ -70,7 +70,7 @@ export default function TimedQuizHost() {
       setSummary(data)
       setPhase('intro')
     } catch {
-      setError('Could not load the timed quiz. Try again.')
+      setError('Não foi possível carregar o quiz cronometrado. Tente novamente.')
       setPhase('intro')
     }
   }, [])
@@ -121,7 +121,7 @@ export default function TimedQuizHost() {
     try {
       finish(await finalizeTimedQuiz(runId))
     } catch {
-      setError('The quiz time ran out, but the result could not be loaded. Try again.')
+      setError('O tempo do quiz acabou, mas não foi possível carregar o resultado. Tente novamente.')
       setPhase('intro')
     }
   }, [finish])
@@ -157,7 +157,7 @@ export default function TimedQuizHost() {
       questionShownAt.current = Date.now()
       setPhase('run')
     } catch {
-      setError('The timed quiz could not start. Try again.')
+      setError('Não foi possível iniciar o quiz cronometrado. Tente novamente.')
     } finally {
       setBusy(false)
     }
@@ -199,13 +199,13 @@ export default function TimedQuizHost() {
         return
       }
       if (data.ungraded) {
-        setError('Grading is temporarily unavailable. Try again.')
+        setError('A correção está temporariamente indisponível. Tente novamente.')
         return
       }
       setFeedback(data)
       if (data.completed && data.result) finish(data.result)
     } catch {
-      setError('The answer could not be submitted. Try again.')
+      setError('Não foi possível enviar a resposta. Tente novamente.')
     } finally {
       setBusy(false)
     }
@@ -229,7 +229,7 @@ export default function TimedQuizHost() {
       }
       advance()
     } catch {
-      setError('The question could not be skipped. Try again.')
+      setError('Não foi possível pular a questão. Tente novamente.')
     } finally {
       setBusy(false)
     }
@@ -243,7 +243,7 @@ export default function TimedQuizHost() {
     questionShownAt.current = Date.now()
     if (next >= session.items.length) {
       void finalizeTimedQuiz(session.run_id).then(finish).catch(() => {
-        setError('The quiz could not be finalized. Try again.')
+        setError('Não foi possível finalizar o quiz. Tente novamente.')
       })
       return
     }
@@ -251,7 +251,7 @@ export default function TimedQuizHost() {
   }
 
   if (phase === 'loading') {
-    return <p className="text-mathua-secondary text-sm font-mono text-center py-16">Loading timed quiz...</p>
+    return <p className="text-mathua-secondary text-sm font-mono text-center py-16">Carregando quiz cronometrado...</p>
   }
 
   if (phase === 'done' && result) {
@@ -259,10 +259,10 @@ export default function TimedQuizHost() {
     const lastAdjustmentItem = result.items.slice().reverse().find(item => (item.xp_adjustment ?? 0) !== 0 || item.xp_note)
     return (
       <div className="max-w-2xl mx-auto min-w-0">
-        <SectionHeader label="Timed quiz result" title={`${result.score_percent}% correct`} />
+        <SectionHeader label="Resultado do quiz cronometrado" title={`${result.score_percent}% de acerto`} />
         <div className="border border-mathua-border rounded-none p-5 mb-6">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
-            <Stat label="Correct" value={`${result.correct_count}/${result.question_count}`} />
+            <Stat label="Corretas" value={`${result.correct_count}/${result.question_count}`} />
             <Stat label="Unanswered" value={String(result.unanswered_count)} />
             <Stat label="XP earned" value={`+${result.xp_earned}`} />
             <Stat label="Score" value={`${result.score_percent}%`} />
@@ -283,7 +283,7 @@ export default function TimedQuizHost() {
               <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
                 <span className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">{item.concept_name}</span>
                 <span className={`font-mono text-[11px] uppercase tracking-wider ${item.correct ? 'text-mathua-green' : 'text-mathua-red'}`}>
-                  {item.status === 'skipped' ? 'Unanswered' : item.correct ? 'Correct' : 'Incorrect'}
+                  {item.status === 'skipped' ? 'Sem resposta' : item.correct ? 'Correta' : 'Incorreta'}
                 </span>
               </div>
               <KatexContent className="text-mathua-primary text-sm whitespace-pre-wrap break-words">{stemWithoutChoices(item.question)}</KatexContent>
@@ -301,7 +301,7 @@ export default function TimedQuizHost() {
 
         {result.remediation.length > 0 && (
           <div className="mt-6 border border-mathua-border rounded-none p-4">
-            <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-3">Review these concepts</p>
+            <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-3">Revise estes conceitos</p>
             <div className="flex flex-wrap gap-2">
               {result.remediation.map((entry) => (
                 <Link key={entry.concept_id} href={entry.href} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-3 py-1.5 font-mono text-xs rounded-none">
@@ -314,10 +314,10 @@ export default function TimedQuizHost() {
 
         <div className="mt-6 flex flex-wrap gap-3 justify-center">
           <button type="button" onClick={() => void loadSummary()} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-11 px-6 text-sm">
-            Back to timed quiz
+            Voltar ao quiz cronometrado
           </button>
           <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-11 px-6 text-sm inline-flex items-center">
-            Back to profile
+            Voltar ao perfil
           </Link>
         </div>
       </div>
@@ -348,13 +348,13 @@ export default function TimedQuizHost() {
                 onClick={toggleKeypad}
                 className="border border-mathua-border rounded-none px-2 py-1 font-mono text-[11px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
               >
-                {phoneKeypad ? 'Use math keypad' : 'Use phone keypad'}
+                {phoneKeypad ? 'Usar teclado matemático' : 'Usar teclado numérico'}
               </button>
             </div>
           )}
           {!feedback ? (
             <form onSubmit={(event) => { event.preventDefault(); void submit(false) }} className="flex flex-col sm:flex-row gap-3">
-              <label htmlFor="timed-quiz-answer" className="sr-only">Your answer</label>
+              <label htmlFor="timed-quiz-answer" className="sr-only">Sua resposta</label>
               {phoneKeypad ? (
                 <input
                   ref={phoneInputRef}
@@ -384,13 +384,13 @@ export default function TimedQuizHost() {
                 />
               )}
               <button type="submit" disabled={!answer.trim() || busy} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-11 px-6 text-sm disabled:opacity-50">
-                Check answer
+                Verificar resposta
               </button>
             </form>
           ) : (
             <div className={`border rounded-none p-4 ${feedback.correct ? 'border-mathua-green-faint' : 'border-mathua-red-faint'}`}>
               <p className={`font-mono text-[11px] uppercase tracking-wider mb-2 ${feedback.correct ? 'text-mathua-green' : 'text-mathua-red'}`}>
-                {feedback.correct ? 'Correct' : 'Incorrect'} {feedback.xp ? `· +${feedback.xp} XP` : ''}
+                {feedback.correct ? 'Correta' : 'Incorreta'} {feedback.xp ? `· +${feedback.xp} XP` : ''}
               </p>
               {feedback.explanation && (
                 <KatexContent className="text-mathua-secondary text-sm whitespace-pre-wrap">{feedback.explanation}</KatexContent>
@@ -402,7 +402,7 @@ export default function TimedQuizHost() {
                 className="mt-3"
               />
               <button type="button" onClick={advance} className="mt-4 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-10 px-5 text-sm">
-                {isLast ? 'Finish' : 'Next question'}
+                {isLast ? 'Finalizar' : 'Próxima questão'}
               </button>
             </div>
           )}
@@ -414,7 +414,7 @@ export default function TimedQuizHost() {
                   I don&apos;t know
                 </button>
                 <button type="button" onClick={() => void skip()} disabled={busy} className="font-mono text-[11px] text-mathua-muted hover:text-mathua-blue underline underline-offset-2">
-                  Skip
+                  Pular
                 </button>
               </div>
             </div>
@@ -427,15 +427,15 @@ export default function TimedQuizHost() {
 
   return (
     <div className="max-w-2xl mx-auto">
-      <SectionHeader label="Timed quiz" title="Measure fluency under a deadline" />
+      <SectionHeader label="Quiz cronometrado" title="Meça sua fluência com tempo limitado" />
       <div className="border border-mathua-border rounded-none p-5">
         <p className="text-mathua-secondary text-sm mb-4">
           A timed quiz samples concepts you have already studied. It uses the same grading and XP rules as practice, but it never moves your spaced-review schedule.
         </p>
         {summary && (
           <div className="grid grid-cols-2 gap-4 mb-5">
-            <Stat label="Eligible XP" value={`${summary.eligible_xp}/${summary.gate_xp}`} />
-            <Stat label="Status" value={summary.active ? 'In progress' : summary.due ? 'Due' : 'Not yet due'} />
+            <Stat label="XP elegível" value={`${summary.eligible_xp}/${summary.gate_xp}`} />
+            <Stat label="Status" value={summary.active ? 'Em andamento' : summary.due ? 'Disponível' : 'Ainda não disponível'} />
           </div>
         )}
         {summary?.active && (
@@ -445,7 +445,7 @@ export default function TimedQuizHost() {
         )}
         {!summary?.active && summary?.due && (
           <button type="button" onClick={() => void start()} disabled={busy} className="w-full border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-11 px-6 text-sm mb-3">
-            Start timed quiz
+            Iniciar quiz cronometrado
           </button>
         )}
         {!summary?.active && summary && !summary.due && (
@@ -460,7 +460,7 @@ export default function TimedQuizHost() {
         )}
         {error && <p className="mt-3 text-mathua-red text-sm font-mono">{error}</p>}
         <div className="mt-4 text-center">
-          <Link href="/learn" className="font-mono text-xs text-mathua-muted hover:text-mathua-blue">Go to Learn</Link>
+          <Link href="/learn" className="font-mono text-xs text-mathua-muted hover:text-mathua-blue">Ir para Estudar</Link>
         </div>
       </div>
     </div>

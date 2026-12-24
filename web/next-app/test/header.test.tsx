@@ -179,7 +179,7 @@ describe('Header mobile nav menu', () => {
     // Whatever is left after the tab bar is subtracted out. Domains is not here: it holds a
     // tab, having taken the slot the closed Study route occupied, so it is always one tap away
     // on mobile instead of hiding one level deep.
-    expect(labels).toEqual(['Leaderboard', 'Glossary', 'Contact', 'Login', 'Discord', 'Star'])
+    expect(labels).toEqual(['Ranking', 'Glossário', 'Contato', 'Entrar', 'Discord', 'Favoritar'])
     const hrefs = items.map(i => (i as HTMLAnchorElement).getAttribute('href'))
     expect(hrefs).toEqual(['/leaderboard', '/glossary', '/contact', '/login', 'https://discord.gg/qXPeQ2jys', 'https://github.com/chuma-beep/mathua'])
     // The invariant behind the exact list: nothing appears twice on one screen.
@@ -205,34 +205,34 @@ describe('Header mobile nav menu', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
     const menu = screen.getByRole('menu', { name: 'Navegação do site' })
     const labels = within(menu).getAllByRole('menuitem').map(i => i.textContent?.replace(/\d[\d.]*k?$/, ''))
-    expect(labels).toEqual(['Graph', 'Docs', 'Architecture', 'Contributing', 'Note', 'Discord', 'Star'])
+    expect(labels).toEqual(['Graph', 'Docs', 'Architecture', 'Contributing', 'Note', 'Discord', 'Favoritar'])
   })
 
   it('folds secondary signed-in destinations into a desktop More menu', () => {
     mockUser = { student_id: 's1', name: 'Nelson', username: 'wis' }
     render(<Header />)
 
-    for (const label of ['Learn', 'Review', 'Graph', 'Domains', 'Leaderboard']) {
+    for (const label of ['Estudar', 'Revisar', 'Grafo', 'Domínios', 'Ranking']) {
       expect(screen.getByRole('link', { name: label })).toBeTruthy()
     }
     // The account links moved off the row. They are still one click away in
     // More, and the avatar menu keeps its own copy of Profile and Notifications.
-    expect(screen.queryByRole('link', { name: 'Notifications' })).toBeNull()
+    expect(screen.queryByRole('link', { name: 'Notificações' })).toBeNull()
 
-    const more = screen.getByRole('button', { name: 'More navigation' })
+    const more = screen.getByRole('button', { name: 'Mais opções de navegação' })
     expect(more).toHaveAttribute('aria-expanded', 'false')
     fireEvent.click(more)
     expect(more).toHaveAttribute('aria-expanded', 'true')
 
-    const menu = screen.getByRole('menu', { name: 'More navigation' })
+    const menu = screen.getByRole('menu', { name: 'Mais opções de navegação' })
     const items = within(menu).getAllByRole('menuitem')
     expect(items.map(i => i.textContent)).toEqual([
-      'Glossary',
-      'Contact',
-      'Notifications',
-      'Reports',
-      'Profile',
-      'Settings',
+      'Glossário',
+      'Contato',
+      'Notificações',
+      'Relatórios',
+      'Perfil',
+      'Configurações',
       'Discord',
     ])
     expect(items.map(i => i.getAttribute('href'))).toEqual([
@@ -246,7 +246,7 @@ describe('Header mobile nav menu', () => {
     ])
 
     fireEvent.click(items[0])
-    expect(screen.queryByRole('menu', { name: 'More navigation' })).toBeNull()
+    expect(screen.queryByRole('menu', { name: 'Mais opções de navegação' })).toBeNull()
   })
 
   it('keeps a custom link list inline without a More menu', () => {
@@ -258,7 +258,7 @@ describe('Header mobile nav menu', () => {
         ]}
       />
     )
-    expect(screen.queryByRole('button', { name: 'More navigation' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Mais opções de navegação' })).toBeNull()
     expect(screen.getByRole('link', { name: 'Docs' })).toBeTruthy()
   })
 
@@ -301,7 +301,7 @@ describe('Header mobile nav menu', () => {
   it('closes when a link is clicked', () => {
     render(<Header />)
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
-    fireEvent.click(screen.getByRole('menuitem', { name: 'Leaderboard' }))
+    fireEvent.click(screen.getByRole('menuitem', { name: 'Ranking' }))
     expect(screen.queryAllByRole('menuitem')).toHaveLength(0)
   })
 
@@ -318,7 +318,7 @@ describe('Header mobile nav menu', () => {
     expect(link).toHaveAttribute('href', 'https://github.com/chuma-beep/mathua')
     expect(link).toHaveAttribute('target', '_blank')
     expect(link).toHaveAttribute('rel', 'noreferrer')
-    expect(within(link).getByText('Star')).toBeInTheDocument()
+    expect(within(link).getByText('Favoritar')).toBeInTheDocument()
   })
 
   it('shows the star count GitHub reports', async () => {
@@ -384,7 +384,7 @@ describe('Header profile menu', () => {
     // Contact sits between the account links and the sign-out action so that a
     // learner who cannot find the footer still has a route to a person while
     // signed in, which is exactly the state in which an account problem happens.
-    expect(items.map(i => i.textContent)).toEqual(['Notifications', 'Perfil', 'Contact', 'Sign out'])
+    expect(items.map(i => i.textContent)).toEqual(['Notificações', 'Perfil', 'Contato', 'Sair'])
 
     fireEvent.click(items[0])
     expect(pushMock).toHaveBeenCalledWith('/my-reports')
@@ -516,7 +516,7 @@ describe('Header profile menu and the Admin entry', () => {
     render(<Header />)
     openCompass()
 
-    const leaderboard = screen.getByRole('menuitem', { name: 'Leaderboard' })
+    const leaderboard = screen.getByRole('menuitem', { name: 'Ranking' })
     fireEvent.mouseDown(leaderboard)
     expect(screen.queryByRole('menu', { name: 'Navegação do site' })).not.toBeNull()
     // Still the same element, still attached, still pointing where it did.
@@ -557,19 +557,19 @@ describe('Header leaderboard privacy', () => {
     render(<Header />)
 
     await waitFor(() =>
-      expect(screen.queryByRole('link', { name: 'Leaderboard' })).toBeNull(),
+      expect(screen.queryByRole('link', { name: 'Ranking' })).toBeNull(),
     )
 
-    fireEvent.click(screen.getByRole('button', { name: 'More navigation' }))
-    const more = screen.getByRole('menu', { name: 'More navigation' })
-    expect(within(more).queryByRole('menuitem', { name: 'Leaderboard' })).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: 'Mais opções de navegação' }))
+    const more = screen.getByRole('menu', { name: 'Mais opções de navegação' })
+    expect(within(more).queryByRole('menuitem', { name: 'Ranking' })).toBeNull()
     // More is still the route to everything else, so the filter cannot have emptied it.
-    expect(within(more).getByRole('menuitem', { name: 'Glossary' })).toBeInTheDocument()
+    expect(within(more).getByRole('menuitem', { name: 'Glossário' })).toBeInTheDocument()
 
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
     const compass = screen.getByRole('menu', { name: 'Navegação do site' })
-    expect(within(compass).queryByRole('menuitem', { name: 'Leaderboard' })).toBeNull()
-    expect(within(compass).getByRole('menuitem', { name: 'Glossary' })).toBeInTheDocument()
+    expect(within(compass).queryByRole('menuitem', { name: 'Ranking' })).toBeNull()
+    expect(within(compass).getByRole('menuitem', { name: 'Glossário' })).toBeInTheDocument()
   })
 
   it('keeps Leaderboard when the learner is anonymous', async () => {
@@ -583,7 +583,7 @@ describe('Header leaderboard privacy', () => {
       await Promise.resolve()
     })
     expect(getSettingsMock).toHaveBeenCalledTimes(1)
-    expect(screen.getByRole('link', { name: 'Leaderboard' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Ranking' })).toBeInTheDocument()
   })
 
   it('filters a custom links list as well when hidden', async () => {

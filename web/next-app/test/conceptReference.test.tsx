@@ -77,7 +77,7 @@ describe('reference blocks', () => {
 
     // The concept's own diagram rides one block, not all of them: the same figure three times
     // on one screen is a rendering bug, not emphasis.
-    expect(screen.getAllByAltText(/Worked diagram/)).toHaveLength(1)
+    expect(screen.getAllByAltText(/Diagrama resolvido/)).toHaveLength(1)
   })
 
   it('sends concept, kind and block id, so a report can be located', async () => {
@@ -99,7 +99,7 @@ describe('reference blocks', () => {
     getDiagram.value = null
     render(<ConceptReference conceptId="c1" />)
     await screen.findByText(/KP one/)
-    expect(screen.queryByAltText(/Worked diagram/)).toBeNull()
+    expect(screen.queryByAltText(/Diagrama resolvido/)).toBeNull()
     expect(await screen.findAllByRole('button', { name: /Report options/ })).toHaveLength(2)
   })
 
@@ -119,7 +119,7 @@ describe('reference blocks', () => {
     await screen.findByText(/Subtracting/)
     expect(document.querySelectorAll('[data-testid="reference-blocks"] details > summary')).toHaveLength(2)
     expect(screen.getAllByText('shared body')).toHaveLength(1)
-    expect(screen.getByText(/also Sums/)).toBeTruthy()
+    expect(screen.getByText(/também Sums/)).toBeTruthy()
   })
 
   it('does not repeat a label that only differs in formatting', async () => {
@@ -173,7 +173,7 @@ describe('reference is not a progression surface', () => {
     // be expected if one ever arrived.
     render(<ConceptReference conceptId="c1" />)
     await screen.findByText(/KP two/)
-    expect(screen.getByText(/only the questions below move this/)).toBeTruthy()
+    expect(screen.getByText(/somente as questões abaixo fazem você avançar/)).toBeTruthy()
     for (const phrase of [/mark as (read|learned)/i, /i (studied|read) this/i, /skip practice/i, /understand/i]) {
       expect(document.body.textContent).not.toMatch(phrase)
     }
@@ -186,7 +186,7 @@ describe('reference is not a progression surface', () => {
     render(<ConceptReference conceptId="c1" />)
     await screen.findByText(/KP two/)
     expect(visibleText()).not.toMatch(/\d+\s*%/)
-    expect(screen.getByText(/Reference explains/)).toBeTruthy()
+    expect(screen.getByText(/A referência apenas explica/)).toBeTruthy()
   })
 })
 
@@ -207,19 +207,19 @@ describe('reference page variant', () => {
     // that looks like a finished lesson.
     kpOverride.value = { c1: { kps: [] } }
     render(<ConceptReference conceptId="c1" variant="page" />)
-    expect(await screen.findByText(/Detailed study material is not available/)).toBeTruthy()
+    expect(await screen.findByText(/Ainda não há material de estudo detalhado disponível/)).toBeTruthy()
   })
 
   it('drops a placeholder step rather than repeating it beside the article', async () => {
     // A step with no written explanation is an honest placeholder inside the learning loop; the
     // reference page supersedes it with the article, so it must not show both.
     kpOverride.value = {
-      c1: { kps: [{ label: 'Drill', section: '', subgoals: [], worked_example: "There isn't a written explanation for this step yet. Work the questions below." }] },
+      c1: { kps: [{ label: 'Drill', section: '', subgoals: [], worked_example: "Ainda não há uma explicação escrita para esta etapa. Resolva as questões abaixo." }] },
     }
     getLessonsMock.mockResolvedValue({ lessons: { arith: [{ title: 'Adding up', concepts: ['c1'] }] } })
     render(<ConceptReference conceptId="c1" variant="page" />)
     expect(await screen.findByText(/the whole article/)).toBeTruthy()
-    expect(screen.queryByText(/There isn't a written explanation/)).toBeNull()
+    expect(screen.queryByText(/Ainda não há uma explicação escrita/)).toBeNull()
   })
 })
 

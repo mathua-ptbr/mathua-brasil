@@ -22,43 +22,43 @@ export type HeaderLink = NavLink
 
 // LEARN_LINKS is the doing group, and it is shown to everyone, a guest can
 // answer questions, they just cannot have them remembered.
-export const LEARN_LINKS: NavLink[] = [{ label: 'Learn', href: '/learn' }]
+export const LEARN_LINKS: NavLink[] = [{ label: 'Estudar', href: '/learn' }]
 
 // REVIEW_LINKS is a Learn sub-mode: it grades, awards XP and reschedules
 // memory, so it belongs beside Learn rather than looking like its own product.
 // Auth-only, because /api/reviews/* sits behind authMiddleware, offering it to
 // a guest would be a link to a 401.
-export const REVIEW_LINKS: NavLink[] = [{ label: 'Review', href: '/review' }]
+export const REVIEW_LINKS: NavLink[] = [{ label: 'Revisar', href: '/review' }]
 
 // DISPLAY_LINKS is the orientation group: where things sit in the curriculum and where the
 // learner stands in it. None of these grade an answer.
 export const DISPLAY_LINKS: NavLink[] = [
-  { label: 'Graph', href: '/graph' },
+  { label: 'Grafo', href: '/graph' },
   // Not a bottom tab on every surface, the tab bar stays at five, so /domains reaches mobile
   // through the tab bar and the compass overflow, derived from this list minus TAB_HREFS.
-  { label: 'Domains', href: '/domains' },
-  { label: 'Leaderboard', href: '/leaderboard' },
+  { label: 'Domínios', href: '/domains' },
+  { label: 'Ranking', href: '/leaderboard' },
   // The mathematical glossary is a standalone reference: it grades nothing, tracks nothing
   // and gates nothing, so it sits with the orientation surfaces rather than beside Learn.
   // It reaches mobile through the compass overflow (it is not a bottom tab).
-  { label: 'Glossary', href: '/glossary' },
+  { label: 'Glossário', href: '/glossary' },
   // Reaching the person who runs this must not depend on finding an avatar menu.
   // /contact is not a bottom tab, so this one entry surfaces it in the desktop
   // row and in the mobile compass overflow.
-  { label: 'Contact', href: '/contact' },
+  { label: 'Contato', href: '/contact' },
 ]
 
 export const LOGGED_IN_LINKS: NavLink[] = [
   // Updates on the learner's own moderation reports, distinct from /reports,
   // which is the learning-progress report. The label names the updates rather
   // than the reports so the two destinations cannot be mistaken for each other.
-  { label: 'Notifications', href: '/my-reports' },
-  { label: 'Reports', href: '/reports' },
-  { label: 'Profile', href: '/profile' },
-  { label: 'Settings', href: '/settings' },
+  { label: 'Notificações', href: '/my-reports' },
+  { label: 'Relatórios', href: '/reports' },
+  { label: 'Perfil', href: '/profile' },
+  { label: 'Configurações', href: '/settings' },
 ]
 
-export const LOGGED_OUT_LINKS: NavLink[] = [{ label: 'Login', href: '/login' }]
+export const LOGGED_OUT_LINKS: NavLink[] = [{ label: 'Entrar', href: '/login' }]
 
 // Hrefs covered by the bottom tabs, never repeated in the compass menu.
 // Review is deliberately absent: the tab bar stays at five, and Review reaches

@@ -16,15 +16,15 @@ interface Props {
 }
 
 export const LEVEL_NAMES = {
-  'Novice': '01',
-  'Apprentice': '02',
-  'Student': '03',
-  'Scholar': '04',
-  'Adept': '05',
-  'Expert': '06',
-  'Master': '07',
-  'Grandmaster': '08',
-  'Math Architect': '09',
+  'Iniciante': '01',
+  'Aprendiz': '02',
+  'Estudante': '03',
+  'Estudioso': '04',
+  'Adepto': '05',
+  'Especialista': '06',
+  'Mestre': '07',
+  'Grão-Mestre': '08',
+  'Arquiteto da Matemática': '09',
 } satisfies Record<string, string>
 
 export default function ProfileStats({ name, scores, avatarSeed, avatarUrl, avatarPreset, bare, hideMastered }: Props) {

@@ -34,11 +34,11 @@ vi.mock('next/navigation', () => ({
 
 describe('formatForGradingType', () => {
   it('maps known types to hint + keyboard, unknowns to generic text', () => {
-    expect(formatForGradingType('numeric')).toEqual({ hint: 'Answer with a number, fraction or mixed number (e.g. 4 1/10)', inputMode: 'numeric' })
+    expect(formatForGradingType('numeric')).toEqual({ hint: 'Responda com um número, fração ou número misto (ex.: 4 1/10)', inputMode: 'numeric' })
     expect(formatForGradingType('expression').inputMode).toBe('text')
-    expect(formatForGradingType('multiple_choice').hint).toBe('Select an option or type its letter')
-    expect(formatForGradingType(undefined)).toEqual({ hint: 'Answer in the form shown', inputMode: 'text' })
-    expect(formatForGradingType('bogus')).toEqual({ hint: 'Answer in the form shown', inputMode: 'text' })
+    expect(formatForGradingType('multiple_choice').hint).toBe('Selecione uma opção ou digite a letra correspondente')
+    expect(formatForGradingType(undefined)).toEqual({ hint: 'Responda no formato indicado', inputMode: 'text' })
+    expect(formatForGradingType('bogus')).toEqual({ hint: 'Responda no formato indicado', inputMode: 'text' })
   })
 })
 
@@ -380,7 +380,7 @@ describe('onboard diagnostic flow', () => {
   it('holds feedback until Next reveals the staged question and focuses input', async () => {
     await beginDiagnostic()
 
-    expect(screen.getByText('Answer with a number, fraction or mixed number (e.g. 4 1/10)')).toBeInTheDocument()
+    expect(screen.getByText('Responda com um número, fração ou número misto (ex.: 4 1/10)')).toBeInTheDocument()
     // /onboard does not pass a grading type to the input, so the answer field is
     // the plain input rather than the math editor; the hint comes from the served type.
     expect(await findAnswerField()).toBeInTheDocument()
@@ -415,7 +415,7 @@ describe('onboard diagnostic flow', () => {
     fireEvent.click(await screen.findByRole('button', { name: /Iniciar diagnóstico/ }))
 
     expect(await screen.findByText('Coefficient and radical, e.g. 5 sqrt(2)')).toBeInTheDocument()
-    expect(screen.queryByText('Answer with a number, fraction or mixed number (e.g. 4 1/10)')).toBeNull()
+    expect(screen.queryByText('Responda com um número, fração ou número misto (ex.: 4 1/10)')).toBeNull()
     expect((await findAnswerField()).getAttribute('inputmode')).not.toBe('numeric')
   })
 
@@ -592,14 +592,14 @@ describe('QuizHost manual advance', () => {
   it('holds feedback until Next reveals the staged question and focuses input', async () => {
     render(<QuizHost />)
     // Intro briefing gates the start, timing begins at Start, not mount.
-    expect(screen.getByText('Before you start')).toBeInTheDocument()
+    expect(screen.getByText('Antes de começar')).toBeInTheDocument()
     expect(screen.getByText('Até 5 questões · sem consulta')).toBeInTheDocument()
     expect(screen.queryByText('Quiz Q1 text')).toBeNull()
     fireEvent.click(screen.getByRole('button', { name: 'Start quiz →' }))
     await screen.findByText('Quiz Q1 text')
 
     typeAnswer(await findAnswerField(), '8')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
     await screen.findByText('Good!')
     expect(screen.queryByText('Quiz Q2 text')).toBeNull()
@@ -632,9 +632,9 @@ describe('QuizHost manual advance', () => {
     fireEvent.click(await screen.findByRole('button', { name: 'Start quiz →' }))
     await screen.findByText('Quiz Q1 text')
     typeAnswer(await findAnswerField(), '9')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
-    expect(await screen.findByText('✗ Not quite')).toBeInTheDocument()
+    expect(await screen.findByText('Não foi dessa vez')).toBeInTheDocument()
     // The verdict, and no worked solution anywhere on the page.
     expect(screen.queryByText(/start at 3 and count on 5/)).toBeNull()
     // Remediation waits for the completion screen's "Focus next in Learn" list.
@@ -657,9 +657,9 @@ describe('QuizHost manual advance', () => {
     fireEvent.click(await screen.findByRole('button', { name: 'Start quiz →' }))
     await screen.findByText('Quiz Q1 text')
     typeAnswer(await findAnswerField(), '8')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
-    expect(await screen.findByText('✓ Correct!')).toBeInTheDocument()
+    expect(await screen.findByText('Correto!')).toBeInTheDocument()
     // Correct offers no "Learn this concept" hand-off: there is nothing to remediate, and the
     // hand-off's absence on a hit is what keeps it a signal of a miss rather than decoration.
     expect(screen.queryByText(/checked by counting on from 3/)).toBeNull()
@@ -691,9 +691,9 @@ describe('QuizHost manual advance', () => {
     fireEvent.click(await screen.findByRole('button', { name: 'Start quiz →' }))
     await screen.findByText('Quiz Q1 text')
     typeAnswer(await findAnswerField(), '9')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
-    expect(await screen.findByText('✗ Not quite')).toBeInTheDocument()
+    expect(await screen.findByText('Não foi dessa vez')).toBeInTheDocument()
     expect(screen.queryByText(/start at 3 and count on 5/)).toBeNull()
     expect(screen.queryByText(/one away/)).toBeNull()
     expect(screen.queryByRole('link', { name: /Learn this concept/ })).toBeNull()
@@ -711,7 +711,7 @@ describe('QuizHost manual advance', () => {
     await screen.findByText('Quiz Q1 text')
 
     typeAnswer(await findAnswerField(), '8')
-    fireEvent.click(screen.getByRole('button', { name: 'Check Answer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
     await screen.findByRole('alert')
     expect(screen.getByText('(503) failed to get next quiz question')).toBeInTheDocument()
@@ -736,10 +736,10 @@ describe('QuizHost manual advance', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Start quiz →' }))
     await screen.findByText('Quiz Q1 text')
 
-    expect(screen.getByRole('button', { name: 'Check Answer' })).toBeDisabled()
+    expect(screen.getByRole('button', { name: 'Verificar resposta' })).toBeDisabled()
     fireEvent.click(screen.getByRole('button', { name: "I don't know" }))
 
-    expect(await screen.findByText('No answer')).toBeInTheDocument()
+    expect(await screen.findByText('Sem resposta')).toBeInTheDocument()
     expect(screen.queryByText(/Not quite/)).toBeNull()
     expect(vi.mocked(submitQuizAnswer)).toHaveBeenCalledWith(
       'q1',

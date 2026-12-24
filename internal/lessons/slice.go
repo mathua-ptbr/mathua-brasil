@@ -89,9 +89,9 @@ func renderMinimalSlice(label string, lesson *Lesson) string {
 	if label != "" {
 		fmt.Fprintf(&b, "**%s**\n\n", label)
 	}
-	b.WriteString("There isn't a written explanation for this step yet. ")
-	b.WriteString("Work the questions below, every answer explains the reasoning, ")
-	b.WriteString("and open **Reference** if you want the full lesson text.")
+	b.WriteString("Ainda não há uma explicação escrita para esta etapa. ")
+	b.WriteString("Resolva as questões abaixo — cada resposta explica o raciocínio — ")
+	b.WriteString("e abra **Referência** se quiser o texto completo da aula.")
 	return b.String()
 }
 
@@ -106,7 +106,7 @@ func renderSlice(label string, s Slice) string {
 		fmt.Fprintf(&b, "%s\n", rule)
 	}
 	if len(s.Examples) > 0 {
-		b.WriteString("\nExamples\n\n")
+		b.WriteString("\nExemplos\n\n")
 		for _, ex := range s.Examples {
 			item := strings.TrimSpace(ex.Item)
 			if item == "" {
@@ -120,7 +120,7 @@ func renderSlice(label string, s Slice) string {
 		}
 	}
 	if note := strings.TrimSpace(s.Note); note != "" {
-		fmt.Fprintf(&b, "\nWatch out: %s\n", note)
+		fmt.Fprintf(&b, "\nAtenção: %s\n", note)
 	}
 	return b.String()
 }

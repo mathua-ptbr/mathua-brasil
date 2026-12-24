@@ -32,23 +32,23 @@ export function formatForQuestion(q: QuestionFormatFields): AnswerFormat {
 export function formatForGradingType(gradingType?: string): AnswerFormat {
   switch (gradingType) {
     case 'numeric':
-      return { hint: 'Answer with a number, fraction or mixed number (e.g. 4 1/10)', inputMode: 'numeric' }
+      return { hint: 'Responda com um número, fração ou número misto (ex.: 4 1/10)', inputMode: 'numeric' }
     case 'expression':
     case 'polynomial':
-      return { hint: 'Answer as an expression', inputMode: 'text' }
+      return { hint: 'Responda como uma expressão', inputMode: 'text' }
     case 'symbolic':
-      return { hint: 'Answer in simplest form', inputMode: 'text' }
+      return { hint: 'Responda na forma mais simples', inputMode: 'text' }
     case 'multiple_choice':
-      return { hint: 'Select an option or type its letter', inputMode: 'text' }
+      return { hint: 'Selecione uma opção ou digite a letra correspondente', inputMode: 'text' }
     case 'comparison':
-      return { hint: 'Answer <, > or =', inputMode: 'text' }
+      return { hint: 'Responda <, > ou =', inputMode: 'text' }
     case 'ordering':
-      return { hint: 'Answer in order, separated by commas', inputMode: 'text' }
+      return { hint: 'Responda em ordem, separados por ponto e vírgula (;)', inputMode: 'text' }
     case 'tuple':
-      return { hint: 'Separate values with commas in the order requested, e.g. 2, 3 or (2, 3)', inputMode: 'text' }
+      return { hint: 'Separe os valores com ponto e vírgula na ordem pedida, ex.: 2; 3 ou (2; 3)', inputMode: 'text' }
     case 'complex':
-      return { hint: 'Answer as a + bi', inputMode: 'text' }
+      return { hint: 'Responda na forma a + bi', inputMode: 'text' }
     default:
-      return { hint: 'Answer in the form shown', inputMode: 'text' }
+      return { hint: 'Responda no formato indicado', inputMode: 'text' }
   }
 }

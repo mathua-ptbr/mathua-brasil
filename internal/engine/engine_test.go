@@ -194,8 +194,8 @@ func TestEngine_GetScores(t *testing.T) {
 	if scores.ConceptsMastered != 0 {
 		t.Errorf("expected 0 mastered, got %d", scores.ConceptsMastered)
 	}
-	if scores.Level != "Novice" {
-		t.Errorf("expected Novice, got %s", scores.Level)
+	if scores.Level != "Iniciante" {
+		t.Errorf("expected Iniciante, got %s", scores.Level)
 	}
 }
 

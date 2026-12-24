@@ -9,7 +9,7 @@ const SCORES: Scores = {
   speed_bonus: 0,
   concepts_mastered: 0,
   current_streak: 0,
-  level: 'Novice',
+  level: 'Iniciante',
   xp_total: 0,
   xp_today: 0,
   daily_xp_goal: 10,
@@ -20,10 +20,10 @@ describe('ProgressSummary', () => {
     render(<ProgressSummary scores={SCORES} />)
     // Rendered by /graph and /goals, so these are the labels a learner reads on two
     // different pages.
-    for (const label of ['Concepts mastered', 'Day streak', 'Level', 'Weekly score']) {
+    for (const label of ['Conceitos dominados', 'Dias seguidos', 'Nível', 'Pontuação semanal']) {
       expect(screen.getByText(label)).toBeInTheDocument()
     }
-    expect(screen.getByText('Novice')).toBeInTheDocument()
+    expect(screen.getByText('Iniciante')).toBeInTheDocument()
   })
 
   it('draws no bordered box rounded', () => {

@@ -34,15 +34,15 @@ export const domainLabels = DOMAIN_LABELS
 // four levels a learner could actually reach were not on the page. ADR-013's rule for corpus
 // counts applies verbatim: a number that describes the corpus must be computed from the corpus.
 const LEVEL_NAMES = [
-  'Novice',
-  'Apprentice',
-  'Student',
-  'Scholar',
-  'Adept',
-  'Expert',
-  'Master',
-  'Grandmaster',
-  'Math Architect',
+  'Iniciante',
+  'Aprendiz',
+  'Estudante',
+  'Estudioso',
+  'Adepto',
+  'Especialista',
+  'Mestre',
+  'Grão-Mestre',
+  'Arquiteto da Matemática',
 ] as const
 
 export const levels = LEVEL_NAMES.map((name, i) => {

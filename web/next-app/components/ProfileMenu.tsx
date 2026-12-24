@@ -64,13 +64,13 @@ export default function ProfileMenu({
         <DropdownMenuItem asChild className="rounded-none font-mono text-xs text-mathua-secondary focus:bg-mathua-surface-elevated focus:text-mathua-primary">
           <Link href="/profile">
             <User size={15} aria-hidden="true" />
-            Profile
+            Perfil
           </Link>
         </DropdownMenuItem>
         <DropdownMenuItem asChild className="rounded-none font-mono text-xs text-mathua-secondary focus:bg-mathua-surface-elevated focus:text-mathua-primary">
           <Link href="/settings">
             <Settings size={15} aria-hidden="true" />
-            Settings
+            Configurações
           </Link>
         </DropdownMenuItem>
         {isAdmin && (
@@ -81,7 +81,7 @@ export default function ProfileMenu({
                 <Shield size={15} aria-hidden="true" />
                 <span className="flex-1">Painel administrativo</span>
                 {adminReports > 0 && (
-                  <span className="font-mono text-[10px] tabular-nums text-mathua-red" aria-label={`${adminReports} reports need attention`}>
+                  <span className="font-mono text-[10px] tabular-nums text-mathua-red" aria-label={`${adminReports} notificações precisam de atenção`}>
                     {adminReports}
                   </span>
                 )}

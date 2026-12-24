@@ -6,15 +6,15 @@ type Level struct {
 }
 
 var All = []Level{
-	{0, "Novice"},
-	{32, "Apprentice"},
-	{64, "Student"},
-	{96, "Scholar"},
-	{128, "Adept"},
-	{160, "Expert"},
-	{192, "Master"},
-	{224, "Grandmaster"},
-	{256, "Math Architect"},
+	{0, "Iniciante"},
+	{32, "Aprendiz"},
+	{64, "Estudante"},
+	{96, "Estudioso"},
+	{128, "Adepto"},
+	{160, "Especialista"},
+	{192, "Mestre"},
+	{224, "Grão-Mestre"},
+	{256, "Arquiteto da Matemática"},
 }
 
 func Compute(mastered int) string {

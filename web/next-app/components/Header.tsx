@@ -263,19 +263,19 @@ export default function Header({ links }: HeaderProps) {
                   <button
                     type="button"
                     onClick={() => setMoreOpen(o => !o)}
-                    aria-label="More navigation"
+                    aria-label="Mais opções de navegação"
                     aria-expanded={moreOpen}
                     aria-haspopup="menu"
                     className={`link-underline font-mono text-xs whitespace-nowrap transition-colors ${
                       moreActive ? 'text-mathua-blue' : 'text-mathua-muted hover:text-mathua-blue'
                     }`}
                   >
-                    More
+                    Mais
                   </button>
                   {moreOpen && chromeVisible && (
                     <div
                       role="menu"
-                      aria-label="More navigation"
+                      aria-label="Mais opções de navegação"
                       ref={morePanelRef}
                       className="absolute right-0 top-full mt-2 min-w-[200px] bg-mathua-surface border border-mathua-border shadow-lg py-1 z-50"
                     >
@@ -327,7 +327,7 @@ export default function Header({ links }: HeaderProps) {
               >
                 <Github ref={githubRef} size={15} isAnimated={false} />
                 <span className="relative after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-mathua-blue after:transition-transform after:duration-200 after:ease-out after:content-[''] group-hover:after:scale-x-100">
-                  Star
+                  Favoritar
                 </span>
                 {stars !== null && (
                   <span aria-hidden="true" className="tabular-nums text-[10px] text-mathua-muted">
@@ -441,7 +441,7 @@ export default function Header({ links }: HeaderProps) {
                         className="flex items-center gap-2 min-h-[44px] border-t border-mathua-border px-4 font-mono text-xs whitespace-nowrap text-mathua-muted transition-colors hover:bg-mathua-surface-elevated hover:text-mathua-blue"
                       >
                         <Github ref={githubMenuRef} size={15} isAnimated={false} />
-                        Star
+                        Favoritar
                         {stars !== null && (
                           <span aria-hidden="true" className="tabular-nums text-[10px] text-mathua-muted">
                             {formatStarCount(stars)}
@@ -492,7 +492,7 @@ export default function Header({ links }: HeaderProps) {
             }}
             className="w-full text-left px-3 py-2 font-mono text-xs text-mathua-muted hover:text-mathua-blue hover:bg-mathua-surface-elevated transition-colors"
           >
-            Notifications
+            Notificações
           </button>
           <button
             type="button"
@@ -514,7 +514,7 @@ export default function Header({ links }: HeaderProps) {
             }}
             className="w-full text-left px-3 py-2 font-mono text-xs text-mathua-muted hover:text-mathua-blue hover:bg-mathua-surface-elevated transition-colors"
           >
-            Contact
+            Contato
           </button>
           {canOpenAdminConsole(user?.role) && (
             <>
@@ -541,7 +541,7 @@ export default function Header({ links }: HeaderProps) {
             }}
             className="w-full text-left px-3 py-2 font-mono text-xs text-mathua-muted hover:text-mathua-red hover:bg-mathua-surface-elevated transition-colors"
           >
-            Sign out
+            Sair
           </button>
         </div>
         </div>

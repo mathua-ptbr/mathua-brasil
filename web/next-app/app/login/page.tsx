@@ -270,7 +270,7 @@ function LoginInner() {
       else setGoogleError(`${pretty} sign-in failed, try again`)
     }
     if (token && id) {
-      establishSession(token, { student_id: id, name: name || 'Google user', username: '', concepts_mastered: 0, current_streak: 0, level: 'Novice', diagnostic_completed: false })
+      establishSession(token, { student_id: id, name: name || 'Google user', username: '', concepts_mastered: 0, current_streak: 0, level: 'Iniciante', diagnostic_completed: false })
         .then(() => { push(ret) })
         .catch(() => {})
     }
@@ -309,7 +309,7 @@ function LoginInner() {
               setGoogleError('')
               try {
                 const data = await googleOneTap(resp.credential)
-                await establishSession(data.token, { student_id: data.student_id, name: data.name, username: '', concepts_mastered: 0, current_streak: 0, level: 'Novice', diagnostic_completed: data.diagnostic_completed })
+                await establishSession(data.token, { student_id: data.student_id, name: data.name, username: '', concepts_mastered: 0, current_streak: 0, level: 'Iniciante', diagnostic_completed: data.diagnostic_completed })
                 push(ret)
               } catch (e) {
                 setGoogleError((e as Error).message || 'Google sign-in failed')
@@ -423,7 +423,7 @@ function LoginInner() {
     setResetMsg('')
     try {
       const res = await completePasswordReset(resetToken, resetPw)
-      await establishSession(res.token, { student_id: res.student_id, name: res.name, username: '', concepts_mastered: 0, current_streak: 0, level: 'Novice', diagnostic_completed: res.diagnostic_completed })
+      await establishSession(res.token, { student_id: res.student_id, name: res.name, username: '', concepts_mastered: 0, current_streak: 0, level: 'Iniciante', diagnostic_completed: res.diagnostic_completed })
       push(ret)
     } catch (e: unknown) {
       setResetMsg(e instanceof Error ? e.message : 'Reset failed, the link may have expired.')
@@ -465,7 +465,7 @@ function LoginInner() {
       const res = state.tab === 'signup'
         ? await signup(state.name.trim(), state.username.trim(), state.password, state.email.trim(), getGuestId() ?? undefined, turnstileToken)
         : await login(state.username.trim(), state.password, turnstileToken)
-      await establishSession(res.token, { student_id: res.student_id, name: res.name, username: state.username.trim(), concepts_mastered: 0, current_streak: 0, level: 'Novice', diagnostic_completed: res.diagnostic_completed })
+      await establishSession(res.token, { student_id: res.student_id, name: res.name, username: state.username.trim(), concepts_mastered: 0, current_streak: 0, level: 'Iniciante', diagnostic_completed: res.diagnostic_completed })
       // A successful signup consumes the guest identity: the account now owns
       // the same row, so leaving the guest token behind would only be a second
       // credential for the same learner.

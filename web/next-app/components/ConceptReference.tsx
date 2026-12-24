@@ -47,7 +47,7 @@ interface Props {
 // The server's honest placeholder for a step with no written explanation (`renderMinimalSlice`,
 // internal/lessons/slice.go). The reference page replaces it with the full article rather than
 // showing both, so the copy is recognised here as well as produced there.
-const PLACEHOLDER_SLICE = /There isn't a written explanation/
+const PLACEHOLDER_SLICE = /Ainda não há uma explicação escrita/
 
 // Only reached for a concept whose shard carries no knowledge points at all. It costs one lesson
 // index fetch, so it stays off the common path and every concept in the corpus has a shard, so

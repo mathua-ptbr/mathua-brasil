@@ -57,7 +57,7 @@ describe('QuizHost failure state', () => {
     const alert = await screen.findByRole('alert')
     expect(alert.textContent).toMatch(/not due yet/i)
     expect(alert.textContent).not.toMatch(/request failed/i)
-    expect(screen.getByText(/mastery check not due yet/i)).toBeTruthy()
+    expect(screen.getByText(/verificação de domínio ainda não disponível/i)).toBeTruthy()
     expect(screen.queryByText(/no questions available/i)).toBeNull()
   })
 
@@ -75,7 +75,7 @@ describe('QuizHost failure state', () => {
     const alert = await screen.findByRole('alert')
     expect(alert.textContent).toMatch(/no concepts ready yet/i)
     expect(alert.textContent).not.toMatch(/request failed/i)
-    expect(screen.getByText(/no mastery check ready yet/i)).toBeTruthy()
+    expect(screen.getByText(/nenhuma verificação de domínio pronta ainda/i)).toBeTruthy()
     expect(screen.queryByText(/no questions available/i)).toBeNull()
   })
 
@@ -97,7 +97,7 @@ describe('QuizHost failure state', () => {
       closed_book: true,
     } as Awaited<ReturnType<typeof startQuizSession>>)
 
-    fireEvent.click(screen.getByRole('button', { name: /try again/i }))
+    fireEvent.click(screen.getByRole('button', { name: /tentar novamente/i }))
     expect(await screen.findByText(/quiz question 1 of 5/i)).toBeTruthy()
   })
 })

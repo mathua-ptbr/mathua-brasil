@@ -59,7 +59,7 @@ describe('AppSidebar', () => {
     renderSidebar({ isAdmin: true, adminReports: 3 })
     expect(screen.queryByRole('link', { name: /Painel administrativo/ })).toBeNull()
     fireEvent.pointerDown(screen.getByRole('button', { name: 'Ada, account menu' }), { button: 0 })
-    expect(screen.getByLabelText('3 reports need attention')).toBeInTheDocument()
+    expect(screen.getByLabelText('3 notificações precisam de atenção')).toBeInTheDocument()
   })
 
   it('renders Navigate group without a Diagnostic entry (no CTA duplication)', () => {
