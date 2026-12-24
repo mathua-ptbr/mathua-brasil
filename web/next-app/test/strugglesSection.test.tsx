@@ -16,10 +16,10 @@ describe('StrugglesSection', () => {
   it('sends weakness work to practice, not spaced review', () => {
     render(<StrugglesSection weaknesses={weaknesses} />)
 
-    const link = screen.getByRole('link', { name: 'Practice now →' })
+    const link = screen.getByRole('link', { name: 'Praticar agora →' })
     expect(link.getAttribute('href')).toBe('/learn')
     expect(screen.queryByRole('link', { name: 'Review now →' })).toBeNull()
-    expect(screen.getByText('1 struggling')).toBeTruthy()
+    expect(screen.getByText('1 com dificuldade')).toBeTruthy()
   })
 
   it('renders nothing when there are no weak concepts', () => {

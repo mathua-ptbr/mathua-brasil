@@ -25,7 +25,7 @@ describe('PrerequisitePathDialog', () => {
       />,
     )
     expect(screen.getByRole('dialog').textContent).toContain('Subtraction')
-    expect(screen.getByText(/Loading prerequisites/)).toBeTruthy()
+    expect(screen.getByText(/Carregando pré-requisitos/)).toBeTruthy()
   })
 
   it('renders every prerequisite with a working Study link carrying the return stack', () => {
@@ -39,7 +39,7 @@ describe('PrerequisitePathDialog', () => {
         onClose={() => {}}
       />,
     )
-    const links = screen.getAllByRole('link', { name: /Study →/ })
+    const links = screen.getAllByRole('link', { name: /Estudar →/ })
     expect(links).toHaveLength(2)
     expect(links[0].getAttribute('href')).toBe(
       '/study?concept=arith.add&return=%2Fstudy%3Fconcept%3Darith.sub',
@@ -59,8 +59,8 @@ describe('PrerequisitePathDialog', () => {
         onClose={() => {}}
       />,
     )
-    expect(screen.getByText('No prerequisites listed')).toBeTruthy()
-    expect(screen.queryByRole('link', { name: /Study →/ })).toBeNull()
+    expect(screen.getByText('Nenhum pré-requisito listado')).toBeTruthy()
+    expect(screen.queryByRole('link', { name: /Estudar →/ })).toBeNull()
   })
 
   it('shows an actionable error with retry', () => {
@@ -77,7 +77,7 @@ describe('PrerequisitePathDialog', () => {
       />,
     )
     expect(screen.getByRole('alert')).toBeTruthy()
-    fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }))
     expect(onRetry).toHaveBeenCalledTimes(1)
   })
 
@@ -92,7 +92,7 @@ describe('PrerequisitePathDialog', () => {
         onClose={onClose}
       />,
     )
-    fireEvent.click(screen.getByRole('button', { name: 'Close' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Fechar' }))
     expect(onClose).toHaveBeenCalledTimes(1)
   })
 

@@ -31,7 +31,7 @@ describe('alg.conic.classify shard agrees with the classifier', () => {
   it('attaches the general conic to the first step', () => {
     const shardSteps = steps('alg.conic.classify')
     expect(shardSteps[0].visual?.type).toBe('geo.conic')
-    expect(shardSteps[0].visual?.title).toBe('One equation, several curves')
+    expect(shardSteps[0].visual?.title).toBe('Uma equação, várias curvas')
   })
 
   it('classifies the attached params as the ellipse the caption claims', () => {
@@ -61,27 +61,23 @@ describe('alg.conic.classify shard agrees with the classifier', () => {
   it('states the corrected prediction, options, answer and explanation', () => {
     const predict = attached('alg.conic.classify').visual!.predict!
     expect(predict.question).toBe(
-      'With A = 1 and C = 0.5, raise the cross term B from 0. What happens when B passes √2?',
+      'Com A = 1 e C = 0,5, aumente o termo cruzado B a partir de 0. O que acontece quando B ultrapassa √2?',
     )
-    expect(predict.options).toEqual([
-      'The ellipse becomes a hyperbola',
-      'The ellipse only rotates',
-      'The ellipse becomes a parabola',
-    ])
+    expect(predict.options).toEqual(['A elipse se torna uma hipérbole', 'A elipse apenas gira', 'A elipse se torna uma parábola'])
     expect(predict.answer).toBe(0)
-    expect(predict.options[predict.answer]).toBe('The ellipse becomes a hyperbola')
+    expect(predict.options[predict.answer]).toBe('A elipse se torna uma hipérbole')
     expect(predict.explain).toContain('B² − 4AC')
     expect(predict.explain).toContain('2√(AC) = √2')
-    expect(predict.explain).toContain('two parallel lines')
-    expect(predict.explain).toContain('A parabola needs a linear term')
+    expect(predict.explain).toContain('duas retas paralelas')
+    expect(predict.explain).toContain('Uma parábola precisa de um termo linear')
     expect(predict.explain).not.toContain('only rotates')
   })
 
   it('replaces the false B-only-rotates caption and subgoal', () => {
     const step = attached('alg.conic.classify')
-    expect(step.visual!.caption).toContain('A linear term D or E is what makes a parabola possible')
+    expect(step.visual!.caption).toContain('Um termo linear D ou E é o que torna uma parábola possível')
     expect(step.visual!.caption).not.toContain('without changing kind')
-    expect(step.subgoals).toContain('A linear term is what makes a parabola possible')
+    expect(step.subgoals).toContain('Um termo linear é o que torna uma parábola possível')
   })
 })
 
@@ -109,11 +105,11 @@ describe('precalculus conic shards no longer use a11/a22 heuristics', () => {
   })
 
   it('names the degenerate cases the discriminant alone cannot separate', () => {
-    expect(JSON.stringify(shard('precalc.conic.rotated'))).toContain('intersecting lines')
-    expect(JSON.stringify(shard('precalc.conic.general'))).toContain('degenerate curve')
-    expect(JSON.stringify(shard('precalc.conic.ellipse'))).toContain('discriminant is negative')
-    expect(JSON.stringify(shard('precalc.conic.hyperbola'))).toContain('discriminant is positive')
-    expect(JSON.stringify(shard('precalc.conic.parabola'))).toContain('discriminant is zero')
+    expect(JSON.stringify(shard('precalc.conic.rotated'))).toContain('retas concorrentes')
+    expect(JSON.stringify(shard('precalc.conic.general'))).toContain('curva é degenerada')
+    expect(JSON.stringify(shard('precalc.conic.ellipse'))).toContain('discriminante é negativo')
+    expect(JSON.stringify(shard('precalc.conic.hyperbola'))).toContain('discriminante é positivo')
+    expect(JSON.stringify(shard('precalc.conic.parabola'))).toContain('discriminante é zero')
   })
 })
 
@@ -180,7 +176,7 @@ describe('P2 conic shards agree with the focal geometry', () => {
     pointClose(geometry.foci?.[1], [0, 1])
 
     const predict = attached('alg.conic.ellipse_foci').visual!.predict!
-    expect(predict.options[predict.answer]).toBe('It stays equal to 2a')
+    expect(predict.options[predict.answer]).toBe('Permanece igual a 2a')
     expect(predict.explain).toContain('2√2')
   })
 
@@ -188,15 +184,15 @@ describe('P2 conic shards agree with the focal geometry', () => {
     const geometry = geometryOf('precalc.conic.eccentricity')
     expect(geometry.kind).toBe('ellipse')
     expect(geometry.eccentricity).toBeCloseTo(Math.SQRT1_2, 9)
-    expect(attached('precalc.conic.eccentricity').visual!.caption).toContain('e stays 0.707')
-    expect(attached('precalc.conic.eccentricity').visual!.caption).toContain('PF1 and PF2')
+    expect(attached('precalc.conic.eccentricity').visual!.caption).toContain('e permanece 0,707')
+    expect(attached('precalc.conic.eccentricity').visual!.caption).toContain('PF1 e PF2')
     expect(steps('precalc.conic.eccentricity')[0].subgoals).toContain(
-      'The value is the same for every point on the curve.',
+      'O valor é o mesmo para todo ponto da curva.',
     )
 
     const predict = attached('precalc.conic.eccentricity').visual!.predict!
-    expect(predict.options[predict.answer]).toBe('It stays 0.707')
-    expect(predict.explain).toContain('constant of the conic')
+    expect(predict.options[predict.answer]).toBe('Ela permanece 0,707')
+    expect(predict.explain).toContain('constante da cônica')
   })
 })
 

@@ -10,7 +10,7 @@ describe('ProgressBar', () => {
   it('renders only the progress bar label and question number', () => {
     const { container } = render(<ProgressBar answered={2} budget={20} />)
     expect(screen.getByText('Progress bar')).toBeInTheDocument()
-    expect(screen.getByText('Question 3')).toBeInTheDocument()
+    expect(screen.getByText('Questão 3')).toBeInTheDocument()
     expect(screen.queryByText(/30–45 min/i)).toBeNull()
     expect(screen.queryByText(/pause/i)).toBeNull()
     const bar = screen.getByRole('progressbar', { name: 'Progress bar' })
@@ -31,7 +31,7 @@ describe('ProgressBar', () => {
     const bar = screen.getByRole('progressbar', { name: 'Progress bar' })
     expect(bar.getAttribute('aria-busy')).toBe('true')
     expect(bar.hasAttribute('aria-valuenow')).toBe(false)
-    expect(screen.getByText('Question 2')).toBeInTheDocument()
+    expect(screen.getByText('Questão 2')).toBeInTheDocument()
     expect(screen.queryByText(/finding your frontier/i)).toBeNull()
   })
 

@@ -140,9 +140,9 @@ describe('/learn chrome', () => {
   it('offers an unlearned prerequisite as study material, never as a review', async () => {
     setup({ missing: [{ id: 'arith.mul.single', label: 'Multiplication' }] })
     render(<LearnStepper conceptId={CID} />)
-    const panel = await screen.findByRole('note', { name: 'Prerequisites' })
+    const panel = await screen.findByRole('note', { name: 'Pré-requisitos' })
     expect(panel.textContent).toMatch(/Multiplication/)
-    const link = within_(panel, /Study →/)
+    const link = within_(panel, /Estudar →/)
     expect(link?.getAttribute('href')).toContain('/study?concept=arith.mul.single')
     expect(panel.textContent).not.toMatch(/Review: Multiplication/)
     expect(panel.textContent).not.toMatch(/Check: Multiplication/)

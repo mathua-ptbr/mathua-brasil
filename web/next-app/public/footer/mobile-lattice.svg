@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="723" height="1076" viewBox="0 0 723 1076">
+<defs>
+  <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#1d2233"/>
+    <stop offset="55%" stop-color="#272e45"/>
+    <stop offset="100%" stop-color="#323b57"/>
+  </linearGradient>
+  <pattern id="dots" width="48" height="48" patternUnits="userSpaceOnUse">
+    <circle cx="24.0" cy="24.0" r="1.2" fill="#a5b2d4" fill-opacity="0.20"/>
+  </pattern>
+</defs>
+<rect width="723" height="1076" fill="url(#bg)"/>
+<rect width="723" height="1076" fill="url(#dots)"/>
+<path d="M 0,946.9 Q 303.7,322.8 723,667.1" fill="none" stroke="#8195c4" stroke-opacity="0.26" stroke-width="1.4"/>
+<path d="M 0,871.6 Q 347.0,408.9 723,710.2" fill="none" stroke="#a5b2d4" stroke-opacity="0.23" stroke-width="1.4"/>
+<path d="M 0,796.2 Q 390.4,495.0 723,753.2" fill="none" stroke="#8195c4" stroke-opacity="0.20" stroke-width="1.4"/>
+<path d="M 0,720.9 Q 433.8,581.0 723,796.2" fill="none" stroke="#a5b2d4" stroke-opacity="0.17" stroke-width="1.4"/>
+<path d="M 0,645.6 Q 477.2,667.1 723,839.3" fill="none" stroke="#8195c4" stroke-opacity="0.14" stroke-width="1.4"/>
+<circle cx="159.1" cy="322.8" r="202.4" fill="#8195c4" fill-opacity="0.10"/>
+<circle cx="578.4" cy="774.7" r="253.1" fill="#a5b2d4" fill-opacity="0.08"/>
+</svg>

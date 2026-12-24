@@ -64,15 +64,11 @@ describe('unit-circle shards agree with the trig engine', () => {
     expect(atNinety.sin).toBeCloseTo(1, 12)
 
     const predict = attached('trig.basics.unit_circle').visual!.predict!
-    expect(predict.question).toBe('At θ = 90°, where is P and what are its coordinates?')
-    expect(predict.options).toEqual([
-      'P is (0, 1), so cos θ = 0 and sin θ = 1',
-      'P is (1, 0), so cos θ = 1 and sin θ = 0',
-      'P leaves the unit circle because the angle is vertical',
-    ])
+    expect(predict.question).toBe('Em θ = 90°, onde está P e quais são suas coordenadas?')
+    expect(predict.options).toEqual(['P é (0, 1), então cos θ = 0 e sen θ = 1', 'P é (1, 0), então cos θ = 1 e sen θ = 0', 'P sai do círculo trigonométrico porque o ângulo é vertical'])
     expect(predict.answer).toBe(0)
-    expect(predict.explain).toContain('x-coordinate is 0')
-    expect(predict.explain).toContain('y-coordinate is 1')
+    expect(predict.explain).toContain('coordenada x é 0')
+    expect(predict.explain).toContain('coordenada y é 1')
   })
 
   it('makes the height sine and the width cosine at 30 degrees', () => {
@@ -83,11 +79,7 @@ describe('unit-circle shards agree with the trig engine', () => {
     expect(point.point[1]).toBeCloseTo(0.5, 12)
 
     const predict = attached('trig.basics.sin_cos_def').visual!.predict!
-    expect(predict.options).toEqual([
-      'The x-coordinate, so cos 30° = 1/2',
-      'The y-coordinate, so sin 30° = 1/2',
-      'Neither coordinate is 1/2',
-    ])
+    expect(predict.options).toEqual(['A coordenada x, então cos 30° = 1/2', 'A coordenada y, então sen 30° = 1/2', 'Nenhuma das coordenadas é 1/2'])
     expect(predict.answer).toBe(1)
     expect(predict.explain).toContain('(√3/2, 1/2)')
   })
@@ -100,14 +92,10 @@ describe('unit-circle shards agree with the trig engine', () => {
     expect(radiansToDegrees(point.referenceAngle)).toBeCloseTo(30, 9)
 
     const predict = attached('precalc.trig.unit_circle').visual!.predict!
-    expect(predict.options).toEqual([
-      'cos θ < 0 and sin θ < 0',
-      'cos θ > 0 and sin θ < 0',
-      'cos θ < 0 and sin θ > 0',
-    ])
+    expect(predict.options).toEqual(['cos θ < 0 e sen θ < 0', 'cos θ > 0 e sen θ < 0', 'cos θ < 0 e sen θ > 0'])
     expect(predict.answer).toBe(0)
-    expect(predict.explain).toContain('quadrant III')
-    expect(predict.explain).toContain('reference angle is 30°')
+    expect(predict.explain).toContain('terceiro quadrante')
+    expect(predict.explain).toContain('ângulo de referência é 30°')
   })
 
   it('describes the linked circle and graph honestly in each caption', () => {
@@ -115,8 +103,8 @@ describe('unit-circle shards agree with the trig engine', () => {
       const visual = attached(id).visual!
       expect(visual.title?.length).toBeGreaterThan(5)
       expect(visual.caption?.length).toBeGreaterThan(60)
-      expect(visual.caption?.toLowerCase()).toContain('unit circle')
-      expect(visual.caption?.toLowerCase()).toContain('graph')
+      expect(visual.caption?.toLowerCase()).toContain('círculo trigonométrico')
+      expect(visual.caption?.toLowerCase()).toContain('gráfico')
     }
   })
 })

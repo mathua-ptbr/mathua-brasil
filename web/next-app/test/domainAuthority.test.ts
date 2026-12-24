@@ -210,7 +210,7 @@ describe('domain labels agree across the app and the README', () => {
   it('spells differential equations out in full', () => {
     // The comparison above already catches this, but the incident deserves a legible failure:
     // a learner saw "Diff. Eqs." on the onboarding picker after the complete name was decided.
-    expect(webLabels()['differential_equations']).toBe('Differential Equations')
-    expect(pythonLabels()['differential_equations']).toBe('Differential Equations')
+    expect(webLabels()['differential_equations']).toBe('Equações Diferenciais')
+    expect(pythonLabels()['differential_equations']).toBe('Equações Diferenciais')
   })
 })

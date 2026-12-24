@@ -397,8 +397,8 @@ describe('Prerequisites section and decay', () => {
       missing: [prereq('frac.add.word', 'UNSEEN')],
     })
     render(<LearnStepper conceptId={CID} />)
-    const panel = await screen.findByRole('note', { name: 'Prerequisites' })
-    const link = within(panel).getByRole('link', { name: /Study →/ })
+    const panel = await screen.findByRole('note', { name: 'Pré-requisitos' })
+    const link = within(panel).getByRole('link', { name: /Estudar →/ })
     expect(link.getAttribute('href')).toContain('/study?concept=frac.add.word')
   })
 
@@ -410,11 +410,11 @@ describe('Prerequisites section and decay', () => {
       missing: [],
     })
     render(<LearnStepper conceptId={CID} />)
-    const panel = await screen.findByRole('note', { name: 'Prerequisites' })
+    const panel = await screen.findByRole('note', { name: 'Pré-requisitos' })
     // "Before you start" would be false here: the learner did start, and finished.
     expect(panel.textContent).toMatch(/already learned/i)
     expect(panel.textContent).toMatch(/short check is due/i)
-    const link = within(panel).getByRole('link', { name: /Study →/ })
+    const link = within(panel).getByRole('link', { name: /Estudar →/ })
     expect(link.getAttribute('href')).toContain('/study?concept=frac.add.word')
   })
 
@@ -432,12 +432,12 @@ describe('Prerequisites section and decay', () => {
       prerequisites: [elig('alg.factor.gcf', 'locked', false), elig('alg.poly.foil', 'locked', false)],
     })
     render(<LearnStepper conceptId={CID} />)
-    const panel = await screen.findByRole('note', { name: 'Prerequisites' })
-    const links = within(panel).getAllByRole('link', { name: /Study →/ })
+    const panel = await screen.findByRole('note', { name: 'Pré-requisitos' })
+    const links = within(panel).getAllByRole('link', { name: /Estudar →/ })
     expect(links).toHaveLength(2)
     expect(links[0].getAttribute('href')).toContain('/study?concept=alg.factor.gcf')
     expect(links[1].getAttribute('href')).toContain('/study?concept=alg.poly.foil')
-    expect(panel.textContent).toMatch(/Locked/)
+    expect(panel.textContent).toMatch(/Bloqueado/)
   })
 })
 
@@ -645,11 +645,11 @@ describe('LearnStepper grading recovery', () => {
 
     await answerCurrent('5')
     expect(await screen.findByRole('alert')).toHaveTextContent(/prerequisite practice/)
-    const panel = screen.getByRole('note', { name: 'Prerequisites' })
+    const panel = screen.getByRole('note', { name: 'Pré-requisitos' })
     expect(panel).toHaveTextContent('Times tables 2, 5 and 10')
-    expect(panel).toHaveTextContent('In progress')
+    expect(panel).toHaveTextContent('Em andamento')
     expect(screen.queryByText(/already learned what this builds on/)).toBeNull()
-    const study = within(panel).getByRole('link', { name: 'Study →' })
+    const study = within(panel).getByRole('link', { name: 'Estudar →' })
     expect(study.getAttribute('href')).toContain('/study?concept=arith.mult.2_5_10')
     expect(study.getAttribute('href')).toContain(`return=${encodeURIComponent(`/learn?concept=${CID}`)}`)
     expect(screen.getByText('Your answer: 5')).toBeTruthy()

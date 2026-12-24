@@ -44,10 +44,10 @@ describe('probability and fraction visuals are attached to their lessons', () =>
   it('attaches the tree to the conditional-definition step', () => {
     const visual = attached('prob.cond.definition')
     expect(visual.type).toBe('prob.tree')
-    expect(visual.title).toBe('The conditioning event becomes the denominator')
-    expect(steps('prob.cond.definition')[0].label).toBe('Conditioning on an event')
+    expect(visual.title).toBe('O evento condicionante se torna o denominador')
+    expect(steps('prob.cond.definition')[0].label).toBe('Condicionar a um evento')
     expect(visual.predict?.answer).toBe(2)
-    expect(visual.predict?.options[2]).toBe('P(D | +), the posterior')
+    expect(visual.predict?.options[2]).toBe('P(D | +), a probabilidade a posteriori')
   })
 
   it('computes the tree values those predictions name', () => {
@@ -60,30 +60,30 @@ describe('probability and fraction visuals are attached to their lessons', () =>
     close(tree.positive, 0.1085)
     close(tree.diseaseGivenPositive, 0.0095 / 0.1085)
     close(tree.diseasePositive + tree.diseaseNegative + tree.healthyPositive + tree.healthyNegative, 1)
-    expect(visual.predict?.explain).toContain('positive leaves')
+    expect(visual.predict?.explain).toContain('folhas positivas')
   })
 
   it('uses total probability for the second probability attachment', () => {
     const visual = attached('prob.cond.total_probability')
     expect(visual.type).toBe('prob.tree')
-    expect(visual.title).toBe('All positive leaves make P(+)')
+    expect(visual.title).toBe('Todas as folhas positivas formam P(+)')
     expect(visual.predict?.answer).toBe(0)
     expect(visual.predict?.options[0]).toContain('P(D)P(+|D) + P(¬D)P(+|¬D)')
-    expect(visual.predict?.explain).toContain('P(+) = 0.1085')
+    expect(visual.predict?.explain).toContain('P(+) = 0,1085')
   })
 
   it('uses the same tree to show why the posterior is small', () => {
     const visual = attached('prob.bayes.prior')
     expect(visual.type).toBe('prob.tree')
     expect(visual.predict?.answer).toBe(0)
-    expect(visual.predict?.options[0]).toBe('8.8%')
-    expect(visual.predict?.explain).toContain('about 0.0876')
+    expect(visual.predict?.options[0]).toBe('8,8%')
+    expect(visual.predict?.explain).toContain('aproximadamente 0,0876')
   })
 
   it('attaches the fraction line to locating a fraction', () => {
     const visual = attached('frac.basics.number_line')
     expect(visual.type).toBe('frac.line')
-    expect(visual.title).toBe('One point, counted from zero')
+    expect(visual.title).toBe('Um ponto, contado a partir do zero')
     expect(visual.predict?.answer).toBe(0)
     expect(visual.predict?.options[0]).toBe('3/4')
   })
@@ -95,13 +95,13 @@ describe('probability and fraction visuals are attached to their lessons', () =>
     const b = { numerator: params.otherNumerator, denominator: params.otherDenominator }
     expect(compareFractions(a, b)).toBe(1)
     expect(fractionValue(a)).toBeGreaterThan(fractionValue(b))
-    expect(visual.predict?.explain).toContain('3/4 is 0.75')
+    expect(visual.predict?.explain).toContain('3/4 é 0,75')
   })
 
   it('uses equivalent fractions on the equivalence step', () => {
     const visual = attached('frac.basics.equivalent')
     expect(visual.type).toBe('frac.line')
-    expect(visual.title).toBe('More parts, same point')
+    expect(visual.title).toBe('Mais partes, mesmo ponto')
     const params = fractionLineSchema.parse(visual.params ?? {})
     const a = { numerator: params.numerator, denominator: params.denominator }
     const b = { numerator: params.otherNumerator, denominator: params.otherDenominator }
@@ -109,7 +109,7 @@ describe('probability and fraction visuals are attached to their lessons', () =>
     expect(simplify(a)).toEqual({ numerator: 1, denominator: 2 })
     expect(simplify(b)).toEqual({ numerator: 1, denominator: 2 })
     expect(visual.predict?.answer).toBe(0)
-    expect(visual.predict?.options[0]).toBe('Yes, they name the same amount')
+    expect(visual.predict?.options[0]).toBe('Sim, elas nomeiam a mesma quantidade')
   })
 
   it('keeps the arithmetic exact for the displayed sum', () => {

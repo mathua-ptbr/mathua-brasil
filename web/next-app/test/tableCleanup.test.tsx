@@ -256,9 +256,9 @@ describe('KatexContent table cleanup (integration)', () => {
       // :433-460 must not survive as empty columns anywhere in the body.
       expect(emptyColumnCount(container)).toBe(0)
       // Content preserved: prose, Table 1.1, identity property.
-      expect(container.textContent).toContain('We start by modeling the first number with 3 blocks.')
-      expect(container.textContent).toContain('Table 1.1')
-      expect(container.textContent).toContain('Identity Property of Addition')
+      expect(container.textContent).toContain('Começamos modelando o primeiro número com 3 blocos.')
+      expect(container.textContent).toContain('Tabela 1.1')
+      expect(container.textContent).toContain('Propriedade da Identidade da Adição')
       // Table 1.1 keeps all 11 columns (corner + 0-9).
       const rows = Array.from(container.querySelectorAll('table tr'))
       const wide = rows.find((r) => r.querySelectorAll('th, td').length >= 11)
@@ -348,7 +348,7 @@ describe('Learn KP sections (pre-wrap blank lines)', () => {
         <KatexContent className="mt-3 text-sm text-mathua-primary whitespace-pre-wrap">{gap}</KatexContent>
       )
       try {
-        expect(gapContainer.textContent).toContain('We start by modeling the first number with 3 blocks.')
+        expect(gapContainer.textContent).toContain('Começamos modelando o primeiro número com 3 blocos.')
       } finally {
         gapUnmount()
       }

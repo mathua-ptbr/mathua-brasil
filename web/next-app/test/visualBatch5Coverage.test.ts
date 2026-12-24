@@ -32,13 +32,13 @@ const visualOf = (id: string) => {
 
 describe('inference lessons', () => {
   const cases: Array<{ id: string; answer: string; contains: string }> = [
-    { id: 'stat.infer.hypothesis', answer: 'The total tail area used to reject the null', contains: 'Type I' },
-    { id: 'stat.infer.pvalue', answer: 'About 0.012', contains: 'doubles' },
-    { id: 'stat.infer.type_error', answer: 'Failing to reject a false null', contains: 'beta' },
-    { id: 'stat.infer.power', answer: 'A larger true effect', contains: 'rejection region' },
-    { id: 'stat.infer.ztest', answer: 'Reject because the two-sided p-value is below 0.05', contains: '0.028' },
-    { id: 'stat.infer.ci_mean_t', answer: 'The t critical value is larger', contains: '2.262' },
-    { id: 'stat.infer.ttest', answer: 'Fail to reject at 5 percent', contains: '2.571' },
+    { id: 'stat.infer.hypothesis', answer: 'A área total das caudas usada para rejeitar a hipótese nula', contains: 'tipo I' },
+    { id: 'stat.infer.pvalue', answer: 'Aproximadamente 0,012', contains: 'dobra' },
+    { id: 'stat.infer.type_error', answer: 'Não rejeitar uma hipótese nula falsa', contains: 'beta' },
+    { id: 'stat.infer.power', answer: 'Um efeito verdadeiro maior', contains: 'região de rejeição' },
+    { id: 'stat.infer.ztest', answer: 'Rejeitar porque o valor-p bilateral está abaixo de 0,05', contains: '0,028' },
+    { id: 'stat.infer.ci_mean_t', answer: 'O valor crítico t é maior', contains: '2,262' },
+    { id: 'stat.infer.ttest', answer: 'Não rejeitar a hipótese nula a 5 por cento', contains: '2,571' },
   ]
 
   for (const item of cases) {

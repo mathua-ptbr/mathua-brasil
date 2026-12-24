@@ -45,6 +45,15 @@ function dimensionsOf(abs: string): Dimensions {
     return { width: head.readUInt32BE(16), height: head.readUInt32BE(20) }
   }
 
+  // SVG: read explicit width/height attributes from the root <svg> tag.
+  const text = head.toString('utf8')
+  const svgMatch = text.match(/<svg\b[^>]*>/i)
+  if (svgMatch) {
+    const w = svgMatch[0].match(/\bwidth="(\d+(?:\.\d+)?)"/)
+    const h = svgMatch[0].match(/\bheight="(\d+(?:\.\d+)?)"/)
+    if (w && h) return { width: Number(w[1]), height: Number(h[1]) }
+  }
+
   throw new Error(`unrecognised image header in ${abs}`)
 }
 

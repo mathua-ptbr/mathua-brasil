@@ -47,13 +47,13 @@ beforeEach(() => {
 describe('RecommendedTaskList', () => {
   it('shows a loading state without fake concepts', () => {
     render(<RecommendedTaskList shelf={null} loading />)
-    expect(screen.getByRole('status').textContent).toMatch(/Loading recommended tasks/)
+    expect(screen.getByRole('status').textContent).toMatch(/Carregando tarefas recomendadas/)
     expect(screen.queryByText('Single-digit addition')).toBeNull()
   })
 
   it('renders one actionable card per task, deduped by destination', () => {
     render(<RecommendedTaskList shelf={shelf()} />)
-    const region = screen.getByRole('region', { name: 'Your learning' })
+    const region = screen.getByRole('region', { name: 'Seu aprendizado' })
     // Duplicate href collapses to one card; buttons are the actionable controls.
     expect(region.querySelectorAll('button')).toHaveLength(3)
     expect(screen.getByText('Single-digit addition')).toBeTruthy()
@@ -62,8 +62,8 @@ describe('RecommendedTaskList', () => {
 
   it('offers an empty state when there are no tasks', () => {
     render(<RecommendedTaskList shelf={null} />)
-    expect(screen.getByText(/No learning tasks are available/)).toBeTruthy()
-    expect(screen.getByRole('link', { name: 'Choose what to learn' })).toBeTruthy()
+    expect(screen.getByText(/Nenhuma tarefa de aprendizado disponível/)).toBeTruthy()
+    expect(screen.getByRole('link', { name: 'Escolher o que aprender' })).toBeTruthy()
   })
 
   it('asks the server for eligibility and enters /learn when eligible', async () => {
@@ -87,11 +87,11 @@ describe('RecommendedTaskList', () => {
     })
     render(<RecommendedTaskList shelf={shelf()} />)
     fireEvent.click(screen.getByText('Single-digit addition').closest('button')!)
-    await screen.findByRole('note', { name: /prerequisite/i })
+    await screen.findByRole('note', { name: /pré-requisito/i })
     expect(screen.getByText('Counting')).toBeTruthy()
     // The prerequisite opens its reference material; mastery is not a navigation lock, and the
     // gated practice step lives on that concept's own page (ADR-054).
-    expect(screen.getByRole('link', { name: /Study →/ }).getAttribute('href'))
+    expect(screen.getByRole('link', { name: /Estudar →/ }).getAttribute('href'))
       .toBe('/study?concept=arith.count')
     expect(push).not.toHaveBeenCalled()
   })
@@ -128,7 +128,7 @@ describe('RecommendedTaskList', () => {
         excludeHref="/goals?quiz=1"
       />,
     )
-    expect(screen.getByText(/No learning tasks are available/)).toBeTruthy()
-    expect(screen.getByRole('link', { name: 'Choose what to learn' })).toBeTruthy()
+    expect(screen.getByText(/Nenhuma tarefa de aprendizado disponível/)).toBeTruthy()
+    expect(screen.getByRole('link', { name: 'Escolher o que aprender' })).toBeTruthy()
   })
 })

@@ -245,7 +245,7 @@ export default function QuizHost() {
       if (data.done) {
         setQuizRetakeAvailable(!!data.retake_available)
         setFinished(true)
-        setQuizLastResult({ correct: false, feedback: 'Skipped, no XP awarded.', conceptId: quizConceptId.current, xp: 0 })
+        setQuizLastResult({ correct: false, feedback: 'Pulada, nenhum XP concedido.', conceptId: quizConceptId.current, xp: 0 })
         setTimeout(() => {
           setPhase('done')
           setLoading(false)
@@ -351,8 +351,8 @@ export default function QuizHost() {
             <SectionHeader label="Quiz concluído" title={`${quizAccuracy.correct}/${quizAccuracy.total} corretas`} />
             <p className="font-mono text-sm text-mathua-secondary mt-4">
               {quizRetakeAvailable
-                ? 'XP awarded for each correct answer. A retake is available now.'
-                : 'XP awarded for each correct answer. Keep learning to earn your next mastery check.'}
+                ? 'XP concedido para cada resposta correta. Uma nova tentativa já está disponível.'
+                : 'XP concedido para cada resposta correta. Continue estudando para liberar sua próxima verificação de domínio.'}
             </p>
             <XPTaskSummary
               answerXP={quizAnswerXP}

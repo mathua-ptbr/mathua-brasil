@@ -82,8 +82,8 @@ const CASES: Array<{ id: string; type: string; answer: string }> = [
   { id: 'graph.grundy', type: 'graph.network', answer: '3' },
   { id: 'graph.konig', type: 'graph.network', answer: 'It has no odd cycle' },
   { id: 'prob.cond.multiplication', type: 'prob.area', answer: 'P(B) · P(A|B)' },
-  { id: 'prob.independence.pairwise', type: 'prob.area', answer: 'A and B are independent' },
-  { id: 'stat.infer.sampling', type: 'stat.sampling', answer: 'Narrows around the population mean' },
+  { id: 'prob.independence.pairwise', type: 'prob.area', answer: 'A e B são independentes' },
+  { id: 'stat.infer.sampling', type: 'stat.sampling', answer: 'Estreita-se em torno da média populacional' },
 ]
 
 describe('batch 6 shard attachments', () => {

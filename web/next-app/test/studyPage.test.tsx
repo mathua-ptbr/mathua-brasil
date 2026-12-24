@@ -74,7 +74,7 @@ beforeEach(() => {
 describe('/study reference route', () => {
   it('renders the concept and its reference material for a locked concept', async () => {
     render(<StudyPage />)
-    expect(await screen.findByText('Factor trinomials of the form x² + bx + c')).toBeTruthy()
+    expect(await screen.findByText('Fatorar trinômios da forma x² + bx + c')).toBeTruthy()
     // The material is not gated by eligibility: the worked example renders.
     expect(await screen.findByText(/Factor out the GCF/)).toBeTruthy()
     // The header names the surface and the subject.
@@ -129,7 +129,7 @@ describe('/study reference route', () => {
     // The original target survives for the return.
     expect(href).toContain(`return=${encodeURIComponent('/learn?concept=alg.factor.ac_method')}`)
     // And a way back is offered.
-    const backLinks = await screen.findAllByRole('link', { name: /Voltar para Factor trinomials/ })
+    const backLinks = await screen.findAllByRole('link', { name: /Voltar para Fatorar trinômios/ })
     expect(backLinks.length).toBeGreaterThan(0)
     expect(backLinks[0].getAttribute('href')).toBe('/learn?concept=alg.factor.ac_method')
   })

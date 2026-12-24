@@ -29,15 +29,15 @@ const cases: Array<{
   b?: number
   correct: string
 }> = [
-  { id: 'alg.conic.circle', kind: 'circle', center: [1, -2], a: 2, b: 2, correct: 'Centre (1, −2), radius 2' },
-  { id: 'alg.conic.ellipse', kind: 'ellipse', center: [0, 0], a: 2, b: 1, correct: 'The horizontal axis, length 4' },
-  { id: 'alg.conic.hyperbola', kind: 'hyperbola', center: [0, 0], a: 2, b: 3, correct: 'Left and right' },
+  { id: 'alg.conic.circle', kind: 'circle', center: [1, -2], a: 2, b: 2, correct: 'Centro (1, −2), raio 2' },
+  { id: 'alg.conic.ellipse', kind: 'ellipse', center: [0, 0], a: 2, b: 1, correct: 'O eixo horizontal, comprimento 4' },
+  { id: 'alg.conic.hyperbola', kind: 'hyperbola', center: [0, 0], a: 2, b: 3, correct: 'Para a esquerda e para a direita' },
   { id: 'alg.conic.translation', kind: 'ellipse', center: [2, -1], a: 2, b: 1, correct: '(2, −1)' },
-  { id: 'precalc.conic.general', kind: 'ellipse', center: [0, 0], a: Math.SQRT2, b: Math.sqrt(2 / 3), correct: '−3, ellipse' },
+  { id: 'precalc.conic.general', kind: 'ellipse', center: [0, 0], a: Math.SQRT2, b: Math.sqrt(2 / 3), correct: '−3, elipse' },
   { id: 'precalc.conic.circle_radius', kind: 'circle', center: [2, -1], a: 3, b: 3, correct: '3' },
   { id: 'precalc.conic.ellipse', kind: 'ellipse', center: [1, -2], a: 2, b: 1, correct: '−1' },
-  { id: 'precalc.conic.hyperbola', kind: 'hyperbola', center: [0, 0], a: 1, b: 2, correct: 'The constant −1 keeps the branches away from the centre' },
-  { id: 'precalc.conic.rotated', kind: 'ellipse', center: [0, 0], a: Math.SQRT2, b: Math.sqrt(2 / 3), correct: 'It rotates the principal axes by 45°' },
+  { id: 'precalc.conic.hyperbola', kind: 'hyperbola', center: [0, 0], a: 1, b: 2, correct: 'A constante −1 mantém os ramos afastados do centro' },
+  { id: 'precalc.conic.rotated', kind: 'ellipse', center: [0, 0], a: Math.SQRT2, b: Math.sqrt(2 / 3), correct: 'Rotaciona os eixos principais em 45°' },
 ]
 
 describe('conic reuse pass attaches the existing classifier to real lessons', () => {

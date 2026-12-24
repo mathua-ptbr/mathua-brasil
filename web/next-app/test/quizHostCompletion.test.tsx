@@ -104,10 +104,10 @@ describe('QuizHost completion lifecycle', () => {
   it('does not offer a retake when the server says the gate is spent', async () => {
     await finishQuiz(false)
 
-    expect(screen.getByText(/XP awarded for each correct answer/i)).toBeTruthy()
+    expect(screen.getByText(/XP concedido para cada resposta correta/i)).toBeTruthy()
     expect(screen.queryByText(/more for faster answers/i)).toBeNull()
-    expect(screen.getByText(/keep learning to earn your next mastery check/i)).toBeTruthy()
-    expect(screen.queryByText(/a retake is available now/i)).toBeNull()
+    expect(screen.getByText(/continue estudando para liberar sua próxima verificação de domínio/i)).toBeTruthy()
+    expect(screen.queryByText(/uma nova tentativa já está disponível/i)).toBeNull()
     expect(screen.queryByRole('button', { name: /refazer quiz/i })).toBeNull()
     expect(screen.queryByText(/retake anytime/i)).toBeNull()
 
@@ -121,8 +121,8 @@ describe('QuizHost completion lifecycle', () => {
   it('offers a retake only when the server says it is available', async () => {
     await finishQuiz(true)
 
-    expect(screen.getByText(/a retake is available now/i)).toBeTruthy()
-    expect(screen.queryByText(/keep learning to earn your next mastery check/i)).toBeNull()
+    expect(screen.getByText(/uma nova tentativa já está disponível/i)).toBeTruthy()
+    expect(screen.queryByText(/continue estudando para liberar sua próxima verificação de domínio/i)).toBeNull()
 
     const retake = screen.getByRole('button', { name: /refazer quiz/i })
     fireEvent.click(retake)
